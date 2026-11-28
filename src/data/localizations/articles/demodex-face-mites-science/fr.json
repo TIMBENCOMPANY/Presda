@@ -1,0 +1,210 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/demodex-face-mites-science/",
+  "path": "/fr/articles/demodex-face-mites-science/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-28",
+    "terminologyChecked": true
+  },
+  "title": "Demodex : les acariens microscopiques qui vivent sur votre visage",
+  "seoTitle": "Demodex : biologie, mythes et preuves médicales",
+  "seoTitleAbsolute": true,
+  "description": "Les Demodex habitent couramment la peau humaine. Biologie, limites des études, maladies associées et traitements évalués : ce que disent les données.",
+  "excerpt": "Les Demodex habitent couramment la peau humaine. Biologie, limites des études, maladies associées et traitements évalués : ce que disent les données.",
+  "headlineHighlights": {
+    "red": "Demodex",
+    "gold": "acariens"
+  },
+  "keywords": [
+    "Demodex",
+    "acariens"
+  ],
+  "searchIntent": "Les Demodex habitent couramment la peau humaine. Biologie, limites des études, maladies associées et traitements évalués : ce que disent les données.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "image": {
+    "src": "/articles/demodex-face-mites-science.jpg",
+    "alt": "Illustration éditoriale par IA d’un visage et d’un acarien agrandi imaginaire",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Les Demodex sont des acariens microscopiques des follicules pileux et des glandes sébacées. Leur présence sur la peau adulte est fréquente et généralement banale. Elle ne constitue ni un diagnostic, ni une explication universelle des éruptions, ni une preuve de mauvaise hygiène. La réalité scientifique dépasse les gros plans inquiétants. [Source · dermnetnz.org](https://dermnetnz.org/topics/demodex)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le visage est un habitat, pas une surface stérile. Ces minuscules arachnides occupent un environnement invisible à l’œil nu. Trois questions doivent rester distinctes : sont-ils présents, sont-ils particulièrement nombreux et contribuent-ils à des symptômes ?"
+    },
+    {
+      "type": "heading",
+      "text": "Deux espèces sur le visage humain"
+    },
+    {
+      "type": "paragraph",
+      "text": "Demodex folliculorum occupe de petits follicules, notamment ceux des cils. Demodex brevis vit plus profondément dans les glandes sébacées associées. DermNet indique environ 0,3 à 0,4 millimètre pour le premier et 0,15 à 0,2 millimètre pour le second. Ce sont des arachnides, pas des insectes. [Source · dermnetnz.org](https://dermnetnz.org/topics/demodex)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[MED28_640]]",
+      "caption": "Demodex : faits essentiels et limites",
+      "headings": [
+        "Observation",
+        "Interprétation"
+      ],
+      "rows": [
+        [
+          "D. folliculorum",
+          "Associé aux follicules pileux"
+        ],
+        [
+          "D. brevis",
+          "Associé aux glandes sébacées"
+        ],
+        [
+          "Longueur adulte",
+          "Environ 0,15 à 0,4 mm selon l’espèce"
+        ],
+        [
+          "Détection ADN, 2014",
+          "19 adultes de plus de 18 ans sur 19 dans un petit sous-groupe"
+        ],
+        [
+          "Problème clinique",
+          "Symptômes, examen et densité à interpréter ensemble"
+        ],
+        [
+          "Médicament autorisé aux États-Unis",
+          "Collyre au lotilaner contre la blépharite à Demodex, pas un nettoyant facial"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Leurs huit courtes pattes adultes se trouvent à l’avant d’un corps allongé adapté au follicule. Leur activité est principalement nocturne. L’image agrandie d’un acarien ne correspond pas à ce qu’une personne verrait dans un miroir : notre illustration est une reconstruction conceptuelle."
+    },
+    {
+      "type": "heading",
+      "text": "Que signifie le chiffre souvent cité de 100 % ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une étude de Megan Thoemmes et ses collègues, publiée en 2014 dans PLOS ONE, montre l’importance de la méthode. Des acariens entiers étaient visibles dans 14 % des échantillons d’un groupe de 253 adultes. Dans un petit sous-groupe, l’analyse moléculaire détectait leur ADN chez les 19 adultes de plus de 18 ans examinés. Échantillons et méthodes diffèrent. [Source · journals.plos.org](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0106265)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La microscopie peut donc manquer une présence réelle. Cela ne démontre pas que toutes les populations et tous les âges présentent exactement le même taux ou la même densité. Détecter un ADN ne mesure pas les symptômes et ne suffit pas à justifier un traitement. Un pourcentage doit conserver son dénominateur."
+    },
+    {
+      "type": "heading",
+      "text": "Un petit génome et un mythe trompeur"
+    },
+    {
+      "type": "paragraph",
+      "text": "En juin 2022, une étude de Molecular Biology and Evolution décrivait une forte réduction du génome de D. folliculorum. Ses auteurs proposaient une transition évolutive vers la symbiose liée à une dépendance durable envers l’être humain. C’est une interprétation biologique, pas la preuve que toute interaction bénéficie à l’hôte. [Source · doi.org](https://doi.org/10.1093/molbev/msac125)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les chercheurs identifiaient aussi un anus, contredisant le récit selon lequel l’acarien accumulerait ses déchets avant d’exploser. Cette histoire spectaculaire ne doit pas servir d’explication médicale établie. Une étude génomique ne diagnostique pas les rougeurs d’un lecteur."
+    },
+    {
+      "type": "heading",
+      "text": "Quand cette présence devient cliniquement pertinente"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une densité accrue est observée dans la démodécie et certaines formes de rosacée. Rougeur, squames folliculaires, démangeaisons et sensibilité ne sont toutefois pas spécifiques. Le médecin peut examiner des prélèvements cutanés et interpréter leur résultat avec les signes cliniques. [Source · dermnetnz.org](https://dermnetnz.org/topics/demodex)"
+    },
+    {
+      "type": "subheading",
+      "text": "La maladie des paupières est une question distincte"
+    },
+    {
+      "type": "paragraph",
+      "text": "La blépharite à Demodex touche le bord des paupières. Les publications décrivent notamment des dépôts cylindriques, appelés collerettes, à la base des cils, ainsi que des démangeaisons et une irritation. D’autres causes restent possibles. Trouver un acarien et établir un diagnostic sont deux démarches différentes. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37272680/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cette distinction évite deux erreurs : banaliser une maladie oculaire traitable parce que les acariens sont courants, ou chercher à stériliser une peau saine parce que leur apparence inquiète."
+    },
+    {
+      "type": "heading",
+      "text": "Ce que montrent les essais thérapeutiques"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le lotilaner en solution ophtalmique à 0,25 %, commercialisé aux États-Unis sous le nom Xdemvy, a reçu son autorisation américaine initiale en 2023 contre la blépharite à Demodex. La notice décrit deux essais randomisés, en double insu et contrôlés par véhicule, de six semaines : 833 participants au total, dont 415 sous médicament actif. Cette indication oculaire n’autorise pas l’emploi de pesticides autour des yeux. [Source · dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ccd9e37c-654e-4e84-8c85-6523457df979&type=display)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’essai publié Saturn-2 comparait le lotilaner à son véhicule chez 412 patients, avec des critères définis concernant notamment les collerettes et l’éradication des acariens. Une comparaison contrôlée dépasse les simples photos avant-après. Elle ne démontre pas l’utilité d’éliminer systématiquement les acariens chez une personne sans symptômes. [Source · doi.org](https://doi.org/10.1016/j.ophtha.2023.05.030)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les anciens textes affirmant qu’aucun médicament n’était autorisé doivent être replacés avant cette décision réglementaire. Des symptômes persistants nécessitent un examen adapté. Les huiles essentielles non diluées et les insecticides domestiques ne remplacent pas les médicaments ophtalmiques prescrits."
+    },
+    {
+      "type": "heading",
+      "text": "Comprendre la coexistence plutôt que susciter le dégoût"
+    },
+    {
+      "type": "paragraph",
+      "text": "Colonisation habituelle et maladie ne se confondent pas. Microscopie, génétique, examen clinique et essais randomisés répondent à des questions différentes. Leur lecture conjointe révèle une relation ancienne entre humains et acariens, sans empêcher des soins ciblés lorsqu’ils sont nécessaires."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour comprendre d’autres niveaux de preuve médicale, découvrez la [séparation de jumelles craniopages](/articles/abu-dhabi-craniopagus-twins-separation/), [l’essai pivot de Neuralink](/articles/neuralink-link-pivotal-trial-approval/) et [le cap d’un an avec un rein porcin](/articles/molly-falco-pig-kidney-one-year/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · dermnetnz.org",
+      "url": "https://dermnetnz.org/topics/demodex"
+    },
+    {
+      "label": "Source · journals.plos.org",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0106265"
+    },
+    {
+      "label": "Source · doi.org",
+      "url": "https://doi.org/10.1093/molbev/msac125"
+    },
+    {
+      "label": "Source · dailymed.nlm.nih.gov",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ccd9e37c-654e-4e84-8c85-6523457df979&type=display"
+    },
+    {
+      "label": "Source · doi.org",
+      "url": "https://doi.org/10.1016/j.ophtha.2023.05.030"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37272680/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Tout le monde a-t-il des Demodex ?",
+      "answer": "Ils sont très fréquents chez l’adulte, mais un petit échantillon entièrement positif ne démontre pas un taux universel."
+    },
+    {
+      "question": "Leur présence indique-t-elle une mauvaise hygiène ?",
+      "answer": "Non. C’est une observation biologique habituelle qui ne suffit à établir ni manque d’hygiène ni maladie."
+    },
+    {
+      "question": "Causent-ils toutes les rosacées ?",
+      "answer": "Non. Des densités élevées sont associées à certaines formes, mais la rosacée est complexe et cette association ne prouve pas une cause unique."
+    },
+    {
+      "question": "Faut-il systématiquement les traiter ?",
+      "answer": "Non. Le traitement concerne une maladie diagnostiquée. Des symptômes persistants de la peau ou des paupières justifient une évaluation clinique."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

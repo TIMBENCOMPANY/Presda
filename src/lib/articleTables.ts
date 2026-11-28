@@ -8,6 +8,158 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[MED28_640]]": {
+    "caption": "Demodex: key facts and their limits",
+    "headers": [
+      "Finding",
+      "What it means"
+    ],
+    "rows": [
+      [
+        "D. folliculorum",
+        "Usually associated with hair follicles"
+      ],
+      [
+        "D. brevis",
+        "Associated with sebaceous glands"
+      ],
+      [
+        "Adult length",
+        "About 0.15 to 0.4 mm across the two species"
+      ],
+      [
+        "DNA detection, 2014",
+        "19 of 19 adults over 18 in one small subgroup"
+      ],
+      [
+        "Clinical concern",
+        "Symptoms, examination and mite burden considered together"
+      ],
+      [
+        "US-approved medicine",
+        "Lotilaner eye drops for Demodex blepharitis, not routine facial cleansing"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[MED28_641]]": {
+    "caption": "Mercy and Goodness: the confirmed core of the story",
+    "headers": [
+      "Element",
+      "What the primary accounts support"
+    ],
+    "rows": [
+      [
+        "Patients",
+        "Mercy and Goodness, twins from Nigeria"
+      ],
+      [
+        "Hospital",
+        "SEHA Sheikh Khalifa Medical City, Abu Dhabi"
+      ],
+      [
+        "Public announcement",
+        "June 5, 2026, not a verified operation date"
+      ],
+      [
+        "Clinical partnership",
+        "PureHealth, SEHA and Gemini Untwined"
+      ],
+      [
+        "Surgical leadership",
+        "Professor Noor Ul Owase Jeelani"
+      ],
+      [
+        "Outcome reported",
+        "Successful separation and subsequent recovery accounts"
+      ],
+      [
+        "Unresolved detail",
+        "Primary accounts differ on age and treatment duration"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[MED28_642]]": {
+    "caption": "LINK: what the November 25 announcement establishes",
+    "headers": [
+      "Question",
+      "Verified scope"
+    ],
+    "rows": [
+      [
+        "Who announced it?",
+        "Neuralink, on November 25, 2026"
+      ],
+      [
+        "Which study?",
+        "LINK Pivotal Study"
+      ],
+      [
+        "Target population in announcement",
+        "People with severe paralysis due to ALS"
+      ],
+      [
+        "Main focus",
+        "Digital device control, functional independence, safety and reliability"
+      ],
+      [
+        "Commercial status",
+        "Investigational, not approved for routine sale or treatment"
+      ],
+      [
+        "What remains unknown?",
+        "Future results, full public protocol details and any marketing decision"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[MED28_643]]": {
+    "caption": "The Falco milestone: dates, outcomes and experimental status",
+    "headers": [
+      "Point",
+      "Verified detail"
+    ],
+    "rows": [
+      [
+        "Transplant",
+        "November 22, 2025, Massachusetts General Hospital"
+      ],
+      [
+        "Anniversary",
+        "November 22, 2026"
+      ],
+      [
+        "Joint clinical update",
+        "November 23, 2026"
+      ],
+      [
+        "Recipient",
+        "Molly Falco, described as 58 in the update"
+      ],
+      [
+        "Reported outcome",
+        "Kidney functioning and patient free from dialysis after one year"
+      ],
+      [
+        "Access pathway",
+        "FDA expanded access, not routine marketing approval"
+      ],
+      [
+        "Donor product",
+        "Investigational EGEN-2784 from eGenesis"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[WORLD28_635]]": {
     "caption": "What the 2026 reporting actually establishes",
     "headers": [

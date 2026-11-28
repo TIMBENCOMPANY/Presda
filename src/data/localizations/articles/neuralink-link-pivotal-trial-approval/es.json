@@ -1,0 +1,214 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/neuralink-link-pivotal-trial-approval/",
+  "path": "/es/articles/neuralink-link-pivotal-trial-approval/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-28",
+    "terminologyChecked": true
+  },
+  "title": "Neuralink anuncia autorización de la FDA para el ensayo pivotal LINK",
+  "seoTitle": "Neuralink: qué significa la autorización del ensayo LINK",
+  "seoTitleAbsolute": true,
+  "description": "Neuralink anunció permiso para LINK el 25 de noviembre de 2026. Objetivos en ELA, ciencia de la interfaz cerebral y límites de la autorización.",
+  "excerpt": "Neuralink anunció permiso para LINK el 25 de noviembre de 2026. Objetivos en ELA, ciencia de la interfaz cerebral y límites de la autorización.",
+  "headlineHighlights": {
+    "red": "Neuralink",
+    "gold": "LINK"
+  },
+  "keywords": [
+    "Neuralink",
+    "LINK"
+  ],
+  "searchIntent": "Neuralink anunció permiso para LINK el 25 de noviembre de 2026. Objetivos en ELA, ciencia de la interfaz cerebral y límites de la autorización.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "image": {
+    "src": "/articles/neuralink-link-pivotal-trial-approval.jpg",
+    "alt": "Ilustración editorial con IA de Elon Musk y un implante cerebral conceptual",
+    "width": 1280,
+    "height": 721
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Neuralink anunció el 25 de noviembre de 2026 que la FDA estadounidense había autorizado el lanzamiento del LINK Pivotal Study para personas con parálisis grave por esclerosis lateral amiotrófica, o ELA. Es un paso de desarrollo clínico, no permiso para vender un implante cerebral como tratamiento rutinario. [Fuente · neuralink.com](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para quien no puede manejar un ordenador convencional, controlar de forma fiable un cursor puede facilitar comunicación, estudios y tareas cotidianas. Precisamente un estudio clínico debe establecer si ese beneficio se obtiene con seguridad y de manera consistente."
+    },
+    {
+      "type": "heading",
+      "text": "Qué anunció realmente Neuralink"
+    },
+    {
+      "type": "paragraph",
+      "text": "La empresa describe una evaluación de seguridad, eficacia, control digital, resultados funcionales y fiabilidad a largo plazo en varios centros. Presenta LINK como el primer ensayo pivotal estadounidense de una interfaz cerebro-ordenador implantable. Esa prioridad es una descripción de la compañía, no una comparación independiente de todos los protocolos rivales. [Fuente · neuralink.com](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[MED28_642]]",
+      "caption": "LINK: alcance del anuncio del 25 de noviembre",
+      "headings": [
+        "Pregunta",
+        "Alcance verificado"
+      ],
+      "rows": [
+        [
+          "Quién lo anunció",
+          "Neuralink, el 25 de noviembre de 2026"
+        ],
+        [
+          "Estudio",
+          "LINK Pivotal Study"
+        ],
+        [
+          "Población anunciada",
+          "Personas con parálisis grave por ELA"
+        ],
+        [
+          "Objetivos",
+          "Control digital, autonomía funcional, seguridad y fiabilidad"
+        ],
+        [
+          "Situación comercial",
+          "Experimental, sin autorización de venta o tratamiento rutinario"
+        ],
+        [
+          "Incertidumbres",
+          "Resultados futuros, protocolo público completo y posible decisión comercial"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "También afirma que más de 30 personas implantadas en estudios de viabilidad de Estados Unidos, Canadá y Reino Unido acumularon miles de horas de uso. Son cifras agregadas comunicadas por la empresa, no el tamaño de LINK, una tasa de éxito publicada ni resultados terminados del nuevo ensayo."
+    },
+    {
+      "type": "heading",
+      "text": "Permiso para investigar no equivale a permiso para comercializar"
+    },
+    {
+      "type": "paragraph",
+      "text": "El marco de dispositivos en investigación de la FDA permite recoger datos de seguridad y eficacia. Sus reglas separan investigación y comercialización, y restringen la promoción o representación engañosa de dispositivos experimentales. La palabra pivotal señala una evaluación importante, sin garantizar resultados favorables ni una futura decisión comercial. [Fuente · www.fda.gov](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process)"
+    },
+    {
+      "type": "subheading",
+      "text": "Qué puede verificarse públicamente"
+    },
+    {
+      "type": "paragraph",
+      "text": "La autorización concreta del 25 de noviembre procede del anuncio primario de Neuralink. La FDA explica el marco regulatorio, pero no reproduce la carta enviada a la empresa. Sus preguntas frecuentes describen restricciones para divulgar información de dispositivos en investigación. La ausencia de un comunicado público no demuestra aprobación comercial ni falta de autorización del estudio. [Fuente · www.fda.gov](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/faqs-about-investigational-device-exemption)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La web de ensayos sigue identificando los dispositivos como experimentales. Entrar en un registro expresa interés, pero no garantiza elegibilidad, operación ni beneficio. Los criterios detallados y el consentimiento corresponden al protocolo y al equipo investigador. [Fuente · neuralink.com](https://neuralink.com/trials/device-control/)"
+    },
+    {
+      "type": "heading",
+      "text": "Cómo funciona una interfaz cerebro-ordenador"
+    },
+    {
+      "type": "paragraph",
+      "text": "La idea consiste en registrar actividad neuronal asociada con una acción deseada y traducir patrones seleccionados en órdenes para un dispositivo externo. El ordenador aprende la relación entre señales y tarea. Evitar parte de la vía motora habitual no significa curar la enfermedad neurológica subyacente."
+    },
+    {
+      "type": "paragraph",
+      "text": "En su actualización del 12 de abril de 2024, Neuralink describía N1 con 1.024 electrodos distribuidos en 64 hilos flexibles insertados mediante el robot R1. La electrónica procesa las señales y las transmite inalámbricamente a una aplicación que las convierte, por ejemplo, en movimientos de cursor. Son especificaciones de aquel documento, no una configuración final de LINK verificada independientemente. [Fuente · neuralink.com](https://neuralink.com/updates/prime-study-progress-update/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La misma publicación situaba la primera implantación humana en enero de 2024. El anuncio actual no inicia todos los ensayos humanos. La viabilidad inicial y una investigación pivotal posterior responden a preguntas distintas sobre funcionamiento, evaluación sistemática y utilidad segura."
+    },
+    {
+      "type": "heading",
+      "text": "Control digital y habla son programas distintos"
+    },
+    {
+      "type": "paragraph",
+      "text": "LINK se centra en el control de dispositivos en personas con parálisis grave por ELA. Neuralink describe por separado investigaciones sobre restauración del habla. Una demostración de voz no puede sustituir objetivos, elegibilidad o resultados de LINK. El programa del habla también sigue siendo experimental. [Fuente · neuralink.com](https://neuralink.com/trials/speech-restoration/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El campo es anterior a este anuncio. Un artículo de Francis Willett y sus colegas en Nature, publicado en 2023, describió decodificación del habla en un participante con ELA mediante otro sistema. Ilustra la ciencia, pero sus resultados no pertenecen a Neuralink ni pueden trasladarse a LINK como si dispositivos y participantes fueran equivalentes. [Fuente · www.nature.com](https://www.nature.com/articles/s41586-023-06377-x)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué deberían mostrar resultados relevantes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un vídeo puede enseñar una tarea realizada una vez. La evidencia clínica necesita indicar cuántos participantes fueron evaluados, con qué constancia, cuánta ayuda o calibración y qué complicaciones o pérdidas de función aparecieron. Beneficios y daños deben poder interpretarse conjuntamente."
+    },
+    {
+      "type": "paragraph",
+      "text": "La fiabilidad debe superar la sesión de laboratorio e integrar mantenimiento, entrenamiento y seguimiento. Como el anuncio no es un protocolo completo ni un artículo de resultados, no inventamos un tamaño de muestra previsto, umbral de error, fecha de finalización o tasa de complicaciones."
+    },
+    {
+      "type": "heading",
+      "text": "El próximo hito será la evidencia"
+    },
+    {
+      "type": "paragraph",
+      "text": "A 28 de noviembre de 2026, el desarrollo verificado es el anuncio empresarial de autorización para realizar la investigación pivotal. Puede reconocerse su importancia sin anticipar conclusiones que dependen de los resultados. Los participantes colaboran en investigación; no prueban que exista ya una terapia disponible para todos."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lee también sobre [el trasplante experimental de riñón porcino](/articles/molly-falco-pig-kidney-one-year/), [la separación de gemelas craneópagas](/articles/abu-dhabi-craniopagus-twins-separation/) y [la evidencia médica sobre Demodex](/articles/demodex-face-mites-science/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · neuralink.com",
+      "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
+    },
+    {
+      "label": "Fuente · neuralink.com",
+      "url": "https://neuralink.com/trials/device-control/"
+    },
+    {
+      "label": "Fuente · www.fda.gov",
+      "url": "https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process"
+    },
+    {
+      "label": "Fuente · neuralink.com",
+      "url": "https://neuralink.com/updates/prime-study-progress-update/"
+    },
+    {
+      "label": "Fuente · www.nature.com",
+      "url": "https://www.nature.com/articles/s41586-023-06377-x"
+    },
+    {
+      "label": "Fuente · www.fda.gov",
+      "url": "https://www.fda.gov/medical-devices/investigational-device-exemption-ide/faqs-about-investigational-device-exemption"
+    },
+    {
+      "label": "Fuente · neuralink.com",
+      "url": "https://neuralink.com/trials/speech-restoration/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿La FDA ha aprobado Neuralink como tratamiento?",
+      "answer": "No. El anuncio permite realizar el ensayo pivotal LINK. Los dispositivos siguen siendo experimentales; autorizar un estudio no equivale a autorizar su comercialización."
+    },
+    {
+      "question": "¿A quién estudiará LINK?",
+      "answer": "El anuncio del 25 de noviembre menciona personas con parálisis grave por ELA. Los criterios concretos deben consultarse con el equipo investigador."
+    },
+    {
+      "question": "¿Es el primer implante humano de Neuralink?",
+      "answer": "No. Neuralink sitúa su primera implantación humana en enero de 2024 dentro del programa previo de viabilidad PRIME."
+    },
+    {
+      "question": "¿Lee todas las ideas privadas?",
+      "answer": "El sistema descrito decodifica señales entrenadas para tareas intencionadas. Controlar dispositivos no demuestra acceso ilimitado a cualquier pensamiento."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

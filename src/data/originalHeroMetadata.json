@@ -1153,5 +1153,25 @@
     "width": 1280,
     "height": 720,
     "type": "image/jpeg"
+  },
+  "/articles/demodex-face-mites-science.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
+  },
+  "/articles/abu-dhabi-craniopagus-twins-separation.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
+  },
+  "/articles/neuralink-link-pivotal-trial-approval.jpg": {
+    "width": 1280,
+    "height": 721,
+    "type": "image/jpeg"
+  },
+  "/articles/molly-falco-pig-kidney-one-year.jpg": {
+    "width": 1280,
+    "height": 721,
+    "type": "image/jpeg"
   }
 }

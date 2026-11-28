@@ -1,0 +1,210 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/demodex-face-mites-science/",
+  "path": "/es/articles/demodex-face-mites-science/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-28",
+    "terminologyChecked": true
+  },
+  "title": "Demodex: los ácaros microscópicos que viven en tu rostro",
+  "seoTitle": "Demodex: biología, mitos y evidencia médica",
+  "seoTitleAbsolute": true,
+  "description": "Los ácaros Demodex habitan habitualmente la piel humana. Su biología, los límites de los estudios y cuándo su presencia requiere evaluación clínica.",
+  "excerpt": "Los ácaros Demodex habitan habitualmente la piel humana. Su biología, los límites de los estudios y cuándo su presencia requiere evaluación clínica.",
+  "headlineHighlights": {
+    "red": "Demodex",
+    "gold": "ácaros"
+  },
+  "keywords": [
+    "Demodex",
+    "ácaros"
+  ],
+  "searchIntent": "Los ácaros Demodex habitan habitualmente la piel humana. Su biología, los límites de los estudios y cuándo su presencia requiere evaluación clínica.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "image": {
+    "src": "/articles/demodex-face-mites-science.jpg",
+    "alt": "Ilustración editorial con IA de un rostro y un ácaro ampliado imaginario",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Demodex es un género de ácaros microscópicos que habitan folículos pilosos y glándulas sebáceas humanas. Encontrarlos en la piel adulta es habitual y normalmente no representa un problema. Su presencia no constituye un diagnóstico, una explicación para cualquier erupción ni una prueba de falta de higiene. [Fuente · dermnetnz.org](https://dermnetnz.org/topics/demodex)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El rostro es un hábitat, no una superficie estéril. Comprenderlo exige distinguir tres preguntas: si hay ácaros, si son especialmente abundantes y si contribuyen a los síntomas. Las imágenes ampliadas suelen borrar esas diferencias."
+    },
+    {
+      "type": "heading",
+      "text": "Dos especies en el rostro humano"
+    },
+    {
+      "type": "paragraph",
+      "text": "Demodex folliculorum ocupa pequeños folículos, incluidos los de las pestañas. Demodex brevis vive más profundamente en las glándulas sebáceas asociadas. DermNet describe longitudes aproximadas de 0,3 a 0,4 milímetros para el primero y de 0,15 a 0,2 para el segundo. Son arácnidos, no insectos. [Fuente · dermnetnz.org](https://dermnetnz.org/topics/demodex)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[MED28_640]]",
+      "caption": "Demodex: datos clave y límites",
+      "headings": [
+        "Hallazgo",
+        "Interpretación"
+      ],
+      "rows": [
+        [
+          "D. folliculorum",
+          "Asociado normalmente a folículos pilosos"
+        ],
+        [
+          "D. brevis",
+          "Asociado a glándulas sebáceas"
+        ],
+        [
+          "Longitud adulta",
+          "Entre unos 0,15 y 0,4 mm según la especie"
+        ],
+        [
+          "Detección de ADN, 2014",
+          "19 de 19 adultos mayores de 18 en un subgrupo pequeño"
+        ],
+        [
+          "Problema clínico",
+          "Síntomas, exploración y densidad se valoran conjuntamente"
+        ],
+        [
+          "Fármaco autorizado en EE. UU.",
+          "Colirio de lotilaner para blefaritis por Demodex, no limpieza facial rutinaria"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Los adultos tienen ocho patas cortas cerca del extremo anterior de un cuerpo alargado, adaptado al espacio folicular. Su actividad es principalmente nocturna. Un ácaro gigantesco sobre los poros de una ilustración no representa lo que alguien puede observar en el espejo: la imagen es conceptual."
+    },
+    {
+      "type": "heading",
+      "text": "Qué significa el famoso 100%"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un estudio de Megan Thoemmes y sus colegas publicado en PLOS ONE en 2014 muestra cuánto importa el método. Se identificaron ácaros completos visualmente en el 14% de un grupo de 253 adultos. El análisis molecular detectó ADN de Demodex en los 19 adultos mayores de 18 años de un subgrupo pequeño. No eran muestras ni técnicas intercambiables. [Fuente · journals.plos.org](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0106265)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El resultado indica que la observación visual puede pasar por alto su presencia. No demuestra una prevalencia idéntica en todas las poblaciones, edades o personas del mundo. Detectar material genético tampoco mide síntomas ni establece la necesidad de tratamiento. Todo porcentaje necesita su denominador."
+    },
+    {
+      "type": "heading",
+      "text": "Un genoma reducido y un mito engañoso"
+    },
+    {
+      "type": "paragraph",
+      "text": "En junio de 2022, investigadores de Molecular Biology and Evolution describieron una extensa reducción del genoma de D. folliculorum. Propusieron una transición evolutiva hacia la simbiosis vinculada a su dependencia del ser humano. Es una interpretación biológica, no la prueba de que toda interacción beneficie al huésped. [Fuente · doi.org](https://doi.org/10.1093/molbev/msac125)"
+    },
+    {
+      "type": "paragraph",
+      "text": "También identificaron un ano, cuestionando el relato según el cual estos ácaros acumulan desechos hasta explotar. Esa historia no debe presentarse como explicación médica establecida de la inflamación. La genómica de un organismo no diagnostica el enrojecimiento de un lector."
+    },
+    {
+      "type": "heading",
+      "text": "Cuándo adquiere relevancia clínica"
+    },
+    {
+      "type": "paragraph",
+      "text": "Se observan densidades elevadas en la demodicosis y algunas formas de rosácea. Puede haber enrojecimiento, descamación folicular, picor y sensibilidad, pero no son síntomas específicos. El profesional puede examinar muestras cutáneas al microscopio e interpretarlas junto con la presentación clínica. [Fuente · dermnetnz.org](https://dermnetnz.org/topics/demodex)"
+    },
+    {
+      "type": "subheading",
+      "text": "La enfermedad palpebral es un problema diferente"
+    },
+    {
+      "type": "paragraph",
+      "text": "La blefaritis por Demodex afecta al borde del párpado. Las revisiones describen depósitos cilíndricos, llamados collaretes, en la base de las pestañas, además de irritación y picor. Otras causas siguen siendo posibles. Hallar un ácaro y diagnosticar enfermedad no son equivalentes. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37272680/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La distinción evita minimizar un trastorno ocular tratable porque los ácaros sean comunes. También evita el error contrario: pretender esterilizar una piel sana porque una ampliación resulte inquietante."
+    },
+    {
+      "type": "heading",
+      "text": "Qué demuestra la evidencia terapéutica"
+    },
+    {
+      "type": "paragraph",
+      "text": "La solución oftálmica de lotilaner al 0,25%, comercializada en Estados Unidos como Xdemvy, recibió su autorización estadounidense inicial en 2023 para la blefaritis por Demodex. Su ficha describe dos ensayos aleatorizados, con doble enmascaramiento y control por vehículo, de seis semanas: 833 participantes en total, 415 de ellos con el medicamento activo. Es una indicación ocular concreta, no autorización para aplicar pesticidas alrededor de los ojos. [Fuente · dailymed.nlm.nih.gov](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ccd9e37c-654e-4e84-8c85-6523457df979&type=display)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El ensayo publicado Saturn-2 comparó lotilaner con su vehículo en 412 pacientes mediante resultados definidos, incluidos collaretes y eliminación de ácaros. Una comparación controlada aporta más que fotografías de antes y después, pero no demuestra que las personas asintomáticas se beneficien de una eliminación rutinaria. [Fuente · doi.org](https://doi.org/10.1016/j.ophtha.2023.05.030)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las referencias antiguas que afirmaban que no existía medicación autorizada deben situarse antes de esa decisión regulatoria. Las molestias persistentes de piel o párpados requieren una exploración adecuada. Los aceites esenciales sin diluir y los insecticidas domésticos no sustituyen los medicamentos oftálmicos prescritos."
+    },
+    {
+      "type": "heading",
+      "text": "Comprender la convivencia, no fomentar el rechazo"
+    },
+    {
+      "type": "paragraph",
+      "text": "La colonización habitual y la enfermedad son distintas. Microscopía, genética, exploración clínica y ensayos aleatorizados responden a preguntas diferentes. Juntas permiten conocer una relación antigua con un animal especializado, sin renunciar al tratamiento dirigido cuando resulta necesario."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lee también sobre [la separación de gemelas craneópagas](/articles/abu-dhabi-craniopagus-twins-separation/), [el ensayo pivotal de Neuralink](/articles/neuralink-link-pivotal-trial-approval/) y [el año con un riñón porcino](/articles/molly-falco-pig-kidney-one-year/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · dermnetnz.org",
+      "url": "https://dermnetnz.org/topics/demodex"
+    },
+    {
+      "label": "Fuente · journals.plos.org",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0106265"
+    },
+    {
+      "label": "Fuente · doi.org",
+      "url": "https://doi.org/10.1093/molbev/msac125"
+    },
+    {
+      "label": "Fuente · dailymed.nlm.nih.gov",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ccd9e37c-654e-4e84-8c85-6523457df979&type=display"
+    },
+    {
+      "label": "Fuente · doi.org",
+      "url": "https://doi.org/10.1016/j.ophtha.2023.05.030"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37272680/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Todo el mundo tiene Demodex?",
+      "answer": "Es muy común en adultos, pero una muestra pequeña completamente positiva no demuestra una prevalencia universal."
+    },
+    {
+      "question": "¿Indica falta de higiene?",
+      "answer": "No. Su presencia es un hallazgo biológico habitual que no demuestra por sí solo mala higiene ni enfermedad."
+    },
+    {
+      "question": "¿Causa toda la rosácea?",
+      "answer": "No. Una densidad elevada se asocia con algunas manifestaciones, pero la rosácea es compleja y esa asociación no prueba una causa universal."
+    },
+    {
+      "question": "¿Todo el mundo necesita tratamiento?",
+      "answer": "No. Se trata una enfermedad diagnosticada, no la simple presencia del ácaro. Los síntomas cutáneos o palpebrales persistentes requieren valoración clínica."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

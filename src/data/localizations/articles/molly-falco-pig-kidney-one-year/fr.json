@@ -1,0 +1,234 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/molly-falco-pig-kidney-one-year/",
+  "path": "/fr/articles/molly-falco-pig-kidney-one-year/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-28",
+    "terminologyChecked": true
+  },
+  "title": "Molly Falco franchit un an avec un rein de porc génétiquement modifié",
+  "seoTitle": "Molly Falco : un an sans dialyse avec un rein porcin",
+  "seoTitleAbsolute": true,
+  "description": "Une annonce de novembre 2026 décrit un rein porcin fonctionnel et un an sans dialyse pour Molly Falco. Science, statut expérimental et limites du résultat.",
+  "excerpt": "Une annonce de novembre 2026 décrit un rein porcin fonctionnel et un an sans dialyse pour Molly Falco. Science, statut expérimental et limites du résultat.",
+  "headlineHighlights": {
+    "red": "Molly Falco",
+    "gold": "rein"
+  },
+  "keywords": [
+    "Molly Falco",
+    "rein"
+  ],
+  "searchIntent": "Une annonce de novembre 2026 décrit un rein porcin fonctionnel et un an sans dialyse pour Molly Falco. Science, statut expérimental et limites du résultat.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "image": {
+    "src": "/articles/molly-falco-pig-kidney-one-year.jpg",
+    "alt": "Illustration éditoriale par IA d’une patiente imaginaire avec un porc et un rein conceptuels",
+    "width": 1280,
+    "height": 721
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Molly Falco a franchi un an sans dialyse après avoir reçu un rein de porc génétiquement modifié au Massachusetts General Hospital. Le 23 novembre 2026, Mass General Brigham et eGenesis ont annoncé que le greffon fonctionnait toujours. Cette greffe expérimentale relève de l’accès élargi de la FDA, pas d’un traitement nouvellement autorisé pour tous les patients. [Source · egenesisbio.com](https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’opération date du 22 novembre 2025 ; l’anniversaire était donc le 22 novembre 2026, l’annonce commune le lendemain. Le bilan décrivait Falco comme âgée de 58 ans. Il ne rapporte pas seulement une survie après chirurgie, mais la fonction persistante d’un organe et l’absence de dialyse à un moment défini."
+    },
+    {
+      "type": "heading",
+      "text": "Une année retrouvée dans les gestes ordinaires"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le récit d’eGenesis présente une mère de deux enfants du New Hampshire, ancienne cheffe, atteinte d’une maladie rénale depuis l’enfance. Elle avait commencé la dialyse en 2024, pendant 11 mois avant la greffe. Cuisine, conduite et retrouvailles avec des amis y sont décrites. C’est une expérience personnelle attribuée, pas une mesure standardisée pour tous les receveurs. [Source · egenesisbio.com](https://egenesisbio.com/patient-stories/falco)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[MED28_643]]",
+      "caption": "Le cap franchi : dates, résultats et statut",
+      "headings": [
+        "Point",
+        "Détail vérifié"
+      ],
+      "rows": [
+        [
+          "Greffe",
+          "22 novembre 2025, Massachusetts General Hospital"
+        ],
+        [
+          "Anniversaire",
+          "22 novembre 2026"
+        ],
+        [
+          "Annonce clinique commune",
+          "23 novembre 2026"
+        ],
+        [
+          "Receveuse",
+          "Molly Falco, décrite comme âgée de 58 ans"
+        ],
+        [
+          "Résultat rapporté",
+          "Rein fonctionnel et absence de dialyse après un an"
+        ],
+        [
+          "Cadre",
+          "Accès élargi de la FDA, pas une autorisation commerciale de routine"
+        ],
+        [
+          "Produit",
+          "EGEN-2784 expérimental d’eGenesis"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Le rein EGEN-2784 est un produit expérimental d’eGenesis. Selon l’annonce, Leonardo Riella dirigeait le programme clinique, Tatsuo Kawai et Nahel Elias l’intervention. Cette durée de fonctionnement est importante, sans permettre de prédire le devenir d’une population entière. [Source · egenesisbio.com](https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant)"
+    },
+    {
+      "type": "heading",
+      "text": "Que signifie xénotransplantation ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "La xénotransplantation utilise chez l’humain des cellules, tissus ou organes vivants d’origine animale. La FDA relie son développement à la pénurie d’organes humains. Le rein porcin reste un organe animal rendu plus compatible, pas un rein humain cultivé dans un porc ni un appareil de dialyse. [Source · www.fda.gov](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le défi dépasse la taille et les raccordements chirurgicaux. Reconnaissance immunitaire, inflammation, coagulation et infections influencent le fonctionnement. Modifier certains gènes vise des obstacles précis, sans humaniser entièrement l’animal ni effacer tout risque."
+    },
+    {
+      "type": "heading",
+      "text": "Pourquoi modifier le donneur ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’annonce décrit trois catégories de changements : inactivation de rétrovirus endogènes, suppression de trois antigènes glucidiques associés au rejet rapide et introduction de sept transgènes humains destinés à améliorer la compatibilité. Réduire certains risques ne garantit pas l’impossibilité d’un rejet ou d’une transmission virale. [Source · egenesisbio.com](https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une étude de Nature de 2023 testait un donneur porcin humanisé portant 69 modifications génomiques dans un programme préclinique rénal. Ce travail sur les animaux fonde une stratégie de recherche ; il ne publie pas le suivi d’un an de Falco et ne prédit pas chaque résultat humain. [Source · www.nature.com](https://www.nature.com/articles/s41586-023-06594-4)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce qu’un rein fonctionnel doit accomplir"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un résultat rénal ne se résume pas à produire de l’urine. L’évaluation concerne déchets, eau, électrolytes, état clinique et recours à la dialyse. Une étude de Nature Communications de 2025 analysait l’homéostasie après une greffe porcine antérieure chez l’humain, soulignant l’intérêt de mesures physiologiques coordonnées. [Source · www.nature.com](https://www.nature.com/articles/s41467-025-63153-3)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce receveur n’était pas Falco. De même, un travail de Nature Medicine sur un précédent patient examinait les réponses immunitaires et les stratégies thérapeutiques. Ses analyses tissulaires ne peuvent être attribuées à Falco sans dossier propre publié. [Source · www.nature.com](https://www.nature.com/articles/s41591-025-04053-3)"
+    },
+    {
+      "type": "heading",
+      "text": "Un jalon, pas une courbe de survie définitive"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le partenariat soignant présente ce résultat comme la plus longue fonction soutenue d’un rein porcin génétiquement modifié chez un humain vivant rapportée à cette date. Cette affirmation datée ne promet ni autonomie définitive vis-à-vis de la dialyse ni survie à vie. Le suivi peut modifier le bilan."
+    },
+    {
+      "type": "paragraph",
+      "text": "Un cas publié dans The Lancet en 2026 décrit un autre receveur ayant connu 271 jours sans dialyse après une greffe du 25 janvier 2025. Fonction utile puis perte du greffon peuvent appartenir à la même histoire de recherche. Les cas doivent être comparés sans être fusionnés. [Source · www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S014067362601295X)"
+    },
+    {
+      "type": "subheading",
+      "text": "Survie, fonction et absence de dialyse diffèrent"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un patient peut survivre au retrait d’un greffon. Un rein peut produire de l’urine sans remplacer complètement la dialyse. L’indépendance de dialyse est un résultat essentiel, mais ne démontre pas seule l’absence de complications ou une santé parfaite."
+    },
+    {
+      "type": "heading",
+      "text": "Pourquoi le traitement reste expérimental"
+    },
+    {
+      "type": "paragraph",
+      "text": "Falco a bénéficié de l’accès élargi de la FDA. L’annonce indique aussi une autorisation pour l’essai RESTORE prévu sur 33 patients, dont eGenesis attend le début au premier trimestre 2027. C’est un projet annoncé, pas une étude achevée ni une décision favorable sur l’usage courant. [Source · egenesisbio.com](https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un suivi prolongé et des études systématiques doivent établir bénéfices, rejets, contraintes et événements indésirables. Le développeur constitue une source primaire utile mais possède un intérêt commercial. Aucun article scientifique cité ici n’est présenté comme la publication évaluée par les pairs du suivi annuel de Falco."
+    },
+    {
+      "type": "heading",
+      "text": "La surveillance infectieuse fait partie de la recherche"
+    },
+    {
+      "type": "paragraph",
+      "text": "La FDA souligne les agents connus ou inconnus et la transmission entre espèces. Une revue du journal des CDC de 2024 insiste sur les élevages contrôlés, les tests et la surveillance des receveurs. Modifier des séquences virales connues n’élimine pas tous les autres agents possibles. [Source · www.fda.gov](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation) [Source · wwwnc.cdc.gov](https://wwwnc.cdc.gov/eid/article/30/7/24-0273_article)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Au bilan du 23 novembre, l’information documentée reste un organe durablement fonctionnel et un an sans dialyse dans un cadre expérimental. La suite dépendra d’une évaluation clinique transparente et prolongée."
+    },
+    {
+      "type": "paragraph",
+      "text": "À lire aussi : [l’essai pivot de Neuralink](/articles/neuralink-link-pivotal-trial-approval/), [la séparation de jumelles à Abu Dhabi](/articles/abu-dhabi-craniopagus-twins-separation/) et [la science de Demodex](/articles/demodex-face-mites-science/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · egenesisbio.com",
+      "url": "https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant"
+    },
+    {
+      "label": "Source · egenesisbio.com",
+      "url": "https://egenesisbio.com/patient-stories/falco"
+    },
+    {
+      "label": "Source · www.nature.com",
+      "url": "https://www.nature.com/articles/s41586-023-06594-4"
+    },
+    {
+      "label": "Source · www.nature.com",
+      "url": "https://www.nature.com/articles/s41591-025-04053-3"
+    },
+    {
+      "label": "Source · www.nature.com",
+      "url": "https://www.nature.com/articles/s41467-025-63153-3"
+    },
+    {
+      "label": "Source · www.sciencedirect.com",
+      "url": "https://www.sciencedirect.com/science/article/pii/S014067362601295X"
+    },
+    {
+      "label": "Source · www.fda.gov",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/xenotransplantation"
+    },
+    {
+      "label": "Source · wwwnc.cdc.gov",
+      "url": "https://wwwnc.cdc.gov/eid/article/30/7/24-0273_article"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Qui est la patiente ayant atteint un an avec un rein porcin ?",
+      "answer": "Molly Falco a reçu EGEN-2784 au Massachusetts General Hospital le 22 novembre 2025, selon l’annonce clinique commune."
+    },
+    {
+      "question": "Le rein fonctionnait-il toujours à l’anniversaire ?",
+      "answer": "Oui. Le bilan du 23 novembre 2026 rapportait un greffon fonctionnel et un an sans dialyse. Il ne garantit pas une durée future illimitée."
+    },
+    {
+      "question": "Le rein porcin est-il devenu un traitement standard autorisé ?",
+      "answer": "Non. L’organe expérimental a été utilisé dans le cadre de l’accès élargi de la FDA, distinct d’une autorisation commerciale de routine."
+    },
+    {
+      "question": "Les modifications éliminent-elles tout risque ?",
+      "answer": "Non. Elles visent certains risques immunitaires et viraux. Évaluation immunologique, immunosuppression et surveillance infectieuse restent essentielles."
+    }
+  ],
+  "readingTimeMinutes": 6
+}

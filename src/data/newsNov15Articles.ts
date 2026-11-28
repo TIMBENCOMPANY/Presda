@@ -1,6 +1,439 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "640",
+    "slug": "demodex-face-mites-science",
+    "title": "Demodex: The Microscopic Mites Living on Your Face",
+    "seoTitle": "Demodex Face Mites: Biology, Myths and Medical Evidence",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Demodex mites commonly inhabit human skin. Explore their biology, what studies actually show and when their presence becomes a clinical concern.",
+    "excerpt": "Demodex mites commonly inhabit human skin. Explore their biology, what studies actually show and when their presence becomes a clinical concern.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-11-28",
+    "lastUpdated": "2026-11-28",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/demodex-face-mites-science.jpg",
+    "coverAlt": "AI editorial illustration of a face with an imagined enlarged mite, not microscopy",
+    "headlineHighlights": {
+      "red": "Demodex",
+      "gold": "Mites"
+    },
+    "tags": [
+      "Demodex",
+      "Skin biology",
+      "Microbiology"
+    ],
+    "content": [
+      "Demodex mites are microscopic inhabitants of human hair follicles and oil glands. Finding them on adult skin is common and usually unremarkable. Their presence alone is not a diagnosis, an explanation for every rash or evidence that a person is unclean. The science is more interesting than the frightening close-ups suggest. [DermNet: Demodex, biology and clinical assessment](https://dermnetnz.org/topics/demodex)",
+      "The face is a habitat rather than a sterile surface. Alongside bacteria and other organisms, these small arachnids occupy places that ordinary vision cannot inspect. Understanding that ecosystem means separating three questions: are mites present, are they unusually abundant, and are they contributing to symptoms?",
+      "## Two species share the human face",
+      "Demodex folliculorum is associated with small hair follicles, including those around eyelashes. Demodex brevis lives deeper in sebaceous glands connected to follicles. Adult lengths vary by species: DermNet gives approximately 0.3 to 0.4 millimetres for D. folliculorum and 0.15 to 0.2 millimetres for D. brevis. They are arachnids, not insects. [DermNet: Demodex, biology and clinical assessment](https://dermnetnz.org/topics/demodex)",
+      "[[MED28_640]]",
+      "Adults have eight short legs near an elongated body’s front. The anatomy suits a narrow follicular environment. Activity is mainly nocturnal, but an illustrated animal crawling across a huge landscape of pores should not be confused with what a person can actually see in a mirror. The supplied hero is a conceptual reconstruction.",
+      "## What does the often-quoted 100% statistic mean?",
+      "A 2014 PLOS ONE study by Megan Thoemmes and colleagues illustrates how methods change the answer. Intact mites were visually identified in 14% of adult samples in a larger group of 253. Molecular testing detected Demodex DNA in all 19 adults over 18 examined in a smaller subgroup. Those are different samples and detection methods, not interchangeable population estimates. [Thoemmes and colleagues, PLOS ONE, August 2014: prevalence and molecular detection](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0106265)",
+      "The finding suggests visual inspection can miss mites that are present. It does not prove that exactly 100% of every population, every age group or every individual worldwide carries the same number. Detecting genetic material also does not measure symptoms or establish a need for treatment. A memorable percentage needs its denominator.",
+      "## A tiny genome and a misleading myth",
+      "In June 2022, researchers publishing in Molecular Biology and Evolution described extensive genome reduction in D. folliculorum. They proposed that long dependence on a human host might represent an evolutionary transition toward symbiosis. That is an interpretation of biological evidence, not proof that every interaction benefits the host or that the mite can never participate in disease. [Smith and colleagues, Molecular Biology and Evolution, June 2022: follicular mite genome](https://doi.org/10.1093/molbev/msac125)",
+      "The research also challenged the familiar claim that these mites have no anus and store waste until they burst. The authors identified an anus. The dramatic bursting-waste story should not be used as an established explanation for inflamed skin. Genome research describes an organism; it does not independently diagnose a reader’s redness.",
+      "## When a normal resident becomes clinically relevant",
+      "Higher mite densities are observed in demodicosis and some forms of rosacea. Redness, rough follicular scale, itching and sensitivity can occur, but such symptoms are not specific to mites. A clinician may examine skin samples or follicular material under a microscope and interpret the result alongside the presentation. [DermNet: Demodex, biology and clinical assessment](https://dermnetnz.org/topics/demodex)",
+      "### Eyelid disease is a distinct clinical problem",
+      "Demodex blepharitis concerns inflammation of the eyelid margin. Reviews describe characteristic cylindrical deposits, or collarettes, around lash bases, as well as irritation and itching. Other causes of eyelid discomfort remain possible. The presence of a mite on a lash and a clinical diagnosis should not be treated as the same thing. [Rhee and colleagues, 2023: comprehensive review of Demodex blepharitis](https://pubmed.ncbi.nlm.nih.gov/37272680/)",
+      "This distinction matters because a general story about harmless facial residents can otherwise obscure a treatable eye condition. It also prevents the opposite mistake: assuming that normal skin must be sterilized because a microscopic organism has an alarming appearance.",
+      "## What treatment evidence actually shows",
+      "Lotilaner ophthalmic solution 0.25%, marketed in the United States as Xdemvy, received initial US approval in 2023 for Demodex blepharitis. The prescribing information describes two randomized, double-masked, vehicle-controlled six-week studies involving 833 participants in total, including 415 given the active drug. This is evidence for a defined eye indication, not permission to use any pesticide or facial product around the eyes. [DailyMed: Xdemvy prescribing information and controlled trial results](https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ccd9e37c-654e-4e84-8c85-6523457df979&type=display)",
+      "The published Saturn-2 trial compared lotilaner with its vehicle in 412 patients. It evaluated specified outcomes including collarettes and mite eradication. Controlled comparisons can test a treatment more reliably than before-and-after photographs, but an approved indication still has boundaries. Study findings do not establish that symptom-free people benefit from routine mite elimination. [Gaddie and colleagues, Ophthalmology, 2023: randomized Saturn-2 trial](https://doi.org/10.1016/j.ophtha.2023.05.030)",
+      "Descriptions of older treatments on reference websites should also be read in their publication context. An early review saying no approved medicine existed can become outdated after regulatory approval. Persistent eyelid irritation or facial inflammation deserves an appropriate examination rather than a diagnosis inferred from a social-media image. Undiluted essential oils and household insecticides are not substitutes for prescribed eye medicines.",
+      "## The lesson is coexistence, not disgust",
+      "The most useful story about Demodex is the distinction between ordinary colonization and disease. Microscopy, genetic methods, clinical examinations and randomized trials answer different questions. Combining them carefully reveals a long-standing relationship between humans and a remarkably specialized animal, while leaving space for targeted care when symptoms require it.",
+      "For more on how medical evidence develops, read our coverage of [cranial twin separation](/articles/abu-dhabi-craniopagus-twins-separation/), [Neuralink’s pivotal trial](/articles/neuralink-link-pivotal-trial-approval/) and [the one-year pig-kidney milestone](/articles/molly-falco-pig-kidney-one-year/)."
+    ],
+    "references": [
+      {
+        "name": "DermNet: Demodex, biology and clinical assessment",
+        "url": "https://dermnetnz.org/topics/demodex"
+      },
+      {
+        "name": "Thoemmes and colleagues, PLOS ONE, August 2014: prevalence and molecular detection",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0106265"
+      },
+      {
+        "name": "Smith and colleagues, Molecular Biology and Evolution, June 2022: follicular mite genome",
+        "url": "https://doi.org/10.1093/molbev/msac125"
+      },
+      {
+        "name": "DailyMed: Xdemvy prescribing information and controlled trial results",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/fda/fdaDrugXsl.cfm?setid=ccd9e37c-654e-4e84-8c85-6523457df979&type=display"
+      },
+      {
+        "name": "Gaddie and colleagues, Ophthalmology, 2023: randomized Saturn-2 trial",
+        "url": "https://doi.org/10.1016/j.ophtha.2023.05.030"
+      },
+      {
+        "name": "Rhee and colleagues, 2023: comprehensive review of Demodex blepharitis",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37272680/"
+      }
+    ],
+    "relatedSlugs": [
+      "abu-dhabi-craniopagus-twins-separation",
+      "neuralink-link-pivotal-trial-approval",
+      "molly-falco-pig-kidney-one-year"
+    ],
+    "faq": [
+      {
+        "question": "Does everyone have Demodex?",
+        "answer": "They are very common in adults, but a small study detecting DNA in every adult tested does not establish a universal population rate."
+      },
+      {
+        "question": "Are face mites a sign of poor hygiene?",
+        "answer": "Their presence is a normal biological finding and does not by itself establish poor hygiene or disease."
+      },
+      {
+        "question": "Do Demodex cause every case of rosacea?",
+        "answer": "No. Higher mite densities are associated with some presentations, but rosacea is complex and association alone does not establish one universal cause."
+      },
+      {
+        "question": "Should everyone use a mite treatment?",
+        "answer": "No. Treatment concerns diagnosed disease, not the routine presence of mites. Persistent skin or eyelid symptoms need clinical assessment."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "641",
+    "slug": "abu-dhabi-craniopagus-twins-separation",
+    "title": "Abu Dhabi Surgeons Separate Twins Joined at the Head",
+    "seoTitle": "Abu Dhabi Twin Separation: The Science Behind the Surgery",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Mercy and Goodness were separated at Sheikh Khalifa Medical City. Explore the verified announcements, complex anatomy, staged surgery and recovery.",
+    "excerpt": "Mercy and Goodness were separated at Sheikh Khalifa Medical City. Explore the verified announcements, complex anatomy, staged surgery and recovery.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-11-28",
+    "lastUpdated": "2026-11-28",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/abu-dhabi-craniopagus-twins-separation.jpg",
+    "coverAlt": "AI editorial illustration of imagined twins with adults, not a patient photograph",
+    "headlineHighlights": {
+      "red": "Abu Dhabi",
+      "gold": "Twins"
+    },
+    "tags": [
+      "Craniopagus twins",
+      "Neurosurgery",
+      "Abu Dhabi"
+    ],
+    "content": [
+      "Surgeons at SEHA Sheikh Khalifa Medical City in Abu Dhabi successfully separated Mercy and Goodness, Nigerian twins joined at the head, according to the official announcement published on June 5, 2026. The case brought together local and international specialists with the charity Gemini Untwined. Its importance lies in the coordinated clinical work behind the outcome, not in a promise that every similar case can be treated in the same way. [Abu Dhabi Media Office, June 5, 2026: PureHealth and SKMC announcement](https://www.mediaoffice.abudhabi/en/health/purehealth-performs-gccs-first-separation-of-craniopagus-twins-procedure-in-abu-dhabi/)",
+      "The girls had craniopagus anatomy, involving joined skulls and complex connections around the brain and its blood vessels. Separation means creating two viable, protected systems where anatomy had developed together. It is not simply dividing a visible bridge of skin.",
+      "## What the hospital and charity confirm",
+      "The official account identifies PureHealth’s SEHA hospital as the site of treatment and Professor Noor Ul Owase Jeelani, founder of Gemini Untwined and a Great Ormond Street Hospital consultant paediatric neurosurgeon, as the surgical leader. It describes four operations and more than 60 clinicians from the UAE, UK, Brazil and Nigeria. [Abu Dhabi Media Office, June 5, 2026: PureHealth and SKMC announcement](https://www.mediaoffice.abudhabi/en/health/purehealth-performs-gccs-first-separation-of-craniopagus-twins-procedure-in-abu-dhabi/)",
+      "[[MED28_641]]",
+      "Gemini Untwined’s own case page confirms the hospital, the international partnership and successful separation. It reports that the final operation lasted 12 hours and describes the girls as recovered and preparing to return to Nigeria. Those are statements from the treating partnership, not an independent neurological examination by this publication. [Gemini Untwined: Mercy and Goodness case account](https://www.geminiuntwined.org/all-case-studies/mercy-and-goodness)",
+      "## Why some precise details need qualification",
+      "The public primary records do not agree on every number. The June 5 official announcement calls the twins 15 months old and describes four operations over six months. The charity’s account gives an age of 19 months at surgery and a staged period of four months. These differences are not resolved by simply selecting the more dramatic figure. [Abu Dhabi Media Office, June 5, 2026: PureHealth and SKMC announcement](https://www.mediaoffice.abudhabi/en/health/purehealth-performs-gccs-first-separation-of-craniopagus-twins-procedure-in-abu-dhabi/) [Gemini Untwined: Mercy and Goodness case account](https://www.geminiuntwined.org/all-case-studies/mercy-and-goodness)",
+      "For that reason, this report does not assign a settled age at separation or a single exact treatment duration. June 5, 2026 is the announcement date, not a verified date of the final operation. Neither an undated recovery claim nor an illustrative image establishes their clinical condition on November 28.",
+      "## What craniopagus means",
+      "A 2020 review in the American Journal of Neuroradiology describes craniopagus as a rare form of conjoined twinning at the head. The authors cite an estimated occurrence around one in 2.5 million live births. That is a literature estimate for a rare condition, not a measured annual rate in Abu Dhabi or Nigeria. Anatomy varies considerably between pairs. [AJNR, 2020: preoperative evaluation, anatomy and surgical management](https://pmc.ncbi.nlm.nih.gov/articles/PMC7342745/)",
+      "### Blood drainage can be as important as bone",
+      "The dural venous sinuses are channels that drain blood from the brain. If twins share important drainage structures, changing the circulation can affect both children. Imaging must show how arteries, veins, brain tissue, skull and protective membranes relate before a surgical plan can be individualized. A generic scan or diagram cannot substitute for that assessment.",
+      "The clinical literature describes risks including hemorrhage, venous blockage, brain injury and problems with cerebrospinal fluid circulation. The presence and degree of shared tissue determine what may be feasible. A successful case does not mean that every pair has separable anatomy or the same balance of risks.",
+      "## Why surgeons may work in stages",
+      "Staged approaches can allow circulation and soft tissues to adapt between operations. The 2020 radiology review explains how gradual changes in venous connections may encourage alternative drainage pathways. Recovery intervals and repeated assessment matter because surgery changes the physiology that the next stage must address. [AJNR, 2020: preoperative evaluation, anatomy and surgical management](https://pmc.ncbi.nlm.nih.gov/articles/PMC7342745/)",
+      "A 2016 systematic review examined reported separation attempts from 1995 to 2015. It defined success as both twins surviving to postoperative day 30, not normal lifelong development. Vertical orientation was associated with better outcomes in that small historical collection; multistage surgery showed a trend rather than a statistically established universal benefit. The review is not an individual prognosis for Mercy and Goodness. [Harvey and colleagues, 2016: systematic review of craniopagus separation](https://pubmed.ncbi.nlm.nih.gov/27348650/)",
+      "## Imaging, models and reconstruction",
+      "The Abu Dhabi announcement describes advanced imaging, shared virtual planning and three-dimensional models, with custom 3D-printed titanium grafts used for skull reconstruction. These tools supported a surgical team’s decisions. They do not mean an algorithm independently performed the separation or proved that the procedure was risk-free. [Abu Dhabi Media Office, June 5, 2026: PureHealth and SKMC announcement](https://www.mediaoffice.abudhabi/en/health/purehealth-performs-gccs-first-separation-of-craniopagus-twins-procedure-in-abu-dhabi/)",
+      "Published experience elsewhere provides useful context. A 2019 New England Journal of Medicine report detailed multidisciplinary separation using computer-assisted modeling and individualized vascular planning. A 2022 reconstructive surgery report from India emphasized soft-tissue coverage and close coordination. These are separate cases that explain the field, not additional clinical records of the Nigerian twins. [New England Journal of Medicine, 2019: multidisciplinary craniopagus separation](https://www.nejm.org/doi/full/10.1056/NEJMoa1805132) [Peer-reviewed reconstructive surgery account, 2022: Indian craniopagus separation](https://pmc.ncbi.nlm.nih.gov/articles/PMC9015846/)",
+      "## Recovery continues after separation",
+      "The official June account described ongoing rehabilitation for motor skills and independent movement. The charity later reported recovery sufficient to prepare for home. A responsible account attributes those updates and distinguishes them from detailed, standardized long-term developmental testing. It does not invent school attendance, walking milestones or future independence.",
+      "A published 2025 five-year follow-up of another craniopagus case examined hydrocephalus and changes in venous circulation after separation. It illustrates why follow-up can remain scientifically important years after an operation. It does not show that Mercy or Goodness developed those complications. Different patients must not be merged into one clinical story. [Peer-reviewed five-year follow-up, 2025: hydrocephalus and venous rearrangement](https://www.sciencedirect.com/science/article/pii/S0028377025000906)",
+      "## A medical achievement with clearly bounded evidence",
+      "The confirmed core is substantial: the twins were separated at an identified hospital by a multinational team, and the treating organizations reported recovery. The care behind that result includes planning, surgery, anaesthesia, nursing and rehabilitation. Recognizing this work does not require unverified claims of the fastest operation, a guaranteed cure or a precise timeline unsupported by consistent records.",
+      "Explore related science in our reports on [Neuralink’s pivotal investigation](/articles/neuralink-link-pivotal-trial-approval/), [a year of pig-kidney function](/articles/molly-falco-pig-kidney-one-year/) and [the microscopic biology of Demodex](/articles/demodex-face-mites-science/)."
+    ],
+    "references": [
+      {
+        "name": "Abu Dhabi Media Office, June 5, 2026: PureHealth and SKMC announcement",
+        "url": "https://www.mediaoffice.abudhabi/en/health/purehealth-performs-gccs-first-separation-of-craniopagus-twins-procedure-in-abu-dhabi/"
+      },
+      {
+        "name": "Gemini Untwined: Mercy and Goodness case account",
+        "url": "https://www.geminiuntwined.org/all-case-studies/mercy-and-goodness"
+      },
+      {
+        "name": "AJNR, 2020: preoperative evaluation, anatomy and surgical management",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7342745/"
+      },
+      {
+        "name": "Harvey and colleagues, 2016: systematic review of craniopagus separation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27348650/"
+      },
+      {
+        "name": "New England Journal of Medicine, 2019: multidisciplinary craniopagus separation",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1805132"
+      },
+      {
+        "name": "Peer-reviewed reconstructive surgery account, 2022: Indian craniopagus separation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9015846/"
+      },
+      {
+        "name": "Peer-reviewed five-year follow-up, 2025: hydrocephalus and venous rearrangement",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0028377025000906"
+      }
+    ],
+    "relatedSlugs": [
+      "neuralink-link-pivotal-trial-approval",
+      "molly-falco-pig-kidney-one-year",
+      "demodex-face-mites-science"
+    ],
+    "faq": [
+      {
+        "question": "Where were Mercy and Goodness separated?",
+        "answer": "The primary accounts identify SEHA Sheikh Khalifa Medical City in Abu Dhabi, working with PureHealth and Gemini Untwined."
+      },
+      {
+        "question": "Did the operation happen on June 5, 2026?",
+        "answer": "June 5 is the verified date of the official public announcement. The records reviewed do not establish it as the date of the final operation."
+      },
+      {
+        "question": "What makes craniopagus separation difficult?",
+        "answer": "Shared skull structures and complex brain blood vessels can make separation dangerous. Each pair needs individual imaging, planning and assessment."
+      },
+      {
+        "question": "Does successful separation guarantee normal development?",
+        "answer": "No. Surgical survival and separation are different from long-term neurological and developmental outcomes, which require follow-up."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "642",
+    "slug": "neuralink-link-pivotal-trial-approval",
+    "title": "Neuralink Announces FDA Clearance for LINK Pivotal Brain-Implant Trial",
+    "seoTitle": "Neuralink’s LINK Pivotal Trial: What FDA Clearance Means",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Neuralink announced permission for its LINK trial on November 25, 2026. Explore the ALS study, brain-interface science and limits of the approval.",
+    "excerpt": "Neuralink announced permission for its LINK trial on November 25, 2026. Explore the ALS study, brain-interface science and limits of the approval.",
+    "category": "Science",
+    "schemaType": "NewsArticle",
+    "date": "2026-11-28",
+    "lastUpdated": "2026-11-28",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/neuralink-link-pivotal-trial-approval.jpg",
+    "coverAlt": "AI editorial illustration of Elon Musk beside a conceptual brain implant, not a surgical image",
+    "headlineHighlights": {
+      "red": "Neuralink",
+      "gold": "LINK"
+    },
+    "tags": [
+      "Neuralink",
+      "Brain-computer interfaces",
+      "Clinical trials"
+    ],
+    "content": [
+      "Neuralink announced on November 25, 2026 that the US Food and Drug Administration had authorized the launch of its LINK Pivotal Study. The proposed investigation concerns people with severe paralysis due to amyotrophic lateral sclerosis, or ALS. It is a step in clinical development, not approval to sell a brain implant as a routine treatment. [Neuralink, November 25, 2026: LINK pivotal study announcement](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)",
+      "The distinction is central to the story. For someone unable to operate an ordinary computer, reliable control of a cursor can mean communicating, studying or managing everyday tasks with less assistance. Whether an implanted system delivers that benefit safely and consistently is precisely what a clinical investigation must establish.",
+      "## What Neuralink actually announced",
+      "The company says LINK will assess safety and effectiveness, including digital-device control, functional outcomes and longer-term reliability across multiple clinical sites. It describes the study as the first US pivotal trial for an implantable brain-computer interface. That priority claim is the company’s description, not an independently established comparison of every competing protocol. [Neuralink, November 25, 2026: LINK pivotal study announcement](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)",
+      "[[MED28_642]]",
+      "Neuralink also says more than 30 people implanted in earlier feasibility studies in the United States, Canada and United Kingdom have contributed thousands of hours of use. These are company-reported aggregate experience figures. They are not the number enrolled in LINK, a published success rate or completed results from the new pivotal study.",
+      "## Permission to test is not permission to market",
+      "The FDA’s investigational device framework allows qualifying studies to collect safety and effectiveness evidence. The agency’s approval-process guidance explicitly distinguishes research from commercialization and restricts promotion or misrepresentation of investigational devices. A pivotal study is designed to support a consequential assessment; its name does not guarantee a positive outcome or a later marketing decision. [FDA: investigational device exemption approval process](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process)",
+      "### What can be checked publicly",
+      "The specific November 25 clearance is reported in Neuralink’s primary announcement. The FDA’s own guidance explains the regulatory framework but does not publish this company’s authorization letter. Its FAQ states that regulations restrict disclosure of investigational-device information. An absence of a public FDA press release should not be presented either as proof of commercial approval or as proof the study is unauthorized. [FDA: questions about investigational device exemptions and disclosure](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/faqs-about-investigational-device-exemption)",
+      "The trial website continues to identify Neuralink devices as investigational. Joining a patient registry is an expression of interest, not confirmation of eligibility, a promised operation or a guaranteed clinical benefit. Exact inclusion criteria and consent requirements belong to the research protocol and study team. [Neuralink: device-control trial information and investigational status](https://neuralink.com/trials/device-control/)",
+      "## How a brain-computer interface works",
+      "The basic idea is to record neural activity associated with an intended action, then translate selected patterns into commands for an external device. The computer learns a relationship between recorded signals and a task. This bypasses part of the ordinary movement pathway; it does not mean a person’s underlying neurological disease has been cured.",
+      "In an April 12, 2024 technical update, Neuralink described its N1 implant as using 1,024 electrodes across 64 flexible threads, inserted with its R1 surgical robot. Electronics process the recordings and transmit information wirelessly to an application, which translates signals into actions such as cursor movement. Those figures describe the device in that dated account, not an independently verified final LINK protocol specification. [Neuralink, April 12, 2024: PRIME study and implant architecture](https://neuralink.com/updates/prime-study-progress-update/)",
+      "The same update placed the first human implantation in January 2024. Therefore, the latest announcement is not the start of all human testing. Earlier feasibility work and a later pivotal investigation answer related but different questions: can the approach work in a small experience base, and can its safety and useful performance be assessed more systematically?",
+      "## Device control and speech are different research programs",
+      "LINK’s announcement emphasizes digital-device control in severe ALS-related paralysis. Neuralink separately describes speech-restoration research for people with severe communication impairment. A speech demonstration should not be silently substituted for LINK’s objectives, eligibility or outcomes. The speech program also remains investigational. [Neuralink: speech-restoration research, separate from device control](https://neuralink.com/trials/speech-restoration/)",
+      "The broader field predates this announcement. A 2023 Nature paper by Francis Willett and colleagues reported speech decoding in a participant with ALS using another research system. It demonstrates the scientific relevance of neural decoding, but its results cannot be credited to Neuralink or transferred to LINK as if the devices and participants were interchangeable. [Willett and colleagues, Nature, August 2023: independent speech neuroprosthesis study](https://www.nature.com/articles/s41586-023-06377-x)",
+      "## What meaningful results would need to show",
+      "A compelling video can demonstrate a task on one occasion. Clinical evidence needs a fuller denominator: how many participants were assessed, how consistently the system worked, what assistance or calibration was required, and which complications or losses of function occurred. The new study’s future reporting will need to make benefits and harms interpretable together.",
+      "Long-term reliability also matters. A useful interface must remain workable beyond a laboratory session and fit a person’s life, including maintenance, training and follow-up. Because the public announcement is not a complete protocol or results paper, this article does not invent an enrollment target, an error-rate threshold, a completion date or a complication rate for LINK.",
+      "## The next milestone is evidence",
+      "As of November 28, 2026, the verified development is Neuralink’s announcement of authorization for the pivotal investigation. It is reasonable to recognize the importance of a more advanced study while withholding conclusions that only its results can support. Trial participants are research partners, not proof that an experimental implant is already a universally available therapy.",
+      "Read also our coverage of [experimental pig-kidney transplantation](/articles/molly-falco-pig-kidney-one-year/), [the separation of craniopagus twins](/articles/abu-dhabi-craniopagus-twins-separation/) and [the medical evidence on Demodex](/articles/demodex-face-mites-science/)."
+    ],
+    "references": [
+      {
+        "name": "Neuralink, November 25, 2026: LINK pivotal study announcement",
+        "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
+      },
+      {
+        "name": "Neuralink: device-control trial information and investigational status",
+        "url": "https://neuralink.com/trials/device-control/"
+      },
+      {
+        "name": "FDA: investigational device exemption approval process",
+        "url": "https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process"
+      },
+      {
+        "name": "Neuralink, April 12, 2024: PRIME study and implant architecture",
+        "url": "https://neuralink.com/updates/prime-study-progress-update/"
+      },
+      {
+        "name": "Willett and colleagues, Nature, August 2023: independent speech neuroprosthesis study",
+        "url": "https://www.nature.com/articles/s41586-023-06377-x"
+      },
+      {
+        "name": "FDA: questions about investigational device exemptions and disclosure",
+        "url": "https://www.fda.gov/medical-devices/investigational-device-exemption-ide/faqs-about-investigational-device-exemption"
+      },
+      {
+        "name": "Neuralink: speech-restoration research, separate from device control",
+        "url": "https://neuralink.com/trials/speech-restoration/"
+      }
+    ],
+    "relatedSlugs": [
+      "molly-falco-pig-kidney-one-year",
+      "abu-dhabi-craniopagus-twins-separation",
+      "demodex-face-mites-science"
+    ],
+    "faq": [
+      {
+        "question": "Has the FDA approved Neuralink as a treatment?",
+        "answer": "No. Neuralink announced authorization to conduct the LINK pivotal study. Its devices remain investigational; study permission is distinct from marketing approval."
+      },
+      {
+        "question": "Who is LINK intended to study?",
+        "answer": "The November 25 announcement identifies people with severe paralysis due to ALS. Detailed eligibility must be checked with the study team."
+      },
+      {
+        "question": "Is this Neuralink’s first human implant?",
+        "answer": "No. Neuralink reported its first human implantation in January 2024 within the earlier PRIME feasibility program."
+      },
+      {
+        "question": "Does the implant read every private thought?",
+        "answer": "The described assistive system decodes trained neural signals for intended tasks. Evidence for device control does not establish unrestricted access to every thought."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "643",
+    "slug": "molly-falco-pig-kidney-one-year",
+    "title": "Molly Falco Reaches One Year With a Gene-Edited Pig Kidney",
+    "seoTitle": "Molly Falco’s Pig Kidney: A Year Without Dialysis",
+    "seoTitleAbsolute": true,
+    "metaDescription": "A November 2026 update reports a functioning pig kidney and a year off dialysis for Molly Falco. The experimental milestone, science and limits explained.",
+    "excerpt": "A November 2026 update reports a functioning pig kidney and a year off dialysis for Molly Falco. The experimental milestone, science and limits explained.",
+    "category": "Science",
+    "schemaType": "NewsArticle",
+    "date": "2026-11-28",
+    "lastUpdated": "2026-11-28",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/molly-falco-pig-kidney-one-year.jpg",
+    "coverAlt": "AI editorial illustration of an imagined patient with conceptual pig and kidney insets",
+    "headlineHighlights": {
+      "red": "Molly Falco",
+      "gold": "Pig Kidney"
+    },
+    "tags": [
+      "Xenotransplantation",
+      "Molly Falco",
+      "Kidney research"
+    ],
+    "content": [
+      "Molly Falco has reached a year without dialysis after receiving a genetically engineered pig kidney at Massachusetts General Hospital. In a joint update on November 23, 2026, Mass General Brigham and eGenesis reported that the transplanted organ continued to function. The achievement concerns an experimental transplant under FDA expanded access, not a newly approved treatment available to everyone with kidney failure. [eGenesis and Mass General Brigham, November 23, 2026: one-year clinical update](https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant)",
+      "The operation took place on November 22, 2025. The anniversary therefore fell on November 22, 2026, with the joint announcement the following day. The update described Falco as 58. These dates matter: the news is not simply that someone survived after surgery, but that a specific graft was reported to be working and supporting dialysis independence at a defined follow-up point.",
+      "## A year measured in ordinary activities",
+      "eGenesis’ patient account describes Falco as a New Hampshire mother of two and former chef who had lived with a kidney condition since childhood. She began dialysis in 2024 and spent 11 months on treatment before transplantation. The account describes a return to cooking, driving and seeing friends. Those details are attributed patient experience, not standardized measurements of every recipient’s quality of life. [eGenesis: Molly Falco patient account and November 22 anniversary](https://egenesisbio.com/patient-stories/falco)",
+      "[[MED28_643]]",
+      "The kidney was EGEN-2784, an investigational organ supplied by eGenesis. The hospital’s clinical program was led by Leonardo Riella, with Tatsuo Kawai and Nahel Elias leading the surgery, according to the joint release. The first reported year of sustained function is an important observation, but one person’s course cannot establish how a larger population will fare. [eGenesis and Mass General Brigham, November 23, 2026: one-year clinical update](https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant)",
+      "## What xenotransplantation means",
+      "Xenotransplantation uses living cells, tissues or organs from a nonhuman animal in a human recipient. The FDA identifies the shortage of human organs as a major reason for the field’s development. A donor pig kidney is an animal organ engineered for greater compatibility, not a human kidney grown inside a pig and not a mechanical dialysis device. [FDA: xenotransplantation and infection concerns](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation)",
+      "The scientific challenge is more demanding than matching size or surgical connections. Immune recognition, inflammation, blood clotting and infection can all affect whether an organ continues to work. Changing selected genes addresses particular biological barriers; it does not turn the entire animal into a human or erase every risk.",
+      "## Why the donor was genetically modified",
+      "The joint announcement describes three classes of modifications in the donor platform: inactivation of endogenous retroviruses, removal of three glycan antigens associated with rapid rejection, and insertion of seven human transgenes intended to improve immune and physiological compatibility. The stated purpose is to reduce selected risks, not guarantee that rejection or viral transmission is impossible. [eGenesis and Mass General Brigham, November 23, 2026: one-year clinical update](https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant)",
+      "A 2023 Nature study tested a humanized porcine donor carrying 69 genomic edits in a preclinical kidney-transplant program. It is foundational work on donor design and animal-to-animal testing, not a published one-year clinical outcome for Falco. Preclinical durability can support a rationale for human studies without predicting each human recipient’s result. [Anand and colleagues, Nature, 2023: design and testing of a humanized porcine donor](https://www.nature.com/articles/s41586-023-06594-4)",
+      "## What a functioning kidney must do",
+      "A meaningful renal outcome goes beyond producing urine. Researchers assess the handling of waste, water and electrolytes, together with the recipient’s clinical condition and need for dialysis. A 2025 Nature Communications study examined physiological homeostasis after an earlier living-human pig-kidney transplant. It showed why coordinated physiological measurements matter when the donor organ comes from another species. [Nature Communications, September 26, 2025: physiological homeostasis in an earlier recipient](https://www.nature.com/articles/s41467-025-63153-3)",
+      "That earlier recipient is not Falco. Likewise, a Nature Medicine immune-profiling study of a previous recipient investigated immune responses and treatment strategies. Its detailed tissue findings are evidence about that patient and the field’s mechanisms, not laboratory results that can be assigned to Falco without her own published record. [Nature Medicine: immune profiling in an earlier living pig-kidney recipient](https://www.nature.com/articles/s41591-025-04053-3)",
+      "## One year is a milestone, not a final survival curve",
+      "The treating partnership describes Falco’s result as the longest sustained functioning gene-edited pig kidney in a living human reported at that update. This is a dated clinical claim from the hospital and developer. It should not be converted into a promise of permanent dialysis freedom or an estimate of lifetime survival. Future monitoring may change the account.",
+      "A 2026 Lancet case report describes a different recipient whose pig kidney provided 271 days of dialysis independence after a January 25, 2025 transplant. Such cases show that meaningful function and subsequent loss of a graft can coexist in the same research history. Their outcomes must be compared carefully rather than blended into a single escalating success story. [The Lancet, 2026: porcine kidney as a bridge to human transplantation, 271-day case](https://www.sciencedirect.com/science/article/pii/S014067362601295X)",
+      "### Survival, graft function and dialysis independence differ",
+      "A patient can be alive after a graft is removed. A transplanted kidney can make some urine without fully replacing dialysis. A report of dialysis independence adds an important clinical outcome, but still does not by itself establish every aspect of health or the absence of complications. Precise language protects patients’ experiences from misleading simplification.",
+      "## Why the treatment remains experimental",
+      "Falco’s transplant took place under the FDA’s expanded access pathway. The joint update also says eGenesis has permission for a planned 33-patient RESTORE trial and expects to begin that registrational investigation in the first quarter of 2027. That is a company-reported future plan, not a trial already completed or a positive regulatory decision on routine use. [eGenesis and Mass General Brigham, November 23, 2026: one-year clinical update](https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant)",
+      "Longer follow-up and systematic studies must characterize benefits, rejection, treatment burdens and adverse events across more people. Developer announcements are useful primary records of an announced milestone, but also come from an organization with a commercial interest. The peer-reviewed papers cited here provide context; none is presented as a peer-reviewed publication of Falco’s one-year outcome.",
+      "## Infection surveillance is part of the science",
+      "The FDA warns about recognized and unrecognized infectious agents and potential cross-species transmission. A 2024 CDC journal review explains the importance of screened source herds, appropriate tests and monitoring recipients. Editing known viral sequences does not eliminate the possibility of other pathogens or remove the need for surveillance. [FDA: xenotransplantation and infection concerns](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation) [CDC Emerging Infectious Diseases, July 2024: infectious diseases and clinical xenotransplantation](https://wwwnc.cdc.gov/eid/article/30/7/24-0273_article)",
+      "As of the November 23 update, the documented news is an unusually durable functioning organ and a year without dialysis for one participant in experimental medicine. The next question is not whether hope is justified, but how that hope performs under transparent, sustained clinical assessment.",
+      "Read also [Neuralink’s new pivotal study](/articles/neuralink-link-pivotal-trial-approval/), [Abu Dhabi’s craniopagus separation](/articles/abu-dhabi-craniopagus-twins-separation/) and [the science of Demodex](/articles/demodex-face-mites-science/)."
+    ],
+    "references": [
+      {
+        "name": "eGenesis and Mass General Brigham, November 23, 2026: one-year clinical update",
+        "url": "https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant"
+      },
+      {
+        "name": "eGenesis: Molly Falco patient account and November 22 anniversary",
+        "url": "https://egenesisbio.com/patient-stories/falco"
+      },
+      {
+        "name": "Anand and colleagues, Nature, 2023: design and testing of a humanized porcine donor",
+        "url": "https://www.nature.com/articles/s41586-023-06594-4"
+      },
+      {
+        "name": "Nature Medicine: immune profiling in an earlier living pig-kidney recipient",
+        "url": "https://www.nature.com/articles/s41591-025-04053-3"
+      },
+      {
+        "name": "Nature Communications, September 26, 2025: physiological homeostasis in an earlier recipient",
+        "url": "https://www.nature.com/articles/s41467-025-63153-3"
+      },
+      {
+        "name": "The Lancet, 2026: porcine kidney as a bridge to human transplantation, 271-day case",
+        "url": "https://www.sciencedirect.com/science/article/pii/S014067362601295X"
+      },
+      {
+        "name": "FDA: xenotransplantation and infection concerns",
+        "url": "https://www.fda.gov/vaccines-blood-biologics/xenotransplantation"
+      },
+      {
+        "name": "CDC Emerging Infectious Diseases, July 2024: infectious diseases and clinical xenotransplantation",
+        "url": "https://wwwnc.cdc.gov/eid/article/30/7/24-0273_article"
+      }
+    ],
+    "relatedSlugs": [
+      "neuralink-link-pivotal-trial-approval",
+      "abu-dhabi-craniopagus-twins-separation",
+      "demodex-face-mites-science"
+    ],
+    "faq": [
+      {
+        "question": "Who is the woman who reached a year with a pig kidney?",
+        "answer": "Molly Falco received an investigational EGEN-2784 kidney at Massachusetts General Hospital on November 22, 2025, according to the joint clinical announcement."
+      },
+      {
+        "question": "Was the kidney still functioning at the anniversary?",
+        "answer": "Yes. The November 23, 2026 update reported continued graft function and dialysis independence after one year. It does not establish an unlimited future duration."
+      },
+      {
+        "question": "Is a pig kidney now an approved standard treatment?",
+        "answer": "No. Falco received the investigational organ under FDA expanded access. That authorization is different from routine marketing approval."
+      },
+      {
+        "question": "Does gene editing remove every rejection or infection risk?",
+        "answer": "No. Edits aim to reduce selected compatibility and viral risks. Immunological assessment, immunosuppression and infection surveillance remain essential."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
     "id": "635",
     "slug": "china-scientist-billboards-public-recognition",
     "title": "How Chinese Billboards Are Putting Scientists in the Spotlight",
