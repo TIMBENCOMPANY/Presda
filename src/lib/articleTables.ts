@@ -8,6 +8,169 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[WORLD28_635]]": {
+    "caption": "What the 2026 reporting actually establishes",
+    "headers": [
+      "Date or place",
+      "Documented evidence"
+    ],
+    "rows": [
+      [
+        "August 7, Shanxian, Shandong",
+        "A Qian Xuesen public-interest poster occupies a mall advertising position"
+      ],
+      [
+        "August 14",
+        "Mall representative describes a locally prepared initiative"
+      ],
+      [
+        "August 17, Hailar and Feixi",
+        "The Paper reports additional scientist displays"
+      ],
+      [
+        "Nationwide policy",
+        "The cited reporting does not establish an order replacing all commercial advertising"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[WORLD28_636]]": {
+    "caption": "Cleaning within a wider educational approach",
+    "headers": [
+      "Practice",
+      "Educational purpose",
+      "Important distinction"
+    ],
+    "rows": [
+      [
+        "Shared cleaning",
+        "Care for spaces used by others",
+        "Not simply punishment or a saving on labor"
+      ],
+      [
+        "Rotating responsibilities",
+        "Experience contributing and coordinating",
+        "Not permanent jobs assigned by status"
+      ],
+      [
+        "Class discussion",
+        "Agree how to improve common life",
+        "Tokkatsu includes more than cleaning"
+      ],
+      [
+        "Teacher participation",
+        "Guidance, reflection and recognition",
+        "Student involvement does not remove adult responsibility"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[WORLD28_637]]": {
+    "caption": "The system behind the melody",
+    "headers": [
+      "Element",
+      "What it does",
+      "What it does not prove"
+    ],
+    "rows": [
+      [
+        "Für Elise",
+        "A familiar arrival signal associated with Beethoven",
+        "Not the only tune used"
+      ],
+      [
+        "Maiden’s Prayer",
+        "Another standard melody, by Bądarzewska-Baranowska",
+        "Not a Beethoven composition"
+      ],
+      [
+        "Scheduled collection",
+        "Coordinates residents and sanitation crews",
+        "Not the same timetable in every locality"
+      ],
+      [
+        "Sorting and designated bags",
+        "Support waste management, including Taipei’s volume-based fee",
+        "Music alone does not explain recycling results"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[WORLD28_638]]": {
+    "caption": "A dated record, not a live installation count",
+    "headers": [
+      "Period",
+      "Evidence",
+      "Scope"
+    ],
+    "rows": [
+      [
+        "July 2014",
+        "International reports describe Istanbul recycling feeders",
+        "Historical reporting"
+      ],
+      [
+        "2019",
+        "Beyoğlu records six installation points",
+        "One district’s annual report"
+      ],
+      [
+        "March 2022",
+        "Yalova announces more machines",
+        "A separate municipality outside Istanbul"
+      ],
+      [
+        "Current TA-301 listing",
+        "Manufacturer specifies a 30 kg food hopper",
+        "One model’s storage capacity, not food produced from plastic"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[WORLD28_639]]": {
+    "caption": "What the free-fare policy covers",
+    "headers": [
+      "Journey or traveler",
+      "General position"
+    ],
+    "rows": [
+      [
+        "Domestic public buses and tram",
+        "No standard fare"
+      ],
+      [
+        "Domestic rail, second class",
+        "No standard fare"
+      ],
+      [
+        "Domestic rail, first class",
+        "Paid tickets or subscriptions remain"
+      ],
+      [
+        "Residents and visitors",
+        "Nationality or tourist status does not exclude a traveler from the domestic offer"
+      ],
+      [
+        "Cross-border journey",
+        "Check the applicable ticket for paid segments; the whole international trip is not automatically free"
+      ],
+      [
+        "Taxis and unrelated private services",
+        "Not made free by the public-transport reform"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[ADVOCATES28_630]]": {
     "caption": "From public recognition to institutional advocacy",
     "headers": [

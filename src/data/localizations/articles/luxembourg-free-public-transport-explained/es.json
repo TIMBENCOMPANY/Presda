@@ -1,0 +1,250 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/luxembourg-free-public-transport-explained/",
+  "path": "/es/articles/luxembourg-free-public-transport-explained/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-28",
+    "terminologyChecked": true
+  },
+  "title": "Luxemburgo: el país que hizo gratuito el transporte público",
+  "seoTitle": "Transporte público gratis en Luxemburgo: cómo funciona",
+  "seoTitleAbsolute": true,
+  "description": "Luxemburgo eliminó las tarifas interiores ordinarias en 2020. Beneficiarios, excepciones, financiación y cifras verificadas de uso del transporte.",
+  "excerpt": "Luxemburgo eliminó las tarifas interiores ordinarias en 2020. Beneficiarios, excepciones, financiación y cifras verificadas de uso del transporte.",
+  "headlineHighlights": {
+    "red": "Luxemburgo",
+    "gold": "transporte público"
+  },
+  "keywords": [
+    "Luxemburgo",
+    "transporte público"
+  ],
+  "searchIntent": "Luxemburgo eliminó las tarifas interiores ordinarias en 2020. Beneficiarios, excepciones, financiación y cifras verificadas de uso del transporte.",
+  "category": "World",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "image": {
+    "src": "/articles/luxembourg-free-public-transport-explained.jpg",
+    "alt": "Ilustración editorial con IA de un tranvía y pasajeros imaginarios en un entorno inspirado en Luxemburgo",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Luxemburgo hizo gratuito el transporte público interior ordinario en 2020: autobuses, tranvía y trenes de segunda clase para residentes y visitantes. Se convirtió en una experiencia nacional reconocible, aunque primera clase ferroviaria y tarifas transfronterizas aplicables no desaparecieron. [Fuente · luxembourg.public.lu](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [Fuente · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El atractivo es inmediato: un viaje corto ya no exige decidir si merece otro billete. Pero gratis para el pasajero no significa sin costes. Vehículos, personal, infraestructura y mantenimiento siguen necesitando financiación y una oferta útil."
+    },
+    {
+      "type": "heading",
+      "text": "El lanzamiento y las dos fechas habituales"
+    },
+    {
+      "type": "paragraph",
+      "text": "El portal nacional y la información contemporánea de la Comisión Europea identifican el 29 de febrero de 2020 como primer día sin tarifas ordinarias. Algunos balances gubernamentales citan el 1 de marzo. Ambos remiten al mismo fin de semana; el 29 también está documentado por la prensa de aquel día. [Fuente · luxembourg.public.lu](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [Fuente · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en) [Fuente · today.rtl.lu](https://today.rtl.lu/news/luxembourg/everything-you-need-to-know-about-free-public-transport-1476746)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[WORLD28_639]]",
+      "caption": "Qué cubre la gratuidad",
+      "headings": [
+        "Trayecto o viajero",
+        "Regla general"
+      ],
+      "rows": [
+        [
+          "Autobuses públicos y tranvía interiores",
+          "Sin tarifa ordinaria"
+        ],
+        [
+          "Tren interior de segunda clase",
+          "Sin tarifa ordinaria"
+        ],
+        [
+          "Tren interior de primera clase",
+          "Siguen existiendo billetes o abonos pagados"
+        ],
+        [
+          "Residentes y visitantes",
+          "La oferta interior no se limita a residentes"
+        ],
+        [
+          "Trayecto transfronterizo",
+          "Comprobar billetes de segmentos pagados; el viaje internacional no es automáticamente gratuito"
+        ],
+        [
+          "Taxis y servicios privados distintos",
+          "La reforma no los convierte en gratuitos"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "No fue una jornada promocional ni una oferta para un grupo reducido. Cambió el sistema interior ordinario de un país, conservando excepciones definidas."
+    },
+    {
+      "type": "subheading",
+      "text": "Quién puede beneficiarse"
+    },
+    {
+      "type": "paragraph",
+      "text": "El portal nacional incluye expresamente turistas y residentes. La oferta interior ordinaria no depende de ciudadanía o tarjeta de residencia local. Esa apertura explica parte del interés internacional. [Fuente · luxembourg.public.lu](https://luxembourg.public.lu/en/living/mobility/public-transport.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cambiar entre autobús, tranvía y tren de segunda clase no genera otra decisión tarifaria interior. No garantiza, sin embargo, una conexión conveniente a cualquier hora. Precio y calidad son cuestiones distintas."
+    },
+    {
+      "type": "heading",
+      "text": "Qué sigue necesitando billete"
+    },
+    {
+      "type": "paragraph",
+      "text": "La primera clase ferroviaria sigue siendo pagada. La reforma no significa acceso gratuito a cualquier asiento, servicio de transporte o viaje internacional. Tampoco vuelve gratuitos taxis y prestaciones privadas diferentes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Los desplazamientos transfronterizos requieren atención. Muchos trabajadores llegan de Francia, Bélgica y Alemania. Un tramo interior gratuito no elimina automáticamente el precio del extranjero. La información oficial orienta hacia conexiones y billetes correspondientes. [Fuente · luxembourg.public.lu](https://luxembourg.public.lu/en/living/mobility/cross-border-mobility.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "Comprobar las categorías pagadas actuales"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Administración de Transporte Público registra cambios desde el 1 de enero de 2026 para RegioZone y abonos de primera clase. Esas categorías coexisten con la red interior gratuita. Un consejo antiguo sobre billetes no permanece vigente para siempre. [Fuente · www.mobiliteit.lu](https://www.mobiliteit.lu/en/tickets-page/harmonisation-and-digitalisation-of-cross-border-and-1st-class-tickets/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La pregunta práctica es qué segmentos y servicios están cubiertos. Entender la política general no sustituye comprobar una ruta internacional concreta."
+    },
+    {
+      "type": "heading",
+      "text": "Por qué eliminar las tarifas"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Comisión Europea citó congestión, contaminación y apoyo a personas con menos ingresos entre los motivos. Son objetivos relacionados, pero diferentes. Abaratar un desplazamiento necesario puede ayudar a un hogar sin convencer automáticamente a un conductor de abandonar el coche. [Fuente · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
+    },
+    {
+      "type": "paragraph",
+      "text": "También desaparece una pequeña fricción: escoger el billete interior ordinario antes de un viaje improvisado. El visitante puede acercarse con más facilidad a una red desconocida y el usuario habitual deja de pagar ese gasto repetido directamente."
+    },
+    {
+      "type": "subheading",
+      "text": "Gratuito para el viajero no significa sin financiación"
+    },
+    {
+      "type": "paragraph",
+      "text": "Al comienzo, RTL informó de unos 41 millones EUR de ingresos anuales por billetes a los que se renunciaba. Es una cifra histórica de recaudación, no todo el coste de la red ni la factura actual. Llamarla precio completo de la gratuidad sería engañoso. [Fuente · today.rtl.lu](https://today.rtl.lu/news/luxembourg/everything-you-need-to-know-about-free-public-transport-1476746)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La cuestión económica es dónde se pagan los costes y qué servicio se obtiene. Siguen haciendo falta presupuestos operativos e inversión. El valor no se lee únicamente en el precio del billete."
+    },
+    {
+      "type": "heading",
+      "text": "Qué muestran las cifras"
+    },
+    {
+      "type": "paragraph",
+      "text": "El comunicado gubernamental de julio de 2026 registra 31,4 millones de viajes ferroviarios y 35,2 millones en tranvía en 2025. Son usos, incluidos desplazamientos repetidos, no personas distintas. No prueban el efecto aislado de las tarifas. [Fuente · gouvernement.lu](https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/21-backes-securite-tp.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El balance de cinco años ya señalaba el papel de las ampliaciones del tranvía. La pandemia llegó casi inmediatamente después de la reforma y complica comparaciones simples. Alcance de red y condiciones de movilidad también cuentan. [Fuente · gouvernement.lu](https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/02-fevrier/28-bilan-transport-gratuit.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "Más viajes no equivale a tantos coches menos"
+    },
+    {
+      "type": "paragraph",
+      "text": "El aumento puede incluir desplazamientos antes hechos andando, viajes más frecuentes o conexiones nuevas. Demostrar una reducción del coche exige conocer elecciones, no solo sumar pasajeros. La ambición ambiental no es un ahorro de emisiones medido."
+    },
+    {
+      "type": "paragraph",
+      "text": "Capacidad, fiabilidad y acceso importan. Una oferta gratuita mal adaptada al horario laboral puede no sustituir el coche; una conexión mejor puede atraer incluso antes de considerar el precio."
+    },
+    {
+      "type": "heading",
+      "text": "La dimensión regional"
+    },
+    {
+      "type": "paragraph",
+      "text": "La información oficial describe conexiones vecinas y presión en algunas rutas de trabajadores. La movilidad no acaba en la frontera política. La reforma nacional opera dentro de un sistema regional más amplio. [Fuente · luxembourg.public.lu](https://luxembourg.public.lu/en/living/mobility/cross-border-mobility.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La experiencia supera así una curiosidad turística. Organiza movimiento de residentes, visitantes y empleados que pueden vivir fuera. Sencillez interior y complejidad internacional coexisten."
+    },
+    {
+      "type": "heading",
+      "text": "Una idea sostenida por servicio continuo"
+    },
+    {
+      "type": "paragraph",
+      "text": "La portada es una ilustración editorial con IA de un tranvía, pasajeros y entorno imaginarios. No fotografía una parada verificada ni acredita una ruta. Los documentos sostienen política y cifras."
+    },
+    {
+      "type": "paragraph",
+      "text": "Luxemburgo demuestra que un país puede eliminar tarifas interiores ordinarias sin borrar las exigencias prácticas del transporte. El precio no resuelve por sí solo la congestión: financiación, acceso, calidad y prioridades deben examinarse juntos."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · luxembourg.public.lu",
+      "url": "https://luxembourg.public.lu/en/living/mobility/public-transport.html"
+    },
+    {
+      "label": "Fuente · urban-mobility-observatory.transport.ec.europa.eu",
+      "url": "https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en"
+    },
+    {
+      "label": "Fuente · gouvernement.lu",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/02-fevrier/28-bilan-transport-gratuit.html"
+    },
+    {
+      "label": "Fuente · gouvernement.lu",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/21-backes-securite-tp.html"
+    },
+    {
+      "label": "Fuente · www.mobiliteit.lu",
+      "url": "https://www.mobiliteit.lu/en/tickets-page/harmonisation-and-digitalisation-of-cross-border-and-1st-class-tickets/"
+    },
+    {
+      "label": "Fuente · luxembourg.public.lu",
+      "url": "https://luxembourg.public.lu/en/living/mobility/cross-border-mobility.html"
+    },
+    {
+      "label": "Fuente · today.rtl.lu",
+      "url": "https://today.rtl.lu/news/luxembourg/everything-you-need-to-know-about-free-public-transport-1476746"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Es gratis para turistas?",
+      "answer": "Sí. La oferta interior ordinaria incluye visitantes y residentes. Primera clase ferroviaria y tarifas transfronterizas aplicables siguen siendo excepciones."
+    },
+    {
+      "question": "¿Cuándo empezó?",
+      "answer": "El portal nacional y la información europea contemporánea identifican el 29 de febrero de 2020 como primer día sin tarifas ordinarias. Algunos balances citan el 1 de marzo."
+    },
+    {
+      "question": "¿Es automáticamente gratis viajar desde países vecinos?",
+      "answer": "No. La política interior no elimina automáticamente el precio de todo el trayecto internacional. Hay que comprobar ruta y billete aplicable."
+    },
+    {
+      "question": "¿La gratuidad causó por sí sola el aumento de viajeros?",
+      "answer": "No está establecido. Ampliaciones, capacidad, servicios y pandemia también afectan a las comparaciones."
+    }
+  ],
+  "readingTimeMinutes": 6
+}

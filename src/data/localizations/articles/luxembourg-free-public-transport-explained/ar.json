@@ -1,0 +1,250 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/luxembourg-free-public-transport-explained/",
+  "path": "/ar/articles/luxembourg-free-public-transport-explained/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-28",
+    "terminologyChecked": true
+  },
+  "title": "لوكسمبورغ: البلد الذي جعل النقل العام مجانياً",
+  "seoTitle": "النقل العام المجاني في لوكسمبورغ: كيف يعمل؟",
+  "seoTitleAbsolute": true,
+  "description": "ألغت لوكسمبورغ رسوم النقل الداخلي العادي في 2020. من يستفيد، وما الاستثناءات، وكيف يُموَّل النظام، وماذا تظهر أرقام الاستخدام الموثقة؟",
+  "excerpt": "ألغت لوكسمبورغ رسوم النقل الداخلي العادي في 2020. من يستفيد، وما الاستثناءات، وكيف يُموَّل النظام، وماذا تظهر أرقام الاستخدام الموثقة؟",
+  "headlineHighlights": {
+    "red": "لوكسمبورغ",
+    "gold": "النقل العام"
+  },
+  "keywords": [
+    "لوكسمبورغ",
+    "النقل العام"
+  ],
+  "searchIntent": "ألغت لوكسمبورغ رسوم النقل الداخلي العادي في 2020. من يستفيد، وما الاستثناءات، وكيف يُموَّل النظام، وماذا تظهر أرقام الاستخدام الموثقة؟",
+  "category": "World",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "image": {
+    "src": "/articles/luxembourg-free-public-transport-explained.jpg",
+    "alt": "رسم تحريري بالذكاء الاصطناعي لترام وركاب متخيلين في مكان مستوحى من لوكسمبورغ",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "جعلت لوكسمبورغ النقل العام الداخلي العادي مجانياً في 2020، فصار المقيمون والزوار يستخدمون الحافلات والترام وقطارات الدرجة الثانية بلا أجرة عادية. لكن الدرجة الأولى والرسوم العابرة للحدود التي تنطبق على الرحلات لم تختف ببساطة. [المصدر · luxembourg.public.lu](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [المصدر · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
+    },
+    {
+      "type": "paragraph",
+      "text": "الجاذبية واضحة: لا يحتاج الراكب إلى موازنة كل رحلة قصيرة بثمن تذكرة جديدة. ومع ذلك لا تعني المجانية غياب الكلفة، إذ تبقى المركبات والموظفون والبنية والصيانة بحاجة إلى تمويل وخدمة تلبي الاحتياجات."
+    },
+    {
+      "type": "heading",
+      "text": "يوم الانطلاق والتاريخان المتداولان"
+    },
+    {
+      "type": "paragraph",
+      "text": "تحدد البوابة الوطنية والتغطية الأوروبية المعاصرة 29 فبراير 2020 يوماً لتوقف الأجور العادية. وتشير بعض بيانات الذكرى الحكومية إلى 1 مارس. يتعلق التاريخان بعطلة إطلاق واحدة، مع توثيق 29 فبراير أيضاً في صحافة اليوم الأول. [المصدر · luxembourg.public.lu](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [المصدر · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en) [المصدر · today.rtl.lu](https://today.rtl.lu/news/luxembourg/everything-you-need-to-know-about-free-public-transport-1476746)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[WORLD28_639]]",
+      "caption": "ما الذي تغطيه المجانية؟",
+      "headings": [
+        "الرحلة أو الراكب",
+        "القاعدة العامة"
+      ],
+      "rows": [
+        [
+          "الحافلات العامة والترام داخلياً",
+          "لا أجرة عادية"
+        ],
+        [
+          "القطار الداخلي بالدرجة الثانية",
+          "لا أجرة عادية"
+        ],
+        [
+          "القطار الداخلي بالدرجة الأولى",
+          "تبقى التذاكر أو الاشتراكات مدفوعة"
+        ],
+        [
+          "المقيمون والزوار",
+          "العرض الداخلي لا يقتصر على المقيمين"
+        ],
+        [
+          "الرحلات العابرة للحدود",
+          "يجب التحقق من تذاكر الأجزاء المدفوعة؛ لا مجانية دولية تلقائية"
+        ],
+        [
+          "التاكسي والخدمات الخاصة المنفصلة",
+          "لا تجعلها إصلاحات النقل العام مجانية"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "لم تكن المبادرة يوماً ترويجياً أو عرضاً لفئة ضيقة. غيرت النظام الداخلي العادي على مستوى الدولة، مع إبقاء استثناءات محددة."
+    },
+    {
+      "type": "subheading",
+      "text": "من يستفيد؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تشمل المعلومات الوطنية السياح والمقيمين صراحة. فلا تعتمد الاستفادة من العرض الداخلي العادي على الجنسية أو بطاقة إقامة محلية. هذا الانفتاح جزء مما جذب الاهتمام الدولي. [المصدر · luxembourg.public.lu](https://luxembourg.public.lu/en/living/mobility/public-transport.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ولا يخلق الانتقال بين حافلة وترام وقطار بالدرجة الثانية قرار أجرة داخلية جديدة. لكنه لا يضمن ارتباطاً مناسباً في كل ساعة؛ فالسعر وجودة الخدمة مسألتان مختلفتان."
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي يبقى مدفوعاً؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تظل الدرجة الأولى في القطارات مدفوعة. لا تعني السياسة مجانية كل مقعد وكل خدمة نقل وكل رحلة دولية، ولا تجعل التاكسي والخدمات الخاصة المنفصلة بلا ثمن."
+    },
+    {
+      "type": "paragraph",
+      "text": "تحتاج الرحلات العابرة للحدود إلى انتباه. يأتي عمال كثيرون من فرنسا وبلجيكا وألمانيا، ولا تلغي مجانية الجزء الداخلي تلقائياً أجرة الجزء الأجنبي. توجه المعلومات الرسمية إلى الروابط والتذاكر المناسبة. [المصدر · luxembourg.public.lu](https://luxembourg.public.lu/en/living/mobility/cross-border-mobility.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "التحقق الحالي مهم للفئات المدفوعة"
+    },
+    {
+      "type": "paragraph",
+      "text": "توثق إدارة النقل العام تغييرات في 1 يناير 2026 تخص حافلات RegioZone العابرة للحدود واشتراكات الدرجة الأولى. تتعايش هذه الفئات المدفوعة مع الشبكة الداخلية المجانية، ولا تبقى نصيحة تذاكر قديمة صحيحة إلى الأبد. [المصدر · www.mobiliteit.lu](https://www.mobiliteit.lu/en/tickets-page/harmonisation-and-digitalisation-of-cross-border-and-1st-class-tickets/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "السؤال العملي لأي مسار هو تحديد أجزائه وخدماته المشمولة، لا الاكتفاء بعنوان عن بلد النقل المجاني. فهم السياسة لا يغني عن فحص تذكرة رحلة دولية بعينها."
+    },
+    {
+      "type": "heading",
+      "text": "لماذا ألغيت الأجور؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "يضع التقرير الأوروبي خفض الازدحام وتلوث الهواء ودعم ذوي الدخل المحدود ضمن الدوافع. هذه أهداف مترابطة لكنها مختلفة. قد يساعد تخفيف كلفة رحلة ضرورية أسرة، من دون أن يدفع سائقاً إلى ترك السيارة تلقائياً. [المصدر · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
+    },
+    {
+      "type": "paragraph",
+      "text": "كما يلغي الدفع نقطة احتكاك صغيرة. لا يحتاج الزائر إلى اختيار تذكرة داخلية عادية قبل رحلة مفاجئة، ويتحول إنفاق متكرر للمستخدم المنتظم إلى خدمة تمول بترتيبات أخرى."
+    },
+    {
+      "type": "subheading",
+      "text": "مجاني للراكب وليس بلا تمويل"
+    },
+    {
+      "type": "paragraph",
+      "text": "ذكرت RTL عند الإطلاق نحو 41 مليون يورو من دخل التذاكر السنوي المتروك. هذا رقم تاريخي للإيراد آنذاك، لا كلفة تشغيل الشبكة كلها أو فاتورتها الحالية. تسميته ثمن المجانية الكامل ستكون مضللة. [المصدر · today.rtl.lu](https://today.rtl.lu/news/luxembourg/everything-you-need-to-know-about-free-public-transport-1476746)"
+    },
+    {
+      "type": "paragraph",
+      "text": "السؤال الاقتصادي الأوسع هو أين تدفع التكاليف وما الخدمة المقدمة مقابلها. يحتاج النظام إلى ميزانيات تشغيل واستثمار، ولا تقاس قيمته بسعر التذكرة وحده."
+    },
+    {
+      "type": "heading",
+      "text": "ماذا تظهر أرقام الاستخدام؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "يسجل بيان حكومي في يوليو 2026 نحو 31.4 مليون رحلة بالقطارات و35.2 مليون رحلة بالترام في 2025. تشمل هذه الاستخدامات رحلات متكررة، ولا تعني العدد نفسه من الأفراد المختلفين، كما لا تعزل أثر الأجرة وحدها. [المصدر · gouvernement.lu](https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/21-backes-securite-tp.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "أوضح تقييم السنوات الخمس دور توسعات الترام أيضاً. وجاءت الجائحة بعد الإصلاح مباشرة تقريباً، مما يعقد المقارنة البسيطة بين ما قبله وما بعده. يجب إبقاء امتداد الشبكة وظروف السفر في التفسير. [المصدر · gouvernement.lu](https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/02-fevrier/28-bilan-transport-gratuit.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "زيادة الركوب ليست مساوية لانخفاض السيارات"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد تشمل الزيادة انتقالاً من المشي أو رحلات أكثر أو استخدام وصلة جديدة. إثبات تراجع الاعتماد على السيارات يحتاج إلى بيانات عن الاختيارات، لا إلى مجموع ركاب أكبر فقط. والطموح البيئي ليس رقماً مقاساً لانخفاض الانبعاثات."
+    },
+    {
+      "type": "paragraph",
+      "text": "لذلك تهم السعة والاعتمادية والوصول. قد لا تستبدل خدمة مجانية سيارتك إذا لم تناسب ساعات العمل، بينما قد تجعل وصلة أفضل النقل جذاباً قبل النظر إلى السعر."
+    },
+    {
+      "type": "heading",
+      "text": "البعد العابر للحدود"
+    },
+    {
+      "type": "paragraph",
+      "text": "تصف معلومات لوكسمبورغ الرسمية أهمية الاتصال بالمناطق المجاورة والضغط على بعض خطوط العاملين. لا تنتهي مشكلة الحركة عند الحدود السياسية، ولذلك يعمل الإصلاح الوطني داخل نظام إقليمي أوسع. [المصدر · luxembourg.public.lu](https://luxembourg.public.lu/en/living/mobility/cross-border-mobility.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يتجاوز المثال طرافة سياحية. إنه تنظيم الحركة للمقيمين والزوار والعاملين الذين قد يعيشون خارج البلد. تتعايش سهولة الداخل مع تعقيد السفر الدولي."
+    },
+    {
+      "type": "heading",
+      "text": "فكرة تعتمد على استمرار الخدمة"
+    },
+    {
+      "type": "paragraph",
+      "text": "الغلاف رسم تحريري بالذكاء الاصطناعي لترام وركاب وموقع متخيل. لا يوثق محطة أو يثبت أن مساراً معيناً يخدم المكان المصور. تقوم السياسة والأرقام على المصادر، لا على الصورة."
+    },
+    {
+      "type": "paragraph",
+      "text": "يبين المثال إمكان إلغاء الأجور الداخلية العادية مع استمرار عمل النقل العملي. لا يحل السعر وحده الازدحام، بل ينبغي النظر إلى التمويل والوصول والجودة والأولويات العامة مع التمييز بين ركوب مجاني ونظام بلا كلفة."
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · luxembourg.public.lu",
+      "url": "https://luxembourg.public.lu/en/living/mobility/public-transport.html"
+    },
+    {
+      "label": "المصدر · urban-mobility-observatory.transport.ec.europa.eu",
+      "url": "https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en"
+    },
+    {
+      "label": "المصدر · gouvernement.lu",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2025/02-fevrier/28-bilan-transport-gratuit.html"
+    },
+    {
+      "label": "المصدر · gouvernement.lu",
+      "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/21-backes-securite-tp.html"
+    },
+    {
+      "label": "المصدر · www.mobiliteit.lu",
+      "url": "https://www.mobiliteit.lu/en/tickets-page/harmonisation-and-digitalisation-of-cross-border-and-1st-class-tickets/"
+    },
+    {
+      "label": "المصدر · luxembourg.public.lu",
+      "url": "https://luxembourg.public.lu/en/living/mobility/cross-border-mobility.html"
+    },
+    {
+      "label": "المصدر · today.rtl.lu",
+      "url": "https://today.rtl.lu/news/luxembourg/everything-you-need-to-know-about-free-public-transport-1476746"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل النقل العام مجاني للسياح في لوكسمبورغ؟",
+      "answer": "نعم، يشمل العرض الداخلي العادي الزوار والمقيمين، مع استثناء الدرجة الأولى في القطار والرسوم العابرة للحدود التي تنطبق على الرحلة."
+    },
+    {
+      "question": "متى بدأت المجانية؟",
+      "answer": "تحدد البوابة الوطنية والتقرير الأوروبي المعاصر 29 فبراير 2020 أول يوم لتوقف الأجور العادية، بينما تشير بعض بيانات الذكرى إلى 1 مارس."
+    },
+    {
+      "question": "هل الرحلة من دولة مجاورة مجانية تلقائياً؟",
+      "answer": "لا. لا تلغي السياسة الداخلية تلقائياً كلفة الرحلة الدولية كلها. يجب التحقق من المسار والتذكرة المطلوبة."
+    },
+    {
+      "question": "هل سببت المجانية وحدها زيادة الاستخدام؟",
+      "answer": "لا تثبت المصادر ذلك. تؤثر توسعات الشبكة والسعة والخدمات والجائحة أيضاً في المقارنة عبر السنوات."
+    }
+  ],
+  "readingTimeMinutes": 5
+}
