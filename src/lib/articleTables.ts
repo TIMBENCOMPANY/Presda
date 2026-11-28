@@ -8,6 +8,201 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[ADVOCATES28_630]]": {
+    "caption": "From public recognition to institutional advocacy",
+    "headers": [
+      "Date",
+      "Documented milestone"
+    ],
+    "rows": [
+      [
+        "May 2014",
+        "Graduates from Brown University"
+      ],
+      [
+        "July 2014",
+        "Becomes a UN Women Goodwill Ambassador"
+      ],
+      [
+        "September 20, 2014",
+        "Speaks at the HeForShe special event in New York"
+      ],
+      [
+        "January 2015",
+        "Helps launch IMPACT 10x10x10 at Davos"
+      ],
+      [
+        "September 20, 2016",
+        "Addresses HeForShe’s second anniversary"
+      ],
+      [
+        "October 10, 2016",
+        "Visits Malawi with UN Women"
+      ]
+    ],
+    "minWidthClass": "min-w-0",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ADVOCATES28_631]]": {
+    "caption": "Pestana CR7: operating hotels and a separate planned opening",
+    "headers": [
+      "City",
+      "Opening or target year",
+      "Status on November 28, 2026"
+    ],
+    "rows": [
+      [
+        "Funchal",
+        "2016",
+        "Operating"
+      ],
+      [
+        "Lisbon",
+        "2016",
+        "Operating"
+      ],
+      [
+        "Madrid",
+        "2021",
+        "Operating"
+      ],
+      [
+        "New York",
+        "2021",
+        "Operating"
+      ],
+      [
+        "Marrakech",
+        "2022 soft opening",
+        "Operating"
+      ],
+      [
+        "Paris, Austerlitz",
+        "2027 target",
+        "Planned, not open"
+      ]
+    ],
+    "minWidthClass": "min-w-0",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ADVOCATES28_632]]": {
+    "caption": "A humanitarian chronology with distinct institutions",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1988",
+        "Establishes the Jackie Chan Charitable Foundation"
+      ],
+      [
+        "April 2004",
+        "Appointed UNICEF Goodwill Ambassador during Cambodia visit"
+      ],
+      [
+        "2004",
+        "Establishes the Dragon’s Heart Foundation"
+      ],
+      [
+        "June 2008",
+        "Visits Timor-Leste to promote martial arts for peace"
+      ],
+      [
+        "July 2012",
+        "Myanmar mission highlights child-trafficking prevention"
+      ],
+      [
+        "2016",
+        "Receives an honorary Oscar for his cinema career"
+      ]
+    ],
+    "minWidthClass": "min-w-0",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ADVOCATES28_633]]": {
+    "caption": "Career and advocacy: the key dates",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "November 30, 2000",
+        "Wins Miss World in London"
+      ],
+      [
+        "2006",
+        "Begins working with UNICEF"
+      ],
+      [
+        "2010",
+        "Becomes a UNICEF national ambassador in India"
+      ],
+      [
+        "2015",
+        "Quantico brings a leading role on US television"
+      ],
+      [
+        "December 2016",
+        "Joins UNICEF’s global goodwill ambassador team"
+      ],
+      [
+        "May 2018",
+        "Visits Rohingya refugee children in Bangladesh"
+      ],
+      [
+        "May 2019",
+        "Visits refugee children in Ethiopia"
+      ],
+      [
+        "August 2022",
+        "UNICEF documents a visit to displaced families in Poland"
+      ]
+    ],
+    "minWidthClass": "min-w-0",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ADVOCATES28_634]]": {
+    "caption": "An investing career across different vehicles",
+    "headers": [
+      "Period",
+      "Documented development"
+    ],
+    "rows": [
+      [
+        "Early 2010s",
+        "A-Grade partnership with Guy Oseary and Ron Burkle"
+      ],
+      [
+        "May 2011",
+        "Airbnb investment and strategic advisory role reported"
+      ],
+      [
+        "March 2015",
+        "Sound Ventures launches with Guy Oseary"
+      ],
+      [
+        "May 2023",
+        "Sound announces a dedicated AI fund"
+      ],
+      [
+        "2024",
+        "Sound partners discuss their approach at TechCrunch Disrupt"
+      ],
+      [
+        "2026 reporting",
+        "Kutcher shifts to an advisory role at Sound; Decimal Capital reported"
+      ]
+    ],
+    "minWidthClass": "min-w-0",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[STORIES28_625]]": {
     "caption": "A commitment measured over time",
     "headers": [
