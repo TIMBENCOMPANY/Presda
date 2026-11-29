@@ -1,0 +1,226 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/xeroderma-pigmentosum-uv-protection/",
+  "path": "/es/articles/xeroderma-pigmentosum-uv-protection/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "Xeroderma pigmentoso: vivir con sensibilidad extrema a los UV",
+  "seoTitle": "Xeroderma pigmentoso: por qué es esencial evitar los UV",
+  "seoTitleAbsolute": true,
+  "description": "El XP altera la respuesta al daño ultravioleta. Genética, riesgo de cáncer, protección cotidiana y seguimiento médico explicados sin mitos ni estigma.",
+  "excerpt": "El XP altera la respuesta al daño ultravioleta. Genética, riesgo de cáncer, protección cotidiana y seguimiento médico explicados sin mitos ni estigma.",
+  "headlineHighlights": {
+    "red": "Xeroderma pigmentoso",
+    "gold": "UV"
+  },
+  "keywords": [
+    "Xeroderma pigmentoso",
+    "UV"
+  ],
+  "searchIntent": "El XP altera la respuesta al daño ultravioleta. Genética, riesgo de cáncer, protección cotidiana y seguimiento médico explicados sin mitos ni estigma.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/xeroderma-pigmentosum-uv-protection.jpg",
+    "alt": "Ilustración editorial con IA de personas imaginarias con capuchas protectoras",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El xeroderma pigmentoso, o XP, es una enfermedad hereditaria rara que altera la respuesta a determinados daños del ADN inducidos por radiación ultravioleta. Exige protección rigurosa porque la exposición puede lesionar piel y ojos y elevar mucho el riesgo de cáncer. No es una alergia solar corriente ni significa que toda luz visible sea peligrosa. [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para una familia, puede importar tanto una ventana escolar protegida como un trayecto seguro. La enfermedad cambia la planificación del entorno. No debería reducir la identidad a ropa protectora o a un apodo sensacionalista sobre vivir de noche."
+    },
+    {
+      "type": "heading",
+      "text": "El problema comienza con el ADN"
+    },
+    {
+      "type": "paragraph",
+      "text": "La radiación UV puede dañar el ADN. Las células normalmente reconocen y reparan muchas lesiones. La mayoría de las formas genéticas del XP afectan a la reparación por escisión de nucleótidos. La variante implica POLH y un proceso distinto para copiar ADN a través de zonas dañadas. Son mecanismos relacionados, pero diferentes. [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[EARTH29_645]]",
+      "caption": "XP: qué significa el diagnóstico",
+      "headings": [
+        "Pregunta",
+        "Respuesta basada en evidencia"
+      ],
+      "rows": [
+        [
+          "Problema biológico",
+          "Alteración hereditaria de la respuesta al daño del ADN por UV"
+        ],
+        [
+          "Herencia",
+          "Autosómica recesiva"
+        ],
+        [
+          "Órganos afectados",
+          "Piel y ojos; algunas formas incluyen enfermedad neurológica"
+        ],
+        [
+          "¿Siempre hay quemaduras graves?",
+          "No, la presentación varía"
+        ],
+        [
+          "Exposición que debe controlarse",
+          "UV solares y fuentes artificiales pertinentes"
+        ],
+        [
+          "¿Basta el protector solar?",
+          "No, hace falta un plan coordinado"
+        ],
+        [
+          "¿Es contagioso?",
+          "No, es hereditario"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El Nobel de Química de 2015 a Tomas Lindahl, Paul Modrich y Aziz Sancar reconoció estudios mecanísticos de reparación. No premió una cura del XP. Comprender una vía molecular y corregir el defecto hereditario de una persona son avances distintos. [Fuente · www.nobelprize.org](https://www.nobelprize.org/uploads/2018/06/press-31.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Por qué varían los síntomas"
+    },
+    {
+      "type": "paragraph",
+      "text": "MedlinePlus sitúa el inicio habitualmente en la primera infancia. Aproximadamente la mitad de los niños desarrolla quemaduras intensas tras una exposición breve; otros pueden broncearse sin esa reacción visible. Las pecas tempranas en zonas expuestas pueden alertar. La ausencia de una quemadura llamativa no excluye XP. [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "También pueden afectarse las superficies oculares expuestas. Algunas formas incluyen problemas neurológicos progresivos, pero no todas. Una fotografía no describe toda la enfermedad, no diagnostica ni predice capacidades futuras."
+    },
+    {
+      "type": "heading",
+      "text": "Interpretar bien las estadísticas de cáncer"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un estudio de Journal of Medical Genetics de 2011 evaluó a 106 personas atendidas en los NIH entre 1971 y 2009. En menores de 20 años comunicó riesgos aproximadamente 10.000 veces mayores de cáncer cutáneo no melanoma y 2.000 veces mayores de melanoma respecto de la población general. Son comparaciones de una cohorte y edad concretas, no un destino individual. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Estos riesgos relativos explican la importancia de prevención y reconocimiento tempranos. No proporcionan una esperanza de vida exacta para todos. Historia clínica, diagnóstico molecular, protección, acceso sanitario y complicaciones también influyen. La gravedad no debe convertirse en un futuro presentado como inevitable."
+    },
+    {
+      "type": "heading",
+      "text": "Qué significa herencia autosómica recesiva"
+    },
+    {
+      "type": "paragraph",
+      "text": "Normalmente existen variantes patógenas en ambas copias del gen correspondiente; un progenitor portador de una sola copia puede no tener síntomas. Si ambos padres portan una variante del mismo gen relacionado con XP, cada embarazo tiene un 25% de probabilidad de un hijo afectado según el modelo recesivo habitual. No significa que toda familia de cuatro hijos tenga necesariamente uno afectado. [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La evaluación clínica y las pruebas genéticas orientan el diagnóstico y el asesoramiento familiar. XP no es contagioso. Explicar la genética no debe fomentar culpa ni suposiciones sobre la ascendencia."
+    },
+    {
+      "type": "heading",
+      "text": "La protección supera al protector solar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las recomendaciones combinan ropa, protección de cabeza y ojos, fotoprotector adecuado, evaluación ambiental y adaptación cotidiana. La asociación británica de dermatólogos destaca controlar los UV del entorno. Las nubes o el frío no garantizan una exposición insignificante. [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/xeroderma-pigmentosum-xp/)"
+    },
+    {
+      "type": "subheading",
+      "text": "También importan ventanas y fuentes artificiales"
+    },
+    {
+      "type": "paragraph",
+      "text": "GeneReviews señala que los UVA atraviesan el vidrio ordinario. Algunas fuentes artificiales también emiten UV relevantes, por lo que casa, escuela y trabajo pueden requerir evaluación. No todas las lámparas son igual de peligrosas: importan fuente, barreras y mediciones, no solo luminosidad aparente. [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La academia estadounidense de dermatología describe la amplitud de la protección necesaria. La crema sola no sustituye el plan. Tampoco las viseras de nuestra ilustración son equipos certificados: su transparencia no demuestra capacidad de bloquear UV. [Fuente · www.aad.org](https://www.aad.org/public/diseases/a-z/xeroderma-pigmentosum-sensitivity-to-sunlight)"
+    },
+    {
+      "type": "heading",
+      "text": "Prevención y atención médica continúan juntas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las guías prevén seguimiento cutáneo y ocular, tratamiento de complicaciones y otros especialistas cuando sean necesarios. Las lesiones sospechosas requieren valoración. La vigilancia forma parte de atender una susceptibilidad persistente, no juzga los esfuerzos familiares. [Fuente · doi.org](https://doi.org/10.1111/1346-8138.13907)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Evitar los UV puede afectar a la vitamina D. GeneReviews aborda medición y suplementación supervisada cuando corresponde, sin justificar exposición desprotegida ni una dosis universal. Las estrategias experimentales no deben anunciarse como una cura genética establecida. [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+    },
+    {
+      "type": "heading",
+      "text": "Planificar participación en lugar de aislamiento"
+    },
+    {
+      "type": "paragraph",
+      "text": "El objetivo es específico: reducir daños que el organismo no gestiona normalmente. Educación, trabajo, relaciones y actividades adaptadas deben organizarse según necesidades individuales. Entornos accesibles y apoyo informado ayudan más que presentar a cada persona como condenada a la oscuridad."
+    },
+    {
+      "type": "paragraph",
+      "text": "Lee también [Demodex y la piel](/articles/demodex-face-mites-science/), [la historia del tabaco](/articles/history-of-smoking-tobacco-health-crisis/) y [el trasplante renal experimental](/articles/molly-falco-pig-kidney-one-year/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.ncbi.nlm.nih.gov",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK1397/"
+    },
+    {
+      "label": "Fuente · medlineplus.gov",
+      "url": "https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/"
+    },
+    {
+      "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/"
+    },
+    {
+      "label": "Fuente · www.skinhealthinfo.org.uk",
+      "url": "https://www.skinhealthinfo.org.uk/condition/xeroderma-pigmentosum-xp/"
+    },
+    {
+      "label": "Fuente · www.aad.org",
+      "url": "https://www.aad.org/public/diseases/a-z/xeroderma-pigmentosum-sensitivity-to-sunlight"
+    },
+    {
+      "label": "Fuente · doi.org",
+      "url": "https://doi.org/10.1111/1346-8138.13907"
+    },
+    {
+      "label": "Fuente · www.nobelprize.org",
+      "url": "https://www.nobelprize.org/uploads/2018/06/press-31.pdf"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Es una alergia al sol?",
+      "answer": "No. Es un trastorno hereditario de la respuesta al daño del ADN por UV, no una alergia común ni simple sensibilidad al calor."
+    },
+    {
+      "question": "¿Una ventana corriente protege por completo?",
+      "answer": "No. Los UVA pueden atravesar el vidrio. La valoración especializada considera ventanas, películas protectoras y mediciones ambientales."
+    },
+    {
+      "question": "¿Todos desarrollan problemas neurológicos?",
+      "answer": "No. La afectación neurológica depende de la forma y varía entre personas."
+    },
+    {
+      "question": "¿Existe una cura?",
+      "answer": "No hay una cura establecida que repare el defecto de base. La atención se centra en protección UV, seguimiento y tratamiento de complicaciones."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

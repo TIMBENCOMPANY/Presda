@@ -1,0 +1,238 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/pangaea-supercontinent-continental-drift/",
+  "path": "/fr/articles/pangaea-supercontinent-continental-drift/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "La Pangée : quand les continents formaient un supercontinent",
+  "seoTitle": "La Pangée : comprendre le supercontinent et sa rupture",
+  "seoTitleAbsolute": true,
+  "description": "Comment reconstituer la Pangée ? Dérive continentale, fossiles, fonds océaniques et fragmentation progressive à l’origine de la géographie actuelle.",
+  "excerpt": "Comment reconstituer la Pangée ? Dérive continentale, fossiles, fonds océaniques et fragmentation progressive à l’origine de la géographie actuelle.",
+  "headlineHighlights": {
+    "red": "Pangée",
+    "gold": "supercontinent"
+  },
+  "keywords": [
+    "Pangée",
+    "supercontinent"
+  ],
+  "searchIntent": "Comment reconstituer la Pangée ? Dérive continentale, fossiles, fonds océaniques et fragmentation progressive à l’origine de la géographie actuelle.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/pangaea-supercontinent-continental-drift.jpg",
+    "alt": "Illustration éditoriale par IA d’un supercontinent imaginaire, pas une carte paléogéographique validée",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "La Pangée réunissait les grandes masses continentales avant une séparation progressive qui a façonné une partie de la géographie actuelle. L’USGS décrit une configuration connectée globalement entre 300 et 200 millions d’années. Il ne s’agissait ni d’une planète sans océan ni d’un bloc se divisant soudain en pays actuels. [Source · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les contours atlantiques de l’Afrique et de l’Amérique du Sud rendent l’idée intuitive. Mais la démonstration dépasse le puzzle : fossiles, roches, magnétisme ancien et histoire des bassins océaniques rendent la reconstruction testable."
+    },
+    {
+      "type": "heading",
+      "text": "Un assemblage qui évolue"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les collisions ont rassemblé les continents au fil du temps. Vers 300 millions d’années, une grande partie des terres continentales était réunie ; vers 200 millions, d’importants rifts et séparations commençaient. Ces dates arrondies décrivent une évolution, pas des limites identiques pour toutes les marges. [Source · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[EARTH29_647]]",
+      "caption": "La Pangée : temps et preuves",
+      "headings": [
+        "Point",
+        "Interprétation"
+      ],
+      "rows": [
+        [
+          "Intervalle général",
+          "Configuration réunie vers 300 à 200 millions d’années selon l’USGS"
+        ],
+        [
+          "Fragmentation",
+          "Longue succession de rifts et d’expansion, pas une explosion"
+        ],
+        [
+          "1912",
+          "Wegener développe l’argument de la dérive continentale"
+        ],
+        [
+          "Preuves ultérieures",
+          "Fonds océaniques jeunes, inversions magnétiques, expansion et séismes"
+        ],
+        [
+          "Plaque et continent",
+          "Une plaque peut inclure lithosphères continentale et océanique"
+        ],
+        [
+          "Reconstitution",
+          "Modèle daté, contraint par les données géologiques"
+        ],
+        [
+          "Pas le premier supercontinent",
+          "Les assemblages plus anciens nécessitent des archives plus anciennes"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Terres et mers ont changé pendant cet intervalle. Chaque carte doit préciser son âge. Dire que toutes les terres formaient un continent résume l’assemblage principal, sans garantir que chaque île ou fragment de croûte submergé appartenait continuellement au même contour."
+    },
+    {
+      "type": "heading",
+      "text": "Wegener et les observations qu’il reliait"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’USGS présente les publications de 1912 d’Alfred Wegener comme une formulation majeure de la dérive. Fossiles comparables, formations géologiques correspondantes et indices climatiques anciens suggéraient une connexion passée. Les positions actuelles seules expliquaient difficilement certains rapprochements. [Source · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/historical.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Bibliothèque du Congrès conserve des cartes historiques et évoque une reconstruction de la troisième édition de 1922 de son ouvrage. Ces documents montrent un argument scientifique daté, pas une photographie de l’ancienne Terre. Leur évolution appartient à l’histoire des tests. [Source · blogs.loc.gov](https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/)"
+    },
+    {
+      "type": "heading",
+      "text": "Pourquoi les littoraux ne suffisent pas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les côtes actuelles dépendent du niveau marin, des sédiments et de l’érosion. Elles ne sont pas des frontières continentales permanentes. Il faut comparer marges et roches datées plutôt que forcer chaque baie à correspondre. Les fossiles exigent aussi identification et contexte environnemental."
+    },
+    {
+      "type": "paragraph",
+      "text": "Aucune ressemblance isolée ne démontre toute la carte. La force vient de données indépendantes qui convergent. Une incertitude sur une rotation précise ne signifie pas que le mouvement des continents serait remis en cause."
+    },
+    {
+      "type": "heading",
+      "text": "L’apport décisif des fonds océaniques"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’USGS souligne la jeunesse du plancher, les inversions magnétiques, l’expansion océanique et la répartition des séismes et volcans. Des bandes magnétiques alternées de part et d’autre des dorsales pouvaient être reliées à la création et au déplacement de la croûte océanique. [Source · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/developing.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "Plaques et continents diffèrent"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une plaque lithosphérique peut réunir parties continentales et océaniques. La théorie ne fait pas traverser un continent seul à travers un fond immobile. De nouveaux matériaux apparaissent aux limites divergentes ; d’autres frontières permettent convergence ou coulissage. Ce cadre explique plus largement les observations de dérive. [Source · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/tectonic.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La vue depuis l’orbite est spectaculaire, mais ne suffit pas à établir le mécanisme. Il est testé par la géologie et la géophysique. La Pangée relie ainsi l’histoire des idées à des observations dépassant les seuls contours."
+    },
+    {
+      "type": "heading",
+      "text": "La fragmentation et l’ouverture de l’Atlantique"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’USGS décrit des rifts entre Afrique, Amérique du Sud et Amérique du Nord, puis l’élargissement des bassins et l’apport volcanique à la dorsale médio-atlantique. Des bords continentaux faillés et surélevés ont pu refroidir et s’affaisser. Cela éclaire certaines marges passives atlantiques actuelles. [Source · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il ne s’agit pas d’une cassure créant tous les océans simultanément. Les régions se séparent selon des calendriers différents. Le repère de 200 millions d’années introduit le processus, sans dater chaque séparation ultérieure."
+    },
+    {
+      "type": "heading",
+      "text": "Un continent géant, pas un climat uniforme"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’étendue des terres influence éloignement marin, réchauffement saisonnier et circulation. Une étude de Nature Geoscience de 2023 examine le passage d’une mégamousson pangéenne aux systèmes ultérieurs, à partir de données géologiques et de simulations liées à superficie, latitude et fragmentation. [Source · www.nature.com](https://www.nature.com/articles/s41561-023-01288-y)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce sont des reconstructions, pas des relevés météo du Trias. La Pangée ne doit être décrite ni comme entièrement désertique ni comme entièrement tropicale. Relief, atmosphère, latitude et époque comptent également."
+    },
+    {
+      "type": "heading",
+      "text": "Avant et après la Pangée"
+    },
+    {
+      "type": "paragraph",
+      "text": "Elle n’était pas le premier assemblage continental. L’USGS rappelle que les histoires plus anciennes se lisent surtout dans les roches, fossiles et structures continentales conservés, une grande partie des fonds océaniques anciens ayant été recyclée. Les archives deviennent moins complètes. [Source · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/Pangaea.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "De même, une carte de futur supercontinent est un modèle fondé sur des hypothèses. Notre illustration par IA est encore plus limitée : une proposition artistique sans âge géologique validé."
+    },
+    {
+      "type": "heading",
+      "text": "Reconstruire une planète mobile"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Pangée montre qu’une histoire de la surface peut être étudiée, comparée et révisée. Le constat général repose sur des preuves convergentes, même si chaque carte garde ses incertitudes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Découvrez aussi [les saumures de la mer Rouge](/articles/red-sea-brine-pools-underwater-lakes/), [la découverte de Lucy](/articles/lucy-fossil-discovery-1974-human-evolution/) et [le premier Pakistanais en orbite](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · www.usgs.gov",
+      "url": "https://www.usgs.gov/faqs/what-was-pangea"
+    },
+    {
+      "label": "Source · pubs.usgs.gov",
+      "url": "https://pubs.usgs.gov/gip/dynamic/historical.html"
+    },
+    {
+      "label": "Source · pubs.usgs.gov",
+      "url": "https://pubs.usgs.gov/gip/dynamic/developing.html"
+    },
+    {
+      "label": "Source · pubs.usgs.gov",
+      "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html"
+    },
+    {
+      "label": "Source · pubs.usgs.gov",
+      "url": "https://pubs.usgs.gov/gip/dynamic/Pangaea.html"
+    },
+    {
+      "label": "Source · blogs.loc.gov",
+      "url": "https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/"
+    },
+    {
+      "label": "Source · www.nature.com",
+      "url": "https://www.nature.com/articles/s41561-023-01288-y"
+    }
+  ],
+  "faq": [
+    {
+      "question": "La Pangée a-t-elle existé ?",
+      "answer": "Oui. Plusieurs observations géologiques indépendantes l’étayent, même si les détails dépendent de l’époque reconstruite et des données."
+    },
+    {
+      "question": "Quand s’est-elle fragmentée ?",
+      "answer": "La fragmentation a commencé globalement vers 200 millions d’années, par des étapes successives, pas à une date unique."
+    },
+    {
+      "question": "Les continents traversaient-ils une croûte océanique fixe ?",
+      "answer": "Non. La tectonique décrit des plaques lithosphériques mobiles pouvant réunir matériaux continentaux et océaniques."
+    },
+    {
+      "question": "L’image est-elle une carte exacte ?",
+      "answer": "Non. C’est une illustration conceptuelle par IA. Une reconstruction scientifique exige un âge, des données et un modèle explicites."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

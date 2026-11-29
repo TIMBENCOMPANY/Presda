@@ -249705,6 +249705,756 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/history-of-smoking-tobacco-health-crisis/",
+    "path": "/ar/articles/history-of-smoking-tobacco-health-crisis/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "تاريخ التدخين: من طقوس قديمة إلى أزمة صحية عالمية",
+    "seoTitle": "تاريخ التدخين: التبغ والصناعة وأزمة الصحة العامة",
+    "seoTitleAbsolute": true,
+    "description": "من الأدلة القديمة على التبغ إلى السجائر الصناعية: شرح للتجارة الاستعمارية والميكنة وتطور علم الصحة العامة بتواريخ موثقة وسياق ثقافي واضح.",
+    "excerpt": "من الأدلة القديمة على التبغ إلى السجائر الصناعية: شرح للتجارة الاستعمارية والميكنة وتطور علم الصحة العامة بتواريخ موثقة وسياق ثقافي واضح.",
+    "headlineHighlights": {
+      "red": "تاريخ التدخين",
+      "gold": "أزمة صحية"
+    },
+    "keywords": [
+      "تاريخ التدخين",
+      "أزمة صحية"
+    ],
+    "searchIntent": "من الأدلة القديمة على التبغ إلى السجائر الصناعية: شرح للتجارة الاستعمارية والميكنة وتطور علم الصحة العامة بتواريخ موثقة وسياق ثقافي واضح.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/history-of-smoking-tobacco-health-crisis.jpg",
+      "alt": "مونتاج تحريري بالذكاء الاصطناعي لمشاهد متخيلة من استخدام التبغ وتجارته وتصنيعه عبر عصور",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "ليس تاريخ التدخين مساراً بسيطاً من طقس قديم إلى سيجارة حديثة. لاستخدام التبغ في الأمريكتين ماضٍ عميق ومتنوع، ثم غيرت التجارة الاستعمارية والعمل القسري والميكنة والتوسع التجاري حجمه. وتنسب منظمة الصحة العالمية أكثر من سبعة ملايين وفاة سنوياً إلى التبغ إجمالاً، لا السجائر وحدها. [المصدر · www.who.int](https://www.who.int/en/news-room/fact-sheets/detail/tobacco/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يركز المقال على التبغ لا كل مادة أحرقها الإنسان أو استنشقها. ويفصل بين دليل استخدام نبات وإثبات تدخينه، وبين تقاليد أصلية محددة ومنتجات تجارية جماهيرية."
+      },
+      {
+        "type": "heading",
+        "text": "أقدم دليل ليس أول سيجارة"
+      },
+      {
+        "type": "paragraph",
+        "text": "وصفت دراسة نُشرت إلكترونياً في Nature Human Behaviour يوم 11 أكتوبر 2021 أدلة استخدام تبغ في موقع ويشبون بولاية يوتا قبل نحو 12300 سنة. تتعلق البقايا بموقد قديم، لا بسيجارة مصنعة أو طقس رآه الباحثون مباشرة. وحمل مجلد المجلة لاحقاً تاريخ 2022. [المصدر · www.nature.com](https://www.nature.com/articles/s41562-021-01202-9)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_649]]",
+        "caption": "تاريخ التبغ: محطات وحدود الأدلة",
+        "headings": [
+          "الزمن",
+          "ما يثبته"
+        ],
+        "rows": [
+          [
+            "قبل نحو 12300 سنة",
+            "استخدام التبغ في موقع ويشبون دون إثبات طريقة تدخينه"
+          ],
+          [
+            "منذ 1492",
+            "اتصالات أطلسية توسع المعرفة والتجارة الأوروبيتين"
+          ],
+          [
+            "بحلول 1612",
+            "تجارب جون رولف بالتبغ في فرجينيا"
+          ],
+          [
+            "8 مارس 1881",
+            "منح بونساك براءة آلة السجائر"
+          ],
+          [
+            "11 يناير 1964",
+            "التقرير الاستشاري الأميركي عن التدخين والصحة"
+          ],
+          [
+            "27 فبراير 2005",
+            "دخول اتفاقية مكافحة التبغ حيز التنفيذ"
+          ],
+          [
+            "ورقة WHO في يونيو 2026",
+            "أكثر من 7 ملايين وفاة سنوياً، تشمل أكثر من 1.6 مليون بسبب الدخان غير المباشر"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "تقيد الآثار ما كان موجوداً وأنشطة الموقع، لكنها لا تحفظ تلقائياً طريقة الاستهلاك. وصف الاكتشاف بأنه اختراع التدخين يتجاوز الدليل، ولا يثبت أن كل المجتمعات اللاحقة ورثت عادة واحدة بلا تغير."
+      },
+      {
+        "type": "heading",
+        "text": "التقاليد ليست صورة نمطية واحدة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تميز FDA الاستخدام التقليدي لدى شعوب أميركية أصلية وسكان ألاسكا الأصليين من التبغ التجاري. تختلف الأغراض الثقافية والروحية، ولا يوجد منتج أو أسلوب واحد لكل مجتمع. لا يجوز إسقاط صناعة السجائر على كل احتفال. [المصدر · www.fda.gov](https://www.fda.gov/consumers/diseases-conditions/commercial-tobacco-use-american-indian-and-alaska-native-populations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولا يجعل احترام الاختلاف الدخان المستنشق آمناً. كما أن مونتاج الذكاء الاصطناعي يجمع ملابس عامة ومشاهد متخيلة من عصور مختلفة، ولا يوثق ممارسة شعب بعينه أو لقاء تاريخياً واحداً."
+      },
+      {
+        "type": "heading",
+        "text": "التجارة الأطلسية غيرت الحجم"
+      },
+      {
+        "type": "paragraph",
+        "text": "وصلت الرحلات الأوروبية منذ 1492 الممارسات الأميركية القائمة بأسواق جديدة. ويضع تاريخ خدمة المتنزهات الوطنية التبغ ضمن الاتصالات ثم التجارة الاستعمارية. لم تخترع أوروبا استخدامه، بل تغيرت زراعته وتجارته وانتشاره. [المصدر · www.nps.gov](https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتذكر الرواية المؤسسية تجارب جون رولف في فرجينيا بحلول 1612، ثم أهمية التبغ لتصدير المستعمرة الإنجليزية. كان تطوراً إقليمياً مؤثراً وليس أول زراعة أو تجارة للتبغ في الأمريكتين."
+      },
+      {
+        "type": "subheading",
+        "text": "العمل وراء الورقة"
+      },
+      {
+        "type": "paragraph",
+        "text": "في مونتيسيلو كان التبغ المحصول التجاري الرئيسي خلال نحو أول خمسة وعشرين عاماً من ملكية جيفرسون ونشاطاً أساسياً للقوى العاملة المستعبدة وفق أبحاث الموقع. يرتبط الاستهلاك المرغوب أيضاً باقتصاد قائم على الإكراه. [المصدر · www.monticello.org](https://www.monticello.org/encyclopedia/tobacco)"
+      },
+      {
+        "type": "paragraph",
+        "text": "هذا مثال مزرعة موثق، لا ادعاء بأن كل المجتمعات المنتجة استخدمت النظام نفسه. يميز التاريخ الأماكن والفترات دون إخفاء العمل والمعاناة وراء أرباح الاستعمار."
+      },
+      {
+        "type": "heading",
+        "text": "الميكنة غيرت السيجارة"
+      },
+      {
+        "type": "paragraph",
+        "text": "حصل جيمس ألبرت بونساك على البراءة الأميركية 238640 لآلة السجائر في 8 مارس 1881 وفق مكتبة فرجينيا. ساعدت الآلة في توسيع الإنتاج الموحد والرخيص. وتظهر التحسينات والتبني اللاحق عملية تدريجية لا انقلاب كل الأسواق في لحظة. [المصدر · www.lva.virginia.gov](https://www.lva.virginia.gov/collections/dvb/bio/bonsack-james-albert)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لم تخترع الآلة التدخين أو السيجارة، بل غيرت اقتصاد التصنيع. أتاح الحجم والكلفة والتوزيع منتجاً متكرر الشراء خارج أطر اجتماعية أقدم بكثير."
+      },
+      {
+        "type": "heading",
+        "text": "حين أصبحت الأدلة الطبية منعطفاً عاماً"
+      },
+      {
+        "type": "paragraph",
+        "text": "في 11 يناير 1964 أصدر لوثر تيري التقرير الاستشاري الأميركي عن التدخين والصحة. ويذكر CDC أن اللجنة نظرت في أكثر من سبعة آلاف مقال. خلصت إلى أن تدخين السجائر يسبب سرطان الرئة والحنجرة لدى الرجال وإلى دور رئيسي في التهاب القصبات المزمن. هذه صياغة تاريخية وليست حصراً لضرر التدخين في الرجال. [المصدر · www.cdc.gov](https://www.cdc.gov/tobacco-surgeon-general-reports/about/history.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لم ينشئ التقرير الأمراض أو أول شكوك بشأن الضرر، بل جمع الأدلة في تقييم مؤثر. تطورت الأبحاث والتحذيرات والسياسات لاحقاً دون أن ينهي إعلان واحد الوباء فوراً."
+      },
+      {
+        "type": "heading",
+        "text": "قراءة حصيلة الوفيات بدقة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تنسب ورقة المنظمة في 26 يونيو 2026 أكثر من سبعة ملايين وفاة سنوياً إلى التبغ، تشمل أكثر من 1.6 مليون من غير المدخنين المعرضين للدخان. الرقم الثاني داخل الأول ولا يُضاف إليه مجدداً، والتقدير ليس خاصاً بالسجائر وحدها. [المصدر · www.who.int](https://www.who.int/en/news-room/fact-sheets/detail/tobacco/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتصف المنظمة النيكوتين بأنه شديد الإدمان وتحدد أضراراً في أجهزة متعددة. لذلك لا تفسر الموضة أو الاختيار الفردي القصة وحدهما؛ تؤثر التبعية والتسويق والتعرض وعدم تكافؤ الدعم."
+      },
+      {
+        "type": "heading",
+        "text": "من تقرير وطني إلى اتفاقية دولية"
+      },
+      {
+        "type": "paragraph",
+        "text": "دخلت اتفاقية منظمة الصحة العالمية الإطارية لمكافحة التبغ حيز التنفيذ في 27 فبراير 2005. أنشأت إطاراً لا حظراً عالمياً فورياً. تطبق الدول أدوات تخص التعرض والإعلان والتحذيرات والطلب عبر أنظمتها. [المصدر · fctc.who.int](https://fctc.who.int/who-fctc/overview/parties)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وقال تقرير المنظمة في 2025 إن 6.1 مليار شخص تشملهم سياسة واحدة قوية على الأقل. لا تعني هذه العبارة حماية مكتملة أو غياب التعرض أو إتاحة كل خدمات الإقلاع. تظل التغطية والتطبيق بحاجة إلى متابعة. [المصدر · www.who.int](https://www.who.int/news/item/23-06-2025-tobacco-control-efforts-protect-6.1-billion-people-who-s-new-report)"
+      },
+      {
+        "type": "heading",
+        "text": "تاريخ لم ينتهِ"
+      },
+      {
+        "type": "paragraph",
+        "text": "تلتقي فيه النباتات القديمة والتقاليد المختلفة والاستخراج الاستعماري والصناعة والمساءلة العلمية. لا ينبغي أن يمحو أي فصل الناس الذين عاشوه. والتاريخ الأدق لا يمجد التدخين ولا يصور كل مستخدم كأنه فشل أخلاقي."
+      },
+      {
+        "type": "paragraph",
+        "text": "اقرأ أيضاً عن [جفاف الجلد المصطبغ وضرر الحمض النووي](/articles/xeroderma-pigmentosum-uv-protection/)، و[تاريخ سوق الرقيق في زنجبار](/articles/zanzibar-slave-market-history-abolition/)، و[التمييز بين الوجود البيولوجي والمرض](/articles/demodex-face-mites-science/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.nature.com",
+        "url": "https://www.nature.com/articles/s41562-021-01202-9"
+      },
+      {
+        "label": "المصدر · www.fda.gov",
+        "url": "https://www.fda.gov/consumers/diseases-conditions/commercial-tobacco-use-american-indian-and-alaska-native-populations"
+      },
+      {
+        "label": "المصدر · www.nps.gov",
+        "url": "https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm"
+      },
+      {
+        "label": "المصدر · www.monticello.org",
+        "url": "https://www.monticello.org/encyclopedia/tobacco"
+      },
+      {
+        "label": "المصدر · www.lva.virginia.gov",
+        "url": "https://www.lva.virginia.gov/collections/dvb/bio/bonsack-james-albert"
+      },
+      {
+        "label": "المصدر · www.cdc.gov",
+        "url": "https://www.cdc.gov/tobacco-surgeon-general-reports/about/history.html"
+      },
+      {
+        "label": "المصدر · www.who.int",
+        "url": "https://www.who.int/en/news-room/fact-sheets/detail/tobacco/"
+      },
+      {
+        "label": "المصدر · fctc.who.int",
+        "url": "https://fctc.who.int/who-fctc/overview/parties"
+      },
+      {
+        "label": "المصدر · www.who.int",
+        "url": "https://www.who.int/news/item/23-06-2025-tobacco-control-efforts-protect-6.1-billion-people-who-s-new-report"
+      }
+    ],
+    "faq": [
+      {
+        "question": "متى بدأ تدخين التبغ؟",
+        "answer": "البداية الدقيقة مجهولة. يعود دليل استخدامه في ويشبون إلى نحو 12300 سنة، لكنه لا يثبت طريقة تدخين محددة."
+      },
+      {
+        "question": "هل اخترع الأوروبيون استخدامه؟",
+        "answer": "لا. يسبق استخدامه في الأمريكتين الاتصال الأوروبي الأطلسي بزمن طويل، ثم غيرت التجارة الاستعمارية انتشاره وإنتاجه."
+      },
+      {
+        "question": "هل عدد وفيات WHO خاص بالسجائر وحدها؟",
+        "answer": "لا. يخص التبغ إجمالاً ويشمل وفيات الدخان غير المباشر، فلا تُضاف الفئة مرة ثانية."
+      },
+      {
+        "question": "هل التبغ الطقسي والتجاري فئة واحدة؟",
+        "answer": "لا. يختلف الغرض والسياق، لكن هذا لا يجعل استنشاق الدخان آمناً ولا يبرر اختزال ثقافات الشعوب الأصلية في نمط واحد."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/history-of-smoking-tobacco-health-crisis/",
+    "path": "/es/articles/history-of-smoking-tobacco-health-crisis/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "Historia del tabaquismo: de rituales antiguos a una crisis sanitaria mundial",
+    "seoTitle": "Historia del tabaco: rituales, industria y salud pública",
+    "seoTitleAbsolute": true,
+    "description": "De las pruebas antiguas a los cigarrillos industriales: comercio colonial, mecanización y ciencia sanitaria con fechas verificadas y contexto cultural.",
+    "excerpt": "De las pruebas antiguas a los cigarrillos industriales: comercio colonial, mecanización y ciencia sanitaria con fechas verificadas y contexto cultural.",
+    "headlineHighlights": {
+      "red": "tabaquismo",
+      "gold": "crisis sanitaria"
+    },
+    "keywords": [
+      "tabaquismo",
+      "crisis sanitaria"
+    ],
+    "searchIntent": "De las pruebas antiguas a los cigarrillos industriales: comercio colonial, mecanización y ciencia sanitaria con fechas verificadas y contexto cultural.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/history-of-smoking-tobacco-health-crisis.jpg",
+      "alt": "Montaje editorial con IA de escenas imaginarias del tabaco en distintas épocas",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La historia del tabaquismo no es una línea simple de un ritual antiguo al cigarrillo moderno. Los usos americanos del tabaco son antiguos y variados; comercio colonial, trabajo forzado, mecanización y expansión comercial cambiaron su escala. La OMS atribuye más de siete millones de muertes anuales al tabaco en conjunto, no solo a cigarrillos. [Fuente · www.who.int](https://www.who.int/en/news-room/fact-sheets/detail/tobacco/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Este artículo trata del tabaco, no de todas las sustancias quemadas o inhaladas. Distingue evidencia de uso y prueba de fumar, así como tradiciones indígenas concretas y productos comerciales masivos."
+      },
+      {
+        "type": "heading",
+        "text": "La evidencia más antigua no es el primer cigarrillo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un estudio publicado en línea en Nature Human Behaviour el 11 de octubre de 2021 describió uso en Wishbone, Utah, hace unos 12.300 años. Los restos se asociaban a un hogar antiguo, no a un cigarrillo manufacturado ni a un ritual observado. El volumen posterior de la revista lleva fecha de 2022. [Fuente · www.nature.com](https://www.nature.com/articles/s41562-021-01202-9)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_649]]",
+        "caption": "Historia del tabaco: hitos y límites",
+        "headings": [
+          "Fecha o periodo",
+          "Qué establece"
+        ],
+        "rows": [
+          [
+            "Hace unos 12.300 años",
+            "Uso en Wishbone, sin método de fumar demostrado"
+          ],
+          [
+            "Desde 1492",
+            "Contactos atlánticos, conocimiento europeo y comercio"
+          ],
+          [
+            "Hacia 1612",
+            "Experimentos de John Rolfe en Virginia"
+          ],
+          [
+            "8 de marzo de 1881",
+            "Patente de la máquina de cigarrillos de Bonsack"
+          ],
+          [
+            "11 de enero de 1964",
+            "Informe consultivo estadounidense sobre tabaco y salud"
+          ],
+          [
+            "27 de febrero de 2005",
+            "Entra en vigor el convenio de la OMS"
+          ],
+          [
+            "Ficha OMS, junio de 2026",
+            "Más de 7 millones de muertes anuales, incluidas más de 1,6 millones por humo ajeno"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La arqueología informa de presencia y actividades, sin conservar automáticamente la forma exacta de consumo. Llamarlo invención del tabaquismo excedería la prueba. Tampoco demuestra una costumbre idéntica en todas las comunidades posteriores."
+      },
+      {
+        "type": "heading",
+        "text": "Las tradiciones no son un único estereotipo"
+      },
+      {
+        "type": "paragraph",
+        "text": "La FDA distingue tabaco tradicional y comercial en comunidades indígenas estadounidenses y de Alaska. Los fines culturales y espirituales varían, sin producto ni método universal. No debe proyectarse la industria del cigarrillo sobre cualquier ceremonia. [Fuente · www.fda.gov](https://www.fda.gov/consumers/diseases-conditions/commercial-tobacco-use-american-indian-and-alaska-native-populations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Reconocer diferencias no vuelve inocuo el humo. El montaje con IA combina vestimentas generalizadas y escenas imaginarias de distintas épocas; no documenta una nación concreta ni un encuentro histórico único."
+      },
+      {
+        "type": "heading",
+        "text": "El comercio atlántico cambió la escala"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los viajes europeos desde 1492 conectaron prácticas americanas existentes con nuevos mercados. El National Park Service sitúa el tabaco en esos contactos y el comercio colonial posterior. Europa no inventó su uso; cambió su circulación y significado comercial. [Fuente · www.nps.gov](https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La misma historia describe los experimentos de John Rolfe en Virginia hacia 1612 y una exportación importante para la colonia inglesa. No fue la primera agricultura ni el primer intercambio de tabaco de América."
+      },
+      {
+        "type": "subheading",
+        "text": "El trabajo detrás de la hoja"
+      },
+      {
+        "type": "paragraph",
+        "text": "En Monticello fue el principal cultivo comercial durante aproximadamente los primeros veinticinco años de propiedad de Jefferson y una actividad central de la mano de obra esclavizada, según la investigación del sitio. El consumo también estaba conectado con una economía coercitiva. [Fuente · www.monticello.org](https://www.monticello.org/encyclopedia/tobacco)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ese ejemplo no demuestra sistemas laborales idénticos en todas partes. Hay que diferenciar lugares y periodos sin ocultar el sufrimiento que sostenía beneficios coloniales."
+      },
+      {
+        "type": "heading",
+        "text": "La mecanización transformó el cigarrillo"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Biblioteca de Virginia fecha el 8 de marzo de 1881 la patente estadounidense 238.640 de James Albert Bonsack. Su máquina favoreció producción estandarizada y barata. Las mejoras y adopciones posteriores muestran un proceso, no un cambio instantáneo de todos los mercados. [Fuente · www.lva.virginia.gov](https://www.lva.virginia.gov/collections/dvb/bio/bonsack-james-albert)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La máquina no inventó fumar ni el cigarrillo. Transformó costes y volúmenes, facilitando distribución y compras repetidas más allá de antiguos contextos sociales."
+      },
+      {
+        "type": "heading",
+        "text": "El giro público de la evidencia médica"
+      },
+      {
+        "type": "paragraph",
+        "text": "El 11 de enero de 1964, Luther Terry publicó el informe consultivo estadounidense sobre tabaco y salud. El CDC explica que se consideraron más de 7.000 artículos. Entre las conclusiones figuraban cáncer pulmonar y laríngeo en hombres y bronquitis crónica. Es el alcance histórico del informe, no una limitación actual del daño a los varones. [Fuente · www.cdc.gov](https://www.cdc.gov/tobacco-surgeon-general-reports/about/history.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El informe no creó las enfermedades ni las primeras sospechas. Sintetizó pruebas en una evaluación influyente. Investigación, advertencias y políticas evolucionaron después sin que un anuncio terminara la epidemia."
+      },
+      {
+        "type": "heading",
+        "text": "Leer correctamente las muertes estimadas"
+      },
+      {
+        "type": "paragraph",
+        "text": "La ficha de la OMS del 26 de junio de 2026 atribuye más de siete millones de muertes anuales al tabaco, incluidas más de 1,6 millones por humo ajeno entre no fumadores. El segundo número está dentro del primero. No debe atribuirse todo exclusivamente a cigarrillos. [Fuente · www.who.int](https://www.who.int/en/news-room/fact-sheets/detail/tobacco/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La OMS también describe la elevada adicción a la nicotina y daños en diversos órganos. Moda y preferencia individual no explican solas la historia: importan dependencia, promoción, exposición y desigual acceso al apoyo."
+      },
+      {
+        "type": "heading",
+        "text": "De un informe nacional a un tratado internacional"
+      },
+      {
+        "type": "paragraph",
+        "text": "El convenio marco de la OMS entró en vigor el 27 de febrero de 2005. Creó un marco internacional, no una prohibición mundial inmediata. Los países aplican herramientas sobre exposición, publicidad, advertencias y demanda mediante sus sistemas. [Fuente · fctc.who.int](https://fctc.who.int/who-fctc/overview/parties)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El informe mundial de 2025 comunicó 6.100 millones de personas cubiertas por al menos una medida de alto nivel. No significa protección completa, ausencia de exposición ni acceso universal a servicios de cesación. Cobertura y aplicación necesitan seguimiento. [Fuente · www.who.int](https://www.who.int/news/item/23-06-2025-tobacco-control-efforts-protect-6.1-billion-people-who-s-new-report)"
+      },
+      {
+        "type": "heading",
+        "text": "Una historia todavía abierta"
+      },
+      {
+        "type": "paragraph",
+        "text": "Uso antiguo, tradiciones diferentes, extracción colonial, industria y responsabilidad científica se entrelazan. Ningún capítulo debería borrar a las personas. Una historia rigurosa evita romantizar fumar y juzgar moralmente por igual a todos sus usuarios."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lee también [XP y daño del ADN](/articles/xeroderma-pigmentosum-uv-protection/), [la historia del mercado esclavista de Zanzíbar](/articles/zanzibar-slave-market-history-abolition/) y [la distinción entre presencia y enfermedad](/articles/demodex-face-mites-science/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.nature.com",
+        "url": "https://www.nature.com/articles/s41562-021-01202-9"
+      },
+      {
+        "label": "Fuente · www.fda.gov",
+        "url": "https://www.fda.gov/consumers/diseases-conditions/commercial-tobacco-use-american-indian-and-alaska-native-populations"
+      },
+      {
+        "label": "Fuente · www.nps.gov",
+        "url": "https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm"
+      },
+      {
+        "label": "Fuente · www.monticello.org",
+        "url": "https://www.monticello.org/encyclopedia/tobacco"
+      },
+      {
+        "label": "Fuente · www.lva.virginia.gov",
+        "url": "https://www.lva.virginia.gov/collections/dvb/bio/bonsack-james-albert"
+      },
+      {
+        "label": "Fuente · www.cdc.gov",
+        "url": "https://www.cdc.gov/tobacco-surgeon-general-reports/about/history.html"
+      },
+      {
+        "label": "Fuente · www.who.int",
+        "url": "https://www.who.int/en/news-room/fact-sheets/detail/tobacco/"
+      },
+      {
+        "label": "Fuente · fctc.who.int",
+        "url": "https://fctc.who.int/who-fctc/overview/parties"
+      },
+      {
+        "label": "Fuente · www.who.int",
+        "url": "https://www.who.int/news/item/23-06-2025-tobacco-control-efforts-protect-6.1-billion-people-who-s-new-report"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuándo comenzó a fumarse tabaco?",
+        "answer": "No se conoce el inicio exacto. Wishbone documenta uso hace unos 12.300 años, pero no un método concreto de fumar."
+      },
+      {
+        "question": "¿Lo inventaron los europeos?",
+        "answer": "No. Su uso americano precede ampliamente al contacto atlántico europeo. El comercio colonial transformó después distribución y producción."
+      },
+      {
+        "question": "¿La cifra de la OMS corresponde solo a cigarrillos?",
+        "answer": "No. Abarca tabaco en conjunto e incluye humo ajeno, que no debe sumarse de nuevo."
+      },
+      {
+        "question": "¿Tabaco ceremonial y comercial son la misma categoría?",
+        "answer": "No. Sus fines y contextos difieren. Reconocerlo no hace inocuo el humo ni permite tratar todas las culturas indígenas como una sola."
+      }
+    ],
+    "readingTimeMinutes": 6
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/history-of-smoking-tobacco-health-crisis/",
+    "path": "/fr/articles/history-of-smoking-tobacco-health-crisis/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "L’histoire du tabagisme : des rituels anciens à une crise sanitaire mondiale",
+    "seoTitle": "Histoire du tabac : rituels, industrie et santé publique",
+    "seoTitleAbsolute": true,
+    "description": "Du tabac ancien aux cigarettes industrielles : preuves archéologiques, commerce colonial, mécanisation et santé publique dans leur contexte historique.",
+    "excerpt": "Du tabac ancien aux cigarettes industrielles : preuves archéologiques, commerce colonial, mécanisation et santé publique dans leur contexte historique.",
+    "headlineHighlights": {
+      "red": "tabagisme",
+      "gold": "crise sanitaire"
+    },
+    "keywords": [
+      "tabagisme",
+      "crise sanitaire"
+    ],
+    "searchIntent": "Du tabac ancien aux cigarettes industrielles : preuves archéologiques, commerce colonial, mécanisation et santé publique dans leur contexte historique.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/history-of-smoking-tobacco-health-crisis.jpg",
+      "alt": "Montage éditorial par IA de scènes imaginaires du tabac à différentes époques",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "L’histoire du tabagisme ne suit pas une ligne simple du rituel ancien à la cigarette moderne. Les usages américains du tabac sont anciens et variés ; commerce colonial, travail contraint, mécanisation et expansion commerciale ont changé leur échelle. L’OMS attribue aujourd’hui plus de sept millions de décès annuels à l’ensemble du tabac, pas aux seules cigarettes. [Source · www.who.int](https://www.who.int/en/news-room/fact-sheets/detail/tobacco/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cet article concerne le tabac, pas toutes les substances brûlées ou inhalées. Il distingue usage d’une plante et preuve de fumage, ainsi que traditions autochtones particulières et produits commerciaux de masse."
+      },
+      {
+        "type": "heading",
+        "text": "La plus ancienne preuve n’est pas la première cigarette"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une étude mise en ligne dans Nature Human Behaviour le 11 octobre 2021 décrit un usage au site Wishbone, dans l’Utah, vers 12 300 ans. Il s’agit de vestiges associés à un foyer, pas d’une cigarette fabriquée ni d’un rituel observé. Le volume de revue porte ensuite la date de 2022. [Source · www.nature.com](https://www.nature.com/articles/s41562-021-01202-9)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_649]]",
+        "caption": "Histoire du tabac : jalons et limites",
+        "headings": [
+          "Date ou période",
+          "Ce qu’elle établit"
+        ],
+        "rows": [
+          [
+            "Il y a environ 12 300 ans",
+            "Usage au site Wishbone, sans méthode de consommation prouvée"
+          ],
+          [
+            "À partir de 1492",
+            "Contacts atlantiques, diffusion européenne et commerce"
+          ],
+          [
+            "Dès 1612",
+            "Expériences de John Rolfe en Virginie"
+          ],
+          [
+            "8 mars 1881",
+            "Brevet de la machine à cigarettes de Bonsack"
+          ],
+          [
+            "11 janvier 1964",
+            "Rapport consultatif américain sur tabac et santé"
+          ],
+          [
+            "27 février 2005",
+            "Entrée en vigueur de la convention de l’OMS"
+          ],
+          [
+            "Fiche OMS, juin 2026",
+            "Plus de 7 millions de décès annuels, dont plus de 1,6 million liés au tabagisme passif"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "L’archéologie renseigne présence et activités, sans conserver automatiquement la méthode exacte de consommation. Parler d’invention du tabagisme dépasserait la preuve. Rien ne démontre non plus une coutume demeurée identique chez toutes les communautés ultérieures."
+      },
+      {
+        "type": "heading",
+        "text": "Les traditions ne forment pas un stéréotype unique"
+      },
+      {
+        "type": "paragraph",
+        "text": "La FDA distingue tabac traditionnel et commercial chez les peuples amérindiens et autochtones d’Alaska. Les fonctions culturelles ou spirituelles varient, sans produit ni méthode universels. L’industrie de la cigarette ne doit pas être projetée sur chaque cérémonie. [Source · www.fda.gov](https://www.fda.gov/consumers/diseases-conditions/commercial-tobacco-use-american-indian-and-alaska-native-populations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cette distinction ne rend pas la fumée inoffensive. Notre montage par IA combine vêtements généralisés et scènes imaginaires de différentes époques. Il ne documente ni pratique nationale précise ni rencontre historique unique."
+      },
+      {
+        "type": "heading",
+        "text": "Le commerce atlantique change l’échelle"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les voyages européens à partir de 1492 relient des pratiques américaines existantes à de nouveaux marchés. Le National Park Service replace le tabac dans ces rencontres puis le commerce colonial. L’Europe n’a pas inventé son usage ; elle a transformé sa circulation commerciale. [Source · www.nps.gov](https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La même histoire institutionnelle décrit les essais de John Rolfe en Virginie dès 1612 et le développement d’une exportation importante pour la colonie anglaise. Ce n’était ni la première culture ni le premier échange de tabac des Amériques."
+      },
+      {
+        "type": "subheading",
+        "text": "Le travail derrière la feuille"
+      },
+      {
+        "type": "paragraph",
+        "text": "À Monticello, le tabac fut la principale culture commerciale pendant environ les vingt-cinq premières années de propriété de Jefferson et une activité majeure des personnes réduites en esclavage, selon les recherches du site. La consommation s’inscrit aussi dans une économie de coercition. [Source · www.monticello.org](https://www.monticello.org/encyclopedia/tobacco)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cet exemple documenté ne signifie pas que toutes les sociétés productrices partageaient le même système. Il faut distinguer lieux et périodes sans cacher le travail contraint derrière le profit colonial."
+      },
+      {
+        "type": "heading",
+        "text": "La mécanisation transforme la cigarette"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Bibliothèque de Virginie situe au 8 mars 1881 le brevet américain 238 640 de James Albert Bonsack. Sa machine a facilité une production standardisée et bon marché. Les améliorations et l’adoption ultérieures montrent un processus, pas un basculement instantané de tous les marchés. [Source · www.lva.virginia.gov](https://www.lva.virginia.gov/collections/dvb/bio/bonsack-james-albert)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La mécanisation n’inventait ni l’usage du tabac ni la cigarette. Elle changeait les coûts et les volumes, favorisant diffusion et achats répétés au-delà des cadres sociaux plus anciens."
+      },
+      {
+        "type": "heading",
+        "text": "Le tournant public de l’évidence médicale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le 11 janvier 1964, Luther Terry publiait le rapport consultatif américain sur tabac et santé. Selon le CDC, plus de 7 000 articles avaient été considérés. Le comité concluait notamment à un lien causal avec cancers pulmonaires et laryngés chez l’homme et bronchite chronique. Ces termes historiques ne limitent pas les risques actuels aux hommes. [Source · www.cdc.gov](https://www.cdc.gov/tobacco-surgeon-general-reports/about/history.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le rapport ne créait pas les maladies ni les premiers soupçons. Il synthétisait des données en une évaluation influente. Recherche, avertissements et politiques ont ensuite évolué sans mettre immédiatement fin à l’épidémie."
+      },
+      {
+        "type": "heading",
+        "text": "Lire correctement les décès estimés"
+      },
+      {
+        "type": "paragraph",
+        "text": "La fiche OMS du 26 juin 2026 attribue plus de sept millions de décès annuels au tabac, dont plus de 1,6 million chez les non-fumeurs exposés à la fumée. Le second nombre est inclus dans le premier. L’ensemble ne doit pas être attribué aux cigarettes seules. [Source · www.who.int](https://www.who.int/en/news-room/fact-sheets/detail/tobacco/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’OMS décrit aussi la forte dépendance à la nicotine et des atteintes de nombreux organes. La consommation commerciale ne se résume donc pas à la mode : dépendance, promotion, exposition et inégalités de soutien comptent."
+      },
+      {
+        "type": "heading",
+        "text": "D’un rapport national à une convention internationale"
+      },
+      {
+        "type": "paragraph",
+        "text": "La convention-cadre de l’OMS est entrée en vigueur le 27 février 2005. Elle crée un cadre international, pas une interdiction mondiale immédiate. Les pays appliquent des mesures sur exposition, publicité, avertissements et demande dans leurs systèmes. [Source · fctc.who.int](https://fctc.who.int/who-fctc/overview/parties)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le rapport OMS de 2025 indiquait 6,1 milliards de personnes couvertes par au moins une mesure de haut niveau. Cela ne signifie ni protection complète, ni absence d’exposition, ni accès universel à l’aide au sevrage. Application et couverture demandent un suivi. [Source · www.who.int](https://www.who.int/news/item/23-06-2025-tobacco-control-efforts-protect-6.1-billion-people-who-s-new-report)"
+      },
+      {
+        "type": "heading",
+        "text": "Une histoire toujours en cours"
+      },
+      {
+        "type": "paragraph",
+        "text": "Usages anciens, traditions distinctes, extraction coloniale, industrie et responsabilité scientifique se croisent. Aucun chapitre ne doit effacer les personnes. Une histoire rigoureuse évite à la fois romantisation du tabagisme et jugement moral uniforme sur ses usagers."
+      },
+      {
+        "type": "paragraph",
+        "text": "Découvrez aussi [le XP et les dommages de l’ADN](/articles/xeroderma-pigmentosum-uv-protection/), [l’histoire du marché aux esclaves de Zanzibar](/articles/zanzibar-slave-market-history-abolition/) et [la distinction entre présence et maladie](/articles/demodex-face-mites-science/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.nature.com",
+        "url": "https://www.nature.com/articles/s41562-021-01202-9"
+      },
+      {
+        "label": "Source · www.fda.gov",
+        "url": "https://www.fda.gov/consumers/diseases-conditions/commercial-tobacco-use-american-indian-and-alaska-native-populations"
+      },
+      {
+        "label": "Source · www.nps.gov",
+        "url": "https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm"
+      },
+      {
+        "label": "Source · www.monticello.org",
+        "url": "https://www.monticello.org/encyclopedia/tobacco"
+      },
+      {
+        "label": "Source · www.lva.virginia.gov",
+        "url": "https://www.lva.virginia.gov/collections/dvb/bio/bonsack-james-albert"
+      },
+      {
+        "label": "Source · www.cdc.gov",
+        "url": "https://www.cdc.gov/tobacco-surgeon-general-reports/about/history.html"
+      },
+      {
+        "label": "Source · www.who.int",
+        "url": "https://www.who.int/en/news-room/fact-sheets/detail/tobacco/"
+      },
+      {
+        "label": "Source · fctc.who.int",
+        "url": "https://fctc.who.int/who-fctc/overview/parties"
+      },
+      {
+        "label": "Source · www.who.int",
+        "url": "https://www.who.int/news/item/23-06-2025-tobacco-control-efforts-protect-6.1-billion-people-who-s-new-report"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quand le tabac a-t-il été fumé pour la première fois ?",
+        "answer": "La date exacte est inconnue. Wishbone atteste un usage vers 12 300 ans, mais ne démontre pas une méthode précise de fumage."
+      },
+      {
+        "question": "Les Européens ont-ils inventé cet usage ?",
+        "answer": "Non. Il précède largement les contacts atlantiques européens. Le commerce colonial a ensuite transformé diffusion et production."
+      },
+      {
+        "question": "Le chiffre de l’OMS concerne-t-il seulement les cigarettes ?",
+        "answer": "Non. Il concerne l’ensemble du tabac et inclut le tabagisme passif, qui ne doit pas être ajouté une seconde fois."
+      },
+      {
+        "question": "Tabac cérémoniel et commercial sont-ils identiques ?",
+        "answer": "Non. Leurs fonctions diffèrent. Cette distinction ne rend pas la fumée inoffensive et ne justifie pas d’uniformiser les cultures autochtones."
+      }
+    ],
+    "readingTimeMinutes": 6
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/history-of-the-vikings/",
     "path": "/ar/articles/history-of-the-vikings/",
     "kind": "article",
@@ -411031,6 +411781,696 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/pakistan-first-orbital-astronaut-tiangong/",
+    "path": "/ar/articles/pakistan-first-orbital-astronaut-tiangong/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "أول رائد فضاء مداري من باكستان يصل إلى محطة تيانغونغ الصينية",
+    "seoTitle": "أول رائد فضاء مداري باكستاني يصل إلى تيانغونغ",
+    "seoTitleAbsolute": true,
+    "description": "وصل محمد ذيشان علي إلى تيانغونغ في نوفمبر 2026. تفاصيل الرحلة والأبحاث المعلنة والتمييز بينها وبين رحلة نميرة سليم شبه المدارية السابقة.",
+    "excerpt": "وصل محمد ذيشان علي إلى تيانغونغ في نوفمبر 2026. تفاصيل الرحلة والأبحاث المعلنة والتمييز بينها وبين رحلة نميرة سليم شبه المدارية السابقة.",
+    "headlineHighlights": {
+      "red": "باكستان",
+      "gold": "تيانغونغ"
+    },
+    "keywords": [
+      "باكستان",
+      "تيانغونغ"
+    ],
+    "searchIntent": "وصل محمد ذيشان علي إلى تيانغونغ في نوفمبر 2026. تفاصيل الرحلة والأبحاث المعلنة والتمييز بينها وبين رحلة نميرة سليم شبه المدارية السابقة.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/pakistan-first-orbital-astronaut-tiangong.jpg",
+      "alt": "رسم تحريري بالذكاء الاصطناعي لرائد فضاء باكستاني متخيل داخل محطة مفاهيمية",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "بلغ محمد ذيشان علي المدار على متن شنتشو-24 في 25 نوفمبر 2026، فأصبح أول باكستاني في المدار وأول زائر أجنبي لمحطة تيانغونغ. يسجل التسلسل الرسمي لسوباركو الإطلاق والالتحام، ويصف تحديث حكومي في 28 نوفمبر اتصالاً مباشراً به على متن المحطة. هذه رحلة تحققت وليست مجرد إعلان اختيار مستقبلي. [المصدر · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline) [المصدر · pid.gov.pk](https://pid.gov.pk/site/press_detail/35027)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لكن الدقة تقتضي عدم محو رحلة نميرة سليم شبه المدارية في 2023. يتعلق إنجاز علي بالوصول إلى مختبر مداري ضمن شراكة، لا بإطلاق باكستان مركبتها المأهولة المستقلة."
+      },
+      {
+        "type": "heading",
+        "text": "الرحلة التي تؤكدها السجلات الرسمية"
+      },
+      {
+        "type": "paragraph",
+        "text": "تحدد سوباركو دور علي اختصاصياً للحمولة مع الرائدين الصينيين تانغ هونغبو وو يي. انطلقت شنتشو-24 من جيوتشيوان بصاروخ لونغ مارش 2F. ويذكر التسلسل لقاءً آلياً والتحاماً بالمنفذ الأمامي للوحدة الأساسية تيانخه في 25 نوفمبر. [المصدر · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_646]]",
+        "caption": "الرحلة: تسلسل زمني يحدد معنى الأسبقية",
+        "headings": [
+          "التاريخ",
+          "المحطة الموثقة"
+        ],
+        "rows": [
+          [
+            "6 أكتوبر 2023",
+            "نميرة سليم تطير في Galactic 04 شبه المدارية"
+          ],
+          [
+            "فبراير 2025",
+            "اتفاق التعاون الباكستاني الصيني لرواد الفضاء"
+          ],
+          [
+            "أبريل 2026",
+            "اختيار مرشحين باكستانيين وفق سوباركو"
+          ],
+          [
+            "25 نوفمبر 2026",
+            "إطلاق شنتشو-24 وعلى متنها محمد ذيشان علي"
+          ],
+          [
+            "25 نوفمبر 2026",
+            "الإبلاغ عن الالتحام والوصول في التسلسل الرسمي"
+          ],
+          [
+            "28 نوفمبر 2026",
+            "إعلان اتصال مباشر بعلي على متن المحطة"
+          ],
+          [
+            "الأسبقية الدقيقة",
+            "أول باكستاني في المدار وأول زائر أجنبي لتيانغونغ"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "نشرت وزارة التخطيط الباكستانية بدورها رواية مؤرخة للإطلاق. تؤيد المصادر الإقلاع والوصول والمشاركة على متن المحطة، لا التدريب أو حجز مقعد فقط. ولا تثبت عودة مكتملة أو نتائج بحثية نهائية لا تتناولها الإعلانات. [المصدر · pc.gov.pk](https://pc.gov.pk/web/press/get_press/1804)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا نقول أول رائد مداري؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يسجل بيان فيرجن غالاكتيك في 6 أكتوبر 2023 نميرة سليم ضمن ركاب Galactic 04، ويذكر ارتفاعاً أقصى بلغ 54 ميلاً. كانت رحلة شبه مدارية لم تدُر حول الأرض أو تلتحم بمحطة، وسبقت رحلة علي بأكثر من ثلاث سنوات. [المصدر · investors.virgingalactic.com](https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx)"
+      },
+      {
+        "type": "subheading",
+        "text": "الارتفاع وحده لا يصنع مداراً"
+      },
+      {
+        "type": "paragraph",
+        "text": "تشرح ناسا المدار باعتباره سقوطاً حراً مستمراً حول الأرض، مع حركة جانبية تكفي لاستمرار انحناء المسار حولها. تبقى الجاذبية موجودة. وقد ترتفع رحلة شبه مدارية عالياً ثم تعود دون تأسيس ذلك المسار المستمر. إنه فرق فيزيائي لا حكم على قيمة تجربة أي شخص. [المصدر · science.nasa.gov](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لذلك فإن وصف علي بأنه أول باكستاني يقوم بأي رحلة فضائية يكرر صياغة احتفالية ناقصة. أما تحديد أول رحلة مدارية وأول زيارة أجنبية لتيانغونغ فيحفظ الإنجاز ويعترف بالرحلة السابقة."
+      },
+      {
+        "type": "heading",
+        "text": "الاتفاق وراء البرنامج"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصف سوباركو اتفاق فبراير 2025 مع الوكالة الصينية لاختيار مرشحين وتدريبهما. ويحدد تسلسلها لاحقاً علي وخرم داود مرشحين مختارين، مع داود احتياطياً. شملت العملية الاختيار والتقييم الطبي وتقييم الاستعداد والتدريب والإعداد التشغيلي. [المصدر · suparco.gov.pk](https://suparco.gov.pk/major-programmes/astronaut-program.html) [المصدر · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تستمر صفحة قديمة في وصف الرحلة هدفاً مستقبلياً رغم إثبات تحديث لاحق حصولها. يحدد اتفاق 2025 الإطار، بينما تثبت تحديثات نوفمبر 2026 الرحلة الفعلية. يفسر التسلسل الزمني اختلاف الصياغات."
+      },
+      {
+        "type": "heading",
+        "text": "ماذا يستهدف البرنامج البحثي؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يعرض مركز المهمة أربعة مشاريع باكستانية عن التدريع المركب والمواد ذاتية الإصلاح والكينوا ونمو الطحالب الدقيقة والبكتيريا الزرقاء. تشمل أسئلة في علم المواد والأحياء الفضائية. ويربط دور اختصاصي الحمولة الحدث الوطني بتجارب تحتاج إعداداً وتشغيلاً ورصداً. [المصدر · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+      },
+      {
+        "type": "paragraph",
+        "text": "هذه أهداف بحثية وليست إثباتاً لجاهزية درع أو محصول أو نظام دعم حياة جديد. تحتاج التجربة قياسات وضوابط وتحليلاً مناسباً. وقد يكون التركيب والتعريض وإعادة العينات والنشر مراحل منفصلة. تعتمد القيمة العلمية على الأدلة لا على الأسبقية وحدها."
+      },
+      {
+        "type": "heading",
+        "text": "الشراكة تختلف عن امتلاك قدرة إطلاق مستقلة"
+      },
+      {
+        "type": "paragraph",
+        "text": "كانت المركبة والصاروخ والمحطة صينية، وقدمت باكستان مشاركاً وأبحاثاً عبر البرنامج الثنائي. لا يقلل الوصف الدقيق من الإنجاز؛ بل يحدد قدرة كل جهة. المشاركة البشرية وامتلاك قمر صناعي وإطلاق البشر استقلالاً فئات مختلفة."
+      },
+      {
+        "type": "paragraph",
+        "text": "يوضح [مقال أستيريكس](/articles/asterix-satellite-france-november-26-1965/) فرقاً تاريخياً مشابهاً بين أول قمر وأول قمر يُطلق بقدرة وطنية. تفيد المقارنة عندما توضح المعنى لا عندما تحول مهمات مختلفة إلى ترتيب مبسط."
+      },
+      {
+        "type": "heading",
+        "text": "الدبلوماسية وتحديث مؤرخ من المدار"
+      },
+      {
+        "type": "paragraph",
+        "text": "نشر الجانب الباكستاني مراسلات رئاسية احتفالية في 25 نوفمبر، ووصف مكتب إعلام مجلس الدولة الصيني البعد الدولي في 27 نوفمبر. إنها سجلات أساسية للأهداف والمواقف الرسمية، وليست قياساً مستقلاً لتغير الرأي العام أو الأداء الاقتصادي. [المصدر · pid.gov.pk](https://pid.gov.pk/site/press_detail/34968) [المصدر · english.scio.gov.cn](https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وفي 28 نوفمبر أُعلن اتصال مباشر بين علي على متن المحطة والقادة الباكستانيين. يقدم ذلك متابعة واضحة بعد الوصول. وتبقى جداول العودة خططاً حتى يؤكد سجل تشغيلي مؤرخ الهبوط؛ لا نحول خطوة مرتقبة إلى حدث مكتمل. [المصدر · pid.gov.pk](https://pid.gov.pk/site/press_detail/35027)"
+      },
+      {
+        "type": "heading",
+        "text": "الإنجاز والعمل الذي يليه"
+      },
+      {
+        "type": "paragraph",
+        "text": "القصة الدائمة هي زيارة مدارية موثقة وبرنامج مكنها وأبحاث تحملها. وستُقاس أهميتها بالتدريب المستمر والمخرجات العلمية والتعاون المتحقق. تظل الإمكانات إمكانات حتى تقدم المؤسسات نتائجها."
+      },
+      {
+        "type": "paragraph",
+        "text": "للمزيد عن رصد الأرض خارج الخبرة اليومية، اقرأ عن [بانجيا وإعادة بناء القارات](/articles/pangaea-supercontinent-continental-drift/) و[أحواض البحر الأحمر الملحية](/articles/red-sea-brine-pools-underwater-lakes/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · astronaut.suparco.gov.pk",
+        "url": "https://astronaut.suparco.gov.pk/timeline"
+      },
+      {
+        "label": "المصدر · pid.gov.pk",
+        "url": "https://pid.gov.pk/site/press_detail/35027"
+      },
+      {
+        "label": "المصدر · pc.gov.pk",
+        "url": "https://pc.gov.pk/web/press/get_press/1804"
+      },
+      {
+        "label": "المصدر · english.scio.gov.cn",
+        "url": "https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html"
+      },
+      {
+        "label": "المصدر · investors.virgingalactic.com",
+        "url": "https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx"
+      },
+      {
+        "label": "المصدر · science.nasa.gov",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"
+      },
+      {
+        "label": "المصدر · suparco.gov.pk",
+        "url": "https://suparco.gov.pk/major-programmes/astronaut-program.html"
+      },
+      {
+        "label": "المصدر · pid.gov.pk",
+        "url": "https://pid.gov.pk/site/press_detail/34968"
+      }
+    ],
+    "faq": [
+      {
+        "question": "من أول باكستاني يصل إلى المدار؟",
+        "answer": "محمد ذيشان علي الذي بلغ المدار في شنتشو-24 يوم 25 نوفمبر 2026 وزار تيانغونغ."
+      },
+      {
+        "question": "هل هو أول باكستاني قام بأي رحلة فضائية؟",
+        "answer": "هذه العبارة تتجاهل رحلة نميرة سليم شبه المدارية في 6 أكتوبر 2023. إنجاز علي المحدد هو المدار وزيارة تيانغونغ."
+      },
+      {
+        "question": "هل أطلقت باكستان صاروخاً مأهولاً خاصاً بها؟",
+        "answer": "لا. طار علي بمركبة صينية أطلقها لونغ مارش 2F من جيوتشيوان ضمن برنامج التعاون الثنائي."
+      },
+      {
+        "question": "هل أثبتت الأبحاث المعلنة فوائد عملية بالفعل؟",
+        "answer": "الخطة البحثية أو تركيب التجربة لا يمثلان نتيجة نهائية. تحليل البيانات ونشرها مرحلتان لاحقتان منفصلتان."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/pakistan-first-orbital-astronaut-tiangong/",
+    "path": "/es/articles/pakistan-first-orbital-astronaut-tiangong/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "El primer astronauta orbital de Pakistán llega a la estación china Tiangong",
+    "seoTitle": "Primer astronauta orbital de Pakistán: el hito Tiangong",
+    "seoTitleAbsolute": true,
+    "description": "Muhammad Zeeshan Ali llegó a Tiangong en noviembre de 2026. Misión, investigaciones y diferencia con el vuelo suborbital anterior de Namira Salim.",
+    "excerpt": "Muhammad Zeeshan Ali llegó a Tiangong en noviembre de 2026. Misión, investigaciones y diferencia con el vuelo suborbital anterior de Namira Salim.",
+    "headlineHighlights": {
+      "red": "Pakistán",
+      "gold": "Tiangong"
+    },
+    "keywords": [
+      "Pakistán",
+      "Tiangong"
+    ],
+    "searchIntent": "Muhammad Zeeshan Ali llegó a Tiangong en noviembre de 2026. Misión, investigaciones y diferencia con el vuelo suborbital anterior de Namira Salim.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/pakistan-first-orbital-astronaut-tiangong.jpg",
+      "alt": "Ilustración editorial con IA de un astronauta pakistaní imaginario en una estación conceptual",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Muhammad Zeeshan Ali alcanzó la órbita en Shenzhou-24 el 25 de noviembre de 2026 y se convirtió en el primer pakistaní en órbita y primer visitante extranjero de Tiangong. SUPARCO registra lanzamiento y acoplamiento; un comunicado del 28 de noviembre describe una conversación con él a bordo. Fue un vuelo realizado, no solo una selección futura. [Fuente · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline) [Fuente · pid.gov.pk](https://pid.gov.pk/site/press_detail/35027)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La precisión importa: no borra el viaje suborbital de Namira Salim de 2023. El nuevo hito es llegar a un laboratorio orbital mediante cooperación, no mediante una nave tripulada nacional lanzada independientemente."
+      },
+      {
+        "type": "heading",
+        "text": "El vuelo confirmado oficialmente"
+      },
+      {
+        "type": "paragraph",
+        "text": "SUPARCO identifica a Ali como especialista de carga útil junto a Tang Hongbo y Wu Yi. Shenzhou-24 despegó de Jiuquan en un Long March 2F. La cronología registra encuentro automático y acoplamiento al puerto delantero del módulo central Tianhe el 25 de noviembre. [Fuente · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_646]]",
+        "caption": "La misión: una primera vez bien definida",
+        "headings": [
+          "Fecha",
+          "Hito verificado"
+        ],
+        "rows": [
+          [
+            "6 de octubre de 2023",
+            "Namira Salim vuela en Galactic 04, suborbital"
+          ],
+          [
+            "Febrero de 2025",
+            "Acuerdo de cooperación entre China y Pakistán"
+          ],
+          [
+            "Abril de 2026",
+            "Dos candidatos pakistaníes seleccionados, según SUPARCO"
+          ],
+          [
+            "25 de noviembre de 2026",
+            "Despega Shenzhou-24 con Muhammad Zeeshan Ali"
+          ],
+          [
+            "25 de noviembre de 2026",
+            "Acoplamiento y llegada comunicados en la cronología oficial"
+          ],
+          [
+            "28 de noviembre de 2026",
+            "Pakistán comunica conversación en directo con Ali a bordo"
+          ],
+          [
+            "Distinción precisa",
+            "Primer pakistaní en órbita y primer visitante extranjero de Tiangong"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "El Ministerio de Planificación publicó también un relato fechado del lanzamiento. Las fuentes respaldan despegue, llegada y participación, no solo formación o reserva. No establecen un regreso completado ni resultados científicos finales. [Fuente · pc.gov.pk](https://pc.gov.pk/web/press/get_press/1804)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué precisar «primer astronauta orbital»"
+      },
+      {
+        "type": "paragraph",
+        "text": "El comunicado de Virgin Galactic del 6 de octubre de 2023 incluye a Namira Salim entre los pasajeros de Galactic 04 y comunica un apogeo de 54 millas. Fue un trayecto suborbital que no circundó la Tierra ni se acopló a una estación. Precedió al de Ali en más de tres años. [Fuente · investors.virgingalactic.com](https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx)"
+      },
+      {
+        "type": "subheading",
+        "text": "La altitud no basta para estar en órbita"
+      },
+      {
+        "type": "paragraph",
+        "text": "La NASA explica la órbita como caída libre continua alrededor de la Tierra: el movimiento lateral permite que la trayectoria siga curvándose alrededor del planeta. La gravedad continúa presente. Una trayectoria suborbital puede alcanzar gran altura y regresar sin mantener esa órbita. Es una diferencia física, no una valoración de las experiencias personales. [Fuente · science.nasa.gov](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Decir que Ali fue el primer pakistaní en realizar cualquier vuelo espacial repetiría una celebración oficial incompleta. Precisar primera órbita y primera visita extranjera a Tiangong reconoce ambos antecedentes."
+      },
+      {
+        "type": "heading",
+        "text": "El acuerdo que permitió la misión"
+      },
+      {
+        "type": "paragraph",
+        "text": "SUPARCO describe un acuerdo de febrero de 2025 con la agencia china para seleccionar y formar candidatos. Su cronología identifica después a Ali y Khurram Daud, este como suplente. Cooperaron en selección, exámenes médicos y de aptitud, entrenamiento y preparación operativa. [Fuente · suparco.gov.pk](https://suparco.gov.pk/major-programmes/astronaut-program.html) [Fuente · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una página antigua puede seguir presentando el vuelo como objetivo futuro aunque una actualización posterior confirme su realización. El acuerdo establece el marco; las noticias de noviembre de 2026 establecen el vuelo. Las fechas explican esa diferencia."
+      },
+      {
+        "type": "heading",
+        "text": "Qué investigará el programa científico"
+      },
+      {
+        "type": "paragraph",
+        "text": "El portal describe cuatro proyectos pakistaníes sobre blindaje compuesto, materiales autorreparables, quinoa y crecimiento de microalgas y cianobacterias. Abarcan materiales y biología espacial. El papel de especialista de carga útil vincula el hito a tareas de preparación, manipulación y observación. [Fuente · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Son objetivos, no prueba de que un nuevo blindaje, cultivo o soporte vital esté listo. Se necesitan mediciones, controles y análisis. Instalación, exposición, retorno de muestras y publicación pueden ser fases diferentes. El valor dependerá de la evidencia producida."
+      },
+      {
+        "type": "heading",
+        "text": "Una misión compartida no es un lanzador independiente"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cohete, nave y estación eran chinos. Pakistán aportó participante e investigación mediante el programa bilateral. Atribuir cada capacidad no resta mérito: distingue participación humana, propiedad de satélites y capacidad de lanzamiento tripulado propio."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nuestro [artículo de Astérix](/articles/asterix-satellite-france-november-26-1965/) examina una distinción parecida entre primer satélite y primer lanzamiento nacional. Comparar sirve para aclarar logros, no para ordenar misiones diferentes en una clasificación simplista."
+      },
+      {
+        "type": "heading",
+        "text": "Diplomacia y una actualización desde la órbita"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pakistán publicó correspondencia presidencial el 25 de noviembre. La oficina informativa del Consejo de Estado chino describió el alcance internacional el día 27. Son registros primarios de objetivos oficiales, no mediciones independientes de impacto económico o de opinión pública. [Fuente · pid.gov.pk](https://pid.gov.pk/site/press_detail/34968) [Fuente · english.scio.gov.cn](https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El 28 de noviembre se comunicó una conversación entre Ali a bordo y dirigentes pakistaníes. Aporta seguimiento después de la llegada. Los horarios de regreso siguen siendo planes hasta que un registro operativo fechado confirme el aterrizaje; aquí no se convierten en hechos consumados. [Fuente · pid.gov.pk](https://pid.gov.pk/site/press_detail/35027)"
+      },
+      {
+        "type": "heading",
+        "text": "El hito y el trabajo posterior"
+      },
+      {
+        "type": "paragraph",
+        "text": "La historia duradera combina visita orbital verificada, preparación, cooperación e investigación. Su importancia futura dependerá de formación sostenida, resultados publicados y nuevas colaboraciones efectivas. Las posibilidades no deben adelantarse como resultados."
+      },
+      {
+        "type": "paragraph",
+        "text": "Descubre también [Pangea y la reconstrucción continental](/articles/pangaea-supercontinent-continental-drift/) y [las piscinas de salmuera del mar Rojo](/articles/red-sea-brine-pools-underwater-lakes/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · astronaut.suparco.gov.pk",
+        "url": "https://astronaut.suparco.gov.pk/timeline"
+      },
+      {
+        "label": "Fuente · pid.gov.pk",
+        "url": "https://pid.gov.pk/site/press_detail/35027"
+      },
+      {
+        "label": "Fuente · pc.gov.pk",
+        "url": "https://pc.gov.pk/web/press/get_press/1804"
+      },
+      {
+        "label": "Fuente · english.scio.gov.cn",
+        "url": "https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html"
+      },
+      {
+        "label": "Fuente · investors.virgingalactic.com",
+        "url": "https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx"
+      },
+      {
+        "label": "Fuente · science.nasa.gov",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"
+      },
+      {
+        "label": "Fuente · suparco.gov.pk",
+        "url": "https://suparco.gov.pk/major-programmes/astronaut-program.html"
+      },
+      {
+        "label": "Fuente · pid.gov.pk",
+        "url": "https://pid.gov.pk/site/press_detail/34968"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Quién es el primer pakistaní en órbita?",
+        "answer": "Muhammad Zeeshan Ali alcanzó la órbita en Shenzhou-24 el 25 de noviembre de 2026 y visitó Tiangong."
+      },
+      {
+        "question": "¿Fue el primer pakistaní en realizar cualquier vuelo espacial?",
+        "answer": "Esa formulación omite el vuelo suborbital de Namira Salim del 6 de octubre de 2023. El hito de Ali es orbital y su visita a Tiangong."
+      },
+      {
+        "question": "¿Pakistán lanzó su propio cohete tripulado?",
+        "answer": "No. Ali viajó en una nave china lanzada por un Long March 2F desde Jiuquan dentro de la cooperación bilateral."
+      },
+      {
+        "question": "¿Los experimentos ya demostraron beneficios prácticos?",
+        "answer": "Un plan o la instalación de un experimento no establece resultados finales. Análisis y publicación son etapas posteriores diferentes."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/pakistan-first-orbital-astronaut-tiangong/",
+    "path": "/fr/articles/pakistan-first-orbital-astronaut-tiangong/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "Le premier astronaute orbital pakistanais rejoint la station chinoise Tiangong",
+    "seoTitle": "Premier astronaute orbital pakistanais : le cap Tiangong",
+    "seoTitleAbsolute": true,
+    "description": "Muhammad Zeeshan Ali a rejoint Tiangong en novembre 2026. Mission, recherches et différence avec le vol suborbital de Namira Salim expliquées.",
+    "excerpt": "Muhammad Zeeshan Ali a rejoint Tiangong en novembre 2026. Mission, recherches et différence avec le vol suborbital de Namira Salim expliquées.",
+    "headlineHighlights": {
+      "red": "pakistanais",
+      "gold": "Tiangong"
+    },
+    "keywords": [
+      "pakistanais",
+      "Tiangong"
+    ],
+    "searchIntent": "Muhammad Zeeshan Ali a rejoint Tiangong en novembre 2026. Mission, recherches et différence avec le vol suborbital de Namira Salim expliquées.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/pakistan-first-orbital-astronaut-tiangong.jpg",
+      "alt": "Illustration éditoriale par IA d’un astronaute pakistanais imaginaire dans une station conceptuelle",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Muhammad Zeeshan Ali a atteint l’orbite à bord de Shenzhou-24 le 25 novembre 2026, devenant le premier Pakistanais en orbite et le premier visiteur étranger de Tiangong. SUPARCO décrit décollage et amarrage ; un communiqué gouvernemental du 28 novembre rapporte une conversation avec lui à bord. Il s’agit d’un vol réalisé, pas d’une simple sélection annoncée. [Source · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline) [Source · pid.gov.pk](https://pid.gov.pk/site/press_detail/35027)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cette précision n’efface pas le voyage suborbital de Namira Salim en 2023. Le nouveau jalon concerne un laboratoire orbital, atteint grâce à une coopération plutôt qu’à un lanceur habité national indépendant."
+      },
+      {
+        "type": "heading",
+        "text": "Le vol confirmé par les sources officielles"
+      },
+      {
+        "type": "paragraph",
+        "text": "SUPARCO présente Ali comme spécialiste de charge utile, avec Tang Hongbo et Wu Yi. Shenzhou-24 a décollé de Jiuquan sur une Longue Marche 2F. La chronologie décrit ensuite rendez-vous automatique et amarrage au port avant du module central Tianhe le 25 novembre. [Source · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_646]]",
+        "caption": "La mission : une première précisément définie",
+        "headings": [
+          "Date",
+          "Jalon vérifié"
+        ],
+        "rows": [
+          [
+            "6 octobre 2023",
+            "Vol suborbital Galactic 04 de Namira Salim"
+          ],
+          [
+            "Février 2025",
+            "Accord de coopération entre Chine et Pakistan"
+          ],
+          [
+            "Avril 2026",
+            "Deux candidats pakistanais sélectionnés selon SUPARCO"
+          ],
+          [
+            "25 novembre 2026",
+            "Décollage de Shenzhou-24 avec Muhammad Zeeshan Ali"
+          ],
+          [
+            "25 novembre 2026",
+            "Amarrage et arrivée rapportés par la chronologie officielle"
+          ],
+          [
+            "28 novembre 2026",
+            "Conversation en direct annoncée avec Ali à bord"
+          ],
+          [
+            "Distinction",
+            "Premier Pakistanais en orbite et premier visiteur étranger de Tiangong"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Le ministère pakistanais de la Planification a publié son propre récit daté du lancement. Les sources établissent donc décollage, arrivée et participation à bord, pas seulement entraînement ou réservation. Elles ne prouvent ni retour achevé ni résultats scientifiques définitifs. [Source · pc.gov.pk](https://pc.gov.pk/web/press/get_press/1804)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi préciser « premier astronaute orbital » ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le communiqué de Virgin Galactic du 6 octobre 2023 compte Namira Salim parmi les passagers de Galactic 04 et rapporte un apogée de 54 miles. Ce vol suborbital ne faisait pas le tour de la Terre et ne rejoignait pas une station. Il précédait celui d’Ali de plus de trois ans. [Source · investors.virgingalactic.com](https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx)"
+      },
+      {
+        "type": "subheading",
+        "text": "L’altitude ne suffit pas à créer une orbite"
+      },
+      {
+        "type": "paragraph",
+        "text": "La NASA décrit l’orbite comme une chute libre continue autour de la Terre : la vitesse latérale permet à la trajectoire de contourner la planète. La gravité reste présente. Une trajectoire suborbitale peut monter très haut puis revenir sans entretenir cette orbite. La distinction est physique, sans hiérarchiser les expériences personnelles. [Source · science.nasa.gov](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dire qu’Ali serait le premier Pakistanais à avoir effectué tout vol spatial reprendrait une formulation célébratoire incomplète. Préciser première orbite et première visite étrangère à Tiangong reconnaît les deux histoires."
+      },
+      {
+        "type": "heading",
+        "text": "L’accord à l’origine du programme"
+      },
+      {
+        "type": "paragraph",
+        "text": "SUPARCO décrit un accord de février 2025 avec l’agence chinoise pour sélectionner et former des candidats. Sa chronologie identifie ensuite Ali et Khurram Daud, ce dernier comme remplaçant. La coopération associe sélection, examens médicaux et d’aptitude, formation et préparation opérationnelle. [Source · suparco.gov.pk](https://suparco.gov.pk/major-programmes/astronaut-program.html) [Source · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une ancienne page peut encore présenter le vol comme futur alors qu’une actualisation ultérieure confirme sa réalisation. L’accord de 2025 définit le cadre ; les comptes rendus de novembre 2026 établissent le vol. La date des documents explique cette différence."
+      },
+      {
+        "type": "heading",
+        "text": "Ce que les recherches doivent étudier"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le portail décrit quatre projets pakistanais sur les protections composites, les matériaux autoréparants, le quinoa et la croissance de microalgues et cyanobactéries. Ils abordent matériaux et biologie spatiale. Le rôle de spécialiste de charge utile relie le jalon national à des opérations scientifiques préparées. [Source · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ce sont des objectifs, pas la démonstration qu’un nouveau blindage, une culture ou un système de survie soit prêt. Mesures, contrôles et analyses restent nécessaires. Installation, exposition, retour d’échantillons et publication peuvent constituer des étapes distinctes. La valeur dépendra des données."
+      },
+      {
+        "type": "heading",
+        "text": "Coopérer ne signifie pas disposer de son propre lanceur"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fusée, vaisseau et station étaient chinois. Le Pakistan apportait participant et recherche dans le programme bilatéral. Cette attribution précise les capacités sans diminuer l’engagement. Participation humaine, possession d’un satellite et lancement habité indépendant sont des catégories différentes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Notre [article sur Astérix](/articles/asterix-satellite-france-november-26-1965/) explique une distinction comparable entre premier satellite et premier satellite lancé nationalement. Une comparaison historique doit clarifier, pas fabriquer un classement simpliste de missions différentes."
+      },
+      {
+        "type": "heading",
+        "text": "Diplomatie et nouvelles datées depuis l’orbite"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le Pakistan a publié le 25 novembre une correspondance présidentielle célébrant la coopération. Le bureau d’information du Conseil des affaires d’État chinois en décrivait la portée internationale le 27 novembre. Ce sont des sources primaires sur les objectifs politiques, pas des mesures indépendantes d’impact économique ou d’opinion. [Source · pid.gov.pk](https://pid.gov.pk/site/press_detail/34968) [Source · english.scio.gov.cn](https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le communiqué du 28 novembre rapporte un échange en direct entre Ali à bord et les dirigeants pakistanais. Il donne un point de suivi après l’arrivée. Un calendrier de retour reste prévisionnel tant qu’un compte rendu daté ne confirme pas l’atterrissage ; nous ne le transformons pas en fait accompli. [Source · pid.gov.pk](https://pid.gov.pk/site/press_detail/35027)"
+      },
+      {
+        "type": "heading",
+        "text": "Le jalon et la suite du travail"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le récit durable associe visite orbitale vérifiée, formation, coopération et recherche. Sa portée future dépendra des publications, des compétences entretenues et de nouvelles missions effectivement réalisées. Les possibilités ne doivent pas devenir des résultats anticipés."
+      },
+      {
+        "type": "paragraph",
+        "text": "Découvrez aussi [la reconstruction de la Pangée](/articles/pangaea-supercontinent-continental-drift/) et [les bassins de saumure de la mer Rouge](/articles/red-sea-brine-pools-underwater-lakes/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · astronaut.suparco.gov.pk",
+        "url": "https://astronaut.suparco.gov.pk/timeline"
+      },
+      {
+        "label": "Source · pid.gov.pk",
+        "url": "https://pid.gov.pk/site/press_detail/35027"
+      },
+      {
+        "label": "Source · pc.gov.pk",
+        "url": "https://pc.gov.pk/web/press/get_press/1804"
+      },
+      {
+        "label": "Source · english.scio.gov.cn",
+        "url": "https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html"
+      },
+      {
+        "label": "Source · investors.virgingalactic.com",
+        "url": "https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx"
+      },
+      {
+        "label": "Source · science.nasa.gov",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"
+      },
+      {
+        "label": "Source · suparco.gov.pk",
+        "url": "https://suparco.gov.pk/major-programmes/astronaut-program.html"
+      },
+      {
+        "label": "Source · pid.gov.pk",
+        "url": "https://pid.gov.pk/site/press_detail/34968"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Qui est le premier Pakistanais en orbite ?",
+        "answer": "Muhammad Zeeshan Ali a atteint l’orbite à bord de Shenzhou-24 le 25 novembre 2026 et visité Tiangong."
+      },
+      {
+        "question": "Est-il le premier Pakistanais à avoir effectué un vol spatial ?",
+        "answer": "Cette formulation oublie le vol suborbital de Namira Salim le 6 octobre 2023. La première d’Ali concerne l’orbite et Tiangong."
+      },
+      {
+        "question": "Le Pakistan a-t-il lancé sa propre fusée habitée ?",
+        "answer": "Non. Le vol utilisait un vaisseau chinois et une Longue Marche 2F depuis Jiuquan dans le cadre de la coopération bilatérale."
+      },
+      {
+        "question": "Les expériences ont-elles déjà démontré des bénéfices pratiques ?",
+        "answer": "Un programme annoncé ou une installation ne constitue pas un résultat final. Analyse et publication sont des étapes distinctes."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/palestine-a-humanitarian-crisis-the-world-cannot-ignore/",
     "path": "/ar/articles/palestine-a-humanitarian-crisis-the-world-cannot-ignore/",
     "kind": "article",
@@ -413683,6 +415123,720 @@
         "answer": "Non. Elle représente une coopération de conservation et un geste public de bonne volonté, pas un règlement des désaccords commerciaux, technologiques ou sécuritaires."
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/pangaea-supercontinent-continental-drift/",
+    "path": "/ar/articles/pangaea-supercontinent-continental-drift/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "بانجيا: حين شكلت قارات الأرض قارة عظمى",
+    "seoTitle": "بانجيا: القارة العظمى وأدلة تشكلها وتفككها",
+    "seoTitleAbsolute": true,
+    "description": "كيف أعاد العلماء بناء بانجيا؟ شرح للانجراف القاري وأدلة الأحافير وقاع المحيط والتفكك التدريجي الذي أسهم في تشكيل محيطات العالم الحالية.",
+    "excerpt": "كيف أعاد العلماء بناء بانجيا؟ شرح للانجراف القاري وأدلة الأحافير وقاع المحيط والتفكك التدريجي الذي أسهم في تشكيل محيطات العالم الحالية.",
+    "headlineHighlights": {
+      "red": "بانجيا",
+      "gold": "قارة عظمى"
+    },
+    "keywords": [
+      "بانجيا",
+      "قارة عظمى"
+    ],
+    "searchIntent": "كيف أعاد العلماء بناء بانجيا؟ شرح للانجراف القاري وأدلة الأحافير وقاع المحيط والتفكك التدريجي الذي أسهم في تشكيل محيطات العالم الحالية.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/pangaea-supercontinent-continental-drift.jpg",
+      "alt": "رسم تحريري بالذكاء الاصطناعي لقارة عظمى متخيلة وليس خريطة جغرافية قديمة معتمدة",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "كانت بانجيا قارة عظمى جمعت الكتل القارية الرئيسية قبل انفصالها التدريجي وتشكيل جانب من جغرافية الحاضر. وتصف هيئة المسح الجيولوجي الأميركية اتصالاً عاماً بين نحو 300 و200 مليون سنة مضت. لم تكن الأرض بلا محيط، ولم ينقسم التجمع إلى دول اليوم في حدث واحد. [المصدر · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يسهل تشابه ساحلي أفريقيا وأميركا الجنوبية الأطلسيين تصور الفكرة، لكن الدليل لا يقتصر على أحجية خرائط. تجمع إعادة البناء الأحافير والصخور والإشارات المغناطيسية وتاريخ الأحواض المحيطية لصوغ تفسير قابل للاختبار."
+      },
+      {
+        "type": "heading",
+        "text": "تجمع يتغير مع الزمن"
+      },
+      {
+        "type": "paragraph",
+        "text": "جمعت الاصطدامات القارات عبر الزمن الجيولوجي. وقبل نحو 300 مليون سنة كان كثير من اليابسة القارية متصلاً، وقبل نحو 200 مليون بدأت مراحل تصدع وانفصال مهمة. هذه تواريخ تقريبية لتطور طويل وليست بداية ونهاية متزامنتين لكل هامش. [المصدر · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_647]]",
+        "caption": "بانجيا: الزمن والأدلة",
+        "headings": [
+          "العنصر",
+          "المعنى العلمي"
+        ],
+        "rows": [
+          [
+            "الفترة التقريبية",
+            "تصف USGS اتصال القارات منذ نحو 300 إلى 200 مليون سنة"
+          ],
+          [
+            "التفكك",
+            "تتابع طويل من التصدع والانتشار، وليس انفجاراً واحداً"
+          ],
+          [
+            "1912",
+            "فيغنر يطور حجة الانجراف القاري"
+          ],
+          [
+            "الأدلة اللاحقة",
+            "حداثة القاع وانعكاسات المغناطيسية والانتشار وتوزع الزلازل"
+          ],
+          [
+            "الصفيحة والقارة",
+            "قد تضم الصفيحة غلافاً صخرياً قارياً ومحيطياً"
+          ],
+          [
+            "إعادة البناء",
+            "نموذج لزمن محدد تقيده الأدلة الجيولوجية"
+          ],
+          [
+            "ليست الأولى",
+            "تتطلب القارات العظمى الأقدم سجلات أقدم محفوظة"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "تغير البر والبحر خلال الفترة، ولذلك تحتاج الخريطة إلى عمر محدد. وعبارة كل القارات كانت واحدة تلخص تجمعاً رئيسياً، ولا تعني أن كل جزيرة وقطعة قشرة مغمورة بقيت داخل محيط مبسط واحد طوال الفترة."
+      },
+      {
+        "type": "heading",
+        "text": "اقتراح فيغنر والأدلة التي جمعها"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصف USGS منشورات ألفريد فيغنر في 1912 بأنها صياغة رئيسية للانجراف القاري. جعلت أحافير متشابهة وتكوينات صخرية متوافقة وآثار مناخ قديم فكرة الاتصال معقولة. كانت أوضاع القارات الحالية وحدها عاجزة عن تفسير بعض الروابط. [المصدر · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/historical.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تحفظ مكتبة الكونغرس خرائط تاريخية وتعرض إعادة بناء في الطبعة الثالثة من عمل فيغنر عام 1922. إنها سجلات لحجة علمية في زمن معين، وليست صوراً التقطت للأرض القديمة. وتطورها جزء من اختبار الفكرة. [المصدر · blogs.loc.gov](https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا لا يكفي تطابق السواحل؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتأثر السواحل الحالية بمستوى البحر والترسيب والتعرية، وليست حدوداً قارية ثابتة. ينبغي مقارنة الهوامش والصخور المؤرخة لا إجبار كل خليج على التطابق. وتحتاج الأحافير إلى تعريف وتأريخ وسياق بيئي."
+      },
+      {
+        "type": "paragraph",
+        "text": "لا يثبت شبه واحد إعادة البناء كلها. القوة في اتفاق أنواع مستقلة من الأدلة. والاختلاف على دوران كتلة أو موضع حد معين ليس إنكاراً لحركة القارات نفسها."
+      },
+      {
+        "type": "heading",
+        "text": "كيف غير قاع المحيط النقاش؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تشدد USGS على حداثة القاع وبنيته وانعكاسات المجال المغناطيسي وانتشار القاع وتوزع الزلازل والبراكين. أمكن تفسير الأشرطة المغناطيسية المتناوبة على جانبي الحيود مع نشوء القشرة المحيطية وحركتها. [المصدر · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/developing.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "الصفيحة ليست مرادفاً للقارة"
+      },
+      {
+        "type": "paragraph",
+        "text": "الصفيحة كتلة من الغلاف الصخري قد تضم أجزاء قارية ومحيطية. لا تتطلب النظرية الحديثة أن تشق قارة منفردة طريقها عبر قاع ثابت. تنشأ مواد محيطية عند الحدود المتباعدة، فيما تستوعب حدود أخرى التقارب أو الحركة الجانبية. ويوفر ذلك إطاراً فيزيائياً أوسع. [المصدر · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/tectonic.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يرى رائد فضاء سطحاً مدهشاً، لكن المشهد وحده لا يثبت الآلية. تختبرها الملاحظات الجيولوجية والجيوفيزيائية. ولذلك تتجاوز قصة بانجيا شكل السواحل على الخريطة."
+      },
+      {
+        "type": "heading",
+        "text": "التفكك الذي فتح الأطلسي"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصف USGS تصدعاً بين أفريقيا وأميركا الجنوبية والشمالية، ثم اتساع أحواض المحيط واستمرار الإمداد البركاني عند حيد وسط الأطلسي. وقد بردت هوامش متصدعة ومرتفعة ثم هبطت مع اتساع المحيط، مما يفسر بعض الهوامش الأطلسية الخاملة الحالية. [المصدر · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لم يكن ذلك شقاً واحداً صنع محيطات الحاضر كلها دفعة واحدة. انفصلت المناطق في أزمنة مختلفة. وذكر نحو 200 مليون سنة يعرّف بداية العملية ولا يؤرخ كل انفصال أو بناء جبلي لاحق باللحظة نفسها."
+      },
+      {
+        "type": "heading",
+        "text": "قارة عملاقة لا تعني مناخاً واحداً"
+      },
+      {
+        "type": "paragraph",
+        "text": "تؤثر الكتلة البرية الواسعة في البعد عن البحر والتسخين الموسمي والدوران الجوي. ودرست ورقة في Nature Geoscience عام 2023 تطور نظام موسمي واسع لبانجيا إلى الأنظمة اللاحقة، باستخدام الأدلة الجيولوجية والمحاكاة لفحص مساحة القارات وعرضها الجغرافي وتجزؤها. [المصدر · www.nature.com](https://www.nature.com/articles/s41561-023-01288-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "هذه إعادة بناء وتفسيرات نمذجة وليست قياسات طقس مأخوذة في العصر الثلاثي. لا يصح وصف بانجيا كلها بالصحراء أو بالمناخ المداري. تؤثر التضاريس والغلاف الجوي والزمن وخط العرض أيضاً."
+      },
+      {
+        "type": "heading",
+        "text": "ما قبل بانجيا وما بعدها"
+      },
+      {
+        "type": "paragraph",
+        "text": "لم تكن بانجيا أول تجمع قاري. توضح USGS أن التاريخ الأقدم يُستعاد أساساً من صخور وأحافير وبنى قارية محفوظة، لأن كثيراً من القاع المحيطي القديم أُعيد تدويره. لذلك تختلف اكتمالات السجلات القديمة عن الأحواض الأحدث. [المصدر · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/Pangaea.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وينطبق الحذر على خرائط قارة عظمى مستقبلية؛ فهي نماذج بافتراضات وليست أحداثاً معلومة بالتفصيل. وصورتنا بالذكاء الاصطناعي أكثر محدودية: تصور فني وليس إعادة بناء مؤرخة موثقة."
+      },
+      {
+        "type": "heading",
+        "text": "كوكب متحرك يُفهم بالأدلة"
+      },
+      {
+        "type": "paragraph",
+        "text": "أهمية بانجيا أن لسطح الأرض تاريخاً يمكن استعادته ومقارنته ومراجعته. يدعم الاستنتاج العام اتفاق الأدلة رغم بقاء عدم يقين في تفاصيل الخرائط."
+      },
+      {
+        "type": "paragraph",
+        "text": "تابع القراءة عن [أحواض البحر الأحمر الملحية](/articles/red-sea-brine-pools-underwater-lakes/)، و[اكتشاف أحفورة لوسي](/articles/lucy-fossil-discovery-1974-human-evolution/)، و[أول باكستاني في المدار](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.usgs.gov",
+        "url": "https://www.usgs.gov/faqs/what-was-pangea"
+      },
+      {
+        "label": "المصدر · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/historical.html"
+      },
+      {
+        "label": "المصدر · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/developing.html"
+      },
+      {
+        "label": "المصدر · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html"
+      },
+      {
+        "label": "المصدر · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/Pangaea.html"
+      },
+      {
+        "label": "المصدر · blogs.loc.gov",
+        "url": "https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/"
+      },
+      {
+        "label": "المصدر · www.nature.com",
+        "url": "https://www.nature.com/articles/s41561-023-01288-y"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل كانت بانجيا موجودة؟",
+        "answer": "نعم. تدعمها ملاحظات جيولوجية مستقلة متعددة، مع اختلاف تفاصيل النماذج بحسب الزمن والأدلة المستخدمة."
+      },
+      {
+        "question": "متى تفككت؟",
+        "answer": "بدأ التفكك عموماً قبل نحو 200 مليون سنة عبر مراحل متتابعة من التصدع وفتح المحيطات، لا في يوم محدد."
+      },
+      {
+        "question": "هل تحركت القارات خلال قاع محيطي ثابت؟",
+        "answer": "لا. تصف تكتونية الصفائح حركة غلاف صخري قد يضم مواد قارية ومحيطية معاً."
+      },
+      {
+        "question": "هل الصورة خريطة دقيقة للأرض القديمة؟",
+        "answer": "لا. إنها صورة مفاهيمية بالذكاء الاصطناعي. تحتاج إعادة البناء العلمية إلى عمر وأدلة ونموذج محدد."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/pangaea-supercontinent-continental-drift/",
+    "path": "/es/articles/pangaea-supercontinent-continental-drift/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "Pangea: cuando los continentes formaban un supercontinente",
+    "seoTitle": "Pangea: el supercontinente y las pruebas de su ruptura",
+    "seoTitleAbsolute": true,
+    "description": "¿Cómo reconstruyen los científicos Pangea? Deriva continental, fósiles, fondo oceánico y fragmentación gradual que ayudó a formar los océanos actuales.",
+    "excerpt": "¿Cómo reconstruyen los científicos Pangea? Deriva continental, fósiles, fondo oceánico y fragmentación gradual que ayudó a formar los océanos actuales.",
+    "headlineHighlights": {
+      "red": "Pangea",
+      "gold": "supercontinente"
+    },
+    "keywords": [
+      "Pangea",
+      "supercontinente"
+    ],
+    "searchIntent": "¿Cómo reconstruyen los científicos Pangea? Deriva continental, fósiles, fondo oceánico y fragmentación gradual que ayudó a formar los océanos actuales.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/pangaea-supercontinent-continental-drift.jpg",
+      "alt": "Ilustración editorial con IA de un supercontinente imaginario, no un mapa paleogeográfico validado",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Pangea fue un supercontinente que reunió las principales masas continentales antes de una separación gradual que configuró parte de la geografía actual. El USGS describe una configuración conectada aproximadamente entre hace 300 y 200 millones de años. No era un planeta sin océano ni un bloque que explotara en los países de hoy. [Fuente · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los contornos atlánticos de África y Sudamérica facilitan imaginarlo. Pero la reconstrucción no depende solo de un puzle: combina fósiles, rocas, magnetismo antiguo e historia de las cuencas oceánicas para ofrecer una explicación comprobable."
+      },
+      {
+        "type": "heading",
+        "text": "Un ensamblaje que evolucionó"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las colisiones reunieron continentes durante largos periodos. Hace unos 300 millones de años gran parte de la tierra continental estaba unida; hacia 200 millones comenzaban importantes separaciones. Son fechas aproximadas de un desarrollo prolongado, no límites simultáneos para todas las márgenes. [Fuente · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_647]]",
+        "caption": "Pangea: tiempo y evidencia",
+        "headings": [
+          "Punto",
+          "Interpretación"
+        ],
+        "rows": [
+          [
+            "Intervalo general",
+            "USGS describe una configuración unida hace unos 300 a 200 millones de años"
+          ],
+          [
+            "Ruptura",
+            "Secuencia larga de rifting y expansión, no una explosión"
+          ],
+          [
+            "1912",
+            "Wegener desarrolla el argumento de la deriva continental"
+          ],
+          [
+            "Pruebas posteriores",
+            "Fondos jóvenes, inversiones magnéticas, expansión y distribución sísmica"
+          ],
+          [
+            "Placa y continente",
+            "Una placa puede incluir litosfera continental y oceánica"
+          ],
+          [
+            "Reconstrucción",
+            "Modelo para una fecha, limitado por evidencia geológica"
+          ],
+          [
+            "No fue el primero",
+            "Los supercontinentes anteriores requieren registros más antiguos"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Tierra y mar cambiaban durante ese intervalo. Cada mapa necesita una edad. Decir que todos los continentes eran uno resume el ensamblaje principal, sin asegurar que toda isla o fragmento sumergido perteneciera siempre a un contorno sencillo."
+      },
+      {
+        "type": "heading",
+        "text": "Wegener y las observaciones que relacionó"
+      },
+      {
+        "type": "paragraph",
+        "text": "USGS destaca las publicaciones de Alfred Wegener de 1912 como formulación importante de la deriva. Fósiles semejantes, formaciones geológicas coincidentes y señales climáticas antiguas apoyaban una conexión pasada difícil de explicar solo con las posiciones actuales. [Fuente · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/historical.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Biblioteca del Congreso conserva mapas históricos y describe una reconstrucción de la tercera edición de 1922 de su obra. Son documentos de un argumento científico fechado, no imágenes de satélite de la Tierra antigua. Sus cambios forman parte de contrastar la idea. [Fuente · blogs.loc.gov](https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué no bastan las costas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las costas actuales dependen de nivel del mar, sedimentos y erosión; no son fronteras continentales permanentes. Hay que comparar márgenes e historias de rocas fechadas, sin forzar cada bahía. Los fósiles también necesitan identificación y contexto ambiental."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ningún parecido aislado demuestra todo el mapa. La fuerza proviene de pruebas independientes concordantes. Discutir una rotación concreta no equivale a rechazar el movimiento continental."
+      },
+      {
+        "type": "heading",
+        "text": "El fondo oceánico cambió el debate"
+      },
+      {
+        "type": "paragraph",
+        "text": "USGS destaca juventud del fondo, inversiones magnéticas, expansión oceánica y distribución de terremotos y volcanes. Las franjas magnéticas alternas a ambos lados de dorsales podían interpretarse junto con la creación y movimiento de corteza oceánica. [Fuente · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/developing.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "Placa no significa continente"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una placa litosférica puede contener partes continentales y oceánicas. La teoría moderna no exige que un continente atraviese por sí solo un fondo fijo. En límites divergentes se forma material; otros límites permiten convergencia o deslizamiento lateral. Así se amplía el marco físico de la deriva. [Fuente · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/tectonic.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La visión desde órbita es espectacular, pero no establece por sí sola el mecanismo. Se contrasta mediante geología y geofísica. Pangea conecta historia de las ideas y observaciones que superan los contornos cartográficos."
+      },
+      {
+        "type": "heading",
+        "text": "La ruptura y la apertura del Atlántico"
+      },
+      {
+        "type": "paragraph",
+        "text": "USGS describe rifting entre África, Sudamérica y Norteamérica, posterior ensanchamiento de cuencas y aporte volcánico continuo en la dorsal mesoatlántica. Bordes fallados y elevados pudieron enfriarse y hundirse, explicando algunas márgenes pasivas atlánticas actuales. [Fuente · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+      },
+      {
+        "type": "paragraph",
+        "text": "No fue una única fractura que creara todos los océanos a la vez. Las regiones se separaron en momentos distintos. La referencia de 200 millones de años introduce el proceso, sin fechar cada separación posterior."
+      },
+      {
+        "type": "heading",
+        "text": "Un gran continente no tenía un único clima"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una masa terrestre extensa influye en distancia al mar, calentamiento estacional y circulación. Un estudio de Nature Geoscience de 2023 examinó cómo el megamonzón de Pangea evolucionó hacia sistemas posteriores mediante pruebas geológicas y simulaciones vinculadas a área, latitud y fragmentación. [Fuente · www.nature.com](https://www.nature.com/articles/s41561-023-01288-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Son reconstrucciones y modelos, no mediciones meteorológicas del Triásico. Pangea no debe presentarse como completamente desértica o tropical. También importan relieve, atmósfera, latitud y época."
+      },
+      {
+        "type": "heading",
+        "text": "Antes y después de Pangea"
+      },
+      {
+        "type": "paragraph",
+        "text": "No fue el primer ensamblaje continental. USGS explica que los registros más antiguos dependen en gran medida de rocas, fósiles y estructuras continentales conservados porque mucho fondo oceánico fue reciclado. El archivo antiguo es diferente y suele ser menos completo. [Fuente · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/Pangaea.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lo mismo exige cautela con mapas de un futuro supercontinente: son modelos con supuestos, no hechos conocidos en detalle. Nuestra ilustración con IA es aún más limitada, un concepto artístico sin una edad geológica validada."
+      },
+      {
+        "type": "heading",
+        "text": "Reconstruir un planeta móvil"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pangea demuestra que la superficie tiene una historia recuperable, comparable y revisable. La conclusión general descansa en evidencia convergente aunque los mapas particulares conserven incertidumbres."
+      },
+      {
+        "type": "paragraph",
+        "text": "Explora también [las salmueras del mar Rojo](/articles/red-sea-brine-pools-underwater-lakes/), [el descubrimiento de Lucy](/articles/lucy-fossil-discovery-1974-human-evolution/) y [el primer pakistaní en órbita](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.usgs.gov",
+        "url": "https://www.usgs.gov/faqs/what-was-pangea"
+      },
+      {
+        "label": "Fuente · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/historical.html"
+      },
+      {
+        "label": "Fuente · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/developing.html"
+      },
+      {
+        "label": "Fuente · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html"
+      },
+      {
+        "label": "Fuente · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/Pangaea.html"
+      },
+      {
+        "label": "Fuente · blogs.loc.gov",
+        "url": "https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/"
+      },
+      {
+        "label": "Fuente · www.nature.com",
+        "url": "https://www.nature.com/articles/s41561-023-01288-y"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Existió Pangea?",
+        "answer": "Sí. La respaldan observaciones geológicas independientes, aunque los detalles varían según el tiempo reconstruido y las pruebas."
+      },
+      {
+        "question": "¿Cuándo se fragmentó?",
+        "answer": "La ruptura comenzó aproximadamente hace 200 millones de años y continuó en etapas sucesivas, no en un día concreto."
+      },
+      {
+        "question": "¿Los continentes atravesaban una corteza oceánica inmóvil?",
+        "answer": "No. La tectónica describe placas litosféricas móviles que pueden incluir materiales continentales y oceánicos."
+      },
+      {
+        "question": "¿La imagen es un mapa exacto?",
+        "answer": "No. Es una ilustración conceptual con IA. Una reconstrucción científica necesita edad, evidencia y modelo explícitos."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/pangaea-supercontinent-continental-drift/",
+    "path": "/fr/articles/pangaea-supercontinent-continental-drift/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "La Pangée : quand les continents formaient un supercontinent",
+    "seoTitle": "La Pangée : comprendre le supercontinent et sa rupture",
+    "seoTitleAbsolute": true,
+    "description": "Comment reconstituer la Pangée ? Dérive continentale, fossiles, fonds océaniques et fragmentation progressive à l’origine de la géographie actuelle.",
+    "excerpt": "Comment reconstituer la Pangée ? Dérive continentale, fossiles, fonds océaniques et fragmentation progressive à l’origine de la géographie actuelle.",
+    "headlineHighlights": {
+      "red": "Pangée",
+      "gold": "supercontinent"
+    },
+    "keywords": [
+      "Pangée",
+      "supercontinent"
+    ],
+    "searchIntent": "Comment reconstituer la Pangée ? Dérive continentale, fossiles, fonds océaniques et fragmentation progressive à l’origine de la géographie actuelle.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/pangaea-supercontinent-continental-drift.jpg",
+      "alt": "Illustration éditoriale par IA d’un supercontinent imaginaire, pas une carte paléogéographique validée",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La Pangée réunissait les grandes masses continentales avant une séparation progressive qui a façonné une partie de la géographie actuelle. L’USGS décrit une configuration connectée globalement entre 300 et 200 millions d’années. Il ne s’agissait ni d’une planète sans océan ni d’un bloc se divisant soudain en pays actuels. [Source · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les contours atlantiques de l’Afrique et de l’Amérique du Sud rendent l’idée intuitive. Mais la démonstration dépasse le puzzle : fossiles, roches, magnétisme ancien et histoire des bassins océaniques rendent la reconstruction testable."
+      },
+      {
+        "type": "heading",
+        "text": "Un assemblage qui évolue"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les collisions ont rassemblé les continents au fil du temps. Vers 300 millions d’années, une grande partie des terres continentales était réunie ; vers 200 millions, d’importants rifts et séparations commençaient. Ces dates arrondies décrivent une évolution, pas des limites identiques pour toutes les marges. [Source · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_647]]",
+        "caption": "La Pangée : temps et preuves",
+        "headings": [
+          "Point",
+          "Interprétation"
+        ],
+        "rows": [
+          [
+            "Intervalle général",
+            "Configuration réunie vers 300 à 200 millions d’années selon l’USGS"
+          ],
+          [
+            "Fragmentation",
+            "Longue succession de rifts et d’expansion, pas une explosion"
+          ],
+          [
+            "1912",
+            "Wegener développe l’argument de la dérive continentale"
+          ],
+          [
+            "Preuves ultérieures",
+            "Fonds océaniques jeunes, inversions magnétiques, expansion et séismes"
+          ],
+          [
+            "Plaque et continent",
+            "Une plaque peut inclure lithosphères continentale et océanique"
+          ],
+          [
+            "Reconstitution",
+            "Modèle daté, contraint par les données géologiques"
+          ],
+          [
+            "Pas le premier supercontinent",
+            "Les assemblages plus anciens nécessitent des archives plus anciennes"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Terres et mers ont changé pendant cet intervalle. Chaque carte doit préciser son âge. Dire que toutes les terres formaient un continent résume l’assemblage principal, sans garantir que chaque île ou fragment de croûte submergé appartenait continuellement au même contour."
+      },
+      {
+        "type": "heading",
+        "text": "Wegener et les observations qu’il reliait"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’USGS présente les publications de 1912 d’Alfred Wegener comme une formulation majeure de la dérive. Fossiles comparables, formations géologiques correspondantes et indices climatiques anciens suggéraient une connexion passée. Les positions actuelles seules expliquaient difficilement certains rapprochements. [Source · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/historical.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Bibliothèque du Congrès conserve des cartes historiques et évoque une reconstruction de la troisième édition de 1922 de son ouvrage. Ces documents montrent un argument scientifique daté, pas une photographie de l’ancienne Terre. Leur évolution appartient à l’histoire des tests. [Source · blogs.loc.gov](https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi les littoraux ne suffisent pas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les côtes actuelles dépendent du niveau marin, des sédiments et de l’érosion. Elles ne sont pas des frontières continentales permanentes. Il faut comparer marges et roches datées plutôt que forcer chaque baie à correspondre. Les fossiles exigent aussi identification et contexte environnemental."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aucune ressemblance isolée ne démontre toute la carte. La force vient de données indépendantes qui convergent. Une incertitude sur une rotation précise ne signifie pas que le mouvement des continents serait remis en cause."
+      },
+      {
+        "type": "heading",
+        "text": "L’apport décisif des fonds océaniques"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’USGS souligne la jeunesse du plancher, les inversions magnétiques, l’expansion océanique et la répartition des séismes et volcans. Des bandes magnétiques alternées de part et d’autre des dorsales pouvaient être reliées à la création et au déplacement de la croûte océanique. [Source · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/developing.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "Plaques et continents diffèrent"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une plaque lithosphérique peut réunir parties continentales et océaniques. La théorie ne fait pas traverser un continent seul à travers un fond immobile. De nouveaux matériaux apparaissent aux limites divergentes ; d’autres frontières permettent convergence ou coulissage. Ce cadre explique plus largement les observations de dérive. [Source · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/tectonic.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La vue depuis l’orbite est spectaculaire, mais ne suffit pas à établir le mécanisme. Il est testé par la géologie et la géophysique. La Pangée relie ainsi l’histoire des idées à des observations dépassant les seuls contours."
+      },
+      {
+        "type": "heading",
+        "text": "La fragmentation et l’ouverture de l’Atlantique"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’USGS décrit des rifts entre Afrique, Amérique du Sud et Amérique du Nord, puis l’élargissement des bassins et l’apport volcanique à la dorsale médio-atlantique. Des bords continentaux faillés et surélevés ont pu refroidir et s’affaisser. Cela éclaire certaines marges passives atlantiques actuelles. [Source · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Il ne s’agit pas d’une cassure créant tous les océans simultanément. Les régions se séparent selon des calendriers différents. Le repère de 200 millions d’années introduit le processus, sans dater chaque séparation ultérieure."
+      },
+      {
+        "type": "heading",
+        "text": "Un continent géant, pas un climat uniforme"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’étendue des terres influence éloignement marin, réchauffement saisonnier et circulation. Une étude de Nature Geoscience de 2023 examine le passage d’une mégamousson pangéenne aux systèmes ultérieurs, à partir de données géologiques et de simulations liées à superficie, latitude et fragmentation. [Source · www.nature.com](https://www.nature.com/articles/s41561-023-01288-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ce sont des reconstructions, pas des relevés météo du Trias. La Pangée ne doit être décrite ni comme entièrement désertique ni comme entièrement tropicale. Relief, atmosphère, latitude et époque comptent également."
+      },
+      {
+        "type": "heading",
+        "text": "Avant et après la Pangée"
+      },
+      {
+        "type": "paragraph",
+        "text": "Elle n’était pas le premier assemblage continental. L’USGS rappelle que les histoires plus anciennes se lisent surtout dans les roches, fossiles et structures continentales conservés, une grande partie des fonds océaniques anciens ayant été recyclée. Les archives deviennent moins complètes. [Source · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/Pangaea.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "De même, une carte de futur supercontinent est un modèle fondé sur des hypothèses. Notre illustration par IA est encore plus limitée : une proposition artistique sans âge géologique validé."
+      },
+      {
+        "type": "heading",
+        "text": "Reconstruire une planète mobile"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Pangée montre qu’une histoire de la surface peut être étudiée, comparée et révisée. Le constat général repose sur des preuves convergentes, même si chaque carte garde ses incertitudes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Découvrez aussi [les saumures de la mer Rouge](/articles/red-sea-brine-pools-underwater-lakes/), [la découverte de Lucy](/articles/lucy-fossil-discovery-1974-human-evolution/) et [le premier Pakistanais en orbite](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.usgs.gov",
+        "url": "https://www.usgs.gov/faqs/what-was-pangea"
+      },
+      {
+        "label": "Source · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/historical.html"
+      },
+      {
+        "label": "Source · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/developing.html"
+      },
+      {
+        "label": "Source · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html"
+      },
+      {
+        "label": "Source · pubs.usgs.gov",
+        "url": "https://pubs.usgs.gov/gip/dynamic/Pangaea.html"
+      },
+      {
+        "label": "Source · blogs.loc.gov",
+        "url": "https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/"
+      },
+      {
+        "label": "Source · www.nature.com",
+        "url": "https://www.nature.com/articles/s41561-023-01288-y"
+      }
+    ],
+    "faq": [
+      {
+        "question": "La Pangée a-t-elle existé ?",
+        "answer": "Oui. Plusieurs observations géologiques indépendantes l’étayent, même si les détails dépendent de l’époque reconstruite et des données."
+      },
+      {
+        "question": "Quand s’est-elle fragmentée ?",
+        "answer": "La fragmentation a commencé globalement vers 200 millions d’années, par des étapes successives, pas à une date unique."
+      },
+      {
+        "question": "Les continents traversaient-ils une croûte océanique fixe ?",
+        "answer": "Non. La tectonique décrit des plaques lithosphériques mobiles pouvant réunir matériaux continentaux et océaniques."
+      },
+      {
+        "question": "L’image est-elle une carte exacte ?",
+        "answer": "Non. C’est une illustration conceptuelle par IA. Une reconstruction scientifique exige un âge, des données et un modèle explicites."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",
@@ -446945,6 +449099,720 @@
         "answer": "Les sources examinées ne l’établissent pas. La présence d’une couleur et sa fonction sont deux questions différentes."
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/red-sea-brine-pools-underwater-lakes/",
+    "path": "/ar/articles/red-sea-brine-pools-underwater-lakes/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "بحيرات البحر الأحمر الخفية: داخل الأحواض الملحية في قاعه",
+    "seoTitle": "أحواض البحر الأحمر الملحية: علم البحيرات تحت الماء",
+    "seoTitleAbsolute": true,
+    "description": "ليست بحيرات البحر الأحمر المغمورة خزانات ماء عذب بل محاليل ملحية كثيفة. شرح لتشكلها وحياتها غير المعتادة وسجلات المناخ المحفوظة فيها.",
+    "excerpt": "ليست بحيرات البحر الأحمر المغمورة خزانات ماء عذب بل محاليل ملحية كثيفة. شرح لتشكلها وحياتها غير المعتادة وسجلات المناخ المحفوظة فيها.",
+    "headlineHighlights": {
+      "red": "البحر الأحمر",
+      "gold": "الملحية"
+    },
+    "keywords": [
+      "البحر الأحمر",
+      "الملحية"
+    ],
+    "searchIntent": "ليست بحيرات البحر الأحمر المغمورة خزانات ماء عذب بل محاليل ملحية كثيفة. شرح لتشكلها وحياتها غير المعتادة وسجلات المناخ المحفوظة فيها.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/red-sea-brine-pools-underwater-lakes.jpg",
+      "alt": "رسم تحريري بالذكاء الاصطناعي لحوض ملحي ومركبة بحث متخيلين في قاع البحر",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "بحيرات البحر الأحمر الخفية تجمعات لمحاليل ملحية كثيفة في منخفضات قاع البحر، وليست خزانات عذبة مدفونة تحته. يظهر شكلها الشبيه بالبحيرة عند الحد بين المحلول الكثيف وماء البحر الأعلى. [المصدر · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تمثل أحواض نيوم في خليج العقبة مثالاً مهماً. نُشرت أبحاث بعثة 2020 في 27 يونيو 2022. وتتجاوز القصة الشكل المدهش إلى كائنات دقيقة متخصصة ورواسب تحفظ إشارات لأحداث على اليابسة."
+      },
+      {
+        "type": "heading",
+        "text": "لماذا لا يمتزج الماءان فوراً؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "توضح NOAA أن كثافة ماء البحر تتأثر بالملوحة والحرارة. تغير الأملاح الذائبة خصائص الماء، ويمكن للمحلول الأشد كثافة أن يتجمع أسفل ماء أقل ملوحة في منخفض، فينشأ حد ظاهر. [المصدر · www.noaa.gov](https://www.noaa.gov/jetstream/ocean/sea-water)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_648]]",
+        "caption": "أحواض نيوم: ما قاستْه دراسة 2022",
+        "headings": [
+          "السمة",
+          "الملاحظة المنشورة"
+        ],
+        "rows": [
+          [
+            "الموقع",
+            "خليج العقبة في شمال منظومة البحر الأحمر"
+          ],
+          [
+            "عمق السطح الفاصل",
+            "نحو 1770 متراً"
+          ],
+          [
+            "الحوض الرئيسي",
+            "نحو عشرة آلاف متر مربع"
+          ],
+          [
+            "الأحواض الصغيرة المجاورة",
+            "ثلاثة، مساحة كل منها أقل من عشرة أمتار مربعة"
+          ],
+          [
+            "الملوحة المعلنة",
+            "160 PSU مقابل نحو 40 في الماء الأعلى"
+          ],
+          [
+            "الأكسجين",
+            "انخفاض شديد تحت الحد الفاصل مع بيان حدود القياس"
+          ],
+          [
+            "ما ليست عليه",
+            "بحيرات عذبة مدفونة تحت القاع"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "ليس الحد جداراً محكماً؛ تحدث تبادلات وتدرجات قربه. وما يشبه الشاطئ في الصورة لا يثبت وجود غلاف جوي آخر أو كهف مملوء بالهواء."
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي أثبته اكتشاف نيوم؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصف دراسة 2022 سطحاً فاصلاً بعمق نحو 1770 متراً وحوضاً رئيسياً مساحته نحو عشرة آلاف متر مربع وثلاثة أحواض أصغر مجاورة. وأظهر التحليل المخبري ملوحة 160 PSU مقابل نحو 40 في الماء الأعلى. لا تعني هذه القيم 160% ملحاً. [المصدر · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وسجل الباحثون نقصاً شديداً في الأكسجين، مع مناقشة دقة الجهاز وإمكان امتزاج محدود. الظروف متطرفة، لكن لا يجوز حذف التحفظات ووصف كل نقطة بأنها خالية من الأكسجين بالدرجة نفسها."
+      },
+      {
+        "type": "heading",
+        "text": "الاكتشاف يحتاج قياساً لا صوراً فقط"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصف OceanX دور جهاز CTD في بعثة 2020. يقيس التوصيلية والحرارة والعمق، وتساعد المجسات والعينات في توصيف الماء. ترتبط التوصيلية بالملوحة، وتوضح المقاطع الرأسية تغير الظروف عبر الحد. [المصدر · oceanx.org](https://oceanx.org/blog/taking-the-ocean-s-pulse/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يمكن لصورة المركبة أن ترشد أخذ العينات، لكنها لا تقيس وحدها الملح والأكسجين أو عمر طبقة. يجمع الوصف العلمي الخرائط والمقاطع والعمل المخبري. وصورتنا التوضيحية ليست تصوير بعثة أو قياساً للقاع."
+      },
+      {
+        "type": "heading",
+        "text": "ملح قديم وأحواض مختلفة"
+      },
+      {
+        "type": "paragraph",
+        "text": "يرتبط التشكل بالتاريخ الجيولوجي وحركة السوائل المالحة، ومنها إذابة رواسب تبخرية قديمة. وتوثق دراسة حوض عفيفي المنشورة في 2020 سياقاً جيوكيميائياً آخر. لا يصح إسناد عمق حوض أو تركيبه إلى كل البحيرات المغمورة. [المصدر · www.nature.com](https://www.nature.com/articles/s41598-020-57416-w)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتبرز رواية كاوست عن عفيفي جمع الجيولوجيا والجيوكيمياء والبيئة وأهمية موقعه الضحل نسبياً. ينبغي دراسة المنشأ والموقع والمجتمع الحيوي معاً لا اختزالها في صيغة عامة واحدة. [المصدر · www.kaust.edu.sa](https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea)"
+      },
+      {
+        "type": "heading",
+        "text": "الموطن القاسي ليس موطناً فارغاً"
+      },
+      {
+        "type": "paragraph",
+        "text": "لا تستطيع حيوانات مألوفة كثيرة العيش داخل محلول شديد الملوحة وفقير الأكسجين. لكن كائنات دقيقة متخصصة تستخدم أنماط استقلاب ملائمة، ويصل الحد الفاصل بين كيميائيات مختلفة عبر مسافة قصيرة."
+      },
+      {
+        "type": "subheading",
+        "text": "الحياة تتبدل عبر الطبقات"
+      },
+      {
+        "type": "paragraph",
+        "text": "درست ورقة في ISME Journal عام 2021 تدرج ملوحة بسماكة متر في Suakin Deep وحددت مجتمعات ومجموعات استقلابية مختلفة. هذا موقع آخر وليس قياساً إضافياً لنيوم، لكنه يوضح تنوعاً قد يخفيه حد بسيط ظاهرياً. [المصدر · academic.oup.com](https://academic.oup.com/ismej/article/15/8/2351/7474512)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولا تثبت الميكروبات غير المعتادة دواءً معتمداً أو حياة على كوكب آخر. الإنجاز المباشر توثيق كائنات وعمليات على الأرض. ووصف الأحواض بأنها مصائد بلا حياة يتجاهل هذا الدليل."
+      },
+      {
+        "type": "heading",
+        "text": "قد يحفظ القاع سجل الساحل"
+      },
+      {
+        "type": "paragraph",
+        "text": "وصفت الدراسة الأولى لنيوم تسلسلاً رسوبياً يمتد 1200 سنة على الأقل. تحد الظروف من الحيوانات التي تقلب الرواسب عادة، فتُحفظ طبقات ومواد حملتها أحداث قوية من اليابسة. [المصدر · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وطورت دراسة في Science Advances عام 2025 سجلاً من 1600 سنة للأمطار المتطرفة في شمال الجزيرة العربية، رابطة الأدلة الرسوبية بالنمذجة لدراسة المطر والفيضانات. إنها متابعة بحثية، وليست قياسات طقس مباشرة استمرت ستة عشر قرناً. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي لا تقوله الطبقة وحدها؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "لا تحدد طبقة واحدة تلقائياً عاصفة بعينها. يتطلب المصدر والنقل والتوقيت والحفظ اختبارات متعددة. وتناقش دراسة 2025 افتراضات المطر والجريان وحالة الحوض المائي. لا تُعامل إعادة البناء كقياس مقياس مطر أو تنبؤ مؤكد بفيضان قادم. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تستطيع هذه الأرشيفات إكمال أدلة منطقة تقل فيها السجلات الآلية الطويلة. تعتمد قيمتها على التفسير المنضبط لا إبقائها لغزاً إلى الأبد."
+      },
+      {
+        "type": "heading",
+        "text": "قاع مدهش وحدود واضحة للصورة"
+      },
+      {
+        "type": "paragraph",
+        "text": "توحي الصورة بحوض ومركبة بحث، لكن الألوان والأعمدة والتضاريس متخيلة ولا تثبت منفذاً حرارياً مائياً في المكان المصور. تعين القياسات والسجلات القارئ على الفصل بين الجو الفني والملاحظة."
+      },
+      {
+        "type": "paragraph",
+        "text": "اقرأ أيضاً عن [بانجيا](/articles/pangaea-supercontinent-continental-drift/)، و[سمكة بارلي ذات الرأس الشفاف](/articles/barreleye-fish-transparent-head-rotating-eyes/)، و[الرحلة المدارية الباكستانية](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.nature.com",
+        "url": "https://www.nature.com/articles/s43247-022-00482-x"
+      },
+      {
+        "label": "المصدر · www.noaa.gov",
+        "url": "https://www.noaa.gov/jetstream/ocean/sea-water"
+      },
+      {
+        "label": "المصدر · oceanx.org",
+        "url": "https://oceanx.org/blog/taking-the-ocean-s-pulse/"
+      },
+      {
+        "label": "المصدر · www.nature.com",
+        "url": "https://www.nature.com/articles/s41598-020-57416-w"
+      },
+      {
+        "label": "المصدر · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/"
+      },
+      {
+        "label": "المصدر · academic.oup.com",
+        "url": "https://academic.oup.com/ismej/article/15/8/2351/7474512"
+      },
+      {
+        "label": "المصدر · www.kaust.edu.sa",
+        "url": "https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل تحتوي هذه البحيرات على ماء عذب؟",
+        "answer": "لا. تحتوي الأحواض الموصوفة على محلول ملحي مركز أكثف من مياه البحر فوقه."
+      },
+      {
+        "question": "كيف يتكون حوض ماء داخل البحر؟",
+        "answer": "يسمح اختلاف الملوحة والكثافة بتجمع المحلول المركز في منخفضات القاع مع حد فاصل واضح."
+      },
+      {
+        "question": "هل الأحواض خالية تماماً من الحياة؟",
+        "answer": "لا. تستبعد الظروف كثيراً من الحيوانات المعتادة، لكن كائنات دقيقة متخصصة تعيش في المحلول وعند حدوده، وقد توجد حياة حوله."
+      },
+      {
+        "question": "هل اكتُشفت أحواض نيوم في 2022؟",
+        "answer": "تعود الأعمال إلى بعثة 2020، بينما نُشرت ورقة الاكتشاف المحكمة في 27 يونيو 2022. تاريخ الاكتشاف مختلف عن تاريخ النشر."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/red-sea-brine-pools-underwater-lakes/",
+    "path": "/es/articles/red-sea-brine-pools-underwater-lakes/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "Los lagos ocultos del mar Rojo: dentro de sus piscinas de salmuera",
+    "seoTitle": "Mar Rojo: la ciencia de sus lagos submarinos de salmuera",
+    "seoTitleAbsolute": true,
+    "description": "Los lagos submarinos del mar Rojo son salmueras densas, no reservas de agua dulce. Formación, vida extrema y registros climáticos conservados explicados.",
+    "excerpt": "Los lagos submarinos del mar Rojo son salmueras densas, no reservas de agua dulce. Formación, vida extrema y registros climáticos conservados explicados.",
+    "headlineHighlights": {
+      "red": "mar Rojo",
+      "gold": "salmuera"
+    },
+    "keywords": [
+      "mar Rojo",
+      "salmuera"
+    ],
+    "searchIntent": "Los lagos submarinos del mar Rojo son salmueras densas, no reservas de agua dulce. Formación, vida extrema y registros climáticos conservados explicados.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/red-sea-brine-pools-underwater-lakes.jpg",
+      "alt": "Ilustración editorial con IA de una piscina de salmuera y un vehículo submarino imaginarios",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Los lagos ocultos del mar Rojo son acumulaciones de salmuera en depresiones del fondo, no reservas de agua dulce enterradas debajo. Su aspecto lacustre nace del límite entre agua densa muy salada y el agua marina superior. [Fuente · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las piscinas NEOM del golfo de Áqaba son un ejemplo. El trabajo de una expedición de 2020 se publicó el 27 de junio de 2022. Además del paisaje, estos ambientes contienen microbios especializados y conservan sedimentos de acontecimientos terrestres."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué no se mezclan inmediatamente"
+      },
+      {
+        "type": "paragraph",
+        "text": "La NOAA explica que densidad depende de salinidad y temperatura. Las sales disueltas cambian las propiedades del agua. Una salmuera densa puede acumularse bajo agua menos salada en una depresión y formar una interfaz visible. [Fuente · www.noaa.gov](https://www.noaa.gov/jetstream/ocean/sea-water)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_648]]",
+        "caption": "Piscinas NEOM: observaciones del estudio de 2022",
+        "headings": [
+          "Rasgo",
+          "Observación comunicada"
+        ],
+        "rows": [
+          [
+            "Lugar",
+            "Golfo de Áqaba, al norte del sistema del mar Rojo"
+          ],
+          [
+            "Profundidad de la interfaz",
+            "Unos 1.770 metros"
+          ],
+          [
+            "Piscina principal",
+            "Unos 10.000 metros cuadrados"
+          ],
+          [
+            "Piscinas pequeñas próximas",
+            "Tres, cada una menor de 10 metros cuadrados"
+          ],
+          [
+            "Salinidad comunicada",
+            "160 PSU frente a unas 40 PSU sobre la salmuera"
+          ],
+          [
+            "Oxígeno",
+            "Gran reducción bajo la interfaz, con límites de medición indicados"
+          ],
+          [
+            "Lo que no son",
+            "Lagos de agua dulce enterrados bajo el fondo"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "No es una pared impermeable: existen intercambios y gradientes. Una imagen parecida a una costa no demuestra otra atmósfera ni una cueva llena de aire."
+      },
+      {
+        "type": "heading",
+        "text": "Qué estableció el descubrimiento NEOM"
+      },
+      {
+        "type": "paragraph",
+        "text": "El estudio de 2022 describe una interfaz a unos 1.770 metros, una piscina principal de unos 10.000 metros cuadrados y tres pequeñas próximas. El laboratorio midió 160 PSU frente a unas 40 en el agua superior. No significa un 160% de sal. [Fuente · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los investigadores comunicaron gran reducción de oxígeno y discutieron precisión instrumental y posible mezcla limitada. Un ambiente extremo no justifica borrar matices ni declarar todos sus puntos igualmente anóxicos."
+      },
+      {
+        "type": "heading",
+        "text": "Medir además de fotografiar"
+      },
+      {
+        "type": "paragraph",
+        "text": "OceanX describe el uso de CTD en la expedición de 2020. Conductividad, temperatura y profundidad, complementadas con sensores y muestras, caracterizan el agua. La conductividad informa sobre salinidad y los perfiles muestran transiciones. [Fuente · oceanx.org](https://oceanx.org/blog/taking-the-ocean-s-pulse/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una imagen robótica guía el muestreo, pero no establece sola concentración, oxígeno o edad sedimentaria. Cartografía, mediciones y laboratorio convierten una escena en descripción científica. Nuestra ilustración no es una imagen de expedición ni batimetría medida."
+      },
+      {
+        "type": "heading",
+        "text": "Sales antiguas y piscinas diferentes"
+      },
+      {
+        "type": "paragraph",
+        "text": "La formación se relaciona con la geología y circulación de fluidos salinos, incluida disolución de evaporitas antiguas. El estudio de Afifi de 2020 documenta otro contexto geoquímico. La composición o profundidad de una piscina no corresponde automáticamente a todas. [Fuente · www.nature.com](https://www.nature.com/articles/s41598-020-57416-w)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El relato institucional de KAUST destaca geología, geoquímica y ecología, además de la profundidad relativamente pequeña de Afifi. Origen, ubicación y comunidad deben investigarse conjuntamente, no resumirse con una fórmula universal. [Fuente · www.kaust.edu.sa](https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea)"
+      },
+      {
+        "type": "heading",
+        "text": "Hostil no significa vacío"
+      },
+      {
+        "type": "paragraph",
+        "text": "Muchos animales comunes no viven dentro de salmueras concentradas pobres en oxígeno. Pero microorganismos especializados utilizan metabolismos adecuados, y el límite conecta químicas distintas a corta distancia."
+      },
+      {
+        "type": "subheading",
+        "text": "La vida cambia entre capas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un estudio de ISME Journal de 2021 analizó en Suakin Deep un gradiente de salinidad de un metro e identificó comunidades y funciones diferentes. Es otro lugar, no una medición adicional de NEOM, pero demuestra la variación que esconde una frontera visible. [Fuente · academic.oup.com](https://academic.oup.com/ismej/article/15/8/2351/7474512)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Microbios inusuales no establecen un medicamento autorizado ni vida extraterrestre. El resultado inmediato es documentar organismos y procesos terrestres. Presentarlos como lagos totalmente muertos ignora esa evidencia."
+      },
+      {
+        "type": "heading",
+        "text": "El fondo conserva memoria de la costa"
+      },
+      {
+        "type": "paragraph",
+        "text": "El primer estudio NEOM describía al menos 1.200 años de sedimentos. Las condiciones limitan animales que remueven capas, favoreciendo la conservación de material llevado desde tierra durante episodios energéticos. [Fuente · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 2025, Science Advances publicó un registro de 1.600 años de lluvias extremas del norte de Arabia. Sedimentos y modelos investigaban lluvia e inundaciones. Es una ampliación científica, no dieciséis siglos de observaciones meteorológicas directas. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué no dice una capa por sí sola"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una capa no identifica automáticamente una tormenta única. Origen, transporte, fecha y preservación requieren pruebas. El estudio de 2025 discute supuestos sobre lluvia, escorrentía y cuenca. Una reconstrucción no es un pluviómetro ni una predicción segura de una inundación futura. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos archivos complementan otras pruebas regionales donde faltan series instrumentales largas. Su valor depende de interpretar con rigor, no de mantenerlos misteriosos."
+      },
+      {
+        "type": "heading",
+        "text": "Un paisaje extraordinario con límites visuales claros"
+      },
+      {
+        "type": "paragraph",
+        "text": "La ilustración sugiere piscina y vehículo. Colores, columnas y terreno son imaginarios y no prueban una fuente hidrotermal en ese lugar. Las mediciones citadas permiten distinguir ambiente artístico y observación."
+      },
+      {
+        "type": "paragraph",
+        "text": "Explora también [Pangea](/articles/pangaea-supercontinent-continental-drift/), [el pez de cabeza transparente](/articles/barreleye-fish-transparent-head-rotating-eyes/) y [la misión orbital pakistaní](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.nature.com",
+        "url": "https://www.nature.com/articles/s43247-022-00482-x"
+      },
+      {
+        "label": "Fuente · www.noaa.gov",
+        "url": "https://www.noaa.gov/jetstream/ocean/sea-water"
+      },
+      {
+        "label": "Fuente · oceanx.org",
+        "url": "https://oceanx.org/blog/taking-the-ocean-s-pulse/"
+      },
+      {
+        "label": "Fuente · www.nature.com",
+        "url": "https://www.nature.com/articles/s41598-020-57416-w"
+      },
+      {
+        "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/"
+      },
+      {
+        "label": "Fuente · academic.oup.com",
+        "url": "https://academic.oup.com/ismej/article/15/8/2351/7474512"
+      },
+      {
+        "label": "Fuente · www.kaust.edu.sa",
+        "url": "https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Son lagos de agua dulce?",
+        "answer": "No. Contienen salmuera concentrada, más densa que el agua marina superior."
+      },
+      {
+        "question": "¿Cómo puede existir una piscina dentro del mar?",
+        "answer": "Las diferencias de salinidad y densidad permiten acumular salmuera en depresiones del fondo con una interfaz definida."
+      },
+      {
+        "question": "¿Carecen completamente de vida?",
+        "answer": "No. Excluyen muchos animales habituales, pero microorganismos especializados habitan la salmuera y sus límites; también existe vida próxima."
+      },
+      {
+        "question": "¿Se descubrieron en 2022?",
+        "answer": "La investigación corresponde a la expedición de 2020; el artículo de descubrimiento se publicó el 27 de junio de 2022. Son fechas distintas."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/red-sea-brine-pools-underwater-lakes/",
+    "path": "/fr/articles/red-sea-brine-pools-underwater-lakes/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "Les lacs cachés de la mer Rouge : au cœur des bassins de saumure",
+    "seoTitle": "Mer Rouge : comprendre les lacs de saumure sous-marins",
+    "seoTitleAbsolute": true,
+    "description": "Ces lacs sous-marins sont des bassins de saumure dense, pas des réserves d’eau douce. Formation, vie extrême et archives climatiques expliquées.",
+    "excerpt": "Ces lacs sous-marins sont des bassins de saumure dense, pas des réserves d’eau douce. Formation, vie extrême et archives climatiques expliquées.",
+    "headlineHighlights": {
+      "red": "mer Rouge",
+      "gold": "saumure"
+    },
+    "keywords": [
+      "mer Rouge",
+      "saumure"
+    ],
+    "searchIntent": "Ces lacs sous-marins sont des bassins de saumure dense, pas des réserves d’eau douce. Formation, vie extrême et archives climatiques expliquées.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/red-sea-brine-pools-underwater-lakes.jpg",
+      "alt": "Illustration éditoriale par IA d’un bassin de saumure et d’un véhicule imaginaires",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Les « lacs cachés » de la mer Rouge sont des accumulations de saumure dans des dépressions du fond. Ce ne sont pas des réserves d’eau douce enfouies. Leur apparence vient de la limite entre une eau très salée et dense et l’eau marine supérieure. [Source · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les bassins NEOM du golfe d’Aqaba en offrent un exemple. Les recherches issues d’une expédition de 2020 ont été publiées le 27 juin 2022. Au-delà du paysage, ces milieux abritent des microbes spécialisés et conservent des sédiments témoignant d’événements terrestres."
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi les eaux ne se mélangent-elles pas immédiatement ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "La NOAA explique que la densité dépend de la salinité et de la température. Les sels dissous modifient les propriétés de l’eau. Une saumure dense peut s’accumuler sous une eau moins salée dans un creux du fond, formant une interface visible. [Source · www.noaa.gov](https://www.noaa.gov/jetstream/ocean/sea-water)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_648]]",
+        "caption": "Bassins NEOM : observations de l’étude de 2022",
+        "headings": [
+          "Caractéristique",
+          "Observation rapportée"
+        ],
+        "rows": [
+          [
+            "Lieu",
+            "Golfe d’Aqaba, au nord du système de la mer Rouge"
+          ],
+          [
+            "Profondeur de l’interface",
+            "Environ 1 770 mètres"
+          ],
+          [
+            "Bassin principal",
+            "Environ 10 000 mètres carrés"
+          ],
+          [
+            "Petits bassins voisins",
+            "Trois, de moins de 10 mètres carrés chacun"
+          ],
+          [
+            "Salinité rapportée",
+            "160 PSU contre environ 40 PSU au-dessus"
+          ],
+          [
+            "Oxygène",
+            "Fortement réduit sous l’interface, avec limites instrumentales précisées"
+          ],
+          [
+            "Ce qu’ils ne sont pas",
+            "Des lacs d’eau douce enfouis sous le fond"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Ce n’est pas une paroi étanche : échanges et gradients existent à proximité. L’apparence d’un rivage ne démontre ni seconde atmosphère ni grotte remplie d’air."
+      },
+      {
+        "type": "heading",
+        "text": "Ce que la découverte NEOM a établi"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’article de 2022 décrit une interface vers 1 770 mètres, un bassin principal d’environ 10 000 mètres carrés et trois petits bassins voisins. L’analyse en laboratoire indique 160 PSU contre environ 40 dans l’eau supérieure. Cela ne signifie pas 160 % de sel. [Source · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les auteurs rapportent une forte diminution d’oxygène et discutent précision instrumentale et mélange limité possible. L’extrême ne justifie pas d’effacer les nuances en déclarant chaque point identiquement privé d’oxygène."
+      },
+      {
+        "type": "heading",
+        "text": "Mesurer, pas seulement photographier"
+      },
+      {
+        "type": "paragraph",
+        "text": "OceanX décrit le rôle des profils CTD pendant l’expédition de 2020. Conductivité, température et profondeur, complétées par capteurs et prélèvements, caractérisent l’eau. La conductivité renseigne sur la salinité et les profils montrent les transitions. [Source · oceanx.org](https://oceanx.org/blog/taking-the-ocean-s-pulse/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une image de robot peut guider les prélèvements, sans établir seule concentration saline, oxygène ou âge d’une couche. Cartographie, mesures et laboratoire rendent la scène scientifiquement interprétable. Notre illustration n’est ni une image d’expédition ni une bathymétrie."
+      },
+      {
+        "type": "heading",
+        "text": "Du sel ancien et des bassins différents"
+      },
+      {
+        "type": "paragraph",
+        "text": "La formation des saumures est liée à la géologie et à la circulation de fluides salés, notamment à la dissolution d’évaporites anciennes. L’étude d’Afifi publiée en 2020 documente un autre contexte géochimique. Une profondeur ou une composition ne doit pas être généralisée à tous les bassins. [Source · www.nature.com](https://www.nature.com/articles/s41598-020-57416-w)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le récit institutionnel de KAUST sur Afifi souligne l’association de géologie, géochimie et écologie, ainsi que sa relative faible profondeur. Origine, position et communautés doivent être étudiées ensemble, sans formule unique. [Source · www.kaust.edu.sa](https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea)"
+      },
+      {
+        "type": "heading",
+        "text": "Un milieu hostile n’est pas vide"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beaucoup d’animaux habituels ne peuvent vivre dans une saumure concentrée pauvre en oxygène. Des microorganismes spécialisés y emploient pourtant des métabolismes adaptés. L’interface rapproche des environnements chimiques différents."
+      },
+      {
+        "type": "subheading",
+        "text": "Une vie différente selon les couches"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une étude de l’ISME Journal de 2021 au Suakin Deep analysait un gradient de salinité d’un mètre et identifiait des communautés et fonctions métaboliques distinctes. Ce site n’est pas NEOM, mais montre la diversité cachée dans une limite apparemment simple. [Source · academic.oup.com](https://academic.oup.com/ismej/article/15/8/2351/7474512)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Des microbes inhabituels ne démontrent ni médicament approuvé ni vie extraterrestre. Le résultat immédiat est de documenter ici organismes et processus. Parler de pièges totalement sans vie efface ces données."
+      },
+      {
+        "type": "heading",
+        "text": "Les sédiments gardent une mémoire du littoral"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’étude initiale NEOM décrit au moins 1 200 ans de dépôts. Le milieu limite les animaux qui remanient normalement les sédiments, favorisant la conservation des couches et de matériaux venus des terres lors d’événements énergiques. [Source · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 2025, Science Advances publiait un enregistrement de 1 600 ans des pluies extrêmes du nord de l’Arabie. Sédiments et modélisation permettaient d’étudier pluie et crues. Ce travail prolonge la découverte ; il ne signifie pas seize siècles d’observations météorologiques directes. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que les couches ne disent pas seules"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une couche n’identifie pas automatiquement un orage unique. Origine, transport, date et préservation exigent plusieurs tests. L’étude de 2025 précise des hypothèses sur pluie, ruissellement et état du bassin versant. Une reconstruction n’est ni un pluviomètre ni une prévision certaine de crue. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ces archives peuvent compléter les données régionales dans une zone aux longues séries instrumentales limitées. Leur valeur dépend d’une interprétation disciplinée, pas d’un mystère entretenu."
+      },
+      {
+        "type": "heading",
+        "text": "Un paysage extraordinaire et des limites visuelles explicites"
+      },
+      {
+        "type": "paragraph",
+        "text": "Notre image suggère bassin et véhicule de recherche. Couleurs, panaches et terrain sont imaginaires et ne prouvent aucune source hydrothermale à cet endroit. Les mesures citées permettent de distinguer atmosphère artistique et observation."
+      },
+      {
+        "type": "paragraph",
+        "text": "Découvrez aussi [la Pangée](/articles/pangaea-supercontinent-continental-drift/), [le poisson barreleye](/articles/barreleye-fish-transparent-head-rotating-eyes/) et [la mission orbitale pakistanaise](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.nature.com",
+        "url": "https://www.nature.com/articles/s43247-022-00482-x"
+      },
+      {
+        "label": "Source · www.noaa.gov",
+        "url": "https://www.noaa.gov/jetstream/ocean/sea-water"
+      },
+      {
+        "label": "Source · oceanx.org",
+        "url": "https://oceanx.org/blog/taking-the-ocean-s-pulse/"
+      },
+      {
+        "label": "Source · www.nature.com",
+        "url": "https://www.nature.com/articles/s41598-020-57416-w"
+      },
+      {
+        "label": "Source · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/"
+      },
+      {
+        "label": "Source · academic.oup.com",
+        "url": "https://academic.oup.com/ismej/article/15/8/2351/7474512"
+      },
+      {
+        "label": "Source · www.kaust.edu.sa",
+        "url": "https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Ces lacs contiennent-ils de l’eau douce ?",
+        "answer": "Non. Les structures décrites renferment une saumure concentrée plus dense que l’eau au-dessus."
+      },
+      {
+        "question": "Comment un bassin existe-t-il dans la mer ?",
+        "answer": "Les différences de salinité et de densité permettent une accumulation dans les dépressions du fond, avec une interface distincte."
+      },
+      {
+        "question": "Sont-ils totalement dépourvus de vie ?",
+        "answer": "Non. Beaucoup d’animaux ordinaires en sont exclus, mais des microbes spécialisés vivent dans la saumure et aux interfaces."
+      },
+      {
+        "question": "Ont-ils été découverts en 2022 ?",
+        "answer": "Les travaux proviennent de l’expédition de 2020 ; l’article de découverte a été publié le 27 juin 2022. Les dates diffèrent."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",
@@ -562913,6 +565781,684 @@
       "gold": "Chelsea"
     },
     "readingTimeMinutes": 16
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/xeroderma-pigmentosum-uv-protection/",
+    "path": "/ar/articles/xeroderma-pigmentosum-uv-protection/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "جفاف الجلد المصطبغ: الحياة مع حساسية شديدة للأشعة فوق البنفسجية",
+    "seoTitle": "جفاف الجلد المصطبغ: لماذا تلزم الحماية من الأشعة؟",
+    "seoTitleAbsolute": true,
+    "description": "يؤثر المرض في استجابة الجسم لضرر الأشعة فوق البنفسجية. شرح للوراثة ومخاطر السرطان والحماية والمتابعة الطبية بعيداً عن الخرافات والوصم.",
+    "excerpt": "يؤثر المرض في استجابة الجسم لضرر الأشعة فوق البنفسجية. شرح للوراثة ومخاطر السرطان والحماية والمتابعة الطبية بعيداً عن الخرافات والوصم.",
+    "headlineHighlights": {
+      "red": "جفاف الجلد المصطبغ",
+      "gold": "فوق البنفسجية"
+    },
+    "keywords": [
+      "جفاف الجلد المصطبغ",
+      "فوق البنفسجية"
+    ],
+    "searchIntent": "يؤثر المرض في استجابة الجسم لضرر الأشعة فوق البنفسجية. شرح للوراثة ومخاطر السرطان والحماية والمتابعة الطبية بعيداً عن الخرافات والوصم.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/xeroderma-pigmentosum-uv-protection.jpg",
+      "alt": "رسم تحريري بالذكاء الاصطناعي لأشخاص متخيلين بأغطية واقية داخل منزل",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "جفاف الجلد المصطبغ، أو XP، مرض وراثي نادر يخل باستجابة الجسم لبعض أضرار الأشعة فوق البنفسجية في الحمض النووي. يحتاج المصابون إلى حماية صارمة لأن التعرض قد يؤذي الجلد والعينين ويرفع خطر السرطان كثيراً. وهو ليس حساسية شمس عادية ولا يعني أن كل ضوء مرئي خطر. [المصدر · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [المصدر · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يتمثل السؤال اليومي للأسرة في حماية نافذة فصل دراسي أو أمان رحلة. يغير المرض تخطيط البيئة، لكنه لا ينبغي أن يختزل الإنسان في ملابسه الواقية أو لقب مثير يرتبط بالحياة الليلية."
+      },
+      {
+        "type": "heading",
+        "text": "تبدأ المشكلة بضرر الحمض النووي"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تضر الأشعة فوق البنفسجية بالمعلومات المخزنة في الحمض النووي. وتملك الخلايا عادة أنظمة للتعرف إلى كثير من الآفات وإصلاحها. تؤثر معظم الأنماط الوراثية للمرض في الإصلاح باستئصال النوكليوتيدات. أما النمط المتغير فيرتبط بـ POLH وآلية مختلفة لنسخ الحمض النووي عبر مناطق الضرر. الآليتان مرتبطتان لكنهما ليستا متطابقتين. [المصدر · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_645]]",
+        "caption": "جفاف الجلد المصطبغ: معنى التشخيص",
+        "headings": [
+          "السؤال",
+          "الإجابة المدعومة بالأدلة"
+        ],
+        "rows": [
+          [
+            "المشكلة الأساسية",
+            "خلل موروث في التعامل مع ضرر الأشعة للحمض النووي"
+          ],
+          [
+            "الوراثة",
+            "جسمية متنحية"
+          ],
+          [
+            "الأعضاء المعرضة",
+            "الجلد والعينان، مع تأثر عصبي في بعض الأنماط"
+          ],
+          [
+            "هل يحترق جلد الجميع بشدة؟",
+            "لا، تختلف المظاهر"
+          ],
+          [
+            "ما الذي يجب ضبطه؟",
+            "أشعة الشمس فوق البنفسجية ومصادر صناعية ذات صلة"
+          ],
+          [
+            "هل يكفي الواقي الشمسي؟",
+            "لا، تتطلب الحماية خطة متكاملة"
+          ],
+          [
+            "هل هو معدٍ؟",
+            "لا، إنه مرض موروث"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "كرمت نوبل الكيمياء في 2015 توماس ليندال وبول مودريتش وعزيز سنجار لدراساتهم الآلية لإصلاح الحمض النووي. لم تكن الجائزة لاكتشاف شفاء للمرض. فهم مسار بيولوجي وتصحيح خلل موروث لدى إنسان إنجازان مختلفان. [المصدر · www.nobelprize.org](https://www.nobelprize.org/uploads/2018/06/press-31.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا تختلف الأعراض؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تظهر العلامات غالباً في الرضاعة أو الطفولة المبكرة وفق MedlinePlus. يصاب نحو نصف الأطفال بحروق شديدة بعد تعرض قصير، بينما قد يسمر جلد آخرين دون حرق ظاهر مماثل. وقد ينبه النمش المبكر في المناطق المعرضة للشمس. غياب الحرق الشديد لا يستبعد المرض. [المصدر · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تتأثر أسطح العين المعرضة للأشعة. وتشمل بعض الأنماط مشكلات عصبية مترقية، لكنها ليست عامة. لذلك لا تصف صورة واحدة المرض كله ولا تشخصه ولا تتنبأ بقدرات الشخص المستقبلية."
+      },
+      {
+        "type": "heading",
+        "text": "قراءة إحصاءات السرطان بمسؤولية"
+      },
+      {
+        "type": "paragraph",
+        "text": "قيمت دراسة في Journal of Medical Genetics عام 2011 حالات 106 أشخاص شوهدوا في المعاهد الأميركية للصحة بين 1971 و2009. لدى من هم دون العشرين، أبلغ الباحثون عن خطر سرطان جلد غير ميلانيني أعلى بنحو عشرة آلاف مرة، وخطر ميلانوما أعلى بألفي مرة مقارنة بالسكان عموماً. إنها نتائج مجموعة سريرية وفئة عمرية، وليست تنبؤاً بمسار كل فرد. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تفسر هذه المخاطر النسبية أهمية الاكتشاف والوقاية المبكرين، لكنها لا تعطي عمراً متوقعاً دقيقاً للجميع. تؤثر القصة السريرية والتشخيص الجزيئي والحماية والوصول للرعاية والمضاعفات. الهدف شرح الخطورة دون تصوير المستقبل كأنه محسوم."
+      },
+      {
+        "type": "heading",
+        "text": "ماذا تعني الوراثة الجسمية المتنحية؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يُورث المرض بنمط جسمي متنحٍ. عادة تحمل نسختا الجين المعني متغيرات ممرضة، فيما قد لا تظهر أعراض على الوالد الحامل لنسخة واحدة. إذا حمل الوالدان متغيراً ممرضاً في الجين نفسه المرتبط بالمرض، يكون احتمال إصابة الطفل 25% في كل حمل وفق النموذج المعتاد. ليس ذلك قاعدة بأن كل أسرة من أربعة أطفال ستضم طفلاً مصاباً. [المصدر · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [المصدر · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يساعد التقييم السريري والفحص الوراثي في تحديد السبب والإرشاد الأسري. المرض غير معدٍ، ولا يمثل التشخيص حكماً أخلاقياً على الأسرة. ينبغي أن يوضح العلم الآلية لا أن يدعو للوم أو افتراضات عن الأصول."
+      },
+      {
+        "type": "heading",
+        "text": "الحماية أكبر من مستحضر واقٍ للشمس"
+      },
+      {
+        "type": "paragraph",
+        "text": "تجمع الإرشادات الملابس وحماية الرأس والعينين والواقي المناسب وتقييم البيئة وتعديل الروتين. وتشدد الجمعية البريطانية لأطباء الجلد على مراقبة الأشعة وحماية المحيط. لا يثبت الطقس البارد أو الغائم أن الأشعة ضئيلة. [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/xeroderma-pigmentosum-xp/)"
+      },
+      {
+        "type": "subheading",
+        "text": "النوافذ والمصادر الصناعية مهمة أيضاً"
+      },
+      {
+        "type": "paragraph",
+        "text": "يوضح GeneReviews أن UVA قد تعبر الزجاج العادي. وقد تبعث مصادر صناعية معينة أشعة ذات صلة، مما يستدعي تقييم المنزل والمدرسة والعمل. لا يعني ذلك تساوي جميع المصابيح في الخطر؛ الأهم المصدر والحواجز والقياسات، لا سطوع المكان الظاهر. [المصدر · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصف الأكاديمية الأميركية للأمراض الجلدية نطاق الحماية المطلوبة. ولا يستبدل الواقي الشمسي وحده الخطة المتكاملة. كما أن الواقيات الشفافة في رسمنا ليست شهادة لمعدات معتمدة؛ المظهر الشفاف لا يثبت حجب الأشعة. [المصدر · www.aad.org](https://www.aad.org/public/diseases/a-z/xeroderma-pigmentosum-sensitivity-to-sunlight)"
+      },
+      {
+        "type": "heading",
+        "text": "تستمر الرعاية الطبية بجانب الوقاية"
+      },
+      {
+        "type": "paragraph",
+        "text": "تشمل الإرشادات متابعة الجلد والعينين وعلاج المضاعفات وإشراك اختصاصات أخرى عند الحاجة. وتتطلب الآفات المشتبهة فحصاً وقد تحتاج السرطانات إلى علاج معروف. المتابعة جزء من رعاية استعداد مستمر وليست حكماً على جهود الأسرة. [المصدر · doi.org](https://doi.org/10.1111/1346-8138.13907)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يؤثر تجنب الأشعة في فيتامين د. ويناقش GeneReviews قياس مستواه والتعويض بإشراف طبي عند الحاجة. ليس ذلك مبرراً للتعرض غير المحمي أو لجرعة موحدة للجميع. ولا تُقدم المقاربات التجريبية باعتبارها شفاء وراثياً مثبتاً. [المصدر · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+      },
+      {
+        "type": "heading",
+        "text": "التخطيط للمشاركة لا للعزلة"
+      },
+      {
+        "type": "paragraph",
+        "text": "سبب الحماية محدد: تقليل ضرر لا يعالجه الجسم بصورة طبيعية. وتظل الدراسة والعمل والعلاقات والأنشطة الملائمة ممكنات يخطط لها وفق احتياجات الفرد. البيئة المتاحة والدعم الواعي أنفع من تصوير كل مصاب كأنه محكوم بالظلام."
+      },
+      {
+        "type": "paragraph",
+        "text": "اقرأ أيضاً عن [الديموديكس والجلد](/articles/demodex-face-mites-science/)، و[تاريخ التبغ](/articles/history-of-smoking-tobacco-health-crisis/)، و[زراعة الكلية التجريبية](/articles/molly-falco-pig-kidney-one-year/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.ncbi.nlm.nih.gov",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK1397/"
+      },
+      {
+        "label": "المصدر · medlineplus.gov",
+        "url": "https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/"
+      },
+      {
+        "label": "المصدر · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/"
+      },
+      {
+        "label": "المصدر · www.skinhealthinfo.org.uk",
+        "url": "https://www.skinhealthinfo.org.uk/condition/xeroderma-pigmentosum-xp/"
+      },
+      {
+        "label": "المصدر · www.aad.org",
+        "url": "https://www.aad.org/public/diseases/a-z/xeroderma-pigmentosum-sensitivity-to-sunlight"
+      },
+      {
+        "label": "المصدر · doi.org",
+        "url": "https://doi.org/10.1111/1346-8138.13907"
+      },
+      {
+        "label": "المصدر · www.nobelprize.org",
+        "url": "https://www.nobelprize.org/uploads/2018/06/press-31.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل المرض حساسية عادية للشمس؟",
+        "answer": "لا. هو اضطراب موروث في الاستجابة لضرر الأشعة للحمض النووي، وليس حساسية عادية أو مجرد تأثر بالحرارة."
+      },
+      {
+        "question": "هل يحمي زجاج النوافذ العادي بالكامل؟",
+        "answer": "لا. قد تعبر أشعة UVA الزجاج، ولذلك يقيّم المختصون النوافذ والأفلام الواقية وقياسات الأشعة."
+      },
+      {
+        "question": "هل تظهر مشكلات عصبية لدى الجميع؟",
+        "answer": "لا. يحدث التأثر العصبي في بعض الأنماط ويختلف بين الأفراد ولا ينبغي افتراضه لكل مريض."
+      },
+      {
+        "question": "هل يوجد شفاء؟",
+        "answer": "لا يوجد علاج شافٍ مثبت يصحح الخلل الأساسي. تركز الرعاية على الحماية والمتابعة وعلاج المضاعفات."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/xeroderma-pigmentosum-uv-protection/",
+    "path": "/es/articles/xeroderma-pigmentosum-uv-protection/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "Xeroderma pigmentoso: vivir con sensibilidad extrema a los UV",
+    "seoTitle": "Xeroderma pigmentoso: por qué es esencial evitar los UV",
+    "seoTitleAbsolute": true,
+    "description": "El XP altera la respuesta al daño ultravioleta. Genética, riesgo de cáncer, protección cotidiana y seguimiento médico explicados sin mitos ni estigma.",
+    "excerpt": "El XP altera la respuesta al daño ultravioleta. Genética, riesgo de cáncer, protección cotidiana y seguimiento médico explicados sin mitos ni estigma.",
+    "headlineHighlights": {
+      "red": "Xeroderma pigmentoso",
+      "gold": "UV"
+    },
+    "keywords": [
+      "Xeroderma pigmentoso",
+      "UV"
+    ],
+    "searchIntent": "El XP altera la respuesta al daño ultravioleta. Genética, riesgo de cáncer, protección cotidiana y seguimiento médico explicados sin mitos ni estigma.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/xeroderma-pigmentosum-uv-protection.jpg",
+      "alt": "Ilustración editorial con IA de personas imaginarias con capuchas protectoras",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El xeroderma pigmentoso, o XP, es una enfermedad hereditaria rara que altera la respuesta a determinados daños del ADN inducidos por radiación ultravioleta. Exige protección rigurosa porque la exposición puede lesionar piel y ojos y elevar mucho el riesgo de cáncer. No es una alergia solar corriente ni significa que toda luz visible sea peligrosa. [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para una familia, puede importar tanto una ventana escolar protegida como un trayecto seguro. La enfermedad cambia la planificación del entorno. No debería reducir la identidad a ropa protectora o a un apodo sensacionalista sobre vivir de noche."
+      },
+      {
+        "type": "heading",
+        "text": "El problema comienza con el ADN"
+      },
+      {
+        "type": "paragraph",
+        "text": "La radiación UV puede dañar el ADN. Las células normalmente reconocen y reparan muchas lesiones. La mayoría de las formas genéticas del XP afectan a la reparación por escisión de nucleótidos. La variante implica POLH y un proceso distinto para copiar ADN a través de zonas dañadas. Son mecanismos relacionados, pero diferentes. [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_645]]",
+        "caption": "XP: qué significa el diagnóstico",
+        "headings": [
+          "Pregunta",
+          "Respuesta basada en evidencia"
+        ],
+        "rows": [
+          [
+            "Problema biológico",
+            "Alteración hereditaria de la respuesta al daño del ADN por UV"
+          ],
+          [
+            "Herencia",
+            "Autosómica recesiva"
+          ],
+          [
+            "Órganos afectados",
+            "Piel y ojos; algunas formas incluyen enfermedad neurológica"
+          ],
+          [
+            "¿Siempre hay quemaduras graves?",
+            "No, la presentación varía"
+          ],
+          [
+            "Exposición que debe controlarse",
+            "UV solares y fuentes artificiales pertinentes"
+          ],
+          [
+            "¿Basta el protector solar?",
+            "No, hace falta un plan coordinado"
+          ],
+          [
+            "¿Es contagioso?",
+            "No, es hereditario"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "El Nobel de Química de 2015 a Tomas Lindahl, Paul Modrich y Aziz Sancar reconoció estudios mecanísticos de reparación. No premió una cura del XP. Comprender una vía molecular y corregir el defecto hereditario de una persona son avances distintos. [Fuente · www.nobelprize.org](https://www.nobelprize.org/uploads/2018/06/press-31.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué varían los síntomas"
+      },
+      {
+        "type": "paragraph",
+        "text": "MedlinePlus sitúa el inicio habitualmente en la primera infancia. Aproximadamente la mitad de los niños desarrolla quemaduras intensas tras una exposición breve; otros pueden broncearse sin esa reacción visible. Las pecas tempranas en zonas expuestas pueden alertar. La ausencia de una quemadura llamativa no excluye XP. [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "También pueden afectarse las superficies oculares expuestas. Algunas formas incluyen problemas neurológicos progresivos, pero no todas. Una fotografía no describe toda la enfermedad, no diagnostica ni predice capacidades futuras."
+      },
+      {
+        "type": "heading",
+        "text": "Interpretar bien las estadísticas de cáncer"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un estudio de Journal of Medical Genetics de 2011 evaluó a 106 personas atendidas en los NIH entre 1971 y 2009. En menores de 20 años comunicó riesgos aproximadamente 10.000 veces mayores de cáncer cutáneo no melanoma y 2.000 veces mayores de melanoma respecto de la población general. Son comparaciones de una cohorte y edad concretas, no un destino individual. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Estos riesgos relativos explican la importancia de prevención y reconocimiento tempranos. No proporcionan una esperanza de vida exacta para todos. Historia clínica, diagnóstico molecular, protección, acceso sanitario y complicaciones también influyen. La gravedad no debe convertirse en un futuro presentado como inevitable."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa herencia autosómica recesiva"
+      },
+      {
+        "type": "paragraph",
+        "text": "Normalmente existen variantes patógenas en ambas copias del gen correspondiente; un progenitor portador de una sola copia puede no tener síntomas. Si ambos padres portan una variante del mismo gen relacionado con XP, cada embarazo tiene un 25% de probabilidad de un hijo afectado según el modelo recesivo habitual. No significa que toda familia de cuatro hijos tenga necesariamente uno afectado. [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La evaluación clínica y las pruebas genéticas orientan el diagnóstico y el asesoramiento familiar. XP no es contagioso. Explicar la genética no debe fomentar culpa ni suposiciones sobre la ascendencia."
+      },
+      {
+        "type": "heading",
+        "text": "La protección supera al protector solar"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las recomendaciones combinan ropa, protección de cabeza y ojos, fotoprotector adecuado, evaluación ambiental y adaptación cotidiana. La asociación británica de dermatólogos destaca controlar los UV del entorno. Las nubes o el frío no garantizan una exposición insignificante. [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/xeroderma-pigmentosum-xp/)"
+      },
+      {
+        "type": "subheading",
+        "text": "También importan ventanas y fuentes artificiales"
+      },
+      {
+        "type": "paragraph",
+        "text": "GeneReviews señala que los UVA atraviesan el vidrio ordinario. Algunas fuentes artificiales también emiten UV relevantes, por lo que casa, escuela y trabajo pueden requerir evaluación. No todas las lámparas son igual de peligrosas: importan fuente, barreras y mediciones, no solo luminosidad aparente. [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La academia estadounidense de dermatología describe la amplitud de la protección necesaria. La crema sola no sustituye el plan. Tampoco las viseras de nuestra ilustración son equipos certificados: su transparencia no demuestra capacidad de bloquear UV. [Fuente · www.aad.org](https://www.aad.org/public/diseases/a-z/xeroderma-pigmentosum-sensitivity-to-sunlight)"
+      },
+      {
+        "type": "heading",
+        "text": "Prevención y atención médica continúan juntas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las guías prevén seguimiento cutáneo y ocular, tratamiento de complicaciones y otros especialistas cuando sean necesarios. Las lesiones sospechosas requieren valoración. La vigilancia forma parte de atender una susceptibilidad persistente, no juzga los esfuerzos familiares. [Fuente · doi.org](https://doi.org/10.1111/1346-8138.13907)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Evitar los UV puede afectar a la vitamina D. GeneReviews aborda medición y suplementación supervisada cuando corresponde, sin justificar exposición desprotegida ni una dosis universal. Las estrategias experimentales no deben anunciarse como una cura genética establecida. [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+      },
+      {
+        "type": "heading",
+        "text": "Planificar participación en lugar de aislamiento"
+      },
+      {
+        "type": "paragraph",
+        "text": "El objetivo es específico: reducir daños que el organismo no gestiona normalmente. Educación, trabajo, relaciones y actividades adaptadas deben organizarse según necesidades individuales. Entornos accesibles y apoyo informado ayudan más que presentar a cada persona como condenada a la oscuridad."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lee también [Demodex y la piel](/articles/demodex-face-mites-science/), [la historia del tabaco](/articles/history-of-smoking-tobacco-health-crisis/) y [el trasplante renal experimental](/articles/molly-falco-pig-kidney-one-year/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.ncbi.nlm.nih.gov",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK1397/"
+      },
+      {
+        "label": "Fuente · medlineplus.gov",
+        "url": "https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/"
+      },
+      {
+        "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/"
+      },
+      {
+        "label": "Fuente · www.skinhealthinfo.org.uk",
+        "url": "https://www.skinhealthinfo.org.uk/condition/xeroderma-pigmentosum-xp/"
+      },
+      {
+        "label": "Fuente · www.aad.org",
+        "url": "https://www.aad.org/public/diseases/a-z/xeroderma-pigmentosum-sensitivity-to-sunlight"
+      },
+      {
+        "label": "Fuente · doi.org",
+        "url": "https://doi.org/10.1111/1346-8138.13907"
+      },
+      {
+        "label": "Fuente · www.nobelprize.org",
+        "url": "https://www.nobelprize.org/uploads/2018/06/press-31.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Es una alergia al sol?",
+        "answer": "No. Es un trastorno hereditario de la respuesta al daño del ADN por UV, no una alergia común ni simple sensibilidad al calor."
+      },
+      {
+        "question": "¿Una ventana corriente protege por completo?",
+        "answer": "No. Los UVA pueden atravesar el vidrio. La valoración especializada considera ventanas, películas protectoras y mediciones ambientales."
+      },
+      {
+        "question": "¿Todos desarrollan problemas neurológicos?",
+        "answer": "No. La afectación neurológica depende de la forma y varía entre personas."
+      },
+      {
+        "question": "¿Existe una cura?",
+        "answer": "No hay una cura establecida que repare el defecto de base. La atención se centra en protección UV, seguimiento y tratamiento de complicaciones."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/xeroderma-pigmentosum-uv-protection/",
+    "path": "/fr/articles/xeroderma-pigmentosum-uv-protection/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-11-29",
+      "terminologyChecked": true
+    },
+    "title": "Xeroderma pigmentosum : vivre avec une sensibilité extrême aux UV",
+    "seoTitle": "Xeroderma pigmentosum : comprendre la protection UV",
+    "seoTitleAbsolute": true,
+    "description": "Le XP perturbe la réponse aux dommages des UV. Génétique, risques, protection quotidienne et suivi : comprendre les preuves sans mythes ni stigmatisation.",
+    "excerpt": "Le XP perturbe la réponse aux dommages des UV. Génétique, risques, protection quotidienne et suivi : comprendre les preuves sans mythes ni stigmatisation.",
+    "headlineHighlights": {
+      "red": "Xeroderma pigmentosum",
+      "gold": "UV"
+    },
+    "keywords": [
+      "Xeroderma pigmentosum",
+      "UV"
+    ],
+    "searchIntent": "Le XP perturbe la réponse aux dommages des UV. Génétique, risques, protection quotidienne et suivi : comprendre les preuves sans mythes ni stigmatisation.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-11-29",
+    "updatedAt": "2026-11-29",
+    "image": {
+      "src": "/articles/xeroderma-pigmentosum-uv-protection.jpg",
+      "alt": "Illustration éditoriale par IA de personnes imaginaires portant des protections",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le xeroderma pigmentosum, ou XP, est une maladie héréditaire rare qui perturbe la réponse de l’organisme à certaines lésions de l’ADN provoquées par les ultraviolets. Une protection rigoureuse est nécessaire en raison des dommages cutanés et oculaires et d’un risque de cancer fortement accru. Ce n’est pas une allergie ordinaire au soleil, ni une sensibilité à toute lumière visible. [Source · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [Source · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour une famille, l’enjeu peut être une fenêtre de classe protégée ou un trajet sécurisé. La maladie oblige à organiser les environnements. Elle ne doit pas réduire une personne à ses vêtements protecteurs ou à un surnom sensationnaliste lié à la nuit."
+      },
+      {
+        "type": "heading",
+        "text": "Une difficulté à gérer les lésions de l’ADN"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les UV peuvent endommager l’ADN. Les cellules disposent normalement de mécanismes de reconnaissance et de réparation. La plupart des formes génétiques du XP touchent la réparation par excision de nucléotides. La forme variante implique POLH et un processus différent permettant de copier l’ADN au-delà des lésions. Ces mécanismes ne se confondent pas. [Source · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EARTH29_645]]",
+        "caption": "XP : comprendre le diagnostic",
+        "headings": [
+          "Question",
+          "Réponse fondée sur les preuves"
+        ],
+        "rows": [
+          [
+            "Problème biologique",
+            "Défaut héréditaire de gestion des lésions de l’ADN dues aux UV"
+          ],
+          [
+            "Transmission",
+            "Autosomique récessive"
+          ],
+          [
+            "Organes concernés",
+            "Peau et yeux ; atteinte neurologique dans certaines formes"
+          ],
+          [
+            "Brûlures sévères systématiques ?",
+            "Non, les manifestations varient"
+          ],
+          [
+            "Exposition à maîtriser",
+            "UV solaires et sources artificielles pertinentes"
+          ],
+          [
+            "La crème solaire suffit-elle ?",
+            "Non, un plan de protection coordonné est nécessaire"
+          ],
+          [
+            "Maladie contagieuse ?",
+            "Non, elle est héréditaire"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Le Nobel de chimie 2015 décerné à Tomas Lindahl, Paul Modrich et Aziz Sancar a reconnu des études mécanistiques sur la réparation. Il ne récompensait pas un traitement curatif du XP. Comprendre une voie biologique et corriger une anomalie héréditaire chez un patient sont des avancées distinctes. [Source · www.nobelprize.org](https://www.nobelprize.org/uploads/2018/06/press-31.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Des manifestations variables"
+      },
+      {
+        "type": "paragraph",
+        "text": "MedlinePlus situe souvent les premiers signes dans la petite enfance. Environ la moitié des enfants présentent de fortes brûlures après une brève exposition ; d’autres peuvent bronzer sans cette réaction spectaculaire. Des taches de rousseur précoces sur les zones exposées peuvent alerter. L’absence de brûlure sévère n’exclut pas la maladie. [Source · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les surfaces oculaires exposées peuvent être atteintes. Certaines formes comportent des troubles neurologiques progressifs, mais pas toutes. Une photographie ne suffit donc ni à décrire l’ensemble du XP, ni à diagnostiquer, ni à prévoir les capacités futures."
+      },
+      {
+        "type": "heading",
+        "text": "Bien interpréter les statistiques de cancer"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une étude de 2011 dans le Journal of Medical Genetics portait sur 106 personnes vues aux NIH entre 1971 et 2009. Avant 20 ans, elle rapportait un risque de cancer cutané non mélanome environ 10 000 fois supérieur et un risque de mélanome environ 2 000 fois supérieur à celui de la population générale. Ce sont des comparaisons propres à une cohorte et une tranche d’âge, pas un destin individuel. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ces risques relatifs expliquent la priorité donnée à la prévention précoce. Ils ne fournissent pas une espérance de vie précise pour chaque personne. Diagnostic moléculaire, protection, accès aux soins et complications comptent également. La gravité doit être expliquée sans présenter l’avenir comme déjà fixé."
+      },
+      {
+        "type": "heading",
+        "text": "Comprendre la transmission récessive"
+      },
+      {
+        "type": "paragraph",
+        "text": "La transmission est autosomique récessive. Habituellement, les deux copies du gène concerné portent des variants pathogènes ; un parent porteur d’une seule copie peut être asymptomatique. Si les deux parents portent un variant du même gène lié au XP, chaque grossesse présente un risque de 25 % selon le modèle récessif classique. Cela ne signifie pas qu’une famille de quatre enfants aura nécessairement un enfant atteint. [Source · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [Source · medlineplus.gov](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’évaluation clinique et les analyses génétiques guident le diagnostic et le conseil familial. Le XP n’est pas contagieux. Une explication génétique ne doit susciter ni culpabilisation ni suppositions sur l’ascendance d’une personne."
+      },
+      {
+        "type": "heading",
+        "text": "La protection dépasse la crème solaire"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les recommandations combinent vêtements, protection du visage et des yeux, écran solaire adapté, mesures environnementales et organisation quotidienne. La British Association of Dermatologists insiste sur le contrôle des UV dans l’entourage. Fraîcheur et nuages ne démontrent pas une exposition négligeable. [Source · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/xeroderma-pigmentosum-xp/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Vitres et sources artificielles"
+      },
+      {
+        "type": "paragraph",
+        "text": "GeneReviews rappelle que les UVA peuvent traverser le verre ordinaire. Certaines sources artificielles émettent aussi des UV pertinents : domicile, école et travail peuvent nécessiter une évaluation. Cela ne rend pas toutes les lampes équivalentes. Source, protection et mesures comptent davantage que la luminosité apparente. [Source · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’American Academy of Dermatology décrit l’ampleur des précautions nécessaires. La crème solaire seule ne remplace pas le plan global. Les visières de notre illustration par IA ne sont pas des équipements certifiés : leur transparence ne démontre aucune performance anti-UV. [Source · www.aad.org](https://www.aad.org/public/diseases/a-z/xeroderma-pigmentosum-sensitivity-to-sunlight)"
+      },
+      {
+        "type": "heading",
+        "text": "Prévention et suivi médical vont ensemble"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les recommandations cliniques prévoient surveillance cutanée et oculaire, traitement des complications et spécialistes supplémentaires selon les besoins. Les lésions suspectes doivent être examinées. Le suivi fait partie de la prise en charge d’une vulnérabilité persistante, sans constituer un jugement sur les efforts de protection. [Source · doi.org](https://doi.org/10.1111/1346-8138.13907)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’évitement des UV peut affecter la vitamine D. GeneReviews évoque dosage et supplémentation encadrée si nécessaire, sans justifier une exposition non protégée ou une dose universelle. Les approches expérimentales ne doivent pas être présentées comme une correction génétique déjà établie. [Source · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK1397/)"
+      },
+      {
+        "type": "heading",
+        "text": "Permettre la participation, pas imposer l’isolement"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’objectif biologique est précis : limiter les dommages que l’organisme gère mal. École, travail, relations et activités adaptées restent des enjeux de participation. Des environnements accessibles et un accompagnement informé sont plus utiles qu’une vie décrite comme forcément confinée à l’obscurité."
+      },
+      {
+        "type": "paragraph",
+        "text": "Découvrez aussi [Demodex et la peau](/articles/demodex-face-mites-science/), [l’histoire du tabac](/articles/history-of-smoking-tobacco-health-crisis/) et [la greffe rénale expérimentale](/articles/molly-falco-pig-kidney-one-year/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.ncbi.nlm.nih.gov",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK1397/"
+      },
+      {
+        "label": "Source · medlineplus.gov",
+        "url": "https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/"
+      },
+      {
+        "label": "Source · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/"
+      },
+      {
+        "label": "Source · www.skinhealthinfo.org.uk",
+        "url": "https://www.skinhealthinfo.org.uk/condition/xeroderma-pigmentosum-xp/"
+      },
+      {
+        "label": "Source · www.aad.org",
+        "url": "https://www.aad.org/public/diseases/a-z/xeroderma-pigmentosum-sensitivity-to-sunlight"
+      },
+      {
+        "label": "Source · doi.org",
+        "url": "https://doi.org/10.1111/1346-8138.13907"
+      },
+      {
+        "label": "Source · www.nobelprize.org",
+        "url": "https://www.nobelprize.org/uploads/2018/06/press-31.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le XP est-il une allergie au soleil ?",
+        "answer": "Non. C’est une maladie héréditaire affectant la réponse aux lésions de l’ADN induites par les UV, pas une allergie ordinaire ni une simple sensibilité à la chaleur."
+      },
+      {
+        "question": "Une vitre ordinaire protège-t-elle complètement ?",
+        "answer": "Non. Les UVA peuvent traverser le verre. L’évaluation spécialisée tient compte des vitrages, films protecteurs et mesures des UV."
+      },
+      {
+        "question": "Toutes les personnes ont-elles des troubles neurologiques ?",
+        "answer": "Non. L’atteinte neurologique dépend des formes et varie selon les individus."
+      },
+      {
+        "question": "Existe-t-il un traitement curatif ?",
+        "answer": "Aucun traitement établi ne corrige le défaut de fond. Les soins reposent sur la protection, la surveillance et le traitement des complications."
+      }
+    ],
+    "readingTimeMinutes": 6
   },
   {
     "locale": "ar",

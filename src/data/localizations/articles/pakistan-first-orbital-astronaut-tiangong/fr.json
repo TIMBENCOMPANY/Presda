@@ -1,0 +1,230 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/pakistan-first-orbital-astronaut-tiangong/",
+  "path": "/fr/articles/pakistan-first-orbital-astronaut-tiangong/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "Le premier astronaute orbital pakistanais rejoint la station chinoise Tiangong",
+  "seoTitle": "Premier astronaute orbital pakistanais : le cap Tiangong",
+  "seoTitleAbsolute": true,
+  "description": "Muhammad Zeeshan Ali a rejoint Tiangong en novembre 2026. Mission, recherches et différence avec le vol suborbital de Namira Salim expliquées.",
+  "excerpt": "Muhammad Zeeshan Ali a rejoint Tiangong en novembre 2026. Mission, recherches et différence avec le vol suborbital de Namira Salim expliquées.",
+  "headlineHighlights": {
+    "red": "pakistanais",
+    "gold": "Tiangong"
+  },
+  "keywords": [
+    "pakistanais",
+    "Tiangong"
+  ],
+  "searchIntent": "Muhammad Zeeshan Ali a rejoint Tiangong en novembre 2026. Mission, recherches et différence avec le vol suborbital de Namira Salim expliquées.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/pakistan-first-orbital-astronaut-tiangong.jpg",
+    "alt": "Illustration éditoriale par IA d’un astronaute pakistanais imaginaire dans une station conceptuelle",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Muhammad Zeeshan Ali a atteint l’orbite à bord de Shenzhou-24 le 25 novembre 2026, devenant le premier Pakistanais en orbite et le premier visiteur étranger de Tiangong. SUPARCO décrit décollage et amarrage ; un communiqué gouvernemental du 28 novembre rapporte une conversation avec lui à bord. Il s’agit d’un vol réalisé, pas d’une simple sélection annoncée. [Source · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline) [Source · pid.gov.pk](https://pid.gov.pk/site/press_detail/35027)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cette précision n’efface pas le voyage suborbital de Namira Salim en 2023. Le nouveau jalon concerne un laboratoire orbital, atteint grâce à une coopération plutôt qu’à un lanceur habité national indépendant."
+    },
+    {
+      "type": "heading",
+      "text": "Le vol confirmé par les sources officielles"
+    },
+    {
+      "type": "paragraph",
+      "text": "SUPARCO présente Ali comme spécialiste de charge utile, avec Tang Hongbo et Wu Yi. Shenzhou-24 a décollé de Jiuquan sur une Longue Marche 2F. La chronologie décrit ensuite rendez-vous automatique et amarrage au port avant du module central Tianhe le 25 novembre. [Source · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[EARTH29_646]]",
+      "caption": "La mission : une première précisément définie",
+      "headings": [
+        "Date",
+        "Jalon vérifié"
+      ],
+      "rows": [
+        [
+          "6 octobre 2023",
+          "Vol suborbital Galactic 04 de Namira Salim"
+        ],
+        [
+          "Février 2025",
+          "Accord de coopération entre Chine et Pakistan"
+        ],
+        [
+          "Avril 2026",
+          "Deux candidats pakistanais sélectionnés selon SUPARCO"
+        ],
+        [
+          "25 novembre 2026",
+          "Décollage de Shenzhou-24 avec Muhammad Zeeshan Ali"
+        ],
+        [
+          "25 novembre 2026",
+          "Amarrage et arrivée rapportés par la chronologie officielle"
+        ],
+        [
+          "28 novembre 2026",
+          "Conversation en direct annoncée avec Ali à bord"
+        ],
+        [
+          "Distinction",
+          "Premier Pakistanais en orbite et premier visiteur étranger de Tiangong"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Le ministère pakistanais de la Planification a publié son propre récit daté du lancement. Les sources établissent donc décollage, arrivée et participation à bord, pas seulement entraînement ou réservation. Elles ne prouvent ni retour achevé ni résultats scientifiques définitifs. [Source · pc.gov.pk](https://pc.gov.pk/web/press/get_press/1804)"
+    },
+    {
+      "type": "heading",
+      "text": "Pourquoi préciser « premier astronaute orbital » ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le communiqué de Virgin Galactic du 6 octobre 2023 compte Namira Salim parmi les passagers de Galactic 04 et rapporte un apogée de 54 miles. Ce vol suborbital ne faisait pas le tour de la Terre et ne rejoignait pas une station. Il précédait celui d’Ali de plus de trois ans. [Source · investors.virgingalactic.com](https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx)"
+    },
+    {
+      "type": "subheading",
+      "text": "L’altitude ne suffit pas à créer une orbite"
+    },
+    {
+      "type": "paragraph",
+      "text": "La NASA décrit l’orbite comme une chute libre continue autour de la Terre : la vitesse latérale permet à la trajectoire de contourner la planète. La gravité reste présente. Une trajectoire suborbitale peut monter très haut puis revenir sans entretenir cette orbite. La distinction est physique, sans hiérarchiser les expériences personnelles. [Source · science.nasa.gov](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dire qu’Ali serait le premier Pakistanais à avoir effectué tout vol spatial reprendrait une formulation célébratoire incomplète. Préciser première orbite et première visite étrangère à Tiangong reconnaît les deux histoires."
+    },
+    {
+      "type": "heading",
+      "text": "L’accord à l’origine du programme"
+    },
+    {
+      "type": "paragraph",
+      "text": "SUPARCO décrit un accord de février 2025 avec l’agence chinoise pour sélectionner et former des candidats. Sa chronologie identifie ensuite Ali et Khurram Daud, ce dernier comme remplaçant. La coopération associe sélection, examens médicaux et d’aptitude, formation et préparation opérationnelle. [Source · suparco.gov.pk](https://suparco.gov.pk/major-programmes/astronaut-program.html) [Source · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une ancienne page peut encore présenter le vol comme futur alors qu’une actualisation ultérieure confirme sa réalisation. L’accord de 2025 définit le cadre ; les comptes rendus de novembre 2026 établissent le vol. La date des documents explique cette différence."
+    },
+    {
+      "type": "heading",
+      "text": "Ce que les recherches doivent étudier"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le portail décrit quatre projets pakistanais sur les protections composites, les matériaux autoréparants, le quinoa et la croissance de microalgues et cyanobactéries. Ils abordent matériaux et biologie spatiale. Le rôle de spécialiste de charge utile relie le jalon national à des opérations scientifiques préparées. [Source · astronaut.suparco.gov.pk](https://astronaut.suparco.gov.pk/timeline)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce sont des objectifs, pas la démonstration qu’un nouveau blindage, une culture ou un système de survie soit prêt. Mesures, contrôles et analyses restent nécessaires. Installation, exposition, retour d’échantillons et publication peuvent constituer des étapes distinctes. La valeur dépendra des données."
+    },
+    {
+      "type": "heading",
+      "text": "Coopérer ne signifie pas disposer de son propre lanceur"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fusée, vaisseau et station étaient chinois. Le Pakistan apportait participant et recherche dans le programme bilatéral. Cette attribution précise les capacités sans diminuer l’engagement. Participation humaine, possession d’un satellite et lancement habité indépendant sont des catégories différentes."
+    },
+    {
+      "type": "paragraph",
+      "text": "Notre [article sur Astérix](/articles/asterix-satellite-france-november-26-1965/) explique une distinction comparable entre premier satellite et premier satellite lancé nationalement. Une comparaison historique doit clarifier, pas fabriquer un classement simpliste de missions différentes."
+    },
+    {
+      "type": "heading",
+      "text": "Diplomatie et nouvelles datées depuis l’orbite"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le Pakistan a publié le 25 novembre une correspondance présidentielle célébrant la coopération. Le bureau d’information du Conseil des affaires d’État chinois en décrivait la portée internationale le 27 novembre. Ce sont des sources primaires sur les objectifs politiques, pas des mesures indépendantes d’impact économique ou d’opinion. [Source · pid.gov.pk](https://pid.gov.pk/site/press_detail/34968) [Source · english.scio.gov.cn](https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le communiqué du 28 novembre rapporte un échange en direct entre Ali à bord et les dirigeants pakistanais. Il donne un point de suivi après l’arrivée. Un calendrier de retour reste prévisionnel tant qu’un compte rendu daté ne confirme pas l’atterrissage ; nous ne le transformons pas en fait accompli. [Source · pid.gov.pk](https://pid.gov.pk/site/press_detail/35027)"
+    },
+    {
+      "type": "heading",
+      "text": "Le jalon et la suite du travail"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le récit durable associe visite orbitale vérifiée, formation, coopération et recherche. Sa portée future dépendra des publications, des compétences entretenues et de nouvelles missions effectivement réalisées. Les possibilités ne doivent pas devenir des résultats anticipés."
+    },
+    {
+      "type": "paragraph",
+      "text": "Découvrez aussi [la reconstruction de la Pangée](/articles/pangaea-supercontinent-continental-drift/) et [les bassins de saumure de la mer Rouge](/articles/red-sea-brine-pools-underwater-lakes/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · astronaut.suparco.gov.pk",
+      "url": "https://astronaut.suparco.gov.pk/timeline"
+    },
+    {
+      "label": "Source · pid.gov.pk",
+      "url": "https://pid.gov.pk/site/press_detail/35027"
+    },
+    {
+      "label": "Source · pc.gov.pk",
+      "url": "https://pc.gov.pk/web/press/get_press/1804"
+    },
+    {
+      "label": "Source · english.scio.gov.cn",
+      "url": "https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html"
+    },
+    {
+      "label": "Source · investors.virgingalactic.com",
+      "url": "https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx"
+    },
+    {
+      "label": "Source · science.nasa.gov",
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"
+    },
+    {
+      "label": "Source · suparco.gov.pk",
+      "url": "https://suparco.gov.pk/major-programmes/astronaut-program.html"
+    },
+    {
+      "label": "Source · pid.gov.pk",
+      "url": "https://pid.gov.pk/site/press_detail/34968"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Qui est le premier Pakistanais en orbite ?",
+      "answer": "Muhammad Zeeshan Ali a atteint l’orbite à bord de Shenzhou-24 le 25 novembre 2026 et visité Tiangong."
+    },
+    {
+      "question": "Est-il le premier Pakistanais à avoir effectué un vol spatial ?",
+      "answer": "Cette formulation oublie le vol suborbital de Namira Salim le 6 octobre 2023. La première d’Ali concerne l’orbite et Tiangong."
+    },
+    {
+      "question": "Le Pakistan a-t-il lancé sa propre fusée habitée ?",
+      "answer": "Non. Le vol utilisait un vaisseau chinois et une Longue Marche 2F depuis Jiuquan dans le cadre de la coopération bilatérale."
+    },
+    {
+      "question": "Les expériences ont-elles déjà démontré des bénéfices pratiques ?",
+      "answer": "Un programme annoncé ou une installation ne constitue pas un résultat final. Analyse et publication sont des étapes distinctes."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

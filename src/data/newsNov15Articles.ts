@@ -1,6 +1,573 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "645",
+    "slug": "xeroderma-pigmentosum-uv-protection",
+    "title": "Xeroderma Pigmentosum: Living With Extreme UV Sensitivity",
+    "seoTitle": "Xeroderma Pigmentosum: Why UV Protection Is Essential",
+    "seoTitleAbsolute": true,
+    "metaDescription": "XP affects the body’s response to UV damage. Explore its genetics, cancer risks, daily protection and the evidence behind care without myths or stigma.",
+    "excerpt": "XP affects the body’s response to UV damage. Explore its genetics, cancer risks, daily protection and the evidence behind care without myths or stigma.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-11-29",
+    "lastUpdated": "2026-11-29",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/xeroderma-pigmentosum-uv-protection.jpg",
+    "coverAlt": "AI editorial illustration of imagined people wearing protective hoods indoors",
+    "headlineHighlights": {
+      "red": "Xeroderma Pigmentosum",
+      "gold": "UV"
+    },
+    "tags": [
+      "Xeroderma pigmentosum",
+      "DNA repair",
+      "Rare conditions"
+    ],
+    "content": [
+      "Xeroderma pigmentosum, usually shortened to XP, is a rare inherited condition in which the body cannot handle certain ultraviolet-induced DNA damage normally. People living with it need rigorous protection from UV radiation because exposure can produce serious skin and eye damage and a greatly increased cancer risk. This is not an ordinary sun allergy, and it does not mean that every kind of visible light is dangerous. [GeneReviews: Xeroderma Pigmentosum, genetics, management and surveillance](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [NIH MedlinePlus Genetics: Xeroderma pigmentosum](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)",
+      "For families, the practical question can be as ordinary as whether a classroom window is protected or a journey can be made safely. The condition changes how environments are planned. It should not reduce a person’s identity to protective clothing or a sensational nickname about living only at night.",
+      "## The problem begins with DNA damage",
+      "Ultraviolet radiation can damage the instructions stored in DNA. Cells normally have molecular systems that recognize and repair many such lesions. Most genetic forms of XP affect nucleotide excision repair, which removes damaged stretches of DNA. The variant form involves POLH and a different process for copying DNA past damage. These mechanisms are related but not identical. [GeneReviews: Xeroderma Pigmentosum, genetics, management and surveillance](https://www.ncbi.nlm.nih.gov/books/NBK1397/)",
+      "[[EARTH29_645]]",
+      "The broader importance of DNA maintenance was recognized by the 2015 Nobel Prize in Chemistry, awarded to Tomas Lindahl, Paul Modrich and Aziz Sancar for mechanistic studies of repair. That prize was not a discovery of a cure for XP. Understanding a pathway and correcting an inherited defect in a person are different scientific achievements. [Nobel Prize in Chemistry 2015: molecular mechanisms of DNA repair](https://www.nobelprize.org/uploads/2018/06/press-31.pdf)",
+      "## Why the symptoms vary",
+      "NIH MedlinePlus describes signs beginning commonly in infancy or early childhood. About half of affected children develop severe sunburn after brief exposure, while others can tan without the same conspicuous burning response. Freckling on sun-exposed skin early in childhood can be an important clue. An absence of dramatic sunburn does not exclude XP. [NIH MedlinePlus Genetics: Xeroderma pigmentosum](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)",
+      "The eyes may be affected because their exposed surfaces also encounter UV. Some forms include progressive neurological problems, but these are not universal. Variation between genes and individuals means a single photograph cannot describe the full condition, establish a diagnosis or predict somebody’s future abilities.",
+      "## Reading the cancer statistics responsibly",
+      "A 2011 Journal of Medical Genetics study evaluated 106 people with XP seen at the US National Institutes of Health between 1971 and 2009. In patients younger than 20, the researchers reported roughly 10,000-fold greater non-melanoma skin-cancer risk and 2,000-fold greater melanoma risk compared with the general population. These are findings from a particular clinical cohort and age comparison, not a prediction that every patient will follow one course. [Bradford and colleagues, Journal of Medical Genetics, 2011: 106-patient NIH follow-up](https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/)",
+      "Such striking relative risks explain the emphasis on early recognition and prevention. They should not be turned into an exact individual life expectancy. Clinical history, molecular diagnosis, protection, access to care and complications all matter. The goal of reporting the numbers is to explain the seriousness of UV exposure without presenting a person’s future as already decided.",
+      "## What autosomal recessive inheritance means",
+      "XP is inherited in an autosomal recessive pattern. Typically, a person has disease-causing variants in both copies of the relevant gene, while parents carrying one altered copy may have no symptoms. If both parents carry a pathogenic variant in the same XP-related gene, each pregnancy has a 25% chance of an affected child under the standard recessive model. Each pregnancy is a new probability, not a rule that one child in every family of four must be affected. [GeneReviews: Xeroderma Pigmentosum, genetics, management and surveillance](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [NIH MedlinePlus Genetics: Xeroderma pigmentosum](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)",
+      "Clinical assessment and genetic testing can help identify the cause and guide family counselling. XP is not contagious, and a diagnosis is not a moral judgment about a family. Genetic explanations should clarify the biology rather than invite blame or assumptions about an individual’s ancestry.",
+      "## UV protection is more than sunscreen",
+      "Specialist guidance combines clothing, head and eye protection, appropriate sunscreen, environmental assessment and changes to daily routines. The British Association of Dermatologists emphasizes UV monitoring and protection of the surroundings. A cloudy day or a cool temperature does not establish that UV exposure is negligible. [British Association of Dermatologists: XP patient information](https://www.skinhealthinfo.org.uk/condition/xeroderma-pigmentosum-xp/)",
+      "### Windows and artificial sources also matter",
+      "GeneReviews notes that UVA can pass through ordinary window glass. Some artificial sources can emit relevant UV, so the home, school and workplace may need assessment. This does not mean that every lamp is equally hazardous. Protection is based on the actual source, shielding and measurements, not simply on how bright a room looks. [GeneReviews: Xeroderma Pigmentosum, genetics, management and surveillance](https://www.ncbi.nlm.nih.gov/books/NBK1397/)",
+      "The American Academy of Dermatology describes the extent of protection required to limit further damage. Sunscreen alone is not a complete substitute for the coordinated plan. Similarly, the transparent visors in our AI illustration are not demonstrations of certified equipment: a clear material’s appearance does not establish its UV-blocking performance. [American Academy of Dermatology: XP and sunlight sensitivity](https://www.aad.org/public/diseases/a-z/xeroderma-pigmentosum-sensitivity-to-sunlight)",
+      "## Medical care continues alongside prevention",
+      "Clinical guidelines describe surveillance and management of skin and eye disease, with other specialists involved when needed. Suspicious lesions require assessment, and cancers may need established cancer treatments. Monitoring is not evidence that protection has failed; it is part of caring for a condition with a persistent underlying susceptibility. [Moriwaki and colleagues, 2017: clinical practice guidelines](https://doi.org/10.1111/1346-8138.13907)",
+      "Rigorous UV avoidance can also affect vitamin D status. GeneReviews discusses measurement and clinician-guided supplementation when needed. This is not a reason to recommend unprotected sun exposure or a standard supplement dose for every reader. Decisions depend on the person’s clinical assessment. Experimental approaches should not be presented as an established genetic cure. [GeneReviews: Xeroderma Pigmentosum, genetics, management and surveillance](https://www.ncbi.nlm.nih.gov/books/NBK1397/)",
+      "## Planning participation rather than isolation",
+      "The scientific reason for protection is specific: reduce UV damage that the body cannot manage normally. That leaves room for education, work, relationships and adapted activities, with plans shaped around individual needs. Accessible environments and informed support are more useful than portraying everyone with XP as destined to live in darkness.",
+      "For related reporting on the distinction between normal biology, disease and evidence, read our features on [Demodex and the skin](/articles/demodex-face-mites-science/), [the history of tobacco](/articles/history-of-smoking-tobacco-health-crisis/) and [experimental kidney transplantation](/articles/molly-falco-pig-kidney-one-year/)."
+    ],
+    "references": [
+      {
+        "name": "GeneReviews: Xeroderma Pigmentosum, genetics, management and surveillance",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK1397/"
+      },
+      {
+        "name": "NIH MedlinePlus Genetics: Xeroderma pigmentosum",
+        "url": "https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/"
+      },
+      {
+        "name": "Bradford and colleagues, Journal of Medical Genetics, 2011: 106-patient NIH follow-up",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/"
+      },
+      {
+        "name": "British Association of Dermatologists: XP patient information",
+        "url": "https://www.skinhealthinfo.org.uk/condition/xeroderma-pigmentosum-xp/"
+      },
+      {
+        "name": "American Academy of Dermatology: XP and sunlight sensitivity",
+        "url": "https://www.aad.org/public/diseases/a-z/xeroderma-pigmentosum-sensitivity-to-sunlight"
+      },
+      {
+        "name": "Moriwaki and colleagues, 2017: clinical practice guidelines",
+        "url": "https://doi.org/10.1111/1346-8138.13907"
+      },
+      {
+        "name": "Nobel Prize in Chemistry 2015: molecular mechanisms of DNA repair",
+        "url": "https://www.nobelprize.org/uploads/2018/06/press-31.pdf"
+      }
+    ],
+    "relatedSlugs": [
+      "demodex-face-mites-science",
+      "history-of-smoking-tobacco-health-crisis",
+      "molly-falco-pig-kidney-one-year"
+    ],
+    "faq": [
+      {
+        "question": "Is xeroderma pigmentosum an allergy to sunlight?",
+        "answer": "No. XP is an inherited disorder affecting the response to UV-induced DNA damage, not an ordinary allergy or simply sensitivity to heat."
+      },
+      {
+        "question": "Can ordinary window glass provide complete protection?",
+        "answer": "No. UVA can pass through ordinary glass. Specialist guidance considers windows, protective films and environmental UV measurements."
+      },
+      {
+        "question": "Does every person with XP develop neurological problems?",
+        "answer": "No. Neurological involvement occurs in some forms and varies; it should not be assumed for every individual."
+      },
+      {
+        "question": "Is there a cure?",
+        "answer": "There is no established cure that restores the underlying defect. Care focuses on UV protection, surveillance and treatment of complications."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "646",
+    "slug": "pakistan-first-orbital-astronaut-tiangong",
+    "title": "Pakistan’s First Orbital Astronaut Reaches China’s Tiangong Space Station",
+    "seoTitle": "Pakistan’s First Orbital Astronaut: Tiangong Milestone",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Muhammad Zeeshan Ali reached Tiangong in November 2026. The verified mission, research plans and distinction from Namira Salim’s suborbital flight.",
+    "excerpt": "Muhammad Zeeshan Ali reached Tiangong in November 2026. The verified mission, research plans and distinction from Namira Salim’s suborbital flight.",
+    "category": "Science",
+    "schemaType": "NewsArticle",
+    "date": "2026-11-29",
+    "lastUpdated": "2026-11-29",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/pakistan-first-orbital-astronaut-tiangong.jpg",
+    "coverAlt": "AI editorial illustration of an imagined Pakistani astronaut inside a conceptual space station",
+    "headlineHighlights": {
+      "red": "Pakistan",
+      "gold": "Tiangong"
+    },
+    "tags": [
+      "Pakistan",
+      "Tiangong",
+      "Human spaceflight"
+    ],
+    "content": [
+      "Muhammad Zeeshan Ali reached orbit aboard China’s Shenzhou-24 mission on November 25, 2026 and became the first Pakistani orbital astronaut and the first foreign visitor to the Tiangong space station. Pakistan’s official mission timeline records the launch and docking, while a November 28 government update describes a live conversation with him aboard the station. This was an accomplished flight, not merely an announcement of future selection. [SUPARCO Mission Hub: selection, launch, docking and research timeline](https://astronaut.suparco.gov.pk/timeline) [Pakistan Press Information Department, November 28, 2026: conversation with Ali aboard Tiangong](https://pid.gov.pk/site/press_detail/35027)",
+      "The wording matters. Ali’s milestone does not erase Namira Salim’s earlier suborbital journey with Virgin Galactic in 2023. Distinguishing the two makes the new achievement more precise: Pakistan participated in a mission that reached an orbital laboratory, through a partnership rather than an independently launched national crewed spacecraft.",
+      "## The flight the official record confirms",
+      "SUPARCO identifies Ali as a payload specialist flying with Chinese astronauts Tang Hongbo and Wu Yi. Shenzhou-24 launched from the Jiuquan Satellite Launch Center on a Long March 2F rocket. The agency’s timeline reports a subsequent automated rendezvous and docking with the forward port of Tiangong’s Tianhe core module on November 25. [SUPARCO Mission Hub: selection, launch, docking and research timeline](https://astronaut.suparco.gov.pk/timeline)",
+      "[[EARTH29_646]]",
+      "Pakistan’s Planning Ministry published its own dated account of the launch on November 25. The primary records therefore support launch, arrival and station participation, rather than only training or a seat reservation. They should not be used to claim a completed return or final scientific results that those announcements do not establish. [Pakistan Planning Ministry, November 25, 2026: launch announcement](https://pc.gov.pk/web/press/get_press/1804)",
+      "## Why “first orbital astronaut” is the accurate distinction",
+      "Virgin Galactic’s October 6, 2023 mission release lists Namira Salim from Pakistan among the passengers on Galactic 04. It reports a completed flight and an apogee of 54 miles. This was a suborbital spaceplane journey, not a flight that circled Earth or docked with a station. It predates Ali’s mission by more than three years. [Virgin Galactic, October 6, 2023: Galactic 04 and Namira Salim](https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx)",
+      "### Altitude alone does not make an orbit",
+      "NASA’s explanation of orbital mechanics describes continuous free fall around Earth: an orbiting spacecraft has sufficient sideways motion that its path keeps curving around the planet. Gravity is still present. A suborbital trajectory can reach a high altitude and return without establishing that continuing orbital path. The distinction is physical, not a judgment about the value of either person’s experience. [NASA: gravity and orbital mechanics](https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/)",
+      "Calling Ali simply the first Pakistani ever to fly to space would reproduce official celebratory wording without that necessary context. Calling him Pakistan’s first orbital astronaut and Tiangong’s first foreign visitor preserves the verified achievement while acknowledging the earlier flight.",
+      "## The agreement behind the mission",
+      "SUPARCO’s programme account describes an agreement with the China Manned Space Agency in February 2025 to select and train Pakistani candidates for participation at the Chinese station. Its mission timeline subsequently identifies Ali and Khurram Daud as the selected candidates, with Daud serving as backup. Cooperation involved selection, medical and aptitude assessment, training and operational preparation. [SUPARCO: astronaut cooperation programme](https://suparco.gov.pk/major-programmes/astronaut-program.html) [SUPARCO Mission Hub: selection, launch, docking and research timeline](https://astronaut.suparco.gov.pk/timeline)",
+      "An older programme page can still describe a flight as a future aim after a later mission update confirms it occurred. That is why the chronology matters: the February 2025 agreement establishes the framework, while November 2026 operational updates establish the actual flight. They are not competing versions of the same event.",
+      "## What the research programme is intended to investigate",
+      "The mission hub describes four Pakistani research projects involving composite shielding, self-healing materials, quinoa and the growth of microalgae and cyanobacteria. These span materials science and biological questions about working in space. Ali’s payload-specialist role connects the national milestone to experiments that require preparation, handling and observation. [SUPARCO Mission Hub: selection, launch, docking and research timeline](https://astronaut.suparco.gov.pk/timeline)",
+      "These are descriptions of research objectives, not proof that a new shield, crop or life-support system is ready for use. A space experiment needs suitable measurements, controls and analysis. Exposure, installation, sample return and publication can be distinct stages. The scientific value will depend on the evidence produced, not on a national first alone.",
+      "## A shared mission is different from an independent launch capability",
+      "The rocket, spacecraft and destination were Chinese. Pakistan supplied a participant and research through the bilateral programme. Describing that accurately does not diminish the accomplishment; it identifies which institutions provided which capabilities. Astronaut participation, satellite ownership and the ability to launch people independently are different categories of space achievement.",
+      "The distinction also appears in earlier space history. PRESDA’s [Astérix feature](/articles/asterix-satellite-france-november-26-1965/) examines why a country’s first satellite and its first independently launched satellite need careful wording. Historical comparisons are useful when they clarify the achievement rather than turn unlike missions into a simplistic ranking.",
+      "## Diplomacy and a dated update from orbit",
+      "Pakistan’s Press Information Department published presidential correspondence on November 25 celebrating the cooperation. China’s State Council Information Office described the mission’s international significance in a November 27 account. These are primary records of official aims and responses, not independent measurements of how the flight changed public attitudes or economic performance. [Pakistan Press Information Department, November 25, 2026: presidential correspondence](https://pid.gov.pk/site/press_detail/34968) [China State Council Information Office, November 27, 2026: international space cooperation](https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html)",
+      "On November 28, Pakistan reported a live conversation between Ali aboard Tiangong and national leaders. This supplies a clear follow-up point after launch and entry. Return schedules remain schedules until a dated operational record confirms landing; this report does not turn a planned next step into a completed event. [Pakistan Press Information Department, November 28, 2026: conversation with Ali aboard Tiangong](https://pid.gov.pk/site/press_detail/35027)",
+      "## The milestone and the work that follows",
+      "The durable story is a verified orbital visit, the programme that enabled it and the research it carries. Its long-term significance will be assessed through sustained training, scientific outputs and further cooperation. Those possibilities should remain possibilities until the institutions demonstrate them.",
+      "For another view of how scientists investigate Earth beyond everyday observation, explore [Pangaea and continental reconstruction](/articles/pangaea-supercontinent-continental-drift/) and [the Red Sea’s seabed brine pools](/articles/red-sea-brine-pools-underwater-lakes/)."
+    ],
+    "references": [
+      {
+        "name": "SUPARCO Mission Hub: selection, launch, docking and research timeline",
+        "url": "https://astronaut.suparco.gov.pk/timeline"
+      },
+      {
+        "name": "Pakistan Press Information Department, November 28, 2026: conversation with Ali aboard Tiangong",
+        "url": "https://pid.gov.pk/site/press_detail/35027"
+      },
+      {
+        "name": "Pakistan Planning Ministry, November 25, 2026: launch announcement",
+        "url": "https://pc.gov.pk/web/press/get_press/1804"
+      },
+      {
+        "name": "China State Council Information Office, November 27, 2026: international space cooperation",
+        "url": "https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html"
+      },
+      {
+        "name": "Virgin Galactic, October 6, 2023: Galactic 04 and Namira Salim",
+        "url": "https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx"
+      },
+      {
+        "name": "NASA: gravity and orbital mechanics",
+        "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter3-4/"
+      },
+      {
+        "name": "SUPARCO: astronaut cooperation programme",
+        "url": "https://suparco.gov.pk/major-programmes/astronaut-program.html"
+      },
+      {
+        "name": "Pakistan Press Information Department, November 25, 2026: presidential correspondence",
+        "url": "https://pid.gov.pk/site/press_detail/34968"
+      }
+    ],
+    "relatedSlugs": [
+      "asterix-satellite-france-november-26-1965",
+      "pangaea-supercontinent-continental-drift",
+      "red-sea-brine-pools-underwater-lakes"
+    ],
+    "faq": [
+      {
+        "question": "Who became Pakistan’s first orbital astronaut?",
+        "answer": "Muhammad Zeeshan Ali reached orbit aboard China’s Shenzhou-24 mission on November 25, 2026 and visited Tiangong."
+      },
+      {
+        "question": "Was he the first Pakistani ever to make a spaceflight?",
+        "answer": "That wording overlooks Namira Salim’s October 6, 2023 Virgin Galactic suborbital flight. Ali’s precise milestone is orbital flight and a Tiangong visit."
+      },
+      {
+        "question": "Did Pakistan launch its own crewed rocket?",
+        "answer": "No. Ali flew on a Chinese spacecraft launched by a Long March 2F from Jiuquan under the bilateral cooperation programme."
+      },
+      {
+        "question": "Have the announced experiments already proved practical benefits?",
+        "answer": "A research plan or an experiment’s installation does not establish a final result. Data analysis and publication are separate later stages."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "647",
+    "slug": "pangaea-supercontinent-continental-drift",
+    "title": "Pangaea: When Earth’s Continents Formed a Supercontinent",
+    "seoTitle": "Pangaea Explained: The Supercontinent and Its Breakup",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How did scientists reconstruct Pangaea? Explore continental drift, fossils, seafloor evidence and the gradual breakup that helped create today’s oceans.",
+    "excerpt": "How did scientists reconstruct Pangaea? Explore continental drift, fossils, seafloor evidence and the gradual breakup that helped create today’s oceans.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-11-29",
+    "lastUpdated": "2026-11-29",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/pangaea-supercontinent-continental-drift.jpg",
+    "coverAlt": "AI editorial illustration of an imagined supercontinent on Earth, not a validated palaeogeographic map",
+    "headlineHighlights": {
+      "red": "Pangaea",
+      "gold": "Supercontinent"
+    },
+    "tags": [
+      "Pangaea",
+      "Plate tectonics",
+      "Geology"
+    ],
+    "content": [
+      "Pangaea was a supercontinent that joined the major continental landmasses before their gradual separation produced much of today’s geography. The US Geological Survey describes a connected configuration broadly between about 300 and 200 million years ago. It was not a planet without an ocean, and it did not break into today’s countries in a single event. [US Geological Survey: What was Pangea?](https://www.usgs.gov/faqs/what-was-pangea)",
+      "The familiar resemblance between the Atlantic-facing outlines of Africa and South America makes the idea easy to visualize. But Pangaea is not established by a clever jigsaw alone. Its reconstruction combines fossils, rocks, ancient magnetic signals and the history of ocean basins. The important story is how those observations became a testable explanation.",
+      "## A supercontinent is an evolving arrangement",
+      "Continents assembled through collisions over geological time. Around 300 million years ago, much of the continental land was joined in the configuration associated with Pangaea. By roughly 200 million years ago, major rifting and separation were beginning. These rounded dates describe a long development, not a precisely simultaneous start and finish for every margin. [US Geological Survey: What was Pangea?](https://www.usgs.gov/faqs/what-was-pangea)",
+      "[[EARTH29_647]]",
+      "Land and sea also changed during that interval. A map needs a stated age because coastlines, mountain belts and positions evolved. The phrase all continents were one is useful shorthand for a major continental assembly, but it should not imply that every island, rock or piece of submerged crust belonged to one simple outline throughout its existence.",
+      "## Wegener’s proposal and the evidence it organized",
+      "USGS describes Alfred Wegener’s 1912 publications as a major formulation of continental drift. Similar fossils across widely separated continents, matching geological formations and clues to ancient climate made a connected past plausible. The proposal asked why separated regions carried related records that were difficult to explain using their present positions alone. [US Geological Survey: historical perspective on continental drift](https://pubs.usgs.gov/gip/dynamic/historical.html)",
+      "The Library of Congress preserves historical maps that show how representations developed. Its account includes a reconstruction in the 1922 third edition of Wegener’s work. Such maps are records of scientific argument at a particular time, not satellite images of an ancient Earth. Their changes are part of the history of testing the idea. [Library of Congress, April 2026: historic maps and Pangaea reconstruction](https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/)",
+      "## Why matching shorelines was never enough",
+      "Modern coastlines reflect changing sea level, sediment deposition and erosion. They are not permanent continental boundaries. Geological comparisons must account for continental margins and the histories of particular rocks rather than force every modern bay into an exact fit. Fossil distributions likewise need identification, dating and an explanation of the environment in which organisms lived.",
+      "No single resemblance proves the entire reconstruction. The strength comes from several kinds of evidence agreeing: a proposed arrangement should make geological and biological records more coherent, not merely produce a pleasing image. Disagreement about a particular rotation or boundary is different from rejection of continental movement itself.",
+      "## How the ocean floor changed the debate",
+      "The modern mechanism developed through later evidence. USGS highlights the youth and structure of the seafloor, repeated magnetic-field reversals, seafloor spreading and the distribution of earthquakes and volcanoes. Alternating magnetic stripes on opposite sides of ridges could be interpreted together with the creation and movement of oceanic crust. [US Geological Survey: developing plate-tectonic theory](https://pubs.usgs.gov/gip/dynamic/developing.html)",
+      "### Plates are not simply continents",
+      "A tectonic plate is a slab of lithosphere that may contain continental and oceanic portions. Modern theory does not require a continent to plough independently through an otherwise fixed ocean floor. New oceanic material forms at spreading boundaries, while other boundaries accommodate convergence or sideways movement. This framework gives the continental-drift evidence a broader physical context. [US Geological Survey: what a tectonic plate is](https://pubs.usgs.gov/gip/dynamic/tectonic.html)",
+      "An orbiting astronaut sees a spectacular surface, but the mechanism is not established by that view alone. It is tested with geological and geophysical observations. Pangaea connects the history of scientific ideas to evidence gathered far beyond what a map’s coastline can show.",
+      "## The breakup that opened the Atlantic",
+      "USGS describes rifting between Africa, South America and North America, followed by widening ocean basins and continuing supply of volcanic material at the Mid-Atlantic Ridge. Continental edges that were once faulted and elevated could cool and subside as the new ocean expanded. That history helps explain passive margins along parts of the Atlantic today. [US Geological Survey: What was Pangea?](https://www.usgs.gov/faqs/what-was-pangea)",
+      "The sequence was not a single fracture producing all modern oceans at once. Different regions separated at different times and through different tectonic histories. Saying Pangaea broke up about 200 million years ago introduces the process; it does not date every later separation or mountain-building episode to that same moment.",
+      "## A giant landmass did not have one uniform climate",
+      "A large continental arrangement influences the distance from the ocean, seasonal heating and circulation. A 2023 Nature Geoscience study examined how a Pangaea megamonsoon developed into later monsoon patterns as geography changed. The researchers used geological evidence and climate simulations to investigate links with continental area, latitude and fragmentation. [Hu and colleagues, Nature Geoscience, 2023: Pangaea megamonsoon and palaeogeography](https://www.nature.com/articles/s41561-023-01288-y)",
+      "Those are reconstructions and model-based explanations, not weather observations made during the Triassic. Pangaea should not be portrayed as uniformly desert or uniformly tropical. Age, latitude, topography and atmospheric conditions matter, and the continental outline is only one part of the climate system.",
+      "## Before Pangaea and after it",
+      "Pangaea was not the first continental assembly. USGS explains that older tectonic histories must be recovered largely from surviving continental rocks, fossils and structures, because much ancient ocean floor has been recycled. Older reconstructions therefore rely on a different and often less complete archive than younger ocean basins do. [US Geological Survey: before the breakup of Pangaea](https://pubs.usgs.gov/gip/dynamic/Pangaea.html)",
+      "The same caution applies to predictions of a future supercontinent. Plate motion continues, but a proposed far-future map is a model with assumptions, not an event already known in detail. Our supplied AI hero is more limited still: an artistic concept, not a validated geological reconstruction with a specified age.",
+      "## A moving planet reconstructed from evidence",
+      "Pangaea’s significance is not just that land once touched land now across an ocean. It shows that Earth’s surface has a history that can be recovered, compared and revised. The broad conclusion rests on converging evidence even while individual maps retain uncertainty.",
+      "Continue exploring that relationship between observations and reconstruction in our features on [Red Sea brine pools](/articles/red-sea-brine-pools-underwater-lakes/), [Lucy’s fossil discovery](/articles/lucy-fossil-discovery-1974-human-evolution/) and [Pakistan’s first orbital astronaut](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+    ],
+    "references": [
+      {
+        "name": "US Geological Survey: What was Pangea?",
+        "url": "https://www.usgs.gov/faqs/what-was-pangea"
+      },
+      {
+        "name": "US Geological Survey: historical perspective on continental drift",
+        "url": "https://pubs.usgs.gov/gip/dynamic/historical.html"
+      },
+      {
+        "name": "US Geological Survey: developing plate-tectonic theory",
+        "url": "https://pubs.usgs.gov/gip/dynamic/developing.html"
+      },
+      {
+        "name": "US Geological Survey: what a tectonic plate is",
+        "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html"
+      },
+      {
+        "name": "US Geological Survey: before the breakup of Pangaea",
+        "url": "https://pubs.usgs.gov/gip/dynamic/Pangaea.html"
+      },
+      {
+        "name": "Library of Congress, April 2026: historic maps and Pangaea reconstruction",
+        "url": "https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/"
+      },
+      {
+        "name": "Hu and colleagues, Nature Geoscience, 2023: Pangaea megamonsoon and palaeogeography",
+        "url": "https://www.nature.com/articles/s41561-023-01288-y"
+      }
+    ],
+    "relatedSlugs": [
+      "red-sea-brine-pools-underwater-lakes",
+      "lucy-fossil-discovery-1974-human-evolution",
+      "pakistan-first-orbital-astronaut-tiangong"
+    ],
+    "faq": [
+      {
+        "question": "Was Pangaea real?",
+        "answer": "Yes. Multiple independent geological observations support a past supercontinent, although its detailed reconstructions vary with the time and evidence used."
+      },
+      {
+        "question": "When did Pangaea break apart?",
+        "answer": "Breakup began broadly around 200 million years ago and unfolded through successive rifting and ocean-opening stages, not on one precise day."
+      },
+      {
+        "question": "Did the continents simply float through fixed ocean crust?",
+        "answer": "No. Modern plate tectonics describes moving lithospheric plates that can include both continental and oceanic material."
+      },
+      {
+        "question": "Is the hero image an accurate map of ancient Earth?",
+        "answer": "No. It is an AI-generated conceptual illustration. Scientific reconstructions need an explicit age, evidence and a stated model."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
+    "id": "648",
+    "slug": "red-sea-brine-pools-underwater-lakes",
+    "title": "The Red Sea’s Hidden Lakes: Inside Its Seafloor Brine Pools",
+    "seoTitle": "Red Sea Brine Pools: The Science of Underwater Lakes",
+    "seoTitleAbsolute": true,
+    "metaDescription": "The Red Sea’s underwater lakes are dense brine pools, not freshwater reservoirs. Explore their formation, unusual life and preserved climate records.",
+    "excerpt": "The Red Sea’s underwater lakes are dense brine pools, not freshwater reservoirs. Explore their formation, unusual life and preserved climate records.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-11-29",
+    "lastUpdated": "2026-11-29",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/red-sea-brine-pools-underwater-lakes.jpg",
+    "coverAlt": "AI editorial illustration of an imagined seafloor brine pool and research vehicle",
+    "headlineHighlights": {
+      "red": "Red Sea",
+      "gold": "Brine Pools"
+    },
+    "tags": [
+      "Red Sea",
+      "Brine pools",
+      "Ocean science"
+    ],
+    "content": [
+      "The Red Sea’s so-called hidden lakes are concentrated brine pools resting in depressions on the seafloor. They are not freshwater reservoirs sealed beneath the seabed. Their lake-like appearance comes from a boundary between dense salty water and the seawater above it, making an extraordinary landscape out of two bodies of water. [Purkis and colleagues, Communications Earth and Environment, June 27, 2022: NEOM Brine Pools](https://www.nature.com/articles/s43247-022-00482-x)",
+      "The NEOM Brine Pools in the Gulf of Aqaba offer a particularly revealing example. Work from a 2020 expedition was published in Communications Earth and Environment on June 27, 2022. The scientific story continues beyond their visual surprise: these environments support specialized microbial life and preserve sediments that can reveal events on land.",
+      "## Why two waters do not immediately mix",
+      "NOAA explains that seawater density depends on salinity as well as temperature. Dissolved salts change the physical properties of water. When very saline water enters a seabed low, its density can help it remain beneath less saline water, producing a recognizable interface rather than an ordinary open-water view. [NOAA: seawater salinity and density](https://www.noaa.gov/jetstream/ocean/sea-water)",
+      "[[EARTH29_648]]",
+      "This is not an impermeable wall. Exchange and gradients occur near the boundary, and circulation and chemistry influence its structure. A video that resembles a shoreline shows a fluid interface, not proof of a second atmosphere or an air-filled cave.",
+      "## What the NEOM discovery established",
+      "The 2022 paper reports an interface approximately 1,770 metres below the surface, a main pool covering about 10,000 square metres and three much smaller neighbouring pools. Laboratory analysis gave a salinity of 160 PSU, compared with about 40 in overlying seawater. Those values should not be rewritten as 160% salt. [Purkis and colleagues, Communications Earth and Environment, June 27, 2022: NEOM Brine Pools](https://www.nature.com/articles/s43247-022-00482-x)",
+      "The researchers also reported strong oxygen depletion below the interface and explicitly discussed instrument precision and possible limited mixing. The measured environment is extreme, but careful reporting should preserve those qualifications rather than describe every point as identically oxygen-free.",
+      "## Discovery required measurements, not just pictures",
+      "OceanX’s account of its 2020 Red Sea work describes the role of CTD observations. A CTD measures conductivity, temperature and depth; associated sensors and collected samples help characterize the water. Conductivity provides information related to salinity, while depth profiles reveal how conditions change through a boundary. [OceanX: CTD observations during its 2020 Red Sea expedition](https://oceanx.org/blog/taking-the-ocean-s-pulse/)",
+      "An ROV image can show the apparent edge and guide sampling. It cannot by itself establish salt concentration, oxygen levels or the age of a sediment layer. The combination of mapping, profiles and laboratory work turns a striking scene into a scientific description. Our supplied AI illustration is not expedition imagery or measured bathymetry.",
+      "## Ancient salt and a family of different pools",
+      "Brine formation in the Red Sea is linked to the region’s geological history and the movement of salty fluids, including dissolution of older evaporite deposits. The Afifi discovery study, published in Scientific Reports in 2020, documents another pool with its own geochemical setting. It shows why one pool’s chemistry or depth should not be assigned to every underwater lake in the basin. [Scientific Reports, 2020: discovery of Afifi brine pool](https://www.nature.com/articles/s41598-020-57416-w)",
+      "KAUST’s institutional account of Afifi emphasizes a multidisciplinary approach combining geology, geochemistry and ecology. Its description also highlights the significance of a relatively shallow pool compared with many deep Red Sea examples. Pool origin, location and biological community must be investigated together rather than reduced to one universal formula. [KAUST: Afifi research and sustainable conservation of the Red Sea](https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea)",
+      "## A harsh habitat is not an empty habitat",
+      "Many familiar animals cannot live inside highly saline, oxygen-depleted brine. That is different from saying nothing lives there. Specialized microorganisms use metabolisms suited to the local chemistry, and the boundary can connect very different chemical environments over a short distance.",
+      "### Life changes across the interface",
+      "A 2021 ISME Journal study at the Suakin Deep investigated fine-scale microbial changes across a salinity gradient only one metre thick. It identified distinct communities and metabolic groups associated with different layers. This is another Red Sea site, not an additional measurement of NEOM’s exact profile, but it demonstrates how much biological variation a visible edge can conceal. [Michoud and colleagues, The ISME Journal, 2021: microbial structure in a Red Sea halocline](https://academic.oup.com/ismej/article/15/8/2351/7474512)",
+      "Neither the presence of unusual microbes nor an analogy with extreme environments elsewhere establishes an approved medicine or life on another planet. The immediate scientific achievement is documenting organisms and processes here on Earth. Describing the pools as lifeless death traps misses that evidence.",
+      "## The seabed can preserve a record of the coast",
+      "The initial NEOM study described a sediment sequence spanning at least 1,200 years. Low oxygen and harsh salinity restrict many animals that normally disturb sediment, helping preserve layers that would otherwise be mixed. Deposits can include material carried from land during energetic events. [Purkis and colleagues, Communications Earth and Environment, June 27, 2022: NEOM Brine Pools](https://www.nature.com/articles/s43247-022-00482-x)",
+      "A 2025 Science Advances study developed a 1,600-year record of extreme rainfall in northern Arabia from this setting. The authors linked sediment evidence with modelling to investigate changes in rainfall and flooding. This later analysis extends the research story beyond the discovery paper; publication of a longer record is not evidence that the original researchers observed modern weather for sixteen centuries. [Purkis and colleagues, Science Advances, 2025: 1600-year rainfall record](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)",
+      "## What sediment can and cannot tell us",
+      "A layer does not automatically identify one unique storm. Interpreting source, transport, timing and preservation requires multiple tests. The 2025 study discusses assumptions about rainfall, runoff and watershed state. Its reconstructions should not be quoted as direct rain-gauge measurements or converted into a certain forecast for a particular future flood. [Purkis and colleagues, Science Advances, 2025: 1600-year rainfall record](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)",
+      "That is precisely why these pools matter. They create unusual archives that can complement other evidence about a region where long instrumental records are limited. Their value depends on disciplined interpretation, not on calling them mysterious forever.",
+      "## An extraordinary seafloor, with clear limits to the imagery",
+      "The supplied illustration suggests the appearance of an underwater pool and a research vehicle. Its colors, plumes and terrain are imagined; it does not prove the presence of a hydrothermal vent at the depicted place. Readers should use the cited measurements and expedition records to distinguish artistic atmosphere from observation.",
+      "Continue exploring the science of unusual environments through [Pangaea and plate tectonics](/articles/pangaea-supercontinent-continental-drift/), [the barreleye fish](/articles/barreleye-fish-transparent-head-rotating-eyes/) and [Pakistan’s orbital mission](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+    ],
+    "references": [
+      {
+        "name": "Purkis and colleagues, Communications Earth and Environment, June 27, 2022: NEOM Brine Pools",
+        "url": "https://www.nature.com/articles/s43247-022-00482-x"
+      },
+      {
+        "name": "NOAA: seawater salinity and density",
+        "url": "https://www.noaa.gov/jetstream/ocean/sea-water"
+      },
+      {
+        "name": "OceanX: CTD observations during its 2020 Red Sea expedition",
+        "url": "https://oceanx.org/blog/taking-the-ocean-s-pulse/"
+      },
+      {
+        "name": "Scientific Reports, 2020: discovery of Afifi brine pool",
+        "url": "https://www.nature.com/articles/s41598-020-57416-w"
+      },
+      {
+        "name": "Purkis and colleagues, Science Advances, 2025: 1600-year rainfall record",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/"
+      },
+      {
+        "name": "Michoud and colleagues, The ISME Journal, 2021: microbial structure in a Red Sea halocline",
+        "url": "https://academic.oup.com/ismej/article/15/8/2351/7474512"
+      },
+      {
+        "name": "KAUST: Afifi research and sustainable conservation of the Red Sea",
+        "url": "https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea"
+      }
+    ],
+    "relatedSlugs": [
+      "pangaea-supercontinent-continental-drift",
+      "barreleye-fish-transparent-head-rotating-eyes",
+      "pakistan-first-orbital-astronaut-tiangong"
+    ],
+    "faq": [
+      {
+        "question": "Are the Red Sea’s underwater lakes freshwater?",
+        "answer": "No. The features described here contain concentrated brine that is denser than the seawater above it."
+      },
+      {
+        "question": "How can water form a pool inside the sea?",
+        "answer": "Differences in salinity and density allow concentrated brine to accumulate in seabed depressions with a distinct interface."
+      },
+      {
+        "question": "Are these pools completely lifeless?",
+        "answer": "No. Conditions exclude many ordinary animals, but specialized microorganisms inhabit the brine and its boundaries; adjacent habitats can support other life."
+      },
+      {
+        "question": "Were the NEOM pools discovered in 2022?",
+        "answer": "The research belongs to the 2020 expedition; the peer-reviewed discovery paper was published on June 27, 2022. Discovery and publication dates differ."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "649",
+    "slug": "history-of-smoking-tobacco-health-crisis",
+    "title": "The History of Smoking: From Ancient Rituals to a Global Health Crisis",
+    "seoTitle": "History of Smoking: Tobacco, Industry and Public Health",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Trace tobacco’s history through ancient evidence, colonial trade, cigarette machines and public-health science, with dated facts and cultural context.",
+    "excerpt": "Trace tobacco’s history through ancient evidence, colonial trade, cigarette machines and public-health science, with dated facts and cultural context.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-29",
+    "lastUpdated": "2026-11-29",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/history-of-smoking-tobacco-health-crisis.jpg",
+    "coverAlt": "AI editorial montage of imagined tobacco use, colonial trade and cigarette production across periods",
+    "headlineHighlights": {
+      "red": "History of Smoking",
+      "gold": "Health Crisis"
+    },
+    "tags": [
+      "Tobacco history",
+      "Smoking",
+      "Public health"
+    ],
+    "content": [
+      "The history of smoking is not a simple journey from an ancient ritual to a modern cigarette. Tobacco use in the Americas has a deep and varied past; colonial trade, coerced labor, mechanization and commercial expansion later changed its scale. Scientific evidence eventually exposed a public-health crisis that the World Health Organization still attributes more than seven million deaths a year to tobacco overall. That total is broader than cigarette smoking alone. [WHO, June 26, 2026: tobacco and nicotine fact sheet](https://www.who.int/en/news-room/fact-sheets/detail/tobacco/)",
+      "This article focuses on tobacco, not every substance humans have burned or inhaled. Its history also requires separating evidence of a plant’s use from proof of smoking, and respecting the differences between particular Indigenous traditions and mass-market commercial products.",
+      "## The oldest evidence does not reveal the first cigarette",
+      "A study published online in Nature Human Behaviour on October 11, 2021 described tobacco evidence from the Wishbone site in Utah, approximately 12,300 years old. The find concerned ancient human use of tobacco associated with a hearth, not a manufactured cigarette or a directly observed smoking ritual. Its eventual journal volume appeared in 2022, a publication detail that can otherwise confuse the chronology. [Duke and colleagues, Nature Human Behaviour, online October 11, 2021: early tobacco use](https://www.nature.com/articles/s41562-021-01202-9)",
+      "[[EARTH29_649]]",
+      "Archaeological remains can constrain what was present and how a site was used, but the exact mode of consumption is not automatically preserved. Calling this the invention of smoking would go beyond the evidence. It is also not evidence that all later communities inherited one unchanged custom.",
+      "## Traditions cannot be collapsed into one stereotype",
+      "The FDA distinguishes traditional tobacco use in American Indian and Alaska Native communities from commercial tobacco. Cultural and spiritual purposes vary across communities, and not all traditional uses require the same product or method. These distinctions matter when writing history rather than projecting a cigarette industry backward onto every ceremony. [FDA: traditional and commercial tobacco in American Indian and Alaska Native populations](https://www.fda.gov/consumers/diseases-conditions/commercial-tobacco-use-american-indian-and-alaska-native-populations)",
+      "Respecting cultural difference is not a claim that inhaled smoke is harmless. Nor does an AI montage of generalized dress document a particular nation’s practices. Our supplied hero combines imagined scenes from different periods; it is not ethnographic evidence or a single historical encounter.",
+      "## Atlantic trade changed the scale",
+      "European Atlantic voyages beginning in 1492 connected existing American tobacco practices with new markets. The National Park Service’s history places tobacco within those encounters and later colonial commerce. Europe did not invent the plant’s use; expansion changed its circulation, cultivation and commercial meaning. [National Park Service: early tobacco history and the Virginia trade](https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm)",
+      "The same institutional history describes John Rolfe growing tobacco experimentally in Virginia by 1612. It became an important export for the English colony. This was one influential regional development, not the first cultivation or first tobacco trade anywhere in the Americas.",
+      "### The labor behind the leaf",
+      "The history of demand cannot be separated from the people forced to produce the crop. At Monticello, tobacco was the main cash crop during roughly the first twenty-five years of Thomas Jefferson’s ownership and a central activity of the enslaved workforce, according to the site’s historical research. The archive connects fashionable consumption to an economy sustained by coercion. [Thomas Jefferson Foundation, Monticello: tobacco and enslaved labor](https://www.monticello.org/encyclopedia/tobacco)",
+      "This is a documented plantation example, not a claim that every tobacco-growing society used an identical labor system. A credible history distinguishes places and periods while recognizing that colonial profit often concealed the labor and suffering that made it possible.",
+      "## Mechanization transformed the cigarette",
+      "James Albert Bonsack received US patent 238,640 for his cigarette machine on March 8, 1881, according to the Library of Virginia. The machine helped make standardized, inexpensive cigarettes available on a much larger scale. The institution’s account also records later improvements and adoption, showing a process rather than one invention instantly transforming every market. [Library of Virginia: James Albert Bonsack and cigarette mechanization](https://www.lva.virginia.gov/collections/dvb/bio/bonsack-james-albert)",
+      "Machine production was not the invention of smoking or even of the cigarette. It changed the economics of manufacturing. Greater output, lower cost and expanding commercial distribution helped create a product that could be repeatedly purchased and used far beyond the social settings of earlier tobacco traditions.",
+      "## When the medical evidence became a public turning point",
+      "On January 11, 1964, US Surgeon General Luther Terry released the advisory committee’s report on smoking and health. The CDC’s historical account says the committee considered more than 7,000 articles. Its conclusions included cigarette smoking as a cause of lung and laryngeal cancer in men and a major cause of chronic bronchitis. These were the terms of that historical report, not a statement that harm is confined to men. [CDC: history of the Surgeon General reports and January 11, 1964 findings](https://www.cdc.gov/tobacco-surgeon-general-reports/about/history.html)",
+      "The report did not create the diseases or represent the first moment anyone suspected harm. It synthesized evidence into an influential public assessment. Later warnings and restrictions developed through research, policy and public debate rather than one announcement ending the epidemic.",
+      "## Reading today’s death toll correctly",
+      "WHO’s June 26, 2026 fact sheet attributes more than seven million annual deaths to tobacco, including more than 1.6 million non-smokers exposed to second-hand smoke. The second figure is included in the first, not an additional total. The estimate concerns tobacco overall, so it should not be relabeled as deaths caused exclusively by cigarettes. [WHO, June 26, 2026: tobacco and nicotine fact sheet](https://www.who.int/en/news-room/fact-sheets/detail/tobacco/)",
+      "WHO also describes nicotine as highly addictive and identifies harms across several organ systems. The history of commercial smoking is therefore not only about fashion or personal preference. Dependence, marketing, environmental exposure and unequal access to support help explain why knowledge of risk alone does not end use.",
+      "## From a national report to an international treaty",
+      "The WHO Framework Convention on Tobacco Control entered into force on February 27, 2005. It established an international framework rather than a worldwide overnight ban. Policy tools include measures concerning exposure, advertising, warnings and demand reduction, implemented through countries’ own systems. [WHO Framework Convention on Tobacco Control: entry into force](https://fctc.who.int/who-fctc/overview/parties)",
+      "WHO’s 2025 global report said 6.1 billion people were covered by at least one high-level tobacco-control measure. At least one is an important qualification: it does not mean every person had complete policy protection, no exposure or access to every cessation service. Coverage and effective implementation require continued monitoring. [WHO, June 23, 2025: tobacco-control policy coverage report](https://www.who.int/news/item/23-06-2025-tobacco-control-efforts-protect-6.1-billion-people-who-s-new-report)",
+      "## A history that is still being written",
+      "The story connects ancient plant use, distinct cultural practices, colonial extraction, industrial manufacturing and scientific accountability. None of those stages should erase the people within it. Avoiding stereotypes and keeping the evidence’s limits visible produces a more useful history than either romanticizing smoking or treating every user as a moral failure.",
+      "For related context, read our articles on [inherited UV vulnerability and DNA damage](/articles/xeroderma-pigmentosum-uv-protection/), [Zanzibar’s slave-market history](/articles/zanzibar-slave-market-history-abolition/) and [how clinical evidence distinguishes presence from disease](/articles/demodex-face-mites-science/)."
+    ],
+    "references": [
+      {
+        "name": "Duke and colleagues, Nature Human Behaviour, online October 11, 2021: early tobacco use",
+        "url": "https://www.nature.com/articles/s41562-021-01202-9"
+      },
+      {
+        "name": "FDA: traditional and commercial tobacco in American Indian and Alaska Native populations",
+        "url": "https://www.fda.gov/consumers/diseases-conditions/commercial-tobacco-use-american-indian-and-alaska-native-populations"
+      },
+      {
+        "name": "National Park Service: early tobacco history and the Virginia trade",
+        "url": "https://www.nps.gov/jame/learn/historyculture/tobacco-the-early-history-of-a-new-world-crop.htm"
+      },
+      {
+        "name": "Thomas Jefferson Foundation, Monticello: tobacco and enslaved labor",
+        "url": "https://www.monticello.org/encyclopedia/tobacco"
+      },
+      {
+        "name": "Library of Virginia: James Albert Bonsack and cigarette mechanization",
+        "url": "https://www.lva.virginia.gov/collections/dvb/bio/bonsack-james-albert"
+      },
+      {
+        "name": "CDC: history of the Surgeon General reports and January 11, 1964 findings",
+        "url": "https://www.cdc.gov/tobacco-surgeon-general-reports/about/history.html"
+      },
+      {
+        "name": "WHO, June 26, 2026: tobacco and nicotine fact sheet",
+        "url": "https://www.who.int/en/news-room/fact-sheets/detail/tobacco/"
+      },
+      {
+        "name": "WHO Framework Convention on Tobacco Control: entry into force",
+        "url": "https://fctc.who.int/who-fctc/overview/parties"
+      },
+      {
+        "name": "WHO, June 23, 2025: tobacco-control policy coverage report",
+        "url": "https://www.who.int/news/item/23-06-2025-tobacco-control-efforts-protect-6.1-billion-people-who-s-new-report"
+      }
+    ],
+    "relatedSlugs": [
+      "xeroderma-pigmentosum-uv-protection",
+      "zanzibar-slave-market-history-abolition",
+      "demodex-face-mites-science"
+    ],
+    "faq": [
+      {
+        "question": "When did people first smoke tobacco?",
+        "answer": "The exact beginning is unknown. Evidence for tobacco use at Wishbone is about 12,300 years old, but that finding does not establish a specific smoking method."
+      },
+      {
+        "question": "Did Europeans invent tobacco use?",
+        "answer": "No. Tobacco use in the Americas long predates European Atlantic contact. Later colonial trade transformed its distribution and production."
+      },
+      {
+        "question": "Does the WHO death total mean cigarette smoking alone?",
+        "answer": "No. The cited WHO estimate concerns tobacco overall and includes deaths from second-hand smoke. The subcategory should not be added again."
+      },
+      {
+        "question": "Are ceremonial and commercial tobacco the same historical category?",
+        "answer": "No. Their purposes and contexts differ. Recognizing that distinction does not make inhaled smoke harmless or justify treating all Indigenous cultures as identical."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
     "id": "640",
     "slug": "demodex-face-mites-science",
     "title": "Demodex: The Microscopic Mites Living on Your Face",

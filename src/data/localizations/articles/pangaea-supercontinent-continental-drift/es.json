@@ -1,0 +1,238 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/pangaea-supercontinent-continental-drift/",
+  "path": "/es/articles/pangaea-supercontinent-continental-drift/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "Pangea: cuando los continentes formaban un supercontinente",
+  "seoTitle": "Pangea: el supercontinente y las pruebas de su ruptura",
+  "seoTitleAbsolute": true,
+  "description": "¿Cómo reconstruyen los científicos Pangea? Deriva continental, fósiles, fondo oceánico y fragmentación gradual que ayudó a formar los océanos actuales.",
+  "excerpt": "¿Cómo reconstruyen los científicos Pangea? Deriva continental, fósiles, fondo oceánico y fragmentación gradual que ayudó a formar los océanos actuales.",
+  "headlineHighlights": {
+    "red": "Pangea",
+    "gold": "supercontinente"
+  },
+  "keywords": [
+    "Pangea",
+    "supercontinente"
+  ],
+  "searchIntent": "¿Cómo reconstruyen los científicos Pangea? Deriva continental, fósiles, fondo oceánico y fragmentación gradual que ayudó a formar los océanos actuales.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/pangaea-supercontinent-continental-drift.jpg",
+    "alt": "Ilustración editorial con IA de un supercontinente imaginario, no un mapa paleogeográfico validado",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Pangea fue un supercontinente que reunió las principales masas continentales antes de una separación gradual que configuró parte de la geografía actual. El USGS describe una configuración conectada aproximadamente entre hace 300 y 200 millones de años. No era un planeta sin océano ni un bloque que explotara en los países de hoy. [Fuente · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los contornos atlánticos de África y Sudamérica facilitan imaginarlo. Pero la reconstrucción no depende solo de un puzle: combina fósiles, rocas, magnetismo antiguo e historia de las cuencas oceánicas para ofrecer una explicación comprobable."
+    },
+    {
+      "type": "heading",
+      "text": "Un ensamblaje que evolucionó"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las colisiones reunieron continentes durante largos periodos. Hace unos 300 millones de años gran parte de la tierra continental estaba unida; hacia 200 millones comenzaban importantes separaciones. Son fechas aproximadas de un desarrollo prolongado, no límites simultáneos para todas las márgenes. [Fuente · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[EARTH29_647]]",
+      "caption": "Pangea: tiempo y evidencia",
+      "headings": [
+        "Punto",
+        "Interpretación"
+      ],
+      "rows": [
+        [
+          "Intervalo general",
+          "USGS describe una configuración unida hace unos 300 a 200 millones de años"
+        ],
+        [
+          "Ruptura",
+          "Secuencia larga de rifting y expansión, no una explosión"
+        ],
+        [
+          "1912",
+          "Wegener desarrolla el argumento de la deriva continental"
+        ],
+        [
+          "Pruebas posteriores",
+          "Fondos jóvenes, inversiones magnéticas, expansión y distribución sísmica"
+        ],
+        [
+          "Placa y continente",
+          "Una placa puede incluir litosfera continental y oceánica"
+        ],
+        [
+          "Reconstrucción",
+          "Modelo para una fecha, limitado por evidencia geológica"
+        ],
+        [
+          "No fue el primero",
+          "Los supercontinentes anteriores requieren registros más antiguos"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Tierra y mar cambiaban durante ese intervalo. Cada mapa necesita una edad. Decir que todos los continentes eran uno resume el ensamblaje principal, sin asegurar que toda isla o fragmento sumergido perteneciera siempre a un contorno sencillo."
+    },
+    {
+      "type": "heading",
+      "text": "Wegener y las observaciones que relacionó"
+    },
+    {
+      "type": "paragraph",
+      "text": "USGS destaca las publicaciones de Alfred Wegener de 1912 como formulación importante de la deriva. Fósiles semejantes, formaciones geológicas coincidentes y señales climáticas antiguas apoyaban una conexión pasada difícil de explicar solo con las posiciones actuales. [Fuente · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/historical.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Biblioteca del Congreso conserva mapas históricos y describe una reconstrucción de la tercera edición de 1922 de su obra. Son documentos de un argumento científico fechado, no imágenes de satélite de la Tierra antigua. Sus cambios forman parte de contrastar la idea. [Fuente · blogs.loc.gov](https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/)"
+    },
+    {
+      "type": "heading",
+      "text": "Por qué no bastan las costas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las costas actuales dependen de nivel del mar, sedimentos y erosión; no son fronteras continentales permanentes. Hay que comparar márgenes e historias de rocas fechadas, sin forzar cada bahía. Los fósiles también necesitan identificación y contexto ambiental."
+    },
+    {
+      "type": "paragraph",
+      "text": "Ningún parecido aislado demuestra todo el mapa. La fuerza proviene de pruebas independientes concordantes. Discutir una rotación concreta no equivale a rechazar el movimiento continental."
+    },
+    {
+      "type": "heading",
+      "text": "El fondo oceánico cambió el debate"
+    },
+    {
+      "type": "paragraph",
+      "text": "USGS destaca juventud del fondo, inversiones magnéticas, expansión oceánica y distribución de terremotos y volcanes. Las franjas magnéticas alternas a ambos lados de dorsales podían interpretarse junto con la creación y movimiento de corteza oceánica. [Fuente · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/developing.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "Placa no significa continente"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una placa litosférica puede contener partes continentales y oceánicas. La teoría moderna no exige que un continente atraviese por sí solo un fondo fijo. En límites divergentes se forma material; otros límites permiten convergencia o deslizamiento lateral. Así se amplía el marco físico de la deriva. [Fuente · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/tectonic.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La visión desde órbita es espectacular, pero no establece por sí sola el mecanismo. Se contrasta mediante geología y geofísica. Pangea conecta historia de las ideas y observaciones que superan los contornos cartográficos."
+    },
+    {
+      "type": "heading",
+      "text": "La ruptura y la apertura del Atlántico"
+    },
+    {
+      "type": "paragraph",
+      "text": "USGS describe rifting entre África, Sudamérica y Norteamérica, posterior ensanchamiento de cuencas y aporte volcánico continuo en la dorsal mesoatlántica. Bordes fallados y elevados pudieron enfriarse y hundirse, explicando algunas márgenes pasivas atlánticas actuales. [Fuente · www.usgs.gov](https://www.usgs.gov/faqs/what-was-pangea)"
+    },
+    {
+      "type": "paragraph",
+      "text": "No fue una única fractura que creara todos los océanos a la vez. Las regiones se separaron en momentos distintos. La referencia de 200 millones de años introduce el proceso, sin fechar cada separación posterior."
+    },
+    {
+      "type": "heading",
+      "text": "Un gran continente no tenía un único clima"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una masa terrestre extensa influye en distancia al mar, calentamiento estacional y circulación. Un estudio de Nature Geoscience de 2023 examinó cómo el megamonzón de Pangea evolucionó hacia sistemas posteriores mediante pruebas geológicas y simulaciones vinculadas a área, latitud y fragmentación. [Fuente · www.nature.com](https://www.nature.com/articles/s41561-023-01288-y)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Son reconstrucciones y modelos, no mediciones meteorológicas del Triásico. Pangea no debe presentarse como completamente desértica o tropical. También importan relieve, atmósfera, latitud y época."
+    },
+    {
+      "type": "heading",
+      "text": "Antes y después de Pangea"
+    },
+    {
+      "type": "paragraph",
+      "text": "No fue el primer ensamblaje continental. USGS explica que los registros más antiguos dependen en gran medida de rocas, fósiles y estructuras continentales conservados porque mucho fondo oceánico fue reciclado. El archivo antiguo es diferente y suele ser menos completo. [Fuente · pubs.usgs.gov](https://pubs.usgs.gov/gip/dynamic/Pangaea.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lo mismo exige cautela con mapas de un futuro supercontinente: son modelos con supuestos, no hechos conocidos en detalle. Nuestra ilustración con IA es aún más limitada, un concepto artístico sin una edad geológica validada."
+    },
+    {
+      "type": "heading",
+      "text": "Reconstruir un planeta móvil"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pangea demuestra que la superficie tiene una historia recuperable, comparable y revisable. La conclusión general descansa en evidencia convergente aunque los mapas particulares conserven incertidumbres."
+    },
+    {
+      "type": "paragraph",
+      "text": "Explora también [las salmueras del mar Rojo](/articles/red-sea-brine-pools-underwater-lakes/), [el descubrimiento de Lucy](/articles/lucy-fossil-discovery-1974-human-evolution/) y [el primer pakistaní en órbita](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.usgs.gov",
+      "url": "https://www.usgs.gov/faqs/what-was-pangea"
+    },
+    {
+      "label": "Fuente · pubs.usgs.gov",
+      "url": "https://pubs.usgs.gov/gip/dynamic/historical.html"
+    },
+    {
+      "label": "Fuente · pubs.usgs.gov",
+      "url": "https://pubs.usgs.gov/gip/dynamic/developing.html"
+    },
+    {
+      "label": "Fuente · pubs.usgs.gov",
+      "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html"
+    },
+    {
+      "label": "Fuente · pubs.usgs.gov",
+      "url": "https://pubs.usgs.gov/gip/dynamic/Pangaea.html"
+    },
+    {
+      "label": "Fuente · blogs.loc.gov",
+      "url": "https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/"
+    },
+    {
+      "label": "Fuente · www.nature.com",
+      "url": "https://www.nature.com/articles/s41561-023-01288-y"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Existió Pangea?",
+      "answer": "Sí. La respaldan observaciones geológicas independientes, aunque los detalles varían según el tiempo reconstruido y las pruebas."
+    },
+    {
+      "question": "¿Cuándo se fragmentó?",
+      "answer": "La ruptura comenzó aproximadamente hace 200 millones de años y continuó en etapas sucesivas, no en un día concreto."
+    },
+    {
+      "question": "¿Los continentes atravesaban una corteza oceánica inmóvil?",
+      "answer": "No. La tectónica describe placas litosféricas móviles que pueden incluir materiales continentales y oceánicos."
+    },
+    {
+      "question": "¿La imagen es un mapa exacto?",
+      "answer": "No. Es una ilustración conceptual con IA. Una reconstrucción científica necesita edad, evidencia y modelo explícitos."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

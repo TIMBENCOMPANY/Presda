@@ -8,6 +8,206 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[EARTH29_645]]": {
+    "caption": "XP: what the diagnosis means",
+    "headers": [
+      "Question",
+      "Evidence-based answer"
+    ],
+    "rows": [
+      [
+        "Underlying problem",
+        "Inherited impairment in handling UV-induced DNA damage"
+      ],
+      [
+        "Inheritance",
+        "Usually described as autosomal recessive"
+      ],
+      [
+        "Main exposed organs",
+        "Skin and eyes; some forms also involve neurological disease"
+      ],
+      [
+        "Does everyone burn severely?",
+        "No, presentation varies"
+      ],
+      [
+        "What must be controlled?",
+        "UV from sunlight and relevant artificial sources"
+      ],
+      [
+        "Is sunscreen sufficient alone?",
+        "No, protection requires a coordinated plan"
+      ],
+      [
+        "Is it contagious?",
+        "No, it is an inherited condition"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[EARTH29_646]]": {
+    "caption": "The mission: a timeline with the correct first",
+    "headers": [
+      "Date",
+      "Verified milestone"
+    ],
+    "rows": [
+      [
+        "October 6, 2023",
+        "Namira Salim flies on Virgin Galactic’s suborbital Galactic 04"
+      ],
+      [
+        "February 2025",
+        "China-Pakistan astronaut cooperation agreement"
+      ],
+      [
+        "April 2026",
+        "Two Pakistani candidates selected, according to SUPARCO"
+      ],
+      [
+        "November 25, 2026",
+        "Shenzhou-24 launches with Muhammad Zeeshan Ali"
+      ],
+      [
+        "November 25, 2026",
+        "Docking and station arrival reported by the official mission timeline"
+      ],
+      [
+        "November 28, 2026",
+        "Pakistan reports a live conversation with Ali aboard Tiangong"
+      ],
+      [
+        "Precise distinction",
+        "First Pakistani orbital astronaut and first foreign visitor to Tiangong"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[EARTH29_647]]": {
+    "caption": "Pangaea: a guide to time and evidence",
+    "headers": [
+      "Point",
+      "What the evidence means"
+    ],
+    "rows": [
+      [
+        "Broad interval",
+        "USGS describes a joined configuration about 300 to 200 million years ago"
+      ],
+      [
+        "Breakup",
+        "A prolonged sequence of rifting and spreading, not one explosion"
+      ],
+      [
+        "1912",
+        "Wegener develops the continental-drift argument"
+      ],
+      [
+        "Later evidence",
+        "Young ocean floor, magnetic reversals, spreading and seismic patterns"
+      ],
+      [
+        "Plate versus continent",
+        "A plate may contain continental and oceanic lithosphere"
+      ],
+      [
+        "Reconstruction",
+        "A model for a stated time, constrained by geological evidence"
+      ],
+      [
+        "Not the first supercontinent",
+        "Older continental arrangements require older surviving records"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[EARTH29_648]]": {
+    "caption": "NEOM Brine Pools: what the 2022 study measured",
+    "headers": [
+      "Feature",
+      "Reported observation"
+    ],
+    "rows": [
+      [
+        "Location",
+        "Gulf of Aqaba, in the northern Red Sea system"
+      ],
+      [
+        "Interface depth",
+        "Approximately 1,770 metres"
+      ],
+      [
+        "Main pool",
+        "About 10,000 square metres"
+      ],
+      [
+        "Nearby small pools",
+        "Three, each less than 10 square metres"
+      ],
+      [
+        "Reported brine salinity",
+        "160 PSU versus about 40 PSU in overlying seawater"
+      ],
+      [
+        "Oxygen",
+        "Strong depletion below the interface, with measurement limits noted"
+      ],
+      [
+        "What these are not",
+        "Freshwater lakes buried under the seabed"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[EARTH29_649]]": {
+    "caption": "Tobacco history: milestones and the limits of the evidence",
+    "headers": [
+      "Date or period",
+      "What it establishes"
+    ],
+    "rows": [
+      [
+        "About 12,300 years ago",
+        "Wishbone evidence for tobacco use, not a proven smoking method"
+      ],
+      [
+        "1492 onward",
+        "Atlantic contact contributes to wider European knowledge and trade"
+      ],
+      [
+        "By 1612",
+        "John Rolfe experiments with tobacco in Virginia"
+      ],
+      [
+        "March 8, 1881",
+        "Bonsack receives his cigarette-machine patent"
+      ],
+      [
+        "January 11, 1964",
+        "US Surgeon General advisory report on smoking and health"
+      ],
+      [
+        "February 27, 2005",
+        "WHO tobacco-control convention enters into force"
+      ],
+      [
+        "WHO fact sheet, June 2026",
+        "Over 7 million annual tobacco deaths, including over 1.6 million from second-hand smoke"
+      ]
+    ],
+    "minWidthClass": "min-w-0 [overflow-wrap:anywhere]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[MED28_640]]": {
     "caption": "Demodex: key facts and their limits",
     "headers": [

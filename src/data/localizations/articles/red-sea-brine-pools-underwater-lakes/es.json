@@ -1,0 +1,238 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/red-sea-brine-pools-underwater-lakes/",
+  "path": "/es/articles/red-sea-brine-pools-underwater-lakes/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "Los lagos ocultos del mar Rojo: dentro de sus piscinas de salmuera",
+  "seoTitle": "Mar Rojo: la ciencia de sus lagos submarinos de salmuera",
+  "seoTitleAbsolute": true,
+  "description": "Los lagos submarinos del mar Rojo son salmueras densas, no reservas de agua dulce. Formación, vida extrema y registros climáticos conservados explicados.",
+  "excerpt": "Los lagos submarinos del mar Rojo son salmueras densas, no reservas de agua dulce. Formación, vida extrema y registros climáticos conservados explicados.",
+  "headlineHighlights": {
+    "red": "mar Rojo",
+    "gold": "salmuera"
+  },
+  "keywords": [
+    "mar Rojo",
+    "salmuera"
+  ],
+  "searchIntent": "Los lagos submarinos del mar Rojo son salmueras densas, no reservas de agua dulce. Formación, vida extrema y registros climáticos conservados explicados.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/red-sea-brine-pools-underwater-lakes.jpg",
+    "alt": "Ilustración editorial con IA de una piscina de salmuera y un vehículo submarino imaginarios",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Los lagos ocultos del mar Rojo son acumulaciones de salmuera en depresiones del fondo, no reservas de agua dulce enterradas debajo. Su aspecto lacustre nace del límite entre agua densa muy salada y el agua marina superior. [Fuente · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las piscinas NEOM del golfo de Áqaba son un ejemplo. El trabajo de una expedición de 2020 se publicó el 27 de junio de 2022. Además del paisaje, estos ambientes contienen microbios especializados y conservan sedimentos de acontecimientos terrestres."
+    },
+    {
+      "type": "heading",
+      "text": "Por qué no se mezclan inmediatamente"
+    },
+    {
+      "type": "paragraph",
+      "text": "La NOAA explica que densidad depende de salinidad y temperatura. Las sales disueltas cambian las propiedades del agua. Una salmuera densa puede acumularse bajo agua menos salada en una depresión y formar una interfaz visible. [Fuente · www.noaa.gov](https://www.noaa.gov/jetstream/ocean/sea-water)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[EARTH29_648]]",
+      "caption": "Piscinas NEOM: observaciones del estudio de 2022",
+      "headings": [
+        "Rasgo",
+        "Observación comunicada"
+      ],
+      "rows": [
+        [
+          "Lugar",
+          "Golfo de Áqaba, al norte del sistema del mar Rojo"
+        ],
+        [
+          "Profundidad de la interfaz",
+          "Unos 1.770 metros"
+        ],
+        [
+          "Piscina principal",
+          "Unos 10.000 metros cuadrados"
+        ],
+        [
+          "Piscinas pequeñas próximas",
+          "Tres, cada una menor de 10 metros cuadrados"
+        ],
+        [
+          "Salinidad comunicada",
+          "160 PSU frente a unas 40 PSU sobre la salmuera"
+        ],
+        [
+          "Oxígeno",
+          "Gran reducción bajo la interfaz, con límites de medición indicados"
+        ],
+        [
+          "Lo que no son",
+          "Lagos de agua dulce enterrados bajo el fondo"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "No es una pared impermeable: existen intercambios y gradientes. Una imagen parecida a una costa no demuestra otra atmósfera ni una cueva llena de aire."
+    },
+    {
+      "type": "heading",
+      "text": "Qué estableció el descubrimiento NEOM"
+    },
+    {
+      "type": "paragraph",
+      "text": "El estudio de 2022 describe una interfaz a unos 1.770 metros, una piscina principal de unos 10.000 metros cuadrados y tres pequeñas próximas. El laboratorio midió 160 PSU frente a unas 40 en el agua superior. No significa un 160% de sal. [Fuente · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los investigadores comunicaron gran reducción de oxígeno y discutieron precisión instrumental y posible mezcla limitada. Un ambiente extremo no justifica borrar matices ni declarar todos sus puntos igualmente anóxicos."
+    },
+    {
+      "type": "heading",
+      "text": "Medir además de fotografiar"
+    },
+    {
+      "type": "paragraph",
+      "text": "OceanX describe el uso de CTD en la expedición de 2020. Conductividad, temperatura y profundidad, complementadas con sensores y muestras, caracterizan el agua. La conductividad informa sobre salinidad y los perfiles muestran transiciones. [Fuente · oceanx.org](https://oceanx.org/blog/taking-the-ocean-s-pulse/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una imagen robótica guía el muestreo, pero no establece sola concentración, oxígeno o edad sedimentaria. Cartografía, mediciones y laboratorio convierten una escena en descripción científica. Nuestra ilustración no es una imagen de expedición ni batimetría medida."
+    },
+    {
+      "type": "heading",
+      "text": "Sales antiguas y piscinas diferentes"
+    },
+    {
+      "type": "paragraph",
+      "text": "La formación se relaciona con la geología y circulación de fluidos salinos, incluida disolución de evaporitas antiguas. El estudio de Afifi de 2020 documenta otro contexto geoquímico. La composición o profundidad de una piscina no corresponde automáticamente a todas. [Fuente · www.nature.com](https://www.nature.com/articles/s41598-020-57416-w)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El relato institucional de KAUST destaca geología, geoquímica y ecología, además de la profundidad relativamente pequeña de Afifi. Origen, ubicación y comunidad deben investigarse conjuntamente, no resumirse con una fórmula universal. [Fuente · www.kaust.edu.sa](https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea)"
+    },
+    {
+      "type": "heading",
+      "text": "Hostil no significa vacío"
+    },
+    {
+      "type": "paragraph",
+      "text": "Muchos animales comunes no viven dentro de salmueras concentradas pobres en oxígeno. Pero microorganismos especializados utilizan metabolismos adecuados, y el límite conecta químicas distintas a corta distancia."
+    },
+    {
+      "type": "subheading",
+      "text": "La vida cambia entre capas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un estudio de ISME Journal de 2021 analizó en Suakin Deep un gradiente de salinidad de un metro e identificó comunidades y funciones diferentes. Es otro lugar, no una medición adicional de NEOM, pero demuestra la variación que esconde una frontera visible. [Fuente · academic.oup.com](https://academic.oup.com/ismej/article/15/8/2351/7474512)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Microbios inusuales no establecen un medicamento autorizado ni vida extraterrestre. El resultado inmediato es documentar organismos y procesos terrestres. Presentarlos como lagos totalmente muertos ignora esa evidencia."
+    },
+    {
+      "type": "heading",
+      "text": "El fondo conserva memoria de la costa"
+    },
+    {
+      "type": "paragraph",
+      "text": "El primer estudio NEOM describía al menos 1.200 años de sedimentos. Las condiciones limitan animales que remueven capas, favoreciendo la conservación de material llevado desde tierra durante episodios energéticos. [Fuente · www.nature.com](https://www.nature.com/articles/s43247-022-00482-x)"
+    },
+    {
+      "type": "paragraph",
+      "text": "En 2025, Science Advances publicó un registro de 1.600 años de lluvias extremas del norte de Arabia. Sedimentos y modelos investigaban lluvia e inundaciones. Es una ampliación científica, no dieciséis siglos de observaciones meteorológicas directas. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué no dice una capa por sí sola"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una capa no identifica automáticamente una tormenta única. Origen, transporte, fecha y preservación requieren pruebas. El estudio de 2025 discute supuestos sobre lluvia, escorrentía y cuenca. Una reconstrucción no es un pluviómetro ni una predicción segura de una inundación futura. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Estos archivos complementan otras pruebas regionales donde faltan series instrumentales largas. Su valor depende de interpretar con rigor, no de mantenerlos misteriosos."
+    },
+    {
+      "type": "heading",
+      "text": "Un paisaje extraordinario con límites visuales claros"
+    },
+    {
+      "type": "paragraph",
+      "text": "La ilustración sugiere piscina y vehículo. Colores, columnas y terreno son imaginarios y no prueban una fuente hidrotermal en ese lugar. Las mediciones citadas permiten distinguir ambiente artístico y observación."
+    },
+    {
+      "type": "paragraph",
+      "text": "Explora también [Pangea](/articles/pangaea-supercontinent-continental-drift/), [el pez de cabeza transparente](/articles/barreleye-fish-transparent-head-rotating-eyes/) y [la misión orbital pakistaní](/articles/pakistan-first-orbital-astronaut-tiangong/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.nature.com",
+      "url": "https://www.nature.com/articles/s43247-022-00482-x"
+    },
+    {
+      "label": "Fuente · www.noaa.gov",
+      "url": "https://www.noaa.gov/jetstream/ocean/sea-water"
+    },
+    {
+      "label": "Fuente · oceanx.org",
+      "url": "https://oceanx.org/blog/taking-the-ocean-s-pulse/"
+    },
+    {
+      "label": "Fuente · www.nature.com",
+      "url": "https://www.nature.com/articles/s41598-020-57416-w"
+    },
+    {
+      "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/"
+    },
+    {
+      "label": "Fuente · academic.oup.com",
+      "url": "https://academic.oup.com/ismej/article/15/8/2351/7474512"
+    },
+    {
+      "label": "Fuente · www.kaust.edu.sa",
+      "url": "https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Son lagos de agua dulce?",
+      "answer": "No. Contienen salmuera concentrada, más densa que el agua marina superior."
+    },
+    {
+      "question": "¿Cómo puede existir una piscina dentro del mar?",
+      "answer": "Las diferencias de salinidad y densidad permiten acumular salmuera en depresiones del fondo con una interfaz definida."
+    },
+    {
+      "question": "¿Carecen completamente de vida?",
+      "answer": "No. Excluyen muchos animales habituales, pero microorganismos especializados habitan la salmuera y sus límites; también existe vida próxima."
+    },
+    {
+      "question": "¿Se descubrieron en 2022?",
+      "answer": "La investigación corresponde a la expedición de 2020; el artículo de descubrimiento se publicó el 27 de junio de 2022. Son fechas distintas."
+    }
+  ],
+  "readingTimeMinutes": 5
+}
