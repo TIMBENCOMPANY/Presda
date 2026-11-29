@@ -1,3 +1,4 @@
+import { palmeirasNov29Article } from "@/data/palmeirasNov29Article";
 import { triadNov15Articles } from "@/data/triadNov15Articles";
 import { worldHistoryNov15Articles } from "@/data/worldHistoryNov15Articles";
 import { featuresNov15Articles } from "@/data/featuresNov15Articles";
@@ -257,6 +258,7 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  palmeirasNov29Article,
   ...triadNov15Articles,
   ...worldHistoryNov15Articles,
   ...featuresNov15Articles,
