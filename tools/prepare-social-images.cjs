@@ -2,6 +2,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const sharp = require('sharp');
+const buildCache = require('./build-image-cache.cjs');
 require('./register-typescript.cjs');
 const { getPublishedArticles } = require('../src/data/articles.ts');
 const { publishedTranslations } = require('../src/lib/i18n/registry.ts');
@@ -26,6 +27,7 @@ async function main() {
     const url = `/social-images/${id}.jpg`;
     const output = path.join(publicRoot, url);
     await fs.mkdir(path.dirname(output), { recursive: true });
+    await buildCache.restore(url, output);
     let metadata;
     try {
       metadata = await sharp(output).metadata();
@@ -36,6 +38,7 @@ async function main() {
         .flatten({ background: '#ffffff' }).toColourspace('srgb')
         .jpeg({ quality: 88, mozjpeg: true }).toFile(output);
       metadata = await sharp(output).metadata();
+      await buildCache.store(url, output);
     }
     if (!metadata.width || !metadata.height) throw new Error(`Missing social image dimensions: ${source}`);
     manifest[source] = { url, width: metadata.width, height: metadata.height, type: 'image/jpeg' };

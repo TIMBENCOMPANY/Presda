@@ -2,6 +2,7 @@ const fs = require('node:fs/promises');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const sharp = require('sharp');
+const buildCache = require('./build-image-cache.cjs');
 const { imageSources } = require('./image-sources.cjs');
 const root = path.resolve(__dirname, '..');
 const publicRoot = path.join(root, 'public');
@@ -33,6 +34,7 @@ async function main() {
       const url = `/image-assets/${id}/${width}.webp`;
       const output = path.join(publicRoot, url);
       await fs.mkdir(path.dirname(output), { recursive: true });
+      await buildCache.restore(url, output);
       try {
         const cached = await sharp(output).metadata();
         if (cached.width !== width || cached.format !== 'webp') throw new Error('Invalid cached derivative');
@@ -41,6 +43,7 @@ async function main() {
         const temporary = `${output}.tmp`;
         await sharp(bytes).rotate().resize({ width, withoutEnlargement: true }).webp({ quality: 90, effort: 5 }).toFile(temporary);
         await fs.rename(temporary, output);
+        await buildCache.store(url, output);
       }
       generated.set(url, (await fs.stat(output)).size);
       variants.push([width, url]);
