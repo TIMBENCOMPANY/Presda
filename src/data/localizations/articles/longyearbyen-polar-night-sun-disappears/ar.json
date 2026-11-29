@@ -1,0 +1,258 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/longyearbyen-polar-night-sun-disappears/",
+  "path": "/ar/articles/longyearbyen-polar-night-sun-disappears/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "لونغييربين: البلدة النرويجية التي تغيب عنها الشمس لأشهر",
+  "seoTitle": "لونغييربين والليل القطبي: لماذا تغيب الشمس؟",
+  "seoTitleAbsolute": true,
+  "description": "لماذا تعيش لونغييربين أشهراً بلا شروق؟ شرح الليل القطبي والشفق ودور الجبال، وكيف تحتفل البلدة بعودة أشعة الشمس إلى شوارعها في مارس.",
+  "excerpt": "لماذا تعيش لونغييربين أشهراً بلا شروق؟ شرح الليل القطبي والشفق ودور الجبال، وكيف تحتفل البلدة بعودة أشعة الشمس إلى شوارعها في مارس.",
+  "headlineHighlights": {
+    "red": "لونغييربين",
+    "gold": "الشمس"
+  },
+  "keywords": [
+    "لونغييربين",
+    "الشمس"
+  ],
+  "searchIntent": "لماذا تعيش لونغييربين أشهراً بلا شروق؟ شرح الليل القطبي والشفق ودور الجبال، وكيف تحتفل البلدة بعودة أشعة الشمس إلى شوارعها في مارس.",
+  "category": "World",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/longyearbyen-polar-night-sun-disappears.jpg",
+    "alt": "رسم بالذكاء الاصطناعي لبلدة ثلجية في سفالبارد تحت سماء شتوية زرقاء داكنة",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "في لونغييربين، قد تبقى الشمس تحت الأفق أشهراً بينما تستمر الحياة اليومية. تقع البلدة النرويجية على سبيتسبيرغن في أرخبيل سفالبارد قرب خط عرض 78 درجة شمالاً. سبب ظلامها الشتوي ميل محور الأرض والعرض المرتفع، لا كسوف الشمس ولا توقف دوران الكوكب. [المصدر · aa.usno.navy.mil](https://aa.usno.navy.mil/faq/seasons_orbit) [المصدر · www.unis.no](https://www.unis.no/about/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ينبغي التمييز بين انعدام الشروق وانعدام كل ضوء. تصف هيئة سياحة سفالبارد موسماً مظلماً من أواخر أكتوبر إلى منتصف فبراير، وفترته الأشد ظلمة من 14 نوفمبر إلى 29 يناير. الشفق والزرقة والقمر والإنارة تجعل المشهد أكثر تنوعاً من أربعة أشهر سوداء تماماً. [المصدر · en.visitsvalbard.com](https://en.visitsvalbard.com/visitor-information/faq) [المصدر · en.visitsvalbard.com](https://en.visitsvalbard.com/inspiration/various/the-polar-night-in-svalbard)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا تبقى الشمس تحت الأفق؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "يميل محور الأرض بنحو 23.4 درجة عن العمود على مستوى مدارها. ويتغير توزيع الإضاءة بين نصفيها مع سيرها حول الشمس. وفي الشمال البعيد لا ترتفع المسارات اليومية للشمس الشتوية فوق الأفق. [المصدر · aa.usno.navy.mil](https://aa.usno.navy.mil/faq/seasons_orbit)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[ORIGINS29_653]]",
+      "caption": "لونغييربين: التمييز بين غياب الشمس وعودتها",
+      "headings": [
+        "الفترة أو التاريخ",
+        "المعنى"
+      ],
+      "rows": [
+        [
+          "نحو 78 درجة شمالاً",
+          "عرض لونغييربين على سبيتسبيرغن"
+        ],
+        [
+          "أواخر أكتوبر إلى منتصف فبراير",
+          "الفترة العامة بلا شروق فوق أفق مكشوف"
+        ],
+        [
+          "14 نوفمبر إلى 29 يناير",
+          "الفترة الأشد ظلمة التي تسميها هيئة السياحة الليل القطبي"
+        ],
+        [
+          "قرابة 8 مارس",
+          "تبلغ الأشعة موقع الاحتفال التقليدي بعد تجاوز أفق الجبال"
+        ],
+        [
+          "1906",
+          "تطوير المستوطنة التعدينية بواسطة شركة الفحم القطبية"
+        ],
+        [
+          "1993",
+          "تأسيس المركز الجامعي للتعليم والبحث في القطب الشمالي"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "لذلك تبقى الساعات والتقاويم العادية قائمة من دون شروق يومي مألوف. تقدم البلدة مثالاً واضحاً لقاعدة عامة: يتحكم العرض والفصل في طول النهار."
+    },
+    {
+      "type": "heading",
+      "text": "تواريخ مختلفة لأسئلة مختلفة"
+    },
+    {
+      "type": "paragraph",
+      "text": "يفترض حساب الشروق أفقاً معيناً ومعالجة للموقع الظاهري للشمس. وفي الوادي قد تحجب الجبال شمساً ارتفعت بالفعل فوق أفق نظري مكشوف. [المصدر · aa.usno.navy.mil](https://aa.usno.navy.mil/faq/seasons_orbit) [المصدر · www.lokalstyre.no](https://www.lokalstyre.no/engelsk/longyearbyen-local-council/services/culture-sports-and-leisure/solfestuka-2026)"
+    },
+    {
+      "type": "paragraph",
+      "text": "لهذا تظهر تواريخ منتصف فبراير و8 مارس معاً. الأولى تخص موسم غياب الشروق العام، والثانية احتفال بلوغ الأشعة درج المستشفى القديم بعد تجاوز التضاريس المحلية. [المصدر · en.visitsvalbard.com](https://en.visitsvalbard.com/visitor-information/faq) [المصدر · www.lokalstyre.no](https://www.lokalstyre.no/engelsk/longyearbyen-local-council/services/culture-sports-and-leisure/solfestuka-2026)"
+    },
+    {
+      "type": "subheading",
+      "text": "الفترة الأشد ظلمة أقصر من الموسم كله"
+    },
+    {
+      "type": "paragraph",
+      "text": "تستخدم هيئة السياحة الفترة بين 14 نوفمبر و29 يناير لوصف الليل القطبي الأعمق. هذا اصطلاح موسمي محلي لا التعريف الوحيد عالمياً. أما المعنى الفلكي الأوسع فيتعلق بغياب الشروق يوماً كاملاً أو أكثر. [المصدر · en.visitsvalbard.com](https://en.visitsvalbard.com/visitor-information/faq) [المصدر · en.visitsvalbard.com](https://en.visitsvalbard.com/inspiration/various/the-polar-night-in-svalbard)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد تختلف المواعيد الدقيقة بحسب السنة والموقع والأفق والانكسار الجوي. الحدود التقريبية أنسب لشرح دائم من وعد برؤية الشمس في الدقيقة نفسها كل عام. ويمكن للسحب حجب حدث متوقع فلكياً. [المصدر · aa.usno.navy.mil](https://aa.usno.navy.mil/faq/RST_defs)"
+    },
+    {
+      "type": "heading",
+      "text": "للظلام وجوه متعددة"
+    },
+    {
+      "type": "paragraph",
+      "text": "غياب قرص الشمس لا يلغي كل إنارة. قد يظهر الشفق في جزء من الموسم، ويعكس الثلج الضوء، وتغير القمر والنجوم ومصابيح البلدة المشهد. يصف المصدر المحلي تغيرات الضوء لا سواداً ثابتاً. [المصدر · en.visitsvalbard.com](https://en.visitsvalbard.com/inspiration/various/the-polar-night-in-svalbard)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وتعتمد الصورة على التعريض وظرف الالتقاط. لا تثبت زرقة صورة أن الظهر منير دائماً، ولا يثبت ظلام أخرى سواد الموسم كله. الصورة المقدمة رسم تحريري لا سجل رصد."
+    },
+    {
+      "type": "heading",
+      "text": "من مستوطنة فحم إلى مجتمع"
+    },
+    {
+      "type": "paragraph",
+      "text": "يربط متحف سفالبارد نشأة البلدة بشركة الفحم القطبية التي أسسها جون مونرو لونغيير وفريدريك آير عام 1906. وحملت المستوطنة اسم لونغيير، ثم أصبحت سفالبارد تحت السيادة النرويجية عام 1925. [المصدر · svalbardmuseum.no](https://svalbardmuseum.no/en/longyearbyen)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ليست البلدة منصة لمراقبة السماء فقط، بل مكان عمل ومؤسسات وثقافة. وتختزلها قوائم القواعد القطبية الغريبة إذا تجاهلت الناس والقرارات التي بنت مجتمعها."
+    },
+    {
+      "type": "heading",
+      "text": "البحث داخل الليل القطبي"
+    },
+    {
+      "type": "paragraph",
+      "text": "تأسس المركز الجامعي في سفالبارد عام 1993 للتعليم الجامعي والبحث في القطب الشمالي. وتوضح المؤسسة دورها في المجتمع ومكانة الأرخبيل منصة بحثية دولية. [المصدر · www.unis.no](https://www.unis.no/about/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وجودها يناقض فكرة أن المكان يتوقف في الشتاء. يستمر التعلم والعمل، لكن لا يجوز استنتاج تجربة كل ساكن أو مزاجه من موقعه الجغرافي."
+    },
+    {
+      "type": "heading",
+      "text": "لماذا يصبح 8 مارس حدثاً عاماً؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "يحتفل مهرجان الشمس، سولفيستوكا، بعودة الأشعة فوق الجبال. وخصص برنامج المجلس المحلي لعام 2026 تجمعاً تقليدياً في 8 مارس عند درج المستشفى القديم، إلى جانب الموسيقى والسينما وأنشطة الأطفال والمحاضرات واللقاءات. [المصدر · www.lokalstyre.no](https://www.lokalstyre.no/engelsk/longyearbyen-local-council/services/culture-sports-and-leisure/solfestuka-2026)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يصير التغير الفصلي طقساً عاماً تنسقه المؤسسات والمتطوعون، لا مجرد سطر على جدول فلكي. يمنح الناس فرصة للالتقاء بعد الموسم المظلم. [المصدر · www.lokalstyre.no](https://www.lokalstyre.no/engelsk/longyearbyen-local-council/services/culture-sports-and-leisure/solfestuka-2026)"
+    },
+    {
+      "type": "heading",
+      "text": "الشفق القطبي ليس الليل القطبي"
+    },
+    {
+      "type": "paragraph",
+      "text": "يساعد الظلام على مشاهدة الشفق القطبي لكنه لا يصنعه. تشرح NOAA أن جسيمات نشطة تتفاعل مع ذرات وجزيئات أعلى الغلاف الجوي بتوجيه من المجال المغناطيسي، وهي آلية تختلف عن غياب الشروق. [المصدر · www.spaceweather.gov](https://www.spaceweather.gov/phenomena/aurora)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يظهر الشفق في ساعات تسمى نهارية، لكن نشاط الفضاء والسحب وظروف الرؤية مهمة. لا تضمن صورة حدوثه كل ليلة فوق البيوت نفسها. [المصدر · en.visitsvalbard.com](https://en.visitsvalbard.com/visitor-information/faq) [المصدر · www.spaceweather.gov](https://www.spaceweather.gov/phenomena/aurora)"
+    },
+    {
+      "type": "heading",
+      "text": "القطب الحقيقي خارج أضواء الشوارع"
+    },
+    {
+      "type": "paragraph",
+      "text": "يوضح حاكم سفالبارد أن السفر الميداني يحتاج معرفة وكفاءة تناسب النشاط والظروف والقواعد الجارية. تختلف المتطلبات حسب المناطق، فلا توجد قاعدة مبسطة تجيز كل رحلة. [المصدر · www.sysselmesteren.no](https://www.sysselmesteren.no/en/travel-in-svalbard/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "التجول داخل البلدة وحضور حدث ثقافي وعبور أرض نائية أنشطة مختلفة. ينبغي فهم الظلام والطقس والتضاريس معاً، لا اختزالها في صورة مغامرة."
+    },
+    {
+      "type": "heading",
+      "text": "بلدة لها تقويم للشمس"
+    },
+    {
+      "type": "paragraph",
+      "text": "لا يحدث أمر استثنائي للنجم نفسه. الموقع يجعل آليات الفصول المعتادة تجربة استثنائية للناس، ثم تضيف الجبال موعداً محلياً إلى الموعد الفلكي. [المصدر · aa.usno.navy.mil](https://aa.usno.navy.mil/faq/seasons_orbit) [المصدر · www.lokalstyre.no](https://www.lokalstyre.no/engelsk/longyearbyen-local-council/services/culture-sports-and-leisure/solfestuka-2026)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قصة البلدة كوكبية ومدنية معاً: تاريخ تعدين ومجتمع بحثي وبيوت تضبط إيقاع العام بالعادات وعودة الأشعة. تغيب الشمس عن النظر أشهراً، ولا تغيب البلدة معها."
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · en.visitsvalbard.com",
+      "url": "https://en.visitsvalbard.com/visitor-information/faq"
+    },
+    {
+      "label": "المصدر · aa.usno.navy.mil",
+      "url": "https://aa.usno.navy.mil/faq/seasons_orbit"
+    },
+    {
+      "label": "المصدر · en.visitsvalbard.com",
+      "url": "https://en.visitsvalbard.com/inspiration/various/the-polar-night-in-svalbard"
+    },
+    {
+      "label": "المصدر · www.lokalstyre.no",
+      "url": "https://www.lokalstyre.no/engelsk/longyearbyen-local-council/services/culture-sports-and-leisure/solfestuka-2026"
+    },
+    {
+      "label": "المصدر · svalbardmuseum.no",
+      "url": "https://svalbardmuseum.no/en/longyearbyen"
+    },
+    {
+      "label": "المصدر · www.unis.no",
+      "url": "https://www.unis.no/about/"
+    },
+    {
+      "label": "المصدر · www.spaceweather.gov",
+      "url": "https://www.spaceweather.gov/phenomena/aurora"
+    },
+    {
+      "label": "المصدر · www.sysselmesteren.no",
+      "url": "https://www.sysselmesteren.no/en/travel-in-svalbard/"
+    },
+    {
+      "label": "المصدر · aa.usno.navy.mil",
+      "url": "https://aa.usno.navy.mil/faq/RST_defs"
+    }
+  ],
+  "faq": [
+    {
+      "question": "متى تغيب الشمس عن لونغييربين؟",
+      "answer": "يمتد موسم غياب الشروق العام من أواخر أكتوبر إلى منتصف فبراير. تختلف الحدود الدقيقة وفق السنة والأفق والتعريف المستخدم."
+    },
+    {
+      "question": "لماذا تذكر مصادر 14 نوفمبر إلى 29 يناير؟",
+      "answer": "تستخدم هيئة سياحة سفالبارد هذين التاريخين للفترة الأشد ظلمة، وهي أقصر من موسم غياب الشروق كله."
+    },
+    {
+      "question": "لماذا يحتفل السكان في 8 مارس؟",
+      "answer": "تحجب الجبال الشمس المنخفضة بعد عودتها فوق الأفق النظري. يحتفل التجمع بوصول الأشعة إلى درج المستشفى القديم قرابة 8 مارس."
+    },
+    {
+      "question": "هل يكون الموسم كله أسود تماماً؟",
+      "answer": "لا، يغير الشفق في بعض الفترات والقمر وانعكاس الثلج والإنارة التجربة. أما رؤية الشفق القطبي فتتعلق أيضاً بالطقس ونشاط الفضاء."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

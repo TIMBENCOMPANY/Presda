@@ -1,0 +1,254 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/telephone-invention-bell-global-network/",
+  "path": "/es/articles/telephone-invention-bell-global-network/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "La invención del teléfono: del taller de Bell a un mundo conectado",
+  "seoTitle": "¿Quién inventó el teléfono? Bell y la red mundial",
+  "seoTitleAbsolute": true,
+  "description": "La patente de Bell de 1876 fue un hito, no toda la historia. Inventores rivales, centrales y cables oceánicos transformaron la conversación a distancia.",
+  "excerpt": "La patente de Bell de 1876 fue un hito, no toda la historia. Inventores rivales, centrales y cables oceánicos transformaron la conversación a distancia.",
+  "headlineHighlights": {
+    "red": "teléfono",
+    "gold": "mundo conectado"
+  },
+  "keywords": [
+    "teléfono",
+    "mundo conectado"
+  ],
+  "searchIntent": "La patente de Bell de 1876 fue un hito, no toda la historia. Inventores rivales, centrales y cables oceánicos transformaron la conversación a distancia.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/telephone-invention-bell-global-network.jpg",
+    "alt": "Recreación editorial con IA de Alexander Graham Bell trabajando con un teléfono antiguo",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Alexander Graham Bell suele recibir el crédito por el teléfono práctico, y su patente estadounidense del 7 de marzo de 1876 es un hito central. Pero la historia supera a un inventor y una llamada. Experimentos rivales, colaboradores, operadores y cables transformaron el instrumento en una red. [Fuente · www.loc.gov](https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone) [Fuente · www.loc.gov](https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/telephone-and-multiple-telegraph/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La escena del taller es solo el comienzo. Un teléfono adquiere poder social cuando existe alguien a quien llamar, una ruta para llegar y un servicio utilizable. Inventar el aparato y conectar el mundo fueron procesos diferentes."
+    },
+    {
+      "type": "heading",
+      "text": "Qué ocurrió en marzo de 1876"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bell recibió la patente estadounidense 174.465, titulada Improvement in Telegraphy, el 7 de marzo. El día 10 realizó el célebre experimento exitoso de voz con Thomas Watson. La patente y el experimento tienen fechas distintas. [Fuente · www.loc.gov](https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone) [Fuente · www.loc.gov](https://www.loc.gov/item/today-in-history/march-10/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[ORIGINS29_652]]",
+      "caption": "Del teléfono a la red: hitos diferentes",
+      "headings": [
+        "Fecha",
+        "Hito documentado"
+      ],
+      "rows": [
+        [
+          "7 de marzo de 1876",
+          "Bell obtiene la patente estadounidense 174.465"
+        ],
+        [
+          "10 de marzo de 1876",
+          "Experimento de voz exitoso con Thomas Watson"
+        ],
+        [
+          "28 de enero de 1878",
+          "Abre la central comercial de New Haven"
+        ],
+        [
+          "25 de septiembre de 1956",
+          "Entra en servicio el cable transatlántico TAT-1"
+        ],
+        [
+          "11 de junio de 2002",
+          "La Cámara estadounidense reconoce las aportaciones de Meucci"
+        ],
+        [
+          "2026",
+          "UIT estima 6.300 millones de internautas y 2.000 millones desconectados; no son usuarios telefónicos"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El cuaderno de laboratorio conservado por la Biblioteca del Congreso sitúa el episodio en un trabajo continuado sobre sonido y comunicaciones eléctricas. La contribución técnica de Watson también importa, más allá de ser destinatario de una frase famosa. [Fuente · www.loc.gov](https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/telephone-and-multiple-telegraph/) [Fuente · www.loc.gov](https://www.loc.gov/item/today-in-history/march-10/)"
+    },
+    {
+      "type": "heading",
+      "text": "De la señal a la voz inteligible"
+    },
+    {
+      "type": "paragraph",
+      "text": "La telegrafía ya permitía comunicación eléctrica rápida. El teléfono perseguía transmitir el patrón cambiante de una voz, no un mensaje codificado para un operador. Bell trabajaba también en enviar múltiples señales telegráficas por un cable. [Fuente · www.loc.gov](https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/telephone-and-multiple-telegraph/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "De forma básica, el transmisor convierte sonido en una señal eléctrica variable y el receptor vuelve a producir un sonido correspondiente. Transmitir palabras claras y fiables no equivale a detectar ruido. Los componentes evolucionaron desde los primeros instrumentos. [Fuente · www.loc.gov](https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/telephone-and-multiple-telegraph/)"
+    },
+    {
+      "type": "heading",
+      "text": "Por qué la autoría es compleja"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Biblioteca del Congreso destaca la disputa entre Bell y Elisha Gray, que investigaba ideas relacionadas. Los trámites de patente se volvieron centrales en los debates de prioridad. Eso no permite presentar una acusación no demostrada de robo como hecho. [Fuente · www.loc.gov](https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Antonio Meucci también hizo aportaciones importantes. En 2002, la Cámara de Representantes estadounidense lo reconoció mediante H.Res.269. Fue un homenaje, no una nueva patente ni una transferencia de la patente de Bell. [Fuente · www.congress.gov](https://www.congress.gov/bill/107th-congress/house-resolution/269/text)"
+    },
+    {
+      "type": "subheading",
+      "text": "Una patente no cuenta toda la historia"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una patente documenta una concesión jurídica concreta. No demuestra que cada idea y componente surgiera de la nada en un único taller. Reconocer a los precursores tampoco borra los experimentos documentados de Bell. [Fuente · www.loc.gov](https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone) [Fuente · www.congress.gov](https://www.congress.gov/bill/107th-congress/house-resolution/269/text)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La respuesta precisa distingue niveles: Bell obtuvo la patente histórica y recibe convencionalmente el crédito por el teléfono práctico, dentro de un campo de investigación mayor. Mérito, evidencia y documentos legales no son idénticos. [Fuente · www.loc.gov](https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone)"
+    },
+    {
+      "type": "heading",
+      "text": "La central cambió el aparato"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dos instrumentos y una línea conectan dos lugares. Un servicio público necesita unir muchos abonados sin un cable permanente para cada pareja. La central organizó esas conexiones mediante operadores. [Fuente · home.nps.gov](https://home.nps.gov/subjects/nationalhistoriclandmarks/site-of-the-first-telephone-exchange.htm)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El National Park Service fecha el primer intercambio comercial en New Haven, Connecticut, el 28 de enero de 1878. George W. Coy construyó la centralita. El servicio comenzó con 21 abonados: una transformación mundial empezó a escala de barrio. [Fuente · home.nps.gov](https://home.nps.gov/subjects/nationalhistoriclandmarks/site-of-the-first-telephone-exchange.htm)"
+    },
+    {
+      "type": "heading",
+      "text": "El trabajo humano de la red"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los usuarios aprendieron nuevas costumbres y afrontaron expectativas inciertas. Una investigación del Science Museum Group examina dificultades de usuarios y no usuarios británicos. La adopción no fue automática. [Fuente · journal.sciencemuseum.ac.uk](https://journal.sciencemuseum.ac.uk/article/troublesome-telephony/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Operadores y personal de mantenimiento hacían posibles las conexiones cotidianas. Una llamada dependía de infraestructura y servicio, no solo del aparato colocado sobre una mesa. [Fuente · home.nps.gov](https://home.nps.gov/subjects/nationalhistoriclandmarks/site-of-the-first-telephone-exchange.htm) [Fuente · journal.sciencemuseum.ac.uk](https://journal.sciencemuseum.ac.uk/article/troublesome-telephony/)"
+    },
+    {
+      "type": "heading",
+      "text": "Cruzar el océano exigía otra ingeniería"
+    },
+    {
+      "type": "paragraph",
+      "text": "Inventar el teléfono no permitió inmediatamente tender un cable de voz por el Atlántico. Había que preservar señales a través de una larga ruta sumergida. Los servicios transatlánticos anteriores usaban radio: el cable fue un avance distinto. [Fuente · ethw.org](https://ethw.org/Milestones:The_First_Submarine_Transatlantic_Telephone_Cable_System_%28TAT-1%29,_1956)"
+    },
+    {
+      "type": "paragraph",
+      "text": "TAT-1 entró en servicio el 25 de septiembre de 1956 y enlazó redes norteamericanas y británicas. IEEE documenta la colaboración detrás del sistema. Es la fecha del primer cable telefónico transatlántico, no de cualquier primera voz que cruzara el océano. [Fuente · ethw.org](https://ethw.org/Milestones:The_First_Submarine_Transatlantic_Telephone_Cable_System_%28TAT-1%29,_1956)"
+    },
+    {
+      "type": "heading",
+      "text": "Del cable a múltiples capas"
+    },
+    {
+      "type": "paragraph",
+      "text": "La conmutación y la transmisión siguieron cambiando. La telefonía móvil e Internet modificaron aparatos y rutas. Una llamada actual puede recorrer varias infraestructuras, sin un único hilo de cobre continuo entre interlocutores."
+    },
+    {
+      "type": "paragraph",
+      "text": "La idea esencial sigue siendo un intercambio inmediato entre personas distantes. Más que una sucesión de dispositivos, es una historia de esfuerzos por hacer la conexión más clara, accesible y sencilla."
+    },
+    {
+      "type": "heading",
+      "text": "Un mundo conectado con brechas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Facts and Figures 2026 de la UIT estima 6.300 millones de internautas, el 76 % de la población, con 2.000 millones todavía desconectados. Son estimaciones de uso de Internet en 2026, no cifras de usuarios del teléfono o suscripciones móviles. [Fuente · www.itu.int](https://www.itu.int/en/ITU-D/Statistics/Pages/facts/default.aspx)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La UIT diferencia poseer un móvil de estar conectado a Internet. Aparato, red, precio asequible y habilidades son condiciones relacionadas, pero distintas. No corresponde declarar a toda la humanidad plenamente conectada. [Fuente · www.itu.int](https://www.itu.int/en/ITU-D/Statistics/Pages/facts/default.aspx)"
+    },
+    {
+      "type": "heading",
+      "text": "Por qué importa todavía"
+    },
+    {
+      "type": "paragraph",
+      "text": "El teléfono ganó importancia cuando las líneas separadas se convirtieron en un servicio organizado. La patente, la central y el cable oceánico resolvieron problemas distintos. [Fuente · www.loc.gov](https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/telephone-and-multiple-telegraph/) [Fuente · home.nps.gov](https://home.nps.gov/subjects/nationalhistoriclandmarks/site-of-the-first-telephone-exchange.htm) [Fuente · ethw.org](https://ethw.org/Milestones:The_First_Submarine_Transatlantic_Telephone_Cable_System_%28TAT-1%29,_1956)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El experimento de Bell y Watson sigue siendo extraordinario. La red posterior pertenece también a otros inventores, operadores, ingenieros y usuarios que convirtieron una demostración en una forma compartida de comunicarse."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.loc.gov",
+      "url": "https://www.loc.gov/everyday-mysteries/categories/technology/item/who-is-credited-with-inventing-the-telephone"
+    },
+    {
+      "label": "Fuente · www.loc.gov",
+      "url": "https://www.loc.gov/collections/alexander-graham-bell-papers/articles-and-essays/telephone-and-multiple-telegraph/"
+    },
+    {
+      "label": "Fuente · www.loc.gov",
+      "url": "https://www.loc.gov/item/today-in-history/march-10/"
+    },
+    {
+      "label": "Fuente · www.congress.gov",
+      "url": "https://www.congress.gov/bill/107th-congress/house-resolution/269/text"
+    },
+    {
+      "label": "Fuente · home.nps.gov",
+      "url": "https://home.nps.gov/subjects/nationalhistoriclandmarks/site-of-the-first-telephone-exchange.htm"
+    },
+    {
+      "label": "Fuente · journal.sciencemuseum.ac.uk",
+      "url": "https://journal.sciencemuseum.ac.uk/article/troublesome-telephony/"
+    },
+    {
+      "label": "Fuente · ethw.org",
+      "url": "https://ethw.org/Milestones:The_First_Submarine_Transatlantic_Telephone_Cable_System_%28TAT-1%29,_1956"
+    },
+    {
+      "label": "Fuente · www.itu.int",
+      "url": "https://www.itu.int/en/ITU-D/Statistics/Pages/facts/default.aspx"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Quién inventó el teléfono?",
+      "answer": "Bell obtuvo la patente estadounidense histórica 174.465 el 7 de marzo de 1876 y recibe normalmente el crédito por el teléfono práctico. Gray, Meucci y otros pertenecen al contexto más amplio."
+    },
+    {
+      "question": "¿El experimento exitoso ocurrió el día de la patente?",
+      "answer": "No. La patente se concedió el 7 de marzo de 1876; la célebre prueba de voz con Thomas Watson ocurrió el 10 de marzo."
+    },
+    {
+      "question": "¿La resolución de 2002 anuló la patente de Bell?",
+      "answer": "No. H.Res.269 reconocía las contribuciones de Meucci. No fue una patente sustitutiva ni una transferencia."
+    },
+    {
+      "question": "¿TAT-1 llevó la primera voz a través del Atlántico?",
+      "answer": "No. Existían servicios radiotelefónicos anteriores. TAT-1 fue el primer sistema de cable telefónico submarino transatlántico, desde el 25 de septiembre de 1956."
+    }
+  ],
+  "readingTimeMinutes": 6
+}

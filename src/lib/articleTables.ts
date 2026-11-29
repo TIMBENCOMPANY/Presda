@@ -8,6 +8,202 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[ORIGINS29_650]]": {
+    "caption": "What the Japanese experiment actually established",
+    "headers": [
+      "Question",
+      "Evidence and boundary"
+    ],
+    "rows": [
+      [
+        "Published study",
+        "December 18, 2024; university explanation January 28, 2025"
+      ],
+      [
+        "Color mechanism",
+        "Light interacting with assembled microscopic particles"
+      ],
+      [
+        "Laboratory result",
+        "Water contact angles above 160° for selected coatings"
+      ],
+      [
+        "Important comparison",
+        "About 90° for a tested ethanol/water formulation"
+      ],
+      [
+        "Rapid film formation",
+        "About one minute under the reported laboratory conditions"
+      ],
+      [
+        "Still to establish",
+        "Application-specific adhesion, wear resistance and outdoor service life"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ORIGINS29_651]]": {
+    "caption": "Louis Braille: a timeline of invention and recognition",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "January 4, 1809",
+        "Born in Coupvray, France"
+      ],
+      [
+        "1819",
+        "Entered the Royal Institute for Blind Youth in Paris"
+      ],
+      [
+        "1824",
+        "Initial system developed by about age fifteen"
+      ],
+      [
+        "1829",
+        "Published his first explanation of the method"
+      ],
+      [
+        "1837",
+        "Revised publication refined the system"
+      ],
+      [
+        "January 6, 1852",
+        "Died in Paris"
+      ],
+      [
+        "1854",
+        "Official adoption in France, after his death"
+      ],
+      [
+        "1952",
+        "Transfer to the Panthéon in national recognition"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ORIGINS29_652]]": {
+    "caption": "Telephone history: distinguish the invention from the network",
+    "headers": [
+      "Date",
+      "Documented milestone"
+    ],
+    "rows": [
+      [
+        "March 7, 1876",
+        "Bell granted US patent 174,465"
+      ],
+      [
+        "March 10, 1876",
+        "Successful speech experiment with Thomas Watson"
+      ],
+      [
+        "January 28, 1878",
+        "New Haven commercial exchange opened"
+      ],
+      [
+        "September 25, 1956",
+        "TAT-1 transatlantic telephone cable entered service"
+      ],
+      [
+        "June 11, 2002",
+        "US House honored Meucci’s contributions"
+      ],
+      [
+        "2026",
+        "ITU estimated 6.3 billion Internet users and 2 billion offline; not a telephone-user count"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ORIGINS29_653]]": {
+    "caption": "Longyearbyen: three meanings of the sun’s absence and return",
+    "headers": [
+      "Period or date",
+      "What it describes"
+    ],
+    "rows": [
+      [
+        "About 78° north",
+        "The latitude of Longyearbyen on Spitsbergen"
+      ],
+      [
+        "Late October to mid-February",
+        "The broad season without sunrise over an unobstructed horizon"
+      ],
+      [
+        "November 14 to January 29",
+        "Visit Svalbard’s stated darkest polar-night period"
+      ],
+      [
+        "Around March 8",
+        "Sunlight reaches the traditional celebration site above the town’s mountain horizon"
+      ],
+      [
+        "1906",
+        "The Arctic Coal Company developed the mining settlement"
+      ],
+      [
+        "1993",
+        "UNIS was established for Arctic education and research"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ORIGINS29_654]]": {
+    "caption": "The Goliath Expedition: verified milestones and measurement limits",
+    "headers": [
+      "Date or measure",
+      "What the record supports"
+    ],
+    "rows": [
+      [
+        "November 1, 1998",
+        "Started in Punta Arenas, Chile"
+      ],
+      [
+        "2001",
+        "Darién Gap crossing in the official chronology"
+      ],
+      [
+        "March 2006",
+        "Bering Strait crossing over sea ice"
+      ],
+      [
+        "2024",
+        "Caspian Sea swim from Kazakhstan to Azerbaijan"
+      ],
+      [
+        "May 2, 2025",
+        "Bosphorus crossing recorded by his team"
+      ],
+      [
+        "October 5, 2026",
+        "Came ashore near Dover after the Channel swim"
+      ],
+      [
+        "November 2, 2026",
+        "Finished at his mother’s home in Hull"
+      ],
+      [
+        "About 50,000 km / 31,000 miles",
+        "Team’s approximate total on foot and swimming, not a certified GPS audit"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[EARTH29_645]]": {
     "caption": "XP: what the diagnosis means",
     "headers": [
