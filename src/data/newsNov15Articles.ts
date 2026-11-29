@@ -1,6 +1,593 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "655",
+    "slug": "heterochromia-different-eye-colours-explained",
+    "title": "Heterochromia: Why Eyes Can Have Different Colours",
+    "seoTitle": "Heterochromia: Causes of Different Eye Colours",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Why can one eye be blue and the other brown? The science of heterochromia, its main forms and why a new eye-colour change deserves an examination.",
+    "excerpt": "Why can one eye be blue and the other brown? The science of heterochromia, its main forms and why a new eye-colour change deserves an examination.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-11-29",
+    "lastUpdated": "2026-11-29",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/heterochromia-different-eye-colours-explained.jpg",
+    "coverAlt": "AI editorial illustration of an imagined person with one blue iris and one brown iris",
+    "headlineHighlights": {
+      "red": "Heterochromia",
+      "gold": "Different Colours"
+    },
+    "tags": [
+      "Heterochromia",
+      "Eye colour",
+      "Ophthalmology"
+    ],
+    "content": [
+      "Heterochromia means a difference in iris colour between the two eyes or within one iris. One eye may be brown and the other blue, a coloured sector may interrupt an otherwise uniform iris, or a ring around the pupil may contrast with the outer iris. The appearance can be an isolated variation, but a newly changing eye colour needs an eye examination. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [MedlinePlus Medical Encyclopedia: heterochromia, reviewed October 2025](https://medlineplus.gov/ency/article/003319.htm)",
+      "The striking contrast is easy to notice. Understanding it takes more than a photograph. Ophthalmologists distinguish the pattern, when it appeared and whether anything else has changed, because similar-looking eyes can have very different explanations. An eye-colour description is not, by itself, a diagnosis of disease or evidence of exceptional vision. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia)",
+      "## The iris, the pupil and the pigment between them",
+      "The iris is the coloured tissue surrounding the pupil, the opening through which light enters the eye. Melanin is important to its colour. Brown irises generally contain more melanin than blue ones, but eye colour is not a simple paint chart. Genetic influences on pigment production, transport and storage help create the variation seen between people. [MedlinePlus Genetics: how genes influence eye colour](https://medlineplus.gov/genetics/understanding/traits/eyecolor/)",
+      "[[VISION29_655]]",
+      "This matters because two differently coloured irises do not necessarily mean that either eye is damaged. A healthy eye can have a different pigment pattern from its partner. Conversely, a change in appearance can sometimes signal an underlying process that deserves attention even if it looks attractive or causes little discomfort. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [MedlinePlus Medical Encyclopedia: heterochromia, reviewed October 2025](https://medlineplus.gov/ency/article/003319.htm)",
+      "## Three patterns, many possible explanations",
+      "Complete heterochromia describes two irises with different overall colours. Partial, also called sectoral, heterochromia describes a differently coloured area within an iris. Central heterochromia describes an inner ring whose colour differs from the outer iris. These terms tell us where the difference lies; they do not identify a genetic variant, predict visual acuity or establish a medical cause. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia)",
+      "### A coloured ring is not the same as a different pupil size",
+      "The pupil is an opening, not the coloured iris. Differences in pupil size and differences in iris pigmentation are distinct observations. A photograph that makes one eye look darker cannot establish which tissue is responsible. Examination is particularly important when a colour change accompanies other new eye findings. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [MedlinePlus Medical Encyclopedia: heterochromia, reviewed October 2025](https://medlineplus.gov/ency/article/003319.htm)",
+      "## How genetics shapes eye colour",
+      "The familiar classroom rule that brown eyes are dominant and blue eyes recessive is an oversimplification. MedlinePlus Genetics describes several genes involved in eye colour, with important roles for OCA2 and HERC2. HERC2 can influence the activity of OCA2, affecting pigment-related processes. Their involvement does not make eye colour a reliable test of parentage or a two-gene certainty. [MedlinePlus Genetics: how genes influence eye colour](https://medlineplus.gov/genetics/understanding/traits/eyecolor/)",
+      "Heterochromia may arise through inherited differences, changes during eye development or an acquired condition. Having differently coloured eyes does not automatically mean that a person has two separate sets of DNA. The visible pattern alone cannot reveal its genetic mechanism, and a family resemblance cannot replace an assessment when other symptoms are present. [MedlinePlus Medical Encyclopedia: heterochromia, reviewed October 2025](https://medlineplus.gov/ency/article/003319.htm) [MedlinePlus Genetics: how genes influence eye colour](https://medlineplus.gov/genetics/understanding/traits/eyecolor/)",
+      "## When the difference begins early in life",
+      "Congenital heterochromia is present at birth or develops soon afterwards. The American Academy of Ophthalmology notes that most children born with heterochromia have no other eye or general health problems. Even so, it recommends an ophthalmologist’s examination to check for an underlying cause. Reassurance is strongest when it follows an examination rather than an assumption based on appearance. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia)",
+      "Some conditions can involve iris colour alongside other findings. Waardenburg syndrome, for example, can affect pigmentation and hearing. It has several forms and variable features. A baby with two eye colours does not thereby have Waardenburg syndrome, nor does everyone with that syndrome have the same eyes or hearing. Clinical context determines what, if anything, should be investigated. [MedlinePlus Genetics: Waardenburg syndrome](https://medlineplus.gov/genetics/condition/waardenburg-syndrome/)",
+      "### Why a paediatric assessment can matter",
+      "MedlinePlus recommends that an infant with heterochromia be assessed by a paediatrician and an ophthalmologist. Questions include whether the difference was visible from birth, whether it is changing and whether other findings are present. A complete eye examination may be sufficient; additional testing depends on what the clinicians find, not on a routine assumption that every child needs genetic testing. [MedlinePlus Medical Encyclopedia: heterochromia, reviewed October 2025](https://medlineplus.gov/ency/article/003319.htm)",
+      "## Why an iris can change colour later",
+      "Acquired heterochromia appears after early development. Recognised causes include injury, bleeding inside the eye, inflammation, previous eye surgery and some glaucoma medicines. The AAO also lists certain iris growths among possible causes. This is a list of possibilities to investigate, not a way to diagnose someone from their portrait or to rank their personal risk. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [MedlinePlus Medical Encyclopedia: heterochromia, reviewed October 2025](https://medlineplus.gov/ency/article/003319.htm)",
+      "Medication history can be important. Some medicines used for glaucoma, and a related medicine used to enhance eyelashes, can change iris pigmentation. That does not mean a prescribed treatment should be stopped without advice. The useful response is to tell the prescribing clinician about a change and have the eye assessed. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia)",
+      "## What an eye examination is trying to establish",
+      "The central question is whether heterochromia is an isolated pigment difference or a sign of another condition. An ophthalmologist considers the history and examines the eyes for findings that a photograph cannot show. MedlinePlus notes that some associated problems, including pigmentary glaucoma, can only be detected through a thorough examination. [MedlinePlus Medical Encyclopedia: heterochromia, reviewed October 2025](https://medlineplus.gov/ency/article/003319.htm)",
+      "A new change in an adult, or a changing appearance at any age, deserves medical assessment. Pain, redness or changes in vision are additional reasons to seek prompt eye care. Describing the eye as a different colour should not distract from the symptoms a person is experiencing. The evaluation is about protecting eye health, not making both eyes look alike. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [MedlinePlus Medical Encyclopedia: heterochromia, reviewed October 2025](https://medlineplus.gov/ency/article/003319.htm)",
+      "## Treatment is guided by the cause",
+      "If there is no underlying eye problem, heterochromia may need no treatment. If an examination identifies inflammation, an injury-related problem or another disorder, care is directed towards that condition. There is no single treatment that is appropriate for everyone with two eye colours, because heterochromia describes an appearance rather than one disease. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia)",
+      "### Cosmetic choices still require eye safety",
+      "Decorative contact lenses can change how eyes appear, but they do not explain or treat a new iris-colour change. The FDA warns that poorly fitted or improperly used decorative lenses can damage the eyes. In the United States they require a prescription, even without vision correction. Cosmetic interest should not bypass fitting, appropriate care or evaluation of unexplained changes. [US FDA: decorative contact lenses and eye safety](https://www.fda.gov/medical-devices/contact-lenses/decorative-contact-lenses-halloween-and-more)",
+      "## What heterochromia does, and does not, tell us",
+      "Heterochromia reveals something about the distribution of colour in the iris. It does not, on its own, tell us how well someone sees, whether they have a syndrome or what their ancestry must be. Those distinctions help replace the language of spectacle with a more accurate understanding of human variation. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [MedlinePlus Genetics: how genes influence eye colour](https://medlineplus.gov/genetics/understanding/traits/eyecolor/)",
+      "The practical message is straightforward: an established difference may be harmless, while a new one deserves an explanation. People should be able to recognise the variation without treating every unusual iris as an illness or overlooking a change that an eye professional ought to assess. [American Academy of Ophthalmology: heterochromia, patterns and clinical assessment](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [MedlinePlus Medical Encyclopedia: heterochromia, reviewed October 2025](https://medlineplus.gov/ency/article/003319.htm)"
+    ],
+    "references": [
+      {
+        "name": "American Academy of Ophthalmology: heterochromia, patterns and clinical assessment",
+        "url": "https://www.aao.org/eye-health/diseases/what-is-heterochromia"
+      },
+      {
+        "name": "MedlinePlus Medical Encyclopedia: heterochromia, reviewed October 2025",
+        "url": "https://medlineplus.gov/ency/article/003319.htm"
+      },
+      {
+        "name": "MedlinePlus Genetics: how genes influence eye colour",
+        "url": "https://medlineplus.gov/genetics/understanding/traits/eyecolor/"
+      },
+      {
+        "name": "MedlinePlus Genetics: Waardenburg syndrome",
+        "url": "https://medlineplus.gov/genetics/condition/waardenburg-syndrome/"
+      },
+      {
+        "name": "US FDA: decorative contact lenses and eye safety",
+        "url": "https://www.fda.gov/medical-devices/contact-lenses/decorative-contact-lenses-halloween-and-more"
+      }
+    ],
+    "relatedSlugs": [
+      "history-eyeglasses-spectacles-clear-vision",
+      "vitiligo-skin-pigment-loss-science"
+    ],
+    "faq": [
+      {
+        "question": "What causes two different eye colours?",
+        "answer": "Differences in iris pigmentation can be congenital or acquired. Genetics, development, injury, inflammation and some medicines can be involved; the cause depends on the individual."
+      },
+      {
+        "question": "Is heterochromia dangerous?",
+        "answer": "An isolated, established difference may be harmless. An infant with heterochromia and anyone with a new or changing eye colour should have an appropriate medical assessment."
+      },
+      {
+        "question": "Is central heterochromia the same as complete heterochromia?",
+        "answer": "No. Central heterochromia is a differently coloured inner iris ring. Complete heterochromia describes two irises with different overall colours."
+      },
+      {
+        "question": "How rare is heterochromia?",
+        "answer": "MedlinePlus describes it as uncommon in humans. A single precise percentage is not given here because definitions, populations and methods of counting differ."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
+    "id": "656",
+    "slug": "history-anaesthesia-surgery-pain",
+    "title": "How Anaesthesia Changed Surgery Forever",
+    "seoTitle": "How Anaesthesia Changed Surgery: History and Science",
+    "seoTitleAbsolute": true,
+    "metaDescription": "From earlier experiments to Boston’s Ether Dome in 1846, explore how anaesthesia transformed surgery, why priority is disputed and how modern care works.",
+    "excerpt": "From earlier experiments to Boston’s Ether Dome in 1846, explore how anaesthesia transformed surgery, why priority is disputed and how modern care works.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-29",
+    "lastUpdated": "2026-11-29",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/history-anaesthesia-surgery-pain.jpg",
+    "coverAlt": "AI editorial reconstruction of an imagined nineteenth-century operation before an audience",
+    "headlineHighlights": {
+      "red": "Anaesthesia",
+      "gold": "Surgery Forever"
+    },
+    "tags": [
+      "Anaesthesia",
+      "History of medicine",
+      "Surgery"
+    ],
+    "content": [
+      "Anaesthesia changed surgery by making it possible to prevent or control procedural pain and, when needed, produce a reversible loss of consciousness. The famous public ether demonstration in Boston on October 16, 1846 helped spread that possibility internationally. It was a turning point in adoption, not the first time anyone had attempted or achieved anaesthesia. [Massachusetts General Hospital Russell Museum: the Ether Dome](https://www.russellmuseum.org/the-ether-dome/) [Wood Library-Museum of Anesthesiology: historical timeline](https://www.woodlibrarymuseum.org/history-of-anesthesia/)",
+      "Inside Massachusetts General Hospital’s surgical amphitheatre, dentist William T. G. Morton administered ether while surgeon John Collins Warren operated on a patient with a neck growth. The patient was Edward Gilbert Abbott. The scene became an emblem of modern medicine, but the fuller story includes earlier practitioners, competing claims, imperfect early results and generations of work on safety. [Massachusetts General Hospital Russell Museum: the Ether Dome](https://www.russellmuseum.org/the-ether-dome/) [Wood Library-Museum of Anesthesiology: historical timeline](https://www.woodlibrarymuseum.org/history-of-anesthesia/)",
+      "## Before pain could be reliably controlled",
+      "Surgery existed long before modern anaesthesia. People endured operations while conscious, and clinicians used available remedies to try to reduce suffering. Opium and plant preparations belong to this longer history. Their existence should not be confused with a reliably controlled modern anaesthetic, or used to suggest that every earlier culture approached pain in the same way. [Wood Library-Museum of Anesthesiology: historical timeline](https://www.woodlibrarymuseum.org/history-of-anesthesia/) [NIH National Institute of General Medical Sciences: anaesthesia and current science](https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia)",
+      "[[VISION29_656]]",
+      "Pain was more than an unpleasant accompaniment to an operation. It limited what patients could tolerate and what surgeons could attempt. NIGMS describes pre-anaesthetic surgery as dangerous and generally a last resort. The new possibility was not simply a quieter operating room: it was the prospect of taking the time needed for procedures that previously could scarcely be contemplated. [NIH National Institute of General Medical Sciences: anaesthesia and current science](https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia)",
+      "## The earlier achievements behind the famous date",
+      "In Japan, Hanaoka Seishū performed breast surgery in 1804 using an orally administered herbal anaesthetic. Historical scholarship in the Japanese Society for Clinical Anesthesia’s journal documents the achievement. It belongs in a global history of anaesthesia, while its preparation and setting should not be treated as equivalent to today’s standardised medicines, monitoring or consent practices. [Japanese Society for Clinical Anesthesia journal: Hanaoka’s 1804 operation and historical evidence](https://www.jstage.jst.go.jp/article/jjsca/25/5/25_5_427/_article/-char/en)",
+      "In Jefferson, Georgia, Crawford Long used ether during surgery on March 30, 1842. His account was published later, in 1849, after the Boston demonstration had made ether internationally prominent. The College of Anaesthesiologists of Ireland describes how this delayed publication helped complicate the dispute over who deserved recognition. Discovery, documentation and widespread adoption were different events. [College of Anaesthesiologists of Ireland: Crawford Long and the priority dispute](https://www.anaesthesia.ie/college/history/crawford-williamson-long/) [Wood Library-Museum of Anesthesiology: historical timeline](https://www.woodlibrarymuseum.org/history-of-anesthesia/)",
+      "### Why there is no simple lone-inventor answer",
+      "Horace Wells investigated nitrous oxide for dentistry after undergoing an extraction in 1844. His public demonstration in 1845 did not persuade its audience. Morton, Wells, Long and others became part of a bitter priority debate. A responsible history distinguishes the agent used, the procedure, the available evidence and the impact of an announcement rather than declaring one person the inventor of all pain control. [Wood Library-Museum of Anesthesiology: historical timeline](https://www.woodlibrarymuseum.org/history-of-anesthesia/) [College of Anaesthesiologists of Ireland: Crawford Long and the priority dispute](https://www.anaesthesia.ie/college/history/crawford-williamson-long/)",
+      "## What happened at the Ether Dome",
+      "The October 16 demonstration became a public milestone, but accounts of the first patient’s experience differ. The hospital museum’s modern retelling describes a scraping sensation without pain. Bigelow’s contemporary report instead records pain that was reduced but still considerable in that case, followed by a more successful administration the next day. The original account prevents the anniversary story from becoming a claim of perfectly painless modern anaesthesia on the first attempt. [Massachusetts General Hospital Russell Museum: the Ether Dome](https://www.russellmuseum.org/the-ether-dome/) [Henry Jacob Bigelow, November 18, 1846: contemporary report, digitised reprint](https://www.woodlibrarymuseum.org/wp-content/uploads/rare-books/S_ADQJ.pdf)",
+      "The event is conventionally celebrated as the first successful public demonstration of ether anaesthesia for surgery. That qualified description matters. It recognises its extraordinary influence without erasing Long’s earlier ether use or Hanaoka’s different approach. Nor does it establish that the earliest administrations met modern definitions of adequate general anaesthesia in every respect. [Massachusetts General Hospital Russell Museum: the Ether Dome](https://www.russellmuseum.org/the-ether-dome/) [Wood Library-Museum of Anesthesiology: historical timeline](https://www.woodlibrarymuseum.org/history-of-anesthesia/) [Japanese Society for Clinical Anesthesia journal: Hanaoka’s 1804 operation and historical evidence](https://www.jstage.jst.go.jp/article/jjsca/25/5/25_5_427/_article/-char/en) [College of Anaesthesiologists of Ireland: Crawford Long and the priority dispute](https://www.anaesthesia.ie/college/history/crawford-williamson-long/)",
+      "## Publication helped turn a demonstration into a practice",
+      "Henry Jacob Bigelow’s report, published in the Boston Medical and Surgical Journal on November 18, 1846, gave the development a contemporary medical record. Reporting mattered because other practitioners needed more than an astonishing story. An intervention had to be described, attempted elsewhere, questioned and refined before it could become a reproducible part of care. [Henry Jacob Bigelow, November 18, 1846: contemporary report, digitised reprint](https://www.woodlibrarymuseum.org/wp-content/uploads/rare-books/S_ADQJ.pdf)",
+      "### Success did not mean the science was finished",
+      "The early evidence was not a modern randomised trial, and historical descriptions of consciousness or discomfort cannot simply be converted into present-day safety measures. The achievement was the practical demonstration of a powerful possibility. Understanding drug effects, measuring risk and developing a dependable system of care took much longer. [Henry Jacob Bigelow, November 18, 1846: contemporary report, digitised reprint](https://www.woodlibrarymuseum.org/wp-content/uploads/rare-books/S_ADQJ.pdf) [NIH National Institute of General Medical Sciences: anaesthesia and current science](https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia)",
+      "## Beyond ether: different ways to prevent pain",
+      "In 1847, James Young Simpson introduced chloroform into his practice. Later breakthroughs included Carl Koller’s work with local anaesthesia for eye procedures in 1884 and August Bier’s spinal anaesthesia in 1898. These developments widened the possibilities: pain control did not always require rendering the whole person unconscious. [Wood Library-Museum of Anesthesiology: historical timeline](https://www.woodlibrarymuseum.org/history-of-anesthesia/)",
+      "Modern local anaesthesia affects a limited area; regional techniques affect a larger region, such as an arm or the lower body. General anaesthesia involves loss of consciousness. Sedation has different depths and may be combined with local or regional pain relief. These are related clinical approaches, not interchangeable names for the same experience. [NIH National Institute of General Medical Sciences: anaesthesia and current science](https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia)",
+      "## What anaesthetic medicines do",
+      "Anaesthesia acts on the nervous system. Local and regional techniques interrupt the transmission of sensation from particular areas. General anaesthetics change activity and communication in the brain, producing a controlled, reversible state that differs from ordinary sleep. Different medicines contribute different effects, and researchers continue to investigate how those effects emerge. [NIH National Institute of General Medical Sciences: anaesthesia and current science](https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia)",
+      "The distinction between unconsciousness, pain relief, memory and movement is important. Modern care may combine medicines and techniques to achieve the effects a particular procedure requires. Describing everything as simply putting a patient to sleep hides the clinical work of choosing, maintaining and reversing those effects safely. [NIH National Institute of General Medical Sciences: anaesthesia and current science](https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia)",
+      "### Being awake does not necessarily mean being without anaesthesia",
+      "A person having a regional technique may remain conscious while the operative area is numb. That is different from an unintended return of awareness during a planned general anaesthetic. The intended experience depends on the procedure and the agreed clinical plan; awareness of surroundings is not, by itself, evidence that a local or regional technique has failed. [NIH National Institute of General Medical Sciences: anaesthesia and current science](https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia)",
+      "## Safety became a system, not just a substance",
+      "The American Society of Anesthesiologists adopted its first basic monitoring standards in 1986. Its current standards require qualified anaesthesia personnel to be present and the patient’s oxygenation, ventilation, circulation and temperature to be evaluated throughout anaesthesia. Equipment helps detect changes, but it does not replace the person responsible for interpreting and responding to them. [Wood Library-Museum of Anesthesiology: historical timeline](https://www.woodlibrarymuseum.org/history-of-anesthesia/) [American Society of Anesthesiologists: standards for basic anaesthetic monitoring](https://www.asahq.org/standards-and-practice-parameters/standards-for-basic-anesthetic-monitoring)",
+      "Pre-procedure assessment, an appropriate technique, continuous observation and recovery care form a wider clinical process. Modern anaesthesia can still involve complications, and risk varies with health, the operation and other factors. A universal mortality number would obscure those differences. The historically important change is the development of organised care around the medicine, not a promise of zero risk. [NIH National Institute of General Medical Sciences: anaesthesia and current science](https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia) [American Society of Anesthesiologists: standards for basic anaesthetic monitoring](https://www.asahq.org/standards-and-practice-parameters/standards-for-basic-anesthetic-monitoring)",
+      "## Anaesthesia did not solve every surgical danger",
+      "Preventing pain did not by itself prevent infection or control blood loss. Joseph Lister’s 1867 work on antiseptic surgery addressed another major problem: wound contamination and its consequences. Anaesthesia and antisepsis belong to connected but distinct histories. One made more procedures tolerable; the other helped make the surgical wound safer. [Joseph Lister: On the Antiseptic Principle in the Practice of Surgery, reprint of the 1867 paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC2895849/)",
+      "NIGMS points to cancer operations, organ transplantation and open-heart surgery among procedures enabled by advances in anaesthesia. Their development also depended on wider medical progress. The transformation was cumulative: time, technical precision, physiological support and infection prevention became part of an increasingly capable surgical environment. [NIH National Institute of General Medical Sciences: anaesthesia and current science](https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia) [Joseph Lister: On the Antiseptic Principle in the Practice of Surgery, reprint of the 1867 paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC2895849/)",
+      "The enduring achievement is therefore larger than one dramatic afternoon. Anaesthesia changed what medicine could ask a patient to endure, while its later history changed what patients could reasonably expect from care. Remembering both the breakthrough and the unfinished work gives the story its human importance. [Massachusetts General Hospital Russell Museum: the Ether Dome](https://www.russellmuseum.org/the-ether-dome/) [NIH National Institute of General Medical Sciences: anaesthesia and current science](https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia)"
+    ],
+    "references": [
+      {
+        "name": "Massachusetts General Hospital Russell Museum: the Ether Dome",
+        "url": "https://www.russellmuseum.org/the-ether-dome/"
+      },
+      {
+        "name": "Wood Library-Museum of Anesthesiology: historical timeline",
+        "url": "https://www.woodlibrarymuseum.org/history-of-anesthesia/"
+      },
+      {
+        "name": "Henry Jacob Bigelow, November 18, 1846: contemporary report, digitised reprint",
+        "url": "https://www.woodlibrarymuseum.org/wp-content/uploads/rare-books/S_ADQJ.pdf"
+      },
+      {
+        "name": "Japanese Society for Clinical Anesthesia journal: Hanaoka’s 1804 operation and historical evidence",
+        "url": "https://www.jstage.jst.go.jp/article/jjsca/25/5/25_5_427/_article/-char/en"
+      },
+      {
+        "name": "College of Anaesthesiologists of Ireland: Crawford Long and the priority dispute",
+        "url": "https://www.anaesthesia.ie/college/history/crawford-williamson-long/"
+      },
+      {
+        "name": "NIH National Institute of General Medical Sciences: anaesthesia and current science",
+        "url": "https://www.nigms.nih.gov/education/fact-sheets/Pages/anesthesia"
+      },
+      {
+        "name": "American Society of Anesthesiologists: standards for basic anaesthetic monitoring",
+        "url": "https://www.asahq.org/standards-and-practice-parameters/standards-for-basic-anesthetic-monitoring"
+      },
+      {
+        "name": "Joseph Lister: On the Antiseptic Principle in the Practice of Surgery, reprint of the 1867 paper",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2895849/"
+      }
+    ],
+    "relatedSlugs": [
+      "human-brain-most-complex-organ",
+      "history-eyeglasses-spectacles-clear-vision",
+      "louis-braille-six-dots-reading-history"
+    ],
+    "faq": [
+      {
+        "question": "Who invented anaesthesia?",
+        "answer": "There is no single inventor of every form. Hanaoka, Long, Wells, Morton and others made different contributions. Morton’s October 16, 1846 ether demonstration was pivotal in international adoption."
+      },
+      {
+        "question": "Was the 1846 Boston demonstration the first use of ether in surgery?",
+        "answer": "No. Crawford Long used ether in surgery in Georgia in 1842. The Boston event is celebrated for its successful public demonstration and influence."
+      },
+      {
+        "question": "Is general anaesthesia ordinary sleep?",
+        "answer": "No. It is a controlled, reversible drug-induced state. Local and regional anaesthesia can prevent pain without requiring unconsciousness."
+      },
+      {
+        "question": "Did anaesthesia make surgery completely safe?",
+        "answer": "No. Infection, bleeding and other risks required separate advances. Assessment, qualified personnel, monitoring and recovery care remain essential."
+      }
+    ],
+    "readingTime": "8 min read"
+  },
+  {
+    "id": "657",
+    "slug": "voyager-1-one-light-day-earth-distance",
+    "title": "Voyager 1: Beyond One Light-Day From Earth",
+    "seoTitle": "Voyager 1’s One-Light-Day Milestone: Distance and Status",
+    "seoTitleAbsolute": true,
+    "metaDescription": "NASA confirmed Voyager 1 crossed one light-day on November 18, 2026. Its current distance snapshot, signal delay, interstellar journey and data issue explained.",
+    "excerpt": "NASA confirmed Voyager 1 crossed one light-day on November 18, 2026. Its current distance snapshot, signal delay, interstellar journey and data issue explained.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-11-29",
+    "lastUpdated": "2026-11-29",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/voyager-1-one-light-day-earth-distance.jpg",
+    "coverAlt": "AI editorial illustration of Voyager 1 in space with a small imagined Earth in the background",
+    "headlineHighlights": {
+      "red": "Voyager 1",
+      "gold": "One Light-Day"
+    },
+    "tags": [
+      "Voyager 1",
+      "NASA",
+      "Interstellar space"
+    ],
+    "content": [
+      "Voyager 1 is already more than one light-day from Earth. NASA confirms that the spacecraft crossed the milestone on November 18, 2026, at about 10:16 UTC, when its separation from Earth reached approximately 25.902 billion kilometres, or 16.094 billion miles. The threshold is a distance, not a claim that the spacecraft has travelled at the speed of light. [NASA, November 19, 2026: confirmation of Voyager 1’s one-light-day milestone](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [NASA Science: Voyager position tracker and distance definitions](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)",
+      "For a dated snapshot, NASA’s official position feed places the probe at approximately 25.925 billion kilometres, or 16.109 billion miles, from Earth at 20:00 UTC on November 29, 2026. PRESDA calculated that rounded value by interpolating the two surrounding NASA Eyes position samples. It is an ephemeris-based estimate, not a new direct measurement of the spacecraft’s health or an odometer of its entire route. [NASA Eyes: official Voyager 1 position samples, retrieved November 29, 2026](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)",
+      "## What a light-day actually measures",
+      "A light-day is the distance light travels in a vacuum in 24 hours. Using 299,792.458 kilometres per second gives about 25.902 billion kilometres. A light-year uses a year instead of a day and is vastly larger. Voyager 1 has crossed one light-day, not one light-year, and has taken more than 49 years to reach that separation from Earth. [NASA Science: what is a light-day?](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [NASA, November 19, 2026: confirmation of Voyager 1’s one-light-day milestone](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)",
+      "[[VISION29_657]]",
+      "The milestone is powerful because it puts distance into a familiar unit of waiting. A radio transmission takes about a day to cross the gap. Even an immediate response would need about another day to return. Real operations can involve additional processing and scheduling, so roughly two days is a signal-travel explanation, not a guaranteed turnaround time for every command. [NASA Science: what is a light-day?](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/)",
+      "## Current distance needs a reference point and a date",
+      "Distance from Earth is different from distance from the Sun, and neither is the same as the accumulated length of the flight path. Earth also moves around the Sun. Its orbital motion changes the separation and helps explain why an Earth-distance counter does not increase at a simple, unchanging rate based only on the probe’s speed away from the Sun. [NASA Science: Voyager position tracker and distance definitions](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [NASA Science: Voyager frequently asked questions](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)",
+      "The November 29 snapshot corresponds to about 173.3 astronomical units from Earth. An astronomical unit is approximately the average Earth-Sun distance. The figure is deliberately rounded, because the spacecraft and Earth keep moving. Readers seeking a later value should consult NASA’s tracker rather than treating any article’s time-stamped number as a live display. [NASA Science: Voyager position tracker and distance definitions](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [NASA Eyes: official Voyager 1 position samples, retrieved November 29, 2026](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)",
+      "### How this snapshot was checked",
+      "NASA’s public position service supplies paired time-stamped entries with separate Earth and Sun distances. The value above uses the Earth-distance entries around 20:00 UTC and the interpolation approach used by NASA’s public counter. The downloaded samples and calculation are retained with this article’s verification record. The fixed timestamp makes the estimate reproducible without implying metre-level editorial precision. [NASA Science: Voyager position tracker and distance definitions](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [NASA Eyes: official Voyager 1 position samples, retrieved November 29, 2026](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)",
+      "## A spacecraft launched for the giant planets",
+      "Voyager 1 launched on September 5, 1977, after Voyager 2 had already departed. The numbering does not describe launch order. Voyager 1 followed a faster route and overtook its twin later that year. Its main planetary encounters were Jupiter on March 5, 1979 and Saturn on November 12, 1980. [NASA Science: Voyager 1 mission history](https://science.nasa.gov/mission/voyager/voyager-1/) [NASA Science: Voyager mission timeline](https://science.nasa.gov/mission/voyager/timeline/)",
+      "The images and measurements changed understanding of the giant planets and their moons. Voyager 1’s close encounter with Titan helped shape the trajectory that carried it away from the planetary tour. Voyager 2, not Voyager 1, subsequently visited Uranus and Neptune. Their shared mission name should not blur the distinct journeys. [NASA Science: Voyager 1 mission history](https://science.nasa.gov/mission/voyager/voyager-1/) [NASA Science: Voyager frequently asked questions](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)",
+      "## From the Pale Blue Dot to interstellar space",
+      "On February 14, 1990, Voyager 1 looked back for the image of Earth known as the Pale Blue Dot. The photograph belongs to an earlier phase of the mission, not to the light-day crossing. The supplied hero illustration is likewise not a new photograph taken by another spacecraft beside Voyager 1, nor a view of Earth at a realistic scale. [NASA Science: Voyager mission timeline](https://science.nasa.gov/mission/voyager/timeline/) [NASA Science: Voyager frequently asked questions](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)",
+      "Voyager 1 crossed the heliopause on August 25, 2012. This is the boundary of the heliosphere, the region dominated by the solar wind and its magnetic environment. NASA announced the confirmation in 2013. The crossing date and the date on which researchers established what had happened are different milestones. [NASA Science: Voyager 1 mission history](https://science.nasa.gov/mission/voyager/voyager-1/) [NASA Science: Voyager mission timeline](https://science.nasa.gov/mission/voyager/timeline/)",
+      "### Interstellar does not mean beyond every part of the Solar System",
+      "The term interstellar space here refers to the environment outside the heliopause. It does not mean Voyager 1 has travelled beyond the distant Oort Cloud or ceased to experience the Sun’s gravity. NASA’s FAQ explains that the Solar System’s boundaries depend on what is being described. A single dramatic phrase should not erase that distinction. [NASA Science: Voyager frequently asked questions](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)",
+      "## What NASA confirmed, and what remained uncertain",
+      "The light-day anniversary arrived alongside an operational problem. NASA’s November 19 release states that the team had received no science or engineering data since November 14, although a radio carrier signal was still arriving. Engineers used the carrier and trajectory calculations to confirm the distance milestone. Receiving a signal was therefore not equivalent to restoring the full science data stream. [NASA, November 19, 2026: confirmation of Voyager 1’s one-light-day milestone](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [NASA Voyager team, November 18, 2026: science and engineering data issue](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)",
+      "The team’s November 18 update described the investigation after a Deep Space Network antenna in Canberra detected the carrier without the expected data. The November 19 release remains the latest detailed status announcement located in the primary sources checked for this article on November 29. It does not establish a subsequent recovery, and no restoration date is assumed here. [NASA Voyager team, November 18, 2026: science and engineering data issue](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [NASA, November 19, 2026: confirmation of Voyager 1’s one-light-day milestone](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)",
+      "### A distance record is not a certificate of full operation",
+      "NASA’s general mission pages describe Voyager’s long-term scientific role, while dated engineering updates report particular interruptions. Both types of source are useful, but a broad description of an active mission should not override a more specific report of missing data. The milestone and the unresolved issue can be reported together without calling the spacecraft either completely silent or fully restored. [NASA, November 19, 2026: confirmation of Voyager 1’s one-light-day milestone](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [NASA Science: Voyager 1 mission history](https://science.nasa.gov/mission/voyager/voyager-1/) [NASA Voyager team, November 18, 2026: science and engineering data issue](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)",
+      "## How a 1977 machine keeps communicating",
+      "Voyager communicates by radio through NASA’s Deep Space Network. At this distance, engineers must account for both the weakness of the received signal and its travel time. The familiar idea of instantly checking whether a command worked does not apply. Operations require planning around a delay that has grown from minutes during the planetary era to about a day each way. [NASA Science: what is a light-day?](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [NASA Science: Voyager frequently asked questions](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)",
+      "Electrical power comes from radioisotope thermoelectric generators, which convert heat from radioactive decay into electricity. They are not solar panels or nuclear rocket engines. Power declines with time, and the mission team has conserved energy by managing equipment and instruments. A distant spacecraft can keep moving even when its ability to operate instruments or communicate eventually ends. [NASA Science: Voyager frequently asked questions](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)",
+      "## Why the journey still matters",
+      "The scientific importance of Voyager is not only that it is far away. The probes have sampled environments that no later spacecraft has yet reached, helping researchers investigate how the Sun’s influence meets interstellar material. Those measurements, and the difficulty of obtaining them, give a numerical distance record its wider meaning. [NASA, November 19, 2026: confirmation of Voyager 1’s one-light-day milestone](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [NASA Science: Voyager 1 mission history](https://science.nasa.gov/mission/voyager/voyager-1/)",
+      "Both probes also carry Golden Records containing sounds and images from Earth. That cultural project is separate from the radio system used to communicate with mission controllers. The records are physical messages for a hypothetical future finder, not a transmitter that is broadcasting music across interstellar space. [NASA, November 19, 2026: confirmation of Voyager 1’s one-light-day milestone](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [NASA Science: Voyager frequently asked questions](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)",
+      "## The achievement behind the long wait",
+      "The accurate headline is no longer that Voyager 1 is approaching one light-day. NASA has confirmed the crossing, and its position data put the probe slightly farther away in the dated November 29 snapshot. The numbers will change; the communication limit they describe will remain central to the rest of the mission. [NASA, November 19, 2026: confirmation of Voyager 1’s one-light-day milestone](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [NASA Eyes: official Voyager 1 position samples, retrieved November 29, 2026](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)",
+      "Voyager’s endurance is also the work of people on Earth. Maintaining a decades-old system, interpreting delayed signals and reporting uncertainty honestly are as much part of this achievement as the original launch. One light-day captures both a physical distance and the patience required to keep learning across it. [NASA, November 19, 2026: confirmation of Voyager 1’s one-light-day milestone](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [NASA Voyager team, November 18, 2026: science and engineering data issue](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+    ],
+    "references": [
+      {
+        "name": "NASA, November 19, 2026: confirmation of Voyager 1’s one-light-day milestone",
+        "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+      },
+      {
+        "name": "NASA Science: Voyager position tracker and distance definitions",
+        "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
+      },
+      {
+        "name": "NASA Eyes: official Voyager 1 position samples, retrieved November 29, 2026",
+        "url": "https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json"
+      },
+      {
+        "name": "NASA Science: what is a light-day?",
+        "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/"
+      },
+      {
+        "name": "NASA Science: Voyager 1 mission history",
+        "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+      },
+      {
+        "name": "NASA Science: Voyager mission timeline",
+        "url": "https://science.nasa.gov/mission/voyager/timeline/"
+      },
+      {
+        "name": "NASA Science: Voyager frequently asked questions",
+        "url": "https://science.nasa.gov/mission/voyager/frequently-asked-questions/"
+      },
+      {
+        "name": "NASA Voyager team, November 18, 2026: science and engineering data issue",
+        "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/"
+      }
+    ],
+    "relatedSlugs": [
+      "voyager-golden-record-message-humanity-space",
+      "our-solar-system-sun-eight-planets-beyond",
+      "asterix-satellite-france-november-26-1965"
+    ],
+    "faq": [
+      {
+        "question": "Has Voyager 1 reached one light-day from Earth?",
+        "answer": "Yes. NASA confirms the crossing on November 18, 2026 at about 10:16 UTC. It was the first human-made object to reach that separation from Earth."
+      },
+      {
+        "question": "How far away is Voyager 1 now?",
+        "answer": "The dated snapshot for November 29, 2026 at 20:00 UTC is about 25.925 billion kilometres, or 16.109 billion miles, from Earth, calculated from NASA Eyes position samples. Consult NASA’s tracker for later values."
+      },
+      {
+        "question": "Does a reply take two days?",
+        "answer": "Approximately. Radio travel takes about a day each way at this distance. Processing and scheduling can add time, so two days is not a guaranteed operational response."
+      },
+      {
+        "question": "Was Voyager 1 sending full science data at the milestone?",
+        "answer": "NASA’s November 19 release reported a carrier signal but no science or engineering data since November 14. The distance confirmation did not itself establish a restoration of those data."
+      }
+    ],
+    "readingTime": "9 min read"
+  },
+  {
+    "id": "658",
+    "slug": "vitiligo-skin-pigment-loss-science",
+    "title": "Vitiligo: Why Skin Loses Its Colour",
+    "seoTitle": "Vitiligo Explained: Pigment Loss, Causes and Treatment",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How vitiligo affects pigment-producing cells, why it is not contagious and what current treatments can achieve, including verified US approvals in 2026.",
+    "excerpt": "How vitiligo affects pigment-producing cells, why it is not contagious and what current treatments can achieve, including verified US approvals in 2026.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-11-29",
+    "lastUpdated": "2026-11-29",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/vitiligo-skin-pigment-loss-science.jpg",
+    "coverAlt": "AI editorial portrait of an imagined woman with patches of skin depigmentation",
+    "headlineHighlights": {
+      "red": "Vitiligo",
+      "gold": "Loses Its Colour"
+    },
+    "tags": [
+      "Vitiligo",
+      "Melanocytes",
+      "Dermatology"
+    ],
+    "content": [
+      "Vitiligo causes patches of skin to lose pigment because melanocytes, the cells that produce melanin, are lost or damaged. It is a chronic condition with an important autoimmune component, especially in its common nonsegmental form. It is not contagious, does not reflect poor hygiene and can affect people of every skin tone. [NIH NIAMS: vitiligo, symptoms and causes](https://www.niams.nih.gov/health-topics/vitiligo) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "The visible change can be dramatic, but its meaning cannot be read from a photograph. Some patches remain stable, others expand, and hair in affected areas may also turn white. Understanding vitiligo means looking beyond appearance to its biology, its variable course and the choices of the person living with it. [NIH NIAMS: vitiligo, symptoms and causes](https://www.niams.nih.gov/health-topics/vitiligo) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "## What happens to the cells that make colour?",
+      "Melanocytes produce melanin, a pigment that contributes to skin colour and helps protect against ultraviolet radiation. In vitiligo, immune activity can target these cells. When pigment production is lost in an area, the skin becomes much lighter, white or sometimes pale pink. The contrast can be more noticeable against darker surrounding skin, but the condition is not confined to darker skin. [NIH NIAMS: vitiligo, symptoms and causes](https://www.niams.nih.gov/health-topics/vitiligo) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "[[VISION29_658]]",
+      "The immune system normally helps defend against infection. In an autoimmune process, it mistakenly targets the body’s own tissues. This explanation separates vitiligo from an infection that can be transmitted to someone else. A person cannot catch it through touching, sharing a meal or being close to someone with depigmented skin. [NIH NIAMS: vitiligo, symptoms and causes](https://www.niams.nih.gov/health-topics/vitiligo) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "## Why does vitiligo develop?",
+      "There is no single explanation for every person. Genetics contributes to susceptibility, but having a family member with vitiligo does not make the condition inevitable. NIAMS describes research into how genes and family history interact with other factors. The British Association of Dermatologists likewise cautions that a parent with vitiligo does not necessarily pass it to a child. [NIH NIAMS: vitiligo, symptoms and causes](https://www.niams.nih.gov/health-topics/vitiligo) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "Skin injury, rubbing or sunburn may precede new patches in some people. Such observations do not establish that one event explains every case, or that a person caused their own condition. Claims that a particular food combination causes vitiligo, or that a universal diet can reverse it, go beyond the evidence presented in current dermatology guidance. [NIH NIAMS: vitiligo, symptoms and causes](https://www.niams.nih.gov/health-topics/vitiligo) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "### How common is it?",
+      "The British Association of Dermatologists’ 2026 patient information estimates that vitiligo affects about one in 100 people worldwide. This is an approximate population estimate, not a precise census or a prediction for any individual. The condition can begin at any age, although it often starts before age 20. [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "## Two main patterns, different courses",
+      "Nonsegmental vitiligo is the most common form and often produces patches on both sides of the body. Segmental vitiligo tends to involve one side or segment and can follow a different course. NIAMS notes that the latter often begins early, progresses for several months and then stabilises, but an individual’s future cannot be read from a subtype label alone. [NIH NIAMS: vitiligo, symptoms and causes](https://www.niams.nih.gov/health-topics/vitiligo) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "The condition can affect more than the skin on the face or hands. Hair and mucous membranes may also lose pigment. Some people have a few small patches; others have more extensive changes. A description of one person’s experience should not become a template for everyone with vitiligo. [NIH NIAMS: vitiligo, symptoms and causes](https://www.niams.nih.gov/health-topics/vitiligo)",
+      "## Diagnosis is more than recognising a white patch",
+      "A clinician usually assesses the pattern, the history and the skin itself. A Wood’s lamp can make depigmented areas easier to distinguish. Sometimes further examination or a skin biopsy is appropriate. Not every pale patch is vitiligo, and an image shared online cannot provide the same information as a clinical assessment. [NIH NIAMS: diagnosis, treatment and living with vitiligo](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "Blood tests do not provide a single diagnostic answer for vitiligo. They may be used to investigate associated conditions when appropriate. Thyroid disease and some other autoimmune conditions occur more often in people with vitiligo, but that association does not mean everyone affected has another disease. Evaluation should follow the person’s history and findings. [NIH NIAMS: vitiligo, symptoms and causes](https://www.niams.nih.gov/health-topics/vitiligo) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "### A visible condition can have an invisible impact",
+      "Some people experience distress, unwanted attention or discrimination; others feel comfortable with their appearance. Neither response should be assumed. NIAMS recognises possible effects on self-image and mental health, and includes psychological support among ways of living with the condition. Taking those effects seriously does not mean treating a person’s skin colour as a measure of their worth. [NIH NIAMS: diagnosis, treatment and living with vitiligo](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take)",
+      "## What treatment can realistically achieve",
+      "Treatment may aim to slow further pigment loss, help pigment return or address the person’s concerns. Options include topical medicines, supervised light treatment and, for selected stable cases, surgical approaches. Responses vary by person and body site, can take time and may not be permanent. There is no guaranteed lasting cure for every form of vitiligo. [NIH NIAMS: diagnosis, treatment and living with vitiligo](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "Choosing treatment, combining approaches or deciding not to pursue repigmentation are individual decisions made with a clinician. Sun protection remains important because depigmented areas can burn more easily. Clinical phototherapy uses controlled exposure under a treatment plan; it is not a recommendation to seek a tan or copy a light-treatment schedule without assessment. [NIH NIAMS: diagnosis, treatment and living with vitiligo](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "## Ruxolitinib cream: what the evidence shows",
+      "In July 2022, the US FDA approved ruxolitinib cream for nonsegmental vitiligo in adults and children aged 12 and older. The approved topical use is limited to affected areas covering up to 10% of body surface. This is a specific indication and formulation, not approval for every drug in the JAK inhibitor family or every type of vitiligo. [US FDA: ruxolitinib cream, approved indication and trial results](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older)",
+      "In the two pivotal trials, the FDA reports that about 30% of treated participants reached at least a 75% improvement in the facial Vitiligo Area Scoring Index at 24 weeks, compared with about 10% using the comparison cream. That does not mean 75% of all patients were cured or that 75% of their whole body regained colour. [US FDA: ruxolitinib cream, approved indication and trial results](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older) [Rosmarin and colleagues, 2022: two phase 3 ruxolitinib cream trials](https://doi.org/10.1056/NEJMoa2118828)",
+      "### The measurement has limits",
+      "The facial index measures changes in facial vitiligo against a baseline. It is not a universal measure of treatment satisfaction, whole-body response or permanent recovery. The trials involved selected participants and a defined follow-up period. Their results support a clinical option, while leaving room for people who improve differently or do not reach that endpoint. [Rosmarin and colleagues, 2022: two phase 3 ruxolitinib cream trials](https://doi.org/10.1056/NEJMoa2118828)",
+      "## A November 2026 approval changes the treatment picture",
+      "On November 23, 2026, the FDA approved an indication for oral upadacitinib for nonsegmental vitiligo in adults and paediatric patients aged 12 and older. The agency’s approval letter is the primary record, so an account that still describes every oral option as merely experimental would now be outdated in the United States. Other jurisdictions and individual eligibility must be checked separately. [US FDA, November 23, 2026: upadacitinib vitiligo indication and safety-label approval](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)",
+      "Approval does not make a medicine suitable for everyone. The same FDA letter required safety-label revisions concerning cerebral venous thrombosis, a blood clot affecting veins that drain the brain. The appropriate clinical discussion considers benefits, serious risks, other conditions and the product’s current prescribing information. A general science article cannot select a treatment for a particular reader. [US FDA, November 23, 2026: upadacitinib vitiligo indication and safety-label approval](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)",
+      "## Promising research is not the same as an approved therapy",
+      "In November 2026, Nature Medicine published phase 3 STOP-V results for oral povorcitinib in nonsegmental vitiligo. Such trials are part of testing efficacy and safety in defined groups. They do not, by themselves, grant a medicine a licence. Incyte’s medical information still identifies povorcitinib as investigational in the material checked for this article. [Nature Medicine, November 2026: phase 3 STOP-V studies of povorcitinib](https://www.nature.com/articles/s41591-026-04739-2) [Incyte Medical Information: povorcitinib remains an investigational oral JAK1 inhibitor](https://www.incytemi.com/node/141)",
+      "Ruxolitinib cream, oral upadacitinib and investigational povorcitinib should therefore not be presented as interchangeable. They differ in formulation, evidence and regulatory status. Percentages from separate studies also cannot establish which works best for an individual without a suitable direct comparison and clinical context. [US FDA: ruxolitinib cream, approved indication and trial results](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older) [US FDA, November 23, 2026: upadacitinib vitiligo indication and safety-label approval](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf) [Nature Medicine, November 2026: phase 3 STOP-V studies of povorcitinib](https://www.nature.com/articles/s41591-026-04739-2)",
+      "## Living well without a promise of perfect uniformity",
+      "The biology of vitiligo explains why pigment disappears; it does not dictate how a person must feel or look. Reliable information can help people recognise changes, seek an accurate diagnosis and discuss realistic choices. It can also correct the social myth that someone’s skin is infectious or unclean. [NIH NIAMS: diagnosis, treatment and living with vitiligo](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [British Association of Dermatologists: vitiligo patient information, April 2026](https://www.skinhealthinfo.org.uk/condition/vitiligo/)",
+      "The most useful message combines scientific progress with honesty. Treatments have expanded, including a recent systemic approval, but individual outcomes remain variable. Good care protects health, respects preferences and offers support without turning the hope of repigmentation into a guarantee. [NIH NIAMS: diagnosis, treatment and living with vitiligo](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [US FDA, November 23, 2026: upadacitinib vitiligo indication and safety-label approval](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)"
+    ],
+    "references": [
+      {
+        "name": "NIH NIAMS: vitiligo, symptoms and causes",
+        "url": "https://www.niams.nih.gov/health-topics/vitiligo"
+      },
+      {
+        "name": "NIH NIAMS: diagnosis, treatment and living with vitiligo",
+        "url": "https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take"
+      },
+      {
+        "name": "British Association of Dermatologists: vitiligo patient information, April 2026",
+        "url": "https://www.skinhealthinfo.org.uk/condition/vitiligo/"
+      },
+      {
+        "name": "US FDA: ruxolitinib cream, approved indication and trial results",
+        "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older"
+      },
+      {
+        "name": "Rosmarin and colleagues, 2022: two phase 3 ruxolitinib cream trials",
+        "url": "https://doi.org/10.1056/NEJMoa2118828"
+      },
+      {
+        "name": "US FDA, November 23, 2026: upadacitinib vitiligo indication and safety-label approval",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf"
+      },
+      {
+        "name": "Nature Medicine, November 2026: phase 3 STOP-V studies of povorcitinib",
+        "url": "https://www.nature.com/articles/s41591-026-04739-2"
+      },
+      {
+        "name": "Incyte Medical Information: povorcitinib remains an investigational oral JAK1 inhibitor",
+        "url": "https://www.incytemi.com/node/141"
+      }
+    ],
+    "relatedSlugs": [
+      "heterochromia-different-eye-colours-explained",
+      "xeroderma-pigmentosum-uv-protection",
+      "demodex-face-mites-science"
+    ],
+    "faq": [
+      {
+        "question": "Is vitiligo contagious?",
+        "answer": "No. Vitiligo is not an infection passed through touching, food or everyday contact. It involves loss of pigment-producing cells."
+      },
+      {
+        "question": "Does vitiligo only affect darker skin?",
+        "answer": "No. It affects people of all skin tones. The contrast between depigmented and surrounding skin can be more visible on darker skin."
+      },
+      {
+        "question": "Can vitiligo be cured?",
+        "answer": "There is no guaranteed permanent cure for everyone. Treatment can help control activity or restore pigment, but response, timing and durability vary."
+      },
+      {
+        "question": "Are all newer vitiligo medicines experimental?",
+        "answer": "No. US approvals include ruxolitinib cream and, from November 23, 2026, oral upadacitinib for nonsegmental vitiligo from age 12. Povorcitinib remains investigational in the checked information."
+      }
+    ],
+    "readingTime": "8 min read"
+  },
+  {
+    "id": "659",
+    "slug": "history-eyeglasses-spectacles-clear-vision",
+    "title": "The History of Eyeglasses: Seven Centuries of Vision",
+    "seoTitle": "The History of Eyeglasses: From Medieval Lenses to Today",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Who invented eyeglasses? Follow the evidence from medieval Italy to Franklin’s bifocals, changing frames and the continuing challenge of access to vision care.",
+    "excerpt": "Who invented eyeglasses? Follow the evidence from medieval Italy to Franklin’s bifocals, changing frames and the continuing challenge of access to vision care.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-29",
+    "lastUpdated": "2026-11-29",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/history-eyeglasses-spectacles-clear-vision.jpg",
+    "coverAlt": "AI editorial illustration of imagined historic spectacles, lenses and an illustrated book on a wooden desk",
+    "headlineHighlights": {
+      "red": "Eyeglasses",
+      "gold": "Seven Centuries"
+    },
+    "tags": [
+      "Eyeglasses",
+      "History of optics",
+      "Vision"
+    ],
+    "content": [
+      "The earliest wearable eyeglasses are generally traced to northern Italy in the late thirteenth century, but their inventor is unknown. Two lenses joined in front of the eyes became a small technology with a large consequence: people whose near vision had weakened could continue reading, writing and working with detail. The familiar modern frame took centuries more to develop. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles) [Europeana: early spectacle evidence, the 1306 sermon and the 1352 fresco](https://www.europeana.eu/en/stories/the-history-of-spectacles)",
+      "Imagine the problem rather than an invented inventor’s moment. A reader can still recognise a face across a room, yet the letters on a nearby page become difficult to focus. Spectacles offered a practical response to that loss of near vision. Their story connects optical knowledge with glassmaking, craft, trade and the everyday experience of getting older. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles) [World Health Organization, February 11, 2026: refractive errors and access to eyeglasses](https://www.who.int/news-room/questions-and-answers/item/blindness-and-vision-impairment-refractive-errors)",
+      "## Before spectacles, there were ways to magnify",
+      "Magnifying lenses and reading stones preceded wearable spectacles. A reading stone placed on a page could enlarge letters, but it was not a pair of lenses mounted before the eyes. The distinction matters when asking who invented glasses: knowing that curved transparent materials affect an image is different from creating a usable, wearable vision aid. [Europeana: early spectacle evidence, the 1306 sermon and the 1352 fresco](https://www.europeana.eu/en/stories/the-history-of-spectacles)",
+      "[[VISION29_659]]",
+      "The first spectacles did not emerge from a world without knowledge of optics. Yet a long background of optical learning does not identify one person as the maker of the first pair. The historical record supports an approximate place and period more confidently than a single name or exact day. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles) [Europeana: early spectacle evidence, the 1306 sermon and the 1352 fresco](https://www.europeana.eu/en/stories/the-history-of-spectacles)",
+      "## What the medieval evidence actually says",
+      "Europeana’s account places the first spectacles in the final decades of the thirteenth century, probably in the 1280s. It highlights a sermon delivered in 1306 by the Dominican preacher Giordano da Pisa, who described spectacle-making as an art discovered less than twenty years earlier. That is evidence of a recent technology, not a surviving patent or an exact invention date. [Europeana: early spectacle evidence, the 1306 sermon and the 1352 fresco](https://www.europeana.eu/en/stories/the-history-of-spectacles)",
+      "In a fresco painted by Tommaso da Modena in Treviso in 1352, Cardinal Hugh of Saint-Cher is shown wearing spectacles. The cardinal had died before spectacles were invented, so the painting is not proof that he personally used them. It records what the artist and audience recognised in the fourteenth century: spectacles could signify reading, learning and authority. [Europeana: early spectacle evidence, the 1306 sermon and the 1352 fresco](https://www.europeana.eu/en/stories/the-history-of-spectacles)",
+      "### Why a confident inventor’s name can mislead",
+      "The first maker’s anonymity is part of the evidence, not a gap that needs an attractive legend. Nor should Benjamin Franklin be credited with inventing eyeglasses as a whole. His surviving correspondence concerns a later solution for combining near and distance vision. Keeping those questions separate makes the history more interesting and more accurate. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles) [Library of Congress: Franklin’s design for bifocals, letter dated May 23, 1785](https://www.loc.gov/exhibits/franklin/franklin-scientist.html#obj36)",
+      "## Two lenses, a rivet and a hand to hold them",
+      "The British Optical Association Museum describes early rivet spectacles as two mounted lenses joined at their handles. They had no modern side arms. Wearers balanced or gripped them on the nose and often supported them with a hand. Optical usefulness therefore preceded the stable fit that contemporary users take for granted. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles)",
+      "These early examples used convex lenses to help with the loss of near focusing associated with age. They did not provide a universal remedy for every visual problem. Over time, lenses for both long and short sight became available, while craftspeople experimented with bridges, flexible materials and methods of keeping the frame in place. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles)",
+      "## Why lenses can make an image clearer",
+      "The eye needs to focus light on the retina. In a refractive error, the optical system does not bring the image into the required focus, and vision becomes blurred. An eyeglass lens changes the path of incoming light to improve that focus. [US National Eye Institute: refractive errors and correction](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors) [World Health Organization, February 11, 2026: refractive errors and access to eyeglasses](https://www.who.int/news-room/questions-and-answers/item/blindness-and-vision-impairment-refractive-errors)",
+      "Myopia makes distant objects harder to see clearly; hyperopia can make close work difficult; astigmatism affects image focus through irregular curvature; and presbyopia is the age-related difficulty of near focusing. The appropriate correction depends on the person’s eyes and task. One lens power cannot be assumed to suit every wearer or every form of blur. [US National Eye Institute: refractive errors and correction](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors) [World Health Organization, February 11, 2026: refractive errors and access to eyeglasses](https://www.who.int/news-room/questions-and-answers/item/blindness-and-vision-impairment-refractive-errors)",
+      "### Presbyopia is why reading belongs at the centre of this history",
+      "WHO describes presbyopia as an almost universal consequence of increasing age, typically becoming relevant after 40. This is not the same as saying that everyone over 40 has identical needs or that all blurred vision is normal ageing. It explains why the ability to keep small writing clear became such an enduring reason to develop spectacles. [World Health Organization, February 11, 2026: refractive errors and access to eyeglasses](https://www.who.int/news-room/questions-and-answers/item/blindness-and-vision-impairment-refractive-errors)",
+      "## Making glasses stay on the face",
+      "Early eighteenth-century temple spectacles changed how the device could be used. London optician Edward Scarlett is credited with developing a style retained by side arms. The first arms gripped the sides of the head rather than taking the familiar curved form behind the ears. Later designs added other ways to keep the frame secure. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles)",
+      "The nineteenth century still contained competing designs, including pince-nez, which gripped the nose with a spring clip. Comfort, stability, appearance and the risk of dropping the glasses were practical concerns, not decorative afterthoughts. A lens that worked optically still needed a frame a person could manage in daily life. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles)",
+      "## Franklin’s letter makes a later innovation tangible",
+      "The Library of Congress preserves Benjamin Franklin’s May 23, 1785 letter to George Whatley, including his bifocal design. Franklin described combining portions of lenses with different powers so he could look down for near work and through another part for distance. This is direct documentary evidence of the arrangement he used, rather than a reason to assign him every earlier optical invention. [Library of Congress: Franklin’s design for bifocals, letter dated May 23, 1785](https://www.loc.gov/exhibits/franklin/franklin-scientist.html#obj36) [Library of Congress: transcript of Franklin’s letter to George Whatley](https://www.loc.gov/exhibits/franklin/bf-trans36.html)",
+      "His example was social as well as technical. At dinner in France, he could see his food and the faces of people speaking around him; their expressions helped him understand the conversation. The usefulness of a vision aid was not confined to reading a book. It also shaped participation in ordinary exchanges. [Library of Congress: Franklin’s design for bifocals, letter dated May 23, 1785](https://www.loc.gov/exhibits/franklin/franklin-scientist.html#obj36) [Library of Congress: transcript of Franklin’s letter to George Whatley](https://www.loc.gov/exhibits/franklin/bf-trans36.html)",
+      "### A dated letter is not necessarily the first day of an invention",
+      "The surviving document establishes what Franklin described in 1785. It does not, by itself, prove that no one had ever combined lens powers before, or that he first made the arrangement on the day he wrote. A careful timeline distinguishes the date of a primary source from a more ambitious claim about universal priority. [Library of Congress: Franklin’s design for bifocals, letter dated May 23, 1785](https://www.loc.gov/exhibits/franklin/franklin-scientist.html#obj36) [Library of Congress: transcript of Franklin’s letter to George Whatley](https://www.loc.gov/exhibits/franklin/bf-trans36.html)",
+      "## Ordinary wearers belong in the record too",
+      "Museum collections often preserve attractive or unusual objects, but the history of spectacles is also a history of common, inexpensive aids. Original research published by the Science Museum Group examines how anonymous everyday vision aids can widen the account beyond famous inventors and prestigious designs. Objects can reveal use, adaptation and choice even when their owners are unknown. [Science Museum Group Journal: original research on everyday vision aids and museum collections](https://journal.sciencemuseum.ac.uk/article/history-of-vision-aids/)",
+      "The College of Optometrists identifies mass provision and new materials as major twentieth-century developments. The introduction of Britain’s National Health Service in 1948 made free spectacles available to those who could benefit. Across the century, plastic frames and lenses expanded the variety, weight and appearance of glasses. These changes connected manufacturing and public access with personal style. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles)",
+      "## The invention is old; the access problem is not",
+      "In its February 11, 2026 guidance, WHO estimates that more than 800 million people have near vision impairment that could be addressed with reading glasses. It also says that two in three people in low-income countries with distance vision impairment from refractive error lack access to eyeglasses. The denominator is specific: this is not two thirds of every person in those countries. [World Health Organization, February 11, 2026: refractive errors and access to eyeglasses](https://www.who.int/news-room/questions-and-answers/item/blindness-and-vision-impairment-refractive-errors)",
+      "The health and social effects are equally concrete. Uncorrected refractive error can interfere with schooling, work and participation in later life. Appropriate glasses are a common, non-invasive intervention, but lenses alone are not the entire service. People need access to assessment, a suitable correction and a pair they can obtain and use. [US National Eye Institute: refractive errors and correction](https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors) [World Health Organization, February 11, 2026: refractive errors and access to eyeglasses](https://www.who.int/news-room/questions-and-answers/item/blindness-and-vision-impairment-refractive-errors)",
+      "## Seeing the history without inventing certainty",
+      "Eyeglasses were not a single finished invention that appeared with modern frames, bifocals and a universal prescription. They developed through many small changes, some documented in texts and pictures, others surviving as objects whose makers and users remain anonymous. That cumulative record is more substantial than a tidy origin legend. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles) [Science Museum Group Journal: original research on everyday vision aids and museum collections](https://journal.sciencemuseum.ac.uk/article/history-of-vision-aids/)",
+      "The remarkable continuity is the need they answer. Across seven centuries, a change in how light reaches the eye has helped people continue tasks that matter to them. The remaining challenge is to make that practical benefit available without treating clear vision as a privilege. [College of Optometrists, British Optical Association Museum: history of spectacles](https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles) [World Health Organization, February 11, 2026: refractive errors and access to eyeglasses](https://www.who.int/news-room/questions-and-answers/item/blindness-and-vision-impairment-refractive-errors)"
+    ],
+    "references": [
+      {
+        "name": "College of Optometrists, British Optical Association Museum: history of spectacles",
+        "url": "https://www.college-optometrists.org/the-british-optical-association-museum/the-history-of-spectacles"
+      },
+      {
+        "name": "Europeana: early spectacle evidence, the 1306 sermon and the 1352 fresco",
+        "url": "https://www.europeana.eu/en/stories/the-history-of-spectacles"
+      },
+      {
+        "name": "Library of Congress: Franklin’s design for bifocals, letter dated May 23, 1785",
+        "url": "https://www.loc.gov/exhibits/franklin/franklin-scientist.html#obj36"
+      },
+      {
+        "name": "Library of Congress: transcript of Franklin’s letter to George Whatley",
+        "url": "https://www.loc.gov/exhibits/franklin/bf-trans36.html"
+      },
+      {
+        "name": "Science Museum Group Journal: original research on everyday vision aids and museum collections",
+        "url": "https://journal.sciencemuseum.ac.uk/article/history-of-vision-aids/"
+      },
+      {
+        "name": "US National Eye Institute: refractive errors and correction",
+        "url": "https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/refractive-errors"
+      },
+      {
+        "name": "World Health Organization, February 11, 2026: refractive errors and access to eyeglasses",
+        "url": "https://www.who.int/news-room/questions-and-answers/item/blindness-and-vision-impairment-refractive-errors"
+      }
+    ],
+    "relatedSlugs": [
+      "louis-braille-six-dots-reading-history",
+      "heterochromia-different-eye-colours-explained",
+      "invention-photography-first-photo-digital-age"
+    ],
+    "faq": [
+      {
+        "question": "Who invented eyeglasses?",
+        "answer": "The first inventor is unknown. The earliest wearable spectacles are generally associated with northern Italy in the late thirteenth century."
+      },
+      {
+        "question": "Did Benjamin Franklin invent glasses?",
+        "answer": "Not the first spectacles. He is associated with bifocals, and a surviving letter dated May 23, 1785 documents his arrangement for near and distance vision."
+      },
+      {
+        "question": "Why did early glasses have no arms?",
+        "answer": "Early rivet spectacles joined two lenses but lacked modern side arms. They were held or balanced on the nose; temple designs developed much later."
+      },
+      {
+        "question": "Can glasses correct every cause of poor sight?",
+        "answer": "No. They correct refractive focusing problems when appropriately prescribed. Other eye conditions require assessment and may need different care."
+      }
+    ],
+    "readingTime": "9 min read"
+  },
+  {
     "id": "650",
     "slug": "japanese-structural-color-fade-resistant-coating",
     "title": "Japanese Scientists Develop a Fade-Resistant Structural Color Coating",

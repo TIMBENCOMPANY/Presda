@@ -1084,5 +1084,35 @@
     "fr": "Illustration éditoriale générée par IA, fournie pour PRESDA. Les scènes sont reconstituées, pas des photographies d’expédition vérifiées. La carte décorative n’est ni un itinéraire authentifié ni un relevé GPS.",
     "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. المشاهد إعادة تخيل وليست صور بعثة محققة. الخريطة زخرفية، لا مسار معتمد أو سجل لتحديد المواقع.",
     "es": "Ilustración editorial generada con IA y suministrada para PRESDA. Escenas reconstruidas, no fotografías verificadas de la expedición. El mapa decorativo no es una ruta autenticada ni un registro GPS."
+  },
+  "heterochromia-different-eye-colours-explained": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. This imagined portrait illustrates different iris colours. It is not a photograph of a patient or a diagnostic image.",
+    "fr": "Illustration éditoriale générée par IA, fournie pour PRESDA. Ce portrait imaginaire illustre des iris de couleurs différentes. Il ne représente pas un patient et ne permet aucun diagnostic.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. الشخصية متخيلة لتوضيح اختلاف لون القزحيتين، وليست صورة لمريض أو أداة للتشخيص.",
+    "es": "Ilustración editorial generada con IA y suministrada para PRESDA. Retrato imaginario que representa iris de distinto color. No es una fotografía de un paciente ni una imagen diagnóstica."
+  },
+  "history-anaesthesia-surgery-pain": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. This imagined nineteenth-century operating scene is not an archival photograph or a verified reconstruction of the Ether Dome demonstration.",
+    "fr": "Illustration éditoriale générée par IA, fournie pour PRESDA. Cette scène opératoire imaginée n’est ni une photographie d’archive ni une reconstitution vérifiée de la démonstration de Boston.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. المشهد الجراحي متخيل، وليس صورة أرشيفية أو إعادة بناء موثقة لعرض قبة الإيثر.",
+    "es": "Ilustración editorial generada con IA y suministrada para PRESDA. Escena quirúrgica imaginada, no fotografía de archivo ni reconstrucción verificada de la demostración del Ether Dome."
+  },
+  "voyager-1-one-light-day-earth-distance": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. This is not a photograph of Voyager 1 in flight. Earth, the spacecraft and the star field are illustrative and are not shown to scale.",
+    "fr": "Illustration éditoriale générée par IA, fournie pour PRESDA. Ce n’est pas une photographie de Voyager 1 en vol. La Terre, la sonde et le champ d’étoiles sont illustratifs et ne sont pas à l’échelle.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA، لا صورة للمسبار في رحلته. الأحجام والمسافات غير واقعية.",
+    "es": "Ilustración editorial generada con IA y suministrada para PRESDA. No es una fotografía de Voyager 1 en vuelo. Tierra, sonda y estrellas son elementos ilustrativos y no están a escala."
+  },
+  "vitiligo-skin-pigment-loss-science": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. The person is imagined and is not a patient case. The image illustrates depigmentation and cannot establish a diagnosis or predict treatment results.",
+    "fr": "Illustration éditoriale générée par IA, fournie pour PRESDA. Personne imaginaire, pas un cas clinique. L’image illustre la dépigmentation sans permettre un diagnostic ni prédire les résultats d’un traitement.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. الشخصية متخيلة؛ الصورة لا تثبت تشخيصاً أو نتيجة علاج.",
+    "es": "Ilustración editorial generada con IA y suministrada para PRESDA. Persona imaginaria, no caso clínico. Representa despigmentación sin establecer un diagnóstico ni predecir resultados terapéuticos."
+  },
+  "history-eyeglasses-spectacles-clear-vision": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. The spectacles, book and workshop are imagined, not photographed museum objects. Their combination does not document a specific date, inventor or historical lens design.",
+    "fr": "Illustration éditoriale générée par IA, fournie pour PRESDA. Lunettes, livre et atelier imaginaires, pas des objets de musée photographiés. Leur association ne documente ni date, ni inventeur, ni modèle de verre précis.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. النظارات والكتاب والورشة متخيلة وليست مقتنيات متحفية مصورة. ولا يوثق جمعها تاريخاً أو مخترعاً أو تصميماً بصرياً محدداً.",
+    "es": "Ilustración editorial generada con IA y suministrada para PRESDA. Gafas, libro y taller imaginados, no objetos de museo fotografiados. La combinación no documenta una fecha, un inventor o un diseño óptico concreto."
   }
 }

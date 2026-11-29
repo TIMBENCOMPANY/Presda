@@ -1,0 +1,230 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/heterochromia-different-eye-colours-explained/",
+  "path": "/es/articles/heterochromia-different-eye-colours-explained/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "Heterocromía: por qué los ojos tienen colores diferentes",
+  "seoTitle": "Heterocromía: causas de los ojos de distinto color",
+  "seoTitleAbsolute": true,
+  "description": "Un ojo azul y otro marrón pueden reflejar diferencias de pigmentación. Tipos de heterocromía, genética y motivos para evaluar un cambio reciente.",
+  "excerpt": "Un ojo azul y otro marrón pueden reflejar diferencias de pigmentación. Tipos de heterocromía, genética y motivos para evaluar un cambio reciente.",
+  "headlineHighlights": {
+    "red": "Heterocromía",
+    "gold": "colores diferentes"
+  },
+  "keywords": [
+    "Heterocromía",
+    "colores diferentes"
+  ],
+  "searchIntent": "Un ojo azul y otro marrón pueden reflejar diferencias de pigmentación. Tipos de heterocromía, genética y motivos para evaluar un cambio reciente.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/heterochromia-different-eye-colours-explained.jpg",
+    "alt": "Retrato editorial generado con IA de una persona imaginaria con un iris azul y otro marrón",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "La heterocromía es una diferencia de color entre los dos iris o dentro de uno de ellos. Un ojo puede ser marrón y el otro azul; también puede destacar un sector o un anillo. A veces es una variación aislada, pero un cambio reciente del color de un ojo merece una exploración. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [Fuente · medlineplus.gov](https://medlineplus.gov/ency/article/003319.htm)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El contraste llama la atención, aunque comprenderlo exige conocer su forma, su antigüedad y los cambios asociados. Dos ojos parecidos en una fotografía pueden tener explicaciones distintas. Describir el color no permite diagnosticar una enfermedad ni afirmar que alguien tiene una visión excepcional. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia)"
+    },
+    {
+      "type": "heading",
+      "text": "El iris, la pupila y la pigmentación"
+    },
+    {
+      "type": "paragraph",
+      "text": "El iris es el tejido coloreado que rodea la pupila, la abertura por donde entra la luz. La melanina contribuye a su color. Los iris marrones suelen contener más que los azules, pero no se trata de una simple carta de pinturas: intervienen genes relacionados con la producción, el transporte y el almacenamiento del pigmento. [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/understanding/traits/eyecolor/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[VISION29_655]]",
+      "caption": "Heterocromía: el aspecto no determina la causa",
+      "headings": [
+        "Forma",
+        "Qué describe"
+      ],
+      "rows": [
+        [
+          "Completa",
+          "Un iris tiene un color distinto del otro"
+        ],
+        [
+          "Parcial o sectorial",
+          "Una parte del iris difiere del resto"
+        ],
+        [
+          "Central",
+          "Un anillo interior difiere de la zona externa"
+        ],
+        [
+          "Congénita",
+          "Presente al nacer o poco después"
+        ],
+        [
+          "Adquirida",
+          "Aparece más tarde y requiere evaluar su causa"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Por eso, dos iris distintos no implican necesariamente que uno esté dañado. Un ojo sano puede tener una pigmentación diferente de su compañero. A la inversa, un cambio de aspecto puede revelar un proceso que conviene evaluar, aunque resulte atractivo o apenas produzca molestias. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [Fuente · medlineplus.gov](https://medlineplus.gov/ency/article/003319.htm)"
+    },
+    {
+      "type": "heading",
+      "text": "Tres formas, muchas explicaciones"
+    },
+    {
+      "type": "paragraph",
+      "text": "La heterocromía completa describe iris con colores generales diferentes. La parcial, o sectorial, afecta a una porción de un iris. La central describe un anillo interior distinto de la zona externa. Estos términos indican dónde está la diferencia, pero no identifican un mecanismo genético, una causa médica ni la agudeza visual. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia)"
+    },
+    {
+      "type": "subheading",
+      "text": "El color no es el tamaño de la pupila"
+    },
+    {
+      "type": "paragraph",
+      "text": "La pupila es una abertura, no el iris coloreado. Una diferencia de tamaño pupilar y otra de pigmentación son observaciones distintas. Una fotografía en la que un ojo parezca más oscuro no basta para saber qué tejido lo explica. Otros signos recientes refuerzan la necesidad de una evaluación. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [Fuente · medlineplus.gov](https://medlineplus.gov/ency/article/003319.htm)"
+    },
+    {
+      "type": "heading",
+      "text": "Cómo interviene la genética"
+    },
+    {
+      "type": "paragraph",
+      "text": "La regla escolar de ojos marrones dominantes y azules recesivos simplifica demasiado. MedlinePlus Genetics describe varios genes implicados, especialmente OCA2 y HERC2. El segundo puede influir en la actividad del primero y en procesos relacionados con el pigmento. Esto no convierte el color de los ojos en una prueba fiable de parentesco. [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/understanding/traits/eyecolor/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La heterocromía puede relacionarse con la herencia, con el desarrollo ocular o con una afección adquirida. No significa automáticamente que una persona tenga dos conjuntos separados de ADN. El aspecto no revela su mecanismo genético, y el parecido familiar no sustituye una valoración cuando existen otros síntomas. [Fuente · medlineplus.gov](https://medlineplus.gov/ency/article/003319.htm) [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/understanding/traits/eyecolor/)"
+    },
+    {
+      "type": "heading",
+      "text": "Cuando aparece al principio de la vida"
+    },
+    {
+      "type": "paragraph",
+      "text": "La heterocromía congénita está presente al nacer o surge poco después. La American Academy of Ophthalmology señala que la mayoría de los niños que nacen con ella no presenta otros problemas oculares o generales. Aun así, recomienda una exploración oftalmológica para descartar una causa subyacente. La tranquilidad debe apoyarse en una evaluación. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Algunas afecciones combinan diferencias del iris con otros signos. El síndrome de Waardenburg, por ejemplo, puede afectar a la pigmentación y la audición. Sus formas y características varían. Un bebé con dos colores de ojos no tiene por ello ese síndrome, ni todas las personas afectadas presentan iguales ojos o audición. [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/condition/waardenburg-syndrome/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Por qué conviene evaluar al bebé"
+    },
+    {
+      "type": "paragraph",
+      "text": "MedlinePlus recomienda una valoración pediátrica y oftalmológica. Importan el momento de aparición, la evolución y otros hallazgos. Una exploración completa puede bastar; las pruebas adicionales dependen de lo que encuentren los profesionales. No debe suponerse que todo niño necesita un estudio genético por una diferencia visible. [Fuente · medlineplus.gov](https://medlineplus.gov/ency/article/003319.htm)"
+    },
+    {
+      "type": "heading",
+      "text": "Por qué puede cambiar un iris después"
+    },
+    {
+      "type": "paragraph",
+      "text": "La heterocromía adquirida aparece después del desarrollo temprano. Entre las causas reconocidas figuran traumatismos, hemorragias intraoculares, inflamación, cirugía previa y algunos medicamentos para el glaucoma. La AAO incluye ciertas lesiones del iris. Son posibilidades que investigar, no una lista para diagnosticar a alguien mediante su retrato o calcular su riesgo personal. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [Fuente · medlineplus.gov](https://medlineplus.gov/ency/article/003319.htm)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La historia de medicación puede ser importante. Algunos tratamientos del glaucoma y un fármaco relacionado utilizado para las pestañas pueden modificar la pigmentación. Eso no justifica suspender una prescripción sin asesoramiento: lo útil es comunicar el cambio al profesional responsable y examinar el ojo. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué intenta aclarar la exploración"
+    },
+    {
+      "type": "paragraph",
+      "text": "La pregunta central es si existe una variación aislada o un signo de otra afección. El oftalmólogo estudia la historia y detalles que una fotografía no muestra. MedlinePlus advierte que determinados problemas asociados, como el glaucoma pigmentario, solo se detectan mediante una exploración exhaustiva. [Fuente · medlineplus.gov](https://medlineplus.gov/ency/article/003319.htm)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un cambio reciente en un adulto, o una evolución a cualquier edad, requiere valoración. Dolor, enrojecimiento o alteraciones de visión añaden motivos para buscar atención pronta. Lo importante es proteger la salud ocular y comprender los síntomas, no conseguir que ambos iris tengan el mismo aspecto. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [Fuente · medlineplus.gov](https://medlineplus.gov/ency/article/003319.htm)"
+    },
+    {
+      "type": "heading",
+      "text": "El tratamiento depende de la causa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Si no existe otro problema ocular, la heterocromía puede no necesitar tratamiento. Cuando se identifica inflamación, una complicación de un traumatismo u otra enfermedad, se atiende esa causa. No hay un tratamiento universal para dos colores de ojos, porque el término describe un aspecto y no una enfermedad única. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia)"
+    },
+    {
+      "type": "subheading",
+      "text": "Las decisiones estéticas también requieren seguridad"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las lentillas decorativas cambian la apariencia, pero no explican ni tratan una modificación reciente del iris. La FDA advierte sobre lesiones causadas por lentillas mal adaptadas o utilizadas incorrectamente. En Estados Unidos requieren receta aunque no corrijan la visión. El interés estético no sustituye la adaptación ni la evaluación de cambios inexplicados. [Fuente · www.fda.gov](https://www.fda.gov/medical-devices/contact-lenses/decorative-contact-lenses-halloween-and-more)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué permite concluir la heterocromía"
+    },
+    {
+      "type": "paragraph",
+      "text": "La heterocromía informa sobre la distribución del color del iris. Por sí sola no determina cómo ve alguien, si tiene un síndrome ni cuál es su ascendencia. Distinguir estas cuestiones permite hablar de diversidad humana con mayor precisión, sin convertir una apariencia llamativa en una historia clínica imaginada. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [Fuente · medlineplus.gov](https://medlineplus.gov/genetics/understanding/traits/eyecolor/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una diferencia establecida puede ser benigna; una nueva necesita explicación. Ese mensaje evita tanto considerar enfermo todo iris poco habitual como pasar por alto un cambio que debería evaluar un profesional de la salud ocular. [Fuente · www.aao.org](https://www.aao.org/eye-health/diseases/what-is-heterochromia) [Fuente · medlineplus.gov](https://medlineplus.gov/ency/article/003319.htm)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.aao.org",
+      "url": "https://www.aao.org/eye-health/diseases/what-is-heterochromia"
+    },
+    {
+      "label": "Fuente · medlineplus.gov",
+      "url": "https://medlineplus.gov/ency/article/003319.htm"
+    },
+    {
+      "label": "Fuente · medlineplus.gov",
+      "url": "https://medlineplus.gov/genetics/understanding/traits/eyecolor/"
+    },
+    {
+      "label": "Fuente · medlineplus.gov",
+      "url": "https://medlineplus.gov/genetics/condition/waardenburg-syndrome/"
+    },
+    {
+      "label": "Fuente · www.fda.gov",
+      "url": "https://www.fda.gov/medical-devices/contact-lenses/decorative-contact-lenses-halloween-and-more"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Por qué dos ojos pueden tener colores distintos?",
+      "answer": "La pigmentación puede variar desde el desarrollo o cambiar por traumatismos, inflamación y algunos medicamentos. La explicación depende de cada persona."
+    },
+    {
+      "question": "¿La heterocromía es peligrosa?",
+      "answer": "Una diferencia aislada y establecida puede ser benigna. Un bebé con heterocromía y cualquier persona con cambios recientes necesitan una valoración apropiada."
+    },
+    {
+      "question": "¿La heterocromía central equivale a la completa?",
+      "answer": "No. La central afecta a un anillo interior del iris; la completa describe colores generales distintos entre ambos iris."
+    },
+    {
+      "question": "¿Es muy rara?",
+      "answer": "MedlinePlus la describe como poco frecuente en humanos. No se da un porcentaje único porque varían las definiciones, poblaciones y métodos de recuento."
+    }
+  ],
+  "readingTimeMinutes": 6
+}

@@ -8,6 +8,210 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[VISION29_655]]": {
+    "caption": "Heterochromia: recognise the pattern without assuming the cause",
+    "headers": [
+      "Pattern",
+      "What it describes"
+    ],
+    "rows": [
+      [
+        "Complete",
+        "One iris differs in colour from the other"
+      ],
+      [
+        "Partial or sectoral",
+        "A portion of one iris differs from the rest"
+      ],
+      [
+        "Central",
+        "An inner ring differs from the outer iris"
+      ],
+      [
+        "Congenital",
+        "Present at birth or developing soon afterwards"
+      ],
+      [
+        "Acquired",
+        "Appears later and warrants assessment of the cause"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[VISION29_656]]": {
+    "caption": "Anaesthesia developed through several breakthroughs, not one isolated invention",
+    "headers": [
+      "Date",
+      "Documented milestone"
+    ],
+    "rows": [
+      [
+        "1804",
+        "Hanaoka Seishū used an oral anaesthetic for breast surgery in Japan"
+      ],
+      [
+        "March 30, 1842",
+        "Crawford Long used ether for surgery in Georgia"
+      ],
+      [
+        "1844",
+        "Horace Wells underwent a dental extraction using nitrous oxide"
+      ],
+      [
+        "October 16, 1846",
+        "Morton’s public ether demonstration at Massachusetts General Hospital"
+      ],
+      [
+        "November 18, 1846",
+        "Bigelow’s report appeared in the Boston Medical and Surgical Journal"
+      ],
+      [
+        "1847",
+        "James Young Simpson introduced chloroform into his practice"
+      ],
+      [
+        "1884 and 1898",
+        "Milestones in local ocular and spinal anaesthesia"
+      ],
+      [
+        "1986",
+        "ASA adopted its first basic anaesthetic monitoring standards"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[VISION29_657]]": {
+    "caption": "Voyager 1: the milestone and a dated distance snapshot",
+    "headers": [
+      "Measure or date",
+      "Verified meaning"
+    ],
+    "rows": [
+      [
+        "November 18, 2026",
+        "Reached one light-day from Earth at about 10:16 UTC"
+      ],
+      [
+        "One light-day",
+        "About 25.902 billion km, or 16.094 billion miles"
+      ],
+      [
+        "November 29, 2026, 20:00 UTC",
+        "About 25.925 billion km / 16.109 billion miles from Earth"
+      ],
+      [
+        "Snapshot method",
+        "PRESDA calculation from surrounding NASA Eyes position samples"
+      ],
+      [
+        "Current scale",
+        "About 173.3 astronomical units from Earth in that snapshot"
+      ],
+      [
+        "Radio delay",
+        "About 24 hours one way; roughly two days for an immediate reply"
+      ],
+      [
+        "Latest detailed status located",
+        "NASA’s November 19 release reported a carrier signal but no science or engineering data since November 14"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[VISION29_658]]": {
+    "caption": "Vitiligo: established facts and the limits of treatment claims",
+    "headers": [
+      "Question",
+      "Evidence-based answer"
+    ],
+    "rows": [
+      [
+        "What loses pigment?",
+        "Areas where pigment-producing melanocytes are lost or damaged"
+      ],
+      [
+        "Is it contagious?",
+        "No; it is not passed through contact"
+      ],
+      [
+        "Who can develop it?",
+        "People of every skin tone and at any age"
+      ],
+      [
+        "Nonsegmental vitiligo",
+        "Common form, often affecting both sides of the body"
+      ],
+      [
+        "Segmental vitiligo",
+        "Often affects one side or segment; its course can differ"
+      ],
+      [
+        "US topical option",
+        "Ruxolitinib cream for nonsegmental vitiligo from age 12"
+      ],
+      [
+        "US systemic update",
+        "Upadacitinib indication approved November 23, 2026, from age 12"
+      ],
+      [
+        "Research boundary",
+        "Povorcitinib phase 3 results do not make it an approved therapy"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[VISION29_659]]": {
+    "caption": "Eyeglasses: a chronology built from documents and objects",
+    "headers": [
+      "Period or date",
+      "What the evidence supports"
+    ],
+    "rows": [
+      [
+        "Late 13th century",
+        "Earliest wearable spectacles generally traced to northern Italy"
+      ],
+      [
+        "1306",
+        "Giordano da Pisa’s sermon describes spectacle-making as a recent invention"
+      ],
+      [
+        "1352",
+        "Tommaso da Modena depicts spectacles in his Treviso fresco"
+      ],
+      [
+        "18th century",
+        "Temple arms help spectacles stay on the head"
+      ],
+      [
+        "May 23, 1785",
+        "Franklin’s surviving letter illustrates his bifocal arrangement"
+      ],
+      [
+        "19th century",
+        "Pince-nez and other competing frame styles develop"
+      ],
+      [
+        "1948",
+        "The new British NHS provides access to free spectacles"
+      ],
+      [
+        "20th century",
+        "New materials and mass production expand forms and availability"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[ORIGINS29_650]]": {
     "caption": "What the Japanese experiment actually established",
     "headers": [

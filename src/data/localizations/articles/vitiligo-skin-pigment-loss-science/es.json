@@ -1,0 +1,274 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/vitiligo-skin-pigment-loss-science/",
+  "path": "/es/articles/vitiligo-skin-pigment-loss-science/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "Vitíligo: por qué algunas zonas de piel pierden color",
+  "seoTitle": "Vitíligo: causas de la despigmentación y tratamientos",
+  "seoTitleAbsolute": true,
+  "description": "Qué ocurre con los melanocitos, por qué el vitíligo no se contagia y qué pueden lograr los tratamientos, con autorizaciones estadounidenses verificadas en 2026.",
+  "excerpt": "Qué ocurre con los melanocitos, por qué el vitíligo no se contagia y qué pueden lograr los tratamientos, con autorizaciones estadounidenses verificadas en 2026.",
+  "headlineHighlights": {
+    "red": "Vitíligo",
+    "gold": "pierden color"
+  },
+  "keywords": [
+    "Vitíligo",
+    "pierden color"
+  ],
+  "searchIntent": "Qué ocurre con los melanocitos, por qué el vitíligo no se contagia y qué pueden lograr los tratamientos, con autorizaciones estadounidenses verificadas en 2026.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/vitiligo-skin-pigment-loss-science.jpg",
+    "alt": "Retrato editorial con IA de una mujer imaginaria con zonas de piel despigmentada",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El vitíligo produce zonas de piel despigmentada porque se pierden o dañan los melanocitos, las células que fabrican melanina. Es una afección crónica con un componente autoinmune importante, especialmente en su forma no segmentaria. No es contagioso, no refleja falta de higiene y puede afectar a cualquier tono de piel. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El cambio visible puede ser llamativo, pero una fotografía no permite conocer su evolución. Algunas manchas permanecen estables, otras crecen y el pelo afectado puede volverse blanco. Comprenderlo exige considerar su biología, su curso variable y las decisiones de quien vive con él. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué sucede con las células del color"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los melanocitos producen melanina, que contribuye al color y ayuda a proteger de la radiación ultravioleta. La actividad inmunitaria puede atacarlos. Al perderse pigmento, la zona se vuelve mucho más clara, blanca o rosa pálido. El contraste suele destacar más sobre piel oscura, pero la afección no se limita a ella. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[VISION29_658]]",
+      "caption": "Vitíligo: hechos y límites de las promesas terapéuticas",
+      "headings": [
+        "Pregunta",
+        "Respuesta respaldada"
+      ],
+      "rows": [
+        [
+          "¿Dónde se pierde pigmento?",
+          "En zonas con pérdida o daño de melanocitos"
+        ],
+        [
+          "¿Es contagioso?",
+          "No se transmite por contacto"
+        ],
+        [
+          "¿A quién afecta?",
+          "A cualquier tono de piel y a cualquier edad"
+        ],
+        [
+          "No segmentario",
+          "Forma más común, a menudo en ambos lados del cuerpo"
+        ],
+        [
+          "Segmentario",
+          "Suele afectar a un lado o segmento; puede evolucionar de otra manera"
+        ],
+        [
+          "Opción tópica estadounidense",
+          "Crema de ruxolitinib para vitíligo no segmentario desde los 12 años"
+        ],
+        [
+          "Novedad sistémica en EE. UU.",
+          "Indicación de upadacitinib aprobada el 23 de noviembre de 2026 desde los 12 años"
+        ],
+        [
+          "Límite de investigación",
+          "Los resultados de fase 3 de povorcitinib no equivalen a autorización"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El sistema inmunitario normalmente defiende de infecciones. En un proceso autoinmune ataca por error tejidos propios. Esto distingue el vitíligo de una infección transmisible. No se adquiere tocando a alguien, compartiendo comida o estando cerca de una persona con despigmentación. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "heading",
+      "text": "Por qué aparece"
+    },
+    {
+      "type": "paragraph",
+      "text": "No hay una explicación única para todos. La genética contribuye a la susceptibilidad, pero los antecedentes familiares no hacen inevitable el vitíligo. El NIAMS describe investigaciones sobre la interacción de genes, familia y otros factores. La asociación británica recuerda que tener vitíligo no significa transmitirlo necesariamente a los hijos. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lesiones, roces o quemaduras solares pueden preceder a nuevas manchas en algunas personas. No explican todos los casos ni hacen culpable al paciente. Acusar a una combinación de alimentos o prometer una dieta universal que restaure el pigmento va más allá de la evidencia recogida en las orientaciones dermatológicas actuales. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Qué frecuencia tiene"
+    },
+    {
+      "type": "paragraph",
+      "text": "La información de 2026 de la British Association of Dermatologists estima alrededor de una persona de cada 100 en el mundo. Es una estimación poblacional, no un censo exacto ni una predicción individual. Puede comenzar a cualquier edad, aunque a menudo aparece antes de los 20 años. [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "heading",
+      "text": "Dos patrones principales, evoluciones distintas"
+    },
+    {
+      "type": "paragraph",
+      "text": "El no segmentario es el más común y suele producir manchas en ambos lados del cuerpo. El segmentario tiende a un lado o segmento. El NIAMS señala que este último comienza a menudo temprano, progresa varios meses y después se estabiliza. Aun así, la etiqueta no predice exactamente el futuro de cada persona. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La afección no se limita a cara y manos. Pelo y mucosas también pueden perder pigmento. Algunas personas tienen pocas manchas pequeñas; otras, cambios extensos. Una experiencia individual no debe convertirse en modelo de todas las demás. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo)"
+    },
+    {
+      "type": "heading",
+      "text": "El diagnóstico exige más que una foto"
+    },
+    {
+      "type": "paragraph",
+      "text": "El profesional evalúa patrón, historia y piel. Una lámpara de Wood puede ayudar a distinguir zonas despigmentadas. A veces procede una exploración adicional o biopsia. No toda mancha clara es vitíligo, y una imagen de internet no proporciona la misma información que una valoración clínica. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "No existe un único análisis de sangre que diagnostique el vitíligo. Las pruebas pueden investigar afecciones asociadas cuando corresponda. La enfermedad tiroidea y algunas otras enfermedades autoinmunes son más frecuentes, sin estar presentes en todo el mundo. La evaluación depende de antecedentes y hallazgos. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Una afección visible con efectos menos visibles"
+    },
+    {
+      "type": "paragraph",
+      "text": "Algunas personas sienten malestar o sufren atención indeseada y discriminación; otras están cómodas con su apariencia. No debe suponerse ninguna reacción. El NIAMS reconoce posibles efectos sobre autoestima y salud mental e incluye el apoyo psicológico. Atenderlos no significa medir el valor de una persona por el color de su piel. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué puede conseguir un tratamiento"
+    },
+    {
+      "type": "paragraph",
+      "text": "Puede buscar frenar la pérdida, ayudar a recuperar pigmento o responder a preocupaciones personales. Hay medicamentos tópicos, fototerapia supervisada y cirugía en ciertos casos estables. La respuesta varía por persona y zona corporal, tarda y puede no ser permanente. No existe una curación duradera garantizada para todas las formas. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tratarse, combinar técnicas o no perseguir la repigmentación son decisiones individuales que se hablan con un profesional. La protección solar sigue siendo importante porque las áreas despigmentadas se queman más fácilmente. La fototerapia usa exposición controlada: no recomienda broncearse ni copiar un programa sin valoración. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "heading",
+      "text": "Crema de ruxolitinib: qué demuestra la evidencia"
+    },
+    {
+      "type": "paragraph",
+      "text": "En julio de 2022, la FDA estadounidense autorizó ruxolitinib en crema para vitíligo no segmentario desde los 12 años. El uso tópico autorizado abarca hasta el 10% de superficie corporal. Es una indicación y formulación específicas, no una aprobación de todos los inhibidores JAK ni de cualquier forma de vitíligo. [Fuente · www.fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Según la FDA, en los dos ensayos fundamentales alrededor del 30% de participantes tratados logró a las 24 semanas una mejora de al menos el 75% en el índice facial F-VASI, frente a alrededor del 10% con la crema de comparación. No significa que se curara el 75% de pacientes o que recuperaran el 75% del pigmento corporal. [Fuente · www.fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older) [Fuente · doi.org](https://doi.org/10.1056/NEJMoa2118828)"
+    },
+    {
+      "type": "subheading",
+      "text": "Los límites de la medida"
+    },
+    {
+      "type": "paragraph",
+      "text": "El índice compara el vitíligo facial con el estado inicial. No mide universalmente satisfacción, respuesta de todo el cuerpo ni recuperación permanente. Los ensayos seleccionaron participantes y una duración concreta. Respaldan una opción clínica sin garantizar que todos alcancen ese resultado. [Fuente · doi.org](https://doi.org/10.1056/NEJMoa2118828)"
+    },
+    {
+      "type": "heading",
+      "text": "Una aprobación de noviembre de 2026 cambia el panorama"
+    },
+    {
+      "type": "paragraph",
+      "text": "El 23 de noviembre de 2026, la FDA aprobó una indicación de upadacitinib oral para vitíligo no segmentario desde los 12 años. La carta de la agencia es el documento primario. Describir todavía todas las opciones orales como meramente experimentales sería anticuado en Estados Unidos. Otros países y la elegibilidad personal deben comprobarse por separado. [Fuente · www.accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La autorización no lo vuelve adecuado para todos. La misma carta exigió cambios de seguridad sobre trombosis venosa cerebral, un coágulo en venas que drenan el cerebro. La conversación clínica debe valorar beneficios, riesgos graves, otras afecciones e información vigente del producto. Un artículo general no puede elegir un tratamiento individual. [Fuente · www.accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Investigación prometedora no equivale a autorización"
+    },
+    {
+      "type": "paragraph",
+      "text": "En noviembre de 2026, Nature Medicine publicó resultados de fase 3 STOP-V sobre povorcitinib oral. Esos ensayos evalúan eficacia y seguridad en grupos definidos, pero no conceden por sí mismos una licencia. La información médica de Incyte consultada para este artículo sigue identificándolo como experimental. [Fuente · www.nature.com](https://www.nature.com/articles/s41591-026-04739-2) [Fuente · www.incytemi.com](https://www.incytemi.com/node/141)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ruxolitinib en crema, upadacitinib oral y povorcitinib investigacional no deben presentarse como intercambiables. Difieren en formulación, pruebas y situación regulatoria. Tampoco pueden compararse directamente porcentajes de estudios separados para decidir qué conviene a una persona sin una comparación apropiada y contexto clínico. [Fuente · www.fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older) [Fuente · www.accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf) [Fuente · www.nature.com](https://www.nature.com/articles/s41591-026-04739-2)"
+    },
+    {
+      "type": "heading",
+      "text": "Vivir sin prometer una uniformidad perfecta"
+    },
+    {
+      "type": "paragraph",
+      "text": "La biología explica la pérdida de pigmento, sin dictar cómo debe sentirse o verse alguien. La información fiable ayuda a reconocer cambios, obtener un diagnóstico y conversar sobre opciones realistas. También corrige el mito de que una piel despigmentada sea infecciosa o esté sucia. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [Fuente · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El mensaje útil combina progreso y honestidad. Las posibilidades se han ampliado, incluida una autorización sistémica reciente, pero los resultados individuales varían. La buena atención protege la salud, respeta preferencias y ofrece apoyo sin convertir la esperanza en garantía. [Fuente · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [Fuente · www.accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.niams.nih.gov",
+      "url": "https://www.niams.nih.gov/health-topics/vitiligo"
+    },
+    {
+      "label": "Fuente · www.niams.nih.gov",
+      "url": "https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take"
+    },
+    {
+      "label": "Fuente · www.skinhealthinfo.org.uk",
+      "url": "https://www.skinhealthinfo.org.uk/condition/vitiligo/"
+    },
+    {
+      "label": "Fuente · www.fda.gov",
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older"
+    },
+    {
+      "label": "Fuente · doi.org",
+      "url": "https://doi.org/10.1056/NEJMoa2118828"
+    },
+    {
+      "label": "Fuente · www.accessdata.fda.gov",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf"
+    },
+    {
+      "label": "Fuente · www.nature.com",
+      "url": "https://www.nature.com/articles/s41591-026-04739-2"
+    },
+    {
+      "label": "Fuente · www.incytemi.com",
+      "url": "https://www.incytemi.com/node/141"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿El vitíligo se contagia?",
+      "answer": "No. No es una infección transmitida por contacto, comida o convivencia. Implica pérdida de células pigmentarias."
+    },
+    {
+      "question": "¿Solo afecta a pieles oscuras?",
+      "answer": "No. Afecta a cualquier tono. El contraste de las manchas puede ser más visible sobre piel oscura."
+    },
+    {
+      "question": "¿Tiene cura?",
+      "answer": "No hay una curación permanente garantizada para todos. Los tratamientos pueden controlar actividad o recuperar pigmento, con resultados variables."
+    },
+    {
+      "question": "¿Todos los medicamentos nuevos son experimentales?",
+      "answer": "No. Estados Unidos ha autorizado ruxolitinib tópico y, desde el 23 de noviembre de 2026, upadacitinib oral para la forma no segmentaria desde los 12 años. Povorcitinib sigue siendo investigacional en las fuentes revisadas."
+    }
+  ],
+  "readingTimeMinutes": 8
+}

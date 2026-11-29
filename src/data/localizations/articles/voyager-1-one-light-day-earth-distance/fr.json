@@ -1,0 +1,258 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/voyager-1-one-light-day-earth-distance/",
+  "path": "/fr/articles/voyager-1-one-light-day-earth-distance/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "Voyager 1 : au-delà d’un jour-lumière de la Terre",
+  "seoTitle": "Voyager 1 à un jour-lumière : distance et état de la mission",
+  "seoTitleAbsolute": true,
+  "description": "La NASA confirme le seuil franchi le 18 novembre 2026. Distance datée, délai radio, espace interstellaire et problème de transmission des données expliqués.",
+  "excerpt": "La NASA confirme le seuil franchi le 18 novembre 2026. Distance datée, délai radio, espace interstellaire et problème de transmission des données expliqués.",
+  "headlineHighlights": {
+    "red": "Voyager 1",
+    "gold": "jour-lumière"
+  },
+  "keywords": [
+    "Voyager 1",
+    "jour-lumière"
+  ],
+  "searchIntent": "La NASA confirme le seuil franchi le 18 novembre 2026. Distance datée, délai radio, espace interstellaire et problème de transmission des données expliqués.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/voyager-1-one-light-day-earth-distance.jpg",
+    "alt": "Illustration éditoriale par IA de Voyager 1 avec une Terre imaginaire en arrière-plan",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Voyager 1 se trouve déjà à plus d’un jour-lumière de la Terre. La NASA confirme le franchissement du seuil le 18 novembre 2026 vers 10 h 16 UTC, à environ 25,902 milliards de kilomètres, soit 16,094 milliards de miles. Il s’agit d’une distance, et non d’un déplacement de la sonde à la vitesse de la lumière. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour une mesure datée, les positions officielles de NASA Eyes donnent environ 25,925 milliards de kilomètres, soit 16,109 milliards de miles, de la Terre le 29 novembre 2026 à 20 h UTC. PRESDA a calculé cette valeur arrondie entre les deux positions encadrantes. C’est une estimation issue d’éphémérides, pas une nouvelle mesure directe de l’état de la sonde ni de son trajet cumulé. [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+    },
+    {
+      "type": "heading",
+      "text": "Que mesure un jour-lumière ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un jour-lumière correspond à la distance parcourue par la lumière dans le vide en 24 heures. À 299 792,458 kilomètres par seconde, cela représente environ 25,902 milliards de kilomètres. L’année-lumière emploie une année au lieu d’un jour. Voyager 1 n’a pas franchi une année-lumière : elle a mis plus de 49 ans pour atteindre cette séparation. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[VISION29_657]]",
+      "caption": "Voyager 1 : le jalon et une distance datée",
+      "headings": [
+        "Mesure ou date",
+        "Signification vérifiée"
+      ],
+      "rows": [
+        [
+          "18 novembre 2026",
+          "Un jour-lumière de la Terre vers 10 h 16 UTC"
+        ],
+        [
+          "Un jour-lumière",
+          "Environ 25,902 milliards de km, soit 16,094 milliards de miles"
+        ],
+        [
+          "29 novembre 2026, 20 h UTC",
+          "Environ 25,925 milliards de km / 16,109 milliards de miles de la Terre"
+        ],
+        [
+          "Méthode",
+          "Calcul de PRESDA à partir des positions encadrantes de NASA Eyes"
+        ],
+        [
+          "Ordre de grandeur",
+          "Environ 173,3 unités astronomiques de la Terre à cette date"
+        ],
+        [
+          "Délai radio",
+          "Environ 24 heures à l’aller ; près de deux jours avec réponse immédiate"
+        ],
+        [
+          "Dernier état détaillé trouvé",
+          "Le communiqué NASA du 19 novembre signalait une porteuse sans données scientifiques ou techniques depuis le 14"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Cette unité rend la distance sensible sous forme d’attente. Une transmission radio nécessite environ une journée à l’aller et une autre pour une réponse immédiate. Traitement et programmation peuvent ajouter des délais. Les deux jours expliquent le trajet des signaux, sans garantir le délai opérationnel de chaque commande. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/)"
+    },
+    {
+      "type": "heading",
+      "text": "Une distance exige une origine et une date"
+    },
+    {
+      "type": "paragraph",
+      "text": "La distance à la Terre diffère de celle au Soleil et de la longueur totale du trajet. La Terre tourne elle aussi autour du Soleil. Son mouvement explique pourquoi le compteur géocentrique ne progresse pas à un rythme fixe déduit uniquement de la vitesse de la sonde par rapport au Soleil. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La valeur du 29 novembre correspond à environ 173,3 unités astronomiques depuis la Terre. Une unité astronomique vaut approximativement la distance moyenne Terre-Soleil. La valeur est arrondie, puisque les deux objets continuent de bouger. Pour une donnée ultérieure, le compteur de la NASA est préférable à un chiffre daté lu comme s’il était direct. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+    },
+    {
+      "type": "subheading",
+      "text": "Comment cette estimation a été vérifiée"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le service public de la NASA fournit deux positions horodatées avec des distances séparées à la Terre et au Soleil. Le calcul utilise les entrées terrestres autour de 20 h UTC et l’interpolation du compteur NASA. Les données et le calcul sont conservés dans le dossier de vérification. L’heure fixe permet la reproduction sans revendiquer une précision éditoriale au mètre. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+    },
+    {
+      "type": "heading",
+      "text": "Une mission vers les planètes géantes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Voyager 1 a décollé le 5 septembre 1977, après Voyager 2. Les numéros n’indiquent pas l’ordre de lancement. Sa route plus rapide lui permit de dépasser sa jumelle cette année-là. Ses rencontres planétaires majeures furent Jupiter le 5 mars 1979 et Saturne le 12 novembre 1980. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/timeline/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les observations transformèrent la connaissance des géantes et de leurs lunes. Le passage près de Titan contribua à orienter la trajectoire hors du parcours planétaire. C’est Voyager 2, et non Voyager 1, qui visita ensuite Uranus et Neptune. Le nom commun de la mission ne doit pas confondre leurs itinéraires. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "heading",
+      "text": "Du Pale Blue Dot au milieu interstellaire"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le 14 février 1990, Voyager 1 regarda en arrière pour l’image terrestre appelée Pale Blue Dot. Elle appartient à une autre phase de la mission. Notre illustration d’ouverture n’est pas davantage une nouvelle photographie prise près de la sonde ; la Terre n’y est pas représentée à une échelle réaliste. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/timeline/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Voyager 1 franchit l’héliopause le 25 août 2012. Cette frontière sépare l’héliosphère, dominée par le vent solaire et son environnement magnétique, du milieu extérieur. La NASA confirma ce franchissement en 2013. La date du phénomène et celle de sa confirmation scientifique constituent deux jalons distincts. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/timeline/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Interstellaire ne signifie pas au-delà de tout le Système solaire"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ici, le milieu interstellaire désigne l’extérieur de l’héliopause. Voyager 1 n’a pas pour autant dépassé le lointain nuage d’Oort ni cessé de subir la gravité solaire. La FAQ de la NASA explique que la limite du Système solaire dépend de ce que l’on mesure. Une formule spectaculaire ne doit pas effacer cette distinction. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que la NASA a confirmé et ce qui restait incertain"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le jalon a coïncidé avec un problème technique. Le communiqué du 19 novembre indique l’absence de données scientifiques ou techniques depuis le 14, malgré la réception d’une porteuse radio. Les ingénieurs utilisèrent cette porteuse et les calculs de trajectoire pour confirmer la distance. Recevoir un signal ne signifiait donc pas rétablir les données scientifiques. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le point du 18 novembre décrivait l’enquête après détection de la porteuse sans données attendues par une antenne à Canberra. Le communiqué du 19 reste la dernière annonce détaillée trouvée parmi les sources primaires vérifiées pour cet article le 29 novembre. Il n’établit pas une récupération ultérieure ; aucune date de rétablissement n’est supposée. [Source · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Un record de distance ne garantit pas un fonctionnement complet"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les pages générales décrivent le rôle scientifique de la mission, les points techniques datés ses interruptions précises. Une présentation générale de mission active ne doit pas annuler l’information plus spécifique sur les données manquantes. On peut rapporter ensemble le record et le problème sans dire que la sonde est totalement muette ou entièrement rétablie. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+    },
+    {
+      "type": "heading",
+      "text": "Comment un appareil de 1977 communique encore"
+    },
+    {
+      "type": "paragraph",
+      "text": "Voyager utilise la radio et le Deep Space Network de la NASA. Les ingénieurs doivent tenir compte de la faiblesse du signal et de son temps de trajet. Impossible de vérifier instantanément l’effet d’une commande. L’organisation doit intégrer un délai passé de minutes pendant les rencontres planétaires à environ une journée par trajet. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’électricité provient de générateurs thermoélectriques à radioisotopes, qui transforment la chaleur d’une désintégration radioactive. Ce ne sont ni des panneaux solaires ni des moteurs-fusées nucléaires. Leur puissance diminue avec le temps ; l’équipe économise l’énergie en gérant équipements et instruments. La sonde peut continuer sa route après la fin de ses communications. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "heading",
+      "text": "Pourquoi ce voyage compte encore"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’intérêt de Voyager dépasse l’éloignement. Les sondes ont échantillonné des milieux qu’aucun engin ultérieur n’a encore atteints, pour étudier la rencontre entre influence solaire et matière interstellaire. Ces mesures et la difficulté de les obtenir donnent au record sa portée scientifique. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les deux sondes emportent aussi des disques d’or avec des sons et images de la Terre. Ce projet culturel est distinct du système radio des contrôleurs. Il s’agit d’objets physiques destinés à un éventuel découvreur futur, et non d’émetteurs diffusant de la musique entre les étoiles. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que résume cette longue attente"
+    },
+    {
+      "type": "paragraph",
+      "text": "Voyager 1 n’approche plus seulement du jour-lumière : la NASA a confirmé son franchissement. Les positions officielles la situent légèrement au-delà dans l’estimation datée du 29 novembre. Les chiffres évolueront ; le délai de communication restera un élément essentiel de la suite de la mission. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cette endurance est aussi celle des équipes terrestres. Entretenir un système ancien, comprendre des signaux retardés et rapporter honnêtement les incertitudes prolongent le geste du lancement. Un jour-lumière mesure à la fois une séparation physique et la patience nécessaire pour continuer à apprendre. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · www.nasa.gov",
+      "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+    },
+    {
+      "label": "Source · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
+    },
+    {
+      "label": "Source · eyes.nasa.gov",
+      "url": "https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json"
+    },
+    {
+      "label": "Source · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/"
+    },
+    {
+      "label": "Source · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+    },
+    {
+      "label": "Source · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/voyager/timeline/"
+    },
+    {
+      "label": "Source · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/voyager/frequently-asked-questions/"
+    },
+    {
+      "label": "Source · science.nasa.gov",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Voyager 1 a-t-elle atteint un jour-lumière ?",
+      "answer": "Oui. La NASA confirme le franchissement le 18 novembre 2026 vers 10 h 16 UTC, une première pour un objet construit par l’humain."
+    },
+    {
+      "question": "À quelle distance se trouve-t-elle ?",
+      "answer": "L’estimation du 29 novembre 2026 à 20 h UTC est de 25,925 milliards de kilomètres, soit 16,109 milliards de miles, depuis la Terre, calculée avec NASA Eyes. Pour plus tard, consulter le compteur NASA."
+    },
+    {
+      "question": "Une réponse exige-t-elle deux jours ?",
+      "answer": "Environ, pour le trajet radio aller-retour avec réponse immédiate. Traitement et programmation peuvent ajouter du temps."
+    },
+    {
+      "question": "Toutes les données scientifiques arrivaient-elles lors du record ?",
+      "answer": "Le communiqué du 19 novembre signalait une porteuse sans données scientifiques ou techniques depuis le 14. Confirmer la distance ne prouvait pas leur rétablissement."
+    }
+  ],
+  "readingTimeMinutes": 8
+}

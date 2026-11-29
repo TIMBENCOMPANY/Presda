@@ -1,0 +1,258 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/voyager-1-one-light-day-earth-distance/",
+  "path": "/ar/articles/voyager-1-one-light-day-earth-distance/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "فوياجر 1: أبعد من يوم ضوئي عن الأرض",
+  "seoTitle": "فوياجر 1 بعد يوم ضوئي: المسافة وحالة المهمة",
+  "seoTitleAbsolute": true,
+  "description": "أكدت ناسا بلوغ المسافة في 18 نوفمبر 2026. لقطة مؤرخة للمسافة الحالية، وتأخر الإشارة، والفضاء بين النجوم، ومشكلة إرسال البيانات.",
+  "excerpt": "أكدت ناسا بلوغ المسافة في 18 نوفمبر 2026. لقطة مؤرخة للمسافة الحالية، وتأخر الإشارة، والفضاء بين النجوم، ومشكلة إرسال البيانات.",
+  "headlineHighlights": {
+    "red": "فوياجر 1",
+    "gold": "يوم ضوئي"
+  },
+  "keywords": [
+    "فوياجر 1",
+    "يوم ضوئي"
+  ],
+  "searchIntent": "أكدت ناسا بلوغ المسافة في 18 نوفمبر 2026. لقطة مؤرخة للمسافة الحالية، وتأخر الإشارة، والفضاء بين النجوم، ومشكلة إرسال البيانات.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/voyager-1-one-light-day-earth-distance.jpg",
+    "alt": "رسم تحريري بالذكاء الاصطناعي لمسبار فوياجر 1 مع أرض متخيلة في الخلفية",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "أصبح فوياجر 1 أبعد من يوم ضوئي عن الأرض. وتؤكد ناسا أنه بلغ هذه المسافة يوم 18 نوفمبر 2026 قرابة 10:16 بالتوقيت العالمي، عند نحو 25.902 مليار كيلومتر أو 16.094 مليار ميل. واليوم الضوئي وحدة مسافة، ولا يعني أن المسبار يتحرك بسرعة الضوء. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وفي لقطة مؤرخة إلى 29 نوفمبر 2026 عند 20:00 عالمياً، تعطي بيانات مواقع ناسا نحو 25.925 مليار كيلومتر أو 16.109 مليار ميل عن الأرض. حسبت PRESDA القيمة المقربة بين عينتي NASA Eyes المحيطتين بالوقت. وهي تقدير مداري، لا قياس جديد مباشر لصحة المسبار ولا عداد لطول رحلته كله. [المصدر · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+    },
+    {
+      "type": "heading",
+      "text": "ماذا يقيس اليوم الضوئي؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "هو المسافة التي يقطعها الضوء في الفراغ خلال 24 ساعة. وبسرعة 299792.458 كيلومتراً في الثانية، تعادل نحو 25.902 مليار كيلومتر. وتستخدم السنة الضوئية سنة بدلاً من يوم. لذلك لم يبلغ فوياجر سنة ضوئية، بل احتاج أكثر من 49 عاماً للوصول إلى انفصال يعادل يوماً ضوئياً عن الأرض. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[VISION29_657]]",
+      "caption": "فوياجر 1: المحطة ولقطة مؤرخة للمسافة",
+      "headings": [
+        "القياس أو التاريخ",
+        "المعنى المحقق"
+      ],
+      "rows": [
+        [
+          "18 نوفمبر 2026",
+          "بلوغ يوم ضوئي عن الأرض قرابة 10:16 بالتوقيت العالمي"
+        ],
+        [
+          "اليوم الضوئي",
+          "نحو 25.902 مليار كم، أو 16.094 مليار ميل"
+        ],
+        [
+          "29 نوفمبر 2026، 20:00 عالمياً",
+          "نحو 25.925 مليار كم أو 16.109 مليار ميل عن الأرض"
+        ],
+        [
+          "طريقة اللقطة",
+          "حساب PRESDA من عينتي موقع ناسا المحيطتين بالوقت"
+        ],
+        [
+          "مقياس المسافة",
+          "نحو 173.3 وحدة فلكية عن الأرض وقت اللقطة"
+        ],
+        [
+          "تأخر الراديو",
+          "نحو 24 ساعة باتجاه واحد؛ وحوالي يومين مع رد فوري"
+        ],
+        [
+          "آخر بيان تفصيلي عُثر عليه",
+          "ذكر بيان ناسا في 19 نوفمبر وجود إشارة حاملة دون بيانات علمية أو هندسية منذ 14 نوفمبر"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "تترجم الوحدة المسافة إلى انتظار مفهوم. فالإشارة الراديوية تحتاج قرابة يوم للذهاب، ومثله لعودة رد فوري. وقد تضيف المعالجة وجدولة العمليات وقتاً آخر، لذا فإن اليومين شرح لزمن انتقال الإشارات لا ضمان لموعد إنجاز كل أمر. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/)"
+    },
+    {
+      "type": "heading",
+      "text": "المسافة تحتاج إلى مرجع وتاريخ"
+    },
+    {
+      "type": "paragraph",
+      "text": "تختلف المسافة عن الأرض عن المسافة عن الشمس، ولا تساوي أي منهما طول مسار الرحلة المتراكم. والأرض تتحرك أيضاً حول الشمس. ويسهم مدارها في تغير الانفصال، فلا يزيد العداد الأرضي بمعدل ثابت نستنتجه فقط من سرعة ابتعاد المسبار عن الشمس. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تعادل لقطة 29 نوفمبر نحو 173.3 وحدة فلكية عن الأرض. والوحدة الفلكية تقارب متوسط المسافة بين الأرض والشمس. الرقم مقرب عمداً، لأن الطرفين يتحركان. ولأي قيمة لاحقة يُرجع إلى عداد ناسا، لا إلى رقم مؤرخ في مقال وكأنه عرض مباشر. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [المصدر · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+    },
+    {
+      "type": "subheading",
+      "text": "كيف تحققنا من اللقطة؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "توفر خدمة ناسا عينتين مؤرختين تتضمنان مسافتي الأرض والشمس منفصلتين. واستخدم حسابنا المسافة الأرضية حول 20:00 ونهج الاستيفاء المستخدم في عداد ناسا. واحتُفظ بالعينتين والحساب في سجل التحقق. يتيح الوقت الثابت إعادة الحساب دون ادعاء دقة تحريرية تصل إلى المتر. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [المصدر · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+    },
+    {
+      "type": "heading",
+      "text": "مسبار أُطلق للكواكب العملاقة"
+    },
+    {
+      "type": "paragraph",
+      "text": "أُطلق فوياجر 1 في 5 سبتمبر 1977 بعد فوياجر 2، فالأرقام لا تحدد ترتيب الإطلاق. واتبع طريقاً أسرع فتجاوز توأمه في العام نفسه. وكانت مواجهتاه الكوكبيتان الأساسيتان عند المشتري في 5 مارس 1979 وزحل في 12 نوفمبر 1980. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/timeline/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "غيرت الصور والقياسات فهم العلماء للكواكب العملاقة وأقمارها. وأسهم الاقتراب من تيتان في توجيه مساره بعيداً عن الجولة الكوكبية. أما أورانوس ونبتون فزارهما فوياجر 2، لا فوياجر 1. ولا ينبغي لاسم المهمة المشترك أن يخلط بين المسارين. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "heading",
+      "text": "من النقطة الزرقاء الباهتة إلى الفضاء بين النجوم"
+    },
+    {
+      "type": "paragraph",
+      "text": "التقط فوياجر 1 صورة الأرض الشهيرة بالنقطة الزرقاء الباهتة في 14 فبراير 1990. وهي من مرحلة أسبق، وليست صورة لمحطة اليوم الضوئي. كما أن رسم هذا المقال ليس صورة جديدة التقطها مسبار مجاور لفوياجر، ولا يعرض الأرض بحجم واقعي. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/timeline/) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "عبر فوياجر 1 حد الغلاف الشمسي في 25 أغسطس 2012. وهو الحد الذي يفصل المنطقة التي يهيمن عليها الوسط المرتبط بالرياح الشمسية ومجاله المغناطيسي عن الخارج. وأعلنت ناسا تأكيد العبور عام 2013، فتاريخ الحدث يختلف عن تاريخ إثباته علمياً. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/timeline/)"
+    },
+    {
+      "type": "subheading",
+      "text": "بين النجوم لا تعني خارج كل أجزاء النظام الشمسي"
+    },
+    {
+      "type": "paragraph",
+      "text": "المقصود هنا بالفضاء بين النجوم هو البيئة خارج حد الغلاف الشمسي. ولا يعني ذلك تجاوز سحابة أورت البعيدة أو زوال تأثير جاذبية الشمس. وتوضح أسئلة ناسا أن حدود النظام الشمسي تتغير بحسب ما نصفه. ولا يجوز لعبارة درامية واحدة إلغاء هذا الفرق. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي تأكد وما الذي بقي غير محسوم؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تزامنت المحطة مع مشكلة تشغيلية. وقال بيان ناسا في 19 نوفمبر إن الفريق لم يتلق بيانات علمية أو هندسية منذ 14 نوفمبر، مع استمرار وصول إشارة راديوية حاملة. واستخدم المهندسون الإشارة وحسابات المسار لتأكيد المسافة. فوصول إشارة لا يعني عودة تدفق البيانات العلمية كاملاً. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وصف تحديث 18 نوفمبر التحقيق بعد رصد هوائي في كانبيرا للإشارة الحاملة دون البيانات المنتظرة. وظل بيان 19 نوفمبر آخر إعلان تفصيلي عثرنا عليه في المصادر الأولية التي راجعناها لهذا المقال يوم 29 نوفمبر. وهو لا يثبت تعافياً لاحقاً، ولا نفترض هنا موعداً لاستعادة البيانات. [المصدر · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+    },
+    {
+      "type": "subheading",
+      "text": "الرقم القياسي لا يثبت اكتمال التشغيل"
+    },
+    {
+      "type": "paragraph",
+      "text": "تصف صفحات المهمة العامة دورها العلمي الطويل، بينما تتناول تحديثات الهندسة المؤرخة انقطاعات محددة. ولا ينبغي لعبارة عامة عن مهمة نشطة أن تلغي تقريراً أحدث وأكثر تحديداً عن بيانات مفقودة. يمكن سرد الإنجاز والمشكلة معاً دون وصف المسبار بأنه صامت تماماً أو مستعاد بالكامل. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [المصدر · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+    },
+    {
+      "type": "heading",
+      "text": "كيف يتواصل جهاز يعود إلى 1977؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "يتواصل فوياجر بالراديو عبر شبكة ناسا للفضاء العميق. وعلى المهندسين مراعاة ضعف الإشارة وزمن سفرها معاً. فلا يمكن اختبار نجاح الأمر فوراً، بل تُخطط العمليات وفق تأخر نما من دقائق خلال الجولات الكوكبية إلى نحو يوم لكل اتجاه. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تنتج الكهرباء مولدات كهروحرارية تحول حرارة التحلل الإشعاعي إلى طاقة كهربائية. وهي ليست ألواحاً شمسية ولا محركات صاروخية نووية. وتنخفض قدرتها مع الزمن، فيدير الفريق المعدات والأجهزة لتوفير الطاقة. ويمكن للمسبار مواصلة حركته حتى بعد انتهاء قدرته على تشغيل الأجهزة أو التواصل. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا تظل الرحلة مهمة؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "لا تكمن قيمة فوياجر في بُعده وحده. فقد أخذ المسباران قياسات من بيئات لم يصل إليها مسبار لاحق، لفهم التقاء تأثير الشمس بالمادة بين النجوم. وتمنح هذه القياسات وصعوبة الحصول عليها الرقم القياسي معناه العلمي الأوسع. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يحمل المسباران أيضاً قرصين ذهبيين بأصوات وصور من الأرض. وهذا مشروع ثقافي منفصل عن نظام الراديو الخاص بالتواصل مع فريق المهمة. فالقرص رسالة مادية لمن قد يعثر عليه مستقبلاً، وليس جهازاً يبث الموسيقى عبر الفضاء بين النجوم. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي يلخصه الانتظار الطويل؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "لم يعد العنوان الدقيق أن فوياجر 1 يقترب فقط من يوم ضوئي؛ فقد أكدت ناسا العبور. وتضعه بياناتها أبعد قليلاً في لقطة 29 نوفمبر المؤرخة. ستتغير الأرقام، لكن حدود التواصل التي تعبر عنها ستظل أساسية في بقية المهمة. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+    },
+    {
+      "type": "paragraph",
+      "text": "واستمرار فوياجر عمل بشري على الأرض أيضاً. فصيانة نظام قديم وتفسير إشارات متأخرة والإفصاح الدقيق عن عدم اليقين أجزاء من الإنجاز مثل الإطلاق نفسه. واليوم الضوئي يقيس مسافة فعلية والصبر اللازم لمواصلة التعلم عبرها. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.nasa.gov",
+      "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
+    },
+    {
+      "label": "المصدر · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
+    },
+    {
+      "label": "المصدر · eyes.nasa.gov",
+      "url": "https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json"
+    },
+    {
+      "label": "المصدر · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/"
+    },
+    {
+      "label": "المصدر · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
+    },
+    {
+      "label": "المصدر · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/voyager/timeline/"
+    },
+    {
+      "label": "المصدر · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/voyager/frequently-asked-questions/"
+    },
+    {
+      "label": "المصدر · science.nasa.gov",
+      "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل بلغ فوياجر 1 يوماً ضوئياً عن الأرض؟",
+      "answer": "نعم. تؤكد ناسا بلوغه يوم 18 نوفمبر 2026 قرابة 10:16 عالمياً، كأول جسم بشري الصنع يصل إلى هذا الانفصال عن الأرض."
+    },
+    {
+      "question": "كم تبلغ مسافته الآن؟",
+      "answer": "لقطة 29 نوفمبر 2026 عند 20:00 عالمياً تعطي نحو 25.925 مليار كم أو 16.109 مليار ميل عن الأرض، محسوبة من بيانات مواقع ناسا. للقيم اللاحقة يُرجع إلى عداد ناسا."
+    },
+    {
+      "question": "هل يحتاج الرد يومين؟",
+      "answer": "تقريباً لانتقال الإشارة ذهاباً وإياباً مع رد فوري. وقد تضيف المعالجة والجدولة وقتاً آخر، فلا يكون اليومان ضماناً تشغيلياً."
+    },
+    {
+      "question": "هل كان يرسل كل البيانات عند المحطة؟",
+      "answer": "قال بيان ناسا في 19 نوفمبر إن إشارة حاملة تصل دون بيانات علمية أو هندسية منذ 14 نوفمبر. ولم يثبت تأكيد المسافة استعادة البيانات."
+    }
+  ],
+  "readingTimeMinutes": 7
+}

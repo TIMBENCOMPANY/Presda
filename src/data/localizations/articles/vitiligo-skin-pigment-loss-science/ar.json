@@ -1,0 +1,274 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/vitiligo-skin-pigment-loss-science/",
+  "path": "/ar/articles/vitiligo-skin-pigment-loss-science/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-29",
+    "terminologyChecked": true
+  },
+  "title": "البهاق: لماذا يفقد الجلد لونه؟",
+  "seoTitle": "البهاق: أسباب فقد الصبغة والعلاجات الحالية",
+  "seoTitleAbsolute": true,
+  "description": "كيف يؤثر البهاق في الخلايا الصبغية، ولماذا لا ينتقل بالعدوى، وما حدود العلاجات والموافقات الأمريكية المحدثة حتى نوفمبر 2026؟",
+  "excerpt": "كيف يؤثر البهاق في الخلايا الصبغية، ولماذا لا ينتقل بالعدوى، وما حدود العلاجات والموافقات الأمريكية المحدثة حتى نوفمبر 2026؟",
+  "headlineHighlights": {
+    "red": "البهاق",
+    "gold": "يفقد الجلد لونه"
+  },
+  "keywords": [
+    "البهاق",
+    "يفقد الجلد لونه"
+  ],
+  "searchIntent": "كيف يؤثر البهاق في الخلايا الصبغية، ولماذا لا ينتقل بالعدوى، وما حدود العلاجات والموافقات الأمريكية المحدثة حتى نوفمبر 2026؟",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "image": {
+    "src": "/articles/vitiligo-skin-pigment-loss-science.jpg",
+    "alt": "رسم تحريري بالذكاء الاصطناعي لامرأة متخيلة لديها مناطق جلد فاقدة للصبغة",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "يسبب البهاق مناطق تفقد صبغتها نتيجة فقد أو تضرر الخلايا الميلانينية المنتجة للميلانين. وهو اضطراب مزمن ذو مكون مناعي ذاتي مهم، خصوصاً في شكله غير القطاعي الشائع. ولا ينتقل بالعدوى، ولا يدل على سوء النظافة، ويمكن أن يصيب أصحاب جميع ألوان البشرة. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يكون التغير المرئي واضحاً، لكن الصورة لا تكشف وحدها مساره. فبعض البقع تستقر وأخرى تتسع، وقد يبيض الشعر في المناطق المصابة. وفهم البهاق يحتاج إلى النظر في بيولوجيته وتفاوت تطوره واختيارات الشخص الذي يعيش معه. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "heading",
+      "text": "ماذا يحدث للخلايا المنتجة للون؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تصنع الخلايا الميلانينية الميلانين، الذي يسهم في لون الجلد وحمايته من الأشعة فوق البنفسجية. وقد يستهدفها النشاط المناعي في البهاق. وعند فقد إنتاج الصبغة يصبح الجلد أفتح بكثير أو أبيض أو وردياً باهتاً. ويظهر التباين أوضح على البشرة الداكنة، لكن الحالة ليست خاصة بها. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[VISION29_658]]",
+      "caption": "البهاق: الحقائق وحدود الوعود العلاجية",
+      "headings": [
+        "السؤال",
+        "الإجابة المدعومة بالدليل"
+      ],
+      "rows": [
+        [
+          "ما الذي يفقد الصبغة؟",
+          "مناطق تُفقد أو تتضرر فيها الخلايا المنتجة للميلانين"
+        ],
+        [
+          "هل هو معدٍ؟",
+          "لا ينتقل بالمخالطة"
+        ],
+        [
+          "من قد يصاب به؟",
+          "أصحاب جميع ألوان البشرة وفي أي عمر"
+        ],
+        [
+          "غير القطاعي",
+          "الشكل الأشيع، وغالباً يصيب جانبي الجسم"
+        ],
+        [
+          "القطاعي",
+          "غالباً جانب أو قطاع واحد، وقد يختلف مساره"
+        ],
+        [
+          "الخيار الموضعي الأمريكي",
+          "روكسوليتينيب كريم لغير القطاعي من سن 12 سنة"
+        ],
+        [
+          "تحديث العلاج الجهازي الأمريكي",
+          "اعتماد أوباداسيتينيب في 23 نوفمبر 2026 من سن 12 سنة"
+        ],
+        [
+          "حدود البحث",
+          "نتائج المرحلة الثالثة لبوفورسيتينيب ليست ترخيصاً علاجياً"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "يحمي الجهاز المناعي الجسم عادة من العدوى، لكنه في المناعة الذاتية يستهدف أنسجته بالخطأ. ولهذا يختلف البهاق عن عدوى يمكن نقلها إلى شخص آخر. فلا ينتقل باللمس أو مشاركة الطعام أو القرب من شخص لديه جلد فاقد للصبغة. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا يظهر البهاق؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "لا يفسر سبب منفرد كل الحالات. وتشارك الوراثة في الاستعداد دون أن تجعل الإصابة حتمية داخل العائلة. ويصف المعهد الأمريكي أبحاث تفاعل الجينات والتاريخ العائلي مع عوامل أخرى. كما تؤكد الجمعية البريطانية أن إصابة الوالد لا تعني بالضرورة إصابة طفله. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد تسبق بعض البقع إصابة جلدية أو احتكاك أو حرق شمسي. ولا تثبت هذه الملاحظات سبباً لكل حالة، ولا تحمل المصاب مسؤولية مرضه. أما اتهام مزيج غذائي بعينه أو الوعد بحمية تعيد الصبغة للجميع فيتجاوز دليل الإرشادات الجلدية الحالية. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "subheading",
+      "text": "ما مدى شيوعه؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تقدر معلومات الجمعية البريطانية لأطباء الجلد لعام 2026 الإصابة بنحو شخص من كل مئة عالمياً. وهو تقدير سكاني تقريبي، لا تعداد دقيق أو توقع لفرد بعينه. وقد يبدأ البهاق في أي عمر، وغالباً يظهر قبل سن العشرين. [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "heading",
+      "text": "نمطان رئيسيان ومسارات متفاوتة"
+    },
+    {
+      "type": "paragraph",
+      "text": "غير القطاعي هو الشكل الأشيع، وغالباً تظهر بقعه على جانبي الجسم. أما القطاعي فيميل إلى إصابة جانب أو قطاع واحد. ويذكر المعهد الأمريكي أنه يبدأ مبكراً في كثير من الحالات، ويتقدم أشهراً ثم يستقر. لكن اسم النمط لا يحدد بدقة مستقبل كل شخص. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ولا يقتصر البهاق على جلد الوجه أو اليدين، فقد يتأثر الشعر والأغشية المخاطية. ولدى بعض الناس بقع صغيرة قليلة، بينما تكون التغيرات أوسع لدى غيرهم. ولا ينبغي تعميم قصة فردية على كل من يعيش مع الحالة. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo)"
+    },
+    {
+      "type": "heading",
+      "text": "التشخيص أكثر من التعرف إلى بقعة بيضاء"
+    },
+    {
+      "type": "paragraph",
+      "text": "يفحص الطبيب النمط والتاريخ والجلد، وقد يساعد مصباح وود في إظهار مناطق فقد الصبغة. وأحياناً يلزم فحص إضافي أو خزعة. فليست كل بقعة فاتحة بهاقاً، ولا توفر صورة على الإنترنت معلومات مساوية للتقييم السريري. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ولا يوجد تحليل دم واحد يحسم تشخيص البهاق. وقد تُطلب تحاليل للبحث عن حالات مرافقة عند الحاجة. وتزداد بعض أمراض الدرقية والمناعة الذاتية بين المصابين، لكن الارتباط لا يعني وجود مرض آخر لدى الجميع. ويُبنى التقييم على التاريخ والفحص. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "subheading",
+      "text": "أثر مرئي وتجربة غير مرئية دائماً"
+    },
+    {
+      "type": "paragraph",
+      "text": "يعاني بعض الأشخاص ضيقاً أو انتباهاً غير مرغوب أو تمييزاً، بينما يرتاح آخرون إلى مظهرهم. ولا يصح افتراض أحد الردين. ويقر المعهد الأمريكي بتأثير محتمل في صورة الذات والصحة النفسية وبفائدة الدعم. ولا يعني الاهتمام بذلك ربط قيمة الإنسان بلون جلده. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take)"
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي يمكن للعلاج تحقيقه؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يهدف العلاج إلى إبطاء فقد الصبغة أو مساعدتها على العودة أو معالجة ما يقلق الشخص. وتشمل الخيارات أدوية موضعية وعلاجاً ضوئياً تحت الإشراف وجراحة لحالات مستقرة مختارة. وتتفاوت الاستجابة بين الأشخاص ومناطق الجسم، وتحتاج وقتاً وقد لا تدوم. ولا يوجد شفاء دائم مضمون لجميع الأشكال. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "اختيار العلاج أو الجمع بين تقنياته أو عدم السعي لإعادة الصبغة قرارات فردية تناقش مع الطبيب. وتبقى الوقاية الشمسية مهمة لأن المناطق الفاقدة للصبغة قد تحترق بسهولة. والعلاج الضوئي تعرض مضبوط، لا نصيحة بالتسمير أو تقليد جدول علاجي دون تقييم. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "heading",
+      "text": "كريم روكسوليتينيب: ماذا تقول الأدلة؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "اعتمدت إدارة الغذاء والدواء الأمريكية كريم روكسوليتينيب للبهاق غير القطاعي من سن 12 سنة في يوليو 2022. ويشمل الاستخدام الموضعي المعتمد مناطق حتى 10% من سطح الجسم. وهذا اعتماد لتركيبة واستطباب محددين، لا لكل مثبطات جانوس كيناز أو كل أنواع البهاق. [المصدر · www.fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وتذكر الإدارة أن نحو 30% من المشاركين المعالجين في التجربتين الأساسيتين بلغوا تحسناً لا يقل عن 75% في مؤشر مساحة البهاق الوجهي بعد 24 أسبوعاً، مقابل نحو 10% مع كريم المقارنة. ولا يعني ذلك شفاء 75% من المرضى أو استعادة اللون في 75% من الجسم كله. [المصدر · www.fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older) [المصدر · doi.org](https://doi.org/10.1056/NEJMoa2118828)"
+    },
+    {
+      "type": "subheading",
+      "text": "حدود المؤشر"
+    },
+    {
+      "type": "paragraph",
+      "text": "يقيس المؤشر تغير البهاق في الوجه مقارنة بالبداية. وليس مقياساً شاملاً للرضا أو استجابة الجسم كله أو الشفاء الدائم. وللتجارب مشاركون وفترة متابعة محددان، فتدعم خياراً سريرياً دون ضمان بلوغ الجميع النتيجة نفسها. [المصدر · doi.org](https://doi.org/10.1056/NEJMoa2118828)"
+    },
+    {
+      "type": "heading",
+      "text": "اعتماد جديد في نوفمبر 2026"
+    },
+    {
+      "type": "paragraph",
+      "text": "في 23 نوفمبر 2026 اعتمدت الإدارة استطباب أوباداسيتينيب الفموي للبهاق غير القطاعي للبالغين والأطفال من سن 12 سنة. وخطاب الوكالة هو السجل الأولي. لذلك أصبح وصف جميع الخيارات الفموية بأنها تجريبية فقط وصفاً قديماً في الولايات المتحدة. وتُراجع البلدان الأخرى وملاءمة الفرد بصورة منفصلة. [المصدر · www.accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "لا يعني الترخيص أن الدواء مناسب لكل شخص. فقد طلب الخطاب نفسه تحديثات سلامة تخص خثار الأوردة الدماغية، أي جلطة تصيب الأوردة التي تصرف الدم من الدماغ. وينبغي للمناقشة السريرية موازنة المنافع والمخاطر الجسيمة والحالات الأخرى والمعلومات الدوائية الحالية. ولا يختار مقال علمي علاجاً لقارئ محدد. [المصدر · www.accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "البحث الواعد ليس علاجاً معتمداً تلقائياً"
+    },
+    {
+      "type": "paragraph",
+      "text": "نشرت Nature Medicine في نوفمبر 2026 نتائج تجارب STOP-V من المرحلة الثالثة لبوفورسيتينيب الفموي. وهي تختبر الفعالية والسلامة ضمن مجموعات محددة، ولا تمنح الدواء ترخيصاً بذاتها. وما زالت معلومات Incyte الطبية التي راجعناها تصفه بأنه قيد البحث. [المصدر · www.nature.com](https://www.nature.com/articles/s41591-026-04739-2) [المصدر · www.incytemi.com](https://www.incytemi.com/node/141)"
+    },
+    {
+      "type": "paragraph",
+      "text": "لذلك لا تُعرض كريمات روكسوليتينيب وأوباداسيتينيب الفموي وبوفورسيتينيب التجريبي كخيارات متبادلة. فهي تختلف في التركيبة والدليل والوضع التنظيمي. كما لا تثبت نسب دراسات منفصلة الأفضل لفرد بعينه دون مقارنة مباشرة مناسبة وسياق سريري. [المصدر · www.fda.gov](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older) [المصدر · www.accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf) [المصدر · www.nature.com](https://www.nature.com/articles/s41591-026-04739-2)"
+    },
+    {
+      "type": "heading",
+      "text": "العيش دون وعد بتطابق كامل للون"
+    },
+    {
+      "type": "paragraph",
+      "text": "تشرح البيولوجيا اختفاء الصبغة، لكنها لا تملي على الإنسان شعوره أو مظهره. وتساعد المعرفة الدقيقة على التعرف إلى التغيرات وطلب تشخيص ومناقشة اختيارات واقعية، كما تصحح خرافة أن البشرة الفاقدة للصبغة معدية أو غير نظيفة. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [المصدر · www.skinhealthinfo.org.uk](https://www.skinhealthinfo.org.uk/condition/vitiligo/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "الرسالة المفيدة تجمع التقدم والصدق: اتسعت العلاجات، ومنها اعتماد جهازي حديث، لكن النتائج الفردية تظل متفاوتة. وتحمي الرعاية الجيدة الصحة وتحترم التفضيلات وتقدم الدعم، دون تحويل أمل عودة اللون إلى ضمان. [المصدر · www.niams.nih.gov](https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take) [المصدر · www.accessdata.fda.gov](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.niams.nih.gov",
+      "url": "https://www.niams.nih.gov/health-topics/vitiligo"
+    },
+    {
+      "label": "المصدر · www.niams.nih.gov",
+      "url": "https://www.niams.nih.gov/health-topics/vitiligo/diagnosis-treatment-and-steps-to-take"
+    },
+    {
+      "label": "المصدر · www.skinhealthinfo.org.uk",
+      "url": "https://www.skinhealthinfo.org.uk/condition/vitiligo/"
+    },
+    {
+      "label": "المصدر · www.fda.gov",
+      "url": "https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older"
+    },
+    {
+      "label": "المصدر · doi.org",
+      "url": "https://doi.org/10.1056/NEJMoa2118828"
+    },
+    {
+      "label": "المصدر · www.accessdata.fda.gov",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf"
+    },
+    {
+      "label": "المصدر · www.nature.com",
+      "url": "https://www.nature.com/articles/s41591-026-04739-2"
+    },
+    {
+      "label": "المصدر · www.incytemi.com",
+      "url": "https://www.incytemi.com/node/141"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل البهاق معدٍ؟",
+      "answer": "لا. ليس عدوى تنتقل باللمس أو الطعام أو المخالطة اليومية؛ بل يتضمن فقد الخلايا المنتجة للصبغة."
+    },
+    {
+      "question": "هل يصيب البشرة الداكنة فقط؟",
+      "answer": "لا. يصيب جميع ألوان البشرة، لكن التباين بين البقع والجلد المحيط قد يكون أوضح على البشرة الداكنة."
+    },
+    {
+      "question": "هل يمكن الشفاء منه؟",
+      "answer": "لا يوجد شفاء دائم مضمون للجميع. قد يساعد العلاج على السيطرة على النشاط أو إعادة الصبغة، وتتفاوت الاستجابة ومدة بقائها."
+    },
+    {
+      "question": "هل كل الأدوية الحديثة تجريبية؟",
+      "answer": "لا. تشمل الموافقات الأمريكية كريم روكسوليتينيب وأوباداسيتينيب الفموي منذ 23 نوفمبر 2026 لغير القطاعي من سن 12 سنة. ويبقى بوفورسيتينيب تجريبياً في المعلومات المحققة."
+    }
+  ],
+  "readingTimeMinutes": 7
+}
