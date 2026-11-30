@@ -1248,5 +1248,30 @@
     "width": 1280,
     "height": 720,
     "type": "image/jpeg"
+  },
+  "/articles/birth-united-nations-charter-1945.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
+  },
+  "/articles/invention-gps-satellite-navigation.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
+  },
+  "/articles/why-russia-sold-alaska-1867.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
+  },
+  "/articles/battle-hattin-saladin-1187.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
+  },
+  "/articles/battle-ain-jalut-mamluks-mongols-1260.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
   }
 }

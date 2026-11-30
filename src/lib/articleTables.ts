@@ -8,6 +8,190 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[FOUNDATIONS30_660]]": {
+    "caption": "From wartime alliance to international organization: key dates",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1 January 1942",
+        "26 governments sign the Declaration by United Nations"
+      ],
+      [
+        "1944",
+        "Dumbarton Oaks proposals outline an organization"
+      ],
+      [
+        "25 April 1945",
+        "San Francisco Conference opens"
+      ],
+      [
+        "26 June 1945",
+        "50 countries sign the Charter"
+      ],
+      [
+        "15 October 1945",
+        "Poland signs, joining the original membership"
+      ],
+      [
+        "24 October 1945",
+        "Charter enters into force; the UN begins"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FOUNDATIONS30_661]]": {
+    "caption": "GPS: milestones in a collective invention",
+    "headers": [
+      "Year",
+      "Development"
+    ],
+    "rows": [
+      [
+        "1957",
+        "Sputnik tracking helps inspire satellite navigation research"
+      ],
+      [
+        "1958",
+        "ARPA funds development of Transit"
+      ],
+      [
+        "1960",
+        "A Transit navigation satellite reaches orbit"
+      ],
+      [
+        "1973",
+        "The modern GPS program takes shape"
+      ],
+      [
+        "1978",
+        "First GPS satellite launch"
+      ],
+      [
+        "1995",
+        "GPS achieves full operational capability"
+      ],
+      [
+        "2000",
+        "Selective Availability ends"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FOUNDATIONS30_662]]": {
+    "caption": "The Alaska purchase: agreement, transfer and payment were separate",
+    "headers": [
+      "Date",
+      "Event"
+    ],
+    "rows": [
+      [
+        "30 March 1867",
+        "Seward and Stoeckl sign the treaty"
+      ],
+      [
+        "9 April 1867",
+        "US Senate approves the treaty"
+      ],
+      [
+        "20 June 1867",
+        "Ratifications exchanged"
+      ],
+      [
+        "18 October 1867",
+        "Formal transfer at Sitka"
+      ],
+      [
+        "1 August 1868",
+        "Payment warrant for $7.2 million issued"
+      ],
+      [
+        "3 January 1959",
+        "Alaska becomes a US state"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FOUNDATIONS30_663]]": {
+    "caption": "Hattin and its aftermath: a campaign, not a single conquest",
+    "headers": [
+      "Date",
+      "Event"
+    ],
+    "rows": [
+      [
+        "Early July 1187",
+        "Saladin’s attack on Tiberias draws a Frankish response"
+      ],
+      [
+        "3 July 1187",
+        "The Frankish field army marches from Saffuriya"
+      ],
+      [
+        "4 July 1187",
+        "Saladin defeats Guy’s army at Hattin"
+      ],
+      [
+        "Summer 1187",
+        "Many towns and fortresses fall; Tyre holds out"
+      ],
+      [
+        "20 September 1187",
+        "Siege of Jerusalem begins"
+      ],
+      [
+        "2 October 1187",
+        "Jerusalem surrenders"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FOUNDATIONS30_664]]": {
+    "caption": "Ain Jalut in context: the road to the battle and its aftermath",
+    "headers": [
+      "Date",
+      "Development"
+    ],
+    "rows": [
+      [
+        "1250",
+        "A Mamluk regime emerges in Egypt"
+      ],
+      [
+        "1258",
+        "Hulegu’s army sacks Baghdad"
+      ],
+      [
+        "Early 1260",
+        "Mongol forces occupy Aleppo and Damascus"
+      ],
+      [
+        "Before September 1260",
+        "Hulegu withdraws much of his force; Kitbuqa remains"
+      ],
+      [
+        "3 September 1260",
+        "Qutuz’s coalition wins at Ain Jalut"
+      ],
+      [
+        "Later in 1260",
+        "Qutuz is assassinated; Baybars becomes sultan"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[VISION29_655]]": {
     "caption": "Heterochromia: recognise the pattern without assuming the cause",
     "headers": [

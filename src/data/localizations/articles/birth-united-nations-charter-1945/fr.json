@@ -1,0 +1,234 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/birth-united-nations-charter-1945/",
+  "path": "/fr/articles/birth-united-nations-charter-1945/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-30",
+    "terminologyChecked": true
+  },
+  "title": "Naissance de l’ONU : une Charte pour la paix",
+  "seoTitle": "Naissance de l’ONU : comprendre la Charte de 1945",
+  "seoTitleAbsolute": true,
+  "description": "De la diplomatie de guerre à San Francisco : les étapes de la création de l’ONU, le rôle de la Charte et le compromis entre égalité des États et grandes puissances.",
+  "excerpt": "De la diplomatie de guerre à San Francisco : les étapes de la création de l’ONU, le rôle de la Charte et le compromis entre égalité des États et grandes puissances.",
+  "headlineHighlights": {
+    "red": "l’ONU",
+    "gold": "Charte pour la paix"
+  },
+  "keywords": [
+    "l’ONU",
+    "Charte pour la paix"
+  ],
+  "searchIntent": "De la diplomatie de guerre à San Francisco : les étapes de la création de l’ONU, le rôle de la Charte et le compromis entre égalité des États et grandes puissances.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "image": {
+    "src": "/articles/birth-united-nations-charter-1945.jpg",
+    "alt": "Illustration par IA d’une cérémonie diplomatique internationale imaginaire",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "L’Organisation des Nations unies naît juridiquement le 24 octobre 1945, lorsque sa Charte entre en vigueur. Le traité avait été signé à San Francisco le 26 juin par 50 pays. La Pologne le signe ensuite et figure parmi les 51 membres originaires. Ces dates correspondent à des étapes différentes d’une même fondation. [Source · www.un.org](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [Source · treaties.un.org](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La question centrale était redoutable : comment éviter une nouvelle guerre mondiale tout en préservant la souveraineté des États ? La réponse prend la forme d’une organisation permanente, dotée de règles et d’institutions communes, avec un statut particulier accordé aux principales puissances alliées. Elle ne constitue pas un gouvernement mondial. [Source · www.un.org](https://www.un.org/en/about-us/un-charter/full-text)"
+    },
+    {
+      "type": "heading",
+      "text": "La Société des Nations avant l’ONU"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Société des Nations avait déjà tenté d’organiser la sécurité collective après la Première Guerre mondiale. Elle naît le 10 janvier 1920, sans parvenir à une participation universelle : les États-Unis n’y adhèrent pas. Son existence n’empêche pas une nouvelle guerre mondiale. [Source · www.ungeneva.org](https://www.ungeneva.org/en/about/league-of-nations/overview)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[FOUNDATIONS30_660]]",
+      "caption": "De l’alliance de guerre à l’organisation : repères",
+      "headings": [
+        "Date",
+        "Étape"
+      ],
+      "rows": [
+        [
+          "1er janvier 1942",
+          "26 gouvernements signent la Déclaration des Nations unies"
+        ],
+        [
+          "1944",
+          "Propositions de Dumbarton Oaks"
+        ],
+        [
+          "25 avril 1945",
+          "Ouverture de la conférence de San Francisco"
+        ],
+        [
+          "26 juin 1945",
+          "Signature de la Charte par 50 pays"
+        ],
+        [
+          "15 octobre 1945",
+          "Signature de la Pologne, membre fondateur"
+        ],
+        [
+          "24 octobre 1945",
+          "Entrée en vigueur de la Charte et naissance de l’ONU"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "L’ONU est une nouvelle organisation fondée par un nouveau traité, non une simple SDN rebaptisée. Des travaux de coopération antérieurs préparent certaines institutions ultérieures, tandis que la Société existe jusqu’en 1946. Ce chevauchement exclut l’idée d’un changement de nom en une nuit. [Source · www.ungeneva.org](https://www.ungeneva.org/en/about/league-of-nations/overview)"
+    },
+    {
+      "type": "heading",
+      "text": "Un projet de paix élaboré pendant la guerre"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’expression Nations unies désigne d’abord une coalition de guerre. Le 1er janvier 1942, les représentants de 26 gouvernements approuvent une déclaration soutenant la lutte alliée et s’engagent à ne pas conclure de paix séparée. Le nom précède donc l’organisation qui le portera. [Source · www.un.org](https://www.un.org/en/about-us/history-of-the-un/preparatory-years)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Charte de l’Atlantique de 1941 avait énoncé des principes pour la paix future. Les déclarations de Moscou de 1943 précisent ensuite le projet d’une organisation internationale générale. La construction institutionnelle commence ainsi avant la fin des combats. [Source · www.un.org](https://www.un.org/en/about-us/history-of-the-un/preparatory-years)"
+    },
+    {
+      "type": "heading",
+      "text": "De Dumbarton Oaks à San Francisco"
+    },
+    {
+      "type": "paragraph",
+      "text": "En 1944, les discussions de Dumbarton Oaks, à Washington, définissent une architecture comprenant une assemblée, un conseil de sécurité, une cour et des mécanismes de coopération. Le vote au Conseil de sécurité reste particulièrement sensible. Les grandes puissances abordent cette question à Yalta en février 1945. [Source · www.un.org](https://www.un.org/en/about-us/history-of-the-un/preparatory-years)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La conférence de San Francisco s’ouvre le 25 avril 1945. Ses participants étudient les propositions, discutent des amendements et négocient le texte en commissions. Les petits et moyens États contribuent à sa rédaction, malgré l’influence déterminante des grandes puissances sur les dispositifs de sécurité. [Source · www.un.org](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference)"
+    },
+    {
+      "type": "subheading",
+      "text": "Signer ne signifie pas encore entrer en vigueur"
+    },
+    {
+      "type": "paragraph",
+      "text": "La conférence adopte la Charte à l’unanimité le 25 juin ; les signatures suivent le lendemain. L’article 110 exige sa ratification par la Chine, la France, l’Union soviétique, le Royaume-Uni et les États-Unis, ainsi que par la majorité des autres signataires. Cette condition est remplie le 24 octobre. [Source · www.un.org](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [Source · www.un.org](https://www.un.org/en/about-us/un-charter/full-text)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Pologne n’est pas représentée à San Francisco faute de gouvernement polonais généralement reconnu. Elle signe le 15 octobre. Voilà pourquoi 50 pays participent à la signature de juin alors que l’ONU compte 51 membres originaires. Il ne manque pas une délégation sur les photographies. [Source · www.un.org](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [Source · treaties.un.org](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1)"
+    },
+    {
+      "type": "heading",
+      "text": "Que promet la Charte ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "La paix et la sécurité internationales occupent une place centrale, avec les relations amicales, la coopération et les droits humains. L’article 2 affirme l’égalité souveraine, exige le règlement pacifique des différends et interdit la menace ou l’emploi de la force contre l’intégrité territoriale ou l’indépendance politique des États. [Source · www.un.org](https://www.un.org/en/about-us/un-charter/full-text)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ces principes ne suppriment pas toute possibilité d’action militaire. L’article 51 reconnaît la légitime défense et le chapitre VII définit les responsabilités du Conseil de sécurité. Il faut lire ces dispositions ensemble pour comprendre le traité, plutôt que réduire son contenu à une formule générale sur la paix. [Source · www.un.org](https://www.un.org/en/about-us/un-charter/full-text)"
+    },
+    {
+      "type": "heading",
+      "text": "L’égalité à l’Assemblée, la puissance au Conseil"
+    },
+    {
+      "type": "paragraph",
+      "text": "Chaque membre dispose d’une voix à l’Assemblée générale. Le Conseil assume la responsabilité principale du maintien de la paix, avec cinq membres permanents issus du compromis fondateur. Il compte initialement 11 sièges. Son élargissement ultérieur à 15 ne décrit pas sa composition de 1945. [Source · www.un.org](https://www.un.org/en/about-us/un-charter/full-text)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le pouvoir des membres permanents de bloquer une décision de fond est connu comme le veto. Le compromis devait assurer la participation des États les plus puissants, mais leur privilège pouvait aussi empêcher une action collective en cas de désaccord. Cette tension appartient à la conception même de l’ONU. [Source · www.un.org](https://www.un.org/en/about-us/un-charter/full-text)"
+    },
+    {
+      "type": "subheading",
+      "text": "Six organes principaux, des fonctions distinctes"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Charte établit l’Assemblée générale, le Conseil de sécurité, le Conseil économique et social, le Conseil de tutelle, la Cour internationale de Justice et le Secrétariat. Juger un différend relevant d’une compétence, administrer une organisation et représenter les États sont des fonctions différentes, sans former les branches d’un État mondial. [Source · www.un.org](https://www.un.org/en/about-us/un-charter/full-text)"
+    },
+    {
+      "type": "heading",
+      "text": "Le travail concret se construit ensuite"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les activités aujourd’hui associées à l’ONU ne sont pas toutes prêtes en 1945. Le maintien de la paix se développe dans la pratique, à partir de l’envoi d’observateurs militaires au Moyen-Orient en 1948. L’histoire officielle distingue ces missions initiales des opérations complexes apparues plus tard. [Source · peacekeeping.un.org](https://peacekeeping.un.org/en/our-history)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Déclaration universelle des droits de l’homme est adoptée le 10 décembre 1948. C’est une déclaration de l’Assemblée générale, et non la Charte de 1945. Le premier texte pose un cadre institutionnel et des engagements généraux ; le second formule un ensemble commun de droits. [Source · www.un.org](https://www.un.org/en/about-us/universal-declaration-of-human-rights)"
+    },
+    {
+      "type": "heading",
+      "text": "Comment comprendre cet acte fondateur ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Créer l’ONU visait à rendre la coopération plus durable après la catastrophe de la guerre. Le projet reflétait aussi un monde inégal où de nombreux peuples restaient colonisés. Les dispositions sur les territoires non autonomes révèlent l’écart entre certains idéaux et la réalité politique de 1945. [Source · www.un.org](https://www.un.org/en/about-us/un-charter/full-text)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’héritage de la fondation tient à des institutions et à un langage juridique commun. Il ne repose pas sur l’idée que les guerres auraient cessé en octobre 1945. La Charte organise la gestion des conflits, avec des pouvoirs et des limites indispensables pour comprendre l’action internationale. [Source · www.un.org](https://www.un.org/en/about-us/un-charter/full-text)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · www.un.org",
+      "url": "https://www.un.org/en/about-us/history-of-the-un/preparatory-years"
+    },
+    {
+      "label": "Source · www.un.org",
+      "url": "https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference"
+    },
+    {
+      "label": "Source · www.un.org",
+      "url": "https://www.un.org/en/about-us/un-charter/full-text"
+    },
+    {
+      "label": "Source · treaties.un.org",
+      "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1"
+    },
+    {
+      "label": "Source · peacekeeping.un.org",
+      "url": "https://peacekeeping.un.org/en/our-history"
+    },
+    {
+      "label": "Source · www.un.org",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "label": "Source · www.ungeneva.org",
+      "url": "https://www.ungeneva.org/en/about/league-of-nations/overview"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Quand l’ONU est-elle née ?",
+      "answer": "Le 24 octobre 1945, lorsque les ratifications requises permettent l’entrée en vigueur de la Charte."
+    },
+    {
+      "question": "Pourquoi deux dates de fondation ?",
+      "answer": "Le 26 juin correspond à la signature ; le 24 octobre, à l’entrée en vigueur."
+    },
+    {
+      "question": "Y avait-il 50 ou 51 fondateurs ?",
+      "answer": "50 pays signent en juin. La Pologne signe le 15 octobre et compte parmi les 51 membres originaires."
+    },
+    {
+      "question": "Les casques bleus existent-ils dès 1945 ?",
+      "answer": "Le maintien de la paix se développe ensuite, avec une première mission d’observation au Moyen-Orient en 1948."
+    }
+  ],
+  "readingTimeMinutes": 6
+}

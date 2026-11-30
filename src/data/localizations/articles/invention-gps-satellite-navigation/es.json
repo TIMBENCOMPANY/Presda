@@ -1,0 +1,230 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/invention-gps-satellite-navigation/",
+  "path": "/es/articles/invention-gps-satellite-navigation/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-30",
+    "terminologyChecked": true
+  },
+  "title": "La invención del GPS: satélites que guían al mundo",
+  "seoTitle": "La invención del GPS: historia y funcionamiento",
+  "seoTitleAbsolute": true,
+  "description": "De Sputnik al teléfono: cómo nació el GPS, por qué utiliza relojes atómicos y varios satélites, y qué factores limitan la precisión de la navegación.",
+  "excerpt": "De Sputnik al teléfono: cómo nació el GPS, por qué utiliza relojes atómicos y varios satélites, y qué factores limitan la precisión de la navegación.",
+  "headlineHighlights": {
+    "red": "GPS",
+    "gold": "satélites que guían al mundo"
+  },
+  "keywords": [
+    "GPS",
+    "satélites que guían al mundo"
+  ],
+  "searchIntent": "De Sputnik al teléfono: cómo nació el GPS, por qué utiliza relojes atómicos y varios satélites, y qué factores limitan la precisión de la navegación.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "image": {
+    "src": "/articles/invention-gps-satellite-navigation.jpg",
+    "alt": "Ilustración con IA de satélites y un mapa móvil sobre una carretera costera imaginaria",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El GPS calcula la posición de un receptor midiendo el tiempo de viaje de señales de radio procedentes de satélites con posiciones conocidas. Una solución autónoma tridimensional utiliza normalmente cuatro satélites como mínimo para resolver la ubicación y el error del reloj. El punto azul no nace de una fotografía del usuario tomada desde el espacio. [Fuente · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Fuente · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fue una invención colectiva que pasó de la navegación militar a la infraestructura civil. La sencillez del teléfono esconde predicciones orbitales, estaciones terrestres, relojes atómicos y décadas de miniaturización. El resultado parece instantáneo porque el usuario no observa esa complejidad. [Fuente · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [Fuente · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+    },
+    {
+      "type": "heading",
+      "text": "Antes del GPS, escuchar Sputnik"
+    },
+    {
+      "type": "paragraph",
+      "text": "Tras el lanzamiento de Sputnik en 1957, investigadores utilizaron cambios de frecuencia para determinar su órbita. La idea podía invertirse: una órbita conocida permitía localizar al receptor. Este método basado en el efecto Doppler sustentó Transit, un sistema temprano de navegación de la Armada estadounidense. [Fuente · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation) [Fuente · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[FOUNDATIONS30_661]]",
+      "caption": "GPS: hitos de una invención colectiva",
+      "headings": [
+        "Año",
+        "Avance"
+      ],
+      "rows": [
+        [
+          "1957",
+          "El seguimiento de Sputnik inspira nuevas investigaciones"
+        ],
+        [
+          "1958",
+          "ARPA financia el desarrollo de Transit"
+        ],
+        [
+          "1960",
+          "Un satélite de navegación Transit llega a órbita"
+        ],
+        [
+          "1973",
+          "Toma forma el programa GPS moderno"
+        ],
+        [
+          "1978",
+          "Primer lanzamiento de un satélite GPS"
+        ],
+        [
+          "1995",
+          "Plena capacidad operativa"
+        ],
+        [
+          "2000",
+          "Termina la disponibilidad selectiva"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "ARPA financió el desarrollo de Transit en 1958 y un satélite de navegación llegó a órbita en 1960. Fue un precursor importante, pero no el GPS actual con otro nombre. Su método y cobertura eran diferentes del posicionamiento continuo que se desarrolló después. [Fuente · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation)"
+    },
+    {
+      "type": "heading",
+      "text": "¿Quién inventó el GPS?"
+    },
+    {
+      "type": "paragraph",
+      "text": "El programa moderno tomó forma en 1973 como un esfuerzo de defensa que reunió investigaciones anteriores. Contribuyeron los programas 621B de la Fuerza Aérea y Timation de la Armada. La dirección de Bradford Parkinson y los trabajos de Roger Easton sobre tiempo forman parte de una historia compartida por numerosas instituciones y equipos. [Fuente · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [Fuente · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los cálculos de Gladys West en Dahlgren también contribuyeron a la geodesia por satélite y a modelar la Tierra con precisión. Su trabajo recuerda que no basta con conocer la nave: describir la superficie donde se sitúa el receptor ayuda a dar sentido a las coordenadas. Ningún nombre explica por sí solo toda la invención. [Fuente · www.war.gov](https://www.war.gov/News/Feature-Stories/Story/Article/3700859/navy-scientist-helped-develop-gps/)"
+    },
+    {
+      "type": "subheading",
+      "text": "De los prototipos al servicio mundial"
+    },
+    {
+      "type": "paragraph",
+      "text": "El primer satélite GPS se lanzó en 1978 y la plena capacidad operativa llegó en 1995. Son etapas de un desarrollo progresivo, no una aparición repentina. Las estaciones terrestres, los receptores y los procedimientos debían evolucionar junto con los vehículos espaciales. [Fuente · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+    },
+    {
+      "type": "heading",
+      "text": "¿Cómo calcula la posición un receptor?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los satélites transmiten información temporal y orbital. El receptor compara la emisión con la llegada para estimar una distancia. Como su reloj tiene un desfase, se habla de pseudodistancia. Varias mediciones permiten calcular tres coordenadas y corregir el error de tiempo. [Fuente · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Fuente · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El método suele llamarse trilateración porque utiliza distancias, en vez de la triangulación basada en ángulos. Cuatro satélites son el mínimo habitual para una solución autónoma tridimensional con un desfase de reloj desconocido. Más observaciones pueden mejorar la geometría y la solidez del cálculo. [Fuente · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+    },
+    {
+      "type": "subheading",
+      "text": "¿Por qué interviene Einstein?"
+    },
+    {
+      "type": "paragraph",
+      "text": "El movimiento y la gravedad afectan al ritmo de los relojes. El NIST explica que ambos efectos harían avanzar los relojes GPS unos 38 microsegundos diarios respecto a los terrestres sin compensación. Como las señales viajan a la velocidad de la luz, esas diferencias importan. El sistema incorpora correcciones relativistas. [Fuente · www.nist.gov](https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test)"
+    },
+    {
+      "type": "heading",
+      "text": "El giro civil del año 2000"
+    },
+    {
+      "type": "paragraph",
+      "text": "El GPS nació como sistema militar, pero su señal civil se ofrece sin una suscripción al servicio satelital. En mayo de 2000, Estados Unidos dejó de utilizar la disponibilidad selectiva, que degradaba deliberadamente la precisión civil. La decisión hizo más útil el posicionamiento para usuarios civiles. [Fuente · archive.gps.gov](https://archive.gps.gov/systems/gps/) [Fuente · archive.gps.gov](https://archive.gps.gov/systems/gps/modernization/sa/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "No eliminó todos los errores ni creó por sí sola las aplicaciones de navegación. El acceso a señales útiles y la reducción de tamaño de los receptores fueron desarrollos distintos. Su combinación permitió que la navegación portátil se convirtiera en algo práctico. [Fuente · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [Fuente · archive.gps.gov](https://archive.gps.gov/systems/gps/modernization/sa/)"
+    },
+    {
+      "type": "heading",
+      "text": "¿Por qué se mueve a veces el punto azul?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Edificios, árboles y puentes pueden bloquear o reflejar las señales. También influyen la atmósfera, la geometría de los satélites y el diseño del receptor. La guía archivada de GPS.gov cita unos 4,9 metros como precisión típica de un teléfono a cielo abierto, sin garantizarla en cualquier calle o dispositivo. [Fuente · archive.gps.gov](https://archive.gps.gov/systems/gps/performance/accuracy/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Equipos especializados, varias frecuencias y servicios de corrección pueden lograr mucha más precisión bajo condiciones adecuadas. La calidad de la señal espacial no equivale al error de posición del usuario. Una dirección equivocada también puede ser un problema del mapa, no de recepción. [Fuente · archive.gps.gov](https://archive.gps.gov/systems/gps/performance/accuracy/)"
+    },
+    {
+      "type": "heading",
+      "text": "Mucho más que navegación"
+    },
+    {
+      "type": "paragraph",
+      "text": "El GPS proporciona posicionamiento, navegación y tiempo. Sus relojes permiten sincronizar sistemas además de guiar vehículos. El segmento espacial emite; el de control supervisa y actualiza; el del usuario reúne los receptores. La fiabilidad depende de los tres, no solo de poner satélites en órbita. [Fuente · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Fuente · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "GPS designa la constelación estadounidense; GNSS es la categoría más amplia de navegación por satélite. Un teléfono puede combinar constelaciones con otras fuentes de ubicación. Mapa, conexión móvil y receptor realizan tareas distintas, aunque una misma pantalla los presente juntos. [Fuente · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.darpa.mil",
+      "url": "https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation"
+    },
+    {
+      "label": "Fuente · www.darpa.mil",
+      "url": "https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers"
+    },
+    {
+      "label": "Fuente · www.history.navy.mil",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html"
+    },
+    {
+      "label": "Fuente · www.spaceforce.mil",
+      "url": "https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/"
+    },
+    {
+      "label": "Fuente · archive.gps.gov",
+      "url": "https://archive.gps.gov/systems/gps/"
+    },
+    {
+      "label": "Fuente · archive.gps.gov",
+      "url": "https://archive.gps.gov/systems/gps/performance/accuracy/"
+    },
+    {
+      "label": "Fuente · archive.gps.gov",
+      "url": "https://archive.gps.gov/systems/gps/modernization/sa/"
+    },
+    {
+      "label": "Fuente · www.nist.gov",
+      "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+    },
+    {
+      "label": "Fuente · www.war.gov",
+      "url": "https://www.war.gov/News/Feature-Stories/Story/Article/3700859/navy-scientist-helped-develop-gps/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Necesita Internet el GPS?",
+      "answer": "Recibir la señal satelital no requiere Internet. Descargar mapas, consultar tráfico y otras funciones puede necesitar datos."
+    },
+    {
+      "question": "¿Por qué se necesitan normalmente cuatro satélites?",
+      "answer": "Para calcular tres coordenadas y el desfase del reloj del receptor."
+    },
+    {
+      "question": "¿Quién inventó el GPS?",
+      "answer": "Fue un programa estadounidense que reunió muchos equipos y trabajos previos de navegación, tiempo y geodesia."
+    },
+    {
+      "question": "¿Qué precisión tiene un teléfono?",
+      "answer": "La guía oficial archivada cita unos 4,9 metros a cielo abierto como ejemplo típico. El equipo y las condiciones pueden cambiar mucho el resultado."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

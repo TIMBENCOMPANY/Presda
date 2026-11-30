@@ -1,0 +1,230 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/invention-gps-satellite-navigation/",
+  "path": "/ar/articles/invention-gps-satellite-navigation/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-30",
+    "terminologyChecked": true
+  },
+  "title": "اختراع GPS: ثورة في الملاحة",
+  "seoTitle": "اختراع GPS: تاريخ الملاحة بالأقمار وطريقة عملها",
+  "seoTitleAbsolute": true,
+  "description": "من سبوتنيك والملاحة البحرية إلى الهاتف: كيف تطور GPS، ولماذا يحتاج إلى ساعات دقيقة وأقمار متعددة، وما أسباب أخطاء تحديد الموقع؟",
+  "excerpt": "من سبوتنيك والملاحة البحرية إلى الهاتف: كيف تطور GPS، ولماذا يحتاج إلى ساعات دقيقة وأقمار متعددة، وما أسباب أخطاء تحديد الموقع؟",
+  "headlineHighlights": {
+    "red": "GPS",
+    "gold": "ثورة في الملاحة"
+  },
+  "keywords": [
+    "GPS",
+    "ثورة في الملاحة"
+  ],
+  "searchIntent": "من سبوتنيك والملاحة البحرية إلى الهاتف: كيف تطور GPS، ولماذا يحتاج إلى ساعات دقيقة وأقمار متعددة، وما أسباب أخطاء تحديد الموقع؟",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "image": {
+    "src": "/articles/invention-gps-satellite-navigation.jpg",
+    "alt": "رسم بالذكاء الاصطناعي لأقمار وهاتف يعرض خريطة فوق طريق ساحلي متخيل",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "يحدد GPS موقع جهاز الاستقبال بقياس زمن وصول إشارات راديوية من أقمار معروفة المواقع. ويحتاج الحل المستقل المعتاد في ثلاثة أبعاد إلى أربعة أقمار على الأقل لحساب الموقع وخطأ ساعة الجهاز. فالنقطة الزرقاء نتيجة حساب للزمن والهندسة، وليست صورة يلتقطها قمر للشخص في الشارع. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "كان الاختراع جهداً هندسياً جماعياً انتقل من الملاحة العسكرية إلى البنية الأساسية المدنية. وتخفي سهولة الهاتف تنبؤات بالمدارات ومحطات تحكم وساعات ذرية وعقوداً من تطوير أجهزة أصغر. لا يرى المستخدم هذه المنظومة، لكنه يعتمد على عمل أجزائها معاً. [المصدر · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+    },
+    {
+      "type": "heading",
+      "text": "قبل GPS: الإصغاء إلى سبوتنيك"
+    },
+    {
+      "type": "paragraph",
+      "text": "بعد إطلاق سبوتنيك عام 1957 وجد باحثون أن تغير تردد إشاراته يساعد على حساب مداره. ويمكن عكس المبدأ: إذا عرفنا مدار القمر أمكن استخدام الإشارة لتحديد موقع المستقبل. قامت على تأثير دوبلر منظومة ترانزيت المبكرة التابعة للبحرية الأمريكية. [المصدر · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation) [المصدر · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[FOUNDATIONS30_661]]",
+      "caption": "GPS: محطات اختراع جماعي",
+      "headings": [
+        "السنة",
+        "التطور"
+      ],
+      "rows": [
+        [
+          "1957",
+          "تتبع سبوتنيك يلهم أبحاث الملاحة الفضائية"
+        ],
+        [
+          "1958",
+          "تمويل ARPA لتطوير ترانزيت"
+        ],
+        [
+          "1960",
+          "قمر ملاحي من ترانزيت يصل إلى المدار"
+        ],
+        [
+          "1973",
+          "تبلور برنامج GPS الحديث"
+        ],
+        [
+          "1978",
+          "إطلاق أول قمر GPS"
+        ],
+        [
+          "1995",
+          "بلوغ القدرة التشغيلية الكاملة"
+        ],
+        [
+          "2000",
+          "إنهاء الإتاحة الانتقائية"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "مولت ARPA تطوير ترانزيت عام 1958، ووصل قمر ملاحي إلى المدار عام 1960. كان النظام سلفاً مهماً، لكنه ليس GPS الحالي باسم مختلف. فقد اختلفت طريقة القياس والتغطية عن منظومة تحديد الموقع المستمر التي تطورت لاحقاً. [المصدر · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation)"
+    },
+    {
+      "type": "heading",
+      "text": "من اخترع GPS؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تبلور البرنامج الحديث عام 1973 ضمن جهد دفاعي أمريكي جمع أبحاثاً سابقة، منها برنامج 621B للقوات الجوية وتايميشن للبحرية. وتدخل قيادة برادفورد باركنسون للبرنامج وأعمال روجر إيستون في التوقيت ضمن تاريخ شاركت فيه مؤسسات وفرق كثيرة، لا مخترع منفرد فقط. [المصدر · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وأسهمت أعمال غلاديس ويست الرياضية في منشأة دالغرين البحرية في الجيوديسيا الفضائية والنمذجة الدقيقة للأرض. وتكشف مساهمتها أن فهم الاختراع لا يتوقف عند القمر: وصف سطح الأرض جزء من جعل الإحداثيات ذات معنى. ولا يستطيع اسم واحد تلخيص كل مكونات المنظومة. [المصدر · www.war.gov](https://www.war.gov/News/Feature-Stories/Story/Article/3700859/navy-scientist-helped-develop-gps/)"
+    },
+    {
+      "type": "subheading",
+      "text": "من النماذج الأولى إلى الخدمة العالمية"
+    },
+    {
+      "type": "paragraph",
+      "text": "أطلق أول قمر GPS عام 1978، وبلغ النظام قدرته التشغيلية الكاملة عام 1995. تصف هذه التواريخ تطوراً تدريجياً، لا لحظة ظهور اختراع مكتمل دفعة واحدة. فقد تطورت المحطات والأجهزة وإجراءات التشغيل بالتوازي مع الأقمار نفسها. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+    },
+    {
+      "type": "heading",
+      "text": "كيف يحسب الجهاز موقعه؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تبث الأقمار معلومات عن التوقيت والمدار. ويقارن الجهاز زمن الإرسال بزمن الاستقبال لتقدير المسافة. ولأن ساعته ليست مطابقة تماماً لساعات الأقمار، يسمى القياس مسافة كاذبة أو شبه مسافة. وتتيح القياسات المتعددة حساب إحداثيات المكان الثلاثة وتصحيح انحراف الساعة. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تعرف الطريقة غالباً بالتثليث بالمسافات، تمييزاً لها عن التثليث بالزوايا. وأربعة أقمار هي الحد المعتاد لحل مستقل ثلاثي الأبعاد مع انحراف ساعة مجهول. وقد تحسن الأقمار والقياسات الإضافية هندسة الحل ومتانته؛ ورسم ثلاثة أقمار لا يعرض الحساب الكامل. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+    },
+    {
+      "type": "subheading",
+      "text": "لماذا تدخل نسبية أينشتاين في الملاحة؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تؤثر الحركة والجاذبية في معدل عمل الساعات. ويوضح NIST أن الأثرين معاً سيجعلان ساعات أقمار GPS تتقدم بنحو 38 ميكروثانية يومياً مقارنة بالساعات الأرضية من دون تعويض. ولأن الإشارات تسير بسرعة الضوء، تصبح هذه الفروق الصغيرة مهمة، فتدخل التصحيحات النسبية في النظام. [المصدر · www.nist.gov](https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test)"
+    },
+    {
+      "type": "heading",
+      "text": "التحول المدني عام 2000"
+    },
+    {
+      "type": "paragraph",
+      "text": "بدأ GPS لأغراض عسكرية، لكن خدمته المدنية أصبحت متاحة من دون اشتراك في إشارة الأقمار. وفي مايو 2000 أوقفت الولايات المتحدة الإتاحة الانتقائية، أي الإضعاف المتعمد لدقة الاستخدام المدني. جعل ذلك تحديد الموقع أكثر فائدة للمستخدمين المدنيين في العالم. [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/) [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/modernization/sa/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "لم يلغ القرار كل الأخطاء، ولم ينشئ تطبيقات الملاحة وحده. فتحسين الإشارات وتصغير إلكترونيات الاستقبال مساران مختلفان اجتمعا لجعل الملاحة المحمولة عملية. ولذلك لا يصح اختزال ظهور الهاتف الملاحي في قرار سياسي واحد أو شريحة إلكترونية واحدة. [المصدر · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/modernization/sa/)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا تتحرك النقطة الزرقاء أحياناً؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد تحجب المباني والأشجار والجسور الإشارات أو تعكسها. وتؤثر أيضاً ظروف الغلاف الجوي وتوزيع الأقمار وتصميم الجهاز. وتورد إرشادات GPS.gov المؤرشفة نحو 4.9 أمتار لدقة هاتف نموذجية تحت سماء مكشوفة، لا ضماناً لكل جهاز وشارع ووقت. [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/performance/accuracy/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يمكن للمستقبلات المتخصصة والترددات المتعددة وخدمات التصحيح تحقيق دقة أعلى بكثير في ظروف مناسبة. فدقة الإشارة في الفضاء ليست خطأ موقع المستخدم نفسه. وقد يكون الوصول إلى عنوان خاطئ ناتجاً من بيانات الخريطة، لا خلل قياس الإشارات الفضائية. [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/performance/accuracy/)"
+    },
+    {
+      "type": "heading",
+      "text": "الملاحة جزء من القصة فقط"
+    },
+    {
+      "type": "paragraph",
+      "text": "يوفر GPS تحديد الموقع والملاحة والتوقيت، فتساعد ساعاته على مزامنة أنظمة متعددة. يبث القطاع الفضائي الإشارات، ويراقب قطاع التحكم المنظومة ويحدثها، وتشكل أجهزة الاستقبال قطاع المستخدم. لذلك يحتاج التشغيل الموثوق إلى أكثر من إطلاق أقمار في المدار. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يشير GPS إلى الكوكبة الأمريكية، بينما GNSS اسم أوسع لأنظمة الملاحة الفضائية. وقد يجمع الهاتف عدة كوكبات مع مدخلات أخرى لتحديد المكان. وتؤدي الخريطة واتصال البيانات ومستقبل الأقمار وظائف مختلفة، رغم ظهورها معاً على شاشة واحدة. [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.darpa.mil",
+      "url": "https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation"
+    },
+    {
+      "label": "المصدر · www.darpa.mil",
+      "url": "https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers"
+    },
+    {
+      "label": "المصدر · www.history.navy.mil",
+      "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html"
+    },
+    {
+      "label": "المصدر · www.spaceforce.mil",
+      "url": "https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/"
+    },
+    {
+      "label": "المصدر · archive.gps.gov",
+      "url": "https://archive.gps.gov/systems/gps/"
+    },
+    {
+      "label": "المصدر · archive.gps.gov",
+      "url": "https://archive.gps.gov/systems/gps/performance/accuracy/"
+    },
+    {
+      "label": "المصدر · archive.gps.gov",
+      "url": "https://archive.gps.gov/systems/gps/modernization/sa/"
+    },
+    {
+      "label": "المصدر · www.nist.gov",
+      "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
+    },
+    {
+      "label": "المصدر · www.war.gov",
+      "url": "https://www.war.gov/News/Feature-Stories/Story/Article/3700859/navy-scientist-helped-develop-gps/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل يحتاج GPS إلى الإنترنت؟",
+      "answer": "استقبال إشارة الأقمار لا يحتاج اتصالاً بالإنترنت. وقد تحتاج الخرائط وحركة المرور وبعض وظائف التطبيق إلى بيانات."
+    },
+    {
+      "question": "لماذا نحتاج عادة إلى أربعة أقمار؟",
+      "answer": "لحساب إحداثيات الموقع الثلاثة وتصحيح انحراف ساعة جهاز الاستقبال."
+    },
+    {
+      "question": "من اخترع GPS؟",
+      "answer": "نتج عن برنامج دفاعي أمريكي جمع فرقاً متعددة وأبحاث الملاحة والتوقيت والجيوديسيا، وليس مخترعاً واحداً."
+    },
+    {
+      "question": "ما دقة GPS في الهاتف؟",
+      "answer": "تورد الإرشادات الرسمية المؤرشفة نحو 4.9 أمتار تحت سماء مكشوفة كمثال نموذجي، وقد تتغير النتيجة كثيراً بحسب الظروف والجهاز."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

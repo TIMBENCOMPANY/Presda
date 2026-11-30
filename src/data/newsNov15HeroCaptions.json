@@ -1114,5 +1114,35 @@
     "fr": "Illustration éditoriale générée par IA, fournie pour PRESDA. Lunettes, livre et atelier imaginaires, pas des objets de musée photographiés. Leur association ne documente ni date, ni inventeur, ni modèle de verre précis.",
     "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. النظارات والكتاب والورشة متخيلة وليست مقتنيات متحفية مصورة. ولا يوثق جمعها تاريخاً أو مخترعاً أو تصميماً بصرياً محدداً.",
     "es": "Ilustración editorial generada con IA y suministrada para PRESDA. Gafas, libro y taller imaginados, no objetos de museo fotografiados. La combinación no documenta una fecha, un inventor o un diseño óptico concreto."
+  },
+  "birth-united-nations-charter-1945": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. This imagined diplomatic scene is not an accurate reconstruction of the 1945 Charter signing. Figures, flags and setting are illustrative.",
+    "fr": "Illustration éditoriale générée par IA, fournie pour PRESDA. Scène diplomatique imaginaire, sans reconstitution fidèle de la signature de 1945. Personnages, drapeaux et décor sont illustratifs.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. مشهد دبلوماسي متخيل، لا توثيق لتوقيع ميثاق 1945 أو لشخصياته وأعلامه وقاعته.",
+    "es": "Ilustración editorial generada con IA y suministrada para PRESDA. Escena diplomática imaginaria, no reconstrucción fiel de la firma de 1945. Figuras, banderas y escenario son ilustrativos."
+  },
+  "invention-gps-satellite-navigation": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. Imagined scene, not a technical diagram. Satellite positions, signal paths and scales are illustrative; the three shown do not represent a complete positioning solution.",
+    "fr": "Illustration éditoriale générée par IA, fournie pour PRESDA. Scène imaginaire, sans valeur de schéma technique ni respect des échelles. Les trois satellites représentés ne constituent pas une solution complète de positionnement.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. مشهد متخيل، لا مخطط تقني بمقياس دقيق. الأقمار الثلاثة المرسومة لا تمثل حلاً كاملاً لتحديد الموقع.",
+    "es": "Ilustración editorial generada con IA y suministrada para PRESDA. Escena imaginaria, no diagrama técnico a escala. Los tres satélites dibujados no representan una solución completa de posicionamiento."
+  },
+  "why-russia-sold-alaska-1867": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. An imagined diplomatic reconstruction, not a record of the actual signatories or the 1867 ceremony. Faces, uniforms, map and flags are illustrative.",
+    "fr": "Illustration éditoriale générée par IA, fournie pour PRESDA. Scène diplomatique imaginaire, sans représentation documentée des signataires ni de la cérémonie de 1867. Visages, uniformes, carte et drapeaux sont illustratifs.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. مشهد دبلوماسي متخيل لا يوثق الموقعين الفعليين أو مراسم 1867؛ الوجوه والأزياء والخريطة والأعلام توضيحية.",
+    "es": "Ilustración editorial generada con IA y suministrada para PRESDA. Reconstrucción imaginaria, no registro de los firmantes reales ni de la ceremonia de 1867. Rostros, uniformes, mapa y banderas son ilustrativos."
+  },
+  "battle-hattin-saladin-1187": {
+    "en": "AI-generated historical illustration supplied for PRESDA. An imagined scene inspired by Hattin, not a documented reconstruction of Saladin’s appearance, troop positions, clothing or banners.",
+    "fr": "Illustration historique générée par IA, fournie pour PRESDA. Scène inspirée de Hattin, sans reconstitution documentée du visage de Saladin, des positions, des tenues ou des bannières.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي ومقدم لـ PRESDA، مستوحى من حطين. لا يوثق ملامح صلاح الدين أو مواقع القوات وأزياءها وأعلامها.",
+    "es": "Ilustración histórica generada con IA y suministrada para PRESDA. Escena inspirada en Hattin, sin reconstrucción documentada del rostro de Saladino, posiciones, ropa o estandartes."
+  },
+  "battle-ain-jalut-mamluks-mongols-1260": {
+    "en": "AI-generated historical illustration supplied for PRESDA. An imagined scene inspired by Ain Jalut, not evidence of the commanders’ faces, battlefield layout, uniforms or historically verified banners.",
+    "fr": "Illustration historique générée par IA, fournie pour PRESDA. Scène inspirée d’Aïn Djalout ; les visages, le dispositif, les tenues et les bannières ne constituent pas une reconstitution documentée.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي ومقدم لـ PRESDA، مستوحى من عين جالوت. الوجوه ومواقع القتال والأزياء والأعلام متخيلة وليست إعادة بناء موثقة.",
+    "es": "Ilustración histórica generada con IA y suministrada para PRESDA. Escena inspirada en Ain Yalut, no prueba de rostros, disposición del campo, uniformes o estandartes verificados."
   }
 }
