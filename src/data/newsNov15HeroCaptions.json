@@ -1174,5 +1174,35 @@
     "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Paysage, formations, bannières et participants sont imaginaires. Aucun personnage n’est identifié au prophète Muhammad ou à un compagnon nommé.",
     "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. الأرض والتشكيلات والرايات والشخصيات متخيلة. لا تعرف أي شخصية بأنها النبي محمد أو أحد الصحابة بأسمائهم.",
     "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. Terreno, formaciones, banderas y participantes son imaginarios. Ninguna figura representa de forma identificada al profeta Mahoma ni a un compañero concreto."
+  },
+  "treaty-hudaybiyyah-628-history": {
+    "en": "AI-generated historical reconstruction supplied for PRESDA. Delegates, setting and writing are imagined. This is not a facsimile of the treaty, and no figure is identified as the Prophet Muhammad or a named companion.",
+    "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Délégués, décor et écriture sont imaginaires. Ce n’est pas un fac-similé ; aucune figure n’est identifiée au prophète Muhammad ou à un compagnon nommé.",
+    "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. الأشخاص والمكان والكتابة متخيلة، وليست الوثيقة نسخة من المعاهدة. لا تعرف أي شخصية بأنها النبي محمد أو أحد الصحابة بأسمائهم.",
+    "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. Delegados, entorno y escritura son imaginarios. No es un facsímil; ninguna figura identifica al profeta Mahoma ni a un compañero concreto."
+  },
+  "tariq-ibn-ziyad-conquest-al-andalus-711": {
+    "en": "AI-generated historical reconstruction supplied for PRESDA. The commander is an imagined representation, not a known portrait of Tariq. Clothing, banners, ships and troop formations are illustrative.",
+    "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Le commandant est imaginé, pas un portrait connu de Tariq. Vêtements, bannières, bateaux et formations sont illustratifs.",
+    "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. القائد تصور فني، لا صورة معروفة لطارق. الملابس والرايات والسفن والتشكيلات توضيحية وليست أدلة على تفاصيل حملة 711.",
+    "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. El comandante es imaginario, no un retrato conocido de Táriq. Vestimenta, banderas, barcos y formaciones son ilustrativos."
+  },
+  "geneva-conventions-history-rules-war": {
+    "en": "AI-generated historical illustration supplied for PRESDA. This composite medical scene is not an archival photograph of Solferino or a Geneva treaty conference. People, setting and document are imagined.",
+    "fr": "Illustration historique générée par IA, fournie pour PRESDA. Scène composite, pas photographie de Solférino ni d’une conférence de Genève. Personnes, décor et document sont imaginaires.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. مشهد مركب لا يمثل صورة أرشيفية لسولفرينو أو مؤتمر لجنيف. الأشخاص والمكان والوثيقة متخيلة.",
+    "es": "Ilustración histórica generada con IA y suministrada para PRESDA. Escena compuesta, no fotografía de Solferino ni de una conferencia de Ginebra. Personas, entorno y documento son imaginarios."
+  },
+  "fall-granada-1492-end-al-andalus": {
+    "en": "AI-generated historical reconstruction supplied for PRESDA. The meeting, participants, clothing and setting are imagined, not an eyewitness record of the surrender or an accurate reconstruction of its ceremony.",
+    "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Rencontre, personnages, vêtements et décor imaginaires, sans valeur de témoignage oculaire ni de reconstitution exacte des cérémonies.",
+    "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. اللقاء والأشخاص والملابس والمكان متخيلة، ولا تمثل شهادة عيان أو توثيقا دقيقا لمراسم تسليم غرناطة.",
+    "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. Encuentro, figuras, vestimenta y entorno son imaginarios, no testimonio presencial ni reconstrucción exacta de las ceremonias."
+  },
+  "abbas-ibn-firnas-flight-history-evidence": {
+    "en": "AI-generated historical reconstruction supplied for PRESDA. The portrait, wings and launch are imagined. The cityscape includes later architecture and does not document ninth-century Córdoba or a verified aircraft design.",
+    "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Portrait, ailes et envol sont imaginés. Le paysage comprend des édifices postérieurs et ne documente ni Cordoue au IXe siècle ni un appareil vérifié.",
+    "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. الوجه والجناحان والانطلاق تخيلات فنية. تضم المدينة عمارة من عصور لاحقة، ولا توثق قرطبة في القرن التاسع أو تصميما مثبتا لآلة طيران.",
+    "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. Retrato, alas y despegue son imaginarios. La ciudad incluye arquitectura posterior y no documenta la Córdoba del siglo IX ni un aparato verificado."
   }
 }

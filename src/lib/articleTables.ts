@@ -8,6 +8,190 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[PACTS32_670]]": {
+    "caption": "The agreement within the early Medinan period",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "622",
+        "Hijra from Mecca to Medina"
+      ],
+      [
+        "624",
+        "Battle of Badr"
+      ],
+      [
+        "Dhu al-Qadah, 6 AH / 628",
+        "Negotiations and truce at Hudaybiyyah"
+      ],
+      [
+        "7 AH / 629",
+        "Muslims perform the postponed lesser pilgrimage"
+      ],
+      [
+        "8 AH / 630",
+        "The truce breaks down amid conflict between allies; Muhammad enters Mecca"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[PACTS32_671]]": {
+    "caption": "The conquest and the distance between its sources",
+    "headers": [
+      "Date or period",
+      "What it establishes"
+    ],
+    "rows": [
+      [
+        "711",
+        "Tariq’s crossing from North Africa and defeat of Roderic’s forces"
+      ],
+      [
+        "712",
+        "Musa ibn Nusayr brings another army into Iberia"
+      ],
+      [
+        "Around 714",
+        "Traditions place the recall of Tariq and Musa to the eastern court"
+      ],
+      [
+        "754",
+        "An early Latin chronicle records the conquest and its consequences"
+      ],
+      [
+        "Ninth century",
+        "Ibn Abd al-Hakam’s Arabic narrative preserves later traditions"
+      ],
+      [
+        "Twelfth century and later",
+        "Ship-burning accounts appear in much later writing"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[PACTS32_672]]": {
+    "caption": "From battlefield relief to a wider treaty framework",
+    "headers": [
+      "Date",
+      "Development"
+    ],
+    "rows": [
+      [
+        "24 June 1859",
+        "Battle of Solferino; Dunant helps the wounded in its aftermath"
+      ],
+      [
+        "1862",
+        "Dunant publishes A Memory of Solferino"
+      ],
+      [
+        "1863",
+        "The committee that becomes the ICRC is established"
+      ],
+      [
+        "22 August 1864",
+        "First Geneva Convention signed"
+      ],
+      [
+        "1906 and 1929",
+        "Revisions and further treaty development"
+      ],
+      [
+        "12 August 1949",
+        "Four Geneva Conventions adopted"
+      ],
+      [
+        "1977",
+        "Additional Protocols I and II"
+      ],
+      [
+        "2005",
+        "Additional Protocol III introduces the red crystal emblem"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[PACTS32_673]]": {
+    "caption": "A political ending followed by a longer transformation",
+    "headers": [
+      "Date",
+      "Development"
+    ],
+    "rows": [
+      [
+        "1238",
+        "Muhammad I establishes his seat in Granada and begins developing the Nasrid Alhambra"
+      ],
+      [
+        "1482–1492",
+        "Campaigns of the Granada War"
+      ],
+      [
+        "25 November 1491",
+        "Capitulations for the city’s surrender agreed"
+      ],
+      [
+        "2 January 1492",
+        "Transfer of Granada, the conventional date of the Nasrid state’s fall"
+      ],
+      [
+        "1499–1501",
+        "Pressure for conversion and revolts transform the settlement"
+      ],
+      [
+        "1502",
+        "Baptism or departure imposed on Muslims in the Crown of Castile"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[PACTS32_674]]": {
+    "caption": "A life and a changing historical record",
+    "headers": [
+      "Period",
+      "Evidence or context"
+    ],
+    "rows": [
+      [
+        "Ninth century",
+        "Ibn Firnas works in the Umayyad court culture of Córdoba"
+      ],
+      [
+        "Reign of Abd al-Rahman II, 822–852",
+        "Chronicle material associates him with an armillary sphere"
+      ],
+      [
+        "Reign of Muhammad I, 852–886",
+        "Accounts describe a water clock made for the ruler"
+      ],
+      [
+        "Usually dated to 887",
+        "Traditional date of Ibn Firnas’s death"
+      ],
+      [
+        "Eleventh century",
+        "Ibn Hayyan compiles the chronicle preserving an earlier flight account"
+      ],
+      [
+        "1999",
+        "Publication of the recovered manuscript facsimile opens new research"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[TURNING31_665]]": {
     "caption": "A battle and its dynastic consequences",
     "headers": [

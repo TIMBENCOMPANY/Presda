@@ -1,0 +1,274 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/geneva-conventions-history-rules-war/",
+  "path": "/es/articles/geneva-conventions-history-rules-war/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-30",
+    "terminologyChecked": true
+  },
+  "title": "Los Convenios de Ginebra: cómo se construyeron reglas para la guerra",
+  "seoTitle": "Convenios de Ginebra: historia, protección y límites",
+  "seoTitleAbsolute": true,
+  "description": "De Solferino y el convenio de 1864 a los cuatro tratados de 1949: cómo surgió la protección de víctimas, a quién alcanza y por qué cuesta aplicarla.",
+  "excerpt": "De Solferino y el convenio de 1864 a los cuatro tratados de 1949: cómo surgió la protección de víctimas, a quién alcanza y por qué cuesta aplicarla.",
+  "headlineHighlights": {
+    "red": "Convenios de Ginebra",
+    "gold": "reglas para la guerra"
+  },
+  "keywords": [
+    "Convenios de Ginebra",
+    "reglas para la guerra"
+  ],
+  "searchIntent": "De Solferino y el convenio de 1864 a los cuatro tratados de 1949: cómo surgió la protección de víctimas, a quién alcanza y por qué cuesta aplicarla.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "image": {
+    "src": "/articles/geneva-conventions-history-rules-war.jpg",
+    "alt": "Ilustración con IA de una sanitaria atendiendo a un soldado herido junto a un tratado imaginario",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Los Convenios de Ginebra son cuatro tratados adoptados el 12 de agosto de 1949, núcleo del derecho internacional humanitario. Protegen a afectados por conflictos armados, incluidos militares heridos y náufragos, prisioneros de guerra y civiles. Proceden de un convenio anterior firmado en 1864; no aparecieron completos después de la Segunda Guerra Mundial. [Fuente · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions) [Fuente · www.icrc.org](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Su historia no cuenta un descubrimiento repentino de la compasión. Las costumbres y tradiciones jurídicas ya imponían límites a la guerra. Su importancia consiste en transformar protecciones concretas en obligaciones internacionales y ampliarlas cuando el sufrimiento reveló las insuficiencias de los acuerdos anteriores. [Fuente · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "heading",
+      "text": "Solferino y una propuesta práctica"
+    },
+    {
+      "type": "paragraph",
+      "text": "La batalla de Solferino se libró el 24 de junio de 1859 en el norte de Italia. El empresario suizo Henry Dunant encontró el sufrimiento que dejó y ayudó a organizar asistencia. Su respuesta vinculó el impulso humanitario a una pregunta concreta: quién cuidaría de quienes ya no podían combatir. [Fuente · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[PACTS32_672]]",
+      "caption": "De la asistencia al marco de los tratados",
+      "headings": [
+        "Fecha",
+        "Desarrollo"
+      ],
+      "rows": [
+        [
+          "24 de junio de 1859",
+          "Batalla de Solferino; Dunant ayuda a los heridos"
+        ],
+        [
+          "1862",
+          "Publicación de Recuerdo de Solferino"
+        ],
+        [
+          "1863",
+          "Creación del comité que se convierte en el CICR"
+        ],
+        [
+          "22 de agosto de 1864",
+          "Firma del primer Convenio de Ginebra"
+        ],
+        [
+          "1906 y 1929",
+          "Revisiones y desarrollo de tratados"
+        ],
+        [
+          "12 de agosto de 1949",
+          "Adopción de los cuatro convenios"
+        ],
+        [
+          "1977",
+          "Protocolos adicionales I y II"
+        ],
+        [
+          "2005",
+          "El Protocolo III introduce el cristal rojo"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "En 1862 publicó Recuerdo de Solferino. Defendía la asistencia voluntaria organizada y la protección del trabajo médico. El libro no solo describía el horror: proponía instituciones y acuerdos preparados para futuras emergencias, en vez de depender exclusivamente de la ayuda improvisada después de cada batalla. [Fuente · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions) [Fuente · www.icrc.org](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914)"
+    },
+    {
+      "type": "heading",
+      "text": "Las etapas de 1863 y 1864"
+    },
+    {
+      "type": "paragraph",
+      "text": "El grupo que se convirtió en el Comité Internacional de la Cruz Roja se estableció en Ginebra en 1863. La iniciativa avanzó mediante organización colectiva y persuasión diplomática. Comité, sociedades de socorro, servicios sanitarios militares y gobiernos desempeñaron funciones distintas para convertir la propuesta en un acuerdo entre Estados. [Fuente · www.icrc.org](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El 22 de agosto de 1864 se firmó el primer Convenio de Ginebra. Se ocupaba de militares heridos en tierra y de los servicios médicos que los atendían. Era más limitado que el marco actual: no contenía todavía todo el régimen posterior sobre prisioneros de guerra y población civil. [Fuente · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions)"
+    },
+    {
+      "type": "subheading",
+      "text": "Por qué importaba el emblema"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una señal reconocible identificaba a los servicios médicos cuyo trabajo debía respetarse durante los combates. El emblema estaba ligado a protección jurídica, no era solo un logotipo benéfico utilizable para cualquier propósito. Se reconocieron después otros, entre ellos la media luna roja y, mediante un protocolo de 2005, el cristal rojo. [Fuente · www.icrc.org](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914) [Fuente · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La ilustración suministrada combina atención médica y un documento imaginario. Evoca el tema, pero no registra una firma ni un campo de batalla concretos. La historia incluye cambios en uniformes, emblemas, prácticas médicas y textos jurídicos, no una imagen única y atemporal del cuidado. [Fuente · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions)"
+    },
+    {
+      "type": "heading",
+      "text": "Por qué tuvo que evolucionar el derecho"
+    },
+    {
+      "type": "paragraph",
+      "text": "El texto inicial se revisó en 1906 y en 1929. El desarrollo también abordó la guerra marítima y el trato a los prisioneros. Cada etapa respondió a cuestiones insuficientemente cubiertas. Tener una norma no impedía que cambiara la guerra ni garantizaba por sí mismo la ausencia de abusos. [Fuente · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Segunda Guerra Mundial expuso fallos catastróficos en la protección de personas bajo control enemigo, especialmente civiles. Los trabajos para 1949 recogieron propuestas anteriores y experiencia bélica. El cuarto convenio amplió sustancialmente el marco, en lugar de renombrar un documento decimonónico sin alterar su contenido. [Fuente · blogs.icrc.org](https://blogs.icrc.org/law-and-policy/2024/10/22/the-geneva-conventions-at-75-what-was-the-role-of-the-international-conference-of-the-red-cross-and-red-crescent-in-securing-protection-for-civilians/)"
+    },
+    {
+      "type": "heading",
+      "text": "A quién protegen los cuatro convenios"
+    },
+    {
+      "type": "paragraph",
+      "text": "El primero trata de militares heridos y enfermos en tierra. El segundo, de militares heridos, enfermos y náufragos en el mar. Comparten una finalidad: la incapacidad para luchar o la necesidad de cuidados deben activar protección, sin dejar a la persona fuera del alcance de las obligaciones jurídicas. [Fuente · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El tercero regula el trato a los prisioneros de guerra. El cuarto protege a civiles en tiempo de guerra, también en territorios ocupados. Sus categorías importan: no todo detenido tiene condición de prisionero de guerra y la protección civil es más detallada que una promesa general sin definiciones. [Fuente · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "El artículo 3 común y los conflictos internos"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo 3 común establece mínimos para conflictos armados no internacionales. Exige trato humano a quienes no participan activamente en las hostilidades, incluidos quienes depusieron las armas o quedaron incapacitados por heridas, enfermedad o detención. También obliga a recoger y cuidar a heridos y enfermos. [Fuente · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Prohíbe asesinato, tortura, toma de rehenes, trato degradante y ejecuciones sin las garantías judiciales exigidas. Resulta fundamental en conflictos que no enfrentan a dos Estados. No significa que cualquier disturbio o delito ordinario se convierta automáticamente en un conflicto armado dentro de este marco. [Fuente · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "heading",
+      "text": "El acuerdo de 1949 y los protocolos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los cuatro convenios se adoptaron el 12 de agosto de 1949 y entraron en vigor en 1950. Su asunto era el trato a las personas afectadas por la guerra. No sustituyeron todo el derecho sobre armas, operaciones militares, patrimonio cultural o cualquier otra cuestión de los conflictos armados. [Fuente · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions) [Fuente · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los protocolos adicionales I y II de 1977 desarrollaron la protección en conflictos internacionales y no internacionales, respectivamente. El III añadió un emblema en 2005. Son instrumentos diferentes: sus historias y participación no deben confundirse con las de los cuatro convenios de 1949. [Fuente · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "subheading",
+      "text": "Proteger no significa autorizar una guerra"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las reglas humanitarias no dan permiso para iniciar una guerra. El recurso a la fuerza y la conducta durante el conflicto plantean cuestiones distintas. La protección de un herido o prisionero no depende de declarar que su bando merece vencer. Los convenios regulan el trato debido bajo el marco aplicable. [Fuente · www.icrc.org](https://www.icrc.org/en/document/what-are-jus-ad-bellum-and-jus-bello-0)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Eso explica la importancia de la imparcialidad humanitaria. Cuidar a alguien no equivale a respaldar a su gobierno, causa u objetivos militares. Una historia centrada únicamente en cuál ejército tenía razón moral perdería el sentido de unas protecciones necesarias precisamente cuando los adversarios discrepan. [Fuente · www.icrc.org](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914) [Fuente · www.icrc.org](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries)"
+    },
+    {
+      "type": "heading",
+      "text": "Quién debe hacer cumplir las normas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los Estados deben adoptar legislación, formación y medidas contra las violaciones. El artículo 146 del cuarto convenio exige sanciones penales para infracciones graves y buscar a los sospechosos, seguido de juicio o entrega para juicio bajo sus condiciones. Son obligaciones, no una garantía de que todo responsable será detenido. [Fuente · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El CICR tiene una función humanitaria, puede ofrecer servicios en las circunstancias previstas y promueve la comprensión del derecho. No es una policía mundial. Tribunales, autoridades nacionales, mandos militares y mecanismos internacionales desempeñan tareas distintas que un tratado no fusiona en una institución única. [Fuente · www.icrc.org](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries) [Fuente · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué significan las violaciones persistentes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las atrocidades exponen fallos de cumplimiento y aplicación. No demuestran que los convenios prometieran una guerra inofensiva ni que un documento pudiera evitar solo el sufrimiento. Su utilidad depende de la instrucción de las fuerzas, las decisiones de mando y la respuesta institucional ante las infracciones. [Fuente · www.icrc.org](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Su aportación histórica es un lenguaje duradero de obligaciones: cuidar a los heridos, tratar humanamente a las personas protegidas y prohibir determinados actos pese a la hostilidad militar. Esos principios apoyan asistencia y responsabilidad incluso cuando la distancia entre norma y práctica sigue siendo enorme. [Fuente · www.icrc.org](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries) [Fuente · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Un marco construido durante generaciones"
+    },
+    {
+      "type": "paragraph",
+      "text": "Desde el libro de Dunant hasta 1949 y los protocolos posteriores, el marco ginebrino surgió de argumentos, experiencia y trabajo institucional. No fue la invención completa de un solo hombre ni una eliminación de la crueldad. Fue un esfuerzo por hacer la protección más específica y vinculante. [Fuente · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions) [Fuente · blogs.icrc.org](https://blogs.icrc.org/law-and-policy/2024/10/22/the-geneva-conventions-at-75-what-was-the-role-of-the-international-conference-of-the-red-cross-and-red-crescent-in-securing-protection-for-civilians/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comprenderlo permite distinguir una aspiración de un instrumento jurídico real. Los convenios no terminaron las guerras. Convirtieron el trato a sus víctimas en obligación internacional, cuya importancia se observa en actos de cuidado, contención, investigación y responsabilidad, más que en la firma por sí sola."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.bar.admin.ch",
+      "url": "https://www.bar.admin.ch/en/geneva-conventions"
+    },
+    {
+      "label": "Fuente · www.icrc.org",
+      "url": "https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914"
+    },
+    {
+      "label": "Fuente · www.icrc.org",
+      "url": "https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries"
+    },
+    {
+      "label": "Fuente · www.icrc.org",
+      "url": "https://www.icrc.org/en/document/treaties-and-customary-law"
+    },
+    {
+      "label": "Fuente · laws-lois.justice.gc.ca",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html"
+    },
+    {
+      "label": "Fuente · blogs.icrc.org",
+      "url": "https://blogs.icrc.org/law-and-policy/2024/10/22/the-geneva-conventions-at-75-what-was-the-role-of-the-international-conference-of-the-red-cross-and-red-crescent-in-securing-protection-for-civilians/"
+    },
+    {
+      "label": "Fuente · www.icrc.org",
+      "url": "https://www.icrc.org/en/article/historical-timeline-icrc-geneva-conventions-korea"
+    },
+    {
+      "label": "Fuente · www.icrc.org",
+      "url": "https://www.icrc.org/en/document/what-are-jus-ad-bellum-and-jus-bello-0"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuándo se crearon los convenios?",
+      "answer": "El primero se firmó el 22 de agosto de 1864. Los cuatro actuales se adoptaron el 12 de agosto de 1949."
+    },
+    {
+      "question": "¿A quién protegen?",
+      "answer": "A militares heridos y enfermos en tierra, heridos y náufragos en el mar, prisioneros de guerra y civiles, según las definiciones de los textos."
+    },
+    {
+      "question": "¿Qué es el artículo 3 común?",
+      "answer": "Un mínimo humanitario para conflictos armados no internacionales, con trato humano y prohibiciones como tortura y toma de rehenes."
+    },
+    {
+      "question": "¿El CICR actúa como policía?",
+      "answer": "No. Tiene funciones humanitarias y de promoción del derecho. Estados, tribunales y otras instituciones poseen responsabilidades distintas de aplicación y rendición de cuentas."
+    }
+  ],
+  "readingTimeMinutes": 8
+}

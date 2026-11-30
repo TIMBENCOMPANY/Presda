@@ -1,6 +1,585 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "670",
+    "slug": "treaty-hudaybiyyah-628-history",
+    "title": "The Treaty of Hudaybiyyah: An Agreement That Changed Islamic History",
+    "seoTitle": "Treaty of Hudaybiyyah: Terms, Date and Historical Impact",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Why the truce of 628 mattered: its difficult concessions, the pilgrimage postponed, the reported terms and the political opening before Mecca.",
+    "excerpt": "Why the truce of 628 mattered: its difficult concessions, the pilgrimage postponed, the reported terms and the political opening before Mecca.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/treaty-hudaybiyyah-628-history.jpg",
+    "coverAlt": "AI historical illustration of unidentified delegates beside an imagined agreement in a desert camp",
+    "headlineHighlights": {
+      "red": "Treaty of Hudaybiyyah",
+      "gold": "Changed Islamic History"
+    },
+    "tags": [
+      "Hudaybiyyah",
+      "Early Islamic history",
+      "Diplomacy"
+    ],
+    "content": [
+      "At Hudaybiyyah in 628, the Prophet Muhammad accepted an agreement that required his followers to turn back before completing their intended pilgrimage to Mecca. The settlement provided for a truce and a return the following year. What looked to some participants like a painful retreat became one of the decisive diplomatic episodes of early Islamic history. [Muhammad Hamidullah, TDV İslâm Ansiklopedisi: Hudaybiyyah and its reported terms](https://islamansiklopedisi.org.tr/hudeybiye-antlasmasi) [Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions](https://sunnah.com/bukhari:2731)",
+      "Its significance lies in the difference between immediate concessions and longer-term political room to act. The agreement did not end every conflict or last for its intended ten years. It changed relations between Medina and the Meccan Quraysh, opening a period in which negotiation and movement became possible on different terms. [Muhammad Hamidullah, TDV İslâm Ansiklopedisi: Hudaybiyyah and its reported terms](https://islamansiklopedisi.org.tr/hudeybiye-antlasmasi)",
+      "## Why the journey to Mecca mattered",
+      "The Hijra of 622 had established the Muslim community in Medina without ending its connection to Mecca. The sanctuary and its rites remained central to Muslim religious life. By the time of Hudaybiyyah, relations with the Quraysh had also been shaped by armed confrontations, including Badr in 624. [Muhammad Hamidullah, TDV İslâm Ansiklopedisi: Hudaybiyyah and its reported terms](https://islamansiklopedisi.org.tr/hudeybiye-antlasmasi)",
+      "[[PACTS32_670]]",
+      "The expedition described in the sources was directed towards the lesser pilgrimage, or umrah. It should not be presented simply as an army setting out to conquer Mecca that year. The problem was how a community barred from its sacred destination could seek access without allowing the confrontation to become a full battle. [Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions](https://sunnah.com/bukhari:2731)",
+      "## A confrontation at the sanctuary’s edge",
+      "The party halted at Hudaybiyyah outside Mecca. Envoys moved between the two sides, and the uncertainty surrounding negotiations produced considerable tension. The reports connect this moment with the pledge under the tree, known as Bayat al-Ridwan. Quran 48:18 refers to that pledge and its religious meaning. [Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions](https://sunnah.com/bukhari:2731) [Quran 48:18: the pledge under the tree](https://quran.com/en/al-fath/18)",
+      "The Quranic passage and the later narrative accounts serve different purposes. The verse expresses divine approval and reassurance; the narratives provide named envoys, exchanges and a sequence of events. Reading them together does not turn the religious text into a complete diplomatic transcript, or every later detail into an independently verified observation. [Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions](https://sunnah.com/bukhari:2731) [Quran 48:18: the pledge under the tree](https://quran.com/en/al-fath/18)",
+      "## Who negotiated the settlement?",
+      "Suhayl ibn Amr represented the Meccan Quraysh in the final negotiations. The transmitted account identifies Ali ibn Abi Talib as the writer of the agreement for Muhammad. It also describes disagreements over the wording used to identify the parties, including the reference to Muhammad’s prophetic title. [Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions](https://sunnah.com/bukhari:2731)",
+      "Those passages are important because they show a negotiation in which forms of address carried political weight. They are not grounds for inventing an autograph treaty that readers can inspect today. The terms and exchanges reach us through transmitted texts, including al-Bukhari’s hadith collection, compiled in the ninth century. [Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions](https://sunnah.com/bukhari:2731)",
+      "### What were the main terms?",
+      "The reported agreement provided for ten years of peace. Muhammad’s followers would return without entering Mecca that year, but could come the next year for a limited stay of three days. Tribes could associate themselves with either side. These provisions linked pilgrimage access to the management of a wider alliance system. [Muhammad Hamidullah, TDV İslâm Ansiklopedisi: Hudaybiyyah and its reported terms](https://islamansiklopedisi.org.tr/hudeybiye-antlasmasi)",
+      "A particularly difficult condition concerned the return of certain people leaving Mecca for Muhammad without the permission of their guardian, without an equivalent obligation to return those who went the other way. Its wording and application require care: it was not a simple rule that every person, in every circumstance, had to be handed back. [Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions](https://sunnah.com/bukhari:2731) [Quran 60:10: the treatment of believing women who emigrated](https://quran.com/en/al-mumtahanah/10)",
+      "## Why did some followers object?",
+      "The traditional account records Umar’s distress over the concessions and the arrival of Abu Jandal, Suhayl’s son, who sought protection but was returned. These episodes make the cost of the settlement personal. They explain why later descriptions of a strategic success should not erase the immediate moral and emotional difficulty. [Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions](https://sunnah.com/bukhari:2731)",
+      "The same narrative describes Umm Salama advising Muhammad when his followers hesitated to complete the rites marking the end of their pilgrimage attempt. Her role belongs in the account of leadership and decision-making, rather than leaving the history as a conversation between male negotiators alone. These are reported episodes, not invented dialogue. [Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions](https://sunnah.com/bukhari:2731)",
+      "### The question of women who emigrated",
+      "Quran 60:10 instructs believers not to return women whose faith has been established to unbelieving husbands. The issue shows why the return clause cannot be summarized as an indiscriminate policy applying to all refugees. Later discussion of the treaty considered particular people, religious status and the application of its conditions. [Quran 60:10: the treatment of believing women who emigrated](https://quran.com/en/al-mumtahanah/10)",
+      "It would also be anachronistic to turn these seventh-century arrangements into a complete modern asylum convention. They illuminate the problems faced by a particular community and its opponents. Their historical interpretation and their later theological or legal uses are related subjects, but they are not the same question. [Religions, 2023: Rereading the Hudaybiyya Treaty and its later reception](https://www.mdpi.com/2077-1444/14/5/666)",
+      "## Why call the agreement a victory?",
+      "Quran 48:1 speaks of a clear opening or victory. Muslim tradition closely associates that passage with Hudaybiyyah. The religious interpretation sees success in an agreement whose advantages were not immediately apparent to everyone who accepted its costs. The article’s historical explanation distinguishes that interpretation from the measurable sequence of later events. [Quran 48:1: the opening or clear victory in the religious interpretation](https://quran.com/en/al-fath/1)",
+      "Politically, the Quraysh negotiated with Muhammad as a counterpart able to bind a community and enter alliances. Calling this effective recognition describes its practical significance. It does not imply the existence of modern nation-states exchanging recognition under today’s diplomatic law, nor does it mean that all Meccans had accepted Islam. [Muhammad Hamidullah, TDV İslâm Ansiklopedisi: Hudaybiyyah and its reported terms](https://islamansiklopedisi.org.tr/hudeybiye-antlasmasi)",
+      "## From the postponed pilgrimage to Mecca",
+      "The following year, in 629, the Muslims performed the postponed umrah. Quran 48:27’s promise of entering the sanctuary is central to the religious understanding of that sequence. The return matters historically because the agreement produced an observable change in access, rather than only a statement of future goodwill. [Muhammad Hamidullah, TDV İslâm Ansiklopedisi: Hudaybiyyah and its reported terms](https://islamansiklopedisi.org.tr/hudeybiye-antlasmasi) [Quran 48:27: the promised entry to the sanctuary](https://quran.com/en/al-fath/27)",
+      "The intended ten-year truce did not run its course. Conflict involving allies of the two parties contributed to its breakdown, and Muhammad entered Mecca in 630. A ten-year term is therefore a condition of the settlement, not its actual duration. The 628 agreement and the 630 entry must remain separate events. [Muhammad Hamidullah, TDV İslâm Ansiklopedisi: Hudaybiyyah and its reported terms](https://islamansiklopedisi.org.tr/hudeybiye-antlasmasi)",
+      "## What the sources can and cannot establish",
+      "Hadith and biographical traditions preserve the detailed treaty story, while Quranic passages provide an earlier religious framework. Their relationship requires interpretation. A modern study in Religions also examines how Hudaybiyyah became a resource for later thinking about conflict and restraint, showing that the agreement continued to matter beyond its original setting. [Religions, 2023: Rereading the Hudaybiyya Treaty and its later reception](https://www.mdpi.com/2077-1444/14/5/666)",
+      "That later importance should not justify fabricated conversion statistics, verbatim speeches without attribution or a claim that every subsequent success followed inevitably from one decision. The strongest account preserves the agreement’s difficulty, identifies the transmitted evidence and explains why a temporary compromise could alter a political relationship. [Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions](https://sunnah.com/bukhari:2731) [Religions, 2023: Rereading the Hudaybiyya Treaty and its later reception](https://www.mdpi.com/2077-1444/14/5/666)",
+      "## The enduring significance of a negotiated pause",
+      "Hudaybiyyah helped change the conditions under which the Medinan community could engage its opponents. Its story joins pilgrimage, authority, alliance and the management of disagreement within the community itself. It belongs beside the history of early battles because the growth of political power was also a history of negotiated limits. [Muhammad Hamidullah, TDV İslâm Ansiklopedisi: Hudaybiyyah and its reported terms](https://islamansiklopedisi.org.tr/hudeybiye-antlasmasi)",
+      "Its lasting force comes from that tension: an agreement can be costly in the present and consequential over time without being painless, permanent or universally welcomed. Preserving those distinctions makes Hudaybiyyah more intelligible than reducing it either to a humiliation or to an effortless diplomatic triumph."
+    ],
+    "references": [
+      {
+        "name": "Muhammad Hamidullah, TDV İslâm Ansiklopedisi: Hudaybiyyah and its reported terms",
+        "url": "https://islamansiklopedisi.org.tr/hudeybiye-antlasmasi"
+      },
+      {
+        "name": "Sahih al-Bukhari 2731–2732: the transmitted account of negotiations and conditions",
+        "url": "https://sunnah.com/bukhari:2731"
+      },
+      {
+        "name": "Quran 48:1: the opening or clear victory in the religious interpretation",
+        "url": "https://quran.com/en/al-fath/1"
+      },
+      {
+        "name": "Quran 48:18: the pledge under the tree",
+        "url": "https://quran.com/en/al-fath/18"
+      },
+      {
+        "name": "Quran 48:27: the promised entry to the sanctuary",
+        "url": "https://quran.com/en/al-fath/27"
+      },
+      {
+        "name": "Quran 60:10: the treatment of believing women who emigrated",
+        "url": "https://quran.com/en/al-mumtahanah/10"
+      },
+      {
+        "name": "Religions, 2023: Rereading the Hudaybiyya Treaty and its later reception",
+        "url": "https://www.mdpi.com/2077-1444/14/5/666"
+      }
+    ],
+    "relatedSlugs": [
+      "battle-badr-624-history-sources",
+      "morocco-america-peace-friendship-treaty"
+    ],
+    "faq": [
+      {
+        "question": "When was the Treaty of Hudaybiyyah?",
+        "answer": "In Dhu al-Qadah of 6 AH, corresponding to 628. It preceded the postponed pilgrimage of 629 and the entry into Mecca in 630."
+      },
+      {
+        "question": "Did the truce last ten years?",
+        "answer": "No. Ten years was the intended term. The settlement broke down before that period elapsed."
+      },
+      {
+        "question": "Why is it considered a victory?",
+        "answer": "Muslim tradition associates it with Quran 48:1. Historically, it changed access, alliances and the political relationship between Medina and Mecca."
+      },
+      {
+        "question": "Can the original signed treaty be inspected?",
+        "answer": "This account relies on transmitted reports and Quranic passages, not a surviving autograph displayed as the original treaty."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
+    "id": "671",
+    "slug": "tariq-ibn-ziyad-conquest-al-andalus-711",
+    "title": "Tariq ibn Ziyad: The Crossing That Opened Al-Andalus",
+    "seoTitle": "Tariq ibn Ziyad: The Conquest of 711 and Its Legends",
+    "seoTitleAbsolute": true,
+    "metaDescription": "The commander’s crossing in 711, the defeat of Roderic and the wider conquest, with a critical look at the burned ships, famous speech and uncertain biography.",
+    "excerpt": "The commander’s crossing in 711, the defeat of Roderic and the wider conquest, with a critical look at the burned ships, famous speech and uncertain biography.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/tariq-ibn-ziyad-conquest-al-andalus-711.jpg",
+    "coverAlt": "AI historical illustration of an imagined commander and troops overlooking the Strait of Gibraltar",
+    "headlineHighlights": {
+      "red": "Tariq ibn Ziyad",
+      "gold": "Opened Al-Andalus"
+    },
+    "tags": [
+      "Tariq ibn Ziyad",
+      "Al-Andalus",
+      "Medieval Iberia"
+    ],
+    "content": [
+      "In 711, Tariq ibn Ziyad led a force from North Africa across the strait into the Iberian Peninsula. The defeat of the Visigothic king Roderic’s forces helped open the way for a conquest that transformed the peninsula. Gibraltar, derived from Jabal Tariq, preserves the commander’s name in the landscape. [İsmail Hakkı Atçeken, TDV İslâm Ansiklopedisi: Tariq ibn Ziyad](https://islamansiklopedisi.org.tr/tarik-b-ziyad)",
+      "The crossing is historical; the familiar picture of a commander burning every ship and delivering a perfectly preserved speech is not equally secure. Tariq’s story is best understood by separating a consequential campaign from the literary traditions that later gave it a dramatic beginning, a single hero and an apparently inevitable outcome. [Mohamed Abdelrahman Hassan, Al-Muntaqa: conquest narratives and the ship-burning motif](https://almuntaqa.dohainstitute.org/en/issue006/Documents/almuntaqa-06-2020-hassan.pdf) [Lauren Beck, Terrae Incognitae: Burning Ships and Charting New Pathways](https://www.tandfonline.com/doi/full/10.1080/00822884.2018.1435463)",
+      "## A commander in a wider expansion",
+      "Tariq operated under Musa ibn Nusayr, the Umayyad governor in North Africa. The campaign belonged to a wider expansion, with military organization, resources and political authority extending beyond one man. Musa’s own arrival in Iberia in 712 is essential to the history; Tariq did not personally conquer the whole peninsula in one landing. [İsmail Hakkı Atçeken, TDV İslâm Ansiklopedisi: Tariq ibn Ziyad](https://islamansiklopedisi.org.tr/tarik-b-ziyad) [Fordham Medieval Sourcebook: Ibn Abd al-Hakam’s later conquest narrative in translation](https://sourcebooks.fordham.edu/source/conqspain.asp)",
+      "[[PACTS32_671]]",
+      "His background is less securely documented than his role. He is usually described as a North African Amazigh or Berber commander, but medieval accounts offer different genealogies and origins. Research in the CSIC journal Al-Qantara examines those competing traditions. Precise modern national labels, a certain birthplace and an unquestionable birth year go beyond what this evidence can comfortably sustain. [Al-Qantara, CSIC: competing accounts of the origins of Musa and Tariq](https://al-qantara.revistas.csic.es/index.php/al-qantara/article/view/667)",
+      "## Why was Visigothic rule vulnerable?",
+      "The Visigothic kingdom did not confront the invasion as a perfectly united political community. The Chronicle of 754 describes Roderic’s accession and a kingdom marked by rivalry. Such internal struggles matter because the defeat of a royal army could weaken authority beyond the place where the fighting occurred. [Chronicle of 754: full translation and analysis by Aymenn Jawad al-Tamimi](https://www.aymennjawad.org/23270/the-mozarabic-chronicle-full-translation)",
+      "Yet a succession dispute is not a complete explanation for the conquest. It still required a crossing, troops, supply and further campaigns. Nor should the peninsula’s varied populations be cast as a single group either welcoming or resisting a new ruler everywhere. Conquest describes a process with different local outcomes, not one uniform public decision. [Chronicle of 754: full translation and analysis by Aymenn Jawad al-Tamimi](https://www.aymennjawad.org/23270/the-mozarabic-chronicle-full-translation)",
+      "## The crossing in 711",
+      "Later Arabic narratives associate the passage with the North African coast, the strait and the mountain that became Gibraltar. Ibn Abd al-Hakam’s ninth-century account describes vessels crossing and returning to transport troops. It is a valuable historical text, but one written well after the event, and it includes narrative elements that require critical reading. [Fordham Medieval Sourcebook: Ibn Abd al-Hakam’s later conquest narrative in translation](https://sourcebooks.fordham.edu/source/conqspain.asp)",
+      "The frequently repeated initial force of 7,000 and later reinforcement of 5,000 belong to the traditional numerical account. They should be labelled as reported figures, not treated as an audited military register. Roderic’s army totals vary much more dramatically between sources, making exact ratios and casualty percentages particularly unreliable. [İsmail Hakkı Atçeken, TDV İslâm Ansiklopedisi: Tariq ibn Ziyad](https://islamansiklopedisi.org.tr/tarik-b-ziyad)",
+      "### What happened to Roderic?",
+      "Tariq’s force defeated the king’s army in the encounter conventionally known as the Battle of Guadalete, usually dated to 711. The precise battlefield and details of its chronology remain debated. Calling the battle Guadalete is a familiar historical convention, not proof that every proposed location has been settled. [İsmail Hakkı Atçeken, TDV İslâm Ansiklopedisi: Tariq ibn Ziyad](https://islamansiklopedisi.org.tr/tarik-b-ziyad) [Chronicle of 754: full translation and analysis by Aymenn Jawad al-Tamimi](https://www.aymennjawad.org/23270/the-mozarabic-chronicle-full-translation)",
+      "Roderic’s fate also generated differing accounts. A vivid drowning scene or a last speech should not be inserted as an established fact merely because it completes the story. The firmer point is the defeat of royal power and the opportunities it created for further advance. [İsmail Hakkı Atçeken, TDV İslâm Ansiklopedisi: Tariq ibn Ziyad](https://islamansiklopedisi.org.tr/tarik-b-ziyad)",
+      "## Did Tariq burn his ships?",
+      "The ship-burning episode is famous because it turns strategy into an image: retreat is destroyed, so the army must win. But accounts of the act appear in much later writing, including the twelfth-century geographer al-Idrisi. Scholarship on conquest narratives identifies the gap between the campaign and the emergence of this motif. [Mohamed Abdelrahman Hassan, Al-Muntaqa: conquest narratives and the ship-burning motif](https://almuntaqa.dohainstitute.org/en/issue006/Documents/almuntaqa-06-2020-hassan.pdf)",
+      "That gap does not prove the event physically impossible. It means that the story lacks the evidential support needed to present it as an established act in 711. A responsible account calls it a disputed later tradition. It does not replace certainty that the ships burned with an equally unsupported claim to know exactly what happened to every vessel. [Lauren Beck, Terrae Incognitae: Burning Ships and Charting New Pathways](https://www.tandfonline.com/doi/full/10.1080/00822884.2018.1435463)",
+      "### And the famous speech?",
+      "The address in which the army is told that the sea is behind it and the enemy ahead survives through later literary transmission. It should not be reproduced as a verbatim recording from the beach. Speeches in historical narratives can express a commander’s imagined resolve and the concerns of later writers. [İsmail Hakkı Atçeken, TDV İslâm Ansiklopedisi: Tariq ibn Ziyad](https://islamansiklopedisi.org.tr/tarik-b-ziyad) [Lauren Beck, Terrae Incognitae: Burning Ships and Charting New Pathways](https://www.tandfonline.com/doi/full/10.1080/00822884.2018.1435463)",
+      "The same caution applies to the story of Count Julian and an offence against his daughter. Ibn Abd al-Hakam preserves a version, but its presence in a medieval account is not independent confirmation of every episode. The conquest should not be explained as the documented consequence of one family’s revenge. [Fordham Medieval Sourcebook: Ibn Abd al-Hakam’s later conquest narrative in translation](https://sourcebooks.fordham.edu/source/conqspain.asp)",
+      "## Beyond the first victory",
+      "The defeat of Roderic was followed by advances towards major centres, including Toledo, and by campaigns led by several commanders. Musa’s entry in 712 brought another force and another level of authority into the operation. Military action and agreements with local powers both belong to the transformation that followed. [İsmail Hakkı Atçeken, TDV İslâm Ansiklopedisi: Tariq ibn Ziyad](https://islamansiklopedisi.org.tr/tarik-b-ziyad) [Chronicle of 754: full translation and analysis by Aymenn Jawad al-Tamimi](https://www.aymennjawad.org/23270/the-mozarabic-chronicle-full-translation)",
+      "Descriptions of rivalry between Tariq and Musa, their recall to the eastern court and their later fortunes differ in detail. The sources become thinner when readers ask for Tariq’s final years. That uncertainty is preferable to a polished ending in which poverty, disgrace or a precise death date is asserted without adequate support. [İsmail Hakkı Atçeken, TDV İslâm Ansiklopedisi: Tariq ibn Ziyad](https://islamansiklopedisi.org.tr/tarik-b-ziyad)",
+      "## How conquest became al-Andalus",
+      "The name al-Andalus came to designate Muslim-ruled Iberian territory, whose extent and political organization changed over time. The conquest of the early eighth century should not be confused with the later independent Umayyad emirate or the tenth-century caliphate of Córdoba. Those were later political developments, not institutions founded fully formed by Tariq. [Chronicle of 754: full translation and analysis by Aymenn Jawad al-Tamimi](https://www.aymennjawad.org/23270/the-mozarabic-chronicle-full-translation)",
+      "Likewise, taking power and converting a population were different processes. A change in rulers did not instantly make everyone Muslim or Arabic-speaking. The history of al-Andalus includes negotiation, inequality, conflict and cultural exchange across generations; it cannot be compressed into the days after one battle. [Chronicle of 754: full translation and analysis by Aymenn Jawad al-Tamimi](https://www.aymennjawad.org/23270/the-mozarabic-chronicle-full-translation)",
+      "## Reading the sources without flattening them",
+      "The Latin Chronicle of 754 is closer to the conquest than the surviving extended Arabic narratives, but proximity alone does not make its author neutral or infallible. It records events through a Christian interpretation of political loss. Later Arabic writers preserve other material while also constructing meaningful stories about conquest and authority. [Chronicle of 754: full translation and analysis by Aymenn Jawad al-Tamimi](https://www.aymennjawad.org/23270/the-mozarabic-chronicle-full-translation) [Fordham Medieval Sourcebook: Ibn Abd al-Hakam’s later conquest narrative in translation](https://sourcebooks.fordham.edu/source/conqspain.asp)",
+      "Modern research therefore compares chronology, language and transmission instead of choosing the most dramatic version. Studies of the ship-burning motif are especially useful for showing how a memorable act can shape later histories of exploration. Their relevance lies in evaluating the story, not in proving an otherwise undocumented scene. [Mohamed Abdelrahman Hassan, Al-Muntaqa: conquest narratives and the ship-burning motif](https://almuntaqa.dohainstitute.org/en/issue006/Documents/almuntaqa-06-2020-hassan.pdf) [Lauren Beck, Terrae Incognitae: Burning Ships and Charting New Pathways](https://www.tandfonline.com/doi/full/10.1080/00822884.2018.1435463)",
+      "## Tariq’s lasting place in history",
+      "Tariq remains central because the crossing he commanded helped set a major political transformation in motion. Acknowledging Musa, other commanders and local actors does not diminish that role. It makes the conquest intelligible as something people organized and contested, rather than the solitary achievement of an almost mythical figure. [İsmail Hakkı Atçeken, TDV İslâm Ansiklopedisi: Tariq ibn Ziyad](https://islamansiklopedisi.org.tr/tarik-b-ziyad)",
+      "The stronger legacy is therefore larger than burned ships. It is the connection between North Africa and Iberia, the end of one political order and the emergence of another, and the long history later generations called al-Andalus. The evidence for that transformation is substantial even where the most familiar legends remain unproved."
+    ],
+    "references": [
+      {
+        "name": "İsmail Hakkı Atçeken, TDV İslâm Ansiklopedisi: Tariq ibn Ziyad",
+        "url": "https://islamansiklopedisi.org.tr/tarik-b-ziyad"
+      },
+      {
+        "name": "Al-Qantara, CSIC: competing accounts of the origins of Musa and Tariq",
+        "url": "https://al-qantara.revistas.csic.es/index.php/al-qantara/article/view/667"
+      },
+      {
+        "name": "Chronicle of 754: full translation and analysis by Aymenn Jawad al-Tamimi",
+        "url": "https://www.aymennjawad.org/23270/the-mozarabic-chronicle-full-translation"
+      },
+      {
+        "name": "Fordham Medieval Sourcebook: Ibn Abd al-Hakam’s later conquest narrative in translation",
+        "url": "https://sourcebooks.fordham.edu/source/conqspain.asp"
+      },
+      {
+        "name": "Mohamed Abdelrahman Hassan, Al-Muntaqa: conquest narratives and the ship-burning motif",
+        "url": "https://almuntaqa.dohainstitute.org/en/issue006/Documents/almuntaqa-06-2020-hassan.pdf"
+      },
+      {
+        "name": "Lauren Beck, Terrae Incognitae: Burning Ships and Charting New Pathways",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/00822884.2018.1435463"
+      }
+    ],
+    "relatedSlugs": [
+      "al-andalus-rise-glory-fall-muslim-iberia",
+      "umayyad-caliphate-damascus-expansion-rise-fall",
+      "fall-granada-1492-end-al-andalus",
+      "abbas-ibn-firnas-flight-history-evidence"
+    ],
+    "faq": [
+      {
+        "question": "When did Tariq cross into Iberia?",
+        "answer": "In 711. His crossing and the defeat of Roderic’s forces helped initiate a wider conquest."
+      },
+      {
+        "question": "Did he burn his ships?",
+        "answer": "It is a disputed later tradition, appearing centuries after the campaign. It should not be presented as an established act."
+      },
+      {
+        "question": "Is the famous speech a verified quotation?",
+        "answer": "No verbatim contemporary transcript establishes it. It survives through later literary accounts."
+      },
+      {
+        "question": "Did Tariq conquer all of al-Andalus alone?",
+        "answer": "No. Musa ibn Nusayr, other commanders and local actors were essential to a conquest that unfolded over several campaigns."
+      }
+    ],
+    "readingTime": "8 min read"
+  },
+  {
+    "id": "672",
+    "slug": "geneva-conventions-history-rules-war",
+    "title": "The Geneva Conventions: How Modern Rules for War Took Shape",
+    "seoTitle": "Geneva Conventions: History, Protections and Limits",
+    "seoTitleAbsolute": true,
+    "metaDescription": "From Solferino and the first convention of 1864 to the four treaties of 1949: how protections for war victims developed, what they require and why they matter.",
+    "excerpt": "From Solferino and the first convention of 1864 to the four treaties of 1949: how protections for war victims developed, what they require and why they matter.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/geneva-conventions-history-rules-war.jpg",
+    "coverAlt": "AI historical illustration of a medic treating a wounded soldier beside an imagined treaty document",
+    "headlineHighlights": {
+      "red": "Geneva Conventions",
+      "gold": "Rules for War"
+    },
+    "tags": [
+      "Geneva Conventions",
+      "Humanitarian history",
+      "Laws of war"
+    ],
+    "content": [
+      "The Geneva Conventions are four treaties adopted on 12 August 1949 that form a core of international humanitarian law. They protect people affected by armed conflict, including wounded and shipwrecked members of armed forces, prisoners of war and civilians. They grew from an earlier convention signed in 1864, rather than appearing fully formed after the Second World War. [Swiss Federal Archives: original conventions and the history of their adoption](https://www.bar.admin.ch/en/geneva-conventions) [ICRC: the four Geneva Conventions and their Commentaries](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries)",
+      "Their history is not the story of humanity suddenly discovering compassion. Limits on warfare existed long before Geneva in customs and earlier legal traditions. The conventions’ importance lies in turning particular protections into international treaty obligations, then expanding and revising them after the suffering exposed the limits of earlier arrangements. [ICRC: treaties, customary law and the Additional Protocols](https://www.icrc.org/en/document/treaties-and-customary-law)",
+      "## Solferino and a practical proposal",
+      "On 24 June 1859, the Battle of Solferino was fought in northern Italy. The Swiss businessman Henry Dunant encountered the suffering it left behind and helped organize assistance for wounded soldiers. His response linked a humanitarian impulse to a practical question: who would care for people whom battle had left unable to fight? [Swiss Federal Archives: original conventions and the history of their adoption](https://www.bar.admin.ch/en/geneva-conventions)",
+      "[[PACTS32_672]]",
+      "In 1862 he published A Memory of Solferino. The book advocated organized voluntary relief and protection for medical work. Its importance was not simply that it described horror, but that it proposed institutions and agreements capable of preparing for future emergencies instead of relying entirely on improvised help after each battle. [Swiss Federal Archives: original conventions and the history of their adoption](https://www.bar.admin.ch/en/geneva-conventions) [ICRC: founding and early years, 1863 to 1914](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914)",
+      "## What changed in 1863 and 1864?",
+      "The group that became the International Committee of the Red Cross was established in Geneva in 1863. Dunant’s initiative developed through collective organizing and diplomatic persuasion. A committee, relief societies, military medical services and governments had different roles in moving from an argument for care to an agreement between states. [ICRC: founding and early years, 1863 to 1914](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914)",
+      "On 22 August 1864, the first Geneva Convention was signed. It concerned wounded soldiers in armies in the field and protection for the medical services caring for them. It was narrower than the four conventions known today: it did not already contain the later comprehensive framework for prisoners of war and civilians. [Swiss Federal Archives: original conventions and the history of their adoption](https://www.bar.admin.ch/en/geneva-conventions)",
+      "### Why the red cross emblem mattered",
+      "A recognizable protective sign helped identify medical services whose work required respect amid fighting. The emblem was tied to a legal protection, not simply a charitable logo that anyone could use for any purpose. Later developments added other recognized emblems, including the red crescent and, through a 2005 protocol, the red crystal. [ICRC: founding and early years, 1863 to 1914](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914) [ICRC: treaties, customary law and the Additional Protocols](https://www.icrc.org/en/document/treaties-and-customary-law)",
+      "The supplied illustration combines a medical scene and an imagined document. It evokes the subject but does not record a particular treaty signing or battlefield. This matters because the movement’s history includes changing uniforms, emblems, medical practices and legal texts, not one timeless image of care. [Swiss Federal Archives: original conventions and the history of their adoption](https://www.bar.admin.ch/en/geneva-conventions)",
+      "## Why the law had to develop",
+      "The original agreement was revised in 1906 and again in 1929. Treaty development also addressed warfare at sea and the treatment of prisoners. Each step reflected problems that the first convention could not cover adequately. The existence of a rule did not stop war from changing or prevent abuse. [ICRC: treaties, customary law and the Additional Protocols](https://www.icrc.org/en/document/treaties-and-customary-law)",
+      "The Second World War exposed catastrophic failures in the protection of people under enemy control, especially civilians. Work leading to the 1949 diplomatic conference drew on earlier proposals as well as wartime experience. The Fourth Convention was a major extension of the framework, not merely a new title for an unchanged nineteenth-century document. [ICRC legal history: preparing the 1949 protection of civilians](https://blogs.icrc.org/law-and-policy/2024/10/22/the-geneva-conventions-at-75-what-was-the-role-of-the-international-conference-of-the-red-cross-and-red-crescent-in-securing-protection-for-civilians/)",
+      "## What do the four conventions protect?",
+      "The First Convention concerns wounded and sick members of armed forces on land. The Second concerns wounded, sick and shipwrecked members of armed forces at sea. Their shared purpose is that being incapacitated or in need of medical care should trigger protection, rather than remove a person from the reach of legal obligations. [ICRC: treaties, customary law and the Additional Protocols](https://www.icrc.org/en/document/treaties-and-customary-law)",
+      "The Third Convention regulates the treatment of prisoners of war. The Fourth concerns civilians in time of war, including protections in occupied territory. The categories and definitions in the texts matter: not every detained person has prisoner-of-war status, and civilian protections are more detailed than a single general promise. [Government of Canada: full treaty texts, including common Article 3 and Convention IV Article 146](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)",
+      "### Common Article 3: a minimum in internal armed conflict",
+      "Article 3 common to all four conventions sets minimum standards for armed conflicts not of an international character. It requires humane treatment of people taking no active part in hostilities, including those who have laid down their arms or are incapacitated by wounds, sickness or detention. It also requires care for the wounded and sick. [Government of Canada: full treaty texts, including common Article 3 and Convention IV Article 146](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)",
+      "Its prohibitions include murder, torture, hostage-taking, degrading treatment and executions without the required judicial guarantees. This is a crucial protection in conflicts that do not fit the model of one state fighting another. It does not mean every disturbance or ordinary criminal act automatically becomes an armed conflict. [Government of Canada: full treaty texts, including common Article 3 and Convention IV Article 146](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)",
+      "## The 1949 settlement and the later protocols",
+      "The four conventions were adopted on 12 August 1949 and entered into force in 1950. Their subject was the treatment of people affected by war. They did not replace the whole law governing weapons, military operations, cultural property or every other question associated with armed conflict. [Swiss Federal Archives: original conventions and the history of their adoption](https://www.bar.admin.ch/en/geneva-conventions) [ICRC: treaties, customary law and the Additional Protocols](https://www.icrc.org/en/document/treaties-and-customary-law)",
+      "Additional Protocols I and II, adopted in 1977, developed protections for victims of international and non-international armed conflicts respectively. Protocol III followed in 2005 with the additional emblem. The protocols are separate treaty instruments; their histories and participation must not be silently treated as identical to those of the four 1949 conventions. [ICRC: treaties, customary law and the Additional Protocols](https://www.icrc.org/en/document/treaties-and-customary-law)",
+      "### Protecting victims does not authorize a war",
+      "The existence of humanitarian rules is not permission to begin a war. Rules about resorting to force and rules governing conduct during armed conflict address different questions. Protection of a wounded person or prisoner cannot depend on a declaration that their side deserves victory. The conventions’ focus is the treatment owed under the applicable framework. [ICRC: the distinction between resort to force and conduct in war](https://www.icrc.org/en/document/what-are-jus-ad-bellum-and-jus-bello-0)",
+      "This distinction is one reason humanitarian work requires impartiality. The obligation to care for people is different from endorsing their government, cause or military objectives. A legal history centred only on which army was morally right would miss the purpose of protections that must matter precisely when opposing sides disagree. [ICRC: founding and early years, 1863 to 1914](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914) [ICRC: the four Geneva Conventions and their Commentaries](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries)",
+      "## Who is responsible for enforcement?",
+      "States must implement the conventions through measures including legislation, training and action against violations. Convention IV’s Article 146 requires legislation providing penal sanctions for grave breaches and a search for alleged perpetrators, followed by trial or transfer for trial under its conditions. These are obligations, not a guarantee that every offender will be caught. [Government of Canada: full treaty texts, including common Article 3 and Convention IV Article 146](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)",
+      "The ICRC has a humanitarian role, including offering services in circumstances set out in the conventions and promoting understanding of the law. It is not a world police force. Courts, domestic authorities, military command and international mechanisms have different functions; the existence of a treaty does not collapse them into one institution. [ICRC: the four Geneva Conventions and their Commentaries](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries) [Government of Canada: full treaty texts, including common Article 3 and Convention IV Article 146](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)",
+      "## Why violations do not make the history irrelevant",
+      "The persistence of atrocities exposes failures of compliance and enforcement. It does not establish that the conventions were designed to make war harmless or that a document can prevent suffering by itself. Their practical value depends on whether forces learn the rules, commanders act on them and institutions investigate and respond to breaches. [ICRC: the four Geneva Conventions and their Commentaries](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries)",
+      "Their historical achievement is a durable vocabulary of obligation: the wounded must be cared for, protected people must be treated humanely, and certain acts cannot be justified simply by military hostility. Those principles can support accountability and humanitarian action even when the gap between law and practice remains severe. [ICRC: the four Geneva Conventions and their Commentaries](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries) [Government of Canada: full treaty texts, including common Article 3 and Convention IV Article 146](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)",
+      "## A framework built over generations",
+      "From Dunant’s book to the negotiations of 1949 and the later protocols, the Geneva framework was constructed through argument, experience and institutional work. Its history is therefore neither one man’s complete invention nor a claim that the world finally eliminated cruelty. It is a record of attempts to make protection more specific and binding. [Swiss Federal Archives: original conventions and the history of their adoption](https://www.bar.admin.ch/en/geneva-conventions) [ICRC legal history: preparing the 1949 protection of civilians](https://blogs.icrc.org/law-and-policy/2024/10/22/the-geneva-conventions-at-75-what-was-the-role-of-the-international-conference-of-the-red-cross-and-red-crescent-in-securing-protection-for-civilians/)",
+      "Understanding that history helps readers distinguish a broad aspiration from an actual legal instrument. The conventions did not end war. They made the treatment of people affected by war a matter of international obligation, whose continued importance can be judged in concrete acts of care, restraint, investigation and responsibility."
+    ],
+    "references": [
+      {
+        "name": "Swiss Federal Archives: original conventions and the history of their adoption",
+        "url": "https://www.bar.admin.ch/en/geneva-conventions"
+      },
+      {
+        "name": "ICRC: founding and early years, 1863 to 1914",
+        "url": "https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914"
+      },
+      {
+        "name": "ICRC: the four Geneva Conventions and their Commentaries",
+        "url": "https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries"
+      },
+      {
+        "name": "ICRC: treaties, customary law and the Additional Protocols",
+        "url": "https://www.icrc.org/en/document/treaties-and-customary-law"
+      },
+      {
+        "name": "Government of Canada: full treaty texts, including common Article 3 and Convention IV Article 146",
+        "url": "https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html"
+      },
+      {
+        "name": "ICRC legal history: preparing the 1949 protection of civilians",
+        "url": "https://blogs.icrc.org/law-and-policy/2024/10/22/the-geneva-conventions-at-75-what-was-the-role-of-the-international-conference-of-the-red-cross-and-red-crescent-in-securing-protection-for-civilians/"
+      },
+      {
+        "name": "ICRC: the 1949 Geneva Conventions in the historical timeline",
+        "url": "https://www.icrc.org/en/article/historical-timeline-icrc-geneva-conventions-korea"
+      },
+      {
+        "name": "ICRC: the distinction between resort to force and conduct in war",
+        "url": "https://www.icrc.org/en/document/what-are-jus-ad-bellum-and-jus-bello-0"
+      }
+    ],
+    "relatedSlugs": [
+      "birth-united-nations-charter-1945",
+      "treaty-hudaybiyyah-628-history"
+    ],
+    "faq": [
+      {
+        "question": "When were the Geneva Conventions created?",
+        "answer": "The first convention was signed on 22 August 1864. The four conventions in use today were adopted on 12 August 1949."
+      },
+      {
+        "question": "Who do the four conventions protect?",
+        "answer": "Their subjects include wounded and sick armed forces on land, wounded and shipwrecked armed forces at sea, prisoners of war and civilians, under the texts’ definitions."
+      },
+      {
+        "question": "What is common Article 3?",
+        "answer": "A minimum humanitarian framework for non-international armed conflicts, requiring humane treatment and prohibiting acts including torture and hostage-taking."
+      },
+      {
+        "question": "Does the ICRC enforce the law as a police force?",
+        "answer": "No. It has humanitarian and law-promotion functions. States, courts and other institutions have separate implementation and accountability responsibilities."
+      }
+    ],
+    "readingTime": "8 min read"
+  },
+  {
+    "id": "673",
+    "slug": "fall-granada-1492-end-al-andalus",
+    "title": "The Fall of Granada: The End of Muslim Rule in Al-Andalus",
+    "seoTitle": "Fall of Granada in 1492: Surrender, Terms and Consequences",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Why Granada surrendered in 1492, what the capitulations promised, and how the end of Nasrid rule differed from the longer history of its Muslim residents.",
+    "excerpt": "Why Granada surrendered in 1492, what the capitulations promised, and how the end of Nasrid rule differed from the longer history of its Muslim residents.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/fall-granada-1492-end-al-andalus.jpg",
+    "coverAlt": "AI reconstruction of an imagined meeting between the Nasrid ruler and the Catholic Monarchs near Granada",
+    "headlineHighlights": {
+      "red": "Fall of Granada",
+      "gold": "End of Muslim Rule"
+    },
+    "tags": [
+      "Granada",
+      "Al-Andalus",
+      "Nasrid dynasty"
+    ],
+    "content": [
+      "Granada passed into the hands of the Catholic Monarchs on 2 January 1492, ending the Nasrid state, the last Muslim-ruled polity in the Iberian Peninsula. Its ruler, Abu Abdallah Muhammad, known as Boabdil, had negotiated surrender after years of war. The capitulations were agreed on 25 November 1491, before the transfer remembered in January. [Spanish State Archives, PARES: the Granada War, 1482 to 1492](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/101403) [PARES: archival description of the capitulations agreed on 25 November 1491](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398/imprimir) [Patronato de la Alhambra: gates and the transfer on 2 January 1492](https://www.alhambra-patronato.es/las-puertas-de-la-alhambra)",
+      "That political ending did not erase Muslim residents or Andalusi culture overnight. The surrender was followed by changing arrangements, pressure on religious life and a longer transformation of the population’s status. Understanding the fall requires keeping the end of a dynasty distinct from the subsequent history of the people who lived under it. [Alhambra Museum: Granada under the Catholic Monarchs, 1492 to 1502](https://www.alhambra-patronato.es/elemento-del-mes/granada-en-tiempos-de-los-reyes-catolicos)",
+      "## Why Granada survived so long",
+      "The Nasrid state emerged in the thirteenth century as Muslim rule contracted elsewhere in Iberia. Muhammad I established himself in Granada in 1238 and began developing the Alhambra as a royal centre. The palace city became part of a political system that combined fortified territory, diplomacy and a wealthy urban culture. [Patronato de la Alhambra: history of the Nasrid palace city](https://www.alhambra-patronato.es/descubrir/alhambra-y-generalife/historia)",
+      "[[PACTS32_673]]",
+      "The Alhambra was not an isolated collection of beautiful rooms. It contained spaces of government, residence, worship and production. Its later survival can obscure how closely architecture was linked to the people and institutions of the Nasrid court, and how much of that landscape changed after the conquest. [Patronato de la Alhambra: the palace city at the time of the capitulations](https://www.alhambra-patronato.es/alhambra-capitulaciones)",
+      "## A war fought through repeated campaigns",
+      "The Granada War of 1482–1492 was a series of campaigns rather than one continuous battle. The forces of Isabella I of Castile and Ferdinand II of Aragon progressively reduced Nasrid power. They are remembered as the Catholic Monarchs, but their titles should not be flattened into the modern assumption of one already uniform Spanish state. [Spanish State Archives, PARES: the Granada War, 1482 to 1492](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/101403)",
+      "The Nasrid dynasty also faced internal rivalry. A divided leadership had to respond to external military pressure, local negotiations and the loss of resources. An account that explains everything through one ruler’s courage or weakness overlooks the accumulated effect of campaigns and political fragmentation on the state’s ability to continue. [Spanish State Archives, PARES: the Granada War, 1482 to 1492](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/101403) [David Torres Ibáñez, Royal Chancery Archive of Granada: the capitulations for Boabdil’s family](https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/02/arcgr-abr-22.pdf)",
+      "### The people inside the besieged city",
+      "By the final phase, hunger and the concentration of people in Granada made resistance increasingly costly. The Alhambra Museum’s historical account describes a population exhausted by scarcity and overcrowding. Surrender was therefore not only a decision about royal honour; it concerned the survival and prospects of residents. [Alhambra Museum: Granada under the Catholic Monarchs, 1492 to 1502](https://www.alhambra-patronato.es/elemento-del-mes/granada-en-tiempos-de-los-reyes-catolicos)",
+      "Exact army strengths and casualty totals are not needed to recognize that pressure. Large, confidently repeated figures can imply a precision the sources do not provide. The documentary record of negotiations offers a firmer route into the final months than an invented panorama of named soldiers, speeches and exact battlefield losses. [PARES: archival description of the capitulations agreed on 25 November 1491](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398/imprimir) [David Torres Ibáñez, Royal Chancery Archive of Granada: the capitulations for Boabdil’s family](https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/02/arcgr-abr-22.pdf)",
+      "## What were the capitulations?",
+      "The capitulations were negotiated terms for transferring authority over the city and its people. The Spanish State Archives catalogue identifies the agreement of 25 November 1491 and the representatives acting for Boabdil. The terms preceded the ceremonial handover, showing that conquest and negotiation were parts of the same final process. [PARES: archival description of the capitulations agreed on 25 November 1491](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398/imprimir)",
+      "They addressed the position of a conquered population, including arrangements concerning property, religious life and local institutions. They should not be read as an equal partnership between sovereign states continuing indefinitely, or as a modern constitution guaranteeing every form of religious liberty in contemporary language. Their wording belonged to the legal world of the late fifteenth century. [David Torres Ibáñez, Royal Chancery Archive of Granada: the capitulations for Boabdil’s family](https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/02/arcgr-abr-22.pdf) [Isabelle Poutrin: The Rights of the Vanquished, academic study catalogued by the Cervantes Virtual Library](https://www.cervantesvirtual.com/obra/los-derechos-de-los-vencidos-las-capitulaciones-de-granada-1491-885526/)",
+      "### The city’s terms and the royal family’s privileges",
+      "The agreements for the wider population were not identical to the arrangements made for Boabdil’s family. A study by the Royal Chancery Archive of Granada examines privileges concerning the property and position of his female relatives, including his mother. This documentary distinction makes visible the interests of people often reduced to minor characters in the surrender story. [David Torres Ibáñez, Royal Chancery Archive of Granada: the capitulations for Boabdil’s family](https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/02/arcgr-abr-22.pdf)",
+      "It also complicates a simple image of one piece of parchment ending the war for everyone on exactly the same terms. Different instruments, copies and confirmations survive. Isabelle Poutrin’s academic study likewise questions familiar readings of the capitulations’ legal meaning. The history of promises and later coercion requires attention to the clauses and their interpretation. [Isabelle Poutrin: The Rights of the Vanquished, academic study catalogued by the Cervantes Virtual Library](https://www.cervantesvirtual.com/obra/los-derechos-de-los-vencidos-las-capitulaciones-de-granada-1491-885526/)",
+      "## What happened on 2 January 1492?",
+      "The transfer placed Granada and the Alhambra under the monarchs’ authority. The date is the conventional marker of the end of Nasrid sovereignty. The surviving sources and the history of the gates anchor the change in the city’s physical spaces, rather than leaving it as a purely symbolic exchange of keys. [Patronato de la Alhambra: gates and the transfer on 2 January 1492](https://www.alhambra-patronato.es/las-puertas-de-la-alhambra)",
+      "The supplied hero is an imagined reconstruction of a meeting, not an eyewitness view of the event. Ceremonial depictions can express victory, submission or loss, but they cannot independently establish the participants’ clothing, spoken words, exact positions or the sequence of every formal act. A convincing image is not another primary source. [PARES: archival description of the capitulations agreed on 25 November 1491](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398/imprimir)",
+      "### Boabdil beyond the final scene",
+      "Boabdil’s decisions belong to a dynastic and military crisis, not simply to a moral tale about a weak king. The negotiated privileges for his household show that the settlement included practical arrangements for a defeated ruling family. They deserve consideration alongside the interests of the wider population, whose future was not identical to his. [David Torres Ibáñez, Royal Chancery Archive of Granada: the capitulations for Boabdil’s family](https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/02/arcgr-abr-22.pdf)",
+      "Later romantic narratives encourage readers to reduce the ending to a last farewell or an imagined exchange of reproaches. This account does not treat dramatic dialogue as a transcript. The documents of surrender and property are less theatrical but more useful for understanding what the parties sought to secure. [PARES: archival description of the capitulations agreed on 25 November 1491](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398/imprimir) [David Torres Ibáñez, Royal Chancery Archive of Granada: the capitulations for Boabdil’s family](https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/02/arcgr-abr-22.pdf)",
+      "## Muslim life did not disappear in 1492",
+      "Under the new regime, Muslim residents initially held the status conventionally described as Mudejar: Muslims living under Christian rule. Religious and social life continued, though the balance of power had changed. This is why the fall of Muslim government cannot be used as a date for the immediate disappearance of every Muslim community. [Alhambra Museum: Granada under the Catholic Monarchs, 1492 to 1502](https://www.alhambra-patronato.es/elemento-del-mes/granada-en-tiempos-de-los-reyes-catolicos)",
+      "The position deteriorated. Pressure for conversion and revolts around 1499–1501 altered the settlement, and the 1502 decree imposed baptism or departure on Muslims in the Crown of Castile. The geographical qualification matters: changes across the Iberian kingdoms did not all occur on one date under one identical procedure. [David Torres Ibáñez, Royal Chancery Archive of Granada: the capitulations for Boabdil’s family](https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/02/arcgr-abr-22.pdf) [Alhambra Museum: Granada under the Catholic Monarchs, 1492 to 1502](https://www.alhambra-patronato.es/elemento-del-mes/granada-en-tiempos-de-los-reyes-catolicos)",
+      "## What ended, and what remained?",
+      "The fall ended the last independent Muslim-ruled state in Iberia. It did not end the Arabic language, inherited skills, family histories or every cultural practice associated with al-Andalus at the stroke of a clock. Political sovereignty, legal status, religion and cultural transmission have connected but different chronologies. [Alhambra Museum: Granada under the Catholic Monarchs, 1492 to 1502](https://www.alhambra-patronato.es/elemento-del-mes/granada-en-tiempos-de-los-reyes-catolicos)",
+      "The Alhambra itself became a royal site under new authority and underwent architectural and administrative changes. Some earlier spaces disappeared or were adapted; others survived. Its continued presence should not be mistaken for an unchanged medieval city, but neither should later transformation be described as the destruction of everything that preceded it. [Patronato de la Alhambra: history of the Nasrid palace city](https://www.alhambra-patronato.es/descubrir/alhambra-y-generalife/historia) [Patronato de la Alhambra: the palace city at the time of the capitulations](https://www.alhambra-patronato.es/alhambra-capitulaciones)",
+      "## Why the language of the ending matters",
+      "For the victors, Granada was a conquest and a major achievement of monarchy. For the defeated dynasty and many residents, it was a loss of political power followed by insecurity and coercion. Reporting both does not require treating every experience as the same, or speaking for an entire religious community with one emotion. [David Torres Ibáñez, Royal Chancery Archive of Granada: the capitulations for Boabdil’s family](https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/02/arcgr-abr-22.pdf) [Alhambra Museum: Granada under the Catholic Monarchs, 1492 to 1502](https://www.alhambra-patronato.es/elemento-del-mes/granada-en-tiempos-de-los-reyes-catolicos)",
+      "The familiar phrase end of al-Andalus is most precise when it refers to the end of Muslim sovereignty. Used without explanation, it can erase the people who remained and the subsequent history of their rights. The capitulations and their aftermath turn a famous date into a deeper question about the treatment of the defeated. [Isabelle Poutrin: The Rights of the Vanquished, academic study catalogued by the Cervantes Virtual Library](https://www.cervantesvirtual.com/obra/los-derechos-de-los-vencidos-las-capitulaciones-de-granada-1491-885526/)",
+      "## A historical turning point with an aftermath",
+      "The events of 1491 and 1492 connect military pressure, negotiation and a transfer of sovereignty. They were not simply the last scene of a story that had been destined to end in the same way since 711. Different decisions, local circumstances and successive campaigns produced the final outcome. [Spanish State Archives, PARES: the Granada War, 1482 to 1492](https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/101403)",
+      "Granada’s fall is therefore best understood as both an ending and the beginning of another difficult history. The Nasrid state disappeared, but its former subjects still had to live, work, worship and negotiate their place under a new power. Their experience gives the surrender a significance that extends far beyond the royal keys. [David Torres Ibáñez, Royal Chancery Archive of Granada: the capitulations for Boabdil’s family](https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/02/arcgr-abr-22.pdf) [Alhambra Museum: Granada under the Catholic Monarchs, 1492 to 1502](https://www.alhambra-patronato.es/elemento-del-mes/granada-en-tiempos-de-los-reyes-catolicos)"
+    ],
+    "references": [
+      {
+        "name": "Spanish State Archives, PARES: the Granada War, 1482 to 1492",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/autoridad/101403"
+      },
+      {
+        "name": "PARES: archival description of the capitulations agreed on 25 November 1491",
+        "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3967398/imprimir"
+      },
+      {
+        "name": "Patronato de la Alhambra: gates and the transfer on 2 January 1492",
+        "url": "https://www.alhambra-patronato.es/las-puertas-de-la-alhambra"
+      },
+      {
+        "name": "David Torres Ibáñez, Royal Chancery Archive of Granada: the capitulations for Boabdil’s family",
+        "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2024/02/arcgr-abr-22.pdf"
+      },
+      {
+        "name": "Alhambra Museum: Granada under the Catholic Monarchs, 1492 to 1502",
+        "url": "https://www.alhambra-patronato.es/elemento-del-mes/granada-en-tiempos-de-los-reyes-catolicos"
+      },
+      {
+        "name": "Patronato de la Alhambra: history of the Nasrid palace city",
+        "url": "https://www.alhambra-patronato.es/descubrir/alhambra-y-generalife/historia"
+      },
+      {
+        "name": "Isabelle Poutrin: The Rights of the Vanquished, academic study catalogued by the Cervantes Virtual Library",
+        "url": "https://www.cervantesvirtual.com/obra/los-derechos-de-los-vencidos-las-capitulaciones-de-granada-1491-885526/"
+      },
+      {
+        "name": "Patronato de la Alhambra: the palace city at the time of the capitulations",
+        "url": "https://www.alhambra-patronato.es/alhambra-capitulaciones"
+      }
+    ],
+    "relatedSlugs": [
+      "al-andalus-rise-glory-fall-muslim-iberia",
+      "tariq-ibn-ziyad-conquest-al-andalus-711",
+      "abbas-ibn-firnas-flight-history-evidence"
+    ],
+    "faq": [
+      {
+        "question": "When did Granada fall?",
+        "answer": "The conventional date is 2 January 1492, following the capitulations agreed on 25 November 1491."
+      },
+      {
+        "question": "Who surrendered Granada?",
+        "answer": "The last Nasrid ruler, Abu Abdallah Muhammad, known as Boabdil, negotiated the transfer to Isabella of Castile and Ferdinand of Aragon."
+      },
+      {
+        "question": "Did Muslim life end immediately?",
+        "answer": "No. Muslim residents initially lived under Christian rule as Mudejars. Later coercion and conversion policies changed their status."
+      },
+      {
+        "question": "What did the capitulations mean?",
+        "answer": "They were negotiated conditions for surrender and the position of inhabitants and rulers. Their precise legal meaning and later application require attention to the documents and scholarly debate."
+      }
+    ],
+    "readingTime": "8 min read"
+  },
+  {
+    "id": "674",
+    "slug": "abbas-ibn-firnas-flight-history-evidence",
+    "title": "Abbas ibn Firnas: The Dream of Flight and the Historical Evidence",
+    "seoTitle": "Abbas ibn Firnas: His Flight Attempt and the Evidence",
+    "seoTitleAbsolute": true,
+    "metaDescription": "A ninth-century Andalusi scholar, a reported flight and a rediscovered chronicle: what the evidence reveals, what remains uncertain and why his work matters.",
+    "excerpt": "A ninth-century Andalusi scholar, a reported flight and a rediscovered chronicle: what the evidence reveals, what remains uncertain and why his work matters.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/abbas-ibn-firnas-flight-history-evidence.jpg",
+    "coverAlt": "AI historical illustration imagining Abbas ibn Firnas with wings above Córdoba",
+    "headlineHighlights": {
+      "red": "Abbas ibn Firnas",
+      "gold": "Dream of Flight"
+    },
+    "tags": [
+      "Abbas ibn Firnas",
+      "Al-Andalus",
+      "History of science"
+    ],
+    "content": [
+      "A man fastens feathers to silk, extends two wings and tries to leave the ground near Córdoba. The account associated with Abbas ibn Firnas is an arresting episode in the history of al-Andalus. But its importance depends on more than the image of a daring leap: it also rests on how historians reconstruct a life from manuscripts copied long after the events. [Glaire D. Anderson: The Earliest Source for Abbas Ibn Firnas’s Medieval First in Flight, with translated chronicle passage](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)",
+      "Ibn Firnas was a ninth-century court scholar, poet and maker. A reported attempt at flight belongs to his historical tradition, but an exact flight date, a measured duration and a surviving aircraft design do not. Recent scholarship has also changed the source question: the story is not known only through the seventeenth-century writer al-Maqqari. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Oxford University Press: A Bridge to the Sky, scholarly book description and abstract](https://academic.oup.com/book/56175)",
+      "## A maker in the courts of Córdoba",
+      "His career unfolded in the Umayyad emirate, in a court environment where poetry, astronomy, music and skilled making could overlap. Biographical tradition connects his origins with the region of Ronda and often describes an Amazigh or Berber background. A precise birth year and a modern national identity should not be supplied as certainties. [Kasım Kırbıyık, TDV İslâm Ansiklopedisi: Abbas ibn Firnas](https://islamansiklopedisi.org.tr/abbas-b-firnas)",
+      "[[PACTS32_674]]",
+      "His death is usually dated to 887. More useful than an invented childhood scene is the documented setting of his work: rulers supported objects that demonstrated learning, measured time or represented the heavens. Ibn Firnas’s reputation developed within that relationship between knowledge, patronage and craftsmanship. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Kasım Kırbıyık, TDV İslâm Ansiklopedisi: Abbas ibn Firnas](https://islamansiklopedisi.org.tr/abbas-b-firnas)",
+      "## What was the reported flight?",
+      "The passage examined by historian Glaire D. Anderson describes feathers attached to light-coloured silk and two extended wings. It places the attempt near the Rusafa area of Córdoba and relates an airborne movement followed by a difficult landing and an injury around the tailbone. These are details of a transmitted narrative, not measurements recorded by a modern observer. [Glaire D. Anderson: The Earliest Source for Abbas Ibn Firnas’s Medieval First in Flight, with translated chronicle passage](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)",
+      "The narrative attributes the failed landing to the absence of a tail. That explanation is part of the account. It cannot be promoted into a completed aerodynamic investigation: no securely identified apparatus, technical drawing or set of test results survives to establish precisely how the device behaved. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Glaire D. Anderson: The Earliest Source for Abbas Ibn Firnas’s Medieval First in Flight, with translated chronicle passage](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)",
+      "### Was it a glider?",
+      "Anderson interprets the description as consistent with a fixed-wing glide rather than powered flight. That is a scholarly interpretation of words in a chronicle. The distinction matters because the text does not establish the shape, area, weight or control surfaces needed for an engineering reconstruction of the machine. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Glaire D. Anderson: The Earliest Source for Abbas Ibn Firnas’s Medieval First in Flight, with translated chronicle passage](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)",
+      "NASA’s explanation of gliders provides the modern physical framework: lift, weight and drag act on an aircraft without engine thrust. Airflow and the balance of forces govern its motion. This explains why a winged descent is physically different from powered, sustained flight; it does not independently verify Ibn Firnas’s performance. [NASA Glenn Research Center: the forces acting on gliders](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/)",
+      "## The earlier chronicle that changes the story",
+      "Older popular accounts often relied on al-Maqqari, writing many centuries after Ibn Firnas. Anderson’s research instead draws attention to material in Ibn Hayyan’s Muqtabis. Ibn Hayyan was an eleventh-century historian compiling earlier information, including material associated with the tenth century. That brings the narrative tradition substantially closer to the ninth-century setting. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Glaire D. Anderson: The Earliest Source for Abbas Ibn Firnas’s Medieval First in Flight, with translated chronicle passage](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)",
+      "Yet closer does not mean contemporary. The surviving manuscript is not Ibn Firnas’s notebook, and its own date is not securely established. The flight passage appears on folio 131r. Distinguishing the event, the earlier reports, the compiler and the surviving copy is essential to understanding what the evidence actually is. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Glaire D. Anderson: The Earliest Source for Abbas Ibn Firnas’s Medieval First in Flight, with translated chronicle passage](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)",
+      "### Why the manuscript’s recovery matters",
+      "The recovered manuscript was published in facsimile in 1999, making new work possible. Its importance extends beyond a spectacular experiment: it preserves information about instruments and court culture that gives Ibn Firnas a fuller intellectual setting. Historians can revise a biography when a text becomes available without discovering a physical flying machine. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)",
+      "Translations also require scrutiny. Anderson compares the Arabic tradition with the nineteenth-century English retelling by Pascual de Gayangos, identifying an added assurance about trustworthy witnesses that is not present in the Arabic passage under discussion. A statement repeated in translation can sound like independent testimony while adding no new witness at all. [Glaire D. Anderson: The Earliest Source for Abbas Ibn Firnas’s Medieval First in Flight, with translated chronicle passage](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)",
+      "## Astronomy, timekeeping and the work of the hand",
+      "The chronicle material associates Ibn Firnas with an armillary sphere made for Abd al-Rahman II, who ruled from 822 to 852. Such an instrument used rings to represent celestial relationships. The significance lies in making and presenting an astronomical object in this court, not in claiming that Ibn Firnas invented an instrument with ancient predecessors. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)",
+      "A water clock, or clepsydra, is associated with Muhammad I, ruler from 852 to 886. Here timekeeping, mechanical skill and literary celebration intersect. These accounts make a better foundation for explaining his scientific culture than an unverified catalogue crediting him with every later optical or mechanical invention. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)",
+      "### A reputation shaped by literature",
+      "Poems, praise and rivalries help transmit the memory of courtly achievement. They can reveal what observers admired or mocked, but they are not neutral laboratory documentation. Reading these forms together allows a richer history of Ibn Firnas while preserving the limits of each kind of evidence. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Oxford University Press: A Bridge to the Sky, scholarly book description and abstract](https://academic.oup.com/book/56175)",
+      "The broader lesson is that scientific work did not fit neatly into today’s divisions between artist, engineer and researcher. The book A Bridge to the Sky places him within that connected world of material practice and intellectual ambition. Its approach expands the story beyond a contest over who deserves a modern aviation title. [Oxford University Press: A Bridge to the Sky, scholarly book description and abstract](https://academic.oup.com/book/56175)",
+      "## What cannot responsibly be claimed?",
+      "The sources do not justify a confident exact flight year, a ten-minute duration, a measured height or a reconstruction of the route through the air. Nor does the report establish a universally accepted title of first pilot. Priority claims demand definitions and evidence that this narrative alone cannot provide. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Glaire D. Anderson: The Earliest Source for Abbas Ibn Firnas’s Medieval First in Flight, with translated chronicle passage](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)",
+      "The illustration accompanying this article is an imaginative reconstruction. Its wings are not a recovered blueprint, its figure is not an authenticated portrait and its Córdoba skyline includes later architecture. A compelling image can introduce the historical question, but it cannot answer questions the manuscripts leave open. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)",
+      "## Why Ibn Firnas still matters",
+      "His lasting interest comes from the meeting of ambition and skilled making in medieval al-Andalus. The reported flight is worth studying with care, while the sphere, clock and literary setting prevent his life from becoming a single isolated leap detached from its society. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Oxford University Press: A Bridge to the Sky, scholarly book description and abstract](https://academic.oup.com/book/56175)",
+      "The most rewarding account leaves room for both curiosity and uncertainty. Ibn Firnas belongs to the history of people imagining how to fly; the manuscripts belong to the history of how we know about them. Keeping those two histories visible gives his achievement context without turning later reconstruction into eyewitness fact. [Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Glaire D. Anderson: The Earliest Source for Abbas Ibn Firnas’s Medieval First in Flight, with translated chronicle passage](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    ],
+    "references": [
+      {
+        "name": "Glaire D. Anderson, Muqarnas 37: Mind, Hand, and Optical Mechanics, accepted research manuscript",
+        "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf"
+      },
+      {
+        "name": "Glaire D. Anderson: The Earliest Source for Abbas Ibn Firnas’s Medieval First in Flight, with translated chronicle passage",
+        "url": "https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27"
+      },
+      {
+        "name": "Oxford University Press: A Bridge to the Sky, scholarly book description and abstract",
+        "url": "https://academic.oup.com/book/56175"
+      },
+      {
+        "name": "Kasım Kırbıyık, TDV İslâm Ansiklopedisi: Abbas ibn Firnas",
+        "url": "https://islamansiklopedisi.org.tr/abbas-b-firnas"
+      },
+      {
+        "name": "NASA Glenn Research Center: the forces acting on gliders",
+        "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/"
+      }
+    ],
+    "relatedSlugs": [
+      "tariq-ibn-ziyad-conquest-al-andalus-711",
+      "fall-granada-1492-end-al-andalus",
+      "al-andalus-rise-glory-fall-muslim-iberia",
+      "abbasid-caliphate-baghdad-islamic-golden-age"
+    ],
+    "faq": [
+      {
+        "question": "Who was Abbas ibn Firnas?",
+        "answer": "A ninth-century scholar, poet and maker associated with the Umayyad court of Córdoba, remembered for instruments and a reported flight attempt."
+      },
+      {
+        "question": "Did he really fly?",
+        "answer": "A medieval chronicle reports an airborne attempt. Its exact performance cannot be independently reconstructed from surviving measurements or an apparatus."
+      },
+      {
+        "question": "Is the only source al-Maqqari?",
+        "answer": "No. Research examines an earlier account preserved in Ibn Hayyan’s chronicle, compiled in the eleventh century from earlier material."
+      },
+      {
+        "question": "Do we know the flight’s date and duration?",
+        "answer": "No secure exact year or measured duration can be established from the evidence discussed here. Popular precise figures should not be presented as verified results."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
     "id": "665",
     "slug": "battle-three-kings-morocco-portugal-1578",
     "title": "The Battle of the Three Kings: Morocco and Portugal’s Destiny",

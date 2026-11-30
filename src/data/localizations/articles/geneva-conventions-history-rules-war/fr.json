@@ -1,0 +1,274 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/geneva-conventions-history-rules-war/",
+  "path": "/fr/articles/geneva-conventions-history-rules-war/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-30",
+    "terminologyChecked": true
+  },
+  "title": "Les conventions de Genève : construire des règles pour la guerre",
+  "seoTitle": "Conventions de Genève : histoire, protections et limites",
+  "seoTitleAbsolute": true,
+  "description": "De Solférino au traité de 1864 puis aux quatre conventions de 1949 : origines des protections, personnes concernées et difficultés d’application.",
+  "excerpt": "De Solférino au traité de 1864 puis aux quatre conventions de 1949 : origines des protections, personnes concernées et difficultés d’application.",
+  "headlineHighlights": {
+    "red": "conventions de Genève",
+    "gold": "règles pour la guerre"
+  },
+  "keywords": [
+    "conventions de Genève",
+    "règles pour la guerre"
+  ],
+  "searchIntent": "De Solférino au traité de 1864 puis aux quatre conventions de 1949 : origines des protections, personnes concernées et difficultés d’application.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "image": {
+    "src": "/articles/geneva-conventions-history-rules-war.jpg",
+    "alt": "Illustration par IA de soins à un soldat blessé près d’un document de traité imaginaire",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Les conventions de Genève sont quatre traités adoptés le 12 août 1949, au cœur du droit international humanitaire. Elles protègent notamment militaires blessés et naufragés, prisonniers de guerre et civils. Elles prolongent une première convention signée en 1864 : le cadre n’apparaît pas entièrement constitué après la Seconde Guerre mondiale. [Source · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions) [Source · www.icrc.org](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cette histoire ne signifie pas que l’humanité découvre soudain la compassion. Des coutumes et traditions juridiques limitaient déjà la guerre. L’importance des conventions consiste à transformer des protections en obligations internationales, puis à les préciser et les étendre lorsque l’expérience révèle les insuffisances des arrangements précédents. [Source · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "heading",
+      "text": "Solférino et une proposition concrète"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le 24 juin 1859, la bataille de Solférino se déroule dans le nord de l’Italie. Le négociant suisse Henry Dunant découvre les souffrances qu’elle laisse et participe aux secours. Son action relie une exigence humanitaire à une question pratique : qui prend soin des personnes que le combat a mises hors d’état de combattre ? [Source · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[PACTS32_672]]",
+      "caption": "Des secours à un cadre conventionnel élargi",
+      "headings": [
+        "Date",
+        "Évolution"
+      ],
+      "rows": [
+        [
+          "24 juin 1859",
+          "Bataille de Solférino ; Dunant participe aux secours"
+        ],
+        [
+          "1862",
+          "Publication d’Un souvenir de Solférino"
+        ],
+        [
+          "1863",
+          "Création du comité qui devient le CICR"
+        ],
+        [
+          "22 août 1864",
+          "Signature de la première convention de Genève"
+        ],
+        [
+          "1906 et 1929",
+          "Révisions et développement des traités"
+        ],
+        [
+          "12 août 1949",
+          "Adoption des quatre conventions"
+        ],
+        [
+          "1977",
+          "Protocoles additionnels I et II"
+        ],
+        [
+          "2005",
+          "Le protocole III introduit le cristal rouge"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "En 1862 paraît Un souvenir de Solférino. Dunant y propose des secours volontaires organisés et une protection du travail médical. Le livre ne décrit pas seulement l’horreur : il envisage des institutions et des accords pour préparer les urgences futures, au lieu de dépendre uniquement d’une aide improvisée après chaque bataille. [Source · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions) [Source · www.icrc.org](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914)"
+    },
+    {
+      "type": "heading",
+      "text": "Les étapes de 1863 et 1864"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le groupe qui devient le Comité international de la Croix-Rouge est créé à Genève en 1863. L’initiative de Dunant avance grâce à une organisation collective et à la persuasion diplomatique. Comité, sociétés de secours, services sanitaires militaires et gouvernements contribuent différemment au passage d’un projet d’assistance à un traité entre États. [Source · www.icrc.org](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le 22 août 1864, la première convention de Genève est signée. Elle concerne les militaires blessés sur terre et les services qui les soignent. Sa portée est plus limitée que celle du cadre actuel : elle ne contient pas déjà l’ensemble des dispositions ultérieures relatives aux prisonniers de guerre et aux civils. [Source · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions)"
+    },
+    {
+      "type": "subheading",
+      "text": "Le rôle d’un emblème reconnaissable"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un signe protecteur permet d’identifier les services médicaux dont l’activité doit être respectée au milieu des combats. L’emblème relève d’une protection juridique, pas d’un simple logo caritatif utilisable librement. D’autres signes sont ensuite reconnus, dont le croissant rouge et, par un protocole de 2005, le cristal rouge. [Source · www.icrc.org](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914) [Source · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’illustration fournie associe soins et document imaginaire. Elle évoque le sujet, sans témoigner d’une signature ou d’un champ de bataille précis. L’histoire comprend des évolutions d’uniformes, d’emblèmes, de pratiques médicales et de textes, plutôt qu’une image unique et intemporelle de l’assistance. [Source · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions)"
+    },
+    {
+      "type": "heading",
+      "text": "Pourquoi faire évoluer le droit ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le texte initial est révisé en 1906 puis en 1929. Les accords abordent également la guerre maritime et les prisonniers. Chaque étape répond à des problèmes que le premier traité ne couvre pas suffisamment. L’existence d’une règle n’empêche ni les transformations de la guerre ni les mauvais traitements. [Source · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Seconde Guerre mondiale révèle des défaillances catastrophiques dans la protection des personnes sous contrôle ennemi, notamment les civils. Le travail préparatoire de 1949 s’appuie sur des propositions antérieures et l’expérience du conflit. La quatrième convention élargit profondément le dispositif, au-delà d’un simple changement de titre. [Source · blogs.icrc.org](https://blogs.icrc.org/law-and-policy/2024/10/22/the-geneva-conventions-at-75-what-was-the-role-of-the-international-conference-of-the-red-cross-and-red-crescent-in-securing-protection-for-civilians/)"
+    },
+    {
+      "type": "heading",
+      "text": "Qui protègent les quatre conventions ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "La première concerne les militaires blessés et malades sur terre. La deuxième protège les militaires blessés, malades et naufragés en mer. Elles traduisent une idée commune : l’incapacité de combattre ou le besoin de soins doit déclencher des protections, sans placer la personne hors du champ des obligations juridiques. [Source · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La troisième réglemente le traitement des prisonniers de guerre. La quatrième concerne les civils en temps de guerre, notamment en territoire occupé. Les définitions comptent : tout détenu n’est pas prisonnier de guerre, et les protections civiles comportent des conditions et dispositions plus précises qu’une promesse générale. [Source · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "L’article 3 commun dans les conflits internes"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’article 3 commun aux quatre conventions établit des garanties minimales pour les conflits armés non internationaux. Il impose de traiter humainement ceux qui ne participent pas activement aux hostilités, notamment les personnes ayant déposé les armes ou mises hors de combat par blessure, maladie ou détention. Les blessés et malades doivent être soignés. [Source · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il interdit notamment meurtre, torture, prise d’otages, traitements dégradants et exécutions sans garanties judiciaires requises. Cette disposition est essentielle lorsque le conflit n’oppose pas deux États. Elle ne transforme toutefois pas automatiquement tout trouble ou acte criminel ordinaire en conflit armé relevant de ce cadre. [Source · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Le règlement de 1949 et les protocoles"
+    },
+    {
+      "type": "paragraph",
+      "text": "Adoptées le 12 août 1949, les quatre conventions entrent en vigueur en 1950. Elles portent sur les personnes affectées par la guerre, sans remplacer l’ensemble du droit relatif aux armes, aux opérations militaires, au patrimoine culturel ou à toutes les autres questions des conflits armés. [Source · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions) [Source · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les protocoles additionnels I et II de 1977 développent respectivement la protection dans les conflits internationaux et non internationaux. Le protocole III de 2005 ajoute un emblème. Ce sont des instruments distincts : leurs histoires et leur participation ne doivent pas être confondues avec celles des quatre conventions de 1949. [Source · www.icrc.org](https://www.icrc.org/en/document/treaties-and-customary-law)"
+    },
+    {
+      "type": "subheading",
+      "text": "Protéger ne signifie pas autoriser la guerre"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’existence de règles humanitaires n’autorise pas à déclencher une guerre. Le recours à la force et la conduite pendant le conflit relèvent de questions différentes. La protection d’un blessé ou d’un prisonnier ne dépend pas d’un jugement selon lequel son camp mériterait la victoire. Les conventions déterminent les traitements dus. [Source · www.icrc.org](https://www.icrc.org/en/document/what-are-jus-ad-bellum-and-jus-bello-0)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cette distinction explique l’importance de l’impartialité humanitaire. Soigner une personne ne signifie pas soutenir son gouvernement, sa cause ou ses objectifs militaires. Réduire cette histoire au camp moralement juste ferait perdre de vue des protections indispensables précisément quand les adversaires ne partagent pas le même jugement. [Source · www.icrc.org](https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914) [Source · www.icrc.org](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries)"
+    },
+    {
+      "type": "heading",
+      "text": "Qui doit appliquer les règles ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les États doivent prendre des mesures de législation, de formation et de répression des violations. L’article 146 de la quatrième convention prévoit des sanctions pénales pour les infractions graves et la recherche des personnes soupçonnées, suivie de jugement ou remise pour jugement selon ses conditions. Ce sont des obligations, pas une assurance d’arrestation universelle. [Source · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le CICR exerce une mission humanitaire, peut offrir ses services dans les situations prévues et encourage la compréhension du droit. Il n’est pas une police mondiale. Juridictions, autorités nationales, commandements militaires et mécanismes internationaux remplissent des fonctions différentes, qu’un traité ne fusionne pas en une institution unique. [Source · www.icrc.org](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries) [Source · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que signifient les violations persistantes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les atrocités montrent des échecs d’application et de contrôle. Elles ne prouvent pas que les conventions auraient promis une guerre sans souffrance ou qu’un texte pourrait protéger à lui seul. Leur utilité dépend de l’instruction des forces, des décisions du commandement et de la réaction des institutions aux manquements. [Source · www.icrc.org](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Leur apport historique est un langage durable d’obligations : soigner les blessés, traiter humainement les personnes protégées et interdire certains actes malgré l’hostilité militaire. Ces principes peuvent soutenir assistance et responsabilité même lorsque l’écart entre le droit et la pratique reste considérable. [Source · www.icrc.org](https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries) [Source · laws-lois.justice.gc.ca](https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Un cadre construit sur plusieurs générations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Du livre de Dunant aux négociations de 1949 puis aux protocoles, le cadre genevois résulte de débats, d’expériences et d’un travail institutionnel. Il n’est ni l’invention complète d’un seul homme ni la preuve d’une cruauté éliminée. Il retrace des efforts pour rendre la protection plus précise et plus contraignante. [Source · www.bar.admin.ch](https://www.bar.admin.ch/en/geneva-conventions) [Source · blogs.icrc.org](https://blogs.icrc.org/law-and-policy/2024/10/22/the-geneva-conventions-at-75-what-was-the-role-of-the-international-conference-of-the-red-cross-and-red-crescent-in-securing-protection-for-civilians/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cette histoire permet de distinguer une aspiration générale d’un instrument juridique réel. Les conventions n’ont pas mis fin à la guerre. Elles ont fait du traitement de ses victimes une obligation internationale, dont la portée se mesure dans des actes de soins, de retenue, d’enquête et de responsabilité."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · www.bar.admin.ch",
+      "url": "https://www.bar.admin.ch/en/geneva-conventions"
+    },
+    {
+      "label": "Source · www.icrc.org",
+      "url": "https://www.icrc.org/en/document/founding-and-early-years-icrc-1863-1914"
+    },
+    {
+      "label": "Source · www.icrc.org",
+      "url": "https://www.icrc.org/en/law-and-policy/geneva-conventions-and-their-commentaries"
+    },
+    {
+      "label": "Source · www.icrc.org",
+      "url": "https://www.icrc.org/en/document/treaties-and-customary-law"
+    },
+    {
+      "label": "Source · laws-lois.justice.gc.ca",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/G-3/FullText.html"
+    },
+    {
+      "label": "Source · blogs.icrc.org",
+      "url": "https://blogs.icrc.org/law-and-policy/2024/10/22/the-geneva-conventions-at-75-what-was-the-role-of-the-international-conference-of-the-red-cross-and-red-crescent-in-securing-protection-for-civilians/"
+    },
+    {
+      "label": "Source · www.icrc.org",
+      "url": "https://www.icrc.org/en/article/historical-timeline-icrc-geneva-conventions-korea"
+    },
+    {
+      "label": "Source · www.icrc.org",
+      "url": "https://www.icrc.org/en/document/what-are-jus-ad-bellum-and-jus-bello-0"
+    }
+  ],
+  "faq": [
+    {
+      "question": "De quand datent les conventions ?",
+      "answer": "La première est signée le 22 août 1864. Les quatre conventions actuelles sont adoptées le 12 août 1949."
+    },
+    {
+      "question": "Qui protègent-elles ?",
+      "answer": "Militaires blessés et malades sur terre, blessés et naufragés en mer, prisonniers de guerre et civils, selon les définitions des textes."
+    },
+    {
+      "question": "Qu’est-ce que l’article 3 commun ?",
+      "answer": "Un minimum humanitaire pour les conflits armés non internationaux, imposant un traitement humain et interdisant notamment torture et prise d’otages."
+    },
+    {
+      "question": "Le CICR est-il une police ?",
+      "answer": "Non. Il exerce une mission humanitaire et promeut le droit. États, juridictions et autres institutions ont des responsabilités distinctes d’application et de contrôle."
+    }
+  ],
+  "readingTimeMinutes": 8
+}

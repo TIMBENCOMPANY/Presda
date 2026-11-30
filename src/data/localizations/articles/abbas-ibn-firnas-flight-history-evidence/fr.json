@@ -1,0 +1,230 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/abbas-ibn-firnas-flight-history-evidence/",
+  "path": "/fr/articles/abbas-ibn-firnas-flight-history-evidence/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-30",
+    "terminologyChecked": true
+  },
+  "title": "Abbas ibn Firnas : le rêve du vol à l’épreuve des sources",
+  "seoTitle": "Abbas ibn Firnas : son vol et les sources historiques",
+  "seoTitleAbsolute": true,
+  "description": "Un savant d’al-Andalus, un essai de vol rapporté et une chronique retrouvée : comprendre les sources, leurs limites et la place de l’artisanat scientifique.",
+  "excerpt": "Un savant d’al-Andalus, un essai de vol rapporté et une chronique retrouvée : comprendre les sources, leurs limites et la place de l’artisanat scientifique.",
+  "headlineHighlights": {
+    "red": "Abbas ibn Firnas",
+    "gold": "rêve du vol"
+  },
+  "keywords": [
+    "Abbas ibn Firnas",
+    "rêve du vol"
+  ],
+  "searchIntent": "Un savant d’al-Andalus, un essai de vol rapporté et une chronique retrouvée : comprendre les sources, leurs limites et la place de l’artisanat scientifique.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "image": {
+    "src": "/articles/abbas-ibn-firnas-flight-history-evidence.jpg",
+    "alt": "Illustration historique par IA imaginant Abbas ibn Firnas équipé d’ailes au-dessus de Cordoue",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Un homme fixe des plumes sur de la soie, déploie deux ailes et tente de quitter le sol près de Cordoue. Le récit associé à Abbas ibn Firnas constitue un épisode saisissant de l’histoire d’al-Andalus. Mais son intérêt dépasse l’image d’un saut audacieux : il tient aussi à la manière dont les historiens reconstituent une vie à partir de manuscrits copiés bien après les événements. [Source · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ibn Firnas fut un savant de cour, poète et fabricant d’instruments du IXe siècle. Une tentative de vol appartient à sa tradition historique ; une date exacte, une durée mesurée et un plan d’appareil conservé n’en font pas partie. La recherche récente a également modifié la question des sources : le récit ne nous est pas connu uniquement par al-Maqqari, auteur du XVIIe siècle. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Source · academic.oup.com](https://academic.oup.com/book/56175)"
+    },
+    {
+      "type": "heading",
+      "text": "Un artisan savant à la cour de Cordoue"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sa carrière se déroule dans l’émirat omeyyade, où poésie, astronomie, musique et fabrication pouvaient se rencontrer. La tradition biographique rattache ses origines à la région de Ronda et évoque souvent une ascendance amazighe ou berbère. Une année de naissance précise ou une nationalité moderne ne doivent pas être ajoutées comme des certitudes. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/abbas-b-firnas)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[PACTS32_674]]",
+      "caption": "Une vie et une histoire des sources",
+      "headings": [
+        "Période",
+        "Repère"
+      ],
+      "rows": [
+        [
+          "IXe siècle",
+          "Ibn Firnas travaille dans la culture de cour omeyyade de Cordoue"
+        ],
+        [
+          "Règne d’Abd al-Rahman II, 822–852",
+          "La chronique lui associe une sphère armillaire"
+        ],
+        [
+          "Règne de Muhammad Ier, 852–886",
+          "Les récits décrivent une horloge à eau pour le souverain"
+        ],
+        [
+          "Généralement 887",
+          "Date traditionnelle de sa mort"
+        ],
+        [
+          "XIe siècle",
+          "Ibn Hayyan compile la chronique conservant un récit antérieur du vol"
+        ],
+        [
+          "1999",
+          "La publication du fac-similé du manuscrit retrouvé relance la recherche"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Sa mort est généralement datée de 887. Le cadre attesté de son activité est plus utile qu’une scène d’enfance inventée : les souverains soutenaient des objets manifestant le savoir, mesurant le temps ou représentant le ciel. Sa réputation s’est construite dans cette relation entre connaissance, mécénat et travail manuel. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/abbas-b-firnas)"
+    },
+    {
+      "type": "heading",
+      "text": "Que raconte l’épisode du vol ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le passage étudié par l’historienne Glaire D. Anderson décrit des plumes attachées à une soie claire et deux ailes étendues. Il situe la tentative près de la Rusafa de Cordoue et rapporte un déplacement aérien suivi d’un atterrissage difficile et d’une blessure vers le coccyx. Il s’agit des détails d’un récit transmis, pas des mesures d’un observateur moderne. [Source · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le texte attribue la chute à l’absence de queue. Cette explication appartient au récit. Elle ne constitue pas une enquête aérodynamique achevée : aucun appareil identifié avec certitude, dessin technique ou ensemble de résultats d’essais ne permet d’établir exactement le comportement du dispositif. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Source · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "subheading",
+      "text": "S’agissait-il d’un planeur ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Anderson interprète la description comme compatible avec un vol plané à voilure fixe plutôt qu’avec un vol propulsé. C’est une interprétation savante des termes d’une chronique. La distinction compte, car le texte ne précise ni la forme, ni la surface, ni le poids, ni les organes de commande nécessaires à une reconstitution technique. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Source · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’explication des planeurs par la NASA fournit le cadre physique actuel : portance, poids et traînée agissent sur un appareil dépourvu de poussée motrice. L’écoulement de l’air et l’équilibre des forces gouvernent le mouvement. Cela distingue une descente ailée d’un vol propulsé soutenu, sans vérifier indépendamment la performance d’Ibn Firnas. [Source · www1.grc.nasa.gov](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/)"
+    },
+    {
+      "type": "heading",
+      "text": "La chronique ancienne qui renouvelle le dossier"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les récits populaires plus anciens s’appuyaient souvent sur al-Maqqari, écrivant plusieurs siècles après Ibn Firnas. Anderson attire plutôt l’attention sur le Muqtabis d’Ibn Hayyan. Cet historien du XIe siècle compilait des informations antérieures, dont des matériaux associés au Xe siècle. La tradition narrative se rapproche ainsi sensiblement du contexte du IXe siècle. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Source · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Mais plus proche ne signifie pas contemporain. Le manuscrit conservé n’est pas le carnet d’Ibn Firnas et sa propre datation reste incertaine. Le passage du vol figure au folio 131r. Il faut distinguer l’événement, les informations antérieures, le compilateur et la copie subsistante pour comprendre la nature exacte des preuves. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Source · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "subheading",
+      "text": "L’importance d’un manuscrit retrouvé"
+    },
+    {
+      "type": "paragraph",
+      "text": "La publication en fac-similé du manuscrit retrouvé, en 1999, a rendu de nouvelles recherches possibles. Son intérêt dépasse l’expérience spectaculaire : les informations sur les instruments et la culture de cour éclairent plus largement la vie intellectuelle d’Ibn Firnas. Un texte accessible peut renouveler une biographie sans qu’aucune machine volante ait été découverte. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les traductions appellent aussi un examen critique. Anderson compare la tradition arabe à la version anglaise du XIXe siècle de Pascual de Gayangos et relève une assurance ajoutée concernant des témoins dignes de confiance, absente du passage arabe étudié. Une affirmation transmise en traduction peut sembler constituer un témoignage indépendant sans apporter aucun nouveau témoin. [Source · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "heading",
+      "text": "Astronomie, mesure du temps et travail manuel"
+    },
+    {
+      "type": "paragraph",
+      "text": "La chronique associe Ibn Firnas à une sphère armillaire réalisée pour Abd al-Rahman II, qui règne de 822 à 852. Cet instrument emploie des anneaux pour représenter les relations célestes. Son importance réside dans sa fabrication et sa présentation à cette cour, sans faire d’Ibn Firnas l’inventeur d’un instrument ayant des antécédents antiques. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une horloge à eau, ou clepsydre, est associée à Muhammad Ier, souverain de 852 à 886. Mesure du temps, mécanique et célébration littéraire se rencontrent ici. Ces récits expliquent mieux sa culture scientifique qu’un catalogue invérifié lui attribuant toutes sortes d’inventions optiques ou mécaniques postérieures. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)"
+    },
+    {
+      "type": "subheading",
+      "text": "Une réputation transmise par la littérature"
+    },
+    {
+      "type": "paragraph",
+      "text": "Poèmes, éloges et rivalités contribuent à conserver la mémoire des réalisations de cour. Ils révèlent ce que l’on admirait ou raillait, mais ne sont pas des comptes rendus de laboratoire neutres. Leur lecture croisée enrichit l’histoire d’Ibn Firnas tout en maintenant les limites propres à chaque forme de témoignage. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Source · academic.oup.com](https://academic.oup.com/book/56175)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le travail savant ne correspondait pas exactement aux divisions actuelles entre artiste, ingénieur et chercheur. Le livre A Bridge to the Sky replace Ibn Firnas dans ce monde reliant pratiques matérielles et ambitions intellectuelles. Cette approche élargit son histoire au-delà d’une compétition pour un titre moderne dans l’aviation. [Source · academic.oup.com](https://academic.oup.com/book/56175)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que les sources ne permettent pas d’affirmer"
+    },
+    {
+      "type": "paragraph",
+      "text": "Elles ne justifient ni une année de vol donnée avec assurance, ni dix minutes dans les airs, ni une hauteur mesurée, ni une trajectoire reconstituée. Le récit ne suffit pas non plus à établir un titre universellement accepté de premier pilote. De telles priorités exigent des définitions et des preuves que ce seul texte ne fournit pas. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Source · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’image accompagnant cet article est une reconstitution imaginative. Les ailes ne reproduisent pas un plan retrouvé, le personnage n’est pas un portrait authentifié et le paysage de Cordoue comprend des constructions postérieures. Une illustration évocatrice peut ouvrir la question historique sans résoudre les silences des manuscrits. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Pourquoi Ibn Firnas mérite encore notre attention"
+    },
+    {
+      "type": "paragraph",
+      "text": "Son intérêt durable tient à la rencontre entre ambition et savoir-faire dans l’al-Andalus médiéval. Le vol rapporté mérite une étude attentive, tandis que la sphère, l’horloge et le contexte littéraire empêchent de réduire sa vie à un saut isolé de la société qui l’a rendu possible. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Source · academic.oup.com](https://academic.oup.com/book/56175)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le récit le plus éclairant laisse place à la curiosité et à l’incertitude. Ibn Firnas appartient à l’histoire de ceux qui ont imaginé voler ; les manuscrits appartiennent à celle de nos connaissances sur eux. Montrer ces deux histoires permet de contextualiser son œuvre sans transformer une reconstitution tardive en fait observé directement. [Source · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [Source · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · www.pure.ed.ac.uk",
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf"
+    },
+    {
+      "label": "Source · www.researchgate.net",
+      "url": "https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27"
+    },
+    {
+      "label": "Source · academic.oup.com",
+      "url": "https://academic.oup.com/book/56175"
+    },
+    {
+      "label": "Source · islamansiklopedisi.org.tr",
+      "url": "https://islamansiklopedisi.org.tr/abbas-b-firnas"
+    },
+    {
+      "label": "Source · www1.grc.nasa.gov",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Qui était Abbas ibn Firnas ?",
+      "answer": "Un savant, poète et fabricant d’instruments du IXe siècle, lié à la cour omeyyade de Cordoue et connu pour une tentative de vol rapportée."
+    },
+    {
+      "question": "A-t-il vraiment volé ?",
+      "answer": "Une chronique médiévale relate une tentative aérienne. Aucun appareil ni ensemble de mesures conservé ne permet d’en reconstituer indépendamment la performance exacte."
+    },
+    {
+      "question": "Al-Maqqari est-il la seule source ?",
+      "answer": "Non. La recherche étudie un récit antérieur conservé dans la chronique d’Ibn Hayyan, compilée au XIe siècle à partir de matériaux plus anciens."
+    },
+    {
+      "question": "Connaît-on la date et la durée du vol ?",
+      "answer": "Les sources étudiées ne permettent pas d’établir une année exacte sûre ni une durée mesurée. Les chiffres populaires ne constituent pas des résultats vérifiés."
+    }
+  ],
+  "readingTimeMinutes": 7
+}

@@ -1,0 +1,230 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/abbas-ibn-firnas-flight-history-evidence/",
+  "path": "/ar/articles/abbas-ibn-firnas-flight-history-evidence/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-30",
+    "terminologyChecked": true
+  },
+  "title": "عباس بن فرناس: حلم الطيران وشواهد التاريخ",
+  "seoTitle": "عباس بن فرناس: تجربة الطيران بين الرواية والدليل",
+  "seoTitleAbsolute": true,
+  "description": "عالم أندلسي وخبر محاولة طيران ومخطوط أعاد البحث إلى مصادر أقدم: ماذا نعرف عن ابن فرناس وأدواته العلمية وما الذي لا تثبته الروايات؟",
+  "excerpt": "عالم أندلسي وخبر محاولة طيران ومخطوط أعاد البحث إلى مصادر أقدم: ماذا نعرف عن ابن فرناس وأدواته العلمية وما الذي لا تثبته الروايات؟",
+  "headlineHighlights": {
+    "red": "عباس بن فرناس",
+    "gold": "حلم الطيران"
+  },
+  "keywords": [
+    "عباس بن فرناس",
+    "حلم الطيران"
+  ],
+  "searchIntent": "عالم أندلسي وخبر محاولة طيران ومخطوط أعاد البحث إلى مصادر أقدم: ماذا نعرف عن ابن فرناس وأدواته العلمية وما الذي لا تثبته الروايات؟",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "image": {
+    "src": "/articles/abbas-ibn-firnas-flight-history-evidence.jpg",
+    "alt": "رسم تاريخي بالذكاء الاصطناعي يتخيل عباس بن فرناس بجناحين فوق قرطبة",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "رجل يثبت الريش على الحرير ويبسط جناحين ويحاول مغادرة الأرض قرب قرطبة. تبدو الرواية المرتبطة بعباس بن فرناس من أكثر مشاهد تاريخ الأندلس إثارة للخيال. لكن أهميتها لا تقوم على صورة قفزة جريئة وحدها، بل على سؤال آخر: كيف يعيد المؤرخون بناء حياة إنسان من مخطوطات نسخت بعد زمنه بقرون؟ وما الذي يستطيع النص إثباته فعلا؟ [المصدر · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "كان ابن فرناس عالما وشاعرا وصانعا في بلاط القرن التاسع. وتنتمي محاولة الطيران المروية إلى أخباره التاريخية، لكن تحديد يومها ومدة بقائه في الجو ورسم آلة محفوظ لا يدخل ضمن المعرفة الموثقة. وقد غير البحث الحديث أيضا مسألة المصادر: فالقصة لا تعرف فقط من مؤلفات المقري في القرن السابع عشر كما توحي روايات شائعة. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [المصدر · academic.oup.com](https://academic.oup.com/book/56175)"
+    },
+    {
+      "type": "heading",
+      "text": "صانع وعالم في بلاط قرطبة"
+    },
+    {
+      "type": "paragraph",
+      "text": "جرت حياته العلمية في الإمارة الأموية، ضمن بيئة يلتقي فيها الشعر والفلك والموسيقى وصنع الأدوات. وتربط التراجم أصوله بمنطقة رندة، وتصفه كثيرا بأنه من أصل أمازيغي أو بربري. أما سنة ميلاد دقيقة أو هوية وطنية بمفهوم الدول الحديثة فلا يصح إضافتهما إلى السيرة بوصفهما حقيقتين ثابتتين. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/abbas-b-firnas)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[PACTS32_674]]",
+      "caption": "حياة العالم وتاريخ المصادر",
+      "headings": [
+        "الفترة",
+        "الشاهد أو السياق"
+      ],
+      "rows": [
+        [
+          "القرن التاسع",
+          "نشاط ابن فرناس في ثقافة البلاط الأموي بقرطبة"
+        ],
+        [
+          "حكم عبد الرحمن الأوسط 822–852",
+          "أخبار الحولية تربطه بصناعة ذات الحلق"
+        ],
+        [
+          "حكم محمد الأول 852–886",
+          "روايات عن ساعة مائية صنعها للأمير"
+        ],
+        [
+          "887 في التأريخ الشائع",
+          "السنة التي تؤرخ بها وفاته عادة"
+        ],
+        [
+          "القرن الحادي عشر",
+          "ابن حيان يجمع الحولية التي حفظت خبرا أقدم عن الطيران"
+        ],
+        [
+          "1999",
+          "نشر صورة المخطوط المستعاد يفتح بابا لبحث جديد"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "تؤرخ وفاته عادة بسنة 887. والأجدى من تخيل مشاهد طفولته فهم البيئة المعروفة لنشاطه: كان الأمراء يرعون أدوات تظهر المعرفة أو تقيس الزمن أو تمثل حركة السماء. وفي هذه العلاقة بين العلم والرعاية والحرفة اليدوية نشأت شهرته. فلا تنفصل الأشياء التي صنعها عن مجتمع البلاط الذي عرضت فيه وتحدث الناس عنها. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/abbas-b-firnas)"
+    },
+    {
+      "type": "heading",
+      "text": "ماذا تقول رواية الطيران؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تصف الفقرة التي درستها المؤرخة غلير د. أندرسون ريشا مثبتا على حرير فاتح اللون وجناحين ممدودين. وتضع المحاولة قرب الرصافة في قرطبة، وتروي حركة في الهواء أعقبها هبوط صعب وإصابة في منطقة العصعص. هذه تفاصيل خبر نقلته كتابة تاريخية، وليست قياسات سجلها مراقب حديث أو نتائج تجربة محفوظة في دفتر تقني. [المصدر · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يعزو الخبر سوء الهبوط إلى غياب الذيل. وهذا التفسير جزء من الرواية نفسها، فلا يتحول تلقائيا إلى تحقيق مكتمل في ديناميكا الهواء. لا تتوافر آلة نسبت إليه بثبوت أو رسمة هندسية أو مجموعة نتائج اختبارات تسمح بتحديد كيفية عمل الجهاز على وجه الدقة. والتمييز بين الوصف القديم والتفسير العلمي اللاحق ضروري. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [المصدر · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "subheading",
+      "text": "هل كانت آلة شراعية؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تفسر أندرسون الوصف باعتباره متوافقا مع انزلاق بجناحين ثابتين، لا مع طيران محرك. لكنه استنتاج باحثة من ألفاظ الحولية. فالنص لا يحدد شكل الجناحين ومساحتهما ووزن الجهاز وأسطح التحكم التي يحتاجها المهندس لإعادة بناء آلة واختبارها. لذلك لا يصح تقديم رسم حديث باعتباره استعادة لتصميم موثق. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [المصدر · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "توضح ناسا أن الطائرة الشراعية تتأثر بالرفع والوزن والمقاومة من دون قوة دفع محرك. ويحكم تدفق الهواء وتوازن القوى حركتها. يشرح هذا الإطار الفيزيائي لماذا يختلف الهبوط المجنح عن الطيران المستمر بمحرك، لكنه لا يثبت بصورة مستقلة أداء جهاز ابن فرناس أو مساره أو نجاح كل جزء من المحاولة المروية. [المصدر · www1.grc.nasa.gov](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/)"
+    },
+    {
+      "type": "heading",
+      "text": "مصدر أقدم يعيد فتح الملف"
+    },
+    {
+      "type": "paragraph",
+      "text": "اعتمدت روايات شعبية قديمة كثيرا على المقري الذي كتب بعد ابن فرناس بقرون عديدة. أما بحث أندرسون فيلفت إلى مادة في المقتبس لابن حيان، مؤرخ القرن الحادي عشر الذي جمع معلومات أقدم، منها مادة مرتبطة بالقرن العاشر. وهكذا تصبح سلسلة نقل الخبر أقرب زمنيا إلى العالم الذي عاش في القرن التاسع، وإن لم تتحول إلى شهادة معاصرة مباشرة. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [المصدر · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "والقرب النسبي لا يعني المعاصرة. فالمخطوط الباقي ليس دفتر ابن فرناس، كما أن تأريخ النسخة نفسها غير محسوم. وتقع فقرة الطيران في الورقة 131 وجه. ويجب التمييز بين الحدث والأخبار الأقدم والمصنف الذي جمعها والنسخة التي وصلت إلينا، لأن جمع هذه المراحل في زمن واحد يوهم بدليل أقوى مما نملك. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [المصدر · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "subheading",
+      "text": "لماذا يهم استرجاع المخطوط؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "أتيح المخطوط المستعاد في طبعة مصورة سنة 1999، ففتح إمكانات جديدة للبحث. ولا تقتصر قيمته على خبر التجربة المثيرة، إذ يحفظ معلومات عن الأدوات وثقافة البلاط تساعد في بناء سياق فكري أوسع. قد تتغير سيرة عالم عندما يصبح نص معروفا ومتاحا، من دون اكتشاف أي آلة طيران فعلية أو بقايا مادية لها. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وتحتاج الترجمات بدورها إلى فحص. تقارن أندرسون التقليد العربي بصياغة إنجليزية لباسكوال دي غايانغوس في القرن التاسع عشر، وتلاحظ إضافة تأكيد يتعلق بشهود موثوقين لا يرد في الفقرة العربية التي تناقشها. وقد تبدو عبارة مكررة في الترجمة كأنها شهادة مستقلة، مع أنها لا تضيف شاهدا جديدا إلى السلسلة التاريخية. [المصدر · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "heading",
+      "text": "الفلك وقياس الزمن وعمل اليد"
+    },
+    {
+      "type": "paragraph",
+      "text": "تربط مادة الحولية ابن فرناس بصنع ذات الحلق لعبد الرحمن الأوسط الذي حكم بين 822 و852. وتمثل هذه الأداة العلاقات السماوية بحلقات. وتكمن الدلالة في صناعة جسم فلكي وتقديمه داخل ذلك البلاط، لا في نسبة اختراع أداة ذات سوابق قديمة إلى ابن فرناس. فالإنجاز المحلي لا يحتاج إلى ادعاء أسبقية مطلقة حتى يكون جديرا بالدراسة. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وترتبط به ساعة مائية قدمت إلى محمد الأول الذي حكم بين 852 و886. وهنا يلتقي قياس الوقت والمهارة الميكانيكية والاحتفاء الأدبي. وتوفر هذه الأخبار أساسا أفضل لفهم ثقافته العلمية من قائمة غير محققة تنسب إليه اختراعات بصرية وميكانيكية متعددة ظهرت في عصور مختلفة، من دون بحث مستقل في مصدر كل نسبة. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)"
+    },
+    {
+      "type": "subheading",
+      "text": "سمعة تحفظها الكتابة الأدبية"
+    },
+    {
+      "type": "paragraph",
+      "text": "تنقل القصائد والمدائح والمنافسات ذكر منجزات البلاط. وتبين ما أثار إعجاب الناس أو سخريتهم، لكنها ليست تقارير مختبر محايدة. وقراءة هذه الأشكال معا تمنح السيرة عمقا أكبر، بشرط الحفاظ على حدود كل نوع من الشواهد وعدم تحويل المبالغة الشعرية إلى قياس أو كل نادرة إلى واقعة مؤكدة. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [المصدر · academic.oup.com](https://academic.oup.com/book/56175)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ولا تنطبق تقسيمات اليوم بين الفنان والمهندس والباحث تماما على ذلك العالم. يضع كتاب A Bridge to the Sky ابن فرناس ضمن ثقافة تصل الممارسة المادية بالطموح الفكري. وتوسع هذه المقاربة موضوعه إلى ما وراء مسابقة لمنح لقب معاصر في تاريخ الطيران، لتشمل المواد والمهارات والسلطة والمعرفة في المجتمع الأندلسي. [المصدر · academic.oup.com](https://academic.oup.com/book/56175)"
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي لا يمكن الجزم به؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "لا تبرر المصادر سنة طيران دقيقة تقدم بثقة، أو مدة عشر دقائق في الجو، أو ارتفاعا مقاسا، أو مسارا مرسوما للمحاولة. كما لا يثبت الخبر وحده لقب أول طيار بوصفه حكما متفقا عليه عالميا. فادعاء الأسبقية يتطلب تعريفات ومعايير وأدلة لا توفرها هذه الرواية بمفردها، مهما كان حضورها قويا في الذاكرة العامة. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [المصدر · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    },
+    {
+      "type": "paragraph",
+      "text": "والرسم المصاحب للمقال إعادة بناء تخيلية. فلا يستند جناحاه إلى مخطط مكتشف، ولا وجه صاحبه إلى صورة موثقة، ويضم منظر قرطبة عمارة من عصور لاحقة. تستطيع الصورة فتح باب الاهتمام بالسؤال التاريخي، لكنها لا تجيب عن مسائل تركتها المخطوطات بلا تحديد، ولا تمثل شهادة بصرية على مكان الانطلاق أو شكل الجهاز. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا تظل سيرة ابن فرناس مهمة؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تنبع قيمته المستمرة من التقاء الطموح بالمهارة اليدوية في الأندلس الوسيطة. وخبر الطيران جدير بالدراسة الدقيقة، بينما تحول الأدوات الفلكية والساعة والسياق الأدبي دون اختزال حياته في قفزة منفصلة عن مجتمعه. ويمكن تقدير هذا التاريخ من دون إلغاء مواطن الشك أو ملئها بأرقام وتصاميم لا تستند إلى شاهد. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [المصدر · academic.oup.com](https://academic.oup.com/book/56175)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تترك القراءة الأجدى مكانا للفضول ولعدم اليقين. ينتمي ابن فرناس إلى تاريخ البشر الذين تخيلوا الطيران، وتنتمي المخطوطات إلى تاريخ معرفتنا بهم. وإبراز التاريخين معا يمنح عمله سياقا أعمق، ويحترم حدود الرواية من دون إنكار أهميتها، ويمنع تحويل إعادة بناء لاحقة إلى واقعة رآها شاهد مباشر وسجل جميع تفاصيلها. [المصدر · www.pure.ed.ac.uk](https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf) [المصدر · www.researchgate.net](https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.pure.ed.ac.uk",
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/152338033/Anderson2020MuqarnasMindHand.pdf"
+    },
+    {
+      "label": "المصدر · www.researchgate.net",
+      "url": "https://www.researchgate.net/publication/315541403_The_Earliest_Source_for_%27Abbas_Ibn_Firnas%27_Medieval_%27First_in_Flight%27"
+    },
+    {
+      "label": "المصدر · academic.oup.com",
+      "url": "https://academic.oup.com/book/56175"
+    },
+    {
+      "label": "المصدر · islamansiklopedisi.org.tr",
+      "url": "https://islamansiklopedisi.org.tr/abbas-b-firnas"
+    },
+    {
+      "label": "المصدر · www1.grc.nasa.gov",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/gliders/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "من هو عباس بن فرناس؟",
+      "answer": "عالم وشاعر وصانع أدوات في القرن التاسع، ارتبط ببلاط قرطبة الأموي واشتهر بأدوات علمية ومحاولة طيران ترويها المصادر."
+    },
+    {
+      "question": "هل طار بالفعل؟",
+      "answer": "تروي حولية وسيطة محاولة في الهواء، لكن لا توجد آلة محفوظة أو قياسات تتيح إعادة بناء أدائها الدقيق بصورة مستقلة."
+    },
+    {
+      "question": "هل المقري هو المصدر الوحيد؟",
+      "answer": "لا. يدرس البحث خبرا أقدم حفظته حولية ابن حيان، التي جمعت في القرن الحادي عشر مادة من مصادر سابقة."
+    },
+    {
+      "question": "هل نعرف سنة المحاولة ومدتها؟",
+      "answer": "لا يمكن إثبات سنة دقيقة آمنة أو مدة مقاسة من الأدلة المدروسة هنا. ولا يصح تقديم الأرقام الشائعة باعتبارها نتائج محققة."
+    }
+  ],
+  "readingTimeMinutes": 8
+}
