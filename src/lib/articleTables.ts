@@ -8,6 +8,190 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[TURNING31_665]]": {
+    "caption": "A battle and its dynastic consequences",
+    "headers": [
+      "Date",
+      "Event"
+    ],
+    "rows": [
+      [
+        "1576",
+        "Abd al-Malik takes power; the displaced al-Mutawakkil seeks foreign help"
+      ],
+      [
+        "4 August 1578",
+        "Battle near Ksar el-Kebir; three rulers die"
+      ],
+      [
+        "1578",
+        "Ahmad al-Mansur succeeds in Morocco; Cardinal Henry becomes king of Portugal"
+      ],
+      [
+        "1580",
+        "Henry’s death opens a succession struggle; Philip II claims Portugal"
+      ],
+      [
+        "1581",
+        "Cortes of Tomar recognize Philip as king of Portugal"
+      ],
+      [
+        "1640",
+        "Portuguese Restoration ends the Iberian Union"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[TURNING31_666]]": {
+    "caption": "Four stages often confused in the treaty’s history",
+    "headers": [
+      "Date",
+      "What happened"
+    ],
+    "rows": [
+      [
+        "20 December 1777",
+        "Sultan Mohammed III includes American ships in a port-access declaration"
+      ],
+      [
+        "June 1786",
+        "Arabic peace and friendship treaty sealed and delivered to Thomas Barclay"
+      ],
+      [
+        "15 July 1786",
+        "Additional article sealed on Morocco’s behalf"
+      ],
+      [
+        "18 July 1787",
+        "US Congress ratifies the treaty"
+      ],
+      [
+        "16 September 1836",
+        "Renewal treaty concluded"
+      ],
+      [
+        "28 January 1837",
+        "Renewal enters into force"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[TURNING31_667]]": {
+    "caption": "From a closed city to reunification",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "13 August 1961",
+        "East German authorities begin closing the Berlin border"
+      ],
+      [
+        "Autumn 1989",
+        "Protests and departures intensify pressure on the GDR leadership"
+      ],
+      [
+        "9 November 1989",
+        "Schabowski announces new travel rules; checkpoints open that night"
+      ],
+      [
+        "22 December 1989",
+        "Brandenburg Gate crossing opens"
+      ],
+      [
+        "12 September 1990",
+        "Two Plus Four Treaty signed"
+      ],
+      [
+        "3 October 1990",
+        "German reunification"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[TURNING31_668]]": {
+    "caption": "The final months of the Soviet state",
+    "headers": [
+      "Date",
+      "Event"
+    ],
+    "rows": [
+      [
+        "19–21 August 1991",
+        "Attempted coup against Gorbachev fails"
+      ],
+      [
+        "24 August 1991",
+        "Ukraine declares independence"
+      ],
+      [
+        "1 December 1991",
+        "Ukrainian referendum endorses independence"
+      ],
+      [
+        "8 December 1991",
+        "Russia, Ukraine and Belarus agree to establish the CIS"
+      ],
+      [
+        "21 December 1991",
+        "Eleven republics adopt the Alma-Ata arrangements"
+      ],
+      [
+        "24 December 1991",
+        "Russia informs the UN that it continues Soviet membership"
+      ],
+      [
+        "25 December 1991",
+        "Gorbachev resigns; Soviet flag lowered at the Kremlin"
+      ],
+      [
+        "26 December 1991",
+        "Council of Republics formally acknowledges the USSR’s end"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[TURNING31_669]]": {
+    "caption": "Badr in context: dates and the limits of precision",
+    "headers": [
+      "Period",
+      "Historical significance"
+    ],
+    "rows": [
+      [
+        "622",
+        "Hijra: Muhammad and followers move from Mecca to Medina"
+      ],
+      [
+        "Ramadan, 2 AH / March 624",
+        "Battle of Badr; 17 Ramadan is the best-known traditional date, with variants"
+      ],
+      [
+        "Before the encounter",
+        "Abu Sufyan’s caravan avoids interception; a Meccan force continues towards Badr"
+      ],
+      [
+        "After the victory",
+        "Captives, ransom and distribution of spoils become immediate issues"
+      ],
+      [
+        "625",
+        "Battle of Uhud shows that conflict with Mecca continues"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[FOUNDATIONS30_660]]": {
     "caption": "From wartime alliance to international organization: key dates",
     "headers": [

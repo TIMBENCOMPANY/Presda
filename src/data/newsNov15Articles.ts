@@ -1,6 +1,556 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "665",
+    "slug": "battle-three-kings-morocco-portugal-1578",
+    "title": "The Battle of the Three Kings: Morocco and Portugal’s Destiny",
+    "seoTitle": "Battle of the Three Kings: Morocco and Portugal in 1578",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Why the battle of 4 August 1578 killed three rulers, secured a Moroccan succession and left Portugal facing a dynastic crisis and the Iberian Union.",
+    "excerpt": "Why the battle of 4 August 1578 killed three rulers, secured a Moroccan succession and left Portugal facing a dynastic crisis and the Iberian Union.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/battle-three-kings-morocco-portugal-1578.jpg",
+    "coverAlt": "AI historical illustration of imagined Moroccan and Portuguese forces near a river",
+    "headlineHighlights": {
+      "red": "Three Kings",
+      "gold": "Portugal’s Destiny"
+    },
+    "tags": [
+      "Battle of the Three Kings",
+      "Morocco",
+      "Portugal"
+    ],
+    "content": [
+      "On 4 August 1578, near Ksar el-Kebir in northern Morocco, a Portuguese expedition suffered a defeat that reached far beyond the battlefield. King Sebastian died without an heir. The Moroccan ruler he supported, Muhammad al-Mutawakkil, also died, as did their opponent, Sultan Abd al-Malik. These deaths gave the encounter its enduring name: the Battle of the Three Kings. [NOVA University: Nuno Vila-Santa on the Battle of Alcácer Quibir](https://eve.fcsh.unl.pt/pt/temas-e-factos/batalha-de-alcacer-quibir)",
+      "In Morocco, the victory opened the reign of Ahmad al-Mansur. In Portugal, the loss of a young monarch sharpened a succession problem that would culminate in the Iberian Union. The battle did not abolish Portuguese independence by itself, but it removed the king whose survival might have changed the choices that followed. [Revista de Estudios Extremeños: Portuguese succession and the Iberian crowns](https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LXXII/2016/T.%20LXXII%20n.%202%202016%20mayo-ag/85591.pdf)",
+      "## A Moroccan struggle with international stakes",
+      "The campaign began with a contest within the Saadian dynasty. In 1576, Abd al-Malik displaced his nephew al-Mutawakkil with Ottoman assistance. The defeated ruler sought support abroad, offering Sebastian a chance to intervene in Moroccan politics. This was not a confrontation between two internally united countries: a Moroccan claimant marched with the Portuguese king against another Moroccan ruler. [NOVA University: Nuno Vila-Santa on the Battle of Alcácer Quibir](https://eve.fcsh.unl.pt/pt/temas-e-factos/batalha-de-alcacer-quibir)",
+      "[[TURNING31_665]]",
+      "Sebastian’s ambitions combined religious warfare, royal prestige and the older Portuguese presence in North Africa. Nobles who favoured renewed African campaigning had influence at his court. His project also belonged to a Mediterranean world in which Ottoman power, Iberian monarchy, maritime trade and local dynastic competition overlapped. [NOVA University: Nuno Vila-Santa on the Battle of Alcácer Quibir](https://eve.fcsh.unl.pt/pt/temas-e-factos/batalha-de-alcacer-quibir)",
+      "## Why Sebastian marched inland",
+      "Portugal could move soldiers across the sea, but landing an army did not solve the difficulties of campaigning inland. Recruitment, funding, command arrangements and the movement of a force with foreign contingents all complicated the enterprise. Military historians examine these practical weaknesses alongside the king’s confidence and political objectives. [Portuguese military history commission: Luís Costa e Sousa, campaign and battlefield research](https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_6)",
+      "The expedition reached Morocco in the summer of 1578 and advanced from the coast towards the interior. Its opponents could draw on mounted forces and knowledge of the terrain. Rivers, heat and the difficulties of manoeuvring a large formation mattered, but a simple story of one broken bridge explaining everything compresses a much more complex defeat. [Portuguese military history commission: Luís Costa e Sousa, campaign and battlefield research](https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_6)",
+      "### What can be said about the fighting?",
+      "The Portuguese force was overwhelmed near Ksar el-Kebir, also known in Portuguese as Alcácer Quibir. Wadi al-Makhazin is the name associated with the battle in Moroccan memory. Artillery, infantry formations and cavalry were all part of the military setting; this was not merely a clash of swords between individual champions. [Portuguese military history commission: Luís Costa e Sousa, campaign and battlefield research](https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_6)",
+      "Accounts differ over deployments, strength and the sequence of the collapse. Their numbers should not be treated as an audited casualty register. What is secure is the scale of the Portuguese reverse: the king was lost, many members of the expedition were killed or captured, and its political purpose failed. [Portuguese military history commission: Luís Costa e Sousa, campaign and battlefield research](https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_6) [Bruno Romano Rodrigues: an anonymous battle account and the legitimacy of Philip II](https://revistas.usp.br/revhistoria/en/article/view/217811)",
+      "## Who were the three kings?",
+      "Sebastian was the reigning king of Portugal. Al-Mutawakkil was the displaced Saadian ruler whom he hoped to restore. Abd al-Malik was the reigning sultan fighting to preserve his position. Calling all three kings is a conventional European label; it should not obscure their different titles or their unequal positions before the campaign. [NOVA University: Nuno Vila-Santa on the Battle of Alcácer Quibir](https://eve.fcsh.unl.pt/pt/temas-e-factos/batalha-de-alcacer-quibir)",
+      "Abd al-Malik died during the battle, but the precise medical circumstances are uncertain. Historical accounts and later interpretations have offered different explanations. Al-Mutawakkil is generally reported to have drowned during the retreat. Sebastian’s death became the subject of far more enduring political and cultural speculation. [Portuguese military history commission: Luís Costa e Sousa, campaign and battlefield research](https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_6) [História: Questões & Debates: El Ksar el Kebir and Sebastianist historical memory](https://revistas.ufpr.br/historia/article/view/7943/0)",
+      "### A missing king and a powerful legend",
+      "Sebastianism transformed the absent young king into a figure whose return might restore the kingdom. The persistence of that belief is evidence of the defeat’s emotional and political impact, not proof that Sebastian survived. A record of the delivery of a body identified as his at Ceuta on 10 December 1578 belongs to a different category of evidence from later stories of a hidden monarch. [História: Questões & Debates: El Ksar el Kebir and Sebastianist historical memory](https://revistas.ufpr.br/historia/article/view/7943/0) [University of Madeira repository: record of the delivery of Sebastian’s body, 10 December 1578](https://digituma.uma.pt/server/api/core/bitstreams/c6a5b958-0ef7-4ded-8992-bdcdb53abaed/content)",
+      "The distinction matters because sources were written for audiences with interests. Research into an anonymous account of the expedition shows how narratives of the disaster could serve arguments about Philip II’s legitimacy. A vivid description may preserve information and still carry a political purpose. [Bruno Romano Rodrigues: an anonymous battle account and the legitimacy of Philip II](https://revistas.usp.br/revhistoria/en/article/view/217811)",
+      "## Morocco after the victory",
+      "Abd al-Malik’s brother Ahmad succeeded as sultan and became known as al-Mansur. The victory strengthened Saadian authority against foreign intervention and gave the new reign a formidable foundation of prestige. It did not make Morocco a place without internal tensions or future military ambitions. [Portuguese military history commission: Luís Costa e Sousa, campaign and battlefield research](https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_6)",
+      "For Moroccan historical memory, the battle became an assertion of sovereignty. For Portuguese memory, it became a catastrophe of kingship and a warning about imperial ambition. Reading those traditions together reveals why the same event can carry radically different national meanings without requiring either population to share a single interpretation. [História: Questões & Debates: El Ksar el Kebir and Sebastianist historical memory](https://revistas.ufpr.br/historia/article/view/7943/0)",
+      "## From royal defeat to the Iberian Union",
+      "Sebastian’s great-uncle, Cardinal Henry, succeeded him in Portugal. Henry’s death in 1580 left competing claims to the throne. Philip II of Spain combined a dynastic claim with political and military action, becoming Philip I of Portugal; the Cortes of Tomar recognized him in 1581. [Revista de Estudios Extremeños: Portuguese succession and the Iberian crowns](https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LXXII/2016/T.%20LXXII%20n.%202%202016%20mayo-ag/85591.pdf)",
+      "The resulting Iberian Union lasted from 1580 to 1640. Portugal retained distinct institutions under a shared monarch. It is therefore misleading to describe the battle as the moment Portugal simply disappeared into Spain. The defeat created a vulnerability; a succession struggle and decisions made afterwards determined how it was used. [Revista de Estudios Extremeños: Portuguese succession and the Iberian crowns](https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LXXII/2016/T.%20LXXII%20n.%202%202016%20mayo-ag/85591.pdf)",
+      "## Why 1578 still matters",
+      "The encounter connects a Moroccan dynastic conflict to the future of an Atlantic empire. Its consequences travelled through royal inheritance, captivity, diplomacy and collective memory. A battle in North Africa became part of the political history of the Iberian Peninsula because a monarchy’s military command and its succession could rest on the same person. [Bruno Romano Rodrigues: an anonymous battle account and the legitimacy of Philip II](https://revistas.usp.br/revhistoria/en/article/view/217811) [Revista de Estudios Extremeños: Portuguese succession and the Iberian crowns](https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LXXII/2016/T.%20LXXII%20n.%202%202016%20mayo-ag/85591.pdf)",
+      "Its most useful lesson is not that history turns on a single heroic charge. It is that a failed expedition can expose weaknesses already present in a political system. Three deaths on one day produced different outcomes on opposite shores, and later generations continued to argue over what those outcomes meant."
+    ],
+    "references": [
+      {
+        "name": "NOVA University: Nuno Vila-Santa on the Battle of Alcácer Quibir",
+        "url": "https://eve.fcsh.unl.pt/pt/temas-e-factos/batalha-de-alcacer-quibir"
+      },
+      {
+        "name": "Portuguese military history commission: Luís Costa e Sousa, campaign and battlefield research",
+        "url": "https://www.defesa.gov.pt/pt/defesa/organizacao/comissoes/cphm/rphm/edicoes/ANO4/72024/7_6"
+      },
+      {
+        "name": "Bruno Romano Rodrigues: an anonymous battle account and the legitimacy of Philip II",
+        "url": "https://revistas.usp.br/revhistoria/en/article/view/217811"
+      },
+      {
+        "name": "História: Questões & Debates: El Ksar el Kebir and Sebastianist historical memory",
+        "url": "https://revistas.ufpr.br/historia/article/view/7943/0"
+      },
+      {
+        "name": "University of Madeira repository: record of the delivery of Sebastian’s body, 10 December 1578",
+        "url": "https://digituma.uma.pt/server/api/core/bitstreams/c6a5b958-0ef7-4ded-8992-bdcdb53abaed/content"
+      },
+      {
+        "name": "Revista de Estudios Extremeños: Portuguese succession and the Iberian crowns",
+        "url": "https://www.dip-badajoz.es/cultura/ceex/reex_digital/reex_LXXII/2016/T.%20LXXII%20n.%202%202016%20mayo-ag/85591.pdf"
+      }
+    ],
+    "relatedSlugs": [
+      "morocco-america-peace-friendship-treaty",
+      "battle-hattin-saladin-1187"
+    ],
+    "faq": [
+      {
+        "question": "When was the Battle of the Three Kings?",
+        "answer": "It was fought on 4 August 1578 near Ksar el-Kebir in northern Morocco."
+      },
+      {
+        "question": "Who died in the battle?",
+        "answer": "Sebastian of Portugal, Sultan Abd al-Malik and the displaced Moroccan ruler Muhammad al-Mutawakkil died. Their circumstances of death are not equally well established."
+      },
+      {
+        "question": "Did Portugal immediately become part of Spain?",
+        "answer": "No. Cardinal Henry succeeded Sebastian. The later succession crisis led to a shared monarchy in 1580, while Portugal retained distinct institutions."
+      },
+      {
+        "question": "Why is it also called Wadi al-Makhazin?",
+        "answer": "That name connects the encounter to the river and its Moroccan historical memory. Alcácer Quibir is the traditional Portuguese name."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
+    "id": "666",
+    "slug": "morocco-america-peace-friendship-treaty",
+    "title": "Morocco and America: The Treaty That Built a Lasting Friendship",
+    "seoTitle": "Morocco and America: The 1786 Friendship Treaty",
+    "seoTitleAbsolute": true,
+    "metaDescription": "From Morocco’s 1777 port decree to the 1786 peace treaty and 1836 renewal: the documents, negotiators and maritime interests behind an enduring relationship.",
+    "excerpt": "From Morocco’s 1777 port decree to the 1786 peace treaty and 1836 renewal: the documents, negotiators and maritime interests behind an enduring relationship.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/morocco-america-peace-friendship-treaty.jpg",
+    "coverAlt": "AI illustration of an imagined Moroccan and American diplomatic exchange",
+    "headlineHighlights": {
+      "red": "Morocco and America",
+      "gold": "Lasting Friendship"
+    },
+    "tags": [
+      "Morocco",
+      "United States",
+      "Treaty history"
+    ],
+    "content": [
+      "The friendship between Morocco and the United States has more than one founding date. In 1777, Sultan Mohammed III opened a route towards recognition by including American vessels in a declaration on access to Moroccan ports. A treaty of peace and friendship followed in 1786, and the American Congress ratified it in 1787. A renewed treaty was concluded in 1836. [Library of Congress: United States treaty compilation, Morocco](https://wwws.loc.gov/law/help/us-treaties/bevans/b-ma-ust000009-1278.pdf) [US Department of State archive: the 1777 port decree and 1786 formal recognition](https://2021-2025.state.gov/u-s-relations-with-morocco/)",
+      "Those dates describe successive diplomatic acts, not rival versions of a single ceremony. Separating them reveals a relationship built through shipping, negotiation and legal commitments. It also prevents a durable historical connection from becoming a legend in which familiar American presidents personally sign a document in a Moroccan palace. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp)",
+      "## Why Morocco mattered to a new republic",
+      "Independence did not automatically protect American merchant vessels. A republic entering international trade needed other governments to recognize its flag and define how its ships and citizens would be treated. Morocco’s position near the Atlantic approaches to the Mediterranean made dealings with its ruler particularly significant. [Mount Vernon: Morocco, Washington and early American diplomacy](https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/morocco)",
+      "[[TURNING31_666]]",
+      "Sultan Sidi Muhammad ibn Abdallah, commonly called Mohammed III, pursued relations with foreign trading partners. His declaration of 20 December 1777 included the United States among countries whose vessels could use Moroccan ports. The diplomatic initiative preceded a completed bilateral treaty by several years. [Mount Vernon: Morocco, Washington and early American diplomacy](https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/morocco)",
+      "## Was Morocco the first country to recognize America?",
+      "Morocco is widely associated with the earliest recognition of American independence because of the 1777 initiative. The US Department of State describes Morocco as one of the first countries to recognize the new republic and distinguishes the port opening from formal recognition through the 1786 treaty. These formulations refer to different diplomatic thresholds. [US Office of the Historian: recognition of the United States by Morocco](https://history.state.gov/countries/morocco/recognition) [US Department of State archive: the 1777 port decree and 1786 formal recognition](https://2021-2025.state.gov/u-s-relations-with-morocco/)",
+      "The safest account states the act and its date rather than awarding an undefined first place. A port declaration, a peace treaty and an exchange of ambassadors are not interchangeable. Nor was this America’s first treaty of any kind: the importance of the Moroccan agreement rests on its own history, rather than an inaccurate claim that no earlier American treaty existed. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp) [Mount Vernon: Morocco, Washington and early American diplomacy](https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/morocco)",
+      "## Who negotiated the treaty?",
+      "Thomas Barclay was the American agent who negotiated in Morocco. John Adams and Thomas Jefferson, serving as American ministers in Europe, had appointed him and supervised the diplomatic process. The treaty’s documentary preamble records those delegated powers. Neither Jefferson nor George Washington needs to be placed at an imagined Moroccan signing table to explain the agreement. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp)",
+      "This was a system of correspondence, appointments, translations and approvals across several capitals. Jefferson approved the certified English texts in Paris on 1 January 1787; Adams did so in London on 25 January. Their participation was real, but their locations matter when identifying what each man actually did. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp)",
+      "### Why do treaty dates differ?",
+      "The critical treaty edition records an Arabic original sealed on 23 June 1786 and delivered to Barclay on 28 June. It also records an additional article sealed on 15 July. Editorial notes discuss the surviving documents and dating evidence, a reminder that a treaty can develop through multiple instruments rather than a single signature. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp) [Yale Avalon Project: Hunter Miller’s critical notes on the treaty documents](https://avalon.law.yale.edu/18th_century/bar1786n.asp)",
+      "Congress ratified the treaty and additional article on 18 July 1787. This was the Congress operating under the Articles of Confederation. Describing the act as approval by the later constitutional US Senate imports an institution and procedure that did not yet govern the republic’s treaty-making. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp)",
+      "## What the agreement actually covered",
+      "The 25 articles addressed practical problems of peace and maritime contact. They dealt with the treatment of vessels, access to ports, help after shipwreck, protection of people and property, and ways of handling disputes. Their value lay partly in converting broad goodwill into rules that captains and officials could apply. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp)",
+      "The document belongs to an era when ships could be detained, cargoes seized and political disputes carried onto the sea. Its provisions concerning prisoners and captured property therefore have a specific maritime context. Reading them as modern development policy, or as a guarantee that either country must fight the other’s wars, changes their meaning. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp)",
+      "### A treaty of friendship was not a modern defence pact",
+      "Peace and friendship did not create a NATO-style mutual-defence obligation. The text established bilateral commitments appropriate to eighteenth-century diplomacy. Its historical importance does not depend on turning those provisions into an automatic military alliance that the document does not contain. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp)",
+      "Article 25 specified a term of 50 years. This detail is essential to understanding later descriptions of an unbroken relationship: continuity in diplomacy need not mean that one treaty text remained legally unchanged forever. The archive of renewals explains how a relationship could endure while its instruments changed. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp) [Library of Congress: United States treaty compilation, Morocco](https://wwws.loc.gov/law/help/us-treaties/bevans/b-ma-ust000009-1278.pdf)",
+      "## The 1836 renewal",
+      "A new treaty was concluded on 16 September 1836 and entered into force on 28 January 1837. The official American treaty compilation identifies it as the replacement for the earlier agreement. A history that stops in 1786 misses this important legal bridge between the founding document and the continuing relationship. [Library of Congress: United States treaty compilation, Morocco](https://wwws.loc.gov/law/help/us-treaties/bevans/b-ma-ust000009-1278.pdf)",
+      "The State Department has described the renewed connection as the longest unbroken treaty relationship in US history. That institutional phrase concerns continuity through renewal. It should not be shortened into a claim that the original 1786 wording has never been superseded, or that relations have always been free of negotiation and disagreement. [US Department of State archive: Moroccan relations and the 1836 renewal](https://2009-2017.state.gov/outofdate/bgn/morocco/94632.htm)",
+      "## What survives beyond the anniversary",
+      "The treaty is a meeting point between Moroccan sovereign diplomacy and the international emergence of the United States. It shows a North African monarchy acting as a diplomatic partner in its own right, rather than merely appearing in a story told through European powers. The American side, meanwhile, needed practical recognition as much as declarations of independence. [Mount Vernon: Morocco, Washington and early American diplomacy](https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/morocco)",
+      "Its lasting significance becomes clearer when the documents remain visible: the 1777 opening, the Arabic treaty, the European approvals, the congressional ratification and the nineteenth-century renewal. Together they explain an enduring friendship without collapsing different centuries into a single picturesque handshake. [Yale Avalon Project: the 1786 treaty, additional article and ratification history](https://avalon.law.yale.edu/18th_century/bar1786t.asp) [Library of Congress: United States treaty compilation, Morocco](https://wwws.loc.gov/law/help/us-treaties/bevans/b-ma-ust000009-1278.pdf)"
+    ],
+    "references": [
+      {
+        "name": "Yale Avalon Project: the 1786 treaty, additional article and ratification history",
+        "url": "https://avalon.law.yale.edu/18th_century/bar1786t.asp"
+      },
+      {
+        "name": "Yale Avalon Project: Hunter Miller’s critical notes on the treaty documents",
+        "url": "https://avalon.law.yale.edu/18th_century/bar1786n.asp"
+      },
+      {
+        "name": "US Office of the Historian: recognition of the United States by Morocco",
+        "url": "https://history.state.gov/countries/morocco/recognition"
+      },
+      {
+        "name": "Mount Vernon: Morocco, Washington and early American diplomacy",
+        "url": "https://www.mountvernon.org/library/digitalhistory/digital-encyclopedia/article/morocco"
+      },
+      {
+        "name": "Library of Congress: United States treaty compilation, Morocco",
+        "url": "https://wwws.loc.gov/law/help/us-treaties/bevans/b-ma-ust000009-1278.pdf"
+      },
+      {
+        "name": "US Department of State archive: Moroccan relations and the 1836 renewal",
+        "url": "https://2009-2017.state.gov/outofdate/bgn/morocco/94632.htm"
+      },
+      {
+        "name": "US Department of State archive: the 1777 port decree and 1786 formal recognition",
+        "url": "https://2021-2025.state.gov/u-s-relations-with-morocco/"
+      }
+    ],
+    "relatedSlugs": [
+      "battle-three-kings-morocco-portugal-1578",
+      "birth-united-nations-charter-1945"
+    ],
+    "faq": [
+      {
+        "question": "When was the Morocco–US friendship treaty made?",
+        "answer": "The Arabic treaty was concluded in June 1786, an additional article followed in July, and the US Congress ratified them on 18 July 1787."
+      },
+      {
+        "question": "What happened in 1777?",
+        "answer": "Sultan Mohammed III included American vessels in a declaration allowing access to Moroccan ports. This early initiative is distinct from the 1786 treaty."
+      },
+      {
+        "question": "Did Jefferson negotiate in Morocco?",
+        "answer": "No. Thomas Barclay negotiated there. Jefferson and Adams supervised and approved the documents from their posts in Europe."
+      },
+      {
+        "question": "Is the original treaty still unchanged?",
+        "answer": "No. Its term was 50 years; a renewal concluded in 1836 entered into force in January 1837. The continuity concerns the treaty relationship."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "667",
+    "slug": "fall-berlin-wall-november-1989",
+    "title": "The Fall of the Berlin Wall: The Night the Border Opened",
+    "seoTitle": "Fall of the Berlin Wall: What Happened on 9 November 1989",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How protests, a confused announcement and crowds at the checkpoints opened the Berlin Wall, and why reunification came later on 3 October 1990.",
+    "excerpt": "How protests, a confused announcement and crowds at the checkpoints opened the Berlin Wall, and why reunification came later on 3 October 1990.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/fall-berlin-wall-november-1989.jpg",
+    "coverAlt": "AI historical illustration of crowds on the Berlin Wall near the Brandenburg Gate",
+    "headlineHighlights": {
+      "red": "Berlin Wall",
+      "gold": "Border Opened"
+    },
+    "tags": [
+      "Berlin Wall",
+      "German reunification",
+      "Cold War"
+    ],
+    "content": [
+      "The Berlin Wall opened on the night of 9 November 1989. Its fall began with people crossing a border that had divided their city for more than 28 years, not with every concrete section collapsing at once. At Bornholmer Straße, guards raised the barrier to the waiting crowds at about 11:30 p.m. Other crossings followed. [Berlin Senate: opening and fall of the Berlin Wall](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html) [Berlin State Monuments Authority: the Bornholmer Straße crossing](https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-649637.en.php)",
+      "The familiar story often starts with an official’s confused answer at a press conference. That answer mattered, but it became transformative because months of protest, departures and political change had already weakened the East German leadership. The night was both a sudden breakthrough and the result of sustained pressure from below. [Berlin Senate: opening and fall of the Berlin Wall](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html)",
+      "## Why was there a wall in Berlin?",
+      "After the Second World War, Berlin and Germany were divided between occupation zones and then opposing political systems. West Berlin remained a western enclave inside the German Democratic Republic, or GDR. For people seeking to leave East Germany, the city offered an escape route that the regime moved to close. [US National Archives: the construction and opening of the Berlin Wall](https://www.archives.gov/news/topics/berlin-wall-anniversary)",
+      "[[TURNING31_667]]",
+      "On 13 August 1961, East German authorities began sealing the border in Berlin. The barrier developed into a fortified system that separated neighbourhoods, families and workplaces. It was part of the Cold War division of Europe, but the Berlin Wall itself was not the entire border between East and West Germany. [US National Archives: the construction and opening of the Berlin Wall](https://www.archives.gov/news/topics/berlin-wall-anniversary)",
+      "## The pressure that made 1989 different",
+      "In 1989, departures through other countries and demonstrations inside the GDR exposed the limits of the regime’s control. Routes through Hungary and Czechoslovakia challenged restrictions on movement. Protesters demanded political freedoms as well as the possibility of leaving. Travel policy became inseparable from the credibility of the state. [Berlin Senate: opening and fall of the Berlin Wall](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html) [Berlin Wall archive: recording of Schabowski’s announcement](https://www.berlin-mauer.de/videos/schabowski-verkuendet-maueroeffnung-726/)",
+      "The wider setting also mattered. Soviet leader Mikhail Gorbachev’s reforms and changes elsewhere in Eastern Europe altered expectations about how far force would be used to preserve communist rule. An explanation centred only on a televised mistake overlooks the people and political conditions that made the announcement impossible to contain. [US National Archives: the construction and opening of the Berlin Wall](https://www.archives.gov/news/topics/berlin-wall-anniversary) [Berlin Wall archive: recording of Schabowski’s announcement](https://www.berlin-mauer.de/videos/schabowski-verkuendet-maueroeffnung-726/)",
+      "## Schabowski’s announcement",
+      "Shortly before 7 p.m. on 9 November, Günter Schabowski, a senior member of the ruling Socialist Unity Party, discussed new travel regulations at a televised press conference. Asked when they would apply, he said, in effect, immediately. The regulation had been announced prematurely, without the implementation arrangements understood by the public or the guards. [Haus der Geschichte: Schabowski’s original press-conference notes](https://www.hdg.de/lemo/bestand/objekt/dokument-notizzettel-schabowski.html) [Berlin Wall archive: recording of Schabowski’s announcement](https://www.berlin-mauer.de/videos/schabowski-verkuendet-maueroeffnung-726/)",
+      "The original handwritten notes are preserved by the Haus der Geschichte. They help anchor the story in a specific document, alongside the recording of the briefing. Neither source shows an orderly official decision to let everyone cross without checks that same evening. They reveal a gap between administrative planning and the message people heard. [Haus der Geschichte: Schabowski’s original press-conference notes](https://www.hdg.de/lemo/bestand/objekt/dokument-notizzettel-schabowski.html) [Berlin Wall archive: recording of Schabowski’s announcement](https://www.berlin-mauer.de/videos/schabowski-verkuendet-maueroeffnung-726/)",
+      "### What the public heard",
+      "Television reporting turned a complicated regulation into an urgent practical question: was the border now open? East Berliners went to the checkpoints to find out and to claim the freedom they believed had been announced. Information moved faster than the command system could deliver clear instructions to the border posts. [Berlin Senate: opening and fall of the Berlin Wall](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html)",
+      "The crowds were active participants, not merely an audience for high politics. Their presence made the discrepancy between the broadcast and the closed barriers impossible to ignore. Each additional arrival increased pressure on officials who still had weapons and authority, but lacked a workable answer to what was happening. [Berlin Senate: opening and fall of the Berlin Wall](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html) [Berlin State Monuments Authority: the Bornholmer Straße crossing](https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-649637.en.php)",
+      "## Bornholmer Straße and the decision to open",
+      "At Bornholmer Straße, some people were initially allowed through under restrictive arrangements that did not amount to general freedom of movement. Later, at about 11:30 p.m., the barrier was raised and the mass crossing began. The checkpoint is remembered as the first to open that night. [Berlin Senate: opening and fall of the Berlin Wall](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html) [Berlin State Monuments Authority: the Bornholmer Straße crossing](https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-649637.en.php)",
+      "Other crossing points subsequently opened. People embraced relatives and strangers, travelled west and returned, and occupied spaces that had been forbidden. The absence of a massacre was decisive: the armed border system ceased to enforce the division as it had before. The outcome was not guaranteed simply because the television announcement had been made. [Berlin State Monuments Authority: the Bornholmer Straße crossing](https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-649637.en.php)",
+      "### The Brandenburg Gate was a later opening",
+      "The supplied illustration places celebrations near the Brandenburg Gate, a lasting symbol of the division. That is a symbolic reconstruction, not a photograph of the first checkpoint opening. A new crossing at the Gate opened on 22 December 1989, weeks after the night at Bornholmer Straße. [Berlin Senate: opening and fall of the Berlin Wall](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html)",
+      "This distinction also explains the expression that the Wall fell. On 9 November its function as an impassable border broke down. Much of the physical demolition in central Berlin occurred in 1990. Opening, dismantling and political reunification belong to related but different stages of the story. [Berlin Senate: opening and fall of the Berlin Wall](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html)",
+      "## Why reunification did not happen that night",
+      "The GDR and the Federal Republic remained separate states after the border opened. Elections, domestic negotiations and international diplomacy still lay ahead. The constitutional and economic future of East Germany was not settled by a crowd climbing onto concrete, however powerful the images became. [German Bundestag: the parliamentary route to unity, 1987 to 1990](https://www.bundestag.de/dokumente/textarchiv/wahlperioden-11-201814)",
+      "The Two Plus Four Treaty, signed on 12 September 1990 by the two German states and the four wartime Allied powers, addressed the international settlement. Reunification took place on 3 October 1990. These dates separate the opening of a border from the legal and diplomatic steps that created a united Germany. [German Federal Archives: September 1990 and the Two Plus Four settlement](https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/der-weg-zur-deutschen-einheit/september-1990/) [German Bundestag: the parliamentary route to unity, 1987 to 1990](https://www.bundestag.de/dokumente/textarchiv/wahlperioden-11-201814)",
+      "## The human meaning of an open border",
+      "For families divided by the Wall, the change was immediate and personal. For Germany, the transition also raised difficult questions about jobs, property, political representation and the recognition of different life experiences. Celebrating freedom does not require imagining that every consequence of unification was simple or equally welcome. [German Bundestag: the parliamentary route to unity, 1987 to 1990](https://www.bundestag.de/dokumente/textarchiv/wahlperioden-11-201814)",
+      "The Wall’s surviving sections and the memorial landscape preserve evidence of a system that once made an ordinary journey dangerous. The Bornholmer Straße site directs attention to a real crossing and a sequence of decisions, grounding memory in place rather than leaving the whole story to a handful of iconic photographs. [Berlin State Monuments Authority: the Bornholmer Straße crossing](https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-649637.en.php)",
+      "## A night made possible by more than one cause",
+      "No single leader, sentence or crowd explains the event alone. Protesters challenged authority; people leaving the GDR exposed its failures; broadcasts changed expectations; guards confronted a situation their orders could no longer manage. The opening joined these pressures at a particular moment. [Berlin Senate: opening and fall of the Berlin Wall](https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html) [Berlin Wall archive: recording of Schabowski’s announcement](https://www.berlin-mauer.de/videos/schabowski-verkuendet-maueroeffnung-726/)",
+      "That is why 9 November 1989 remains more than the date of an administrative error. It marks the night when a system designed to control movement lost the power to dictate what thousands of people could do next, while the work of building a different political future was still beginning."
+    ],
+    "references": [
+      {
+        "name": "Berlin Senate: opening and fall of the Berlin Wall",
+        "url": "https://www.berlin.de/en/history/8482274-8619314-opening-and-fall-of-the-berlin-wall.en.html"
+      },
+      {
+        "name": "Haus der Geschichte: Schabowski’s original press-conference notes",
+        "url": "https://www.hdg.de/lemo/bestand/objekt/dokument-notizzettel-schabowski.html"
+      },
+      {
+        "name": "Berlin State Monuments Authority: the Bornholmer Straße crossing",
+        "url": "https://www.berlin.de/landesdenkmalamt/denkmale/highlight-berliner-mauer/mauer-denkmale/bornholmer-strasse-649637.en.php"
+      },
+      {
+        "name": "US National Archives: the construction and opening of the Berlin Wall",
+        "url": "https://www.archives.gov/news/topics/berlin-wall-anniversary"
+      },
+      {
+        "name": "German Federal Archives: September 1990 and the Two Plus Four settlement",
+        "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/der-weg-zur-deutschen-einheit/september-1990/"
+      },
+      {
+        "name": "German Bundestag: the parliamentary route to unity, 1987 to 1990",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/wahlperioden-11-201814"
+      },
+      {
+        "name": "Berlin Wall archive: recording of Schabowski’s announcement",
+        "url": "https://www.berlin-mauer.de/videos/schabowski-verkuendet-maueroeffnung-726/"
+      }
+    ],
+    "relatedSlugs": [
+      "soviet-union-dissolution-1991-fifteen-republics",
+      "birth-united-nations-charter-1945"
+    ],
+    "faq": [
+      {
+        "question": "When did the Berlin Wall fall?",
+        "answer": "The border opened on the night of 9 November 1989. Physical demolition continued later."
+      },
+      {
+        "question": "Where did the first mass opening happen?",
+        "answer": "At Bornholmer Straße, where the barrier was raised at about 11:30 p.m. on 9 November."
+      },
+      {
+        "question": "Was Germany reunited that night?",
+        "answer": "No. Reunification took place on 3 October 1990, after elections, negotiations and an international settlement."
+      },
+      {
+        "question": "Did the Brandenburg Gate crossing open on 9 November?",
+        "answer": "No. It opened on 22 December 1989. Celebrations there should not be confused with the first checkpoint opening."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
+    "id": "668",
+    "slug": "soviet-union-dissolution-1991-fifteen-republics",
+    "title": "The Soviet Union’s Collapse: How 15 Republics Became Independent",
+    "seoTitle": "Soviet Union Collapse: The 1991 Dissolution Explained",
+    "seoTitleAbsolute": true,
+    "metaDescription": "From the failed August coup to Ukraine’s referendum and the December agreements: how the USSR ended and its 15 republics emerged as independent states.",
+    "excerpt": "From the failed August coup to Ukraine’s referendum and the December agreements: how the USSR ended and its 15 republics emerged as independent states.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/soviet-union-dissolution-1991-fifteen-republics.jpg",
+    "coverAlt": "AI illustration of an imagined Soviet flag ceremony and flags of former union republics",
+    "headlineHighlights": {
+      "red": "Soviet Union’s Collapse",
+      "gold": "15 Republics"
+    },
+    "tags": [
+      "Soviet Union",
+      "1991",
+      "State succession"
+    ],
+    "content": [
+      "The Soviet Union did not turn into 15 countries in one televised moment. Its 15 constituent republics already existed. During 1991, declarations of independence, a failed coup, popular votes and agreements between republican leaders dismantled the authority of the union. Mikhail Gorbachev resigned on 25 December; the formal institutional end followed on 26 December. [US Office of the Historian: the collapse of the Soviet Union](https://history.state.gov/milestones/1989-1992/collapse-soviet-union) [Council of Europe youth partnership: 1989 and the political transformations that followed](https://pjp-eu.coe.int/documents/42128013/47261623/1989-Young_people_and_social_change_after_fall__Berlin_Wall.pdf/df3d211e-fe39-4f46-b34c-92d19490cad3)",
+      "The flag coming down over the Kremlin became the memorable image, but it was the conclusion of a process. To understand the dissolution, it is necessary to follow the movement of power from the central institutions to the republics, and to distinguish Russia, one of those republics, from the multinational state that was ending. [National Security Archive: declassified records on the end of the Soviet Union](https://nsarchive.gwu.edu/briefing-book/russia-programs/2021-12-21/end-soviet-union-1991)",
+      "## A federation under growing strain",
+      "Gorbachev came to power in 1985 seeking to reform the Soviet system. Perestroika addressed its economic organization, while glasnost widened public discussion. Shortages, institutional weaknesses and criticism of past repression made reform politically difficult. Changes intended to renew the union also created opportunities to challenge the centre’s authority. [US Office of the Historian: the collapse of the Soviet Union](https://history.state.gov/milestones/1989-1992/collapse-soviet-union)",
+      "[[TURNING31_668]]",
+      "The republics did not share one history or one objective. National movements, elected institutions and leaders seeking greater power pressed competing claims to sovereignty. A renewed federation remained a live political possibility for much of 1991. Declassified discussions show negotiation and uncertainty, rather than an inevitable timetable everyone already understood. [National Security Archive: declassified records on the end of the Soviet Union](https://nsarchive.gwu.edu/briefing-book/russia-programs/2021-12-21/end-soviet-union-1991)",
+      "## The August coup changed the balance",
+      "From 19 to 21 August 1991, hardliners attempted to take power while Gorbachev was isolated in Crimea. The coup failed. Boris Yeltsin, the leader of the Russian republic, emerged strengthened, while Gorbachev returned to a centre whose power and credibility had been severely damaged. [US Office of the Historian: the collapse of the Soviet Union](https://history.state.gov/milestones/1989-1992/collapse-soviet-union)",
+      "That reversal accelerated the republics’ movement away from union institutions. It also exposes a weakness in explanations that assign the collapse to one cause, whether economic stagnation, nationalism or a foreign leader’s strategy. Structural problems mattered, but decisions and failures during a few days changed who could act on them. [National Security Archive: declassified records on the end of the Soviet Union](https://nsarchive.gwu.edu/briefing-book/russia-programs/2021-12-21/end-soviet-union-1991)",
+      "## Ukraine’s referendum was decisive",
+      "Ukraine declared independence on 24 August 1991. On 1 December, a referendum endorsed the declaration with 90.32 per cent of participants voting in favour, according to the Ukrainian parliament’s account. The figure describes those who voted, not 90.32 per cent of every resident or of the total population. [Verkhovna Rada: the Ukrainian referendum of 1 December 1991](https://www.rada.gov.ua/news/Novyny/216895.html)",
+      "The result gave the Ukrainian leadership a clear popular mandate for independence. Any project to preserve a union containing Ukraine now confronted that decision. Ukraine was not merely a territory being reassigned by leaders in Moscow; its own institutions and electorate were central to the dissolution. [Verkhovna Rada: the Ukrainian referendum of 1 December 1991](https://www.rada.gov.ua/news/Novyny/216895.html)",
+      "### The three leaders at Belavezha",
+      "On 8 December, Yeltsin met Ukrainian President Leonid Kravchuk and Belarusian leader Stanislav Shushkevich. Their agreement established the Commonwealth of Independent States, or CIS, and declared that the Soviet Union had ceased to exist as an international legal and geopolitical entity. [National Security Archive: declassified records on the end of the Soviet Union](https://nsarchive.gwu.edu/briefing-book/russia-programs/2021-12-21/end-soviet-union-1991) [National Security Archive: Yeltsin’s 8 December 1991 call with President Bush](https://nsarchive.gwu.edu/media/22495/ocr)",
+      "Yeltsin’s telephone conversation with US President George H. W. Bush that day survives in a declassified record. It gives direct access to how one participant presented the agreement. His account is evidence of a diplomatic exchange, not a neutral summary of every republic’s wishes or proof that Washington had designed the breakup. [National Security Archive: Yeltsin’s 8 December 1991 call with President Bush](https://nsarchive.gwu.edu/media/22495/ocr)",
+      "## What happened at Alma-Ata?",
+      "On 21 December, 11 republics adopted the Alma-Ata arrangements, broadening the CIS framework. The declaration affirmed principles including sovereignty, territorial integrity and existing borders, while addressing cooperation after the union. Its language makes clear that the Commonwealth was not a replacement federal state. [World History Commons: text of the Alma-Ata Declaration](https://worldhistorycommons.org/alma-ata-declaration)",
+      "The three Baltic states and Georgia were not among the 11 participants. Membership of the CIS and independence from the USSR are therefore different questions. A map of the 15 successor states should not be mistaken for a list of the countries that joined the Commonwealth at its foundation. [World History Commons: text of the Alma-Ata Declaration](https://worldhistorycommons.org/alma-ata-declaration)",
+      "### Which were the 15 republics?",
+      "The 15 were Armenia, Azerbaijan, Belarus, Estonia, Georgia, Kazakhstan, Kyrgyzstan, Latvia, Lithuania, Moldova, Russia, Tajikistan, Turkmenistan, Ukraine and Uzbekistan. They were union republics before the dissolution; the political change made their independence internationally operative rather than creating all their peoples or histories from nothing. [US Office of the Historian: the collapse of the Soviet Union](https://history.state.gov/milestones/1989-1992/collapse-soviet-union) [World History Commons: text of the Alma-Ata Declaration](https://worldhistorycommons.org/alma-ata-declaration) [UN Digital Library: Baltic states’ letter of 13 December 1991](https://digitallibrary.un.org/record/136634/files/S_23287-EN.pdf)",
+      "For Estonia, Latvia and Lithuania, the language of restored independence is particularly important. Their governments maintained continuity with states that existed before Soviet annexation. A December 1991 letter to the UN recorded Soviet recognition of their independence on 6 September and raised the continuing presence of Soviet forces. [UN Digital Library: Baltic states’ letter of 13 December 1991](https://digitallibrary.un.org/record/136634/files/S_23287-EN.pdf)",
+      "## Three December dates that mean different things",
+      "On 24 December, Russia informed the United Nations that it continued the Soviet Union’s membership, including the Security Council seat. The UN’s documentary account records the letter and the absence of an objection. This was not a simultaneous admission of 15 new members: Ukraine and Belarus had already been UN members. [UN Dag Hammarskjöld Library: letters on Russia’s continuation of Soviet membership](https://ask.un.org/faq/378083)",
+      "On 25 December, Gorbachev resigned and the Soviet flag was lowered over the Kremlin. On 26 December, the Council of Republics formally acknowledged the end of the USSR. These acts had different diplomatic and institutional functions, even though the flag ceremony became the event most often used to represent them all. [US Office of the Historian: the collapse of the Soviet Union](https://history.state.gov/milestones/1989-1992/collapse-soviet-union) [Council of Europe youth partnership: 1989 and the political transformations that followed](https://pjp-eu.coe.int/documents/42128013/47261623/1989-Young_people_and_social_change_after_fall__Berlin_Wall.pdf/df3d211e-fe39-4f46-b34c-92d19490cad3)",
+      "## The difficult work after the union",
+      "Independence raised practical questions about armed forces, nuclear weapons, debt, money, trade and citizenship. International efforts focused on avoiding nuclear catastrophe and managing the transition. Borders that had once been internal now separated sovereign states, while supply chains and family relationships still crossed them. [US Office of the Historian: the collapse of the Soviet Union](https://history.state.gov/milestones/1989-1992/collapse-soviet-union)",
+      "The process was not uniformly peaceful or economically painless. Conflict, displacement and sharp social disruption accompanied the transition in parts of the former union. Describing a relatively peaceful change at the Kremlin cannot stand in for the experiences of every republic or community affected by the breakup. [US Office of the Historian: the collapse of the Soviet Union](https://history.state.gov/milestones/1989-1992/collapse-soviet-union)",
+      "## Why no single explanation is enough",
+      "Economic weakness helps explain pressure for reform; political opening helps explain the expression of grievances; national movements and republican leaders help explain the transfer of authority. The failed coup and Ukraine’s vote help explain why options narrowed so quickly in 1991. These causes interacted rather than replacing one another. [National Security Archive: declassified records on the end of the Soviet Union](https://nsarchive.gwu.edu/briefing-book/russia-programs/2021-12-21/end-soviet-union-1991)",
+      "The dissolution’s lasting significance lies in that transfer from a union centre to independent states with different histories and ambitions. Fifteen flags were the visible outcome. The essential story is how institutions, voters and leaders made continued union unworkable, and then negotiated parts of the order that followed. [National Security Archive: declassified records on the end of the Soviet Union](https://nsarchive.gwu.edu/briefing-book/russia-programs/2021-12-21/end-soviet-union-1991) [World History Commons: text of the Alma-Ata Declaration](https://worldhistorycommons.org/alma-ata-declaration)"
+    ],
+    "references": [
+      {
+        "name": "US Office of the Historian: the collapse of the Soviet Union",
+        "url": "https://history.state.gov/milestones/1989-1992/collapse-soviet-union"
+      },
+      {
+        "name": "National Security Archive: declassified records on the end of the Soviet Union",
+        "url": "https://nsarchive.gwu.edu/briefing-book/russia-programs/2021-12-21/end-soviet-union-1991"
+      },
+      {
+        "name": "Verkhovna Rada: the Ukrainian referendum of 1 December 1991",
+        "url": "https://www.rada.gov.ua/news/Novyny/216895.html"
+      },
+      {
+        "name": "World History Commons: text of the Alma-Ata Declaration",
+        "url": "https://worldhistorycommons.org/alma-ata-declaration"
+      },
+      {
+        "name": "UN Dag Hammarskjöld Library: letters on Russia’s continuation of Soviet membership",
+        "url": "https://ask.un.org/faq/378083"
+      },
+      {
+        "name": "UN Digital Library: Baltic states’ letter of 13 December 1991",
+        "url": "https://digitallibrary.un.org/record/136634/files/S_23287-EN.pdf"
+      },
+      {
+        "name": "Council of Europe youth partnership: 1989 and the political transformations that followed",
+        "url": "https://pjp-eu.coe.int/documents/42128013/47261623/1989-Young_people_and_social_change_after_fall__Berlin_Wall.pdf/df3d211e-fe39-4f46-b34c-92d19490cad3"
+      },
+      {
+        "name": "National Security Archive: Yeltsin’s 8 December 1991 call with President Bush",
+        "url": "https://nsarchive.gwu.edu/media/22495/ocr"
+      }
+    ],
+    "relatedSlugs": [
+      "soviet-union-history-rise-collapse-ussr",
+      "fall-berlin-wall-november-1989"
+    ],
+    "faq": [
+      {
+        "question": "When did the Soviet Union end?",
+        "answer": "Gorbachev resigned on 25 December 1991. The Council of Republics formally acknowledged the USSR’s end on 26 December."
+      },
+      {
+        "question": "Were 15 countries invented overnight?",
+        "answer": "No. The 15 union republics already existed. Their paths to independence differed, and the Baltic states restored earlier independence."
+      },
+      {
+        "question": "Was Russia the same as the Soviet Union?",
+        "answer": "No. Russia was one of the 15 republics. It continued Soviet UN membership, including the Security Council seat."
+      },
+      {
+        "question": "Did all 15 republics found the CIS?",
+        "answer": "No. Eleven participated in the Alma-Ata arrangements of 21 December 1991. The Baltic states and Georgia were not among those participants."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
+    "id": "669",
+    "slug": "battle-badr-624-history-sources",
+    "title": "The Battle of Badr: A Turning Point in Early Islamic History",
+    "seoTitle": "Battle of Badr: History, Sources and Significance in 624",
+    "seoTitleAbsolute": true,
+    "metaDescription": "What happened at Badr in 624, why the caravan mattered, and how Quranic passages and later historical accounts explain a foundational Muslim victory.",
+    "excerpt": "What happened at Badr in 624, why the caravan mattered, and how Quranic passages and later historical accounts explain a foundational Muslim victory.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/battle-badr-624-history-sources.jpg",
+    "coverAlt": "AI historical illustration of imagined, unidentified combatants overlooking a desert battlefield",
+    "headlineHighlights": {
+      "red": "Battle of Badr",
+      "gold": "Early Islamic History"
+    },
+    "tags": [
+      "Battle of Badr",
+      "Early Islamic history",
+      "Historical sources"
+    ],
+    "content": [
+      "The Battle of Badr, fought in Ramadan in the second year after the Hijra, in March 624, was the first major battle between the Muslim community of Medina and the Meccan Quraysh. The force led by the Prophet Muhammad won. Its importance lies not only in the fighting, but in the authority, confidence and religious memory that the victory helped establish. [Mustafa Fayda, TDV İslâm Ansiklopedisi: Badr, chronology and source bibliography](https://islamansiklopedisi.org.tr/bedir-gazvesi) [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)",
+      "The best-known traditional date is 17 Ramadan, although early transmitted accounts preserve alternatives. A responsible history should retain that qualification rather than present one converted calendar day as undisputed. Badr is well established as an event; not every detail of its chronology has the same level of certainty. [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)",
+      "## From Mecca to a community in Medina",
+      "The Hijra of 622 moved Muhammad and his followers from Mecca to Medina. The emigrants, known as the Muhajirun, joined local supporters, the Ansar, in a community facing political, economic and security problems. Relations with the Meccan Quraysh remained hostile, and caravan traffic connected wealth with power. [Mustafa Fayda, TDV İslâm Ansiklopedisi: Badr, chronology and source bibliography](https://islamansiklopedisi.org.tr/bedir-gazvesi)",
+      "[[TURNING31_669]]",
+      "Badr was not the first hostile encounter or expedition in that conflict. Calling it the first major battle describes its scale and consequences, not an absence of earlier raids or violence. Academic study of al-Tabari’s narratives places it within that developing confrontation rather than treating it as an isolated religious tableau. [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)",
+      "## The caravan that changed its route",
+      "The immediate expedition aimed to intercept a rich Quraysh caravan returning from Syria under Abu Sufyan. When he learned of the threat, he sought help from Mecca and altered his route. The caravan escaped. The Meccan force that had mobilized in response nevertheless continued towards the encounter at Badr. [Mustafa Fayda, TDV İslâm Ansiklopedisi: Badr, chronology and source bibliography](https://islamansiklopedisi.org.tr/bedir-gazvesi) [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)",
+      "Abu Sufyan’s role as caravan leader should not be confused with command of the Meccan army at the battle. Abu Jahl, also known as Amr ibn Hisham, was a leading figure in that force and was killed. Keeping these roles distinct makes the transition from caravan interception to major battle intelligible. [Mustafa Fayda, TDV İslâm Ansiklopedisi: Badr, chronology and source bibliography](https://islamansiklopedisi.org.tr/bedir-gazvesi)",
+      "### Why the location mattered",
+      "Badr lay southwest of Medina near wells and routes used by caravans. Access to water, the movement of the two forces and intelligence about the enemy all feature in the later narratives. Quran 8:42 also distinguishes the positions of the opposing forces from that of the caravan. [Quran 8:42: the positions of the armies and the caravan](https://quran.com/en/al-anfal/42)",
+      "The verse is important primary religious evidence, but it does not supply a modern battle map with measured positions. Detailed accounts of decisions at the wells belong to the transmitted historical tradition. Their military plausibility and their place in the sources should be discussed without treating an imagined reconstruction as an eyewitness record. [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)",
+      "## How large were the armies?",
+      "The familiar comparison is roughly 300 Muslims against about 1,000 Meccans. Traditional lists and counting conventions differ: the TDV encyclopedia, for example, distinguishes those present from a further group credited as participants. The widely repeated total of 313 should therefore not be presented as a figure established by a surviving contemporary muster roll. [Mustafa Fayda, TDV İslâm Ansiklopedisi: Badr, chronology and source bibliography](https://islamansiklopedisi.org.tr/bedir-gazvesi)",
+      "These numbers communicate the tradition’s picture of an outnumbered Muslim force. They do not support precise percentages of survival, weapons per soldier or casualty rates calculated as if every input were independently audited. The result, a Muslim victory and a serious reverse for the Meccan force, is more secure than that level of numerical precision. [Mustafa Fayda, TDV İslâm Ansiklopedisi: Badr, chronology and source bibliography](https://islamansiklopedisi.org.tr/bedir-gazvesi) [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)",
+      "### Fighting and leadership",
+      "Later narratives describe preliminary single combats, deployment and a broader engagement that ended in the Quraysh defeat. They name prominent participants, narrate deaths and preserve speeches. Such detail gives the accounts force, but a historian still has to ask when a report was recorded, through whom it was transmitted and what purpose it served. [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)",
+      "This is especially important when repeating dialogue. A speech composed in a chronicle cannot automatically be treated as a verbatim recording. Rather than invent battlefield quotations, it is more informative to explain the leadership roles and the narrative traditions through which later generations understood them. [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)",
+      "## What does the Quran say about Badr?",
+      "Quran 3:123 explicitly names Badr and attributes the victory to divine aid. Passages in surah al-Anfal discuss assistance, reassurance, the opposing forces and the aftermath. They are indispensable to understanding how Muslims interpreted the event, not merely decorative quotations added to a military narrative. [Quran 3:123: the explicit reference to Badr](https://quran.com/en/ali-imran/123) [Quran 8:9–12: divine assistance and the religious meaning of victory](https://quran.com/en/al-anfal/9-12)",
+      "The references to angels in Quran 8:9–12 belong to the religious meaning of the encounter. Muslim belief understands the victory through that divine support. Historical reporting can identify and explain the belief while distinguishing it from claims about troop movements or material evidence that can be examined by ordinary historical methods. [Quran 8:9–12: divine assistance and the religious meaning of victory](https://quran.com/en/al-anfal/9-12)",
+      "## Captives and the consequences of victory",
+      "The aftermath raised questions about prisoners, ransom and property. Quran 8:67–71 directly addresses captives and material gain. These passages show that victory required decisions about conduct and responsibility; it was not simply a celebration after the enemy withdrew. [Quran 8:67–71: captives, ransom and the aftermath of battle](https://quran.com/en/al-anfal/67-71)",
+      "Later accounts describe different treatments of captives. The popular story that prisoners could teach literacy in exchange for freedom concerns particular reported cases, not a universal policy applied to everyone. It should not replace the more varied and sometimes difficult record preserved by the sources. [Mustafa Fayda, TDV İslâm Ansiklopedisi: Badr, chronology and source bibliography](https://islamansiklopedisi.org.tr/bedir-gazvesi) [Quran 8:67–71: captives, ransom and the aftermath of battle](https://quran.com/en/al-anfal/67-71)",
+      "## How the story reached later readers",
+      "The Quran and later narrative histories are different kinds of evidence. Ibn Ishaq’s eighth-century biography, transmitted through later editors including Ibn Hisham, and al-Tabari’s later historical and exegetical works preserve extensive accounts. They were not all written by contemporary eyewitnesses standing beside the wells. [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)",
+      "Fauzan Saleh’s study in Al-Jami’ah compares al-Tabari’s history and Quranic commentary, including their transmitted variants. It shows why the form and purpose of a source matter: a religious text, a biography and a chronicle can illuminate the same event without providing the same kind of chronological detail. [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)",
+      "## Why Badr became foundational",
+      "The victory strengthened Muhammad’s position and the standing of the Medinan community. For Muslim tradition, it also became a central demonstration of faith, divine assistance and communal commitment. Those political and religious meanings help explain why the participants and the event remained so prominent in later memory. [Mustafa Fayda, TDV İslâm Ansiklopedisi: Badr, chronology and source bibliography](https://islamansiklopedisi.org.tr/bedir-gazvesi) [Quran 3:123: the explicit reference to Badr](https://quran.com/en/ali-imran/123)",
+      "It did not end the conflict with Mecca or bring immediate control of the city. The Battle of Uhud in 625 belonged to the continuing struggle. Badr’s historical importance is clearer when its success is placed within that longer sequence, without turning a consequential victory into a claim that every later outcome was already decided. [Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary](https://aljamiah.or.id/AJIS/article/view/2830)"
+    ],
+    "references": [
+      {
+        "name": "Mustafa Fayda, TDV İslâm Ansiklopedisi: Badr, chronology and source bibliography",
+        "url": "https://islamansiklopedisi.org.tr/bedir-gazvesi"
+      },
+      {
+        "name": "Fauzan Saleh, Al-Jami’ah 39/1 (2001): Badr in al-Tabari’s history and commentary",
+        "url": "https://aljamiah.or.id/AJIS/article/view/2830"
+      },
+      {
+        "name": "Quran 3:123: the explicit reference to Badr",
+        "url": "https://quran.com/en/ali-imran/123"
+      },
+      {
+        "name": "Quran 8:9–12: divine assistance and the religious meaning of victory",
+        "url": "https://quran.com/en/al-anfal/9-12"
+      },
+      {
+        "name": "Quran 8:42: the positions of the armies and the caravan",
+        "url": "https://quran.com/en/al-anfal/42"
+      },
+      {
+        "name": "Quran 8:67–71: captives, ransom and the aftermath of battle",
+        "url": "https://quran.com/en/al-anfal/67-71"
+      }
+    ],
+    "relatedSlugs": [
+      "battle-hattin-saladin-1187",
+      "battle-ain-jalut-mamluks-mongols-1260"
+    ],
+    "faq": [
+      {
+        "question": "When was the Battle of Badr?",
+        "answer": "In Ramadan, 2 AH, corresponding to March 624. The best-known traditional date is 17 Ramadan, but transmitted accounts include variants."
+      },
+      {
+        "question": "Was it Islam’s first military encounter?",
+        "answer": "It was the first major battle between the Medinan Muslim community and the Meccan Quraysh, not the first raid or hostile encounter."
+      },
+      {
+        "question": "Are the army totals exact?",
+        "answer": "No. Roughly 300 against about 1,000 is the traditional comparison. Lists and counting conventions differ."
+      },
+      {
+        "question": "Why distinguish the Quran from later histories?",
+        "answer": "They are different source types. The Quran explains religious meaning; later biographies and chronicles preserve fuller narratives, variants and chronological details."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
     "id": "660",
     "slug": "birth-united-nations-charter-1945",
     "title": "The Birth of the United Nations: A Charter for Peace",

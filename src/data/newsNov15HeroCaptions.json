@@ -1144,5 +1144,35 @@
     "fr": "Illustration historique générée par IA, fournie pour PRESDA. Scène inspirée d’Aïn Djalout ; les visages, le dispositif, les tenues et les bannières ne constituent pas une reconstitution documentée.",
     "ar": "رسم تاريخي مولد بالذكاء الاصطناعي ومقدم لـ PRESDA، مستوحى من عين جالوت. الوجوه ومواقع القتال والأزياء والأعلام متخيلة وليست إعادة بناء موثقة.",
     "es": "Ilustración histórica generada con IA y suministrada para PRESDA. Escena inspirada en Ain Yalut, no prueba de rostros, disposición del campo, uniformes o estandartes verificados."
+  },
+  "battle-three-kings-morocco-portugal-1578": {
+    "en": "AI-generated historical reconstruction supplied for PRESDA. Soldiers, banners, landscape and battlefield positions are imagined, not visual evidence of the battle of 1578.",
+    "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Soldats, bannières, paysage et positions sont imaginaires, sans valeur de témoignage visuel sur la bataille de 1578.",
+    "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. الجنود والرايات والتضاريس والمواقع متخيلة، وليست دليلا بصريا على وقائع سنة 1578.",
+    "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. Soldados, banderas, paisaje y posiciones son imaginarios, sin valor de testimonio visual de la batalla de 1578."
+  },
+  "morocco-america-peace-friendship-treaty": {
+    "en": "AI-generated historical reconstruction supplied for PRESDA. This imagined exchange is not a record of the 1786 negotiations. Figures are not identified signatories; the modern Moroccan flag is anachronistic.",
+    "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Échange imaginaire, sans identification des personnages aux signataires de 1786. Le drapeau marocain moderne est anachronique.",
+    "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. التبادل والشخصيات متخيلة، ولا توثق مفاوضات 1786 أو ممثليها. العلم المغربي الحديث لا ينتمي إلى تلك الفترة.",
+    "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. El intercambio y los personajes son imaginarios, sin identificar a los firmantes de 1786. La bandera marroquí moderna es anacrónica."
+  },
+  "fall-berlin-wall-november-1989": {
+    "en": "AI-generated historical illustration supplied for PRESDA. This symbolic composite evokes autumn 1989, not a documented photograph of 9 November. The Brandenburg Gate crossing opened on 22 December 1989.",
+    "fr": "Illustration historique générée par IA, fournie pour PRESDA. Composition symbolique de l’automne 1989, pas photographie du 9 novembre. Le passage de la porte de Brandebourg ouvre le 22 décembre 1989.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. تركيب رمزي لخريف 1989، وليس صورة موثقة لليلة 9 نوفمبر. افتتح معبر بوابة براندنبورغ في 22 ديسمبر 1989.",
+    "es": "Ilustración histórica generada con IA y suministrada para PRESDA. Composición simbólica del otoño de 1989, no fotografía del 9 de noviembre. El paso de Brandeburgo abrió el 22 de diciembre de 1989."
+  },
+  "soviet-union-dissolution-1991-fifteen-republics": {
+    "en": "AI-generated historical illustration supplied for PRESDA. This symbolic composition is not an archival photograph or a faithful reconstruction of the Kremlin flag ceremony of December 1991.",
+    "fr": "Illustration historique générée par IA, fournie pour PRESDA. Composition symbolique, pas photographie d’archive ni reconstitution fidèle de la cérémonie du drapeau au Kremlin en décembre 1991.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. تركيب رمزي لا يمثل صورة أرشيفية أو إعادة بناء دقيقة لمراسم إنزال العلم في الكرملين في ديسمبر 1991.",
+    "es": "Ilustración histórica generada con IA y suministrada para PRESDA. Composición simbólica, no fotografía de archivo ni reconstrucción fiel de la ceremonia de la bandera en el Kremlin en diciembre de 1991."
+  },
+  "battle-badr-624-history-sources": {
+    "en": "AI-generated historical reconstruction supplied for PRESDA. Landscape, formations, banners and unidentified participants are imagined. No figure is identified as the Prophet Muhammad or any named companion.",
+    "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Paysage, formations, bannières et participants sont imaginaires. Aucun personnage n’est identifié au prophète Muhammad ou à un compagnon nommé.",
+    "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. الأرض والتشكيلات والرايات والشخصيات متخيلة. لا تعرف أي شخصية بأنها النبي محمد أو أحد الصحابة بأسمائهم.",
+    "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. Terreno, formaciones, banderas y participantes son imaginarios. Ninguna figura representa de forma identificada al profeta Mahoma ni a un compañero concreto."
   }
 }
