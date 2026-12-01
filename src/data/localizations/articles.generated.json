@@ -99865,6 +99865,684 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/caliphate-cordoba-al-andalus-knowledge-history/",
+    "path": "/ar/articles/caliphate-cordoba-al-andalus-knowledge-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "خلافة قرطبة: حين أصبحت الأندلس مركزا للمعرفة",
+    "seoTitle": "خلافة قرطبة: الكتب والسلطة والمعرفة في الأندلس",
+    "seoTitleAbsolute": true,
+    "description": "كيف دعمت خلافة قرطبة بين 929 و1031 المكتبات والطب والعلم، مع فصل الوقائع الموثقة عن الأرقام التراثية وعن علماء عاشوا بعد سقوطها.",
+    "excerpt": "كيف دعمت خلافة قرطبة بين 929 و1031 المكتبات والطب والعلم، مع فصل الوقائع الموثقة عن الأرقام التراثية وعن علماء عاشوا بعد سقوطها.",
+    "headlineHighlights": {
+      "red": "خلافة قرطبة",
+      "gold": "مركزا للمعرفة"
+    },
+    "keywords": [
+      "خلافة قرطبة",
+      "مركزا للمعرفة"
+    ],
+    "searchIntent": "كيف دعمت خلافة قرطبة بين 929 و1031 المكتبات والطب والعلم، مع فصل الوقائع الموثقة عن الأرقام التراثية وعن علماء عاشوا بعد سقوطها.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/caliphate-cordoba-al-andalus-knowledge-history.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لعلماء متخيلين بين أقواس قرطبة وفنائها",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "بين 929 و1031 جعلت خلافة قرطبة الأندلس مركزا كبيرا للسلطة وثقافة الكتب والعلم. لم يقتصر الأثر على مكتبة مشهورة، بل جمع الرعاية والثروة الحضرية والتعليم والطب والروابط المتوسطية. والإنجاز مهم دون الحاجة إلى أساطير عن معرفة الجميع بالقراءة أو انسجام كامل. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/313/) [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تحتاج المخطوطة مادة وعمالة ماهرة وقراء. يستطيع الحاكم تمويل المجموعات لكن النساخ والعلماء والتجار يمنحونها حياة تتجاوز هيبة البلاط. لذلك تتعلق قصة قرطبة بالمؤسسات والعلاقات الداعمة للتعلم بقدر تعلقها بأسماء الخلفاء."
+      },
+      {
+        "type": "heading",
+        "text": "التسلسل السياسي وراء المكانة"
+      },
+      {
+        "type": "paragraph",
+        "text": "الإمارة والخلافة وملوك الطوائف مراحل مختلفة. يمنع فصل تواريخها اعتبار تاريخ الأندلس الإسلامي كله دولة واحدة، أو وضع كل مفكر قرطبي مشهور في بلاط القرن العاشر. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/313/) [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_691]]",
+        "caption": "من الإمارة إلى الخلافة ودويلات الطوائف",
+        "headings": [
+          "التاريخ",
+          "التطور"
+        ],
+        "rows": [
+          [
+            "756",
+            "تأسيس الإمارة الأموية المستقلة على يد عبد الرحمن الداخل"
+          ],
+          [
+            "929",
+            "إعلان عبد الرحمن الثالث الخلافة"
+          ],
+          [
+            "936",
+            "بدء تأسيس مدينة الزهراء"
+          ],
+          [
+            "961–976",
+            "حكم الحكم المستنصر ورعايته للعلم"
+          ],
+          [
+            "1009",
+            "بداية الفتنة والحرب الأهلية"
+          ],
+          [
+            "1010–1013",
+            "تدمير مدينة الزهراء خلال الصراعات"
+          ],
+          [
+            "1031",
+            "إلغاء الخلافة وبروز مشهد دويلات الطوائف"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "لماذا أعلن عبد الرحمن الثالث الخلافة؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "كانت الإمارة التي أسسها عبد الرحمن الداخل عام 756 مستقلة عن العباسيين في بغداد. اتخذ عبد الرحمن الثالث لقب الخلافة سنة 929 معززا دعوى الشرعية الدينية والسياسية في مواجهة سلالات منها الفاطميون في شمال أفريقيا. الخلافة إعلان سلطة لا اسم جديد لمدينة مزدهرة فحسب. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/313/) [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031)"
+      },
+      {
+        "type": "paragraph",
+        "text": "جسدت مدينة الزهراء التي بدأ تأسيسها عام 936 غرب قرطبة هذا الادعاء. ربطت قاعات الاستقبال والمراسم والإدارة العمارة بالحكم. وتوثق آثارها مركزا منظما للسلطة، لا حرما جامعيا ولا دليلا على حصر العلم داخل القصر. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/1560/) [المصدر · www.juntadeandalucia.es](https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2577.html)"
+      },
+      {
+        "type": "heading",
+        "text": "الحكم المستنصر واقتصاد الكتب"
+      },
+      {
+        "type": "paragraph",
+        "text": "ارتبط الحكم المستنصر الذي حكم بين 961 و976 بجمع الكتب ورعاية العلم. يصف مدخل TDV وكلاء يجلبون المؤلفات من مراكز الشرق وبلاطا يستقبل العلماء. شكل الاقتناء والنسخ والدراسة شبكة، وكانت المكتبة نتيجة ظاهرة لعلاقات وإنفاق مستمرين. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hakem-ii)"
+      },
+      {
+        "type": "subheading",
+        "text": "كيف نقرأ أرقام المكتبة المشهورة؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "ينتمي رقم نحو 400 ألف كتاب المتكرر إلى الروايات التاريخية المنقولة. يعبر عن شهرة ضخامة المكتبة لكنه ليس جردا حديثا محفوظا يمكن تدقيقه مجلدا مجلدا. يجب فصل الرقم المروي عن الأدلة الأوثق لجمع الكتب والرعاية ووجود شبكة للمعرفة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hakem-ii)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تقدم حوليات عيسى الرازي المحفوظة عبر النقل اللاحق والمدروسة في إصدار كامبريدج نوعا آخر من الأدلة: الدبلوماسية والموظفون وأولويات المراسم. وقيمتها أنها تكشف حكومة تعمل لا مدينة مثالية بلا توترات، مع ضرورة مراعاة منظور البلاط. [المصدر · www.cambridge.org](https://www.cambridge.org/core/books/the-court-of-the-caliphate-of-al-andalus/CCC6A9571D904C4434E38BD4C2AC5C14)"
+      },
+      {
+        "type": "heading",
+        "text": "الطب والتعليم وتداول الأفكار"
+      },
+      {
+        "type": "paragraph",
+        "text": "ينتمي كتاب التصريف للزهراوي إلى عالم قرطبة الفكري حول مطلع القرن الحادي عشر. جمع قسم الجراحة شرحا عمليا ورسوم الأدوات. وتتيح المخطوطات والمطبوعات تتبع انتقاله اللاحق إلى اللاتينية أيضا. لم يكن اختراع الجراحة كلها بل إنجازا كبيرا في الجمع والتعليم والتواصل التقني. [المصدر · qdl.qa](https://qdl.qa/en/archive/qnlhc/10670.62) [المصدر · media.unesco.org](https://media.unesco.org/sites/default/files/webform/mow001/morocco_zaahrawisur_en.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أسندت المساجد وحلقات المعلمين وبيوت العلماء التعلم دون أن تشكل نظام جامعات حديثا. سافرت الكتب مع الأشخاص وربطت العربية العلم المحلي بعالم أوسع. ولا تثبت الثقافة المتقدمة إتاحة شاملة، فقد أثرت الثروة والمكانة واللغة والرعاية في فرص الدراسة وبقاء المؤلفات. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hakem-ii)"
+      },
+      {
+        "type": "subheading",
+        "text": "علماء لاحقون لا ينتمون إلى البلاط الأقدم"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولد ابن رشد في قرطبة عام 1126 وابن ميمون عام 1138، وكلاهما بعد إلغاء الخلافة في 1031. تكشف أهميتهما استمرار الإرث الفكري، لكن وضعهما في مكتبة الحكم المستنصر يضغط مراحل مختلفة في اجتماع متخيل. [المصدر · plato.stanford.edu](https://plato.stanford.edu/archives/spr2023/entries/ibn-rushd/) [المصدر · plato.stanford.edu](https://plato.stanford.edu/entries/maimonides/)"
+      },
+      {
+        "type": "heading",
+        "text": "تبادل ثقافي دون فردوس متخيل"
+      },
+      {
+        "type": "paragraph",
+        "text": "شارك المسلمون واليهود والمسيحيون في تاريخ المجتمع الأندلسي دون مساواة في المكانة القانونية والسياسية. أمكن للتواصل الفكري أن يتعايش مع التراتب الديني والقيود والتنافس. لا تختزل الحياة في انسجام دائم أو صراع متصل، بل تفهم عبر مؤسساتها لا شعار حديث."
+      },
+      {
+        "type": "heading",
+        "text": "الفتنة ونهاية الخلافة"
+      },
+      {
+        "type": "paragraph",
+        "text": "فككت الصراعات التي بدأت في 1009 النظام السياسي للبلاط. دمرت مدينة الزهراء بين 1010 و1013 وألغيت الخلافة رسميا في 1031. ولم ينته بذلك الحكم الإسلامي في شبه الجزيرة، إذ ظهرت الطوائف واستمرت الثقافة في مراكز ورعايات جديدة. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/313/) [المصدر · www.juntadeandalucia.es](https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2577.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يجمع إرث قرطبة الاتصال والانقطاع. ركزت السلطة الموارد وحولها عمل العلماء إلى كتب وتعليم وطب، ثم شتت الصراع أجزاء من هذا العالم أو دمرها. لا يزدهر العلم تلقائيا تحت حاكم بعينه، بل يعتمد على أشخاص ودعم ومؤسسات قد تكون هشة."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/313/"
+      },
+      {
+        "label": "المصدر · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1560/"
+      },
+      {
+        "label": "المصدر · www.juntadeandalucia.es",
+        "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2577.html"
+      },
+      {
+        "label": "المصدر · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/hakem-ii"
+      },
+      {
+        "label": "المصدر · www.cambridge.org",
+        "url": "https://www.cambridge.org/core/books/the-court-of-the-caliphate-of-al-andalus/CCC6A9571D904C4434E38BD4C2AC5C14"
+      },
+      {
+        "label": "المصدر · qdl.qa",
+        "url": "https://qdl.qa/en/archive/qnlhc/10670.62"
+      },
+      {
+        "label": "المصدر · media.unesco.org",
+        "url": "https://media.unesco.org/sites/default/files/webform/mow001/morocco_zaahrawisur_en.pdf"
+      },
+      {
+        "label": "المصدر · plato.stanford.edu",
+        "url": "https://plato.stanford.edu/archives/spr2023/entries/ibn-rushd/"
+      },
+      {
+        "label": "المصدر · plato.stanford.edu",
+        "url": "https://plato.stanford.edu/entries/maimonides/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "متى قامت خلافة قرطبة؟",
+        "answer": "بين إعلان عبد الرحمن الثالث الخلافة عام 929 وإلغائها في 1031. أما الإمارة المستقلة فبدأت عام 756."
+      },
+      {
+        "question": "هل احتوت المكتبة يقينا على 400 ألف كتاب؟",
+        "answer": "هذا رقم مشهور منقول في الروايات التاريخية، وليس جردا محفوظا ومدققا يمكن التعامل معه كإحصاء يقيني."
+      },
+      {
+        "question": "هل عاش ابن رشد وابن ميمون في الخلافة؟",
+        "answer": "لا. ولد ابن رشد عام 1126 وابن ميمون عام 1138 بعد انتهاء الخلافة في 1031، وينتميان إلى تاريخ قرطبة الفكري اللاحق."
+      },
+      {
+        "question": "هل اقتصر العلم على القصر؟",
+        "answer": "لا. ربط المعلمون والفقهاء والأطباء والنساخ وشبكات الكتب الرعاية السلطانية بالمدينة الأوسع."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/caliphate-cordoba-al-andalus-knowledge-history/",
+    "path": "/es/articles/caliphate-cordoba-al-andalus-knowledge-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "El califato de Córdoba: cuando Al-Ándalus se convirtió en centro del saber",
+    "seoTitle": "Califato de Córdoba: libros, poder y saber en Al-Ándalus",
+    "seoTitleAbsolute": true,
+    "description": "Bibliotecas, medicina y conocimiento en el califato de Córdoba, entre 929 y 1031: hechos documentados, cifras tradicionales y protagonistas de épocas posteriores.",
+    "excerpt": "Bibliotecas, medicina y conocimiento en el califato de Córdoba, entre 929 y 1031: hechos documentados, cifras tradicionales y protagonistas de épocas posteriores.",
+    "headlineHighlights": {
+      "red": "califato de Córdoba",
+      "gold": "centro del saber"
+    },
+    "keywords": [
+      "califato de Córdoba",
+      "centro del saber"
+    ],
+    "searchIntent": "Bibliotecas, medicina y conocimiento en el califato de Córdoba, entre 929 y 1031: hechos documentados, cifras tradicionales y protagonistas de épocas posteriores.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/caliphate-cordoba-al-andalus-knowledge-history.jpg",
+      "alt": "Ilustración histórica con IA de sabios imaginados entre arcos y patios de Córdoba",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Entre 929 y 1031, el califato de Córdoba convirtió Al-Ándalus en un gran centro de poder, libros y conocimiento. Su influencia combinó mecenazgo, riqueza urbana, enseñanza, medicina y redes mediterráneas. El logro es considerable sin inventar alfabetización universal ni armonía perfecta. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/313/) [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un manuscrito necesitaba materiales, trabajo especializado y lectores. El soberano financiaba; copistas, sabios y comerciantes daban vida a las colecciones más allá del prestigio real. La historia trata de relaciones e instituciones tanto como de califas."
+      },
+      {
+        "type": "heading",
+        "text": "La cronología política detrás de la fama"
+      },
+      {
+        "type": "paragraph",
+        "text": "Emirato, califato y taifas son períodos distintos. Separarlos evita convertir toda la historia islámica ibérica en un Estado único o situar a todos los pensadores cordobeses famosos en la corte del siglo X. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/313/) [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_691]]",
+        "caption": "Del emirato al califato y los estados sucesores",
+        "headings": [
+          "Fecha",
+          "Evolución"
+        ],
+        "rows": [
+          [
+            "756",
+            "Abderramán I establece el emirato omeya independiente"
+          ],
+          [
+            "929",
+            "Abderramán III proclama el califato"
+          ],
+          [
+            "936",
+            "Comienza la fundación de Medina Azahara"
+          ],
+          [
+            "961–976",
+            "Reinado y mecenazgo de al-Hakam II"
+          ],
+          [
+            "1009",
+            "Comienza la guerra civil"
+          ],
+          [
+            "1010–1013",
+            "Devastación de Medina Azahara durante los conflictos"
+          ],
+          [
+            "1031",
+            "Abolición del califato y panorama político de las taifas"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Por qué Abderramán III proclamó el califato"
+      },
+      {
+        "type": "paragraph",
+        "text": "El emirato fundado en 756 ya gobernaba independientemente de los abasíes de Bagdad. En 929, Abderramán III asumió el título califal para afirmar legitimidad religiosa y política frente a otras dinastías, incluidos los fatimíes norteafricanos. No era solo otro nombre para una ciudad próspera. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/313/) [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Medina Azahara, iniciada en 936 al oeste de Córdoba, materializó la ambición. Recepciones, ceremonias y administración unían arquitectura y gobierno. La arqueología documenta un centro de poder, no un campus universitario ni el único espacio de la vida intelectual. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/1560/) [Fuente · www.juntadeandalucia.es](https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2577.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Al-Hakam II y la economía del libro"
+      },
+      {
+        "type": "paragraph",
+        "text": "Al-Hakam II, que reinó de 961 a 976, se vinculó especialmente a los libros. TDV describe agentes que adquirían obras en Oriente y una corte que acogía sabios. Comprar, copiar y estudiar formaba una red: la biblioteca era resultado de relaciones y gastos sostenidos. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hakem-ii)"
+      },
+      {
+        "type": "subheading",
+        "text": "Cómo interpretar las cifras famosas"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cifra repetida de unos 400.000 libros procede de relatos transmitidos. Refleja la reputación de la colección, no un inventario moderno comprobable volumen por volumen. Coleccionismo real, mecenazgo y redes del saber están mejor documentados que ese total exacto. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hakem-ii)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los anales vinculados a Isa al-Razi, transmitidos posteriormente y estudiados en una edición de Cambridge, muestran diplomacia, funcionarios y ceremonias. Permiten ver un gobierno en funcionamiento, no una ciudad ideal sin tensiones, y requieren considerar la perspectiva cortesana. [Fuente · www.cambridge.org](https://www.cambridge.org/core/books/the-court-of-the-caliphate-of-al-andalus/CCC6A9571D904C4434E38BD4C2AC5C14)"
+      },
+      {
+        "type": "heading",
+        "text": "Medicina, enseñanza y circulación de ideas"
+      },
+      {
+        "type": "paragraph",
+        "text": "El Tasrif de al-Zahrawi pertenece al mundo cordobés de alrededor del año 1000. Su sección quirúrgica combina explicaciones y dibujos de instrumentos. Manuscritos y ediciones permiten seguir su transmisión, incluida la latina. No inventó toda la cirugía: fue una gran síntesis didáctica y técnica. [Fuente · qdl.qa](https://qdl.qa/en/archive/qnlhc/10670.62) [Fuente · media.unesco.org](https://media.unesco.org/sites/default/files/webform/mow001/morocco_zaahrawisur_en.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mezquitas, círculos de maestros y hogares eruditos sostenían el aprendizaje sin constituir una universidad moderna. El árabe conectaba la ciudad con un mundo mayor. Esa sofisticación no implicaba acceso universal: riqueza, posición y mecenazgo influían en el estudio y conservación de obras. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hakem-ii)"
+      },
+      {
+        "type": "subheading",
+        "text": "Los pensadores posteriores no pertenecen a aquella corte"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ibn Rushd, Averroes en latín, nació en Córdoba en 1126; Maimónides en 1138. Ambos son posteriores a 1031. Muestran un legado duradero, pero situarlos en la biblioteca de al-Hakam II crearía una reunión imaginaria entre épocas distintas. [Fuente · plato.stanford.edu](https://plato.stanford.edu/archives/spr2023/entries/ibn-rushd/) [Fuente · plato.stanford.edu](https://plato.stanford.edu/entries/maimonides/)"
+      },
+      {
+        "type": "heading",
+        "text": "Intercambio cultural sin un paraíso inventado"
+      },
+      {
+        "type": "paragraph",
+        "text": "Musulmanes, judíos y cristianos participaron en la historia andalusí sin posiciones jurídicas y políticas iguales. Contacto intelectual, jerarquías y restricciones podían coexistir. Ni armonía permanente ni conflicto continuo describen toda la realidad. Deben estudiarse instituciones, no imponer un eslogan."
+      },
+      {
+        "type": "heading",
+        "text": "Guerra civil y fin del califato"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los conflictos iniciados en 1009 desmantelaron el orden cortesano. Medina Azahara fue devastada entre 1010 y 1013; el califato se abolió en 1031. No terminó el gobierno musulmán ibérico: las taifas y nuevos mecenazgos continuaron la vida cultural. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/313/) [Fuente · www.juntadeandalucia.es](https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2577.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El legado combina conexiones y rupturas. El poder concentró recursos; el trabajo erudito los convirtió en libros y enseñanza; los conflictos dispersaron o destruyeron parte del conjunto. El saber depende de personas e instituciones, no de una grandeza automática."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/313/"
+      },
+      {
+        "label": "Fuente · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1560/"
+      },
+      {
+        "label": "Fuente · www.juntadeandalucia.es",
+        "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2577.html"
+      },
+      {
+        "label": "Fuente · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/hakem-ii"
+      },
+      {
+        "label": "Fuente · www.cambridge.org",
+        "url": "https://www.cambridge.org/core/books/the-court-of-the-caliphate-of-al-andalus/CCC6A9571D904C4434E38BD4C2AC5C14"
+      },
+      {
+        "label": "Fuente · qdl.qa",
+        "url": "https://qdl.qa/en/archive/qnlhc/10670.62"
+      },
+      {
+        "label": "Fuente · media.unesco.org",
+        "url": "https://media.unesco.org/sites/default/files/webform/mow001/morocco_zaahrawisur_en.pdf"
+      },
+      {
+        "label": "Fuente · plato.stanford.edu",
+        "url": "https://plato.stanford.edu/archives/spr2023/entries/ibn-rushd/"
+      },
+      {
+        "label": "Fuente · plato.stanford.edu",
+        "url": "https://plato.stanford.edu/entries/maimonides/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuándo existió el califato?",
+        "answer": "De 929 a su abolición en 1031. El emirato independiente se había establecido en 756."
+      },
+      {
+        "question": "¿La biblioteca tenía con certeza 400.000 libros?",
+        "answer": "Es una cifra famosa transmitida por relatos históricos, no un inventario conservado y auditado. Debe presentarse como cantidad referida."
+      },
+      {
+        "question": "¿Averroes y Maimónides pertenecían al califato?",
+        "answer": "No. Ibn Rushd nació en 1126 y Maimónides en 1138, después de 1031. Pertenecen a la historia intelectual posterior de Córdoba."
+      },
+      {
+        "question": "¿El saber estaba limitado al palacio?",
+        "answer": "No. Profesores, juristas, médicos, copistas y redes del libro vinculaban el mecenazgo con la ciudad."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/caliphate-cordoba-al-andalus-knowledge-history/",
+    "path": "/fr/articles/caliphate-cordoba-al-andalus-knowledge-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Le califat de Cordoue : quand Al-Andalus devient un foyer du savoir",
+    "seoTitle": "Califat de Cordoue : livres, pouvoir et savoir en Al-Andalus",
+    "seoTitleAbsolute": true,
+    "description": "Bibliothèques, médecine et savants sous le califat de Cordoue, de 929 à 1031 : ce que les sources établissent et ce qui appartient aux récits ultérieurs.",
+    "excerpt": "Bibliothèques, médecine et savants sous le califat de Cordoue, de 929 à 1031 : ce que les sources établissent et ce qui appartient aux récits ultérieurs.",
+    "headlineHighlights": {
+      "red": "califat de Cordoue",
+      "gold": "foyer du savoir"
+    },
+    "keywords": [
+      "califat de Cordoue",
+      "foyer du savoir"
+    ],
+    "searchIntent": "Bibliothèques, médecine et savants sous le califat de Cordoue, de 929 à 1031 : ce que les sources établissent et ce qui appartient aux récits ultérieurs.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/caliphate-cordoba-al-andalus-knowledge-history.jpg",
+      "alt": "Illustration historique par IA de savants imaginés sous les arcs de Cordoue",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Entre 929 et 1031, le califat de Cordoue fait d’Al-Andalus un grand centre de pouvoir, du livre et du savoir. Son influence ne repose pas uniquement sur une bibliothèque : mécénat, richesse urbaine, enseignement, médecine et réseaux méditerranéens favorisent la circulation des connaissances. Nul besoin d’inventer une alphabétisation universelle ou une harmonie parfaite. [Source · whc.unesco.org](https://whc.unesco.org/en/list/313/) [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un manuscrit demande matériaux, travail qualifié et lecteurs. Le souverain finance ; copistes, savants et marchands donnent aux collections une vie dépassant le prestige royal. L’histoire de Cordoue concerne autant les relations qui rendent l’étude possible que les noms des califes."
+      },
+      {
+        "type": "heading",
+        "text": "La chronologie politique derrière la réputation"
+      },
+      {
+        "type": "paragraph",
+        "text": "Émirat, califat et taïfas sont des périodes distinctes. Les séparer évite de transformer toute l’histoire musulmane ibérique en un seul État et de placer tous les penseurs cordouans célèbres dans la cour du Xe siècle. [Source · whc.unesco.org](https://whc.unesco.org/en/list/313/) [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_691]]",
+        "caption": "De l’émirat au califat et aux royaumes successeurs",
+        "headings": [
+          "Date",
+          "Évolution"
+        ],
+        "rows": [
+          [
+            "756",
+            "Abd al-Rahman Ier établit l’émirat omeyyade indépendant"
+          ],
+          [
+            "929",
+            "Abd al-Rahman III proclame le califat"
+          ],
+          [
+            "936",
+            "Début de la fondation de Madinat al-Zahra"
+          ],
+          [
+            "961–976",
+            "Règne et mécénat savant d’al-Hakam II"
+          ],
+          [
+            "1009",
+            "Début de la guerre civile"
+          ],
+          [
+            "1010–1013",
+            "Destruction de Madinat al-Zahra pendant les conflits"
+          ],
+          [
+            "1031",
+            "Abolition du califat et paysage politique des taïfas"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi Abd al-Rahman III proclame le califat"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’émirat fondé en 756 gouverne déjà indépendamment des Abbassides de Bagdad. En 929, Abd al-Rahman III prend le titre califal, affirmant une légitimité religieuse et politique face à d’autres dynasties, dont les Fatimides d’Afrique du Nord. Le mot désigne une prétention d’autorité, pas seulement une ville prospère. [Source · whc.unesco.org](https://whc.unesco.org/en/list/313/) [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Madinat al-Zahra, fondée à partir de 936 à l’ouest de Cordoue, matérialise cette ambition. Réceptions, cérémonies et administration associent architecture et gouvernement. L’archéologie révèle un centre de pouvoir organisé, pas un campus universitaire ni le seul lieu de la vie savante. [Source · whc.unesco.org](https://whc.unesco.org/en/list/1560/) [Source · www.juntadeandalucia.es](https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2577.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Al-Hakam II et l’économie du livre"
+      },
+      {
+        "type": "paragraph",
+        "text": "Al-Hakam II, au pouvoir de 961 à 976, est particulièrement lié aux livres et au mécénat. La biographie TDV décrit des agents chargés d’acquérir des ouvrages en Orient et une cour accueillant des savants. La bibliothèque résulte de réseaux, de copies et de dépenses durables. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hakem-ii)"
+      },
+      {
+        "type": "subheading",
+        "text": "Comment lire les chiffres célèbres"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les quelque 400 000 livres souvent cités viennent de récits transmis. Ce nombre témoigne d’une réputation ; ce n’est pas un inventaire moderne contrôlable volume par volume. La collecte royale, le mécénat et les réseaux savants sont mieux établis que ce total exact. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hakem-ii)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les annales liées à Isa al-Razi, transmises ultérieurement et étudiées dans une édition Cambridge, offrent un autre regard : diplomatie, fonctionnaires et cérémonies. Elles montrent un gouvernement en action plutôt qu’une ville idéalisée sans tensions. Leur proximité avec la cour demande aussi une lecture critique. [Source · www.cambridge.org](https://www.cambridge.org/core/books/the-court-of-the-caliphate-of-al-andalus/CCC6A9571D904C4434E38BD4C2AC5C14)"
+      },
+      {
+        "type": "heading",
+        "text": "Médecine, enseignement et circulation des idées"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le Tasrif d’al-Zahrawi appartient au monde intellectuel cordouan autour de l’an mil. Sa partie chirurgicale associe explications et dessins d’instruments. Manuscrits et éditions permettent d’en suivre la transmission, notamment latine. Ce n’est pas l’invention de toute chirurgie, mais une importante synthèse pédagogique et technique. [Source · qdl.qa](https://qdl.qa/en/archive/qnlhc/10670.62) [Source · media.unesco.org](https://media.unesco.org/sites/default/files/webform/mow001/morocco_zaahrawisur_en.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mosquées, cercles de maîtres et maisons savantes soutiennent l’enseignement sans former un système universitaire moderne. L’arabe relie la ville à un monde intellectuel plus vaste. Cette sophistication n’implique pas un accès universel : richesse, statut et patronage influencent études et conservation des œuvres. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hakem-ii)"
+      },
+      {
+        "type": "subheading",
+        "text": "Les penseurs ultérieurs ne décrivent pas la cour antérieure"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ibn Rushd, Averroès en latin, naît à Cordoue en 1126 ; Maïmonide en 1138. Tous deux viennent après l’abolition de 1031. Leur importance révèle un héritage durable, mais les installer dans la bibliothèque d’al-Hakam II créerait une réunion imaginaire entre périodes distinctes. [Source · plato.stanford.edu](https://plato.stanford.edu/archives/spr2023/entries/ibn-rushd/) [Source · plato.stanford.edu](https://plato.stanford.edu/entries/maimonides/)"
+      },
+      {
+        "type": "heading",
+        "text": "Des échanges sans paradis inventé"
+      },
+      {
+        "type": "paragraph",
+        "text": "Musulmans, juifs et chrétiens participent à l’histoire andalouse sans disposer de positions juridiques et politiques égales. Contacts intellectuels, hiérarchies et restrictions peuvent coexister. Ni harmonie permanente ni conflit sans interruption ne rendent compte des réalités. Il faut étudier les institutions plutôt qu’imposer un slogan."
+      },
+      {
+        "type": "heading",
+        "text": "Guerre civile et fin du califat"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les conflits ouverts en 1009 démantèlent l’ordre de la cour. Madinat al-Zahra est dévastée entre 1010 et 1013 ; le califat disparaît formellement en 1031. Ce n’est pas la fin du pouvoir musulman en péninsule : les taïfas et de nouveaux mécénats poursuivent l’histoire culturelle. [Source · whc.unesco.org](https://whc.unesco.org/en/list/313/) [Source · www.juntadeandalucia.es](https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2577.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’héritage de Cordoue associe connexions et ruptures. Le pouvoir concentre des ressources, le travail savant les transforme en livres et en enseignement, et les conflits dispersent ou détruisent une partie de cet ensemble. Le savoir dépend de personnes et d’institutions, pas d’une grandeur automatique."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/313/"
+      },
+      {
+        "label": "Source · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-in-spain-711-1031"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1560/"
+      },
+      {
+        "label": "Source · www.juntadeandalucia.es",
+        "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/2577.html"
+      },
+      {
+        "label": "Source · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/hakem-ii"
+      },
+      {
+        "label": "Source · www.cambridge.org",
+        "url": "https://www.cambridge.org/core/books/the-court-of-the-caliphate-of-al-andalus/CCC6A9571D904C4434E38BD4C2AC5C14"
+      },
+      {
+        "label": "Source · qdl.qa",
+        "url": "https://qdl.qa/en/archive/qnlhc/10670.62"
+      },
+      {
+        "label": "Source · media.unesco.org",
+        "url": "https://media.unesco.org/sites/default/files/webform/mow001/morocco_zaahrawisur_en.pdf"
+      },
+      {
+        "label": "Source · plato.stanford.edu",
+        "url": "https://plato.stanford.edu/archives/spr2023/entries/ibn-rushd/"
+      },
+      {
+        "label": "Source · plato.stanford.edu",
+        "url": "https://plato.stanford.edu/entries/maimonides/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quand le califat existe-t-il ?",
+        "answer": "De 929 à son abolition en 1031. L’émirat indépendant est établi auparavant, en 756."
+      },
+      {
+        "question": "La bibliothèque possède-t-elle certainement 400 000 livres ?",
+        "answer": "Ce chiffre célèbre vient de récits historiques. Il faut le qualifier de nombre rapporté, pas d’inventaire conservé et vérifié."
+      },
+      {
+        "question": "Averroès et Maïmonide appartiennent-ils au califat ?",
+        "answer": "Non. Ibn Rushd naît en 1126 et Maïmonide en 1138, après 1031. Ils relèvent de l’histoire intellectuelle ultérieure de Cordoue."
+      },
+      {
+        "question": "Le savoir reste-t-il au palais ?",
+        "answer": "Non. Enseignants, juristes, médecins, copistes et réseaux du livre relient le mécénat à la ville."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/can-ai-transform-city-traffic-lights/",
     "path": "/ar/articles/can-ai-transform-city-traffic-lights/",
     "kind": "article",
@@ -321042,6 +321720,660 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/kingdom-dacia-decebalus-resistance-rome/",
+    "path": "/ar/articles/kingdom-dacia-decebalus-resistance-rome/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "مملكة داقية: الشعب القديم الذي قاوم روما",
+    "seoTitle": "مملكة داقية: ديسيبالوس والحصون والغزو الروماني",
+    "seoTitleAbsolute": true,
+    "description": "تاريخ ممالك داقية وحصونها ومقاومتها لروما، من بوريبيستا إلى ديسيبالوس وحروب تراجان، مع فصل الآثار عن الدعاية الإمبراطورية.",
+    "excerpt": "تاريخ ممالك داقية وحصونها ومقاومتها لروما، من بوريبيستا إلى ديسيبالوس وحروب تراجان، مع فصل الآثار عن الدعاية الإمبراطورية.",
+    "headlineHighlights": {
+      "red": "مملكة داقية",
+      "gold": "قاوم روما"
+    },
+    "keywords": [
+      "مملكة داقية",
+      "قاوم روما"
+    ],
+    "searchIntent": "تاريخ ممالك داقية وحصونها ومقاومتها لروما، من بوريبيستا إلى ديسيبالوس وحروب تراجان، مع فصل الآثار عن الدعاية الإمبراطورية.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/kingdom-dacia-decebalus-resistance-rome.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لمحاربين داقيين متخيلين قرب حصن جبلي",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "كانت داقية عالما قويا وراء حدود روما عند الدانوب الأدنى، بحصون جبلية وصناعة معادن وحكام يفاوضون كما يقاتلون. قاومت في عهد ديسيبالوس قبل غزو تراجان عام 106 ميلادية. وتكشف الآثار مجتمعا يستحق الدراسة لذاته لا بوصفه مقدمة لانتصار روماني فقط. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/906/) [المصدر · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "الأدلة غير متوازنة. جعلت الآثار الرومانية الفاتح شديد الحضور، بينما لم يصل سرد داقي مماثل من الداخل. لذلك تتطلب القراءة الجمع بين التنقيب والقطع والنصوص الخارجية. لكل مصدر أسئلته ولا يمثل أي منها رواية بلا منظور."
+      },
+      {
+        "type": "heading",
+        "text": "من الممالك القوية إلى الضم الروماني"
+      },
+      {
+        "type": "paragraph",
+        "text": "يفصل التسلسل مملكة بوريبيستا الأقدم عن قوة ديسيبالوس اللاحقة. لا يعني التاريخ الإقليمي المشترك استمرار دولة ثابتة عبر كل الأجيال، كما لم يشمل الغزو الروماني كل الأراضي المرتبطة بالجماعات الداقية. [المصدر · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_692]]",
+        "caption": "داقية: الممالك والغزو الروماني",
+        "headings": [
+          "الفترة",
+          "التطور"
+        ],
+        "rows": [
+          [
+            "القرن الأول قبل الميلاد",
+            "بوريبيستا يبني مملكة قوية تتفكك بعد وفاته"
+          ],
+          [
+            "أواخر القرن الأول الميلادي",
+            "ديسيبالوس يقود قوة داقية متجددة"
+          ],
+          [
+            "ثمانينيات القرن الأول",
+            "حروب دوميتيان ثم تسوية عام 89"
+          ],
+          [
+            "101–102 ميلادية",
+            "حرب تراجان الأولى تنتهي بصلح مقيد"
+          ],
+          [
+            "105–106 ميلادية",
+            "الحرب الثانية وسقوط المركز الملكي ووفاة ديسيبالوس"
+          ],
+          [
+            "من 106 ميلادية",
+            "جزء من داقية يصبح مقاطعة رومانية"
+          ],
+          [
+            "1999",
+            "إدراج حصون أوراشتي الستة ضمن التراث العالمي"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "من الداقيون؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "استخدم القدماء أسماء مثل الغيتيين والداقيين لجماعات متقاربة حول الدانوب والكاربات. لا تطابق تسمياتهم جنسية حديثة أو حدودا ثابتة. وتفيد جغرافية سترابون في فهم التصورات القديمة، لكنها تعكس أيضا فئات مؤلف يوناني ضمن العالم الإمبراطوري الروماني. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تكشف الحلي والأدوات والأواني والمعادن المشغولة تخصصا حرفيا وتبادلا يتجاوز السلاح. وتدل الحصون والمقدسات على تنظيم سياسي وديني. لم يكن كل السكان محاربين دائمين، إذ أسندت الزراعة والإنتاج والاتصال المجتمع وراء القلاع. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/906/) [المصدر · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "بوريبيستا ومسألة الوحدة"
+      },
+      {
+        "type": "paragraph",
+        "text": "جمع بوريبيستا مملكة قوية في القرن الأول قبل الميلاد. يصف سترابون صعودها ثم تفككها بعد زوال حكمه. لا تكفي سعة المجال لاعتباره دولة قومية دائمة، فقد تتركز السلطة ثم تتوزع بين خلفاء. نشأت مملكة ديسيبالوس في مشهد سياسي متغير. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "مراكز مترابطة لا قلاع معزولة"
+      },
+      {
+        "type": "paragraph",
+        "text": "شيدت حصون أوراشتي الستة المدرجة لدى اليونسكو في القرنين الأول قبل الميلاد والأول الميلادي. وكانت سارميزيغيتوسا ريجيا مركزا ملكيا ودينيا ضمن المنظومة. اعتمدت أهميتها على التضاريس والمستوطنات والطرق والموارد معا، وتكشف العمارة تكيفا واتصالا بالعالم الكلاسيكي لا انعزالا عنه. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/906/) [المصدر · www.mcdr.ro](https://www.mcdr.ro/index.php/ro/sectii-si-compartimente/sarmizegetusa-regia)"
+      },
+      {
+        "type": "heading",
+        "text": "ديسيبالوس ودوميتيان وحدود التفاوض"
+      },
+      {
+        "type": "paragraph",
+        "text": "واجهت روما في أواخر القرن الأول قوة قادرة على إلحاق إخفاقات كبيرة بها. انتهت حروب دوميتيان بتسوية في 89 ارتبطت بمدفوعات ومساعدة تقنية رومانية. وانتقاد المؤلفين الرومان اللاحقين لها دليل على سياسة الإمبراطورية وسمعتها بقدر ما هو وصف للاتفاق. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/67%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لم يكن ديسيبالوس مدافعا عن ملجأ جبلي فحسب. تعامل مع إمبراطورية بالحرب والدبلوماسية وبموارد حصل عليها من التسوية. وأثارت تلك الموارد قلق تراجان الذي خدم قراره بالحرب استراتيجية الحدود وهيبة حكمه معا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "حربا تراجان"
+      },
+      {
+        "type": "paragraph",
+        "text": "فرضت الحرب الأولى في 101–102 صلحا مقيدا على ديسيبالوس. وجلبت الثانية في 105–106 تدمير المركز الملكي ونهاية حكمه. كانت الطرق وعبور الأنهار والحصار والإمداد ضرورية للنجاح الروماني، ولا يفسر النتيجة تقابل مبسط بين شجاعة المدافعين وجيش لا يقهر تلقائيا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html) [المصدر · cultura.gov.it](https://cultura.gov.it/luogo/parco-archeologico-del-colosseo-colonna-traiana)"
+      },
+      {
+        "type": "paragraph",
+        "text": "توفي ديسيبالوس مع حسم الهزيمة. يصف النص المحفوظ لديون كاسيوس انتحاره لا أسره حيا. لكنه تأليف روماني لاحق وصل مختصرا، فيبقى مهما دون أن يجيز توسيع تفاصيله إلى حوار مخترع أو تقرير معركة بدقة حديثة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "قراءة آثار النصر نقديا"
+      },
+      {
+        "type": "paragraph",
+        "text": "يعرض عمود تراجان الحملات بسرد بصري إمبراطوري. وتحول النقود داقية إلى رمز للهزيمة، ومنها قطعة في والترز تظهر شخصية حزينة قرب غنيمة انتصار. هذه أدلة ممتازة على صورة الغزو لدى روما، لا صور محايدة ولا إحصاءات تلقائية للضحايا أو وصف كامل لحياة الداقيين. [المصدر · cultura.gov.it](https://cultura.gov.it/luogo/parco-archeologico-del-colosseo-colonna-traiana) [المصدر · art.thewalters.org](https://art.thewalters.org/object/59.673/)"
+      },
+      {
+        "type": "heading",
+        "text": "المقاطعة ليست اختفاء شعب"
+      },
+      {
+        "type": "paragraph",
+        "text": "ضمت روما جزءا من داقية بعد 106، مع بنى عسكرية وإدارية واستيطانية جديدة ودمار وتهجير. ولم تختف كل جماعات شمال الدانوب أو تخضع كل الأراضي الداقية للتحكم نفسه. يجب فصل تاريخ الحدود السياسية عن تاريخ السكان. [المصدر · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتيح الحصون والقطع المحفوظة تاريخا أغنى من انتصار الفاتح. إرث داقية دليل على قوة إقليمية وحرف وتبادل وتكيف، لا نقاء قومي خالد. وتهم مقاومتها لأنها تكشف خيارات مجتمع قديم وقدراته، لا لأن الهزيمة أخرجته من التاريخ."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/906/"
+      },
+      {
+        "label": "المصدر · www.man.es",
+        "url": "https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf"
+      },
+      {
+        "label": "المصدر · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html"
+      },
+      {
+        "label": "المصدر · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/67%2A.html"
+      },
+      {
+        "label": "المصدر · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html"
+      },
+      {
+        "label": "المصدر · cultura.gov.it",
+        "url": "https://cultura.gov.it/luogo/parco-archeologico-del-colosseo-colonna-traiana"
+      },
+      {
+        "label": "المصدر · www.mcdr.ro",
+        "url": "https://www.mcdr.ro/index.php/ro/sectii-si-compartimente/sarmizegetusa-regia"
+      },
+      {
+        "label": "المصدر · art.thewalters.org",
+        "url": "https://art.thewalters.org/object/59.673/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "أين كانت داقية؟",
+        "answer": "كان مركزها شمال الدانوب الأدنى حول الكاربات، خاصة في أراض تقع اليوم ضمن رومانيا. لم تطابق حدودها المتغيرة دولة حديثة."
+      },
+      {
+        "question": "من ديسيبالوس؟",
+        "answer": "ملك داقي حارب دوميتيان ثم تراجان وتوفي بعد الغزو الروماني عام 106 ميلادية."
+      },
+      {
+        "question": "هل غزا تراجان داقية بحملة واحدة؟",
+        "answer": "لا. وقعت الحربان الكبيرتان في 101–102 و105–106، ولم ينه الصلح الأول النزاع نهائيا."
+      },
+      {
+        "question": "هل اختفى كل الداقيين بعد الغزو؟",
+        "answer": "لا. سقوط مملكة لا يعني اختفاء سكانها. غير الحكم الروماني أجزاء من المنطقة وبقيت جماعات خارج المقاطعة."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/kingdom-dacia-decebalus-resistance-rome/",
+    "path": "/es/articles/kingdom-dacia-decebalus-resistance-rome/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "El reino de Dacia: el pueblo antiguo que resistió a Roma",
+    "seoTitle": "Reino de Dacia: Decébalo, fortalezas y conquista romana",
+    "seoTitleAbsolute": true,
+    "description": "De Burebista y Decébalo a las guerras de Trajano: historia de Dacia, sus fortalezas y su resistencia, distinguiendo arqueología y propaganda imperial.",
+    "excerpt": "De Burebista y Decébalo a las guerras de Trajano: historia de Dacia, sus fortalezas y su resistencia, distinguiendo arqueología y propaganda imperial.",
+    "headlineHighlights": {
+      "red": "reino de Dacia",
+      "gold": "resistió a Roma"
+    },
+    "keywords": [
+      "reino de Dacia",
+      "resistió a Roma"
+    ],
+    "searchIntent": "De Burebista y Decébalo a las guerras de Trajano: historia de Dacia, sus fortalezas y su resistencia, distinguiendo arqueología y propaganda imperial.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/kingdom-dacia-decebalus-resistance-rome.jpg",
+      "alt": "Ilustración histórica con IA de guerreros dacios imaginados junto a una fortaleza",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Dacia fue un mundo poderoso al otro lado del bajo Danubio romano, con fortalezas, metalurgia y gobernantes capaces de negociar y combatir. Bajo Decébalo resistió hasta la conquista de Trajano en 106. La arqueología revela una sociedad que merece estudiarse por sí misma, no solo como enemiga derrotada de Roma. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/906/) [Fuente · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La evidencia es desigual. Los monumentos romanos hacen visible al vencedor sin una narración dacia comparable conservada. Hay que cruzar excavaciones, objetos y textos externos. Cada fuente responde a preguntas distintas y ninguna ofrece una visión sin filtros."
+      },
+      {
+        "type": "heading",
+        "text": "De reinos poderosos a la anexión"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cronología distingue el reino de Burebista del poder posterior de Decébalo. Una historia regional común no implica un Estado inmutable. La conquista romana tampoco abarcó todos los territorios vinculados a comunidades dacias. [Fuente · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf) [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_692]]",
+        "caption": "Dacia: reinos y conquista romana",
+        "headings": [
+          "Período",
+          "Evolución"
+        ],
+        "rows": [
+          [
+            "Siglo I a. C.",
+            "Burebista crea un reino poderoso que se fragmenta tras su muerte"
+          ],
+          [
+            "Finales del siglo I d. C.",
+            "Decébalo encabeza un poder dacio renovado"
+          ],
+          [
+            "Década de 80 d. C.",
+            "Guerras con Domiciano; acuerdo en 89"
+          ],
+          [
+            "101–102 d. C.",
+            "Primera guerra de Trajano y paz restrictiva"
+          ],
+          [
+            "105–106 d. C.",
+            "Segunda guerra, caída del centro real y muerte de Decébalo"
+          ],
+          [
+            "Desde 106 d. C.",
+            "Parte de Dacia se convierte en provincia romana"
+          ],
+          [
+            "1999",
+            "Inscripción de seis fortalezas de Orăștie como patrimonio mundial"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "¿Quiénes eran los dacios?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los autores antiguos usaban nombres como getas y dacios para poblaciones relacionadas del Danubio y los Cárpatos. No equivalen a una nacionalidad moderna ni a fronteras fijas. Estrabón también muestra las categorías de un autor griego del mundo imperial romano. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Joyas, herramientas, recipientes y metales trabajados revelan oficios e intercambios más allá de las armas. Fortalezas y santuarios muestran organización política y religiosa. No todos eran guerreros permanentes: agricultura, producción y comunicaciones sostenían esa sociedad. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/906/) [Fuente · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Burebista y el problema de la unidad"
+      },
+      {
+        "type": "paragraph",
+        "text": "En el siglo I a. C., Burebista consolidó un reino poderoso. Estrabón describe su auge y fragmentación posterior. Un territorio grande no era necesariamente un Estado nacional duradero. El reino de Decébalo surgió de una geografía política cambiante. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "Centros conectados, no castillos aislados"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las seis fortalezas de Orăștie reconocidas por la UNESCO datan de los primeros siglos antes y después de nuestra era. Sarmizegetusa Regia fue un centro real y religioso. Relieve, poblados, rutas y recursos funcionaban juntos. La arquitectura muestra adaptación y contactos, no aislamiento del mundo clásico. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/906/) [Fuente · www.mcdr.ro](https://www.mcdr.ro/index.php/ro/sectii-si-compartimente/sarmizegetusa-regia)"
+      },
+      {
+        "type": "heading",
+        "text": "Decébalo, Domiciano y la frontera negociada"
+      },
+      {
+        "type": "paragraph",
+        "text": "A finales del siglo I, Dacia podía causar graves reveses a Roma. Las guerras de Domiciano terminaron con un acuerdo en 89 que incluyó pagos y ayuda técnica. Las críticas romanas posteriores también reflejan política y reputación imperiales. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/67%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Decébalo no defendía solo un refugio montañoso. Se relacionaba con Roma mediante guerra, negociación y recursos del acuerdo. Esa capacidad preocupaba a Trajano, cuya ofensiva servía a la estrategia fronteriza y al prestigio de su reinado. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Las dos guerras de Trajano"
+      },
+      {
+        "type": "paragraph",
+        "text": "La primera guerra, en 101–102, impuso una paz restrictiva. La segunda, en 105–106, destruyó el centro real y terminó con el reinado. Caminos, cruces fluviales, asedios y suministros explican el éxito romano. Valor defensivo o supuesta invencibilidad no bastan para entenderlo. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html) [Fuente · cultura.gov.it](https://cultura.gov.it/luogo/parco-archeologico-del-colosseo-colonna-traiana)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Decébalo murió con la derrota final. El relato conservado de Dion Casio describe su suicidio, no una captura con vida. Es un texto romano posterior transmitido de forma abreviada: importante, pero no autoriza diálogos inventados ni una precisión militar moderna ilusoria. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "Leer críticamente los monumentos de victoria"
+      },
+      {
+        "type": "paragraph",
+        "text": "La columna de Trajano narra las campañas con lenguaje imperial. Una moneda del Walters muestra a Dacia afligida junto a un trofeo. Documentan cómo Roma quería representar la conquista, no son fotografías neutrales ni proporcionan automáticamente cifras de bajas o una descripción completa de la sociedad dacia. [Fuente · cultura.gov.it](https://cultura.gov.it/luogo/parco-archeologico-del-colosseo-colonna-traiana) [Fuente · art.thewalters.org](https://art.thewalters.org/object/59.673/)"
+      },
+      {
+        "type": "heading",
+        "text": "Una provincia no significó desaparecer como población"
+      },
+      {
+        "type": "paragraph",
+        "text": "Después de 106, Roma convirtió parte de Dacia en provincia. Nuevas estructuras militares, administrativas y de asentamiento acompañaron destrucción y desplazamientos. No desaparecieron todas las comunidades ni todos los territorios quedaron bajo el mismo control. Fronteras y poblaciones son cuestiones distintas. [Fuente · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fortalezas y colecciones permiten una historia más rica que el triunfo romano. El legado dacio muestra poder regional, oficios, intercambio y adaptación, no pureza nacional intemporal. La resistencia revela capacidades de una sociedad que la derrota no borró de la historia."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/906/"
+      },
+      {
+        "label": "Fuente · www.man.es",
+        "url": "https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf"
+      },
+      {
+        "label": "Fuente · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html"
+      },
+      {
+        "label": "Fuente · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/67%2A.html"
+      },
+      {
+        "label": "Fuente · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html"
+      },
+      {
+        "label": "Fuente · cultura.gov.it",
+        "url": "https://cultura.gov.it/luogo/parco-archeologico-del-colosseo-colonna-traiana"
+      },
+      {
+        "label": "Fuente · www.mcdr.ro",
+        "url": "https://www.mcdr.ro/index.php/ro/sectii-si-compartimente/sarmizegetusa-regia"
+      },
+      {
+        "label": "Fuente · art.thewalters.org",
+        "url": "https://art.thewalters.org/object/59.673/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Dónde estaba Dacia?",
+        "answer": "Al norte del bajo Danubio, alrededor de los Cárpatos, especialmente en la actual Rumanía. Sus fronteras cambiantes no coinciden con un país moderno."
+      },
+      {
+        "question": "¿Quién fue Decébalo?",
+        "answer": "Un rey dacio que combatió a Domiciano y Trajano y murió tras la conquista de 106 d. C."
+      },
+      {
+        "question": "¿Trajano conquistó Dacia en una sola campaña?",
+        "answer": "No. Sus grandes guerras fueron en 101–102 y 105–106. La primera paz no fue definitiva."
+      },
+      {
+        "question": "¿Desaparecieron todos los dacios?",
+        "answer": "No. Derrotar un reino no elimina una población. Roma transformó parte de la región y otras comunidades quedaron fuera de la provincia."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/kingdom-dacia-decebalus-resistance-rome/",
+    "path": "/fr/articles/kingdom-dacia-decebalus-resistance-rome/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Le royaume de Dacie : le peuple antique qui résista à Rome",
+    "seoTitle": "Royaume de Dacie : Décébale, forteresses et conquête romaine",
+    "seoTitleAbsolute": true,
+    "description": "Des royaumes de Burebista et de Décébale aux guerres de Trajan : comprendre la Dacie par l’archéologie et lire les récits romains avec recul.",
+    "excerpt": "Des royaumes de Burebista et de Décébale aux guerres de Trajan : comprendre la Dacie par l’archéologie et lire les récits romains avec recul.",
+    "headlineHighlights": {
+      "red": "royaume de Dacie",
+      "gold": "résista à Rome"
+    },
+    "keywords": [
+      "royaume de Dacie",
+      "résista à Rome"
+    ],
+    "searchIntent": "Des royaumes de Burebista et de Décébale aux guerres de Trajan : comprendre la Dacie par l’archéologie et lire les récits romains avec recul.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/kingdom-dacia-decebalus-resistance-rome.jpg",
+      "alt": "Illustration historique par IA de guerriers daces imaginés devant une forteresse",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La Dacie est un monde puissant au-delà du bas Danube romain : forteresses de montagne, métallurgie et souverains capables de négocier comme de combattre. Sous Décébale, elle résiste avant la conquête de Trajan en 106. L’archéologie montre une société qui mérite d’être étudiée autrement que comme l’adversaire vaincu de Rome. [Source · whc.unesco.org](https://whc.unesco.org/en/list/906/) [Source · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les sources sont inégales. Les monuments romains rendent le vainqueur très visible, sans récit dace comparable conservé. Il faut croiser fouilles, objets et textes extérieurs. Chaque document répond à des questions différentes ; aucun n’est une fenêtre neutre sur le passé."
+      },
+      {
+        "type": "heading",
+        "text": "Des royaumes puissants à l’annexion"
+      },
+      {
+        "type": "paragraph",
+        "text": "La chronologie distingue Burebista de la puissance ultérieure de Décébale. Une histoire régionale commune ne prouve pas un État inchangé sur toutes les générations. La conquête romaine ne recouvre elle-même qu’une partie des territoires associés aux communautés daces. [Source · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf) [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_692]]",
+        "caption": "La Dacie : royaumes et conquête romaine",
+        "headings": [
+          "Période",
+          "Évolution"
+        ],
+        "rows": [
+          [
+            "Ier siècle av. J.-C.",
+            "Puissant royaume de Burebista, fragmenté après sa mort"
+          ],
+          [
+            "Fin du Ier siècle apr. J.-C.",
+            "Décébale dirige une puissance dace reconstituée"
+          ],
+          [
+            "Années 80 apr. J.-C.",
+            "Guerres contre Domitien ; accord en 89"
+          ],
+          [
+            "101–102 apr. J.-C.",
+            "Première guerre de Trajan et paix restrictive"
+          ],
+          [
+            "105–106 apr. J.-C.",
+            "Seconde guerre, chute du centre royal et mort de Décébale"
+          ],
+          [
+            "À partir de 106",
+            "Une partie de la Dacie devient province romaine"
+          ],
+          [
+            "1999",
+            "Inscription des six forteresses d’Orăștie au patrimoine mondial"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Qui étaient les Daces ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les auteurs antiques utilisent notamment les noms de Gètes et de Daces pour des populations apparentées du Danube et des Carpates. Ces termes ne correspondent pas à une nationalité moderne ou à une frontière fixe. Strabon renseigne aussi sur les catégories d’un auteur grec du monde impérial romain. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bijoux, outils, récipients et métaux travaillés révèlent artisanat et échanges, au-delà des armes. Fortifications et sanctuaires témoignent d’organisation politique et religieuse. Tous les habitants n’étaient pas des guerriers : agriculture, production et communications soutenaient le monde des forteresses. [Source · whc.unesco.org](https://whc.unesco.org/en/list/906/) [Source · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Burebista et la question de l’unité"
+      },
+      {
+        "type": "paragraph",
+        "text": "Au Ier siècle avant notre ère, Burebista rassemble un puissant royaume. Strabon en décrit l’essor puis la fragmentation après sa disparition. Un vaste territoire ne forme pas pour autant un État national durable. Le royaume ultérieur de Décébale émerge d’une géographie politique changeante. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "Des centres en réseau, pas des châteaux isolés"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les six forteresses d’Orăștie inscrites par l’UNESCO datent des premiers siècles avant et après notre ère. Sarmizegetusa Regia en est un centre royal et religieux. Relief, habitats, routes et ressources fonctionnent ensemble. L’architecture révèle adaptation et contacts, pas un isolement du monde classique. [Source · whc.unesco.org](https://whc.unesco.org/en/list/906/) [Source · www.mcdr.ro](https://www.mcdr.ro/index.php/ro/sectii-si-compartimente/sarmizegetusa-regia)"
+      },
+      {
+        "type": "heading",
+        "text": "Décébale, Domitien et la frontière négociée"
+      },
+      {
+        "type": "paragraph",
+        "text": "À la fin du Ier siècle, la puissance dace inflige de sérieux revers à Rome. Les guerres de Domitien aboutissent en 89 à un accord comprenant paiements et aide technique. Les critiques romaines ultérieures renseignent aussi sur les rivalités politiques et la réputation impériale. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/67%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Décébale ne défend donc pas seulement un refuge montagneux. Il affronte Rome par la guerre, la négociation et les ressources obtenues par accord. Cette capacité inquiète Trajan, dont l’offensive répond à la stratégie frontalière comme au prestige de son règne. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Les deux guerres de Trajan"
+      },
+      {
+        "type": "paragraph",
+        "text": "La première guerre, en 101–102, impose une paix restrictive. La seconde, en 105–106, détruit le centre royal et met fin au règne. Routes, franchissements, sièges et ravitaillement expliquent le succès romain. Le courage des défenseurs ou une invincibilité supposée ne suffisent pas à expliquer l’issue. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html) [Source · cultura.gov.it](https://cultura.gov.it/luogo/parco-archeologico-del-colosseo-colonna-traiana)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Décébale meurt lors de la défaite finale. Le récit conservé de Dion Cassius décrit un suicide plutôt qu’une capture vivante. Texte romain postérieur, transmis sous forme abrégée, il reste important sans autoriser dialogues inventés ou rapport militaire moderne d’une précision illusoire. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "Lire les monuments de victoire avec recul"
+      },
+      {
+        "type": "paragraph",
+        "text": "La colonne de Trajan raconte les campagnes dans un langage impérial. Une monnaie du Walters montre la Dacie endeuillée près d’un trophée. Ces objets documentent la représentation romaine de la victoire, pas des photographies neutres. Ils ne donnent pas automatiquement des effectifs ou une description complète de la société dace. [Source · cultura.gov.it](https://cultura.gov.it/luogo/parco-archeologico-del-colosseo-colonna-traiana) [Source · art.thewalters.org](https://art.thewalters.org/object/59.673/)"
+      },
+      {
+        "type": "heading",
+        "text": "Une province ne signifie pas la disparition d’un peuple"
+      },
+      {
+        "type": "paragraph",
+        "text": "Après 106, Rome transforme une partie de la Dacie en province. Structures militaires, administration et nouveaux établissements accompagnent destructions et déplacements. Toutes les communautés du Danube ne disparaissent pas et tous les territoires ne subissent pas le même contrôle. Frontières et populations sont deux questions distinctes. [Source · www.man.es](https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Forteresses et collections permettent une histoire plus riche que le triomphe romain. L’héritage dace témoigne de puissance régionale, d’artisanat, d’échanges et d’adaptation, pas d’une pureté nationale intemporelle. La résistance révèle les capacités d’une société que la défaite n’efface pas de l’histoire."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/906/"
+      },
+      {
+        "label": "Source · www.man.es",
+        "url": "https://www.man.es/man/dam/jcr%3A1b23be3c-39f9-458d-8c9b-7c5b61bff713/2022-tar-en-digital-lrv10.pdf"
+      },
+      {
+        "label": "Source · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/7C%2A.html"
+      },
+      {
+        "label": "Source · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/67%2A.html"
+      },
+      {
+        "label": "Source · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/68%2A.html"
+      },
+      {
+        "label": "Source · cultura.gov.it",
+        "url": "https://cultura.gov.it/luogo/parco-archeologico-del-colosseo-colonna-traiana"
+      },
+      {
+        "label": "Source · www.mcdr.ro",
+        "url": "https://www.mcdr.ro/index.php/ro/sectii-si-compartimente/sarmizegetusa-regia"
+      },
+      {
+        "label": "Source · art.thewalters.org",
+        "url": "https://art.thewalters.org/object/59.673/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Où se trouvait la Dacie ?",
+        "answer": "Au nord du bas Danube, autour des Carpates, notamment dans l’actuelle Roumanie. Ses frontières variables ne correspondent pas à un pays moderne."
+      },
+      {
+        "question": "Qui était Décébale ?",
+        "answer": "Un roi dace qui combat Domitien puis Trajan et meurt après la conquête de 106."
+      },
+      {
+        "question": "Trajan conquiert-il la Dacie en une campagne ?",
+        "answer": "Non. Les deux guerres majeures se déroulent en 101–102 et 105–106. La première paix n’est pas définitive."
+      },
+      {
+        "question": "Tous les Daces disparaissent-ils ?",
+        "answer": "Non. Une défaite politique n’est pas la disparition d’une population. Rome transforme une partie de la région ; d’autres communautés restent hors de la province."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/kingdom-england-anglo-saxons-united-crown/",
     "path": "/ar/articles/kingdom-england-anglo-saxons-united-crown/",
     "kind": "article",
@@ -473633,6 +474965,708 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/republic-venice-maritime-power-history/",
+    "path": "/ar/articles/republic-venice-maritime-power-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "جمهورية البندقية: قوة بحرية لأكثر من ألف عام",
+    "seoTitle": "جمهورية البندقية: التجارة والسلطة وتاريخ ألف عام",
+    "seoTitleAbsolute": true,
+    "description": "كيف تحولت دولة البحيرة إلى قوة بحرية عبر التجارة والمجالس والحروب، من نشأة تدريجية إلى سقوط الجمهورية في 1797، بعيدا عن أسطورة الديمقراطية الحديثة.",
+    "excerpt": "كيف تحولت دولة البحيرة إلى قوة بحرية عبر التجارة والمجالس والحروب، من نشأة تدريجية إلى سقوط الجمهورية في 1797، بعيدا عن أسطورة الديمقراطية الحديثة.",
+    "headlineHighlights": {
+      "red": "جمهورية البندقية",
+      "gold": "أكثر من ألف عام"
+    },
+    "keywords": [
+      "جمهورية البندقية",
+      "أكثر من ألف عام"
+    ],
+    "searchIntent": "كيف تحولت دولة البحيرة إلى قوة بحرية عبر التجارة والمجالس والحروب، من نشأة تدريجية إلى سقوط الجمهورية في 1797، بعيدا عن أسطورة الديمقراطية الحديثة.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/republic-venice-maritime-power-history.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لمسؤولين وتجارة وقارب احتفالي متخيل في البندقية",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "حولت جمهورية البندقية جماعات البحيرة إلى دولة بحرية امتد تاريخها السياسي أكثر من ألف عام. أسندت التجارة والأساطيل والمؤسسات هذا الاستمرار. لكن صورة جمهورية مستقلة ومنسجمة دائما أسطورة سياسية أيضا، فقد تغيرت البندقية مرارا حتى نهاية نظامها القديم عام 1797. [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "كانت المياه حماية ومشكلة تحتاج إلى حل. أتاح الموقع الوصول إلى الأدرياتيك لكن القنوات والملاحة والأساسات تطلبت إدارة مستمرة. لم تظهر المدينة في موضع مثالي جاهز، بل صنع عمل الأجيال بيئة تحمل الحكم والتبادل والعمارة. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/394/)"
+      },
+      {
+        "type": "heading",
+        "text": "تسلسل التحولات"
+      },
+      {
+        "type": "paragraph",
+        "text": "لا يعني وصف الألف عام ثبات الدستور. تنتمي مستوطنات البحيرة والدوقية البيزنطية والبلدية والجمهورية الأرستقراطية إلى تاريخ متصل ومتطور. لكن الاتصال لا يثبت وجود كل المؤسسات منذ يوم تأسيس واحد. [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_693]]",
+        "caption": "البندقية: دولة متغيرة عبر القرون",
+        "headings": [
+          "الفترة",
+          "التطور"
+        ],
+        "rows": [
+          [
+            "العصور الوسطى المبكرة",
+            "نشوء جماعات البحيرة ضمن العالم البيزنطي"
+          ],
+          [
+            "القرن التاسع",
+            "ريالتو تصبح المركز السياسي"
+          ],
+          [
+            "1204",
+            "المشاركة في نهب القسطنطينية خلال الحملة الصليبية الرابعة"
+          ],
+          [
+            "من 1297",
+            "تغير الوصول إلى المجلس الكبير مع عملية الإغلاق"
+          ],
+          [
+            "القرن الخامس عشر",
+            "التوسع في البر الإيطالي"
+          ],
+          [
+            "1571",
+            "فقدان قبرص؛ انتصار ليبانتو لا يستعيدها"
+          ],
+          [
+            "1669",
+            "سقوط كانديا ونهاية السيطرة على معظم كريت"
+          ],
+          [
+            "12 مايو 1797",
+            "تصويت المجلس الكبير ينهي النظام الأرستقراطي القديم"
+          ],
+          [
+            "أكتوبر 1797",
+            "معاهدة كامبو فورميو تسند البندقية إلى النمسا"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "النشأة بين الأدلة والأسطورة المدنية"
+      },
+      {
+        "type": "paragraph",
+        "text": "ينتمي تاريخ 25 مارس 421 التقليدي إلى سرد مدني لاحق لا شهادة تأسيس موثقة للجمهورية. ويحتاج التسلسل الدوقي الذي يبدأ في 697 إلى حذر مماثل. تتبع الدراسات الاستيطان والإدارة البيزنطية والاستقلال المتدرج، وكان انتقال المركز إلى ريالتو في القرن التاسع إحدى المراحل. [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تبرز أهمية ذلك لأن أساطير التأسيس شرعنت السلطة لاحقا. جعل تصوير الحرية منذ البداية الاستقلال يبدو طبيعيا وخالدا. ولا تنتقص استعادة الروابط البيزنطية من إنجاز البندقية، بل تشرح المؤسسات والطرق والعلاقات التي نشأ استقلالها منها. [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "heading",
+        "text": "دوج قوي دون ملكية مطلقة"
+      },
+      {
+        "type": "paragraph",
+        "text": "جسد الدوج الدولة لكن المجالس والهيئات والنخبة الحاكمة وزعت السلطة. حدت القيود وتداخل الاختصاصات من تحويل المنصب إلى ملكية وراثية لأسرة واحدة. لذلك كان قصر الدوج مركزا للحكومة والقضاء بقدر ما كان مقرا للمراسم. [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/) [المصدر · palazzoducale.visitmuve.it](https://palazzoducale.visitmuve.it/en/building-and-history/)"
+      },
+      {
+        "type": "subheading",
+        "text": "الاستقرار لا يعني المساواة السياسية"
+      },
+      {
+        "type": "paragraph",
+        "text": "أعادت عملية الإغلاق المرتبطة تقليديا بعام 1297 تنظيم دخول المجلس الكبير وقيدته تدريجيا، لا باختراع نخبة وراثية مكتملة في ظهيرة واحدة. وأسفرت على المدى الطويل عن هيمنة الأسر النبيلة. لم يملك معظم السكان حقوق الحكم التي قد توحي بها قراءة ديمقراطية حديثة لكلمة جمهورية. [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "heading",
+        "text": "إمبراطورية التجارة والقوة"
+      },
+      {
+        "type": "paragraph",
+        "text": "ربطت التجارة الأدرياتيك بأسواق بيزنطة والمشرق ومصر. عملت السفن والتمويل والاتفاقات والمحطات المحمية معا. وكان التبادل ثقافيا أيضا، فانتقلت الأشياء والتقنيات والأذواق بين البندقية والمجتمعات الإسلامية. ولم تجعل الفوارق الدينية كل علاقة حربا دائمة. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/venice-and-the-islamic-world-828-1797) [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ركز الترسانة بناء السفن والتخزين والعمالة الماهرة بتنسيق الدولة. ولا تختزل أهميته في ادعاء اختراع المصنع الحديث أو معدل دقيق لسفينة كل يوم. الثابت هو الدور الاستراتيجي لمجمع بحري كبير ومنظم في إدامة دولة بحرية. [المصدر · www.labiennale.org](https://www.labiennale.org/en/venues/arsenale)"
+      },
+      {
+        "type": "heading",
+        "text": "القسطنطينية 1204: الثمن وراء البهاء"
+      },
+      {
+        "type": "paragraph",
+        "text": "شكلت المشاركة في الاستيلاء على القسطنطينية ونهبها عام 1204 تحولا في التوسع الشرقي. لا تفصل الممتلكات والامتيازات الناتجة عن العنف والاستحواذ. ويغيب سرد يقتصر على السلع الفاخرة والمباني الجميلة الأضرار التي لحقت بمجتمعات أخرى أثناء صنع ثروة الجمهورية. [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/venice-and-the-islamic-world-828-1797)"
+      },
+      {
+        "type": "paragraph",
+        "text": "احتاجت شبكة ما وراء البحر إلى إنفاق وتفاوض مستمرين. لم تكن الجزر والمواقع الساحلية نقاطا على خريطة التجارة، بل ضمت سكانا وإداريين ومصالح متنافسة. وكانت الإمبراطورية علاقات غير متكافئة بقدر ما كانت طرقا فعالة."
+      },
+      {
+        "type": "heading",
+        "text": "التنافس العثماني وتغير المسارات"
+      },
+      {
+        "type": "paragraph",
+        "text": "صار البر الإيطالي أساسا آخر للقوة في القرن الخامس عشر. وغيرت الحروب العثمانية الممتلكات، فقد ضاعت قبرص في 1571 ولم يستعدها انتصار ليبانتو في السنة نفسها. وسقطت كانديا في 1669 بعد حرب طويلة فانتهى الحكم على معظم كريت. لم تتطابق الهيبة العسكرية والنتيجة الاستراتيجية الدائمة. [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "استمرت التجارة والدبلوماسية عبر الحدود الدينية. واختزال المصاعب اللاحقة في الصراع الديني أو فتح طرق الأطلسي وحدهما يبسط تحولا طويلا. تكيفت الجمهورية وفقدت مزايا واحتفظت بأهمية ثقافية وتجارية بنسب متغيرة. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا انتهت الجمهورية القديمة عام 1797؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "أنهى الضغط العسكري الفرنسي بقيادة نابليون النظام القديم. صوت المجلس الكبير في 12 مايو 1797 على التخلي عن النظام الأرستقراطي وانتهى حكم آخر دوج لودوفيكو مانين. ثم أسندت كامبو فورميو البندقية إلى النمسا في أكتوبر. لا تختزل هذه المراحل في مشهد استسلام واحد. [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [المصدر · www.treccani.it](https://www.treccani.it/enciclopedia/il-corpo-aristocratico_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تبدو استمرارية البندقية أعمق عند أخذ تغيراتها بجدية. استمرت بالمؤسسات والعمل والتفاوض والقوة لا بدستور خارج التاريخ. تحفظ القصور والمراسم جزءا من القصة، ويكملها الناس والصراعات والعمل البيئي وراءها."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/repubblica-di-venezia/"
+      },
+      {
+        "label": "المصدر · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/"
+      },
+      {
+        "label": "المصدر · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/"
+      },
+      {
+        "label": "المصدر · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/il-corpo-aristocratico_%28Storia-di-Venezia%29/"
+      },
+      {
+        "label": "المصدر · palazzoducale.visitmuve.it",
+        "url": "https://palazzoducale.visitmuve.it/en/building-and-history/"
+      },
+      {
+        "label": "المصدر · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/venice-and-the-islamic-world-828-1797"
+      },
+      {
+        "label": "المصدر · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/394/"
+      },
+      {
+        "label": "المصدر · www.labiennale.org",
+        "url": "https://www.labiennale.org/en/venues/arsenale"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل استمرت البندقية أكثر من ألف عام؟",
+        "answer": "نشأ كيانها السياسي في العصور الوسطى المبكرة وانتهت الجمهورية القديمة في 1797. تحتاج تواريخ التأسيس الدقيقة مثل 421 أو بداية التسلسل الدوقي التقليدي في 697 إلى التحفظ."
+      },
+      {
+        "question": "هل كانت ديمقراطية حديثة؟",
+        "answer": "لا. هيمنت نخبة أرستقراطية محدودة على الحكم مع وجود مجالس وقواعد تقيد الدوج."
+      },
+      {
+        "question": "هل اقتصرت علاقتها بالعثمانيين على الحرب؟",
+        "answer": "لا. تعايشت الحرب مع التجارة والدبلوماسية والعلاقات بالدول الإسلامية."
+      },
+      {
+        "question": "متى سقطت الجمهورية؟",
+        "answer": "أنهى المجلس الكبير النظام القديم في 12 مايو 1797 تحت الضغط الفرنسي، ثم أسندتها معاهدة كامبو فورميو إلى النمسا في السنة نفسها."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/republic-venice-maritime-power-history/",
+    "path": "/es/articles/republic-venice-maritime-power-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "La República de Venecia: una potencia marítima durante más de mil años",
+    "seoTitle": "República de Venecia: comercio, poder y mil años de historia",
+    "seoTitleAbsolute": true,
+    "description": "Cómo Venecia combinó comercio marítimo, consejos aristocráticos y guerras para crear una potencia duradera, desde sus orígenes graduales hasta 1797.",
+    "excerpt": "Cómo Venecia combinó comercio marítimo, consejos aristocráticos y guerras para crear una potencia duradera, desde sus orígenes graduales hasta 1797.",
+    "headlineHighlights": {
+      "red": "República de Venecia",
+      "gold": "más de mil años"
+    },
+    "keywords": [
+      "República de Venecia",
+      "más de mil años"
+    ],
+    "searchIntent": "Cómo Venecia combinó comercio marítimo, consejos aristocráticos y guerras para crear una potencia duradera, desde sus orígenes graduales hasta 1797.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/republic-venice-maritime-power-history.jpg",
+      "alt": "Ilustración histórica con IA de dignatarios y una embarcación ceremonial venecianos",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La República de Venecia convirtió una comunidad lagunar en un Estado marítimo durante más de un milenio. Comercio, flota e instituciones sostuvieron esa duración. La imagen de independencia y armonía eternas es también un mito político: Venecia cambió repetidamente hasta 1797. [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El agua protegía y planteaba problemas. El acceso al Adriático exigía gestionar canales, navegación y cimientos. La ciudad no apareció en un lugar ideal ya resuelto: generaciones de trabajo hicieron posible gobierno, intercambio y monumentos. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/394/)"
+      },
+      {
+        "type": "heading",
+        "text": "Cronología de transformaciones"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un milenio no significa una constitución inmutable. Poblados lagunares, ducado bizantino, comuna y república aristocrática forman una historia conectada y cambiante. La continuidad no implica que todas las instituciones existieran desde un día fundador. [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_693]]",
+        "caption": "Venecia: un Estado en transformación",
+        "headings": [
+          "Período",
+          "Evolución"
+        ],
+        "rows": [
+          [
+            "Alta Edad Media",
+            "Comunidades lagunares dentro del mundo bizantino"
+          ],
+          [
+            "Siglo IX",
+            "Rialto se convierte en centro político"
+          ],
+          [
+            "1204",
+            "Participación veneciana en el saqueo de Constantinopla"
+          ],
+          [
+            "Desde 1297",
+            "La Serrata transforma el acceso al Gran Consejo"
+          ],
+          [
+            "Siglo XV",
+            "Expansión en tierra firme"
+          ],
+          [
+            "1571",
+            "Pérdida de Chipre; Lepanto no la recupera"
+          ],
+          [
+            "1669",
+            "Caída de Candía y fin del dominio sobre la mayor parte de Creta"
+          ],
+          [
+            "12 de mayo de 1797",
+            "El Gran Consejo pone fin al antiguo régimen aristocrático"
+          ],
+          [
+            "Octubre de 1797",
+            "Campo Formio asigna Venecia a Austria"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Orígenes entre evidencia y leyenda cívica"
+      },
+      {
+        "type": "paragraph",
+        "text": "El 25 de marzo de 421 tradicional pertenece a relatos cívicos posteriores, no a un acta de nacimiento segura. La lista ducal iniciada en 697 también exige cautela. Poblamiento, administración bizantina y autonomía crecieron gradualmente; Rialto fue una etapa del siglo IX. [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los mitos legitimaban después el poder: una libertad originaria hacía parecer natural la independencia. Recuperar los vínculos bizantinos no disminuye a Venecia. Explica las instituciones, rutas y relaciones de las que surgió su autonomía. [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "heading",
+        "text": "Un dux poderoso sin ser rey"
+      },
+      {
+        "type": "paragraph",
+        "text": "El dux encarnaba el Estado, pero consejos, magistraturas y patriciado compartían autoridad. Restricciones y competencias superpuestas limitaban una monarquía hereditaria. El palacio era centro de gobierno y justicia tanto como residencia ceremonial. [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/) [Fuente · palazzoducale.visitmuve.it](https://palazzoducale.visitmuve.it/en/building-and-history/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Estabilidad no significaba igualdad política"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Serrata, asociada a 1297, restringió y reorganizó gradualmente el Gran Consejo. No inventó de golpe una élite hereditaria completa. A largo plazo dominaron familias patricias; la mayoría no tenía los derechos políticos que hoy sugiere la palabra república. [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "heading",
+        "text": "Un imperio de comercio y fuerza"
+      },
+      {
+        "type": "paragraph",
+        "text": "El comercio unía Adriático, Bizancio, Levante y Egipto. Barcos, financiación, acuerdos y establecimientos protegidos funcionaban juntos. También circulaban objetos, técnicas y gustos entre Venecia y sociedades musulmanas. La diferencia religiosa no imponía guerra permanente. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/venice-and-the-islamic-world-828-1797) [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El Arsenale concentraba construcción naval, almacenes y trabajo especializado bajo coordinación estatal. No debe reducirse a afirmar que Venecia inventó la fábrica moderna o producía exactamente un barco diario. Fue un gran complejo estratégico para sostener el Estado marítimo. [Fuente · www.labiennale.org](https://www.labiennale.org/en/venues/arsenale)"
+      },
+      {
+        "type": "heading",
+        "text": "Constantinopla en 1204: el coste del esplendor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Participar en la toma y saqueo de Constantinopla en 1204 transformó la expansión oriental. Posesiones y privilegios no pueden separarse de violencia y apropiación. Narrar solo lujos y edificios omitiría el daño a otras sociedades al construir la riqueza veneciana. [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/venice-and-the-islamic-world-828-1797)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La red ultramarina exigía gasto y negociación continuos. Islas y enclaves costeros contenían poblaciones, administradores e intereses rivales. El imperio era un sistema de relaciones desiguales tanto como de rutas eficientes."
+      },
+      {
+        "type": "heading",
+        "text": "Rivalidad otomana y rutas cambiantes"
+      },
+      {
+        "type": "paragraph",
+        "text": "La tierra firme fue otra base de poder desde el siglo XV. Las guerras otomanas cambiaron las posesiones: Chipre se perdió en 1571 y Lepanto no la recuperó. Candía cayó en 1669, terminando el dominio sobre la mayor parte de Creta. Prestigio y resultado duradero eran distintos. [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Comercio y diplomacia continuaron atravesando fronteras religiosas. Reducir las dificultades a guerras o rutas atlánticas simplifica una transformación larga. Venecia se adaptó, perdió ventajas y conservó de otras formas su importancia cultural y comercial. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué terminó la antigua república en 1797"
+      },
+      {
+        "type": "paragraph",
+        "text": "La presión militar francesa de Napoleón terminó con el viejo orden. El 12 de mayo de 1797, el Gran Consejo abandonó el régimen aristocrático y dejó de gobernar el último dux, Ludovico Manin. Campo Formio asignó Venecia a Austria en octubre. Fueron varias etapas. [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [Fuente · www.treccani.it](https://www.treccani.it/enciclopedia/il-corpo-aristocratico_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La duración veneciana impresiona más al tomar en serio sus cambios. Sobrevivió mediante instituciones, trabajo, negociación y fuerza, no una constitución ajena a la historia. Palacios y ceremonias conservan una parte; personas, conflictos y trabajo ambiental completan el relato."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/repubblica-di-venezia/"
+      },
+      {
+        "label": "Fuente · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/"
+      },
+      {
+        "label": "Fuente · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/"
+      },
+      {
+        "label": "Fuente · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/il-corpo-aristocratico_%28Storia-di-Venezia%29/"
+      },
+      {
+        "label": "Fuente · palazzoducale.visitmuve.it",
+        "url": "https://palazzoducale.visitmuve.it/en/building-and-history/"
+      },
+      {
+        "label": "Fuente · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/venice-and-the-islamic-world-828-1797"
+      },
+      {
+        "label": "Fuente · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/394/"
+      },
+      {
+        "label": "Fuente · www.labiennale.org",
+        "url": "https://www.labiennale.org/en/venues/arsenale"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Duró más de mil años?",
+        "answer": "La comunidad política se formó en la Alta Edad Media y la antigua república terminó en 1797. Fechas exactas como 421 o la cronología ducal tradicional de 697 requieren matices."
+      },
+      {
+        "question": "¿Fue una democracia moderna?",
+        "answer": "No. Un patriciado restringido dominaba el poder, aunque consejos y normas limitaban al dux."
+      },
+      {
+        "question": "¿Solo combatió a los otomanos?",
+        "answer": "No. Guerra, comercio y diplomacia coexistieron en sus relaciones con Estados musulmanes."
+      },
+      {
+        "question": "¿Cuándo cayó la república?",
+        "answer": "El Gran Consejo terminó con el antiguo régimen el 12 de mayo de 1797 bajo presión francesa. Campo Formio asignó después Venecia a Austria."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/republic-venice-maritime-power-history/",
+    "path": "/fr/articles/republic-venice-maritime-power-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "La République de Venise : une puissance maritime pendant plus de mille ans",
+    "seoTitle": "République de Venise : commerce, pouvoir et mille ans d’histoire",
+    "seoTitleAbsolute": true,
+    "description": "De ses origines progressives à 1797 : comment Venise associe commerce maritime, institutions aristocratiques et guerre pour bâtir une puissance durable.",
+    "excerpt": "De ses origines progressives à 1797 : comment Venise associe commerce maritime, institutions aristocratiques et guerre pour bâtir une puissance durable.",
+    "headlineHighlights": {
+      "red": "République de Venise",
+      "gold": "plus de mille ans"
+    },
+    "keywords": [
+      "République de Venise",
+      "plus de mille ans"
+    ],
+    "searchIntent": "De ses origines progressives à 1797 : comment Venise associe commerce maritime, institutions aristocratiques et guerre pour bâtir une puissance durable.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/republic-venice-maritime-power-history.jpg",
+      "alt": "Illustration historique par IA de dignitaires et d’un bateau cérémoniel vénitiens imaginés",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La République de Venise transforme une communauté lagunaire en État maritime pendant plus d’un millénaire. Commerce, flotte et institutions soutiennent cette durée. L’image d’une république toujours indépendante et harmonieuse est pourtant aussi un mythe politique. Venise se transforme jusqu’à la fin de l’ancien régime en 1797. [Source · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [Source · www.treccani.it](https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’eau protège tout en imposant des contraintes. L’accès à l’Adriatique exige gestion des chenaux, navigation et fondations. La ville n’est pas simplement née dans un emplacement idéal : des générations de travail rendent possible gouvernement, échanges et monuments. [Source · whc.unesco.org](https://whc.unesco.org/en/list/394/)"
+      },
+      {
+        "type": "heading",
+        "text": "Une chronologie des transformations"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le millénaire ne signifie pas une constitution inchangée. Établissements lagunaires, duché byzantin, commune et république aristocratique se succèdent. Leur continuité n’implique pas l’existence de toutes les institutions dès un jour fondateur unique. [Source · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [Source · www.treccani.it](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_693]]",
+        "caption": "Venise : un État en transformation",
+        "headings": [
+          "Période",
+          "Évolution"
+        ],
+        "rows": [
+          [
+            "Haut Moyen Âge",
+            "Communautés lagunaires dans le monde byzantin"
+          ],
+          [
+            "IXe siècle",
+            "Rialto devient le centre politique"
+          ],
+          [
+            "1204",
+            "Participation vénitienne au sac de Constantinople"
+          ],
+          [
+            "À partir de 1297",
+            "La Serrata transforme l’accès au Grand Conseil"
+          ],
+          [
+            "XVe siècle",
+            "Expansion sur la terre ferme"
+          ],
+          [
+            "1571",
+            "Perte de Chypre ; Lépante ne permet pas sa reconquête"
+          ],
+          [
+            "1669",
+            "Chute de Candie et fin du pouvoir sur l’essentiel de la Crète"
+          ],
+          [
+            "12 mai 1797",
+            "Vote du Grand Conseil mettant fin à l’ancien régime aristocratique"
+          ],
+          [
+            "Octobre 1797",
+            "Campo Formio attribue Venise à l’Autriche"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Des origines entre preuves et légende civique"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le 25 mars 421 traditionnel relève d’un récit civique ultérieur, pas d’un acte de naissance certain. La liste ducale commençant en 697 demande aussi de la prudence. L’histoire suit peuplement, administration byzantine et autonomie progressive, dont Rialto devient une étape au IXe siècle. [Source · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [Source · www.treccani.it](https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les mythes justifient ensuite le pouvoir : une liberté originelle rend l’indépendance naturelle et intemporelle. Retrouver les liens byzantins ne diminue pas Venise. Cela explique les institutions, routes et relations à partir desquelles l’autonomie s’est développée. [Source · www.treccani.it](https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "heading",
+        "text": "Un doge puissant sans être un roi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le doge incarne l’État, mais conseils, magistratures et patriciat partagent l’autorité. Restrictions et fonctions superposées limitent la transformation de la charge en monarchie héréditaire. Le palais est ainsi un lieu de gouvernement et de justice autant qu’une résidence cérémonielle. [Source · www.treccani.it](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/) [Source · palazzoducale.visitmuve.it](https://palazzoducale.visitmuve.it/en/building-and-history/)"
+      },
+      {
+        "type": "subheading",
+        "text": "La stabilité n’est pas l’égalité politique"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Serrata, associée à 1297, réorganise et restreint progressivement le Grand Conseil. Ce n’est pas l’invention instantanée d’une élite héréditaire achevée. À terme, les familles patriciennes dominent ; la majorité des habitants n’a pas les droits qu’évoque aujourd’hui le mot république. [Source · www.treccani.it](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "heading",
+        "text": "Un empire de commerce et de force"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le commerce relie Adriatique, Byzance, Levant et Égypte. Navires, financement, accords et comptoirs fonctionnent ensemble. Objets, techniques et goûts circulent aussi entre Venise et les sociétés musulmanes. La différence religieuse n’impose pas une guerre permanente. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/venice-and-the-islamic-world-828-1797) [Source · www.metmuseum.org](https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’Arsenale concentre construction, stockage et travail qualifié sous coordination publique. Son importance ne se réduit pas à l’idée d’une usine moderne inventée à Venise ou d’une cadence exacte d’un navire par jour. C’est un grand équipement stratégique pour un État maritime. [Source · www.labiennale.org](https://www.labiennale.org/en/venues/arsenale)"
+      },
+      {
+        "type": "heading",
+        "text": "Constantinople en 1204 : le coût derrière la splendeur"
+      },
+      {
+        "type": "paragraph",
+        "text": "La participation au sac de Constantinople en 1204 marque un tournant de l’expansion orientale. Possessions et privilèges ne se séparent pas de la violence et de l’appropriation. Raconter seulement objets luxueux et monuments efface les dommages subis ailleurs dans la construction de la richesse vénitienne. [Source · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [Source · www.metmuseum.org](https://www.metmuseum.org/essays/venice-and-the-islamic-world-828-1797)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un réseau outre-mer exige dépenses et négociations permanentes. Îles et places côtières abritent populations, administrateurs et intérêts concurrents. L’empire est autant un système de rapports inégaux qu’un ensemble de routes efficaces."
+      },
+      {
+        "type": "heading",
+        "text": "Rivalités ottomanes et recomposition des routes"
+      },
+      {
+        "type": "paragraph",
+        "text": "La terre ferme devient un autre socle de puissance au XVe siècle. Les guerres ottomanes modifient les possessions : Chypre est perdue en 1571, sans être reconquise par Lépante. Candie tombe en 1669 et met fin à la domination sur l’essentiel de la Crète. Prestige et résultat durable diffèrent. [Source · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Commerce et diplomatie continuent pourtant au-delà des frontières religieuses. Réduire les difficultés aux seules guerres ou aux routes atlantiques simplifie une transformation longue. Venise s’adapte, perd certains avantages et conserve autrement son importance culturelle et commerciale. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi l’ancienne république finit en 1797"
+      },
+      {
+        "type": "paragraph",
+        "text": "La pression militaire française de Napoléon met fin à l’ancien ordre. Le 12 mai 1797, le Grand Conseil renonce au régime aristocratique ; le dernier doge, Ludovico Manin, cesse de gouverner. Campo Formio attribue ensuite Venise à l’Autriche en octobre. Ce sont plusieurs étapes. [Source · www.treccani.it](https://www.treccani.it/enciclopedia/repubblica-di-venezia/) [Source · www.treccani.it](https://www.treccani.it/enciclopedia/il-corpo-aristocratico_%28Storia-di-Venezia%29/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La durée vénitienne impressionne davantage lorsqu’on prend ses changements au sérieux. Institutions, travail, négociation et force assurent la continuité, pas une constitution hors de l’histoire. Palais et cérémonies en gardent une partie ; populations, conflits et travail sur l’environnement complètent le récit."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/repubblica-di-venezia/"
+      },
+      {
+        "label": "Source · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/immagini-di-un-mito_%28Storia-di-Venezia%29/"
+      },
+      {
+        "label": "Source · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/"
+      },
+      {
+        "label": "Source · www.treccani.it",
+        "url": "https://www.treccani.it/enciclopedia/il-corpo-aristocratico_%28Storia-di-Venezia%29/"
+      },
+      {
+        "label": "Source · palazzoducale.visitmuve.it",
+        "url": "https://palazzoducale.visitmuve.it/en/building-and-history/"
+      },
+      {
+        "label": "Source · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/venice-and-the-islamic-world-828-1797"
+      },
+      {
+        "label": "Source · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/394/"
+      },
+      {
+        "label": "Source · www.labiennale.org",
+        "url": "https://www.labiennale.org/en/venues/arsenale"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Venise dure-t-elle vraiment plus de mille ans ?",
+        "answer": "La communauté politique se forme au haut Moyen Âge et l’ancienne république finit en 1797. Les dates précises de 421 ou la chronologie ducale traditionnelle de 697 doivent être qualifiées."
+      },
+      {
+        "question": "Est-ce une démocratie moderne ?",
+        "answer": "Non. Le pouvoir est dominé par un patriciat restreint, malgré les conseils qui encadrent le doge."
+      },
+      {
+        "question": "Venise ne fait-elle que combattre les Ottomans ?",
+        "answer": "Non. Guerres, commerce et diplomatie coexistent avec les États musulmans."
+      },
+      {
+        "question": "Quand la république tombe-t-elle ?",
+        "answer": "Le Grand Conseil met fin à l’ancien régime le 12 mai 1797 sous pression française. Campo Formio attribue ensuite Venise à l’Autriche."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/retinal-repair-prpf31-gene-therapy-vision-restoration/",
     "path": "/ar/articles/retinal-repair-prpf31-gene-therapy-vision-restoration/",
     "kind": "article",
@@ -507488,6 +509522,708 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/september-11-2001-attacks-victims-global-consequences/",
+    "path": "/ar/articles/september-11-2001-attacks-victims-global-consequences/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "11 سبتمبر 2001: الهجمات والضحايا والتداعيات العالمية",
+    "seoTitle": "11 سبتمبر 2001: الوقائع والضحايا والتداعيات",
+    "seoTitleAbsolute": true,
+    "description": "تاريخ موثق لهجمات 11 سبتمبر: الطائرات الأربع و2977 ضحية والإنقاذ والتحقيقات والآثار الممتدة على الأمن والصحة والحقوق المدنية.",
+    "excerpt": "تاريخ موثق لهجمات 11 سبتمبر: الطائرات الأربع و2977 ضحية والإنقاذ والتحقيقات والآثار الممتدة على الأمن والصحة والحقوق المدنية.",
+    "headlineHighlights": {
+      "red": "11 سبتمبر 2001",
+      "gold": "التداعيات العالمية"
+    },
+    "keywords": [
+      "11 سبتمبر 2001",
+      "التداعيات العالمية"
+    ],
+    "searchIntent": "تاريخ موثق لهجمات 11 سبتمبر: الطائرات الأربع و2977 ضحية والإنقاذ والتحقيقات والآثار الممتدة على الأمن والصحة والحقوق المدنية.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/september-11-2001-attacks-victims-global-consequences.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لشهود ورجل إطفاء متخيلين أمام مركز التجارة العالمي",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "صباح 11 سبتمبر 2001، استقل مسافرون طائراتهم ووصل موظفون إلى مكاتبهم وبدأت أيام عمل عادية. اختطف 19 إرهابيا من تنظيم القاعدة أربع طائرات ركاب وحولوها إلى أسلحة. قتلت الهجمات المنسقة 2977 شخصا، باستثناء الخاطفين، في نيويورك والبنتاغون وعلى متن الرحلة 93 في بنسلفانيا. [المصدر · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [المصدر · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أصبحت الهجمات نقطة فاصلة في التاريخ الحديث، لكن الصور المتداولة قد تحجب حيوات الأفراد: الركاب والأطقم والموظفين والزوار وأفراد الإنقاذ. يقتضي السرد المسؤول إبقاء هؤلاء في صلب الحكاية، مع التمييز بين الوقائع نفسها والتحقيقات والقرارات السياسية والأمراض التي تلتها."
+      },
+      {
+        "type": "heading",
+        "text": "حقائق أساسية وتسلسل الصباح"
+      },
+      {
+        "type": "paragraph",
+        "text": "كانت الأهداف التي أصيبت مركز التجارة العالمي في مانهاتن السفلى والبنتاغون في أرلينغتون بولاية فرجينيا. لم تبلغ الطائرة الرابعة واشنطن. يستخدم التسلسل أدناه توقيت شرق الولايات المتحدة الصيفي، لتجنب خلط المناطق الزمنية أو ترتيب الاصطدامات والانهيارات. [المصدر · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_694]]",
+        "caption": "11 سبتمبر: محطات بتوقيت شرق الولايات المتحدة الصيفي",
+        "headings": [
+          "الوقت",
+          "الحدث"
+        ],
+        "rows": [
+          [
+            "8:46 صباحا",
+            "رحلة أمريكان إيرلاينز 11 تصطدم بالبرج الشمالي"
+          ],
+          [
+            "9:03 صباحا",
+            "رحلة يونايتد إيرلاينز 175 تصطدم بالبرج الجنوبي"
+          ],
+          [
+            "9:37 صباحا",
+            "رحلة أمريكان إيرلاينز 77 تصطدم بالبنتاغون في أرلينغتون"
+          ],
+          [
+            "9:59 صباحا",
+            "انهيار البرج الجنوبي"
+          ],
+          [
+            "10:03 صباحا",
+            "سقوط رحلة يونايتد إيرلاينز 93 قرب شانكسفيل في بنسلفانيا"
+          ],
+          [
+            "10:28 صباحا",
+            "انهيار البرج الشمالي"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "اصطدمت رحلة أمريكان إيرلاينز 11 بالبرج الشمالي أولا، ثم رحلة يونايتد إيرلاينز 175 بالبرج الجنوبي. وضربت رحلة أمريكان إيرلاينز 77 البنتاغون. ورغم إصابة البرج الجنوبي لاحقا، انهار قبل الشمالي، وهو تمييز مهم لفهم الوقت المتاح للإخلاء والاستجابة الطارئة. [المصدر · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
+      },
+      {
+        "type": "subheading",
+        "text": "الرحلة 93 والمقاومة على متنها"
+      },
+      {
+        "type": "paragraph",
+        "text": "على متن رحلة يونايتد إيرلاينز 93، عرف الركاب والطاقم بالهجمات الأخرى عبر مكالمات هاتفية وقاوموا الخاطفين. سقطت الطائرة قرب شانكسفيل في مقاطعة سومرست ببنسلفانيا نحو 10:03 صباحا، وقتل 40 راكبا وفردا من الطاقم. تثبت الأدلة محاولتهم منع الهجوم، ولا تبرر اختلاق حوار أو الجزم باستعادة السيطرة على قمرة القيادة. [المصدر · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [المصدر · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
+      },
+      {
+        "type": "heading",
+        "text": "إحصاء الضحايا بدقة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتوزع حصيلة المتحف والنصب التذكاري على 2753 ضحية في نيويورك و184 في البنتاغون و40 في الرحلة 93. تشمل حصيلة نيويورك من كانوا على الطائرتين وفي مركز التجارة العالمي ومحيطه. وتشمل حصيلة البنتاغون 125 شخصا في المبنى و59 راكبا وفردا من طاقم الرحلة 77. إضافة ضحايا الطائرات مجددا تعني عدهم مرتين. [المصدر · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs) [المصدر · www.pentagonmemorial.org](https://www.pentagonmemorial.org/frequently-asked-questions/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يضم نصب نيويورك 2983 اسما لأنه يكرم أيضا الستة الذين قتلوا في تفجير مركز التجارة العالمي في 26 فبراير 1993. ليس هذا الرقم تعديلا لحصيلة 11 سبتمبر. أما الوفيات اللاحقة المرتبطة بأمراض التعرض لمخاطر الهجمات ففئة أخرى، ولا ينبغي دمجها ضمن الحصيلة دون تفسير. [المصدر · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs) [المصدر · www.911memorial.org](https://www.911memorial.org/visit/memorial/about-memorial) [المصدر · www.cdc.gov](https://www.cdc.gov/WTC/conditions.html)"
+      },
+      {
+        "type": "heading",
+        "text": "الإنقاذ والأدلة والتحقيق"
+      },
+      {
+        "type": "paragraph",
+        "text": "ساعد رجال الإطفاء والشرطة والعاملون الصحيون ومدنيون الناس على النجاة وبحثوا عن ناجين وسط اتصالات متضررة ومعلومات ناقصة وظروف سريعة التبدل. درست لجنة 11 سبتمبر لاحقا تنسيق الطوارئ إلى جانب الاستخبارات وأمن الطيران. الاعتراف بالشجاعة وفحص الإخفاقات المؤسسية مسؤوليتان متكاملتان. [المصدر · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "حدد تحقيق مكتب التحقيقات الفيدرالي الخاطفين وتتبع التخطيط والدعم وصولا إلى القاعدة. وأعاد تقرير اللجنة لعام 2004 بناء المؤامرة ضمن تاريخ التنظيم والتحذيرات السابقة. ينبغي قراءته كسجل تحقيق ذي مهمة محددة، لا دليلا على امتلاك كل وكالة مسبقا صورة كاملة للهجوم. [المصدر · www.fbi.gov](https://www.fbi.gov/history/cases-and-criminals/911-investigation) [المصدر · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تناول التحقيق الهندسي المنفصل للمعهد الوطني للمعايير والتكنولوجيا انهيار مباني مركز التجارة العالمي، بما في ذلك الضرر الإنشائي والحرائق وتسلسل الإخفاقات. يختلف ذلك عن تحديد المسؤولية الجنائية. ويساعد فصل الأسئلة الهندسية والتحقيقية والسياسية على فهم ما يثبته كل تقرير. [المصدر · www.nist.gov](https://www.nist.gov/world-trade-center-investigation)"
+      },
+      {
+        "type": "heading",
+        "text": "تحول في الأمن الدولي"
+      },
+      {
+        "type": "paragraph",
+        "text": "في 18 سبتمبر 2001، أقرت الولايات المتحدة تفويضا باستخدام القوة ضد المسؤولين عن الهجمات ومن آواهم، وفقا لنص القانون. أصبح التشريع القصير محوريا للاستجابة العسكرية والنقاش اللاحق حول صلاحيات السلطة التنفيذية. ولا يصح وصفه بتفويض غير محدود لشن أي حرب على أي خصم. [المصدر · www.govinfo.gov](https://www.govinfo.gov/content/pkg/PLAW-107publ40/pdf/PLAW-107publ40.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أعلن الناتو في 12 سبتمبر أن المادة الخامسة ستنطبق إذا ثبت توجيه الهجوم من الخارج. وفي 2 أكتوبر أكد تحقق هذا الشرط، ففعل بند الدفاع الجماعي للمرة الأولى. يوضح التسلسل كيف اجتمع التضامن الفوري والقرارات الرسمية لتحويل الأزمة إلى نقطة تحول في الأمن الدولي. [المصدر · www.nato.int](https://www.nato.int/en/news-and-events/articles/news/2001/10/02/invocation-of-article-5-confirmed)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أعادت الحملة العسكرية اللاحقة في أفغانستان والتغييرات في السفر الجوي والتعاون في مكافحة الإرهاب تشكيل الحياة اليومية والسياسة الخارجية. امتدت آثارها أبعد من مواقع الهجمات. ويجب فصل مسؤولية المنفذين عن الخيارات الحكومية اللاحقة، بما فيها خيارات ما زالت موضع نقاش قانوني وسياسي. [المصدر · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf) [المصدر · www.govinfo.gov](https://www.govinfo.gov/content/pkg/PLAW-107publ40/pdf/PLAW-107publ40.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "الصحة والحقوق والذاكرة"
+      },
+      {
+        "type": "paragraph",
+        "text": "شهدت المرحلة اللاحقة تهديدات وعنف وتمييزا ضد أشخاص اعتبروا مسلمين أو عربا أو من جنوب آسيا، بمن فيهم سيخ. عملت وزارة العدل الأمريكية على مواجهة هذه الاعتداءات. تقع المسؤولية على المنفذين وشبكتهم، لا على دين أو جماعة عرقية، ولا يمثل اللوم الجماعي تاريخا دقيقا أو استجابة مشروعة للإرهاب. [المصدر · www.justice.gov](https://www.justice.gov/crt/combating-post-911-discriminatory-backlash)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لم تنته الكارثة بالنسبة إلى أفراد الاستجابة والناجين بانتهاء أعمال البحث. يراقب برنامج صحة مركز التجارة العالمي حالات معتمدة ويعالجها، ومنها اضطرابات مجرى التنفس وبعض السرطانات وحالات الصحة النفسية. يعتمد الاعتماد على معايير البرنامج والتعرض والتشخيص الفرديين، ولا يعني إدراج مرض أن كل من تعرض أصيب به. [المصدر · www.cdc.gov](https://www.cdc.gov/WTC/conditions.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تحفظ النصب والأغراض الشخصية والشهادات والسجلات الرسمية أنواعا مختلفة من الأدلة. قد يضيء غرض حياة شخص، ويثبت سجل رحلة تسلسلا زمنيا، وتقيم لجنة عامة أداء المؤسسات. تتكامل هذه المصادر دون أن يحل أحدها محل الآخر، لتقديم تاريخ أوسع من الصور الأشهر. [المصدر · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [المصدر · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "غيرت هجمات 11 سبتمبر مؤسسات الأمن والعلاقات الدولية، لكن تاريخها يبدأ بأناس سلب مستقبلهم. الدقة في الأسماء والأعداد والأماكن والأدلة جزء من تكريمهم، وكذلك إفساح المجال لتجارب الناجين والأسر دون تحويل خساراتهم إلى مشهد استعراضي."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.911memorial.org",
+        "url": "https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top"
+      },
+      {
+        "label": "المصدر · 911memorial.org",
+        "url": "https://911memorial.org/digital-learning-experience-faqs"
+      },
+      {
+        "label": "المصدر · www.nps.gov",
+        "url": "https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm"
+      },
+      {
+        "label": "المصدر · www.fbi.gov",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/911-investigation"
+      },
+      {
+        "label": "المصدر · www.911commission.gov",
+        "url": "https://www.911commission.gov/report/911Report.pdf"
+      },
+      {
+        "label": "المصدر · www.nist.gov",
+        "url": "https://www.nist.gov/world-trade-center-investigation"
+      },
+      {
+        "label": "المصدر · www.nato.int",
+        "url": "https://www.nato.int/en/news-and-events/articles/news/2001/10/02/invocation-of-article-5-confirmed"
+      },
+      {
+        "label": "المصدر · www.govinfo.gov",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ40/pdf/PLAW-107publ40.pdf"
+      },
+      {
+        "label": "المصدر · www.cdc.gov",
+        "url": "https://www.cdc.gov/WTC/conditions.html"
+      },
+      {
+        "label": "المصدر · www.justice.gov",
+        "url": "https://www.justice.gov/crt/combating-post-911-discriminatory-backlash"
+      },
+      {
+        "label": "المصدر · www.pentagonmemorial.org",
+        "url": "https://www.pentagonmemorial.org/frequently-asked-questions/"
+      },
+      {
+        "label": "المصدر · www.911memorial.org",
+        "url": "https://www.911memorial.org/visit/memorial/about-memorial"
+      }
+    ],
+    "faq": [
+      {
+        "question": "كم شخصا قتل في هجمات 11 سبتمبر؟",
+        "answer": "يحصي المتحف والنصب التذكاري 2977 ضحية باستثناء الخاطفين الـ19: 2753 في نيويورك و184 في البنتاغون و40 على متن الرحلة 93."
+      },
+      {
+        "question": "لماذا يضم نصب نيويورك 2983 اسما؟",
+        "answer": "يكرم 2977 ضحية لهجمات 11 سبتمبر 2001 والستة الذين قتلوا في تفجير مركز التجارة العالمي في 26 فبراير 1993."
+      },
+      {
+        "question": "أين سقطت الرحلة 93؟",
+        "answer": "قرب شانكسفيل في مقاطعة سومرست بولاية بنسلفانيا بعد مقاومة الركاب والطاقم للخاطفين، ولم تبلغ هدفها المقصود في واشنطن."
+      },
+      {
+        "question": "هل يشمل رقم 2977 الوفيات اللاحقة بسبب الأمراض؟",
+        "answer": "لا. حصيلة ضحايا الهجمات والوفيات اللاحقة المرتبطة بالتعرض لمخاطر 11 سبتمبر مقياسان مختلفان ينبغي عرضهما منفصلين."
+      }
+    ],
+    "readingTimeMinutes": 6
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/september-11-2001-attacks-victims-global-consequences/",
+    "path": "/es/articles/september-11-2001-attacks-victims-global-consequences/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "11 de septiembre de 2001: los atentados, las víctimas y sus consecuencias mundiales",
+    "seoTitle": "11 de septiembre de 2001: hechos, víctimas y consecuencias",
+    "seoTitleAbsolute": true,
+    "description": "Historia documentada del 11 de septiembre: cuatro aviones secuestrados, 2.977 víctimas, rescates e investigaciones y efectos en seguridad, salud y derechos civiles.",
+    "excerpt": "Historia documentada del 11 de septiembre: cuatro aviones secuestrados, 2.977 víctimas, rescates e investigaciones y efectos en seguridad, salud y derechos civiles.",
+    "headlineHighlights": {
+      "red": "11 de septiembre de 2001",
+      "gold": "consecuencias mundiales"
+    },
+    "keywords": [
+      "11 de septiembre de 2001",
+      "consecuencias mundiales"
+    ],
+    "searchIntent": "Historia documentada del 11 de septiembre: cuatro aviones secuestrados, 2.977 víctimas, rescates e investigaciones y efectos en seguridad, salud y derechos civiles.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/september-11-2001-attacks-victims-global-consequences.jpg",
+      "alt": "Ilustración histórica con IA de testigos y un bombero imaginados ante el World Trade Center",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La mañana del 11 de septiembre de 2001, viajeros subían a aviones y empleados llegaban a sus oficinas para una jornada habitual. Diecinueve terroristas de Al Qaeda secuestraron cuatro aeronaves de pasajeros y las convirtieron en armas. Los atentados coordinados mataron a 2.977 personas, excluidos los secuestradores, en Nueva York, el Pentágono y el vuelo 93 en Pensilvania. [Fuente · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Fuente · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fue un punto decisivo de la historia contemporánea, pero las imágenes conocidas pueden ocultar las vidas individuales: pasajeros, tripulantes, empleados, visitantes y personal de emergencia. Contarlo exige mantener esas vidas presentes y distinguir los hechos de las investigaciones, decisiones políticas y enfermedades posteriores."
+      },
+      {
+        "type": "heading",
+        "text": "Datos esenciales y secuencia de la mañana"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los objetivos alcanzados fueron el World Trade Center, en el sur de Manhattan, y el Pentágono, en Arlington, Virginia. El cuarto avión no llegó a Washington. La cronología utiliza siempre el horario de verano del este estadounidense, evitando mezclar husos horarios o alterar el orden de impactos y derrumbes. [Fuente · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_694]]",
+        "caption": "11 de septiembre: hechos principales, horario de verano del este de Estados Unidos",
+        "headings": [
+          "Hora",
+          "Hecho"
+        ],
+        "rows": [
+          [
+            "8:46",
+            "El vuelo American Airlines 11 impacta en la Torre Norte"
+          ],
+          [
+            "9:03",
+            "El vuelo United Airlines 175 impacta en la Torre Sur"
+          ],
+          [
+            "9:37",
+            "El vuelo American Airlines 77 impacta en el Pentágono, en Arlington"
+          ],
+          [
+            "9:59",
+            "Se derrumba la Torre Sur"
+          ],
+          [
+            "10:03",
+            "El vuelo United Airlines 93 cae cerca de Shanksville, Pensilvania"
+          ],
+          [
+            "10:28",
+            "Se derrumba la Torre Norte"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "El vuelo American Airlines 11 golpeó primero la Torre Norte; después, el United Airlines 175 alcanzó la Torre Sur. El American Airlines 77 impactó en el Pentágono. Aunque recibió el impacto más tarde, la Torre Sur cayó antes que la Norte. La secuencia ayuda a comprender los tiempos de evacuación y respuesta. [Fuente · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
+      },
+      {
+        "type": "subheading",
+        "text": "El vuelo 93 y la resistencia a bordo"
+      },
+      {
+        "type": "paragraph",
+        "text": "En el vuelo United Airlines 93, pasajeros y tripulantes conocieron los otros ataques mediante llamadas telefónicas y se resistieron a los secuestradores. La aeronave cayó cerca de Shanksville, en el condado de Somerset, Pensilvania, hacia las 10:03. Murieron 40 pasajeros y tripulantes. La evidencia acredita su resistencia, sin justificar diálogos inventados ni afirmar que recuperaron definitivamente la cabina. [Fuente · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Fuente · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
+      },
+      {
+        "type": "heading",
+        "text": "Contar a las víctimas con precisión"
+      },
+      {
+        "type": "paragraph",
+        "text": "El balance del Memorial y Museo reúne 2.753 víctimas en Nueva York, 184 en el Pentágono y 40 en el vuelo 93. Nueva York incluye a quienes viajaban en los dos aviones y a las personas en el World Trade Center y sus alrededores. El Pentágono suma 125 personas del edificio y 59 pasajeros y tripulantes del vuelo 77. Añadir otra vez a los ocupantes de los aviones duplicaría víctimas. [Fuente · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs) [Fuente · www.pentagonmemorial.org](https://www.pentagonmemorial.org/frequently-asked-questions/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los 2.983 nombres del memorial neoyorquino incluyen también a las seis personas muertas en el atentado del World Trade Center del 26 de febrero de 1993. Ese total conmemorativo no modifica el balance de 2001. Las muertes posteriores relacionadas con enfermedades por exposición constituyen otra categoría que no debe mezclarse sin explicación. [Fuente · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs) [Fuente · www.911memorial.org](https://www.911memorial.org/visit/memorial/about-memorial) [Fuente · www.cdc.gov](https://www.cdc.gov/WTC/conditions.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Rescate, pruebas e investigación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bomberos, policías, personal sanitario y civiles ayudaron a evacuar y buscar supervivientes entre comunicaciones dañadas, incertidumbre y condiciones cambiantes. La Comisión del 11-S examinó después la coordinación de emergencias, la inteligencia y la seguridad aérea. Reconocer el valor y estudiar los fallos institucionales son responsabilidades compatibles. [Fuente · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El FBI identificó a los secuestradores y rastreó hasta Al Qaeda la planificación y el apoyo a la operación. El informe de 2004 reconstruyó el complot dentro de la historia de la organización y las alertas previas. Es una investigación con un mandato concreto, no prueba de que todos los organismos conocieran de antemano el plan completo. [Fuente · www.fbi.gov](https://www.fbi.gov/history/cases-and-criminals/911-investigation) [Fuente · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La investigación técnica independiente del NIST estudió los derrumbes del World Trade Center, incluidos daños estructurales, incendios y secuencias de fallo. Su objetivo era distinto de atribuir responsabilidad penal. Separar preguntas forenses, de ingeniería y de política aclara lo que demuestra cada informe. [Fuente · www.nist.gov](https://www.nist.gov/world-trade-center-investigation)"
+      },
+      {
+        "type": "heading",
+        "text": "Un giro en la seguridad internacional"
+      },
+      {
+        "type": "paragraph",
+        "text": "El 18 de septiembre de 2001, Estados Unidos promulgó una autorización para usar la fuerza contra los responsables de los atentados y quienes los ampararon, conforme al texto legal. Esa breve norma fue central para la respuesta militar y los debates sobre el poder ejecutivo. No equivalía a una autorización ilimitada para cualquier guerra contra cualquier adversario. [Fuente · www.govinfo.gov](https://www.govinfo.gov/content/pkg/PLAW-107publ40/pdf/PLAW-107publ40.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La OTAN declaró el 12 de septiembre que aplicaría el artículo 5 si el ataque se había dirigido desde el extranjero. El 2 de octubre confirmó que se cumplía esa condición. La cláusula de defensa colectiva se invocó por primera vez. La secuencia muestra cómo la solidaridad inmediata y las decisiones formales internacionalizaron la respuesta. [Fuente · www.nato.int](https://www.nato.int/en/news-and-events/articles/news/2001/10/02/invocation-of-article-5-confirmed)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La posterior campaña militar en Afganistán, los cambios en el transporte aéreo y la cooperación antiterrorista transformaron la vida cotidiana y la política exterior. Sus efectos superaron los lugares atacados. El juicio histórico debe distinguir la responsabilidad de los autores de las decisiones posteriores de los gobiernos, algunas todavía discutidas jurídica y políticamente. [Fuente · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf) [Fuente · www.govinfo.gov](https://www.govinfo.gov/content/pkg/PLAW-107publ40/pdf/PLAW-107publ40.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Salud, derechos y memoria"
+      },
+      {
+        "type": "paragraph",
+        "text": "También hubo amenazas, violencia y discriminación contra personas percibidas como musulmanas, árabes o del sur de Asia, incluidos sijs. El Departamento de Justicia estadounidense desarrolló acciones contra esas represalias. La responsabilidad corresponde a los atacantes y su red, no a una religión o una comunidad étnica. [Fuente · www.justice.gov](https://www.justice.gov/crt/combating-post-911-discriminatory-backlash)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para los equipos de respuesta y los supervivientes, la catástrofe no terminó con las operaciones de recuperación. El programa sanitario del World Trade Center vigila y trata afecciones certificadas, entre ellas trastornos respiratorios, ciertos cánceres y problemas de salud mental. La certificación sigue criterios y evaluaciones individuales; no todas las personas expuestas desarrollaron esas enfermedades. [Fuente · www.cdc.gov](https://www.cdc.gov/WTC/conditions.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los memoriales, objetos personales, testimonios y registros oficiales conservan pruebas diferentes. Un objeto ilumina una vida; un registro de vuelo fija una secuencia; una investigación pública evalúa instituciones. Esas fuentes se complementan sin sustituirse y permiten ir más allá de las imágenes más reconocibles. [Fuente · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Fuente · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El 11 de septiembre cambió instituciones de seguridad y relaciones internacionales, pero su historia comienza con personas a quienes se arrebató el futuro. La precisión en nombres, cifras, lugares y pruebas forma parte de recordarlas, al igual que escuchar a supervivientes y familias sin convertir su pérdida en espectáculo."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.911memorial.org",
+        "url": "https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top"
+      },
+      {
+        "label": "Fuente · 911memorial.org",
+        "url": "https://911memorial.org/digital-learning-experience-faqs"
+      },
+      {
+        "label": "Fuente · www.nps.gov",
+        "url": "https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm"
+      },
+      {
+        "label": "Fuente · www.fbi.gov",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/911-investigation"
+      },
+      {
+        "label": "Fuente · www.911commission.gov",
+        "url": "https://www.911commission.gov/report/911Report.pdf"
+      },
+      {
+        "label": "Fuente · www.nist.gov",
+        "url": "https://www.nist.gov/world-trade-center-investigation"
+      },
+      {
+        "label": "Fuente · www.nato.int",
+        "url": "https://www.nato.int/en/news-and-events/articles/news/2001/10/02/invocation-of-article-5-confirmed"
+      },
+      {
+        "label": "Fuente · www.govinfo.gov",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ40/pdf/PLAW-107publ40.pdf"
+      },
+      {
+        "label": "Fuente · www.cdc.gov",
+        "url": "https://www.cdc.gov/WTC/conditions.html"
+      },
+      {
+        "label": "Fuente · www.justice.gov",
+        "url": "https://www.justice.gov/crt/combating-post-911-discriminatory-backlash"
+      },
+      {
+        "label": "Fuente · www.pentagonmemorial.org",
+        "url": "https://www.pentagonmemorial.org/frequently-asked-questions/"
+      },
+      {
+        "label": "Fuente · www.911memorial.org",
+        "url": "https://www.911memorial.org/visit/memorial/about-memorial"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuántas personas murieron en los atentados?",
+        "answer": "El Memorial y Museo contabiliza 2.977 víctimas, excluidos los 19 secuestradores: 2.753 en Nueva York, 184 en el Pentágono y 40 a bordo del vuelo 93."
+      },
+      {
+        "question": "¿Por qué hay 2.983 nombres en el memorial de Nueva York?",
+        "answer": "Se recuerda a las 2.977 víctimas del 11 de septiembre de 2001 y a las seis personas muertas en el atentado del World Trade Center del 26 de febrero de 1993."
+      },
+      {
+        "question": "¿Dónde cayó el vuelo 93?",
+        "answer": "Cerca de Shanksville, en el condado de Somerset, Pensilvania, tras la resistencia de pasajeros y tripulantes. No alcanzó su objetivo previsto en Washington."
+      },
+      {
+        "question": "¿Las 2.977 víctimas incluyen muertes posteriores por enfermedades?",
+        "answer": "No. El balance de los atentados y las muertes posteriores relacionadas con las exposiciones del 11 de septiembre son medidas diferentes y deben presentarse por separado."
+      }
+    ],
+    "readingTimeMinutes": 6
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/september-11-2001-attacks-victims-global-consequences/",
+    "path": "/fr/articles/september-11-2001-attacks-victims-global-consequences/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "11 septembre 2001 : les attentats, les victimes et leurs conséquences mondiales",
+    "seoTitle": "11 septembre 2001 : faits, victimes et conséquences",
+    "seoTitleAbsolute": true,
+    "description": "Une histoire sourcée du 11 septembre : quatre avions détournés, 2 977 victimes, secours, enquêtes et effets durables sur la sécurité, la santé et les libertés.",
+    "excerpt": "Une histoire sourcée du 11 septembre : quatre avions détournés, 2 977 victimes, secours, enquêtes et effets durables sur la sécurité, la santé et les libertés.",
+    "headlineHighlights": {
+      "red": "11 septembre 2001",
+      "gold": "conséquences mondiales"
+    },
+    "keywords": [
+      "11 septembre 2001",
+      "conséquences mondiales"
+    ],
+    "searchIntent": "Une histoire sourcée du 11 septembre : quatre avions détournés, 2 977 victimes, secours, enquêtes et effets durables sur la sécurité, la santé et les libertés.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/september-11-2001-attacks-victims-global-consequences.jpg",
+      "alt": "Illustration historique par IA de témoins et d’un pompier imaginés face au World Trade Center",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le matin du 11 septembre 2001, des voyageurs prennent l’avion, des employés rejoignent leur bureau et la journée de travail commence. Dix-neuf terroristes d’Al-Qaïda détournent quatre avions de ligne. Ces attentats coordonnés tuent 2 977 personnes, sans compter les auteurs, à New York, au Pentagone et à bord du vol 93 en Pennsylvanie. [Source · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Source · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’événement marque l’histoire contemporaine, mais les images familières peuvent masquer les vies individuelles : passagers, équipages, employés, visiteurs et secouristes. En raconter l’histoire impose de garder ces personnes au premier plan et de distinguer les attentats des enquêtes, décisions politiques et maladies qui leur succèdent."
+      },
+      {
+        "type": "heading",
+        "text": "Repères et déroulement de la matinée"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les cibles atteintes sont le World Trade Center, dans le sud de Manhattan, et le Pentagone, à Arlington en Virginie. Le quatrième avion n’atteint pas Washington. La chronologie utilise uniquement l’heure d’été de la côte Est américaine pour éviter les confusions de fuseaux ou d’ordre entre impacts et effondrements. [Source · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_694]]",
+        "caption": "11 septembre : principaux événements, heure d’été de la côte Est américaine",
+        "headings": [
+          "Heure",
+          "Événement"
+        ],
+        "rows": [
+          [
+            "8 h 46",
+            "Le vol American Airlines 11 frappe la tour Nord"
+          ],
+          [
+            "9 h 03",
+            "Le vol United Airlines 175 frappe la tour Sud"
+          ],
+          [
+            "9 h 37",
+            "Le vol American Airlines 77 frappe le Pentagone à Arlington"
+          ],
+          [
+            "9 h 59",
+            "La tour Sud s’effondre"
+          ],
+          [
+            "10 h 03",
+            "Le vol United Airlines 93 s’écrase près de Shanksville en Pennsylvanie"
+          ],
+          [
+            "10 h 28",
+            "La tour Nord s’effondre"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Le vol American Airlines 11 frappe d’abord la tour Nord, puis le vol United Airlines 175 la tour Sud. Le vol American Airlines 77 touche le Pentagone. Frappée après sa voisine, la tour Sud s’effondre pourtant en premier. Cet ordre permet de comprendre le temps dont disposent occupants et secours. [Source · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
+      },
+      {
+        "type": "subheading",
+        "text": "Le vol 93 et la résistance à bord"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dans le vol United Airlines 93, des appels téléphoniques informent passagers et équipage des autres attentats. Ils résistent aux pirates de l’air. L’avion s’écrase vers 10 h 03 près de Shanksville, dans le comté de Somerset, en Pennsylvanie, tuant 40 passagers et membres d’équipage. Les sources établissent leur résistance, sans autoriser des dialogues inventés ni la certitude d’une reprise du cockpit. [Source · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Source · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
+      },
+      {
+        "type": "heading",
+        "text": "Compter les victimes avec précision"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le bilan du Mémorial et Musée comprend 2 753 victimes à New York, 184 au Pentagone et 40 dans le vol 93. Celui de New York inclut les deux avions et les personnes présentes dans le World Trade Center ou ses environs. Au Pentagone, il réunit 125 personnes dans le bâtiment et 59 passagers et membres d’équipage du vol 77. Ajouter encore les avions créerait un double compte. [Source · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs) [Source · www.pentagonmemorial.org](https://www.pentagonmemorial.org/frequently-asked-questions/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les 2 983 noms inscrits au mémorial de New York comprennent aussi les six morts de l’attentat du World Trade Center du 26 février 1993. Ce total commémoratif ne révise donc pas le bilan de 2001. Les décès ultérieurs associés aux maladies liées aux expositions relèvent encore d’une autre catégorie. [Source · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs) [Source · www.911memorial.org](https://www.911memorial.org/visit/memorial/about-memorial) [Source · www.cdc.gov](https://www.cdc.gov/WTC/conditions.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Secours, preuves et enquêtes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pompiers, policiers, soignants et civils contribuent aux évacuations et cherchent des survivants, dans l’incertitude et avec des communications perturbées. La commission du 11 septembre étudie ensuite la coordination des secours, le renseignement et la sécurité aérienne. Reconnaître le courage et analyser les défaillances institutionnelles sont deux devoirs compatibles. [Source · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’enquête du FBI identifie les pirates de l’air et rattache la préparation et le soutien de l’opération à Al-Qaïda. Le rapport de 2004 replace le complot dans l’histoire du réseau et des alertes antérieures. C’est un travail d’enquête au mandat défini, pas la preuve que chaque service disposait à l’avance d’une vision complète de l’attentat. [Source · www.fbi.gov](https://www.fbi.gov/history/cases-and-criminals/911-investigation) [Source · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’enquête technique distincte du NIST étudie les effondrements du World Trade Center, notamment les dommages structurels, les incendies et la succession des défaillances. Sa fonction diffère de l’attribution de la responsabilité pénale. Séparer les questions judiciaires, techniques et politiques permet de mieux comprendre ce que chaque enquête établit. [Source · www.nist.gov](https://www.nist.gov/world-trade-center-investigation)"
+      },
+      {
+        "type": "heading",
+        "text": "Un tournant pour la sécurité internationale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le 18 septembre 2001, les États-Unis adoptent une autorisation de recours à la force contre les responsables des attentats et ceux qui les abritent, selon les termes de la loi. Ce texte bref devient central dans la réponse militaire et les débats sur les pouvoirs de l’exécutif. Il ne constitue pas une autorisation illimitée de combattre n’importe quel adversaire. [Source · www.govinfo.gov](https://www.govinfo.gov/content/pkg/PLAW-107publ40/pdf/PLAW-107publ40.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le 12 septembre, l’OTAN déclare que l’article 5 s’appliquera si l’attaque a été dirigée depuis l’étranger. Le 2 octobre, elle confirme que cette condition est remplie. La clause de défense collective est invoquée pour la première fois. La succession de ces décisions montre comment solidarité immédiate et procédures officielles donnent une dimension internationale à la crise. [Source · www.nato.int](https://www.nato.int/en/news-and-events/articles/news/2001/10/02/invocation-of-article-5-confirmed)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La campagne militaire qui suit en Afghanistan, les changements dans le transport aérien et la coopération antiterroriste transforment politique étrangère et vie quotidienne. Leurs effets dépassent les lieux frappés. L’analyse historique doit distinguer la responsabilité des auteurs des décisions prises ensuite par les gouvernements, dont certaines restent débattues sur les plans juridique et politique. [Source · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf) [Source · www.govinfo.gov](https://www.govinfo.gov/content/pkg/PLAW-107publ40/pdf/PLAW-107publ40.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Santé, droits et mémoire"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les suites comprennent aussi menaces, violences et discriminations visant des personnes perçues comme musulmanes, arabes ou sud-asiatiques, y compris des sikhs. Le ministère américain de la Justice mène des actions contre ces représailles. La responsabilité appartient aux auteurs et à leur réseau, pas à une religion ou à une communauté. [Source · www.justice.gov](https://www.justice.gov/crt/combating-post-911-discriminatory-backlash)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour les intervenants et survivants, la catastrophe ne s’achève pas avec les opérations de recherche. Le programme de santé du World Trade Center suit et traite des affections certifiées, dont des troubles respiratoires, certains cancers et des troubles psychiques. La certification repose sur des critères et un dossier individuel ; toutes les personnes exposées ne développent pas ces maladies. [Source · www.cdc.gov](https://www.cdc.gov/WTC/conditions.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mémoriaux, objets personnels, témoignages et archives officielles conservent des preuves de nature différente. Un objet éclaire une vie, un relevé de vol établit une séquence et une enquête publique évalue des institutions. Ces sources se complètent sans se remplacer et permettent de dépasser les seules images les plus connues. [Source · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Source · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le 11 septembre transforme les institutions de sécurité et les relations internationales, mais son histoire commence par des personnes privées d’avenir. La précision des noms, chiffres, lieux et preuves participe à leur hommage. Écouter survivants et familles en fait aussi partie, sans transformer leurs pertes en spectacle."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.911memorial.org",
+        "url": "https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top"
+      },
+      {
+        "label": "Source · 911memorial.org",
+        "url": "https://911memorial.org/digital-learning-experience-faqs"
+      },
+      {
+        "label": "Source · www.nps.gov",
+        "url": "https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm"
+      },
+      {
+        "label": "Source · www.fbi.gov",
+        "url": "https://www.fbi.gov/history/cases-and-criminals/911-investigation"
+      },
+      {
+        "label": "Source · www.911commission.gov",
+        "url": "https://www.911commission.gov/report/911Report.pdf"
+      },
+      {
+        "label": "Source · www.nist.gov",
+        "url": "https://www.nist.gov/world-trade-center-investigation"
+      },
+      {
+        "label": "Source · www.nato.int",
+        "url": "https://www.nato.int/en/news-and-events/articles/news/2001/10/02/invocation-of-article-5-confirmed"
+      },
+      {
+        "label": "Source · www.govinfo.gov",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-107publ40/pdf/PLAW-107publ40.pdf"
+      },
+      {
+        "label": "Source · www.cdc.gov",
+        "url": "https://www.cdc.gov/WTC/conditions.html"
+      },
+      {
+        "label": "Source · www.justice.gov",
+        "url": "https://www.justice.gov/crt/combating-post-911-discriminatory-backlash"
+      },
+      {
+        "label": "Source · www.pentagonmemorial.org",
+        "url": "https://www.pentagonmemorial.org/frequently-asked-questions/"
+      },
+      {
+        "label": "Source · www.911memorial.org",
+        "url": "https://www.911memorial.org/visit/memorial/about-memorial"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Combien de personnes sont mortes dans les attentats ?",
+        "answer": "Le Mémorial et Musée dénombre 2 977 victimes, hors des 19 pirates de l’air : 2 753 à New York, 184 au Pentagone et 40 à bord du vol 93."
+      },
+      {
+        "question": "Pourquoi le mémorial de New York porte-t-il 2 983 noms ?",
+        "answer": "Il honore les 2 977 victimes du 11 septembre 2001 et les six personnes tuées dans l’attentat du World Trade Center du 26 février 1993."
+      },
+      {
+        "question": "Où le vol 93 s’est-il écrasé ?",
+        "answer": "Près de Shanksville, dans le comté de Somerset en Pennsylvanie, après la résistance des passagers et de l’équipage. Il n’a pas atteint sa cible à Washington."
+      },
+      {
+        "question": "Le bilan de 2 977 comprend-il les décès ultérieurs liés aux maladies ?",
+        "answer": "Non. Le bilan des attentats et les décès ultérieurs associés aux expositions du 11 septembre constituent des mesures distinctes."
+      }
+    ],
+    "readingTimeMinutes": 7
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/serena-williams-starfire-ventures-200-million-fund-target/",
     "path": "/ar/articles/serena-williams-starfire-ventures-200-million-fund-target/",
     "kind": "article",
@@ -527917,6 +530653,672 @@
       }
     ],
     "faq": []
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/suleiman-magnificent-ottoman-power-law-culture/",
+    "path": "/ar/articles/suleiman-magnificent-ottoman-power-law-culture/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "سليمان القانوني: ذروة عثمانية في القوة والثقافة",
+    "seoTitle": "سليمان القانوني: الحكم والقانون والثقافة العثمانية",
+    "seoTitleAbsolute": true,
+    "description": "حكم سليمان من 1520 إلى 1566: الفتوحات والقانون وعمارة سنان ودور خرم، مع التمييز بين الإنجاز التاريخي والصورة المثالية للعصر الذهبي.",
+    "excerpt": "حكم سليمان من 1520 إلى 1566: الفتوحات والقانون وعمارة سنان ودور خرم، مع التمييز بين الإنجاز التاريخي والصورة المثالية للعصر الذهبي.",
+    "headlineHighlights": {
+      "red": "سليمان القانوني",
+      "gold": "القوة والثقافة"
+    },
+    "keywords": [
+      "سليمان القانوني",
+      "القوة والثقافة"
+    ],
+    "searchIntent": "حكم سليمان من 1520 إلى 1566: الفتوحات والقانون وعمارة سنان ودور خرم، مع التمييز بين الإنجاز التاريخي والصورة المثالية للعصر الذهبي.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/suleiman-magnificent-ottoman-power-law-culture.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لسليمان متخيلا أمام أفق إسطنبول",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "حكم سليمان الأول الدولة العثمانية بين 1520 و1566، جامعا التوسع العسكري والتنظيم القانوني والرعاية الفنية. عرف أوروبيا بالعظيم أو المهيب وبالقانوني في التقليد العثماني. وصار عهده مرجعا للعظمة الإمبراطورية، دون أن يمحو ذلك إخفاقات الحملات أو الإكراه أو عمل من أسندوا الدولة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i) [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يكشف الأفق العمراني جانبا من المشروع. فالجامع الكبير مؤسسة للتعلم والإطعام والذاكرة الأسرية أيضا. جسدت الجيوش القوة عبر الحدود وحول الموظفون الموارد إلى إدارة والبناؤون الثروة إلى عمارة عامة. وتكمن أهميته في تفاعل هذه الأنظمة لا في الغزو وحده."
+      },
+      {
+        "type": "heading",
+        "text": "محطات حكم استمر 46 عاما"
+      },
+      {
+        "type": "paragraph",
+        "text": "يشمل التسلسل الإخفاقات والتسويات إلى جانب الانتصارات، ويفصل وفاته عن روايات لاحقة تختزل التاريخ العثماني في انحدار متصل بعدها. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_690]]",
+        "caption": "حكم سليمان: التوسع والدبلوماسية والرعاية",
+        "headings": [
+          "التاريخ",
+          "الحدث"
+        ],
+        "rows": [
+          [
+            "1520",
+            "خلافة سليم الأول"
+          ],
+          [
+            "1521–1522",
+            "الاستيلاء على بلغراد ورودس"
+          ],
+          [
+            "1526",
+            "الانتصار العثماني في موهاكس"
+          ],
+          [
+            "1529",
+            "فشل حصار فيينا"
+          ],
+          [
+            "1534",
+            "دخول بغداد"
+          ],
+          [
+            "1538",
+            "الانتصار البحري في بروزة"
+          ],
+          [
+            "1555",
+            "صلح أماسيا مع الصفويين"
+          ],
+          [
+            "1557",
+            "افتتاح جامع السليمانية مع استمرار العمل ببعض المباني"
+          ],
+          [
+            "سبتمبر 1566",
+            "الوفاة أثناء حصار سيكتوار"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "ميراث يمتد عبر قارات"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولد في طرابزون نحو 1494، وهو ابن سليم الأول، وتولى إدارة إقليم قبل العرش. لم يؤسس الدولة العثمانية. فقد غيرت انتصارات أبيه في الشام ومصر مواردها ومكانتها في العالم الإسلامي. ورث بنية إمبراطورية متوسعة لا مسرحا خاليا. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "paragraph",
+        "text": "سقطت بلغراد في 1521 ورودس في 1522. وغير الانتصار على الجيش المجري في موهاكس عام 1526 سياسة أوروبا الوسطى دون حسم كل دعاوى الحكم في المجر فورا. أنتج التنافس والحملات المتعاقبة جغرافيا متنازعا عليها، لا نقلا بسيطا لدولة حديثة بكاملها. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "subheading",
+        "text": "حدود القوة برا وبحرا"
+      },
+      {
+        "type": "paragraph",
+        "text": "يظهر فشل حصار فيينا عام 1529 قيود الحملات البعيدة عن الإمداد. وعزز انتصار خير الدين بربروسا في بروزة سنة 1538 النفوذ البحري دون إخضاع المتوسط كله. وينتمي فشل مالطة عام 1565 إلى السجل أيضا. فاللقب لا يعني نجاح كل حملة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "paragraph",
+        "text": "دخلت بغداد عام 1534 خلال الحرب مع الصفويين. ويبين صلح أماسيا سنة 1555 دور الدبلوماسية في تشكيل الدولة. فرض تعدد الجبهات اختيارات في المال والجنود والوقت، وقد تكون التسوية وسيلة لتثبيت القوة لا اعترافا بانتهاء الطموح. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا عرف بالقانوني؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "جمع الحكم بين الفقه الإسلامي والقواعد السلطانية في الضرائب والأرض والعقوبات والإدارة. يعكس ارتباط سليمان بالقانون تنظيم إطار موروث وتطويره، لا إنشاء دستور علماني حديث أو عمل شخص واحد. حول الموظفون والفقهاء السلطة إلى قواعد للأقاليم المتنوعة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/ebussuud-efendi)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يجسد دور شيخ الإسلام أبي السعود أفندي أهمية الخبرة العلمية للحكم. أمكن للتنظيم القانوني زيادة قابلية توقع الضرائب والإدارة مع بقاء التراتب بين الحاكم والرعية. ولا يلغي وصف العصر بالذهبي تفاوت المكانة أو الأساس القسري للقوة الإمبراطورية. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/ebussuud-efendi)"
+      },
+      {
+        "type": "heading",
+        "text": "سنان والورش وبناء العاصمة"
+      },
+      {
+        "type": "paragraph",
+        "text": "يجسد مجمع السليمانية العهد ماديا. صممه سنان وافتتح الجامع عام 1557 بعد بدء البناء في 1550، مع استمرار بعض الأعمال لاحقا. ربطت مرافق التعليم والطب والإحسان العبادة بالحياة الحضرية. أهميته مؤسسية بقدر ما هي بصرية. [المصدر · www.archnet.org](https://www.archnet.org/sites/2024)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أسندت الورش والمنسوجات والخزف والخط وتصوير المخطوطات لغة بصرية إمبراطورية. تبين مجموعات المتروبوليتان تنوع المواد والمهارات. كان السلطان راعيا مهما لكن الحرفيين والإداريين حققوا الرعاية عمليا. واختزاله صانعا وحيدا لحضارة يمحو إسهامهم. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566) [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-ottomans-before-1600)"
+      },
+      {
+        "type": "heading",
+        "text": "خرم والخلافة وثمن السلطة الأسرية"
+      },
+      {
+        "type": "paragraph",
+        "text": "كانت خرم سلطانة زوجة ذات نفوذ سياسي وراعية لمؤسسات خيرية. لا تفسر مكانتها القصص الرومانسية أو حبكات المسلسلات وحدها. فالبيت الحاكم جزء من الحكومة، تربط زيجاته ورعايته وخلافته العلاقات الخاصة بالسلطة العامة. ويجب فصل الأفعال الموثقة عن الدوافع المتخيلة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hurrem-sultan)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تكشف إعدامات الوزير إبراهيم باشا في 1536 وابن السلطان مصطفى في 1553 العنف داخل النظام الأسري. وهي تناقض صورة حكمة وانسجام متصلين. كانت الخلافة صراعا على بقاء الأسرة واتجاه حكمها، بآثار تجاوزت القصر إلى الجند والموظفين والسكان. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "heading",
+        "text": "الوفاة في سيكتوار ومعنى الذروة"
+      },
+      {
+        "type": "paragraph",
+        "text": "توفي خلال حصار سيكتوار في سبتمبر 1566 قبل سقوط القلعة. يؤرخ مدخل TDV وفاته بليلة 6–7 سبتمبر ويشرح إخفاءها أثناء تأمين الانتقال. خلفه سليم الثاني وأصبحت نهاية الحكم الطويل نقطة مركزية في الذاكرة الإمبراطورية. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يمكن وصف العهد بذروة سياسية وثقافية، لكن لا باعتباره حدا نهائيا للحدود أو مؤسسات كاملة أو بداية تلقائية للانحدار. يجمع إرثه القوة العسكرية والتنسيق القانوني والإنتاج الفني الاستثنائي بالعلاقات الإنسانية غير المتكافئة التي أتاحت تلك الإنجازات."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/suleyman-i"
+      },
+      {
+        "label": "المصدر · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566"
+      },
+      {
+        "label": "المصدر · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-ottomans-before-1600"
+      },
+      {
+        "label": "المصدر · www.archnet.org",
+        "url": "https://www.archnet.org/sites/2024"
+      },
+      {
+        "label": "المصدر · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/hurrem-sultan"
+      },
+      {
+        "label": "المصدر · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/ebussuud-efendi"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/356/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "متى حكم سليمان؟",
+        "answer": "من 1520 إلى 1566 بعد سليم الأول وقبل سليم الثاني."
+      },
+      {
+        "question": "لماذا لقب بالقانوني؟",
+        "answer": "ارتبط عهده بتنظيم القواعد السلطانية والضرائب والإدارة إلى جانب الفقه الإسلامي، لكنه لم يخترع النظام القانوني العثماني."
+      },
+      {
+        "question": "هل فتح فيينا؟",
+        "answer": "لا. انتهى حصار 1529 دون الاستيلاء عليها."
+      },
+      {
+        "question": "هل كانت 1566 قمة نهائية للدولة؟",
+        "answer": "لا. الذروة الثقافية أو السياسية تفسير تاريخي، ولا تثبت نهاية التوسع أو انحدارا حتميا مباشرا بعده."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/suleiman-magnificent-ottoman-power-law-culture/",
+    "path": "/es/articles/suleiman-magnificent-ottoman-power-law-culture/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Solimán el Magnífico: un apogeo de la potencia otomana",
+    "seoTitle": "Solimán el Magnífico: poder, leyes y cultura otomana",
+    "seoTitleAbsolute": true,
+    "description": "El reinado de Solimán, de 1520 a 1566: conquistas, derecho, arquitectura de Sinan, papel de Hürrem y límites de la idea de una edad de oro otomana.",
+    "excerpt": "El reinado de Solimán, de 1520 a 1566: conquistas, derecho, arquitectura de Sinan, papel de Hürrem y límites de la idea de una edad de oro otomana.",
+    "headlineHighlights": {
+      "red": "Solimán el Magnífico",
+      "gold": "potencia otomana"
+    },
+    "keywords": [
+      "Solimán el Magnífico",
+      "potencia otomana"
+    ],
+    "searchIntent": "El reinado de Solimán, de 1520 a 1566: conquistas, derecho, arquitectura de Sinan, papel de Hürrem y límites de la idea de una edad de oro otomana.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/suleiman-magnificent-ottoman-power-law-culture.jpg",
+      "alt": "Ilustración histórica con IA de un Solimán imaginado ante Estambul",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Solimán I gobernó de 1520 a 1566, combinando expansión militar, organización jurídica y mecenazgo. Europa lo recordó como el Magnífico; la tradición otomana como Kanuni, el Legislador. Su prestigio no debe ocultar campañas fallidas, coerción ni el trabajo de quienes sostenían el Estado. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i) [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El paisaje urbano ayuda a comprender esa ambición. Una gran mezquita también podía enseñar, distribuir alimentos y conservar memoria dinástica. Ejército, administración y arquitectura convertían recursos en poder. Su importancia reside en esa interacción, no solo en conquistar."
+      },
+      {
+        "type": "heading",
+        "text": "Fechas de un reinado de 46 años"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cronología incluye reveses y acuerdos, no solo victorias. Separa su muerte de relatos posteriores que reducen la historia otomana a una decadencia continua después de él. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_690]]",
+        "caption": "Reinado de Solimán: expansión, diplomacia y mecenazgo",
+        "headings": [
+          "Fecha",
+          "Acontecimiento"
+        ],
+        "rows": [
+          [
+            "1520",
+            "Sucede a Selim I"
+          ],
+          [
+            "1521–1522",
+            "Toma de Belgrado y Rodas"
+          ],
+          [
+            "1526",
+            "Victoria otomana en Mohács"
+          ],
+          [
+            "1529",
+            "Fracasa el sitio de Viena"
+          ],
+          [
+            "1534",
+            "Toma de Bagdad"
+          ],
+          [
+            "1538",
+            "Victoria naval de Préveza"
+          ],
+          [
+            "1555",
+            "Paz de Amasya con los safávidas"
+          ],
+          [
+            "1557",
+            "Inauguración de Süleymaniye; continúan obras en otros edificios"
+          ],
+          [
+            "Septiembre de 1566",
+            "Muere durante el sitio de Szigetvár"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Una herencia que ya abarcaba continentes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nacido en Trebisonda hacia 1494, hijo de Selim I, fue gobernador provincial antes de reinar. No fundó el imperio. Las conquistas de su padre en Siria y Egipto ya habían ampliado recursos y autoridad. Heredó una estructura en expansión, no un escenario vacío. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Belgrado cayó en 1521 y Rodas en 1522. Mohács, en 1526, transformó Europa central sin resolver de inmediato todas las pretensiones sobre Hungría. Rivalidades y campañas sucesivas crearon un territorio disputado, no una transferencia sencilla de un país moderno entero. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "subheading",
+        "text": "Límites en tierra y mar"
+      },
+      {
+        "type": "paragraph",
+        "text": "El fracaso ante Viena en 1529 muestra los límites logísticos. Préveza, en 1538, reforzó la influencia naval de Barbarroja sin dominar todo el Mediterráneo. Malta, en 1565, fue otro revés. El sobrenombre no demuestra que todas las campañas triunfaran. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bagdad fue tomada en 1534 durante las guerras safávidas. La paz de Amasya de 1555 demuestra el papel diplomático. Varios frentes imponían decisiones sobre dinero, tropas y tiempo. Negociar podía consolidar poder, no abandonar toda ambición. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué fue el Legislador"
+      },
+      {
+        "type": "paragraph",
+        "text": "El gobierno combinaba jurisprudencia islámica y normas dinásticas sobre impuestos, tierras, penas y administración. Solimán organizó un marco heredado; no escribió por sí solo una constitución secular moderna. Funcionarios y juristas convertían autoridad en reglas provinciales. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/ebussuud-efendi)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El papel de Ebussuud Efendi muestra la importancia del saber jurídico. Las reglas podían hacer más predecibles impuestos y administración manteniendo jerarquías entre soberano y súbditos. Una edad de oro no elimina desigualdad ni coerción. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/ebussuud-efendi)"
+      },
+      {
+        "type": "heading",
+        "text": "Sinan, talleres y capital imperial"
+      },
+      {
+        "type": "paragraph",
+        "text": "Süleymaniye materializa el reinado. Diseñada por Sinan, la mezquita se inauguró en 1557 tras comenzar las obras en 1550; otros edificios siguieron después. Educación, medicina y asistencia vinculaban el monumento a la vida urbana. Su importancia es también institucional. [Fuente · www.archnet.org](https://www.archnet.org/sites/2024)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Talleres, textiles, cerámica, caligrafía y manuscritos construyeron un lenguaje imperial. Las colecciones del Met muestran materiales y oficios diversos. El sultán fue un mecenas importante, pero artesanos y administradores hicieron efectivo el programa. No fue el creador solitario de una civilización. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566) [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-ottomans-before-1600)"
+      },
+      {
+        "type": "heading",
+        "text": "Hürrem, sucesión y coste del poder dinástico"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hürrem fue una consorte influyente y promotora de fundaciones caritativas. Su papel no se explica solo con romances o ficción televisiva. Matrimonios, mecenazgo y sucesión conectaban el hogar con el gobierno. Deben distinguirse acciones documentadas y motivos privados especulativos. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hurrem-sultan)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las ejecuciones del gran visir Ibrahim Pachá en 1536 y del príncipe Mustafá en 1553 muestran la violencia dinástica. Contradicen una imagen de armonía permanente. La sucesión implicaba la supervivencia y orientación de la casa reinante, con efectos más allá del palacio. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "heading",
+        "text": "Szigetvár y el significado de un apogeo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Murió durante el sitio de Szigetvár en septiembre de 1566, antes de caer la fortaleza. TDV fecha su muerte en la noche del 6 al 7 y explica que se ocultó mientras se aseguraba la sucesión. Lo sucedió Selim II. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Es razonable hablar de apogeo político y cultural, no de fronteras definitivas, instituciones perfectas o decadencia automática posterior. Su legado une fuerza militar, coordinación jurídica y producción artística extraordinaria con las relaciones humanas desiguales que las hicieron posibles."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/suleyman-i"
+      },
+      {
+        "label": "Fuente · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566"
+      },
+      {
+        "label": "Fuente · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-ottomans-before-1600"
+      },
+      {
+        "label": "Fuente · www.archnet.org",
+        "url": "https://www.archnet.org/sites/2024"
+      },
+      {
+        "label": "Fuente · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/hurrem-sultan"
+      },
+      {
+        "label": "Fuente · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/ebussuud-efendi"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/356/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuándo reinó Solimán?",
+        "answer": "De 1520 a 1566, después de Selim I y antes de Selim II."
+      },
+      {
+        "question": "¿Por qué se le llamó el Legislador?",
+        "answer": "Su reinado se asocia con organizar normas dinásticas, impuestos y administración junto a la jurisprudencia islámica. No inventó el derecho otomano."
+      },
+      {
+        "question": "¿Conquistó Viena?",
+        "answer": "No. El sitio de 1529 terminó sin tomar la ciudad."
+      },
+      {
+        "question": "¿1566 fue una cima definitiva?",
+        "answer": "No. Un apogeo cultural o político es una interpretación, no una frontera final ni prueba de decadencia inmediatamente inevitable."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/suleiman-magnificent-ottoman-power-law-culture/",
+    "path": "/fr/articles/suleiman-magnificent-ottoman-power-law-culture/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Soliman le Magnifique : l’apogée de la puissance ottomane",
+    "seoTitle": "Soliman le Magnifique : pouvoir, droit et culture ottomane",
+    "seoTitleAbsolute": true,
+    "description": "De 1520 à 1566 : conquêtes, droit, architecture de Sinan et rôle de Hürrem, avec les limites du récit d’un âge d’or ottoman sous Soliman.",
+    "excerpt": "De 1520 à 1566 : conquêtes, droit, architecture de Sinan et rôle de Hürrem, avec les limites du récit d’un âge d’or ottoman sous Soliman.",
+    "headlineHighlights": {
+      "red": "Soliman le Magnifique",
+      "gold": "puissance ottomane"
+    },
+    "keywords": [
+      "Soliman le Magnifique",
+      "puissance ottomane"
+    ],
+    "searchIntent": "De 1520 à 1566 : conquêtes, droit, architecture de Sinan et rôle de Hürrem, avec les limites du récit d’un âge d’or ottoman sous Soliman.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/suleiman-magnificent-ottoman-power-law-culture.jpg",
+      "alt": "Illustration historique par IA d’un Soliman imaginé devant Istanbul",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Soliman Ier gouverne l’Empire ottoman de 1520 à 1566, associant expansion militaire, organisation juridique et mécénat. Les Européens le retiennent comme le Magnifique ; la tradition ottomane comme Kanuni, le Législateur. Cette réputation ne doit effacer ni les échecs, ni la coercition, ni le rôle de ceux qui font fonctionner l’État. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i) [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le paysage urbain éclaire cette ambition. Une grande mosquée est aussi un lieu d’enseignement, de distribution alimentaire et de mémoire dynastique. Armée, administration et architecture transforment ensemble les ressources en pouvoir. L’importance de Soliman tient à cette interaction, pas seulement aux conquêtes."
+      },
+      {
+        "type": "heading",
+        "text": "Les repères de quarante-six ans de règne"
+      },
+      {
+        "type": "paragraph",
+        "text": "La chronologie intègre défaites et accords autant que victoires. Elle distingue sa mort des récits ultérieurs qui réduisent l’histoire ottomane à un déclin continu après lui. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[CHRONICLES36_690]]",
+        "caption": "Le règne de Soliman : guerre, diplomatie et mécénat",
+        "headings": [
+          "Date",
+          "Événement"
+        ],
+        "rows": [
+          [
+            "1520",
+            "Succède à Sélim Ier"
+          ],
+          [
+            "1521–1522",
+            "Prises de Belgrade et de Rhodes"
+          ],
+          [
+            "1526",
+            "Victoire ottomane à Mohács"
+          ],
+          [
+            "1529",
+            "Échec du siège de Vienne"
+          ],
+          [
+            "1534",
+            "Prise de Bagdad"
+          ],
+          [
+            "1538",
+            "Victoire navale de Prévéza"
+          ],
+          [
+            "1555",
+            "Paix d’Amasya avec les Safavides"
+          ],
+          [
+            "1557",
+            "Inauguration de la mosquée Süleymaniye ; travaux encore en cours sur certains bâtiments"
+          ],
+          [
+            "Septembre 1566",
+            "Mort pendant le siège de Szigetvár"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Un héritage déjà étendu sur plusieurs continents"
+      },
+      {
+        "type": "paragraph",
+        "text": "Né à Trabzon vers 1494, fils de Sélim Ier, Soliman exerce un gouvernement provincial avant le trône. Il ne fonde pas l’empire. Les conquêtes paternelles en Syrie et en Égypte ont déjà accru ses ressources et son autorité dans le monde musulman. Il hérite d’une structure en expansion. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Belgrade tombe en 1521 et Rhodes en 1522. La victoire de Mohács, en 1526, bouleverse l’Europe centrale sans régler immédiatement tous les droits sur la Hongrie. Rivalités dynastiques, intérêts habsbourgeois et campagnes successives créent une géographie disputée, pas le transfert simple d’un pays moderne entier. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "subheading",
+        "text": "Les limites sur terre et sur mer"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’échec devant Vienne en 1529 montre les contraintes d’une campagne lointaine. Prévéza, en 1538, renforce l’influence navale de Barberousse sans pacifier toute la Méditerranée. Malte, en 1565, est un autre échec. Le surnom de Magnifique ne signifie pas une réussite militaire universelle. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "paragraph",
+        "text": "À l’est, Bagdad est prise en 1534 dans les guerres contre les Safavides. La paix d’Amasya de 1555 montre le rôle de la diplomatie. Plusieurs fronts imposent des choix de ressources et de calendrier. Négocier peut consolider la puissance plutôt que renoncer à toute ambition. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi il devient le Législateur"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le pouvoir associe jurisprudence islamique et règlements dynastiques concernant impôts, terres, sanctions et administration. Soliman organise un cadre hérité ; il ne rédige pas seul une constitution laïque moderne. Administrateurs et juristes transforment l’autorité en règles applicables aux provinces. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/ebussuud-efendi)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le rôle du grand juriste Ebussuud Efendi montre l’importance des savants dans le gouvernement. L’ordre juridique pouvait rendre impôts et administration plus prévisibles tout en maintenant une hiérarchie entre souverain et sujets. L’âge d’or ne supprime ni inégalités ni coercition. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/ebussuud-efendi)"
+      },
+      {
+        "type": "heading",
+        "text": "Sinan, les ateliers et la capitale impériale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le complexe Süleymaniye matérialise ce règne. Conçue par Sinan, la mosquée est inaugurée en 1557 après un début de chantier en 1550 ; certains bâtiments sont achevés plus tard. Enseignement, soins et assistance relient le monument à la vie urbaine. [Source · www.archnet.org](https://www.archnet.org/sites/2024)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ateliers, textiles, céramiques, calligraphie et manuscrits construisent un langage impérial. Les collections du Met montrent des savoir-faire variés. Le souverain compte comme mécène, mais artisans et administrateurs réalisent ce programme. Une civilisation ne se réduit pas à son commanditaire. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566) [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-ottomans-before-1600)"
+      },
+      {
+        "type": "heading",
+        "text": "Hürrem, la succession et le coût du pouvoir dynastique"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hürrem est une épouse influente et une mécène de fondations charitables. Les récits amoureux ou télévisuels ne suffisent pas à expliquer son rôle. Mariages, patronage et succession relient la maison du souverain au gouvernement. Actions documentées et motivations privées supposées restent distinctes. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hurrem-sultan)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les exécutions du grand vizir Ibrahim Pacha en 1536 et du prince Mustafa en 1553 montrent la violence du système dynastique. Elles contredisent un récit d’harmonie permanente. La succession engageait la survie et la direction de la maison régnante, avec des conséquences bien au-delà du palais. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "heading",
+        "text": "Szigetvár et le sens d’un apogée"
+      },
+      {
+        "type": "paragraph",
+        "text": "Soliman meurt pendant le siège de Szigetvár en septembre 1566, avant la prise de la forteresse. La biographie TDV situe la mort dans la nuit du 6 au 7 septembre et décrit sa dissimulation pendant la préparation de la succession. Sélim II lui succède. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/suleyman-i)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Parler d’apogée politique et culturel est défendable. En faire une frontière définitive, des institutions parfaites ou le début automatique d’un déclin l’est moins. Son héritage associe puissance militaire, coordination juridique et création artistique aux rapports humains inégaux qui les rendent possibles."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/suleyman-i"
+      },
+      {
+        "label": "Source · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-age-of-suleyman-the-magnificent-r-1520-1566"
+      },
+      {
+        "label": "Source · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-ottomans-before-1600"
+      },
+      {
+        "label": "Source · www.archnet.org",
+        "url": "https://www.archnet.org/sites/2024"
+      },
+      {
+        "label": "Source · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/hurrem-sultan"
+      },
+      {
+        "label": "Source · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/ebussuud-efendi"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/356/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quand Soliman règne-t-il ?",
+        "answer": "De 1520 à 1566, entre Sélim Ier et Sélim II."
+      },
+      {
+        "question": "Pourquoi l’appelle-t-on le Législateur ?",
+        "answer": "Son règne est associé à l’organisation des règlements dynastiques, de la fiscalité et de l’administration, en rapport avec la jurisprudence islamique. Il n’invente pas le droit ottoman."
+      },
+      {
+        "question": "A-t-il conquis Vienne ?",
+        "answer": "Non. Le siège de 1529 échoue."
+      },
+      {
+        "question": "1566 marque-t-il un sommet définitif ?",
+        "answer": "Non. Un apogée culturel ou politique est une interprétation, pas une frontière finale ni la preuve d’un déclin immédiatement inévitable."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",

@@ -8,6 +8,218 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[CHRONICLES36_690]]": {
+    "caption": "Suleiman’s reign: expansion, diplomacy and patronage",
+    "headers": [
+      "Date",
+      "Event"
+    ],
+    "rows": [
+      [
+        "1520",
+        "Succeeds Selim I"
+      ],
+      [
+        "1521–1522",
+        "Belgrade and Rhodes captured"
+      ],
+      [
+        "1526",
+        "Ottoman victory at Mohács"
+      ],
+      [
+        "1529",
+        "Siege of Vienna fails"
+      ],
+      [
+        "1534",
+        "Baghdad taken during the eastern campaigns"
+      ],
+      [
+        "1538",
+        "Ottoman naval victory at Preveza"
+      ],
+      [
+        "1555",
+        "Peace of Amasya with the Safavids"
+      ],
+      [
+        "1557",
+        "Süleymaniye mosque inaugurated; work on some buildings continues"
+      ],
+      [
+        "September 1566",
+        "Dies during the siege of Szigetvár"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[CHRONICLES36_691]]": {
+    "caption": "From an emirate to a caliphate and its successor states",
+    "headers": [
+      "Date",
+      "Development"
+    ],
+    "rows": [
+      [
+        "756",
+        "Abd al-Rahman I establishes the independent Umayyad emirate"
+      ],
+      [
+        "929",
+        "Abd al-Rahman III proclaims the caliphate"
+      ],
+      [
+        "936",
+        "Foundation of Madinat al-Zahra begins"
+      ],
+      [
+        "961–976",
+        "Al-Hakam II rules and supports scholarly patronage"
+      ],
+      [
+        "1009",
+        "Civil war begins"
+      ],
+      [
+        "1010–1013",
+        "Madinat al-Zahra is devastated during the conflicts"
+      ],
+      [
+        "1031",
+        "Caliphate abolished; taifa states characterize the political landscape"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[CHRONICLES36_692]]": {
+    "caption": "Dacia: kingdoms and the Roman conquest",
+    "headers": [
+      "Period",
+      "Development"
+    ],
+    "rows": [
+      [
+        "First century BCE",
+        "Burebista builds a powerful kingdom that fragments after his death"
+      ],
+      [
+        "Late first century CE",
+        "Decebalus leads a renewed Dacian power"
+      ],
+      [
+        "80s CE",
+        "Wars with Domitian; settlement reached in 89"
+      ],
+      [
+        "101–102 CE",
+        "Trajan’s first Dacian war ends in a restrictive peace"
+      ],
+      [
+        "105–106 CE",
+        "Second war, fall of the royal center and death of Decebalus"
+      ],
+      [
+        "106 CE onward",
+        "Part of Dacia becomes a Roman province"
+      ],
+      [
+        "1999",
+        "Six Orăștie fortresses inscribed on the World Heritage List"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[CHRONICLES36_693]]": {
+    "caption": "Venice: a changing state, not an unchanging millennium",
+    "headers": [
+      "Period",
+      "Development"
+    ],
+    "rows": [
+      [
+        "Early Middle Ages",
+        "Lagoon communities develop within the Byzantine world"
+      ],
+      [
+        "Ninth century",
+        "Rialto becomes the political center"
+      ],
+      [
+        "1204",
+        "Venetian participation in the Fourth Crusade’s sack of Constantinople"
+      ],
+      [
+        "1297 onward",
+        "The Serrata reshapes access to the Great Council"
+      ],
+      [
+        "Fifteenth century",
+        "Expansion of mainland territories"
+      ],
+      [
+        "1571",
+        "Cyprus lost to the Ottomans; allied victory at Lepanto does not recover it"
+      ],
+      [
+        "1669",
+        "Candia falls, ending Venetian rule over most of Crete"
+      ],
+      [
+        "May 12, 1797",
+        "Great Council vote ends the old aristocratic regime"
+      ],
+      [
+        "October 1797",
+        "Treaty of Campo Formio assigns Venice to Austria"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[CHRONICLES36_694]]": {
+    "caption": "September 11: selected events, Eastern Daylight Time",
+    "headers": [
+      "Time",
+      "Event"
+    ],
+    "rows": [
+      [
+        "8:46 a.m.",
+        "American Airlines Flight 11 strikes the North Tower"
+      ],
+      [
+        "9:03 a.m.",
+        "United Airlines Flight 175 strikes the South Tower"
+      ],
+      [
+        "9:37 a.m.",
+        "American Airlines Flight 77 strikes the Pentagon in Arlington"
+      ],
+      [
+        "9:59 a.m.",
+        "The South Tower collapses"
+      ],
+      [
+        "10:03 a.m.",
+        "United Airlines Flight 93 crashes near Shanksville, Pennsylvania"
+      ],
+      [
+        "10:28 a.m.",
+        "The North Tower collapses"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[HORIZONS35_685]]": {
     "caption": "DHL: milestones with different institutional meanings",
     "headers": [
