@@ -1,0 +1,254 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/fall-tenochtitlan-1521-siege-aztec-empire/",
+  "path": "/ar/articles/fall-tenochtitlan-1521-siege-aztec-empire/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-01",
+    "terminologyChecked": true
+  },
+  "title": "سقوط تينوتشتيتلان: كيف فقدت إمبراطورية الأزتك عاصمتها",
+  "seoTitle": "سقوط تينوتشتيتلان: حصار 1521 ونهاية سلطة الأزتك",
+  "seoTitleAbsolute": true,
+  "description": "كيف أسقطت التحالفات المحلية والجدري وحرب البحيرة والجوع تينوتشتيتلان في 13 أغسطس 1521، ولماذا تختلف روايات أسر كواوتيموك؟",
+  "excerpt": "كيف أسقطت التحالفات المحلية والجدري وحرب البحيرة والجوع تينوتشتيتلان في 13 أغسطس 1521، ولماذا تختلف روايات أسر كواوتيموك؟",
+  "headlineHighlights": {
+    "red": "تينوتشتيتلان",
+    "gold": "إمبراطورية الأزتك"
+  },
+  "keywords": [
+    "تينوتشتيتلان",
+    "إمبراطورية الأزتك"
+  ],
+  "searchIntent": "كيف أسقطت التحالفات المحلية والجدري وحرب البحيرة والجوع تينوتشتيتلان في 13 أغسطس 1521، ولماذا تختلف روايات أسر كواوتيموك؟",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "image": {
+    "src": "/articles/fall-tenochtitlan-1521-siege-aztec-empire.jpg",
+    "alt": "إعادة تصور بالذكاء الاصطناعي لحصار تينوتشتيتلان ومدافعين من المكسيكا وقوات إسبانية قرب البحيرة",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "سقطت تينوتشتيتلان في 13 أغسطس 1521 بعد حصار طويل نفذه تحالف من القوات الإسبانية والمحلية. ومثل أسر كواوتيموك انهيار المقاومة في عاصمة المكسيكا الإمبراطورية. كان ذلك منعطفا حاسما في غزو المكسيك، لا اختفاء شعوبها الأصلية أو خضوع قارة كاملة في لحظة واحدة. [المصدر · www.gob.mx](https://www.gob.mx/agn/articulos/1521-500-anos-del-inicio-de-la-resistencia-de-los-pueblos-indigenas-de-mexico-ante-el-colonialismo-espanol)"
+    },
+    {
+      "type": "paragraph",
+      "text": "غالبا ما يختزل السقوط في مواجهة بين أسلحة أوروبية وحضارة فوجئت بالوافدين. وتحذف هذه القراءة خيارات الشعوب المجاورة والوباء السابق للحصار والعمل المطلوب لمهاجمة مدينة داخل بحيرة. كانت الهزيمة سلسلة كوارث مترابطة، لا برهانا على حتمية الغزو."
+    },
+    {
+      "type": "heading",
+      "text": "تسلسل زمني لهزيمة العاصمة"
+    },
+    {
+      "type": "paragraph",
+      "text": "شهد العامان بين اللقاءات الأولى والحصار الأخير مفاوضات واحتلالا وهزيمة إسبانية وبناء تحالفات واسعة. لم تحسم النتيجة بمجرد وصول كورتيس. [المصدر · ciencia.unam.mx](https://ciencia.unam.mx/leer/1102/500-anos-caida-de-mexico-tenochtitlan-lo-que-sabemos)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[LEGACIES34_681]]",
+      "caption": "من اللقاء المتوتر إلى الحصار",
+      "headings": [
+        "التاريخ",
+        "التطور"
+      ],
+      "rows": [
+        [
+          "1519",
+          "وصول كورتيس إلى وسط المكسيك وبناء تحالفات محلية"
+        ],
+        [
+          "نوفمبر 1519",
+          "دخول الوافدين تينوتشتيتلان"
+        ],
+        [
+          "مايو–يونيو 1520",
+          "مذبحة توكسكاتل والقتال ضد الاحتلال"
+        ],
+        [
+          "يونيو–يوليو 1520",
+          "انسحاب كارثي للإسبان وحلفائهم"
+        ],
+        [
+          "أواخر 1520",
+          "انتشار الجدري"
+        ],
+        [
+          "أبريل–مايو 1521",
+          "تجهيز الأسطول وتشديد الطوق"
+        ],
+        [
+          "13 أغسطس 1521",
+          "أسر كواوتيموك وانهيار مقاومة العاصمة"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "عاصمة تستمد قوتها من اتصالها بمحيطها"
+    },
+    {
+      "type": "paragraph",
+      "text": "قامت تينوتشتيتلان في بحيرة تيكسكوكو، واتصلت بالضفاف بطرق مرتفعة، ووصلتها الإمدادات عبر الممرات المائية والقنوات. ودعمت هندستها سكانا كثيرين ومنحت المدافعين السيطرة على المداخل. لكن الماء والنقل تحولا إلى هدفين عسكريين حاسمين حين أحاط بها التحالف. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/tenochtitlan)"
+    },
+    {
+      "type": "paragraph",
+      "text": "لم تكن الإمبراطورية المعروفة بالأزتك دولة قومية حديثة ذات سكان موحدي الولاء. كان مركزها التحالف الثلاثي بين تينوتشتيتلان وتيكسكوكو وتلاكوبان. وربطت الجزية والعلاقات العسكرية مجتمعات عديدة بذلك المركز. وقد تكون هذه العلاقات قسرية أو تفاوضية أو موضع نزاع، وتتغير بتغير موازين القوة. [المصدر · www.noticonquista.unam.mx](https://www.noticonquista.unam.mx/sites/default/files/2021-05/brokmann-estrategia-y-poderio-final.pdf)"
+    },
+    {
+      "type": "subheading",
+      "text": "الحلفاء المحليون أصحاب قرارات سياسية"
+    },
+    {
+      "type": "paragraph",
+      "text": "قدم التلاكسكالتيون وسكان تيكسكوكو وحلفاء آخرون مقاتلين وطعاما ومعرفة محلية وعملا. ولم تتطابق أهدافهم مع أهداف كورتيس. فرفض الهيمنة المكسيكية لا يعني الموافقة على حكم استعماري إسباني دائم. ووصفهم بمساعدين فحسب يحذف من تاريخهم القوى التي أتاحت الحملة. [المصدر · www.noticonquista.unam.mx](https://www.noticonquista.unam.mx/amoxtli/2811/2811)"
+    },
+    {
+      "type": "heading",
+      "text": "من الاحتلال إلى المقاومة المسلحة"
+    },
+    {
+      "type": "paragraph",
+      "text": "دخل الوافدون العاصمة في نوفمبر 1519. وغير احتجاز موكتيزوما الثاني لاحقا طبيعة اللقاء من الدبلوماسية إلى الإكراه. وأتاح مترجمون، بينهم مالينتزين، التواصل في ظروف شديدة التفاوت والاضطراب. أما الروايات المتأخرة عن الخطب والنوايا فمصادر قابلة للفحص، وليست تسجيلا لما فكر فيه الجميع. [المصدر · ciencia.unam.mx](https://ciencia.unam.mx/leer/1102/500-anos-caida-de-mexico-tenochtitlan-lo-que-sabemos)"
+    },
+    {
+      "type": "paragraph",
+      "text": "صعدت مذبحة احتفال توكسكاتل عام 1520 والقتال اللاحق المقاومة. وكان انسحاب الإسبان وحلفائهم نهاية يونيو وبداية يوليو كارثيا عليهم. وما عرف في التقليد الإسباني بالليلة الحزينة كان أيضا طردا ناجحا من منظور المكسيكا. ويضعف وقوعه ذاته زعم أن الانتصار الأوروبي كان تلقائيا. [المصدر · www.historians.org](https://www.historians.org/resource/florentine-codex/)"
+    },
+    {
+      "type": "heading",
+      "text": "الجدري قبل الحصار الأخير"
+    },
+    {
+      "type": "paragraph",
+      "text": "انتشر الجدري عام 1520. وتصف شهادة مترجمة من الكتاب الثاني عشر في المخطوط الفلورنسي مرضا مؤلما وعجزا عن الحركة وصعوبة في الحصول على الطعام ورعاية الآخرين. وتظهر الشهادة الوباء كارثة اجتماعية، لا رقما يلحق بمعركة. [المصدر · www.dhr.history.vt.edu](https://www.dhr.history.vt.edu/modules/us/mod01_pop/evidence_detail_08.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "اكتمل المخطوط عام 1577 بجهد برناردينو دي ساهاغون وعلماء وفنانين من السكان الأصليين. ولا تنقل أعمدته بالناواتل والإسبانية دائما المعاني نفسها. وهو يحفظ شهادة لا غنى عنها، لكنه جمع بعد الأحداث بعقود وتحت ظروف استعمارية، ولذلك يحتاج إلى قراءة نقدية ومقارنة بأدلة أخرى. [المصدر · www.getty.edu](https://www.getty.edu/news/competing-narratives-about-the-conquest-of-mexico-and-the-fall-of-the-aztec-empire/)"
+    },
+    {
+      "type": "subheading",
+      "text": "لم يخض المرض الحملة وحده"
+    },
+    {
+      "type": "paragraph",
+      "text": "أضعف الوباء الأسر والقدرة على مواصلة الدفاع، لكنه لم يبن الأسطول المهاجم أو يفكك شبكة التحالفات وحده. فتفسير كل شيء بالمرض يمحو الاستراتيجية، وتفسيره بالأسلحة وحدها يمحو ضعف السكان الجسدي. جمع الحصار هذه الضغوط، ولا يحتاج تاريخه إلى اختراع عدد دقيق لوفيات الجدري في العاصمة. [المصدر · www.noticonquista.unam.mx](https://www.noticonquista.unam.mx/sites/default/files/2021-05/brokmann-estrategia-y-poderio-final.pdf) [المصدر · www.dhr.history.vt.edu](https://www.dhr.history.vt.edu/modules/us/mod01_pop/evidence_detail_08.html)"
+    },
+    {
+      "type": "heading",
+      "text": "كيف انقلبت البحيرة على المدينة؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "توضح دراسة كارلوس بروكمان المنشورة في جامعة المكسيك الوطنية أن تحضيرات مطلع 1521 أضعفت موقف المكسيكا قبل الهجوم الأخير. عطلت الحملات على المجتمعات المحيطة الإسناد، وأضافت الدبلوماسية أطرافا جديدة للتحالف المهاجم. واضطرت العاصمة إلى الدفاع انطلاقا من قاعدة متقلصة. [المصدر · www.noticonquista.unam.mx](https://www.noticonquista.unam.mx/sites/default/files/2021-05/brokmann-estrategia-y-poderio-final.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "بني ثلاثة عشر مركبا حربيا بمشاركة واسعة من العمال المحليين، وأنزلت في تيكسكوكو في أبريل 1521. وساعدت على تهديد حركة الزوارق وتنسيق الهجمات عبر البحيرة. كانت السفن والأسلحة الإسبانية مهمة، لكن تشغيلها اعتمد على العمال والإمدادات والقوات المحلية. ولذلك يشوه وصفها بانتصار تكنولوجي أوروبي بسيط حقيقة العملية. [المصدر · www.noticonquista.unam.mx](https://www.noticonquista.unam.mx/sites/default/files/2021-05/brokmann-estrategia-y-poderio-final.pdf)"
+    },
+    {
+      "type": "subheading",
+      "text": "الممرات والقنوات ومعركة الإمداد"
+    },
+    {
+      "type": "paragraph",
+      "text": "تطور الحصار على طرق الاقتراب والممرات المائية. ونازع المدافعون خصومهم الحركة وقاوموا الهجمات، بدلا من انتظار الهزيمة سلبيا. وقلص الحصار والتدمير الوصول إلى الطعام والمياه العذبة تدريجيا. كانت الحملة العسكرية أيضا هجوما على الأنظمة التي تجعل الحياة المدنية ممكنة. [المصدر · www.gob.mx](https://www.gob.mx/agn/articulos/1521-500-anos-del-inicio-de-la-resistencia-de-los-pueblos-indigenas-de-mexico-ante-el-colonialismo-espanol) [المصدر · www.noticonquista.unam.mx](https://www.noticonquista.unam.mx/sites/default/files/2021-05/brokmann-estrategia-y-poderio-final.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تحتاج أرقام سجلات الغزو إلى الحذر. يناقش مؤرخو الجامعة أعدادا كبيرة من المقاتلين المحليين ووحدات إسبانية أصغر كثيرا، لكن التقديرات تختلف باختلاف المصادر وما يدخل في الحساب. لذلك لا يقدم المقال مجموعا واحدا للجيوش أو للسكان أو للقتلى بوصفه حقيقة مدققة. فالأهمية النسبية أوضح من الأحجام الدقيقة. [المصدر · www.noticonquista.unam.mx](https://www.noticonquista.unam.mx/amoxtli/2811/2811)"
+    },
+    {
+      "type": "heading",
+      "text": "أسر كواوتيموك: الحدث ومعانيه المتنازعة"
+    },
+    {
+      "type": "paragraph",
+      "text": "في 13 أغسطس أسر كواوتيموك وانتهت المقاومة المنظمة في العاصمة. ويميز تحليل الجامعة بين روايات ذهابه لتقديم استسلام رسمي وروايات إسبانية تصف محاولة فرار. وأثر الاختلاف في تصوير الحاكم المهزوم وتبرير معاملته. [المصدر · www.noticonquista.unam.mx](https://www.noticonquista.unam.mx/amoxtli/2811/2811)"
+    },
+    {
+      "type": "paragraph",
+      "text": "الخلاصة التاريخية الآمنة أنه أسر مع انهيار الدفاع. ولا يجوز اختراع خطاب سينمائي أو فكرة خاصة أو إيماءة محسوبة لملء المشهد. كذلك لا تثبت صورة مولدة بالذكاء الاصطناعي الملابس أو الأسلحة أو مواقع القوات في اليوم الأخير."
+    },
+    {
+      "type": "heading",
+      "text": "نهاية إمبراطورية لا نهاية شعب"
+    },
+    {
+      "type": "paragraph",
+      "text": "أعقب الانتصار نهب واسترقاق وفرض نظام استعماري. وغير تدمير السيادة الإمبراطورية السلطة والعمل والوصول إلى الموارد. وواجه الحلفاء المحليون أيضا مستقبلا سياسيا مختلفا عن توقعاتهم للانتصار. واستمر الغزو عبر صراعات ومفاوضات أخرى خارج العاصمة الساقطة. [المصدر · www.gob.mx](https://www.gob.mx/agn/articulos/1521-500-anos-del-inicio-de-la-resistencia-de-los-pueblos-indigenas-de-mexico-ante-el-colonialismo-espanol) [المصدر · www.noticonquista.unam.mx](https://www.noticonquista.unam.mx/amoxtli/2811/2811)"
+    },
+    {
+      "type": "paragraph",
+      "text": "بقيت أصوات الناهوا في المخطوطات والذاكرة والمجتمعات الحية. وتوسع قراءتها إلى جانب روايات الغزو الحدث إلى ما يتجاوز سيرة كورتيس. فيصبح تاريخا لمجتمعات تختار تحت الضغط، ولدفاع مدينة ومدنيين يتحملون العنف والوباء والجوع. [المصدر · www.getty.edu](https://www.getty.edu/news/competing-narratives-about-the-conquest-of-mexico-and-the-fall-of-the-aztec-empire/)"
+    },
+    {
+      "type": "heading",
+      "text": "سياق أوسع للقراءة"
+    },
+    {
+      "type": "paragraph",
+      "text": "يشرح [تاريخ إمبراطورية الأزتك](/articles/aztec-empire-tenochtitlan-mexica-rise-fall/) المدينة ونظامها قبل الحصار. ويتابع [تاريخ الإمبراطورية الإسبانية](/articles/spanish-empire-columbus-conquest-silver-global-history/) أنماط التوسع والحكم الاستعماري."
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.gob.mx",
+      "url": "https://www.gob.mx/agn/articulos/1521-500-anos-del-inicio-de-la-resistencia-de-los-pueblos-indigenas-de-mexico-ante-el-colonialismo-espanol"
+    },
+    {
+      "label": "المصدر · www.noticonquista.unam.mx",
+      "url": "https://www.noticonquista.unam.mx/sites/default/files/2021-05/brokmann-estrategia-y-poderio-final.pdf"
+    },
+    {
+      "label": "المصدر · www.noticonquista.unam.mx",
+      "url": "https://www.noticonquista.unam.mx/amoxtli/2811/2811"
+    },
+    {
+      "label": "المصدر · www.getty.edu",
+      "url": "https://www.getty.edu/news/competing-narratives-about-the-conquest-of-mexico-and-the-fall-of-the-aztec-empire/"
+    },
+    {
+      "label": "المصدر · www.dhr.history.vt.edu",
+      "url": "https://www.dhr.history.vt.edu/modules/us/mod01_pop/evidence_detail_08.html"
+    },
+    {
+      "label": "المصدر · www.metmuseum.org",
+      "url": "https://www.metmuseum.org/essays/tenochtitlan"
+    },
+    {
+      "label": "المصدر · ciencia.unam.mx",
+      "url": "https://ciencia.unam.mx/leer/1102/500-anos-caida-de-mexico-tenochtitlan-lo-que-sabemos"
+    },
+    {
+      "label": "المصدر · www.historians.org",
+      "url": "https://www.historians.org/resource/florentine-codex/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "متى سقطت تينوتشتيتلان؟",
+      "answer": "في 13 أغسطس 1521، حين أسر كواوتيموك بعد حصار استمر نحو ثلاثة أشهر."
+    },
+    {
+      "question": "هل هزم مئات الإسبان الإمبراطورية وحدهم؟",
+      "answer": "لا. اعتمد التحالف المهاجم على أعداد كبيرة من المقاتلين المحليين وعملهم وإمداداتهم، إلى جانب الموارد العسكرية الإسبانية."
+    },
+    {
+      "question": "هل كان الجدري السبب الوحيد؟",
+      "answer": "لا. تفاعل الوباء مع المجاعة والحصار والهجمات وتفكك شبكة التحالفات التي اعتمدت عليها سلطة المكسيكا."
+    },
+    {
+      "question": "هل اختفت المجتمعات الأصلية بعد السقوط؟",
+      "answer": "لا. انتهت السيادة الإمبراطورية للعاصمة، لكن المجتمعات واللغات وأشكال المقاومة استمرت في ظل ظروف استعمارية متغيرة."
+    }
+  ],
+  "readingTimeMinutes": 6
+}

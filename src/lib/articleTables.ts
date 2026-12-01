@@ -8,6 +8,234 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[LEGACIES34_680]]": {
+    "caption": "From the driver’s seat to an industrial company",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1898",
+        "Born in Modena"
+      ],
+      [
+        "1919",
+        "Begins his competitive driving career"
+      ],
+      [
+        "1929",
+        "Creates Scuderia Ferrari"
+      ],
+      [
+        "1939",
+        "Leaves Alfa Romeo and starts Auto Avio Costruzioni"
+      ],
+      [
+        "1943",
+        "Moves industrial operations to Maranello"
+      ],
+      [
+        "1947",
+        "The 125 S becomes the first car bearing his name"
+      ],
+      [
+        "1951–1953",
+        "First championship Grand Prix victory, then Ascari’s two drivers’ titles"
+      ],
+      [
+        "1969",
+        "Fiat acquires a 50% stake"
+      ],
+      [
+        "1988",
+        "Enzo Ferrari dies"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[LEGACIES34_681]]": {
+    "caption": "From an uneasy encounter to a siege",
+    "headers": [
+      "Date",
+      "Development"
+    ],
+    "rows": [
+      [
+        "1519",
+        "Cortés reaches central Mexico and builds Indigenous alliances"
+      ],
+      [
+        "November 1519",
+        "The newcomers enter Tenochtitlan"
+      ],
+      [
+        "May–June 1520",
+        "The Toxcatl massacre and fighting transform the occupation"
+      ],
+      [
+        "June–July 1520",
+        "Spanish forces and allies suffer a disastrous retreat"
+      ],
+      [
+        "Late 1520",
+        "Smallpox strikes the population"
+      ],
+      [
+        "April–May 1521",
+        "The coalition prepares its fleet and tightens the encirclement"
+      ],
+      [
+        "13 August 1521",
+        "Cuauhtémoc is captured and the capital’s resistance collapses"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[LEGACIES34_682]]": {
+    "caption": "Chanel’s career: design and business milestones",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1883",
+        "Gabrielle Chanel is born"
+      ],
+      [
+        "1895",
+        "Her mother dies; her childhood includes institutional care at Aubazine"
+      ],
+      [
+        "1910",
+        "Chanel Modes opens in Paris"
+      ],
+      [
+        "1910s",
+        "Expansion into resort clothing and couture"
+      ],
+      [
+        "1921",
+        "No. 5 is created with perfumer Ernest Beaux"
+      ],
+      [
+        "1924",
+        "The perfume business enters a partnership with the Wertheimers"
+      ],
+      [
+        "1939",
+        "The couture house closes at the outbreak of war"
+      ],
+      [
+        "1954",
+        "Chanel returns to couture"
+      ],
+      [
+        "1955",
+        "The 2.55 handbag appears"
+      ],
+      [
+        "1971",
+        "Gabrielle Chanel dies"
+      ],
+      [
+        "1983",
+        "Karl Lagerfeld joins the house"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[LEGACIES34_683]]": {
+    "caption": "A chronology of paper, with different kinds of evidence",
+    "headers": [
+      "Period",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "Western Han period",
+        "Archaeological paper predates Cai Lun’s traditional date"
+      ],
+      [
+        "105 CE",
+        "Traditional date of Cai Lun’s report to the imperial court"
+      ],
+      [
+        "Before and during the early Islamic period",
+        "Paper and papermaking move through Asian networks"
+      ],
+      [
+        "Late eighth century",
+        "Paper manufacture is established in Baghdad"
+      ],
+      [
+        "868",
+        "The surviving Diamond Sutra scroll provides dated evidence of printing on paper"
+      ],
+      [
+        "Medieval period",
+        "Papermaking expands through the Mediterranean and Europe"
+      ],
+      [
+        "Mid-nineteenth century onward",
+        "Wood increasingly replaces rags in Western industrial papermaking"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[LEGACIES34_684]]": {
+    "caption": "Building authority on both sides of the strait",
+    "headers": [
+      "Date",
+      "Development"
+    ],
+    "rows": [
+      [
+        "Around 1061",
+        "Yusuf assumes northern command during Abu Bakr ibn Umar’s absence"
+      ],
+      [
+        "Eleventh century",
+        "Marrakesh develops as the Almoravid capital; foundation dates differ"
+      ],
+      [
+        "1085",
+        "Alfonso VI captures Toledo"
+      ],
+      [
+        "23 October 1086",
+        "Almoravid and Andalusi forces win at Zallaqa/Sagrajas"
+      ],
+      [
+        "1088",
+        "The siege of Aledo ends without the intended result"
+      ],
+      [
+        "1090–1091",
+        "Annexation replaces intervention: Granada, Seville and other taifas lose their rulers"
+      ],
+      [
+        "1102",
+        "Valencia comes under Almoravid control"
+      ],
+      [
+        "1106",
+        "Yusuf dies; Ali ibn Yusuf succeeds him"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[ORIGINS33_675]]": {
     "caption": "Selected traditions in order of the origin dates discussed, not a ranking of uninterrupted legal existence",
     "headers": [
