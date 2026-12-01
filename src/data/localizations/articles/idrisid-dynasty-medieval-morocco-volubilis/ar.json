@@ -1,0 +1,202 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/idrisid-dynasty-medieval-morocco-volubilis/",
+  "path": "/ar/articles/idrisid-dynasty-medieval-morocco-volubilis/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-01",
+    "terminologyChecked": true
+  },
+  "title": "الدولة الإدريسية: أسس المغرب في العصر الوسيط",
+  "seoTitle": "الدولة الإدريسية: إدريس الأول ووليلي ونشأة فاس",
+  "seoTitleAbsolute": true,
+  "description": "إدريس الأول وتحالفاته الأمازيغية في وليلي وصعود فاس في عهد إدريس الثاني، مع قراءة الآثار والروايات المؤسسة لتاريخ المغرب الإدريسي.",
+  "excerpt": "إدريس الأول وتحالفاته الأمازيغية في وليلي وصعود فاس في عهد إدريس الثاني، مع قراءة الآثار والروايات المؤسسة لتاريخ المغرب الإدريسي.",
+  "headlineHighlights": {
+    "red": "الدولة الإدريسية",
+    "gold": "المغرب في العصر الوسيط"
+  },
+  "keywords": [
+    "الدولة الإدريسية",
+    "المغرب في العصر الوسيط"
+  ],
+  "searchIntent": "إدريس الأول وتحالفاته الأمازيغية في وليلي وصعود فاس في عهد إدريس الثاني، مع قراءة الآثار والروايات المؤسسة لتاريخ المغرب الإدريسي.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "image": {
+    "src": "/articles/idrisid-dynasty-medieval-morocco-volubilis.jpg",
+    "alt": "رسم تاريخي بالذكاء الاصطناعي لحاكم إدريسي متخيل قرب آثار وليلي الرومانية",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "لا تمثل أعمدة وليلي الرومانية سوى طبقة من تاريخ الموقع. فبعد زوال الحكم الإمبراطوري، استمر الناس في العيش بالمدينة المعروفة بوليلي. وفي أواخر القرن الثامن وجد إدريس بن عبد الله حلفاء بين أوربة، وأقام القاعدة السياسية التي خرجت منها الدولة الإدريسية. لم يبدأ تاريخ المغرب الوسيط في أرض خالية أو بفعل رجل واحد. [المصدر · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "أصبح الأدارسة مرجعا راسخا في تصورات الملك والنسب الشريف والهوية الحضرية بالمغرب، لكن دولتهم عرفت حدودا متحركة وفروعا متنافسة. ووصف دورهم بالتأسيسي لا يعني غياب التنظيم السياسي في المجتمعات الأمازيغية السابقة أو وصول الإسلام معهم أو وجود الحدود الوطنية الحديثة آنذاك. [المصدر · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+    },
+    {
+      "type": "heading",
+      "text": "إدريس الأول وسياسة المنفى"
+    },
+    {
+      "type": "paragraph",
+      "text": "انتمى إدريس إلى البيت العلوي عبر الحسن بن علي وفاطمة. سبقت هزيمة انتفاضة علوية في فخ عام 786 فراره غربا خارج المجال العباسي. منحه نسبه مكانة دينية وسياسية، لكن التأييد المحلي، وخاصة تحالف أوربة حول وليلي، هو الذي جعل سلطته ممكنة في المغرب الأقصى. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[HERITAGE37_696]]",
+      "caption": "الأدارسة: الروايات والمدن وتحولات السلطة",
+      "headings": [
+        "الفترة",
+        "المحطة"
+      ],
+      "rows": [
+        [
+          "786",
+          "هزيمة الانتفاضة العلوية في فخ تسبق فرار إدريس غربا"
+        ],
+        [
+          "788–789",
+          "التأريخ الشائع لوصول إدريس الأول ومبايعته في وليلي"
+        ],
+        [
+          "بداية تسعينيات القرن الثامن",
+          "وفاة إدريس الأول وروايات لاحقة عن تسميمه"
+        ],
+        [
+          "بداية القرن التاسع",
+          "إدريس الثاني يعزز سلطته ويطور فاس"
+        ],
+        [
+          "828",
+          "وفاة إدريس الثاني ثم تقاسم الحكم بين ذريته"
+        ],
+        [
+          "القرن العاشر",
+          "تدخلات فاطمية وقرطبية في مناطق الفروع الإدريسية"
+        ],
+        [
+          "974 ثم ثمانينيات القرن العاشر",
+          "هزيمة كبرى تلتها عودة قصيرة انتهت عام 985"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "يؤرخ الوصول والمبايعة عادة بعامي 788 أو 789، وتختلف الروايات والتأريخات الحديثة، فلا يلخص تاريخ احتفالي واحد جميع مراحل نشأة السلالة. اتسع نفوذ إدريس بالمبايعة والحملات، لكن الأدلة لا تسند قيام إدارة موحدة تغطي المغرب الحالي كله منذ السنة الأولى. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524)"
+    },
+    {
+      "type": "heading",
+      "text": "وليلي بعد روما: ما الذي تضيفه الآثار؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد توحي المعالم الرومانية الظاهرة بأن المدينة ماتت بانسحاب روما، لكن الحفريات تكشف إشغالا لاحقا وأحياء متحولة وصلات بالتبادل المتوسطي. وتسبق النقود واللقى الإسلامية وصول إدريس، فتضع التحول السياسي داخل تجمع حي لا وسط أطلال صامتة فحسب. [المصدر · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf)"
+    },
+    {
+      "type": "subheading",
+      "text": "مقر الحاكم تفسير أثري لا صورة شخصية"
+    },
+    {
+      "type": "paragraph",
+      "text": "درس الباحثون مجمعا إسلاميا مبكرا مرتبطا بالفترة الإدريسية، بالاعتماد على المباني والخزف والنقود والتأريخ. ويتطلب نسب مبنى بعينه إلى إدريس الأول استدلالا سياقيا، فلا تقدم غرفة منقبة صورة موثقة لوجهه أو ملابسه أو أحاديثه الخاصة. ويهم هذا التمييز عند استخدام رسوم تاريخية متخيلة. [المصدر · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "توفي إدريس الأول في مطلع تسعينيات القرن الثامن، ويشيع تأريخ وفاته بعام 791. تنسب روايات لاحقة موته إلى تسميم مرتبط بالعداء العباسي. وهي مهمة لذاكرة السلالة، لكن تفاصيل المؤامرة لا تملك سند تحقيق جنائي معاصر. واعتمد استمرار الحكم على الطفل إدريس الثاني والتحالفات المحيطة به. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1527)"
+    },
+    {
+      "type": "heading",
+      "text": "إدريس الثاني وتشكل فاس"
+    },
+    {
+      "type": "paragraph",
+      "text": "في مطلع القرن التاسع عزز إدريس الثاني سلطته وجعل فاس العاصمة الرئيسية. تنسب الروايات تجمعا أول إلى إدريس الأول، غالبا عام 789، وتربط تطوير المركز الحضري بابنه في أوائل القرن التاسع. لذلك تصف اليونسكو فاس بأنها تأسست في القرن التاسع، وتعبر التواريخ عن مراحل مدينة متطورة لا حاضرة مكتملة دفعة واحدة. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/170/) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1527)"
+    },
+    {
+      "type": "paragraph",
+      "text": "أضافت الهجرات من قرطبة والقيروان سكانا ومهارات وشبكات علمية. وأسهمت المساجد والأسواق والحمامات والمؤسسات الإدارية في إعطاء الحكم طابعا حضريا. كانت هذه إنجازات جماعية للسكان والوافدين، لا مجرد تنفيذ لخطة ملكية. وتزايد دور العربية في الدين والسياسة داخل مجال ظلت مجتمعاته الأمازيغية فاعلة فيه. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+    },
+    {
+      "type": "paragraph",
+      "text": "لا تجعل شهرة فاس العلمية اللاحقة كل معالمها القائمة إدريسية. تؤكد اليونسكو إسهام المرينيين الكبير في عمران المدينة خلال القرنين الثالث عشر والرابع عشر. ترتبط الجذور الإدريسية بالازدهار المعماري اللاحق، لكن تفصل بينهما قرون من إعادة البناء والتحولات السياسية. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/170/)"
+    },
+    {
+      "type": "heading",
+      "text": "سلالة تتفرق وإرث يستمر"
+    },
+    {
+      "type": "paragraph",
+      "text": "بعد وفاة إدريس الثاني عام 828، توزع الحكم بين ذريته. بقيت فاس مهمة، لكن تنافس الفروع والتحالفات المحلية حد من المركزية. وفي القرن العاشر أدخل التنافس بين الفاطميين وأمويي قرطبة المغرب الأقصى في صراع أوسع، واضطر الحكام الأدارسة أحيانا إلى التفاوض بين الولاءات المتنافسة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يشير تاريخ 974 الشائع إلى هزيمة كبرى للحسن بن كنون وإبعاد فرعه عن الحكم. وتشمل التأريخات الممتدة إلى 985 عودة قصيرة خلال ثمانينيات القرن العاشر. ولا ينبغي أن يوحي أي منهما بمملكة موحدة ثابتة القوة من أواخر القرن الثامن إلى آخر سنة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+    },
+    {
+      "type": "paragraph",
+      "text": "بقيت ذاكرة السلالة بعد زوال حكمها، وصار الضريحان المرتبطان بإدريس الأول قرب وليلي وبإدريس الثاني في فاس مركزين للتقديس. وتنتمي أبنيتهما المتأخرة ودلالاتهما السياسية أيضا إلى تاريخ لاحق. تحفظ الذاكرة الدينية الانتماء والهوية، بينما تبحث الآثار في الإشغال والتأريخ والحياة المادية. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/170/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يتضح الإسهام الإدريسي بجمع هذه الأدلة: نسب منفي، ومبادرة سياسية أمازيغية، ومدينة مأهولة بعد روما، ونمو فاس. تفسر هذه العناصر معا نشوء مركز حكم جديد، وتمنح أسس المغرب الوسيط عمقا دون محو المجتمعات التي جعلتها ممكنة. [المصدر · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · discovery.ucl.ac.uk",
+      "url": "https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf"
+    },
+    {
+      "label": "المصدر · whc.unesco.org",
+      "url": "https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf"
+    },
+    {
+      "label": "المصدر · whc.unesco.org",
+      "url": "https://whc.unesco.org/en/list/836/"
+    },
+    {
+      "label": "المصدر · whc.unesco.org",
+      "url": "https://whc.unesco.org/en/list/170/"
+    },
+    {
+      "label": "المصدر · islamansiklopedisi.org.tr",
+      "url": "https://islamansiklopedisi.org.tr/idrisiler"
+    },
+    {
+      "label": "المصدر · journals.openedition.org",
+      "url": "https://journals.openedition.org/encyclopedieberbere/1524"
+    },
+    {
+      "label": "المصدر · journals.openedition.org",
+      "url": "https://journals.openedition.org/encyclopedieberbere/1527"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل أدخل إدريس الأول الإسلام إلى المغرب؟",
+      "answer": "لا، تثبت الآثار والنقود وجود جماعات وممارسات إسلامية قبل وصوله. تكمن أهميته في تأسيس مركز سياسي وسلالي جديد."
+    },
+    {
+      "question": "لماذا تعد وليلي مهمة في التاريخ الإدريسي؟",
+      "answer": "ظلت المدينة مأهولة بعد العهد الروماني وأصبحت قاعدة لإدريس الأول بدعم أوربة، ولم تكن مجرد أطلال مهجورة."
+    },
+    {
+      "question": "من أسس فاس؟",
+      "answer": "تنسب الروايات تأسيسا أول إلى إدريس الأول، بينما طور إدريس الثاني المدينة عاصمة في مطلع القرن التاسع. وقد تشير التواريخ المختلفة إلى تجمعات ومراحل متعددة."
+    },
+    {
+      "question": "هل انتهى الحكم الإدريسي عام 974 أم 985؟",
+      "answer": "يمثل 974 هزيمة كبرى وإبعاد الفرع الحاكم الرئيسي، بينما تفسر عودة قصيرة لاحقة امتداد بعض التأريخات إلى 985."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

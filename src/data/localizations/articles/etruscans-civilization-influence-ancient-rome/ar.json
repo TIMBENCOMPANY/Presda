@@ -1,0 +1,222 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/etruscans-civilization-influence-ancient-rome/",
+  "path": "/ar/articles/etruscans-civilization-influence-ancient-rome/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-01",
+    "terminologyChecked": true
+  },
+  "title": "الإتروسكيون: الحضارة التي أسهمت في تشكيل روما القديمة",
+  "seoTitle": "الإتروسكيون: المدن واللغة والتأثير في روما القديمة",
+  "seoTitleAbsolute": true,
+  "description": "مدن الإتروسكيين ومقابرهم وتجارتهم ونقوشهم وتأثيرهم في روما، وما تثبته الآثار والحمض النووي القديم وما يبقى موضع بحث.",
+  "excerpt": "مدن الإتروسكيين ومقابرهم وتجارتهم ونقوشهم وتأثيرهم في روما، وما تثبته الآثار والحمض النووي القديم وما يبقى موضع بحث.",
+  "headlineHighlights": {
+    "red": "الإتروسكيون",
+    "gold": "روما القديمة"
+  },
+  "keywords": [
+    "الإتروسكيون",
+    "روما القديمة"
+  ],
+  "searchIntent": "مدن الإتروسكيين ومقابرهم وتجارتهم ونقوشهم وتأثيرهم في روما، وما تثبته الآثار والحمض النووي القديم وما يبقى موضع بحث.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "image": {
+    "src": "/articles/etruscans-civilization-influence-ancient-rome.jpg",
+    "alt": "رسم تاريخي بالذكاء الاصطناعي لحرفيين وامرأة ومعبد إتروسكي متخيل",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "قبل هيمنة روما على وسط إيطاليا، كانت المدن الإتروسكية أطرافا ثرية في عالم المتوسط. عمل حرفيوها بالبرونز والذهب وتاجر أهلها عبر البحر ورعت نخبها المعابد والمقابر المصورة. يذكر وصفها بالغموض بضياع معظم أدبها، لكنه يقلل مما بقي من أشياء ومبان ونقوش. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [المصدر · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "أسهم الإتروسكيون في تشكيل الممارسات الدينية والرموز العامة وتقاليد البناء الرومانية. لكنهم لم يكونوا مجرد فصل تمهيدي لروما، بل مجتمعات ذات تواريخ وتنافسات وصلات باليونانيين والفينيقيين وغيرهم في إيطاليا. يفسر فهم هذه الشبكات تاريخهم أفضل من تصور حضارة منعزلة اختفت فجأة. [المصدر · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/) [المصدر · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "إتروريا: مدن لا إمبراطورية واحدة"
+    },
+    {
+      "type": "paragraph",
+      "text": "وقع موطنهم الأساسي بين نهري أرنو والتيبر، في توسكانا وشمال لاتسيو وأومبريا الحالية، وامتدت المستوطنات والتأثير إلى وادي بو وكامبانيا. لم تكن هذه المجالات حدودا وطنية ثابتة. ونشأت الثقافة الحضرية من تطورات العصر الحديدي، ومنها الأفق الأثري المعروف بالفيلانوفي. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [المصدر · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[HERITAGE37_698]]",
+      "caption": "الإتروسكيون: تسلسل الأدلة والتحولات",
+      "headings": [
+        "الفترة",
+        "التطور"
+      ],
+      "rows": [
+        [
+          "القرنان التاسع والثامن قبل الميلاد",
+          "مجتمعات العصر الحديدي تتطور نحو الثقافة الحضرية الإتروسكية"
+        ],
+        [
+          "القرنان السابع والسادس قبل الميلاد",
+          "ازدهار المدن والتجارة وفنون النخبة"
+        ],
+        [
+          "أواخر القرن السادس قبل الميلاد",
+          "ألواح بيرغي تسجل إهداءات بالإتروسكية والفينيقية"
+        ],
+        [
+          "القرنان الرابع والثالث قبل الميلاد",
+          "التوسع الروماني يضم المدن الإتروسكية تدريجيا"
+        ],
+        [
+          "القرن الأول قبل الميلاد",
+          "المواطنة الرومانية واللاتينية تحولان الهويات المحلية"
+        ],
+        [
+          "1964",
+          "اكتشاف ألواح بيرغي الذهبية"
+        ],
+        [
+          "2004",
+          "إدراج جبانتي تشيرفيتيري وتاركوينيا ضمن التراث العالمي"
+        ],
+        [
+          "2021",
+          "دراسة الحمض النووي القديم تضيف أدلة عن تاريخ السكان"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "تقاسمت مدن مثل كايري وتاركوينيا وفولشي وفيي تقاليد ثقافية ودينية، لكنها اتبعت مصالح منفصلة. ولم تجعلها الاجتماعات الدينية والتحالفات مملكة مركزية واحدة. ويفسر التنوع علاقات مع روما شملت التجارة والمصاهرة والتنافس والحرب، لا صراعا دائما بين دولتين موحدتين. [المصدر · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/) [المصدر · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "التجارة وفنون المجتمعات المترابطة"
+    },
+    {
+      "type": "paragraph",
+      "text": "دعمت الثروة الموارد المعدنية والمهارة في صناعة المعادن. وتكشف الأواني اليونانية المستوردة والخزفيات المحلية تبادلا نشطا لا تقليدا سلبيا. عدل الصناع الأشكال والقصص وفق استخداماتهم؛ فوجود أسطورة يونانية على مرآة إتروسكية دليل تفاعل ثقافي، لا على تحول مالكها إلى يوناني. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [المصدر · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تقدم ألواح بيرغي الذهبية شهادة مباشرة نادرة. اكتشفت عام 1964 وتؤرخ بأواخر القرن السادس قبل الميلاد، وتحفظ نصين إتروسكيين وآخر فينيقيا مرتبطين بإهداء ديني لثيفاري فيلياناس من كايري. وتكشف مضامينها المتقاربة غير المتطابقة صلات بالمتوسط الفينيقي، لكنها ليست نظيرا مطابقا لحجر رشيد. [المصدر · www.museoetru.it](https://www.museoetru.it/capolavori/lamine-doro-da-pyrgi)"
+    },
+    {
+      "type": "subheading",
+      "text": "المقابر دليل وليست تعدادا للمجتمع"
+    },
+    {
+      "type": "paragraph",
+      "text": "تحفظ تشيرفيتيري وتاركوينيا مشاهد جنائزية مختلفة. تعيد الحجرات الصخرية بعض ملامح المنازل، وتعرض الرسوم ولائم وموسيقى وألعابا وطقوسا. تكشف الجبانتان المدرجتان لدى اليونسكو العمارة وتصورات الآخرة وعادات الدفن، لكن أفخم آثارهما تمثل أساسا الأسر القادرة على تمويلها. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/1158/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يصور تابوت الزوجين من تشيرفيتيري، المؤرخ بنحو 530–520 قبل الميلاد، زوجين متكئين في وليمة. للمرأة حضور فاعل في صورة نخبوية يختلف عن بعض التقاليد اليونانية. لكن قطعة واحدة لا تثبت مساواة عامة بين الجنسين ولا تصف أحوال جميع الطبقات. [المصدر · www.museoetru.it](https://www.museoetru.it/opere/sarcofago-degli-sposi)"
+    },
+    {
+      "type": "heading",
+      "text": "لغة تقرأ ولا تفهم بالكامل"
+    },
+    {
+      "type": "paragraph",
+      "text": "استخدمت الإتروسكية أبجدية معدلة عن اليونانية. يستطيع الباحثون قراءة النقوش وتحديد أسماء وصلات قرابة وإهداءات وصيغ متكررة. تكمن الصعوبة في المفردات والقواعد وندرة المؤلفات الطويلة الباقية. ووصف اللغة بأنها غير مقروءة يخلط معرفة الحروف بترجمة تراث أدبي كامل. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions)"
+    },
+    {
+      "type": "paragraph",
+      "text": "معظم النقوش الباقية قصيرة، بينما حفظ نص طقسي أطول على كتان أعيد استخدامه للف مومياء مصرية موجودة اليوم في زغرب. تفسر مصادفات الحفظ الفجوة بين مجتمع كتابي متطور وسجل مجتزأ، ولا يعني ضياع الكتب التاريخية أنهم لم يؤلفوها. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions)"
+    },
+    {
+      "type": "heading",
+      "text": "الأصول بين الآثار والروايات والحمض النووي"
+    },
+    {
+      "type": "paragraph",
+      "text": "قدم كتاب القدم روايات متنافسة، منها الهجرة من ليديا أو التطور المحلي في إيطاليا. تختبر الدراسات الحديثة فرضيات محددة بالآثار واللغة والبيولوجيا، بدلا من تحويل رواية قديمة إلى سيرة وطنية كاملة. ولا تفرض اللغة غير الهندوأوروبية وحدها هجرة حديثة من شرق المتوسط. [المصدر · doi.org](https://doi.org/10.1126/sciadv.abi7673) [المصدر · www.shh.mpg.de](https://www.shh.mpg.de/2051738/etruscan-genomes)"
+    },
+    {
+      "type": "paragraph",
+      "text": "حللت دراسة عام 2021 جينومات 82 فردا عبر نحو ألفي سنة، بينها سياقات مرتبطة بالإتروسكيين. وتشابه أصل أفراد العصر الحديدي عموما مع سكان وسط إيطاليا المجاورين، بما يتحدى تفسير الهجرة الجماعية الحديثة المبسط. لا تمثل العينة كل جماعة إتروسكية، ولا تكشف الجينات وحدها لغة الفرد أو هويته الثقافية. [المصدر · doi.org](https://doi.org/10.1126/sciadv.abi7673) [المصدر · www.shh.mpg.de](https://www.shh.mpg.de/2051738/etruscan-genomes)"
+    },
+    {
+      "type": "heading",
+      "text": "كيف أثروا في روما ثم اندمجوا فيها؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تذكر التقاليد الرومانية ملوكا ذوي صلات إتروسكية، خاصة آل تاركوين. دونت الروايات بعد الأحداث المفترضة بزمن طويل وتحتاج المقارنة بالآثار. لكن التأثير أوسع من قوائم الملوك؛ فالعرافة والخبرة الدينية وتصميم المعابد والتمثيل العام تكشف إسهامات ضمن تبادل إيطالي ومتوسطي أشمل. [المصدر · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ضمت روما المدن تدريجيا، وغيرت التحالفات والمواطنة ومشاركة النخب معنى الانتماء. وحلت اللاتينية محل الإتروسكية ببطء، مع استمرار خبراء دينيين وتقاليد أسرية. كان الغزو عنيفا أحيانا والاندماج مسارا اجتماعيا طويلا، فلا يصح تصوير اختفاء مفاجئ أو محو الإكراه وراء التوسع. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions) [المصدر · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يظل الإتروسكيون حاضرين في إهداء يحمل اسما ومقبرة مصورة وتقنية حرفي وطقس ورثته روما. ليست حضارتهم لغزا ينتظر إجابة استعراضية واحدة، بل مجالا تاريخيا تصقله باستمرار القراءة الدقيقة والتنقيب والمقارنة."
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.metmuseum.org",
+      "url": "https://www.metmuseum.org/essays/etruscan-art"
+    },
+    {
+      "label": "المصدر · www.metmuseum.org",
+      "url": "https://www.metmuseum.org/essays/etruscan-language-and-inscriptions"
+    },
+    {
+      "label": "المصدر · whc.unesco.org",
+      "url": "https://whc.unesco.org/en/list/1158/"
+    },
+    {
+      "label": "المصدر · collections.reading.ac.uk",
+      "url": "https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/"
+    },
+    {
+      "label": "المصدر · www.museoetru.it",
+      "url": "https://www.museoetru.it/capolavori/lamine-doro-da-pyrgi"
+    },
+    {
+      "label": "المصدر · www.museoetru.it",
+      "url": "https://www.museoetru.it/opere/sarcofago-degli-sposi"
+    },
+    {
+      "label": "المصدر · doi.org",
+      "url": "https://doi.org/10.1126/sciadv.abi7673"
+    },
+    {
+      "label": "المصدر · www.shh.mpg.de",
+      "url": "https://www.shh.mpg.de/2051738/etruscan-genomes"
+    },
+    {
+      "label": "المصدر · resources.metmuseum.org",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf"
+    }
+  ],
+  "faq": [
+    {
+      "question": "أين عاش الإتروسكيون؟",
+      "answer": "في إتروريا بوسط إيطاليا، خاصة توسكانا وشمال لاتسيو وأجزاء من أومبريا الحالية، مع امتداد المستوطنات والتأثير خارج هذا المجال."
+    },
+    {
+      "question": "هل لغتهم غير مفككة الرموز؟",
+      "answer": "يمكن قراءة أبجديتها المشتقة من اليونانية وفهم أسماء وكلمات وصيغ كثيرة. لكن ترجمة النصوص الطويلة ومفردات عديدة ما زالت صعبة."
+    },
+    {
+      "question": "هل شكلوا مملكة موحدة؟",
+      "answer": "لا، عاشوا في مدن متعددة تجمعها صلات ثقافية ودينية مع مصالح سياسية منفصلة."
+    },
+    {
+      "question": "هل محاهم الرومان؟",
+      "answer": "حول الغزو والاندماج الروماني مدنهم ولغتهم عبر قرون. واستمر السكان والممارسات داخل المجتمع الروماني، فلا تعني الهزيمة السياسية اختفاء شعب فجأة."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

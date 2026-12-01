@@ -1,6 +1,537 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "695",
+    "slug": "hammadid-dynasty-qalat-beni-hammad-mountain-capital",
+    "title": "The Hammadid Dynasty: The Kingdom That Built a Mountain Capital",
+    "seoTitle": "Hammadid Dynasty: Qal’at Beni Hammad and Béjaïa",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Explore the Hammadids, their mountain capital founded in 1007, the rise of Béjaïa, palace architecture and the archaeology of medieval Algeria.",
+    "excerpt": "Explore the Hammadids, their mountain capital founded in 1007, the rise of Béjaïa, palace architecture and the archaeology of medieval Algeria.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-01",
+    "lastUpdated": "2026-12-01",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/hammadid-dynasty-qalat-beni-hammad-mountain-capital.jpg",
+    "coverAlt": "AI historical illustration of an imagined Hammadid ruler before mountain ruins",
+    "headlineHighlights": {
+      "red": "Hammadid Dynasty",
+      "gold": "Mountain Capital"
+    },
+    "tags": [
+      "Hammadid Dynasty",
+      "History"
+    ],
+    "content": [
+      "Above the plains near M’Sila, the minaret of Qal’at Beni Hammad still marks the site of a medieval capital. Founded in 1007 in the mountains of what is now Algeria, the city became the political and architectural statement of the Hammadid rulers. Their history connects an inland court with Béjaïa, the Mediterranean port that later became their principal center. [UNESCO: Al Qal’a of Beni Hammad, history and archaeological remains](https://whc.unesco.org/en/list/102/)",
+      "The dynasty belonged to the Sanhaja Amazigh world and emerged from the Zirid political order. It was neither a modern Algerian nation-state nor an isolated mountain enclave. Its rulers governed changing territories, negotiated with neighboring powers and relied on agricultural communities, craftspeople and traders as well as soldiers. [Mehmet Özdemir, TDV: the Hammadid dynasty and its economy](https://islamansiklopedisi.org.tr/hammadiler)",
+      "## From Zirid governor to independent ruler",
+      "Hammad ibn Buluggin was a member of the Zirid ruling family. After the Fatimid court moved east to Egypt, the Zirids administered much of Ifriqiya and the central Maghreb within a shifting framework of Fatimid authority. Hammad’s military responsibilities in the western parts of that domain gave him the resources to build a fortified administrative center of his own. [Mehmet Özdemir, TDV: the Hammadid dynasty and its economy](https://islamansiklopedisi.org.tr/hammadiler)",
+      "[[HERITAGE37_695]]",
+      "The foundation of the Qal’a in 1007 should be distinguished from the establishment of independent Hammadid rule. Historians place the decisive break with the Zirids around 1014–1015; the struggle and subsequent negotiations made autonomy a process rather than a single construction date. Accounts differ in how they date the dynasty’s opening phase, but its end in the Almohad conquest of 1152 is well established. [Mehmet Özdemir, TDV: the Hammadid dynasty and its economy](https://islamansiklopedisi.org.tr/hammadiler) [Djamil Aissani and Allaoua Amara: Qal’a des Bani Hammad, Encyclopédie berbère](https://journals.openedition.org/encyclopedieberbere/4012) [Lucien Golvin: Hammadides, Encyclopédie berbère](https://journals.openedition.org/encyclopedieberbere/1645)",
+      "## Why build a capital in the mountains?",
+      "The site lies on the southern flank of Djebel Maâdid at roughly 1,000 meters above sea level. Defensive terrain mattered, but so did control of routes and access to the surrounding region. The fortified city enclosed royal, religious and residential spaces. Its mountain location was a setting for government and exchange, not evidence that it had withdrawn from the wider Maghreb. [UNESCO: Al Qal’a of Beni Hammad, history and archaeological remains](https://whc.unesco.org/en/list/102/) [ICOMOS: evaluation of Qal’at Beni Hammad, 1979](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf)",
+      "### Mosque, palaces and the evidence of ruins",
+      "The great mosque is among the city’s clearest surviving statements of scale. UNESCO records a prayer hall organized into 13 aisles and eight bays. Its minaret remains the most recognizable standing feature. These are archaeological observations about a specific building, not a basis for inventing a population total or claiming that every part of the city has been excavated. [UNESCO: Al Qal’a of Beni Hammad, history and archaeological remains](https://whc.unesco.org/en/list/102/)",
+      "Palace remains, courtyards, water features and decorative fragments reveal a court concerned with ceremony as well as defense. The palace complex associated with the large basin is especially important for understanding elite architecture. Plans and excavated materials support reconstruction of spatial relationships; the colors, furnishings and people in modern illustrations remain interpretations unless tied to specific evidence. [ICOMOS: evaluation of Qal’at Beni Hammad, 1979](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf) [Djamil Aissani and Allaoua Amara: Qal’a des Bani Hammad, Encyclopédie berbère](https://journals.openedition.org/encyclopedieberbere/4012)",
+      "The city belonged to a shared architectural world linking North Africa and the Mediterranean. Comparisons with other courts help identify exchanges in design and craftsmanship. They do not establish that one dynasty invented every motif used by its successors. The Qal’a is valuable precisely because it preserves a relatively well-dated ensemble within those larger networks. [ICOMOS: evaluation of Qal’at Beni Hammad, 1979](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf) [Lucien Golvin: Hammadides, Encyclopédie berbère](https://journals.openedition.org/encyclopedieberbere/1645)",
+      "## The shift toward Béjaïa",
+      "Under al-Nasir in the 1060s, Béjaïa developed as a royal center on the coast, also known as al-Nasiriyya. The move should not be compressed into one unquestionable year: sources distinguish its foundation, the ruler’s residence and the later consolidation of the court there. By around 1090, under al-Mansur, the coastal center had become decisive. [Mehmet Özdemir, TDV: the Hammadid dynasty and its economy](https://islamansiklopedisi.org.tr/hammadiler) [Djamil Aissani and Allaoua Amara: Qal’a des Bani Hammad, Encyclopédie berbère](https://journals.openedition.org/encyclopedieberbere/4012)",
+      "Pressures associated with the Banu Hilal migrations and warfare helped reshape the inland political landscape. Yet tribal communities could be allies as well as opponents, and the port offered opportunities independent of insecurity. A simple story of one ethnic population destroying another conceals the alliances, commerce and decisions through which the Hammadids adapted. [Mehmet Özdemir, TDV: the Hammadid dynasty and its economy](https://islamansiklopedisi.org.tr/hammadiler) [Djamil Aissani and Allaoua Amara: Qal’a des Bani Hammad, Encyclopédie berbère](https://journals.openedition.org/encyclopedieberbere/4012)",
+      "Béjaïa linked the dynasty to Mediterranean shipping. Agriculture and animal husbandry supported the economy, while shipbuilding, textiles, woodwork and leatherwork connected production with trade. Relations with merchants across the sea show why the kingdom’s history cannot be understood through palaces and battles alone. Its two capitals represented different ways of organizing resources and movement. [Mehmet Özdemir, TDV: the Hammadid dynasty and its economy](https://islamansiklopedisi.org.tr/hammadiler)",
+      "## Conquest, archaeology and historical legacy",
+      "In 1152 the expanding Almohad state ended Hammadid rule. UNESCO associates that year with the destruction of the mountain capital. The earlier transfer of the court should not be confused with a single moment when every inhabitant vanished. Political abandonment, reduced occupation and later destruction are different processes, which archaeology and written accounts must be used together to disentangle. [UNESCO: Al Qal’a of Beni Hammad, history and archaeological remains](https://whc.unesco.org/en/list/102/) [Djamil Aissani and Allaoua Amara: Qal’a des Bani Hammad, Encyclopédie berbère](https://journals.openedition.org/encyclopedieberbere/4012) [Laily and colleagues: scientific analysis of a coin hoard from the Qal’a, Antiquités africaines, 1995](https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240)",
+      "A published analysis of a coin hoard from the Qal’a examines materials, manufacture and the reuse of older Roman coins. Such evidence opens questions about everyday exchange that royal chronicles rarely answer. Coins are not transparent population censuses, and a hoard’s deposition cannot by itself reconstruct every stage of a city’s decline. [Laily and colleagues: scientific analysis of a coin hoard from the Qal’a, Antiquités africaines, 1995](https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240)",
+      "Inscribed on the World Heritage List in 1980, Qal’at Beni Hammad preserves more than the memory of a dynasty. It records how an Amazigh ruling house used architecture, religion and geography to govern, and how that government turned toward the sea. Reading the ruins alongside the port’s history restores a connected medieval Maghreb rather than an isolated lost kingdom. [UNESCO: Al Qal’a of Beni Hammad, history and archaeological remains](https://whc.unesco.org/en/list/102/)"
+    ],
+    "references": [
+      {
+        "name": "UNESCO: Al Qal’a of Beni Hammad, history and archaeological remains",
+        "url": "https://whc.unesco.org/en/list/102/"
+      },
+      {
+        "name": "Mehmet Özdemir, TDV: the Hammadid dynasty and its economy",
+        "url": "https://islamansiklopedisi.org.tr/hammadiler"
+      },
+      {
+        "name": "ICOMOS: evaluation of Qal’at Beni Hammad, 1979",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf"
+      },
+      {
+        "name": "Djamil Aissani and Allaoua Amara: Qal’a des Bani Hammad, Encyclopédie berbère",
+        "url": "https://journals.openedition.org/encyclopedieberbere/4012"
+      },
+      {
+        "name": "Laily and colleagues: scientific analysis of a coin hoard from the Qal’a, Antiquités africaines, 1995",
+        "url": "https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240"
+      },
+      {
+        "name": "Lucien Golvin: Hammadides, Encyclopédie berbère",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1645"
+      }
+    ],
+    "relatedSlugs": [
+      "fatimid-caliphate-cairo-history",
+      "idrisid-dynasty-medieval-morocco-volubilis",
+      "yusuf-ibn-tashfin-morocco-al-andalus-almoravids"
+    ],
+    "faq": [
+      {
+        "question": "Where was the Hammadid kingdom?",
+        "answer": "In the central Maghreb, principally in lands now within Algeria. Its boundaries changed and did not correspond to those of a modern state."
+      },
+      {
+        "question": "Was Qal’at Beni Hammad founded in 1007?",
+        "answer": "Yes. UNESCO dates its foundation to 1007, before Hammad’s political break with the Zirids in the following decade."
+      },
+      {
+        "question": "Why did the rulers move toward Béjaïa?",
+        "answer": "Security pressures inland combined with the commercial and strategic advantages of a Mediterranean port. The shift developed over decades."
+      },
+      {
+        "question": "What survives at the mountain capital?",
+        "answer": "The mosque’s minaret, palace remains, fortifications and archaeological traces of the city. Much of the original urban fabric survives as ruins, not standing buildings."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "696",
+    "slug": "idrisid-dynasty-medieval-morocco-volubilis",
+    "title": "The Idrisid Dynasty: Foundations of Medieval Morocco",
+    "seoTitle": "Idrisid Dynasty: Idris I, Volubilis and Medieval Morocco",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Discover Idris I, the Amazigh alliances at Walila, the rise of Fez under Idris II and the evidence behind Morocco’s Idrisid founding traditions.",
+    "excerpt": "Discover Idris I, the Amazigh alliances at Walila, the rise of Fez under Idris II and the evidence behind Morocco’s Idrisid founding traditions.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-01",
+    "lastUpdated": "2026-12-01",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/idrisid-dynasty-medieval-morocco-volubilis.jpg",
+    "coverAlt": "AI historical illustration of an imagined Idrisid ruler beside Roman ruins at Volubilis",
+    "headlineHighlights": {
+      "red": "Idrisid Dynasty",
+      "gold": "Medieval Morocco"
+    },
+    "tags": [
+      "Idrisid Dynasty",
+      "History"
+    ],
+    "content": [
+      "The Roman columns of Volubilis are only one layer of the site’s history. Long after imperial rule had ended, people lived in the town known as Walila. Here, in the late eighth century, Idris ibn Abd Allah found allies among the Awraba and established the political base from which the Idrisid dynasty emerged. Medieval Morocco’s story begins neither with an empty landscape nor with one man acting alone. [Fentress, Fenwick and Limane: excavations at early Islamic Walila, Archaeology International, 2022](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [ICOMOS: Volubilis, post-Roman occupation and Idris I](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf)",
+      "The Idrisids became a lasting reference in Moroccan ideas of kingship, sacred ancestry and urban identity. Their state nevertheless had shifting frontiers and competing branches. Calling them foundational recognizes their historical influence; it does not imply that earlier Amazigh societies lacked government, that Islam arrived with Idris, or that modern national borders already existed. [Fentress, Fenwick and Limane: excavations at early Islamic Walila, Archaeology International, 2022](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler)",
+      "## Idris I and the politics of exile",
+      "Idris came from the Alid family, tracing his lineage through Hasan to Ali and Fatima. The defeat of an Alid uprising at Fakh in 786 preceded his escape westward from the Abbasid sphere. His ancestry gave him religious and political prestige, but it was local support, especially the Awraba alliance around Walila, that made authority possible in the far western Maghreb. [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler) [Encyclopédie berbère: Idris I, traditional chronology and narratives](https://journals.openedition.org/encyclopedieberbere/1524)",
+      "[[HERITAGE37_696]]",
+      "Dates of arrival and recognition are usually given as 788 or 789. Accounts and modern chronologies vary, so a single anniversary should not be assumed to settle every stage of the dynasty’s emergence. Idris’s following expanded through allegiance and campaigning, but the evidence does not support a uniformly administered state covering all present-day Morocco from its first year. [ICOMOS: Volubilis, post-Roman occupation and Idris I](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler) [Encyclopédie berbère: Idris I, traditional chronology and narratives](https://journals.openedition.org/encyclopedieberbere/1524)",
+      "## Walila after Rome: what archaeology changes",
+      "The visible Roman monuments can mislead visitors into imagining a city that died when Rome withdrew. Excavations instead show later occupation, changing neighborhoods and connections with Mediterranean exchange. Early Islamic coins and material evidence place Islamization before Idris’s arrival. Political transformation happened within a living settlement, not simply among picturesque ruins. [Fentress, Fenwick and Limane: excavations at early Islamic Walila, Archaeology International, 2022](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [ICOMOS: Volubilis, post-Roman occupation and Idris I](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf)",
+      "### A ruler’s residence is an interpretation, not a portrait",
+      "Researchers have investigated an early Islamic complex associated with the Idrisid period, using buildings, ceramics, coins and dating evidence. Identifying a particular structure with Idris I requires an argument from context; no excavated room supplies a verified picture of his face, clothing or private conversations. The distinction matters when historical illustrations put an imagined ruler beside the Roman remains. [Fentress, Fenwick and Limane: excavations at early Islamic Walila, Archaeology International, 2022](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)",
+      "Idris I died in the early 790s, commonly dated to 791. Later narratives describe poisoning linked to Abbasid hostility. Those accounts are important to the dynasty’s remembered history, but their detailed plots should not be presented as if supported by a contemporary forensic record. The survival of the dynasty depended on the child Idris II and the alliances around him. [ICOMOS: Volubilis, post-Roman occupation and Idris I](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [Encyclopédie berbère: Idris I, traditional chronology and narratives](https://journals.openedition.org/encyclopedieberbere/1524) [Encyclopédie berbère: Idris II and the consolidation of Fez](https://journals.openedition.org/encyclopedieberbere/1527)",
+      "## Idris II and the making of Fez",
+      "In the early ninth century, Idris II consolidated authority and made Fez the principal capital. Traditions attach an initial settlement to Idris I, often dated 789, while the son’s development of a new urban center is associated with the early 800s. UNESCO accordingly describes Fez as a ninth-century foundation. The dates refer to phases of an evolving city rather than a single finished metropolis. [UNESCO: Medina of Fez and its successive historical layers](https://whc.unesco.org/en/list/170/) [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler) [Encyclopédie berbère: Idris II and the consolidation of Fez](https://journals.openedition.org/encyclopedieberbere/1527)",
+      "Migration from Córdoba and Kairouan added people, skills and scholarly connections to the city. Mosques, markets, baths and administrative offices helped make dynastic power urban. These developments were collective achievements sustained by resident communities and newcomers, not simply the execution of a sovereign’s plan. Arabic gained importance in religious and political life alongside the region’s Amazigh societies. [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler)",
+      "Fez’s later fame as a center of learning should not make all its surviving monuments Idrisid. UNESCO emphasizes the major Marinid contribution of the thirteenth and fourteenth centuries to the medina’s built fabric. The city’s Idrisid origins and its later architectural flowering are linked stages, separated by centuries of rebuilding and political change. [UNESCO: Medina of Fez and its successive historical layers](https://whc.unesco.org/en/list/170/)",
+      "## A dynasty divided, a legacy preserved",
+      "After Idris II’s death in 828, authority was distributed among descendants. Fez remained important, but rival branches and local alliances limited centralized control. In the tenth century, the competition between Fatimid power in North Africa and the Umayyads of Córdoba drew the western Maghreb into a wider struggle. Idrisid rulers sometimes survived by negotiating these rival claims. [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler)",
+      "The conventional end date of 974 marks a major defeat of Hasan ibn Kannun and the removal of his branch from power. Accounts extending the dynasty to 985 include a short-lived restoration in the 980s. Neither date should be used to imply an uninterrupted, equally powerful kingdom from the late eighth century to its final year. [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler)",
+      "The dynasty’s memory outlasted its government. The shrines associated with Idris I near Volubilis and Idris II in Fez became major places of devotion. Their later buildings and political meanings belong to subsequent history, too. Sacred memory preserves attachment and identity; archaeology asks different questions about occupation, chronology and material life. [ICOMOS: Volubilis, post-Roman occupation and Idris I](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [UNESCO: Medina of Fez and its successive historical layers](https://whc.unesco.org/en/list/170/)",
+      "The Idrisid contribution is clearest when these forms of evidence are kept in conversation. A refugee’s lineage, Amazigh political initiative, an inhabited post-Roman town and the growth of Fez together explain a new center of power. That account gives medieval Morocco foundations with depth, without erasing the societies that made them possible. [Fentress, Fenwick and Limane: excavations at early Islamic Walila, Archaeology International, 2022](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler)"
+    ],
+    "references": [
+      {
+        "name": "Fentress, Fenwick and Limane: excavations at early Islamic Walila, Archaeology International, 2022",
+        "url": "https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf"
+      },
+      {
+        "name": "ICOMOS: Volubilis, post-Roman occupation and Idris I",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf"
+      },
+      {
+        "name": "UNESCO: archaeological site of Volubilis",
+        "url": "https://whc.unesco.org/en/list/836/"
+      },
+      {
+        "name": "UNESCO: Medina of Fez and its successive historical layers",
+        "url": "https://whc.unesco.org/en/list/170/"
+      },
+      {
+        "name": "Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation",
+        "url": "https://islamansiklopedisi.org.tr/idrisiler"
+      },
+      {
+        "name": "Encyclopédie berbère: Idris I, traditional chronology and narratives",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1524"
+      },
+      {
+        "name": "Encyclopédie berbère: Idris II and the consolidation of Fez",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1527"
+      }
+    ],
+    "relatedSlugs": [
+      "morocco-history-dynasties-kingdom-independence",
+      "oldest-universities-world-foundation-dates",
+      "yusuf-ibn-tashfin-morocco-al-andalus-almoravids",
+      "fatimid-caliphate-cairo-history"
+    ],
+    "faq": [
+      {
+        "question": "Did Idris I introduce Islam to Morocco?",
+        "answer": "No. Archaeology and coins show Islamic communities and practices before his arrival. His importance lies in founding a new political and dynastic center."
+      },
+      {
+        "question": "Why is Volubilis important to Idrisid history?",
+        "answer": "The post-Roman town, known as Walila, was inhabited and became Idris I’s base with Awraba support. It was not simply an abandoned Roman ruin."
+      },
+      {
+        "question": "Who founded Fez?",
+        "answer": "Traditions associate an early foundation with Idris I, while Idris II developed the city as a capital in the early ninth century. Different dates can refer to different settlements and phases."
+      },
+      {
+        "question": "Did Idrisid rule end in 974 or 985?",
+        "answer": "974 marks a major defeat and removal of the main ruling branch. A brief later restoration accounts for chronologies extending the dynasty to 985."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "697",
+    "slug": "fatimid-caliphate-cairo-history",
+    "title": "The Fatimid Caliphate: The Empire That Founded Cairo",
+    "seoTitle": "Fatimid Caliphate: Cairo, Al-Azhar and an Empire’s Legacy",
+    "seoTitleAbsolute": true,
+    "metaDescription": "From North African origins in 909 to Cairo’s foundation in 969: the Fatimid caliphate, Ismaili authority, al-Azhar, trade, art and its end in 1171.",
+    "excerpt": "From North African origins in 909 to Cairo’s foundation in 969: the Fatimid caliphate, Ismaili authority, al-Azhar, trade, art and its end in 1171.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-01",
+    "lastUpdated": "2026-12-01",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/fatimid-caliphate-cairo-history.jpg",
+    "coverAlt": "AI historical illustration of an imagined Fatimid court overlooking Cairo under construction",
+    "headlineHighlights": {
+      "red": "Fatimid Caliphate",
+      "gold": "Founded Cairo"
+    },
+    "tags": [
+      "Fatimid Caliphate",
+      "History"
+    ],
+    "content": [
+      "Cairo began as a new seat of imperial power beside an already inhabited landscape. In 969, the general Jawhar conquered Egypt for the Fatimid caliph al-Mu’izz and founded a court city north of Fustat. The dynasty that commissioned it had arisen in North Africa decades earlier. Its story therefore runs from the Maghreb to the Nile, not from a city built on empty ground. [Metropolitan Museum of Art: Fatimid art, capitals and surviving monuments](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Egyptian Ministry of Tourism and Antiquities: the Fatimid dynasty](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/)",
+      "Conventionally dated 909–1171, the Fatimid caliphate combined an Ismaili Shia claim to universal religious leadership with the practical demands of governing cities, armies and trade. Its territories and effective influence changed repeatedly. A map covering North Africa, Egypt and parts of the eastern Mediterranean at different moments should not be mistaken for a fixed empire held intact for more than two centuries. [Farhad Daftary, Encyclopaedia Iranica: Ismaili history and the House of Knowledge](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) [Eymen Fuâd Seyyid and Engin Beksaç, TDV: Fatimid political, social and artistic history](https://islamansiklopedisi.org.tr/fatimiler)",
+      "## North African origins and a rival caliphate",
+      "The movement depended heavily on the Kutama Amazigh communities and the missionary leadership of Abu Abd Allah al-Shi’i. The fall of Aghlabid rule in 909 opened the way for al-Mahdi, whose public assumption of caliphal authority followed in early 910. This is why the dynasty’s conventional starting year and the date of a particular accession ceremony need not be identical. [Eymen Fuâd Seyyid and Engin Beksaç, TDV: Fatimid political, social and artistic history](https://islamansiklopedisi.org.tr/fatimiler)",
+      "[[HERITAGE37_697]]",
+      "The name Fatimid referred to Fatima, daughter of the Prophet Muhammad, through whom the rulers traced their ancestry. This genealogy underpinned their claim to the imamate and challenged Abbasid legitimacy. Supporters and rivals transmitted conflicting accounts of the lineage. Historical explanation can describe that political and religious claim without adopting either medieval polemic or a modern sectarian verdict. [Farhad Daftary, Encyclopaedia Iranica: Ismaili history and the House of Knowledge](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) [Eymen Fuâd Seyyid and Engin Beksaç, TDV: Fatimid political, social and artistic history](https://islamansiklopedisi.org.tr/fatimiler)",
+      "Before Egypt, the caliphate developed North African capitals, including Mahdia and al-Mansuriyya, the latter founded in 947. These were administrative and ceremonial centers in a region of competing religious and political loyalties. The Egyptian conquest was a major reorientation of an existing state, not the creation of the dynasty itself. [Metropolitan Museum of Art: Fatimid art, capitals and surviving monuments](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Farhad Daftary, Encyclopaedia Iranica: Ismaili history and the House of Knowledge](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/)",
+      "## Founding Cairo in 969",
+      "Jawhar’s new city housed the Fatimid court and its institutions. Al-Qahira is commonly translated as “the victorious,” a name suited to imperial ambition. Fustat remained a vital neighboring urban center. Modern Cairo grew from the interaction and later integration of these settlements, so its foundation cannot be reduced to replacing an empty site with the whole modern metropolis. [Metropolitan Museum of Art: Fatimid art, capitals and surviving monuments](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Egyptian Ministry of Tourism and Antiquities: the Fatimid dynasty](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/)",
+      "Al-Mu’izz transferred his court to Egypt in 973, a separate milestone from Jawhar’s conquest four years earlier. The distinction explains apparently competing dates for Cairo becoming the Fatimid capital. The dynasty’s western territories increasingly depended on delegated rulers, among them the Zirids, while Egypt became the main seat of the imam-caliphs. [Metropolitan Museum of Art: Fatimid art, capitals and surviving monuments](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Eymen Fuâd Seyyid and Engin Beksaç, TDV: Fatimid political, social and artistic history](https://islamansiklopedisi.org.tr/fatimiler)",
+      "### Al-Azhar and the House of Knowledge",
+      "Al-Azhar was founded as the new city’s congregational mosque, with construction beginning in 970 and inauguration in 972. It became a center for teaching and Fatimid ceremonial life. Calling it a modern university from its first day would obscure the evolution of mosque-based scholarship, later institutions and the eventual transformation into a modern university. Its present Sunni identity also differs from its Ismaili foundation. [Institute of Ismaili Studies: al-Azhar and Fatimid Cairo](https://www.iis.ac.uk/multimedia/al-azhar-fatimid-cairo/)",
+      "In 1005, al-Hakim established the Dar al-Ilm, or House of Knowledge, equipped with a library and teaching in religious and non-religious subjects. Scholarship was connected to the organized Ismaili mission, the da’wa, as well as to wider intellectual interests. The institution was neither a modern secular research university nor merely a store of books without a political setting. [Farhad Daftary, Encyclopaedia Iranica: Ismaili history and the House of Knowledge](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/)",
+      "## Trade, craftsmanship and a diverse society",
+      "Egypt’s agricultural resources and its position between Mediterranean and Red Sea routes supported court expenditure and urban exchange. Administration required taxation, records and specialized officials. The Cairo Genizah, preserved by the Jewish community of Fustat, supplies letters, contracts and other writings that bring households and commercial networks into view alongside dynastic chronicles. Not every Genizah document belongs to the Fatimid period, so each must be dated in its own context. [Cambridge University Library: the Cairo Genizah collection](https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit) [Eymen Fuâd Seyyid and Engin Beksaç, TDV: Fatimid political, social and artistic history](https://islamansiklopedisi.org.tr/fatimiler)",
+      "Luxury objects show the skill of makers whose names are often less prominent than those of caliphs. Luster-painted ceramics, carved wood, textiles, jewelry and rock crystal circulated through patronage and exchange. Human and animal figures could appear alongside vegetal and geometric decoration. These objects reveal varied artistic practices, not a single rule governing every material or workshop. [Metropolitan Museum of Art: Fatimid art, capitals and surviving monuments](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171)",
+      "An Ismaili ruling elite governed a population that included Sunni Muslims, Christians and Jews. Individuals from different backgrounds could hold important positions, but legal status was unequal and policies changed between rulers. Courtly cosmopolitanism should not be turned into a claim of permanent religious equality; episodes of restriction and persecution also form part of the record. [Eymen Fuâd Seyyid and Engin Beksaç, TDV: Fatimid political, social and artistic history](https://islamansiklopedisi.org.tr/fatimiler) [Cambridge History of Egypt: the Fatimid state, 969–1171, chapter overview](https://www.cambridge.org/core/books/abs/cambridge-history-of-egypt/fatimid-state-9691171/080331DBC1E5357E041934999E235B78)",
+      "## Crisis, military viziers and the end in 1171",
+      "The balance between caliph, army and administration changed over time. From the later eleventh century, powerful military viziers such as Badr al-Jamali concentrated authority and reshaped the capital’s defenses. Surviving monumental gates demonstrate this phase of state building. They belong to a later Fatimid city, not automatically to Jawhar’s foundation of 969. [Metropolitan Museum of Art: Fatimid art, capitals and surviving monuments](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Eymen Fuâd Seyyid and Engin Beksaç, TDV: Fatimid political, social and artistic history](https://islamansiklopedisi.org.tr/fatimiler)",
+      "Succession disputes, territorial losses and competing military powers weakened the caliphate. In 1171, Saladin ended Fatimid rule and restored recognition of the Abbasid caliph in Egypt. This was a change of political and religious sovereignty, not the disappearance of Cairo’s inhabitants or the end of the city’s importance. The capital continued under the Ayyubids and later the Mamluks. [Egyptian Ministry of Tourism and Antiquities: the Fatimid dynasty](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/) [Eymen Fuâd Seyyid and Engin Beksaç, TDV: Fatimid political, social and artistic history](https://islamansiklopedisi.org.tr/fatimiler)",
+      "## What remains of the Fatimid achievement?",
+      "Al-Azhar, the mosque of al-Hakim, al-Aqmar and the surviving gates anchor Fatimid history in the city, though they have undergone later alteration and conservation. UNESCO’s Historic Cairo includes many dynasties and identifies a further flowering in the fourteenth century. The modern skyline in a historical composite must therefore never be treated as an exact tenth-century view. [Metropolitan Museum of Art: Fatimid art, capitals and surviving monuments](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [UNESCO: Historic Cairo and its later urban layers](https://whc.unesco.org/en/list/89/)",
+      "The dynasty’s lasting achievement was larger than the naming of a capital. It redirected a North African imperial project toward Egypt, built institutions of learning, supported distinctive arts and left records of a connected society. Cairo survived its founders because the city became more than a court: it became a durable setting for successive communities, economies and governments."
+    ],
+    "references": [
+      {
+        "name": "Metropolitan Museum of Art: Fatimid art, capitals and surviving monuments",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171"
+      },
+      {
+        "name": "Egyptian Ministry of Tourism and Antiquities: the Fatimid dynasty",
+        "url": "https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/"
+      },
+      {
+        "name": "UNESCO: Historic Cairo and its later urban layers",
+        "url": "https://whc.unesco.org/en/list/89/"
+      },
+      {
+        "name": "Institute of Ismaili Studies: al-Azhar and Fatimid Cairo",
+        "url": "https://www.iis.ac.uk/multimedia/al-azhar-fatimid-cairo/"
+      },
+      {
+        "name": "Farhad Daftary, Encyclopaedia Iranica: Ismaili history and the House of Knowledge",
+        "url": "https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/"
+      },
+      {
+        "name": "Cambridge University Library: the Cairo Genizah collection",
+        "url": "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit"
+      },
+      {
+        "name": "Eymen Fuâd Seyyid and Engin Beksaç, TDV: Fatimid political, social and artistic history",
+        "url": "https://islamansiklopedisi.org.tr/fatimiler"
+      },
+      {
+        "name": "Cambridge History of Egypt: the Fatimid state, 969–1171, chapter overview",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-egypt/fatimid-state-9691171/080331DBC1E5357E041934999E235B78"
+      }
+    ],
+    "relatedSlugs": [
+      "hammadid-dynasty-qalat-beni-hammad-mountain-capital",
+      "idrisid-dynasty-medieval-morocco-volubilis",
+      "caliphate-cordoba-al-andalus-knowledge-history",
+      "battle-hattin-saladin-1187"
+    ],
+    "faq": [
+      {
+        "question": "Who founded Cairo in 969?",
+        "answer": "The Fatimid general Jawhar founded the new court city after conquering Egypt for the caliph al-Mu’izz. The caliph moved his court there in 973."
+      },
+      {
+        "question": "Were the Fatimids Sunni or Shia?",
+        "answer": "The ruling dynasty was Ismaili Shia. It governed diverse populations, including many Sunni Muslims and Christian and Jewish communities."
+      },
+      {
+        "question": "Did the Fatimids found all of present-day Cairo?",
+        "answer": "No. Fustat and other settlements already existed nearby, while much of the surviving historic city was built or rebuilt by later dynasties."
+      },
+      {
+        "question": "What happened in 1171?",
+        "answer": "Saladin ended the Fatimid caliphate and restored recognition of the Abbasid caliph in Egypt. Cairo and its institutions continued under new rulers."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
+    "id": "698",
+    "slug": "etruscans-civilization-influence-ancient-rome",
+    "title": "The Etruscans: The Civilization That Helped Shape Ancient Rome",
+    "seoTitle": "The Etruscans: Cities, Language and Their Influence on Rome",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Discover Etruscan cities, tomb paintings, trade and inscriptions, their influence on Rome and what archaeology and ancient DNA can actually establish.",
+    "excerpt": "Discover Etruscan cities, tomb paintings, trade and inscriptions, their influence on Rome and what archaeology and ancient DNA can actually establish.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-01",
+    "lastUpdated": "2026-12-01",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/etruscans-civilization-influence-ancient-rome.jpg",
+    "coverAlt": "AI historical illustration imagining Etruscan artisans, a woman and a temple",
+    "headlineHighlights": {
+      "red": "Etruscans",
+      "gold": "Ancient Rome"
+    },
+    "tags": [
+      "Etruscans",
+      "History"
+    ],
+    "content": [
+      "Before Rome dominated central Italy, Etruscan cities were wealthy participants in the Mediterranean world. Their artisans worked bronze and gold, their merchants traded across the sea and their patrons commissioned temples and painted tombs. Calling them “mysterious” captures the loss of much of their literature, but understates how much survives in objects, buildings and inscriptions. [Colette and Seán Hemingway, Metropolitan Museum of Art: Etruscan art](https://www.metmuseum.org/essays/etruscan-art) [University of Reading, Ure Museum: Etruscan trade and expansion](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)",
+      "The Etruscans helped shape Roman religious practice, public symbols and building traditions. They were not merely a preliminary chapter whose only purpose was to prepare Rome. Their communities had their own histories, political rivalries and relationships with Greeks, Phoenicians and other peoples of Italy. Understanding those connections is more useful than imagining an isolated civilization that vanished overnight. [University of Reading, Ure Museum: Etruscan trade and expansion](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/) [Metropolitan Museum of Art: Etruscan Art, scholarly collection catalogue](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)",
+      "## Etruria: cities rather than one empire",
+      "Their central homeland lay between the Arno and Tiber, in areas now associated with Tuscany, northern Lazio and Umbria. Etruscan settlement and influence also reached the Po Valley and Campania. These changing zones should not be drawn as permanent national frontiers. The emergence of urban Etruscan culture grew out of Iron Age developments, including the archaeological horizon conventionally called Villanovan. [Colette and Seán Hemingway, Metropolitan Museum of Art: Etruscan art](https://www.metmuseum.org/essays/etruscan-art) [University of Reading, Ure Museum: Etruscan trade and expansion](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)",
+      "[[HERITAGE37_698]]",
+      "Cities such as Caere, Tarquinia, Vulci and Veii shared cultural and religious traditions but pursued distinct interests. Religious gatherings and alliances did not make them a single centrally administered kingdom. Their political diversity helps explain why relations with Rome involved trade, intermarriage, rivalry and war at different times, rather than one continuous contest between two unified nations. [University of Reading, Ure Museum: Etruscan trade and expansion](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/) [Metropolitan Museum of Art: Etruscan Art, scholarly collection catalogue](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)",
+      "## Trade and the art of connected communities",
+      "Mineral resources and skilled metalworking helped sustain wealth. Imported Greek vessels and locally made pottery reveal active exchange rather than passive imitation. Etruscan makers adapted external forms and stories to their own uses. A Greek myth on an Etruscan mirror, for example, is evidence of translation between cultural worlds, not proof that its owner had become Greek. [Colette and Seán Hemingway, Metropolitan Museum of Art: Etruscan art](https://www.metmuseum.org/essays/etruscan-art) [University of Reading, Ure Museum: Etruscan trade and expansion](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)",
+      "The gold tablets from Pyrgi provide unusually direct testimony. Found in 1964 and dated to the late sixth century BCE, they preserve two Etruscan texts and one Phoenician text associated with a sacred dedication by Thefarie Velianas of Caere. Their related but non-identical contents illuminate links with the Phoenician-speaking Mediterranean. They are valuable comparative texts, not an exact Etruscan equivalent of the Rosetta Stone. [National Etruscan Museum of Villa Giulia: the Pyrgi gold tablets](https://www.museoetru.it/capolavori/lamine-doro-da-pyrgi)",
+      "### Tombs are evidence, but not a census of society",
+      "Cerveteri and Tarquinia preserve different kinds of funerary landscapes. Rock-cut interiors can reproduce features of houses, while paintings show banquets, music, games and ritual. The UNESCO-listed necropolises therefore reveal architecture and imagined afterlives as well as burial customs. Their richest monuments disproportionately represent families with the resources to commission them. [UNESCO: Etruscan necropolises of Cerveteri and Tarquinia](https://whc.unesco.org/en/list/1158/)",
+      "The Sarcophagus of the Spouses, from Cerveteri and dated around 530–520 BCE, depicts a reclining couple at a banquet. Its woman is an active presence in an elite image, an important contrast with some Greek conventions. Yet one remarkable object cannot prove universal equality between women and men or describe the conditions of every social class. [National Etruscan Museum of Villa Giulia: Sarcophagus of the Spouses](https://www.museoetru.it/opere/sarcofago-degli-sposi)",
+      "## A language we can read, but only partly understand",
+      "Etruscan used an alphabet adapted from Greek. Scholars can sound out inscriptions and identify many names, relationships, dedications and recurring formulas. The difficulty lies in vocabulary, grammar and the shortage of long surviving works. Describing the language as wholly unreadable confuses recognizing letters with translating an entire literary tradition. [Theresa Huntsman, Metropolitan Museum of Art: Etruscan language and inscriptions](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions)",
+      "Most surviving inscriptions are short. A longer ritual text survives on linen reused as wrappings for an Egyptian mummy, now in Zagreb. Such accidents of preservation help explain the imbalance between a sophisticated literate society and its fragmentary surviving record. The absence of preserved histories is not proof that the Etruscans never wrote them. [Theresa Huntsman, Metropolitan Museum of Art: Etruscan language and inscriptions](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions)",
+      "## Origins: archaeology, ancient stories and DNA",
+      "Ancient writers offered competing origin stories, including migration from Lydia and local Italian development. Modern research tests particular claims through archaeology, language and biological evidence rather than treating any one ancient narrative as a complete national biography. A non-Indo-European language does not by itself require a recent migration from the eastern Mediterranean. [Posth and colleagues, Science Advances, 2021: Etruscan origins and later population history](https://doi.org/10.1126/sciadv.abi7673) [Max Planck Institute: findings and limits of the 2021 ancient-DNA study](https://www.shh.mpg.de/2051738/etruscan-genomes)",
+      "A 2021 study analyzed ancient genomes from 82 individuals across roughly two millennia, including Etruscan-associated contexts. The Iron Age individuals broadly shared ancestry with neighboring central Italian populations, challenging a simple recent mass-migration explanation. The sample does not represent every Etruscan community, and genes cannot reveal which language an individual spoke or settle cultural identity on their own. [Posth and colleagues, Science Advances, 2021: Etruscan origins and later population history](https://doi.org/10.1126/sciadv.abi7673) [Max Planck Institute: findings and limits of the 2021 ancient-DNA study](https://www.shh.mpg.de/2051738/etruscan-genomes)",
+      "## How they shaped Rome, and how they became Roman",
+      "Roman traditions remembered kings with Etruscan connections, especially the Tarquins. Those narratives were written down long after the supposed events and need comparison with archaeology. The broader influence is less dependent on a king list: religious expertise, divination, temple design and public display all show Etruscan contributions within a wider Italian and Mediterranean exchange. [Metropolitan Museum of Art: Etruscan Art, scholarly collection catalogue](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)",
+      "Roman expansion progressively absorbed Etruscan cities, while alliances, citizenship and elite participation changed what belonging meant. Latin gradually displaced Etruscan, but religious specialists and family traditions could persist. Conquest was sometimes violent; integration was also a long social process. It is misleading either to describe a sudden disappearance or to erase the coercion behind Roman expansion. [Theresa Huntsman, Metropolitan Museum of Art: Etruscan language and inscriptions](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions) [Metropolitan Museum of Art: Etruscan Art, scholarly collection catalogue](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)",
+      "The Etruscans remain visible wherever evidence is allowed to speak at its own scale: a named dedication, a painted tomb, a metalworker’s technique or a ritual inherited by Rome. Their civilization is not an unsolved riddle waiting for one spectacular answer. It is a field of history continually refined by careful reading, excavation and comparison."
+    ],
+    "references": [
+      {
+        "name": "Colette and Seán Hemingway, Metropolitan Museum of Art: Etruscan art",
+        "url": "https://www.metmuseum.org/essays/etruscan-art"
+      },
+      {
+        "name": "Theresa Huntsman, Metropolitan Museum of Art: Etruscan language and inscriptions",
+        "url": "https://www.metmuseum.org/essays/etruscan-language-and-inscriptions"
+      },
+      {
+        "name": "UNESCO: Etruscan necropolises of Cerveteri and Tarquinia",
+        "url": "https://whc.unesco.org/en/list/1158/"
+      },
+      {
+        "name": "University of Reading, Ure Museum: Etruscan trade and expansion",
+        "url": "https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/"
+      },
+      {
+        "name": "National Etruscan Museum of Villa Giulia: the Pyrgi gold tablets",
+        "url": "https://www.museoetru.it/capolavori/lamine-doro-da-pyrgi"
+      },
+      {
+        "name": "National Etruscan Museum of Villa Giulia: Sarcophagus of the Spouses",
+        "url": "https://www.museoetru.it/opere/sarcofago-degli-sposi"
+      },
+      {
+        "name": "Posth and colleagues, Science Advances, 2021: Etruscan origins and later population history",
+        "url": "https://doi.org/10.1126/sciadv.abi7673"
+      },
+      {
+        "name": "Max Planck Institute: findings and limits of the 2021 ancient-DNA study",
+        "url": "https://www.shh.mpg.de/2051738/etruscan-genomes"
+      },
+      {
+        "name": "Metropolitan Museum of Art: Etruscan Art, scholarly collection catalogue",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf"
+      }
+    ],
+    "relatedSlugs": [
+      "roman-empire-power-luxury-life-ancient-rome",
+      "kingdom-dacia-decebalus-resistance-rome",
+      "numidia-berber-kingdom-challenged-rome"
+    ],
+    "faq": [
+      {
+        "question": "Where did the Etruscans live?",
+        "answer": "Their core territory, Etruria, lay in central Italy, especially modern Tuscany, northern Lazio and parts of Umbria. Their influence and settlements extended beyond that core."
+      },
+      {
+        "question": "Is the Etruscan language undeciphered?",
+        "answer": "Its Greek-derived alphabet can be read, and many names, words and formulas are understood. Long texts and much vocabulary remain difficult, so complete translation is another matter."
+      },
+      {
+        "question": "Were the Etruscans one united kingdom?",
+        "answer": "No. They lived in multiple cities with shared cultural and religious connections but distinct political interests."
+      },
+      {
+        "question": "Did the Romans erase the Etruscans?",
+        "answer": "Roman conquest and integration transformed their cities and language over centuries. People and cultural practices continued within Roman society; political defeat was not the sudden disappearance of an entire population."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "699",
+    "slug": "leshan-giant-buddha-ninety-year-construction",
+    "title": "The Leshan Giant Buddha: A Monument That Took About 90 Years to Build",
+    "seoTitle": "Leshan Giant Buddha: The Story of Its 90-Year Construction",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How the 71-meter Leshan Giant Buddha was carved from 713 to 803: Haitong’s project, Tang-era patronage, drainage engineering, Buddhist meaning and conservation.",
+    "excerpt": "How the 71-meter Leshan Giant Buddha was carved from 713 to 803: Haitong’s project, Tang-era patronage, drainage engineering, Buddhist meaning and conservation.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-01",
+    "lastUpdated": "2026-12-01",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/leshan-giant-buddha-ninety-year-construction.jpg",
+    "coverAlt": "AI historical illustration imagining workers carving the Leshan Giant Buddha beside the river",
+    "headlineHighlights": {
+      "red": "Leshan Giant Buddha",
+      "gold": "90 Years"
+    },
+    "tags": [
+      "Leshan Giant Buddha",
+      "History"
+    ],
+    "content": [
+      "At the meeting of rivers near Leshan in Sichuan, a seated Buddha rises from a red sandstone cliff. Its hands rest on its knees, its head reaches toward the hillside above and its feet stand close to the water. At 71 meters high, the Leshan Giant Buddha is a monumental work of the Tang period and a reminder that a single commission can outlast the people who began it. [UNESCO: Mount Emei and the Leshan Giant Buddha, cultural landscape and height](https://whc.unesco.org/en/list/779/)",
+      "The conventional construction dates are 713 and 803, giving the famous span of about 90 years. That number describes elapsed time, including interruptions and changes of patronage. It does not mean that Haitong, the monk credited with initiating the project, personally supervised nine uninterrupted decades of carving. [ICOMOS: evaluation of Mount Emei and Leshan, construction history and monuments](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf) [Hi Leshan: conventional 713–803 chronology, interruptions and drainage](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [China National Petroleum Corporation: Sichuan cultural heritage overview and Leshan chronology](https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf)",
+      "## A Buddhist monument beside a working river",
+      "The statue faces the river landscape associated with the Minjiang, Dadu and Qingyi. The setting combined transport, settlement and religious meaning. Accounts of the project describe dangerous currents and Haitong’s wish to protect travelers. That devotional purpose belongs to the monument’s history, but it should not be transformed into a measured demonstration that the image itself controlled the rivers. [UNESCO: Mount Emei and the Leshan Giant Buddha, cultural landscape and height](https://whc.unesco.org/en/list/779/) [Hi Leshan: conventional 713–803 chronology, interruptions and drainage](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)",
+      "[[HERITAGE37_699]]",
+      "It represents Maitreya, the future Buddha in Buddhist tradition, rather than simply a generic portrait of the historical Buddha. Its seated posture and monumental presence belong to a religious landscape that includes temples, inscriptions and other images. Understanding the sculpture as an object of devotion gives its scale a meaning beyond a modern record for size. [UNESCO: Mount Emei and the Leshan Giant Buddha, cultural landscape and height](https://whc.unesco.org/en/list/779/) [Hi Leshan: conventional 713–803 chronology, interruptions and drainage](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)",
+      "## What “90 years” tells us about the builders",
+      "Haitong’s initiative is conventionally placed in 713, during the Tang dynasty. Local historical accounts describe fundraising, recruitment of craftspeople and work that remained incomplete at his death. Later sponsorship, including that associated with the official Zhangchou Jianqiong, allowed carving to resume. The broad chronology is stronger than any imagined day-by-day account of the worksite. [Hi Leshan: conventional 713–803 chronology, interruptions and drainage](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [China National Petroleum Corporation: Sichuan cultural heritage overview and Leshan chronology](https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf)",
+      "The project passed through further pauses before its conventional completion in 803. “Three generations” is a useful description of continuity beyond one founder, but not a census of all the people involved. Workers, donors, religious communities and officials made the monument possible. The surviving name of a patron should not eclipse the labor of the largely unnamed craftspeople. [Hi Leshan: conventional 713–803 chronology, interruptions and drainage](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)",
+      "ICOMOS records the survival of an inscribed account associated with the monument’s creation. Such evidence anchors the work in historical patronage and commemoration. It does not supply every construction measurement or validate every later story. Religious tradition, inscriptions, physical observation and modern scholarship answer different questions and should be identified as different kinds of evidence. [ICOMOS: evaluation of Mount Emei and Leshan, construction history and monuments](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf)",
+      "## Carving the cliff and managing water",
+      "The main figure was cut into the sandstone hillside rather than erected as a freestanding tower of stone blocks. Its form had to work with the rock and the steep riverbank. Some features were assembled or repaired separately, so calling every part one untouched monolith would be inaccurate. The monument is both carved landscape and a structure repeatedly maintained over time. [ICOMOS: evaluation of Mount Emei and Leshan, construction history and monuments](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf) [Hi Leshan: conventional 713–803 chronology, interruptions and drainage](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Heritage Science, 2024: detecting deterioration in the Leshan Buddha’s head bun](https://doi.org/10.1186/s40494-024-01514-9)",
+      "### Drainage is protection, not immunity",
+      "Channels around the head and body, together with passages connected to the cliff, help conduct water away and ventilate vulnerable areas. Modern research describes this as a network rather than a single “secret” hole. Its significance lies in the practical recognition that water must be managed around a monument carved in a humid environment. [Hi Leshan: conventional 713–803 chronology, interruptions and drainage](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Heritage Science, 2024: detecting deterioration in the Leshan Buddha’s head bun](https://doi.org/10.1186/s40494-024-01514-9)",
+      "Drainage has not stopped deterioration. A study published in the Journal of Southwest Jiaotong University examined seepage in the chest and found that groundwater and rainfall contributed differently across wet and dry conditions. The finding matters because treating surface rain alone cannot necessarily solve moisture moving through the rock. It is evidence from monitored locations, not a diagnosis of every part of the statue. [Sun and colleagues: water seepage in the Buddha’s chest, Journal of Southwest Jiaotong University, 2023](https://xnjdxb.swjtu.edu.cn/en/article/doi/10.3969/j.issn.0258-2724.20210194)",
+      "A 2024 Heritage Science study used image-based deep learning to identify deterioration in the head’s coiled forms, including cracks, plaster loss and biological damage. These methods can help document conditions and prioritize inspection. They do not make human conservation judgment unnecessary or prove that an algorithm can automatically repair a monument. [Heritage Science, 2024: detecting deterioration in the Leshan Buddha’s head bun](https://doi.org/10.1186/s40494-024-01514-9)",
+      "## A World Heritage landscape, not only a giant statue",
+      "Leshan and Mount Emei were inscribed together on the World Heritage List in 1996 as a property recognized for cultural and natural values. They are distinct scenic areas, not two names for the same hillside. Temples, inscriptions, vegetation and the river setting make the wider relationship between religious practice and landscape part of the protected significance. [UNESCO: Mount Emei and the Leshan Giant Buddha, cultural landscape and height](https://whc.unesco.org/en/list/779/) [ICOMOS: evaluation of Mount Emei and Leshan, construction history and monuments](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf)",
+      "UNESCO’s 71-meter measurement is a useful key fact. The common superlative needs more care: Leshan is celebrated as a giant cliff-carved stone Buddha, while much taller modern Buddha statues exist in other construction categories. Comparing all of them without specifying material, posture or method creates a misleading record claim. [UNESCO: Mount Emei and the Leshan Giant Buddha, cultural landscape and height](https://whc.unesco.org/en/list/779/) [Hi Leshan: conventional 713–803 chronology, interruptions and drainage](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Japan National Tourism Organization: Ushiku Daibutsu, a taller modern Buddha of a different construction type](https://www.japan.travel/en/spot/1451/)",
+      "## Preserving a monument made across generations",
+      "A major examination in 2018–2019 used methods including drone survey, laser scanning and electrical-resistivity investigation. Reporting from the management committee identified cracks and damage around the chest and abdomen. This was a documented historical conservation campaign, not a promise that the statue is now permanently stable or a statement about current visitor access. [Xinhua, 2019: conservation examination and reporting from the management committee](https://www.xinhuanet.com/english/2019-04/27/c_138015541.htm)",
+      "The monument visible today carries the results of carving, repair, weathering and renewed care. Historical accuracy therefore requires both respect for the Tang-era achievement and recognition of later intervention. A modern illustration of workers on bamboo scaffolds can suggest the scale of labor, but it cannot document the exact appearance or sequence of an eighth-century worksite.",
+      "Leshan’s lasting significance lies in that continuity. A project begun as an act of Buddhist devotion became an achievement of sustained patronage and craft, then a responsibility inherited by later generations. Its ninety-year story is compelling not because one person defeated time, but because many people kept a shared purpose alive long enough to carve it into the landscape."
+    ],
+    "references": [
+      {
+        "name": "UNESCO: Mount Emei and the Leshan Giant Buddha, cultural landscape and height",
+        "url": "https://whc.unesco.org/en/list/779/"
+      },
+      {
+        "name": "ICOMOS: evaluation of Mount Emei and Leshan, construction history and monuments",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf"
+      },
+      {
+        "name": "Hi Leshan: conventional 713–803 chronology, interruptions and drainage",
+        "url": "https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home"
+      },
+      {
+        "name": "Xinhua, 2019: conservation examination and reporting from the management committee",
+        "url": "https://www.xinhuanet.com/english/2019-04/27/c_138015541.htm"
+      },
+      {
+        "name": "Sun and colleagues: water seepage in the Buddha’s chest, Journal of Southwest Jiaotong University, 2023",
+        "url": "https://xnjdxb.swjtu.edu.cn/en/article/doi/10.3969/j.issn.0258-2724.20210194"
+      },
+      {
+        "name": "Heritage Science, 2024: detecting deterioration in the Leshan Buddha’s head bun",
+        "url": "https://doi.org/10.1186/s40494-024-01514-9"
+      },
+      {
+        "name": "China National Petroleum Corporation: Sichuan cultural heritage overview and Leshan chronology",
+        "url": "https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf"
+      },
+      {
+        "name": "Japan National Tourism Organization: Ushiku Daibutsu, a taller modern Buddha of a different construction type",
+        "url": "https://www.japan.travel/en/spot/1451/"
+      }
+    ],
+    "relatedSlugs": [
+      "invention-paper-china-cai-lun-knowledge",
+      "oldest-universities-world-foundation-dates"
+    ],
+    "faq": [
+      {
+        "question": "Did the Leshan Giant Buddha really take 90 years?",
+        "answer": "The conventional dates are 713–803, a span of about 90 years. Work was interrupted and supported by successive patrons, so the figure does not mean continuous activity by one team."
+      },
+      {
+        "question": "How tall is the statue?",
+        "answer": "UNESCO records a height of 71 meters. It is a monumental cliff-carved Buddha, not the tallest Buddha statue of every material and construction type."
+      },
+      {
+        "question": "Which Buddha does it represent?",
+        "answer": "It represents Maitreya, the future Buddha in Buddhist tradition, seated with hands resting on the knees."
+      },
+      {
+        "question": "Has its drainage system made it immune to damage?",
+        "answer": "No. Drainage reduces water exposure, but seepage, weathering, cracks and biological growth still require monitoring and conservation."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
     "id": "690",
     "slug": "suleiman-magnificent-ottoman-power-law-culture",
     "title": "Suleiman the Magnificent: An Ottoman High Point in Power and Culture",

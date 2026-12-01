@@ -180018,6 +180018,672 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/etruscans-civilization-influence-ancient-rome/",
+    "path": "/ar/articles/etruscans-civilization-influence-ancient-rome/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "الإتروسكيون: الحضارة التي أسهمت في تشكيل روما القديمة",
+    "seoTitle": "الإتروسكيون: المدن واللغة والتأثير في روما القديمة",
+    "seoTitleAbsolute": true,
+    "description": "مدن الإتروسكيين ومقابرهم وتجارتهم ونقوشهم وتأثيرهم في روما، وما تثبته الآثار والحمض النووي القديم وما يبقى موضع بحث.",
+    "excerpt": "مدن الإتروسكيين ومقابرهم وتجارتهم ونقوشهم وتأثيرهم في روما، وما تثبته الآثار والحمض النووي القديم وما يبقى موضع بحث.",
+    "headlineHighlights": {
+      "red": "الإتروسكيون",
+      "gold": "روما القديمة"
+    },
+    "keywords": [
+      "الإتروسكيون",
+      "روما القديمة"
+    ],
+    "searchIntent": "مدن الإتروسكيين ومقابرهم وتجارتهم ونقوشهم وتأثيرهم في روما، وما تثبته الآثار والحمض النووي القديم وما يبقى موضع بحث.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/etruscans-civilization-influence-ancient-rome.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لحرفيين وامرأة ومعبد إتروسكي متخيل",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "قبل هيمنة روما على وسط إيطاليا، كانت المدن الإتروسكية أطرافا ثرية في عالم المتوسط. عمل حرفيوها بالبرونز والذهب وتاجر أهلها عبر البحر ورعت نخبها المعابد والمقابر المصورة. يذكر وصفها بالغموض بضياع معظم أدبها، لكنه يقلل مما بقي من أشياء ومبان ونقوش. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [المصدر · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أسهم الإتروسكيون في تشكيل الممارسات الدينية والرموز العامة وتقاليد البناء الرومانية. لكنهم لم يكونوا مجرد فصل تمهيدي لروما، بل مجتمعات ذات تواريخ وتنافسات وصلات باليونانيين والفينيقيين وغيرهم في إيطاليا. يفسر فهم هذه الشبكات تاريخهم أفضل من تصور حضارة منعزلة اختفت فجأة. [المصدر · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/) [المصدر · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "إتروريا: مدن لا إمبراطورية واحدة"
+      },
+      {
+        "type": "paragraph",
+        "text": "وقع موطنهم الأساسي بين نهري أرنو والتيبر، في توسكانا وشمال لاتسيو وأومبريا الحالية، وامتدت المستوطنات والتأثير إلى وادي بو وكامبانيا. لم تكن هذه المجالات حدودا وطنية ثابتة. ونشأت الثقافة الحضرية من تطورات العصر الحديدي، ومنها الأفق الأثري المعروف بالفيلانوفي. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [المصدر · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_698]]",
+        "caption": "الإتروسكيون: تسلسل الأدلة والتحولات",
+        "headings": [
+          "الفترة",
+          "التطور"
+        ],
+        "rows": [
+          [
+            "القرنان التاسع والثامن قبل الميلاد",
+            "مجتمعات العصر الحديدي تتطور نحو الثقافة الحضرية الإتروسكية"
+          ],
+          [
+            "القرنان السابع والسادس قبل الميلاد",
+            "ازدهار المدن والتجارة وفنون النخبة"
+          ],
+          [
+            "أواخر القرن السادس قبل الميلاد",
+            "ألواح بيرغي تسجل إهداءات بالإتروسكية والفينيقية"
+          ],
+          [
+            "القرنان الرابع والثالث قبل الميلاد",
+            "التوسع الروماني يضم المدن الإتروسكية تدريجيا"
+          ],
+          [
+            "القرن الأول قبل الميلاد",
+            "المواطنة الرومانية واللاتينية تحولان الهويات المحلية"
+          ],
+          [
+            "1964",
+            "اكتشاف ألواح بيرغي الذهبية"
+          ],
+          [
+            "2004",
+            "إدراج جبانتي تشيرفيتيري وتاركوينيا ضمن التراث العالمي"
+          ],
+          [
+            "2021",
+            "دراسة الحمض النووي القديم تضيف أدلة عن تاريخ السكان"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "تقاسمت مدن مثل كايري وتاركوينيا وفولشي وفيي تقاليد ثقافية ودينية، لكنها اتبعت مصالح منفصلة. ولم تجعلها الاجتماعات الدينية والتحالفات مملكة مركزية واحدة. ويفسر التنوع علاقات مع روما شملت التجارة والمصاهرة والتنافس والحرب، لا صراعا دائما بين دولتين موحدتين. [المصدر · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/) [المصدر · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "التجارة وفنون المجتمعات المترابطة"
+      },
+      {
+        "type": "paragraph",
+        "text": "دعمت الثروة الموارد المعدنية والمهارة في صناعة المعادن. وتكشف الأواني اليونانية المستوردة والخزفيات المحلية تبادلا نشطا لا تقليدا سلبيا. عدل الصناع الأشكال والقصص وفق استخداماتهم؛ فوجود أسطورة يونانية على مرآة إتروسكية دليل تفاعل ثقافي، لا على تحول مالكها إلى يوناني. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [المصدر · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تقدم ألواح بيرغي الذهبية شهادة مباشرة نادرة. اكتشفت عام 1964 وتؤرخ بأواخر القرن السادس قبل الميلاد، وتحفظ نصين إتروسكيين وآخر فينيقيا مرتبطين بإهداء ديني لثيفاري فيلياناس من كايري. وتكشف مضامينها المتقاربة غير المتطابقة صلات بالمتوسط الفينيقي، لكنها ليست نظيرا مطابقا لحجر رشيد. [المصدر · www.museoetru.it](https://www.museoetru.it/capolavori/lamine-doro-da-pyrgi)"
+      },
+      {
+        "type": "subheading",
+        "text": "المقابر دليل وليست تعدادا للمجتمع"
+      },
+      {
+        "type": "paragraph",
+        "text": "تحفظ تشيرفيتيري وتاركوينيا مشاهد جنائزية مختلفة. تعيد الحجرات الصخرية بعض ملامح المنازل، وتعرض الرسوم ولائم وموسيقى وألعابا وطقوسا. تكشف الجبانتان المدرجتان لدى اليونسكو العمارة وتصورات الآخرة وعادات الدفن، لكن أفخم آثارهما تمثل أساسا الأسر القادرة على تمويلها. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/1158/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يصور تابوت الزوجين من تشيرفيتيري، المؤرخ بنحو 530–520 قبل الميلاد، زوجين متكئين في وليمة. للمرأة حضور فاعل في صورة نخبوية يختلف عن بعض التقاليد اليونانية. لكن قطعة واحدة لا تثبت مساواة عامة بين الجنسين ولا تصف أحوال جميع الطبقات. [المصدر · www.museoetru.it](https://www.museoetru.it/opere/sarcofago-degli-sposi)"
+      },
+      {
+        "type": "heading",
+        "text": "لغة تقرأ ولا تفهم بالكامل"
+      },
+      {
+        "type": "paragraph",
+        "text": "استخدمت الإتروسكية أبجدية معدلة عن اليونانية. يستطيع الباحثون قراءة النقوش وتحديد أسماء وصلات قرابة وإهداءات وصيغ متكررة. تكمن الصعوبة في المفردات والقواعد وندرة المؤلفات الطويلة الباقية. ووصف اللغة بأنها غير مقروءة يخلط معرفة الحروف بترجمة تراث أدبي كامل. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions)"
+      },
+      {
+        "type": "paragraph",
+        "text": "معظم النقوش الباقية قصيرة، بينما حفظ نص طقسي أطول على كتان أعيد استخدامه للف مومياء مصرية موجودة اليوم في زغرب. تفسر مصادفات الحفظ الفجوة بين مجتمع كتابي متطور وسجل مجتزأ، ولا يعني ضياع الكتب التاريخية أنهم لم يؤلفوها. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions)"
+      },
+      {
+        "type": "heading",
+        "text": "الأصول بين الآثار والروايات والحمض النووي"
+      },
+      {
+        "type": "paragraph",
+        "text": "قدم كتاب القدم روايات متنافسة، منها الهجرة من ليديا أو التطور المحلي في إيطاليا. تختبر الدراسات الحديثة فرضيات محددة بالآثار واللغة والبيولوجيا، بدلا من تحويل رواية قديمة إلى سيرة وطنية كاملة. ولا تفرض اللغة غير الهندوأوروبية وحدها هجرة حديثة من شرق المتوسط. [المصدر · doi.org](https://doi.org/10.1126/sciadv.abi7673) [المصدر · www.shh.mpg.de](https://www.shh.mpg.de/2051738/etruscan-genomes)"
+      },
+      {
+        "type": "paragraph",
+        "text": "حللت دراسة عام 2021 جينومات 82 فردا عبر نحو ألفي سنة، بينها سياقات مرتبطة بالإتروسكيين. وتشابه أصل أفراد العصر الحديدي عموما مع سكان وسط إيطاليا المجاورين، بما يتحدى تفسير الهجرة الجماعية الحديثة المبسط. لا تمثل العينة كل جماعة إتروسكية، ولا تكشف الجينات وحدها لغة الفرد أو هويته الثقافية. [المصدر · doi.org](https://doi.org/10.1126/sciadv.abi7673) [المصدر · www.shh.mpg.de](https://www.shh.mpg.de/2051738/etruscan-genomes)"
+      },
+      {
+        "type": "heading",
+        "text": "كيف أثروا في روما ثم اندمجوا فيها؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تذكر التقاليد الرومانية ملوكا ذوي صلات إتروسكية، خاصة آل تاركوين. دونت الروايات بعد الأحداث المفترضة بزمن طويل وتحتاج المقارنة بالآثار. لكن التأثير أوسع من قوائم الملوك؛ فالعرافة والخبرة الدينية وتصميم المعابد والتمثيل العام تكشف إسهامات ضمن تبادل إيطالي ومتوسطي أشمل. [المصدر · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ضمت روما المدن تدريجيا، وغيرت التحالفات والمواطنة ومشاركة النخب معنى الانتماء. وحلت اللاتينية محل الإتروسكية ببطء، مع استمرار خبراء دينيين وتقاليد أسرية. كان الغزو عنيفا أحيانا والاندماج مسارا اجتماعيا طويلا، فلا يصح تصوير اختفاء مفاجئ أو محو الإكراه وراء التوسع. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions) [المصدر · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يظل الإتروسكيون حاضرين في إهداء يحمل اسما ومقبرة مصورة وتقنية حرفي وطقس ورثته روما. ليست حضارتهم لغزا ينتظر إجابة استعراضية واحدة، بل مجالا تاريخيا تصقله باستمرار القراءة الدقيقة والتنقيب والمقارنة."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/etruscan-art"
+      },
+      {
+        "label": "المصدر · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/etruscan-language-and-inscriptions"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1158/"
+      },
+      {
+        "label": "المصدر · collections.reading.ac.uk",
+        "url": "https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/"
+      },
+      {
+        "label": "المصدر · www.museoetru.it",
+        "url": "https://www.museoetru.it/capolavori/lamine-doro-da-pyrgi"
+      },
+      {
+        "label": "المصدر · www.museoetru.it",
+        "url": "https://www.museoetru.it/opere/sarcofago-degli-sposi"
+      },
+      {
+        "label": "المصدر · doi.org",
+        "url": "https://doi.org/10.1126/sciadv.abi7673"
+      },
+      {
+        "label": "المصدر · www.shh.mpg.de",
+        "url": "https://www.shh.mpg.de/2051738/etruscan-genomes"
+      },
+      {
+        "label": "المصدر · resources.metmuseum.org",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "أين عاش الإتروسكيون؟",
+        "answer": "في إتروريا بوسط إيطاليا، خاصة توسكانا وشمال لاتسيو وأجزاء من أومبريا الحالية، مع امتداد المستوطنات والتأثير خارج هذا المجال."
+      },
+      {
+        "question": "هل لغتهم غير مفككة الرموز؟",
+        "answer": "يمكن قراءة أبجديتها المشتقة من اليونانية وفهم أسماء وكلمات وصيغ كثيرة. لكن ترجمة النصوص الطويلة ومفردات عديدة ما زالت صعبة."
+      },
+      {
+        "question": "هل شكلوا مملكة موحدة؟",
+        "answer": "لا، عاشوا في مدن متعددة تجمعها صلات ثقافية ودينية مع مصالح سياسية منفصلة."
+      },
+      {
+        "question": "هل محاهم الرومان؟",
+        "answer": "حول الغزو والاندماج الروماني مدنهم ولغتهم عبر قرون. واستمر السكان والممارسات داخل المجتمع الروماني، فلا تعني الهزيمة السياسية اختفاء شعب فجأة."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/etruscans-civilization-influence-ancient-rome/",
+    "path": "/es/articles/etruscans-civilization-influence-ancient-rome/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Los etruscos: la civilización que ayudó a dar forma a la antigua Roma",
+    "seoTitle": "Los etruscos: ciudades, lengua e influencia en Roma",
+    "seoTitleAbsolute": true,
+    "description": "Ciudades, tumbas pintadas, comercio e inscripciones etruscas: su influencia en Roma y lo que permiten saber la arqueología y el ADN antiguo.",
+    "excerpt": "Ciudades, tumbas pintadas, comercio e inscripciones etruscas: su influencia en Roma y lo que permiten saber la arqueología y el ADN antiguo.",
+    "headlineHighlights": {
+      "red": "etruscos",
+      "gold": "antigua Roma"
+    },
+    "keywords": [
+      "etruscos",
+      "antigua Roma"
+    ],
+    "searchIntent": "Ciudades, tumbas pintadas, comercio e inscripciones etruscas: su influencia en Roma y lo que permiten saber la arqueología y el ADN antiguo.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/etruscans-civilization-influence-ancient-rome.jpg",
+      "alt": "Ilustración histórica con IA de artesanos, una mujer y un templo etruscos imaginados",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Antes del dominio romano, las ciudades etruscas participaban plenamente en el Mediterráneo. Sus artesanos trabajaban bronce y oro, sus comerciantes cruzaban el mar y sus élites encargaban templos y tumbas pintadas. Llamarlas «misteriosas» recuerda la pérdida de su literatura, pero minimiza la abundancia de objetos, edificios e inscripciones conservados. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [Fuente · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ayudaron a dar forma a la religión, los símbolos públicos y las tradiciones constructivas de Roma. Pero no fueron un simple prólogo destinado a preparar a los romanos. Tenían historias, rivalidades y relaciones propias con griegos, fenicios y otros pueblos de Italia. Esas conexiones explican mejor su trayectoria que una civilización aislada desaparecida de repente. [Fuente · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/) [Fuente · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Etruria: ciudades antes que un imperio único"
+      },
+      {
+        "type": "paragraph",
+        "text": "El núcleo de Etruria se extendía entre el Arno y el Tíber, en la actual Toscana, el norte del Lacio y Umbría. Hubo asentamientos e influencia en el valle del Po y Campania. No eran fronteras nacionales permanentes. La cultura urbana surgió de desarrollos de la Edad del Hierro, incluido el horizonte arqueológico llamado villanoviano. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [Fuente · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_698]]",
+        "caption": "Historia etrusca: cronología de pruebas y transformaciones",
+        "headings": [
+          "Período",
+          "Evolución"
+        ],
+        "rows": [
+          [
+            "Siglos IX–VIII a. C.",
+            "Comunidades de la Edad del Hierro evolucionan hacia la cultura urbana etrusca"
+          ],
+          [
+            "Siglos VII–VI a. C.",
+            "Florecen ciudades, comercio y artes de las élites"
+          ],
+          [
+            "Finales del siglo VI a. C.",
+            "Las láminas de Pirgi registran dedicatorias etruscas y fenicias"
+          ],
+          [
+            "Siglos IV–III a. C.",
+            "Roma absorbe progresivamente las ciudades etruscas"
+          ],
+          [
+            "Siglo I a. C.",
+            "Ciudadanía romana y latinización transforman las identidades"
+          ],
+          [
+            "1964",
+            "Descubrimiento de las láminas de Pirgi"
+          ],
+          [
+            "2004",
+            "Cerveteri y Tarquinia se incorporan al patrimonio mundial"
+          ],
+          [
+            "2021",
+            "Un estudio de ADN antiguo aporta datos sobre la historia demográfica"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Caere, Tarquinia, Vulci y Veyes compartían tradiciones, pero defendían intereses distintos. Reuniones religiosas y alianzas no creaban un reino centralizado. Esa diversidad explica relaciones con Roma hechas de comercio, matrimonios, rivalidad y guerra, no un conflicto continuo entre dos naciones unidas. [Fuente · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/) [Fuente · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Comercio y arte de comunidades conectadas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los recursos mineros y la metalurgia sostuvieron la riqueza. Vasos griegos importados y cerámica local muestran intercambios activos. Los artesanos adaptaban formas y relatos a sus propios usos. Un mito griego en un espejo etrusco refleja traducción cultural, no necesariamente que su dueño se hubiera convertido en griego. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [Fuente · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las láminas de oro de Pirgi ofrecen un testimonio directo excepcional. Halladas en 1964 y fechadas a finales del siglo VI a. C., conservan dos textos etruscos y uno fenicio relacionados con una dedicatoria de Thefarie Velianas de Caere. Sus contenidos próximos, pero no idénticos, iluminan conexiones mediterráneas sin constituir una nueva piedra de Rosetta. [Fuente · www.museoetru.it](https://www.museoetru.it/capolavori/lamine-doro-da-pyrgi)"
+      },
+      {
+        "type": "subheading",
+        "text": "Las tumbas son pruebas, no un censo social"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cerveteri y Tarquinia conservan paisajes funerarios diferentes. Los interiores excavados reproducen rasgos de casas; las pinturas muestran banquetes, música, juegos y ritos. Las necrópolis de la UNESCO revelan arquitectura e ideas del más allá. Sus monumentos más ricos representan sobre todo a familias capaces de financiarlos. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/1158/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El Sarcófago de los Esposos, de Cerveteri, hacia 530–520 a. C., representa a una pareja reclinada en un banquete. La mujer participa activamente en una imagen de élite, distinta de ciertas convenciones griegas. Una obra excepcional no demuestra igualdad universal entre sexos ni describe todas las clases sociales. [Fuente · www.museoetru.it](https://www.museoetru.it/opere/sarcofago-degli-sposi)"
+      },
+      {
+        "type": "heading",
+        "text": "Una lengua legible, pero comprendida parcialmente"
+      },
+      {
+        "type": "paragraph",
+        "text": "El etrusco utilizaba un alfabeto adaptado del griego. Los investigadores leen los signos e identifican nombres, parentescos, dedicatorias y fórmulas. La dificultad está en vocabulario, gramática y escasez de obras extensas. Calificarlo de totalmente ilegible confunde reconocer letras con traducir una tradición literaria completa. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La mayoría de las inscripciones son breves. Un texto ritual más largo sobrevivió en lino reutilizado para envolver una momia egipcia, hoy en Zagreb. Esos azares explican el contraste entre una sociedad letrada y su registro fragmentario. La ausencia de historias conservadas no prueba que nunca se escribieran. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions)"
+      },
+      {
+        "type": "heading",
+        "text": "Orígenes: arqueología, relatos y ADN"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los autores antiguos propusieron orígenes rivales, desde una migración lidia hasta el desarrollo local. La investigación contrasta hipótesis concretas con arqueología, lingüística y biología. Una lengua no indoeuropea no exige por sí sola una migración reciente desde el Mediterráneo oriental. [Fuente · doi.org](https://doi.org/10.1126/sciadv.abi7673) [Fuente · www.shh.mpg.de](https://www.shh.mpg.de/2051738/etruscan-genomes)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un estudio de 2021 analizó genomas de 82 individuos a lo largo de unos dos milenios, incluidos contextos etruscos. Los individuos de la Edad del Hierro compartían ampliamente ascendencia con poblaciones vecinas del centro de Italia, cuestionando una migración masiva reciente. La muestra no representa a todas las comunidades y los genes no revelan por sí solos la lengua hablada. [Fuente · doi.org](https://doi.org/10.1126/sciadv.abi7673) [Fuente · www.shh.mpg.de](https://www.shh.mpg.de/2051738/etruscan-genomes)"
+      },
+      {
+        "type": "heading",
+        "text": "Cómo influyeron en Roma y se integraron en ella"
+      },
+      {
+        "type": "paragraph",
+        "text": "La tradición romana recordaba reyes relacionados con los etruscos, especialmente los Tarquinios. Escritos mucho después de los supuestos hechos, esos relatos requieren comparación arqueológica. La influencia supera las listas regias: adivinación, saber religioso, templos y representación pública muestran aportaciones dentro de intercambios italianos y mediterráneos. [Fuente · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Roma absorbió las ciudades progresivamente; alianzas, ciudadanía y participación de élites transformaron las pertenencias. El latín desplazó poco a poco al etrusco, sin borrar de inmediato especialistas religiosos y tradiciones familiares. Hubo conquista violenta e integración prolongada. Son engañosas tanto la desaparición súbita como la negación de la coerción romana. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions) [Fuente · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Siguen visibles en una dedicatoria con nombre, una tumba pintada, una técnica artesanal o un rito transmitido a Roma. Su civilización no es un enigma pendiente de una respuesta espectacular única, sino un campo histórico que la lectura, la excavación y la comparación siguen afinando."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/etruscan-art"
+      },
+      {
+        "label": "Fuente · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/etruscan-language-and-inscriptions"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1158/"
+      },
+      {
+        "label": "Fuente · collections.reading.ac.uk",
+        "url": "https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/"
+      },
+      {
+        "label": "Fuente · www.museoetru.it",
+        "url": "https://www.museoetru.it/capolavori/lamine-doro-da-pyrgi"
+      },
+      {
+        "label": "Fuente · www.museoetru.it",
+        "url": "https://www.museoetru.it/opere/sarcofago-degli-sposi"
+      },
+      {
+        "label": "Fuente · doi.org",
+        "url": "https://doi.org/10.1126/sciadv.abi7673"
+      },
+      {
+        "label": "Fuente · www.shh.mpg.de",
+        "url": "https://www.shh.mpg.de/2051738/etruscan-genomes"
+      },
+      {
+        "label": "Fuente · resources.metmuseum.org",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Dónde vivían los etruscos?",
+        "answer": "Su núcleo era Etruria, en el centro de Italia, especialmente la Toscana, el norte del Lacio y parte de Umbría. Su influencia y asentamientos superaron ese territorio."
+      },
+      {
+        "question": "¿Su lengua está sin descifrar?",
+        "answer": "Puede leerse el alfabeto derivado del griego y se entienden numerosos nombres, palabras y fórmulas. La traducción completa sigue siendo difícil por el vocabulario y los textos largos que faltan."
+      },
+      {
+        "question": "¿Eran un reino unido?",
+        "answer": "No. Varias ciudades compartían conexiones culturales y religiosas, pero mantenían intereses políticos distintos."
+      },
+      {
+        "question": "¿Roma hizo desaparecer a los etruscos?",
+        "answer": "La conquista e integración transformaron sus ciudades y lengua durante siglos. Personas y prácticas continuaron dentro de la sociedad romana; la derrota política no borró de golpe a una población."
+      }
+    ],
+    "readingTimeMinutes": 6
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/etruscans-civilization-influence-ancient-rome/",
+    "path": "/fr/articles/etruscans-civilization-influence-ancient-rome/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Les Étrusques : la civilisation qui contribua à façonner la Rome antique",
+    "seoTitle": "Les Étrusques : villes, langue et héritage dans Rome",
+    "seoTitleAbsolute": true,
+    "description": "Cités, peintures funéraires, commerce et inscriptions étrusques : leur influence sur Rome et les apports réels de l’archéologie et de l’ADN ancien.",
+    "excerpt": "Cités, peintures funéraires, commerce et inscriptions étrusques : leur influence sur Rome et les apports réels de l’archéologie et de l’ADN ancien.",
+    "headlineHighlights": {
+      "red": "Étrusques",
+      "gold": "Rome antique"
+    },
+    "keywords": [
+      "Étrusques",
+      "Rome antique"
+    ],
+    "searchIntent": "Cités, peintures funéraires, commerce et inscriptions étrusques : leur influence sur Rome et les apports réels de l’archéologie et de l’ADN ancien.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/etruscans-civilization-influence-ancient-rome.jpg",
+      "alt": "Illustration historique par IA d’artisans, d’une femme et d’un temple étrusques imaginés",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Avant la domination romaine, les cités étrusques participent pleinement à la Méditerranée. Leurs artisans travaillent bronze et or, leurs marchands traversent la mer et leurs élites commandent temples et tombes peintes. Le mot « mystérieux » rappelle la perte de leur littérature, mais minimise l’abondance des objets, édifices et inscriptions conservés. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [Source · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ils contribuent à façonner religion, symboles publics et traditions constructives de Rome. Leur histoire ne se limite pourtant pas à préparer celle des Romains. Leurs communautés possèdent leurs propres rivalités et relations avec Grecs, Phéniciens et autres peuples d’Italie. Ces liens éclairent mieux leur parcours que l’image d’une civilisation isolée disparue soudainement. [Source · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/) [Source · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "L’Étrurie : des cités plutôt qu’un empire unique"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le cœur de l’Étrurie se situe entre Arno et Tibre, dans l’actuelle Toscane, le nord du Latium et l’Ombrie. Implantations et influence atteignent aussi la vallée du Pô et la Campanie. Ces espaces mouvants ne sont pas des frontières nationales. La culture urbaine se forme à partir de développements de l’âge du fer, dont l’horizon dit villanovien. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [Source · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_698]]",
+        "caption": "Les Étrusques : chronologie des traces et des transformations",
+        "headings": [
+          "Période",
+          "Évolution"
+        ],
+        "rows": [
+          [
+            "IXe–VIIIe siècles av. J.-C.",
+            "Les communautés de l’âge du fer évoluent vers la culture urbaine étrusque"
+          ],
+          [
+            "VIIe–VIe siècles av. J.-C.",
+            "Essor des cités, du commerce et des arts des élites"
+          ],
+          [
+            "Fin du VIe siècle av. J.-C.",
+            "Dédicaces étrusques et phéniciennes sur les lamelles de Pyrgi"
+          ],
+          [
+            "IVe–IIIe siècles av. J.-C.",
+            "Rome absorbe progressivement les cités étrusques"
+          ],
+          [
+            "Ier siècle av. J.-C.",
+            "Citoyenneté romaine et latinisation transforment les identités"
+          ],
+          [
+            "1964",
+            "Découverte des lamelles de Pyrgi"
+          ],
+          [
+            "2004",
+            "Inscription des nécropoles de Cerveteri et Tarquinia au patrimoine mondial"
+          ],
+          [
+            "2021",
+            "Une étude d’ADN ancien éclaire l’histoire des populations"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Caere, Tarquinia, Vulci ou Véies partagent des traditions sans défendre toujours les mêmes intérêts. Réunions religieuses et alliances ne créent pas un royaume centralisé. Cette diversité explique des relations avec Rome faites d’échanges, de mariages, de rivalités et de guerres, plutôt qu’un affrontement continu entre deux nations unies. [Source · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/) [Source · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Commerce et arts d’un monde connecté"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ressources minières et métallurgie soutiennent la richesse. Vases grecs importés et productions locales témoignent d’échanges actifs. Les artisans adaptent formes et récits à leurs usages. Un mythe grec sur un miroir étrusque révèle une traduction culturelle, pas nécessairement une identité grecque de son propriétaire. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-art) [Source · collections.reading.ac.uk](https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les lamelles d’or de Pyrgi offrent un témoignage direct rare. Découvertes en 1964 et datées de la fin du VIe siècle av. J.-C., elles portent deux textes étrusques et un phénicien liés à une dédicace de Thefarie Velianas de Caere. Leurs contenus proches mais non identiques éclairent les relations méditerranéennes sans constituer une nouvelle pierre de Rosette. [Source · www.museoetru.it](https://www.museoetru.it/capolavori/lamine-doro-da-pyrgi)"
+      },
+      {
+        "type": "subheading",
+        "text": "Les tombes : des preuves, pas un recensement"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cerveteri et Tarquinia conservent des paysages funéraires différents. Des intérieurs taillés dans la roche reprennent la maison ; les peintures montrent banquets, musique, jeux et rites. Ces nécropoles inscrites à l’UNESCO éclairent architecture, pratiques et au-delà imaginé. Les monuments les plus riches représentent surtout les familles capables de les financer. [Source · whc.unesco.org](https://whc.unesco.org/en/list/1158/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le Sarcophage des Époux, de Cerveteri, vers 530–520 av. J.-C., représente un couple allongé au banquet. La femme y occupe une place active dans une image d’élite, différente de certaines conventions grecques. Cette œuvre ne suffit toutefois pas à établir une égalité générale des sexes ni la condition de toutes les classes sociales. [Source · www.museoetru.it](https://www.museoetru.it/opere/sarcofago-degli-sposi)"
+      },
+      {
+        "type": "heading",
+        "text": "Une langue lisible, mais partiellement comprise"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’étrusque utilise un alphabet adapté du grec. Les chercheurs lisent les signes et reconnaissent noms, parentés, dédicaces et formules. Les difficultés concernent vocabulaire, grammaire et rareté des textes longs. Dire la langue entièrement illisible confond lecture de l’alphabet et traduction de toute une tradition littéraire. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La plupart des inscriptions sont brèves. Un texte rituel plus long subsiste sur du lin réemployé pour envelopper une momie égyptienne, aujourd’hui à Zagreb. Ces hasards de conservation expliquent le contraste entre société lettrée et archives fragmentaires. L’absence d’histoires conservées ne prouve pas qu’elles n’aient jamais existé. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions)"
+      },
+      {
+        "type": "heading",
+        "text": "Origines : archéologie, récits et ADN"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les auteurs anciens proposent des origines concurrentes, dont une migration lydienne ou un développement local. La recherche confronte des hypothèses précises aux données archéologiques, linguistiques et biologiques. Une langue non indo-européenne n’impose pas à elle seule une migration récente depuis la Méditerranée orientale. [Source · doi.org](https://doi.org/10.1126/sciadv.abi7673) [Source · www.shh.mpg.de](https://www.shh.mpg.de/2051738/etruscan-genomes)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une étude de 2021 analyse les génomes de 82 individus sur environ deux millénaires, dont des contextes étrusques. Les personnes de l’âge du fer partagent largement l’ascendance de populations voisines d’Italie centrale, ce qui complique l’idée d’une migration massive récente. Cet échantillon ne représente pas toutes les communautés et les gènes ne révèlent pas la langue parlée. [Source · doi.org](https://doi.org/10.1126/sciadv.abi7673) [Source · www.shh.mpg.de](https://www.shh.mpg.de/2051738/etruscan-genomes)"
+      },
+      {
+        "type": "heading",
+        "text": "Leur influence sur Rome et leur intégration"
+      },
+      {
+        "type": "paragraph",
+        "text": "La tradition romaine évoque des rois liés aux Étrusques, notamment les Tarquins. Rédigés bien après les événements supposés, ces récits demandent confrontation avec l’archéologie. L’influence dépasse les listes royales : divination, expertise religieuse, temples et représentation publique révèlent des apports au sein d’échanges italiens et méditerranéens. [Source · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rome absorbe progressivement les cités ; alliances, citoyenneté et participation des élites transforment les appartenances. Le latin remplace peu à peu l’étrusque, sans faire disparaître immédiatement spécialistes religieux et traditions familiales. La conquête peut être violente, et l’intégration dure longtemps. Il faut éviter autant la disparition soudaine que l’effacement de la contrainte romaine. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/etruscan-language-and-inscriptions) [Source · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ils restent visibles dans une dédicace nommée, une tombe peinte, un savoir-faire ou un rite transmis à Rome. Leur civilisation n’est pas une énigme attendant une réponse spectaculaire unique. Elle est un domaine historique que lecture, fouille et comparaison continuent d’affiner."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/etruscan-art"
+      },
+      {
+        "label": "Source · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/etruscan-language-and-inscriptions"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1158/"
+      },
+      {
+        "label": "Source · collections.reading.ac.uk",
+        "url": "https://collections.reading.ac.uk/ure-museum/explore/online-exhibitions/discover-the-etruscans/"
+      },
+      {
+        "label": "Source · www.museoetru.it",
+        "url": "https://www.museoetru.it/capolavori/lamine-doro-da-pyrgi"
+      },
+      {
+        "label": "Source · www.museoetru.it",
+        "url": "https://www.museoetru.it/opere/sarcofago-degli-sposi"
+      },
+      {
+        "label": "Source · doi.org",
+        "url": "https://doi.org/10.1126/sciadv.abi7673"
+      },
+      {
+        "label": "Source · www.shh.mpg.de",
+        "url": "https://www.shh.mpg.de/2051738/etruscan-genomes"
+      },
+      {
+        "label": "Source · resources.metmuseum.org",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Etruscan_Art_in_The_Metropolitan_Museum.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Où vivaient les Étrusques ?",
+        "answer": "En Étrurie, dans l’Italie centrale, surtout en Toscane, au nord du Latium et dans une partie de l’Ombrie. Leur influence dépasse ce noyau."
+      },
+      {
+        "question": "Leur langue est-elle indéchiffrée ?",
+        "answer": "L’alphabet issu du grec se lit et de nombreux noms, mots et formules sont compris. La traduction complète reste difficile faute de textes longs et de vocabulaire connu."
+      },
+      {
+        "question": "Forment-ils un royaume unifié ?",
+        "answer": "Non. Plusieurs cités partagent des liens culturels et religieux tout en défendant des intérêts politiques distincts."
+      },
+      {
+        "question": "Rome les fait-elle disparaître ?",
+        "answer": "Conquête et intégration transforment villes et langue sur plusieurs siècles. Populations et pratiques continuent dans la société romaine ; une défaite politique n’efface pas instantanément un peuple."
+      }
+    ],
+    "readingTimeMinutes": 6
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/extinct-animals-lost-creatures-planet/",
     "path": "/ar/articles/extinct-animals-lost-creatures-planet/",
     "kind": "article",
@@ -185484,6 +186150,672 @@
       }
     ],
     "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/fatimid-caliphate-cairo-history/",
+    "path": "/ar/articles/fatimid-caliphate-cairo-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "الخلافة الفاطمية: الإمبراطورية التي أسست القاهرة",
+    "seoTitle": "الخلافة الفاطمية: تأسيس القاهرة والأزهر والإرث الحضاري",
+    "seoTitleAbsolute": true,
+    "description": "من النشأة في شمال أفريقيا عام 909 إلى تأسيس القاهرة سنة 969: الإمامة الإسماعيلية والأزهر والتجارة والفنون ونهاية الخلافة عام 1171.",
+    "excerpt": "من النشأة في شمال أفريقيا عام 909 إلى تأسيس القاهرة سنة 969: الإمامة الإسماعيلية والأزهر والتجارة والفنون ونهاية الخلافة عام 1171.",
+    "headlineHighlights": {
+      "red": "الخلافة الفاطمية",
+      "gold": "أسست القاهرة"
+    },
+    "keywords": [
+      "الخلافة الفاطمية",
+      "أسست القاهرة"
+    ],
+    "searchIntent": "من النشأة في شمال أفريقيا عام 909 إلى تأسيس القاهرة سنة 969: الإمامة الإسماعيلية والأزهر والتجارة والفنون ونهاية الخلافة عام 1171.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/fatimid-caliphate-cairo-history.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لبلاط فاطمي متخيل أمام القاهرة قيد البناء",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "نشأت القاهرة مقرا جديدا للقوة الإمبراطورية ضمن مجال مأهول. ففي 969 فتح جوهر مصر للمعز لدين الله وأسس مدينة للبلاط شمال الفسطاط. وكانت السلالة الفاطمية قد ظهرت في شمال أفريقيا قبل عقود، لذلك يمتد تاريخها من المغرب إلى النيل، لا من مدينة بنيت على أرض خالية. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [المصدر · egymonuments.gov.eg](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تؤرخ الخلافة الفاطمية عادة بين 909 و1171، وجمعت دعوى إسماعيلية شيعية للقيادة الدينية العامة بمتطلبات حكم المدن والجيوش والتجارة. وتغيرت أراضيها ونفوذها مرارا، فلا تعبر خريطة تجمع ممتلكاتها في أزمنة مختلفة عن إمبراطورية ثابتة طوال أكثر من قرنين. [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "heading",
+        "text": "النشأة في شمال أفريقيا وقيام خلافة منافسة"
+      },
+      {
+        "type": "paragraph",
+        "text": "اعتمدت الحركة بقوة على جماعات كتامة الأمازيغية وقيادة الداعية أبي عبد الله الشيعي. ومهد سقوط الأغالبة عام 909 للمهدي الذي أعلن سلطته الخليفية علنا في مطلع 910. لذلك لا يلزم تطابق سنة البداية الاصطلاحية للسلالة مع تاريخ مراسم تول محددة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_697]]",
+        "caption": "التسلسل الفاطمي: من إفريقية إلى مصر",
+        "headings": [
+          "التاريخ",
+          "المحطة"
+        ],
+        "rows": [
+          [
+            "909–910",
+            "سقوط الأغالبة وترسيخ المهدي الحكم الخليفي في إفريقية"
+          ],
+          [
+            "947",
+            "تأسيس المنصورية عاصمة في شمال أفريقيا"
+          ],
+          [
+            "969",
+            "جوهر يفتح مصر ويؤسس مدينة البلاط الجديدة بالقاهرة"
+          ],
+          [
+            "970–972",
+            "بناء الجامع الأزهر وافتتاحه"
+          ],
+          [
+            "973",
+            "المعز ينقل بلاطه إلى مصر"
+          ],
+          [
+            "1005",
+            "الحاكم يؤسس دار العلم"
+          ],
+          [
+            "أواخر القرن الحادي عشر",
+            "وزراء عسكريون يعيدون تشكيل الحكم وتحصينات القاهرة"
+          ],
+          [
+            "1171",
+            "صلاح الدين ينهي الخلافة الفاطمية"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "يرجع الاسم إلى فاطمة بنت النبي محمد التي نسب الحكام أنفسهم إليها. دعمت هذه السلسلة دعواهم للإمامة ونافست الشرعية العباسية. ونقل الأنصار والخصوم روايات متعارضة عن النسب. ويمكن شرح الدعوى الدينية والسياسية دون تبني سجال وسيط أو حكم مذهبي معاصر. [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قبل مصر طور الفاطميون عواصم في شمال أفريقيا، منها المهدية والمنصورية التي تأسست عام 947. كانت مراكز إدارة ومراسم داخل مجال تتنافس فيه الولاءات الدينية والسياسية. ومثل فتح مصر إعادة توجيه كبرى لدولة قائمة، لا نشأة السلالة نفسها. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/)"
+      },
+      {
+        "type": "heading",
+        "text": "تأسيس القاهرة سنة 969"
+      },
+      {
+        "type": "paragraph",
+        "text": "ضمت مدينة جوهر البلاط الفاطمي ومؤسساته، وحمل اسم القاهرة معنى يتناسب مع الطموح الإمبراطوري. وظلت الفسطاط مركزا حضريا مجاورا مهما. نمت القاهرة الحديثة من تفاعل هذه التجمعات واندماجها اللاحق، فلا يعني التأسيس إنشاء المدينة المعاصرة كلها دفعة واحدة. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [المصدر · egymonuments.gov.eg](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "نقل المعز بلاطه إلى مصر عام 973، وهو حدث منفصل عن فتح جوهر قبل أربعة أعوام. ويفسر التمييز اختلاف التواريخ المرتبطة باتخاذ القاهرة عاصمة. واعتمدت الأراضي الغربية بصورة متزايدة على حكام مفوضين، منهم الزيريون، بينما أصبحت مصر المقر الرئيسي للأئمة الخلفاء. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "subheading",
+        "text": "الأزهر ودار العلم"
+      },
+      {
+        "type": "paragraph",
+        "text": "تأسس الأزهر جامعا للمدينة الجديدة، وبدأ بناؤه عام 970 وافتتح عام 972. وصار مركزا للتعليم والمراسم الفاطمية. لكن وصفه بجامعة حديثة منذ يومه الأول يخفي تطور التعليم المرتبط بالمساجد والمؤسسات اللاحقة، كما تختلف هويته السنية الحالية عن نشأته الإسماعيلية. [المصدر · www.iis.ac.uk](https://www.iis.ac.uk/multimedia/al-azhar-fatimid-cairo/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أسس الحاكم عام 1005 دار العلم، وزودها بمكتبة وتعليم في موضوعات دينية وغير دينية. واتصل النشاط العلمي بالدعوة الإسماعيلية المنظمة وباهتمامات فكرية أوسع. فلم تكن المؤسسة جامعة بحثية علمانية بمعنى اليوم، ولا مجرد مخزن كتب منفصل عن سياسته. [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/)"
+      },
+      {
+        "type": "heading",
+        "text": "التجارة والحرف ومجتمع متنوع"
+      },
+      {
+        "type": "paragraph",
+        "text": "دعمت الموارد الزراعية وموقع مصر بين طرق المتوسط والبحر الأحمر نفقات البلاط والتبادل الحضري. وتطلبت الإدارة الضرائب والسجلات والموظفين المختصين. وتكشف جنيزة الفسطاط التي حفظتها الجماعة اليهودية عن الأسر والشبكات التجارية عبر الرسائل والعقود. ولا تنتمي جميع وثائقها إلى العصر الفاطمي، لذا يلزم تأريخ كل وثيقة في سياقها. [المصدر · www.libraries.cam.ac.uk](https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تكشف التحف الفاخرة مهارة صناع تقل شهرتهم غالبا عن الخلفاء. وتداولت الرعاية والتجارة الخزف ذي البريق المعدني والخشب المنحوت والمنسوجات والحلي والبلور الصخري. وجاورت الأشكال البشرية والحيوانية الزخارف النباتية والهندسية، بما يعكس تنوع الممارسات بين المواد والورش. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171)"
+      },
+      {
+        "type": "paragraph",
+        "text": "حكمت نخبة إسماعيلية سكانا بينهم سنة ومسيحيون ويهود. وتولى أفراد من خلفيات مختلفة مناصب مهمة، لكن الأوضاع القانونية لم تكن متساوية والسياسات تغيرت بين الحكام. لذلك لا يعني التنوع في البلاط مساواة دينية دائمة، إذ تشمل السجلات فترات تقييد واضطهاد أيضا. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler) [المصدر · www.cambridge.org](https://www.cambridge.org/core/books/abs/cambridge-history-of-egypt/fatimid-state-9691171/080331DBC1E5357E041934999E235B78)"
+      },
+      {
+        "type": "heading",
+        "text": "الأزمات والوزراء العسكريون والنهاية عام 1171"
+      },
+      {
+        "type": "paragraph",
+        "text": "تغير توازن الخليفة والجيش والإدارة مع الزمن. ومن أواخر القرن الحادي عشر ركز وزراء عسكريون مثل بدر الجمالي السلطة وأعادوا تشكيل دفاعات العاصمة. وتشهد البوابات الضخمة الباقية على هذه المرحلة، ولا تنتمي تلقائيا إلى تأسيس جوهر سنة 969. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أضعفت نزاعات الخلافة وخسارة الأقاليم وتنافس القوى العسكرية الدولة. وفي 1171 أنهى صلاح الدين الحكم الفاطمي وأعاد الاعتراف بالخليفة العباسي في مصر. كان ذلك تحولا في السيادة السياسية والدينية، لا اختفاء لسكان القاهرة أو انتهاء لأهميتها، إذ استمرت تحت الأيوبيين ثم المماليك. [المصدر · egymonuments.gov.eg](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي بقي من الإنجاز الفاطمي؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يربط الأزهر وجامع الحاكم والأقمر والبوابات الباقية التاريخ الفاطمي بالمدينة، رغم التعديل والترميم اللاحقين. ويضم القاهرة التاريخية المدرجة لدى اليونسكو آثار سلالات كثيرة وازدهارا لاحقا في القرن الرابع عشر. لذلك لا يجوز اعتبار الأفق المركب في رسم تاريخي منظرا دقيقا للقرن العاشر. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/89/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تجاوز الإرث تسمية عاصمة؛ فقد وجهت السلالة مشروعا إمبراطوريا شمال أفريقيا نحو مصر، وبنت مؤسسات علمية ورعت فنونا مميزة وتركت سجلات لمجتمع مترابط. وبقيت القاهرة بعد مؤسسيها لأنها صارت أكثر من بلاط، فضاء مستمرا لجماعات واقتصادات وحكومات متعاقبة."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171"
+      },
+      {
+        "label": "المصدر · egymonuments.gov.eg",
+        "url": "https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/89/"
+      },
+      {
+        "label": "المصدر · www.iis.ac.uk",
+        "url": "https://www.iis.ac.uk/multimedia/al-azhar-fatimid-cairo/"
+      },
+      {
+        "label": "المصدر · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/"
+      },
+      {
+        "label": "المصدر · www.libraries.cam.ac.uk",
+        "url": "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit"
+      },
+      {
+        "label": "المصدر · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/fatimiler"
+      },
+      {
+        "label": "المصدر · www.cambridge.org",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-egypt/fatimid-state-9691171/080331DBC1E5357E041934999E235B78"
+      }
+    ],
+    "faq": [
+      {
+        "question": "من أسس القاهرة عام 969؟",
+        "answer": "أسس القائد الفاطمي جوهر مدينة البلاط الجديدة بعد فتح مصر للمعز لدين الله، الذي نقل بلاطه إليها عام 973."
+      },
+      {
+        "question": "هل كان الفاطميون سنة أم شيعة؟",
+        "answer": "كانت السلالة الحاكمة شيعية إسماعيلية، وحكمت مجتمعات متنوعة تضم أعدادا كبيرة من المسلمين السنة ومسيحيين ويهودا."
+      },
+      {
+        "question": "هل أسس الفاطميون كامل القاهرة الحالية؟",
+        "answer": "لا، كانت الفسطاط وتجمعات أخرى موجودة من قبل، وبنت سلالات لاحقة أو أعادت بناء أجزاء كبيرة من المدينة التاريخية الباقية."
+      },
+      {
+        "question": "ماذا حدث سنة 1171؟",
+        "answer": "أنهى صلاح الدين الخلافة الفاطمية وأعاد الاعتراف بالخليفة العباسي في مصر، بينما استمرت القاهرة ومؤسساتها تحت حكم جديد."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/fatimid-caliphate-cairo-history/",
+    "path": "/es/articles/fatimid-caliphate-cairo-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "El califato fatimí: el imperio que fundó El Cairo",
+    "seoTitle": "Califato fatimí: El Cairo, al-Azhar y su legado",
+    "seoTitleAbsolute": true,
+    "description": "De sus orígenes norteafricanos en 909 a la fundación de El Cairo en 969: autoridad ismailí, al-Azhar, comercio, arte y final del califato en 1171.",
+    "excerpt": "De sus orígenes norteafricanos en 909 a la fundación de El Cairo en 969: autoridad ismailí, al-Azhar, comercio, arte y final del califato en 1171.",
+    "headlineHighlights": {
+      "red": "califato fatimí",
+      "gold": "fundó El Cairo"
+    },
+    "keywords": [
+      "califato fatimí",
+      "fundó El Cairo"
+    ],
+    "searchIntent": "De sus orígenes norteafricanos en 909 a la fundación de El Cairo en 969: autoridad ismailí, al-Azhar, comercio, arte y final del califato en 1171.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/fatimid-caliphate-cairo-history.jpg",
+      "alt": "Ilustración histórica con IA de una corte fatimí imaginada ante El Cairo en construcción",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El Cairo nació como nueva sede imperial en un territorio ya habitado. En 969, el general Yawhar conquistó Egipto para el califa fatimí al-Muizz y fundó una ciudad cortesana al norte de Fustat. La dinastía había surgido décadas antes en el norte de África: su historia conecta el Magreb con el Nilo. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Fuente · egymonuments.gov.eg](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fechado convencionalmente entre 909 y 1171, el califato unió una pretensión ismailí de liderazgo religioso universal con las exigencias prácticas de gobernar ciudades, ejércitos y comercio. Sus territorios cambiaron repetidamente. Un mapa que reúna posesiones de distintas épocas no representa un imperio inmutable durante más de dos siglos. [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "heading",
+        "text": "Orígenes norteafricanos y un califato rival"
+      },
+      {
+        "type": "paragraph",
+        "text": "El movimiento dependió mucho de las comunidades amazigh kutama y del predicador Abu Abd Allah al-Shii. La caída aglabí de 909 abrió paso a al-Mahdi, cuya asunción pública de la autoridad califal llegó a comienzos de 910. Por eso el comienzo convencional de la dinastía puede diferir de una ceremonia de acceso concreta. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_697]]",
+        "caption": "Cronología fatimí: de Ifriqiya a Egipto",
+        "headings": [
+          "Fecha",
+          "Hito"
+        ],
+        "rows": [
+          [
+            "909–910",
+            "Caen los aglabíes y al-Mahdi establece el poder califal"
+          ],
+          [
+            "947",
+            "Fundación de al-Mansuriyya en el norte de África"
+          ],
+          [
+            "969",
+            "Yawhar conquista Egipto y funda la nueva ciudad cortesana de El Cairo"
+          ],
+          [
+            "970–972",
+            "Construcción e inauguración de al-Azhar"
+          ],
+          [
+            "973",
+            "Al-Muizz traslada su corte a Egipto"
+          ],
+          [
+            "1005",
+            "Al-Hakim funda la Casa del Saber"
+          ],
+          [
+            "Finales del siglo XI",
+            "Los visires militares transforman gobierno y fortificaciones"
+          ],
+          [
+            "1171",
+            "Saladino pone fin al califato fatimí"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "El nombre alude a Fátima, hija del profeta Mahoma, de quien los soberanos afirmaban descender. El linaje sostenía su pretensión al imamato y competía con la legitimidad abasí. Partidarios y rivales transmitieron versiones enfrentadas. Explicarlo no exige adoptar una polémica medieval ni un veredicto confesional moderno. [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Antes de Egipto, el califato desarrolló capitales norteafricanas, como Mahdía y al-Mansuriyya, fundada en 947. Eran centros administrativos y ceremoniales en una región de lealtades rivales. La conquista egipcia reorientó un Estado existente; no creó la dinastía. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/)"
+      },
+      {
+        "type": "heading",
+        "text": "La fundación de El Cairo en 969"
+      },
+      {
+        "type": "paragraph",
+        "text": "La ciudad de Yawhar alojaba la corte y sus instituciones. Al-Qahira, traducido habitualmente como «la victoriosa», expresaba ambición imperial. Fustat siguió siendo un núcleo vecino esencial. El Cairo moderno surgió de la interacción e integración posterior de esos asentamientos, no de construir de golpe toda la metrópoli actual. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Fuente · egymonuments.gov.eg](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Al-Muizz trasladó su corte a Egipto en 973, cuatro años después de la conquista. Distinguir ambos hechos explica las diferentes fechas asociadas al rango de capital. Los territorios occidentales dependieron más de poderes delegados, entre ellos los ziríes, mientras Egipto se convirtió en sede principal de los imanes-califas. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "subheading",
+        "text": "Al-Azhar y la Casa del Saber"
+      },
+      {
+        "type": "paragraph",
+        "text": "Al-Azhar nació como mezquita congregacional de la nueva ciudad, iniciada en 970 e inaugurada en 972. Acogió enseñanza y ceremonias fatimíes. Presentarla desde el primer día como una universidad moderna ocultaría la evolución institucional. Su identidad suní actual también difiere de la fundación ismailí. [Fuente · www.iis.ac.uk](https://www.iis.ac.uk/multimedia/al-azhar-fatimid-cairo/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 1005, al-Hakim fundó la Dar al-Ilm, Casa del Saber, con biblioteca y enseñanza religiosa y no religiosa. La actividad se relacionaba con la misión ismailí organizada, la dawa, y con intereses intelectuales más amplios. No era una universidad secular moderna ni un depósito de libros ajeno a la política. [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/)"
+      },
+      {
+        "type": "heading",
+        "text": "Comercio, artesanía y una sociedad diversa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los recursos agrícolas y la posición entre rutas mediterráneas y del mar Rojo sostuvieron la corte y el intercambio. La administración dependía de impuestos, registros y funcionarios. La Genizá de Fustat, conservada por la comunidad judía, revela hogares y redes comerciales mediante cartas y contratos. Sus documentos abarcan varias épocas y deben fecharse individualmente. [Fuente · www.libraries.cam.ac.uk](https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los objetos de lujo muestran la destreza de artesanos menos conocidos que los califas. Cerámica de reflejo metálico, madera tallada, textiles, joyas y cristal de roca circularon por patronazgo e intercambio. Figuras humanas y animales convivían con motivos vegetales y geométricos, reflejando prácticas diversas según materiales y talleres. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una élite ismailí gobernaba a suníes, cristianos y judíos. Personas de distintos orígenes podían ocupar cargos importantes, pero los estatutos jurídicos eran desiguales y las políticas variaban. El cosmopolitismo cortesano no significó igualdad religiosa permanente: las restricciones y persecuciones también pertenecen a su historia. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler) [Fuente · www.cambridge.org](https://www.cambridge.org/core/books/abs/cambridge-history-of-egypt/fatimid-state-9691171/080331DBC1E5357E041934999E235B78)"
+      },
+      {
+        "type": "heading",
+        "text": "Crisis, visires militares y final del califato"
+      },
+      {
+        "type": "paragraph",
+        "text": "El equilibrio entre califa, ejército y administración cambió. Desde finales del siglo XI, visires militares como Badr al-Yamali concentraron autoridad y reforzaron las defensas. Las puertas monumentales conservadas testimonian esa fase, distinta de la fundación de Yawhar en 969. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las disputas sucesorias, pérdidas territoriales y rivalidades militares debilitaron el califato. En 1171, Saladino terminó con el poder fatimí y restableció el reconocimiento del califa abasí. Ese cambio de soberanía no borró a la población ni la importancia de El Cairo, que continuó bajo ayubíes y después mamelucos. [Fuente · egymonuments.gov.eg](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "heading",
+        "text": "¿Qué queda del legado fatimí?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Al-Azhar, la mezquita de al-Hakim, al-Aqmar y las puertas vinculan esa historia con la ciudad, pese a posteriores transformaciones. El Cairo histórico de la UNESCO reúne varias dinastías y otro gran florecimiento en el siglo XIV. Un panorama compuesto no puede presentarse como una vista exacta del siglo X. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/89/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El legado superó el nombre de una capital. La dinastía orientó hacia Egipto un proyecto imperial norteafricano, desarrolló instituciones de saber y artes distintivas y dejó registros de una sociedad conectada. El Cairo sobrevivió a sus fundadores porque se convirtió en mucho más que una corte: una ciudad de comunidades, intercambios y gobiernos sucesivos."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171"
+      },
+      {
+        "label": "Fuente · egymonuments.gov.eg",
+        "url": "https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/89/"
+      },
+      {
+        "label": "Fuente · www.iis.ac.uk",
+        "url": "https://www.iis.ac.uk/multimedia/al-azhar-fatimid-cairo/"
+      },
+      {
+        "label": "Fuente · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/"
+      },
+      {
+        "label": "Fuente · www.libraries.cam.ac.uk",
+        "url": "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit"
+      },
+      {
+        "label": "Fuente · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/fatimiler"
+      },
+      {
+        "label": "Fuente · www.cambridge.org",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-egypt/fatimid-state-9691171/080331DBC1E5357E041934999E235B78"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Quién fundó El Cairo en 969?",
+        "answer": "El general fatimí Yawhar fundó la nueva ciudad cortesana tras conquistar Egipto para al-Muizz. El califa trasladó allí su corte en 973."
+      },
+      {
+        "question": "¿Los fatimíes eran suníes o chiíes?",
+        "answer": "La dinastía era chií ismailí. Gobernaba poblaciones diversas, con numerosos musulmanes suníes y comunidades cristianas y judías."
+      },
+      {
+        "question": "¿Fundaron todo el actual El Cairo?",
+        "answer": "No. Fustat y otros asentamientos ya existían. Buena parte de la ciudad histórica conservada fue construida o reconstruida por dinastías posteriores."
+      },
+      {
+        "question": "¿Qué ocurrió en 1171?",
+        "answer": "Saladino terminó con el califato fatimí y restableció en Egipto el reconocimiento del califa abasí. La ciudad y sus instituciones continuaron bajo nuevos gobernantes."
+      }
+    ],
+    "readingTimeMinutes": 6
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/fatimid-caliphate-cairo-history/",
+    "path": "/fr/articles/fatimid-caliphate-cairo-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Le califat fatimide : l’empire qui fonda Le Caire",
+    "seoTitle": "Califat fatimide : Le Caire, al-Azhar et son héritage",
+    "seoTitleAbsolute": true,
+    "description": "Des origines nord-africaines en 909 à la fondation du Caire en 969 : pouvoir ismaélien, al-Azhar, échanges, arts et fin du califat en 1171.",
+    "excerpt": "Des origines nord-africaines en 909 à la fondation du Caire en 969 : pouvoir ismaélien, al-Azhar, échanges, arts et fin du califat en 1171.",
+    "headlineHighlights": {
+      "red": "califat fatimide",
+      "gold": "fonda Le Caire"
+    },
+    "keywords": [
+      "califat fatimide",
+      "fonda Le Caire"
+    ],
+    "searchIntent": "Des origines nord-africaines en 909 à la fondation du Caire en 969 : pouvoir ismaélien, al-Azhar, échanges, arts et fin du califat en 1171.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/fatimid-caliphate-cairo-history.jpg",
+      "alt": "Illustration historique par IA d’une cour fatimide imaginée devant un Caire en construction",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le Caire naît comme nouveau siège impérial dans un territoire déjà habité. En 969, le général Jawhar conquiert l’Égypte pour le calife fatimide al-Mu’izz et fonde une cité de cour au nord de Fustat. La dynastie s’est formée auparavant en Afrique du Nord. Son histoire relie donc le Maghreb au Nil. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Source · egymonuments.gov.eg](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Daté conventionnellement de 909 à 1171, le califat associe une prétention ismaélienne à la direction religieuse universelle aux exigences concrètes du gouvernement. Territoires et influence changent souvent. Une carte réunissant ses possessions à des dates différentes ne décrit pas un empire immuable pendant plus de deux siècles. [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "heading",
+        "text": "Des origines nord-africaines à un califat rival"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le mouvement s’appuie largement sur les communautés amazighes kutama et sur le prédicateur Abu Abd Allah al-Shi’i. La chute des Aghlabides en 909 ouvre la voie à al-Mahdi, qui assume publiquement le pouvoir califal au début de 910. Le début conventionnel de la dynastie et une cérémonie d’avènement peuvent donc avoir des dates différentes. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_697]]",
+        "caption": "Chronologie fatimide : de l’Ifriqiya à l’Égypte",
+        "headings": [
+          "Date",
+          "Repère"
+        ],
+        "rows": [
+          [
+            "909–910",
+            "Chute des Aghlabides et installation du pouvoir califal d’al-Mahdi"
+          ],
+          [
+            "947",
+            "Fondation d’al-Mansuriyya en Afrique du Nord"
+          ],
+          [
+            "969",
+            "Jawhar conquiert l’Égypte et fonde la cité de cour du Caire"
+          ],
+          [
+            "970–972",
+            "Construction et inauguration d’al-Azhar"
+          ],
+          [
+            "973",
+            "Al-Mu’izz transfère sa cour en Égypte"
+          ],
+          [
+            "1005",
+            "Al-Hakim fonde la Maison du savoir"
+          ],
+          [
+            "Fin du XIe siècle",
+            "Les vizirs militaires transforment gouvernement et fortifications"
+          ],
+          [
+            "1171",
+            "Saladin met fin au califat fatimide"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Le nom renvoie à Fatima, fille du prophète Muhammad, dont les souverains revendiquent la descendance. Cette généalogie fonde leur prétention à l’imamat et concurrence la légitimité abbasside. Partisans et adversaires transmettent des récits opposés. L’historien peut expliquer cette revendication sans reprendre une polémique médiévale ou un jugement confessionnel. [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Avant l’Égypte, le califat développe des capitales nord-africaines, dont Mahdia et al-Mansuriyya, fondée en 947. Ces centres administratifs et cérémoniels s’inscrivent dans un espace de fidélités concurrentes. La conquête égyptienne réoriente un État existant ; elle ne crée pas la dynastie. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/)"
+      },
+      {
+        "type": "heading",
+        "text": "La fondation du Caire en 969"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cité de Jawhar accueille la cour et ses institutions. Al-Qahira, souvent traduit par « la victorieuse », exprime une ambition impériale. Fustat demeure un centre voisin essentiel. Le Caire moderne résulte de leurs interactions et de leur intégration ultérieure, pas de la construction immédiate de toute la métropole actuelle. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Source · egymonuments.gov.eg](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Al-Mu’izz transfère sa cour en Égypte en 973, quatre ans après la conquête. Distinguer les deux événements explique les dates différentes associées au statut de capitale. À l’ouest, les territoires dépendent davantage de pouvoirs délégués, dont les Zirides, tandis que l’Égypte devient le siège principal des imams-califes. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "subheading",
+        "text": "Al-Azhar et la Maison du savoir"
+      },
+      {
+        "type": "paragraph",
+        "text": "Al-Azhar est d’abord la mosquée congrégationnelle de la nouvelle cité, commencée en 970 et inaugurée en 972. Elle accueille enseignement et cérémonies. La décrire dès l’origine comme une université moderne effacerait l’évolution des institutions savantes. Son identité sunnite actuelle diffère aussi de sa fondation ismaélienne. [Source · www.iis.ac.uk](https://www.iis.ac.uk/multimedia/al-azhar-fatimid-cairo/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 1005, al-Hakim fonde la Dar al-Ilm, Maison du savoir, dotée d’une bibliothèque et d’enseignements religieux et non religieux. Cette activité est liée à la mission ismaélienne organisée, la da’wa, et à des intérêts intellectuels plus larges. Elle n’est ni une université laïque moderne ni une bibliothèque sans contexte politique. [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/)"
+      },
+      {
+        "type": "heading",
+        "text": "Commerce, artisanat et société plurielle"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ressources agricoles et position entre Méditerranée et mer Rouge soutiennent la cour et les échanges. L’administration dépend d’impôts, d’archives et d’agents spécialisés. La Genizah de Fustat, conservée par la communauté juive, révèle ménages et réseaux commerciaux à travers lettres et contrats. Ses documents couvrent plusieurs périodes : chacun demande une datation propre. [Source · www.libraries.cam.ac.uk](https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les objets de luxe montrent le talent d’artisans souvent moins connus que les califes. Céramiques lustrées, bois sculpté, textiles, bijoux et cristal de roche circulent par le mécénat et les échanges. Figures humaines et animales côtoient motifs végétaux et géométriques. Ces œuvres témoignent de pratiques variées selon les ateliers et les matériaux. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une élite ismaélienne gouverne sunnites, chrétiens et juifs. Des personnes d’origines diverses occupent des postes importants, mais les statuts juridiques restent inégaux et les politiques changent. Le cosmopolitisme de cour ne signifie pas égalité religieuse permanente : restrictions et persécutions appartiennent aussi à cette histoire. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler) [Source · www.cambridge.org](https://www.cambridge.org/core/books/abs/cambridge-history-of-egypt/fatimid-state-9691171/080331DBC1E5357E041934999E235B78)"
+      },
+      {
+        "type": "heading",
+        "text": "Crises, vizirs militaires et fin du califat"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les rapports entre calife, armée et administration évoluent. À la fin du XIe siècle, des vizirs militaires comme Badr al-Jamali concentrent l’autorité et renforcent les défenses. Les portes monumentales conservées témoignent de cette phase, distincte de la fondation de Jawhar en 969. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Querelles de succession, pertes territoriales et rivalités militaires affaiblissent le califat. En 1171, Saladin met fin au pouvoir fatimide et rétablit la reconnaissance du calife abbasside. Ce changement de souveraineté ne fait disparaître ni la population ni l’importance du Caire, qui continue sous les Ayyoubides puis les Mamelouks. [Source · egymonuments.gov.eg](https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/fatimiler)"
+      },
+      {
+        "type": "heading",
+        "text": "Que reste-t-il de l’héritage fatimide ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Al-Azhar, la mosquée d’al-Hakim, al-Aqmar et les portes ancrent cette histoire dans la ville, malgré leurs transformations. Le Caire historique de l’UNESCO rassemble plusieurs dynasties et connaît un nouvel essor au XIVe siècle. Un panorama composite ne peut donc servir de vue exacte du Xe siècle. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171) [Source · whc.unesco.org](https://whc.unesco.org/en/list/89/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’héritage dépasse le nom d’une capitale. La dynastie réoriente vers l’Égypte un projet impérial nord-africain, développe des institutions savantes et des arts originaux, et laisse les traces d’une société connectée. Le Caire survit à ses fondateurs parce qu’il devient bien plus qu’une cour : une ville de communautés, d’échanges et de pouvoirs successifs."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-fatimid-period-909-1171"
+      },
+      {
+        "label": "Source · egymonuments.gov.eg",
+        "url": "https://egymonuments.gov.eg/en/historical-periods/fatimids-dynasty/"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/89/"
+      },
+      {
+        "label": "Source · www.iis.ac.uk",
+        "url": "https://www.iis.ac.uk/multimedia/al-azhar-fatimid-cairo/"
+      },
+      {
+        "label": "Source · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/"
+      },
+      {
+        "label": "Source · www.libraries.cam.ac.uk",
+        "url": "https://www.libraries.cam.ac.uk/collections-and-archives/special-collections/genizah-collection-and-research-unit"
+      },
+      {
+        "label": "Source · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/fatimiler"
+      },
+      {
+        "label": "Source · www.cambridge.org",
+        "url": "https://www.cambridge.org/core/books/abs/cambridge-history-of-egypt/fatimid-state-9691171/080331DBC1E5357E041934999E235B78"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Qui fonde Le Caire en 969 ?",
+        "answer": "Le général fatimide Jawhar fonde la nouvelle cité de cour après avoir conquis l’Égypte pour al-Mu’izz. Le calife y transfère sa cour en 973."
+      },
+      {
+        "question": "Les Fatimides sont-ils sunnites ou chiites ?",
+        "answer": "La dynastie est chiite ismaélienne. Elle gouverne des populations diverses, dont de nombreux sunnites et des communautés chrétiennes et juives."
+      },
+      {
+        "question": "Fondent-ils tout Le Caire actuel ?",
+        "answer": "Non. Fustat et d’autres établissements existent déjà. Une grande part du Caire historique conservé est bâtie ou reconstruite par des dynasties ultérieures."
+      },
+      {
+        "question": "Que se passe-t-il en 1171 ?",
+        "answer": "Saladin met fin au califat fatimide et rétablit en Égypte la reconnaissance du calife abbasside. La ville et ses institutions continuent sous de nouveaux pouvoirs."
+      }
+    ],
+    "readingTimeMinutes": 6
   },
   {
     "locale": "ar",
@@ -229626,6 +230958,588 @@
       }
     ],
     "faq": []
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/hammadid-dynasty-qalat-beni-hammad-mountain-capital/",
+    "path": "/ar/articles/hammadid-dynasty-qalat-beni-hammad-mountain-capital/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "الدولة الحمادية: المملكة التي بنت عاصمة في الجبال",
+    "seoTitle": "الدولة الحمادية: قلعة بني حماد وبجاية",
+    "seoTitleAbsolute": true,
+    "description": "تاريخ الحماديين وعاصمتهم الجبلية المؤسسة عام 1007 وصعود بجاية وعمارة القصور وما تكشفه الآثار عن الجزائر في العصر الوسيط.",
+    "excerpt": "تاريخ الحماديين وعاصمتهم الجبلية المؤسسة عام 1007 وصعود بجاية وعمارة القصور وما تكشفه الآثار عن الجزائر في العصر الوسيط.",
+    "headlineHighlights": {
+      "red": "الدولة الحمادية",
+      "gold": "عاصمة في الجبال"
+    },
+    "keywords": [
+      "الدولة الحمادية",
+      "عاصمة في الجبال"
+    ],
+    "searchIntent": "تاريخ الحماديين وعاصمتهم الجبلية المؤسسة عام 1007 وصعود بجاية وعمارة القصور وما تكشفه الآثار عن الجزائر في العصر الوسيط.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/hammadid-dynasty-qalat-beni-hammad-mountain-capital.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لحاكم حمادي متخيل أمام آثار جبلية",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "فوق السهول القريبة من المسيلة، ما زالت مئذنة قلعة بني حماد تشير إلى موقع عاصمة وسيطة. تأسست المدينة عام 1007 في جبال الجزائر الحالية، وأصبحت تعبيرا عن طموح الحكام الحماديين السياسي والمعماري. ويربط تاريخهم بين بلاط داخلي وبجاية، الميناء المتوسطي الذي صار مركزهم الرئيسي لاحقا. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/102/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "انتمت السلالة إلى المجال الأمازيغي الصنهاجي وخرجت من النظام السياسي الزيري. لم تكن دولة وطنية جزائرية بمفهوم اليوم ولا جيبا جبليا منعزلا. حكمت أقاليم متغيرة وتفاوضت مع القوى المجاورة، واعتمدت على المزارعين والحرفيين والتجار إلى جانب الجنود. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler)"
+      },
+      {
+        "type": "heading",
+        "text": "من الولاية الزيرية إلى الحكم المستقل"
+      },
+      {
+        "type": "paragraph",
+        "text": "كان حماد بن بلكين من الأسرة الحاكمة الزيرية. وبعد انتقال البلاط الفاطمي إلى مصر، أدار الزيريون أجزاء واسعة من إفريقية والمغرب الأوسط ضمن علاقة متغيرة بالسلطة الفاطمية. ومنحت مسؤوليات حماد العسكرية في الغرب الموارد اللازمة لبناء مركز إداري محصن خاص به. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_695]]",
+        "caption": "التاريخ الحمادي: من العاصمة الجبلية إلى الميناء المتوسطي",
+        "headings": [
+          "التاريخ",
+          "التطور"
+        ],
+        "rows": [
+          [
+            "1007",
+            "حماد بن بلكين يؤسس القلعة"
+          ],
+          [
+            "1014–1015",
+            "الانفصال عن الزيريين يمهد لدولة مستقلة"
+          ],
+          [
+            "ستينيات القرن الحادي عشر",
+            "الناصر يطور بجاية مركزا للحكم والبحر"
+          ],
+          [
+            "نحو 1090",
+            "انتقال مركز البلاط إلى بجاية يصبح حاسما"
+          ],
+          [
+            "1152",
+            "الفتح الموحدي ينهي الحكم الحمادي"
+          ],
+          [
+            "1980",
+            "إدراج القلعة ضمن التراث العالمي"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "ينبغي فصل تأسيس القلعة عام 1007 عن قيام الحكم الحمادي المستقل. يؤرخ الباحثون الانفصال الحاسم عن الزيريين بنحو 1014–1015، وجعل الصراع والتفاوض اللاحق الاستقلال مسارا لا مجرد تاريخ بناء. تختلف المراجع في بداية السلالة، لكن نهايتها بالفتح الموحدي عام 1152 ثابتة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1645)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا بنيت العاصمة في الجبال؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يقع الموقع على السفح الجنوبي لجبل المعاضيد على ارتفاع يقارب ألف متر. كان الدفاع مهما، وكذلك التحكم في الطرق والاتصال بالمجال المحيط. جمعت المدينة المحصنة فضاءات الحكم والعبادة والسكن، فكانت الجبال إطارا للإدارة والتبادل لا دليلا على الانقطاع عن المغرب الأوسع. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/102/) [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf)"
+      },
+      {
+        "type": "subheading",
+        "text": "الجامع والقصور وقراءة الآثار"
+      },
+      {
+        "type": "paragraph",
+        "text": "يكشف الجامع الكبير حجم طموح العاصمة. تصف اليونسكو قاعة صلاة تضم 13 بلاطة وثماني فتحات عمقية، وتبقى المئذنة أبرز عناصره القائمة. هذه معطيات أثرية عن مبنى محدد، ولا تبرر اختلاق عدد لسكان المدينة أو افتراض التنقيب عن كامل مساحتها. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/102/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تكشف بقايا القصور والأفنية والمنشآت المائية والزخارف اهتمام البلاط بالمراسم إلى جانب الدفاع. ويبرز المجمع المرتبط بالحوض الكبير في فهم عمارة النخبة. تساعد المخططات واللقى على تصور العلاقات المكانية، بينما تبقى الألوان والأثاث والأشخاص في الرسوم الحديثة تأويلات ما لم تسندها أدلة محددة. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012)"
+      },
+      {
+        "type": "paragraph",
+        "text": "انتمت المدينة إلى مجال معماري مشترك بين شمال أفريقيا والمتوسط. تكشف المقارنة انتقال التصاميم والمهارات، لكنها لا تثبت أن سلالة واحدة ابتكرت كل زخرفة استخدمها اللاحقون. وتكمن قيمة القلعة في حفظ مجموعة مؤرخة نسبيا ضمن هذه الشبكات الواسعة. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1645)"
+      },
+      {
+        "type": "heading",
+        "text": "التحول نحو بجاية"
+      },
+      {
+        "type": "paragraph",
+        "text": "في عهد الناصر خلال ستينيات القرن الحادي عشر، تطورت بجاية مركزا ساحليا للحكم وعرفت أيضا بالناصرية. ولا يصح اختزال التحول في سنة واحدة، إذ تختلف المراجع بين تاريخ التأسيس والإقامة وترسخ البلاط. وبنحو 1090، في عهد المنصور، أصبح المركز الساحلي حاسما. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أسهمت هجرات بني هلال والحروب في إعادة تشكيل الداخل، لكن الجماعات القبلية كانت حليفة أحيانا وخصما أحيانا أخرى، كما أتاح الميناء فرصا تتجاوز الأمن. واختزال التاريخ في تدمير شعب لآخر يخفي التحالفات والتجارة والقرارات التي تكيف بها الحماديون. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ربطت بجاية السلالة بالملاحة المتوسطية. دعمت الزراعة وتربية الماشية الاقتصاد، واتصل بناء السفن والنسيج وصناعة الخشب والجلود بالتجارة. وتبين الصلات عبر البحر أن تاريخ المملكة لا يختزل في القصور والمعارك، وأن العاصمتين مثلتا طريقتين لتنظيم الموارد والحركة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler)"
+      },
+      {
+        "type": "heading",
+        "text": "الفتح والآثار والإرث التاريخي"
+      },
+      {
+        "type": "paragraph",
+        "text": "أنهى التوسع الموحدي الحكم الحمادي عام 1152، وتربط اليونسكو هذا العام بتدمير العاصمة الجبلية. لكن انتقال البلاط السابق لا يعني اختفاء جميع السكان في لحظة واحدة. فالترك السياسي وتراجع الإشغال والتدمير اللاحق عمليات مختلفة، يتطلب فهمها الجمع بين الآثار والروايات المكتوبة. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/102/) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012) [المصدر · www.persee.fr](https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تفحص دراسة منشورة لكنز نقدي من القلعة المواد والتصنيع وإعادة استخدام نقود رومانية أقدم. وتفتح هذه الأدلة أسئلة عن التبادل اليومي لا تجيب عنها عادة أخبار الملوك. لكن النقود ليست تعدادا للسكان، ولا يعيد دفن كنز وحده بناء جميع مراحل تراجع المدينة. [المصدر · www.persee.fr](https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أدرجت قلعة بني حماد ضمن التراث العالمي عام 1980، وهي تحفظ أكثر من ذكرى سلالة. تسجل كيف استخدم بيت حاكم أمازيغي العمارة والدين والجغرافيا للحكم ثم اتجه نحو البحر. وتعيد قراءة الأطلال مع تاريخ الميناء صورة مغرب وسيط مترابط بدلا من مملكة ضائعة معزولة. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/102/)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/102/"
+      },
+      {
+        "label": "المصدر · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/hammadiler"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf"
+      },
+      {
+        "label": "المصدر · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/4012"
+      },
+      {
+        "label": "المصدر · www.persee.fr",
+        "url": "https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240"
+      },
+      {
+        "label": "المصدر · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1645"
+      }
+    ],
+    "faq": [
+      {
+        "question": "أين قامت الدولة الحمادية؟",
+        "answer": "في المغرب الأوسط، أساسا ضمن أراضي الجزائر الحالية. تغيرت حدودها ولم تطابق حدود دولة حديثة."
+      },
+      {
+        "question": "هل تأسست قلعة بني حماد عام 1007؟",
+        "answer": "نعم، تؤرخ اليونسكو تأسيسها بعام 1007، قبل انفصال حماد السياسي عن الزيريين في العقد التالي."
+      },
+      {
+        "question": "لماذا انتقل الحكام نحو بجاية؟",
+        "answer": "اجتمعت الضغوط الأمنية في الداخل مع مزايا الميناء المتوسطي التجارية والاستراتيجية، وتطور الانتقال عبر عقود."
+      },
+      {
+        "question": "ما الذي بقي من العاصمة الجبلية؟",
+        "answer": "مئذنة الجامع وبقايا القصور والتحصينات وآثار النسيج الحضري، الذي بقي معظمه في صورة أطلال لا مبان قائمة."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/hammadid-dynasty-qalat-beni-hammad-mountain-capital/",
+    "path": "/es/articles/hammadid-dynasty-qalat-beni-hammad-mountain-capital/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Los hamadíes: el reino que construyó una capital en la montaña",
+    "seoTitle": "Dinastía hamadí: Qal’at Beni Hammad y Bugía",
+    "seoTitleAbsolute": true,
+    "description": "Historia de los hamadíes, su capital fundada en 1007, el auge de Bugía y la arquitectura palaciega de la Argelia medieval a través de textos y arqueología.",
+    "excerpt": "Historia de los hamadíes, su capital fundada en 1007, el auge de Bugía y la arquitectura palaciega de la Argelia medieval a través de textos y arqueología.",
+    "headlineHighlights": {
+      "red": "hamadíes",
+      "gold": "capital en la montaña"
+    },
+    "keywords": [
+      "hamadíes",
+      "capital en la montaña"
+    ],
+    "searchIntent": "Historia de los hamadíes, su capital fundada en 1007, el auge de Bugía y la arquitectura palaciega de la Argelia medieval a través de textos y arqueología.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/hammadid-dynasty-qalat-beni-hammad-mountain-capital.jpg",
+      "alt": "Ilustración histórica con IA de un soberano hamadí imaginado ante ruinas montañosas",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Sobre las llanuras cercanas a M’Sila, el alminar de Qal’at Beni Hammad señala una antigua capital medieval. Fundada en 1007 en las montañas de la actual Argelia, la ciudad expresó la ambición política y arquitectónica hamadí. Su historia conecta aquella corte interior con Bugía, el puerto mediterráneo que terminó convirtiéndose en su centro principal. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/102/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La dinastía pertenecía al mundo amazigh sanhaya y surgió del orden político zirí. No fue un Estado nacional argelino moderno ni un enclave aislado. Sus gobernantes controlaron territorios cambiantes, negociaron con sus vecinos y dependieron de agricultores, artesanos y comerciantes, además de los soldados. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler)"
+      },
+      {
+        "type": "heading",
+        "text": "De gobernador zirí a poder independiente"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hammad ibn Buluggin formaba parte de la familia gobernante zirí. Tras el traslado de la corte fatimí a Egipto, los ziríes administraban buena parte de Ifriqiya y del Magreb central bajo una relación cambiante con la autoridad fatimí. Las responsabilidades militares de Hammad en el oeste le permitieron crear un centro administrativo fortificado propio. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_695]]",
+        "caption": "Historia hamadí: de la corte montañosa al puerto mediterráneo",
+        "headings": [
+          "Fecha",
+          "Acontecimiento"
+        ],
+        "rows": [
+          [
+            "1007",
+            "Hammad ibn Buluggin funda la Qal’a"
+          ],
+          [
+            "1014–1015",
+            "La ruptura con los ziríes da paso a una dinastía independiente"
+          ],
+          [
+            "Década de 1060",
+            "Al-Nasir desarrolla Bugía como centro real y marítimo"
+          ],
+          [
+            "Hacia 1090",
+            "El traslado de la corte a Bugía resulta decisivo"
+          ],
+          [
+            "1152",
+            "La conquista almohade pone fin al poder hamadí"
+          ],
+          [
+            "1980",
+            "La Qal’a se incorpora al patrimonio mundial"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La fundación de la Qal’a en 1007 debe distinguirse de la independencia. Los historiadores sitúan la ruptura decisiva con los ziríes hacia 1014–1015. La guerra y las negociaciones hicieron de la autonomía un proceso. Las cronologías discrepan sobre el comienzo de la dinastía, pero su final con la conquista almohade de 1152 está bien establecido. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1645)"
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué construir una capital en la montaña?"
+      },
+      {
+        "type": "paragraph",
+        "text": "El enclave ocupa la vertiente sur del Djebel Maâdid, a unos 1.000 metros de altitud. Importaban la defensa, las rutas y la conexión con la región. La ciudad amurallada reunía espacios regios, religiosos y residenciales. La montaña proporcionaba un marco para gobernar e intercambiar, sin aislar la capital del Magreb. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/102/) [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf)"
+      },
+      {
+        "type": "subheading",
+        "text": "Mezquita, palacios y lectura de las ruinas"
+      },
+      {
+        "type": "paragraph",
+        "text": "La gran mezquita permite apreciar la escala de la capital. La UNESCO describe una sala de oración con 13 naves y ocho tramos; el alminar es su elemento más reconocible. Esos datos arqueológicos no permiten inventar una población total ni suponer que toda la ciudad ha sido excavada. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/102/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Palacios, patios, instalaciones de agua y fragmentos decorativos muestran una corte atenta al ceremonial y a la defensa. Destaca el conjunto asociado al gran estanque. Plantas y materiales excavados permiten comprender las relaciones entre espacios, mientras que colores, mobiliario y personajes de las ilustraciones modernas siguen siendo interpretaciones. [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La ciudad participó de un mundo arquitectónico compartido entre el norte de África y el Mediterráneo. Las comparaciones revelan circulación de formas y técnicas, sin atribuir a una dinastía la invención de todos los motivos posteriores. La Qal’a conserva un conjunto relativamente bien fechado dentro de esas redes. [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1645)"
+      },
+      {
+        "type": "heading",
+        "text": "El desplazamiento hacia Bugía"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bajo al-Nasir, en la década de 1060, Bugía se desarrolló como centro real costero, llamado también al-Nasiriyya. Conviene distinguir su fundación, la residencia del soberano y la instalación estable de la corte. Hacia 1090, con al-Mansur, el centro litoral resultó decisivo; el traslado no se reduce a una fecha única. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las migraciones de los Banu Hilal y las guerras transformaron el interior. Pero las comunidades tribales podían ser aliadas o adversarias, y el puerto ofrecía ventajas propias. Reducirlo a la destrucción de una población por otra oculta las alianzas, el comercio y las decisiones que permitieron la adaptación hamadí. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bugía conectó la dinastía con la navegación mediterránea. Agricultura y ganadería sostuvieron la economía; construcción naval, tejidos, madera y cuero alimentaron los intercambios. Esas relaciones comerciales muestran que una historia limitada a palacios y batallas sería incompleta. Las dos capitales organizaron de modo distinto recursos y desplazamientos. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler)"
+      },
+      {
+        "type": "heading",
+        "text": "Conquista, arqueología y legado"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 1152, la expansión almohade puso fin al poder hamadí. La UNESCO vincula ese año con la destrucción de la capital montañosa. El traslado previo de la corte no implica que todos sus habitantes desaparecieran a la vez. Abandono político, reducción de la ocupación y destrucción posterior son procesos distintos. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/102/) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012) [Fuente · www.persee.fr](https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un análisis publicado de un tesoro monetario de la Qal’a estudia materiales, fabricación y reutilización de monedas romanas. Abre preguntas sobre intercambios cotidianos que las crónicas regias rara vez responden. Un tesoro no es un censo ni reconstruye por sí solo todas las fases del declive urbano. [Fuente · www.persee.fr](https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inscrita como patrimonio mundial en 1980, la Qal’a conserva más que una memoria dinástica. Muestra cómo una casa amazigh utilizó arquitectura, religión y geografía para gobernar y después orientarse hacia el mar. Leer las ruinas junto con la historia del puerto devuelve la imagen de un Magreb medieval conectado. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/102/)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/102/"
+      },
+      {
+        "label": "Fuente · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/hammadiler"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf"
+      },
+      {
+        "label": "Fuente · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/4012"
+      },
+      {
+        "label": "Fuente · www.persee.fr",
+        "url": "https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240"
+      },
+      {
+        "label": "Fuente · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1645"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Dónde estaba el reino hamadí?",
+        "answer": "En el Magreb central, principalmente en la actual Argelia. Sus fronteras variaron y no coincidían con las de un Estado moderno."
+      },
+      {
+        "question": "¿Se fundó la Qal’a en 1007?",
+        "answer": "Sí. La fecha que recoge la UNESCO precede a la ruptura política de Hammad con los ziríes en la década siguiente."
+      },
+      {
+        "question": "¿Por qué trasladarse a Bugía?",
+        "answer": "La presión militar en el interior se combinó con las ventajas comerciales y estratégicas del puerto mediterráneo. El cambio se desarrolló durante décadas."
+      },
+      {
+        "question": "¿Qué se conserva de la capital?",
+        "answer": "El alminar de la mezquita, restos de palacios, fortificaciones y huellas arqueológicas de la ciudad, conservada sobre todo como ruinas."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/hammadid-dynasty-qalat-beni-hammad-mountain-capital/",
+    "path": "/fr/articles/hammadid-dynasty-qalat-beni-hammad-mountain-capital/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Les Hammadides : le royaume qui bâtit une capitale dans la montagne",
+    "seoTitle": "Hammadides : la Qal’a des Beni Hammad et Béjaïa",
+    "seoTitleAbsolute": true,
+    "description": "La dynastie hammadide, sa capitale fondée en 1007, l’essor de Béjaïa et les palais d’une cité majeure de l’Algérie médiévale, entre textes et archéologie.",
+    "excerpt": "La dynastie hammadide, sa capitale fondée en 1007, l’essor de Béjaïa et les palais d’une cité majeure de l’Algérie médiévale, entre textes et archéologie.",
+    "headlineHighlights": {
+      "red": "Hammadides",
+      "gold": "capitale dans la montagne"
+    },
+    "keywords": [
+      "Hammadides",
+      "capitale dans la montagne"
+    ],
+    "searchIntent": "La dynastie hammadide, sa capitale fondée en 1007, l’essor de Béjaïa et les palais d’une cité majeure de l’Algérie médiévale, entre textes et archéologie.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/hammadid-dynasty-qalat-beni-hammad-mountain-capital.jpg",
+      "alt": "Illustration historique par IA d’un souverain hammadide imaginé devant des ruines",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Au-dessus des plaines proches de M’Sila, le minaret de la Qal’a des Beni Hammad signale encore une capitale médiévale. Fondée en 1007 dans les montagnes de l’actuelle Algérie, la ville exprime l’ambition politique et architecturale des Hammadides. Leur histoire relie cette cour de l’intérieur à Béjaïa, le port méditerranéen devenu ensuite leur principal centre. [Source · whc.unesco.org](https://whc.unesco.org/en/list/102/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La dynastie appartient au monde amazigh sanhadjien et naît de l’ordre politique ziride. Elle n’est ni un État-nation algérien moderne ni une enclave isolée. Ses souverains contrôlent des territoires variables, négocient avec leurs voisins et dépendent autant des agriculteurs, artisans et marchands que des soldats. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler)"
+      },
+      {
+        "type": "heading",
+        "text": "D’un gouverneur ziride à une dynastie indépendante"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hammad ibn Bologhine appartient à la famille dirigeante ziride. Après le départ de la cour fatimide vers l’Égypte, les Zirides administrent une large partie de l’Ifriqiya et du Maghreb central dans le cadre mouvant de l’autorité fatimide. Les responsabilités militaires de Hammad à l’ouest lui donnent les moyens de bâtir son propre centre fortifié. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_695]]",
+        "caption": "Des montagnes à la Méditerranée : repères hammadides",
+        "headings": [
+          "Date",
+          "Évolution"
+        ],
+        "rows": [
+          [
+            "1007",
+            "Hammad ibn Bologhine fonde la Qal’a"
+          ],
+          [
+            "1014–1015",
+            "La rupture avec les Zirides aboutit à une dynastie indépendante"
+          ],
+          [
+            "Années 1060",
+            "Al-Nasir développe Béjaïa comme centre royal et maritime"
+          ],
+          [
+            "Vers 1090",
+            "Le déplacement de la cour vers Béjaïa devient décisif"
+          ],
+          [
+            "1152",
+            "La conquête almohade met fin au pouvoir hammadide"
+          ],
+          [
+            "1980",
+            "Inscription de la Qal’a au patrimoine mondial"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La fondation de la Qal’a en 1007 ne se confond pas avec l’indépendance. Les historiens situent la rupture décisive avec les Zirides vers 1014–1015. Conflit et négociations font de l’autonomie un processus. Les périodisations divergent sur le début de la dynastie, mais sa disparition lors de la conquête almohade de 1152 est bien établie. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1645)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi une capitale dans les montagnes ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le site occupe le versant sud du djebel Maâdid, à environ 1 000 mètres d’altitude. La défense compte, tout comme les routes et les liens avec la région. La ville fortifiée réunit espaces royaux, religieux et résidentiels. La montagne sert de cadre au gouvernement et aux échanges, sans couper la capitale du Maghreb. [Source · whc.unesco.org](https://whc.unesco.org/en/list/102/) [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf)"
+      },
+      {
+        "type": "subheading",
+        "text": "Mosquée, palais et lecture des vestiges"
+      },
+      {
+        "type": "paragraph",
+        "text": "La grande mosquée rend lisible l’échelle de la capitale. L’UNESCO décrit une salle de prière de 13 nefs et huit travées. Le minaret reste son vestige le plus reconnaissable. Ces observations ne permettent toutefois ni d’inventer une population totale ni de supposer que toute la ville a été fouillée. [Source · whc.unesco.org](https://whc.unesco.org/en/list/102/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Palais, cours, aménagements hydrauliques et fragments décoratifs révèlent une cour attentive au cérémonial autant qu’à la défense. Le complexe associé au grand bassin éclaire particulièrement l’architecture des élites. Plans et objets aident à comprendre les espaces, tandis que couleurs, mobilier et personnages des illustrations restent des interprétations. [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cité participe à un monde architectural commun à l’Afrique du Nord et à la Méditerranée. Les comparaisons éclairent la circulation des formes et des savoir-faire, sans attribuer à une seule dynastie l’invention de chaque motif repris ensuite. La Qal’a offre un ensemble relativement bien daté au sein de ces réseaux. [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1645)"
+      },
+      {
+        "type": "heading",
+        "text": "Le déplacement vers Béjaïa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sous al-Nasir, dans les années 1060, Béjaïa se développe comme centre royal côtier, aussi appelé al-Nasiriyya. Il faut distinguer fondation, résidence du souverain et installation durable de la cour. Vers 1090, sous al-Mansur, le centre littoral devient décisif : ce déplacement ne se réduit donc pas à une date unique. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les migrations des Banu Hilal et les guerres contribuent à transformer l’intérieur. Mais les groupes tribaux peuvent être alliés autant qu’adversaires, et le port offre des avantages propres. Réduire l’histoire à la destruction d’un peuple par un autre masque les alliances, échanges et choix politiques qui permettent l’adaptation hammadide. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Béjaïa relie la dynastie à la navigation méditerranéenne. Agriculture et élevage soutiennent l’économie ; construction navale, textiles, bois et cuir alimentent les échanges. Ces relations commerciales rappellent qu’une histoire limitée aux palais et aux batailles serait incomplète. Les deux capitales organisent différemment ressources et circulations. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/hammadiler)"
+      },
+      {
+        "type": "heading",
+        "text": "Conquête, archéologie et héritage"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 1152, l’expansion almohade met fin au pouvoir hammadide. L’UNESCO associe cette année à la destruction de la capitale montagnarde. Le départ antérieur de la cour ne signifie pas la disparition instantanée de tous les habitants. Abandon politique, réduction de l’occupation et destructions ultérieures sont des phénomènes distincts. [Source · whc.unesco.org](https://whc.unesco.org/en/list/102/) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/4012) [Source · www.persee.fr](https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’analyse publiée d’un trésor monétaire de la Qal’a étudie matériaux, fabrication et remploi de monnaies romaines. Elle ouvre des questions sur les échanges quotidiens auxquelles les chroniques royales répondent rarement. Un trésor n’est toutefois ni un recensement ni le résumé de toutes les étapes du déclin urbain. [Source · www.persee.fr](https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inscrite au patrimoine mondial en 1980, la Qal’a conserve plus qu’un souvenir dynastique. Elle montre comment une maison amazighe mobilise architecture, religion et géographie pour gouverner, puis se tourne vers la mer. Relier les ruines à l’histoire du port restitue un Maghreb médiéval connecté plutôt qu’un royaume perdu et isolé. [Source · whc.unesco.org](https://whc.unesco.org/en/list/102/)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/102/"
+      },
+      {
+        "label": "Source · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/hammadiler"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/102.pdf"
+      },
+      {
+        "label": "Source · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/4012"
+      },
+      {
+        "label": "Source · www.persee.fr",
+        "url": "https://www.persee.fr/doc/antaf_0066-4871_1995_num_31_1_1240"
+      },
+      {
+        "label": "Source · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1645"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Où se trouvait le royaume hammadide ?",
+        "answer": "Dans le Maghreb central, principalement dans l’actuelle Algérie. Ses frontières changeantes ne correspondent pas à celles d’un État moderne."
+      },
+      {
+        "question": "La Qal’a est-elle fondée en 1007 ?",
+        "answer": "Oui. Cette date retenue par l’UNESCO précède la rupture politique de Hammad avec les Zirides dans la décennie suivante."
+      },
+      {
+        "question": "Pourquoi choisir Béjaïa ?",
+        "answer": "Les pressions militaires dans l’intérieur se combinent aux avantages commerciaux et stratégiques d’un port méditerranéen. Le déplacement s’étale sur plusieurs décennies."
+      },
+      {
+        "question": "Que reste-t-il de la capitale ?",
+        "answer": "Le minaret de la mosquée, des vestiges palatiaux, des fortifications et les traces archéologiques de la ville, aujourd’hui largement ruinée."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",
@@ -286466,6 +288380,612 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/idrisid-dynasty-medieval-morocco-volubilis/",
+    "path": "/ar/articles/idrisid-dynasty-medieval-morocco-volubilis/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "الدولة الإدريسية: أسس المغرب في العصر الوسيط",
+    "seoTitle": "الدولة الإدريسية: إدريس الأول ووليلي ونشأة فاس",
+    "seoTitleAbsolute": true,
+    "description": "إدريس الأول وتحالفاته الأمازيغية في وليلي وصعود فاس في عهد إدريس الثاني، مع قراءة الآثار والروايات المؤسسة لتاريخ المغرب الإدريسي.",
+    "excerpt": "إدريس الأول وتحالفاته الأمازيغية في وليلي وصعود فاس في عهد إدريس الثاني، مع قراءة الآثار والروايات المؤسسة لتاريخ المغرب الإدريسي.",
+    "headlineHighlights": {
+      "red": "الدولة الإدريسية",
+      "gold": "المغرب في العصر الوسيط"
+    },
+    "keywords": [
+      "الدولة الإدريسية",
+      "المغرب في العصر الوسيط"
+    ],
+    "searchIntent": "إدريس الأول وتحالفاته الأمازيغية في وليلي وصعود فاس في عهد إدريس الثاني، مع قراءة الآثار والروايات المؤسسة لتاريخ المغرب الإدريسي.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/idrisid-dynasty-medieval-morocco-volubilis.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لحاكم إدريسي متخيل قرب آثار وليلي الرومانية",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "لا تمثل أعمدة وليلي الرومانية سوى طبقة من تاريخ الموقع. فبعد زوال الحكم الإمبراطوري، استمر الناس في العيش بالمدينة المعروفة بوليلي. وفي أواخر القرن الثامن وجد إدريس بن عبد الله حلفاء بين أوربة، وأقام القاعدة السياسية التي خرجت منها الدولة الإدريسية. لم يبدأ تاريخ المغرب الوسيط في أرض خالية أو بفعل رجل واحد. [المصدر · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أصبح الأدارسة مرجعا راسخا في تصورات الملك والنسب الشريف والهوية الحضرية بالمغرب، لكن دولتهم عرفت حدودا متحركة وفروعا متنافسة. ووصف دورهم بالتأسيسي لا يعني غياب التنظيم السياسي في المجتمعات الأمازيغية السابقة أو وصول الإسلام معهم أو وجود الحدود الوطنية الحديثة آنذاك. [المصدر · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "heading",
+        "text": "إدريس الأول وسياسة المنفى"
+      },
+      {
+        "type": "paragraph",
+        "text": "انتمى إدريس إلى البيت العلوي عبر الحسن بن علي وفاطمة. سبقت هزيمة انتفاضة علوية في فخ عام 786 فراره غربا خارج المجال العباسي. منحه نسبه مكانة دينية وسياسية، لكن التأييد المحلي، وخاصة تحالف أوربة حول وليلي، هو الذي جعل سلطته ممكنة في المغرب الأقصى. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_696]]",
+        "caption": "الأدارسة: الروايات والمدن وتحولات السلطة",
+        "headings": [
+          "الفترة",
+          "المحطة"
+        ],
+        "rows": [
+          [
+            "786",
+            "هزيمة الانتفاضة العلوية في فخ تسبق فرار إدريس غربا"
+          ],
+          [
+            "788–789",
+            "التأريخ الشائع لوصول إدريس الأول ومبايعته في وليلي"
+          ],
+          [
+            "بداية تسعينيات القرن الثامن",
+            "وفاة إدريس الأول وروايات لاحقة عن تسميمه"
+          ],
+          [
+            "بداية القرن التاسع",
+            "إدريس الثاني يعزز سلطته ويطور فاس"
+          ],
+          [
+            "828",
+            "وفاة إدريس الثاني ثم تقاسم الحكم بين ذريته"
+          ],
+          [
+            "القرن العاشر",
+            "تدخلات فاطمية وقرطبية في مناطق الفروع الإدريسية"
+          ],
+          [
+            "974 ثم ثمانينيات القرن العاشر",
+            "هزيمة كبرى تلتها عودة قصيرة انتهت عام 985"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "يؤرخ الوصول والمبايعة عادة بعامي 788 أو 789، وتختلف الروايات والتأريخات الحديثة، فلا يلخص تاريخ احتفالي واحد جميع مراحل نشأة السلالة. اتسع نفوذ إدريس بالمبايعة والحملات، لكن الأدلة لا تسند قيام إدارة موحدة تغطي المغرب الحالي كله منذ السنة الأولى. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524)"
+      },
+      {
+        "type": "heading",
+        "text": "وليلي بعد روما: ما الذي تضيفه الآثار؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد توحي المعالم الرومانية الظاهرة بأن المدينة ماتت بانسحاب روما، لكن الحفريات تكشف إشغالا لاحقا وأحياء متحولة وصلات بالتبادل المتوسطي. وتسبق النقود واللقى الإسلامية وصول إدريس، فتضع التحول السياسي داخل تجمع حي لا وسط أطلال صامتة فحسب. [المصدر · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf)"
+      },
+      {
+        "type": "subheading",
+        "text": "مقر الحاكم تفسير أثري لا صورة شخصية"
+      },
+      {
+        "type": "paragraph",
+        "text": "درس الباحثون مجمعا إسلاميا مبكرا مرتبطا بالفترة الإدريسية، بالاعتماد على المباني والخزف والنقود والتأريخ. ويتطلب نسب مبنى بعينه إلى إدريس الأول استدلالا سياقيا، فلا تقدم غرفة منقبة صورة موثقة لوجهه أو ملابسه أو أحاديثه الخاصة. ويهم هذا التمييز عند استخدام رسوم تاريخية متخيلة. [المصدر · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "توفي إدريس الأول في مطلع تسعينيات القرن الثامن، ويشيع تأريخ وفاته بعام 791. تنسب روايات لاحقة موته إلى تسميم مرتبط بالعداء العباسي. وهي مهمة لذاكرة السلالة، لكن تفاصيل المؤامرة لا تملك سند تحقيق جنائي معاصر. واعتمد استمرار الحكم على الطفل إدريس الثاني والتحالفات المحيطة به. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1527)"
+      },
+      {
+        "type": "heading",
+        "text": "إدريس الثاني وتشكل فاس"
+      },
+      {
+        "type": "paragraph",
+        "text": "في مطلع القرن التاسع عزز إدريس الثاني سلطته وجعل فاس العاصمة الرئيسية. تنسب الروايات تجمعا أول إلى إدريس الأول، غالبا عام 789، وتربط تطوير المركز الحضري بابنه في أوائل القرن التاسع. لذلك تصف اليونسكو فاس بأنها تأسست في القرن التاسع، وتعبر التواريخ عن مراحل مدينة متطورة لا حاضرة مكتملة دفعة واحدة. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/170/) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [المصدر · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1527)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أضافت الهجرات من قرطبة والقيروان سكانا ومهارات وشبكات علمية. وأسهمت المساجد والأسواق والحمامات والمؤسسات الإدارية في إعطاء الحكم طابعا حضريا. كانت هذه إنجازات جماعية للسكان والوافدين، لا مجرد تنفيذ لخطة ملكية. وتزايد دور العربية في الدين والسياسة داخل مجال ظلت مجتمعاته الأمازيغية فاعلة فيه. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لا تجعل شهرة فاس العلمية اللاحقة كل معالمها القائمة إدريسية. تؤكد اليونسكو إسهام المرينيين الكبير في عمران المدينة خلال القرنين الثالث عشر والرابع عشر. ترتبط الجذور الإدريسية بالازدهار المعماري اللاحق، لكن تفصل بينهما قرون من إعادة البناء والتحولات السياسية. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/170/)"
+      },
+      {
+        "type": "heading",
+        "text": "سلالة تتفرق وإرث يستمر"
+      },
+      {
+        "type": "paragraph",
+        "text": "بعد وفاة إدريس الثاني عام 828، توزع الحكم بين ذريته. بقيت فاس مهمة، لكن تنافس الفروع والتحالفات المحلية حد من المركزية. وفي القرن العاشر أدخل التنافس بين الفاطميين وأمويي قرطبة المغرب الأقصى في صراع أوسع، واضطر الحكام الأدارسة أحيانا إلى التفاوض بين الولاءات المتنافسة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يشير تاريخ 974 الشائع إلى هزيمة كبرى للحسن بن كنون وإبعاد فرعه عن الحكم. وتشمل التأريخات الممتدة إلى 985 عودة قصيرة خلال ثمانينيات القرن العاشر. ولا ينبغي أن يوحي أي منهما بمملكة موحدة ثابتة القوة من أواخر القرن الثامن إلى آخر سنة. [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "بقيت ذاكرة السلالة بعد زوال حكمها، وصار الضريحان المرتبطان بإدريس الأول قرب وليلي وبإدريس الثاني في فاس مركزين للتقديس. وتنتمي أبنيتهما المتأخرة ودلالاتهما السياسية أيضا إلى تاريخ لاحق. تحفظ الذاكرة الدينية الانتماء والهوية، بينما تبحث الآثار في الإشغال والتأريخ والحياة المادية. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/170/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يتضح الإسهام الإدريسي بجمع هذه الأدلة: نسب منفي، ومبادرة سياسية أمازيغية، ومدينة مأهولة بعد روما، ونمو فاس. تفسر هذه العناصر معا نشوء مركز حكم جديد، وتمنح أسس المغرب الوسيط عمقا دون محو المجتمعات التي جعلتها ممكنة. [المصدر · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [المصدر · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · discovery.ucl.ac.uk",
+        "url": "https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/836/"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/170/"
+      },
+      {
+        "label": "المصدر · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/idrisiler"
+      },
+      {
+        "label": "المصدر · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1524"
+      },
+      {
+        "label": "المصدر · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1527"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل أدخل إدريس الأول الإسلام إلى المغرب؟",
+        "answer": "لا، تثبت الآثار والنقود وجود جماعات وممارسات إسلامية قبل وصوله. تكمن أهميته في تأسيس مركز سياسي وسلالي جديد."
+      },
+      {
+        "question": "لماذا تعد وليلي مهمة في التاريخ الإدريسي؟",
+        "answer": "ظلت المدينة مأهولة بعد العهد الروماني وأصبحت قاعدة لإدريس الأول بدعم أوربة، ولم تكن مجرد أطلال مهجورة."
+      },
+      {
+        "question": "من أسس فاس؟",
+        "answer": "تنسب الروايات تأسيسا أول إلى إدريس الأول، بينما طور إدريس الثاني المدينة عاصمة في مطلع القرن التاسع. وقد تشير التواريخ المختلفة إلى تجمعات ومراحل متعددة."
+      },
+      {
+        "question": "هل انتهى الحكم الإدريسي عام 974 أم 985؟",
+        "answer": "يمثل 974 هزيمة كبرى وإبعاد الفرع الحاكم الرئيسي، بينما تفسر عودة قصيرة لاحقة امتداد بعض التأريخات إلى 985."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/idrisid-dynasty-medieval-morocco-volubilis/",
+    "path": "/es/articles/idrisid-dynasty-medieval-morocco-volubilis/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Los idrisíes: los cimientos del Marruecos medieval",
+    "seoTitle": "Dinastía idrisí: Idrís I, Volubilis y el Marruecos medieval",
+    "seoTitleAbsolute": true,
+    "description": "Idrís I, las alianzas amazigh en Walila, el crecimiento de Fez con Idrís II y las fuentes de las tradiciones fundacionales del Marruecos idrisí.",
+    "excerpt": "Idrís I, las alianzas amazigh en Walila, el crecimiento de Fez con Idrís II y las fuentes de las tradiciones fundacionales del Marruecos idrisí.",
+    "headlineHighlights": {
+      "red": "idrisíes",
+      "gold": "Marruecos medieval"
+    },
+    "keywords": [
+      "idrisíes",
+      "Marruecos medieval"
+    ],
+    "searchIntent": "Idrís I, las alianzas amazigh en Walila, el crecimiento de Fez con Idrís II y las fuentes de las tradiciones fundacionales del Marruecos idrisí.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/idrisid-dynasty-medieval-morocco-volubilis.jpg",
+      "alt": "Ilustración histórica con IA de un soberano idrisí imaginado junto a Volubilis",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Las columnas romanas de Volubilis son solo una capa de su historia. Tras el final del dominio imperial, la población siguió viviendo en Walila. A finales del siglo VIII, Idrís ibn Abd Allah encontró aliados entre los awraba y estableció la base política de la dinastía idrisí. El Marruecos medieval no nació en un territorio vacío ni por la acción de un solo hombre. [Fuente · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los idrisíes fueron una referencia duradera para la realeza, el linaje sagrado y la identidad urbana de Marruecos. Su Estado tuvo fronteras variables y ramas rivales. Reconocer su papel fundacional no implica que las sociedades amazigh anteriores carecieran de gobierno, que el islam llegara con Idrís o que existieran las fronteras actuales. [Fuente · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "heading",
+        "text": "Idrís I y la política del exilio"
+      },
+      {
+        "type": "paragraph",
+        "text": "Idrís pertenecía a la familia alí, a través de Hasan, Alí y Fátima. La derrota de una revuelta alí en Faj, en 786, precedió a su huida hacia el oeste desde la esfera abasí. El linaje aportaba prestigio religioso y político, pero el respaldo local, sobre todo la alianza awraba en Walila, hizo posible su autoridad. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_696]]",
+        "caption": "Idrisíes: tradiciones, ciudades y cambios de poder",
+        "headings": [
+          "Período",
+          "Hito"
+        ],
+        "rows": [
+          [
+            "786",
+            "La derrota alí en Faj precede a la huida de Idrís hacia el oeste"
+          ],
+          [
+            "788–789",
+            "Fechas convencionales de su llegada y reconocimiento en Walila"
+          ],
+          [
+            "Comienzos de la década de 790",
+            "Muere Idrís I; relatos posteriores hablan de envenenamiento"
+          ],
+          [
+            "Comienzos del siglo IX",
+            "Idrís II consolida su autoridad y desarrolla Fez"
+          ],
+          [
+            "828",
+            "Muerte de Idrís II y posterior reparto entre descendientes"
+          ],
+          [
+            "Siglo X",
+            "Intervenciones fatimíes y cordobesas contra ramas idrisíes"
+          ],
+          [
+            "974 y década de 980",
+            "Gran derrota seguida de una breve restauración que termina en 985"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La llegada y el reconocimiento suelen fecharse en 788 o 789. Los relatos y cronologías modernas varían; una fecha conmemorativa única no resume todas las fases del surgimiento dinástico. Su poder creció mediante lealtades y campañas, pero no hay base para imaginar una administración uniforme de todo el Marruecos actual desde el primer año. [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524)"
+      },
+      {
+        "type": "heading",
+        "text": "Walila después de Roma: lo que cambia la arqueología"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los monumentos romanos pueden sugerir una ciudad muerta tras la retirada de Roma. Las excavaciones muestran ocupaciones posteriores, barrios transformados y conexiones mediterráneas. Monedas y materiales islámicos preceden a Idrís: la transformación política ocurrió en una población viva, no simplemente entre ruinas pintorescas. [Fuente · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf)"
+      },
+      {
+        "type": "subheading",
+        "text": "Una residencia principesca exige interpretación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los investigadores estudian un conjunto islámico temprano asociado al período idrisí mediante edificios, cerámica, monedas y dataciones. Atribuir una estructura concreta a Idrís I requiere un argumento contextual. Ninguna habitación excavada ofrece un retrato verificado, una vestimenta segura o sus conversaciones privadas. [Fuente · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Idrís I murió a comienzos de la década de 790, habitualmente en 791. Relatos posteriores atribuyen la muerte a un envenenamiento relacionado con la hostilidad abasí. Son importantes para la memoria dinástica, pero no constituyen un expediente forense contemporáneo. La continuidad dependió del niño Idrís II y sus alianzas. [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1527)"
+      },
+      {
+        "type": "heading",
+        "text": "Idrís II y la formación de Fez"
+      },
+      {
+        "type": "paragraph",
+        "text": "A comienzos del siglo IX, Idrís II consolidó su autoridad e hizo de Fez la capital principal. La tradición atribuye un primer asentamiento a Idrís I, a menudo en 789, y el desarrollo del nuevo centro a su hijo en los primeros años del siglo IX. La UNESCO habla de una fundación en ese siglo: son fases de una ciudad en formación. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/170/) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [Fuente · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1527)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las migraciones de Córdoba y Kairuán aportaron población, habilidades y conexiones eruditas. Mezquitas, mercados, baños y oficinas dieron dimensión urbana al poder. Fueron logros colectivos de residentes y recién llegados. El árabe adquirió importancia religiosa y política junto a las sociedades amazigh de la región. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La fama intelectual posterior de Fez no convierte todos sus monumentos en idrisíes. La UNESCO destaca la gran aportación meriní de los siglos XIII y XIV. Los orígenes idrisíes y el esplendor arquitectónico posterior están relacionados, pero separados por siglos de reconstrucciones y cambios políticos. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/170/)"
+      },
+      {
+        "type": "heading",
+        "text": "Una dinastía dividida y un legado duradero"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tras la muerte de Idrís II en 828, la autoridad se repartió entre descendientes. Fez siguió siendo importante, pero las ramas rivales y alianzas locales limitaron la centralización. En el siglo X, la competencia entre fatimíes y omeyas de Córdoba incorporó al Magreb occidental a una pugna mayor, ante la que los príncipes negociaron lealtades. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La fecha convencional de 974 corresponde a una gran derrota de Hasan ibn Kannun y a la retirada de su rama del poder. Las cronologías que llegan hasta 985 incluyen una breve restauración en la década de 980. Ninguna describe un reino unificado e igualmente poderoso durante todo el período. [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La memoria sobrevivió al gobierno. Los santuarios asociados a Idrís I cerca de Volubilis y a Idrís II en Fez se convirtieron en importantes lugares de devoción. Sus edificios y significados evolucionaron después. La memoria sagrada expresa vínculos e identidad; la arqueología pregunta también por ocupación, cronología y vida material. [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/170/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cruzar esas fuentes aclara la aportación idrisí. El linaje de un exiliado, la iniciativa política amazigh, una ciudad posromana habitada y el crecimiento de Fez explican juntos un nuevo poder. Ese relato da profundidad a los cimientos del Marruecos medieval sin borrar las sociedades que los hicieron posibles. [Fuente · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Fuente · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · discovery.ucl.ac.uk",
+        "url": "https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/836/"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/170/"
+      },
+      {
+        "label": "Fuente · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/idrisiler"
+      },
+      {
+        "label": "Fuente · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1524"
+      },
+      {
+        "label": "Fuente · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1527"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Introdujo Idrís I el islam en Marruecos?",
+        "answer": "No. La arqueología y las monedas documentan una presencia islámica anterior. Su importancia reside en crear un nuevo centro político y dinástico."
+      },
+      {
+        "question": "¿Por qué es importante Volubilis?",
+        "answer": "La ciudad posromana de Walila seguía habitada y se convirtió en la base de Idrís I con apoyo de los awraba. No era una simple ruina abandonada."
+      },
+      {
+        "question": "¿Quién fundó Fez?",
+        "answer": "La tradición atribuye una primera fundación a Idrís I; Idrís II desarrolló la capital a comienzos del siglo IX. Las fechas pueden corresponder a asentamientos y fases diferentes."
+      },
+      {
+        "question": "¿La dinastía terminó en 974 o 985?",
+        "answer": "974 señala una gran derrota y la retirada de la rama gobernante principal. Una breve restauración posterior explica las cronologías que llegan hasta 985."
+      }
+    ],
+    "readingTimeMinutes": 6
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/idrisid-dynasty-medieval-morocco-volubilis/",
+    "path": "/fr/articles/idrisid-dynasty-medieval-morocco-volubilis/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Les Idrissides : les fondations du Maroc médiéval",
+    "seoTitle": "Idrissides : Idriss Ier, Volubilis et le Maroc médiéval",
+    "seoTitleAbsolute": true,
+    "description": "Idriss Ier, les alliances amazighes de Walila, l’essor de Fès sous Idriss II et les sources des traditions fondatrices du Maroc idrisside.",
+    "excerpt": "Idriss Ier, les alliances amazighes de Walila, l’essor de Fès sous Idriss II et les sources des traditions fondatrices du Maroc idrisside.",
+    "headlineHighlights": {
+      "red": "Idrissides",
+      "gold": "Maroc médiéval"
+    },
+    "keywords": [
+      "Idrissides",
+      "Maroc médiéval"
+    ],
+    "searchIntent": "Idriss Ier, les alliances amazighes de Walila, l’essor de Fès sous Idriss II et les sources des traditions fondatrices du Maroc idrisside.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/idrisid-dynasty-medieval-morocco-volubilis.jpg",
+      "alt": "Illustration historique par IA d’un souverain idrisside imaginé près de Volubilis",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Les colonnes romaines de Volubilis ne représentent qu’une couche de son histoire. Après la fin du pouvoir impérial, la ville de Walila reste habitée. À la fin du VIIIe siècle, Idriss ibn Abd Allah y trouve des alliés parmi les Awraba et pose les bases du pouvoir idrisside. Le Maroc médiéval ne naît ni dans un espace vide ni de l’action d’un homme seul. [Source · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les Idrissides deviennent une référence durable de la royauté, de la filiation sacrée et de l’identité urbaine au Maroc. Leur État possède pourtant des frontières mouvantes et des branches rivales. Les qualifier de fondateurs ne signifie ni absence de pouvoirs amazighs antérieurs, ni arrivée de l’islam avec Idriss, ni existence des frontières actuelles. [Source · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "heading",
+        "text": "Idriss Ier et la politique de l’exil"
+      },
+      {
+        "type": "paragraph",
+        "text": "Idriss appartient à la famille alide, par Hassan, Ali et Fatima. La défaite d’une révolte alide à Fakh en 786 précède sa fuite vers l’ouest, hors de la sphère abbasside. Cette filiation lui confère un prestige religieux et politique ; l’alliance locale des Awraba autour de Walila rend possible l’exercice du pouvoir. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_696]]",
+        "caption": "Les Idrissides : traditions, villes et transformations du pouvoir",
+        "headings": [
+          "Période",
+          "Repère"
+        ],
+        "rows": [
+          [
+            "786",
+            "La défaite des Alides à Fakh précède la fuite d’Idriss vers l’ouest"
+          ],
+          [
+            "788–789",
+            "Dates conventionnelles de l’arrivée et de la reconnaissance d’Idriss Ier à Walila"
+          ],
+          [
+            "Début des années 790",
+            "Mort d’Idriss Ier ; les récits ultérieurs évoquent un empoisonnement"
+          ],
+          [
+            "Début du IXe siècle",
+            "Idriss II consolide son autorité et développe Fès"
+          ],
+          [
+            "828",
+            "Mort d’Idriss II, puis partage entre ses descendants"
+          ],
+          [
+            "Xe siècle",
+            "Interventions fatimides et cordouanes contre les branches idrissides"
+          ],
+          [
+            "974, puis années 980",
+            "Défaite majeure, puis brève restauration achevée en 985"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "L’arrivée et la reconnaissance sont généralement situées en 788 ou 789. Les récits et chronologies modernes varient ; une date anniversaire unique ne résume pas toutes les étapes de l’émergence dynastique. Le pouvoir s’étend par allégeances et campagnes, sans constituer dès l’origine une administration uniforme de tout le Maroc actuel. [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524)"
+      },
+      {
+        "type": "heading",
+        "text": "Walila après Rome : l’apport de l’archéologie"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les monuments romains peuvent suggérer une ville morte avec le départ de Rome. Les fouilles montrent au contraire des occupations ultérieures, des quartiers transformés et des liens méditerranéens. Monnaies et vestiges islamiques précèdent Idriss : la transformation politique se produit dans une ville vivante, pas simplement au milieu de ruines. [Source · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf)"
+      },
+      {
+        "type": "subheading",
+        "text": "Une résidence princière reste une interprétation"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les chercheurs étudient un ensemble islamique ancien associé à la période idrisside à partir des bâtiments, céramiques, monnaies et datations. L’attribution précise à Idriss Ier repose sur le contexte. Aucun espace fouillé ne fournit un portrait vérifié, un costume certain ou ses conversations privées. [Source · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Idriss Ier meurt au début des années 790, généralement en 791. Des récits postérieurs attribuent sa mort à un empoisonnement lié à l’hostilité abbasside. Ils comptent dans la mémoire dynastique, sans fournir un dossier médico-légal contemporain. La survie du pouvoir repose alors sur l’enfant Idriss II et ses soutiens. [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1524) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1527)"
+      },
+      {
+        "type": "heading",
+        "text": "Idriss II et la formation de Fès"
+      },
+      {
+        "type": "paragraph",
+        "text": "Au début du IXe siècle, Idriss II consolide son autorité et fait de Fès la capitale principale. La tradition attribue un premier établissement à Idriss Ier, souvent en 789, et le développement du nouveau centre à son fils au début des années 800. L’UNESCO retient une fondation au IXe siècle : ces dates désignent des phases d’une ville en formation. [Source · whc.unesco.org](https://whc.unesco.org/en/list/170/) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler) [Source · journals.openedition.org](https://journals.openedition.org/encyclopedieberbere/1527)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les migrations venues de Cordoue et de Kairouan apportent habitants, compétences et réseaux savants. Mosquées, marchés, bains et institutions donnent au pouvoir une dimension urbaine. Ces réalisations reposent sur résidents et nouveaux venus. L’arabe gagne en importance religieuse et politique au sein d’une région toujours marquée par ses sociétés amazighes. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La renommée savante de Fès ne rend pas tous ses monuments idrissides. L’UNESCO souligne l’apport majeur des Mérinides aux XIIIe et XIVe siècles. Origines idrissides et épanouissement architectural ultérieur sont liés, mais séparés par des siècles de reconstructions et de transformations politiques. [Source · whc.unesco.org](https://whc.unesco.org/en/list/170/)"
+      },
+      {
+        "type": "heading",
+        "text": "Une dynastie divisée, un héritage durable"
+      },
+      {
+        "type": "paragraph",
+        "text": "Après la mort d’Idriss II en 828, le pouvoir se répartit entre ses descendants. Fès reste importante, mais branches rivales et alliances locales limitent la centralisation. Au Xe siècle, la compétition entre Fatimides et Omeyyades de Cordoue entraîne le Maghreb occidental dans un conflit plus large, auquel les princes doivent s’adapter. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La date de 974 correspond à la défaite majeure de Hassan ibn Kannun et à l’éviction de sa branche. Les chronologies allant jusqu’en 985 incluent une brève restauration dans les années 980. Aucune ne décrit un royaume unifié et également puissant pendant toute cette période. [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La mémoire survit au gouvernement. Les sanctuaires liés à Idriss Ier près de Volubilis et à Idriss II à Fès deviennent de grands lieux de dévotion. Leurs édifices et significations évoluent ensuite. La mémoire sacrée exprime attachement et identité ; l’archéologie interroge aussi occupation, chronologie et vie matérielle. [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [Source · whc.unesco.org](https://whc.unesco.org/en/list/170/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Croiser ces sources rend l’apport idrisside plus clair. La filiation d’un exilé, l’initiative politique amazighe, une ville post-romaine habitée et l’essor de Fès expliquent ensemble un nouveau pouvoir. Ce récit donne de la profondeur aux fondations du Maroc médiéval sans effacer les sociétés qui les ont rendues possibles. [Source · discovery.ucl.ac.uk](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Source · islamansiklopedisi.org.tr](https://islamansiklopedisi.org.tr/idrisiler)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · discovery.ucl.ac.uk",
+        "url": "https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/836/"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/170/"
+      },
+      {
+        "label": "Source · islamansiklopedisi.org.tr",
+        "url": "https://islamansiklopedisi.org.tr/idrisiler"
+      },
+      {
+        "label": "Source · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1524"
+      },
+      {
+        "label": "Source · journals.openedition.org",
+        "url": "https://journals.openedition.org/encyclopedieberbere/1527"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Idriss Ier apporte-t-il l’islam au Maroc ?",
+        "answer": "Non. L’archéologie et les monnaies attestent une présence islamique antérieure. Son rôle majeur est la création d’un nouveau centre politique et dynastique."
+      },
+      {
+        "question": "Pourquoi Volubilis compte-t-elle ?",
+        "answer": "La ville post-romaine de Walila reste habitée et devient la base d’Idriss Ier avec l’appui des Awraba. Ce n’est pas simplement une ruine abandonnée."
+      },
+      {
+        "question": "Qui fonde Fès ?",
+        "answer": "La tradition associe une première fondation à Idriss Ier ; Idriss II développe la capitale au début du IXe siècle. Les dates peuvent désigner des établissements et des phases différents."
+      },
+      {
+        "question": "La dynastie finit-elle en 974 ou en 985 ?",
+        "answer": "974 marque une défaite majeure et l’éloignement de la principale branche dirigeante. Une courte restauration explique les chronologies prolongées jusqu’en 985."
+      }
+    ],
+    "readingTimeMinutes": 6
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/illuminati-secret-society-real-history-myth/",
     "path": "/ar/articles/illuminati-secret-society-real-history-myth/",
     "kind": "article",
@@ -336703,6 +339223,660 @@
         "answer": "Non. L’étude soutient cinq espèces au total, dont quatre déjà proposées et le tilcayo nouvellement décrit."
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/leshan-giant-buddha-ninety-year-construction/",
+    "path": "/ar/articles/leshan-giant-buddha-ninety-year-construction/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "بوذا ليشان العملاق: نصب استغرق بناؤه نحو 90 عاما",
+    "seoTitle": "بوذا ليشان العملاق: قصة البناء الممتد نحو 90 عاما",
+    "seoTitleAbsolute": true,
+    "description": "كيف نحت بوذا ليشان بارتفاع 71 مترا بين 713 و803؟ مشروع هايتونغ ورعاية عهد تانغ والتصريف المائي والمعنى البوذي وحماية الأثر.",
+    "excerpt": "كيف نحت بوذا ليشان بارتفاع 71 مترا بين 713 و803؟ مشروع هايتونغ ورعاية عهد تانغ والتصريف المائي والمعنى البوذي وحماية الأثر.",
+    "headlineHighlights": {
+      "red": "بوذا ليشان العملاق",
+      "gold": "90 عاما"
+    },
+    "keywords": [
+      "بوذا ليشان العملاق",
+      "90 عاما"
+    ],
+    "searchIntent": "كيف نحت بوذا ليشان بارتفاع 71 مترا بين 713 و803؟ مشروع هايتونغ ورعاية عهد تانغ والتصريف المائي والمعنى البوذي وحماية الأثر.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/leshan-giant-buddha-ninety-year-construction.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لعمال متخيلين ينحتون بوذا ليشان قرب النهر",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "عند ملتقى الأنهار قرب ليشان في سيتشوان، ينهض بوذا جالس من جرف من الحجر الرملي الأحمر. تستقر يداه على ركبتيه ويبلغ رأسه أعالي السفح وتقترب قدماه من الماء. وبارتفاع 71 مترا، يجسد نصب عهد تانغ قدرة مشروع واحد على تجاوز أعمار من بدأوه. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/779/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يعطي التاريخان المتعارف عليهما، 713 و803، المدة الشهيرة البالغة نحو 90 عاما. يصف الرقم زمنا منقضيا شمل الانقطاع وتبدل الرعاية، ولا يعني أن الراهب هايتونغ المنسوب إليه إطلاق المشروع أشرف بنفسه على تسعة عقود متواصلة من النحت. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf) [المصدر · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [المصدر · www.cnpc.com.cn](https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "نصب بوذي بجوار نهر للحياة والعمل"
+      },
+      {
+        "type": "paragraph",
+        "text": "يواجه التمثال المشهد المرتبط بأنهار مينجيانغ ودادو وتشينغيي، حيث اجتمع النقل والسكن والمعنى الديني. تذكر روايات المشروع تيارات خطرة ورغبة هايتونغ في حماية المسافرين. وينتمي هذا القصد التعبدي إلى تاريخ النصب، لكنه ليس قياسا علميا يثبت أن الصورة سيطرت على الأنهار. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/779/) [المصدر · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_699]]",
+        "caption": "ليشان: البناء والحماية عبر القرون",
+        "headings": [
+          "التاريخ أو الفترة",
+          "المحطة"
+        ],
+        "rows": [
+          [
+            "713",
+            "البداية المتعارف عليها لمشروع هايتونغ في عهد تانغ"
+          ],
+          [
+            "القرن الثامن",
+            "مراحل عمل تتخللها انقطاعات وتجدد الرعاية"
+          ],
+          [
+            "803",
+            "الإنجاز المتعارف عليه بعد نحو 90 عاما من البداية"
+          ],
+          [
+            "القرون اللاحقة",
+            "إصلاحات وتعديلات تصون النصب ومحيطه"
+          ],
+          [
+            "1996",
+            "إدراج إيمي وليشان ضمن التراث العالمي المختلط"
+          ],
+          [
+            "2018–2019",
+            "فحص واسع للحالة باستخدام وسائل مسح حديثة"
+          ],
+          [
+            "2023–2024",
+            "دراسات للتسرب المائي ورصد تدهور السطح"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "يمثل مايتريا، بوذا المستقبل في التقليد البوذي، لا مجرد صورة عامة لبوذا التاريخي. وتنتمي جلسته وحضوره الضخم إلى مجال ديني يضم المعابد والنقوش والصور الأخرى. ويمنح فهم الوظيفة التعبدية حجمه معنى يتجاوز البحث المعاصر عن الأرقام القياسية. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/779/) [المصدر · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)"
+      },
+      {
+        "type": "heading",
+        "text": "ماذا تخبرنا التسعون عاما عن البناة؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تؤرخ مبادرة هايتونغ اصطلاحا بعام 713 في عهد تانغ. وتصف الروايات المحلية جمع الأموال واستقدام الحرفيين وعدم اكتمال العمل عند وفاته. وأتاحت رعاية لاحقة، بينها ما يرتبط بالمسؤول تشانغتشو جيانتشيونغ، استئناف النحت. وتبقى هذه الخطوط العامة أوثق من اختلاق يوميات دقيقة للورشة. [المصدر · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [المصدر · www.cnpc.com.cn](https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تخللت المشروع توقفات أخرى قبل إنجازه المتعارف عليه سنة 803. وتعبر عبارة ثلاثة أجيال عن استمراره بعد المؤسس، لا عن إحصاء المشاركين. فقد أسهم العمال والمتبرعون والجماعات الدينية والمسؤولون، ولا ينبغي أن تحجب أسماء الرعاة عمل الحرفيين المجهولين غالبا. [المصدر · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يسجل إيكوموس بقاء رواية منقوشة مرتبطة بإنشاء النصب، فتربطه بالرعاية والتخليد التاريخيين. لكنها لا توفر كل قياسات البناء ولا تصدق كل قصة متأخرة. وتجيب التقاليد والنقوش والملاحظة المادية والبحث الحديث عن أسئلة مختلفة، وينبغي تمييز أنواع أدلتها. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "نحت الجرف وإدارة الماء"
+      },
+      {
+        "type": "paragraph",
+        "text": "نحت الجسم الرئيسي في سفح الحجر الرملي، ولم يشيد برجا مستقلا من الكتل. وتعين أن يتوافق الشكل مع الصخر والضفة المنحدرة. وركبت بعض العناصر أو أصلحت منفصلة، لذلك لا يصح وصف كل جزء بكتلة واحدة لم تمس. فالنصب منظر منحوت ومنشأة تعاقبت عليها الصيانة. [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf) [المصدر · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [المصدر · doi.org](https://doi.org/10.1186/s40494-024-01514-9)"
+      },
+      {
+        "type": "subheading",
+        "text": "التصريف حماية وليس حصانة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تساعد قنوات حول الرأس والجسم وممرات متصلة بالجرف في إبعاد الماء وتهوية المناطق الضعيفة. ويصف البحث الحديث شبكة لا ثقبا سريا واحدا، وتكمن أهميتها في إدراك ضرورة إدارة الماء حول نصب منحوت ببيئة رطبة. [المصدر · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [المصدر · doi.org](https://doi.org/10.1186/s40494-024-01514-9)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لم يمنع التصريف كل تدهور. فحصت دراسة في مجلة جامعة جنوب غرب جياوتونغ التسرب في الصدر، ووجدت اختلاف إسهام المياه الجوفية والأمطار بين الظروف الرطبة والجافة. ويعني ذلك أن معالجة المطر السطحي وحده لا تكفي بالضرورة للماء المتحرك داخل الصخر. وتخص النتائج مواقع رصد، لا تشخيص كل أجزاء التمثال. [المصدر · xnjdxb.swjtu.edu.cn](https://xnjdxb.swjtu.edu.cn/en/article/doi/10.3969/j.issn.0258-2724.20210194)"
+      },
+      {
+        "type": "paragraph",
+        "text": "استخدمت دراسة في Heritage Science عام 2024 التعلم العميق بالصور لرصد الشقوق وفقدان الطلاء والتلف الحيوي في لفائف الرأس. تساعد الأدوات على التوثيق وترتيب الفحص، لكنها لا تلغي الحكم البشري في الترميم ولا تثبت قدرة خوارزمية على إصلاح الأثر آليا. [المصدر · doi.org](https://doi.org/10.1186/s40494-024-01514-9)"
+      },
+      {
+        "type": "heading",
+        "text": "مشهد تراثي لا تمثال عملاق فقط"
+      },
+      {
+        "type": "paragraph",
+        "text": "أدرج ليشان وجبل إيمي معا ضمن التراث العالمي عام 1996 لقيم ثقافية وطبيعية. وهما منطقتان منفصلتان لا اسمان للسفح نفسه. وتربط المعابد والنقوش والنباتات والمشهد النهري الممارسة الدينية بالمنظر الطبيعي ضمن أهمية الموقع المحمي. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/779/) [المصدر · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يمثل ارتفاع 71 مترا الذي تسجله اليونسكو حقيقة أساسية. لكن صيغة الأعلى تحتاج حذرا؛ فليشان بوذا صخري ضخم منحوت في جرف، بينما توجد تماثيل حديثة أعلى تنتمي إلى فئات إنشائية أخرى. وتضلل المقارنة دون تحديد المادة أو الجلسة أو طريقة البناء. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/779/) [المصدر · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [المصدر · www.japan.travel](https://www.japan.travel/en/spot/1451/)"
+      },
+      {
+        "type": "heading",
+        "text": "حماية أثر صنعته أجيال"
+      },
+      {
+        "type": "paragraph",
+        "text": "استخدم فحص واسع بين 2018 و2019 الطائرات المسيرة والمسح بالليزر واستقصاء المقاومة الكهربائية. وأشارت معلومات لجنة الإدارة إلى شقوق وأضرار في الصدر والبطن. كانت حملة حماية تاريخية موثقة، لا ضمانا للاستقرار الدائم أو بيانا عن الدخول الحالي للزوار. [المصدر · www.xinhuanet.com](https://www.xinhuanet.com/english/2019-04/27/c_138015541.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يحمل النصب الحالي آثار النحت والإصلاح والتجوية والرعاية المتجددة. لذلك تتطلب الدقة احترام إنجاز تانغ والاعتراف بالتدخلات اللاحقة. وقد يوحي رسم حديث لعمال على سقالات خيزران بحجم الجهد، لكنه لا يوثق هيئة ورشة القرن الثامن أو تسلسلها الدقيق."
+      },
+      {
+        "type": "paragraph",
+        "text": "تكمن أهمية ليشان المستمرة في هذه الصلة بين الأجيال. تحول مشروع تعبدي بوذي إلى إنجاز في الرعاية والحرفة، ثم مسؤولية ورثها اللاحقون. وتحكي تسعونه عاما عن أناس حافظوا على غرض مشترك حتى نحتوه في الجبل، لا عن فرد انتصر وحده على الزمن."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/779/"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf"
+      },
+      {
+        "label": "المصدر · www.hi-leshan.com",
+        "url": "https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home"
+      },
+      {
+        "label": "المصدر · www.xinhuanet.com",
+        "url": "https://www.xinhuanet.com/english/2019-04/27/c_138015541.htm"
+      },
+      {
+        "label": "المصدر · xnjdxb.swjtu.edu.cn",
+        "url": "https://xnjdxb.swjtu.edu.cn/en/article/doi/10.3969/j.issn.0258-2724.20210194"
+      },
+      {
+        "label": "المصدر · doi.org",
+        "url": "https://doi.org/10.1186/s40494-024-01514-9"
+      },
+      {
+        "label": "المصدر · www.cnpc.com.cn",
+        "url": "https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf"
+      },
+      {
+        "label": "المصدر · www.japan.travel",
+        "url": "https://www.japan.travel/en/spot/1451/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل استغرق البناء فعلا 90 عاما؟",
+        "answer": "التاريخان المتعارف عليهما هما 713 و803، أي نحو 90 عاما. وتخللت المشروع انقطاعات ورعاية متعاقبة، فلا يعني الرقم عمل فريق واحد دون توقف."
+      },
+      {
+        "question": "ما ارتفاع التمثال؟",
+        "answer": "تسجل اليونسكو 71 مترا. وهو بوذا ضخم منحوت في جرف، وليس أعلى تماثيل بوذا من جميع المواد وأنواع البناء."
+      },
+      {
+        "question": "أي بوذا يصور؟",
+        "answer": "يصور مايتريا، بوذا المستقبل في التقليد البوذي، جالسا ويداه على ركبتيه."
+      },
+      {
+        "question": "هل جعله التصريف المائي محصنا من التلف؟",
+        "answer": "لا، يحد التصريف من التعرض للماء، لكن التسرب والتجوية والشقوق والنمو الحيوي تتطلب المراقبة والحماية."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/leshan-giant-buddha-ninety-year-construction/",
+    "path": "/es/articles/leshan-giant-buddha-ninety-year-construction/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "El Gran Buda de Leshan: el monumento que tardó unos 90 años en construirse",
+    "seoTitle": "Gran Buda de Leshan: historia de una obra de 90 años",
+    "seoTitleAbsolute": true,
+    "description": "Cómo se talló el Buda de Leshan, de 71 metros, entre 713 y 803: Haitong, patrocinio de los Tang, drenaje, significado budista y conservación.",
+    "excerpt": "Cómo se talló el Buda de Leshan, de 71 metros, entre 713 y 803: Haitong, patrocinio de los Tang, drenaje, significado budista y conservación.",
+    "headlineHighlights": {
+      "red": "Gran Buda de Leshan",
+      "gold": "90 años"
+    },
+    "keywords": [
+      "Gran Buda de Leshan",
+      "90 años"
+    ],
+    "searchIntent": "Cómo se talló el Buda de Leshan, de 71 metros, entre 713 y 803: Haitong, patrocinio de los Tang, drenaje, significado budista y conservación.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/leshan-giant-buddha-ninety-year-construction.jpg",
+      "alt": "Ilustración histórica con IA de obreros imaginados tallando el Buda de Leshan junto al río",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "En la confluencia de ríos junto a Leshan, en Sichuan, un Buda sentado emerge de un acantilado de arenisca roja. Sus manos descansan en las rodillas, su cabeza alcanza la ladera y sus pies quedan junto al agua. Con 71 metros de altura, este monumento Tang recuerda que un proyecto puede sobrevivir a quienes lo iniciaron. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/779/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las fechas convencionales de 713 y 803 dan los célebres 90 años. Es tiempo transcurrido, incluidas interrupciones y cambios de patrocinio. Haitong, el monje al que se atribuye la iniciativa, no supervisó personalmente nueve décadas ininterrumpidas de talla. [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf) [Fuente · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Fuente · www.cnpc.com.cn](https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Un monumento budista junto a un río de trabajo"
+      },
+      {
+        "type": "paragraph",
+        "text": "La estatua mira el paisaje de los ríos Minjiang, Dadu y Qingyi, donde coincidían transporte, población y religión. Los relatos hablan de corrientes peligrosas y del deseo de Haitong de proteger a los viajeros. Esa intención pertenece a su historia, sin demostrar científicamente que la imagen controlara las aguas. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/779/) [Fuente · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_699]]",
+        "caption": "Leshan: construcción y conservación a través de los siglos",
+        "headings": [
+          "Fecha o período",
+          "Hito"
+        ],
+        "rows": [
+          [
+            "713",
+            "Inicio convencional del proyecto de Haitong bajo los Tang"
+          ],
+          [
+            "Siglo VIII",
+            "Obras por etapas, interrupciones y renovado patrocinio"
+          ],
+          [
+            "803",
+            "Finalización convencional, unos 90 años después del comienzo"
+          ],
+          [
+            "Siglos posteriores",
+            "Reparaciones y cambios mantienen el monumento"
+          ],
+          [
+            "1996",
+            "Emei y Leshan se inscriben como patrimonio mundial mixto"
+          ],
+          [
+            "2018–2019",
+            "Examen de su estado mediante técnicas modernas"
+          ],
+          [
+            "2023–2024",
+            "Estudios sobre filtraciones y detección del deterioro"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Representa a Maitreya, el Buda futuro, no simplemente un retrato genérico del Buda histórico. Su postura y presencia monumental forman parte de un paisaje de templos, inscripciones e imágenes. La función devocional da al tamaño un significado que supera la búsqueda moderna de récords. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/779/) [Fuente · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)"
+      },
+      {
+        "type": "heading",
+        "text": "Lo que los 90 años cuentan de sus constructores"
+      },
+      {
+        "type": "paragraph",
+        "text": "La iniciativa de Haitong se sitúa convencionalmente en 713, bajo los Tang. Los relatos locales describen recaudación, contratación de artesanos y una obra inconclusa a su muerte. Patrocinios posteriores, incluido el asociado a Zhangchou Jianqiong, permitieron reanudarla. Esa cronología general es más sólida que cualquier diario imaginado del taller. [Fuente · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Fuente · www.cnpc.com.cn](https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hubo nuevas pausas antes de la finalización convencional de 803. «Tres generaciones» expresa continuidad más allá del fundador, no un censo de participantes. Obreros, donantes, comunidades religiosas y funcionarios hicieron posible el monumento. El nombre de un mecenas no debe eclipsar a artesanos mayoritariamente anónimos. [Fuente · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ICOMOS documenta la conservación de un relato inscrito sobre la creación del monumento. Lo vincula con patronazgo y conmemoración históricos, sin aportar cada medida de obra ni confirmar todas las leyendas posteriores. Tradición, inscripción, observación e investigación moderna responden a preguntas distintas. [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Tallar el acantilado y gestionar el agua"
+      },
+      {
+        "type": "paragraph",
+        "text": "La figura principal se talló en la arenisca, no se levantó como una torre independiente de bloques. Su forma debía adaptarse a la roca y a la ribera escarpada. Algunos elementos fueron ensamblados o reparados aparte: describirlo entero como un monolito intacto sería inexacto. Es paisaje tallado y estructura mantenida durante siglos. [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf) [Fuente · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Fuente · doi.org](https://doi.org/10.1186/s40494-024-01514-9)"
+      },
+      {
+        "type": "subheading",
+        "text": "El drenaje protege, no vuelve invulnerable"
+      },
+      {
+        "type": "paragraph",
+        "text": "Canales en la cabeza y el cuerpo, junto con pasos conectados al acantilado, evacuan agua y ventilan zonas vulnerables. La investigación describe una red, no un único agujero «secreto». Su importancia está en reconocer la necesidad de gestionar el agua en un ambiente húmedo. [Fuente · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Fuente · doi.org](https://doi.org/10.1186/s40494-024-01514-9)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El drenaje no evita todo deterioro. Un estudio del Journal of Southwest Jiaotong University examinó filtraciones del pecho y distinguió aportes de agua subterránea y lluvia según condiciones húmedas o secas. Tratar solo la lluvia superficial no resuelve necesariamente el agua dentro de la roca. Son resultados de puntos monitorizados, no un diagnóstico de toda la estatua. [Fuente · xnjdxb.swjtu.edu.cn](https://xnjdxb.swjtu.edu.cn/en/article/doi/10.3969/j.issn.0258-2724.20210194)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un estudio de Heritage Science de 2024 empleó aprendizaje profundo sobre imágenes para detectar grietas, pérdida de revestimiento y daño biológico en los rizos de la cabeza. Estas herramientas documentan el estado y orientan inspecciones. No sustituyen el criterio conservador ni reparan automáticamente un monumento. [Fuente · doi.org](https://doi.org/10.1186/s40494-024-01514-9)"
+      },
+      {
+        "type": "heading",
+        "text": "Un paisaje patrimonial, no solo una estatua gigante"
+      },
+      {
+        "type": "paragraph",
+        "text": "Leshan y el monte Emei se inscribieron juntos en 1996 por valores culturales y naturales. Son áreas distintas, no dos nombres de una misma ladera. Templos, inscripciones, vegetación y entorno fluvial vinculan prácticas religiosas y paisaje dentro de su significado patrimonial. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/779/) [Fuente · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los 71 metros registrados por la UNESCO son un dato sólido. El superlativo exige prudencia: Leshan es un Buda monumental tallado en un acantilado, mientras existen estatuas modernas más altas de otras técnicas. Compararlas sin especificar material, postura o método crea un récord engañoso. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/779/) [Fuente · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Fuente · www.japan.travel](https://www.japan.travel/en/spot/1451/)"
+      },
+      {
+        "type": "heading",
+        "text": "Conservar una obra de varias generaciones"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un examen importante de 2018–2019 utilizó drones, escaneo láser e investigación de resistividad eléctrica. El comité de gestión informó de grietas y daños en pecho y abdomen. Fue una campaña histórica documentada, no una garantía de estabilidad permanente ni información sobre el acceso turístico actual. [Fuente · www.xinhuanet.com](https://www.xinhuanet.com/english/2019-04/27/c_138015541.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El monumento actual reúne talla, reparaciones, meteorización y cuidados renovados. La precisión exige respetar el logro Tang y reconocer intervenciones posteriores. Una ilustración de obreros en andamios de bambú puede sugerir la escala del esfuerzo, sin documentar el aspecto o la secuencia exactos de una obra del siglo VIII."
+      },
+      {
+        "type": "paragraph",
+        "text": "La importancia duradera de Leshan está en esa continuidad. Un proyecto de devoción se convirtió en obra de patrocinio y oficio, y después en responsabilidad heredada. Sus noventa años hablan menos de un individuo venciendo al tiempo que de generaciones capaces de mantener un propósito hasta tallarlo en la montaña."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/779/"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf"
+      },
+      {
+        "label": "Fuente · www.hi-leshan.com",
+        "url": "https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home"
+      },
+      {
+        "label": "Fuente · www.xinhuanet.com",
+        "url": "https://www.xinhuanet.com/english/2019-04/27/c_138015541.htm"
+      },
+      {
+        "label": "Fuente · xnjdxb.swjtu.edu.cn",
+        "url": "https://xnjdxb.swjtu.edu.cn/en/article/doi/10.3969/j.issn.0258-2724.20210194"
+      },
+      {
+        "label": "Fuente · doi.org",
+        "url": "https://doi.org/10.1186/s40494-024-01514-9"
+      },
+      {
+        "label": "Fuente · www.cnpc.com.cn",
+        "url": "https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf"
+      },
+      {
+        "label": "Fuente · www.japan.travel",
+        "url": "https://www.japan.travel/en/spot/1451/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿La obra duró realmente 90 años?",
+        "answer": "Las fechas convencionales son 713–803, unos 90 años. Hubo interrupciones y patrocinadores sucesivos, no una sola cuadrilla trabajando sin pausa."
+      },
+      {
+        "question": "¿Cuánto mide?",
+        "answer": "La UNESCO indica 71 metros. Es un Buda monumental tallado en un acantilado, no la estatua de Buda más alta de cualquier material y técnica."
+      },
+      {
+        "question": "¿Qué Buda representa?",
+        "answer": "Representa a Maitreya, el Buda futuro en la tradición budista, sentado con las manos sobre las rodillas."
+      },
+      {
+        "question": "¿El drenaje lo hace inmune al deterioro?",
+        "answer": "No. Reduce la exposición al agua, pero filtraciones, meteorización, grietas y crecimiento biológico requieren vigilancia y conservación."
+      }
+    ],
+    "readingTimeMinutes": 6
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/leshan-giant-buddha-ninety-year-construction/",
+    "path": "/fr/articles/leshan-giant-buddha-ninety-year-construction/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-01",
+      "terminologyChecked": true
+    },
+    "title": "Le Grand Bouddha de Leshan : un monument bâti en près de 90 ans",
+    "seoTitle": "Grand Bouddha de Leshan : une construction de 90 ans",
+    "seoTitleAbsolute": true,
+    "description": "Comment le Bouddha de Leshan, haut de 71 mètres, fut sculpté de 713 à 803 : Haitong, mécénat des Tang, drainage, sens bouddhique et conservation.",
+    "excerpt": "Comment le Bouddha de Leshan, haut de 71 mètres, fut sculpté de 713 à 803 : Haitong, mécénat des Tang, drainage, sens bouddhique et conservation.",
+    "headlineHighlights": {
+      "red": "Grand Bouddha de Leshan",
+      "gold": "90 ans"
+    },
+    "keywords": [
+      "Grand Bouddha de Leshan",
+      "90 ans"
+    ],
+    "searchIntent": "Comment le Bouddha de Leshan, haut de 71 mètres, fut sculpté de 713 à 803 : Haitong, mécénat des Tang, drainage, sens bouddhique et conservation.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-01",
+    "updatedAt": "2026-12-01",
+    "image": {
+      "src": "/articles/leshan-giant-buddha-ninety-year-construction.jpg",
+      "alt": "Illustration historique par IA d’ouvriers imaginés sculptant le Bouddha de Leshan",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Au confluent des rivières près de Leshan, au Sichuan, un Bouddha assis émerge d’une falaise de grès rouge. Mains sur les genoux, tête au niveau de la colline et pieds près de l’eau : haut de 71 mètres, ce monument des Tang rappelle qu’un projet peut survivre à ceux qui l’ont commencé. [Source · whc.unesco.org](https://whc.unesco.org/en/list/779/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les dates conventionnelles de 713 et 803 donnent les célèbres 90 ans. Il s’agit du temps écoulé, avec interruptions et changements de mécènes. Haitong, le moine auquel on attribue l’initiative, ne dirige donc pas personnellement neuf décennies ininterrompues de sculpture. [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf) [Source · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Source · www.cnpc.com.cn](https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Un monument bouddhique au confluent des rivières"
+      },
+      {
+        "type": "paragraph",
+        "text": "La statue regarde le paysage des rivières Minjiang, Dadu et Qingyi, où se croisent transport, habitat et religion. Les récits évoquent les courants dangereux et le souhait de Haitong de protéger les voyageurs. Cette intention appartient à l’histoire du monument, sans démontrer que l’image contrôlait physiquement les eaux. [Source · whc.unesco.org](https://whc.unesco.org/en/list/779/) [Source · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[HERITAGE37_699]]",
+        "caption": "Leshan : construction et conservation au fil des siècles",
+        "headings": [
+          "Date ou période",
+          "Repère"
+        ],
+        "rows": [
+          [
+            "713",
+            "Début conventionnel du projet de Haitong sous les Tang"
+          ],
+          [
+            "VIIIe siècle",
+            "Travaux par étapes, interruptions et reprises du financement"
+          ],
+          [
+            "803",
+            "Achèvement conventionnel, environ 90 ans après le début"
+          ],
+          [
+            "Siècles suivants",
+            "Réparations et transformations entretiennent le monument"
+          ],
+          [
+            "1996",
+            "Inscription d’Emei et Leshan comme patrimoine mondial mixte"
+          ],
+          [
+            "2018–2019",
+            "Examen de l’état du monument avec des méthodes modernes"
+          ],
+          [
+            "2023–2024",
+            "Études sur les infiltrations et la détection des altérations"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Il représente Maitreya, le Bouddha futur, plutôt qu’un portrait générique du Bouddha historique. Posture et présence monumentale s’inscrivent dans un paysage de temples, d’inscriptions et d’images. La fonction dévotionnelle donne à la taille un sens qui dépasse la recherche moderne des records. [Source · whc.unesco.org](https://whc.unesco.org/en/list/779/) [Source · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que les 90 ans disent des bâtisseurs"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’initiative de Haitong est placée conventionnellement en 713, sous les Tang. Les récits locaux décrivent collecte de fonds, recrutement d’artisans et chantier inachevé à sa mort. Des soutiens ultérieurs, dont celui de Zhangchou Jianqiong, permettent la reprise. Cette chronologie générale est plus solide qu’un récit quotidien imaginé du chantier. [Source · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Source · www.cnpc.com.cn](https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "D’autres pauses précèdent l’achèvement conventionnel de 803. L’expression « trois générations » évoque la continuité au-delà du fondateur, sans recenser tous les participants. Ouvriers, donateurs, religieux et responsables contribuent au monument. Le nom d’un mécène ne doit pas effacer le travail d’artisans largement anonymes. [Source · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’ICOMOS signale la conservation d’un récit inscrit lié à la création du monument. Il ancre l’œuvre dans le mécénat et la commémoration historiques, sans fournir chaque mesure de chantier ni confirmer toute légende ultérieure. Tradition, inscription, observation et recherche moderne répondent à des questions distinctes. [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Sculpter la falaise et maîtriser l’eau"
+      },
+      {
+        "type": "paragraph",
+        "text": "La figure principale est taillée dans le grès, plutôt qu’érigée comme une tour de blocs. Sa forme compose avec la roche et la rive escarpée. Certains éléments sont assemblés ou réparés séparément : tout décrire comme un monolithe intact serait inexact. Le monument est un paysage sculpté, entretenu à travers les siècles. [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf) [Source · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Source · doi.org](https://doi.org/10.1186/s40494-024-01514-9)"
+      },
+      {
+        "type": "subheading",
+        "text": "Le drainage protège sans rendre invulnérable"
+      },
+      {
+        "type": "paragraph",
+        "text": "Des canaux autour de la tête et du corps, avec des passages liés à la falaise, évacuent l’eau et ventilent des zones fragiles. La recherche décrit un réseau, pas un unique trou « secret ». Il témoigne d’une attention concrète à l’eau dans un environnement humide. [Source · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Source · doi.org](https://doi.org/10.1186/s40494-024-01514-9)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le drainage n’empêche pas toute dégradation. Une étude du Journal of Southwest Jiaotong University analyse les infiltrations du torse et distingue les apports de nappe et de pluie selon les conditions humides ou sèches. Traiter seulement la pluie de surface ne résout donc pas nécessairement l’eau circulant dans la roche. Le résultat concerne des points suivis, pas chaque partie du monument. [Source · xnjdxb.swjtu.edu.cn](https://xnjdxb.swjtu.edu.cn/en/article/doi/10.3969/j.issn.0258-2724.20210194)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une étude de Heritage Science de 2024 utilise l’apprentissage profond sur images pour repérer fissures, pertes d’enduit et altérations biologiques dans les boucles de la tête. Ces outils documentent l’état et orientent l’inspection. Ils ne remplacent pas le jugement des conservateurs et ne réparent pas automatiquement un monument. [Source · doi.org](https://doi.org/10.1186/s40494-024-01514-9)"
+      },
+      {
+        "type": "heading",
+        "text": "Un paysage patrimonial, pas seulement une statue géante"
+      },
+      {
+        "type": "paragraph",
+        "text": "Leshan et le mont Emei sont inscrits ensemble au patrimoine mondial en 1996 pour leurs valeurs culturelles et naturelles. Ce sont deux secteurs distincts, pas deux noms d’une même colline. Temples, inscriptions, végétation et cadre fluvial relient pratiques religieuses et paysage dans la valeur du bien. [Source · whc.unesco.org](https://whc.unesco.org/en/list/779/) [Source · whc.unesco.org](https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les 71 mètres indiqués par l’UNESCO sont un repère fiable. Le superlatif demande davantage de prudence : Leshan est un Bouddha monumental sculpté dans la falaise, tandis que des statues modernes plus hautes relèvent d’autres techniques. Une comparaison sans matériau, posture ou méthode produit un record trompeur. [Source · whc.unesco.org](https://whc.unesco.org/en/list/779/) [Source · www.hi-leshan.com](https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home) [Source · www.japan.travel](https://www.japan.travel/en/spot/1451/)"
+      },
+      {
+        "type": "heading",
+        "text": "Préserver une œuvre de plusieurs générations"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un examen majeur en 2018–2019 mobilise drones, balayage laser et résistivité électrique. Les informations du comité de gestion signalent fissures et dommages au torse et à l’abdomen. Cette campagne historique documentée ne garantit ni stabilité définitive ni modalités actuelles de visite. [Source · www.xinhuanet.com](https://www.xinhuanet.com/english/2019-04/27/c_138015541.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le monument actuel porte sculpture, réparations, altérations et soins renouvelés. L’exactitude exige de respecter l’œuvre des Tang tout en reconnaissant les interventions ultérieures. Une illustration d’ouvriers sur des échafaudages de bambou peut évoquer l’effort, sans documenter précisément le chantier du VIIIe siècle."
+      },
+      {
+        "type": "paragraph",
+        "text": "L’importance durable de Leshan réside dans cette continuité. Un projet de dévotion devient une œuvre de mécénat et de savoir-faire, puis une responsabilité transmise. Ses quatre-vingt-dix ans racontent moins un individu triomphant du temps que des générations capables de maintenir un dessein commun jusqu’à l’inscrire dans la montagne."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/779/"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/779.pdf"
+      },
+      {
+        "label": "Source · www.hi-leshan.com",
+        "url": "https://www.hi-leshan.com/index.php?a=index&aid=807&c=View&m=home"
+      },
+      {
+        "label": "Source · www.xinhuanet.com",
+        "url": "https://www.xinhuanet.com/english/2019-04/27/c_138015541.htm"
+      },
+      {
+        "label": "Source · xnjdxb.swjtu.edu.cn",
+        "url": "https://xnjdxb.swjtu.edu.cn/en/article/doi/10.3969/j.issn.0258-2724.20210194"
+      },
+      {
+        "label": "Source · doi.org",
+        "url": "https://doi.org/10.1186/s40494-024-01514-9"
+      },
+      {
+        "label": "Source · www.cnpc.com.cn",
+        "url": "https://www.cnpc.com.cn/en/xhtml/images/pdf/21-Sichuan%20Basin.pdf"
+      },
+      {
+        "label": "Source · www.japan.travel",
+        "url": "https://www.japan.travel/en/spot/1451/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le chantier dure-t-il vraiment 90 ans ?",
+        "answer": "Les dates conventionnelles sont 713–803, soit environ 90 ans. Interruptions et mécènes successifs excluent l’idée d’une seule équipe travaillant sans arrêt."
+      },
+      {
+        "question": "Quelle est sa hauteur ?",
+        "answer": "L’UNESCO indique 71 mètres. Il s’agit d’un Bouddha monumental sculpté dans la falaise, pas du plus haut de toutes les statues de Bouddha, tous matériaux confondus."
+      },
+      {
+        "question": "Quel Bouddha représente-t-il ?",
+        "answer": "Maitreya, le Bouddha futur dans la tradition bouddhique, assis avec les mains posées sur les genoux."
+      },
+      {
+        "question": "Le drainage le protège-t-il de toute dégradation ?",
+        "answer": "Non. Il limite l’exposition à l’eau, mais infiltrations, altération, fissures et organismes biologiques nécessitent surveillance et conservation."
+      }
+    ],
+    "readingTimeMinutes": 6
   },
   {
     "locale": "ar",

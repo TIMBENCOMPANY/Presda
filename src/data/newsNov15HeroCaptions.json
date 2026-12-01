@@ -1324,5 +1324,35 @@
     "fr": "Illustration historique générée par IA, pas une photographie d’archive. Personnes, panorama et point de vue imaginés, sans instant documenté ni témoins identifiés.",
     "ar": "رسم تاريخي مولد بالذكاء الاصطناعي وليس صورة أرشيفية. الأشخاص والأفق وزاوية الرؤية متخيلة، ولا توثق لحظة محددة أو شهودا تم التحقق من هويتهم.",
     "es": "Ilustración histórica generada con IA, no fotografía de archivo. Personas, panorama y perspectiva imaginados, sin documentar un instante identificado ni representar a testigos verificados."
+  },
+  "hammadid-dynasty-qalat-beni-hammad-mountain-capital": {
+    "en": "AI-generated historical illustration, not an archival photograph. Ruler, clothing and rebuilt architecture are imagined, not an authenticated portrait or a precise archaeological reconstruction of Qal’at Beni Hammad.",
+    "fr": "Illustration historique générée par IA, pas une photographie d’archive. Souverain, vêtements et architecture reconstruite imaginés, sans portrait authentifié ni restitution archéologique précise de la Qal’a.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي وليس صورة أرشيفية. الحاكم والملابس والعمارة المعاد تصورها متخيلة، ولا تمثل صورة موثقة أو إعادة بناء أثرية دقيقة لقلعة بني حماد.",
+    "es": "Ilustración histórica generada con IA, no fotografía de archivo. Soberano, vestimenta y arquitectura imaginados, sin retrato autenticado ni reconstrucción arqueológica precisa de Qal’at Beni Hammad."
+  },
+  "idrisid-dynasty-medieval-morocco-volubilis": {
+    "en": "AI-generated historical illustration, not an archival photograph. Ruler, court and setting are imagined. The ruined Roman backdrop does not document Walila’s appearance in Idris I’s lifetime or an authenticated portrait.",
+    "fr": "Illustration historique générée par IA, pas une photographie d’archive. Souverain, cour et décor imaginés. Les ruines romaines ne documentent ni Walila à l’époque d’Idriss Ier ni un portrait authentifié.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي وليس صورة أرشيفية. الحاكم والبلاط والمشهد متخيلة، ولا توثق الأطلال الرومانية هيئة وليلي في زمن إدريس الأول أو صورة شخصية معتمدة له.",
+    "es": "Ilustración histórica generada con IA, no fotografía de archivo. Soberano, corte y escenario imaginados. Las ruinas romanas no documentan el aspecto de Walila en vida de Idrís I ni un retrato autenticado."
+  },
+  "fatimid-caliphate-cairo-history": {
+    "en": "AI-generated historical illustration, not an archival photograph. Rulers, workers and building sequence are imagined; the skyline combines architectural forms from different periods and is not a verified view of Cairo in 969.",
+    "fr": "Illustration historique générée par IA, pas une photographie d’archive. Souverains, ouvriers et chantier imaginés ; le panorama mêle plusieurs époques architecturales et ne restitue pas Le Caire de 969.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي وليس صورة أرشيفية. الحكام والعمال وتسلسل البناء متخيلة، ويجمع الأفق أشكالا معمارية من عصور مختلفة ولا يوثق القاهرة سنة 969.",
+    "es": "Ilustración histórica generada con IA, no fotografía de archivo. Soberanos, obreros y obras imaginados; el panorama combina formas arquitectónicas de distintas épocas y no documenta El Cairo de 969."
+  },
+  "etruscans-civilization-influence-ancient-rome": {
+    "en": "AI-generated historical illustration, not an archival image. People, workshop and temple are imagined; the composite combines architectural motifs from different periods and is not a reconstruction of one verified Etruscan site.",
+    "fr": "Illustration historique générée par IA, pas une image d’archive. Personnes, atelier et temple imaginés ; le montage mêle plusieurs époques architecturales et ne restitue pas un site étrusque vérifié.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي وليس صورة أرشيفية. الأشخاص والورشة والمعبد متخيلة، ويجمع المشهد عناصر معمارية من عصور مختلفة ولا يعيد بناء موقع إتروسكي موثق بعينه.",
+    "es": "Ilustración histórica generada con IA, no imagen de archivo. Personas, taller y templo imaginados; la composición mezcla motivos arquitectónicos de distintas épocas y no reconstruye un yacimiento etrusco verificado."
+  },
+  "leshan-giant-buddha-ninety-year-construction": {
+    "en": "AI-generated historical illustration, not an archival photograph. Workers, scaffolding, clothing and construction sequence are imagined; this is not a documentary image or a verified engineering reconstruction of the Tang-era project.",
+    "fr": "Illustration historique générée par IA, pas une photographie d’archive. Ouvriers, échafaudages, vêtements et étapes imaginés, sans document d’époque ni restitution technique vérifiée du chantier des Tang.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي وليس صورة أرشيفية. العمال والسقالات والملابس وتسلسل العمل متخيلة، وليست وثيقة أو إعادة بناء هندسية موثقة لمشروع عهد تانغ.",
+    "es": "Ilustración histórica generada con IA, no fotografía de archivo. Obreros, andamios, ropa y fases de trabajo imaginados, sin documento de época ni reconstrucción técnica verificada de la obra Tang."
   }
 }

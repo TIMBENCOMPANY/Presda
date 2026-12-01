@@ -8,6 +8,210 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[HERITAGE37_695]]": {
+    "caption": "Hammadid history: from mountain court to Mediterranean port",
+    "headers": [
+      "Date",
+      "Development"
+    ],
+    "rows": [
+      [
+        "1007",
+        "Hammad ibn Buluggin founds the Qal’a"
+      ],
+      [
+        "1014–1015",
+        "Break with Zirid authority develops into an independent dynasty"
+      ],
+      [
+        "1060s",
+        "Al-Nasir develops Béjaïa as a new royal and maritime center"
+      ],
+      [
+        "Around 1090",
+        "The court’s shift toward Béjaïa becomes decisive"
+      ],
+      [
+        "1152",
+        "Almohad conquest ends Hammadid rule"
+      ],
+      [
+        "1980",
+        "Qal’at Beni Hammad enters the World Heritage List"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[HERITAGE37_696]]": {
+    "caption": "Idrisid history: traditions, cities and changing power",
+    "headers": [
+      "Period",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "786",
+        "Defeat of an Alid uprising at Fakh precedes Idris’s flight west"
+      ],
+      [
+        "788–789",
+        "Conventional dates for Idris I’s arrival and recognition at Walila"
+      ],
+      [
+        "Early 790s",
+        "Death of Idris I; later accounts describe poisoning"
+      ],
+      [
+        "Early ninth century",
+        "Idris II consolidates his authority and develops Fez"
+      ],
+      [
+        "828",
+        "Death of Idris II and subsequent division among descendants"
+      ],
+      [
+        "Tenth century",
+        "Idrisid branches face Fatimid and Cordoban intervention"
+      ],
+      [
+        "974, then 980s",
+        "Major defeat followed by a brief final restoration ending in 985"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[HERITAGE37_697]]": {
+    "caption": "Fatimid chronology: from Ifriqiya to Egypt",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "909–910",
+        "Aghlabid rule falls; al-Mahdi establishes caliphal power in Ifriqiya"
+      ],
+      [
+        "947",
+        "Al-Mansuriyya founded as a North African capital"
+      ],
+      [
+        "969",
+        "Jawhar conquers Egypt and founds the new court city of Cairo"
+      ],
+      [
+        "970–972",
+        "Al-Azhar mosque built and inaugurated"
+      ],
+      [
+        "973",
+        "Al-Mu’izz transfers his court to Egypt"
+      ],
+      [
+        "1005",
+        "Al-Hakim establishes the House of Knowledge"
+      ],
+      [
+        "Late eleventh century",
+        "Powerful military viziers reshape government and Cairo’s defenses"
+      ],
+      [
+        "1171",
+        "Saladin ends the Fatimid caliphate"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[HERITAGE37_698]]": {
+    "caption": "Etruscan history: a chronology of evidence and change",
+    "headers": [
+      "Period",
+      "Development"
+    ],
+    "rows": [
+      [
+        "Ninth–eighth centuries BCE",
+        "Iron Age communities develop into the urban culture known as Etruscan"
+      ],
+      [
+        "Seventh–sixth centuries BCE",
+        "Cities, trade networks and elite art flourish"
+      ],
+      [
+        "Late sixth century BCE",
+        "Pyrgi gold tablets record Etruscan and Phoenician dedications"
+      ],
+      [
+        "Fourth–third centuries BCE",
+        "Roman expansion progressively absorbs Etruscan cities"
+      ],
+      [
+        "First century BCE",
+        "Roman citizenship and Latinization transform local identities"
+      ],
+      [
+        "1964",
+        "Gold tablets discovered at Pyrgi"
+      ],
+      [
+        "2004",
+        "Cerveteri and Tarquinia necropolises enter the World Heritage List"
+      ],
+      [
+        "2021",
+        "Ancient-DNA study adds evidence about population history"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[HERITAGE37_699]]": {
+    "caption": "Leshan: construction and conservation across the centuries",
+    "headers": [
+      "Date or period",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "713",
+        "Conventional beginning of Haitong’s project in the Tang period"
+      ],
+      [
+        "Eighth century",
+        "Work continues in stages, with interruptions and renewed patronage"
+      ],
+      [
+        "803",
+        "Conventional completion date, about 90 years after the start"
+      ],
+      [
+        "Following centuries",
+        "Repairs and changes maintain the monument and its setting"
+      ],
+      [
+        "1996",
+        "Mount Emei and Leshan inscribed as a mixed World Heritage property"
+      ],
+      [
+        "2018–2019",
+        "Major condition examination uses modern survey methods"
+      ],
+      [
+        "2023–2024",
+        "Studies examine seepage and detection of surface deterioration"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[CHRONICLES36_690]]": {
     "caption": "Suleiman’s reign: expansion, diplomacy and patronage",
     "headers": [
