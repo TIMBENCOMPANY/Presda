@@ -1,0 +1,230 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/why-bluetooth-named-harald-viking-king/",
+  "path": "/ar/articles/why-bluetooth-named-harald-viking-king/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-30",
+    "terminologyChecked": true
+  },
+  "title": "بلوتوث: لماذا تحمل التقنية اسم ملك فايكنغ؟",
+  "seoTitle": "لماذا سميت بلوتوث باسم الملك هارالد؟",
+  "seoTitleAbsolute": true,
+  "description": "قصة اقتراح جيم كارداتش لاسم بلوتوث وصلته بالملك هارالد ومعنى الشعار الروني، مع التمييز بين تاريخ الفايكنغ والرواية التسويقية الحديثة.",
+  "excerpt": "قصة اقتراح جيم كارداتش لاسم بلوتوث وصلته بالملك هارالد ومعنى الشعار الروني، مع التمييز بين تاريخ الفايكنغ والرواية التسويقية الحديثة.",
+  "headlineHighlights": {
+    "red": "بلوتوث",
+    "gold": "ملك فايكنغ"
+  },
+  "keywords": [
+    "بلوتوث",
+    "ملك فايكنغ"
+  ],
+  "searchIntent": "قصة اقتراح جيم كارداتش لاسم بلوتوث وصلته بالملك هارالد ومعنى الشعار الروني، مع التمييز بين تاريخ الفايكنغ والرواية التسويقية الحديثة.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "image": {
+    "src": "/articles/why-bluetooth-named-harald-viking-king.jpg",
+    "alt": "رسم بالذكاء الاصطناعي لهارالد متخيل وراية بلوتوث حديثة وسفينة فايكنغ",
+    "width": 1280,
+    "height": 721
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "الاسم الذي يظهر في إعدادات هاتفك يعود إلى حاكم إسكندنافي من القرن العاشر. فقد اقترح بلوتوث اسما مؤقتا لمشروع يربط منتجات شركات مختلفة. وقدم هارالد بلوتوث الصورة المجازية المناسبة: ملك اشتهر بجمع مناطق تحت سلطته يمكن أن يمنح اسمه لتقنية غايتها وصل الأجهزة ببعضها. تلك هي الصلة الأساسية، لا اختراع قديم انتقل مباشرة إلى الهاتف. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "لكن القصة تتألف من طبقتين مختلفتين. تتعلق الأولى بمهندسين وهيئة معايير في تسعينيات القرن العشرين، والثانية بالسلطة والدين وحجر منقوش في دنمارك عصر الفايكنغ. ويساعد فهم الطبقتين على تفسير التسمية بدقة، بدلا من تحويل رواية علامة تجارية حديثة إلى سيرة شاملة للملك أو وصف كامل لتاريخ المنطقة. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/) [المصدر · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "heading",
+      "text": "اسم يعبر عن مشكلة تعاون"
+    },
+    {
+      "type": "paragraph",
+      "text": "نشأ العمل التقني من مشكلة عملية لا تبدو ملحمية: أجهزة إلكترونية تحتاج إلى أسلاك لتبادل المعلومات. وتعرض إريكسون دور ياب هارتسن وسفين ماتيسون في تطوير بديل لاسلكي قابل للتنفيذ. بدأ التطوير سنة 1994، ضمن برنامج هندسي يبحث في الاتصال، لا في فكرة عثر عليها الباحثون داخل نص من عصر الفايكنغ. [المصدر · www.ericsson.com](https://www.ericsson.com/en/blog/north-america/2022/ericsson-bluetooth)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[ORIGINS33_679]]",
+      "caption": "من يلينغ إلى معيار الاتصال اللاسلكي",
+      "headings": [
+        "الفترة",
+        "المحطة"
+      ],
+      "rows": [
+        [
+          "القرن العاشر",
+          "هارالد بلوتوث يحكم في الدنمارك"
+        ],
+        [
+          "نحو 965",
+          "حجر يلينغ الكبير يخلد والديه ويعلن منجزاته الملكية"
+        ],
+        [
+          "1994",
+          "بداية تطوير الاتصال اللاسلكي لدى إريكسون"
+        ],
+        [
+          "1996",
+          "اقتراح الاسم المؤقت بحسب تاريخ التسمية لدى SIG"
+        ],
+        [
+          "1998",
+          "إريكسون وإنتل وآي بي إم ونوكيا وتوشيبا تؤسس Bluetooth SIG"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "ولم يكن ربط منتجات شركة واحدة كافيا. فالتقنية المشتركة تحتاج إلى اتفاق المصنعين على طريقة التخاطب بين أجهزتهم. لذلك اعتمد نجاح المعيار على تعاون شركات تتنافس في السوق في الوقت نفسه. وهذه المشكلة التنظيمية جعلت استعارة التوحيد ملائمة: ليست الغاية تشابه الأسماء وحده، بل قدرة منتجات مختلفة على العمل معا وفق قواعد مشتركة. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/who-we-are/)"
+    },
+    {
+      "type": "subheading",
+      "text": "من اقترح اسم بلوتوث؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تؤرخ مجموعة الاهتمام الخاصة ببلوتوث، Bluetooth SIG، الاقتراح باجتماع سنة 1996 ضم إنتل وإريكسون ونوكيا. واقترح جيم كارداتش من إنتل الاسم المؤقت. وتشرح روايته الاستعادية الإلهام التاريخي والمناقشات التي حولت عنوانا داخليا للمشروع إلى هوية عامة. وهنا نملك شهادة مشارك في التسمية، لا مجرد حكاية مجهولة تتداولها الشبكات. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/) [المصدر · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وتفيد شهادة كارداتش خصوصا في تتبع عملية اختيار الاسم. لكنها لا تجعله تلقائيا مرجعا أثريا لكل تفصيل في حياة هارالد. فشهادات المشاركين تناسب تاريخ التقنية، بينما تحتاج آثار الملك ونقوشه إلى قراءة المتاحف والمؤرخين. وبهذا لا تختلط الذاكرة الشخصية عن مشروع صناعي بالدليل المادي على أحداث العصور الوسطى. [المصدر · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth) [المصدر · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "heading",
+      "text": "من كان هارالد بلوتوث؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "كان هارالد ابن غورم وتيرا، وحكم في الدنمارك خلال القرن العاشر. ويؤرخ المتحف الوطني الدنماركي حجر يلينغ الكبير بنحو سنة 965. أقيم تخليدا لوالديه ولإعلان منجزاته، ومنها سلطته على الدنمارك والنرويج وتحول الدنماركيين إلى المسيحية. ويحمل الحجر قيمة خاصة لأنه شاهد مادي باق، لا مجرد رواية كتبت في زمن حديث. [المصدر · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "لكن النقش يقدم أيضا الصورة التي أراد الملك عرضها عن نفسه. ولا تعني دعوى امتلاك مناطق قيام اتحاد سلمي ودائم لكل إسكندنافيا بحدودها الحالية. فالاستعارة التقنية تختصر تاريخا سياسيا معقدا في فكرة يسهل تذكرها، ولذلك يجب ألا تتحول إلى وصف حرفي شامل لمسار الفتوحات والولاءات والتحولات في ذلك العصر. [المصدر · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "subheading",
+      "text": "التحول الديني مسار لا يوم واحد"
+    },
+    {
+      "type": "paragraph",
+      "text": "يشدد المتحف على وجود تأثيرات مسيحية في الدنمارك قبل الإعلان الملكي. وتكشف اللقى الأثرية وحوادث تعميد أقدم عن واقع أعقد من اعتناق شعب كامل دينا جديدا في يوم واحد. يمثل الحجر إعلانا مهما للسلطة والعقيدة، لكنه ليس إحصاء لمعتقد كل فرد، ولا يثبت اختفاء الممارسات السابقة بمجرد نقش الكلمات عليه. [المصدر · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وهذا يجعل يلينغ أكثر أهمية من كونه أصلا مناسبا لشعار مشهور. إنه خطاب صيغ بعناية عن الأبوين والقوة والتحول الديني. أما التقنية الحديثة فاستعارت جزءا لافتا من هذه الهوية التاريخية من دون أن تستعير العالم السياسي والديني كله الذي ولد فيه النقش. وتلك مسافة ينبغي إبقاؤها واضحة للقارئ. [المصدر · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا حمل لقب بلوتوث؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "الاسم الإنجليزي ينقل اللقب الدنماركي بلوتاند. وتكرر صفحة أصل الاسم لدى SIG التفسير المعروف عن سن داكنة ومتضررة. يوضح ذلك الحكاية المستخدمة في السرد الحديث للعلامة، لكنه ليس سجلا طبيا باقيا لأسنان الملك. فاللقب التاريخي والتشخيص السني المؤكد بعد قرون نوعان مختلفان من الادعاء، ولا ينبغي التسوية بينهما. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ولا حاجة إلى إضافة ولع بالتوت الأزرق أو فحص موثق لجمجمته حتى تكتمل الطرفة. النقطة الثابتة ذات الصلة هي استعارة اسم هارالد عمدا لتسمية المشروع. وتظل هذه العملية مفهومة حتى مع ترك الأصل الشخصي الدقيق للقب الوسيط مفتوحا، بدلا من ملء الفراغ بتفاصيل طريفة لا يقدمها دليل مناسب. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/) [المصدر · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth)"
+    },
+    {
+      "type": "heading",
+      "text": "ماذا يعني الشعار؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "يجمع الرمز حرفين من نظام فوثارك الروني الأصغر: هاغال للحرف H وبياركان للحرف B، أي أول حرفي اسم هارالد بلوتوث. إنه تصميم حديث يجمع رمزين من كتابة أقدم. ولا يكتب كلمة بلوتوث كاملة، ولا يمثل رسما لدائرة إلكترونية أو صورة سن، مهما أوحت الخطوط المتشابكة بذلك لبعض من يشاهدونه اليوم. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ويختلف هذا الشعار الحديث عن نقش يلينغ الفعلي. فالحجر دليل تاريخي، والعلامة تصميم لاحق يستلهم اسما. لذلك تنتمي الراية التي تحمل شعار بلوتوث الحالي في صورة المقال إلى مقارنة فنية متخيلة، لا إلى مشهد أصيل من عصر الفايكنغ. ويتيح هذا التوضيح استخدام الصورة للتقريب من دون منحها قيمة توثيقية لا تملكها. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/) [المصدر · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "heading",
+      "text": "كيف استمر الاسم المؤقت؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تذكر SIG أن راديوواير وPAN، اختصارا للشبكات الشخصية، طرحا بديلين. لكن البحث عن PAN أظهر استخدامات كثيرة على الإنترنت، ولم يكن استكمال فحص العلامة لراديوواير ممكنا في الوقت المتاح. فبقي بلوتوث الخيار العملي وانتشر داخل الصناعة، حتى أصبح تغييره أصعب مما بدا عند اقتراحه أول مرة. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وتضيف رواية كارداتش سياق النقاشات التسويقية والاسم الذي بدأ يكتسب التعرف العام. فليس ضروريا أن يحتفظ المشروع بالعنوان الذي كانت لجنة ستختاره لو بدأت من صفحة فارغة. عندما تتداول الشركات والصحافة اسما، يصبح لاستبداله ثمن تنظيمي واتصالي، حتى لو كان اقتراحه الأول مجرد حل مؤقت أثناء العمل. [المصدر · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth)"
+    },
+    {
+      "type": "heading",
+      "text": "هندسة تتجاوز اسم الملك"
+    },
+    {
+      "type": "paragraph",
+      "text": "في سنة 1998 أسست إريكسون وإنتل وآي بي إم ونوكيا وتوشيبا مجموعة Bluetooth SIG. ويربط تاريخ جامعة لوند هذا التعاون بعمل ماتيسون وهارتسن. ولا ينبغي أن تحجب حكاية الملك دور المهندسين وتصميم الاتصال الراديوي والتنسيق الصناعي الذي جعل إنتاج أجهزة متوافقة أمرا ممكنا، ثم أتاح تطور المعيار بمرور الوقت. [المصدر · www.lu.se](https://www.lu.se/node/38903)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وتصف المجموعة اليوم دورها في تطوير المواصفات وتأهيل المنتجات ودعم التشغيل البيني. يساعد الاسم المشترك، لكن الاتفاق على السلوك التقني هو ما يسمح للأجهزة بالتواصل. هارالد هو المرجع التاريخي للتسمية؛ لم يخترع التقنية ولم يقدم مبادئ تشغيلها. والتفريق بين الإلهام اللغوي والإنجاز الهندسي يحفظ حق كل جزء من القصة. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/who-we-are/)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا بقيت هذه الحكاية؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "يجعل الاسم طموحا صناعيا واضحا وسهل التذكر: ينبغي للأشياء المختلفة أن تتصل. وتفسر قوة الاستعارة حضور ملك من القرن العاشر في مفردات الإلكترونيات اليومية. وتتيح الآثار الباقية والحروف الرونية وشهادات المشاركين التحقق من أصل التسمية، بدلا من تكرارها كطرفة لا يعرف أحد كيف بدأت أو ما الذي تثبته فعلا. [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/) [المصدر · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth) [المصدر · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وتكمن الدلالة الأهم في اختلاف العالمين. كان نصب ملكي يعلن إنجازات حاكم، بينما احتاج اتحاد شركات إلى قواعد مشتركة بين مصنعين متنافسين. جمعهما الاسم المستعار، لكن القراءة التاريخية الدقيقة تبقي المعنيين منفصلين، وتوضح كيف يمكن لذاكرة بعيدة أن تدخل الحياة الحديثة من باب اللغة والتصميم لا من باب الاستمرار التقني المباشر. [المصدر · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/) [المصدر · www.bluetooth.com](https://www.bluetooth.com/about-us/who-we-are/)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.bluetooth.com",
+      "url": "https://www.bluetooth.com/about-us/bluetooth-origin/"
+    },
+    {
+      "label": "المصدر · www.kardach.com",
+      "url": "https://www.kardach.com/bluetooth/naming-bluetooth"
+    },
+    {
+      "label": "المصدر · en.natmus.dk",
+      "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/"
+    },
+    {
+      "label": "المصدر · www.ericsson.com",
+      "url": "https://www.ericsson.com/en/blog/north-america/2022/ericsson-bluetooth"
+    },
+    {
+      "label": "المصدر · www.lu.se",
+      "url": "https://www.lu.se/node/38903"
+    },
+    {
+      "label": "المصدر · www.bluetooth.com",
+      "url": "https://www.bluetooth.com/about-us/who-we-are/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل سميت بلوتوث باسم ملك حقيقي؟",
+      "answer": "نعم، تشير إلى هارالد بلوتوث الذي حكم في الدنمارك في القرن العاشر."
+    },
+    {
+      "question": "من اقترح الاسم الحديث؟",
+      "answer": "تنسب Bluetooth SIG اقتراح الاسم المؤقت سنة 1996 إلى جيم كارداتش من إنتل."
+    },
+    {
+      "question": "ماذا يعني الرمزان الرونيان؟",
+      "answer": "يجمع الشعار الحديث رمزي H وB في نظام فوثارك الأصغر، وهما أول حرفي اسم هارالد بلوتوث."
+    },
+    {
+      "question": "هل اخترع هارالد الاتصال اللاسلكي؟",
+      "answer": "لا. قدم اسمه استعارة، أما التقنية فثمرة هندسة حديثة وتعاون بين شركات."
+    }
+  ],
+  "readingTimeMinutes": 7
+}

@@ -1,0 +1,230 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/why-bluetooth-named-harald-viking-king/",
+  "path": "/fr/articles/why-bluetooth-named-harald-viking-king/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-11-30",
+    "terminologyChecked": true
+  },
+  "title": "Pourquoi Bluetooth porte le nom d’un roi viking",
+  "seoTitle": "Pourquoi Bluetooth porte le nom du roi Harald",
+  "seoTitleAbsolute": true,
+  "description": "Du roi Harald au nom proposé par Jim Kardach : l’origine de Bluetooth, le sens de son logo runique et la différence entre histoire viking et récit de marque.",
+  "excerpt": "Du roi Harald au nom proposé par Jim Kardach : l’origine de Bluetooth, le sens de son logo runique et la différence entre histoire viking et récit de marque.",
+  "headlineHighlights": {
+    "red": "Bluetooth",
+    "gold": "roi viking"
+  },
+  "keywords": [
+    "Bluetooth",
+    "roi viking"
+  ],
+  "searchIntent": "Du roi Harald au nom proposé par Jim Kardach : l’origine de Bluetooth, le sens de son logo runique et la différence entre histoire viking et récit de marque.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "image": {
+    "src": "/articles/why-bluetooth-named-harald-viking-king.jpg",
+    "alt": "Illustration par IA d’un Harald imaginaire avec un drapeau Bluetooth moderne et un navire viking",
+    "width": 1280,
+    "height": 721
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Le nom affiché dans les réglages de votre téléphone vient d’un souverain scandinave du Xe siècle. Bluetooth fut proposé comme nom de code provisoire pour relier les produits de plusieurs entreprises. Harald Bluetooth fournissait la métaphore : un roi associé au rassemblement de territoires pouvait prêter son nom à une technologie destinée à connecter des appareils. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le lien est réel, mais comporte deux histoires. L’une concerne les ingénieurs et un organisme de normalisation des années 1990 ; l’autre, le pouvoir royal, la religion et une pierre gravée du Danemark viking. Les distinguer permet de comprendre le nom sans transformer un récit de marque en biographie complète. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/) [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "heading",
+      "text": "Un nom pour un problème de coopération"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le travail technique répond à une difficulté très concrète : les appareils électroniques ont besoin de câbles pour communiquer. Ericsson décrit les recherches de Jaap Haartsen et Sven Mattisson visant un remplacement sans fil pratique. Le développement commence en 1994. Il s’agit d’un programme d’ingénierie, pas d’une invention découverte dans un texte viking. [Source · www.ericsson.com](https://www.ericsson.com/en/blog/north-america/2022/ericsson-bluetooth)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[ORIGINS33_679]]",
+      "caption": "De Jelling à la norme sans fil",
+      "headings": [
+        "Période",
+        "Repère"
+      ],
+      "rows": [
+        [
+          "Xe siècle",
+          "Règne d’Harald Bluetooth au Danemark"
+        ],
+        [
+          "Vers 965",
+          "La grande pierre de Jelling commémore ses parents et ses ambitions royales"
+        ],
+        [
+          "1994",
+          "Développement de la technologie chez Ericsson"
+        ],
+        [
+          "1996",
+          "Date du nom provisoire proposé par Kardach selon le SIG"
+        ],
+        [
+          "1998",
+          "Ericsson, Intel, IBM, Nokia et Toshiba créent le Bluetooth SIG"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Connecter les produits d’une seule entreprise ne suffit pas. Une technologie partagée exige des fabricants qu’ils s’accordent sur la communication entre appareils. La norme dépend donc d’une coopération entre entreprises pourtant concurrentes. Cette difficulté d’organisation rend particulièrement séduisante l’idée de réunir ce qui est séparé. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/who-we-are/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Qui a proposé Bluetooth ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le Bluetooth Special Interest Group situe la proposition lors d’une réunion de 1996 entre Intel, Ericsson et Nokia. Jim Kardach, d’Intel, suggère le nom provisoire. Son propre récit rétrospectif explique l’inspiration historique et les discussions qui transforment une désignation interne en identité publique. C’est le souvenir d’un participant, pas une légende anonyme. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/) [Source · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Ce témoignage est précieux pour l’histoire du nom. Il ne constitue pas automatiquement une expertise archéologique sur tous les détails de la vie d’Harald. Les participants éclairent la technologie ; les musées et les travaux historiques permettent d’examiner les monuments du roi. [Source · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth) [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "heading",
+      "text": "Qui était Harald Bluetooth ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fils de Gorm et de Thyra, Harald règne au Danemark au Xe siècle. Le Musée national du Danemark date la grande pierre de Jelling des environs de 965. Elle honore ses parents et proclame ses réalisations, notamment son autorité sur le Danemark et la Norvège et la christianisation des Danois. [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’inscription témoigne matériellement de ce qu’Harald voulait affirmer. C’est aussi une présentation royale de sa propre action. La conquête revendiquée ne signifie pas une union paisible, permanente et complète de toute la Scandinavie. La métaphore du sans-fil condense une histoire politique autrement plus complexe. [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Une conversion progressive"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le musée souligne que des influences chrétiennes existaient déjà au Danemark avant la déclaration royale. Vestiges et baptêmes antérieurs compliquent l’idée d’un peuple entier changeant de religion le même jour. Le monument exprime une affirmation importante de pouvoir et de foi, pas un recensement de toutes les convictions individuelles. [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La pierre de Jelling est donc bien davantage qu’une origine commode pour un logo. Elle formule un message sur les parents, le pouvoir et le changement religieux. La technologie moderne a emprunté un élément mémorable de cette identité sans reprendre l’ensemble de son contexte. [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "heading",
+      "text": "Pourquoi le surnom Bluetooth ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le nom anglais traduit le surnom danois Blåtand. La page du SIG reprend l’explication familière d’une dent sombre et abîmée. Elle permet de comprendre le récit employé aujourd’hui pour la marque ; elle ne constitue pas un dossier clinique conservé sur la dentition du roi. Surnom et diagnostic rétrospectif certain sont deux affirmations différentes. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il n’est pas nécessaire d’inventer une passion pour les myrtilles ou un examen authentifié du crâne pour terminer l’anecdote. Le point solidement pertinent ici est l’emprunt volontaire du nom d’Harald. L’histoire reste intelligible en laissant ouverte l’origine personnelle exacte du surnom médiéval. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/) [Source · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth)"
+    },
+    {
+      "type": "heading",
+      "text": "Que signifie le symbole ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’emblème associe deux runes du futhark récent : Hagall pour H et Bjarkan pour B, les initiales d’Harald Bluetooth. C’est un assemblage graphique moderne utilisant une écriture ancienne. Il n’épelle pas le mot entier et ne représente ni un circuit électronique ni une dent. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Il faut aussi distinguer ce symbole de l’inscription réelle de Jelling. La pierre est une preuve historique ; la marque est une création postérieure inspirée d’un nom. Le drapeau portant le logo actuel dans notre illustration relève d’un rapprochement imaginaire, pas d’une scène viking authentique. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/) [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "heading",
+      "text": "Comment le nom provisoire est resté"
+    },
+    {
+      "type": "paragraph",
+      "text": "Selon le SIG, RadioWire et PAN, pour Personal Area Networking, furent envisagés pour le remplacer. PAN donnait déjà de nombreux résultats sur Internet ; la recherche complète de marque pour RadioWire ne pouvait être terminée à temps. Bluetooth resta le choix disponible et se diffusa dans l’industrie. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Kardach décrit aussi les discussions commerciales et la reconnaissance déjà acquise par le nom. Un projet ne conserve pas nécessairement le titre qu’un comité aurait choisi en partant de zéro. Quand une désignation circule parmi les participants et dans la presse, son remplacement entraîne ses propres difficultés. [Source · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth)"
+    },
+    {
+      "type": "heading",
+      "text": "Les ingénieurs derrière le nom royal"
+    },
+    {
+      "type": "paragraph",
+      "text": "En 1998, Ericsson, Intel, IBM, Nokia et Toshiba créent le Bluetooth SIG. L’Université de Lund relie cette coopération au travail de Mattisson et Haartsen. L’anecdote ne doit pas effacer les ingénieurs, la conception radio ou la coordination industrielle nécessaires à des produits compatibles. [Source · www.lu.se](https://www.lu.se/node/38903)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le SIG présente aujourd’hui ses missions de développement des spécifications, qualification des produits et soutien à l’interopérabilité. Un nom commun aide, mais l’accord sur le fonctionnement technique permet la communication. Harald est la référence historique ; il n’a inventé ni la technologie ni ses principes. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/who-we-are/)"
+    },
+    {
+      "type": "heading",
+      "text": "Pourquoi cette histoire demeure"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le nom rend mémorable une ambition industrielle : permettre à des objets différents de communiquer. La force de la métaphore explique la présence d’un roi du Xe siècle dans notre vocabulaire électronique. Pierre conservée, initiales runiques et témoignages des participants permettent d’en vérifier l’origine. [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/bluetooth-origin/) [Source · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth) [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le plus révélateur est la distance entre les deux mondes. Un monument royal proclamait les réalisations d’un souverain ; un consortium devait établir des règles partagées entre fabricants concurrents. Le nom les rapproche, tandis qu’une lecture historique attentive préserve leurs significations distinctes. [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/) [Source · www.bluetooth.com](https://www.bluetooth.com/about-us/who-we-are/)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · www.bluetooth.com",
+      "url": "https://www.bluetooth.com/about-us/bluetooth-origin/"
+    },
+    {
+      "label": "Source · www.kardach.com",
+      "url": "https://www.kardach.com/bluetooth/naming-bluetooth"
+    },
+    {
+      "label": "Source · en.natmus.dk",
+      "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/"
+    },
+    {
+      "label": "Source · www.ericsson.com",
+      "url": "https://www.ericsson.com/en/blog/north-america/2022/ericsson-bluetooth"
+    },
+    {
+      "label": "Source · www.lu.se",
+      "url": "https://www.lu.se/node/38903"
+    },
+    {
+      "label": "Source · www.bluetooth.com",
+      "url": "https://www.bluetooth.com/about-us/who-we-are/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Bluetooth porte-t-il le nom d’un vrai roi ?",
+      "answer": "Oui, celui d’Harald Bluetooth, souverain du Danemark au Xe siècle."
+    },
+    {
+      "question": "Qui a proposé ce nom moderne ?",
+      "answer": "Le SIG attribue à Jim Kardach, d’Intel, la proposition du nom provisoire en 1996."
+    },
+    {
+      "question": "Que signifient les runes ?",
+      "answer": "Le logo moderne combine les runes du futhark récent correspondant à H et B, les initiales d’Harald Bluetooth."
+    },
+    {
+      "question": "Harald a-t-il inventé le sans-fil ?",
+      "answer": "Non. Son nom fournit une métaphore ; la technologie provient de l’ingénierie moderne et de la coopération industrielle."
+    }
+  ],
+  "readingTimeMinutes": 6
+}

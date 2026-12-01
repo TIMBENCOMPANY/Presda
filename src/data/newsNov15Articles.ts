@@ -1,6 +1,639 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "675",
+    "slug": "oldest-universities-world-foundation-dates",
+    "title": "15 of the World’s Oldest Universities: From Al-Qarawiyyin to Oxford",
+    "seoTitle": "15 of the Oldest Universities: Dates, Origins and Continuity",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Explore 15 historic universities, with verified date types, closures and reforms, plus Fatima al-Fihri, al-Qarawiyyin and the question of what oldest means.",
+    "excerpt": "Explore 15 historic universities, with verified date types, closures and reforms, plus Fatima al-Fihri, al-Qarawiyyin and the question of what oldest means.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/oldest-universities-world-foundation-dates.jpg",
+    "coverAlt": "AI architectural montage combining imagined views of Fez, Cairo, Bologna and Oxford",
+    "headlineHighlights": {
+      "red": "Oldest Universities",
+      "gold": "Al-Qarawiyyin to Oxford"
+    },
+    "tags": [
+      "Oldest universities",
+      "Al-Qarawiyyin",
+      "Fatima al-Fihri",
+      "Oxford"
+    ],
+    "content": [
+      "In Fez, the story begins with a mosque and a woman remembered for financing it. In Bologna, it begins with a community of scholars whose birth acquired a conventional date. At Oxford, the university itself declines to name a clear founding day. The oldest universities do not all measure their age in the same way. [Abdelhadi al-Tazi and Engin Beksac, TDV: the Qarawiyyin mosque, teaching and architecture](https://islamansiklopedisi.org.tr/karaviyyin-camii) [University of Bologna: its history and conventional 1088 date](https://www.unibo.it/en/university/who-we-are/our-history/our-history) [University of Oxford: teaching in 1096 and no clear foundation date](https://www.ox.ac.uk/about/the-university/history)",
+      "Al-Qarawiyyin holds Guinness World Records’ title for the oldest existing, continually operating higher-learning institution, with 859 as its foundation date. That recognition is important, but it does not make a ninth-century mosque-school, a medieval corporation and a modern statutory university identical institutions from their first day. [Guinness World Records: oldest higher-learning institution](https://www.guinnessworldrecords.com/world-records/oldest-university)",
+      "## How this comparison is constructed",
+      "This is a chronological selection of fifteen active universities or surviving university traditions with roots before 1300. Entries are ordered by the origin date identified below, with ties left as ties. It is not a certification of the fifteen earliest institutions worldwide or of fifteen unbroken legal entities. The corrected title makes that distinction explicit.",
+      "[[ORIGINS33_675]]",
+      "For each entry, the comparison separates an origin claim from documented teaching, formal recognition and later continuity. An interruption, relocation, refoundation or merger is identified where relevant. The institution’s own account is checked against archival or academic work when the date is qualified or its meaning disputed. A present-day university’s website does not prove that it offered unchanged degrees centuries ago.",
+      "## 1. Al-Qarawiyyin, Fez: the traditional date of 859",
+      "The institution’s own history describes a gradual development from worship to scholarly circles and a fuller university role, especially under the Marinids. Al-Tazi’s account places the mosque’s foundation in 859. Its later importance involved teaching, endowments, books and the institutions supporting students, not simply the survival of a building. [Abdelhadi al-Tazi and Engin Beksac, TDV: the Qarawiyyin mosque, teaching and architecture](https://islamansiklopedisi.org.tr/karaviyyin-camii) [Al-Qarawiyyin University presidency: institutional history](https://uaq.ma/index.php/80-2014-02-01-11-46-25)",
+      "### Fatima al-Fihri: a founder in tradition and historical debate",
+      "The foundation tradition credits Fatima al-Fihri, from a family associated with Kairouan, with devoting inherited wealth to the mosque. It is a powerful account of a woman acting as a patron of learning and religious life. It should be presented as the transmitted foundation tradition, not expanded into an invented contemporary diary or verified childhood biography. [Abdelhadi al-Tazi and Engin Beksac, TDV: the Qarawiyyin mosque, teaching and architecture](https://islamansiklopedisi.org.tr/karaviyyin-camii)",
+      "The detailed story is associated with Ibn Abi Zar’s fourteenth-century Rawd al-Qirtas, written centuries after the attributed event. Historian Chafik Benchekroun questions its reliability and argues that Fatima’s historicity is uncertain. His reading of an inscription dated 877 also challenges the familiar account; the inscription’s relationship to the original mosque has itself been debated. [Chafik T. Benchekroun, Al-Masaq (2011): critical study of Idrisid history and the foundation tradition](https://www.academia.edu/6652457/Les_Idrissides_Lhistoire_contre_son_histoire_Al_Masaq_23_3_2011_pp_171_188_)",
+      "These arguments should not be turned either into proof of every traditional detail or into a declaration that a modern scholar has conclusively disproved a woman’s existence. The evidence supports attribution and qualification. Al-Qarawiyyin’s documented later scholarly life does not depend on filling the gaps in its founder’s biography with confident invention. [Abdelhadi al-Tazi and Engin Beksac, TDV: the Qarawiyyin mosque, teaching and architecture](https://islamansiklopedisi.org.tr/karaviyyin-camii) [Chafik T. Benchekroun, Al-Masaq (2011): critical study of Idrisid history and the foundation tradition](https://www.academia.edu/6652457/Les_Idrissides_Lhistoire_contre_son_histoire_Al_Masaq_23_3_2011_pp_171_188_)",
+      "### What continuity means here",
+      "Guinness recognizes continuity of higher learning; the university’s history describes organizational development and reform. Those statements answer different questions. It is reasonable to explain the institution’s exceptional longevity while avoiding the claim that a modern degree-granting university, with today’s administrative structure, existed unchanged in 859. [Guinness World Records: oldest higher-learning institution](https://www.guinnessworldrecords.com/world-records/oldest-university) [Al-Qarawiyyin University presidency: institutional history](https://uaq.ma/index.php/80-2014-02-01-11-46-25)",
+      "## 2. Al-Azhar, Cairo: 970–972",
+      "Al-Azhar’s official account dates the mosque’s construction to 970–972 and distinguishes its later educational development and university reforms in 1961. The early date belongs to the Fatimid mosque’s origin, not the opening of all present faculties. Its long scholarly tradition and modern institutional structure should be described together, without projecting one backwards onto the other. [Al-Azhar: mosque foundation, teaching history and modern university reform](https://azhar.eg/en/Al-Azhar-Mosque/Mosque-News/ArtMID/9560/ArticleID/46011/About-Al-Azhar-Mosque)",
+      "## 3. Bologna: the conventional date of 1088",
+      "Bologna explicitly calls 1088 conventional. Its university developed gradually, rather than opening through a surviving charter bearing that date. This is the classic European university tradition associated with organized scholars and legal learning. The date is useful when labelled honestly; its importance does not require pretending that gradual institutional growth happened in one recorded ceremony. [University of Bologna: its history and conventional 1088 date](https://www.unibo.it/en/university/who-we-are/our-history/our-history)",
+      "## 4. Oxford: teaching in 1096",
+      "Oxford states that there is no clear foundation date, but teaching existed in some form in 1096. Its subsequent organization developed over time. The careful phrasing matters: evidence that people were teaching is not the same as a foundation charter, and the university’s age is different from the foundation dates of its individual colleges. [University of Oxford: teaching in 1096 and no clear foundation date](https://www.ox.ac.uk/about/the-university/history)",
+      "## 5. Modena: roots in 1175",
+      "The University of Modena and Reggio Emilia traces its origin to the medieval studium of 1175. That lineage does not mean uninterrupted university operation: the medieval institution closed, and later academic developments reshaped it. A roots-based chronology can include Modena, provided the old date is not silently used to certify continuous legal or degree-granting status. [University of Modena and Reggio Emilia, law department: institutional history](https://www.giurisprudenza.unimore.it/it/internazionalizzazione/international-students/our-history) [Edunova: Modena’s medieval studium and interruption](https://www.edunova.it/sedi/unimore)",
+      "## 6. Cambridge: 1209",
+      "Cambridge adopts 1209 as its foundation year, connecting its beginnings with scholars moving from Oxford. Its history illustrates the mobility of university communities: learning could spread through migration as well as royal command. The university’s foundation should again be kept separate from the later dates of particular colleges and buildings. [University of Cambridge: history from 1209](https://www.cam.ac.uk/about-the-university/history)",
+      "## 7. Salamanca: 1218",
+      "Salamanca’s official history identifies the foundation by Alfonso IX of León in 1218. Earlier cathedral teaching is an antecedent, not a reason to replace that university date with a much older year. Royal and papal privileges developed afterwards. The distinction prevents institutional age from expanding every time an earlier educational activity is discovered in the city. [University of Salamanca: foundation in 1218](https://usal.es/historia)",
+      "## 8. Padua: 1222",
+      "Padua recognizes 1222 as the first record of regular university organization, while acknowledging that teaching and study had earlier roots. The qualification is unusually helpful: it tells readers what the date actually establishes. This is stronger historical practice than treating every reference to a teacher as proof of an already complete university. [University of Padua: first documented regular university organization in 1222](https://www.unipd.it/en/storia)",
+      "## 9. Naples Federico II: 1224",
+      "Naples traces its foundation to Frederick II in 1224. It represents a different route to institution-building: a ruler deliberately organized higher study, rather than simply recognizing a spontaneously formed scholarly community. Its history shows why the oldest-university question also concerns who created authority, provided support and sought to benefit from educated specialists. [University of Naples Federico II: historical background](https://www.unina.it/en/ateneo/chi-siamo/cenni-storici-)",
+      "## 10. Toulouse: a 1229 institution with later successors",
+      "Academic research dates the medieval University of Toulouse to 1229 and its dissolution to 1793. Its origins were connected to the settlement after the Albigensian conflict and to religious and political objectives. Later Toulouse institutions inherit a tradition, but the medieval date does not make them one unchanged legal body operating continuously since 1229. [David de la Croix and Alice Fabre, RETE: University of Toulouse, 1229 to 1793](https://perso.uclouvain.be/david.delacroix/fiches/fiche-toulouse.pdf)",
+      "## 11. Siena: a document from 1240",
+      "Siena identifies a municipal decree of 26 December 1240 as its earliest surviving university document. The city helped finance teachers through arrangements involving student accommodation. Its own history also records the closure of the studium in 1808, with medical teaching retained. This is a clear case in which longevity and uninterrupted full university operation must be distinguished. [University of Siena: first document of 1240 and the closure in 1808](https://www.unisi.it/ateneo/storia-dellateneo)",
+      "## 12. Valladolid: 1241 and recognition in 1346",
+      "Valladolid presents 1241 as its foundation date in institutional materials. Its archive documents the important papal recognition of 1346. Both dates belong in the account: the first is the institution’s adopted origin, the second a later legal landmark. Listing 1241 alone would conceal the difference between an early claim and a documented recognition. [University of Valladolid Foundation: the institution’s 1241 foundation claim](https://fundacion.uva.es/wp-content/uploads/2025/10/Spanish-Courses-at-the-University-of-Valladolid-Spain.pdf) [University of Valladolid archive: the papal bull of 1346](https://secretariageneral.uva.es/wp-content/uploads/07_Alcance-y-contenido-del-AU-de-Valladolid.pdf)",
+      "## 13. Montpellier: the university charter of 1289",
+      "Montpellier distinguishes medical organization in 1220 from the university’s formal creation by papal bull in 1289. It also records abolition during the French Revolution and later reorganizations, including the 2015 merger. The medical school’s long tradition is not proof that the present university has retained an identical legal form through every period. [University of Montpellier: 1289 charter, abolition and modern reorganizations](https://www.umontpellier.fr/universite/patrimoine)",
+      "## 14. Coimbra: founded in Lisbon in 1290",
+      "Coimbra’s history begins in Lisbon in 1290. After movements between the two cities, the university settled permanently in Coimbra in 1537. A change of place does not automatically mean the creation of an unrelated institution. This case shows why continuity must be investigated through institutional history rather than inferred from the age of a present campus. [University of Coimbra: foundation in Lisbon and permanent relocation](https://www.uc.pt/sobrenos/historia/xiii-a-xvi/)",
+      "## 15. Macerata: 1290 roots, a 1540 refoundation",
+      "Macerata’s origin is associated with legal teaching in 1290, while a major university refoundation occurred in 1540. Its history also acknowledges Napoleonic suppression from 1808 to 1816. Calling it an old university tradition is justified; describing uninterrupted operation of a complete university since 1290 would erase the qualifications its own account provides. [University of Macerata: 1290 teaching roots, 1540 refoundation and later suppression](https://www.unimc.it/it/ateneo/tradizione-innovazione/tradizione-e-innovazione)",
+      "## What an oldest-university list can really explain",
+      "This selection is not a claim that learning began in these fifteen places or that every older educational tradition elsewhere was inferior. Nor is it an exhaustive inventory of all historic university lineages. It compares well-documented examples that reveal why the categories matter, instead of disguising different kinds of dates as identical evidence.",
+      "The lasting story is richer than a contest for first place. Endowments, rulers, towns, scholarly communities and institutional reform all sustained learning in different ways. Al-Qarawiyyin’s place deserves particular attention, including Fatima’s foundation tradition and its evidential limits. Oxford’s cautious language offers an equally useful reminder: historical credibility sometimes begins by refusing a false precision. [Abdelhadi al-Tazi and Engin Beksac, TDV: the Qarawiyyin mosque, teaching and architecture](https://islamansiklopedisi.org.tr/karaviyyin-camii) [Chafik T. Benchekroun, Al-Masaq (2011): critical study of Idrisid history and the foundation tradition](https://www.academia.edu/6652457/Les_Idrissides_Lhistoire_contre_son_histoire_Al_Masaq_23_3_2011_pp_171_188_) [University of Oxford: teaching in 1096 and no clear foundation date](https://www.ox.ac.uk/about/the-university/history)"
+    ],
+    "references": [
+      {
+        "name": "Guinness World Records: oldest higher-learning institution",
+        "url": "https://www.guinnessworldrecords.com/world-records/oldest-university"
+      },
+      {
+        "name": "Abdelhadi al-Tazi and Engin Beksac, TDV: the Qarawiyyin mosque, teaching and architecture",
+        "url": "https://islamansiklopedisi.org.tr/karaviyyin-camii"
+      },
+      {
+        "name": "Chafik T. Benchekroun, Al-Masaq (2011): critical study of Idrisid history and the foundation tradition",
+        "url": "https://www.academia.edu/6652457/Les_Idrissides_Lhistoire_contre_son_histoire_Al_Masaq_23_3_2011_pp_171_188_"
+      },
+      {
+        "name": "Al-Qarawiyyin University presidency: institutional history",
+        "url": "https://uaq.ma/index.php/80-2014-02-01-11-46-25"
+      },
+      {
+        "name": "Al-Azhar: mosque foundation, teaching history and modern university reform",
+        "url": "https://azhar.eg/en/Al-Azhar-Mosque/Mosque-News/ArtMID/9560/ArticleID/46011/About-Al-Azhar-Mosque"
+      },
+      {
+        "name": "University of Bologna: its history and conventional 1088 date",
+        "url": "https://www.unibo.it/en/university/who-we-are/our-history/our-history"
+      },
+      {
+        "name": "University of Oxford: teaching in 1096 and no clear foundation date",
+        "url": "https://www.ox.ac.uk/about/the-university/history"
+      },
+      {
+        "name": "University of Modena and Reggio Emilia, law department: institutional history",
+        "url": "https://www.giurisprudenza.unimore.it/it/internazionalizzazione/international-students/our-history"
+      },
+      {
+        "name": "Edunova: Modena’s medieval studium and interruption",
+        "url": "https://www.edunova.it/sedi/unimore"
+      },
+      {
+        "name": "University of Cambridge: history from 1209",
+        "url": "https://www.cam.ac.uk/about-the-university/history"
+      },
+      {
+        "name": "University of Salamanca: foundation in 1218",
+        "url": "https://usal.es/historia"
+      },
+      {
+        "name": "University of Padua: first documented regular university organization in 1222",
+        "url": "https://www.unipd.it/en/storia"
+      },
+      {
+        "name": "University of Naples Federico II: historical background",
+        "url": "https://www.unina.it/en/ateneo/chi-siamo/cenni-storici-"
+      },
+      {
+        "name": "David de la Croix and Alice Fabre, RETE: University of Toulouse, 1229 to 1793",
+        "url": "https://perso.uclouvain.be/david.delacroix/fiches/fiche-toulouse.pdf"
+      },
+      {
+        "name": "University of Siena: first document of 1240 and the closure in 1808",
+        "url": "https://www.unisi.it/ateneo/storia-dellateneo"
+      },
+      {
+        "name": "University of Valladolid Foundation: the institution’s 1241 foundation claim",
+        "url": "https://fundacion.uva.es/wp-content/uploads/2025/10/Spanish-Courses-at-the-University-of-Valladolid-Spain.pdf"
+      },
+      {
+        "name": "University of Valladolid archive: the papal bull of 1346",
+        "url": "https://secretariageneral.uva.es/wp-content/uploads/07_Alcance-y-contenido-del-AU-de-Valladolid.pdf"
+      },
+      {
+        "name": "University of Montpellier: 1289 charter, abolition and modern reorganizations",
+        "url": "https://www.umontpellier.fr/universite/patrimoine"
+      },
+      {
+        "name": "University of Coimbra: foundation in Lisbon and permanent relocation",
+        "url": "https://www.uc.pt/sobrenos/historia/xiii-a-xvi/"
+      },
+      {
+        "name": "University of Macerata: 1290 teaching roots, 1540 refoundation and later suppression",
+        "url": "https://www.unimc.it/it/ateneo/tradizione-innovazione/tradizione-e-innovazione"
+      }
+    ],
+    "relatedSlugs": [
+      "ibn-khaldun-muqaddimah-rise-fall-dynasties",
+      "al-andalus-rise-glory-fall-muslim-iberia",
+      "louis-braille-six-dots-reading-history"
+    ],
+    "faq": [
+      {
+        "question": "Which institution holds the Guinness oldest higher-learning record?",
+        "answer": "Al-Qarawiyyin in Fez, with a foundation date of 859. That record is not a claim of unchanged modern university organization since the ninth century."
+      },
+      {
+        "question": "Did Fatima al-Fihri found al-Qarawiyyin?",
+        "answer": "The foundation tradition credits her with financing its mosque. The detailed account is late, and historians debate its reliability and her biography."
+      },
+      {
+        "question": "Was Oxford founded in 1096?",
+        "answer": "Oxford says teaching existed in some form in 1096, but there is no clear foundation date."
+      },
+      {
+        "question": "Are all fifteen continuously operating universities?",
+        "answer": "No. This is a dated comparison of selected institutions and traditions; closures, refoundations and legal changes are identified rather than hidden."
+      }
+    ],
+    "readingTime": "10 min read"
+  },
+  {
+    "id": "676",
+    "slug": "battle-adwa-1896-ethiopia-italy",
+    "title": "The Battle of Adwa: How Ethiopia Defeated Italy’s Colonial Army",
+    "seoTitle": "Battle of Adwa, 1896: How Ethiopia Defeated Italy",
+    "seoTitleAbsolute": true,
+    "metaDescription": "The treaty dispute, Menelik II, Taytu Betul and the campaign behind Ethiopia’s victory at Adwa, with qualified army estimates and its wider anti-colonial impact.",
+    "excerpt": "The treaty dispute, Menelik II, Taytu Betul and the campaign behind Ethiopia’s victory at Adwa, with qualified army estimates and its wider anti-colonial impact.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/battle-adwa-1896-ethiopia-italy.jpg",
+    "coverAlt": "AI reconstruction imagining Ethiopian and Italian colonial forces at the Battle of Adwa",
+    "headlineHighlights": {
+      "red": "Battle of Adwa",
+      "gold": "Ethiopia Defeated"
+    },
+    "tags": [
+      "Battle of Adwa",
+      "Ethiopia",
+      "Menelik II",
+      "Taytu Betul"
+    ],
+    "content": [
+      "On 1 March 1896, an Ethiopian army defeated an invading Italian colonial force near Adwa in the country’s northern highlands. Emperor Menelik II and Empress Taytu Betul became associated with a victory that frustrated Italy’s attempt to impose its authority and gave anti-colonial movements a lasting example of African military success. [South African History Online: Remembering the Battle of Adwa](https://sahistory.org.za/article/remembering-battle-adwa) [African Union: Adwa and the history of anti-colonial solidarity](https://au.int/en/speeches/20180422/statement-amb-kwesi-quartey-deputy-chairperson-african-union-commission-adwa-pan)",
+      "The result was not a miracle of spears overcoming modernity. Ethiopia mobilized a large coalition, acquired firearms, sustained a demanding campaign and exploited its opponent’s mistakes. Nor was the colonial army exclusively European: Eritrean soldiers served in Italian units. Adwa’s significance becomes clearer when those realities replace a simple racial tableau. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf)",
+      "## A treaty dispute about sovereignty",
+      "The Treaty of Wuchale, signed on 2 May 1889, stood at the centre of the dispute. Article XVII concerned Ethiopia’s dealings with foreign powers through Italy. The Amharic text described an option to use Italian assistance, while Italy interpreted its version as establishing an obligation that supported a protectorate claim. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf) [Sven Rubenson, Journal of African History: The Protectorate Paragraph of the Wichale Treaty, abstract and bibliographic record](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/protectorate-paragraph-of-the-wichale-treaty/A3D4433C066D6FDA30C9F5D29482B0A8)",
+      "[[ORIGINS33_676]]",
+      "This was much more than a harmless translation error. Who could conduct Ethiopia’s diplomacy was a question of political independence. Menelik rejected Italian protection and sought to correct the claim through correspondence before denouncing the treaty. Rubenson’s scholarly study challenges the assumption that Ethiopia actually became an accepted Italian protectorate in those years. [Sven Rubenson, Journal of African History: The Protectorate Paragraph of the Wichale Treaty, abstract and bibliographic record](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/protectorate-paragraph-of-the-wichale-treaty/A3D4433C066D6FDA30C9F5D29482B0A8) [South African History Online: Remembering the Battle of Adwa](https://sahistory.org.za/article/remembering-battle-adwa)",
+      "### Diplomacy before the battlefield",
+      "The translated diplomatic documents reproduced in The Battle of Adwa show Menelik disputing the mandatory interpretation and explaining his position to other powers. They matter because they reveal a ruler asserting sovereignty, not simply waiting for a military encounter. The disagreement unfolded through letters, representations and unsuccessful negotiations before the decisive campaign. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf)",
+      "Italy’s position on the Red Sea coast and its colony of Eritrea made the frontier central to its ambitions. The conflict therefore involved territory, communications and control as well as the wording of a single paragraph. Reducing the whole war to one mistranslated word would conceal the colonial expansion behind the dispute. [Library of Congress: Ethiopia historical background, Eritrea and the later Italian occupation](https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf)",
+      "## Menelik, Taytu and a coalition army",
+      "Menelik’s force brought together contingents led by regional commanders. Mobilization required political agreements, supplies, transport and large numbers of people who do not appear in a portrait of the emperor. The scholarly accounts describe a campaign sustained by communities, carriers and provisions as well as soldiers. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf)",
+      "Taytu was a political and military participant, not an ornamental presence. Ethiopia’s foreign ministry highlights her determination against the protectorate claim and her role in the preceding campaign. Her contribution belongs in the explanation of strategy and leadership, rather than in a brief reference to the emperor’s wife after the battle is over. [Ethiopian Ministry of Foreign Affairs: Adwa, the preceding campaign and Taytu’s role](https://mfaethiopia.blog/2018/03/02/a-week-in-the-horn-02-03-2018/)",
+      "### Firearms and numbers",
+      "The Ethiopian army possessed substantial modern weaponry. This does not mean that every soldier had identical equipment or that supply problems disappeared. It means that the familiar opposition between European guns and an entirely unarmed African force misrepresents the campaign. Weapons procurement and their practical use were part of Ethiopian preparation. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf)",
+      "South African History Online gives approximately 100,000 Ethiopians against 20,000 in the Italian force. These are estimates, not audited battlefield headcounts, and other accounts vary. The safer conclusion is a substantial Ethiopian numerical advantage; exact force ratios and casualty percentages should not be calculated from uncertain totals. [South African History Online: Remembering the Battle of Adwa](https://sahistory.org.za/article/remembering-battle-adwa)",
+      "## The campaign before 1 March",
+      "Adwa followed earlier reversals for Italy. Ethiopian forces won at Amba Alagi in December 1895, and the Italian garrison at Mekelle surrendered in January 1896. These encounters shaped morale, resources and the options available to the commanders. The decisive day was the culmination of a campaign, not an isolated clash without preparation. [Ethiopian Ministry of Foreign Affairs: Adwa, the preceding campaign and Taytu’s role](https://mfaethiopia.blog/2018/03/02/a-week-in-the-horn-02-03-2018/)",
+      "The siege of Mekelle also demonstrates why Taytu’s contribution matters. Accounts emphasize pressure on the garrison’s access to water. Such episodes connect victory to logistics and the environment: controlling resources could alter a military position without every result being decided by a direct charge. [Ethiopian Ministry of Foreign Affairs: Adwa, the preceding campaign and Taytu’s role](https://mfaethiopia.blog/2018/03/02/a-week-in-the-horn-02-03-2018/)",
+      "## How the battle unfolded",
+      "General Oreste Baratieri’s advance brought Italian brigades into difficult terrain, where movement and coordination became problematic. The army’s separated positions exposed its units to Ethiopian attacks. Geography, information and timing mattered alongside numbers; possession of European weapons did not remove those operational vulnerabilities. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf)",
+      "Ethiopian commanders could bring pressure against the fragmented force, and the Italian position collapsed into defeat and retreat. A detailed modern map should not pretend to locate every participant with precision, and an illustration cannot supply missing battlefield evidence. The documented outcome is firmer than many cinematic reconstructions of individual moments. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf)",
+      "### The human cost behind the victory",
+      "Adwa was a violent battle, with substantial deaths, injuries and prisoners. Published casualty totals differ and depend on which troops and categories are counted. This article does not turn one estimate into a definitive ledger, or describe the result as a bloodless diplomatic triumph. Military success and human suffering occupied the same landscape. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf) [South African History Online: Remembering the Battle of Adwa](https://sahistory.org.za/article/remembering-battle-adwa)",
+      "The presence of Eritrean troops in Italy’s army also complicates a story told only as Europeans against Africans. Colonial recruitment created unequal relationships and different individual circumstances. Those soldiers should not vanish from the account because their presence unsettles a simpler commemorative image. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf)",
+      "## What did the peace settlement change?",
+      "The Treaty of Addis Ababa of 26 October 1896 annulled the Wuchale agreement and confirmed Ethiopia’s independence in the settlement with Italy. It translated battlefield defeat into a diplomatic outcome. Ethiopia was defending a sovereignty it claimed already, rather than receiving its first existence as a state from a European signature. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf) [Sven Rubenson, Journal of African History: The Protectorate Paragraph of the Wichale Treaty, abstract and bibliographic record](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/protectorate-paragraph-of-the-wichale-treaty/A3D4433C066D6FDA30C9F5D29482B0A8)",
+      "The victory did not remove Italy from Eritrea. Menelik’s decision not to pursue a complete expulsion from the coast remained consequential. Nor did Adwa guarantee permanent security: Italy invaded again in 1935, and occupation followed from 1936 to 1941. These limits make the victory historically specific, not less important. [Library of Congress: Ethiopia historical background, Eritrea and the later Italian occupation](https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf)",
+      "## A victory with a wider life",
+      "The African Union remembers Adwa as a major reference point in anti-colonial solidarity. Its wider importance lay in demonstrating that a European colonial army could be defeated and an African state’s sovereignty defended. Later generations could draw political meaning from it well beyond Ethiopia’s borders. [African Union: Adwa and the history of anti-colonial solidarity](https://au.int/en/speeches/20180422/statement-amb-kwesi-quartey-deputy-chairperson-african-union-commission-adwa-pan)",
+      "That legacy deserves a precise account of its origins. Adwa joined diplomacy, military preparation, regional cooperation and leadership under enormous pressure. Remembering Menelik alongside Taytu, the army alongside its supply networks, and independence alongside the settlement’s limits produces a more durable history than an effortless legend. [Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts](https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf) [Ethiopian Ministry of Foreign Affairs: Adwa, the preceding campaign and Taytu’s role](https://mfaethiopia.blog/2018/03/02/a-week-in-the-horn-02-03-2018/) [African Union: Adwa and the history of anti-colonial solidarity](https://au.int/en/speeches/20180422/statement-amb-kwesi-quartey-deputy-chairperson-african-union-commission-adwa-pan)"
+    ],
+    "references": [
+      {
+        "name": "Paulos Milkias and Getachew Metaferia, editors: The Battle of Adwa, scholarly essays and translated diplomatic texts",
+        "url": "https://sahistory.org.za/sites/default/files/archive-files/paulos_milkias_getachew_metaferia_the_battle_ofbook4you.pdf"
+      },
+      {
+        "name": "Sven Rubenson, Journal of African History: The Protectorate Paragraph of the Wichale Treaty, abstract and bibliographic record",
+        "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/protectorate-paragraph-of-the-wichale-treaty/A3D4433C066D6FDA30C9F5D29482B0A8"
+      },
+      {
+        "name": "South African History Online: Remembering the Battle of Adwa",
+        "url": "https://sahistory.org.za/article/remembering-battle-adwa"
+      },
+      {
+        "name": "Ethiopian Ministry of Foreign Affairs: Adwa, the preceding campaign and Taytu’s role",
+        "url": "https://mfaethiopia.blog/2018/03/02/a-week-in-the-horn-02-03-2018/"
+      },
+      {
+        "name": "African Union: Adwa and the history of anti-colonial solidarity",
+        "url": "https://au.int/en/speeches/20180422/statement-amb-kwesi-quartey-deputy-chairperson-african-union-commission-adwa-pan"
+      },
+      {
+        "name": "Library of Congress: Ethiopia historical background, Eritrea and the later Italian occupation",
+        "url": "https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf"
+      }
+    ],
+    "relatedSlugs": [
+      "ethiopian-empire-700-years-kings-faith-resistance",
+      "geneva-conventions-history-rules-war",
+      "birth-united-nations-charter-1945"
+    ],
+    "faq": [
+      {
+        "question": "When was the Battle of Adwa?",
+        "answer": "It was fought on 1 March 1896 in northern Ethiopia."
+      },
+      {
+        "question": "What caused the treaty dispute?",
+        "answer": "Italy treated Article XVII of Wuchale as supporting obligatory Italian mediation of Ethiopia’s foreign relations; Menelik rejected that protectorate interpretation."
+      },
+      {
+        "question": "What was Taytu’s role?",
+        "answer": "She was an important political and military participant, opposing the protectorate claim and contributing to the campaign before Adwa."
+      },
+      {
+        "question": "Did Adwa end all Italian colonial rule in the region?",
+        "answer": "No. Italy retained Eritrea and later invaded Ethiopia again, occupying it from 1936 to 1941."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
+    "id": "677",
+    "slug": "ibn-khaldun-muqaddimah-rise-fall-dynasties",
+    "title": "Ibn Khaldun: The Thinker Who Asked Why Dynasties Rise and Fall",
+    "seoTitle": "Ibn Khaldun: The Muqaddimah and the Rise and Fall of Dynasties",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Discover Ibn Khaldun’s life, the Muqaddimah, group solidarity, taxation and historical criticism, with primary texts and the limits of his famous dynastic model.",
+    "excerpt": "Discover Ibn Khaldun’s life, the Muqaddimah, group solidarity, taxation and historical criticism, with primary texts and the limits of his famous dynastic model.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/ibn-khaldun-muqaddimah-rise-fall-dynasties.jpg",
+    "coverAlt": "AI illustration of an imagined Ibn Khaldun writing with a Granada-inspired landscape beyond",
+    "headlineHighlights": {
+      "red": "Ibn Khaldun",
+      "gold": "Dynasties Rise and Fall"
+    },
+    "tags": [
+      "Ibn Khaldun",
+      "Muqaddimah",
+      "History of ideas"
+    ],
+    "content": [
+      "Why does a ruling family that once commanded loyalty become unable to defend its power? Ibn Khaldun made that question part of a larger investigation of society. Writing in the fourteenth century, he connected political authority with group solidarity, livelihood, taxation, urban life and the reliability of historical reports. His Muqaddimah asks how history works, not simply what happened next. [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "Born in Tunis in 1332 and dead in Cairo in 1406, he knew government through service, rivalry and judicial office. His work grew within the intellectual and religious world of the medieval Maghreb and Egypt. Calling him a precursor of sociology can be useful, provided it does not turn him into a modern researcher accidentally born in the wrong century. [TDV Islam Ansiklopedisi: Ibn Khaldun’s life and intellectual work](https://islamansiklopedisi.org.tr/ibn-haldun) [Bibliotheque nationale de France: Ibn Khaldun authority record, 1332 to 1406](https://catalogue.bnf.fr/ark:/12148/cb119081451) [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "## A life inside unstable politics",
+      "Ibn Khaldun’s education combined the Quran, Arabic learning, jurisprudence and other disciplines. His career took him through the courts of North Africa and to al-Andalus. Changing allegiances and political danger were not abstract themes to him: he experienced the insecurity of service to rulers and the opportunities and risks attached to it. [TDV Islam Ansiklopedisi: Ibn Khaldun’s life and intellectual work](https://islamansiklopedisi.org.tr/ibn-haldun)",
+      "[[ORIGINS33_677]]",
+      "He also wrote an account of his own life. That autobiographical record is important but is not a neutral camera: a participant explains his decisions from his own position. Reading his political experience alongside his theoretical work helps explain his interests without assuming that every proposition can be reduced to one personal grievance. [TDV Islam Ansiklopedisi: Ibn Khaldun’s life and intellectual work](https://islamansiklopedisi.org.tr/ibn-haldun) [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "### The retreat that produced the Muqaddimah",
+      "During a period at Qalat Ibn Salama in present-day Algeria, he found the conditions to work on his history. The Muqaddimah’s initial composition dates to 1377. It formed the introductory part of the wider Kitab al-Ibar, rather than beginning as a modern independent textbook of sociology or economics. [TDV Islam Ansiklopedisi: Ibn Khaldun’s life and intellectual work](https://islamansiklopedisi.org.tr/ibn-haldun) [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "He continued to revise his work. The familiar year is therefore a landmark in composition, not proof that every sentence in every later manuscript was fixed once and for all in 1377. The distinction between first draft, revision, copying and translation matters for a book that circulated long before modern printing. [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "## What was his new science of society?",
+      "Ibn Khaldun described an inquiry into umran, often rendered as civilization, social organization or human social life. Its scope extended beyond royal succession to the conditions that make collective life possible. Cities, crafts, learning and the means of subsistence belonged within the explanation of political power. [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "This approach made historical judgment more demanding than checking whether an earlier writer had repeated a report. A claim also had to make sense in relation to social conditions. Modern scholars debate how systematic his proposed science actually was, but the ambition to investigate causes rather than merely list events is fundamental. [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "## Asabiyya: the power of solidarity",
+      "In Chapter III.1, he argues that royal authority depends on a group and its group feeling. Asabiyya describes the cohesion that allows people to support one another and act collectively, including in conflict. It should not be translated automatically as modern nationalism, a political party or a biological racial essence. [Muqaddimah, Franz Rosenthal translation: Chapter III.1, royal authority and group feeling](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_01.htm)",
+      "The point is relational: a leader’s strength depends on the people who sustain the claim to power. Once a dynasty is established, later generations can mistake obedience for something permanent and forget the solidarity through which authority was won. The explanation draws attention to relationships behind the visible symbols of rule. [Muqaddimah, Franz Rosenthal translation: Chapter III.1, royal authority and group feeling](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_01.htm)",
+      "### Why success can weaken its foundations",
+      "His dynastic model describes how conquest and shared hardship can give way to settled wealth, concentration of authority and dependence on other supporters. The ruler’s position may become more elaborate while the original group’s willingness or capacity to defend it declines. Prosperity and political vulnerability can thus grow together. [Muqaddimah, Rosenthal translation: Chapter III.12, generations and dynastic life spans](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_12.htm)",
+      "These are Ibn Khaldun’s historical propositions, not a reason to romanticize every conquering group or portray urban civilization as worthless. His work also examines the crafts, learning and complexity of cities. A useful reading follows the tensions inside the argument instead of reducing it to a slogan about strong people and soft successors. [Muqaddimah, Rosenthal translation: Chapter III.12, generations and dynastic life spans](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_12.htm) [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "## Did he predict a fixed life span for every empire?",
+      "The famous passage discusses three generations, conventionally forty years each, and a dynastic life of roughly 120 years. It also allows variation, including cases in which no challenger appears. This is a schematic theory developed within his own intellectual framework, not a statistically verified countdown governing every civilization. [Muqaddimah, Rosenthal translation: Chapter III.12, generations and dynastic life spans](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_12.htm)",
+      "Dynasty, state, empire and civilization are not interchangeable units. A ruling house can lose power while a city, language or scholarly tradition continues. Applying a fixed number mechanically to the modern world discards those distinctions and claims a predictive accuracy that neither a historical quotation nor a striking analogy can establish. [Muqaddimah, Rosenthal translation: Chapter III.12, generations and dynastic life spans](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_12.htm)",
+      "## Taxation and the foundations of prosperity",
+      "In Chapter III.36, Ibn Khaldun links revenue to the incentives and ability of people to produce. He describes how a growing burden of assessments can discourage enterprise and eventually undermine the revenue the ruler seeks. The argument places the livelihoods of subjects inside the history of state power. [Muqaddimah, Rosenthal translation: Chapter III.36, taxation and revenue](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_36.htm)",
+      "It does not supply a universal modern tax rate or prove that every tax reduction will increase receipts. His discussion has religious and dynastic assumptions, not a contemporary dataset and an estimated economic curve. Its value lies in identifying a relationship to investigate, rather than offering an automatic answer to every present-day budget dispute. [Muqaddimah, Rosenthal translation: Chapter III.36, taxation and revenue](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_36.htm)",
+      "### Why injustice damages more than individuals",
+      "Chapter III.41 connects attacks on property and livelihoods with declining activity, population movement and the decay of settlements. Oppression can therefore erode the material world on which rulers depend. In this account, injustice is not merely a moral failure detached from political consequences; it can destroy the resources of government itself. [Muqaddimah, Rosenthal translation: Chapter III.41, injustice and the ruin of civilization](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_41.htm)",
+      "The argument also broadens the meaning of political explanation. The fate of a regime depends on what happens outside its palace: people’s work, confidence and ability to maintain a living. Reading the passage in context is more illuminating than circulating a short quotation with an unrelated contemporary political claim attached. [Muqaddimah, Rosenthal translation: Chapter III.41, injustice and the ruin of civilization](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_41.htm)",
+      "## Learning through discussion",
+      "A primary excerpt in the George Mason University teaching collection criticizes students who spend their time memorizing but do not discuss scholarly problems. Ibn Khaldun emphasizes the acquired ability to explain and debate. This concern with learning belongs to the same investigation of how skills are formed within society. [George Mason University history teaching collection: Ibn Khaldun on learning, primary excerpt with annotation](https://cyh.rrchnm.org/teaching-modules/459%3Fsection=primarysources&source=461.html)",
+      "The accompanying academic annotation also cautions that he shared assumptions of his age, including judgments modern readers should question. Respecting the originality of the Muqaddimah does not require accepting every hierarchy, generalization or explanation in it as scientifically valid. Historical importance and complete correctness are different judgments. [George Mason University history teaching collection: Ibn Khaldun on learning, primary excerpt with annotation](https://cyh.rrchnm.org/teaching-modules/459%3Fsection=primarysources&source=461.html) [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "## Egypt, Damascus and the work’s afterlife",
+      "He arrived in Egypt in 1382 and undertook teaching and judicial responsibilities. His encounter with Timur during the Damascus crisis in 1401 placed him near another dramatic exercise of conquest and power. He died in Cairo in 1406, leaving a work whose readership would change across languages and political settings. [TDV Islam Ansiklopedisi: Ibn Khaldun’s life and intellectual work](https://islamansiklopedisi.org.tr/ibn-haldun) [Bibliotheque nationale de France: Ibn Khaldun authority record, 1332 to 1406](https://catalogue.bnf.fr/ark:/12148/cb119081451)",
+      "Leezenberg traces important Ottoman readings before nineteenth-century European claims of rediscovery. Rosenthal’s complete English translation appeared in 1958. The history of reception shows that the book’s modern reputation was made through selection, translation and debate, not simply by recognizing an unchanging title of father of every social science. [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "## Why read Ibn Khaldun now?",
+      "The Muqaddimah encourages readers to ask what supports authority, how economic pressure affects society and why reports deserve criticism. These remain productive questions even when his particular models cannot be transferred unchanged to every period. His achievement is stronger when read as an argument to examine rather than a collection of predictions to admire. [Muqaddimah, Franz Rosenthal translation: Chapter III.1, royal authority and group feeling](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_01.htm) [Muqaddimah, Rosenthal translation: Chapter III.36, taxation and revenue](https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_36.htm) [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)",
+      "He offered an ambitious account of the connections between power and social life. Preserving its medieval context, its originality and its limits allows that contribution to remain intellectually alive. The rise and fall of dynasties becomes a problem for investigation, not an inevitable story supplied by a single timeless formula. [Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception](https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf)"
+    ],
+    "references": [
+      {
+        "name": "TDV Islam Ansiklopedisi: Ibn Khaldun’s life and intellectual work",
+        "url": "https://islamansiklopedisi.org.tr/ibn-haldun"
+      },
+      {
+        "name": "Bibliotheque nationale de France: Ibn Khaldun authority record, 1332 to 1406",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb119081451"
+      },
+      {
+        "name": "Muqaddimah, Franz Rosenthal translation: Chapter III.1, royal authority and group feeling",
+        "url": "https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_01.htm"
+      },
+      {
+        "name": "Muqaddimah, Rosenthal translation: Chapter III.12, generations and dynastic life spans",
+        "url": "https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_12.htm"
+      },
+      {
+        "name": "Muqaddimah, Rosenthal translation: Chapter III.36, taxation and revenue",
+        "url": "https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_36.htm"
+      },
+      {
+        "name": "Muqaddimah, Rosenthal translation: Chapter III.41, injustice and the ruin of civilization",
+        "url": "https://www.muslimphilosophy.com/ik/Muqaddimah/Chapter3/Ch_3_41.htm"
+      },
+      {
+        "name": "George Mason University history teaching collection: Ibn Khaldun on learning, primary excerpt with annotation",
+        "url": "https://cyh.rrchnm.org/teaching-modules/459%3Fsection=primarysources&source=461.html"
+      },
+      {
+        "name": "Michiel Leezenberg, History of Humanities (2024): The Muqaddima and its reception",
+        "url": "https://pure.uva.nl/ws/files/233263302/leezenberg-2024-ibn-khald_n-the-muqaddima-1377.pdf"
+      }
+    ],
+    "relatedSlugs": [
+      "al-andalus-rise-glory-fall-muslim-iberia",
+      "fall-granada-1492-end-al-andalus",
+      "abbas-ibn-firnas-flight-history-evidence",
+      "oldest-universities-world-foundation-dates"
+    ],
+    "faq": [
+      {
+        "question": "Who was Ibn Khaldun?",
+        "answer": "A historian, jurist and political thinker born in Tunis in 1332, who died in Cairo in 1406."
+      },
+      {
+        "question": "When did he write the Muqaddimah?",
+        "answer": "Its initial composition dates to 1377; he continued revising his work afterwards."
+      },
+      {
+        "question": "What does asabiyya mean?",
+        "answer": "Group solidarity or cohesion enabling mutual support and collective action; it is not simply modern nationalism."
+      },
+      {
+        "question": "Did he prove all empires fall after 120 years?",
+        "answer": "No. His generational model is a historical theory with qualifications, not a verified universal timetable."
+      }
+    ],
+    "readingTime": "8 min read"
+  },
+  {
+    "id": "678",
+    "slug": "treaty-nerchinsk-1689-russia-qing-china",
+    "title": "The Treaty of Nerchinsk: How Russia and Qing China Negotiated a Border",
+    "seoTitle": "Treaty of Nerchinsk, 1689: Russia and China’s First Border Treaty",
+    "seoTitleAbsolute": true,
+    "metaDescription": "The Amur frontier, Golovin, Songgotu and Latin-speaking interpreters: how the 1689 treaty defined territory, regulated trade and left some questions unresolved.",
+    "excerpt": "The Amur frontier, Golovin, Songgotu and Latin-speaking interpreters: how the 1689 treaty defined territory, regulated trade and left some questions unresolved.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/treaty-nerchinsk-1689-russia-qing-china.jpg",
+    "coverAlt": "AI reconstruction of imagined Russian and Qing delegates examining documents and a map",
+    "headlineHighlights": {
+      "red": "Treaty of Nerchinsk",
+      "gold": "Negotiated a Border"
+    },
+    "tags": [
+      "Treaty of Nerchinsk",
+      "Qing dynasty",
+      "Russian history"
+    ],
+    "content": [
+      "In 1689, envoys of Romanov Russia and the Qing empire negotiated near Nerchinsk to end a dangerous frontier conflict. Their agreement required the destruction of a Russian fort, described territorial divisions and set rules for trade and people crossing the border. It was the first formal border treaty between the two powers, not the beginning of Chinese diplomacy itself. [GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk](https://worldjpn.net/documents/texts/pw/16890827.T1E.html) [Russian Presidential Library: the first treaty between Russia and China, with calendar dates](https://www.prlib.ru/history/619514)",
+      "The negotiations also produced a remarkable linguistic arrangement. Latin helped bridge the delegations, while Manchu and Russian texts expressed each side’s terms. Recent scholarship shows why describing the settlement as one identical document signed in five languages obscures the actual history of translation and authorization. [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795)",
+      "## How two empires met on the Amur",
+      "Russian expansion across Siberia brought settlements and armed groups into the Amur region. The Qing court, ruling an empire whose northeastern connections were central to its identity and security, resisted that advance. What appears on a modern map as a line between countries was then a contested region of rivers, forts and communities. [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795)",
+      "[[ORIGINS33_678]]",
+      "Albazin, also known in Qing sources as Yaksa, became a focus of fighting and diplomatic correspondence in the 1680s. The conflict made a negotiated arrangement desirable to both courts. The treaty was therefore an answer to armed confrontation and competing territorial authority, rather than a purely theoretical exercise in drawing maps. [Russian Presidential Library: the first treaty between Russia and China, with calendar dates](https://www.prlib.ru/history/619514) [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795)",
+      "### A frontier already inhabited",
+      "Neither delegation was dividing an empty landscape. The treaty’s clauses concerning settlements, fugitives and the movement of inhabitants show that people’s lives and obligations were part of the bargain. Imperial agreements could change which authorities claimed jurisdiction over communities without giving those communities an equal place at the negotiating table. [GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk](https://worldjpn.net/documents/texts/pw/16890827.T1E.html)",
+      "This distinction matters when reading the language of possession in the document. A clause assigning a river valley to an empire records a negotiated claim of authority. It does not mean the valley had lacked a history before the envoys arrived, or that local experiences can be reconstructed from imperial correspondence alone. [GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk](https://worldjpn.net/documents/texts/pw/16890827.T1E.html) [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795)",
+      "## Who negotiated the treaty?",
+      "Fyodor Golovin led the Russian mission. Songgotu was a leading Qing plenipotentiary, representing the Kangxi emperor. The Russian preamble names the joint rulers Ivan V and Peter I. Calling the agreement simply a personal meeting between Peter and Kangxi erases both the actual delegation and Russia’s contemporary political arrangement. [GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk](https://worldjpn.net/documents/texts/pw/16890827.T1E.html) [Tretyakov Gallery Magazine: Golovin’s embassy and the Kangxi court](https://www.tretyakovgallerymagazine.com/articles/1-2023-78/certain-official-precious-and-rare-gifts-russian-emperor-peter-i-chinese-kangxi-e)",
+      "The monarchs did not need to sit together for an agreement to bind their governments. Envoys carried authority, instructions and the task of reporting back. The correspondence studied by Ning Chia shows the organizational work before the meeting: proposals about location, messages between courts and efforts to make each side’s demands intelligible. [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795)",
+      "### Why the Qing court wanted a settlement",
+      "The Qing also faced pressure from the Zunghars in Inner Asia. Scholarship links its interest in peace with Russia to the wish to prevent a hostile alignment while dealing with that wider strategic challenge. Russia, for its part, sought an arrangement that would stabilize relations and make further contact possible. [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795) [Eminent Chinese of the Ching Period: Songgotu, public-domain Library of Congress reference work transcribed on Wikisource](https://en.wikisource.org/wiki/Eminent_Chinese_of_the_Ch%27ing_Period/Songgotu)",
+      "This was not a negotiation between actors with identical resources or priorities. Military pressure shaped the options. Yet an agreement could provide benefits without either side obtaining every initial demand: security, acknowledged limits and regulated exchange could be worth concessions over a particular fort or tract of territory. [Russian Presidential Library: the first treaty between Russia and China, with calendar dates](https://www.prlib.ru/history/619514) [Eminent Chinese of the Ching Period: Songgotu, public-domain Library of Congress reference work transcribed on Wikisource](https://en.wikisource.org/wiki/Eminent_Chinese_of_the_Ch%27ing_Period/Songgotu)",
+      "## What did the treaty require?",
+      "The translated treaty text describes the Gorbitsa River and a mountain watershed as part of the division, and separately regulates the Argun frontier. It assigns river systems to different jurisdictions. Such language should not be mistaken for a modern surveyed boundary with every coordinate and disputed place conclusively settled. [GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk](https://worldjpn.net/documents/texts/pw/16890827.T1E.html)",
+      "Indeed, the text expressly leaves jurisdiction over some territory toward the Uda region unresolved for later agreement. This is one reason that the familiar phrase first border treaty must not become a claim that the whole modern Russia–China boundary was fixed in 1689. The document itself preserves a limit to the settlement. [GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk](https://worldjpn.net/documents/texts/pw/16890827.T1E.html)",
+      "### Albazin, fugitives and commerce",
+      "Albazin was to be demolished and its inhabitants and stores moved to Russian territory, with property allowed to accompany them. The fort’s removal was therefore both a military provision and an instruction affecting people and possessions. The terms went beyond a general declaration of friendship. [GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk](https://worldjpn.net/documents/texts/pw/16890827.T1E.html)",
+      "Other clauses distinguish people who had crossed before the treaty from later fugitives, permit private commerce with proper passports and provide procedures for dealing with offences. The agreement seeks to keep individual frontier crimes from automatically producing war, directing disputes back toward officials and diplomatic communication. [GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk](https://worldjpn.net/documents/texts/pw/16890827.T1E.html)",
+      "## Why Latin mattered",
+      "The Jesuits Tomás Pereira and Jean-François Gerbillon served the Qing delegation, and Latin-speaking intermediaries helped make negotiation possible. Translation was not a decorative final step. Interpreters had to convey proposals, reconcile meanings and support the production of texts that the parties could authorize. [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795)",
+      "Chia’s 2025 study distinguishes the final Latin, Manchu and Russian texts. Their article order and details were not identical; Latin served as the mutually accepted authoritative version. Chinese and Mongolian belong to the broader history of correspondence and later transmission, but were not both final treaty texts alongside those three. [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795)",
+      "### A warning from older reference works",
+      "The earlier Library of Congress biographical entry on Songgotu describes versions in five languages. It remains valuable for the delegation’s history, but the newer archival analysis offers a more precise account of the final texts. Sources should be compared rather than combined into an apparently unanimous statement. [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795) [Eminent Chinese of the Ching Period: Songgotu, public-domain Library of Congress reference work transcribed on Wikisource](https://en.wikisource.org/wiki/Eminent_Chinese_of_the_Ch%27ing_Period/Songgotu)",
+      "The point is not that everyone at Nerchinsk became culturally identical because they used Latin. It is that intermediaries made agreement possible across different administrative and political languages. The process offers a particularly clear example of how diplomacy depends on the practical infrastructure of translation. [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795)",
+      "## Which date should be used?",
+      "The Russian Presidential Library dates the treaty to 27 August in the Old Style calendar, corresponding to 6 September 1689 in the Gregorian calendar. Some collections reproduce 27 August without identifying the calendar. This article gives both styles so that readers do not mistake them for two separate treaties. [GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk](https://worldjpn.net/documents/texts/pw/16890827.T1E.html) [Russian Presidential Library: the first treaty between Russia and China, with calendar dates](https://www.prlib.ru/history/619514)",
+      "The scholarship also records variant dates in the literature. It is better to identify the convention being used than to conceal that variation behind a single unexplained day. The year, location, negotiating parties and core provisions are not dependent on pretending that every later catalogue prints the same date. [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795)",
+      "## What made Nerchinsk important?",
+      "Nerchinsk replaced an immediate frontier confrontation with agreed obligations concerning territory, a fort, population movement and trade. Its historical significance lies in that concrete settlement and the effort required to translate competing claims into an accepted text. It did not create an eternal boundary or remove every later dispute. [GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk](https://worldjpn.net/documents/texts/pw/16890827.T1E.html) [Russian Presidential Library: the first treaty between Russia and China, with calendar dates](https://www.prlib.ru/history/619514)",
+      "Nor should it be called China’s first encounter with foreign affairs. Chia documents earlier missions and correspondence in the relationship itself. The lasting lesson is more specific: two expanding empires found a way to negotiate limits, using envoys and interpreters whose work is often less visible than the names of the rulers they served. [Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk](https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795)"
+    ],
+    "references": [
+      {
+        "name": "GRIPS and University of Tokyo, World and Japan Database: translated text of the Treaty of Nerchinsk",
+        "url": "https://worldjpn.net/documents/texts/pw/16890827.T1E.html"
+      },
+      {
+        "name": "Russian Presidential Library: the first treaty between Russia and China, with calendar dates",
+        "url": "https://www.prlib.ru/history/619514"
+      },
+      {
+        "name": "Ning Chia, JEACS 6.2 (2025): Language Translation and the Treaty of Nerchinsk",
+        "url": "https://journals.univie.ac.at/index.php/jeacs/article/download/10065/10272/32795"
+      },
+      {
+        "name": "Tretyakov Gallery Magazine: Golovin’s embassy and the Kangxi court",
+        "url": "https://www.tretyakovgallerymagazine.com/articles/1-2023-78/certain-official-precious-and-rare-gifts-russian-emperor-peter-i-chinese-kangxi-e"
+      },
+      {
+        "name": "Eminent Chinese of the Ching Period: Songgotu, public-domain Library of Congress reference work transcribed on Wikisource",
+        "url": "https://en.wikisource.org/wiki/Eminent_Chinese_of_the_Ch%27ing_Period/Songgotu"
+      }
+    ],
+    "relatedSlugs": [
+      "why-russia-sold-alaska-1867",
+      "soviet-union-dissolution-1991-fifteen-republics",
+      "treaty-hudaybiyyah-628-history",
+      "morocco-america-peace-friendship-treaty"
+    ],
+    "faq": [
+      {
+        "question": "When was Nerchinsk signed?",
+        "answer": "The Russian Presidential Library uses 27 August Old Style, equivalent to 6 September 1689 Gregorian; dates vary in later publications."
+      },
+      {
+        "question": "Who represented the two sides?",
+        "answer": "Fyodor Golovin led the Russian mission, while Songgotu was a principal Qing envoy representing Kangxi."
+      },
+      {
+        "question": "Why was Latin used?",
+        "answer": "It provided a shared intermediary language; the 2025 study identifies Latin as the mutually accepted authoritative treaty text alongside Manchu and Russian versions."
+      },
+      {
+        "question": "Did it fix the entire modern border?",
+        "answer": "No. It settled important frontier questions but expressly left some territory for later agreement."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
+    "id": "679",
+    "slug": "why-bluetooth-named-harald-viking-king",
+    "title": "Why Bluetooth Was Named After a Viking King",
+    "seoTitle": "Why Bluetooth Was Named After Harald, a Viking King",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How Harald Bluetooth inspired a wireless standard, why Jim Kardach proposed the name, what the rune logo means and where Viking history differs from branding.",
+    "excerpt": "How Harald Bluetooth inspired a wireless standard, why Jim Kardach proposed the name, what the rune logo means and where Viking history differs from branding.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-11-30",
+    "lastUpdated": "2026-11-30",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/why-bluetooth-named-harald-viking-king.jpg",
+    "coverAlt": "AI illustration imagining Harald Bluetooth beside a modern Bluetooth flag and Viking ship",
+    "headlineHighlights": {
+      "red": "Bluetooth",
+      "gold": "Viking King"
+    },
+    "tags": [
+      "Bluetooth",
+      "Harald Bluetooth",
+      "History of technology"
+    ],
+    "content": [
+      "The name in your phone’s settings comes from a tenth-century Scandinavian ruler. Bluetooth was proposed as a temporary codename for a project intended to connect products from different companies. Harald Bluetooth supplied the metaphor: a king remembered for bringing territories together could lend his name to a technology meant to bring devices together. [Bluetooth SIG: origin of the name and logo](https://www.bluetooth.com/about-us/bluetooth-origin/)",
+      "The link is real, but the history has two separate layers. One concerns engineers and a standards organization in the 1990s; the other concerns royal authority, religion and an inscribed stone in Viking Age Denmark. Understanding both explains the name more accurately than treating a modern brand story as a complete biography. [Bluetooth SIG: origin of the name and logo](https://www.bluetooth.com/about-us/bluetooth-origin/) [National Museum of Denmark: the Jelling Stone and its inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)",
+      "## A name for a problem of cooperation",
+      "The technical work grew from an unglamorous frustration: electronic devices needed cables to communicate. Ericsson’s history describes work by Jaap Haartsen and Sven Mattisson toward a practical wireless replacement. Development began in 1994. This was an engineering programme, not an idea discovered in a Viking text. [Ericsson: Bluetooth’s engineering origins and collaborative development](https://www.ericsson.com/en/blog/north-america/2022/ericsson-bluetooth)",
+      "[[ORIGINS33_679]]",
+      "Making one company’s devices connect was only part of the challenge. A shared technology needed manufacturers to agree on how their products would communicate. The eventual standard therefore depended on cooperation between companies that also competed commercially. That organizational problem made the language of unification especially attractive. [Bluetooth SIG: the standards organization’s mission and interoperability role](https://www.bluetooth.com/about-us/who-we-are/)",
+      "### Who suggested Bluetooth?",
+      "The Bluetooth Special Interest Group dates the proposal to a 1996 meeting involving Intel, Ericsson and Nokia. Jim Kardach of Intel suggested the temporary name. His own retrospective account explains the historical inspiration and the discussions that turned an internal project label into a public identity. It is a participant’s recollection, not an anonymous internet legend. [Bluetooth SIG: origin of the name and logo](https://www.bluetooth.com/about-us/bluetooth-origin/) [Jim Kardach: first-person account of naming Bluetooth](https://www.kardach.com/bluetooth/naming-bluetooth)",
+      "Kardach’s recollection is particularly useful for the naming process. It should not automatically be treated as an archaeological authority on every detail of Harald’s life. The story of the technology is best checked against its participants, while the king’s monuments require museum and historical evidence. [Jim Kardach: first-person account of naming Bluetooth](https://www.kardach.com/bluetooth/naming-bluetooth) [National Museum of Denmark: the Jelling Stone and its inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)",
+      "## Who was Harald Bluetooth?",
+      "Harald, a son of Gorm and Thyra, ruled in Denmark during the tenth century. The National Museum of Denmark dates the large Jelling Stone to around 965. It commemorates his parents and presents his achievements, including authority over Denmark and Norway and the Christianization of the Danes. [National Museum of Denmark: the Jelling Stone and its inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)",
+      "This inscription is physical evidence of what Harald wanted to proclaim. It is also royal self-presentation. A claim to have won territories should not be flattened into the creation of a peaceful, permanent union of all Scandinavia. The modern wireless analogy condenses a much more complicated political history. [National Museum of Denmark: the Jelling Stone and its inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)",
+      "### Conversion was a process",
+      "The museum stresses that Christian influences existed in Denmark before the royal declaration. Archaeological finds and earlier episodes of baptism complicate the idea that an entire population changed religion on one day. Harald’s monument marks a major assertion of kingship and faith, rather than a complete census of personal belief. [National Museum of Denmark: the Jelling Stone and its inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)",
+      "That makes the Jelling Stone more interesting than a convenient logo origin. It is a carefully constructed statement about parents, power and religious change. Modern technology borrowed one memorable part of that historical identity without inheriting the whole world in which it was created. [National Museum of Denmark: the Jelling Stone and its inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)",
+      "## Why was he called Bluetooth?",
+      "The English name renders the Danish byname Blåtand. The SIG’s own origin page repeats the familiar explanation of a dark, damaged tooth. That explains the story used in modern branding; it is not a surviving clinical record of the king’s teeth. A nickname and a confidently reconstructed dental diagnosis are different kinds of claim. [Bluetooth SIG: origin of the name and logo](https://www.bluetooth.com/about-us/bluetooth-origin/)",
+      "There is no need to invent a fondness for blueberries or an authenticated skull examination to complete the anecdote. The securely relevant point for this article is the deliberate borrowing of Harald’s name. The naming history remains understandable even when the precise personal origin of the medieval byname is left open. [Bluetooth SIG: origin of the name and logo](https://www.bluetooth.com/about-us/bluetooth-origin/) [Jim Kardach: first-person account of naming Bluetooth](https://www.kardach.com/bluetooth/naming-bluetooth)",
+      "## What does the Bluetooth symbol mean?",
+      "The emblem combines two Younger Futhark runes: Hagall for H and Bjarkan for B, the initials of Harald Bluetooth. It is a modern bind-rune design using an older writing system. The logo does not spell the full word Bluetooth, and it is not an electronic circuit diagram or a picture of a tooth. [Bluetooth SIG: origin of the name and logo](https://www.bluetooth.com/about-us/bluetooth-origin/)",
+      "The modern symbol must also be distinguished from the actual inscription at Jelling. The stone is historical evidence; the trademark is a later design inspired by a name. A flag bearing today’s logo, such as the one in our illustration, belongs to an imaginative comparison rather than an authentic Viking scene. [Bluetooth SIG: origin of the name and logo](https://www.bluetooth.com/about-us/bluetooth-origin/) [National Museum of Denmark: the Jelling Stone and its inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)",
+      "## How the temporary name survived",
+      "The SIG recounts that RadioWire and PAN, short for Personal Area Networking, were considered as replacements. PAN already produced extensive internet search results, while a complete trademark search for RadioWire could not be finished in time. Bluetooth remained available as the working choice and spread through the industry. [Bluetooth SIG: origin of the name and logo](https://www.bluetooth.com/about-us/bluetooth-origin/)",
+      "Kardach’s account adds the practical setting of marketing discussions and a name already becoming recognizable. A project does not always keep the title a committee would have selected from a blank page. Once a label circulates among participants and the press, replacing it has costs of its own. [Jim Kardach: first-person account of naming Bluetooth](https://www.kardach.com/bluetooth/naming-bluetooth)",
+      "## Engineering beyond the king’s name",
+      "In 1998 Ericsson, Intel, IBM, Nokia and Toshiba formed the Bluetooth SIG. Lund University’s history connects this collaboration with Mattisson and Haartsen’s work. The naming anecdote should not erase the engineers, radio design or corporate coordination that made interoperable products possible. [Lund University: Sven Mattisson, Jaap Haartsen and the founding companies](https://www.lu.se/node/38903)",
+      "The SIG now describes its role in advancing specifications, qualifying products and supporting interoperability. A common name is useful, but agreement on technical behaviour is what allows devices to work together. Harald is the historical reference; he did not invent the technology or supply its operating principles. [Bluetooth SIG: the standards organization’s mission and interoperability role](https://www.bluetooth.com/about-us/who-we-are/)",
+      "## Why this small piece of history endures",
+      "Bluetooth’s name makes an industrial ambition easy to remember: different things should connect. Its success as a metaphor explains why a tenth-century ruler remains present in the vocabulary of everyday electronics. The surviving stone, the runic initials and the participants’ accounts allow the origin to be checked rather than merely repeated. [Bluetooth SIG: origin of the name and logo](https://www.bluetooth.com/about-us/bluetooth-origin/) [Jim Kardach: first-person account of naming Bluetooth](https://www.kardach.com/bluetooth/naming-bluetooth) [National Museum of Denmark: the Jelling Stone and its inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)",
+      "The most revealing part is the distance between the two worlds. A royal monument asserted a ruler’s achievements; a consortium needed shared rules for competing manufacturers. The borrowed name links them, while careful history keeps their very different meanings visible. [National Museum of Denmark: the Jelling Stone and its inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/) [Bluetooth SIG: the standards organization’s mission and interoperability role](https://www.bluetooth.com/about-us/who-we-are/)"
+    ],
+    "references": [
+      {
+        "name": "Bluetooth SIG: origin of the name and logo",
+        "url": "https://www.bluetooth.com/about-us/bluetooth-origin/"
+      },
+      {
+        "name": "Jim Kardach: first-person account of naming Bluetooth",
+        "url": "https://www.kardach.com/bluetooth/naming-bluetooth"
+      },
+      {
+        "name": "National Museum of Denmark: the Jelling Stone and its inscription",
+        "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/"
+      },
+      {
+        "name": "Ericsson: Bluetooth’s engineering origins and collaborative development",
+        "url": "https://www.ericsson.com/en/blog/north-america/2022/ericsson-bluetooth"
+      },
+      {
+        "name": "Lund University: Sven Mattisson, Jaap Haartsen and the founding companies",
+        "url": "https://www.lu.se/node/38903"
+      },
+      {
+        "name": "Bluetooth SIG: the standards organization’s mission and interoperability role",
+        "url": "https://www.bluetooth.com/about-us/who-we-are/"
+      }
+    ],
+    "relatedSlugs": [
+      "history-of-the-vikings",
+      "invention-gps-satellite-navigation",
+      "telephone-invention-bell-global-network"
+    ],
+    "faq": [
+      {
+        "question": "Was Bluetooth named after a real king?",
+        "answer": "Yes. The name refers to Harald Bluetooth, a tenth-century ruler in Denmark."
+      },
+      {
+        "question": "Who proposed the modern name?",
+        "answer": "The Bluetooth SIG credits Intel’s Jim Kardach with proposing the temporary codename in 1996."
+      },
+      {
+        "question": "What do the runes mean?",
+        "answer": "The modern logo combines Younger Futhark runes for H and B, Harald Bluetooth’s initials."
+      },
+      {
+        "question": "Did Harald invent wireless technology?",
+        "answer": "No. His name provided a metaphor. The technology came from modern engineering and cooperation among companies."
+      }
+    ],
+    "readingTime": "7 min read"
+  },
+  {
     "id": "670",
     "slug": "treaty-hudaybiyyah-628-history",
     "title": "The Treaty of Hudaybiyyah: An Agreement That Changed Islamic History",

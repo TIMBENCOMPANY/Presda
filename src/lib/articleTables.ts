@@ -8,6 +8,222 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[ORIGINS33_675]]": {
+    "caption": "Selected traditions in order of the origin dates discussed, not a ranking of uninterrupted legal existence",
+    "headers": [
+      "Origin date",
+      "Institution and qualification"
+    ],
+    "rows": [
+      [
+        "859, traditional",
+        "Al-Qarawiyyin: mosque origin; university organization developed later"
+      ],
+      [
+        "970–972",
+        "Al-Azhar: mosque construction and opening; modern reform in 1961"
+      ],
+      [
+        "1088, conventional",
+        "Bologna: gradual emergence, not a surviving foundation charter"
+      ],
+      [
+        "1096",
+        "Oxford: evidence of teaching, not a known foundation day"
+      ],
+      [
+        "1175",
+        "Modena: medieval teaching roots with later interruption"
+      ],
+      [
+        "1209",
+        "Cambridge: university origin adopted in its history"
+      ],
+      [
+        "1218",
+        "Salamanca: royal foundation; earlier cathedral teaching is separate"
+      ],
+      [
+        "1222",
+        "Padua: first record of regular university organization"
+      ],
+      [
+        "1224",
+        "Naples: Frederick II’s university foundation"
+      ],
+      [
+        "1229",
+        "Toulouse: medieval university dissolved in 1793; later successors"
+      ],
+      [
+        "1240",
+        "Siena: earliest surviving university document; closure in 1808"
+      ],
+      [
+        "1241, institutional claim",
+        "Valladolid: later papal recognition in 1346"
+      ],
+      [
+        "1289",
+        "Montpellier: university charter, distinct from medical teaching in 1220"
+      ],
+      [
+        "1290",
+        "Coimbra: founded in Lisbon; permanently moved in 1537"
+      ],
+      [
+        "1290, teaching roots",
+        "Macerata: law school antecedent; university refounded in 1540"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ORIGINS33_676]]": {
+    "caption": "The road to Adwa and its aftermath",
+    "headers": [
+      "Date",
+      "Development"
+    ],
+    "rows": [
+      [
+        "2 May 1889",
+        "Treaty of Wuchale signed; Article XVII becomes a sovereignty dispute"
+      ],
+      [
+        "1893",
+        "Menelik denounces the treaty"
+      ],
+      [
+        "December 1895",
+        "Ethiopian victory at Amba Alagi"
+      ],
+      [
+        "January 1896",
+        "Italian garrison at Mekelle surrenders"
+      ],
+      [
+        "1 March 1896",
+        "Ethiopian victory at Adwa"
+      ],
+      [
+        "26 October 1896",
+        "Treaty of Addis Ababa annuls Wuchale"
+      ],
+      [
+        "1936–1941",
+        "Later Italian occupation of Ethiopia"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ORIGINS33_677]]": {
+    "caption": "A thinker shaped by political experience",
+    "headers": [
+      "Date or period",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1332",
+        "Born in Tunis"
+      ],
+      [
+        "Mid-fourteenth century",
+        "Education and political service across North Africa"
+      ],
+      [
+        "1377",
+        "Initial composition of the Muqaddimah"
+      ],
+      [
+        "1382",
+        "Arrival in Egypt, followed by teaching and judicial work"
+      ],
+      [
+        "1401",
+        "Encounters Timur during the Damascus crisis"
+      ],
+      [
+        "1406",
+        "Dies in Cairo"
+      ],
+      [
+        "1958",
+        "Franz Rosenthal’s complete English translation published"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ORIGINS33_678]]": {
+    "caption": "A frontier settlement and its diplomatic setting",
+    "headers": [
+      "Date or period",
+      "Development"
+    ],
+    "rows": [
+      [
+        "Mid-seventeenth century",
+        "Russian expansion brings growing conflict in the Amur region"
+      ],
+      [
+        "1685–1686",
+        "Fighting and diplomatic correspondence over Albazin"
+      ],
+      [
+        "1689",
+        "Delegations led by Golovin and Songgotu negotiate near Nerchinsk"
+      ],
+      [
+        "27 August Old Style / 6 September Gregorian 1689",
+        "Treaty date used by the Russian Presidential Library"
+      ],
+      [
+        "After the agreement",
+        "Albazin’s demolition, cross-border rules and commerce become treaty obligations"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[ORIGINS33_679]]": {
+    "caption": "From Jelling to a wireless standard",
+    "headers": [
+      "Period",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "Tenth century",
+        "Harald Bluetooth rules in Denmark"
+      ],
+      [
+        "Around 965",
+        "The large Jelling Stone commemorates his parents and royal claims"
+      ],
+      [
+        "1994",
+        "Wireless development begins at Ericsson"
+      ],
+      [
+        "1996",
+        "The SIG’s naming history dates Kardach’s temporary codename proposal"
+      ],
+      [
+        "1998",
+        "Ericsson, Intel, IBM, Nokia and Toshiba form the Bluetooth SIG"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[PACTS32_670]]": {
     "caption": "The agreement within the early Medinan period",
     "headers": [

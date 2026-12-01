@@ -1204,5 +1204,35 @@
     "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Portrait, ailes et envol sont imaginés. Le paysage comprend des édifices postérieurs et ne documente ni Cordoue au IXe siècle ni un appareil vérifié.",
     "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. الوجه والجناحان والانطلاق تخيلات فنية. تضم المدينة عمارة من عصور لاحقة، ولا توثق قرطبة في القرن التاسع أو تصميما مثبتا لآلة طيران.",
     "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. Retrato, alas y despegue son imaginarios. La ciudad incluye arquitectura posterior y no documenta la Córdoba del siglo IX ni un aparato verificado."
+  },
+  "oldest-universities-world-foundation-dates": {
+    "en": "AI-generated architectural illustration supplied for PRESDA. This is an imagined montage of university traditions in different cities and periods, not a real shared campus or a view of the buildings at their foundation dates.",
+    "fr": "Illustration architecturale générée par IA, fournie pour PRESDA. Montage imaginaire de traditions universitaires de villes et d’époques différentes, pas un campus réel ni les bâtiments à leur fondation.",
+    "ar": "رسم معماري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. تركيب متخيل لتقاليد جامعية من مدن وعصور مختلفة، لا حرم حقيقي مشترك ولا توثيق للمباني في سنوات تأسيسها.",
+    "es": "Ilustración arquitectónica generada con IA y suministrada para PRESDA. Montaje imaginario de ciudades y épocas distintas, no un campus real ni una vista de los edificios en sus fechas fundacionales."
+  },
+  "battle-adwa-1896-ethiopia-italy": {
+    "en": "AI-generated historical reconstruction supplied for PRESDA. Figures, flags, uniforms, weapons and battlefield arrangement are imagined, not an eyewitness record or a verified reconstruction of the fighting.",
+    "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Personnages, drapeaux, uniformes, armes et positions sont imaginés, sans valeur de témoignage oculaire ni de restitution vérifiée du combat.",
+    "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. الأشخاص والرايات والملابس والأسلحة وترتيب الميدان متخيلة، وليست شهادة عيان أو إعادة بناء مثبتة لتفاصيل القتال.",
+    "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. Figuras, banderas, uniformes, armas y posiciones son imaginarios, no testimonio presencial ni reconstrucción verificada del combate."
+  },
+  "ibn-khaldun-muqaddimah-rise-fall-dynasties": {
+    "en": "AI-generated historical illustration supplied for PRESDA. The portrait, manuscript, instruments and setting are imagined, not an authenticated likeness, autograph or reconstruction of a documented writing session.",
+    "fr": "Illustration historique générée par IA, fournie pour PRESDA. Portrait, manuscrit, instruments et décor imaginaires, sans valeur de portrait authentifié, d’autographe ou de scène documentée.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. الوجه والمخطوط والأدوات والمكان متخيلة، وليست صورة موثقة أو نسخة بخطه أو إعادة بناء لجلسة كتابة معلومة.",
+    "es": "Ilustración histórica generada con IA y suministrada para PRESDA. Retrato, manuscrito, instrumentos y lugar imaginarios, no una imagen autenticada, un autógrafo o una sesión de escritura documentada."
+  },
+  "treaty-nerchinsk-1689-russia-qing-china": {
+    "en": "AI-generated historical reconstruction supplied for PRESDA. The delegates, room, costumes, flags and documents are imagined. This is not the original treaty or evidence that the sovereigns attended the negotiations.",
+    "fr": "Reconstitution historique générée par IA, fournie pour PRESDA. Délégués, salle, costumes, drapeaux et documents imaginaires. Ce n’est ni le traité original ni la preuve de la présence des souverains.",
+    "ar": "إعادة بناء تاريخية مولدة بالذكاء الاصطناعي ومقدمة لـ PRESDA. المندوبون والمكان والملابس والرايات والوثائق متخيلة. ليست هذه نسخة المعاهدة الأصلية ولا دليلا على حضور الحاكمين المفاوضات.",
+    "es": "Reconstrucción histórica generada con IA y suministrada para PRESDA. Delegados, sala, vestimenta, banderas y documentos imaginarios. No reproduce el tratado original ni prueba la presencia de los soberanos."
+  },
+  "why-bluetooth-named-harald-viking-king": {
+    "en": "AI-generated historical illustration supplied for PRESDA. The king is an imagined portrait. The modern Bluetooth emblem on a banner is deliberately symbolic, not a Viking artefact or an authentic historical scene.",
+    "fr": "Illustration historique générée par IA, fournie pour PRESDA. Portrait imaginé ; l’emblème Bluetooth moderne sur la bannière est symbolique, pas un objet viking ni une scène historique authentique.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. وجه الملك متخيل، وشعار بلوتوث الحديث على الراية رمز فني مقصود، لا قطعة من عصر الفايكنغ أو مشهد تاريخي موثق.",
+    "es": "Ilustración histórica generada con IA y suministrada para PRESDA. Retrato imaginario; el emblema moderno en la bandera es simbólico, no un objeto vikingo ni una escena histórica auténtica."
   }
 }
