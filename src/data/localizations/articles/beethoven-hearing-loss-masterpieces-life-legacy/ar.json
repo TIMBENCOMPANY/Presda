@@ -1,0 +1,242 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/beethoven-hearing-loss-masterpieces-life-legacy/",
+  "path": "/ar/articles/beethoven-hearing-loss-masterpieces-life-legacy/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-01",
+    "terminologyChecked": true
+  },
+  "title": "بيتهوفن: روائع موسيقية مع تدهور السمع",
+  "seoTitle": "بيتهوفن وفقدان السمع: حياته وروائعه وإرثه",
+  "seoTitleAbsolute": true,
+  "description": "كيف واصل بيتهوفن التأليف مع تدهور سمعه، من رسائل 1801 ووصية هايلغنشتات إلى السيمفونية التاسعة والرباعيات المتأخرة وحدود التفسير الطبي.",
+  "excerpt": "كيف واصل بيتهوفن التأليف مع تدهور سمعه، من رسائل 1801 ووصية هايلغنشتات إلى السيمفونية التاسعة والرباعيات المتأخرة وحدود التفسير الطبي.",
+  "headlineHighlights": {
+    "red": "بيتهوفن",
+    "gold": "روائع موسيقية"
+  },
+  "keywords": [
+    "بيتهوفن",
+    "روائع موسيقية"
+  ],
+  "searchIntent": "كيف واصل بيتهوفن التأليف مع تدهور سمعه، من رسائل 1801 ووصية هايلغنشتات إلى السيمفونية التاسعة والرباعيات المتأخرة وحدود التفسير الطبي.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "image": {
+    "src": "/articles/beethoven-hearing-loss-masterpieces-life-legacy.jpg",
+    "alt": "رسم تاريخي بالذكاء الاصطناعي لبيتهوفن متخيلا يكتب الموسيقى بجوار بيانو",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "لم يصبح لودفيغ فان بيتهوفن مؤلفا بسبب فقدان السمع. كان عازف بيانو بارعا وموسيقيا مدربا عندما هدد ضعف السمع المتدرج مسيرته. تمثل إنجازه الاستثنائي في مواصلة تطوير حرفته حتى السيمفونية التاسعة وأعمال الحجرة المتأخرة بينما صار سماع الحديث العادي بالغ الصعوبة. [المصدر · www.beethoven.de](https://www.beethoven.de/en/g/mit-beethovens-ohr-gehoert) [المصدر · www.chambermusicsociety.org](https://www.chambermusicsociety.org/about-the-music/composers/ludwig-van-beethoven)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تزداد قوة هذه القصة عندما تنفصل عن أسطورة العبقرية التي لا تبذل جهدا. توثق الرسائل والمخطوطات ودفاتر المحادثة عملا وإحباطا وتكيفا، لا مرضا يصنع الروائع سحريا. كما لا تحدد يوما دراميا واحدا اختفى فيه الصوت وظهر مؤلف مختلف تماما."
+    },
+    {
+      "type": "heading",
+      "text": "تسلسل الموسيقى وتراجع السمع"
+    },
+    {
+      "type": "paragraph",
+      "text": "تتيح الوثائق تأريخ الرسائل والعروض بدقة أكبر من تحديد مستوى السمع في كل لحظة. لذلك يفصل التسلسل بين الأحداث الموثقة ومسار مرضي لا يمكن إعادة قياسه بدقة طبية حديثة. [المصدر · www.beethoven.de](https://www.beethoven.de/en/g/mit-beethovens-ohr-gehoert) [المصدر · www.beethoven.de](https://www.beethoven.de/en/press/view/5715431570538496/BTHVN2024%2B-%2B200%2Byears%2Bof%2BBeethoven%26%2339%3Bs%2BNinth)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[HORIZONS35_689]]",
+      "caption": "بيتهوفن: السمع والتأليف والأدلة",
+      "headings": [
+        "التاريخ",
+        "المحطة"
+      ],
+      "rows": [
+        [
+          "1770",
+          "تعميده في بون يوم 17 ديسمبر؛ يوم الميلاد الدقيق غير مؤكد"
+        ],
+        [
+          "1792",
+          "الانتقال إلى فيينا لاستكمال الدراسة"
+        ],
+        [
+          "1801",
+          "رسائل تصف تراجع السمع"
+        ],
+        [
+          "1802",
+          "وصية هايلغنشتات بتاريخ 6 أكتوبر"
+        ],
+        [
+          "1808",
+          "العرض الأول للسيمفونيتين الخامسة والسادسة في فيينا"
+        ],
+        [
+          "منذ 1818",
+          "استخدام دفاتر المحادثة"
+        ],
+        [
+          "1824",
+          "العرض الأول للتاسعة في 7 مايو"
+        ],
+        [
+          "عشرينيات القرن التاسع عشر",
+          "السوناتات والرباعيات المتأخرة"
+        ],
+        [
+          "1827",
+          "الوفاة في فيينا يوم 26 مارس"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "من بون إلى عالم فيينا الموسيقي"
+    },
+    {
+      "type": "paragraph",
+      "text": "عمد بيتهوفن في بون يوم 17 ديسمبر 1770. لا يزال يوم ميلاده الدقيق غير مؤكد رغم شيوع 16 ديسمبر. نشأ في أسرة موسيقية وتلقى تعليما مبكرا قبل انتقاله إلى فيينا عام 1792 ومواصلة الدراسة، ومنها مع جوزيف هايدن. استند تجديده اللاحق إلى فهم عميق للأشكال الموسيقية القائمة. [المصدر · www.chambermusicsociety.org](https://www.chambermusicsociety.org/about-the-music/composers/ludwig-van-beethoven) [المصدر · www.deutschegrammophon.com](https://www.deutschegrammophon.com/en/composers/ludwig-van-beethoven)"
+    },
+    {
+      "type": "paragraph",
+      "text": "وفرت فيينا رعاة وناشرين وعازفين وجمهورا. بنى بيتهوفن سمعته بالأداء كما بالتأليف. واختزاله في رجل منعزل على مكتبه يغيب هذا السياق الاجتماعي والاقتصادي. انتشرت موسيقاه لأن آخرين طلبوها وطبعوها وتدربوا عليها وأدوها حتى عندما تعقدت علاقاته الشخصية."
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي تكشفه رسائله عن السمع؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "أخبر مقربين عام 1801 بتدهور سمعه، منهم الطبيب فرانز غيرهارد فيغيلر. وصف طنينا مستمرا وصعوبة في الأصوات الحادة وفهم الكلام وحرجا من الإفصاح. هذه شهادات معيشة وليست فحصا سمعيا حديثا كاملا. وتثبت أن التراجع سبق الأعمال المتأخرة بزمن طويل. [المصدر · www.beethoven.de](https://www.beethoven.de/en/g/mit-beethovens-ohr-gehoert) [المصدر · www.berliner-philharmoniker.de](https://www.berliner-philharmoniker.de/en/stories/beethoven-and-hearing-loss/)"
+    },
+    {
+      "type": "subheading",
+      "text": "وصية هايلغنشتات"
+    },
+    {
+      "type": "paragraph",
+      "text": "كتب في 6 أكتوبر 1802 الوثيقة المعروفة بوصية هايلغنشتات إلى شقيقيه. تشرح العزلة واليأس وأهمية مواصلة الفن. ينبغي قراءتها وثيقة شخصية عميقة لا شعارا تحفيزيا مبسطا. ولم تعن عودته إلى التأليف شفاء الضيق أو ضعف السمع. [المصدر · www.beethoven.de](https://www.beethoven.de/en/g/mit-beethovens-ohr-gehoert)"
+    },
+    {
+      "type": "heading",
+      "text": "تكيف عملي وخيالي معا"
+    },
+    {
+      "type": "paragraph",
+      "text": "جرب وسائل مساعدة منها الأبواق السمعية وانسحب تدريجيا من الأداء العلني كعازف بيانو. ومنذ 1818 صارت دفاتر المحادثة وسيلة مهمة يكتب فيها الزوار ما لا يسمعه بوضوح. ولأنه كان يجيب شفهيا كثيرا فقد تحفظ السجلات جانب الحديث المكتوب وحده. [المصدر · www.beethoven.de](https://www.beethoven.de/en/g/mit-beethovens-ohr-gehoert) [المصدر · www.beethoven.de](https://www.beethoven.de/en/glossar_archiv/view/5102229375680512/Conversation)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يختلف التأليف عن سماع أداء مكتمل. يتيح التدريب فهم الانسجام والإيقاع والطبقات والبناء عبر التدوين والتخيل الموسيقي الداخلي. أمكنه مراجعة النوتة بهذه المعرفة. وهذا يشرح استمرار العمل دون الزعم بأن الصمم كان سهلا أو أن الكتابة عوضت كل إحساس مفقود."
+    },
+    {
+      "type": "heading",
+      "text": "الروائع عبر حياة متغيرة"
+    },
+    {
+      "type": "paragraph",
+      "text": "تشمل أعماله الناضجة تسع سيمفونيات مرقمة والدورة المعروفة من 32 سوناتا للبيانو. تمتد عبر مستويات سمع مختلفة فلا يصح وصفها كلها بأنها نتاج صمم كامل. عرضت الخامسة والسادسة عام 1808 قبل التاسعة بكثير، بينما تنتمي السوناتات والرباعيات المتأخرة إلى مرحلة مختلفة. [المصدر · www.deutschegrammophon.com](https://www.deutschegrammophon.com/en/composers/ludwig-van-beethoven)"
+    },
+    {
+      "type": "subheading",
+      "text": "السيمفونية التاسعة عام 1824"
+    },
+    {
+      "type": "paragraph",
+      "text": "عرضت التاسعة للمرة الأولى في فيينا يوم 7 مايو 1824. يدخل الغناء المنفرد والكورال في حركتها الأخيرة مع جزء من قصيدة فريدريش شيلر عن الفرح. يجعل ضعف السمع المتقدم تأليفها لافتا، لكنها تعكس أيضا تخطيطا مستمرا وجهد الموسيقيين الذين أوصلوها إلى الجمهور. [المصدر · www.beethoven.de](https://www.beethoven.de/en/press/view/5715431570538496/BTHVN2024%2B-%2B200%2Byears%2Bof%2BBeethoven%26%2339%3Bs%2BNinth) [المصدر · www.deutschegrammophon.com](https://www.deutschegrammophon.com/en/composers/ludwig-van-beethoven)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تقدم الرباعيات المتأخرة كثافة مختلفة: أربع آلات وتباينات مفاجئة وطباقا محكما وتأملات ممتدة. تحدت صعوبتها العازفين والمستمعين. وفقدان السمع جزء من سياقها الإنساني لكن اختزال كل قرار موسيقي في عرض مرضي يستبدل التحليل بتشخيص غير مثبت. [المصدر · www.chambermusicsociety.org](https://www.chambermusicsociety.org/about-the-music/composers/ludwig-van-beethoven)"
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي يفسره العلم وما الذي لا يحسمه؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "حللت دراسة نشرت في Current Biology عام 2023 خصل شعر موثقة لبيتهوفن. قدمت معلومات تتعلق بمرض الكبد لكنها لم تحدد تفسيرا وراثيا لاضطراب السمع. لا يجوز نقل نتيجة تخص مرضا إلى آخر تلقائيا. تؤكد الشهادات التدهور التدريجي بينما يبقى سببه النهائي غير محسوم. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36958333/) [المصدر · www.mpg.de](https://www.mpg.de/20022296/beethoven-s-genome)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تحتاج قصص مستوى سمعه المتبقي أو رد فعله للتصفيق إلى الحذر. تثبت الأدلة إعاقة شديدة وإبداعا مستمرا دون أن تجعل كل حكاية لاحقة حقيقة حرفية. ولا حاجة إلى اختراع تشخيص أو وصف إحساس لزيادة الدراما."
+    },
+    {
+      "type": "heading",
+      "text": "إرث يتجاوز صورة العبقري المنعزل"
+    },
+    {
+      "type": "paragraph",
+      "text": "توفي بيتهوفن في فيينا يوم 26 مارس 1827 عن 56 عاما. واكتسبت موسيقاه معاني لاحقة، منها اعتماد مجلس أوروبا عام 1972 توزيعا آليا للحن الفرح من التاسعة نشيدا له. ينتمي هذا الاستخدام السياسي إلى تاريخ استقبال العمل لا إلى تكليف تلقاه المؤلف. [المصدر · www.chambermusicsociety.org](https://www.chambermusicsociety.org/about-the-music/composers/ludwig-van-beethoven) [المصدر · www.coe.int](https://www.coe.int/en/web/documents-records-archives-information/european-anthem?desktop=true)"
+    },
+    {
+      "type": "paragraph",
+      "text": "أهميته الباقية موسيقية وإنسانية. وسع أشكالا موروثة ووجد وسائل للعمل وسط قيود مؤلمة. احترام الإنجاز يعني الاعتراف بالإعاقة دون تصويرها هبة ضرورية والاعتراف بالحرفة دون إذابتها في الأسطورة. تبقى النوتات أقوى دليل على ما صنعه."
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.beethoven.de",
+      "url": "https://www.beethoven.de/en/g/mit-beethovens-ohr-gehoert"
+    },
+    {
+      "label": "المصدر · www.beethoven.de",
+      "url": "https://www.beethoven.de/en/glossar_archiv/view/5102229375680512/Conversation"
+    },
+    {
+      "label": "المصدر · www.beethoven.de",
+      "url": "https://www.beethoven.de/en/press/view/5715431570538496/BTHVN2024%2B-%2B200%2Byears%2Bof%2BBeethoven%26%2339%3Bs%2BNinth"
+    },
+    {
+      "label": "المصدر · www.chambermusicsociety.org",
+      "url": "https://www.chambermusicsociety.org/about-the-music/composers/ludwig-van-beethoven"
+    },
+    {
+      "label": "المصدر · www.deutschegrammophon.com",
+      "url": "https://www.deutschegrammophon.com/en/composers/ludwig-van-beethoven"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36958333/"
+    },
+    {
+      "label": "المصدر · www.mpg.de",
+      "url": "https://www.mpg.de/20022296/beethoven-s-genome"
+    },
+    {
+      "label": "المصدر · www.berliner-philharmoniker.de",
+      "url": "https://www.berliner-philharmoniker.de/en/stories/beethoven-and-hearing-loss/"
+    },
+    {
+      "label": "المصدر · www.coe.int",
+      "url": "https://www.coe.int/en/web/documents-records-archives-information/european-anthem?desktop=true"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل ولد بيتهوفن أصم؟",
+      "answer": "لا. بدأ فقدان سمعه تدريجيا في شبابه ووصفه في رسائل عام 1801."
+    },
+    {
+      "question": "هل كتب التاسعة بعد فقدان سمعه؟",
+      "answer": "ألفها مع ضعف سمع متقدم وعرضت في فيينا يوم 7 مايو 1824. يصعب تحديد يوم واحد للصمم الكامل لأن التراجع كان تدريجيا."
+    },
+    {
+      "question": "ما سبب صممه؟",
+      "answer": "لم يثبت سبب واحد بشكل قاطع. ولم تحدد الدراسة الجينومية لعام 2023 تفسيرا وراثيا لاضطرابه السمعي."
+    },
+    {
+      "question": "كم سيمفونية أكمل؟",
+      "answer": "أكمل تسع سيمفونيات مرقمة، وتضم أعماله أيضا الدورة المعروفة من 32 سوناتا للبيانو."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

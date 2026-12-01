@@ -1264,5 +1264,35 @@
     "fr": "Illustration historique générée par IA, fournie pour PRESDA. Portrait, costume, soldats et monuments marocains et andalous sont imaginés. Les architectures d’allure plus tardive sont symboliques, pas des preuves du décor du XIe siècle.",
     "ar": "رسم تاريخي مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. الوجه والملابس والقوات والمباني المغربية والأندلسية متخيلة. العمارة ذات المظهر اللاحق رمزية، ولا تثبت هيئة المكان في القرن الحادي عشر.",
     "es": "Ilustración histórica generada con IA y suministrada para PRESDA. Retrato, vestuario, tropas y edificios marroquíes y andalusíes imaginados. La arquitectura de aspecto posterior es simbólica, no prueba de un escenario del siglo XI."
+  },
+  "dhl-founders-history-international-delivery": {
+    "en": "AI-generated editorial composite supplied for PRESDA. Courier, vehicles and airport are imagined together, not a photograph of a documented DHL operation.",
+    "fr": "Composition éditoriale générée par IA, fournie pour PRESDA. Livreur, véhicules et aéroport imaginés, sans documenter une opération réelle de DHL.",
+    "ar": "تركيب تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. العامل والمركبات والمطار متخيلة معا ولا توثق عملية فعلية للشركة.",
+    "es": "Composición editorial generada con IA y suministrada para PRESDA. Personas, vehículos y aeropuerto imaginados, sin documentar una operación real de DHL."
+  },
+  "best-travel-destinations-2026-tripadvisor-top-10": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. Imagined Marrakech terrace and skyline, not a verified hotel, view or photograph. Marrakech ranks seventh in the cited list; this hero does not depict the winner.",
+    "fr": "Illustration éditoriale générée par IA pour PRESDA. Terrasse et panorama imaginaires, sans hôtel ni vue vérifiés. Marrakech est septième du classement, cette image ne représente pas la gagnante.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. الشرفة والأفق متخيلان ولا يوثقان فندقا أو إطلالة فعلية. تحتل مراكش المرتبة السابعة ولا تمثل الصورة الوجهة الفائزة.",
+    "es": "Ilustración editorial generada con IA para PRESDA. Terraza y panorama imaginados, sin documentar un hotel o una vista reales. Marrakech ocupa el séptimo puesto, no el primero."
+  },
+  "best-airports-2026-skytrax-top-10": {
+    "en": "AI-generated editorial composite supplied for PRESDA. Changi and Incheon are separate airports in different countries. The combined buildings, signs and waterfall are not a real terminal layout.",
+    "fr": "Composition éditoriale générée par IA pour PRESDA. Changi et Incheon sont deux aéroports distincts dans des pays différents. Bâtiments, panneaux et cascade ne décrivent aucun terminal réel commun.",
+    "ar": "تركيب تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. شانغي وإنتشون مطاران منفصلان في دولتين مختلفتين. ولا تمثل المباني واللافتات والشلال تخطيطا حقيقيا لمبنى مشترك.",
+    "es": "Composición editorial generada con IA para PRESDA. Changi e Incheon son aeropuertos separados en países distintos. Edificios, carteles y cascada no representan una terminal conjunta real."
+  },
+  "best-airlines-2026-skytrax-top-10": {
+    "en": "AI-generated editorial composite supplied for PRESDA. Airline liveries and aircraft are imagined together, not a photograph of a verified airport scene. Brands shown do not reproduce the ranking: Lufthansa and British Airways are outside this top ten.",
+    "fr": "Composition éditoriale générée par IA pour PRESDA, sans scène aéroportuaire vérifiée. Les marques montrées ne reproduisent pas le classement : Lufthansa et British Airways ne figurent pas dans ce top dix.",
+    "ar": "تركيب تحريري مولد بالذكاء الاصطناعي ومقدم لـ PRESDA ولا يوثق مشهدا فعليا في مطار. العلامات الظاهرة لا تطابق الترتيب، فلوفتهانزا والخطوط البريطانية خارج هذه المراتب العشر.",
+    "es": "Composición editorial generada con IA para PRESDA, sin documentar una escena aeroportuaria real. Las marcas no reproducen la clasificación: Lufthansa y British Airways quedan fuera de este top diez."
+  },
+  "beethoven-hearing-loss-masterpieces-life-legacy": {
+    "en": "AI-generated historical illustration supplied for PRESDA. Beethoven’s likeness, room, instrument and manuscript are imagined, not a documentary image or a verified reconstruction of a composing session.",
+    "fr": "Illustration historique générée par IA pour PRESDA. Portrait, pièce, instrument et partition imaginés, sans documenter une séance de composition réelle.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي ومقدم لـ PRESDA. الهيئة والغرفة والآلة والمخطوط متخيلة ولا توثق جلسة تأليف فعلية أو إعادة بناء مثبتة.",
+    "es": "Ilustración histórica generada con IA para PRESDA. Retrato, habitación, instrumento y partitura imaginados, sin documentar una sesión real de composición."
   }
 }

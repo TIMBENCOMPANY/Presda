@@ -1340,14 +1340,14 @@ export function getFeatureEvidence(slug: string, index: number) {
 
 export function getFeatureEvidenceImage(slug: string, locale: Locale) {
   const premium = (premiumSupportingMedia as Record<string, EvidencePhoto[]>)[slug]?.[0];
-  if (premium) return `/articles/${premium.file}`;
+  if (premium) return `/articles/${premium.localizedFiles?.[locale] ?? premium.file}`;
   const photo = evidence[slug];
   return photo ? `/articles/${photo.localizedFiles?.[locale] ?? photo.file}` : undefined;
 }
 
 export function getFeatureEvidenceImages(slug: string, locale: Locale) {
   const premium = (premiumSupportingMedia as Record<string, EvidencePhoto[]>)[slug];
-  if (premium) return premium.map(photo => `/articles/${photo.file}`);
+  if (premium) return premium.map(photo => `/articles/${photo.localizedFiles?.[locale] ?? photo.file}`);
   const image = getFeatureEvidenceImage(slug, locale);
   return image ? [image] : [];
 }

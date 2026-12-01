@@ -1139,5 +1139,92 @@
         "es": "Lima dedo australiana, Citrus australasica, en una fotografía botánica real. Representa la especie, no el paquete de cien gramos del vendedor."
       }
     }
+  ],
+  "best-travel-destinations-2026-tripadvisor-top-10": [
+    {
+      "afterBlock": 3,
+      "file": "best-travel-destinations-2026-tripadvisor-top-10-rankings-en.png",
+      "localizedFiles": {
+        "en": "best-travel-destinations-2026-tripadvisor-top-10-rankings-en.png",
+        "fr": "best-travel-destinations-2026-tripadvisor-top-10-rankings-fr.png",
+        "ar": "best-travel-destinations-2026-tripadvisor-top-10-rankings-ar.png",
+        "es": "best-travel-destinations-2026-tripadvisor-top-10-rankings-es.png"
+      },
+      "width": 760,
+      "height": 1120,
+      "source": "https://tripadvisor.mediaroom.com/Travellers-Choice-Best-of-the-Best-Destinations-2026",
+      "credit": "PRESDA · Tripadvisor",
+      "license": null,
+      "alts": {
+        "en": "Official 2026 Top 10 ranking graphic; full names and order appear in the adjacent accessible table",
+        "fr": "Infographie du top 10 officiel 2026 ; noms et ordre complets dans le tableau accessible adjacent",
+        "ar": "رسم للترتيب الرسمي لأفضل عشرة لعام 2026 مع القائمة الكاملة في الجدول النصي المجاور",
+        "es": "Gráfico del top 10 oficial de 2026; nombres y orden completos en la tabla accesible adjunta"
+      },
+      "captions": {
+        "en": "PRESDA data graphic reproducing the official 2026 order. Positions are ordinal, with no invented scores or proportional gaps. The complete accessible ranking is in the adjacent table.",
+        "fr": "Infographie PRESDA reproduisant l’ordre officiel 2026. Positions ordinales, sans scores inventés ni écarts proportionnels. Le tableau adjacent présente le classement accessible complet.",
+        "ar": "رسم بيانات من PRESDA ينقل الترتيب الرسمي لعام 2026. المراتب ترتيبية دون درجات مخترعة أو فروق متناسبة. ويعرض الجدول المجاور القائمة كاملة كنص متاح.",
+        "es": "Gráfico de datos de PRESDA con el orden oficial de 2026. Posiciones ordinales, sin puntuaciones inventadas ni diferencias proporcionales. La tabla adjunta ofrece la clasificación accesible completa."
+      }
+    }
+  ],
+  "best-airports-2026-skytrax-top-10": [
+    {
+      "afterBlock": 3,
+      "file": "best-airports-2026-skytrax-top-10-rankings-en.png",
+      "localizedFiles": {
+        "en": "best-airports-2026-skytrax-top-10-rankings-en.png",
+        "fr": "best-airports-2026-skytrax-top-10-rankings-fr.png",
+        "ar": "best-airports-2026-skytrax-top-10-rankings-ar.png",
+        "es": "best-airports-2026-skytrax-top-10-rankings-es.png"
+      },
+      "width": 760,
+      "height": 1120,
+      "source": "https://www.worldairportawards.com/the-worlds-top-10-airports-of-2026/",
+      "credit": "PRESDA · Skytrax",
+      "license": null,
+      "alts": {
+        "en": "Official 2026 Top 10 ranking graphic; full names and order appear in the adjacent accessible table",
+        "fr": "Infographie du top 10 officiel 2026 ; noms et ordre complets dans le tableau accessible adjacent",
+        "ar": "رسم للترتيب الرسمي لأفضل عشرة لعام 2026 مع القائمة الكاملة في الجدول النصي المجاور",
+        "es": "Gráfico del top 10 oficial de 2026; nombres y orden completos en la tabla accesible adjunta"
+      },
+      "captions": {
+        "en": "PRESDA data graphic reproducing the official 2026 order. Positions are ordinal, with no invented scores or proportional gaps. The complete accessible ranking is in the adjacent table.",
+        "fr": "Infographie PRESDA reproduisant l’ordre officiel 2026. Positions ordinales, sans scores inventés ni écarts proportionnels. Le tableau adjacent présente le classement accessible complet.",
+        "ar": "رسم بيانات من PRESDA ينقل الترتيب الرسمي لعام 2026. المراتب ترتيبية دون درجات مخترعة أو فروق متناسبة. ويعرض الجدول المجاور القائمة كاملة كنص متاح.",
+        "es": "Gráfico de datos de PRESDA con el orden oficial de 2026. Posiciones ordinales, sin puntuaciones inventadas ni diferencias proporcionales. La tabla adjunta ofrece la clasificación accesible completa."
+      }
+    }
+  ],
+  "best-airlines-2026-skytrax-top-10": [
+    {
+      "afterBlock": 3,
+      "file": "best-airlines-2026-skytrax-top-10-rankings-en.png",
+      "localizedFiles": {
+        "en": "best-airlines-2026-skytrax-top-10-rankings-en.png",
+        "fr": "best-airlines-2026-skytrax-top-10-rankings-fr.png",
+        "ar": "best-airlines-2026-skytrax-top-10-rankings-ar.png",
+        "es": "best-airlines-2026-skytrax-top-10-rankings-es.png"
+      },
+      "width": 760,
+      "height": 1120,
+      "source": "https://www.worldairlineawards.com/worlds-top-10-airlines-2026/",
+      "credit": "PRESDA · Skytrax",
+      "license": null,
+      "alts": {
+        "en": "Official 2026 Top 10 ranking graphic; full names and order appear in the adjacent accessible table",
+        "fr": "Infographie du top 10 officiel 2026 ; noms et ordre complets dans le tableau accessible adjacent",
+        "ar": "رسم للترتيب الرسمي لأفضل عشرة لعام 2026 مع القائمة الكاملة في الجدول النصي المجاور",
+        "es": "Gráfico del top 10 oficial de 2026; nombres y orden completos en la tabla accesible adjunta"
+      },
+      "captions": {
+        "en": "PRESDA data graphic reproducing the official 2026 order. Positions are ordinal, with no invented scores or proportional gaps. The complete accessible ranking is in the adjacent table.",
+        "fr": "Infographie PRESDA reproduisant l’ordre officiel 2026. Positions ordinales, sans scores inventés ni écarts proportionnels. Le tableau adjacent présente le classement accessible complet.",
+        "ar": "رسم بيانات من PRESDA ينقل الترتيب الرسمي لعام 2026. المراتب ترتيبية دون درجات مخترعة أو فروق متناسبة. ويعرض الجدول المجاور القائمة كاملة كنص متاح.",
+        "es": "Gráfico de datos de PRESDA con el orden oficial de 2026. Posiciones ordinales, sin puntuaciones inventadas ni diferencias proporcionales. La tabla adjunta ofrece la clasificación accesible completa."
+      }
+    }
   ]
 }

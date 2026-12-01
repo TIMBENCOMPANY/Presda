@@ -8,6 +8,254 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[HORIZONS35_685]]": {
+    "caption": "DHL: milestones with different institutional meanings",
+    "headers": [
+      "Year",
+      "Event"
+    ],
+    "rows": [
+      [
+        "1969",
+        "Dalsey, Hillblom and Lynn establish DHL"
+      ],
+      [
+        "1971–1978",
+        "Expansion across Asia-Pacific, Europe, Latin America, the Middle East and Africa"
+      ],
+      [
+        "1979",
+        "Parcel delivery added"
+      ],
+      [
+        "1986",
+        "Entry into China"
+      ],
+      [
+        "1998",
+        "Deutsche Post takes a minority stake"
+      ],
+      [
+        "2002",
+        "Full Deutsche Post ownership in December"
+      ],
+      [
+        "2008",
+        "European air hub opens at Leipzig/Halle"
+      ],
+      [
+        "2025",
+        "Group revenue €82.855 billion; EBIT €6.103 billion"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[HORIZONS35_686]]": {
+    "caption": "Tripadvisor 2026: Top Destinations, World",
+    "headers": [
+      "Rank",
+      "Destination"
+    ],
+    "rows": [
+      [
+        "1",
+        "Bali, Indonesia"
+      ],
+      [
+        "2",
+        "London, United Kingdom"
+      ],
+      [
+        "3",
+        "Dubai, United Arab Emirates"
+      ],
+      [
+        "4",
+        "Hanoi, Vietnam"
+      ],
+      [
+        "5",
+        "Paris, France"
+      ],
+      [
+        "6",
+        "Rome, Italy"
+      ],
+      [
+        "7",
+        "Marrakech, Morocco"
+      ],
+      [
+        "8",
+        "Bangkok, Thailand"
+      ],
+      [
+        "9",
+        "Crete, Greece"
+      ],
+      [
+        "10",
+        "New York City, United States"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[16%]",
+    "boldColumnIndex": 1,
+    "rowKeyIndex": 0
+  },
+  "[[HORIZONS35_687]]": {
+    "caption": "Skytrax 2026: overall airport positions",
+    "headers": [
+      "Rank",
+      "Airport / code"
+    ],
+    "rows": [
+      [
+        "1",
+        "Singapore Changi (SIN)"
+      ],
+      [
+        "2",
+        "Seoul Incheon (ICN)"
+      ],
+      [
+        "3",
+        "Tokyo Haneda (HND)"
+      ],
+      [
+        "4",
+        "Hong Kong (HKG)"
+      ],
+      [
+        "5",
+        "Tokyo Narita (NRT)"
+      ],
+      [
+        "6",
+        "Paris Charles de Gaulle (CDG)"
+      ],
+      [
+        "7",
+        "Rome Fiumicino (FCO)"
+      ],
+      [
+        "8",
+        "Istanbul (IST)"
+      ],
+      [
+        "9",
+        "Munich (MUC)"
+      ],
+      [
+        "10",
+        "Vancouver (YVR)"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[16%]",
+    "boldColumnIndex": 1,
+    "rowKeyIndex": 0
+  },
+  "[[HORIZONS35_688]]": {
+    "caption": "Skytrax 2026: overall airline ranking",
+    "headers": [
+      "Rank",
+      "Airline"
+    ],
+    "rows": [
+      [
+        "1",
+        "Singapore Airlines · Singapore"
+      ],
+      [
+        "2",
+        "Qatar Airways · Doha"
+      ],
+      [
+        "3",
+        "Cathay Pacific · Hong Kong"
+      ],
+      [
+        "4",
+        "ANA All Nippon Airways · Tokyo"
+      ],
+      [
+        "5",
+        "Turkish Airlines · Istanbul"
+      ],
+      [
+        "6",
+        "Emirates · Dubai"
+      ],
+      [
+        "7",
+        "Air France · Paris"
+      ],
+      [
+        "8",
+        "Hainan Airlines · Hainan / China"
+      ],
+      [
+        "9",
+        "Japan Airlines · Tokyo"
+      ],
+      [
+        "10",
+        "Korean Air · Seoul"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[16%]",
+    "boldColumnIndex": 1,
+    "rowKeyIndex": 0
+  },
+  "[[HORIZONS35_689]]": {
+    "caption": "Beethoven: evidence, hearing and composition",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1770",
+        "Baptized in Bonn on December 17; exact birth date uncertain"
+      ],
+      [
+        "1792",
+        "Moves to Vienna for further study"
+      ],
+      [
+        "1801",
+        "Describes declining hearing in letters"
+      ],
+      [
+        "1802",
+        "Writes the Heiligenstadt Testament on October 6"
+      ],
+      [
+        "1808",
+        "Fifth and Sixth symphonies premiered in Vienna"
+      ],
+      [
+        "1818 onward",
+        "Uses conversation books"
+      ],
+      [
+        "1824",
+        "Ninth Symphony premiered on May 7"
+      ],
+      [
+        "1820s",
+        "Late piano sonatas and string quartets"
+      ],
+      [
+        "1827",
+        "Dies in Vienna on March 26"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[LEGACIES34_680]]": {
     "caption": "From the driver’s seat to an industrial company",
     "headers": [
