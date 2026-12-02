@@ -233403,6 +233403,576 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/hannibal-barca-alps-elephants-carthage/",
+    "path": "/ar/articles/hannibal-barca-alps-elephants-carthage/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "حنبعل برقا: القائد الإفريقي الذي عبر جبال الألب",
+    "seoTitle": "حنبعل برقا: عبور الألب والفيلة والحرب مع روما",
+    "seoTitleAbsolute": true,
+    "description": "كيف عبر حنبعل الألب عام 218 قبل الميلاد وانتصر في كاناي وخسر في زاما، مع تفسير المصادر القديمة والخلاف حول الطريق والعدد.",
+    "excerpt": "كيف عبر حنبعل الألب عام 218 قبل الميلاد وانتصر في كاناي وخسر في زاما، مع تفسير المصادر القديمة والخلاف حول الطريق والعدد.",
+    "headlineHighlights": {
+      "red": "حنبعل برقا",
+      "gold": "عبر جبال الألب"
+    },
+    "keywords": [
+      "حنبعل برقا",
+      "عبر جبال الألب"
+    ],
+    "searchIntent": "كيف عبر حنبعل الألب عام 218 قبل الميلاد وانتصر في كاناي وخسر في زاما، مع تفسير المصادر القديمة والخلاف حول الطريق والعدد.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/hannibal-barca-alps-elephants-carthage.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لجيش حنبعل المتخيل وفيلته في جبال ثلجية",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "في عام 218 ق.م. خرج جيش قرطاجي من جبال الألب إلى شمال إيطاليا. نقل قائده حنبعل برقا الحرب إلى أرض روما عبر طريق تطلب تنسيقا استثنائيا للجنود ودواب الحمل والطعام والفيلة. اشتهر العبور أكثر من غيره، لكن الحملة تكشف قائدا اعتمد على التحالفات بقدر اعتماده على الجرأة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "قرطاج وإيبيريا وصعود القائد"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولد حنبعل نحو 247 ق.م. في أسرة حملقار برقا. قامت قرطاج على ساحل تونس الحالية وانتمت إلى حضارة بونية ذات جذور فينيقية. وصفه بالإفريقي تحديد جغرافي لا جنسية حديثة. وامتدت حياته بين شمال إفريقيا وإيبيريا وإيطاليا وشرق المتوسط. [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/37/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "بعد خسارة قرطاج الحرب البونية الأولى وسعت أسرة برقا نفوذها في إيبيريا. ورث حنبعل جيشا وشبكة سياسية، لا مجرد عداء عائلي لروما. وساهم حصاره ساغونتوم عام 219 ق.م. في اندلاع الحرب البونية الثانية المؤرخة عادة بين 218 و201 ق.م. وكانت مسؤولية بدء الصراع محل جدل قديم. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_700]]",
+        "caption": "حنبعل: التواريخ والتحولات الأساسية",
+        "headings": [
+          "التاريخ",
+          "الحدث"
+        ],
+        "rows": [
+          [
+            "نحو 247 ق.م.",
+            "التاريخ التقليدي للميلاد"
+          ],
+          [
+            "219 ق.م.",
+            "حصار ساغونتوم"
+          ],
+          [
+            "218 ق.م.",
+            "عبور الألب والانتصار عند تريبيا"
+          ],
+          [
+            "217 ق.م.",
+            "هزيمة الرومان عند بحيرة تراسيمينو"
+          ],
+          [
+            "216 ق.م.",
+            "الانتصار القرطاجي في كاناي"
+          ],
+          [
+            "202–201 ق.م.",
+            "هزيمة زاما ثم الصلح"
+          ],
+          [
+            "195 ق.م.",
+            "خروج حنبعل من قرطاج إلى المنفى"
+          ],
+          [
+            "183–181 ق.م.",
+            "اختلاف الروايات القديمة في سنة الوفاة"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "ماذا حدث في الألب؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "عبر الجيش نهر الرون قبل الجبال. يذكر بوليبيوس وجود 37 فيلا عند النهر، لكن أعداد الجيوش والحيوانات القديمة ليست إحصاءات مدققة حديثة. لم يحدد الممر أو تسلسل المعسكرات على نحو يقيني. وترد الثلوج وصعوبة النزول ومقاومة جماعات محلية وأزمات التموين في الرواية القديمة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "الأدلة ونماذج الطريق وأسطورة الفيلة"
+      },
+      {
+        "type": "paragraph",
+        "text": "كتب بوليبيوس بعد الحملة، وأضاف المؤلفون اللاحقون رؤاهم. يقارن الباحثون النصوص بالتضاريس ومتطلبات التموين. يرجح نموذج لتكاليف الطاقة نشر عام 2026 ممر ترافيرسيت بين الطرق المختبرة، لكن نتيجته مرتبطة بالافتراضات ولا تثبت مرور حنبعل منه. الخريطة المقنعة ليست تعيينا أثريا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [المصدر · doi.org](https://doi.org/10.1073/pnas.2612764123)"
+      },
+      {
+        "type": "paragraph",
+        "text": "خلدت الفيلة ذكر الحملة، لكنها لا ينبغي أن تحجب البشر الذين حافظوا عليها. ضمت القوات جنودا أفارقة وإيبيريين وكلتيين، وأدت الخيالة النوميدية دورا مهما. وكان الطعام والترجمة والأدلاء والتفاوض عوامل بقاء. ولا توثق النصوص الفيلة الضخمة ذات الأبراج التي تعرضها صور حديثة كثيرة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "انتصارات لم تحسم الحرب"
+      },
+      {
+        "type": "paragraph",
+        "text": "هزم حنبعل الجيوش الرومانية عند تريبيا عام 218 وبحيرة تراسيمينو عام 217 ق.م. وفي كاناي عام 216 تراجع وسطه بينما ساهمت الأجنحة والخيالة في تطويق الرومان. أصبح هذا التنسيق موضوعا كلاسيكيا للدراسة العسكرية. تختلف تقديرات الخسائر القديمة ولا يصح تقديمها كإحصاء دقيق. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لم تكسر الانتصارات الميدانية النظام السياسي الروماني تلقائيا. انشق بعض الحلفاء الإيطاليين وبقي آخرون، واستمرت روما في حشد القوات والقتال على جبهات متعددة. لم يستول حنبعل على روما، وأثرت صعوبة وصول التعزيزات والهجمات الرومانية في إيبيريا وإفريقيا في موقعه بإيطاليا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "زاما والمنفى والإرث الباقي"
+      },
+      {
+        "type": "paragraph",
+        "text": "استدعي حنبعل إلى إفريقيا وواجه سكيبيو في زاما عام 202 ق.م. وقاتلت القوات النوميدية بقيادة ماسينيسا إلى جانب روما، بما يكشف تبدل التحالفات. هزم حنبعل وقيد صلح 201 قوة قرطاج بشدة. لم تدمر المدينة حينها، بل عام 146 ق.م. أثناء الحرب البونية الثالثة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/37/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تولى حنبعل منصبا مدنيا في قرطاج قبل مغادرته عام 195 ق.م. وخدم حكاما في الشرق، منهم أنطيوخوس الثالث، ثم لجأ إلى بيثينيا. يحفظ نيبوس تواريخ مختلفة لوفاته بين 183 و181 ق.م. ويذكر هذا الغموض بأن حتى السير الشهيرة وصلت عبر تقاليد أدبية ناقصة ومنحازة. [المصدر · dcc.dickinson.edu](https://dcc.dickinson.edu/nepos-hannibal/chapter-1) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يتجاوز إرثه عبورا جبليا مدهشا. جمع حنبعل الحركة وقيادة التحالف والتكيف الميداني في مواجهة خصم قادر على الصمود. ووضعه ضمن تاريخ نوميديا وروما يعيد صورة متوسطية أوسع مما تختزله الصور البطولية في رجل وصف من الفيلة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+      },
+      {
+        "label": "المصدر · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html"
+      },
+      {
+        "label": "المصدر · dcc.dickinson.edu",
+        "url": "https://dcc.dickinson.edu/nepos-hannibal/chapter-1"
+      },
+      {
+        "label": "المصدر · tile.loc.gov",
+        "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/37/"
+      },
+      {
+        "label": "المصدر · doi.org",
+        "url": "https://doi.org/10.1073/pnas.2612764123"
+      }
+    ],
+    "faq": [
+      {
+        "question": "من أين جاء حنبعل؟",
+        "answer": "كان قرطاجيا من مدينة شمال إفريقية قرب تونس الحالية. انتمى إلى عالم بوني متوسطي لا تنطبق عليه التصنيفات القومية والعرقية الحديثة ببساطة."
+      },
+      {
+        "question": "هل عبر الألب بالفيلة فعلا؟",
+        "answer": "نعم، تذكرها المصادر القديمة في الحملة. يورد بوليبيوس 37 فيلا عند عبور الرون، وليس ذلك إحصاء مستقلا لعدد الناجين من الألب."
+      },
+      {
+        "question": "أي ممر جبلي سلك؟",
+        "answer": "ما زال الأمر مختلفا عليه. تختبر دراسات التضاريس والنماذج اللوجستية طرقا محتملة دون تحديد يحظى بإجماع."
+      },
+      {
+        "question": "هل دمر روما؟",
+        "answer": "لا، نجت روما رغم خسائرها. هزمه سكيبيو في زاما عام 202 ق.م. ولم تدمر قرطاج إلا عام 146 ق.م. في حرب لاحقة."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/hannibal-barca-alps-elephants-carthage/",
+    "path": "/es/articles/hannibal-barca-alps-elephants-carthage/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "Aníbal Barca: el general africano que cruzó los Alpes",
+    "seoTitle": "Aníbal Barca: los Alpes, los elefantes y Roma",
+    "seoTitleAbsolute": true,
+    "description": "La travesía de los Alpes en 218 a. C., Cannas y Zama: estrategia, fuentes antiguas y dudas sobre la ruta del gran comandante cartaginés.",
+    "excerpt": "La travesía de los Alpes en 218 a. C., Cannas y Zama: estrategia, fuentes antiguas y dudas sobre la ruta del gran comandante cartaginés.",
+    "headlineHighlights": {
+      "red": "Aníbal Barca",
+      "gold": "cruzó los Alpes"
+    },
+    "keywords": [
+      "Aníbal Barca",
+      "cruzó los Alpes"
+    ],
+    "searchIntent": "La travesía de los Alpes en 218 a. C., Cannas y Zama: estrategia, fuentes antiguas y dudas sobre la ruta del gran comandante cartaginés.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/hannibal-barca-alps-elephants-carthage.jpg",
+      "alt": "Ilustración histórica con IA del ejército imaginado de Aníbal con elefantes en los Alpes",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "En 218 a. C., un ejército cartaginés salió de los Alpes hacia el norte de Italia. Aníbal Barca había llevado la guerra a territorio romano por una ruta que exigía coordinar soldados, animales de carga, alimentos y elefantes. La travesía fue su hazaña más famosa, pero sus alianzas resultaron tan importantes como su audacia. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Cartago, Iberia y la formación de un comandante"
+      },
+      {
+        "type": "paragraph",
+        "text": "Aníbal nació hacia 247 a. C. y fue hijo de Amílcar Barca. Cartago, en la costa de la actual Túnez, pertenecía a una civilización púnica de raíces fenicias. Llamarlo africano sitúa su procedencia geográfica, sin atribuirle una nacionalidad moderna. Su vida transcurrió entre el norte de África, Iberia, Italia y el Mediterráneo oriental. [Fuente · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf) [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/37/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Después de la derrota cartaginesa en la primera guerra púnica, los Barca ampliaron su poder en Iberia. Aníbal heredó allí un ejército y una red política, además de la rivalidad con Roma. El asedio de Sagunto en 219 contribuyó al inicio de la segunda guerra púnica, fechada entre 218 y 201 a. C. La responsabilidad del conflicto ya se discutía en la Antigüedad. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [Fuente · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_700]]",
+        "caption": "Aníbal: fechas y momentos decisivos",
+        "headings": [
+          "Fecha",
+          "Acontecimiento"
+        ],
+        "rows": [
+          [
+            "Hacia 247 a. C.",
+            "Nacimiento, según la datación habitual"
+          ],
+          [
+            "219 a. C.",
+            "Asedio de Sagunto"
+          ],
+          [
+            "218 a. C.",
+            "Cruce de los Alpes y victoria del Trebia"
+          ],
+          [
+            "217 a. C.",
+            "Derrota romana en el lago Trasimeno"
+          ],
+          [
+            "216 a. C.",
+            "Victoria cartaginesa en Cannas"
+          ],
+          [
+            "202–201 a. C.",
+            "Derrota en Zama y posterior paz"
+          ],
+          [
+            "195 a. C.",
+            "Salida de Aníbal al exilio"
+          ],
+          [
+            "183–181 a. C.",
+            "Las fuentes discrepan sobre el año de su muerte"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "¿Qué ocurrió en los Alpes?"
+      },
+      {
+        "type": "paragraph",
+        "text": "El ejército cruzó el Ródano antes de alcanzar las montañas. Polibio menciona 37 elefantes en el río, pero las cifras antiguas no equivalen a estadísticas auditadas. Ni el paso exacto ni la secuencia de campamentos están identificados con seguridad. La nieve, los descensos, la resistencia local y el abastecimiento ocupan un lugar central en el relato. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "Fuentes, modelos de rutas y la leyenda de los elefantes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Polibio escribió después de la expedición y otros autores añadieron sus propios énfasis. Los investigadores contrastan los relatos con el terreno y la logística. Un modelo energético publicado en 2026 favorece el Col de la Traversette entre las rutas analizadas, pero depende de supuestos y no demuestra que Aníbal lo utilizara. Un mapa convincente no es una identificación arqueológica. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [Fuente · doi.org](https://doi.org/10.1073/pnas.2612764123)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los elefantes hicieron memorable la expedición, pero no deben ocultar a quienes la sostuvieron. Había tropas africanas, ibéricas y celtas, además de una importante caballería númida. Los alimentos, intérpretes, guías y negociaciones podían decidir la supervivencia. Los textos no autentican los enormes animales con torres representados en muchas ilustraciones actuales. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Victorias que no pusieron fin a la guerra"
+      },
+      {
+        "type": "paragraph",
+        "text": "Aníbal venció en el Trebia en 218 y en el lago Trasimeno en 217 a. C. En Cannas, en 216, su centro cedió mientras las alas y la caballería rodeaban a los romanos. La maniobra se convirtió en un caso clásico de estudio militar. Las cifras antiguas de bajas difieren y no deben tratarse como un recuento moderno preciso. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [Fuente · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los triunfos no quebraron automáticamente el sistema político romano. Algunos aliados italianos cambiaron de bando, otros siguieron leales; Roma continuó reclutando y combatiendo en varios frentes. Aníbal nunca tomó la ciudad. La dificultad para recibir refuerzos y las campañas romanas en Iberia y África condicionaron su posición en Italia. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [Fuente · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Zama, el exilio y una reputación duradera"
+      },
+      {
+        "type": "paragraph",
+        "text": "Llamado a África, Aníbal se enfrentó a Escipión en Zama en 202 a. C. Las fuerzas númidas de Masinisa apoyaron a Roma, reflejando el cambio de alianzas. La derrota condujo a la paz de 201, que limitó el poder cartaginés. Cartago no fue destruida entonces, sino en 146, durante la tercera guerra púnica. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/37/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Aníbal ejerció después funciones civiles en Cartago y partió en 195 a. C. Sirvió a soberanos orientales, entre ellos Antíoco III, y acabó refugiado en Bitinia. Nepote recoge fechas distintas para su muerte, entre 183 y 181. Incluso una vida tan célebre se conserva mediante tradiciones literarias incompletas y parciales. [Fuente · dcc.dickinson.edu](https://dcc.dickinson.edu/nepos-hannibal/chapter-1) [Fuente · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Su legado supera la espectacular travesía. Aníbal combinó movilidad, liderazgo de coaliciones y adaptación táctica frente a un adversario resistente. Estudiarlo junto a Numidia y Roma devuelve su amplitud a una historia mediterránea que las imágenes heroicas suelen reducir a un hombre y sus elefantes. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [Fuente · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+      },
+      {
+        "label": "Fuente · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html"
+      },
+      {
+        "label": "Fuente · dcc.dickinson.edu",
+        "url": "https://dcc.dickinson.edu/nepos-hannibal/chapter-1"
+      },
+      {
+        "label": "Fuente · tile.loc.gov",
+        "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/37/"
+      },
+      {
+        "label": "Fuente · doi.org",
+        "url": "https://doi.org/10.1073/pnas.2612764123"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿De dónde era Aníbal?",
+        "answer": "Era cartaginés, de la ciudad norteafricana próxima a la actual Túnez. Su mundo púnico y mediterráneo no encaja de forma exacta en categorías nacionales o raciales modernas."
+      },
+      {
+        "question": "¿Cruzó realmente los Alpes con elefantes?",
+        "answer": "Sí, las fuentes antiguas los sitúan en la expedición. Polibio menciona 37 al cruzar el Ródano; no es un recuento independiente de los que sobrevivieron a los Alpes."
+      },
+      {
+        "question": "¿Qué paso alpino utilizó?",
+        "answer": "Sigue siendo objeto de debate. Los estudios del terreno y los modelos logísticos comparan rutas posibles sin una identificación indiscutible."
+      },
+      {
+        "question": "¿Destruyó Roma?",
+        "answer": "No. Roma sobrevivió a sus victorias. Escipión lo derrotó en Zama en 202 a. C.; Cartago fue destruida en 146 a. C., durante otra guerra."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/hannibal-barca-alps-elephants-carthage/",
+    "path": "/fr/articles/hannibal-barca-alps-elephants-carthage/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "Hannibal Barca : le général africain qui franchit les Alpes",
+    "seoTitle": "Hannibal Barca : les Alpes, les éléphants et Rome",
+    "seoTitleAbsolute": true,
+    "description": "La traversée des Alpes en 218 av. J.-C., Cannes, Zama et les limites des récits antiques : comprendre la stratégie et l’héritage d’Hannibal.",
+    "excerpt": "La traversée des Alpes en 218 av. J.-C., Cannes, Zama et les limites des récits antiques : comprendre la stratégie et l’héritage d’Hannibal.",
+    "headlineHighlights": {
+      "red": "Hannibal Barca",
+      "gold": "franchit les Alpes"
+    },
+    "keywords": [
+      "Hannibal Barca",
+      "franchit les Alpes"
+    ],
+    "searchIntent": "La traversée des Alpes en 218 av. J.-C., Cannes, Zama et les limites des récits antiques : comprendre la stratégie et l’héritage d’Hannibal.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/hannibal-barca-alps-elephants-carthage.jpg",
+      "alt": "Illustration historique par IA de l’armée imaginée d’Hannibal avec des éléphants dans les Alpes",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "En 218 av. J.-C., une armée carthaginoise débouche des Alpes en Italie du Nord. Hannibal Barca a porté la guerre chez Rome par un itinéraire exigeant une coordination exceptionnelle des soldats, des animaux de bât, des vivres et des éléphants. La traversée devient son exploit le plus célèbre, mais ses alliances comptent autant que son audace. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Carthage, l’Ibérie et la formation d’un chef"
+      },
+      {
+        "type": "paragraph",
+        "text": "Né vers 247 av. J.-C., Hannibal est le fils d’Hamilcar Barca. Carthage, sur le littoral de l’actuelle Tunisie, appartient à une civilisation punique d’origine phénicienne. Le qualifier de général africain situe son origine géographique, sans lui attribuer de nationalité moderne. Sa vie relie Afrique du Nord, Ibérie, Italie et Méditerranée orientale. [Source · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf) [Source · whc.unesco.org](https://whc.unesco.org/en/list/37/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Après la défaite carthaginoise de la première guerre punique, les Barcides renforcent leur puissance en Ibérie. Hannibal hérite d’une armée et d’un réseau politique, pas seulement d’une hostilité familiale envers Rome. Le siège de Sagonte en 219 contribue au déclenchement de la deuxième guerre punique, datée de 218 à 201 av. J.-C. Les responsabilités font déjà débat chez les Anciens. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [Source · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_700]]",
+        "caption": "Hannibal : les principaux repères",
+        "headings": [
+          "Date",
+          "Événement"
+        ],
+        "rows": [
+          [
+            "Vers 247 av. J.-C.",
+            "Naissance, selon la datation habituelle"
+          ],
+          [
+            "219 av. J.-C.",
+            "Siège de Sagonte"
+          ],
+          [
+            "218 av. J.-C.",
+            "Traversée des Alpes et victoire de la Trébie"
+          ],
+          [
+            "217 av. J.-C.",
+            "Défaite romaine au lac Trasimène"
+          ],
+          [
+            "216 av. J.-C.",
+            "Victoire carthaginoise à Cannes"
+          ],
+          [
+            "202–201 av. J.-C.",
+            "Défaite de Zama puis paix"
+          ],
+          [
+            "195 av. J.-C.",
+            "Départ d’Hannibal en exil"
+          ],
+          [
+            "183–181 av. J.-C.",
+            "Les sources divergent sur l’année de sa mort"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Que s’est-il passé dans les Alpes ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’armée franchit le Rhône avant les montagnes. Polybe y mentionne 37 éléphants, mais les effectifs antiques ne sont pas des statistiques vérifiées au sens moderne. Le col et la succession précise des camps restent inconnus. Neige, descentes difficiles, attaques de groupes locaux et problèmes de ravitaillement occupent une place importante dans le récit. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+      },
+      {
+        "type": "subheading",
+        "text": "Sources, modèles d’itinéraires et légende des éléphants"
+      },
+      {
+        "type": "paragraph",
+        "text": "Polybe écrit après l’expédition ; les auteurs ultérieurs accentuent d’autres aspects. Les chercheurs confrontent ces récits au relief et aux besoins logistiques. Un modèle énergétique publié en 2026 favorise le col de la Traversette parmi les parcours étudiés. Ce résultat dépend d’hypothèses et ne démontre pas qu’Hannibal l’a emprunté. Une carte convaincante ne constitue pas une identification archéologique. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [Source · doi.org](https://doi.org/10.1073/pnas.2612764123)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les éléphants ont marqué les mémoires sans devoir faire oublier les hommes. L’armée rassemble des soldats africains, ibères et celtes ; la cavalerie numide joue un rôle majeur. Vivres, interprètes, guides et négociations conditionnent la survie des colonnes. Les textes conservés ne permettent pas d’authentifier les immenses éléphants portant des tours de certaines images modernes. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Des victoires qui ne terminent pas la guerre"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hannibal bat les Romains à la Trébie en 218 puis au lac Trasimène en 217. À Cannes, en 216, son centre recule tandis que les ailes et la cavalerie contribuent à encercler l’ennemi. Cette coordination devient un cas classique d’étude militaire. Les pertes données par les sources divergent et ne constituent pas un décompte moderne précis. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [Source · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les succès militaires ne suffisent pas à briser le système politique romain. Certains alliés italiens font défection, d’autres restent fidèles ; Rome lève encore des armées et combat sur plusieurs fronts. Hannibal ne prend jamais la ville. Le manque de renforts et les offensives romaines en Ibérie puis en Afrique pèsent sur sa position italienne. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [Source · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Zama, l’exil et la mémoire d’Hannibal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rappelé en Afrique, Hannibal affronte Scipion à Zama en 202. Les Numides de Massinissa combattent avec Rome, signe du changement des alliances. Sa défaite conduit à la paix de 201, qui limite fortement Carthage. La cité n’est pas détruite alors : sa destruction intervient en 146, pendant la troisième guerre punique. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [Source · whc.unesco.org](https://whc.unesco.org/en/list/37/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hannibal exerce ensuite des responsabilités civiles à Carthage avant son départ en 195. Il sert des souverains orientaux, dont Antiochos III, puis se réfugie en Bithynie. Népos transmet plusieurs datations de sa mort, entre 183 et 181. Même une vie aussi célèbre nous parvient à travers des traditions littéraires incomplètes et orientées. [Source · dcc.dickinson.edu](https://dcc.dickinson.edu/nepos-hannibal/chapter-1) [Source · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Son héritage dépasse la traversée spectaculaire. Hannibal associe mobilité, direction d’une coalition et adaptation tactique face à un adversaire résilient. Le replacer dans l’histoire de la Numidie et de Rome restitue un monde méditerranéen que l’image héroïque réduit souvent à un homme et quelques éléphants. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [Source · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+      },
+      {
+        "label": "Source · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html"
+      },
+      {
+        "label": "Source · dcc.dickinson.edu",
+        "url": "https://dcc.dickinson.edu/nepos-hannibal/chapter-1"
+      },
+      {
+        "label": "Source · tile.loc.gov",
+        "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/37/"
+      },
+      {
+        "label": "Source · doi.org",
+        "url": "https://doi.org/10.1073/pnas.2612764123"
+      }
+    ],
+    "faq": [
+      {
+        "question": "D’où venait Hannibal ?",
+        "answer": "De Carthage, cité d’Afrique du Nord proche de l’actuelle Tunis. Son monde punique et méditerranéen ne se confond pas avec les catégories nationales ou raciales modernes."
+      },
+      {
+        "question": "A-t-il vraiment traversé les Alpes avec des éléphants ?",
+        "answer": "Oui, les récits antiques les mentionnent. Polybe en compte 37 au passage du Rhône, sans que ce chiffre constitue un décompte indépendant des survivants de la traversée alpine."
+      },
+      {
+        "question": "Quel col a-t-il emprunté ?",
+        "answer": "La question reste débattue. Les études du terrain et les modèles logistiques comparent des itinéraires sans produire d’identification incontestable."
+      },
+      {
+        "question": "A-t-il détruit Rome ?",
+        "answer": "Non. Rome survit à ses victoires. Scipion le bat à Zama en 202 av. J.-C. Carthage n’est détruite qu’en 146 av. J.-C., lors d’une autre guerre."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/hans-zimmer-saudi-arabia-battle-of-yarmouk-project/",
     "path": "/ar/articles/hans-zimmer-saudi-arabia-battle-of-yarmouk-project/",
     "kind": "article",
@@ -272084,6 +272654,600 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/hittites-empire-hattusha-egypt-kadesh/",
+    "path": "/ar/articles/hittites-empire-hattusha-egypt-kadesh/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "الحثيون: الإمبراطورية الأناضولية التي نافست مصر القديمة",
+    "seoTitle": "الحثيون: حاتوشا وقادش وإرث الإمبراطورية",
+    "seoTitleAbsolute": true,
+    "description": "تاريخ الإمبراطورية الحثية وعاصمتها حاتوشا ومعركة قادش والعلاقات مع مصر، وما تقوله النصوص والآثار عن انهيارها في العصر البرونزي.",
+    "excerpt": "تاريخ الإمبراطورية الحثية وعاصمتها حاتوشا ومعركة قادش والعلاقات مع مصر، وما تقوله النصوص والآثار عن انهيارها في العصر البرونزي.",
+    "headlineHighlights": {
+      "red": "الحثيون",
+      "gold": "نافست مصر القديمة"
+    },
+    "keywords": [
+      "الحثيون",
+      "نافست مصر القديمة"
+    ],
+    "searchIntent": "تاريخ الإمبراطورية الحثية وعاصمتها حاتوشا ومعركة قادش والعلاقات مع مصر، وما تقوله النصوص والآثار عن انهيارها في العصر البرونزي.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/hittites-empire-hattusha-egypt-kadesh.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لحاكم حثي متخيل وعربات قرب بوابة أسود",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "حمت أسود حاتوشا الحجرية عاصمة تفاوضت يوما مع الفراعنة. خلال الألفية الثانية ق.م. بنى الحثيون دولة قوية بوسط الأناضول ومدوا نفوذهم إلى سوريا. وتكشف الألواح والمعابد والمدن المحصنة، وراء حروب العربات، مجتمعا متعدد اللغات ذا ثقافة كتابية وموقع مركزي في دبلوماسية العصر البرونزي. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/377/) [المصدر · isac.uchicago.edu](https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary)"
+      },
+      {
+        "type": "heading",
+        "text": "النشأة في أناضول متعددة اللغات"
+      },
+      {
+        "type": "paragraph",
+        "text": "تؤرخ بداية المملكة القديمة عادة بنحو 1650 ق.م. مع بقاء خلافات زمنية. ورث الحكام مدنا وطرق تجارة وتقاليد دينية أقدم، ولم يكن السكان كتلة ثقافية واحدة. وينبغي التمييز بين الحثية الهندوأوروبية والحاتية الأقدم المرتبطة بأرض حاتي. [المصدر · doi.org](https://doi.org/10.1038/s41586-022-05693-y) [المصدر · bpb-us-w2.wpmucdn.com](https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/3/2693/files/2020/07/07_Goedegebuure.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أصبحت حاتوشا قرب بوغازكاله الحالية مركز الحكم. وتكشف الآثار مدينة تطورت أحياؤها ومعالمها عبر الزمن، لا مخططا واحدا ثابتا لقرون. خدمت الأسوار والبوابات والخزانات والمعابد والقصور الدفاع والمياه والطقوس والإدارة. وتشمل حماية اليونسكو أيضا حرم يازيليكايا الصخري المجاور. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/377/) [المصدر · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_701]]",
+        "caption": "التاريخ الحثي: تسلسل تقريبي للعصر البرونزي",
+        "headings": [
+          "التاريخ",
+          "التحول"
+        ],
+        "rows": [
+          [
+            "نحو 1650 ق.م.",
+            "البداية التقليدية للمملكة القديمة"
+          ],
+          [
+            "القرن الرابع عشر ق.م.",
+            "شوبيلوليوما الأول يوسع النفوذ في سوريا"
+          ],
+          [
+            "نحو 1274 ق.م.",
+            "مواتالي الثاني يواجه رمسيس الثاني في قادش"
+          ],
+          [
+            "نحو 1259 ق.م.",
+            "معاهدة بين حاتوسيلي الثالث ورمسيس الثاني"
+          ],
+          [
+            "نحو 1200 ق.م.",
+            "تفكك السلطة الإمبراطورية المركزية"
+          ],
+          [
+            "نحو 1198–1196 ق.م.",
+            "فترة جفاف حددتها دراسة حلقات الأشجار"
+          ],
+          [
+            "العصر الحديدي",
+            "ممالك سورية أناضولية تحافظ على أجزاء من الإرث"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "ماذا تخبرنا الألواح؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تحفظ الأرشيفات المسمارية قوانين وتعليمات طقسية ورسائل ومعاهدات. وتجاور الحثية لغات أخرى، منها الأكدية المستخدمة دبلوماسيا. تسمح هذه المواد بدراسة المؤسسات بدلا من الاكتفاء بآثار تمجد الملوك. ومع ذلك يعكس الإعلان الملكي تفسير الحاكم المطلوب للأحداث لا تقريرا محايدا. [المصدر · isac.uchicago.edu](https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary) [المصدر · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265)"
+      },
+      {
+        "type": "heading",
+        "text": "إمبراطورية تتنافس على سوريا"
+      },
+      {
+        "type": "paragraph",
+        "text": "في عهد شوبيلوليوما الأول بالقرن الرابع عشر ق.م. توسع النفوذ الحثي في سوريا. جاور الحكم المباشر معاهدات تربط حكاما تابعين بالملك. وفرت العلاقات الجزية والجنود والطرق الاستراتيجية، لكنها ولدت تمردا ونزاعات خلافة أيضا. كانت الإمبراطورية شبكة سياسية تفاوضية إلى جانب القوة العسكرية. [المصدر · www.jstor.org](https://www.jstor.org/stable/jj.890651) [المصدر · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "واجه هذا التوسع طموح مصر. عند قادش بسوريا الحالية التقى مواتالي الثاني ورمسيس الثاني نحو 1274 ق.م. تمجد النقوش المصرية شجاعة الفرعون، لكن خطابها الانتصاري لا يثبت انتصارا مصريا حاسما. ولم تمنح المعركة مصر سيطرة دائمة على المنطقة المتنازع عليها. [المصدر · www.jstor.org](https://www.jstor.org/stable/jj.890651)"
+      },
+      {
+        "type": "subheading",
+        "text": "معاهدة سلام بعد المعركة بسنوات"
+      },
+      {
+        "type": "paragraph",
+        "text": "عقدت المعاهدة المصرية الحثية الشهيرة لاحقا بين حاتوسيلي الثالث ورمسيس الثاني، وتؤرخ عادة بنحو 1259 ق.م. أقرت السلام والتزامات متبادلة تشمل المساعدة وأحكاما بشأن الفارين. وهي من أقدم اتفاقيات السلام بين الدول المحفوظة جيدا، لا دليلا على اختراع الدبلوماسية أو إنهاء الحروب جميعا. [المصدر · www.jstor.org](https://www.jstor.org/stable/jj.890651)"
+      },
+      {
+        "type": "heading",
+        "text": "ما وراء الملوك والعربات"
+      },
+      {
+        "type": "paragraph",
+        "text": "غذت الزراعة المدن والجيوش، فكان التخزين والماء وطرق الهضبة الأناضولية شؤونا سياسية. واستوعبت الحياة الدينية تقاليد إقليمية متعددة، واحتاجت المعابد الأرض والعمل والمؤن. تكشف العاصمة كيف دعمت البنية المادية والسلطة الطقسية الحكم معا. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/377/) [المصدر · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265) [المصدر · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "القول إن الحثيين انتصروا بفضل احتكار الحديد مضلل. كانت إمبراطوريتهم من عالم العصر البرونزي. وجدت قطع حديدية نادرة وذات مكانة غالبا، بينما ظل البرونز أساسيا في التجهيز العسكري. ولا يجوز إسقاط انتشار الحديد اللاحق على الماضي لتفسير نجاحهم ببساطة. [المصدر · www.ancientportsantiques.com](https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/AnatoliaMetals-Tsumoto2011.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "الانهيار نحو 1200 ق.م.: ما الثابت؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تفككت السلطة المركزية نحو 1200 ق.م. ضمن اضطرابات شرق المتوسط. ربما تفاعلت الحروب وتعطل التبادل وعدم الاستقرار ونقص الغذاء. ولا تسند الآثار اختزال كل مبنى مهجور في غزو واحد متزامن، كما لا يعني سقوط الإمبراطورية اختفاء السكان جميعا. [المصدر · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265) [المصدر · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "حددت دراسة لخشب العرعر القديم نشرت عام 2023 ثلاث سنوات شديدة الجفاف نحو 1198–1196 ق.م. بهامش تأريخ يقارب ثلاث سنوات. يقدم ذلك دليلا على ضغط حاد قرب الانهيار، لا تفسيرا سببيا كاملا. ولا تمثل الأشجار المدروسة جميع أقاليم الإمبراطورية. [المصدر · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "انتهى الحكم الإمبراطوري، لكن جوانب من إرثه السياسي والفني استمرت في الممالك السورية الأناضولية بالعصر الحديدي. جعل التنقيب وقراءة المسمارية هذا التاريخ أوضح. والأجدى فهم الحثيين طرفا في عالم قديم مترابط، لا شعبا يذكر فقط لمنافسته مصر. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/377/) [المصدر · isac.uchicago.edu](https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary) [المصدر · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/377/"
+      },
+      {
+        "label": "المصدر · isac.uchicago.edu",
+        "url": "https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary"
+      },
+      {
+        "label": "المصدر · www.cambridge.org",
+        "url": "https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265"
+      },
+      {
+        "label": "المصدر · www.jstor.org",
+        "url": "https://www.jstor.org/stable/jj.890651"
+      },
+      {
+        "label": "المصدر · doi.org",
+        "url": "https://doi.org/10.1038/s41586-022-05693-y"
+      },
+      {
+        "label": "المصدر · www.ancientportsantiques.com",
+        "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/AnatoliaMetals-Tsumoto2011.pdf"
+      },
+      {
+        "label": "المصدر · bpb-us-w2.wpmucdn.com",
+        "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/3/2693/files/2020/07/07_Goedegebuure.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "أين كانت الإمبراطورية الحثية؟",
+        "answer": "كان قلبها في وسط الأناضول بتركيا الحالية. امتدت سيطرتها أو تأثيرها إلى شمال سوريا عبر الفتوحات والتحالفات وعلاقات التبعية المتغيرة."
+      },
+      {
+        "question": "هل الحثية والحاتية لغة واحدة؟",
+        "answer": "لا، الحثية لغة هندوأوروبية، بينما الحاتية لغة أخرى أقدم حفظت نصوص الطقوس الحثية بعض شواهدها."
+      },
+      {
+        "question": "هل معاهدة مصر أول معاهدة سلام؟",
+        "answer": "هي من أقدم اتفاقيات السلام بين الدول المحفوظة جيدا. وصفها بأول معاهدة من أي نوع يتجاهل تقاليد دبلوماسية أسبق."
+      },
+      {
+        "question": "هل دمر الجفاف الإمبراطورية وحده؟",
+        "answer": "لم يثبت سبب منفرد. تكشف حلقات الأشجار فترة جافة حادة قرب الانهيار، لكن العوامل السياسية والعسكرية والاقتصادية مهمة أيضا."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/hittites-empire-hattusha-egypt-kadesh/",
+    "path": "/es/articles/hittites-empire-hattusha-egypt-kadesh/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "Los hititas: el imperio de Anatolia que rivalizó con Egipto",
+    "seoTitle": "Los hititas: Hatusa, Qadesh y el legado de un imperio",
+    "seoTitleAbsolute": true,
+    "description": "Hatusa, la batalla de Qadesh, la diplomacia con Egipto y el final del Imperio hitita: historia y arqueología de una potencia de la Edad del Bronce.",
+    "excerpt": "Hatusa, la batalla de Qadesh, la diplomacia con Egipto y el final del Imperio hitita: historia y arqueología de una potencia de la Edad del Bronce.",
+    "headlineHighlights": {
+      "red": "hititas",
+      "gold": "rivalizó con Egipto"
+    },
+    "keywords": [
+      "hititas",
+      "rivalizó con Egipto"
+    ],
+    "searchIntent": "Hatusa, la batalla de Qadesh, la diplomacia con Egipto y el final del Imperio hitita: historia y arqueología de una potencia de la Edad del Bronce.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/hittites-empire-hattusha-egypt-kadesh.jpg",
+      "alt": "Ilustración histórica con IA de un rey hitita imaginado y carros ante una puerta con leones",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Los leones de piedra de Hatusa custodiaban una capital que negociaba con los faraones. Durante el segundo milenio a. C., los hititas construyeron un Estado poderoso en Anatolia central y extendieron su influencia a Siria. Tablillas, templos y ciudades fortificadas revelan una sociedad letrada y multilingüe, decisiva para la diplomacia de la Edad del Bronce. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/377/) [Fuente · isac.uchicago.edu](https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary)"
+      },
+      {
+        "type": "heading",
+        "text": "Orígenes en una Anatolia multilingüe"
+      },
+      {
+        "type": "paragraph",
+        "text": "El Reino Antiguo suele fecharse desde alrededor de 1650 a. C., aunque la cronología temprana se debate. Sus gobernantes heredaron ciudades, redes comerciales y tradiciones religiosas anteriores. La población no era culturalmente uniforme. El hitita, lengua indoeuropea, debe distinguirse del hático, más antiguo y asociado a la tierra de Hatti. [Fuente · doi.org](https://doi.org/10.1038/s41586-022-05693-y) [Fuente · bpb-us-w2.wpmucdn.com](https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/3/2693/files/2020/07/07_Goedegebuure.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hatusa, próxima a la actual Boğazkale, se convirtió en centro real. La arqueología muestra barrios y monumentos desarrollados a lo largo del tiempo, no un único plano inmutable. Murallas, puertas, depósitos de agua, templos y palacios atendían defensa, abastecimiento, ceremonias y administración. La UNESCO incluye también el santuario rupestre de Yazilikaya. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/377/) [Fuente · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_701]]",
+        "caption": "Historia hitita: cronología aproximada",
+        "headings": [
+          "Fecha",
+          "Hito"
+        ],
+        "rows": [
+          [
+            "Hacia 1650 a. C.",
+            "Inicio convencional del Reino Antiguo"
+          ],
+          [
+            "Siglo XIV a. C.",
+            "Suppiluliuma I amplía su influencia en Siria"
+          ],
+          [
+            "Hacia 1274 a. C.",
+            "Muwatalli II combate contra Ramsés II en Qadesh"
+          ],
+          [
+            "Hacia 1259 a. C.",
+            "Tratado entre Hattusili III y Ramsés II"
+          ],
+          [
+            "Hacia 1200 a. C.",
+            "Se desintegra la autoridad imperial central"
+          ],
+          [
+            "Hacia 1198–1196 a. C.",
+            "Sequía identificada mediante anillos de árboles"
+          ],
+          [
+            "Edad del Hierro",
+            "Reinos sirio-anatolios conservan parte del legado"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "Lo que cuentan las tablillas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los archivos cuneiformes conservan leyes, rituales, cartas y tratados. El hitita aparece junto a otras lenguas, como el acadio, utilizado en la diplomacia internacional. Permiten estudiar instituciones más allá de los monumentos que glorifican a los reyes. Aun así, una proclamación real expresa la interpretación deseada por el soberano, no un informe imparcial. [Fuente · isac.uchicago.edu](https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary) [Fuente · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265)"
+      },
+      {
+        "type": "heading",
+        "text": "Un imperio que competía por Siria"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bajo Suppiluliuma I, en el siglo XIV a. C., el poder hitita se extendió por Siria. El gobierno directo coexistía con tratados que vinculaban a gobernantes subordinados. Estos acuerdos aportaban tributo, soldados y acceso estratégico, pero también rebeliones y disputas sucesorias. El imperio era una red política negociada, además de un ejército. [Fuente · www.jstor.org](https://www.jstor.org/stable/jj.890651) [Fuente · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La expansión chocó con las ambiciones egipcias. En Qadesh, en la actual Siria, Muwatalli II se enfrentó a Ramsés II hacia 1274 a. C. Las inscripciones egipcias exaltan el valor del faraón, pero su tono triunfal no demuestra una victoria decisiva. La batalla no aseguró a Egipto el dominio duradero de la región disputada. [Fuente · www.jstor.org](https://www.jstor.org/stable/jj.890651)"
+      },
+      {
+        "type": "subheading",
+        "text": "Un tratado posterior a la batalla"
+      },
+      {
+        "type": "paragraph",
+        "text": "El célebre tratado se acordó después, entre Hattusili III y Ramsés II, normalmente hacia 1259 a. C. Establecía paz y obligaciones recíprocas, incluidas ayuda y disposiciones sobre fugitivos. Es uno de los acuerdos interestatales tempranos mejor conservados, no la invención de la diplomacia ni el final de todas las guerras. [Fuente · www.jstor.org](https://www.jstor.org/stable/jj.890651)"
+      },
+      {
+        "type": "heading",
+        "text": "Más allá de reyes y carros"
+      },
+      {
+        "type": "paragraph",
+        "text": "La agricultura alimentaba ciudades y ejércitos. El almacenamiento, el agua y las rutas de la meseta eran asuntos políticos. La religión reunía diversas tradiciones regionales; los templos necesitaban tierras, trabajo y suministros. La capital muestra cómo infraestructura y autoridad ritual sostenían conjuntamente el poder real. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/377/) [Fuente · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265) [Fuente · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La idea de que conquistaron gracias a un monopolio exclusivo del hierro resulta engañosa. Su imperio pertenecía a la Edad del Bronce. Existían objetos de hierro, pero eran escasos y a menudo prestigiosos; el bronce seguía siendo esencial para el equipo militar. La difusión posterior del hierro no explica por sí sola su éxito imperial. [Fuente · www.ancientportsantiques.com](https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/AnatoliaMetals-Tsumoto2011.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "El colapso hacia 1200 a. C.: ¿qué sabemos?"
+      },
+      {
+        "type": "paragraph",
+        "text": "La autoridad central se desintegró hacia 1200 a. C. en el contexto de las crisis del Mediterráneo oriental. Guerra, interrupción de intercambios, inestabilidad y escasez de alimentos pudieron combinarse. La arqueología no permite atribuir todos los abandonos a una invasión simultánea, ni confundir el colapso imperial con la desaparición de la población. [Fuente · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265) [Fuente · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un estudio de madera antigua de enebro publicado en 2023 identificó tres años excepcionalmente secos hacia 1198–1196 a. C., con una incertidumbre de datación de unos tres años. Documenta una presión severa próxima al colapso, no una explicación causal completa. Los árboles analizados tampoco representan cada región del imperio. [Fuente · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El imperio terminó, pero parte de su legado político y artístico continuó en los reinos sirio-anatolios de la Edad del Hierro. Las excavaciones y la lectura de tablillas hacen accesible esta historia. Los hititas pertenecieron a un mundo antiguo conectado, más allá de su rivalidad con Egipto. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/377/) [Fuente · isac.uchicago.edu](https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary) [Fuente · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/377/"
+      },
+      {
+        "label": "Fuente · isac.uchicago.edu",
+        "url": "https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary"
+      },
+      {
+        "label": "Fuente · www.cambridge.org",
+        "url": "https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265"
+      },
+      {
+        "label": "Fuente · www.jstor.org",
+        "url": "https://www.jstor.org/stable/jj.890651"
+      },
+      {
+        "label": "Fuente · doi.org",
+        "url": "https://doi.org/10.1038/s41586-022-05693-y"
+      },
+      {
+        "label": "Fuente · www.ancientportsantiques.com",
+        "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/AnatoliaMetals-Tsumoto2011.pdf"
+      },
+      {
+        "label": "Fuente · bpb-us-w2.wpmucdn.com",
+        "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/3/2693/files/2020/07/07_Goedegebuure.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Dónde estaba el Imperio hitita?",
+        "answer": "Su núcleo era Anatolia central, en la actual Turquía. En su apogeo dominó o influyó en el norte de Siria mediante conquistas, alianzas y vínculos de vasallaje cambiantes."
+      },
+      {
+        "question": "¿Eran iguales el hitita y el hático?",
+        "answer": "No. El hitita era indoeuropeo; el hático era una lengua diferente y más antigua, conservada en parte en textos rituales hititas."
+      },
+      {
+        "question": "¿Fue el tratado con Egipto el primero de la historia?",
+        "answer": "Es uno de los acuerdos de paz interestatales mejor conservados de época temprana. No fue el primer tratado de cualquier clase, pues existían tradiciones diplomáticas anteriores."
+      },
+      {
+        "question": "¿La sequía destruyó por sí sola el imperio?",
+        "answer": "No se ha establecido una causa única. Los anillos de árboles muestran un período muy seco próximo al colapso, junto a posibles presiones políticas, militares y económicas."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/hittites-empire-hattusha-egypt-kadesh/",
+    "path": "/fr/articles/hittites-empire-hattusha-egypt-kadesh/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "Les Hittites : l’empire anatolien qui rivalisait avec l’Égypte",
+    "seoTitle": "Les Hittites : Hattousa, Qadesh et l’héritage d’un empire",
+    "seoTitleAbsolute": true,
+    "description": "Hattousa, la bataille de Qadesh, les relations avec l’Égypte et la fin de l’empire hittite : ce que révèlent les textes et l’archéologie.",
+    "excerpt": "Hattousa, la bataille de Qadesh, les relations avec l’Égypte et la fin de l’empire hittite : ce que révèlent les textes et l’archéologie.",
+    "headlineHighlights": {
+      "red": "Hittites",
+      "gold": "rivalisait avec l’Égypte"
+    },
+    "keywords": [
+      "Hittites",
+      "rivalisait avec l’Égypte"
+    ],
+    "searchIntent": "Hattousa, la bataille de Qadesh, les relations avec l’Égypte et la fin de l’empire hittite : ce que révèlent les textes et l’archéologie.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/hittites-empire-hattusha-egypt-kadesh.jpg",
+      "alt": "Illustration historique par IA d’un roi hittite imaginé et de chars devant une porte aux lions",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Les lions de pierre d’Hattousa gardaient une capitale qui négociait avec les pharaons. Au IIe millénaire av. J.-C., les Hittites bâtissent un puissant État en Anatolie centrale et étendent leur influence en Syrie. Tablettes, temples et villes fortifiées révèlent une société lettrée et multilingue, au cœur de la diplomatie de l’âge du Bronze. [Source · whc.unesco.org](https://whc.unesco.org/en/list/377/) [Source · isac.uchicago.edu](https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary)"
+      },
+      {
+        "type": "heading",
+        "text": "Les origines dans une Anatolie multilingue"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’Ancien Royaume commence conventionnellement vers 1650 av. J.-C., malgré les débats de chronologie. Les souverains héritent de villes, de réseaux commerciaux et de traditions religieuses plus anciens. La population n’est pas culturellement uniforme. Le hittite, langue indo-européenne, se distingue du hatti, langue antérieure associée au pays de Hatti. [Source · doi.org](https://doi.org/10.1038/s41586-022-05693-y) [Source · bpb-us-w2.wpmucdn.com](https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/3/2693/files/2020/07/07_Goedegebuure.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hattousa, près de l’actuelle Boğazkale, devient le centre royal. L’archéologie montre des quartiers et des monuments évoluant dans le temps, plutôt qu’un plan unique immuable. Murailles, portes, réservoirs, temples et palais assurent défense, eau, cérémonies et administration. L’UNESCO inclut aussi le sanctuaire rupestre voisin de Yazılıkaya. [Source · whc.unesco.org](https://whc.unesco.org/en/list/377/) [Source · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_701]]",
+        "caption": "Repères hittites : une chronologie approximative",
+        "headings": [
+          "Date",
+          "Événement"
+        ],
+        "rows": [
+          [
+            "Vers 1650 av. J.-C.",
+            "Début conventionnel de l’Ancien Royaume"
+          ],
+          [
+            "XIVe siècle av. J.-C.",
+            "Suppiluliuma Ier étend son influence en Syrie"
+          ],
+          [
+            "Vers 1274 av. J.-C.",
+            "Muwatalli II affronte Ramsès II à Qadesh"
+          ],
+          [
+            "Vers 1259 av. J.-C.",
+            "Traité entre Hattousili III et Ramsès II"
+          ],
+          [
+            "Vers 1200 av. J.-C.",
+            "Dislocation du pouvoir impérial central"
+          ],
+          [
+            "Vers 1198–1196 av. J.-C.",
+            "Sécheresse identifiée par les cernes des arbres"
+          ],
+          [
+            "Âge du Fer",
+            "Des royaumes syro-anatoliens prolongent certains héritages"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "Ce que racontent les tablettes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les archives cunéiformes conservent lois, rituels, lettres et traités. Le hittite côtoie notamment l’akkadien, langue de diplomatie internationale. Les historiens peuvent ainsi étudier les institutions au-delà des monuments glorifiant les rois. Mais une proclamation royale expose la lecture souhaitée par le souverain, pas un compte rendu impartial. [Source · isac.uchicago.edu](https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary) [Source · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265)"
+      },
+      {
+        "type": "heading",
+        "text": "Un empire en concurrence pour la Syrie"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sous Suppiluliuma Ier, au XIVe siècle av. J.-C., la puissance hittite s’étend en Syrie. Le gouvernement direct se combine aux traités liant des souverains subordonnés au roi. Ces accords apportent tributs, soldats et accès stratégiques, mais créent aussi révoltes et conflits successoraux. L’empire est un réseau politique négocié autant qu’une armée. [Source · www.jstor.org](https://www.jstor.org/stable/jj.890651) [Source · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cette expansion rencontre les ambitions égyptiennes. À Qadesh, dans l’actuelle Syrie, Muwatalli II affronte Ramsès II vers 1274 av. J.-C. Les inscriptions égyptiennes exaltent la bravoure du pharaon, sans prouver pour autant une victoire décisive. La bataille ne donne pas à l’Égypte un contrôle durable de la région disputée. [Source · www.jstor.org](https://www.jstor.org/stable/jj.890651)"
+      },
+      {
+        "type": "subheading",
+        "text": "Un traité conclu bien après la bataille"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le célèbre traité égypto-hittite est conclu plus tard, entre Hattousili III et Ramsès II, généralement vers 1259 av. J.-C. Il établit la paix et des obligations réciproques, dont une assistance et des clauses sur les fugitifs. C’est l’un des plus anciens accords interétatiques bien conservés, sans constituer l’invention de la diplomatie ni la fin de toutes les guerres. [Source · www.jstor.org](https://www.jstor.org/stable/jj.890651)"
+      },
+      {
+        "type": "heading",
+        "text": "Au-delà des rois et des chars"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’agriculture nourrit villes et armées. Stockage, eau et routes du plateau anatolien sont donc des enjeux politiques. La religion rassemble plusieurs traditions régionales ; les temples mobilisent terres, travail et approvisionnements. La capitale montre comment infrastructures matérielles et autorité rituelle soutiennent ensemble le pouvoir royal. [Source · whc.unesco.org](https://whc.unesco.org/en/list/377/) [Source · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265) [Source · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’idée d’une conquête fondée sur un monopole exclusif du fer est trompeuse. L’empire appartient à l’âge du Bronze. Les objets en fer existent, mais restent rares et souvent prestigieux ; le bronze conserve un rôle militaire central. La diffusion ultérieure du fer ne suffit pas à expliquer rétrospectivement la puissance hittite. [Source · www.ancientportsantiques.com](https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/AnatoliaMetals-Tsumoto2011.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "L’effondrement vers 1200 : que sait-on ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le pouvoir central se disloque vers 1200 av. J.-C., au cours des bouleversements de la Méditerranée orientale. Guerres, échanges perturbés, instabilité et difficultés alimentaires ont pu se combiner. L’archéologie ne permet pas d’attribuer chaque abandon à une invasion simultanée, ni de confondre chute impériale et disparition de toute la population. [Source · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265) [Source · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une étude de genévriers anciens publiée en 2023 identifie trois années exceptionnellement sèches vers 1198–1196 av. J.-C., avec une incertitude d’environ trois ans. Elle documente une forte pression proche de l’effondrement, sans fournir une explication causale complète. Les arbres étudiés ne représentent pas non plus chaque région de l’empire. [Source · doi.org](https://doi.org/10.1038/s41586-022-05693-y)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’empire disparaît, mais certains héritages politiques et artistiques continuent dans les royaumes syro-anatoliens de l’âge du Fer. Fouilles et lecture des tablettes rendent cette histoire plus accessible. Les Hittites appartiennent à un monde ancien connecté, au-delà de leur seule rivalité avec l’Égypte. [Source · whc.unesco.org](https://whc.unesco.org/en/list/377/) [Source · isac.uchicago.edu](https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary) [Source · www.cambridge.org](https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/377/"
+      },
+      {
+        "label": "Source · isac.uchicago.edu",
+        "url": "https://isac.uchicago.edu/research-projects/chicago-hittite-dictionary"
+      },
+      {
+        "label": "Source · www.cambridge.org",
+        "url": "https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265"
+      },
+      {
+        "label": "Source · www.jstor.org",
+        "url": "https://www.jstor.org/stable/jj.890651"
+      },
+      {
+        "label": "Source · doi.org",
+        "url": "https://doi.org/10.1038/s41586-022-05693-y"
+      },
+      {
+        "label": "Source · www.ancientportsantiques.com",
+        "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/AnatoliaMetals-Tsumoto2011.pdf"
+      },
+      {
+        "label": "Source · bpb-us-w2.wpmucdn.com",
+        "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/3/2693/files/2020/07/07_Goedegebuure.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Où se trouvait l’empire hittite ?",
+        "answer": "Son cœur occupait l’Anatolie centrale, dans l’actuelle Turquie. Son influence atteignait le nord de la Syrie par des conquêtes, alliances et relations de vassalité changeantes."
+      },
+      {
+        "question": "Le hittite et le hatti étaient-ils la même langue ?",
+        "answer": "Non. Le hittite est indo-européen ; le hatti est une autre langue, plus ancienne, notamment conservée dans des textes rituels hittites."
+      },
+      {
+        "question": "Le traité avec l’Égypte est-il le premier de l’histoire ?",
+        "answer": "C’est l’un des plus anciens accords de paix interétatiques bien conservés. Le présenter comme le premier traité de toute nature efface des traditions diplomatiques antérieures."
+      },
+      {
+        "question": "La sécheresse a-t-elle seule détruit l’empire ?",
+        "answer": "Aucune cause unique n’est établie. Les cernes révèlent une période très sèche proche de l’effondrement, sans exclure les facteurs politiques, militaires et économiques."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/horse-history-human-civilization/",
     "path": "/ar/articles/horse-history-human-civilization/",
     "kind": "article",
@@ -299030,6 +300194,660 @@
       }
     ],
     "faq": []
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/invention-telescope-lippershey-galileo/",
+    "path": "/ar/articles/invention-telescope-lippershey-galileo/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "اختراع التلسكوب: كيف اكتشفت البشرية كونا جديدا",
+    "seoTitle": "من اخترع التلسكوب؟ ليبرشي وغاليليو وتاريخ الرصد",
+    "seoTitleAbsolute": true,
+    "description": "من طلب براءة ليبرشي المرفوض عام 1608 إلى اكتشافات غاليليو، كيف غيرت العدسات والمرايا والأدلة نظرتنا إلى الفضاء وحدود المعرفة.",
+    "excerpt": "من طلب براءة ليبرشي المرفوض عام 1608 إلى اكتشافات غاليليو، كيف غيرت العدسات والمرايا والأدلة نظرتنا إلى الفضاء وحدود المعرفة.",
+    "headlineHighlights": {
+      "red": "اختراع التلسكوب",
+      "gold": "كونا جديدا"
+    },
+    "keywords": [
+      "اختراع التلسكوب",
+      "كونا جديدا"
+    ],
+    "searchIntent": "من طلب براءة ليبرشي المرفوض عام 1608 إلى اكتشافات غاليليو، كيف غيرت العدسات والمرايا والأدلة نظرتنا إلى الفضاء وحدود المعرفة.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/invention-telescope-lippershey-galileo.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لفلكي متخيل يرصد القمر بتلسكوب",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "غير أنبوب صغير مزود بعدسات حدود الأدلة المرئية. ظهرت تضاريس على القمر ورفاق للمشتري، وانكشفت في درب التبانة نجوم أكثر مما تميز العين المجردة. بدأ تاريخ التلسكوب في عالم صانعي النظارات والبصريات العملية قبل أن يصبح أداة غيرت علم الفلك. [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [المصدر · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "heading",
+        "text": "طلب براءة ليبرشي عام 1608"
+      },
+      {
+        "type": "paragraph",
+        "text": "في 2 أكتوبر 1608 عرض هانس ليبرشي، ويكتب اسمه أيضا ليبرهي، على الحكومة الهولندية جهازا يقرب الأجسام البعيدة. تسجل الوثيقة الباقية طلب براءة حصرية، وقد رفض الطلب رغم حصوله على تعويض. لذلك لا يصح القول إنه حصل على براءة التلسكوب عام 1608. [المصدر · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409)"
+      },
+      {
+        "type": "paragraph",
+        "text": "كان ليبرشي صانع نظارات في ميدلبورخ. يمثل طلبه معلما وثائقيا ثابتا، لكن الأسبقية في الوثيقة لا تثبت الاختراع المنفرد. تعقد المطالبات المتنافسة وانتشار التصميم السريع قصة المخترع الواحد. والأدق فصل أقدم طلب مثبت عن التطور الأوسع للعدسات والحرفة البصرية. [المصدر · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_704]]",
+        "caption": "التلسكوب: الاختراع والتحسين والاكتشاف",
+        "headings": [
+          "التاريخ",
+          "التحول"
+        ],
+        "rows": [
+          [
+            "2 أكتوبر 1608",
+            "طلب براءة موثق لهانس ليبرشي"
+          ],
+          [
+            "1608",
+            "رفض طلب البراءة الحصرية"
+          ],
+          [
+            "1609",
+            "غاليليو يبني أجهزته ويحسنها"
+          ],
+          [
+            "1609",
+            "توماس هاريوت يرسم القمر بالرصد التلسكوبي"
+          ],
+          [
+            "يناير 1610",
+            "غاليليو يحدد أربعة أقمار تدور حول المشتري"
+          ],
+          [
+            "مارس 1610",
+            "نشر اكتشافات مبكرة في الرسالة النجمية"
+          ],
+          [
+            "لاحقا في 1610",
+            "غاليليو يرصد أطوار الزهرة"
+          ],
+          [
+            "1668",
+            "نيوتن يبني أول تلسكوب عاكس له"
+          ],
+          [
+            "1671",
+            "نموذج نيوتن الثاني المحفوظ لدى الجمعية الملكية"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي غيره غاليليو عام 1609؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "علم غاليليو بالجهاز عام 1609 أثناء عمله في جمهورية البندقية. فهم مبدأه وصنع نسخه وحسن أداءها باختيار العدسات وصقلها. وبحلول مطلع 1610 استخدم جهازا بتكبير يقارب عشرين مرة. جمع إنجازه الحرفة والرصد المتكرر والحجاج بشأن معنى الصور الجديدة. [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [المصدر · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "subheading",
+        "text": "كيف عمل التلسكوب المبكر؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "جمع التصميم الغاليلي عدسة شيئية محدبة وعينية مقعرة. كبر الزاوية الظاهرية للجسم البعيد وأعطى صورة معتدلة، لكن مجال الرؤية كان ضيقا والصورة غير مثالية. حدت عيوب العدسات والحواف اللونية من الرصد. وتذكر الأجهزة المحفوظة بمتحف غاليليو بأن المشاهد القديمة لم تكن بصفاء الصور الحديثة. [المصدر · catalogue.museogalileo.it](https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html) [المصدر · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ليس التكبير سوى جانب من الأداء. يؤثر قطر الفتحة الجامعة للضوء في كمية الضوء والقدرة على فصل التفاصيل الزاوية عند طول موجي معين. تكبير صورة ضبابية لا يعيد معلومات لم يلتقطها الجهاز. وتفرض جودة البصريات واضطرابات الجو حدودا إضافية. [المصدر · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [المصدر · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+      },
+      {
+        "type": "heading",
+        "text": "اكتشافات تحدت صورة السماء"
+      },
+      {
+        "type": "paragraph",
+        "text": "لم يكن غاليليو أول من وجه تلسكوبا إلى السماء. تعود رسومات توماس هاريوت للقمر إلى 1609. جاء تأثير غاليليو الخاص من الرصد الذي طوره وفسره ونشره. ولا يتطلب إنصافه محو راصدين آخرين أو الخلط بين الشهرة الفلكية واختراع الجهاز. [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [المصدر · galileo.library.rice.edu](https://galileo.library.rice.edu/sci/harriot_moon.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "في يناير 1610 تابع غاليليو نقاطا مضيئة قرب المشتري خلال ليال متعاقبة وحدد أربعة أقمار تدور حوله. أظهر ذلك أن الأجرام لا تدور كلها حول الأرض، لكنه لم يحسم وحده جميع النماذج الكونية المتنافسة. كانت مقارنة المواضع بصبر أهم من نظرة مدهشة واحدة. [المصدر · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "عرضت الرسالة النجمية المنشورة في مارس 1610 أقمار المشتري وسطح القمر غير المستوي ونجوما لم تكن ترى من قبل. تحدت تضاريس القمر فكرة الكرة السماوية الملساء تماما. وكشف تمييز نجوم درب التبانة حدود المعرفة القائمة على العين المجردة. [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [المصدر · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "subheading",
+        "text": "أهمية الزهرة وحدود البرهان"
+      },
+      {
+        "type": "paragraph",
+        "text": "رصد غاليليو أطوار الزهرة لاحقا عام 1610 بعد صدور الرسالة النجمية. ناقض تسلسلها الكامل الترتيب البطلمي التقليدي، لكنه وافق أيضا نظام تيخو براهي حيث تدور الكواكب حول الشمس التي تدور بدورها حول أرض ساكنة. غير الرصد النقاش بقوة دون أن يثبت وحده حركة الأرض. [المصدر · catalogue.museogalileo.it](https://catalogue.museogalileo.it/indepth/PhasesVenus.html)"
+      },
+      {
+        "type": "heading",
+        "text": "من العدسات إلى المرايا والضوء غير المرئي"
+      },
+      {
+        "type": "paragraph",
+        "text": "بنى إسحاق نيوتن تلسكوبا عاكسا عام 1668 يجمع الضوء بمرآة. تجنب الانعكاس فصل الألوان الذي تنتجه العدسة الشيئية البسيطة، مع تحديات خاصة بصنع المرايا. والجهاز المحفوظ لدى الجمعية الملكية نموذجه الثاني المصنوع عام 1671، لا جهاز 1668 الأصلي. [المصدر · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462) [المصدر · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تطورت الأجهزة إلى منظومات بصريات دقيقة وحوامل مستقرة وكواشف أكثر حساسية. تجمع المراصد الحديثة موجات الراديو والأشعة تحت الحمراء ونطاقات أخرى إلى جانب الضوء المرئي. تتجنب الأجهزة الفضائية تأثير الجو في أطوالها الموجية، بينما تستوعب المراصد الأرضية آلات كبيرة جدا. ولكل تصميم أسئلته العلمية. [المصدر · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [المصدر · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+      },
+      {
+        "type": "paragraph",
+        "text": "كان التغير منهجيا وتقنيا معا: تكشف الأدوات ظواهر لا تراها العين، لكن الصور تحتاج الاختبار والتفسير. ينتمي الاختراع إلى سلسلة من الحرفة والرصد والنقد. طلب ليبرشي وتحسينات غاليليو والتصاميم العاكسة اللاحقة مراحل مختلفة، لا ادعاءات متبادلة لاكتشاف واحد. [المصدر · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [المصدر · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · brunelleschi.imss.fi.it",
+        "url": "https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409"
+      },
+      {
+        "label": "المصدر · www.sites.hps.cam.ac.uk",
+        "url": "https://www.sites.hps.cam.ac.uk/starry/galtele.html"
+      },
+      {
+        "label": "المصدر · catalogue.museogalileo.it",
+        "url": "https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html"
+      },
+      {
+        "label": "المصدر · galileo.library.rice.edu",
+        "url": "https://galileo.library.rice.edu/sci/harriot_moon.html"
+      },
+      {
+        "label": "المصدر · www.nasa.gov",
+        "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/"
+      },
+      {
+        "label": "المصدر · catalogue.museogalileo.it",
+        "url": "https://catalogue.museogalileo.it/indepth/PhasesVenus.html"
+      },
+      {
+        "label": "المصدر · pictures.royalsociety.org",
+        "url": "https://pictures.royalsociety.org/image-rs-8462"
+      },
+      {
+        "label": "المصدر · science.nasa.gov",
+        "url": "https://science.nasa.gov/universe/telescopes-101/"
+      },
+      {
+        "label": "المصدر · supernova.eso.org",
+        "url": "https://supernova.eso.org/exhibition/0803/?lang=en"
+      }
+    ],
+    "faq": [
+      {
+        "question": "من اخترع التلسكوب؟",
+        "answer": "يرتبط هانس ليبرشي بأقدم طلب براءة موثق بتاريخ 2 أكتوبر 1608. لا يثبت ذلك أنه المخترع الوحيد، وقد رفض طلب البراءة."
+      },
+      {
+        "question": "هل اخترعه غاليليو؟",
+        "answer": "لا، علم بوجود الجهاز عام 1609 وبنى نسخا خاصة وحسنها، ثم استخدمها في رصد فلكي ونشر علمي بالغ التأثير."
+      },
+      {
+        "question": "هل كان أول من رصد السماء بالتلسكوب؟",
+        "answer": "لا، تعود رسومات توماس هاريوت التلسكوبية للقمر إلى 1609. تكمن أهمية غاليليو في الرصد والتفسير والنشر، لا في أسبقية مطلقة غير متنازع عليها."
+      },
+      {
+        "question": "لماذا تكشف الأجهزة الأكبر تفاصيل أكثر؟",
+        "answer": "تجمع الفتحة الأكبر ضوءا أكثر وتتيح تمييز تفاصيل زاوية أدق عند طول موجي معين. وتؤثر جودة البصريات والجو والكواشف أيضا، فالتكبير وحده لا يخلق تفاصيل مفقودة."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/invention-telescope-lippershey-galileo/",
+    "path": "/es/articles/invention-telescope-lippershey-galileo/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "La invención del telescopio: cómo descubrimos un nuevo universo",
+    "seoTitle": "¿Quién inventó el telescopio? Lippershey y Galileo",
+    "seoTitleAbsolute": true,
+    "description": "De la patente solicitada por Lippershey en 1608 a los hallazgos de Galileo: lentes, espejos y observaciones que transformaron la astronomía.",
+    "excerpt": "De la patente solicitada por Lippershey en 1608 a los hallazgos de Galileo: lentes, espejos y observaciones que transformaron la astronomía.",
+    "headlineHighlights": {
+      "red": "invención del telescopio",
+      "gold": "nuevo universo"
+    },
+    "keywords": [
+      "invención del telescopio",
+      "nuevo universo"
+    ],
+    "searchIntent": "De la patente solicitada por Lippershey en 1608 a los hallazgos de Galileo: lentes, espejos y observaciones que transformaron la astronomía.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/invention-telescope-lippershey-galileo.jpg",
+      "alt": "Ilustración histórica con IA de un astrónomo imaginado que observa la Luna con un telescopio",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Un pequeño tubo con lentes cambió lo que podía servir como prueba visible. Aparecieron relieves en la Luna, compañeros de Júpiter y muchas más estrellas en la Vía Láctea. La historia del telescopio comenzó entre fabricantes de anteojos y especialistas en óptica práctica antes de transformar la astronomía. [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Fuente · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "heading",
+        "text": "La solicitud de patente de Lippershey en 1608"
+      },
+      {
+        "type": "paragraph",
+        "text": "El 2 de octubre de 1608, Hans Lippershey, también escrito Lipperhey, ofreció al gobierno neerlandés un instrumento que acercaba objetos lejanos. El documento conservado registra una solicitud de patente exclusiva. Fue rechazada, aunque recibió compensación. Afirmar que «patentó el telescopio» en 1608 tergiversa el registro. [Fuente · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lippershey fabricaba anteojos en Middelburg. Su solicitud es un hito documental firme, pero no demuestra una invención en solitario. Las reclamaciones rivales y la rápida difusión del diseño complican la historia de un único inventor. Conviene distinguir esa solicitud temprana del desarrollo más amplio de lentes y conocimientos ópticos. [Fuente · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_704]]",
+        "caption": "El telescopio: invención, mejoras y descubrimientos",
+        "headings": [
+          "Fecha",
+          "Hito"
+        ],
+        "rows": [
+          [
+            "2 de octubre de 1608",
+            "Solicitud documentada de patente de Hans Lippershey"
+          ],
+          [
+            "1608",
+            "Se rechaza la patente exclusiva solicitada"
+          ],
+          [
+            "1609",
+            "Galileo construye y mejora sus instrumentos"
+          ],
+          [
+            "1609",
+            "Thomas Harriot dibuja la Luna con observaciones telescópicas"
+          ],
+          [
+            "Enero de 1610",
+            "Galileo identifica cuatro satélites de Júpiter"
+          ],
+          [
+            "Marzo de 1610",
+            "Publicación de Sidereus Nuncius"
+          ],
+          [
+            "Más tarde en 1610",
+            "Galileo observa las fases de Venus"
+          ],
+          [
+            "1668",
+            "Newton construye su primer telescopio reflector"
+          ],
+          [
+            "1671",
+            "Segundo modelo de Newton conservado por la Royal Society"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Qué cambió Galileo en 1609"
+      },
+      {
+        "type": "paragraph",
+        "text": "Galileo conoció el instrumento en 1609 mientras trabajaba en la República de Venecia. Comprendió su principio, construyó versiones propias y mejoró las lentes. A comienzos de 1610 utilizaba un instrumento de unos veinte aumentos. Su aportación combinó fabricación, observación repetida e interpretación de las nuevas imágenes. [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Fuente · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Cómo funcionaba un telescopio temprano"
+      },
+      {
+        "type": "paragraph",
+        "text": "El diseño galileano combinaba un objetivo convexo con un ocular cóncavo. Ampliaba el ángulo aparente de los objetos y ofrecía una imagen derecha, pero el campo era estrecho y la calidad imperfecta. Los defectos de las lentes y las franjas de color limitaban la visión. Los instrumentos del Museo Galileo recuerdan que las imágenes distaban de la nitidez moderna. [Fuente · catalogue.museogalileo.it](https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html) [Fuente · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El aumento no resume el rendimiento. El diámetro de la apertura influye en la luz recogida y en la separación de detalles angulares a una longitud de onda dada. Ampliar una imagen borrosa no recupera información ausente. La calidad óptica y las perturbaciones atmosféricas también imponen límites. [Fuente · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [Fuente · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+      },
+      {
+        "type": "heading",
+        "text": "Descubrimientos que transformaron el cielo conocido"
+      },
+      {
+        "type": "paragraph",
+        "text": "Galileo no fue el primero en dirigir un telescopio al cielo. Se conservan dibujos lunares de Thomas Harriot de 1609. Su influencia especial procedió de las observaciones que desarrolló, interpretó y publicó. Reconocerlo no exige borrar a otros observadores ni confundir fama astronómica con invención del instrumento. [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Fuente · galileo.library.rice.edu](https://galileo.library.rice.edu/sci/harriot_moon.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En enero de 1610, Galileo siguió puntos luminosos cerca de Júpiter durante varias noches y reconoció cuatro satélites. No todos los cuerpos celestes giraban alrededor de la Tierra. La observación no resolvía por sí sola todos los modelos cosmológicos rivales. Comparar pacientemente las posiciones importó más que una mirada espectacular. [Fuente · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sidereus Nuncius, publicado en marzo de 1610, describió los satélites de Júpiter, la superficie irregular de la Luna y numerosas estrellas antes invisibles. Los relieves lunares cuestionaban una esfera celeste perfectamente lisa. Resolver la Vía Láctea en multitud de estrellas mostraba las limitaciones de la visión sin instrumentos. [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Fuente · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Venus y los límites de la prueba"
+      },
+      {
+        "type": "paragraph",
+        "text": "Galileo observó las fases de Venus más tarde en 1610, después de Sidereus Nuncius. Su secuencia completa contradecía el esquema ptolemaico tradicional, pero también encajaba en el sistema de Tycho Brahe: los planetas giraban alrededor del Sol y este alrededor de una Tierra inmóvil. Transformó el debate sin demostrar por sí sola el movimiento terrestre. [Fuente · catalogue.museogalileo.it](https://catalogue.museogalileo.it/indepth/PhasesVenus.html)"
+      },
+      {
+        "type": "heading",
+        "text": "De las lentes a los espejos y la luz invisible"
+      },
+      {
+        "type": "paragraph",
+        "text": "Isaac Newton construyó un telescopio reflector en 1668, con un espejo para recoger luz. La reflexión evitaba la separación de colores de un objetivo simple, aunque planteaba otros problemas de fabricación. El instrumento conservado por la Royal Society es su segundo modelo de 1671, no el original de 1668. [Fuente · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462) [Fuente · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los telescopios evolucionaron hacia sistemas de óptica precisa, monturas estables y detectores sensibles. Los observatorios recogen ondas de radio, infrarrojo y otras radiaciones, además de luz visible. En el espacio evitan interferencias atmosféricas; en tierra pueden albergar instrumentos muy grandes. Cada diseño responde a preguntas científicas distintas. [Fuente · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [Fuente · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El cambio fue metodológico y técnico: los instrumentos revelaban fenómenos invisibles al ojo, pero sus imágenes exigían comprobación e interpretación. La invención pertenece a una cadena de oficio, observación y crítica. La solicitud de Lippershey, las mejoras de Galileo y los reflectores posteriores son etapas distintas, no reclamaciones intercambiables de un único descubrimiento. [Fuente · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Fuente · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · brunelleschi.imss.fi.it",
+        "url": "https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409"
+      },
+      {
+        "label": "Fuente · www.sites.hps.cam.ac.uk",
+        "url": "https://www.sites.hps.cam.ac.uk/starry/galtele.html"
+      },
+      {
+        "label": "Fuente · catalogue.museogalileo.it",
+        "url": "https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html"
+      },
+      {
+        "label": "Fuente · galileo.library.rice.edu",
+        "url": "https://galileo.library.rice.edu/sci/harriot_moon.html"
+      },
+      {
+        "label": "Fuente · www.nasa.gov",
+        "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/"
+      },
+      {
+        "label": "Fuente · catalogue.museogalileo.it",
+        "url": "https://catalogue.museogalileo.it/indepth/PhasesVenus.html"
+      },
+      {
+        "label": "Fuente · pictures.royalsociety.org",
+        "url": "https://pictures.royalsociety.org/image-rs-8462"
+      },
+      {
+        "label": "Fuente · science.nasa.gov",
+        "url": "https://science.nasa.gov/universe/telescopes-101/"
+      },
+      {
+        "label": "Fuente · supernova.eso.org",
+        "url": "https://supernova.eso.org/exhibition/0803/?lang=en"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Quién inventó el telescopio?",
+        "answer": "Hans Lippershey está asociado a la primera solicitud de patente documentada, del 2 de octubre de 1608. No demuestra que fuera el único inventor; la patente solicitada fue rechazada."
+      },
+      {
+        "question": "¿Lo inventó Galileo?",
+        "answer": "No. Conoció la existencia del instrumento en 1609, construyó y mejoró sus propias versiones y publicó observaciones astronómicas decisivas."
+      },
+      {
+        "question": "¿Fue el primero en observar el cielo con telescopio?",
+        "answer": "No. Se conservan dibujos telescópicos de la Luna realizados por Thomas Harriot en 1609. Galileo destacó por sus observaciones, interpretación y publicación, no por una prioridad absoluta indiscutida."
+      },
+      {
+        "question": "¿Por qué un telescopio grande revela más?",
+        "answer": "Una apertura mayor recoge más luz y puede distinguir detalles angulares más finos a una longitud de onda determinada. También importan óptica, atmósfera y detectores; aumentar la imagen no crea detalles ausentes."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/invention-telescope-lippershey-galileo/",
+    "path": "/fr/articles/invention-telescope-lippershey-galileo/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "L’invention du télescope : comment l’humanité découvrit un nouvel univers",
+    "seoTitle": "Qui a inventé le télescope ? Lippershey et Galilée",
+    "seoTitleAbsolute": true,
+    "description": "De la demande de brevet de Lippershey en 1608 aux découvertes de Galilée : lentilles, miroirs et observations qui ont transformé l’astronomie.",
+    "excerpt": "De la demande de brevet de Lippershey en 1608 aux découvertes de Galilée : lentilles, miroirs et observations qui ont transformé l’astronomie.",
+    "headlineHighlights": {
+      "red": "invention du télescope",
+      "gold": "nouvel univers"
+    },
+    "keywords": [
+      "invention du télescope",
+      "nouvel univers"
+    ],
+    "searchIntent": "De la demande de brevet de Lippershey en 1608 aux découvertes de Galilée : lentilles, miroirs et observations qui ont transformé l’astronomie.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/invention-telescope-lippershey-galileo.jpg",
+      "alt": "Illustration historique par IA d’un astronome imaginé observant la Lune avec une lunette",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Un tube muni de lentilles transforme ce qui peut devenir une preuve visible. Des reliefs apparaissent sur la Lune, Jupiter possède des compagnons et la Voie lactée révèle bien plus d’étoiles qu’à l’œil nu. L’histoire commence chez les fabricants de lunettes et dans l’optique pratique, avant de bouleverser l’astronomie. [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Source · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "heading",
+        "text": "La demande de brevet de Lippershey en 1608"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le 2 octobre 1608, Hans Lippershey, également écrit Lipperhey, présente au gouvernement des Provinces-Unies un instrument rapprochant les objets lointains. Le document conservé enregistre une demande de brevet exclusif. Elle est rejetée, malgré une compensation financière. Dire qu’il « breveta le télescope » en 1608 déforme donc la source. [Source · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lippershey fabrique des lunettes à Middelbourg. Sa demande constitue un repère documentaire solide, sans prouver une invention solitaire. Les revendications concurrentes et la circulation rapide du dispositif compliquent le récit d’un inventeur unique. Il faut distinguer cette première demande attestée du développement plus large des lentilles et des savoir-faire optiques. [Source · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_704]]",
+        "caption": "Le télescope : invention, perfectionnement et découvertes",
+        "headings": [
+          "Date",
+          "Événement"
+        ],
+        "rows": [
+          [
+            "2 octobre 1608",
+            "Demande de brevet documentée de Hans Lippershey"
+          ],
+          [
+            "1608",
+            "Le brevet exclusif demandé est refusé"
+          ],
+          [
+            "1609",
+            "Galilée construit et améliore ses instruments"
+          ],
+          [
+            "1609",
+            "Thomas Harriot dessine la Lune à la lunette"
+          ],
+          [
+            "Janvier 1610",
+            "Galilée identifie quatre satellites de Jupiter"
+          ],
+          [
+            "Mars 1610",
+            "Publication du Sidereus Nuncius"
+          ],
+          [
+            "Plus tard en 1610",
+            "Observation des phases de Vénus par Galilée"
+          ],
+          [
+            "1668",
+            "Newton construit son premier télescope réflecteur"
+          ],
+          [
+            "1671",
+            "Second modèle de Newton conservé par la Royal Society"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ce que Galilée améliore en 1609"
+      },
+      {
+        "type": "paragraph",
+        "text": "Galilée apprend l’existence de l’instrument en 1609, alors qu’il travaille dans la République de Venise. Il en comprend le principe, construit ses versions et améliore les lentilles. Au début de 1610, il utilise une lunette grossissant environ vingt fois. Son apport associe fabrication, observations répétées et interprétation des images nouvelles. [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Source · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Comment fonctionnait une lunette ancienne"
+      },
+      {
+        "type": "paragraph",
+        "text": "La lunette galiléenne associe un objectif convexe à un oculaire concave. Elle agrandit l’angle apparent d’un objet lointain et donne une image droite, mais son champ est étroit et sa qualité imparfaite. Défauts des lentilles et franges colorées limitent la vision. Les instruments conservés au Museo Galileo rappellent combien celle-ci différait des images modernes. [Source · catalogue.museogalileo.it](https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html) [Source · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le grossissement ne résume pas les performances. Le diamètre de l’ouverture collectrice influe sur la lumière recueillie et la séparation des détails à longueur d’onde donnée. Agrandir une image floue ne restitue pas une information absente. La qualité optique et les perturbations atmosphériques imposent aussi des limites. [Source · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [Source · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+      },
+      {
+        "type": "heading",
+        "text": "Des découvertes qui transforment le ciel connu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Galilée n’est pas le premier à tourner une lunette vers le ciel. Des dessins lunaires de Thomas Harriot datent de 1609. Son influence particulière vient des observations qu’il développe, interprète et publie. Reconnaître cet apport ne demande ni d’effacer les autres observateurs ni de confondre célébrité astronomique et invention de l’instrument. [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Source · galileo.library.rice.edu](https://galileo.library.rice.edu/sci/harriot_moon.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En janvier 1610, Galilée suit plusieurs nuits des points lumineux près de Jupiter et reconnaît quatre satellites. Tous les corps célestes ne tournent donc pas autour de la Terre. Cette observation ne tranche pourtant pas, à elle seule, entre tous les modèles du cosmos. La comparaison patiente des positions importe davantage qu’un regard spectaculaire. [Source · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le Sidereus Nuncius, publié en mars 1610, présente les satellites de Jupiter, les irrégularités de la Lune et de nombreuses étoiles invisibles à l’œil nu. Les reliefs lunaires contestent l’idée d’une sphère céleste parfaitement lisse. Les étoiles de la Voie lactée révèlent aussi les limites de la vision sans instrument. [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Source · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Vénus : la portée exacte de la preuve"
+      },
+      {
+        "type": "paragraph",
+        "text": "Galilée observe les phases de Vénus plus tard en 1610, après la publication du Sidereus Nuncius. Leur succession contredit l’agencement ptoléméen traditionnel, mais convient aussi au système de Tycho Brahe : les planètes tournent autour du Soleil, qui tourne autour d’une Terre immobile. L’observation transforme le débat sans prouver seule le mouvement terrestre. [Source · catalogue.museogalileo.it](https://catalogue.museogalileo.it/indepth/PhasesVenus.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Des lentilles aux miroirs et aux lumières invisibles"
+      },
+      {
+        "type": "paragraph",
+        "text": "Isaac Newton construit en 1668 un télescope réflecteur, recueillant la lumière avec un miroir. La réflexion évite la dispersion des couleurs d’un objectif simple, malgré ses propres difficultés de fabrication. L’instrument conservé par la Royal Society est son second modèle de 1671, pas celui de 1668. [Source · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462) [Source · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les instruments deviennent ensuite des systèmes d’optique précise, de montures stables et de détecteurs sensibles. Les observatoires recueillent ondes radio, infrarouge et d’autres rayonnements, en plus du visible. Dans l’espace, ils évitent les effets atmosphériques aux longueurs d’onde observées ; au sol, ils peuvent accueillir de très grands instruments. Les conceptions répondent à des questions différentes. [Source · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [Source · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le changement est aussi méthodologique : un instrument révèle l’invisible à l’œil nu, sans dispenser de vérifier et d’interpréter ses images. L’invention appartient à une chaîne de savoir-faire, d’observations et de critiques. Demande de Lippershey, améliorations de Galilée et réflecteurs ultérieurs constituent des étapes distinctes, pas des revendications interchangeables. [Source · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Source · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · brunelleschi.imss.fi.it",
+        "url": "https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409"
+      },
+      {
+        "label": "Source · www.sites.hps.cam.ac.uk",
+        "url": "https://www.sites.hps.cam.ac.uk/starry/galtele.html"
+      },
+      {
+        "label": "Source · catalogue.museogalileo.it",
+        "url": "https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html"
+      },
+      {
+        "label": "Source · galileo.library.rice.edu",
+        "url": "https://galileo.library.rice.edu/sci/harriot_moon.html"
+      },
+      {
+        "label": "Source · www.nasa.gov",
+        "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/"
+      },
+      {
+        "label": "Source · catalogue.museogalileo.it",
+        "url": "https://catalogue.museogalileo.it/indepth/PhasesVenus.html"
+      },
+      {
+        "label": "Source · pictures.royalsociety.org",
+        "url": "https://pictures.royalsociety.org/image-rs-8462"
+      },
+      {
+        "label": "Source · science.nasa.gov",
+        "url": "https://science.nasa.gov/universe/telescopes-101/"
+      },
+      {
+        "label": "Source · supernova.eso.org",
+        "url": "https://supernova.eso.org/exhibition/0803/?lang=en"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Qui a inventé le télescope ?",
+        "answer": "Hans Lippershey est associé à la première demande de brevet documentée, le 2 octobre 1608. Cela ne prouve pas qu’il en soit l’unique inventeur ; le brevet demandé est refusé."
+      },
+      {
+        "question": "Galilée l’a-t-il inventé ?",
+        "answer": "Non. Il apprend l’existence de l’instrument en 1609, construit et améliore ses propres lunettes, puis publie des observations astronomiques majeures."
+      },
+      {
+        "question": "Est-il le premier à observer le ciel avec une lunette ?",
+        "answer": "Non. Des dessins lunaires de Thomas Harriot datent de 1609. L’importance de Galilée tient à ses observations, interprétations et publications, pas à une priorité absolue incontestée."
+      },
+      {
+        "question": "Pourquoi un grand télescope révèle-t-il davantage ?",
+        "answer": "Une grande ouverture recueille plus de lumière et peut distinguer des détails angulaires plus fins à longueur d’onde donnée. Optique, atmosphère et détecteurs comptent aussi ; grossir ne crée pas les détails absents."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",
@@ -504806,6 +506624,612 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/sasanian-empire-persia-before-islam/",
+    "path": "/ar/articles/sasanian-empire-persia-before-islam/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "الإمبراطورية الساسانية: آخر سلالات فارس الكبرى قبل الإسلام",
+    "seoTitle": "الإمبراطورية الساسانية: فارس وروما والإرث الباقي",
+    "seoTitleAbsolute": true,
+    "description": "تاريخ فارس الساسانية بين 224 و651، ملوكها ومدنها وأديانها وفنونها وصراعها مع روما، والفتح الذي أنهى السلالة ولم ينه ثقافتها.",
+    "excerpt": "تاريخ فارس الساسانية بين 224 و651، ملوكها ومدنها وأديانها وفنونها وصراعها مع روما، والفتح الذي أنهى السلالة ولم ينه ثقافتها.",
+    "headlineHighlights": {
+      "red": "الإمبراطورية الساسانية",
+      "gold": "قبل الإسلام"
+    },
+    "keywords": [
+      "الإمبراطورية الساسانية",
+      "قبل الإسلام"
+    ],
+    "searchIntent": "تاريخ فارس الساسانية بين 224 و651، ملوكها ومدنها وأديانها وفنونها وصراعها مع روما، والفتح الذي أنهى السلالة ولم ينه ثقافتها.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/sasanian-empire-persia-before-islam.jpg",
+      "alt": "رسم بالذكاء الاصطناعي لملك فارسي متخيل في مشهد يجمع فترات فنية قديمة مختلفة",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "لأكثر من أربعة قرون حكم الملوك الساسانيون قوة كبرى بين العالم الروماني وآسيا الوسطى. تحفظ نقودهم الفضية ونقوشهم الصخرية وقصورهم ثقافة لم تختف بسقوط السلالة. وتؤرخ الإمبراطورية عادة بين 224 و651م، بوصفها آخر سلالة إمبراطورية إيرانية كبرى قبل الفتوحات الإسلامية. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "heading",
+        "text": "من انتصار أردشير إلى نظام ملكي جديد"
+      },
+      {
+        "type": "paragraph",
+        "text": "صعد أردشير الأول من إقليم فارس وهزم البيت الأرشكي، أو الفرثي، عام 224. احتاج بناء الإمبراطورية أكثر من استبدال ملك، إذ وجب استيعاب الأسر الأرستقراطية والمصالح الإقليمية والموارد العسكرية. عبر لقب شاهنشاه، أي ملك الملوك، عن سلطة مدعاة فوق حكام وشعوب متعددة. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "جمعت الإمبراطورية الهضبة الإيرانية وسهول الرافدين الغنية. وكانت طيسفون على دجلة قرب بغداد الحالية مركزا ملكيا مهما ضمن المدائن. تبدلت الحدود مرارا، ولا تمثل الأراضي المحتلة في حرب ناجحة ملكا دائما طوال عهد السلالة. لم يطابق إيران الإمبراطوري حدود الدولة الحالية. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_702]]",
+        "caption": "فارس الساسانية: الحكام والتحولات",
+        "headings": [
+          "التاريخ",
+          "الحدث"
+        ],
+        "rows": [
+          [
+            "224م",
+            "أردشير الأول يهزم السلالة الأرشكية"
+          ],
+          [
+            "260",
+            "شابور الأول يأسر الإمبراطور الروماني فاليريان"
+          ],
+          [
+            "531–579",
+            "عهد كسرى الأول"
+          ],
+          [
+            "602–628",
+            "آخر حرب كبرى مع الإمبراطورية البيزنطية"
+          ],
+          [
+            "628",
+            "سقوط كسرى الثاني وأزمة خلافة"
+          ],
+          [
+            "نحو 636–637",
+            "معركة القادسية مع خلاف في التأريخ الدقيق"
+          ],
+          [
+            "642",
+            "التاريخ التقليدي لمعركة نهاوند"
+          ],
+          [
+            "651",
+            "وفاة يزدجرد الثالث والنهاية التقليدية للسلالة"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "النقود والنقوش بوصفها أدلة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تسجل النقوش والنقود الألقاب والصيغ الدينية وصور الشرعية المتغيرة. تظهر الدراهم الفضية غالبا ملكا متوجا ومذبح نار، وتوثق الأختام أشخاصا ووظائف خارج البلاط أيضا. تساعد هذه الشواهد على اختبار الروايات المتأخرة. ومشهد الصيد الملكي خطاب سياسي لا توثيق حرفي لكل رحلة صيد. [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [المصدر · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "منافس روما واتصالات العالم القديم"
+      },
+      {
+        "type": "paragraph",
+        "text": "كان أسر شابور الأول الإمبراطور فاليريان قرب الرها عام 260 إظهارا استثنائيا للقوة الساسانية. خلدت النقوش الانتصارات، لكن الحروب تخللتها معاهدات وتجارة ودبلوماسية. ولا تختزل حياة مدن الحدود ومجتمعاتها في مواجهة مستمرة بين حضارتين متجانستين. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "كانت الجبهات الشرقية مهمة بالقدر نفسه. واجه الساسانيون قوى آسيا الوسطى وشاركوا في شبكات تصل جنوب آسيا والصين. ارتبط كسرى الأول، الحاكم بين 531 و579، بإصلاحات إدارية وتعزيز الملكية. وينبغي فصل صورته اللاحقة ملكا عادلا مثاليا عن الأدلة المعاصرة لسياسات محددة. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "heading",
+        "text": "الأديان والمدن والتبادل الفني"
+      },
+      {
+        "type": "paragraph",
+        "text": "ارتبطت المؤسسات الزرادشتية بالملكية دون أن تختزل الحياة الدينية كلها. عاش المسيحيون واليهود وجماعات أخرى ضمن الإمبراطورية. وتباينت الرعاية والقيود والاضطهاد بحسب السياسة والحكام. لا تدعم الأدلة صورة تسامح دائم أو قمع متماثل عبر أربعة قرون. [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/christianity-i/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "بقيت قصور ومدن مخططة ونقوش صخرية في فارس، منها مواقع مرتبطة بأردشير وشابور. جمعت العمارة التقاليد الإيرانية وتكييف عناصر من الثقافات المجاورة. ويشتهر إيوان المدائن بقبوه الآجري الضخم، لكن تأريخ المباني القديمة ونسبتها قد يكونان أقل يقينا من الوصف الشائع. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/1568/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "انتشرت الأواني الفضية والمنسوجات والزجاج والجص المزخرف عبر التجارة والدبلوماسية والفتوح. انتقلت زخارف البلاط وأعيد تفسيرها، مما يفسر تأثيرها في الفنون الإسلامية وتقاليد شرقية وغربية أخرى. ولا يجعل تشابه رسم حيواني كل قطعة منتجا لورشة ملكية ساسانية. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا انهار الحكم الساساني؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "حققت حرب 602–628 مع بيزنطة أولا مكاسب واسعة لكسرى الثاني، منها احتلال أجزاء من الشام ومصر. لكنها كانت مؤقتة. أضعفت الهجمات البيزنطية المضادة وسقوط الملك عام 628 وأزمة الخلافة تنسيق الدولة. وأثرت تكاليف الحرب وانقسامات النخبة إلى جانب فاعلية الجيوش الإسلامية الصاعدة. [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/arab-ii/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "مثلت هزيمتا القادسية المختلف في تاريخها نحو 636–637، ونهاوند المؤرخة تقليديا بعام 642، تحولَين مهمين. لكن الفتح تقدم إقليما بعد آخر عبر التفاوض والمقاومة وتبدل الولاءات. توفي يزدجرد الثالث عام 651، النهاية التقليدية للسلالة. ولا تمحو معركة واحدة حضارة كاملة في لحظة. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/arab-ii/)"
+      },
+      {
+        "type": "heading",
+        "text": "إرث يتجاوز السلالة"
+      },
+      {
+        "type": "paragraph",
+        "text": "استمرت الثقافة الإيرانية والخبرة الإدارية واللغة الفنية الملكية تحت حكام جدد. وامتد التغير الديني أجيالا ولم يقع بين ليلة وضحاها. لذلك ينتمي التاريخ الساساني إلى العالم القديم وإلى خلفية المجتمعات الإسلامية اللاحقة. نهايته تحول للسلطة السياسية لا نهاية للتاريخ الفارسي. [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [المصدر · www.iranicaonline.org](https://www.iranicaonline.org/articles/arab-ii/)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d"
+      },
+      {
+        "label": "المصدر · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/sasanian/i-history/"
+      },
+      {
+        "label": "المصدر · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/"
+      },
+      {
+        "label": "المصدر · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/arab-ii/"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1568/"
+      },
+      {
+        "label": "المصدر · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/christianity-i/"
+      },
+      {
+        "label": "المصدر · resources.metmuseum.org",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "متى قامت الإمبراطورية الساسانية؟",
+        "answer": "التأريخ التقليدي 224–651م، من انتصار أردشير الأول إلى وفاة يزدجرد الثالث. لكن فقدان الأقاليم والمقاومة المحلية اتبعا مسارات إقليمية مختلفة."
+      },
+      {
+        "question": "هل كانت عاصمتها في إيران الحالية؟",
+        "answer": "كانت المدائن، ومن مراكزها طيسفون، في العراق الحالي قرب بغداد. شملت الإمبراطورية أراضي إيرانية ورافدية ولا تطابق دولة حديثة واحدة."
+      },
+      {
+        "question": "هل كان جميع السكان زرادشتيين؟",
+        "answer": "لا، ارتبطت المؤسسات الزرادشتية بالملكية، لكن مسيحيين ويهودا وجماعات أخرى عاشوا داخل الإمبراطورية، وتغيرت السياسات باختلاف الحكام والفترات."
+      },
+      {
+        "question": "هل انتهت الثقافة الفارسية عام 651؟",
+        "answer": "لا، انتهى حكم السلالة بينما استمرت الأشكال الفنية والممارسات الإدارية والتقاليد الإيرانية وتطورت تحت الحكم الإسلامي."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/sasanian-empire-persia-before-islam/",
+    "path": "/es/articles/sasanian-empire-persia-before-islam/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "El Imperio sasánida: la última gran dinastía persa antes del islam",
+    "seoTitle": "Imperio sasánida: Persia, Roma y un legado duradero",
+    "seoTitleAbsolute": true,
+    "description": "La Persia sasánida de 224 a 651: reyes, ciudades, religiones, arte y rivalidad con Roma, hasta la conquista que acabó con su dinastía, no con su cultura.",
+    "excerpt": "La Persia sasánida de 224 a 651: reyes, ciudades, religiones, arte y rivalidad con Roma, hasta la conquista que acabó con su dinastía, no con su cultura.",
+    "headlineHighlights": {
+      "red": "Imperio sasánida",
+      "gold": "antes del islam"
+    },
+    "keywords": [
+      "Imperio sasánida",
+      "antes del islam"
+    ],
+    "searchIntent": "La Persia sasánida de 224 a 651: reyes, ciudades, religiones, arte y rivalidad con Roma, hasta la conquista que acabó con su dinastía, no con su cultura.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/sasanian-empire-persia-before-islam.jpg",
+      "alt": "Ilustración con IA de un rey persa imaginado en una escena que combina varias épocas antiguas",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Durante más de cuatro siglos, los reyes sasánidas gobernaron una gran potencia entre el mundo romano y Asia central. Monedas de plata, relieves y palacios conservan una cultura que no desapareció con la dinastía. Fechado convencionalmente entre 224 y 651, fue el último gran poder dinástico iranio anterior a las conquistas islámicas. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "heading",
+        "text": "De la victoria de Ardashir a una nueva monarquía"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ardashir I surgió de Pars y derrotó a la casa arsácida, o parta, en 224. Construir un imperio exigía integrar familias aristocráticas, intereses regionales y recursos militares. El título shahanshah, «rey de reyes», expresaba una autoridad reivindicada sobre una jerarquía de soberanos y pueblos. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El imperio comprendía la meseta irania y las ricas llanuras mesopotámicas. Ctesifonte, en el Tigris y cerca de la actual Bagdad, fue un gran centro real. Las fronteras cambiaron: una ocupación temporal no equivale a una posesión permanente durante toda la dinastía. El Irán imperial no coincidía con las fronteras del Estado actual. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_702]]",
+        "caption": "Persia sasánida: soberanos y cambios decisivos",
+        "headings": [
+          "Fecha",
+          "Hito"
+        ],
+        "rows": [
+          [
+            "224",
+            "Ardashir I derrota a la dinastía arsácida"
+          ],
+          [
+            "260",
+            "Sapor I captura al emperador romano Valeriano"
+          ],
+          [
+            "531–579",
+            "Reinado de Cosroes I"
+          ],
+          [
+            "602–628",
+            "Última gran guerra contra Bizancio"
+          ],
+          [
+            "628",
+            "Caída de Cosroes II y crisis sucesoria"
+          ],
+          [
+            "Hacia 636–637",
+            "Batalla de al-Qadisiyya, cuya fecha precisa se debate"
+          ],
+          [
+            "642",
+            "Fecha convencional de la batalla de Nihavand"
+          ],
+          [
+            "651",
+            "Muerte de Yazdegerd III, final convencional de la dinastía"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "Monedas e inscripciones como pruebas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inscripciones y monedas registran títulos, fórmulas religiosas e imágenes de legitimidad. Las dracmas suelen mostrar un rey coronado y un altar del fuego; los sellos documentan personas y cargos fuera de la corte. Permiten contrastar narraciones posteriores. Una escena de caza real es una imagen política, no el registro literal de cada cacería. [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [Fuente · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "El rival de Roma y sus conexiones"
+      },
+      {
+        "type": "paragraph",
+        "text": "La captura del emperador Valeriano por Sapor I cerca de Edesa en 260 fue una afirmación excepcional del poder sasánida. Los relieves celebraron las victorias, pero las guerras alternaron con tratados, comercio y diplomacia. Las comunidades fronterizas no vivían únicamente una lucha continua entre dos civilizaciones uniformes. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las fronteras orientales también eran esenciales. Los soberanos se enfrentaron a potencias centroasiáticas y participaron en redes hacia India y China. Cosroes I, que reinó entre 531 y 579, se asocia a reformas administrativas y al fortalecimiento real. Su posterior fama de rey justo ideal debe distinguirse de las pruebas de políticas concretas. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "heading",
+        "text": "Religiones, ciudades e intercambio artístico"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las instituciones zoroástricas estaban ligadas a la monarquía, pero existía diversidad religiosa. Comunidades cristianas, judías y otras formaban parte del imperio. Protección, restricciones y persecuciones variaban según los reinados y las circunstancias. Ni la tolerancia permanente ni una opresión idéntica durante cuatro siglos describen adecuadamente las fuentes. [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/christianity-i/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En Fars sobreviven palacios, ciudades planificadas y relieves, incluidos lugares vinculados a Ardashir y Sapor. La arquitectura combinó tradiciones iranias con adaptaciones vecinas. La bóveda monumental de ladrillo de Ctesifonte es otro vestigio célebre, aunque la datación y atribución de los edificios pueden ser menos seguras de lo que sugieren las descripciones populares. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/1568/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Vasos de plata, tejidos, vidrio y estucos circularon mediante comercio, diplomacia y conquista. Los motivos cortesanos viajaron y se reinterpretaron. Esto explica su influencia en el arte islámico y en tradiciones más lejanas, sin convertir todo objeto con decoración animal semejante en una producción de un taller real sasánida. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d)"
+      },
+      {
+        "type": "heading",
+        "text": "¿Por qué cayó el poder sasánida?"
+      },
+      {
+        "type": "paragraph",
+        "text": "La guerra de 602–628 contra Bizancio produjo inicialmente conquistas extraordinarias bajo Cosroes II, incluidas ocupaciones en el Levante y Egipto. Fueron temporales. Las contraofensivas bizantinas, la caída del rey en 628 y la crisis sucesoria debilitaron la coordinación imperial. Los costes militares y las divisiones de las élites importaron junto a la eficacia de los nuevos ejércitos musulmanes. [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/arab-ii/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Al-Qadisiyya, de fecha discutida hacia 636–637, y Nihavand, convencionalmente en 642, fueron derrotas decisivas. La conquista avanzó por regiones mediante negociaciones, resistencia y cambios de lealtad. Yazdegerd III murió en 651, final convencional de la dinastía. Una batalla no hizo desaparecer instantáneamente una civilización entera. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/arab-ii/)"
+      },
+      {
+        "type": "heading",
+        "text": "Un legado más allá de la dinastía"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cultura irania, la experiencia administrativa y los lenguajes artísticos reales continuaron bajo nuevos gobernantes. El cambio religioso se desarrolló durante generaciones. La historia sasánida pertenece tanto a la Antigüedad como al trasfondo de las sociedades islámicas posteriores. Su final transformó la autoridad política, sin terminar la historia persa. [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [Fuente · www.iranicaonline.org](https://www.iranicaonline.org/articles/arab-ii/)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d"
+      },
+      {
+        "label": "Fuente · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/sasanian/i-history/"
+      },
+      {
+        "label": "Fuente · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/"
+      },
+      {
+        "label": "Fuente · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/arab-ii/"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1568/"
+      },
+      {
+        "label": "Fuente · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/christianity-i/"
+      },
+      {
+        "label": "Fuente · resources.metmuseum.org",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuándo existió el Imperio sasánida?",
+        "answer": "Las fechas convencionales son 224–651, desde la victoria de Ardashir I hasta la muerte de Yazdegerd III. La conquista y las resistencias locales siguieron ritmos regionales distintos."
+      },
+      {
+        "question": "¿Su capital estaba en el Irán actual?",
+        "answer": "Ctesifonte, un importante centro real, estaba en el actual Irak, cerca de Bagdad. El imperio incluía territorios iranios y mesopotámicos, más allá de un solo Estado moderno."
+      },
+      {
+        "question": "¿Toda la población era zoroástrica?",
+        "answer": "No. Las instituciones zoroástricas estaban vinculadas a la monarquía, pero también existían comunidades cristianas, judías y de otras religiones. Las políticas cambiaban."
+      },
+      {
+        "question": "¿Terminó la cultura persa en 651?",
+        "answer": "No. Terminó la dinastía, mientras formas artísticas, prácticas administrativas y tradiciones iranias continuaron y se transformaron bajo el dominio islámico."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/sasanian-empire-persia-before-islam/",
+    "path": "/fr/articles/sasanian-empire-persia-before-islam/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "L’Empire sassanide : la dernière grande dynastie perse avant l’islam",
+    "seoTitle": "Empire sassanide : la Perse, Rome et un héritage durable",
+    "seoTitleAbsolute": true,
+    "description": "La Perse sassanide de 224 à 651 : souverains, villes, religions, arts et rivalité avec Rome, jusqu’à une conquête qui ne fait pas disparaître sa culture.",
+    "excerpt": "La Perse sassanide de 224 à 651 : souverains, villes, religions, arts et rivalité avec Rome, jusqu’à une conquête qui ne fait pas disparaître sa culture.",
+    "headlineHighlights": {
+      "red": "Empire sassanide",
+      "gold": "avant l’islam"
+    },
+    "keywords": [
+      "Empire sassanide",
+      "avant l’islam"
+    ],
+    "searchIntent": "La Perse sassanide de 224 à 651 : souverains, villes, religions, arts et rivalité avec Rome, jusqu’à une conquête qui ne fait pas disparaître sa culture.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/sasanian-empire-persia-before-islam.jpg",
+      "alt": "Illustration par IA d’un roi perse imaginé dans un décor mêlant plusieurs périodes antiques",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Pendant plus de quatre siècles, les rois sassanides gouvernent une grande puissance entre le monde romain et l’Asie centrale. Monnaies d’argent, reliefs et palais témoignent d’une culture qui ne disparaît pas avec la dynastie. Daté conventionnellement de 224 à 651, l’empire est la dernière grande dynastie impériale iranienne avant les conquêtes islamiques. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "heading",
+        "text": "De la victoire d’Ardachir à une nouvelle royauté"
+      },
+      {
+        "type": "paragraph",
+        "text": "Issu du Fars, Ardachir Ier vainc la maison arsacide, ou parthe, en 224. Construire un empire exige davantage qu’un changement de roi : familles aristocratiques, intérêts régionaux et ressources militaires doivent être intégrés. Le titre de shahanshah, « roi des rois », exprime une autorité revendiquée sur plusieurs souverains et peuples. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’empire réunit le plateau iranien et les riches plaines mésopotamiennes. Ctésiphon, sur le Tigre près de l’actuelle Bagdad, est un grand centre royal. Les frontières changent souvent : une conquête temporaire ne représente pas une possession permanente de toute la dynastie. L’Iran impérial ne correspond pas aux limites de l’État actuel. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_702]]",
+        "caption": "La Perse sassanide : souverains et tournants",
+        "headings": [
+          "Date",
+          "Événement"
+        ],
+        "rows": [
+          [
+            "224",
+            "Ardachir Ier vainc la dynastie arsacide"
+          ],
+          [
+            "260",
+            "Shapur Ier capture l’empereur romain Valérien"
+          ],
+          [
+            "531–579",
+            "Règne de Khosro Ier"
+          ],
+          [
+            "602–628",
+            "Dernière grande guerre contre Byzance"
+          ],
+          [
+            "628",
+            "Chute de Khosro II et crise successorale"
+          ],
+          [
+            "Vers 636–637",
+            "Bataille d’al-Qadisiyya, datation précise débattue"
+          ],
+          [
+            "642",
+            "Date conventionnelle de la bataille de Nihavand"
+          ],
+          [
+            "651",
+            "Mort de Yazdgard III, fin conventionnelle de la dynastie"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "Monnaies et inscriptions comme sources"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inscriptions et monnaies conservent titres, formules religieuses et représentations de la légitimité. Les drachmes montrent souvent un souverain couronné et un autel du feu ; les sceaux documentent aussi des personnes et des fonctions hors de la cour. Ces objets permettent de confronter les récits tardifs. Une chasse royale reste une image politique, pas le compte rendu de chaque chasse. [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [Source · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Un rival de Rome ouvert sur d’autres mondes"
+      },
+      {
+        "type": "paragraph",
+        "text": "La capture de l’empereur Valérien par Shapur Ier près d’Édesse en 260 affirme spectaculairement la puissance sassanide. Les reliefs célèbrent les victoires, mais les guerres alternent avec traités, commerce et échanges diplomatiques. Les villes frontalières ne vivent pas seulement un affrontement continu entre deux civilisations uniformes. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les frontières orientales comptent tout autant. Les souverains affrontent les puissances d’Asie centrale et participent à des réseaux vers l’Inde et la Chine. Khosro Ier, roi de 531 à 579, est associé aux réformes administratives et au renforcement monarchique. Sa réputation ultérieure de roi juste idéal ne remplace pas les preuves de politiques précises. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/)"
+      },
+      {
+        "type": "heading",
+        "text": "Religions, villes et échanges artistiques"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les institutions zoroastriennes sont liées à la monarchie, sans résumer toute la vie religieuse. Chrétiens et juifs vivent dans l’empire avec d’autres communautés. Protection, restrictions et persécutions varient selon les règnes et les circonstances politiques. Ni la tolérance permanente ni une oppression uniforme pendant quatre siècles ne correspondent aux sources. [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/christianity-i/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Palais, villes planifiées et reliefs subsistent dans le Fars, notamment sur des sites liés à Ardachir et Shapur. L’architecture associe traditions iraniennes et emprunts adaptés aux cultures voisines. La voûte monumentale de Ctésiphon reste célèbre, mais la datation et l’attribution des bâtiments anciens peuvent être moins certaines que ne le laissent croire les descriptions populaires. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Source · whc.unesco.org](https://whc.unesco.org/en/list/1568/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Argenterie, textiles, verre et stucs circulent par le commerce, la diplomatie et la conquête. Les motifs de cour voyagent et sont réinterprétés. Cela éclaire leur influence sur les arts islamiques et sur d’autres traditions d’Orient et d’Occident, sans transformer tout objet au décor animalier similaire en production d’un atelier royal sassanide. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi le pouvoir sassanide s’effondre-t-il ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "La guerre de 602–628 contre Byzance apporte d’abord à Khosro II des conquêtes exceptionnelles, jusqu’au Levant et à l’Égypte. Elles restent temporaires. Contre-offensives byzantines, chute du roi en 628 et crise successorale affaiblissent la coordination impériale. Coûts militaires et divisions des élites comptent, avec l’efficacité des armées musulmanes naissantes. [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/sasanian/i-history/) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/arab-ii/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Al-Qadisiyya, datée avec incertitude vers 636–637, puis Nihavand, traditionnellement en 642, sont des défaites majeures. La conquête progresse pourtant région par région, avec négociations, résistances et changements d’allégeance. Yazdgard III meurt en 651, fin conventionnelle de la dynastie. Une bataille ne fait pas disparaître instantanément une civilisation entière. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/arab-ii/)"
+      },
+      {
+        "type": "heading",
+        "text": "Un héritage au-delà de la dynastie"
+      },
+      {
+        "type": "paragraph",
+        "text": "La culture iranienne, les savoirs administratifs et les langages artistiques royaux se poursuivent sous de nouveaux pouvoirs. Les changements religieux s’étalent sur des générations. L’histoire sassanide appartient ainsi à l’Antiquité et aux origines des sociétés islamiques ultérieures. Sa fin transforme l’autorité politique sans terminer l’histoire perse. [Source · www.metmuseum.org](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [Source · www.iranicaonline.org](https://www.iranicaonline.org/articles/arab-ii/)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d"
+      },
+      {
+        "label": "Source · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/sasanian/i-history/"
+      },
+      {
+        "label": "Source · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/"
+      },
+      {
+        "label": "Source · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/arab-ii/"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1568/"
+      },
+      {
+        "label": "Source · www.iranicaonline.org",
+        "url": "https://www.iranicaonline.org/articles/christianity-i/"
+      },
+      {
+        "label": "Source · resources.metmuseum.org",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quand l’empire sassanide a-t-il existé ?",
+        "answer": "Les dates conventionnelles sont 224–651, de la victoire d’Ardachir Ier à la mort de Yazdgard III. Conquête et résistances locales suivent toutefois des rythmes régionaux différents."
+      },
+      {
+        "question": "Sa capitale était-elle dans l’Iran actuel ?",
+        "answer": "Ctésiphon, grand centre royal, se trouvait dans l’actuel Irak, près de Bagdad. L’empire réunissait des territoires iraniens et mésopotamiens, au-delà d’un seul État moderne."
+      },
+      {
+        "question": "Tous les habitants étaient-ils zoroastriens ?",
+        "answer": "Non. Les institutions zoroastriennes étaient liées à la royauté, mais des communautés chrétiennes, juives et d’autres religions vivaient aussi dans l’empire. Les politiques variaient."
+      },
+      {
+        "question": "La culture perse disparaît-elle en 651 ?",
+        "answer": "Non. La dynastie disparaît, tandis que formes artistiques, pratiques administratives et traditions iraniennes se poursuivent et se transforment sous les pouvoirs islamiques."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/saudi-arabia-2034-world-cup-stadiums-infrastructure/",
     "path": "/ar/articles/saudi-arabia-2034-world-cup-stadiums-infrastructure/",
     "kind": "article",
@@ -531805,6 +534229,612 @@
       "gold": "PREMIER EMPIRE MONDIAL"
     },
     "readingTimeMinutes": 22
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/spartacus-gladiator-revolt-rome/",
+    "path": "/ar/articles/spartacus-gladiator-revolt-rome/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "سبارتاكوس: المصارع الذي قاد تمردا ضد روما",
+    "seoTitle": "سبارتاكوس: تمرد المصارعين على روما بين 73 و71 ق.م.",
+    "seoTitleAbsolute": true,
+    "description": "من مدرسة مصارعين في كابوا إلى حرب مع روما: أدلة سبارتاكوس ورفاقه وانتصار كراسوس، والفرق بين التاريخ وصورته في السينما.",
+    "excerpt": "من مدرسة مصارعين في كابوا إلى حرب مع روما: أدلة سبارتاكوس ورفاقه وانتصار كراسوس، والفرق بين التاريخ وصورته في السينما.",
+    "headlineHighlights": {
+      "red": "سبارتاكوس",
+      "gold": "تمردا ضد روما"
+    },
+    "keywords": [
+      "سبارتاكوس",
+      "تمردا ضد روما"
+    ],
+    "searchIntent": "من مدرسة مصارعين في كابوا إلى حرب مع روما: أدلة سبارتاكوس ورفاقه وانتصار كراسوس، والفرق بين التاريخ وصورته في السينما.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/spartacus-gladiator-revolt-rome.jpg",
+      "alt": "رسم تاريخي بالذكاء الاصطناعي لسبارتاكوس المتخيل أمام مدرج من فترة لاحقة",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "في عام 73 ق.م. فر مصارعون من مدرسة في كابوا بجنوب إيطاليا. تحول الهرب إلى تمرد هزم قوات رومانية مرارا. أصبح سبارتاكوس أشهر قادته، لكن شهرته اليوم تتجاوز ما تسمح الأدلة الباقية بمعرفته عن حياته ونواياه. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "ماذا نعرف عن سبارتاكوس؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصفه المصادر القديمة بأنه تراقي. لا يعرف موضع ميلاده الدقيق أو سنته، ولا توجد صورة شخصية موثقة له. وروايات خدمته العسكرية السابقة وطريقه إلى الاسترقاق مجزأة. إن تقديم طفولة مفصلة أو تاريخ ميلاد قاطع أو خطاب متخيل يمنح يقينا لا تسنده الشواهد. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [المصدر · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تأتي الروايات الأوسع من بلوتارخ وأبيان بعد التمرد بزمن طويل، ولا يحفظان أرشيفا للمتمردين أو شهادة سبارتاكوس نفسه. اهتما بالقيادة الرومانية والاضطراب الاجتماعي والصفات الأخلاقية. وهما أساسيان، لكن خلافاتهما بشأن الأعداد والحركة والدوافع ينبغي ألا تذوب في قصة مغامرة متصلة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [المصدر · doi.org](https://doi.org/10.1017/S0533245100021660)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_703]]",
+        "caption": "سبارتاكوس: التمرد وذاكرته اللاحقة",
+        "headings": [
+          "التاريخ",
+          "الحدث"
+        ],
+        "rows": [
+          [
+            "73 ق.م.",
+            "فرار مصارعين من مدرسة في كابوا"
+          ],
+          [
+            "73 ق.م.",
+            "نجاحات أولى قرب جبل فيزوف"
+          ],
+          [
+            "72 ق.م.",
+            "اتساع التمرد وهزيمة قوات رومانية"
+          ],
+          [
+            "71 ق.م.",
+            "كراسوس يهزم جيش المتمردين الرئيسي"
+          ],
+          [
+            "71 ق.م.",
+            "أبيان يروي إعدامات جماعية بالصلب"
+          ],
+          [
+            "70 ق.م.",
+            "كراسوس وبومبي يتوليان القنصلية"
+          ],
+          [
+            "80م",
+            "افتتاح الكولوسيوم بعد زمن سبارتاكوس"
+          ],
+          [
+            "1960",
+            "فيلم ستانلي كوبريك يقدم معالجة درامية للقصة"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "المصارعون في مجتمع الرق"
+      },
+      {
+        "type": "paragraph",
+        "text": "تدرب المصارعون للقتال المنظم بوصفه عرضا تجاريا. كان كثير منهم مسترقين، لكن المؤسسة ضمت متطوعين أحرارا أيضا، فلا يتطابق المصارع والعبد بالضرورة. استقطب التمرد عمالا ريفيين مسترقين خارج الحلبة. وهيأت الفتوحات وملكية الأرض الرومانية ظروفا لإكراه أعداد كبيرة واستغلالها. [المصدر · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030) [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/gladiators-types-and-training)"
+      },
+      {
+        "type": "heading",
+        "text": "من هرب كابوا إلى جيش متمرد"
+      },
+      {
+        "type": "paragraph",
+        "text": "جاء الفارون من مدرسة لنتولوس باتياتوس. تتحدث المصادر عن عشرات في البداية مع اختلاف العدد الدقيق. شارك سبارتاكوس القيادة مع كريكسوس وأوينوماوس وغيرهما. كشفت النجاحات الأولى قرب فيزوف قصور القوات التي أرسلتها روما أولا وشجعت اتساع الحركة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يروي بلوتارخ نزول المتمردين من منحدر باستخدام سلالم من الكروم للالتفاف على خصومهم. هذه رواية قديمة حية وليست إعادة بناء مستقلة لكل حركة. والأهم تحول الفارين إلى قوة تحصل على السلاح والطعام والمجندين وتتفادى قادة الرومان أو تهزمهم. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أصبح الصراع عام 72 ق.م. أزمة عسكرية كبرى. أحرجت الانتصارات روما، لكن المتمردين لم يكونوا جماعة ذات أولويات متطابقة. أثرت الانقسامات والقيادات المنفصلة في المسار. ويصعب التحقق من الأعداد الضخمة التي تنسبها النصوص إلى جيش سبارتاكوس، فلا تعد تعدادا سكانيا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [المصدر · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030)"
+      },
+      {
+        "type": "subheading",
+        "text": "الخروج من إيطاليا أم مهاجمة روما؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تحرك المتمردون شمالا ثم عادوا جنوبا، لكن استعادة نواياهم يقينا غير ممكنة. يؤكد بلوتارخ خطة للهرب عبر الألب، بينما تشير نصوص أخرى إلى احتمالات مختلفة. يتجاوز الادعاء ببرنامج واضح لإلغاء الرق في العالم الروماني الأدلة الباقية. ولا تحتاج مقاومة الاسترقاق بيانا متخيلا لتكون مهمة تاريخيا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [المصدر · doi.org](https://doi.org/10.1017/S0533245100021660)"
+      },
+      {
+        "type": "heading",
+        "text": "كراسوس والهزيمة والعقاب الروماني"
+      },
+      {
+        "type": "paragraph",
+        "text": "تولى ماركوس ليسينيوس كراسوس قيادة رد روماني أشد. فشلت محاولة الوصول إلى صقلية، ويربطها بلوتارخ باتفاق لم ينفذ مع قراصنة. وفي عام 71 ق.م. هزم كراسوس الجيش الرئيسي بجنوب إيطاليا. ما زال موقع المعركة الأخيرة مختلفا عليه ولا تثبت الأوصاف كل موضع حديث مقترح. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تذكر الروايات مقتل سبارتاكوس في القتال الأخير. يقول أبيان إن جثته لم توجد، ويروي صلب ستة آلاف أسير على الطريق بين كابوا وروما. الرقم من رواية قديمة وليس إحصاء حديثا مستقلا. ولا يثبت صلب سبارتاكوس نفسه كما توحي بعض الأعمال الدرامية. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [المصدر · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS)"
+      },
+      {
+        "type": "paragraph",
+        "text": "اعترض بومبي بعض الفارين بعد عودته من إسبانيا وادعى نصيبا من النصر، مع أن كراسوس هزم القوة الرئيسية. وتولى الرجلان القنصلية عام 70 ق.م. كشف التمرد نقاط ضعف خطيرة واستدعى ردا وحشيا، لكنه لم ينه الرق أو يقلب نظام الجمهورية الاجتماعي فورا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "الشخصية التاريخية والرمز الحديث"
+      },
+      {
+        "type": "paragraph",
+        "text": "حولت الحركات السياسية والأدب والسينما سبارتاكوس إلى رمز للحرية. يمثل فيلم ستانلي كوبريك عام 1960 المقتبس من رواية هوارد فاست إعادة تصور بارزة. عباراته الشهيرة كتابة درامية لا حوارا قديما مكتشفا. وتتخيل الصورة المرفقة الوجه والحلبة، بينما مبناها الشبيه بالكولوسيوم لاحق للتمرد، إذ افتتح مدرج روما عام 80م. [المصدر · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS) [المصدر · colosseo.it](https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/) [المصدر · doi.org](https://doi.org/10.1017/S0533245100021660)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html"
+      },
+      {
+        "label": "المصدر · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html"
+      },
+      {
+        "label": "المصدر · doi.org",
+        "url": "https://doi.org/10.1093/acrefore/9780199381135.013.6030"
+      },
+      {
+        "label": "المصدر · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/gladiators-types-and-training"
+      },
+      {
+        "label": "المصدر · catalog.afi.com",
+        "url": "https://catalog.afi.com/Film/53291-SPARTACUS"
+      },
+      {
+        "label": "المصدر · colosseo.it",
+        "url": "https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/"
+      },
+      {
+        "label": "المصدر · doi.org",
+        "url": "https://doi.org/10.1017/S0533245100021660"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل كان سبارتاكوس شخصية حقيقية؟",
+        "answer": "نعم، تصف المصادر القديمة مصارعا شارك في قيادة تمرد 73–71 ق.م. لكن تاريخ ميلاده وهيئته وكثيرا من شبابه غير معلوم يقينا."
+      },
+      {
+        "question": "هل قاتل في الكولوسيوم؟",
+        "answer": "لا، افتتح الكولوسيوم عام 80م بعد وفاته بأكثر من قرن. الصور التي تضعه هناك تخيلات حديثة."
+      },
+      {
+        "question": "هل أعدم صلبا؟",
+        "answer": "تضعه الروايات الرئيسية بين قتلى القتال الأخير. يقول أبيان إن جثته لم تعثر عليها، وإن ستة آلاف أسير من الناجين صلبوا بعد هزيمة التمرد."
+      },
+      {
+        "question": "هل خطط المتمردون لإلغاء الرق في كل مكان؟",
+        "answer": "لا يثبت بيان محفوظ برنامجا كهذا. ينبغي فصل الهرب والبقاء وفرص القتال وأهداف الجماعات المختلفة عن التأويلات السياسية اللاحقة."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/spartacus-gladiator-revolt-rome/",
+    "path": "/es/articles/spartacus-gladiator-revolt-rome/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "Espartaco: el gladiador que encabezó una rebelión contra Roma",
+    "seoTitle": "Espartaco: la rebelión de gladiadores, 73–71 a. C.",
+    "seoTitleAbsolute": true,
+    "description": "De una escuela de Capua a la guerra contra Roma: las fuentes sobre Espartaco, sus compañeros, la victoria de Craso y su poderosa memoria moderna.",
+    "excerpt": "De una escuela de Capua a la guerra contra Roma: las fuentes sobre Espartaco, sus compañeros, la victoria de Craso y su poderosa memoria moderna.",
+    "headlineHighlights": {
+      "red": "Espartaco",
+      "gold": "rebelión contra Roma"
+    },
+    "keywords": [
+      "Espartaco",
+      "rebelión contra Roma"
+    ],
+    "searchIntent": "De una escuela de Capua a la guerra contra Roma: las fuentes sobre Espartaco, sus compañeros, la victoria de Craso y su poderosa memoria moderna.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/spartacus-gladiator-revolt-rome.jpg",
+      "alt": "Ilustración histórica con IA de un Espartaco imaginado ante un anfiteatro anacrónico",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "En 73 a. C., varios gladiadores escaparon de una escuela de Capua, en el sur de Italia. La fuga se convirtió en una rebelión que derrotó repetidamente a fuerzas romanas. Espartaco fue su dirigente más recordado, aunque su fama supera lo que las fuentes permiten conocer de su vida e intenciones. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "¿Qué sabemos de Espartaco?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los autores antiguos lo describen como tracio. Se desconocen su lugar exacto y año de nacimiento, y no existe un retrato autenticado. Las noticias sobre una posible carrera militar y su esclavización son fragmentarias. Una infancia detallada, una fecha segura o discursos inventados darían una certeza que las pruebas no sostienen. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Fuente · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los relatos más extensos proceden de Plutarco y Apiano, posteriores a la rebelión. Ninguno conserva un archivo insurgente ni el testimonio de Espartaco. Les interesaban el liderazgo romano, el desorden social y el carácter moral. Sus diferencias sobre cifras, movimientos y motivos no deben desaparecer en una aventura aparentemente uniforme. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Fuente · doi.org](https://doi.org/10.1017/S0533245100021660)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_703]]",
+        "caption": "Espartaco: la rebelión y su memoria",
+        "headings": [
+          "Fecha",
+          "Acontecimiento"
+        ],
+        "rows": [
+          [
+            "73 a. C.",
+            "Fuga de gladiadores de una escuela de Capua"
+          ],
+          [
+            "73 a. C.",
+            "Primeros éxitos cerca del Vesubio"
+          ],
+          [
+            "72 a. C.",
+            "La rebelión se amplía y derrota a fuerzas romanas"
+          ],
+          [
+            "71 a. C.",
+            "Craso vence al principal ejército rebelde"
+          ],
+          [
+            "71 a. C.",
+            "Apiano relata crucifixiones masivas"
+          ],
+          [
+            "70 a. C.",
+            "Consulado de Craso y Pompeyo"
+          ],
+          [
+            "80 d. C.",
+            "Apertura del Coliseo, posterior a Espartaco"
+          ],
+          [
+            "1960",
+            "La película de Stanley Kubrick populariza una versión novelada"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "Los gladiadores y la sociedad esclavista"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los gladiadores se entrenaban para combates organizados como espectáculo comercial. Muchos eran esclavizados, pero también había voluntarios libres: gladiador no era sinónimo de esclavo. La rebelión atrajo a trabajadores rurales esclavizados y otros participantes. Las conquistas y la propiedad agraria romanas favorecían la coerción y explotación de numerosas personas vulnerables. [Fuente · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030) [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/gladiators-types-and-training)"
+      },
+      {
+        "type": "heading",
+        "text": "De la fuga de Capua a un ejército rebelde"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los fugitivos procedían de la escuela de Léntulo Batiato. Las fuentes hablan de unas decenas de hombres, con totales diferentes. Espartaco compartió el mando con Crixo y Enómao, entre otros. Los primeros éxitos cerca del Vesubio mostraron las limitaciones de las fuerzas enviadas inicialmente por Roma y favorecieron la expansión. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Plutarco relata un descenso por una pendiente mediante escalas de sarmientos para rodear al enemigo. Es un relato antiguo vívido, no una reconstrucción independiente de cada movimiento. Más importante fue que los fugitivos se convirtieran en una fuerza capaz de conseguir armas, alimentos y reclutas mientras eludían o derrotaban a comandantes romanos. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 72 a. C., el conflicto se convirtió en una emergencia militar. Las victorias rebeldes avergonzaron a Roma, pero los insurgentes no tenían prioridades idénticas. Las divisiones y los mandos separados importaban. Las cifras antiguas del enorme ejército de Espartaco son difíciles de comprobar y no equivalen a un censo. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Fuente · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030)"
+      },
+      {
+        "type": "subheading",
+        "text": "¿Salir de Italia o atacar Roma?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los rebeldes marcharon al norte y después regresaron al sur, pero sus intenciones no son seguras. Plutarco destaca un proyecto de huida por los Alpes; otros pasajes sugieren posibilidades distintas. Atribuir a Espartaco un programa claro de abolición universal supera las fuentes. La resistencia a la esclavitud no necesita un manifiesto inventado para tener importancia histórica. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Fuente · doi.org](https://doi.org/10.1017/S0533245100021660)"
+      },
+      {
+        "type": "heading",
+        "text": "Craso, la derrota y la represión"
+      },
+      {
+        "type": "paragraph",
+        "text": "Marco Licinio Craso dirigió una respuesta romana reforzada. Fracasó el intento rebelde de llegar a Sicilia, relacionado por Plutarco con un acuerdo incumplido con piratas. En 71 a. C., Craso venció al ejército principal en el sur de Italia. El campo de batalla exacto sigue discutido y los relatos no validan cada emplazamiento propuesto. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Espartaco habría muerto en los combates finales. Apiano afirma que su cuerpo no apareció y relata la crucifixión de 6.000 cautivos en el camino entre Capua y Roma. Es una cifra antigua, no un recuento independiente moderno. No demuestra que Espartaco fuera crucificado, como sugieren algunas dramatizaciones. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Fuente · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pompeyo interceptó fugitivos al regresar de Hispania y reclamó parte del mérito, aunque Craso había vencido a la fuerza principal. Ambos fueron cónsules en 70 a. C. La rebelión reveló debilidades y provocó una represión brutal, pero no terminó con la esclavitud ni transformó inmediatamente el orden social republicano. [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Fuente · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "El personaje histórico y el símbolo moderno"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los movimientos políticos, la literatura y el cine lo convirtieron en símbolo de libertad. La película de Stanley Kubrick de 1960, basada en Howard Fast, ejemplifica esa reinvención. Sus frases célebres son escritura dramática, no diálogo antiguo recuperado. La ilustración también imagina un rostro y una arena: el edificio semejante al Coliseo es posterior, pues el de Roma abrió en 80 d. C. [Fuente · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS) [Fuente · colosseo.it](https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/) [Fuente · doi.org](https://doi.org/10.1017/S0533245100021660)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html"
+      },
+      {
+        "label": "Fuente · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html"
+      },
+      {
+        "label": "Fuente · doi.org",
+        "url": "https://doi.org/10.1093/acrefore/9780199381135.013.6030"
+      },
+      {
+        "label": "Fuente · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/gladiators-types-and-training"
+      },
+      {
+        "label": "Fuente · catalog.afi.com",
+        "url": "https://catalog.afi.com/Film/53291-SPARTACUS"
+      },
+      {
+        "label": "Fuente · colosseo.it",
+        "url": "https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/"
+      },
+      {
+        "label": "Fuente · doi.org",
+        "url": "https://doi.org/10.1017/S0533245100021660"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Existió realmente Espartaco?",
+        "answer": "Sí. Los autores antiguos lo describen entre los dirigentes de la rebelión de 73–71 a. C. Su nacimiento, apariencia y buena parte de su juventud son inciertos."
+      },
+      {
+        "question": "¿Luchó en el Coliseo?",
+        "answer": "No. El Coliseo abrió en 80 d. C., más de un siglo después de su muerte. Las imágenes que lo sitúan allí son fantasías modernas."
+      },
+      {
+        "question": "¿Fue crucificado?",
+        "answer": "Los principales relatos lo sitúan entre los muertos del combate final. Apiano dice que su cuerpo no apareció; las 6.000 crucifixiones que menciona corresponden a cautivos supervivientes de la rebelión."
+      },
+      {
+        "question": "¿Quería abolir la esclavitud en todas partes?",
+        "answer": "Ningún manifiesto conservado demuestra ese programa. Huida, supervivencia, oportunidades militares y objetivos diversos deben distinguirse de interpretaciones políticas posteriores."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/spartacus-gladiator-revolt-rome/",
+    "path": "/fr/articles/spartacus-gladiator-revolt-rome/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-02",
+      "terminologyChecked": true
+    },
+    "title": "Spartacus : le gladiateur qui mena une révolte contre Rome",
+    "seoTitle": "Spartacus : la révolte des gladiateurs, 73–71 av. J.-C.",
+    "seoTitleAbsolute": true,
+    "description": "De Capoue à la guerre contre Rome : les sources sur Spartacus, ses compagnons, la victoire de Crassus et une mémoire moderne devenue universelle.",
+    "excerpt": "De Capoue à la guerre contre Rome : les sources sur Spartacus, ses compagnons, la victoire de Crassus et une mémoire moderne devenue universelle.",
+    "headlineHighlights": {
+      "red": "Spartacus",
+      "gold": "révolte contre Rome"
+    },
+    "keywords": [
+      "Spartacus",
+      "révolte contre Rome"
+    ],
+    "searchIntent": "De Capoue à la guerre contre Rome : les sources sur Spartacus, ses compagnons, la victoire de Crassus et une mémoire moderne devenue universelle.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-02",
+    "updatedAt": "2026-12-02",
+    "image": {
+      "src": "/articles/spartacus-gladiator-revolt-rome.jpg",
+      "alt": "Illustration historique par IA d’un Spartacus imaginé devant un amphithéâtre anachronique",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "En 73 av. J.-C., des gladiateurs s’échappent d’une école de Capoue, dans le sud de l’Italie. Leur évasion devient une révolte capable de battre plusieurs armées romaines. Spartacus en reste le chef le plus célèbre, mais sa renommée dépasse largement ce que les sources permettent de connaître de sa vie et de ses intentions. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Que savons-nous de Spartacus ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les auteurs antiques le présentent comme un Thrace. Son lieu précis de naissance, son année de naissance et son apparence sont inconnus. Les récits de son éventuel service militaire et de sa mise en esclavage restent fragmentaires. Une biographie détaillée de son enfance ou des discours inventés donneraient une certitude injustifiée. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Source · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les récits les plus développés viennent de Plutarque et d’Appien, bien postérieurs à la révolte. Aucun ne conserve les archives des insurgés ni leur propre témoignage. Le commandement romain, le désordre social et le caractère moral les intéressent. Leurs divergences de chiffres, d’itinéraires et de motivations ne doivent pas disparaître dans un récit d’aventure sans contradictions. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Source · doi.org](https://doi.org/10.1017/S0533245100021660)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[EMPIRES38_703]]",
+        "caption": "Spartacus : la révolte et sa mémoire",
+        "headings": [
+          "Date",
+          "Événement"
+        ],
+        "rows": [
+          [
+            "73 av. J.-C.",
+            "Évasion de gladiateurs à Capoue"
+          ],
+          [
+            "73 av. J.-C.",
+            "Premiers succès près du Vésuve"
+          ],
+          [
+            "72 av. J.-C.",
+            "Extension du soulèvement et défaites romaines"
+          ],
+          [
+            "71 av. J.-C.",
+            "Crassus bat l’armée principale des insurgés"
+          ],
+          [
+            "71 av. J.-C.",
+            "Appien rapporte des crucifixions massives"
+          ],
+          [
+            "70 av. J.-C.",
+            "Consulat de Crassus et Pompée"
+          ],
+          [
+            "80 apr. J.-C.",
+            "Ouverture du Colisée, bien après Spartacus"
+          ],
+          [
+            "1960",
+            "Le film de Stanley Kubrick diffuse une version romancée"
+          ]
+        ]
+      },
+      {
+        "type": "subheading",
+        "text": "Les gladiateurs dans une société esclavagiste"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les gladiateurs s’entraînent pour des combats organisés en spectacles commerciaux. Beaucoup sont esclaves, mais il existe aussi des volontaires libres : les deux termes ne sont pas synonymes. Le soulèvement attire notamment des travailleurs ruraux asservis. Conquêtes et structures foncières romaines permettent la contrainte et l’exploitation de nombreuses personnes vulnérables. [Source · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030) [Source · www.metmuseum.org](https://www.metmuseum.org/essays/gladiators-types-and-training)"
+      },
+      {
+        "type": "heading",
+        "text": "De l’évasion de Capoue à une armée insurgée"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les fugitifs viennent de l’école de Lentulus Batiatus. Les sources parlent de quelques dizaines d’hommes, avec des totaux différents. Spartacus partage le commandement avec notamment Crixus et Œnomaüs. Les premiers succès près du Vésuve révèlent les faiblesses des forces initialement envoyées par Rome et favorisent l’extension du mouvement. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Plutarque raconte une descente par une pente abrupte à l’aide d’échelles de sarments pour contourner les adversaires. C’est un récit antique frappant, pas une restitution indépendante de chaque mouvement. Au-delà du stratagème, les fugitifs deviennent une force capable de trouver armes, vivres et recrues tout en déjouant plusieurs commandants romains. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 72 av. J.-C., le conflit devient une urgence militaire majeure. Les victoires insurgées humilient Rome, sans faire des rebelles un groupe aux priorités identiques. Divisions et commandements distincts comptent. Les chiffres antiques d’une immense armée rassemblée autour de Spartacus restent invérifiables et ne valent pas recensement. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Source · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030)"
+      },
+      {
+        "type": "subheading",
+        "text": "Quitter l’Italie ou attaquer Rome ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les insurgés se dirigent vers le nord avant de revenir au sud, mais leurs intentions restent incertaines. Plutarque souligne un projet de fuite par les Alpes ; d’autres passages suggèrent d’autres possibilités. Un programme clairement défini d’abolition universelle dépasse les sources. La résistance à l’asservissement n’a pas besoin d’un manifeste inventé pour avoir une portée historique. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Source · doi.org](https://doi.org/10.1017/S0533245100021660)"
+      },
+      {
+        "type": "heading",
+        "text": "Crassus, la défaite et la répression"
+      },
+      {
+        "type": "paragraph",
+        "text": "Marcus Licinius Crassus dirige une réponse romaine renforcée. Le passage des insurgés vers la Sicile échoue ; Plutarque l’associe à un accord non tenu avec des pirates. En 71, Crassus vainc l’armée principale dans le sud de l’Italie. L’emplacement exact de la dernière bataille reste discuté et les récits ne valident pas chaque site proposé aujourd’hui. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spartacus aurait été tué dans les derniers combats. Appien précise que son corps ne fut pas retrouvé et rapporte la crucifixion de 6 000 captifs sur la route de Capoue à Rome. Ce chiffre vient d’un récit antique, pas d’un décompte indépendant. Il n’établit pas la crucifixion de Spartacus, contrairement à certaines fictions. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Source · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pompée intercepte des fugitifs à son retour d’Espagne et revendique une part du succès, bien que Crassus ait vaincu l’armée principale. Tous deux deviennent consuls en 70. La révolte révèle des faiblesses profondes et provoque une répression brutale, sans abolir l’esclavage ni renverser immédiatement l’ordre social républicain. [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [Source · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+      },
+      {
+        "type": "heading",
+        "text": "L’homme historique et le symbole moderne"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mouvements politiques, littérature et cinéma font ensuite de Spartacus un symbole de liberté. Le film de Stanley Kubrick, sorti en 1960 d’après Howard Fast, illustre cette réinvention. Ses déclarations célèbres sont écrites pour la fiction. L’image fournie imagine aussi un visage et une arène ; le bâtiment évoquant le Colisée est anachronique, celui-ci ouvrant en 80 apr. J.-C. [Source · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS) [Source · colosseo.it](https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/) [Source · doi.org](https://doi.org/10.1017/S0533245100021660)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html"
+      },
+      {
+        "label": "Source · penelope.uchicago.edu",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html"
+      },
+      {
+        "label": "Source · doi.org",
+        "url": "https://doi.org/10.1093/acrefore/9780199381135.013.6030"
+      },
+      {
+        "label": "Source · www.metmuseum.org",
+        "url": "https://www.metmuseum.org/essays/gladiators-types-and-training"
+      },
+      {
+        "label": "Source · catalog.afi.com",
+        "url": "https://catalog.afi.com/Film/53291-SPARTACUS"
+      },
+      {
+        "label": "Source · colosseo.it",
+        "url": "https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/"
+      },
+      {
+        "label": "Source · doi.org",
+        "url": "https://doi.org/10.1017/S0533245100021660"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Spartacus a-t-il réellement existé ?",
+        "answer": "Oui. Les auteurs antiques décrivent ce gladiateur parmi les chefs du soulèvement de 73–71 av. J.-C. Sa naissance, son apparence et une grande partie de sa jeunesse restent incertaines."
+      },
+      {
+        "question": "A-t-il combattu au Colisée ?",
+        "answer": "Non. Le Colisée ouvre en 80 apr. J.-C., plus d’un siècle après sa mort. Les images l’y plaçant sont des créations modernes."
+      },
+      {
+        "question": "A-t-il été crucifié ?",
+        "answer": "Les principaux récits le font mourir dans les derniers combats. Appien dit que son corps ne fut pas retrouvé ; les 6 000 crucifiés qu’il mentionne sont des captifs de la révolte vaincue."
+      },
+      {
+        "question": "Voulait-il abolir partout l’esclavage ?",
+        "answer": "Aucun manifeste conservé n’établit ce programme. Fuite, survie, possibilités militaires et objectifs des différents groupes se distinguent des interprétations politiques ultérieures."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",

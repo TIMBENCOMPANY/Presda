@@ -1,0 +1,218 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/invention-telescope-lippershey-galileo/",
+  "path": "/fr/articles/invention-telescope-lippershey-galileo/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-02",
+    "terminologyChecked": true
+  },
+  "title": "L’invention du télescope : comment l’humanité découvrit un nouvel univers",
+  "seoTitle": "Qui a inventé le télescope ? Lippershey et Galilée",
+  "seoTitleAbsolute": true,
+  "description": "De la demande de brevet de Lippershey en 1608 aux découvertes de Galilée : lentilles, miroirs et observations qui ont transformé l’astronomie.",
+  "excerpt": "De la demande de brevet de Lippershey en 1608 aux découvertes de Galilée : lentilles, miroirs et observations qui ont transformé l’astronomie.",
+  "headlineHighlights": {
+    "red": "invention du télescope",
+    "gold": "nouvel univers"
+  },
+  "keywords": [
+    "invention du télescope",
+    "nouvel univers"
+  ],
+  "searchIntent": "De la demande de brevet de Lippershey en 1608 aux découvertes de Galilée : lentilles, miroirs et observations qui ont transformé l’astronomie.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "image": {
+    "src": "/articles/invention-telescope-lippershey-galileo.jpg",
+    "alt": "Illustration historique par IA d’un astronome imaginé observant la Lune avec une lunette",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Un tube muni de lentilles transforme ce qui peut devenir une preuve visible. Des reliefs apparaissent sur la Lune, Jupiter possède des compagnons et la Voie lactée révèle bien plus d’étoiles qu’à l’œil nu. L’histoire commence chez les fabricants de lunettes et dans l’optique pratique, avant de bouleverser l’astronomie. [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Source · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+    },
+    {
+      "type": "heading",
+      "text": "La demande de brevet de Lippershey en 1608"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le 2 octobre 1608, Hans Lippershey, également écrit Lipperhey, présente au gouvernement des Provinces-Unies un instrument rapprochant les objets lointains. Le document conservé enregistre une demande de brevet exclusif. Elle est rejetée, malgré une compensation financière. Dire qu’il « breveta le télescope » en 1608 déforme donc la source. [Source · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lippershey fabrique des lunettes à Middelbourg. Sa demande constitue un repère documentaire solide, sans prouver une invention solitaire. Les revendications concurrentes et la circulation rapide du dispositif compliquent le récit d’un inventeur unique. Il faut distinguer cette première demande attestée du développement plus large des lentilles et des savoir-faire optiques. [Source · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[EMPIRES38_704]]",
+      "caption": "Le télescope : invention, perfectionnement et découvertes",
+      "headings": [
+        "Date",
+        "Événement"
+      ],
+      "rows": [
+        [
+          "2 octobre 1608",
+          "Demande de brevet documentée de Hans Lippershey"
+        ],
+        [
+          "1608",
+          "Le brevet exclusif demandé est refusé"
+        ],
+        [
+          "1609",
+          "Galilée construit et améliore ses instruments"
+        ],
+        [
+          "1609",
+          "Thomas Harriot dessine la Lune à la lunette"
+        ],
+        [
+          "Janvier 1610",
+          "Galilée identifie quatre satellites de Jupiter"
+        ],
+        [
+          "Mars 1610",
+          "Publication du Sidereus Nuncius"
+        ],
+        [
+          "Plus tard en 1610",
+          "Observation des phases de Vénus par Galilée"
+        ],
+        [
+          "1668",
+          "Newton construit son premier télescope réflecteur"
+        ],
+        [
+          "1671",
+          "Second modèle de Newton conservé par la Royal Society"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Ce que Galilée améliore en 1609"
+    },
+    {
+      "type": "paragraph",
+      "text": "Galilée apprend l’existence de l’instrument en 1609, alors qu’il travaille dans la République de Venise. Il en comprend le principe, construit ses versions et améliore les lentilles. Au début de 1610, il utilise une lunette grossissant environ vingt fois. Son apport associe fabrication, observations répétées et interprétation des images nouvelles. [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Source · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Comment fonctionnait une lunette ancienne"
+    },
+    {
+      "type": "paragraph",
+      "text": "La lunette galiléenne associe un objectif convexe à un oculaire concave. Elle agrandit l’angle apparent d’un objet lointain et donne une image droite, mais son champ est étroit et sa qualité imparfaite. Défauts des lentilles et franges colorées limitent la vision. Les instruments conservés au Museo Galileo rappellent combien celle-ci différait des images modernes. [Source · catalogue.museogalileo.it](https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html) [Source · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le grossissement ne résume pas les performances. Le diamètre de l’ouverture collectrice influe sur la lumière recueillie et la séparation des détails à longueur d’onde donnée. Agrandir une image floue ne restitue pas une information absente. La qualité optique et les perturbations atmosphériques imposent aussi des limites. [Source · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [Source · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+    },
+    {
+      "type": "heading",
+      "text": "Des découvertes qui transforment le ciel connu"
+    },
+    {
+      "type": "paragraph",
+      "text": "Galilée n’est pas le premier à tourner une lunette vers le ciel. Des dessins lunaires de Thomas Harriot datent de 1609. Son influence particulière vient des observations qu’il développe, interprète et publie. Reconnaître cet apport ne demande ni d’effacer les autres observateurs ni de confondre célébrité astronomique et invention de l’instrument. [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Source · galileo.library.rice.edu](https://galileo.library.rice.edu/sci/harriot_moon.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "En janvier 1610, Galilée suit plusieurs nuits des points lumineux près de Jupiter et reconnaît quatre satellites. Tous les corps célestes ne tournent donc pas autour de la Terre. Cette observation ne tranche pourtant pas, à elle seule, entre tous les modèles du cosmos. La comparaison patiente des positions importe davantage qu’un regard spectaculaire. [Source · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le Sidereus Nuncius, publié en mars 1610, présente les satellites de Jupiter, les irrégularités de la Lune et de nombreuses étoiles invisibles à l’œil nu. Les reliefs lunaires contestent l’idée d’une sphère céleste parfaitement lisse. Les étoiles de la Voie lactée révèlent aussi les limites de la vision sans instrument. [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Source · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Vénus : la portée exacte de la preuve"
+    },
+    {
+      "type": "paragraph",
+      "text": "Galilée observe les phases de Vénus plus tard en 1610, après la publication du Sidereus Nuncius. Leur succession contredit l’agencement ptoléméen traditionnel, mais convient aussi au système de Tycho Brahe : les planètes tournent autour du Soleil, qui tourne autour d’une Terre immobile. L’observation transforme le débat sans prouver seule le mouvement terrestre. [Source · catalogue.museogalileo.it](https://catalogue.museogalileo.it/indepth/PhasesVenus.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Des lentilles aux miroirs et aux lumières invisibles"
+    },
+    {
+      "type": "paragraph",
+      "text": "Isaac Newton construit en 1668 un télescope réflecteur, recueillant la lumière avec un miroir. La réflexion évite la dispersion des couleurs d’un objectif simple, malgré ses propres difficultés de fabrication. L’instrument conservé par la Royal Society est son second modèle de 1671, pas celui de 1668. [Source · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462) [Source · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les instruments deviennent ensuite des systèmes d’optique précise, de montures stables et de détecteurs sensibles. Les observatoires recueillent ondes radio, infrarouge et d’autres rayonnements, en plus du visible. Dans l’espace, ils évitent les effets atmosphériques aux longueurs d’onde observées ; au sol, ils peuvent accueillir de très grands instruments. Les conceptions répondent à des questions différentes. [Source · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [Source · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le changement est aussi méthodologique : un instrument révèle l’invisible à l’œil nu, sans dispenser de vérifier et d’interpréter ses images. L’invention appartient à une chaîne de savoir-faire, d’observations et de critiques. Demande de Lippershey, améliorations de Galilée et réflecteurs ultérieurs constituent des étapes distinctes, pas des revendications interchangeables. [Source · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [Source · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Source · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · brunelleschi.imss.fi.it",
+      "url": "https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409"
+    },
+    {
+      "label": "Source · www.sites.hps.cam.ac.uk",
+      "url": "https://www.sites.hps.cam.ac.uk/starry/galtele.html"
+    },
+    {
+      "label": "Source · catalogue.museogalileo.it",
+      "url": "https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html"
+    },
+    {
+      "label": "Source · galileo.library.rice.edu",
+      "url": "https://galileo.library.rice.edu/sci/harriot_moon.html"
+    },
+    {
+      "label": "Source · www.nasa.gov",
+      "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/"
+    },
+    {
+      "label": "Source · catalogue.museogalileo.it",
+      "url": "https://catalogue.museogalileo.it/indepth/PhasesVenus.html"
+    },
+    {
+      "label": "Source · pictures.royalsociety.org",
+      "url": "https://pictures.royalsociety.org/image-rs-8462"
+    },
+    {
+      "label": "Source · science.nasa.gov",
+      "url": "https://science.nasa.gov/universe/telescopes-101/"
+    },
+    {
+      "label": "Source · supernova.eso.org",
+      "url": "https://supernova.eso.org/exhibition/0803/?lang=en"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Qui a inventé le télescope ?",
+      "answer": "Hans Lippershey est associé à la première demande de brevet documentée, le 2 octobre 1608. Cela ne prouve pas qu’il en soit l’unique inventeur ; le brevet demandé est refusé."
+    },
+    {
+      "question": "Galilée l’a-t-il inventé ?",
+      "answer": "Non. Il apprend l’existence de l’instrument en 1609, construit et améliore ses propres lunettes, puis publie des observations astronomiques majeures."
+    },
+    {
+      "question": "Est-il le premier à observer le ciel avec une lunette ?",
+      "answer": "Non. Des dessins lunaires de Thomas Harriot datent de 1609. L’importance de Galilée tient à ses observations, interprétations et publications, pas à une priorité absolue incontestée."
+    },
+    {
+      "question": "Pourquoi un grand télescope révèle-t-il davantage ?",
+      "answer": "Une grande ouverture recueille plus de lumière et peut distinguer des détails angulaires plus fins à longueur d’onde donnée. Optique, atmosphère et détecteurs comptent aussi ; grossir ne crée pas les détails absents."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

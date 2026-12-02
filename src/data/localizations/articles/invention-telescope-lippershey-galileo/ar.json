@@ -1,0 +1,218 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/invention-telescope-lippershey-galileo/",
+  "path": "/ar/articles/invention-telescope-lippershey-galileo/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-02",
+    "terminologyChecked": true
+  },
+  "title": "اختراع التلسكوب: كيف اكتشفت البشرية كونا جديدا",
+  "seoTitle": "من اخترع التلسكوب؟ ليبرشي وغاليليو وتاريخ الرصد",
+  "seoTitleAbsolute": true,
+  "description": "من طلب براءة ليبرشي المرفوض عام 1608 إلى اكتشافات غاليليو، كيف غيرت العدسات والمرايا والأدلة نظرتنا إلى الفضاء وحدود المعرفة.",
+  "excerpt": "من طلب براءة ليبرشي المرفوض عام 1608 إلى اكتشافات غاليليو، كيف غيرت العدسات والمرايا والأدلة نظرتنا إلى الفضاء وحدود المعرفة.",
+  "headlineHighlights": {
+    "red": "اختراع التلسكوب",
+    "gold": "كونا جديدا"
+  },
+  "keywords": [
+    "اختراع التلسكوب",
+    "كونا جديدا"
+  ],
+  "searchIntent": "من طلب براءة ليبرشي المرفوض عام 1608 إلى اكتشافات غاليليو، كيف غيرت العدسات والمرايا والأدلة نظرتنا إلى الفضاء وحدود المعرفة.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "image": {
+    "src": "/articles/invention-telescope-lippershey-galileo.jpg",
+    "alt": "رسم تاريخي بالذكاء الاصطناعي لفلكي متخيل يرصد القمر بتلسكوب",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "غير أنبوب صغير مزود بعدسات حدود الأدلة المرئية. ظهرت تضاريس على القمر ورفاق للمشتري، وانكشفت في درب التبانة نجوم أكثر مما تميز العين المجردة. بدأ تاريخ التلسكوب في عالم صانعي النظارات والبصريات العملية قبل أن يصبح أداة غيرت علم الفلك. [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [المصدر · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+    },
+    {
+      "type": "heading",
+      "text": "طلب براءة ليبرشي عام 1608"
+    },
+    {
+      "type": "paragraph",
+      "text": "في 2 أكتوبر 1608 عرض هانس ليبرشي، ويكتب اسمه أيضا ليبرهي، على الحكومة الهولندية جهازا يقرب الأجسام البعيدة. تسجل الوثيقة الباقية طلب براءة حصرية، وقد رفض الطلب رغم حصوله على تعويض. لذلك لا يصح القول إنه حصل على براءة التلسكوب عام 1608. [المصدر · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409)"
+    },
+    {
+      "type": "paragraph",
+      "text": "كان ليبرشي صانع نظارات في ميدلبورخ. يمثل طلبه معلما وثائقيا ثابتا، لكن الأسبقية في الوثيقة لا تثبت الاختراع المنفرد. تعقد المطالبات المتنافسة وانتشار التصميم السريع قصة المخترع الواحد. والأدق فصل أقدم طلب مثبت عن التطور الأوسع للعدسات والحرفة البصرية. [المصدر · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[EMPIRES38_704]]",
+      "caption": "التلسكوب: الاختراع والتحسين والاكتشاف",
+      "headings": [
+        "التاريخ",
+        "التحول"
+      ],
+      "rows": [
+        [
+          "2 أكتوبر 1608",
+          "طلب براءة موثق لهانس ليبرشي"
+        ],
+        [
+          "1608",
+          "رفض طلب البراءة الحصرية"
+        ],
+        [
+          "1609",
+          "غاليليو يبني أجهزته ويحسنها"
+        ],
+        [
+          "1609",
+          "توماس هاريوت يرسم القمر بالرصد التلسكوبي"
+        ],
+        [
+          "يناير 1610",
+          "غاليليو يحدد أربعة أقمار تدور حول المشتري"
+        ],
+        [
+          "مارس 1610",
+          "نشر اكتشافات مبكرة في الرسالة النجمية"
+        ],
+        [
+          "لاحقا في 1610",
+          "غاليليو يرصد أطوار الزهرة"
+        ],
+        [
+          "1668",
+          "نيوتن يبني أول تلسكوب عاكس له"
+        ],
+        [
+          "1671",
+          "نموذج نيوتن الثاني المحفوظ لدى الجمعية الملكية"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي غيره غاليليو عام 1609؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "علم غاليليو بالجهاز عام 1609 أثناء عمله في جمهورية البندقية. فهم مبدأه وصنع نسخه وحسن أداءها باختيار العدسات وصقلها. وبحلول مطلع 1610 استخدم جهازا بتكبير يقارب عشرين مرة. جمع إنجازه الحرفة والرصد المتكرر والحجاج بشأن معنى الصور الجديدة. [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [المصدر · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+    },
+    {
+      "type": "subheading",
+      "text": "كيف عمل التلسكوب المبكر؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "جمع التصميم الغاليلي عدسة شيئية محدبة وعينية مقعرة. كبر الزاوية الظاهرية للجسم البعيد وأعطى صورة معتدلة، لكن مجال الرؤية كان ضيقا والصورة غير مثالية. حدت عيوب العدسات والحواف اللونية من الرصد. وتذكر الأجهزة المحفوظة بمتحف غاليليو بأن المشاهد القديمة لم تكن بصفاء الصور الحديثة. [المصدر · catalogue.museogalileo.it](https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html) [المصدر · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ليس التكبير سوى جانب من الأداء. يؤثر قطر الفتحة الجامعة للضوء في كمية الضوء والقدرة على فصل التفاصيل الزاوية عند طول موجي معين. تكبير صورة ضبابية لا يعيد معلومات لم يلتقطها الجهاز. وتفرض جودة البصريات واضطرابات الجو حدودا إضافية. [المصدر · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [المصدر · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+    },
+    {
+      "type": "heading",
+      "text": "اكتشافات تحدت صورة السماء"
+    },
+    {
+      "type": "paragraph",
+      "text": "لم يكن غاليليو أول من وجه تلسكوبا إلى السماء. تعود رسومات توماس هاريوت للقمر إلى 1609. جاء تأثير غاليليو الخاص من الرصد الذي طوره وفسره ونشره. ولا يتطلب إنصافه محو راصدين آخرين أو الخلط بين الشهرة الفلكية واختراع الجهاز. [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [المصدر · galileo.library.rice.edu](https://galileo.library.rice.edu/sci/harriot_moon.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "في يناير 1610 تابع غاليليو نقاطا مضيئة قرب المشتري خلال ليال متعاقبة وحدد أربعة أقمار تدور حوله. أظهر ذلك أن الأجرام لا تدور كلها حول الأرض، لكنه لم يحسم وحده جميع النماذج الكونية المتنافسة. كانت مقارنة المواضع بصبر أهم من نظرة مدهشة واحدة. [المصدر · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "عرضت الرسالة النجمية المنشورة في مارس 1610 أقمار المشتري وسطح القمر غير المستوي ونجوما لم تكن ترى من قبل. تحدت تضاريس القمر فكرة الكرة السماوية الملساء تماما. وكشف تمييز نجوم درب التبانة حدود المعرفة القائمة على العين المجردة. [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [المصدر · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+    },
+    {
+      "type": "subheading",
+      "text": "أهمية الزهرة وحدود البرهان"
+    },
+    {
+      "type": "paragraph",
+      "text": "رصد غاليليو أطوار الزهرة لاحقا عام 1610 بعد صدور الرسالة النجمية. ناقض تسلسلها الكامل الترتيب البطلمي التقليدي، لكنه وافق أيضا نظام تيخو براهي حيث تدور الكواكب حول الشمس التي تدور بدورها حول أرض ساكنة. غير الرصد النقاش بقوة دون أن يثبت وحده حركة الأرض. [المصدر · catalogue.museogalileo.it](https://catalogue.museogalileo.it/indepth/PhasesVenus.html)"
+    },
+    {
+      "type": "heading",
+      "text": "من العدسات إلى المرايا والضوء غير المرئي"
+    },
+    {
+      "type": "paragraph",
+      "text": "بنى إسحاق نيوتن تلسكوبا عاكسا عام 1668 يجمع الضوء بمرآة. تجنب الانعكاس فصل الألوان الذي تنتجه العدسة الشيئية البسيطة، مع تحديات خاصة بصنع المرايا. والجهاز المحفوظ لدى الجمعية الملكية نموذجه الثاني المصنوع عام 1671، لا جهاز 1668 الأصلي. [المصدر · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462) [المصدر · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تطورت الأجهزة إلى منظومات بصريات دقيقة وحوامل مستقرة وكواشف أكثر حساسية. تجمع المراصد الحديثة موجات الراديو والأشعة تحت الحمراء ونطاقات أخرى إلى جانب الضوء المرئي. تتجنب الأجهزة الفضائية تأثير الجو في أطوالها الموجية، بينما تستوعب المراصد الأرضية آلات كبيرة جدا. ولكل تصميم أسئلته العلمية. [المصدر · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [المصدر · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+    },
+    {
+      "type": "paragraph",
+      "text": "كان التغير منهجيا وتقنيا معا: تكشف الأدوات ظواهر لا تراها العين، لكن الصور تحتاج الاختبار والتفسير. ينتمي الاختراع إلى سلسلة من الحرفة والرصد والنقد. طلب ليبرشي وتحسينات غاليليو والتصاميم العاكسة اللاحقة مراحل مختلفة، لا ادعاءات متبادلة لاكتشاف واحد. [المصدر · brunelleschi.imss.fi.it](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [المصدر · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [المصدر · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · brunelleschi.imss.fi.it",
+      "url": "https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409"
+    },
+    {
+      "label": "المصدر · www.sites.hps.cam.ac.uk",
+      "url": "https://www.sites.hps.cam.ac.uk/starry/galtele.html"
+    },
+    {
+      "label": "المصدر · catalogue.museogalileo.it",
+      "url": "https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html"
+    },
+    {
+      "label": "المصدر · galileo.library.rice.edu",
+      "url": "https://galileo.library.rice.edu/sci/harriot_moon.html"
+    },
+    {
+      "label": "المصدر · www.nasa.gov",
+      "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/"
+    },
+    {
+      "label": "المصدر · catalogue.museogalileo.it",
+      "url": "https://catalogue.museogalileo.it/indepth/PhasesVenus.html"
+    },
+    {
+      "label": "المصدر · pictures.royalsociety.org",
+      "url": "https://pictures.royalsociety.org/image-rs-8462"
+    },
+    {
+      "label": "المصدر · science.nasa.gov",
+      "url": "https://science.nasa.gov/universe/telescopes-101/"
+    },
+    {
+      "label": "المصدر · supernova.eso.org",
+      "url": "https://supernova.eso.org/exhibition/0803/?lang=en"
+    }
+  ],
+  "faq": [
+    {
+      "question": "من اخترع التلسكوب؟",
+      "answer": "يرتبط هانس ليبرشي بأقدم طلب براءة موثق بتاريخ 2 أكتوبر 1608. لا يثبت ذلك أنه المخترع الوحيد، وقد رفض طلب البراءة."
+    },
+    {
+      "question": "هل اخترعه غاليليو؟",
+      "answer": "لا، علم بوجود الجهاز عام 1609 وبنى نسخا خاصة وحسنها، ثم استخدمها في رصد فلكي ونشر علمي بالغ التأثير."
+    },
+    {
+      "question": "هل كان أول من رصد السماء بالتلسكوب؟",
+      "answer": "لا، تعود رسومات توماس هاريوت التلسكوبية للقمر إلى 1609. تكمن أهمية غاليليو في الرصد والتفسير والنشر، لا في أسبقية مطلقة غير متنازع عليها."
+    },
+    {
+      "question": "لماذا تكشف الأجهزة الأكبر تفاصيل أكثر؟",
+      "answer": "تجمع الفتحة الأكبر ضوءا أكثر وتتيح تمييز تفاصيل زاوية أدق عند طول موجي معين. وتؤثر جودة البصريات والجو والكواشف أيضا، فالتكبير وحده لا يخلق تفاصيل مفقودة."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

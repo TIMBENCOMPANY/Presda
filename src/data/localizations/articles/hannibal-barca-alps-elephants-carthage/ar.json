@@ -1,0 +1,190 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/hannibal-barca-alps-elephants-carthage/",
+  "path": "/ar/articles/hannibal-barca-alps-elephants-carthage/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-02",
+    "terminologyChecked": true
+  },
+  "title": "حنبعل برقا: القائد الإفريقي الذي عبر جبال الألب",
+  "seoTitle": "حنبعل برقا: عبور الألب والفيلة والحرب مع روما",
+  "seoTitleAbsolute": true,
+  "description": "كيف عبر حنبعل الألب عام 218 قبل الميلاد وانتصر في كاناي وخسر في زاما، مع تفسير المصادر القديمة والخلاف حول الطريق والعدد.",
+  "excerpt": "كيف عبر حنبعل الألب عام 218 قبل الميلاد وانتصر في كاناي وخسر في زاما، مع تفسير المصادر القديمة والخلاف حول الطريق والعدد.",
+  "headlineHighlights": {
+    "red": "حنبعل برقا",
+    "gold": "عبر جبال الألب"
+  },
+  "keywords": [
+    "حنبعل برقا",
+    "عبر جبال الألب"
+  ],
+  "searchIntent": "كيف عبر حنبعل الألب عام 218 قبل الميلاد وانتصر في كاناي وخسر في زاما، مع تفسير المصادر القديمة والخلاف حول الطريق والعدد.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "image": {
+    "src": "/articles/hannibal-barca-alps-elephants-carthage.jpg",
+    "alt": "رسم تاريخي بالذكاء الاصطناعي لجيش حنبعل المتخيل وفيلته في جبال ثلجية",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "في عام 218 ق.م. خرج جيش قرطاجي من جبال الألب إلى شمال إيطاليا. نقل قائده حنبعل برقا الحرب إلى أرض روما عبر طريق تطلب تنسيقا استثنائيا للجنود ودواب الحمل والطعام والفيلة. اشتهر العبور أكثر من غيره، لكن الحملة تكشف قائدا اعتمد على التحالفات بقدر اعتماده على الجرأة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+    },
+    {
+      "type": "heading",
+      "text": "قرطاج وإيبيريا وصعود القائد"
+    },
+    {
+      "type": "paragraph",
+      "text": "ولد حنبعل نحو 247 ق.م. في أسرة حملقار برقا. قامت قرطاج على ساحل تونس الحالية وانتمت إلى حضارة بونية ذات جذور فينيقية. وصفه بالإفريقي تحديد جغرافي لا جنسية حديثة. وامتدت حياته بين شمال إفريقيا وإيبيريا وإيطاليا وشرق المتوسط. [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/37/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "بعد خسارة قرطاج الحرب البونية الأولى وسعت أسرة برقا نفوذها في إيبيريا. ورث حنبعل جيشا وشبكة سياسية، لا مجرد عداء عائلي لروما. وساهم حصاره ساغونتوم عام 219 ق.م. في اندلاع الحرب البونية الثانية المؤرخة عادة بين 218 و201 ق.م. وكانت مسؤولية بدء الصراع محل جدل قديم. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[EMPIRES38_700]]",
+      "caption": "حنبعل: التواريخ والتحولات الأساسية",
+      "headings": [
+        "التاريخ",
+        "الحدث"
+      ],
+      "rows": [
+        [
+          "نحو 247 ق.م.",
+          "التاريخ التقليدي للميلاد"
+        ],
+        [
+          "219 ق.م.",
+          "حصار ساغونتوم"
+        ],
+        [
+          "218 ق.م.",
+          "عبور الألب والانتصار عند تريبيا"
+        ],
+        [
+          "217 ق.م.",
+          "هزيمة الرومان عند بحيرة تراسيمينو"
+        ],
+        [
+          "216 ق.م.",
+          "الانتصار القرطاجي في كاناي"
+        ],
+        [
+          "202–201 ق.م.",
+          "هزيمة زاما ثم الصلح"
+        ],
+        [
+          "195 ق.م.",
+          "خروج حنبعل من قرطاج إلى المنفى"
+        ],
+        [
+          "183–181 ق.م.",
+          "اختلاف الروايات القديمة في سنة الوفاة"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "ماذا حدث في الألب؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "عبر الجيش نهر الرون قبل الجبال. يذكر بوليبيوس وجود 37 فيلا عند النهر، لكن أعداد الجيوش والحيوانات القديمة ليست إحصاءات مدققة حديثة. لم يحدد الممر أو تسلسل المعسكرات على نحو يقيني. وترد الثلوج وصعوبة النزول ومقاومة جماعات محلية وأزمات التموين في الرواية القديمة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "الأدلة ونماذج الطريق وأسطورة الفيلة"
+    },
+    {
+      "type": "paragraph",
+      "text": "كتب بوليبيوس بعد الحملة، وأضاف المؤلفون اللاحقون رؤاهم. يقارن الباحثون النصوص بالتضاريس ومتطلبات التموين. يرجح نموذج لتكاليف الطاقة نشر عام 2026 ممر ترافيرسيت بين الطرق المختبرة، لكن نتيجته مرتبطة بالافتراضات ولا تثبت مرور حنبعل منه. الخريطة المقنعة ليست تعيينا أثريا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [المصدر · doi.org](https://doi.org/10.1073/pnas.2612764123)"
+    },
+    {
+      "type": "paragraph",
+      "text": "خلدت الفيلة ذكر الحملة، لكنها لا ينبغي أن تحجب البشر الذين حافظوا عليها. ضمت القوات جنودا أفارقة وإيبيريين وكلتيين، وأدت الخيالة النوميدية دورا مهما. وكان الطعام والترجمة والأدلاء والتفاوض عوامل بقاء. ولا توثق النصوص الفيلة الضخمة ذات الأبراج التي تعرضها صور حديثة كثيرة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html)"
+    },
+    {
+      "type": "heading",
+      "text": "انتصارات لم تحسم الحرب"
+    },
+    {
+      "type": "paragraph",
+      "text": "هزم حنبعل الجيوش الرومانية عند تريبيا عام 218 وبحيرة تراسيمينو عام 217 ق.م. وفي كاناي عام 216 تراجع وسطه بينما ساهمت الأجنحة والخيالة في تطويق الرومان. أصبح هذا التنسيق موضوعا كلاسيكيا للدراسة العسكرية. تختلف تقديرات الخسائر القديمة ولا يصح تقديمها كإحصاء دقيق. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "لم تكسر الانتصارات الميدانية النظام السياسي الروماني تلقائيا. انشق بعض الحلفاء الإيطاليين وبقي آخرون، واستمرت روما في حشد القوات والقتال على جبهات متعددة. لم يستول حنبعل على روما، وأثرت صعوبة وصول التعزيزات والهجمات الرومانية في إيبيريا وإفريقيا في موقعه بإيطاليا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "زاما والمنفى والإرث الباقي"
+    },
+    {
+      "type": "paragraph",
+      "text": "استدعي حنبعل إلى إفريقيا وواجه سكيبيو في زاما عام 202 ق.م. وقاتلت القوات النوميدية بقيادة ماسينيسا إلى جانب روما، بما يكشف تبدل التحالفات. هزم حنبعل وقيد صلح 201 قوة قرطاج بشدة. لم تدمر المدينة حينها، بل عام 146 ق.م. أثناء الحرب البونية الثالثة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/37/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تولى حنبعل منصبا مدنيا في قرطاج قبل مغادرته عام 195 ق.م. وخدم حكاما في الشرق، منهم أنطيوخوس الثالث، ثم لجأ إلى بيثينيا. يحفظ نيبوس تواريخ مختلفة لوفاته بين 183 و181 ق.م. ويذكر هذا الغموض بأن حتى السير الشهيرة وصلت عبر تقاليد أدبية ناقصة ومنحازة. [المصدر · dcc.dickinson.edu](https://dcc.dickinson.edu/nepos-hannibal/chapter-1) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يتجاوز إرثه عبورا جبليا مدهشا. جمع حنبعل الحركة وقيادة التحالف والتكيف الميداني في مواجهة خصم قادر على الصمود. ووضعه ضمن تاريخ نوميديا وروما يعيد صورة متوسطية أوسع مما تختزله الصور البطولية في رجل وصف من الفيلة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · penelope.uchicago.edu",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/3%2A.html"
+    },
+    {
+      "label": "المصدر · penelope.uchicago.edu",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Polybius/15%2A.html"
+    },
+    {
+      "label": "المصدر · dcc.dickinson.edu",
+      "url": "https://dcc.dickinson.edu/nepos-hannibal/chapter-1"
+    },
+    {
+      "label": "المصدر · tile.loc.gov",
+      "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/19/46/78/85/2019467885/2019467885.pdf"
+    },
+    {
+      "label": "المصدر · whc.unesco.org",
+      "url": "https://whc.unesco.org/en/list/37/"
+    },
+    {
+      "label": "المصدر · doi.org",
+      "url": "https://doi.org/10.1073/pnas.2612764123"
+    }
+  ],
+  "faq": [
+    {
+      "question": "من أين جاء حنبعل؟",
+      "answer": "كان قرطاجيا من مدينة شمال إفريقية قرب تونس الحالية. انتمى إلى عالم بوني متوسطي لا تنطبق عليه التصنيفات القومية والعرقية الحديثة ببساطة."
+    },
+    {
+      "question": "هل عبر الألب بالفيلة فعلا؟",
+      "answer": "نعم، تذكرها المصادر القديمة في الحملة. يورد بوليبيوس 37 فيلا عند عبور الرون، وليس ذلك إحصاء مستقلا لعدد الناجين من الألب."
+    },
+    {
+      "question": "أي ممر جبلي سلك؟",
+      "answer": "ما زال الأمر مختلفا عليه. تختبر دراسات التضاريس والنماذج اللوجستية طرقا محتملة دون تحديد يحظى بإجماع."
+    },
+    {
+      "question": "هل دمر روما؟",
+      "answer": "لا، نجت روما رغم خسائرها. هزمه سكيبيو في زاما عام 202 ق.م. ولم تدمر قرطاج إلا عام 146 ق.م. في حرب لاحقة."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

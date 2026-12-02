@@ -1,0 +1,202 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/spartacus-gladiator-revolt-rome/",
+  "path": "/ar/articles/spartacus-gladiator-revolt-rome/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-02",
+    "terminologyChecked": true
+  },
+  "title": "سبارتاكوس: المصارع الذي قاد تمردا ضد روما",
+  "seoTitle": "سبارتاكوس: تمرد المصارعين على روما بين 73 و71 ق.م.",
+  "seoTitleAbsolute": true,
+  "description": "من مدرسة مصارعين في كابوا إلى حرب مع روما: أدلة سبارتاكوس ورفاقه وانتصار كراسوس، والفرق بين التاريخ وصورته في السينما.",
+  "excerpt": "من مدرسة مصارعين في كابوا إلى حرب مع روما: أدلة سبارتاكوس ورفاقه وانتصار كراسوس، والفرق بين التاريخ وصورته في السينما.",
+  "headlineHighlights": {
+    "red": "سبارتاكوس",
+    "gold": "تمردا ضد روما"
+  },
+  "keywords": [
+    "سبارتاكوس",
+    "تمردا ضد روما"
+  ],
+  "searchIntent": "من مدرسة مصارعين في كابوا إلى حرب مع روما: أدلة سبارتاكوس ورفاقه وانتصار كراسوس، والفرق بين التاريخ وصورته في السينما.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "image": {
+    "src": "/articles/spartacus-gladiator-revolt-rome.jpg",
+    "alt": "رسم تاريخي بالذكاء الاصطناعي لسبارتاكوس المتخيل أمام مدرج من فترة لاحقة",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "في عام 73 ق.م. فر مصارعون من مدرسة في كابوا بجنوب إيطاليا. تحول الهرب إلى تمرد هزم قوات رومانية مرارا. أصبح سبارتاكوس أشهر قادته، لكن شهرته اليوم تتجاوز ما تسمح الأدلة الباقية بمعرفته عن حياته ونواياه. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+    },
+    {
+      "type": "heading",
+      "text": "ماذا نعرف عن سبارتاكوس؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تصفه المصادر القديمة بأنه تراقي. لا يعرف موضع ميلاده الدقيق أو سنته، ولا توجد صورة شخصية موثقة له. وروايات خدمته العسكرية السابقة وطريقه إلى الاسترقاق مجزأة. إن تقديم طفولة مفصلة أو تاريخ ميلاد قاطع أو خطاب متخيل يمنح يقينا لا تسنده الشواهد. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [المصدر · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تأتي الروايات الأوسع من بلوتارخ وأبيان بعد التمرد بزمن طويل، ولا يحفظان أرشيفا للمتمردين أو شهادة سبارتاكوس نفسه. اهتما بالقيادة الرومانية والاضطراب الاجتماعي والصفات الأخلاقية. وهما أساسيان، لكن خلافاتهما بشأن الأعداد والحركة والدوافع ينبغي ألا تذوب في قصة مغامرة متصلة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [المصدر · doi.org](https://doi.org/10.1017/S0533245100021660)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[EMPIRES38_703]]",
+      "caption": "سبارتاكوس: التمرد وذاكرته اللاحقة",
+      "headings": [
+        "التاريخ",
+        "الحدث"
+      ],
+      "rows": [
+        [
+          "73 ق.م.",
+          "فرار مصارعين من مدرسة في كابوا"
+        ],
+        [
+          "73 ق.م.",
+          "نجاحات أولى قرب جبل فيزوف"
+        ],
+        [
+          "72 ق.م.",
+          "اتساع التمرد وهزيمة قوات رومانية"
+        ],
+        [
+          "71 ق.م.",
+          "كراسوس يهزم جيش المتمردين الرئيسي"
+        ],
+        [
+          "71 ق.م.",
+          "أبيان يروي إعدامات جماعية بالصلب"
+        ],
+        [
+          "70 ق.م.",
+          "كراسوس وبومبي يتوليان القنصلية"
+        ],
+        [
+          "80م",
+          "افتتاح الكولوسيوم بعد زمن سبارتاكوس"
+        ],
+        [
+          "1960",
+          "فيلم ستانلي كوبريك يقدم معالجة درامية للقصة"
+        ]
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "المصارعون في مجتمع الرق"
+    },
+    {
+      "type": "paragraph",
+      "text": "تدرب المصارعون للقتال المنظم بوصفه عرضا تجاريا. كان كثير منهم مسترقين، لكن المؤسسة ضمت متطوعين أحرارا أيضا، فلا يتطابق المصارع والعبد بالضرورة. استقطب التمرد عمالا ريفيين مسترقين خارج الحلبة. وهيأت الفتوحات وملكية الأرض الرومانية ظروفا لإكراه أعداد كبيرة واستغلالها. [المصدر · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030) [المصدر · www.metmuseum.org](https://www.metmuseum.org/essays/gladiators-types-and-training)"
+    },
+    {
+      "type": "heading",
+      "text": "من هرب كابوا إلى جيش متمرد"
+    },
+    {
+      "type": "paragraph",
+      "text": "جاء الفارون من مدرسة لنتولوس باتياتوس. تتحدث المصادر عن عشرات في البداية مع اختلاف العدد الدقيق. شارك سبارتاكوس القيادة مع كريكسوس وأوينوماوس وغيرهما. كشفت النجاحات الأولى قرب فيزوف قصور القوات التي أرسلتها روما أولا وشجعت اتساع الحركة. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يروي بلوتارخ نزول المتمردين من منحدر باستخدام سلالم من الكروم للالتفاف على خصومهم. هذه رواية قديمة حية وليست إعادة بناء مستقلة لكل حركة. والأهم تحول الفارين إلى قوة تحصل على السلاح والطعام والمجندين وتتفادى قادة الرومان أو تهزمهم. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "أصبح الصراع عام 72 ق.م. أزمة عسكرية كبرى. أحرجت الانتصارات روما، لكن المتمردين لم يكونوا جماعة ذات أولويات متطابقة. أثرت الانقسامات والقيادات المنفصلة في المسار. ويصعب التحقق من الأعداد الضخمة التي تنسبها النصوص إلى جيش سبارتاكوس، فلا تعد تعدادا سكانيا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [المصدر · doi.org](https://doi.org/10.1093/acrefore/9780199381135.013.6030)"
+    },
+    {
+      "type": "subheading",
+      "text": "الخروج من إيطاليا أم مهاجمة روما؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تحرك المتمردون شمالا ثم عادوا جنوبا، لكن استعادة نواياهم يقينا غير ممكنة. يؤكد بلوتارخ خطة للهرب عبر الألب، بينما تشير نصوص أخرى إلى احتمالات مختلفة. يتجاوز الادعاء ببرنامج واضح لإلغاء الرق في العالم الروماني الأدلة الباقية. ولا تحتاج مقاومة الاسترقاق بيانا متخيلا لتكون مهمة تاريخيا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [المصدر · doi.org](https://doi.org/10.1017/S0533245100021660)"
+    },
+    {
+      "type": "heading",
+      "text": "كراسوس والهزيمة والعقاب الروماني"
+    },
+    {
+      "type": "paragraph",
+      "text": "تولى ماركوس ليسينيوس كراسوس قيادة رد روماني أشد. فشلت محاولة الوصول إلى صقلية، ويربطها بلوتارخ باتفاق لم ينفذ مع قراصنة. وفي عام 71 ق.م. هزم كراسوس الجيش الرئيسي بجنوب إيطاليا. ما زال موقع المعركة الأخيرة مختلفا عليه ولا تثبت الأوصاف كل موضع حديث مقترح. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تذكر الروايات مقتل سبارتاكوس في القتال الأخير. يقول أبيان إن جثته لم توجد، ويروي صلب ستة آلاف أسير على الطريق بين كابوا وروما. الرقم من رواية قديمة وليس إحصاء حديثا مستقلا. ولا يثبت صلب سبارتاكوس نفسه كما توحي بعض الأعمال الدرامية. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [المصدر · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS)"
+    },
+    {
+      "type": "paragraph",
+      "text": "اعترض بومبي بعض الفارين بعد عودته من إسبانيا وادعى نصيبا من النصر، مع أن كراسوس هزم القوة الرئيسية. وتولى الرجلان القنصلية عام 70 ق.م. كشف التمرد نقاط ضعف خطيرة واستدعى ردا وحشيا، لكنه لم ينه الرق أو يقلب نظام الجمهورية الاجتماعي فورا. [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html) [المصدر · penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html)"
+    },
+    {
+      "type": "heading",
+      "text": "الشخصية التاريخية والرمز الحديث"
+    },
+    {
+      "type": "paragraph",
+      "text": "حولت الحركات السياسية والأدب والسينما سبارتاكوس إلى رمز للحرية. يمثل فيلم ستانلي كوبريك عام 1960 المقتبس من رواية هوارد فاست إعادة تصور بارزة. عباراته الشهيرة كتابة درامية لا حوارا قديما مكتشفا. وتتخيل الصورة المرفقة الوجه والحلبة، بينما مبناها الشبيه بالكولوسيوم لاحق للتمرد، إذ افتتح مدرج روما عام 80م. [المصدر · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS) [المصدر · colosseo.it](https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/) [المصدر · doi.org](https://doi.org/10.1017/S0533245100021660)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · penelope.uchicago.edu",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Crassus%2A.html"
+    },
+    {
+      "label": "المصدر · penelope.uchicago.edu",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html"
+    },
+    {
+      "label": "المصدر · doi.org",
+      "url": "https://doi.org/10.1093/acrefore/9780199381135.013.6030"
+    },
+    {
+      "label": "المصدر · www.metmuseum.org",
+      "url": "https://www.metmuseum.org/essays/gladiators-types-and-training"
+    },
+    {
+      "label": "المصدر · catalog.afi.com",
+      "url": "https://catalog.afi.com/Film/53291-SPARTACUS"
+    },
+    {
+      "label": "المصدر · colosseo.it",
+      "url": "https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/"
+    },
+    {
+      "label": "المصدر · doi.org",
+      "url": "https://doi.org/10.1017/S0533245100021660"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل كان سبارتاكوس شخصية حقيقية؟",
+      "answer": "نعم، تصف المصادر القديمة مصارعا شارك في قيادة تمرد 73–71 ق.م. لكن تاريخ ميلاده وهيئته وكثيرا من شبابه غير معلوم يقينا."
+    },
+    {
+      "question": "هل قاتل في الكولوسيوم؟",
+      "answer": "لا، افتتح الكولوسيوم عام 80م بعد وفاته بأكثر من قرن. الصور التي تضعه هناك تخيلات حديثة."
+    },
+    {
+      "question": "هل أعدم صلبا؟",
+      "answer": "تضعه الروايات الرئيسية بين قتلى القتال الأخير. يقول أبيان إن جثته لم تعثر عليها، وإن ستة آلاف أسير من الناجين صلبوا بعد هزيمة التمرد."
+    },
+    {
+      "question": "هل خطط المتمردون لإلغاء الرق في كل مكان؟",
+      "answer": "لا يثبت بيان محفوظ برنامجا كهذا. ينبغي فصل الهرب والبقاء وفرص القتال وأهداف الجماعات المختلفة عن التأويلات السياسية اللاحقة."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

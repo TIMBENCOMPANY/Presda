@@ -8,6 +8,226 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[EMPIRES38_700]]": {
+    "caption": "Hannibal: key dates and turning points",
+    "headers": [
+      "Date",
+      "Event"
+    ],
+    "rows": [
+      [
+        "About 247 BCE",
+        "Birth, conventionally dated"
+      ],
+      [
+        "219 BCE",
+        "Siege of Saguntum"
+      ],
+      [
+        "218 BCE",
+        "Alpine crossing and victory at the Trebia"
+      ],
+      [
+        "217 BCE",
+        "Roman defeat at Lake Trasimene"
+      ],
+      [
+        "216 BCE",
+        "Carthaginian victory at Cannae"
+      ],
+      [
+        "202–201 BCE",
+        "Defeat at Zama, followed by peace"
+      ],
+      [
+        "195 BCE",
+        "Hannibal leaves Carthage for exile"
+      ],
+      [
+        "183–181 BCE",
+        "Ancient accounts differ on the year of his death"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[EMPIRES38_701]]": {
+    "caption": "Hittite history: an approximate Bronze Age chronology",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "About 1650 BCE",
+        "Conventional beginning of the Old Kingdom"
+      ],
+      [
+        "14th century BCE",
+        "Suppiluliuma I expands Hittite influence in Syria"
+      ],
+      [
+        "About 1274 BCE",
+        "Muwatalli II fights Ramesses II at Kadesh"
+      ],
+      [
+        "About 1259 BCE",
+        "Hattusili III and Ramesses II conclude a peace treaty"
+      ],
+      [
+        "Around 1200 BCE",
+        "Central imperial authority breaks down"
+      ],
+      [
+        "1198–1196 BCE, approximately",
+        "Drought interval identified by a tree-ring study"
+      ],
+      [
+        "Iron Age",
+        "Syro-Anatolian successor kingdoms preserve parts of the cultural legacy"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[EMPIRES38_702]]": {
+    "caption": "Sasanian Persia: rulers and turning points",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "224 CE",
+        "Ardashir I defeats the Arsacid dynasty"
+      ],
+      [
+        "260",
+        "Shapur I captures the Roman emperor Valerian"
+      ],
+      [
+        "531–579",
+        "Reign of Khosrow I"
+      ],
+      [
+        "602–628",
+        "Final major war with the Byzantine Empire"
+      ],
+      [
+        "628",
+        "Fall of Khosrow II and a succession crisis"
+      ],
+      [
+        "About 636–637",
+        "Battle of al-Qadisiyyah, with disputed precise dating"
+      ],
+      [
+        "642",
+        "Conventional date of the Battle of Nihavand"
+      ],
+      [
+        "651",
+        "Death of Yazdegerd III, conventional end of the dynasty"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[EMPIRES38_703]]": {
+    "caption": "Spartacus: the revolt and its later memory",
+    "headers": [
+      "Date",
+      "Event"
+    ],
+    "rows": [
+      [
+        "73 BCE",
+        "Gladiators escape from a school at Capua"
+      ],
+      [
+        "73 BCE",
+        "Early rebel success near Mount Vesuvius"
+      ],
+      [
+        "72 BCE",
+        "The uprising expands and defeats Roman forces"
+      ],
+      [
+        "71 BCE",
+        "Crassus defeats the main rebel army"
+      ],
+      [
+        "71 BCE",
+        "Appian reports mass crucifixions after the defeat"
+      ],
+      [
+        "70 BCE",
+        "Crassus and Pompey serve as consuls"
+      ],
+      [
+        "80 CE",
+        "The Colosseum opens, long after Spartacus"
+      ],
+      [
+        "1960",
+        "Stanley Kubrick’s Spartacus brings a fictionalized story to cinema"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[EMPIRES38_704]]": {
+    "caption": "The telescope: invention, improvement and discovery",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "2 October 1608",
+        "Hans Lippershey’s documented patent application"
+      ],
+      [
+        "1608",
+        "The requested exclusive patent is refused"
+      ],
+      [
+        "1609",
+        "Galileo builds and improves his own instruments"
+      ],
+      [
+        "1609",
+        "Thomas Harriot makes telescopic Moon drawings"
+      ],
+      [
+        "January 1610",
+        "Galileo identifies four moons orbiting Jupiter"
+      ],
+      [
+        "March 1610",
+        "Sidereus Nuncius publishes major early observations"
+      ],
+      [
+        "Later in 1610",
+        "Galileo observes the phases of Venus"
+      ],
+      [
+        "1668",
+        "Newton builds his first reflecting telescope"
+      ],
+      [
+        "1671",
+        "Newton makes the second model preserved by the Royal Society"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[HERITAGE37_695]]": {
     "caption": "Hammadid history: from mountain court to Mediterranean port",
     "headers": [

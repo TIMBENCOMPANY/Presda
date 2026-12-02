@@ -1354,5 +1354,35 @@
     "fr": "Illustration historique générée par IA, pas une photographie d’archive. Ouvriers, échafaudages, vêtements et étapes imaginés, sans document d’époque ni restitution technique vérifiée du chantier des Tang.",
     "ar": "رسم تاريخي مولد بالذكاء الاصطناعي وليس صورة أرشيفية. العمال والسقالات والملابس وتسلسل العمل متخيلة، وليست وثيقة أو إعادة بناء هندسية موثقة لمشروع عهد تانغ.",
     "es": "Ilustración histórica generada con IA, no fotografía de archivo. Obreros, andamios, ropa y fases de trabajo imaginados, sin documento de época ni reconstrucción técnica verificada de la obra Tang."
+  },
+  "hannibal-barca-alps-elephants-carthage": {
+    "en": "AI-generated historical illustration. Portrait, armor, elephant size and towers are imagined. The scene does not establish the disputed Alpine route or the animals’ species and equipment.",
+    "fr": "Illustration historique générée par IA. Portrait, armures, taille des éléphants et tours imaginés. La scène ne prouve ni l’itinéraire alpin, toujours débattu, ni l’espèce ou l’équipement des animaux.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي. الهيئة والدروع وحجم الفيلة وأبراجها متخيلة. لا تثبت الصورة مسار عبور الألب المختلف عليه أو أنواع الحيوانات وتجهيزاتها.",
+    "es": "Ilustración histórica generada con IA. Retrato, armaduras, tamaño de los elefantes y torres imaginados. La escena no demuestra la ruta alpina, todavía discutida, ni la especie o el equipo de los animales."
+  },
+  "hittites-empire-hattusha-egypt-kadesh": {
+    "en": "AI-generated historical illustration. The ruler, clothing, chariots and reconstructed gate are imagined, not an authenticated portrait or an exact archaeological reconstruction of Hattusha.",
+    "fr": "Illustration historique générée par IA. Souverain, vêtements, chars et porte reconstituée imaginés, sans portrait authentifié ni restitution archéologique exacte d’Hattousa.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي. الحاكم والملابس والعربات والبوابة المعاد تصورها متخيلة، وليست صورة موثقة أو إعادة بناء أثرية دقيقة لحاتوشا.",
+    "es": "Ilustración histórica generada con IA. Soberano, vestimenta, carros y puerta imaginados, sin retrato autenticado ni reconstrucción arqueológica exacta de Hatusa."
+  },
+  "sasanian-empire-persia-before-islam": {
+    "en": "AI-generated historical illustration. The scene mixes Sasanian-inspired royal imagery with Assyrian and Achaemenid motifs. It is not an accurate Sasanian site, authenticated king’s portrait or documented banner.",
+    "fr": "Illustration historique générée par IA. La scène mêle des références sassanides à des motifs assyriens et achéménides. Elle ne restitue ni un site sassanide exact, ni un portrait authentifié, ni une bannière documentée.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي. يمزج المشهد عناصر مستوحاة من الساسانيين بزخارف آشورية وأخمينية، ولا يمثل موقعا ساسانيا دقيقا أو صورة ملك موثقة أو راية مثبتة.",
+    "es": "Ilustración histórica generada con IA. Mezcla referencias sasánidas con motivos asirios y aqueménidas. No representa un lugar sasánida exacto, un retrato autenticado ni un estandarte documentado."
+  },
+  "spartacus-gladiator-revolt-rome": {
+    "en": "AI-generated historical illustration, not a portrait or archival image. The Colosseum-like amphitheatre is anachronistic: Rome’s Colosseum opened in 80 CE, long after the revolt of 73–71 BCE.",
+    "fr": "Illustration historique générée par IA, sans portrait authentifié ni image d’archive. L’amphithéâtre évoquant le Colisée est anachronique : celui-ci ouvre en 80, bien après la révolte de 73–71 av. J.-C.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي وليس صورة موثقة. المدرج الشبيه بالكولوسيوم مفارقة زمنية، إذ افتتح كولوسيوم روما عام 80م، بعد تمرد 73–71 ق.م. بزمن طويل.",
+    "es": "Ilustración histórica generada con IA, sin retrato autenticado ni imagen de archivo. El anfiteatro similar al Coliseo es anacrónico: el de Roma se inauguró en 80 d. C., mucho después de la rebelión de 73–71 a. C."
+  },
+  "invention-telescope-lippershey-galileo": {
+    "en": "AI-generated historical illustration, not an archival image or authenticated observing scene. Instrument, skyline and sky are an imaginative composite, not a faithful reconstruction of Galileo’s 1609 telescope.",
+    "fr": "Illustration historique générée par IA, pas une archive ni une séance d’observation authentifiée. Instrument, ville et ciel forment un composite imaginé, sans restitution fidèle de la lunette de Galilée de 1609.",
+    "ar": "رسم تاريخي مولد بالذكاء الاصطناعي وليس صورة أرشيفية أو جلسة رصد موثقة. الجهاز والمدينة والسماء تركيب متخيل، وليست إعادة بناء أمينة لتلسكوب غاليليو عام 1609.",
+    "es": "Ilustración histórica generada con IA, no imagen de archivo ni observación autenticada. Instrumento, ciudad y cielo son una composición imaginada, no una reconstrucción fiel del telescopio de Galileo de 1609."
   }
 }
