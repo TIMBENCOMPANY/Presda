@@ -155,7 +155,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.cambridge.org/core/journals/anatolian-studies/article/abs/new-look-at-an-ancient-city-an-outline-of-the-chronological-and-urban-development-of-the-hittite-capital-hattusa/871EDFEBD924576F4FCA67BA0F0CD265"
       },
       {
-        "name": "Toby Wilkinson: Ramesses II, Egypt’s Ultimate Pharaoh, chapter on the Silver Treaty",
+        "name": "Peter J. Brand: Ramesses II, Egypt’s Ultimate Pharaoh, chapter on the Silver Treaty",
         "url": "https://www.jstor.org/stable/jj.890651"
       },
       {
@@ -163,7 +163,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://doi.org/10.1038/s41586-022-05693-y"
       },
       {
-        "name": "Hiroyuki Tsumoto: metal distribution in Bronze Age Anatolia, scholarly chapter, 2011",
+        "name": "Jana Siegelová and Hidetoshi Tsumoto: Metals and Metallurgy in Hittite Anatolia, 2011",
         "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Turkey/AnatoliaMetals-Tsumoto2011.pdf"
       },
       {
@@ -264,7 +264,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://whc.unesco.org/en/list/1568/"
       },
       {
-        "name": "Sebastian P. Brock: Christianity in pre-Islamic Persia, literary sources",
+        "name": "James R. Russell: Christianity in pre-Islamic Persia, literary sources, Encyclopaedia Iranica",
         "url": "https://www.iranicaonline.org/articles/christianity-i/"
       },
       {
