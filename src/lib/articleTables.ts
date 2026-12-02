@@ -8,6 +8,46 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[HAKIMI41_710]]": {
+    "caption": "Key facts: Hakimi’s 2026 CAF award",
+    "headers": [
+      "Fact",
+      "Verified detail"
+    ],
+    "rows": [
+      [
+        "Winner",
+        "Achraf Hakimi"
+      ],
+      [
+        "Official award",
+        "CAF Men’s Player of the Year 2026"
+      ],
+      [
+        "Country and club",
+        "Morocco; Paris Saint-Germain"
+      ],
+      [
+        "Ceremony",
+        "2 December 2026, Lagos, Nigeria"
+      ],
+      [
+        "Venue",
+        "Professor Wole Soyinka Centre for Culture and the Creative Arts, National Theatre"
+      ],
+      [
+        "Senior CAF titles",
+        "2025 and 2026"
+      ],
+      [
+        "Assessment period",
+        "1 January to 15 September 2026"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[SPOTLIGHT39_705]]": {
     "caption": "Michael Caine: selected life and career milestones",
     "headers": [

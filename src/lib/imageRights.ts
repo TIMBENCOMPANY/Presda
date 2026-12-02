@@ -101,6 +101,7 @@ const publishedPresdaCredits = new Set([
 ]);
 
 export function getImageRights(source: string): ImageRights {
+  if (["/articles/achraf-hakimi-caf-african-player-year-2026.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (source === "/articles/suleiman-magnificent-ottoman-power-law-culture-council-hero.jpg") return {"creditText":"AI-generated editorial illustration supplied for PRESDA"};
   if (["/articles/michael-caine-dies-93-cinema-legacy.jpg","/articles/arnold-schwarzenegger-santa-man-with-the-bag.jpg","/articles/sylvester-stallone-rocky-life-changing-film.jpg","/articles/juan-mata-common-goal-one-percent-movement.jpg","/articles/yusra-mardini-sea-rescue-refugee-olympics.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/hannibal-barca-alps-elephants-carthage.jpg","/articles/hittites-empire-hattusha-egypt-kadesh.jpg","/articles/sasanian-empire-persia-before-islam.jpg","/articles/spartacus-gladiator-revolt-rome.jpg","/articles/invention-telescope-lippershey-galileo.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };

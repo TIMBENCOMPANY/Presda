@@ -1,6 +1,108 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "710",
+    "slug": "achraf-hakimi-caf-african-player-year-2026",
+    "title": "Achraf Hakimi Wins the 2026 CAF African Ballon d’Or",
+    "seoTitle": "Achraf Hakimi Wins CAF African Player of the Year 2026",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Achraf Hakimi wins CAF’s 2026 Men’s Player of the Year in Lagos, retaining his crown. Verified award details, PSG season highlights and Morocco context.",
+    "excerpt": "Achraf Hakimi wins CAF’s 2026 Men’s Player of the Year in Lagos, retaining his crown. Verified award details, PSG season highlights and Morocco context.",
+    "category": "Sport",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-02",
+    "lastUpdated": "2026-12-02",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/achraf-hakimi-caf-african-player-year-2026.jpg",
+    "coverAlt": "AI-assisted illustration of Achraf Hakimi holding a gold CAF-style football award",
+    "headlineHighlights": {
+      "red": "Achraf Hakimi",
+      "gold": "2026 CAF African Ballon d’Or"
+    },
+    "tags": [
+      "Achraf Hakimi",
+      "Sport"
+    ],
+    "content": [
+      "Achraf Hakimi has won the 2026 CAF Men’s Player of the Year award, retaining the crown he first claimed in 2025. CAF confirmed the result at its December 2 ceremony in Lagos, Nigeria. For Morocco’s captain and Paris Saint-Germain’s right-back, the achievement adds another individual distinction to a year shaped by major club victories and a World Cup quarter-final campaign. [CAF: official live results, 21:09 GMT, 2 December 2026](https://www.cafonline.com/news/live-blog-caf-awards-2026-updates-as-african-footballs-finest-gather-in-lagos/) [CAF: the five finalists and Hakimi’s club and national-team season, 25 November 2026](https://www.cafonline.com/news/hakimi-mane-brahim-diaz-saibari-and-pape-gueye-as-named-in-final-five-for-caf-mens-player-of-the-year-2026/)",
+      "## A second crown in Lagos",
+      "The award was presented at the Professor Wole Soyinka Centre for Culture and the Creative Arts, the National Theatre. Hakimi emerged from a final five completed by Morocco’s Brahim Díaz and Ismaël Saibari and Senegal’s Sadio Mané and Pape Gueye. CAF’s live results identify him as the winner, rather than merely a nominee or a pre-ceremony favourite. [CAF: official live results, 21:09 GMT, 2 December 2026](https://www.cafonline.com/news/live-blog-caf-awards-2026-updates-as-african-footballs-finest-gather-in-lagos/) [CAF: 2026 ceremony date, venue and programme, 30 November 2026](https://www.cafonline.com/news/caf-awards-2026-all-you-need-to-know/)",
+      "His consecutive wins in 2025 and 2026 make this a celebration of sustained excellence. For a defender, the recognition also invites a wider view of individual achievement: protecting space, supporting attacks and contributing to a successful team can matter as much as a headline goals total. The honour belongs to Hakimi, while the season behind it was built with teammates at club and international level. [CAF: official live results, 21:09 GMT, 2 December 2026](https://www.cafonline.com/news/live-blog-caf-awards-2026-updates-as-african-footballs-finest-gather-in-lagos/) [CAF: the five finalists and Hakimi’s club and national-team season, 25 November 2026](https://www.cafonline.com/news/hakimi-mane-brahim-diaz-saibari-and-pape-gueye-as-named-in-final-five-for-caf-mens-player-of-the-year-2026/)",
+      "[[HAKIMI41_710]]",
+      "## The PSG season behind the award",
+      "Paris retained the UEFA Champions League on May 30, 2026, defeating Arsenal 4-3 on penalties after a 1-1 draw in Budapest. UEFA’s match report places Hakimi in the starting defensive line. The final therefore supplies a concrete reference point for his season: participation in the team that successfully defended Europe’s leading club title, not an individual trophy won in isolation. [UEFA: Paris retain the Champions League against Arsenal, 30 May 2026](https://www.uefa.com/uefachampionsleague/news/02a5-20c02e59f219-15e92acdc717-1000--paris-retain-champions-league-holders-edge-arsenal-on-pena/)",
+      "Domestic consistency accompanied the European success. PSG secured the 2025-26 French league title with a 2-0 win at Lens on May 13. The club’s official report records a 14th league championship and a fifth consecutive title. These are team achievements, but they explain the competitive environment in which Hakimi’s performances were assessed. [Paris Saint-Germain: fifth consecutive French league title, 13 May 2026](https://www.psg.fr/content/le-paris-saint-germain-sacre-champion-de-france-pour-la-5e-fois-consecutive-psg-news-2025-2026)",
+      "### The assessment window matters",
+      "CAF’s guide defines the relevant period as January 1 to September 15, 2026. Voting ran from November 5 to 20, with coaches, captains, football experts, journalists and association representatives among the voting groups described by CAF. The confederation says PwC independently monitored the recording and counting of votes. Its guide does not turn the award into a simple tally of goals or trophies. [CAF: 2026 voting process and assessment period, 18 November 2026](https://www.cafonline.com/news/caf-awards-2026-in-lagos-voting-process-explained/)",
+      "## Morocco’s captain on another global stage",
+      "CAF’s finalist profile also highlights Hakimi’s role as Morocco reached the final of the AFCON Morocco 2025 tournament and the quarter-finals of the 2026 FIFA World Cup. The AFCON edition’s name should not be confused with the calendar year of its conclusion. His candidacy drew on both club and national-team football, rather than on PSG’s results alone. [CAF: the five finalists and Hakimi’s club and national-team season, 25 November 2026](https://www.cafonline.com/news/hakimi-mane-brahim-diaz-saibari-and-pape-gueye-as-named-in-final-five-for-caf-mens-player-of-the-year-2026/)",
+      "## What the African Ballon d’Or means",
+      "The familiar expression African Ballon d’Or refers here to CAF’s Men’s Player of the Year award. It is distinct from France Football’s global Ballon d’Or. CAF’s historical account traces the earlier magazine-run African honour to 1970 and its own award to 1992. Keeping those distinctions clear gives Hakimi’s achievement its proper place in African football’s history. [CAF: history of the Men’s Player of the Year award, 22 November 2026](https://www.cafonline.com/news/the-rich-history-of-the-caf-mens-player-of-the-year-award/)",
+      "His first senior CAF victory arrived in 2025, following a different PSG season that included the club’s first Champions League title. His young player awards in 2018 and 2019 belong to a separate category. The 2026 success therefore makes two senior crowns, a progression from early promise to repeated recognition at the highest level of the continental awards. [CAF: official live results, 21:09 GMT, 2 December 2026](https://www.cafonline.com/news/live-blog-caf-awards-2026-updates-as-african-footballs-finest-gather-in-lagos/) [Paris Saint-Germain: Hakimi’s first African Player of the Year award, 19 November 2025](https://www.psg.fr/content/achraf-hakimi-elu-meilleur-joueur-africain-de-l-annee-2025-psg-recompenses-caf-awards)",
+      "For readers following the wider journey, PRESDA’s [Hakimi career profile](/articles/achraf-hakimi-king-of-africa/) and [coverage of his foundation’s L’Walida programme](/articles/achraf-hakimi-foundation-lwalida-mothers-kenitra/) provide further context. In Lagos, the sporting message was clear: a defender who had already reached the summit returned to claim it again."
+    ],
+    "references": [
+      {
+        "name": "CAF: official live results, 21:09 GMT, 2 December 2026",
+        "url": "https://www.cafonline.com/news/live-blog-caf-awards-2026-updates-as-african-footballs-finest-gather-in-lagos/"
+      },
+      {
+        "name": "CAF: 2026 ceremony date, venue and programme, 30 November 2026",
+        "url": "https://www.cafonline.com/news/caf-awards-2026-all-you-need-to-know/"
+      },
+      {
+        "name": "CAF: the five finalists and Hakimi’s club and national-team season, 25 November 2026",
+        "url": "https://www.cafonline.com/news/hakimi-mane-brahim-diaz-saibari-and-pape-gueye-as-named-in-final-five-for-caf-mens-player-of-the-year-2026/"
+      },
+      {
+        "name": "CAF: 2026 voting process and assessment period, 18 November 2026",
+        "url": "https://www.cafonline.com/news/caf-awards-2026-in-lagos-voting-process-explained/"
+      },
+      {
+        "name": "UEFA: Paris retain the Champions League against Arsenal, 30 May 2026",
+        "url": "https://www.uefa.com/uefachampionsleague/news/02a5-20c02e59f219-15e92acdc717-1000--paris-retain-champions-league-holders-edge-arsenal-on-pena/"
+      },
+      {
+        "name": "Paris Saint-Germain: fifth consecutive French league title, 13 May 2026",
+        "url": "https://www.psg.fr/content/le-paris-saint-germain-sacre-champion-de-france-pour-la-5e-fois-consecutive-psg-news-2025-2026"
+      },
+      {
+        "name": "CAF: history of the Men’s Player of the Year award, 22 November 2026",
+        "url": "https://www.cafonline.com/news/the-rich-history-of-the-caf-mens-player-of-the-year-award/"
+      },
+      {
+        "name": "Paris Saint-Germain: Hakimi’s first African Player of the Year award, 19 November 2025",
+        "url": "https://www.psg.fr/content/achraf-hakimi-elu-meilleur-joueur-africain-de-l-annee-2025-psg-recompenses-caf-awards"
+      }
+    ],
+    "relatedSlugs": [
+      "achraf-hakimi-king-of-africa",
+      "achraf-hakimi-foundation-lwalida-mothers-kenitra",
+      "juan-mata-common-goal-one-percent-movement"
+    ],
+    "faq": [
+      {
+        "question": "What award did Achraf Hakimi win in 2026?",
+        "answer": "He won the CAF Men’s Player of the Year award. It is often called the African Ballon d’Or, but it is a separate honour from France Football’s global Ballon d’Or."
+      },
+      {
+        "question": "When and where was the ceremony?",
+        "answer": "CAF’s official results confirm the ceremony took place on December 2, 2026 in Lagos, Nigeria, at the Professor Wole Soyinka Centre for Culture and the Creative Arts, also known as the National Theatre."
+      },
+      {
+        "question": "How many senior CAF Player of the Year awards has he won?",
+        "answer": "Two: 2025 and 2026. His CAF young player awards in 2018 and 2019 are separate honours and should not be added to that senior total."
+      },
+      {
+        "question": "Which part of the season did CAF assess?",
+        "answer": "CAF’s voting guide specifies January 1 to September 15, 2026 for this category. Voting ran from November 5 to 20, so full calendar-year or full club-season statistics should not automatically be treated as award-period totals."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
     "id": "705",
     "slug": "michael-caine-dies-93-cinema-legacy",
     "title": "Michael Caine Dies at 93: Remembering a Cinema Legend",

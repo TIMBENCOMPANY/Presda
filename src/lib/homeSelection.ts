@@ -5,6 +5,7 @@ import type { Locale } from "@/lib/i18n/routing";
 // Homepage editorial placements only. Category selections remain independent.
 export const homeBreakingSlug = "cas-morocco-senegal-afcon-2025-verdict";
 export const homeHeroSlugs = [
+  "achraf-hakimi-caf-african-player-year-2026",
   "michael-caine-dies-93-cinema-legacy",
   "arnold-schwarzenegger-santa-man-with-the-bag",
   "yusra-mardini-sea-rescue-refugee-olympics",
