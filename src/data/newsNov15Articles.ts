@@ -1549,8 +1549,8 @@ export const newsNov15Articles: Article[] = [
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
-    "coverImage": "/articles/suleiman-magnificent-ottoman-power-law-culture.jpg",
-    "coverAlt": "AI historical illustration imagining Suleiman above an Istanbul skyline",
+    "coverImage": "/articles/suleiman-magnificent-ottoman-power-law-culture-council-hero.jpg",
+    "coverAlt": "AI-assisted illustration of Suleiman seated with advisers in an Ottoman-style council chamber",
     "headlineHighlights": {
       "red": "Suleiman the Magnificent",
       "gold": "Power and Culture"

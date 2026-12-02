@@ -5,19 +5,19 @@ import type { Locale } from "@/lib/i18n/routing";
 // Homepage editorial placements only. Category selections remain independent.
 export const homeBreakingSlug = "cas-morocco-senegal-afcon-2025-verdict";
 export const homeHeroSlugs = [
-  homeBreakingSlug,
-  "bts-mama-awards-2026-five-wins-two-grand-prizes",
-  "turkiye-first-three-kizilelma-unmanned-fighter-jets-2026",
-  "chris-brown-temporary-12000-monthly-child-support",
-  "makkah-clock-tower-guinness-highest-museum-observation-deck",
-  "anthropic-record-ipo-employee-paper-wealth-2026",
-  "achraf-hakimi-foundation-lwalida-mothers-kenitra",
-  "nike-formula-1-apparel-uniform-partner-2027",
-  "kylie-jenner-timothee-chalamet-lakers-kiss-november-2026",
-  "gareth-bale-retirement-golf-business-par59",
-  "levi-mcconaughey-hollywood-films-lost-bus-warrior-kid",
-  "divock-origi-harvard-crossover-business-retirement",
-  "andrea-pirlo-pratum-coller-family-wine-business"
+  "michael-caine-dies-93-cinema-legacy",
+  "arnold-schwarzenegger-santa-man-with-the-bag",
+  "yusra-mardini-sea-rescue-refugee-olympics",
+  "sylvester-stallone-rocky-life-changing-film",
+  "juan-mata-common-goal-one-percent-movement",
+  "hannibal-barca-alps-elephants-carthage",
+  "invention-telescope-lippershey-galileo",
+  "suleiman-magnificent-ottoman-power-law-culture",
+  "leshan-giant-buddha-ninety-year-construction",
+  "caliphate-cordoba-al-andalus-knowledge-history",
+  "best-travel-destinations-2026-tripadvisor-top-10",
+  "dhl-founders-history-international-delivery",
+  "why-bluetooth-named-harald-viking-king"
 ] as const;
 
 // Keep the existing latest/more feeds independent of this carousel-only change.
