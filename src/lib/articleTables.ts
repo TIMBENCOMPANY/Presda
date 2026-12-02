@@ -8,6 +8,202 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[SPOTLIGHT39_705]]": {
+    "caption": "Michael Caine: selected life and career milestones",
+    "headers": [
+      "Year",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1933",
+        "Born Maurice Joseph Micklewhite in south London"
+      ],
+      [
+        "1964",
+        "Zulu brings a major screen breakthrough"
+      ],
+      [
+        "1965–1966",
+        "The Ipcress File and Alfie establish contrasting leading roles"
+      ],
+      [
+        "1969–1971",
+        "The Italian Job and Get Carter deepen his screen reputation"
+      ],
+      [
+        "1987",
+        "Supporting Actor Oscar for Hannah and Her Sisters"
+      ],
+      [
+        "2000",
+        "Second Supporting Actor Oscar, knighthood and BAFTA Fellowship"
+      ],
+      [
+        "2005–2012",
+        "Plays Alfred in Christopher Nolan’s Batman trilogy"
+      ],
+      [
+        "2023",
+        "Appears opposite Glenda Jackson in The Great Escaper"
+      ],
+      [
+        "1 December 2026",
+        "Family announces his death at 93"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[SPOTLIGHT39_706]]": {
+    "caption": "Schwarzenegger’s comedy career and the verified release timeline",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1988",
+        "Twins pairs Schwarzenegger with Danny DeVito"
+      ],
+      [
+        "1990",
+        "Kindergarten Cop combines comedy and police action"
+      ],
+      [
+        "1996",
+        "Jingle All the Way places him in a Christmas comedy"
+      ],
+      [
+        "30 September 2026",
+        "Amazon publishes its release guide and Prime Video posts an official teaser"
+      ],
+      [
+        "2 November 2026",
+        "Amazon updates the guide with its trailer coverage"
+      ],
+      [
+        "2 December 2026",
+        "Announced global Prime Video premiere of The Man with the Bag"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[SPOTLIGHT39_707]]": {
+    "caption": "Rocky: the film and the career milestones",
+    "headers": [
+      "Year",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1975",
+        "Ali’s fight with Chuck Wepner helps inspire Stallone, according to his later account"
+      ],
+      [
+        "1976",
+        "Rocky is released, written by and starring Stallone"
+      ],
+      [
+        "1977",
+        "The film wins three Oscars from ten nominations"
+      ],
+      [
+        "2006",
+        "Rocky is selected for the US National Film Registry"
+      ],
+      [
+        "2015",
+        "Creed returns Stallone to the role in a new generation’s story"
+      ],
+      [
+        "2016",
+        "Stallone receives a supporting actor Oscar nomination for Creed"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[SPOTLIGHT39_708]]": {
+    "caption": "From an existing network to a shared movement",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "2002",
+        "streetfootballworld begins building its football-for-social-change network"
+      ],
+      [
+        "4 August 2017",
+        "Mata announces his salary pledge and invites football to join Common Goal"
+      ],
+      [
+        "2020",
+        "The Global Goal 5 Accelerator, later Equal Play Effect, is launched"
+      ],
+      [
+        "2021",
+        "streetfootballworld and Common Goal unite under the Common Goal name"
+      ],
+      [
+        "2 December 2026",
+        "Official website lists Mata and Sharon Thorne as co-chairs; pledge page reports €15 million-plus mobilised"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[SPOTLIGHT39_709]]": {
+    "caption": "Yusra Mardini: a documented chronology",
+    "headers": [
+      "Year or date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1998",
+        "Born in Syria; grows up in Damascus"
+      ],
+      [
+        "2012",
+        "Represents Syria at the short-course world championships in Istanbul"
+      ],
+      [
+        "2015",
+        "Flees Syria; helps keep a boat afloat with her sister and other swimmers; reaches Germany"
+      ],
+      [
+        "2016",
+        "Competes for the first Refugee Olympic Team at Rio"
+      ],
+      [
+        "27 April 2017",
+        "Appointed a UNHCR Goodwill Ambassador"
+      ],
+      [
+        "2018",
+        "Her memoir Butterfly is published"
+      ],
+      [
+        "2021",
+        "Competes at the postponed Tokyo 2020 Games and serves as a team flagbearer"
+      ],
+      [
+        "2022",
+        "The biographical drama The Swimmers brings the sisters’ story to a wider audience"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[EMPIRES38_700]]": {
     "caption": "Hannibal: key dates and turning points",
     "headers": [
