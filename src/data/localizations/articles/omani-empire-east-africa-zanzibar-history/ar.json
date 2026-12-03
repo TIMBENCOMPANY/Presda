@@ -1,0 +1,206 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/omani-empire-east-africa-zanzibar-history/",
+  "path": "/ar/articles/omani-empire-east-africa-zanzibar-history/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-03",
+    "terminologyChecked": true
+  },
+  "title": "الإمبراطورية العمانية: حين حكمت قوة عربية أجزاء من شرق أفريقيا",
+  "seoTitle": "الإمبراطورية العمانية: مسقط وزنجبار وشرق أفريقيا",
+  "seoTitleAbsolute": true,
+  "description": "تاريخ الإمبراطورية العمانية من مسقط ومومباسا إلى زنجبار، مع تجارة القرنفل والعبودية والمجتمعات السواحيلية وانقسام السلطنتين.",
+  "excerpt": "تاريخ الإمبراطورية العمانية من مسقط ومومباسا إلى زنجبار، مع تجارة القرنفل والعبودية والمجتمعات السواحيلية وانقسام السلطنتين.",
+  "headlineHighlights": {
+    "red": "الإمبراطورية العمانية",
+    "gold": "شرق أفريقيا"
+  },
+  "keywords": [
+    "الإمبراطورية العمانية",
+    "شرق أفريقيا"
+  ],
+  "searchIntent": "تاريخ الإمبراطورية العمانية من مسقط ومومباسا إلى زنجبار، مع تجارة القرنفل والعبودية والمجتمعات السواحيلية وانقسام السلطنتين.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-03",
+  "updatedAt": "2026-12-03",
+  "image": {
+    "src": "/articles/omani-empire-east-africa-zanzibar-history.jpg",
+    "alt": "رسم تاريخي بمساعدة الذكاء الاصطناعي لحاكم عماني متخيّل على متن سفينة قرب حصن ساحلي",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "كانت الإمبراطورية العمانية منظومة بحرية متغيرة تربط جنوب شرق الجزيرة العربية بموانئ وجزر في غرب المحيط الهندي. سيطر حكامها على أراض في أجزاء من ساحل شرق أفريقيا أو طالبوا بها، وربط التجار مسقط وزنجبار والهند والخليج. وبلغت أوج حضورها في القرن التاسع عشر عندما أصبحت زنجبار مركزا مهما للأسرة الحاكمة والتجارة والإنتاج الزراعي. [المصدر · www.fm.gov.om](https://www.fm.gov.om/en/about-oman/state/history/) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/pe/persiangulfstate00metz_0/persiangulfstate00metz_0.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "من مسقط إلى قوة بحرية"
+    },
+    {
+      "type": "paragraph",
+      "text": "شارك البحارة العمانيون في تبادل المحيط الهندي قبل التوسع الإمبراطوري بزمن طويل. وربطت الرياح الموسمية طرق الجزيرة العربية وأفريقيا وجنوب آسيا بعالم تجاري متصل. واعتمدت الموانئ على المنتجين في الداخل والتحالفات السياسية. وأدخل احتلال البرتغاليين مسقط مطلع القرن السادس عشر قوة تجارية مسلحة أخرى إلى شبكات قائمة بالفعل. [المصدر · www.fm.gov.om](https://www.fm.gov.om/en/about-oman/state/history/) [المصدر · en.unesco.org](https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/the_contributions_of_the_islamic_culture_for_the_maritime_silk_route_0.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "في 1650 طردت القوات العمانية البرتغاليين من مسقط. وتحدّى التوسع البحري في عهد اليعاربة مواقع البرتغال بشرق أفريقيا. وكان سقوط حصن يسوع في مومباسا بيد العمانيين سنة 1698 منعطفا بارزا. واستمرت بعده مطالب القوى البرتغالية والعمانية والمحلية في التداخل؛ فلم يؤد فتح حصن إلى إدارة موحدة فورية لكل الساحل. [المصدر · www.fm.gov.om](https://www.fm.gov.om/en/about-oman/state/history/) [المصدر · whc.unesco.org](https://whc.unesco.org/uploads/nominations/1295rev.pdf)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[HERITAGE42_713]]",
+      "caption": "محطات التوسع العماني وحدوده",
+      "headings": [
+        "التاريخ",
+        "الدلالة التاريخية"
+      ],
+      "rows": [
+        [
+          "1650",
+          "طرد البرتغاليين من مسقط"
+        ],
+        [
+          "1698",
+          "استيلاء القوات العمانية على حصن يسوع في مومباسا"
+        ],
+        [
+          "أربعينيات القرن الثامن عشر",
+          "تأسيس حكم البوسعيد بقيادة أحمد بن سعيد"
+        ],
+        [
+          "ثلاثينيات القرن التاسع عشر–نحو 1840",
+          "تطور زنجبار مقرا ملكيا رئيسيا"
+        ],
+        [
+          "1856",
+          "وفاة سعيد بن سلطان ونزاع الخلافة"
+        ],
+        [
+          "1861",
+          "التحكيم البريطاني يكرس انفصال السلطنتين"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "الأسر الحاكمة والسلطات المحلية وحدود النفوذ"
+    },
+    {
+      "type": "paragraph",
+      "text": "أضعفت النزاعات الداخلية والتدخلات الفارسية عمان في القرن الثامن عشر. وأسس أحمد بن سعيد أسرة البوسعيد في أربعينيات ذلك القرن. واحتاجت سلطتها إلى التفاوض مع المجتمعات الساحلية والزعامات القبلية والمؤسسات الدينية والسياسية في الداخل. وكان للتقليد الإباضي دور مهم في عمان، بينما ضمت الأراضي الأفريقية مجتمعات إسلامية ودينية متنوعة. [المصدر · www.fm.gov.om](https://www.fm.gov.om/en/about-oman/state/history/) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/pe/persiangulfstate00metz_0/persiangulfstate00metz_0.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "عمل النفوذ الإمبراطوري غالبا عبر الموانئ والولاة وعوائد الجمارك والتحالف مع النخب القائمة. وقاوم حكام المزاريع في مومباسا، مثلا، السلطة المطالب بها من مسقط. واختلف مقدار السيطرة باختلاف المكان والعقد الزمني. وقد تخفي خرائط الساحل الملوّن بلون واحد تفاوت السيادة واستمرار دور المجتمعات الأفريقية في صنع تاريخها. [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/pe/persiangulfstate00metz_0/persiangulfstate00metz_0.pdf) [المصدر · www.qdl.qa](https://www.qdl.qa/en/archive/81055/vdc_100023935572.0x000020)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا أصبحت زنجبار مركزية؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "في عهد سعيد بن سلطان خلال النصف الأول من القرن التاسع عشر، أصبحت زنجبار مقرا ملكيا رئيسيا ومركزا تجاريا. وتدرج الانتقال خلال ثلاثينيات القرن وحول 1840، مما يفسر اختلاف تواريخ نقل العاصمة في الروايات. وظلت مسقط مهمة، إذ حكمت الأسرة منظومة بحرية لم تثبت مراكزها السياسية والاقتصادية في مدينة واحدة على الدوام. [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/pe/persiangulfstate00metz_0/persiangulfstate00metz_0.pdf) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/173/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تحفظ شوارع المدينة الحجرية ومبانيها تفاعل المؤثرات السواحيلية والعربية والهندية والأوروبية. فقد طورت المجتمعات الساحلية الأفريقية المدن والإسلام والتجارة البعيدة قبل الحكم العماني. وأعاد البلاط والبيوت التجارية تشكيل هذا الوسط في القرن التاسع عشر دون أن يبتدعوا الحضارة السواحيلية. وكان للتجار الهنود أيضا دور كبير في الائتمان والتبادل. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/173/) [المصدر · www.degruyterbrill.com](https://www.degruyterbrill.com/de/document/doi/10.1515/9780748674619-011/html)"
+    },
+    {
+      "type": "heading",
+      "text": "التجارة والمزارع والعمل المستعبَد"
+    },
+    {
+      "type": "paragraph",
+      "text": "ارتبطت مزارع القرنفل وصادرات العاج والاتجار بالمستعبدين بازدهار زنجبار في القرن التاسع عشر. عمل أفارقة مستعبَدون في الزراعة والمنازل، ونُقلوا عبر شبكات تجارية عنيفة. وامتدت طرق القوافل داخل القارة، جامعة وسطاء أفارقة وتجارا ساحليين وطلبا من الخارج. وتُعد المعاناة والتهجير ومقاومة المستعبدين عناصر مركزية في هذا التاريخ الاقتصادي. [المصدر · www.degruyterbrill.com](https://www.degruyterbrill.com/de/document/doi/10.1515/9780748674619-011/html) [المصدر · publication.codesria.org](https://publication.codesria.org/index.php/pub/catalog/download/37/120/282?inline=1)"
+    },
+    {
+      "type": "subheading",
+      "text": "تقييد التجارة لم يكن تحريرا فوريا"
+    },
+    {
+      "type": "paragraph",
+      "text": "قيّدت معاهدات بريطانية جوانب من تجارة الرقيق تدريجيا، ومنها اتفاق مورسبي سنة 1822، مع تغير النصوص وتطبيقها. وكان إغلاق مسار تصدير أو سوق وإلغاء الوضع القانوني للعبودية إجراءات مختلفة. كما وسعت السياسة البريطانية المناهضة للرق نفوذها الاستراتيجي. ويجب بحث آثارها إلى جانب سعي الأفارقة للحرية ومصالح أصحاب المزارع. [المصدر · www.degruyterbrill.com](https://www.degruyterbrill.com/de/document/doi/10.1515/9780748674619-011/html) [المصدر · publication.codesria.org](https://publication.codesria.org/index.php/pub/catalog/download/37/120/282?inline=1)"
+    },
+    {
+      "type": "heading",
+      "text": "الدبلوماسية وانقسام السلطنتين"
+    },
+    {
+      "type": "paragraph",
+      "text": "أقامت عمان علاقات مع بريطانيا وفرنسا والولايات المتحدة. وتوضح المعاهدة التجارية مع الولايات المتحدة سنة 1833 سعي البلاط لتنويع شركائه. وأتاحت هذه الصلات فرصا تجارية، لكنها عرضت الأسرة الحاكمة أيضا للضغط الخارجي. وإلى جانب المعاهدات والقوة البحرية، بقي تحصيل العائدات والحفاظ على التحالفات أساسا لمكانة الحكام. [المصدر · www.fm.gov.om](https://www.fm.gov.om/en/about-oman/state/history/) [المصدر · www.degruyterbrill.com](https://www.degruyterbrill.com/de/document/doi/10.1515/9780748674619-011/html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "أشعلت وفاة سعيد بن سلطان سنة 1856 نزاعا على الخلافة. وحكم ابناه ثويني وماجد الفرعين العماني والزنجبارِي، ثم كرّس التحكيم البريطاني سنة 1861 انفصالهما. أنهى الانقسام الوحدة السياسية للأسرة، لا جميع الروابط الثقافية والتجارية. وتطور تاريخ زنجبار السياسي مستقلا عن عمان مع استمرار صلات الأسر واللغة والحركة البحرية. [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/pe/persiangulfstate00metz_0/persiangulfstate00metz_0.pdf) [المصدر · www.qdl.qa](https://www.qdl.qa/en/archive/81055/vdc_100023935572.0x000020) [المصدر · www.degruyterbrill.com](https://www.degruyterbrill.com/de/document/doi/10.1515/9780748674619-011/html)"
+    },
+    {
+      "type": "heading",
+      "text": "قراءة إرث الإمبراطورية"
+    },
+    {
+      "type": "paragraph",
+      "text": "يكشف حصن يسوع والمدينة الحجرية والأرشيف جوانب مختلفة من التاريخ: التنافس المسلح والتبادل الحضري والتدخل الاستعماري والاستغلال. وتقدم المراسلات الملكية والتقارير الأوروبية أدلة مهمة تحمل أيضا أولويات أصحابها. وتوازن القراءة التاريخية بينها وبين الدراسات الأفريقية، فتجمع بين الصلات العابرة للثقافات والإكراه الذي أسهم في بناء الثروة والسلطة. [المصدر · whc.unesco.org](https://whc.unesco.org/uploads/nominations/1295rev.pdf) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/173/) [المصدر · publication.codesria.org](https://publication.codesria.org/index.php/pub/catalog/download/37/120/282?inline=1)"
+    },
+    {
+      "type": "paragraph",
+      "text": "لمنظور آخر للمحيط الهندي، اقرأ [تاريخ رحلات تشنغ خه](/articles/zheng-he-chinese-admiral-seven-indian-ocean-voyages/)، وقارن المنظومة البحرية بالروابط القارية لإمبراطورية [كانم وبرنو](/articles/kanem-bornu-empire-lake-chad-history/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.fm.gov.om",
+      "url": "https://www.fm.gov.om/en/about-oman/state/history/"
+    },
+    {
+      "label": "المصدر · tile.loc.gov",
+      "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/pe/persiangulfstate00metz_0/persiangulfstate00metz_0.pdf"
+    },
+    {
+      "label": "المصدر · en.unesco.org",
+      "url": "https://en.unesco.org/silkroad/sites/default/files/knowledge-bank-article/the_contributions_of_the_islamic_culture_for_the_maritime_silk_route_0.pdf"
+    },
+    {
+      "label": "المصدر · whc.unesco.org",
+      "url": "https://whc.unesco.org/uploads/nominations/1295rev.pdf"
+    },
+    {
+      "label": "المصدر · www.qdl.qa",
+      "url": "https://www.qdl.qa/en/archive/81055/vdc_100023935572.0x000020"
+    },
+    {
+      "label": "المصدر · whc.unesco.org",
+      "url": "https://whc.unesco.org/en/list/173/"
+    },
+    {
+      "label": "المصدر · www.degruyterbrill.com",
+      "url": "https://www.degruyterbrill.com/de/document/doi/10.1515/9780748674619-011/html"
+    },
+    {
+      "label": "المصدر · publication.codesria.org",
+      "url": "https://publication.codesria.org/index.php/pub/catalog/download/37/120/282?inline=1"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل حكمت عمان شرق أفريقيا كله؟",
+      "answer": "لا. شمل نفوذها موانئ وجزرا وأراضي ساحلية متغيرة، مع تفاوت السيطرة واستمرار سلطات محلية."
+    },
+    {
+      "question": "متى أصبحت زنجبار عاصمة؟",
+      "answer": "تدرج انتقال البلاط خلال ثلاثينيات القرن التاسع عشر وحول 1840. وتشير التواريخ المختلفة إلى مراحل متعددة، مع بقاء مسقط مهمة."
+    },
+    {
+      "question": "هل كانت العبودية جزءا من الاقتصاد؟",
+      "answer": "نعم. عمل أفارقة مستعبَدون في مزارع القرنفل والمنازل، وكانت تجارة الرقيق مركزية في نظام زنجبار التجاري في القرن التاسع عشر."
+    },
+    {
+      "question": "لماذا انفصلت عمان وزنجبار؟",
+      "answer": "أدت وفاة سعيد بن سلطان في 1856 إلى نزاع على الخلافة، وكرّس التحكيم البريطاني في 1861 قيام سلطنتين منفصلتين."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

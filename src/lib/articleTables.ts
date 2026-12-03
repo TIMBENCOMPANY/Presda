@@ -8,6 +8,186 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[HERITAGE42_711]]": {
+    "caption": "Key dates in Abdelkader’s life",
+    "headers": [
+      "Date",
+      "Documented context"
+    ],
+    "rows": [
+      [
+        "Around 1808",
+        "Birth near Mascara; dating is approximate"
+      ],
+      [
+        "1832",
+        "Recognition as emir in western Algeria"
+      ],
+      [
+        "1834 and 1837",
+        "Desmichels agreement and Treaty of Tafna"
+      ],
+      [
+        "1847–1852",
+        "Surrender followed by captivity in France"
+      ],
+      [
+        "1860",
+        "Protection of threatened Christians in Damascus"
+      ],
+      [
+        "1883 and 1966",
+        "Death in Damascus; later reburial in Algeria"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[HERITAGE42_712]]": {
+    "caption": "The road to independence",
+    "headers": [
+      "Date",
+      "Significance"
+    ],
+    "rows": [
+      [
+        "1830",
+        "Capture of Algiers; conquest expands over subsequent decades"
+      ],
+      [
+        "May 1945",
+        "Violence and repression in the Sétif, Guelma and Kherrata region"
+      ],
+      [
+        "November 1, 1954",
+        "FLN launches the independence struggle"
+      ],
+      [
+        "March 18–19, 1962",
+        "Évian agreements followed by the ceasefire"
+      ],
+      [
+        "July 1 and 3, 1962",
+        "Referendum, French recognition and transfer of sovereignty"
+      ],
+      [
+        "July 5, 1962",
+        "Independence celebrated; national commemorative date"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[HERITAGE42_713]]": {
+    "caption": "Milestones and limits of Omani expansion",
+    "headers": [
+      "Date",
+      "Historical significance"
+    ],
+    "rows": [
+      [
+        "1650",
+        "Portuguese expelled from Muscat"
+      ],
+      [
+        "1698",
+        "Omani forces take Fort Jesus at Mombasa"
+      ],
+      [
+        "1740s",
+        "Ahmad bin Said establishes Al Bu Said rule"
+      ],
+      [
+        "1830s–around 1840",
+        "Zanzibar develops as a principal royal center"
+      ],
+      [
+        "1856",
+        "Death of Said bin Sultan and succession dispute"
+      ],
+      [
+        "1861",
+        "British arbitration formalizes separate sultanates"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[HERITAGE42_714]]": {
+    "caption": "A chronology with changing states",
+    "headers": [
+      "Period",
+      "Historical landmark"
+    ],
+    "rows": [
+      [
+        "By the ninth century",
+        "Kanem appears in Arabic geographical writing"
+      ],
+      [
+        "Late eleventh century",
+        "Hummay and the Muslim court tradition"
+      ],
+      [
+        "Late fourteenth century",
+        "Sayfawa political center shifts toward Bornu"
+      ],
+      [
+        "Late fifteenth century",
+        "Ali Gaji and consolidation at Ngazargamu"
+      ],
+      [
+        "Later sixteenth century",
+        "Idris Alooma; exact reign dates vary by reconstruction"
+      ],
+      [
+        "1846 and 1893",
+        "End of Sayfawa dynasty; later conquest by Rabih"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[HERITAGE42_715]]": {
+    "caption": "The Mauryan Empire in key facts",
+    "headers": [
+      "Period or feature",
+      "Evidence and qualification"
+    ],
+    "rows": [
+      [
+        "Around 321–185 BCE",
+        "Conventional dynasty dates; the foundation is approximate"
+      ],
+      [
+        "Capital",
+        "Pataliputra, near modern Patna"
+      ],
+      [
+        "Early rulers",
+        "Chandragupta Maurya, Bindusara and Ashoka"
+      ],
+      [
+        "Around 261 BCE",
+        "Common dating of the Kalinga conquest"
+      ],
+      [
+        "Imperial reach",
+        "Much of the subcontinent; the far south remained outside direct rule"
+      ],
+      [
+        "Primary evidence",
+        "Ashoka’s inscriptions; other literary accounts require source criticism"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[HAKIMI41_710]]": {
     "caption": "Key facts: Hakimi’s 2026 CAF award",
     "headers": [
