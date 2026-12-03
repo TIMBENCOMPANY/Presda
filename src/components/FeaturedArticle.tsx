@@ -1,7 +1,7 @@
 import { CategoryBadge } from "@/components/CategoryBadge";
 import { HeadlineText } from "@/components/HeadlineText";
 import { ArrowRight } from "lucide-react";
-import Image from "next/image";
+import Image from "@/components/StaticImage";
 import Link from "next/link";
 import type { Article } from "@/data/articles";
 import { getArticleHeroImagePosition } from "@/lib/articleImages";

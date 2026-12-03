@@ -4,7 +4,7 @@ import type { Locale } from "@/lib/i18n/routing";
 import { listingMessages, listingDate } from "@/lib/i18n/listing-messages";
 import { localizedCategories } from "@/lib/i18n/messages";
 import { ArrowRight } from "lucide-react";
-import Image from "next/image";
+import Image from "@/components/StaticImage";
 import Link from "next/link";
 import type { ArticleCardRecord } from "@/lib/articleCards";
 import { HomeImage } from "@/components/HomeImage";

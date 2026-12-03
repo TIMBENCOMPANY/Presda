@@ -1,5 +1,12 @@
 const baseUrl = (process.env.BASE_URL || "http://localhost:3000").replace(/\/$/, "");
 const canonicalHost = "https://presda.com";
+const target = new URL(baseUrl);
+if (target.hostname === "presda.com" || target.hostname.endsWith(".presda.com")) {
+  throw new Error("Use the offline build gate or a local/preview BASE_URL; bulk production validation is disabled.");
+}
+const cache = new Map();
+let requests = 0;
+const maxRequests = Number(process.env.MAX_REQUESTS || 7000);
 
 function unique(values) {
   return [...new Set(values)];
@@ -12,10 +19,31 @@ function assert(condition, message, errors) {
 }
 
 async function fetchText(url) {
-  const response = await fetch(url, { redirect: "manual" });
+  if (++requests > maxRequests) throw new Error(`Validation request limit ${maxRequests} reached`);
+  const response = await fetch(url, { redirect: "manual", signal: AbortSignal.timeout(30000) });
   const text = await response.text();
-
+  // Keep compact destination results, never thousands of article bodies.
+  cache.set(url, { status: response.status, location: response.headers.get("location") });
   return { response, text };
+}
+
+async function checkDestination(url, seen = new Set()) {
+  if (seen.has(url) || seen.size > 2) return false;
+  seen.add(url);
+  if (!cache.has(url)) {
+    if (++requests > maxRequests) throw new Error(`Validation request limit ${maxRequests} reached`);
+    const response = await fetch(url, { method: "HEAD", redirect: "manual", signal: AbortSignal.timeout(30000) });
+    cache.set(url, { status: response.status, location: response.headers.get("location") });
+  }
+  const response = cache.get(url);
+  if (response.status >= 300 && response.status < 400) {
+    const location = response.location;
+    if (!location) return false;
+    const next = new URL(location, url);
+    if (next.origin !== target.origin) return false;
+    return checkDestination(next.href, seen);
+  }
+  return response.status === 200;
 }
 
 function getCanonical(html) {
@@ -55,9 +83,7 @@ async function validate() {
 
   assert(sitemapResponse.status === 200, `sitemap.xml returned ${sitemapResponse.status}`, errors);
 
-  const articleCanonicals = unique(
-    [...sitemap.matchAll(/<loc>(https:\/\/presda\.com\/articles\/[^<]+\/)<\/loc>/g)].map((match) => match[1])
-  );
+  const articleCanonicals = [...sitemap.matchAll(/<loc>(https:\/\/presda\.com\/(?:fr\/|ar\/|es\/)?articles\/[^<]+\/)<\/loc>/g)].map((match) => match[1]);
 
   assert(articleCanonicals.length > 0, "sitemap contains no article URLs", errors);
 
@@ -79,8 +105,10 @@ async function validate() {
 
     assert(response.status === 200, `${path} returned ${response.status}`, errors);
     assert(response.status < 300 || response.status >= 400, `${path} redirected instead of returning a clean 200`, errors);
-    assert(getCanonical(html) === canonical, `${path} canonical mismatch: ${getCanonical(html) || "missing"}`, errors);
-    assert(!/noindex|nofollow/i.test(html), `${path} contains noindex/nofollow`, errors);
+    assert(getCanonical(html) && new URL(getCanonical(html)).href === new URL(canonical).href, `${path} canonical mismatch: ${getCanonical(html) || "missing"}`, errors);
+    const robotTags = [...html.matchAll(/<meta\b[^>]*name="(?:robots|googlebot)"[^>]*>/gi)].map(match => match[0]);
+    assert(!robotTags.some(tag => /content="[^"]*\bnoindex\b/i.test(tag)), `${path} contains noindex`, errors);
+    assert(!/\bnoindex\b/i.test(response.headers.get("x-robots-tag") || ""), `${path} HTTP noindex`, errors);
     assert(/<title>[^<]+<\/title>/.test(html), `${path} missing title tag`, errors);
     assert(/<meta name="description" content="[^"]+"/.test(html), `${path} missing meta description`, errors);
     assert(/property="og:title"/.test(html), `${path} missing Open Graph title`, errors);
@@ -98,8 +126,7 @@ async function validate() {
     assert(/<img[^>]+alt="[^"]+"/i.test(html) || /<img[^>]+alt='[^']+'/i.test(html), `${path} missing rendered image alt text`, errors);
 
     for (const href of links) {
-      const linked = await fetch(`${baseUrl}${href}`, { redirect: "manual" });
-      assert(linked.status < 400, `${path} links to broken internal URL ${href} (${linked.status})`, errors);
+      assert(await checkDestination(`${baseUrl}${href}`), `${path} links to broken internal URL or redirect chain ${href}`, errors);
     }
   }
 

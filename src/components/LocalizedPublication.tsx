@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/StaticImage";
 import { ArticleLayout } from "@/components/ArticleLayout";
 import { getArticleBySlug, getRelatedArticles } from "@/data/articles";
 import { translationArticle } from "@/lib/i18n/article-presentation";

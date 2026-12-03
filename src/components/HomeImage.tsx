@@ -1,6 +1,7 @@
 "use client";
 
-import Image, { type ImageProps } from "next/image";
+import Image from "@/components/StaticImage";
+import type { ImageProps } from "next/image";
 import { useState } from "react";
 
 /** Keep home images visible when Vercel cannot serve an optimized variant. */

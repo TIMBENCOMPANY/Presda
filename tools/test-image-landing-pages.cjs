@@ -76,6 +76,9 @@ for (const edition of editions) {
   checkPage(html, edition.path, edition.locale);
   const hero = [...html.matchAll(/<img\b[^>]*>/g)].map(m => attributes(m[0])).find(i => i.class?.includes('article-hero-image'));
   assert.ok(hero?.src && hero.width && hero.height, `${edition.path}: dimensioned SSR hero`);
+  const preloads = [...html.matchAll(/<link\b[^>]*>/g)].map(m => ({ ...attributes(m[0]), index: m.index })).filter(link => link.rel === 'preload' && link.as === 'image' && (hero.srcset ? link.imagesrcset === hero.srcset : link.href === hero.src));
+  assert.equal(preloads.length, 1, `${edition.path}: one matching hero preload`);
+  assert.ok(preloads[0].index < html.indexOf('</head>'), `${edition.path}: hero preload remains in head`);
   assert.equal(hero.alt, edition.alt, `${edition.path}: reviewed localized hero alt`);
   assert.ok(owners.get(hero.src)?.has(edition.slug), `${edition.path}: own hero artwork`);
   const imageUrls = articleSitemapImages(edition.source);

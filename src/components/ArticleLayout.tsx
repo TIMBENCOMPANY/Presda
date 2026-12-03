@@ -192,7 +192,7 @@ import { HumanEvolutionGraphics } from "@/components/HumanEvolutionGraphics";
 import { messages, localizedCategories } from "@/lib/i18n/messages";
 import type { Locale } from "@/lib/i18n/routing";
 import type { LocalizedBlock } from "@/lib/i18n/content";
-import Image from "next/image";
+import Image from "@/components/StaticImage";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import type { Article } from "@/data/articles";
@@ -392,7 +392,7 @@ export function ArticleLayout({ article, relatedArticles, locale = "en", canonic
 
   return (
     <main className="home-page" data-article-locale={locale}>
-      {locale !== "en" && (article.slug in preparedHeroesOct31HeroCaptions || article.slug in scienceAiNov01HeroCaptions || article.slug in discoveriesSportNov01HeroCaptions || article.slug in featuresNov01HeroCaptions || article.slug in travelCultureNov03HeroCaptions || article.slug in natureHistoryNov04HeroCaptions || article.slug in worldWildlifeNov04HeroCaptions || article.slug in natureSportTechNov05HeroCaptions || article.slug in mindExistenceNov05HeroCaptions || article.slug in historySportNov06HeroCaptions || article.slug in greenMarchNov06HeroCaptions || article.slug in worldBusinessNov02HeroCaptions) && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([
+      {locale !== "en" && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd([
         { name: t.home, url: languageDestination("/", locale, translationRoutes) },
         { name: t.articles, url: languageDestination("/articles/", locale, translationRoutes) },
         { name: localizedCategories[locale][article.category], url: languageDestination(`/category/${toCategorySlug(article.category)}/`, locale, translationRoutes) },

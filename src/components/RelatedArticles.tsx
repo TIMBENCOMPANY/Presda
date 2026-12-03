@@ -3,7 +3,7 @@ import { articleLabels, localizedReadingTime } from "@/lib/i18n/article-presenta
 import { localizedCategories } from "@/lib/i18n/messages";
 import type { Locale } from "@/lib/i18n/routing";
 import type { Article } from "@/data/articles";
-import Image from "next/image";
+import Image from "@/components/StaticImage";
 import Link from "next/link";
 import { HeadlineText } from "@/components/HeadlineText";
 import { getArticleCardImage, getArticleCardImagePosition } from "@/lib/articleImages";
