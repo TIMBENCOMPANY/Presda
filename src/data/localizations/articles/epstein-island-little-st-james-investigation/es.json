@@ -172,7 +172,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2022 fue condenada a 20 años de prisión."
+      "text": "En 2022 fue condenada a 20 años de prisión. [Departamento de Justicia: sentencia de Maxwell, 28 de junio de 2022](https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse)"
     },
     {
       "type": "paragraph",
@@ -484,6 +484,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Departamento de Justicia: sentencia de Maxwell, 28 de junio de 2022",
+      "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
+    },
     {
       "label": "Fiscalía federal del Distrito Sur de Nueva York: acusación contra Epstein y documentos del proceso de Maxwell",
       "url": "https://www.justice.gov/usao-sdny"

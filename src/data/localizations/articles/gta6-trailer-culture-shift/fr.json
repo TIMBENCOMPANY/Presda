@@ -15,8 +15,8 @@
     "red": "GTA VI",
     "gold": "PHÉNOMÈNE CULTUREL"
   },
-  "seoTitle": "GTA 6 : date de sortie, prix, records et phénomène culturel",
-  "description": "Le point vérifié sur GTA 6 : sortie, Vice City, Jason et Lucia, records des bandes-annonces, ventes de GTA V, rumeurs de budget et impact culturel.",
+  "seoTitle": "GTA VI : records des bandes-annonces et phénomène culturel",
+  "description": "Comment GTA VI est devenu un phénomène avant sa sortie : records, ventes de GTA V et rumeurs de budget. Retrouvez aussi notre récit du lancement du 19 novembre.",
   "keywords": [
     "GTA 6 date de sortie",
     "GTA VI prix",
@@ -35,6 +35,14 @@
     "alt": "Affiche cinématographique de GTA 6 dans une Vice City éclairée de néons"
   },
   "content": [
+    {
+      "type": "paragraph",
+      "text": "Mise à jour : GTA VI est sorti le 19 novembre 2026. [Annonce de Rockstar](https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available) Consultez notre [article sur le lancement](/articles/gta-vi-launch-november-19-2026-13-years/). L’analyse ci-dessous conserve son point de vue de septembre 2026, avant la sortie ; ses prévisions ne sont pas des résultats commerciaux."
+    },
+    {
+      "type": "heading",
+      "text": "Analyse avant la sortie : septembre 2026"
+    },
     {
       "type": "paragraph",
       "text": "GTA 6 n’arrive pas comme un jeu vidéo ordinaire. Il traverse la culture à la fois comme un film à grand spectacle, un événement financier, un moment musical, une source de mèmes et une référence technologique. Avant même que les joueurs aient touché la version finale, Grand Theft Auto VI est déjà devenu l’un des lancements de divertissement les plus observés de la décennie."
@@ -413,6 +421,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Rockstar Games : sortie de GTA VI, 19 novembre 2026",
+      "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+    },
     {
       "label": "Rockstar Games : page officielle de Grand Theft Auto VI",
       "url": "https://www.rockstargames.com/VI"

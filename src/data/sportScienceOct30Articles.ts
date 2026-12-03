@@ -4,9 +4,9 @@ export const sportScienceOct30Articles: Article[] = [
     "id": "361",
     "slug": "alexander-zverev-first-world-number-one-ranking",
     "title": "Alexander Zverev Secures World No. 1 Ranking for the First Time",
-    "seoTitle": "Zverev Secures First No. 1 Ranking: Effective 2 November",
-    "metaDescription": "Zverev will become ATP world No. 1 on 2 November 2026. The Vienna result, his Grand Slam season and the distinction from the year-end ranking.",
-    "excerpt": "Zverev will become ATP world No. 1 on 2 November 2026. The Vienna result, his Grand Slam season and the distinction from the year-end ranking.",
+    "seoTitle": "Zverev’s First ATP No. 1 Ranking: Vienna and the 2026 Season",
+    "metaDescription": "How Zverev secured his first ATP No. 1 ranking from 2 November 2026, and why that milestone differs from his year-end No. 1 award.",
+    "excerpt": "How Zverev secured his first ATP No. 1 ranking from 2 November 2026, and why that milestone differs from his year-end No. 1 award.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-10-30",
@@ -28,10 +28,11 @@ export const sportScienceOct30Articles: Article[] = [
       "World No. 1"
     ],
     "content": [
-      "Alexander Zverev has secured the world No. 1 ranking for the first time, but the date matters: his name will move to the top of the official ATP list on Monday, 2 November 2026. A straight-sets victory in Vienna turned a season of breakthroughs into a place in tennis history. It is a milestone earned across a calendar, rather than a trophy awarded for one afternoon. [ATP report published by the Erste Bank Open](https://www.erstebank-open.com/en/news/storys/zverev-to-reach-world-no-1-2-november-2026)",
+      "Alexander Zverev has secured the world No. 1 ranking for the first time, but the date matters: his first spell at the top of the official ATP list began on Monday, 2 November 2026. A straight-sets victory in Vienna turned a season of breakthroughs into a place in tennis history. It is a milestone earned across a calendar, rather than a trophy awarded for one afternoon. [ATP report published by the Erste Bank Open](https://www.erstebank-open.com/en/news/storys/zverev-to-reach-world-no-1-2-november-2026)",
       "For the German, the achievement also gives a different ending to a career once interrupted by a devastating ankle injury. The player who left Roland-Garros unable to finish a semifinal in 2022 has now reached a position that no German man has occupied since Boris Becker. The comparison is historic; the route Zverev took is his own.",
-      "## When does Zverev become world No. 1?",
-      "The change takes effect on 2 November. Zverev secured it by beating Tallon Griekspoor 6–4, 7–5 in the Vienna second round on 29 October, according to the German Tennis Federation. Qualification for the quarterfinals removed the remaining uncertainty around the coming ranking change. He will become the 30th man to lead the ATP rankings and the second German man after Becker. [German Tennis Federation confirmation](https://www.tennis.de/news/mitfiebern/2026/zverev-ab-montag-nummer-eins-der-weltrangliste.html)",
+      "On 16 November 2026, Zverev received the year-end No. 1 trophy in Turin. [ATP Finals report](https://www.nittoatpfinals.com/en/news/zverev-year-end-no-1-trophy-nitto-atp-finals-2026-monday) That season award is distinct from his first weekly No. 1 ranking. For the later tournament result, see [Alcaraz’s first ATP Finals title](/articles/carlos-alcaraz-first-atp-finals-title-zverev-turin-2026/).",
+      "## When did Zverev become world No. 1?",
+      "The change took effect on 2 November 2026. Zverev secured it by beating Tallon Griekspoor 6–4, 7–5 in the Vienna second round on 29 October, according to the German Tennis Federation. Qualification for the quarterfinals removed the remaining uncertainty around the coming ranking change. He became the 30th man to lead the ATP rankings and the second German man after Becker. [German Tennis Federation confirmation](https://www.tennis.de/news/mitfiebern/2026/zverev-ab-montag-nummer-eins-der-weltrangliste.html)",
       "That distinction between securing and occupying the position is more than a technicality. A live table projects how results will affect the next published ranking. It is not itself a new official weekly ranking. The ATP dates its computerized singles rankings to 23 August 1973, so comparisons about the No. 1 club concern that system rather than every earlier era of tennis. [ATP live rankings FAQ](https://www.atptour.com/en/rankings/rankings-faq/live)",
       "### Weekly rankings and the year-end race",
       "The rolling ranking and the calendar-year race answer different questions. One tracks a moving results window; the other measures the season. Zverev had already secured the year-end No. 1 distinction before this Vienna match. The US Open's official website reported that achievement on 15 October while explaining that he was still No. 2 on the weekly list. Treating those two milestones as the same announcement would erase an important part of the chronology. [US Open year-end ranking report](https://www.usopen.org/amp/en_US/news/articles/2026-10-15/alexander_zverev_clinches_year-end_no_1_ranking.html)",
@@ -45,11 +46,15 @@ export const sportScienceOct30Articles: Article[] = [
       "Recovery was not an instant return to the previous level. An ATP feature ahead of the 2023 Finals described a 3–6 start to his comeback season after he missed the second half of 2022. The useful lesson is the time involved in rebuilding competitive performance, not a universal medical formula. Public results cannot reveal every detail of rehabilitation, and a successful return does not make a serious injury an inevitable stepping stone to success. [ATP comeback feature](https://www.atptour.com/en/news/zverev-turin-2023-preview-feature)",
       "PRESDA's examination of [LeBron James and sporting longevity](/articles/lebron-james-science-basketball-longevity/) explores a related distinction: visible performance is measurable, while much of an athlete's recovery process remains private. In Zverev's case, the evidence for the comeback is on the scoreboards and in the ranking history, without needing invented accounts of training-room conversations.",
       "## A German milestone, with precise limits",
-      "At 29 years and six months, Zverev will be the second-oldest first-time ATP No. 1, behind John Newcombe, who was 30 in 1974, according to the ATP report. That is different from the year-end record. Becker reached weekly No. 1 in January 1991; Zverev's achievement renews that national connection while belonging to a different generation and ranking landscape. [ATP historical context](https://www.erstebank-open.com/en/news/storys/zverev-to-reach-world-no-1-2-november-2026)",
+      "At 29 years and six months, Zverev became the second-oldest first-time ATP No. 1, behind John Newcombe, who was 30 in 1974, according to the ATP report. That is different from the year-end record. Becker reached weekly No. 1 in January 1991; Zverev's achievement renews that national connection while belonging to a different generation and ranking landscape. [ATP historical context](https://www.erstebank-open.com/en/news/storys/zverev-to-reach-world-no-1-2-november-2026)",
       "### What the ranking cannot settle",
-      "No. 1 is an official measure of results under a defined system, not a guarantee of the next title or an answer to every debate about greatness. A player can lead the rankings and still lose his next match. The achievement is strongest when described accurately: Zverev has secured his first spell at the top, with the official change due on 2 November. How long he stays there will be a new sporting story, not a fact already contained in this one."
+      "No. 1 is an official measure of results under a defined system, not a guarantee of the next title or an answer to every debate about greatness. A player can lead the rankings and still lose his next match. The achievement is strongest when described accurately: Zverev has secured his first spell at the top, with the official change taking effect on 2 November 2026. How long he stays there will be a new sporting story, not a fact already contained in this one."
     ],
     "references": [
+      {
+        "name": "ATP Finals: Zverev receives year-end No. 1 trophy, 16 November 2026",
+        "url": "https://www.nittoatpfinals.com/en/news/zverev-year-end-no-1-trophy-nitto-atp-finals-2026-monday"
+      },
       {
         "name": "ATP historical context",
         "url": "https://www.erstebank-open.com/en/news/storys/zverev-to-reach-world-no-1-2-november-2026"

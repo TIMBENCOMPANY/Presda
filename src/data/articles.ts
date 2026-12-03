@@ -13792,13 +13792,13 @@ export const articles: Article[] = [
   {
     "id": "082",
     "slug": "mongol-empire-genghis-khan-conquests-legacy",
-    "title": "MONGOL EMPIRE: HOW GENGHIS KHAN CONQUERED HALF THE KNOWN WORLD",
+    "title": "MONGOL EMPIRE: GENGHIS KHAN, CONQUESTS AND LEGACY",
     "seoTitle": "Mongol Empire: Genghis Khan, Conquests & Legacy | PRESDA",
     "metaDescription": "Explore Genghis Khan and the Mongol Empire: conquests, Kublai Khan, the Golden Horde, Pax Mongolica and the evidence behind its enduring myths.",
     "schemaType": "Article",
     "headlineHighlights": {
       "red": "MONGOL EMPIRE",
-      "gold": "HALF THE KNOWN WORLD"
+      "gold": "GENGHIS KHAN"
     },
     "excerpt": "From Temüjin’s precarious childhood to an empire spanning Eurasia: how the Mongols conquered, governed, destroyed and connected a world larger than any single ruler could control.",
     "category": "History",
@@ -15825,7 +15825,7 @@ export const articles: Article[] = [
       "The careful wording is important: Little St. James is not famous merely because it was private. It is famous because multiple legal proceedings and victim accounts connected it to alleged abuse.",
       "## Ghislaine Maxwell's Documented Role",
       "Ghislaine Maxwell, a longtime Epstein associate, was prosecuted in federal court and convicted in 2021 on charges related to helping Epstein recruit and abuse underage girls.",
-      "In 2022, she was sentenced to 20 years in prison.",
+      "In 2022, she was sentenced to 20 years in prison. [DOJ: Maxwell sentencing, 28 June 2022](https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse)",
       "Her conviction is one of the clearest legal anchors in the Epstein story because it moved from allegation to jury verdict.",
       "Maxwell's documented role does not prove every internet claim about Epstein's circle. It does show that federal prosecutors convinced a jury she participated in a criminal scheme involving minors.",
       "## Epstein's 2019 Arrest And Death",
@@ -15909,6 +15909,10 @@ export const articles: Article[] = [
       url: "https://www.justice.gov/"
     },
     references: [
+      {
+        "name": "DOJ: Maxwell sentencing, 28 June 2022",
+        "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
+      },
       {
         name: "U.S. Attorney's Office SDNY - Epstein indictment and Maxwell prosecution materials",
         url: "https://www.justice.gov/usao-sdny"
@@ -30939,8 +30943,8 @@ export const articles: Article[] = [
     "id": "008",
     "slug": "gta6-trailer-culture-shift",
     "title": "GTA VI: Why The Biggest Game Of A Generation Became A Cultural Phenomenon",
-    "seoTitle": "GTA 6: Release Date, Records, Sales, Cost & Cultural Impact",
-    "metaDescription": "A verified guide to GTA 6 release date, Vice City, Jason and Lucia, trailer records, GTA V sales, budget rumors and cultural impact.",
+    "seoTitle": "GTA VI: Trailer Records, Pre-Launch Hype & Cultural Impact",
+    "metaDescription": "How GTA VI became a cultural phenomenon before launch: trailer records, GTA V sales and budget claims, with a link to the November 19 release report.",
     "headlineHighlights": {
       "red": "GTA VI",
       "gold": "Cultural Phenomenon"
@@ -30954,6 +30958,8 @@ export const articles: Article[] = [
     "coverAlt": "GTA 6 neon Vice City cinematic poster",
     "homepageImagePosition": "50% 50%",
     "content": [
+      "Release update: GTA VI launched on 19 November 2026. [Rockstar announcement](https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available) Read our [launch report](/articles/gta-vi-launch-november-19-2026-13-years/). The pre-launch analysis below retains its September 2026 perspective; its forecasts are not sales results.",
+      "## Pre-launch analysis: September 2026",
       "GTA 6 is not arriving like a normal video game. It is moving through culture like a blockbuster film, a financial event, a music moment, a meme engine and a technology benchmark at the same time. Before players have touched the final release, Grand Theft Auto VI has already become one of the most closely watched entertainment launches of the decade.",
       "The confirmed facts explain part of the scale. Rockstar Games lists Grand Theft Auto VI as coming on November 19, 2026 for PlayStation 5 and Xbox Series X|S. The game returns to Vice City and expands across Leonida, Rockstar's fictional Florida-inspired state. Its story centers on Jason Duval and Lucia Caminos, a criminal pair forced deeper into trouble after an easy score goes wrong.",
       "But GTA 6 is bigger than its release date. It is the next chapter after GTA V, a game Take-Two says has sold-in more than 230 million units worldwide as of its latest fiscal 2027 update. That longevity changed the economics of the franchise through GTA Online, recurrent consumer spending, GTA+ and years of player-made culture.",
@@ -31023,6 +31029,10 @@ export const articles: Article[] = [
       "url": "/category/lifestyle/"
     },
     "references": [
+      {
+        "name": "Rockstar Games: GTA VI launch announcement, 19 November 2026",
+        "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available"
+      },
       {
         "name": "Rockstar Games: Grand Theft Auto VI official page",
         "url": "https://www.rockstargames.com/VI"
