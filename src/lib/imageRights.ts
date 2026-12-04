@@ -221,9 +221,9 @@ export function getImageRights(source: string): ImageRights {
     // Supplied by the user; photographer, location and reuse terms not inferred.
     return { creditText: "User-supplied editorial image" };
   }
-  if (source === "/articles/business-oct25-skims-hero.jpg") {
-    // Getty asset 2237352473 confirms the credit; no reuse terms inferred.
-    return { creditText: "Kevin Mazur/Getty Images for SKIMS" };
+  if (["/articles/business-oct25-skims-hero.jpg", "/images/editorial/yassine-bounou.jpg"].includes(source)) {
+    // Original code-drawn replacement graphics, not the retired photographs.
+    return { creditText: "PRESDA editorial graphic" };
   }
   if (source === "/favicon-dark.png") {
     // Existing Terms explicitly cover logos, permission and a contact channel.
@@ -234,15 +234,7 @@ export function getImageRights(source: string): ImageRights {
       acquireLicensePage: "https://presda.com/terms/"
     };
   }
-  if (source === "/images/editorial/yassine-bounou.jpg") {
-    // Original Getty IPTC/XMP: AssetID 2269536756. Both destinations verified.
-    return {
-      creditText: "Franco Arland/Getty Images",
-      copyrightNotice: "2026 Getty Images",
-      license: "https://www.gettyimages.com/eula?utm_medium=organic&utm_source=google&utm_campaign=iptcurl",
-      acquireLicensePage: "https://www.gettyimages.com/detail/2269536756?utm_medium=organic&utm_source=google&utm_campaign=iptcurl"
-    };
-  }
+
   if (source === "/articles/rj-mitte-gage-skidmore-2018.jpg") {
     return {
       creditText: "Gage Skidmore / Wikimedia Commons",

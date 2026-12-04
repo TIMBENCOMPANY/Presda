@@ -17,23 +17,17 @@ for (const article of articles) {
   if (image.creditText) credited++;
   if (image.license) {
     licensed++;
-    if (article.coverImage === '/images/editorial/yassine-bounou.jpg') {
-      assert.deepEqual(image.creator, { '@type': 'Person', name: 'Franco Arland' });
-      assert.equal(image.copyrightNotice, '2026 Getty Images');
-      assert.equal(image.creditText, 'Franco Arland/Getty Images');
-      assert.equal(image.license, 'https://www.gettyimages.com/eula?utm_medium=organic&utm_source=google&utm_campaign=iptcurl');
-      assert.equal(image.acquireLicensePage, 'https://www.gettyimages.com/detail/2269536756?utm_medium=organic&utm_source=google&utm_campaign=iptcurl');
-    } else {
+    {
       assert.equal(article.coverImage, '/articles/rj-mitte-gage-skidmore-2018.jpg');
       assert.equal(image.license, 'https://creativecommons.org/licenses/by-sa/2.0/');
       assert.equal(image.acquireLicensePage, 'https://commons.wikimedia.org/wiki/File:RJ_Mitte_at_San_Diego_Con.jpg#Licensing');
     }
   }
-  if (article.coverImage !== '/images/editorial/yassine-bounou.jpg') assert.equal(image.copyrightNotice, undefined, 'No copyright inferred from creation credit');
+  assert.equal(image.copyrightNotice, undefined, 'No copyright inferred from creation credit');
   assert.deepEqual(rights(articleJsonLd(article).publisher.logo), brandRights);
 }
 // Verified editorial credits grow independently; per-source assertions above remain authoritative.
-assert.equal(licensed, 2);
+assert.equal(licensed, 1);
 for (const record of publishedTranslations.filter(r => r.kind === 'article')) {
   const original = articles.find(a => '/articles/' + a.slug + '/' === record.englishPath);
   assert.deepEqual(rights(translationJsonLd(record).image), rights(articleJsonLd(original).image), record.path);
@@ -45,4 +39,4 @@ assert.equal(getImageRights('/favicon-dark.png?different').license, undefined, '
 for (const source of ['/unknown.jpg', '/supplied-for-presda.webp', '/future-ai-hero.png', '/articles/brain-hero.png?other', 'toString', '__proto__']) {
   assert.deepEqual(getImageRights(source), {}, 'No guessed rights or prototype fallback');
 }
-console.log(`PASS: ${articles.length} EN heroes and all translations; ${credited} verified hero credits, two existing photo licenses, one embedded copyright notice, brand credit and unknown-rights safeguards`);
+console.log(`PASS: ${articles.length} EN heroes and all translations; ${credited} verified hero credits, one existing photo license, no inferred copyright notice, brand credit and unknown-rights safeguards`);

@@ -1,0 +1,16 @@
+[
+  {
+    "path": "public/articles/business-oct25-skims-hero.jpg",
+    "source": "docs/editorial/adsense-rights-clearance/skims-original.svg",
+    "width": 1383,
+    "height": 778,
+    "sha256": "3d773ac61e4bf8115b6671207ef19eadcd64fcb42f94bf01951be6c48a011910"
+  },
+  {
+    "path": "public/images/editorial/yassine-bounou.jpg",
+    "source": "docs/editorial/adsense-rights-clearance/bounou-original.svg",
+    "width": 1638,
+    "height": 2048,
+    "sha256": "aac45def953bd2ab3aa5943fa87418a91a74ee83a1c64def0e1d9ceb892d9c24"
+  }
+]

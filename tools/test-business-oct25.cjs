@@ -48,7 +48,7 @@ for(const a of articles){
     assert.equal(d.canonical,'https://presda.com'+route);
     for(const loc of langs)assert(d.alternates.some(x=>x[0]===loc&&x[1]==='https://presda.com'+(loc==='en'?'':'/'+loc)+'/articles/'+a.slug+'/'));
     assert(d.alternates.some(x=>x[0]==='x-default'&&x[1]==='https://presda.com/articles/'+a.slug+'/'));
-    const schema=d.schema.find(x=>x['@type']===a.schemaType);assert(schema);assert.equal(schema.headline,ed.title);assert.equal(schema.inLanguage,l);assert.equal(schema.image.creditText,key==='skims'?'Kevin Mazur/Getty Images for SKIMS':'PRESDA');assert.equal(schema.image.license,undefined);assert.deepEqual(schema.citation,a.references.map(r=>r.url));
+    const schema=d.schema.find(x=>x['@type']===a.schemaType);assert(schema);assert.equal(schema.headline,ed.title);assert.equal(schema.inLanguage,l);assert.equal(schema.image.creditText,key==='skims'?'PRESDA editorial graphic':'PRESDA');assert.equal(schema.image.license,undefined);assert.deepEqual(schema.citation,a.references.map(r=>r.url));
     assert.equal(d.description,ed.metaDescription||ed.description);assert((await p.title()).includes(ed.seoTitle));assert.equal(d.og,articleSocialImage(a.coverImage,a.coverAlt).url);
     assert.equal(d.heroAlt,l==='en'?a.coverAlt:ed.image.alt);
     assert.equal(await p.locator('[data-business-oct25-hero-caption]').textContent(),captions[a.slug][l]);

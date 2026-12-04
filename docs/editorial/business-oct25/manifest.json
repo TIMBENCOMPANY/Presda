@@ -2,8 +2,9 @@
   {
     "key": "skims",
     "slug": "kim-kardashian-skims-business-empire",
-    "asset": "gettyimages-2237352473.jpg",
-    "sha256": "4e215192c58e8dee8b3154b38a927c803371d7e0fadbcfad9811459ddc895ebc"
+    "asset": "../adsense-rights-clearance/skims-original.svg",
+    "sha256": "3d773ac61e4bf8115b6671207ef19eadcd64fcb42f94bf01951be6c48a011910",
+    "retiredAsset": "gettyimages-2237352473.jpg"
   },
   {
     "key": "mcdonalds",

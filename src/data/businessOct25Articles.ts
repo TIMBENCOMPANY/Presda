@@ -15,7 +15,7 @@ export const businessOct25Articles: Article[] = [
     "status": "published",
     "readingTime": "8 min read",
     "coverImage": "/articles/business-oct25-skims-hero.jpg",
-    "coverAlt": "Kim Kardashian at the NikeSKIMS launch event in New York on September 24, 2025",
+    "coverAlt": "Original PRESDA vector illustration of two garments on hangers and a shopping bag, representing apparel retail.",
     "headlineHighlights": {
       "red": "Kim Kardashian",
       "gold": "SKIMS"

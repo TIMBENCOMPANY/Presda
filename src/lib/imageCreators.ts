@@ -5,7 +5,7 @@ export type ImageCreator = { "@type": "Person" | "Organization"; name: string };
 export const presdaImageCreator: ImageCreator = { "@type": "Organization", name: "PRESDA" };
 
 const verifiedCreators: Record<string, ImageCreator> = {
-  "/articles/business-oct25-skims-hero.jpg": { "@type": "Person", name: "Kevin Mazur" },
+  "/articles/business-oct25-skims-hero.jpg": presdaImageCreator,
   "/favicon-dark.png": presdaImageCreator,
   "/articles/extinct-2026-hero.jpg": presdaImageCreator,
   "/articles/tartaria-2026-hero.jpg": presdaImageCreator,
@@ -17,7 +17,7 @@ const verifiedCreators: Record<string, ImageCreator> = {
   "/articles/universe-presda-hero.png": presdaImageCreator,
   "/articles/solar-hero.png": presdaImageCreator,
   "/articles/rj-mitte-gage-skidmore-2018.jpg": { "@type": "Person", name: "Gage Skidmore" },
-  "/images/editorial/yassine-bounou.jpg": { "@type": "Person", name: "Franco Arland" }
+  "/images/editorial/yassine-bounou.jpg": presdaImageCreator
 };
 
 /** Unknown sources have no default creator, including AI or supplied artwork. */

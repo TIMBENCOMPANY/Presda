@@ -14,14 +14,14 @@ const media = require('../src/data/phenomena2026Media.json');
 
 const articles = getPublishedArticles();
 const expectedNames = new Map([
-  ['kim-kardashian-skims-business-empire', 'Kevin Mazur'],
+  ['kim-kardashian-skims-business-empire', 'PRESDA'],
   ['bee-colony-order-intelligence', 'PRESDA'], ['human-dna-code-that-builds-us', 'PRESDA'],
   ['human-brain-most-complex-organ', 'PRESDA'], ['bacteria-good-bad-microbes-shape-our-lives', 'PRESDA'],
   ['our-universe-big-bang-end-of-time', 'PRESDA'], ['our-solar-system-sun-eight-planets-beyond', 'PRESDA'],
   ['extinct-animals-lost-creatures-planet', 'PRESDA'], ['tartaria-lost-empire-history-conspiracy', 'PRESDA'],
   ['future-supermarkets-ai-robots-cashierless-shopping', 'PRESDA'],
   ['breaking-bad-actor-rj-mitte-dies-at-34', 'Gage Skidmore'],
-  ['yassine-bounou-africas-safest-hands', 'Franco Arland']
+  ['yassine-bounou-africas-safest-hands', 'PRESDA']
 ]);
 let changedHeroes = 0;
 for (const article of articles) {
@@ -31,7 +31,7 @@ for (const article of articles) {
     assert.deepEqual(image.creator, { '@type': expected === 'PRESDA' ? 'Organization' : 'Person', name: expected });
     changedHeroes++;
   } else assert.equal(image.creator, undefined, 'No guessed ownership for an unverified hero: ' + article.slug);
-  assert.equal(image.license, ({ 'breaking-bad-actor-rj-mitte-dies-at-34': 'https://creativecommons.org/licenses/by-sa/2.0/', 'yassine-bounou-africas-safest-hands': 'https://www.gettyimages.com/eula?utm_medium=organic&utm_source=google&utm_campaign=iptcurl' })[article.slug], 'Only verified existing photo licenses');
+  assert.equal(image.license, ({ 'breaking-bad-actor-rj-mitte-dies-at-34': 'https://creativecommons.org/licenses/by-sa/2.0/' })[article.slug], 'Only verified existing photo licenses');
   assert.deepEqual(articleJsonLd(article).publisher.logo.creator, { '@type': 'Organization', name: 'PRESDA' });
 }
 assert.equal(changedHeroes, expectedNames.size);

@@ -1,3 +1,5 @@
+> Current status, 4 December 2026: the two Getty photographs formerly served at the SKIMS and Yassine Bounou hero paths were retired because publication permission could not be verified. Those paths now serve original code-drawn PRESDA graphics. Historical photographic metadata below does not apply to the replacement files. See editorial/adsense-rights-clearance/README.md.
+
 # Image creator metadata, 20 October 2026
 
 This change affects JSON-LD only. Original images, rendered markup, captions, source links, credits, licenses, article content, URLs, canonicals, language alternates and sitemaps are retained.

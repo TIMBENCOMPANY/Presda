@@ -33092,7 +33092,7 @@ export const articles: Article[] = [
     lastUpdated: "2026-09-02",
     author: "PRESDA Editorial",
     coverImage: "/images/editorial/yassine-bounou.jpg",
-    coverAlt: "Yassine Bounou in Morocco goalkeeper shirt",
+    coverAlt: "Original PRESDA vector illustration of a football and goal, representing goalkeeping without depicting a player or match.",
     homepageImagePosition: "50% 22%",
     content: [
       "Yassine Bounou's career has been built on calm authority. While modern football often celebrates speed, noise and instant reaction, Morocco's goalkeeper has earned global respect through timing, penalty-box control and a habit of staying clear when the match becomes emotional.",
