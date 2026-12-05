@@ -1,0 +1,198 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/sleepwalking-neuroscience-nrem-partial-awakening/",
+  "path": "/fr/articles/sleepwalking-neuroscience-nrem-partial-awakening/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-05",
+    "terminologyChecked": true
+  },
+  "title": "Somnambulisme : comment bouger sans être pleinement réveillé",
+  "seoTitle": "Somnambulisme : cerveau, causes et sécurité",
+  "seoTitleAbsolute": true,
+  "description": "Sommeil non REM, éveil partiel, facteurs de risque et prévention : comprendre le somnambulisme à partir de recherches et de conseils médicaux.",
+  "excerpt": "Sommeil non REM, éveil partiel, facteurs de risque et prévention : comprendre le somnambulisme à partir de recherches et de conseils médicaux.",
+  "headlineHighlights": {
+    "red": "Somnambulisme",
+    "gold": "pleinement réveillé"
+  },
+  "keywords": [
+    "Somnambulisme",
+    "pleinement réveillé"
+  ],
+  "searchIntent": "Sommeil non REM, éveil partiel, facteurs de risque et prévention : comprendre le somnambulisme à partir de recherches et de conseils médicaux.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "image": {
+    "src": "/articles/sleepwalking-neuroscience-nrem-partial-awakening.jpg",
+    "alt": "Illustration assistée par IA d’une personne marchant dans une maison sombre lors d’un épisode imaginé",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Le somnambulisme est un trouble de l’éveil pendant lequel une personne se lève ou agit sans être pleinement réveillée. Il apparaît généralement pendant le sommeil profond non paradoxal, souvent au début de la nuit. Mouvement et interaction limitée peuvent exister sans conscience habituelle ni souvenir ultérieur. Le phénomène montre que sommeil et veille ne forment pas toujours un interrupteur unique pour tout le cerveau. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Source · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce qui se passe pendant un épisode"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un épisode peut commencer par s’asseoir, regarder autour de soi ou sortir du lit. La personne peut marcher, s’habiller ou accomplir une routine tout en répondant peu à son entourage. Les yeux sont souvent ouverts, avec une expression vide ou confuse. Yeux fermés et bras tendus ne sont pas des critères diagnostiques. L’illustration de cet article est une mise en scène artistique, pas une fiche clinique. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Beaucoup d’épisodes ne durent que quelques minutes et la personne retourne parfois seule au lit. D’autres comportent des actions complexes ou dangereuses, comme quitter le domicile. Le souvenir est souvent absent ou incomplet, avec des variations individuelles. Traverser un couloir familier ne signifie pas que jugement, perception du danger ou décision fonctionnent comme pendant la veille habituelle. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Source · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[SIGNALS43_720]]",
+      "caption": "Somnambulisme : repères",
+      "headings": [
+        "Élément",
+        "Explication fondée sur les données"
+      ],
+      "rows": [
+        [
+          "Stade habituel",
+          "Sommeil profond non REM, souvent N3 au début de la nuit"
+        ],
+        [
+          "Conscience",
+          "Éveil incomplet ; réponses et souvenir parfois altérés"
+        ],
+        [
+          "Revue de 2016",
+          "Vie entière : 6,9 % ; année précédente : 5,0 % des enfants et 1,5 % des adultes"
+        ],
+        [
+          "Facteurs possibles",
+          "Famille, manque de sommeil, stress, fièvre, alcool, médicaments et fragmentation"
+        ],
+        [
+          "Réaction immédiate",
+          "Raccompagner calmement ; réveiller doucement si nécessaire"
+        ],
+        [
+          "Évaluation",
+          "En cas de danger, perturbations ou signes d’un autre trouble"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sommeil profond et éveil partiel"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le sommeil alterne stades non paradoxaux et sommeil paradoxal, ou REM. Le stade N3, profond et à ondes lentes, est plus présent dans la première partie d’une nuit habituelle. Le REM possède d’autres profils cérébraux et musculaires. Le somnambulisme appartient aux troubles de l’éveil non REM, avec les éveils confusionnels et terreurs nocturnes. Il ne se résume pas à jouer un rêve du sommeil paradoxal. [Source · www.ninds.nih.gov](https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf)"
+    },
+    {
+      "type": "subheading",
+      "text": "Des états locaux qui peuvent coexister"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les recherches électrophysiologiques soutiennent un modèle où activités proches de la veille et du sommeil profond coexistent dans différents réseaux. Une étude intracérébrale de 2009 documente un éveil dissocié pendant une parasomnie non REM ; des travaux ultérieurs de connectivité EEG observent avant les épisodes des changements compatibles avec ce mélange. Ce sont des observations précises, sans séquence universelle démontrée ni mécanisme entièrement résolu. [Source · academic.oup.com](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28204773/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les enregistrements intracérébraux mesurent localement l’activité, mais leur caractère invasif les réserve à des circonstances particulières. Le rapport de 2009 concerne un patient évalué pour épilepsie. Il éclaire une dissociation physiologique possible, sans mesurer la fréquence du somnambulisme dans la population. Observation clinique, expérience EEG et enquête populationnelle répondent à des questions différentes. [Source · academic.oup.com](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Qui est concerné et quels déclencheurs ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une revue systématique de 2016 réunit 51 études et plus de 100 000 personnes. Elle estime la fréquence au cours de la vie à 6,9 %. Pour l’année précédente, l’estimation combinée atteint 5,0 % chez les enfants et 1,5 % chez les adultes. Ces résultats comportent incertitude et différences de mesure : ils ne sont ni un recensement de 2026 ni la fréquence des épisodes dangereux. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les antécédents familiaux augmentent la probabilité et les enfants sont davantage concernés. Manque de sommeil, stress, fièvre, alcool et certains médicaments peuvent favoriser les épisodes. Apnée ou autres troubles fragmentant le sommeil peuvent également contribuer aux éveils. Ce sont des facteurs de risque, pas une formule prédictive pour chacun. Une consultation examine le profil individuel et ses causes possibles. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Source · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+    },
+    {
+      "type": "heading",
+      "text": "Aider sans augmenter le risque"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le NHS recommande de raccompagner doucement la personne au lit. S’il faut la réveiller, le faire avec douceur : un réveil brusque peut provoquer confusion, peur ou agitation. Réveiller un somnambule n’est pas en soi mortel, mais surprendre ou lutter peut créer un danger évitable. La priorité reste la prévention des blessures, sans imposer une discussion à quelqu’un qui répond difficilement. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Prévenir les accidents consiste à dégager le sol, sécuriser les objets coupants et envisager une alarme si la personne risque de sortir. Un enfant somnambule ne doit pas dormir dans le lit supérieur d’une couchette. La sécurisation des portes et fenêtres doit préserver l’évacuation d’urgence. Routine régulière et journal de sommeil peuvent aider. Ne pas interrompre seul un traitement ; consulter si un effet médicamenteux est suspecté. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506)"
+    },
+    {
+      "type": "heading",
+      "text": "Quand une évaluation devient importante"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une évaluation est importante en cas de blessures, de danger, de sommeil régulièrement perturbé, de somnolence diurne marquée ou de pauses respiratoires. Un début à l’âge adulte mérite aussi attention. Le diagnostic repose d’abord sur histoire, témoignages, maladies et médicaments. Un enregistrement peut aider dans certains cas atypiques ou si un autre trouble est suspecté. Examens nocturnes et médicaments ne sont pas systématiques. [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La prise en charge s’adapte à la personne : sommeil suffisant, sécurité et traitement d’une cause contributive. Les spécialistes peuvent proposer des stratégies comportementales ; les médicaments concernent des situations choisies après évaluation. Le somnambulisme n’est ni une perte de contrôle surnaturelle ni une preuve de maladie mentale. Comprendre son rythme et protéger la personne aide souvent à réduire les risques. [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · www.nhs.uk",
+      "url": "https://www.nhs.uk/conditions/sleepwalking/"
+    },
+    {
+      "label": "Source · sleepeducation.org",
+      "url": "https://sleepeducation.org/sleep-disorders/sleepwalking/"
+    },
+    {
+      "label": "Source · www.ninds.nih.gov",
+      "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf"
+    },
+    {
+      "label": "Source · academic.oup.com",
+      "url": "https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28204773/"
+    },
+    {
+      "label": "Source · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/"
+    },
+    {
+      "label": "Source · www.mayoclinic.org",
+      "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506"
+    },
+    {
+      "label": "Source · www.mayoclinic.org",
+      "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Est-ce jouer un rêve du sommeil paradoxal ?",
+      "answer": "Non. Il s’agit généralement d’un trouble de l’éveil non REM. Le trouble comportemental en sommeil paradoxal est distinct et nécessite une évaluation adaptée."
+    },
+    {
+      "question": "Peut-on réveiller un somnambule ?",
+      "answer": "Oui si nécessaire, avec douceur. Un réveil brusque peut désorienter ; le raccompagner calmement au lit aide souvent."
+    },
+    {
+      "question": "Les yeux sont-ils toujours fermés ?",
+      "answer": "Non. Ils sont souvent ouverts. Yeux fermés et bras tendus ne sont pas obligatoires."
+    },
+    {
+      "question": "Quand consulter ?",
+      "answer": "En cas de danger, blessures, sommeil perturbé, début à l’âge adulte, somnolence diurne ou pauses respiratoires."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

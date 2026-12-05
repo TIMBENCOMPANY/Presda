@@ -1,0 +1,198 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/sleepwalking-neuroscience-nrem-partial-awakening/",
+  "path": "/es/articles/sleepwalking-neuroscience-nrem-partial-awakening/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-05",
+    "terminologyChecked": true
+  },
+  "title": "Sonambulismo: cómo podemos movernos sin estar del todo despiertos",
+  "seoTitle": "Sonambulismo: cerebro, causas y seguridad",
+  "seoTitleAbsolute": true,
+  "description": "Cómo surge el sonambulismo del sueño no REM, qué muestra la neurociencia, desencadenantes, estimaciones de frecuencia y medidas de seguridad.",
+  "excerpt": "Cómo surge el sonambulismo del sueño no REM, qué muestra la neurociencia, desencadenantes, estimaciones de frecuencia y medidas de seguridad.",
+  "headlineHighlights": {
+    "red": "Sonambulismo",
+    "gold": "despiertos"
+  },
+  "keywords": [
+    "Sonambulismo",
+    "despiertos"
+  ],
+  "searchIntent": "Cómo surge el sonambulismo del sueño no REM, qué muestra la neurociencia, desencadenantes, estimaciones de frecuencia y medidas de seguridad.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "image": {
+    "src": "/articles/sleepwalking-neuroscience-nrem-partial-awakening.jpg",
+    "alt": "Ilustración asistida por IA de una persona caminando por una casa oscura en un episodio imaginado",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El sonambulismo es un trastorno del despertar en el que una persona se levanta o actúa sin estar plenamente despierta. Suele surgir del sueño profundo no REM, a menudo al principio de la noche. Puede haber movimiento e interacción limitada sin conciencia normal ni recuerdo posterior. Revela que sueño y vigilia no siempre funcionan como un único interruptor en todo el cerebro. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Fuente · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué ocurre durante un episodio"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un episodio puede empezar al sentarse, mirar alrededor o salir de la cama. La persona puede caminar, vestirse o realizar rutinas mientras responde poco a quienes están cerca. Los ojos suelen estar abiertos y la expresión puede parecer vacía o confusa. Los ojos cerrados y los brazos extendidos del cine no son requisitos diagnósticos. La ilustración utiliza una pose artística, no una lista clínica. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Muchos episodios duran pocos minutos y la persona vuelve sola a la cama. Otros incluyen conductas complejas o peligrosas, como salir de casa. El recuerdo suele faltar o ser incompleto, aunque hay variaciones. Recorrer un pasillo conocido no significa que juicio, percepción del peligro o capacidad de decisión funcionen como durante la vigilia normal. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Fuente · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[SIGNALS43_720]]",
+      "caption": "Sonambulismo: claves",
+      "headings": [
+        "Rasgo",
+        "Explicación basada en evidencia"
+      ],
+      "rows": [
+        [
+          "Fase habitual",
+          "Sueño profundo no REM, a menudo N3 al principio de la noche"
+        ],
+        [
+          "Conciencia",
+          "Despertar incompleto; respuesta y recuerdo pueden alterarse"
+        ],
+        [
+          "Revisión de 2016",
+          "Vida: 6,9%; año anterior: 5,0% en niños y 1,5% en adultos"
+        ],
+        [
+          "Factores posibles",
+          "Familia, falta de sueño, estrés, fiebre, alcohol, fármacos y fragmentación"
+        ],
+        [
+          "Respuesta inmediata",
+          "Guiar con calma a la cama; despertar suavemente si es necesario"
+        ],
+        [
+          "Valoración",
+          "Importa ante peligro, alteraciones repetidas o signos de otro trastorno"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Sueño profundo y despertar parcial"
+    },
+    {
+      "type": "paragraph",
+      "text": "El sueño alterna fases no REM y REM. N3 es sueño profundo de ondas lentas y predomina más al principio de una noche típica. REM presenta otros patrones cerebrales y musculares. El sonambulismo pertenece a los trastornos del despertar no REM, junto con despertares confusionales y terrores nocturnos. No debe reducirse a representar un sueño REM. [Fuente · www.ninds.nih.gov](https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf)"
+    },
+    {
+      "type": "subheading",
+      "text": "Estados locales que coexisten"
+    },
+    {
+      "type": "paragraph",
+      "text": "La investigación electrofisiológica respalda un modelo donde actividad parecida a la vigilia y al sueño profundo coexisten en distintas redes. Un estudio intracerebral de 2009 documentó un despertar disociado en una parasomnia no REM; trabajos posteriores de conectividad EEG observaron cambios previos compatibles con esa mezcla. Son observaciones concretas, no una secuencia universal ni un mecanismo completamente resuelto. [Fuente · academic.oup.com](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28204773/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los registros intracerebrales miden actividad local, pero son invasivos y suelen obtenerse en circunstancias clínicas especiales. El informe de 2009 estudió a un paciente evaluado por epilepsia. Su valor es mostrar una posible disociación fisiológica, no estimar frecuencia poblacional. Observaciones clínicas, experimentos EEG y encuestas responden a preguntas diferentes. [Fuente · academic.oup.com](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "A quién afecta y qué puede desencadenarlo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una revisión sistemática de 2016 reunió 51 estudios con más de 100.000 personas y estimó una prevalencia vital del 6,9%. Para episodios en el año anterior, calculó un 5,0% en niños y un 1,5% en adultos. Son estimaciones con incertidumbre y diferencias de medición, no un censo de 2026 ni la proporción de episodios peligrosos. Frecuencia actual y ocurrencia vital son medidas distintas. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los antecedentes familiares aumentan la probabilidad y es más común en niños. Falta de sueño, estrés, fiebre, alcohol y algunos medicamentos pueden asociarse con episodios. La apnea u otros problemas que fragmentan el sueño contribuyen a los despertares. Son factores de riesgo y desencadenantes posibles, no una fórmula predictiva para todos. Un profesional puede revisar el patrón individual. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Fuente · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+    },
+    {
+      "type": "heading",
+      "text": "Ayudar con seguridad durante un episodio"
+    },
+    {
+      "type": "paragraph",
+      "text": "El NHS aconseja guiar suavemente a la persona hacia la cama. Si es necesario despertarla, hacerlo con suavidad: un despertar brusco puede causar confusión, miedo o agitación. Es un mito que despertarla sea intrínsecamente mortal, aunque sobresaltarla o forcejear puede generar peligro. La prioridad es evitar lesiones, no forzar una conversación cuando no responde normalmente. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La prevención incluye despejar obstáculos, guardar objetos cortantes y valorar alarmas si existe riesgo de salir. Los niños sonámbulos no deben dormir en la litera superior. El plan para puertas y ventanas debe conservar la evacuación de emergencia. Una rutina regular y un diario ayudan a identificar patrones. No suspenda medicamentos por su cuenta; consulte los posibles efectos con un profesional. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506)"
+    },
+    {
+      "type": "heading",
+      "text": "Cuándo importa una valoración"
+    },
+    {
+      "type": "paragraph",
+      "text": "La valoración importa si hay lesiones, peligro, interrupciones repetidas, somnolencia diurna marcada o pausas respiratorias. El inicio en la edad adulta también merece atención. El diagnóstico empieza por historia, testigos y revisión de enfermedades y fármacos. Un estudio del sueño puede ayudar en casos atípicos o sospecha de otro trastorno. No todos necesitan pruebas nocturnas ni medicación. [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El manejo se adapta a cada persona: sueño suficiente, seguridad y tratamiento de factores contribuyentes. Los especialistas pueden emplear estrategias conductuales y reservar medicación para casos seleccionados tras valorar. El sonambulismo no es una pérdida sobrenatural de control ni prueba de enfermedad mental. Comprender cuándo aparece y proteger a la persona suele ayudar a reducir riesgos. [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.nhs.uk",
+      "url": "https://www.nhs.uk/conditions/sleepwalking/"
+    },
+    {
+      "label": "Fuente · sleepeducation.org",
+      "url": "https://sleepeducation.org/sleep-disorders/sleepwalking/"
+    },
+    {
+      "label": "Fuente · www.ninds.nih.gov",
+      "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf"
+    },
+    {
+      "label": "Fuente · academic.oup.com",
+      "url": "https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28204773/"
+    },
+    {
+      "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/"
+    },
+    {
+      "label": "Fuente · www.mayoclinic.org",
+      "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506"
+    },
+    {
+      "label": "Fuente · www.mayoclinic.org",
+      "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Es representar un sueño REM?",
+      "answer": "No. Suele ser un trastorno del despertar no REM; el trastorno de conducta del sueño REM es distinto y requiere valoración adecuada."
+    },
+    {
+      "question": "¿Se puede despertar a un sonámbulo?",
+      "answer": "Si hace falta, con suavidad. Un despertar brusco puede desorientar; guiarlo con calma a la cama suele ayudar."
+    },
+    {
+      "question": "¿Siempre tiene los ojos cerrados?",
+      "answer": "No. Suelen estar abiertos. Ojos cerrados y brazos extendidos no son rasgos obligatorios."
+    },
+    {
+      "question": "¿Cuándo buscar valoración médica?",
+      "answer": "Ante peligro, lesiones, alteración repetida del sueño, inicio adulto, somnolencia diurna o pausas respiratorias."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

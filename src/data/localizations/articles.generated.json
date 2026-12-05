@@ -133746,6 +133746,576 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026/",
+    "path": "/ar/articles/crypto-market-selloff-bitcoin-security-fears-december-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "موجة بيع العملات المشفرة: بيتكوين تتراجع مع مخاوف الأمن",
+    "seoTitle": "هبوط بيتكوين في ديسمبر 2026: أسباب موجة البيع",
+    "seoTitleAbsolute": true,
+    "description": "تفسير هبوط بيتكوين والعملات المشفرة في ديسمبر 2026، وحدود أرقام الخسائر السوقية وما تقوله التحذيرات الرسمية بشأن التشفير.",
+    "excerpt": "تفسير هبوط بيتكوين والعملات المشفرة في ديسمبر 2026، وحدود أرقام الخسائر السوقية وما تقوله التحذيرات الرسمية بشأن التشفير.",
+    "headlineHighlights": {
+      "red": "العملات المشفرة",
+      "gold": "بيتكوين"
+    },
+    "keywords": [
+      "العملات المشفرة",
+      "بيتكوين"
+    ],
+    "searchIntent": "تفسير هبوط بيتكوين والعملات المشفرة في ديسمبر 2026، وحدود أرقام الخسائر السوقية وما تقوله التحذيرات الرسمية بشأن التشفير.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026.jpg",
+      "alt": "تركيب بمساعدة الذكاء الاصطناعي لمتداول قلق وعملات رمزية ورسم هابط توضيحي",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "تحول هبوط بيتكوين يومي 4 و5 ديسمبر 2026 إلى اختبار أوسع للثقة بالأصول الرقمية. وتراجعت الأسعار مع تفاعل المستثمرين مع تحذيرات بشأن أبحاث التشفير والآثار المحتملة لتقدم الذكاء الاصطناعي. وأفاد أكسيوس بانخفاض قيمة سوق العملات المشفرة العالمية بأكثر من 200 مليار دولار خلال يوم. وهذا تقدير مؤرخ لتغير التقييمات، لا إحصاء للنقد المسحوب من النظام المالي. [المصدر · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d) [المصدر · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security)"
+      },
+      {
+        "type": "heading",
+        "text": "ماذا تظهر تقارير الأسعار؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "سجلت أسوشيتد برس بيتكوين عند نحو 48,260 دولارا في تداولات عصر الجمعة، بانخفاض 8.1% في تلك اللقطة. وقد يتحرك الأصل المتداول باستمرار بقوة قبل رصد الصحفي أو بعده. كما يختلف التغير خلال 24 ساعة متحركة عن التغير منذ منتصف الليل أو مقارنة بسعر مرجعي سابق. ولذلك ترتبط الأرقام هنا بوقت الرصد ولا تمثل سعرا حيا. [المصدر · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لا يصح التعامل هنا مع رقم 257 مليار دولار الوارد في العنوان المقترح كحصيلة ثابتة أعيد التحقق من حسابها بصورة مستقلة. فالمجاميع تختلف باختلاف المزود والعملات المشمولة ووقت القياس. ويستخدم المقال الوصف المدعوم لتراجع معلن يتجاوز 200 مليار دولار، مع توضيح حدوده. ولمقارنة حصيلتين يجب توحيد المزود ونطاق الأصول وتوقيتي القياس. [المصدر · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [المصدر · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_717]]",
+        "caption": "قراءة موجة 4 و5 ديسمبر",
+        "headings": [
+          "المشاهدة أو المفهوم",
+          "المعنى والحدود"
+        ],
+        "rows": [
+          [
+            "رصد بيتكوين",
+            "نحو 48,260 دولارا بانخفاض 8.1% وفق أسوشيتد برس عصر الجمعة"
+          ],
+          [
+            "التراجع السوقي المعلن",
+            "أكثر من 200 مليار دولار خلال يوم وفق أكسيوس في 5 ديسمبر"
+          ],
+          [
+            "القيمة السوقية",
+            "السعر مضروبا في المعروض المتداول؛ يختلف نطاق الجمع"
+          ],
+          [
+            "خسارة البيع",
+            "البيع دون تكلفة الاقتناء ذات الصلة"
+          ],
+          [
+            "التصفية",
+            "إغلاق مركز برافعة وفق قواعد الضمان"
+          ],
+          [
+            "التقييم الأمني الرسمي",
+            "لم يحدد بيان 2 ديسمبر تهديدا فوريا واسع النطاق"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "القيمة السوقية ليست نقدا يغادر السوق"
+      },
+      {
+        "type": "paragraph",
+        "text": "تحسب القيمة السوقية للعملة عادة بضرب السعر في المعروض المتداول. ويعرف CoinGecko مجموعه العالمي بأنه مجموع القيم السوقية للمشروعات التي يتابعها. وقد تعيد صفقة هامشية بسعر أقل تقييم كمية أكبر بكثير من العملات. ولا يعني التراجع الناتج أن جميع المالكين باعوا، أو أن مبلغا مساويا من الدولارات غادر المنصات فعليا. [المصدر · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+      },
+      {
+        "type": "subheading",
+        "text": "ثلاثة مقاييس مختلفة للخسارة"
+      },
+      {
+        "type": "paragraph",
+        "text": "الخسارة الدفترية انخفاض القيمة الحالية للحيازة، بينما تتحقق خسارة البيع عند التصرف بأصل دون تكلفة اقتنائه ذات الصلة. أما التصفية فتغلق مركزا ممولا بالرافعة عندما لا تعود الضمانات مستوفية لقواعد المنصة. وتقيس بيانات التصفية المراكز المغلقة وفق منهج محدد، وليست اسما آخر لانخفاض القيمة السوقية. وقد يؤدي جمع هذه الأرقام إلى خلط مفاهيم واحتساب التعرض مرتين."
+      },
+      {
+        "type": "heading",
+        "text": "لماذا أثرت مخاوف الأمن؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "الوثيقة الأولية المركزية هي البيان الأمريكي المشترك في 2 ديسمبر الصادر عن مكتب المدير الوطني للأمن السيبراني ووكالة الأمن القومي وCISA. ويذكر إفصاح شركات ذكاء اصطناعي أمريكية عن اكتشافات تمس بعض أساليب التشفير المستخدمة، لكنه يقرر أن التقدم الأخير لا يمثل تهديدا فوريا وواسع النطاق لها. ويدعو إلى التحديث والتنسيق، ولا يعلن كسر أمن بيتكوين. [المصدر · www.whitehouse.gov](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "التشفير ليس قفلا واحدا قابلا للاستبدال بين كل الأنظمة. فالتوقيعات الرقمية وإنشاء المفاتيح والتشفير تؤدي وظائف مختلفة، ولا يهزم تقدم ضد بناء رياضي معين كل الأنظمة الأخرى تلقائيا. ووضع برنامج NIST لما بعد الكم معايير لإنشاء المفاتيح والتوقيعات. وهو مهم للتخطيط الأمني الطويل، لكنه لا يحدد موعد تعطل عملة معينة ولا يضمن قيمتها الاستثمارية. [المصدر · csrc.nist.gov](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography)"
+      },
+      {
+        "type": "heading",
+        "text": "كيف تتسع موجة البيع؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تستجيب الأسواق لعدم اليقين قبل حسم المسائل التقنية. وإذا قل استعداد المستثمرين لحمل أصل عالي المخاطر، فقد تتراجع عروض الشراء أمام بائعين مستعجلين. ويمكن للرافعة تضخيم التعديل عندما تجبر خسارة قيمة الضمانات على إغلاق المراكز. وهذه آلية قد تفاقم الهبوط، لا دليل على أن كل صفقة في هذه الفترة نتجت عن السبب ذاته. ولا تكشف التقارير دوافع جميع المتعاملين. [المصدر · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تعزز الظروف الاقتصادية هذه الضغوط. فارتفاع كلفة التمويل يزيد تكلفة الرافعة، وتغير توقعات النمو يؤثر في الإقبال على المخاطر. ووصف تقرير العمل الأمريكي في 4 ديسمبر الوظائف خلال نوفمبر بأنها شبه مستقرة، مع انخفاض أولي قدره 6 آلاف وبطالة عند 4.0%. وتوفر البيانات سياقا اقتصاديا، لكنها لا تحدد مساهمة رقمية مباشرة في هبوط بيتكوين ولا تحسم قرار الفائدة المقبل. [المصدر · www.bls.gov](https://www.bls.gov/news.release/archives/empsit_12042026.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وصدر بيان أولي إضافي في 5 ديسمبر. وقالت أنثروبيك وأوبن إيه آي إن باحثيهما اكتشفوا بصورة منفصلة، أثناء اختبار نماذج غير مطروحة، نقاط ضعف في الرياضيات الأساسية، لكنها لا تمس معايير NIST لما بعد الكم ولا تشكل تهديدا فوريا للجمهور. وذكرت الشركتان تقييد الوصول إلى النتائج. وهذا توضيح مهم لسياق البيع، وليس دليلا على هجوم ناجح على بيتكوين. [المصدر · www.anthropic.com](https://www.anthropic.com/news/joint-statement-cryptography)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي يبقى غير محسوم؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتعلق الخلاصة بفهم المقاييس، لا بوعد التعافي أو توقع الانهيار. فهبوط السعر لا يثبت وقوع اختراق تشفيري، والطمأنة الرسمية لا تلغي مخاطر الأسعار. وكل مقارنة تحتاج مصدرا وفترة وتعريفا للمقياس. اكتمل التحقق في 5 ديسمبر 2026، والأرقام تصف موجة 4 و5 ديسمبر وليست أسعارا حية أو توصيات استثمارية."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · apnews.com",
+        "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d"
+      },
+      {
+        "label": "المصدر · www.axios.com",
+        "url": "https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security"
+      },
+      {
+        "label": "المصدر · www.coingecko.com",
+        "url": "https://www.coingecko.com/en/methodology"
+      },
+      {
+        "label": "المصدر · www.whitehouse.gov",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      },
+      {
+        "label": "المصدر · csrc.nist.gov",
+        "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography"
+      },
+      {
+        "label": "المصدر · www.bls.gov",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "label": "المصدر · www.anthropic.com",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل غادر السوق 200 مليار دولار نقدا؟",
+        "answer": "لا. الرقم يصف تراجعا معلنا في القيمة السوقية، لا مبلغا مساويا من السحوبات النقدية أو خسائر البيع المحققة."
+      },
+      {
+        "question": "هل ثبت كسر تشفير بيتكوين؟",
+        "answer": "لا يثبت البيان الرسمي المشار إليه بتاريخ 2 ديسمبر ذلك. ويدعو إلى تحديث الحماية مع عدم وجود تهديد فوري واسع النطاق بحسب تقييمه."
+      },
+      {
+        "question": "لماذا لا يذكر العنوان 257 مليار دولار تحديدا؟",
+        "answer": "تعذر إعادة التحقق المستقل من مزود وتوقيتي قياس متسقين لهذا المجموع الدقيق، لذا يستخدم المقال رقما أوسع مدعوما ومنسوبا إلى مصدره."
+      },
+      {
+        "question": "هل الأسعار المعروضة حية؟",
+        "answer": "لا. إنها مشاهدات مؤرخة من موجة البيع يومي 4 و5 ديسمبر 2026."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026/",
+    "path": "/es/articles/crypto-market-selloff-bitcoin-security-fears-december-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "Venta masiva de criptomonedas: bitcoin cae por temores de seguridad",
+    "seoTitle": "Caída de bitcoin: la venta de criptomonedas de diciembre",
+    "seoTitleAbsolute": true,
+    "description": "Qué explica la caída del bitcoin de diciembre de 2026, cómo leer las pérdidas de capitalización y qué dicen las advertencias oficiales de seguridad.",
+    "excerpt": "Qué explica la caída del bitcoin de diciembre de 2026, cómo leer las pérdidas de capitalización y qué dicen las advertencias oficiales de seguridad.",
+    "headlineHighlights": {
+      "red": "criptomonedas",
+      "gold": "bitcoin"
+    },
+    "keywords": [
+      "criptomonedas",
+      "bitcoin"
+    ],
+    "searchIntent": "Qué explica la caída del bitcoin de diciembre de 2026, cómo leer las pérdidas de capitalización y qué dicen las advertencias oficiales de seguridad.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026.jpg",
+      "alt": "Montaje asistido por IA de un operador preocupado, monedas simbólicas y un gráfico bajista ilustrativo",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La caída de bitcoin del 4 y 5 de diciembre de 2026 puso a prueba la confianza en los activos digitales. Los inversores reaccionaron a advertencias sobre investigación criptográfica y posibles consecuencias de los avances en IA. Axios informó de más de 200.000 millones de dólares de valor de mercado perdidos en un día. Es una estimación fechada de valoraciones, no un recuento de dinero retirado del sistema financiero. [Fuente · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d) [Fuente · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué muestran los precios publicados"
+      },
+      {
+        "type": "paragraph",
+        "text": "Associated Press situó bitcoin cerca de 48.260 dólares el viernes por la tarde, con una caída del 8,1% en esa observación. Un activo negociado continuamente puede cambiar mucho antes o después del registro. La variación de 24 horas móviles tampoco equivale a la medida desde medianoche o desde un precio anterior. Estas cifras conservan su contexto y no son una cotización en directo. [Fuente · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cifra propuesta de 257.000 millones es demasiado precisa para presentarla aquí como un total fijo reproducido de forma independiente. Los agregados varían según proveedor, monedas incluidas y hora. Este artículo utiliza la descripción respaldada de una pérdida de valor publicada superior a 200.000 millones y explica sus límites. Comparar cifras exige el mismo proveedor, universo de activos y dos momentos de medición. [Fuente · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [Fuente · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_717]]",
+        "caption": "Leer la caída del 4 y 5 de diciembre",
+        "headings": [
+          "Observación o concepto",
+          "Significado y límites"
+        ],
+        "rows": [
+          [
+            "Observación de bitcoin",
+            "Unos 48.260 dólares, caída del 8,1%, AP el viernes por la tarde"
+          ],
+          [
+            "Pérdida de valor publicada",
+            "Más de 200.000 millones en un día, Axios el 5 de diciembre"
+          ],
+          [
+            "Capitalización",
+            "Precio por oferta circulante; agregado según cobertura"
+          ],
+          [
+            "Pérdida realizada",
+            "Venta por debajo del coste de adquisición pertinente"
+          ],
+          [
+            "Liquidación",
+            "Cierre de una posición apalancada según garantías"
+          ],
+          [
+            "Evaluación oficial",
+            "La declaración del 2 de diciembre no identifica amenaza inmediata generalizada"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Capitalización no significa salida de efectivo"
+      },
+      {
+        "type": "paragraph",
+        "text": "La capitalización de una moneda suele ser su precio multiplicado por la oferta circulante. CoinGecko suma las capitalizaciones de los proyectos que sigue para obtener su agregado mundial. Una operación a menor precio puede revalorizar una oferta mucho mayor. La caída resultante no significa que todos hayan vendido ni que esa misma cantidad de dólares haya abandonado las plataformas. [Fuente · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+      },
+      {
+        "type": "subheading",
+        "text": "Tres medidas diferentes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una pérdida de valoración reduce el valor actual de una cartera. La pérdida realizada aparece al vender por debajo del coste de adquisición pertinente. Una liquidación cierra una posición apalancada cuando la garantía deja de cumplir las reglas de la plataforma. Esas estadísticas miden cierres con métodos específicos. Sumarlas a la caída de capitalización mezclaría conceptos y podría duplicar exposiciones."
+      },
+      {
+        "type": "heading",
+        "text": "Por qué pesaron los temores de seguridad"
+      },
+      {
+        "type": "paragraph",
+        "text": "El documento primario central es la declaración conjunta del 2 de diciembre de la Oficina del Director Nacional de Ciberseguridad, la NSA y CISA. Señala descubrimientos de empresas estadounidenses de IA que afectan a parte de la criptografía utilizada. Pero evalúa que los avances no representan una amenaza inmediata y generalizada. Pide modernización y coordinación; no anuncia que se haya vulnerado bitcoin. [Fuente · www.whitehouse.gov](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La criptografía no es una única cerradura. Firmas digitales, establecimiento de claves y cifrado cumplen funciones diferentes; un avance contra una construcción no derrota automáticamente a las demás. El programa poscuántico del NIST ha establecido estándares para claves y firmas. Ayuda a planificar seguridad a largo plazo, sin fijar una fecha de fallo de una criptomoneda ni garantizar su valor financiero. [Fuente · csrc.nist.gov](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography)"
+      },
+      {
+        "type": "heading",
+        "text": "Cómo se amplía una oleada de ventas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los mercados reaccionan a la incertidumbre antes de resolver las cuestiones técnicas. Si disminuye la disposición a mantener un activo arriesgado, las ofertas de compra pueden bajar ante vendedores urgentes. El apalancamiento amplifica el ajuste cuando la caída de garantías obliga a cerrar posiciones. Es un mecanismo posible, no una prueba de que todas las operaciones tuvieron la misma causa. [Fuente · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La economía puede reforzar esas presiones. Una financiación más cara encarece el apalancamiento y las expectativas de crecimiento cambian el apetito por riesgo. El informe laboral estadounidense del 4 de diciembre describió noviembre como esencialmente estable: caída preliminar de 6.000 empleos y paro del 4,0%. Es contexto, no una contribución numérica demostrada al descenso de bitcoin ni una decisión futura de tipos. [Fuente · www.bls.gov](https://www.bls.gov/news.release/archives/empsit_12042026.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El 5 de diciembre llegó otra declaración primaria. Anthropic y OpenAI afirmaron que, al probar modelos no publicados, sus investigadores hallaron por separado debilidades matemáticas que no afectan a los estándares poscuánticos del NIST ni suponen una amenaza inmediata para el público. Dijeron restringir el acceso a los hallazgos. La aclaración contextualiza las ventas, sin demostrar un ataque exitoso contra bitcoin. [Fuente · www.anthropic.com](https://www.anthropic.com/news/joint-statement-cryptography)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué sigue sin resolverse"
+      },
+      {
+        "type": "paragraph",
+        "text": "La lección es interpretar las métricas, sin prometer recuperación ni pronosticar colapso. Un precio menor no prueba un ataque criptográfico y una declaración tranquilizadora no elimina el riesgo de cotización. Toda comparación necesita fuente, periodo y definición. Verificado el 5 de diciembre de 2026: las observaciones describen el episodio del 4 y 5, no precios en directo ni recomendaciones de inversión."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · apnews.com",
+        "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d"
+      },
+      {
+        "label": "Fuente · www.axios.com",
+        "url": "https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security"
+      },
+      {
+        "label": "Fuente · www.coingecko.com",
+        "url": "https://www.coingecko.com/en/methodology"
+      },
+      {
+        "label": "Fuente · www.whitehouse.gov",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      },
+      {
+        "label": "Fuente · csrc.nist.gov",
+        "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography"
+      },
+      {
+        "label": "Fuente · www.bls.gov",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "label": "Fuente · www.anthropic.com",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Salieron 200.000 millones de dólares en efectivo?",
+        "answer": "No. La cifra describe una caída publicada de capitalización, no el mismo importe en retiradas o pérdidas realizadas."
+      },
+      {
+        "question": "¿Se demostró que bitcoin fue vulnerado?",
+        "answer": "La declaración oficial citada del 2 de diciembre no lo establece. Pide mejoras y evalúa que no existe una amenaza inmediata generalizada."
+      },
+      {
+        "question": "¿Por qué no titular exactamente 257.000 millones?",
+        "answer": "No se pudo reproducir independientemente un proveedor y dos momentos coherentes para ese total preciso. Se utiliza una cifra más amplia respaldada y atribuida."
+      },
+      {
+        "question": "¿Los precios son en directo?",
+        "answer": "No. Son observaciones fechadas de la venta masiva del 4 y 5 de diciembre de 2026."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026/",
+    "path": "/fr/articles/crypto-market-selloff-bitcoin-security-fears-december-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "Chute des cryptomonnaies : le bitcoin face aux craintes de sécurité",
+    "seoTitle": "Chute du bitcoin : comprendre les ventes de décembre 2026",
+    "seoTitleAbsolute": true,
+    "description": "Bitcoin, pertes de capitalisation et inquiétudes cryptographiques : les faits et les limites des chiffres sur la baisse des 4 et 5 décembre 2026.",
+    "excerpt": "Bitcoin, pertes de capitalisation et inquiétudes cryptographiques : les faits et les limites des chiffres sur la baisse des 4 et 5 décembre 2026.",
+    "headlineHighlights": {
+      "red": "Chute des cryptomonnaies",
+      "gold": "bitcoin"
+    },
+    "keywords": [
+      "Chute des cryptomonnaies",
+      "bitcoin"
+    ],
+    "searchIntent": "Bitcoin, pertes de capitalisation et inquiétudes cryptographiques : les faits et les limites des chiffres sur la baisse des 4 et 5 décembre 2026.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026.jpg",
+      "alt": "Montage assisté par IA : un trader inquiet, des jetons symboliques et un graphique illustratif en baisse",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La baisse du bitcoin des 4 et 5 décembre 2026 devient une épreuve de confiance pour les actifs numériques. Les investisseurs réagissent aux avertissements sur la recherche cryptographique et les implications possibles de l’intelligence artificielle. Axios rapporte plus de 200 milliards de dollars de valeur de marché perdus en une journée. Il s’agit d’une estimation datée des valorisations, pas d’un montant d’argent retiré du système financier. [Source · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d) [Source · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que montrent les cours rapportés"
+      },
+      {
+        "type": "paragraph",
+        "text": "Associated Press situe le bitcoin autour de 48 260 dollars vendredi après-midi, en recul de 8,1 % dans cette observation. Un actif négocié en continu peut varier fortement avant ou après le relevé. Une variation sur 24 heures glissantes diffère aussi d’une mesure depuis minuit ou depuis un cours de référence antérieur. Ces chiffres conservent donc leur contexte, sans constituer une cotation en direct. [Source · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le chiffre de 257 milliards proposé initialement est trop précis pour être présenté ici comme un total fixe reproduit indépendamment. Les agrégats varient selon le fournisseur, les jetons retenus et l’heure. Cet article retient la formulation étayée d’une baisse de valeur rapportée supérieure à 200 milliards, avec ses limites. Pour comparer deux chiffres, il faut aligner fournisseur, périmètre et deux instants de mesure. [Source · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [Source · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_717]]",
+        "caption": "Lire la baisse des 4 et 5 décembre",
+        "headings": [
+          "Observation ou notion",
+          "Sens et limites"
+        ],
+        "rows": [
+          [
+            "Relevé du bitcoin",
+            "Environ 48 260 dollars, baisse de 8,1 %, AP vendredi après-midi"
+          ],
+          [
+            "Perte de valeur rapportée",
+            "Plus de 200 milliards de dollars en un jour, Axios le 5 décembre"
+          ],
+          [
+            "Capitalisation",
+            "Cours multiplié par offre en circulation ; périmètres variables"
+          ],
+          [
+            "Perte réalisée",
+            "Vente sous le coût d’acquisition pertinent"
+          ],
+          [
+            "Liquidation",
+            "Clôture d’une position à levier selon les garanties"
+          ],
+          [
+            "Évaluation officielle",
+            "Le communiqué du 2 décembre n’identifie pas de menace immédiate généralisée"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Capitalisation ne signifie pas retrait d’argent"
+      },
+      {
+        "type": "paragraph",
+        "text": "La capitalisation d’un jeton correspond généralement au cours multiplié par l’offre en circulation. CoinGecko additionne les capitalisations des projets suivis pour établir son agrégat mondial. Une transaction à un cours inférieur peut revaloriser à la baisse une offre bien plus importante. Cette perte de valeur ne signifie ni que tous les détenteurs ont vendu, ni qu’autant de dollars ont quitté les plateformes. [Source · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+      },
+      {
+        "type": "subheading",
+        "text": "Trois mesures à distinguer"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une moins-value latente réduit la valeur actuelle d’un portefeuille. Une perte réalisée apparaît lors d’une vente sous le coût d’acquisition pertinent. Une liquidation ferme une position à levier quand la garantie ne respecte plus les règles de la plateforme. Les statistiques de liquidation suivent ces fermetures selon leur méthode propre. Les additionner aux pertes de capitalisation mélangerait des concepts et pourrait compter deux fois des expositions."
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi les craintes de sécurité comptent"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le document primaire central est la déclaration conjointe du 2 décembre de l’Office of the National Cyber Director, de la NSA et de la CISA. Des entreprises américaines d’IA y signalent des découvertes touchant certaines méthodes cryptographiques utilisées. Mais les agences estiment que ces avancées ne constituent pas une menace immédiate et généralisée. Elles demandent modernisation et coordination, sans annoncer que le bitcoin est cassé. [Source · www.whitehouse.gov](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cryptographie n’est pas une serrure unique. Signatures numériques, établissement de clés et chiffrement répondent à des fonctions différentes ; une avancée contre une construction ne défait pas automatiquement toutes les autres. Le programme post-quantique du NIST établit des normes pour les clés et signatures. Il éclaire la préparation à long terme, sans dater une éventuelle défaillance d’une cryptomonnaie ni garantir sa valeur financière. [Source · csrc.nist.gov](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography)"
+      },
+      {
+        "type": "heading",
+        "text": "Comment une inquiétude amplifie les ventes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les marchés réagissent à l’incertitude avant la résolution des questions techniques. Si les investisseurs veulent moins détenir un actif risqué, les acheteurs baissent leurs offres face aux vendeurs pressés. Le levier peut amplifier l’ajustement lorsque la baisse des garanties force des clôtures. Ce mécanisme peut aggraver les ventes, sans prouver que chaque transaction a la même cause. Les comptes rendus ne révèlent pas toutes les motivations. [Source · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’économie peut renforcer ces pressions. Un financement plus cher renchérit le levier ; les anticipations de croissance modifient l’appétit pour le risque. Le rapport américain du 4 décembre décrit l’emploi de novembre comme pratiquement stable, avec une baisse préliminaire de 6 000 postes et un chômage à 4,0 %. Ce contexte ne chiffre pas sa contribution au recul du bitcoin et ne tranche pas la prochaine décision de taux. [Source · www.bls.gov](https://www.bls.gov/news.release/archives/empsit_12042026.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une nouvelle déclaration primaire est publiée le 5 décembre. Anthropic et OpenAI indiquent avoir trouvé séparément, lors de tests de modèles non publiés, des faiblesses mathématiques qui ne touchent pas les normes post-quantiques du NIST et ne constituent pas une menace immédiate pour le public. Les entreprises disent restreindre l’accès à ces découvertes. Cette précision éclaire les ventes, sans démontrer une attaque réussie contre le bitcoin. [Source · www.anthropic.com](https://www.anthropic.com/news/joint-statement-cryptography)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce qui reste incertain"
+      },
+      {
+        "type": "paragraph",
+        "text": "La leçon durable concerne la lecture des données, sans promesse de rebond ni prévision d’effondrement. Une baisse ne prouve pas une attaque cryptographique ; un message officiel rassurant ne supprime pas le risque de cours. Toute comparaison nécessite source, période et définition. Vérification achevée le 5 décembre 2026 : les observations décrivent l’épisode des 4 et 5 décembre, sans cours en direct ni conseil d’investissement."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · apnews.com",
+        "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d"
+      },
+      {
+        "label": "Source · www.axios.com",
+        "url": "https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security"
+      },
+      {
+        "label": "Source · www.coingecko.com",
+        "url": "https://www.coingecko.com/en/methodology"
+      },
+      {
+        "label": "Source · www.whitehouse.gov",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      },
+      {
+        "label": "Source · csrc.nist.gov",
+        "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography"
+      },
+      {
+        "label": "Source · www.bls.gov",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "label": "Source · www.anthropic.com",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+    ],
+    "faq": [
+      {
+        "question": "200 milliards de dollars en espèces ont-ils quitté le marché ?",
+        "answer": "Non. Il s’agit d’une baisse de capitalisation rapportée, pas d’un montant équivalent retiré ou perdu lors de ventes."
+      },
+      {
+        "question": "La cryptographie du bitcoin a-t-elle été cassée ?",
+        "answer": "Le communiqué officiel du 2 décembre cité ne l’établit pas. Il demande une modernisation tout en écartant une menace immédiate généralisée."
+      },
+      {
+        "question": "Pourquoi ne pas titrer exactement 257 milliards ?",
+        "answer": "Le fournisseur et les deux instants de mesure de ce total précis n’ont pas pu être reproduits indépendamment. Un chiffre plus large étayé et attribué est retenu."
+      },
+      {
+        "question": "Les cours sont-ils en direct ?",
+        "answer": "Non. Ce sont des observations datées de la baisse des 4 et 5 décembre 2026."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/culture-of-tattoos-ancient-rituals-modern-art/",
     "path": "/ar/articles/culture-of-tattoos-ancient-rituals-modern-art/",
     "kind": "article",
@@ -183036,6 +183606,588 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/evil-eye-beliefs-culture-modern-psychology/",
+    "path": "/ar/articles/evil-eye-beliefs-culture-modern-psychology/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "العين: بين المعتقدات القديمة وعلم النفس الحديث",
+    "seoTitle": "العين بين المعتقدات القديمة وعلم النفس الحديث",
+    "seoTitleAbsolute": true,
+    "description": "تاريخ العين والتمائم والمنظورات الدينية وتحيز التأكيد وأبحاث النوسيبو، مع التمييز بين المعتقد والدليل العلمي واحترام التنوع الثقافي.",
+    "excerpt": "تاريخ العين والتمائم والمنظورات الدينية وتحيز التأكيد وأبحاث النوسيبو، مع التمييز بين المعتقد والدليل العلمي واحترام التنوع الثقافي.",
+    "headlineHighlights": {
+      "red": "العين",
+      "gold": "علم النفس الحديث"
+    },
+    "keywords": [
+      "العين",
+      "علم النفس الحديث"
+    ],
+    "searchIntent": "تاريخ العين والتمائم والمنظورات الدينية وتحيز التأكيد وأبحاث النوسيبو، مع التمييز بين المعتقد والدليل العلمي واحترام التنوع الثقافي.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/evil-eye-beliefs-culture-modern-psychology.jpg",
+      "alt": "رسم بمساعدة الذكاء الاصطناعي لخرزة عين زرقاء في مشهد تاريخي متخيّل",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "العين مجموعة من المعتقدات التي تنسب الضرر أو سوء الحظ إلى نظرة شخص أو حسده أو إعجابه. وتجسد الخرزات المصممة على هيئة عين وأشياء أخرى هذه الفكرة في مجتمعات متعددة. وتاريخها كظاهرة ثقافية موثق، لكن هذا التوثيق يختلف عن الدليل العلمي على انتقال قوة مؤذية خارقة بالنظر. ويسمح الفصل بين المناهج بمناقشة المعتقد والتاريخ المادي وعلم النفس دون خلط. [المصدر · collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye) [المصدر · apps.lib.umich.edu](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html)"
+      },
+      {
+        "type": "heading",
+        "text": "ماذا تخبرنا الأشياء عن المعتقدات؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يعرض معرض جامعة ميشيغان عن السحر الوقائي القديم تمائم وأحجارا تحمل صور عين تهاجمها حيوانات أو أسلحة وأشكال مهددة. وكان المقصود مواجهة التأثيرات الضارة. ويثبت وجودها صنع الناس أشياء للحماية وحملها، لكنه لا يثبت عملها بالآلية الخارقة التي نسبها مستخدموها إليها. يوثق علم الآثار الممارسة، ويسأل التفسير عن معناها. [المصدر · apps.lib.umich.edu](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ومن الأمثلة الأحدث قلادة في مجموعة متاحف العلوم مؤرخة في الفهرس بين 1880 و1930 ومصنوعة في الخليل، تضم خرزا زجاجيا شبيها بالعيون ارتدي لاتقاء العين. ويمثل الشيء المحدد بمكان ومدى زمني موثق دليلا أقوى من الادعاء بأن تصميما أزرق حديثا ظل دون تغير آلاف السنين. فالأشكال والمواد والمعاني تنتقل وتتبدل. [المصدر · collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_719]]",
+        "caption": "المعتقد والتاريخ والدليل: أسئلة مختلفة",
+        "headings": [
+          "السؤال",
+          "ما الذي يثبته الدليل؟"
+        ],
+        "rows": [
+          [
+            "هل استخدم الناس تمائم للحماية؟",
+            "توثق القطع المتحفية صنعها واستعمالها"
+          ],
+          [
+            "هل تناقش النصوص الدينية الحسد والعين؟",
+            "نعم؛ وتفسيرها ينتمي إلى تقاليد دينية محددة"
+          ],
+          [
+            "هل تؤثر التوقعات في الأعراض؟",
+            "تدعم تجارب النوسيبو آثارا في سياقات مدروسة"
+          ],
+          [
+            "هل يثبت ذلك نظرة مؤذية خارقة؟",
+            "لا؛ إنها ادعاءات مختلفة تحتاج أدلة مختلفة"
+          ],
+          [
+            "هل تكشف الخرزة الزرقاء معتقدا موحدا؟",
+            "لا؛ يتغير المعنى بحسب الشخص والمكان والاستعمال"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "الدين والعرف وتنوع المواقف"
+      },
+      {
+        "type": "paragraph",
+        "text": "في الإسلام تتضمن سورة الفلق الاستعاذة من شر الحاسد، ويتناول الحديث 2188 في صحيح مسلم العين صراحة. وهذه مصادر دينية ضمن تقليد إيماني وتفسيري، يجب عرضها بدقة دون تحويلها إلى نتائج مختبرية. كما لا يعني الإقرار بالنصوص أن كل تميمة أو ممارسة تجارية أو عرف محلي يحظى بالمكانة الدينية نفسها عند جميع المسلمين. [المصدر · quran.com](https://quran.com/al-falaq/5) [المصدر · sunnah.com](https://sunnah.com/muslim:2188)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتظهر تقاليد الحماية في سياقات يهودية ومسيحية أيضا. وتحفظ المتاحف نصوصا وأسماء إلهية ورموزا استعملت للحماية، وقد تجمع عناصر تفصل بينها التصنيفات الحديثة. وتقدم مجموعة غاستر في مانشستر تميمة موثقة ضد العين. ويدعم ذلك تاريخ الممارسات المتداخلة، لا القول إن كل فرد من دين ما يؤمن بالشيء نفسه أو يستخدم الأشياء ذاتها. [المصدر · apps.lib.umich.edu](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html) [المصدر · www.digitalcollections.manchester.ac.uk](https://www.digitalcollections.manchester.ac.uk/view/MS-GASTER-AMULET-00053-C)"
+      },
+      {
+        "type": "subheading",
+        "text": "الرمز ليس النظرة المخشية"
+      },
+      {
+        "type": "paragraph",
+        "text": "تكون الخرزة على هيئة عين عادة استجابة وقائية للنظرة المخشية، لا النظرة المؤذية نفسها. وقد يعبر الرمز اليوم عن الإيمان أو تقليد الأسرة أو الهوية أو الزينة أو الموضة. ولا يكفي مظهره لتحديد معناه. وسؤال الشخص عن فهمه لشيء يرتديه أكثر إفادة من افتراض انتمائه إلى نظام اعتقادي واحد."
+      },
+      {
+        "type": "heading",
+        "text": "كيف يدرس علم النفس المعنى وسوء الحظ؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يشير تحيز التأكيد إلى الميل للبحث عن المعلومات أو تفسيرها بما يدعم اعتقادا سابقا. فقد يتذكر من يتوقع الضرر بعد المديح مجاملة سبقت انتكاسة، ويغفل مجاملات كثيرة لم يتبعها شيء غير معتاد. وهذا نمط محتمل في الاستدلال، لا تشخيص لجماعة أو تفسير مثبت لكل مؤمن. وقد يؤثر التحيز نفسه في الأحكام العلمية والسياسية والمالية. [المصدر · dictionary.apa.org](https://dictionary.apa.org/confirmation-bias)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تختبر الأبحاث أسئلة أضيق عن عدم اليقين والأنماط المدركة. فقد درست تجارب ويتسون وغالينسكي سنة 2008 ما إذا كان تراجع الشعور بالتحكم يزيد إدراك روابط ذات معنى بين عناصر غير مترابطة. وتقترح النتائج مسارات نفسية للبحث عن النظام، لكنها لا تثبت أصلا واحدا لكل التقاليد أو استجابة متطابقة للجميع أو أن المختبر يعيد إنتاج الحياة الدينية كاملة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+      },
+      {
+        "type": "heading",
+        "text": "أثر النوسيبو ليس برهانا على لعنة"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تؤثر التوقعات السلبية في أعراض مثل الألم في سياقات تجريبية وسريرية مضبوطة. وتدرس أبحاث النوسيبو هذه الآثار عبر التوقع والتعلم والسياق. ولا تكون الأعراض بالضرورة مختلقة أو متعمدة. لكن الدراسات لا تثبت أن حسد شخص آخر يصدر قوة مؤذية. وربطها بحكاية معينة عن العين تفسير يحتاج أدلته الخاصة. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/34405336/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "والخطأ المعاكس هو نسبة كل عرض غير مفسر إلى التوقع. فالمرض والتعرضات البيئية والمصادفة وعوامل أخرى قد تنتج أعراضا أو أحداثا سيئة. ووقوع حدث بعد مجاملة لا يثبت أنها سببته. ويقارن البحث العلمي التفسيرات البديلة ويستخدم الضوابط ويسأل عن إمكان تكرار النتيجة. وتصف الشهادة الشخصية تجربة دون أن تحسم سببها. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/)"
+      },
+      {
+        "type": "heading",
+        "text": "نقاش محترم لا يحل محل الرعاية"
+      },
+      {
+        "type": "paragraph",
+        "text": "يمكن للنقاش الدقيق احترام القناعة الدينية مع إبقاء الادعاءات التجريبية قابلة للاختبار. وينبغي تجنب اتهام شخص مفترض بالحسد بسبب مرض أو تقديم تميمة كعلاج طبي مثبت. وإذا استمرت الأعراض أو المخاوف وأصبحت مؤلمة أو معطلة للحياة، فقد يساعد التقييم المهني المناسب دون تحويله إلى جدال في الهوية. ففهم معنى المعتقد للناس يختلف عن القول إن العلم تحقق من آليته الخارقة."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · collection.sciencemuseumgroup.org.uk",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye"
+      },
+      {
+        "label": "المصدر · apps.lib.umich.edu",
+        "url": "https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html"
+      },
+      {
+        "label": "المصدر · quran.com",
+        "url": "https://quran.com/al-falaq/5"
+      },
+      {
+        "label": "المصدر · sunnah.com",
+        "url": "https://sunnah.com/muslim:2188"
+      },
+      {
+        "label": "المصدر · www.digitalcollections.manchester.ac.uk",
+        "url": "https://www.digitalcollections.manchester.ac.uk/view/MS-GASTER-AMULET-00053-C"
+      },
+      {
+        "label": "المصدر · dictionary.apa.org",
+        "url": "https://dictionary.apa.org/confirmation-bias"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18832647/"
+      },
+      {
+        "label": "المصدر · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34405336/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "ما المقصود بالعين؟",
+        "answer": "مجموعة معتقدات تربط سوء الحظ بنظرة شخص آخر أو حسده أو إعجابه، مع تنوع ممارسات الحماية."
+      },
+      {
+        "question": "هل الخرزة الزرقاء هي العين المؤذية؟",
+        "answer": "تستخدم عادة للحماية من العين المخشية، مع اختلاف المعاني المعاصرة."
+      },
+      {
+        "question": "هل أثبت العلم أن العين تسبب المرض؟",
+        "answer": "لا يوجد إثبات علمي راسخ لانتقال ضرر خارق بالنظرة. وتدرس أبحاث التوقعات والأعراض آليات مختلفة."
+      },
+      {
+        "question": "هل يعني النوسيبو أن الأعراض زائفة؟",
+        "answer": "لا. قد تؤثر التوقعات في أعراض حقيقية، دون أن تحدد سبب كل عرض لدى كل شخص."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/evil-eye-beliefs-culture-modern-psychology/",
+    "path": "/es/articles/evil-eye-beliefs-culture-modern-psychology/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "El mal de ojo: entre creencias antiguas y psicología moderna",
+    "seoTitle": "El mal de ojo: creencias, cultura y psicología moderna",
+    "seoTitleAbsolute": true,
+    "description": "Amuletos, religión, sesgo de confirmación y efecto nocebo: una explicación del mal de ojo que distingue creencias y evidencia científica.",
+    "excerpt": "Amuletos, religión, sesgo de confirmación y efecto nocebo: una explicación del mal de ojo que distingue creencias y evidencia científica.",
+    "headlineHighlights": {
+      "red": "mal de ojo",
+      "gold": "psicología moderna"
+    },
+    "keywords": [
+      "mal de ojo",
+      "psicología moderna"
+    ],
+    "searchIntent": "Amuletos, religión, sesgo de confirmación y efecto nocebo: una explicación del mal de ojo que distingue creencias y evidencia científica.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/evil-eye-beliefs-culture-modern-psychology.jpg",
+      "alt": "Ilustración asistida por IA de una cuenta azul con forma de ojo en un entorno histórico imaginado",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El mal de ojo reúne creencias según las cuales la mirada, la envidia o la admiración pueden causar daño o desgracia. Las cuentas con forma de ojo y otros objetos hacen visible esa idea en distintas comunidades. Su historia cultural está documentada. Eso es diferente de demostrar científicamente que una mirada transmite una fuerza sobrenatural dañina. Distinguir métodos permite hablar con rigor de creencias, objetos y psicología. [Fuente · collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye) [Fuente · apps.lib.umich.edu](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué revelan los objetos sobre las creencias"
+      },
+      {
+        "type": "paragraph",
+        "text": "La exposición de la Universidad de Michigan sobre magia protectora antigua incluye amuletos y gemas con un ojo atacado por animales o armas. Buscaban contrarrestar influencias dañinas. Su existencia demuestra que se fabricaban y llevaban objetos protectores, no que funcionaran mediante el mecanismo sobrenatural atribuido por sus usuarios. La arqueología documenta prácticas; la interpretación estudia su significado. [Fuente · apps.lib.umich.edu](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un ejemplo posterior es un collar del Science Museum Group, catalogado como fabricado en Hebrón entre 1880 y 1930. Sus cuentas de vidrio semejan ojos y se usaban contra el mal de ojo. Un objeto con lugar y periodo documentados ofrece mejor evidencia que afirmar que un diseño azul moderno permanece intacto desde hace milenios. Formas, materiales y significados circulan y cambian. [Fuente · collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_719]]",
+        "caption": "Creencia, historia y evidencia",
+        "headings": [
+          "Pregunta",
+          "Qué puede establecer la evidencia"
+        ],
+        "rows": [
+          [
+            "¿Se usaban amuletos protectores?",
+            "Los objetos documentan fabricación y uso"
+          ],
+          [
+            "¿Los textos religiosos abordan envidia y mal de ojo?",
+            "Sí; su interpretación pertenece a tradiciones concretas"
+          ],
+          [
+            "¿Las expectativas afectan a síntomas?",
+            "La investigación nocebo respalda efectos en contextos estudiados"
+          ],
+          [
+            "¿Eso prueba una mirada sobrenatural dañina?",
+            "No; son afirmaciones distintas"
+          ],
+          [
+            "¿Una cuenta azul revela una creencia uniforme?",
+            "No; el significado depende de persona, lugar y uso"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Religión, costumbre y diversidad"
+      },
+      {
+        "type": "paragraph",
+        "text": "En el islam, la sura Al-Falaq incluye buscar refugio frente al daño del envidioso y Sahih Muslim 2188 aborda explícitamente el mal de ojo. Son fuentes religiosas de una tradición de fe e interpretación, no resultados de laboratorio. Reconocerlas tampoco significa que todos los amuletos, rituales comerciales o usos locales tengan idéntico estatus entre los musulmanes. [Fuente · quran.com](https://quran.com/al-falaq/5) [Fuente · sunnah.com](https://sunnah.com/muslim:2188)"
+      },
+      {
+        "type": "paragraph",
+        "text": "También aparecen tradiciones protectoras en contextos judíos y cristianos. Los museos conservan textos, nombres divinos y símbolos usados para protección, a veces combinados de maneras que las categorías modernas separarían. La colección Gaster de Manchester documenta un amuleto contra el mal de ojo. Es evidencia de prácticas superpuestas, no de una creencia uniforme entre todos los fieles. [Fuente · apps.lib.umich.edu](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html) [Fuente · www.digitalcollections.manchester.ac.uk](https://www.digitalcollections.manchester.ac.uk/view/MS-GASTER-AMULET-00053-C)"
+      },
+      {
+        "type": "subheading",
+        "text": "El símbolo no es la mirada temida"
+      },
+      {
+        "type": "paragraph",
+        "text": "El amuleto con forma de ojo suele ser una respuesta protectora frente a la mirada temida, no esa mirada. Hoy el motivo puede expresar fe, tradición familiar, identidad, decoración o moda. Su apariencia no permite fijar el significado. Preguntar cómo lo entiende quien lo lleva resulta más informativo que presuponer un sistema de creencias único."
+      },
+      {
+        "type": "heading",
+        "text": "Cómo estudia la psicología las interpretaciones"
+      },
+      {
+        "type": "paragraph",
+        "text": "El sesgo de confirmación es la tendencia a buscar o interpretar información que favorezca una creencia previa. Alguien puede recordar un elogio anterior a un contratiempo y olvidar muchos sin consecuencias extrañas. Es un patrón posible, no un diagnóstico colectivo ni una explicación demostrada para cada creyente. También afecta a juicios científicos, políticos y financieros. [Fuente · dictionary.apa.org](https://dictionary.apa.org/confirmation-bias)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La investigación prueba preguntas más acotadas sobre incertidumbre y patrones. Los experimentos de Whitson y Galinsky de 2008 estudiaron si sentirse con menos control aumentaba la percepción de conexiones en material no relacionado. Sugieren vías posibles para buscar orden, sin probar un origen común de todas las tradiciones, respuestas idénticas ni que una tarea reproduzca toda la vida religiosa. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+      },
+      {
+        "type": "heading",
+        "text": "El efecto nocebo no demuestra una maldición"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las expectativas negativas pueden influir en síntomas como el dolor en contextos experimentales y clínicos. La investigación nocebo estudia expectativas, aprendizaje y contexto. Los síntomas no son necesariamente inventados ni voluntarios. Pero los estudios no demuestran que la envidia ajena emita una fuerza dañina. Aplicarlos a un relato concreto del mal de ojo exige pruebas propias. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/34405336/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El error inverso es atribuir todo síntoma inexplicado a expectativas. Enfermedad, ambiente, azar y otros factores pueden intervenir. Que un suceso siga a un elogio no establece causalidad. La ciencia compara explicaciones, utiliza controles y busca reproducibilidad. Un testimonio identifica una experiencia sin resolver necesariamente su causa. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/)"
+      },
+      {
+        "type": "heading",
+        "text": "Respeto sin sustituir la atención"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una discusión rigurosa puede respetar la convicción religiosa y mantener las afirmaciones empíricas sujetas a pruebas. Debe evitar culpar a un supuesto envidioso o presentar un amuleto como tratamiento probado. Síntomas o temores persistentes, angustiantes o incapacitantes merecen una valoración adecuada. Comprender qué significa una creencia no equivale a afirmar que la ciencia verificó su mecanismo sobrenatural."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · collection.sciencemuseumgroup.org.uk",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye"
+      },
+      {
+        "label": "Fuente · apps.lib.umich.edu",
+        "url": "https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html"
+      },
+      {
+        "label": "Fuente · quran.com",
+        "url": "https://quran.com/al-falaq/5"
+      },
+      {
+        "label": "Fuente · sunnah.com",
+        "url": "https://sunnah.com/muslim:2188"
+      },
+      {
+        "label": "Fuente · www.digitalcollections.manchester.ac.uk",
+        "url": "https://www.digitalcollections.manchester.ac.uk/view/MS-GASTER-AMULET-00053-C"
+      },
+      {
+        "label": "Fuente · dictionary.apa.org",
+        "url": "https://dictionary.apa.org/confirmation-bias"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18832647/"
+      },
+      {
+        "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34405336/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Qué es el mal de ojo?",
+        "answer": "Un conjunto de creencias que relacionan desgracia con mirada, envidia o admiración ajenas, con distintas prácticas protectoras."
+      },
+      {
+        "question": "¿La cuenta azul es el ojo dañino?",
+        "answer": "Generalmente se utiliza como protección frente a la mirada temida, aunque sus significados actuales varían."
+      },
+      {
+        "question": "¿La ciencia prueba que cause enfermedad?",
+        "answer": "No existe una demostración científica establecida de una mirada sobrenatural dañina. Los estudios de expectativas investigan mecanismos diferentes."
+      },
+      {
+        "question": "¿Nocebo significa síntomas inventados?",
+        "answer": "No. Las expectativas pueden influir en síntomas reales, sin explicar cada caso individual."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/evil-eye-beliefs-culture-modern-psychology/",
+    "path": "/fr/articles/evil-eye-beliefs-culture-modern-psychology/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "Le mauvais œil : entre croyances anciennes et psychologie moderne",
+    "seoTitle": "Le mauvais œil : croyances, culture et psychologie",
+    "seoTitleAbsolute": true,
+    "description": "Amulettes, religions, biais de confirmation et effet nocebo : comprendre le mauvais œil en distinguant histoire culturelle et preuves scientifiques.",
+    "excerpt": "Amulettes, religions, biais de confirmation et effet nocebo : comprendre le mauvais œil en distinguant histoire culturelle et preuves scientifiques.",
+    "headlineHighlights": {
+      "red": "mauvais œil",
+      "gold": "psychologie moderne"
+    },
+    "keywords": [
+      "mauvais œil",
+      "psychologie moderne"
+    ],
+    "searchIntent": "Amulettes, religions, biais de confirmation et effet nocebo : comprendre le mauvais œil en distinguant histoire culturelle et preuves scientifiques.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/evil-eye-beliefs-culture-modern-psychology.jpg",
+      "alt": "Illustration assistée par IA d’une perle bleue en forme d’œil dans un décor historique imaginé",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le mauvais œil désigne un ensemble de croyances selon lesquelles regard, envie ou admiration peuvent provoquer malheur ou dommage. Les perles en forme d’œil et d’autres objets rendent cette idée visible dans de nombreuses communautés. Son histoire culturelle est documentée. Ces traces ne constituent pas une preuve scientifique qu’un regard transmet une force surnaturelle. Distinguer les méthodes permet d’aborder croyances, objets et psychologie avec rigueur. [Source · collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye) [Source · apps.lib.umich.edu](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que les objets révèlent des croyances"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’exposition de l’université du Michigan sur la magie protectrice antique présente des amulettes et gemmes où un œil est attaqué par des animaux ou des armes. Ces images visaient à contrer des influences nuisibles. Elles prouvent la fabrication et le port d’objets protecteurs, pas l’efficacité du mécanisme surnaturel attribué par leurs utilisateurs. L’archéologie documente une pratique ; l’interprétation en étudie le sens. [Source · apps.lib.umich.edu](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un exemple plus récent est un collier du Science Museum Group, catalogué à Hébron entre 1880 et 1930. Ses perles de verre ressemblent à des yeux et étaient portées contre le mauvais œil. Un objet situé et daté constitue une preuve plus solide que l’affirmation d’un motif bleu moderne inchangé depuis des millénaires. Formes, matériaux et significations circulent et évoluent. [Source · collection.sciencemuseumgroup.org.uk](https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_719]]",
+        "caption": "Croyance, histoire et preuves",
+        "headings": [
+          "Question",
+          "Ce que les preuves établissent"
+        ],
+        "rows": [
+          [
+            "Utilisait-on des amulettes ?",
+            "Les objets documentent fabrication et usage"
+          ],
+          [
+            "Les textes religieux abordent-ils envie et mauvais œil ?",
+            "Oui ; leur interprétation relève de traditions précises"
+          ],
+          [
+            "Les attentes influencent-elles les symptômes ?",
+            "La recherche nocebo observe des effets dans les contextes étudiés"
+          ],
+          [
+            "Cela prouve-t-il un regard surnaturel nuisible ?",
+            "Non ; ce sont des affirmations différentes"
+          ],
+          [
+            "Une perle bleue révèle-t-elle une croyance uniforme ?",
+            "Non ; le sens varie selon personne, lieu et usage"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Religion, coutume et diversité des positions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dans l’islam, la sourate Al-Falaq évoque la recherche de protection contre le mal de l’envieux ; Sahih Muslim 2188 traite explicitement du mauvais œil. Ce sont des sources religieuses inscrites dans une tradition de foi et d’interprétation, pas des résultats de laboratoire. Leur reconnaissance ne signifie pas non plus que toutes les amulettes, pratiques commerciales ou coutumes locales ont le même statut pour tous les musulmans. [Source · quran.com](https://quran.com/al-falaq/5) [Source · sunnah.com](https://sunnah.com/muslim:2188)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Des traditions protectrices existent aussi dans des contextes juifs et chrétiens. Les collections conservent textes, noms divins et symboles, parfois associés d’une manière que nos catégories séparent. Le fonds Gaster de Manchester documente une amulette contre le mauvais œil. Ces traces montrent des pratiques qui se croisent, sans permettre d’attribuer une croyance ou un objet identique à chaque fidèle. [Source · apps.lib.umich.edu](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html) [Source · www.digitalcollections.manchester.ac.uk](https://www.digitalcollections.manchester.ac.uk/view/MS-GASTER-AMULET-00053-C)"
+      },
+      {
+        "type": "subheading",
+        "text": "Le symbole n’est pas le regard redouté"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une amulette en forme d’œil répond généralement au regard redouté ; elle n’est pas ce regard lui-même. Aujourd’hui, le motif peut renvoyer à la foi, à la famille, à l’identité, à la décoration ou à la mode. Son apparence ne suffit pas à en fixer le sens. L’interprétation de la personne qui le porte est plus instructive qu’une croyance supposée."
+      },
+      {
+        "type": "heading",
+        "text": "Comment la psychologie étudie les interprétations"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le biais de confirmation consiste à chercher ou interpréter l’information en faveur d’une conviction préalable. Une personne peut retenir un compliment suivi d’un revers et oublier les nombreux compliments sans conséquence inhabituelle. C’est un mécanisme possible, pas un diagnostic collectif ni l’explication démontrée de chaque croyant. Il peut aussi influencer jugements scientifiques, politiques et financiers. [Source · dictionary.apa.org](https://dictionary.apa.org/confirmation-bias)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La recherche teste des questions plus limitées sur incertitude et motifs perçus. Les expériences de Whitson et Galinsky en 2008 examinent si un moindre sentiment de contrôle augmente la perception de liens dans des éléments sans rapport. Elles suggèrent des mécanismes possibles de recherche d’ordre, sans prouver une origine unique des traditions, une réponse identique de chacun ou l’équivalence entre laboratoire et vie religieuse. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+      },
+      {
+        "type": "heading",
+        "text": "Effet nocebo : ne pas le confondre avec une malédiction"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les attentes négatives peuvent influencer des symptômes comme la douleur dans des contextes expérimentaux et cliniques. La recherche nocebo examine attentes, apprentissage et contexte. Les symptômes concernés ne sont pas nécessairement inventés ni volontaires. Mais ces travaux ne montrent pas que l’envie d’autrui émet une force nuisible. Les appliquer à un récit précis de mauvais œil exige des preuves propres. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/34405336/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’erreur inverse serait d’attribuer tout symptôme inexpliqué aux attentes. Maladie, environnement, hasard et d’autres facteurs peuvent intervenir. Un événement après un compliment ne démontre pas une causalité. L’enquête scientifique compare les explications, utilise des contrôles et recherche la reproductibilité. Un témoignage décrit une expérience sans nécessairement en établir la cause. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/)"
+      },
+      {
+        "type": "heading",
+        "text": "Respecter les personnes sans écarter les soins"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un échange rigoureux respecte la conviction religieuse tout en soumettant les affirmations empiriques à l’épreuve. Il évite d’accuser un prétendu envieux ou de présenter une amulette comme traitement établi. Des symptômes ou une peur persistants, pénibles ou perturbants méritent une évaluation adaptée. Comprendre le sens d’une croyance n’équivaut pas à affirmer que la science en a vérifié le mécanisme surnaturel."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · collection.sciencemuseumgroup.org.uk",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye"
+      },
+      {
+        "label": "Source · apps.lib.umich.edu",
+        "url": "https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html"
+      },
+      {
+        "label": "Source · quran.com",
+        "url": "https://quran.com/al-falaq/5"
+      },
+      {
+        "label": "Source · sunnah.com",
+        "url": "https://sunnah.com/muslim:2188"
+      },
+      {
+        "label": "Source · www.digitalcollections.manchester.ac.uk",
+        "url": "https://www.digitalcollections.manchester.ac.uk/view/MS-GASTER-AMULET-00053-C"
+      },
+      {
+        "label": "Source · dictionary.apa.org",
+        "url": "https://dictionary.apa.org/confirmation-bias"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18832647/"
+      },
+      {
+        "label": "Source · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34405336/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Qu’est-ce que le mauvais œil ?",
+        "answer": "Un ensemble de croyances reliant le malheur au regard, à l’envie ou à l’admiration d’autrui, avec diverses protections."
+      },
+      {
+        "question": "La perle bleue représente-t-elle le regard nuisible ?",
+        "answer": "Elle sert généralement de protection contre ce regard redouté, avec des significations actuelles variées."
+      },
+      {
+        "question": "La science prouve-t-elle que le mauvais œil rend malade ?",
+        "answer": "Aucune démonstration scientifique établie ne prouve un regard surnaturel nuisible. Les travaux sur les attentes étudient d’autres mécanismes."
+      },
+      {
+        "question": "Nocebo signifie-t-il symptôme inventé ?",
+        "answer": "Non. Les attentes peuvent influencer des symptômes réels, sans expliquer chaque situation individuelle."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/extinct-animals-lost-creatures-planet/",
     "path": "/ar/articles/extinct-animals-lost-creatures-planet/",
     "kind": "article",
@@ -216043,6 +217195,540 @@
         "answer": "Non. C’est une illustration éditoriale par IA. Le fond rocheux et les détails lumineux sont artistiques, pas des comportements documentés."
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/global-oil-prices-demand-concerns-december-2026/",
+    "path": "/ar/articles/global-oil-prices-demand-concerns-december-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "أسعار النفط العالمية تنخفض مع تصاعد المخاوف الاقتصادية",
+    "seoTitle": "هبوط النفط: برنت وغرب تكساس ومخاوف الطلب",
+    "seoTitleAbsolute": true,
+    "description": "أسباب تراجع النفط في 4 ديسمبر 2026، مع أسعار برنت وغرب تكساس وأشهر التسليم وبيانات الوظائف والمخزونات وحدود الاستنتاجات.",
+    "excerpt": "أسباب تراجع النفط في 4 ديسمبر 2026، مع أسعار برنت وغرب تكساس وأشهر التسليم وبيانات الوظائف والمخزونات وحدود الاستنتاجات.",
+    "headlineHighlights": {
+      "red": "النفط",
+      "gold": "المخاوف الاقتصادية"
+    },
+    "keywords": [
+      "النفط",
+      "المخاوف الاقتصادية"
+    ],
+    "searchIntent": "أسباب تراجع النفط في 4 ديسمبر 2026، مع أسعار برنت وغرب تكساس وأشهر التسليم وبيانات الوظائف والمخزونات وحدود الاستنتاجات.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/global-oil-prices-demand-concerns-december-2026.jpg",
+      "alt": "تركيب بمساعدة الذكاء الاصطناعي لمضخات نفط ورسم بياني هابط توضيحي",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "انخفض النفط في 4 ديسمبر 2026 مع تغلب مخاوف الطلب والمعروض المتاح على بعض الدعم المرتبط بالمخاطر الجيوسياسية. وسجل تقرير الإغلاق من EnergyNow عقود غرب تكساس الوسيط لتسليم يناير 2027 عند 83.15 دولارا للبرميل، وعقود برنت لفبراير 2027 عند 91.63 دولارا. وهذه أسعار آجلة مؤرخة لشهري تسليم مختلفين، وليست سعرا موحدا لكل نفط العالم. [المصدر · energynow.com](https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/)"
+      },
+      {
+        "type": "heading",
+        "text": "الحركة اليومية والعقود المعنية"
+      },
+      {
+        "type": "paragraph",
+        "text": "خسر غرب تكساس 1.21 دولار، أي 1.43%، مقارنة بإغلاق الخميس البالغ 84.36 دولارا. وخسر برنت 1.31 دولار، أي 1.41%، من 92.94 دولارا. ومع ذلك أنهى غرب تكساس الأسبوع مرتفعا قليلا. وشملت المقارنة الأسبوعية لأقرب عقود برنت الانتقال من تسليم يناير إلى فبراير، لذلك لا يمثل تراجعه بنحو 4% تغيرا متجانسا للعقد نفسه بالكامل. [المصدر · energynow.com](https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/)"
+      },
+      {
+        "type": "subheading",
+        "text": "لماذا لا يساوي المؤشر سعر الوقود؟"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_718]]",
+        "caption": "حقائق نفطية مؤرخة",
+        "headings": [
+          "المقياس",
+          "المشاهدة"
+        ],
+        "rows": [
+          [
+            "غرب تكساس لتسليم يناير 2027",
+            "إغلاق 4 ديسمبر: 83.15 دولارا للبرميل؛ تراجع يومي 1.21 دولار (1.43%)"
+          ],
+          [
+            "برنت لتسليم فبراير 2027",
+            "إغلاق 4 ديسمبر: 91.63 دولارا للبرميل؛ تراجع يومي 1.31 دولار (1.41%)"
+          ],
+          [
+            "مخزون الخام التجاري الأمريكي",
+            "422.2 مليون برميل؛ زيادة 3.3 ملايين في الأسبوع المنتهي 27 نوفمبر"
+          ],
+          [
+            "نطاق المخزون",
+            "باستثناء الاحتياطي الاستراتيجي"
+          ],
+          [
+            "وظائف نوفمبر الأمريكية",
+            "تغير أولي: ناقص 6 آلاف؛ شبه استقرار وفق المكتب الرسمي"
+          ],
+          [
+            "التفسير",
+            "الحركة اليومية والأسبوعية وانتقال العقود مقارنات مختلفة"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "مؤشرات الخام أسعار مرجعية، بينما تتداول الشحنات الفعلية بعلاوات أو خصومات بحسب الجودة والموقع. والعقد الآجل يتعلق بتسليم وفق شروط محددة، والسعر الفوري بسوق مادية أقرب زمنا. وتضيف أسعار البنزين والديزل كلفة التكرير والنقل والتوزيع والضرائب وأثر العملة المحلية. لذلك لا يضمن هبوط عقد خام بالدولار ليوم واحد انخفاضا فوريا ومساويا في كل محطة. [المصدر · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+      },
+      {
+        "type": "heading",
+        "text": "الاقتصاد وقناة الطلب"
+      },
+      {
+        "type": "paragraph",
+        "text": "نشر مكتب إحصاءات العمل الأمريكي تقرير نوفمبر في 4 ديسمبر. ووصف الوظائف غير الزراعية بأنها شبه مستقرة، مع انخفاض أولي قدره 6 آلاف، وبقاء البطالة دون تغير يذكر عند 4.0%. ووصف ذلك بانهيار التوظيف يبالغ في النتائج الرسمية. لكن ضعف التوظيف قد يدفع المتعاملين إلى مراجعة توقعات السفر والشحن والنشاط الصناعي واستهلاك الوقود. [المصدر · www.bls.gov](https://www.bls.gov/news.release/archives/empsit_12042026.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يرتبط طلب النفط بالاقتصاد المادي، لكن الأسعار تستبق المستقبل أيضا. فقد يخفض التباطؤ نمو الاستهلاك المتوقع حتى إن لم ينخفض الاستهلاك الحالي. وقد يرفع تحسن التوقعات السعر قبل استخدام براميل إضافية. والعلاقة ليست آلية؛ إذ تغير الكفاءة وأنماط النقل والطقس وتركيبة النشاط الاقتصادي كمية النفط اللازمة لمستوى معين من النمو. [المصدر · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي تقوله المخزونات؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "أظهر تقرير إدارة معلومات الطاقة في 2 ديسمبر، عن الأسبوع المنتهي في 27 نوفمبر، ارتفاع مخزونات الخام التجارية الأمريكية باستثناء الاحتياطي الاستراتيجي بمقدار 3.3 ملايين برميل إلى 422.2 مليونا. وتعني الزيادة وجود خام أكثر في التخزين المقاس نهاية الأسبوع. وقد تخفف قلق التوافر القريب، لكنها تتأثر بالإنتاج والاستيراد والتصدير ومدخلات المصافي، ولا تقيس الطلب العالمي وحده. [المصدر · www.eia.gov](https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ويعقد الإصدار نفسه رواية انهيار الاستهلاك: فقد بقيت مخزونات الخام التجارية أقل 2% من متوسط خمس سنوات، وبلغ متوسط المنتجات الموردة خلال أربعة أسابيع 20.7 مليون برميل يوميا، بزيادة سنوية 1.7%. والمنتجات الموردة مقياس تستخدمه الإدارة لتقدير الاستهلاك، لا عدادا فوريا لكل شراء نهائي. ويمكن أن تتزامن زيادة أسبوعية في المخزون مع ارتفاع هذا المؤشر خلال أربعة أسابيع. [المصدر · www.eia.gov](https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt)"
+      },
+      {
+        "type": "heading",
+        "text": "مخاطر المعروض لا تحسم الاتجاه دائما"
+      },
+      {
+        "type": "paragraph",
+        "text": "يفصل إطار إدارة معلومات الطاقة بين العرض والطلب والمخزون والظروف المالية، كما يعرض تقرير نوفمبر الموازين المقبلة كتوقعات لا وقائع مرصودة. وقد تضيف تهديدات الاضطراب علاوة مخاطر حتى مع استمرار الشحنات، بينما يدفع فائض متوقع أكبر في الاتجاه الآخر. وهبوط السعر لا يثبت زوال أخطار الشحن، والتحذير لا يضمن ارتفاعه. [المصدر · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/) [المصدر · www.eia.gov](https://www.eia.gov/outlooks/steo/pdf/steo_full.PDF)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتضيف أسعار الصرف والتمويل قنوات أخرى. ولأن الخام يسعر عادة بالدولار، قد يرفع صعود الدولار كلفته على مشترين بعملات أخرى مع ثبات العوامل الأخرى. وتؤثر الفائدة في التمويل وكلفة حمل المخزون وتوقعات النشاط. وهذه علاقات تفسيرية، لا برهان على أن تحرك عملة أو قرار بنك مركزي تسبب في نسبة محددة من تراجع الجمعة. [المصدر · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+      },
+      {
+        "type": "heading",
+        "text": "كيف تقرأ خبر النفط التالي؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "ابدأ بالمؤشر وشهر التسليم والعملة ووقت الرصد وفترة المقارنة، ثم ميز بين البراميل المقاسة والمسح والتوقع وتفسير السوق. وافصل مخزون الولايات المتحدة عن الميزان العالمي، والحركة اليومية عن مقارنة تتغير فيها العقود. اكتمل التحقق في 5 ديسمبر 2026، وتصف الأسعار إغلاق 4 ديسمبر ولا تمثل عروض تنفيذ حالية."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · energynow.com",
+        "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+      },
+      {
+        "label": "المصدر · www.bls.gov",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "label": "المصدر · www.eia.gov",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt"
+      },
+      {
+        "label": "المصدر · www.eia.gov",
+        "url": "https://www.eia.gov/finance/markets/crudeoil/"
+      },
+      {
+        "label": "المصدر · www.eia.gov",
+        "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.PDF"
+      }
+    ],
+    "faq": [
+      {
+        "question": "لماذا تراجع النفط في 4 ديسمبر؟",
+        "answer": "ركزت التقارير على مخاوف الطلب والمخزون. وتشرح البيانات الرسمية السياق، لكن رقما واحدا لا يثبت سبب كل صفقة."
+      },
+      {
+        "question": "ما الأسعار المذكورة؟",
+        "answer": "أورد EnergyNow عند إغلاق 4 ديسمبر سعر 83.15 دولارا لغرب تكساس يناير 2027 و91.63 لبرنت فبراير 2027 للبرميل."
+      },
+      {
+        "question": "هل زيادة المخزون تثبت انهيار الطلب؟",
+        "answer": "لا. يتأثر المخزون بالعرض والتجارة والمصافي أيضا. وكان مقياس المنتجات الموردة لأربعة أسابيع أعلى من مستواه قبل سنة."
+      },
+      {
+        "question": "هل ينخفض البنزين فورا؟",
+        "answer": "ليس بالضرورة. فالتكرير والتوزيع والضرائب وسعر الصرف والتوقيت المحلي تؤثر في سعر التجزئة."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/global-oil-prices-demand-concerns-december-2026/",
+    "path": "/es/articles/global-oil-prices-demand-concerns-december-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "Los precios del petróleo caen ante las dudas económicas",
+    "seoTitle": "Caída del petróleo: Brent, WTI y temores sobre la demanda",
+    "seoTitleAbsolute": true,
+    "description": "Por qué Brent y WTI bajaron el 4 de diciembre de 2026: precios fechados, contratos, empleo estadounidense, inventarios y contexto económico.",
+    "excerpt": "Por qué Brent y WTI bajaron el 4 de diciembre de 2026: precios fechados, contratos, empleo estadounidense, inventarios y contexto económico.",
+    "headlineHighlights": {
+      "red": "petróleo",
+      "gold": "dudas económicas"
+    },
+    "keywords": [
+      "petróleo",
+      "dudas económicas"
+    ],
+    "searchIntent": "Por qué Brent y WTI bajaron el 4 de diciembre de 2026: precios fechados, contratos, empleo estadounidense, inventarios y contexto económico.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/global-oil-prices-demand-concerns-december-2026.jpg",
+      "alt": "Montaje asistido por IA de bombas petroleras y un gráfico bajista ilustrativo",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El petróleo cayó el 4 de diciembre de 2026: las preocupaciones sobre demanda y oferta disponible pesaron más que parte del apoyo geopolítico. El informe de cierre de EnergyNow situó el WTI para enero de 2027 en 83,15 dólares por barril y el Brent para febrero en 91,63. Son observaciones fechadas de contratos distintos, no un precio universal para todo el petróleo mundial. [Fuente · energynow.com](https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/)"
+      },
+      {
+        "type": "heading",
+        "text": "La caída diaria y sus contratos"
+      },
+      {
+        "type": "paragraph",
+        "text": "El WTI perdió 1,21 dólares, un 1,43%, frente a los 84,36 del jueves. El Brent cedió 1,31 dólares, un 1,41%, desde 92,94. Sin embargo, el WTI terminó la semana ligeramente al alza. La comparación semanal del Brent de primera posición incluye el cambio de enero a febrero: su descenso cercano al 4% no refleja íntegramente la variación del mismo contrato. [Fuente · energynow.com](https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Un índice no es el precio del surtidor"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_718]]",
+        "caption": "Datos petroleros fechados",
+        "headings": [
+          "Medida",
+          "Observación"
+        ],
+        "rows": [
+          [
+            "WTI, futuro enero 2027",
+            "Cierre del 4 de diciembre: 83,15 dólares/barril; caída diaria de 1,21 (1,43%)"
+          ],
+          [
+            "Brent, futuro febrero 2027",
+            "Cierre del 4 de diciembre: 91,63 dólares/barril; caída diaria de 1,31 (1,41%)"
+          ],
+          [
+            "Inventarios comerciales de EE. UU.",
+            "422,2 millones de barriles; subida de 3,3 millones en la semana al 27 de noviembre"
+          ],
+          [
+            "Cobertura de inventarios",
+            "Excluye la reserva estratégica"
+          ],
+          [
+            "Empleo estadounidense de noviembre",
+            "Cambio preliminar: -6.000; esencialmente estable según BLS"
+          ],
+          [
+            "Interpretación",
+            "Diferenciar variaciones diarias, semanales y cambios de contrato"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Los índices son referencias; los cargamentos físicos incorporan primas o descuentos por calidad y ubicación. Un futuro define una entrega bajo condiciones concretas; una cotización al contado se refiere a un mercado físico más inmediato. Gasolina y diésel añaden refino, transporte, distribución, impuestos y cambio. La caída diaria de un contrato en dólares no garantiza una rebaja inmediata equivalente en todas las estaciones. [Fuente · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+      },
+      {
+        "type": "heading",
+        "text": "La economía y el canal de la demanda"
+      },
+      {
+        "type": "paragraph",
+        "text": "El 4 de diciembre, la Oficina de Estadísticas Laborales publicó el empleo estadounidense de noviembre. Lo describió como esencialmente estable: descenso preliminar de 6.000 nóminas no agrícolas y paro con pocos cambios en el 4,0%. Hablar de colapso exageraría los resultados oficiales. Una contratación débil sí puede hacer que los operadores revisen viajes, transporte de mercancías, industria y consumo futuro de combustible. [Fuente · www.bls.gov](https://www.bls.gov/news.release/archives/empsit_12042026.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La demanda depende de la economía física, pero los precios anticipan el futuro. Una desaceleración puede reducir el crecimiento esperado del consumo sin que este ya haya caído. Una mejora puede elevar precios antes de utilizar barriles adicionales. La relación no es mecánica: eficiencia, transporte, clima y composición de la actividad cambian el petróleo necesario para un mismo crecimiento. [Fuente · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué indican los inventarios"
+      },
+      {
+        "type": "paragraph",
+        "text": "El informe EIA del 2 de diciembre, sobre la semana terminada el 27 de noviembre, mostró un aumento de 3,3 millones de barriles de crudo comercial estadounidense, sin la reserva estratégica, hasta 422,2 millones. Había más crudo almacenado al cierre semanal. Puede aliviar temores de disponibilidad, pero responde a producción, importaciones, exportaciones y entrada en refinerías, no solo a demanda mundial. [Fuente · www.eia.gov](https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El mismo informe matiza la idea de un consumo desplomado: los inventarios comerciales de crudo seguían un 2% por debajo de la media quinquenal. Los productos suministrados promediaron 20,7 millones de barriles diarios en cuatro semanas, un 1,7% más interanual. Es una medida EIA utilizada para evaluar consumo, no un contador en tiempo real de cada compra final. Ambos datos pueden coexistir. [Fuente · www.eia.gov](https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt)"
+      },
+      {
+        "type": "heading",
+        "text": "Los riesgos de oferta no siempre dominan"
+      },
+      {
+        "type": "paragraph",
+        "text": "El marco EIA distingue oferta, demanda, inventarios y condiciones financieras. Sus perspectivas de noviembre tratan los balances futuros como previsiones, no hechos observados. Una amenaza puede añadir prima de riesgo aunque circulen cargamentos; un excedente esperado puede empujar al contrario. Una caída no demuestra que desaparecieron los riesgos marítimos ni una advertencia garantiza subidas. [Fuente · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/) [Fuente · www.eia.gov](https://www.eia.gov/outlooks/steo/pdf/steo_full.PDF)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Divisas y financiación añaden otros canales. Como el crudo suele cotizar en dólares, un dólar más fuerte puede encarecerlo para compradores con otras monedas, manteniendo lo demás constante. Los tipos influyen en financiación, coste de inventarios y expectativas de actividad. Son relaciones explicativas, no una atribución numérica de la caída del viernes a una moneda o banco central. [Fuente · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+      },
+      {
+        "type": "heading",
+        "text": "Cómo leer la próxima noticia petrolera"
+      },
+      {
+        "type": "paragraph",
+        "text": "Empiece por índice, vencimiento, divisa, momento y periodo comparado. Distinga después barriles medidos, encuesta, previsión e interpretación. Los inventarios estadounidenses no son el balance mundial, ni una variación diaria equivale a una comparación con cambio de contrato. Verificado el 5 de diciembre de 2026: los precios describen el cierre del día 4 y no son cotizaciones ejecutables actuales."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · energynow.com",
+        "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+      },
+      {
+        "label": "Fuente · www.bls.gov",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "label": "Fuente · www.eia.gov",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt"
+      },
+      {
+        "label": "Fuente · www.eia.gov",
+        "url": "https://www.eia.gov/finance/markets/crudeoil/"
+      },
+      {
+        "label": "Fuente · www.eia.gov",
+        "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.PDF"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Por qué bajó el petróleo el 4 de diciembre?",
+        "answer": "Los informes destacan demanda e inventarios. Los datos oficiales aportan contexto sin demostrar la causa de cada operación."
+      },
+      {
+        "question": "¿Qué precios se citan?",
+        "answer": "EnergyNow publicó al cierre del 4 de diciembre 83,15 dólares para WTI enero 2027 y 91,63 para Brent febrero 2027, por barril."
+      },
+      {
+        "question": "¿Un aumento de inventarios prueba un colapso de demanda?",
+        "answer": "No. También influyen oferta, comercio y refinerías. La medida EIA de productos suministrados en cuatro semanas superó la de un año antes."
+      },
+      {
+        "question": "¿Bajará inmediatamente la gasolina?",
+        "answer": "No necesariamente. Refino, distribución, impuestos, divisas y plazos locales también afectan al precio final."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/global-oil-prices-demand-concerns-december-2026/",
+    "path": "/fr/articles/global-oil-prices-demand-concerns-december-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "Les prix du pétrole reculent face aux inquiétudes économiques",
+    "seoTitle": "Prix du pétrole : Brent, WTI et inquiétudes sur la demande",
+    "seoTitleAbsolute": true,
+    "description": "Pourquoi Brent et WTI ont baissé le 4 décembre 2026 : cours datés, échéances, emploi américain, stocks et limites des interprétations.",
+    "excerpt": "Pourquoi Brent et WTI ont baissé le 4 décembre 2026 : cours datés, échéances, emploi américain, stocks et limites des interprétations.",
+    "headlineHighlights": {
+      "red": "prix du pétrole",
+      "gold": "inquiétudes économiques"
+    },
+    "keywords": [
+      "prix du pétrole",
+      "inquiétudes économiques"
+    ],
+    "searchIntent": "Pourquoi Brent et WTI ont baissé le 4 décembre 2026 : cours datés, échéances, emploi américain, stocks et limites des interprétations.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/global-oil-prices-demand-concerns-december-2026.jpg",
+      "alt": "Montage assisté par IA de pompes pétrolières et d’un graphique baissier illustratif",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le pétrole recule le 4 décembre 2026 : les préoccupations sur la demande et l’offre disponible l’emportent sur une partie du soutien lié aux risques géopolitiques. Le bilan de clôture d’EnergyNow situe le WTI de janvier 2027 à 83,15 dollars le baril et le Brent de février 2027 à 91,63 dollars. Ces observations datées concernent deux contrats différents, pas un prix universel du pétrole mondial. [Source · energynow.com](https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/)"
+      },
+      {
+        "type": "heading",
+        "text": "La baisse quotidienne et ses contrats"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le WTI perd 1,21 dollar, soit 1,43 %, par rapport aux 84,36 dollars de jeudi. Le Brent cède 1,31 dollar, soit 1,41 %, depuis 92,94 dollars. Mais le WTI termine encore la semaine légèrement en hausse. La comparaison hebdomadaire du Brent en première échéance inclut le passage de janvier à février : son recul d’environ 4 % ne mesure donc pas entièrement un même contrat. [Source · energynow.com](https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Un indice n’est pas un prix à la pompe"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_718]]",
+        "caption": "Repères pétroliers datés",
+        "headings": [
+          "Mesure",
+          "Observation"
+        ],
+        "rows": [
+          [
+            "WTI, contrat janvier 2027",
+            "Clôture du 4 décembre : 83,15 dollars/baril ; baisse quotidienne de 1,21 (1,43 %)"
+          ],
+          [
+            "Brent, contrat février 2027",
+            "Clôture du 4 décembre : 91,63 dollars/baril ; baisse quotidienne de 1,31 (1,41 %)"
+          ],
+          [
+            "Stocks commerciaux américains",
+            "422,2 millions de barils ; hausse de 3,3 millions sur la semaine au 27 novembre"
+          ],
+          [
+            "Périmètre des stocks",
+            "Hors réserve stratégique"
+          ],
+          [
+            "Emploi américain de novembre",
+            "Variation préliminaire : -6 000 ; pratiquement stable selon le BLS"
+          ],
+          [
+            "Interprétation",
+            "Séparer quotidien, hebdomadaire et changement d’échéance"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Les indices servent de références ; les cargaisons réelles comportent primes ou décotes selon qualité et lieu. Un contrat à terme vise une livraison définie, un cours au comptant un marché physique plus immédiat. Essence et gazole intègrent raffinage, transport, distribution, taxes et change. Une baisse quotidienne d’un contrat en dollars ne garantit donc pas une réduction immédiate équivalente dans toutes les stations. [Source · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+      },
+      {
+        "type": "heading",
+        "text": "L’économie et le canal de la demande"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le 4 décembre, le Bureau of Labor Statistics publie l’emploi américain de novembre. Il le décrit comme pratiquement stable : baisse préliminaire de 6 000 emplois non agricoles et chômage peu modifié à 4,0 %. Parler d’effondrement déformerait le constat officiel. Une faible embauche peut toutefois amener les opérateurs à réévaluer voyages, fret, activité industrielle et consommation future de carburants. [Source · www.bls.gov](https://www.bls.gov/news.release/archives/empsit_12042026.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La demande pétrolière dépend de l’économie physique, mais les prix anticipent aussi l’avenir. Un ralentissement peut réduire la croissance attendue de consommation sans baisse actuelle. Une amélioration peut relever les cours avant l’utilisation de barils supplémentaires. Le lien n’est pas mécanique : efficacité énergétique, transports, météo et composition de l’activité modifient les besoins pétroliers pour un même taux de croissance. [Source · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que disent les stocks"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le rapport EIA du 2 décembre, pour la semaine achevée le 27 novembre, indique une hausse de 3,3 millions de barils des stocks commerciaux américains hors réserve stratégique, à 422,2 millions. Davantage de brut se trouve donc dans les stocks mesurés. Cela peut rassurer sur la disponibilité immédiate, mais résulte aussi de la production, des importations, exportations et entrées en raffinerie, pas de la seule demande mondiale. [Source · www.eia.gov](https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le même rapport nuance l’idée d’une consommation en chute : les stocks commerciaux de brut restent 2 % sous leur moyenne quinquennale. Les produits fournis sur quatre semaines atteignent 20,7 millions de barils par jour, soit 1,7 % de plus sur un an. Cette mesure EIA sert à apprécier la consommation, sans compter en temps réel chaque achat final. Hausse hebdomadaire des stocks et indicateur de demande plus élevé peuvent coexister. [Source · www.eia.gov](https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt)"
+      },
+      {
+        "type": "heading",
+        "text": "Les risques d’offre ne dominent pas toujours les cours"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’EIA distingue offre, demande, stocks et conditions financières. Ses perspectives de novembre traitent les équilibres futurs comme des prévisions, pas comme des faits observés. Une menace peut ajouter une prime de risque même si les cargaisons circulent ; un excédent attendu peut agir en sens inverse. Une baisse ne prouve donc pas la disparition des risques maritimes, et une alerte ne garantit pas une hausse. [Source · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/) [Source · www.eia.gov](https://www.eia.gov/outlooks/steo/pdf/steo_full.PDF)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Change et financement ajoutent d’autres canaux. Le brut étant généralement coté en dollars, un dollar plus fort peut le renchérir pour les acheteurs en devises étrangères, toutes choses égales par ailleurs. Les taux influencent financement, coût de stockage et activité anticipée. Ces relations expliquent des mécanismes, sans attribuer une part chiffrée de la baisse de vendredi à une devise ou une banque centrale. [Source · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+      },
+      {
+        "type": "heading",
+        "text": "Comment lire la prochaine actualité pétrolière"
+      },
+      {
+        "type": "paragraph",
+        "text": "Commencer par l’indice, l’échéance, la devise, l’heure et la période comparée. Puis distinguer barils mesurés, enquête, prévision et interprétation de marché. Les stocks américains ne sont pas le bilan mondial ; un mouvement quotidien n’est pas une comparaison avec changement de contrat. Vérification : 5 décembre 2026. Les prix décrivent la clôture du 4 décembre, sans constituer des cotations exécutables actuelles."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · energynow.com",
+        "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+      },
+      {
+        "label": "Source · www.bls.gov",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "label": "Source · www.eia.gov",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt"
+      },
+      {
+        "label": "Source · www.eia.gov",
+        "url": "https://www.eia.gov/finance/markets/crudeoil/"
+      },
+      {
+        "label": "Source · www.eia.gov",
+        "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.PDF"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pourquoi le pétrole baisse-t-il le 4 décembre ?",
+        "answer": "Les comptes rendus mettent en avant demande et stocks. Les données officielles éclairent le contexte sans expliquer chaque transaction."
+      },
+      {
+        "question": "Quels sont les prix cités ?",
+        "answer": "EnergyNow indique à la clôture du 4 décembre 83,15 dollars pour le WTI janvier 2027 et 91,63 pour le Brent février 2027."
+      },
+      {
+        "question": "Des stocks en hausse prouvent-ils une demande effondrée ?",
+        "answer": "Non. Offre, échanges et raffinage jouent aussi. L’indicateur EIA des produits fournis sur quatre semaines dépasse son niveau annuel précédent."
+      },
+      {
+        "question": "L’essence baissera-t-elle immédiatement ?",
+        "answer": "Pas nécessairement. Raffinage, distribution, taxes, change et délais locaux influencent aussi le prix final."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",
@@ -380349,6 +382035,552 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/meta-muse-charm-299-pocket-ai-device/",
+    "path": "/ar/articles/meta-muse-charm-299-pocket-ai-device/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "ميتا تطلق Muse Charm: جهاز ذكاء اصطناعي جيبي بسعر 299 دولارا",
+    "seoTitle": "ميتا Muse Charm: جهاز ذكاء اصطناعي جيبي بـ299 دولارا",
+    "seoTitleAbsolute": true,
+    "description": "تفاصيل إطلاق Muse Charm في الولايات المتحدة: السعر والشاشة والكاميرات والاتصال وتكاليف الخدمة وحدود وكيل الذكاء الاصطناعي.",
+    "excerpt": "تفاصيل إطلاق Muse Charm في الولايات المتحدة: السعر والشاشة والكاميرات والاتصال وتكاليف الخدمة وحدود وكيل الذكاء الاصطناعي.",
+    "headlineHighlights": {
+      "red": "ميتا",
+      "gold": "Muse Charm"
+    },
+    "keywords": [
+      "ميتا",
+      "Muse Charm"
+    ],
+    "searchIntent": "تفاصيل إطلاق Muse Charm في الولايات المتحدة: السعر والشاشة والكاميرات والاتصال وتكاليف الخدمة وحدود وكيل الذكاء الاصطناعي.",
+    "category": "AI",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/meta-muse-charm-299-pocket-ai-device.jpg",
+      "alt": "رسم بمساعدة الذكاء الاصطناعي لجهاز ذكاء اصطناعي جيبي متخيّل على مكتب",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "حددت ميتا سعر تجربتها الجديدة في أجهزة الذكاء الاصطناعي الشخصي. ففي إعلان بتاريخ 3 ديسمبر 2026 أكدت أن جهاز Muse Charm بسعر 299 دولارا أمريكيا، ومتاح في الولايات المتحدة لمن تبلغ أعمارهم 18 عاما فأكثر. ويمنح الجهاز الجيبي وكيل Muse واجهة مادية مخصصة. الإطلاق مؤكد، أما صورة المقال فهي تصور تحريري متخيّل وليست صورة فوتوغرافية للمنتج. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي أعلنته ميتا فعليا؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يميز الإعلان بين قناتين للبيع: إتاحة الطلب عبر Muse في وقت سابق من الأسبوع، ثم عرضه في متاجر Meta Lab بدءا من 3 ديسمبر بحسب المخزون. وتصف ميتا الدفعة الأولى بأنها محدودة، دون أن يعني ذلك إعلان عدد الوحدات أو التوافر العالمي أو ضمان تاريخ تسليم لكل طلب. وتحتاج هذه التفاصيل إلى مراجعة عند الشراء. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تندرج الخطوة في محاولة لإتاحة وكلاء الذكاء الاصطناعي خارج نافذة المحادثة التقليدية. والوكيل برنامج يساعد على تنفيذ مهام عبر خطوات، وقد يستخدم خدمات مرتبطة. ويغير الجهاز المستقل طريقة الوصول إلى البرنامج، لكنه لا يثبت وحده زيادة الدقة أو الوصول غير المقيد إلى خدمات الشركات الأخرى أو القدرة على إتمام كل معاملة مطلوبة. [المصدر · s21.q4cdn.com](https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_716]]",
+        "caption": "حقائق إطلاق Muse Charm",
+        "headings": [
+          "العنصر",
+          "إعلان ميتا"
+        ],
+        "rows": [
+          [
+            "الإعلان",
+            "3 ديسمبر 2026؛ إطلاق أمريكي"
+          ],
+          [
+            "ثمن الجهاز",
+            "299 دولارا أمريكيا"
+          ],
+          [
+            "الأهلية",
+            "18 عاما فأكثر؛ الولايات المتحدة"
+          ],
+          [
+            "الشاشة",
+            "OLED بقياس بوصتين"
+          ],
+          [
+            "الاتصال",
+            "5G وواي فاي وبلوتوث"
+          ],
+          [
+            "الخدمة اللاسلكية",
+            "12 شهرا مشمولة ثم خطة مدفوعة"
+          ],
+          [
+            "البطارية",
+            "حتى 24 ساعة بحسب الاستخدام والظروف"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "شاشة صغيرة وكاميرات واتصال"
+      },
+      {
+        "type": "paragraph",
+        "text": "تذكر ميتا شاشة OLED بقياس بوصتين، ومستشعر بصمة، واتصالات 5G وواي فاي وبلوتوث ومكبر صوت. كما تحدد كاميرا أمامية بدقة 5 ميغابكسل وخلفية بدقة 9 ميغابكسل. وهذه مواصفات الشركة المصنعة، وليست نتائج اختبارات مختبرية مستقلة. وهي تصف واجهة متصلة تستقبل مدخلات بصرية، لا بديلا كاملا لتطبيقات الهاتف وضوابطه. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "subheading",
+        "text": "شروط أرقام البطارية"
+      },
+      {
+        "type": "paragraph",
+        "text": "تعلن الشركة مدة تشغيل تصل إلى 24 ساعة، مع ربطها بالإعدادات وطريقة الاستخدام وعمر البطارية ونشاط بلوتوث وظروف الشبكة. ولا يعني هذا الحد الأقصى يوما كاملا من التصوير أو المحادثة أو نقل البيانات باستمرار. ولم تجر PRESDA اختبارا عمليا للبطارية، ولذلك لا يقدم المقال تقييما لتحملها الفعلي. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "heading",
+        "text": "ماذا يشمل سعر 299 دولارا؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تشمل حزمة الإطلاق 12 شهرا من خدمة Verizon داخل مناطق التغطية الأمريكية، ثم تتطلب خطة مدفوعة وفق الشروط. لذا يجب التفريق بين ثمن الجهاز وتكلفة الاتصال المستمرة. ولا يحدد الإعلان فاتورة موحدة للسنة الثانية، كما لا يصح تحويل السعر بالدولار إلى عرض بيع مفترض في فرنسا أو إسبانيا أو أي سوق أخرى. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [المصدر · www.meta.com](https://www.meta.com/legal/disclosures/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتضمن الحزمة رباط حمل، وتعرض الشركة وضع الجهاز في الجيب أو تعليقه بالمعصم أو الحقيبة أو المفاتيح. وتباع ملحقات إضافية منفصلة. والأسئلة العملية تتعلق بالرسوم المتكررة والتغطية وتوافر الخدمات ومدى فائدة الواجهة المخصصة لحاجة متكررة، لا بمجرد وجود ميزة تحمل اسم الذكاء الاصطناعي. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "heading",
+        "text": "التخصيص وحدود تفويض المهام"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتمحور الواجهة حول وكيل يختار المستخدم اسمه ومظهره وصوته. وتمنح الرسوم وردود الفعل شعورا بالتفاعل الشخصي، لكنها ليست دليلا على فهم بشري أو ضمان صحة الإجابة. وعند المساعدة في المواعيد والتسوق والسفر، تظل مراجعة الأسماء والتواريخ والأسعار والأذونات والتأكيد النهائي ضرورية قبل الاعتماد على النتيجة. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [المصدر · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تشمل المساعدة صورة أو طلبا صوتيا أو معلومات من حساب مرتبط. لذلك تكمل سياسة الخصوصية إعلان الإطلاق، لأن سهولة الاستخدام ومعالجة البيانات مسألتان مختلفتان. وينبغي مراجعة الأذونات الممنوحة والضوابط المنطبقة على الحساب. وفتح الجهاز بالبصمة ميزة للتحكم في الوصول، لا وصف كامل لدورة حياة البيانات. [المصدر · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا يهم هذا الإطلاق؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يختبر Muse Charm ما إذا كانت فائدة الوكيل تبرر حمل غرض إضافي. فقد يختصر الزر والشاشة الصغيرة المسافة بين النية والطلب، لكن البطارية والاتصال والشراء تضيف التزامات. وتكمن أهمية التجربة في هذا التوازن. أما النجاح التجاري فيحتاج أدلة على الاستخدام المستمر والتنفيذ الموثوق والقيمة بمرور الوقت، لا على جاذبية العرض الأول وحدها."
+      },
+      {
+        "type": "paragraph",
+        "text": "التحقق التحريري: 5 ديسمبر 2026. تعود الأسعار والمواصفات إلى إعلان ميتا الأمريكي، وليست نتائج مراجعة مستقلة. وقد يتغير التوافر وشروط الخدمة."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · about.fb.com",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+      },
+      {
+        "label": "المصدر · s21.q4cdn.com",
+        "url": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf"
+      },
+      {
+        "label": "المصدر · www.meta.com",
+        "url": "https://www.meta.com/legal/disclosures/"
+      },
+      {
+        "label": "المصدر · www.facebook.com",
+        "url": "https://www.facebook.com/privacy/policy/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "ما جهاز Muse Charm؟",
+        "answer": "جهاز جيبي مخصص لوكيل ميتا الشخصي Muse، يضم شاشة وكاميرات واتصالا لاسلكيا."
+      },
+      {
+        "question": "هل 299 دولارا سعر عالمي؟",
+        "answer": "لا. إنه ثمن الجهاز المعلن في الولايات المتحدة، ولا يثبت التوافر أو الأسعار في الأسواق الأخرى."
+      },
+      {
+        "question": "هل الاتصال مجاني دائما؟",
+        "answer": "لا. تشمل الحزمة 12 شهرا من Verizon وفق الشروط الأمريكية ثم تتطلب خطة مدفوعة."
+      },
+      {
+        "question": "هل الصورة الرئيسية صورة المنتج؟",
+        "answer": "لا. إنها صورة تحريرية بمساعدة الذكاء الاصطناعي لجهاز متخيّل."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/meta-muse-charm-299-pocket-ai-device/",
+    "path": "/es/articles/meta-muse-charm-299-pocket-ai-device/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "Meta lanza Muse Charm, un dispositivo de IA de bolsillo de 299 dólares",
+    "seoTitle": "Meta Muse Charm: IA de bolsillo por 299 dólares",
+    "seoTitleAbsolute": true,
+    "description": "Qué confirma Meta sobre Muse Charm: precio en Estados Unidos, pantalla, cámaras, conexión, costes del servicio y límites del agente de IA.",
+    "excerpt": "Qué confirma Meta sobre Muse Charm: precio en Estados Unidos, pantalla, cámaras, conexión, costes del servicio y límites del agente de IA.",
+    "headlineHighlights": {
+      "red": "Meta",
+      "gold": "Muse Charm"
+    },
+    "keywords": [
+      "Meta",
+      "Muse Charm"
+    ],
+    "searchIntent": "Qué confirma Meta sobre Muse Charm: precio en Estados Unidos, pantalla, cámaras, conexión, costes del servicio y límites del agente de IA.",
+    "category": "AI",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/meta-muse-charm-299-pocket-ai-device.jpg",
+      "alt": "Ilustración asistida por IA de un dispositivo de IA de bolsillo imaginado sobre un escritorio",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Meta ha puesto precio a su nueva apuesta por la IA personal. En un anuncio del 3 de diciembre de 2026 confirmó que Muse Charm cuesta 299 dólares estadounidenses y está disponible en Estados Unidos para mayores de 18 años. El dispositivo de bolsillo ofrece una interfaz dedicada a su agente Muse. El lanzamiento está confirmado, aunque la ilustración de este artículo es una representación imaginada, no una fotografía del producto. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué anunció Meta"
+      },
+      {
+        "type": "paragraph",
+        "text": "El anuncio distingue dos canales: las ventas mediante Muse, iniciadas antes esa semana, y las tiendas Meta Lab desde el 3 de diciembre, hasta agotar existencias. Meta describe la primera tirada como limitada. Eso no establece una cifra de producción, disponibilidad mundial ni una entrega garantizada para todos los pedidos. Son condiciones que deben comprobarse al comprar. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La iniciativa busca llevar los agentes más allá de una ventana de chat. Un agente es software que ayuda a realizar tareas de varios pasos, a veces mediante servicios conectados. Un aparato independiente cambia la forma de acceder a ese software. Por sí solo no garantiza mayor precisión, acceso ilimitado a plataformas ajenas ni la ejecución de cualquier transacción. [Fuente · s21.q4cdn.com](https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_716]]",
+        "caption": "Muse Charm: datos confirmados",
+        "headings": [
+          "Elemento",
+          "Anuncio de Meta"
+        ],
+        "rows": [
+          [
+            "Anuncio",
+            "3 de diciembre de 2026; lanzamiento estadounidense"
+          ],
+          [
+            "Precio del aparato",
+            "299 dólares estadounidenses"
+          ],
+          [
+            "Público",
+            "Mayores de 18 años; Estados Unidos"
+          ],
+          [
+            "Pantalla",
+            "OLED de 2 pulgadas"
+          ],
+          [
+            "Conexión",
+            "5G, wifi y Bluetooth"
+          ],
+          [
+            "Servicio móvil",
+            "12 meses incluidos; plan de pago después"
+          ],
+          [
+            "Autonomía",
+            "Hasta 24 horas según uso y condiciones"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pantalla, cámaras y conectividad"
+      },
+      {
+        "type": "paragraph",
+        "text": "Meta enumera una pantalla OLED de 2 pulgadas, lector de huellas, 5G, wifi, Bluetooth y altavoz integrado. También especifica una cámara frontal de 5 megapíxeles y otra trasera de 9. Son datos del fabricante, no mediciones independientes. Describen una interfaz conectada con entrada visual, más que un sustituto completo de las aplicaciones y controles de un teléfono. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Las condiciones de la autonomía"
+      },
+      {
+        "type": "paragraph",
+        "text": "La autonomía anunciada es de hasta 24 horas, con condiciones sobre ajustes, uso, antigüedad de la batería, Bluetooth y cobertura. Ese máximo no promete un día completo de cámara, conversación o datos móviles continuos. PRESDA no ha realizado una prueba práctica de batería y no atribuye al dispositivo una autonomía real medida. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué incluyen los 299 dólares"
+      },
+      {
+        "type": "paragraph",
+        "text": "La oferta incluye 12 meses de servicio Verizon en zonas de cobertura de Estados Unidos. Después hace falta un plan de pago, sujeto a condiciones. El precio del hardware y el coste continuado de la conexión son distintos. El anuncio no fija una factura universal para el segundo año. Convertir dólares tampoco equivale a confirmar un precio de venta en España o Francia. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Fuente · www.meta.com](https://www.meta.com/legal/disclosures/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se incluye una correa y Meta propone llevarlo en el bolsillo, la muñeca, el bolso o las llaves. Los accesorios adicionales se compran aparte. Las preguntas prácticas son los cargos recurrentes, la cobertura, los servicios disponibles y si una interfaz dedicada resuelve una necesidad frecuente. La presencia de IA no responde por sí sola a esas cuestiones. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "heading",
+        "text": "Personalización y límites de la delegación"
+      },
+      {
+        "type": "paragraph",
+        "text": "La interfaz gira alrededor de un agente con nombre, aspecto y voz personalizables. Las animaciones crean cercanía, pero no demuestran comprensión humana ni exactitud constante. Al delegar citas, compras o viajes, sigue siendo necesario comprobar nombres, fechas, precios, permisos y confirmaciones finales antes de dar una tarea por terminada. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Fuente · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La asistencia puede utilizar fotografías, peticiones habladas o datos de cuentas conectadas. La política de privacidad complementa el anuncio porque comodidad y tratamiento de datos son cuestiones diferentes. Conviene revisar permisos y controles de la cuenta. Desbloquear mediante huella es una función de acceso al aparato, no una descripción completa del ciclo de los datos. [Fuente · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué importa el lanzamiento"
+      },
+      {
+        "type": "paragraph",
+        "text": "Muse Charm pone a prueba si un agente resulta suficientemente útil para llevar otro objeto. El botón y la pantalla pueden acortar el paso entre intención y petición, pero batería, conexión y compra añaden obligaciones. Ahí reside su importancia. El éxito comercial necesitará pruebas de uso sostenido, ejecución fiable y valor con el tiempo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Verificación editorial: 5 de diciembre de 2026. Precios y especificaciones proceden del anuncio estadounidense de Meta, no de una prueba independiente. La disponibilidad y las condiciones pueden cambiar."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · about.fb.com",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+      },
+      {
+        "label": "Fuente · s21.q4cdn.com",
+        "url": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf"
+      },
+      {
+        "label": "Fuente · www.meta.com",
+        "url": "https://www.meta.com/legal/disclosures/"
+      },
+      {
+        "label": "Fuente · www.facebook.com",
+        "url": "https://www.facebook.com/privacy/policy/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Qué es Muse Charm?",
+        "answer": "Un dispositivo de bolsillo dedicado al agente personal Muse de Meta, con pantalla, cámaras y conexión inalámbrica."
+      },
+      {
+        "question": "¿299 dólares es el precio mundial?",
+        "answer": "No. Es el precio estadounidense del hardware; no confirma disponibilidad ni precios internacionales."
+      },
+      {
+        "question": "¿El servicio móvil es gratuito para siempre?",
+        "answer": "No. Meta incluye 12 meses de Verizon bajo condiciones estadounidenses; después se necesita un plan de pago."
+      },
+      {
+        "question": "¿La imagen es una fotografía del producto?",
+        "answer": "No. Es una ilustración editorial asistida por IA de un aparato imaginado."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/meta-muse-charm-299-pocket-ai-device/",
+    "path": "/fr/articles/meta-muse-charm-299-pocket-ai-device/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "Meta lance Muse Charm, son appareil d’IA de poche à 299 dollars",
+    "seoTitle": "Meta Muse Charm : un appareil d’IA de poche à 299 dollars",
+    "seoTitleAbsolute": true,
+    "description": "Prix américain, fonctions, caméras et connexion : ce que Meta confirme pour Muse Charm, avec les limites et conditions de son lancement.",
+    "excerpt": "Prix américain, fonctions, caméras et connexion : ce que Meta confirme pour Muse Charm, avec les limites et conditions de son lancement.",
+    "headlineHighlights": {
+      "red": "Meta",
+      "gold": "Muse Charm"
+    },
+    "keywords": [
+      "Meta",
+      "Muse Charm"
+    ],
+    "searchIntent": "Prix américain, fonctions, caméras et connexion : ce que Meta confirme pour Muse Charm, avec les limites et conditions de son lancement.",
+    "category": "AI",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/meta-muse-charm-299-pocket-ai-device.jpg",
+      "alt": "Illustration assistée par IA d’un appareil d’IA de poche imaginé sur un bureau",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Meta donne un prix à sa nouvelle expérience d’IA personnelle. Dans son annonce du 3 décembre 2026, le groupe confirme que Muse Charm coûte 299 dollars américains et est disponible aux États-Unis pour les adultes de 18 ans et plus. Cet appareil de poche offre une interface dédiée à son agent Muse. Le lancement est confirmé ; l’illustration de cet article reste une représentation imaginée, pas une photographie du produit. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que Meta a annoncé"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’annonce distingue deux circuits : les commandes via Muse, ouvertes plus tôt dans la semaine, puis les boutiques Meta Lab à partir du 3 décembre, dans la limite des stocks. Meta parle d’une première série limitée. Cela ne permet de déduire ni un volume de production, ni une disponibilité mondiale, ni une date de livraison garantie pour chaque commande. Ces conditions doivent être vérifiées lors de l’achat. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cette démarche veut rendre les agents accessibles au-delà d’une fenêtre de discussion. Un agent est un logiciel conçu pour aider à accomplir des tâches en plusieurs étapes, parfois avec des services connectés. Un appareil séparé change la manière d’y accéder. Il ne garantit pas, à lui seul, une meilleure exactitude, un accès illimité aux plateformes tierces ou l’exécution de toutes les transactions demandées. [Source · s21.q4cdn.com](https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_716]]",
+        "caption": "Muse Charm : faits confirmés",
+        "headings": [
+          "Élément",
+          "Annonce de Meta"
+        ],
+        "rows": [
+          [
+            "Annonce",
+            "3 décembre 2026 ; lancement américain"
+          ],
+          [
+            "Prix du matériel",
+            "299 dollars américains"
+          ],
+          [
+            "Public",
+            "18 ans et plus ; États-Unis"
+          ],
+          [
+            "Écran",
+            "OLED de 2 pouces"
+          ],
+          [
+            "Connexion",
+            "5G, Wi-Fi et Bluetooth"
+          ],
+          [
+            "Service mobile",
+            "12 mois inclus, puis forfait payant"
+          ],
+          [
+            "Autonomie",
+            "Jusqu’à 24 heures selon l’usage et les conditions"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Écran, caméras et connexions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Meta indique un écran OLED de 2 pouces, un capteur d’empreintes, la 5G, le Wi-Fi, le Bluetooth et un haut-parleur. Le groupe annonce aussi une caméra frontale de 5 mégapixels et une caméra arrière de 9 mégapixels. Ce sont des spécifications constructeur, sans mesure indépendante présentée ici. Elles décrivent une interface connectée avec entrée visuelle, plutôt qu’un remplacement complet des applications d’un smartphone. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Lire les conditions de l’autonomie annoncée"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’autonomie annoncée atteint jusqu’à 24 heures, selon les réglages, l’utilisation, l’âge de la batterie, le Bluetooth et les conditions radio. Ce plafond ne promet pas une journée entière d’usage continu de la caméra, de conversation ou de données mobiles. PRESDA n’ayant pas réalisé d’essai pratique, aucun résultat d’autonomie réelle n’est attribué ici. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que comprennent les 299 dollars"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’offre comprend 12 mois de connexion Verizon dans les zones couvertes aux États-Unis. Un forfait payant devient nécessaire ensuite, selon les conditions applicables. Le prix du matériel et le coût durable de la connexion sont donc distincts. L’annonce ne fixe pas une facture universelle pour la deuxième année. Une conversion des dollars ne constitue pas davantage un prix de vente français ou espagnol. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Source · www.meta.com](https://www.meta.com/legal/disclosures/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une dragonne est fournie ; l’appareil peut être rangé dans une poche ou attaché au poignet, à un sac ou à des clés. Les accessoires supplémentaires sont vendus séparément. Les questions utiles concernent les frais récurrents, la couverture, les services disponibles et l’intérêt d’une interface dédiée pour un usage fréquent. La simple présence d’une fonction d’IA ne suffit pas à y répondre. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+      },
+      {
+        "type": "heading",
+        "text": "Personnalisation et limites de la délégation"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’interface met en scène un agent dont on choisit le nom, l’apparence et la voix. Animations et réactions donnent une impression de proximité. Elles ne prouvent ni compréhension humaine ni exactitude systématique. Pour les rendez-vous, achats ou voyages, il reste nécessaire de vérifier noms, dates, prix, autorisations et confirmation finale avant de considérer une tâche comme accomplie. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Source · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’assistance personnelle peut mobiliser une photographie, une demande orale ou des informations de compte connecté. La politique de confidentialité complète donc l’annonce : simplicité d’usage et traitement des données sont deux questions distinctes. Il faut examiner les autorisations accordées et les contrôles applicables au compte. Le déverrouillage par empreinte ne décrit pas à lui seul tout le parcours des données. [Source · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi ce lancement compte"
+      },
+      {
+        "type": "paragraph",
+        "text": "Muse Charm teste une idée : un agent est-il assez utile pour justifier un objet supplémentaire ? Bouton et petit écran peuvent raccourcir le chemin entre intention et demande, mais batterie, connexion et achat ajoutent des contraintes. L’enjeu réside dans cet équilibre. Le succès demandera des preuves d’usage durable, d’exécution fiable et de valeur dans le temps."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vérification éditoriale : 5 décembre 2026. Prix et spécifications renvoient à l’annonce américaine de Meta, pas à un essai indépendant. Disponibilité et conditions peuvent évoluer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · about.fb.com",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+      },
+      {
+        "label": "Source · s21.q4cdn.com",
+        "url": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf"
+      },
+      {
+        "label": "Source · www.meta.com",
+        "url": "https://www.meta.com/legal/disclosures/"
+      },
+      {
+        "label": "Source · www.facebook.com",
+        "url": "https://www.facebook.com/privacy/policy/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Qu’est-ce que Muse Charm ?",
+        "answer": "Un appareil de poche dédié à l’agent personnel Muse de Meta, avec écran, caméras et connexion sans fil."
+      },
+      {
+        "question": "299 dollars est-il un prix mondial ?",
+        "answer": "Non. C’est le prix américain annoncé pour le matériel, sans confirmation de disponibilité ni de tarifs internationaux."
+      },
+      {
+        "question": "La connexion est-elle gratuite indéfiniment ?",
+        "answer": "Non. L’offre inclut 12 mois de Verizon selon les conditions américaines, puis un forfait payant est nécessaire."
+      },
+      {
+        "question": "L’image montre-t-elle le vrai produit ?",
+        "answer": "Non. C’est une illustration éditoriale assistée par IA d’un appareil imaginé."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/meta-ray-ban-privacy-europe/",
     "path": "/ar/articles/meta-ray-ban-privacy-europe/",
     "kind": "article",
@@ -530459,6 +532691,600 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/32903364/"
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/sleepwalking-neuroscience-nrem-partial-awakening/",
+    "path": "/ar/articles/sleepwalking-neuroscience-nrem-partial-awakening/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "المشي أثناء النوم: كيف نتحرك دون أن نكون مستيقظين تماما؟",
+    "seoTitle": "المشي أثناء النوم: الدماغ والأسباب وإرشادات السلامة",
+    "seoTitleAbsolute": true,
+    "description": "شرح علمي للمشي أثناء النوم ومراحل النوم غير REM والاستيقاظ الجزئي والمحرضات وعوامل الخطر وتقديرات الانتشار والسلامة.",
+    "excerpt": "شرح علمي للمشي أثناء النوم ومراحل النوم غير REM والاستيقاظ الجزئي والمحرضات وعوامل الخطر وتقديرات الانتشار والسلامة.",
+    "headlineHighlights": {
+      "red": "المشي أثناء النوم",
+      "gold": "مستيقظين تماما"
+    },
+    "keywords": [
+      "المشي أثناء النوم",
+      "مستيقظين تماما"
+    ],
+    "searchIntent": "شرح علمي للمشي أثناء النوم ومراحل النوم غير REM والاستيقاظ الجزئي والمحرضات وعوامل الخطر وتقديرات الانتشار والسلامة.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/sleepwalking-neuroscience-nrem-partial-awakening.jpg",
+      "alt": "رسم بمساعدة الذكاء الاصطناعي لشخص يسير في منزل خافت الإضاءة خلال نوبة نوم متخيّلة",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "المشي أثناء النوم، أو السير النومي، اضطراب استثارة يستطيع فيه الشخص النهوض وأداء أفعال دون يقظة كاملة. وينشأ عادة من النوم العميق غير المصحوب بحركة العين السريعة، غالبا في الجزء الأول من الليل. وقد تحدث الحركة والتفاعلات المحدودة دون الوعي المعتاد أو التذكر اللاحق. وتكشف الظاهرة أن النوم واليقظة ليسا دائما مفتاحا واحدا يشمل الدماغ كله. [المصدر · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [المصدر · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+      },
+      {
+        "type": "heading",
+        "text": "ماذا يحدث خلال النوبة؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تبدأ النوبة بالجلوس أو النظر حول المكان أو مغادرة السرير. وقد يمشي الشخص أو يرتدي ملابسه أو ينفذ روتينا مألوفا مع استجابة ضعيفة لمن حوله. وتكون العينان مفتوحتين غالبا والتعبير خاليا أو مرتبكا. وليست صورة العينين المغمضتين والذراعين الممتدتين شرطا للتشخيص. ووضعية الرسم المرفق فنية وليست قائمة علامات سريرية. [المصدر · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تستغرق نوبات كثيرة دقائق قليلة، وقد يعود الشخص إلى السرير دون مساعدة. وتتضمن نوبات أخرى سلوكا أعقد أو أخطر كخروج المنزل. وغالبا يغيب التذكر أو يكون ناقصا، مع اختلاف التجارب. ولا تعني القدرة على اجتياز ممر مألوف أن الحكم على الأمور أو إدراك الخطر أو اتخاذ القرار يعمل كما في اليقظة العادية. [المصدر · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [المصدر · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_720]]",
+        "caption": "حقائق المشي أثناء النوم",
+        "headings": [
+          "العنصر",
+          "التفسير المستند إلى الأدلة"
+        ],
+        "rows": [
+          [
+            "المرحلة المعتادة",
+            "نوم عميق غير REM، غالبا N3 مبكرا في الليل"
+          ],
+          [
+            "الوعي",
+            "استثارة غير مكتملة؛ قد تضعف الاستجابة والذاكرة"
+          ],
+          [
+            "مراجعة 2016",
+            "خلال الحياة 6.9%؛ خلال العام السابق 5.0% للأطفال و1.5% للبالغين"
+          ],
+          [
+            "عوامل محتملة",
+            "التاريخ العائلي وقلة النوم والتوتر والحمى والكحول والأدوية وتجزؤ النوم"
+          ],
+          [
+            "الاستجابة المباشرة",
+            "الإرشاد الهادئ إلى السرير والإيقاظ برفق إن لزم"
+          ],
+          [
+            "التقييم",
+            "مهم مع خطر الإصابة أو تعطيل النوم أو علامات اضطراب آخر"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "النوم العميق والاستيقاظ الجزئي"
+      },
+      {
+        "type": "paragraph",
+        "text": "يتنقل النوم الطبيعي بين مراحل غير REM ومرحلة حركة العين السريعة REM. وتمثل N3 النوم العميق ذا الموجات البطيئة، ويكون أوفر في الجزء المبكر من الليل المعتاد. ولمرحلة REM أنماط دماغية وعضلية مختلفة. وينتمي المشي أثناء النوم إلى اضطرابات الاستثارة غير REM مع الاستيقاظ المشوش والفزع الليلي، ولا يصح وصفه ببساطة بتمثيل حلم من مرحلة REM. [المصدر · www.ninds.nih.gov](https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf)"
+      },
+      {
+        "type": "subheading",
+        "text": "حالات محلية متزامنة في الدماغ"
+      },
+      {
+        "type": "paragraph",
+        "text": "تدعم البحوث الكهربائية العصبية نموذجا قد يتزامن فيه نشاط شبيه باليقظة ونشاط النوم العميق ضمن شبكات مختلفة. وقدمت دراسة داخل القحف سنة 2009 دليلا على استثارة متفككة أثناء اضطراب نوم غير REM، ورصدت أبحاث لاحقة للاتصال الكهربائي تغيرات قبل النوبات تتسق مع اجتماع الاستثارة والنوم العميق. وهي مشاهدات محددة لا تثبت تسلسلا مطابقا في كل نوبة أو حسم الآلية كاملة. [المصدر · academic.oup.com](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28204773/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تفيد التسجيلات داخل القحف في قياس النشاط موضعيا، لكنها تدخلية ولا تتاح عادة إلا في ظروف سريرية خاصة. وكان تقرير 2009 عن مريض يخضع لتقييم للصرع. وتكمن قيمته في إظهار تفكك فسيولوجي ممكن، لا في تقدير شيوع المشي أثناء النوم بين السكان. فالملاحظة السريرية وتجربة التخطيط والمسح السكاني تجيب عن أسئلة مختلفة. [المصدر · academic.oup.com](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "من يتعرض له وما محفزاته؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "جمعت مراجعة منهجية سنة 2016 نتائج 51 دراسة شملت أكثر من 100 ألف شخص، وقدرت الانتشار خلال الحياة بـ6.9%. وبلغ التقدير المجمع للنوبات خلال العام السابق 5.0% عند الأطفال و1.5% عند البالغين. وهي تقديرات بحثية يحيط بها عدم يقين واختلاف القياس، لا تعداد جديد لسنة 2026 ولا نسبة النوبات الخطرة. كما يختلف الحدوث خلال الحياة عن التكرار الحالي. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يزيد التاريخ العائلي الاحتمال، ويشيع الاضطراب أكثر لدى الأطفال. وقد ترتبط النوبات بقلة النوم والتوتر والحمى والكحول وأدوية معينة. وقد تسهم انقطاعات التنفس أو اضطرابات أخرى تجزئ النوم في الاستثارات. وهذه عوامل خطر ومحفزات محتملة، لا معادلة تتنبأ بنوبة لكل شخص. ويمكن للطبيب مراجعة النمط والعوامل المشاركة دون افتراض سبب موحد. [المصدر · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [المصدر · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+      },
+      {
+        "type": "heading",
+        "text": "المساعدة بأمان خلال النوبة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تنصح هيئة NHS بإرشاد الشخص برفق إلى السرير. وإذا لزم إيقاظه فليكن بلطف، لأن الإيقاظ المفاجئ قد يسبب ارتباكا أو خوفا أو هياجا. والقول إن إيقاظ النائم يقتله بطبيعته خرافة، لكن إفزاعه أو الاشتباك معه قد يخلق خطرا يمكن تجنبه. والأولوية منع الإصابة والتصرف بهدوء، لا إجباره على حوار لا يستطيع الاستجابة له طبيعيا. [المصدر · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تشمل الوقاية إزالة ما يسبب التعثر وتأمين الأدوات الحادة والنظر في إنذار للأبواب عند خطر الخروج. ولا ينبغي أن ينام الطفل المصاب في سرير علوي بطابقين. ويجب أن تحفظ خطة تأمين الأبواب والنوافذ إمكان الخروج عند الطوارئ. وقد يساعد انتظام النوم وتدوين يومياته في كشف الأنماط. ولا توقف دواء موصوفا من تلقاء نفسك؛ ناقش تأثيره المحتمل مع مختص. [المصدر · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506)"
+      },
+      {
+        "type": "heading",
+        "text": "متى يصبح التقييم مهما؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يهم التقييم المهني إذا سببت النوبات إصابة أو هددت السلامة أو عطلت النوم مرارا أو صاحبتها نعاس نهاري واضح أو توقفات تنفس. ويستحق بدء السلوك عند البالغين الانتباه أيضا. ويبدأ التشخيص بالتاريخ وشهادة المرافقين ومراجعة الأمراض والأدوية. وقد تفيد دراسة النوم في حالات مختارة، خاصة مع مظاهر غير معتادة أو اشتباه اضطراب آخر. ولا يحتاج الجميع فحوصا ليلية أو دواء. [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتكيف المعالجة مع الشخص، وقد تركز على كفاية النوم والسلامة وعلاج عامل مساهم. وقد تشمل الرعاية المتخصصة استراتيجيات سلوكية، مع حصر الدواء في ظروف مختارة بعد التقييم. وليس المشي أثناء النوم فقدانا خارقا للسيطرة أو دليلا على مرض نفسي، بل ظاهرة مرتبطة بالنوم يمكن غالبا تقليل مخاطرها بفهم توقيتها وحماية الشخص وطلب الرعاية المناسبة. [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.nhs.uk",
+        "url": "https://www.nhs.uk/conditions/sleepwalking/"
+      },
+      {
+        "label": "المصدر · sleepeducation.org",
+        "url": "https://sleepeducation.org/sleep-disorders/sleepwalking/"
+      },
+      {
+        "label": "المصدر · www.ninds.nih.gov",
+        "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf"
+      },
+      {
+        "label": "المصدر · academic.oup.com",
+        "url": "https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28204773/"
+      },
+      {
+        "label": "المصدر · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/"
+      },
+      {
+        "label": "المصدر · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506"
+      },
+      {
+        "label": "المصدر · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل هو تمثيل حلم من مرحلة REM؟",
+        "answer": "لا. إنه عادة اضطراب استثارة غير REM، بينما اضطراب سلوك نوم REM حالة مختلفة تحتاج تقييما مناسبا."
+      },
+      {
+        "question": "هل يمكن إيقاظ الشخص؟",
+        "answer": "عند الضرورة يوقظ برفق. فقد يسبب الإيقاظ المفاجئ ارتباكا أو هياجا، وغالبا يفيد إرشاده بهدوء إلى السرير."
+      },
+      {
+        "question": "هل تكون العينان مغمضتين دائما؟",
+        "answer": "لا. غالبا تكونان مفتوحتين، ولا تشترط العينان المغمضتان أو الذراعان الممتدتان."
+      },
+      {
+        "question": "متى ينبغي طلب تقييم طبي؟",
+        "answer": "عند خطر الإصابة أو حدوثها أو اضطراب النوم المتكرر أو بدء الحالة في البلوغ أو وجود نعاس نهاري أو توقفات تنفس."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/sleepwalking-neuroscience-nrem-partial-awakening/",
+    "path": "/es/articles/sleepwalking-neuroscience-nrem-partial-awakening/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "Sonambulismo: cómo podemos movernos sin estar del todo despiertos",
+    "seoTitle": "Sonambulismo: cerebro, causas y seguridad",
+    "seoTitleAbsolute": true,
+    "description": "Cómo surge el sonambulismo del sueño no REM, qué muestra la neurociencia, desencadenantes, estimaciones de frecuencia y medidas de seguridad.",
+    "excerpt": "Cómo surge el sonambulismo del sueño no REM, qué muestra la neurociencia, desencadenantes, estimaciones de frecuencia y medidas de seguridad.",
+    "headlineHighlights": {
+      "red": "Sonambulismo",
+      "gold": "despiertos"
+    },
+    "keywords": [
+      "Sonambulismo",
+      "despiertos"
+    ],
+    "searchIntent": "Cómo surge el sonambulismo del sueño no REM, qué muestra la neurociencia, desencadenantes, estimaciones de frecuencia y medidas de seguridad.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/sleepwalking-neuroscience-nrem-partial-awakening.jpg",
+      "alt": "Ilustración asistida por IA de una persona caminando por una casa oscura en un episodio imaginado",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El sonambulismo es un trastorno del despertar en el que una persona se levanta o actúa sin estar plenamente despierta. Suele surgir del sueño profundo no REM, a menudo al principio de la noche. Puede haber movimiento e interacción limitada sin conciencia normal ni recuerdo posterior. Revela que sueño y vigilia no siempre funcionan como un único interruptor en todo el cerebro. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Fuente · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué ocurre durante un episodio"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un episodio puede empezar al sentarse, mirar alrededor o salir de la cama. La persona puede caminar, vestirse o realizar rutinas mientras responde poco a quienes están cerca. Los ojos suelen estar abiertos y la expresión puede parecer vacía o confusa. Los ojos cerrados y los brazos extendidos del cine no son requisitos diagnósticos. La ilustración utiliza una pose artística, no una lista clínica. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Muchos episodios duran pocos minutos y la persona vuelve sola a la cama. Otros incluyen conductas complejas o peligrosas, como salir de casa. El recuerdo suele faltar o ser incompleto, aunque hay variaciones. Recorrer un pasillo conocido no significa que juicio, percepción del peligro o capacidad de decisión funcionen como durante la vigilia normal. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Fuente · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_720]]",
+        "caption": "Sonambulismo: claves",
+        "headings": [
+          "Rasgo",
+          "Explicación basada en evidencia"
+        ],
+        "rows": [
+          [
+            "Fase habitual",
+            "Sueño profundo no REM, a menudo N3 al principio de la noche"
+          ],
+          [
+            "Conciencia",
+            "Despertar incompleto; respuesta y recuerdo pueden alterarse"
+          ],
+          [
+            "Revisión de 2016",
+            "Vida: 6,9%; año anterior: 5,0% en niños y 1,5% en adultos"
+          ],
+          [
+            "Factores posibles",
+            "Familia, falta de sueño, estrés, fiebre, alcohol, fármacos y fragmentación"
+          ],
+          [
+            "Respuesta inmediata",
+            "Guiar con calma a la cama; despertar suavemente si es necesario"
+          ],
+          [
+            "Valoración",
+            "Importa ante peligro, alteraciones repetidas o signos de otro trastorno"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sueño profundo y despertar parcial"
+      },
+      {
+        "type": "paragraph",
+        "text": "El sueño alterna fases no REM y REM. N3 es sueño profundo de ondas lentas y predomina más al principio de una noche típica. REM presenta otros patrones cerebrales y musculares. El sonambulismo pertenece a los trastornos del despertar no REM, junto con despertares confusionales y terrores nocturnos. No debe reducirse a representar un sueño REM. [Fuente · www.ninds.nih.gov](https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf)"
+      },
+      {
+        "type": "subheading",
+        "text": "Estados locales que coexisten"
+      },
+      {
+        "type": "paragraph",
+        "text": "La investigación electrofisiológica respalda un modelo donde actividad parecida a la vigilia y al sueño profundo coexisten en distintas redes. Un estudio intracerebral de 2009 documentó un despertar disociado en una parasomnia no REM; trabajos posteriores de conectividad EEG observaron cambios previos compatibles con esa mezcla. Son observaciones concretas, no una secuencia universal ni un mecanismo completamente resuelto. [Fuente · academic.oup.com](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28204773/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los registros intracerebrales miden actividad local, pero son invasivos y suelen obtenerse en circunstancias clínicas especiales. El informe de 2009 estudió a un paciente evaluado por epilepsia. Su valor es mostrar una posible disociación fisiológica, no estimar frecuencia poblacional. Observaciones clínicas, experimentos EEG y encuestas responden a preguntas diferentes. [Fuente · academic.oup.com](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "A quién afecta y qué puede desencadenarlo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una revisión sistemática de 2016 reunió 51 estudios con más de 100.000 personas y estimó una prevalencia vital del 6,9%. Para episodios en el año anterior, calculó un 5,0% en niños y un 1,5% en adultos. Son estimaciones con incertidumbre y diferencias de medición, no un censo de 2026 ni la proporción de episodios peligrosos. Frecuencia actual y ocurrencia vital son medidas distintas. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los antecedentes familiares aumentan la probabilidad y es más común en niños. Falta de sueño, estrés, fiebre, alcohol y algunos medicamentos pueden asociarse con episodios. La apnea u otros problemas que fragmentan el sueño contribuyen a los despertares. Son factores de riesgo y desencadenantes posibles, no una fórmula predictiva para todos. Un profesional puede revisar el patrón individual. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Fuente · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+      },
+      {
+        "type": "heading",
+        "text": "Ayudar con seguridad durante un episodio"
+      },
+      {
+        "type": "paragraph",
+        "text": "El NHS aconseja guiar suavemente a la persona hacia la cama. Si es necesario despertarla, hacerlo con suavidad: un despertar brusco puede causar confusión, miedo o agitación. Es un mito que despertarla sea intrínsecamente mortal, aunque sobresaltarla o forcejear puede generar peligro. La prioridad es evitar lesiones, no forzar una conversación cuando no responde normalmente. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La prevención incluye despejar obstáculos, guardar objetos cortantes y valorar alarmas si existe riesgo de salir. Los niños sonámbulos no deben dormir en la litera superior. El plan para puertas y ventanas debe conservar la evacuación de emergencia. Una rutina regular y un diario ayudan a identificar patrones. No suspenda medicamentos por su cuenta; consulte los posibles efectos con un profesional. [Fuente · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506)"
+      },
+      {
+        "type": "heading",
+        "text": "Cuándo importa una valoración"
+      },
+      {
+        "type": "paragraph",
+        "text": "La valoración importa si hay lesiones, peligro, interrupciones repetidas, somnolencia diurna marcada o pausas respiratorias. El inicio en la edad adulta también merece atención. El diagnóstico empieza por historia, testigos y revisión de enfermedades y fármacos. Un estudio del sueño puede ayudar en casos atípicos o sospecha de otro trastorno. No todos necesitan pruebas nocturnas ni medicación. [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El manejo se adapta a cada persona: sueño suficiente, seguridad y tratamiento de factores contribuyentes. Los especialistas pueden emplear estrategias conductuales y reservar medicación para casos seleccionados tras valorar. El sonambulismo no es una pérdida sobrenatural de control ni prueba de enfermedad mental. Comprender cuándo aparece y proteger a la persona suele ayudar a reducir riesgos. [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.nhs.uk",
+        "url": "https://www.nhs.uk/conditions/sleepwalking/"
+      },
+      {
+        "label": "Fuente · sleepeducation.org",
+        "url": "https://sleepeducation.org/sleep-disorders/sleepwalking/"
+      },
+      {
+        "label": "Fuente · www.ninds.nih.gov",
+        "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf"
+      },
+      {
+        "label": "Fuente · academic.oup.com",
+        "url": "https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28204773/"
+      },
+      {
+        "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/"
+      },
+      {
+        "label": "Fuente · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506"
+      },
+      {
+        "label": "Fuente · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Es representar un sueño REM?",
+        "answer": "No. Suele ser un trastorno del despertar no REM; el trastorno de conducta del sueño REM es distinto y requiere valoración adecuada."
+      },
+      {
+        "question": "¿Se puede despertar a un sonámbulo?",
+        "answer": "Si hace falta, con suavidad. Un despertar brusco puede desorientar; guiarlo con calma a la cama suele ayudar."
+      },
+      {
+        "question": "¿Siempre tiene los ojos cerrados?",
+        "answer": "No. Suelen estar abiertos. Ojos cerrados y brazos extendidos no son rasgos obligatorios."
+      },
+      {
+        "question": "¿Cuándo buscar valoración médica?",
+        "answer": "Ante peligro, lesiones, alteración repetida del sueño, inicio adulto, somnolencia diurna o pausas respiratorias."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/sleepwalking-neuroscience-nrem-partial-awakening/",
+    "path": "/fr/articles/sleepwalking-neuroscience-nrem-partial-awakening/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-05",
+      "terminologyChecked": true
+    },
+    "title": "Somnambulisme : comment bouger sans être pleinement réveillé",
+    "seoTitle": "Somnambulisme : cerveau, causes et sécurité",
+    "seoTitleAbsolute": true,
+    "description": "Sommeil non REM, éveil partiel, facteurs de risque et prévention : comprendre le somnambulisme à partir de recherches et de conseils médicaux.",
+    "excerpt": "Sommeil non REM, éveil partiel, facteurs de risque et prévention : comprendre le somnambulisme à partir de recherches et de conseils médicaux.",
+    "headlineHighlights": {
+      "red": "Somnambulisme",
+      "gold": "pleinement réveillé"
+    },
+    "keywords": [
+      "Somnambulisme",
+      "pleinement réveillé"
+    ],
+    "searchIntent": "Sommeil non REM, éveil partiel, facteurs de risque et prévention : comprendre le somnambulisme à partir de recherches et de conseils médicaux.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "image": {
+      "src": "/articles/sleepwalking-neuroscience-nrem-partial-awakening.jpg",
+      "alt": "Illustration assistée par IA d’une personne marchant dans une maison sombre lors d’un épisode imaginé",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le somnambulisme est un trouble de l’éveil pendant lequel une personne se lève ou agit sans être pleinement réveillée. Il apparaît généralement pendant le sommeil profond non paradoxal, souvent au début de la nuit. Mouvement et interaction limitée peuvent exister sans conscience habituelle ni souvenir ultérieur. Le phénomène montre que sommeil et veille ne forment pas toujours un interrupteur unique pour tout le cerveau. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Source · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce qui se passe pendant un épisode"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un épisode peut commencer par s’asseoir, regarder autour de soi ou sortir du lit. La personne peut marcher, s’habiller ou accomplir une routine tout en répondant peu à son entourage. Les yeux sont souvent ouverts, avec une expression vide ou confuse. Yeux fermés et bras tendus ne sont pas des critères diagnostiques. L’illustration de cet article est une mise en scène artistique, pas une fiche clinique. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Beaucoup d’épisodes ne durent que quelques minutes et la personne retourne parfois seule au lit. D’autres comportent des actions complexes ou dangereuses, comme quitter le domicile. Le souvenir est souvent absent ou incomplet, avec des variations individuelles. Traverser un couloir familier ne signifie pas que jugement, perception du danger ou décision fonctionnent comme pendant la veille habituelle. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Source · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[SIGNALS43_720]]",
+        "caption": "Somnambulisme : repères",
+        "headings": [
+          "Élément",
+          "Explication fondée sur les données"
+        ],
+        "rows": [
+          [
+            "Stade habituel",
+            "Sommeil profond non REM, souvent N3 au début de la nuit"
+          ],
+          [
+            "Conscience",
+            "Éveil incomplet ; réponses et souvenir parfois altérés"
+          ],
+          [
+            "Revue de 2016",
+            "Vie entière : 6,9 % ; année précédente : 5,0 % des enfants et 1,5 % des adultes"
+          ],
+          [
+            "Facteurs possibles",
+            "Famille, manque de sommeil, stress, fièvre, alcool, médicaments et fragmentation"
+          ],
+          [
+            "Réaction immédiate",
+            "Raccompagner calmement ; réveiller doucement si nécessaire"
+          ],
+          [
+            "Évaluation",
+            "En cas de danger, perturbations ou signes d’un autre trouble"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Sommeil profond et éveil partiel"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le sommeil alterne stades non paradoxaux et sommeil paradoxal, ou REM. Le stade N3, profond et à ondes lentes, est plus présent dans la première partie d’une nuit habituelle. Le REM possède d’autres profils cérébraux et musculaires. Le somnambulisme appartient aux troubles de l’éveil non REM, avec les éveils confusionnels et terreurs nocturnes. Il ne se résume pas à jouer un rêve du sommeil paradoxal. [Source · www.ninds.nih.gov](https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf)"
+      },
+      {
+        "type": "subheading",
+        "text": "Des états locaux qui peuvent coexister"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les recherches électrophysiologiques soutiennent un modèle où activités proches de la veille et du sommeil profond coexistent dans différents réseaux. Une étude intracérébrale de 2009 documente un éveil dissocié pendant une parasomnie non REM ; des travaux ultérieurs de connectivité EEG observent avant les épisodes des changements compatibles avec ce mélange. Ce sont des observations précises, sans séquence universelle démontrée ni mécanisme entièrement résolu. [Source · academic.oup.com](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28204773/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les enregistrements intracérébraux mesurent localement l’activité, mais leur caractère invasif les réserve à des circonstances particulières. Le rapport de 2009 concerne un patient évalué pour épilepsie. Il éclaire une dissociation physiologique possible, sans mesurer la fréquence du somnambulisme dans la population. Observation clinique, expérience EEG et enquête populationnelle répondent à des questions différentes. [Source · academic.oup.com](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Qui est concerné et quels déclencheurs ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une revue systématique de 2016 réunit 51 études et plus de 100 000 personnes. Elle estime la fréquence au cours de la vie à 6,9 %. Pour l’année précédente, l’estimation combinée atteint 5,0 % chez les enfants et 1,5 % chez les adultes. Ces résultats comportent incertitude et différences de mesure : ils ne sont ni un recensement de 2026 ni la fréquence des épisodes dangereux. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les antécédents familiaux augmentent la probabilité et les enfants sont davantage concernés. Manque de sommeil, stress, fièvre, alcool et certains médicaments peuvent favoriser les épisodes. Apnée ou autres troubles fragmentant le sommeil peuvent également contribuer aux éveils. Ce sont des facteurs de risque, pas une formule prédictive pour chacun. Une consultation examine le profil individuel et ses causes possibles. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Source · sleepeducation.org](https://sleepeducation.org/sleep-disorders/sleepwalking/)"
+      },
+      {
+        "type": "heading",
+        "text": "Aider sans augmenter le risque"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le NHS recommande de raccompagner doucement la personne au lit. S’il faut la réveiller, le faire avec douceur : un réveil brusque peut provoquer confusion, peur ou agitation. Réveiller un somnambule n’est pas en soi mortel, mais surprendre ou lutter peut créer un danger évitable. La priorité reste la prévention des blessures, sans imposer une discussion à quelqu’un qui répond difficilement. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Prévenir les accidents consiste à dégager le sol, sécuriser les objets coupants et envisager une alarme si la personne risque de sortir. Un enfant somnambule ne doit pas dormir dans le lit supérieur d’une couchette. La sécurisation des portes et fenêtres doit préserver l’évacuation d’urgence. Routine régulière et journal de sommeil peuvent aider. Ne pas interrompre seul un traitement ; consulter si un effet médicamenteux est suspecté. [Source · www.nhs.uk](https://www.nhs.uk/conditions/sleepwalking/) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506)"
+      },
+      {
+        "type": "heading",
+        "text": "Quand une évaluation devient importante"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une évaluation est importante en cas de blessures, de danger, de sommeil régulièrement perturbé, de somnolence diurne marquée ou de pauses respiratoires. Un début à l’âge adulte mérite aussi attention. Le diagnostic repose d’abord sur histoire, témoignages, maladies et médicaments. Un enregistrement peut aider dans certains cas atypiques ou si un autre trouble est suspecté. Examens nocturnes et médicaments ne sont pas systématiques. [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La prise en charge s’adapte à la personne : sommeil suffisant, sécurité et traitement d’une cause contributive. Les spécialistes peuvent proposer des stratégies comportementales ; les médicaments concernent des situations choisies après évaluation. Le somnambulisme n’est ni une perte de contrôle surnaturelle ni une preuve de maladie mentale. Comprendre son rythme et protéger la personne aide souvent à réduire les risques. [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.nhs.uk",
+        "url": "https://www.nhs.uk/conditions/sleepwalking/"
+      },
+      {
+        "label": "Source · sleepeducation.org",
+        "url": "https://sleepeducation.org/sleep-disorders/sleepwalking/"
+      },
+      {
+        "label": "Source · www.ninds.nih.gov",
+        "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf"
+      },
+      {
+        "label": "Source · academic.oup.com",
+        "url": "https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28204773/"
+      },
+      {
+        "label": "Source · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/"
+      },
+      {
+        "label": "Source · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506"
+      },
+      {
+        "label": "Source · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Est-ce jouer un rêve du sommeil paradoxal ?",
+        "answer": "Non. Il s’agit généralement d’un trouble de l’éveil non REM. Le trouble comportemental en sommeil paradoxal est distinct et nécessite une évaluation adaptée."
+      },
+      {
+        "question": "Peut-on réveiller un somnambule ?",
+        "answer": "Oui si nécessaire, avec douceur. Un réveil brusque peut désorienter ; le raccompagner calmement au lit aide souvent."
+      },
+      {
+        "question": "Les yeux sont-ils toujours fermés ?",
+        "answer": "Non. Ils sont souvent ouverts. Yeux fermés et bras tendus ne sont pas obligatoires."
+      },
+      {
+        "question": "Quand consulter ?",
+        "answer": "En cas de danger, blessures, sommeil perturbé, début à l’âge adulte, somnolence diurne ou pauses respiratoires."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",

@@ -1,0 +1,190 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026/",
+  "path": "/es/articles/crypto-market-selloff-bitcoin-security-fears-december-2026/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-05",
+    "terminologyChecked": true
+  },
+  "title": "Venta masiva de criptomonedas: bitcoin cae por temores de seguridad",
+  "seoTitle": "Caída de bitcoin: la venta de criptomonedas de diciembre",
+  "seoTitleAbsolute": true,
+  "description": "Qué explica la caída del bitcoin de diciembre de 2026, cómo leer las pérdidas de capitalización y qué dicen las advertencias oficiales de seguridad.",
+  "excerpt": "Qué explica la caída del bitcoin de diciembre de 2026, cómo leer las pérdidas de capitalización y qué dicen las advertencias oficiales de seguridad.",
+  "headlineHighlights": {
+    "red": "criptomonedas",
+    "gold": "bitcoin"
+  },
+  "keywords": [
+    "criptomonedas",
+    "bitcoin"
+  ],
+  "searchIntent": "Qué explica la caída del bitcoin de diciembre de 2026, cómo leer las pérdidas de capitalización y qué dicen las advertencias oficiales de seguridad.",
+  "category": "Business",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "image": {
+    "src": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026.jpg",
+    "alt": "Montaje asistido por IA de un operador preocupado, monedas simbólicas y un gráfico bajista ilustrativo",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "La caída de bitcoin del 4 y 5 de diciembre de 2026 puso a prueba la confianza en los activos digitales. Los inversores reaccionaron a advertencias sobre investigación criptográfica y posibles consecuencias de los avances en IA. Axios informó de más de 200.000 millones de dólares de valor de mercado perdidos en un día. Es una estimación fechada de valoraciones, no un recuento de dinero retirado del sistema financiero. [Fuente · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d) [Fuente · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué muestran los precios publicados"
+    },
+    {
+      "type": "paragraph",
+      "text": "Associated Press situó bitcoin cerca de 48.260 dólares el viernes por la tarde, con una caída del 8,1% en esa observación. Un activo negociado continuamente puede cambiar mucho antes o después del registro. La variación de 24 horas móviles tampoco equivale a la medida desde medianoche o desde un precio anterior. Estas cifras conservan su contexto y no son una cotización en directo. [Fuente · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La cifra propuesta de 257.000 millones es demasiado precisa para presentarla aquí como un total fijo reproducido de forma independiente. Los agregados varían según proveedor, monedas incluidas y hora. Este artículo utiliza la descripción respaldada de una pérdida de valor publicada superior a 200.000 millones y explica sus límites. Comparar cifras exige el mismo proveedor, universo de activos y dos momentos de medición. [Fuente · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [Fuente · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[SIGNALS43_717]]",
+      "caption": "Leer la caída del 4 y 5 de diciembre",
+      "headings": [
+        "Observación o concepto",
+        "Significado y límites"
+      ],
+      "rows": [
+        [
+          "Observación de bitcoin",
+          "Unos 48.260 dólares, caída del 8,1%, AP el viernes por la tarde"
+        ],
+        [
+          "Pérdida de valor publicada",
+          "Más de 200.000 millones en un día, Axios el 5 de diciembre"
+        ],
+        [
+          "Capitalización",
+          "Precio por oferta circulante; agregado según cobertura"
+        ],
+        [
+          "Pérdida realizada",
+          "Venta por debajo del coste de adquisición pertinente"
+        ],
+        [
+          "Liquidación",
+          "Cierre de una posición apalancada según garantías"
+        ],
+        [
+          "Evaluación oficial",
+          "La declaración del 2 de diciembre no identifica amenaza inmediata generalizada"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Capitalización no significa salida de efectivo"
+    },
+    {
+      "type": "paragraph",
+      "text": "La capitalización de una moneda suele ser su precio multiplicado por la oferta circulante. CoinGecko suma las capitalizaciones de los proyectos que sigue para obtener su agregado mundial. Una operación a menor precio puede revalorizar una oferta mucho mayor. La caída resultante no significa que todos hayan vendido ni que esa misma cantidad de dólares haya abandonado las plataformas. [Fuente · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+    },
+    {
+      "type": "subheading",
+      "text": "Tres medidas diferentes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una pérdida de valoración reduce el valor actual de una cartera. La pérdida realizada aparece al vender por debajo del coste de adquisición pertinente. Una liquidación cierra una posición apalancada cuando la garantía deja de cumplir las reglas de la plataforma. Esas estadísticas miden cierres con métodos específicos. Sumarlas a la caída de capitalización mezclaría conceptos y podría duplicar exposiciones."
+    },
+    {
+      "type": "heading",
+      "text": "Por qué pesaron los temores de seguridad"
+    },
+    {
+      "type": "paragraph",
+      "text": "El documento primario central es la declaración conjunta del 2 de diciembre de la Oficina del Director Nacional de Ciberseguridad, la NSA y CISA. Señala descubrimientos de empresas estadounidenses de IA que afectan a parte de la criptografía utilizada. Pero evalúa que los avances no representan una amenaza inmediata y generalizada. Pide modernización y coordinación; no anuncia que se haya vulnerado bitcoin. [Fuente · www.whitehouse.gov](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La criptografía no es una única cerradura. Firmas digitales, establecimiento de claves y cifrado cumplen funciones diferentes; un avance contra una construcción no derrota automáticamente a las demás. El programa poscuántico del NIST ha establecido estándares para claves y firmas. Ayuda a planificar seguridad a largo plazo, sin fijar una fecha de fallo de una criptomoneda ni garantizar su valor financiero. [Fuente · csrc.nist.gov](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography)"
+    },
+    {
+      "type": "heading",
+      "text": "Cómo se amplía una oleada de ventas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los mercados reaccionan a la incertidumbre antes de resolver las cuestiones técnicas. Si disminuye la disposición a mantener un activo arriesgado, las ofertas de compra pueden bajar ante vendedores urgentes. El apalancamiento amplifica el ajuste cuando la caída de garantías obliga a cerrar posiciones. Es un mecanismo posible, no una prueba de que todas las operaciones tuvieron la misma causa. [Fuente · apnews.com](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La economía puede reforzar esas presiones. Una financiación más cara encarece el apalancamiento y las expectativas de crecimiento cambian el apetito por riesgo. El informe laboral estadounidense del 4 de diciembre describió noviembre como esencialmente estable: caída preliminar de 6.000 empleos y paro del 4,0%. Es contexto, no una contribución numérica demostrada al descenso de bitcoin ni una decisión futura de tipos. [Fuente · www.bls.gov](https://www.bls.gov/news.release/archives/empsit_12042026.htm)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El 5 de diciembre llegó otra declaración primaria. Anthropic y OpenAI afirmaron que, al probar modelos no publicados, sus investigadores hallaron por separado debilidades matemáticas que no afectan a los estándares poscuánticos del NIST ni suponen una amenaza inmediata para el público. Dijeron restringir el acceso a los hallazgos. La aclaración contextualiza las ventas, sin demostrar un ataque exitoso contra bitcoin. [Fuente · www.anthropic.com](https://www.anthropic.com/news/joint-statement-cryptography)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué sigue sin resolverse"
+    },
+    {
+      "type": "paragraph",
+      "text": "La lección es interpretar las métricas, sin prometer recuperación ni pronosticar colapso. Un precio menor no prueba un ataque criptográfico y una declaración tranquilizadora no elimina el riesgo de cotización. Toda comparación necesita fuente, periodo y definición. Verificado el 5 de diciembre de 2026: las observaciones describen el episodio del 4 y 5, no precios en directo ni recomendaciones de inversión."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · apnews.com",
+      "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d"
+    },
+    {
+      "label": "Fuente · www.axios.com",
+      "url": "https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security"
+    },
+    {
+      "label": "Fuente · www.coingecko.com",
+      "url": "https://www.coingecko.com/en/methodology"
+    },
+    {
+      "label": "Fuente · www.whitehouse.gov",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+    },
+    {
+      "label": "Fuente · csrc.nist.gov",
+      "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography"
+    },
+    {
+      "label": "Fuente · www.bls.gov",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+    },
+    {
+      "label": "Fuente · www.anthropic.com",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Salieron 200.000 millones de dólares en efectivo?",
+      "answer": "No. La cifra describe una caída publicada de capitalización, no el mismo importe en retiradas o pérdidas realizadas."
+    },
+    {
+      "question": "¿Se demostró que bitcoin fue vulnerado?",
+      "answer": "La declaración oficial citada del 2 de diciembre no lo establece. Pide mejoras y evalúa que no existe una amenaza inmediata generalizada."
+    },
+    {
+      "question": "¿Por qué no titular exactamente 257.000 millones?",
+      "answer": "No se pudo reproducir independientemente un proveedor y dos momentos coherentes para ese total preciso. Se utiliza una cifra más amplia respaldada y atribuida."
+    },
+    {
+      "question": "¿Los precios son en directo?",
+      "answer": "No. Son observaciones fechadas de la venta masiva del 4 y 5 de diciembre de 2026."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

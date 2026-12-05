@@ -6,7 +6,7 @@ const {selectHomeArticles,homeHeroSlugs}=require('../src/lib/homeSelection.ts');
 const slug='achraf-hakimi-caf-african-player-year-2026',article=articles.find(a=>a.slug===slug);
 assert(article);assert.equal(article.id,'710');assert.equal(article.category,'Sport');assert.equal(article.schemaType,'NewsArticle');
 assert.equal(homeHeroSlugs[0],slug);assert.equal(homeHeroSlugs.length,14);
-const prior=p=>cp.execFileSync('git',['show','06b242cd3b8071d7ea63c9a8bb184dd81f621bbe:'+p],{encoding:'utf8',maxBuffer:120e6});
+const prior=p=>cp.execFileSync('git',['show','739262331caa13fbee347f3867b38b336be4ca1d:'+p],{encoding:'utf8',maxBuffer:120e6});
 const old=prior('src/data/newsNov15Articles.ts'),before=JSON.parse(old.slice(old.indexOf('= [')+2,old.lastIndexOf(']')+1));
 assert.deepEqual(articles.filter(a=>before.some(b=>b.id===a.id)),before,'Preserve every existing article');
 for(const p of ['src/components/FeaturedCarousel.tsx','src/components/HomeImage.tsx','src/components/HomeReferenceExperience.tsx','src/components/Header.tsx','src/app/globals.css'])assert.equal(fs.readFileSync(p,'utf8').replaceAll('\r\n','\n'),prior(p).replaceAll('\r\n','\n'),'Preserve design and interaction: '+p);

@@ -1,0 +1,178 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/global-oil-prices-demand-concerns-december-2026/",
+  "path": "/es/articles/global-oil-prices-demand-concerns-december-2026/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-05",
+    "terminologyChecked": true
+  },
+  "title": "Los precios del petróleo caen ante las dudas económicas",
+  "seoTitle": "Caída del petróleo: Brent, WTI y temores sobre la demanda",
+  "seoTitleAbsolute": true,
+  "description": "Por qué Brent y WTI bajaron el 4 de diciembre de 2026: precios fechados, contratos, empleo estadounidense, inventarios y contexto económico.",
+  "excerpt": "Por qué Brent y WTI bajaron el 4 de diciembre de 2026: precios fechados, contratos, empleo estadounidense, inventarios y contexto económico.",
+  "headlineHighlights": {
+    "red": "petróleo",
+    "gold": "dudas económicas"
+  },
+  "keywords": [
+    "petróleo",
+    "dudas económicas"
+  ],
+  "searchIntent": "Por qué Brent y WTI bajaron el 4 de diciembre de 2026: precios fechados, contratos, empleo estadounidense, inventarios y contexto económico.",
+  "category": "Business",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "image": {
+    "src": "/articles/global-oil-prices-demand-concerns-december-2026.jpg",
+    "alt": "Montaje asistido por IA de bombas petroleras y un gráfico bajista ilustrativo",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El petróleo cayó el 4 de diciembre de 2026: las preocupaciones sobre demanda y oferta disponible pesaron más que parte del apoyo geopolítico. El informe de cierre de EnergyNow situó el WTI para enero de 2027 en 83,15 dólares por barril y el Brent para febrero en 91,63. Son observaciones fechadas de contratos distintos, no un precio universal para todo el petróleo mundial. [Fuente · energynow.com](https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/)"
+    },
+    {
+      "type": "heading",
+      "text": "La caída diaria y sus contratos"
+    },
+    {
+      "type": "paragraph",
+      "text": "El WTI perdió 1,21 dólares, un 1,43%, frente a los 84,36 del jueves. El Brent cedió 1,31 dólares, un 1,41%, desde 92,94. Sin embargo, el WTI terminó la semana ligeramente al alza. La comparación semanal del Brent de primera posición incluye el cambio de enero a febrero: su descenso cercano al 4% no refleja íntegramente la variación del mismo contrato. [Fuente · energynow.com](https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Un índice no es el precio del surtidor"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[SIGNALS43_718]]",
+      "caption": "Datos petroleros fechados",
+      "headings": [
+        "Medida",
+        "Observación"
+      ],
+      "rows": [
+        [
+          "WTI, futuro enero 2027",
+          "Cierre del 4 de diciembre: 83,15 dólares/barril; caída diaria de 1,21 (1,43%)"
+        ],
+        [
+          "Brent, futuro febrero 2027",
+          "Cierre del 4 de diciembre: 91,63 dólares/barril; caída diaria de 1,31 (1,41%)"
+        ],
+        [
+          "Inventarios comerciales de EE. UU.",
+          "422,2 millones de barriles; subida de 3,3 millones en la semana al 27 de noviembre"
+        ],
+        [
+          "Cobertura de inventarios",
+          "Excluye la reserva estratégica"
+        ],
+        [
+          "Empleo estadounidense de noviembre",
+          "Cambio preliminar: -6.000; esencialmente estable según BLS"
+        ],
+        [
+          "Interpretación",
+          "Diferenciar variaciones diarias, semanales y cambios de contrato"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Los índices son referencias; los cargamentos físicos incorporan primas o descuentos por calidad y ubicación. Un futuro define una entrega bajo condiciones concretas; una cotización al contado se refiere a un mercado físico más inmediato. Gasolina y diésel añaden refino, transporte, distribución, impuestos y cambio. La caída diaria de un contrato en dólares no garantiza una rebaja inmediata equivalente en todas las estaciones. [Fuente · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+    },
+    {
+      "type": "heading",
+      "text": "La economía y el canal de la demanda"
+    },
+    {
+      "type": "paragraph",
+      "text": "El 4 de diciembre, la Oficina de Estadísticas Laborales publicó el empleo estadounidense de noviembre. Lo describió como esencialmente estable: descenso preliminar de 6.000 nóminas no agrícolas y paro con pocos cambios en el 4,0%. Hablar de colapso exageraría los resultados oficiales. Una contratación débil sí puede hacer que los operadores revisen viajes, transporte de mercancías, industria y consumo futuro de combustible. [Fuente · www.bls.gov](https://www.bls.gov/news.release/archives/empsit_12042026.htm)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La demanda depende de la economía física, pero los precios anticipan el futuro. Una desaceleración puede reducir el crecimiento esperado del consumo sin que este ya haya caído. Una mejora puede elevar precios antes de utilizar barriles adicionales. La relación no es mecánica: eficiencia, transporte, clima y composición de la actividad cambian el petróleo necesario para un mismo crecimiento. [Fuente · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué indican los inventarios"
+    },
+    {
+      "type": "paragraph",
+      "text": "El informe EIA del 2 de diciembre, sobre la semana terminada el 27 de noviembre, mostró un aumento de 3,3 millones de barriles de crudo comercial estadounidense, sin la reserva estratégica, hasta 422,2 millones. Había más crudo almacenado al cierre semanal. Puede aliviar temores de disponibilidad, pero responde a producción, importaciones, exportaciones y entrada en refinerías, no solo a demanda mundial. [Fuente · www.eia.gov](https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El mismo informe matiza la idea de un consumo desplomado: los inventarios comerciales de crudo seguían un 2% por debajo de la media quinquenal. Los productos suministrados promediaron 20,7 millones de barriles diarios en cuatro semanas, un 1,7% más interanual. Es una medida EIA utilizada para evaluar consumo, no un contador en tiempo real de cada compra final. Ambos datos pueden coexistir. [Fuente · www.eia.gov](https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt)"
+    },
+    {
+      "type": "heading",
+      "text": "Los riesgos de oferta no siempre dominan"
+    },
+    {
+      "type": "paragraph",
+      "text": "El marco EIA distingue oferta, demanda, inventarios y condiciones financieras. Sus perspectivas de noviembre tratan los balances futuros como previsiones, no hechos observados. Una amenaza puede añadir prima de riesgo aunque circulen cargamentos; un excedente esperado puede empujar al contrario. Una caída no demuestra que desaparecieron los riesgos marítimos ni una advertencia garantiza subidas. [Fuente · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/) [Fuente · www.eia.gov](https://www.eia.gov/outlooks/steo/pdf/steo_full.PDF)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Divisas y financiación añaden otros canales. Como el crudo suele cotizar en dólares, un dólar más fuerte puede encarecerlo para compradores con otras monedas, manteniendo lo demás constante. Los tipos influyen en financiación, coste de inventarios y expectativas de actividad. Son relaciones explicativas, no una atribución numérica de la caída del viernes a una moneda o banco central. [Fuente · www.eia.gov](https://www.eia.gov/finance/markets/crudeoil/)"
+    },
+    {
+      "type": "heading",
+      "text": "Cómo leer la próxima noticia petrolera"
+    },
+    {
+      "type": "paragraph",
+      "text": "Empiece por índice, vencimiento, divisa, momento y periodo comparado. Distinga después barriles medidos, encuesta, previsión e interpretación. Los inventarios estadounidenses no son el balance mundial, ni una variación diaria equivale a una comparación con cambio de contrato. Verificado el 5 de diciembre de 2026: los precios describen el cierre del día 4 y no son cotizaciones ejecutables actuales."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · energynow.com",
+      "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+    },
+    {
+      "label": "Fuente · www.bls.gov",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+    },
+    {
+      "label": "Fuente · www.eia.gov",
+      "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt"
+    },
+    {
+      "label": "Fuente · www.eia.gov",
+      "url": "https://www.eia.gov/finance/markets/crudeoil/"
+    },
+    {
+      "label": "Fuente · www.eia.gov",
+      "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.PDF"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Por qué bajó el petróleo el 4 de diciembre?",
+      "answer": "Los informes destacan demanda e inventarios. Los datos oficiales aportan contexto sin demostrar la causa de cada operación."
+    },
+    {
+      "question": "¿Qué precios se citan?",
+      "answer": "EnergyNow publicó al cierre del 4 de diciembre 83,15 dólares para WTI enero 2027 y 91,63 para Brent febrero 2027, por barril."
+    },
+    {
+      "question": "¿Un aumento de inventarios prueba un colapso de demanda?",
+      "answer": "No. También influyen oferta, comercio y refinerías. La medida EIA de productos suministrados en cuatro semanas superó la de un año antes."
+    },
+    {
+      "question": "¿Bajará inmediatamente la gasolina?",
+      "answer": "No necesariamente. Refino, distribución, impuestos, divisas y plazos locales también afectan al precio final."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

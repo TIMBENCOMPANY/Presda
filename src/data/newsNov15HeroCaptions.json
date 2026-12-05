@@ -1450,5 +1450,35 @@
     "fr": "Illustration historique assistée par IA, ni photographie d’archive ni restitution archéologique. Visages, architecture, vêtements et décor sont interprétatifs.",
     "ar": "رسم تاريخي بمساعدة الذكاء الاصطناعي، وليس صورة أرشيفية أو إعادة بناء أثرية. الوجوه والعمارة والملابس والمشهد تصورات فنية.",
     "es": "Ilustración histórica asistida por IA, no una fotografía de archivo ni una reconstrucción arqueológica. Rostros, arquitectura, ropa y escenario son interpretativos."
+  },
+  "meta-muse-charm-299-pocket-ai-device": {
+    "en": "AI-assisted editorial illustration of an imagined AI device, not a product photograph or an accurate depiction of Muse Charm hardware.",
+    "fr": "Illustration éditoriale assistée par IA d’un appareil imaginé, pas une photographie du produit ni une représentation exacte de Muse Charm.",
+    "ar": "رسم تحريري بمساعدة الذكاء الاصطناعي لجهاز متخيّل، وليس صورة للمنتج أو تمثيلا دقيقا لجهاز Muse Charm.",
+    "es": "Ilustración editorial asistida por IA de un aparato imaginado, no una fotografía del producto ni una representación exacta de Muse Charm."
+  },
+  "crypto-market-selloff-bitcoin-security-fears-december-2026": {
+    "en": "AI-assisted editorial composite. The trader, coins and chart are illustrative, not a photograph of an identified investor or a real price series.",
+    "fr": "Montage éditorial assisté par IA. Personnage, jetons et graphique sont illustratifs, sans investisseur identifié ni série de cours réelle.",
+    "ar": "تركيب تحريري بمساعدة الذكاء الاصطناعي. المتداول والعملات والرسم توضيحية، ولا تمثل مستثمرا محددا أو سلسلة أسعار حقيقية.",
+    "es": "Montaje editorial asistido por IA. El operador, las monedas y el gráfico son ilustrativos, no un inversor identificado ni una serie de precios real."
+  },
+  "global-oil-prices-demand-concerns-december-2026": {
+    "en": "AI-assisted editorial composite of oil infrastructure and a symbolic falling chart. The chart is not a real market-data series.",
+    "fr": "Montage éditorial assisté par IA d’installations pétrolières et d’un graphique symbolique. Le graphique ne représente pas des données réelles.",
+    "ar": "تركيب تحريري بمساعدة الذكاء الاصطناعي لمنشآت نفط ورسم هابط رمزي. الرسم ليس سلسلة بيانات سوق حقيقية.",
+    "es": "Montaje editorial asistido por IA de instalaciones petroleras y un gráfico simbólico. El gráfico no representa una serie de datos reales."
+  },
+  "evil-eye-beliefs-culture-modern-psychology": {
+    "en": "AI-assisted cultural illustration. The bead and setting are interpretive, not a photograph of a catalogued archaeological object.",
+    "fr": "Illustration culturelle assistée par IA. Perle et décor sont interprétatifs, pas une photographie d’un objet archéologique inventorié.",
+    "ar": "رسم ثقافي بمساعدة الذكاء الاصطناعي. الخرزة والمشهد تصور فني، وليسا صورة لقطعة أثرية مفهرسة.",
+    "es": "Ilustración cultural asistida por IA. La cuenta y el entorno son interpretativos, no una fotografía de una pieza arqueológica catalogada."
+  },
+  "sleepwalking-neuroscience-nrem-partial-awakening": {
+    "en": "AI-assisted editorial illustration, not a patient photograph. The pose is artistic; sleepwalkers often have open eyes and do not necessarily extend their arms.",
+    "fr": "Illustration éditoriale assistée par IA, pas une photographie de patient. La pose est artistique ; les yeux sont souvent ouverts et les bras pas nécessairement tendus.",
+    "ar": "رسم تحريري بمساعدة الذكاء الاصطناعي، وليس صورة مريض. الوضعية فنية؛ غالبا تكون العينان مفتوحتين ولا يلزم مد الذراعين.",
+    "es": "Ilustración editorial asistida por IA, no una fotografía de un paciente. La pose es artística: los ojos suelen estar abiertos y no es necesario extender los brazos."
   }
 }

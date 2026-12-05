@@ -101,6 +101,7 @@ const publishedPresdaCredits = new Set([
 ]);
 
 export function getImageRights(source: string): ImageRights {
+  if (["/articles/meta-muse-charm-299-pocket-ai-device.jpg","/articles/crypto-market-selloff-bitcoin-security-fears-december-2026.jpg","/articles/global-oil-prices-demand-concerns-december-2026.jpg","/articles/evil-eye-beliefs-culture-modern-psychology.jpg","/articles/sleepwalking-neuroscience-nrem-partial-awakening.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/emir-abdelkader-algerian-resistance-humanitarian-legacy.jpg","/articles/algeria-independence-1830-1962-french-rule.jpg","/articles/omani-empire-east-africa-zanzibar-history.jpg","/articles/kanem-bornu-empire-lake-chad-history.jpg","/articles/mauryan-empire-chandragupta-ashoka-ancient-india.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/achraf-hakimi-caf-african-player-year-2026.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (source === "/articles/suleiman-magnificent-ottoman-power-law-culture-council-hero.jpg") return {"creditText":"AI-generated editorial illustration supplied for PRESDA"};

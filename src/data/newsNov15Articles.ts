@@ -1,6 +1,498 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "716",
+    "slug": "meta-muse-charm-299-pocket-ai-device",
+    "title": "Meta Launches Muse Charm, a $299 Pocket-Sized AI Device",
+    "seoTitle": "Meta Muse Charm: $299 Pocket AI Device Explained",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Meta confirms Muse Charm’s US launch at $299. Explore its screen, cameras, connectivity, service costs and the limits of its AI agent.",
+    "excerpt": "Meta confirms Muse Charm’s US launch at $299. Explore its screen, cameras, connectivity, service costs and the limits of its AI agent.",
+    "category": "AI",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/meta-muse-charm-299-pocket-ai-device.jpg",
+    "coverAlt": "AI-assisted illustration of an imagined pocket AI device on a desk",
+    "headlineHighlights": {
+      "red": "Meta",
+      "gold": "Muse Charm"
+    },
+    "tags": [
+      "Meta",
+      "AI"
+    ],
+    "content": [
+      "Meta has put a price on its next experiment in personal AI hardware. In a December 3, 2026 announcement, the company confirmed that Muse Charm costs US$299 and is available in the United States for adults aged 18 and over. The pocket-sized device gives its Muse AI agent a dedicated physical interface. The launch is real, but the supplied illustration is an imagined editorial depiction, not a photograph of the product. [Meta: Muse Charm US launch, December 3, 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)",
+      "## What Meta actually announced",
+      "The announcement distinguishes two sales channels. Muse Charm had already gone on sale through Muse earlier that week, and Meta Lab stores began offering it on December 3 while supplies lasted. Meta described the initial run as limited. That wording does not establish a production total, worldwide availability or a guaranteed delivery date for every order. Those details should be checked at the point of purchase rather than inferred from a launch headline. [Meta: Muse Charm US launch, December 3, 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)",
+      "This is part of a broader effort to make AI agents accessible beyond a conventional chat window. An agent is software designed to help pursue tasks across steps, sometimes using connected services. Giving it a separate device changes how a person reaches that software. It does not, by itself, establish greater accuracy, unrestricted access to other companies’ services or the ability to complete every requested transaction. [Meta: Q3 2026 earnings call transcript](https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf)",
+      "[[SIGNALS43_716]]",
+      "## A small screen, cameras and connectivity",
+      "Meta lists a 2-inch OLED display, a fingerprint sensor, 5G, Wi-Fi, Bluetooth and a built-in speaker. The company also specifies a 5-megapixel front camera and a 9-megapixel rear camera. These are manufacturer specifications, not independent laboratory measurements. They describe a compact connected interface with visual input, rather than a complete replacement for the many applications and controls of a smartphone. [Meta: Muse Charm US launch, December 3, 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)",
+      "### Battery claims need their conditions",
+      "The advertised battery ceiling is up to 24 hours. Meta explicitly qualifies that figure by device settings, use, battery age, Bluetooth activity and wireless conditions. A maximum under selected conditions is not a promise of a full day of continuous camera use, voice conversation or mobile data. PRESDA has not conducted a hands-on battery test, so no real-world endurance score is assigned here. [Meta: Muse Charm US launch, December 3, 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)",
+      "## What the $299 price includes",
+      "The launch package includes 12 months of Verizon wireless service in US coverage areas. A paid plan is required afterward, and terms apply. That distinction matters because the hardware price and the continuing cost of connectivity are separate. The announcement does not provide a universal second-year bill. Nor should a US dollar price be converted into an assumed French, Spanish or other international retail offer. [Meta: Muse Charm US launch, December 3, 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Meta: store disclosures and service terms](https://www.meta.com/legal/disclosures/)",
+      "Meta supplies a carry strap and describes ways to keep the device in a pocket or attach it to a wrist, bag or keychain. Accessory bundles are separate purchases. For a reader weighing the proposition, the practical questions are recurring charges, network coverage, service availability and whether the dedicated interface solves a frequent need. The existence of an AI feature alone does not answer those questions. [Meta: Muse Charm US launch, December 3, 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)",
+      "## Personalization and the boundaries of delegation",
+      "The interface centers on a customizable agent with a chosen name, appearance and voice. Animation and reactions make the interaction feel personal. Those design features should not be confused with human understanding or a guarantee that the agent’s answer is correct. When software helps with appointments, shopping or travel, users still need to check names, dates, prices, permissions and the final confirmation before relying on an outcome. [Meta: Muse Charm US launch, December 3, 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Meta: privacy policy](https://www.facebook.com/privacy/policy/)",
+      "Personal assistance can also involve sensitive context: a photograph, a spoken request or information shared from a connected account. Meta’s privacy policy is an essential companion to the launch announcement because product convenience and data handling are different questions. Readers should review which permissions they grant and which controls apply to their account. A fingerprint unlock is a device access feature, not a complete description of the data lifecycle. [Meta: privacy policy](https://www.facebook.com/privacy/policy/)",
+      "## Why this launch matters",
+      "Muse Charm tests whether an AI agent is useful enough to justify carrying another object. A dedicated button and small display can shorten the path from an intention to a request, while a separate battery, connection and purchase add obligations. Its significance lies in that trade-off. Commercial success will require evidence about sustained use, dependable execution and value over time, not simply an attractive launch demonstration.",
+      "Editorial verification: checked December 5, 2026. Prices and specifications above refer to Meta’s US launch announcement, not an independent product review. Availability and service terms can change."
+    ],
+    "references": [
+      {
+        "name": "Meta: Muse Charm US launch, December 3, 2026",
+        "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
+      },
+      {
+        "name": "Meta: Q3 2026 earnings call transcript",
+        "url": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf"
+      },
+      {
+        "name": "Meta: store disclosures and service terms",
+        "url": "https://www.meta.com/legal/disclosures/"
+      },
+      {
+        "name": "Meta: privacy policy",
+        "url": "https://www.facebook.com/privacy/policy/"
+      }
+    ],
+    "relatedSlugs": [
+      "nvidia-meta-three-billion-investment-muse-ai-partnership",
+      "meta-ray-ban-privacy-europe",
+      "mark-zuckerberg-facebook-meta-story"
+    ],
+    "faq": [
+      {
+        "question": "What is Muse Charm?",
+        "answer": "A dedicated pocket device for Meta’s Muse personal AI agent, with a screen, cameras and wireless connectivity."
+      },
+      {
+        "question": "Is $299 a worldwide price?",
+        "answer": "No. It is the announced US hardware price; it does not establish international availability or local prices."
+      },
+      {
+        "question": "Is mobile service free forever?",
+        "answer": "No. Meta includes 12 months of Verizon service under applicable US terms; a paid plan is required afterward."
+      },
+      {
+        "question": "Is the hero a product photograph?",
+        "answer": "No. It is an AI-assisted editorial illustration of an imagined device."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "717",
+    "slug": "crypto-market-selloff-bitcoin-security-fears-december-2026",
+    "title": "Crypto Selloff: Bitcoin Falls as Security Fears Shake Markets",
+    "seoTitle": "Crypto Selloff: Why Bitcoin Fell in December 2026",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Understand the December 2026 crypto selloff, Bitcoin’s decline, reported market-value losses and what official security warnings actually say.",
+    "excerpt": "Understand the December 2026 crypto selloff, Bitcoin’s decline, reported market-value losses and what official security warnings actually say.",
+    "category": "Business",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026.jpg",
+    "coverAlt": "AI-assisted composite of a worried trader, symbolic crypto coins and an illustrative falling chart",
+    "headlineHighlights": {
+      "red": "Crypto Selloff",
+      "gold": "Bitcoin"
+    },
+    "tags": [
+      "Crypto Selloff",
+      "Business"
+    ],
+    "content": [
+      "Bitcoin’s slide during December 4–5, 2026 became a wider test of confidence in digital assets. Prices fell as investors reacted to warnings about advances in cryptography research and the possible implications of artificial intelligence. Axios reported that more than US$200 billion in global crypto market value had disappeared in a day. That is a dated estimate of changing valuations, not a count of cash withdrawn from the financial system. [Associated Press: bitcoin and the cybersecurity scare, December 4, 2026](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d) [Axios: the December 5 crypto market-value selloff](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security)",
+      "## What the price reports actually show",
+      "Associated Press recorded bitcoin at about $48,260 in Friday afternoon trading, down 8.1% in that snapshot. A continuously traded asset can move sharply before or after a reporter’s observation. A percentage measured over a rolling 24-hour window is also different from a change since midnight or the previous day’s reference price. These figures should therefore retain their date and observation context, rather than being presented as a live quotation. [Associated Press: bitcoin and the cybersecurity scare, December 4, 2026](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d)",
+      "The proposed $257 billion headline is too precise to treat as a fixed, independently reproduced total here. Market aggregates differ by provider, token coverage and measurement time. This article uses the supported broader description of a selloff exceeding $200 billion in reported market value and explains its limitations. A reader comparing reports should compare the same provider, the same asset universe and the same two timestamps before treating two totals as contradictory. [Axios: the December 5 crypto market-value selloff](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [CoinGecko: market capitalization methodology](https://www.coingecko.com/en/methodology)",
+      "[[SIGNALS43_717]]",
+      "## Market capitalization is not cash leaving",
+      "A token’s market capitalization is generally its price multiplied by its circulating supply. CoinGecko defines its global aggregate as the sum of market capitalizations of the projects it tracks. If a marginal trade sets a lower price, that price can revalue a much larger supply. The resulting decline in market value is not equivalent to every holder selling, nor to the same quantity of dollars physically leaving exchanges. [CoinGecko: market capitalization methodology](https://www.coingecko.com/en/methodology)",
+      "### Three losses that should not be confused",
+      "A mark-to-market loss is a reduction in the current value of holdings. A realized loss arises when an asset is sold below its relevant acquisition cost. A liquidation closes a leveraged position when collateral no longer satisfies the venue’s rules. Liquidation statistics measure positions closed under particular reporting methods; they are not another name for the total market-cap decline. Adding these figures together would mix different concepts and could double-count exposure.",
+      "## Why security fears mattered",
+      "The central primary document is the December 2 joint statement from the US Office of the National Cyber Director, the NSA and CISA. It says American AI companies disclosed discoveries affecting some cryptography in use. Crucially, the agencies’ assessment was that recent advances did not present an immediate and widespread threat to that cryptography. The statement calls for upgrades and coordination. It does not announce that bitcoin has been broken. [ONCD, NSA and CISA: December 2 cryptography statement](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf)",
+      "Cryptography is not one interchangeable lock. Digital signatures, key establishment and encryption serve different purposes, and an advance against one mathematical construction does not automatically defeat every other system. NIST’s post-quantum program has established standards for key establishment and signatures. That work is relevant to long-term security planning, but it does not provide a date on which a particular cryptocurrency will fail or a guarantee about its investment value. [NIST: post-quantum cryptography program](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography)",
+      "## How a scare becomes a broader selloff",
+      "Markets respond to uncertainty before technical questions are settled. If investors become less willing to hold a risky asset, lower bids can meet urgent sellers. Leverage can amplify the adjustment when falling collateral values force positions to close. This is a mechanism that can intensify a selloff, not proof that every trade during this episode had the same cause. Public reports cannot identify the motivation behind every transaction. [Associated Press: bitcoin and the cybersecurity scare, December 4, 2026](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d)",
+      "Economic conditions can reinforce those pressures. Higher financing costs can make leverage more expensive, while changes in growth expectations alter risk appetite. The December 4 US employment report described November payrolls as essentially unchanged, with a preliminary decline of 6,000 and unemployment at 4.0%. Those readings provide economic context. They do not establish a direct numerical contribution to bitcoin’s decline or settle the next interest-rate decision. [BLS: November 2026 employment report, December 4 release](https://www.bls.gov/news.release/archives/empsit_12042026.htm)",
+      "A further primary statement arrived on December 5. Anthropic and OpenAI said researchers testing unreleased models had separately found weaknesses in underlying mathematics, but that the findings did not affect NIST’s post-quantum standards and were not an immediate threat to the public. The companies said they were restricting access to the findings. This clarification is important context for the selloff, rather than evidence of a successful attack on bitcoin. [Anthropic and OpenAI: December 5 cryptography joint statement](https://www.anthropic.com/news/joint-statement-cryptography)",
+      "## What remains uncertain",
+      "The durable lesson is about interpretation, not a promised recovery or a forecast of collapse. A falling price does not prove a cryptographic exploit, and an official reassurance does not eliminate price risk. Any comparison needs a named source, a time window and a definition of the metric. Verification for this article was completed on December 5, 2026; quoted observations describe the December 4–5 episode and are not live prices or investment recommendations."
+    ],
+    "references": [
+      {
+        "name": "Associated Press: bitcoin and the cybersecurity scare, December 4, 2026",
+        "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d"
+      },
+      {
+        "name": "Axios: the December 5 crypto market-value selloff",
+        "url": "https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security"
+      },
+      {
+        "name": "CoinGecko: market capitalization methodology",
+        "url": "https://www.coingecko.com/en/methodology"
+      },
+      {
+        "name": "ONCD, NSA and CISA: December 2 cryptography statement",
+        "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
+      },
+      {
+        "name": "NIST: post-quantum cryptography program",
+        "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography"
+      },
+      {
+        "name": "BLS: November 2026 employment report, December 4 release",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "name": "Anthropic and OpenAI: December 5 cryptography joint statement",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      }
+    ],
+    "relatedSlugs": [
+      "global-oil-prices-demand-concerns-december-2026",
+      "meta-muse-charm-299-pocket-ai-device",
+      "who-controls-world-oil-middle-east-opec"
+    ],
+    "faq": [
+      {
+        "question": "Did $200 billion in cash leave crypto?",
+        "answer": "No. The figure describes a reported decline in market capitalization, not an equal amount of cash withdrawn or realized investor losses."
+      },
+      {
+        "question": "Was bitcoin’s cryptography proven broken?",
+        "answer": "The cited December 2 official statement does not establish that. It calls for security upgrades while assessing no immediate widespread threat from the reported advances."
+      },
+      {
+        "question": "Why is the headline not exactly $257 billion?",
+        "answer": "A consistent underlying provider and pair of timestamps could not be independently reproduced for that precise total. The article uses a supported broader figure with attribution."
+      },
+      {
+        "question": "Are the quoted prices live?",
+        "answer": "No. They are dated observations from the December 4–5, 2026 selloff."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "718",
+    "slug": "global-oil-prices-demand-concerns-december-2026",
+    "title": "Global Oil Prices Fall as Economic and Supply Concerns Grow",
+    "seoTitle": "Oil Prices Fall: Brent, WTI and Demand Concerns Explained",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Brent and WTI fell on December 4, 2026. Explore dated prices, contract months, US jobs data, inventories and the economic forces behind oil markets.",
+    "excerpt": "Brent and WTI fell on December 4, 2026. Explore dated prices, contract months, US jobs data, inventories and the economic forces behind oil markets.",
+    "category": "Business",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/global-oil-prices-demand-concerns-december-2026.jpg",
+    "coverAlt": "AI-assisted composite of oil pumpjacks and an illustrative declining chart",
+    "headlineHighlights": {
+      "red": "Oil Prices",
+      "gold": "Economic"
+    },
+    "tags": [
+      "Oil Prices",
+      "Business"
+    ],
+    "content": [
+      "Oil prices fell on December 4, 2026 as concerns about demand and available supply outweighed some of the support from geopolitical risk. EnergyNow’s closing report put January 2027 West Texas Intermediate futures at US$83.15 a barrel and February 2027 Brent futures at $91.63. Both declined from Thursday’s settlement. Those are dated futures observations for different delivery months, not a single universal price for all the world’s oil. [EnergyNow: December 4, 2026 closing oil prices and contract months](https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/)",
+      "## The daily move, with the contracts identified",
+      "WTI lost $1.21, or 1.43%, compared with its Thursday settlement of $84.36. Brent lost $1.31, or 1.41%, from $92.94. The same report shows why daily and weekly narratives must be separated: WTI still finished the week slightly higher. Brent’s front-month weekly comparison included a rollover from January to February delivery, so its roughly 4% weekly decline cannot be interpreted entirely as a like-for-like price change. [EnergyNow: December 4, 2026 closing oil prices and contract months](https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/)",
+      "### Why a benchmark is not a pump price",
+      "[[SIGNALS43_718]]",
+      "Crude benchmarks are reference prices, while actual cargoes can trade at premiums or discounts depending on quality and location. A futures contract concerns delivery under specified terms; a spot quotation concerns a more immediate physical market. Petrol and diesel prices add refining, transport, distribution, taxation and local currency effects. A one-day fall in a dollar-denominated crude contract therefore does not promise an immediate or equal reduction at every filling station. [EIA: what drives crude oil prices](https://www.eia.gov/finance/markets/crudeoil/)",
+      "## Economic concerns and the demand channel",
+      "The US Bureau of Labor Statistics released its November employment report on December 4. It described nonfarm payroll employment as essentially unchanged, with a preliminary decrease of 6,000, while unemployment changed little at 4.0%. Calling this a collapse in employment would overstate the official findings. Nevertheless, a weak hiring reading can lead traders to reassess future travel, freight, industrial activity and fuel use. [BLS: November 2026 employment, December 4 release](https://www.bls.gov/news.release/archives/empsit_12042026.htm)",
+      "Oil demand is connected to the physical economy, but prices also anticipate what may happen next. A slowdown can reduce expected consumption growth even if current consumption has not fallen. Conversely, a stronger outlook can lift prices before extra barrels are used. The transmission is not mechanical: fuel efficiency, transport patterns, weather and the mix of economic activity all affect how much petroleum a given level of growth requires. [EIA: what drives crude oil prices](https://www.eia.gov/finance/markets/crudeoil/)",
+      "## What inventories say, and what they do not",
+      "The EIA’s December 2 report, covering the week ending November 27, showed US commercial crude inventories excluding the Strategic Petroleum Reserve up 3.3 million barrels to 422.2 million. A build means more crude was in measured storage at the end of the week. It can ease concerns about immediate availability, but it is a balance-sheet outcome influenced by production, imports, exports and refinery intake, not a direct measurement of global demand alone. [EIA: weekly petroleum summary, released December 2, 2026](https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt)",
+      "The same release complicates a simple story of collapsing consumption. Commercial crude stocks were still 2% below their five-year average, and total products supplied over four weeks averaged 20.7 million barrels a day, 1.7% above a year earlier. Products supplied is an EIA measure used to assess petroleum consumption, not a precise real-time count of every final purchase. A weekly stock build and a higher four-week demand proxy can coexist. [EIA: weekly petroleum summary, released December 2, 2026](https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt)",
+      "## Supply risks can support prices without dominating them",
+      "The EIA framework separates supply, demand, inventories and financial conditions. Its November outlook also treats future balances as forecasts, not observed facts. A disruption threat can add a risk premium even when cargoes continue moving; a larger expected surplus can push the other way. A price decline therefore does not prove that shipping risks have disappeared, just as a risk warning does not guarantee that prices must rise. [EIA: what drives crude oil prices](https://www.eia.gov/finance/markets/crudeoil/) [EIA: November 2026 Short-Term Energy Outlook](https://www.eia.gov/outlooks/steo/pdf/steo_full.PDF)",
+      "Exchange rates and financing conditions provide further channels. Because crude is commonly quoted in dollars, a stronger dollar can raise its cost for buyers using other currencies, all else equal. Interest rates influence financing, inventory carrying costs and expectations about economic activity. These are explanatory relationships, not evidence that a particular currency move or central-bank decision caused a specified share of Friday’s decline. [EIA: what drives crude oil prices](https://www.eia.gov/finance/markets/crudeoil/)",
+      "## How to read the next oil headline",
+      "Start with the benchmark, delivery month, currency, timestamp and comparison period. Then ask whether the explanation concerns measured barrels, a survey, a forecast or market interpretation. Keep US inventory data separate from a global balance, and a daily move separate from a contract-rollover comparison. Verification was completed December 5, 2026. The prices above describe the December 4 close and should not be used as current executable quotations."
+    ],
+    "references": [
+      {
+        "name": "EnergyNow: December 4, 2026 closing oil prices and contract months",
+        "url": "https://energynow.com/2026/12/oil-prices-fall-friday-as-u-s-job-losses-and-rising-inventories-fuel-oversupply-concerns-wti-closes-at-83-15-brent-at-91-63/"
+      },
+      {
+        "name": "BLS: November 2026 employment, December 4 release",
+        "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+      },
+      {
+        "name": "EIA: weekly petroleum summary, released December 2, 2026",
+        "url": "https://www.eia.gov/petroleum/supply/weekly/archive/2026/2026_12_02/download/summary.txt"
+      },
+      {
+        "name": "EIA: what drives crude oil prices",
+        "url": "https://www.eia.gov/finance/markets/crudeoil/"
+      },
+      {
+        "name": "EIA: November 2026 Short-Term Energy Outlook",
+        "url": "https://www.eia.gov/outlooks/steo/pdf/steo_full.PDF"
+      }
+    ],
+    "relatedSlugs": [
+      "who-controls-world-oil-middle-east-opec",
+      "crypto-market-selloff-bitcoin-security-fears-december-2026",
+      "omani-empire-east-africa-zanzibar-history"
+    ],
+    "faq": [
+      {
+        "question": "Why did oil prices fall on December 4?",
+        "answer": "Reporting emphasized demand concerns and inventories. Official data provide context, but no single statistic proves the cause of every trade."
+      },
+      {
+        "question": "What were the quoted prices?",
+        "answer": "EnergyNow reported January 2027 WTI at $83.15 and February 2027 Brent at $91.63 per barrel at the December 4 close."
+      },
+      {
+        "question": "Does a stock build prove demand collapsed?",
+        "answer": "No. Stocks also reflect supply, trade and refinery operations. EIA’s four-week products-supplied measure was above its year-earlier level."
+      },
+      {
+        "question": "Will petrol prices fall immediately?",
+        "answer": "Not necessarily. Refining, distribution, taxes, exchange rates and local timing also affect retail prices."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "719",
+    "slug": "evil-eye-beliefs-culture-modern-psychology",
+    "title": "The Evil Eye: Between Ancient Beliefs and Modern Psychology",
+    "seoTitle": "The Evil Eye: Ancient Beliefs and Modern Psychology",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Explore evil-eye traditions, protective amulets, religious perspectives, confirmation bias and nocebo research, separating belief from scientific evidence.",
+    "excerpt": "Explore evil-eye traditions, protective amulets, religious perspectives, confirmation bias and nocebo research, separating belief from scientific evidence.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/evil-eye-beliefs-culture-modern-psychology.jpg",
+    "coverAlt": "AI-assisted illustration of a blue eye-shaped bead in an imagined historical setting",
+    "headlineHighlights": {
+      "red": "Evil Eye",
+      "gold": "Modern Psychology"
+    },
+    "tags": [
+      "Evil Eye",
+      "Science"
+    ],
+    "content": [
+      "The evil eye is a family of beliefs that a person’s gaze, envy or admiration can bring harm or misfortune. Protective eye-shaped beads and other objects make the idea visible across many communities. Its history is well documented as a cultural phenomenon. That documentation is different from scientific evidence that a glance transmits a supernatural harmful force. Understanding the distinction allows belief, material history and psychology to be discussed without confusing their methods. [Science Museum Group: Hebron protective necklace, 1880–1930](https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye) [University of Michigan: ancient protective amulets and gems](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html)",
+      "## What objects can tell us about ancient beliefs",
+      "The University of Michigan’s exhibition on ancient protective magic includes amulets and gems with images of an eye attacked by animals, weapons or other threatening forms. Such designs were intended to counter harmful influences. Their existence establishes that people made and carried protective objects. It cannot establish that those objects worked through the supernatural mechanism their users attributed to them. Archaeology documents practice; interpretation asks what that practice meant. [University of Michigan: ancient protective amulets and gems](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html)",
+      "A more recent example is a necklace in the Science Museum Group collection, catalogued as made in Hebron between 1880 and 1930. It contains glass beads resembling eyes and was worn to avert the evil eye. A specific object with a documented place and date range is stronger historical evidence than a claim that one modern blue design has existed unchanged for thousands of years. Forms, materials and meanings can travel and change. [Science Museum Group: Hebron protective necklace, 1880–1930](https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye)",
+      "[[SIGNALS43_719]]",
+      "## Religion, custom and the problem of generalization",
+      "In Islam, the Qur’an’s chapter Al-Falaq includes seeking refuge from the harm of an envier, and Sahih Muslim 2188 explicitly addresses the evil eye. These are religious sources within a tradition of faith and interpretation. They should be represented accurately, without turning them into laboratory findings. Nor does acknowledging those texts mean that every amulet, commercial ritual or local custom has the same religious standing among all Muslims. [Qur’an: Al-Falaq 113:5](https://quran.com/al-falaq/5) [Sahih Muslim: hadith 2188](https://sunnah.com/muslim:2188)",
+      "Protective traditions also appear in Jewish and Christian settings. Museum collections preserve texts, divine names and symbols used for protection, sometimes combining elements that modern categories might separate. The Manchester Gaster collection offers a documented amulet against the evil eye. Such evidence supports a history of overlapping practices. It does not justify saying that every member of a religion believes the same thing or uses the same objects. [University of Michigan: ancient protective amulets and gems](https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html) [University of Manchester: Gaster amulet against the evil eye](https://www.digitalcollections.manchester.ac.uk/view/MS-GASTER-AMULET-00053-C)",
+      "### The symbol and the feared gaze are different",
+      "An eye-shaped charm is usually a protective response to the feared evil eye, not the harmful gaze itself. In contemporary life, the same motif may express faith, family tradition, identity, decoration or fashion. Its meaning cannot be read reliably from appearance alone. Asking how a particular person understands an object is more informative than assuming that wearing it reveals a single belief system.",
+      "## How psychology studies meaning and misfortune",
+      "Confirmation bias describes a tendency to seek or interpret information in ways that support an existing belief. Someone who expects harm after praise may remember the praise that preceded a setback and overlook many compliments followed by nothing unusual. This is a possible reasoning pattern, not a diagnosis of a community or an explanation proven for every believer. The same bias can affect scientific, political and financial judgments. [APA Dictionary of Psychology: confirmation bias](https://dictionary.apa.org/confirmation-bias)",
+      "Research can test narrower questions about uncertainty and perceived patterns. Whitson and Galinsky’s 2008 experiments examined whether reduced feelings of control increased the perception of meaningful connections in unrelated material. Such findings suggest possible psychological routes to finding order in uncertain situations. They do not prove that all traditions share one origin, that every participant responds identically or that a laboratory task reproduces a person’s entire religious life. [Whitson and Galinsky: control and illusory pattern perception, 2008](https://pubmed.ncbi.nlm.nih.gov/18832647/)",
+      "## Nocebo effects are real, but they are not a curse",
+      "Negative expectations can influence symptoms such as pain in controlled experimental and clinical contexts. Nocebo research studies these effects through expectations, learning and context. Symptoms affected by such processes are not necessarily invented or consciously produced. However, these studies do not demonstrate that another person’s envy emits a harmful force. Applying them to a particular story about the evil eye is an interpretation that requires evidence of its own. [Grosso and colleagues: nocebo risk factors, review of reviews, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/) [The Nocebo Effect: review of contemporary experimental research, 2021](https://pubmed.ncbi.nlm.nih.gov/34405336/)",
+      "The reverse mistake is to attribute every unexplained symptom to expectation. Illness, environmental exposure, chance and many other factors can produce symptoms or misfortune. An event following a compliment does not establish that the compliment caused it. Scientific investigation compares alternative explanations, uses appropriate controls and asks whether a result can be reproduced. Personal testimony can identify an experience without settling its cause. [Grosso and colleagues: nocebo risk factors, review of reviews, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/)",
+      "## Respectful discussion without replacing care",
+      "A careful discussion can respect religious conviction while keeping empirical claims open to testing. It should avoid blaming a supposed envier for illness or treating a charm as a medically established cure. If fear or symptoms are persistent, distressing or disruptive, appropriate professional assessment can address them without requiring a debate about identity. The most useful distinction is between understanding what a belief means to people and claiming that science has verified its supernatural mechanism."
+    ],
+    "references": [
+      {
+        "name": "Science Museum Group: Hebron protective necklace, 1880–1930",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co103089/necklace-worn-to-ward-off-the-evil-eye"
+      },
+      {
+        "name": "University of Michigan: ancient protective amulets and gems",
+        "url": "https://apps.lib.umich.edu/files/exhibits/pap-/magic/def1.display.html"
+      },
+      {
+        "name": "Qur’an: Al-Falaq 113:5",
+        "url": "https://quran.com/al-falaq/5"
+      },
+      {
+        "name": "Sahih Muslim: hadith 2188",
+        "url": "https://sunnah.com/muslim:2188"
+      },
+      {
+        "name": "University of Manchester: Gaster amulet against the evil eye",
+        "url": "https://www.digitalcollections.manchester.ac.uk/view/MS-GASTER-AMULET-00053-C"
+      },
+      {
+        "name": "APA Dictionary of Psychology: confirmation bias",
+        "url": "https://dictionary.apa.org/confirmation-bias"
+      },
+      {
+        "name": "Whitson and Galinsky: control and illusory pattern perception, 2008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18832647/"
+      },
+      {
+        "name": "Grosso and colleagues: nocebo risk factors, review of reviews, 2024",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/"
+      },
+      {
+        "name": "The Nocebo Effect: review of contemporary experimental research, 2021",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34405336/"
+      }
+    ],
+    "relatedSlugs": [
+      "are-zodiac-signs-real-science-has-a-different-answer",
+      "paranoia-why-do-we-feel-watched",
+      "sleepwalking-neuroscience-nrem-partial-awakening"
+    ],
+    "faq": [
+      {
+        "question": "What is the evil eye?",
+        "answer": "A family of beliefs linking misfortune to another person’s gaze, envy or admiration, with varied protective practices."
+      },
+      {
+        "question": "Is the blue eye bead the harmful eye?",
+        "answer": "It is generally used as protection against the feared evil eye, though contemporary meanings vary."
+      },
+      {
+        "question": "Has science proved the evil eye causes illness?",
+        "answer": "There is no established scientific demonstration of a supernatural harmful gaze. Research on expectation and symptoms addresses different mechanisms."
+      },
+      {
+        "question": "Does nocebo mean symptoms are fake?",
+        "answer": "No. Expectations can influence genuine symptom experiences; that does not identify the cause of every individual symptom."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "720",
+    "slug": "sleepwalking-neuroscience-nrem-partial-awakening",
+    "title": "Sleepwalking: How Humans Can Move Without Being Fully Awake",
+    "seoTitle": "Sleepwalking: Brain Science, Causes and Safety Explained",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How sleepwalking emerges from non-REM sleep, what neuroscience shows, common triggers, prevalence estimates and practical safety guidance.",
+    "excerpt": "How sleepwalking emerges from non-REM sleep, what neuroscience shows, common triggers, prevalence estimates and practical safety guidance.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/sleepwalking-neuroscience-nrem-partial-awakening.jpg",
+    "coverAlt": "AI-assisted illustration of a person walking through a dim home during an imagined sleepwalking episode",
+    "headlineHighlights": {
+      "red": "Sleepwalking",
+      "gold": "Fully Awake"
+    },
+    "tags": [
+      "Sleepwalking",
+      "Science"
+    ],
+    "content": [
+      "Sleepwalking, or somnambulism, is a disorder of arousal in which a person can get up and perform actions while not fully awake. It usually emerges from deep non-REM sleep, often early in the night. Movement and limited interaction can occur without normal awareness or later recall. The phenomenon reveals that sleep and wakefulness are not always an all-or-nothing switch across the whole brain. [NHS: sleepwalking and safety, reviewed April 2025](https://www.nhs.uk/conditions/sleepwalking/) [American Academy of Sleep Medicine: sleepwalking](https://sleepeducation.org/sleep-disorders/sleepwalking/)",
+      "## What happens during an episode",
+      "An episode may begin with sitting up, looking around or getting out of bed. A person may walk, dress or carry out familiar routines while responding poorly to someone nearby. Eyes are often open, with a blank or confused appearance. The cinematic image of closed eyes and arms held straight ahead is not a diagnostic requirement. The supplied editorial illustration uses an artistic pose and should not be read as a clinical checklist. [NHS: sleepwalking and safety, reviewed April 2025](https://www.nhs.uk/conditions/sleepwalking/)",
+      "Many episodes last only a few minutes, and the person may return to bed without assistance. Others involve more complex or hazardous behavior, including leaving the home. Memory afterward is commonly absent or incomplete, although experiences vary. The ability to navigate a familiar corridor does not mean that judgment, danger awareness or the capacity to make decisions is functioning as it would during ordinary waking life. [NHS: sleepwalking and safety, reviewed April 2025](https://www.nhs.uk/conditions/sleepwalking/) [American Academy of Sleep Medicine: sleepwalking](https://sleepeducation.org/sleep-disorders/sleepwalking/)",
+      "[[SIGNALS43_720]]",
+      "## Deep sleep and a partial awakening",
+      "Normal sleep cycles through non-REM and REM stages. Non-REM stage N3 is deep, slow-wave sleep and is more prominent in the earlier part of a typical night. REM sleep has different brain and muscle patterns. Sleepwalking belongs to the non-REM disorders of arousal, alongside related phenomena such as confusional arousals and sleep terrors. It should not simply be described as someone acting out a REM dream. [NINDS: Understanding Sleep](https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf)",
+      "### A brain with mixed local states",
+      "Electrophysiological research supports a model in which wake-like activity and deep-sleep activity can coexist in different networks. A 2009 intracerebral study provided evidence of dissociated arousal during a non-REM parasomnia; later EEG connectivity work found changes before sleepwalking episodes consistent with a mixture of arousal and deep sleep. These are specific research observations, not proof that every episode follows an identical sequence or that the whole mechanism is solved. [Terzaghi and colleagues: dissociated arousal states, Sleep, 2009](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf) [EEG Functional Connectivity Prior to Sleepwalking, 2017](https://pubmed.ncbi.nlm.nih.gov/28204773/)",
+      "Intracerebral recordings are especially informative because they measure activity locally, but they are invasive and generally available only in unusual clinical circumstances. The 2009 report concerned a patient undergoing evaluation for epilepsy. Its value lies in showing a possible physiological dissociation, not in estimating how common sleepwalking is in the population. Clinical observations, EEG experiments and population surveys answer different questions and should not be treated as interchangeable evidence. [Terzaghi and colleagues: dissociated arousal states, Sleep, 2009](https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf)",
+      "## Who sleepwalks, and what can trigger it?",
+      "A 2016 systematic review of 51 studies, involving more than 100,000 people, estimated lifetime prevalence at 6.9%. For episodes within the previous year, the pooled estimate was 5.0% in children and 1.5% in adults. These are research estimates with uncertainty and differences in measurement, not a new 2026 census or the proportion who have dangerous episodes. Lifetime occurrence and current frequency are also different measures. [Stallman and Kohler: prevalence systematic review, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/)",
+      "Family history increases the likelihood, and sleepwalking is more common in children. Sleep deprivation, stress, fever, alcohol and certain medicines can be associated with episodes. Sleep apnea or other conditions that fragment sleep can also contribute to arousals. These are risk factors and possible triggers, not a formula that predicts an episode in every person. A clinician can review the pattern and possible contributors rather than assuming one universal cause. [NHS: sleepwalking and safety, reviewed April 2025](https://www.nhs.uk/conditions/sleepwalking/) [American Academy of Sleep Medicine: sleepwalking](https://sleepeducation.org/sleep-disorders/sleepwalking/)",
+      "## Helping safely during an episode",
+      "The NHS advises gently guiding a sleepwalking person back to bed. If waking is necessary, do it gently: abrupt awakening can cause confusion, fear or agitation. The claim that waking a sleepwalker is inherently fatal is a myth, but startling or struggling with someone can create avoidable danger. The priority is preventing injury and moving calmly, not forcing a conversation with a person who cannot respond normally. [NHS: sleepwalking and safety, reviewed April 2025](https://www.nhs.uk/conditions/sleepwalking/)",
+      "Practical prevention includes clearing trip hazards, securing sharp objects and considering door alarms if leaving the home is a risk. Children who sleepwalk should not use a top bunk. Doors and windows need a safety plan that also preserves emergency escape. A regular sleep routine and a sleep diary can help identify patterns. Do not stop a prescribed medicine independently; discuss suspected medication effects with a healthcare professional. [NHS: sleepwalking and safety, reviewed April 2025](https://www.nhs.uk/conditions/sleepwalking/) [Mayo Clinic: symptoms, risk factors and when to seek care](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506)",
+      "## When assessment matters",
+      "Professional assessment matters when episodes cause injury, threaten safety, repeatedly disrupt sleep or accompany marked daytime sleepiness or breathing pauses. New adult-onset behavior also deserves attention. Diagnosis begins with history, witness accounts and review of other conditions and medicines. A sleep study may be useful in selected cases, especially when events are atypical or another disorder is suspected. Not everyone needs overnight testing or medication. [Mayo Clinic: symptoms, risk factors and when to seek care](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Mayo Clinic: sleepwalking diagnosis and treatment](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)",
+      "Management is tailored to the person and may focus on adequate sleep, environmental safety and treatment of a contributing condition. Specialist approaches can include behavioral strategies, with medication reserved for selected circumstances after assessment. Sleepwalking is neither a supernatural loss of control nor proof of mental illness. It is a sleep-related phenomenon whose risks can often be reduced by understanding when it occurs and protecting the person while seeking appropriate care. [Mayo Clinic: symptoms, risk factors and when to seek care](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Mayo Clinic: sleepwalking diagnosis and treatment](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)"
+    ],
+    "references": [
+      {
+        "name": "NHS: sleepwalking and safety, reviewed April 2025",
+        "url": "https://www.nhs.uk/conditions/sleepwalking/"
+      },
+      {
+        "name": "American Academy of Sleep Medicine: sleepwalking",
+        "url": "https://sleepeducation.org/sleep-disorders/sleepwalking/"
+      },
+      {
+        "name": "NINDS: Understanding Sleep",
+        "url": "https://www.ninds.nih.gov/sites/default/files/2025-05/understanding-sleep.pdf"
+      },
+      {
+        "name": "Terzaghi and colleagues: dissociated arousal states, Sleep, 2009",
+        "url": "https://academic.oup.com/sleep/article-pdf/32/3/409/13664484/sleep-32-3-409.pdf"
+      },
+      {
+        "name": "EEG Functional Connectivity Prior to Sleepwalking, 2017",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28204773/"
+      },
+      {
+        "name": "Stallman and Kohler: prevalence systematic review, 2016",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/"
+      },
+      {
+        "name": "Mayo Clinic: symptoms, risk factors and when to seek care",
+        "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506"
+      },
+      {
+        "name": "Mayo Clinic: sleepwalking diagnosis and treatment",
+        "url": "https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511"
+      }
+    ],
+    "relatedSlugs": [
+      "sleep-paralysis-when-you-wake-up-but-cannot-move",
+      "endless-scrolling-phone-attention-sleep-science",
+      "evil-eye-beliefs-culture-modern-psychology"
+    ],
+    "faq": [
+      {
+        "question": "Is sleepwalking the same as acting out a REM dream?",
+        "answer": "No. It is usually a non-REM disorder of arousal; REM sleep behavior disorder is a different condition requiring appropriate assessment."
+      },
+      {
+        "question": "Can you wake a sleepwalker?",
+        "answer": "If necessary, wake them gently. Sudden awakening can cause confusion or agitation; calmly guiding them to bed is often helpful."
+      },
+      {
+        "question": "Are the eyes always closed?",
+        "answer": "No. Eyes are often open. Closed eyes and outstretched arms are not required features."
+      },
+      {
+        "question": "When should someone seek medical assessment?",
+        "answer": "When episodes threaten safety, cause injury, repeatedly disrupt sleep, begin in adulthood or accompany daytime sleepiness or breathing pauses."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
     "id": "711",
     "slug": "emir-abdelkader-algerian-resistance-humanitarian-legacy",
     "title": "Emir Abdelkader: The Algerian Leader Who Became a Symbol of Humanity",

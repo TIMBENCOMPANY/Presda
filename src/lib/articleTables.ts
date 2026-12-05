@@ -8,6 +8,186 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[SIGNALS43_716]]": {
+    "caption": "Muse Charm: verified launch facts",
+    "headers": [
+      "Item",
+      "Meta’s announcement"
+    ],
+    "rows": [
+      [
+        "Announcement",
+        "December 3, 2026; US launch"
+      ],
+      [
+        "Hardware price",
+        "US$299"
+      ],
+      [
+        "Eligibility",
+        "Ages 18+; United States"
+      ],
+      [
+        "Display",
+        "2-inch OLED"
+      ],
+      [
+        "Connectivity",
+        "5G, Wi-Fi and Bluetooth"
+      ],
+      [
+        "Wireless service",
+        "12 months included; paid plan afterward"
+      ],
+      [
+        "Battery",
+        "Up to 24 hours, dependent on use and conditions"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[SIGNALS43_717]]": {
+    "caption": "Reading the December 4–5 selloff",
+    "headers": [
+      "Observation or concept",
+      "Meaning and limits"
+    ],
+    "rows": [
+      [
+        "Bitcoin snapshot",
+        "About $48,260, down 8.1%, AP Friday afternoon report"
+      ],
+      [
+        "Reported market-value loss",
+        "More than $200 billion in a day, Axios December 5 report"
+      ],
+      [
+        "Market capitalization",
+        "Price multiplied by circulating supply; aggregates depend on coverage"
+      ],
+      [
+        "Realized loss",
+        "A sale below the relevant acquisition cost"
+      ],
+      [
+        "Liquidation",
+        "Closure of a leveraged position under collateral rules"
+      ],
+      [
+        "Official security assessment",
+        "December 2 statement did not identify an immediate widespread threat"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[SIGNALS43_718]]": {
+    "caption": "Oil market facts, with dates and definitions",
+    "headers": [
+      "Measure",
+      "Observation"
+    ],
+    "rows": [
+      [
+        "WTI, January 2027 futures",
+        "December 4 close: US$83.15/barrel; down $1.21 (1.43%) daily"
+      ],
+      [
+        "Brent, February 2027 futures",
+        "December 4 close: US$91.63/barrel; down $1.31 (1.41%) daily"
+      ],
+      [
+        "US commercial crude stocks",
+        "422.2 million barrels; up 3.3 million in week ending November 27"
+      ],
+      [
+        "Inventory coverage",
+        "Excludes the Strategic Petroleum Reserve"
+      ],
+      [
+        "US November payrolls",
+        "Preliminary change: -6,000; essentially unchanged, BLS"
+      ],
+      [
+        "Interpretation",
+        "Daily moves, weekly changes and contract rollovers are different comparisons"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[SIGNALS43_719]]": {
+    "caption": "Belief, history and evidence: different questions",
+    "headers": [
+      "Question",
+      "What the evidence can establish"
+    ],
+    "rows": [
+      [
+        "Did people use protective amulets?",
+        "Museum objects document their manufacture and use"
+      ],
+      [
+        "Do religious texts discuss envy or the evil eye?",
+        "Yes; interpretation belongs to specific religious traditions"
+      ],
+      [
+        "Can expectations affect symptoms?",
+        "Experimental nocebo research supports effects in studied contexts"
+      ],
+      [
+        "Does that prove a supernatural harmful gaze?",
+        "No; these are different claims requiring different evidence"
+      ],
+      [
+        "Does a blue bead reveal one uniform belief?",
+        "No; meaning varies with person, place and use"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[SIGNALS43_720]]": {
+    "caption": "Sleepwalking: key distinctions",
+    "headers": [
+      "Feature",
+      "Evidence-based explanation"
+    ],
+    "rows": [
+      [
+        "Typical sleep stage",
+        "Deep non-REM sleep, often N3 early in the night"
+      ],
+      [
+        "Awareness",
+        "Incomplete arousal; responses and later recall can be impaired"
+      ],
+      [
+        "2016 prevalence review",
+        "Lifetime 6.9%; past-year 5.0% in children and 1.5% in adults"
+      ],
+      [
+        "Possible contributors",
+        "Family history, sleep loss, stress, fever, alcohol, medicines and fragmented sleep"
+      ],
+      [
+        "Immediate response",
+        "Calm guidance toward bed; gentle awakening if needed"
+      ],
+      [
+        "Assessment",
+        "Important for injury risk, disruptive episodes or signs of another sleep disorder"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[HERITAGE42_711]]": {
     "caption": "Key dates in Abdelkader’s life",
     "headers": [
