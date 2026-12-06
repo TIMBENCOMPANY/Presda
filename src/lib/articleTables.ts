@@ -8,6 +8,94 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[SUMMIT45_723]]": {
+    "caption": "Finland’s independence: selected milestones",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1809",
+        "Finland becomes an autonomous grand duchy in the Russian Empire"
+      ],
+      [
+        "1906",
+        "Parliamentary reform and universal suffrage"
+      ],
+      [
+        "December 6, 1917",
+        "Parliament approves the declaration of independence"
+      ],
+      [
+        "December 31, 1917",
+        "Russia’s Bolshevik government recognises independence"
+      ],
+      [
+        "1918",
+        "Civil war"
+      ],
+      [
+        "1919",
+        "Republican constitution and first president"
+      ],
+      [
+        "1939-1944",
+        "Winter War and Continuation War"
+      ],
+      [
+        "January 1, 1995",
+        "EU membership begins"
+      ],
+      [
+        "April 4, 2023",
+        "Finland joins NATO"
+      ],
+      [
+        "December 6, 2026",
+        "109th independence anniversary"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[SUMMIT45_724]]": {
+    "caption": "The Riyadh visit and final main event",
+    "headers": [
+      "Item",
+      "Verified detail"
+    ],
+    "rows": [
+      [
+        "Date",
+        "December 5, 2026"
+      ],
+      [
+        "City and venue",
+        "Riyadh, The Venue, Saudi Arabia"
+      ],
+      [
+        "Public appearance",
+        "Cristiano Ronaldo and Cristiano Jr. cageside"
+      ],
+      [
+        "Final headliner",
+        "Israel Adesanya vs Roman Kopylov"
+      ],
+      [
+        "Winner",
+        "Roman Kopylov, unanimous decision"
+      ],
+      [
+        "Judges’ scores",
+        "48-47, 49-46, 48-47"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[SPOTLIGHT44_722]]": {
     "caption": "The Paris appearance: verified facts",
     "headers": [

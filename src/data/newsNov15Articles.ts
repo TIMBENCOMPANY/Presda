@@ -1,6 +1,234 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "723",
+    "slug": "finland-independence-day-2026-109-years",
+    "title": "Finland Celebrates 109 Years of Independence: From Russian Rule to a Modern Nation",
+    "seoTitle": "Finland’s Independence Day 2026: 109 Years of Freedom",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Finland marks 109 years of independence on December 6, 2026. Explore the 1917 declaration, its historical journey, national traditions and today’s programme.",
+    "excerpt": "Finland marks 109 years of independence on December 6, 2026. Explore the 1917 declaration, its historical journey, national traditions and today’s programme.",
+    "category": "World",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/finland-independence-day-2026-109-years.jpg",
+    "coverAlt": "AI-assisted illustration of a woman with Finland’s flag outside Helsinki Cathedral in winter",
+    "headlineHighlights": {
+      "red": "Finland",
+      "gold": "109 Years of Independence"
+    },
+    "tags": [
+      "Finland",
+      "Independence Day",
+      "1917",
+      "2026"
+    ],
+    "content": [
+      "Finland marks 109 years of independence on December 6, 2026. The anniversary commemorates Parliament’s approval of the declaration of independence on December 6, 1917, during the upheaval that dismantled the Russian Empire. It celebrates a sovereign state whose history includes democratic reform, civil conflict, wartime survival and a changing place in Europe. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/) [Finnish Government: the 1917 road to independence, historical centenary background](https://valtioneuvosto.fi/en/-/finland-s-centenary-is-filled-with-joy-and-dignity)",
+      "## Finland’s journey: key dates",
+      "The anniversary calculation is straightforward: 2026 minus 1917 equals 109 completed years. The declaration, international recognition and the later establishment of a republican constitution were separate milestones. Reading them together explains how a decision taken in a revolutionary year became the foundation of a durable state. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/) [Finnish Government: the 1917 road to independence, historical centenary background](https://valtioneuvosto.fi/en/-/finland-s-centenary-is-filled-with-joy-and-dignity) [European Union: Finland, membership and political system](https://european-union.europa.eu/principles-countries-history/eu-countries/finland_en) [NATO: Finland joins as the 31st Ally, April 4, 2023](https://www.nato.int/en/news-and-events/articles/news/2023/04/04/finland-joins-nato-as-31st-ally)",
+      "[[SUMMIT45_723]]",
+      "## From Swedish rule to an autonomous grand duchy",
+      "Before 1809, the territory that became Finland belonged to the Swedish realm. Russia’s victory in the war of 1808-1809 transferred it into the Russian Empire as an autonomous grand duchy. The emperor also held the title of Grand Duke of Finland. Finnish institutions operated within imperial sovereignty, so autonomy should not be confused with the independence proclaimed more than a century later. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/)",
+      "Helsinki became the capital in 1812. During the nineteenth century, administration, education and a growing Finnish-language cultural movement gave the country stronger institutions and a more distinct public identity. The process was not a simple confrontation between two unchanging peoples. Periods of imperial accommodation were followed by efforts at Russification, particularly from 1899, which provoked resistance to restrictions on Finland’s position. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/)",
+      "### Democracy began developing before independence",
+      "The parliamentary reform of 1906 replaced the old four-estate Diet with a single-chamber Parliament and introduced universal suffrage. Finnish women gained parliamentary voting rights while the country was still a grand duchy. Independence therefore inherited an existing political society. The task in 1917 was to determine where supreme authority belonged after the collapse of imperial rule. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/)",
+      "## What happened on December 6, 1917?",
+      "Russia’s revolutions created both an opening and a constitutional crisis. Finland’s Parliament assumed supreme authority on November 15, 1917. The Senate led by Pehr Evind Svinhufvud presented its declaration on December 4, and Parliament approved it on December 6. The national anniversary follows that parliamentary decision. Russia’s Bolshevik government recognised Finnish independence on December 31, a separate diplomatic step that helped secure external acceptance. [Finnish Government: the 1917 road to independence, historical centenary background](https://valtioneuvosto.fi/en/-/finland-s-centenary-is-filled-with-joy-and-dignity)",
+      "## Civil war, republic and the struggle to remain sovereign",
+      "Independence did not immediately bring national unity. Civil war between the Reds and the Whites broke out in January 1918 and ended with a White victory in May. Political violence and the suffering associated with the conflict left lasting divisions. Finland adopted a republican constitution in 1919, and Kaarlo Juho Ståhlberg became its first president. Building a common political life after the conflict was part of state-building, not an automatic consequence of the declaration. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/)",
+      "The Soviet Union attacked Finland on November 30, 1939, beginning the Winter War. The peace of March 1940 preserved Finnish independence but required territorial concessions. In the Continuation War of 1941-1944, Finland fought the Soviet Union alongside Germany as a cobelligerent. The 1944 armistice brought further losses and obligations. A balanced account remembers both the defence of sovereignty and the difficult choices and human costs of wartime policy. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/)",
+      "## A modern nation making new European choices",
+      "After the war, Finland maintained independence while managing a constrained relationship with the Soviet Union. Neutrality became central to its Cold War diplomacy. Later choices placed it in different international structures: European Union membership began on January 1, 1995, and NATO membership on April 4, 2023. These dates mark changing policies, not a single unbroken foreign-policy tradition. Today’s parliamentary republic combines elected national institutions with commitments made through those organisations. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/) [European Union: Finland, membership and political system](https://european-union.europa.eu/principles-countries-history/eu-countries/finland_en) [NATO: Finland joins as the 31st Ally, April 4, 2023](https://www.nato.int/en/news-and-events/articles/news/2023/04/04/finland-joins-nato-as-31st-ally)",
+      "Modern Finland is also a society whose identity cannot be reduced to one language or one historical experience. Finnish and Swedish are its official EU languages, and its political system includes an autonomous Åland. The anniversary celebrates a shared state while leaving room to examine how different communities have experienced it. Those arrangements give sovereignty a practical form: institutions shared by people with different languages and regional histories. [European Union: Finland, membership and political system](https://european-union.europa.eu/principles-countries-history/eu-countries/finland_en)",
+      "## How Finland marks Independence Day in 2026",
+      "The holiday combines remembrance with sociability. Flags, cemetery visits, church services and student torchlight processions sit alongside meals and gatherings at home. Two candles in a window at six in the evening are a familiar custom, rather than a requirement. Helsinki’s published 2026 programme lists an ecumenical service at the cathedral and a student procession from Hietaniemi Cemetery towards Senate Square. These are scheduled activities, not a claim that every resident observes the day in the same way. [MyHelsinki: Independence Day programme, December 6, 2026](https://www.myhelsinki.fi/events/finlands-independence-day/) [thisisFINLAND: Independence Day customs](https://finland.fi/life-society/finns-celebrate-freedom-every-december/)",
+      "### The Presidential Palace and celebrations beyond Helsinki",
+      "The President’s Independence Day reception, often called Linnan juhlat, gives the evening a national focal point. The official 2026 programme announces music and dancing at the Presidential Palace; its guest guidance explains that invitations recognise people from different fields of society. Municipal celebrations also matter. Oulu’s published programme includes a civic gathering at Madetoja Hall, flag-raising and blue-and-white illumination. These official schedules describe plans for December 6 and should not be confused with attendance reports written after the events. [Office of the President: Independence Day reception programme 2026](https://www.presidentti.fi/en/info2026/) [City of Oulu: Independence Day civic celebrations](https://www.ouka.fi/en/independence-day)",
+      "## What 109 years represent",
+      "The enduring significance of December 6 lies in the ability to make national decisions and sustain institutions through changing circumstances. Finland’s story includes ruptures, reconciliation and international cooperation as well as resistance. Its independence anniversary is therefore both a celebration and an invitation to remember how sovereignty was created, contested and maintained. For another perspective on Finnish identity in daily life, explore [PRESDA’s account of sauna culture](/articles/finland-three-million-saunas-sauna-culture/). [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/) [European Union: Finland, membership and political system](https://european-union.europa.eu/principles-countries-history/eu-countries/finland_en) [NATO: Finland joins as the 31st Ally, April 4, 2023](https://www.nato.int/en/news-and-events/articles/news/2023/04/04/finland-joins-nato-as-31st-ally)"
+    ],
+    "references": [
+      {
+        "name": "thisisFINLAND: Main outlines of Finnish history",
+        "url": "https://finland.fi/life-society/main-outlines-of-finnish-history/"
+      },
+      {
+        "name": "Finnish Government: the 1917 road to independence, historical centenary background",
+        "url": "https://valtioneuvosto.fi/en/-/finland-s-centenary-is-filled-with-joy-and-dignity"
+      },
+      {
+        "name": "MyHelsinki: Independence Day programme, December 6, 2026",
+        "url": "https://www.myhelsinki.fi/events/finlands-independence-day/"
+      },
+      {
+        "name": "thisisFINLAND: Independence Day customs",
+        "url": "https://finland.fi/life-society/finns-celebrate-freedom-every-december/"
+      },
+      {
+        "name": "Office of the President: Independence Day reception programme 2026",
+        "url": "https://www.presidentti.fi/en/info2026/"
+      },
+      {
+        "name": "European Union: Finland, membership and political system",
+        "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/finland_en"
+      },
+      {
+        "name": "NATO: Finland joins as the 31st Ally, April 4, 2023",
+        "url": "https://www.nato.int/en/news-and-events/articles/news/2023/04/04/finland-joins-nato-as-31st-ally"
+      },
+      {
+        "name": "City of Oulu: Independence Day civic celebrations",
+        "url": "https://www.ouka.fi/en/independence-day"
+      }
+    ],
+    "relatedSlugs": [
+      "finland-three-million-saunas-sauna-culture",
+      "morocco-independence-day-71-years-1955-2026"
+    ],
+    "faq": [
+      {
+        "question": "When did Finland become independent?",
+        "answer": "Its Parliament approved the declaration of independence on December 6, 1917. The Senate had presented it on December 4."
+      },
+      {
+        "question": "Why is the 2026 anniversary the 109th?",
+        "answer": "December 6, 2026 falls exactly 109 years after December 6, 1917."
+      },
+      {
+        "question": "Was Finland part of Russia before independence?",
+        "answer": "From 1809 to 1917 it was an autonomous grand duchy within the Russian Empire; earlier it belonged to the Swedish realm."
+      },
+      {
+        "question": "How is Independence Day celebrated?",
+        "answer": "Customs include flag-flying, remembrance, student torchlight processions, candles in windows and the President’s reception. Participation varies."
+      },
+      {
+        "question": "What is Linnan juhlat?",
+        "answer": "It is the President’s Independence Day reception at the Presidential Palace. The official programme and guest guidance describe the 2026 reception."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
+    "id": "724",
+    "slug": "cristiano-ronaldo-son-ufc-fight-night-riyadh-2026",
+    "title": "Cristiano Ronaldo and His Son Steal the Spotlight at UFC Fight Night in Riyadh",
+    "seoTitle": "Cristiano Ronaldo and Son at UFC Fight Night in Riyadh",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Ronaldo and Cristiano Jr. attended UFC in Riyadh on December 5, 2026. Explore their public appearance, verified fight results and his combat-sports interest.",
+    "excerpt": "Ronaldo and Cristiano Jr. attended UFC in Riyadh on December 5, 2026. Explore their public appearance, verified fight results and his combat-sports interest.",
+    "category": "Paparazzi",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/cristiano-ronaldo-son-ufc-fight-night-riyadh-2026.jpg",
+    "coverAlt": "AI-assisted editorial illustration of Cristiano Ronaldo and Cristiano Jr. seated cageside at UFC",
+    "headlineHighlights": {
+      "red": "Cristiano Ronaldo",
+      "gold": "Riyadh"
+    },
+    "tags": [
+      "Cristiano Ronaldo",
+      "Cristiano Jr.",
+      "UFC",
+      "Riyadh"
+    ],
+    "content": [
+      "Cristiano Ronaldo and his son Cristiano Jr. brought a familiar football presence to cageside at UFC Fight Night in Riyadh on December 5, 2026. Their appearance attracted attention beyond the bouts themselves: the UFC’s official account highlighted Ronaldo, while Turki Alalshikh shared his attendance publicly. The father-and-son outing placed one of football’s most recognisable figures in the audience for a major mixed martial arts card. [UFC: official post highlighting Ronaldo’s attendance, December 5, 2026](https://x.com/ufc/status/2129299890614468686) [Turki Alalshikh: Ronaldo at UFC during Riyadh Season, December 5, 2026](https://x.com/Turki_alalshikh/status/2129294890202968471) [Mara Kessler, Knockout Daily: Ronaldo and Cristiano Jr. cageside, December 5, 2026](https://www.knockoutdaily.com/news/cristiano-ronaldo-brings-his-son-cageside-and-the-ufc-couldnt-resist-the-siuuu)",
+      "## The Riyadh appearance: key facts",
+      "The event took place on Saturday, December 5 at The Venue in Riyadh, Saudi Arabia. UFC’s final record identifies the main event as Israel Adesanya against Roman Kopylov. Those details establish which night the pair attended. The public posts and contemporaneous report support their presence together, while the official sporting record establishes the fights and results. [UFC: final official scorecards, Adesanya vs Kopylov](https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov) [UFC: final event listing, December 5, 2026, Riyadh](https://www.ufc.com/event/ufc-fight-night-december-05-2026)",
+      "[[SUMMIT45_724]]",
+      "## A football star in the front row",
+      "Ronaldo was watching as a spectator, with Cristiano Jr. beside him. The UFC acknowledged the visit with a reference to his familiar goal celebration, bringing football’s visual language into a fight-night broadcast conversation. For the Al-Nassr player, a public appearance in Riyadh also connects his club environment with the city’s wider sporting calendar. What made the scene distinctive was the shared family outing as much as the famous name at cageside. [UFC: official post highlighting Ronaldo’s attendance, December 5, 2026](https://x.com/ufc/status/2129299890614468686) [Turki Alalshikh: Ronaldo at UFC during Riyadh Season, December 5, 2026](https://x.com/Turki_alalshikh/status/2129294890202968471) [Mara Kessler, Knockout Daily: Ronaldo and Cristiano Jr. cageside, December 5, 2026](https://www.knockoutdaily.com/news/cristiano-ronaldo-brings-his-son-cageside-and-the-ufc-couldnt-resist-the-siuuu)",
+      "The images and public posts document an appearance together. They do not supply a transcript of private conversation or establish which individual bouts the two watched in full. The appeal of the moment does not require invented dialogue or a claim about their reactions. A recognisable father and son attending another sport is a complete public-interest story in its own right. [Mara Kessler, Knockout Daily: Ronaldo and Cristiano Jr. cageside, December 5, 2026](https://www.knockoutdaily.com/news/cristiano-ronaldo-brings-his-son-cageside-and-the-ufc-couldnt-resist-the-siuuu)",
+      "## The confirmed Riyadh fight card",
+      "Earlier UFC publicity announced Adesanya against Shara Magomedov. The final official scorecards instead record Kopylov as Adesanya’s opponent and describe him as a short-notice replacement. That distinction matters when identifying this event: promotional material published before a card changes cannot substitute for the completed results. The event date remained December 5, 2026. [UFC: final official scorecards, Adesanya vs Kopylov](https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov) [UFC: final event listing, December 5, 2026, Riyadh](https://www.ufc.com/event/ufc-fight-night-december-05-2026) [UFC: original Saudi Arabia announcement before the main-event change](https://www.ufc.com/news/ufc-returns-to-saudi-arabia-middleweight-showdown-between-israel-adesanya-shara-magomedov)",
+      "The Saudi Press Agency had placed the UFC night within Riyadh Season’s three-night combat-sports programme running from December 3 to 5. Its December 2 preview is useful for the wider calendar, while UFC’s final records settle the completed card. Together, the sources place Ronaldo’s visit within a busy local sports weekend without treating an early preview as a final results sheet. [Saudi Press Agency: Riyadh Season’s combat-sports weekend, December 2, 2026](https://spa.gov.sa/en/N2741805)",
+      "### Three sporting highlights from the official results",
+      "In the main event, Roman Kopylov defeated former middleweight champion Israel Adesanya by unanimous decision. UFC lists the three scorecards as 48-47, 49-46 and 48-47. All three judges therefore gave Kopylov the overall contest, although their round-by-round assessments were not identical. The headline bout ended on the judges’ cards rather than by a stoppage. [UFC: final official scorecards, Adesanya vs Kopylov](https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov)",
+      "Elsewhere on the main card, Ian Machado Garry defeated Yaroslav Amosov by technical knockout at 3:48 of the fourth round. Mairon Santos knocked out Akbar Abdullaev with a right head kick at 0:44 of round two. These results show the variety of endings within one MMA programme: a judges’ decision, a technical knockout and a knockout are distinct recorded outcomes. [UFC: final official scorecards, Adesanya vs Kopylov](https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov)",
+      "## Ronaldo’s interest in boxing and MMA predates this visit",
+      "Ronaldo’s interest in combat sports has a documented history beyond a single appearance. In DAZN’s Parallel Worlds conversation with boxer Gennady Golovkin, released in 2020, he discussed his appreciation for boxing and UFC. Contemporary reporting by Portugal’s Record described his distinction between playing football as his passion and enjoying combat sports as a viewer. That earlier conversation gives context to the Riyadh outing without requiring a new quotation from the seats. [DAZN ES: Cristiano Ronaldo and Gennady Golovkin, Parallel Worlds, 2020](https://www.youtube.com/watch?v=UKKUoKZMlr8) [Record: Ronaldo on watching boxing and UFC, December 15, 2020](https://www.record.pt/o-diario-de-cr7/detalhe/cristiano-ronaldo-na-tv-prefiro-ver-um-combate-de-boxe-ou-de-ufc-a-um-jogo-de-futebol)",
+      "A top-level athlete can recognise another sport’s demands while experiencing it primarily as a fan. Boxing and mixed martial arts have different competitive rules, but both put preparation, timing and composure in view. The Golovkin discussion is a record of Ronaldo engaging publicly with that sporting world. The 2026 images add a more everyday dimension: sharing a live event with his son. [DAZN ES: Cristiano Ronaldo and Gennady Golovkin, Parallel Worlds, 2020](https://www.youtube.com/watch?v=UKKUoKZMlr8) [Record: Ronaldo on watching boxing and UFC, December 15, 2020](https://www.record.pt/o-diario-de-cr7/detalhe/cristiano-ronaldo-na-tv-prefiro-ver-um-combate-de-boxe-ou-de-ufc-a-um-jogo-de-futebol)",
+      "## A public family moment across two sporting worlds",
+      "The lasting image from Ronaldo’s visit is the pairing at cageside. The UFC’s acknowledgement and the organiser’s post explain why it travelled beyond the MMA audience, while the final scorecards keep the competition itself in focus. His appearance with Cristiano Jr. belongs to the public life of a footballer whose audience follows him well beyond a pitch. It adds a family scene to a night whose sporting achievements belonged to the fighters. [UFC: official post highlighting Ronaldo’s attendance, December 5, 2026](https://x.com/ufc/status/2129299890614468686) [Turki Alalshikh: Ronaldo at UFC during Riyadh Season, December 5, 2026](https://x.com/Turki_alalshikh/status/2129294890202968471) [Mara Kessler, Knockout Daily: Ronaldo and Cristiano Jr. cageside, December 5, 2026](https://www.knockoutdaily.com/news/cristiano-ronaldo-brings-his-son-cageside-and-the-ufc-couldnt-resist-the-siuuu)",
+      "For more on Ronaldo’s wider public story, read about [Sporting CP’s tribute to its club legends](/articles/sporting-cp-1906-tifo-cristiano-ronaldo-club-legends/) and [the Pestana CR7 hotel project in Paris](/articles/cristiano-ronaldo-pestana-cr7-hotels-paris-project/)."
+    ],
+    "references": [
+      {
+        "name": "UFC: official post highlighting Ronaldo’s attendance, December 5, 2026",
+        "url": "https://x.com/ufc/status/2129299890614468686"
+      },
+      {
+        "name": "Turki Alalshikh: Ronaldo at UFC during Riyadh Season, December 5, 2026",
+        "url": "https://x.com/Turki_alalshikh/status/2129294890202968471"
+      },
+      {
+        "name": "Mara Kessler, Knockout Daily: Ronaldo and Cristiano Jr. cageside, December 5, 2026",
+        "url": "https://www.knockoutdaily.com/news/cristiano-ronaldo-brings-his-son-cageside-and-the-ufc-couldnt-resist-the-siuuu"
+      },
+      {
+        "name": "UFC: final official scorecards, Adesanya vs Kopylov",
+        "url": "https://www.ufc.com/news/ufc-saudi-arabia-official-scorecards-adesanya-vs-kopylov"
+      },
+      {
+        "name": "UFC: final event listing, December 5, 2026, Riyadh",
+        "url": "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
+      },
+      {
+        "name": "DAZN ES: Cristiano Ronaldo and Gennady Golovkin, Parallel Worlds, 2020",
+        "url": "https://www.youtube.com/watch?v=UKKUoKZMlr8"
+      },
+      {
+        "name": "Record: Ronaldo on watching boxing and UFC, December 15, 2020",
+        "url": "https://www.record.pt/o-diario-de-cr7/detalhe/cristiano-ronaldo-na-tv-prefiro-ver-um-combate-de-boxe-ou-de-ufc-a-um-jogo-de-futebol"
+      },
+      {
+        "name": "Saudi Press Agency: Riyadh Season’s combat-sports weekend, December 2, 2026",
+        "url": "https://spa.gov.sa/en/N2741805"
+      },
+      {
+        "name": "UFC: original Saudi Arabia announcement before the main-event change",
+        "url": "https://www.ufc.com/news/ufc-returns-to-saudi-arabia-middleweight-showdown-between-israel-adesanya-shara-magomedov"
+      }
+    ],
+    "relatedSlugs": [
+      "sporting-cp-1906-tifo-cristiano-ronaldo-club-legends",
+      "cristiano-ronaldo-pestana-cr7-hotels-paris-project"
+    ],
+    "faq": [
+      {
+        "question": "When did Ronaldo and his son attend UFC in Riyadh?",
+        "answer": "Their appearance was on December 5, 2026, at The Venue in Riyadh, Saudi Arabia."
+      },
+      {
+        "question": "Who was with Cristiano Ronaldo?",
+        "answer": "Contemporaneous coverage identifies the young spectator alongside him as his son Cristiano Jr."
+      },
+      {
+        "question": "Who won the main event?",
+        "answer": "Roman Kopylov defeated Israel Adesanya by unanimous decision, with scores of 48-47, 49-46 and 48-47."
+      },
+      {
+        "question": "Why do earlier previews name Shara Magomedov?",
+        "answer": "The initially announced opponent changed. UFC’s final event record and official scorecards name Roman Kopylov."
+      },
+      {
+        "question": "Has Ronaldo discussed combat sports before?",
+        "answer": "Yes. He discussed boxing and UFC with Gennady Golovkin for DAZN’s Parallel Worlds in 2020."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
     "id": "722",
     "slug": "brad-pitt-ines-de-ramon-paris-cliff-booth-premiere-2026",
     "title": "Brad Pitt and Ines de Ramon Step Out Together in Paris",
