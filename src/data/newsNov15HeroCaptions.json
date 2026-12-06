@@ -1452,10 +1452,10 @@
     "es": "Ilustración histórica asistida por IA, no una fotografía de archivo ni una reconstrucción arqueológica. Rostros, arquitectura, ropa y escenario son interpretativos."
   },
   "meta-muse-charm-299-pocket-ai-device": {
-    "en": "AI-assisted editorial illustration of an imagined AI device, not a product photograph or an accurate depiction of Muse Charm hardware.",
-    "fr": "Illustration éditoriale assistée par IA d’un appareil imaginé, pas une photographie du produit ni une représentation exacte de Muse Charm.",
-    "ar": "رسم تحريري بمساعدة الذكاء الاصطناعي لجهاز متخيّل، وليس صورة للمنتج أو تمثيلا دقيقا لجهاز Muse Charm.",
-    "es": "Ilustración editorial asistida por IA de un aparato imaginado, no una fotografía del producto ni una representación exacta de Muse Charm."
+    "en": "AI-assisted editorial product illustration supplied for PRESDA. This is not a verified official product photograph; the device and avatar are illustrative.",
+    "fr": "Illustration produit éditoriale assistée par IA fournie pour PRESDA. Ce n’est pas une photo officielle vérifiée ; appareil et avatar sont illustratifs.",
+    "ar": "رسم منتج تحريري بمساعدة الذكاء الاصطناعي مقدم لـPRESDA. ليس صورة رسمية متحققة للمنتج؛ الجهاز والشخصية توضيحيان.",
+    "es": "Ilustración editorial de producto asistida por IA suministrada para PRESDA. No es una fotografía oficial verificada; dispositivo y avatar son ilustrativos."
   },
   "crypto-market-selloff-bitcoin-security-fears-december-2026": {
     "en": "AI-assisted editorial composite. The trader, coins and chart are illustrative, not a photograph of an identified investor or a real price series.",
@@ -1480,5 +1480,17 @@
     "fr": "Illustration éditoriale assistée par IA, pas une photographie de patient. La pose est artistique ; les yeux sont souvent ouverts et les bras pas nécessairement tendus.",
     "ar": "رسم تحريري بمساعدة الذكاء الاصطناعي، وليس صورة مريض. الوضعية فنية؛ غالبا تكون العينان مفتوحتين ولا يلزم مد الذراعين.",
     "es": "Ilustración editorial asistida por IA, no una fotografía de un paciente. La pose es artística: los ojos suelen estar abiertos y no es necesario extender los brazos."
+  },
+  "yassine-bounou-caf-goalkeeper-year-2026-second-consecutive": {
+    "en": "AI-assisted editorial illustration, not a documentary photograph of the December 2, 2026 ceremony. Appearance, trophy and backdrop are interpretive.",
+    "fr": "Illustration éditoriale assistée par IA, pas une photographie documentaire de la cérémonie du 2 décembre 2026. Apparence, trophée et décor sont interprétatifs.",
+    "ar": "رسم تحريري بمساعدة الذكاء الاصطناعي، وليس صورة توثيقية لحفل 2 ديسمبر 2026. المظهر والكأس والخلفية تصورات فنية.",
+    "es": "Ilustración editorial asistida por IA, no una fotografía documental de la ceremonia del 2 de diciembre de 2026. Aspecto, trofeo y fondo son interpretativos."
+  },
+  "brad-pitt-ines-de-ramon-paris-cliff-booth-premiere-2026": {
+    "en": "AI-assisted editorial illustration of an imagined Paris outing, not a documentary photograph of the December 4, 2026 premiere or a verified private moment.",
+    "fr": "Illustration éditoriale assistée par IA d’une sortie parisienne imaginée, pas une photo documentaire de l’avant-première du 4 décembre 2026 ni d’un moment privé vérifié.",
+    "ar": "رسم تحريري بمساعدة الذكاء الاصطناعي لخروج باريسي متخيّل، وليس صورة توثيقية لعرض 4 ديسمبر 2026 أو لحظة خاصة متحققة.",
+    "es": "Ilustración editorial asistida por IA de una salida parisina imaginada, no una fotografía documental del estreno del 4 de diciembre de 2026 ni de un momento privado verificado."
   }
 }

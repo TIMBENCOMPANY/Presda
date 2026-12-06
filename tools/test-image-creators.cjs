@@ -14,7 +14,7 @@ const media = require('../src/data/phenomena2026Media.json');
 
 const articles = getPublishedArticles();
 const expectedNames = new Map([
-  ['kim-kardashian-skims-business-empire', 'PRESDA'],
+
   ['bee-colony-order-intelligence', 'PRESDA'], ['human-dna-code-that-builds-us', 'PRESDA'],
   ['human-brain-most-complex-organ', 'PRESDA'], ['bacteria-good-bad-microbes-shape-our-lives', 'PRESDA'],
   ['our-universe-big-bang-end-of-time', 'PRESDA'], ['our-solar-system-sun-eight-planets-beyond', 'PRESDA'],

@@ -1,6 +1,172 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "722",
+    "slug": "brad-pitt-ines-de-ramon-paris-cliff-booth-premiere-2026",
+    "title": "Brad Pitt and Ines de Ramon Step Out Together in Paris",
+    "seoTitle": "Brad Pitt and Ines de Ramon at the Paris Premiere",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Brad Pitt and Ines de Ramon attended the December 4, 2026 Paris premiere of The Further Mis-Adventures of Cliff Booth. Verified event and film details.",
+    "excerpt": "Brad Pitt and Ines de Ramon attended the December 4, 2026 Paris premiere of The Further Mis-Adventures of Cliff Booth. Verified event and film details.",
+    "category": "Paparazzi",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/brad-pitt-ines-de-ramon-paris-cliff-booth-premiere-2026.jpg",
+    "coverAlt": "AI-assisted editorial illustration of Brad Pitt and Ines de Ramon on a Paris street with the Eiffel Tower",
+    "headlineHighlights": {
+      "red": "Brad Pitt",
+      "gold": "Paris"
+    },
+    "tags": [
+      "Brad Pitt",
+      "Paparazzi"
+    ],
+    "content": [
+      "Brad Pitt and Ines de Ramon appeared together in Paris on December 4, 2026, attending the premiere of The Further Mis-Adventures of Cliff Booth. Reporting by Tommy McArdle, carried by AOL from PEOPLE, places the couple at the film’s promotional event, while on-site arrival footage independently corroborates the date and their joint appearance. [Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026](https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html) [Paris Videostars: on-site arrival footage, December 4, 2026](https://www.youtube.com/watch?v=PZ5__BkA5cA)",
+      "## A public appearance at Le Grand Rex",
+      "The Paris engagement took place at Le Grand Rex. The reporting describes Pitt in a dark blue ensemble with a long coat and de Ramon in a silver gown with a coat. Those are observations about a public red-carpet appearance. They do not establish private conversations, future relationship plans or the meaning of every gesture captured by photographers. [Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026](https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html) [Paris Videostars: on-site arrival footage, December 4, 2026](https://www.youtube.com/watch?v=PZ5__BkA5cA)",
+      "The significance of the evening was straightforward: Pitt was promoting a new film while de Ramon joined him at a public industry occasion. Photographs and arrival footage document a particular moment. They should be dated and placed in their event context rather than reused to suggest an unrelated recent outing. This article concerns the December 4 Paris premiere, not an unspecified sighting elsewhere in the city. [Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026](https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html) [Paris Videostars: on-site arrival footage, December 4, 2026](https://www.youtube.com/watch?v=PZ5__BkA5cA)",
+      "[[SPOTLIGHT44_722]]",
+      "## Returning to Cliff Booth",
+      "Pitt reprises Cliff Booth, the character he played in Once Upon a Time... in Hollywood. The Academy’s official record identifies him as the winner of the supporting actor Oscar at the 2020 ceremony for that performance in the 2019 film. That award belongs to the earlier production and should not be presented as a prize already won by the new movie. [Netflix Media Center: The Further Mis-Adventures of Cliff Booth](https://media.netflix.com/en/only-on-netflix/82054606) [Academy of Motion Picture Arts and Sciences: 2020 supporting actor winner](https://www.oscars.org/oscars/ceremonies/2020)",
+      "Netflix’s official media listing identifies the new production as The Further Mis-Adventures of Cliff Booth and gives November 25, 2026 for its IMAX release and December 23 for Netflix. The Paris premiere is a separate promotional event on December 4. Keeping those dates apart avoids confusing a red-carpet appearance with a film’s theatrical opening or streaming availability. Platform schedules can change after publication. [Netflix Media Center: The Further Mis-Adventures of Cliff Booth](https://media.netflix.com/en/only-on-netflix/82054606)",
+      "### What the official film information establishes",
+      "The film’s distributor provides the basis for its title and release schedule. The public-appearance reporting provides the basis for describing Pitt and de Ramon together in Paris. These sources answer different questions. A promotional listing does not document a couple’s private life, while a photograph from a premiere does not, by itself, establish worldwide release arrangements. [Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026](https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html) [Netflix Media Center: The Further Mis-Adventures of Cliff Booth](https://media.netflix.com/en/only-on-netflix/82054606)",
+      "## The limits of red-carpet reporting",
+      "There is no verified engagement or marriage announcement attached to this appearance in the sources used here. A joint outing is evidence that the two attended the event together, not confirmation of a new relationship milestone. No private dialogue, unnamed insider account or interpretation of their feelings is presented as an established fact.",
+      "## A dated moment in the film’s publicity campaign",
+      "For readers following Pitt’s screen work, the Paris appearance connects a visible public event with his return to a familiar character. The verified details are the pair’s attendance, the December 4 date and the film being promoted. The article was checked on December 6, 2026."
+    ],
+    "references": [
+      {
+        "name": "Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026",
+        "url": "https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html"
+      },
+      {
+        "name": "Paris Videostars: on-site arrival footage, December 4, 2026",
+        "url": "https://www.youtube.com/watch?v=PZ5__BkA5cA"
+      },
+      {
+        "name": "Netflix Media Center: The Further Mis-Adventures of Cliff Booth",
+        "url": "https://media.netflix.com/en/only-on-netflix/82054606"
+      },
+      {
+        "name": "Academy of Motion Picture Arts and Sciences: 2020 supporting actor winner",
+        "url": "https://www.oscars.org/oscars/ceremonies/2020"
+      }
+    ],
+    "relatedSlugs": [
+      "kim-kardashian-skims-business-empire",
+      "sylvester-stallone-rocky-life-changing-film"
+    ],
+    "faq": [
+      {
+        "question": "When did they appear together in Paris?",
+        "answer": "December 4, 2026, for the Paris premiere of The Further Mis-Adventures of Cliff Booth."
+      },
+      {
+        "question": "Where was the premiere?",
+        "answer": "At Le Grand Rex in Paris."
+      },
+      {
+        "question": "Did the outing confirm an engagement?",
+        "answer": "No verified engagement announcement is established by the sources used for this report."
+      },
+      {
+        "question": "When does Netflix list the film for streaming?",
+        "answer": "Its official listing gives December 23, 2026; the Paris premiere was a separate event."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "721",
+    "slug": "yassine-bounou-caf-goalkeeper-year-2026-second-consecutive",
+    "title": "Yassine Bounou Wins CAF Goalkeeper of the Year for a Second Consecutive Year",
+    "seoTitle": "Bounou Wins CAF Goalkeeper of the Year 2026",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Yassine Bounou retains the CAF goalkeeping award in Lagos, claiming his third career title. Ceremony date, award history and verified AFCON statistics.",
+    "excerpt": "Yassine Bounou retains the CAF goalkeeping award in Lagos, claiming his third career title. Ceremony date, award history and verified AFCON statistics.",
+    "category": "Sport",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-05",
+    "lastUpdated": "2026-12-05",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/yassine-bounou-caf-goalkeeper-year-2026-second-consecutive.jpg",
+    "coverAlt": "AI-assisted editorial illustration of Yassine Bounou holding a golden goalkeeping trophy",
+    "headlineHighlights": {
+      "red": "Yassine Bounou",
+      "gold": "Second Consecutive Year"
+    },
+    "tags": [
+      "Yassine Bounou",
+      "Sport"
+    ],
+    "content": [
+      "Yassine Bounou has retained the CAF Men’s Goalkeeper of the Year award, winning the 2026 honour at the December 2 ceremony in Lagos, Nigeria. The Morocco and Al Hilal goalkeeper now has three wins in the category, following his successes in 2023 and 2025. That makes this his second consecutive award, rather than his second career victory. [CAF: Bounou’s third Goalkeeper of the Year award, December 2, 2026](https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/) [CAF: full 2026 ceremony report and winners](https://www.cafonline.com/news/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year-at-a-star-studded-2026-caf-awards-ceremony-in-lagos/)",
+      "## A third title, and a second consecutive win",
+      "CAF’s official winner profile describes Bounou as the first goalkeeper to win the award three times. Its historical winners list records Ronwen Williams as the 2024 recipient, between Bounou’s 2023 and 2025 victories. The distinction matters: Bounou has retained the title for 2025 and 2026, but has not won three uninterrupted annual editions. The record concerns this specific CAF category, not every goalkeeper award in African football. [CAF: Bounou’s third Goalkeeper of the Year award, December 2, 2026](https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/) [CAF: historical winners and 2026 awards guide](https://www.cafonline.com/news/caf-awards-2026-all-you-need-to-know/)",
+      "## What happened at the Lagos ceremony",
+      "[[SPOTLIGHT44_721]]",
+      "The 2026 CAF Awards took place at the Professor Wole Soyinka Centre for Culture and the Creative Arts on December 2. CAF’s published winners list identifies Bounou as the men’s goalkeeping winner and Michaely Bihina as the women’s winner. Achraf Hakimi received the men’s African Player of the Year award. These are separate categories, so Bounou’s achievement should not be confused with the overall player award. [CAF: full 2026 ceremony report and winners](https://www.cafonline.com/news/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year-at-a-star-studded-2026-caf-awards-ceremony-in-lagos/)",
+      "## The performances behind the recognition",
+      "In explaining the award, CAF highlighted Bounou’s two penalty saves against Nigeria in the semi-final of the Africa Cup of Nations Morocco 2025. Despite the tournament’s name, its final took place in January 2026. CAF’s January 18 report credits him with five clean sheets in seven matches, joint-most with Senegal’s Édouard Mendy, and records two goals conceded by Morocco across the competition. [CAF: Bounou’s third Goalkeeper of the Year award, December 2, 2026](https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/) [CAF: AFCON 2025 Golden Glove and tournament statistics, January 18, 2026](https://www.cafonline.com/afcon2025/news/yassine-bounou-wins-totalenergies-caf-afcon-2025-goalkeeper-of-the-tournament/)",
+      "### Tournament honours and annual awards are different",
+      "Bounou also received that tournament’s Golden Glove. It recognizes performance within the Africa Cup of Nations, whereas the December CAF award belongs to the annual continental ceremony. The same player can receive both without the awards being interchangeable. The clean-sheet figures above describe that tournament only; they are not presented as his full 2026 club-and-country totals. [CAF: AFCON 2025 Golden Glove and tournament statistics, January 18, 2026](https://www.cafonline.com/afcon2025/news/yassine-bounou-wins-totalenergies-caf-afcon-2025-goalkeeper-of-the-tournament/)",
+      "## Recognition for Morocco and Al Hilal",
+      "CAF identifies Bounou’s club as Al Hilal and his national team as Morocco. Its winner profile emphasizes his consistency and performances in decisive situations. The award is therefore a verified individual milestone within a wider career, rather than evidence that one statistic alone determined the result. No unverified voting margin, season save percentage or private acceptance quote is attributed to him here. [CAF: Bounou’s third Goalkeeper of the Year award, December 2, 2026](https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/) [CAF: full 2026 ceremony report and winners](https://www.cafonline.com/news/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year-at-a-star-studded-2026-caf-awards-ceremony-in-lagos/)",
+      "For readers following Moroccan football, the most important facts are clear: Bounou won the 2026 men’s goalkeeping category, retained the title from 2025 and reached three career wins. The official ceremony date is December 2, not the publication date of later coverage. This report was verified on December 6, 2026, using CAF’s winner announcement, ceremony report and tournament statistics. [CAF: Bounou’s third Goalkeeper of the Year award, December 2, 2026](https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/) [CAF: full 2026 ceremony report and winners](https://www.cafonline.com/news/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year-at-a-star-studded-2026-caf-awards-ceremony-in-lagos/)"
+    ],
+    "references": [
+      {
+        "name": "CAF: Bounou’s third Goalkeeper of the Year award, December 2, 2026",
+        "url": "https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/"
+      },
+      {
+        "name": "CAF: full 2026 ceremony report and winners",
+        "url": "https://www.cafonline.com/news/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year-at-a-star-studded-2026-caf-awards-ceremony-in-lagos/"
+      },
+      {
+        "name": "CAF: historical winners and 2026 awards guide",
+        "url": "https://www.cafonline.com/news/caf-awards-2026-all-you-need-to-know/"
+      },
+      {
+        "name": "CAF: AFCON 2025 Golden Glove and tournament statistics, January 18, 2026",
+        "url": "https://www.cafonline.com/afcon2025/news/yassine-bounou-wins-totalenergies-caf-afcon-2025-goalkeeper-of-the-tournament/"
+      }
+    ],
+    "relatedSlugs": [
+      "yassine-bounou-africas-safest-hands",
+      "yassine-bounou-niger-penalty-morocco-caps",
+      "achraf-hakimi-caf-african-player-year-2026"
+    ],
+    "faq": [
+      {
+        "question": "When did Bounou win the 2026 award?",
+        "answer": "At the CAF Awards ceremony in Lagos on December 2, 2026."
+      },
+      {
+        "question": "Was this his second or third win?",
+        "answer": "His third career win, after 2023 and 2025, and his second consecutive win."
+      },
+      {
+        "question": "Is this the same as the AFCON Golden Glove?",
+        "answer": "No. The Golden Glove is a tournament award; the December prize is the annual CAF goalkeeping award."
+      },
+      {
+        "question": "How many AFCON clean sheets did CAF report?",
+        "answer": "Five in seven matches at AFCON Morocco 2025, whose final took place in January 2026."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
     "id": "716",
     "slug": "meta-muse-charm-299-pocket-ai-device",
     "title": "Meta Launches Muse Charm, a $299 Pocket-Sized AI Device",
@@ -15,8 +181,8 @@ export const newsNov15Articles: Article[] = [
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
-    "coverImage": "/articles/meta-muse-charm-299-pocket-ai-device.jpg",
-    "coverAlt": "AI-assisted illustration of an imagined pocket AI device on a desk",
+    "coverImage": "/articles/meta-muse-charm-black-background-hero-2026.jpg",
+    "coverAlt": "AI-assisted product illustration of a hand holding an AI device with an avatar against a black background",
     "headlineHighlights": {
       "red": "Meta",
       "gold": "Muse Charm"

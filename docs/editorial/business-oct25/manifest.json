@@ -2,9 +2,11 @@
   {
     "key": "skims",
     "slug": "kim-kardashian-skims-business-empire",
-    "asset": "../adsense-rights-clearance/skims-original.svg",
-    "sha256": "3d773ac61e4bf8115b6671207ef19eadcd64fcb42f94bf01951be6c48a011910",
-    "retiredAsset": "gettyimages-2237352473.jpg"
+    "asset": "../../../public/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+    "sha256": "d7d469ddf1792cbd74e5f37fa61062463fdb7a746e574f15e5f322c1e41b08be",
+    "retiredAsset": "gettyimages-2237352473.jpg",
+    "previousEditorialAsset": "../adsense-rights-clearance/skims-original.svg",
+    "suppliedAsset": "User attachment, December 6, 2026; AI-assisted editorial illustration"
   },
   {
     "key": "mcdonalds",

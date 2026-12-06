@@ -5,6 +5,7 @@ export const businessOct25Articles: Article[] = [
     "slug": "kim-kardashian-skims-business-empire",
     "title": "Kim Kardashian: The Business Empire Behind SKIMS",
     "seoTitle": "Kim Kardashian and SKIMS: Valuation, Growth and Strategy",
+    "seoTitleAbsolute": true,
     "metaDescription": "Inside SKIMS: Kim Kardashian's role, the Grede founding team, its $5 billion funding valuation, sales forecast, Nike partnership and global retail expansion.",
     "excerpt": "Inside SKIMS: Kim Kardashian's role, the Grede founding team, its $5 billion funding valuation, sales forecast, Nike partnership and global retail expansion.",
     "category": "Business",
@@ -14,8 +15,8 @@ export const businessOct25Articles: Article[] = [
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "8 min read",
-    "coverImage": "/articles/business-oct25-skims-hero.jpg",
-    "coverAlt": "Original PRESDA vector illustration of two garments on hangers and a shopping bag, representing apparel retail.",
+    "coverImage": "/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+    "coverAlt": "AI-assisted editorial depiction of Kim Kardashian beside clothing in a SKIMS-inspired retail setting",
     "headlineHighlights": {
       "red": "Kim Kardashian",
       "gold": "SKIMS"
@@ -121,7 +122,8 @@ export const businessOct25Articles: Article[] = [
       "coca-cola-drink-global-icon-business"
     ],
     "faq": [],
-    "homepageImagePosition": "50% 50%"
+    "homepageImagePosition": "50% 50%",
+    "heroPreserveAspect": true
   },
   {
     "id": "331",

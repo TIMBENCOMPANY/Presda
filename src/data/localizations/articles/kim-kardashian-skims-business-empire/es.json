@@ -27,8 +27,10 @@
   "publishedAt": "2026-10-25",
   "updatedAt": "2026-10-25",
   "image": {
-    "src": "/articles/business-oct25-skims-hero.jpg",
-    "alt": "Ilustración vectorial original de PRESDA de dos prendas en perchas y una bolsa, como símbolo del comercio de moda."
+    "src": "/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+    "alt": "Representación editorial asistida por IA de Kim Kardashian en un entorno comercial inspirado en SKIMS",
+    "width": 1280,
+    "height": 720
   },
   "content": [
     {
@@ -218,5 +220,6 @@
       "url": "https://investors.coty.com/news-events-and-presentations/news/news-details/2025/Coty-Divests-Stake-in-SKKN-by-Kim/default.aspx"
     }
   ],
-  "faq": []
+  "faq": [],
+  "seoTitleAbsolute": true
 }

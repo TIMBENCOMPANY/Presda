@@ -8,6 +8,70 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[SPOTLIGHT44_722]]": {
+    "caption": "The Paris appearance: verified facts",
+    "headers": [
+      "Item",
+      "Confirmed context"
+    ],
+    "rows": [
+      [
+        "Appearance",
+        "December 4, 2026"
+      ],
+      [
+        "Venue",
+        "Le Grand Rex, Paris"
+      ],
+      [
+        "Film",
+        "The Further Mis-Adventures of Cliff Booth"
+      ],
+      [
+        "Earlier acting Oscar",
+        "2020 supporting actor award for the 2019 film"
+      ],
+      [
+        "Netflix schedule",
+        "December 23, 2026, per the official listing"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[SPOTLIGHT44_721]]": {
+    "caption": "Bounou’s award in verified facts",
+    "headers": [
+      "Fact",
+      "Official record"
+    ],
+    "rows": [
+      [
+        "2026 ceremony",
+        "December 2, Lagos, Nigeria"
+      ],
+      [
+        "Award",
+        "CAF Men’s Goalkeeper of the Year"
+      ],
+      [
+        "Career wins",
+        "2023, 2025 and 2026"
+      ],
+      [
+        "Consecutive wins",
+        "2025 and 2026"
+      ],
+      [
+        "AFCON 2025",
+        "Five clean sheets in seven matches; tournament finished in January 2026"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[SIGNALS43_716]]": {
     "caption": "Muse Charm: verified launch facts",
     "headers": [

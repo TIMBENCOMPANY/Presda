@@ -101,6 +101,9 @@ const publishedPresdaCredits = new Set([
 ]);
 
 export function getImageRights(source: string): ImageRights {
+  if (["/articles/brad-pitt-ines-de-ramon-paris-cliff-booth-premiere-2026.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
+  if (["/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg","/articles/meta-muse-charm-black-background-hero-2026.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
+  if (["/articles/yassine-bounou-caf-goalkeeper-year-2026-second-consecutive.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/meta-muse-charm-299-pocket-ai-device.jpg","/articles/crypto-market-selloff-bitcoin-security-fears-december-2026.jpg","/articles/global-oil-prices-demand-concerns-december-2026.jpg","/articles/evil-eye-beliefs-culture-modern-psychology.jpg","/articles/sleepwalking-neuroscience-nrem-partial-awakening.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/emir-abdelkader-algerian-resistance-humanitarian-legacy.jpg","/articles/algeria-independence-1830-1962-french-rule.jpg","/articles/omani-empire-east-africa-zanzibar-history.jpg","/articles/kanem-bornu-empire-lake-chad-history.jpg","/articles/mauryan-empire-chandragupta-ashoka-ancient-india.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/achraf-hakimi-caf-african-player-year-2026.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
