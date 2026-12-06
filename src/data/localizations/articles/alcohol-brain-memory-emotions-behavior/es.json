@@ -1,0 +1,182 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/alcohol-brain-memory-emotions-behavior/",
+  "path": "/es/articles/alcohol-brain-memory-emotions-behavior/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-06",
+    "terminologyChecked": true
+  },
+  "title": "Alcohol y cerebro: cómo cambia la memoria, las emociones y la conducta",
+  "seoTitle": "Alcohol y cerebro: memoria, emociones y conducta",
+  "seoTitleAbsolute": true,
+  "description": "Cómo afecta el alcohol a neurotransmisores y memoria, por qué una laguna no es perder el conocimiento y qué sabemos sobre daño y recuperación.",
+  "excerpt": "Cómo afecta el alcohol a neurotransmisores y memoria, por qué una laguna no es perder el conocimiento y qué sabemos sobre daño y recuperación.",
+  "headlineHighlights": {
+    "red": "Alcohol",
+    "gold": "cerebro"
+  },
+  "keywords": [
+    "Alcohol",
+    "cerebro"
+  ],
+  "searchIntent": "Cómo afecta el alcohol a neurotransmisores y memoria, por qué una laguna no es perder el conocimiento y qué sabemos sobre daño y recuperación.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "image": {
+    "src": "/articles/alcohol-brain-memory-emotions-behavior.jpg",
+    "alt": "Ilustración conceptual de un cerebro dentro de un vaso con líquido ámbar",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El alcohol modifica la comunicación entre células cerebrales y afecta memoria, coordinación, juicio y emoción. La relajación inicial no significa mejor funcionamiento: la desinhibición puede coexistir con peores decisiones. Los efectos dependen de cantidad, velocidad de exposición, biología individual, medicamentos y salud; no son una transformación idéntica para todas las personas. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "Por qué afecta a varios sistemas cerebrales"
+    },
+    {
+      "type": "paragraph",
+      "text": "El etanol tiene múltiples dianas moleculares. Entre sus efectos agudos están potenciar aspectos de la señalización inhibitoria GABA y reducir aspectos de la excitación por glutamato, incluida la función de receptores NMDA. Son simplificaciones de procesos dependientes del circuito. También influye en dopamina y estrés; no se explica por un único neurotransmisor. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEURO46_729]]",
+      "caption": "Distinciones esenciales",
+      "headings": [
+        "Efecto",
+        "Significado"
+      ],
+      "rows": [
+        [
+          "Desinhibición",
+          "Menor control, no mejor juicio"
+        ],
+        [
+          "Laguna",
+          "Fallo al formar recuerdos, incluso despierto"
+        ],
+        [
+          "Tolerancia",
+          "Adaptación, no protección contra daño"
+        ],
+        [
+          "Abstinencia con dependencia",
+          "Puede requerir atención médica urgente"
+        ],
+        [
+          "Recuperación",
+          "Algunos cambios mejoran; los resultados varían"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Los sistemas prefrontales intervienen en planificación y control de impulsos, el cerebelo en coordinación y el hipocampo en nuevos recuerdos. Alterarlos explica hablar con seguridad mientras se decide peor, perder equilibrio u olvidar una conversación. Parecer sociable o poder caminar no demuestra que el juicio esté intacto ni garantiza seguridad. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "Las lagunas afectan a la formación de recuerdos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una laguna alcohólica es una falta de recuerdo de acontecimientos durante la intoxicación. No equivale a perder el conocimiento: alguien puede seguir despierto e interactuar mientras falla la consolidación de recuerdos. Las lagunas fragmentarias dejan recuerdos aislados; en las completas, ciertos acontecimientos no se almacenaron y no se recuperan simplemente esforzándose. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una subida rápida de la concentración de alcohol favorece las lagunas. Otros sedantes y algunos medicamentos aumentan el peligro. La laguna no demuestra inconsciencia, ni permite reconstruir exactamente lo sucedido. Es una señal de deterioro importante, no un hito normal o inocuo del consumo. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)"
+    },
+    {
+      "type": "subheading",
+      "text": "Emociones, desinhibición y sueño"
+    },
+    {
+      "type": "paragraph",
+      "text": "Puede cambiar el procesamiento emocional y reducir el control conductual, con respuestas variables. No vuelve inevitablemente agresiva, sincera o sociable a toda persona. La sedación tampoco es sueño reparador: puede alterar su organización y afectar al día siguiente. Nuestro artículo sobre [ritmos circadianos](/articles/biological-clock-circadian-rhythms/) distingue el horario biológico de la simple somnolencia. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "Exposición repetida y evidencia a largo plazo"
+    },
+    {
+      "type": "paragraph",
+      "text": "La exposición intensa repetida provoca adaptaciones. La tolerancia no protege: necesitar más alcohol para notar efectos no elimina el daño. Cambios en recompensa, estrés y control pueden contribuir al trastorno por consumo de alcohol, una condición tratable. La abstinencia brusca en personas dependientes puede causar convulsiones o confusión grave; conviene asesoramiento médico antes de suspender sin supervisión. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un estudio observacional de UK Biobank de 2022 examinó a 36.678 adultos de mediana edad y mayores y encontró asociaciones entre consumo y medidas de materia gris y blanca. No demuestra que una cantidad concreta causara los cambios de un individuo; pueden persistir factores de confusión. Esa limitación tampoco convierte el alcohol en un tratamiento cerebral. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El consumo intenso prolongado puede causar problemas cognitivos, y deficiencias nutricionales como la de tiamina pueden añadir lesiones, incluidos síndromes de Wernicke-Korsakoff. No toda queja de memoria tiene esa explicación. Algunas funciones mejoran durante la recuperación sostenida, de manera variable. Adolescencia y desarrollo prenatal son especialmente vulnerables, con posibles daños duraderos. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "Reconocer el peligro y apoyar la recuperación"
+    },
+    {
+      "type": "paragraph",
+      "text": "La dificultad para mantener la conciencia, respiración lenta o irregular, convulsiones o confusión intensa requieren evaluación urgente. No debe suponerse que basta con dejar dormir. Café y duchas frías no revierten una sobredosis. Mezclar alcohol con opioides u otros sedantes puede deprimir aún más funciones vitales. Ante sospecha de sobredosis, contactar con emergencias locales. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La atención puede combinar tratamientos psicológicos, medicamentos adecuados y apoyo social práctico. La recuperación es posible sin reducir a nadie a una etiqueta. Comprender la [dopamina](/articles/dopamine-brain-motivation-reward-addiction/) explica aprendizaje de recompensa, y la [historia del alcohol](/articles/history-of-alcohol-beer-wine-spirits/) aporta contexto cultural. No sustituyen evaluación individual ni retirada supervisada cuando existe dependencia. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview"
+    },
+    {
+      "label": "Fuente · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+    },
+    {
+      "label": "Fuente · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts"
+    },
+    {
+      "label": "Fuente · www.who.int",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35246521/"
+    },
+    {
+      "label": "Fuente · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Una laguna equivale a perder el conocimiento?",
+      "answer": "No. Es posible permanecer despierto sin formar recuerdos duraderos."
+    },
+    {
+      "question": "¿El alcohol solo afecta a la dopamina?",
+      "answer": "No. Actúa en múltiples dianas, incluidas señales GABA y glutamato."
+    },
+    {
+      "question": "¿La tolerancia protege el cerebro?",
+      "answer": "No. Notar menos efectos no demuestra ausencia de daño ni juicio intacto."
+    },
+    {
+      "question": "¿Puede mejorar la función cerebral durante la recuperación?",
+      "answer": "Algunos cambios mejoran, pero varía entre personas y ciertos problemas nutricionales o neurológicos requieren tratamiento."
+    },
+    {
+      "question": "¿Siempre es seguro dejarlo de golpe?",
+      "answer": "No. La abstinencia tras dependencia puede ser peligrosa; es importante asesoramiento médico antes de suspender sin supervisión."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

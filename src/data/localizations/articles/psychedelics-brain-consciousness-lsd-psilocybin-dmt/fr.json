@@ -1,0 +1,174 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+  "path": "/fr/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-06",
+    "terminologyChecked": true
+  },
+  "title": "Psychédéliques : comment LSD, psilocybine et DMT modifient le cerveau",
+  "seoTitle": "Psychédéliques et cerveau : LSD, psilocybine et DMT",
+  "seoTitleAbsolute": true,
+  "description": "Perception, conscience et récepteurs : ce que montrent les recherches sur les psychédéliques, avec leurs limites et leurs risques.",
+  "excerpt": "Perception, conscience et récepteurs : ce que montrent les recherches sur les psychédéliques, avec leurs limites et leurs risques.",
+  "headlineHighlights": {
+    "red": "Psychédéliques",
+    "gold": "cerveau"
+  },
+  "keywords": [
+    "Psychédéliques",
+    "cerveau"
+  ],
+  "searchIntent": "Perception, conscience et récepteurs : ce que montrent les recherches sur les psychédéliques, avec leurs limites et leurs risques.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "image": {
+    "src": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt.jpg",
+    "alt": "Illustration psychédélique conceptuelle avec couleurs déformées et reflet symbolique de crâne",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Les psychédéliques peuvent modifier profondément la perception, les émotions, le temps et le sentiment de soi. LSD, psilocybine et DMT appartiennent aux psychédéliques classiques sérotoninergiques. Ils permettent d’étudier les relations entre expérience consciente et activité cérébrale. Ils présentent aussi des risques, et les résultats d’expériences encadrées ne se transposent pas directement à un usage sans supervision. [Source · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+    },
+    {
+      "type": "heading",
+      "text": "LSD, psilocybine et DMT : des différences importantes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le LSD est une substance semi-synthétique au profil récepteur complexe. La psilocybine est transformée en psilocine dans l’organisme, responsable d’une grande partie de son action psychoactive. La DMT est une tryptamine possédant ses propres caractéristiques pharmacologiques. Métabolisme et récepteurs contribuent à des effets différents : ces molécules ne sont pas interchangeables. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEURO46_727]]",
+      "caption": "Données et limites",
+      "headings": [
+        "Résultat",
+        "Interprétation"
+      ],
+      "rows": [
+        [
+          "Récepteurs 5-HT2A",
+          "Mécanisme central, sans explication complète de l’expérience"
+        ],
+        [
+          "DMT, 2023 : 20 volontaires",
+          "Effets aigus, sans preuve d’efficacité thérapeutique"
+        ],
+        [
+          "Psilocybine, 2022 : 233 participants",
+          "Recherche avec accompagnement, sans guérison garantie"
+        ],
+        [
+          "Sélection clinique",
+          "Réduit certains risques sans les annuler"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Un mécanisme central implique les récepteurs 5-HT2A de la sérotonine, notamment sur des neurones corticaux. Leur activation modifie la signalisation et la communication entre réseaux. D’autres récepteurs et le contexte psychologique interviennent aussi. Les psychédéliques classiques se distinguent de la kétamine dissociative ; la MDMA possède également un mécanisme principal différent. [Source · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+    },
+    {
+      "type": "heading",
+      "text": "Que deviennent la perception et la conscience ?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Couleurs intensifiées, motifs inhabituels, associations nouvelles, temps déformé et modification des limites du soi peuvent survenir. Une hallucination est une perception sans stimulus extérieur correspondant ; tous les effets ne sont donc pas des hallucinations. Les réactions vont du sentiment de connexion à une forte angoisse. Une interprétation spirituelle ou une image effrayante ne constitue pas une preuve sur le monde extérieur. [Source · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+    },
+    {
+      "type": "subheading",
+      "text": "L’imagerie ne photographie pas la conscience"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une étude de 2023 a associé EEG et IRM fonctionnelle chez 20 volontaires en bonne santé pour étudier les effets aigus de la DMT. Elle a observé des modifications de la dynamique cérébrale et des échanges entre réseaux. Ce petit échantillon éclaire des mécanismes, sans établir une efficacité thérapeutique durable. L’IRM mesure indirectement des signaux liés à l’oxygénation sanguine, pas les images vécues par une personne. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36940333/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Des modèles proposent une modification du poids des attentes face aux informations entrantes, ou de la séparation habituelle entre réseaux. Ce sont des cadres de recherche, pas une explication complète de la conscience. Les résultats cellulaires ou animaux sur la plasticité doivent également être interprétés avec prudence : un changement biologique ne garantit pas un bénéfice clinique sûr pour chacun. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36940333/)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que montrent les essais cliniques"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans un essai de phase 2 publié en 2022 auprès de 233 personnes présentant une dépression résistante, la psilocybine a été étudiée avec un soutien psychologique. À trois semaines, un groupe présentait une réduction des symptômes supérieure à celle du groupe comparateur. Cela justifie de poursuivre les recherches, sans garantir une guérison ni rendre l’accompagnement inutile. Céphalées, nausées, vertiges et événements graves imposent une surveillance. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36322843/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les effets subjectifs rendent parfois l’aveugle difficile ; les attentes influencent les résultats, et les participants sélectionnés ne représentent pas toutes les situations médicales. Le suivi peut être insuffisant pour mesurer durabilité et risques rares. Un essai, un service réglementé localement et un médicament autorisé sont des catégories différentes. Leur statut dépend de la substance, de l’indication et du pays. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36322843/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+    },
+    {
+      "type": "heading",
+      "text": "Les risques font partie du sujet"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les risques aigus comprennent panique, confusion, jugement altéré, blessures et stress cardiovasculaire. Les interactions médicamenteuses et les antécédents personnels ou familiaux de psychose ou de trouble bipolaire nécessitent une attention particulière. Des troubles perceptifs persistants ont été rapportés, avec une fréquence difficile à estimer. Sélection, supervision et suivi réduisent certains risques sans les supprimer. [Source · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les neurosciences ne justifient pas de remplacer des soins établis par l’auto-expérimentation. Les [phobies](/articles/phobias-brain-fear-acrophobia-treatment/) bénéficient, par exemple, de données solides sur les psychothérapies structurées. La [dopamine](/articles/dopamine-brain-motivation-reward-addiction/) rappelle aussi qu’aucun neurotransmetteur ne résume un état mental. Cet article apporte un contexte scientifique, sans mode d’emploi des substances. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · nida.nih.gov",
+      "url": "https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26841800/"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36940333/"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36322843/"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18593734/"
+    },
+    {
+      "label": "Source · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Tous les psychédéliques agissent-ils pareil ?",
+      "answer": "Non. LSD, psilocybine et DMT partagent des mécanismes sérotoninergiques importants, mais leurs propriétés diffèrent."
+    },
+    {
+      "question": "Toute modification visuelle est-elle une hallucination ?",
+      "answer": "Non. Déformer un stimulus réel diffère d’une perception sans stimulus extérieur correspondant."
+    },
+    {
+      "question": "L’imagerie explique-t-elle toute la conscience ?",
+      "answer": "Non. Elle révèle des associations et des dynamiques ; les modèles théoriques restent étudiés."
+    },
+    {
+      "question": "Les essais prouvent-ils la sécurité de l’automédication ?",
+      "answer": "Non. Sélection des participants, accompagnement et limites méthodologiques empêchent cette conclusion."
+    },
+    {
+      "question": "Des effets peuvent-ils persister ?",
+      "answer": "Des troubles perceptifs persistants sont rapportés. Leur fréquence est incertaine ; des symptômes préoccupants nécessitent une évaluation."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

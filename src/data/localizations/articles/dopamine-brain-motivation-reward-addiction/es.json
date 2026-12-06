@@ -1,0 +1,174 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/dopamine-brain-motivation-reward-addiction/",
+  "path": "/es/articles/dopamine-brain-motivation-reward-addiction/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-06",
+    "terminologyChecked": true
+  },
+  "title": "Dopamina: la sustancia cerebral de la motivación, la recompensa y la adicción",
+  "seoTitle": "Dopamina: motivación, recompensa y adicción",
+  "seoTitleAbsolute": true,
+  "description": "Cómo participa la dopamina en aprendizaje, esfuerzo, movimiento y adicción, y por qué no es simplemente la sustancia del placer.",
+  "excerpt": "Cómo participa la dopamina en aprendizaje, esfuerzo, movimiento y adicción, y por qué no es simplemente la sustancia del placer.",
+  "headlineHighlights": {
+    "red": "Dopamina",
+    "gold": "motivación"
+  },
+  "keywords": [
+    "Dopamina",
+    "motivación"
+  ],
+  "searchIntent": "Cómo participa la dopamina en aprendizaje, esfuerzo, movimiento y adicción, y por qué no es simplemente la sustancia del placer.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "image": {
+    "src": "/articles/dopamine-brain-motivation-reward-addiction.jpg",
+    "alt": "Ilustración conceptual de vías cerebrales junto a una molécula de dopamina",
+    "width": 1280,
+    "height": 721
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "La dopamina ayuda al cerebro a reconocer experiencias relevantes y movilizar el esfuerzo para buscarlas. También participa en el movimiento y otras funciones corporales. Llamarla la sustancia del placer confunde disfrutar de algo, desearlo y aprender a predecirlo. Son procesos relacionados, pero diferentes. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Fuente · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué hace realmente la dopamina"
+    },
+    {
+      "type": "paragraph",
+      "text": "Es un neurotransmisor, un mensajero químico liberado por neuronas. Su síntesis parte del aminoácido tirosina y pasa por la L-DOPA. Después actúa sobre receptores celulares; transportadores y enzimas regulan la duración de la señal. Sus efectos dependen del receptor, de la célula y del circuito, no de un aumento universal de felicidad. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK535451/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEURO46_725]]",
+      "caption": "Datos clave: un mensajero, varias funciones",
+      "headings": [
+        "Sistema",
+        "Función establecida"
+      ],
+      "rows": [
+        [
+          "Circuitos de recompensa",
+          "Aprendizaje, motivación y esfuerzo"
+        ],
+        [
+          "Vía nigroestriada",
+          "Regulación del movimiento"
+        ],
+        [
+          "Interpretación clínica",
+          "Los síntomas solos no miden la dopamina cerebral"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Las familias de receptores D1 y D2 modifican de forma distinta la señalización celular. Neuronas del área tegmental ventral se comunican con el estriado ventral y la corteza prefrontal, participando en aprendizaje y motivación. Otra vía, desde la sustancia negra hasta el estriado dorsal, resulta especialmente importante para el movimiento. Todas interactúan con otros neurotransmisores. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Fuente · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    },
+    {
+      "type": "heading",
+      "text": "Aprender de lo inesperado"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un trabajo de Wolfram Schultz, Peter Dayan y P. Read Montague de 1997 relacionó la actividad de neuronas dopaminérgicas con el error de predicción de recompensa: la diferencia entre lo esperado y lo ocurrido. Una recompensa inesperada podía generar una descarga. Con el aprendizaje, la respuesta podía trasladarse a una señal predictiva, mientras que la ausencia de una recompensa esperada podía reducir la actividad. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/9054347/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El hallazgo acercó la neurociencia a los modelos de aprendizaje por refuerzo. No significa que todas las neuronas dopaminérgicas transmitan la misma información. Las poblaciones celulares, las escalas temporales y la liberación local cumplen funciones diferentes. La motivación también depende del cansancio, el estrés, las oportunidades, el entorno social y el valor atribuido a una meta. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Desear no equivale a disfrutar"
+    },
+    {
+      "type": "paragraph",
+      "text": "La dopamina participa intensamente en la motivación y en el esfuerzo que estamos dispuestos a realizar. El placer también involucra otros sistemas, entre ellos la señalización opioide. Una señal familiar puede resultar muy atractiva aunque la experiencia asociada sea menos satisfactoria. Esto ayuda a entender hábitos y adicción sin convertir el entusiasmo o la distracción ocasional en una enfermedad. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Fuente · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    },
+    {
+      "type": "heading",
+      "text": "La adicción va más allá de la recompensa"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las sustancias adictivas pueden alterar las señales de recompensa y reforzar asociaciones con su contexto. La exposición repetida también puede cambiar las respuestas al estrés, los hábitos y el control ejecutivo. La vulnerabilidad genética, el desarrollo y el entorno influyen en el riesgo. La adicción es un problema de salud tratable, no una debilidad moral explicada por una única descarga de dopamina. [Fuente · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La recuperación puede combinar tratamientos conductuales, apoyo social y medicamentos para determinados trastornos por consumo de sustancias. Cambiar el entorno y reducir desencadenantes puede ayudar, pero la atención debe considerar a toda la persona. Nuestro artículo sobre [alcohol y cerebro](/articles/alcohol-brain-memory-emotions-behavior/) explica por qué la recompensa es solo una parte del proceso. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué puede mostrar la evidencia clínica"
+    },
+    {
+      "type": "paragraph",
+      "text": "En la enfermedad de Parkinson, la pérdida de neuronas productoras de dopamina en la sustancia negra contribuye a los síntomas motores. Ese proceso específico no demuestra que el cansancio o la falta de motivación indiquen una deficiencia de dopamina. Una analítica o una lista de síntomas en internet no revela cómo funciona este sistema en todo el cerebro. [Fuente · www.ninds.nih.gov](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)"
+    },
+    {
+      "type": "heading",
+      "text": "El problema de la desintoxicación de dopamina"
+    },
+    {
+      "type": "paragraph",
+      "text": "Descansar de comprobaciones compulsivas o de una rutina agotadora puede ser útil. Sin embargo, hablar de eliminar la dopamina o reiniciar receptores en un plazo fijo no es una explicación médica establecida. La dopamina sigue siendo necesaria durante el descanso y la actividad. La desmotivación persistente requiere considerar sueño, estado de ánimo, medicación y salud, no suplementos autoprescritos ni diagnósticos químicos de internet. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Fuente · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29760524/"
+    },
+    {
+      "label": "Fuente · nida.nih.gov",
+      "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+    },
+    {
+      "label": "Fuente · www.ncbi.nlm.nih.gov",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535451/"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9054347/"
+    },
+    {
+      "label": "Fuente · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+    },
+    {
+      "label": "Fuente · www.ninds.nih.gov",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Es la dopamina la sustancia del placer?",
+      "answer": "Es una etiqueta incompleta: participa en motivación y aprendizaje, mientras que otros sistemas también intervienen en el placer."
+    },
+    {
+      "question": "¿Qué es el error de predicción de recompensa?",
+      "answer": "La diferencia entre lo esperado y el resultado, relacionada con actividad en poblaciones neuronales estudiadas."
+    },
+    {
+      "question": "¿La desmotivación demuestra dopamina baja?",
+      "answer": "No. Intervienen numerosos factores biológicos y sociales; los síntomas no demuestran una deficiencia."
+    },
+    {
+      "question": "¿Una desintoxicación de dopamina reinicia el cerebro?",
+      "answer": "No está establecido un reinicio químico en un plazo fijo. Cambiar hábitos problemáticos sí puede ayudar."
+    },
+    {
+      "question": "¿Es posible recuperarse de una adicción?",
+      "answer": "Sí. La atención basada en evidencia y el apoyo pueden favorecer la recuperación según la sustancia y la persona."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

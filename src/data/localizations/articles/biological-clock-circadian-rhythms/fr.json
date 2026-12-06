@@ -1,0 +1,174 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/biological-clock-circadian-rhythms/",
+  "path": "/fr/articles/biological-clock-circadian-rhythms/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-06",
+    "terminologyChecked": true
+  },
+  "title": "L’horloge biologique : comment les rythmes circadiens organisent nos vies",
+  "seoTitle": "Horloge biologique : comprendre les rythmes circadiens",
+  "seoTitleAbsolute": true,
+  "description": "Lumière, sommeil, hormones et décalage horaire : comprendre les horloges du corps et les limites des conseils universels.",
+  "excerpt": "Lumière, sommeil, hormones et décalage horaire : comprendre les horloges du corps et les limites des conseils universels.",
+  "headlineHighlights": {
+    "red": "horloge biologique",
+    "gold": "rythmes circadiens"
+  },
+  "keywords": [
+    "horloge biologique",
+    "rythmes circadiens"
+  ],
+  "searchIntent": "Lumière, sommeil, hormones et décalage horaire : comprendre les horloges du corps et les limites des conseils universels.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "image": {
+    "src": "/articles/biological-clock-circadian-rhythms.jpg",
+    "alt": "Illustration conceptuelle du sommeil, du cerveau et d’une horloge jour-nuit",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "L’horloge biologique permet à l’organisme d’anticiper le jour et la nuit. Les rythmes circadiens sont des cycles produits de l’intérieur, d’une durée proche de 24 heures. Ils influencent sommeil, vigilance, température, hormones et métabolisme. Leur horaire peut évoluer, mais changer de fuseau ou de travail ne remet pas instantanément tout le corps à l’heure. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+    },
+    {
+      "type": "heading",
+      "text": "Un réseau d’horloges dans tout le corps"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le noyau suprachiasmatique, situé dans l’hypothalamus, coordonne une grande partie de cette organisation temporelle. Il reçoit des informations lumineuses provenant de la rétine. Le foie et d’autres organes possèdent aussi leurs propres horloges. Ce noyau ressemble davantage à un chef d’orchestre qu’à un interrupteur contrôlant directement chaque événement cellulaire. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEURO46_726]]",
+      "caption": "Repères sur le temps biologique",
+      "headings": [
+        "Composante",
+        "Rôle"
+      ],
+      "rows": [
+        [
+          "Rythme circadien",
+          "Cycle interne proche de 24 heures"
+        ],
+        [
+          "Noyau suprachiasmatique",
+          "Coordonne le timing grâce à la lumière rétinienne"
+        ],
+        [
+          "Pression de sommeil",
+          "Augmente avec l’éveil, distincte du rythme circadien"
+        ],
+        [
+          "Chronotype",
+          "Préférence horaire individuelle, sans valeur diagnostique"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans les cellules des mammifères, CLOCK et BMAL1 contribuent à activer des gènes comme PER et CRY. Leurs produits s’accumulent puis freinent une partie du processus ; leur dégradation permet ensuite un nouveau cycle. Ces boucles moléculaires interagissent avec de nombreux autres gènes. Une activité rythmique peut ainsi persister sans indication horaire extérieure, tout en restant sensible à l’environnement. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+    },
+    {
+      "type": "heading",
+      "text": "Comment la lumière règle l’heure intérieure"
+    },
+    {
+      "type": "paragraph",
+      "text": "La lumière est un synchroniseur majeur : elle contribue à aligner les rythmes internes sur le jour extérieur. Son effet dépend de l’heure, de l’intensité, de la durée et du spectre lumineux. Une lumière vespérale peut retarder l’horloge dans certaines conditions. Cela ne revient pas à déclarer tout écran nocif : l’exposition totale et les activités qui prolongent l’éveil comptent aussi. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La mélatonine, produite par la glande pinéale sous contrôle circadien, signale normalement la nuit biologique. Elle ne garantit pas le sommeil comme un interrupteur. Repas, activité et horaires sociaux influencent également le système, notamment les tissus périphériques. Les horloges ne s’ajustent pas toutes à la même vitesse, ce qui éclaire les troubles digestifs et de l’appétit du décalage horaire. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms)"
+    },
+    {
+      "type": "subheading",
+      "text": "L’horloge n’est pas la pression de sommeil"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le modèle à deux processus distingue le rythme circadien de la pression homéostatique de sommeil, qui augmente généralement pendant l’éveil et diminue pendant le sommeil. Leur interaction influence l’endormissement et la vigilance. Une personne fatiguée peut retrouver temporairement de l’éveil sous l’effet circadien. Une grasse matinée ne suffit donc pas à effacer un horaire régulièrement perturbé. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26762182/)"
+    },
+    {
+      "type": "heading",
+      "text": "Les découvertes qui ont transformé la recherche"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le prix Nobel de physiologie ou médecine 2017 a récompensé Jeffrey C. Hall, Michael Rosbash et Michael W. Young pour leurs découvertes sur les mécanismes moléculaires des rythmes circadiens. Leurs travaux chez la drosophile ont montré comment des protéines règlent leur propre production. Des principes sont communs aux horloges humaines, mais les mécanismes des insectes et des mammifères ne sont pas identiques. [Source · www.nobelprize.org](https://www.nobelprize.org/prizes/medicine/2017/summary/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+    },
+    {
+      "type": "heading",
+      "text": "Chronotypes, travail posté et santé"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le chronotype décrit les préférences horaires de sommeil et d’activité. Âge, gènes et environnement y contribuent ; être du soir n’est ni de la paresse ni automatiquement une maladie. Un conflit durable avec les horaires imposés peut toutefois poser problème. Travail posté et voyages rapides peuvent diminuer la vigilance. Les associations avec des maladies chroniques ne prouvent pas que l’horloge en soit l’unique cause. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’évaluation peut s’appuyer sur l’histoire du sommeil, un agenda et, si nécessaire, l’actigraphie ou d’autres examens. Une montre connectée ne pose pas seule un diagnostic. Des horaires réguliers et une lumière bien programmée peuvent aider, mais le traitement dépend du trouble. Mélatonine et luminothérapie nécessitent de considérer horaire, contre-indications et interactions ; aucun dosage ou calendrier ne convient universellement. [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le timing n’explique pas toute la biologie du sommeil. Notre article sur le [somnambulisme](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) explore les éveils incomplets ; celui sur [l’alcool et le cerveau](/articles/alcohol-brain-memory-emotions-behavior/) distingue sédation et sommeil réparateur."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · nigms.nih.gov",
+      "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
+    },
+    {
+      "label": "Source · www.nhlbi.nih.gov",
+      "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27990019/"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26762182/"
+    },
+    {
+      "label": "Source · www.nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/2017/summary/"
+    },
+    {
+      "label": "Source · www.nhlbi.nih.gov",
+      "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’horloge dure-t-elle exactement 24 heures ?",
+      "answer": "Sa période interne est proche de 24 heures. Les signaux extérieurs la synchronisent avec la journée."
+    },
+    {
+      "question": "La mélatonine suffit-elle à endormir ?",
+      "answer": "Non. Elle signale la nuit biologique, mais le sommeil dépend aussi de la pression de sommeil et du contexte."
+    },
+    {
+      "question": "Pourquoi le décalage horaire touche-t-il la digestion ?",
+      "answer": "Les organes métaboliques possèdent aussi des rythmes, qui peuvent se réajuster à des vitesses différentes."
+    },
+    {
+      "question": "Être du soir est-il un trouble ?",
+      "answer": "Non. Un chronotype tardif seul n’est pas un trouble ; une gêne persistante nécessite une évaluation."
+    },
+    {
+      "question": "Une montre connectée peut-elle diagnostiquer un trouble ?",
+      "answer": "Non. Le diagnostic repose sur l’histoire clinique et des investigations adaptées, pas sur une estimation grand public."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

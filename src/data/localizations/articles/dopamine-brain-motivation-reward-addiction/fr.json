@@ -1,0 +1,174 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/dopamine-brain-motivation-reward-addiction/",
+  "path": "/fr/articles/dopamine-brain-motivation-reward-addiction/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-06",
+    "terminologyChecked": true
+  },
+  "title": "Dopamine : le messager de la motivation, de la récompense et de l’addiction",
+  "seoTitle": "Dopamine : motivation, récompense et addiction",
+  "seoTitleAbsolute": true,
+  "description": "Comment la dopamine intervient dans l’apprentissage, l’effort et l’addiction, au-delà du raccourci de la molécule du plaisir.",
+  "excerpt": "Comment la dopamine intervient dans l’apprentissage, l’effort et l’addiction, au-delà du raccourci de la molécule du plaisir.",
+  "headlineHighlights": {
+    "red": "Dopamine",
+    "gold": "motivation"
+  },
+  "keywords": [
+    "Dopamine",
+    "motivation"
+  ],
+  "searchIntent": "Comment la dopamine intervient dans l’apprentissage, l’effort et l’addiction, au-delà du raccourci de la molécule du plaisir.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "image": {
+    "src": "/articles/dopamine-brain-motivation-reward-addiction.jpg",
+    "alt": "Illustration conceptuelle de voies cérébrales et d’une molécule de dopamine",
+    "width": 1280,
+    "height": 721
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "La dopamine aide le cerveau à repérer les expériences importantes et à mobiliser un effort pour les rechercher. Elle intervient aussi dans le mouvement et d’autres fonctions corporelles. La réduire à la molécule du plaisir efface une distinction essentielle entre apprécier une expérience, la désirer et apprendre à la prévoir. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Source · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que fait réellement la dopamine"
+    },
+    {
+      "type": "paragraph",
+      "text": "La dopamine est un neurotransmetteur, un messager chimique libéré par les neurones. Sa synthèse passe par la tyrosine, un acide aminé, puis par la L-DOPA. Elle agit sur des récepteurs cellulaires, tandis que des transporteurs et des enzymes régulent la durée du signal. Son effet dépend du récepteur et du circuit concernés, et non d’une hausse universelle du bonheur. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Source · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK535451/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEURO46_725]]",
+      "caption": "Repères : un messager, plusieurs fonctions",
+      "headings": [
+        "Système",
+        "Rôle établi"
+      ],
+      "rows": [
+        [
+          "Circuits de récompense",
+          "Apprentissage, motivation et effort"
+        ],
+        [
+          "Voie nigrostriée",
+          "Régulation du mouvement"
+        ],
+        [
+          "Interprétation clinique",
+          "Les symptômes seuls ne mesurent pas la dopamine cérébrale"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Les familles de récepteurs dites D1 et D2 modulent différemment la signalisation cellulaire. Des neurones de l’aire tegmentale ventrale communiquent avec le striatum ventral et le cortex préfrontal, participant à l’apprentissage et à la motivation. Une autre voie, de la substance noire au striatum dorsal, joue un rôle majeur dans le mouvement. Ces réseaux coopèrent avec de nombreux autres neurotransmetteurs. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Source · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    },
+    {
+      "type": "heading",
+      "text": "Apprendre grâce à la surprise"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un article majeur de Wolfram Schultz, Peter Dayan et P. Read Montague, publié en 1997, a relié l’activité de neurones dopaminergiques à l’erreur de prédiction de récompense : l’écart entre l’attendu et le résultat. Une récompense inattendue pouvait provoquer une brève activation. Avec l’apprentissage, la réponse pouvait se déplacer vers un indice annonciateur, tandis qu’une récompense absente pouvait réduire l’activité. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/9054347/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Cette découverte a rapproché les neurosciences des modèles d’apprentissage par renforcement. Elle ne signifie pas que tous les neurones dopaminergiques transmettent la même information. Les populations neuronales, les durées d’action et les mécanismes locaux de libération diffèrent. La motivation dépend aussi de la fatigue, du stress, des possibilités offertes, du contexte social et de la valeur attribuée à un objectif. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Désirer ne signifie pas forcément apprécier"
+    },
+    {
+      "type": "paragraph",
+      "text": "La dopamine intervient fortement dans la motivation et l’effort que l’on accepte de fournir. Le plaisir mobilise d’autres systèmes, notamment les voies opioïdes. Un indice familier peut ainsi devenir très attirant alors que l’expérience annoncée procure moins de satisfaction. Cette distinction éclaire les habitudes et les addictions, sans transformer tout enthousiasme ou toute distraction en maladie. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Source · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    },
+    {
+      "type": "heading",
+      "text": "L’addiction dépasse la récompense"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les substances addictives peuvent modifier les signaux de récompense et renforcer les associations avec leur contexte. Une exposition répétée peut aussi transformer les réponses au stress, les habitudes et le contrôle exécutif. La vulnérabilité génétique, le développement et l’environnement influencent le risque. L’addiction est un problème de santé qui peut être traité, et non un manque de volonté expliqué par une seule poussée de dopamine. [Source · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le rétablissement peut associer psychothérapie, soutien social et, pour certains troubles liés aux substances, médicaments. Modifier l’environnement et limiter certains déclencheurs peut aider, mais la prise en charge concerne la personne entière. Notre article sur [l’alcool et le cerveau](/articles/alcohol-brain-memory-emotions-behavior/) montre pourquoi la récompense ne représente qu’une partie du mécanisme. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que montrent les données cliniques"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans la maladie de Parkinson, la perte de neurones producteurs de dopamine dans la substance noire contribue aux troubles moteurs. Ce mécanisme précis ne permet pas de déduire qu’une fatigue ou un manque d’entrain révèle une carence en dopamine. Une prise de sang ou une liste de symptômes en ligne ne mesure pas le fonctionnement dopaminergique de l’ensemble du cerveau. [Source · www.ninds.nih.gov](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)"
+    },
+    {
+      "type": "heading",
+      "text": "Les limites de la « détox dopamine »"
+    },
+    {
+      "type": "paragraph",
+      "text": "Faire une pause dans des consultations compulsives ou une routine épuisante peut être utile. Mais parler d’évacuer la dopamine ou de réinitialiser les récepteurs selon un calendrier fixe n’est pas une explication médicale établie. La dopamine reste nécessaire au repos et pendant l’activité. Une démotivation persistante mérite d’examiner le sommeil, l’humeur, les traitements et la santé, plutôt que de s’autoprescrire des compléments. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Source · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29760524/"
+    },
+    {
+      "label": "Source · nida.nih.gov",
+      "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+    },
+    {
+      "label": "Source · www.ncbi.nlm.nih.gov",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535451/"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9054347/"
+    },
+    {
+      "label": "Source · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+    },
+    {
+      "label": "Source · www.ninds.nih.gov",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease"
+    }
+  ],
+  "faq": [
+    {
+      "question": "La dopamine est-elle la molécule du plaisir ?",
+      "answer": "Cette expression est incomplète. Elle participe à la motivation et à l’apprentissage, tandis que le plaisir mobilise aussi d’autres systèmes."
+    },
+    {
+      "question": "Qu’est-ce qu’une erreur de prédiction de récompense ?",
+      "answer": "C’est l’écart entre une récompense attendue et le résultat, associé à l’activité de populations neuronales étudiées."
+    },
+    {
+      "question": "Le manque de motivation prouve-t-il un déficit ?",
+      "answer": "Non. De nombreux facteurs biologiques et sociaux interviennent, et les symptômes ne prouvent pas une carence."
+    },
+    {
+      "question": "La détox dopamine réinitialise-t-elle le cerveau ?",
+      "answer": "Une réinitialisation chimique à durée fixe n’est pas établie. Modifier des habitudes problématiques peut néanmoins aider."
+    },
+    {
+      "question": "Peut-on se rétablir d’une addiction ?",
+      "answer": "Oui. Les soins fondés sur les preuves et le soutien favorisent le rétablissement, selon la substance et la situation."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

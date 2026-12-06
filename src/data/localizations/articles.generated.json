@@ -16604,6 +16604,552 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/alcohol-brain-memory-emotions-behavior/",
+    "path": "/ar/articles/alcohol-brain-memory-emotions-behavior/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "الكحول والدماغ: كيف يغير الشرب الذاكرة والانفعالات والسلوك؟",
+    "seoTitle": "الكحول والدماغ: الذاكرة والانفعال والسلوك",
+    "seoTitleAbsolute": true,
+    "description": "كيف يؤثر الكحول في النواقل العصبية والذاكرة والحكم، والفرق بين فقدان الذاكرة وفقدان الوعي، وأدلة الضرر والتعافي.",
+    "excerpt": "كيف يؤثر الكحول في النواقل العصبية والذاكرة والحكم، والفرق بين فقدان الذاكرة وفقدان الوعي، وأدلة الضرر والتعافي.",
+    "headlineHighlights": {
+      "red": "الكحول",
+      "gold": "الدماغ"
+    },
+    "keywords": [
+      "الكحول",
+      "الدماغ"
+    ],
+    "searchIntent": "كيف يؤثر الكحول في النواقل العصبية والذاكرة والحكم، والفرق بين فقدان الذاكرة وفقدان الوعي، وأدلة الضرر والتعافي.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/alcohol-brain-memory-emotions-behavior.jpg",
+      "alt": "رسم تصوري لدماغ داخل كأس يحتوي سائلا كهرمانيا",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "يغير الكحول تواصل خلايا الدماغ فيؤثر في الذاكرة والتنسيق والحكم والانفعال. ولا يعني الاسترخاء الأولي تحسن وظيفة الدماغ، فقد يتزامن انخفاض الكبح السلوكي مع ضعف اتخاذ القرار. وتتحدد الآثار بالكمية وسرعة التعرض والبيولوجيا الفردية والأدوية والصحة، وليست تحولا متوقعا يتشابه عند الجميع. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا تتأثر أنظمة دماغية متعددة؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "للإيثانول أهداف جزيئية متعددة. وتشمل آثاره الحادة تعزيز جوانب من إشارات GABA المثبطة وتقليل جوانب من إشارات الغلوتامات الاستثارية، ومنها وظيفة مستقبلات NMDA. وهذه تبسيطات لعملية معقدة تختلف بحسب الدائرة العصبية. كما يؤثر في الدوبامين المرتبط بالمكافأة وأنظمة الضغط، فلا يفسر بزيادة ناقل واحد أو إطفاء منطقة دماغية واحدة. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_729]]",
+        "caption": "تمييزات أساسية عن الكحول والدماغ",
+        "headings": [
+          "الأثر",
+          "المعنى"
+        ],
+        "rows": [
+          [
+            "ضعف الكبح",
+            "انخفاض الضبط وليس تحسن الحكم"
+          ],
+          [
+            "فقدان الذاكرة",
+            "تعطل تكوين الذكريات مع احتمال بقاء الوعي"
+          ],
+          [
+            "التحمل",
+            "تكيف وليس حماية من الضرر"
+          ],
+          [
+            "الانسحاب مع الاعتماد",
+            "قد يحتاج رعاية طبية عاجلة"
+          ],
+          [
+            "التعافي",
+            "قد تتحسن بعض التغيرات وتختلف النتائج"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "تشارك الأنظمة أمام الجبهية في التخطيط وضبط الاندفاع، والمخيخ في التنسيق، والحصين في تكوين ذكريات جديدة. ويساعد اضطراب هذه الشبكات على تفسير كلام شخص بثقة مع اتخاذ قرارات أسوأ أو فقدان التوازن أو نسيان حديث لاحقا. ولا يثبت الظهور الاجتماعي الطبيعي أو القدرة على المشي سلامة الحكم أو انعدام الخطر. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "فقدان الذاكرة يعكس تعطل تكوينها"
+      },
+      {
+        "type": "paragraph",
+        "text": "فقدان الذاكرة الناجم عن الكحول فجوة في تذكر أحداث وقعت أثناء التأثير. وهو ليس فقدان الوعي، إذ قد يبقى الشخص مستيقظا ويتفاعل بينما تتعطل عمليات الحصين اللازمة لترسيخ ذكريات جديدة. وقد تترك النوبات الجزئية جُزرا من التذكر، أما الأشد فقد تتضمن أحداثا لم تخزن أصلا ولا يمكن استرجاعها بمجرد بذل جهد أكبر. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يزيد الارتفاع السريع في تركيز الكحول بالدم احتمال هذه الفجوات، وقد تزيد المهدئات وبعض الأدوية الخطر. ولا تثبت الفجوة أن الشخص كان فاقد الوعي، كما لا يحدد غياب الذكرى ما جرى بدقة. إنها علامة تحذيرية على تأثر مهم، وليست مرحلة عادية أو غير مؤذية من الشرب. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)"
+      },
+      {
+        "type": "subheading",
+        "text": "الانفعال وضعف الكبح والنوم"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يغير الكحول معالجة الانفعال ويقلل الضبط السلوكي، لكن الاستجابات تختلف بحسب الشخص والسياق، ولا يجعله عدوانيا أو صادقا أو اجتماعيا حتما. كما تختلف التهدئة عن النوم المرمم، فقد يضطرب تنظيم النوم وتظهر صعوبات في اليوم التالي، لذلك لا يعول عليه لعلاج النوم. ويميز مقال [الإيقاع اليومي](/articles/biological-clock-circadian-rhythms/) التوقيت البيولوجي من النعاس البسيط. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "التعرض المتكرر والأدلة طويلة الأمد"
+      },
+      {
+        "type": "paragraph",
+        "text": "يتكيف الدماغ مع التعرض الشديد المتكرر، وقد يظهر التحمل، لكن الحاجة إلى كمية أكبر للشعور بالأثر ليست حماية من الضرر. وقد تسهم تغيرات المكافأة والضغط والتحكم التنفيذي في اضطراب استخدام الكحول، وهو قابل للعلاج وليس عيبا في الشخصية. وقد يؤدي الانسحاب المفاجئ لدى المعتمدين عليه إلى اختلاجات أو ارتباك شديد، لذا يلزم رأي طبي قبل التوقف دون إشراف. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+      },
+      {
+        "type": "paragraph",
+        "text": "فحصت دراسة من البنك الحيوي البريطاني عام 2022 بيانات 36,678 بالغا في منتصف العمر وأعمار أكبر، ووجدت ارتباطات بين الاستهلاك وقياسات المادة الرمادية والبيضاء. كانت رصدية، فلا تثبت أن كمية محددة سببت تغيرات دماغ شخص معين، وقد تبقى عوامل مربكة. وفي المقابل لا تحول حدود الاستدلال الفردي الكحول إلى علاج لصحة الدماغ. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يسبب الشرب الشديد طويل الأمد مشكلات معرفية، وقد تضيف نواقص التغذية أذى، ومنها متلازمات فيرنيكه وكورساكوف المرتبطة بالثيامين. وليست هذه علة كل شكوى ذاكرة. ويمكن لبعض التغيرات الدماغية والمعرفية أن تتحسن مع التعافي المستمر بدرجات متفاوتة. وتزداد الهشاشة في المراهقة والنمو قبل الولادة، وقد يسبب التعرض الجنيني أذى نمائيا دائما. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "التعرف إلى الخطر ودعم التعافي"
+      },
+      {
+        "type": "paragraph",
+        "text": "تستدعي صعوبة البقاء واعيا أو بطء التنفس أو عدم انتظامه أو الاختلاجات أو الارتباك الشديد بعد الشرب تقييما إسعافيا عاجلا. لا تفترض أن النوم سيزيل الخطر، فالقهوة والحمام البارد لا يعكسان التسمم. وقد يزيد الجمع مع الأفيونيات أو المهدئات تثبيط الوظائف الحيوية. اتصل بخدمات الطوارئ المحلية عند الاشتباه بجرعة سامة. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تشمل الرعاية الفعالة علاجات نفسية وأدوية مناسبة ودعما اجتماعيا عمليا، والتعافي ممكن من دون اختزال الشخص في وصمة. يساعد فهم [الدوبامين](/articles/dopamine-brain-motivation-reward-addiction/) على تفسير تعلم المكافأة، ويقدم [تاريخ الكحول](/articles/history-of-alcohol-beer-wine-spirits/) سياقا ثقافيا. ولا يغني أي منهما عن التقييم الفردي أو خطة انسحاب تحت إشراف عند وجود اعتماد. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview"
+      },
+      {
+        "label": "المصدر · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+      },
+      {
+        "label": "المصدر · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts"
+      },
+      {
+        "label": "المصدر · www.who.int",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35246521/"
+      },
+      {
+        "label": "المصدر · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل فقدان الذاكرة هو فقدان الوعي؟",
+        "answer": "لا. قد يبقى الشخص مستيقظا خلال النوبة مع عدم تكوين ذكريات دائمة."
+      },
+      {
+        "question": "هل يؤثر الكحول في الدوبامين فقط؟",
+        "answer": "لا. يعمل على أهداف وأنظمة متعددة، منها إشارات GABA والغلوتامات."
+      },
+      {
+        "question": "هل يحمي التحمل الدماغ؟",
+        "answer": "لا. انخفاض الإحساس بالتأثير لا يثبت انعدام الضرر أو سلامة الحكم."
+      },
+      {
+        "question": "هل تتحسن وظيفة الدماغ مع التعافي؟",
+        "answer": "قد تتحسن بعض التغيرات، لكن النتائج تختلف وقد تحتاج مشكلات عصبية أو تغذوية إلى علاج."
+      },
+      {
+        "question": "هل التوقف المفاجئ آمن دائما؟",
+        "answer": "لا. قد يكون الانسحاب بعد الاعتماد خطيرا، ويلزم رأي طبي قبل التوقف دون إشراف."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/alcohol-brain-memory-emotions-behavior/",
+    "path": "/es/articles/alcohol-brain-memory-emotions-behavior/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "Alcohol y cerebro: cómo cambia la memoria, las emociones y la conducta",
+    "seoTitle": "Alcohol y cerebro: memoria, emociones y conducta",
+    "seoTitleAbsolute": true,
+    "description": "Cómo afecta el alcohol a neurotransmisores y memoria, por qué una laguna no es perder el conocimiento y qué sabemos sobre daño y recuperación.",
+    "excerpt": "Cómo afecta el alcohol a neurotransmisores y memoria, por qué una laguna no es perder el conocimiento y qué sabemos sobre daño y recuperación.",
+    "headlineHighlights": {
+      "red": "Alcohol",
+      "gold": "cerebro"
+    },
+    "keywords": [
+      "Alcohol",
+      "cerebro"
+    ],
+    "searchIntent": "Cómo afecta el alcohol a neurotransmisores y memoria, por qué una laguna no es perder el conocimiento y qué sabemos sobre daño y recuperación.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/alcohol-brain-memory-emotions-behavior.jpg",
+      "alt": "Ilustración conceptual de un cerebro dentro de un vaso con líquido ámbar",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El alcohol modifica la comunicación entre células cerebrales y afecta memoria, coordinación, juicio y emoción. La relajación inicial no significa mejor funcionamiento: la desinhibición puede coexistir con peores decisiones. Los efectos dependen de cantidad, velocidad de exposición, biología individual, medicamentos y salud; no son una transformación idéntica para todas las personas. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué afecta a varios sistemas cerebrales"
+      },
+      {
+        "type": "paragraph",
+        "text": "El etanol tiene múltiples dianas moleculares. Entre sus efectos agudos están potenciar aspectos de la señalización inhibitoria GABA y reducir aspectos de la excitación por glutamato, incluida la función de receptores NMDA. Son simplificaciones de procesos dependientes del circuito. También influye en dopamina y estrés; no se explica por un único neurotransmisor. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_729]]",
+        "caption": "Distinciones esenciales",
+        "headings": [
+          "Efecto",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "Desinhibición",
+            "Menor control, no mejor juicio"
+          ],
+          [
+            "Laguna",
+            "Fallo al formar recuerdos, incluso despierto"
+          ],
+          [
+            "Tolerancia",
+            "Adaptación, no protección contra daño"
+          ],
+          [
+            "Abstinencia con dependencia",
+            "Puede requerir atención médica urgente"
+          ],
+          [
+            "Recuperación",
+            "Algunos cambios mejoran; los resultados varían"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Los sistemas prefrontales intervienen en planificación y control de impulsos, el cerebelo en coordinación y el hipocampo en nuevos recuerdos. Alterarlos explica hablar con seguridad mientras se decide peor, perder equilibrio u olvidar una conversación. Parecer sociable o poder caminar no demuestra que el juicio esté intacto ni garantiza seguridad. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "Las lagunas afectan a la formación de recuerdos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una laguna alcohólica es una falta de recuerdo de acontecimientos durante la intoxicación. No equivale a perder el conocimiento: alguien puede seguir despierto e interactuar mientras falla la consolidación de recuerdos. Las lagunas fragmentarias dejan recuerdos aislados; en las completas, ciertos acontecimientos no se almacenaron y no se recuperan simplemente esforzándose. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una subida rápida de la concentración de alcohol favorece las lagunas. Otros sedantes y algunos medicamentos aumentan el peligro. La laguna no demuestra inconsciencia, ni permite reconstruir exactamente lo sucedido. Es una señal de deterioro importante, no un hito normal o inocuo del consumo. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)"
+      },
+      {
+        "type": "subheading",
+        "text": "Emociones, desinhibición y sueño"
+      },
+      {
+        "type": "paragraph",
+        "text": "Puede cambiar el procesamiento emocional y reducir el control conductual, con respuestas variables. No vuelve inevitablemente agresiva, sincera o sociable a toda persona. La sedación tampoco es sueño reparador: puede alterar su organización y afectar al día siguiente. Nuestro artículo sobre [ritmos circadianos](/articles/biological-clock-circadian-rhythms/) distingue el horario biológico de la simple somnolencia. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "Exposición repetida y evidencia a largo plazo"
+      },
+      {
+        "type": "paragraph",
+        "text": "La exposición intensa repetida provoca adaptaciones. La tolerancia no protege: necesitar más alcohol para notar efectos no elimina el daño. Cambios en recompensa, estrés y control pueden contribuir al trastorno por consumo de alcohol, una condición tratable. La abstinencia brusca en personas dependientes puede causar convulsiones o confusión grave; conviene asesoramiento médico antes de suspender sin supervisión. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un estudio observacional de UK Biobank de 2022 examinó a 36.678 adultos de mediana edad y mayores y encontró asociaciones entre consumo y medidas de materia gris y blanca. No demuestra que una cantidad concreta causara los cambios de un individuo; pueden persistir factores de confusión. Esa limitación tampoco convierte el alcohol en un tratamiento cerebral. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El consumo intenso prolongado puede causar problemas cognitivos, y deficiencias nutricionales como la de tiamina pueden añadir lesiones, incluidos síndromes de Wernicke-Korsakoff. No toda queja de memoria tiene esa explicación. Algunas funciones mejoran durante la recuperación sostenida, de manera variable. Adolescencia y desarrollo prenatal son especialmente vulnerables, con posibles daños duraderos. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "Reconocer el peligro y apoyar la recuperación"
+      },
+      {
+        "type": "paragraph",
+        "text": "La dificultad para mantener la conciencia, respiración lenta o irregular, convulsiones o confusión intensa requieren evaluación urgente. No debe suponerse que basta con dejar dormir. Café y duchas frías no revierten una sobredosis. Mezclar alcohol con opioides u otros sedantes puede deprimir aún más funciones vitales. Ante sospecha de sobredosis, contactar con emergencias locales. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La atención puede combinar tratamientos psicológicos, medicamentos adecuados y apoyo social práctico. La recuperación es posible sin reducir a nadie a una etiqueta. Comprender la [dopamina](/articles/dopamine-brain-motivation-reward-addiction/) explica aprendizaje de recompensa, y la [historia del alcohol](/articles/history-of-alcohol-beer-wine-spirits/) aporta contexto cultural. No sustituyen evaluación individual ni retirada supervisada cuando existe dependencia. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview"
+      },
+      {
+        "label": "Fuente · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+      },
+      {
+        "label": "Fuente · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts"
+      },
+      {
+        "label": "Fuente · www.who.int",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35246521/"
+      },
+      {
+        "label": "Fuente · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Una laguna equivale a perder el conocimiento?",
+        "answer": "No. Es posible permanecer despierto sin formar recuerdos duraderos."
+      },
+      {
+        "question": "¿El alcohol solo afecta a la dopamina?",
+        "answer": "No. Actúa en múltiples dianas, incluidas señales GABA y glutamato."
+      },
+      {
+        "question": "¿La tolerancia protege el cerebro?",
+        "answer": "No. Notar menos efectos no demuestra ausencia de daño ni juicio intacto."
+      },
+      {
+        "question": "¿Puede mejorar la función cerebral durante la recuperación?",
+        "answer": "Algunos cambios mejoran, pero varía entre personas y ciertos problemas nutricionales o neurológicos requieren tratamiento."
+      },
+      {
+        "question": "¿Siempre es seguro dejarlo de golpe?",
+        "answer": "No. La abstinencia tras dependencia puede ser peligrosa; es importante asesoramiento médico antes de suspender sin supervisión."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/alcohol-brain-memory-emotions-behavior/",
+    "path": "/fr/articles/alcohol-brain-memory-emotions-behavior/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "Alcool et cerveau : comment la consommation modifie mémoire et comportement",
+    "seoTitle": "Alcool et cerveau : mémoire, émotions et comportement",
+    "seoTitleAbsolute": true,
+    "description": "Neurotransmetteurs, trous noirs, émotions et rétablissement : comprendre les effets cérébraux de l’alcool et les limites des études.",
+    "excerpt": "Neurotransmetteurs, trous noirs, émotions et rétablissement : comprendre les effets cérébraux de l’alcool et les limites des études.",
+    "headlineHighlights": {
+      "red": "Alcool",
+      "gold": "cerveau"
+    },
+    "keywords": [
+      "Alcool",
+      "cerveau"
+    ],
+    "searchIntent": "Neurotransmetteurs, trous noirs, émotions et rétablissement : comprendre les effets cérébraux de l’alcool et les limites des études.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/alcohol-brain-memory-emotions-behavior.jpg",
+      "alt": "Illustration conceptuelle d’un cerveau dans un verre de liquide ambré",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "L’alcool modifie la communication entre cellules cérébrales, affectant mémoire, coordination, jugement et émotions. La détente initiale ne signifie pas que le cerveau fonctionne mieux : une désinhibition peut accompagner une moins bonne prise de décision. Les effets dépendent notamment de la quantité, de la rapidité d’exposition, de la biologie, des médicaments et de la santé. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi plusieurs systèmes sont touchés"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’éthanol agit sur plusieurs cibles moléculaires. Ses effets aigus comprennent un renforcement de certaines transmissions inhibitrices GABA et une réduction de certaines transmissions excitatrices du glutamate, notamment via les récepteurs NMDA. Ces descriptions simplifient des processus dépendant des circuits. La dopamine et les systèmes de stress interviennent aussi : aucun neurotransmetteur unique ne résume l’action de l’alcool. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_729]]",
+        "caption": "Distinctions essentielles",
+        "headings": [
+          "Effet",
+          "Signification"
+        ],
+        "rows": [
+          [
+            "Désinhibition",
+            "Moins de freins, pas un meilleur jugement"
+          ],
+          [
+            "Trou noir",
+            "Défaut de formation des souvenirs malgré un éveil possible"
+          ],
+          [
+            "Tolérance",
+            "Adaptation, sans protection contre les dommages"
+          ],
+          [
+            "Sevrage avec dépendance",
+            "Peut nécessiter des soins urgents"
+          ],
+          [
+            "Rétablissement",
+            "Certaines fonctions peuvent s’améliorer, de façon variable"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Les régions préfrontales participent à la planification et au contrôle des impulsions, le cervelet à la coordination, et l’hippocampe à la formation des souvenirs. Leur perturbation explique qu’une personne puisse parler avec assurance tout en décidant moins bien, perdre l’équilibre ou oublier ensuite une conversation. La sociabilité apparente ou la capacité à marcher ne prouvent pas une absence d’altération. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "Le trou noir touche la formation des souvenirs"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un trou noir alcoolique est une lacune concernant des événements vécus pendant l’intoxication. Il diffère d’une perte de connaissance : une personne peut rester éveillée et interagir alors que la consolidation des nouveaux souvenirs est perturbée. Les épisodes fragmentaires laissent des souvenirs épars ; dans les formes complètes, certains événements n’ont pas été enregistrés et ne se récupèrent pas par un simple effort. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une hausse rapide de l’alcoolémie favorise les trous noirs. D’autres substances sédatives et certains médicaments augmentent les dangers. Une lacune ne prouve pas une inconscience, et l’absence de souvenir ne permet pas de reconstituer exactement les faits. C’est un signe d’altération importante, pas une étape banale ou sans danger de la consommation. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)"
+      },
+      {
+        "type": "subheading",
+        "text": "Émotions, désinhibition et sommeil"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’alcool peut modifier le traitement émotionnel et réduire les freins comportementaux, avec des réponses variables. Il ne rend pas automatiquement agressif, sincère ou sociable. La sédation diffère aussi d’un sommeil réparateur : l’organisation du sommeil peut être perturbée et le lendemain difficile. Notre article sur les [rythmes circadiens](/articles/biological-clock-circadian-rhythms/) distingue timing biologique et simple somnolence. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "Exposition répétée et données à long terme"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une exposition importante répétée entraîne des adaptations. La tolérance ne protège pas : avoir besoin de davantage d’alcool pour ressentir un effet ne supprime pas les dommages. Des changements de récompense, de stress et de contrôle peuvent contribuer au trouble de l’usage de l’alcool, qui se traite. Un sevrage brutal peut provoquer convulsions ou confusion sévère ; une dépendance nécessite un avis médical avant un arrêt non encadré. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une étude de 2022 portant sur 36 678 adultes d’âge moyen ou avancé de la UK Biobank a observé des associations entre consommation et mesures de substance grise et blanche. Cette étude observationnelle ne prouve pas qu’une quantité précise a causé les changements d’un individu ; des facteurs confondants peuvent subsister. Cette limite ne transforme pas pour autant l’alcool en traitement cérébral. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une consommation importante prolongée peut provoquer des difficultés cognitives ; des carences, notamment en thiamine, peuvent ajouter des lésions comme les syndromes de Wernicke-Korsakoff. Tout problème de mémoire ne relève pas de ce mécanisme. Certaines fonctions s’améliorent avec un rétablissement durable, de façon variable. Adolescence et développement prénatal sont particulièrement vulnérables, avec des conséquences durables possibles. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "Reconnaître le danger et accompagner le rétablissement"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une conscience difficile à maintenir, une respiration lente ou irrégulière, des convulsions ou une confusion sévère après consommation imposent une évaluation urgente. Il ne faut pas simplement laisser la personne dormir. Café et douche froide ne neutralisent pas le surdosage. L’association avec opioïdes ou autres sédatifs peut aggraver la dépression des fonctions vitales. Contacter les urgences locales en cas de suspicion. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les soins peuvent associer psychothérapie, médicaments adaptés et soutien social concret. Le rétablissement est possible sans réduire une personne à une étiquette. Comprendre la [dopamine](/articles/dopamine-brain-motivation-reward-addiction/) éclaire la récompense, et [l’histoire de l’alcool](/articles/history-of-alcohol-beer-wine-spirits/) apporte un contexte culturel. Aucun de ces articles ne remplace une évaluation ou un sevrage médical encadré. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview"
+      },
+      {
+        "label": "Source · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+      },
+      {
+        "label": "Source · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts"
+      },
+      {
+        "label": "Source · www.who.int",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35246521/"
+      },
+      {
+        "label": "Source · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Un trou noir est-il une perte de connaissance ?",
+        "answer": "Non. Une personne peut rester éveillée sans former de souvenirs durables."
+      },
+      {
+        "question": "L’alcool touche-t-il seulement la dopamine ?",
+        "answer": "Non. Il agit sur plusieurs cibles, notamment les systèmes GABA et glutamate."
+      },
+      {
+        "question": "La tolérance protège-t-elle le cerveau ?",
+        "answer": "Non. Ressentir moins d’effets ne prouve ni innocuité ni jugement intact."
+      },
+      {
+        "question": "Le cerveau peut-il s’améliorer pendant le rétablissement ?",
+        "answer": "Certaines fonctions peuvent s’améliorer, mais les résultats varient et des problèmes nutritionnels ou neurologiques nécessitent des soins."
+      },
+      {
+        "question": "Peut-on toujours arrêter brutalement ?",
+        "answer": "Non. Un sevrage en cas de dépendance peut être dangereux ; un avis médical est important avant un arrêt sans supervision."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/alex-parrot-irene-pepperberg-animal-intelligence/",
     "path": "/ar/articles/alex-parrot-irene-pepperberg-animal-intelligence/",
     "kind": "article",
@@ -81650,6 +82196,528 @@
       "gold": "impact mondial"
     },
     "readingTimeMinutes": 19
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/biological-clock-circadian-rhythms/",
+    "path": "/ar/articles/biological-clock-circadian-rhythms/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "الساعة البيولوجية: كيف تنظم الإيقاعات اليومية حياتنا؟",
+    "seoTitle": "الساعة البيولوجية والإيقاعات اليومية: كيف تعمل؟",
+    "seoTitleAbsolute": true,
+    "description": "من الضوء والميلاتونين إلى اضطراب السفر والعمل بالمناوبات، شرح علمي للساعات الجزيئية ودورها في النوم والصحة.",
+    "excerpt": "من الضوء والميلاتونين إلى اضطراب السفر والعمل بالمناوبات، شرح علمي للساعات الجزيئية ودورها في النوم والصحة.",
+    "headlineHighlights": {
+      "red": "الساعة البيولوجية",
+      "gold": "الإيقاعات اليومية"
+    },
+    "keywords": [
+      "الساعة البيولوجية",
+      "الإيقاعات اليومية"
+    ],
+    "searchIntent": "من الضوء والميلاتونين إلى اضطراب السفر والعمل بالمناوبات، شرح علمي للساعات الجزيئية ودورها في النوم والصحة.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/biological-clock-circadian-rhythms.jpg",
+      "alt": "رسم تصوري لشخص نائم ودماغ وساعة تربط النهار بالليل",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "تمكن الساعة البيولوجية الجسم من توقع النهار والليل، لا مجرد الاستجابة لهما. والإيقاعات اليومية دورات تنشأ داخليا وتستغرق نحو 24 ساعة، وتؤثر في النوم واليقظة والحرارة والهرمونات والاستقلاب. يمكن تعديل توقيتها، لكن تغيير مناوبة العمل أو المنطقة الزمنية لا يعيد ضبط جميع أعضاء الجسم فورا. [المصدر · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      },
+      {
+        "type": "heading",
+        "text": "شبكة من الساعات في أنحاء الجسم"
+      },
+      {
+        "type": "paragraph",
+        "text": "تساعد النواة فوق التصالبية، وهي بنية صغيرة في تحت المهاد، على تنسيق التوقيت اليومي. وتصلها معلومات الضوء عبر مسارات من شبكية العين. وتوجد ساعات أيضا في الكبد وأعضاء أخرى. لذلك تشبه هذه النواة قائد أوركسترا ينسق شبكة موزعة أكثر من كونها مفتاحا واحدا يتحكم مباشرة في كل حدث خلوي. [المصدر · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_726]]",
+        "caption": "حقائق عن التوقيت البيولوجي",
+        "headings": [
+          "العنصر",
+          "الدور"
+        ],
+        "rows": [
+          [
+            "الإيقاع اليومي",
+            "دورة داخلية تقارب 24 ساعة"
+          ],
+          [
+            "النواة فوق التصالبية",
+            "تنسق التوقيت اعتمادا على ضوء الشبكية"
+          ],
+          [
+            "ضغط النوم",
+            "يزداد مع اليقظة ويختلف عن التوقيت اليومي"
+          ],
+          [
+            "النمط الزمني",
+            "تفضيل فردي للمواعيد وليس تشخيصا"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "داخل خلايا الثدييات تساعد بروتينات منها CLOCK وBMAL1 على تنشيط جينات مثل PER وCRY. ومع تراكم نواتجها تعود لتثبط أجزاء من العملية، ثم يسمح تحللها ببدء دورة جديدة. وتتفاعل حلقات التغذية الراجعة الجزيئية مع جينات كثيرة. وهكذا يستمر الإيقاع حتى من دون ساعة خارجية، مع بقائه قابلا للتأثر بالإشارات البيئية. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      },
+      {
+        "type": "heading",
+        "text": "كيف يغير الضوء التوقيت الداخلي؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "الضوء إشارة مزامنة رئيسية تساعد على مواءمة الإيقاع الداخلي مع اليوم الخارجي. ويتوقف تأثيره على وقت وصوله إلى العين وشدته ومدته وطيفه. وقد يؤخر ضوء المساء التوقيت الداخلي في ظروف معينة. والمسألة أعقد من وصف كل شاشة بالضارة، إذ يهم مجمل التعرض وتوقيته والسلوك الذي يبقي الشخص مستيقظا. [المصدر · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يشير الميلاتونين، الذي تفرزه الغدة الصنوبرية تحت تحكم النظام اليومي، عادة إلى الليل البيولوجي. لكنه ليس مفتاحا يضمن النوم. كما تؤثر الوجبات والنشاط والمواعيد الاجتماعية في التوقيت، خاصة في الأنسجة الطرفية. ولا تتكيف الساعات كلها بالسرعة نفسها، ما يساعد على تفسير تأثير اضطراب السفر في الشهية والهضم إلى جانب النوم. [المصدر · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms)"
+      },
+      {
+        "type": "subheading",
+        "text": "التوقيت اليومي يختلف عن ضغط النوم"
+      },
+      {
+        "type": "paragraph",
+        "text": "يميز نموذج العمليتين بين التوقيت اليومي وضغط النوم الاستتبابي، الذي يزداد عادة أثناء اليقظة وينخفض أثناء النوم. ويساهم تفاعلهما في تحديد احتمال النوم والشعور باليقظة. وقد يشعر المتعب بنشاط مؤقت عندما يدعم النظام اليومي الاستيقاظ. لذلك لا يمحو النوم المتأخر في صباح واحد ببساطة آثار جدول مضطرب باستمرار. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26762182/)"
+      },
+      {
+        "type": "heading",
+        "text": "اكتشافات غيرت علم النوم"
+      },
+      {
+        "type": "paragraph",
+        "text": "كرمت جائزة نوبل للطب أو علم وظائف الأعضاء عام 2017 جيفري هول ومايكل روسباش ومايكل يونغ لاكتشاف آليات جزيئية تتحكم في الإيقاعات اليومية. وساعد عملهم على ذباب الفاكهة في كشف تنظيم بروتينات الساعة لإنتاجها. وتشترك الساعات البشرية في مبادئ مهمة مع هذه النتائج، لكن آليات الذباب والثدييات ليست مخططات متطابقة. [المصدر · www.nobelprize.org](https://www.nobelprize.org/prizes/medicine/2017/summary/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      },
+      {
+        "type": "heading",
+        "text": "الأنماط الزمنية والعمل بالمناوبات والصحة"
+      },
+      {
+        "type": "paragraph",
+        "text": "يصف النمط الزمني اختلاف تفضيل مواعيد النوم والنشاط. وتشارك فيه السن والجينات والبيئة، فلا يعني الميل إلى السهر كسلا أو مرضا تلقائيا. وتظهر المشكلات عندما يتعارض التوقيت الداخلي باستمرار مع المواعيد المفروضة. قد تسبب المناوبات والسفر السريع نعاسا وضعف انتباه ومخاطر سلامة. وترتبط الاضطرابات اليومية بأمراض في دراسات طويلة، لكن الارتباط لا يثبت أن الساعة وحدها تسببها. [المصدر · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يشمل تقييم الاضطراب المستمر تاريخ النوم ومذكراته وقياس النشاط الحركي أو فحوصا أخرى عند الحاجة. ولا تشخص الأجهزة الاستهلاكية اضطراب الساعة وحدها. وتساعد فرص النوم المنتظمة والضوء الملائم في المزامنة، لكن العلاج يعتمد على المشكلة المحددة. ويتطلب الميلاتونين والضوء الساطع مراعاة التوقيت والموانع والتداخلات، ولا توجد جرعة أو خطة واحدة تناسب الجميع. [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders) [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment)"
+      },
+      {
+        "type": "paragraph",
+        "text": "التوقيت ليس سوى جزء من بيولوجيا النوم. يناقش مقال [السير أثناء النوم](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) الاستيقاظ غير المكتمل، بينما يشرح مقال [الكحول والدماغ](/articles/alcohol-brain-memory-emotions-behavior/) الفرق بين التهدئة والنوم الصحي."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · nigms.nih.gov",
+        "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
+      },
+      {
+        "label": "المصدر · www.nhlbi.nih.gov",
+        "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27990019/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26762182/"
+      },
+      {
+        "label": "المصدر · www.nobelprize.org",
+        "url": "https://www.nobelprize.org/prizes/medicine/2017/summary/"
+      },
+      {
+        "label": "المصدر · www.nhlbi.nih.gov",
+        "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل تستغرق الساعة البيولوجية 24 ساعة بالضبط؟",
+        "answer": "دورتها الداخلية تقارب 24 ساعة، وتساعد الإشارات البيئية على مزامنتها مع اليوم."
+      },
+      {
+        "question": "هل الميلاتونين مفتاح للنوم؟",
+        "answer": "لا. يشير إلى الليل البيولوجي، بينما يتأثر النوم أيضا بضغط النوم وظروف أخرى."
+      },
+      {
+        "question": "لماذا يؤثر اضطراب السفر في الهضم؟",
+        "answer": "للأعضاء الاستقلابية إيقاعات أيضا، وقد تتكيف بتوقيت مختلف عن بقية الجسم."
+      },
+      {
+        "question": "هل الميل للسهر اضطراب؟",
+        "answer": "لا. النمط المسائي وحده ليس اضطرابا، لكن التأثر المستمر للحياة يستحق التقييم."
+      },
+      {
+        "question": "هل تشخص الساعة الذكية اضطراب الإيقاع؟",
+        "answer": "لا. يعتمد التشخيص على التاريخ السريري والفحوص المناسبة، وليس تقديرات جهاز استهلاكي."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/biological-clock-circadian-rhythms/",
+    "path": "/es/articles/biological-clock-circadian-rhythms/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "El reloj biológico: cómo los ritmos circadianos organizan la vida diaria",
+    "seoTitle": "Reloj biológico: cómo funcionan los ritmos circadianos",
+    "seoTitleAbsolute": true,
+    "description": "Luz, sueño, hormonas y desfase horario: la ciencia de los relojes corporales y los límites de los consejos universales.",
+    "excerpt": "Luz, sueño, hormonas y desfase horario: la ciencia de los relojes corporales y los límites de los consejos universales.",
+    "headlineHighlights": {
+      "red": "reloj biológico",
+      "gold": "ritmos circadianos"
+    },
+    "keywords": [
+      "reloj biológico",
+      "ritmos circadianos"
+    ],
+    "searchIntent": "Luz, sueño, hormonas y desfase horario: la ciencia de los relojes corporales y los límites de los consejos universales.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/biological-clock-circadian-rhythms.jpg",
+      "alt": "Ilustración conceptual del sueño, el cerebro y un reloj de día y noche",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El reloj biológico permite anticipar el día y la noche. Los ritmos circadianos son ciclos generados internamente que duran aproximadamente 24 horas. Influyen en sueño, atención, temperatura, hormonas y metabolismo. Su horario puede ajustarse, pero cambiar de turno o de huso horario no pone en hora instantáneamente a todo el organismo. [Fuente · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      },
+      {
+        "type": "heading",
+        "text": "Una red de relojes en el organismo"
+      },
+      {
+        "type": "paragraph",
+        "text": "El núcleo supraquiasmático, una pequeña estructura del hipotálamo, coordina gran parte de esta organización temporal. Recibe información luminosa desde la retina. El hígado y otros órganos también tienen relojes propios. Funciona más como un director que coordina una orquesta distribuida que como un interruptor único para cada acontecimiento celular. [Fuente · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_726]]",
+        "caption": "Datos sobre el tiempo biológico",
+        "headings": [
+          "Componente",
+          "Función"
+        ],
+        "rows": [
+          [
+            "Ritmo circadiano",
+            "Ciclo interno cercano a 24 horas"
+          ],
+          [
+            "Núcleo supraquiasmático",
+            "Coordina horarios con información luminosa retinal"
+          ],
+          [
+            "Presión de sueño",
+            "Aumenta con la vigilia y difiere del ritmo circadiano"
+          ],
+          [
+            "Cronotipo",
+            "Preferencia horaria individual, no un diagnóstico"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "En células de mamíferos, proteínas como CLOCK y BMAL1 ayudan a activar genes como PER y CRY. Sus productos se acumulan e inhiben parte del proceso; su degradación permite iniciar otro ciclo. Estas retroalimentaciones interactúan con muchos otros genes. Así puede mantenerse una actividad rítmica sin un reloj externo, aunque siga siendo sensible al ambiente. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      },
+      {
+        "type": "heading",
+        "text": "Cómo cambia la luz nuestra hora interna"
+      },
+      {
+        "type": "paragraph",
+        "text": "La luz es una señal sincronizadora fundamental: ayuda a alinear los ritmos internos con el día exterior. Su efecto depende del momento, intensidad, duración y composición espectral. La luz vespertina puede retrasar el reloj en determinadas condiciones. No basta con declarar perjudicial cualquier pantalla: también importan la exposición total y las actividades que prolongan la vigilia. [Fuente · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La melatonina, producida por la glándula pineal bajo control circadiano, señala normalmente la noche biológica. No es un interruptor que garantice dormir. Comidas, actividad y horarios sociales también influyen, especialmente en tejidos periféricos. Los relojes pueden reajustarse a velocidades distintas, lo que ayuda a explicar cambios digestivos y de apetito durante el desfase horario. [Fuente · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms)"
+      },
+      {
+        "type": "subheading",
+        "text": "El ritmo circadiano no es la presión de sueño"
+      },
+      {
+        "type": "paragraph",
+        "text": "El modelo de dos procesos distingue el ritmo circadiano de la presión homeostática, que suele aumentar durante la vigilia y disminuir al dormir. Su interacción influye en el sueño y la atención. Una persona cansada puede sentirse temporalmente más alerta cuando el sistema circadiano favorece la vigilia. Dormir hasta tarde una mañana no borra automáticamente un horario alterado repetidamente. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26762182/)"
+      },
+      {
+        "type": "heading",
+        "text": "Descubrimientos que cambiaron la ciencia del sueño"
+      },
+      {
+        "type": "paragraph",
+        "text": "El Nobel de Fisiología o Medicina de 2017 reconoció a Jeffrey C. Hall, Michael Rosbash y Michael W. Young por descubrir mecanismos moleculares de los ritmos circadianos. Su trabajo en moscas de la fruta mostró cómo las proteínas regulan su propia producción. Los relojes humanos comparten principios importantes, aunque los mecanismos de insectos y mamíferos no son idénticos. [Fuente · www.nobelprize.org](https://www.nobelprize.org/prizes/medicine/2017/summary/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      },
+      {
+        "type": "heading",
+        "text": "Cronotipos, turnos y salud"
+      },
+      {
+        "type": "paragraph",
+        "text": "El cronotipo describe preferencias de horario para dormir y estar activo. Influyen edad, genes y ambiente; ser vespertino no es pereza ni una enfermedad automática. El conflicto persistente con horarios obligatorios puede causar problemas. Turnos y viajes rápidos pueden reducir la atención y aumentar riesgos. Las asociaciones con enfermedades crónicas no demuestran que el reloj sea su única causa. [Fuente · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La evaluación puede incluir historia del sueño, diarios y, cuando corresponda, actigrafía u otras pruebas. Los dispositivos comerciales no diagnostican por sí solos un trastorno circadiano. La regularidad y la luz bien programada pueden ayudar, pero el tratamiento depende del problema. Melatonina y luz intensa requieren considerar horario, contraindicaciones e interacciones; no existe una pauta universal. [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders) [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El horario es solo una parte de la biología del sueño. Nuestro artículo sobre [sonambulismo](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) aborda los despertares incompletos; el de [alcohol y cerebro](/articles/alcohol-brain-memory-emotions-behavior/) distingue sedación y sueño saludable."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · nigms.nih.gov",
+        "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
+      },
+      {
+        "label": "Fuente · www.nhlbi.nih.gov",
+        "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27990019/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26762182/"
+      },
+      {
+        "label": "Fuente · www.nobelprize.org",
+        "url": "https://www.nobelprize.org/prizes/medicine/2017/summary/"
+      },
+      {
+        "label": "Fuente · www.nhlbi.nih.gov",
+        "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿El reloj dura exactamente 24 horas?",
+        "answer": "Su período interno es aproximadamente de 24 horas. Las señales ambientales lo sincronizan con el día."
+      },
+      {
+        "question": "¿La melatonina es un interruptor del sueño?",
+        "answer": "No. Señala la noche biológica, pero también intervienen la presión de sueño y otras condiciones."
+      },
+      {
+        "question": "¿Por qué el desfase horario afecta a la digestión?",
+        "answer": "Los órganos metabólicos tienen ritmos propios que pueden ajustarse a velocidades diferentes."
+      },
+      {
+        "question": "¿Ser noctámbulo es un trastorno?",
+        "answer": "No. Un cronotipo vespertino por sí solo no lo es; el deterioro persistente requiere evaluación individual."
+      },
+      {
+        "question": "¿Un reloj inteligente diagnostica trastornos circadianos?",
+        "answer": "No. Se necesitan historia clínica y pruebas adecuadas; las estimaciones comerciales no constituyen un diagnóstico."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/biological-clock-circadian-rhythms/",
+    "path": "/fr/articles/biological-clock-circadian-rhythms/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "L’horloge biologique : comment les rythmes circadiens organisent nos vies",
+    "seoTitle": "Horloge biologique : comprendre les rythmes circadiens",
+    "seoTitleAbsolute": true,
+    "description": "Lumière, sommeil, hormones et décalage horaire : comprendre les horloges du corps et les limites des conseils universels.",
+    "excerpt": "Lumière, sommeil, hormones et décalage horaire : comprendre les horloges du corps et les limites des conseils universels.",
+    "headlineHighlights": {
+      "red": "horloge biologique",
+      "gold": "rythmes circadiens"
+    },
+    "keywords": [
+      "horloge biologique",
+      "rythmes circadiens"
+    ],
+    "searchIntent": "Lumière, sommeil, hormones et décalage horaire : comprendre les horloges du corps et les limites des conseils universels.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/biological-clock-circadian-rhythms.jpg",
+      "alt": "Illustration conceptuelle du sommeil, du cerveau et d’une horloge jour-nuit",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "L’horloge biologique permet à l’organisme d’anticiper le jour et la nuit. Les rythmes circadiens sont des cycles produits de l’intérieur, d’une durée proche de 24 heures. Ils influencent sommeil, vigilance, température, hormones et métabolisme. Leur horaire peut évoluer, mais changer de fuseau ou de travail ne remet pas instantanément tout le corps à l’heure. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      },
+      {
+        "type": "heading",
+        "text": "Un réseau d’horloges dans tout le corps"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le noyau suprachiasmatique, situé dans l’hypothalamus, coordonne une grande partie de cette organisation temporelle. Il reçoit des informations lumineuses provenant de la rétine. Le foie et d’autres organes possèdent aussi leurs propres horloges. Ce noyau ressemble davantage à un chef d’orchestre qu’à un interrupteur contrôlant directement chaque événement cellulaire. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_726]]",
+        "caption": "Repères sur le temps biologique",
+        "headings": [
+          "Composante",
+          "Rôle"
+        ],
+        "rows": [
+          [
+            "Rythme circadien",
+            "Cycle interne proche de 24 heures"
+          ],
+          [
+            "Noyau suprachiasmatique",
+            "Coordonne le timing grâce à la lumière rétinienne"
+          ],
+          [
+            "Pression de sommeil",
+            "Augmente avec l’éveil, distincte du rythme circadien"
+          ],
+          [
+            "Chronotype",
+            "Préférence horaire individuelle, sans valeur diagnostique"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Dans les cellules des mammifères, CLOCK et BMAL1 contribuent à activer des gènes comme PER et CRY. Leurs produits s’accumulent puis freinent une partie du processus ; leur dégradation permet ensuite un nouveau cycle. Ces boucles moléculaires interagissent avec de nombreux autres gènes. Une activité rythmique peut ainsi persister sans indication horaire extérieure, tout en restant sensible à l’environnement. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      },
+      {
+        "type": "heading",
+        "text": "Comment la lumière règle l’heure intérieure"
+      },
+      {
+        "type": "paragraph",
+        "text": "La lumière est un synchroniseur majeur : elle contribue à aligner les rythmes internes sur le jour extérieur. Son effet dépend de l’heure, de l’intensité, de la durée et du spectre lumineux. Une lumière vespérale peut retarder l’horloge dans certaines conditions. Cela ne revient pas à déclarer tout écran nocif : l’exposition totale et les activités qui prolongent l’éveil comptent aussi. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La mélatonine, produite par la glande pinéale sous contrôle circadien, signale normalement la nuit biologique. Elle ne garantit pas le sommeil comme un interrupteur. Repas, activité et horaires sociaux influencent également le système, notamment les tissus périphériques. Les horloges ne s’ajustent pas toutes à la même vitesse, ce qui éclaire les troubles digestifs et de l’appétit du décalage horaire. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms)"
+      },
+      {
+        "type": "subheading",
+        "text": "L’horloge n’est pas la pression de sommeil"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le modèle à deux processus distingue le rythme circadien de la pression homéostatique de sommeil, qui augmente généralement pendant l’éveil et diminue pendant le sommeil. Leur interaction influence l’endormissement et la vigilance. Une personne fatiguée peut retrouver temporairement de l’éveil sous l’effet circadien. Une grasse matinée ne suffit donc pas à effacer un horaire régulièrement perturbé. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26762182/)"
+      },
+      {
+        "type": "heading",
+        "text": "Les découvertes qui ont transformé la recherche"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le prix Nobel de physiologie ou médecine 2017 a récompensé Jeffrey C. Hall, Michael Rosbash et Michael W. Young pour leurs découvertes sur les mécanismes moléculaires des rythmes circadiens. Leurs travaux chez la drosophile ont montré comment des protéines règlent leur propre production. Des principes sont communs aux horloges humaines, mais les mécanismes des insectes et des mammifères ne sont pas identiques. [Source · www.nobelprize.org](https://www.nobelprize.org/prizes/medicine/2017/summary/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      },
+      {
+        "type": "heading",
+        "text": "Chronotypes, travail posté et santé"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le chronotype décrit les préférences horaires de sommeil et d’activité. Âge, gènes et environnement y contribuent ; être du soir n’est ni de la paresse ni automatiquement une maladie. Un conflit durable avec les horaires imposés peut toutefois poser problème. Travail posté et voyages rapides peuvent diminuer la vigilance. Les associations avec des maladies chroniques ne prouvent pas que l’horloge en soit l’unique cause. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’évaluation peut s’appuyer sur l’histoire du sommeil, un agenda et, si nécessaire, l’actigraphie ou d’autres examens. Une montre connectée ne pose pas seule un diagnostic. Des horaires réguliers et une lumière bien programmée peuvent aider, mais le traitement dépend du trouble. Mélatonine et luminothérapie nécessitent de considérer horaire, contre-indications et interactions ; aucun dosage ou calendrier ne convient universellement. [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le timing n’explique pas toute la biologie du sommeil. Notre article sur le [somnambulisme](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) explore les éveils incomplets ; celui sur [l’alcool et le cerveau](/articles/alcohol-brain-memory-emotions-behavior/) distingue sédation et sommeil réparateur."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · nigms.nih.gov",
+        "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
+      },
+      {
+        "label": "Source · www.nhlbi.nih.gov",
+        "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27990019/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26762182/"
+      },
+      {
+        "label": "Source · www.nobelprize.org",
+        "url": "https://www.nobelprize.org/prizes/medicine/2017/summary/"
+      },
+      {
+        "label": "Source · www.nhlbi.nih.gov",
+        "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment"
+      }
+    ],
+    "faq": [
+      {
+        "question": "L’horloge dure-t-elle exactement 24 heures ?",
+        "answer": "Sa période interne est proche de 24 heures. Les signaux extérieurs la synchronisent avec la journée."
+      },
+      {
+        "question": "La mélatonine suffit-elle à endormir ?",
+        "answer": "Non. Elle signale la nuit biologique, mais le sommeil dépend aussi de la pression de sommeil et du contexte."
+      },
+      {
+        "question": "Pourquoi le décalage horaire touche-t-il la digestion ?",
+        "answer": "Les organes métaboliques possèdent aussi des rythmes, qui peuvent se réajuster à des vitesses différentes."
+      },
+      {
+        "question": "Être du soir est-il un trouble ?",
+        "answer": "Non. Un chronotype tardif seul n’est pas un trouble ; une gêne persistante nécessite une évaluation."
+      },
+      {
+        "question": "Une montre connectée peut-elle diagnostiquer un trouble ?",
+        "answer": "Non. Le diagnostic repose sur l’histoire clinique et des investigations adaptées, pas sur une estimation grand public."
+      }
+    ],
+    "readingTimeMinutes": 4
   },
   {
     "locale": "ar",
@@ -163536,6 +164604,528 @@
         "answer": "Non. La plupart ne se vendent jamais, et les renouvellements peuvent s’accumuler pendant des années. Les ventes premium sont exceptionnelles, pas habituelles."
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/dopamine-brain-motivation-reward-addiction/",
+    "path": "/ar/articles/dopamine-brain-motivation-reward-addiction/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "الدوبامين: كيف يشارك في الدافعية والمكافأة والإدمان؟",
+    "seoTitle": "الدوبامين: الدافعية والمكافأة والإدمان",
+    "seoTitleAbsolute": true,
+    "description": "شرح علمي لدور الدوبامين في التعلم والحركة والدافعية والإدمان، وحدود وصفه بمادة السعادة وادعاءات إعادة ضبط الدماغ.",
+    "excerpt": "شرح علمي لدور الدوبامين في التعلم والحركة والدافعية والإدمان، وحدود وصفه بمادة السعادة وادعاءات إعادة ضبط الدماغ.",
+    "headlineHighlights": {
+      "red": "الدوبامين",
+      "gold": "الإدمان"
+    },
+    "keywords": [
+      "الدوبامين",
+      "الإدمان"
+    ],
+    "searchIntent": "شرح علمي لدور الدوبامين في التعلم والحركة والدافعية والإدمان، وحدود وصفه بمادة السعادة وادعاءات إعادة ضبط الدماغ.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/dopamine-brain-motivation-reward-addiction.jpg",
+      "alt": "رسم تصوري لمسارات دماغية بجانب تمثيل لجزيء الدوبامين",
+      "width": 1280,
+      "height": 721
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "يساعد الدوبامين الدماغ على تعلم أهمية التجارب وحشد الجهد للسعي إليها، كما يشارك في الحركة ووظائف جسدية أخرى. لكن وصفه بأنه مادة السعادة يطمس الفرق بين الاستمتاع بشيء والرغبة فيه وتعلم توقعه. تتداخل هذه العمليات من دون أن تكون عملية واحدة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي يفعله الدوبامين؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "الدوبامين ناقل عصبي تطلقه الخلايا العصبية. يُصنع عبر مسار يبدأ بالحمض الأميني تيروزين ويمر بمركب ليفودوبا، ثم يعمل بعد إطلاقه على مستقبلات في خلايا أخرى. وتساهم نواقل وإنزيمات في تنظيم مدة الإشارة. لذلك يتحدد تأثيره بحسب المستقبل والخلية والدائرة العصبية، لا بحسب ارتفاع موحد في السعادة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK535451/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_725]]",
+        "caption": "حقائق أساسية: ناقل واحد ووظائف متعددة",
+        "headings": [
+          "النظام",
+          "الدور المثبت"
+        ],
+        "rows": [
+          [
+            "دوائر المكافأة",
+            "التعلم والدافعية وبذل الجهد"
+          ],
+          [
+            "المسار السوداوي المخططي",
+            "تنظيم الحركة"
+          ],
+          [
+            "التقييم السريري",
+            "الأعراض وحدها لا تقيس دوبامين الدماغ"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "تؤثر عائلتا المستقبلات الشبيهة بـ D1 وD2 في الإشارات الخلوية بطرق مختلفة. وتتصل عصبونات المنطقة السقيفية البطنية بمناطق منها المخطط البطني والقشرة أمام الجبهية، فتشارك في التعلم والسلوك المحفز. ويؤدي مسار آخر من المادة السوداء إلى المخطط الظهري دورا مهما في الحركة. وتتفاعل هذه الأنظمة مع نواقل عصبية عديدة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      },
+      {
+        "type": "heading",
+        "text": "التعلم من المفاجأة"
+      },
+      {
+        "type": "paragraph",
+        "text": "ربط بحث بارز نشره فولفرام شولتز وبيتر دايان وريد مونتاغيو عام 1997 نشاط عصبونات دوبامينية بخطأ توقع المكافأة، أي الفرق بين المتوقع وما حدث. ففي العصبونات المدروسة قد تثير المكافأة المفاجئة دفعة نشاط، ثم تنتقل الاستجابة مع التعلم إلى إشارة تنبئ بها، بينما قد ينخفض النشاط عند غياب مكافأة متوقعة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/9054347/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أسهم هذا الاكتشاف في وصل علم الأعصاب بنماذج التعلم المعزز، لكنه لا يعني أن جميع عصبونات الدوبامين ترمز إلى المعلومة نفسها أو أن القرار البشري يختزل في معادلة. تختلف الوظائف باختلاف مجموعات الخلايا وتوقيت الإشارات وتنظيم إطلاقها محليا. كما تتأثر الدافعية بالتعب والضغط والفرص والظروف الاجتماعية وقيمة الهدف. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/)"
+      },
+      {
+        "type": "subheading",
+        "text": "الرغبة ليست مرادفا للاستمتاع"
+      },
+      {
+        "type": "paragraph",
+        "text": "يرتبط الدوبامين بقوة بالدافع والاستعداد لبذل الجهد، بينما تشارك أنظمة أخرى، منها الإشارات الأفيونية، في المتعة نفسها. لذلك قد تصبح إشارة مألوفة شديدة الجذب حتى عندما تقل متعة التجربة التي تنبئ بها. يفيد هذا التمييز في فهم العادات والإدمان، من دون اعتبار الحماس العادي أو التشتت العرضي اضطرابا مرضيا. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      },
+      {
+        "type": "heading",
+        "text": "الإدمان يتجاوز دوائر المكافأة"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تغير المواد المسببة للإدمان إشارات المكافأة وتقوي الروابط بين المادة والإشارات المحيطة بها. كما قد يؤثر التعرض المتكرر في استجابات الضغط والعادات والتحكم التنفيذي. ويتغير الخطر بحسب الاستعداد الوراثي والمرحلة النمائية والبيئة. الإدمان حالة صحية قابلة للعلاج وليس ضعف شخصية، ولا تكفي زيادة الدوبامين وحدها لتفسير اختلاف الأشخاص في الإصابة به. [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يجمع التعافي بين العلاجات السلوكية والدعم الاجتماعي والأدوية لبعض اضطرابات استخدام المواد. ويمكن لتعديل البيئة وتقليل المحفزات أن يساعدا، لكن الرعاية تتناول الشخص وظروفه كاملة. ويوضح مقال [الكحول والدماغ](/articles/alcohol-brain-memory-emotions-behavior/) كيف تكون إشارات المكافأة جزءا واحدا من صورة بيولوجية أوسع. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "ماذا تخبرنا الأدلة السريرية؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "في مرض باركنسون يساهم فقدان الخلايا المنتجة للدوبامين في المادة السوداء في الأعراض الحركية. وهذه آلية سريرية محددة لا تثبت أن التعب أو ضعف الدافعية يدل على نقص الدوبامين. ولا تكشف تحاليل الدم أو قوائم الأعراض على الإنترنت طريقة عمله في مختلف مناطق الدماغ. يستند التقييم إلى الأعراض الفعلية والتاريخ الصحي والفحوص المناسبة. [المصدر · www.ninds.nih.gov](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)"
+      },
+      {
+        "type": "heading",
+        "text": "مشكلة ادعاءات إزالة الدوبامين"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يفيد الابتعاد عن التحقق القهري من الهاتف أو عن روتين مرهق. لكن الحديث عن طرد الدوبامين من الدماغ أو إعادة ضبط مستقبلاته خلال مدة ثابتة ليس تفسيرا طبيا مثبتا. يبقى الدوبامين ضروريا أثناء الراحة والنشاط والتواصل. ويستحق فقدان الدافعية المستمر تقييم النوم والمزاج والأدوية والصحة والظروف، بدلا من تناول مكملات ذاتيا أو تبني تشخيص كيميائي من الإنترنت. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29760524/"
+      },
+      {
+        "label": "المصدر · nida.nih.gov",
+        "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+      },
+      {
+        "label": "المصدر · www.ncbi.nlm.nih.gov",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK535451/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9054347/"
+      },
+      {
+        "label": "المصدر · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+      },
+      {
+        "label": "المصدر · www.ninds.nih.gov",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل الدوبامين مادة المتعة؟",
+        "answer": "هذا وصف ناقص. يشارك في الدافعية والتعلم، وتساهم أنظمة أخرى أيضا في الشعور بالمتعة."
+      },
+      {
+        "question": "ما خطأ توقع المكافأة؟",
+        "answer": "هو الفرق بين المكافأة المتوقعة والنتيجة، ويرتبط بنشاط مجموعات من عصبونات الدوبامين المدروسة."
+      },
+      {
+        "question": "هل ضعف الدافعية يثبت نقص الدوبامين؟",
+        "answer": "لا. تؤثر عوامل بيولوجية واجتماعية عديدة في الدافعية، ولا تثبت الأعراض نقص ناقل عصبي."
+      },
+      {
+        "question": "هل إزالة الدوبامين تعيد ضبط الدماغ؟",
+        "answer": "لا توجد إعادة ضبط كيميائية مثبتة بمدة ثابتة. ويمكن مع ذلك أن يفيد تعديل العادات المرهقة."
+      },
+      {
+        "question": "هل يمكن التعافي من الإدمان؟",
+        "answer": "نعم. تساعد الرعاية المستندة إلى الأدلة والدعم، ويختلف العلاج المناسب بحسب المادة والشخص."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/dopamine-brain-motivation-reward-addiction/",
+    "path": "/es/articles/dopamine-brain-motivation-reward-addiction/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "Dopamina: la sustancia cerebral de la motivación, la recompensa y la adicción",
+    "seoTitle": "Dopamina: motivación, recompensa y adicción",
+    "seoTitleAbsolute": true,
+    "description": "Cómo participa la dopamina en aprendizaje, esfuerzo, movimiento y adicción, y por qué no es simplemente la sustancia del placer.",
+    "excerpt": "Cómo participa la dopamina en aprendizaje, esfuerzo, movimiento y adicción, y por qué no es simplemente la sustancia del placer.",
+    "headlineHighlights": {
+      "red": "Dopamina",
+      "gold": "motivación"
+    },
+    "keywords": [
+      "Dopamina",
+      "motivación"
+    ],
+    "searchIntent": "Cómo participa la dopamina en aprendizaje, esfuerzo, movimiento y adicción, y por qué no es simplemente la sustancia del placer.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/dopamine-brain-motivation-reward-addiction.jpg",
+      "alt": "Ilustración conceptual de vías cerebrales junto a una molécula de dopamina",
+      "width": 1280,
+      "height": 721
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La dopamina ayuda al cerebro a reconocer experiencias relevantes y movilizar el esfuerzo para buscarlas. También participa en el movimiento y otras funciones corporales. Llamarla la sustancia del placer confunde disfrutar de algo, desearlo y aprender a predecirlo. Son procesos relacionados, pero diferentes. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Fuente · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué hace realmente la dopamina"
+      },
+      {
+        "type": "paragraph",
+        "text": "Es un neurotransmisor, un mensajero químico liberado por neuronas. Su síntesis parte del aminoácido tirosina y pasa por la L-DOPA. Después actúa sobre receptores celulares; transportadores y enzimas regulan la duración de la señal. Sus efectos dependen del receptor, de la célula y del circuito, no de un aumento universal de felicidad. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Fuente · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK535451/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_725]]",
+        "caption": "Datos clave: un mensajero, varias funciones",
+        "headings": [
+          "Sistema",
+          "Función establecida"
+        ],
+        "rows": [
+          [
+            "Circuitos de recompensa",
+            "Aprendizaje, motivación y esfuerzo"
+          ],
+          [
+            "Vía nigroestriada",
+            "Regulación del movimiento"
+          ],
+          [
+            "Interpretación clínica",
+            "Los síntomas solos no miden la dopamina cerebral"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Las familias de receptores D1 y D2 modifican de forma distinta la señalización celular. Neuronas del área tegmental ventral se comunican con el estriado ventral y la corteza prefrontal, participando en aprendizaje y motivación. Otra vía, desde la sustancia negra hasta el estriado dorsal, resulta especialmente importante para el movimiento. Todas interactúan con otros neurotransmisores. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Fuente · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      },
+      {
+        "type": "heading",
+        "text": "Aprender de lo inesperado"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un trabajo de Wolfram Schultz, Peter Dayan y P. Read Montague de 1997 relacionó la actividad de neuronas dopaminérgicas con el error de predicción de recompensa: la diferencia entre lo esperado y lo ocurrido. Una recompensa inesperada podía generar una descarga. Con el aprendizaje, la respuesta podía trasladarse a una señal predictiva, mientras que la ausencia de una recompensa esperada podía reducir la actividad. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/9054347/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El hallazgo acercó la neurociencia a los modelos de aprendizaje por refuerzo. No significa que todas las neuronas dopaminérgicas transmitan la misma información. Las poblaciones celulares, las escalas temporales y la liberación local cumplen funciones diferentes. La motivación también depende del cansancio, el estrés, las oportunidades, el entorno social y el valor atribuido a una meta. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Desear no equivale a disfrutar"
+      },
+      {
+        "type": "paragraph",
+        "text": "La dopamina participa intensamente en la motivación y en el esfuerzo que estamos dispuestos a realizar. El placer también involucra otros sistemas, entre ellos la señalización opioide. Una señal familiar puede resultar muy atractiva aunque la experiencia asociada sea menos satisfactoria. Esto ayuda a entender hábitos y adicción sin convertir el entusiasmo o la distracción ocasional en una enfermedad. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Fuente · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      },
+      {
+        "type": "heading",
+        "text": "La adicción va más allá de la recompensa"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las sustancias adictivas pueden alterar las señales de recompensa y reforzar asociaciones con su contexto. La exposición repetida también puede cambiar las respuestas al estrés, los hábitos y el control ejecutivo. La vulnerabilidad genética, el desarrollo y el entorno influyen en el riesgo. La adicción es un problema de salud tratable, no una debilidad moral explicada por una única descarga de dopamina. [Fuente · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La recuperación puede combinar tratamientos conductuales, apoyo social y medicamentos para determinados trastornos por consumo de sustancias. Cambiar el entorno y reducir desencadenantes puede ayudar, pero la atención debe considerar a toda la persona. Nuestro artículo sobre [alcohol y cerebro](/articles/alcohol-brain-memory-emotions-behavior/) explica por qué la recompensa es solo una parte del proceso. [Fuente · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué puede mostrar la evidencia clínica"
+      },
+      {
+        "type": "paragraph",
+        "text": "En la enfermedad de Parkinson, la pérdida de neuronas productoras de dopamina en la sustancia negra contribuye a los síntomas motores. Ese proceso específico no demuestra que el cansancio o la falta de motivación indiquen una deficiencia de dopamina. Una analítica o una lista de síntomas en internet no revela cómo funciona este sistema en todo el cerebro. [Fuente · www.ninds.nih.gov](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)"
+      },
+      {
+        "type": "heading",
+        "text": "El problema de la desintoxicación de dopamina"
+      },
+      {
+        "type": "paragraph",
+        "text": "Descansar de comprobaciones compulsivas o de una rutina agotadora puede ser útil. Sin embargo, hablar de eliminar la dopamina o reiniciar receptores en un plazo fijo no es una explicación médica establecida. La dopamina sigue siendo necesaria durante el descanso y la actividad. La desmotivación persistente requiere considerar sueño, estado de ánimo, medicación y salud, no suplementos autoprescritos ni diagnósticos químicos de internet. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Fuente · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29760524/"
+      },
+      {
+        "label": "Fuente · nida.nih.gov",
+        "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+      },
+      {
+        "label": "Fuente · www.ncbi.nlm.nih.gov",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK535451/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9054347/"
+      },
+      {
+        "label": "Fuente · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+      },
+      {
+        "label": "Fuente · www.ninds.nih.gov",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Es la dopamina la sustancia del placer?",
+        "answer": "Es una etiqueta incompleta: participa en motivación y aprendizaje, mientras que otros sistemas también intervienen en el placer."
+      },
+      {
+        "question": "¿Qué es el error de predicción de recompensa?",
+        "answer": "La diferencia entre lo esperado y el resultado, relacionada con actividad en poblaciones neuronales estudiadas."
+      },
+      {
+        "question": "¿La desmotivación demuestra dopamina baja?",
+        "answer": "No. Intervienen numerosos factores biológicos y sociales; los síntomas no demuestran una deficiencia."
+      },
+      {
+        "question": "¿Una desintoxicación de dopamina reinicia el cerebro?",
+        "answer": "No está establecido un reinicio químico en un plazo fijo. Cambiar hábitos problemáticos sí puede ayudar."
+      },
+      {
+        "question": "¿Es posible recuperarse de una adicción?",
+        "answer": "Sí. La atención basada en evidencia y el apoyo pueden favorecer la recuperación según la sustancia y la persona."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/dopamine-brain-motivation-reward-addiction/",
+    "path": "/fr/articles/dopamine-brain-motivation-reward-addiction/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "Dopamine : le messager de la motivation, de la récompense et de l’addiction",
+    "seoTitle": "Dopamine : motivation, récompense et addiction",
+    "seoTitleAbsolute": true,
+    "description": "Comment la dopamine intervient dans l’apprentissage, l’effort et l’addiction, au-delà du raccourci de la molécule du plaisir.",
+    "excerpt": "Comment la dopamine intervient dans l’apprentissage, l’effort et l’addiction, au-delà du raccourci de la molécule du plaisir.",
+    "headlineHighlights": {
+      "red": "Dopamine",
+      "gold": "motivation"
+    },
+    "keywords": [
+      "Dopamine",
+      "motivation"
+    ],
+    "searchIntent": "Comment la dopamine intervient dans l’apprentissage, l’effort et l’addiction, au-delà du raccourci de la molécule du plaisir.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/dopamine-brain-motivation-reward-addiction.jpg",
+      "alt": "Illustration conceptuelle de voies cérébrales et d’une molécule de dopamine",
+      "width": 1280,
+      "height": 721
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La dopamine aide le cerveau à repérer les expériences importantes et à mobiliser un effort pour les rechercher. Elle intervient aussi dans le mouvement et d’autres fonctions corporelles. La réduire à la molécule du plaisir efface une distinction essentielle entre apprécier une expérience, la désirer et apprendre à la prévoir. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Source · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que fait réellement la dopamine"
+      },
+      {
+        "type": "paragraph",
+        "text": "La dopamine est un neurotransmetteur, un messager chimique libéré par les neurones. Sa synthèse passe par la tyrosine, un acide aminé, puis par la L-DOPA. Elle agit sur des récepteurs cellulaires, tandis que des transporteurs et des enzymes régulent la durée du signal. Son effet dépend du récepteur et du circuit concernés, et non d’une hausse universelle du bonheur. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Source · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK535451/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_725]]",
+        "caption": "Repères : un messager, plusieurs fonctions",
+        "headings": [
+          "Système",
+          "Rôle établi"
+        ],
+        "rows": [
+          [
+            "Circuits de récompense",
+            "Apprentissage, motivation et effort"
+          ],
+          [
+            "Voie nigrostriée",
+            "Régulation du mouvement"
+          ],
+          [
+            "Interprétation clinique",
+            "Les symptômes seuls ne mesurent pas la dopamine cérébrale"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Les familles de récepteurs dites D1 et D2 modulent différemment la signalisation cellulaire. Des neurones de l’aire tegmentale ventrale communiquent avec le striatum ventral et le cortex préfrontal, participant à l’apprentissage et à la motivation. Une autre voie, de la substance noire au striatum dorsal, joue un rôle majeur dans le mouvement. Ces réseaux coopèrent avec de nombreux autres neurotransmetteurs. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Source · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      },
+      {
+        "type": "heading",
+        "text": "Apprendre grâce à la surprise"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un article majeur de Wolfram Schultz, Peter Dayan et P. Read Montague, publié en 1997, a relié l’activité de neurones dopaminergiques à l’erreur de prédiction de récompense : l’écart entre l’attendu et le résultat. Une récompense inattendue pouvait provoquer une brève activation. Avec l’apprentissage, la réponse pouvait se déplacer vers un indice annonciateur, tandis qu’une récompense absente pouvait réduire l’activité. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/9054347/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cette découverte a rapproché les neurosciences des modèles d’apprentissage par renforcement. Elle ne signifie pas que tous les neurones dopaminergiques transmettent la même information. Les populations neuronales, les durées d’action et les mécanismes locaux de libération diffèrent. La motivation dépend aussi de la fatigue, du stress, des possibilités offertes, du contexte social et de la valeur attribuée à un objectif. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Désirer ne signifie pas forcément apprécier"
+      },
+      {
+        "type": "paragraph",
+        "text": "La dopamine intervient fortement dans la motivation et l’effort que l’on accepte de fournir. Le plaisir mobilise d’autres systèmes, notamment les voies opioïdes. Un indice familier peut ainsi devenir très attirant alors que l’expérience annoncée procure moins de satisfaction. Cette distinction éclaire les habitudes et les addictions, sans transformer tout enthousiasme ou toute distraction en maladie. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Source · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      },
+      {
+        "type": "heading",
+        "text": "L’addiction dépasse la récompense"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les substances addictives peuvent modifier les signaux de récompense et renforcer les associations avec leur contexte. Une exposition répétée peut aussi transformer les réponses au stress, les habitudes et le contrôle exécutif. La vulnérabilité génétique, le développement et l’environnement influencent le risque. L’addiction est un problème de santé qui peut être traité, et non un manque de volonté expliqué par une seule poussée de dopamine. [Source · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le rétablissement peut associer psychothérapie, soutien social et, pour certains troubles liés aux substances, médicaments. Modifier l’environnement et limiter certains déclencheurs peut aider, mais la prise en charge concerne la personne entière. Notre article sur [l’alcool et le cerveau](/articles/alcohol-brain-memory-emotions-behavior/) montre pourquoi la récompense ne représente qu’une partie du mécanisme. [Source · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que montrent les données cliniques"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dans la maladie de Parkinson, la perte de neurones producteurs de dopamine dans la substance noire contribue aux troubles moteurs. Ce mécanisme précis ne permet pas de déduire qu’une fatigue ou un manque d’entrain révèle une carence en dopamine. Une prise de sang ou une liste de symptômes en ligne ne mesure pas le fonctionnement dopaminergique de l’ensemble du cerveau. [Source · www.ninds.nih.gov](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)"
+      },
+      {
+        "type": "heading",
+        "text": "Les limites de la « détox dopamine »"
+      },
+      {
+        "type": "paragraph",
+        "text": "Faire une pause dans des consultations compulsives ou une routine épuisante peut être utile. Mais parler d’évacuer la dopamine ou de réinitialiser les récepteurs selon un calendrier fixe n’est pas une explication médicale établie. La dopamine reste nécessaire au repos et pendant l’activité. Une démotivation persistante mérite d’examiner le sommeil, l’humeur, les traitements et la santé, plutôt que de s’autoprescrire des compléments. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [Source · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29760524/"
+      },
+      {
+        "label": "Source · nida.nih.gov",
+        "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+      },
+      {
+        "label": "Source · www.ncbi.nlm.nih.gov",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK535451/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9054347/"
+      },
+      {
+        "label": "Source · www.niaaa.nih.gov",
+        "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+      },
+      {
+        "label": "Source · www.ninds.nih.gov",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease"
+      }
+    ],
+    "faq": [
+      {
+        "question": "La dopamine est-elle la molécule du plaisir ?",
+        "answer": "Cette expression est incomplète. Elle participe à la motivation et à l’apprentissage, tandis que le plaisir mobilise aussi d’autres systèmes."
+      },
+      {
+        "question": "Qu’est-ce qu’une erreur de prédiction de récompense ?",
+        "answer": "C’est l’écart entre une récompense attendue et le résultat, associé à l’activité de populations neuronales étudiées."
+      },
+      {
+        "question": "Le manque de motivation prouve-t-il un déficit ?",
+        "answer": "Non. De nombreux facteurs biologiques et sociaux interviennent, et les symptômes ne prouvent pas une carence."
+      },
+      {
+        "question": "La détox dopamine réinitialise-t-elle le cerveau ?",
+        "answer": "Une réinitialisation chimique à durée fixe n’est pas établie. Modifier des habitudes problématiques peut néanmoins aider."
+      },
+      {
+        "question": "Peut-on se rétablir d’une addiction ?",
+        "answer": "Oui. Les soins fondés sur les preuves et le soutien favorisent le rétablissement, selon la substance et la situation."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",
@@ -463291,6 +464881,540 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/phobias-brain-fear-acrophobia-treatment/",
+    "path": "/ar/articles/phobias-brain-fear-acrophobia-treatment/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "الرهاب: كيف يتعلم الدماغ البشري الخوف؟",
+    "seoTitle": "الرهاب ورهاب المرتفعات: آليات الخوف والعلاج",
+    "seoTitleAbsolute": true,
+    "description": "شرح لتعلم الخوف ودوائره العصبية ورهاب المرتفعات وأدلة العلاج بالتعرض والواقع الافتراضي، من دون تشخيص ذاتي.",
+    "excerpt": "شرح لتعلم الخوف ودوائره العصبية ورهاب المرتفعات وأدلة العلاج بالتعرض والواقع الافتراضي، من دون تشخيص ذاتي.",
+    "headlineHighlights": {
+      "red": "الرهاب",
+      "gold": "الخوف"
+    },
+    "keywords": [
+      "الرهاب",
+      "الخوف"
+    ],
+    "searchIntent": "شرح لتعلم الخوف ودوائره العصبية ورهاب المرتفعات وأدلة العلاج بالتعرض والواقع الافتراضي، من دون تشخيص ذاتي.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/phobias-brain-fear-acrophobia-treatment.jpg",
+      "alt": "رسم تصوري لشخص يشعر بالخوف على شرفة مرتفعة",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "يساعد الخوف على الحماية من الخطر. لكن الرهاب المحدد يختلف عنه، إذ قد يعطل الحياة بخوف مستمر وغير متناسب وتجنب لشيء أو موقف معين. ومن أمثلته المرتفعات والحيوانات والطيران والحقن. ولا يدل على نقص الشجاعة، كما أن إدراك أمان موقف نسبيا لا يوقف بالضرورة استجابة الإنذار الجسدية. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+      },
+      {
+        "type": "heading",
+        "text": "كيف يمكن تعلم الخوف؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تربط تجربة مخيفة إشارة محايدة سابقا بالتهديد. ويمكن أن ينشأ الخوف أيضا من ملاحظة الآخرين والتحذيرات المتكررة وتفاعل المزاج والاستعداد الوراثي والبيئة. وليس كل من يعاني الرهاب يتذكر حادثا صادما، كما لا يصاب به كل من يتعرض لصدمة. لذلك يكون تفسيره بقصة أصل درامية واحدة ناقصا في كثير من الأحيان. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_728]]",
+        "caption": "تمييزات أساسية في علم الخوف",
+        "headings": [
+          "المفهوم",
+          "المعنى"
+        ],
+        "rows": [
+          [
+            "الحذر الطبيعي",
+            "استجابة مناسبة لخطر حقيقي"
+          ],
+          [
+            "الرهاب المحدد",
+            "خوف مستمر وغير متناسب يؤثر في الحياة"
+          ],
+          [
+            "التجنب",
+            "قد تعزز الراحة الفورية الهرب"
+          ],
+          [
+            "العلاج بالتعرض",
+            "تعلم آمن ومخطط وليس تعريضا قسريا للخطر"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يحافظ التجنب على الخوف لأن مغادرة الموقف تمنح راحة فورية تعزز الهرب، وتقلل فرص اكتشاف أن الكارثة المتوقعة قد لا تحدث. وهذه عملية تعلم وليست قرارا واعيا بالبقاء خائفا. ويعمل العلاج على هذه الحلقة بمساعدة الشخص على الاقتراب الآمن من مواقف منتقاة وإعادة تقييم توقعات التهديد. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/) [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/)"
+      },
+      {
+        "type": "heading",
+        "text": "شبكة عصبية لا زر واحد للخوف"
+      },
+      {
+        "type": "paragraph",
+        "text": "تشارك اللوزة الدماغية في اكتشاف الإشارات المهمة بيولوجيا والتعلم عنها، لكنها لا تفسر كل شيء. ويساهم الحصين في معلومات السياق والمناطق أمام الجبهية في التنظيم والتعلم والجزيرة في الوعي بالجسد. وقد يظهر تسارع القلب والتعرق وتوتر العضلات والرغبة بالهرب. يرتبط الشعور الواعي بالخوف بالدفاعات الجسدية، لكنهما ليسا قياسا واحدا. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/) [المصدر · doi.org](https://doi.org/10.1176/appi.ajp.2016.16030353)"
+      },
+      {
+        "type": "subheading",
+        "text": "رهاب المرتفعات والحذر الطبيعي"
+      },
+      {
+        "type": "paragraph",
+        "text": "رهاب المرتفعات خوف واضح قد يقيد النشاط حتى في أماكن محمية فعليا. أما الحذر قرب حافة غير محمية فاستجابة تكيفية وليس دليلا على مرض. وقد تتداخل عمليات الرؤية والتوازن في الدوار أو الانزعاج. ويراعي الطبيب السياق والاستمرار وتعطل الحياة والعوامل الجسدية المحتملة، ولا تكفي صورة أو خفقان أو قائمة إلكترونية للتشخيص. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+      },
+      {
+        "type": "heading",
+        "text": "مخاوف أخرى تحتاج تمييزا سريريا"
+      },
+      {
+        "type": "paragraph",
+        "text": "لا تنتج أنواع الرهاب الحيواني أو الموقفي أو رهاب الدم والحقن والإصابة النمط الجسدي نفسه دائما. وقد تتضمن مخاوف الدم والإصابة إغماء يغير احتياطات العلاج. ويركز القلق الاجتماعي على مراقبة الآخرين وحكمهم، بينما يتعلق رهاب الساحة بمواقف تبدو فيها المغادرة أو المساعدة صعبة. إنها تشخيصات مختلفة وليست مرادفات للتوتر خارج المنزل. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا يساعد العلاج بالتعرض؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "العلاج المعرفي السلوكي، خاصة أساليب التعرض، علاج مدعوم جيدا للرهاب المحدد. ويخطط المعالج والشخص معا لمواجهة الإشارات المخيفة في ظروف مناسبة ومضبوطة. والهدف تعلم جديد واستعادة القدرة على ممارسة الحياة، لا الإذلال أو التحمل القسري أو إثبات الشجاعة. وقد يحدث تعلم مفيد مع بقاء بعض القلق، ولا يتطلب النجاح محو كل ذكريات الخوف. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصف نماذج التعلم التثبيطي كيف تنافس الروابط الجديدة الأقل تهديدا التوقعات القديمة. ويساعد ذلك على فهم عودة الخوف في سياق جديد وأهمية التعلم عبر سياقات مختلفة. ويجب أن يحترم التعرض السلامة الواقعية. الوقوف على حافة خطرة أو تقليد صورة المقال أو دفع شخص قسرا إلى موقف مخيف ليس تمرينا علاجيا موصى به. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+      },
+      {
+        "type": "heading",
+        "text": "الواقع الافتراضي: أدلة مفيدة وحدود واضحة"
+      },
+      {
+        "type": "paragraph",
+        "text": "درست تجربة عشوائية عام 2018 علاجا آليا بالواقع الافتراضي للخوف من المرتفعات لدى 100 بالغ. وخفض الخوف المبلغ عنه مقارنة بالرعاية المعتادة خلال متابعة قصيرة. تدعم النتيجة التعرض الافتراضي المصمم بعناية بوصفه أداة واعدة، لا ادعاء أن كل تطبيق يشفي الرهاب نهائيا. ويبقى اختيار العينة والمقارنة ومدة المتابعة مهما لتفسير النتائج. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30007519/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "عندما يعطل التجنب العمل أو العلاقات أو السفر أو الرعاية الصحية يستطيع مختص مؤهل تقييم المشكلة ومناقشة العلاج. وقد تساعد الأدوية في ظروف مختارة، لكن العلاج النفسي محوري في الرهاب المحدد. ولا ينبغي أن تحل نقاشات [كيمياء الدماغ](/articles/dopamine-brain-motivation-reward-addiction/) أو [أبحاث المهلوسات](/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/) محل هذه الأدلة أو تشجع العلاج الذاتي. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+      },
+      {
+        "label": "المصدر · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/"
+      },
+      {
+        "label": "المصدر · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/"
+      },
+      {
+        "label": "المصدر · doi.org",
+        "url": "https://doi.org/10.1176/appi.ajp.2016.16030353"
+      },
+      {
+        "label": "المصدر · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30007519/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل يبدأ كل رهاب بصدمة؟",
+        "answer": "لا. قد تساهم الملاحظة والتعلم والاستعداد الوراثي والبيئة دون تذكر حدث صادم."
+      },
+      {
+        "question": "هل رهاب المرتفعات هو الحذر الطبيعي؟",
+        "answer": "لا. الحذر من الخطر مفيد، بينما يتضمن الرهاب خوفا غير متناسب مستمرا وتأثيرا في الحياة."
+      },
+      {
+        "question": "هل اللوزة زر للخوف؟",
+        "answer": "لا. إنها جزء من شبكة تشمل السياق والتنظيم والوعي بالجسم."
+      },
+      {
+        "question": "هل يعني التعرض مواجهة خطر حقيقي؟",
+        "answer": "لا. التعرض المثبت مخطط وآمن، وليس وقوفا على حواف خطرة أو إكراها."
+      },
+      {
+        "question": "هل يساعد الواقع الافتراضي؟",
+        "answer": "تدعم دراسات مضبوطة بعض التدخلات المصممة بعناية، وليس كل تطبيق أو شفاء نهائيا مضمونا."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/phobias-brain-fear-acrophobia-treatment/",
+    "path": "/es/articles/phobias-brain-fear-acrophobia-treatment/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "Fobias: cómo aprende a temer el cerebro humano",
+    "seoTitle": "Fobias: aprendizaje del miedo, acrofobia y tratamiento",
+    "seoTitleAbsolute": true,
+    "description": "Circuitos del miedo, acrofobia y terapia de exposición: qué respalda la evidencia y cómo distinguir una fobia de la precaución normal.",
+    "excerpt": "Circuitos del miedo, acrofobia y terapia de exposición: qué respalda la evidencia y cómo distinguir una fobia de la precaución normal.",
+    "headlineHighlights": {
+      "red": "Fobias",
+      "gold": "cerebro"
+    },
+    "keywords": [
+      "Fobias",
+      "cerebro"
+    ],
+    "searchIntent": "Circuitos del miedo, acrofobia y terapia de exposición: qué respalda la evidencia y cómo distinguir una fobia de la precaución normal.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/phobias-brain-fear-acrophobia-treatment.jpg",
+      "alt": "Ilustración conceptual de una persona con miedo en un balcón elevado",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El miedo protege frente al peligro. Una fobia específica implica miedo persistente y desproporcionado, con evitación que puede alterar la vida cotidiana. Alturas, animales, vuelos e inyecciones son ejemplos frecuentes. No es falta de valor: saber que una situación es relativamente segura no siempre detiene la respuesta corporal de alarma. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+      },
+      {
+        "type": "heading",
+        "text": "Cómo puede aprenderse el miedo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una experiencia aterradora puede asociar una señal antes neutra con una amenaza. También influyen observar a otros, advertencias repetidas, temperamento, vulnerabilidad heredada y ambiente. No todas las personas recuerdan un trauma, ni toda experiencia traumática provoca una fobia. Una única historia de origen espectacular suele ser una explicación incompleta. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_728]]",
+        "caption": "Distinciones esenciales",
+        "headings": [
+          "Concepto",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "Precaución normal",
+            "Respuesta adecuada al peligro real"
+          ],
+          [
+            "Fobia específica",
+            "Miedo persistente desproporcionado con impacto significativo"
+          ],
+          [
+            "Evitación",
+            "El alivio inmediato puede reforzar la huida"
+          ],
+          [
+            "Exposición en TCC",
+            "Aprendizaje seguro planificado, no peligro forzado"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La evitación puede mantener el miedo: abandonar la situación produce alivio inmediato. Ese alivio refuerza la huida y reduce las oportunidades de comprobar que la catástrofe prevista quizá no ocurra. Es aprendizaje, no una decisión consciente de seguir temiendo. El tratamiento aborda este ciclo con aproximaciones seguras y revisión de predicciones amenazantes. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/) [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/)"
+      },
+      {
+        "type": "heading",
+        "text": "Una red, no un botón del miedo"
+      },
+      {
+        "type": "paragraph",
+        "text": "La amígdala participa en detectar y aprender señales relevantes, pero no lo explica todo. El hipocampo aporta contexto, regiones prefrontales apoyan regulación y aprendizaje, y la ínsula contribuye a la conciencia corporal. Pueden aparecer palpitaciones, sudor y tensión. El miedo consciente y las respuestas defensivas están relacionados, pero no son mediciones idénticas. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/) [Fuente · doi.org](https://doi.org/10.1176/appi.ajp.2016.16030353)"
+      },
+      {
+        "type": "subheading",
+        "text": "Acrofobia y precaución normal en las alturas"
+      },
+      {
+        "type": "paragraph",
+        "text": "La acrofobia es un miedo marcado a las alturas que puede restringir actividades incluso en entornos protegidos. La cautela ante un borde sin protección es adaptativa, no patológica. El mareo también puede implicar visión y equilibrio. La evaluación considera contexto, persistencia, deterioro y factores físicos; una fotografía o lista en internet no establece el diagnóstico. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+      },
+      {
+        "type": "heading",
+        "text": "Otros miedos requieren distinciones clínicas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las fobias a animales, situaciones o sangre e inyecciones no siempre producen la misma respuesta física. El miedo a sangre o lesiones puede implicar desmayo, lo que cambia las precauciones terapéuticas. La ansiedad social se centra en el juicio ajeno; la agorafobia, en situaciones donde escapar o recibir ayuda parece difícil. Son diagnósticos distintos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué ayuda la terapia de exposición"
+      },
+      {
+        "type": "paragraph",
+        "text": "La terapia cognitivo-conductual, especialmente la exposición, tiene respaldo sólido. Terapeuta y paciente planifican el contacto con señales temidas en condiciones adecuadas y controladas. Se busca nuevo aprendizaje y recuperar funcionamiento, no humillar ni demostrar valentía. Puede haber progreso aunque quede ansiedad; no es necesario borrar todos los recuerdos de miedo. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los modelos de aprendizaje inhibitorio describen cómo asociaciones nuevas compiten con predicciones anteriores. Esto ayuda a explicar la vuelta del miedo en otro contexto. La exposición debe respetar la seguridad real: ponerse en un borde peligroso, imitar la ilustración o forzar a alguien a una situación aterradora no es un ejercicio terapéutico recomendado. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+      },
+      {
+        "type": "heading",
+        "text": "Realidad virtual: evidencia con límites"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un ensayo aleatorizado de 2018 estudió tratamiento automatizado con realidad virtual para miedo a las alturas en 100 adultos. Redujo el miedo declarado frente a atención habitual durante un seguimiento corto. Respalda una exposición virtual cuidadosamente diseñada, no que cualquier aplicación cure permanentemente todas las fobias. Importan muestra, comparador y duración del seguimiento. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30007519/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Si la evitación afecta trabajo, relaciones, viajes o atención sanitaria, un profesional puede evaluar el problema. La medicación puede ayudar en circunstancias concretas, pero la psicoterapia es central. Los debates sobre [química cerebral](/articles/dopamine-brain-motivation-reward-addiction/) o [psicodélicos](/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/) no sustituyen esa evidencia ni justifican automedicarse. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+      },
+      {
+        "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/"
+      },
+      {
+        "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/"
+      },
+      {
+        "label": "Fuente · doi.org",
+        "url": "https://doi.org/10.1176/appi.ajp.2016.16030353"
+      },
+      {
+        "label": "Fuente · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30007519/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Toda fobia empieza con un trauma?",
+        "answer": "No. Aprendizaje, observación, vulnerabilidad heredada y ambiente pueden influir sin un trauma recordado."
+      },
+      {
+        "question": "¿La acrofobia es precaución normal?",
+        "answer": "No. La cautela ante peligro real es útil; la fobia implica miedo desproporcionado persistente y deterioro."
+      },
+      {
+        "question": "¿La amígdala es un botón del miedo?",
+        "answer": "No. Forma parte de una red que incluye contexto, regulación y conciencia corporal."
+      },
+      {
+        "question": "¿La exposición implica peligro real?",
+        "answer": "No. Se planifica con seguridad, sin bordes peligrosos ni coerción."
+      },
+      {
+        "question": "¿Puede ayudar la realidad virtual?",
+        "answer": "Estudios controlados respaldan intervenciones concretas, no cualquier aplicación ni una curación permanente garantizada."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/phobias-brain-fear-acrophobia-treatment/",
+    "path": "/fr/articles/phobias-brain-fear-acrophobia-treatment/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "Phobies : comment le cerveau humain apprend la peur",
+    "seoTitle": "Phobies : peur, acrophobie et traitements éprouvés",
+    "seoTitleAbsolute": true,
+    "description": "Apprentissage de la peur, circuits cérébraux, acrophobie et thérapies d’exposition : comprendre les preuves sans s’autodiagnostiquer.",
+    "excerpt": "Apprentissage de la peur, circuits cérébraux, acrophobie et thérapies d’exposition : comprendre les preuves sans s’autodiagnostiquer.",
+    "headlineHighlights": {
+      "red": "Phobies",
+      "gold": "peur"
+    },
+    "keywords": [
+      "Phobies",
+      "peur"
+    ],
+    "searchIntent": "Apprentissage de la peur, circuits cérébraux, acrophobie et thérapies d’exposition : comprendre les preuves sans s’autodiagnostiquer.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/phobias-brain-fear-acrophobia-treatment.jpg",
+      "alt": "Illustration conceptuelle d’une personne éprouvant de la peur sur un balcon élevé",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La peur nous protège du danger. Une phobie spécifique se distingue par une peur persistante, disproportionnée et un évitement qui peuvent perturber la vie quotidienne. Hauteurs, animaux, avion ou injections figurent parmi les exemples fréquents. Ce n’est pas un manque de courage : savoir qu’une situation est relativement sûre ne suffit pas toujours à calmer l’alarme corporelle. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+      },
+      {
+        "type": "heading",
+        "text": "Comment la peur peut s’apprendre"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une expérience effrayante peut associer un signal neutre à une menace. Observer autrui, recevoir des avertissements répétés ou combiner tempérament, vulnérabilité héréditaire et environnement peut aussi contribuer. Toutes les personnes concernées ne se rappellent pas de traumatisme, et tout traumatisme ne produit pas une phobie. Une origine unique et spectaculaire explique donc rarement tout. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_728]]",
+        "caption": "Distinctions essentielles",
+        "headings": [
+          "Notion",
+          "Sens"
+        ],
+        "rows": [
+          [
+            "Prudence normale",
+            "Réponse adaptée au danger réel"
+          ],
+          [
+            "Phobie spécifique",
+            "Peur persistante disproportionnée avec retentissement"
+          ],
+          [
+            "Évitement",
+            "Le soulagement immédiat peut renforcer la fuite"
+          ],
+          [
+            "TCC avec exposition",
+            "Apprentissage sécurisé, sans danger imposé"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "L’évitement peut entretenir la peur : quitter une situation apporte un soulagement immédiat. Ce soulagement renforce la fuite, tout en limitant les occasions de constater que la catastrophe prévue ne survient pas. Il s’agit d’un apprentissage, pas d’un choix de rester effrayé. Le traitement aide à aborder certaines situations en sécurité et à réévaluer les prédictions menaçantes. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/) [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/)"
+      },
+      {
+        "type": "heading",
+        "text": "Un réseau, pas un bouton de la peur"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’amygdale participe à la détection et à l’apprentissage des signaux importants, sans tout expliquer. L’hippocampe apporte le contexte, les régions préfrontales contribuent à la régulation, et l’insula à la perception corporelle. Palpitations, sueurs et envie de fuir peuvent apparaître. Le sentiment conscient de peur et les réponses défensives sont liés, mais ne constituent pas des mesures identiques. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/) [Source · doi.org](https://doi.org/10.1176/appi.ajp.2016.16030353)"
+      },
+      {
+        "type": "subheading",
+        "text": "Acrophobie et prudence normale en hauteur"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’acrophobie est une peur marquée des hauteurs qui peut limiter les activités même dans un cadre protégé. La prudence près d’un bord non sécurisé est utile, pas pathologique. Vertiges et inconfort peuvent aussi impliquer vision et équilibre. Le clinicien examine contexte, durée, retentissement et facteurs physiques ; une photo ou une liste en ligne ne permet pas de diagnostiquer. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+      },
+      {
+        "type": "heading",
+        "text": "D’autres peurs demandent des distinctions cliniques"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les phobies animales, situationnelles ou du sang et des injections n’entraînent pas toujours les mêmes réactions. La peur du sang peut s’accompagner d’évanouissement, ce qui modifie les précautions thérapeutiques. L’anxiété sociale concerne le jugement d’autrui ; l’agoraphobie, des situations où fuir ou recevoir de l’aide paraît difficile. Ces diagnostics ne sont pas interchangeables. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi l’exposition thérapeutique aide"
+      },
+      {
+        "type": "paragraph",
+        "text": "La thérapie cognitivo-comportementale, notamment l’exposition, dispose de preuves solides. Patient et thérapeute planifient le contact avec les situations redoutées dans des conditions adaptées. L’objectif est un nouvel apprentissage et un fonctionnement retrouvé, pas l’humiliation ou une épreuve de courage. Un progrès est possible malgré une certaine anxiété ; il ne faut pas nécessairement effacer tout souvenir de peur. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les modèles d’apprentissage inhibiteur décrivent comment de nouvelles associations peuvent concurrencer les anciennes attentes. Cela aide à comprendre un retour de peur dans un contexte nouveau. L’exposition respecte toujours la sécurité réelle : se placer sur une corniche dangereuse, reproduire l’illustration ou imposer une situation effrayante ne constitue pas un exercice thérapeutique recommandé. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+      },
+      {
+        "type": "heading",
+        "text": "Réalité virtuelle : des résultats à nuancer"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un essai randomisé de 2018 a étudié un traitement automatisé en réalité virtuelle chez 100 adultes ayant peur des hauteurs. La peur rapportée diminuait davantage qu’avec les soins habituels, sur un suivi court. Cela soutient un outil d’exposition bien conçu, sans prouver que toute application guérit durablement toutes les phobies. Échantillon, comparaison et durée du suivi comptent. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30007519/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lorsque l’évitement perturbe travail, relations, déplacements ou soins, un professionnel peut évaluer la situation. Un médicament peut aider dans certains cas, mais la psychothérapie reste centrale. Les articles sur la [chimie cérébrale](/articles/dopamine-brain-motivation-reward-addiction/) ou les [psychédéliques](/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/) ne remplacent pas ces données et ne justifient pas l’automédication. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+      },
+      {
+        "label": "Source · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/"
+      },
+      {
+        "label": "Source · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/"
+      },
+      {
+        "label": "Source · doi.org",
+        "url": "https://doi.org/10.1176/appi.ajp.2016.16030353"
+      },
+      {
+        "label": "Source · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30007519/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Toute phobie commence-t-elle par un traumatisme ?",
+        "answer": "Non. Observation, apprentissage, vulnérabilité héréditaire et environnement peuvent contribuer sans souvenir traumatique."
+      },
+      {
+        "question": "L’acrophobie est-elle une prudence normale ?",
+        "answer": "Non. La prudence face au danger est utile ; la phobie implique une peur disproportionnée avec retentissement."
+      },
+      {
+        "question": "L’amygdale est-elle un bouton de la peur ?",
+        "answer": "Non. Elle participe à un réseau incluant contexte, régulation et perception corporelle."
+      },
+      {
+        "question": "L’exposition impose-t-elle un vrai danger ?",
+        "answer": "Non. Elle se planifie en sécurité, sans corniche dangereuse ni contrainte."
+      },
+      {
+        "question": "La réalité virtuelle peut-elle aider ?",
+        "answer": "Des études contrôlées soutiennent certaines interventions bien conçues, pas toute application ni une guérison garantie."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/phoenicians-history-sailors-alphabet-tyrian-purple/",
     "path": "/ar/articles/phoenicians-history-sailors-alphabet-tyrian-purple/",
     "kind": "article",
@@ -476810,6 +478934,528 @@
       {
         "question": "La longévité humaine est-elle démontrée ?",
         "answer": "Les études humaines ont surtout mesuré des effets métaboliques à court terme. Le bénéfice sur la durée de vie reste à démontrer."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+    "path": "/ar/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "المهلوسات والدماغ: كيف تغير LSD والسيلوسيبين وDMT الإدراك والوعي؟",
+    "seoTitle": "المهلوسات والدماغ: LSD والسيلوسيبين وDMT",
+    "seoTitleAbsolute": true,
+    "description": "شرح لتأثير المهلوسات الكلاسيكية في الإدراك وشبكات الدماغ، وحدود التجارب العلاجية ومخاطرها بعيدا عن الترويج للاستخدام.",
+    "excerpt": "شرح لتأثير المهلوسات الكلاسيكية في الإدراك وشبكات الدماغ، وحدود التجارب العلاجية ومخاطرها بعيدا عن الترويج للاستخدام.",
+    "headlineHighlights": {
+      "red": "المهلوسات",
+      "gold": "الوعي"
+    },
+    "keywords": [
+      "المهلوسات",
+      "الوعي"
+    ],
+    "searchIntent": "شرح لتأثير المهلوسات الكلاسيكية في الإدراك وشبكات الدماغ، وحدود التجارب العلاجية ومخاطرها بعيدا عن الترويج للاستخدام.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt.jpg",
+      "alt": "رسم تصوري بألوان متغيرة وانعكاس جمجمة رمزي لتغير الإدراك",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "قد تغير المواد المهلوسة المخلة بالإدراك الإحساس والوجدان والزمن والشعور بالذات بعمق. وينتمي LSD والسيلوسيبين وDMT إلى مجموعة تسمى المهلوسات الكلاسيكية السيروتونينية. وتتيح تأثيراتها دراسة علاقة الوعي بنشاط الدماغ، لكنها تحمل مخاطر صحية، ولا يمكن نقل نتائج التجارب الخاضعة للإشراف مباشرة إلى الاستخدام خارجها. [المصدر · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "heading",
+        "text": "مواد مترابطة لكنها ليست متطابقة"
+      },
+      {
+        "type": "paragraph",
+        "text": "LSD مركب شبه اصطناعي يتفاعل مع مجموعة معقدة من المستقبلات. ويتحول السيلوسيبين داخل الجسم إلى سيلوسين يتوسط جزءا كبيرا من تأثيره النفسي. أما DMT فهو من التريبتامينات وله خصائص دوائية خاصة. وتساعد فروق الاستقلاب والعمل على المستقبلات على تفسير عدم اعتبارها نسخا متبادلة من تجربة واحدة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_727]]",
+        "caption": "الأدلة وحدودها",
+        "headings": [
+          "النتيجة",
+          "التفسير"
+        ],
+        "rows": [
+          [
+            "نشاط مستقبلات 5-HT2A",
+            "آلية مركزية لا تفسر التجربة كاملة"
+          ],
+          [
+            "تصوير DMT عام 2023: 20 متطوعا",
+            "آليات حادة وليست إثباتا لفعالية علاجية"
+          ],
+          [
+            "تجربة سيلوسيبين 2022: 233 مشاركا",
+            "بحث مع دعم نفسي وليس شفاء مضمونا"
+          ],
+          [
+            "الفحص السريري",
+            "يقلل بعض المخاطر ولا يلغيها"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "تتضمن الآلية المركزية مستقبلات السيروتونين 5-HT2A، ومنها الموجودة على عصبونات قشرية. ويغير تنشيطها الإشارات الخلوية والتواصل بين شبكات أوسع، مع دور لمستقبلات أخرى وللسياق النفسي. وليست المهلوسات الكلاسيكية الفئة الدوائية نفسها التي تنتمي إليها الكيتامين الانفصالي، كما تختلف الآلية الرئيسية لـ MDMA. [المصدر · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "heading",
+        "text": "كيف يتغير الإدراك والوعي؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تظهر ألوان أشد وأنماط غير معتادة وروابط ذهنية جديدة وتشوهات في الزمن وحدود الذات. والهلوسة إدراك من دون مثير خارجي مطابق، لذا ليست كل التأثيرات هلوسات. وتتراوح الاستجابة الوجدانية من الشعور بالترابط إلى القلق الشديد أو الهلع. ولا يثبت تفسير روحاني أو مشهد مخيف اكتشافا موضوعيا عن العالم الخارجي. [المصدر · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "subheading",
+        "text": "التصوير لا يقدم صورة مباشرة للوعي"
+      },
+      {
+        "type": "paragraph",
+        "text": "جمعت دراسة عام 2023 بين تخطيط كهربائية الدماغ والتصوير بالرنين الوظيفي لدى 20 متطوعا سليما لفحص التأثيرات الحادة لـ DMT. ورصدت تغيرات في ديناميات الدماغ والتواصل بين الشبكات. تساعد العينة الصغيرة في فهم الآليات لكنها لا تثبت فعالية علاج طويل الأمد. ويقيس الرنين الوظيفي إشارات مرتبطة بأكسجة الدم بصورة غير مباشرة، لا صور ما يراه الشخص. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36940333/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تقترح نماذج أن هذه المواد تغير وزن التوقعات مقابل المعلومات الواردة أو تقلل الفصل المعتاد بين الشبكات. لكنها أطر بحثية وليست تفسيرا مكتملا للوعي. وتتطلب نتائج اللدونة الخلوية والسلوك الحيواني ترجمة حذرة أيضا، فالتغير البيولوجي لا يتحول تلقائيا إلى تحسن سريري مهم وآمن عند كل شخص. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36940333/)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي تثبته التجارب السريرية؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "درست تجربة من المرحلة الثانية نشرت عام 2022 السيلوسيبين مع دعم نفسي لدى 233 شخصا يعانون اكتئابا مقاوما للعلاج. ووجد التقييم الرئيسي بعد ثلاثة أسابيع انخفاضا أكبر في الأعراض بإحدى مجموعات الدراسة مقارنة بالمجموعة المقارنة. يدعم ذلك البحث الإضافي ولا يضمن الشفاء أو يلغي أهمية الدعم. وشملت الأحداث الضارة الصداع والغثيان والدوار، مع ضرورة الانتباه إلى نتائج السلامة الخطيرة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36322843/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "للتجارب قيود مهمة: قد تكشف التأثيرات الذاتية القوية هوية العلاج، وتؤثر التوقعات في النتائج، ولا تمثل العينات المنتقاة كل أصحاب التاريخ الطبي المعقد. وقد يقصر المتابعة عن كشف الاستمرار أو الأضرار النادرة. والتجربة السريرية والخدمة المنظمة محليا والدواء المرخص فئات مختلفة، ويتحدد الوضع القانوني والطبي بحسب المركب والاستطباب والبلد. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36322843/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+      },
+      {
+        "type": "heading",
+        "text": "المخاطر جزء أساسي من القصة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تشمل المخاطر الحادة الهلع والارتباك وضعف الحكم والإصابات والإجهاد القلبي الوعائي. وتحتاج التداخلات الدوائية والتاريخ الشخصي أو العائلي للذهان أو الاضطراب ثنائي القطب إلى اعتبار سريري خاص. وأُبلغ عن اضطرابات إدراكية مستمرة، لكن تقدير تواترها صعب. ويشكل الانتقاء والإشراف المدرب والمتابعة ضمانات بحثية لا تجعل كل تعرض خاليا من الخطر. [المصدر · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لا يبرر علم الدماغ استبدال الرعاية المثبتة بالتجربة الذاتية. فعلاج [الرهاب](/articles/phobias-brain-fear-acrophobia-treatment/) يمتلك قاعدة أدلة مهمة للتدخلات النفسية المنظمة. ويوضح فهم [الدوبامين](/articles/dopamine-brain-motivation-reward-addiction/) أيضا أن ناقلا عصبيا واحدا لا يفسر حالة ذهنية معقدة. يقدم هذا المقال سياقا علميا، وليس تعليمات للحصول على المواد النفسية التأثير أو استخدامها. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · nida.nih.gov",
+        "url": "https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26841800/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36940333/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36322843/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18593734/"
+      },
+      {
+        "label": "المصدر · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل تعمل كل المهلوسات بالطريقة نفسها؟",
+        "answer": "لا. تشترك LSD والسيلوسيبين وDMT في آليات سيروتونينية مهمة، لكن تختلف خصائصها وتأثيراتها."
+      },
+      {
+        "question": "هل كل تغير بصري هلوسة؟",
+        "answer": "لا. يختلف تشوه مثير موجود عن إدراك لا يقابله مثير خارجي."
+      },
+      {
+        "question": "هل يفسر التصوير الدماغي الوعي بالكامل؟",
+        "answer": "لا. يكشف ارتباطات وديناميات، وتبقى تفسيراتها النظرية قيد البحث."
+      },
+      {
+        "question": "هل تثبت تجارب الاكتئاب أمان العلاج الذاتي؟",
+        "answer": "لا. يمنع انتقاء المشاركين والدعم والمراقبة والقيود المنهجية الوصول إلى هذه النتيجة."
+      },
+      {
+        "question": "هل يمكن أن تستمر آثار بعد زوال التأثير الحاد؟",
+        "answer": "أُبلغ عن اضطرابات إدراكية مستمرة، ولا يزال تواترها غير مؤكد. تستحق الأعراض المقلقة تقييما طبيا."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+    "path": "/es/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "Psicodélicos: cómo LSD, psilocibina y DMT alteran cerebro y conciencia",
+    "seoTitle": "Psicodélicos y cerebro: LSD, psilocibina y DMT",
+    "seoTitleAbsolute": true,
+    "description": "Cómo cambian la percepción y las redes cerebrales, qué muestran los ensayos clínicos y cuáles son los riesgos y límites de la evidencia.",
+    "excerpt": "Cómo cambian la percepción y las redes cerebrales, qué muestran los ensayos clínicos y cuáles son los riesgos y límites de la evidencia.",
+    "headlineHighlights": {
+      "red": "Psicodélicos",
+      "gold": "conciencia"
+    },
+    "keywords": [
+      "Psicodélicos",
+      "conciencia"
+    ],
+    "searchIntent": "Cómo cambian la percepción y las redes cerebrales, qué muestran los ensayos clínicos y cuáles son los riesgos y límites de la evidencia.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt.jpg",
+      "alt": "Ilustración psicodélica conceptual con colores distorsionados y un reflejo simbólico de calavera",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Los psicodélicos pueden cambiar profundamente la percepción, la emoción, el tiempo y el sentido del yo. LSD, psilocibina y DMT pertenecen a los psicodélicos serotoninérgicos clásicos. Sus efectos permiten investigar la relación entre experiencia consciente y actividad cerebral. También entrañan riesgos, y los experimentos supervisados no equivalen al consumo sin supervisión. [Fuente · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "heading",
+        "text": "LSD, psilocibina y DMT: relacionados, pero distintos"
+      },
+      {
+        "type": "paragraph",
+        "text": "El LSD es un compuesto semisintético con un perfil receptor complejo. La psilocibina se transforma en psilocina, responsable de gran parte de su acción psicoactiva. La DMT es una triptamina con propiedades farmacológicas propias. Sus diferencias metabólicas y receptoras ayudan a explicar por qué no son versiones intercambiables de una misma experiencia. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_727]]",
+        "caption": "Evidencia y límites",
+        "headings": [
+          "Hallazgo",
+          "Interpretación"
+        ],
+        "rows": [
+          [
+            "Actividad en receptores 5-HT2A",
+            "Mecanismo central, no explicación completa de la experiencia"
+          ],
+          [
+            "DMT, 2023: 20 voluntarios",
+            "Mecanismos agudos, no eficacia terapéutica demostrada"
+          ],
+          [
+            "Psilocibina, 2022: 233 participantes",
+            "Investigación con apoyo, no curación garantizada"
+          ],
+          [
+            "Selección clínica",
+            "Reduce algunos riesgos, sin eliminarlos"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Un mecanismo central implica receptores de serotonina 5-HT2A, incluidos los de neuronas corticales. Su activación cambia señales celulares y comunicación entre redes. También importan otros receptores y el contexto psicológico. Los psicodélicos clásicos difieren de la ketamina disociativa, mientras que la MDMA presenta otro mecanismo principal. [Fuente · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué cambia en percepción y conciencia"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pueden aparecer colores intensificados, patrones extraños, asociaciones inusuales, tiempo distorsionado y cambios en los límites del yo. Una alucinación es una percepción sin un estímulo externo correspondiente; no todo efecto psicodélico lo es. Las emociones abarcan desde conexión hasta angustia intensa. Una interpretación espiritual o una imagen aterradora no demuestra un descubrimiento sobre el mundo exterior. [Fuente · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Las imágenes no fotografían la conciencia"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un estudio de 2023 combinó EEG y resonancia funcional en 20 voluntarios sanos para examinar efectos agudos de DMT. Observó cambios en la dinámica cerebral y la comunicación entre redes. La muestra pequeña informa sobre mecanismos, pero no establece eficacia terapéutica duradera. La resonancia mide indirectamente señales de oxigenación sanguínea, no las imágenes que vive una persona. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36940333/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Algunos modelos proponen cambios en el peso de las expectativas frente a la información entrante o en la separación habitual entre redes. Son marcos de investigación, no una explicación completa de la conciencia. Los hallazgos celulares y animales sobre plasticidad también exigen cautela: un cambio biológico no garantiza una mejoría clínica significativa y segura para todos. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36940333/)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué muestran los ensayos clínicos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un ensayo de fase 2 de 2022 estudió psilocibina con apoyo psicológico en 233 personas con depresión resistente. A las tres semanas, un grupo mostró mayor reducción de síntomas que el comparador. Esto justifica investigar más, pero no garantiza curación ni demuestra que el apoyo sea innecesario. Entre los acontecimientos adversos hubo cefalea, náuseas y mareo; los resultados graves de seguridad requieren atención. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36322843/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los efectos subjetivos dificultan el enmascaramiento, las expectativas influyen y los participantes seleccionados no representan todos los historiales médicos. Un seguimiento corto puede pasar por alto duración del beneficio o daños infrecuentes. Un ensayo, un servicio regulado localmente y un medicamento autorizado son categorías distintas. El estatus depende de sustancia, indicación y jurisdicción. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36322843/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+      },
+      {
+        "type": "heading",
+        "text": "Los riesgos forman parte de la investigación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los riesgos agudos incluyen pánico, confusión, juicio alterado, lesiones y estrés cardiovascular. Interacciones farmacológicas y antecedentes personales o familiares de psicosis o trastorno bipolar requieren especial consideración clínica. Se han comunicado alteraciones perceptivas persistentes, de frecuencia difícil de estimar. Selección, supervisión y seguimiento reducen riesgos, pero no los eliminan. [Fuente · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La neurociencia no justifica sustituir cuidados establecidos por autoexperimentación. Las [fobias](/articles/phobias-brain-fear-acrophobia-treatment/), por ejemplo, cuentan con evidencia sólida para intervenciones psicológicas estructuradas. La [dopamina](/articles/dopamine-brain-motivation-reward-addiction/) recuerda que ningún neurotransmisor explica por sí solo un estado mental. Este artículo aporta contexto científico, no instrucciones de consumo. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · nida.nih.gov",
+        "url": "https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26841800/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36940333/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36322843/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18593734/"
+      },
+      {
+        "label": "Fuente · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Todos los psicodélicos actúan igual?",
+        "answer": "No. LSD, psilocibina y DMT comparten mecanismos serotoninérgicos importantes, pero difieren en propiedades y efectos."
+      },
+      {
+        "question": "¿Todo cambio visual es una alucinación?",
+        "answer": "No. Distorsionar un estímulo real difiere de percibir algo sin un estímulo externo correspondiente."
+      },
+      {
+        "question": "¿Las imágenes explican toda la conciencia?",
+        "answer": "No. Revelan asociaciones y dinámicas; las interpretaciones teóricas siguen investigándose."
+      },
+      {
+        "question": "¿Los ensayos prueban que automedicarse es seguro?",
+        "answer": "No. La selección, el apoyo y las limitaciones metodológicas impiden esa conclusión."
+      },
+      {
+        "question": "¿Pueden persistir efectos?",
+        "answer": "Se han comunicado alteraciones perceptivas persistentes. Su frecuencia es incierta y los síntomas preocupantes requieren evaluación médica."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+    "path": "/fr/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-06",
+      "terminologyChecked": true
+    },
+    "title": "Psychédéliques : comment LSD, psilocybine et DMT modifient le cerveau",
+    "seoTitle": "Psychédéliques et cerveau : LSD, psilocybine et DMT",
+    "seoTitleAbsolute": true,
+    "description": "Perception, conscience et récepteurs : ce que montrent les recherches sur les psychédéliques, avec leurs limites et leurs risques.",
+    "excerpt": "Perception, conscience et récepteurs : ce que montrent les recherches sur les psychédéliques, avec leurs limites et leurs risques.",
+    "headlineHighlights": {
+      "red": "Psychédéliques",
+      "gold": "cerveau"
+    },
+    "keywords": [
+      "Psychédéliques",
+      "cerveau"
+    ],
+    "searchIntent": "Perception, conscience et récepteurs : ce que montrent les recherches sur les psychédéliques, avec leurs limites et leurs risques.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-06",
+    "updatedAt": "2026-12-06",
+    "image": {
+      "src": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt.jpg",
+      "alt": "Illustration psychédélique conceptuelle avec couleurs déformées et reflet symbolique de crâne",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Les psychédéliques peuvent modifier profondément la perception, les émotions, le temps et le sentiment de soi. LSD, psilocybine et DMT appartiennent aux psychédéliques classiques sérotoninergiques. Ils permettent d’étudier les relations entre expérience consciente et activité cérébrale. Ils présentent aussi des risques, et les résultats d’expériences encadrées ne se transposent pas directement à un usage sans supervision. [Source · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "heading",
+        "text": "LSD, psilocybine et DMT : des différences importantes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le LSD est une substance semi-synthétique au profil récepteur complexe. La psilocybine est transformée en psilocine dans l’organisme, responsable d’une grande partie de son action psychoactive. La DMT est une tryptamine possédant ses propres caractéristiques pharmacologiques. Métabolisme et récepteurs contribuent à des effets différents : ces molécules ne sont pas interchangeables. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEURO46_727]]",
+        "caption": "Données et limites",
+        "headings": [
+          "Résultat",
+          "Interprétation"
+        ],
+        "rows": [
+          [
+            "Récepteurs 5-HT2A",
+            "Mécanisme central, sans explication complète de l’expérience"
+          ],
+          [
+            "DMT, 2023 : 20 volontaires",
+            "Effets aigus, sans preuve d’efficacité thérapeutique"
+          ],
+          [
+            "Psilocybine, 2022 : 233 participants",
+            "Recherche avec accompagnement, sans guérison garantie"
+          ],
+          [
+            "Sélection clinique",
+            "Réduit certains risques sans les annuler"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Un mécanisme central implique les récepteurs 5-HT2A de la sérotonine, notamment sur des neurones corticaux. Leur activation modifie la signalisation et la communication entre réseaux. D’autres récepteurs et le contexte psychologique interviennent aussi. Les psychédéliques classiques se distinguent de la kétamine dissociative ; la MDMA possède également un mécanisme principal différent. [Source · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "heading",
+        "text": "Que deviennent la perception et la conscience ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Couleurs intensifiées, motifs inhabituels, associations nouvelles, temps déformé et modification des limites du soi peuvent survenir. Une hallucination est une perception sans stimulus extérieur correspondant ; tous les effets ne sont donc pas des hallucinations. Les réactions vont du sentiment de connexion à une forte angoisse. Une interprétation spirituelle ou une image effrayante ne constitue pas une preuve sur le monde extérieur. [Source · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+      },
+      {
+        "type": "subheading",
+        "text": "L’imagerie ne photographie pas la conscience"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une étude de 2023 a associé EEG et IRM fonctionnelle chez 20 volontaires en bonne santé pour étudier les effets aigus de la DMT. Elle a observé des modifications de la dynamique cérébrale et des échanges entre réseaux. Ce petit échantillon éclaire des mécanismes, sans établir une efficacité thérapeutique durable. L’IRM mesure indirectement des signaux liés à l’oxygénation sanguine, pas les images vécues par une personne. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36940333/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Des modèles proposent une modification du poids des attentes face aux informations entrantes, ou de la séparation habituelle entre réseaux. Ce sont des cadres de recherche, pas une explication complète de la conscience. Les résultats cellulaires ou animaux sur la plasticité doivent également être interprétés avec prudence : un changement biologique ne garantit pas un bénéfice clinique sûr pour chacun. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26841800/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36940333/)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que montrent les essais cliniques"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dans un essai de phase 2 publié en 2022 auprès de 233 personnes présentant une dépression résistante, la psilocybine a été étudiée avec un soutien psychologique. À trois semaines, un groupe présentait une réduction des symptômes supérieure à celle du groupe comparateur. Cela justifie de poursuivre les recherches, sans garantir une guérison ni rendre l’accompagnement inutile. Céphalées, nausées, vertiges et événements graves imposent une surveillance. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36322843/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les effets subjectifs rendent parfois l’aveugle difficile ; les attentes influencent les résultats, et les participants sélectionnés ne représentent pas toutes les situations médicales. Le suivi peut être insuffisant pour mesurer durabilité et risques rares. Un essai, un service réglementé localement et un médicament autorisé sont des catégories différentes. Leur statut dépend de la substance, de l’indication et du pays. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36322843/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+      },
+      {
+        "type": "heading",
+        "text": "Les risques font partie du sujet"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les risques aigus comprennent panique, confusion, jugement altéré, blessures et stress cardiovasculaire. Les interactions médicamenteuses et les antécédents personnels ou familiaux de psychose ou de trouble bipolaire nécessitent une attention particulière. Des troubles perceptifs persistants ont été rapportés, avec une fréquence difficile à estimer. Sélection, supervision et suivi réduisent certains risques sans les supprimer. [Source · nida.nih.gov](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les neurosciences ne justifient pas de remplacer des soins établis par l’auto-expérimentation. Les [phobies](/articles/phobias-brain-fear-acrophobia-treatment/) bénéficient, par exemple, de données solides sur les psychothérapies structurées. La [dopamine](/articles/dopamine-brain-motivation-reward-addiction/) rappelle aussi qu’aucun neurotransmetteur ne résume un état mental. Cet article apporte un contexte scientifique, sans mode d’emploi des substances. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · nida.nih.gov",
+        "url": "https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26841800/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36940333/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36322843/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18593734/"
+      },
+      {
+        "label": "Source · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Tous les psychédéliques agissent-ils pareil ?",
+        "answer": "Non. LSD, psilocybine et DMT partagent des mécanismes sérotoninergiques importants, mais leurs propriétés diffèrent."
+      },
+      {
+        "question": "Toute modification visuelle est-elle une hallucination ?",
+        "answer": "Non. Déformer un stimulus réel diffère d’une perception sans stimulus extérieur correspondant."
+      },
+      {
+        "question": "L’imagerie explique-t-elle toute la conscience ?",
+        "answer": "Non. Elle révèle des associations et des dynamiques ; les modèles théoriques restent étudiés."
+      },
+      {
+        "question": "Les essais prouvent-ils la sécurité de l’automédication ?",
+        "answer": "Non. Sélection des participants, accompagnement et limites méthodologiques empêchent cette conclusion."
+      },
+      {
+        "question": "Des effets peuvent-ils persister ?",
+        "answer": "Des troubles perceptifs persistants sont rapportés. Leur fréquence est incertaine ; des symptômes préoccupants nécessitent une évaluation."
       }
     ],
     "readingTimeMinutes": 4

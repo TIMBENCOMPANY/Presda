@@ -391,6 +391,21 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/alcohol-brain-memory-emotions-behavior/",
+    "path": "/ar/articles/alcohol-brain-memory-emotions-behavior/"
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/alcohol-brain-memory-emotions-behavior/",
+    "path": "/es/articles/alcohol-brain-memory-emotions-behavior/"
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/alcohol-brain-memory-emotions-behavior/",
+    "path": "/fr/articles/alcohol-brain-memory-emotions-behavior/"
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/alex-parrot-irene-pepperberg-animal-intelligence/",
     "path": "/ar/articles/alex-parrot-irene-pepperberg-animal-intelligence/"
   },
@@ -1543,6 +1558,21 @@
     "locale": "fr",
     "englishPath": "/articles/bill-gates-foundation-impact/",
     "path": "/fr/articles/bill-gates-foundation-impact/"
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/biological-clock-circadian-rhythms/",
+    "path": "/ar/articles/biological-clock-circadian-rhythms/"
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/biological-clock-circadian-rhythms/",
+    "path": "/es/articles/biological-clock-circadian-rhythms/"
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/biological-clock-circadian-rhythms/",
+    "path": "/fr/articles/biological-clock-circadian-rhythms/"
   },
   {
     "locale": "ar",
@@ -3058,6 +3088,21 @@
     "locale": "fr",
     "englishPath": "/articles/domain-investing-premium-domain-sales/",
     "path": "/fr/articles/domain-investing-premium-domain-sales/"
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/dopamine-brain-motivation-reward-addiction/",
+    "path": "/ar/articles/dopamine-brain-motivation-reward-addiction/"
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/dopamine-brain-motivation-reward-addiction/",
+    "path": "/es/articles/dopamine-brain-motivation-reward-addiction/"
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/dopamine-brain-motivation-reward-addiction/",
+    "path": "/fr/articles/dopamine-brain-motivation-reward-addiction/"
   },
   {
     "locale": "ar",
@@ -7936,6 +7981,21 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/phobias-brain-fear-acrophobia-treatment/",
+    "path": "/ar/articles/phobias-brain-fear-acrophobia-treatment/"
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/phobias-brain-fear-acrophobia-treatment/",
+    "path": "/es/articles/phobias-brain-fear-acrophobia-treatment/"
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/phobias-brain-fear-acrophobia-treatment/",
+    "path": "/fr/articles/phobias-brain-fear-acrophobia-treatment/"
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/phoenicians-history-sailors-alphabet-tyrian-purple/",
     "path": "/ar/articles/phoenicians-history-sailors-alphabet-tyrian-purple/"
   },
@@ -8128,6 +8188,21 @@
     "locale": "fr",
     "englishPath": "/articles/protein-restriction-aging-longevity-review/",
     "path": "/fr/articles/protein-restriction-aging-longevity-review/"
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+    "path": "/ar/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/"
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+    "path": "/es/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/"
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/",
+    "path": "/fr/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/"
   },
   {
     "locale": "ar",

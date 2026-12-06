@@ -101,6 +101,7 @@ const publishedPresdaCredits = new Set([
 ]);
 
 export function getImageRights(source: string): ImageRights {
+  if (["/articles/dopamine-brain-motivation-reward-addiction.jpg","/articles/biological-clock-circadian-rhythms.jpg","/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt.jpg","/articles/phobias-brain-fear-acrophobia-treatment.jpg","/articles/alcohol-brain-memory-emotions-behavior.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/finland-independence-day-2026-109-years.jpg","/articles/cristiano-ronaldo-son-ufc-fight-night-riyadh-2026.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/brad-pitt-ines-de-ramon-paris-cliff-booth-premiere-2026.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg","/articles/meta-muse-charm-black-background-hero-2026.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };

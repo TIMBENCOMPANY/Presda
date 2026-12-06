@@ -1,0 +1,178 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/phobias-brain-fear-acrophobia-treatment/",
+  "path": "/ar/articles/phobias-brain-fear-acrophobia-treatment/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-06",
+    "terminologyChecked": true
+  },
+  "title": "الرهاب: كيف يتعلم الدماغ البشري الخوف؟",
+  "seoTitle": "الرهاب ورهاب المرتفعات: آليات الخوف والعلاج",
+  "seoTitleAbsolute": true,
+  "description": "شرح لتعلم الخوف ودوائره العصبية ورهاب المرتفعات وأدلة العلاج بالتعرض والواقع الافتراضي، من دون تشخيص ذاتي.",
+  "excerpt": "شرح لتعلم الخوف ودوائره العصبية ورهاب المرتفعات وأدلة العلاج بالتعرض والواقع الافتراضي، من دون تشخيص ذاتي.",
+  "headlineHighlights": {
+    "red": "الرهاب",
+    "gold": "الخوف"
+  },
+  "keywords": [
+    "الرهاب",
+    "الخوف"
+  ],
+  "searchIntent": "شرح لتعلم الخوف ودوائره العصبية ورهاب المرتفعات وأدلة العلاج بالتعرض والواقع الافتراضي، من دون تشخيص ذاتي.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "image": {
+    "src": "/articles/phobias-brain-fear-acrophobia-treatment.jpg",
+    "alt": "رسم تصوري لشخص يشعر بالخوف على شرفة مرتفعة",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "يساعد الخوف على الحماية من الخطر. لكن الرهاب المحدد يختلف عنه، إذ قد يعطل الحياة بخوف مستمر وغير متناسب وتجنب لشيء أو موقف معين. ومن أمثلته المرتفعات والحيوانات والطيران والحقن. ولا يدل على نقص الشجاعة، كما أن إدراك أمان موقف نسبيا لا يوقف بالضرورة استجابة الإنذار الجسدية. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+    },
+    {
+      "type": "heading",
+      "text": "كيف يمكن تعلم الخوف؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد تربط تجربة مخيفة إشارة محايدة سابقا بالتهديد. ويمكن أن ينشأ الخوف أيضا من ملاحظة الآخرين والتحذيرات المتكررة وتفاعل المزاج والاستعداد الوراثي والبيئة. وليس كل من يعاني الرهاب يتذكر حادثا صادما، كما لا يصاب به كل من يتعرض لصدمة. لذلك يكون تفسيره بقصة أصل درامية واحدة ناقصا في كثير من الأحيان. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEURO46_728]]",
+      "caption": "تمييزات أساسية في علم الخوف",
+      "headings": [
+        "المفهوم",
+        "المعنى"
+      ],
+      "rows": [
+        [
+          "الحذر الطبيعي",
+          "استجابة مناسبة لخطر حقيقي"
+        ],
+        [
+          "الرهاب المحدد",
+          "خوف مستمر وغير متناسب يؤثر في الحياة"
+        ],
+        [
+          "التجنب",
+          "قد تعزز الراحة الفورية الهرب"
+        ],
+        [
+          "العلاج بالتعرض",
+          "تعلم آمن ومخطط وليس تعريضا قسريا للخطر"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يحافظ التجنب على الخوف لأن مغادرة الموقف تمنح راحة فورية تعزز الهرب، وتقلل فرص اكتشاف أن الكارثة المتوقعة قد لا تحدث. وهذه عملية تعلم وليست قرارا واعيا بالبقاء خائفا. ويعمل العلاج على هذه الحلقة بمساعدة الشخص على الاقتراب الآمن من مواقف منتقاة وإعادة تقييم توقعات التهديد. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/) [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/)"
+    },
+    {
+      "type": "heading",
+      "text": "شبكة عصبية لا زر واحد للخوف"
+    },
+    {
+      "type": "paragraph",
+      "text": "تشارك اللوزة الدماغية في اكتشاف الإشارات المهمة بيولوجيا والتعلم عنها، لكنها لا تفسر كل شيء. ويساهم الحصين في معلومات السياق والمناطق أمام الجبهية في التنظيم والتعلم والجزيرة في الوعي بالجسد. وقد يظهر تسارع القلب والتعرق وتوتر العضلات والرغبة بالهرب. يرتبط الشعور الواعي بالخوف بالدفاعات الجسدية، لكنهما ليسا قياسا واحدا. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/) [المصدر · doi.org](https://doi.org/10.1176/appi.ajp.2016.16030353)"
+    },
+    {
+      "type": "subheading",
+      "text": "رهاب المرتفعات والحذر الطبيعي"
+    },
+    {
+      "type": "paragraph",
+      "text": "رهاب المرتفعات خوف واضح قد يقيد النشاط حتى في أماكن محمية فعليا. أما الحذر قرب حافة غير محمية فاستجابة تكيفية وليس دليلا على مرض. وقد تتداخل عمليات الرؤية والتوازن في الدوار أو الانزعاج. ويراعي الطبيب السياق والاستمرار وتعطل الحياة والعوامل الجسدية المحتملة، ولا تكفي صورة أو خفقان أو قائمة إلكترونية للتشخيص. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+    },
+    {
+      "type": "heading",
+      "text": "مخاوف أخرى تحتاج تمييزا سريريا"
+    },
+    {
+      "type": "paragraph",
+      "text": "لا تنتج أنواع الرهاب الحيواني أو الموقفي أو رهاب الدم والحقن والإصابة النمط الجسدي نفسه دائما. وقد تتضمن مخاوف الدم والإصابة إغماء يغير احتياطات العلاج. ويركز القلق الاجتماعي على مراقبة الآخرين وحكمهم، بينما يتعلق رهاب الساحة بمواقف تبدو فيها المغادرة أو المساعدة صعبة. إنها تشخيصات مختلفة وليست مرادفات للتوتر خارج المنزل. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا يساعد العلاج بالتعرض؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "العلاج المعرفي السلوكي، خاصة أساليب التعرض، علاج مدعوم جيدا للرهاب المحدد. ويخطط المعالج والشخص معا لمواجهة الإشارات المخيفة في ظروف مناسبة ومضبوطة. والهدف تعلم جديد واستعادة القدرة على ممارسة الحياة، لا الإذلال أو التحمل القسري أو إثبات الشجاعة. وقد يحدث تعلم مفيد مع بقاء بعض القلق، ولا يتطلب النجاح محو كل ذكريات الخوف. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تصف نماذج التعلم التثبيطي كيف تنافس الروابط الجديدة الأقل تهديدا التوقعات القديمة. ويساعد ذلك على فهم عودة الخوف في سياق جديد وأهمية التعلم عبر سياقات مختلفة. ويجب أن يحترم التعرض السلامة الواقعية. الوقوف على حافة خطرة أو تقليد صورة المقال أو دفع شخص قسرا إلى موقف مخيف ليس تمرينا علاجيا موصى به. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+    },
+    {
+      "type": "heading",
+      "text": "الواقع الافتراضي: أدلة مفيدة وحدود واضحة"
+    },
+    {
+      "type": "paragraph",
+      "text": "درست تجربة عشوائية عام 2018 علاجا آليا بالواقع الافتراضي للخوف من المرتفعات لدى 100 بالغ. وخفض الخوف المبلغ عنه مقارنة بالرعاية المعتادة خلال متابعة قصيرة. تدعم النتيجة التعرض الافتراضي المصمم بعناية بوصفه أداة واعدة، لا ادعاء أن كل تطبيق يشفي الرهاب نهائيا. ويبقى اختيار العينة والمقارنة ومدة المتابعة مهما لتفسير النتائج. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30007519/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "عندما يعطل التجنب العمل أو العلاقات أو السفر أو الرعاية الصحية يستطيع مختص مؤهل تقييم المشكلة ومناقشة العلاج. وقد تساعد الأدوية في ظروف مختارة، لكن العلاج النفسي محوري في الرهاب المحدد. ولا ينبغي أن تحل نقاشات [كيمياء الدماغ](/articles/dopamine-brain-motivation-reward-addiction/) أو [أبحاث المهلوسات](/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/) محل هذه الأدلة أو تشجع العلاج الذاتي. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+    },
+    {
+      "label": "المصدر · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/"
+    },
+    {
+      "label": "المصدر · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/"
+    },
+    {
+      "label": "المصدر · doi.org",
+      "url": "https://doi.org/10.1176/appi.ajp.2016.16030353"
+    },
+    {
+      "label": "المصدر · www.mayoclinic.org",
+      "url": "https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30007519/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل يبدأ كل رهاب بصدمة؟",
+      "answer": "لا. قد تساهم الملاحظة والتعلم والاستعداد الوراثي والبيئة دون تذكر حدث صادم."
+    },
+    {
+      "question": "هل رهاب المرتفعات هو الحذر الطبيعي؟",
+      "answer": "لا. الحذر من الخطر مفيد، بينما يتضمن الرهاب خوفا غير متناسب مستمرا وتأثيرا في الحياة."
+    },
+    {
+      "question": "هل اللوزة زر للخوف؟",
+      "answer": "لا. إنها جزء من شبكة تشمل السياق والتنظيم والوعي بالجسم."
+    },
+    {
+      "question": "هل يعني التعرض مواجهة خطر حقيقي؟",
+      "answer": "لا. التعرض المثبت مخطط وآمن، وليس وقوفا على حواف خطرة أو إكراها."
+    },
+    {
+      "question": "هل يساعد الواقع الافتراضي؟",
+      "answer": "تدعم دراسات مضبوطة بعض التدخلات المصممة بعناية، وليس كل تطبيق أو شفاء نهائيا مضمونا."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

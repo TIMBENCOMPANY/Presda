@@ -1588,5 +1588,30 @@
     "width": 1280,
     "height": 720,
     "type": "image/jpeg"
+  },
+  "/articles/dopamine-brain-motivation-reward-addiction.jpg": {
+    "width": 1280,
+    "height": 721,
+    "type": "image/jpeg"
+  },
+  "/articles/biological-clock-circadian-rhythms.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
+  },
+  "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
+  },
+  "/articles/phobias-brain-fear-acrophobia-treatment.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
+  },
+  "/articles/alcohol-brain-memory-emotions-behavior.jpg": {
+    "width": 1280,
+    "height": 720,
+    "type": "image/jpeg"
   }
 }

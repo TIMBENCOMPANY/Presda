@@ -1,6 +1,505 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "725",
+    "slug": "dopamine-brain-motivation-reward-addiction",
+    "title": "Dopamine: The Brain Chemical Behind Motivation, Reward and Addiction",
+    "seoTitle": "Dopamine: Motivation, Reward and Addiction Explained",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How dopamine shapes learning, effort, movement and addiction, and why the science goes beyond the familiar idea of a pleasure chemical.",
+    "excerpt": "How dopamine shapes learning, effort, movement and addiction, and why the science goes beyond the familiar idea of a pleasure chemical.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/dopamine-brain-motivation-reward-addiction.jpg",
+    "coverAlt": "Conceptual illustration of brain pathways beside a dopamine molecule",
+    "headlineHighlights": {
+      "red": "Dopamine",
+      "gold": "Motivation"
+    },
+    "tags": [
+      "Dopamine",
+      "Neuroscience",
+      "Motivation",
+      "Addiction"
+    ],
+    "content": [
+      "Dopamine helps the brain learn which experiences matter and mobilize effort to pursue them. It also supports movement and other bodily functions. Calling it the pleasure chemical misses the distinction between enjoying something, wanting it and learning to predict it. Those processes overlap, but they are not identical. [Berke, 2018: What does dopamine mean?](https://pubmed.ncbi.nlm.nih.gov/29760524/) [NIDA: Drugs and the brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)",
+      "## What dopamine actually does",
+      "Dopamine is a neurotransmitter, a chemical messenger released by neurons. It is synthesized through a pathway involving the amino acid tyrosine and the intermediate L-DOPA. After release, it acts on receptors on other cells; transporters and enzymes help regulate how long the signal persists. Its effects depend on the receptor, the receiving cell and the circuit, rather than a universal rise in happiness. [Berke, 2018: What does dopamine mean?](https://pubmed.ncbi.nlm.nih.gov/29760524/) [NCBI Bookshelf: Physiology, dopamine](https://www.ncbi.nlm.nih.gov/books/NBK535451/)",
+      "[[NEURO46_725]]",
+      "Two receptor families, commonly described as D1-like and D2-like, influence cellular signaling differently. Dopamine neurons in the ventral tegmental area project to regions including the ventral striatum and prefrontal cortex, contributing to learning and motivated behavior. A separate pathway from the substantia nigra to the dorsal striatum is particularly important for movement. These systems interact with many other neurotransmitters. [Berke, 2018: What does dopamine mean?](https://pubmed.ncbi.nlm.nih.gov/29760524/) [NIDA: Drugs and the brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)",
+      "## Learning from surprise",
+      "A landmark 1997 paper by Wolfram Schultz, Peter Dayan and P. Read Montague linked dopamine-neuron activity to reward prediction error: the difference between what was expected and what occurred. In studied neurons, an unexpected reward could produce a burst of activity; with learning, the response could shift toward a predictive cue. An expected reward that failed to appear could produce a dip. [Schultz, Dayan and Montague, 1997: Prediction and reward](https://pubmed.ncbi.nlm.nih.gov/9054347/)",
+      "This finding helped connect neuroscience with reinforcement-learning models. It does not mean that every dopamine neuron encodes the same information, or that human decisions can be reduced to one mathematical signal. Different neuronal populations, time scales and local release mechanisms support different functions. Motivation also depends on fatigue, opportunity, stress, social circumstances and the value assigned to an outcome. [Berke, 2018: What does dopamine mean?](https://pubmed.ncbi.nlm.nih.gov/29760524/)",
+      "### Wanting is not the same as liking",
+      "Dopamine is strongly implicated in incentive motivation and the willingness to expend effort. Pleasure itself involves additional systems, including opioid signaling. A familiar cue can therefore become compelling even when the experience it predicts is less enjoyable than before. This distinction is useful in understanding habits and addiction, without treating ordinary enthusiasm or occasional distraction as a disorder. [Berke, 2018: What does dopamine mean?](https://pubmed.ncbi.nlm.nih.gov/29760524/) [NIDA: Drugs and the brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)",
+      "## Addiction changes more than reward",
+      "Addictive drugs can alter reward signaling and strengthen associations between a substance and its surrounding cues. Repeated exposure can also change stress responses, habits and executive control. Genetic vulnerability, developmental stage and environment affect risk. Addiction is a treatable health condition, not proof of weak character, and a large dopamine response alone cannot explain why one person develops a disorder and another does not. [NIDA: Drugs and the brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) [NIAAA: The brain in addiction and recovery](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)",
+      "Recovery can involve behavioral treatments, social support and, for some substance-use disorders, medication. Changing the environment and reducing exposure to triggers can help, but treatment must address the whole person. Related mechanisms appear in our explainer on [alcohol and the brain](/articles/alcohol-brain-memory-emotions-behavior/), where reward signaling is only one part of a broader biological picture. [NIAAA: The brain in addiction and recovery](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)",
+      "## What clinical evidence can tell us",
+      "In Parkinson’s disease, loss of dopamine-producing neurons in the substantia nigra contributes to movement symptoms. That is a specific clinical process, not evidence that tiredness or low motivation identifies a dopamine deficiency. Blood tests and online symptom lists cannot establish how dopamine is functioning across a person’s brain. Assessment depends on the actual symptoms, history and appropriate clinical investigations. [NINDS: Parkinson’s disease](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)",
+      "## The problem with dopamine detox claims",
+      "A break from compulsive checking or an exhausting routine may be useful. Describing it as flushing dopamine out of the brain or resetting receptors on a fixed timetable is not an established medical explanation. Dopamine remains necessary during rest, exercise and social contact. Persistent loss of motivation deserves attention to sleep, mood, medication, physical health and circumstances rather than self-prescribed supplements or an internet chemical diagnosis. [Berke, 2018: What does dopamine mean?](https://pubmed.ncbi.nlm.nih.gov/29760524/) [NIDA: Drugs and the brain](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    ],
+    "references": [
+      {
+        "name": "Berke, 2018: What does dopamine mean?",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29760524/"
+      },
+      {
+        "name": "NIDA: Drugs and the brain",
+        "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+      },
+      {
+        "name": "NCBI Bookshelf: Physiology, dopamine",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK535451/"
+      },
+      {
+        "name": "Schultz, Dayan and Montague, 1997: Prediction and reward",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9054347/"
+      },
+      {
+        "name": "NIAAA: The brain in addiction and recovery",
+        "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+      },
+      {
+        "name": "NINDS: Parkinson’s disease",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease"
+      }
+    ],
+    "relatedSlugs": [
+      "alcohol-brain-memory-emotions-behavior",
+      "biological-clock-circadian-rhythms"
+    ],
+    "faq": [
+      {
+        "question": "Is dopamine the pleasure chemical?",
+        "answer": "That label is incomplete. Dopamine participates in motivation and learning, while pleasure also depends on other systems."
+      },
+      {
+        "question": "What is reward prediction error?",
+        "answer": "It is the difference between an expected reward and the outcome, reflected in activity in studied dopamine-neuron populations."
+      },
+      {
+        "question": "Does low motivation prove low dopamine?",
+        "answer": "No. Motivation has many biological and social influences, and symptoms do not establish a neurotransmitter deficiency."
+      },
+      {
+        "question": "Does a dopamine detox reset the brain?",
+        "answer": "A fixed chemical reset is not established. Changing difficult habits can still be useful without eliminating dopamine."
+      },
+      {
+        "question": "Can addiction improve?",
+        "answer": "Yes. Evidence-based care and support can help recovery; appropriate treatment depends on the substance and the person."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "726",
+    "slug": "biological-clock-circadian-rhythms",
+    "title": "The Biological Clock: How Circadian Rhythms Shape Our Daily Lives",
+    "seoTitle": "Biological Clock: How Circadian Rhythms Work",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Explore the body’s near-24-hour rhythms, molecular clocks, light signals, jet lag and the evidence behind circadian sleep treatments.",
+    "excerpt": "Explore the body’s near-24-hour rhythms, molecular clocks, light signals, jet lag and the evidence behind circadian sleep treatments.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/biological-clock-circadian-rhythms.jpg",
+    "coverAlt": "Conceptual illustration of a sleeping person, brain and day-night clock",
+    "headlineHighlights": {
+      "red": "Biological Clock",
+      "gold": "Circadian Rhythms"
+    },
+    "tags": [
+      "Circadian rhythms",
+      "Sleep",
+      "Biological clock"
+    ],
+    "content": [
+      "The biological clock allows the body to anticipate day and night rather than merely react to them. Circadian rhythms are internally generated cycles lasting approximately 24 hours. They influence sleep, alertness, temperature, hormone release and metabolism. Their timing is adjustable, but a change in work schedule or time zone does not instantly reset the entire body. [NIGMS: Circadian rhythms](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [NHLBI: Circadian rhythm disorders](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)",
+      "## A network of clocks throughout the body",
+      "The suprachiasmatic nucleus, or SCN, is a small structure in the hypothalamus that helps coordinate daily timing. It receives information about light through pathways from the retina. Clocks also exist in tissues such as the liver and other organs. The SCN acts more like a conductor coordinating a distributed orchestra than a single switch governing every cellular event. [NIGMS: Circadian rhythms](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Takahashi, 2017: Mammalian circadian clock](https://pubmed.ncbi.nlm.nih.gov/27990019/)",
+      "[[NEURO46_726]]",
+      "Inside mammalian cells, proteins including CLOCK and BMAL1 help activate genes such as PER and CRY. As their products accumulate, they feed back to inhibit parts of the process; subsequent breakdown allows another cycle. These molecular feedback loops interact with many other genes. The result is rhythmic activity that can persist without a clock on the wall, while remaining responsive to environmental signals. [Takahashi, 2017: Mammalian circadian clock](https://pubmed.ncbi.nlm.nih.gov/27990019/)",
+      "## Why light changes our internal time",
+      "Light is a major entraining signal, meaning it helps align internal rhythms with the outside day. Its effects depend on when it reaches the eye, its intensity, duration and spectral composition. Evening light can delay internal timing under relevant conditions. This is more complex than declaring every screen harmful: overall exposure and timing matter, alongside the behavior that keeps someone awake. [NIGMS: Circadian rhythms](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [NHLBI: Circadian rhythm disorders](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)",
+      "Melatonin, produced by the pineal gland under circadian control, normally signals biological night. It is not an on-off command that guarantees sleep. Meals, activity and social schedules can also influence timing, especially in peripheral tissues. Different clocks do not necessarily adjust at the same speed, helping explain why jet lag can affect appetite and digestion as well as sleep. [NIGMS: Circadian rhythms](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms)",
+      "### Circadian timing is different from sleep pressure",
+      "The two-process model distinguishes circadian timing from homeostatic sleep pressure, which tends to build during wakefulness and decline during sleep. Their interaction helps determine when sleep is likely and how alert we feel. A tired person may temporarily become more alert when the circadian system promotes wakefulness. Sleeping late on one morning therefore does not simply erase the effects of a repeatedly disrupted schedule. [Borbély and colleagues, 2016: Two-process sleep regulation](https://pubmed.ncbi.nlm.nih.gov/26762182/)",
+      "## Discoveries that changed sleep science",
+      "The 2017 Nobel Prize in Physiology or Medicine recognized Jeffrey C. Hall, Michael Rosbash and Michael W. Young for discoveries of molecular mechanisms controlling circadian rhythms. Their work in fruit flies helped reveal how clock proteins regulate their own production. Human clocks share important principles with this research, but fly mechanisms and mammalian mechanisms should not be treated as identical diagrams. [Nobel Prize: Physiology or Medicine 2017](https://www.nobelprize.org/prizes/medicine/2017/summary/) [Takahashi, 2017: Mammalian circadian clock](https://pubmed.ncbi.nlm.nih.gov/27990019/)",
+      "## Chronotypes, shift work and health",
+      "Chronotype describes differences in preferred sleep and activity timing. Age, genes and environment contribute; an evening preference is not laziness or automatically a disease. Problems arise when internal timing persistently conflicts with required schedules. Shift work and rapid travel across time zones can produce sleepiness, reduced attention and safety risks. Long-term studies associate circadian disruption with several health conditions, but association does not prove that the clock alone causes each outcome. [NIGMS: Circadian rhythms](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [NHLBI: Circadian rhythm disorders](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)",
+      "Assessment of persistent impairment can include sleep history, diaries and, when appropriate, actigraphy or other tests. Consumer wearables do not independently diagnose a circadian disorder. Regular sleep opportunities and appropriately timed light can support alignment, but treatment depends on the specific problem. Melatonin and bright-light interventions require attention to timing, contraindications and interactions; there is no universal schedule or supplement dose suitable for everyone. [NHLBI: Circadian rhythm disorders](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders) [NHLBI: Treatment of circadian rhythm disorders](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment)",
+      "Sleep timing is only one part of sleep biology. Our explainer on [sleepwalking](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) examines incomplete arousal, while [alcohol and the brain](/articles/alcohol-brain-memory-emotions-behavior/) explains why sedation should not be confused with healthy sleep."
+    ],
+    "references": [
+      {
+        "name": "NIGMS: Circadian rhythms",
+        "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
+      },
+      {
+        "name": "NHLBI: Circadian rhythm disorders",
+        "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders"
+      },
+      {
+        "name": "Takahashi, 2017: Mammalian circadian clock",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27990019/"
+      },
+      {
+        "name": "Borbély and colleagues, 2016: Two-process sleep regulation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26762182/"
+      },
+      {
+        "name": "Nobel Prize: Physiology or Medicine 2017",
+        "url": "https://www.nobelprize.org/prizes/medicine/2017/summary/"
+      },
+      {
+        "name": "NHLBI: Treatment of circadian rhythm disorders",
+        "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment"
+      }
+    ],
+    "relatedSlugs": [
+      "sleepwalking-neuroscience-nrem-partial-awakening",
+      "alcohol-brain-memory-emotions-behavior"
+    ],
+    "faq": [
+      {
+        "question": "Is the biological clock exactly 24 hours?",
+        "answer": "Its intrinsic period is approximately 24 hours. Environmental signals help synchronize it to the day."
+      },
+      {
+        "question": "Is melatonin a sleeping switch?",
+        "answer": "No. It signals biological night, while sleep also depends on sleep pressure and other conditions."
+      },
+      {
+        "question": "Why does jet lag affect digestion?",
+        "answer": "Timing exists across tissues, including metabolic organs, which may adjust at different speeds."
+      },
+      {
+        "question": "Is being a night owl a disorder?",
+        "answer": "No. An evening chronotype alone is not a disorder; persistent impairment needs individual assessment."
+      },
+      {
+        "question": "Can a smartwatch diagnose a circadian disorder?",
+        "answer": "No. Clinical assessment uses history and appropriate investigations; consumer estimates are not a diagnosis."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "727",
+    "slug": "psychedelics-brain-consciousness-lsd-psilocybin-dmt",
+    "title": "Psychedelics: How LSD, Psilocybin and DMT Alter the Brain and Consciousness",
+    "seoTitle": "Psychedelics and the Brain: LSD, Psilocybin and DMT",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How classic psychedelics alter perception and brain networks, what clinical trials show, and why risks and research limitations matter.",
+    "excerpt": "How classic psychedelics alter perception and brain networks, what clinical trials show, and why risks and research limitations matter.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt.jpg",
+    "coverAlt": "Conceptual psychedelic illustration with distorted colors and a symbolic skull reflection",
+    "headlineHighlights": {
+      "red": "Psychedelics",
+      "gold": "Consciousness"
+    },
+    "tags": [
+      "Psychedelics",
+      "LSD",
+      "Psilocybin",
+      "DMT",
+      "Neuroscience"
+    ],
+    "content": [
+      "Psychedelics can profoundly change perception, emotion, time and the sense of self. LSD, psilocybin and DMT belong to a group often called classic serotonergic psychedelics. Their effects offer researchers a way to study how conscious experience relates to brain activity. They also carry health risks, and evidence from supervised experiments cannot be transferred directly to unsupervised use. [NIDA: Psychedelic and dissociative drugs](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Nichols, 2016: Psychedelics](https://pubmed.ncbi.nlm.nih.gov/26841800/)",
+      "## LSD, psilocybin and DMT: related, not identical",
+      "LSD is a semisynthetic compound with a complex receptor profile. Psilocybin is converted in the body to psilocin, which mediates much of its psychoactive action. DMT is a tryptamine with its own pharmacological properties. Differences in metabolism and receptor activity help explain why these substances should not be treated as interchangeable versions of one experience. [Nichols, 2016: Psychedelics](https://pubmed.ncbi.nlm.nih.gov/26841800/)",
+      "[[NEURO46_727]]",
+      "A central mechanism involves serotonin 5-HT2A receptors, including those on cortical neurons. Activating these receptors changes cellular signaling and communication within wider networks. Other receptors and psychological context also matter. Classic psychedelics are not the same pharmacological category as dissociative ketamine, and MDMA has a different principal mechanism; grouping every altered-state drug together obscures important differences. [NIDA: Psychedelic and dissociative drugs](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Nichols, 2016: Psychedelics](https://pubmed.ncbi.nlm.nih.gov/26841800/)",
+      "## What changes in perception and consciousness?",
+      "People may experience intensified colors, altered patterns, unusual associations, distorted time and changes in self-boundaries. Hallucinations are perceptions without a corresponding external stimulus; not every psychedelic effect is a hallucination. Emotional reactions range from feelings of connection to severe anxiety or panic. Neither a spiritual interpretation nor a frightening image establishes an objective discovery about the outside world. [NIDA: Psychedelic and dissociative drugs](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Nichols, 2016: Psychedelics](https://pubmed.ncbi.nlm.nih.gov/26841800/)",
+      "### Brain imaging reveals associations, not a photograph of awareness",
+      "A 2023 study combined EEG and functional MRI in 20 healthy volunteers to examine acute DMT effects. It found changes in brain dynamics and communication between networks. The small experimental sample helps illuminate mechanisms, but cannot establish a treatment’s long-term effectiveness. Functional MRI measures blood-oxygen-related signals indirectly, and a connectivity map is not a literal picture of what someone sees. [Timmermann and colleagues, 2023: DMT EEG-fMRI study](https://pubmed.ncbi.nlm.nih.gov/36940333/)",
+      "Models propose that psychedelics change how the brain weighs expectations against incoming information, or reduce the usual separation between networks. These are research frameworks, not a complete explanation of consciousness. Findings about cellular plasticity and animal behavior also need careful translation: a biological change does not automatically become a meaningful, safe clinical improvement in every person. [Nichols, 2016: Psychedelics](https://pubmed.ncbi.nlm.nih.gov/26841800/) [Timmermann and colleagues, 2023: DMT EEG-fMRI study](https://pubmed.ncbi.nlm.nih.gov/36940333/)",
+      "## What clinical trials do and do not show",
+      "In a 2022 phase 2 trial involving 233 people with treatment-resistant depression, psilocybin was studied with psychological support. The primary assessment at three weeks found greater symptom reduction in one study group than the comparison group. That result supports further investigation; it is not evidence of a guaranteed cure or proof that psychological support is unnecessary. Adverse events included headache, nausea and dizziness, and serious safety outcomes require attention. [Goodwin and colleagues, 2022: Psilocybin depression trial](https://pubmed.ncbi.nlm.nih.gov/36322843/)",
+      "Trials have important limitations. Strong subjective effects can make blinding difficult, expectations can influence outcomes, and screened participants may not represent people with complex medical histories. Follow-up may be too short to establish durability or uncommon harms. A clinical trial, a locally regulated service and an approved medicine are different categories. Legal and medical status depends on the compound, indication and jurisdiction. [Goodwin and colleagues, 2022: Psilocybin depression trial](https://pubmed.ncbi.nlm.nih.gov/36322843/) [Johnson, Richards and Griffiths, 2008: Research safety guidelines](https://pubmed.ncbi.nlm.nih.gov/18593734/)",
+      "## Risks belong in the same story as research",
+      "Acute risks include panic, confusion, impaired judgment, injury and cardiovascular stress. Medication interactions and personal or family histories of psychosis or bipolar illness require particular clinical consideration. Persistent perceptual disturbances have been reported, although their frequency is difficult to estimate. Screening, trained supervision and follow-up are essential safeguards in research; they cannot make every exposure risk-free. [NIDA: Psychedelic and dissociative drugs](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Johnson, Richards and Griffiths, 2008: Research safety guidelines](https://pubmed.ncbi.nlm.nih.gov/18593734/)",
+      "Brain science does not justify replacing established care with self-experimentation. For comparison, [phobia treatment](/articles/phobias-brain-fear-acrophobia-treatment/) has a substantial evidence base for structured psychological approaches. Understanding [dopamine](/articles/dopamine-brain-motivation-reward-addiction/) also shows why no single neurotransmitter explains a complex state of mind. This article provides scientific context, not instructions for obtaining or using psychoactive substances. [NIMH: Phobias and treatment](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders)"
+    ],
+    "references": [
+      {
+        "name": "NIDA: Psychedelic and dissociative drugs",
+        "url": "https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs"
+      },
+      {
+        "name": "Nichols, 2016: Psychedelics",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26841800/"
+      },
+      {
+        "name": "Timmermann and colleagues, 2023: DMT EEG-fMRI study",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36940333/"
+      },
+      {
+        "name": "Goodwin and colleagues, 2022: Psilocybin depression trial",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36322843/"
+      },
+      {
+        "name": "Johnson, Richards and Griffiths, 2008: Research safety guidelines",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/18593734/"
+      },
+      {
+        "name": "NIMH: Phobias and treatment",
+        "url": "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+      }
+    ],
+    "relatedSlugs": [
+      "dopamine-brain-motivation-reward-addiction",
+      "phobias-brain-fear-acrophobia-treatment"
+    ],
+    "faq": [
+      {
+        "question": "Do all psychedelics work identically?",
+        "answer": "No. LSD, psilocybin and DMT share important serotonin-related mechanisms but differ in pharmacology and effects."
+      },
+      {
+        "question": "Are all visual changes hallucinations?",
+        "answer": "No. Distortion of a real stimulus differs from a perception without a corresponding external stimulus."
+      },
+      {
+        "question": "Does brain imaging explain consciousness completely?",
+        "answer": "No. Imaging identifies associations and dynamics; theoretical interpretations remain under investigation."
+      },
+      {
+        "question": "Do depression trials prove self-treatment is safe?",
+        "answer": "No. Selected participants, support, monitoring and study limitations prevent that conclusion."
+      },
+      {
+        "question": "Can effects persist after intoxication?",
+        "answer": "Persistent perceptual disturbances have been reported. Their frequency is uncertain, and concerning symptoms need medical assessment."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "728",
+    "slug": "phobias-brain-fear-acrophobia-treatment",
+    "title": "Phobias: How the Human Brain Learns to Fear",
+    "seoTitle": "Phobias: Fear Learning, Acrophobia and Treatment",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How phobias develop, what brain circuits contribute to fear, and why safe exposure-based therapy helps, with evidence on acrophobia and virtual reality.",
+    "excerpt": "How phobias develop, what brain circuits contribute to fear, and why safe exposure-based therapy helps, with evidence on acrophobia and virtual reality.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/phobias-brain-fear-acrophobia-treatment.jpg",
+    "coverAlt": "Conceptual illustration of a person experiencing fear on a high balcony",
+    "headlineHighlights": {
+      "red": "Phobias",
+      "gold": "Fear"
+    },
+    "tags": [
+      "Phobias",
+      "Acrophobia",
+      "Fear",
+      "Mental health"
+    ],
+    "content": [
+      "Fear helps protect us from danger. A specific phobia is different: persistent, disproportionate fear and avoidance of a particular object or situation can interfere with ordinary life. Heights, animals, flying and injections are common examples. The experience is not a failure of courage, and understanding that a situation is relatively safe does not necessarily stop the body’s alarm response. [NIMH: Phobias and phobia-related disorders](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Eaton, Bienvenu and Miloyan, 2018: Specific phobias](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)",
+      "## How fear can be learned",
+      "A frightening experience can connect a previously neutral cue with threat. Fear can also develop through observing someone else, repeated warnings or combinations of temperament, inherited vulnerability and environment. Not everyone with a phobia remembers a traumatic event, and not everyone who experiences trauma develops a phobia. A single dramatic origin story is therefore often an incomplete explanation. [NIMH: Phobias and phobia-related disorders](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Eaton, Bienvenu and Miloyan, 2018: Specific phobias](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)",
+      "[[NEURO46_728]]",
+      "Avoidance can maintain fear because leaving a situation produces immediate relief. That relief reinforces escape, while reducing opportunities to discover that the predicted catastrophe may not occur. This is a learning process, not a conscious decision to remain afraid. Treatment often works with this cycle by helping the person approach selected situations safely and reconsider threatening predictions. [Eaton, Bienvenu and Miloyan, 2018: Specific phobias](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/) [Craske and colleagues, 2014: Inhibitory learning and exposure](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/)",
+      "## A network, not a single fear button",
+      "The amygdala participates in detecting and learning about biologically significant cues, but it is not the whole explanation. The hippocampus contributes contextual information, prefrontal regions support regulation and learning, and the insula contributes to bodily awareness. Threat-related activity can produce a racing heart, sweating, muscle tension or urges to escape. The conscious feeling of fear and defensive bodily responses are related, but scientists do not treat them as identical measurements. [Craske and colleagues, 2014: Inhibitory learning and exposure](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/) [LeDoux and Pine, 2016: Understanding fear and anxiety](https://doi.org/10.1176/appi.ajp.2016.16030353)",
+      "### Acrophobia and ordinary caution at heights",
+      "Acrophobia is a marked fear of heights that can restrict activities even in objectively protected settings. Ordinary caution near an unprotected edge is adaptive, not evidence of illness. Dizziness or discomfort at height can also involve visual and balance processes. A clinician considers context, persistence, impairment and possible physical contributors; a photograph, a racing heart or an internet checklist cannot establish a diagnosis. [Eaton, Bienvenu and Miloyan, 2018: Specific phobias](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/) [Mayo Clinic: Specific phobia diagnosis and treatment](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)",
+      "## Other fears need different clinical distinctions",
+      "Animal, situational and blood-injection-injury phobias do not always produce the same physical pattern. Blood or injury fears can involve fainting, which changes safety considerations in treatment. Social anxiety centers on scrutiny and judgment, while agoraphobia concerns situations where escape or help may seem difficult. These are distinct diagnoses, not interchangeable synonyms for being nervous outside the home. [NIMH: Phobias and phobia-related disorders](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Eaton, Bienvenu and Miloyan, 2018: Specific phobias](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/)",
+      "## Why exposure-based treatment helps",
+      "Cognitive behavioral therapy, particularly exposure-based approaches, is a well-supported treatment for specific phobias. Therapist and patient plan contact with feared cues in controlled, appropriate conditions. The goal is new learning and restored functioning, not humiliation, forced endurance or proof of bravery. Useful learning can occur even when some anxiety remains; successful therapy does not require every fearful memory to disappear. [NIMH: Phobias and phobia-related disorders](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Craske and colleagues, 2014: Inhibitory learning and exposure](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/)",
+      "Inhibitory-learning models describe how new, less threatening associations can compete with older predictions. This helps explain why fear may return in a new setting and why treatment may include learning across contexts. Exposure must respect real safety. Standing on an unsafe ledge, recreating the hero illustration or pressuring someone into a frightening situation is not a recommended therapeutic exercise. [Craske and colleagues, 2014: Inhibitory learning and exposure](https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/) [Mayo Clinic: Specific phobia diagnosis and treatment](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)",
+      "## Virtual reality: useful evidence with limits",
+      "A 2018 randomized trial studied automated virtual-reality treatment for fear of heights in 100 adults. Compared with usual care, it reduced reported height fear over a short follow-up. This supports carefully designed virtual exposure as a promising tool, not a claim that every app cures phobias permanently. Sample selection, comparator choice and follow-up duration remain important when interpreting the result. [Freeman and colleagues, 2018: Virtual reality and fear of heights](https://pubmed.ncbi.nlm.nih.gov/30007519/)",
+      "When avoidance disrupts work, relationships, travel or healthcare, a qualified professional can assess the problem and discuss treatment. Medication may help in selected circumstances, but psychotherapy is central for specific phobias. Broader discussions of [brain chemistry](/articles/dopamine-brain-motivation-reward-addiction/) and [psychedelic research](/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt/) should not replace this established evidence or encourage self-treatment. [NIMH: Phobias and phobia-related disorders](https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders) [Mayo Clinic: Specific phobia diagnosis and treatment](https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162)"
+    ],
+    "references": [
+      {
+        "name": "NIMH: Phobias and phobia-related disorders",
+        "url": "https://www.nimh.nih.gov/health/publications/phobias-and-phobia-related-disorders"
+      },
+      {
+        "name": "Eaton, Bienvenu and Miloyan, 2018: Specific phobias",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7233312/"
+      },
+      {
+        "name": "Craske and colleagues, 2014: Inhibitory learning and exposure",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4114726/"
+      },
+      {
+        "name": "LeDoux and Pine, 2016: Understanding fear and anxiety",
+        "url": "https://doi.org/10.1176/appi.ajp.2016.16030353"
+      },
+      {
+        "name": "Mayo Clinic: Specific phobia diagnosis and treatment",
+        "url": "https://www.mayoclinic.org/diseases-conditions/specific-phobias/diagnosis-treatment/drc-20355162"
+      },
+      {
+        "name": "Freeman and colleagues, 2018: Virtual reality and fear of heights",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30007519/"
+      }
+    ],
+    "relatedSlugs": [
+      "dopamine-brain-motivation-reward-addiction",
+      "psychedelics-brain-consciousness-lsd-psilocybin-dmt"
+    ],
+    "faq": [
+      {
+        "question": "Does every phobia begin with trauma?",
+        "answer": "No. Learning, observation, inherited vulnerability and environment can contribute without a remembered traumatic event."
+      },
+      {
+        "question": "Is acrophobia the same as caution at heights?",
+        "answer": "No. Caution near real danger is useful; a phobia involves disproportionate persistent fear and impairment."
+      },
+      {
+        "question": "Is the amygdala a fear button?",
+        "answer": "No. It participates in a wider network involving context, regulation and bodily awareness."
+      },
+      {
+        "question": "Does exposure mean facing real danger?",
+        "answer": "No. Evidence-based exposure is planned in safe conditions, not on unsafe ledges or through coercion."
+      },
+      {
+        "question": "Can virtual reality help?",
+        "answer": "Controlled studies support some carefully designed interventions, but not every app or a guaranteed permanent cure."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "729",
+    "slug": "alcohol-brain-memory-emotions-behavior",
+    "title": "Alcohol and the Brain: How Drinking Changes Memory, Emotions and Behavior",
+    "seoTitle": "Alcohol and the Brain: Memory, Emotions and Behavior",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How alcohol affects GABA, glutamate, memory and judgment, why blackouts differ from passing out, and what evidence says about harm and recovery.",
+    "excerpt": "How alcohol affects GABA, glutamate, memory and judgment, why blackouts differ from passing out, and what evidence says about harm and recovery.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-06",
+    "lastUpdated": "2026-12-06",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/alcohol-brain-memory-emotions-behavior.jpg",
+    "coverAlt": "Conceptual illustration of a brain inside a glass of amber liquid",
+    "headlineHighlights": {
+      "red": "Alcohol",
+      "gold": "Brain"
+    },
+    "tags": [
+      "Alcohol",
+      "Brain",
+      "Memory",
+      "Neuroscience"
+    ],
+    "content": [
+      "Alcohol changes communication between brain cells, affecting memory, coordination, judgment and emotion. The early sensation of relaxation does not mean the brain is functioning better: reduced inhibition can occur alongside impaired decision-making. Effects depend on the amount consumed, the speed of exposure, individual biology, medications and health, rather than a predictable transformation shared by everyone. [NIAAA: Alcohol and the brain](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [NIAAA: Neuroscience, addiction and recovery](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)",
+      "## Why one drink affects several brain systems",
+      "Ethanol has multiple molecular targets. Its acute effects include enhancing aspects of inhibitory GABA signaling and reducing aspects of excitatory glutamate signaling, including NMDA-receptor function. These descriptions simplify a complex, circuit-dependent process. Alcohol also influences reward-related dopamine and stress systems. It cannot be explained as simply increasing one neurotransmitter or switching off one region of the brain. [NIAAA: Neuroscience, addiction and recovery](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)",
+      "[[NEURO46_729]]",
+      "Prefrontal systems contribute to planning and impulse control, the cerebellum to coordination, and the hippocampus to forming new memories. Disruption across these networks helps explain why someone may speak confidently while making poorer decisions, lose balance or later fail to remember a conversation. Appearing sociable or remaining able to walk does not establish unimpaired judgment or safety. [NIAAA: Alcohol and the brain](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [NIAAA: Neuroscience, addiction and recovery](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)",
+      "## Blackouts are failures to form memories",
+      "An alcohol-induced blackout is a gap in memory for events during intoxication. It is not the same as passing out. A person can remain awake and interact while hippocampal processes needed to consolidate new memories are impaired. Fragmentary blackouts leave islands of recall; more complete blackouts can involve events that were never stored and therefore cannot simply be recovered by trying harder. [NIAAA: Alcohol-induced blackouts](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)",
+      "Rapidly rising blood alcohol concentration increases the likelihood of blackouts. Other sedating substances and some medicines can increase danger. A blackout does not prove that someone was unconscious, and a lack of memory cannot establish exactly what happened during the missing period. It is a warning sign of significant impairment, not an ordinary or harmless milestone of drinking. [NIAAA: Alcohol-induced blackouts](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)",
+      "### Emotions, disinhibition and sleep",
+      "Alcohol can change emotional processing and reduce behavioral restraint, but responses vary with context and the person. It does not inevitably make everyone aggressive, honest or sociable. Sedation also differs from restorative sleep. Alcohol can disturb sleep organization and contribute to next-day difficulties, making it an unreliable sleep remedy. Our [circadian-rhythm explainer](/articles/biological-clock-circadian-rhythms/) distinguishes biological timing from simple drowsiness. [NIAAA: Alcohol and the brain](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [NIAAA: Neuroscience, addiction and recovery](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)",
+      "## Repeated exposure and long-term evidence",
+      "With repeated heavy exposure, the brain adapts. Tolerance may develop, but needing more alcohol to feel an effect is not protection against harm. Reward, stress and executive-control changes can contribute to alcohol use disorder, a treatable condition rather than a character flaw. Dependence also creates a safety issue: abrupt withdrawal can cause seizures or severe confusion, so medical advice is important before stopping without supervision. [NIAAA: Neuroscience, addiction and recovery](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [WHO: Alcohol fact sheet](https://www.who.int/news-room/fact-sheets/detail/alcohol)",
+      "A 2022 UK Biobank study examined 36,678 middle-aged and older adults and found associations between alcohol intake and measures of gray and white matter. It was observational. Such findings cannot prove that a particular amount caused an individual’s brain changes, and residual confounding remains possible. Equally, uncertainty about individual causation does not turn alcohol into a brain-health treatment. [Daviet and colleagues, 2022: Alcohol and brain volumes](https://pubmed.ncbi.nlm.nih.gov/35246521/)",
+      "Long-term heavy drinking can cause cognitive problems, and nutritional deficiency can contribute to additional injury, including thiamine-related Wernicke-Korsakoff syndromes. Not every memory complaint has that explanation. Some brain and cognitive changes improve with sustained recovery, although the extent varies. Adolescence and prenatal development are particularly vulnerable periods, and prenatal alcohol exposure can cause lasting developmental harm. [NIAAA: Alcohol and the brain](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [NIAAA: Neuroscience, addiction and recovery](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)",
+      "## Recognizing danger and supporting recovery",
+      "Inability to stay conscious, slow or irregular breathing, seizures or severe confusion after drinking require urgent emergency assessment. Do not assume the person can safely sleep it off. Coffee and cold showers do not reverse an overdose. Combining alcohol with opioids or other sedatives can further suppress vital functions. Contact local emergency services when overdose is suspected. [NIAAA: Understanding alcohol overdose](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose)",
+      "Effective care can include psychological treatments, medicines when appropriate and practical social support. Recovery is possible without reducing a person to a label. Understanding [dopamine](/articles/dopamine-brain-motivation-reward-addiction/) helps explain reward learning, while the [history of alcohol](/articles/history-of-alcohol-beer-wine-spirits/) provides cultural context. Neither replaces individualized medical assessment or a supervised withdrawal plan when dependence is present. [NIAAA: Neuroscience, addiction and recovery](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [WHO: Alcohol fact sheet](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+    ],
+    "references": [
+      {
+        "name": "NIAAA: Alcohol and the brain",
+        "url": "https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview"
+      },
+      {
+        "name": "NIAAA: Neuroscience, addiction and recovery",
+        "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+      },
+      {
+        "name": "NIAAA: Alcohol-induced blackouts",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts"
+      },
+      {
+        "name": "WHO: Alcohol fact sheet",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol"
+      },
+      {
+        "name": "Daviet and colleagues, 2022: Alcohol and brain volumes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35246521/"
+      },
+      {
+        "name": "NIAAA: Understanding alcohol overdose",
+        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+      }
+    ],
+    "relatedSlugs": [
+      "dopamine-brain-motivation-reward-addiction",
+      "biological-clock-circadian-rhythms",
+      "history-of-alcohol-beer-wine-spirits"
+    ],
+    "faq": [
+      {
+        "question": "Is a blackout the same as unconsciousness?",
+        "answer": "No. During a blackout someone may remain awake while failing to form lasting memories."
+      },
+      {
+        "question": "Does alcohol affect only dopamine?",
+        "answer": "No. It acts on several molecular targets and systems, including GABA and glutamate signaling."
+      },
+      {
+        "question": "Does tolerance protect the brain?",
+        "answer": "No. Feeling fewer effects does not mean that exposure is harmless or judgment unimpaired."
+      },
+      {
+        "question": "Can brain function improve in recovery?",
+        "answer": "Some changes can improve, but recovery varies and nutritional or neurological problems may need treatment."
+      },
+      {
+        "question": "Is abrupt stopping always safe?",
+        "answer": "No. Withdrawal after dependence can be dangerous. Medical advice is important before an unsupervised stop."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
     "id": "723",
     "slug": "finland-independence-day-2026-109-years",
     "title": "Finland Celebrates 109 Years of Independence: From Russian Rule to a Modern Nation",

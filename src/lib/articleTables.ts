@@ -8,6 +8,146 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[NEURO46_725]]": {
+    "caption": "Key facts: one messenger, several functions",
+    "headers": [
+      "System",
+      "Established role"
+    ],
+    "rows": [
+      [
+        "Reward circuits",
+        "Learning, incentive motivation and effort"
+      ],
+      [
+        "Nigrostriatal pathway",
+        "Movement regulation"
+      ],
+      [
+        "Clinical interpretation",
+        "Symptoms alone do not measure brain dopamine"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[NEURO46_726]]": {
+    "caption": "Key facts about biological timing",
+    "headers": [
+      "Component",
+      "Role"
+    ],
+    "rows": [
+      [
+        "Circadian rhythm",
+        "Internally generated cycle close to 24 hours"
+      ],
+      [
+        "SCN",
+        "Coordinates timing using retinal light information"
+      ],
+      [
+        "Sleep pressure",
+        "Builds with wakefulness, distinct from circadian timing"
+      ],
+      [
+        "Chronotype",
+        "Individual timing preference, not a diagnosis"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[NEURO46_727]]": {
+    "caption": "Key evidence and its limits",
+    "headers": [
+      "Finding",
+      "Interpretation"
+    ],
+    "rows": [
+      [
+        "5-HT2A receptor activity",
+        "Central mechanism, not a complete account of experience"
+      ],
+      [
+        "DMT imaging, 2023: 20 volunteers",
+        "Acute mechanisms, not proof of treatment efficacy"
+      ],
+      [
+        "Psilocybin trial, 2022: 233 participants",
+        "Depression research with support, not a guaranteed cure"
+      ],
+      [
+        "Safety screening",
+        "Reduces some risks without eliminating them"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[NEURO46_728]]": {
+    "caption": "Key distinctions in fear science",
+    "headers": [
+      "Concept",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "Normal caution",
+        "Appropriate response to real danger"
+      ],
+      [
+        "Specific phobia",
+        "Persistent disproportionate fear with significant impact"
+      ],
+      [
+        "Avoidance",
+        "Immediate relief can reinforce escape"
+      ],
+      [
+        "Exposure-based CBT",
+        "Planned safe learning, not forced danger"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[NEURO46_729]]": {
+    "caption": "Key distinctions about alcohol and the brain",
+    "headers": [
+      "Effect",
+      "What it means"
+    ],
+    "rows": [
+      [
+        "Disinhibition",
+        "Reduced restraint, not improved judgment"
+      ],
+      [
+        "Blackout",
+        "Failure to form memories while potentially awake"
+      ],
+      [
+        "Tolerance",
+        "Adaptation, not protection from damage"
+      ],
+      [
+        "Withdrawal in dependence",
+        "Can require urgent medical care"
+      ],
+      [
+        "Recovery",
+        "Some changes can improve; outcomes vary"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[SUMMIT45_723]]": {
     "caption": "Finland’s independence: selected milestones",
     "headers": [

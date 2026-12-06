@@ -1,0 +1,182 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/alcohol-brain-memory-emotions-behavior/",
+  "path": "/ar/articles/alcohol-brain-memory-emotions-behavior/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-06",
+    "terminologyChecked": true
+  },
+  "title": "الكحول والدماغ: كيف يغير الشرب الذاكرة والانفعالات والسلوك؟",
+  "seoTitle": "الكحول والدماغ: الذاكرة والانفعال والسلوك",
+  "seoTitleAbsolute": true,
+  "description": "كيف يؤثر الكحول في النواقل العصبية والذاكرة والحكم، والفرق بين فقدان الذاكرة وفقدان الوعي، وأدلة الضرر والتعافي.",
+  "excerpt": "كيف يؤثر الكحول في النواقل العصبية والذاكرة والحكم، والفرق بين فقدان الذاكرة وفقدان الوعي، وأدلة الضرر والتعافي.",
+  "headlineHighlights": {
+    "red": "الكحول",
+    "gold": "الدماغ"
+  },
+  "keywords": [
+    "الكحول",
+    "الدماغ"
+  ],
+  "searchIntent": "كيف يؤثر الكحول في النواقل العصبية والذاكرة والحكم، والفرق بين فقدان الذاكرة وفقدان الوعي، وأدلة الضرر والتعافي.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "image": {
+    "src": "/articles/alcohol-brain-memory-emotions-behavior.jpg",
+    "alt": "رسم تصوري لدماغ داخل كأس يحتوي سائلا كهرمانيا",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "يغير الكحول تواصل خلايا الدماغ فيؤثر في الذاكرة والتنسيق والحكم والانفعال. ولا يعني الاسترخاء الأولي تحسن وظيفة الدماغ، فقد يتزامن انخفاض الكبح السلوكي مع ضعف اتخاذ القرار. وتتحدد الآثار بالكمية وسرعة التعرض والبيولوجيا الفردية والأدوية والصحة، وليست تحولا متوقعا يتشابه عند الجميع. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا تتأثر أنظمة دماغية متعددة؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "للإيثانول أهداف جزيئية متعددة. وتشمل آثاره الحادة تعزيز جوانب من إشارات GABA المثبطة وتقليل جوانب من إشارات الغلوتامات الاستثارية، ومنها وظيفة مستقبلات NMDA. وهذه تبسيطات لعملية معقدة تختلف بحسب الدائرة العصبية. كما يؤثر في الدوبامين المرتبط بالمكافأة وأنظمة الضغط، فلا يفسر بزيادة ناقل واحد أو إطفاء منطقة دماغية واحدة. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEURO46_729]]",
+      "caption": "تمييزات أساسية عن الكحول والدماغ",
+      "headings": [
+        "الأثر",
+        "المعنى"
+      ],
+      "rows": [
+        [
+          "ضعف الكبح",
+          "انخفاض الضبط وليس تحسن الحكم"
+        ],
+        [
+          "فقدان الذاكرة",
+          "تعطل تكوين الذكريات مع احتمال بقاء الوعي"
+        ],
+        [
+          "التحمل",
+          "تكيف وليس حماية من الضرر"
+        ],
+        [
+          "الانسحاب مع الاعتماد",
+          "قد يحتاج رعاية طبية عاجلة"
+        ],
+        [
+          "التعافي",
+          "قد تتحسن بعض التغيرات وتختلف النتائج"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "تشارك الأنظمة أمام الجبهية في التخطيط وضبط الاندفاع، والمخيخ في التنسيق، والحصين في تكوين ذكريات جديدة. ويساعد اضطراب هذه الشبكات على تفسير كلام شخص بثقة مع اتخاذ قرارات أسوأ أو فقدان التوازن أو نسيان حديث لاحقا. ولا يثبت الظهور الاجتماعي الطبيعي أو القدرة على المشي سلامة الحكم أو انعدام الخطر. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "فقدان الذاكرة يعكس تعطل تكوينها"
+    },
+    {
+      "type": "paragraph",
+      "text": "فقدان الذاكرة الناجم عن الكحول فجوة في تذكر أحداث وقعت أثناء التأثير. وهو ليس فقدان الوعي، إذ قد يبقى الشخص مستيقظا ويتفاعل بينما تتعطل عمليات الحصين اللازمة لترسيخ ذكريات جديدة. وقد تترك النوبات الجزئية جُزرا من التذكر، أما الأشد فقد تتضمن أحداثا لم تخزن أصلا ولا يمكن استرجاعها بمجرد بذل جهد أكبر. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يزيد الارتفاع السريع في تركيز الكحول بالدم احتمال هذه الفجوات، وقد تزيد المهدئات وبعض الأدوية الخطر. ولا تثبت الفجوة أن الشخص كان فاقد الوعي، كما لا يحدد غياب الذكرى ما جرى بدقة. إنها علامة تحذيرية على تأثر مهم، وليست مرحلة عادية أو غير مؤذية من الشرب. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts)"
+    },
+    {
+      "type": "subheading",
+      "text": "الانفعال وضعف الكبح والنوم"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يغير الكحول معالجة الانفعال ويقلل الضبط السلوكي، لكن الاستجابات تختلف بحسب الشخص والسياق، ولا يجعله عدوانيا أو صادقا أو اجتماعيا حتما. كما تختلف التهدئة عن النوم المرمم، فقد يضطرب تنظيم النوم وتظهر صعوبات في اليوم التالي، لذلك لا يعول عليه لعلاج النوم. ويميز مقال [الإيقاع اليومي](/articles/biological-clock-circadian-rhythms/) التوقيت البيولوجي من النعاس البسيط. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "التعرض المتكرر والأدلة طويلة الأمد"
+    },
+    {
+      "type": "paragraph",
+      "text": "يتكيف الدماغ مع التعرض الشديد المتكرر، وقد يظهر التحمل، لكن الحاجة إلى كمية أكبر للشعور بالأثر ليست حماية من الضرر. وقد تسهم تغيرات المكافأة والضغط والتحكم التنفيذي في اضطراب استخدام الكحول، وهو قابل للعلاج وليس عيبا في الشخصية. وقد يؤدي الانسحاب المفاجئ لدى المعتمدين عليه إلى اختلاجات أو ارتباك شديد، لذا يلزم رأي طبي قبل التوقف دون إشراف. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+    },
+    {
+      "type": "paragraph",
+      "text": "فحصت دراسة من البنك الحيوي البريطاني عام 2022 بيانات 36,678 بالغا في منتصف العمر وأعمار أكبر، ووجدت ارتباطات بين الاستهلاك وقياسات المادة الرمادية والبيضاء. كانت رصدية، فلا تثبت أن كمية محددة سببت تغيرات دماغ شخص معين، وقد تبقى عوامل مربكة. وفي المقابل لا تحول حدود الاستدلال الفردي الكحول إلى علاج لصحة الدماغ. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يسبب الشرب الشديد طويل الأمد مشكلات معرفية، وقد تضيف نواقص التغذية أذى، ومنها متلازمات فيرنيكه وكورساكوف المرتبطة بالثيامين. وليست هذه علة كل شكوى ذاكرة. ويمكن لبعض التغيرات الدماغية والمعرفية أن تتحسن مع التعافي المستمر بدرجات متفاوتة. وتزداد الهشاشة في المراهقة والنمو قبل الولادة، وقد يسبب التعرض الجنيني أذى نمائيا دائما. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "التعرف إلى الخطر ودعم التعافي"
+    },
+    {
+      "type": "paragraph",
+      "text": "تستدعي صعوبة البقاء واعيا أو بطء التنفس أو عدم انتظامه أو الاختلاجات أو الارتباك الشديد بعد الشرب تقييما إسعافيا عاجلا. لا تفترض أن النوم سيزيل الخطر، فالقهوة والحمام البارد لا يعكسان التسمم. وقد يزيد الجمع مع الأفيونيات أو المهدئات تثبيط الوظائف الحيوية. اتصل بخدمات الطوارئ المحلية عند الاشتباه بجرعة سامة. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد تشمل الرعاية الفعالة علاجات نفسية وأدوية مناسبة ودعما اجتماعيا عمليا، والتعافي ممكن من دون اختزال الشخص في وصمة. يساعد فهم [الدوبامين](/articles/dopamine-brain-motivation-reward-addiction/) على تفسير تعلم المكافأة، ويقدم [تاريخ الكحول](/articles/history-of-alcohol-beer-wine-spirits/) سياقا ثقافيا. ولا يغني أي منهما عن التقييم الفردي أو خطة انسحاب تحت إشراف عند وجود اعتماد. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/alcohol)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/publications/alcohol-and-brain-overview"
+    },
+    {
+      "label": "المصدر · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+    },
+    {
+      "label": "المصدر · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/interrupted-memories-alcohol-induced-blackouts"
+    },
+    {
+      "label": "المصدر · www.who.int",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35246521/"
+    },
+    {
+      "label": "المصدر · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/understanding-dangers-of-alcohol-overdose"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل فقدان الذاكرة هو فقدان الوعي؟",
+      "answer": "لا. قد يبقى الشخص مستيقظا خلال النوبة مع عدم تكوين ذكريات دائمة."
+    },
+    {
+      "question": "هل يؤثر الكحول في الدوبامين فقط؟",
+      "answer": "لا. يعمل على أهداف وأنظمة متعددة، منها إشارات GABA والغلوتامات."
+    },
+    {
+      "question": "هل يحمي التحمل الدماغ؟",
+      "answer": "لا. انخفاض الإحساس بالتأثير لا يثبت انعدام الضرر أو سلامة الحكم."
+    },
+    {
+      "question": "هل تتحسن وظيفة الدماغ مع التعافي؟",
+      "answer": "قد تتحسن بعض التغيرات، لكن النتائج تختلف وقد تحتاج مشكلات عصبية أو تغذوية إلى علاج."
+    },
+    {
+      "question": "هل التوقف المفاجئ آمن دائما؟",
+      "answer": "لا. قد يكون الانسحاب بعد الاعتماد خطيرا، ويلزم رأي طبي قبل التوقف دون إشراف."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

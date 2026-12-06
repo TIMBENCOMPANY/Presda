@@ -1,0 +1,174 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/dopamine-brain-motivation-reward-addiction/",
+  "path": "/ar/articles/dopamine-brain-motivation-reward-addiction/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-06",
+    "terminologyChecked": true
+  },
+  "title": "الدوبامين: كيف يشارك في الدافعية والمكافأة والإدمان؟",
+  "seoTitle": "الدوبامين: الدافعية والمكافأة والإدمان",
+  "seoTitleAbsolute": true,
+  "description": "شرح علمي لدور الدوبامين في التعلم والحركة والدافعية والإدمان، وحدود وصفه بمادة السعادة وادعاءات إعادة ضبط الدماغ.",
+  "excerpt": "شرح علمي لدور الدوبامين في التعلم والحركة والدافعية والإدمان، وحدود وصفه بمادة السعادة وادعاءات إعادة ضبط الدماغ.",
+  "headlineHighlights": {
+    "red": "الدوبامين",
+    "gold": "الإدمان"
+  },
+  "keywords": [
+    "الدوبامين",
+    "الإدمان"
+  ],
+  "searchIntent": "شرح علمي لدور الدوبامين في التعلم والحركة والدافعية والإدمان، وحدود وصفه بمادة السعادة وادعاءات إعادة ضبط الدماغ.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "image": {
+    "src": "/articles/dopamine-brain-motivation-reward-addiction.jpg",
+    "alt": "رسم تصوري لمسارات دماغية بجانب تمثيل لجزيء الدوبامين",
+    "width": 1280,
+    "height": 721
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "يساعد الدوبامين الدماغ على تعلم أهمية التجارب وحشد الجهد للسعي إليها، كما يشارك في الحركة ووظائف جسدية أخرى. لكن وصفه بأنه مادة السعادة يطمس الفرق بين الاستمتاع بشيء والرغبة فيه وتعلم توقعه. تتداخل هذه العمليات من دون أن تكون عملية واحدة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي يفعله الدوبامين؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "الدوبامين ناقل عصبي تطلقه الخلايا العصبية. يُصنع عبر مسار يبدأ بالحمض الأميني تيروزين ويمر بمركب ليفودوبا، ثم يعمل بعد إطلاقه على مستقبلات في خلايا أخرى. وتساهم نواقل وإنزيمات في تنظيم مدة الإشارة. لذلك يتحدد تأثيره بحسب المستقبل والخلية والدائرة العصبية، لا بحسب ارتفاع موحد في السعادة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK535451/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEURO46_725]]",
+      "caption": "حقائق أساسية: ناقل واحد ووظائف متعددة",
+      "headings": [
+        "النظام",
+        "الدور المثبت"
+      ],
+      "rows": [
+        [
+          "دوائر المكافأة",
+          "التعلم والدافعية وبذل الجهد"
+        ],
+        [
+          "المسار السوداوي المخططي",
+          "تنظيم الحركة"
+        ],
+        [
+          "التقييم السريري",
+          "الأعراض وحدها لا تقيس دوبامين الدماغ"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "تؤثر عائلتا المستقبلات الشبيهة بـ D1 وD2 في الإشارات الخلوية بطرق مختلفة. وتتصل عصبونات المنطقة السقيفية البطنية بمناطق منها المخطط البطني والقشرة أمام الجبهية، فتشارك في التعلم والسلوك المحفز. ويؤدي مسار آخر من المادة السوداء إلى المخطط الظهري دورا مهما في الحركة. وتتفاعل هذه الأنظمة مع نواقل عصبية عديدة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    },
+    {
+      "type": "heading",
+      "text": "التعلم من المفاجأة"
+    },
+    {
+      "type": "paragraph",
+      "text": "ربط بحث بارز نشره فولفرام شولتز وبيتر دايان وريد مونتاغيو عام 1997 نشاط عصبونات دوبامينية بخطأ توقع المكافأة، أي الفرق بين المتوقع وما حدث. ففي العصبونات المدروسة قد تثير المكافأة المفاجئة دفعة نشاط، ثم تنتقل الاستجابة مع التعلم إلى إشارة تنبئ بها، بينما قد ينخفض النشاط عند غياب مكافأة متوقعة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/9054347/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "أسهم هذا الاكتشاف في وصل علم الأعصاب بنماذج التعلم المعزز، لكنه لا يعني أن جميع عصبونات الدوبامين ترمز إلى المعلومة نفسها أو أن القرار البشري يختزل في معادلة. تختلف الوظائف باختلاف مجموعات الخلايا وتوقيت الإشارات وتنظيم إطلاقها محليا. كما تتأثر الدافعية بالتعب والضغط والفرص والظروف الاجتماعية وقيمة الهدف. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/)"
+    },
+    {
+      "type": "subheading",
+      "text": "الرغبة ليست مرادفا للاستمتاع"
+    },
+    {
+      "type": "paragraph",
+      "text": "يرتبط الدوبامين بقوة بالدافع والاستعداد لبذل الجهد، بينما تشارك أنظمة أخرى، منها الإشارات الأفيونية، في المتعة نفسها. لذلك قد تصبح إشارة مألوفة شديدة الجذب حتى عندما تقل متعة التجربة التي تنبئ بها. يفيد هذا التمييز في فهم العادات والإدمان، من دون اعتبار الحماس العادي أو التشتت العرضي اضطرابا مرضيا. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    },
+    {
+      "type": "heading",
+      "text": "الإدمان يتجاوز دوائر المكافأة"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد تغير المواد المسببة للإدمان إشارات المكافأة وتقوي الروابط بين المادة والإشارات المحيطة بها. كما قد يؤثر التعرض المتكرر في استجابات الضغط والعادات والتحكم التنفيذي. ويتغير الخطر بحسب الاستعداد الوراثي والمرحلة النمائية والبيئة. الإدمان حالة صحية قابلة للعلاج وليس ضعف شخصية، ولا تكفي زيادة الدوبامين وحدها لتفسير اختلاف الأشخاص في الإصابة به. [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يجمع التعافي بين العلاجات السلوكية والدعم الاجتماعي والأدوية لبعض اضطرابات استخدام المواد. ويمكن لتعديل البيئة وتقليل المحفزات أن يساعدا، لكن الرعاية تتناول الشخص وظروفه كاملة. ويوضح مقال [الكحول والدماغ](/articles/alcohol-brain-memory-emotions-behavior/) كيف تكون إشارات المكافأة جزءا واحدا من صورة بيولوجية أوسع. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+    },
+    {
+      "type": "heading",
+      "text": "ماذا تخبرنا الأدلة السريرية؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "في مرض باركنسون يساهم فقدان الخلايا المنتجة للدوبامين في المادة السوداء في الأعراض الحركية. وهذه آلية سريرية محددة لا تثبت أن التعب أو ضعف الدافعية يدل على نقص الدوبامين. ولا تكشف تحاليل الدم أو قوائم الأعراض على الإنترنت طريقة عمله في مختلف مناطق الدماغ. يستند التقييم إلى الأعراض الفعلية والتاريخ الصحي والفحوص المناسبة. [المصدر · www.ninds.nih.gov](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)"
+    },
+    {
+      "type": "heading",
+      "text": "مشكلة ادعاءات إزالة الدوبامين"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يفيد الابتعاد عن التحقق القهري من الهاتف أو عن روتين مرهق. لكن الحديث عن طرد الدوبامين من الدماغ أو إعادة ضبط مستقبلاته خلال مدة ثابتة ليس تفسيرا طبيا مثبتا. يبقى الدوبامين ضروريا أثناء الراحة والنشاط والتواصل. ويستحق فقدان الدافعية المستمر تقييم النوم والمزاج والأدوية والصحة والظروف، بدلا من تناول مكملات ذاتيا أو تبني تشخيص كيميائي من الإنترنت. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29760524/"
+    },
+    {
+      "label": "المصدر · nida.nih.gov",
+      "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
+    },
+    {
+      "label": "المصدر · www.ncbi.nlm.nih.gov",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535451/"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9054347/"
+    },
+    {
+      "label": "المصدر · www.niaaa.nih.gov",
+      "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
+    },
+    {
+      "label": "المصدر · www.ninds.nih.gov",
+      "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل الدوبامين مادة المتعة؟",
+      "answer": "هذا وصف ناقص. يشارك في الدافعية والتعلم، وتساهم أنظمة أخرى أيضا في الشعور بالمتعة."
+    },
+    {
+      "question": "ما خطأ توقع المكافأة؟",
+      "answer": "هو الفرق بين المكافأة المتوقعة والنتيجة، ويرتبط بنشاط مجموعات من عصبونات الدوبامين المدروسة."
+    },
+    {
+      "question": "هل ضعف الدافعية يثبت نقص الدوبامين؟",
+      "answer": "لا. تؤثر عوامل بيولوجية واجتماعية عديدة في الدافعية، ولا تثبت الأعراض نقص ناقل عصبي."
+    },
+    {
+      "question": "هل إزالة الدوبامين تعيد ضبط الدماغ؟",
+      "answer": "لا توجد إعادة ضبط كيميائية مثبتة بمدة ثابتة. ويمكن مع ذلك أن يفيد تعديل العادات المرهقة."
+    },
+    {
+      "question": "هل يمكن التعافي من الإدمان؟",
+      "answer": "نعم. تساعد الرعاية المستندة إلى الأدلة والدعم، ويختلف العلاج المناسب بحسب المادة والشخص."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

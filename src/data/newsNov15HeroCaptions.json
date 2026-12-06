@@ -1504,5 +1504,35 @@
     "fr": "Illustration éditoriale assistée par IA de Cristiano Ronaldo et Cristiano Jr. au bord de l’octogone, et non photographie documentaire de l’événement du 5 décembre 2026.",
     "ar": "رسم تحريري بمساعدة الذكاء الاصطناعي لكريستيانو رونالدو وكريستيانو جونيور قرب القفص، وليس صورة توثيقية لحدث 5 ديسمبر 2026.",
     "es": "Ilustración editorial asistida por IA de Cristiano Ronaldo y Cristiano Jr. junto al octágono, no una fotografía documental del evento del 5 de diciembre de 2026."
+  },
+  "dopamine-brain-motivation-reward-addiction": {
+    "en": "AI-generated scientific illustration supplied for PRESDA. Pathways and molecular imagery are schematic, not a brain scan or a validated laboratory diagram.",
+    "fr": "Illustration scientifique générée par IA fournie pour PRESDA. Les voies et la molécule sont schématiques, sans valeur de scanner ou de schéma de laboratoire validé.",
+    "ar": "رسم علمي مولد بالذكاء الاصطناعي مقدم إلى PRESDA. المسارات والتمثيل الجزيئي تخطيطيان، وليسا تصويرا دماغيا أو مخططا مخبريا معتمدا.",
+    "es": "Ilustración científica generada con IA y facilitada para PRESDA. Las vías y la molécula son esquemáticas, no una imagen cerebral ni un diagrama de laboratorio validado."
+  },
+  "biological-clock-circadian-rhythms": {
+    "en": "AI-generated scientific illustration supplied for PRESDA. The clock and brain overlay are conceptual, not a scan or a universal sleep schedule.",
+    "fr": "Illustration scientifique générée par IA fournie pour PRESDA. L’horloge et le cerveau superposés ne sont ni un scanner ni un horaire de sommeil universel.",
+    "ar": "رسم علمي مولد بالذكاء الاصطناعي مقدم إلى PRESDA. الساعة والدماغ تمثيل تصوري، وليسا تصويرا طبيا أو جدولا عاما للنوم.",
+    "es": "Ilustración científica generada con IA y facilitada para PRESDA. El reloj y el cerebro son conceptuales, no una imagen médica ni un horario universal."
+  },
+  "psychedelics-brain-consciousness-lsd-psilocybin-dmt": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. Distortions and the skull reflection are symbolic, not clinical imagery or a typical or inevitable drug effect.",
+    "fr": "Illustration éditoriale générée par IA fournie pour PRESDA. Les distorsions et le crâne sont symboliques, sans représenter un effet typique ou inévitable ni une image clinique.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي مقدم إلى PRESDA. التشوهات وانعكاس الجمجمة رمزيان، ولا يمثلان تصويرا سريريا أو تأثيرا معتادا أو حتميا للمواد.",
+    "es": "Ilustración editorial generada con IA y facilitada para PRESDA. Las distorsiones y la calavera son simbólicas, no imágenes clínicas ni efectos típicos o inevitables."
+  },
+  "phobias-brain-fear-acrophobia-treatment": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. This conceptual depiction is not a diagnosis or a recommended exposure exercise; real treatment requires safe conditions.",
+    "fr": "Illustration éditoriale générée par IA fournie pour PRESDA. Cette scène ne constitue ni un diagnostic ni un exercice d’exposition recommandé ; le traitement respecte la sécurité.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي مقدم إلى PRESDA. المشهد تصوري وليس تشخيصا أو تمرين تعرض موصى به، والعلاج الفعلي يتطلب شروط سلامة.",
+    "es": "Ilustración editorial generada con IA y facilitada para PRESDA. No es un diagnóstico ni un ejercicio de exposición recomendado; el tratamiento requiere condiciones seguras."
+  },
+  "alcohol-brain-memory-emotions-behavior": {
+    "en": "AI-generated scientific illustration supplied for PRESDA. The brain in a glass is a visual metaphor, not an anatomical specimen, scan or measurement of damage.",
+    "fr": "Illustration scientifique générée par IA fournie pour PRESDA. Le cerveau dans le verre est une métaphore, pas un spécimen, un scanner ou une mesure de lésions.",
+    "ar": "رسم علمي مولد بالذكاء الاصطناعي مقدم إلى PRESDA. الدماغ داخل الكأس استعارة بصرية وليس عينة تشريحية أو تصويرا طبيا أو قياسا للضرر.",
+    "es": "Ilustración científica generada con IA y facilitada para PRESDA. El cerebro en el vaso es una metáfora, no una muestra anatómica, una imagen médica ni una medida de daño."
   }
 }

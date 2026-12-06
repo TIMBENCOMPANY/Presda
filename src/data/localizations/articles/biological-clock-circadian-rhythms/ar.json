@@ -1,0 +1,174 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/biological-clock-circadian-rhythms/",
+  "path": "/ar/articles/biological-clock-circadian-rhythms/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-06",
+    "terminologyChecked": true
+  },
+  "title": "الساعة البيولوجية: كيف تنظم الإيقاعات اليومية حياتنا؟",
+  "seoTitle": "الساعة البيولوجية والإيقاعات اليومية: كيف تعمل؟",
+  "seoTitleAbsolute": true,
+  "description": "من الضوء والميلاتونين إلى اضطراب السفر والعمل بالمناوبات، شرح علمي للساعات الجزيئية ودورها في النوم والصحة.",
+  "excerpt": "من الضوء والميلاتونين إلى اضطراب السفر والعمل بالمناوبات، شرح علمي للساعات الجزيئية ودورها في النوم والصحة.",
+  "headlineHighlights": {
+    "red": "الساعة البيولوجية",
+    "gold": "الإيقاعات اليومية"
+  },
+  "keywords": [
+    "الساعة البيولوجية",
+    "الإيقاعات اليومية"
+  ],
+  "searchIntent": "من الضوء والميلاتونين إلى اضطراب السفر والعمل بالمناوبات، شرح علمي للساعات الجزيئية ودورها في النوم والصحة.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "image": {
+    "src": "/articles/biological-clock-circadian-rhythms.jpg",
+    "alt": "رسم تصوري لشخص نائم ودماغ وساعة تربط النهار بالليل",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "تمكن الساعة البيولوجية الجسم من توقع النهار والليل، لا مجرد الاستجابة لهما. والإيقاعات اليومية دورات تنشأ داخليا وتستغرق نحو 24 ساعة، وتؤثر في النوم واليقظة والحرارة والهرمونات والاستقلاب. يمكن تعديل توقيتها، لكن تغيير مناوبة العمل أو المنطقة الزمنية لا يعيد ضبط جميع أعضاء الجسم فورا. [المصدر · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+    },
+    {
+      "type": "heading",
+      "text": "شبكة من الساعات في أنحاء الجسم"
+    },
+    {
+      "type": "paragraph",
+      "text": "تساعد النواة فوق التصالبية، وهي بنية صغيرة في تحت المهاد، على تنسيق التوقيت اليومي. وتصلها معلومات الضوء عبر مسارات من شبكية العين. وتوجد ساعات أيضا في الكبد وأعضاء أخرى. لذلك تشبه هذه النواة قائد أوركسترا ينسق شبكة موزعة أكثر من كونها مفتاحا واحدا يتحكم مباشرة في كل حدث خلوي. [المصدر · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEURO46_726]]",
+      "caption": "حقائق عن التوقيت البيولوجي",
+      "headings": [
+        "العنصر",
+        "الدور"
+      ],
+      "rows": [
+        [
+          "الإيقاع اليومي",
+          "دورة داخلية تقارب 24 ساعة"
+        ],
+        [
+          "النواة فوق التصالبية",
+          "تنسق التوقيت اعتمادا على ضوء الشبكية"
+        ],
+        [
+          "ضغط النوم",
+          "يزداد مع اليقظة ويختلف عن التوقيت اليومي"
+        ],
+        [
+          "النمط الزمني",
+          "تفضيل فردي للمواعيد وليس تشخيصا"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "داخل خلايا الثدييات تساعد بروتينات منها CLOCK وBMAL1 على تنشيط جينات مثل PER وCRY. ومع تراكم نواتجها تعود لتثبط أجزاء من العملية، ثم يسمح تحللها ببدء دورة جديدة. وتتفاعل حلقات التغذية الراجعة الجزيئية مع جينات كثيرة. وهكذا يستمر الإيقاع حتى من دون ساعة خارجية، مع بقائه قابلا للتأثر بالإشارات البيئية. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+    },
+    {
+      "type": "heading",
+      "text": "كيف يغير الضوء التوقيت الداخلي؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "الضوء إشارة مزامنة رئيسية تساعد على مواءمة الإيقاع الداخلي مع اليوم الخارجي. ويتوقف تأثيره على وقت وصوله إلى العين وشدته ومدته وطيفه. وقد يؤخر ضوء المساء التوقيت الداخلي في ظروف معينة. والمسألة أعقد من وصف كل شاشة بالضارة، إذ يهم مجمل التعرض وتوقيته والسلوك الذي يبقي الشخص مستيقظا. [المصدر · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يشير الميلاتونين، الذي تفرزه الغدة الصنوبرية تحت تحكم النظام اليومي، عادة إلى الليل البيولوجي. لكنه ليس مفتاحا يضمن النوم. كما تؤثر الوجبات والنشاط والمواعيد الاجتماعية في التوقيت، خاصة في الأنسجة الطرفية. ولا تتكيف الساعات كلها بالسرعة نفسها، ما يساعد على تفسير تأثير اضطراب السفر في الشهية والهضم إلى جانب النوم. [المصدر · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms)"
+    },
+    {
+      "type": "subheading",
+      "text": "التوقيت اليومي يختلف عن ضغط النوم"
+    },
+    {
+      "type": "paragraph",
+      "text": "يميز نموذج العمليتين بين التوقيت اليومي وضغط النوم الاستتبابي، الذي يزداد عادة أثناء اليقظة وينخفض أثناء النوم. ويساهم تفاعلهما في تحديد احتمال النوم والشعور باليقظة. وقد يشعر المتعب بنشاط مؤقت عندما يدعم النظام اليومي الاستيقاظ. لذلك لا يمحو النوم المتأخر في صباح واحد ببساطة آثار جدول مضطرب باستمرار. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26762182/)"
+    },
+    {
+      "type": "heading",
+      "text": "اكتشافات غيرت علم النوم"
+    },
+    {
+      "type": "paragraph",
+      "text": "كرمت جائزة نوبل للطب أو علم وظائف الأعضاء عام 2017 جيفري هول ومايكل روسباش ومايكل يونغ لاكتشاف آليات جزيئية تتحكم في الإيقاعات اليومية. وساعد عملهم على ذباب الفاكهة في كشف تنظيم بروتينات الساعة لإنتاجها. وتشترك الساعات البشرية في مبادئ مهمة مع هذه النتائج، لكن آليات الذباب والثدييات ليست مخططات متطابقة. [المصدر · www.nobelprize.org](https://www.nobelprize.org/prizes/medicine/2017/summary/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+    },
+    {
+      "type": "heading",
+      "text": "الأنماط الزمنية والعمل بالمناوبات والصحة"
+    },
+    {
+      "type": "paragraph",
+      "text": "يصف النمط الزمني اختلاف تفضيل مواعيد النوم والنشاط. وتشارك فيه السن والجينات والبيئة، فلا يعني الميل إلى السهر كسلا أو مرضا تلقائيا. وتظهر المشكلات عندما يتعارض التوقيت الداخلي باستمرار مع المواعيد المفروضة. قد تسبب المناوبات والسفر السريع نعاسا وضعف انتباه ومخاطر سلامة. وترتبط الاضطرابات اليومية بأمراض في دراسات طويلة، لكن الارتباط لا يثبت أن الساعة وحدها تسببها. [المصدر · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يشمل تقييم الاضطراب المستمر تاريخ النوم ومذكراته وقياس النشاط الحركي أو فحوصا أخرى عند الحاجة. ولا تشخص الأجهزة الاستهلاكية اضطراب الساعة وحدها. وتساعد فرص النوم المنتظمة والضوء الملائم في المزامنة، لكن العلاج يعتمد على المشكلة المحددة. ويتطلب الميلاتونين والضوء الساطع مراعاة التوقيت والموانع والتداخلات، ولا توجد جرعة أو خطة واحدة تناسب الجميع. [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders) [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment)"
+    },
+    {
+      "type": "paragraph",
+      "text": "التوقيت ليس سوى جزء من بيولوجيا النوم. يناقش مقال [السير أثناء النوم](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) الاستيقاظ غير المكتمل، بينما يشرح مقال [الكحول والدماغ](/articles/alcohol-brain-memory-emotions-behavior/) الفرق بين التهدئة والنوم الصحي."
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · nigms.nih.gov",
+      "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
+    },
+    {
+      "label": "المصدر · www.nhlbi.nih.gov",
+      "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27990019/"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26762182/"
+    },
+    {
+      "label": "المصدر · www.nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/2017/summary/"
+    },
+    {
+      "label": "المصدر · www.nhlbi.nih.gov",
+      "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل تستغرق الساعة البيولوجية 24 ساعة بالضبط؟",
+      "answer": "دورتها الداخلية تقارب 24 ساعة، وتساعد الإشارات البيئية على مزامنتها مع اليوم."
+    },
+    {
+      "question": "هل الميلاتونين مفتاح للنوم؟",
+      "answer": "لا. يشير إلى الليل البيولوجي، بينما يتأثر النوم أيضا بضغط النوم وظروف أخرى."
+    },
+    {
+      "question": "لماذا يؤثر اضطراب السفر في الهضم؟",
+      "answer": "للأعضاء الاستقلابية إيقاعات أيضا، وقد تتكيف بتوقيت مختلف عن بقية الجسم."
+    },
+    {
+      "question": "هل الميل للسهر اضطراب؟",
+      "answer": "لا. النمط المسائي وحده ليس اضطرابا، لكن التأثر المستمر للحياة يستحق التقييم."
+    },
+    {
+      "question": "هل تشخص الساعة الذكية اضطراب الإيقاع؟",
+      "answer": "لا. يعتمد التشخيص على التاريخ السريري والفحوص المناسبة، وليس تقديرات جهاز استهلاكي."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

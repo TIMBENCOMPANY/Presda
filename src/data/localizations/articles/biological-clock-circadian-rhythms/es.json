@@ -1,0 +1,174 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/biological-clock-circadian-rhythms/",
+  "path": "/es/articles/biological-clock-circadian-rhythms/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-06",
+    "terminologyChecked": true
+  },
+  "title": "El reloj biológico: cómo los ritmos circadianos organizan la vida diaria",
+  "seoTitle": "Reloj biológico: cómo funcionan los ritmos circadianos",
+  "seoTitleAbsolute": true,
+  "description": "Luz, sueño, hormonas y desfase horario: la ciencia de los relojes corporales y los límites de los consejos universales.",
+  "excerpt": "Luz, sueño, hormonas y desfase horario: la ciencia de los relojes corporales y los límites de los consejos universales.",
+  "headlineHighlights": {
+    "red": "reloj biológico",
+    "gold": "ritmos circadianos"
+  },
+  "keywords": [
+    "reloj biológico",
+    "ritmos circadianos"
+  ],
+  "searchIntent": "Luz, sueño, hormonas y desfase horario: la ciencia de los relojes corporales y los límites de los consejos universales.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "image": {
+    "src": "/articles/biological-clock-circadian-rhythms.jpg",
+    "alt": "Ilustración conceptual del sueño, el cerebro y un reloj de día y noche",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El reloj biológico permite anticipar el día y la noche. Los ritmos circadianos son ciclos generados internamente que duran aproximadamente 24 horas. Influyen en sueño, atención, temperatura, hormonas y metabolismo. Su horario puede ajustarse, pero cambiar de turno o de huso horario no pone en hora instantáneamente a todo el organismo. [Fuente · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+    },
+    {
+      "type": "heading",
+      "text": "Una red de relojes en el organismo"
+    },
+    {
+      "type": "paragraph",
+      "text": "El núcleo supraquiasmático, una pequeña estructura del hipotálamo, coordina gran parte de esta organización temporal. Recibe información luminosa desde la retina. El hígado y otros órganos también tienen relojes propios. Funciona más como un director que coordina una orquesta distribuida que como un interruptor único para cada acontecimiento celular. [Fuente · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEURO46_726]]",
+      "caption": "Datos sobre el tiempo biológico",
+      "headings": [
+        "Componente",
+        "Función"
+      ],
+      "rows": [
+        [
+          "Ritmo circadiano",
+          "Ciclo interno cercano a 24 horas"
+        ],
+        [
+          "Núcleo supraquiasmático",
+          "Coordina horarios con información luminosa retinal"
+        ],
+        [
+          "Presión de sueño",
+          "Aumenta con la vigilia y difiere del ritmo circadiano"
+        ],
+        [
+          "Cronotipo",
+          "Preferencia horaria individual, no un diagnóstico"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "En células de mamíferos, proteínas como CLOCK y BMAL1 ayudan a activar genes como PER y CRY. Sus productos se acumulan e inhiben parte del proceso; su degradación permite iniciar otro ciclo. Estas retroalimentaciones interactúan con muchos otros genes. Así puede mantenerse una actividad rítmica sin un reloj externo, aunque siga siendo sensible al ambiente. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+    },
+    {
+      "type": "heading",
+      "text": "Cómo cambia la luz nuestra hora interna"
+    },
+    {
+      "type": "paragraph",
+      "text": "La luz es una señal sincronizadora fundamental: ayuda a alinear los ritmos internos con el día exterior. Su efecto depende del momento, intensidad, duración y composición espectral. La luz vespertina puede retrasar el reloj en determinadas condiciones. No basta con declarar perjudicial cualquier pantalla: también importan la exposición total y las actividades que prolongan la vigilia. [Fuente · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La melatonina, producida por la glándula pineal bajo control circadiano, señala normalmente la noche biológica. No es un interruptor que garantice dormir. Comidas, actividad y horarios sociales también influyen, especialmente en tejidos periféricos. Los relojes pueden reajustarse a velocidades distintas, lo que ayuda a explicar cambios digestivos y de apetito durante el desfase horario. [Fuente · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms)"
+    },
+    {
+      "type": "subheading",
+      "text": "El ritmo circadiano no es la presión de sueño"
+    },
+    {
+      "type": "paragraph",
+      "text": "El modelo de dos procesos distingue el ritmo circadiano de la presión homeostática, que suele aumentar durante la vigilia y disminuir al dormir. Su interacción influye en el sueño y la atención. Una persona cansada puede sentirse temporalmente más alerta cuando el sistema circadiano favorece la vigilia. Dormir hasta tarde una mañana no borra automáticamente un horario alterado repetidamente. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26762182/)"
+    },
+    {
+      "type": "heading",
+      "text": "Descubrimientos que cambiaron la ciencia del sueño"
+    },
+    {
+      "type": "paragraph",
+      "text": "El Nobel de Fisiología o Medicina de 2017 reconoció a Jeffrey C. Hall, Michael Rosbash y Michael W. Young por descubrir mecanismos moleculares de los ritmos circadianos. Su trabajo en moscas de la fruta mostró cómo las proteínas regulan su propia producción. Los relojes humanos comparten principios importantes, aunque los mecanismos de insectos y mamíferos no son idénticos. [Fuente · www.nobelprize.org](https://www.nobelprize.org/prizes/medicine/2017/summary/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+    },
+    {
+      "type": "heading",
+      "text": "Cronotipos, turnos y salud"
+    },
+    {
+      "type": "paragraph",
+      "text": "El cronotipo describe preferencias de horario para dormir y estar activo. Influyen edad, genes y ambiente; ser vespertino no es pereza ni una enfermedad automática. El conflicto persistente con horarios obligatorios puede causar problemas. Turnos y viajes rápidos pueden reducir la atención y aumentar riesgos. Las asociaciones con enfermedades crónicas no demuestran que el reloj sea su única causa. [Fuente · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La evaluación puede incluir historia del sueño, diarios y, cuando corresponda, actigrafía u otras pruebas. Los dispositivos comerciales no diagnostican por sí solos un trastorno circadiano. La regularidad y la luz bien programada pueden ayudar, pero el tratamiento depende del problema. Melatonina y luz intensa requieren considerar horario, contraindicaciones e interacciones; no existe una pauta universal. [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders) [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El horario es solo una parte de la biología del sueño. Nuestro artículo sobre [sonambulismo](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) aborda los despertares incompletos; el de [alcohol y cerebro](/articles/alcohol-brain-memory-emotions-behavior/) distingue sedación y sueño saludable."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · nigms.nih.gov",
+      "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
+    },
+    {
+      "label": "Fuente · www.nhlbi.nih.gov",
+      "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27990019/"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26762182/"
+    },
+    {
+      "label": "Fuente · www.nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/2017/summary/"
+    },
+    {
+      "label": "Fuente · www.nhlbi.nih.gov",
+      "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿El reloj dura exactamente 24 horas?",
+      "answer": "Su período interno es aproximadamente de 24 horas. Las señales ambientales lo sincronizan con el día."
+    },
+    {
+      "question": "¿La melatonina es un interruptor del sueño?",
+      "answer": "No. Señala la noche biológica, pero también intervienen la presión de sueño y otras condiciones."
+    },
+    {
+      "question": "¿Por qué el desfase horario afecta a la digestión?",
+      "answer": "Los órganos metabólicos tienen ritmos propios que pueden ajustarse a velocidades diferentes."
+    },
+    {
+      "question": "¿Ser noctámbulo es un trastorno?",
+      "answer": "No. Un cronotipo vespertino por sí solo no lo es; el deterioro persistente requiere evaluación individual."
+    },
+    {
+      "question": "¿Un reloj inteligente diagnostica trastornos circadianos?",
+      "answer": "No. Se necesitan historia clínica y pruebas adecuadas; las estimaciones comerciales no constituyen un diagnóstico."
+    }
+  ],
+  "readingTimeMinutes": 4
+}
