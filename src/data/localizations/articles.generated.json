@@ -9205,6 +9205,576 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/adhd-adults-attention-executive-function-hyperfocus/",
+    "path": "/ar/articles/adhd-adults-attention-executive-function-hyperfocus/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "اضطراب نقص الانتباه وفرط الحركة: فهم الانتباه والوظائف التنفيذية لدى البالغين",
+    "seoTitle": "اضطراب نقص الانتباه لدى البالغين: الوظائف التنفيذية والتركيز",
+    "seoTitleAbsolute": true,
+    "description": "شرح علمي لاضطراب نقص الانتباه وفرط الحركة لدى البالغين، والتركيز المفرط والتشخيص والعوامل الوراثية والعلاج المستند إلى الأدلة.",
+    "excerpt": "شرح علمي لاضطراب نقص الانتباه وفرط الحركة لدى البالغين، والتركيز المفرط والتشخيص والعوامل الوراثية والعلاج المستند إلى الأدلة.",
+    "headlineHighlights": {
+      "red": "اضطراب نقص الانتباه",
+      "gold": "الوظائف التنفيذية"
+    },
+    "keywords": [
+      "اضطراب نقص الانتباه",
+      "الوظائف التنفيذية"
+    ],
+    "searchIntent": "شرح علمي لاضطراب نقص الانتباه وفرط الحركة لدى البالغين، والتركيز المفرط والتشخيص والعوامل الوراثية والعلاج المستند إلى الأدلة.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
+      "alt": "رسم تصوري لشخص بالغ أمام مهام متنافسة على مكتب مزدحم",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "اضطراب نقص الانتباه وفرط الحركة، أو ADHD، اضطراب نمائي عصبي يتضمن نمطا مستمرا من ضعف الانتباه و/أو فرط الحركة والاندفاع يؤثر في الحياة اليومية. والدماغ الذي لا يهدأ تعبير مجازي لا تعريف طبي، فبعض الأشخاص يظهرون تململا واضحا، بينما يعاني آخرون أساسا التشتت وصعوبة التنظيم أو بدء المهام. ولا يعني الاضطراب انخفاض الذكاء أو عدم الاكتراث. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+      },
+      {
+        "type": "heading",
+        "text": "كيف يظهر الاضطراب لدى البالغين؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تبدأ أعراض الاضطراب في الطفولة، وإن تأخر التعرف إليها سنوات. وقد تتحول الحركة الزائدة عند البالغين إلى تململ داخلي بدل الجري أو التسلق. ويمكن للمواعيد المنسية والمشروعات غير المكتملة والقرارات الاندفاعية وصعوبة إدارة المطالب المتنافسة أن تؤثر في العمل والدراسة والعلاقات. وتختلف الأعراض وتأثيراتها بين الأشخاص ومراحل العمر، ولا يستبعد المظهر الهادئ وجود الاضطراب. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_730]]",
+        "caption": "حقائق أساسية عن الاضطراب لدى البالغين",
+        "headings": [
+          "المفهوم",
+          "ما تدعمه الأدلة"
+        ],
+        "rows": [
+          [
+            "البداية",
+            "تبدأ الأعراض في الطفولة حتى مع التشخيص المتأخر"
+          ],
+          [
+            "الوظائف التنفيذية",
+            "قد يتأثر التخطيط والكبح وإدارة المهام"
+          ],
+          [
+            "التركيز المفرط",
+            "تجربة موصوفة وليست معيار تشخيص مستقلا"
+          ],
+          [
+            "التقييم",
+            "تاريخ سريري وتأثير عبر سياقات وليس تصويرا واحدا"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يعوض بعض البالغين صعوباتهم بتذكيرات مفصلة أو جهد كبير أو مساعدة الآخرين، ثم تصبح أوضح عند فقدان هذا الدعم أو زيادة المسؤوليات. لذلك لا يعني التشخيص المتأخر بالضرورة بدء الأعراض متأخرا. وينظر المختص أيضا في القلق والاكتئاب ومشكلات النوم وغيرها مما قد يترافق مع الاضطراب أو يسبب صعوبات مشابهة. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+      },
+      {
+        "type": "heading",
+        "text": "الوظائف التنفيذية: المعرفة لا تضمن التنفيذ"
+      },
+      {
+        "type": "paragraph",
+        "text": "تساعد الوظائف التنفيذية على حفظ الأهداف والمعلومات في الذاكرة العاملة وكبح الاستجابة والانتقال بين المهام. وقد تصبح أقل ثباتا في هذا الاضطراب، خاصة مع المهام المتكررة أو ضعيفة التنظيم أو المؤجلة المكافأة. فقد يعرف الشخص المطلوب تماما، لكنه يجد صعوبة في البدء أو ترتيب الخطوات أو تقدير الوقت. وهذه صعوبات وظيفية لا دليل على الكسل. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تكشف الاختبارات فروقا متوسطة في الانتباه والكبح ومعالجة المكافأة، لكن نتائجها تتداخل كثيرا مع نتائج أشخاص لا يعانون الاضطراب. وليست السمات المعرفية متطابقة عند الجميع. فلا يشخصه اختبار تنفيذي واحد أو تصوير دماغي أو تحليل دم، كما لا يستبعده تلقائيا الحصول على نتيجة طبيعية. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+      },
+      {
+        "type": "subheading",
+        "text": "التركيز المفرط لا ينفي صعوبات الانتباه"
+      },
+      {
+        "type": "paragraph",
+        "text": "يصف التركيز المفرط استغراقا طويلا في نشاط جذاب مع صعوبة الانفصال عنه أو ملاحظة مطالب أخرى أحيانا. وربطت دراسة استبيانية منشورة عام 2019 ازدياد أعراض الاضطراب بكثرة هذه التجارب. لكن تعريف الظاهرة وقياسها غير موحدين، وتحدث أيضا خارج ADHD. وهي ليست معيار تشخيص مستقلا أو قدرة خارقة عامة، وقد تأتي الإنتاجية على حساب النوم أو الطعام أو الالتزامات. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30267329/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+      },
+      {
+        "type": "heading",
+        "text": "آليات الدماغ والجينات والبيئة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تشير الأبحاث إلى شبكات موزعة تدعم الانتباه والتحكم المعرفي والدافعية، لا إلى مركز انتباه تالف واحد. ويساهم الدوبامين والنورأدرينالين في تنظيم الإشارات فيها. وقد تؤثر الأدوية الفعالة في هذه الأنظمة، لكن الاستجابة لا تثبت نقصا كيميائيا بسيطا. ويوضح مقال [الدوبامين](/articles/dopamine-brain-motivation-reward-addiction/) لماذا لا يفسر ناقل واحد سلوك الشخص كاملا. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "للاضطراب تجمع عائلي، وتساهم متغيرات جينية كثيرة بتأثيرات صغيرة في القابلية للإصابة. كما تهم العوامل البيئية والنمائية. وتتطلب الروابط مع تعرضات قبل الولادة أو شدائد الحياة حذرا بسبب التأثيرات العائلية والعوامل المربكة. ولا يفسره أسلوب التربية وحده، كما لا يوجد جين واحد يحدد النتيجة الفردية. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+      },
+      {
+        "type": "heading",
+        "text": "كيف يجري التقييم لدى البالغين؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يفحص التقييم نمطا نمائيا مستمرا وتأثيرا في أكثر من سياق وتفسيرات بديلة. وبحسب معايير شائعة يجب أن تكون بعض الأعراض قد ظهرت قبل سن 12 عاما. وتساعد المقابلات والسجلات ومعلومات المقربين في إعادة بناء التاريخ، بينما تدعم مقاييس التقدير التقييم ولا تحل محل الحكم السريري. ولا يكفي التشتت الحديث وحده، خاصة مع قلة النوم أو المرض. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يميز المختص صعوبات الانتباه طويلة الأمد من تغيرات المزاج والطاقة على هيئة نوبات، مع احتمال اجتماع الاضطرابات. ويشرح مقال [الاضطراب ثنائي القطب](/articles/bipolar-disorder-mood-episodes-science/) هذا الفرق. ولا يستطيع مقال تثقيفي أو استبيان إلكتروني حسم التشخيص التفريقي. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      },
+      {
+        "type": "heading",
+        "text": "العلاج والدعم العملي"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تجمع الرعاية بين الأدوية والتدخلات النفسية المنظمة وتعديل البيئة. وتحتاج الخيارات المنبهة وغير المنبهة إلى وصف فردي ومراقبة الفائدة والآثار الجانبية والمخاطر الصحية. ولا ينبغي استعارة الدواء أو مشاركته أو تعديل جرعته بالتجربة دون الواصف. وتساعد الأساليب المعرفية السلوكية في التخطيط والتكيف، بينما تقلل الترتيبات المناسبة عوائق يمكن تجنبها. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يمكن للتذكيرات الخارجية والخطوات الواضحة والعبء الممكن وفرص النوم المنتظمة أن تكمل العلاج، لا أن تفرض التغلب على اضطراب نمائي بالإرادة وحدها. ويساعد فهم [الإيقاعات اليومية](/articles/biological-clock-circadian-rhythms/) في وضع مشكلات النوم في سياقها دون نسب كل عرض إليها. والهدف تحسين الأداء ونوعية الحياة وفق احتياجات الشخص وأهدافه. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know"
+      },
+      {
+        "label": "المصدر · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33549739/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43044899/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30267329/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31541305/"
+      },
+      {
+        "label": "المصدر · www.nice.org.uk",
+        "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل يمكن وجود الاضطراب دون حركة زائدة واضحة؟",
+        "answer": "نعم. قد تسود صعوبات الانتباه، ويكون التململ داخليا لا ظاهرا."
+      },
+      {
+        "question": "هل يعني التشخيص المتأخر بدء الاضطراب في الرشد؟",
+        "answer": "ليس بالضرورة. يبحث التقييم عن أعراض طفولية ربما لم تلاحظ أو عوض عنها."
+      },
+      {
+        "question": "هل ينفي التركيز المفرط الاضطراب؟",
+        "answer": "لا. لا يثبته ولا ينفيه بمفرده، وقد يكون تنظيم الانتباه متقلبا."
+      },
+      {
+        "question": "هل يكفي التصوير أو اختبار إلكتروني للتشخيص؟",
+        "answer": "لا. يلزم تقييم التاريخ والأداء في سياقات متعددة والتفسيرات البديلة."
+      },
+      {
+        "question": "ما العلاجات التي تساعد البالغين؟",
+        "answer": "قد تجمع الرعاية الفردية بين دواء مراقب وتدخلات نفسية منظمة وتعديلات عملية."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/adhd-adults-attention-executive-function-hyperfocus/",
+    "path": "/es/articles/adhd-adults-attention-executive-function-hyperfocus/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "TDAH: entender la atención, las funciones ejecutivas y el cerebro adulto",
+    "seoTitle": "TDAH adulto: atención, funciones ejecutivas e hiperfoco",
+    "seoTitleAbsolute": true,
+    "description": "La ciencia del TDAH adulto, la disfunción ejecutiva y el hiperfoco, con información rigurosa sobre diagnóstico, genética y tratamientos.",
+    "excerpt": "La ciencia del TDAH adulto, la disfunción ejecutiva y el hiperfoco, con información rigurosa sobre diagnóstico, genética y tratamientos.",
+    "headlineHighlights": {
+      "red": "TDAH",
+      "gold": "cerebro adulto"
+    },
+    "keywords": [
+      "TDAH",
+      "cerebro adulto"
+    ],
+    "searchIntent": "La ciencia del TDAH adulto, la disfunción ejecutiva y el hiperfoco, con información rigurosa sobre diagnóstico, genética y tratamientos.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
+      "alt": "Ilustración conceptual de un adulto ante tareas simultáneas en un escritorio desordenado",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El trastorno por déficit de atención e hiperactividad, o TDAH, es una condición del neurodesarrollo con inatención y/o hiperactividad e impulsividad persistentes que dificultan la vida diaria. Un cerebro que nunca frena es una metáfora, no una definición: algunas personas muestran inquietud y otras, sobre todo, distracción o desorganización. No equivale a poca inteligencia ni falta de interés. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+      },
+      {
+        "type": "heading",
+        "text": "Cómo se manifiesta el TDAH en adultos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Comienza en la infancia, aunque se reconozca mucho después. En adultos, la hiperactividad puede convertirse en inquietud interna. Citas olvidadas, proyectos inconclusos, decisiones impulsivas y demandas simultáneas pueden afectar trabajo, estudios y relaciones. Los síntomas y su impacto varían entre personas y etapas vitales; una apariencia tranquila no excluye el trastorno. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_730]]",
+        "caption": "Datos clave sobre el TDAH adulto",
+        "headings": [
+          "Concepto",
+          "Qué respalda la evidencia"
+        ],
+        "rows": [
+          [
+            "Inicio",
+            "Síntomas desde la infancia, incluso con diagnóstico tardío"
+          ],
+          [
+            "Funciones ejecutivas",
+            "Pueden afectar planificación, inhibición y gestión de tareas"
+          ],
+          [
+            "Hiperfoco",
+            "Experiencia descrita, no criterio diagnóstico independiente"
+          ],
+          [
+            "Evaluación",
+            "Historia clínica e impacto en varios entornos, no una imagen aislada"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Algunas personas compensan con recordatorios elaborados, mucho esfuerzo o apoyo externo. Las dificultades pueden hacerse visibles cuando desaparece ese apoyo o aumentan las responsabilidades. Un diagnóstico tardío no implica necesariamente inicio tardío. También se valoran ansiedad, depresión, problemas de sueño y otras condiciones coexistentes o parecidas. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+      },
+      {
+        "type": "heading",
+        "text": "Funciones ejecutivas: saber no siempre es hacer"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las funciones ejecutivas ayudan a mantener metas e información en memoria de trabajo, inhibir respuestas y cambiar de tarea. Pueden resultar menos fiables en el TDAH, especialmente ante actividades repetitivas o poco estructuradas. Entender qué hacer no garantiza poder empezar, ordenar pasos o estimar el tiempo. Son dificultades funcionales, no pereza. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las pruebas pueden mostrar diferencias medias en atención, inhibición y recompensa, pero existe amplio solapamiento con personas sin TDAH. Los perfiles cognitivos son diversos. Ninguna tarea ejecutiva, imagen cerebral o analítica establece por sí sola el diagnóstico, y un resultado normal tampoco lo descarta automáticamente. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+      },
+      {
+        "type": "subheading",
+        "text": "El hiperfoco no contradice las dificultades de atención"
+      },
+      {
+        "type": "paragraph",
+        "text": "El hiperfoco describe absorción prolongada en una actividad atractiva, a veces con dificultad para desconectar. Un estudio con cuestionarios de 2019 lo asoció con más síntomas de TDAH. Sin embargo, definiciones y medidas varían, y también aparece fuera del trastorno. No es un criterio diagnóstico independiente ni un superpoder universal; la productividad puede tener costes para sueño u obligaciones. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+      },
+      {
+        "type": "heading",
+        "text": "Cerebro, genes y ambiente"
+      },
+      {
+        "type": "paragraph",
+        "text": "La investigación implica redes de atención, control y motivación, no un único centro dañado. Dopamina y noradrenalina regulan su señalización. Algunos medicamentos eficaces actúan sobre estos sistemas, pero responder a ellos no demuestra una carencia química sencilla. Nuestro artículo sobre [dopamina](/articles/dopamine-brain-motivation-reward-addiction/) explica esa complejidad. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Existe agregación familiar y muchas variantes genéticas aportan efectos pequeños. También influyen desarrollo y ambiente. Las asociaciones con exposiciones prenatales o adversidad requieren considerar factores familiares y confusión. El estilo de crianza por sí solo no explica el TDAH, y ningún gen único determina el resultado individual. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+      },
+      {
+        "type": "heading",
+        "text": "Cómo se realiza la evaluación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se examinan el patrón evolutivo, el deterioro en varios entornos y explicaciones alternativas. Según criterios habituales, algunos síntomas deben haber estado presentes antes de los 12 años. Entrevistas, documentos e información de allegados ayudan a reconstruir la historia. Las escalas apoyan la evaluación sin sustituir el juicio clínico. Una distracción reciente, por ejemplo por dormir poco, no basta. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se distinguen las dificultades persistentes de cambios episódicos de ánimo y energía, aunque puedan coexistir condiciones. Nuestro artículo sobre [trastorno bipolar](/articles/bipolar-disorder-mood-episodes-science/) explica esta diferencia. Un texto educativo o cuestionario en internet no resuelve ese diagnóstico diferencial. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      },
+      {
+        "type": "heading",
+        "text": "Tratamiento y apoyos prácticos"
+      },
+      {
+        "type": "paragraph",
+        "text": "La atención puede combinar medicación, intervenciones psicológicas estructuradas y ajustes ambientales. Las opciones estimulantes y no estimulantes requieren prescripción individual y seguimiento. No deben compartirse, tomarse prestadas ni ajustarse sin el prescriptor. Los enfoques cognitivo-conductuales pueden apoyar planificación y afrontamiento; las adaptaciones razonables reducen barreras innecesarias. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Recordatorios externos, pasos claros, carga manejable y oportunidades regulares de sueño pueden complementar la atención. Son apoyos, no una exigencia de superar una condición mediante disciplina. Los [ritmos circadianos](/articles/biological-clock-circadian-rhythms/) contextualizan dificultades de sueño sin explicar todos los síntomas. El objetivo es mejorar funcionamiento y calidad de vida según las metas personales. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know"
+      },
+      {
+        "label": "Fuente · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33549739/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43044899/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30267329/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31541305/"
+      },
+      {
+        "label": "Fuente · www.nice.org.uk",
+        "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Puede haber TDAH sin hiperactividad visible?",
+        "answer": "Sí. Puede predominar la inatención, y la inquietud puede ser interna."
+      },
+      {
+        "question": "¿Un diagnóstico tardío significa inicio adulto?",
+        "answer": "No necesariamente. Se investigan síntomas infantiles que pudieron pasar inadvertidos o compensarse."
+      },
+      {
+        "question": "¿El hiperfoco descarta el TDAH?",
+        "answer": "No. Por sí solo no demuestra ni excluye el trastorno; la regulación de la atención puede variar."
+      },
+      {
+        "question": "¿Basta una imagen o prueba en internet?",
+        "answer": "No. Se necesitan historia clínica, impacto en varios entornos y valoración de otras explicaciones."
+      },
+      {
+        "question": "¿Qué tratamientos ayudan a adultos?",
+        "answer": "La atención individual puede combinar medicación supervisada, intervenciones psicológicas y ajustes prácticos."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/adhd-adults-attention-executive-function-hyperfocus/",
+    "path": "/fr/articles/adhd-adults-attention-executive-function-hyperfocus/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "TDAH : comprendre l’attention, les fonctions exécutives et le cerveau adulte",
+    "seoTitle": "TDAH adulte : attention, fonctions exécutives et hyperfocus",
+    "seoTitleAbsolute": true,
+    "description": "Comprendre le TDAH adulte, les fonctions exécutives et l’hyperfocalisation, avec les preuves sur le diagnostic, les causes et les traitements.",
+    "excerpt": "Comprendre le TDAH adulte, les fonctions exécutives et l’hyperfocalisation, avec les preuves sur le diagnostic, les causes et les traitements.",
+    "headlineHighlights": {
+      "red": "TDAH",
+      "gold": "cerveau adulte"
+    },
+    "keywords": [
+      "TDAH",
+      "cerveau adulte"
+    ],
+    "searchIntent": "Comprendre le TDAH adulte, les fonctions exécutives et l’hyperfocalisation, avec les preuves sur le diagnostic, les causes et les traitements.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
+      "alt": "Illustration conceptuelle d’un adulte face à des tâches concurrentes sur un bureau encombré",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le trouble du déficit de l’attention avec ou sans hyperactivité, ou TDAH, est un trouble neurodéveloppemental associant inattention et/ou hyperactivité et impulsivité persistantes, avec un retentissement quotidien. Le cerveau qui ne ralentit jamais est une métaphore : certaines personnes sont agitées, d’autres surtout distraites ou désorganisées. Le TDAH ne traduit ni une faible intelligence ni un manque d’intérêt. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+      },
+      {
+        "type": "heading",
+        "text": "Le TDAH à l’âge adulte"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le TDAH débute dans l’enfance, même lorsqu’il est reconnu bien plus tard. Chez l’adulte, l’hyperactivité peut devenir une agitation intérieure. Rendez-vous oubliés, projets inachevés, décisions impulsives et exigences concurrentes peuvent affecter travail, études et relations. Les manifestations varient selon la personne et l’étape de vie ; une apparence calme n’exclut pas le trouble. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_730]]",
+        "caption": "Repères sur le TDAH adulte",
+        "headings": [
+          "Notion",
+          "Ce que soutiennent les données"
+        ],
+        "rows": [
+          [
+            "Début",
+            "Des symptômes dès l’enfance, même si le diagnostic est tardif"
+          ],
+          [
+            "Fonctions exécutives",
+            "Planification, inhibition et gestion des tâches parfois difficiles"
+          ],
+          [
+            "Hyperfocalisation",
+            "Expérience rapportée, sans critère diagnostique autonome"
+          ],
+          [
+            "Évaluation",
+            "Histoire clinique et retentissement, pas un scanner isolé"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Des adultes compensent par des rappels détaillés, un effort important ou l’aide d’autrui. Les difficultés deviennent parfois visibles lorsque ces soutiens disparaissent ou que les responsabilités augmentent. Un diagnostic tardif ne signifie donc pas nécessairement un début tardif. Le clinicien examine aussi anxiété, dépression, sommeil et autres causes possibles de difficultés similaires. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+      },
+      {
+        "type": "heading",
+        "text": "Fonctions exécutives : savoir ne suffit pas toujours"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les fonctions exécutives permettent de garder un objectif, maintenir des informations en mémoire de travail, inhiber une réponse et changer de tâche. Elles peuvent être moins fiables dans le TDAH, surtout face à une activité répétitive ou peu structurée. Comprendre ce qu’il faut faire ne garantit pas de pouvoir commencer, ordonner les étapes ou estimer le temps. Ce n’est pas de la paresse. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les tests montrent parfois des différences moyennes d’attention, d’inhibition et de traitement des récompenses, mais les résultats se chevauchent largement avec ceux de personnes sans TDAH. Les profils cognitifs varient. Aucun exercice exécutif, scanner ou test sanguin ne pose seul le diagnostic ; un résultat normal ne l’exclut pas automatiquement. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+      },
+      {
+        "type": "subheading",
+        "text": "L’hyperfocalisation n’annule pas les difficultés attentionnelles"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’hyperfocalisation désigne une absorption prolongée, parfois accompagnée d’une difficulté à décrocher ou à percevoir d’autres demandes. Une étude par questionnaires publiée en 2019 l’associait à davantage de symptômes de TDAH. Les définitions restent variables et ce phénomène existe aussi sans TDAH. Ce n’est ni un critère diagnostique autonome ni un superpouvoir universel ; une période productive peut faire négliger sommeil ou obligations. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+      },
+      {
+        "type": "heading",
+        "text": "Cerveau, gènes et environnement"
+      },
+      {
+        "type": "paragraph",
+        "text": "La recherche implique plusieurs réseaux d’attention, de contrôle et de motivation, et non un centre unique endommagé. Dopamine et noradrénaline participent à leur régulation. Des médicaments efficaces agissent sur ces systèmes, sans que leur effet prouve une simple carence chimique. Notre article sur la [dopamine](/articles/dopamine-brain-motivation-reward-addiction/) explique cette complexité. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le TDAH présente une composante familiale, avec de nombreux variants génétiques aux effets modestes. Développement et environnement interviennent aussi. Les associations avec certaines expositions prénatales ou adversités nécessitent de considérer les facteurs familiaux et confondants. Le style éducatif seul n’explique pas le TDAH, et aucun gène unique ne détermine le destin d’une personne. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+      },
+      {
+        "type": "heading",
+        "text": "Comment se déroule l’évaluation"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’évaluation examine l’histoire développementale, le retentissement dans plusieurs contextes et les autres explications. Selon des critères courants, plusieurs symptômes doivent avoir été présents avant 12 ans. Entretiens, documents et témoignages peuvent aider à reconstituer cette histoire. Les échelles soutiennent l’évaluation sans remplacer le jugement clinique. Une distraction récente, notamment liée au manque de sommeil, ne suffit pas. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le clinicien distingue les difficultés durables des changements épisodiques d’humeur et d’énergie, tout en considérant les troubles associés. Notre article sur le [trouble bipolaire](/articles/bipolar-disorder-mood-episodes-science/) développe cette distinction. Un article ou un questionnaire en ligne ne peut pas résoudre ce diagnostic différentiel. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      },
+      {
+        "type": "heading",
+        "text": "Traitements et soutiens concrets"
+      },
+      {
+        "type": "paragraph",
+        "text": "La prise en charge peut associer médicaments, interventions psychologiques structurées et adaptation de l’environnement. Les options stimulantes et non stimulantes nécessitent prescription individualisée et surveillance. Il ne faut pas emprunter, partager ou modifier un traitement sans le prescripteur. Les approches cognitivo-comportementales peuvent aider à planifier et à faire face aux difficultés ; des aménagements réduisent les obstacles inutiles. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rappels externes, étapes claires, charge adaptée et possibilités régulières de sommeil peuvent compléter les soins. Ces soutiens ne signifient pas qu’il faudrait vaincre le trouble par la discipline. Les [rythmes circadiens](/articles/biological-clock-circadian-rhythms/) éclairent certaines difficultés de sommeil sans expliquer tous les symptômes. L’objectif reste le fonctionnement et la qualité de vie, selon les priorités de la personne. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know"
+      },
+      {
+        "label": "Source · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33549739/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43044899/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30267329/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31541305/"
+      },
+      {
+        "label": "Source · www.nice.org.uk",
+        "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Peut-on avoir un TDAH sans agitation visible ?",
+        "answer": "Oui. Les symptômes peuvent être surtout inattentifs, et l’agitation peut être intérieure."
+      },
+      {
+        "question": "Un diagnostic tardif signifie-t-il un début à l’âge adulte ?",
+        "answer": "Pas nécessairement. L’évaluation recherche des symptômes infantiles parfois compensés ou méconnus."
+      },
+      {
+        "question": "L’hyperfocalisation exclut-elle le TDAH ?",
+        "answer": "Non. Elle ne prouve ni n’exclut le trouble, dont la régulation attentionnelle peut être variable."
+      },
+      {
+        "question": "Un scanner ou un test en ligne suffit-il ?",
+        "answer": "Non. Il faut évaluer histoire, fonctionnement dans plusieurs contextes et autres explications."
+      },
+      {
+        "question": "Quels soins aident les adultes ?",
+        "answer": "Une prise en charge individualisée peut associer médicaments surveillés, interventions psychologiques et aménagements."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/adidas-israel-single-shoe-boycott-2026/",
     "path": "/ar/articles/adidas-israel-single-shoe-boycott-2026/",
     "kind": "article",
@@ -82718,6 +83288,564 @@
       }
     ],
     "readingTimeMinutes": 4
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/bipolar-disorder-mood-episodes-science/",
+    "path": "/ar/articles/bipolar-disorder-mood-episodes-science/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "الاضطراب ثنائي القطب: العلم وراء نوبات المزاج الشديدة",
+    "seoTitle": "الاضطراب ثنائي القطب: النوبات والتشخيص والعلاج",
+    "seoTitleAbsolute": true,
+    "description": "شرح علمي للهوس والهوس الخفيف والاكتئاب، واختلافها عن تقلب المزاج العادي، مع آليات الاضطراب والتشخيص والرعاية المستمرة.",
+    "excerpt": "شرح علمي للهوس والهوس الخفيف والاكتئاب، واختلافها عن تقلب المزاج العادي، مع آليات الاضطراب والتشخيص والرعاية المستمرة.",
+    "headlineHighlights": {
+      "red": "الاضطراب ثنائي القطب",
+      "gold": "نوبات المزاج"
+    },
+    "keywords": [
+      "الاضطراب ثنائي القطب",
+      "نوبات المزاج"
+    ],
+    "searchIntent": "شرح علمي للهوس والهوس الخفيف والاكتئاب، واختلافها عن تقلب المزاج العادي، مع آليات الاضطراب والتشخيص والرعاية المستمرة.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/bipolar-disorder-mood-episodes-science.jpg",
+      "alt": "صورة تصورية مزدوجة لمزاجين متباينين مع تمثيلات رمزية للدماغ",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "يتضمن الاضطراب ثنائي القطب نوبات تغير المزاج مع تبدلات في الطاقة والنشاط والنوم والتفكير. وليس مرادفا لتقلب المزاج العادي، ولا يعني وجود شخصيتين. وتمثل النوبات ابتعادا مهما عن الأداء المعتاد للشخص. ومع العلاج والدعم المناسبين يمكن تدبير الأعراض والحفاظ على العلاقات ومتابعة حياة ذات معنى. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "الهوس والهوس الخفيف والاكتئاب"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يتضمن الهوس مزاجا مرتفعا أو سريع الاستثارة بصورة غير معتادة وزيادة النشاط وتسارع الأفكار والكلام وانخفاض الحاجة إلى النوم وقرارات محفوفة بالمخاطر. وهو أكثر من نشاط يلي خبرا سارا. وقد تضعف النوبات الشديدة الحكم بعمق أو تترافق بالذهان أو تحتاج رعاية بالمستشفى. ويختلف النوم القليل مع نشاط غير معتاد عن الإرهاق الناتج عن الأرق. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_732]]",
+        "caption": "تمييزات سريرية أساسية",
+        "headings": [
+          "النمط",
+          "المعنى"
+        ],
+        "rows": [
+          [
+            "النمط الأول",
+            "نوبة هوس واحدة على الأقل مع شيوع الاكتئاب"
+          ],
+          [
+            "النمط الثاني",
+            "هوس خفيف واكتئاب جسيم دون هوس سابق"
+          ],
+          [
+            "السمات المختلطة",
+            "بعض أعراض الهوس والاكتئاب في النوبة نفسها"
+          ],
+          [
+            "الدورات السريعة",
+            "عادة أربع نوبات مزاجية أو أكثر في سنة"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "يشمل الهوس الخفيف تغيرا ملحوظا في المزاج والطاقة أقل شدة من الهوس ولا يسبب التعطيل الوظيفي الشديد نفسه، لكنه قد يؤثر في الحياة والعلاقات. وإذا ظهر الذهان فلا تصنف النوبة هوسا خفيفا. وقد تتضمن النوبة الاكتئابية مزاجا منخفضا مستمرا أو فقدان الاهتمام وتغير النوم والشهية وتباطؤ السلوك أو هياجه وضعف التركيز والشعور بانعدام القيمة. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "subheading",
+        "text": "النوبات ليست تقلبات يومية عادية"
+      },
+      {
+        "type": "paragraph",
+        "text": "تُراعى المدة والشدة والسياق والتغير عن الحالة المعتادة معا. وتصف معايير شائعة هوسا يستمر سبعة أيام على الأقل، أو أقل إذا لزمت الاستشفاء، وهوسا خفيفا أربعة أيام على الأقل، واكتئابا جسيما أسبوعين على الأقل. لكنها مرتكزات سريرية وليست قائمة للتشخيص الذاتي، إذ يلزم تقييم الأعراض والاستبعادات والتأثير الوظيفي أيضا. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تعني السمات المختلطة اجتماع بعض الأعراض الاكتئابية والهوسية داخل النوبة نفسها. وللدورات السريعة معنى محدد، هو عادة أربع نوبات مزاجية أو أكثر في سنة، وليس الانتقال من السعادة إلى الحزن خلال دقائق. وتتنوع الأنماط، وقد توجد فترات استقرار مهمة بين النوبات بدلا من تناوب متواصل بين طرفين. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "النمطان الأول والثاني مختلفان"
+      },
+      {
+        "type": "paragraph",
+        "text": "يتطلب النمط الأول تاريخ نوبة هوس واحدة على الأقل، وتشيع النوبات الاكتئابية لكنها ليست شرطا لهذا التشخيص. ويجمع النمط الثاني نوبات هوس خفيف واكتئاب جسيم دون تاريخ هوس. وليس مجرد نسخة بسيطة من الأول، فقد يكون الاكتئاب شديدا. أما اضطراب المزاج الدوري فيصف نمطا آخر طويل الأمد من أعراض متقلبة دون عتبات النوبات الكاملة. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "آليات الدماغ والاستعداد الموروث"
+      },
+      {
+        "type": "paragraph",
+        "text": "يدرس الباحثون شبكات تنظيم الانفعال والمكافأة والمعرفة وتوقيت النوم واليقظة. وقد تشارك نواقل عصبية وإشارات خلوية وإيقاعات بيولوجية، لكن اختلالا كيميائيا واحدا لا يفسر جميع النوبات. ويكشف التصوير فروقا بين مجموعات ولا يشخص الفرد من نمط ألوان. وتمثيلات الدماغ في صورة المقال تصورية وليست نتائج سريرية. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26388529/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يزيد التاريخ العائلي القابلية مع مساهمة جينات كثيرة لا جين حاسم واحد. ولا تعمل الجينات وحدها، فقد يؤثر الضغط والصدمة واضطراب النوم والمواد في مسار الحالة لدى المستعدين. ولا يعني ذلك أن الشخص تسبب في مرضه. ويوضح مقال [الساعة البيولوجية](/articles/biological-clock-circadian-rhythms/) أهمية النوم والتوقيت دون اختزال الاضطراب في مشكلة نوم. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "يحتاج التشخيص إلى تاريخ عبر الزمن"
+      },
+      {
+        "type": "paragraph",
+        "text": "غالبا ما يطلب الشخص المساعدة أثناء الاكتئاب، بينما قد تكون فترة هوس خفيف سابقة بدت منتجة ولم تذكر. لذا يشمل التقييم نوبات الحياة والنوم والأدوية والتعرض للمواد والحالات الطبية والتاريخ العائلي. وقد يلزم استبعاد مرض درقي وأسباب أخرى. ويمكن لمعلومات أقارب موثوقين المساعدة بموافقة الشخص. ولا يؤكد تحليل دم روتيني أو تصوير التشخيص. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26388529/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يترافق ADHD والقلق وحالات أخرى مع الاضطراب أو تتشابه بعض أعراضها. ويميز المختص الصعوبات النمائية المستمرة من تغير نَوْبي واضح في المزاج والطاقة. ويطور مقال [نقص الانتباه لدى البالغين](/articles/adhd-adults-attention-executive-function-hyperfocus/) هذه المقارنة. ولا يحسم التشخيص يوم واحد من النشاط أو استبيان مزاجي إلكتروني. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "heading",
+        "text": "علاج النوبات والوقاية من عودتها"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يشمل العلاج مثبتات المزاج أو مضادات ذهان منتقاة مع تدخلات نفسية واجتماعية. وقد تختلف خطة الهوس الحاد والاكتئاب والوقاية الطويلة. فالليثيوم مثلا يحتاج مراقبة سريرية ومخبرية. ويؤثر الحمل والأدوية الأخرى والحالات الطبية في الوصف. وتُتجنب مضادات الاكتئاب وحدها عموما في النمط الأول لخطر زعزعة الاستقرار، وتناقش التغييرات مع الطبيب المعالج ولا تجرى ذاتيا. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يساعد التثقيف النفسي والعمل مع الأسرة وعلاجات الإيقاع اليومي في التعرف إلى العلامات المبكرة والاستمرار بالرعاية. وتهم فرص النوم المنتظمة والمساندة العملية، لكنها مكملات لا ضمان للوقاية. ويستدعي الهياج الشديد أو الذهان أو مخاوف السلامة الفورية أو العجز عن تلبية الاحتياجات الأساسية تقييما عاجلا. وتحترم الرعاية الاستقلالية ولا تختزل الشخص في تشخيصه. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/bipolar-disorder"
+      },
+      {
+        "label": "المصدر · www.who.int",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder"
+      },
+      {
+        "label": "المصدر · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders"
+      },
+      {
+        "label": "المصدر · www.nice.org.uk",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26388529/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29536616/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل الاضطراب ثنائي القطب تقلب مزاج عادي؟",
+        "answer": "لا. تتضمن النوبات تغيرات مستمرة في المزاج والطاقة والنوم والأداء تستلزم تقييما سريريا."
+      },
+      {
+        "question": "هل يعني وجود شخصيتين؟",
+        "answer": "لا. يتعلق بنوبات المزاج لا بهويات منفصلة."
+      },
+      {
+        "question": "هل النمط الثاني بسيط دائما؟",
+        "answer": "لا. غياب الهوس لا يجعل الاكتئاب الجسيم خفيفا أو قليل الأهمية."
+      },
+      {
+        "question": "هل يؤكد التصوير الدماغي التشخيص؟",
+        "answer": "لا. يعتمد على التاريخ السريري عبر الزمن وتقييم التفسيرات الأخرى."
+      },
+      {
+        "question": "هل يمكن وجود فترات استقرار؟",
+        "answer": "نعم. تختلف الأنماط، ويساعد العلاج والدعم في الاستقرار ونوعية الحياة."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/bipolar-disorder-mood-episodes-science/",
+    "path": "/es/articles/bipolar-disorder-mood-episodes-science/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "Trastorno bipolar: la ciencia de los episodios extremos del ánimo",
+    "seoTitle": "Trastorno bipolar: episodios, diagnóstico y tratamiento",
+    "seoTitleAbsolute": true,
+    "description": "Manía, hipomanía y depresión: cómo se distinguen de cambios cotidianos y qué sabemos sobre mecanismos, diagnóstico y atención continuada.",
+    "excerpt": "Manía, hipomanía y depresión: cómo se distinguen de cambios cotidianos y qué sabemos sobre mecanismos, diagnóstico y atención continuada.",
+    "headlineHighlights": {
+      "red": "Trastorno bipolar",
+      "gold": "episodios"
+    },
+    "keywords": [
+      "Trastorno bipolar",
+      "episodios"
+    ],
+    "searchIntent": "Manía, hipomanía y depresión: cómo se distinguen de cambios cotidianos y qué sabemos sobre mecanismos, diagnóstico y atención continuada.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/bipolar-disorder-mood-episodes-science.jpg",
+      "alt": "Retrato conceptual dividido con estados de ánimo contrastantes e imágenes cerebrales simbólicas",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El trastorno bipolar implica episodios de ánimo alterado junto con cambios de energía, actividad, sueño y pensamiento. No equivale a variaciones cotidianas del humor ni a tener dos personalidades. Los episodios representan un cambio importante respecto al funcionamiento habitual. Con atención y apoyo adecuados se pueden manejar síntomas y mantener relaciones y proyectos vitales. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Manía, hipomanía y depresión"
+      },
+      {
+        "type": "paragraph",
+        "text": "La manía puede incluir ánimo elevado o irritable, mayor actividad, pensamientos acelerados, habla rápida, menor necesidad de dormir y decisiones arriesgadas. Supera el entusiasmo por una buena noticia. Los episodios graves pueden alterar profundamente el juicio, incluir psicosis o requerir hospitalización. Dormir poco sintiéndose inusualmente activo difiere de estar agotado por insomnio. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_732]]",
+        "caption": "Distinciones clínicas clave",
+        "headings": [
+          "Patrón",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "Bipolar I",
+            "Al menos una manía; la depresión es frecuente"
+          ],
+          [
+            "Bipolar II",
+            "Hipomanía y depresión mayor, sin manía previa"
+          ],
+          [
+            "Características mixtas",
+            "Síntomas maníacos y depresivos en un episodio"
+          ],
+          [
+            "Ciclos rápidos",
+            "Habitualmente cuatro o más episodios en un año"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La hipomanía es un cambio observable menos grave y sin el mismo deterioro funcional marcado de la manía, aunque puede alterar la vida. Si hay psicosis, no se clasifica como hipomanía. La depresión puede implicar ánimo bajo persistente o pérdida de interés, cambios de sueño y apetito, lentitud o agitación, problemas de concentración y sentimientos de inutilidad. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "subheading",
+        "text": "Los episodios no son fluctuaciones ordinarias"
+      },
+      {
+        "type": "paragraph",
+        "text": "Importan duración, gravedad, contexto y cambio respecto a la situación habitual. Criterios comunes describen al menos siete días de manía, o menos si se necesita hospitalización, cuatro de hipomanía y dos semanas de depresión mayor. Son referencias clínicas, no una lista para autodiagnosticarse: también deben evaluarse síntomas, exclusiones e impacto. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las características mixtas combinan algunos síntomas depresivos y maníacos en el mismo episodio. Los ciclos rápidos suelen significar cuatro o más episodios en un año, no pasar de felicidad a tristeza en minutos. Los patrones varían y pueden existir períodos prolongados de estabilidad, no alternancia continua entre extremos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Bipolar I y II son patrones distintos"
+      },
+      {
+        "type": "paragraph",
+        "text": "El bipolar I requiere al menos un episodio maníaco; la depresión es frecuente, pero no necesaria para ese diagnóstico. El bipolar II combina hipomanía y depresión mayor sin antecedentes de manía. No es simplemente una versión leve, porque la depresión puede ser grave. La ciclotimia describe otro patrón prolongado con síntomas por debajo de episodios completos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Mecanismos cerebrales y vulnerabilidad heredada"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se investigan redes de regulación emocional, recompensa, cognición y sueño. Neurotransmisores, señalización celular y ritmos biológicos pueden contribuir, pero ningún desequilibrio químico único explica todo. Las imágenes muestran diferencias entre grupos y no diagnostican por colores. Los cerebros de la ilustración son conceptuales, no resultados clínicos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26388529/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los antecedentes familiares aumentan susceptibilidad mediante muchos genes, no uno determinante. Estrés, trauma, alteraciones del sueño y sustancias pueden influir en personas vulnerables, sin que estas hayan causado la enfermedad. Nuestro artículo sobre [reloj biológico](/articles/biological-clock-circadian-rhythms/) contextualiza el sueño sin reducir el trastorno a un problema de horarios. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "El diagnóstico necesita una historia longitudinal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se suele pedir ayuda durante la depresión, mientras una hipomanía anterior pudo parecer productiva. La evaluación revisa episodios vitales, sueño, medicamentos, sustancias, condiciones médicas y antecedentes familiares. Puede ser necesario descartar causas como enfermedad tiroidea. Con consentimiento, allegados aportan información. Ninguna analítica o imagen rutinaria confirma el diagnóstico. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26388529/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "TDAH, ansiedad y otras condiciones pueden coexistir o compartir síntomas. Se distinguen dificultades del desarrollo persistentes de cambios episódicos claros de ánimo y energía. Nuestro artículo sobre [TDAH adulto](/articles/adhd-adults-attention-executive-function-hyperfocus/) amplía la comparación. Un día activo o un cuestionario en internet no resuelven el diagnóstico. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "heading",
+        "text": "Tratar episodios y prevenir recaídas"
+      },
+      {
+        "type": "paragraph",
+        "text": "El tratamiento puede combinar estabilizadores del ánimo o antipsicóticos seleccionados con intervenciones psicológicas y sociales. Manía aguda, depresión y prevención pueden necesitar planes distintos. El litio requiere seguimiento clínico y analítico. Embarazo, otros fármacos y salud física influyen en la prescripción. En bipolar I suelen evitarse antidepresivos solos por riesgo de desestabilización; los cambios deben acordarse con el profesional. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Psicoeducación, trabajo familiar y terapias sobre ritmos cotidianos ayudan a reconocer señales tempranas y mantener la atención. Sueño regular y apoyo práctico complementan el tratamiento, sin garantizar prevención. Agitación grave, psicosis, peligro inmediato o incapacidad para atender necesidades básicas requieren evaluación urgente. La atención respeta autonomía y no reduce a nadie a su diagnóstico. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/bipolar-disorder"
+      },
+      {
+        "label": "Fuente · www.who.int",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder"
+      },
+      {
+        "label": "Fuente · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders"
+      },
+      {
+        "label": "Fuente · www.nice.org.uk",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26388529/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29536616/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Es simple variabilidad del humor?",
+        "answer": "No. Los episodios cambian de forma sostenida ánimo, energía, sueño y funcionamiento y requieren evaluación."
+      },
+      {
+        "question": "¿Significa tener dos personalidades?",
+        "answer": "No. Se refiere a episodios del ánimo, no a identidades separadas."
+      },
+      {
+        "question": "¿El bipolar II siempre es leve?",
+        "answer": "No. La ausencia de manía no convierte la depresión mayor en leve o insignificante."
+      },
+      {
+        "question": "¿Una imagen cerebral confirma el diagnóstico?",
+        "answer": "No. Se necesita historia clínica longitudinal y valoración de otras explicaciones."
+      },
+      {
+        "question": "¿Pueden existir períodos estables?",
+        "answer": "Sí. Los patrones varían y la atención puede favorecer estabilidad y calidad de vida."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/bipolar-disorder-mood-episodes-science/",
+    "path": "/fr/articles/bipolar-disorder-mood-episodes-science/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "Trouble bipolaire : la science derrière les épisodes de l’humeur",
+    "seoTitle": "Trouble bipolaire : épisodes, diagnostic et traitements",
+    "seoTitleAbsolute": true,
+    "description": "Manie, hypomanie et dépression : comprendre les épisodes bipolaires, leurs mécanismes, le diagnostic et les soins au long cours.",
+    "excerpt": "Manie, hypomanie et dépression : comprendre les épisodes bipolaires, leurs mécanismes, le diagnostic et les soins au long cours.",
+    "headlineHighlights": {
+      "red": "Trouble bipolaire",
+      "gold": "épisodes"
+    },
+    "keywords": [
+      "Trouble bipolaire",
+      "épisodes"
+    ],
+    "searchIntent": "Manie, hypomanie et dépression : comprendre les épisodes bipolaires, leurs mécanismes, le diagnostic et les soins au long cours.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/bipolar-disorder-mood-episodes-science.jpg",
+      "alt": "Portrait conceptuel contrastant deux humeurs avec des images cérébrales symboliques",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le trouble bipolaire comporte des épisodes d’humeur modifiée associés à des changements d’énergie, d’activité, de sommeil et de pensée. Il ne signifie ni sautes d’humeur ordinaires ni double personnalité. Les épisodes marquent une différence importante avec le fonctionnement habituel. Des soins et soutiens adaptés permettent de gérer les symptômes et de mener une vie riche de relations et de projets. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Manie, hypomanie et dépression"
+      },
+      {
+        "type": "paragraph",
+        "text": "La manie peut associer humeur inhabituellement élevée ou irritable, activité accrue, pensées accélérées, parole rapide, besoin réduit de sommeil et décisions risquées. Elle dépasse l’enthousiasme d’une bonne nouvelle. Les épisodes sévères peuvent altérer profondément le jugement, comporter une psychose ou nécessiter l’hôpital. Dormir peu tout en se sentant anormalement énergique diffère de l’épuisement lié à l’insomnie. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_732]]",
+        "caption": "Distinctions cliniques essentielles",
+        "headings": [
+          "Profil",
+          "Signification"
+        ],
+        "rows": [
+          [
+            "Bipolarité I",
+            "Au moins une manie ; dépression fréquente"
+          ],
+          [
+            "Bipolarité II",
+            "Hypomanie et dépression majeure, sans manie antérieure"
+          ],
+          [
+            "Caractéristiques mixtes",
+            "Certains symptômes maniaques et dépressifs dans un épisode"
+          ],
+          [
+            "Cycles rapides",
+            "Couramment au moins quatre épisodes dans une année"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "L’hypomanie est un changement observable, moins sévère que la manie et sans le même retentissement fonctionnel majeur. Elle peut néanmoins perturber la vie. La présence de psychose exclut sa classification comme hypomanie. Un épisode dépressif peut associer humeur basse ou perte d’intérêt, modifications du sommeil et de l’appétit, ralentissement ou agitation, difficultés de concentration et dévalorisation. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "subheading",
+        "text": "Des épisodes, pas de simples variations quotidiennes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Durée, sévérité, contexte et changement par rapport à l’état habituel comptent ensemble. Des critères courants décrivent au moins sept jours pour la manie, ou moins si l’hospitalisation est nécessaire, quatre jours pour l’hypomanie et deux semaines pour une dépression majeure. Ces repères ne constituent pas un autodiagnostic : symptômes, exclusions et retentissement doivent aussi être évalués. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Des caractéristiques mixtes associent certains symptômes dépressifs et maniaques dans un même épisode. Les cycles rapides désignent couramment au moins quatre épisodes dans l’année, pas simplement un passage de joie à tristesse en quelques minutes. Les trajectoires varient et peuvent inclure de longues périodes de stabilité entre les épisodes. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Deux profils distincts : bipolarité I et II"
+      },
+      {
+        "type": "paragraph",
+        "text": "La bipolarité I suppose au moins un épisode maniaque ; la dépression est fréquente mais n’est pas indispensable au diagnostic. La bipolarité II associe hypomanie et épisodes dépressifs majeurs sans antécédent de manie. Ce n’est pas une forme simplement mineure, car la dépression peut être sévère. La cyclothymie correspond à un autre profil prolongé, sous les seuils d’épisodes complets. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Mécanismes cérébraux et vulnérabilité héréditaire"
+      },
+      {
+        "type": "paragraph",
+        "text": "La recherche étudie les réseaux d’émotion, de récompense, de cognition et de sommeil. Neurotransmetteurs, signalisation cellulaire et rythmes biologiques peuvent intervenir, sans qu’un déséquilibre chimique unique explique tout. L’imagerie montre des différences entre groupes, sans diagnostic individuel par couleur. Les cerveaux représentés dans l’illustration sont conceptuels, pas des résultats cliniques. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26388529/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les antécédents familiaux augmentent la susceptibilité, avec de nombreux gènes impliqués. Stress, traumatismes, sommeil perturbé et substances peuvent influencer l’évolution chez une personne vulnérable, sans qu’elle soit responsable de sa maladie. Notre article sur [l’horloge biologique](/articles/biological-clock-circadian-rhythms/) éclaire l’importance du sommeil, sans réduire la bipolarité à un problème d’horaire. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Le diagnostic repose sur l’histoire dans le temps"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une consultation survient souvent pendant la dépression, alors qu’une ancienne hypomanie a pu sembler productive. L’évaluation examine donc toute l’histoire des épisodes, le sommeil, les médicaments, les substances et les antécédents familiaux. Des causes médicales, dont thyroïdiennes, peuvent devoir être exclues. Avec accord, les proches apportent des informations utiles. Aucun examen sanguin ou scanner courant ne confirme seul le trouble. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26388529/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "TDAH, anxiété et autres troubles peuvent coexister ou partager certains symptômes. Le clinicien distingue les difficultés développementales persistantes d’un changement épisodique net de l’humeur et de l’énergie. Notre article sur le [TDAH adulte](/articles/adhd-adults-attention-executive-function-hyperfocus/) approfondit la comparaison. Une journée énergique ou un questionnaire en ligne ne suffit pas. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+      },
+      {
+        "type": "heading",
+        "text": "Traiter les épisodes et prévenir les rechutes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le traitement peut associer régulateurs de l’humeur ou certains antipsychotiques, psychothérapie et soutien social. Manie aiguë, dépression et prévention demandent parfois des stratégies différentes. Le lithium nécessite une surveillance clinique et biologique. Grossesse, autres traitements et santé physique influencent les choix. Les antidépresseurs seuls sont généralement évités dans la bipolarité I en raison du risque de déstabilisation ; toute modification se discute avec le médecin. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Psychoéducation, travail avec la famille et thérapies des rythmes quotidiens aident à repérer les signes précoces et poursuivre les soins. Sommeil régulier et soutien pratique complètent le traitement sans garantir l’absence de rechute. Agitation sévère, psychose, danger immédiat ou impossibilité de répondre aux besoins essentiels nécessitent une évaluation urgente. Les soins respectent l’autonomie et ne réduisent pas la personne au diagnostic. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/bipolar-disorder"
+      },
+      {
+        "label": "Source · www.who.int",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder"
+      },
+      {
+        "label": "Source · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders"
+      },
+      {
+        "label": "Source · www.nice.org.uk",
+        "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26388529/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29536616/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "La bipolarité est-elle une simple humeur changeante ?",
+        "answer": "Non. Les épisodes modifient durablement humeur, énergie, sommeil et fonctionnement, avec une évaluation clinique nécessaire."
+      },
+      {
+        "question": "Signifie-t-elle une double personnalité ?",
+        "answer": "Non. Elle concerne des épisodes de l’humeur, pas des identités distinctes."
+      },
+      {
+        "question": "La bipolarité II est-elle toujours légère ?",
+        "answer": "Non. L’absence de manie ne rend pas les épisodes dépressifs majeurs bénins."
+      },
+      {
+        "question": "Un scanner confirme-t-il le diagnostic ?",
+        "answer": "Non. Le diagnostic repose sur l’histoire clinique et l’évaluation d’autres explications."
+      },
+      {
+        "question": "Peut-on connaître des périodes stables ?",
+        "answer": "Oui. Les trajectoires varient, et les soins peuvent favoriser stabilité et qualité de vie."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",
@@ -393324,6 +394452,600 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/misophonia-sound-triggers-brain-research/",
+    "path": "/ar/articles/misophonia-sound-triggers-brain-research/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "الميسوفونيا: لماذا تثير أصوات يومية معينة استجابات شديدة؟",
+    "seoTitle": "الميسوفونيا: محفزات الصوت وأبحاث الدماغ والعلاج",
+    "seoTitleAbsolute": true,
+    "description": "لماذا تثير أصوات المضغ والنقر ضيقا شديدا لدى البعض؟ شرح للميسوفونيا وآلياتها المحتملة وتقييمها وحدود أبحاث علاجها.",
+    "excerpt": "لماذا تثير أصوات المضغ والنقر ضيقا شديدا لدى البعض؟ شرح للميسوفونيا وآلياتها المحتملة وتقييمها وحدود أبحاث علاجها.",
+    "headlineHighlights": {
+      "red": "الميسوفونيا",
+      "gold": "استجابات شديدة"
+    },
+    "keywords": [
+      "الميسوفونيا",
+      "استجابات شديدة"
+    ],
+    "searchIntent": "لماذا تثير أصوات المضغ والنقر ضيقا شديدا لدى البعض؟ شرح للميسوفونيا وآلياتها المحتملة وتقييمها وحدود أبحاث علاجها.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/misophonia-sound-triggers-brain-research.jpg",
+      "alt": "رسم تصوري لامرأة تغطي أذنيها في مطعم مزدحم",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "الميسوفونيا انخفاض تحمل أصوات معينة أو إشارات مرتبطة بها قد يثير استجابات انفعالية وجسدية وسلوكية شديدة. فقد يسبب المضغ أو الشهيق الأنفي أو النقر المتكرر ضيقا يتجاوز الانزعاج المعتاد بكثير. وترتبط الاستجابة غالبا بنمط المحفز أو معناه لا بعلو صوته وحده. والتجربة حقيقية، مع بقاء آلياتها وتقييمها وعلاجها موضوعات بحث نشطة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [المصدر · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "ما المحفزات المحتملة؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تشمل المحفزات المبلغ عنها أصوات الأكل والفم والتنفس وتنظيف الحلق والطرق ونقر القلم. وقد يستجيب بعض الأشخاص لإشارات بصرية مرتبطة بالصوت مثل حركة متكررة. وتختلف المحفزات بين الأشخاص والبيئات، فقد يكون لصوت يصدر من شخص معين أو في سياق معين أثر مختلف عن صوت مشابه سمعيا في مكان آخر. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [المصدر · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_734]]",
+        "caption": "حقائق وحدود الأدلة",
+        "headings": [
+          "النتيجة",
+          "التفسير"
+        ],
+        "rows": [
+          [
+            "محفزات منتقاة",
+            "غالبا يهم النمط والسياق أكثر من علو الصوت"
+          ],
+          [
+            "تعريف توافقي 2022",
+            "مصطلحات مشتركة لا اختبار تشخيص عام"
+          ],
+          [
+            "دراسات التصوير",
+            "ارتباطات جماعية لا بصمة تشخيص فردية"
+          ],
+          [
+            "تجربة معرفية سلوكية: 54 بالغا",
+            "نتيجة واعدة مقابل انتظار لا إثبات لكل البرامج"
+          ],
+          [
+            "التقييم",
+            "يراعي الأثر والتفسيرات البديلة"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تشمل الاستجابة الغضب والاشمئزاز والقلق والتوتر وتسارع القلب والرغبة القوية في المغادرة أو إيقاف المحفز. ويوحي المعنى الحرفي بكراهية الصوت لكنه وصف ناقص. ولا تعني شدة الاستجابة أن الشخص يختار العداء أو ينوي العنف. وقد تتأثر الوجبات والمدرسة والعمل والعلاقات ويزيد الخجل من الاستجابة عبء المعاناة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [المصدر · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "ليست كل حساسية صوتية ميسوفونيا"
+      },
+      {
+        "type": "paragraph",
+        "text": "يرتبط فرط السمع عادة بانخفاض تحمل شدة الصوت، بينما يتمحور رهاب الصوت حول الخوف منه، والطنين إدراك صوت دون مصدر خارجي مطابق. أما الميسوفونيا فترتبط خاصة بأنماط منتقاة وسياقها. وقد تتداخل التجارب فلا يكون التمييز بسيطا. وقد تستدعي آلام السمع أو تغيره أو أعراض الأذن تقييما سمعيا أو طبيا بدلا من افتراض سبب نفسي. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [المصدر · my.clevelandclinic.org](https://my.clevelandclinic.org/health/diseases/24460-misophonia)"
+      },
+      {
+        "type": "subheading",
+        "text": "التعريف التوافقي ليس اختبارا تشخيصيا عاما"
+      },
+      {
+        "type": "paragraph",
+        "text": "نشرت مجموعة خبراء متعددة التخصصات عام 2022 تعريفا توافقيا باستخدام عملية دلفي منظمة، لتوحيد لغة باحثين يستعملون مفاهيم ومقاييس مختلفة. لكن الاتفاق على تعريف لا يثبت سببا واحدا أو اختبارا بيولوجيا معتمدا أو عتبات تشخيص موحدة. لذلك لا تقدم تقديرات استبيانات أو عينات منتقاة بوصفها نسبة انتشار عالمية محسومة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/)"
+      },
+      {
+        "type": "heading",
+        "text": "أبحاث الأعصاب الناشئة: البروز والاستثارة الجسدية"
+      },
+      {
+        "type": "paragraph",
+        "text": "جمعت دراسة عام 2017 التصوير الدماغي وقياسات فسيولوجية ورصدت استجابات أقوى للمحفزات في القشرة الجزيرية الأمامية، المرتبطة بالبروز والوعي بالجسم. كما وجدت فروقا في الاتصال والاستجابات اللاإرادية ومنها معدل القلب. وتدعم النتائج بحث اكتساب أصوات معينة أهمية غير معتادة، بدلا من فكرة أن الأذن تلتقط مجرد إشارة أعلى شدة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28162895/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "أبرزت دراسة تصوير عام 2021 الاتصال بمناطق حركية فموية وجهية، واقترحت دور تمثيل حركات فم الآخرين. وهذا التفسير الحركي أو المحاكاة فرضية، لا شرح مكتمل لكل المحفزات. وتركز نماذج أخرى على التعلم والانتباه وتنظيم الانفعال والسياق. ويقيس الرنين الوظيفي إشارات الأكسجة بصورة غير مباشرة، فلا تثبت الارتباطات والعينات الصغيرة اختبارا تشخيصيا أو آلية سببية واحدة. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/34021042/)"
+      },
+      {
+        "type": "heading",
+        "text": "الوراثة والنمو والحالات المصاحبة"
+      },
+      {
+        "type": "paragraph",
+        "text": "يبلغ كثيرون عن بداية في الطفولة أو المراهقة، لكن المسار النمائي يختلف. وتُدرس الأنماط العائلية والخصائص الحسية والتعلم البيئي، ولم تتحول مساهماتها إلى تنبؤ فردي موثوق بالخطر. وقد يترافق القلق والوسواس القهري وADHD وصعوبات أخرى، لكن لا تختزل الميسوفونيا تلقائيا في أي منها. ولا يثبت العرض المشترك تشخيصا مشتركا. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [المصدر · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يفحص التقييم المحفزات والاستجابة الانفعالية والجسدية والتجنب والأثر الوظيفي والتفسيرات الطبية والنفسية الأخرى. وقد يناسب إجراء فحص سمع، لكن السمع الطبيعي لا يلغي التجربة. ولا يكفي مقطع صوتي إلكتروني أو وجبة مزعجة للتشخيص الذاتي. والهدف فهم الصعوبات والدعم المطلوب، لا اختبار التحمل بإثارة الضيق عمدا. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [المصدر · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "أبحاث العلاج: وعود دون ضمانات"
+      },
+      {
+        "type": "paragraph",
+        "text": "قارنت تجربة عشوائية شملت 54 بالغا علاجا معرفيا سلوكيا جماعيا منظما بقائمة انتظار، ووجدت انخفاض الأعراض وفوائد في المتابعة. لكن المقارنة لا تفصل كل أثر نوعي عن الانتباه والتوقع، ولا تثبت دراسة في عيادة مختصة فعالية كل برنامج لكل شخص. وكان التدخل أوسع من مجرد إجبار الأشخاص على سماع أصوات مكروهة مرارا. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33336858/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تصف المراجعات أدلة محدودة ومتباينة تشمل تقارير حالات ودراسات صغيرة. وقد تتناول الرعاية النفسية الفردية الاستثارة والانتباه والتكيف والحالات المصاحبة. ويمكن أن يفيد علاج القلق أو الوسواس المرافق دون افتراض أنه يشفي الاستجابة الصوتية مباشرة. وتتطلب الأدوية تقييما سريريا، ولا تقدم الأبحاث الناشئة بوصفها علاجا عاما مثبتا. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC10276561/) [المصدر · my.clevelandclinic.org](https://my.clevelandclinic.org/health/diseases/24460-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "دعم يحافظ على المشاركة في الحياة"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يشمل الدعم مناقشة مواضع الجلوس وفترات راحة متوقعة وصوت خلفي محتمل أو تعديلات مناسبة مع الشخص ومختص مؤهل. والهدف المشاركة وتقليل الضيق لا العقاب أو التعرض الإجباري للمحفز. ويشرح مقالا [الوسواس القهري](/articles/ocd-obsessions-compulsions-brain-treatment/) و[نقص الانتباه](/articles/adhd-adults-attention-executive-function-hyperfocus/) مفاهيم مرتبطة مع إبقاء الحالات متميزة. ويظل الإصغاء المحترم مهما أثناء تطور العلم. [المصدر · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia) [المصدر · my.clevelandclinic.org](https://my.clevelandclinic.org/health/diseases/24460-misophonia)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35368272/"
+      },
+      {
+        "label": "المصدر · psychiatry.duke.edu",
+        "url": "https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28162895/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34021042/"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33336858/"
+      },
+      {
+        "label": "المصدر · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10276561/"
+      },
+      {
+        "label": "المصدر · my.clevelandclinic.org",
+        "url": "https://my.clevelandclinic.org/health/diseases/24460-misophonia"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل الميسوفونيا مجرد عدم حب الضوضاء؟",
+        "answer": "لا. تتضمن استجابات شديدة بصورة غير معتادة لمحفزات منتقاة مع ضيق أو تعطيل مهم."
+      },
+      {
+        "question": "هل يجب أن يكون المحفز عاليا؟",
+        "answer": "لا. غالبا يهم النمط والمعنى والسياق أكثر من الشدة."
+      },
+      {
+        "question": "هل تطابق فرط السمع؟",
+        "answer": "لا. تركز كل منهما على جوانب مختلفة من تحمل الصوت، مع احتمال التداخل."
+      },
+      {
+        "question": "هل يشخصها الرنين المغناطيسي؟",
+        "answer": "لا. تتعلق النتائج البحثية بمجموعات ولا تقدم تصويرا تشخيصيا فرديا معتمدا."
+      },
+      {
+        "question": "هل يوجد علاج مضمون؟",
+        "answer": "لا تثبت الدراسات المعروضة علاجا عاما مضمونا. تبدو علاجات نفسية منظمة واعدة، لكن الأدلة محدودة والتقييم الفردي مهم."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/misophonia-sound-triggers-brain-research/",
+    "path": "/es/articles/misophonia-sound-triggers-brain-research/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "Misofonía: por qué ciertos sonidos cotidianos provocan reacciones intensas",
+    "seoTitle": "Misofonía: sonidos desencadenantes, cerebro y tratamiento",
+    "seoTitleAbsolute": true,
+    "description": "Por qué masticar, golpear o hacer clic puede causar gran malestar, con evidencia sobre misofonía, evaluación y tratamientos en investigación.",
+    "excerpt": "Por qué masticar, golpear o hacer clic puede causar gran malestar, con evidencia sobre misofonía, evaluación y tratamientos en investigación.",
+    "headlineHighlights": {
+      "red": "Misofonía",
+      "gold": "reacciones intensas"
+    },
+    "keywords": [
+      "Misofonía",
+      "reacciones intensas"
+    ],
+    "searchIntent": "Por qué masticar, golpear o hacer clic puede causar gran malestar, con evidencia sobre misofonía, evaluación y tratamientos en investigación.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/misophonia-sound-triggers-brain-research.jpg",
+      "alt": "Ilustración conceptual de una mujer cubriéndose los oídos en un restaurante concurrido",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La misofonía implica menor tolerancia a sonidos concretos o señales asociadas, con respuestas emocionales, físicas y conductuales intensas. Masticar, sorber por la nariz o hacer clic repetidamente puede causar mucho más que molestia habitual. Suele importar el patrón o significado, no solo el volumen. La experiencia es real, mientras mecanismos, evaluación y tratamiento siguen investigándose. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Fuente · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué puede desencadenar la respuesta"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se describen sonidos de boca y comida, respiración, carraspeo, golpeteo y clics de bolígrafo. Algunas personas también reaccionan a señales visuales asociadas, como movimientos repetidos. Los desencadenantes varían entre personas y entornos. Un sonido de alguien concreto puede provocar una reacción distinta de otro acústicamente parecido en otro contexto. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Fuente · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_734]]",
+        "caption": "Datos y límites de la evidencia",
+        "headings": [
+          "Hallazgo",
+          "Interpretación"
+        ],
+        "rows": [
+          [
+            "Desencadenantes concretos",
+            "Patrón y contexto suelen importar más que volumen"
+          ],
+          [
+            "Consenso de 2022",
+            "Lenguaje común, no prueba diagnóstica universal"
+          ],
+          [
+            "Estudios de imagen",
+            "Asociaciones grupales, no firma individual"
+          ],
+          [
+            "Ensayo de TCC: 54 adultos",
+            "Resultado prometedor frente a espera, no validación universal"
+          ],
+          [
+            "Evaluación",
+            "Considera impacto y explicaciones alternativas"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Pueden aparecer ira, asco, ansiedad, tensión, palpitaciones y deseo de escapar o detener el estímulo. La traducción literal como odio al sonido es incompleta. Una reacción intensa no significa elegir hostilidad ni pretender violencia. Comidas, escuela, trabajo y relaciones pueden verse afectados, con vergüenza adicional por la propia reacción. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Fuente · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "No toda sensibilidad sonora es misofonía"
+      },
+      {
+        "type": "paragraph",
+        "text": "La hiperacusia suele implicar menor tolerancia a la intensidad; la fonofobia, miedo al sonido; y el tinnitus, percepción sonora sin fuente externa correspondiente. La misofonía se asocia especialmente con patrones concretos y contexto. Pueden solaparse. Dolor, cambios auditivos u otros síntomas del oído pueden requerir evaluación médica o audiológica, no una suposición psicológica. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Fuente · my.clevelandclinic.org](https://my.clevelandclinic.org/health/diseases/24460-misophonia)"
+      },
+      {
+        "type": "subheading",
+        "text": "Una definición común no es una prueba universal"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 2022, un grupo multidisciplinar publicó una definición consensuada mediante un proceso Delphi. Ayudó a compartir lenguaje entre investigadores con conceptos y medidas distintos. No establece por sí sola una causa única, prueba biológica validada o umbrales diagnósticos uniformes. Cuestionarios y muestras distintos no permiten afirmar una prevalencia mundial definitiva. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/)"
+      },
+      {
+        "type": "heading",
+        "text": "Neurociencia emergente: relevancia y activación corporal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un estudio de 2017 combinó imágenes y medidas fisiológicas y observó respuestas mayores en ínsula anterior, vinculada a relevancia y conciencia corporal. También encontró diferencias de conectividad y respuestas autónomas. Orienta la investigación sobre la importancia atribuida a ciertos sonidos, no simplemente sobre oírlos más fuertes. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28162895/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un estudio de 2021 destacó conexiones con regiones motoras orofaciales y propuso que representar movimientos ajenos puede contribuir. Esta hipótesis motora no explica todos los desencadenantes. Otros modelos enfatizan aprendizaje, atención, emoción y contexto. La resonancia funcional mide indirectamente oxigenación; correlaciones y muestras pequeñas no establecen diagnóstico ni una causa única. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/34021042/)"
+      },
+      {
+        "type": "heading",
+        "text": "Genética, desarrollo y condiciones asociadas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Muchas personas sitúan el inicio en infancia o adolescencia, con trayectorias variables. Se estudian patrones familiares, características sensoriales y aprendizaje, sin predicción individual fiable. Ansiedad, TOC, TDAH u otras dificultades pueden coexistir, pero la misofonía no se reduce automáticamente a ninguna de ellas. Compartir un síntoma no demuestra compartir diagnóstico. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Fuente · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La evaluación considera desencadenantes, respuesta emocional y física, evitación, impacto y otras explicaciones. Puede ser útil evaluar audición, pero oír normalmente no invalida la experiencia. Un audio en internet o una comida desagradable no bastan para autodiagnosticarse. Se busca comprender necesidades, no provocar malestar para poner a prueba la resistencia. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Fuente · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "Tratamiento: resultados prometedores sin garantías"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un ensayo aleatorizado con 54 adultos comparó tratamiento cognitivo-conductual grupal estructurado con lista de espera. Encontró reducción de síntomas y beneficios en seguimiento. La comparación no separa todos los efectos específicos de atención y expectativas. Un estudio especializado no valida cualquier TCC para todos; la intervención superaba escuchar repetidamente sonidos desagradables. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33336858/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las revisiones describen evidencia limitada y heterogénea, con casos y estudios pequeños. La atención individual puede abordar activación, atención, afrontamiento y condiciones asociadas. Tratar ansiedad o TOC puede ayudar sin demostrar que cure directamente la reacción sonora. La medicación requiere evaluación; la investigación emergente no es un remedio universal probado. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC10276561/) [Fuente · my.clevelandclinic.org](https://my.clevelandclinic.org/health/diseases/24460-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "Apoyo para mantener la participación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los apoyos pueden incluir acordar asientos, descansos previsibles o sonido ambiental manejable con la persona y un profesional. Se busca participación y menor malestar, no castigo ni exposición obligatoria. Los artículos sobre [TOC](/articles/ocd-obsessions-compulsions-brain-treatment/) y [TDAH](/articles/adhd-adults-attention-executive-function-hyperfocus/) explican conceptos relacionados sin confundir condiciones. Escuchar con respeto importa mientras avanza la ciencia. [Fuente · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia) [Fuente · my.clevelandclinic.org](https://my.clevelandclinic.org/health/diseases/24460-misophonia)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35368272/"
+      },
+      {
+        "label": "Fuente · psychiatry.duke.edu",
+        "url": "https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28162895/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34021042/"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33336858/"
+      },
+      {
+        "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10276561/"
+      },
+      {
+        "label": "Fuente · my.clevelandclinic.org",
+        "url": "https://my.clevelandclinic.org/health/diseases/24460-misophonia"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Es simplemente no soportar ruido?",
+        "answer": "No. Implica respuestas inusualmente intensas a desencadenantes concretos con malestar o deterioro relevantes."
+      },
+      {
+        "question": "¿El sonido debe ser fuerte?",
+        "answer": "No. Patrón, significado y contexto suelen importar más que intensidad."
+      },
+      {
+        "question": "¿Es idéntica a la hiperacusia?",
+        "answer": "No. Destacan aspectos diferentes de tolerancia sonora, aunque pueden solaparse."
+      },
+      {
+        "question": "¿La resonancia puede diagnosticarla?",
+        "answer": "No. Los hallazgos grupales no ofrecen una imagen diagnóstica individual validada."
+      },
+      {
+        "question": "¿Existe tratamiento garantizado?",
+        "answer": "Los estudios descritos no establecen un remedio universal. Hay intervenciones psicológicas prometedoras, pero evidencia limitada y necesidad de evaluación individual."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/misophonia-sound-triggers-brain-research/",
+    "path": "/fr/articles/misophonia-sound-triggers-brain-research/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "Misophonie : pourquoi certains sons déclenchent des réactions intenses",
+    "seoTitle": "Misophonie : sons déclencheurs, cerveau et traitements",
+    "seoTitleAbsolute": true,
+    "description": "Mastication, clics et sons répétitifs : comprendre la misophonie, les recherches cérébrales et les limites des données sur les traitements.",
+    "excerpt": "Mastication, clics et sons répétitifs : comprendre la misophonie, les recherches cérébrales et les limites des données sur les traitements.",
+    "headlineHighlights": {
+      "red": "Misophonie",
+      "gold": "réactions intenses"
+    },
+    "keywords": [
+      "Misophonie",
+      "réactions intenses"
+    ],
+    "searchIntent": "Mastication, clics et sons répétitifs : comprendre la misophonie, les recherches cérébrales et les limites des données sur les traitements.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/misophonia-sound-triggers-brain-research.jpg",
+      "alt": "Illustration conceptuelle d’une femme couvrant ses oreilles dans un restaurant animé",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La misophonie correspond à une tolérance réduite à certains sons ou signaux associés, avec des réactions émotionnelles, physiques et comportementales intenses. Mastication, reniflements ou clics répétés peuvent provoquer bien plus qu’un agacement ordinaire. Le motif ou le sens du déclencheur compte généralement davantage que son volume. L’expérience est réelle, tandis que mécanismes et traitements restent étudiés. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Source · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "Quels déclencheurs peuvent intervenir ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les déclencheurs rapportés comprennent bruits de bouche, repas, respiration, raclement de gorge, tapotements et stylos. Certaines personnes réagissent aussi à des signaux visuels associés, comme un mouvement répété. Ils varient selon la personne et le contexte. Un bruit produit par quelqu’un de précis peut provoquer une réaction différente d’un son acoustiquement proche ailleurs. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Source · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_734]]",
+        "caption": "Repères et limites des preuves",
+        "headings": [
+          "Résultat",
+          "Interprétation"
+        ],
+        "rows": [
+          [
+            "Déclencheurs sélectionnés",
+            "Motif et contexte comptent souvent plus que le volume"
+          ],
+          [
+            "Consensus de 2022",
+            "Langage commun, pas de test diagnostique universel"
+          ],
+          [
+            "Études d’imagerie",
+            "Associations entre groupes, sans signature individuelle"
+          ],
+          [
+            "Essai TCC : 54 adultes",
+            "Résultat prometteur contre attente, sans validation universelle"
+          ],
+          [
+            "Évaluation",
+            "Examine retentissement et autres explications"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Colère, dégoût, anxiété, tension, palpitations et envie de fuir peuvent apparaître. Le sens littéral de haine du son est incomplet. Une réaction intense ne signifie pas un choix d’hostilité ou une intention violente. Repas, école, travail et relations peuvent être perturbés, et la honte de réagir ainsi peut ajouter une souffrance. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Source · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "Toutes les sensibilités sonores ne sont pas identiques"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’hyperacousie concerne souvent l’intensité sonore ; la phonophobie, la peur du son ; les acouphènes, une perception sans source extérieure correspondante. La misophonie se lie surtout à certains motifs et contextes. Ces expériences peuvent se chevaucher. Douleur, modification de l’audition ou autres symptômes de l’oreille peuvent justifier une évaluation médicale ou audiologique, sans supposer une cause psychologique. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Source · my.clevelandclinic.org](https://my.clevelandclinic.org/health/diseases/24460-misophonia)"
+      },
+      {
+        "type": "subheading",
+        "text": "Une définition commune n’est pas un test universel"
+      },
+      {
+        "type": "paragraph",
+        "text": "En 2022, un groupe multidisciplinaire a publié une définition consensuelle selon une méthode Delphi structurée. Elle rapproche des chercheurs utilisant des concepts et mesures différents. Cet accord ne prouve ni cause unique, ni test biologique validé, ni seuil diagnostique uniforme. Des questionnaires ou échantillons différents ne fournissent donc pas automatiquement une prévalence mondiale établie. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/)"
+      },
+      {
+        "type": "heading",
+        "text": "Neurosciences émergentes : saillance et activation corporelle"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une étude de 2017 associant imagerie et mesures physiologiques a rapporté une réponse accrue de l’insula antérieure aux déclencheurs, région liée à la saillance et à la perception corporelle. Connectivité et réponses autonomes différaient également. Ces résultats orientent l’étude de l’importance attribuée à certains sons, plutôt que d’un simple signal entendu plus fort. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/28162895/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une étude de 2021 a souligné la connectivité avec des régions motrices orofaciales, proposant un rôle de la représentation des mouvements d’autrui. Cette hypothèse motrice ne résume pas tous les déclencheurs. D’autres modèles considèrent apprentissage, attention, émotions et contexte. L’IRM fonctionnelle mesure indirectement l’oxygénation ; corrélations et petits échantillons ne prouvent ni test diagnostique ni mécanisme causal unique. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/34021042/)"
+      },
+      {
+        "type": "heading",
+        "text": "Génétique, développement et troubles associés"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le début est souvent rapporté dans l’enfance ou l’adolescence, avec des trajectoires variables. Agrégation familiale, particularités sensorielles et apprentissage sont étudiés, sans prédiction individuelle fiable. Anxiété, TOC, TDAH ou autres difficultés peuvent coexister, mais la misophonie ne se réduit pas automatiquement à l’un de ces troubles. Un symptôme commun ne prouve pas un diagnostic commun. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Source · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’évaluation examine déclencheurs, réactions émotionnelles et physiques, évitement, retentissement et autres explications. Un bilan auditif peut être utile, mais une audition normale n’invalide pas l’expérience. Un extrait sonore en ligne ou un repas désagréable ne suffit pas à s’autodiagnostiquer. Le but est de comprendre les besoins, pas de provoquer la détresse pour tester l’endurance. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35368272/) [Source · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "Traitements : des pistes sans garanties"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un essai randomisé auprès de 54 adultes a comparé une TCC de groupe structurée à une liste d’attente. Les symptômes diminuaient, avec un bénéfice rapporté au suivi. Cette comparaison ne distingue pas tous les effets spécifiques de ceux de l’attention et des attentes. Une étude spécialisée ne valide pas toute TCC pour chacun ; l’intervention dépassait la simple répétition des sons détestés. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33336858/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les synthèses décrivent des données limitées et hétérogènes, dont des cas cliniques et de petites études. Des soins individualisés peuvent travailler activation, attention, stratégies et troubles associés. Traiter anxiété ou TOC peut aider sans prouver une guérison de la réaction sonore. Les choix médicamenteux nécessitent une évaluation ; une piste émergente n’est pas un remède universel démontré. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC10276561/) [Source · my.clevelandclinic.org](https://my.clevelandclinic.org/health/diseases/24460-misophonia)"
+      },
+      {
+        "type": "heading",
+        "text": "Soutenir la participation au quotidien"
+      },
+      {
+        "type": "paragraph",
+        "text": "Des aménagements discutés avec la personne et un professionnel peuvent concerner places, pauses prévisibles ou fond sonore adapté. L’objectif est de participer avec moins de détresse, sans punition ni exposition imposée. Nos articles sur le [TOC](/articles/ocd-obsessions-compulsions-brain-treatment/) et le [TDAH](/articles/adhd-adults-attention-executive-function-hyperfocus/) éclairent des notions liées sans confondre les troubles. L’écoute reste essentielle malgré les incertitudes scientifiques. [Source · psychiatry.duke.edu](https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia) [Source · my.clevelandclinic.org](https://my.clevelandclinic.org/health/diseases/24460-misophonia)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35368272/"
+      },
+      {
+        "label": "Source · psychiatry.duke.edu",
+        "url": "https://psychiatry.duke.edu/duke-center-misophonia-and-emotion-regulation/what-misophonia"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28162895/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34021042/"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33336858/"
+      },
+      {
+        "label": "Source · pmc.ncbi.nlm.nih.gov",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10276561/"
+      },
+      {
+        "label": "Source · my.clevelandclinic.org",
+        "url": "https://my.clevelandclinic.org/health/diseases/24460-misophonia"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Est-ce simplement ne pas aimer le bruit ?",
+        "answer": "Non. Certaines réactions sont inhabituellement intenses et entraînent une détresse ou gêne importante."
+      },
+      {
+        "question": "Le son doit-il être fort ?",
+        "answer": "Non. Motif, sens et contexte comptent souvent davantage que l’intensité."
+      },
+      {
+        "question": "Est-ce la même chose que l’hyperacousie ?",
+        "answer": "Non. Elles concernent des aspects différents de la tolérance sonore, malgré des chevauchements possibles."
+      },
+      {
+        "question": "L’IRM peut-elle diagnostiquer la misophonie ?",
+        "answer": "Non. Les résultats concernent des groupes, sans scanner diagnostique individuel validé."
+      },
+      {
+        "question": "Existe-t-il un traitement garanti ?",
+        "answer": "Les études présentées n’établissent aucun remède universel. Certaines psychothérapies sont prometteuses, avec des données encore limitées."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/modern-architecture-world-most-breathtaking-buildings/",
     "path": "/ar/articles/modern-architecture-world-most-breathtaking-buildings/",
     "kind": "article",
@@ -415738,6 +417460,588 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/narcissism-traits-personality-disorder-psychology/",
+    "path": "/ar/articles/narcissism-traits-personality-disorder-psychology/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "النرجسية: علم النفس وراء الحاجة المفرطة إلى الإعجاب",
+    "seoTitle": "النرجسية: السمات واضطراب الشخصية والحاجة للإعجاب",
+    "seoTitleAbsolute": true,
+    "description": "الفرق بين السمات النرجسية واضطراب الشخصية، مع علم تقدير الذات والتعاطف والنمو والتشخيص وأدلة العلاج النفسي وحدودها.",
+    "excerpt": "الفرق بين السمات النرجسية واضطراب الشخصية، مع علم تقدير الذات والتعاطف والنمو والتشخيص وأدلة العلاج النفسي وحدودها.",
+    "headlineHighlights": {
+      "red": "النرجسية",
+      "gold": "الإعجاب"
+    },
+    "keywords": [
+      "النرجسية",
+      "الإعجاب"
+    ],
+    "searchIntent": "الفرق بين السمات النرجسية واضطراب الشخصية، مع علم تقدير الذات والتعاطف والنمو والتشخيص وأدلة العلاج النفسي وحدودها.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/narcissism-traits-personality-disorder-psychology.jpg",
+      "alt": "رسم تحريري تصوري لرجل ينظر إلى انعكاسه في مرآة",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "الرغبة في التقدير جزء من الحياة الاجتماعية. وتصف النرجسية سمات تتعلق بتعظيم الذات والاستحقاق وطلب الإعجاب، لكنها لا تعادل اضطراب الشخصية النرجسية. فالاضطراب السريري نمط مستمر وواسع يضعف أداء الشخص في علاقته بذاته وبالآخرين. ولا يثبت التشخيص مظهر واثق أو صورة ذاتية أو موقف واحد يفتقر إلى الحساسية. [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662)"
+      },
+      {
+        "type": "heading",
+        "text": "السمات والثقة واضطراب الشخصية"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تجتمع الثقة الصحية مع تقييم واقعي للذات وقبول الحدود والاهتمام بالآخرين. وتصبح السمات مهمة سريريا عندما يعتمد تنظيم تقدير الذات والعلاقات مرارا على التفوق أو المعاملة الخاصة أو القبول الخارجي. وليس الاضطراب مجرد تقدير مرتفع للذات، فقد تتعايش الثقة الظاهرة مع الخجل والهشاشة والحساسية الشديدة للنقد أو الرفض المتصور. [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_733]]",
+        "caption": "تمييز السمات من الاضطراب السريري",
+        "headings": [
+          "المفهوم",
+          "التفسير"
+        ],
+        "rows": [
+          [
+            "طلب التقدير",
+            "تجربة بشرية شائعة وليست تشخيصا"
+          ],
+          [
+            "السمات النرجسية",
+            "أبعاد تختلف بين الأشخاص والسياقات"
+          ],
+          [
+            "اضطراب الشخصية",
+            "خلل مستمر وواسع يحتاج تقييما سريريا"
+          ],
+          [
+            "التعاظم والهشاشة",
+            "قد يتعايشان وليسا تشخيصين منفصلين عموما"
+          ],
+          [
+            "أدلة العلاج",
+            "العلاج النفسي محوري والأبحاث المضبوطة محدودة"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تشمل الصعوبات المبالغة في الأهمية الذاتية وتوقع اعتراف خاص والحاجة إلى الإعجاب والاستحقاق وصعوبة مراعاة احتياجات الآخرين. وقد يتأثر العمل والتقارب والتعاون. وليست هذه الأوصاف قائمة لوصم شريك أو زميل أو شخصية عامة، فالتشخيص يحتاج سياقا ومدة وتأثيرا وتقييما مهنيا لا مجرد نفور المراقب. [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662)"
+      },
+      {
+        "type": "heading",
+        "text": "قد يتعايش التعاظم والهشاشة"
+      },
+      {
+        "type": "paragraph",
+        "text": "يصف الباحثون بعدين متعاظما وهشا. وقد يشمل الأول تأكيد الذات والسعي للمكانة وإظهار التفوق، والثاني الخجل وانعدام الأمان والانسحاب والحساسية للتقييم. وقد يتداخلان أو يتقلبان داخل الشخص نفسه. وهما وصفان بحثيان وسريريان مفيدان، لا تشخيصان رسميان منفصلان بصورة عامة، ولا تثبت الهشاشة وحدها مرضا نرجسيا. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "subheading",
+        "text": "التعاطف ليس مفتاح تشغيل وإيقاف"
+      },
+      {
+        "type": "paragraph",
+        "text": "يشمل التعاطف إدراك منظور الآخر والاستجابة الوجدانية لتجربته. وقد تضعف هذه القدرات أو لا تستدعى بثبات في الاضطراب، خاصة عندما يشعر الشخص بتهديد تقديره لذاته. وتهم القدرة والدافعية والسياق معا. ووصف جميع المشخصين بانعدام كل شعور أو العجز الدائم عن التغير يتجاوز الأدلة ويعزز الوصم. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "heading",
+        "text": "الجينات والنمو وأبحاث الدماغ"
+      },
+      {
+        "type": "paragraph",
+        "text": "الأسباب غير مفهومة بالكامل. وقد يتفاعل المزاج والاستعداد الموروث والخبرات النمائية والتعلم الاجتماعي. ولا تثبت دراسات التربية والطفولة مسارا واحدا أو تبرر لوم جميع الأسر. كما لا تنقل نتائج السمات النرجسية تلقائيا إلى اضطراب مشخص، لأن الدراسات قد تقيس مفاهيم مختلفة في مجموعات مختلفة. [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/) [المصدر · www.merckmanuals.com](https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تستكشف أبحاث الأعصاب الإحالة إلى الذات والتقييم الاجتماعي وتنظيم الانفعال والتعاطف. وهي أدبيات ناشئة ومتنوعة منهجيا، كثيرا ما تعتمد على عينات صغيرة أو استبيانات سمات. ولا يشكل الفرق الجماعي في النشاط بصمة تشخيصية. ولا يوجد تصوير دماغي معتمد لتشخيص الاضطراب، ولا تثبته صورة شخصية، كما لا يعد نقص ناقل عصبي واحد تفسيرا مثبتا له. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "heading",
+        "text": "التقييم السريري ينظر إلى النمط كاملا"
+      },
+      {
+        "type": "paragraph",
+        "text": "يفحص المختص تطور النمط وثباته عبر المواقف وتأثيره في الهوية والأهداف والتعاطف والتقارب. ويمكن للمقابلات المنظمة أن تدعم ذلك. وتراعى الثقافة وأنماط الشخصية الأخرى والاكتئاب واستخدام المواد ونوبات المزاج. ولا يثبت التعاظم أثناء [الهوس ثنائي القطب](/articles/bipolar-disorder-mood-episodes-science/) تلقائيا اضطراب شخصية طويل الأمد. [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/) [المصدر · www.merckmanuals.com](https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd)"
+      },
+      {
+        "type": "paragraph",
+        "text": "التمييز بين السمة والاضطراب أوسع من عد سلوكيات مألوفة. فقد يتصرف شخص بأنانية دون هذا التشخيص، ولا يلزم أن يتصرف المشخص بالطريقة نفسها في كل علاقة. ويمكن للسلوك المؤذي أن يوجد مع تشخيص نفسي أو بدونه. وفهم الحالة لا يبرر الأذى ولا يستلزم إنكار إنسانية الشخص المعني. [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "heading",
+        "text": "العلاج: أهداف واقعية وحدود واضحة للأدلة"
+      },
+      {
+        "type": "paragraph",
+        "text": "العلاج النفسي هو المدخل الرئيسي. وقد يعمل على استقرار تقدير الذات والتعرف إلى الانفعالات وتحمل النقد وفهم الآخرين وتحسين العلاقات. ويهم إطار واضح وأهداف مشتركة وتحالف علاجي قابل للعمل. وقد يحتاج الاكتئاب أو القلق أو استخدام المواد المصاحب إلى رعاية إضافية. وتستهدف الأدوية حالات مرتبطة، وليست شفاء نوعيا مثبتا لاضطراب الشخصية نفسه. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/) [المصدر · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/diagnosis-treatment/drc-20366690)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وصفت سلسلة حالات عام 2024 ثمانية مرضى اختيروا لأنهم تحسنوا خلال علاج نفسي استمر من سنتين ونصف إلى خمس سنوات. وتبين إمكانية تغير مهم، لكن العينة المنتقاة بأثر رجعي لا تقدر معدل تعاف عاما ولا تثبت تفوق علاج. وتظل الأبحاث المضبوطة محدودة، فلا تعكس الأدلة بصدق وعود الشفاء السريع أو الجزم باستحالة التغير. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/38949659/)"
+      },
+      {
+        "type": "heading",
+        "text": "نقاش عام أكثر فائدة"
+      },
+      {
+        "type": "paragraph",
+        "text": "يستعمل وصف نرجسي كثيرا كإهانة، ما يطمس المعنى العلمي وقد يثني عن العلاج. والأفيد وصف السلوك المحدد وتأثيره والدعم المطلوب وترك التشخيص لتقييم مؤهل. ويميز مقال [الوسواس القهري](/articles/ocd-obsessions-compulsions-brain-treatment/) أيضا بين اللغة اليومية والمصطلح السريري. وتحمي الدقة المحترمة من يواجهون الصعوبة ومن يتأثرون بسلوكهم معا. [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+      },
+      {
+        "label": "المصدر · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37200887/"
+      },
+      {
+        "label": "المصدر · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/diagnosis-treatment/drc-20366690"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38949659/"
+      },
+      {
+        "label": "المصدر · www.merckmanuals.com",
+        "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل الثقة هي اضطراب الشخصية النرجسية؟",
+        "answer": "لا. قد تكون الثقة واقعية ومرنة، بينما يحتاج الاضطراب نمطا مستمرا يسبب خللا."
+      },
+      {
+        "question": "هل تثبت السمات النرجسية وجود الاضطراب؟",
+        "answer": "لا. يعتمد التشخيص على النمط الكامل وتأثيره."
+      },
+      {
+        "question": "هل يجتمع التعاظم والهشاشة؟",
+        "answer": "نعم. تصف الأبحاث بعدين متداخلين قد يتقلبان لدى الشخص نفسه."
+      },
+      {
+        "question": "هل تكشف الصورة التشخيص؟",
+        "answer": "لا. لا يشخص المظهر أو النظر إلى المرآة أو سلوك واحد اضطراب شخصية."
+      },
+      {
+        "question": "هل يمكن أن يتحسن المصابون؟",
+        "answer": "يمكن التغير بالعلاج النفسي، لكن الأدلة المضبوطة محدودة ولا تضمن النتائج."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/narcissism-traits-personality-disorder-psychology/",
+    "path": "/es/articles/narcissism-traits-personality-disorder-psychology/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "Narcisismo: la psicología de una necesidad excesiva de admiración",
+    "seoTitle": "Narcisismo: rasgos, admiración y trastorno de personalidad",
+    "seoTitleAbsolute": true,
+    "description": "Diferencias entre rasgos y trastorno narcisista, con evidencia sobre autoestima, empatía, desarrollo, diagnóstico y psicoterapia.",
+    "excerpt": "Diferencias entre rasgos y trastorno narcisista, con evidencia sobre autoestima, empatía, desarrollo, diagnóstico y psicoterapia.",
+    "headlineHighlights": {
+      "red": "Narcisismo",
+      "gold": "admiración"
+    },
+    "keywords": [
+      "Narcisismo",
+      "admiración"
+    ],
+    "searchIntent": "Diferencias entre rasgos y trastorno narcisista, con evidencia sobre autoestima, empatía, desarrollo, diagnóstico y psicoterapia.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/narcissism-traits-personality-disorder-psychology.jpg",
+      "alt": "Ilustración editorial conceptual de un hombre mirando su reflejo en un espejo",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Desear reconocimiento forma parte de la vida social. El narcisismo describe rasgos de importancia personal, derecho especial y búsqueda de admiración, pero no equivale al trastorno de personalidad narcisista. El trastorno implica un patrón persistente y generalizado que afecta al funcionamiento personal e interpersonal. Una apariencia segura, una selfie o un intercambio insensible no establecen el diagnóstico. [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662)"
+      },
+      {
+        "type": "heading",
+        "text": "Rasgos, confianza y trastorno de personalidad"
+      },
+      {
+        "type": "paragraph",
+        "text": "La confianza saludable puede coexistir con autoevaluación realista, aceptación de límites y consideración hacia otros. Los rasgos adquieren relevancia clínica cuando autoestima y relaciones dependen repetidamente de superioridad, trato especial o aprobación externa. El trastorno no es simplemente autoestima alta: seguridad aparente, vergüenza y sensibilidad al rechazo pueden coexistir. [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_733]]",
+        "caption": "Distinguir rasgos y trastorno clínico",
+        "headings": [
+          "Concepto",
+          "Interpretación"
+        ],
+        "rows": [
+          [
+            "Buscar reconocimiento",
+            "Experiencia humana común, no diagnóstico"
+          ],
+          [
+            "Rasgos narcisistas",
+            "Dimensiones variables según persona y contexto"
+          ],
+          [
+            "Trastorno de personalidad",
+            "Disfunción persistente generalizada que requiere evaluación"
+          ],
+          [
+            "Grandiosidad y vulnerabilidad",
+            "Pueden coexistir; no son dos diagnósticos universales separados"
+          ],
+          [
+            "Evidencia terapéutica",
+            "La psicoterapia es central; investigación controlada limitada"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Pueden aparecer importancia personal exagerada, expectativas de reconocimiento especial, necesidad de admiración, derecho preferente y dificultades para considerar necesidades ajenas. Trabajo, intimidad y cooperación pueden verse afectados. No es una lista para etiquetar a una pareja, colega o figura pública: hacen falta contexto, duración, deterioro y evaluación profesional. [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662)"
+      },
+      {
+        "type": "heading",
+        "text": "Grandiosidad y vulnerabilidad pueden coexistir"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se describen dimensiones grandiosa y vulnerable. La primera puede incluir asertividad, búsqueda de estatus y superioridad abierta; la segunda, vergüenza, inseguridad y retraimiento. Pueden solaparse o fluctuar en una persona. Son descripciones útiles, no dos diagnósticos oficiales universalmente separados, y la vulnerabilidad sola no demuestra patología narcisista. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "subheading",
+        "text": "La empatía no es un interruptor"
+      },
+      {
+        "type": "paragraph",
+        "text": "La empatía incluye comprender la perspectiva ajena y responder emocionalmente a su experiencia. Estas capacidades pueden estar afectadas o activarse de manera irregular, especialmente ante amenazas a la autoestima. Importan capacidad, motivación y contexto. Afirmar ausencia total de sentimientos o imposibilidad permanente de cambio excede la evidencia y estigmatiza. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "heading",
+        "text": "Genes, desarrollo e investigación cerebral"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las causas no se comprenden por completo. Pueden interactuar temperamento, herencia, desarrollo y aprendizaje social. Los estudios sobre crianza e infancia no establecen una vía única ni justifican culpar a todas las familias. Los resultados sobre rasgos tampoco se trasladan automáticamente al trastorno diagnosticado: pueden medir conceptos distintos en otras poblaciones. [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/) [Fuente · www.merckmanuals.com](https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La neurociencia explora autorreferencia, evaluación social, regulación emocional y empatía. Es una literatura emergente y variada, a menudo con muestras pequeñas o cuestionarios de rasgos. Una diferencia grupal de actividad no es una firma diagnóstica. No existe una imagen clínica validada que diagnostique narcisismo, ni una deficiencia única de neurotransmisor que explique el trastorno. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "heading",
+        "text": "La evaluación considera el patrón completo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se examinan desarrollo, consistencia entre situaciones e impacto en identidad, metas, empatía e intimidad. Las entrevistas estructuradas pueden ayudar. También se consideran cultura, otros patrones de personalidad, depresión, sustancias y episodios del ánimo. La grandiosidad durante [manía bipolar](/articles/bipolar-disorder-mood-episodes-science/) no demuestra automáticamente un trastorno de personalidad persistente. [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/) [Fuente · www.merckmanuals.com](https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Distinguir rasgo y trastorno exige más que contar conductas familiares. Se puede actuar egoístamente sin ese diagnóstico, y una persona diagnosticada no se comporta igual en todas sus relaciones. Puede haber conductas dañinas con o sin diagnóstico psiquiátrico. Comprender no excusa el daño ni exige negar la humanidad de nadie. [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "heading",
+        "text": "Tratamiento: metas realistas y límites de la evidencia"
+      },
+      {
+        "type": "paragraph",
+        "text": "La psicoterapia es el enfoque principal. Puede trabajar autoestima más estable, reconocimiento emocional, tolerancia a críticas y relaciones. Importan marco claro, metas compartidas y alianza terapéutica. Depresión, ansiedad o consumo de sustancias pueden requerir atención adicional. Los medicamentos pueden tratar condiciones asociadas, pero no son una cura específica establecida del trastorno. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/) [Fuente · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/diagnosis-treatment/drc-20366690)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una serie de casos de 2024 describió ocho pacientes seleccionados por haber mejorado con psicoterapia durante dos años y medio a cinco años. Muestra que el cambio es posible, pero la selección retrospectiva no permite estimar recuperación general ni superioridad terapéutica. La investigación controlada sigue limitada. No justifica prometer curas rápidas ni declarar imposible el cambio. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/38949659/)"
+      },
+      {
+        "type": "heading",
+        "text": "Una conversación pública más útil"
+      },
+      {
+        "type": "paragraph",
+        "text": "Usar narcisista como insulto difumina su significado científico y puede desalentar la atención. Es más útil describir conductas, impacto y apoyos, dejando el diagnóstico a una evaluación cualificada. Nuestro artículo sobre [TOC](/articles/ocd-obsessions-compulsions-brain-treatment/) también distingue lenguaje cotidiano y clínico. La precisión respeta tanto a quienes tienen dificultades como a quienes reciben su impacto. [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+      },
+      {
+        "label": "Fuente · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37200887/"
+      },
+      {
+        "label": "Fuente · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/diagnosis-treatment/drc-20366690"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38949659/"
+      },
+      {
+        "label": "Fuente · www.merckmanuals.com",
+        "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿La confianza equivale al trastorno narcisista?",
+        "answer": "No. Puede ser realista y flexible; el trastorno requiere un patrón persistente que afecta al funcionamiento."
+      },
+      {
+        "question": "¿Los rasgos narcisistas demuestran un trastorno?",
+        "answer": "No. El diagnóstico depende del patrón completo y su impacto."
+      },
+      {
+        "question": "¿Pueden coexistir grandiosidad y vulnerabilidad?",
+        "answer": "Sí. Son dimensiones que pueden solaparse y fluctuar en la misma persona."
+      },
+      {
+        "question": "¿Una fotografía permite diagnosticar?",
+        "answer": "No. Apariencia, espejo o una conducta aislada no establecen un trastorno de personalidad."
+      },
+      {
+        "question": "¿Es posible mejorar?",
+        "answer": "Puede haber cambio con psicoterapia, pero la evidencia controlada es limitada y no garantiza resultados."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/narcissism-traits-personality-disorder-psychology/",
+    "path": "/fr/articles/narcissism-traits-personality-disorder-psychology/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "Narcissisme : comprendre le besoin excessif d’admiration",
+    "seoTitle": "Narcissisme : traits, admiration et trouble de personnalité",
+    "seoTitleAbsolute": true,
+    "description": "Distinguer traits narcissiques et trouble de personnalité : estime de soi, empathie, développement, diagnostic et limites des preuves thérapeutiques.",
+    "excerpt": "Distinguer traits narcissiques et trouble de personnalité : estime de soi, empathie, développement, diagnostic et limites des preuves thérapeutiques.",
+    "headlineHighlights": {
+      "red": "Narcissisme",
+      "gold": "admiration"
+    },
+    "keywords": [
+      "Narcissisme",
+      "admiration"
+    ],
+    "searchIntent": "Distinguer traits narcissiques et trouble de personnalité : estime de soi, empathie, développement, diagnostic et limites des preuves thérapeutiques.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/narcissism-traits-personality-disorder-psychology.jpg",
+      "alt": "Illustration éditoriale conceptuelle d’un homme regardant son reflet dans un miroir",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Souhaiter être reconnu fait partie de la vie sociale. Le narcissisme décrit des traits d’importance personnelle, de sentiment de privilège et de recherche d’admiration, distincts du trouble de la personnalité narcissique. Le trouble implique un fonctionnement durable et envahissant qui altère la relation à soi et aux autres. Une apparence assurée, un selfie ou un échange maladroit ne suffit pas au diagnostic. [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662)"
+      },
+      {
+        "type": "heading",
+        "text": "Traits, confiance et trouble de la personnalité"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une confiance solide peut s’accompagner d’une appréciation réaliste de soi, de limites acceptées et d’attention à autrui. Les traits deviennent cliniquement importants lorsque l’estime de soi et les relations dépendent constamment de supériorité ou d’approbation. Le trouble n’est pas une simple estime de soi élevée : assurance apparente, honte et sensibilité à la critique peuvent coexister. [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_733]]",
+        "caption": "Distinguer traits et trouble clinique",
+        "headings": [
+          "Notion",
+          "Interprétation"
+        ],
+        "rows": [
+          [
+            "Recherche de reconnaissance",
+            "Expérience humaine courante, sans valeur diagnostique"
+          ],
+          [
+            "Traits narcissiques",
+            "Dimensions variables selon les personnes et contextes"
+          ],
+          [
+            "Trouble de personnalité",
+            "Dysfonctionnement durable nécessitant une évaluation"
+          ],
+          [
+            "Grandeur et vulnérabilité",
+            "Peuvent coexister, sans deux diagnostics universels distincts"
+          ],
+          [
+            "Preuves thérapeutiques",
+            "Psychothérapie centrale, recherche contrôlée encore limitée"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Les difficultés possibles comprennent une importance personnelle exagérée, l’attente de reconnaissance spéciale, le besoin d’admiration et une moindre prise en compte d’autrui. Travail, intimité et coopération peuvent en souffrir. Ce ne sont pas des critères à appliquer soi-même à un proche ou une personnalité publique : contexte, durée, retentissement et évaluation professionnelle sont nécessaires. [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662)"
+      },
+      {
+        "type": "heading",
+        "text": "Grandeur et vulnérabilité peuvent coexister"
+      },
+      {
+        "type": "paragraph",
+        "text": "La recherche décrit des dimensions grandiose et vulnérable. La première peut associer affirmation de soi, quête de statut et supériorité affichée ; la seconde, honte, insécurité et retrait. Elles peuvent se mêler ou fluctuer chez une même personne. Ce sont des descriptions utiles, pas deux diagnostics officiels universellement distincts. La vulnérabilité seule ne prouve pas une pathologie narcissique. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "subheading",
+        "text": "L’empathie n’est pas un interrupteur"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’empathie comprend la compréhension du point de vue d’autrui et la réponse émotionnelle à son expérience. Ces capacités peuvent être altérées ou mobilisées de façon variable, notamment lorsque l’estime de soi est menacée. Capacité, motivation et contexte comptent. Affirmer une absence totale de sentiments ou une impossibilité définitive de changer dépasse les données et stigmatise. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "heading",
+        "text": "Gènes, développement et recherche cérébrale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les causes restent incomplètement comprises. Tempérament, influences héréditaires, développement et apprentissage social peuvent interagir. Les recherches sur l’éducation et l’enfance ne démontrent pas une voie unique ni une responsabilité de toutes les familles. Les études de traits ne s’appliquent pas automatiquement au trouble diagnostiqué : elles peuvent mesurer des réalités différentes dans d’autres populations. [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/) [Source · www.merckmanuals.com](https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les neurosciences explorent référence à soi, évaluation sociale, régulation émotionnelle et empathie. Cette littérature émergente et variée repose souvent sur de petits échantillons ou des questionnaires de traits. Une différence moyenne d’activité n’est pas une signature diagnostique. Aucun scanner clinique validé ne diagnostique le narcissisme, et aucune carence unique en neurotransmetteur n’explique le trouble. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "heading",
+        "text": "L’évaluation considère le fonctionnement global"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le clinicien étudie développement, stabilité selon les situations et effets sur identité, objectifs, empathie et intimité. Des entretiens structurés peuvent aider. Culture, autres profils de personnalité, dépression, substances et épisodes thymiques doivent être considérés. La grandeur observée pendant une [manie bipolaire](/articles/bipolar-disorder-mood-episodes-science/) ne prouve pas automatiquement un trouble durable de la personnalité. [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/) [Source · www.merckmanuals.com](https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Distinguer trait et trouble demande davantage qu’un comptage de comportements familiers. On peut agir égoïstement sans ce diagnostic, et une personne diagnostiquée ne se comporte pas nécessairement pareil dans toutes ses relations. Des conduites nuisibles existent avec ou sans trouble psychiatrique. Comprendre n’excuse pas le préjudice et n’impose pas de nier l’humanité de la personne. [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      },
+      {
+        "type": "heading",
+        "text": "Traitement : objectifs réalistes et limites des preuves"
+      },
+      {
+        "type": "paragraph",
+        "text": "La psychothérapie est l’approche principale. Elle peut travailler stabilité de l’estime de soi, reconnaissance des émotions, tolérance à la critique et relations. Cadre clair, objectifs partagés et alliance thérapeutique comptent. Dépression, anxiété ou usage de substances peuvent nécessiter d’autres soins. Les médicaments ciblent parfois ces troubles associés, sans constituer une guérison spécifique établie du trouble narcissique. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/) [Source · www.mayoclinic.org](https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/diagnosis-treatment/drc-20366690)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une série de cas de 2024 décrit huit patients sélectionnés parce qu’ils s’étaient améliorés pendant une psychothérapie de deux ans et demi à cinq ans. Elle montre qu’un changement est possible, mais sa sélection rétrospective ne permet ni taux général de rétablissement ni comparaison des thérapies. Les essais contrôlés restent limités. Guérison rapide garantie et impossibilité de changer sont donc deux conclusions injustifiées. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/38949659/)"
+      },
+      {
+        "type": "heading",
+        "text": "Une conversation publique plus utile"
+      },
+      {
+        "type": "paragraph",
+        "text": "Utilisé comme insulte, le mot narcissique brouille le sens scientifique et peut décourager les soins. Décrire les actes, leurs conséquences et les besoins est plus utile que diagnostiquer à distance. Notre article sur le [TOC](/articles/ocd-obsessions-compulsions-brain-treatment/) distingue également langage courant et clinique. La précision respecte les personnes en difficulté et celles affectées par leurs comportements. [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37200887/)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+      },
+      {
+        "label": "Source · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/symptoms-causes/syc-20366662"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37200887/"
+      },
+      {
+        "label": "Source · www.mayoclinic.org",
+        "url": "https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/diagnosis-treatment/drc-20366690"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38949659/"
+      },
+      {
+        "label": "Source · www.merckmanuals.com",
+        "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd"
+      }
+    ],
+    "faq": [
+      {
+        "question": "La confiance en soi est-elle un trouble narcissique ?",
+        "answer": "Non. Elle peut être réaliste et souple ; un trouble suppose un fonctionnement durablement altéré."
+      },
+      {
+        "question": "Des traits narcissiques prouvent-ils un trouble ?",
+        "answer": "Non. Le diagnostic dépend de l’ensemble du fonctionnement et de son retentissement."
+      },
+      {
+        "question": "Grandeur et vulnérabilité peuvent-elles coexister ?",
+        "answer": "Oui. Ces dimensions peuvent se chevaucher et fluctuer chez la même personne."
+      },
+      {
+        "question": "Une photo permet-elle un diagnostic ?",
+        "answer": "Non. Apparence, miroir ou acte isolé ne permettent pas de diagnostiquer un trouble de personnalité."
+      },
+      {
+        "question": "Une amélioration est-elle possible ?",
+        "answer": "Oui en psychothérapie, mais les preuves contrôlées restent limitées et aucun résultat n’est garanti."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/nasa-moon-5g-wifi6-lunar-communications/",
     "path": "/ar/articles/nasa-moon-5g-wifi6-lunar-communications/",
     "kind": "article",
@@ -435659,6 +437963,576 @@
       }
     ],
     "faq": []
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/ocd-obsessions-compulsions-brain-treatment/",
+    "path": "/ar/articles/ocd-obsessions-compulsions-brain-treatment/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "الوسواس القهري: فهم حلقة الوساوس والأفعال القهرية",
+    "seoTitle": "الوسواس القهري: الوساوس والأفعال القهرية والعلاج",
+    "seoTitleAbsolute": true,
+    "description": "بعيدا عن اختزاله في النظافة، شرح للأفكار الاقتحامية والطقوس الذهنية وآليات الدماغ والتشخيص والعلاج بالتعرض ومنع الاستجابة.",
+    "excerpt": "بعيدا عن اختزاله في النظافة، شرح للأفكار الاقتحامية والطقوس الذهنية وآليات الدماغ والتشخيص والعلاج بالتعرض ومنع الاستجابة.",
+    "headlineHighlights": {
+      "red": "الوسواس القهري",
+      "gold": "الأفعال القهرية"
+    },
+    "keywords": [
+      "الوسواس القهري",
+      "الأفعال القهرية"
+    ],
+    "searchIntent": "بعيدا عن اختزاله في النظافة، شرح للأفكار الاقتحامية والطقوس الذهنية وآليات الدماغ والتشخيص والعلاج بالتعرض ومنع الاستجابة.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/ocd-obsessions-compulsions-brain-treatment.jpg",
+      "alt": "رسم تصوري للضيق أثناء غسل اليدين المتكرر أمام مرآة",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "يتضمن اضطراب الوسواس القهري أفكارا اقتحامية غير مرغوبة و/أو أفعالا قهرية متكررة تستغرق وقتا أو تسبب ضيقا أو تعطيلا مهما. وهو ليس مجرد تفضيل غرفة مرتبة. فقد يدرك الشخص أن النتيجة المخيفة غير مرجحة، لكنه يشعر بأنه مضطر للتحقق أو التكرار أو التجنب أو طلب اليقين. ويمكن للعلاج الفعال أن يقطع هذه الحلقة ويحسن الحياة اليومية. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "الفرق بين الوساوس والأفعال القهرية"
+      },
+      {
+        "type": "paragraph",
+        "text": "الوساوس أفكار أو اندفاعات أو صور تتكرر ويختبرها الشخص بوصفها دخيلة وغير مرغوبة. وقد تتعلق بالتلوث أو المسؤولية عن الأذى أو الشك أو التناظر أو الدين أو مضامين جنسية. وكثيرا ما ينشأ الضيق من المعنى الذي يخشى الشخص أن تحمله الفكرة. والفكرة الاقتحامية غير المرغوبة ليست رغبة أو نية أو حكما على شخصية صاحبها. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_731]]",
+        "caption": "تمييزات أساسية في الوسواس القهري",
+        "headings": [
+          "المفهوم",
+          "المعنى"
+        ],
+        "rows": [
+          [
+            "الوسواس",
+            "فكرة أو اندفاع أو صورة دخيلة وغير مرغوبة"
+          ],
+          [
+            "الفعل القهري",
+            "سلوك أو فعل ذهني متكرر لتخفيف الضيق"
+          ],
+          [
+            "الراحة المؤقتة",
+            "قد تعزز الطقس دون حل عدم اليقين"
+          ],
+          [
+            "التعرض ومنع الاستجابة",
+            "مواجهة آمنة وتعاونية مع منع الطقوس المعتادة"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "الأفعال القهرية سلوكيات أو أفعال ذهنية تكرر لتخفيف الضيق أو منع حدث مخيف، غالبا وفق قواعد جامدة. ومن أمثلتها الظاهرة الغسل والتحقق، والأقل وضوحا العد ومراجعة حدث ذهنيا وتكرار عبارات وطلب الطمأنة باستمرار. وقد يمنح الفعل راحة مؤقتة دون حل الشك الأساسي، لذا قد يظل الاضطراب خفيا عن المحيطين. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا تستمر الحلقة؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يثير محفز شكا اقتحاميا يتبعه قلق أو اشمئزاز أو إحساس مزعج بأن شيئا غير مكتمل. ثم يخفف الطقس هذا الشعور مؤقتا، فتزداد احتمالية تكراره لاحقا لأن الراحة تلته. تساعد عملية التعزيز السلبي هذه في تفسير استمرار الحلقة، لكنها لا تعني أن الشخص يختار الاضطراب بوعي أو يستمتع بالتكرار. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+      },
+      {
+        "type": "subheading",
+        "text": "قد تصبح الطمأنة جزءا من الطقس"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يعمل السؤال المتكرر عن أمان باب أو المقبولية الأخلاقية لفكرة مثل التحقق المتكرر. وقد تنخرط الأسرة في الطقوس دون قصد وهي تحاول المساعدة. ويمكن للعلاج أن يشمل تعاونا مع الأقارب لتقديم الدعم دون تعزيز الأفعال القهرية، لا قطع التعاطف فجأة أو إجبار الشخص على موقف يفوق احتماله. [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي يفسره علم الأعصاب؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تشير الأبحاث إلى دوائر متفاعلة تصل القشرة والمخطط والمهاد، وتشارك في اختيار الفعل ومراقبة الخطأ والعادات والتحكم المعرفي. وتُدرس أنظمة منها السيروتونين والغلوتامات. وهذه نتائج معقدة على مستوى المجموعات، لا مفتاح معطل واحد. ولا تثبت فعالية مثبطات إعادة التقاط السيروتونين أن السبب نقص قابل للقياس في هذا الناقل. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يتجمع الوسواس القهري في الأسر، لكن الاستعداد الموروث ليس مصيرا محتوما. وتساهم تأثيرات جينية ونمائية متعددة، بينما قد يؤثر الضغط والخبرات البيئية في الأعراض. ولا يثبت الارتباط بالشدائد سببا عاما واحدا، كما أن لوم الشخص أو والديه ليس تفسيرا علميا. ولا تستبدل أبحاث التصوير والجينات التقييم السريري. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+      },
+      {
+        "type": "heading",
+        "text": "التشخيص يتجاوز قائمة الأعراض"
+      },
+      {
+        "type": "paragraph",
+        "text": "يفحص التقييم مضمون الأعراض ووظيفتها والوقت الذي تستغرقه والضيق والتجنب وتأثيرها في الحياة. وتراعي معايير شائعة أعراضا مستهلكة للوقت، توصف غالبا بأكثر من ساعة يوميا، أو ضيقا أو تعطيلا ذا أهمية سريرية. ولا يحتاج الشخص إلى تجاوز شرط ساعة من الإنترنت لطلب المساعدة. وتتفاوت درجة إدراكه لمبالغة الأعراض. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يختلف الوسواس القهري عن التفضيلات العادية والقلق المعمم واضطراب الشخصية الوسواسية القهرية الذي يتمحور حول نمط أوسع من الكمالية والتحكم. وقد تترافق الحالات، فلا يعطى تشخيص من سلوك منفرد. كما يتضمن [الرهاب](/articles/phobias-brain-fear-acrophobia-treatment/) أنماطا سريرية مختلفة، رغم اشتراك بعض عمليات التجنب وتعلم الخوف. [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+      },
+      {
+        "type": "heading",
+        "text": "العلاج المستند إلى الأدلة: تعلم استجابة مختلفة"
+      },
+      {
+        "type": "paragraph",
+        "text": "العلاج المعرفي السلوكي مع التعرض ومنع الاستجابة ركيزة علاجية. ويخطط المعالج والشخص لمواجهة محفزات مرتبطة بالوساوس في ظروف مناسبة وآمنة مع العمل على مقاومة الطقس المعتاد أو تغييره. والهدف تحمل عدم اليقين وتعلم استجابات جديدة، لا إثبات أن شيئا سيئا لن يقع أبدا. وهو علاج تعاوني وليس تعريضا قسريا لخطر حقيقي. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تعد مثبطات إعادة التقاط السيروتونين، ومنها الأدوية الانتقائية، خيارا مثبتا آخر. ويعتمد الاختيار والمراقبة والجمع مع العلاج النفسي على الشدة والتفضيلات والحالات المصاحبة والاستجابة. وقد يستغرق التحسن وقتا، ويناقش تغيير الدواء أو إيقافه مع الواصف. وللأعراض الشديدة المستمرة قد تنظر فرق مختصة في خيارات إضافية، منها تدخلات منتقاة لتنبيه الدماغ بعد موازنة الأدلة والمخاطر. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+      },
+      {
+        "type": "heading",
+        "text": "دعم دون وصم"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يخفي الأشخاص الأعراض خوفا من الحكم عليهم أو خجلا من أفكارهم. ويسهل التقييم المحترم الحديث عنها. ويمكن للنوم والدعم الاجتماعي والتعديلات اليومية أن تكمل الرعاية، لكن مطالبة الشخص بالاسترخاء أو وقف التفكير لا تعوض العلاج. وتوضح أبحاث [الميسوفونيا](/articles/misophonia-sound-triggers-brain-research/) أيضا أن تداخل الضيق لا يجعل الحالات المختلفة متطابقة. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over"
+      },
+      {
+        "label": "المصدر · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder"
+      },
+      {
+        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31371720/"
+      },
+      {
+        "label": "المصدر · www.nice.org.uk",
+        "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations"
+      },
+      {
+        "label": "المصدر · medlineplus.gov",
+        "url": "https://medlineplus.gov/obsessivecompulsivedisorder.html"
+      },
+      {
+        "label": "المصدر · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل الوسواس القهري مجرد اهتمام زائد بالترتيب؟",
+        "answer": "لا. قد يشمل موضوعات كثيرة وطقوسا ذهنية غير مرئية وأفكارا غير مرغوبة."
+      },
+      {
+        "question": "هل الفكرة الاقتحامية هي نية؟",
+        "answer": "لا. لا تعبر الفكرة غير المرغوبة وحدها عن رغبة أو خطة أو سمة شخصية."
+      },
+      {
+        "question": "هل يمكن أن تكون الأفعال القهرية ذهنية؟",
+        "answer": "نعم. قد يعمل العد والمراجعة وتكرار العبارات بوصفها أفعالا قهرية."
+      },
+      {
+        "question": "هل يلزم استغراق ساعة قبل طلب المساعدة؟",
+        "answer": "لا. يهم الضيق أو التعطيل أيضا، ويقيم المختص النمط كاملا."
+      },
+      {
+        "question": "ما التعرض ومنع الاستجابة؟",
+        "answer": "علاج تعاوني بمواجهات آمنة ومخططة للمحفزات مع تغيير الاستجابة الطقسية."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/ocd-obsessions-compulsions-brain-treatment/",
+    "path": "/es/articles/ocd-obsessions-compulsions-brain-treatment/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "TOC: dentro del ciclo de obsesiones y compulsiones",
+    "seoTitle": "TOC: obsesiones, compulsiones y tratamientos con evidencia",
+    "seoTitleAbsolute": true,
+    "description": "Más allá de la limpieza: pensamientos intrusivos, rituales mentales, circuitos cerebrales, diagnóstico y tratamiento del TOC.",
+    "excerpt": "Más allá de la limpieza: pensamientos intrusivos, rituales mentales, circuitos cerebrales, diagnóstico y tratamiento del TOC.",
+    "headlineHighlights": {
+      "red": "TOC",
+      "gold": "obsesiones"
+    },
+    "keywords": [
+      "TOC",
+      "obsesiones"
+    ],
+    "searchIntent": "Más allá de la limpieza: pensamientos intrusivos, rituales mentales, circuitos cerebrales, diagnóstico y tratamiento del TOC.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/ocd-obsessions-compulsions-brain-treatment.jpg",
+      "alt": "Ilustración conceptual de malestar durante un lavado repetido de manos ante un espejo",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El trastorno obsesivo-compulsivo, o TOC, implica obsesiones intrusivas y/o compulsiones repetitivas que consumen tiempo o causan malestar o deterioro importantes. No es simplemente preferir una habitación ordenada. Alguien puede reconocer que un peligro es improbable y aun así sentirse obligado a comprobar o repetir. El tratamiento puede interrumpir ese ciclo y mejorar la vida diaria. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Obsesiones y compulsiones son diferentes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las obsesiones son pensamientos, impulsos o imágenes recurrentes vividos como intrusivos y no deseados. Pueden referirse a contaminación, responsabilidad por daños, incertidumbre, simetría, religión o sexualidad. El malestar suele relacionarse con el significado temido. Un pensamiento intrusivo no deseado no equivale a un deseo, intención o definición del carácter. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_731]]",
+        "caption": "Distinciones clave en el TOC",
+        "headings": [
+          "Concepto",
+          "Significado"
+        ],
+        "rows": [
+          [
+            "Obsesión",
+            "Pensamiento, impulso o imagen intrusivos no deseados"
+          ],
+          [
+            "Compulsión",
+            "Conducta o acto mental repetido para reducir malestar"
+          ],
+          [
+            "Alivio temporal",
+            "Puede reforzar el ritual sin resolver incertidumbre"
+          ],
+          [
+            "EPR",
+            "Exposición segura colaborativa con prevención de rituales"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Las compulsiones son conductas o actos mentales repetidos para aliviar malestar o prevenir un acontecimiento temido, a menudo con reglas rígidas. Lavarse o comprobar son visibles; contar, revisar mentalmente, repetir frases o pedir tranquilidad pueden pasar inadvertidos. El alivio puede ser breve y no resolver la incertidumbre. Por eso el TOC puede permanecer oculto. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué se mantiene el ciclo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un desencadenante puede provocar duda intrusiva, ansiedad, asco o sensación de que algo está incompleto. El ritual alivia temporalmente. Ese alivio puede aumentar la probabilidad de repetirlo. Este refuerzo negativo explica parte de la persistencia, pero no significa que la persona elija conscientemente el trastorno o disfrute la repetición. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+      },
+      {
+        "type": "subheading",
+        "text": "La tranquilidad repetida puede integrarse en el ritual"
+      },
+      {
+        "type": "paragraph",
+        "text": "Preguntar repetidamente si una puerta es segura o una idea moralmente aceptable puede funcionar como comprobar. La familia puede participar involuntariamente en rituales al intentar ayudar. El tratamiento puede trabajar con allegados para apoyar sin reforzar compulsiones. No consiste en retirar el afecto bruscamente ni imponer situaciones abrumadoras. [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué puede explicar la neurociencia"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se estudian circuitos entre corteza, estriado y tálamo vinculados a selección de acciones, errores, hábitos y control cognitivo. Serotonina y glutamato son sistemas investigados. Son hallazgos complejos entre grupos, no un interruptor roto. La eficacia de inhibidores de recaptación no demuestra que el TOC se deba a una carencia medible de serotonina. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Existe agregación familiar, pero la susceptibilidad heredada no es destino. Intervienen múltiples influencias genéticas y del desarrollo; estrés y ambiente pueden modificar síntomas. La adversidad no constituye una causa universal, y culpar a la persona o a sus padres no es una explicación científica. Imágenes y genética no sustituyen la evaluación clínica. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+      },
+      {
+        "type": "heading",
+        "text": "El diagnóstico va más allá de una lista"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se valoran contenido y función de los síntomas, tiempo, malestar, evitación e impacto. Los criterios habituales contemplan síntomas que consumen tiempo, a menudo más de una hora diaria, o malestar o deterioro clínicamente significativos. No hace falta superar un cronómetro de internet para pedir ayuda. El grado de conciencia sobre los síntomas varía. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El TOC difiere de preferencias ordinarias, preocupación generalizada y trastorno de personalidad obsesivo-compulsiva, centrado en perfeccionismo y control más amplios. Pueden coexistir condiciones, por lo que una conducta aislada no justifica una etiqueta. Las [fobias](/articles/phobias-brain-fear-acrophobia-treatment/) también tienen patrones distintos, pese a compartir algunos mecanismos de evitación. [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Fuente · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Tratamiento: aprender una respuesta distinta"
+      },
+      {
+        "type": "paragraph",
+        "text": "La terapia cognitivo-conductual con exposición y prevención de respuesta, o EPR, es central. Terapeuta y paciente planifican encuentros seguros con desencadenantes mientras trabajan para resistir o modificar el ritual. Se busca tolerar incertidumbre y aprender respuestas nuevas, no garantizar que nunca sucederá nada malo. Es un tratamiento colaborativo, no exposición forzada a peligro real. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los inhibidores de recaptación de serotonina, incluidos los ISRS, son otra opción establecida. Elección, seguimiento y combinación con psicoterapia dependen de gravedad, preferencias y respuesta. La mejoría puede tardar; los cambios de medicación se consultan con el prescriptor. En síntomas graves persistentes, equipos especializados pueden considerar otras opciones, incluida estimulación cerebral seleccionada, valorando evidencia y riesgos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+      },
+      {
+        "type": "heading",
+        "text": "Apoyar sin estigmatizar"
+      },
+      {
+        "type": "paragraph",
+        "text": "El temor al juicio puede llevar a ocultar síntomas. Una evaluación respetuosa facilita hablar de ellos. Sueño, apoyo social y ajustes cotidianos complementan la atención; pedir relajarse o dejar de pensar no la sustituye. La investigación sobre [misofonía](/articles/misophonia-sound-triggers-brain-research/) también muestra que compartir malestar no convierte condiciones distintas en lo mismo. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over"
+      },
+      {
+        "label": "Fuente · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder"
+      },
+      {
+        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31371720/"
+      },
+      {
+        "label": "Fuente · www.nice.org.uk",
+        "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations"
+      },
+      {
+        "label": "Fuente · medlineplus.gov",
+        "url": "https://medlineplus.gov/obsessivecompulsivedisorder.html"
+      },
+      {
+        "label": "Fuente · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿El TOC es limpieza extrema?",
+        "answer": "No. Puede incluir muchos temas y rituales mentales invisibles."
+      },
+      {
+        "question": "¿Un pensamiento intrusivo equivale a una intención?",
+        "answer": "No. Una idea no deseada no expresa por sí sola deseo, plan o carácter."
+      },
+      {
+        "question": "¿Puede una compulsión ser mental?",
+        "answer": "Sí. Contar, revisar mentalmente o repetir frases puede funcionar como compulsión."
+      },
+      {
+        "question": "¿Hay que superar una hora para pedir ayuda?",
+        "answer": "No. También importa el malestar o deterioro; se evalúa el patrón completo."
+      },
+      {
+        "question": "¿Qué es la EPR?",
+        "answer": "Un tratamiento colaborativo con encuentros seguros y planificados con desencadenantes mientras se cambia la respuesta ritual."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/ocd-obsessions-compulsions-brain-treatment/",
+    "path": "/fr/articles/ocd-obsessions-compulsions-brain-treatment/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-07",
+      "terminologyChecked": true
+    },
+    "title": "TOC : comprendre le cycle des obsessions et des compulsions",
+    "seoTitle": "TOC : obsessions, compulsions et traitements éprouvés",
+    "seoTitleAbsolute": true,
+    "description": "Au-delà des clichés sur la propreté : pensées intrusives, rituels mentaux, circuits cérébraux, diagnostic et traitements du TOC.",
+    "excerpt": "Au-delà des clichés sur la propreté : pensées intrusives, rituels mentaux, circuits cérébraux, diagnostic et traitements du TOC.",
+    "headlineHighlights": {
+      "red": "TOC",
+      "gold": "obsessions"
+    },
+    "keywords": [
+      "TOC",
+      "obsessions"
+    ],
+    "searchIntent": "Au-delà des clichés sur la propreté : pensées intrusives, rituels mentaux, circuits cérébraux, diagnostic et traitements du TOC.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "image": {
+      "src": "/articles/ocd-obsessions-compulsions-brain-treatment.jpg",
+      "alt": "Illustration conceptuelle de détresse pendant un lavage répété des mains devant un miroir",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le trouble obsessionnel-compulsif, ou TOC, associe obsessions intrusives et/ou compulsions répétées qui prennent du temps ou entraînent une détresse ou une gêne importantes. Il ne se résume pas au goût de l’ordre. Une personne peut savoir qu’un danger est improbable et se sentir néanmoins obligée de vérifier ou de répéter. Des traitements efficaces peuvent interrompre ce cycle. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Obsessions et compulsions : deux phénomènes distincts"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les obsessions sont des pensées, images ou impulsions répétées, vécues comme intrusives et non désirées. Elles peuvent concerner contamination, responsabilité, incertitude, symétrie, religion ou sexualité. La souffrance tient souvent au sens redouté de la pensée. Une pensée intrusive non voulue ne constitue ni un souhait, ni une intention, ni une définition du caractère. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[MIND47_731]]",
+        "caption": "Distinctions essentielles dans le TOC",
+        "headings": [
+          "Notion",
+          "Signification"
+        ],
+        "rows": [
+          [
+            "Obsession",
+            "Pensée, image ou impulsion intrusive et non désirée"
+          ],
+          [
+            "Compulsion",
+            "Comportement ou acte mental répété pour réduire la détresse"
+          ],
+          [
+            "Soulagement temporaire",
+            "Peut renforcer le rituel sans résoudre l’incertitude"
+          ],
+          [
+            "EPR",
+            "Exposition sûre et collaborative avec prévention des rituels"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Les compulsions sont des comportements ou actes mentaux répétés pour réduire la détresse ou empêcher un événement redouté, souvent selon des règles rigides. Lavage et vérification sont visibles ; compter, revoir mentalement une scène, répéter des phrases ou demander sans cesse confirmation le sont moins. Le soulagement est parfois bref et l’incertitude demeure. Le trouble peut ainsi rester invisible à l’entourage. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi le cycle se maintient"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un déclencheur peut susciter un doute intrusif, puis de l’anxiété, du dégoût ou un sentiment d’inachèvement. Le rituel soulage temporairement. Comme ce soulagement suit le rituel, celui-ci peut devenir plus probable la fois suivante. Ce renforcement négatif explique une partie du maintien du trouble, sans signifier que la personne le choisit ou apprécie les répétitions. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+      },
+      {
+        "type": "subheading",
+        "text": "La réassurance peut intégrer le rituel"
+      },
+      {
+        "type": "paragraph",
+        "text": "Demander sans cesse si une porte est sûre ou une pensée acceptable peut fonctionner comme une vérification répétée. En voulant aider, les proches peuvent participer involontairement aux rituels. Le traitement peut les associer pour soutenir sans renforcer les compulsions. Cela ne signifie pas retirer brutalement son soutien ni imposer une situation insupportable. [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+      },
+      {
+        "type": "heading",
+        "text": "Les apports et les limites des neurosciences"
+      },
+      {
+        "type": "paragraph",
+        "text": "La recherche implique des circuits reliant cortex, striatum et thalamus, associés au choix des actions, au suivi des erreurs, aux habitudes et au contrôle cognitif. Sérotonine et glutamate sont notamment étudiés. Il s’agit de résultats complexes observés entre groupes, pas d’un interrupteur défectueux unique. L’efficacité des inhibiteurs de recapture ne prouve pas une carence mesurable en sérotonine. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le TOC présente une composante familiale sans déterminisme individuel. Plusieurs influences génétiques et développementales interviennent ; stress et environnement peuvent modifier les symptômes. Une association avec l’adversité ne constitue pas une cause universelle. Accuser la personne ou ses parents n’est pas une explication scientifique. Imagerie et génétique ne remplacent pas l’évaluation clinique. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+      },
+      {
+        "type": "heading",
+        "text": "Le diagnostic dépasse une liste de symptômes"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’évaluation examine contenu, fonction, temps consacré, détresse, évitement et retentissement. Les critères courants retiennent des symptômes chronophages, souvent plus d’une heure par jour, ou une détresse ou gêne cliniquement significative. Il n’est pas nécessaire d’atteindre un seuil au chronomètre pour demander de l’aide. Le degré de recul sur les symptômes varie. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le TOC diffère des préférences ordinaires, de l’inquiétude généralisée et de la personnalité obsessionnelle-compulsive, centrée sur un fonctionnement plus large de perfectionnisme et de contrôle. Des troubles peuvent coexister ; un comportement isolé ne suffit pas. Les [phobies](/articles/phobias-brain-fear-acrophobia-treatment/) présentent également d’autres tableaux, malgré certains mécanismes d’évitement communs. [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Source · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Les traitements fondés sur les preuves"
+      },
+      {
+        "type": "paragraph",
+        "text": "La thérapie cognitivo-comportementale avec exposition et prévention de la réponse, ou EPR, est centrale. Patient et thérapeute planifient des rencontres adaptées et sûres avec les déclencheurs tout en travaillant sur le rituel habituel. Il s’agit de tolérer l’incertitude et d’apprendre d’autres réponses, pas de garantir l’absence de tout danger. L’EPR est collaborative, sans exposition forcée à un risque réel. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les inhibiteurs de recapture de la sérotonine, dont les ISRS, sont une autre option établie. Choix, surveillance et association avec la psychothérapie dépendent notamment de la sévérité et des préférences. L’amélioration peut prendre du temps ; les changements médicamenteux se discutent avec le prescripteur. Pour des symptômes sévères persistants, une équipe spécialisée peut envisager d’autres options, dont certaines stimulations cérébrales. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+      },
+      {
+        "type": "heading",
+        "text": "Accompagner sans stigmatiser"
+      },
+      {
+        "type": "paragraph",
+        "text": "La peur du jugement peut conduire à cacher les symptômes. Une évaluation respectueuse facilite leur expression. Sommeil, soutien social et aménagements peuvent compléter les soins ; demander de se détendre ou de ne plus penser ne les remplace pas. La recherche sur la [misophonie](/articles/misophonia-sound-triggers-brain-research/) rappelle aussi que des détresses communes ne rendent pas les troubles identiques. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.nimh.nih.gov",
+        "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over"
+      },
+      {
+        "label": "Source · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder"
+      },
+      {
+        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31371720/"
+      },
+      {
+        "label": "Source · www.nice.org.uk",
+        "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations"
+      },
+      {
+        "label": "Source · medlineplus.gov",
+        "url": "https://medlineplus.gov/obsessivecompulsivedisorder.html"
+      },
+      {
+        "label": "Source · www.psychiatry.org",
+        "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le TOC est-il un goût excessif de l’ordre ?",
+        "answer": "Non. Il peut concerner de nombreux thèmes, dont des rituels mentaux invisibles."
+      },
+      {
+        "question": "Une pensée intrusive est-elle une intention ?",
+        "answer": "Non. Une pensée non désirée n’exprime pas à elle seule un souhait, un projet ou un caractère."
+      },
+      {
+        "question": "Les compulsions peuvent-elles être mentales ?",
+        "answer": "Oui. Compter, revoir des événements ou répéter des phrases peut fonctionner comme une compulsion."
+      },
+      {
+        "question": "Faut-il dépasser une heure avant de demander de l’aide ?",
+        "answer": "Non. La détresse et le retentissement comptent aussi ; l’évaluation considère l’ensemble."
+      },
+      {
+        "question": "Qu’est-ce que l’EPR ?",
+        "answer": "Une thérapie collaborative avec exposition sûre et planifiée, en travaillant sur la réponse rituelle."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",

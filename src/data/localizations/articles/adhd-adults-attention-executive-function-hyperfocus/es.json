@@ -1,0 +1,190 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/adhd-adults-attention-executive-function-hyperfocus/",
+  "path": "/es/articles/adhd-adults-attention-executive-function-hyperfocus/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-07",
+    "terminologyChecked": true
+  },
+  "title": "TDAH: entender la atención, las funciones ejecutivas y el cerebro adulto",
+  "seoTitle": "TDAH adulto: atención, funciones ejecutivas e hiperfoco",
+  "seoTitleAbsolute": true,
+  "description": "La ciencia del TDAH adulto, la disfunción ejecutiva y el hiperfoco, con información rigurosa sobre diagnóstico, genética y tratamientos.",
+  "excerpt": "La ciencia del TDAH adulto, la disfunción ejecutiva y el hiperfoco, con información rigurosa sobre diagnóstico, genética y tratamientos.",
+  "headlineHighlights": {
+    "red": "TDAH",
+    "gold": "cerebro adulto"
+  },
+  "keywords": [
+    "TDAH",
+    "cerebro adulto"
+  ],
+  "searchIntent": "La ciencia del TDAH adulto, la disfunción ejecutiva y el hiperfoco, con información rigurosa sobre diagnóstico, genética y tratamientos.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "image": {
+    "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
+    "alt": "Ilustración conceptual de un adulto ante tareas simultáneas en un escritorio desordenado",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El trastorno por déficit de atención e hiperactividad, o TDAH, es una condición del neurodesarrollo con inatención y/o hiperactividad e impulsividad persistentes que dificultan la vida diaria. Un cerebro que nunca frena es una metáfora, no una definición: algunas personas muestran inquietud y otras, sobre todo, distracción o desorganización. No equivale a poca inteligencia ni falta de interés. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+    },
+    {
+      "type": "heading",
+      "text": "Cómo se manifiesta el TDAH en adultos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Comienza en la infancia, aunque se reconozca mucho después. En adultos, la hiperactividad puede convertirse en inquietud interna. Citas olvidadas, proyectos inconclusos, decisiones impulsivas y demandas simultáneas pueden afectar trabajo, estudios y relaciones. Los síntomas y su impacto varían entre personas y etapas vitales; una apariencia tranquila no excluye el trastorno. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[MIND47_730]]",
+      "caption": "Datos clave sobre el TDAH adulto",
+      "headings": [
+        "Concepto",
+        "Qué respalda la evidencia"
+      ],
+      "rows": [
+        [
+          "Inicio",
+          "Síntomas desde la infancia, incluso con diagnóstico tardío"
+        ],
+        [
+          "Funciones ejecutivas",
+          "Pueden afectar planificación, inhibición y gestión de tareas"
+        ],
+        [
+          "Hiperfoco",
+          "Experiencia descrita, no criterio diagnóstico independiente"
+        ],
+        [
+          "Evaluación",
+          "Historia clínica e impacto en varios entornos, no una imagen aislada"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Algunas personas compensan con recordatorios elaborados, mucho esfuerzo o apoyo externo. Las dificultades pueden hacerse visibles cuando desaparece ese apoyo o aumentan las responsabilidades. Un diagnóstico tardío no implica necesariamente inicio tardío. También se valoran ansiedad, depresión, problemas de sueño y otras condiciones coexistentes o parecidas. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+    },
+    {
+      "type": "heading",
+      "text": "Funciones ejecutivas: saber no siempre es hacer"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las funciones ejecutivas ayudan a mantener metas e información en memoria de trabajo, inhibir respuestas y cambiar de tarea. Pueden resultar menos fiables en el TDAH, especialmente ante actividades repetitivas o poco estructuradas. Entender qué hacer no garantiza poder empezar, ordenar pasos o estimar el tiempo. Son dificultades funcionales, no pereza. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las pruebas pueden mostrar diferencias medias en atención, inhibición y recompensa, pero existe amplio solapamiento con personas sin TDAH. Los perfiles cognitivos son diversos. Ninguna tarea ejecutiva, imagen cerebral o analítica establece por sí sola el diagnóstico, y un resultado normal tampoco lo descarta automáticamente. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+    },
+    {
+      "type": "subheading",
+      "text": "El hiperfoco no contradice las dificultades de atención"
+    },
+    {
+      "type": "paragraph",
+      "text": "El hiperfoco describe absorción prolongada en una actividad atractiva, a veces con dificultad para desconectar. Un estudio con cuestionarios de 2019 lo asoció con más síntomas de TDAH. Sin embargo, definiciones y medidas varían, y también aparece fuera del trastorno. No es un criterio diagnóstico independiente ni un superpoder universal; la productividad puede tener costes para sueño u obligaciones. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+    },
+    {
+      "type": "heading",
+      "text": "Cerebro, genes y ambiente"
+    },
+    {
+      "type": "paragraph",
+      "text": "La investigación implica redes de atención, control y motivación, no un único centro dañado. Dopamina y noradrenalina regulan su señalización. Algunos medicamentos eficaces actúan sobre estos sistemas, pero responder a ellos no demuestra una carencia química sencilla. Nuestro artículo sobre [dopamina](/articles/dopamine-brain-motivation-reward-addiction/) explica esa complejidad. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Existe agregación familiar y muchas variantes genéticas aportan efectos pequeños. También influyen desarrollo y ambiente. Las asociaciones con exposiciones prenatales o adversidad requieren considerar factores familiares y confusión. El estilo de crianza por sí solo no explica el TDAH, y ningún gen único determina el resultado individual. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+    },
+    {
+      "type": "heading",
+      "text": "Cómo se realiza la evaluación"
+    },
+    {
+      "type": "paragraph",
+      "text": "Se examinan el patrón evolutivo, el deterioro en varios entornos y explicaciones alternativas. Según criterios habituales, algunos síntomas deben haber estado presentes antes de los 12 años. Entrevistas, documentos e información de allegados ayudan a reconstruir la historia. Las escalas apoyan la evaluación sin sustituir el juicio clínico. Una distracción reciente, por ejemplo por dormir poco, no basta. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Se distinguen las dificultades persistentes de cambios episódicos de ánimo y energía, aunque puedan coexistir condiciones. Nuestro artículo sobre [trastorno bipolar](/articles/bipolar-disorder-mood-episodes-science/) explica esta diferencia. Un texto educativo o cuestionario en internet no resuelve ese diagnóstico diferencial. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    },
+    {
+      "type": "heading",
+      "text": "Tratamiento y apoyos prácticos"
+    },
+    {
+      "type": "paragraph",
+      "text": "La atención puede combinar medicación, intervenciones psicológicas estructuradas y ajustes ambientales. Las opciones estimulantes y no estimulantes requieren prescripción individual y seguimiento. No deben compartirse, tomarse prestadas ni ajustarse sin el prescriptor. Los enfoques cognitivo-conductuales pueden apoyar planificación y afrontamiento; las adaptaciones razonables reducen barreras innecesarias. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Recordatorios externos, pasos claros, carga manejable y oportunidades regulares de sueño pueden complementar la atención. Son apoyos, no una exigencia de superar una condición mediante disciplina. Los [ritmos circadianos](/articles/biological-clock-circadian-rhythms/) contextualizan dificultades de sueño sin explicar todos los síntomas. El objetivo es mejorar funcionamiento y calidad de vida según las metas personales. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know"
+    },
+    {
+      "label": "Fuente · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33549739/"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43044899/"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30267329/"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31541305/"
+    },
+    {
+      "label": "Fuente · www.nice.org.uk",
+      "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Puede haber TDAH sin hiperactividad visible?",
+      "answer": "Sí. Puede predominar la inatención, y la inquietud puede ser interna."
+    },
+    {
+      "question": "¿Un diagnóstico tardío significa inicio adulto?",
+      "answer": "No necesariamente. Se investigan síntomas infantiles que pudieron pasar inadvertidos o compensarse."
+    },
+    {
+      "question": "¿El hiperfoco descarta el TDAH?",
+      "answer": "No. Por sí solo no demuestra ni excluye el trastorno; la regulación de la atención puede variar."
+    },
+    {
+      "question": "¿Basta una imagen o prueba en internet?",
+      "answer": "No. Se necesitan historia clínica, impacto en varios entornos y valoración de otras explicaciones."
+    },
+    {
+      "question": "¿Qué tratamientos ayudan a adultos?",
+      "answer": "La atención individual puede combinar medicación supervisada, intervenciones psicológicas y ajustes prácticos."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

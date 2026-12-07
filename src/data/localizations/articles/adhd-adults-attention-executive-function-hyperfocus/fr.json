@@ -1,0 +1,190 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/adhd-adults-attention-executive-function-hyperfocus/",
+  "path": "/fr/articles/adhd-adults-attention-executive-function-hyperfocus/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-07",
+    "terminologyChecked": true
+  },
+  "title": "TDAH : comprendre l’attention, les fonctions exécutives et le cerveau adulte",
+  "seoTitle": "TDAH adulte : attention, fonctions exécutives et hyperfocus",
+  "seoTitleAbsolute": true,
+  "description": "Comprendre le TDAH adulte, les fonctions exécutives et l’hyperfocalisation, avec les preuves sur le diagnostic, les causes et les traitements.",
+  "excerpt": "Comprendre le TDAH adulte, les fonctions exécutives et l’hyperfocalisation, avec les preuves sur le diagnostic, les causes et les traitements.",
+  "headlineHighlights": {
+    "red": "TDAH",
+    "gold": "cerveau adulte"
+  },
+  "keywords": [
+    "TDAH",
+    "cerveau adulte"
+  ],
+  "searchIntent": "Comprendre le TDAH adulte, les fonctions exécutives et l’hyperfocalisation, avec les preuves sur le diagnostic, les causes et les traitements.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "image": {
+    "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
+    "alt": "Illustration conceptuelle d’un adulte face à des tâches concurrentes sur un bureau encombré",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Le trouble du déficit de l’attention avec ou sans hyperactivité, ou TDAH, est un trouble neurodéveloppemental associant inattention et/ou hyperactivité et impulsivité persistantes, avec un retentissement quotidien. Le cerveau qui ne ralentit jamais est une métaphore : certaines personnes sont agitées, d’autres surtout distraites ou désorganisées. Le TDAH ne traduit ni une faible intelligence ni un manque d’intérêt. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+    },
+    {
+      "type": "heading",
+      "text": "Le TDAH à l’âge adulte"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le TDAH débute dans l’enfance, même lorsqu’il est reconnu bien plus tard. Chez l’adulte, l’hyperactivité peut devenir une agitation intérieure. Rendez-vous oubliés, projets inachevés, décisions impulsives et exigences concurrentes peuvent affecter travail, études et relations. Les manifestations varient selon la personne et l’étape de vie ; une apparence calme n’exclut pas le trouble. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[MIND47_730]]",
+      "caption": "Repères sur le TDAH adulte",
+      "headings": [
+        "Notion",
+        "Ce que soutiennent les données"
+      ],
+      "rows": [
+        [
+          "Début",
+          "Des symptômes dès l’enfance, même si le diagnostic est tardif"
+        ],
+        [
+          "Fonctions exécutives",
+          "Planification, inhibition et gestion des tâches parfois difficiles"
+        ],
+        [
+          "Hyperfocalisation",
+          "Expérience rapportée, sans critère diagnostique autonome"
+        ],
+        [
+          "Évaluation",
+          "Histoire clinique et retentissement, pas un scanner isolé"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Des adultes compensent par des rappels détaillés, un effort important ou l’aide d’autrui. Les difficultés deviennent parfois visibles lorsque ces soutiens disparaissent ou que les responsabilités augmentent. Un diagnostic tardif ne signifie donc pas nécessairement un début tardif. Le clinicien examine aussi anxiété, dépression, sommeil et autres causes possibles de difficultés similaires. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+    },
+    {
+      "type": "heading",
+      "text": "Fonctions exécutives : savoir ne suffit pas toujours"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les fonctions exécutives permettent de garder un objectif, maintenir des informations en mémoire de travail, inhiber une réponse et changer de tâche. Elles peuvent être moins fiables dans le TDAH, surtout face à une activité répétitive ou peu structurée. Comprendre ce qu’il faut faire ne garantit pas de pouvoir commencer, ordonner les étapes ou estimer le temps. Ce n’est pas de la paresse. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les tests montrent parfois des différences moyennes d’attention, d’inhibition et de traitement des récompenses, mais les résultats se chevauchent largement avec ceux de personnes sans TDAH. Les profils cognitifs varient. Aucun exercice exécutif, scanner ou test sanguin ne pose seul le diagnostic ; un résultat normal ne l’exclut pas automatiquement. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+    },
+    {
+      "type": "subheading",
+      "text": "L’hyperfocalisation n’annule pas les difficultés attentionnelles"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’hyperfocalisation désigne une absorption prolongée, parfois accompagnée d’une difficulté à décrocher ou à percevoir d’autres demandes. Une étude par questionnaires publiée en 2019 l’associait à davantage de symptômes de TDAH. Les définitions restent variables et ce phénomène existe aussi sans TDAH. Ce n’est ni un critère diagnostique autonome ni un superpouvoir universel ; une période productive peut faire négliger sommeil ou obligations. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+    },
+    {
+      "type": "heading",
+      "text": "Cerveau, gènes et environnement"
+    },
+    {
+      "type": "paragraph",
+      "text": "La recherche implique plusieurs réseaux d’attention, de contrôle et de motivation, et non un centre unique endommagé. Dopamine et noradrénaline participent à leur régulation. Des médicaments efficaces agissent sur ces systèmes, sans que leur effet prouve une simple carence chimique. Notre article sur la [dopamine](/articles/dopamine-brain-motivation-reward-addiction/) explique cette complexité. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le TDAH présente une composante familiale, avec de nombreux variants génétiques aux effets modestes. Développement et environnement interviennent aussi. Les associations avec certaines expositions prénatales ou adversités nécessitent de considérer les facteurs familiaux et confondants. Le style éducatif seul n’explique pas le TDAH, et aucun gène unique ne détermine le destin d’une personne. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+    },
+    {
+      "type": "heading",
+      "text": "Comment se déroule l’évaluation"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’évaluation examine l’histoire développementale, le retentissement dans plusieurs contextes et les autres explications. Selon des critères courants, plusieurs symptômes doivent avoir été présents avant 12 ans. Entretiens, documents et témoignages peuvent aider à reconstituer cette histoire. Les échelles soutiennent l’évaluation sans remplacer le jugement clinique. Une distraction récente, notamment liée au manque de sommeil, ne suffit pas. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le clinicien distingue les difficultés durables des changements épisodiques d’humeur et d’énergie, tout en considérant les troubles associés. Notre article sur le [trouble bipolaire](/articles/bipolar-disorder-mood-episodes-science/) développe cette distinction. Un article ou un questionnaire en ligne ne peut pas résoudre ce diagnostic différentiel. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    },
+    {
+      "type": "heading",
+      "text": "Traitements et soutiens concrets"
+    },
+    {
+      "type": "paragraph",
+      "text": "La prise en charge peut associer médicaments, interventions psychologiques structurées et adaptation de l’environnement. Les options stimulantes et non stimulantes nécessitent prescription individualisée et surveillance. Il ne faut pas emprunter, partager ou modifier un traitement sans le prescripteur. Les approches cognitivo-comportementales peuvent aider à planifier et à faire face aux difficultés ; des aménagements réduisent les obstacles inutiles. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rappels externes, étapes claires, charge adaptée et possibilités régulières de sommeil peuvent compléter les soins. Ces soutiens ne signifient pas qu’il faudrait vaincre le trouble par la discipline. Les [rythmes circadiens](/articles/biological-clock-circadian-rhythms/) éclairent certaines difficultés de sommeil sans expliquer tous les symptômes. L’objectif reste le fonctionnement et la qualité de vie, selon les priorités de la personne. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know"
+    },
+    {
+      "label": "Source · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33549739/"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43044899/"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30267329/"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31541305/"
+    },
+    {
+      "label": "Source · www.nice.org.uk",
+      "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Peut-on avoir un TDAH sans agitation visible ?",
+      "answer": "Oui. Les symptômes peuvent être surtout inattentifs, et l’agitation peut être intérieure."
+    },
+    {
+      "question": "Un diagnostic tardif signifie-t-il un début à l’âge adulte ?",
+      "answer": "Pas nécessairement. L’évaluation recherche des symptômes infantiles parfois compensés ou méconnus."
+    },
+    {
+      "question": "L’hyperfocalisation exclut-elle le TDAH ?",
+      "answer": "Non. Elle ne prouve ni n’exclut le trouble, dont la régulation attentionnelle peut être variable."
+    },
+    {
+      "question": "Un scanner ou un test en ligne suffit-il ?",
+      "answer": "Non. Il faut évaluer histoire, fonctionnement dans plusieurs contextes et autres explications."
+    },
+    {
+      "question": "Quels soins aident les adultes ?",
+      "answer": "Une prise en charge individualisée peut associer médicaments surveillés, interventions psychologiques et aménagements."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

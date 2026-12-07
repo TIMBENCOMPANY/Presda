@@ -8,6 +8,154 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[MIND47_730]]": {
+    "caption": "Key facts about adult ADHD",
+    "headers": [
+      "Concept",
+      "What the evidence supports"
+    ],
+    "rows": [
+      [
+        "Onset",
+        "Developmental symptoms begin in childhood, even with later diagnosis"
+      ],
+      [
+        "Executive function",
+        "Planning, inhibition and task management may be affected"
+      ],
+      [
+        "Hyperfocus",
+        "Reported experience, not an independent diagnostic criterion"
+      ],
+      [
+        "Assessment",
+        "Clinical history and impairment across settings, not one scan"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[MIND47_731]]": {
+    "caption": "Key distinctions in OCD",
+    "headers": [
+      "Concept",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "Obsession",
+        "Intrusive unwanted thought, urge or image"
+      ],
+      [
+        "Compulsion",
+        "Repeated behavior or mental act intended to reduce distress"
+      ],
+      [
+        "Temporary relief",
+        "Can reinforce the ritual without resolving uncertainty"
+      ],
+      [
+        "ERP",
+        "Collaborative safe exposure with prevention of usual rituals"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[MIND47_732]]": {
+    "caption": "Key clinical distinctions",
+    "headers": [
+      "Pattern",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "Bipolar I",
+        "At least one manic episode; depression commonly occurs"
+      ],
+      [
+        "Bipolar II",
+        "Hypomania and major depression, without past mania"
+      ],
+      [
+        "Mixed features",
+        "Some manic and depressive symptoms within one episode"
+      ],
+      [
+        "Rapid cycling",
+        "Commonly four or more mood episodes in a year"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[MIND47_733]]": {
+    "caption": "Distinguishing traits from a clinical disorder",
+    "headers": [
+      "Concept",
+      "Interpretation"
+    ],
+    "rows": [
+      [
+        "Wanting recognition",
+        "Common human experience, not a diagnosis"
+      ],
+      [
+        "Narcissistic traits",
+        "Dimensions that vary between people and contexts"
+      ],
+      [
+        "NPD",
+        "Persistent pervasive dysfunction requiring clinical assessment"
+      ],
+      [
+        "Grandiosity and vulnerability",
+        "Can coexist; not two universally separate diagnoses"
+      ],
+      [
+        "Treatment evidence",
+        "Psychotherapy is central; controlled research remains limited"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[MIND47_734]]": {
+    "caption": "Key facts and evidence limits",
+    "headers": [
+      "Finding",
+      "Interpretation"
+    ],
+    "rows": [
+      [
+        "Selected triggers",
+        "Pattern and context often matter more than volume"
+      ],
+      [
+        "2022 consensus definition",
+        "Shared terminology, not a universal diagnostic test"
+      ],
+      [
+        "Imaging studies",
+        "Group associations, not an individual diagnostic signature"
+      ],
+      [
+        "CBT trial: 54 adults",
+        "Promising result against waiting list, not proof for every program"
+      ],
+      [
+        "Assessment",
+        "Considers impairment and alternative explanations"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[NEURO46_725]]": {
     "caption": "Key facts: one messenger, several functions",
     "headers": [

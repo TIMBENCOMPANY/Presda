@@ -1,0 +1,190 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/ocd-obsessions-compulsions-brain-treatment/",
+  "path": "/ar/articles/ocd-obsessions-compulsions-brain-treatment/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-07",
+    "terminologyChecked": true
+  },
+  "title": "الوسواس القهري: فهم حلقة الوساوس والأفعال القهرية",
+  "seoTitle": "الوسواس القهري: الوساوس والأفعال القهرية والعلاج",
+  "seoTitleAbsolute": true,
+  "description": "بعيدا عن اختزاله في النظافة، شرح للأفكار الاقتحامية والطقوس الذهنية وآليات الدماغ والتشخيص والعلاج بالتعرض ومنع الاستجابة.",
+  "excerpt": "بعيدا عن اختزاله في النظافة، شرح للأفكار الاقتحامية والطقوس الذهنية وآليات الدماغ والتشخيص والعلاج بالتعرض ومنع الاستجابة.",
+  "headlineHighlights": {
+    "red": "الوسواس القهري",
+    "gold": "الأفعال القهرية"
+  },
+  "keywords": [
+    "الوسواس القهري",
+    "الأفعال القهرية"
+  ],
+  "searchIntent": "بعيدا عن اختزاله في النظافة، شرح للأفكار الاقتحامية والطقوس الذهنية وآليات الدماغ والتشخيص والعلاج بالتعرض ومنع الاستجابة.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "image": {
+    "src": "/articles/ocd-obsessions-compulsions-brain-treatment.jpg",
+    "alt": "رسم تصوري للضيق أثناء غسل اليدين المتكرر أمام مرآة",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "يتضمن اضطراب الوسواس القهري أفكارا اقتحامية غير مرغوبة و/أو أفعالا قهرية متكررة تستغرق وقتا أو تسبب ضيقا أو تعطيلا مهما. وهو ليس مجرد تفضيل غرفة مرتبة. فقد يدرك الشخص أن النتيجة المخيفة غير مرجحة، لكنه يشعر بأنه مضطر للتحقق أو التكرار أو التجنب أو طلب اليقين. ويمكن للعلاج الفعال أن يقطع هذه الحلقة ويحسن الحياة اليومية. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+    },
+    {
+      "type": "heading",
+      "text": "الفرق بين الوساوس والأفعال القهرية"
+    },
+    {
+      "type": "paragraph",
+      "text": "الوساوس أفكار أو اندفاعات أو صور تتكرر ويختبرها الشخص بوصفها دخيلة وغير مرغوبة. وقد تتعلق بالتلوث أو المسؤولية عن الأذى أو الشك أو التناظر أو الدين أو مضامين جنسية. وكثيرا ما ينشأ الضيق من المعنى الذي يخشى الشخص أن تحمله الفكرة. والفكرة الاقتحامية غير المرغوبة ليست رغبة أو نية أو حكما على شخصية صاحبها. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[MIND47_731]]",
+      "caption": "تمييزات أساسية في الوسواس القهري",
+      "headings": [
+        "المفهوم",
+        "المعنى"
+      ],
+      "rows": [
+        [
+          "الوسواس",
+          "فكرة أو اندفاع أو صورة دخيلة وغير مرغوبة"
+        ],
+        [
+          "الفعل القهري",
+          "سلوك أو فعل ذهني متكرر لتخفيف الضيق"
+        ],
+        [
+          "الراحة المؤقتة",
+          "قد تعزز الطقس دون حل عدم اليقين"
+        ],
+        [
+          "التعرض ومنع الاستجابة",
+          "مواجهة آمنة وتعاونية مع منع الطقوس المعتادة"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "الأفعال القهرية سلوكيات أو أفعال ذهنية تكرر لتخفيف الضيق أو منع حدث مخيف، غالبا وفق قواعد جامدة. ومن أمثلتها الظاهرة الغسل والتحقق، والأقل وضوحا العد ومراجعة حدث ذهنيا وتكرار عبارات وطلب الطمأنة باستمرار. وقد يمنح الفعل راحة مؤقتة دون حل الشك الأساسي، لذا قد يظل الاضطراب خفيا عن المحيطين. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+    },
+    {
+      "type": "heading",
+      "text": "لماذا تستمر الحلقة؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يثير محفز شكا اقتحاميا يتبعه قلق أو اشمئزاز أو إحساس مزعج بأن شيئا غير مكتمل. ثم يخفف الطقس هذا الشعور مؤقتا، فتزداد احتمالية تكراره لاحقا لأن الراحة تلته. تساعد عملية التعزيز السلبي هذه في تفسير استمرار الحلقة، لكنها لا تعني أن الشخص يختار الاضطراب بوعي أو يستمتع بالتكرار. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+    },
+    {
+      "type": "subheading",
+      "text": "قد تصبح الطمأنة جزءا من الطقس"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يعمل السؤال المتكرر عن أمان باب أو المقبولية الأخلاقية لفكرة مثل التحقق المتكرر. وقد تنخرط الأسرة في الطقوس دون قصد وهي تحاول المساعدة. ويمكن للعلاج أن يشمل تعاونا مع الأقارب لتقديم الدعم دون تعزيز الأفعال القهرية، لا قطع التعاطف فجأة أو إجبار الشخص على موقف يفوق احتماله. [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي يفسره علم الأعصاب؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تشير الأبحاث إلى دوائر متفاعلة تصل القشرة والمخطط والمهاد، وتشارك في اختيار الفعل ومراقبة الخطأ والعادات والتحكم المعرفي. وتُدرس أنظمة منها السيروتونين والغلوتامات. وهذه نتائج معقدة على مستوى المجموعات، لا مفتاح معطل واحد. ولا تثبت فعالية مثبطات إعادة التقاط السيروتونين أن السبب نقص قابل للقياس في هذا الناقل. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يتجمع الوسواس القهري في الأسر، لكن الاستعداد الموروث ليس مصيرا محتوما. وتساهم تأثيرات جينية ونمائية متعددة، بينما قد يؤثر الضغط والخبرات البيئية في الأعراض. ولا يثبت الارتباط بالشدائد سببا عاما واحدا، كما أن لوم الشخص أو والديه ليس تفسيرا علميا. ولا تستبدل أبحاث التصوير والجينات التقييم السريري. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+    },
+    {
+      "type": "heading",
+      "text": "التشخيص يتجاوز قائمة الأعراض"
+    },
+    {
+      "type": "paragraph",
+      "text": "يفحص التقييم مضمون الأعراض ووظيفتها والوقت الذي تستغرقه والضيق والتجنب وتأثيرها في الحياة. وتراعي معايير شائعة أعراضا مستهلكة للوقت، توصف غالبا بأكثر من ساعة يوميا، أو ضيقا أو تعطيلا ذا أهمية سريرية. ولا يحتاج الشخص إلى تجاوز شرط ساعة من الإنترنت لطلب المساعدة. وتتفاوت درجة إدراكه لمبالغة الأعراض. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يختلف الوسواس القهري عن التفضيلات العادية والقلق المعمم واضطراب الشخصية الوسواسية القهرية الذي يتمحور حول نمط أوسع من الكمالية والتحكم. وقد تترافق الحالات، فلا يعطى تشخيص من سلوك منفرد. كما يتضمن [الرهاب](/articles/phobias-brain-fear-acrophobia-treatment/) أنماطا سريرية مختلفة، رغم اشتراك بعض عمليات التجنب وتعلم الخوف. [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+    },
+    {
+      "type": "heading",
+      "text": "العلاج المستند إلى الأدلة: تعلم استجابة مختلفة"
+    },
+    {
+      "type": "paragraph",
+      "text": "العلاج المعرفي السلوكي مع التعرض ومنع الاستجابة ركيزة علاجية. ويخطط المعالج والشخص لمواجهة محفزات مرتبطة بالوساوس في ظروف مناسبة وآمنة مع العمل على مقاومة الطقس المعتاد أو تغييره. والهدف تحمل عدم اليقين وتعلم استجابات جديدة، لا إثبات أن شيئا سيئا لن يقع أبدا. وهو علاج تعاوني وليس تعريضا قسريا لخطر حقيقي. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تعد مثبطات إعادة التقاط السيروتونين، ومنها الأدوية الانتقائية، خيارا مثبتا آخر. ويعتمد الاختيار والمراقبة والجمع مع العلاج النفسي على الشدة والتفضيلات والحالات المصاحبة والاستجابة. وقد يستغرق التحسن وقتا، ويناقش تغيير الدواء أو إيقافه مع الواصف. وللأعراض الشديدة المستمرة قد تنظر فرق مختصة في خيارات إضافية، منها تدخلات منتقاة لتنبيه الدماغ بعد موازنة الأدلة والمخاطر. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+    },
+    {
+      "type": "heading",
+      "text": "دعم دون وصم"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يخفي الأشخاص الأعراض خوفا من الحكم عليهم أو خجلا من أفكارهم. ويسهل التقييم المحترم الحديث عنها. ويمكن للنوم والدعم الاجتماعي والتعديلات اليومية أن تكمل الرعاية، لكن مطالبة الشخص بالاسترخاء أو وقف التفكير لا تعوض العلاج. وتوضح أبحاث [الميسوفونيا](/articles/misophonia-sound-triggers-brain-research/) أيضا أن تداخل الضيق لا يجعل الحالات المختلفة متطابقة. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over"
+    },
+    {
+      "label": "المصدر · www.psychiatry.org",
+      "url": "https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31371720/"
+    },
+    {
+      "label": "المصدر · www.nice.org.uk",
+      "url": "https://www.nice.org.uk/guidance/cg31/chapter/Recommendations"
+    },
+    {
+      "label": "المصدر · medlineplus.gov",
+      "url": "https://medlineplus.gov/obsessivecompulsivedisorder.html"
+    },
+    {
+      "label": "المصدر · www.psychiatry.org",
+      "url": "https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل الوسواس القهري مجرد اهتمام زائد بالترتيب؟",
+      "answer": "لا. قد يشمل موضوعات كثيرة وطقوسا ذهنية غير مرئية وأفكارا غير مرغوبة."
+    },
+    {
+      "question": "هل الفكرة الاقتحامية هي نية؟",
+      "answer": "لا. لا تعبر الفكرة غير المرغوبة وحدها عن رغبة أو خطة أو سمة شخصية."
+    },
+    {
+      "question": "هل يمكن أن تكون الأفعال القهرية ذهنية؟",
+      "answer": "نعم. قد يعمل العد والمراجعة وتكرار العبارات بوصفها أفعالا قهرية."
+    },
+    {
+      "question": "هل يلزم استغراق ساعة قبل طلب المساعدة؟",
+      "answer": "لا. يهم الضيق أو التعطيل أيضا، ويقيم المختص النمط كاملا."
+    },
+    {
+      "question": "ما التعرض ومنع الاستجابة؟",
+      "answer": "علاج تعاوني بمواجهات آمنة ومخططة للمحفزات مع تغيير الاستجابة الطقسية."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

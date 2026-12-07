@@ -1534,5 +1534,35 @@
     "fr": "Illustration scientifique générée par IA fournie pour PRESDA. Le cerveau dans le verre est une métaphore, pas un spécimen, un scanner ou une mesure de lésions.",
     "ar": "رسم علمي مولد بالذكاء الاصطناعي مقدم إلى PRESDA. الدماغ داخل الكأس استعارة بصرية وليس عينة تشريحية أو تصويرا طبيا أو قياسا للضرر.",
     "es": "Ilustración científica generada con IA y facilitada para PRESDA. El cerebro en el vaso es una metáfora, no una muestra anatómica, una imagen médica ni una medida de daño."
+  },
+  "adhd-adults-attention-executive-function-hyperfocus": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. The competing demands and blurred figures are conceptual, not a diagnosis or a universal experience of ADHD.",
+    "fr": "Illustration éditoriale générée par IA fournie pour PRESDA. Les tâches et silhouettes floues sont symboliques, sans valeur diagnostique ni représentation universelle du TDAH.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي مقدم إلى PRESDA. المهام والصور الضبابية رمزية، وليست تشخيصا أو تجربة عامة لكل من لديه الاضطراب.",
+    "es": "Ilustración editorial generada con IA y facilitada para PRESDA. Las tareas y figuras borrosas son simbólicas, no un diagnóstico ni una experiencia universal del TDAH."
+  },
+  "ocd-obsessions-compulsions-brain-treatment": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. Handwashing represents one possible theme, not all OCD; the scene cannot establish a diagnosis.",
+    "fr": "Illustration éditoriale générée par IA fournie pour PRESDA. Le lavage illustre un thème possible, pas tous les TOC ; cette scène ne permet aucun diagnostic.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي مقدم إلى PRESDA. غسل اليدين مثال محتمل لا يمثل كل حالات الوسواس، ولا يثبت المشهد تشخيصا.",
+    "es": "Ilustración editorial generada con IA y facilitada para PRESDA. Lavarse las manos representa un tema posible, no todo el TOC; la escena no establece un diagnóstico."
+  },
+  "bipolar-disorder-mood-episodes-science": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. The portraits and brain displays are symbolic, not real scans, two personalities or a depiction of instant mood switching.",
+    "fr": "Illustration éditoriale générée par IA fournie pour PRESDA. Portraits et cerveaux sont symboliques, sans scanner réel, double personnalité ni bascule instantanée d’humeur.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي مقدم إلى PRESDA. الوجوه وتمثيلات الدماغ رمزية، وليست تصويرا حقيقيا أو شخصيتين أو تبدلا لحظيا للمزاج.",
+    "es": "Ilustración editorial generada con IA y facilitada para PRESDA. Los retratos y cerebros son simbólicos, no imágenes reales, dos personalidades ni cambios instantáneos de ánimo."
+  },
+  "narcissism-traits-personality-disorder-psychology": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. Looking in a mirror is not evidence of narcissistic personality disorder and cannot identify a diagnosis.",
+    "fr": "Illustration éditoriale générée par IA fournie pour PRESDA. Se regarder dans un miroir n’est pas un signe diagnostique du trouble de la personnalité narcissique.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي مقدم إلى PRESDA. النظر في المرآة ليس دليلا على اضطراب الشخصية النرجسية ولا يحدد تشخيصا.",
+    "es": "Ilustración editorial generada con IA y facilitada para PRESDA. Mirarse al espejo no demuestra un trastorno de personalidad narcisista ni permite diagnosticarlo."
+  },
+  "misophonia-sound-triggers-brain-research": {
+    "en": "AI-generated editorial illustration supplied for PRESDA. The restaurant scene is conceptual, not a clinical assessment; covering one’s ears alone does not establish misophonia.",
+    "fr": "Illustration éditoriale générée par IA fournie pour PRESDA. La scène est conceptuelle ; se couvrir les oreilles ne permet pas de diagnostiquer une misophonie.",
+    "ar": "رسم تحريري مولد بالذكاء الاصطناعي مقدم إلى PRESDA. مشهد المطعم تصوري وليس تقييما سريريا، وتغطية الأذنين وحدها لا تثبت الميسوفونيا.",
+    "es": "Ilustración editorial generada con IA y facilitada para PRESDA. La escena es conceptual; cubrirse los oídos no permite diagnosticar misofonía."
   }
 }

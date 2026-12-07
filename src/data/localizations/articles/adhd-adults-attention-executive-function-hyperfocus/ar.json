@@ -1,0 +1,190 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/adhd-adults-attention-executive-function-hyperfocus/",
+  "path": "/ar/articles/adhd-adults-attention-executive-function-hyperfocus/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-07",
+    "terminologyChecked": true
+  },
+  "title": "اضطراب نقص الانتباه وفرط الحركة: فهم الانتباه والوظائف التنفيذية لدى البالغين",
+  "seoTitle": "اضطراب نقص الانتباه لدى البالغين: الوظائف التنفيذية والتركيز",
+  "seoTitleAbsolute": true,
+  "description": "شرح علمي لاضطراب نقص الانتباه وفرط الحركة لدى البالغين، والتركيز المفرط والتشخيص والعوامل الوراثية والعلاج المستند إلى الأدلة.",
+  "excerpt": "شرح علمي لاضطراب نقص الانتباه وفرط الحركة لدى البالغين، والتركيز المفرط والتشخيص والعوامل الوراثية والعلاج المستند إلى الأدلة.",
+  "headlineHighlights": {
+    "red": "اضطراب نقص الانتباه",
+    "gold": "الوظائف التنفيذية"
+  },
+  "keywords": [
+    "اضطراب نقص الانتباه",
+    "الوظائف التنفيذية"
+  ],
+  "searchIntent": "شرح علمي لاضطراب نقص الانتباه وفرط الحركة لدى البالغين، والتركيز المفرط والتشخيص والعوامل الوراثية والعلاج المستند إلى الأدلة.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "image": {
+    "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
+    "alt": "رسم تصوري لشخص بالغ أمام مهام متنافسة على مكتب مزدحم",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "اضطراب نقص الانتباه وفرط الحركة، أو ADHD، اضطراب نمائي عصبي يتضمن نمطا مستمرا من ضعف الانتباه و/أو فرط الحركة والاندفاع يؤثر في الحياة اليومية. والدماغ الذي لا يهدأ تعبير مجازي لا تعريف طبي، فبعض الأشخاص يظهرون تململا واضحا، بينما يعاني آخرون أساسا التشتت وصعوبة التنظيم أو بدء المهام. ولا يعني الاضطراب انخفاض الذكاء أو عدم الاكتراث. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+    },
+    {
+      "type": "heading",
+      "text": "كيف يظهر الاضطراب لدى البالغين؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تبدأ أعراض الاضطراب في الطفولة، وإن تأخر التعرف إليها سنوات. وقد تتحول الحركة الزائدة عند البالغين إلى تململ داخلي بدل الجري أو التسلق. ويمكن للمواعيد المنسية والمشروعات غير المكتملة والقرارات الاندفاعية وصعوبة إدارة المطالب المتنافسة أن تؤثر في العمل والدراسة والعلاقات. وتختلف الأعراض وتأثيراتها بين الأشخاص ومراحل العمر، ولا يستبعد المظهر الهادئ وجود الاضطراب. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[MIND47_730]]",
+      "caption": "حقائق أساسية عن الاضطراب لدى البالغين",
+      "headings": [
+        "المفهوم",
+        "ما تدعمه الأدلة"
+      ],
+      "rows": [
+        [
+          "البداية",
+          "تبدأ الأعراض في الطفولة حتى مع التشخيص المتأخر"
+        ],
+        [
+          "الوظائف التنفيذية",
+          "قد يتأثر التخطيط والكبح وإدارة المهام"
+        ],
+        [
+          "التركيز المفرط",
+          "تجربة موصوفة وليست معيار تشخيص مستقلا"
+        ],
+        [
+          "التقييم",
+          "تاريخ سريري وتأثير عبر سياقات وليس تصويرا واحدا"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "قد يعوض بعض البالغين صعوباتهم بتذكيرات مفصلة أو جهد كبير أو مساعدة الآخرين، ثم تصبح أوضح عند فقدان هذا الدعم أو زيادة المسؤوليات. لذلك لا يعني التشخيص المتأخر بالضرورة بدء الأعراض متأخرا. وينظر المختص أيضا في القلق والاكتئاب ومشكلات النوم وغيرها مما قد يترافق مع الاضطراب أو يسبب صعوبات مشابهة. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+    },
+    {
+      "type": "heading",
+      "text": "الوظائف التنفيذية: المعرفة لا تضمن التنفيذ"
+    },
+    {
+      "type": "paragraph",
+      "text": "تساعد الوظائف التنفيذية على حفظ الأهداف والمعلومات في الذاكرة العاملة وكبح الاستجابة والانتقال بين المهام. وقد تصبح أقل ثباتا في هذا الاضطراب، خاصة مع المهام المتكررة أو ضعيفة التنظيم أو المؤجلة المكافأة. فقد يعرف الشخص المطلوب تماما، لكنه يجد صعوبة في البدء أو ترتيب الخطوات أو تقدير الوقت. وهذه صعوبات وظيفية لا دليل على الكسل. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد تكشف الاختبارات فروقا متوسطة في الانتباه والكبح ومعالجة المكافأة، لكن نتائجها تتداخل كثيرا مع نتائج أشخاص لا يعانون الاضطراب. وليست السمات المعرفية متطابقة عند الجميع. فلا يشخصه اختبار تنفيذي واحد أو تصوير دماغي أو تحليل دم، كما لا يستبعده تلقائيا الحصول على نتيجة طبيعية. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+    },
+    {
+      "type": "subheading",
+      "text": "التركيز المفرط لا ينفي صعوبات الانتباه"
+    },
+    {
+      "type": "paragraph",
+      "text": "يصف التركيز المفرط استغراقا طويلا في نشاط جذاب مع صعوبة الانفصال عنه أو ملاحظة مطالب أخرى أحيانا. وربطت دراسة استبيانية منشورة عام 2019 ازدياد أعراض الاضطراب بكثرة هذه التجارب. لكن تعريف الظاهرة وقياسها غير موحدين، وتحدث أيضا خارج ADHD. وهي ليست معيار تشخيص مستقلا أو قدرة خارقة عامة، وقد تأتي الإنتاجية على حساب النوم أو الطعام أو الالتزامات. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30267329/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+    },
+    {
+      "type": "heading",
+      "text": "آليات الدماغ والجينات والبيئة"
+    },
+    {
+      "type": "paragraph",
+      "text": "تشير الأبحاث إلى شبكات موزعة تدعم الانتباه والتحكم المعرفي والدافعية، لا إلى مركز انتباه تالف واحد. ويساهم الدوبامين والنورأدرينالين في تنظيم الإشارات فيها. وقد تؤثر الأدوية الفعالة في هذه الأنظمة، لكن الاستجابة لا تثبت نقصا كيميائيا بسيطا. ويوضح مقال [الدوبامين](/articles/dopamine-brain-motivation-reward-addiction/) لماذا لا يفسر ناقل واحد سلوك الشخص كاملا. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "للاضطراب تجمع عائلي، وتساهم متغيرات جينية كثيرة بتأثيرات صغيرة في القابلية للإصابة. كما تهم العوامل البيئية والنمائية. وتتطلب الروابط مع تعرضات قبل الولادة أو شدائد الحياة حذرا بسبب التأثيرات العائلية والعوامل المربكة. ولا يفسره أسلوب التربية وحده، كما لا يوجد جين واحد يحدد النتيجة الفردية. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33549739/) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/43044899/)"
+    },
+    {
+      "type": "heading",
+      "text": "كيف يجري التقييم لدى البالغين؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "يفحص التقييم نمطا نمائيا مستمرا وتأثيرا في أكثر من سياق وتفسيرات بديلة. وبحسب معايير شائعة يجب أن تكون بعض الأعراض قد ظهرت قبل سن 12 عاما. وتساعد المقابلات والسجلات ومعلومات المقربين في إعادة بناء التاريخ، بينما تدعم مقاييس التقدير التقييم ولا تحل محل الحكم السريري. ولا يكفي التشتت الحديث وحده، خاصة مع قلة النوم أو المرض. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يميز المختص صعوبات الانتباه طويلة الأمد من تغيرات المزاج والطاقة على هيئة نوبات، مع احتمال اجتماع الاضطرابات. ويشرح مقال [الاضطراب ثنائي القطب](/articles/bipolar-disorder-mood-episodes-science/) هذا الفرق. ولا يستطيع مقال تثقيفي أو استبيان إلكتروني حسم التشخيص التفريقي. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    },
+    {
+      "type": "heading",
+      "text": "العلاج والدعم العملي"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد تجمع الرعاية بين الأدوية والتدخلات النفسية المنظمة وتعديل البيئة. وتحتاج الخيارات المنبهة وغير المنبهة إلى وصف فردي ومراقبة الفائدة والآثار الجانبية والمخاطر الصحية. ولا ينبغي استعارة الدواء أو مشاركته أو تعديل جرعته بالتجربة دون الواصف. وتساعد الأساليب المعرفية السلوكية في التخطيط والتكيف، بينما تقلل الترتيبات المناسبة عوائق يمكن تجنبها. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    },
+    {
+      "type": "paragraph",
+      "text": "يمكن للتذكيرات الخارجية والخطوات الواضحة والعبء الممكن وفرص النوم المنتظمة أن تكمل العلاج، لا أن تفرض التغلب على اضطراب نمائي بالإرادة وحدها. ويساعد فهم [الإيقاعات اليومية](/articles/biological-clock-circadian-rhythms/) في وضع مشكلات النوم في سياقها دون نسب كل عرض إليها. والهدف تحسين الأداء ونوعية الحياة وفق احتياجات الشخص وأهدافه. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know"
+    },
+    {
+      "label": "المصدر · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33549739/"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43044899/"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30267329/"
+    },
+    {
+      "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31541305/"
+    },
+    {
+      "label": "المصدر · www.nice.org.uk",
+      "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل يمكن وجود الاضطراب دون حركة زائدة واضحة؟",
+      "answer": "نعم. قد تسود صعوبات الانتباه، ويكون التململ داخليا لا ظاهرا."
+    },
+    {
+      "question": "هل يعني التشخيص المتأخر بدء الاضطراب في الرشد؟",
+      "answer": "ليس بالضرورة. يبحث التقييم عن أعراض طفولية ربما لم تلاحظ أو عوض عنها."
+    },
+    {
+      "question": "هل ينفي التركيز المفرط الاضطراب؟",
+      "answer": "لا. لا يثبته ولا ينفيه بمفرده، وقد يكون تنظيم الانتباه متقلبا."
+    },
+    {
+      "question": "هل يكفي التصوير أو اختبار إلكتروني للتشخيص؟",
+      "answer": "لا. يلزم تقييم التاريخ والأداء في سياقات متعددة والتفسيرات البديلة."
+    },
+    {
+      "question": "ما العلاجات التي تساعد البالغين؟",
+      "answer": "قد تجمع الرعاية الفردية بين دواء مراقب وتدخلات نفسية منظمة وتعديلات عملية."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

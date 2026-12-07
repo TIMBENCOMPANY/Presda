@@ -1,0 +1,186 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/bipolar-disorder-mood-episodes-science/",
+  "path": "/fr/articles/bipolar-disorder-mood-episodes-science/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-07",
+    "terminologyChecked": true
+  },
+  "title": "Trouble bipolaire : la science derrière les épisodes de l’humeur",
+  "seoTitle": "Trouble bipolaire : épisodes, diagnostic et traitements",
+  "seoTitleAbsolute": true,
+  "description": "Manie, hypomanie et dépression : comprendre les épisodes bipolaires, leurs mécanismes, le diagnostic et les soins au long cours.",
+  "excerpt": "Manie, hypomanie et dépression : comprendre les épisodes bipolaires, leurs mécanismes, le diagnostic et les soins au long cours.",
+  "headlineHighlights": {
+    "red": "Trouble bipolaire",
+    "gold": "épisodes"
+  },
+  "keywords": [
+    "Trouble bipolaire",
+    "épisodes"
+  ],
+  "searchIntent": "Manie, hypomanie et dépression : comprendre les épisodes bipolaires, leurs mécanismes, le diagnostic et les soins au long cours.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "image": {
+    "src": "/articles/bipolar-disorder-mood-episodes-science.jpg",
+    "alt": "Portrait conceptuel contrastant deux humeurs avec des images cérébrales symboliques",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Le trouble bipolaire comporte des épisodes d’humeur modifiée associés à des changements d’énergie, d’activité, de sommeil et de pensée. Il ne signifie ni sautes d’humeur ordinaires ni double personnalité. Les épisodes marquent une différence importante avec le fonctionnement habituel. Des soins et soutiens adaptés permettent de gérer les symptômes et de mener une vie riche de relations et de projets. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+    },
+    {
+      "type": "heading",
+      "text": "Manie, hypomanie et dépression"
+    },
+    {
+      "type": "paragraph",
+      "text": "La manie peut associer humeur inhabituellement élevée ou irritable, activité accrue, pensées accélérées, parole rapide, besoin réduit de sommeil et décisions risquées. Elle dépasse l’enthousiasme d’une bonne nouvelle. Les épisodes sévères peuvent altérer profondément le jugement, comporter une psychose ou nécessiter l’hôpital. Dormir peu tout en se sentant anormalement énergique diffère de l’épuisement lié à l’insomnie. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[MIND47_732]]",
+      "caption": "Distinctions cliniques essentielles",
+      "headings": [
+        "Profil",
+        "Signification"
+      ],
+      "rows": [
+        [
+          "Bipolarité I",
+          "Au moins une manie ; dépression fréquente"
+        ],
+        [
+          "Bipolarité II",
+          "Hypomanie et dépression majeure, sans manie antérieure"
+        ],
+        [
+          "Caractéristiques mixtes",
+          "Certains symptômes maniaques et dépressifs dans un épisode"
+        ],
+        [
+          "Cycles rapides",
+          "Couramment au moins quatre épisodes dans une année"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "L’hypomanie est un changement observable, moins sévère que la manie et sans le même retentissement fonctionnel majeur. Elle peut néanmoins perturber la vie. La présence de psychose exclut sa classification comme hypomanie. Un épisode dépressif peut associer humeur basse ou perte d’intérêt, modifications du sommeil et de l’appétit, ralentissement ou agitation, difficultés de concentration et dévalorisation. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+    },
+    {
+      "type": "subheading",
+      "text": "Des épisodes, pas de simples variations quotidiennes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Durée, sévérité, contexte et changement par rapport à l’état habituel comptent ensemble. Des critères courants décrivent au moins sept jours pour la manie, ou moins si l’hospitalisation est nécessaire, quatre jours pour l’hypomanie et deux semaines pour une dépression majeure. Ces repères ne constituent pas un autodiagnostic : symptômes, exclusions et retentissement doivent aussi être évalués. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Des caractéristiques mixtes associent certains symptômes dépressifs et maniaques dans un même épisode. Les cycles rapides désignent couramment au moins quatre épisodes dans l’année, pas simplement un passage de joie à tristesse en quelques minutes. Les trajectoires varient et peuvent inclure de longues périodes de stabilité entre les épisodes. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder)"
+    },
+    {
+      "type": "heading",
+      "text": "Deux profils distincts : bipolarité I et II"
+    },
+    {
+      "type": "paragraph",
+      "text": "La bipolarité I suppose au moins un épisode maniaque ; la dépression est fréquente mais n’est pas indispensable au diagnostic. La bipolarité II associe hypomanie et épisodes dépressifs majeurs sans antécédent de manie. Ce n’est pas une forme simplement mineure, car la dépression peut être sévère. La cyclothymie correspond à un autre profil prolongé, sous les seuils d’épisodes complets. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+    },
+    {
+      "type": "heading",
+      "text": "Mécanismes cérébraux et vulnérabilité héréditaire"
+    },
+    {
+      "type": "paragraph",
+      "text": "La recherche étudie les réseaux d’émotion, de récompense, de cognition et de sommeil. Neurotransmetteurs, signalisation cellulaire et rythmes biologiques peuvent intervenir, sans qu’un déséquilibre chimique unique explique tout. L’imagerie montre des différences entre groupes, sans diagnostic individuel par couleur. Les cerveaux représentés dans l’illustration sont conceptuels, pas des résultats cliniques. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26388529/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les antécédents familiaux augmentent la susceptibilité, avec de nombreux gènes impliqués. Stress, traumatismes, sommeil perturbé et substances peuvent influencer l’évolution chez une personne vulnérable, sans qu’elle soit responsable de sa maladie. Notre article sur [l’horloge biologique](/articles/biological-clock-circadian-rhythms/) éclaire l’importance du sommeil, sans réduire la bipolarité à un problème d’horaire. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+    },
+    {
+      "type": "heading",
+      "text": "Le diagnostic repose sur l’histoire dans le temps"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une consultation survient souvent pendant la dépression, alors qu’une ancienne hypomanie a pu sembler productive. L’évaluation examine donc toute l’histoire des épisodes, le sommeil, les médicaments, les substances et les antécédents familiaux. Des causes médicales, dont thyroïdiennes, peuvent devoir être exclues. Avec accord, les proches apportent des informations utiles. Aucun examen sanguin ou scanner courant ne confirme seul le trouble. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26388529/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "TDAH, anxiété et autres troubles peuvent coexister ou partager certains symptômes. Le clinicien distingue les difficultés développementales persistantes d’un changement épisodique net de l’humeur et de l’énergie. Notre article sur le [TDAH adulte](/articles/adhd-adults-attention-executive-function-hyperfocus/) approfondit la comparaison. Une journée énergique ou un questionnaire en ligne ne suffit pas. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+    },
+    {
+      "type": "heading",
+      "text": "Traiter les épisodes et prévenir les rechutes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le traitement peut associer régulateurs de l’humeur ou certains antipsychotiques, psychothérapie et soutien social. Manie aiguë, dépression et prévention demandent parfois des stratégies différentes. Le lithium nécessite une surveillance clinique et biologique. Grossesse, autres traitements et santé physique influencent les choix. Les antidépresseurs seuls sont généralement évités dans la bipolarité I en raison du risque de déstabilisation ; toute modification se discute avec le médecin. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Psychoéducation, travail avec la famille et thérapies des rythmes quotidiens aident à repérer les signes précoces et poursuivre les soins. Sommeil régulier et soutien pratique complètent le traitement sans garantir l’absence de rechute. Agitation sévère, psychose, danger immédiat ou impossibilité de répondre aux besoins essentiels nécessitent une évaluation urgente. Les soins respectent l’autonomie et ne réduisent pas la personne au diagnostic. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/bipolar-disorder"
+    },
+    {
+      "label": "Source · www.who.int",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder"
+    },
+    {
+      "label": "Source · www.psychiatry.org",
+      "url": "https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders"
+    },
+    {
+      "label": "Source · www.nice.org.uk",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26388529/"
+    },
+    {
+      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29536616/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "La bipolarité est-elle une simple humeur changeante ?",
+      "answer": "Non. Les épisodes modifient durablement humeur, énergie, sommeil et fonctionnement, avec une évaluation clinique nécessaire."
+    },
+    {
+      "question": "Signifie-t-elle une double personnalité ?",
+      "answer": "Non. Elle concerne des épisodes de l’humeur, pas des identités distinctes."
+    },
+    {
+      "question": "La bipolarité II est-elle toujours légère ?",
+      "answer": "Non. L’absence de manie ne rend pas les épisodes dépressifs majeurs bénins."
+    },
+    {
+      "question": "Un scanner confirme-t-il le diagnostic ?",
+      "answer": "Non. Le diagnostic repose sur l’histoire clinique et l’évaluation d’autres explications."
+    },
+    {
+      "question": "Peut-on connaître des périodes stables ?",
+      "answer": "Oui. Les trajectoires varient, et les soins peuvent favoriser stabilité et qualité de vie."
+    }
+  ],
+  "readingTimeMinutes": 5
+}

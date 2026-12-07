@@ -1,0 +1,186 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/bipolar-disorder-mood-episodes-science/",
+  "path": "/es/articles/bipolar-disorder-mood-episodes-science/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-07",
+    "terminologyChecked": true
+  },
+  "title": "Trastorno bipolar: la ciencia de los episodios extremos del ánimo",
+  "seoTitle": "Trastorno bipolar: episodios, diagnóstico y tratamiento",
+  "seoTitleAbsolute": true,
+  "description": "Manía, hipomanía y depresión: cómo se distinguen de cambios cotidianos y qué sabemos sobre mecanismos, diagnóstico y atención continuada.",
+  "excerpt": "Manía, hipomanía y depresión: cómo se distinguen de cambios cotidianos y qué sabemos sobre mecanismos, diagnóstico y atención continuada.",
+  "headlineHighlights": {
+    "red": "Trastorno bipolar",
+    "gold": "episodios"
+  },
+  "keywords": [
+    "Trastorno bipolar",
+    "episodios"
+  ],
+  "searchIntent": "Manía, hipomanía y depresión: cómo se distinguen de cambios cotidianos y qué sabemos sobre mecanismos, diagnóstico y atención continuada.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "image": {
+    "src": "/articles/bipolar-disorder-mood-episodes-science.jpg",
+    "alt": "Retrato conceptual dividido con estados de ánimo contrastantes e imágenes cerebrales simbólicas",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El trastorno bipolar implica episodios de ánimo alterado junto con cambios de energía, actividad, sueño y pensamiento. No equivale a variaciones cotidianas del humor ni a tener dos personalidades. Los episodios representan un cambio importante respecto al funcionamiento habitual. Con atención y apoyo adecuados se pueden manejar síntomas y mantener relaciones y proyectos vitales. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+    },
+    {
+      "type": "heading",
+      "text": "Manía, hipomanía y depresión"
+    },
+    {
+      "type": "paragraph",
+      "text": "La manía puede incluir ánimo elevado o irritable, mayor actividad, pensamientos acelerados, habla rápida, menor necesidad de dormir y decisiones arriesgadas. Supera el entusiasmo por una buena noticia. Los episodios graves pueden alterar profundamente el juicio, incluir psicosis o requerir hospitalización. Dormir poco sintiéndose inusualmente activo difiere de estar agotado por insomnio. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[MIND47_732]]",
+      "caption": "Distinciones clínicas clave",
+      "headings": [
+        "Patrón",
+        "Significado"
+      ],
+      "rows": [
+        [
+          "Bipolar I",
+          "Al menos una manía; la depresión es frecuente"
+        ],
+        [
+          "Bipolar II",
+          "Hipomanía y depresión mayor, sin manía previa"
+        ],
+        [
+          "Características mixtas",
+          "Síntomas maníacos y depresivos en un episodio"
+        ],
+        [
+          "Ciclos rápidos",
+          "Habitualmente cuatro o más episodios en un año"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La hipomanía es un cambio observable menos grave y sin el mismo deterioro funcional marcado de la manía, aunque puede alterar la vida. Si hay psicosis, no se clasifica como hipomanía. La depresión puede implicar ánimo bajo persistente o pérdida de interés, cambios de sueño y apetito, lentitud o agitación, problemas de concentración y sentimientos de inutilidad. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+    },
+    {
+      "type": "subheading",
+      "text": "Los episodios no son fluctuaciones ordinarias"
+    },
+    {
+      "type": "paragraph",
+      "text": "Importan duración, gravedad, contexto y cambio respecto a la situación habitual. Criterios comunes describen al menos siete días de manía, o menos si se necesita hospitalización, cuatro de hipomanía y dos semanas de depresión mayor. Son referencias clínicas, no una lista para autodiagnosticarse: también deben evaluarse síntomas, exclusiones e impacto. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las características mixtas combinan algunos síntomas depresivos y maníacos en el mismo episodio. Los ciclos rápidos suelen significar cuatro o más episodios en un año, no pasar de felicidad a tristeza en minutos. Los patrones varían y pueden existir períodos prolongados de estabilidad, no alternancia continua entre extremos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder)"
+    },
+    {
+      "type": "heading",
+      "text": "Bipolar I y II son patrones distintos"
+    },
+    {
+      "type": "paragraph",
+      "text": "El bipolar I requiere al menos un episodio maníaco; la depresión es frecuente, pero no necesaria para ese diagnóstico. El bipolar II combina hipomanía y depresión mayor sin antecedentes de manía. No es simplemente una versión leve, porque la depresión puede ser grave. La ciclotimia describe otro patrón prolongado con síntomas por debajo de episodios completos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+    },
+    {
+      "type": "heading",
+      "text": "Mecanismos cerebrales y vulnerabilidad heredada"
+    },
+    {
+      "type": "paragraph",
+      "text": "Se investigan redes de regulación emocional, recompensa, cognición y sueño. Neurotransmisores, señalización celular y ritmos biológicos pueden contribuir, pero ningún desequilibrio químico único explica todo. Las imágenes muestran diferencias entre grupos y no diagnostican por colores. Los cerebros de la ilustración son conceptuales, no resultados clínicos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26388529/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los antecedentes familiares aumentan susceptibilidad mediante muchos genes, no uno determinante. Estrés, trauma, alteraciones del sueño y sustancias pueden influir en personas vulnerables, sin que estas hayan causado la enfermedad. Nuestro artículo sobre [reloj biológico](/articles/biological-clock-circadian-rhythms/) contextualiza el sueño sin reducir el trastorno a un problema de horarios. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+    },
+    {
+      "type": "heading",
+      "text": "El diagnóstico necesita una historia longitudinal"
+    },
+    {
+      "type": "paragraph",
+      "text": "Se suele pedir ayuda durante la depresión, mientras una hipomanía anterior pudo parecer productiva. La evaluación revisa episodios vitales, sueño, medicamentos, sustancias, condiciones médicas y antecedentes familiares. Puede ser necesario descartar causas como enfermedad tiroidea. Con consentimiento, allegados aportan información. Ninguna analítica o imagen rutinaria confirma el diagnóstico. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26388529/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "TDAH, ansiedad y otras condiciones pueden coexistir o compartir síntomas. Se distinguen dificultades del desarrollo persistentes de cambios episódicos claros de ánimo y energía. Nuestro artículo sobre [TDAH adulto](/articles/adhd-adults-attention-executive-function-hyperfocus/) amplía la comparación. Un día activo o un cuestionario en internet no resuelven el diagnóstico. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.psychiatry.org](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)"
+    },
+    {
+      "type": "heading",
+      "text": "Tratar episodios y prevenir recaídas"
+    },
+    {
+      "type": "paragraph",
+      "text": "El tratamiento puede combinar estabilizadores del ánimo o antipsicóticos seleccionados con intervenciones psicológicas y sociales. Manía aguda, depresión y prevención pueden necesitar planes distintos. El litio requiere seguimiento clínico y analítico. Embarazo, otros fármacos y salud física influyen en la prescripción. En bipolar I suelen evitarse antidepresivos solos por riesgo de desestabilización; los cambios deben acordarse con el profesional. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Psicoeducación, trabajo familiar y terapias sobre ritmos cotidianos ayudan a reconocer señales tempranas y mantener la atención. Sueño regular y apoyo práctico complementan el tratamiento, sin garantizar prevención. Agitación grave, psicosis, peligro inmediato o incapacidad para atender necesidades básicas requieren evaluación urgente. La atención respeta autonomía y no reduce a nadie a su diagnóstico. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.nimh.nih.gov",
+      "url": "https://www.nimh.nih.gov/health/publications/bipolar-disorder"
+    },
+    {
+      "label": "Fuente · www.who.int",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder"
+    },
+    {
+      "label": "Fuente · www.psychiatry.org",
+      "url": "https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders"
+    },
+    {
+      "label": "Fuente · www.nice.org.uk",
+      "url": "https://www.nice.org.uk/guidance/cg185/chapter/recommendations"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26388529/"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29536616/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Es simple variabilidad del humor?",
+      "answer": "No. Los episodios cambian de forma sostenida ánimo, energía, sueño y funcionamiento y requieren evaluación."
+    },
+    {
+      "question": "¿Significa tener dos personalidades?",
+      "answer": "No. Se refiere a episodios del ánimo, no a identidades separadas."
+    },
+    {
+      "question": "¿El bipolar II siempre es leve?",
+      "answer": "No. La ausencia de manía no convierte la depresión mayor en leve o insignificante."
+    },
+    {
+      "question": "¿Una imagen cerebral confirma el diagnóstico?",
+      "answer": "No. Se necesita historia clínica longitudinal y valoración de otras explicaciones."
+    },
+    {
+      "question": "¿Pueden existir períodos estables?",
+      "answer": "Sí. Los patrones varían y la atención puede favorecer estabilidad y calidad de vida."
+    }
+  ],
+  "readingTimeMinutes": 5
+}
