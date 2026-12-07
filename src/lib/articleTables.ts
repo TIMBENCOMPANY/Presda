@@ -8,6 +8,34 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[HELIX49_740]]": {
+    "caption": "Cancer burden: IARC estimates for 2024, both sexes, all ages",
+    "headers": [
+      "Geography",
+      "New cases",
+      "Deaths"
+    ],
+    "rows": [
+      [
+        "Morocco",
+        "47,944",
+        "26,459"
+      ],
+      [
+        "Africa",
+        "1,216,350",
+        "726,856"
+      ],
+      [
+        "Worldwide",
+        "20,636,441",
+        "9,762,507"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[WORLD48_735]]": {
     "caption": "Government formation: verified distinctions",
     "headers": [

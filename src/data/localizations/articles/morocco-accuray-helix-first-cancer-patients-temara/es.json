@@ -1,0 +1,214 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/morocco-accuray-helix-first-cancer-patients-temara/",
+  "path": "/es/articles/morocco-accuray-helix-first-cancer-patients-temara/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-07",
+    "terminologyChecked": true
+  },
+  "title": "Marruecos se convierte en el primer país en tratar a pacientes con cáncer con Accuray Helix",
+  "seoTitle": "Marruecos trata a los primeros pacientes con Accuray Helix",
+  "seoTitleAbsolute": true,
+  "description": "Accuray confirma los primeros pacientes de Helix en Témara. Tecnología, duración de la irradiación, límites clínicos y cifras de cáncer de la IARC.",
+  "excerpt": "Accuray confirma los primeros pacientes de Helix en Témara. Tecnología, duración de la irradiación, límites clínicos y cifras de cáncer de la IARC.",
+  "headlineHighlights": {
+    "red": "Marruecos",
+    "gold": "Accuray Helix"
+  },
+  "keywords": [
+    "Marruecos",
+    "Accuray Helix"
+  ],
+  "searchIntent": "Accuray confirma los primeros pacientes de Helix en Témara. Tecnología, duración de la irradiación, límites clínicos y cifras de cáncer de la IARC.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "image": {
+    "src": "/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg",
+    "alt": "Ilustración generada con IA de un sistema Accuray Helix y un profesional junto a la bandera marroquí",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Marruecos ha acogido los primeros tratamientos clínicos del mundo con Accuray Helix, según el anuncio del fabricante del 3 de diciembre de 2026. Se realizaron en la Clinique d’Oncologie Tarik Ibn Ziad de Témara, cerca de Rabat. La primicia corresponde a este sistema concreto, no a la invención de la radioterapia helicoidal o guiada por TC, ni demuestra una cura universal del cáncer. [Fuente · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué ocurrió en la clínica de Témara"
+    },
+    {
+      "type": "paragraph",
+      "text": "La clínica pertenece a la red Nova Vita. Su director, el oncólogo radioterápico Halim Sebbar, describió tres casos iniciales: un linfoma de cabeza y cuello, un cáncer de mama y un sarcoma de una extremidad inferior. Son enfermedades con itinerarios distintos. El comunicado no detalla las fechas exactas de inicio, las prescripciones individuales, la finalización de los tratamientos ni sus resultados a largo plazo. [Fuente · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer) [Fuente · en.hespress.com](https://en.hespress.com/150537-moroccan-clinic-becomes-first-worldwide-to-treat-patients-with-accurays-new-cancer-therapy-system.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Cómo funciona la radioterapia helicoidal guiada por TC"
+    },
+    {
+      "type": "paragraph",
+      "text": "La administración helicoidal combina el giro de la unidad alrededor del paciente con el movimiento de la camilla a través del anillo. Así se forma una trayectoria espiral. Un colimador multiláminas, con hojas móviles que dan forma al haz, modula la intensidad. Se busca adaptar la dosis al objetivo y limitar la recibida por órganos próximos. El principio forma parte de décadas de desarrollo de la tomoterapia. [Fuente · www.accuray.com](https://www.accuray.com/helix/) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/16790916/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Antes de irradiar, las imágenes permiten comparar la posición con el estudio de planificación y corregirla. La TC aporta información anatómica; la radioterapia de intensidad modulada, o IMRT, organiza la distribución de la dosis. Son funciones diferentes. Una mejor alineación reduce incertidumbres, pero no elimina toda exposición de tejidos sanos ni todos los efectos de la respiración y el movimiento interno. [Fuente · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam) [Fuente · www.cancerresearchuk.org](https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt)"
+    },
+    {
+      "type": "subheading",
+      "text": "La precisión depende de todo el proceso clínico"
+    },
+    {
+      "type": "paragraph",
+      "text": "Siguen siendo necesarios la delimitación y prescripción médicas, controles de física, posicionamiento seguro y garantía de calidad. Accuray presenta ClearRT y VOLO Ultra como opciones disponibles. Un catálogo no demuestra cuáles se instalaron o utilizaron con cada paciente marroquí. Tampoco deben atribuirse automáticamente todas las funciones de seguimiento en tiempo real o adaptación descritas para otros equipos. [Fuente · www.accuray.com](https://www.accuray.com/helix/) [Fuente · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
+    },
+    {
+      "type": "heading",
+      "text": "¿El tratamiento dura realmente dos minutos?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Accuray anuncia tiempos de haz activo de apenas dos minutos. Eso mide únicamente la emisión de radiación terapéutica. La cita incluye posicionamiento, imágenes y comprobaciones de alineación y seguridad. Su duración depende del plan y del proceso. Es una afirmación de rendimiento del fabricante, no una medición publicada de cada primera sesión ni de todo el tratamiento oncológico. [Fuente · www.accuray.com](https://www.accuray.com/helix/) [Fuente · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La radioterapia puede dividirse en fracciones, es decir, sesiones prescritas por separado. Su número depende del cáncer, estadio, objetivo y tratamientos asociados. Reducir el tiempo de emisión no implica automáticamente menos visitas, menor dosis total ni mayor probabilidad de curación: son decisiones y resultados diferentes. [Fuente · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy)"
+    },
+    {
+      "type": "heading",
+      "text": "El cáncer en Marruecos, África y el mundo"
+    },
+    {
+      "type": "paragraph",
+      "text": "La tabla utiliza las fichas GLOBOCAN 2024 de la IARC, versión de septiembre de 2026, verificadas el 7 de diciembre. Son estimaciones de 2024 para ambos sexos y todas las edades, incluido el cáncer cutáneo no melanoma. África significa el continente, no la Región de África de la OMS. No son recuentos de 2026 ni miden el efecto de un equipo introducido después. [Fuente · gco.iarc.who.int](https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf) [Fuente · gco.iarc.who.int](https://gco.iarc.who.int/media/globocan/factsheets/populations/903-africa-fact-sheet.pdf) [Fuente · gco.iarc.who.int](https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La ficha marroquí aplica tasas de registros subnacionales a la población y modeliza la mortalidad; no enumera cada caso. El comunicado de la OMS de febrero de 2024 describía estimaciones mundiales de 2022, unos 20 millones de casos y 9,7 millones de muertes. Deben conservarse año, cobertura y revisiones metodológicas, sin interpretar diferencias entre ediciones como una tendencia simple del riesgo. [Fuente · gco.iarc.who.int](https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf) [Fuente · www.who.int](https://www.who.int/news/item/01-02-2024-global-cancer-burden-growing--amidst-mounting-need-for-services)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[HELIX49_740]]",
+      "caption": "Cáncer: estimaciones de la IARC para 2024, ambos sexos y todas las edades",
+      "headings": [
+        "Territorio",
+        "Casos nuevos",
+        "Muertes"
+      ],
+      "rows": [
+        [
+          "Marruecos",
+          "47.944",
+          "26.459"
+        ],
+        [
+          "África",
+          "1.216.350",
+          "726.856"
+        ],
+        [
+          "Mundo",
+          "20.636.441",
+          "9.762.507"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Beneficios potenciales y límites de la evidencia inicial"
+    },
+    {
+      "type": "paragraph",
+      "text": "La guía por imágenes y la conformación de dosis buscan proteger tejido sano al tratar el objetivo. Un proceso eficiente puede reducir el tiempo inmóvil. Aun así, la radioterapia puede causar fatiga, reacciones cutáneas y efectos agudos o tardíos según la zona. Los beneficios dependen del diagnóstico y del plan. Helix forma parte de una atención que también puede incluir cirugía, fármacos y apoyo. [Fuente · www.cancerresearchuk.org](https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt) [Fuente · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El anuncio describe experiencia clínica inicial, no un ensayo comparativo. No aporta resultados a largo plazo de control local, supervivencia o toxicidad para los tres pacientes. Una valoración favorable de la conformación dosimétrica no prueba mayor supervivencia que con otras máquinas adecuadas. Eso requiere grupos definidos, protocolos y seguimiento suficiente. [Fuente · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué significa la contribución de Marruecos"
+    },
+    {
+      "type": "paragraph",
+      "text": "La contribución es clínica y organizativa: un equipo marroquí puso en servicio un sistema nuevo y comenzó a tratar pacientes con apoyo de T2S y del fabricante internacional. Demuestra capacidad de implantación, no que Marruecos inventara Helix ni que el acceso sea universal. Una innovación sostenible exige formación, mantenimiento, calidad, derivación y accesibilidad económica. [Fuente · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las preguntas prácticas son la idoneidad, el beneficio esperado, las alternativas, los efectos adversos y el calendario completo, y deben discutirse con el equipo tratante. Esta primicia es un hito relevante cuando se mantiene esa perspectiva centrada en las personas y se distingue la ingeniería prometedora de los resultados clínicos demostrados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · investors.accuray.com",
+      "url": "https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer"
+    },
+    {
+      "label": "Fuente · www.accuray.com",
+      "url": "https://www.accuray.com/helix/"
+    },
+    {
+      "label": "Fuente · www.cancer.gov",
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam"
+    },
+    {
+      "label": "Fuente · www.cancerresearchuk.org",
+      "url": "https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt"
+    },
+    {
+      "label": "Fuente · gco.iarc.who.int",
+      "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf"
+    },
+    {
+      "label": "Fuente · gco.iarc.who.int",
+      "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/903-africa-fact-sheet.pdf"
+    },
+    {
+      "label": "Fuente · gco.iarc.who.int",
+      "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+    },
+    {
+      "label": "Fuente · www.who.int",
+      "url": "https://www.who.int/news/item/01-02-2024-global-cancer-burden-growing--amidst-mounting-need-for-services"
+    },
+    {
+      "label": "Fuente · en.hespress.com",
+      "url": "https://en.hespress.com/150537-moroccan-clinic-becomes-first-worldwide-to-treat-patients-with-accurays-new-cancer-therapy-system.html"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16790916/"
+    },
+    {
+      "label": "Fuente · www.cancer.gov",
+      "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Marruecos fue el primer país en usar Helix clínicamente?",
+      "answer": "Según Accuray, el 3 de diciembre de 2026, los primeros pacientes mundiales fueron tratados en la Clinique d’Oncologie Tarik Ibn Ziad de Témara."
+    },
+    {
+      "question": "¿Cuáles fueron los primeros casos?",
+      "answer": "El director describió un linfoma de cabeza y cuello, un cáncer de mama y un sarcoma de extremidad inferior, sin resultados a largo plazo."
+    },
+    {
+      "question": "¿Helix cura el cáncer en dos minutos?",
+      "answer": "No. Es el tiempo mínimo de haz anunciado, no la cita, el tratamiento completo ni una curación garantizada."
+    },
+    {
+      "question": "¿La guía por TC elimina la exposición de tejido sano?",
+      "answer": "No. Mejora el posicionamiento, pero siguen siendo posibles exposición y efectos adversos."
+    },
+    {
+      "question": "¿Las cifras de cáncer corresponden a 2026?",
+      "answer": "No. Son estimaciones de la IARC para 2024 en fichas de septiembre de 2026."
+    }
+  ],
+  "readingTimeMinutes": 6
+}

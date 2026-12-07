@@ -1,6 +1,131 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "740",
+    "slug": "morocco-accuray-helix-first-cancer-patients-temara",
+    "title": "Morocco Becomes the First Country to Treat Cancer Patients with Accuray Helix",
+    "seoTitle": "Morocco Treats the World’s First Accuray Helix Patients",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Accuray confirms Helix’s first patients in Témara. How CT-guided helical radiotherapy works, the two-minute claim, evidence limits and IARC cancer data.",
+    "excerpt": "Accuray confirms Helix’s first patients in Témara. How CT-guided helical radiotherapy works, the two-minute claim, evidence limits and IARC cancer data.",
+    "category": "Science",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg",
+    "coverAlt": "AI-generated illustration of an Accuray Helix radiotherapy system and clinician with a Moroccan flag",
+    "headlineHighlights": {
+      "red": "Morocco",
+      "gold": "Accuray Helix"
+    },
+    "tags": [
+      "Accuray Helix",
+      "Morocco",
+      "Radiotherapy",
+      "Cancer",
+      "Science"
+    ],
+    "content": [
+      "Morocco has hosted the first clinical treatments worldwide with Accuray Helix, according to the manufacturer’s announcement on December 3, 2026. The patients were treated at Clinique d’Oncologie Tarik Ibn Ziad in Témara, near Rabat. The milestone concerns the first use of this particular radiotherapy system, not the first use of CT-guided or helical radiotherapy, and it does not establish a universal cure for cancer. [Accuray: official first clinical treatments announcement, 3 December 2026](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)",
+      "## What happened at the Témara clinic?",
+      "The clinic belongs to the Nova Vita healthcare network. Its director, radiation oncologist Halim Sebbar, reported three initial cases: a head and neck lymphoma, breast cancer and a lower-limb sarcoma. These are different diseases with different treatment pathways. The release announced that treatments had begun; it did not disclose their precise starting dates, individual prescriptions, treatment completion or long-term outcomes. [Accuray: official first clinical treatments announcement, 3 December 2026](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer) [Hespress: Moroccan clinic’s first cases, 5 December 2026](https://en.hespress.com/150537-moroccan-clinic-becomes-first-worldwide-to-treat-patients-with-accurays-new-cancer-therapy-system.html)",
+      "## How does CT-guided helical radiotherapy work?",
+      "Helical delivery combines rotation of the treatment unit around the patient with movement of the treatment couch through the ring. Together, these motions create a spiral treatment path. A multileaf collimator, a set of rapidly moving beam-shaping leaves, modulates the radiation intensity. The goal is a planned dose distribution that conforms to the target while limiting dose to nearby organs. This principle belongs to a decades-long tomotherapy tradition. [Accuray: Helix product features and optional capabilities](https://www.accuray.com/helix/) [Mackie: History of tomotherapy, peer-reviewed review, 2006](https://pubmed.ncbi.nlm.nih.gov/16790916/)",
+      "Before irradiation, imaging helps the team compare the patient’s position with the planning scan and make appropriate corrections. CT guidance provides anatomical information; intensity-modulated radiotherapy, or IMRT, controls how the therapeutic dose is distributed. Imaging and irradiation have different functions. Better alignment can reduce positioning uncertainty, but it does not make surrounding tissue invisible to radiation or remove every effect of breathing and internal movement. [US National Cancer Institute: external beam radiation therapy](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam) [Cancer Research UK: image-guided radiotherapy and its limits](https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt)",
+      "### Precision depends on a complete clinical workflow",
+      "Treatment still requires a radiation oncologist to define the target and prescription, medical physics checks, safe positioning and quality assurance. Accuray lists ClearRT kV imaging and VOLO Ultra planning among available options; a product catalogue does not establish which options were installed or used for each Moroccan patient. Nor should generic descriptions of real-time tracking or adaptive radiotherapy be assumed to describe this installation’s actual capabilities. [Accuray: Helix product features and optional capabilities](https://www.accuray.com/helix/) [US National Cancer Institute: external beam radiation therapy](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)",
+      "## Does treatment really take two minutes?",
+      "Accuray advertises beam-on times as short as two minutes. Beam-on time is only the interval when therapeutic radiation is being delivered. An appointment also includes positioning, imaging, alignment checks and leaving the room safely. Its length depends on the plan and workflow. The claim is a manufacturer performance statement, not a published measurement of every first patient’s session or the duration of an entire cancer treatment course. [Accuray: Helix product features and optional capabilities](https://www.accuray.com/helix/) [US National Cancer Institute: external beam radiation therapy](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)",
+      "Radiotherapy may be delivered in several fractions, meaning separately prescribed treatment sessions. The appropriate number varies with the cancer, stage, purpose and other treatments. A shorter beam-on interval does not automatically mean fewer visits, a lower total dose or a better chance of cure. These are separate clinical decisions and outcomes. [US National Cancer Institute: radiation therapy, benefits and risks](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy)",
+      "## The cancer burden: Morocco, Africa and the world",
+      "The table uses IARC’s GLOBOCAN 2024 fact sheets, versioned September 2026 and checked on December 7. These are estimates for 2024, both sexes and all ages, including non-melanoma skin cancer. Africa means the geographic continent, not WHO’s differently defined African Region. They are not counts of diagnoses or deaths in 2026, and they cannot measure the effect of a machine introduced later. [IARC: Morocco, GLOBOCAN 2024, September 2026 version](https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf) [IARC: Africa, GLOBOCAN 2024, September 2026 version](https://gco.iarc.who.int/media/globocan/factsheets/populations/903-africa-fact-sheet.pdf) [IARC: World, GLOBOCAN 2024, September 2026 version](https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf)",
+      "Morocco’s sheet derives incidence from subnational registry rates applied to the national population and models mortality. These are not a complete enumeration of every case. WHO’s widely cited February 2024 release described the older 2022 global estimates of about 20 million cases and 9.7 million deaths. Reference years, coverage and methodological revisions must be retained; differences between editions should not be presented as a simple rise or fall in risk. [IARC: Morocco, GLOBOCAN 2024, September 2026 version](https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf) [WHO: global cancer burden, 1 February 2024, reporting 2022 estimates](https://www.who.int/news/item/01-02-2024-global-cancer-burden-growing--amidst-mounting-need-for-services)",
+      "[[HELIX49_740]]",
+      "## Potential benefits and the limits of early evidence",
+      "Accurate image guidance and dose shaping aim to protect normal tissue while treating the target. For some patients, an efficient workflow may also reduce time lying still. However, radiotherapy can still cause fatigue, skin reactions and site-specific acute or late effects. Benefits depend on the diagnosis and plan. Helix is a delivery platform within cancer care, which may also involve surgery, medicines and supportive treatment. [Cancer Research UK: image-guided radiotherapy and its limits](https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt) [US National Cancer Institute: radiation therapy, benefits and risks](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy)",
+      "The announcement describes initial clinical experience, not a comparative trial. It supplies no long-term local-control, survival or toxicity results for the three patients. A clinician’s favourable assessment of dose conformity is not equivalent to evidence that Helix improves survival over other appropriate machines. Such comparisons require defined patient groups, treatment details and adequate follow-up. [Accuray: official first clinical treatments announcement, 3 December 2026](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)",
+      "## What Morocco’s contribution means",
+      "The achievement belongs to clinical implementation: a Moroccan team commissioned a new system and began patient care, supported by the local distributor T2S and an international manufacturer. It demonstrates expertise in introducing treatment technology. It does not mean Morocco invented Helix or that access is now universal. Sustainable innovation also requires trained staff, maintenance, quality assurance, referral pathways and affordable access. [Accuray: official first clinical treatments announcement, 3 December 2026](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)",
+      "For patients, the practical questions concern suitability, expected benefit, alternatives, side effects and the full treatment schedule. Those discussions belong with the treating oncology team. Morocco’s first Helix treatments are a meaningful medical-technology milestone when reported with that patient-centred perspective and a clear distinction between promising engineering and demonstrated clinical outcomes."
+    ],
+    "references": [
+      {
+        "name": "Accuray: official first clinical treatments announcement, 3 December 2026",
+        "url": "https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer"
+      },
+      {
+        "name": "Accuray: Helix product features and optional capabilities",
+        "url": "https://www.accuray.com/helix/"
+      },
+      {
+        "name": "US National Cancer Institute: external beam radiation therapy",
+        "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam"
+      },
+      {
+        "name": "Cancer Research UK: image-guided radiotherapy and its limits",
+        "url": "https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt"
+      },
+      {
+        "name": "IARC: Morocco, GLOBOCAN 2024, September 2026 version",
+        "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf"
+      },
+      {
+        "name": "IARC: Africa, GLOBOCAN 2024, September 2026 version",
+        "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/903-africa-fact-sheet.pdf"
+      },
+      {
+        "name": "IARC: World, GLOBOCAN 2024, September 2026 version",
+        "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
+      },
+      {
+        "name": "WHO: global cancer burden, 1 February 2024, reporting 2022 estimates",
+        "url": "https://www.who.int/news/item/01-02-2024-global-cancer-burden-growing--amidst-mounting-need-for-services"
+      },
+      {
+        "name": "Hespress: Moroccan clinic’s first cases, 5 December 2026",
+        "url": "https://en.hespress.com/150537-moroccan-clinic-becomes-first-worldwide-to-treat-patients-with-accurays-new-cancer-therapy-system.html"
+      },
+      {
+        "name": "Mackie: History of tomotherapy, peer-reviewed review, 2006",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16790916/"
+      },
+      {
+        "name": "US National Cancer Institute: radiation therapy, benefits and risks",
+        "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy"
+      }
+    ],
+    "relatedSlugs": [
+      "50-years-cancer-survival-progress-hardest-cancers",
+      "how-much-dna-humans-share-other-species"
+    ],
+    "faq": [
+      {
+        "question": "Was Morocco the first country to use Helix clinically?",
+        "answer": "According to Accuray’s December 3, 2026 announcement, the first patients worldwide were treated at Clinique d’Oncologie Tarik Ibn Ziad in Témara."
+      },
+      {
+        "question": "Which patients were treated first?",
+        "answer": "The clinic’s director reported a head and neck lymphoma, breast cancer and a lower-limb sarcoma. Long-term outcomes were not provided."
+      },
+      {
+        "question": "Does Helix cure cancer in two minutes?",
+        "answer": "No. Two minutes refers to the manufacturer’s minimum beam-on claim, not an appointment, a full course or a guaranteed cure."
+      },
+      {
+        "question": "Does CT guidance mean zero radiation to healthy tissue?",
+        "answer": "No. It helps positioning and treatment accuracy, but normal-tissue exposure and side effects remain possible."
+      },
+      {
+        "question": "Are the cancer figures counts from 2026?",
+        "answer": "No. The table uses IARC estimates for 2024 from September 2026 fact sheets, not diagnoses recorded during 2026."
+      }
+    ],
+    "readingTime": "6 min read"
+  },
+  {
     "id": "735",
     "slug": "eisenkot-government-announcement-netanyahu-knesset-2026",
     "title": "The End of the Netanyahu Era? Eisenkot Announces a Government Awaiting Approval",
