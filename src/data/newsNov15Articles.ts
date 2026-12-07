@@ -1,6 +1,511 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "735",
+    "slug": "eisenkot-government-announcement-netanyahu-knesset-2026",
+    "title": "The End of the Netanyahu Era? Eisenkot Announces a Government Awaiting Approval",
+    "seoTitle": "Eisenkot Announces Government, Knesset Approval Still Ahead",
+    "seoTitleAbsolute": true,
+    "metaDescription": "What Eisenkot’s December 6 announcement means, why Knesset approval matters and why Netanyahu’s departure cannot yet be treated as complete.",
+    "excerpt": "What Eisenkot’s December 6 announcement means, why Knesset approval matters and why Netanyahu’s departure cannot yet be treated as complete.",
+    "category": "World",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/eisenkot-government-announcement-netanyahu-knesset-2026.jpg",
+    "coverAlt": "AI-generated political composite depicting Eisenkot, Netanyahu and the Knesset",
+    "headlineHighlights": {
+      "red": "Netanyahu Era?",
+      "gold": "Eisenkot"
+    },
+    "tags": [
+      "Netanyahu Era?",
+      "World"
+    ],
+    "content": [
+      "Gadi Eisenkot announced on December 6, 2026 that he had assembled a government to put before Israel’s parliament. That is a consequential step toward replacing Benjamin Netanyahu, but it is not a completed transfer of power. At this article’s December 7 verification, parliamentary approval and the swearing-in remained the decisive steps ahead. [Associated Press: Eisenkot announces proposed government, 6 December 2026](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165)",
+      "## What Eisenkot has actually announced",
+      "The published transcript of his telephone conversation with President Isaac Herzog records a notification that he could form a government based on four parties. A notification establishes a political claim and triggers the next institutional stage. It does not establish that every member will support the cabinet when a recorded vote takes place. [Times of Israel: transcript of Eisenkot’s notification to Herzog, 6 December 2026](https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/)",
+      "[[WORLD48_735]]",
+      "## How the election led to this moment",
+      "Following the October 27 election, Herzog gave Eisenkot the formation mandate on November 8. The presidency recorded recommendations from factions representing 67 members for Eisenkot, 46 for Netanyahu and seven who recommended nobody. Those numbers describe presidential consultations, not the final size of a governing coalition. Confusing the two would turn an expression of preference into a fictitious confidence vote. [Presidency of Israel: government formation mandate, 8 November 2026](https://www.president.gov.il/en/president-herzog-tasks-gadi-eisenkot-with-forming-a-government/)",
+      "Israel elects a 120-member Knesset rather than directly electing a prime minister on a separate national ballot. Parliamentary representation and the ability to assemble support therefore matter more than a single party’s finishing position. The presidency explicitly noted that Likud was the largest incoming faction while explaining why Eisenkot received the first opportunity. [Israel Democracy Institute: Knesset and government formation, 2026](https://en.idi.org.il/articles/64066)",
+      "## Why a confidence vote matters",
+      "Basic Law: The Government separates the formation process from the establishment of a cabinet. The proposed government must present its policy guidelines, composition and ministerial responsibilities to the Knesset and obtain its confidence. Only then does the parliamentary proposal become the new governing authority. A press statement cannot substitute for that procedure. [Knesset: Basic Law, The Government](https://m.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawTheGovernment.pdf)",
+      "### A minority government is not an arithmetic impossibility",
+      "A minority cabinet can survive with parliamentary support from outside its participating parties. That support may concern investiture without implying agreement on every future law. Coalition membership, recommendations to the president, abstentions and votes for confidence are different categories. The public record should identify which category each number represents before treating it as a majority. [Israel Democracy Institute: Knesset and government formation, 2026](https://en.idi.org.il/articles/64066)",
+      "## Does Netanyahu remain prime minister?",
+      "The outgoing government continues to perform its functions until a new government is established. This continuity prevents an executive vacuum, although legal restraint applies to caretaker decision-making. At the verification point for this report, describing Netanyahu as already removed would go beyond the confirmed institutional record. The accurate formulation is that Eisenkot is seeking parliamentary approval for a replacement government. [Israel Democracy Institute: caretaker government powers, 2026](https://en.idi.org.il/articles/67148)",
+      "## What would make the political change durable?",
+      "Winning investiture and maintaining a government are separate challenges. A cabinet must handle budgets, legislation and oversight while its partners retain different priorities. Its durability depends on continuing parliamentary cooperation, not simply the symbolism of replacing a long-serving leader. Nor does a change of prime minister by itself establish a change in policy toward Palestinians, regional security or domestic institutions. Those questions require scrutiny of actual decisions. [Israel Democracy Institute: Knesset and government formation, 2026](https://en.idi.org.il/articles/64066) [Israel Democracy Institute: caretaker government powers, 2026](https://en.idi.org.il/articles/67148)",
+      "## What to watch next",
+      "The most useful markers are an official parliamentary sitting, the published confidence result, the cabinet’s sworn composition and its policy programme. They allow readers to distinguish a negotiation breakthrough from the exercise of power. This report is a dated account, not a live result service; later developments should be checked against the Knesset and presidency before interpreting this moment as the definitive end of an era."
+    ],
+    "references": [
+      {
+        "name": "Associated Press: Eisenkot announces proposed government, 6 December 2026",
+        "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165"
+      },
+      {
+        "name": "Times of Israel: transcript of Eisenkot’s notification to Herzog, 6 December 2026",
+        "url": "https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/"
+      },
+      {
+        "name": "Presidency of Israel: government formation mandate, 8 November 2026",
+        "url": "https://www.president.gov.il/en/president-herzog-tasks-gadi-eisenkot-with-forming-a-government/"
+      },
+      {
+        "name": "Israel Democracy Institute: Knesset and government formation, 2026",
+        "url": "https://en.idi.org.il/articles/64066"
+      },
+      {
+        "name": "Knesset: Basic Law, The Government",
+        "url": "https://m.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawTheGovernment.pdf"
+      },
+      {
+        "name": "Israel Democracy Institute: caretaker government powers, 2026",
+        "url": "https://en.idi.org.il/articles/67148"
+      }
+    ],
+    "relatedSlugs": [
+      "syria-liberation-day-2026-two-years-assad-fall",
+      "gambia-marble-voting-system-2026-election"
+    ],
+    "faq": [
+      {
+        "question": "Has Netanyahu officially left office?",
+        "answer": "Not in the institutional record verified for this report on December 7. An announcement is distinct from parliamentary approval and swearing-in."
+      },
+      {
+        "question": "Who gave Eisenkot the formation mandate?",
+        "answer": "President Isaac Herzog, on November 8, 2026."
+      },
+      {
+        "question": "Do the 67 recommendations equal 67 coalition members?",
+        "answer": "No. Presidential recommendations are distinct from coalition membership and confidence votes."
+      },
+      {
+        "question": "Can a minority government take office?",
+        "answer": "Yes, if it obtains the necessary parliamentary confidence, including possible outside support."
+      },
+      {
+        "question": "Is the supplied image documentary evidence?",
+        "answer": "No. It is an AI-generated editorial composite."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "736",
+    "slug": "syria-liberation-day-2026-two-years-assad-fall",
+    "title": "Syria’s Liberation Day: Two Years Since the Fall of the Assad Regime",
+    "seoTitle": "Syria Liberation Day 2026: Two Years After Assad’s Fall",
+    "seoTitleAbsolute": true,
+    "metaDescription": "December 8 marks two years since Assad’s fall. The holiday’s history, reconstruction estimates, refugee returns and the unfinished transition.",
+    "excerpt": "December 8 marks two years since Assad’s fall. The holiday’s history, reconstruction estimates, refugee returns and the unfinished transition.",
+    "category": "World",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/syria-liberation-day-2026-two-years-assad-fall.jpg",
+    "coverAlt": "AI-generated illustration of Syrians with national flags near a mosque and reconstruction work",
+    "headlineHighlights": {
+      "red": "Syria’s Liberation Day",
+      "gold": "Two Years"
+    },
+    "tags": [
+      "Syria’s Liberation Day",
+      "World"
+    ],
+    "content": [
+      "December 8, 2026 marks two years since the fall of Bashar al-Assad’s government. Syria’s Liberation Day commemorates a political rupture that ended the Assad family’s decades of rule, while the country’s recovery remains unfinished. The anniversary brings questions about security, justice, livelihoods and returning home alongside remembrance of a moment many Syrians had long hoped to see. [SANA: December 8 public holiday notice, 3 December 2026](https://sana.sy/presidency/2652292/) [United Nations Secretary-General: first anniversary statement, 8 December 2025](https://www.un.org/sg/en/content/sg/statements/2025-12-08/statement-the-secretary-general-syria)",
+      "## What happened on December 8, 2024?",
+      "Opposition forces entered Damascus as the Assad government collapsed, following a rapid offensive. The fall of the capital ended the governing dynasty that had begun under Hafez al-Assad in 1970. It did not erase the destruction of a conflict that began in 2011, resolve every territorial dispute or automatically create inclusive institutions. A historic turning point and a completed transition are different things. [United Nations Secretary-General: first anniversary statement, 8 December 2025](https://www.un.org/sg/en/content/sg/statements/2025-12-08/statement-the-secretary-general-syria) [Human Rights Watch: Syria one year since Assad’s fall, 8 December 2025](https://www.hrw.org/news/2025/12/08/syria-one-year-since-assads-fall)",
+      "[[WORLD48_736]]",
+      "## Why Liberation Day is an official holiday",
+      "Decree No. 188 of 2025 established December 8 as Liberation Day, separately from Independence Day on April 17 and Revolution Day on March 18. A December 3, 2026 presidency notice confirmed the public-sector holiday for Tuesday, December 8, with provisions for services that must continue operating. These are distinct commemorations with different historical meanings. [SANA: December 8 public holiday notice, 3 December 2026](https://sana.sy/presidency/2652292/) [SANA: official holidays decree, 5 October 2025](https://sana.sy/en/presidency/2270978/)",
+      "The calendar should not be confused with a verified programme of celebrations. SANA reported on December 3 that events scheduled for December 4 were suspended following the deaths of four military officers during a training exercise in Saudi Arabia. That notice does not itself prove that every December 8 event is cancelled. This article does not describe forthcoming gatherings as though they have already happened. [SANA: suspension of December 4 celebrations, 3 December 2026](https://sana.sy/en/syria/2364349/)",
+      "## What does reconstruction really cost?",
+      "The World Bank’s October 21, 2025 assessment estimated direct physical damage during 2011–2024 at US$108 billion and physical reconstruction needs at US$216 billion. The latter is a best estimate within a US$140 billion to US$345 billion range. It is not a bill already paid, a tally of foreign investment received or a measurement of rebuilding completed in 2026. [World Bank: physical damage and reconstruction assessment, 21 October 2025](https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion)",
+      "### Recovery is measured in services as well as buildings",
+      "A repaired building cannot function as a school without teachers, water and safe access. A reopened shop needs electricity, customers and a working payments system. The House of Commons Library’s reconstruction briefing highlights infrastructure, housing and economic governance as interconnected obstacles. Project announcements should therefore be assessed through delivery, access and maintenance rather than investment headlines alone. [House of Commons Library: reconstruction and sanctions briefing](https://commonslibrary.parliament.uk/research-briefings/CBP-10428/)",
+      "## Returning home is not the end of displacement",
+      "UNHCR’s January 2026 operational update recorded more than 1.3 million returns from countries of asylum since the December 2024 transition. That is a dated figure, not a December 2026 total. Returns from abroad and returns by internally displaced people must be counted separately. A crossing home also does not demonstrate that housing, documents, income and personal safety have been restored. [UNHCR: Syria operational update, January 2026](https://data.unhcr.org/en/documents/details/121289)",
+      "## Justice and an inclusive future",
+      "Human Rights Watch’s first-anniversary assessment welcomed opportunities for accountability while documenting serious abuses and shortcomings under the transition. Commemoration must leave space for bereaved families, missing people and communities whose insecurity continued after Assad’s fall. Civilian protection and equal citizenship are standards against which any authority should be evaluated, rather than rewards to be postponed until reconstruction is complete. [Human Rights Watch: Syria one year since Assad’s fall, 8 December 2025](https://www.hrw.org/news/2025/12/08/syria-one-year-since-assads-fall)",
+      "## Two years later: hope with an honest balance sheet",
+      "The anniversary’s significance is strongest when hope is accompanied by a clear account of what remains to be done. Syria’s next chapter depends on institutions people can trust, essential services they can use and recovery that reaches different regions and communities. Our accompanying [electricity project report](/articles/syria-turkiye-500mw-electricity-interconnection-2026/) examines one concrete initiative through that distinction between installed capacity and everyday results."
+    ],
+    "references": [
+      {
+        "name": "SANA: December 8 public holiday notice, 3 December 2026",
+        "url": "https://sana.sy/presidency/2652292/"
+      },
+      {
+        "name": "United Nations Secretary-General: first anniversary statement, 8 December 2025",
+        "url": "https://www.un.org/sg/en/content/sg/statements/2025-12-08/statement-the-secretary-general-syria"
+      },
+      {
+        "name": "Human Rights Watch: Syria one year since Assad’s fall, 8 December 2025",
+        "url": "https://www.hrw.org/news/2025/12/08/syria-one-year-since-assads-fall"
+      },
+      {
+        "name": "SANA: official holidays decree, 5 October 2025",
+        "url": "https://sana.sy/en/presidency/2270978/"
+      },
+      {
+        "name": "SANA: suspension of December 4 celebrations, 3 December 2026",
+        "url": "https://sana.sy/en/syria/2364349/"
+      },
+      {
+        "name": "World Bank: physical damage and reconstruction assessment, 21 October 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion"
+      },
+      {
+        "name": "House of Commons Library: reconstruction and sanctions briefing",
+        "url": "https://commonslibrary.parliament.uk/research-briefings/CBP-10428/"
+      },
+      {
+        "name": "UNHCR: Syria operational update, January 2026",
+        "url": "https://data.unhcr.org/en/documents/details/121289"
+      }
+    ],
+    "relatedSlugs": [
+      "syria-turkiye-500mw-electricity-interconnection-2026",
+      "eisenkot-government-announcement-netanyahu-knesset-2026",
+      "yusra-mardini-sea-rescue-refugee-olympics"
+    ],
+    "faq": [
+      {
+        "question": "When is Syria’s second Liberation Day anniversary?",
+        "answer": "December 8, 2026, two years after the government fell on December 8, 2024."
+      },
+      {
+        "question": "Is it the same as Independence Day?",
+        "answer": "No. Independence Day is April 17; Liberation Day is December 8."
+      },
+      {
+        "question": "Has US$216 billion already been spent?",
+        "answer": "No. It is the World Bank’s estimated physical reconstruction requirement, published in October 2025."
+      },
+      {
+        "question": "Are all celebrations confirmed?",
+        "answer": "No. A holiday notice does not confirm individual events, and December 4 events were separately suspended."
+      },
+      {
+        "question": "Do refugee return figures prove conditions are safe for everyone?",
+        "answer": "No. Return counts do not establish safety, housing or durable reintegration for every individual."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "737",
+    "slug": "gambia-marble-voting-system-2026-election",
+    "title": "Gambia: The Country Where People Vote with Marbles",
+    "seoTitle": "Gambia’s Marble Voting: How It Works and Its 1960 Origins",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How Gambia’s marble-and-drum voting protects choice, its colonial-era origins, counting safeguards and the reported December 2026 election result.",
+    "excerpt": "How Gambia’s marble-and-drum voting protects choice, its colonial-era origins, counting safeguards and the reported December 2026 election result.",
+    "category": "World",
+    "schemaType": "Article",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/gambia-marble-voting-system-2026-election.jpg",
+    "coverAlt": "AI-generated illustration of a Gambian voter placing a marble in a candidate’s ballot drum",
+    "headlineHighlights": {
+      "red": "Gambia",
+      "gold": "Vote with Marbles"
+    },
+    "tags": [
+      "Gambia",
+      "World"
+    ],
+    "content": [
+      "In The Gambia, a vote can be heard before it is counted. A voter receives a marble and drops it into a concealed drum representing a candidate; an internal bell signals that a token has fallen. This is a formal electoral system, not a ceremonial tradition or a substitute for an election. The marble carries the same democratic responsibility as a mark on paper. [Commonwealth: 2021 observer report, IEC voting procedures](https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/2022-06/The%20Gambia%20COG%20Report%20FINAL.pdf) [Commonwealth: 2011 election observer report, voting and secrecy](https://production-new-commonwealth-files.s3.eu-west-2.amazonaws.com/migrated/news-items/documents/TheGambiaPresidentialElection2011Final.pdf)",
+      "## How the marble vote works",
+      "The Independent Electoral Commission’s procedure begins with checking the voter’s eligibility and card. The voter is given one token and enters the private voting compartment. Candidate photographs, symbols and drum colours help identify the options. The voter selects one drum, drops the marble through its tube and leaves. The arrangement is intended to combine a clear choice with secrecy. [Commonwealth: 2021 observer report, IEC voting procedures](https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/2022-06/The%20Gambia%20COG%20Report%20FINAL.pdf)",
+      "[[WORLD48_737]]",
+      "The bell provides an audible indication that a vote has been cast, rather than announcing the candidate’s name. The drums stand behind a screen. Their physical arrangement and the officials’ conduct are essential to secrecy; the sound alone is not a complete safeguard. After voting, officials open the sealed containers and reconcile the count in the presence of authorised representatives and observers. [Commonwealth: 2011 election observer report, voting and secrecy](https://production-new-commonwealth-files.s3.eu-west-2.amazonaws.com/migrated/news-items/documents/TheGambiaPresidentialElection2011Final.pdf)",
+      "## A system rooted in the 1960 election",
+      "A historical study published by Pretoria University Law Press records the drum-and-marble method in the May 1960 House of Representatives election, while the territory was still under British colonial rule. Its design addressed multiple voting as well as the difficulty of using written ballots in a society with limited literacy. It therefore predates independence in 1965. [Pretoria University Law Press: political history and the May 1960 election, 2022](https://www.pulp.up.ac.za/images/edocman/edited-collections/gambia_in_transition/2022%20Gambia%20in%20trans%20chapter%202.pdf)",
+      "### Accessibility without condescension",
+      "Pictures and a physical token can reduce the reading demands of a ballot. That does not mean Gambian voters lack political knowledge, nor that today’s literacy levels are identical to those of 1960. The useful question is how an electoral design enables citizens to express a choice accurately, privately and independently. A familiar method can have practical value without being beyond scrutiny.",
+      "## The December 2026 presidential election",
+      "The IEC scheduled the presidential election for December 5, 2026. On December 6, African Press Agency reported the commission’s declaration of Adama Barrow as winner for a third term. Its compilation put Barrow at 309,774 votes, or 39.3%, and Ousainou Darboe at 272,222, or 34.5%. These are the agency’s reported final figures, not a PRESDA recount or an independently downloaded IEC certification. [Gambia Daily: IEC election readiness statement, December 2026](https://gambiadaily.gov.gm/iec-assures-readiness-for-december-5-presidential-election/) [African Press Agency: IEC result declaration and final compilation, 6 December 2026](https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/)",
+      "The reported outcome is compatible with a single-round plurality election: the leading candidate can win without receiving more than half of valid votes. A percentage below 50% is therefore not, by itself, evidence of an incomplete result. Whether an election was administered fairly requires separate examination of the register, campaign conditions, voting, counting, complaints and legal remedies. [African Press Agency: IEC result declaration and final compilation, 6 December 2026](https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/)",
+      "## What observers can and cannot establish",
+      "The Commonwealth observed marble voting again in 2026. Its earlier assessments found that the system could support an orderly, visible count, while recommending continued discussion of its practical limitations. Observing polling is only one part of evaluating an election. A smooth day at the drums does not answer every question about access to media, the use of state resources or the independence of dispute resolution. [Commonwealth: 2011 election observer report, voting and secrecy](https://production-new-commonwealth-files.s3.eu-west-2.amazonaws.com/migrated/news-items/documents/TheGambiaPresidentialElection2011Final.pdf) [Commonwealth: observing marble voting in the 2026 presidential election](https://thecommonwealth.org/news/marble-voting-begins-gambia-commonwealth-teams-observe-presidential-polls) [European External Action Service: 2026 election observation mission](https://www.eeas.europa.eu/eom-gambia-2026/about-eom-gambia-2026_en)",
+      "## Why the system still deserves attention",
+      "The marble ballot challenges the assumption that credible elections require the same technology everywhere. Trust depends on rules, equal participation, secrecy, verifiable counts and meaningful remedies. The Gambia’s distinctive equipment makes these principles tangible. Its story is most informative when the ingenuity of the method and the wider responsibilities of democratic institutions remain in the same frame."
+    ],
+    "references": [
+      {
+        "name": "Commonwealth: 2021 observer report, IEC voting procedures",
+        "url": "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/2022-06/The%20Gambia%20COG%20Report%20FINAL.pdf"
+      },
+      {
+        "name": "Commonwealth: 2011 election observer report, voting and secrecy",
+        "url": "https://production-new-commonwealth-files.s3.eu-west-2.amazonaws.com/migrated/news-items/documents/TheGambiaPresidentialElection2011Final.pdf"
+      },
+      {
+        "name": "Pretoria University Law Press: political history and the May 1960 election, 2022",
+        "url": "https://www.pulp.up.ac.za/images/edocman/edited-collections/gambia_in_transition/2022%20Gambia%20in%20trans%20chapter%202.pdf"
+      },
+      {
+        "name": "Gambia Daily: IEC election readiness statement, December 2026",
+        "url": "https://gambiadaily.gov.gm/iec-assures-readiness-for-december-5-presidential-election/"
+      },
+      {
+        "name": "African Press Agency: IEC result declaration and final compilation, 6 December 2026",
+        "url": "https://apanews.net/barrow-leads-full-gambia-vote-tally-ahead-of-official-declaration/"
+      },
+      {
+        "name": "Commonwealth: observing marble voting in the 2026 presidential election",
+        "url": "https://thecommonwealth.org/news/marble-voting-begins-gambia-commonwealth-teams-observe-presidential-polls"
+      },
+      {
+        "name": "European External Action Service: 2026 election observation mission",
+        "url": "https://www.eeas.europa.eu/eom-gambia-2026/about-eom-gambia-2026_en"
+      }
+    ],
+    "relatedSlugs": [
+      "eisenkot-government-announcement-netanyahu-knesset-2026",
+      "kanem-bornu-empire-lake-chad-history"
+    ],
+    "faq": [
+      {
+        "question": "Why does Gambia use marbles?",
+        "answer": "The system supports a clear, accessible choice without relying on written ballots and includes safeguards against multiple voting."
+      },
+      {
+        "question": "When was it introduced?",
+        "answer": "Its use is documented in the May 1960 election, before independence in 1965."
+      },
+      {
+        "question": "Does the bell reveal the candidate?",
+        "answer": "It signals a token falling. The drums are concealed, and their arrangement and official conduct must protect secrecy."
+      },
+      {
+        "question": "Must the winner exceed 50%?",
+        "answer": "No. The presidential system is single-round plurality, so the leading candidate can win with less than half the valid votes."
+      },
+      {
+        "question": "Who won in December 2026?",
+        "answer": "African Press Agency reported the IEC’s December 6 declaration of Adama Barrow, with 39.3% of valid votes."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "738",
+    "slug": "syria-turkiye-500mw-electricity-interconnection-2026",
+    "title": "Syria and Türkiye Launch a 500-Megawatt Electricity Interconnection",
+    "seoTitle": "Syria–Türkiye 500 MW Power Link: Capacity and Delivery",
+    "seoTitleAbsolute": true,
+    "metaDescription": "The Birecik–Aleppo electricity link opened on December 6, 2026. Its 500 MW capacity, initial 250 MW imports and what it means for recovery.",
+    "excerpt": "The Birecik–Aleppo electricity link opened on December 6, 2026. Its 500 MW capacity, initial 250 MW imports and what it means for recovery.",
+    "category": "World",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/syria-turkiye-500mw-electricity-interconnection-2026.jpg",
+    "coverAlt": "AI-generated illustration of Syrian and Turkish workers beside a cross-border electricity network",
+    "headlineHighlights": {
+      "red": "Syria and Türkiye",
+      "gold": "500-Megawatt"
+    },
+    "tags": [
+      "Syria and Türkiye",
+      "World"
+    ],
+    "content": [
+      "Syria and Türkiye inaugurated a 500-megawatt electricity interconnection on December 6, 2026, linking Birecik with the Aleppo (F) substation. The project expands the route for importing power into Syria. Its headline capacity should not be mistaken for an immediate, continuous 500 MW delivery: Syria’s energy minister said initial imports were 250 MW, with a target of reaching 500 MW within two weeks. [SANA: inauguration, initial imports and targets, 6 December 2026](https://sana.sy/en/investment/2365108/) [Türkiye Ministry of Energy: Birecik–Aleppo line and operating agreement, 6 December 2026](https://enerji.gov.tr/haber-detay?id=31998)",
+      "## What was inaugurated in Aleppo?",
+      "Syrian Energy Minister Mohammad al-Bashir and Turkish Energy Minister Alparslan Bayraktar attended the inauguration. SANA describes a cross-border transmission connection rather than a new Syrian generating station. Electricity produced elsewhere enters the Syrian network through the interconnector, then depends on substations and local distribution equipment to reach users. Rebuilding that final chain remains essential. [SANA: inauguration, initial imports and targets, 6 December 2026](https://sana.sy/en/investment/2365108/)",
+      "[[WORLD48_738]]",
+      "Türkiye’s energy ministry said the line raised its combined electricity export capacity to Syria to more than 800 MW. That wider figure covers multiple links and must not be added again to the new line’s capacity. The ministry also reported an operating agreement between TEİAŞ and Syria’s electricity company covering coordinated, safe operation. Capacity and operating rules describe different parts of the same project. [Türkiye Ministry of Energy: Birecik–Aleppo line and operating agreement, 6 December 2026](https://enerji.gov.tr/haber-detay?id=31998)",
+      "## What do 500 MW and 400 kV mean?",
+      "The Mediterranean transmission operators’ technical planning document describes the existing Birecik–Aleppo connection as a 400-kilovolt alternating-current overhead line. Voltage is the electrical potential used to move power; megawatts measure the rate of transfer. Neither number is an amount of electricity accumulated over time. That energy would be measured in megawatt-hours or kilowatt-hours. [Med-TSO: Syria–Türkiye interconnection technical planning document](https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf)",
+      "### Capacity is not a household supply guarantee",
+      "Available imports change with dispatch, maintenance and the condition of the receiving grid. The number of households that can benefit also depends on consumption, industrial demand, losses and how electricity is allocated. Converting 500 MW into a precise number of homes without those assumptions would give readers a misleading impression of certainty. A national capacity increase cannot establish every neighbourhood’s daily service hours.",
+      "## Why the grid matters to reconstruction",
+      "The World Bank’s June 2025 electricity assessment described damaged substations, high losses and shortages of maintenance and spare parts. Reliable power supports water pumping, hospitals, food storage and business activity. More imported electricity can help these services, but it does not automatically repair the local wires, transformers and institutions that determine whether the additional power is usable. [World Bank: US$146 million electricity grant, 25 June 2025](https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development)",
+      "A separate US$146 million World Bank grant approved in June 2025 supports Syria’s electricity emergency project, including rehabilitation of transmission lines and substations. It is relevant context, not the stated price of this December 2026 interconnector. Treating the grant as the cost of the inauguration would conflate different financial and project records. [World Bank: US$146 million electricity grant, 25 June 2025](https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development)",
+      "## Targets should be tested against delivery",
+      "SANA attributed an expectation of around 20 hours of daily supply in Aleppo to the Syrian minister. Such an expectation is an official target, not independently measured continuity across the city. The broader reconstruction estimate also remains an assessment of needs rather than evidence of works completed. Both distinctions matter when families and businesses make decisions based on promised improvements. [SANA: inauguration, initial imports and targets, 6 December 2026](https://sana.sy/en/investment/2365108/) [World Bank: physical damage and reconstruction assessment, October 2025](https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion)",
+      "## What would demonstrate lasting success?",
+      "The next useful evidence is sustained transfer data, outage records, local voltage quality and reliable access for essential services. Transparent tariffs and maintenance funding matter alongside engineering. The connection is a concrete step in Syria’s recovery, but its value will ultimately appear in the services people receive. Our [Liberation Day feature](/articles/syria-liberation-day-2026-two-years-assad-fall/) places that recovery in the wider history of the two years since Assad’s fall."
+    ],
+    "references": [
+      {
+        "name": "SANA: inauguration, initial imports and targets, 6 December 2026",
+        "url": "https://sana.sy/en/investment/2365108/"
+      },
+      {
+        "name": "Türkiye Ministry of Energy: Birecik–Aleppo line and operating agreement, 6 December 2026",
+        "url": "https://enerji.gov.tr/haber-detay?id=31998"
+      },
+      {
+        "name": "Med-TSO: Syria–Türkiye interconnection technical planning document",
+        "url": "https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf"
+      },
+      {
+        "name": "World Bank: US$146 million electricity grant, 25 June 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development"
+      },
+      {
+        "name": "World Bank: physical damage and reconstruction assessment, October 2025",
+        "url": "https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion"
+      },
+      {
+        "name": "Anadolu: commissioning and combined export capacity, 6 December 2026",
+        "url": "https://www.aa.com.tr/en/energy/electricity/turkiye-commissions-500-mw-power-line-to-syria-tripling-export-capacity/61408"
+      }
+    ],
+    "relatedSlugs": [
+      "syria-liberation-day-2026-two-years-assad-fall",
+      "global-oil-prices-demand-concerns-december-2026"
+    ],
+    "faq": [
+      {
+        "question": "Is this a new power station?",
+        "answer": "No. It is a cross-border electricity transmission interconnection."
+      },
+      {
+        "question": "Were 500 MW delivered immediately?",
+        "answer": "Syria’s minister reported 250 MW initially, with 500 MW targeted within two weeks."
+      },
+      {
+        "question": "Does 500 MW mean 500 megawatt-hours?",
+        "answer": "No. MW measures power; MWh measures energy transferred over time."
+      },
+      {
+        "question": "Is 20-hour supply in Aleppo already independently verified?",
+        "answer": "No. It was an official expectation, not an independently verified citywide service measurement."
+      },
+      {
+        "question": "Is the US$146 million World Bank grant the cost of this line?",
+        "answer": "No. It funds a separate electricity emergency programme and should not be presented as this inauguration’s price."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "739",
+    "slug": "kimi-antonelli-2026-formula-one-world-champion",
+    "title": "Kimi Antonelli: The Young Italian Who Became Formula 1 World Champion",
+    "seoTitle": "Kimi Antonelli: 2026 F1 Champion, Career and Verified Stats",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Kimi Antonelli’s path from Bologna to the 2026 F1 title: 442 points, 10 Grand Prix wins and the final FIA results, with career context.",
+    "excerpt": "Kimi Antonelli’s path from Bologna to the 2026 F1 title: 442 points, 10 Grand Prix wins and the final FIA results, with career context.",
+    "category": "Sport",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/kimi-antonelli-2026-formula-one-world-champion.jpg",
+    "coverAlt": "AI-generated illustration of Kimi Antonelli with an Italian flag and trophy beside a Mercedes race car",
+    "headlineHighlights": {
+      "red": "Kimi Antonelli",
+      "gold": "World Champion"
+    },
+    "tags": [
+      "Kimi Antonelli",
+      "Sport"
+    ],
+    "content": [
+      "Kimi Antonelli finished the 2026 Formula 1 season as world champion, with 442 points for Mercedes in the FIA’s final championship document. At 20, the Italian had already secured the title before Abu Dhabi. The achievement is remarkable enough without confusing a season championship with victory in the final race, which he finished third. [FIA: final championship points, Abu Dhabi, document 64, 6 December 2026](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf) [FIA: final Abu Dhabi race classification, document 63, 6 December 2026](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf)",
+      "## From Bologna to the Mercedes programme",
+      "Andrea Kimi Antonelli was born in Bologna on August 25, 2006. His progression began in karting, where close racing, braking precision and rapid decisions became foundations for single-seaters. Mercedes brought him into its junior programme in April 2019, when he was 12. His later ascent was fast, but it rested on years of competition and structured support rather than a sudden discovery in Formula 1. [Mercedes-AMG PETRONAS: Antonelli’s career milestones](https://www.mercedesamgf1.com/drivers/driver/andrea-kimi-antonelli)",
+      "[[WORLD48_739]]",
+      "## The junior titles behind the promotion",
+      "He won the Italian and German Formula 4 championships in 2022, followed by the Formula Regional Middle East and European titles in 2023. Those categories demand more than outright speed: drivers learn tyre management, changing conditions and the consequences of small errors. The sequence explains the confidence behind his accelerated progression, without making promotion an inevitable reward for a junior title. [Mercedes-AMG PETRONAS: Antonelli’s career milestones](https://www.mercedesamgf1.com/drivers/driver/andrea-kimi-antonelli)",
+      "Antonelli then moved to Formula 2 in 2024. The series’ own retrospective highlights two distinct victories: the wet Silverstone Sprint and the Budapest Feature Race. The first tested control and restarts in difficult conditions; the second required strategy and progress through the field. They demonstrated different skills, a more useful account of development than treating every win as the same achievement. [FIA Formula 2: Antonelli’s 2024 racing highlights](https://www.fiaformula2.com/en/latest/article/kimi-antonellis-top-f2-moments-wins-wet-weather-magic-and-more.44hnwg0YVs5DlNQFsmsZ8W)",
+      "## A rookie year before a championship year",
+      "His Formula 1 race debut came with Mercedes in Australia in 2025. Formula 1’s profile records three podiums and 150 points in that rookie season. Those results matter because 2026 was his second campaign, not his first exposure to the championship. A young driver’s mistakes and uneven weekends are part of the evidence of learning, rather than details that need to disappear from a success story. [Formula 1: official driver biography and completed 2026 season statistics](https://www.formula1.com/en/drivers/kimi-antonelli)",
+      "## How Antonelli became world champion",
+      "The title was settled at the Mexico City Grand Prix on November 1, 2026. The FIA’s race report, published November 2, confirmed that third place secured his first drivers’ championship and made him the youngest champion in Formula 1 history. Winning the title did not require winning that race. The distinction illustrates the central discipline of a championship: taking sufficient points when victory is unnecessary or unavailable. [FIA: youngest champion confirmed in Mexico City, 2 November 2026](https://www.fia.com/news/f1-antonelli-crowned-f1s-youngest-world-champion-verstappen-wins-mexico-city)",
+      "### Reading the final statistics correctly",
+      "The final FIA table lists Antonelli on 442 points, ahead of Max Verstappen on 341 and George Russell on 294. Formula 1’s season profile records 10 Grand Prix wins, 18 Grand Prix podiums and seven Grand Prix poles across 23 races. Sprint results are a separate statistical category: his season included one Sprint win. Combining Sprint wins with Grand Prix wins would inflate the headline total. [FIA: final championship points, Abu Dhabi, document 64, 6 December 2026](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf) [Formula 1: official driver biography and completed 2026 season statistics](https://www.formula1.com/en/drivers/kimi-antonelli)",
+      "## Abu Dhabi was a podium, not another win",
+      "The FIA’s final Abu Dhabi classification, issued December 6 at 22:45, places Verstappen first, Oscar Piastri second and Antonelli third. The championship document followed at 22:55. Keeping these final records separate from previews and early race commentary avoids turning a championship celebration into a false race result. The supplied illustration is likewise a conceptual celebration, not proof of a particular trophy presentation. [FIA: final Abu Dhabi race classification, document 63, 6 December 2026](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf)",
+      "## What his breakthrough means for Italian racing",
+      "Antonelli became Italy’s first drivers’ champion since Alberto Ascari in 1953. That historical gap gives his success national significance, but does not diminish the international team effort behind it. Engineering, strategy, reliability and the driver’s execution all contributed. His next seasons will be new competitions, not an automatic continuation of 2026. The verified achievement is already substantial: a first world title earned in his second Formula 1 season. [Abu Dhabi Media Office: finale and championship context, 6 December 2026](https://www.mediaoffice.abudhabi/en/sport/hamdan-bin-mohamed-bin-zayed-presents-18th-formula-1-etihad-airways-abu-dhabi-grand-prix-trophy-to-max-verstappen/)"
+    ],
+    "references": [
+      {
+        "name": "FIA: final championship points, Abu Dhabi, document 64, 6 December 2026",
+        "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf"
+      },
+      {
+        "name": "FIA: final Abu Dhabi race classification, document 63, 6 December 2026",
+        "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf"
+      },
+      {
+        "name": "Mercedes-AMG PETRONAS: Antonelli’s career milestones",
+        "url": "https://www.mercedesamgf1.com/drivers/driver/andrea-kimi-antonelli"
+      },
+      {
+        "name": "FIA Formula 2: Antonelli’s 2024 racing highlights",
+        "url": "https://www.fiaformula2.com/en/latest/article/kimi-antonellis-top-f2-moments-wins-wet-weather-magic-and-more.44hnwg0YVs5DlNQFsmsZ8W"
+      },
+      {
+        "name": "Formula 1: official driver biography and completed 2026 season statistics",
+        "url": "https://www.formula1.com/en/drivers/kimi-antonelli"
+      },
+      {
+        "name": "FIA: youngest champion confirmed in Mexico City, 2 November 2026",
+        "url": "https://www.fia.com/news/f1-antonelli-crowned-f1s-youngest-world-champion-verstappen-wins-mexico-city"
+      },
+      {
+        "name": "Abu Dhabi Media Office: finale and championship context, 6 December 2026",
+        "url": "https://www.mediaoffice.abudhabi/en/sport/hamdan-bin-mohamed-bin-zayed-presents-18th-formula-1-etihad-airways-abu-dhabi-grand-prix-trophy-to-max-verstappen/"
+      }
+    ],
+    "relatedSlugs": [
+      "enzo-ferrari-racing-driver-automotive-legend",
+      "achraf-hakimi-caf-african-player-year-2026"
+    ],
+    "faq": [
+      {
+        "question": "Did Antonelli win the 2026 world title?",
+        "answer": "Yes. The FIA’s final championship document records him first with 442 points."
+      },
+      {
+        "question": "When did he secure the championship?",
+        "answer": "At the Mexico City Grand Prix on November 1, 2026; the FIA published its report on November 2."
+      },
+      {
+        "question": "How many Grand Prix wins did he have in 2026?",
+        "answer": "Ten, according to Formula 1’s completed-season profile. His one Sprint win is counted separately."
+      },
+      {
+        "question": "Did he win the Abu Dhabi finale?",
+        "answer": "No. He finished third behind Max Verstappen and Oscar Piastri in the final FIA classification."
+      },
+      {
+        "question": "Was 2026 his debut season?",
+        "answer": "No. He made his Formula 1 race debut with Mercedes in Australia in 2025."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
     "id": "730",
     "slug": "adhd-adults-attention-executive-function-hyperfocus",
     "title": "ADHD: Understanding Attention, Executive Function and the Adult Brain",

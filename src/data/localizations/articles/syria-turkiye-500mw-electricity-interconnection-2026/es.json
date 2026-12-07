@@ -1,0 +1,182 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/syria-turkiye-500mw-electricity-interconnection-2026/",
+  "path": "/es/articles/syria-turkiye-500mw-electricity-interconnection-2026/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-07",
+    "terminologyChecked": true
+  },
+  "title": "Siria y Turquía inauguran una interconexión eléctrica de 500 megavatios",
+  "seoTitle": "Siria y Turquía: nueva conexión eléctrica de 500 MW",
+  "seoTitleAbsolute": true,
+  "description": "El enlace Birecik–Alepo abrió el 6 de diciembre de 2026: capacidad de 500 MW, importación inicial de 250 MW y su papel en la recuperación.",
+  "excerpt": "El enlace Birecik–Alepo abrió el 6 de diciembre de 2026: capacidad de 500 MW, importación inicial de 250 MW y su papel en la recuperación.",
+  "headlineHighlights": {
+    "red": "Siria y Turquía",
+    "gold": "500 megavatios"
+  },
+  "keywords": [
+    "Siria y Turquía",
+    "500 megavatios"
+  ],
+  "searchIntent": "El enlace Birecik–Alepo abrió el 6 de diciembre de 2026: capacidad de 500 MW, importación inicial de 250 MW y su papel en la recuperación.",
+  "category": "World",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "image": {
+    "src": "/articles/syria-turkiye-500mw-electricity-interconnection-2026.jpg",
+    "alt": "Ilustración generada con IA de trabajadores sirios y turcos junto a una red eléctrica",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Siria y Turquía inauguraron el 6 de diciembre de 2026 una interconexión eléctrica de 500 megavatios entre Birecik y la subestación Alepo (F). Amplía la capacidad de importación, pero no significa una entrega inmediata y continua de 500 MW: el ministro sirio anunció un flujo inicial de 250 MW, con el objetivo de llegar a 500 en dos semanas. [Fuente · sana.sy](https://sana.sy/en/investment/2365108/) [Fuente · enerji.gov.tr](https://enerji.gov.tr/haber-detay?id=31998)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué se inauguró en Alepo"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los ministros Mohammad al-Bashir y Alparslan Bayraktar asistieron a la inauguración. SANA describe una conexión de transporte transfronteriza, no una nueva central generadora siria. La electricidad importada necesita subestaciones y redes de distribución locales para llegar a los usuarios. Reparar esa cadena final sigue siendo esencial. [Fuente · sana.sy](https://sana.sy/en/investment/2365108/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[WORLD48_738]]",
+      "caption": "Interconexión: datos confirmados",
+      "headings": [
+        "Característica",
+        "Alcance"
+      ],
+      "rows": [
+        [
+          "Inauguración",
+          "6 de diciembre de 2026"
+        ],
+        [
+          "Ruta",
+          "Birecik a Alepo (F)"
+        ],
+        [
+          "Capacidad nominal",
+          "500 MW"
+        ],
+        [
+          "Importación inicial",
+          "250 MW según el ministro sirio"
+        ],
+        [
+          "Objetivo",
+          "500 MW en dos semanas desde la inauguración"
+        ],
+        [
+          "Capacidad turca conjunta",
+          "Más de 800 MW entre enlaces, según el ministerio turco"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El ministerio turco afirmó que la conexión elevó la capacidad conjunta de exportación a Siria a más de 800 MW. Esa cifra incluye varios enlaces y no debe sumarse otra vez a los 500 MW nuevos. También informó de un acuerdo operativo entre TEİAŞ y la compañía siria para una gestión coordinada y segura. [Fuente · enerji.gov.tr](https://enerji.gov.tr/haber-detay?id=31998)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué significan 500 MW y 400 kV"
+    },
+    {
+      "type": "paragraph",
+      "text": "El documento técnico de los operadores mediterráneos describe el enlace existente Birecik–Alepo como una línea aérea de corriente alterna de 400 kilovoltios. La tensión y la potencia transferida son magnitudes distintas. Ninguna representa energía acumulada, que se mide en megavatios-hora o kilovatios-hora. [Fuente · mediterranean-electricity-interconnection-perspective-2025.med-tso.org](https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf)"
+    },
+    {
+      "type": "subheading",
+      "text": "La capacidad no garantiza cada suministro"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las importaciones varían con la operación, el mantenimiento y el estado de la red receptora. Los hogares beneficiados dependen del consumo, la industria, las pérdidas y el reparto. Convertir 500 MW en una cifra exacta de viviendas sin esas hipótesis sería engañoso. Más capacidad nacional no garantiza las horas de servicio de cada barrio."
+    },
+    {
+      "type": "heading",
+      "text": "Por qué la red importa para reconstruir"
+    },
+    {
+      "type": "paragraph",
+      "text": "La evaluación eléctrica del Banco Mundial de junio de 2025 describió subestaciones dañadas, pérdidas elevadas y falta de mantenimiento y repuestos. La energía fiable sostiene agua, hospitales, conservación de alimentos y empresas. Importar más puede ayudar, pero no repara automáticamente cables, transformadores ni instituciones que permiten aprovecharla. [Fuente · www.worldbank.org](https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una subvención separada del Banco Mundial de 146 millones de dólares, aprobada en junio de 2025, respalda el proyecto eléctrico de emergencia sirio, incluidas líneas y subestaciones. Es contexto relevante, no el precio anunciado de esta interconexión de diciembre de 2026. Equipararlos mezclaría expedientes distintos. [Fuente · www.worldbank.org](https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development)"
+    },
+    {
+      "type": "heading",
+      "text": "Contrastar objetivos y resultados"
+    },
+    {
+      "type": "paragraph",
+      "text": "SANA atribuyó al ministro sirio la expectativa de unas veinte horas diarias de suministro en Alepo. Es un objetivo oficial, no una medición independiente en toda la ciudad. La estimación general de reconstrucción también mide necesidades, no obras terminadas. La distinción importa a familias y empresas que deciden según las mejoras prometidas. [Fuente · sana.sy](https://sana.sy/en/investment/2365108/) [Fuente · www.worldbank.org](https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion)"
+    },
+    {
+      "type": "heading",
+      "text": "Cómo medir un éxito duradero"
+    },
+    {
+      "type": "paragraph",
+      "text": "La siguiente evidencia útil será el flujo sostenido, los registros de cortes, la calidad de tensión y el acceso de servicios esenciales. Tarifas transparentes y mantenimiento importan junto a la ingeniería. Su valor se verá en los servicios recibidos. Nuestro [artículo del Día de la Liberación](/articles/syria-liberation-day-2026-two-years-assad-fall/) sitúa la recuperación en los dos años desde la caída de Assad."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · sana.sy",
+      "url": "https://sana.sy/en/investment/2365108/"
+    },
+    {
+      "label": "Fuente · enerji.gov.tr",
+      "url": "https://enerji.gov.tr/haber-detay?id=31998"
+    },
+    {
+      "label": "Fuente · mediterranean-electricity-interconnection-perspective-2025.med-tso.org",
+      "url": "https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf"
+    },
+    {
+      "label": "Fuente · www.worldbank.org",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development"
+    },
+    {
+      "label": "Fuente · www.worldbank.org",
+      "url": "https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion"
+    },
+    {
+      "label": "Fuente · www.aa.com.tr",
+      "url": "https://www.aa.com.tr/en/energy/electricity/turkiye-commissions-500-mw-power-line-to-syria-tripling-export-capacity/61408"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Es una central nueva?",
+      "answer": "No. Es una interconexión transfronteriza de transporte eléctrico."
+    },
+    {
+      "question": "¿Se entregaron 500 MW inmediatamente?",
+      "answer": "El ministro sirio indicó 250 MW iniciales y un objetivo de 500 en dos semanas."
+    },
+    {
+      "question": "¿500 MW equivalen a 500 MWh?",
+      "answer": "No. MW mide potencia; MWh mide energía transferida durante un tiempo."
+    },
+    {
+      "question": "¿Están verificadas veinte horas de suministro en todo Alepo?",
+      "answer": "No. Era una expectativa oficial, no una medición independiente para toda la ciudad."
+    },
+    {
+      "question": "¿La subvención de 146 millones es el precio de esta línea?",
+      "answer": "No. Financia un programa eléctrico de emergencia separado y no debe presentarse como el precio de esta inauguración."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

@@ -8,6 +8,174 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[WORLD48_735]]": {
+    "caption": "Government formation: verified distinctions",
+    "headers": [
+      "Milestone",
+      "Status at verification on 7 December 2026"
+    ],
+    "rows": [
+      [
+        "Election",
+        "27 October 2026"
+      ],
+      [
+        "Mandate",
+        "Herzog appointed Eisenkot on 8 November"
+      ],
+      [
+        "Announcement",
+        "6 December, proposed government"
+      ],
+      [
+        "Transfer of power",
+        "Requires parliamentary approval and swearing-in"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[WORLD48_736]]": {
+    "caption": "Anniversary and recovery: dated key facts",
+    "headers": [
+      "Measure",
+      "Verified scope"
+    ],
+    "rows": [
+      [
+        "Fall of the government",
+        "8 December 2024"
+      ],
+      [
+        "Second anniversary",
+        "8 December 2026"
+      ],
+      [
+        "Physical damage",
+        "US$108 billion, World Bank assessment of 2011–2024"
+      ],
+      [
+        "Reconstruction needs",
+        "US$216 billion best estimate, published October 2025"
+      ],
+      [
+        "Interpretation",
+        "Estimated needs, not money spent or recovery completed"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[WORLD48_737]]": {
+    "caption": "Marble voting: key facts",
+    "headers": [
+      "Feature",
+      "Explanation"
+    ],
+    "rows": [
+      [
+        "Documented origin",
+        "May 1960 House of Representatives election"
+      ],
+      [
+        "Ballot",
+        "One marble per voter"
+      ],
+      [
+        "Choice",
+        "Candidate-specific drum inside a private compartment"
+      ],
+      [
+        "Signal",
+        "Internal bell indicates a token has fallen"
+      ],
+      [
+        "2026 election",
+        "December 5; Barrow declared winner according to APA on December 6"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[WORLD48_738]]": {
+    "caption": "Electricity interconnection: what is confirmed",
+    "headers": [
+      "Specification",
+      "Scope"
+    ],
+    "rows": [
+      [
+        "Inauguration",
+        "6 December 2026"
+      ],
+      [
+        "Route",
+        "Birecik to Aleppo (F)"
+      ],
+      [
+        "Headline capacity",
+        "500 MW"
+      ],
+      [
+        "Initial imports",
+        "250 MW, according to Syria’s minister"
+      ],
+      [
+        "Scale-up target",
+        "500 MW within two weeks of inauguration"
+      ],
+      [
+        "Combined Turkish export capacity",
+        "More than 800 MW across links, according to Türkiye’s ministry"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[WORLD48_739]]": {
+    "caption": "Antonelli: completed 2026 season",
+    "headers": [
+      "Statistic",
+      "Verified result"
+    ],
+    "rows": [
+      [
+        "Drivers’ championship",
+        "1st, 442 points"
+      ],
+      [
+        "Grand Prix starts",
+        "23"
+      ],
+      [
+        "Grand Prix wins",
+        "10"
+      ],
+      [
+        "Grand Prix podiums",
+        "18"
+      ],
+      [
+        "Grand Prix poles",
+        "7"
+      ],
+      [
+        "Sprint wins",
+        "1, recorded separately"
+      ],
+      [
+        "Abu Dhabi finale",
+        "3rd, final FIA classification"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[MIND47_730]]": {
     "caption": "Key facts about adult ADHD",
     "headers": [
