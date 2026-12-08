@@ -1,0 +1,174 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/nasa-roman-space-telescope-first-images-december-2026/",
+  "path": "/es/articles/nasa-roman-space-telescope-first-images-december-2026/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-08",
+    "terminologyChecked": true
+  },
+  "title": "La NASA revela las primeras imágenes del telescopio espacial Roman",
+  "seoTitle": "La NASA publica las primeras imágenes de Roman",
+  "seoTitleAbsolute": true,
+  "description": "La NASA publicó las primeras imágenes de Roman el 7 de diciembre de 2026. Galerías reales, observaciones panorámicas y límites científicos.",
+  "excerpt": "La NASA publicó las primeras imágenes de Roman el 7 de diciembre de 2026. Galerías reales, observaciones panorámicas y límites científicos.",
+  "headlineHighlights": {
+    "red": "NASA",
+    "gold": "Roman"
+  },
+  "keywords": [
+    "NASA",
+    "Roman"
+  ],
+  "searchIntent": "La NASA publicó las primeras imágenes de Roman el 7 de diciembre de 2026. Galerías reales, observaciones panorámicas y límites científicos.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "image": {
+    "src": "/articles/nasa-roman-space-telescope-first-images-december-2026.jpg",
+    "alt": "Ilustración editorial de IA del telescopio Roman sobre un fondo espacial estilizado",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "La NASA publicó las primeras imágenes del telescopio espacial Nancy Grace Roman el 7 de diciembre de 2026, con siete vistas presentadas en la reunión de la American Geophysical Union en San Francisco. Son observaciones reales, no solo una presentación de una misión futura. Roman despegó el 30 de agosto de 2026. Continúa su puesta en servicio, con operaciones científicas completas previstas para el 1 de enero de 2027. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)"
+    },
+    {
+      "type": "heading",
+      "text": "Una primera mirada panorámica"
+    },
+    {
+      "type": "paragraph",
+      "text": "La galería oficial abarca viveros estelares, el centro galáctico y galaxias lejanas. La importancia de Roman no es solo estética. Combinar un campo amplio con detalle permite relacionar objetos y entorno y estudiar numerosos objetivos con eficiencia. Una región aislada resulta útil; una panorámica nítida también revela el sistema mayor al que pertenece. [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Fuente · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEWS50_745]]",
+      "caption": "Roman: hitos verificados",
+      "headings": [
+        "Hito",
+        "Detalle"
+      ],
+      "rows": [
+        [
+          "Lanzamiento",
+          "30 de agosto de 2026"
+        ],
+        [
+          "Primeras imágenes",
+          "7 de diciembre de 2026; siete vistas"
+        ],
+        [
+          "Mosaico de Carina",
+          "Más de mil millones de píxeles; 9 horas"
+        ],
+        [
+          "Núcleo galáctico",
+          "28 campos; unos 300 millones de estrellas"
+        ],
+        [
+          "Operaciones científicas completas",
+          "Previstas para el 1 de enero de 2027"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Carina y la Vía Láctea: escala y contexto"
+    },
+    {
+      "type": "paragraph",
+      "text": "El mosaico del complejo de Carina supera los mil millones de píxeles y reúne observaciones de nueve horas. El infrarrojo revela estructuras tras parte del polvo. La NASA identifica la burbuja Gum 31, esculpida por estrellas masivas. Es una sección del complejo, no una imagen de todo el universo ni un mapa completo de la Vía Láctea. [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Fuente · science.nasa.gov](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El mosaico del núcleo de la Vía Láctea combina 28 campos y contiene unos 300 millones de estrellas. La cifra pertenece al mosaico, no a 300 millones de planetas descubiertos. El estudio temporal del bulbo galáctico revisitará parte de la región. Observar variaciones de brillo con el tiempo es distinto de producir una única imagen detallada. [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/)"
+    },
+    {
+      "type": "heading",
+      "text": "Cómo obtiene Roman sus vistas"
+    },
+    {
+      "type": "paragraph",
+      "text": "El Wide Field Instrument es el instrumento principal de sondeo: una cámara infrarroja de unos 300 megapíxeles con 18 detectores. Un mosaico une varios apuntados y puede superar ampliamente una exposición. El observatorio opera cerca de L2 Sol–Tierra, a unos 1,6 millones de kilómetros. La portada es una ilustración de IA, no una foto de Roman próximo a la Tierra ni una de sus observaciones. [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/) [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Una demostración del coronógrafo no descubre un planeta"
+    },
+    {
+      "type": "paragraph",
+      "text": "La publicación incluye una observación del coronógrafo que suprime luz de Beta Carinae. Se eligió esta estrella brillante para probar la tecnología sin planetas conocidos que complicasen la demostración. Bloquear luz puede revelar objetos mucho más débiles próximos en observaciones adecuadas. Este caso no es un descubrimiento de exoplaneta, sino una prueba para observaciones y misiones futuras. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué demuestran las primeras imágenes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Las observaciones demuestran capacidad de imagen, cobertura y calibración. Por sí solas no resuelven la energía oscura ni identifican partículas de materia oscura. Harán falta sondeos calibrados y análisis de poblaciones. Los colores tampoco equivalen a una visión a simple vista: las mediciones infrarrojas se representan visualmente. Importan los datos y su procesamiento documentado, además de la imagen. [Fuente · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images) [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/)"
+    },
+    {
+      "type": "heading",
+      "text": "Explore las imágenes reales"
+    },
+    {
+      "type": "paragraph",
+      "text": "La galería de NASA y el visor ampliable de STScI permiten examinar observaciones a una escala imposible en una portada. Son los lugares adecuados para explorar Carina, Orión y el núcleo galáctico. Diciembre marca una nueva capacidad; la historia científica más amplia vendrá de mediciones repetidas, después de celebrar las primeras imágenes. [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Fuente · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.nasa.gov",
+      "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+    },
+    {
+      "label": "Fuente · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+    },
+    {
+      "label": "Fuente · www.stsci.edu",
+      "url": "https://www.stsci.edu/roman/news-and-events/roman-first-images"
+    },
+    {
+      "label": "Fuente · science.nasa.gov",
+      "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/"
+    },
+    {
+      "label": "Fuente · science.nasa.gov",
+      "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+    },
+    {
+      "label": "Fuente · www.nasa.gov",
+      "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Roman ya despegó?",
+      "answer": "Sí. La NASA confirma el lanzamiento del 30 de agosto de 2026."
+    },
+    {
+      "question": "¿Cuándo publicó las primeras imágenes?",
+      "answer": "El 7 de diciembre de 2026 en la reunión AGU de San Francisco."
+    },
+    {
+      "question": "¿La portada es una imagen de Roman?",
+      "answer": "No. Es una ilustración de IA; el artículo enlaza las observaciones oficiales."
+    },
+    {
+      "question": "¿La prueba de Beta Carinae descubrió un planeta?",
+      "answer": "No. Demostró la supresión de luz estelar con el coronógrafo."
+    },
+    {
+      "question": "¿Ya hay operaciones científicas completas?",
+      "answer": "La NASA continúa la puesta en servicio y las prevé para el 1 de enero de 2027."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

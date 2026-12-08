@@ -60968,6 +60968,492 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026/",
+    "path": "/ar/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "نقطة ضعف محتملة في سرطانات طفرات باف: ما الذي تثبته الدراسة؟",
+    "seoTitle": "طفرات باف والسرطان: ضعف محتمل وحدود الدليل",
+    "seoTitleAbsolute": true,
+    "description": "تبحث دراسة نيتشر علاقة باف وCTCF بتنظيم الحمض النووي. معنى نسبة 20% وحدود البحث قبل السريري ولماذا لا يثبت علاجا جاهزا.",
+    "excerpt": "تبحث دراسة نيتشر علاقة باف وCTCF بتنظيم الحمض النووي. معنى نسبة 20% وحدود البحث قبل السريري ولماذا لا يثبت علاجا جاهزا.",
+    "headlineHighlights": {
+      "red": "طفرات باف",
+      "gold": "ما الذي تثبته الدراسة"
+    },
+    "keywords": [
+      "طفرات باف",
+      "ما الذي تثبته الدراسة"
+    ],
+    "searchIntent": "تبحث دراسة نيتشر علاقة باف وCTCF بتنظيم الحمض النووي. معنى نسبة 20% وحدود البحث قبل السريري ولماذا لا يثبت علاجا جاهزا.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg",
+      "alt": "رسم علمي بالذكاء الاصطناعي لخلايا ورمية، وليس صورة من دراسة باف",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "تقترح دراسة في نيتشر تفسيرا لكيفية مساهمة طفرات مجمع بروتيني ينظم الجينات في السرطان. ويتعلق العمل بتغيرات مرتبطة بمجمع باف، وهي فئة تذكر في نحو 20% من السرطانات البشرية. وحدد الباحثون اعتمادا على بروتين CTCF وتنظيم الحمض النووي قد يوجه البحث الدوائي، دون إثبات إمكان شفاء مريض من خمسة أو فعالية علاج واحد لكل هذه السرطانات. [المصدر · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [المصدر · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الدراسة ومتى نشرت؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "نشرت الورقة في 28 أكتوبر 2026 بعنوان يصف تشكيل مجمعات SWI/SNF لبنية الكروماتين الثلاثية الأبعاد عبر CTCF والكوهيسين. ويشرح إعلان وايل كورنيل ميديسن مسارا يربط خلل باف بتغير نشاط الجينات. وهذا بحث آلي وقبل سريري؛ فرقم 20% يصف انتشار عائلة طفرات، لا نسبة استجابة مسجلة في تجربة علاجية. [المصدر · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [المصدر · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_744]]",
+        "caption": "الدليل البحثي: معنى كل نتيجة",
+        "headings": [
+          "النتيجة",
+          "التفسير"
+        ],
+        "rows": [
+          [
+            "نحو 20%",
+            "تقدير انتشار عائلة طفرات"
+          ],
+          [
+            "فقد باف وCTCF",
+            "آلية تجريبية لتنظيم الجينوم"
+          ],
+          [
+            "تجارب خلوية وحيوانية",
+            "دليل قبل سريري وليس علاج مرضى"
+          ],
+          [
+            "CTCF وPBAF وISWI",
+            "أهداف مرشحة وليست أدوية مثبتة"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "لماذا يهم طي الحمض النووي؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يرتبط الحمض النووي ببروتينات ليشكل الكروماتين، ويؤثر تنظيمه في تفاعل العناصر التنظيمية مع الجينات. وينتمي باف إلى عائلة SWI/SNF التي تستخدم الطاقة لإعادة تشكيل تغليف الحمض النووي. ويساعد CTCF والكوهيسين في تنظيم الحدود والحلقات. وقد تغير هذه البنية نشاط جينات دون تغيير تسلسل كل جين متأثر، فيمتد أثر خلل المنظم إلى مواقع كثيرة. [المصدر · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "paragraph",
+        "text": "عطل الباحثون وظيفة باف بحذف ARID1A وبالتثبيط الدوائي في أنظمة تجريبية ثديية. وفحصوا إتاحة الكروماتين وارتباط البروتينات والتلامسات الثلاثية الأبعاد. وكانت النتيجة المركزية زيادة الإتاحة في مواقع ارتباط CTCF بعد فقد وظيفة باف. وساعد تعطيل الشركاء المقترحين في اختبار ضرورتهم للتغيرات، بدلا من مجرد ملاحظة وجودهم معها. [المصدر · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "heading",
+        "text": "اعتماد محتمل وليس علاجا جاهزا"
+      },
+      {
+        "type": "paragraph",
+        "text": "يذكر الملخص المؤسسي أن حذف CTCF عكس تأثيرات مرتبطة بالخباثة في نموذج حيواني، وأن حذف الشريكين PBAF وISWI منع تأثيرات طفرات باف. وهذه تجارب ترشح أهدافا بيولوجية، ولا تثبت أن دواء سيحاكي الحذف الجيني بأمان في الإنسان أو يصل إلى كل خلية ورمية أو يحمي الأنسجة السليمة التي تحتاج البروتينات نفسها. [المصدر · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+      },
+      {
+        "type": "subheading",
+        "text": "ما حدود بيانات المرضى؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "كما درس الفريق بيانات بشرية وأبلغ عن ارتباطات تتفق مع الآلية. لكن ارتباط تغير جزيئي بالنتائج لا يساوي إعطاء علاج عشوائيا وقياس فائدته. وقد يؤثر نوع السرطان والطفرات الأخرى وتاريخ العلاج في التفسير. ولا يعني المسار المشترك أن كل أورام باف ذات اعتماد متطابق أو استجابة بالجرعة نفسها. [المصدر · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+      },
+      {
+        "type": "heading",
+        "text": "ما المطلوب قبل الاستخدام السريري؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يتطلب الانتقال دواء مناسبا ونتائج قابلة للتكرار وسمية مقبولة وتجارب بشرية تثبت الأمان والفائدة لفئات محددة. ويشرح المعهد الوطني للسرطان أن العلاجات الموجهة تحتاج غالبا فحوص مؤشرات حيوية وقد تواجه مقاومة وآثارا جانبية. ولا تكفي طفرة باف لوصفة علاجية. وينبغي مناقشة الرعاية المثبتة والتجارب المعتمدة مع فريق الأورام، لا تغييرها بسبب عنوان بحثي. [المصدر · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [المصدر · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا يظل البحث مهما؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتمثل المساهمة في تفسير قابل للاختبار يربط عائلة شائعة من العيوب الجينية بتنظيم الجينوم، ويوجه تجارب تحدد سياقات الأورام المعتمدة على شركاء معينين. ولا تحتاج قيمة البحث إلى وعد بشفاء قريب. والخطوة المهمة التالية هي دليل على توازن مناسب بين منفعة تدخل محدد وضرره، لا مجرد تكرار تقدير واحد من خمسة."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · research.weill.cornell.edu",
+        "url": "https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations"
+      },
+      {
+        "label": "المصدر · www.nature.com",
+        "url": "https://www.nature.com/articles/s41586-026-11197-w"
+      },
+      {
+        "label": "المصدر · www.cancer.gov",
+        "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies"
+      },
+      {
+        "label": "المصدر · www.cancer.gov",
+        "url": "https://www.cancer.gov/about-cancer/treatment/clinical-trials"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل ثبت شفاء سرطان من كل خمسة؟",
+        "answer": "لا. تصف النسبة انتشار الطفرات، لا معدل شفاء سريريا."
+      },
+      {
+        "question": "متى نشرت الدراسة؟",
+        "answer": "في 28 أكتوبر 2026 في نيتشر."
+      },
+      {
+        "question": "ما باف؟",
+        "answer": "مجمع يعيد تشكيل الكروماتين وينظم إتاحة الحمض النووي ونشاط الجينات."
+      },
+      {
+        "question": "ما البروتينات المعنية؟",
+        "answer": "CTCF وشركاء يشملون PBAF وISWI في النماذج المدروسة."
+      },
+      {
+        "question": "هل يغير المرضى علاجهم؟",
+        "answer": "ليس بناء على هذا البحث. تناقش الخيارات المثبتة والتجارب المناسبة مع فريق الأورام."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026/",
+    "path": "/es/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "Una posible debilidad en cánceres con mutaciones BAF: qué demuestra el estudio",
+    "seoTitle": "Cáncer y mutaciones BAF: una vulnerabilidad por investigar",
+    "seoTitleAbsolute": true,
+    "description": "Nature explora BAF, CTCF y la organización del ADN. Qué significa el 20% y por qué los resultados preclínicos no prueban una cura disponible.",
+    "excerpt": "Nature explora BAF, CTCF y la organización del ADN. Qué significa el 20% y por qué los resultados preclínicos no prueban una cura disponible.",
+    "headlineHighlights": {
+      "red": "mutaciones BAF",
+      "gold": "qué demuestra el estudio"
+    },
+    "keywords": [
+      "mutaciones BAF",
+      "qué demuestra el estudio"
+    ],
+    "searchIntent": "Nature explora BAF, CTCF y la organización del ADN. Qué significa el 20% y por qué los resultados preclínicos no prueban una cura disponible.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg",
+      "alt": "Ilustración científica de IA de células tumorales, ajena a las imágenes del estudio BAF",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Un estudio de Nature propone una explicación de cómo ciertas mutaciones en un complejo regulador de genes favorecen el cáncer. Afecta a alteraciones relacionadas con BAF, una familia descrita en alrededor del 20% de los cánceres humanos. Los investigadores identifican una dependencia de CTCF y la organización del ADN que podría orientar nuevos fármacos. No demuestran curar a uno de cada cinco pacientes ni un tratamiento único eficaz para todos esos tumores. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué se publicó y cuándo"
+      },
+      {
+        "type": "paragraph",
+        "text": "Publicado el 28 de octubre de 2026, el trabajo se titula SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine describe un mecanismo que conecta la disfunción de BAF con cambios de actividad génica. Es investigación mecanística y preclínica. El 20% expresa la frecuencia de una familia de mutaciones, no una tasa de respuesta observada en un ensayo clínico. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_744]]",
+        "caption": "Evidencia: alcance de los resultados",
+        "headings": [
+          "Hallazgo",
+          "Interpretación"
+        ],
+        "rows": [
+          [
+            "Alrededor del 20%",
+            "Frecuencia estimada de una familia de mutaciones"
+          ],
+          [
+            "Pérdida de BAF y CTCF",
+            "Mecanismo experimental de organización genómica"
+          ],
+          [
+            "Modelos celulares y animales",
+            "Evidencia preclínica, no tratamiento de pacientes"
+          ],
+          [
+            "CTCF, PBAF, ISWI",
+            "Posibles dianas, no fármacos probados"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Por qué importa el plegamiento del ADN"
+      },
+      {
+        "type": "paragraph",
+        "text": "El ADN se empaqueta con proteínas formando cromatina. Su organización influye en las interacciones entre genes y elementos reguladores. BAF pertenece a los complejos remodeladores SWI/SNF, que utilizan energía para modificar ese empaquetado. CTCF y cohesina organizan límites y bucles. Alterar esa arquitectura puede cambiar la actividad de genes sin modificar sus secuencias, extendiendo el efecto de un regulador a numerosas posiciones. [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El equipo alteró BAF mediante eliminación de ARID1A e inhibición farmacológica en sistemas experimentales de mamíferos. Examinó accesibilidad de cromatina, unión de proteínas y contactos tridimensionales. El hallazgo central fue mayor acceso a sitios de CTCF tras perder función BAF. Perturbar los posibles socios permitió comprobar su necesidad para los cambios, en vez de observar únicamente su coexistencia. [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "heading",
+        "text": "Una dependencia potencial, no una cura disponible"
+      },
+      {
+        "type": "paragraph",
+        "text": "El resumen institucional señala que eliminar CTCF revirtió efectos relacionados con malignidad en un modelo animal. Identifica también PBAF e ISWI como socios cuya eliminación bloqueó efectos de las mutaciones BAF. Son candidatos biológicos, no pruebas de que un fármaco pueda reproducir una eliminación genética con seguridad, alcanzar todas las células tumorales o preservar tejidos sanos que necesitan esas proteínas. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+      },
+      {
+        "type": "subheading",
+        "text": "Los límites de los datos de pacientes"
+      },
+      {
+        "type": "paragraph",
+        "text": "El equipo examinó datos humanos y describió asociaciones compatibles con el mecanismo. Relacionar una alteración molecular con resultados no equivale a asignar aleatoriamente un tratamiento y medir su beneficio. Importan el tumor, otras mutaciones y tratamientos previos. Una vía compartida no hace idénticas todas las dependencias ni garantiza respuesta a una misma dosis. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué faltaría antes del uso clínico"
+      },
+      {
+        "type": "paragraph",
+        "text": "La aplicación exige un fármaco adecuado, resultados reproducibles, toxicidad aceptable y ensayos humanos que demuestren seguridad y beneficio en poblaciones definidas. El NCI explica que las terapias dirigidas suelen requerir biomarcadores y pueden presentar resistencia y efectos adversos. Una alteración BAF no es una prescripción. Las opciones establecidas y los ensayos legítimos deben discutirse con oncología. [Fuente · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [Fuente · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué sigue siendo importante"
+      },
+      {
+        "type": "paragraph",
+        "text": "La aportación es una explicación comprobable que conecta defectos genéticos frecuentes con la organización del genoma. Puede afinar experimentos e identificar contextos tumorales dependientes de determinados socios. Su valor no exige prometer una cura inmediata. El siguiente hito relevante sería demostrar una relación favorable entre beneficio y daño de una intervención concreta, no repetir el uno de cada cinco."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · research.weill.cornell.edu",
+        "url": "https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations"
+      },
+      {
+        "label": "Fuente · www.nature.com",
+        "url": "https://www.nature.com/articles/s41586-026-11197-w"
+      },
+      {
+        "label": "Fuente · www.cancer.gov",
+        "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies"
+      },
+      {
+        "label": "Fuente · www.cancer.gov",
+        "url": "https://www.cancer.gov/about-cancer/treatment/clinical-trials"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Demuestra curar uno de cada cinco cánceres?",
+        "answer": "No. La fracción describe frecuencia de mutaciones, no una tasa de curación."
+      },
+      {
+        "question": "¿Cuándo se publicó?",
+        "answer": "El 28 de octubre de 2026 en Nature."
+      },
+      {
+        "question": "¿Qué es BAF?",
+        "answer": "Un complejo remodelador de cromatina que regula el acceso al ADN y la actividad génica."
+      },
+      {
+        "question": "¿Qué socios aparecen implicados?",
+        "answer": "CTCF y complejos como PBAF e ISWI en los modelos estudiados."
+      },
+      {
+        "question": "¿Deben cambiar tratamiento los pacientes?",
+        "answer": "No por este estudio. Las opciones establecidas y ensayos adecuados se valoran con oncología."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026/",
+    "path": "/fr/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "Une faiblesse possible des cancers à mutations BAF : ce que montre l’étude",
+    "seoTitle": "Cancers à mutations BAF : une vulnérabilité à explorer",
+    "seoTitleAbsolute": true,
+    "description": "Une étude de Nature explore BAF, CTCF et l’organisation de l’ADN. Ce que signifie le chiffre de 20 % et pourquoi aucun nouveau traitement n’est prouvé.",
+    "excerpt": "Une étude de Nature explore BAF, CTCF et l’organisation de l’ADN. Ce que signifie le chiffre de 20 % et pourquoi aucun nouveau traitement n’est prouvé.",
+    "headlineHighlights": {
+      "red": "mutations BAF",
+      "gold": "ce que montre l’étude"
+    },
+    "keywords": [
+      "mutations BAF",
+      "ce que montre l’étude"
+    ],
+    "searchIntent": "Une étude de Nature explore BAF, CTCF et l’organisation de l’ADN. Ce que signifie le chiffre de 20 % et pourquoi aucun nouveau traitement n’est prouvé.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg",
+      "alt": "Illustration scientifique IA de cellules tumorales, distincte des images de l’étude BAF",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Une étude de Nature propose une explication à la façon dont des mutations d’un complexe régulateur des gènes favorisent le cancer. Les altérations liées à BAF seraient présentes dans environ 20 % des cancers humains. Les chercheurs décrivent une dépendance impliquant CTCF et l’organisation de l’ADN, susceptible d’orienter la recherche de médicaments. Ils ne démontrent ni guérison d’un patient sur cinq ni traitement unique efficace dans tous ces cancers. [Source · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Source · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "heading",
+        "text": "Quelle étude et à quelle date ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Publié le 28 octobre 2026, l’article s’intitule SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine décrit un mécanisme reliant le dysfonctionnement de BAF à une activité génétique modifiée. Il s’agit d’une recherche mécanistique et préclinique. Les quelque 20 % mesurent la fréquence d’une famille de mutations, pas un taux de réponse dans un essai clinique. [Source · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Source · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_744]]",
+        "caption": "Recherche : portée des résultats",
+        "headings": [
+          "Résultat",
+          "Interprétation"
+        ],
+        "rows": [
+          [
+            "Environ 20 %",
+            "Fréquence estimée d’une famille de mutations"
+          ],
+          [
+            "Perte de BAF et CTCF",
+            "Mécanisme expérimental d’organisation du génome"
+          ],
+          [
+            "Modèles cellulaires et animaux",
+            "Preuves précliniques, pas traitement de patients"
+          ],
+          [
+            "CTCF, PBAF, ISWI",
+            "Cibles potentielles, pas médicaments prouvés"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi le repliement de l’ADN compte"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’ADN s’associe à des protéines pour former la chromatine. Son organisation influence les interactions entre gènes et éléments régulateurs. BAF appartient aux complexes de remodelage SWI/SNF, qui utilisent de l’énergie pour modifier cet emballage. CTCF et la cohésine contribuent aux frontières et boucles. Modifier cette architecture peut changer l’activité de gènes sans modifier leur séquence, avec des effets bien au-delà d’un seul emplacement. [Source · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’équipe a perturbé BAF par suppression d’ARID1A et inhibition pharmacologique dans des systèmes expérimentaux de mammifères. Elle a étudié accessibilité de la chromatine, fixation des protéines et contacts tridimensionnels. L’observation centrale est un accès accru aux sites de CTCF après perte de fonction de BAF. Perturber les partenaires supposés permettait de tester leur nécessité, au-delà d’une simple présence simultanée. [Source · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      },
+      {
+        "type": "heading",
+        "text": "Une dépendance potentielle, pas un traitement disponible"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le compte rendu institutionnel rapporte qu’éliminer CTCF inversait des effets liés à la malignité dans un modèle animal. PBAF et ISWI sont aussi identifiés comme partenaires dont la suppression bloquait des effets des mutations BAF. Cela désigne des cibles biologiques. Ce n’est pas la preuve qu’un médicament reproduirait cette suppression sans danger chez l’humain, atteindrait toutes les cellules tumorales ou épargnerait les tissus sains. [Source · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+      },
+      {
+        "type": "subheading",
+        "text": "Les limites des données de patients"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’équipe a aussi étudié des données de patients et rapporté des associations compatibles avec le mécanisme. Une association entre altération moléculaire et devenir n’équivaut pas à un traitement attribué au hasard et évalué. Le type de cancer, les autres mutations et les traitements antérieurs comptent. Une voie commune ne rend pas toutes les tumeurs BAF-mutées identiques ni sensibles à une même dose. [Source · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+      },
+      {
+        "type": "heading",
+        "text": "Que faudrait-il avant une utilisation clinique ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Il faut un médicament adapté, des résultats reproductibles, une toxicité acceptable et des essais humains établissant sécurité et bénéfice dans des populations définies. Le NCI rappelle que les thérapies ciblées nécessitent souvent des biomarqueurs et peuvent rencontrer résistances et effets indésirables. Une mutation BAF ne constitue pas une prescription. Les choix de soins et d’essais doivent être discutés avec l’équipe d’oncologie. [Source · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [Source · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi cette recherche reste importante"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’apport est une explication testable reliant des défauts génétiques fréquents à l’organisation du génome. Elle peut préciser les expériences et identifier les contextes tumoraux dépendant de certains partenaires. Sa valeur n’exige pas de promettre une guérison imminente. La prochaine étape décisive serait un rapport bénéfice-risque favorable pour une intervention précise, pas la répétition du chiffre d’un cancer sur cinq."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · research.weill.cornell.edu",
+        "url": "https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations"
+      },
+      {
+        "label": "Source · www.nature.com",
+        "url": "https://www.nature.com/articles/s41586-026-11197-w"
+      },
+      {
+        "label": "Source · www.cancer.gov",
+        "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies"
+      },
+      {
+        "label": "Source · www.cancer.gov",
+        "url": "https://www.cancer.gov/about-cancer/treatment/clinical-trials"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Une guérison d’un cancer sur cinq est-elle prouvée ?",
+        "answer": "Non. La proportion décrit des mutations, pas un taux de guérison clinique."
+      },
+      {
+        "question": "Quand l’étude a-t-elle été publiée ?",
+        "answer": "Le 28 octobre 2026 dans Nature."
+      },
+      {
+        "question": "Qu’est-ce que BAF ?",
+        "answer": "Un complexe de remodelage de la chromatine régulant l’accès à l’ADN et l’activité génétique."
+      },
+      {
+        "question": "Quels partenaires sont impliqués ?",
+        "answer": "CTCF, ainsi que PBAF et ISWI dans les modèles étudiés."
+      },
+      {
+        "question": "Faut-il changer de traitement ?",
+        "answer": "Pas sur cette base. Discutez des soins établis et essais adaptés avec l’équipe d’oncologie."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/bagan-myanmar-ancient-kingdom-thousands-temples/",
     "path": "/ar/articles/bagan-myanmar-ancient-kingdom-thousands-temples/",
     "kind": "article",
@@ -165732,6 +166218,468 @@
         "answer": "Non. La plupart ne se vendent jamais, et les renouvellements peuvent s’accumuler pendant des années. Les ventes premium sont exceptionnelles, pas habituelles."
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/doordash-2026-data-breach-273-million-email-addresses/",
+    "path": "/ar/articles/doordash-2026-data-breach-273-million-email-addresses/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "اختراق دورداش: 273.9 مليون عنوان بريد مبلّغ عنه وليس عددا مؤكدا للعملاء",
+    "seoTitle": "دورداش: 273.9 مليون بريد وليس عددا مؤكدا للعملاء",
+    "seoTitleAbsolute": true,
+    "description": "دورداش تؤكد اختراقا وهاف آي بين بوند يسجل 273.9 مليون بريد. ما البيانات المكشوفة، وما حدود العدد وكيف نتجنب التصيد؟",
+    "excerpt": "دورداش تؤكد اختراقا وهاف آي بين بوند يسجل 273.9 مليون بريد. ما البيانات المكشوفة، وما حدود العدد وكيف نتجنب التصيد؟",
+    "headlineHighlights": {
+      "red": "دورداش",
+      "gold": "عنوان بريد"
+    },
+    "keywords": [
+      "دورداش",
+      "عنوان بريد"
+    ],
+    "searchIntent": "دورداش تؤكد اختراقا وهاف آي بين بوند يسجل 273.9 مليون بريد. ما البيانات المكشوفة، وما حدود العدد وكيف نتجنب التصيد؟",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/doordash-2026-data-breach-273-million-email-addresses.jpg",
+      "alt": "رسم تحريري بالذكاء الاصطناعي لتطبيق توصيل بجوار تنبيه أمني",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "أكدت دورداش حادثا أمنيا شمل بيانات اتصال المستخدمين، بينما يسجل هاف آي بين بوند 273.9 مليون عنوان بريد إلكتروني فريد في بيانات يقال إنها مأخوذة من اختراق 2026. ولا يثبت ذلك تضرر 273.9 مليون عميل منفرد. فالشركة لم تنشر عدد الأشخاص المتأثرين، وعنوان البريد وصف قاعدة البيانات والحساب والشخص وحدات مختلفة. [المصدر · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [المصدر · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي أكدته دورداش؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تقول الشركة إنها اكتشفت وصولا غير مصرح به في نوفمبر، فأوقفته وبدأت التحقيق وأصلحت الأنظمة المتأثرة. وتذكر أساسا الأسماء والبريد الإلكتروني وأرقام الهواتف وعناوين التسليم ومواقع ترك الطلبات، مع اختلاف المعلومات حسب المستخدم. وتؤكد عدم الوصول إلى كلمات المرور أو بيانات بطاقات الدفع أو الحسابات المصرفية الكاملة. وهذه نتائج الشركة وليست ضمانا ضد كل إساءة استخدام لاحقة لبيانات الاتصال. [المصدر · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_743]]",
+        "caption": "الاختراق: التمييز بين الوحدات",
+        "headings": [
+          "المقياس",
+          "الوضع"
+        ],
+        "rows": [
+          [
+            "273.9 مليون",
+            "عناوين فريدة يسجلها هاف آي بين بوند"
+          ],
+          [
+            "الأشخاص المتأثرون",
+            "لا إجمالي معلنا من دورداش"
+          ],
+          [
+            "أكثر من 300 مليون صف",
+            "ادعاء المهاجمين وفق هاف آي بين بوند"
+          ],
+          [
+            "كلمات المرور وبطاقات الدفع",
+            "لم يصلوا إليها وفق دورداش"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "وتشير المذكرة إلى احتمال كشف أعداد التسليمات وتاريخ أول تسليم وبعض مكافآت الإحالة لمجموعة صغيرة نسبيا من المندوبين. وتستبعد الوصول إلى أرقام الهوية الحكومية وبيانات رخص القيادة لديهم. لكنها لا تحدد حجم تلك المجموعة رقميا، فلا يمكن استخدام عدد عناوين البريد باعتباره تعدادا منفصلا للمندوبين أو العملاء أو التجار. [المصدر · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+      },
+      {
+        "type": "heading",
+        "text": "ماذا يقيس رقم 273.9 مليون؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "أضاف هاف آي بين بوند سجل دورداش 2026 في 7 ديسمبر، ووصف مجموعة تبلغ نحو 274 مليون عنوان بريد فريد يقال إنها من الحادث. ويسجل بشكل منفصل ادعاء المهاجمين امتلاك أكثر من 300 مليون صف ونشر عينة من 6.9 مليون صف استهلاكي. ويظل ادعاء الصفوف منسوبا للمهاجمين، لا تدقيقا لعدد الضحايا المنفردين. [المصدر · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      },
+      {
+        "type": "subheading",
+        "text": "لماذا لا يساوي العنوان شخصا؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد يستخدم شخص عناوين متعددة، وقد يشترك أشخاص في عنوان واحد. وقد تكرر الصفوف معلومات الحساب نفسه. وحذف العناوين المتطابقة لا يحل مسائل الهوية هذه. ولا يثبت هنا وجود مطابقة علنية بين البيانات المسربة والعملاء النشطين المنفردين في دورداش. لذلك يحافظ العنوان الدقيق على الوحدة التي جرى قياسها."
+      },
+      {
+        "type": "heading",
+        "text": "دور الذكاء الاصطناعي وحدود الإسناد"
+      },
+      {
+        "type": "paragraph",
+        "text": "تنسب دورداش الوصول إلى أدوات ذكاء اصطناعي مؤتمتة، دون أن يثبت ذلك هجوما مستقلا بالكامل أو نموذجا معينا. وتبقى التفاصيل التقنية محدودة. ويميز تقرير بليبينغ كمبيوتر في 3 ديسمبر فترة البحث عن الثغرات من 22 أكتوبر إلى 25 نوفمبر عن مدة وصول ناجح مثبتة. ولا تتحول مطالبة مجموعة لاحقة بالمسؤولية إلى إسناد صادر عن الشركة. [المصدر · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [المصدر · www.bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
+      },
+      {
+        "type": "heading",
+        "text": "احتياطات عملية للمستخدمين"
+      },
+      {
+        "type": "paragraph",
+        "text": "قد تجعل بيانات الاتصال رسائل التصيد أكثر إقناعا. وتنصح لجنة التجارة الفدرالية بالتواصل عبر موقع أو رقم معروف بدلا من رابط رسالة مفاجئة. افتح دورداش مباشرة للتحقق، ولا تشارك رموز الدخول، واستخدم كلمات مرور فريدة والمصادقة المتعددة حيث تتاح، وحدّث البرامج. وحتى الرسالة التي تذكر اسما أو عنوانا صحيحا تحتاج تحقق إذا طلبت رسوما أو بيانات دخول عاجلة. [المصدر · consumer.ftc.gov](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · help.doordash.com",
+        "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+      },
+      {
+        "label": "المصدر · haveibeenpwned.com",
+        "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
+      },
+      {
+        "label": "المصدر · www.bleepingcomputer.com",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+      },
+      {
+        "label": "المصدر · consumer.ftc.gov",
+        "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل تأكد تضرر 273.9 مليون عميل؟",
+        "answer": "لا. يقيس الرقم عناوين بريد فريدة، لا عملاء منفردين مؤكدي الهوية."
+      },
+      {
+        "question": "هل كشفت كلمات المرور؟",
+        "answer": "تقول دورداش إن كلمات المرور وبطاقات الدفع والبيانات المصرفية الكاملة لم تكشف."
+      },
+      {
+        "question": "متى أضيف سجل هاف آي بين بوند؟",
+        "answer": "في 7 ديسمبر 2026."
+      },
+      {
+        "question": "من نفذ الهجوم؟",
+        "answer": "لا تثبت مذكرة دورداش هوية الفاعل، وتحتاج ادعاءات المسؤولية إسنادا منفصلا."
+      },
+      {
+        "question": "ما الخطر العملي الأبرز؟",
+        "answer": "التصيد الموجه باستخدام بيانات الاتصال؛ تحقق عبر قنوات موثوقة مباشرة."
+      }
+    ],
+    "readingTimeMinutes": 3
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/doordash-2026-data-breach-273-million-email-addresses/",
+    "path": "/es/articles/doordash-2026-data-breach-273-million-email-addresses/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "Filtración de DoorDash: 273,9 millones de correos, no un total confirmado de clientes",
+    "seoTitle": "DoorDash: 273,9 millones de correos, no de clientes",
+    "seoTitleAbsolute": true,
+    "description": "DoorDash confirma una filtración y HIBP registra 273,9 millones de correos. Datos expuestos, límites de la cifra y precauciones contra el phishing.",
+    "excerpt": "DoorDash confirma una filtración y HIBP registra 273,9 millones de correos. Datos expuestos, límites de la cifra y precauciones contra el phishing.",
+    "headlineHighlights": {
+      "red": "DoorDash",
+      "gold": "correos"
+    },
+    "keywords": [
+      "DoorDash",
+      "correos"
+    ],
+    "searchIntent": "DoorDash confirma una filtración y HIBP registra 273,9 millones de correos. Datos expuestos, límites de la cifra y precauciones contra el phishing.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/doordash-2026-data-breach-273-million-email-addresses.jpg",
+      "alt": "Ilustración editorial de IA de una aplicación de reparto y una alerta de ciberseguridad",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "DoorDash confirma un incidente que afectó a datos de contacto. Have I Been Pwned registra 273,9 millones de direcciones de correo únicas en datos presuntamente obtenidos de la filtración de 2026. No demuestra que hubiera 273,9 millones de clientes individuales afectados. La compañía no publica una cifra total de personas: una dirección, una fila de base de datos, una cuenta y una persona son unidades distintas. [Fuente · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Fuente · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué confirma DoorDash"
+      },
+      {
+        "type": "paragraph",
+        "text": "La empresa dice que detectó acceso no autorizado en noviembre, lo interrumpió, investigó y corrigió los sistemas afectados. Enumera principalmente nombres, correos, teléfonos, direcciones de entrega y lugares donde dejar pedidos, con diferencias entre usuarios. Afirma que no se accedió a contraseñas, datos de tarjetas ni información bancaria completa. Son sus conclusiones, no una garantía contra cualquier uso posterior de los contactos. [Fuente · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_743]]",
+        "caption": "Filtración: distinguir las unidades",
+        "headings": [
+          "Medida",
+          "Situación"
+        ],
+        "rows": [
+          [
+            "273,9 millones",
+            "Correos únicos registrados por HIBP"
+          ],
+          [
+            "Personas afectadas",
+            "DoorDash no publica un total"
+          ],
+          [
+            "Más de 300 millones de filas",
+            "Afirmación de atacantes recogida por HIBP"
+          ],
+          [
+            "Contraseñas y tarjetas",
+            "Sin acceso, según DoorDash"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Para un subconjunto relativamente pequeño de repartidores, la nota menciona posibles accesos al número de entregas, fecha de la primera y ciertos importes de bonificaciones por recomendación. Excluye sus números de identificación oficial y datos del permiso de conducir. No cuantifica ese grupo; el total de correos no puede convertirse en un recuento específico de repartidores, clientes o comercios. [Fuente · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué mide la cifra de 273,9 millones"
+      },
+      {
+        "type": "paragraph",
+        "text": "Have I Been Pwned incorporó la ficha el 7 de diciembre. Describe una colección de unos 274 millones de correos únicos supuestamente procedentes del incidente. Distingue una afirmación de los atacantes sobre más de 300 millones de filas y una muestra de 6,9 millones de filas de consumidores. Esa afirmación no es un recuento auditado de víctimas distintas. [Fuente · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      },
+      {
+        "type": "subheading",
+        "text": "Una dirección no equivale a una persona"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una persona puede usar varios correos y una dirección compartida puede servir a varias personas. Las filas también pueden repetir una cuenta. Eliminar direcciones idénticas no resuelve esas cuestiones de identidad. Aquí no se acredita una conciliación pública con clientes activos individuales de DoorDash. Un titular riguroso mantiene visible la unidad medida."
+      },
+      {
+        "type": "heading",
+        "text": "El papel de la IA y los límites de atribución"
+      },
+      {
+        "type": "paragraph",
+        "text": "DoorDash atribuye el acceso a herramientas automatizadas de IA. No demuestra un ataque completamente autónomo ni identifica un modelo. Los detalles siguen siendo limitados. BleepingComputer distinguió el 3 de diciembre el periodo de sondeo del 22 de octubre al 25 de noviembre de una duración probada de acceso efectivo. Una reivindicación posterior no equivale a una atribución de la compañía. [Fuente · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Fuente · www.bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
+      },
+      {
+        "type": "heading",
+        "text": "Precauciones prácticas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los contactos pueden dar credibilidad al phishing. La FTC aconseja contactar mediante una web o teléfono conocido, no un enlace inesperado. Abra DoorDash directamente, no comparta códigos y utilice contraseñas únicas y autenticación multifactor donde exista. Actualice el software. Una solicitud urgente de pago o credenciales requiere verificación, aunque incluya nombre o dirección correctos. [Fuente · consumer.ftc.gov](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · help.doordash.com",
+        "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+      },
+      {
+        "label": "Fuente · haveibeenpwned.com",
+        "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
+      },
+      {
+        "label": "Fuente · www.bleepingcomputer.com",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+      },
+      {
+        "label": "Fuente · consumer.ftc.gov",
+        "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Se confirmaron 273,9 millones de clientes afectados?",
+        "answer": "No. HIBP cuenta correos únicos, no clientes individuales verificados."
+      },
+      {
+        "question": "¿Se expusieron contraseñas?",
+        "answer": "DoorDash excluye contraseñas, tarjetas e información bancaria completa."
+      },
+      {
+        "question": "¿Cuándo se añadió la ficha de HIBP?",
+        "answer": "El 7 de diciembre de 2026."
+      },
+      {
+        "question": "¿Quién realizó el ataque?",
+        "answer": "La nota de DoorDash no identifica al responsable; las reivindicaciones requieren atribución separada."
+      },
+      {
+        "question": "¿Cuál es el riesgo práctico principal?",
+        "answer": "El phishing dirigido con datos de contacto; verifique por canales de confianza."
+      }
+    ],
+    "readingTimeMinutes": 3
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/doordash-2026-data-breach-273-million-email-addresses/",
+    "path": "/fr/articles/doordash-2026-data-breach-273-million-email-addresses/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "Fuite DoorDash : 273,9 millions d’adresses signalées, pas un total confirmé de clients",
+    "seoTitle": "DoorDash : 273,9 millions d’adresses, pas de clients confirmés",
+    "seoTitleAbsolute": true,
+    "description": "DoorDash confirme une fuite ; HIBP liste 273,9 millions d’adresses. Données exposées, limites du décompte et précautions contre l’hameçonnage.",
+    "excerpt": "DoorDash confirme une fuite ; HIBP liste 273,9 millions d’adresses. Données exposées, limites du décompte et précautions contre l’hameçonnage.",
+    "headlineHighlights": {
+      "red": "DoorDash",
+      "gold": "adresses"
+    },
+    "keywords": [
+      "DoorDash",
+      "adresses"
+    ],
+    "searchIntent": "DoorDash confirme une fuite ; HIBP liste 273,9 millions d’adresses. Données exposées, limites du décompte et précautions contre l’hameçonnage.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/doordash-2026-data-breach-273-million-email-addresses.jpg",
+      "alt": "Illustration éditoriale IA d’une application de livraison et d’une alerte de cybersécurité",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "DoorDash confirme un incident touchant les coordonnées d’utilisateurs. Have I Been Pwned recense 273,9 millions d’adresses électroniques distinctes dans des données attribuées à la fuite de 2026. Cela ne prouve pas que 273,9 millions de clients individuels ont été touchés. L’entreprise ne publie pas de total de personnes concernées ; adresse, ligne de base de données, compte et personne ne sont pas des unités interchangeables. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Source · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que DoorDash confirme"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’entreprise dit avoir découvert l’accès non autorisé en novembre, l’avoir interrompu, puis avoir enquêté et corrigé les systèmes concernés. Les données citées sont surtout noms, courriels, numéros de téléphone, adresses de livraison et lieux de dépôt, avec des différences selon les utilisateurs. DoorDash indique que les mots de passe, cartes de paiement et coordonnées bancaires complètes n’ont pas été consultés. Il s’agit de ses conclusions, pas d’une garantie contre tout détournement futur des coordonnées. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_743]]",
+        "caption": "Fuite : distinguer les unités",
+        "headings": [
+          "Mesure",
+          "Statut"
+        ],
+        "rows": [
+          [
+            "273,9 millions",
+            "Adresses distinctes listées par HIBP"
+          ],
+          [
+            "Personnes touchées",
+            "Total non publié par DoorDash"
+          ],
+          [
+            "Plus de 300 millions de lignes",
+            "Revendication des attaquants citée par HIBP"
+          ],
+          [
+            "Mots de passe et cartes",
+            "Non consultés selon DoorDash"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour un sous-ensemble relativement limité de livreurs, la notice évoque aussi les nombres de livraisons, dates de première livraison et certains montants de primes de parrainage. Elle exclut l’accès aux numéros d’identification officiels et informations de permis des livreurs. Aucun effectif n’est publié pour ce groupe. Le total d’adresses électroniques ne peut donc pas devenir un décompte de livreurs, clients ou commerçants. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que mesurent les 273,9 millions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Have I Been Pwned a ajouté sa fiche le 7 décembre. Le service décrit un ensemble d’environ 274 millions d’adresses distinctes supposément issues de l’incident. Il mentionne séparément la revendication des attaquants portant sur plus de 300 millions de lignes et un échantillon de 6,9 millions de lignes consommateurs. Cette revendication n’est pas un décompte audité de victimes distinctes. [Source · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      },
+      {
+        "type": "subheading",
+        "text": "Une adresse n’est pas une personne"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une personne peut utiliser plusieurs adresses, tandis qu’une adresse partagée peut servir à plusieurs personnes. Des lignes peuvent répéter un même compte. Dédupliquer les chaînes de courriel supprime les répétitions exactes, sans résoudre ces questions d’identité. Aucun rapprochement public avec les clients actifs distincts de DoorDash n’est établi ici. Un titre rigoureux conserve donc l’unité mesurée."
+      },
+      {
+        "type": "heading",
+        "text": "Le rôle de l’IA et les limites de l’attribution"
+      },
+      {
+        "type": "paragraph",
+        "text": "DoorDash attribue l’accès à des outils automatisés d’IA. Cela ne démontre ni attaque entièrement autonome ni modèle particulier. Les détails techniques restent limités. Le reportage de BleepingComputer du 3 décembre distingue la période de recherche de failles, du 22 octobre au 25 novembre, d’une durée prouvée d’accès réussi. Une revendication ultérieure ne constitue pas une attribution par l’entreprise. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Source · www.bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
+      },
+      {
+        "type": "heading",
+        "text": "Les précautions utiles"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les coordonnées peuvent rendre l’hameçonnage crédible. La FTC conseille de joindre l’entreprise via un site ou numéro connu plutôt que par un lien inattendu. Ouvrez directement DoorDash, ne partagez jamais vos codes et privilégiez mots de passe uniques et authentification multifacteur lorsqu’elle existe. Actualisez les logiciels. Une demande urgente de paiement ou d’identifiants doit être vérifiée, même avec un nom ou une adresse exacts. [Source · consumer.ftc.gov](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · help.doordash.com",
+        "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+      },
+      {
+        "label": "Source · haveibeenpwned.com",
+        "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
+      },
+      {
+        "label": "Source · www.bleepingcomputer.com",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+      },
+      {
+        "label": "Source · consumer.ftc.gov",
+        "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+      }
+    ],
+    "faq": [
+      {
+        "question": "273,9 millions de clients sont-ils confirmés touchés ?",
+        "answer": "Non. HIBP compte des adresses distinctes, pas des clients individuels vérifiés."
+      },
+      {
+        "question": "Les mots de passe ont-ils été exposés ?",
+        "answer": "DoorDash exclut mots de passe, cartes et coordonnées bancaires complètes."
+      },
+      {
+        "question": "Quand la fiche HIBP a-t-elle été ajoutée ?",
+        "answer": "Le 7 décembre 2026."
+      },
+      {
+        "question": "Qui a mené l’attaque ?",
+        "answer": "La notice de DoorDash n’établit pas d’identité ; les revendications doivent rester attribuées."
+      },
+      {
+        "question": "Quel risque pratique retenir ?",
+        "answer": "L’hameçonnage ciblé : vérifiez directement les messages via des canaux fiables."
+      }
+    ],
+    "readingTimeMinutes": 4
   },
   {
     "locale": "ar",
@@ -356621,6 +357569,468 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026/",
+    "path": "/ar/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "استثمار في ليفربول مرتبط بجيف بيزوس يحصل على الموافقات التنظيمية",
+    "seoTitle": "ليفربول: الموافقة على استثمار مرتبط بجيف بيزوس",
+    "seoTitleAbsolute": true,
+    "description": "ليفربول يؤكد الموافقات لاستثمار 1892 هولدينغز. دور بيزوس عبر كيه 5 سبورتس واستمرار سيطرة فينواي وما تبقى لإتمام الصفقة.",
+    "excerpt": "ليفربول يؤكد الموافقات لاستثمار 1892 هولدينغز. دور بيزوس عبر كيه 5 سبورتس واستمرار سيطرة فينواي وما تبقى لإتمام الصفقة.",
+    "headlineHighlights": {
+      "red": "ليفربول",
+      "gold": "الموافقات التنظيمية"
+    },
+    "keywords": [
+      "ليفربول",
+      "الموافقات التنظيمية"
+    ],
+    "searchIntent": "ليفربول يؤكد الموافقات لاستثمار 1892 هولدينغز. دور بيزوس عبر كيه 5 سبورتس واستمرار سيطرة فينواي وما تبقى لإتمام الصفقة.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026.jpg",
+      "alt": "رسم تحريري بالذكاء الاصطناعي لجيف بيزوس بجوار ملعب أنفيلد",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "أكد ليفربول في 7 ديسمبر 2026 حصول الاستثمار الأقلوي المقترح من 1892 هولدينغز على الموافقات التنظيمية. ويقود أميت بهاتيا الكونسورتيوم ويديره، بينما يشارك جيف بيزوس بصفته المستثمر الرئيسي في صندوق كيه 5 سبورتس، أحد المستثمرين في المجموعة. وتحتفظ مجموعة فينواي الرياضية بالأغلبية والسيطرة التشغيلية. وهو تطور مهم في الملكية، وليس استحواذا من بيزوس على النادي. [المصدر · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الموافقات التي صدرت؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يسمي النادي ثلاث جهات موافقة: المنظم المستقل لكرة القدم، والدوري الإنجليزي الممتاز، وWSL Football. ويقول إن الموافقات تتيح التحرك نحو إتمام الصفقة. لكن الموافقة التنظيمية والإغلاق القانوني مرحلتان مختلفتان، ولذلك لا يمثل البيان تأكيدا مستقلا بأن جميع إجراءات الإتمام انتهت بالفعل. [المصدر · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [المصدر · www.gov.uk](https://www.gov.uk/government/organisations/independent-football-regulator)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_741]]",
+        "caption": "الاستثمار: الهيكل المؤكد والأرقام المنسوبة",
+        "headings": [
+          "البند",
+          "الوضع"
+        ],
+        "rows": [
+          [
+            "المستثمر",
+            "1892 هولدينغز بقيادة أميت بهاتيا"
+          ],
+          [
+            "بيزوس",
+            "المستثمر الرئيسي في كيه 5 سبورتس"
+          ],
+          [
+            "السيطرة",
+            "الأغلبية والتشغيل لفينواي"
+          ],
+          [
+            "الحصة",
+            "نحو 38% وفق سكاي سبورتس"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "موقع بيزوس داخل هيكل الاستثمار"
+      },
+      {
+        "type": "paragraph",
+        "text": "تبدأ سلسلة الاستثمار من 1892 هولدينغز بوصفها الطرف المستثمر في ليفربول. وتضم بهاتيا وصناديق عائلة ميتال، وصندوق كيه 5 سبورتس التابع لكيه 5 غلوبال، وإي إي كابيتال، المكتب العائلي لإيلين وإدواردو سافرين. ويرد اسم بيزوس عبر الصندوق، لا بصفته مسؤولا جديدا عن تشغيل النادي. ولا تكشف الوثائق نسبته الشخصية من ليفربول. [المصدر · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [المصدر · www.liverpoolfc.com](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وصف اتفاق أغسطس الأصلي بيع حصة أقلية في رأس المال، وجعل الإتمام مشروطا بالموافقات والمتطلبات المعتادة. كما أشار إلى التعاون مع إدارة النادي بشأن فرص طويلة الأجل. ولذلك تطور خطوة ديسمبر اتفاقا معلنا سابقا، ولا تقدم مشتريا جديدا تماما أو عرض استحواذ جديدا. [المصدر · www.liverpoolfc.com](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+      },
+      {
+        "type": "heading",
+        "text": "ما المعروف عن النسبة والتقييم؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تذكر سكاي سبورتس حصة تقارب 38% وتقييما للنادي يتجاوز 7 مليارات دولار. وهي أرقام ينسبها التقرير للصفقة، وليست نسبا أو أسعارا واردة في بيان الموافقات. وتقييم النادي كله لا يساوي أموالا تدخل خزينته، ولا ميزانية انتقالات أو مساهمة بيزوس الشخصية. ولا يجوز تحويل الرقم الكبير إلى وعد إنفاق غير معلن. [المصدر · www.skysports.com](https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake)"
+      },
+      {
+        "type": "subheading",
+        "text": "لماذا يهم التمييز بين الحصة والسيطرة؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يعرف المنظم مهمته بحماية استدامة كرة القدم الإنجليزية وتعزيزها لمصلحة المشجعين والمجتمعات المحلية. والموافقة نقطة رقابية في الحوكمة، وليست توقعا رياضيا. فلا تضمن ألقابا أو إيرادات مستقبلية أو نجاحا تجاريا للاستثمار، ولا تعوض ثروة المستثمرين المعلومات الفعلية عن خطط النادي. [المصدر · www.gov.uk](https://www.gov.uk/government/organisations/independent-football-regulator)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الخطوات التالية التي تهم المشجعين؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "ستكون الأدلة التالية المهمة إشعارا واضحا بإتمام الصفقة وأي تغييرات محددة في الحوكمة أو خطط الاستثمار. وحتى نشرها، يبقى التطور المؤكد أن كونسورتيوم بهاتيا المدعوم بصندوق يرتبط ببيزوس اجتاز المرحلة التنظيمية المعلنة، مع استمرار قيادة فينواي. ولا يمكن استنتاج من سيختار اللاعبين أو يمول سوق الانتقالات المقبل من هذا الإعلان وحده. [المصدر · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [المصدر · www.liverpoolfc.com](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.liverpoolfc.com",
+        "url": "https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals"
+      },
+      {
+        "label": "المصدر · www.liverpoolfc.com",
+        "url": "https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc"
+      },
+      {
+        "label": "المصدر · www.gov.uk",
+        "url": "https://www.gov.uk/government/organisations/independent-football-regulator"
+      },
+      {
+        "label": "المصدر · www.skysports.com",
+        "url": "https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل اشترى بيزوس ليفربول بالكامل؟",
+        "answer": "لا. يشارك عبر كيه 5 سبورتس في كونسورتيوم أقلوي وتبقى السيطرة لفينواي."
+      },
+      {
+        "question": "من يقود 1892 هولدينغز؟",
+        "answer": "يقودها ويديرها أميت بهاتيا."
+      },
+      {
+        "question": "ما الجهات الموافقة؟",
+        "answer": "المنظم المستقل والدوري الإنجليزي الممتاز وWSL Football، وفق النادي."
+      },
+      {
+        "question": "هل نسبة 38% رسمية من النادي؟",
+        "answer": "تنسب إلى سكاي سبورتس، ولا ينشر بيان الموافقات نسبة محددة."
+      },
+      {
+        "question": "هل أكد إتمام الصفقة؟",
+        "answer": "يقول بيان 7 ديسمبر إن الموافقات تتيح التحرك نحو الإتمام."
+      }
+    ],
+    "readingTimeMinutes": 3
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026/",
+    "path": "/es/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "La inversión vinculada a Jeff Bezos en el Liverpool recibe autorización",
+    "seoTitle": "Liverpool: autorizada la inversión vinculada a Jeff Bezos",
+    "seoTitleAbsolute": true,
+    "description": "Liverpool confirma los permisos para 1892 Holdings. El vínculo de Bezos con K5 Sports, el control de FSG y los pasos pendientes del acuerdo.",
+    "excerpt": "Liverpool confirma los permisos para 1892 Holdings. El vínculo de Bezos con K5 Sports, el control de FSG y los pasos pendientes del acuerdo.",
+    "headlineHighlights": {
+      "red": "Liverpool",
+      "gold": "autorización"
+    },
+    "keywords": [
+      "Liverpool",
+      "autorización"
+    ],
+    "searchIntent": "Liverpool confirma los permisos para 1892 Holdings. El vínculo de Bezos con K5 Sports, el control de FSG y los pasos pendientes del acuerdo.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026.jpg",
+      "alt": "Ilustración editorial de IA de Jeff Bezos junto al estadio de Anfield",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El Liverpool confirmó el 7 de diciembre de 2026 las autorizaciones regulatorias para la inversión minoritaria de 1892 Holdings. Amit Bhatia dirige y gestiona el consorcio. Jeff Bezos participa como principal inversor de K5 Sports, uno de sus integrantes. Fenway Sports Group conserva la mayoría y el control operativo. Es un cambio relevante en el accionariado, pero no una adquisición del Liverpool por Bezos. [Fuente · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué se ha autorizado"
+      },
+      {
+        "type": "paragraph",
+        "text": "El club identifica tres organismos: el Independent Football Regulator, la Premier League y WSL Football. Señala que sus decisiones permiten avanzar hacia la finalización. La autorización regulatoria y el cierre legal son hitos distintos; el anuncio no confirma por separado que todos los trámites finales hayan concluido. [Fuente · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Fuente · www.gov.uk](https://www.gov.uk/government/organisations/independent-football-regulator)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_741]]",
+        "caption": "Inversión: estructura y cifras atribuidas",
+        "headings": [
+          "Aspecto",
+          "Situación"
+        ],
+        "rows": [
+          [
+            "Inversor",
+            "1892 Holdings, dirigido por Amit Bhatia"
+          ],
+          [
+            "Bezos",
+            "Principal inversor de K5 Sports"
+          ],
+          [
+            "Control",
+            "FSG conserva mayoría y operaciones"
+          ],
+          [
+            "Participación",
+            "Cerca del 38%, según Sky Sports"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "El papel concreto de Bezos"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cadena de participación importa. Quien invierte en el Liverpool es 1892 Holdings. El consorcio reúne a Bhatia y los Mittal Family Trusts, K5 Sports, un fondo de K5 Global, y EE Capital, la oficina familiar de Elaine y Eduardo Saverin. Bezos aparece a través de K5 Sports, no como nuevo gestor operativo del club. Los documentos no revelan su porcentaje personal del Liverpool. [Fuente · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Fuente · www.liverpoolfc.com](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El acuerdo original de agosto describía la venta de una participación minoritaria y condicionaba el cierre a autorizaciones y requisitos habituales. También contemplaba colaborar con la dirección en oportunidades a largo plazo. La decisión de diciembre desarrolla ese acuerdo, en vez de introducir un comprador completamente nuevo o una nueva oferta de adquisición. [Fuente · www.liverpoolfc.com](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué se sabe del porcentaje y la valoración"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sky Sports informa de una participación cercana al 38% y una valoración superior a 7.000 millones de dólares. Son cifras publicadas por el medio, ausentes del comunicado de aprobación. Valorar todo el club no equivale a dinero recibido por su tesorería, presupuesto de fichajes ni aportación individual de Bezos. Estas diferencias evitan convertir una valoración en una promesa de gasto. [Fuente · www.skysports.com](https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake)"
+      },
+      {
+        "type": "subheading",
+        "text": "Por qué importa el control"
+      },
+      {
+        "type": "paragraph",
+        "text": "El regulador define su misión como proteger la sostenibilidad del fútbol inglés en beneficio de aficionados y comunidades. Una autorización es un control de gobernanza, no un pronóstico deportivo. No garantiza títulos, ingresos futuros ni rentabilidad. La riqueza de los inversores no sustituye información concreta sobre los planes del club. [Fuente · www.gov.uk](https://www.gov.uk/government/organisations/independent-football-regulator)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué podrán valorar los aficionados"
+      },
+      {
+        "type": "paragraph",
+        "text": "La siguiente información útil será una confirmación explícita del cierre y cualquier cambio concreto de gobierno o inversión. Hasta entonces, el hecho verificado es preciso: el consorcio de Bhatia, respaldado por un fondo cuyo principal inversor es Bezos, ha superado la fase regulatoria anunciada y FSG sigue al mando. No permite deducir quién elegirá jugadores ni financiará el próximo mercado. [Fuente · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Fuente · www.liverpoolfc.com](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.liverpoolfc.com",
+        "url": "https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals"
+      },
+      {
+        "label": "Fuente · www.liverpoolfc.com",
+        "url": "https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc"
+      },
+      {
+        "label": "Fuente · www.gov.uk",
+        "url": "https://www.gov.uk/government/organisations/independent-football-regulator"
+      },
+      {
+        "label": "Fuente · www.skysports.com",
+        "url": "https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Bezos compró todo el Liverpool?",
+        "answer": "No. Participa mediante K5 Sports en un consorcio minoritario y FSG mantiene el control."
+      },
+      {
+        "question": "¿Quién dirige 1892 Holdings?",
+        "answer": "Amit Bhatia dirige y gestiona el consorcio."
+      },
+      {
+        "question": "¿Qué organismos autorizaron la operación?",
+        "answer": "El club cita al IFR, la Premier League y WSL Football."
+      },
+      {
+        "question": "¿El 38% es una cifra oficial del club?",
+        "answer": "Es una cifra de Sky Sports; el comunicado de autorización no publica porcentajes."
+      },
+      {
+        "question": "¿Se ha confirmado el cierre definitivo?",
+        "answer": "El anuncio del 7 de diciembre dice que las autorizaciones permiten avanzar hacia el cierre."
+      }
+    ],
+    "readingTimeMinutes": 3
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026/",
+    "path": "/fr/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "L’investissement lié à Jeff Bezos dans Liverpool obtient les autorisations",
+    "seoTitle": "Liverpool : feu vert à l’investissement lié à Jeff Bezos",
+    "seoTitleAbsolute": true,
+    "description": "Liverpool confirme les autorisations pour 1892 Holdings. Le rôle de K5 Sports, le contrôle de FSG et les étapes restantes expliqués.",
+    "excerpt": "Liverpool confirme les autorisations pour 1892 Holdings. Le rôle de K5 Sports, le contrôle de FSG et les étapes restantes expliqués.",
+    "headlineHighlights": {
+      "red": "Liverpool",
+      "gold": "autorisations"
+    },
+    "keywords": [
+      "Liverpool",
+      "autorisations"
+    ],
+    "searchIntent": "Liverpool confirme les autorisations pour 1892 Holdings. Le rôle de K5 Sports, le contrôle de FSG et les étapes restantes expliqués.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026.jpg",
+      "alt": "Illustration éditoriale IA de Jeff Bezos devant le stade d’Anfield",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Liverpool a confirmé le 7 décembre 2026 les autorisations réglementaires pour l’investissement minoritaire de 1892 Holdings. Le consortium est dirigé et géré par Amit Bhatia. Jeff Bezos y participe comme principal investisseur du fonds K5 Sports, lui-même membre du consortium. Fenway Sports Group conserve la majorité et le contrôle opérationnel. Il s’agit d’une évolution importante de l’actionnariat, pas d’un rachat du club par Bezos. [Source · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals)"
+      },
+      {
+        "type": "heading",
+        "text": "Quelles autorisations ont été obtenues ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le club cite trois organismes : l’Independent Football Regulator, la Premier League et WSL Football. Il précise que leurs décisions permettent à l’opération d’avancer vers sa finalisation. Une autorisation et la réalisation juridique de la vente constituent deux étapes distinctes. Le communiqué ne confirme donc pas séparément que toutes les formalités de clôture sont terminées. [Source · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Source · www.gov.uk](https://www.gov.uk/government/organisations/independent-football-regulator)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_741]]",
+        "caption": "Investissement : structure et chiffres attribués",
+        "headings": [
+          "Point",
+          "Situation"
+        ],
+        "rows": [
+          [
+            "Investisseur",
+            "1892 Holdings, dirigé par Amit Bhatia"
+          ],
+          [
+            "Lien avec Bezos",
+            "Principal investisseur de K5 Sports"
+          ],
+          [
+            "Contrôle",
+            "FSG conserve majorité et opérations"
+          ],
+          [
+            "Participation",
+            "Environ 38 %, selon Sky Sports"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "La place exacte de Bezos"
+      },
+      {
+        "type": "paragraph",
+        "text": "La chaîne de participation est essentielle. L’investisseur dans Liverpool est 1892 Holdings. Le consortium réunit Bhatia et les Mittal Family Trusts, K5 Sports, un fonds de K5 Global, ainsi qu’EE Capital, la structure patrimoniale d’Elaine et Eduardo Saverin. Bezos est identifié par l’intermédiaire de K5 Sports, sans être présenté comme dirigeant opérationnel du club. Sa participation personnelle dans Liverpool n’est pas publiée. [Source · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Source · www.liverpoolfc.com](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’accord initial annoncé en août portait sur la vente d’une participation minoritaire et restait soumis aux autorisations et conditions habituelles. FSG y décrivait une coopération avec les dirigeants sur des perspectives à long terme. La décision de décembre fait donc progresser un accord existant, sans annoncer un acquéreur entièrement nouveau ni une nouvelle offre de rachat. [Source · www.liverpoolfc.com](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+      },
+      {
+        "type": "heading",
+        "text": "Que sait-on du montant et de la participation ?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sky Sports évoque environ 38 % et une valorisation du club supérieure à 7 milliards de dollars. Ce sont des chiffres rapportés par le média, absents du communiqué d’autorisation. La valeur de l’ensemble du club ne correspond ni à une somme versée au club, ni à un budget de transferts, ni à l’apport personnel de Bezos. Ces distinctions évitent de transformer une valorisation en promesse de dépenses. [Source · www.skysports.com](https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake)"
+      },
+      {
+        "type": "subheading",
+        "text": "Pourquoi le contrôle compte"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le régulateur présente sa mission comme la protection de la pérennité du football anglais au bénéfice des supporters et des communautés locales. Une autorisation constitue une étape de gouvernance, pas une prévision sportive. Elle ne garantit ni trophées, ni recettes futures, ni rentabilité. La fortune des investisseurs ne remplace pas des informations précises sur les projets du club. [Source · www.gov.uk](https://www.gov.uk/government/organisations/independent-football-regulator)"
+      },
+      {
+        "type": "heading",
+        "text": "Les prochaines informations à surveiller"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les informations utiles seront une confirmation explicite de la finalisation et d’éventuelles décisions concrètes de gouvernance ou d’investissement. Pour l’instant, le fait établi demeure précis : le consortium de Bhatia, soutenu notamment par un fonds dont Bezos est le principal investisseur, a franchi l’étape réglementaire annoncée et FSG reste aux commandes. Le recrutement et le financement des prochains transferts ne doivent pas être déduits de cette seule annonce. [Source · www.liverpoolfc.com](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Source · www.liverpoolfc.com](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.liverpoolfc.com",
+        "url": "https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals"
+      },
+      {
+        "label": "Source · www.liverpoolfc.com",
+        "url": "https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc"
+      },
+      {
+        "label": "Source · www.gov.uk",
+        "url": "https://www.gov.uk/government/organisations/independent-football-regulator"
+      },
+      {
+        "label": "Source · www.skysports.com",
+        "url": "https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Bezos a-t-il racheté tout Liverpool ?",
+        "answer": "Non. Il participe via K5 Sports à un consortium minoritaire ; FSG conserve le contrôle."
+      },
+      {
+        "question": "Qui dirige 1892 Holdings ?",
+        "answer": "Amit Bhatia dirige et gère le consortium."
+      },
+      {
+        "question": "Quels organismes ont donné leur accord ?",
+        "answer": "Le club cite le régulateur indépendant, la Premier League et WSL Football."
+      },
+      {
+        "question": "Les 38 % viennent-ils du club ?",
+        "answer": "Ce chiffre est rapporté par Sky Sports, pas publié dans le communiqué d’autorisation."
+      },
+      {
+        "question": "La vente est-elle définitivement réalisée ?",
+        "answer": "Le communiqué du 7 décembre annonce une avancée vers la finalisation, pas sa confirmation séparée."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/london-beer-flood-1814-horse-shoe-brewery/",
     "path": "/ar/articles/london-beer-flood-1814-horse-shoe-brewery/",
     "kind": "article",
@@ -421039,6 +422449,528 @@
       "gold": "5G"
     },
     "readingTimeMinutes": 7
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/nasa-roman-space-telescope-first-images-december-2026/",
+    "path": "/ar/articles/nasa-roman-space-telescope-first-images-december-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "ناسا تكشف أول صور تلسكوب رومان الفضائي",
+    "seoTitle": "ناسا تنشر الصور الأولى لتلسكوب رومان الفضائي",
+    "seoTitleAbsolute": true,
+    "description": "نشرت ناسا أول صور رومان في 7 ديسمبر 2026. المعارض الرسمية، بانوراما النجوم والمجرات وحدود الرصد الأول وموعد العمليات العلمية.",
+    "excerpt": "نشرت ناسا أول صور رومان في 7 ديسمبر 2026. المعارض الرسمية، بانوراما النجوم والمجرات وحدود الرصد الأول وموعد العمليات العلمية.",
+    "headlineHighlights": {
+      "red": "ناسا",
+      "gold": "تلسكوب رومان"
+    },
+    "keywords": [
+      "ناسا",
+      "تلسكوب رومان"
+    ],
+    "searchIntent": "نشرت ناسا أول صور رومان في 7 ديسمبر 2026. المعارض الرسمية، بانوراما النجوم والمجرات وحدود الرصد الأول وموعد العمليات العلمية.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/nasa-roman-space-telescope-first-images-december-2026.jpg",
+      "alt": "رسم تحريري بالذكاء الاصطناعي لتلسكوب رومان أمام خلفية فضائية تخيلية",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "نشرت ناسا أول صور تلسكوب نانسي غريس رومان الفضائي في 7 ديسمبر 2026، وقدمت سبعة مشاهد في اجتماع الاتحاد الجيوفيزيائي الأمريكي بسان فرانسيسكو. وهي صور رصد فعلية وليست مجرد تصور لمهمة مستقبلية. وأطلق رومان في 30 أغسطس 2026، فيما يستمر تجهيزه مع توقع بدء العمليات العلمية الكاملة بحلول 1 يناير 2027. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)"
+      },
+      {
+        "type": "heading",
+        "text": "نظرة أولى بانورامية"
+      },
+      {
+        "type": "paragraph",
+        "text": "تمتد المعارض الرسمية من مناطق ولادة النجوم إلى مركز المجرة المزدحم والمجرات البعيدة. ولا تنحصر أهمية رومان في جمال الصور، بل يجمع اتساع المشهد مع التفاصيل الدقيقة لربط الأجرام ببيئتها ومسح أهداف كثيرة بكفاءة. فقد يفيد رصد منطقة صغيرة وحدها، لكن البانوراما الدقيقة تكشف النظام الأوسع الذي تنتمي إليه. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [المصدر · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_745]]",
+        "caption": "رومان: محطات موثقة",
+        "headings": [
+          "المحطة",
+          "التفصيل"
+        ],
+        "rows": [
+          [
+            "الإطلاق",
+            "30 أغسطس 2026"
+          ],
+          [
+            "نشر الصور الأولى",
+            "7 ديسمبر 2026؛ سبعة مشاهد"
+          ],
+          [
+            "فسيفساء الجؤجؤ",
+            "أكثر من مليار بكسل؛ 9 ساعات"
+          ],
+          [
+            "قلب درب التبانة",
+            "28 مجالا؛ نحو 300 مليون نجم"
+          ],
+          [
+            "العمليات العلمية الكاملة",
+            "متوقعة بحلول 1 يناير 2027"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "الجؤجؤ ودرب التبانة: الحجم ضمن سياقه"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتجاوز فسيفساء مجمع سديم الجؤجؤ مليار بكسل وجمعت من رصد استغرق تسع ساعات. وتكشف الأشعة تحت الحمراء بنى خلف بعض الغبار الحاجب. وتسمي ناسا فقاعة Gum 31 التي شكلتها نجوم ضخمة عالية الطاقة. وتمثل الصورة جزءا من المجمع السديمي، لا الكون كله أو خريطة مكتملة لدرب التبانة. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [المصدر · science.nasa.gov](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتجمع فسيفساء قلب درب التبانة 28 مجال رؤية لرومان وتحتوي نحو 300 مليون نجم. ويخص العدد نجوم الفسيفساء، لا اكتشاف 300 مليون كوكب. وتخطط المهمة لتكرار رصد جزء من المنطقة ضمن مسح الانتفاخ المجري الزمني. وتتبع تغير السطوع مع الوقت مهمة علمية تختلف عن إنتاج صورة واحدة مفصلة. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/)"
+      },
+      {
+        "type": "heading",
+        "text": "كيف يجمع رومان مشاهداته؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "أداة المجال الواسع هي جهاز المسح الرئيسي: كاميرا تحت حمراء بنحو 300 ميغابكسل و18 كاشفا. وتجمع الفسيفساء توجيهات متعددة، فيتجاوز عدد بكسلاتها التعريض الواحد. ويعمل المرصد قرب منطقة لاغرانج الثانية للشمس والأرض على بعد نحو 1.6 مليون كيلومتر. وصورة الغلاف رسم بالذكاء الاصطناعي، وليست تصويرا لرومان قريبا من الأرض أو إحدى مشاهداته الأولى. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/) [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/)"
+      },
+      {
+        "type": "subheading",
+        "text": "تجربة حاجب النجوم لا تعني اكتشاف كوكب"
+      },
+      {
+        "type": "paragraph",
+        "text": "ويتضمن الإصدار تجربة أداة الكوروناغراف لحجب ضوء بيتا الجؤجؤ. واختير النجم الساطع لاختبار التقنية دون كواكب معروفة تعقد التجربة. وقد يساعد حجب الضوء في إظهار مواد أو كواكب أخفت بكثير قرب نجم ضمن رصد مناسب، لكن هذه التجربة تحديدا ليست اكتشاف كوكب خارج المجموعة الشمسية، بل اختبار معدات لمشاهدات أصعب ومهمات مستقبلية. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)"
+      },
+      {
+        "type": "heading",
+        "text": "ما الذي تثبته الصور الأولى؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تثبت المشاهدات قدرة التصوير والتغطية وأداء المعايرة، لكنها لا تحل وحدها لغز الطاقة المظلمة أو تحدد جسيمات المادة المظلمة. فذلك يتطلب مسوحات معايرة وقياسات لمجموعات وتحليلا صارما. كما لا تمثل الألوان المعروضة رؤية بالعين المجردة، إذ تحول القياسات تحت الحمراء إلى تمثيل مرئي. وتكمن القيمة في البيانات ومعالجتها الموثقة أيضا. [المصدر · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images) [المصدر · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/)"
+      },
+      {
+        "type": "heading",
+        "text": "استكشف الصور الحقيقية"
+      },
+      {
+        "type": "paragraph",
+        "text": "يتيح معرض ناسا وعارض معهد علوم تلسكوب الفضاء تكبير الرصد الحقيقي بمقياس لا توفره صورة غلاف مجلة. وهما المكان المناسب لاستكشاف الجؤجؤ والجبار وقلب المجرة. ويمثل إصدار ديسمبر قدرة رصد جديدة، فيما ستأتي القصة العلمية الأوسع مما تكشفه القياسات المتكررة بعد الاحتفال بالصور الأولى. [المصدر · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [المصدر · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.nasa.gov",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      },
+      {
+        "label": "المصدر · science.nasa.gov",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+      },
+      {
+        "label": "المصدر · www.stsci.edu",
+        "url": "https://www.stsci.edu/roman/news-and-events/roman-first-images"
+      },
+      {
+        "label": "المصدر · science.nasa.gov",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/"
+      },
+      {
+        "label": "المصدر · science.nasa.gov",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+      },
+      {
+        "label": "المصدر · www.nasa.gov",
+        "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل أطلق رومان؟",
+        "answer": "نعم، تؤكد ناسا إطلاقه في 30 أغسطس 2026."
+      },
+      {
+        "question": "متى نشرت الصور الأولى؟",
+        "answer": "في 7 ديسمبر 2026 باجتماع الاتحاد الجيوفيزيائي الأمريكي بسان فرانسيسكو."
+      },
+      {
+        "question": "هل الغلاف من صور رومان؟",
+        "answer": "لا. هو رسم تحريري مولد بالذكاء الاصطناعي، وتوجد روابط الرصد الرسمي في المقال."
+      },
+      {
+        "question": "هل اكتشفت تجربة بيتا الجؤجؤ كوكبا؟",
+        "answer": "لا. برهنت حجب ضوء النجم بأداة الكوروناغراف."
+      },
+      {
+        "question": "هل بدأت العمليات العلمية الكاملة؟",
+        "answer": "تستمر المعايرة، وتتوقع ناسا بدء العمليات الكاملة بحلول 1 يناير 2027."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/nasa-roman-space-telescope-first-images-december-2026/",
+    "path": "/es/articles/nasa-roman-space-telescope-first-images-december-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "La NASA revela las primeras imágenes del telescopio espacial Roman",
+    "seoTitle": "La NASA publica las primeras imágenes de Roman",
+    "seoTitleAbsolute": true,
+    "description": "La NASA publicó las primeras imágenes de Roman el 7 de diciembre de 2026. Galerías reales, observaciones panorámicas y límites científicos.",
+    "excerpt": "La NASA publicó las primeras imágenes de Roman el 7 de diciembre de 2026. Galerías reales, observaciones panorámicas y límites científicos.",
+    "headlineHighlights": {
+      "red": "NASA",
+      "gold": "Roman"
+    },
+    "keywords": [
+      "NASA",
+      "Roman"
+    ],
+    "searchIntent": "La NASA publicó las primeras imágenes de Roman el 7 de diciembre de 2026. Galerías reales, observaciones panorámicas y límites científicos.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/nasa-roman-space-telescope-first-images-december-2026.jpg",
+      "alt": "Ilustración editorial de IA del telescopio Roman sobre un fondo espacial estilizado",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La NASA publicó las primeras imágenes del telescopio espacial Nancy Grace Roman el 7 de diciembre de 2026, con siete vistas presentadas en la reunión de la American Geophysical Union en San Francisco. Son observaciones reales, no solo una presentación de una misión futura. Roman despegó el 30 de agosto de 2026. Continúa su puesta en servicio, con operaciones científicas completas previstas para el 1 de enero de 2027. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)"
+      },
+      {
+        "type": "heading",
+        "text": "Una primera mirada panorámica"
+      },
+      {
+        "type": "paragraph",
+        "text": "La galería oficial abarca viveros estelares, el centro galáctico y galaxias lejanas. La importancia de Roman no es solo estética. Combinar un campo amplio con detalle permite relacionar objetos y entorno y estudiar numerosos objetivos con eficiencia. Una región aislada resulta útil; una panorámica nítida también revela el sistema mayor al que pertenece. [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Fuente · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_745]]",
+        "caption": "Roman: hitos verificados",
+        "headings": [
+          "Hito",
+          "Detalle"
+        ],
+        "rows": [
+          [
+            "Lanzamiento",
+            "30 de agosto de 2026"
+          ],
+          [
+            "Primeras imágenes",
+            "7 de diciembre de 2026; siete vistas"
+          ],
+          [
+            "Mosaico de Carina",
+            "Más de mil millones de píxeles; 9 horas"
+          ],
+          [
+            "Núcleo galáctico",
+            "28 campos; unos 300 millones de estrellas"
+          ],
+          [
+            "Operaciones científicas completas",
+            "Previstas para el 1 de enero de 2027"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Carina y la Vía Láctea: escala y contexto"
+      },
+      {
+        "type": "paragraph",
+        "text": "El mosaico del complejo de Carina supera los mil millones de píxeles y reúne observaciones de nueve horas. El infrarrojo revela estructuras tras parte del polvo. La NASA identifica la burbuja Gum 31, esculpida por estrellas masivas. Es una sección del complejo, no una imagen de todo el universo ni un mapa completo de la Vía Láctea. [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Fuente · science.nasa.gov](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El mosaico del núcleo de la Vía Láctea combina 28 campos y contiene unos 300 millones de estrellas. La cifra pertenece al mosaico, no a 300 millones de planetas descubiertos. El estudio temporal del bulbo galáctico revisitará parte de la región. Observar variaciones de brillo con el tiempo es distinto de producir una única imagen detallada. [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/)"
+      },
+      {
+        "type": "heading",
+        "text": "Cómo obtiene Roman sus vistas"
+      },
+      {
+        "type": "paragraph",
+        "text": "El Wide Field Instrument es el instrumento principal de sondeo: una cámara infrarroja de unos 300 megapíxeles con 18 detectores. Un mosaico une varios apuntados y puede superar ampliamente una exposición. El observatorio opera cerca de L2 Sol–Tierra, a unos 1,6 millones de kilómetros. La portada es una ilustración de IA, no una foto de Roman próximo a la Tierra ni una de sus observaciones. [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/) [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Una demostración del coronógrafo no descubre un planeta"
+      },
+      {
+        "type": "paragraph",
+        "text": "La publicación incluye una observación del coronógrafo que suprime luz de Beta Carinae. Se eligió esta estrella brillante para probar la tecnología sin planetas conocidos que complicasen la demostración. Bloquear luz puede revelar objetos mucho más débiles próximos en observaciones adecuadas. Este caso no es un descubrimiento de exoplaneta, sino una prueba para observaciones y misiones futuras. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué demuestran las primeras imágenes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las observaciones demuestran capacidad de imagen, cobertura y calibración. Por sí solas no resuelven la energía oscura ni identifican partículas de materia oscura. Harán falta sondeos calibrados y análisis de poblaciones. Los colores tampoco equivalen a una visión a simple vista: las mediciones infrarrojas se representan visualmente. Importan los datos y su procesamiento documentado, además de la imagen. [Fuente · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images) [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/)"
+      },
+      {
+        "type": "heading",
+        "text": "Explore las imágenes reales"
+      },
+      {
+        "type": "paragraph",
+        "text": "La galería de NASA y el visor ampliable de STScI permiten examinar observaciones a una escala imposible en una portada. Son los lugares adecuados para explorar Carina, Orión y el núcleo galáctico. Diciembre marca una nueva capacidad; la historia científica más amplia vendrá de mediciones repetidas, después de celebrar las primeras imágenes. [Fuente · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Fuente · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.nasa.gov",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      },
+      {
+        "label": "Fuente · science.nasa.gov",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+      },
+      {
+        "label": "Fuente · www.stsci.edu",
+        "url": "https://www.stsci.edu/roman/news-and-events/roman-first-images"
+      },
+      {
+        "label": "Fuente · science.nasa.gov",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/"
+      },
+      {
+        "label": "Fuente · science.nasa.gov",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+      },
+      {
+        "label": "Fuente · www.nasa.gov",
+        "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Roman ya despegó?",
+        "answer": "Sí. La NASA confirma el lanzamiento del 30 de agosto de 2026."
+      },
+      {
+        "question": "¿Cuándo publicó las primeras imágenes?",
+        "answer": "El 7 de diciembre de 2026 en la reunión AGU de San Francisco."
+      },
+      {
+        "question": "¿La portada es una imagen de Roman?",
+        "answer": "No. Es una ilustración de IA; el artículo enlaza las observaciones oficiales."
+      },
+      {
+        "question": "¿La prueba de Beta Carinae descubrió un planeta?",
+        "answer": "No. Demostró la supresión de luz estelar con el coronógrafo."
+      },
+      {
+        "question": "¿Ya hay operaciones científicas completas?",
+        "answer": "La NASA continúa la puesta en servicio y las prevé para el 1 de enero de 2027."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/nasa-roman-space-telescope-first-images-december-2026/",
+    "path": "/fr/articles/nasa-roman-space-telescope-first-images-december-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "La NASA dévoile les premières images du télescope spatial Roman",
+    "seoTitle": "Roman : la NASA révèle les premières images du télescope",
+    "seoTitleAbsolute": true,
+    "description": "La NASA a publié les premières images de Roman le 7 décembre 2026. Galeries officielles, observations panoramiques et limites scientifiques expliquées.",
+    "excerpt": "La NASA a publié les premières images de Roman le 7 décembre 2026. Galeries officielles, observations panoramiques et limites scientifiques expliquées.",
+    "headlineHighlights": {
+      "red": "NASA",
+      "gold": "Roman"
+    },
+    "keywords": [
+      "NASA",
+      "Roman"
+    ],
+    "searchIntent": "La NASA a publié les premières images de Roman le 7 décembre 2026. Galeries officielles, observations panoramiques et limites scientifiques expliquées.",
+    "category": "Science",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/nasa-roman-space-telescope-first-images-december-2026.jpg",
+      "alt": "Illustration éditoriale IA du télescope Roman sur un fond spatial stylisé",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La NASA a publié les premières images du télescope spatial Nancy Grace Roman le 7 décembre 2026, présentant sept vues au congrès de l’American Geophysical Union à San Francisco. Il s’agit d’observations réelles, pas seulement d’une présentation de mission future. Roman a décollé le 30 août 2026. Sa mise en service continue, avec des opérations scientifiques complètes attendues d’ici au 1er janvier 2027. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)"
+      },
+      {
+        "type": "heading",
+        "text": "Un premier regard panoramique"
+      },
+      {
+        "type": "paragraph",
+        "text": "La galerie officielle va des pouponnières stellaires au centre galactique et aux galaxies lointaines. L’intérêt de Roman ne se limite pas à la beauté des images. Associer un vaste champ à des détails fins permet de relier les objets à leur environnement et d’examiner rapidement de nombreuses cibles. Une région isolée est utile ; une vaste vue précise éclaire aussi le système auquel elle appartient. [Source · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Source · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_745]]",
+        "caption": "Roman : étapes confirmées",
+        "headings": [
+          "Étape",
+          "Détail"
+        ],
+        "rows": [
+          [
+            "Lancement",
+            "30 août 2026"
+          ],
+          [
+            "Publication des premières images",
+            "7 décembre 2026 ; sept vues"
+          ],
+          [
+            "Mosaïque de la Carène",
+            "Plus d’un milliard de pixels ; 9 heures"
+          ],
+          [
+            "Centre galactique",
+            "28 champs ; environ 300 millions d’étoiles"
+          ],
+          [
+            "Opérations scientifiques complètes",
+            "Attendues d’ici au 1er janvier 2027"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Carène et Voie lactée : le contexte à grande échelle"
+      },
+      {
+        "type": "paragraph",
+        "text": "La mosaïque du complexe de la nébuleuse de la Carène dépasse le milliard de pixels, à partir de neuf heures d’observation. L’infrarouge dévoile des structures derrière certaines poussières. La NASA y identifie la bulle Gum 31, sculptée par des étoiles massives. Il s’agit d’une partie du complexe, pas de l’Univers entier ni d’une carte complète de la Voie lactée. [Source · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Source · science.nasa.gov](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La mosaïque du centre de la Voie lactée combine 28 champs de Roman et contient environ 300 millions d’étoiles. Ce nombre ne désigne pas des planètes nouvellement découvertes. Le relevé temporel du bulbe galactique doit revisiter une partie de cette région. Suivre les variations de luminosité est une démarche différente de la réalisation d’une image unique détaillée. [Source · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/)"
+      },
+      {
+        "type": "heading",
+        "text": "Comment Roman observe"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le Wide Field Instrument est l’instrument principal de relevé : une caméra infrarouge d’environ 300 mégapixels à 18 détecteurs. Une mosaïque assemble plusieurs pointages et peut dépasser largement une exposition unique. L’observatoire travaille près de L2 Soleil–Terre, à environ 1,6 million de kilomètres de la Terre. Notre visuel de couverture est une illustration IA, pas une photographie du télescope près de la Terre ni une de ses observations. [Source · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/) [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Un coronographe ne signifie pas une planète découverte"
+      },
+      {
+        "type": "paragraph",
+        "text": "La publication inclut une observation du coronographe supprimant la lumière de Bêta Carinae. Cette étoile brillante a été choisie pour une démonstration sans planète connue compliquant le test. Masquer la lumière peut révéler des objets beaucoup plus faibles à proximité dans de bonnes conditions. Cette démonstration n’est pourtant pas une découverte d’exoplanète : elle teste une technologie pour des observations et missions futures. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que prouvent ces premières images"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ces observations démontrent des capacités d’imagerie, de couverture et d’étalonnage. Elles ne résolvent pas seules l’énergie sombre ni l’identité des particules de matière noire. Il faudra des relevés calibrés et des analyses de populations. Les couleurs visibles ne sont pas non plus une vue à l’œil nu : les mesures infrarouges doivent être représentées. Les données et leur traitement documenté comptent autant que l’image. [Source · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images) [Source · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/)"
+      },
+      {
+        "type": "heading",
+        "text": "Explorer les véritables images"
+      },
+      {
+        "type": "paragraph",
+        "text": "La galerie NASA et le visualiseur de STScI permettent d’examiner les observations à une échelle impossible dans une couverture de magazine. On peut y explorer la Carène, Orion et le centre galactique. La publication marque une nouvelle capacité d’observation ; la suite scientifique dépendra des mesures répétées, bien au-delà de la célébration des premières images. [Source · science.nasa.gov](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Source · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.nasa.gov",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      },
+      {
+        "label": "Source · science.nasa.gov",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+      },
+      {
+        "label": "Source · www.stsci.edu",
+        "url": "https://www.stsci.edu/roman/news-and-events/roman-first-images"
+      },
+      {
+        "label": "Source · science.nasa.gov",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/"
+      },
+      {
+        "label": "Source · science.nasa.gov",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+      },
+      {
+        "label": "Source · www.nasa.gov",
+        "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Roman a-t-il décollé ?",
+        "answer": "Oui, le 30 août 2026 selon la NASA."
+      },
+      {
+        "question": "Quand les premières images sont-elles sorties ?",
+        "answer": "Le 7 décembre 2026 au congrès AGU de San Francisco."
+      },
+      {
+        "question": "La couverture est-elle une image de Roman ?",
+        "answer": "Non. C’est une illustration IA ; les observations officielles sont accessibles par les liens."
+      },
+      {
+        "question": "Le test de Bêta Carinae a-t-il découvert une planète ?",
+        "answer": "Non. Il démontre la suppression de lumière stellaire par le coronographe."
+      },
+      {
+        "question": "Les opérations scientifiques complètes ont-elles commencé ?",
+        "answer": "La NASA poursuit la mise en service et les prévoit d’ici au 1er janvier 2027."
+      }
+    ],
+    "readingTimeMinutes": 4
   },
   {
     "locale": "ar",
@@ -574590,6 +576522,504 @@
         "answer": "Non. Les pertes évoquées sont des projections du secteur, pas des comptes définitifs."
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/tom-cruise-digger-golden-globes-2027-nomination-protest/",
+    "path": "/ar/articles/tom-cruise-digger-golden-globes-2027-nomination-protest/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "توم كروز يعود إلى ترشيحات غولدن غلوب بعد خمس سنوات من احتجاجه",
+    "seoTitle": "توم كروز مرشح لغولدن غلوب عن ديغر",
+    "seoTitleAbsolute": true,
+    "description": "ترشيح توم كروز عن ديغر في غولدن غلوب 2027 يعيد التذكير باحتجاج 2021. ما الذي تأكد، ولماذا لا يعني الترشيح تأكيد الحضور؟",
+    "excerpt": "ترشيح توم كروز عن ديغر في غولدن غلوب 2027 يعيد التذكير باحتجاج 2021. ما الذي تأكد، ولماذا لا يعني الترشيح تأكيد الحضور؟",
+    "headlineHighlights": {
+      "red": "توم كروز",
+      "gold": "ترشيحات غولدن غلوب"
+    },
+    "keywords": [
+      "توم كروز",
+      "ترشيحات غولدن غلوب"
+    ],
+    "searchIntent": "ترشيح توم كروز عن ديغر في غولدن غلوب 2027 يعيد التذكير باحتجاج 2021. ما الذي تأكد، ولماذا لا يعني الترشيح تأكيد الحضور؟",
+    "category": "Paparazzi",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/tom-cruise-digger-golden-globes-2027-nomination-protest.jpg",
+      "alt": "رسم تحريري بالذكاء الاصطناعي لتوم كروز بملابس رسمية على سجادة حمراء",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "عاد توم كروز إلى قائمة المرشحين التمثيليين لجوائز غولدن غلوب. ففي 7 ديسمبر 2026 رشحه المنظمون عن ديغر لفئة الأداء الرجالي في فيلم موسيقي أو كوميدي ضمن جوائز 2027. وهي عودة إلى الترشيحات بعد خمس سنوات من احتجاجه على الجهة المنظمة السابقة، وليست تأكيدا لقبول دعوة أو حضور مقبل أو ظهور حدث بالفعل في الحفل. [المصدر · goldenglobes.com](https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/)"
+      },
+      {
+        "type": "heading",
+        "text": "الترشيح الذي أعاد النقاش"
+      },
+      {
+        "type": "paragraph",
+        "text": "تدرج صفحة الفيلم الرسمية ترشيح كروز، فيما يسمي الإعلان الكامل أليخاندرو غونزاليس إينياريتو أيضا في فئة الإخراج عن ديغر. ويخص الترشيح التمثيلي أداء الممثل، بينما يتعلق الإخراج بإنجاز مختلف. ولا يمثل أي منهما ترشيحا لأفضل فيلم أو فوزا تحقق بالفعل. وهذه تفرقة مهمة قبل انتهاء التصويت النهائي. [المصدر · goldenglobes.com](https://goldenglobes.com/film/digger/) [المصدر · goldenglobes.com](https://goldenglobes.com/person/tom-cruise/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_742]]",
+        "caption": "التواريخ والوضع المؤكد",
+        "headings": [
+          "التاريخ",
+          "الواقعة"
+        ],
+        "rows": [
+          [
+            "مايو 2021",
+            "إعادة ثلاث جوائز احتجاجا"
+          ],
+          [
+            "12 يونيو 2023",
+            "إعلان استحواذ ديك كلارك وإلدريدج"
+          ],
+          [
+            "7 ديسمبر 2026",
+            "إعلان ترشيح ديغر التمثيلي"
+          ],
+          [
+            "10 يناير 2027",
+            "الحفل المقرر؛ الحضور غير مؤكد"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "لماذا يظل احتجاج 2021 مهما؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "أعاد كروز جوائزه الثلاث في مايو 2021 وسط انتقادات لنقص التنوع والممارسات الأخلاقية لجمعية الصحافة الأجنبية في هوليوود. وربطت التغطية المعاصرة موقفه باحتجاج أوسع في الصناعة. ولا ينبغي إعادة صياغة الواقعة كخلاف شخصي مع منافس أو كحظر تعاقدي دائم يمنعه من الترشيح مستقبلا. [المصدر · www.yahoo.com](https://www.yahoo.com/entertainment/tom-cruise-returns-golden-globe-190215696.html) [المصدر · apnews.com](https://apnews.com/article/213afc62f6682b4f7b9274f63cf73279)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتبقى انتصاراته الثلاثة مسجلة رسميا: مولود في الرابع من يوليو في حفل 1990، وجيري ماغواير في 1997، وماغنوليا في 2000. فإعادة التماثيل لا تمحو النتائج التاريخية. وتسجل الأرشيفات ترشيحه لدور مساعد في تروبيك ثاندر عام 2009، وهو آخر ترشيح تمثيلي قبل تكريم ديغر ضمن دورة 2027. [المصدر · goldenglobes.com](https://goldenglobes.com/person/tom-cruise/)"
+      },
+      {
+        "type": "heading",
+        "text": "مؤسسة تغيرت ملكيتها"
+      },
+      {
+        "type": "paragraph",
+        "text": "وفي 12 يونيو 2023 أعلنت ديك كلارك برودكشنز وإلدريدج شراء أصول غولدن غلوب وحقوقها من الجمعية. وتضمن الانتقال إنهاء أعمال الجمعية وإنشاء مؤسسة خيرية منفصلة. ولذلك تعمل الجوائز الحالية ضمن هيكل مختلف عن الذي احتج عليه كروز. لكن الترشيح لا يكشف تقييمه الشخصي لهذا التغيير أو موقفا خاصا لم يعلنه. [المصدر · goldenglobes.com](https://hl.com/about-us/transactions/houlihan-lokey-advises-hollywood-foreign-press-association/)"
+      },
+      {
+        "type": "subheading",
+        "text": "الترشيح والدعوة والحضور وقائع منفصلة"
+      },
+      {
+        "type": "paragraph",
+        "text": "يحدد بيان المذيع في 7 ديسمبر موعد الحفل الرابع والثمانين في 10 يناير 2027، مع عودة نيكي غلاسر للتقديم. وعند النشر في 8 ديسمبر يظل الحدث مستقبليا. ويثبت إعلان الترشيح الاختيار للجائزة، أما الظهور فيحتاج دليلا منفصلا من المنظمين أو المذيع أو ممثلي الممثل. ولا تثبت المصادر المراجعة هنا تأكيد الحضور. [المصدر · www.paramountpressexpress.com](https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/releases/?view=113684-nominations-announced-for-84th-annual-golden-globes)"
+      },
+      {
+        "type": "heading",
+        "text": "عودة إلى الاقتراع قبل السجادة الحمراء"
+      },
+      {
+        "type": "paragraph",
+        "text": "تكمن أهمية الخبر في اجتماع تكريم شخصية سبق أن احتجت علنا مع بقاء ردها مسألة مستقلة. ويمكن تقدير الاعتراف بالأداء من دون تحويل احتمال السير على السجادة الحمراء إلى حدث مكتمل. وأي ظهور أو تصريح لاحق يحتاج تاريخا ودليلا خاصين به، لا استنتاجا من قائمة المرشحين."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · goldenglobes.com",
+        "url": "https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/"
+      },
+      {
+        "label": "المصدر · goldenglobes.com",
+        "url": "https://goldenglobes.com/film/digger/"
+      },
+      {
+        "label": "المصدر · goldenglobes.com",
+        "url": "https://goldenglobes.com/person/tom-cruise/"
+      },
+      {
+        "label": "المصدر · www.yahoo.com",
+        "url": "https://www.yahoo.com/entertainment/tom-cruise-returns-golden-globe-190215696.html"
+      },
+      {
+        "label": "المصدر · apnews.com",
+        "url": "https://apnews.com/article/213afc62f6682b4f7b9274f63cf73279"
+      },
+      {
+        "label": "المصدر · goldenglobes.com",
+        "url": "https://hl.com/about-us/transactions/houlihan-lokey-advises-hollywood-foreign-press-association/"
+      },
+      {
+        "label": "المصدر · www.paramountpressexpress.com",
+        "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/releases/?view=113684-nominations-announced-for-84th-annual-golden-globes"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل حضر حفل 2027؟",
+        "answer": "لا. في 8 ديسمبر 2026 لا يزال حفل 10 يناير مستقبليا."
+      },
+      {
+        "question": "هل تأكد حضوره؟",
+        "answer": "تؤكد المصادر الرسمية المراجعة ترشيحه، لا حضوره."
+      },
+      {
+        "question": "ما فئة ترشيحه؟",
+        "answer": "الأداء الرجالي في فيلم موسيقي أو كوميدي عن ديغر."
+      },
+      {
+        "question": "لماذا أعاد ثلاث جوائز؟",
+        "answer": "احتج وسط انتقادات عام 2021 لتنوع الجمعية وممارساتها."
+      },
+      {
+        "question": "هل ألغيت انتصاراته؟",
+        "answer": "لا. يحتفظ الأرشيف بانتصارات 1990 و1997 و2000."
+      }
+    ],
+    "readingTimeMinutes": 3
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/tom-cruise-digger-golden-globes-2027-nomination-protest/",
+    "path": "/es/articles/tom-cruise-digger-golden-globes-2027-nomination-protest/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "Tom Cruise vuelve a las nominaciones a los Globos de Oro tras su protesta",
+    "seoTitle": "Tom Cruise, nominado a los Globos de Oro por Digger",
+    "seoTitleAbsolute": true,
+    "description": "Tom Cruise es candidato por Digger en los Globos de Oro 2027. Su protesta de 2021, los cambios institucionales y la asistencia sin confirmar.",
+    "excerpt": "Tom Cruise es candidato por Digger en los Globos de Oro 2027. Su protesta de 2021, los cambios institucionales y la asistencia sin confirmar.",
+    "headlineHighlights": {
+      "red": "Tom Cruise",
+      "gold": "Globos de Oro"
+    },
+    "keywords": [
+      "Tom Cruise",
+      "Globos de Oro"
+    ],
+    "searchIntent": "Tom Cruise es candidato por Digger en los Globos de Oro 2027. Su protesta de 2021, los cambios institucionales y la asistencia sin confirmar.",
+    "category": "Paparazzi",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/tom-cruise-digger-golden-globes-2027-nomination-protest.jpg",
+      "alt": "Ilustración editorial de IA de Tom Cruise de etiqueta en una alfombra roja",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Tom Cruise vuelve a las nominaciones interpretativas de los Globos de Oro. El 7 de diciembre de 2026, los organizadores lo nominaron por Digger en interpretación masculina de musical o comedia para los premios de 2027. Es un regreso a la selección cinco años después de su protesta contra la antigua asociación organizadora. No confirma una invitación aceptada, asistencia futura ni una aparición ya celebrada. [Fuente · goldenglobes.com](https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/)"
+      },
+      {
+        "type": "heading",
+        "text": "La nominación que reabre la conversación"
+      },
+      {
+        "type": "paragraph",
+        "text": "La ficha oficial de la película recoge la candidatura de Cruise y el anuncio completo también reconoce a Alejandro G. Iñárritu por dirigir Digger. Una nominación actoral evalúa una interpretación; la de dirección, otro trabajo. Ninguna equivale a una candidatura a mejor película ni demuestra una victoria. Son distinciones necesarias antes de concluir la votación. [Fuente · goldenglobes.com](https://goldenglobes.com/film/digger/) [Fuente · goldenglobes.com](https://goldenglobes.com/person/tom-cruise/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_742]]",
+        "caption": "Fechas y hechos confirmados",
+        "headings": [
+          "Fecha",
+          "Hecho"
+        ],
+        "rows": [
+          [
+            "Mayo de 2021",
+            "Devolución de tres trofeos en protesta"
+          ],
+          [
+            "12 de junio de 2023",
+            "Anuncio de adquisición por DCP y Eldridge"
+          ],
+          [
+            "7 de diciembre de 2026",
+            "Candidatura interpretativa por Digger"
+          ],
+          [
+            "10 de enero de 2027",
+            "Ceremonia prevista; asistencia sin confirmar"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Por qué sigue importando la protesta de 2021"
+      },
+      {
+        "type": "paragraph",
+        "text": "En mayo de 2021, Cruise devolvió sus tres trofeos en medio de críticas a la diversidad y las prácticas éticas de la Asociación de la Prensa Extranjera de Hollywood. La cobertura contemporánea situaba su gesto en una protesta más amplia de la industria. No debe reinterpretarse como una disputa personal con otro candidato ni como una prohibición contractual permanente de futuras nominaciones. [Fuente · www.yahoo.com](https://www.yahoo.com/entertainment/tom-cruise-returns-golden-globe-190215696.html) [Fuente · apnews.com](https://apnews.com/article/213afc62f6682b4f7b9274f63cf73279)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sus tres victorias siguen en el archivo oficial: Nacido el cuatro de julio en la ceremonia de 1990, Jerry Maguire en 1997 y Magnolia en 2000. Devolver las estatuillas no borró esos resultados. El archivo recoge además su candidatura de reparto por Tropic Thunder en 2009, la anterior nominación interpretativa antes de Digger en 2027. [Fuente · goldenglobes.com](https://goldenglobes.com/person/tom-cruise/)"
+      },
+      {
+        "type": "heading",
+        "text": "Una institución que cambió de propietarios"
+      },
+      {
+        "type": "paragraph",
+        "text": "El 12 de junio de 2023, Dick Clark Productions y Eldridge anunciaron la compra de los activos y derechos de los Globos de Oro a la HFPA. La operación contemplaba disolver la asociación y crear una fundación benéfica separada. La estructura actual es distinta de aquella contra la que protestó Cruise. Ese cambio está documentado; su opinión privada no puede deducirse de una candidatura. [Fuente · goldenglobes.com](https://hl.com/about-us/transactions/houlihan-lokey-advises-hollywood-foreign-press-association/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Nominación, invitación y asistencia son hechos distintos"
+      },
+      {
+        "type": "paragraph",
+        "text": "El comunicado de la cadena del 7 de diciembre fija la 84.ª ceremonia para el 10 de enero de 2027, con Nikki Glaser como presentadora. El 8 de diciembre sigue siendo un acontecimiento futuro. Una nominación acredita una selección; confirmar una aparición requiere pruebas independientes de organizadores, cadena o representantes del actor. Las fuentes revisadas aquí no confirman su asistencia. [Fuente · www.paramountpressexpress.com](https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/releases/?view=113684-nominations-announced-for-84th-annual-golden-globes)"
+      },
+      {
+        "type": "heading",
+        "text": "Un regreso a las papeletas, antes de la alfombra roja"
+      },
+      {
+        "type": "paragraph",
+        "text": "La relevancia está en esa tensión: un antiguo crítico destacado vuelve a ser reconocido, pero su respuesta es una cuestión aparte. Puede valorarse su interpretación sin convertir una posible alfombra roja en un hecho consumado. Cualquier aparición o declaración posterior deberá comunicarse con fecha y pruebas propias."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · goldenglobes.com",
+        "url": "https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/"
+      },
+      {
+        "label": "Fuente · goldenglobes.com",
+        "url": "https://goldenglobes.com/film/digger/"
+      },
+      {
+        "label": "Fuente · goldenglobes.com",
+        "url": "https://goldenglobes.com/person/tom-cruise/"
+      },
+      {
+        "label": "Fuente · www.yahoo.com",
+        "url": "https://www.yahoo.com/entertainment/tom-cruise-returns-golden-globe-190215696.html"
+      },
+      {
+        "label": "Fuente · apnews.com",
+        "url": "https://apnews.com/article/213afc62f6682b4f7b9274f63cf73279"
+      },
+      {
+        "label": "Fuente · goldenglobes.com",
+        "url": "https://hl.com/about-us/transactions/houlihan-lokey-advises-hollywood-foreign-press-association/"
+      },
+      {
+        "label": "Fuente · www.paramountpressexpress.com",
+        "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/releases/?view=113684-nominations-announced-for-84th-annual-golden-globes"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Ya asistió a la ceremonia de 2027?",
+        "answer": "No. El 8 de diciembre de 2026, el 10 de enero todavía es futuro."
+      },
+      {
+        "question": "¿Está confirmada su asistencia?",
+        "answer": "Las fuentes oficiales revisadas confirman una candidatura, no asistencia."
+      },
+      {
+        "question": "¿En qué categoría compite?",
+        "answer": "Interpretación masculina en musical o comedia, por Digger."
+      },
+      {
+        "question": "¿Por qué devolvió tres trofeos?",
+        "answer": "Protestó durante la controversia de 2021 sobre diversidad y prácticas de la HFPA."
+      },
+      {
+        "question": "¿Se borraron sus victorias?",
+        "answer": "No. El archivo conserva las de 1990, 1997 y 2000."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/tom-cruise-digger-golden-globes-2027-nomination-protest/",
+    "path": "/fr/articles/tom-cruise-digger-golden-globes-2027-nomination-protest/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-08",
+      "terminologyChecked": true
+    },
+    "title": "Tom Cruise retrouve les nominations aux Golden Globes cinq ans après sa protestation",
+    "seoTitle": "Tom Cruise nommé aux Golden Globes pour Digger",
+    "seoTitleAbsolute": true,
+    "description": "Tom Cruise est nommé pour Digger aux Golden Globes 2027. Retour sur son geste de 2021, les changements et une présence non confirmée.",
+    "excerpt": "Tom Cruise est nommé pour Digger aux Golden Globes 2027. Retour sur son geste de 2021, les changements et une présence non confirmée.",
+    "headlineHighlights": {
+      "red": "Tom Cruise",
+      "gold": "nominations"
+    },
+    "keywords": [
+      "Tom Cruise",
+      "nominations"
+    ],
+    "searchIntent": "Tom Cruise est nommé pour Digger aux Golden Globes 2027. Retour sur son geste de 2021, les changements et une présence non confirmée.",
+    "category": "Paparazzi",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-08",
+    "updatedAt": "2026-12-08",
+    "image": {
+      "src": "/articles/tom-cruise-digger-golden-globes-2027-nomination-protest.jpg",
+      "alt": "Illustration éditoriale IA de Tom Cruise en tenue de soirée sur un tapis rouge",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Tom Cruise retrouve les nominations d’interprétation aux Golden Globes. Le 7 décembre 2026, les organisateurs l’ont nommé pour Digger dans la catégorie masculine, comédie ou comédie musicale, des récompenses 2027. C’est un retour dans la sélection cinq ans après son geste contre l’ancienne association organisatrice. Cela ne confirme ni invitation acceptée, ni présence future, ni apparition déjà survenue à la cérémonie. [Source · goldenglobes.com](https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/)"
+      },
+      {
+        "type": "heading",
+        "text": "La nomination qui relance le débat"
+      },
+      {
+        "type": "paragraph",
+        "text": "La fiche officielle du film mentionne Cruise et l’annonce complète distingue aussi Alejandro G. Iñárritu pour la réalisation de Digger. Une nomination d’acteur porte sur une interprétation ; celle du réalisateur récompense un travail différent. Aucune ne correspond à une nomination du meilleur film, ni à une victoire déjà acquise. Ces nuances sont essentielles avant la fin du vote. [Source · goldenglobes.com](https://goldenglobes.com/film/digger/) [Source · goldenglobes.com](https://goldenglobes.com/person/tom-cruise/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[NEWS50_742]]",
+        "caption": "Dates et faits établis",
+        "headings": [
+          "Date",
+          "Fait"
+        ],
+        "rows": [
+          [
+            "Mai 2021",
+            "Trois trophées rendus en signe de protestation"
+          ],
+          [
+            "12 juin 2023",
+            "Acquisition par DCP et Eldridge annoncée"
+          ],
+          [
+            "7 décembre 2026",
+            "Nomination d’interprétation pour Digger"
+          ],
+          [
+            "10 janvier 2027",
+            "Cérémonie prévue ; présence non confirmée"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi le geste de 2021 compte encore"
+      },
+      {
+        "type": "paragraph",
+        "text": "En mai 2021, Cruise a rendu ses trois trophées dans un contexte de critiques sur le manque de diversité et les pratiques éthiques de la Hollywood Foreign Press Association. Les reportages de l’époque inscrivaient son geste dans une mobilisation du secteur. Il ne faut pas le réinterpréter comme un conflit personnel avec un concurrent ou une interdiction contractuelle permanente de candidature. [Source · www.yahoo.com](https://www.yahoo.com/entertainment/tom-cruise-returns-golden-globe-190215696.html) [Source · apnews.com](https://apnews.com/article/213afc62f6682b4f7b9274f63cf73279)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ses trois victoires figurent toujours dans les archives : Né un 4 juillet à la cérémonie de 1990, Jerry Maguire en 1997 et Magnolia en 2000. Rendre les statuettes n’a pas effacé les résultats. Les archives mentionnent aussi sa nomination de second rôle pour Tonnerre sous les tropiques en 2009, la précédente en interprétation avant Digger en 2027. [Source · goldenglobes.com](https://goldenglobes.com/person/tom-cruise/)"
+      },
+      {
+        "type": "heading",
+        "text": "Une organisation qui a changé de propriétaire"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le 12 juin 2023, Dick Clark Productions et Eldridge ont annoncé l’acquisition des actifs et droits des Golden Globes auprès de la HFPA. L’opération prévoyait la dissolution progressive de l’association et une fondation philanthropique distincte. Les récompenses reposent donc sur une autre structure. Ce changement est documenté ; une nomination ne révèle pas ce que Cruise en pense personnellement. [Source · goldenglobes.com](https://hl.com/about-us/transactions/houlihan-lokey-advises-hollywood-foreign-press-association/)"
+      },
+      {
+        "type": "subheading",
+        "text": "Nomination, invitation et présence sont distinctes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le communiqué du diffuseur du 7 décembre programme la 84e cérémonie au 10 janvier 2027, avec Nikki Glaser à la présentation. Au 8 décembre, elle reste à venir. L’annonce d’une candidature établit une sélection ; une présence nécessite une confirmation distincte des organisateurs, du diffuseur ou des représentants de l’acteur. Les sources consultées ici n’établissent pas cette confirmation. [Source · www.paramountpressexpress.com](https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/releases/?view=113684-nominations-announced-for-84th-annual-golden-globes)"
+      },
+      {
+        "type": "heading",
+        "text": "Un retour dans les votes, avant le tapis rouge"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’intérêt du récit tient à cette tension : un ancien critique très visible est de nouveau distingué, mais sa réaction reste une question séparée. La reconnaissance de son interprétation peut être saluée sans transformer un éventuel tapis rouge en événement accompli. Une apparition ou déclaration ultérieure devra être datée et vérifiée séparément."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · goldenglobes.com",
+        "url": "https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/"
+      },
+      {
+        "label": "Source · goldenglobes.com",
+        "url": "https://goldenglobes.com/film/digger/"
+      },
+      {
+        "label": "Source · goldenglobes.com",
+        "url": "https://goldenglobes.com/person/tom-cruise/"
+      },
+      {
+        "label": "Source · www.yahoo.com",
+        "url": "https://www.yahoo.com/entertainment/tom-cruise-returns-golden-globe-190215696.html"
+      },
+      {
+        "label": "Source · apnews.com",
+        "url": "https://apnews.com/article/213afc62f6682b4f7b9274f63cf73279"
+      },
+      {
+        "label": "Source · goldenglobes.com",
+        "url": "https://hl.com/about-us/transactions/houlihan-lokey-advises-hollywood-foreign-press-association/"
+      },
+      {
+        "label": "Source · www.paramountpressexpress.com",
+        "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/releases/?view=113684-nominations-announced-for-84th-annual-golden-globes"
+      }
+    ],
+    "faq": [
+      {
+        "question": "A-t-il déjà assisté à la cérémonie 2027 ?",
+        "answer": "Non. Au 8 décembre 2026, le 10 janvier reste à venir."
+      },
+      {
+        "question": "Sa présence est-elle confirmée ?",
+        "answer": "Les sources officielles consultées confirment une nomination, pas sa présence."
+      },
+      {
+        "question": "Dans quelle catégorie est-il nommé ?",
+        "answer": "Interprétation masculine dans une comédie ou comédie musicale, pour Digger."
+      },
+      {
+        "question": "Pourquoi a-t-il rendu trois trophées ?",
+        "answer": "Il protestait dans le contexte des critiques de 2021 sur la diversité et les pratiques de la HFPA."
+      },
+      {
+        "question": "Ses victoires ont-elles disparu ?",
+        "answer": "Non. Les archives conservent celles de 1990, 1997 et 2000."
+      }
+    ],
+    "readingTimeMinutes": 4
   },
   {
     "locale": "ar",

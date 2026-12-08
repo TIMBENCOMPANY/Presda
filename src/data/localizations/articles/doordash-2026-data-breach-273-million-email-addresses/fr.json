@@ -1,0 +1,154 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/doordash-2026-data-breach-273-million-email-addresses/",
+  "path": "/fr/articles/doordash-2026-data-breach-273-million-email-addresses/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-08",
+    "terminologyChecked": true
+  },
+  "title": "Fuite DoorDash : 273,9 millions d’adresses signalées, pas un total confirmé de clients",
+  "seoTitle": "DoorDash : 273,9 millions d’adresses, pas de clients confirmés",
+  "seoTitleAbsolute": true,
+  "description": "DoorDash confirme une fuite ; HIBP liste 273,9 millions d’adresses. Données exposées, limites du décompte et précautions contre l’hameçonnage.",
+  "excerpt": "DoorDash confirme une fuite ; HIBP liste 273,9 millions d’adresses. Données exposées, limites du décompte et précautions contre l’hameçonnage.",
+  "headlineHighlights": {
+    "red": "DoorDash",
+    "gold": "adresses"
+  },
+  "keywords": [
+    "DoorDash",
+    "adresses"
+  ],
+  "searchIntent": "DoorDash confirme une fuite ; HIBP liste 273,9 millions d’adresses. Données exposées, limites du décompte et précautions contre l’hameçonnage.",
+  "category": "Business",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "image": {
+    "src": "/articles/doordash-2026-data-breach-273-million-email-addresses.jpg",
+    "alt": "Illustration éditoriale IA d’une application de livraison et d’une alerte de cybersécurité",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "DoorDash confirme un incident touchant les coordonnées d’utilisateurs. Have I Been Pwned recense 273,9 millions d’adresses électroniques distinctes dans des données attribuées à la fuite de 2026. Cela ne prouve pas que 273,9 millions de clients individuels ont été touchés. L’entreprise ne publie pas de total de personnes concernées ; adresse, ligne de base de données, compte et personne ne sont pas des unités interchangeables. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Source · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que DoorDash confirme"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’entreprise dit avoir découvert l’accès non autorisé en novembre, l’avoir interrompu, puis avoir enquêté et corrigé les systèmes concernés. Les données citées sont surtout noms, courriels, numéros de téléphone, adresses de livraison et lieux de dépôt, avec des différences selon les utilisateurs. DoorDash indique que les mots de passe, cartes de paiement et coordonnées bancaires complètes n’ont pas été consultés. Il s’agit de ses conclusions, pas d’une garantie contre tout détournement futur des coordonnées. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEWS50_743]]",
+      "caption": "Fuite : distinguer les unités",
+      "headings": [
+        "Mesure",
+        "Statut"
+      ],
+      "rows": [
+        [
+          "273,9 millions",
+          "Adresses distinctes listées par HIBP"
+        ],
+        [
+          "Personnes touchées",
+          "Total non publié par DoorDash"
+        ],
+        [
+          "Plus de 300 millions de lignes",
+          "Revendication des attaquants citée par HIBP"
+        ],
+        [
+          "Mots de passe et cartes",
+          "Non consultés selon DoorDash"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour un sous-ensemble relativement limité de livreurs, la notice évoque aussi les nombres de livraisons, dates de première livraison et certains montants de primes de parrainage. Elle exclut l’accès aux numéros d’identification officiels et informations de permis des livreurs. Aucun effectif n’est publié pour ce groupe. Le total d’adresses électroniques ne peut donc pas devenir un décompte de livreurs, clients ou commerçants. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que mesurent les 273,9 millions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Have I Been Pwned a ajouté sa fiche le 7 décembre. Le service décrit un ensemble d’environ 274 millions d’adresses distinctes supposément issues de l’incident. Il mentionne séparément la revendication des attaquants portant sur plus de 300 millions de lignes et un échantillon de 6,9 millions de lignes consommateurs. Cette revendication n’est pas un décompte audité de victimes distinctes. [Source · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+    },
+    {
+      "type": "subheading",
+      "text": "Une adresse n’est pas une personne"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une personne peut utiliser plusieurs adresses, tandis qu’une adresse partagée peut servir à plusieurs personnes. Des lignes peuvent répéter un même compte. Dédupliquer les chaînes de courriel supprime les répétitions exactes, sans résoudre ces questions d’identité. Aucun rapprochement public avec les clients actifs distincts de DoorDash n’est établi ici. Un titre rigoureux conserve donc l’unité mesurée."
+    },
+    {
+      "type": "heading",
+      "text": "Le rôle de l’IA et les limites de l’attribution"
+    },
+    {
+      "type": "paragraph",
+      "text": "DoorDash attribue l’accès à des outils automatisés d’IA. Cela ne démontre ni attaque entièrement autonome ni modèle particulier. Les détails techniques restent limités. Le reportage de BleepingComputer du 3 décembre distingue la période de recherche de failles, du 22 octobre au 25 novembre, d’une durée prouvée d’accès réussi. Une revendication ultérieure ne constitue pas une attribution par l’entreprise. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Source · www.bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
+    },
+    {
+      "type": "heading",
+      "text": "Les précautions utiles"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les coordonnées peuvent rendre l’hameçonnage crédible. La FTC conseille de joindre l’entreprise via un site ou numéro connu plutôt que par un lien inattendu. Ouvrez directement DoorDash, ne partagez jamais vos codes et privilégiez mots de passe uniques et authentification multifacteur lorsqu’elle existe. Actualisez les logiciels. Une demande urgente de paiement ou d’identifiants doit être vérifiée, même avec un nom ou une adresse exacts. [Source · consumer.ftc.gov](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · help.doordash.com",
+      "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+    },
+    {
+      "label": "Source · haveibeenpwned.com",
+      "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
+    },
+    {
+      "label": "Source · www.bleepingcomputer.com",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+      "label": "Source · consumer.ftc.gov",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+    }
+  ],
+  "faq": [
+    {
+      "question": "273,9 millions de clients sont-ils confirmés touchés ?",
+      "answer": "Non. HIBP compte des adresses distinctes, pas des clients individuels vérifiés."
+    },
+    {
+      "question": "Les mots de passe ont-ils été exposés ?",
+      "answer": "DoorDash exclut mots de passe, cartes et coordonnées bancaires complètes."
+    },
+    {
+      "question": "Quand la fiche HIBP a-t-elle été ajoutée ?",
+      "answer": "Le 7 décembre 2026."
+    },
+    {
+      "question": "Qui a mené l’attaque ?",
+      "answer": "La notice de DoorDash n’établit pas d’identité ; les revendications doivent rester attribuées."
+    },
+    {
+      "question": "Quel risque pratique retenir ?",
+      "answer": "L’hameçonnage ciblé : vérifiez directement les messages via des canaux fiables."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

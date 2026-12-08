@@ -8,6 +8,150 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[NEWS50_741]]": {
+    "caption": "Investment: verified structure and reported figures",
+    "headers": [
+      "Point",
+      "Status"
+    ],
+    "rows": [
+      [
+        "Investor",
+        "1892 Holdings, led by Amit Bhatia"
+      ],
+      [
+        "Bezos link",
+        "Lead investor in K5 Sports"
+      ],
+      [
+        "Control",
+        "FSG retains majority and operations"
+      ],
+      [
+        "Stake",
+        "About 38%, reported by Sky Sports"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[NEWS50_742]]": {
+    "caption": "Key dates and confirmed status",
+    "headers": [
+      "Date",
+      "Fact"
+    ],
+    "rows": [
+      [
+        "May 2021",
+        "Three trophies returned in protest"
+      ],
+      [
+        "June 12, 2023",
+        "DCP and Eldridge acquisition announced"
+      ],
+      [
+        "December 7, 2026",
+        "Digger acting nomination announced"
+      ],
+      [
+        "January 10, 2027",
+        "Scheduled ceremony; attendance unconfirmed"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[NEWS50_743]]": {
+    "caption": "Breach figures: keep the units separate",
+    "headers": [
+      "Measure",
+      "Verified status"
+    ],
+    "rows": [
+      [
+        "273.9 million",
+        "Unique emails listed by HIBP"
+      ],
+      [
+        "People affected",
+        "No total published by DoorDash"
+      ],
+      [
+        "300M+ rows",
+        "Attacker claim recorded by HIBP"
+      ],
+      [
+        "Passwords and payment cards",
+        "Not accessed, according to DoorDash"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[NEWS50_744]]": {
+    "caption": "Research evidence: what each finding means",
+    "headers": [
+      "Finding",
+      "Interpretation"
+    ],
+    "rows": [
+      [
+        "About 20%",
+        "Estimated prevalence of a mutation family"
+      ],
+      [
+        "BAF loss and CTCF",
+        "Experimental genome-organization mechanism"
+      ],
+      [
+        "Animal and cell experiments",
+        "Preclinical evidence, not patient treatment"
+      ],
+      [
+        "CTCF, PBAF, ISWI",
+        "Candidate targets, not proven medicines"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[NEWS50_745]]": {
+    "caption": "Roman: verified first-image milestones",
+    "headers": [
+      "Milestone",
+      "Confirmed detail"
+    ],
+    "rows": [
+      [
+        "Launch",
+        "August 30, 2026"
+      ],
+      [
+        "First-image release",
+        "December 7, 2026; seven views"
+      ],
+      [
+        "Carina mosaic",
+        "More than 1 billion pixels; 9 hours"
+      ],
+      [
+        "Milky Way core",
+        "28 fields; about 300 million stars"
+      ],
+      [
+        "Full science operations",
+        "Expected by January 1, 2027"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[HELIX49_740]]": {
     "caption": "Cancer burden: IARC estimates for 2024, both sexes, all ages",
     "headers": [

@@ -1,6 +1,459 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "741",
+    "slug": "liverpool-bezos-backed-1892-holdings-regulatory-approval-2026",
+    "title": "Jeff Bezos-backed investment in Liverpool receives regulatory approval",
+    "seoTitle": "Liverpool’s Bezos-backed minority investment wins approval",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Liverpool confirms approvals for 1892 Holdings. How Bezos’s K5 Sports link works, what FSG retains and why clearance differs from completion.",
+    "excerpt": "Liverpool confirms approvals for 1892 Holdings. How Bezos’s K5 Sports link works, what FSG retains and why clearance differs from completion.",
+    "category": "Sport",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026.jpg",
+    "coverAlt": "AI editorial illustration of Jeff Bezos beside Liverpool’s Anfield stadium",
+    "headlineHighlights": {
+      "red": "Liverpool",
+      "gold": "regulatory approval"
+    },
+    "tags": [
+      "Liverpool",
+      "Sport"
+    ],
+    "content": [
+      "Liverpool FC confirmed on December 7, 2026 that the proposed minority investment by 1892 Holdings has received regulatory approvals. The consortium is led and managed by Amit Bhatia. Jeff Bezos participates as the lead investor in K5 Sports, one of the consortium’s investors. Fenway Sports Group remains the majority owner and retains operational control. This is a significant ownership development, but it is not a Bezos takeover of Liverpool. [Liverpool FC: regulatory approvals, December 7, 2026](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals)",
+      "## What received approval?",
+      "The club names three approving bodies: the Independent Football Regulator, the Premier League and WSL Football. Its wording says the approvals enable the transaction to move towards completion. Regulatory clearance and legal completion are different milestones, so the announcement should not be read as a separate confirmation that every closing step has already occurred. [Liverpool FC: regulatory approvals, December 7, 2026](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [UK government: Independent Football Regulator](https://www.gov.uk/government/organisations/independent-football-regulator)",
+      "[[NEWS50_741]]",
+      "## How Bezos fits into the structure",
+      "The ownership chain matters. The investor in Liverpool is 1892 Holdings. Within that consortium are Bhatia and the Mittal Family Trusts, K5 Sports, a K5 Global fund, and EE Capital, Elaine and Eduardo Saverin’s family office. Bezos is identified through the K5 Sports fund, not as a newly appointed operator of the football club. The documents do not disclose his personal percentage of Liverpool. [Liverpool FC: regulatory approvals, December 7, 2026](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Liverpool FC: original minority investment agreement](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)",
+      "FSG’s original agreement, announced in August, described a sale of a minority equity stake and made closing conditional on regulatory approvals and customary conditions. It also outlined cooperation with the club’s leadership on long-term opportunities. The December decision therefore advances a previously announced agreement rather than introducing a completely new buyer or a new takeover bid. [Liverpool FC: original minority investment agreement](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)",
+      "## What is known about the stake and valuation?",
+      "Sky Sports reports that the consortium’s stake is about 38%, in a deal valuing Liverpool at more than $7 billion. These are reported transaction figures, not percentages or prices supplied in the club’s approval statement. A valuation of the whole club is also not the same as cash paid to the club, transfer funding or Bezos’s individual contribution. Those distinctions prevent a large headline number from becoming an invented spending budget. [Sky Sports: reported stake and valuation, December 7, 2026](https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake)",
+      "### Why the control distinction matters",
+      "The IFR describes its purpose as protecting and promoting the sustainability of English football for supporters and local communities. Approval is a governance checkpoint, not a sporting forecast. It cannot guarantee trophies, future revenues or the commercial success of the investment. Investors’ wealth and reputation should not substitute for evidence about a club’s actual plans. [UK government: Independent Football Regulator](https://www.gov.uk/government/organisations/independent-football-regulator)",
+      "## What supporters can assess next",
+      "The useful next evidence will be a clear completion notice and any concrete changes to governance or investment plans. Until those are published, the verified development is narrower but still important: a Bhatia-led consortium with Bezos-linked fund backing has cleared the stated regulatory stage, while FSG remains in charge. Supporters can separate that confirmed structure from speculation about who will choose players or finance the next transfer window. [Liverpool FC: regulatory approvals, December 7, 2026](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Liverpool FC: original minority investment agreement](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+    ],
+    "references": [
+      {
+        "name": "Liverpool FC: regulatory approvals, December 7, 2026",
+        "url": "https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals"
+      },
+      {
+        "name": "Liverpool FC: original minority investment agreement",
+        "url": "https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc"
+      },
+      {
+        "name": "UK government: Independent Football Regulator",
+        "url": "https://www.gov.uk/government/organisations/independent-football-regulator"
+      },
+      {
+        "name": "Sky Sports: reported stake and valuation, December 7, 2026",
+        "url": "https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake"
+      }
+    ],
+    "relatedSlugs": [
+      "juan-mata-common-goal-one-percent-movement",
+      "kimi-antonelli-2026-formula-one-world-champion"
+    ],
+    "faq": [
+      {
+        "question": "Did Bezos buy Liverpool outright?",
+        "answer": "No. His involvement is through K5 Sports in a minority consortium; FSG retains control."
+      },
+      {
+        "question": "Who leads 1892 Holdings?",
+        "answer": "Amit Bhatia leads and manages the consortium."
+      },
+      {
+        "question": "Which approvals were announced?",
+        "answer": "Liverpool names the IFR, Premier League and WSL Football."
+      },
+      {
+        "question": "Is the 38% stake an official club figure?",
+        "answer": "It is reported by Sky Sports; the approval statement does not publish a percentage."
+      },
+      {
+        "question": "Has completion been separately confirmed?",
+        "answer": "The December 7 statement says the approvals enable the transaction to move towards completion."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "742",
+    "slug": "tom-cruise-digger-golden-globes-2027-nomination-protest",
+    "title": "Tom Cruise returns to Golden Globe nominations five years after his protest",
+    "seoTitle": "Tom Cruise earns a Golden Globe nomination for Digger",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Tom Cruise is nominated for Digger at the 2027 Golden Globes. The 2021 trophy protest, institutional changes and unconfirmed attendance explained.",
+    "excerpt": "Tom Cruise is nominated for Digger at the 2027 Golden Globes. The 2021 trophy protest, institutional changes and unconfirmed attendance explained.",
+    "category": "Paparazzi",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/tom-cruise-digger-golden-globes-2027-nomination-protest.jpg",
+    "coverAlt": "AI editorial illustration of Tom Cruise in formalwear on a red carpet",
+    "headlineHighlights": {
+      "red": "Tom Cruise",
+      "gold": "Golden Globe nominations"
+    },
+    "tags": [
+      "Tom Cruise",
+      "Paparazzi"
+    ],
+    "content": [
+      "Tom Cruise is back among the Golden Globe acting nominees. On December 7, 2026, the organizers nominated him for Digger in the male performance, musical or comedy category for the 2027 awards. That is a return to the nomination list five years after his protest against the former organizing association. It is not confirmation that he has accepted an invitation, will attend or has already appeared at the ceremony. [Golden Globes: 2027 nominations, December 7, 2026](https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/)",
+      "## The nomination that changed the conversation",
+      "The Golden Globes’ film entry lists Cruise’s nomination, while its full announcement also recognizes Alejandro G. Iñárritu for directing Digger. An acting nomination concerns a performance; a directing nomination concerns a different achievement. Neither is a best-picture nomination, and neither establishes that the film or its star has won. The distinctions are especially useful before final voting is complete. [Golden Globes: Digger official awards entry](https://goldenglobes.com/film/digger/) [Golden Globes: Tom Cruise awards archive](https://goldenglobes.com/person/tom-cruise/)",
+      "[[NEWS50_742]]",
+      "## Why the 2021 protest still matters",
+      "In May 2021, Cruise returned his three Golden Globe trophies amid criticism of the Hollywood Foreign Press Association’s lack of diversity and ethical practices. Contemporary reporting connected the gesture to the wider industry protest. The episode should not be rewritten as a personal dispute with a rival nominee or as a permanent contractual ban on future nominations. [Variety: trophy return reported May 10, 2021](https://www.yahoo.com/entertainment/tom-cruise-returns-golden-globe-190215696.html) [Associated Press: historical boycott and organizational context](https://apnews.com/article/213afc62f6682b4f7b9274f63cf73279)",
+      "His three wins remain part of the awards’ official record: Born on the Fourth of July at the 1990 ceremony, Jerry Maguire in 1997 and Magnolia in 2000. Returning physical statuettes did not erase those historical results. The archive also lists his 2009 supporting-actor nomination for Tropic Thunder, the previous acting nomination before Digger’s 2027 recognition. [Golden Globes: Tom Cruise awards archive](https://goldenglobes.com/person/tom-cruise/)",
+      "## An institution that changed ownership",
+      "On June 12, 2023, Dick Clark Productions and Eldridge announced their acquisition of the Golden Globes’ assets, rights and properties from the HFPA. The transaction provided for winding down the association and creating a separate charitable foundation. The current awards therefore operate under a different structure from the one Cruise protested. That organizational change is documented; his private assessment of it is not established by a nomination. [Houlihan Lokey: HFPA transaction closed June 12, 2023](https://hl.com/about-us/transactions/houlihan-lokey-advises-hollywood-foreign-press-association/)",
+      "### Nomination, invitation and attendance are separate facts",
+      "The broadcaster’s December 7 release schedules the 84th ceremony for January 10, 2027, with Nikki Glaser returning as host. At publication on December 8, the event is still in the future. An organizer’s nomination announcement can establish eligibility for an award; a confirmed appearance requires separate evidence from the organizers, broadcaster or the actor’s representatives. No such attendance confirmation is established in the sources reviewed here. [CBS: January 10, 2027 ceremony announcement](https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/releases/?view=113684-nominations-announced-for-84th-annual-golden-globes)",
+      "## A comeback on the ballot, with the red carpet still ahead",
+      "The story’s significance lies in that tension: a prominent former critic is again recognized by the awards, while his response remains a separate question. Readers can celebrate the performance’s recognition without treating a future red-carpet moment as a completed event. Any later appearance or statement should be reported with its own date and evidence."
+    ],
+    "references": [
+      {
+        "name": "Golden Globes: 2027 nominations, December 7, 2026",
+        "url": "https://goldenglobes.com/articles/nominations-announced-for-84th-annual-golden-globes/"
+      },
+      {
+        "name": "Golden Globes: Digger official awards entry",
+        "url": "https://goldenglobes.com/film/digger/"
+      },
+      {
+        "name": "Golden Globes: Tom Cruise awards archive",
+        "url": "https://goldenglobes.com/person/tom-cruise/"
+      },
+      {
+        "name": "Variety: trophy return reported May 10, 2021",
+        "url": "https://www.yahoo.com/entertainment/tom-cruise-returns-golden-globe-190215696.html"
+      },
+      {
+        "name": "Associated Press: historical boycott and organizational context",
+        "url": "https://apnews.com/article/213afc62f6682b4f7b9274f63cf73279"
+      },
+      {
+        "name": "Houlihan Lokey: HFPA transaction closed June 12, 2023",
+        "url": "https://hl.com/about-us/transactions/houlihan-lokey-advises-hollywood-foreign-press-association/"
+      },
+      {
+        "name": "CBS: January 10, 2027 ceremony announcement",
+        "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/releases/?view=113684-nominations-announced-for-84th-annual-golden-globes"
+      }
+    ],
+    "relatedSlugs": [
+      "tom-cruise-digger-box-office-opening-losses"
+    ],
+    "faq": [
+      {
+        "question": "Has Tom Cruise attended the 2027 ceremony?",
+        "answer": "No. On December 8, 2026, the January 10 ceremony is still in the future."
+      },
+      {
+        "question": "Is attendance confirmed?",
+        "answer": "The reviewed official sources confirm a nomination, not attendance."
+      },
+      {
+        "question": "What is his nomination?",
+        "answer": "Male performance in a motion picture, musical or comedy, for Digger."
+      },
+      {
+        "question": "Why did he return three trophies?",
+        "answer": "He protested amid the 2021 controversy over the HFPA’s diversity and practices."
+      },
+      {
+        "question": "Were his wins erased?",
+        "answer": "No. The official archive retains the 1990, 1997 and 2000 wins."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "743",
+    "slug": "doordash-2026-data-breach-273-million-email-addresses",
+    "title": "DoorDash breach: 273.9 million email addresses reported, not a confirmed customer count",
+    "seoTitle": "DoorDash breach: 273.9 million emails, not a customer count",
+    "seoTitleAbsolute": true,
+    "metaDescription": "DoorDash confirms a breach; HIBP lists 273.9 million email addresses. What was exposed, what remains unconfirmed and how users can avoid phishing.",
+    "excerpt": "DoorDash confirms a breach; HIBP lists 273.9 million email addresses. What was exposed, what remains unconfirmed and how users can avoid phishing.",
+    "category": "Business",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/doordash-2026-data-breach-273-million-email-addresses.jpg",
+    "coverAlt": "AI editorial illustration of a delivery app beside a cybersecurity warning",
+    "headlineHighlights": {
+      "red": "DoorDash",
+      "gold": "email addresses"
+    },
+    "tags": [
+      "DoorDash",
+      "Business"
+    ],
+    "content": [
+      "DoorDash has confirmed a security incident involving user contact information, while Have I Been Pwned lists 273.9 million unique email addresses in data allegedly obtained from the 2026 breach. Those statements do not establish that 273.9 million individual customers were affected. The company has not published a total number of affected people, and an email address, database row, account and person are different units. [DoorDash: November 2026 security incident notice](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Have I Been Pwned: DoorDash 2026 entry, added December 7](https://haveibeenpwned.com/Breach/DoorDash2026)",
+      "## What DoorDash has confirmed",
+      "The company says it discovered unauthorized activity in November, stopped the access, began an investigation and patched the affected systems. Its notice describes the exposed information mainly as names, email addresses, telephone numbers, delivery addresses and drop-off locations. The information varied by user. DoorDash says passwords, payment-card information and full bank-account information were not accessed in this incident. These are the company’s findings, not a guarantee against every possible future misuse of contact data. [DoorDash: November 2026 security incident notice](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)",
+      "[[NEWS50_743]]",
+      "For a relatively small subset of Dashers, the notice also identifies delivery counts, first-delivery dates and certain referral-bonus amounts as potentially accessed. It says government-issued identification numbers and driver’s-license information for Dashers were not accessed. The release gives no numerical size for that subgroup. It would therefore be misleading to apply the email-address total to drivers, customers or merchants separately. [DoorDash: November 2026 security incident notice](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)",
+      "## What the 273.9 million figure measures",
+      "Have I Been Pwned added its DoorDash 2026 entry on December 7. It describes receiving a collection of about 274 million unique email addresses allegedly obtained in the breach. It separately records an attacker claim about more than 300 million rows and a published sample of 6.9 million consumer rows. The large row claim belongs to the attackers; it is not an audited count of distinct victims. [Have I Been Pwned: DoorDash 2026 entry, added December 7](https://haveibeenpwned.com/Breach/DoorDash2026)",
+      "### Why an address is not a person",
+      "One person can use several addresses, while a shared address may serve several people. Rows may also repeat information about the same account. Deduplicating email strings can remove exact address repeats without resolving these identity questions. No public reconciliation of the leaked dataset with unique active DoorDash customers is established here. The responsible headline keeps the measured unit visible.",
+      "## The role of AI and the limits of attribution",
+      "DoorDash attributes the access to automated AI tools. That does not demonstrate a fully autonomous attack or identify a particular model. Technical details remain limited. BleepingComputer’s December 3 reporting distinguishes a probing window of October 22 to November 25 from an established duration of successful access. DoorDash’s notice does not identify the attackers; a later group’s claim should not silently become the company’s attribution. [DoorDash: November 2026 security incident notice](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [BleepingComputer: initial disclosure, December 3, 2026](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)",
+      "## Practical precautions for users",
+      "Contact data can make phishing messages more convincing. The FTC advises contacting a company through a known website or number instead of following an unexpected message’s link. Open DoorDash directly when checking a notice, never share sign-in codes, and use unique passwords and multifactor authentication wherever available. Keep software updated. A request to pay a breach-related fee or urgently disclose credentials deserves verification, even if it contains an accurate name or delivery address. [US FTC: recognizing and avoiding phishing](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)"
+    ],
+    "references": [
+      {
+        "name": "DoorDash: November 2026 security incident notice",
+        "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+      },
+      {
+        "name": "Have I Been Pwned: DoorDash 2026 entry, added December 7",
+        "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
+      },
+      {
+        "name": "BleepingComputer: initial disclosure, December 3, 2026",
+        "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+      },
+      {
+        "name": "US FTC: recognizing and avoiding phishing",
+        "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+      }
+    ],
+    "relatedSlugs": [
+      "amazon-ring-drone-cam-price-release-privacy",
+      "meta-ray-ban-privacy-europe"
+    ],
+    "faq": [
+      {
+        "question": "Were 273.9 million customers confirmed affected?",
+        "answer": "No. HIBP’s figure measures unique email addresses, not verified individual customers."
+      },
+      {
+        "question": "Were passwords exposed?",
+        "answer": "DoorDash says passwords, payment-card information and full bank-account information were not accessed."
+      },
+      {
+        "question": "When was the HIBP entry added?",
+        "answer": "December 7, 2026."
+      },
+      {
+        "question": "Who carried out the attack?",
+        "answer": "DoorDash’s notice does not establish an identity; attacker claims require separate attribution."
+      },
+      {
+        "question": "What is the main practical risk?",
+        "answer": "Contact information can support targeted phishing; verify messages directly through trusted channels."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "744",
+    "slug": "baf-cancer-mutations-ctcf-shared-weakness-study-2026",
+    "title": "A possible shared weakness in cancers with BAF mutations: what the study shows",
+    "seoTitle": "Cancer study finds a possible BAF–CTCF vulnerability",
+    "seoTitleAbsolute": true,
+    "metaDescription": "BAF mutations occur in about one fifth of cancers. A Nature study explains a possible dependency, with preclinical findings and major clinical limits.",
+    "excerpt": "BAF mutations occur in about one fifth of cancers. A Nature study explains a possible dependency, with preclinical findings and major clinical limits.",
+    "category": "Science",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg",
+    "coverAlt": "AI scientific illustration of tumour cells; not an image from the BAF study",
+    "headlineHighlights": {
+      "red": "BAF mutations",
+      "gold": "what the study shows"
+    },
+    "tags": [
+      "BAF mutations",
+      "Science"
+    ],
+    "content": [
+      "A Nature study offers a possible explanation for how mutations affecting a major gene-regulating protein complex can promote cancer. The work concerns BAF-related alterations, a family reported in about 20% of human cancers. Researchers identified a dependency involving CTCF and DNA organization that could guide future drug research. They did not show that one in five patients can already be cured, or that a single treatment works across all these cancers. [Weill Cornell Medicine: mechanism announcement, October 28, 2026](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Nature: SWI/SNF complexes, CTCF and cohesin, DOI 10.1038/s41586-026-11197-w](https://www.nature.com/articles/s41586-026-11197-w)",
+      "## What was published, and when?",
+      "Published on October 28, 2026, the paper is titled SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine’s accompanying announcement describes a shared mechanism connecting BAF dysfunction to altered gene activity. This is mechanistic and preclinical research. The approximately 20% figure describes how common a broad mutation family is, not an observed response rate from a clinical trial. [Weill Cornell Medicine: mechanism announcement, October 28, 2026](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Nature: SWI/SNF complexes, CTCF and cohesin, DOI 10.1038/s41586-026-11197-w](https://www.nature.com/articles/s41586-026-11197-w)",
+      "[[NEWS50_744]]",
+      "## Why the folding of DNA matters",
+      "DNA is packaged with proteins into chromatin. Its organization affects which regulatory elements can interact with genes. BAF belongs to the SWI/SNF family of chromatin-remodelling complexes, which use energy to change DNA packaging. CTCF and cohesin help organize boundaries and loops. A change in this architecture can alter gene activity without changing the sequence of every affected gene. This helps explain why a defect in a regulator can have effects far beyond one location. [Nature: SWI/SNF complexes, CTCF and cohesin, DOI 10.1038/s41586-026-11197-w](https://www.nature.com/articles/s41586-026-11197-w)",
+      "The investigators disrupted BAF function using ARID1A deletion and pharmacological inhibition across mammalian experimental systems. They examined chromatin accessibility, protein binding and three-dimensional contacts. The central finding was increased access at CTCF-binding sites after BAF loss of function. Genetic perturbations of the proposed partners helped test whether those proteins were necessary for the resulting changes, rather than merely present alongside them. [Nature: SWI/SNF complexes, CTCF and cohesin, DOI 10.1038/s41586-026-11197-w](https://www.nature.com/articles/s41586-026-11197-w)",
+      "## A candidate dependency, not an available cure",
+      "The institutional account reports that deleting CTCF reversed malignancy-related effects in an animal model. It also identifies PBAF and ISWI as important partners whose deletion blocked effects of BAF mutations. These experiments nominate biological targets. They do not establish that a medicine can reproduce genetic deletion safely in a person, reach every tumour cell or spare healthy tissue that needs the same proteins. [Weill Cornell Medicine: mechanism announcement, October 28, 2026](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)",
+      "### What the patient-data component can and cannot show",
+      "The researchers also examined human patient data and reported associations consistent with the mechanism. An association between a molecular alteration and outcomes is not the same as randomly assigning a treatment and measuring its benefit. Cancer type, other mutations and treatment history can change the interpretation. A shared pathway does not mean all BAF-mutant tumours have identical dependencies or would respond at the same dose. [Weill Cornell Medicine: mechanism announcement, October 28, 2026](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)",
+      "## What would be required before clinical use?",
+      "Translation requires a suitable drug, reproducible evidence, acceptable toxicity and human trials that establish safety and benefit in defined populations. NCI explains that targeted therapies commonly require biomarker testing and can face resistance and adverse effects. A BAF alteration alone is not a prescription. Patients should discuss established treatment options and legitimate trials with their oncology team rather than changing care because of a research headline. [National Cancer Institute: targeted cancer therapy](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [National Cancer Institute: cancer clinical trials](https://www.cancer.gov/about-cancer/treatment/clinical-trials)",
+      "## Why this research still matters",
+      "The contribution is a testable explanation connecting a common family of genetic defects to genome organization. It can sharpen experiments and help researchers ask which tumour contexts depend on which partners. Its value does not require a claim of an imminent cure. The next meaningful milestone would be evidence that a specific intervention produces a favourable balance of benefit and harm, not simply another reference to the one-in-five estimate."
+    ],
+    "references": [
+      {
+        "name": "Weill Cornell Medicine: mechanism announcement, October 28, 2026",
+        "url": "https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations"
+      },
+      {
+        "name": "Nature: SWI/SNF complexes, CTCF and cohesin, DOI 10.1038/s41586-026-11197-w",
+        "url": "https://www.nature.com/articles/s41586-026-11197-w"
+      },
+      {
+        "name": "National Cancer Institute: targeted cancer therapy",
+        "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies"
+      },
+      {
+        "name": "National Cancer Institute: cancer clinical trials",
+        "url": "https://www.cancer.gov/about-cancer/treatment/clinical-trials"
+      }
+    ],
+    "relatedSlugs": [
+      "morocco-accuray-helix-first-cancer-patients-temara",
+      "50-years-cancer-survival-progress-hardest-cancers"
+    ],
+    "faq": [
+      {
+        "question": "Does this prove a cure for one in five cancers?",
+        "answer": "No. The fraction describes mutation prevalence, not a clinical cure rate."
+      },
+      {
+        "question": "When was the study published?",
+        "answer": "October 28, 2026, in Nature."
+      },
+      {
+        "question": "What is BAF?",
+        "answer": "A chromatin-remodelling complex that helps regulate DNA accessibility and gene activity."
+      },
+      {
+        "question": "What did the experiments implicate?",
+        "answer": "CTCF-dependent changes in genome architecture and partners including PBAF and ISWI."
+      },
+      {
+        "question": "Should patients change treatment?",
+        "answer": "Not on this basis. Discuss evidence-based options and suitable trials with the oncology team."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "745",
+    "slug": "nasa-roman-space-telescope-first-images-december-2026",
+    "title": "NASA unveils the first images from its Roman Space Telescope",
+    "seoTitle": "NASA reveals Roman Space Telescope’s first images",
+    "seoTitleAbsolute": true,
+    "metaDescription": "NASA released Roman’s first images on December 7, 2026. Explore the real galleries, panoramic science and the limits of these initial observations.",
+    "excerpt": "NASA released Roman’s first images on December 7, 2026. Explore the real galleries, panoramic science and the limits of these initial observations.",
+    "category": "Science",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-08",
+    "lastUpdated": "2026-12-08",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/nasa-roman-space-telescope-first-images-december-2026.jpg",
+    "coverAlt": "AI editorial illustration of the Roman Space Telescope against a stylized space background",
+    "headlineHighlights": {
+      "red": "NASA",
+      "gold": "Roman Space Telescope"
+    },
+    "tags": [
+      "NASA",
+      "Science"
+    ],
+    "content": [
+      "NASA released the first images from the Nancy Grace Roman Space Telescope on December 7, 2026, presenting seven views at the American Geophysical Union meeting in San Francisco. The release is real observational imagery, not simply a preview of a future mission. Roman launched on August 30, 2026. Its commissioning continues, with full science operations expected to begin by January 1, 2027. [NASA: first-image release, December 7, 2026](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)",
+      "## A panoramic first look",
+      "The official gallery ranges from stellar nurseries to a crowded galactic centre and distant galaxies. Roman’s importance is not merely the attractiveness of individual pictures. Combining a broad view with fine detail lets astronomers connect objects to their surroundings and survey many targets efficiently. A small region observed in isolation can be scientifically useful; a sharp panorama can also reveal the larger system to which it belongs. [NASA: official first-image gallery](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Space Telescope Science Institute: zoomable first images](https://www.stsci.edu/roman/news-and-events/roman-first-images)",
+      "[[NEWS50_745]]",
+      "## Carina and the Milky Way: scale with context",
+      "The Carina Nebula Complex mosaic contains more than a billion pixels and was assembled from observations taking nine hours. Its infrared view reveals structure behind some obscuring dust. NASA identifies the Gum 31 bubble, sculpted by energetic massive stars. The picture includes a section of the nebula complex; it should not be described as an image of the whole universe or a complete map of the Milky Way. [NASA: official first-image gallery](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [NASA: Carina Nebula image and observing context](https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/)",
+      "The Milky Way core mosaic combines 28 Roman fields and contains about 300 million stars. That star count belongs to the mosaic, not to a newly discovered population of 300 million planets. Repeated observations of part of this region are planned for the Galactic Bulge Time-Domain Survey. Watching brightness change over time is a different scientific task from producing a single detailed picture. [NASA: official first-image gallery](https://science.nasa.gov/mission/roman-space-telescope/first-images/)",
+      "## How Roman gathers its views",
+      "The Wide Field Instrument is Roman’s main survey instrument: a roughly 300-megapixel infrared camera with 18 detectors. A mosaic joins multiple pointings, so the pixel count of a finished panorama can greatly exceed one exposure’s count. The observatory operates near the Sun–Earth L2 region, about a million miles from Earth. The supplied hero is an AI illustration, not a photograph of Roman operating close above Earth or one of its first observations. [NASA: Wide Field Instrument](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/) [NASA: August 30, 2026 launch announcement](https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/)",
+      "### A coronagraph demonstration is not a planet discovery",
+      "The release also includes a Coronagraph Instrument observation suppressing the light of Beta Carinae. NASA chose this bright star as a technology test without known planets complicating the demonstration. Blocking starlight can help reveal much fainter nearby material or planets in suitable observations, but this particular demonstration is not a new exoplanet detection. It tests equipment intended to support more demanding observations and future missions. [NASA: first-image release, December 7, 2026](https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/)",
+      "## What first images can establish",
+      "These observations demonstrate imaging capability, field coverage and useful calibration performance. They do not by themselves solve dark energy or identify dark matter particles. Those questions require calibrated surveys, measurements across populations and rigorous analysis. The display colours also should not be mistaken for a naked-eye view: infrared measurements must be represented in visible images. The scientific value lies in the data and their documented processing, as well as the picture. [Space Telescope Science Institute: zoomable first images](https://www.stsci.edu/roman/news-and-events/roman-first-images) [NASA: Wide Field Instrument](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/)",
+      "## Explore the real images",
+      "NASA’s first-image gallery and STScI’s zoomable viewer let readers inspect the real observations at a scale a magazine hero cannot reproduce. They are the appropriate places to explore the Carina mosaic, Orion and the galactic core. The December release marks a new observational capability; the larger scientific story will come from what repeated measurements reveal after the celebrations and the first pictures. [NASA: official first-image gallery](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Space Telescope Science Institute: zoomable first images](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+    ],
+    "references": [
+      {
+        "name": "NASA: first-image release, December 7, 2026",
+        "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
+      },
+      {
+        "name": "NASA: official first-image gallery",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+      },
+      {
+        "name": "Space Telescope Science Institute: zoomable first images",
+        "url": "https://www.stsci.edu/roman/news-and-events/roman-first-images"
+      },
+      {
+        "name": "NASA: Wide Field Instrument",
+        "url": "https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/"
+      },
+      {
+        "name": "NASA: Carina Nebula image and observing context",
+        "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/"
+      },
+      {
+        "name": "NASA: August 30, 2026 launch announcement",
+        "url": "https://www.nasa.gov/news-release/nasas-dark-universe-seeking-nancy-grace-roman-space-telescope-launches/"
+      }
+    ],
+    "relatedSlugs": [
+      "invention-telescope-lippershey-galileo",
+      "artemis-2028-nasa-return-moon"
+    ],
+    "faq": [
+      {
+        "question": "Has Roman launched?",
+        "answer": "Yes. NASA confirms launch on August 30, 2026."
+      },
+      {
+        "question": "When were its first images released?",
+        "answer": "December 7, 2026, at the AGU meeting in San Francisco."
+      },
+      {
+        "question": "Is the hero one of Roman’s images?",
+        "answer": "No. It is labeled AI-generated editorial artwork; the article links to the official observations."
+      },
+      {
+        "question": "Did the Beta Carinae test discover a planet?",
+        "answer": "No. It demonstrated starlight suppression with the Coronagraph Instrument."
+      },
+      {
+        "question": "Are full science operations already underway?",
+        "answer": "NASA says commissioning continues and full science operations are expected by January 1, 2027."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
     "id": "740",
     "slug": "morocco-accuray-helix-first-cancer-patients-temara",
     "title": "Morocco Becomes the First Country to Treat Cancer Patients with Accuray Helix",

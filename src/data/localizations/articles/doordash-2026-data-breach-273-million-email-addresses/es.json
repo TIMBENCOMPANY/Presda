@@ -1,0 +1,154 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/doordash-2026-data-breach-273-million-email-addresses/",
+  "path": "/es/articles/doordash-2026-data-breach-273-million-email-addresses/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-08",
+    "terminologyChecked": true
+  },
+  "title": "Filtración de DoorDash: 273,9 millones de correos, no un total confirmado de clientes",
+  "seoTitle": "DoorDash: 273,9 millones de correos, no de clientes",
+  "seoTitleAbsolute": true,
+  "description": "DoorDash confirma una filtración y HIBP registra 273,9 millones de correos. Datos expuestos, límites de la cifra y precauciones contra el phishing.",
+  "excerpt": "DoorDash confirma una filtración y HIBP registra 273,9 millones de correos. Datos expuestos, límites de la cifra y precauciones contra el phishing.",
+  "headlineHighlights": {
+    "red": "DoorDash",
+    "gold": "correos"
+  },
+  "keywords": [
+    "DoorDash",
+    "correos"
+  ],
+  "searchIntent": "DoorDash confirma una filtración y HIBP registra 273,9 millones de correos. Datos expuestos, límites de la cifra y precauciones contra el phishing.",
+  "category": "Business",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "image": {
+    "src": "/articles/doordash-2026-data-breach-273-million-email-addresses.jpg",
+    "alt": "Ilustración editorial de IA de una aplicación de reparto y una alerta de ciberseguridad",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "DoorDash confirma un incidente que afectó a datos de contacto. Have I Been Pwned registra 273,9 millones de direcciones de correo únicas en datos presuntamente obtenidos de la filtración de 2026. No demuestra que hubiera 273,9 millones de clientes individuales afectados. La compañía no publica una cifra total de personas: una dirección, una fila de base de datos, una cuenta y una persona son unidades distintas. [Fuente · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Fuente · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué confirma DoorDash"
+    },
+    {
+      "type": "paragraph",
+      "text": "La empresa dice que detectó acceso no autorizado en noviembre, lo interrumpió, investigó y corrigió los sistemas afectados. Enumera principalmente nombres, correos, teléfonos, direcciones de entrega y lugares donde dejar pedidos, con diferencias entre usuarios. Afirma que no se accedió a contraseñas, datos de tarjetas ni información bancaria completa. Son sus conclusiones, no una garantía contra cualquier uso posterior de los contactos. [Fuente · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[NEWS50_743]]",
+      "caption": "Filtración: distinguir las unidades",
+      "headings": [
+        "Medida",
+        "Situación"
+      ],
+      "rows": [
+        [
+          "273,9 millones",
+          "Correos únicos registrados por HIBP"
+        ],
+        [
+          "Personas afectadas",
+          "DoorDash no publica un total"
+        ],
+        [
+          "Más de 300 millones de filas",
+          "Afirmación de atacantes recogida por HIBP"
+        ],
+        [
+          "Contraseñas y tarjetas",
+          "Sin acceso, según DoorDash"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Para un subconjunto relativamente pequeño de repartidores, la nota menciona posibles accesos al número de entregas, fecha de la primera y ciertos importes de bonificaciones por recomendación. Excluye sus números de identificación oficial y datos del permiso de conducir. No cuantifica ese grupo; el total de correos no puede convertirse en un recuento específico de repartidores, clientes o comercios. [Fuente · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué mide la cifra de 273,9 millones"
+    },
+    {
+      "type": "paragraph",
+      "text": "Have I Been Pwned incorporó la ficha el 7 de diciembre. Describe una colección de unos 274 millones de correos únicos supuestamente procedentes del incidente. Distingue una afirmación de los atacantes sobre más de 300 millones de filas y una muestra de 6,9 millones de filas de consumidores. Esa afirmación no es un recuento auditado de víctimas distintas. [Fuente · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+    },
+    {
+      "type": "subheading",
+      "text": "Una dirección no equivale a una persona"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una persona puede usar varios correos y una dirección compartida puede servir a varias personas. Las filas también pueden repetir una cuenta. Eliminar direcciones idénticas no resuelve esas cuestiones de identidad. Aquí no se acredita una conciliación pública con clientes activos individuales de DoorDash. Un titular riguroso mantiene visible la unidad medida."
+    },
+    {
+      "type": "heading",
+      "text": "El papel de la IA y los límites de atribución"
+    },
+    {
+      "type": "paragraph",
+      "text": "DoorDash atribuye el acceso a herramientas automatizadas de IA. No demuestra un ataque completamente autónomo ni identifica un modelo. Los detalles siguen siendo limitados. BleepingComputer distinguió el 3 de diciembre el periodo de sondeo del 22 de octubre al 25 de noviembre de una duración probada de acceso efectivo. Una reivindicación posterior no equivale a una atribución de la compañía. [Fuente · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Fuente · www.bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
+    },
+    {
+      "type": "heading",
+      "text": "Precauciones prácticas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los contactos pueden dar credibilidad al phishing. La FTC aconseja contactar mediante una web o teléfono conocido, no un enlace inesperado. Abra DoorDash directamente, no comparta códigos y utilice contraseñas únicas y autenticación multifactor donde exista. Actualice el software. Una solicitud urgente de pago o credenciales requiere verificación, aunque incluya nombre o dirección correctos. [Fuente · consumer.ftc.gov](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · help.doordash.com",
+      "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+    },
+    {
+      "label": "Fuente · haveibeenpwned.com",
+      "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
+    },
+    {
+      "label": "Fuente · www.bleepingcomputer.com",
+      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+    },
+    {
+      "label": "Fuente · consumer.ftc.gov",
+      "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Se confirmaron 273,9 millones de clientes afectados?",
+      "answer": "No. HIBP cuenta correos únicos, no clientes individuales verificados."
+    },
+    {
+      "question": "¿Se expusieron contraseñas?",
+      "answer": "DoorDash excluye contraseñas, tarjetas e información bancaria completa."
+    },
+    {
+      "question": "¿Cuándo se añadió la ficha de HIBP?",
+      "answer": "El 7 de diciembre de 2026."
+    },
+    {
+      "question": "¿Quién realizó el ataque?",
+      "answer": "La nota de DoorDash no identifica al responsable; las reivindicaciones requieren atribución separada."
+    },
+    {
+      "question": "¿Cuál es el riesgo práctico principal?",
+      "answer": "El phishing dirigido con datos de contacto; verifique por canales de confianza."
+    }
+  ],
+  "readingTimeMinutes": 3
+}
