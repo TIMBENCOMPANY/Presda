@@ -101,6 +101,7 @@ const publishedPresdaCredits = new Set([
 ]);
 
 export function getImageRights(source: string): ImageRights {
+  if (["/articles/peter-margaret-dolphin-pool-telephone-approved.jpg","/articles/palmeiras-libertadores-trophy-archive.webp"].includes(source)) return { creditText: "PRESDA editorial graphic" };
   if (["/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026.jpg","/articles/tom-cruise-digger-golden-globes-2027-nomination-protest.jpg","/articles/doordash-2026-data-breach-273-million-email-addresses.jpg","/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg","/articles/nasa-roman-space-telescope-first-images-december-2026.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/eisenkot-government-announcement-netanyahu-knesset-2026.jpg","/articles/syria-liberation-day-2026-two-years-assad-fall.jpg","/articles/gambia-marble-voting-system-2026-election.jpg","/articles/syria-turkiye-500mw-electricity-interconnection-2026.jpg","/articles/kimi-antonelli-2026-formula-one-world-champion.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };

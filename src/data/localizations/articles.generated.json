@@ -320001,13 +320001,13 @@
     "status": "published",
     "review": {
       "reviewer": "Codex source and terminology review",
-      "reviewedAt": "2026-11-12",
+      "reviewedAt": "2026-12-08",
       "terminologyChecked": true
     },
     "title": "جنسن هوانغ يستقيل من قيادة إنفيديا بعد 33 عاماً",
     "seoTitle": "استقالة جنسن هوانغ من إنفيديا وتعيين كوليت كريس مؤقتاً",
-    "description": "أعلنت إنفيديا رحيل جنسن هوانغ في 12 نوفمبر 2026. وتتولى كوليت كريس القيادة مؤقتاً ريثما يختار المجلس خليفة دائماً.",
-    "excerpt": "أعلنت إنفيديا رحيل جنسن هوانغ في 12 نوفمبر 2026. وتتولى كوليت كريس القيادة مؤقتاً ريثما يختار المجلس خليفة دائماً.",
+    "description": "استقال جنسن هوانغ في نوفمبر 2026 ثم عاد في 23 نوفمبر. يميز هذا التقرير المحدث بين التغيير السابق والقيادة الحالية لإنفيديا.",
+    "excerpt": "استقال جنسن هوانغ في نوفمبر 2026 ثم عاد في 23 نوفمبر. يميز هذا التقرير المحدث بين التغيير السابق والقيادة الحالية لإنفيديا.",
     "headlineHighlights": {
       "red": "جنسن هوانغ",
       "gold": "بعد 33 عاماً"
@@ -320016,11 +320016,11 @@
       "جنسن هوانغ",
       "بعد 33 عاماً"
     ],
-    "searchIntent": "أعلنت إنفيديا رحيل جنسن هوانغ في 12 نوفمبر 2026. وتتولى كوليت كريس القيادة مؤقتاً ريثما يختار المجلس خليفة دائماً.",
+    "searchIntent": "استقال جنسن هوانغ في نوفمبر 2026 ثم عاد في 23 نوفمبر. يميز هذا التقرير المحدث بين التغيير السابق والقيادة الحالية لإنفيديا.",
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-12-08",
     "image": {
       "src": "/articles/jensen-huang-nvidia-ceo-transition-ai-illustration.jpg",
       "alt": "رسم بالذكاء الاصطناعي لجنسن هوانغ أمام مبنى يحمل شعار إنفيديا.",
@@ -320028,6 +320028,10 @@
       "height": 720
     },
     "content": [
+      {
+        "type": "paragraph",
+        "text": "تحديث في 8 ديسمبر 2026: أعلنت إنفيديا في 23 نوفمبر عودة جنسن هوانغ فورا إلى مناصب الرئيس والرئيس التنفيذي وعضو مجلس الإدارة. وتبقى كوليت كريس مديرة مالية وهارفي سي جونز رئيسا لمجلس الإدارة. الاستقالة والتعيين المؤقت الواردان أدناه يصفان أحداث 11 و12 نوفمبر، وليس الوضع الحالي للقيادة. [إنفيديا: إعلان العودة في 23 نوفمبر](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
+      },
       {
         "type": "paragraph",
         "text": "أعلنت إنفيديا في 12 نوفمبر 2026 أن شريكها المؤسس جنسن هوانغ استقال من منصبي الرئيس والرئيس التنفيذي ومن عضوية مجلس الإدارة. ويفيد إفصاح الشركة على النموذج 8-K بأن المجلس قبل استقالته بأثر فوري في 11 نوفمبر. وبذلك تنتهي ولاية امتدت 33 عاماً منذ تأسيس الشركة عام 1993. وعين المجلس المديرة المالية كوليت كريس رئيسة تنفيذية مؤقتة وبدأ البحث عن خليفة دائم. [المصدر: www.sec.gov](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)"
@@ -320062,7 +320066,7 @@
       },
       {
         "type": "paragraph",
-        "text": "حددت الشركة 17 نوفمبر موعداً لإعلان نتائج الربع المالي الثالث. ويتيح الإعلان للإدارة فرصة لمناقشة طلب العملاء وخطط الحوسبة المسرّعة. وعلى المدى الأبعد تبقى أسئلة حول من يضع الاستراتيجية، وكيف يعلن المجلس نتائج التحقيق، وكيف تتعامل الإدارة مع قيود التصدير. وحدد البيان قيادة مؤقتة وبدأ مسار اختيار خليفة، فيما ستتضح القرارات الاستراتيجية في الإفصاحات اللاحقة. [المصدر: www.sec.gov](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)"
+        "text": "حدد إعلان 12 نوفمبر موعد نتائج الربع الثالث المالي في 17 نوفمبر ووصف ترتيبات قيادة مؤقتة. ثم أعلن بيان 23 نوفمبر عودة هوانغ. الوثيقة الأولى تسجل مرحلة سابقة ولا تحدد القيادة الحالية. [NVIDIA](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
       },
       {
         "type": "paragraph",
@@ -320070,6 +320074,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "NVIDIA: 23 November 2026",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+      },
       {
         "label": "المصدر: www.sec.gov",
         "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
@@ -320106,13 +320114,13 @@
     "status": "published",
     "review": {
       "reviewer": "Codex source and terminology review",
-      "reviewedAt": "2026-11-12",
+      "reviewedAt": "2026-12-08",
       "terminologyChecked": true
     },
     "title": "JENSEN HUANG DIMITE COMO CEO DE NVIDIA TRAS 33 AÑOS",
     "seoTitle": "Jensen Huang dimite de NVIDIA y Colette Kress asume el cargo",
-    "description": "NVIDIA anunció la salida de Jensen Huang el 12 de noviembre de 2026. Colette Kress asume la dirección interina mientras se busca sucesor.",
-    "excerpt": "NVIDIA anunció la salida de Jensen Huang el 12 de noviembre de 2026. Colette Kress asume la dirección interina mientras se busca sucesor.",
+    "description": "Jensen Huang dimitió en noviembre de 2026 y regresó el 23 de noviembre. Este informe distingue aquella transición de la dirección actual de NVIDIA.",
+    "excerpt": "Jensen Huang dimitió en noviembre de 2026 y regresó el 23 de noviembre. Este informe distingue aquella transición de la dirección actual de NVIDIA.",
     "headlineHighlights": {
       "red": "JENSEN HUANG",
       "gold": "TRAS 33 AÑOS"
@@ -320121,11 +320129,11 @@
       "JENSEN HUANG",
       "TRAS 33 AÑOS"
     ],
-    "searchIntent": "NVIDIA anunció la salida de Jensen Huang el 12 de noviembre de 2026. Colette Kress asume la dirección interina mientras se busca sucesor.",
+    "searchIntent": "Jensen Huang dimitió en noviembre de 2026 y regresó el 23 de noviembre. Este informe distingue aquella transición de la dirección actual de NVIDIA.",
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-12-08",
     "image": {
       "src": "/articles/jensen-huang-nvidia-ceo-transition-ai-illustration.jpg",
       "alt": "Ilustración de IA de Jensen Huang ante un edificio con el logotipo de NVIDIA.",
@@ -320133,6 +320141,10 @@
       "height": 720
     },
     "content": [
+      {
+        "type": "paragraph",
+        "text": "Actualización del 8 de diciembre de 2026: NVIDIA anunció el 23 de noviembre la reincorporación inmediata de Jensen Huang como presidente, consejero delegado y miembro del consejo. Colette Kress sigue como directora financiera y Harvey C. Jones como presidente del consejo. La dimisión y el nombramiento interino descritos a continuación corresponden a los hechos del 11 y 12 de noviembre, no a la dirección actual. [NVIDIA: reincorporación del 23 de noviembre](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
+      },
       {
         "type": "paragraph",
         "text": "NVIDIA anunció el 12 de noviembre de 2026 que su cofundador Jensen Huang había dimitido como consejero delegado, presidente y miembro del consejo. El formulario 8-K indica que el consejo aceptó su renuncia con efecto inmediato el 11 de noviembre. Terminan así 33 años al frente de la empresa, desde su fundación en 1993. El consejo nombró consejera delegada interina a la directora financiera Colette Kress e inició la búsqueda de un sucesor permanente. [Fuente: www.sec.gov](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)"
@@ -320167,7 +320179,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La empresa programó la publicación de los resultados del tercer trimestre fiscal para el 17 de noviembre. La dirección tendrá ocasión de hablar de la demanda y de sus planes de computación acelerada. A más largo plazo quedan preguntas sobre quién fijará la estrategia, cómo comunicará el consejo las conclusiones de la revisión y cómo gestionará las restricciones a la exportación. El anuncio designó una dirección interina e inició una búsqueda. Las próximas comunicaciones ayudarán a conocer las decisiones estratégicas. [Fuente: www.sec.gov](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)"
+        "text": "El comunicado del 12 de noviembre programaba los resultados del tercer trimestre fiscal para el 17 de noviembre y describía una dirección interina. El anuncio posterior del 23 de noviembre restituyó a Huang. El primer documento describe una etapa anterior, no la dirección actual. [NVIDIA](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
       },
       {
         "type": "paragraph",
@@ -320175,6 +320187,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "NVIDIA: 23 November 2026",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+      },
       {
         "label": "Fuente: www.sec.gov",
         "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
@@ -320211,13 +320227,13 @@
     "status": "published",
     "review": {
       "reviewer": "Codex source and terminology review",
-      "reviewedAt": "2026-11-12",
+      "reviewedAt": "2026-12-08",
       "terminologyChecked": true
     },
     "title": "JENSEN HUANG QUITTE LA DIRECTION DE NVIDIA APRÈS 33 ANS",
     "seoTitle": "Jensen Huang quitte NVIDIA, Colette Kress assure l’intérim",
-    "description": "NVIDIA a annoncé le départ de Jensen Huang le 12 novembre 2026. Colette Kress dirige le groupe par intérim pendant la recherche d’un successeur.",
-    "excerpt": "NVIDIA a annoncé le départ de Jensen Huang le 12 novembre 2026. Colette Kress dirige le groupe par intérim pendant la recherche d’un successeur.",
+    "description": "Jensen Huang a démissionné en novembre 2026 avant de revenir le 23 novembre. Ce compte rendu distingue la transition initiale de la direction actuelle.",
+    "excerpt": "Jensen Huang a démissionné en novembre 2026 avant de revenir le 23 novembre. Ce compte rendu distingue la transition initiale de la direction actuelle.",
     "headlineHighlights": {
       "red": "JENSEN HUANG",
       "gold": "APRÈS 33 ANS"
@@ -320226,11 +320242,11 @@
       "JENSEN HUANG",
       "APRÈS 33 ANS"
     ],
-    "searchIntent": "NVIDIA a annoncé le départ de Jensen Huang le 12 novembre 2026. Colette Kress dirige le groupe par intérim pendant la recherche d’un successeur.",
+    "searchIntent": "Jensen Huang a démissionné en novembre 2026 avant de revenir le 23 novembre. Ce compte rendu distingue la transition initiale de la direction actuelle.",
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-12",
-    "updatedAt": "2026-11-12",
+    "updatedAt": "2026-12-08",
     "image": {
       "src": "/articles/jensen-huang-nvidia-ceo-transition-ai-illustration.jpg",
       "alt": "Illustration générée par IA de Jensen Huang devant un bâtiment portant le logo NVIDIA.",
@@ -320238,6 +320254,10 @@
       "height": 720
     },
     "content": [
+      {
+        "type": "paragraph",
+        "text": "Mise à jour du 8 décembre 2026 : NVIDIA a annoncé le 23 novembre le retour immédiat de Jensen Huang aux fonctions de président, directeur général et administrateur. Colette Kress reste directrice financière et Harvey C. Jones président du conseil. La démission et la nomination intérimaire décrites ci-dessous correspondent aux événements des 11 et 12 novembre, et non à la direction actuelle. [NVIDIA : retour annoncé le 23 novembre](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
+      },
       {
         "type": "paragraph",
         "text": "Le 12 novembre 2026, NVIDIA a annoncé que son cofondateur Jensen Huang avait quitté ses fonctions de directeur général, de président et d’administrateur. Le formulaire 8-K précise que le conseil a accepté sa démission avec effet immédiat le 11 novembre. Son mandat de 33 ans remontait à la création de NVIDIA en 1993. Le conseil a confié la direction par intérim à la directrice financière Colette Kress et lancé la recherche d’un successeur permanent. [Source: www.sec.gov](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)"
@@ -320272,7 +320292,7 @@
       },
       {
         "type": "paragraph",
-        "text": "NVIDIA a prévu de publier ses résultats du troisième trimestre fiscal le 17 novembre. La direction pourra y aborder la demande des clients et ses projets dans le calcul accéléré. À plus long terme, restent le choix de la personne qui fixera la stratégie, la communication des conclusions de l’enquête et la gestion des restrictions à l’exportation. Le communiqué a désigné une direction provisoire et lancé la recherche d’un successeur. Les prochaines publications éclaireront les choix stratégiques. [Source: www.sec.gov](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)"
+        "text": "Le communiqué du 12 novembre annonçait les résultats du troisième trimestre fiscal pour le 17 novembre et décrivait une direction intérimaire. Le communiqué du 23 novembre a ensuite annoncé le retour de Huang. Le premier document décrit une étape antérieure, et non la direction actuelle. [NVIDIA](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
       },
       {
         "type": "paragraph",
@@ -320280,6 +320300,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "NVIDIA: 23 November 2026",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+      },
       {
         "label": "Source: www.sec.gov",
         "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
@@ -460451,7 +460475,7 @@
     "updatedAt": "2026-11-29",
     "image": {
       "src": "/articles/palmeiras-libertadores-trophy-archive.webp",
-      "alt": "صورة أرشيفية للاعبي بالميراس وهم يرفعون كأس ليبرتادوريس وسط قصاصات الاحتفال",
+      "alt": "رسم هندسي أصلي من PRESDA لكرة وكأس على خلفية خضراء داكنة",
       "width": 1024,
       "height": 1280
     },
@@ -460587,7 +460611,7 @@
     "updatedAt": "2026-11-29",
     "image": {
       "src": "/articles/palmeiras-libertadores-trophy-archive.webp",
-      "alt": "Imagen de archivo de los jugadores de Palmeiras levantando la Copa Libertadores entre confeti",
+      "alt": "Gráfico geométrico original de PRESDA de un balón y una copa sobre fondo verde oscuro",
       "width": 1024,
       "height": 1280
     },
@@ -460723,7 +460747,7 @@
     "updatedAt": "2026-11-29",
     "image": {
       "src": "/articles/palmeiras-libertadores-trophy-archive.webp",
-      "alt": "Image d’archives des joueurs de Palmeiras soulevant la Copa Libertadores sous les confettis",
+      "alt": "Graphisme original de PRESDA représentant un ballon et une coupe géométriques sur fond vert sombre",
       "width": 1024,
       "height": 1280
     },
@@ -467068,7 +467092,7 @@
     "updatedAt": "2026-09-10",
     "image": {
       "src": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
-      "alt": "صورة تحريرية بالأبيض والأسود لامرأة تتحدث بالهاتف بجانب حوض داخلي يظهر فيه دلفين."
+      "alt": "رسم أصلي من PRESDA لموجات صوتية ودائرة استماع لأبحاث تواصل الدلافين"
     },
     "content": [
       {
@@ -467791,7 +467815,7 @@
     "updatedAt": "2026-09-10",
     "image": {
       "src": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
-      "alt": "Imagen editorial en blanco y negro de una mujer al teléfono junto a una piscina interior con un delfín."
+      "alt": "Gráfico original de PRESDA con ondas sonoras y un círculo de escucha para la investigación de la comunicación de los delfines"
     },
     "content": [
       {
@@ -468513,7 +468537,7 @@
     "updatedAt": "2026-09-10",
     "image": {
       "src": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
-      "alt": "Image éditoriale en noir et blanc d’une femme au téléphone au bord d’un bassin intérieur avec un dauphin."
+      "alt": "Graphisme original de PRESDA avec des ondes sonores et un cercle d’écoute pour la recherche sur la communication des dauphins"
     },
     "content": [
       {

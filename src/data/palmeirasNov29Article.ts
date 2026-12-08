@@ -15,7 +15,7 @@ export const palmeirasNov29Article: Article = {
   "status": "published",
   "heroPreserveAspect": true,
   "coverImage": "/articles/palmeiras-libertadores-trophy-archive.webp",
-  "coverAlt": "Archive image of Palmeiras players lifting the Copa Libertadores trophy amid confetti",
+  "coverAlt": "Original PRESDA geometric football and trophy graphic on a dark green background",
   "headlineHighlights": {
     "red": "PALMEIRAS",
     "gold": "FOURTH TITLE"

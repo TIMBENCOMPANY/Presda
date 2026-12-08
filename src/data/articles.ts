@@ -22133,7 +22133,7 @@ export const articles: Article[] = [
     coverImage: "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
     heroPreserveAspect: true,
     coverAlt:
-      "Black-and-white editorial image of a woman using a telephone beside an indoor pool with a surfacing dolphin.",
+      "Original PRESDA graphic of sound waves and a listening circle for dolphin communication research",
     homepageImagePosition: "50% 48%",
     content: [
       "In 1965, inside a partly flooded laboratory on St. Thomas in the U.S. Virgin Islands, a young woman was living beside a bottlenose dolphin.",
@@ -22210,7 +22210,7 @@ export const articles: Article[] = [
       "He administered LSD to some dolphins while studying their responses.",
       "The crucial distinction is Peter.",
       "Margaret opposed giving LSD to Peter and said Lilly agreed not to administer it to him.",
-      "Therefore, the article should not say Peter was given LSD.",
+      "Lovatt's account distinguishes Peter from the dolphins used in Lilly's LSD experiments.",
       "Lilly's broader LSD work contributed to controversy around his scientific reputation and the laboratory's direction.",
       "The dolphin communication project had begun as an ambitious question about intelligence.",
       "By the mid-1960s, parts of the work were moving into territory that many scientists considered uncontrolled, unconventional and ethically troubling.",

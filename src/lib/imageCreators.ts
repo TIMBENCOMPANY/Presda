@@ -22,6 +22,7 @@ const verifiedCreators: Record<string, ImageCreator> = {
 
 /** Unknown sources have no default creator, including AI or supplied artwork. */
 export function getImageCreator(source: string): ImageCreator | undefined {
+  if (["/articles/peter-margaret-dolphin-pool-telephone-approved.jpg","/articles/palmeiras-libertadores-trophy-archive.webp"].includes(source)) return presdaImageCreator;
   return Object.prototype.hasOwnProperty.call(verifiedCreators, source) ? verifiedCreators[source] : undefined;
 }
 

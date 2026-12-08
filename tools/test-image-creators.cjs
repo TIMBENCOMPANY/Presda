@@ -14,6 +14,7 @@ const media = require('../src/data/phenomena2026Media.json');
 
 const articles = getPublishedArticles();
 const expectedNames = new Map([
+  ['peter-margaret-dolphin-experiment', 'PRESDA'], ['palmeiras-2026-copa-libertadores-fourth-title', 'PRESDA'],
 
   ['bee-colony-order-intelligence', 'PRESDA'], ['human-dna-code-that-builds-us', 'PRESDA'],
   ['human-brain-most-complex-organ', 'PRESDA'], ['bacteria-good-bad-microbes-shape-our-lives', 'PRESDA'],

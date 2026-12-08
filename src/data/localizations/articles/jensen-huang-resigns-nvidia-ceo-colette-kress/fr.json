@@ -6,13 +6,13 @@
   "status": "published",
   "review": {
     "reviewer": "Codex source and terminology review",
-    "reviewedAt": "2026-11-12",
+    "reviewedAt": "2026-12-08",
     "terminologyChecked": true
   },
   "title": "JENSEN HUANG QUITTE LA DIRECTION DE NVIDIA APRÈS 33 ANS",
   "seoTitle": "Jensen Huang quitte NVIDIA, Colette Kress assure l’intérim",
-  "description": "NVIDIA a annoncé le départ de Jensen Huang le 12 novembre 2026. Colette Kress dirige le groupe par intérim pendant la recherche d’un successeur.",
-  "excerpt": "NVIDIA a annoncé le départ de Jensen Huang le 12 novembre 2026. Colette Kress dirige le groupe par intérim pendant la recherche d’un successeur.",
+  "description": "Jensen Huang a démissionné en novembre 2026 avant de revenir le 23 novembre. Ce compte rendu distingue la transition initiale de la direction actuelle.",
+  "excerpt": "Jensen Huang a démissionné en novembre 2026 avant de revenir le 23 novembre. Ce compte rendu distingue la transition initiale de la direction actuelle.",
   "headlineHighlights": {
     "red": "JENSEN HUANG",
     "gold": "APRÈS 33 ANS"
@@ -21,11 +21,11 @@
     "JENSEN HUANG",
     "APRÈS 33 ANS"
   ],
-  "searchIntent": "NVIDIA a annoncé le départ de Jensen Huang le 12 novembre 2026. Colette Kress dirige le groupe par intérim pendant la recherche d’un successeur.",
+  "searchIntent": "Jensen Huang a démissionné en novembre 2026 avant de revenir le 23 novembre. Ce compte rendu distingue la transition initiale de la direction actuelle.",
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-08",
   "image": {
     "src": "/articles/jensen-huang-nvidia-ceo-transition-ai-illustration.jpg",
     "alt": "Illustration générée par IA de Jensen Huang devant un bâtiment portant le logo NVIDIA.",
@@ -33,6 +33,10 @@
     "height": 720
   },
   "content": [
+    {
+      "type": "paragraph",
+      "text": "Mise à jour du 8 décembre 2026 : NVIDIA a annoncé le 23 novembre le retour immédiat de Jensen Huang aux fonctions de président, directeur général et administrateur. Colette Kress reste directrice financière et Harvey C. Jones président du conseil. La démission et la nomination intérimaire décrites ci-dessous correspondent aux événements des 11 et 12 novembre, et non à la direction actuelle. [NVIDIA : retour annoncé le 23 novembre](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
+    },
     {
       "type": "paragraph",
       "text": "Le 12 novembre 2026, NVIDIA a annoncé que son cofondateur Jensen Huang avait quitté ses fonctions de directeur général, de président et d’administrateur. Le formulaire 8-K précise que le conseil a accepté sa démission avec effet immédiat le 11 novembre. Son mandat de 33 ans remontait à la création de NVIDIA en 1993. Le conseil a confié la direction par intérim à la directrice financière Colette Kress et lancé la recherche d’un successeur permanent. [Source: www.sec.gov](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)"
@@ -67,7 +71,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NVIDIA a prévu de publier ses résultats du troisième trimestre fiscal le 17 novembre. La direction pourra y aborder la demande des clients et ses projets dans le calcul accéléré. À plus long terme, restent le choix de la personne qui fixera la stratégie, la communication des conclusions de l’enquête et la gestion des restrictions à l’exportation. Le communiqué a désigné une direction provisoire et lancé la recherche d’un successeur. Les prochaines publications éclaireront les choix stratégiques. [Source: www.sec.gov](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)"
+      "text": "Le communiqué du 12 novembre annonçait les résultats du troisième trimestre fiscal pour le 17 novembre et décrivait une direction intérimaire. Le communiqué du 23 novembre a ensuite annoncé le retour de Huang. Le premier document décrit une étape antérieure, et non la direction actuelle. [NVIDIA](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
     },
     {
       "type": "paragraph",
@@ -75,6 +79,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "NVIDIA: 23 November 2026",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+    },
     {
       "label": "Source: www.sec.gov",
       "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
