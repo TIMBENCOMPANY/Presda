@@ -15785,7 +15785,7 @@ export const articles: Article[] = [
   "lastUpdated": "2026-12-08",
   "author": "PRESDA Editorial",
   "coverImage": "/articles/epstein-island-little-st-james-investigation.png",
-  "coverAlt": "Cinematic editorial reconstruction of an FBI investigator overlooking a private Caribbean island at night, inspired by Little St. James.",
+  "coverAlt": "Original PRESDA graphic of documents and an imagined island outline; not a photograph or geographical map of Little St. James",
   "homepageImagePosition": "50% 50%",
   "content": [
     "The internet turned Little St. James into a symbol before most people understood the evidence.",
@@ -15974,7 +15974,7 @@ export const articles: Article[] = [
   "lastUpdated": "2026-12-08",
   "author": "PRESDA Editorial",
   "coverImage": "/articles/mafia-history-organized-crime-empire.png",
-  "coverAlt": "Cinematic editorial reconstruction of an organized-crime meeting overlooking an Italian coastal town, with a subtle visual reference to Japan's Yakuza.",
+  "coverAlt": "Original PRESDA abstract network-and-document graphic; it does not depict real people, a crime scene or a documented criminal network",
   "homepageImagePosition": "50% 50%",
   "content": [
     "The mafia was never only a man with a gun.",
@@ -18917,7 +18917,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/articles/sarco-capsule-assisted-dying-switzerland.png",
     coverAlt:
-      "Editorial reconstruction of an elderly woman resting inside a Sarco-style capsule in Switzerland while two attendants stand nearby.",
+      "Original PRESDA illustration of balanced scales and a document for legal and ethical reporting; no person, capsule or operating procedure is depicted",
     homepageImagePosition: "50% 50%",
     content: [
       "In September 2024, an unusual capsule in northern Switzerland became the center of an international controversy.",
@@ -29483,7 +29483,7 @@ export const articles: Article[] = [
     "date": "2026-06-01",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/travel-hidden-gems-2026.webp",
-    "coverAlt": "Futuristic travel collage of hidden destinations for PRESDA",
+    "coverAlt": "Original PRESDA travel illustration of imagined mountains and a route; not a photograph or measured map of any destination",
     "homepageImagePosition": "50% 48%",
     "content": [
       "The best hidden gems to visit in 2026 are not simply places with fewer crowds. They are destinations where the journey still feels textured: old streets that reward slow walking, islands where the landscape leads the itinerary, mountain towns with strong local identity, and natural places that ask travelers to move with care.",
@@ -29628,157 +29628,161 @@ export const articles: Article[] = [
     ]
   },
   {
-    "id": "002",
-    "slug": "worlds-most-valuable-companies-in-2026",
-    "title": "Most Valuable Companies In The World 2026: Market Cap Ranking",
-    "seoTitle": "Most Valuable Companies in the World 2026 by Market Cap",
-    "metaDescription": "A September 1, 2026 snapshot of the world's most valuable public companies by market cap, with rankings, explanations and key caveats.",
-    "headlineHighlights": {
-      "red": "Market Cap",
-      "gold": "2026"
-    },
-    "excerpt": "A clear ranking of the world's most valuable public companies in 2026 by market capitalization, with context on AI, chips, cloud platforms, energy and consumer ecosystems.",
-    "category": "Business",
-    "date": "2026-05-31",
-    "author": "PRESDA Editorial",
-    "coverImage": "/images/articles/valuable-companies-2026.webp",
-    "coverAlt": "Premium skyline showing the world's most valuable companies in 2026",
-    "homepageImagePosition": "50% 50%",
-    "content": [
-      "The most valuable companies in the world in 2026 are led by artificial intelligence infrastructure, consumer ecosystems, cloud platforms, semiconductor manufacturing, digital advertising, energy and electric vehicles.",
-      "This PRESDA ranking is a market-cap snapshot dated September 1, 2026. Market capitalization changes every trading day as share prices move, so the figures below should be read as a reference point, not a permanent ranking. The list focuses on publicly traded companies and excludes private-company valuations because private valuations are not the same as public market capitalization.",
-      "For more context on the forces behind the ranking, read PRESDA's [OpenAI model coverage](/articles/openai-next-gen-model/), our analysis of [World Cup 2026 sponsors](/articles/the-brands-behind-world-cup-2026/), and the broader [Business coverage](/category/business/).",
-      "## What Market Cap Means",
-      "Market capitalization is the stock market value of a publicly traded company. It is usually calculated by multiplying the company's share price by its outstanding shares. That makes it different from revenue, profit, cash flow, enterprise value or brand value.",
-      "A company can have enormous revenue but a lower market cap if investors expect slower growth or weaker margins. Another company can have lower revenue but a higher market cap if investors believe future earnings, platform power or technology leadership will expand quickly. That is why largest companies by market cap 2026 is a different question from the largest companies by sales.",
-      "## Ranking Snapshot: September 1, 2026",
-      "[[MARKET_CAP_2026_TABLE]]",
-      "The figures above are rounded and based on public market-cap tracking around September 1, 2026. They should be checked again before being used for investment, academic or professional financial work.",
-      "## 1. NVIDIA",
-      "NVIDIA leads the ranking because it sits at the center of the AI infrastructure boom. Its graphics processing units, accelerated computing platforms, networking products and software ecosystem are deeply tied to data centers, generative AI, scientific computing and high-performance workloads.",
-      "The market is valuing NVIDIA not only as a chip company, but as a core supplier to the AI economy. The risk is that expectations are extremely high, and semiconductor cycles can change quickly. Still, as of this snapshot, NVIDIA is the clearest example of how AI infrastructure reshaped the world's most valuable companies 2026 ranking.",
-      "## 2. Apple",
-      "Apple remains near the top because its business combines hardware, software, services, payments, subscriptions, wearables and brand loyalty. The iPhone remains central, but the larger ecosystem is what protects Apple's market value.",
-      "Apple's market cap is not the same as its brand value. Brand strength matters, but the ranking is based on public equity value. Investors are pricing Apple's ability to keep customers inside a profitable device-and-services ecosystem.",
-      "## 3. Alphabet",
-      "Alphabet's value comes from Google Search, YouTube, Android, Google Cloud, advertising technology and artificial intelligence. Search advertising remains a massive profit engine, while AI creates both opportunity and pressure because new interfaces could reshape how people find information.",
-      "Alphabet ranks highly because it controls attention, data infrastructure, cloud services and one of the world's most important digital distribution systems.",
-      "## 4. Microsoft",
-      "Microsoft remains one of the world's most valuable companies because it combines enterprise software, Azure cloud infrastructure, Windows, Microsoft 365, LinkedIn, GitHub, cybersecurity and AI integration.",
-      "The company's market cap reflects recurring revenue, enterprise trust and its ability to embed AI into everyday business workflows. Microsoft is not only selling software licenses. It is selling infrastructure and productivity systems that many organizations depend on.",
-      "## 5. Amazon",
-      "Amazon's value is built on a mix of e-commerce, logistics, marketplace services, advertising, streaming and Amazon Web Services. AWS is especially important because cloud infrastructure remains central to AI adoption and enterprise digital transformation.",
-      "Amazon's market cap reflects the scale of its platform and the expectation that cloud, advertising and operational efficiency can support long-term earnings.",
-      "## 6. TSMC",
-      "Taiwan Semiconductor Manufacturing Company is the leading dedicated semiconductor foundry and a critical supplier to the global technology industry. Its role is different from NVIDIA's: TSMC manufactures advanced chips designed by many of the companies driving AI, mobile devices and high-performance computing.",
-      "TSMC's ranking shows that the most valuable companies in the world are not only consumer-facing platforms. Some are infrastructure companies whose importance sits inside the supply chain.",
-      "## 7. Broadcom",
-      "Broadcom ranks highly because it combines semiconductor exposure with infrastructure software. Networking, connectivity, custom silicon and enterprise software all matter in an AI-heavy market where data centers need faster movement of information.",
-      "Its market value reflects investor belief that the AI buildout is not only about headline chips. It also depends on networking, switching, storage, security and software integration.",
-      "## 8. Saudi Aramco",
-      "Saudi Aramco is the major energy company in the ranking. It represents a different form of market value: oil production scale, cash generation, geopolitical importance and the continuing role of energy in the global economy.",
-      "Its position reminds readers that technology does not fully replace energy in global market rankings. Even in an AI-driven era, the physical economy still matters.",
-      "## 9. Meta Platforms",
-      "Meta's valuation reflects advertising scale, Instagram, Facebook, WhatsApp, Threads, AI recommendation systems and the company's ability to monetize attention across global social platforms.",
-      "Meta also shows how AI can improve an existing business model. AI recommendations, ad targeting and content systems can strengthen engagement and advertising performance, even when the company is not primarily valued as a chip or cloud provider.",
-      "## 10. Tesla",
-      "Tesla remains one of the largest companies by market cap because investors value it beyond current vehicle sales alone. The market also prices expectations around software, energy storage, autonomy, manufacturing scale and future mobility platforms.",
-      "This is where market cap can differ sharply from revenue and profit. Tesla's valuation can move quickly because investor expectations about growth and autonomy can change quickly.",
-      "## Why AI And Chips Dominate The 2026 Ranking",
-      "AI is the strongest theme running through the 2026 market-cap table. NVIDIA, Microsoft, Alphabet, Amazon, Meta, TSMC and Broadcom are all connected to AI either through chips, cloud infrastructure, advertising systems, software platforms or data-center demand.",
-      "That does not mean every top company is an AI company. Apple is still primarily a consumer-ecosystem company. Saudi Aramco is an energy company. Tesla is an automotive, energy and software story. But AI has become a valuation layer across many industries.",
-      "## Market Cap Versus Revenue, Profit And Brand Value",
-      "Market cap answers one question: what does the stock market say a public company is worth at a point in time? Revenue answers how much money a company brings in. Profit answers how much it keeps after costs. Brand value estimates the economic strength of a brand. These rankings can look very different.",
-      "For example, a retailer or energy company can generate huge revenue but rank lower by market cap than an AI infrastructure company if investors expect the AI company to grow faster or earn higher margins. That is why readers should not treat market cap as a complete measure of company quality.",
-      "## What Could Change The Ranking",
-      "The ranking can change quickly. Earnings reports, interest rates, AI spending, chip supply, regulation, currency moves, oil prices, product launches and investor sentiment can all shift market value. A company that ranks second today may move lower after a weak quarter, while another can climb on stronger guidance.",
-      "The practical takeaway is simple: use this September 1, 2026 list as a structured snapshot. For live investing decisions, always check current exchange data, official filings and recent company reports."
-    ],
-    "source": {
-      "name": "PRESDA Business Coverage"
-    },
-    "tags": [
-      "Most Valuable Companies",
-      "Market Cap",
-      "Business",
-      "AI",
-      "Technology"
-    ],
-    "readingTime": "9 min read",
-    "lastUpdated": "2026-09-01",
-    "faq": [
-      {
-        "question": "What is the most valuable company in the world in 2026?",
-        "answer": "Based on this September 1, 2026 market-cap snapshot, NVIDIA ranks as the most valuable publicly traded company in the world. Rankings can change quickly as share prices move."
-      },
-      {
-        "question": "What does largest companies by market cap mean?",
-        "answer": "Market capitalization is the stock market value of a public company, usually calculated by multiplying share price by outstanding shares. It is not the same as revenue, profit, enterprise value or brand value."
-      },
-      {
-        "question": "Why are AI companies so high in the 2026 ranking?",
-        "answer": "AI has increased demand for chips, cloud infrastructure, data centers, software platforms and advertising systems. Companies connected to those layers have received strong investor attention."
-      },
-      {
-        "question": "Why is this ranking dated September 1, 2026?",
-        "answer": "Company market caps change constantly. A reference date tells readers when the ranking was checked and prevents volatile figures from being presented as permanently current."
-      },
-      {
-        "question": "Are private companies included in this ranking?",
-        "answer": "No. PRESDA excludes private-company valuations from the main list because private valuations are not the same as public stock-market capitalization."
-      }
-    ],
-    "references": [
-      {
-        "name": "CompaniesMarketCap: Largest companies by market capitalization",
-        "url": "https://companiesmarketcap.com/"
-      },
-      {
-        "name": "Nasdaq: Market capitalization definition",
-        "url": "https://www.nasdaq.com/glossary/m/market-capitalization"
-      },
-      {
-        "name": "NVIDIA Investor Relations",
-        "url": "https://investor.nvidia.com/"
-      },
-      {
-        "name": "Apple Investor Relations",
-        "url": "https://investor.apple.com/"
-      },
-      {
-        "name": "Alphabet Investor Relations",
-        "url": "https://abc.xyz/investor/"
-      },
-      {
-        "name": "Microsoft Investor Relations",
-        "url": "https://www.microsoft.com/en-us/investor"
-      },
-      {
-        "name": "Amazon Investor Relations",
-        "url": "https://ir.aboutamazon.com/"
-      },
-      {
-        "name": "TSMC Investor Relations",
-        "url": "https://investor.tsmc.com/english"
-      },
-      {
-        "name": "Broadcom Investor Relations",
-        "url": "https://investors.broadcom.com/"
-      },
-      {
-        "name": "Saudi Aramco Investors",
-        "url": "https://www.aramco.com/en/investors"
-      },
-      {
-        "name": "Meta Investor Relations",
-        "url": "https://investor.fb.com/"
-      },
-      {
-        "name": "Tesla Investor Relations",
-        "url": "https://ir.tesla.com/"
-      }
-    ]
+  "id": "002",
+  "slug": "worlds-most-valuable-companies-in-2026",
+  "title": "Most Valuable Companies In The World 2026: Market Cap Ranking",
+  "seoTitle": "Most Valuable Companies in the World 2026 by Market Cap",
+  "metaDescription": "How to read market-cap rankings in 2026 and compare ten listed-company business models, with valuation definitions, sources and limits.",
+  "headlineHighlights": {
+    "red": "Market Cap",
+    "gold": "2026"
   },
+  "excerpt": "How to read market-cap rankings in 2026 and compare ten listed-company business models, with valuation definitions, sources and limits.",
+  "category": "Business",
+  "date": "2026-05-31",
+  "author": "PRESDA Editorial",
+  "coverImage": "/images/articles/valuable-companies-2026.webp",
+  "coverAlt": "Original PRESDA abstract company-and-market graphic; its shapes are not measured market-cap bars or a company ranking",
+  "homepageImagePosition": "50% 50%",
+  "content": [
+    "Market-cap rankings compare the stock-market value of listed businesses. The company examples in this guide span AI infrastructure, consumer devices, cloud platforms, semiconductor manufacturing, digital advertising, energy and electric vehicles. They are selected examples, not a certified top ten.",
+    "Correction, December 8, 2026: the earlier September 1 figures and numerical ranks have been withdrawn because a complete, comparable historical dataset could not be verified. The guide now compares business models without assigning historical market values or positions. The original publication date is retained.",
+    "For more context on the forces behind the ranking, read PRESDA's [OpenAI model coverage](/articles/openai-next-gen-model/), our analysis of [World Cup 2026 sponsors](/articles/the-brands-behind-world-cup-2026/), and the broader [Business coverage](/category/business/).",
+    "## What Market Cap Means",
+    "Market capitalization is the stock market value of a publicly traded company. It is usually calculated by multiplying the company's share price by its outstanding shares. That makes it different from revenue, profit, cash flow, enterprise value or brand value. [Investor.gov](https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization) [Nasdaq](https://www.nasdaq.com/glossary/m/market-capitalization)",
+    "A company can have enormous revenue but a lower market cap if investors expect slower growth or weaker margins. Another company can have lower revenue but a higher market cap if investors believe future earnings, platform power or technology leadership will expand quickly. That is why largest companies by market cap 2026 is a different question from the largest companies by sales.",
+    "## Comparing Business Models, Not Historical Ranks",
+    "[[MARKET_CAP_2026_TABLE]]",
+    "The table is alphabetical and contains no market-cap estimates. To use a numerical ranking, check its observation date, currency, share-class treatment and whether it measures the whole company or one listing. Current tracker pages are useful for a current comparison, not evidence for a past snapshot. [Investor.gov: market capitalization](https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization) [Nasdaq: definition](https://www.nasdaq.com/glossary/m/market-capitalization) [Live market-cap ranking](https://companiesmarketcap.com/)",
+    "## NVIDIA",
+    "NVIDIA supplies graphics processors, accelerated computing platforms, networking products and software used in data centers, generative AI, scientific computing and high-performance workloads. Its business provides an example of how computing demand can influence expectations about future earnings.",
+    "Valuation depends on the expectations investors attach to that business, not simply on the label AI. Capacity, competition, customer spending and semiconductor cycles can change those expectations. A business description alone cannot establish a numerical rank.",
+    "## Apple",
+    "Apple combines hardware, software and services within a consumer ecosystem. Devices and recurring services expose investors to different sources of revenue, while customer retention, product demand and margins remain relevant to valuation.",
+    "Apple's market cap is not the same as its brand value. Brand strength matters, but the ranking is based on public equity value. Investors are pricing Apple's ability to keep customers inside a profitable device-and-services ecosystem.",
+    "## Alphabet",
+    "Alphabet's value comes from Google Search, YouTube, Android, Google Cloud, advertising technology and artificial intelligence. Search advertising remains a massive profit engine, while AI creates both opportunity and pressure because new interfaces could reshape how people find information.",
+    "PRESDA analysis: Alphabet illustrates how several activities can share distribution and infrastructure while facing different competitive pressures. That business interpretation does not establish a market-cap position.",
+    "## Microsoft",
+    "Microsoft combines enterprise software, Azure cloud infrastructure, Windows, Microsoft 365, LinkedIn, GitHub, cybersecurity and AI integration. The combination makes it useful for comparing recurring software revenue with infrastructure investment.",
+    "The company's market cap reflects recurring revenue, enterprise trust and its ability to embed AI into everyday business workflows. Microsoft is not only selling software licenses. It is selling infrastructure and productivity systems that many organizations depend on.",
+    "## Amazon",
+    "Amazon's value is built on a mix of e-commerce, logistics, marketplace services, advertising, streaming and Amazon Web Services. AWS is especially important because cloud infrastructure remains central to AI adoption and enterprise digital transformation.",
+    "Amazon's market cap reflects the scale of its platform and the expectation that cloud, advertising and operational efficiency can support long-term earnings.",
+    "## TSMC",
+    "Taiwan Semiconductor Manufacturing Company is the leading dedicated semiconductor foundry and a critical supplier to the global technology industry. Its role is different from NVIDIA's: TSMC manufactures advanced chips designed by many of the companies driving AI, mobile devices and high-performance computing.",
+    "TSMC illustrates the supply-chain side of the comparison: a company can be important to computing without selling the final consumer product. Manufacturing demand, capacity and customer relationships raise different questions from those facing an advertising platform.",
+    "## Broadcom",
+    "Broadcom combines semiconductors with infrastructure software. Networking, connectivity, custom silicon and enterprise software provide several ways for the business to participate in data-center spending.",
+    "Its market value reflects investor belief that the AI buildout is not only about headline chips. It also depends on networking, switching, storage, security and software integration.",
+    "## Saudi Aramco",
+    "Saudi Aramco provides an energy-sector comparison. Oil production, cash generation and exposure to energy prices distinguish its business from those of chipmakers and digital platforms.",
+    "PRESDA analysis: comparing these business models is more informative than treating every large company as the same AI trade. Different sources of earnings create different risks even when valuations are expressed in one currency.",
+    "## Meta Platforms",
+    "Meta's valuation reflects advertising scale, Instagram, Facebook, WhatsApp, Threads, AI recommendation systems and the company's ability to monetize attention across global social platforms.",
+    "Meta also shows how AI can improve an existing business model. AI recommendations, ad targeting and content systems can strengthen engagement and advertising performance, even when the company is not primarily valued as a chip or cloud provider.",
+    "## Tesla",
+    "Tesla’s valuation can reflect expectations about vehicle sales, energy storage, software and autonomy. Expectations about future activities should be separated from revenue and profit already reported.",
+    "This is where market cap can differ sharply from revenue and profit. Tesla's valuation can move quickly because investor expectations about growth and autonomy can change quickly.",
+    "## How AI And Chips Affect Valuation",
+    "AI connects several of these business models through chips, cloud infrastructure, advertising systems, software or data-center demand. Those connections describe economic exposure; they do not establish which share price will rise or which company holds a particular rank.",
+    "The examples also include consumer devices, energy and vehicles. A useful comparison asks which reported activities produce earnings, which require investment and which remain expectations about future growth.",
+    "## Market Cap Versus Revenue, Profit And Brand Value",
+    "Market cap answers one question: what does the stock market say a public company is worth at a point in time? Revenue answers how much money a company brings in. Profit answers how much it keeps after costs. Brand value estimates the economic strength of a brand. These rankings can look very different.",
+    "For example, a retailer or energy company can generate huge revenue but rank lower by market cap than an AI infrastructure company if investors expect the AI company to grow faster or earn higher margins. That is why readers should not treat market cap as a complete measure of company quality.",
+    "## What Could Change The Ranking",
+    "The ranking can change quickly. Earnings reports, interest rates, AI spending, chip supply, regulation, currency moves, oil prices, product launches and investor sentiment can all shift market value. A company that ranks second today may move lower after a weak quarter, while another can climb on stronger guidance.",
+    "For a numerical comparison, use a dated source with consistent company coverage and a clear calculation basis. Check current exchange data and filings before relying on a value. This guide does not provide investment advice or reproduce the withdrawn historical estimates."
+  ],
+  "source": {
+    "name": "PRESDA Business Coverage"
+  },
+  "tags": [
+    "Most Valuable Companies",
+    "Market Cap",
+    "Business",
+    "AI",
+    "Technology"
+  ],
+  "readingTime": "9 min read",
+  "lastUpdated": "2026-12-08",
+  "faq": [
+    {
+      "question": "Which company is most valuable in 2026?",
+      "answer": "That depends on the observation date and comparison basis. This guide does not certify a single 2026 leader or a historical top ten."
+    },
+    {
+      "question": "What does market capitalization mean?",
+      "answer": "It is the stock-market value of outstanding shares. It differs from revenue, profit, enterprise value and brand value."
+    },
+    {
+      "question": "How can AI affect valuation?",
+      "answer": "Demand for computing, chips, cloud and software can influence expectations about future earnings. A connection to AI alone does not establish a rank or return."
+    },
+    {
+      "question": "Why were the September 1 figures removed?",
+      "answer": "The complete historical values and ranks could not be verified on a consistent basis. They have been withdrawn rather than presented as established data."
+    },
+    {
+      "question": "Are private-company valuations included?",
+      "answer": "No. The comparison discusses listed businesses and does not mix private fundraising valuations with public market capitalization."
+    }
+  ],
+  "references": [
+    {
+      "name": "Investor.gov: market capitalization",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization"
+    },
+    {
+      "name": "CompaniesMarketCap: Largest companies by market capitalization",
+      "url": "https://companiesmarketcap.com/"
+    },
+    {
+      "name": "Nasdaq: Market capitalization definition",
+      "url": "https://www.nasdaq.com/glossary/m/market-capitalization"
+    },
+    {
+      "name": "NVIDIA Investor Relations",
+      "url": "https://investor.nvidia.com/"
+    },
+    {
+      "name": "Apple Investor Relations",
+      "url": "https://investor.apple.com/"
+    },
+    {
+      "name": "Alphabet Investor Relations",
+      "url": "https://abc.xyz/investor/"
+    },
+    {
+      "name": "Microsoft Investor Relations",
+      "url": "https://www.microsoft.com/en-us/investor"
+    },
+    {
+      "name": "Amazon Investor Relations",
+      "url": "https://ir.aboutamazon.com/"
+    },
+    {
+      "name": "TSMC Investor Relations",
+      "url": "https://investor.tsmc.com/english"
+    },
+    {
+      "name": "Broadcom Investor Relations",
+      "url": "https://investors.broadcom.com/"
+    },
+    {
+      "name": "Saudi Aramco Investors",
+      "url": "https://www.aramco.com/en/investors"
+    },
+    {
+      "name": "Meta Investor Relations",
+      "url": "https://investor.fb.com/"
+    },
+    {
+      "name": "Tesla Investor Relations",
+      "url": "https://ir.tesla.com/"
+    }
+  ]
+},
   {
     "id": "003",
     "slug": "katy-perry-and-justin-trudeau-spark-global-speculation",

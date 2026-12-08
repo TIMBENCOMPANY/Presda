@@ -101,6 +101,7 @@ const publishedPresdaCredits = new Set([
 ]);
 
 export function getImageRights(source: string): ImageRights {
+  if (["/articles/bryan-johnson-blueprint-lab.png","/articles/epstein-island-little-st-james-investigation.png","/articles/mafia-history-organized-crime-empire.png","/articles/megan-fox-subs-ai-editorial-illustration.png","/articles/sarco-capsule-assisted-dying-switzerland.png","/articles/sex-education-hero.png","/images/articles/travel-hidden-gems-2026.webp","/images/articles/thumbnails/travel-hidden-gems-2026.webp","/images/articles/valuable-companies-2026.webp","/images/articles/thumbnails/valuable-companies-2026.webp"].includes(source)) return { creditText: "PRESDA editorial graphic" };
   if (["/images/articles/saad-lamjarred-french-court-cases.jpg","/images/articles/thumbnails/saad-lamjarred-french-court-cases.webp"].includes(source)) return { creditText: "PRESDA editorial graphic" };
   if (["/images/editorial/jon-snow-morocco.jpg","/images/editorial/achraf-hakimi-trophies.jpg"].includes(source)) return { creditText: "PRESDA editorial graphic" };
   if (["/articles/peter-margaret-dolphin-pool-telephone-approved.jpg","/articles/palmeiras-libertadores-trophy-archive.webp"].includes(source)) return { creditText: "PRESDA editorial graphic" };

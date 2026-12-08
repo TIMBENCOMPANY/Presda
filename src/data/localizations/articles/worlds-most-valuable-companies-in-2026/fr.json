@@ -10,36 +10,36 @@
     "terminologyChecked": true
   },
   "title": "Les entreprises les plus valorisées au monde en 2026 : classement boursier",
-  "excerpt": "Le classement des entreprises cotées les plus valorisées au monde en 2026, selon leur capitalisation boursière, éclairé par le rôle de l’IA, des puces, du cloud, de l’énergie et des écosystèmes grand public.",
+  "excerpt": "Comment lire les classements boursiers en 2026 et comparer dix modèles de sociétés cotées, avec définitions, sources et limites.",
   "headlineHighlights": {
     "red": "classement boursier",
     "gold": "2026"
   },
   "seoTitle": "Plus grandes capitalisations boursières mondiales en 2026",
-  "description": "NVIDIA, Apple, Alphabet : classement des entreprises par capitalisation boursière au 1er septembre 2026, avec les facteurs qui expliquent leur valorisation.",
+  "description": "Comment lire les classements boursiers en 2026 et comparer dix modèles de sociétés cotées, avec définitions, sources et limites.",
   "keywords": [
     "capitalisation boursière mondiale 2026",
     "entreprises les plus valorisées",
     "classement NVIDIA Apple Microsoft",
     "capitalisation et chiffre d’affaires"
   ],
-  "searchIntent": "Comparer les plus grandes capitalisations boursières mondiales au 1er septembre 2026 et comprendre leur différence avec le chiffre d’affaires et les bénéfices.",
+  "searchIntent": "Comment lire les classements boursiers en 2026 et comparer dix modèles de sociétés cotées, avec définitions, sources et limites.",
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-05-31",
-  "updatedAt": "2026-09-01",
+  "updatedAt": "2026-12-08",
   "image": {
     "src": "/images/articles/valuable-companies-2026.webp",
-    "alt": "Vue urbaine soignée illustrant les entreprises les plus valorisées au monde en 2026"
+    "alt": "Graphisme abstrait original de PRESDA sur les entreprises et les marchés ; ses formes ne sont ni des barres chiffrées de capitalisation ni un classement"
   },
   "content": [
     {
       "type": "paragraph",
-      "text": "En 2026, les entreprises les plus valorisées au monde se distinguent dans les infrastructures d’intelligence artificielle, les écosystèmes grand public, les plateformes cloud, la fabrication de semi-conducteurs, la publicité numérique, l’énergie et les véhicules électriques."
+      "text": "Les classements par capitalisation comparent la valeur boursière des sociétés cotées. Les exemples de ce guide couvrent l’IA, les appareils grand public, le cloud, les semi-conducteurs, la publicité, l’énergie et les véhicules électriques. Cette sélection ne constitue pas un classement certifié des dix premières sociétés."
     },
     {
       "type": "paragraph",
-      "text": "Ce classement PRESDA présente les capitalisations boursières au 1er septembre 2026. Elles évoluent chaque jour de cotation avec le cours des actions : les chiffres ci-dessous constituent donc un point de repère, et non un classement permanent. La liste porte sur les sociétés cotées et exclut les valorisations d’entreprises non cotées, qui ne sont pas équivalentes à une capitalisation boursière."
+      "text": "Correction du 8 décembre 2026 : les montants et rangs attribués au 1er septembre ont été retirés, faute de pouvoir vérifier un jeu de données historique complet et comparable. Le guide compare désormais les modèles économiques sans leur attribuer de valeurs ou positions historiques. La date initiale de publication est conservée."
     },
     {
       "type": "paragraph",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La capitalisation boursière est la valeur en Bourse d’une société cotée. Elle se calcule généralement en multipliant le cours de l’action par le nombre d’actions en circulation. Elle se distingue donc du chiffre d’affaires, du bénéfice, des flux de trésorerie, de la valeur d’entreprise et de la valeur de marque."
+      "text": "La capitalisation boursière est la valeur en Bourse d’une société cotée. Elle se calcule généralement en multipliant le cours de l’action par le nombre d’actions en circulation. Elle se distingue donc du chiffre d’affaires, du bénéfice, des flux de trésorerie, de la valeur d’entreprise et de la valeur de marque. [Investor.gov](https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization) [Nasdaq](https://www.nasdaq.com/glossary/m/market-capitalization)"
     },
     {
       "type": "paragraph",
@@ -59,126 +59,82 @@
     },
     {
       "type": "heading",
-      "text": "Classement au 1er septembre 2026"
+      "text": "Comparer les modèles économiques, sans rang historique"
     },
     {
       "type": "table",
       "sourceMarker": "[[MARKET_CAP_2026_TABLE]]",
-      "caption": "Capitalisations approximatives de sociétés cotées au 1er septembre 2026. Les montants évoluent avec le cours des actions.",
+      "caption": "Modèles économiques sélectionnés, par ordre alphabétique ; aucun classement historique",
       "headings": [
-        "Rang",
         "Entreprise",
-        "Code boursier",
-        "Pays",
-        "Capitalisation boursière",
-        "Principaux facteurs de valorisation"
+        "Activité"
       ],
       "rows": [
         [
-          "1",
-          "NVIDIA",
-          "NVDA",
-          "États-Unis",
-          "5 330 milliards $",
-          "Puces d’IA, calcul accéléré, centres de données"
-        ],
-        [
-          "2",
-          "Apple",
-          "AAPL",
-          "États-Unis",
-          "4 620 milliards $",
-          "iPhone, services, appareils, écosystème grand public"
-        ],
-        [
-          "3",
           "Alphabet",
-          "GOOG",
-          "États-Unis",
-          "4 100 milliards $",
-          "Recherche, YouTube, cloud, publicité, IA"
+          "Recherche, publicité et cloud"
         ],
         [
-          "4",
-          "Microsoft",
-          "MSFT",
-          "États-Unis",
-          "3 770 milliards $",
-          "Cloud, logiciels, plateformes professionnelles, IA"
-        ],
-        [
-          "5",
           "Amazon",
-          "AMZN",
-          "États-Unis",
-          "2 800 milliards $",
-          "AWS, commerce en ligne, logistique, publicité"
+          "Commerce et cloud"
         ],
         [
-          "6",
-          "TSMC",
-          "TSM",
-          "Taïwan",
-          "2 150 milliards $",
-          "Fabrication de semi-conducteurs"
+          "Apple",
+          "Appareils et services"
         ],
         [
-          "7",
           "Broadcom",
-          "AVGO",
-          "États-Unis",
-          "1 760 milliards $",
-          "Semi-conducteurs, réseaux, logiciels d’infrastructure"
+          "Semi-conducteurs et logiciels d’infrastructure"
         ],
         [
-          "8",
-          "Saudi Aramco",
-          "2222.SR",
-          "Arabie saoudite",
-          "1 680 milliards $",
-          "Énergie et production pétrolière"
-        ],
-        [
-          "9",
           "Meta Platforms",
-          "META",
-          "États-Unis",
-          "1 460 milliards $",
-          "Plateformes sociales, publicité, systèmes d’IA"
+          "Plateformes sociales et publicité"
         ],
         [
-          "10",
+          "Microsoft",
+          "Logiciels professionnels et cloud"
+        ],
+        [
+          "NVIDIA",
+          "Calcul accéléré"
+        ],
+        [
+          "Saudi Aramco",
+          "Production d’énergie"
+        ],
+        [
           "Tesla",
-          "TSLA",
-          "États-Unis",
-          "1 450 milliards $",
-          "Véhicules électriques, énergie, conduite autonome"
+          "Véhicules et énergie"
+        ],
+        [
+          "TSMC",
+          "Fabrication de semi-conducteurs"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "text": "Les montants ci-dessus sont arrondis et proviennent du suivi des capitalisations boursières autour du 1er septembre 2026. Il convient de les vérifier à nouveau avant toute utilisation à des fins d’investissement, de recherche universitaire ou de travail financier professionnel."
+      "text": "Le tableau suit l’ordre alphabétique et ne fournit aucune estimation de capitalisation. Pour utiliser un classement chiffré, vérifiez la date, la devise, le traitement des catégories d’actions et la portée : entreprise entière ou cotation particulière. Une page actualisée ne prouve pas une valeur passée. [Investor.gov : capitalisation](https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization) [Nasdaq : définition](https://www.nasdaq.com/glossary/m/market-capitalization) [Classement boursier actualisé](https://companiesmarketcap.com/)"
     },
     {
       "type": "heading",
-      "text": "1. NVIDIA"
+      "text": "NVIDIA"
     },
     {
       "type": "paragraph",
-      "text": "NVIDIA domine le classement parce qu’elle occupe une place centrale dans l’essor des infrastructures d’IA. Ses processeurs graphiques, ses plateformes de calcul accéléré, ses équipements réseau et son écosystème logiciel sont étroitement liés aux centres de données, à l’IA générative, au calcul scientifique et aux traitements à haute performance."
+      "text": "NVIDIA fournit des processeurs graphiques, des plateformes de calcul accéléré, des produits réseau et des logiciels utilisés dans les centres de données, l’IA générative et le calcul scientifique. Son activité illustre le lien entre demande de calcul et attentes de bénéfices futurs."
     },
     {
       "type": "paragraph",
-      "text": "Le marché valorise NVIDIA à la fois comme fabricant de puces et comme fournisseur essentiel de l’économie de l’IA. Le risque tient au niveau extrêmement élevé des attentes et à la rapidité avec laquelle les cycles des semi-conducteurs peuvent se retourner. À la date de ce classement, NVIDIA reste néanmoins l’exemple le plus net de la manière dont les infrastructures d’IA ont remodelé la hiérarchie des entreprises les plus valorisées au monde en 2026."
+      "text": "La valorisation dépend des attentes associées à cette activité, pas seulement de l’étiquette IA. Capacités, concurrence, dépenses des clients et cycles des semi-conducteurs peuvent modifier ces attentes. Décrire une activité ne suffit pas à établir un rang chiffré."
     },
     {
       "type": "heading",
-      "text": "2. Apple"
+      "text": "Apple"
     },
     {
       "type": "paragraph",
-      "text": "Apple reste proche du sommet grâce à une activité qui réunit matériel, logiciels, services, paiements, abonnements, objets connectés portés sur soi et fidélité à la marque. L’iPhone demeure central, mais c’est l’ensemble de l’écosystème qui protège la valeur boursière d’Apple."
+      "text": "Apple associe matériel, logiciels et services dans un écosystème grand public. Appareils et services récurrents représentent des sources de revenus différentes ; fidélisation, demande et marges comptent également dans la valorisation."
     },
     {
       "type": "paragraph",
@@ -186,7 +142,7 @@
     },
     {
       "type": "heading",
-      "text": "3. Alphabet"
+      "text": "Alphabet"
     },
     {
       "type": "paragraph",
@@ -194,15 +150,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Alphabet occupe une place élevée parce que le groupe maîtrise l’attention des utilisateurs, des infrastructures de données, des services cloud et l’un des principaux systèmes de distribution numérique au monde."
+      "text": "Analyse PRESDA : Alphabet montre comment plusieurs activités peuvent partager distribution et infrastructures tout en affrontant des pressions concurrentielles différentes. Cette lecture économique ne détermine pas un rang boursier."
     },
     {
       "type": "heading",
-      "text": "4. Microsoft"
+      "text": "Microsoft"
     },
     {
       "type": "paragraph",
-      "text": "Microsoft demeure l’une des entreprises les plus valorisées au monde grâce à la combinaison des logiciels professionnels, des infrastructures cloud Azure, de Windows, de Microsoft 365, de LinkedIn, de GitHub, de la cybersécurité et de l’intégration de l’IA."
+      "text": "Microsoft associe logiciels professionnels, cloud Azure, Windows, Microsoft 365, LinkedIn, GitHub, cybersécurité et intégration de l’IA. Ce modèle permet de comparer revenus logiciels récurrents et investissements dans les infrastructures."
     },
     {
       "type": "paragraph",
@@ -210,7 +166,7 @@
     },
     {
       "type": "heading",
-      "text": "5. Amazon"
+      "text": "Amazon"
     },
     {
       "type": "paragraph",
@@ -222,7 +178,7 @@
     },
     {
       "type": "heading",
-      "text": "6. TSMC"
+      "text": "TSMC"
     },
     {
       "type": "paragraph",
@@ -230,15 +186,15 @@
     },
     {
       "type": "paragraph",
-      "text": "La place de TSMC montre que les entreprises les plus valorisées au monde ne se limitent pas aux plateformes destinées au grand public. Certaines fournissent des infrastructures dont l’importance se situe au sein de la chaîne d’approvisionnement."
+      "text": "TSMC illustre le rôle des chaînes d’approvisionnement : une entreprise peut être essentielle au calcul sans vendre le produit final. Demande industrielle, capacités et relations clients posent d’autres questions que celles d’une plateforme publicitaire."
     },
     {
       "type": "heading",
-      "text": "7. Broadcom"
+      "text": "Broadcom"
     },
     {
       "type": "paragraph",
-      "text": "Broadcom figure en bonne place grâce à ses activités dans les semi-conducteurs et les logiciels d’infrastructure. Les réseaux, la connectivité, les puces sur mesure et les logiciels d’entreprise jouent tous un rôle sur un marché dominé par l’IA, où les centres de données doivent faire circuler l’information plus vite."
+      "text": "Broadcom associe semi-conducteurs et logiciels d’infrastructure. Réseaux, connectivité, puces sur mesure et logiciels professionnels l’exposent à plusieurs composantes des dépenses en centres de données."
     },
     {
       "type": "paragraph",
@@ -246,19 +202,19 @@
     },
     {
       "type": "heading",
-      "text": "8. Saudi Aramco"
+      "text": "Saudi Aramco"
     },
     {
       "type": "paragraph",
-      "text": "Saudi Aramco est le grand groupe énergétique du classement. Il représente une autre forme de valeur boursière : l’ampleur de la production pétrolière, la génération de trésorerie, le poids géopolitique et le rôle persistant de l’énergie dans l’économie mondiale."
+      "text": "Saudi Aramco apporte un point de comparaison dans l’énergie. Production pétrolière, génération de trésorerie et exposition aux cours de l’énergie distinguent son activité de celles des fabricants de puces et plateformes numériques."
     },
     {
       "type": "paragraph",
-      "text": "Sa position rappelle que la technologie n’a pas entièrement supplanté l’énergie dans les classements boursiers mondiaux. Même à l’ère de l’IA, l’économie physique conserve son importance."
+      "text": "Analyse PRESDA : comparer les modèles économiques est plus instructif que de traiter toutes les grandes sociétés comme un même pari sur l’IA. Des sources de bénéfices différentes créent des risques différents, même dans une devise commune."
     },
     {
       "type": "heading",
-      "text": "9. Meta Platforms"
+      "text": "Meta Platforms"
     },
     {
       "type": "paragraph",
@@ -270,11 +226,11 @@
     },
     {
       "type": "heading",
-      "text": "10. Tesla"
+      "text": "Tesla"
     },
     {
       "type": "paragraph",
-      "text": "Tesla reste parmi les plus grandes capitalisations parce que les investisseurs lui attribuent une valeur qui dépasse ses seules ventes actuelles de véhicules. Le marché intègre aussi des attentes concernant les logiciels, le stockage d’énergie, la conduite autonome, l’échelle de production et les futures plateformes de mobilité."
+      "text": "La valorisation de Tesla peut intégrer des attentes sur les véhicules, le stockage d’énergie, les logiciels et l’autonomie. Il faut distinguer ces attentes des revenus et bénéfices déjà publiés."
     },
     {
       "type": "paragraph",
@@ -282,15 +238,15 @@
     },
     {
       "type": "heading",
-      "text": "Pourquoi l’IA et les puces dominent le classement de 2026"
+      "text": "Comment l’IA et les puces influencent la valorisation"
     },
     {
       "type": "paragraph",
-      "text": "L’IA est le fil conducteur le plus marqué du tableau des capitalisations de 2026. NVIDIA, Microsoft, Alphabet, Amazon, Meta, TSMC et Broadcom y sont toutes liées, par les puces, les infrastructures cloud, les systèmes publicitaires, les plateformes logicielles ou la demande des centres de données."
+      "text": "L’IA relie plusieurs de ces modèles par les puces, le cloud, la publicité, les logiciels ou les centres de données. Ces liens décrivent une exposition économique ; ils ne prédisent ni un cours ni un rang boursier."
     },
     {
       "type": "paragraph",
-      "text": "Cela ne signifie pas que toutes les entreprises en tête sont des spécialistes de l’IA. Apple reste avant tout un écosystème grand public. Saudi Aramco est un groupe énergétique. Tesla associe automobile, énergie et logiciels. Mais l’IA est devenue un facteur de valorisation dans de nombreux secteurs."
+      "text": "La sélection comprend aussi appareils grand public, énergie et véhicules. Une comparaison utile distingue les activités qui génèrent des bénéfices, celles qui nécessitent des investissements et celles qui relèvent encore d’attentes de croissance."
     },
     {
       "type": "heading",
@@ -314,79 +270,83 @@
     },
     {
       "type": "paragraph",
-      "text": "Le principe pratique est simple : utilisez cette liste du 1er septembre 2026 comme un état des lieux structuré. Pour prendre une décision d’investissement au moment présent, vérifiez toujours les données boursières actuelles, les documents officiels et les rapports récents des entreprises."
+      "text": "Pour une comparaison chiffrée, utilisez une source datée, un périmètre cohérent et une méthode claire. Vérifiez données de marché et publications officielles avant de vous appuyer sur un montant. Ce guide ne fournit pas de conseil d’investissement et ne reproduit pas les estimations historiques retirées."
     }
   ],
   "sources": [
     {
-      "label": "CompaniesMarketCap : les plus grandes capitalisations boursières",
+      "label": "Investor.gov: market capitalization",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization"
+    },
+    {
+      "label": "CompaniesMarketCap: Largest companies by market capitalization",
       "url": "https://companiesmarketcap.com/"
     },
     {
-      "label": "Nasdaq : définition de la capitalisation boursière",
+      "label": "Nasdaq: Market capitalization definition",
       "url": "https://www.nasdaq.com/glossary/m/market-capitalization"
     },
     {
-      "label": "NVIDIA : relations investisseurs",
+      "label": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/"
     },
     {
-      "label": "Apple : relations investisseurs",
+      "label": "Apple Investor Relations",
       "url": "https://investor.apple.com/"
     },
     {
-      "label": "Alphabet : relations investisseurs",
+      "label": "Alphabet Investor Relations",
       "url": "https://abc.xyz/investor/"
     },
     {
-      "label": "Microsoft : relations investisseurs",
+      "label": "Microsoft Investor Relations",
       "url": "https://www.microsoft.com/en-us/investor"
     },
     {
-      "label": "Amazon : relations investisseurs",
+      "label": "Amazon Investor Relations",
       "url": "https://ir.aboutamazon.com/"
     },
     {
-      "label": "TSMC : relations investisseurs",
+      "label": "TSMC Investor Relations",
       "url": "https://investor.tsmc.com/english"
     },
     {
-      "label": "Broadcom : relations investisseurs",
+      "label": "Broadcom Investor Relations",
       "url": "https://investors.broadcom.com/"
     },
     {
-      "label": "Saudi Aramco : investisseurs",
+      "label": "Saudi Aramco Investors",
       "url": "https://www.aramco.com/en/investors"
     },
     {
-      "label": "Meta : relations investisseurs",
+      "label": "Meta Investor Relations",
       "url": "https://investor.fb.com/"
     },
     {
-      "label": "Tesla : relations investisseurs",
+      "label": "Tesla Investor Relations",
       "url": "https://ir.tesla.com/"
     }
   ],
   "faq": [
     {
-      "question": "Quelle est l’entreprise la plus valorisée au monde en 2026 ?",
-      "answer": "Dans ce classement des capitalisations au 1er septembre 2026, NVIDIA est la société cotée la plus valorisée au monde. La hiérarchie peut changer rapidement avec le cours des actions."
+      "question": "Quelle société est la plus valorisée en 2026 ?",
+      "answer": "Cela dépend de la date et de la méthode. Ce guide ne certifie ni leader unique pour 2026 ni classement historique des dix premières sociétés."
     },
     {
-      "question": "Que signifie un classement par capitalisation boursière ?",
-      "answer": "La capitalisation est la valeur en Bourse d’une société cotée, généralement calculée en multipliant le cours de l’action par le nombre d’actions en circulation. Elle diffère du chiffre d’affaires, du bénéfice, de la valeur d’entreprise et de la valeur de marque."
+      "question": "Que signifie la capitalisation boursière ?",
+      "answer": "C’est la valeur boursière des actions en circulation, différente du chiffre d’affaires, du bénéfice, de la valeur d’entreprise et de celle de la marque."
     },
     {
-      "question": "Pourquoi les entreprises liées à l’IA sont-elles si haut dans le classement de 2026 ?",
-      "answer": "L’IA a accru la demande de puces, d’infrastructures cloud, de centres de données, de plateformes logicielles et de systèmes publicitaires. Les entreprises présentes dans ces domaines ont suscité un fort intérêt des investisseurs."
+      "question": "Comment l’IA peut-elle influencer la valorisation ?",
+      "answer": "La demande de calcul, de puces, de cloud et de logiciels peut influencer les attentes de bénéfices. Un lien avec l’IA ne détermine ni rang ni rendement."
     },
     {
-      "question": "Pourquoi ce classement est-il daté du 1er septembre 2026 ?",
-      "answer": "Les capitalisations évoluent constamment. Une date de référence indique quand le classement a été vérifié et évite de présenter des chiffres volatils comme s’ils restaient toujours actuels."
+      "question": "Pourquoi les chiffres du 1er septembre ont-ils été retirés ?",
+      "answer": "L’ensemble des valeurs et rangs historiques n’a pas pu être vérifié sur une base cohérente. Ils ont été retirés plutôt que présentés comme établis."
     },
     {
-      "question": "Les entreprises non cotées figurent-elles dans ce classement ?",
-      "answer": "Non. PRESDA exclut leurs valorisations de la liste principale, car elles ne sont pas équivalentes à une capitalisation sur les marchés boursiers."
+      "question": "Les valorisations de sociétés privées sont-elles incluses ?",
+      "answer": "Non. La comparaison porte sur des sociétés cotées et ne mélange pas valorisations de levées de fonds privées et capitalisations publiques."
     }
   ]
 }

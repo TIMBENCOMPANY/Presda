@@ -1,5 +1,7 @@
 # Focused AdSense content remediation, 8 December 2026
 
+Follow-up: the eight legacy-image gaps and unsupported historical market-cap table mentioned below were subsequently resolved in the [final cleanup](../adsense-final-clearance/README.md). This document records the preceding assessment; its remaining-issue list is historical.
+
 This is an editorial readiness assessment, not a Google approval decision. No AdSense resubmission or account action is part of this release. All serving flags, automatic formats and manual placements remain disabled. The verified Morocco publisher and ads.txt are unchanged.
 
 ## Four RED families

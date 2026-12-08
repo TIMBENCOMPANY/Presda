@@ -10070,24 +10070,57 @@ export const articleTables: Record<string, ArticleTableConfig> = {
     ]
   },
   "[[MARKET_CAP_2026_TABLE]]": {
-    caption: "Snapshot: approximate public-company market caps, September 1, 2026. Figures move with share prices.",
-    headers: ["Rank", "Company", "Ticker", "Country", "Market Cap", "Why It Ranks Here"],
-    minWidthClass: "min-w-[760px]",
-    boldColumnIndex: 1,
-    rowKeyIndex: 1,
-    rows: [
-      ["1", "NVIDIA", "NVDA", "United States", "$5.33T", "AI chips, accelerated computing, data centers"],
-      ["2", "Apple", "AAPL", "United States", "$4.62T", "iPhone, services, devices, consumer ecosystem"],
-      ["3", "Alphabet", "GOOG", "United States", "$4.10T", "Search, YouTube, cloud, advertising, AI"],
-      ["4", "Microsoft", "MSFT", "United States", "$3.77T", "Cloud, software, enterprise platforms, AI"],
-      ["5", "Amazon", "AMZN", "United States", "$2.80T", "AWS, e-commerce, logistics, advertising"],
-      ["6", "TSMC", "TSM", "Taiwan", "$2.15T", "Semiconductor manufacturing"],
-      ["7", "Broadcom", "AVGO", "United States", "$1.76T", "Semiconductors, networking, infrastructure software"],
-      ["8", "Saudi Aramco", "2222.SR", "Saudi Arabia", "$1.68T", "Energy and oil production"],
-      ["9", "Meta Platforms", "META", "United States", "$1.46T", "Social platforms, advertising, AI systems"],
-      ["10", "Tesla", "TSLA", "United States", "$1.45T", "Electric vehicles, energy, autonomy"]
+  "caption": "Selected company business models, alphabetical; not a historical market-cap ranking",
+  "headers": [
+    "Company",
+    "Business context"
+  ],
+  "minWidthClass": "min-w-[480px]",
+  "boldColumnIndex": 0,
+  "rowKeyIndex": 0,
+  "rows": [
+    [
+      "Alphabet",
+      "Search, advertising and cloud"
+    ],
+    [
+      "Amazon",
+      "Commerce and cloud"
+    ],
+    [
+      "Apple",
+      "Devices and services"
+    ],
+    [
+      "Broadcom",
+      "Semiconductors and infrastructure software"
+    ],
+    [
+      "Meta Platforms",
+      "Social platforms and advertising"
+    ],
+    [
+      "Microsoft",
+      "Enterprise software and cloud"
+    ],
+    [
+      "NVIDIA",
+      "Accelerated computing"
+    ],
+    [
+      "Saudi Aramco",
+      "Energy production"
+    ],
+    [
+      "Tesla",
+      "Vehicles and energy"
+    ],
+    [
+      "TSMC",
+      "Semiconductor manufacturing"
     ]
-  },
+  ]
+},
   "[[MESSI_RONALDO_ERA_TABLE]]": {
     caption: "Messi vs Ronaldo era snapshot. Career goal totals are rounded because official and statistical databases update and classify competitions differently.",
     headers: ["Category", "Lionel Messi", "Cristiano Ronaldo"],

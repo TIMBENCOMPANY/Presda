@@ -14,7 +14,7 @@ export const sexEducationArticle: Article = {
   "status": "published",
   "readingTime": "9 min read",
   "coverImage": "/articles/sex-education-hero.png",
-  "coverAlt": "AI-generated editorial illustration of a classroom health lesson; the diagrams are illustrative, not medical reference images.",
+  "coverAlt": "Original PRESDA graphic of an open book, dialogue and a heart for health education; no people, explicit material or anatomical reference diagram is depicted",
   "headlineHighlights": {
     "red": "SEX EDUCATION",
     "gold": "THE TABOO"

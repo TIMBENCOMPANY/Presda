@@ -14,6 +14,14 @@ const media = require('../src/data/phenomena2026Media.json');
 
 const articles = getPublishedArticles();
 const expectedNames = new Map([
+["bryan-johnson-blueprint-anti-aging-longevity","PRESDA"],
+["epstein-island-little-st-james-investigation","PRESDA"],
+["mafia-history-organized-crime-empire","PRESDA"],
+["megan-fox-subs-co-owner-tim-stokely","PRESDA"],
+["sarco-capsule-assisted-dying-switzerland","PRESDA"],
+["sex-education-beyond-the-taboo","PRESDA"],
+["top-10-hidden-gems-to-visit-in-2026","PRESDA"],
+["worlds-most-valuable-companies-in-2026","PRESDA"],
   ['saad-lamjarred-french-court-cases', 'PRESDA'],
   ['jon-snow-backs-morocco', 'PRESDA'], ['achraf-hakimi-king-of-africa', 'PRESDA'],
   ['peter-margaret-dolphin-experiment', 'PRESDA'], ['palmeiras-2026-copa-libertadores-fourth-title', 'PRESDA'],

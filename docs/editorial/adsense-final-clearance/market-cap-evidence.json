@@ -1,0 +1,76 @@
+{
+  "reviewedAt": "2026-12-08",
+  "requestedDate": "2026-09-01",
+  "decision": "Withdraw all unsupported historical numerical values and ranks in four languages; replace with unranked alphabetical business-model comparison. Do not substitute adjacent dates or live values.",
+  "originalFigures": [
+    {
+      "company": "NVIDIA",
+      "usd": "5.33T",
+      "verification": "No reliable complete same-date, same-basis evidence established. Removed."
+    },
+    {
+      "company": "Apple",
+      "usd": "4.62T",
+      "verification": "No reliable complete same-date, same-basis evidence established. Removed."
+    },
+    {
+      "company": "Alphabet",
+      "usd": "4.10T",
+      "verification": "No reliable complete same-date, same-basis evidence established. Removed."
+    },
+    {
+      "company": "Microsoft",
+      "usd": "3.77T",
+      "verification": "No reliable complete same-date, same-basis evidence established. Removed."
+    },
+    {
+      "company": "Amazon",
+      "usd": "2.80T",
+      "verification": "No reliable complete same-date, same-basis evidence established. Removed."
+    },
+    {
+      "company": "TSMC",
+      "usd": "2.15T",
+      "verification": "No reliable complete same-date, same-basis evidence established. Removed."
+    },
+    {
+      "company": "Broadcom",
+      "usd": "1.76T",
+      "verification": "No reliable complete same-date, same-basis evidence established. Removed."
+    },
+    {
+      "company": "Saudi Aramco",
+      "usd": "1.68T",
+      "verification": "No reliable complete same-date, same-basis evidence established. Removed."
+    },
+    {
+      "company": "Meta Platforms",
+      "usd": "1.46T",
+      "verification": "No reliable complete same-date, same-basis evidence established. Removed."
+    },
+    {
+      "company": "Tesla",
+      "usd": "1.45T",
+      "verification": "No reliable complete same-date, same-basis evidence established. Removed."
+    }
+  ],
+  "reviewedSources": [
+    {
+      "url": "https://www.stocktitan.net/rankings/companies-market-cap/2026/august",
+      "basis": "August month-end, US-listed universe; different date and scope. Not proof for September 1 global values."
+    },
+    {
+      "url": "https://www.stocktitan.net/rankings/companies-market-cap/2026/september?page=1",
+      "basis": "September month-end; not September 1."
+    },
+    {
+      "url": "https://companiesmarketcap.com/",
+      "basis": "Live ranking; not evidence for historical snapshot."
+    }
+  ],
+  "retainedConceptSources": [
+    "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization",
+    "https://www.nasdaq.com/glossary/m/market-capitalization"
+  ],
+  "unsupportedHistoricalNumbersRetained": 0
+}

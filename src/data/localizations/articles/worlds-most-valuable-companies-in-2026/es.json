@@ -10,36 +10,36 @@
     "terminologyChecked": true
   },
   "title": "Las empresas más valiosas del mundo en 2026: clasificación por capitalización bursátil",
-  "excerpt": "Las empresas cotizadas más valiosas del mundo en 2026, ordenadas por capitalización bursátil, con las claves de la IA, los chips, la nube, la energía y los ecosistemas de consumo.",
+  "excerpt": "Cómo leer los rankings bursátiles de 2026 y comparar diez modelos de empresas cotizadas, con definiciones, fuentes y límites.",
   "headlineHighlights": {
     "red": "capitalización bursátil",
     "gold": "2026"
   },
   "seoTitle": "Empresas más valiosas del mundo en 2026 por capitalización",
-  "description": "Clasificación por capitalización bursátil a 1 de septiembre de 2026: las empresas cotizadas más valiosas del mundo, sus claves y los matices esenciales.",
+  "description": "Cómo leer los rankings bursátiles de 2026 y comparar diez modelos de empresas cotizadas, con definiciones, fuentes y límites.",
   "keywords": [
     "empresas más valiosas del mundo 2026",
     "capitalización bursátil",
     "mayores empresas cotizadas",
     "NVIDIA Apple Microsoft"
   ],
-  "searchIntent": "Consultar una clasificación fechada de las mayores empresas por capitalización bursátil y comprender qué explica su valoración y en qué se distingue de los ingresos y los beneficios.",
+  "searchIntent": "Cómo leer los rankings bursátiles de 2026 y comparar diez modelos de empresas cotizadas, con definiciones, fuentes y límites.",
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-05-31",
-  "updatedAt": "2026-09-01",
+  "updatedAt": "2026-12-08",
   "image": {
     "src": "/images/articles/valuable-companies-2026.webp",
-    "alt": "Vista urbana de estética prémium que representa a las empresas más valiosas del mundo en 2026"
+    "alt": "Gráfico abstracto original de PRESDA de empresas y mercados; sus formas no representan valores bursátiles medidos ni una clasificación"
   },
   "content": [
     {
       "type": "paragraph",
-      "text": "La clasificación de las empresas más valiosas del mundo en 2026 está encabezada por negocios vinculados a la infraestructura de inteligencia artificial, los ecosistemas de consumo, las plataformas en la nube, la fabricación de semiconductores, la publicidad digital, la energía y los vehículos eléctricos."
+      "text": "Los rankings por capitalización comparan el valor bursátil de empresas cotizadas. Los ejemplos de esta guía abarcan IA, dispositivos, nube, semiconductores, publicidad, energía y vehículos eléctricos. Son ejemplos seleccionados, no una clasificación certificada de las diez mayores empresas."
     },
     {
       "type": "paragraph",
-      "text": "Esta clasificación de PRESDA recoge la capitalización bursátil a 1 de septiembre de 2026. Esa magnitud cambia cada jornada de negociación con la cotización de las acciones, por lo que las cifras siguientes deben entenderse como una referencia fechada, no como una clasificación permanente. La lista se centra en empresas cotizadas y excluye las valoraciones de empresas no cotizadas, porque estas no equivalen a la capitalización en bolsa."
+      "text": "Corrección del 8 de diciembre de 2026: se retiraron los importes y puestos atribuidos al 1 de septiembre porque no pudo verificarse un conjunto histórico completo y comparable. La guía compara ahora modelos de negocio sin asignarles valores ni posiciones históricas. Se conserva la fecha original de publicación."
     },
     {
       "type": "paragraph",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La capitalización bursátil es el valor en bolsa de una empresa cotizada. Suele calcularse multiplicando el precio de sus acciones por el número de acciones en circulación. Por tanto, se distingue de los ingresos, los beneficios, el flujo de caja, el valor de empresa y el valor de marca."
+      "text": "La capitalización bursátil es el valor en bolsa de una empresa cotizada. Suele calcularse multiplicando el precio de sus acciones por el número de acciones en circulación. Por tanto, se distingue de los ingresos, los beneficios, el flujo de caja, el valor de empresa y el valor de marca. [Investor.gov](https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization) [Nasdaq](https://www.nasdaq.com/glossary/m/market-capitalization)"
     },
     {
       "type": "paragraph",
@@ -59,126 +59,82 @@
     },
     {
       "type": "heading",
-      "text": "La clasificación a 1 de septiembre de 2026"
+      "text": "Comparar modelos de negocio, sin puestos históricos"
     },
     {
       "type": "table",
       "sourceMarker": "[[MARKET_CAP_2026_TABLE]]",
-      "caption": "Referencia: capitalización bursátil aproximada de empresas cotizadas a 1 de septiembre de 2026. Las cifras varían con el precio de las acciones.",
+      "caption": "Modelos de negocio seleccionados, en orden alfabético; no es un ranking histórico",
       "headings": [
-        "Puesto",
         "Empresa",
-        "Símbolo bursátil",
-        "País",
-        "Capitalización bursátil",
-        "Claves de su posición"
+        "Actividad"
       ],
       "rows": [
         [
-          "1",
-          "NVIDIA",
-          "NVDA",
-          "Estados Unidos",
-          "5,33 billones de dólares",
-          "Chips de IA, computación acelerada, centros de datos"
-        ],
-        [
-          "2",
-          "Apple",
-          "AAPL",
-          "Estados Unidos",
-          "4,62 billones de dólares",
-          "iPhone, servicios, dispositivos, ecosistema de consumo"
-        ],
-        [
-          "3",
           "Alphabet",
-          "GOOG",
-          "Estados Unidos",
-          "4,10 billones de dólares",
-          "Búsquedas, YouTube, nube, publicidad, IA"
+          "Búsqueda, publicidad y nube"
         ],
         [
-          "4",
-          "Microsoft",
-          "MSFT",
-          "Estados Unidos",
-          "3,77 billones de dólares",
-          "Nube, software, plataformas empresariales, IA"
-        ],
-        [
-          "5",
           "Amazon",
-          "AMZN",
-          "Estados Unidos",
-          "2,80 billones de dólares",
-          "AWS, comercio electrónico, logística, publicidad"
+          "Comercio y nube"
         ],
         [
-          "6",
-          "TSMC",
-          "TSM",
-          "Taiwán",
-          "2,15 billones de dólares",
-          "Fabricación de semiconductores"
+          "Apple",
+          "Dispositivos y servicios"
         ],
         [
-          "7",
           "Broadcom",
-          "AVGO",
-          "Estados Unidos",
-          "1,76 billones de dólares",
-          "Semiconductores, redes, software de infraestructura"
+          "Semiconductores y software de infraestructura"
         ],
         [
-          "8",
-          "Saudi Aramco",
-          "2222.SR",
-          "Arabia Saudí",
-          "1,68 billones de dólares",
-          "Energía y producción de petróleo"
-        ],
-        [
-          "9",
           "Meta Platforms",
-          "META",
-          "Estados Unidos",
-          "1,46 billones de dólares",
-          "Plataformas sociales, publicidad, sistemas de IA"
+          "Plataformas sociales y publicidad"
         ],
         [
-          "10",
+          "Microsoft",
+          "Software empresarial y nube"
+        ],
+        [
+          "NVIDIA",
+          "Computación acelerada"
+        ],
+        [
+          "Saudi Aramco",
+          "Producción de energía"
+        ],
+        [
           "Tesla",
-          "TSLA",
-          "Estados Unidos",
-          "1,45 billones de dólares",
-          "Vehículos eléctricos, energía, conducción autónoma"
+          "Vehículos y energía"
+        ],
+        [
+          "TSMC",
+          "Fabricación de semiconductores"
         ]
       ]
     },
     {
       "type": "paragraph",
-      "text": "Las cifras anteriores están redondeadas y se basan en el seguimiento público de la capitalización bursátil en torno al 1 de septiembre de 2026. Conviene comprobarlas de nuevo antes de utilizarlas para inversiones, trabajos académicos o análisis financieros profesionales."
+      "text": "La tabla está en orden alfabético y no estima capitalizaciones. Antes de usar un ranking numérico, compruebe fecha, moneda, clases de acciones y si mide toda la empresa o una cotización concreta. Una página actualizada no demuestra un valor pasado. [Investor.gov: capitalización](https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization) [Nasdaq: definición](https://www.nasdaq.com/glossary/m/market-capitalization) [Ranking bursátil actualizado](https://companiesmarketcap.com/)"
     },
     {
       "type": "heading",
-      "text": "1. NVIDIA"
+      "text": "NVIDIA"
     },
     {
       "type": "paragraph",
-      "text": "NVIDIA encabeza la clasificación porque ocupa una posición central en el auge de la infraestructura de IA. Sus unidades de procesamiento gráfico, sus plataformas de computación acelerada, sus productos de redes y su ecosistema de software están estrechamente ligados a los centros de datos, la IA generativa, la computación científica y las cargas de trabajo de alto rendimiento."
+      "text": "NVIDIA suministra procesadores gráficos, plataformas de computación acelerada, redes y software para centros de datos, IA generativa y cálculo científico. Su actividad ilustra cómo la demanda de computación puede influir en las expectativas de beneficios futuros."
     },
     {
       "type": "paragraph",
-      "text": "El mercado valora a NVIDIA como fabricante de chips y como proveedor fundamental de la economía de la IA. El riesgo es que las expectativas son extraordinariamente altas y los ciclos de los semiconductores pueden cambiar con rapidez. Aun así, en la fecha de esta clasificación, NVIDIA es el ejemplo más claro de cómo la infraestructura de IA ha transformado la lista de las empresas más valiosas del mundo en 2026."
+      "text": "La valoración depende de las expectativas sobre el negocio, no solo de la etiqueta IA. Capacidad, competencia, gasto de clientes y ciclos de semiconductores pueden modificarlas. Describir una actividad no basta para establecer un puesto numérico."
     },
     {
       "type": "heading",
-      "text": "2. Apple"
+      "text": "Apple"
     },
     {
       "type": "paragraph",
-      "text": "Apple se mantiene cerca de la cima porque su negocio combina hardware, software, servicios, pagos, suscripciones, dispositivos vestibles y fidelidad a la marca. El iPhone sigue siendo esencial, pero es el conjunto del ecosistema lo que protege el valor de Apple en bolsa."
+      "text": "Apple combina hardware, software y servicios en un ecosistema de consumo. Los dispositivos y los servicios recurrentes aportan fuentes de ingresos distintas; retención, demanda y márgenes también influyen en la valoración."
     },
     {
       "type": "paragraph",
@@ -186,7 +142,7 @@
     },
     {
       "type": "heading",
-      "text": "3. Alphabet"
+      "text": "Alphabet"
     },
     {
       "type": "paragraph",
@@ -194,15 +150,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Alphabet ocupa una posición destacada porque controla la atención del público, infraestructuras de datos, servicios en la nube y uno de los sistemas de distribución digital más importantes del mundo."
+      "text": "Análisis de PRESDA: Alphabet muestra cómo varias actividades pueden compartir distribución e infraestructura y afrontar presiones competitivas distintas. Esa interpretación no determina un puesto por capitalización."
     },
     {
       "type": "heading",
-      "text": "4. Microsoft"
+      "text": "Microsoft"
     },
     {
       "type": "paragraph",
-      "text": "Microsoft sigue siendo una de las empresas más valiosas del mundo porque combina software empresarial, infraestructura de nube Azure, Windows, Microsoft 365, LinkedIn, GitHub, ciberseguridad e integración de IA."
+      "text": "Microsoft combina software empresarial, Azure, Windows, Microsoft 365, LinkedIn, GitHub, ciberseguridad e integración de IA. Su modelo permite comparar ingresos recurrentes de software con inversión en infraestructura."
     },
     {
       "type": "paragraph",
@@ -210,7 +166,7 @@
     },
     {
       "type": "heading",
-      "text": "5. Amazon"
+      "text": "Amazon"
     },
     {
       "type": "paragraph",
@@ -222,7 +178,7 @@
     },
     {
       "type": "heading",
-      "text": "6. TSMC"
+      "text": "TSMC"
     },
     {
       "type": "paragraph",
@@ -230,15 +186,15 @@
     },
     {
       "type": "paragraph",
-      "text": "La posición de TSMC demuestra que las empresas más valiosas del mundo no son solo plataformas dirigidas al consumidor. Algunas son empresas de infraestructura cuya importancia reside en la cadena de suministro."
+      "text": "TSMC ilustra el papel de la cadena de suministro: una empresa puede ser importante para la computación sin vender el producto final. Demanda industrial, capacidad y relaciones con clientes plantean cuestiones distintas a las de una plataforma publicitaria."
     },
     {
       "type": "heading",
-      "text": "7. Broadcom"
+      "text": "Broadcom"
     },
     {
       "type": "paragraph",
-      "text": "Broadcom ocupa un lugar destacado porque combina el negocio de los semiconductores con el software de infraestructura. Las redes, la conectividad, los chips a medida y el software empresarial son importantes en un mercado muy orientado a la IA, cuyos centros de datos necesitan mover información con mayor rapidez."
+      "text": "Broadcom combina semiconductores y software de infraestructura. Redes, conectividad, chips personalizados y software empresarial la vinculan con distintas partidas del gasto en centros de datos."
     },
     {
       "type": "paragraph",
@@ -246,19 +202,19 @@
     },
     {
       "type": "heading",
-      "text": "8. Saudi Aramco"
+      "text": "Saudi Aramco"
     },
     {
       "type": "paragraph",
-      "text": "Saudi Aramco es la gran compañía energética de la clasificación. Representa otra forma de valor bursátil: la escala de la producción de petróleo, la generación de caja, la importancia geopolítica y el papel que sigue desempeñando la energía en la economía mundial."
+      "text": "Saudi Aramco aporta una comparación del sector energético. Producción petrolera, generación de caja y exposición a los precios de la energía distinguen su negocio del de fabricantes de chips y plataformas digitales."
     },
     {
       "type": "paragraph",
-      "text": "Su posición recuerda que la tecnología no sustituye por completo a la energía en las clasificaciones bursátiles mundiales. Incluso en una era impulsada por la IA, la economía física sigue siendo importante."
+      "text": "Análisis de PRESDA: comparar modelos resulta más informativo que tratar a todas las grandes empresas como una misma apuesta por la IA. Fuentes de beneficios distintas generan riesgos distintos, aunque las valoraciones usen una moneda común."
     },
     {
       "type": "heading",
-      "text": "9. Meta Platforms"
+      "text": "Meta Platforms"
     },
     {
       "type": "paragraph",
@@ -270,11 +226,11 @@
     },
     {
       "type": "heading",
-      "text": "10. Tesla"
+      "text": "Tesla"
     },
     {
       "type": "paragraph",
-      "text": "Tesla sigue siendo una de las mayores empresas por capitalización bursátil porque los inversores la valoran más allá de sus ventas actuales de vehículos. El mercado también incorpora expectativas sobre el software, el almacenamiento de energía, la conducción autónoma, la escala de fabricación y las futuras plataformas de movilidad."
+      "text": "La valoración de Tesla puede reflejar expectativas sobre vehículos, almacenamiento energético, software y autonomía. Esas expectativas deben distinguirse de los ingresos y beneficios ya publicados."
     },
     {
       "type": "paragraph",
@@ -282,15 +238,15 @@
     },
     {
       "type": "heading",
-      "text": "Por qué la IA y los chips dominan la clasificación de 2026"
+      "text": "Cómo influyen la IA y los chips en la valoración"
     },
     {
       "type": "paragraph",
-      "text": "La IA es el hilo conductor más claro de la tabla de capitalización bursátil de 2026. NVIDIA, Microsoft, Alphabet, Amazon, Meta, TSMC y Broadcom están vinculadas a ella a través de los chips, la infraestructura en la nube, los sistemas publicitarios, las plataformas de software o la demanda de centros de datos."
+      "text": "La IA conecta varios modelos mediante chips, nube, publicidad, software o centros de datos. Esos vínculos describen exposición económica; no predicen una subida bursátil ni establecen un puesto."
     },
     {
       "type": "paragraph",
-      "text": "Eso no significa que todas las empresas líderes sean compañías de IA. Apple sigue siendo, ante todo, una empresa centrada en un ecosistema de consumo. Saudi Aramco es una energética. Tesla combina automoción, energía y software. Pero la IA se ha convertido en un factor de valoración en numerosos sectores."
+      "text": "Los ejemplos también incluyen dispositivos, energía y vehículos. Una comparación útil distingue actividades que generan beneficios, las que necesitan inversión y las que siguen siendo expectativas de crecimiento."
     },
     {
       "type": "heading",
@@ -314,79 +270,83 @@
     },
     {
       "type": "paragraph",
-      "text": "La conclusión práctica es sencilla: utiliza esta lista del 1 de septiembre de 2026 como una referencia estructurada de ese momento. Para tomar decisiones de inversión con información actual, consulta siempre los datos vigentes de las bolsas, la documentación oficial presentada por las empresas y sus informes recientes."
+      "text": "Para comparar cifras, utilice una fuente fechada con cobertura coherente y un cálculo claro. Revise datos de mercado y documentos oficiales antes de usar un valor. Esta guía no ofrece asesoramiento de inversión ni reproduce las estimaciones históricas retiradas."
     }
   ],
   "sources": [
     {
-      "label": "CompaniesMarketCap: mayores empresas por capitalización bursátil",
+      "label": "Investor.gov: market capitalization",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-capitalization"
+    },
+    {
+      "label": "CompaniesMarketCap: Largest companies by market capitalization",
       "url": "https://companiesmarketcap.com/"
     },
     {
-      "label": "Nasdaq: definición de capitalización bursátil",
+      "label": "Nasdaq: Market capitalization definition",
       "url": "https://www.nasdaq.com/glossary/m/market-capitalization"
     },
     {
-      "label": "NVIDIA: relaciones con inversores",
+      "label": "NVIDIA Investor Relations",
       "url": "https://investor.nvidia.com/"
     },
     {
-      "label": "Apple: relaciones con inversores",
+      "label": "Apple Investor Relations",
       "url": "https://investor.apple.com/"
     },
     {
-      "label": "Alphabet: relaciones con inversores",
+      "label": "Alphabet Investor Relations",
       "url": "https://abc.xyz/investor/"
     },
     {
-      "label": "Microsoft: relaciones con inversores",
+      "label": "Microsoft Investor Relations",
       "url": "https://www.microsoft.com/en-us/investor"
     },
     {
-      "label": "Amazon: relaciones con inversores",
+      "label": "Amazon Investor Relations",
       "url": "https://ir.aboutamazon.com/"
     },
     {
-      "label": "TSMC: relaciones con inversores",
+      "label": "TSMC Investor Relations",
       "url": "https://investor.tsmc.com/english"
     },
     {
-      "label": "Broadcom: relaciones con inversores",
+      "label": "Broadcom Investor Relations",
       "url": "https://investors.broadcom.com/"
     },
     {
-      "label": "Saudi Aramco: información para inversores",
+      "label": "Saudi Aramco Investors",
       "url": "https://www.aramco.com/en/investors"
     },
     {
-      "label": "Meta: relaciones con inversores",
+      "label": "Meta Investor Relations",
       "url": "https://investor.fb.com/"
     },
     {
-      "label": "Tesla: relaciones con inversores",
+      "label": "Tesla Investor Relations",
       "url": "https://ir.tesla.com/"
     }
   ],
   "faq": [
     {
-      "question": "¿Cuál es la empresa más valiosa del mundo en 2026?",
-      "answer": "Según esta clasificación por capitalización bursátil a 1 de septiembre de 2026, NVIDIA es la empresa cotizada más valiosa del mundo. Las posiciones pueden cambiar rápidamente con la cotización de las acciones."
+      "question": "¿Qué empresa es la más valiosa en 2026?",
+      "answer": "Depende de la fecha y la base de comparación. Esta guía no certifica un único líder para 2026 ni un top diez histórico."
     },
     {
-      "question": "¿Qué significa clasificar las mayores empresas por capitalización bursátil?",
-      "answer": "La capitalización bursátil es el valor en bolsa de una empresa cotizada y suele calcularse multiplicando el precio de sus acciones por el número de acciones en circulación. No equivale a los ingresos, los beneficios, el valor de empresa ni el valor de marca."
+      "question": "¿Qué significa capitalización bursátil?",
+      "answer": "Es el valor bursátil de las acciones en circulación. Difiere de ingresos, beneficios, valor de empresa y valor de marca."
     },
     {
-      "question": "¿Por qué las empresas vinculadas a la IA ocupan puestos tan altos en 2026?",
-      "answer": "La IA ha aumentado la demanda de chips, infraestructura en la nube, centros de datos, plataformas de software y sistemas publicitarios. Las empresas vinculadas a esas actividades han despertado un gran interés entre los inversores."
+      "question": "¿Cómo puede influir la IA en la valoración?",
+      "answer": "La demanda de computación, chips, nube y software puede influir en las expectativas de beneficios. La relación con la IA no establece un puesto ni un rendimiento."
     },
     {
-      "question": "¿Por qué la clasificación está fechada el 1 de septiembre de 2026?",
-      "answer": "La capitalización bursátil cambia constantemente. Una fecha de referencia indica cuándo se comprobó la clasificación y evita presentar cifras volátiles como si estuvieran permanentemente actualizadas."
+      "question": "¿Por qué se retiraron las cifras del 1 de septiembre?",
+      "answer": "No pudieron verificarse todos los valores y puestos históricos con una base coherente. Se retiraron en lugar de presentarlos como datos establecidos."
     },
     {
-      "question": "¿Incluye esta clasificación empresas no cotizadas?",
-      "answer": "No. PRESDA excluye de la lista principal las valoraciones de empresas no cotizadas porque no equivalen a la capitalización en el mercado bursátil."
+      "question": "¿Se incluyen valoraciones de empresas privadas?",
+      "answer": "No. La comparación trata empresas cotizadas y no mezcla valoraciones de financiación privada con capitalización pública."
     }
   ]
 }

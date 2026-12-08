@@ -5,18 +5,18 @@
       "fr",
       "es"
     ],
-    "reason": "Ranked corporate proper names retain their established spelling in French and Spanish. This exception covers these exact headings only.",
+    "reason": "Corporate proper names retain their established spelling in French and Spanish. Historical rank numbers have been withdrawn. This exception covers these exact headings only.",
     "blocks": {
-      "9": "1. NVIDIA",
-      "12": "2. Apple",
-      "15": "3. Alphabet",
-      "18": "4. Microsoft",
-      "21": "5. Amazon",
-      "24": "6. TSMC",
-      "27": "7. Broadcom",
-      "30": "8. Saudi Aramco",
-      "33": "9. Meta Platforms",
-      "36": "10. Tesla"
+      "9": "NVIDIA",
+      "12": "Apple",
+      "15": "Alphabet",
+      "18": "Microsoft",
+      "21": "Amazon",
+      "24": "TSMC",
+      "27": "Broadcom",
+      "30": "Saudi Aramco",
+      "33": "Meta Platforms",
+      "36": "Tesla"
     }
   },
   {
