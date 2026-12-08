@@ -35,7 +35,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-09-15",
+  "updatedAt": "2026-12-08",
   "image": {
     "src": "/articles/mafia-history-organized-crime-empire.png",
     "alt": "Recreación editorial cinematográfica de una reunión del crimen organizado con vistas a un pueblo costero italiano y una alusión visual sutil a la yakuza japonesa."
@@ -127,7 +127,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los grupos mafiosos han empleado jerarquías, ritos de iniciación, rangos, cuadrillas, jefes, intermediarios y reglas de obediencia, aunque las estructuras varían según la organización y la época."
+      "text": "Los grupos mafiosos han empleado jerarquías, ritos de iniciación, rangos, cuadrillas, jefes, intermediarios y reglas de obediencia, aunque las estructuras varían según la organización y la época. [UNODC: organized crime models and structures](https://sherloc.unodc.org/cld/en/education/tertiary/organized-crime/module-7/key-issues/models-and-structure.html)"
     },
     {
       "type": "paragraph",
@@ -175,7 +175,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las autoridades italianas y europeas han señalado reiteradamente a las redes de la ’Ndrangheta como actores importantes del crimen organizado internacional."
+      "text": "Las autoridades italianas y europeas han señalado reiteradamente a las redes de la ’Ndrangheta como actores importantes del crimen organizado internacional. [Eurojust: 2023 international Ndrangheta investigation](https://www.eurojust.europa.eu/news/ndrangheta-mafia-members-arrested-investigation-belgium-italy-and-germany)"
     },
     {
       "type": "paragraph",
@@ -259,7 +259,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Al final fue condenado por evasión fiscal, no por los asesinatos asociados al mundo que lo rodeaba."
+      "text": "Al final fue condenado por evasión fiscal, no por los asesinatos asociados al mundo que lo rodeaba. [FBI: Al Capone case history](https://www.fbi.gov/history/cases-and-criminals/al-capone)"
     },
     {
       "type": "paragraph",
@@ -423,7 +423,7 @@
     },
     {
       "type": "paragraph",
-      "text": "RICO permitió a los fiscales perseguir patrones de actividad delictiva y a las empresas criminales que los sostenían, en lugar de tratar cada delito por separado."
+      "text": "RICO permitió a los fiscales perseguir patrones de actividad delictiva y a las empresas criminales que los sostenían, en lugar de tratar cada delito por separado. [US Sentencing Commission: 2025 RICO primer](https://www.ussc.gov/sites/default/files/pdf/training/primers/2025_Primer_RICO.pdf)"
     },
     {
       "type": "paragraph",
@@ -499,7 +499,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las leyes antiyakuza y las ordenanzas de exclusión de Japón dificultaron que los grupos yakuza utilizaran bancos, oficinas, contratos, inmuebles, seguros y relaciones comerciales corrientes."
+      "text": "Las leyes antiyakuza y las ordenanzas de exclusión de Japón dificultaron que los grupos yakuza utilizaran bancos, oficinas, contratos, inmuebles, seguros y relaciones comerciales corrientes. [Japan National Police Agency: organized crime department](https://www.npa.go.jp/english/bureau/organized_crime_department/)"
     },
     {
       "type": "paragraph",
@@ -656,40 +656,32 @@
   ],
   "sources": [
     {
-      "label": "Dirección de Investigación Antimafia de Italia: informes oficiales contra la mafia",
-      "url": "https://direzioneinvestigativaantimafia.interno.gov.it/"
+      "label": "FBI: La Cosa Nostra history",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/la-cosa-nostra"
     },
     {
-      "label": "Europol: evaluaciones de la amenaza del crimen organizado grave",
-      "url": "https://www.europol.europa.eu/"
+      "label": "UNODC: organized crime models and structures",
+      "url": "https://sherloc.unodc.org/cld/en/education/tertiary/organized-crime/module-7/key-issues/models-and-structure.html"
     },
     {
-      "label": "UNODC: crimen organizado y mercados ilícitos",
-      "url": "https://www.unodc.org/"
+      "label": "Eurojust: 2023 international Ndrangheta investigation",
+      "url": "https://www.eurojust.europa.eu/news/ndrangheta-mafia-members-arrested-investigation-belgium-italy-and-germany"
     },
     {
-      "label": "FBI: RICO e historia del crimen organizado",
-      "url": "https://www.fbi.gov/"
+      "label": "FBI: Al Capone case history",
+      "url": "https://www.fbi.gov/history/cases-and-criminals/al-capone"
     },
     {
-      "label": "Ministerio de Justicia de Italia: instituciones antimafia y recursos judiciales",
-      "url": "https://www.giustizia.it/"
+      "label": "US Sentencing Commission: 2025 RICO primer",
+      "url": "https://www.ussc.gov/sites/default/files/pdf/training/primers/2025_Primer_RICO.pdf"
     },
     {
-      "label": "Treccani: entradas históricas de referencia sobre la mafia",
-      "url": "https://www.treccani.it/"
+      "label": "Japan National Police Agency: organized crime department",
+      "url": "https://www.npa.go.jp/english/bureau/organized_crime_department/"
     },
     {
-      "label": "Agencia Nacional de Policía de Japón: estadísticas y políticas sobre grupos criminales",
-      "url": "https://www.npa.go.jp/english/"
-    },
-    {
-      "label": "Reuters: cobertura del crimen organizado y la lucha antimafia",
-      "url": "https://www.reuters.com/"
-    },
-    {
-      "label": "Encyclopaedia Britannica: síntesis históricas sobre la mafia y el crimen organizado",
-      "url": "https://www.britannica.com/"
+      "label": "Europol: 2025 organized crime threat assessment, executive summary",
+      "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/EU-SOCTA%202025%20-%20Executive%20Summary.pdf"
     }
   ],
   "faq": [

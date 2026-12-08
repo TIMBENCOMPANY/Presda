@@ -14,6 +14,8 @@ const media = require('../src/data/phenomena2026Media.json');
 
 const articles = getPublishedArticles();
 const expectedNames = new Map([
+  ['saad-lamjarred-french-court-cases', 'PRESDA'],
+  ['jon-snow-backs-morocco', 'PRESDA'], ['achraf-hakimi-king-of-africa', 'PRESDA'],
   ['peter-margaret-dolphin-experiment', 'PRESDA'], ['palmeiras-2026-copa-libertadores-fourth-title', 'PRESDA'],
 
   ['bee-colony-order-intelligence', 'PRESDA'], ['human-dna-code-that-builds-us', 'PRESDA'],

@@ -28,7 +28,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-08",
   "image": {
     "src": "/articles/epstein-island-little-st-james-investigation.png",
     "alt": "إعادة تصور تحريرية بطابع سينمائي لمحقق من مكتب التحقيقات الفيدرالي يطل ليلاً على جزيرة كاريبية خاصة، مستوحاة من ليتل سانت جيمس."
@@ -236,7 +236,7 @@
     },
     {
       "type": "paragraph",
-      "text": "زعم الإقليم أن إبستين استخدم جزر العذراء قاعدة للاتجار الجنسي، وأن مؤسسات سهّلت أنشطته أو استفادت منها."
+      "text": "زعم الإقليم أن إبستين استخدم جزر العذراء قاعدة للاتجار الجنسي، وأن مؤسسات سهّلت أنشطته أو استفادت منها. [US Virgin Islands: 2023 financial statements, Epstein and bank settlement notes](https://dof.vi.gov/sites/default/files/docs/GVI%20Financial%20Statements%202023.pdf)"
     },
     {
       "type": "paragraph",
@@ -485,40 +485,20 @@
   ],
   "sources": [
     {
-      "label": "وزارة العدل الأمريكية: الحكم على ماكسويل، 28 يونيو 2022",
+      "label": "DOJ: Maxwell sentencing, 28 June 2022",
       "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
     },
     {
-      "label": "مكتب المدعي العام الأمريكي للمنطقة الجنوبية من نيويورك: لائحة اتهام إبستين ومواد محاكمة ماكسويل",
-      "url": "https://www.justice.gov/usao-sdny"
+      "label": "DOJ: Epstein indictment, 8 July 2019",
+      "url": "https://www.justice.gov/usao-sdny/pr/jeffrey-epstein-charged-manhattan-federal-court-sex-trafficking-minors"
     },
     {
-      "label": "مكتب التحقيقات الفيدرالي: المعلومات والتحقيقات الرسمية",
-      "url": "https://www.fbi.gov/"
+      "label": "DOJ Inspector General: custody investigation, June 2023",
+      "url": "https://oig.justice.gov/sites/default/files/2023-06/6-27-2023_0.pdf"
     },
     {
-      "label": "المحكمة الجزئية الأمريكية للمنطقة الجنوبية من نيويورك: سجلات المحاكم الفيدرالية",
-      "url": "https://www.nysd.uscourts.gov/"
-    },
-    {
-      "label": "وزارة العدل في جزر العذراء الأمريكية: الدعاوى المدنية المرتبطة بإبستين",
-      "url": "https://usvidoj.com/"
-    },
-    {
-      "label": "رويترز: تغطية إبستين وماكسويل ودعاوى جزر العذراء الأمريكية",
-      "url": "https://www.reuters.com/"
-    },
-    {
-      "label": "أسوشيتد برس: تغطية قضية إبستين",
-      "url": "https://apnews.com/"
-    },
-    {
-      "label": "ميامي هيرالد: تحقيق «تحريف العدالة» وتغطية إبستين",
-      "url": "https://www.miamiherald.com/"
-    },
-    {
-      "label": "المحاكم والسجلات العامة في نيويورك: منشورات تتعلق بالدعاوى المدنية المرتبطة بإبستين",
-      "url": "https://www.nysd.uscourts.gov/"
+      "label": "US Virgin Islands: 2023 financial statements, Epstein and bank settlement notes",
+      "url": "https://dof.vi.gov/sites/default/files/docs/GVI%20Financial%20Statements%202023.pdf"
     }
   ],
   "faq": [

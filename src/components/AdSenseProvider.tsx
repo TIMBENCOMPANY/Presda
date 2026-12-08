@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { AdSenseConfig } from "@/lib/adsenseConfig";
 import { deniedConsent, type ConsentState } from "@/lib/adConsent";
-import { isReviewedManualPlacement, reviewedManualPlacements } from "@/lib/adPlacementPolicy";
+import { isEditorialMonetizationHeld, isReviewedManualPlacement, reviewedManualPlacements } from "@/lib/adPlacementPolicy";
 import { subscribeGoogleConsent, reopenGoogleConsent } from "@/lib/googleCmp";
 import { observeAdVitals, reportAdDiagnostic } from "@/lib/adMonitoring";
 
@@ -58,6 +58,7 @@ export function AdSenseProvider({ config, children }: { config: AdSenseConfig; c
   const context = useMemo(() => ({ config, consent, pathname, loaderReady, productionHost, register, reopen }),
     [config, consent, pathname, loaderReady, productionHost, register, reopen]);
   const allowLoader = config.enabled && productionHost && consent.advertising && hasSlot &&
+    !isEditorialMonetizationHeld(pathname) &&
     pathname !== null && Object.prototype.hasOwnProperty.call(reviewedManualPlacements, pathname) && slots.current.size > 0;
 
   return <Context.Provider value={context}>

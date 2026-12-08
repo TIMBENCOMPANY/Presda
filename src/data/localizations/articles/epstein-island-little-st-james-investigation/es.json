@@ -28,7 +28,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-08",
   "image": {
     "src": "/articles/epstein-island-little-st-james-investigation.png",
     "alt": "Recreación editorial cinematográfica de un investigador del FBI que observa una isla privada del Caribe de noche, inspirada en Little St. James"
@@ -236,7 +236,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El territorio alegó que Epstein utilizó las Islas Vírgenes como base para la trata con fines de explotación sexual y que ciertas instituciones facilitaron sus actividades o se beneficiaron de ellas."
+      "text": "El territorio alegó que Epstein utilizó las Islas Vírgenes como base para la trata con fines de explotación sexual y que ciertas instituciones facilitaron sus actividades o se beneficiaron de ellas. [US Virgin Islands: 2023 financial statements, Epstein and bank settlement notes](https://dof.vi.gov/sites/default/files/docs/GVI%20Financial%20Statements%202023.pdf)"
     },
     {
       "type": "paragraph",
@@ -485,40 +485,20 @@
   ],
   "sources": [
     {
-      "label": "Departamento de Justicia: sentencia de Maxwell, 28 de junio de 2022",
+      "label": "DOJ: Maxwell sentencing, 28 June 2022",
       "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
     },
     {
-      "label": "Fiscalía federal del Distrito Sur de Nueva York: acusación contra Epstein y documentos del proceso de Maxwell",
-      "url": "https://www.justice.gov/usao-sdny"
+      "label": "DOJ: Epstein indictment, 8 July 2019",
+      "url": "https://www.justice.gov/usao-sdny/pr/jeffrey-epstein-charged-manhattan-federal-court-sex-trafficking-minors"
     },
     {
-      "label": "FBI: información oficial e investigaciones",
-      "url": "https://www.fbi.gov/"
+      "label": "DOJ Inspector General: custody investigation, June 2023",
+      "url": "https://oig.justice.gov/sites/default/files/2023-06/6-27-2023_0.pdf"
     },
     {
-      "label": "Tribunal federal del Distrito Sur de Nueva York: registros judiciales",
-      "url": "https://www.nysd.uscourts.gov/"
-    },
-    {
-      "label": "Departamento de Justicia de las Islas Vírgenes de Estados Unidos: acciones civiles relacionadas con Epstein",
-      "url": "https://usvidoj.com/"
-    },
-    {
-      "label": "Reuters: cobertura de Epstein, Maxwell y los litigios de las Islas Vírgenes de Estados Unidos",
-      "url": "https://www.reuters.com/"
-    },
-    {
-      "label": "Associated Press: información sobre el caso Epstein",
-      "url": "https://apnews.com/"
-    },
-    {
-      "label": "Miami Herald: investigación Perversion of Justice y cobertura de Epstein",
-      "url": "https://www.miamiherald.com/"
-    },
-    {
-      "label": "Documentos judiciales y registros públicos de Nueva York sobre litigios civiles relacionados con Epstein",
-      "url": "https://www.nysd.uscourts.gov/"
+      "label": "US Virgin Islands: 2023 financial statements, Epstein and bank settlement notes",
+      "url": "https://dof.vi.gov/sites/default/files/docs/GVI%20Financial%20Statements%202023.pdf"
     }
   ],
   "faq": [

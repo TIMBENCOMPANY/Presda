@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-08",
+  "families": [
+    {
+      "slug": "jon-snow-backs-morocco",
+      "originalDate": "2026-06-24",
+      "description": "Reports place Kit Harington at Morocco versus Brazil in a Morocco shirt. What the appearance establishes, and why it does not prove an official endorsement.",
+      "sourceUrls": [
+        "https://en.royanews.tv/news/70828/Kit-Harington-rocks-Morocco-jersey-in-World-Cup-vs.-Brazil",
+        "https://www.khaleejtimes.com/entertainment/kit-harington-wearing-moroccan-shirt",
+        "https://www.hbo.com/game-of-thrones/cast-and-crew",
+        "https://www.fifa.com/fifaplus/en/articles/morocco-history-makers-at-qatar-2022-world-cup"
+      ]
+    },
+    {
+      "slug": "achraf-hakimi-king-of-africa",
+      "originalDate": "2026-06-24",
+      "description": "Hakimi’s club pathway, selected honours and Morocco milestones, with an explanation of why trophies, international achievements and individual awards measure different things.",
+      "sourceUrls": [
+        "https://www.psg.fr/en/players/achraf-hakimi",
+        "https://www.uefa.com/uefachampionsleague/match/2044466--paris-vs-inter/",
+        "https://www.fifa.com/fifaplus/en/articles/morocco-history-makers-at-qatar-2022-world-cup",
+        "https://www.cafonline.com/news/morocco-make-history-with-commanding-bronze-medal-victory-over-egypt/",
+        "https://www.cafonline.com/news/achraf-hakimi-ghizlane-chebbak-lead-morocco-s-golden-night-at-caf-awards-2025/"
+      ]
+    },
+    {
+      "slug": "peter-margaret-dolphin-experiment",
+      "originalDate": "2026-09-10",
+      "description": "A neutral history of the Dolphin House communication study, what vocal imitation can show, and the scientific and animal-welfare limits of the experiment.",
+      "sourceUrls": [
+        "https://www.theguardian.com/environment/2014/jun/08/the-dolphin-who-loved-me",
+        "https://archive.org/details/mandolphin0000john",
+        "https://royalsocietypublishing.org/doi/10.1098/rspb.2013.0053",
+        "https://www.pnas.org/doi/10.1073/pnas.1109918109",
+        "https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin"
+      ]
+    }
+  ],
+  "method": "Sourced editorial synthesis; no new interview, field attendance, private data, human review or licence purchase is claimed.",
+  "legalNamePublished": false,
+  "adsEnabled": false
+}

@@ -22,11 +22,11 @@ export function getAuthorProfiles(): AuthorProfile[] {
   return names.map((name) => ({
     name,
     slug: toAuthorSlug(name),
-    role: name === "PRESDA Editorial" ? "Editorial Team" : "Contributor Desk",
+    role: name === "PRESDA Editorial" ? "Shared editorial byline" : "Shared sports byline",
     bio:
       name === "PRESDA Editorial"
-        ? "PRESDA Editorial is the independent newsroom team behind PRESDA coverage across world affairs, sport, business, technology, culture, travel, lifestyle, and science."
-        : `${name} contributes focused reporting and analysis for PRESDA readers.`
+        ? "PRESDA Editorial is the publication’s shared byline for sourced reporting summaries, explainers and editorial analysis. PRESDA is independently owned and operated. Its Publisher & Editor-in-Chief is responsible for editorial decisions. Sources and update dates appear on articles; sourcing questions and corrections can be sent to contact@presda.com."
+        : "PRESDA Sport is a shared publication byline for sports coverage, not an individual contributor. Editorial responsibility rests with PRESDA’s Publisher & Editor-in-Chief. Sources and publication dates appear on articles. Readers can send sourcing questions and corrections to contact@presda.com."
   }));
 }
 

@@ -1,0 +1,44 @@
+[
+  {
+    "key": "kit",
+    "slug": "jon-snow-backs-morocco",
+    "image": "/images/editorial/jon-snow-morocco.jpg",
+    "width": 1366,
+    "height": 1988,
+    "retiredSha256": "5543b68bec3c55250149bebc6d238999d01d299fd0ece708a0135dd513401a33",
+    "sha256": "1bc93e90fe7baf20800f706fb7a5c36e2f1ae9157e81560a56528d8a5676b779",
+    "bytes": 85623,
+    "creator": "PRESDA",
+    "method": "Original geometric SVG authored for this publication; no photograph, tracing, external image, font or trademark artwork used as input."
+  },
+  {
+    "key": "hakimi",
+    "slug": "achraf-hakimi-king-of-africa",
+    "image": "/images/editorial/achraf-hakimi-trophies.jpg",
+    "width": 1080,
+    "height": 1350,
+    "retiredSha256": "82c188d843d0e3ab9d381955186196a082e92f7bf1792c2e4c45db4d8bdf6964",
+    "sha256": "577f93cab797337f7e2724f91c2fde03083d31463974020be3e7cb45c06c9696",
+    "bytes": 53658,
+    "creator": "PRESDA",
+    "method": "Original geometric SVG authored for this publication; no photograph, tracing, external image, font or trademark artwork used as input."
+  },
+  {
+    "image": "/images/articles/saad-lamjarred-french-court-cases.jpg",
+    "width": 1536,
+    "height": 1024,
+    "retiredSha256": "95ca18f745fa010b8f0f90376c2f463382dfda77dc5fa88ececae98ba7cd42f7",
+    "sha256": "2417b303fe39e2cc33dcaaae36b7e8aa7ad7b1d34826c781517049b9ed22c363",
+    "creator": "PRESDA",
+    "method": "Original geometric SVG courthouse and scales; no external image input and no depiction of a person or actual hearing."
+  },
+  {
+    "image": "/images/articles/thumbnails/saad-lamjarred-french-court-cases.webp",
+    "width": 520,
+    "height": 347,
+    "retiredSha256": "f6ddc0c7d3854986501447dceedcdfcfd2bdb248bd024f5c11c0379e5798c2d0",
+    "sha256": "b463234abc09d2a7ffe2c6e9280ea49db43e877c4a94bdb2934b4b3e499e4c82",
+    "creator": "PRESDA",
+    "method": "Original geometric SVG courthouse and scales; no external image input and no depiction of a person or actual hearing."
+  }
+]

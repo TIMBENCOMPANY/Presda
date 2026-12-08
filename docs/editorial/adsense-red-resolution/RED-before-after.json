@@ -1,0 +1,130 @@
+[
+  {
+    "url": "https://presda.com/articles/jon-snow-backs-morocco/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Sourced rewrite with original context; unsupported or repetitive framing removed; unverified photo replaced with original documented PRESDA graphic.",
+    "monetization": "OFF",
+    "originalDate": "2026-06-24"
+  },
+  {
+    "url": "https://presda.com/articles/achraf-hakimi-king-of-africa/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Sourced rewrite with original context; unsupported or repetitive framing removed; unverified photo replaced with original documented PRESDA graphic.",
+    "monetization": "OFF",
+    "originalDate": "2026-06-24"
+  },
+  {
+    "url": "https://presda.com/articles/peter-margaret-dolphin-experiment/",
+    "before": "RED",
+    "after": "AMBER",
+    "action": "Neutral non-graphic scientific history, sensational and explicit material removed; all four editions subject to explicit future monetization hold.",
+    "monetization": "OFF",
+    "originalDate": "2026-09-10"
+  },
+  {
+    "url": "https://presda.com/category/culture/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Localized substantial reading guide with nine existing published articles; original article categories and dates unchanged.",
+    "monetization": "OFF",
+    "originalDate": null
+  },
+  {
+    "url": "https://presda.com/fr/articles/jon-snow-backs-morocco/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Sourced rewrite with original context; unsupported or repetitive framing removed; unverified photo replaced with original documented PRESDA graphic.",
+    "monetization": "OFF",
+    "originalDate": "2026-06-24"
+  },
+  {
+    "url": "https://presda.com/fr/articles/achraf-hakimi-king-of-africa/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Sourced rewrite with original context; unsupported or repetitive framing removed; unverified photo replaced with original documented PRESDA graphic.",
+    "monetization": "OFF",
+    "originalDate": "2026-06-24"
+  },
+  {
+    "url": "https://presda.com/fr/articles/peter-margaret-dolphin-experiment/",
+    "before": "RED",
+    "after": "AMBER",
+    "action": "Neutral non-graphic scientific history, sensational and explicit material removed; all four editions subject to explicit future monetization hold.",
+    "monetization": "OFF",
+    "originalDate": "2026-09-10"
+  },
+  {
+    "url": "https://presda.com/fr/category/culture/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Localized substantial reading guide with nine existing published articles; original article categories and dates unchanged.",
+    "monetization": "OFF",
+    "originalDate": null
+  },
+  {
+    "url": "https://presda.com/ar/articles/jon-snow-backs-morocco/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Sourced rewrite with original context; unsupported or repetitive framing removed; unverified photo replaced with original documented PRESDA graphic.",
+    "monetization": "OFF",
+    "originalDate": "2026-06-24"
+  },
+  {
+    "url": "https://presda.com/ar/articles/achraf-hakimi-king-of-africa/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Sourced rewrite with original context; unsupported or repetitive framing removed; unverified photo replaced with original documented PRESDA graphic.",
+    "monetization": "OFF",
+    "originalDate": "2026-06-24"
+  },
+  {
+    "url": "https://presda.com/ar/articles/peter-margaret-dolphin-experiment/",
+    "before": "RED",
+    "after": "AMBER",
+    "action": "Neutral non-graphic scientific history, sensational and explicit material removed; all four editions subject to explicit future monetization hold.",
+    "monetization": "OFF",
+    "originalDate": "2026-09-10"
+  },
+  {
+    "url": "https://presda.com/ar/category/culture/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Localized substantial reading guide with nine existing published articles; original article categories and dates unchanged.",
+    "monetization": "OFF",
+    "originalDate": null
+  },
+  {
+    "url": "https://presda.com/es/articles/jon-snow-backs-morocco/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Sourced rewrite with original context; unsupported or repetitive framing removed; unverified photo replaced with original documented PRESDA graphic.",
+    "monetization": "OFF",
+    "originalDate": "2026-06-24"
+  },
+  {
+    "url": "https://presda.com/es/articles/achraf-hakimi-king-of-africa/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Sourced rewrite with original context; unsupported or repetitive framing removed; unverified photo replaced with original documented PRESDA graphic.",
+    "monetization": "OFF",
+    "originalDate": "2026-06-24"
+  },
+  {
+    "url": "https://presda.com/es/articles/peter-margaret-dolphin-experiment/",
+    "before": "RED",
+    "after": "AMBER",
+    "action": "Neutral non-graphic scientific history, sensational and explicit material removed; all four editions subject to explicit future monetization hold.",
+    "monetization": "OFF",
+    "originalDate": "2026-09-10"
+  },
+  {
+    "url": "https://presda.com/es/category/culture/",
+    "before": "RED",
+    "after": "GREEN",
+    "action": "Localized substantial reading guide with nine existing published articles; original article categories and dates unchanged.",
+    "monetization": "OFF",
+    "originalDate": null
+  }
+]

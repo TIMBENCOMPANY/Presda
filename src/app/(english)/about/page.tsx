@@ -78,6 +78,9 @@ export default function AboutPage() {
             <p className="mt-5 max-w-xl text-sm leading-6 text-[color:var(--home-muted)] sm:mt-6 sm:text-base sm:leading-7 lg:text-lg">
               PRESDA is a modern independent digital news and media platform built for global readers, sharp context, and a premium visual reading experience.
             </p>
+            <p className="mt-3 max-w-xl text-sm leading-6 text-[color:var(--home-muted)] sm:text-base sm:leading-7">
+              PRESDA is independently owned and operated. Editorial responsibility rests with the Publisher &amp; Editor-in-Chief. Readers can send questions about sources, editorial decisions or corrections to contact@presda.com.
+            </p>
             <div className="mt-6 flex flex-wrap gap-3 sm:mt-8">
               <Link href="/articles/" className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#FF1A1A] px-4 py-3 font-display text-[11px] font-extrabold uppercase tracking-wide text-white shadow-[0_18px_42px_rgba(196,0,25,0.24)] transition hover:brightness-110 sm:w-auto sm:px-5 sm:text-xs">
                 Read PRESDA

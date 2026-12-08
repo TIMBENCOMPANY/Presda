@@ -26,14 +26,14 @@ export default function EditorialPolicyPage() {
         {
           title: "Sourcing",
           body: [
-            "Our editorial team relies on official records, direct statements, credible news organizations, expert context, public data, and clearly attributed sources.",
+            "PRESDA relies on official records, direct statements, credible news organizations, expert context, public data, and clearly attributed sources.",
             "Anonymous or sensitive sourcing is handled with care and should be used only when it adds meaningful public value."
           ]
         },
         {
           title: "Fact-Checking",
           body: [
-            "Editors review claims, dates, names, numbers, quotes, context, and source reliability before publication.",
+            "Editorial review covers claims, dates, names, numbers, quotes, context, and source reliability before publication.",
             "Opinion, analysis, speculation, and reported fact should be clearly separated so readers understand what is known and what is interpretation."
           ]
         },
@@ -47,6 +47,7 @@ export default function EditorialPolicyPage() {
         {
           title: "Accountability",
           body: [
+            "PRESDA is independently owned and operated. The Publisher & Editor-in-Chief is responsible for editorial decisions. PRESDA Editorial and PRESDA Sport are shared publication bylines, not claims that a named individual or subject specialist authored every article.",
             "Readers can report potential errors by contacting contact@presda.com.",
             "Meaningful corrections are reviewed and handled according to the PRESDA corrections policy."
           ],
