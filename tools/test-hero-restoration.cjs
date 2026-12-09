@@ -1,0 +1,12 @@
+const fs=require('node:fs'),crypto=require('node:crypto'),assert=require('node:assert/strict'),sharp=require('sharp');
+require('./register-typescript.cjs');
+const {getPublishedArticles}=require('../src/data/articles.ts'),{publishedTranslations}=require('../src/lib/i18n/registry.ts');
+const {getImageCreator}=require('../src/lib/imageCreators.ts'),{getImageRights}=require('../src/lib/imageRights.ts');
+const {getArticleCardImage}=require('../src/lib/articleImages.ts');
+const {isEditorialMonetizationHeld,reviewedManualPlacements}=require('../src/lib/adPlacementPolicy.ts');
+const account=require('../config/adsense-account.json'),manifest=require('../docs/editorial/hero-restoration-dec09/manifest.json');
+(async()=>{const articles=getPublishedArticles();for(const a of articles){assert(a.coverImage&&fs.existsSync('public'+a.coverImage),a.slug+' hero exists');assert(fs.existsSync('public'+getArticleCardImage(a)),a.slug+' thumbnail exists');}
+for(const row of manifest){const bytes=fs.readFileSync('public'+row.image),meta=await sharp(bytes).metadata();assert.equal(crypto.createHash('sha256').update(bytes).digest('hex'),row.sha256);assert.notEqual(row.sha256,row.previousSha256);assert.deepEqual(getImageCreator(row.image),{'@type':'Organization',name:'PRESDA'});assert.deepEqual(getImageRights(row.image),{creditText:'PRESDA editorial graphic'});assert(!meta.exif&&!meta.iptc&&!meta.xmp);const svg=fs.readFileSync('docs/editorial/hero-restoration-dec09/'+row.sourceSvg,'utf8');assert(!/<image|<text|(?:href|xlink:href)=/.test(svg));if(row.w){assert.equal(meta.width,row.w);assert.equal(meta.height,row.h);assert.equal(meta.width,row.previousDimensions.width);assert.equal(meta.height,row.previousDimensions.height);}const a=articles.find(a=>a.slug===row.slug);assert(a);for(const locale of ['fr','ar','es']){const t=publishedTranslations.find(t=>t.path===`/${locale}/articles/${row.slug}/`);assert(t);assert.equal(t.image.src,a.coverImage,'All editions use the same current artwork');}}
+for(const locale of ['en','fr','ar','es'])assert(isEditorialMonetizationHeld('/'+(locale==='en'?'':locale+'/')+'articles/peter-margaret-dolphin-experiment/'));
+assert.equal(account.servingEnabled,false);assert.equal(Object.keys(reviewedManualPlacements).length,0);console.log(`PASS: ${articles.length} heroes/thumbnails exist; 4 revised original compositions and thumbnail, hashes/rights/dimensions, four editions, Dolphin hold, ads OFF`);
+})().catch(e=>{console.error(e);process.exitCode=1});

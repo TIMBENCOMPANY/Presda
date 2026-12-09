@@ -93,10 +93,11 @@
     "width": 1024,
     "height": 1536,
     "retiredSha256": "faed9d99d83ce13717094fe5199068ff76ae9985b2a0a9a68ef70a859c3f5761",
-    "sha256": "5aa1886e383973f0de4b7916a843fc3bf5cee7b4ca2732f53677fbd8ab7e4672",
+    "sha256": "7b6d7dce42157e6e05b752b611eaa538984bf77aa18bd097b1fe124b89c7828b",
     "creator": "PRESDA",
-    "sourceSvg": "companies-original.svg",
-    "method": "Original geometric SVG authored for PRESDA in this cleanup. No third-party images, tracing, reference image, external font, portrait or logo used. Shapes are conceptual and are not factual measurements."
+    "sourceSvg": "../hero-restoration-dec09/companies-original.svg",
+    "method": "Original geometric SVG authored for PRESDA in this cleanup. No third-party images, tracing, reference image, external font, portrait or logo used. Shapes are conceptual and are not factual measurements.",
+    "currentRevision": "docs/editorial/hero-restoration-dec09/manifest.json"
   },
   {
     "slug": "worlds-most-valuable-companies-in-2026",
@@ -104,9 +105,10 @@
     "width": 520,
     "height": 780,
     "retiredSha256": "e76c9ffdbfdde18b6b70926b1be50b21e9d3612ea48e7850455ad6fd5da140d3",
-    "sha256": "da639f2ddde89b5a8724547e5c789859b63ae9468c4473a8302ee37ddf74dc8c",
+    "sha256": "af4cb8b7be8277a5574b39abe3003d0c912a54de3eb154c3d3bef993737e3365",
     "creator": "PRESDA",
-    "sourceSvg": "companies-original.svg",
-    "method": "Original geometric SVG authored for PRESDA in this cleanup. No third-party images, tracing, reference image, external font, portrait or logo used. Shapes are conceptual and are not factual measurements."
+    "sourceSvg": "../hero-restoration-dec09/companies-original.svg",
+    "method": "Original geometric SVG authored for PRESDA in this cleanup. No third-party images, tracing, reference image, external font, portrait or logo used. Shapes are conceptual and are not factual measurements.",
+    "currentRevision": "docs/editorial/hero-restoration-dec09/manifest.json"
   }
 ]

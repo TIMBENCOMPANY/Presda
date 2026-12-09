@@ -18,10 +18,12 @@
     "width": 1080,
     "height": 1350,
     "retiredSha256": "82c188d843d0e3ab9d381955186196a082e92f7bf1792c2e4c45db4d8bdf6964",
-    "sha256": "577f93cab797337f7e2724f91c2fde03083d31463974020be3e7cb45c06c9696",
-    "bytes": 53658,
+    "sha256": "6052ebcf9f00b64a7f0b345340b07d0ea095c6aab697cfa2a415ce403e593659",
+    "bytes": 60243,
     "creator": "PRESDA",
-    "method": "Original geometric SVG authored for this publication; no photograph, tracing, external image, font or trademark artwork used as input."
+    "method": "Original geometric SVG authored for this publication; no photograph, tracing, external image, font or trademark artwork used as input.",
+    "currentRevision": "docs/editorial/hero-restoration-dec09/manifest.json",
+    "sourceSvg": "../hero-restoration-dec09/hakimi-original.svg"
   },
   {
     "image": "/images/articles/saad-lamjarred-french-court-cases.jpg",

@@ -1,0 +1,561 @@
+{
+  "total": 742,
+  "missing": [],
+  "rows": [
+    {
+      "slug": "palmeiras-2026-copa-libertadores-fourth-title",
+      "title": "PALMEIRAS WINS THE 2026 COPA LIBERTADORES TO CLAIM ITS FOURTH TITLE",
+      "image": "/articles/palmeiras-libertadores-trophy-archive.webp",
+      "thumbnail": "/articles/palmeiras-libertadores-trophy-archive.webp",
+      "alt": "Original PRESDA geometric football and trophy graphic on a dark green background",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/palmeiras-2026-copa-libertadores-fourth-title/",
+          "image": "/articles/palmeiras-libertadores-trophy-archive.webp",
+          "alt": "Original PRESDA geometric football and trophy graphic on a dark green background"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/palmeiras-2026-copa-libertadores-fourth-title/",
+          "image": "/articles/palmeiras-libertadores-trophy-archive.webp",
+          "alt": "Graphisme original de PRESDA représentant un ballon et une coupe géométriques sur fond vert sombre"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/palmeiras-2026-copa-libertadores-fourth-title/",
+          "image": "/articles/palmeiras-libertadores-trophy-archive.webp",
+          "alt": "رسم هندسي أصلي من PRESDA لكرة وكأس على خلفية خضراء داكنة"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/palmeiras-2026-copa-libertadores-fourth-title/",
+          "image": "/articles/palmeiras-libertadores-trophy-archive.webp",
+          "alt": "Gráfico geométrico original de PRESDA de un balón y una copa sobre fondo verde oscuro"
+        }
+      ],
+      "action": "Recomposed original PRESDA graphic",
+      "previousReference": "/articles/palmeiras-libertadores-trophy-archive.webp",
+      "currentReference": "/articles/palmeiras-libertadores-trophy-archive.webp",
+      "reason": "Strengthen sparse subject/visual coverage within existing geometry"
+    },
+    {
+      "slug": "sex-education-beyond-the-taboo",
+      "title": "SEX EDUCATION: BEYOND THE TABOO",
+      "image": "/articles/sex-education-hero.png",
+      "thumbnail": "/articles/sex-education-hero.png",
+      "alt": "Original PRESDA graphic of an open book, dialogue and a heart for health education; no people, explicit material or anatomical reference diagram is depicted",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/sex-education-beyond-the-taboo/",
+          "image": "/articles/sex-education-hero.png",
+          "alt": "Original PRESDA graphic of an open book, dialogue and a heart for health education; no people, explicit material or anatomical reference diagram is depicted"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/sex-education-beyond-the-taboo/",
+          "image": "/articles/sex-education-hero.png",
+          "alt": "Graphisme original de PRESDA associant livre ouvert, dialogue et cœur pour l’éducation à la santé ; ni personnes, ni contenu explicite, ni schéma anatomique de référence"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/sex-education-beyond-the-taboo/",
+          "image": "/articles/sex-education-hero.png",
+          "alt": "رسم أصلي من PRESDA لكتاب مفتوح وحوار وقلب للتثقيف الصحي، من دون أشخاص أو مادة صريحة أو مخطط تشريحي مرجعي"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/sex-education-beyond-the-taboo/",
+          "image": "/articles/sex-education-hero.png",
+          "alt": "Gráfico original de PRESDA de un libro abierto, diálogo y un corazón para educación sanitaria; no muestra personas, material explícito ni un diagrama anatómico de referencia"
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/articles/sex-education-hero.png",
+      "currentReference": "/articles/sex-education-hero.png",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    },
+    {
+      "slug": "epstein-island-little-st-james-investigation",
+      "title": "EPSTEIN ISLAND: WHAT REALLY HAPPENED ON LITTLE ST. JAMES?",
+      "image": "/articles/epstein-island-little-st-james-investigation.png",
+      "thumbnail": "/articles/epstein-island-little-st-james-investigation.png",
+      "alt": "Original PRESDA graphic of documents and an imagined island outline; not a photograph or geographical map of Little St. James",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/epstein-island-little-st-james-investigation/",
+          "image": "/articles/epstein-island-little-st-james-investigation.png",
+          "alt": "Original PRESDA graphic of documents and an imagined island outline; not a photograph or geographical map of Little St. James"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/epstein-island-little-st-james-investigation/",
+          "image": "/articles/epstein-island-little-st-james-investigation.png",
+          "alt": "Graphisme original de PRESDA associant des documents à une île imaginaire ; ni photographie ni carte géographique de Little St. James"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/epstein-island-little-st-james-investigation/",
+          "image": "/articles/epstein-island-little-st-james-investigation.png",
+          "alt": "رسم أصلي من PRESDA لوثائق وحدود جزيرة متخيلة، وليس صورة أو خريطة جغرافية لجزيرة ليتل سانت جيمس"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/epstein-island-little-st-james-investigation/",
+          "image": "/articles/epstein-island-little-st-james-investigation.png",
+          "alt": "Gráfico original de PRESDA de documentos y una isla imaginaria; no es una fotografía ni un mapa geográfico de Little St. James"
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/articles/epstein-island-little-st-james-investigation.png",
+      "currentReference": "/articles/epstein-island-little-st-james-investigation.png",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    },
+    {
+      "slug": "mafia-history-organized-crime-empire",
+      "title": "MAFIA: HOW CRIME BECAME AN ORGANIZED EMPIRE",
+      "image": "/articles/mafia-history-organized-crime-empire.png",
+      "thumbnail": "/articles/mafia-history-organized-crime-empire.png",
+      "alt": "Original PRESDA abstract network-and-document graphic; it does not depict real people, a crime scene or a documented criminal network",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/mafia-history-organized-crime-empire/",
+          "image": "/articles/mafia-history-organized-crime-empire.png",
+          "alt": "Original PRESDA abstract network-and-document graphic; it does not depict real people, a crime scene or a documented criminal network"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/mafia-history-organized-crime-empire/",
+          "image": "/articles/mafia-history-organized-crime-empire.png",
+          "alt": "Graphisme abstrait original de PRESDA associant réseau et document ; il ne représente ni personnes réelles, ni scène de crime, ni réseau criminel identifié"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/mafia-history-organized-crime-empire/",
+          "image": "/articles/mafia-history-organized-crime-empire.png",
+          "alt": "رسم أصلي تجريدي من PRESDA لشبكة ووثيقة، ولا يصور أشخاصا حقيقيين أو مسرح جريمة أو شبكة إجرامية موثقة"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/mafia-history-organized-crime-empire/",
+          "image": "/articles/mafia-history-organized-crime-empire.png",
+          "alt": "Gráfico abstracto original de PRESDA de una red y un documento; no representa personas reales, una escena delictiva ni una red criminal documentada"
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/articles/mafia-history-organized-crime-empire.png",
+      "currentReference": "/articles/mafia-history-organized-crime-empire.png",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    },
+    {
+      "slug": "sarco-capsule-assisted-dying-switzerland",
+      "title": "SARCO: THE CAPSULE THAT CHANGED THE DEBATE OVER ASSISTED DYING IN SWITZERLAND",
+      "image": "/articles/sarco-capsule-assisted-dying-switzerland.png",
+      "thumbnail": "/articles/sarco-capsule-assisted-dying-switzerland.png",
+      "alt": "Original PRESDA illustration of balanced scales and a document for legal and ethical reporting; no person, capsule or operating procedure is depicted",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/sarco-capsule-assisted-dying-switzerland/",
+          "image": "/articles/sarco-capsule-assisted-dying-switzerland.png",
+          "alt": "Original PRESDA illustration of balanced scales and a document for legal and ethical reporting; no person, capsule or operating procedure is depicted"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/sarco-capsule-assisted-dying-switzerland/",
+          "image": "/articles/sarco-capsule-assisted-dying-switzerland.png",
+          "alt": "Illustration originale de PRESDA associant balance et document pour une analyse juridique et éthique ; aucune personne, capsule ou procédure n’est représentée"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/sarco-capsule-assisted-dying-switzerland/",
+          "image": "/articles/sarco-capsule-assisted-dying-switzerland.png",
+          "alt": "رسم أصلي من PRESDA لميزان ووثيقة في سياق تغطية قانونية وأخلاقية، ولا يصور شخصا أو كبسولة أو خطوات تشغيل"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/sarco-capsule-assisted-dying-switzerland/",
+          "image": "/articles/sarco-capsule-assisted-dying-switzerland.png",
+          "alt": "Ilustración original de PRESDA de una balanza y un documento para información jurídica y ética; no representa personas, cápsulas ni procedimientos"
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/articles/sarco-capsule-assisted-dying-switzerland.png",
+      "currentReference": "/articles/sarco-capsule-assisted-dying-switzerland.png",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    },
+    {
+      "slug": "peter-margaret-dolphin-experiment",
+      "title": "Peter and Margaret: Dolphin House and the Limits of Speech Research",
+      "image": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+      "thumbnail": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+      "alt": "Original PRESDA graphic of sound waves and a listening circle for dolphin communication research",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/peter-margaret-dolphin-experiment/",
+          "image": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+          "alt": "Original PRESDA graphic of sound waves and a listening circle for dolphin communication research"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/peter-margaret-dolphin-experiment/",
+          "image": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+          "alt": "Graphisme original de PRESDA avec des ondes sonores et un cercle d’écoute pour la recherche sur la communication des dauphins"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/peter-margaret-dolphin-experiment/",
+          "image": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+          "alt": "رسم أصلي من PRESDA لموجات صوتية ودائرة استماع لأبحاث تواصل الدلافين"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/peter-margaret-dolphin-experiment/",
+          "image": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+          "alt": "Gráfico original de PRESDA con ondas sonoras y un círculo de escucha para la investigación de la comunicación de los delfines"
+        }
+      ],
+      "action": "Recomposed original PRESDA graphic",
+      "previousReference": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+      "currentReference": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+      "reason": "Strengthen sparse subject/visual coverage within existing geometry"
+    },
+    {
+      "slug": "saad-lamjarred-french-court-cases",
+      "title": "Saad Lamjarred and the French Courts: The Cases Explained",
+      "image": "/images/articles/saad-lamjarred-french-court-cases.jpg",
+      "thumbnail": "/images/articles/thumbnails/saad-lamjarred-french-court-cases.webp",
+      "alt": "Original PRESDA illustration of a courthouse and scales; not a photograph of Saad Lamjarred or an actual hearing",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/saad-lamjarred-french-court-cases/",
+          "image": "/images/articles/saad-lamjarred-french-court-cases.jpg",
+          "alt": "Original PRESDA illustration of a courthouse and scales; not a photograph of Saad Lamjarred or an actual hearing"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/saad-lamjarred-french-court-cases/",
+          "image": "/images/articles/saad-lamjarred-french-court-cases.jpg",
+          "alt": "Illustration originale de PRESDA représentant un tribunal et une balance ; pas une photographie de Saad Lamjarred ou d’une audience réelle"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/saad-lamjarred-french-court-cases/",
+          "image": "/images/articles/saad-lamjarred-french-court-cases.jpg",
+          "alt": "رسم أصلي من PRESDA لمحكمة وميزان، وليس صورة لسعد لمجرد أو لجلسة فعلية"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/saad-lamjarred-french-court-cases/",
+          "image": "/images/articles/saad-lamjarred-french-court-cases.jpg",
+          "alt": "Ilustración original de PRESDA de un tribunal y una balanza; no es una fotografía de Saad Lamjarred ni de una audiencia real"
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/images/articles/saad-lamjarred-french-court-cases.jpg",
+      "currentReference": "/images/articles/saad-lamjarred-french-court-cases.jpg",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    },
+    {
+      "slug": "top-10-hidden-gems-to-visit-in-2026",
+      "title": "Hidden Gems To Visit In 2026: 10 Unique Travel Destinations",
+      "image": "/images/articles/travel-hidden-gems-2026.webp",
+      "thumbnail": "/images/articles/thumbnails/travel-hidden-gems-2026.webp",
+      "alt": "Original PRESDA travel illustration of imagined mountains and a route; not a photograph or measured map of any destination",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/top-10-hidden-gems-to-visit-in-2026/",
+          "image": "/images/articles/travel-hidden-gems-2026.webp",
+          "alt": "Original PRESDA travel illustration of imagined mountains and a route; not a photograph or measured map of any destination"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/top-10-hidden-gems-to-visit-in-2026/",
+          "image": "/images/articles/travel-hidden-gems-2026.webp",
+          "alt": "Illustration de voyage originale de PRESDA représentant montagnes imaginaires et itinéraire ; ni photographie ni carte mesurée d’une destination"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/top-10-hidden-gems-to-visit-in-2026/",
+          "image": "/images/articles/travel-hidden-gems-2026.webp",
+          "alt": "رسم سفر أصلي من PRESDA لجبال متخيلة ومسار، وليس صورة أو خريطة مقاسة لأي وجهة"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/top-10-hidden-gems-to-visit-in-2026/",
+          "image": "/images/articles/travel-hidden-gems-2026.webp",
+          "alt": "Ilustración de viaje original de PRESDA con montañas imaginarias y una ruta; no es una fotografía ni un mapa medido de un destino"
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/images/articles/travel-hidden-gems-2026.webp",
+      "currentReference": "/images/articles/travel-hidden-gems-2026.webp",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    },
+    {
+      "slug": "worlds-most-valuable-companies-in-2026",
+      "title": "Most Valuable Companies In The World 2026: Market Cap Ranking",
+      "image": "/images/articles/valuable-companies-2026.webp",
+      "thumbnail": "/images/articles/thumbnails/valuable-companies-2026.webp",
+      "alt": "Original PRESDA abstract company-and-market graphic; its shapes are not measured market-cap bars or a company ranking",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/worlds-most-valuable-companies-in-2026/",
+          "image": "/images/articles/valuable-companies-2026.webp",
+          "alt": "Original PRESDA abstract company-and-market graphic; its shapes are not measured market-cap bars or a company ranking"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/worlds-most-valuable-companies-in-2026/",
+          "image": "/images/articles/valuable-companies-2026.webp",
+          "alt": "Graphisme abstrait original de PRESDA sur les entreprises et les marchés ; ses formes ne sont ni des barres chiffrées de capitalisation ni un classement"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/worlds-most-valuable-companies-in-2026/",
+          "image": "/images/articles/valuable-companies-2026.webp",
+          "alt": "رسم أصلي تجريدي من PRESDA للشركات والأسواق، ولا تمثل أشكاله أعمدة لقيم سوقية مقاسة أو ترتيبا للشركات"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/worlds-most-valuable-companies-in-2026/",
+          "image": "/images/articles/valuable-companies-2026.webp",
+          "alt": "Gráfico abstracto original de PRESDA de empresas y mercados; sus formas no representan valores bursátiles medidos ni una clasificación"
+        }
+      ],
+      "action": "Recomposed original PRESDA graphic",
+      "previousReference": "/images/articles/valuable-companies-2026.webp",
+      "currentReference": "/images/articles/valuable-companies-2026.webp",
+      "reason": "Strengthen sparse subject/visual coverage within existing geometry"
+    },
+    {
+      "slug": "jon-snow-backs-morocco",
+      "title": "Kit Harington in a Morocco Shirt: What the World Cup Images Show",
+      "image": "/images/editorial/jon-snow-morocco.jpg",
+      "thumbnail": "/images/editorial/jon-snow-morocco.jpg",
+      "alt": "Original PRESDA graphic combining a generic red football shirt and a film frame; not a photograph of Kit Harington",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/jon-snow-backs-morocco/",
+          "image": "/images/editorial/jon-snow-morocco.jpg",
+          "alt": "Original PRESDA graphic combining a generic red football shirt and a film frame; not a photograph of Kit Harington"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/jon-snow-backs-morocco/",
+          "image": "/images/editorial/jon-snow-morocco.jpg",
+          "alt": "Graphisme original de PRESDA associant un maillot rouge générique et un cadre de cinéma ; pas une photographie de Kit Harington"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/jon-snow-backs-morocco/",
+          "image": "/images/editorial/jon-snow-morocco.jpg",
+          "alt": "رسم أصلي من PRESDA لقميص كرة قدم أحمر عام وإطار سينمائي، وليس صورة لكيت هارينغتون"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/jon-snow-backs-morocco/",
+          "image": "/images/editorial/jon-snow-morocco.jpg",
+          "alt": "Gráfico original de PRESDA con una camiseta roja genérica y un marco de cine; no es una fotografía de Kit Harington"
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/images/editorial/jon-snow-morocco.jpg",
+      "currentReference": "/images/editorial/jon-snow-morocco.jpg",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    },
+    {
+      "slug": "achraf-hakimi-king-of-africa",
+      "title": "Achraf Hakimi: Club Career, Morocco and the Modern Full-back",
+      "image": "/images/editorial/achraf-hakimi-trophies.jpg",
+      "thumbnail": "/images/editorial/achraf-hakimi-trophies.jpg",
+      "alt": "Original PRESDA pitch-and-running-route graphic; not a photograph of Achraf Hakimi or measured player-tracking data",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/achraf-hakimi-king-of-africa/",
+          "image": "/images/editorial/achraf-hakimi-trophies.jpg",
+          "alt": "Original PRESDA pitch-and-running-route graphic; not a photograph of Achraf Hakimi or measured player-tracking data"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/achraf-hakimi-king-of-africa/",
+          "image": "/images/editorial/achraf-hakimi-trophies.jpg",
+          "alt": "Graphisme original de PRESDA représentant un terrain et une trajectoire ; pas une photographie de Hakimi ni des données de suivi mesurées"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/achraf-hakimi-king-of-africa/",
+          "image": "/images/editorial/achraf-hakimi-trophies.jpg",
+          "alt": "رسم أصلي من PRESDA لملعب ومسار حركة، وليس صورة لحكيمي أو بيانات تتبع مقاسة"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/achraf-hakimi-king-of-africa/",
+          "image": "/images/editorial/achraf-hakimi-trophies.jpg",
+          "alt": "Gráfico original de PRESDA de un campo y una trayectoria; no es una fotografía de Hakimi ni datos de seguimiento medidos"
+        }
+      ],
+      "action": "Recomposed original PRESDA graphic",
+      "previousReference": "/images/editorial/achraf-hakimi-trophies.jpg",
+      "currentReference": "/images/editorial/achraf-hakimi-trophies.jpg",
+      "reason": "Strengthen sparse subject/visual coverage within existing geometry"
+    },
+    {
+      "slug": "bryan-johnson-blueprint-anti-aging-longevity",
+      "title": "Bryan Johnson: The Millionaire Trying to Stop Himself From Aging",
+      "image": "/articles/bryan-johnson-blueprint-lab.png",
+      "thumbnail": "/articles/bryan-johnson-blueprint-lab.png",
+      "alt": "Original PRESDA graphic of a clock and an abstract pulse; no person, treatment or measured health result is depicted",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/bryan-johnson-blueprint-anti-aging-longevity/",
+          "image": "/articles/bryan-johnson-blueprint-lab.png",
+          "alt": "Original PRESDA graphic of a clock and an abstract pulse; no person, treatment or measured health result is depicted"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/bryan-johnson-blueprint-anti-aging-longevity/",
+          "image": "/articles/bryan-johnson-blueprint-lab.png",
+          "alt": "Graphisme original de PRESDA représentant une horloge et un pouls abstrait, sans personne, traitement ni résultat de santé mesuré"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/bryan-johnson-blueprint-anti-aging-longevity/",
+          "image": "/articles/bryan-johnson-blueprint-lab.png",
+          "alt": "رسم أصلي من PRESDA لساعة ونبض تجريدي، ولا يصور شخصا أو علاجا أو نتيجة صحية مقاسة"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/bryan-johnson-blueprint-anti-aging-longevity/",
+          "image": "/articles/bryan-johnson-blueprint-lab.png",
+          "alt": "Gráfico original de PRESDA de un reloj y un pulso abstracto; no representa a una persona, tratamiento ni resultado de salud medido"
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/articles/bryan-johnson-blueprint-lab.png",
+      "currentReference": "/articles/bryan-johnson-blueprint-lab.png",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    },
+    {
+      "slug": "megan-fox-subs-co-owner-tim-stokely",
+      "title": "MEGAN FOX BECOMES SUBS.COM CO-OWNER, PARTNERS WITH ONLYFANS CO-FOUNDER",
+      "image": "/articles/megan-fox-subs-ai-editorial-illustration.png",
+      "thumbnail": "/articles/megan-fox-subs-ai-editorial-illustration.png",
+      "alt": "Original PRESDA subscription-business graphic with linked cards; no person, platform logo or subscriber content is reproduced",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/megan-fox-subs-co-owner-tim-stokely/",
+          "image": "/articles/megan-fox-subs-ai-editorial-illustration.png",
+          "alt": "Original PRESDA subscription-business graphic with linked cards; no person, platform logo or subscriber content is reproduced"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/megan-fox-subs-co-owner-tim-stokely/",
+          "image": "/articles/megan-fox-subs-ai-editorial-illustration.png",
+          "alt": "Graphisme original de PRESDA sur les abonnements, composé de cartes reliées ; aucune personne, aucun logo de plateforme ni contenu payant n’est reproduit"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/megan-fox-subs-co-owner-tim-stokely/",
+          "image": "/articles/megan-fox-subs-ai-editorial-illustration.png",
+          "alt": "رسم أصلي من PRESDA عن نشاط الاشتراكات ببطاقات مترابطة، من دون تصوير أشخاص أو نسخ شعارات منصات أو محتوى مدفوع"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/megan-fox-subs-co-owner-tim-stokely/",
+          "image": "/articles/megan-fox-subs-ai-editorial-illustration.png",
+          "alt": "Gráfico original de PRESDA sobre suscripciones con tarjetas conectadas; no reproduce personas, logotipos de plataformas ni contenido de suscriptores"
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/articles/megan-fox-subs-ai-editorial-illustration.png",
+      "currentReference": "/articles/megan-fox-subs-ai-editorial-illustration.png",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    },
+    {
+      "slug": "yassine-bounou-africas-safest-hands",
+      "title": "Yassine Bounou: Morocco Goalkeeper, Career And Achievements",
+      "image": "/images/editorial/yassine-bounou.jpg",
+      "thumbnail": "/images/editorial/yassine-bounou.jpg",
+      "alt": "Original PRESDA vector illustration of a football and goal, representing goalkeeping without depicting a player or match.",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/yassine-bounou-africas-safest-hands/",
+          "image": "/images/editorial/yassine-bounou.jpg",
+          "alt": "Original PRESDA vector illustration of a football and goal, representing goalkeeping without depicting a player or match."
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/yassine-bounou-africas-safest-hands/",
+          "image": "/images/editorial/yassine-bounou.jpg",
+          "alt": "Illustration vectorielle originale de PRESDA : un ballon et un but évoquent le rôle de gardien, sans représenter un joueur ou un match."
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/yassine-bounou-africas-safest-hands/",
+          "image": "/images/editorial/yassine-bounou.jpg",
+          "alt": "رسم متجهي أصلي من PRESDA لكرة وشباك مرمى، يرمز إلى حراسة المرمى دون تصوير لاعب أو مباراة."
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/yassine-bounou-africas-safest-hands/",
+          "image": "/images/editorial/yassine-bounou.jpg",
+          "alt": "Ilustración vectorial original de PRESDA de un balón y una portería; representa la labor del guardameta sin mostrar un jugador o un partido."
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/images/editorial/yassine-bounou.jpg",
+      "currentReference": "/images/editorial/yassine-bounou.jpg",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    },
+    {
+      "slug": "kim-kardashian-skims-business-empire",
+      "title": "Kim Kardashian: The Business Empire Behind SKIMS",
+      "image": "/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+      "thumbnail": "/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+      "alt": "AI-assisted editorial depiction of Kim Kardashian beside clothing in a SKIMS-inspired retail setting",
+      "editions": [
+        {
+          "locale": "en",
+          "url": "/articles/kim-kardashian-skims-business-empire/",
+          "image": "/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+          "alt": "AI-assisted editorial depiction of Kim Kardashian beside clothing in a SKIMS-inspired retail setting"
+        },
+        {
+          "locale": "fr",
+          "url": "/fr/articles/kim-kardashian-skims-business-empire/",
+          "image": "/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+          "alt": "Représentation éditoriale assistée par IA de Kim Kardashian dans un décor commercial inspiré de SKIMS"
+        },
+        {
+          "locale": "ar",
+          "url": "/ar/articles/kim-kardashian-skims-business-empire/",
+          "image": "/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+          "alt": "تصوير تحريري بمساعدة الذكاء الاصطناعي لكيم كارداشيان بجوار ملابس في متجر مستوحى من SKIMS"
+        },
+        {
+          "locale": "es",
+          "url": "/es/articles/kim-kardashian-skims-business-empire/",
+          "image": "/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+          "alt": "Representación editorial asistida por IA de Kim Kardashian en un entorno comercial inspirado en SKIMS"
+        }
+      ],
+      "action": "Existing complete replacement retained",
+      "previousReference": "/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+      "currentReference": "/articles/kim-kardashian-skims-supplied-editorial-hero-2026.jpg",
+      "reason": "No missing asset or blank image; avoid unnecessary changes"
+    }
+  ]
+}

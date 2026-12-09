@@ -1,25 +1,25 @@
 [
   {
     "slug": "peter-margaret-dolphin-experiment",
-    "source": "../adsense-content-dec08/peter-original.svg",
+    "source": "../hero-restoration-dec09/dolphin-original.svg",
     "old": "/images/articles/peter-margaret-dolphin-experiment.webp",
     "image": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
     "alts": {
-      "en": "Original PRESDA graphic of sound waves and a listening circle for dolphin communication research",
-      "fr": "Graphisme original de PRESDA avec des ondes sonores et un cercle d’écoute pour la recherche sur la communication des dauphins",
-      "es": "Gráfico original de PRESDA con ondas sonoras y un círculo de escucha para la investigación de la comunicación de los delfines",
-      "ar": "رسم أصلي من PRESDA لموجات صوتية ودائرة استماع لأبحاث تواصل الدلافين"
+      "en": "Original PRESDA illustration of a dolphin silhouette, sound waves and listening circles for communication research",
+      "fr": "Illustration originale de PRESDA : silhouette de dauphin, ondes sonores et cercles d’écoute pour la recherche sur la communication",
+      "es": "Ilustración original de PRESDA de una silueta de delfín, ondas sonoras y círculos de escucha para la investigación de la comunicación",
+      "ar": "رسم أصلي من PRESDA لظل دلفين وموجات صوتية ودوائر استماع لأبحاث التواصل"
     },
     "captions": {
-      "en": "Original PRESDA sound-wave graphic for the Dolphin House communication study. This is not an archival photograph.",
-      "fr": "Graphisme original de PRESDA évoquant les sons étudiés à Dolphin House. Il ne s’agit pas d’une photographie d’archives.",
-      "es": "Gráfico original de PRESDA sobre los sonidos estudiados en Dolphin House. No es una fotografía de archivo.",
-      "ar": "رسم أصلي من PRESDA يستحضر الأصوات التي دُرست في دولفين هاوس. ليس صورة أرشيفية."
+      "en": "Original PRESDA conceptual dolphin and sound-wave graphic for the Dolphin House communication study. This is not an archival photograph or a measured recording.",
+      "fr": "Graphisme conceptuel original de PRESDA représentant un dauphin et des ondes sonores pour l’étude de Dolphin House. Ce n’est ni une photographie d’archives ni un enregistrement mesuré.",
+      "es": "Gráfico conceptual original de PRESDA de un delfín y ondas sonoras para el estudio de Dolphin House. No es una fotografía de archivo ni una grabación medida.",
+      "ar": "رسم تصوري أصلي من PRESDA لدلفين وموجات صوتية لدراسة دولفين هاوس. ليس صورة أرشيفية أو تسجيلا مقاسا."
     },
     "width": 1280,
     "height": 720,
-    "bytes": 47546,
-    "sha256": "c600dae4d66201110a43a9699537dddce1752f68e78a3b5a5e883c6b31b79293",
+    "bytes": 50692,
+    "sha256": "2584fbd3549477a61ed25061d1e17f838121f1df6dca2cc85d260967332e12ba",
     "metadata": {
       "exif": false,
       "xmp": false,
@@ -30,12 +30,13 @@
       720
     ],
     "format": "jpeg",
-    "sourceSha256": "c600dae4d66201110a43a9699537dddce1752f68e78a3b5a5e883c6b31b79293",
+    "sourceSha256": "2584fbd3549477a61ed25061d1e17f838121f1df6dca2cc85d260967332e12ba",
     "retiredSource": {
       "source": "1-1000089034.jpg",
       "sha256": "ebf6cb21c72658e2e1d3c6867ef312e3623aa1913f3dff582e4134bd43bbfcb1",
       "note": "Unverified supplied image replaced 2026-12-08; no permission claimed"
-    }
+    },
+    "currentRevision": "docs/editorial/hero-restoration-dec09/manifest.json"
   },
   {
     "slug": "history-of-gold",

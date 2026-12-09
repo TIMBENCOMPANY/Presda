@@ -22086,7 +22086,7 @@ export const articles: Article[] = [
   "author": "PRESDA Editorial",
   "coverImage": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
   "heroPreserveAspect": true,
-  "coverAlt": "Original PRESDA graphic of sound waves and a listening circle for dolphin communication research",
+  "coverAlt": "Original PRESDA illustration of a dolphin silhouette, sound waves and listening circles for communication research",
   "homepageImagePosition": "50% 48%",
   "content": [
     "In 1965, Margaret Howe Lovatt lived and worked alongside a bottlenose dolphin named Peter at Dolphin House on St. Thomas. The study explored whether sustained interaction and training could encourage dolphin sounds resembling human speech. Its historical importance lies in the research question and the limits of the evidence, not in sensational retellings. [The Guardian, 2014](https://www.theguardian.com/environment/2014/jun/08/the-dolphin-who-loved-me)",

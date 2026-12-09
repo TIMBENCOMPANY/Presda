@@ -1,0 +1,79 @@
+[
+  {
+    "key": "dolphin",
+    "slug": "peter-margaret-dolphin-experiment",
+    "image": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+    "w": 1280,
+    "h": 720,
+    "v": "0 0 1280 720",
+    "previousSha256": "c600dae4d66201110a43a9699537dddce1752f68e78a3b5a5e883c6b31b79293",
+    "sha256": "2584fbd3549477a61ed25061d1e17f838121f1df6dca2cc85d260967332e12ba",
+    "creator": "PRESDA",
+    "sourceSvg": "dolphin-original.svg",
+    "previousDimensions": {
+      "width": 1280,
+      "height": 720
+    },
+    "method": "Original code-authored geometric SVG; no external images, photograph, tracing, font, logo or third-party artwork input. Conceptual illustration, not documentary evidence or measured data."
+  },
+  {
+    "key": "hakimi",
+    "slug": "achraf-hakimi-king-of-africa",
+    "image": "/images/editorial/achraf-hakimi-trophies.jpg",
+    "w": 1080,
+    "h": 1350,
+    "v": "0 0 1000 1250",
+    "previousSha256": "577f93cab797337f7e2724f91c2fde03083d31463974020be3e7cb45c06c9696",
+    "sha256": "6052ebcf9f00b64a7f0b345340b07d0ea095c6aab697cfa2a415ce403e593659",
+    "creator": "PRESDA",
+    "sourceSvg": "hakimi-original.svg",
+    "previousDimensions": {
+      "width": 1080,
+      "height": 1350
+    },
+    "method": "Original code-authored geometric SVG; no external images, photograph, tracing, font, logo or third-party artwork input. Conceptual illustration, not documentary evidence or measured data."
+  },
+  {
+    "key": "palmeiras",
+    "slug": "palmeiras-2026-copa-libertadores-fourth-title",
+    "image": "/articles/palmeiras-libertadores-trophy-archive.webp",
+    "w": 1024,
+    "h": 1280,
+    "v": "0 0 1000 1250",
+    "previousSha256": "a5005fea142404f92fdb89feb51a90da284ae5287cdf10d888bc4b338e863531",
+    "sha256": "c0a8bcb91424e18e00aa50878d413f27d13e2ce57859a51ea6f8e14e7832a435",
+    "creator": "PRESDA",
+    "sourceSvg": "palmeiras-original.svg",
+    "previousDimensions": {
+      "width": 1024,
+      "height": 1280
+    },
+    "method": "Original code-authored geometric SVG; no external images, photograph, tracing, font, logo or third-party artwork input. Conceptual illustration, not documentary evidence or measured data."
+  },
+  {
+    "key": "companies",
+    "slug": "worlds-most-valuable-companies-in-2026",
+    "image": "/images/articles/valuable-companies-2026.webp",
+    "w": 1024,
+    "h": 1536,
+    "v": "0 0 1000 1500",
+    "previousSha256": "5aa1886e383973f0de4b7916a843fc3bf5cee7b4ca2732f53677fbd8ab7e4672",
+    "sha256": "7b6d7dce42157e6e05b752b611eaa538984bf77aa18bd097b1fe124b89c7828b",
+    "creator": "PRESDA",
+    "sourceSvg": "companies-original.svg",
+    "previousDimensions": {
+      "width": 1024,
+      "height": 1536
+    },
+    "method": "Original code-authored geometric SVG; no external images, photograph, tracing, font, logo or third-party artwork input. Conceptual illustration, not documentary evidence or measured data."
+  },
+  {
+    "slug": "worlds-most-valuable-companies-in-2026",
+    "image": "/images/articles/thumbnails/valuable-companies-2026.webp",
+    "sourceSvg": "companies-original.svg",
+    "previousSha256": "da639f2ddde89b5a8724547e5c789859b63ae9468c4473a8302ee37ddf74dc8c",
+    "sha256": "af4cb8b7be8277a5574b39abe3003d0c912a54de3eb154c3d3bef993737e3365",
+    "creator": "PRESDA",
+    "method": "Thumbnail derived solely from original PRESDA companies graphic."
+  }
+]
