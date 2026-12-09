@@ -1,0 +1,13 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),postcss=require('postcss');
+const css=postcss.parse(fs.readFileSync('src/app/arabic-typography.css','utf8')),rules={};
+css.walkRules(r=>{assert(postcss.list.comma(r.selector).every(s=>s.trim().startsWith('html[lang="ar"]')),'Arabic typography must stay locale-scoped');rules[r.selector]=Object.fromEntries(r.nodes.filter(n=>n.type==='decl').map(d=>[d.prop,d.value]));});
+const title=rules['html[lang="ar"] .article-hero .article-hero-title'];
+assert.equal(title['font-family'],'"Cairo", Tahoma, Arial, sans-serif','Match the homepage family');
+let homepageFamily;css.walkRules(r=>{if(postcss.list.comma(r.selector).includes('html[lang="ar"] .font-display'))homepageFamily=r.nodes.find(d=>d.prop==='font-family')?.value});assert.equal(title['font-family'],homepageFamily,'Article titles must match the actual homepage display rule');
+assert.equal(title['font-weight'],'800');assert.equal(title['line-height'],'1.45');
+assert.deepEqual(rules['html[lang="ar"] .article-hero-title span'],{'font-family':'inherit','font-weight':'inherit'});
+assert(!fs.readFileSync('src/components/ArticleLayout.tsx','utf8').includes('<h1 style='),'No per-article inline font escape hatch');
+const fontCss=require('../src/lib/arabic-critical-font.generated.json'),matches=[...fontCss.matchAll(/url\(data:font\/woff2;base64,([^)]+)\)/g)],files=['cairo-arabic-v31-400-900.woff2','cairo-latin-ext-v31-400-900.woff2','cairo-latin-v31-400-900.woff2'];
+assert.equal(matches.length,3);assert.equal((fontCss.match(/font-display: block/g)||[]).length,3);for(const [i,m]of matches.entries())assert.deepEqual(Buffer.from(m[1],'base64'),fs.readFileSync('public/fonts/cairo/'+files[i]),'Critical CSS must reuse the exact licensed font bytes');
+assert(fs.readFileSync('src/components/PublicationDocument.tsx','utf8').includes('locale === "ar" && <style data-arabic-critical-font'),'Critical font delivery must stay Arabic-only');
+console.log('PASS: locale-scoped Cairo 800 H1s, inherited color spans, no inline family escape hatch and byte-identical critical fonts');

@@ -68,7 +68,7 @@ try{
    assert(Math.abs(coverScale*d.sourceDimensions[0]-d.image.width)<2,'Full source width fits within the two-pixel frame border');
   }
   assert.equal(d.transform,'none');assert(Math.abs(d.image.x-d.media.x)<1&&Math.abs(d.image.right-d.media.right)<1,'Both source edges align');
-  if(l==='ar'){assert(d.fontFamily.includes('Cairo'));assert.equal(d.fontWeight,'900');}else{assert.equal(d.fontFamily,refs[width].fontFamily);assert.equal(d.fontWeight,refs[width].fontWeight);}
+  if(l==='ar'){assert(d.fontFamily.includes('Cairo'));assert.equal(d.fontWeight,'800');}else{assert.equal(d.fontFamily,refs[width].fontFamily);assert.equal(d.fontWeight,refs[width].fontWeight);}
   if(width>=1024)assert(Math.abs(d.hero.height-d.image.height-2)<1,'Desktop media fills the natural composition frame');
   for(const [name,r] of Object.entries({title:d.title,subtitle:d.deck,date:d.date,readingTime:d.meta,category:d.category}))assert(r.x>=d.hero.x&&r.right<=d.hero.right+1&&r.y>=d.hero.y&&r.bottom<=d.hero.bottom+1,route+' fully visible '+name);
   if(width>=1024)assert(d.meta.bottom<=height,'Bruno text area keeps read time above the fold');

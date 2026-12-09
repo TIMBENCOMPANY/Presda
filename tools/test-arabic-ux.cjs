@@ -18,7 +18,7 @@ try{for(const locale of ['en','fr','es','ar'])for(const [width,height]of [[1366,
  if(!baseline&&locale!=='ar'){assert.equal(requests.length,0,'Cairo must not download in other locales');const before=JSON.parse(fs.readFileSync(snapshots+'-baseline.json')).results.find(x=>x.locale===locale&&x.width===width&&x.route===route);assert.deepEqual(data.samples.map(x=>x.style),before.data.samples.map(x=>x.style),'Non-Arabic typography changed '+url);}
  if(!baseline&&locale==='ar'){
   for(const weight of await p.locator('.article-hero-header-date,.article-hero-heading > div:last-child').evaluateAll(xs=>xs.map(e=>getComputedStyle(e).fontWeight)))assert.equal(weight,'600','Arabic metadata weight');
-  for(const weight of await p.locator('.article-hero-title').evaluateAll(xs=>xs.map(e=>getComputedStyle(e).fontWeight)))assert.equal(weight,'900','Arabic hero weight');
+  for(const weight of await p.locator('.article-hero-title').evaluateAll(xs=>xs.map(e=>getComputedStyle(e).fontWeight)))assert.equal(weight,'800','Arabic hero weight');
  }
  if(!baseline&&locale==='ar'&&route==='/articles/'){const input=p.locator('main input').first();await input.fill('المغرب');await p.waitForTimeout(250);assert((await input.inputValue())==='المغرب');await input.clear();}
  if(!baseline&&locale==='ar'&&route==='/'&&width===390){const trigger=p.locator('button[aria-controls="presda-site-menu"]');await trigger.click();const menu=p.locator('#presda-site-menu');assert(await menu.isVisible());assert((await menu.evaluate(e=>getComputedStyle(e).fontFamily)).includes('Cairo'));await trigger.click();}

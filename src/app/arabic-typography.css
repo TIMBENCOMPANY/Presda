@@ -31,6 +31,17 @@ html[lang="ar"] :is(.category-featured-copy p, .category-supporting-copy p, .hom
 html[lang="ar"] :is(p.font-display, span.font-display, .home-latest-meta, .category-supporting-meta),
 html[lang="ar"] .article-hero-heading > div:last-child { font-weight: 600; }
 html[lang="ar"] :is(.article-hero-meta, .article-hero-header-date) { font-weight: 600; line-height: 1.8; }
-html[lang="ar"] .article-hero .article-hero-title { font-weight: 900; line-height: 1.45; letter-spacing: 0; }
+/* Match the Arabic homepage carousel. Keep this independent of Latin display
+   variables and let every nested headline color span inherit the same face. */
+html[lang="ar"] .article-hero .article-hero-title {
+  font-family: "Cairo", Tahoma, Arial, sans-serif;
+  font-weight: 800;
+  line-height: 1.45;
+  letter-spacing: 0;
+}
+html[lang="ar"] .article-hero-title span {
+  font-family: inherit;
+  font-weight: inherit;
+}
 /* The shared badge uses inline Latin metrics. Arabic needs room for its marks. */
 html[lang="ar"] .category-badge { font-weight: 700 !important; line-height: var(--category-badge-line-height, 1.8) !important; }

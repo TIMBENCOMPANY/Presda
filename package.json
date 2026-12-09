@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "node tools/test-hero-contract.cjs && node tools/prepare-translations.cjs && node tools/test-arabic-url-policy.cjs && node tools/prepare-images.cjs && node tools/prepare-social-images.cjs && node tools/test-responsive-image.cjs && next build && node tools/test-social-previews.cjs && node tools/test-image-landing-pages.cjs && node tools/test-publishing-eligibility.cjs",
+    "build": "node tools/prepare-arabic-critical-font.cjs && node tools/test-arabic-article-title.cjs && node tools/test-arabic-hero-fit.cjs && node tools/test-hero-contract.cjs && node tools/prepare-translations.cjs && node tools/test-arabic-url-policy.cjs && node tools/prepare-images.cjs && node tools/prepare-social-images.cjs && node tools/test-responsive-image.cjs && next build && node tools/test-social-previews.cjs && node tools/test-image-landing-pages.cjs && node tools/test-publishing-eligibility.cjs",
     "test:i18n": "node tools/prepare-translations.cjs && node tools/test-i18n.cjs && node tools/test-multilingual-pilot.cjs && node tools/test-translation-library.cjs && node tools/test-citation-repairs.cjs && node tools/test-invariant-blocks.cjs && node tools/test-reading-time.cjs",
     "start": "next start",
     "test:headlines": "node tools/prepare-translations.cjs && node tools/test-headlines.cjs",
@@ -12,7 +12,7 @@
     "test:image-landing": "node tools/test-image-attribution.cjs && node tools/test-image-landing-pages.cjs && node tools/test-publishing-eligibility.cjs",
     "lint": "next lint",
     "validate:publishing": "node tools/validate-article-publishing.mjs",
-    "predev": "node tools/prepare-translations.cjs && node tools/prepare-images.cjs && node tools/prepare-social-images.cjs",
+    "predev": "node tools/prepare-arabic-critical-font.cjs && node tools/prepare-translations.cjs && node tools/prepare-images.cjs && node tools/prepare-social-images.cjs",
     "translations:prepare": "node tools/prepare-translations.cjs",
     "translations:status": "node tools/translations.cjs status",
     "translations:create": "node tools/translations.cjs create",
@@ -34,7 +34,8 @@
     "test:heritage-enterprise": "node tools/test-heritage-enterprise-nov08.cjs",
     "test:san-hbo-paris": "node tools/test-san-hbo-paris-nov08.cjs",
     "test:kia-tal": "node tools/test-kia-tal-nov09.cjs",
-    "test:history-space": "node tools/test-history-space-nov10.cjs"
+    "test:history-space": "node tools/test-history-space-nov10.cjs",
+    "test:arabic-titles": "node tools/test-arabic-article-title.cjs && node tools/test-arabic-hero-fit.cjs"
   },
   "dependencies": {
     "@vercel/analytics": "^1.6.1",

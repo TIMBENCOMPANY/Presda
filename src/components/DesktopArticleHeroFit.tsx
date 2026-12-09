@@ -1,13 +1,11 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
+import { fitArticleHero } from "@/lib/articleHeroFit";
 
-/** Keep the shared desktop frame fixed while accommodating translated headlines. */
-export function DesktopArticleHeroFit() {
-  const marker = useRef<HTMLSpanElement>(null);
-
-  useEffect(() => {
-    const hero = marker.current?.closest<HTMLElement>(".article-hero");
+/** Keep the existing fitting calculation and responsive resize behavior. */
+function observeHeroFit(marker: HTMLSpanElement | null, arabicInitialFit = false) {
+    const hero = marker?.closest<HTMLElement>(".article-hero");
     const copy = hero?.querySelector<HTMLElement>(".article-hero-content");
     if (!hero || !copy) return;
     const desktop = window.matchMedia("(min-width: 1024px)");
@@ -16,32 +14,7 @@ export function DesktopArticleHeroFit() {
 
     const fit = () => {
       if (disposed) return;
-      if (!desktop.matches) {
-        hero.style.removeProperty("--hero-copy-scale");
-        hero.style.removeProperty("--hero-viewport-height");
-        return;
-      }
-      const documentTop = hero.getBoundingClientRect().top + window.scrollY;
-      hero.style.setProperty("--hero-viewport-height", `${Math.max(240, window.innerHeight - documentTop - 16)}px`);
-      const fits = (scale: number) => {
-        hero.style.setProperty("--hero-copy-scale", String(scale));
-        const style = getComputedStyle(copy);
-        const children = Array.from(copy.children);
-        const required = children.reduce((height, child) => height + child.getBoundingClientRect().height, 0)
-          + parseFloat(style.rowGap) * Math.max(0, children.length - 1)
-          + parseFloat(style.paddingTop) + parseFloat(style.paddingBottom);
-        return required <= copy.clientHeight - 1;
-      };
-      if (fits(1)) return;
-      // Find the largest readable setting that fits; never truncate editorial text.
-      let low = 0.45;
-      let high = 1;
-      for (let step = 0; step < 10; step++) {
-        const middle = (low + high) / 2;
-        if (fits(middle)) low = middle;
-        else high = middle;
-      }
-      hero.style.setProperty("--hero-copy-scale", String(low));
+      fitArticleHero(hero, copy, desktop.matches);
     };
     const schedule = () => {
       cancelAnimationFrame(frame);
@@ -51,8 +24,20 @@ export function DesktopArticleHeroFit() {
     observer.observe(hero);
     window.addEventListener("resize", schedule);
     desktop.addEventListener("change", schedule);
-    document.fonts.ready.then(schedule);
-    schedule();
+    if (arabicInitialFit) {
+      // Cairo is embedded in Arabic HTML. Fit when that face is ready, without
+      // waiting for unrelated fonts or deferring its first fit another frame.
+      const reveal = () => {
+        if (disposed) return;
+        fit();
+        hero.style.removeProperty("visibility");
+      };
+      document.fonts.load("800 16px Cairo", copy.textContent || "العربية").then(reveal, reveal);
+      fit();
+    } else {
+      document.fonts.ready.then(schedule);
+      schedule();
+    }
     return () => {
       disposed = true;
       cancelAnimationFrame(frame);
@@ -60,6 +45,17 @@ export function DesktopArticleHeroFit() {
       window.removeEventListener("resize", schedule);
       desktop.removeEventListener("change", schedule);
     };
+}
+
+/** Keep the shared desktop frame fixed while accommodating translated headlines. */
+export function DesktopArticleHeroFit() {
+  const marker = useRef<HTMLSpanElement>(null);
+
+  useLayoutEffect(() => {
+    if (document.documentElement.lang === "ar") return observeHeroFit(marker.current, true);
+  }, []);
+  useEffect(() => {
+    if (document.documentElement.lang !== "ar") return observeHeroFit(marker.current);
   }, []);
 
   return <span ref={marker} hidden aria-hidden="true" />;

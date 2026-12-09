@@ -9,8 +9,8 @@ import { AnalyticsConsentProvider } from "@/components/AnalyticsConsentProvider"
 import { getAdSenseAccountConfig } from "@/lib/adsenseAccountConfig";
 import { discoveryRobots, organizationJsonLd } from "@/lib/seo";
 import "@/app/globals.css";
-import "@/app/cairo-font.css";
 import "@/app/arabic-typography.css";
+import arabicCriticalFontCss from "@/lib/arabic-critical-font.generated.json";
 import type { Locale } from "@/lib/i18n/routing";
 
 const orbitron = Orbitron({
@@ -72,10 +72,7 @@ export function PublicationDocument({ children, locale = "en" }: Readonly<{ chil
       {/* eslint-disable-next-line @next/next/no-head-element */}
       <head>
         {adSense.clientId && <meta name="google-adsense-account" content={adSense.clientId} />}
-        {locale === "ar" && <>
-          <link rel="preload" href="/fonts/cairo/cairo-arabic-v31-400-900.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-          <link rel="preload" href="/fonts/cairo/cairo-latin-v31-400-900.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
-        </>}
+        {locale === "ar" && <style data-arabic-critical-font dangerouslySetInnerHTML={{ __html: arabicCriticalFontCss }} />}
       </head>
       <body>
         <AdSenseProvider config={adSense}>
