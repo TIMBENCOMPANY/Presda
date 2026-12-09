@@ -29,8 +29,8 @@
   "publishedAt": "2026-06-24",
   "updatedAt": "2026-12-08",
   "image": {
-    "src": "/images/editorial/achraf-hakimi-trophies.jpg",
-    "alt": "رسم أصلي من PRESDA لملعب ومسار حركة، وليس صورة لحكيمي أو بيانات تتبع مقاسة"
+    "src": "/articles/achraf-hakimi-presda-ai-editorial-2026.jpg",
+    "alt": "تصور تحريري بالذكاء الاصطناعي لأشرف حكيمي بجوار كأس كرة قدم، وليس صورة أصلية لحدث"
   },
   "content": [
     {
@@ -87,7 +87,7 @@
     },
     {
       "type": "paragraph",
-      "text": "الصورة الرئيسية رسم أصلي من PRESDA لملعب ومسار حركة، وليست صورة موثقة لحكيمي أو خريطة تتبع مقاسة. اقرأ مزيدا عن السياق المغربي في [ملف ياسين بونو](/articles/yassine-bounou-africas-safest-hands/) وتابع [قسم الرياضة](/category/sport/)."
+      "text": "الصورة الرئيسية تصور تحريري لحكيمي بالذكاء الاصطناعي لصالح PRESDA، وليست صورة أصلية لحدث أو دليلا على مباراة معينة. اقرأ مزيدا عن السياق المغربي في [ملف ياسين بونو](/articles/yassine-bounou-africas-safest-hands/) وتابع [قسم الرياضة](/category/sport/)."
     }
   ],
   "sources": [

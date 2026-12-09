@@ -29,8 +29,8 @@
   "publishedAt": "2026-06-24",
   "updatedAt": "2026-12-08",
   "image": {
-    "src": "/images/editorial/achraf-hakimi-trophies.jpg",
-    "alt": "Gráfico original de PRESDA de un campo y una trayectoria; no es una fotografía de Hakimi ni datos de seguimiento medidos"
+    "src": "/articles/achraf-hakimi-presda-ai-editorial-2026.jpg",
+    "alt": "Representación editorial con IA de Achraf Hakimi junto a un trofeo de fútbol; no es una fotografía original de un evento"
   },
   "content": [
     {
@@ -87,7 +87,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La imagen principal es un gráfico original de PRESDA de un campo y una trayectoria, no una fotografía autenticada de Hakimi ni un mapa de seguimiento medido. Amplíe el contexto marroquí con [nuestro perfil de Yassine Bounou](/articles/yassine-bounou-africas-safest-hands/) y la [sección de Deportes](/category/sport/)."
+      "text": "La imagen principal es una representación editorial de Hakimi con IA para PRESDA, no una fotografía original de un evento ni una prueba de un partido concreto. Amplíe el contexto marroquí con [nuestro perfil de Yassine Bounou](/articles/yassine-bounou-africas-safest-hands/) y la [sección de Deportes](/category/sport/)."
     }
   ],
   "sources": [

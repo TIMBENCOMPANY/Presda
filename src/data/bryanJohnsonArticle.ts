@@ -34,7 +34,8 @@ export const bryanJohnsonArticle: Article = {
  excerpt:"He made his fortune in payments. Now Bryan Johnson has turned his body into a closely monitored experiment, and his search for more time into a business.",
  headlineHighlights:{red:"Bryan Johnson",gold:"Stop Himself From Aging"},
  category:"Lifestyle",schemaType:"Article",date:"2026-10-02",lastUpdated:"2026-10-02",author:"PRESDA Editorial",status:"published",readingTime:"10 min read",
- coverImage:"/articles/bryan-johnson-blueprint-lab.png",coverAlt:"Original PRESDA graphic of a clock and an abstract pulse; no person, treatment or measured health result is depicted",homepageImagePosition:"65% 35%",
+ "coverImage": "/articles/bryan-johnson-presda-ai-editorial-2026.jpg",
+  "heroPreserveAspect": true,coverAlt:"AI editorial depiction of Bryan Johnson exercising on gym equipment; not evidence of a documented session or health outcome",homepageImagePosition:"65% 35%",
  tags:["Bryan Johnson","Bryan Johnson Blueprint","Project Blueprint","Bryan Johnson routine","Bryan Johnson diet","Bryan Johnson net worth","Bryan Johnson biological age","Bryan Johnson longevity","Bryan Johnson supplements"],
  relatedSlugs:["anti-aging-can-we-slow-down-human-aging","human-family-tree-human-evolution-species","de-extinction-bringing-extinct-animals-back-science"],
  content:[
@@ -82,7 +83,7 @@ export const bryanJohnsonArticle: Article = {
   "## 2039: AN AMBITION, NOT A DEADLINE SCIENCE HAS ACCEPTED",
   "Johnson describes reaching immortality by 2039 as his objective and points to accelerating technology, including AI, as part of his reasoning. His account also discusses growing models of his biology for testing. Those statements describe his hopes and plans. They do not establish that medicine can deliver indefinite survival on that schedule. [Johnson: his 2039 ambition](https://blueprint.bryanjohnson.com/blogs/news/you-might-be-immortal-by-2039)",
   "The compelling human story is already here: a wealthy entrepreneur has made avoiding deterioration the organizing principle of his life. His money buys extraordinary capacity to measure and experiment. It cannot buy the missing years of follow-up, a randomized comparison or certainty. The difference between those things is what makes his project fascinating, and what keeps it from being proof.",
-  "Hero image: an original PRESDA clock-and-pulse graphic. It does not depict Johnson, an actual scan, treatment, laboratory visit or measured health outcome. Sources and protocol pages reviewed October 2, 2026."
+  "Hero image: an AI editorial depiction of Johnson exercising, created for PRESDA. It is not evidence of a documented exercise session, treatment, laboratory visit or measured health outcome. Sources and protocol pages reviewed October 2, 2026."
 ],
  references:Object.values(bryanSources),
  faq:[

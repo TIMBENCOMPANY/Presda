@@ -15784,8 +15784,9 @@ export const articles: Article[] = [
   "date": "2026-09-15",
   "lastUpdated": "2026-12-08",
   "author": "PRESDA Editorial",
-  "coverImage": "/articles/epstein-island-little-st-james-investigation.png",
-  "coverAlt": "Original PRESDA graphic of documents and an imagined island outline; not a photograph or geographical map of Little St. James",
+  "coverImage": "/articles/epstein-island-presda-ai-editorial-2026.jpg",
+  "heroPreserveAspect": true,
+  "coverAlt": "AI editorial depiction of a tropical island and a domed building for the Little St. James article; not documentary photography",
   "homepageImagePosition": "50% 50%",
   "content": [
     "The internet turned Little St. James into a symbol before most people understood the evidence.",
@@ -22084,9 +22085,9 @@ export const articles: Article[] = [
   "date": "2026-09-10",
   "lastUpdated": "2026-12-08",
   "author": "PRESDA Editorial",
-  "coverImage": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+  "coverImage": "/articles/dolphin-house-presda-ai-editorial-2026.jpg",
   "heroPreserveAspect": true,
-  "coverAlt": "Original PRESDA illustration of a dolphin silhouette, sound waves and listening circles for communication research",
+  "coverAlt": "AI editorial depiction of a woman beside a dolphin in a pool for the Dolphin House article; not an archival photograph",
   "homepageImagePosition": "50% 48%",
   "content": [
     "In 1965, Margaret Howe Lovatt lived and worked alongside a bottlenose dolphin named Peter at Dolphin House on St. Thomas. The study explored whether sustained interaction and training could encourage dolphin sounds resembling human speech. Its historical importance lies in the research question and the limits of the evidence, not in sensational retellings. [The Guardian, 2014](https://www.theguardian.com/environment/2014/jun/08/the-dolphin-who-loved-me)",
@@ -22104,7 +22105,7 @@ export const articles: Article[] = [
     "NOAA’s species account describes bottlenose dolphins as social marine mammals and places their behaviour within a wider biological and conservation context. That context helps readers avoid treating a single historical case as a complete picture of dolphin life. [NOAA Fisheries](https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin)",
     "## How to read the legacy",
     "Dolphin House is useful as a case study in asking better research questions. It illustrates the gap between an ambitious aim, a memorable observation and the evidence needed for a scientific conclusion. It should not be presented as proof of human language acquisition or as a model for recreating close-contact experiments.",
-    "This revision retains the historical subject while removing graphic anecdotes and sensational framing. It draws on published historical accounts and research, not new access to laboratory records or interviews. The original PRESDA sound-wave graphic is an illustration, not an archival photograph or a recording of Peter’s voice."
+    "This revision retains the historical subject while removing graphic anecdotes and sensational framing. It draws on published historical accounts and research, not new access to laboratory records or interviews. The hero is an AI editorial visual created for PRESDA, not an archival photograph or evidence of a documented interaction at Dolphin House."
   ],
   "references": [
     {
@@ -31704,8 +31705,9 @@ export const articles: Article[] = [
   "category": "Paparazzi",
   "date": "2026-06-24",
   "author": "PRESDA Editorial",
-  "coverImage": "/images/editorial/jon-snow-morocco.jpg",
-  "coverAlt": "Original PRESDA graphic combining a generic red football shirt and a film frame; not a photograph of Kit Harington",
+  "coverImage": "/articles/kit-harington-morocco-presda-ai-editorial-2026.jpg",
+  "heroPreserveAspect": true,
+  "coverAlt": "AI editorial depiction of Kit Harington in a red Morocco football shirt at a stadium; not evidence of attendance",
   "homepageImagePosition": "50% 34%",
   "content": [
     "Reports from Roya News and Khaleej Times describe Kit Harington attending Morocco versus Brazil at the 2026 World Cup in a Morocco national-team shirt. The documented appearance is the basis of this story; neither a personal interview with the actor nor an official team appointment is established here. [Roya News](https://en.royanews.tv/news/70828/Kit-Harington-rocks-Morocco-jersey-in-World-Cup-vs.-Brazil) [Khaleej Times](https://www.khaleejtimes.com/entertainment/kit-harington-wearing-moroccan-shirt)",
@@ -31719,7 +31721,7 @@ export const articles: Article[] = [
     "PRESDA’s interpretation is that a national-team shirt can carry sporting and cultural meaning beyond a match result. That interpretation is different from measuring public reaction. This report has no verified audience figures, traffic study or fan survey, so it makes no numerical claim about the scale or causes of interest.",
     "## How this report was assembled",
     "This is a sourced account of a reported public appearance, with editorial analysis of what the evidence can support. PRESDA does not claim staff attendance, an interview or access to Harington’s private views. The original publication date is retained; this revision removes unsupported claims about audience behaviour and repeated framing.",
-    "The hero is an original PRESDA football-shirt graphic, not a photograph of Harington or the match. It does not serve as evidence that he attended. Readers can inspect the credited reports for their own account and images.",
+    "The hero is an AI editorial depiction of Harington created for PRESDA, not an original event photograph of him or the match. It does not serve as evidence that he attended. Readers can inspect the credited reports for their own account and images.",
     "For the sporting background, read [PRESDA’s Achraf Hakimi profile](/articles/achraf-hakimi-king-of-africa/) and our [Sport coverage](/category/sport/)."
   ],
   "source": {
@@ -32754,8 +32756,9 @@ export const articles: Article[] = [
   "date": "2026-06-24",
   "lastUpdated": "2026-12-08",
   "author": "PRESDA Editorial",
-  "coverImage": "/images/editorial/achraf-hakimi-trophies.jpg",
-  "coverAlt": "Original PRESDA pitch-and-running-route graphic; not a photograph of Achraf Hakimi or measured player-tracking data",
+  "coverImage": "/articles/achraf-hakimi-presda-ai-editorial-2026.jpg",
+  "heroPreserveAspect": true,
+  "coverAlt": "AI editorial depiction of Achraf Hakimi beside a football trophy; not an original event photograph",
   "homepageImagePosition": "50% 30%",
   "content": [
     "Achraf Hakimi’s career connects Madrid, Dortmund, Milan and Paris with Morocco’s national teams. Rather than combine every medal into one total, this profile separates his club pathway, specific international achievements and individual recognition. Those records describe different parts of a player’s work. [PSG](https://www.psg.fr/en/players/achraf-hakimi)",
@@ -32771,7 +32774,7 @@ export const articles: Article[] = [
     "## What an individual award establishes",
     "CAF named Hakimi its Men’s Player of the Year for 2025. That is individual recognition for a stated year, distinct from a club trophy or a national team’s tournament placing. Later honours should be added with their own date and source rather than silently folded into an undated total. [CAF 2025](https://www.cafonline.com/news/achraf-hakimi-ghizlane-chebbak-lead-morocco-s-golden-night-at-caf-awards-2025/)",
     "The useful summary is therefore a set of documented achievements, not a single number claiming to settle his standing among all defenders. This is PRESDA’s sourced editorial profile, not a scouting report based on private performance data or an interview with Hakimi.",
-    "The hero is an original PRESDA pitch-and-running-route graphic, not an authenticated photograph of Hakimi or a measured tracking map. Read more about Morocco’s football context in [our Yassine Bounou profile](/articles/yassine-bounou-africas-safest-hands/) and [Sport coverage](/category/sport/)."
+    "The hero is an AI editorial depiction of Hakimi created for PRESDA, not an original event photograph or evidence of a particular match. Read more about Morocco’s football context in [our Yassine Bounou profile](/articles/yassine-bounou-africas-safest-hands/) and [Sport coverage](/category/sport/)."
   ],
   "source": {
     "name": "PRESDA Sport Coverage"

@@ -1,25 +1,25 @@
 [
   {
     "slug": "peter-margaret-dolphin-experiment",
-    "source": "../hero-restoration-dec09/dolphin-original.svg",
+    "source": "../supplied-ai-heroes-dec09/manifest.json",
     "old": "/images/articles/peter-margaret-dolphin-experiment.webp",
-    "image": "/articles/peter-margaret-dolphin-pool-telephone-approved.jpg",
+    "image": "/articles/dolphin-house-presda-ai-editorial-2026.jpg",
     "alts": {
-      "en": "Original PRESDA illustration of a dolphin silhouette, sound waves and listening circles for communication research",
-      "fr": "Illustration originale de PRESDA : silhouette de dauphin, ondes sonores et cercles d’écoute pour la recherche sur la communication",
-      "es": "Ilustración original de PRESDA de una silueta de delfín, ondas sonoras y círculos de escucha para la investigación de la comunicación",
-      "ar": "رسم أصلي من PRESDA لظل دلفين وموجات صوتية ودوائر استماع لأبحاث التواصل"
+      "en": "AI editorial depiction of a woman beside a dolphin in a pool for the Dolphin House article; not an archival photograph",
+      "fr": "Visuel éditorial par IA d’une femme près d’un dauphin dans un bassin pour l’article sur Dolphin House, pas une photographie d’archives",
+      "es": "Representación editorial con IA de una mujer junto a un delfín en una piscina para el artículo sobre Dolphin House; no es una fotografía de archivo",
+      "ar": "تصور تحريري بالذكاء الاصطناعي لامرأة بجوار دلفين في حوض لمقال دولفين هاوس، وليس صورة أرشيفية"
     },
     "captions": {
-      "en": "Original PRESDA conceptual dolphin and sound-wave graphic for the Dolphin House communication study. This is not an archival photograph or a measured recording.",
-      "fr": "Graphisme conceptuel original de PRESDA représentant un dauphin et des ondes sonores pour l’étude de Dolphin House. Ce n’est ni une photographie d’archives ni un enregistrement mesuré.",
-      "es": "Gráfico conceptual original de PRESDA de un delfín y ondas sonoras para el estudio de Dolphin House. No es una fotografía de archivo ni una grabación medida.",
-      "ar": "رسم تصوري أصلي من PRESDA لدلفين وموجات صوتية لدراسة دولفين هاوس. ليس صورة أرشيفية أو تسجيلا مقاسا."
+      "en": "AI-assisted editorial image by PRESDA based on reference material. Not an original event photograph.",
+      "fr": "Image éditoriale assistée par IA, créée par PRESDA à partir de documents de référence. Ce n’est pas une photographie originale d’un événement.",
+      "es": "Imagen editorial asistida por IA de PRESDA basada en material de referencia. No es una fotografía original de un evento.",
+      "ar": "صورة تحريرية بمساعدة الذكاء الاصطناعي من PRESDA استنادا إلى مواد مرجعية. ليست صورة أصلية لحدث."
     },
     "width": 1280,
     "height": 720,
-    "bytes": 50692,
-    "sha256": "2584fbd3549477a61ed25061d1e17f838121f1df6dca2cc85d260967332e12ba",
+    "bytes": 155850,
+    "sha256": "5672924a4c67c5bccccaab54b41b01b5fe0c13a5d62305f2dc75675b65c45a01",
     "metadata": {
       "exif": false,
       "xmp": false,
@@ -30,13 +30,15 @@
       720
     ],
     "format": "jpeg",
-    "sourceSha256": "2584fbd3549477a61ed25061d1e17f838121f1df6dca2cc85d260967332e12ba",
+    "sourceSha256": "5672924a4c67c5bccccaab54b41b01b5fe0c13a5d62305f2dc75675b65c45a01",
     "retiredSource": {
       "source": "1-1000089034.jpg",
       "sha256": "ebf6cb21c72658e2e1d3c6867ef312e3623aa1913f3dff582e4134bd43bbfcb1",
       "note": "Unverified supplied image replaced 2026-12-08; no permission claimed"
     },
-    "currentRevision": "docs/editorial/hero-restoration-dec09/manifest.json"
+    "currentRevision": "docs/editorial/supplied-ai-heroes-dec09/manifest.json",
+    "suppliedInputSha256": "89775d6447e1daccac7f94addc455d2a75d6d8aa98b849b0abc7fe8e1435990f",
+    "method": "User supplied this asset and identified it as an AI-generated / AI-assisted editorial visual created for PRESDA. Not verified event photography. No agency, photographer, licence or permission inferred."
   },
   {
     "slug": "history-of-gold",
