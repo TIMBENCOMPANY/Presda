@@ -1,6 +1,454 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "746",
+    "slug": "achraf-hakimi-one-retail-investment-morocco",
+    "title": "Achraf Hakimi invests in One Retail, behind Monoprix and Franprix in Morocco",
+    "seoTitle": "Achraf Hakimi invests in Morocco’s One Retail",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Hakimi joins One Retail’s capital. The Monoprix and Franprix franchise structure, undisclosed stake and H&S Group’s expansion targets explained.",
+    "excerpt": "Hakimi joins One Retail’s capital. The Monoprix and Franprix franchise structure, undisclosed stake and H&S Group’s expansion targets explained.",
+    "category": "Business",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-09",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/achraf-hakimi-one-retail-investment-morocco.jpg",
+    "coverAlt": "AI editorial illustration of Achraf Hakimi and Moncef Belkhayat shaking hands",
+    "headlineHighlights": {
+      "red": "Achraf Hakimi",
+      "gold": "One Retail"
+    },
+    "tags": [
+      "Achraf Hakimi",
+      "Business"
+    ],
+    "content": [
+      "Achraf Hakimi has become a shareholder in One Retail, the Moroccan retail platform of Moncef Belkhayat’s H&S Group. The group’s announcement is dated December 5, 2026. The investment links the footballer to a business developing brands including Monoprix and Franprix in Morocco. It does not mean he has bought the French Monoprix company or acquired global ownership of either brand. The investment amount and percentage are not disclosed. [H&S Group: Hakimi investment announcement, December 5, 2026](https://hns.ma/achraf-hakimi-rejoint-le-capital-de-one-retail-et-sassocie-a-lambition-dun-acteur-majeur-du-commerce-moderne-au-maroc/)",
+      "## What One Retail actually does",
+      "One Retail brings several consumer businesses onto a shared operating platform. Food retail sits alongside beauty, home improvement, restaurants and sporting goods. H&S describes centralized purchasing, supply-chain services, finance, human resources, marketing and digital capabilities. The rationale is that several different brands can share operational expertise while keeping their own store concepts. That is a business model, not evidence that every format has already become profitable. [H&S Group: Hakimi investment announcement, December 5, 2026](https://hns.ma/achraf-hakimi-rejoint-le-capital-de-one-retail-et-sassocie-a-lambition-dun-acteur-majeur-du-commerce-moderne-au-maroc/)",
+      "[[FEATURES51_746]]",
+      "## The brands, and the franchise distinction",
+      "The announced portfolio includes Franprix and Monoprix for food retail, Venezia Ice and Dahab Coffee for food service, Mr. Bricolage for home improvement, and Flormar, BeautyForYou and Primor for beauty. Intersport is presented as a development project in Morocco. Listing a brand in a portfolio does not establish that every planned outlet is open, nor that the platform owns the international trademark. [H&S Group: Hakimi investment announcement, December 5, 2026](https://hns.ma/achraf-hakimi-rejoint-le-capital-de-one-retail-et-sassocie-a-lambition-dun-acteur-majeur-du-commerce-moderne-au-maroc/) [Casino and H&S: franchise partnership, May 26, 2025, original release](https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2025/05/FCMKW138806_20250526.pdf)",
+      "Casino’s May 26, 2025 announcement explains the relationship behind the food brands: an exclusive partnership with H&S Invest Holding, based on franchise development, aimed at more than 210 Franprix and Monoprix outlets over ten years. Hakimi’s later equity investment is in One Retail. A shareholder in a local operating platform is different from an owner of the international parent company or franchisor. [Casino and H&S: franchise partnership, May 26, 2025, original release](https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2025/05/FCMKW138806_20250526.pdf)",
+      "## Reading the expansion figures correctly",
+      "H&S reports a network of 240 points of sale across One Retail’s portfolio and forecasts MAD 800 million in revenue for 2026. Its 2030 ambitions are 1,000 points of sale and MAD 10 billion in revenue. The first number is a company-reported network size, the second a forecast, and the latter figures are targets. None is an audited final 2026 result or a count of Monoprix stores alone. [H&S Group: Hakimi investment announcement, December 5, 2026](https://hns.ma/achraf-hakimi-rejoint-le-capital-de-one-retail-et-sassocie-a-lambition-dun-acteur-majeur-du-commerce-moderne-au-maroc/)",
+      "### Two expansion plans, not one interchangeable total",
+      "The 210-plus food-store partnership and One Retail’s 1,000-point multibrand target have different scopes and deadlines. They should not be added together or treated as competing estimates of the same network. Expansion also requires sites, staffing, inventory and distribution capacity. Celebrity backing can increase visibility, but the published statement does not quantify Hakimi’s personal funding of those requirements. [H&S Group: Hakimi investment announcement, December 5, 2026](https://hns.ma/achraf-hakimi-rejoint-le-capital-de-one-retail-et-sassocie-a-lambition-dun-acteur-majeur-du-commerce-moderne-au-maroc/) [Casino and H&S: franchise partnership, May 26, 2025, original release](https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2025/05/FCMKW138806_20250526.pdf)",
+      "## Why the sports connection matters",
+      "The Intersport project gives the partnership a direct connection to sporting-goods retail and the group’s stated aim of widening access to equipment. That is a commercial ambition with a potential social benefit, not a measured increase in youth participation. Future openings, local sourcing, jobs and affordable products will provide stronger evidence of impact than the prominence of the investor. The verified development is meaningful enough without inventing a valuation or describing it as a takeover of Monoprix. [H&S Group: Hakimi investment announcement, December 5, 2026](https://hns.ma/achraf-hakimi-rejoint-le-capital-de-one-retail-et-sassocie-a-lambition-dun-acteur-majeur-du-commerce-moderne-au-maroc/) [Le Matin: investment terms and business context, December 7, 2026](https://lematin.ma/economie/moncef-belkhayat-convoque-achraf-hakimi-dans-son-onze-de-one-retail/379658)"
+    ],
+    "references": [
+      {
+        "name": "H&S Group: Hakimi investment announcement, December 5, 2026",
+        "url": "https://hns.ma/achraf-hakimi-rejoint-le-capital-de-one-retail-et-sassocie-a-lambition-dun-acteur-majeur-du-commerce-moderne-au-maroc/"
+      },
+      {
+        "name": "Casino and H&S: franchise partnership, May 26, 2025, original release",
+        "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2025/05/FCMKW138806_20250526.pdf"
+      },
+      {
+        "name": "Le Matin: investment terms and business context, December 7, 2026",
+        "url": "https://lematin.ma/economie/moncef-belkhayat-convoque-achraf-hakimi-dans-son-onze-de-one-retail/379658"
+      }
+    ],
+    "relatedSlugs": [
+      "achraf-hakimi-foundation-lwalida-mothers-kenitra",
+      "achraf-hakimi-caf-african-player-year-2026"
+    ],
+    "faq": [
+      {
+        "question": "Did Hakimi buy Monoprix?",
+        "answer": "No. The announced investment is in One Retail, a Moroccan operating platform, not the French parent company."
+      },
+      {
+        "question": "When was it announced?",
+        "answer": "H&S Group’s original statement is dated December 5, 2026."
+      },
+      {
+        "question": "How much did he invest?",
+        "answer": "The amount and percentage are not disclosed."
+      },
+      {
+        "question": "Are 1,000 stores already open?",
+        "answer": "No. That is One Retail’s multibrand target for 2030."
+      },
+      {
+        "question": "Is Intersport already fully deployed?",
+        "answer": "The release describes a Morocco development project, not completion of every planned store."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "747",
+    "slug": "michael-jordan-20-million-jordan-assist-former-players",
+    "title": "Michael Jordan donates $20 million to support former NBA players",
+    "seoTitle": "Michael Jordan’s $20 million gift launches The Jordan Assist",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Jordan’s $20 million gift expands support for eligible former NBA and ABA players. Beneficiaries, services and limits of the announced figures explained.",
+    "excerpt": "Jordan’s $20 million gift expands support for eligible former NBA and ABA players. Beneficiaries, services and limits of the announced figures explained.",
+    "category": "Sport",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-09",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/michael-jordan-20-million-jordan-assist-former-players.jpg",
+    "coverAlt": "AI-assisted editorial portrait of Michael Jordan with a stylized basketball background",
+    "headlineHighlights": {
+      "red": "Michael Jordan",
+      "gold": "$20 million"
+    },
+    "tags": [
+      "Michael Jordan",
+      "Sport"
+    ],
+    "content": [
+      "Michael Jordan has given $20 million to the NBA Players Legacy Fund to launch The Jordan Assist, an initiative supporting eligible former NBA and ABA players and their families. The NBA and the National Basketball Players Association announced the gift on December 7, 2026. It expands an existing support system for life after professional basketball, rather than creating a prize or an automatic payment for every retired player. [NBPA: joint Jordan Assist announcement, December 7, 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [NBA: official announcement of the $20 million gift](https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)",
+      "## Who can benefit?",
+      "The joint announcement describes a fund established more than 40 years ago and jointly financed by the NBA and NBPA. It supports eligible former NBA and American Basketball Association players with three or more seasons. Individual assistance depends on the fund’s eligibility and needs assessment. Readers should use the fund’s official channels for current requirements, not assume that a famous name or a brief professional career guarantees a grant. [NBPA: joint Jordan Assist announcement, December 7, 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [NBA Players Legacy Fund: purpose and eligibility](https://nbaplayerslegacyfund.org/about-us/)",
+      "[[FEATURES51_747]]",
+      "## More than emergency cheques",
+      "The fund’s existing work includes needs-based grants, financial counselling, career planning and education-related services. It can also assist with funeral and memorial expenses. These are different forms of help: a financial crisis may require urgent support, while retraining can help someone build a sustainable next career. The fund’s partnership with the National Basketball Retired Players Association also connects the program to the retired-player community. [NBA Players Legacy Fund: purpose and eligibility](https://nbaplayerslegacyfund.org/about-us/) [National Basketball Retired Players Association: Legacy Fund resources](https://www.legendsofbasketball.com/sponsors/nba-players-legacy-fund/)",
+      "The Jordan Assist is intended to broaden resources such as health screenings and mental-health support. Part of the gift will improve the technology and administrative infrastructure used to connect former players with assistance. Access matters as much as announcing a program: a resource is of limited use if an eligible person cannot locate it, understand the process or make contact when help is needed. [NBPA: joint Jordan Assist announcement, December 7, 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)",
+      "## Why retirement support remains necessary",
+      "Professional basketball contains very different career lengths and financial circumstances. Current superstar salaries do not describe what every former player earned, and retirement can involve a change of identity, work and support networks. A responsible account does not assume that everyone seeking help managed money badly. Medical needs, family responsibilities and career transitions require individual context, not a stereotype about athletes and wealth.",
+      "### What the figures do not establish",
+      "The announcement says approximately 500 former players have received support since the fund began. That is a historical total for the fund, not 500 newly assisted people from Jordan’s donation. Nor does dividing $20 million by that number produce an individual entitlement. The release does not provide a disbursement schedule, a fixed grant per person or measured health outcomes from this new initiative. [NBPA: joint Jordan Assist announcement, December 7, 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)",
+      "## A humanitarian contribution with practical tests ahead",
+      "The gift’s humanitarian significance lies in making support available after the public spotlight has moved on. Its eventual impact will be clearer through access, timely assistance and sustainable services, reported with beneficiaries’ privacy protected. It is appropriate to recognize the donation now while leaving future claims about outcomes to evidence. Former players and families seeking support can consult the official Legacy Fund website and its partner association for the appropriate route. [NBA Players Legacy Fund: purpose and eligibility](https://nbaplayerslegacyfund.org/about-us/) [National Basketball Retired Players Association: Legacy Fund resources](https://www.legendsofbasketball.com/sponsors/nba-players-legacy-fund/)"
+    ],
+    "references": [
+      {
+        "name": "NBPA: joint Jordan Assist announcement, December 7, 2026",
+        "url": "https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist"
+      },
+      {
+        "name": "NBA: official announcement of the $20 million gift",
+        "url": "https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist"
+      },
+      {
+        "name": "NBA Players Legacy Fund: purpose and eligibility",
+        "url": "https://nbaplayerslegacyfund.org/about-us/"
+      },
+      {
+        "name": "National Basketball Retired Players Association: Legacy Fund resources",
+        "url": "https://www.legendsofbasketball.com/sponsors/nba-players-legacy-fund/"
+      }
+    ],
+    "relatedSlugs": [
+      "michael-jordan-nba-nascar-23xi-racing-owner",
+      "juan-mata-common-goal-one-percent-movement"
+    ],
+    "faq": [
+      {
+        "question": "How much did Jordan give?",
+        "answer": "The joint NBA and NBPA announcement confirms a $20 million gift."
+      },
+      {
+        "question": "Who is the recipient organization?",
+        "answer": "The NBA Players Legacy Fund, through its new Jordan Assist initiative."
+      },
+      {
+        "question": "Does every retired player receive a payment?",
+        "answer": "No. Support is subject to eligibility and assessed needs."
+      },
+      {
+        "question": "Does the program include ABA players?",
+        "answer": "Yes. The announcement includes eligible former NBA and ABA players."
+      },
+      {
+        "question": "Have 500 people already benefited from this gift?",
+        "answer": "No. Approximately 500 is the fund’s historical total, not a result of this new gift."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "748",
+    "slug": "arabian-oryx-extinct-wild-conservation-comeback",
+    "title": "The Arabian oryx: how a species extinct in the wild made a remarkable comeback",
+    "seoTitle": "Arabian oryx: from wild extinction to recovery",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How captive breeding and reintroduction brought the Arabian oryx back. The 2026 IUCN status, mature population count and remaining threats explained.",
+    "excerpt": "How captive breeding and reintroduction brought the Arabian oryx back. The 2026 IUCN status, mature population count and remaining threats explained.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-09",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/arabian-oryx-extinct-wild-conservation-comeback.jpg",
+    "coverAlt": "AI-assisted scientific illustration of an Arabian oryx in a desert landscape",
+    "headlineHighlights": {
+      "red": "Arabian oryx",
+      "gold": "remarkable comeback"
+    },
+    "tags": [
+      "Arabian oryx",
+      "Science"
+    ],
+    "content": [
+      "The Arabian oryx, Oryx leucoryx, returned to the wild because people protected surviving animals, bred them and rebuilt populations in their native region. Its recovery continues: on December 3, 2026, IUCN announced an improvement from Vulnerable to Near Threatened, with more than 1,200 mature individuals in the wild. That count is not the worldwide total in zoos and managed collections, and the new category does not mean the species needs no further protection. [IUCN: December 3, 2026 Red List update and mature wild population](https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red)",
+      "## Extinct in the wild was not extinct everywhere",
+      "Uncontrolled hunting eliminated the original free-ranging population, with 1972 widely recorded as the endpoint. Extinct in the Wild describes a species surviving in captivity or other settings outside an established wild population. It is different from Extinct, when no living individuals remain. The oryx story is therefore a rescue from surviving animals, not the resurrection of an animal from DNA after every individual had died. [IUCN: December 3, 2026 Red List update and mature wild population](https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red) [IUCN Species Survival Commission: historical reintroduction account, page 17](https://portals.iucn.org/library/sites/library/files/documents/SSC-Species-003-En.pdf) [San Diego Zoo: oryx biology and conservation history](https://animals.sandiegozoo.org/animals/oryx)",
+      "[[FEATURES51_748]]",
+      "## Operation Oryx and the World Herd",
+      "Operation Oryx began in 1962 through an international effort involving the Fauna Preservation Society, conservation organizations, regional donors and zoos. The Phoenix Zoo became a central breeding site for the World Herd. Animals captured or donated from different sources created a population that could reproduce under protection. The crucial idea was to maintain living breeding stock before the wild population disappeared completely. [IUCN Species Survival Commission: historical reintroduction account, page 17](https://portals.iucn.org/library/sites/library/files/documents/SSC-Species-003-En.pdf) [Phoenix Zoo: Operation Oryx history](https://www.phoenixzoo.org/about/)",
+      "An IUCN historical account records ten captive-bred oryx released in Oman’s Jiddat al Harasis on January 31, 1982. It also records a release in Jordan in 1983. Those milestones show why reintroduction is a process rather than a single ceremonial opening of a gate. Animals must survive, reproduce and form populations that continue beyond the first release group. [IUCN Species Survival Commission: historical reintroduction account, page 17](https://portals.iucn.org/library/sites/library/files/documents/SSC-Species-003-En.pdf)",
+      "## Recovery across the Arabian region",
+      "The 2026 IUCN update identifies expanding released populations across Saudi Arabia, Oman, the United Arab Emirates and Israel, with further work underway or planned. Saudi Arabia’s official account describes a national network of 11 populations, built from earlier breeding and reintroduction work. That is a Saudi program figure, not a global count. Regional habitat protection, enforcement and continued monitoring matter alongside the breeding facilities. [IUCN: December 3, 2026 Red List update and mature wild population](https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red) [Saudi Press Agency: national recovery program, December 3, 2026](https://www.spa.gov.sa/en/N2742273)",
+      "### Why mature individuals and total animals differ",
+      "IUCN’s more-than-1,200 figure refers to mature wild animals. Calves and managed animals belong to different counting categories. Older zoo totals should not be relabeled as a 2026 wild census, nor combined with the mature count as though the groups were independent. The status change in 2011 was from Endangered to Vulnerable; the further move to Near Threatened was announced in 2026. [IUCN: December 3, 2026 Red List update and mature wild population](https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red) [Phoenix Zoo: Operation Oryx history](https://www.phoenixzoo.org/about/)",
+      "## A desert specialist still needs a functioning habitat",
+      "The species is adapted to arid conditions, but tolerance is not limitless. IUCN identifies infrastructure development, overgrazing and increasingly severe drought as continuing pressures. Recovering numbers do not automatically restore movement routes or adequate grazing. Small founder populations also make careful breeding and population management important; producing more calves alone cannot replace the ecological conditions required for a lasting recovery. [IUCN: December 3, 2026 Red List update and mature wild population](https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red) [San Diego Zoo: oryx biology and conservation history](https://animals.sandiegozoo.org/animals/oryx)",
+      "## What the comeback teaches conservation",
+      "The oryx demonstrates that coordinated action can reverse an otherwise terminal trajectory when animals, habitat, expertise and long-term commitment remain available. It does not show that extinction is easy to repair or that captive breeding can substitute for protecting wild populations. Its achievement is precisely the sustained cooperation required to move from survival under human care to a growing life in the wild."
+    ],
+    "references": [
+      {
+        "name": "IUCN: December 3, 2026 Red List update and mature wild population",
+        "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red"
+      },
+      {
+        "name": "IUCN Species Survival Commission: historical reintroduction account, page 17",
+        "url": "https://portals.iucn.org/library/sites/library/files/documents/SSC-Species-003-En.pdf"
+      },
+      {
+        "name": "Phoenix Zoo: Operation Oryx history",
+        "url": "https://www.phoenixzoo.org/about/"
+      },
+      {
+        "name": "Saudi Press Agency: national recovery program, December 3, 2026",
+        "url": "https://www.spa.gov.sa/en/N2742273"
+      },
+      {
+        "name": "San Diego Zoo: oryx biology and conservation history",
+        "url": "https://animals.sandiegozoo.org/animals/oryx"
+      }
+    ],
+    "relatedSlugs": [
+      "de-extinction-bringing-extinct-animals-back-science",
+      "extinct-animals-lost-creatures-planet"
+    ],
+    "faq": [
+      {
+        "question": "Was the Arabian oryx completely extinct?",
+        "answer": "No. It disappeared from the wild but survived under human care."
+      },
+      {
+        "question": "When did reintroduction begin?",
+        "answer": "IUCN’s historical account records ten released in Oman on January 31, 1982."
+      },
+      {
+        "question": "What is its current IUCN category?",
+        "answer": "Near Threatened, following the December 3, 2026 update."
+      },
+      {
+        "question": "How many live in the wild?",
+        "answer": "IUCN reports more than 1,200 mature individuals; that is not a count of all ages or captive animals."
+      },
+      {
+        "question": "Is the recovery secure forever?",
+        "answer": "No. Habitat pressure, drought and continued management needs remain."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "749",
+    "slug": "japan-lost-wallets-police-property-system",
+    "title": "Why lost wallets so often find their way home in Japan",
+    "seoTitle": "Japan’s lost wallets: how the return system works",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Tokyo’s 2025 police figures reveal how lost wallets are returned. Kōban, transport offices, social norms and the limits of recovery statistics explained.",
+    "excerpt": "Tokyo’s 2025 police figures reveal how lost wallets are returned. Kōban, transport offices, social norms and the limits of recovery statistics explained.",
+    "category": "World",
+    "schemaType": "Article",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-09",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/japan-lost-wallets-police-property-system.jpg",
+    "coverAlt": "AI editorial illustration of a Japanese police officer returning a wallet",
+    "headlineHighlights": {
+      "red": "Japan",
+      "gold": "lost wallets"
+    },
+    "tags": [
+      "Japan",
+      "World"
+    ],
+    "content": [
+      "A lost wallet in Japan can travel through an unusually organized chain: a finder, a shop or station employee, a neighbourhood police box and a specialist lost-property centre. Honest individual choices start that journey, but institutions help finish it. Tokyo’s official 2025 figures record 226,993 wallets returned to owners among 337,601 wallets whose handling was completed that year. That is about 67.2% of those processed wallets, not a nationwide probability that any lost wallet will come back. [Tokyo Metropolitan Police: 2025 lost-property tables, updated March 2, 2026](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)",
+      "## What the Tokyo statistics really measure",
+      "The Tokyo Metropolitan Police page, updated March 2, 2026, reports 4,538,244 found-property reports received in 2025. Cash handed in totalled ¥4,508,824,075. In the separate table of completed handling, ¥3,229,585,264 was returned to owners. These are Tokyo figures, not all-Japan totals. Received property and processed property are different administrative measures and should not be treated as a single matched group. [Tokyo Metropolitan Police: 2025 lost-property tables, updated March 2, 2026](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)",
+      "[[FEATURES51_749]]",
+      "## The system behind the reassuring stories",
+      "Japan’s National Police Agency tells finders to return property promptly or report it to a police station or police box. Inside a managed facility, the first contact is the manager. This creates a recognized destination for an object that would otherwise depend on improvised searches or online appeals. The owner can submit a lost-property report with identifying details, allowing police to compare the description with what was handed in. [Japan National Police Agency: reporting finds and finder rights](https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-institution.html) [Tokyo Metropolitan Police: lost-and-found guide](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html)",
+      "The kōban network lowers the practical barrier to reporting a find. Transport companies and large facilities also have their own collection points and transfer procedures. Tokyo Metro advises contacting the relevant station or its lost-and-found service because an item may remain with the operator before transfer to police. Searching the right organization at the right time matters; not every object immediately reaches one central database. [Tokyo Metropolitan Police: lost-and-found guide](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html) [Tokyo Metro: lost property enquiries](https://www.tokyometro.jp/lang_en/support/lost/index.html)",
+      "## Culture, rules and incentives work together",
+      "Legal scholar Mark D. West’s analysis of lost property in Japan argues that social norms interact with legal rules, institutions and incentives. The explanation is richer than saying a whole nationality is inherently honest. A familiar reporting routine can make returning an item seem both normal and achievable. It also gives the finder confidence that someone will take responsibility for the next step. [Mark D. West: Lost and Found, Law in Everyday Japan, 2005, chapter abstract](https://academic.oup.com/chicago-scholarship-online/book/28685/chapter-abstract/239439863)",
+      "Finders can have conditional rights, including a reward and, for some unclaimed property, eventual ownership. Reporting deadlines and exceptions apply. Police normally retain found property for three months from reporting, but certain items have different treatment and personal-information items are not simply handed over like unclaimed cash. These rules support cooperation; they are not permission to keep a wallet without reporting it. [Japan National Police Agency: reporting finds and finder rights](https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-institution.html) [Tokyo Metropolitan Police: three-month retention and exceptions](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/faq/lost_and_found/lost_and_found09.html)",
+      "### What the numbers cannot tell us",
+      "A wallet never reported lost and never handed in is absent from these tables. The processed-wallet return share therefore describes the system’s recorded workload, not all losses experienced by residents and tourists. Nor do the tables prove which cultural belief caused each return. They document a substantial recovery service while leaving room for failed searches, theft and items whose owners cannot be identified. [Tokyo Metropolitan Police: 2025 lost-property tables, updated March 2, 2026](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)",
+      "## What to do if your wallet goes missing",
+      "Contact the venue or transport operator, then report the loss to police with the likely time, route, wallet description and distinctive contents. Keep the report reference and follow the collection instructions, including identification requirements. Act separately to protect payment cards and important documents rather than assuming an eventual return. Japan’s system improves the route back, but it cannot promise that every wallet or every banknote will reach its owner. [Tokyo Metropolitan Police: lost-and-found guide](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html) [Tokyo Metro: lost property enquiries](https://www.tokyometro.jp/lang_en/support/lost/index.html)"
+    ],
+    "references": [
+      {
+        "name": "Tokyo Metropolitan Police: 2025 lost-property tables, updated March 2, 2026",
+        "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html"
+      },
+      {
+        "name": "Japan National Police Agency: reporting finds and finder rights",
+        "url": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-institution.html"
+      },
+      {
+        "name": "Tokyo Metropolitan Police: lost-and-found guide",
+        "url": "https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html"
+      },
+      {
+        "name": "Tokyo Metro: lost property enquiries",
+        "url": "https://www.tokyometro.jp/lang_en/support/lost/index.html"
+      },
+      {
+        "name": "Mark D. West: Lost and Found, Law in Everyday Japan, 2005, chapter abstract",
+        "url": "https://academic.oup.com/chicago-scholarship-online/book/28685/chapter-abstract/239439863"
+      },
+      {
+        "name": "Tokyo Metropolitan Police: three-month retention and exceptions",
+        "url": "https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/faq/lost_and_found/lost_and_found09.html"
+      }
+    ],
+    "relatedSlugs": [
+      "why-japanese-students-clean-their-schools",
+      "japan-samurai-meiji-restoration-modern-empire-history"
+    ],
+    "faq": [
+      {
+        "question": "Does every lost wallet return in Japan?",
+        "answer": "No. The system cannot guarantee recovery or preservation of every item."
+      },
+      {
+        "question": "Is 67.2% a nationwide recovery probability?",
+        "answer": "No. It is calculated from Tokyo’s 2025 processed-wallet table, not all losses nationwide."
+      },
+      {
+        "question": "What is a kōban?",
+        "answer": "A neighbourhood police box that can receive reports and found property."
+      },
+      {
+        "question": "Should I contact the railway first?",
+        "answer": "If the item was lost on its service, contact the operator as well as reporting the loss appropriately."
+      },
+      {
+        "question": "How long do police keep property?",
+        "answer": "Normally three months after reporting, with exceptions depending on the item."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "750",
+    "slug": "honey-badger-anatomy-behaviour-venom-resistance",
+    "title": "The honey badger: the science behind one of nature’s most fearless animals",
+    "seoTitle": "Honey badger: anatomy, behaviour and venom resistance",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Why honey badgers are hard to attack, how certain toxin resistance works, and why intelligence, fearlessness and immunity claims need careful evidence.",
+    "excerpt": "Why honey badgers are hard to attack, how certain toxin resistance works, and why intelligence, fearlessness and immunity claims need careful evidence.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-09",
+    "lastUpdated": "2026-12-09",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/honey-badger-anatomy-behaviour-venom-resistance.jpg",
+    "coverAlt": "AI-assisted scientific illustration of a honey badger standing on a rock",
+    "headlineHighlights": {
+      "red": "honey badger",
+      "gold": "science"
+    },
+    "tags": [
+      "honey badger",
+      "Science"
+    ],
+    "content": [
+      "The honey badger, Mellivora capensis, is a small carnivore with a powerful defence system, not an animal beyond the reach of injury or death. Its reputation for fearlessness combines real adaptations with dramatic storytelling. Tough, loose skin, strong claws, a defensive scent and resistance to some snake toxins can make it a difficult opponent. None proves that it feels no fear, survives every bite or routinely defeats any larger predator. [San Diego Zoo: honey badger anatomy, size and behaviour](https://animals.sandiegozoo.org/animals/honey-badger-ratel) [Begg field researchers: evidence and limits of honey-badger claims](https://www.honeybadger.com/faq.html)",
+      "## Anatomy built for digging and defence",
+      "A honey badger is a mustelid, related to otters and other members of the weasel family, rather than a miniature bear. Its compact body, short strong legs and long foreclaws suit digging for food and shelter. San Diego Zoo lists an adult weight range of roughly 6.2 to 13.6 kilograms. The familiar pale back and dark underside are useful identifying features, but appearance alone cannot tell an observer how a particular individual will behave. [San Diego Zoo: honey badger anatomy, size and behaviour](https://animals.sandiegozoo.org/animals/honey-badger-ratel)",
+      "[[FEATURES51_750]]",
+      "Loose skin allows considerable movement when an attacker grabs the animal, helping it turn and bite back. Strong jaws and teeth add to the defence. Anal scent glands provide another deterrent. These features can increase the cost of attacking a ratel and make retreat a sensible choice for an opponent. They are protective adaptations, not armour that makes every part of the body equally safe. [San Diego Zoo: honey badger anatomy, size and behaviour](https://animals.sandiegozoo.org/animals/honey-badger-ratel) [Begg field researchers: evidence and limits of honey-badger claims](https://www.honeybadger.com/faq.html)",
+      "## A versatile hunter, not just a honey eater",
+      "Honey badgers forage for rodents, reptiles, insects and other available prey; bee brood is an important attraction at hives. A 2003 Journal of Zoology study followed nine habituated free-living individuals in the southern Kalahari, examining diet and foraging differences across seasons and sexes. That is systematic field observation, rather than a compilation of spectacular encounters. It also shows why findings from one habitat should not automatically describe every population across Africa and Asia. [South African National Biodiversity Institute: honey badger natural history](https://www.sanbi.org/animal-of-the-week/honey-badger/) [Begg and colleagues: 2003 field study, Journal of Zoology, DOI 10.1017/S0952836903003789](https://www.honeybadger.com/pdfs/diet.pdf)",
+      "## What genetic resistance to snake toxins means",
+      "A 2015 Toxicon study by Danielle Drabeck and colleagues compared mammalian sequences of the muscle nicotinic acetylcholine receptor. Some snake alpha-neurotoxins bind this receptor and interfere with neuromuscular signalling. The researchers identified independently evolved amino-acid changes in honey badgers, hedgehogs and pigs at the toxin-binding site. A positively charged replacement can impede toxin binding, offering a molecular explanation for resistance to this toxin class. [Drabeck and colleagues: 2015 receptor study, Toxicon, PMID 25796346](https://pubmed.ncbi.nlm.nih.gov/25796346/)",
+      "This is not a demonstration of immunity to every snake venom. Venoms contain mixtures with different targets, and tissue damage can occur through other mechanisms. Sequence and molecular evidence do not establish a universal safe dose for a living animal. The result concerns a specific receptor interaction, not a licence to assume a bitten badger is uninjured or to expose animals to snakes for entertainment. [Drabeck and colleagues: 2015 receptor study, Toxicon, PMID 25796346](https://pubmed.ncbi.nlm.nih.gov/25796346/)",
+      "### Intelligence: separate learning from a viral legend",
+      "Flexible foraging, exploration and learning make honey badgers interesting animals to observe. Youngsters spend a long period with their mothers while acquiring skills. But the field diet study was not an intelligence test, and a memorable captive escape cannot rank the entire species against other mammals. Claims of exceptional problem solving need repeatable observations and clear tasks, not simply a video interpreted as proof of human-like planning. [San Diego Zoo: honey badger anatomy, size and behaviour](https://animals.sandiegozoo.org/animals/honey-badger-ratel) [South African National Biodiversity Institute: honey badger natural history](https://www.sanbi.org/animal-of-the-week/honey-badger/) [Begg and colleagues: 2003 field study, Journal of Zoology, DOI 10.1017/S0952836903003789](https://www.honeybadger.com/pdfs/diet.pdf)",
+      "## Neither fearless nor invincible is a scientific measurement",
+      "Field researchers report honey badgers killed by predators and even fatal bee attacks. Skin is not bulletproof, and survival in one recorded encounter does not guarantee survival in the next. A defensive display can reflect a response to immediate danger, not an absence of fear. The more accurate achievement is evolutionary: several useful defences working together in an animal that still faces real trade-offs and risks. [Begg field researchers: evidence and limits of honey-badger claims](https://www.honeybadger.com/faq.html)",
+      "## Coexistence beats confrontation",
+      "Raids on beehives can create conflict with people. Raised and properly secured hives can reduce losses without killing the animal. Give wild honey badgers space and avoid feeding or cornering them. Understanding their adaptations makes them more remarkable, not less: a successful small predator does not need supernatural powers to deserve protection. [Begg field researchers: evidence and limits of honey-badger claims](https://www.honeybadger.com/faq.html) [South African National Biodiversity Institute: honey badger natural history](https://www.sanbi.org/animal-of-the-week/honey-badger/)"
+    ],
+    "references": [
+      {
+        "name": "San Diego Zoo: honey badger anatomy, size and behaviour",
+        "url": "https://animals.sandiegozoo.org/animals/honey-badger-ratel"
+      },
+      {
+        "name": "Begg field researchers: evidence and limits of honey-badger claims",
+        "url": "https://www.honeybadger.com/faq.html"
+      },
+      {
+        "name": "South African National Biodiversity Institute: honey badger natural history",
+        "url": "https://www.sanbi.org/animal-of-the-week/honey-badger/"
+      },
+      {
+        "name": "Begg and colleagues: 2003 field study, Journal of Zoology, DOI 10.1017/S0952836903003789",
+        "url": "https://www.honeybadger.com/pdfs/diet.pdf"
+      },
+      {
+        "name": "Drabeck and colleagues: 2015 receptor study, Toxicon, PMID 25796346",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25796346/"
+      }
+    ],
+    "relatedSlugs": [
+      "crows-intelligence-tools-memory-science",
+      "african-safaris-wildlife-conservation-travel"
+    ],
+    "faq": [
+      {
+        "question": "Is a honey badger immune to every snake venom?",
+        "answer": "No. The genetic evidence concerns a particular receptor and certain alpha-neurotoxins."
+      },
+      {
+        "question": "Is its skin bulletproof?",
+        "answer": "No. Tough skin is a protective adaptation, not invulnerable armour."
+      },
+      {
+        "question": "Is it a bear?",
+        "answer": "No. It belongs to the mustelid family."
+      },
+      {
+        "question": "Do viral escapes prove exceptional intelligence?",
+        "answer": "They can illustrate behaviour, but do not replace repeatable comparative tests."
+      },
+      {
+        "question": "Do honey badgers eat only honey?",
+        "answer": "No. They eat diverse prey and seek nutritious bee brood at hives."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
     "id": "741",
     "slug": "liverpool-bezos-backed-1892-holdings-regulatory-approval-2026",
     "title": "Jeff Bezos-backed investment in Liverpool receives regulatory approval",

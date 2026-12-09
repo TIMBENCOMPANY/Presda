@@ -8,6 +8,154 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[FEATURES51_746]]": {
+    "caption": "One Retail: figures and their status",
+    "headers": [
+      "Figure",
+      "What it represents"
+    ],
+    "rows": [
+      [
+        "240 points of sale",
+        "Company-reported multibrand network"
+      ],
+      [
+        "MAD 800 million",
+        "2026 revenue forecast"
+      ],
+      [
+        "1,000 points; MAD 10 billion",
+        "2030 targets, not achieved results"
+      ],
+      [
+        "Hakimi’s stake and amount",
+        "Not disclosed"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FEATURES51_747]]": {
+    "caption": "The Jordan Assist: verified facts",
+    "headers": [
+      "Fact",
+      "Scope"
+    ],
+    "rows": [
+      [
+        "Gift",
+        "$20 million from Michael Jordan"
+      ],
+      [
+        "Announcement",
+        "December 7, 2026"
+      ],
+      [
+        "Beneficiaries",
+        "Eligible former NBA and ABA players and families"
+      ],
+      [
+        "About 500 helped",
+        "Historical fund total, not new gift recipients"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FEATURES51_748]]": {
+    "caption": "Arabian oryx: dated conservation milestones",
+    "headers": [
+      "Date",
+      "Evidence"
+    ],
+    "rows": [
+      [
+        "1962",
+        "Operation Oryx began"
+      ],
+      [
+        "1972",
+        "Original wild population lost"
+      ],
+      [
+        "January 31, 1982",
+        "Ten animals released in Oman"
+      ],
+      [
+        "2011",
+        "IUCN: Endangered to Vulnerable"
+      ],
+      [
+        "December 3, 2026",
+        "Near Threatened; more than 1,200 mature wild individuals"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FEATURES51_749]]": {
+    "caption": "Tokyo Metropolitan Police: calendar-year 2025 records",
+    "headers": [
+      "Measure",
+      "Recorded amount"
+    ],
+    "rows": [
+      [
+        "Wallets with completed handling",
+        "337,601"
+      ],
+      [
+        "Wallets returned to owners",
+        "226,993, about 67.2% of processed wallets"
+      ],
+      [
+        "Cash received",
+        "¥4,508,824,075"
+      ],
+      [
+        "Cash returned in completed handling",
+        "¥3,229,585,264"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FEATURES51_750]]": {
+    "caption": "Honey badger: evidence and its limits",
+    "headers": [
+      "Feature",
+      "What evidence supports"
+    ],
+    "rows": [
+      [
+        "Adult mass",
+        "About 6.2–13.6 kg, San Diego Zoo range"
+      ],
+      [
+        "Loose skin and claws",
+        "Defence and digging, not invulnerability"
+      ],
+      [
+        "2015 receptor study",
+        "Changes at an alpha-neurotoxin binding site"
+      ],
+      [
+        "2003 field study",
+        "Nine free-living animals; diet and foraging"
+      ],
+      [
+        "Intelligence claims",
+        "Anecdotes do not establish a species-wide ranking"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[NEWS50_741]]": {
     "caption": "Investment: verified structure and reported figures",
     "headers": [

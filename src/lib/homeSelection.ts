@@ -5,6 +5,11 @@ import type { Locale } from "@/lib/i18n/routing";
 // Homepage editorial placements only. Category selections remain independent.
 export const homeBreakingSlug = "cas-morocco-senegal-afcon-2025-verdict";
 export const homeHeroSlugs = [
+  "achraf-hakimi-one-retail-investment-morocco",
+  "michael-jordan-20-million-jordan-assist-former-players",
+  "arabian-oryx-extinct-wild-conservation-comeback",
+  "japan-lost-wallets-police-property-system",
+  "honey-badger-anatomy-behaviour-venom-resistance",
   "nasa-roman-space-telescope-first-images-december-2026",
   "liverpool-bezos-backed-1892-holdings-regulatory-approval-2026",
   "doordash-2026-data-breach-273-million-email-addresses",
@@ -15,12 +20,7 @@ export const homeHeroSlugs = [
   "eisenkot-government-announcement-netanyahu-knesset-2026",
   "kimi-antonelli-2026-formula-one-world-champion",
   "cristiano-ronaldo-son-ufc-fight-night-riyadh-2026",
-  "finland-independence-day-2026-109-years",
-  "achraf-hakimi-caf-african-player-year-2026",
-  "michael-caine-dies-93-cinema-legacy",
-  "arnold-schwarzenegger-santa-man-with-the-bag",
-  "yusra-mardini-sea-rescue-refugee-olympics",
-  "sylvester-stallone-rocky-life-changing-film"
+  "finland-independence-day-2026-109-years"
 ] as const;
 
 // Keep the existing latest/more feeds independent of this carousel-only change.

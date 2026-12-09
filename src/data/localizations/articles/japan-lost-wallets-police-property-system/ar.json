@@ -1,0 +1,166 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/japan-lost-wallets-police-property-system/",
+  "path": "/ar/articles/japan-lost-wallets-police-property-system/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-09",
+    "terminologyChecked": true
+  },
+  "title": "لماذا تعود المحافظ المفقودة كثيرا إلى أصحابها في اليابان؟",
+  "seoTitle": "المحافظ المفقودة في اليابان: كيف تعمل منظومة الاسترجاع؟",
+  "seoTitleAbsolute": true,
+  "description": "أرقام شرطة طوكيو لعام 2025 تشرح إعادة المحافظ. دور مخافر كوبان وشركات النقل والقواعد الاجتماعية وحدود إحصاءات الاسترجاع.",
+  "excerpt": "أرقام شرطة طوكيو لعام 2025 تشرح إعادة المحافظ. دور مخافر كوبان وشركات النقل والقواعد الاجتماعية وحدود إحصاءات الاسترجاع.",
+  "headlineHighlights": {
+    "red": "اليابان",
+    "gold": "المحافظ المفقودة"
+  },
+  "keywords": [
+    "اليابان",
+    "المحافظ المفقودة"
+  ],
+  "searchIntent": "أرقام شرطة طوكيو لعام 2025 تشرح إعادة المحافظ. دور مخافر كوبان وشركات النقل والقواعد الاجتماعية وحدود إحصاءات الاسترجاع.",
+  "category": "World",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "image": {
+    "src": "/articles/japan-lost-wallets-police-property-system.jpg",
+    "alt": "رسم تحريري بالذكاء الاصطناعي لشرطي ياباني يعيد محفظة",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "قد تمر المحفظة المفقودة في اليابان بسلسلة منظمة: من يجدها، وموظف متجر أو محطة، ومخفر حي، ثم مركز متخصص للمفقودات. تبدأ الأمانة الفردية المسار وتساعد المؤسسات على إكماله. وتسجل طوكيو في 2025 إعادة 226993 محفظة لأصحابها من 337601 محفظة أنجز التعامل معها، أي نحو 67.2%. وليست هذه احتمالية وطنية لعودة كل محفظة تضيع. [المصدر · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)"
+    },
+    {
+      "type": "heading",
+      "text": "ما الذي تقيسه أرقام طوكيو؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تورد صفحة شرطة العاصمة المحدثة في 2 مارس 2026 تلقي 4538244 بلاغا عن معثورات في 2025، وتسلم 4508824075 ينا نقدا. وفي جدول منفصل للمعالجة المنجزة أعيد 3229585264 ينا للأصحاب. والأرقام تخص طوكيو لا اليابان كلها، ولا تمثل المعثورات المستلمة والمعالجة مجموعة واحدة متطابقة. [المصدر · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[FEATURES51_749]]",
+      "caption": "شرطة طوكيو: سجلات السنة التقويمية 2025",
+      "headings": [
+        "المقياس",
+        "القيمة المسجلة"
+      ],
+      "rows": [
+        [
+          "المحافظ المنجزة معالجتها",
+          "337601"
+        ],
+        [
+          "المحافظ المعادة لأصحابها",
+          "226993، نحو 67.2% من المعالجة"
+        ],
+        [
+          "النقد المستلم",
+          "4508824075 ينا"
+        ],
+        [
+          "النقد المعاد ضمن المعالجة المنجزة",
+          "3229585264 ينا"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "المنظومة وراء قصص الاسترجاع"
+    },
+    {
+      "type": "paragraph",
+      "text": "تطلب وكالة الشرطة الوطنية إعادة الشيء سريعا أو إبلاغ مركز شرطة أو مخفر به، والتسليم للمسؤول إذا عثر عليه داخل منشأة مدارة. ويوفر ذلك وجهة معروفة بدلا من البحث العشوائي أو النداءات الإلكترونية. ويستطيع المالك تقديم بلاغ فقد بتفاصيل تعريفية تقارنها الشرطة بما تسلمته. [المصدر · www.npa.go.jp](https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-institution.html) [المصدر · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تسهل شبكة مخافر كوبان تسليم المعثورات، ولشركات النقل والمنشآت الكبرى نقاط جمع وإجراءات إحالة خاصة. وتنصح طوكيو مترو بالتواصل مع المحطة أو خدمة المفقودات، لأن الغرض قد يبقى لدى المشغل قبل إحالته للشرطة. لذلك يهم اختيار الجهة والوقت المناسبين؛ فليس كل غرض يصل فورا إلى قاعدة مركزية واحدة. [المصدر · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html) [المصدر · www.tokyometro.jp](https://www.tokyometro.jp/lang_en/support/lost/index.html)"
+    },
+    {
+      "type": "heading",
+      "text": "تفاعل الثقافة والقواعد والحوافز"
+    },
+    {
+      "type": "paragraph",
+      "text": "يربط تحليل الباحث القانوني مارك دي ويست المعايير الاجتماعية بالقواعد والمؤسسات والحوافز. وهو تفسير أدق من نسبة أمانة فطرية إلى جنسية كاملة. فقد يجعل المسار المألوف إعادة الشيء سلوكا عاديا وممكنا، ويطمئن من وجده بأن جهة ستتولى الخطوة التالية. [المصدر · academic.oup.com](https://academic.oup.com/chicago-scholarship-online/book/28685/chapter-abstract/239439863)"
+    },
+    {
+      "type": "paragraph",
+      "text": "قد تكون لمن يعثر على الشيء حقوق مشروطة، منها مكافأة وربما ملكية لاحقة لبعض غير المطالب به، مع آجال واستثناءات. وتحتفظ الشرطة عادة بالمعثورات ثلاثة أشهر من الإبلاغ، لكن لبعضها معاملة مختلفة، ولا تسلم بيانات الهوية كالمال غير المسترد. وتدعم القواعد التعاون، ولا تبيح الاحتفاظ بمحفظة دون إبلاغ. [المصدر · www.npa.go.jp](https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-institution.html) [المصدر · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/faq/lost_and_found/lost_and_found09.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "ما الذي لا تقوله الأرقام؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "لا تظهر في الجداول محفظة لم يبلغ عن ضياعها ولم تسلم. ولذلك تصف نسبة الإعادة عبء العمل المسجل لا كل خسائر السكان والزوار. ولا تثبت الأرقام أي معتقد ثقافي سبب كل إعادة. وهي توثق خدمة استرجاع كبيرة، دون إنكار البحث الفاشل أو السرقة أو تعذر تحديد المالك. [المصدر · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)"
+    },
+    {
+      "type": "heading",
+      "text": "ماذا تفعل إذا فقدت محفظتك؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "تواصل مع المكان أو شركة النقل ثم قدم للشرطة وقت الفقد والمسار المحتمل ووصف المحفظة ومحتويات مميزة. احتفظ برقم البلاغ واتبع تعليمات الاستلام وإثبات الهوية. واتخذ خطوات مستقلة لحماية البطاقات والوثائق المهمة بدلا من انتظار عودة مفترضة. تسهل المنظومة طريق الرجوع، لكنها لا تضمن كل محفظة أو ورقة نقدية. [المصدر · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html) [المصدر · www.tokyometro.jp](https://www.tokyometro.jp/lang_en/support/lost/index.html)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · www.keishicho.metro.tokyo.lg.jp",
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html"
+    },
+    {
+      "label": "المصدر · www.npa.go.jp",
+      "url": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-institution.html"
+    },
+    {
+      "label": "المصدر · www.keishicho.metro.tokyo.lg.jp",
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html"
+    },
+    {
+      "label": "المصدر · www.tokyometro.jp",
+      "url": "https://www.tokyometro.jp/lang_en/support/lost/index.html"
+    },
+    {
+      "label": "المصدر · academic.oup.com",
+      "url": "https://academic.oup.com/chicago-scholarship-online/book/28685/chapter-abstract/239439863"
+    },
+    {
+      "label": "المصدر · www.keishicho.metro.tokyo.lg.jp",
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/faq/lost_and_found/lost_and_found09.html"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل تعود كل محفظة في اليابان؟",
+      "answer": "لا. لا تضمن المنظومة استرجاع كل شيء."
+    },
+    {
+      "question": "هل 67.2% معدل وطني؟",
+      "answer": "لا. نسبة مشتقة من المحافظ المعالجة في طوكيو عام 2025، لا من كل حالات الفقد."
+    },
+    {
+      "question": "ما كوبان؟",
+      "answer": "مخفر شرطة حي يستقبل البلاغات والمعثورات."
+    },
+    {
+      "question": "هل أتصل بشركة القطار؟",
+      "answer": "نعم إذا فقد الغرض في شبكتها، مع اتباع الإبلاغ الشرطي المناسب."
+    },
+    {
+      "question": "كم تحفظ الشرطة المعثورات؟",
+      "answer": "عادة ثلاثة أشهر من الإبلاغ مع استثناءات حسب الغرض."
+    }
+  ],
+  "readingTimeMinutes": 3
+}

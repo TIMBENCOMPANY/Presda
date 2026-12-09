@@ -1,0 +1,166 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/japan-lost-wallets-police-property-system/",
+  "path": "/es/articles/japan-lost-wallets-police-property-system/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-09",
+    "terminologyChecked": true
+  },
+  "title": "Por qué las carteras perdidas vuelven tan a menudo a sus dueños en Japón",
+  "seoTitle": "Japón: cómo regresan las carteras perdidas a sus dueños",
+  "seoTitleAbsolute": true,
+  "description": "Datos policiales de Tokio de 2025, puestos kōban, transportistas y normas sociales. Cómo funciona la devolución y qué no pueden demostrar las cifras.",
+  "excerpt": "Datos policiales de Tokio de 2025, puestos kōban, transportistas y normas sociales. Cómo funciona la devolución y qué no pueden demostrar las cifras.",
+  "headlineHighlights": {
+    "red": "Japón",
+    "gold": "carteras perdidas"
+  },
+  "keywords": [
+    "Japón",
+    "carteras perdidas"
+  ],
+  "searchIntent": "Datos policiales de Tokio de 2025, puestos kōban, transportistas y normas sociales. Cómo funciona la devolución y qué no pueden demostrar las cifras.",
+  "category": "World",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "image": {
+    "src": "/articles/japan-lost-wallets-police-property-system.jpg",
+    "alt": "Ilustración editorial de IA de un policía japonés devolviendo una cartera",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Una cartera perdida en Japón puede pasar por una cadena organizada: quien la encuentra, un empleado, un puesto policial de barrio y un centro especializado. La honestidad inicia el recorrido; las instituciones ayudan a completarlo. Tokio registra en 2025 unas 226.993 carteras devueltas entre 337.601 cuyo tratamiento terminó ese año: aproximadamente el 67,2%. No es la probabilidad nacional de recuperar cualquier cartera perdida. [Fuente · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué miden las cifras de Tokio"
+    },
+    {
+      "type": "paragraph",
+      "text": "La página policial, actualizada el 2 de marzo de 2026, registra 4.538.244 avisos de objetos encontrados recibidos en 2025 y 4.508.824.075 yenes entregados. Otra tabla, de tratamientos finalizados, recoge 3.229.585.264 yenes devueltos. Son datos de Tokio, no de todo Japón. Recepción y resolución son medidas administrativas distintas, no una única cohorte. [Fuente · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[FEATURES51_749]]",
+      "caption": "Policía de Tokio: registros del año 2025",
+      "headings": [
+        "Medida",
+        "Valor registrado"
+      ],
+      "rows": [
+        [
+          "Carteras con tratamiento finalizado",
+          "337.601"
+        ],
+        [
+          "Carteras devueltas",
+          "226.993, aproximadamente el 67,2% de las procesadas"
+        ],
+        [
+          "Efectivo recibido",
+          "4.508.824.075 yenes"
+        ],
+        [
+          "Efectivo devuelto en tratamientos finalizados",
+          "3.229.585.264 yenes"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "El sistema detrás de las buenas historias"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Agencia Nacional de Policía pide devolver el objeto pronto o comunicarlo a una comisaría o puesto. En una instalación gestionada, corresponde avisar al responsable. Así existe un destino reconocido en vez de búsquedas improvisadas. El propietario puede presentar una declaración con detalles que permitan compararla con los objetos entregados. [Fuente · www.npa.go.jp](https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-institution.html) [Fuente · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La red kōban facilita entregar lo encontrado. Transportistas y grandes instalaciones tienen servicios y procedimientos propios. Tokyo Metro recomienda consultar la estación o su centro porque el objeto puede seguir con el operador antes de llegar a la policía. Importan el organismo y el momento: no todo aparece inmediatamente en una base central. [Fuente · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html) [Fuente · www.tokyometro.jp](https://www.tokyometro.jp/lang_en/support/lost/index.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Cultura, normas e incentivos se combinan"
+    },
+    {
+      "type": "paragraph",
+      "text": "El análisis del jurista Mark D. West relaciona normas sociales, reglas legales, instituciones e incentivos. Es más preciso que atribuir honestidad innata a toda una nacionalidad. Un procedimiento conocido hace que devolver parezca normal y realizable, y da confianza en que alguien se encargará del siguiente paso. [Fuente · academic.oup.com](https://academic.oup.com/chicago-scholarship-online/book/28685/chapter-abstract/239439863)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Quien encuentra puede tener derechos condicionados, como recompensa y, para ciertos bienes no reclamados, propiedad posterior. Hay plazos y excepciones. La retención policial normal es de tres meses tras comunicarlo, con tratamientos particulares. Los objetos con datos personales no se entregan como efectivo no reclamado. Las reglas no autorizan quedarse una cartera sin avisar. [Fuente · www.npa.go.jp](https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-institution.html) [Fuente · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/faq/lost_and_found/lost_and_found09.html)"
+    },
+    {
+      "type": "subheading",
+      "text": "Qué no dicen los números"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una cartera nunca declarada ni entregada queda fuera. La proporción devuelta describe actividad registrada, no todas las pérdidas de residentes y turistas. Tampoco prueba qué creencia cultural motivó cada devolución. Documenta un servicio importante sin borrar búsquedas fallidas, robos o propietarios imposibles de identificar. [Fuente · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué hacer si pierde la cartera"
+    },
+    {
+      "type": "paragraph",
+      "text": "Contacte el lugar o transportista y denuncie la pérdida con hora, recorrido, descripción y contenido distintivo. Conserve la referencia y siga instrucciones de recogida e identificación. Proteja aparte tarjetas y documentos sin esperar una devolución supuesta. El sistema facilita el regreso, pero no garantiza cada cartera ni cada billete. [Fuente · www.keishicho.metro.tokyo.lg.jp](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html) [Fuente · www.tokyometro.jp](https://www.tokyometro.jp/lang_en/support/lost/index.html)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.keishicho.metro.tokyo.lg.jp",
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html"
+    },
+    {
+      "label": "Fuente · www.npa.go.jp",
+      "url": "https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-institution.html"
+    },
+    {
+      "label": "Fuente · www.keishicho.metro.tokyo.lg.jp",
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html"
+    },
+    {
+      "label": "Fuente · www.tokyometro.jp",
+      "url": "https://www.tokyometro.jp/lang_en/support/lost/index.html"
+    },
+    {
+      "label": "Fuente · academic.oup.com",
+      "url": "https://academic.oup.com/chicago-scholarship-online/book/28685/chapter-abstract/239439863"
+    },
+    {
+      "label": "Fuente · www.keishicho.metro.tokyo.lg.jp",
+      "url": "https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/faq/lost_and_found/lost_and_found09.html"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Vuelve toda cartera perdida en Japón?",
+      "answer": "No. El sistema no garantiza la recuperación."
+    },
+    {
+      "question": "¿El 67,2% es una probabilidad nacional?",
+      "answer": "No. Procede de carteras procesadas en Tokio en 2025, no de todas las pérdidas del país."
+    },
+    {
+      "question": "¿Qué es un kōban?",
+      "answer": "Un puesto policial de barrio que recibe avisos y objetos encontrados."
+    },
+    {
+      "question": "¿Debo llamar al transportista?",
+      "answer": "Sí, si perdió el objeto en su servicio, además de informar a la policía cuando corresponda."
+    },
+    {
+      "question": "¿Cuánto conserva la policía los objetos?",
+      "answer": "Normalmente tres meses desde el aviso, con excepciones según el objeto."
+    }
+  ],
+  "readingTimeMinutes": 3
+}

@@ -1,0 +1,174 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/honey-badger-anatomy-behaviour-venom-resistance/",
+  "path": "/es/articles/honey-badger-anatomy-behaviour-venom-resistance/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-09",
+    "terminologyChecked": true
+  },
+  "title": "El tejón de la miel: la ciencia de uno de los animales más audaces",
+  "seoTitle": "Tejón de la miel: anatomía, conducta y resistencia al veneno",
+  "seoTitleAbsolute": true,
+  "description": "Piel, garras y resistencia a ciertas toxinas: la ciencia del tejón de la miel y los límites de las afirmaciones de inteligencia e invulnerabilidad.",
+  "excerpt": "Piel, garras y resistencia a ciertas toxinas: la ciencia del tejón de la miel y los límites de las afirmaciones de inteligencia e invulnerabilidad.",
+  "headlineHighlights": {
+    "red": "tejón de la miel",
+    "gold": "ciencia"
+  },
+  "keywords": [
+    "tejón de la miel",
+    "ciencia"
+  ],
+  "searchIntent": "Piel, garras y resistencia a ciertas toxinas: la ciencia del tejón de la miel y los límites de las afirmaciones de inteligencia e invulnerabilidad.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-09",
+  "updatedAt": "2026-12-09",
+  "image": {
+    "src": "/articles/honey-badger-anatomy-behaviour-venom-resistance.jpg",
+    "alt": "Ilustración científica asistida por IA de un tejón de la miel sobre una roca",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El tejón de la miel, Mellivora capensis, es un carnívoro pequeño con defensas potentes, no invulnerable a heridas o muerte. Su reputación mezcla adaptaciones reales con relatos espectaculares. Piel resistente y suelta, garras fuertes, olor defensivo y resistencia a ciertas toxinas lo hacen difícil de atacar. Nada demuestra ausencia de miedo, supervivencia a toda mordedura ni victoria sobre cualquier depredador mayor. [Fuente · animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/honey-badger-ratel) [Fuente · www.honeybadger.com](https://www.honeybadger.com/faq.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Anatomía para excavar y defenderse"
+    },
+    {
+      "type": "paragraph",
+      "text": "Es un mustélido, emparentado con nutrias y otros miembros de esa familia, no un oso diminuto. Cuerpo compacto, patas cortas fuertes y largas garras anteriores facilitan buscar comida y refugio. San Diego Zoo indica unos 6,2 a 13,6 kg en adultos. El lomo claro y la zona inferior oscura ayudan a identificarlo, sin predecir la conducta individual. [Fuente · animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/honey-badger-ratel)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[FEATURES51_750]]",
+      "caption": "Tejón de la miel: evidencia y límites",
+      "headings": [
+        "Rasgo",
+        "Alcance de la evidencia"
+      ],
+      "rows": [
+        [
+          "Masa adulta",
+          "Unos 6,2–13,6 kg según San Diego Zoo"
+        ],
+        [
+          "Piel suelta y garras",
+          "Defensa y excavación, no invulnerabilidad"
+        ],
+        [
+          "Estudio receptor de 2015",
+          "Cambios en unión de alfa-neurotoxinas"
+        ],
+        [
+          "Estudio de campo de 2003",
+          "Nueve animales libres; dieta y búsqueda"
+        ],
+        [
+          "Inteligencia",
+          "Las anécdotas no clasifican a toda la especie"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "La piel suelta permite girarse cuando lo sujetan y responder mordiendo. Mandíbulas, dientes y glándulas olorosas refuerzan la defensa. Aumentan el coste de atacarlo y pueden hacer conveniente que el adversario se retire. No son una armadura que proteja todas las partes del cuerpo por igual. [Fuente · animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/honey-badger-ratel) [Fuente · www.honeybadger.com](https://www.honeybadger.com/faq.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Un cazador versátil, no solo consumidor de miel"
+    },
+    {
+      "type": "paragraph",
+      "text": "Busca roedores, reptiles, insectos y otras presas; la cría de abejas lo atrae a las colmenas. Un estudio de Journal of Zoology de 2003 siguió nueve individuos libres habituados a observadores en el sur del Kalahari, comparando dieta y búsqueda según estación y sexo. Es observación sistemática, no una recopilación de peleas. Un hábitat tampoco representa todas las poblaciones de África y Asia. [Fuente · www.sanbi.org](https://www.sanbi.org/animal-of-the-week/honey-badger/) [Fuente · www.honeybadger.com](https://www.honeybadger.com/pdfs/diet.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué significa la resistencia genética a toxinas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un estudio de Toxicon de 2015, de Danielle Drabeck y colaboradores, comparó secuencias del receptor nicotínico muscular de acetilcolina. Algunas alfa-neurotoxinas se unen a él y alteran la señal neuromuscular. Identificó sustituciones evolucionadas independientemente en tejones de la miel, erizos y cerdos en el sitio de unión. Una carga positiva puede dificultar esa unión y explicar resistencia a esta clase de toxina. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/25796346/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "No demuestra inmunidad a todo veneno. Los venenos mezclan componentes con distintas dianas y pueden dañar tejidos por otras vías. La secuencia y el mecanismo molecular no establecen una dosis universalmente segura. Es una interacción concreta, no motivo para suponer ileso a un animal mordido ni organizar encuentros con serpientes. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/25796346/)"
+    },
+    {
+      "type": "subheading",
+      "text": "Inteligencia: distinguir aprendizaje y leyenda viral"
+    },
+    {
+      "type": "paragraph",
+      "text": "La exploración, flexibilidad alimentaria y aprendizaje lo hacen interesante. Las crías pasan un periodo largo con su madre adquiriendo habilidades. Pero el estudio de dieta no evaluó inteligencia y una fuga cautiva no clasifica a toda la especie frente a otros mamíferos. La resolución excepcional exige observaciones repetibles y tareas claras, no interpretar un vídeo como prueba de planificación humana. [Fuente · animals.sandiegozoo.org](https://animals.sandiegozoo.org/animals/honey-badger-ratel) [Fuente · www.sanbi.org](https://www.sanbi.org/animal-of-the-week/honey-badger/) [Fuente · www.honeybadger.com](https://www.honeybadger.com/pdfs/diet.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Ni valentía ni invulnerabilidad se prueban con una anécdota"
+    },
+    {
+      "type": "paragraph",
+      "text": "Investigadores de campo registran muertes por depredadores y ataques mortales de abejas. La piel no detiene balas y sobrevivir un encuentro no garantiza el siguiente. Una defensa intensa puede responder al peligro sin demostrar ausencia de miedo. El logro evolutivo es combinar varias defensas útiles manteniendo riesgos y limitaciones reales. [Fuente · www.honeybadger.com](https://www.honeybadger.com/faq.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Convivir en lugar de provocar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los asaltos a colmenas generan conflicto. Elevarlas y asegurarlas puede reducir pérdidas sin matar al animal. Mantenga distancia y no lo alimente ni acorrale. Comprender sus adaptaciones aumenta su interés: un pequeño depredador eficaz no necesita poderes sobrenaturales para merecer protección. [Fuente · www.honeybadger.com](https://www.honeybadger.com/faq.html) [Fuente · www.sanbi.org](https://www.sanbi.org/animal-of-the-week/honey-badger/)"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · animals.sandiegozoo.org",
+      "url": "https://animals.sandiegozoo.org/animals/honey-badger-ratel"
+    },
+    {
+      "label": "Fuente · www.honeybadger.com",
+      "url": "https://www.honeybadger.com/faq.html"
+    },
+    {
+      "label": "Fuente · www.sanbi.org",
+      "url": "https://www.sanbi.org/animal-of-the-week/honey-badger/"
+    },
+    {
+      "label": "Fuente · www.honeybadger.com",
+      "url": "https://www.honeybadger.com/pdfs/diet.pdf"
+    },
+    {
+      "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25796346/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Resiste todos los venenos de serpiente?",
+      "answer": "No. La evidencia genética afecta un receptor y ciertas alfa-neurotoxinas."
+    },
+    {
+      "question": "¿Su piel detiene balas?",
+      "answer": "No. Es una adaptación protectora, no armadura invulnerable."
+    },
+    {
+      "question": "¿Es un oso?",
+      "answer": "No. Pertenece a los mustélidos."
+    },
+    {
+      "question": "¿Una fuga prueba inteligencia excepcional?",
+      "answer": "Ilustra conducta, pero no sustituye pruebas comparativas repetibles."
+    },
+    {
+      "question": "¿Come solo miel?",
+      "answer": "No. Consume presas diversas y busca cría de abejas nutritiva en colmenas."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

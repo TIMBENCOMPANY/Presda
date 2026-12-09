@@ -101,6 +101,7 @@ const publishedPresdaCredits = new Set([
 ]);
 
 export function getImageRights(source: string): ImageRights {
+  if (["/articles/achraf-hakimi-one-retail-investment-morocco.jpg","/articles/michael-jordan-20-million-jordan-assist-former-players.jpg","/articles/arabian-oryx-extinct-wild-conservation-comeback.jpg","/articles/japan-lost-wallets-police-property-system.jpg","/articles/honey-badger-anatomy-behaviour-venom-resistance.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };
   if (["/articles/bryan-johnson-blueprint-lab.png","/articles/epstein-island-little-st-james-investigation.png","/articles/mafia-history-organized-crime-empire.png","/articles/megan-fox-subs-ai-editorial-illustration.png","/articles/sarco-capsule-assisted-dying-switzerland.png","/articles/sex-education-hero.png","/images/articles/travel-hidden-gems-2026.webp","/images/articles/thumbnails/travel-hidden-gems-2026.webp","/images/articles/valuable-companies-2026.webp","/images/articles/thumbnails/valuable-companies-2026.webp"].includes(source)) return { creditText: "PRESDA editorial graphic" };
   if (["/images/articles/saad-lamjarred-french-court-cases.jpg","/images/articles/thumbnails/saad-lamjarred-french-court-cases.webp"].includes(source)) return { creditText: "PRESDA editorial graphic" };
   if (["/images/editorial/jon-snow-morocco.jpg","/images/editorial/achraf-hakimi-trophies.jpg"].includes(source)) return { creditText: "PRESDA editorial graphic" };
