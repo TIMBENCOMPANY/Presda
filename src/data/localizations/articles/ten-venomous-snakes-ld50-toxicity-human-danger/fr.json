@@ -1,0 +1,274 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/ten-venomous-snakes-ld50-toxicity-human-danger/",
+  "path": "/fr/articles/ten-venomous-snakes-ld50-toxicity-human-danger/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-11",
+    "terminologyChecked": true
+  },
+  "title": "10 serpents venimeux : comprendre la toxicité",
+  "seoTitle": "10 serpents venimeux : DL50, toxicité et danger humain",
+  "seoTitleAbsolute": true,
+  "description": "Dix serpents comparés selon un même protocole historique de DL50 chez la souris, avec les limites des classements et le risque réel pour l’être humain.",
+  "excerpt": "Dix serpents comparés selon un même protocole historique de DL50 chez la souris, avec les limites des classements et le risque réel pour l’être humain.",
+  "headlineHighlights": {
+    "red": "10 serpents venimeux",
+    "gold": "toxicité"
+  },
+  "keywords": [
+    "10 serpents venimeux",
+    "classements"
+  ],
+  "searchIntent": "Dix serpents comparés selon un même protocole historique de DL50 chez la souris, avec les limites des classements et le risque réel pour l’être humain.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "image": {
+    "src": "/articles/ten-venomous-snakes-ld50-toxicity-human-danger.jpg",
+    "alt": "Composition assistée par IA de plusieurs serpents dans un décor boisé",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Quel serpent est le plus venimeux ? Tout dépend de la mesure. Le venin du taïpan du désert est extrêmement puissant dans les tests sur souris, sans que l’espèce cause pour autant le plus de décès humains. Cet article présente dix serpents venimeux et une série historique de mesures DL50 réellement comparables. Ce n’est pas un classement mondial définitif : l’étude n’a pas testé toutes les espèces et la létalité au laboratoire diffère du risque encouru par une personne. [Source · australian.museum](https://australian.museum/learn/animals/reptiles/inland-taipan/) [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que mesure la DL50"
+    },
+    {
+      "type": "paragraph",
+      "text": "La DL50 est la dose censée tuer la moitié d’une population expérimentale dans des conditions définies. Plus elle est faible, plus la puissance létale est élevée dans cet essai. L’étude de Broad, Sutherland et Coulter de 1979 utilisait des injections sous-cutanées chez des souris de 18 à 21 grammes. Le tableau reprend uniquement la colonne en solution saline, en milligrammes par kilogramme de souris. Il ne mélange ni voie intraveineuse, ni diluants, ni études différentes. Ce sont des estimations historiques, pas des doses létales humaines. [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dans cette même étude, l’ajout d’albumine bovine modifiait certaines estimations : 0,025 mg/kg en solution saline contre 0,010 avec albumine pour le taïpan du désert. Cela montre pourquoi un chiffre isolé exige son protocole. Échantillonnage, composition du venin, modèle animal et incertitude statistique comptent aussi. L’article donne des limites de confiance ; nos valeurs centrales arrondies facilitent la lecture, sans établir une toxicité immuable pour chaque animal. [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Dix serpents, plusieurs façons de comprendre le venin"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[FEATURES53_754]]",
+      "caption": "DL50 historiques comparables, sans classement mondial. Broad et coll. (1979), tableau 1 : injection sous-cutanée, souris de 18–21 g, solution saline seule. Plus faible signifie plus puissant dans cet essai.",
+      "headings": [
+        "Libellé de l’étude",
+        "DL50 mg/kg"
+      ],
+      "rows": [
+        [
+          "Taïpan du désert",
+          "0,025"
+        ],
+        [
+          "Serpent brun oriental",
+          "0,053"
+        ],
+        [
+          "Taïpan côtier",
+          "0,099"
+        ],
+        [
+          "Serpent-tigre",
+          "0,118"
+        ],
+        [
+          "Serpent marin à bec, libellé ancien",
+          "0,164"
+        ],
+        [
+          "Acanthophis antarctique",
+          "0,400"
+        ],
+        [
+          "Cobra indien",
+          "0,565"
+        ],
+        [
+          "Cobra royal, échantillon historique",
+          "1,80"
+        ],
+        [
+          "Serpent mulga",
+          "2,38"
+        ],
+        [
+          "Crotale diamantin de l’Est",
+          "11,4"
+        ]
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "1. Le taïpan du désert"
+    },
+    {
+      "type": "paragraph",
+      "text": "Oxyuranus microlepidotus vit dans le Channel Country intérieur australien. Le Musée australien décrit son venin comme le plus toxique dans les tests DL50 sur souris. Répartition isolée et comportement généralement discret expliquent pourquoi puissance exceptionnelle ne signifie pas bilan humain maximal. L’étude ancienne l’appelle Parademansia microlepidotus : ce nom historique doit être rapproché du nom actuel. [Source · australian.museum](https://australian.museum/learn/animals/reptiles/inland-taipan/)"
+    },
+    {
+      "type": "subheading",
+      "text": "2. Le serpent brun oriental"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pseudonaja textilis peut vivre dans des paysages modifiés par l’homme et se nourrir de souris domestiques. Ce chevauchement avec les activités humaines compte dans l’exposition. Une table de toxicité ne mesure pas la fréquence près des fermes et habitations. La couleur brune n’est pas non plus une identification sûre : plusieurs groupes comprennent des serpents bruns. [Source · australian.museum](https://australian.museum/learn/animals/reptiles/eastern-brown-snake/)"
+    },
+    {
+      "type": "subheading",
+      "text": "3. Le taïpan côtier"
+    },
+    {
+      "type": "paragraph",
+      "text": "Oxyuranus scutellatus associe un venin puissant à un appareil d’injection développé. Le Musée australien décrit des effets sur le système nerveux et la coagulation, ainsi qu’une capacité à mordre plusieurs fois. Quantité injectée et efficacité d’injection ajoutent donc des informations absentes de la seule DL50. Il s’agit d’une espèce distincte du taïpan du désert. [Source · australian.museum](https://australian.museum/learn/animals/reptiles/coastal-taipan/)"
+    },
+    {
+      "type": "subheading",
+      "text": "4. Le serpent-tigre"
+    },
+    {
+      "type": "paragraph",
+      "text": "Notechis scutatus illustre la variation entre populations : couleur, taille et écologie diffèrent sur le continent et les îles. Le musée décrit des effets neurotoxiques et coagulants. Une ancienne mesure ne représente pas tous les serpents-tigres ; un nom inquiétant ne signifie pas que l’animal recherche le conflit avec les humains. [Source · australian.museum](https://australian.museum/learn/animals/reptiles/tiger-snake/)"
+    },
+    {
+      "type": "subheading",
+      "text": "5. Le serpent marin à bec de l’étude ancienne"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le tableau de 1979 nomme l’échantillon Enhydrina schistosa et donne 0,164 mg/kg en solution saline. Conserver ce libellé est plus rigoureux que d’appliquer une mesure ancienne à tous les serpents marins ou à un groupe taxonomique moderne. Il s’agit d’une préparation testée. Les serpents marins ne constituent pas une espèce unique et ne partagent pas nécessairement la même toxicité. [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+    },
+    {
+      "type": "subheading",
+      "text": "6. L’acanthophis antarctique"
+    },
+    {
+      "type": "paragraph",
+      "text": "Acanthophis antarcticus chasse à l’affût, dissimulé, en utilisant sa queue comme leurre. Le risque de rencontre dépend ainsi du comportement autant que de la chimie. Le Musée australien documente de grands crochets et un venin toxique. La discrétion est une stratégie écologique, pas une preuve d’innocuité. [Source · australian.museum](https://australian.museum/learn/animals/reptiles/common-death-adder/)"
+    },
+    {
+      "type": "subheading",
+      "text": "7. Le cobra indien"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’échantillon historique de Naja naja donne 0,565 mg/kg avec le même protocole salin. Les recommandations de l’OMS citent ce cobra parmi les serpents d’importance médicale en Asie du Sud. Une DL50 supérieure à celle du taïpan ne rend pas sa morsure sûre. L’exposition humaine et l’accès aux soins ne se lisent pas dans ce rapport expérimental. [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [Source · iris.who.int](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1)"
+    },
+    {
+      "type": "subheading",
+      "text": "8. Le cobra royal et la révision taxonomique"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’étude donne 1,80 mg/kg pour Ophiophagus hannah en solution saline. Une révision de 2024 a reconnu quatre espèces de cobras royaux, limitant la généralisation des résultats anciens. Une valeur établie selon une définition plus large ne doit pas être attribuée aux quatre comme si chacune avait été testée. La taxonomie fait partie de la preuve. [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [Source · research.bangor.ac.uk](https://research.bangor.ac.uk/en/publications/taxonomic-revision-of-the-king-cobra-ophiophagus-hannah-cantor-18/)"
+    },
+    {
+      "type": "subheading",
+      "text": "9. Le serpent mulga"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pseudechis australis porte aussi le nom de king brown snake, tout en appartenant au genre des serpents noirs Pseudechis. Le Musée australien décrit une production importante de venin et des atteintes musculaires et cellulaires. L’espèce montre pourquoi la puissance seule ne définit pas le danger. Le nom usuel ne remplace pas la classification et la quantité injectée compte. [Source · australian.museum](https://australian.museum/learn/animals/reptiles/mulga-snake/)"
+    },
+    {
+      "type": "subheading",
+      "text": "10. Le crotale diamantin de l’Est"
+    },
+    {
+      "type": "paragraph",
+      "text": "Crotalus adamanteus est un grand crotale venimeux du sud-est des États-Unis. Le Musée de Floride décrit ses morsures comme très dangereuses pour les personnes et les animaux domestiques. La valeur historique de 11,4 mg/kg dépasse largement celle du taïpan dans cet essai, sans le rendre inoffensif. Ces dix entrées sont donc une sélection explicative, pas les dix premières places d’un palmarès universel. [Source · www.floridamuseum.ufl.edu](https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-diamond-backed-rattlesnake/)"
+    },
+    {
+      "type": "heading",
+      "text": "La puissance ne résume pas le danger humain"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les venins sont des mélanges dont les composants peuvent affecter les nerfs, la coagulation, les muscles et d’autres tissus. Dose injectée, localisation, délai de soins, antivenins adaptés et soins de soutien influencent l’issue. L’OMS estime environ 5,4 millions de morsures annuelles, dont 1,8 à 2,7 millions d’envenimations et 81 410 à 137 880 décès. Ces estimations mondiales comportent une incertitude et ne constituent pas un décompte par espèce. Prévention et accès aux soins importent davantage qu’un champion de laboratoire. [Source · iris.who.int](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une morsure potentiellement venimeuse demande une évaluation professionnelle urgente. Ne poursuivez pas un serpent pour l’identifier ou le classer. Ce dossier explique la toxicologie et la biodiversité ; il ne remplace ni une clé d’identification ni les consignes d’urgence locales. L’illustration rassemble des serpents imaginés : elle ne permet pas d’identifier un animal réel ou d’affirmer leur coexistence. [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour un autre exemple de précaution face aux récits sur le venin, découvrez [la résistance du ratel](/articles/honey-badger-anatomy-behaviour-venom-resistance/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/inland-taipan/"
+    },
+    {
+      "label": "Source · www.kingsnake.com",
+      "url": "https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf"
+    },
+    {
+      "label": "Source · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/eastern-brown-snake/"
+    },
+    {
+      "label": "Source · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/coastal-taipan/"
+    },
+    {
+      "label": "Source · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/tiger-snake/"
+    },
+    {
+      "label": "Source · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/common-death-adder/"
+    },
+    {
+      "label": "Source · iris.who.int",
+      "url": "https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1"
+    },
+    {
+      "label": "Source · research.bangor.ac.uk",
+      "url": "https://research.bangor.ac.uk/en/publications/taxonomic-revision-of-the-king-cobra-ophiophagus-hannah-cantor-18/"
+    },
+    {
+      "label": "Source · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/mulga-snake/"
+    },
+    {
+      "label": "Source · www.floridamuseum.ufl.edu",
+      "url": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-diamond-backed-rattlesnake/"
+    },
+    {
+      "label": "Source · www.who.int",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Est-ce un classement mondial définitif ?",
+      "answer": "Non. Il s’agit d’une sélection issue d’une étude historique qui n’a pas testé toutes les espèces."
+    },
+    {
+      "question": "Une DL50 plus faible signifie-t-elle plus de décès humains ?",
+      "answer": "Non. Exposition, dose injectée et accès aux soins comptent aussi."
+    },
+    {
+      "question": "Ces doses s’appliquent-elles aux humains ?",
+      "answer": "Non. Ce sont des mesures historiques sur souris, en injection sous-cutanée et solution saline."
+    },
+    {
+      "question": "Pourquoi ne pas mélanger plusieurs listes ?",
+      "answer": "Voies d’injection, diluants et méthodes différents peuvent fausser la comparaison."
+    },
+    {
+      "question": "L’illustration permet-elle une identification ?",
+      "answer": "Non. C’est une composition imaginée assistée par IA."
+    }
+  ],
+  "readingTimeMinutes": 6
+}

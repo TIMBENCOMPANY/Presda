@@ -37,7 +37,8 @@
     "test:san-hbo-paris": "node tools/test-san-hbo-paris-nov08.cjs",
     "test:kia-tal": "node tools/test-kia-tal-nov09.cjs",
     "test:history-space": "node tools/test-history-space-nov10.cjs",
-    "test:arabic-titles": "node tools/test-arabic-article-title.cjs && node tools/test-arabic-hero-fit.cjs"
+    "test:arabic-titles": "node tools/test-arabic-article-title.cjs && node tools/test-arabic-hero-fit.cjs",
+    "test:features-dec11": "node tools/test-features-dec11.cjs"
   },
   "dependencies": {
     "@vercel/analytics": "^1.6.1",

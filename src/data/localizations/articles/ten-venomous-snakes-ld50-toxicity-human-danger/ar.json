@@ -1,0 +1,274 @@
+{
+  "locale": "ar",
+  "englishPath": "/articles/ten-venomous-snakes-ld50-toxicity-human-danger/",
+  "path": "/ar/articles/ten-venomous-snakes-ld50-toxicity-human-danger/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-11",
+    "terminologyChecked": true
+  },
+  "title": "10 ثعابين سامة: ماذا تعني تصنيفات قوة السم فعلا؟",
+  "seoTitle": "10 ثعابين سامة: الجرعة المميتة وقوة السم والخطر البشري",
+  "seoTitleAbsolute": true,
+  "description": "مقارنة عشرة ثعابين ببروتوكول تاريخي موحد للجرعة المميتة في الفئران، وشرح الفرق بين قوة السم وخطره الواقعي على الإنسان.",
+  "excerpt": "مقارنة عشرة ثعابين ببروتوكول تاريخي موحد للجرعة المميتة في الفئران، وشرح الفرق بين قوة السم وخطره الواقعي على الإنسان.",
+  "headlineHighlights": {
+    "red": "10 ثعابين سامة",
+    "gold": "قوة السم"
+  },
+  "keywords": [
+    "10 ثعابين سامة",
+    "قوة السم"
+  ],
+  "searchIntent": "مقارنة عشرة ثعابين ببروتوكول تاريخي موحد للجرعة المميتة في الفئران، وشرح الفرق بين قوة السم وخطره الواقعي على الإنسان.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "image": {
+    "src": "/articles/ten-venomous-snakes-ld50-toxicity-human-danger.jpg",
+    "alt": "رسم مركب بمساعدة الذكاء الاصطناعي لثعابين متعددة في مشهد غابي",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "ما الأفعى الأشد سما؟ تعتمد الإجابة على ما نقيسه. فسم التايبان الداخلي بالغ القوة في اختبارات الفئران، لكن ذلك لا يجعله المسؤول عن أكبر عدد من الوفيات البشرية. نفحص هنا عشرة ثعابين سامة ومجموعة تاريخية من قياسات الجرعة المميتة الوسطية القابلة للمقارنة فعلا. وليست هذه قائمة نهائية لأشد عشرة أنواع عالميا؛ فالدراسة لم تختبر جميع الأنواع، وتختلف الفتك في المختبر عن الخطر الواقعي على الإنسان. [المصدر · australian.museum](https://australian.museum/learn/animals/reptiles/inland-taipan/) [المصدر · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "ماذا تقيس الجرعة المميتة الوسطية؟"
+    },
+    {
+      "type": "paragraph",
+      "text": "الجرعة المميتة الوسطية LD50 هي الجرعة المتوقع أن تقتل نصف مجموعة الاختبار ضمن شروط محددة. ويعني الرقم الأصغر قوة فتك أكبر في ذلك الاختبار. استخدمت دراسة برود وساذرلاند وكولتر عام 1979 حقنا تحت الجلد لفئران تزن 18–21 غراما. ويقتصر جدولنا على عمود التخفيف بالمحلول الملحي، بوحدة مليغرام سم لكل كيلوغرام من كتلة الفأر. ولا نخلط نتائج الحقن الوريدي أو المذيبات أو الدراسات المختلفة. إنها تقديرات تجريبية تاريخية، وليست جرعات قاتلة للبشر. [المصدر · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "حتى داخل الدراسة نفسها غيّرت إضافة ألبومين مصل الأبقار بعض التقديرات؛ فنتيجة التايبان الداخلي كانت 0.025 مليغرام/كغ في المحلول الملحي و0.010 في محلول الألبومين. وهذا يوضح ضرورة ذكر البروتوكول مع الرقم. كما تؤثر العينة وتركيب السم والنموذج الحيواني وعدم اليقين الإحصائي. وتنشر الورقة حدود الثقة؛ أما القيم المركزية المعروضة هنا فلتسهيل القراءة، لا لضمان سمية ثابتة لكل فرد. [المصدر · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "عشرة ثعابين ودروس مختلفة عن السم"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[FEATURES53_754]]",
+      "caption": "قيم تاريخية قابلة للمقارنة وليست أشد عشرة عالميا. برود وزملاؤه (1979)، الجدول 1: حقن تحت الجلد، فئران 18–21 غراما، محلول ملحي فقط. الأقل أشد في الاختبار.",
+      "headings": [
+        "تسمية العينة",
+        "LD50 مليغرام/كغ"
+      ],
+      "rows": [
+        [
+          "التايبان الداخلي",
+          "0.025"
+        ],
+        [
+          "الثعبان البني الشرقي",
+          "0.053"
+        ],
+        [
+          "التايبان الساحلي",
+          "0.099"
+        ],
+        [
+          "ثعبان النمر",
+          "0.118"
+        ],
+        [
+          "ثعبان البحر المنقاري، التسمية الأصلية",
+          "0.164"
+        ],
+        [
+          "أفعى الموت الشائعة",
+          "0.400"
+        ],
+        [
+          "الكوبرا الهندية",
+          "0.565"
+        ],
+        [
+          "الكوبرا الملكية، عينة تاريخية",
+          "1.80"
+        ],
+        [
+          "ثعبان الملغا",
+          "2.38"
+        ],
+        [
+          "الجرسية الماسية الشرقية",
+          "11.4"
+        ]
+      ]
+    },
+    {
+      "type": "subheading",
+      "text": "1. التايبان الداخلي"
+    },
+    {
+      "type": "paragraph",
+      "text": "يعيش Oxyuranus microlepidotus في منطقة تشانل كانتري الداخلية بأستراليا. ويصف المتحف الأسترالي سمه بأنه الأشد في اختبارات LD50 على الفئران. ويساعد انتشار النوع البعيد وسلوكه المتحفظ على تفسير عدم مساواة قوته بأكبر عبء بشري. وتستخدم الورقة القديمة اسم Parademansia microlepidotus، ويجب ربطه بالاسم الحالي. [المصدر · australian.museum](https://australian.museum/learn/animals/reptiles/inland-taipan/)"
+    },
+    {
+      "type": "subheading",
+      "text": "2. الثعبان البني الشرقي"
+    },
+    {
+      "type": "paragraph",
+      "text": "يمكن لـPseudonaja textilis العيش في بيئات عدلها الإنسان والتغذي على فئران المنازل. وهذا التداخل عامل مهم في التعرض. ولا يخبر جدول السمية بعدد مرات وجود النوع قرب المزارع والبيوت. كما أن اللون البني لا يوفر تعريفا آمنا؛ فثمة مجموعات مختلفة تضم ثعابين بنية. [المصدر · australian.museum](https://australian.museum/learn/animals/reptiles/eastern-brown-snake/)"
+    },
+    {
+      "type": "subheading",
+      "text": "3. التايبان الساحلي"
+    },
+    {
+      "type": "paragraph",
+      "text": "يجمع Oxyuranus scutellatus بين سم قوي وجهاز حقن متطور. ويصف المتحف الأسترالي تأثيرات في الجهاز العصبي وتخثر الدم وقدرة على العض المتكرر. لذلك تضيف كمية السم وطريقة إدخاله معلومات لا تتضمنها LD50 وحدها. وهو نوع مختلف عن التايبان الداخلي رغم اشتراكهما في الجنس. [المصدر · australian.museum](https://australian.museum/learn/animals/reptiles/coastal-taipan/)"
+    },
+    {
+      "type": "subheading",
+      "text": "4. ثعبان النمر"
+    },
+    {
+      "type": "paragraph",
+      "text": "يوضح Notechis scutatus اختلاف الجماعات في اللون والحجم والبيئة بين البر الرئيسي والجزر. ويصف المتحف تأثيرات عصبية ومؤثرة في التخثر. ولا يمثل قياس قديم جميع ثعابين النمر، ولا يعني الاسم المخيف أن الحيوان يسعى للصدام مع البشر. [المصدر · australian.museum](https://australian.museum/learn/animals/reptiles/tiger-snake/)"
+    },
+    {
+      "type": "subheading",
+      "text": "5. ثعبان البحر المنقاري كما ورد في الدراسة"
+    },
+    {
+      "type": "paragraph",
+      "text": "يسمي جدول 1979 عينته Enhydrina schistosa ويسجل 0.164 مليغرام/كغ بالمحلول الملحي. والإبقاء على تسمية العينة أدق من تعميم قياس قديم على كل ثعابين البحر أو على مجموعة تصنيفية حديثة. فهي عينة سم واحدة؛ وثعابين البحر ليست نوعا واحدا ولا تمنحها الحياة البحرية سمية مشتركة واحدة. [المصدر · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+    },
+    {
+      "type": "subheading",
+      "text": "6. أفعى الموت الشائعة"
+    },
+    {
+      "type": "paragraph",
+      "text": "يصطاد Acanthophis antarcticus بالكمين، وقد يظل مختفيا ويستخدم ذيله طعما بدلا من مطاردة الفرائس. وهذا يذكر بأن خطر المواجهة يتعلق بالسلوك والكيمياء معا. ويوثق المتحف الأسترالي أنيابا كبيرة وسما قويا؛ فالاختفاء استراتيجية بيئية لا دليل على عدم الخطورة. [المصدر · australian.museum](https://australian.museum/learn/animals/reptiles/common-death-adder/)"
+    },
+    {
+      "type": "subheading",
+      "text": "7. الكوبرا الهندية"
+    },
+    {
+      "type": "paragraph",
+      "text": "سجلت عينة Naja naja التاريخية 0.565 مليغرام/كغ بالبروتوكول الملحي نفسه. وتعده إرشادات منظمة الصحة العالمية من الثعابين المهمة طبيا في جنوب آسيا. ولا تعني LD50 الأكبر مقارنة بالتايبان أن العض آمن؛ إذ لا تقيس النسبة التعرض البشري أو توافر العلاج الملائم. [المصدر · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [المصدر · iris.who.int](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1)"
+    },
+    {
+      "type": "subheading",
+      "text": "8. الكوبرا الملكية وتغير التصنيف"
+    },
+    {
+      "type": "paragraph",
+      "text": "تسجل الدراسة Ophiophagus hannah عند 1.80 مليغرام/كغ بالمحلول الملحي. واعترفت مراجعة تصنيفية عام 2024 بأربعة أنواع للكوبرا الملكية، ما يحد من تعميم النتائج القديمة. ولا ينبغي نسبة قيمة تحت مفهوم سابق أوسع إلى الأنواع الأربعة وكأنها اختبرت كلها. فالتصنيف جزء من الدليل. [المصدر · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [المصدر · research.bangor.ac.uk](https://research.bangor.ac.uk/en/publications/taxonomic-revision-of-the-king-cobra-ophiophagus-hannah-cantor-18/)"
+    },
+    {
+      "type": "subheading",
+      "text": "9. ثعبان الملغا"
+    },
+    {
+      "type": "paragraph",
+      "text": "يسمى Pseudechis australis أيضا الثعبان البني الملكي، لكنه من جنس الثعابين السوداء Pseudechis. ويصف المتحف الأسترالي إنتاجا كبيرا للسم وتأثيرات تشمل الضرر العضلي والخلوي. ويوضح النوع قصور الحكم بالقوة وحدها، فالاسم الشائع لا يحل محل التصنيف وقد تهم كمية السم كثيرا. [المصدر · australian.museum](https://australian.museum/learn/animals/reptiles/mulga-snake/)"
+    },
+    {
+      "type": "subheading",
+      "text": "10. الأفعى الجرسية الماسية الشرقية"
+    },
+    {
+      "type": "paragraph",
+      "text": "Crotalus adamanteus أفعى جرسية كبيرة في جنوب شرق الولايات المتحدة. ويصف متحف فلوريدا عضاتها بأنها شديدة الخطورة على البشر والحيوانات الأليفة. وتزيد قيمتها التاريخية 11.4 مليغرام/كغ كثيرا على التايبان في التجربة المحددة، لكنها تبقى حيوانا ساما خطيرا. ولهذا فالأنواع العشرة اختيار توضيحي لا المراكز العشرة الأولى في ترتيب عالمي. [المصدر · www.floridamuseum.ufl.edu](https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-diamond-backed-rattlesnake/)"
+    },
+    {
+      "type": "heading",
+      "text": "قوة السم جزء واحد من الخطر البشري"
+    },
+    {
+      "type": "paragraph",
+      "text": "السموم خليط وليست مادة واحدة؛ وقد تعطل مكوناتها الإشارات العصبية أو تخثر الدم أو العضلات والأنسجة. وتتأثر النتائج بالجرعة المدخلة وموضع العضة وتأخر الرعاية وتوافر مضاد السم والعلاج الداعم. وتقدر منظمة الصحة العالمية نحو 5.4 ملايين عضة سنويا، بينها 1.8–2.7 مليون حالة تسمم و81,410–137,880 وفاة. وهي تقديرات عالمية مع عدم يقين، لا إحصاء وفيات كل نوع. وقد تفوق الوقاية وتحسين الرعاية أهمية الجدل حول بطل مختبري. [المصدر · iris.who.int](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
+    },
+    {
+      "type": "paragraph",
+      "text": "تحتاج العضة المشتبه بسميتها إلى تقييم مهني عاجل. ولا تمسك ثعبانا أو تطارده لتحديد ترتيبه. يشرح هذا الملف علم السموم والتنوع الحيوي، ولا يقدم مفتاح تعريف أو بديلا لإرشادات الطوارئ المحلية. وصورة الغلاف تركيب متخيل لثعابين، لا تصلح لتحديد حيوان حقيقي أو إثبات تعايش الأنواع المصورة. [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
+    },
+    {
+      "type": "paragraph",
+      "text": "ولمثال آخر على ضرورة تدقيق ادعاءات السموم، اقرأ [علم مقاومة غرير العسل](/articles/honey-badger-anatomy-behaviour-venom-resistance/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "المصدر · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/inland-taipan/"
+    },
+    {
+      "label": "المصدر · www.kingsnake.com",
+      "url": "https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf"
+    },
+    {
+      "label": "المصدر · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/eastern-brown-snake/"
+    },
+    {
+      "label": "المصدر · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/coastal-taipan/"
+    },
+    {
+      "label": "المصدر · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/tiger-snake/"
+    },
+    {
+      "label": "المصدر · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/common-death-adder/"
+    },
+    {
+      "label": "المصدر · iris.who.int",
+      "url": "https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1"
+    },
+    {
+      "label": "المصدر · research.bangor.ac.uk",
+      "url": "https://research.bangor.ac.uk/en/publications/taxonomic-revision-of-the-king-cobra-ophiophagus-hannah-cantor-18/"
+    },
+    {
+      "label": "المصدر · australian.museum",
+      "url": "https://australian.museum/learn/animals/reptiles/mulga-snake/"
+    },
+    {
+      "label": "المصدر · www.floridamuseum.ufl.edu",
+      "url": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-diamond-backed-rattlesnake/"
+    },
+    {
+      "label": "المصدر · www.who.int",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming"
+    }
+  ],
+  "faq": [
+    {
+      "question": "هل هذا ترتيب نهائي لأشد عشرة ثعابين؟",
+      "answer": "لا. إنه اختيار بقياسات متقاربة من دراسة تاريخية لم تشمل جميع الأنواع."
+    },
+    {
+      "question": "هل الرقم الأصغر يعني وفيات بشرية أكثر؟",
+      "answer": "لا. يؤثر التعرض والجرعة وطريقة إدخال السم والرعاية أيضا."
+    },
+    {
+      "question": "هل هذه جرعات قاتلة للبشر؟",
+      "answer": "لا. هي قياسات تاريخية على فئران بحقن تحت الجلد ومحلول ملحي."
+    },
+    {
+      "question": "لماذا لا نجمع قياسات قوائم مختلفة؟",
+      "answer": "قد تختلف طرق الحقن والمذيبات والأساليب فتضلل المقارنة."
+    },
+    {
+      "question": "هل يصلح الغلاف لتعريف ثعبان؟",
+      "answer": "لا. إنه تركيب متخيل بمساعدة الذكاء الاصطناعي."
+    }
+  ],
+  "readingTimeMinutes": 6
+}

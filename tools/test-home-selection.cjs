@@ -7,7 +7,7 @@ const { getPublishedArticles } = require('../src/data/articles.ts');
 const { publishedTranslations } = require('../src/lib/i18n/registry.ts');
 const { listingCard } = require('../src/lib/i18n/listing-cards.ts');
 const { selectHomeArticles, homeHeroSlugs, homeSideSlugs } = require('../src/lib/homeSelection.ts');
-assert.deepEqual(homeHeroSlugs.map(s=>getPublishedArticles().find(a=>a.slug===s)?.id), ['746','747','748','749','750','745','741','743','744','742','740','736','735','739','724','723']);
+assert.deepEqual(homeHeroSlugs.map(s=>getPublishedArticles().find(a=>a.slug===s)?.id), ['751','752','753','754','755','746','747','748','749','750','745','741','743','744','742','740']);
 assert.deepEqual([...homeSideSlugs], ["giordano-bruno-philosopher-heresy", "moon-landing-conspiracy-apollo-evidence", "area-51-aliens-myth-reality-secret-aircraft"]);
 assert.equal(homeHeroSlugs.length, 16);
 assert.ok(!homeHeroSlugs.includes("bryan-johnson-blueprint-anti-aging-longevity"));

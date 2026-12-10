@@ -1,0 +1,122 @@
+{
+  "usageBasis": "Publisher expressly confirmed publication rights in the current conversation",
+  "aiAssistance": "Publisher expressly confirmed all five are AI-assisted editorial illustrations",
+  "independentLicenceVerification": false,
+  "assets": [
+    {
+      "id": "751",
+      "slug": "javokhir-sindarov-world-chess-champion-2026",
+      "image": "/articles/javokhir-sindarov-world-chess-champion-2026.jpg",
+      "original": "3e2d873f-863c-4762-a8d8-89f40614a976/1000100179.png",
+      "originalAttachmentSha256": "719c6869c321848db2da3227178158dc7fbd0bf76ca67a9ffe0a964ebce0fd58",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 114114,
+      "sourceSha256": "719c6869c321848db2da3227178158dc7fbd0bf76ca67a9ffe0a964ebce0fd58",
+      "sha256": "719c6869c321848db2da3227178158dc7fbd0bf76ca67a9ffe0a964ebce0fd58",
+      "words": [
+        643,
+        605,
+        493,
+        602
+      ],
+      "attachmentRoot": "65b26a5e-5ed9-43a6-80f4-2be6349f502f"
+    },
+    {
+      "id": "752",
+      "slug": "neymar-vantara-india-visit-animal-ambulance-2026",
+      "image": "/articles/neymar-vantara-india-visit-animal-ambulance-2026.jpg",
+      "original": "6aeffad9-1b06-44b4-b7a2-03cdc3eea24b/1000099736.png",
+      "originalAttachmentSha256": "9bf5c463e3988bf0a16a91dffa83ccbe386675020db0aa5d1341da0ba48fff5c",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 135618,
+      "sourceSha256": "9bf5c463e3988bf0a16a91dffa83ccbe386675020db0aa5d1341da0ba48fff5c",
+      "sha256": "9bf5c463e3988bf0a16a91dffa83ccbe386675020db0aa5d1341da0ba48fff5c",
+      "words": [
+        579,
+        587,
+        441,
+        552
+      ],
+      "attachmentRoot": "65b26a5e-5ed9-43a6-80f4-2be6349f502f"
+    },
+    {
+      "id": "753",
+      "slug": "oud-musical-heritage-unesco-craftsmanship",
+      "image": "/articles/oud-musical-heritage-unesco-craftsmanship.jpg",
+      "original": "80aeca43-46a1-4329-ba42-6794c45b364d/1000099735.png",
+      "originalAttachmentSha256": "a8058877d3c883de7b3109e835485f19b5b850ae3ca8f35a4e96aaa4593b027f",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 157838,
+      "sourceSha256": "a8058877d3c883de7b3109e835485f19b5b850ae3ca8f35a4e96aaa4593b027f",
+      "sha256": "a8058877d3c883de7b3109e835485f19b5b850ae3ca8f35a4e96aaa4593b027f",
+      "words": [
+        711,
+        672,
+        533,
+        646
+      ],
+      "attachmentRoot": "65b26a5e-5ed9-43a6-80f4-2be6349f502f"
+    },
+    {
+      "id": "754",
+      "slug": "ten-venomous-snakes-ld50-toxicity-human-danger",
+      "image": "/articles/ten-venomous-snakes-ld50-toxicity-human-danger.jpg",
+      "original": "aaafccb6-b03c-40f3-9e1d-aa1a0a6fc619/1000099738.png",
+      "originalAttachmentSha256": "145919395d65d0cf348dc32ef2575462a7dbe1987b5209bf5f2ff55abf63756e",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 184796,
+      "sourceSha256": "145919395d65d0cf348dc32ef2575462a7dbe1987b5209bf5f2ff55abf63756e",
+      "sha256": "145919395d65d0cf348dc32ef2575462a7dbe1987b5209bf5f2ff55abf63756e",
+      "words": [
+        1080,
+        1010,
+        808,
+        961
+      ],
+      "attachmentRoot": "65b26a5e-5ed9-43a6-80f4-2be6349f502f"
+    },
+    {
+      "id": "755",
+      "slug": "spotify-400-jobs-restructuring-december-2026",
+      "image": "/articles/spotify-400-jobs-restructuring-december-2026.jpg",
+      "original": "28af6372-b2d3-48ac-84de-d4d06cdd62e1/1000099734.png",
+      "originalAttachmentSha256": "566e6b5b756ccb6eea2537d65c8c71adee091605091583422862650017832eaa",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 100781,
+      "sourceSha256": "566e6b5b756ccb6eea2537d65c8c71adee091605091583422862650017832eaa",
+      "sha256": "566e6b5b756ccb6eea2537d65c8c71adee091605091583422862650017832eaa",
+      "words": [
+        657,
+        654,
+        510,
+        625
+      ],
+      "attachmentRoot": "65b26a5e-5ed9-43a6-80f4-2be6349f502f"
+    }
+  ]
+}

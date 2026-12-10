@@ -8,6 +8,178 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[FEATURES53_751]]": {
+    "caption": "Key facts: result, age and prize calculation",
+    "headers": [
+      "Measure",
+      "Verified context"
+    ],
+    "rows": [
+      [
+        "Final score",
+        "7½–5½, December 10, 2026"
+      ],
+      [
+        "Age",
+        "21, born December 8, 2005"
+      ],
+      [
+        "Match wins",
+        "Sindarov 3; Gukesh 1"
+      ],
+      [
+        "Total prize fund",
+        "US$2.5 million"
+      ],
+      [
+        "Calculated shares",
+        "US$1.45m / US$1.05m before adjustments"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FEATURES53_752]]": {
+    "caption": "Visit and donation: what is established",
+    "headers": [
+      "Item",
+      "Evidence boundary"
+    ],
+    "rows": [
+      [
+        "Visit dates",
+        "December 7–8, 2026, contemporaneous reports"
+      ],
+      [
+        "Location",
+        "Vantara, Jamnagar, Gujarat, India"
+      ],
+      [
+        "Ambulance",
+        "Vantara says Neymar inaugurated a vehicle donated by the organisation"
+      ],
+      [
+        "Personal cash amount",
+        "Not established in reviewed public material"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FEATURES53_753]]": {
+    "caption": "Two distinct UNESCO inscriptions",
+    "headers": [
+      "File",
+      "Scope"
+    ],
+    "rows": [
+      [
+        "01867, 2022",
+        "Crafting and playing the Oud; Iran and Syria"
+      ],
+      [
+        "02245, 2026",
+        "Oud practices, skills and performing arts; 16 countries"
+      ],
+      [
+        "List",
+        "Representative List of Intangible Cultural Heritage"
+      ],
+      [
+        "Recognition",
+        "Living practice, not exclusive national ownership"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FEATURES53_754]]": {
+    "caption": "Comparable historical LD50 values, not a global top ten. Broad et al. (1979), Table 1: subcutaneous injection, 18–21 g mice, saline only. Lower means more potent in this test.",
+    "headers": [
+      "Study label",
+      "LD50 mg/kg"
+    ],
+    "rows": [
+      [
+        "Inland taipan",
+        "0.025"
+      ],
+      [
+        "Eastern brown snake",
+        "0.053"
+      ],
+      [
+        "Coastal taipan",
+        "0.099"
+      ],
+      [
+        "Tiger snake",
+        "0.118"
+      ],
+      [
+        "Beaked sea snake, original label",
+        "0.164"
+      ],
+      [
+        "Common death adder",
+        "0.400"
+      ],
+      [
+        "Indian cobra",
+        "0.565"
+      ],
+      [
+        "King cobra, historical sample",
+        "1.80"
+      ],
+      [
+        "Mulga snake",
+        "2.38"
+      ],
+      [
+        "Eastern diamond-backed rattlesnake",
+        "11.4"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[FEATURES53_755]]": {
+    "caption": "Official figures and their time frames",
+    "headers": [
+      "Measure",
+      "Scope"
+    ],
+    "rows": [
+      [
+        "Around 400 jobs",
+        "Approximately 5%, December 9 announcement"
+      ],
+      [
+        "Around 250 roles",
+        "Separate 2027 proposals, subject to consultation"
+      ],
+      [
+        "788 million MAUs",
+        "Q3 2026 company result"
+      ],
+      [
+        "306 million Premium subscribers",
+        "Q3 2026 company result"
+      ],
+      [
+        "€5.0bn revenue; €672m operating income",
+        "Q3 2026, not full-year totals"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[FEATURES51_746]]": {
     "caption": "One Retail: figures and their status",
     "headers": [
