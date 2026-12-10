@@ -6,6 +6,9 @@ const ts = require('typescript');
 const root = path.resolve(__dirname, '..');
 const resolve = Module._resolveFilename;
 Module._resolveFilename = function(name, parent, ...rest) {
+  // Match Next's server compilation for Node-side rendering tests. Production
+  // client/server boundary enforcement remains owned by the Next compiler.
+  if (name === 'server-only') return resolve.call(this, 'next/dist/compiled/server-only/empty', parent, ...rest);
   return resolve.call(this, name.startsWith('@/') ? path.join(root, 'src', name.slice(2)) : name, parent, ...rest);
 };
 for (const extension of ['.ts', '.tsx']) {

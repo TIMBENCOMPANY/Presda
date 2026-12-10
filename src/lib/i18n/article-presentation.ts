@@ -3,10 +3,10 @@ import type { Translation } from "./content";
 import type { Locale } from "./routing";
 
 export const articleLabels = {
-  en: { breadcrumb: "Breadcrumb", faqShort: "FAQ", sourceNote: "Original PRESDA reporting and editorial review.", by: "By", updated: "Updated", contents: "Table Of Contents", sources: "Sources & References", publisher: "Publisher", share: "Share", related: "Related", continue: "Continue Reading", faq: "Frequently Asked Questions" },
-  ar: { breadcrumb: "مسار التصفح", faqShort: "أسئلة شائعة", sourceNote: "تقارير أصلية ومراجعة تحريرية من PRESDA.", by: "بقلم", updated: "آخر تحديث", contents: "فهرس المقال", sources: "المصادر", publisher: "الناشر", share: "مشاركة", related: "مقالات ذات صلة", continue: "تابع القراءة", faq: "أسئلة شائعة" },
-  fr: { breadcrumb: "Fil d’Ariane", faqShort: "FAQ", sourceNote: "Reportages originaux et vérification éditoriale de PRESDA.", by: "Par", updated: "Mis à jour", contents: "Sommaire", sources: "Sources", publisher: "Éditeur", share: "Partager", related: "Articles associés", continue: "Poursuivre la lecture", faq: "Questions fréquentes" },
-  es: { breadcrumb: "Ruta de navegación", faqShort: "FAQ", sourceNote: "Información original y revisión editorial de PRESDA.", by: "Por", updated: "Actualizado", contents: "Índice del artículo", sources: "Fuentes", publisher: "Editor", share: "Compartir", related: "Artículos relacionados", continue: "Seguir leyendo", faq: "Preguntas frecuentes" }
+  en: { breadcrumb: "Breadcrumb", faqShort: "FAQ", sourceNote: "No source references are listed for this article.", by: "By", updated: "Updated", contents: "Table Of Contents", sources: "Sources & References", publisher: "Publisher", share: "Share", related: "Related", continue: "Continue Reading", faq: "Frequently Asked Questions" },
+  ar: { breadcrumb: "مسار التصفح", faqShort: "أسئلة شائعة", sourceNote: "لا توجد مراجع مدرجة لهذا المقال.", by: "بقلم", updated: "آخر تحديث", contents: "فهرس المقال", sources: "المصادر", publisher: "الناشر", share: "مشاركة", related: "مقالات ذات صلة", continue: "تابع القراءة", faq: "أسئلة شائعة" },
+  fr: { breadcrumb: "Fil d’Ariane", faqShort: "FAQ", sourceNote: "Aucune référence n’est indiquée pour cet article.", by: "Par", updated: "Mis à jour", contents: "Sommaire", sources: "Sources", publisher: "Éditeur", share: "Partager", related: "Articles associés", continue: "Poursuivre la lecture", faq: "Questions fréquentes" },
+  es: { breadcrumb: "Ruta de navegación", faqShort: "FAQ", sourceNote: "No se indican fuentes de referencia para este artículo.", by: "Por", updated: "Actualizado", contents: "Índice del artículo", sources: "Fuentes", publisher: "Editor", share: "Compartir", related: "Artículos relacionados", continue: "Seguir leyendo", faq: "Preguntas frecuentes" }
 };
 
 export function localizedReadingTime(source: Article, locale: Locale, override?: number) {

@@ -114,8 +114,7 @@ export const discoveriesSportNov01Articles: Article[] = [
       "The study supports four previously proposed species alongside the newly described tilcayo, and also recognises a Peruvian subspecies of L. tigrinus. Those are different taxonomic outcomes. Counting every supported lineage as a newly discovered species would exaggerate the result. The achievement is a clearer family tree and a distinct name for an animal that did not fit it.",
       "## Why a name matters for conservation",
       "Recognising a species changes the unit that conservation must assess. A population once treated as part of a widespread cat may need its own survey of distribution, habitat and threats. Genomes alone do not supply a current population count. The next questions concern where tilcayos live, how connected those populations are and which pressures they face.",
-      "The supplied hero is an editorial depiction of a spotted wild cat, not an authenticated photograph of the study animal or a diagnostic identification guide. Appearance alone was precisely the problem the research had to overcome. For a different feline story, explore [cats and human history](/articles/cats-humans-domestication-history/), which concerns domestication rather than the naming of a wild species.",
-      "Related reading: [How cats and humans began their shared history](/articles/cats-humans-domestication-history/)."
+      "The supplied hero is an editorial depiction of a spotted wild cat, not an authenticated photograph of the study animal or a diagnostic identification guide. Appearance alone was precisely the problem the research had to overcome. For a different feline story, explore [cats and human history](/articles/cats-humans-domestication-history/), which concerns domestication rather than the naming of a wild species."
     ],
     "references": [
       {
