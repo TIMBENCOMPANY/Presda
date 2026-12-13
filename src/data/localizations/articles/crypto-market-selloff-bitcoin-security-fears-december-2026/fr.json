@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le chiffre de 257 milliards proposé initialement est trop précis pour être présenté ici comme un total fixe reproduit indépendamment. Les agrégats varient selon le fournisseur, les jetons retenus et l’heure. Cet article retient la formulation étayée d’une baisse de valeur rapportée supérieure à 200 milliards, avec ses limites. Pour comparer deux chiffres, il faut aligner fournisseur, périmètre et deux instants de mesure. [Source · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [Source · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+      "text": "Les agrégats varient selon le fournisseur, les jetons retenus et l’heure. Cet article retient la formulation étayée d’une baisse de valeur rapportée supérieure à 200 milliards, avec ses limites. Pour comparer deux chiffres, il faut aligner fournisseur, périmètre et deux instants de mesure. [Source · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [Source · www.coingecko.com](https://www.coingecko.com/en/methodology)"
     },
     {
       "type": "table",
@@ -178,8 +178,8 @@
       "answer": "Le communiqué officiel du 2 décembre cité ne l’établit pas. Il demande une modernisation tout en écartant une menace immédiate généralisée."
     },
     {
-      "question": "Pourquoi ne pas titrer exactement 257 milliards ?",
-      "answer": "Le fournisseur et les deux instants de mesure de ce total précis n’ont pas pu être reproduits indépendamment. Un chiffre plus large étayé et attribué est retenu."
+      "question": "Comment comparer les estimations de perte de valeur ?",
+      "answer": "Il faut comparer le même fournisseur de données, le même périmètre d’actifs et deux instants de mesure cohérents. Une baisse de capitalisation ne correspond pas à un montant équivalent de retraits en espèces ou de pertes réalisées."
     },
     {
       "question": "Les cours sont-ils en direct ?",

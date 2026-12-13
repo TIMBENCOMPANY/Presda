@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La cifra propuesta de 257.000 millones es demasiado precisa para presentarla aquí como un total fijo reproducido de forma independiente. Los agregados varían según proveedor, monedas incluidas y hora. Este artículo utiliza la descripción respaldada de una pérdida de valor publicada superior a 200.000 millones y explica sus límites. Comparar cifras exige el mismo proveedor, universo de activos y dos momentos de medición. [Fuente · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [Fuente · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+      "text": "Los agregados varían según proveedor, monedas incluidas y hora. Este artículo utiliza la descripción respaldada de una pérdida de valor publicada superior a 200.000 millones y explica sus límites. Comparar cifras exige el mismo proveedor, universo de activos y dos momentos de medición. [Fuente · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [Fuente · www.coingecko.com](https://www.coingecko.com/en/methodology)"
     },
     {
       "type": "table",
@@ -178,8 +178,8 @@
       "answer": "La declaración oficial citada del 2 de diciembre no lo establece. Pide mejoras y evalúa que no existe una amenaza inmediata generalizada."
     },
     {
-      "question": "¿Por qué no titular exactamente 257.000 millones?",
-      "answer": "No se pudo reproducir independientemente un proveedor y dos momentos coherentes para ese total preciso. Se utiliza una cifra más amplia respaldada y atribuida."
+      "question": "¿Cómo se comparan las estimaciones de pérdida de valor?",
+      "answer": "Hay que comparar el mismo proveedor de datos, el mismo conjunto de activos y dos momentos de medición coherentes. Una caída de capitalización no equivale a retiradas de efectivo ni a pérdidas realizadas por los inversores."
     },
     {
       "question": "¿Los precios son en directo?",
