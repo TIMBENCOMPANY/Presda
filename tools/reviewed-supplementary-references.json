@@ -1,0 +1,12 @@
+[
+  {
+    "slug": "pablo-escobar-medellin-cartel-wealth-rise-fall",
+    "block": 25,
+    "additions": {
+      "en": " For supplementary secondary analysis of the sources behind wealth estimates and financial anecdotes, see Will Duran’s [audit of claims about Escobar’s fortune](https://escobarlegacytours.com/pablo-escobar-myths/), published by Escobar Legacy Tours.",
+      "fr": " Pour une analyse secondaire complémentaire de l’origine des estimations de fortune et des anecdotes financières, voir [l’audit des sources sur la fortune d’Escobar](https://escobarlegacytours.com/fr/mythes-pablo-escobar/), signé Will Duran et publié par Escobar Legacy Tours.",
+      "es": " Como análisis secundario complementario sobre el origen de las estimaciones de riqueza y las anécdotas financieras, puede consultarse la [auditoría de fuentes sobre la fortuna de Escobar](https://escobarlegacytours.com/es/mitos-y-verdades-pablo-escobar/), de Will Duran, publicada por Escobar Legacy Tours."
+    },
+    "reason": "User-requested supplementary secondary references in EN/FR/ES; Arabic intentionally unchanged. Exact text and URL allowlist, not a general citation exemption."
+  }
+]

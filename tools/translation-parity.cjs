@@ -2,6 +2,7 @@ const assert = require('node:assert/strict');
 const { sourceBlocks, sourceFaqs } = require('./translation-library.cjs');
 const citationRepairs = require('./reviewed-citation-repairs.json');
 const invariantBlocks = require('./reviewed-invariant-blocks.json');
+const supplementaryReferences = require('./reviewed-supplementary-references.json');
 const links = text => [...text.matchAll(/\[[^\]]+\]\(([^)]+)\)/g)].map(match => match[1]);
 const blockType = text => text.startsWith('### ') ? 'subheading' : text.startsWith('## ') ? 'heading' : text.startsWith('> ') ? 'quote' : 'paragraph';
 
@@ -30,9 +31,22 @@ function validateArticleParity(record, source) {
       assert.notDeepEqual(translated.rows, block.rows, `${label}: localized table rows`);
       return;
     }
+    // Exact article/block/sentence allowlist for intentionally edition-specific supplementary reading.
+    // Existing citations and every unlisted edition/block retain the normal parity checks.
+    let sourceCitationText = block.text;
+    let translatedCitationText = translated.text;
+    const supplementary = supplementaryReferences.find(entry => entry.slug === source.slug && entry.block === index);
+    if (supplementary) {
+      const sourceSuffix = supplementary.additions.en;
+      const localizedSuffix = supplementary.additions[record.locale] ?? '';
+      assert.ok(sourceSuffix && sourceCitationText.endsWith(sourceSuffix), label + ': exact approved English supplement');
+      if (localizedSuffix) assert.ok(translatedCitationText.endsWith(localizedSuffix), label + ': exact approved localized supplement');
+      sourceCitationText = sourceCitationText.slice(0, -sourceSuffix.length);
+      if (localizedSuffix) translatedCitationText = translatedCitationText.slice(0, -localizedSuffix.length);
+    }
     const reviewedInvariant = invariantBlocks.some(entry => entry.slug === source.slug && entry.locales.includes(record.locale) && entry.blocks[index] === block.text);
     if (!reviewedInvariant) assert.notEqual(translated.text, block.text, `${label} block ${index}: untranslated text`);
-    assert.deepEqual(links(translated.text).map(normalizeUrl), links(block.text).map(normalizeUrl), `${label} block ${index}: citation and internal URL parity`);
+    assert.deepEqual(links(translatedCitationText).map(normalizeUrl), links(sourceCitationText).map(normalizeUrl), `${label} block ${index}: citation and internal URL parity`);
   });
   const references = source.references ?? (source.source?.url ? [source.source] : []);
   assert.deepEqual(record.sources?.map(item => normalizeUrl(item.url)) ?? [], references.map(item => normalizeUrl(item.url)), `${label}: reference list`);
