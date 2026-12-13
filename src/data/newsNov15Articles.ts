@@ -1,6 +1,239 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "756",
+    "slug": "abel-tasman-new-zealand-december-13-1642",
+    "title": "Abel Tasman: The Voyage That Put New Zealand on European Maps",
+    "seoTitle": "Abel Tasman’s 1642 Voyage and New Zealand’s European Maps",
+    "seoTitleAbsolute": true,
+    "metaDescription": "On December 13, 1642, Tasman recorded New Zealand’s first European sighting. Explore the VOC voyage, Māori history, encounters and mapping legacy.",
+    "excerpt": "On December 13, 1642, Tasman recorded New Zealand’s first European sighting. Explore the VOC voyage, Māori history, encounters and mapping legacy.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/abel-tasman-new-zealand-december-13-1642.jpg",
+    "coverAlt": "AI-generated illustration imagining Tasman’s voyage beside a Māori-inhabited coast",
+    "headlineHighlights": {
+      "red": "Abel Tasman",
+      "gold": "European Maps"
+    },
+    "tags": [
+      "Abel Tasman",
+      "History"
+    ],
+    "content": [
+      "On December 13, 1642, Abel Tasman’s expedition recorded the first documented European sighting of New Zealand. That is a milestone in European geographical knowledge, not the beginning of the country’s human history. Polynesian navigators had reached Aotearoa centuries earlier, and Māori communities already possessed their own names, histories and relationships with the land. This December 13 anniversary brings two histories into view: an ambitious Dutch voyage and a populated Pacific world that Europeans were only beginning to describe. [NZHistory: first recorded European sighting](https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz) [Te Ara: Māori arrival and settlement](https://teara.govt.nz/en/history/page-1)",
+      "## Aotearoa before the Dutch ships",
+      "Archaeology and other evidence place permanent Polynesian settlement broadly around 1250–1300 CE. These were deliberate ocean voyages, supported by knowledge of winds, currents and stars. Oral traditions preserve accounts of ancestral navigators, including Kupe in some traditions, and should not be reduced to a footnote in a European discovery story. By 1642, the visitors were entering an inhabited landscape. “First documented European sighting” therefore describes the surviving evidence and its perspective more accurately than an unqualified claim that Tasman discovered New Zealand. [Te Ara: Māori arrival and settlement](https://teara.govt.nz/en/history/page-1) [NZHistory: Pacific voyaging and discovery](https://nzhistory.govt.nz/page/pacific-voyaging-and-discovery)",
+      "[[DEC13_756]]",
+      "## The VOC’s commercial and strategic expedition",
+      "Tasman served the Dutch East India Company, or VOC. Governor-General Anthony van Diemen backed a search for southern lands, resources and a passage across the Pacific towards Chile. Commercial exploration was entangled with imperial rivalry, including Dutch interest in Spanish shipping. The expedition left Batavia, today Jakarta, on August 14, 1642, calling at Mauritius before sailing into southern waters. Its two vessels were the flagship Heemskerck and the armed transport Zeehaen, with 110 men in total. Chief pilot Frans Jacobszoon Visscher helped direct navigation, while Isaac Gilsemans produced important visual records. [Australian National Maritime Museum: Tasman and the VOC](https://www.sea.museum/en/learn/resource/navigators/abel-tasman/why-did-they-go) [Tasman’s journal: English translation of the 1642–1643 voyage](https://gutenberg.net.au/ebooks06/0600571h.html)",
+      "## December 13: a coast comes into view",
+      "After sighting Tasmania on November 24 and calling it Van Diemen’s Land, the expedition continued east. On December 13 it saw the western coast of New Zealand’s South Island. The exact first mountains are not certain: NZHistory suggests the ships were probably off Punakaiki and may have seen the Paparoa Range. It would be misleading to identify the Southern Alps as a firmly established first landmark. Coastal profiles and charts turned observations into information that other European mariners could circulate and compare, without constituting a complete survey of the islands. [NZHistory: first recorded European sighting](https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz) [National Library of New Zealand: Heemskerck records](https://natlib.govt.nz/records/22386745)",
+      "## Mohua: encounter, misunderstanding and violence",
+      "The ships anchored in Mohua, now also known as Golden Bay, on December 18. Local Ngāti Tūmatakōkiri approached in waka. Calls, trumpet sounds and Dutch gunfire formed part of an exchange whose intentions cannot be reconstructed with certainty. The following day a waka rammed a ship’s boat, and four Dutch sailors were killed. The expedition left without Tasman landing in New Zealand. His hostile name for the bay reflected the Dutch account, not a neutral explanation of Māori motives. Reading the journal alongside Māori histories and modern scholarship makes that imbalance visible; it does not justify inventing either side’s thoughts. [NZHistory: first Māori and European encounter](https://nzhistory.govt.nz/page/first-contact-between-maori-and-europeans) [Waitangi Tribunal: Te Tau Ihu, volume one](https://forms.justice.govt.nz/search/Documents/WT/wt_DOC_68199155/Te%20Tau%20Ihu%20Vol%201.pdf)",
+      "## From Staten Landt to New Zealand",
+      "Tasman called the country Staten Landt, entertaining a possible connection with land near South America. That geographical conjecture proved wrong. Later Dutch cartographers used names such as Nieuw Zeeland, after the Dutch province of Zeeland; the modern English name followed from that tradition. Tasman did not establish that New Zealand consisted of two principal islands. The expedition continued through the Pacific, including Tonga and Fiji, before returning to Batavia in June 1643. His charts extended European knowledge, even though the VOC judged the commercial results disappointing. [Te Ara: Tasman and geographical naming](https://teara.govt.nz/en/1966/history-discovery-and-exploration/page-2) [Australian National Maritime Museum: the voyage and its legacy](https://www.sea.museum/en/learn/resource/navigators/abel-tasman/where-did-they-go)",
+      "## A geographical legacy with more than one perspective",
+      "James Cook’s arrival in 1769 brought the next recorded European encounters with Māori and much more detailed charting. Tasman’s name survives in the Tasman Sea and Abel Tasman National Park, but commemoration should not replace the older histories of those places. The lasting significance of December 13 is a change in the connections between knowledge systems, followed by encounters with serious human consequences. European maps gained a coastline; the people living beside it did not suddenly gain a history. [NZHistory: first Māori and European encounter](https://nzhistory.govt.nz/page/first-contact-between-maori-and-europeans) [Department of Conservation: Abel Tasman area history](https://www.doc.govt.nz/Documents/conservation/historic/by-region/nelson-marlborough/abel-tasman-area-history-whole-document.pdf)",
+      "For another December 13 turning point in how evidence changed knowledge, read [the Wold Cottage meteorite story](/articles/wold-cottage-meteorite-december-13-1795/)."
+    ],
+    "references": [
+      {
+        "name": "NZHistory: first recorded European sighting",
+        "url": "https://nzhistory.govt.nz/abel-tasman-sights-the-southern-alps-becoming-the-first-european-to-see-nz"
+      },
+      {
+        "name": "Te Ara: Māori arrival and settlement",
+        "url": "https://teara.govt.nz/en/history/page-1"
+      },
+      {
+        "name": "NZHistory: Pacific voyaging and discovery",
+        "url": "https://nzhistory.govt.nz/page/pacific-voyaging-and-discovery"
+      },
+      {
+        "name": "Australian National Maritime Museum: Tasman and the VOC",
+        "url": "https://www.sea.museum/en/learn/resource/navigators/abel-tasman/why-did-they-go"
+      },
+      {
+        "name": "Tasman’s journal: English translation of the 1642–1643 voyage",
+        "url": "https://gutenberg.net.au/ebooks06/0600571h.html"
+      },
+      {
+        "name": "National Library of New Zealand: Heemskerck records",
+        "url": "https://natlib.govt.nz/records/22386745"
+      },
+      {
+        "name": "NZHistory: first Māori and European encounter",
+        "url": "https://nzhistory.govt.nz/page/first-contact-between-maori-and-europeans"
+      },
+      {
+        "name": "Waitangi Tribunal: Te Tau Ihu, volume one",
+        "url": "https://forms.justice.govt.nz/search/Documents/WT/wt_DOC_68199155/Te%20Tau%20Ihu%20Vol%201.pdf"
+      },
+      {
+        "name": "Te Ara: Tasman and geographical naming",
+        "url": "https://teara.govt.nz/en/1966/history-discovery-and-exploration/page-2"
+      },
+      {
+        "name": "Australian National Maritime Museum: the voyage and its legacy",
+        "url": "https://www.sea.museum/en/learn/resource/navigators/abel-tasman/where-did-they-go"
+      },
+      {
+        "name": "Department of Conservation: Abel Tasman area history",
+        "url": "https://www.doc.govt.nz/Documents/conservation/historic/by-region/nelson-marlborough/abel-tasman-area-history-whole-document.pdf"
+      }
+    ],
+    "relatedSlugs": [
+      "wold-cottage-meteorite-december-13-1795",
+      "invention-telescope-lippershey-galileo"
+    ],
+    "faq": [
+      {
+        "question": "Did Tasman discover an uninhabited country?",
+        "answer": "No. Māori communities lived in Aotearoa long before the first documented European sighting."
+      },
+      {
+        "question": "Which ships took part?",
+        "answer": "Heemskerck and Zeehaen, carrying 110 men in total."
+      },
+      {
+        "question": "Did Tasman land in New Zealand?",
+        "answer": "No. The expedition left after the violent encounter at Mohua without Tasman going ashore."
+      },
+      {
+        "question": "Was New Zealand already its European name in 1642?",
+        "answer": "Tasman used Staten Landt. Dutch cartographers later adopted Nieuw Zeeland and related forms."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "757",
+    "slug": "wold-cottage-meteorite-december-13-1795",
+    "title": "Wold Cottage: The Stone That Fell from Space",
+    "seoTitle": "Wold Cottage Meteorite: The December 13, 1795 Fall",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How a Yorkshire meteorite fall on December 13, 1795 helped transform science: eyewitnesses, L6 composition and the evidence for rocks from space.",
+    "excerpt": "How a Yorkshire meteorite fall on December 13, 1795 helped transform science: eyewitnesses, L6 composition and the evidence for rocks from space.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/wold-cottage-meteorite-december-13-1795.jpg",
+    "coverAlt": "AI-generated historical illustration imagining witnesses and a meteorite near a Yorkshire cottage",
+    "headlineHighlights": {
+      "red": "Wold Cottage",
+      "gold": "Space"
+    },
+    "tags": [
+      "Wold Cottage",
+      "Science"
+    ],
+    "content": [
+      "On December 13, 1795, a stone fell into a field near Wold Newton in Yorkshire. People heard extraordinary noises, a farmworker witnessed its arrival at close range, and a physical specimen survived for examination. Wold Cottage became more than a local curiosity: it joined a growing body of evidence that challenged explanations of stones falling from the sky. Its importance lies in the combination of testimony, a recoverable object and comparison with other falls, not in a single instant when every scientist supposedly changed their mind. [Natural History Museum: the Wold Cottage meteorite](https://www.nhm.ac.uk/discover/the-wold-cottage-meteorite.html) [Natural History Museum: surviving specimen and witness summary](https://www.nhm.ac.uk/discover/space-highlights-mars-moon-meteorites.html)",
+      "## What witnesses reported in Yorkshire",
+      "Estate resident Edward Topham collected witness statements and publicised the event. The farmworker Shipley was reportedly struck by soil thrown up at impact. Contemporary accounts describe loud reports and the object descending into the ground. Edward King’s 1796 discussion reproduced testimony but explicitly withheld a firm verdict. These are historical reports, not instrument measurements: descriptions of warmth, smoke, light or weather need attribution rather than conversion into precise modern temperatures or trajectories. Even Shipley’s first name differs between museum summaries, so the surname is the more cautious choice here. [Natural History Museum: the Wold Cottage meteorite](https://www.nhm.ac.uk/discover/the-wold-cottage-meteorite.html) [Edward King, 1796: contemporary discussion of reported falls](https://upload.wikimedia.org/wikipedia/commons/c/c1/Remarks_concerning_stones_said_to_have_fallen_from_the_clouds%2C_both_in_these_days_and_in_antient_times_%28IA_remarksconcernin00kingiala%29.pdf)",
+      "[[DEC13_757]]",
+      "## A surviving stone and a traceable collection history",
+      "The reported original weight was 56 pounds, approximately 25.4 kilograms. The Meteoritical Bulletin Database rounds the catalogued mass to 25 kilograms and identifies Wold Cottage as an observed fall, not a stone found without anyone witnessing its arrival. The distinction matters: an observed fall connects a specimen to an event. Material passed into the Sowerby collection, and the museum acquired 20.6 kilograms in 1837, according to the Natural History Museum. Original recovered mass and a later museum holding are therefore different quantities. Neither should be presented as the exact mass on display today. [Natural History Museum: the Wold Cottage meteorite](https://www.nhm.ac.uk/discover/the-wold-cottage-meteorite.html) [Meteoritical Society: Wold Cottage official catalogue entry](https://www.lpi.usra.edu/meteor/metbull.cfm?code=24325)",
+      "## Why stones from space were difficult to accept",
+      "Eighteenth-century natural philosophers disagreed about the reliability of extraordinary fall reports and the mechanism that could produce them. Suggested terrestrial explanations included lightning and volcanic material. Ernst Chladni argued for an extraterrestrial origin in 1794, before Wold Cottage fell. A Yorkshire specimen did not by itself settle every alternative, but it made casual dismissal harder. The scientific problem was not merely whether a witness was honest: investigators also needed to establish that stones from distant places shared properties that could not readily be explained by local geology. [Muséum national d’Histoire naturelle: history of the meteorite collection](https://www.mnhn.fr/fr/collection-des-meteorites) [Royal Society: Edward Howard’s 1802 chemical analysis manuscript](https://makingscience.royalsociety.org/items/l-and-p_12_19/paper-chemical-analysis-of-the-stones-said-to-have-fallen-on-the-earth-by-edward-howard)",
+      "## From chemical comparisons to L’Aigle",
+      "In 1802, Edward Howard published chemical work on supposed fallen stones and metallic substances, with mineralogical observations by Jacques-Louis de Bournon. Comparing specimens, including the Yorkshire fall, strengthened the case that these objects formed a related category. Nickel-bearing metal was an important clue, not a universal standalone test for every suspected meteorite. On April 26, 1803, thousands of stones fell at L’Aigle in France. Jean-Baptiste Biot investigated the locality, interviewed witnesses and examined the distribution and character of the stones. His report helped secure broad scientific acceptance. Wold Cottage belongs within that chain of evidence rather than replacing it. [Royal Society: Edward Howard’s 1802 chemical analysis manuscript](https://makingscience.royalsociety.org/items/l-and-p_12_19/paper-chemical-analysis-of-the-stones-said-to-have-fallen-on-the-earth-by-edward-howard) [Howard and de Bournon, 1802: published investigation](https://doi.org/10.1098/rstl.1802.0009) [Muséum national d’Histoire naturelle: L’Aigle and Biot](https://www.mnhn.fr/fr/meteorite-de-l-aigle)",
+      "## What its L6 classification means",
+      "Wold Cottage is an L6 ordinary chondrite, a stony meteorite. In this classification, L identifies the relatively low total-iron group of ordinary chondrites; it does not mean iron is absent. Ordinary chondrites contain silicate minerals such as olivine and pyroxene, with metal and sulphides. The number 6 describes strong thermal metamorphism on the parent body: heating altered and homogenised minerals and blurred many chondrule outlines without wholesale melting. It is not a danger rating, an age in billions of years or a measurement of atmospheric entry temperature. [Meteoritical Society: Wold Cottage official catalogue entry](https://www.lpi.usra.edu/meteor/metbull.cfm?code=24325) [Meteoritical Society: L6 classification explained](https://www.lpi.usra.edu/meteor/metbullclass.php?sea=L6) [University of Minnesota: meteorite mineralogy](https://meteorites.esci.umn.edu/about-meteorites/types-of-meteorites)",
+      "## The object, the light and the imagined scene",
+      "A meteoroid is the object in space; a meteor is the visible atmospheric phenomenon; a meteorite is material that reaches the ground. Most meteorites originate from asteroids, while some come from the Moon or Mars. A dark fusion crust can form during atmospheric passage, but a dramatic glowing rock in an illustration is not evidence of the recovered object’s condition. The supplied image imagines a night sky, witnesses and a smoking impact scene. It cannot establish the historical light, weather, clothing, sequence or surface temperature, and should never be mistaken for an archival record. [NASA: meteors and meteorites explained](https://science.nasa.gov/solar-system/meteors-meteorites/facts/) [NASA Marshall: meteorites and fusion crust](https://planetary.msfc.nasa.gov/Meteorites_and_Craters.html)",
+      "## Why Wold Cottage still matters",
+      "The stone’s legacy is methodological. Witnesses supplied a time and place, collectors preserved material, and investigators compared composition across examples. Each kind of evidence answered a different question. A fall report established context; laboratory work tested relationships; later field investigations strengthened the explanation. Wold Cottage shows how an extraordinary claim can become an ordinary scientific object without stripping away the uncertainty in its historical records. For another December 13 story about observation and changing knowledge, explore [Abel Tasman’s voyage](/articles/abel-tasman-new-zealand-december-13-1642/). [Pillinger and Pillinger, 1996: Wold Cottage historical study](https://doi.org/10.1111/j.1945-5100.1996.tb02032.x)"
+    ],
+    "references": [
+      {
+        "name": "Natural History Museum: the Wold Cottage meteorite",
+        "url": "https://www.nhm.ac.uk/discover/the-wold-cottage-meteorite.html"
+      },
+      {
+        "name": "Natural History Museum: surviving specimen and witness summary",
+        "url": "https://www.nhm.ac.uk/discover/space-highlights-mars-moon-meteorites.html"
+      },
+      {
+        "name": "Edward King, 1796: contemporary discussion of reported falls",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Remarks_concerning_stones_said_to_have_fallen_from_the_clouds%2C_both_in_these_days_and_in_antient_times_%28IA_remarksconcernin00kingiala%29.pdf"
+      },
+      {
+        "name": "Meteoritical Society: Wold Cottage official catalogue entry",
+        "url": "https://www.lpi.usra.edu/meteor/metbull.cfm?code=24325"
+      },
+      {
+        "name": "Muséum national d’Histoire naturelle: history of the meteorite collection",
+        "url": "https://www.mnhn.fr/fr/collection-des-meteorites"
+      },
+      {
+        "name": "Royal Society: Edward Howard’s 1802 chemical analysis manuscript",
+        "url": "https://makingscience.royalsociety.org/items/l-and-p_12_19/paper-chemical-analysis-of-the-stones-said-to-have-fallen-on-the-earth-by-edward-howard"
+      },
+      {
+        "name": "Howard and de Bournon, 1802: published investigation",
+        "url": "https://doi.org/10.1098/rstl.1802.0009"
+      },
+      {
+        "name": "Muséum national d’Histoire naturelle: L’Aigle and Biot",
+        "url": "https://www.mnhn.fr/fr/meteorite-de-l-aigle"
+      },
+      {
+        "name": "Meteoritical Society: L6 classification explained",
+        "url": "https://www.lpi.usra.edu/meteor/metbullclass.php?sea=L6"
+      },
+      {
+        "name": "University of Minnesota: meteorite mineralogy",
+        "url": "https://meteorites.esci.umn.edu/about-meteorites/types-of-meteorites"
+      },
+      {
+        "name": "NASA: meteors and meteorites explained",
+        "url": "https://science.nasa.gov/solar-system/meteors-meteorites/facts/"
+      },
+      {
+        "name": "NASA Marshall: meteorites and fusion crust",
+        "url": "https://planetary.msfc.nasa.gov/Meteorites_and_Craters.html"
+      },
+      {
+        "name": "Pillinger and Pillinger, 1996: Wold Cottage historical study",
+        "url": "https://doi.org/10.1111/j.1945-5100.1996.tb02032.x"
+      }
+    ],
+    "relatedSlugs": [
+      "abel-tasman-new-zealand-december-13-1642",
+      "pangaea-supercontinent-continental-drift"
+    ],
+    "faq": [
+      {
+        "question": "When and where did Wold Cottage fall?",
+        "answer": "On December 13, 1795, near Wold Newton in Yorkshire, England."
+      },
+      {
+        "question": "Is it an iron meteorite?",
+        "answer": "No. It is an L6 ordinary chondrite, a stony meteorite containing silicates as well as metal and sulphides."
+      },
+      {
+        "question": "Did this one fall immediately convince all scientists?",
+        "answer": "No. Its evidence contributed to a wider process involving Chladni, comparative chemistry and Biot’s investigation at L’Aigle."
+      },
+      {
+        "question": "Does L6 describe its danger or age?",
+        "answer": "No. L identifies a compositional group and 6 its degree of thermal metamorphism."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
     "id": "751",
     "slug": "javokhir-sindarov-world-chess-champion-2026",
     "title": "Javokhir Sindarov: The 21-Year-Old Who Became World Chess Champion",

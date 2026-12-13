@@ -102,6 +102,8 @@ const publishedPresdaCredits = new Set([
 ]);
 
 export function getImageRights(source: string): ImageRights {
+  // Supplied AI historical illustrations; no unverified creator or licence is asserted.
+  if (["/articles/abel-tasman-new-zealand-december-13-1642.jpg","/articles/wold-cottage-meteorite-december-13-1795.jpg"].includes(source)) return { creditText: "AI-generated historical illustration supplied for PRESDA. Not an archival photograph." };
   // Publisher-confirmed usage rights and AI assistance; creator identity is not established.
   if (["/articles/javokhir-sindarov-world-chess-champion-2026.jpg","/articles/neymar-vantara-india-visit-animal-ambulance-2026.jpg","/articles/oud-musical-heritage-unesco-craftsmanship.jpg","/articles/ten-venomous-snakes-ld50-toxicity-human-danger.jpg","/articles/spotify-400-jobs-restructuring-december-2026.jpg"].includes(source)) return { creditText: "AI-assisted editorial illustration supplied for PRESDA. Not a documentary photograph." };
   if (["/articles/achraf-hakimi-one-retail-investment-morocco.jpg","/articles/michael-jordan-20-million-jordan-assist-former-players.jpg","/articles/arabian-oryx-extinct-wild-conservation-comeback.jpg","/articles/japan-lost-wallets-police-property-system.jpg","/articles/honey-badger-anatomy-behaviour-venom-resistance.jpg"].includes(source)) return { creditText: "AI-generated editorial illustration supplied for PRESDA" };

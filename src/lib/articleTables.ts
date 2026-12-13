@@ -8,6 +8,86 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[DEC13_756]]": {
+    "caption": "Key dates in context",
+    "headers": [
+      "Date",
+      "Event"
+    ],
+    "rows": [
+      [
+        "c. 1250–1300",
+        "Permanent Polynesian settlement"
+      ],
+      [
+        "August 14, 1642",
+        "Departure from Batavia"
+      ],
+      [
+        "November 24, 1642",
+        "Tasmania sighted"
+      ],
+      [
+        "December 13, 1642",
+        "First documented European sighting of New Zealand"
+      ],
+      [
+        "December 18–19, 1642",
+        "Encounter and violence at Mohua"
+      ],
+      [
+        "June 1643",
+        "Return to Batavia"
+      ],
+      [
+        "1769",
+        "Cook’s arrival and further European encounters"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC13_757]]": {
+    "caption": "Key facts and scientific timeline",
+    "headers": [
+      "Date or measure",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "1794",
+        "Chladni argues for an extraterrestrial origin"
+      ],
+      [
+        "December 13, 1795",
+        "Observed fall near Wold Newton, Yorkshire"
+      ],
+      [
+        "56 lb, about 25.4 kg",
+        "Reported original recovered weight; catalogue rounds to 25 kg"
+      ],
+      [
+        "L6",
+        "Ordinary chondrite; strongly thermally metamorphosed"
+      ],
+      [
+        "1802",
+        "Howard and de Bournon’s comparative investigation"
+      ],
+      [
+        "April 26, 1803",
+        "L’Aigle fall, followed by Biot’s investigation"
+      ],
+      [
+        "1837",
+        "Museum acquisition of 20.6 kg from the Sowerby collection"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[FEATURES53_751]]": {
     "caption": "Key facts: result, age and prize calculation",
     "headers": [

@@ -1,0 +1,52 @@
+{
+  "usageBasis": "User supplied both images and explicitly requested their publication. No independent creator or licence verification is claimed.",
+  "disclosure": "AI-generated historical illustrations. Imagined compositions, not archival photographs or authenticated reconstructions.",
+  "assets": [
+    {
+      "id": "756",
+      "slug": "abel-tasman-new-zealand-december-13-1642",
+      "image": "/articles/abel-tasman-new-zealand-december-13-1642.jpg",
+      "original": "9ac6374f-f162-4e3d-b87d-609552307305/1000100490.png",
+      "originalAttachmentSha256": "2ab80bbdb6196550699bb7ce3c2b14c9e1e0007cc5e7ee1040c6bb42bf1db5aa",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 169574,
+      "sourceSha256": "2ab80bbdb6196550699bb7ce3c2b14c9e1e0007cc5e7ee1040c6bb42bf1db5aa",
+      "sha256": "2ab80bbdb6196550699bb7ce3c2b14c9e1e0007cc5e7ee1040c6bb42bf1db5aa",
+      "words": [
+        662,
+        643,
+        531,
+        660
+      ],
+      "attachmentRoot": "d763699b-5dd4-4fa9-84a0-a6d96812bc3e"
+    },
+    {
+      "id": "757",
+      "slug": "wold-cottage-meteorite-december-13-1795",
+      "image": "/articles/wold-cottage-meteorite-december-13-1795.jpg",
+      "original": "01686bea-02a9-4f7e-a891-7796590a3253/1000100491.png",
+      "originalAttachmentSha256": "56cd46685d3d4fd41b8bfc6687271c833d4ee45d31f7fe1cd396a71bfd720bc3",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 185354,
+      "sourceSha256": "56cd46685d3d4fd41b8bfc6687271c833d4ee45d31f7fe1cd396a71bfd720bc3",
+      "sha256": "56cd46685d3d4fd41b8bfc6687271c833d4ee45d31f7fe1cd396a71bfd720bc3",
+      "words": [
+        763,
+        751,
+        615,
+        744
+      ],
+      "attachmentRoot": "d763699b-5dd4-4fa9-84a0-a6d96812bc3e"
+    }
+  ]
+}
