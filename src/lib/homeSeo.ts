@@ -6,10 +6,10 @@ import { absoluteUrl, createPageMetadata, siteName } from "./seo";
 const image = { url: absoluteUrl("/presda-edition.jpg"), width: 1200, height: 630 };
 const homePath = (locale: Locale) => locale === "en" ? "/" : `/${locale}/`;
 const captions = {
-  en: "PRESDA masthead over a globe",
-  fr: "Logo de PRESDA sur un globe terrestre",
-  ar: "شعار PRESDA على خلفية الكرة الأرضية",
-  es: "Cabecera de PRESDA sobre el globo terráqueo"
+  en: "A red and white paper globe resting on folded newspapers",
+  fr: "Un globe terrestre en papier rouge et blanc posé sur des journaux pliés",
+  ar: "كرة أرضية ورقية باللونين الأحمر والأبيض فوق صحف مطوية",
+  es: "Un globo terráqueo de papel rojo y blanco sobre periódicos doblados"
 };
 
 export function homeMetadata(locale: Locale): Metadata {
