@@ -48,7 +48,7 @@ export function LanguageSelector({ locale, routes, dismiss = false, onOpen }: { 
         }}>
         <Languages className="h-5 w-5" strokeWidth={1.8} aria-hidden="true" />
       </button>
-      {open && <div id={panelId} className="language-dropdown">
+      <div id={panelId} className="language-dropdown" hidden={!open}>
       <nav aria-label={messages[locale].language} className="language-options">
         {locales.map((language) => {
           const href = languageDestination(pathname, language, routes);
@@ -69,7 +69,7 @@ export function LanguageSelector({ locale, routes, dismiss = false, onOpen }: { 
       {notice && <div className="language-notice" role="status">
         <p>{messages[locale].fallback}</p>
       </div>}
-      </div>}
+      </div>
     </div>
   );
 }
