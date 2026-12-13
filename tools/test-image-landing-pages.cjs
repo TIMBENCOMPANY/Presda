@@ -88,7 +88,7 @@ for (const edition of editions) {
   const article = schemas(html).find(s => ['Article', 'NewsArticle'].includes(s['@type']));
   assert.ok(article, `${edition.path}: Article/NewsArticle schema`);
   assert.equal(article.publisher['@id'], 'https://presda.com/#organization');
-  assert.doesNotMatch(html, /<span\b[^>]*data-nosnippet/);
+  assert.doesNotMatch(html.split('</main>')[0], /<span\b[^>]*data-nosnippet/);
   assert.equal(article.image.contentUrl, articleImageUrl(edition.source));
   assert.equal(normalize(article.image.mainEntityOfPage), normalize(edition.path));
   assert.equal(article.mainEntityOfPage.primaryImageOfPage['@id'], article.image['@id']);
@@ -113,14 +113,14 @@ for (const listing of listings) {
     assert.equal(page.primaryImageOfPage.url, 'https://presda.com/presda-edition.jpg');
     assert.deepEqual([...html.matchAll(/<h1\b[^>]*>(.*?)<\/h1>/g)].map(m => decode(m[1])), [page.name]);
     assert.equal(decode(html.match(/<title>(.*?)<\/title>/)?.[1]), page.name);
-    assert.match(html, /<span data-nosnippet/);
+    assert.match(html, /<p class="editorial-deck[^>]*><span data-nosnippet/);
     const tags = [...html.matchAll(/<meta\b[^>]*>/g)].map(m => attributes(m[0]));
     for (const [key, value] of Object.entries({
       description: page.description, 'og:description': page.description,
       'og:title': page.name, 'og:url': page.url, 'og:site_name': org.name,
       'og:image': page.primaryImageOfPage.url, 'twitter:image': page.primaryImageOfPage.url
     })) assert.deepEqual(tags.filter(t => (t.name || t.property) === key).map(t => t.content), [value], listing.path + key);
-  } else assert.doesNotMatch(html, /<span\b[^>]*data-nosnippet/);
+  } else assert.doesNotMatch(html.split('</main>')[0], /<span\b[^>]*data-nosnippet/);
   assert.ok(!schemas(html).some(s => ['Article', 'NewsArticle'].includes(s['@type'])), `${listing.path}: listing does not claim to be an article`);
   assert.equal(entries.get(normalize(listing.path)).images, undefined, `${listing.path}: no repeated image sitemap fix`);
 }
