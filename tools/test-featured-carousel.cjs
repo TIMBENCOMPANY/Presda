@@ -101,7 +101,7 @@ h.event('onTouchEnd', { changedTouches: [{ clientX: 105, clientY: 300 }] });
 assert.equal(h.counter(), '08 / 12', 'Vertical scrolling is not a slide gesture');
 for (let i = 0; i < 4; i++) { h.move('Next featured article'); h.load(); }
 assert.equal(h.counter(), '12 / 12'); h.load(); h.advance(5500); assert.equal(h.counter(), '01 / 12');
-assert.equal(h.all().filter(e => e.type === 'h1').length, 1, 'Exactly one homepage H1');
+assert.equal(h.all().filter(e => e.type === 'h1').length, 0, 'Slides must not replace the homepage H1');
 h = create('home', true); h.load(); h.advance(20000); assert.equal(h.counter(), '01 / 12', 'Honor reduced motion');
 h = create('category'); h.advance(4500); assert.equal(h.counter(), '02 / 12');
 h.move('Next featured article'); h.advance(10000); assert.equal(h.counter(), '03 / 12', 'Category manual-pause behavior is unchanged');

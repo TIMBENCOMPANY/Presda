@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import { HomePageContent } from "@/components/HomePageContent";
-import { createPageMetadata } from "@/lib/seo";
+import { homeMetadata, homeJsonLd } from "@/lib/homeSeo";
 
 // Keep the homepage cached; refresh its daily edition without a deployment.
 export const revalidate = 3600;
 
-export const metadata: Metadata = createPageMetadata({
-  title: "PRESDA - Your Daily Press",
-  description: "PRESDA is an independent digital publication covering world affairs, sport, business, artificial intelligence, science, travel, lifestyle, and culture.",
-  path: "/"
-});
+export const metadata: Metadata = homeMetadata("en");
 
-export default function HomePage() { return <HomePageContent />; }
+export default function HomePage() {
+  return <>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd("en")).replace(/</g, "\\u003c") }} />
+    <HomePageContent />
+  </>;
+}

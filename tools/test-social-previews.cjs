@@ -52,6 +52,7 @@ function check(html, edition) {
   assert.equal(one('og:title'), edition.title);
   assert.equal(one('twitter:title'), edition.title);
   assert.equal(one('og:description'), edition.description);
+  assert.equal(one('description'), edition.description);
   assert.equal(one('twitter:description'), edition.description);
   assert.equal(one('og:image'), image.url);
   assert.equal(one('og:image:secure_url'), image.url);

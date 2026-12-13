@@ -87,6 +87,8 @@ for (const edition of editions) {
   }
   const article = schemas(html).find(s => ['Article', 'NewsArticle'].includes(s['@type']));
   assert.ok(article, `${edition.path}: Article/NewsArticle schema`);
+  assert.equal(article.publisher['@id'], 'https://presda.com/#organization');
+  assert.doesNotMatch(html, /<span\b[^>]*data-nosnippet/);
   assert.equal(article.image.contentUrl, articleImageUrl(edition.source));
   assert.equal(normalize(article.image.mainEntityOfPage), normalize(edition.path));
   assert.equal(article.mainEntityOfPage.primaryImageOfPage['@id'], article.image['@id']);
@@ -99,6 +101,26 @@ const listings = [...listingEnglishPaths.map(route => ({ path: route, locale: 'e
 for (const listing of listings) {
   const html = builtHtml(listing.path);
   checkPage(html, listing.path, listing.locale);
+  if (listing.path === (listing.locale === 'en' ? '/' : '/' + listing.locale + '/')) {
+    const nodes = schemas(html);
+    const page = nodes.find(s => s['@type'] === 'WebPage');
+    const org = nodes.find(s => s['@type'] === 'NewsMediaOrganization');
+    assert.equal(page.url, 'https://presda.com' + listing.path);
+    assert.equal(page.inLanguage, listing.locale);
+    assert.equal(page.isPartOf['@id'], 'https://presda.com/#website');
+    assert.equal(page.publisher['@id'], org['@id']);
+    assert.equal(page.isPartOf.publisher['@id'], org['@id']);
+    assert.equal(page.primaryImageOfPage.url, 'https://presda.com/presda-edition.jpg');
+    assert.deepEqual([...html.matchAll(/<h1\b[^>]*>(.*?)<\/h1>/g)].map(m => decode(m[1])), [page.name]);
+    assert.equal(decode(html.match(/<title>(.*?)<\/title>/)?.[1]), page.name);
+    assert.match(html, /<span data-nosnippet/);
+    const tags = [...html.matchAll(/<meta\b[^>]*>/g)].map(m => attributes(m[0]));
+    for (const [key, value] of Object.entries({
+      description: page.description, 'og:description': page.description,
+      'og:title': page.name, 'og:url': page.url, 'og:site_name': org.name,
+      'og:image': page.primaryImageOfPage.url, 'twitter:image': page.primaryImageOfPage.url
+    })) assert.deepEqual(tags.filter(t => (t.name || t.property) === key).map(t => t.content), [value], listing.path + key);
+  } else assert.doesNotMatch(html, /<span\b[^>]*data-nosnippet/);
   assert.ok(!schemas(html).some(s => ['Article', 'NewsArticle'].includes(s['@type'])), `${listing.path}: listing does not claim to be an article`);
   assert.equal(entries.get(normalize(listing.path)).images, undefined, `${listing.path}: no repeated image sitemap fix`);
 }

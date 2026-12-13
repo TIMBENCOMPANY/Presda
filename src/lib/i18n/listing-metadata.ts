@@ -1,3 +1,4 @@
+import { homeJsonLd, homeMetadata } from "@/lib/homeSeo";
 import type { Metadata } from "next";
 import type { TranslationRoute } from "./routing";
 import { localizedCategories } from "./messages";
@@ -45,11 +46,12 @@ const categoryDescriptions = {
 };
 
 export function listingMetadata(route: TranslationRoute): Metadata {
+  if (route.englishPath === "/") return homeMetadata(route.locale);
   const t = listingMessages[route.locale];
   const slug = route.englishPath.split("/")[2];
   const category = slug ? fromCategorySlug(slug) : undefined;
-  const title = category ? localizedCategories[route.locale][category] : route.englishPath === "/" ? t.homeTitle : t.latest;
-  const description = category ? categoryDescriptions[route.locale][slug as keyof typeof categoryDescriptions.fr] : route.englishPath === "/" ? t.homeDescription : t.intro;
+  const title = category ? localizedCategories[route.locale][category] : t.latest;
+  const description = category ? categoryDescriptions[route.locale][slug as keyof typeof categoryDescriptions.fr] : t.intro;
   const metadata = createPageMetadata({ title, description, path: route.path });
   return {
     ...metadata,
@@ -58,6 +60,7 @@ export function listingMetadata(route: TranslationRoute): Metadata {
 }
 
 export function listingJsonLd(route: TranslationRoute) {
+  if (route.englishPath === "/") return homeJsonLd(route.locale);
   const metadata = listingMetadata(route);
   return {
     "@context": "https://schema.org", "@type": "CollectionPage",

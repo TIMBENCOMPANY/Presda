@@ -18,6 +18,10 @@ export function HomeReferenceExperience({ slides, editorialPicks, latest, moreAr
   const t = listingMessages[locale];
   return (
     <main className="home-page overflow-x-hidden">
+      <header className="mx-auto w-full max-w-[1510px] px-3 py-3 text-sm leading-relaxed sm:px-6 2xl:px-0">
+        <h1 className="inline font-display text-base font-extrabold">{t.homeTitle}</h1>{" "}
+        <p className="inline text-[color:var(--muted)]">{t.homeDescription}</p>
+      </header>
       <section className="home-hero-section relative isolate overflow-hidden border-b">
         <div className="home-hero-bg absolute inset-0 -z-10" />
         <div className="mx-auto w-full max-w-[1510px] px-3 py-2 sm:px-6 sm:py-5 lg:py-3 2xl:px-0">
@@ -32,7 +36,7 @@ export function HomeReferenceExperience({ slides, editorialPicks, latest, moreAr
             <Link href={locale === "en" ? "/articles/" : `/${locale}/articles/`} className="inline-flex min-h-11 items-center text-xs font-bold uppercase text-[#FF1A1A] hover:text-[color:var(--home-gold)]">{t.viewAll}</Link>
           </div>
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {moreArticles.map(article => <ArticleCard locale={locale} fallbackToSource key={article.slug} article={article} sizes="(max-width: 639px) calc(100vw - 24px), (max-width: 1023px) calc((100vw - 60px) / 2), (max-width: 1535px) calc((100vw - 72px) / 3), 495px" />)}
+            {moreArticles.map(article => <ArticleCard excludeExcerptFromSnippet locale={locale} fallbackToSource key={article.slug} article={article} sizes="(max-width: 639px) calc(100vw - 24px), (max-width: 1023px) calc((100vw - 60px) / 2), (max-width: 1535px) calc((100vw - 72px) / 3), 495px" />)}
           </div>
         </section>
       </div>

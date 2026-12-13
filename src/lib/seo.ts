@@ -71,20 +71,23 @@ export function organizationJsonLd() {
     "@type": "NewsMediaOrganization",
     "@id": `${siteUrl}/#organization`,
     name: siteName,
-    url: siteUrl,
+    url: absoluteUrl("/"),
     publishingPrinciples: absoluteUrl("/editorial-policy/"),
     correctionsPolicy: absoluteUrl("/corrections-policy/"),
     logo: {
       "@type": "ImageObject",
+      "@id": absoluteUrl("/#logo"),
+      width: 1254,
+      height: 1254,
       url: absoluteUrl(defaultOgImage),
       creator: presdaImageCreator,
       ...getImageRights(defaultOgImage)
     },
     sameAs: [
       "https://www.instagram.com/presdaofficial",
-      "https://pin.it/1WYOX7V6c",
+      "https://www.pinterest.com/OfficialPresda/",
       "https://flipboard.com/@PresdaOfficial",
-      "https://www.facebook.com/profile.php?id=61589635535583"
+      "https://www.facebook.com/officialpresda/"
     ],
     contactPoint: {
       "@type": "ContactPoint",

@@ -119,7 +119,6 @@ export function FeaturedCarousel({ slides, sideStories, variant = "category", lo
       >
         <div className="category-featured-slides relative grid" aria-live={paused ? "polite" : "off"}>
           {slides.map((article, index) => {
-            const Title = isHome && index === active ? "h1" : "h2";
             const heroHighlights = isHome ? getPremiumHeroHighlights(article.slug, locale) : undefined;
             const preload = isHome && (index === (active + 1) % slides.length || index === (active + slides.length - 1) % slides.length || index === pending);
             return (
@@ -139,11 +138,11 @@ export function FeaturedCarousel({ slides, sideStories, variant = "category", lo
                 </div>
                 <div className="pointer-events-none absolute inset-0 hidden bg-gradient-to-t from-black via-black/35 to-transparent lg:block" />
                 <div className={`category-featured-copy relative flex flex-col justify-end p-5 sm:p-7 lg:p-8 ${isHome ? "lg:pb-14" : ""}`}>
-                  <Title className="max-w-[28ch] text-balance font-display text-2xl font-extrabold uppercase leading-tight sm:text-3xl lg:text-4xl">
+                  <h2 className="max-w-[28ch] text-balance font-display text-2xl font-extrabold uppercase leading-tight sm:text-3xl lg:text-4xl">
                     {heroHighlights
                       ? <PremiumHeroHeadline title={article.title} highlights={heroHighlights} yellowSecondary={article.slug === "megan-fox-subs-co-owner-tim-stokely"} />
                       : <HeadlineText title={article.title} highlights={article.headlineHighlights} legacyRed={article.headlineAccent} />}
-                  </Title>
+                  </h2>
                   {!isHome && <p className="mt-4 hidden flex-wrap gap-x-3 gap-y-1 text-xs text-white/80 sm:flex">{locale === "ar" ? <ArabicCardMetadata date={article.date} readingTime={article.readingTime} /> : <><time dateTime={article.date}>{listingDate(article.date, locale)}</time><span>{article.readingTime}</span></>}</p>}
                 </div>
               </Link>

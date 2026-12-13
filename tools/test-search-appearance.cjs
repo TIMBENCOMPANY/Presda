@@ -30,10 +30,10 @@ async function main() {
   for (const record of publishedTranslations.filter(r => r.kind === 'article')) verify(translationMetadata(record));
   for (const path of ['/', '/articles/']) {
     const english = require(path === '/' ? '../src/app/(english)/page.tsx' : '../src/app/(english)/articles/page.tsx').metadata;
-    verify(english); assert.equal(english.openGraph.images[0].url, 'https://presda.com'+defaultOgImage);
+    verify(english); assert.equal(english.openGraph.images[0].url, 'https://presda.com'+(path === '/' ? '/presda-edition.jpg' : defaultOgImage));
     for (const locale of ['fr','ar','es']) {
       const metadata = listingMetadata({ locale, englishPath: path, path: `/${locale}${path}` });
-      verify(metadata); assert.equal(metadata.openGraph.images[0].url, 'https://presda.com'+defaultOgImage);
+      verify(metadata); assert.equal(metadata.openGraph.images[0].url, 'https://presda.com'+(path === '/' ? '/presda-edition.jpg' : defaultOgImage));
     }
   }
   assert.equal(defaultOgImage, '/favicon-dark.png');

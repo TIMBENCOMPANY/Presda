@@ -17,10 +17,11 @@ type ArticleCardProps = {
   priority?: boolean;
   showImage?: boolean;
   sizes?: string;
+  excludeExcerptFromSnippet?: boolean;
   fallbackToSource?: boolean;
 };
 
-export function ArticleCard({ article, locale = "en", priority = false, showImage = true, fallbackToSource = false, sizes = "(max-width: 767px) calc(100vw - 24px), (max-width: 1279px) calc(50vw - 26px), (max-width: 1531px) calc((100vw - 72px) / 3), 487px" }: ArticleCardProps) {
+export function ArticleCard({ article, excludeExcerptFromSnippet, locale = "en", priority = false, showImage = true, fallbackToSource = false, sizes = "(max-width: 767px) calc(100vw - 24px), (max-width: 1279px) calc(50vw - 26px), (max-width: 1531px) calc((100vw - 72px) / 3), 487px" }: ArticleCardProps) {
   const t = listingMessages[locale];
   const categoryLabels = localizedCategories[locale];
   const CardImage = fallbackToSource ? HomeImage : Image;
@@ -57,7 +58,7 @@ export function ArticleCard({ article, locale = "en", priority = false, showImag
         <h3 className="mt-3 text-balance font-display text-lg font-extrabold uppercase leading-snug text-[color:var(--text)] [hyphens:none] [overflow-wrap:normal] [word-break:normal] sm:text-xl sm:leading-tight">
           <HeadlineText title={article.title} highlights={article.headlineHighlights} legacyRed={article.headlineAccent} />
         </h3>
-        <p className="editorial-deck mt-3 line-clamp-3 text-sm leading-[1.75] text-[color:var(--muted)]">{article.excerpt}</p>
+        <p className="editorial-deck mt-3 line-clamp-3 text-sm leading-[1.75] text-[color:var(--muted)]">{excludeExcerptFromSnippet ? <span data-nosnippet="">{article.excerpt}</span> : article.excerpt}</p>
         <span className="mt-5 inline-flex items-center gap-2 font-display text-xs font-extrabold uppercase tracking-wide text-[#FF1A1A]">
           {t.readMore}
           <ArrowRight className={`h-4 w-4 transition ${locale === "ar" ? "rotate-180 group-hover:-translate-x-1" : "group-hover:translate-x-1"}`} strokeWidth={1.5} />
