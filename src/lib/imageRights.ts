@@ -103,6 +103,8 @@ const publishedPresdaCredits = new Set([
 
 export function getImageRights(source: string): ImageRights {
   // Supplied AI historical illustrations; no unverified creator or licence is asserted.
+  if (["/articles/walid-regragui-stade-rennais-head-coach-december-2026.jpg","/articles/harry-kane-bbc-sports-personality-year-2026.jpg","/articles/karahantepe-turkiye-neolithic-stone-carvings.jpg","/articles/uganda-cricket-grandmothers-community-healthy-aging.jpg","/articles/morocco-law-43-22-alternative-sentences-justice.jpg"].includes(source)) return { creditText: "AI-assisted editorial illustration supplied for PRESDA. Not a documentary photograph." };
+  // Supplied AI historical illustrations; no unverified creator or licence is asserted.
   if (["/articles/abel-tasman-new-zealand-december-13-1642.jpg","/articles/wold-cottage-meteorite-december-13-1795.jpg"].includes(source)) return { creditText: "AI-generated historical illustration supplied for PRESDA. Not an archival photograph." };
   // Publisher-confirmed usage rights and AI assistance; creator identity is not established.
   if (["/articles/javokhir-sindarov-world-chess-champion-2026.jpg","/articles/neymar-vantara-india-visit-animal-ambulance-2026.jpg","/articles/oud-musical-heritage-unesco-craftsmanship.jpg","/articles/ten-venomous-snakes-ld50-toxicity-human-danger.jpg","/articles/spotify-400-jobs-restructuring-december-2026.jpg"].includes(source)) return { creditText: "AI-assisted editorial illustration supplied for PRESDA. Not a documentary photograph." };

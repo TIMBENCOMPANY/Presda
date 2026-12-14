@@ -8,6 +8,142 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[DEC14_758]]": {
+    "caption": "Coaching milestones",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "2016",
+        "Moroccan league title, FUS Rabat"
+      ],
+      [
+        "2022",
+        "Wydad league and CAF Champions League titles"
+      ],
+      [
+        "2022",
+        "Morocco fourth at World Cup"
+      ],
+      [
+        "December 14, 2026",
+        "Official Rennes appointment"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 1
+  },
+  "[[DEC14_759]]": {
+    "caption": "Confirmed milestones",
+    "headers": [
+      "Milestone",
+      "Record"
+    ],
+    "rows": [
+      [
+        "BBC main award",
+        "December 13, 2026"
+      ],
+      [
+        "England career overview",
+        "93 goals, 127 appearances; December 13 update"
+      ],
+      [
+        "National scoring record passed",
+        "54th goal, March 2023"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC14_760]]": {
+    "caption": "Evidence and chronology",
+    "headers": [
+      "Date or measure",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "9400–8200 BCE approximately",
+        "Excavated settlement phases in municipal catalogue"
+      ],
+      [
+        "1997",
+        "Site identified"
+      ],
+      [
+        "2019",
+        "Current excavation research begins"
+      ],
+      [
+        "2026; 70 cm",
+        "Ministry announcement of human-and-leopard sculpture"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC14_761]]": {
+    "caption": "Reported facts and evidence",
+    "headers": [
+      "Item",
+      "Verified context"
+    ],
+    "rows": [
+      [
+        "Jinja district",
+        "Location identified by the ICC"
+      ],
+      [
+        "2025",
+        "Initiative began, according to ICC"
+      ],
+      [
+        "10 to over 100",
+        "Participation growth reported by ICC"
+      ],
+      [
+        "Personal health accounts",
+        "Testimony, not a clinical trial"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC14_762]]": {
+    "caption": "Legal framework and measured units",
+    "headers": [
+      "Item",
+      "Meaning"
+    ],
+    "rows": [
+      [
+        "Law 43.22",
+        "Alternative-sentencing framework"
+      ],
+      [
+        "Up to five years imposed",
+        "Threshold for eligible misdemeanours; exclusions apply"
+      ],
+      [
+        "40–3,600 hours",
+        "Statutory community-service range"
+      ],
+      [
+        "More than 5,300 decisions",
+        "Reported through December 2026; not completed sentences"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[DEC13_756]]": {
     "caption": "Key dates in context",
     "headers": [

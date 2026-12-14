@@ -1,6 +1,383 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "758",
+    "slug": "walid-regragui-stade-rennais-head-coach-december-2026",
+    "title": "Walid Regragui: From Morocco’s World Cup Hero to Stade Rennais Head Coach",
+    "seoTitle": "Walid Regragui Appointed Stade Rennais Head Coach",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Rennes confirms Walid Regragui as head coach on December 14, 2026. Explore his club titles, Morocco’s historic World Cup run and the new challenge.",
+    "excerpt": "Rennes confirms Walid Regragui as head coach on December 14, 2026. Explore his club titles, Morocco’s historic World Cup run and the new challenge.",
+    "category": "Sport",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/walid-regragui-stade-rennais-head-coach-december-2026.jpg",
+    "coverAlt": "AI-assisted editorial portrait imagining Walid Regragui with Stade Rennais branding",
+    "headlineHighlights": {
+      "red": "Walid Regragui",
+      "gold": "Stade Rennais"
+    },
+    "tags": [
+      "Walid Regragui",
+      "Sport"
+    ],
+    "content": [
+      "Stade Rennais has officially appointed Walid Regragui to lead its first team. The club’s December 14, 2026 announcement turns a widely discussed possibility into a confirmed appointment. For the coach who guided Morocco to fourth place at the 2022 World Cup, Rennes opens a new chapter in French club football. His reputation arrives before him; the work of building a team in a different competitive setting now begins. [Stade Rennais: official coaching appointment and career record](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)",
+      "## What the club has confirmed",
+      "The official presentation identifies Regragui, 51, as the new first-team coach and dates the start of his Rennes tenure to December 14. It does not state a contract end date in the announcement reviewed for this article. Consequently, this report does not convert media descriptions of a possible term into confirmed contractual details. Appointment, employment duration and financial terms are different facts, and confirmation of one does not establish the others. [Stade Rennais: official coaching appointment and career record](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)",
+      "[[DEC14_758]]",
+      "## Club success before the World Cup",
+      "Regragui’s coaching record was established before Qatar. At FUS Rabat he won the Moroccan Cup in 2014 and the league in 2016. A Qatar league title followed with Al-Duhail in 2020. At Wydad, he won the Moroccan championship and CAF Champions League in 2022. Rennes lists these honours in its presentation, placing the World Cup run within a broader career rather than treating it as a single isolated breakthrough. [Stade Rennais: official coaching appointment and career record](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)",
+      "## Morocco’s historic fourth place",
+      "Taking charge of Morocco in August 2022, he led a team that reached the World Cup semi-finals and finished fourth. Morocco became the first African nation to reach that stage of the men’s tournament. FIFA’s subsequent report on Mohamed Ouahbi replacing him in March 2026 also records that achievement. The dates matter: Regragui’s Morocco chapter ended before this Rennes appointment, and the national team’s later matches should not automatically be added to his coaching record. [Stade Rennais: official coaching appointment and career record](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc) [FIFA: Morocco coaching succession and Qatar 2022 record](https://www.fifa.com/en/articles/mohamed-ouahbi-replaces-walid-regragui-morocco)",
+      "## What can travel from international to club football?",
+      "Rennes highlights defensive discipline, a compact block and effectiveness in transition in its description of his Morocco side. Those are useful starting points for understanding the appointment, not a guarantee of the exact system he will use in Brittany. A club coach works with a squad repeatedly across a long season, whereas an international coach has shorter preparation windows. Recruitment, player availability and training time shape what can be transferred. [Stade Rennais: official coaching appointment and career record](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)",
+      "Regragui also returns to a football environment he knew as a player. Rennes’s biography recalls his spells at Toulouse, Ajaccio, Dijon and Grenoble, as well as Santander in Spain. Familiarity with French football provides context, but playing experience and coaching responsibilities are not interchangeable. Managing a dressing room and choosing an approach to a league campaign will be judged through the team’s work.",
+      "The confirmed story is therefore substantial without a forecast of trophies: an accomplished Moroccan coach has taken charge of a French first team after an influential international chapter. His previous honours explain why the appointment attracts attention. They do not determine the results that Rennes will achieve next.",
+      "Read the confirmed story of [Harry Kane’s BBC award](/articles/harry-kane-bbc-sports-personality-year-2026/)."
+    ],
+    "references": [
+      {
+        "name": "Stade Rennais: official coaching appointment and career record",
+        "url": "https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc"
+      },
+      {
+        "name": "FIFA: Morocco coaching succession and Qatar 2022 record",
+        "url": "https://www.fifa.com/en/articles/mohamed-ouahbi-replaces-walid-regragui-morocco"
+      }
+    ],
+    "relatedSlugs": [
+      "harry-kane-bbc-sports-personality-year-2026"
+    ],
+    "faq": [
+      {
+        "question": "Is the appointment official?",
+        "answer": "Yes. Rennes announced it on December 14, 2026."
+      },
+      {
+        "question": "Is a contract end date confirmed here?",
+        "answer": "No. The official appointment article reviewed does not state one."
+      },
+      {
+        "question": "What was Morocco’s 2022 finish?",
+        "answer": "Fourth, after the first World Cup semi-final reached by an African men’s team."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "759",
+    "slug": "harry-kane-bbc-sports-personality-year-2026",
+    "title": "Harry Kane Crowned BBC Sports Personality of the Year 2026",
+    "seoTitle": "Harry Kane Wins BBC Sports Personality of the Year 2026",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Harry Kane wins BBC Sports Personality of the Year 2026 after a public vote. Explore the confirmed result, separate football award and England records.",
+    "excerpt": "Harry Kane wins BBC Sports Personality of the Year 2026 after a public vote. Explore the confirmed result, separate football award and England records.",
+    "category": "Sport",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/harry-kane-bbc-sports-personality-year-2026.jpg",
+    "coverAlt": "AI-assisted illustration imagining Harry Kane beside an award trophy",
+    "headlineHighlights": {
+      "red": "Harry Kane",
+      "gold": "2026"
+    },
+    "tags": [
+      "Harry Kane",
+      "Sport"
+    ],
+    "content": [
+      "Harry Kane has won BBC Sports Personality of the Year 2026, adding a public-vote award to a year of individual recognition. The Football Association confirmed the result on December 13 after the live vote during the BBC ceremony. This is an announced result, rather than a prediction based on a shortlist. For the England captain and Bayern Munich forward, the distinction connects elite football achievement with a wider sporting audience. [The FA: BBC Sports Personality result and public vote](https://www.englandfootball.com/articles/2026/Dec/13/harry-kane-wins-bbc-spoty-20261312) [BBC Sport: official winner announcement](https://www.youtube.com/watch?v=CQcN9f3ImVE)",
+      "## How the winner was chosen",
+      "Kane was one of six contenders. The other nominees were Amy Hunt, Josh Kerr, Luke Littler, Rory McIlroy and Matt Weston, bringing athletics, darts, golf and skeleton into the same contest. The FA says the winner was determined by a live public vote, with the ceremony broadcast on BBC One and BBC iPlayer. It does not provide a numerical vote share in its report. That matters: winning the award is verified, while an exact percentage or margin should not be inferred. [The FA: BBC Sports Personality result and public vote](https://www.englandfootball.com/articles/2026/Dec/13/harry-kane-wins-bbc-spoty-20261312)",
+      "[[DEC14_759]]",
+      "## Two BBC awards, with different meanings",
+      "The same official report confirms that Kane also won Men’s Footballer of the Year. That football category is distinct from Sports Personality of the Year, even though both were celebrated at the same event. Earlier in the year, he received the 2026 Ballon d’Or, confirmed by the FA in October. These are separate honours with separate selection processes. Combining them into a single award would obscure what each one recognises. [The FA: BBC Sports Personality result and public vote](https://www.englandfootball.com/articles/2026/Dec/13/harry-kane-wins-bbc-spoty-20261312) [The FA: 2026 Ballon d’Or](https://www.englandfootball.com/articles/2026/Oct/26/england-ballon-d-or-2026-winners-20262610)",
+      "## A career that gives the result context",
+      "The FA’s career overview, displayed with a December 13 update, lists 93 senior England goals in 127 appearances. Its appearances record separately identifies November 2026 as the moment Kane reached 126 caps and passed Peter Shilton. Those figures describe different points in time, not competing totals. His scoring record began with a debut goal, and he passed Wayne Rooney’s national record with his 54th goal against Italy in March 2023. The date attached to a statistic is essential when a player remains active. [The FA: England career statistics](https://www.englandfootball.com/articles/2026/Oct/06/harry-kane-england-career-in-numbers-20260610) [The FA: England appearances record](https://www.englandfootball.com/articles/2022/Aug/22/england-mens-senior-all-time-record-appearances-international-caps)",
+      "## Individual recognition within a team sport",
+      "In his acceptance remarks reported by the FA, Kane credited teammates and coaches at Bayern and England. That acknowledgement offers a useful way to read an individual trophy. A forward’s finishing depends partly on chances created around him, while captaincy involves responsibilities that a goals total cannot fully measure. A public vote captures support for a sporting year; it is not a laboratory ranking of athletes across different disciplines. [The FA: BBC Sports Personality result and public vote](https://www.englandfootball.com/articles/2026/Dec/13/harry-kane-wins-bbc-spoty-20261312)",
+      "The distinction adds a new chapter to a career already measured in international records and major individual honours. Its lasting significance lies in the combination: sustained performance, leadership and an audience willing to recognise both. The result is established; future appearances and goals will continue to change the career ledger.",
+      "Explore the earlier chapter of [Kane’s 2026 Ballon d’Or](/articles/harry-kane-ballon-dor-2026-england-25-year-wait/)."
+    ],
+    "references": [
+      {
+        "name": "The FA: BBC Sports Personality result and public vote",
+        "url": "https://www.englandfootball.com/articles/2026/Dec/13/harry-kane-wins-bbc-spoty-20261312"
+      },
+      {
+        "name": "BBC Sport: official winner announcement",
+        "url": "https://www.youtube.com/watch?v=CQcN9f3ImVE"
+      },
+      {
+        "name": "The FA: 2026 Ballon d’Or",
+        "url": "https://www.englandfootball.com/articles/2026/Oct/26/england-ballon-d-or-2026-winners-20262610"
+      },
+      {
+        "name": "The FA: England career statistics",
+        "url": "https://www.englandfootball.com/articles/2026/Oct/06/harry-kane-england-career-in-numbers-20260610"
+      },
+      {
+        "name": "The FA: England appearances record",
+        "url": "https://www.englandfootball.com/articles/2022/Aug/22/england-mens-senior-all-time-record-appearances-international-caps"
+      }
+    ],
+    "relatedSlugs": [
+      "harry-kane-ballon-dor-2026-england-25-year-wait"
+    ],
+    "faq": [
+      {
+        "question": "Did Kane win or was he only nominated?",
+        "answer": "The FA confirmed his victory on December 13, 2026."
+      },
+      {
+        "question": "Was there a public vote?",
+        "answer": "Yes. The official report confirms a live public vote but gives no vote percentage."
+      },
+      {
+        "question": "Is Men’s Footballer of the Year the same award?",
+        "answer": "No. Kane received both, but they are separate categories."
+      }
+    ],
+    "readingTime": "3 min read"
+  },
+  {
+    "id": "760",
+    "slug": "karahantepe-turkiye-neolithic-stone-carvings",
+    "title": "Türkiye’s 11,000-Year-Old Mysteries Carved into Stone",
+    "seoTitle": "Karahantepe: Türkiye’s Neolithic Mysteries Carved in Stone",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Explore Karahantepe’s Neolithic carvings, the 2026 human-and-leopard sculpture, archaeological dating and the limits of interpreting prehistoric symbols.",
+    "excerpt": "Explore Karahantepe’s Neolithic carvings, the 2026 human-and-leopard sculpture, archaeological dating and the limits of interpreting prehistoric symbols.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/karahantepe-turkiye-neolithic-stone-carvings.jpg",
+    "coverAlt": "AI-assisted imagined archaeology scene with a carved stone and an archaeologist",
+    "headlineHighlights": {
+      "red": "Türkiye",
+      "gold": "Stone"
+    },
+    "tags": [
+      "Türkiye",
+      "History"
+    ],
+    "content": [
+      "At Karahantepe in southeastern Türkiye, people carved limestone into figures and built communal spaces long before written records could explain their intentions. The site belongs to the early Neolithic world of the Şanlıurfa region. Describing its sculpture as about 11,000 years old conveys the scale of that history, but it does not give every object an identical birthday. Excavation reveals a sequence of construction, use and burial rather than one frozen prehistoric moment. [Taş Tepeler: excavation director Necmi Karul’s site account](https://tastepeler.org/en/settlements/karahantepe) [Şanlıurfa Municipality: Neolithic archaeology catalogue](https://www.sanliurfa.bel.tr/uploads/2025/20250901142857-32824-28081.pdf)",
+      "## A settlement within a wider landscape",
+      "The official Taş Tepeler project records the site’s identification in 1997 and research by an Istanbul University team since 2019. A Şanlıurfa municipal archaeology catalogue places its excavated sequence broadly between 9400 and 8200 BCE, across phases of the Pre-Pottery Neolithic. This is a settlement with domestic buildings as well as exceptional communal structures. It should not be reduced to an isolated temple, or treated as a duplicate of nearby Göbekli Tepe. [Taş Tepeler: excavation director Necmi Karul’s site account](https://tastepeler.org/en/settlements/karahantepe) [Şanlıurfa Municipality: Neolithic archaeology catalogue](https://www.sanliurfa.bel.tr/uploads/2025/20250901142857-32824-28081.pdf)",
+      "[[DEC14_760]]",
+      "## Bodies, animals and the shaping of stone",
+      "Limestone provided both building material and the substance of the T-shaped pillars. The excavation team describes human imagery, reliefs and carefully organised interiors. In 2026, the Culture and Tourism Ministry announced a 70-centimetre composite sculpture depicting a person seated on a leopard. It was found in its original position in a structure about three metres across. That documented context is more informative than a spectacular photograph alone: where an object stood helps researchers ask how people encountered it. [Taş Tepeler: excavation director Necmi Karul’s site account](https://tastepeler.org/en/settlements/karahantepe) [Türkiye Culture and Tourism Ministry: 2026 composite sculpture](https://engelsiz.ktb.gov.tr/TR-472351/karahantepede-11-bin-yillik-benzersiz-heykel.html)",
+      "## What dating can and cannot establish",
+      "An age estimate belongs to a chain of evidence. Stratigraphy establishes relationships between deposits and buildings; radiocarbon analysis dates suitable associated organic material. It does not directly date the carving of a limestone face. Archaeologists compare those results with architecture, stone tools and the wider regional sequence. A rounded description such as 11,000 years is therefore useful public language, not proof that every wall, pillar and sculpture was produced simultaneously. [Şanlıurfa Municipality: Neolithic archaeology catalogue](https://www.sanliurfa.bel.tr/uploads/2025/20250901142857-32824-28081.pdf) [British Institute at Ankara: contextual research in the Taş Tepeler region](https://biaa.ac.uk/wp-content/uploads/2024/01/HT13-19-Ayala-et-al.pdf)",
+      "## Meaning remains an archaeological question",
+      "The project discusses possible rites of passage when interpreting one rock-cut chamber. Such proposals connect architecture, bodily imagery and movement through space, but they remain interpretations. There is no contemporary written explanation identifying a named deity or a complete belief system. An animal image might communicate power, danger, identity or a story now lost; selecting one of those meanings as certain would go beyond the evidence. [Taş Tepeler: excavation director Necmi Karul’s site account](https://tastepeler.org/en/settlements/karahantepe)",
+      "## Why ordinary objects matter",
+      "Grinding stones, mortars and domestic spaces help place the dramatic carvings within daily life. They allow researchers to investigate food preparation, labour and the changing organisation of communities. The broader Taş Tepeler research programme also examines how settlement and subsistence developed together. These questions resist a simple story in which religion, farming or social hierarchy suddenly appeared on a single date. [Taş Tepeler: excavation director Necmi Karul’s site account](https://tastepeler.org/en/settlements/karahantepe) [British Institute at Ankara: contextual research in the Taş Tepeler region](https://biaa.ac.uk/wp-content/uploads/2024/01/HT13-19-Ayala-et-al.pdf)",
+      "Karahantepe’s importance lies in that combination of technical skill, shared spaces and unanswered questions. Each well-recorded discovery can sharpen the picture without finishing it. The illustration accompanying this article is an imagined editorial scene, not a photograph of an excavated relief, an authenticated reconstruction or evidence for the appearance of a prehistoric person.",
+      "For another example of reading historical evidence critically, explore [Tasman’s voyage and Māori history](/articles/abel-tasman-new-zealand-december-13-1642/)."
+    ],
+    "references": [
+      {
+        "name": "Taş Tepeler: excavation director Necmi Karul’s site account",
+        "url": "https://tastepeler.org/en/settlements/karahantepe"
+      },
+      {
+        "name": "Şanlıurfa Municipality: Neolithic archaeology catalogue",
+        "url": "https://www.sanliurfa.bel.tr/uploads/2025/20250901142857-32824-28081.pdf"
+      },
+      {
+        "name": "Türkiye Culture and Tourism Ministry: 2026 composite sculpture",
+        "url": "https://engelsiz.ktb.gov.tr/TR-472351/karahantepede-11-bin-yillik-benzersiz-heykel.html"
+      },
+      {
+        "name": "British Institute at Ankara: contextual research in the Taş Tepeler region",
+        "url": "https://biaa.ac.uk/wp-content/uploads/2024/01/HT13-19-Ayala-et-al.pdf"
+      }
+    ],
+    "relatedSlugs": [
+      "abel-tasman-new-zealand-december-13-1642"
+    ],
+    "faq": [
+      {
+        "question": "Is every carving exactly 11,000 years old?",
+        "answer": "No. The rounded age describes a prehistoric context with multiple phases."
+      },
+      {
+        "question": "Was Karahantepe only a temple?",
+        "answer": "Excavation records domestic buildings as well as communal structures."
+      },
+      {
+        "question": "Do researchers know every symbol’s meaning?",
+        "answer": "No. Many interpretations remain hypotheses without contemporary written explanations."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "761",
+    "slug": "uganda-cricket-grandmothers-community-healthy-aging",
+    "title": "Uganda’s Cricket Grandmothers Show the Power of Sport at Every Age",
+    "seoTitle": "Uganda’s Cricket Grandmothers: Sport, Friendship and Aging",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Meet the older women playing cricket in Uganda’s Jinja district. Verified personal stories, community impact and the evidence on activity in later life.",
+    "excerpt": "Meet the older women playing cricket in Uganda’s Jinja district. Verified personal stories, community impact and the evidence on activity in later life.",
+    "category": "Sport",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/uganda-cricket-grandmothers-community-healthy-aging.jpg",
+    "coverAlt": "AI-assisted illustration imagining older Ugandan women holding cricket equipment",
+    "headlineHighlights": {
+      "red": "Uganda",
+      "gold": "Cricket"
+    },
+    "tags": [
+      "Uganda",
+      "Sport"
+    ],
+    "content": [
+      "In Uganda’s Jinja district, older women are making cricket a place for competition, friendship and a different rhythm of life. Their story has reached the International Cricket Council, which featured the initiative on December 10, 2026, drawing on interviews by CNN. These players are often called the cricket grannies. The phrase catches attention, but the important story is their agency: women choosing to learn, play and spend time together. [ICC: Jinja initiative and attributed CNN interviews](https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings) [AFP: March 2026 field reporting and Jane Naisanga interview](https://www.youtube.com/watch?v=lBdckVBOJIg)",
+      "## From a small group to a shared activity",
+      "The ICC account identifies coach Aaron Kusasira as the organiser and dates the initiative’s beginnings to 2025. It reports growth from ten women to more than 100 participants. Initial walking, stretching and yoga activities gave way to cricket when the women wanted something more engaging. That detail challenges the assumption that older participants want only gentle, solitary exercise. Enjoyment and a reason to return can be as important to a community programme as the activity’s name. [ICC: Jinja initiative and attributed CNN interviews](https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings)",
+      "[[DEC14_761]]",
+      "## Personal stories, with their limits",
+      "Kongai Peti Magi, described as 69 in the ICC feature, linked participation with feeling better after previously experiencing joint pain. Jennifer Waibi Nanyonga, described as 72 and the group’s chairperson, emphasised companionship and being able to discuss difficulties with other women. These are attributed personal accounts, not clinical assessments. They illuminate what participation means to the women without proving that cricket treated a particular disease or that someone else should stop medication. [ICC: Jinja initiative and attributed CNN interviews](https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings)",
+      "AFP independently documented older women playing in eastern Uganda in March 2026. Its interview with Jane Naisanga, identified then as 78, also described the joy of playing with friends. That earlier reporting helps establish the story beyond a single December feature. Ages belong to the dates of those reports; they should not be silently updated or used to invent individual biographies. [AFP: March 2026 field reporting and Jane Naisanga interview](https://www.youtube.com/watch?v=lBdckVBOJIg)",
+      "## Healthy aging is broader than a headline",
+      "WHO guidance supports regular physical activity in older age and stresses movement suited to a person’s abilities. It recommends combining aerobic activity with strength and balance work. Those population-level recommendations provide a scientific context, not a measured outcome for this particular cricket group. A Saturday game may contribute movement and social contact, but it does not by itself establish that a participant meets every exercise recommendation. [WHO: physical activity and healthy aging guidance](https://www.who.int/europe/publications/i/item/9789240014886)",
+      "## A place in the community",
+      "The ICC feature describes growing community support, including spectators and people selling goods around games, while acknowledging financial challenges. The wider significance is practical: a regular gathering can create a public role beyond caregiving and household work. That does not mean every older Ugandan woman shares one experience. It means a specific group has made room for a different one, and others have begun to support it. [ICC: Jinja initiative and attributed CNN interviews](https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings)",
+      "Their example offers a more useful message than the claim that age has vanished. Bodies change, access differs and programmes need resources. Yet competition, learning and belonging remain meaningful. Taking older women seriously as players means listening to what they enjoy, respecting their decisions and building opportunities that can last beyond an uplifting news cycle.",
+      "For a different sporting journey, read [Regragui’s move to Rennes](/articles/walid-regragui-stade-rennais-head-coach-december-2026/)."
+    ],
+    "references": [
+      {
+        "name": "ICC: Jinja initiative and attributed CNN interviews",
+        "url": "https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings"
+      },
+      {
+        "name": "AFP: March 2026 field reporting and Jane Naisanga interview",
+        "url": "https://www.youtube.com/watch?v=lBdckVBOJIg"
+      },
+      {
+        "name": "WHO: physical activity and healthy aging guidance",
+        "url": "https://www.who.int/europe/publications/i/item/9789240014886"
+      }
+    ],
+    "relatedSlugs": [
+      "walid-regragui-stade-rennais-head-coach-december-2026"
+    ],
+    "faq": [
+      {
+        "question": "Where do the women play?",
+        "answer": "The ICC locates the featured initiative in Uganda’s Jinja district."
+      },
+      {
+        "question": "Has cricket been proved to cure their illnesses?",
+        "answer": "No. Personal reports of improvement do not establish a treatment effect."
+      },
+      {
+        "question": "Is the image documentary?",
+        "answer": "No. It is an AI-assisted illustration with imagined players."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "762",
+    "slug": "morocco-law-43-22-alternative-sentences-justice",
+    "title": "Morocco Explores a New Approach to Justice Through Alternative Sentences",
+    "seoTitle": "Morocco’s Alternative Sentences: Law 43.22 Explained",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How Morocco’s Law 43.22 provides community service, electronic monitoring and other alternatives, with eligibility limits and December 2026 implementation figures.",
+    "excerpt": "How Morocco’s Law 43.22 provides community service, electronic monitoring and other alternatives, with eligibility limits and December 2026 implementation figures.",
+    "category": "World",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-14",
+    "lastUpdated": "2026-12-14",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/morocco-law-43-22-alternative-sentences-justice.jpg",
+    "coverAlt": "AI-assisted illustration imagining Moroccan justice, community service and electronic monitoring",
+    "headlineHighlights": {
+      "red": "Morocco",
+      "gold": "Alternative Sentences"
+    },
+    "tags": [
+      "Morocco",
+      "World"
+    ],
+    "content": [
+      "Morocco’s alternative-sentencing reform asks a practical question: when can a punishment protect society and hold someone accountable without requiring a short prison term? Law 43.22 creates a legal framework for that choice. It does not abolish imprisonment or make every offence eligible. Its significance lies in giving courts defined alternatives, with obligations, supervision and consequences if those obligations are not fulfilled. [Official Bulletin: Law 43.22, published August 22, 2024](https://www.sgg.gov.ma/BO/AR/3111/2024/BO_7328_Ar.pdf) [Official Bulletin: implementing Decree 2.25.386, August 2025](https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7431_Ar.pdf)",
+      "## A legal framework, not an automatic release",
+      "The law was promulgated in July 2024 and published in the Official Bulletin on August 22, 2024. Implementation followed in August 2025, after preparation of the regulatory framework. Article 35-1 concerns misdemeanours for which the custodial sentence imposed does not exceed five years, and excludes legal recidivism. The relevant threshold is the sentence actually imposed under the framework, not a simple promise that any offence carrying a particular maximum penalty will qualify. [Official Bulletin: Law 43.22, published August 22, 2024](https://www.sgg.gov.ma/BO/AR/3111/2024/BO_7328_Ar.pdf) [Official Bulletin: implementing Decree 2.25.386, August 2025](https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7431_Ar.pdf)",
+      "[[DEC14_762]]",
+      "Article 35-3 also excludes specified categories, including terrorism and state-security offences, corruption-related offences, money laundering and international drug trafficking. Eligibility therefore requires reading the exclusions as well as the sentencing threshold. The court determines the alternative and its obligations; the scheme is not a private arrangement through which a convicted person can simply buy exemption from punishment. [Official Bulletin: Law 43.22, published August 22, 2024](https://www.sgg.gov.ma/BO/AR/3111/2024/BO_7328_Ar.pdf)",
+      "## Four forms of alternative punishment",
+      "The statute lists community service, electronic monitoring, restrictions on rights or supervisory, therapeutic and rehabilitation measures, and a daily fine. Community service is unpaid work for the public benefit, with statutory limits of 40 to 3,600 hours. Electronic monitoring instead checks compliance with court-defined restrictions using an electronic device. Neither mechanism removes the need for an enforceable judicial decision, suitable arrangements and responsible supervision. [Official Bulletin: Law 43.22, published August 22, 2024](https://www.sgg.gov.ma/BO/AR/3111/2024/BO_7328_Ar.pdf)",
+      "## What the implementation figures mean",
+      "A December 14, 2026 MAP dispatch, published by SNRTnews, reports a prosecution-service circular and more than 5,300 judicial decisions involving alternative sentences through December. The report includes decisions at the judgment and enforcement stages. This is not a count of 5,300 completed programmes, unique beneficiaries or proven reductions in reoffending. A decision, a person and a successfully completed sentence are separate statistical units. [MAP via SNRTnews: December 2026 prosecution circular and decisions](https://snrtnews.com/fr/article/circulaire-de-la-presidence-du-ministere-public-sur-la-mise-en-oeuvre-des-peines)",
+      "The same circular acknowledges uneven results between judicial districts and legal and practical difficulties. That is an important part of the story. Passing legislation is only one stage; arranging placements, following obligations and responding to breaches requires institutions to work together. A national total can grow while local access and implementation remain inconsistent. [MAP via SNRTnews: December 2026 prosecution circular and decisions](https://snrtnews.com/fr/article/circulaire-de-la-presidence-du-ministere-public-sur-la-mise-en-oeuvre-des-peines)",
+      "## Rehabilitation must be evaluated",
+      "The reform aims to reduce the harms of short imprisonment, ease overcrowding and support rehabilitation while respecting public order and victims’ rights. Those objectives need outcome evidence: completion rates, fair access, compliance and subsequent reoffending, measured with clear definitions and follow-up periods. Electronic devices alone cannot establish rehabilitation, and a fine alone cannot explain someone’s ability to reintegrate. The meaningful test is whether proportionate sanctions are implemented fairly and achieve their intended purposes. [Official Bulletin: Law 43.22, published August 22, 2024](https://www.sgg.gov.ma/BO/AR/3111/2024/BO_7328_Ar.pdf) [MAP via SNRTnews: December 2026 prosecution circular and decisions](https://snrtnews.com/fr/article/circulaire-de-la-presidence-du-ministere-public-sur-la-mise-en-oeuvre-des-peines)",
+      "For a separate perspective on community participation, read about [Uganda’s cricket grandmothers](/articles/uganda-cricket-grandmothers-community-healthy-aging/)."
+    ],
+    "references": [
+      {
+        "name": "Official Bulletin: Law 43.22, published August 22, 2024",
+        "url": "https://www.sgg.gov.ma/BO/AR/3111/2024/BO_7328_Ar.pdf"
+      },
+      {
+        "name": "Official Bulletin: implementing Decree 2.25.386, August 2025",
+        "url": "https://www.sgg.gov.ma/BO/AR/3111/2025/BO_7431_Ar.pdf"
+      },
+      {
+        "name": "MAP via SNRTnews: December 2026 prosecution circular and decisions",
+        "url": "https://snrtnews.com/fr/article/circulaire-de-la-presidence-du-ministere-public-sur-la-mise-en-oeuvre-des-peines"
+      },
+      {
+        "name": "Meknes Bar: consolidated text of Law 43.22",
+        "url": "https://barreaumeknes.ma/textes_juridiques_consolides/Loi%2043-22%20relative%20aux%20peines%20alternatives%20%282026%20-%20Ar%29/Loi%2043-22%20relative%20aux%20peines%20alternatives%20%282026%20-%20Ar%29.pdf"
+      }
+    ],
+    "relatedSlugs": [
+      "uganda-cricket-grandmothers-community-healthy-aging"
+    ],
+    "faq": [
+      {
+        "question": "Does the law abolish prison?",
+        "answer": "No. It creates defined alternatives for eligible cases, with statutory exclusions."
+      },
+      {
+        "question": "Is electronic monitoring an acquittal?",
+        "answer": "No. It is a supervised punishment under a judicial decision."
+      },
+      {
+        "question": "Do 5,300 decisions mean 5,300 completed sentences?",
+        "answer": "No. Those are different statistical measures."
+      }
+    ],
+    "readingTime": "3 min read"
+  },
+  {
     "id": "756",
     "slug": "abel-tasman-new-zealand-december-13-1642",
     "title": "Abel Tasman: The Voyage That Put New Zealand on European Maps",

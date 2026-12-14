@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-14",
+  "attestation": "User confirmed publication rights for these five images and identified all five as AI-assisted editorial illustrations.",
+  "creator": "Not independently established. No creator or licence URL asserted.",
+  "images": [
+    {
+      "id": "758",
+      "slug": "walid-regragui-stade-rennais-head-coach-december-2026",
+      "image": "/articles/walid-regragui-stade-rennais-head-coach-december-2026.jpg",
+      "original": "8ade01c1-3b00-46b0-a7a3-c7377251b77e/1000100599.png",
+      "originalAttachmentSha256": "6010b60ccc6709d837e71ec9750915e570f9cd3891ee850b7df7f732bfa66378",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 69871,
+      "sourceSha256": "6010b60ccc6709d837e71ec9750915e570f9cd3891ee850b7df7f732bfa66378",
+      "sha256": "6010b60ccc6709d837e71ec9750915e570f9cd3891ee850b7df7f732bfa66378",
+      "words": [
+        499,
+        445,
+        395,
+        442
+      ],
+      "attachmentRoot": "53a96f63-d765-4cf7-ac4d-12eea131cd71"
+    },
+    {
+      "id": "759",
+      "slug": "harry-kane-bbc-sports-personality-year-2026",
+      "image": "/articles/harry-kane-bbc-sports-personality-year-2026.jpg",
+      "original": "cf852f05-4b4e-476f-8047-17993e31a4b1/1000100594.png",
+      "originalAttachmentSha256": "1a913506802f3c226270b74394f03e5b0358f6c68171119806577dcb78cd3a6d",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 81751,
+      "sourceSha256": "1a913506802f3c226270b74394f03e5b0358f6c68171119806577dcb78cd3a6d",
+      "sha256": "1a913506802f3c226270b74394f03e5b0358f6c68171119806577dcb78cd3a6d",
+      "words": [
+        457,
+        419,
+        348,
+        406
+      ],
+      "attachmentRoot": "53a96f63-d765-4cf7-ac4d-12eea131cd71"
+    },
+    {
+      "id": "760",
+      "slug": "karahantepe-turkiye-neolithic-stone-carvings",
+      "image": "/articles/karahantepe-turkiye-neolithic-stone-carvings.jpg",
+      "original": "18546747-3fc6-45a5-8aa6-6d65e33793f1/1000100598.png",
+      "originalAttachmentSha256": "394f76b9d59067d4b938ffad6d8caa23f4b02f8acb55fccaedaec63154911505",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 178699,
+      "sourceSha256": "394f76b9d59067d4b938ffad6d8caa23f4b02f8acb55fccaedaec63154911505",
+      "sha256": "394f76b9d59067d4b938ffad6d8caa23f4b02f8acb55fccaedaec63154911505",
+      "words": [
+        520,
+        463,
+        407,
+        459
+      ],
+      "attachmentRoot": "53a96f63-d765-4cf7-ac4d-12eea131cd71"
+    },
+    {
+      "id": "761",
+      "slug": "uganda-cricket-grandmothers-community-healthy-aging",
+      "image": "/articles/uganda-cricket-grandmothers-community-healthy-aging.jpg",
+      "original": "7dae6748-53cf-4ab6-a954-f41e4b393462/1000100595.png",
+      "originalAttachmentSha256": "c8f9c3ed8dfc71b82fb041d8876cd9c2f3a972f6d5bd1b11649478de26dd9c10",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 138657,
+      "sourceSha256": "c8f9c3ed8dfc71b82fb041d8876cd9c2f3a972f6d5bd1b11649478de26dd9c10",
+      "sha256": "c8f9c3ed8dfc71b82fb041d8876cd9c2f3a972f6d5bd1b11649478de26dd9c10",
+      "words": [
+        502,
+        440,
+        385,
+        437
+      ],
+      "attachmentRoot": "53a96f63-d765-4cf7-ac4d-12eea131cd71"
+    },
+    {
+      "id": "762",
+      "slug": "morocco-law-43-22-alternative-sentences-justice",
+      "image": "/articles/morocco-law-43-22-alternative-sentences-justice.jpg",
+      "original": "2276bea6-a139-462f-b03c-50fcdd20a94f/1000100596.png",
+      "originalAttachmentSha256": "5b141056897bf8b3e081c1c5b2ac65f27dd62d8fb9ee0c30a3f8912019c27a91",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 105792,
+      "sourceSha256": "5b141056897bf8b3e081c1c5b2ac65f27dd62d8fb9ee0c30a3f8912019c27a91",
+      "sha256": "5b141056897bf8b3e081c1c5b2ac65f27dd62d8fb9ee0c30a3f8912019c27a91",
+      "words": [
+        484,
+        468,
+        391,
+        430
+      ],
+      "attachmentRoot": "53a96f63-d765-4cf7-ac4d-12eea131cd71"
+    }
+  ]
+}
