@@ -36,3 +36,5 @@ try {
   } finally { React.useState = originalState; }
   console.log(`PASS: ${paths.length} actual route contexts retain four SSR language anchors, closed hidden state, open expanded state and existing fallback URLs.`);
 } finally { Module._load = originalLoad; }
+
+require('./test-non-article-language-links.cjs');

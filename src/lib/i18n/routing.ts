@@ -1,3 +1,5 @@
+import { listingEnglishPaths, listingPath } from "./listing-routes";
+
 export const locales = ["en", "ar", "fr", "es"] as const;
 export type Locale = (typeof locales)[number];
 export type TranslationLocale = Exclude<Locale, "en">;
@@ -21,6 +23,14 @@ export function englishPathFor(path: string, routes: readonly TranslationRoute[]
 }
 
 export function languageDestination(path: string, locale: Locale, routes: readonly TranslationRoute[]) {
+  // Listing editions exist independently of article translation records. The
+  // homepage may hydrate with its internal /index/ alias on the production host.
+  const listingSource = normalizePath(path).replace(/^\/(ar|fr|es)(?=\/)/, "")
+    .replace(/\/index(?:\.html)?\/$/, "/") || "/";
+  const listing = listingEnglishPaths.find((candidate) => candidate === listingSource
+    || (candidate.startsWith("/category/") && candidate.replace("/category/", "/") === listingSource));
+  if (listing) return listingPath(listing, locale);
+
   const englishPath = englishPathFor(path, routes);
   return locale === "en" ? englishPath : routes.find((route) => route.englishPath === englishPath && route.locale === locale)?.path ?? englishPath;
 }
