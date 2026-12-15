@@ -103,6 +103,8 @@ const publishedPresdaCredits = new Set([
 
 export function getImageRights(source: string): ImageRights {
   // Supplied AI historical illustrations; no unverified creator or licence is asserted.
+  if (["/articles/euro-history-europe-single-currency.jpg","/articles/abdel-halim-hafez-voice-legacy-historic-funeral.jpg","/articles/opium-history-empires-wars-medicine.jpg","/articles/same-sex-behavior-animals-scientific-evidence.jpg","/articles/animal-grief-science-loss-animal-kingdom.jpg"].includes(source)) return { creditText: "AI-assisted editorial illustration supplied for PRESDA. Not a documentary photograph." };
+  // Supplied AI historical illustrations; no unverified creator or licence is asserted.
   if (["/articles/walid-regragui-stade-rennais-head-coach-december-2026.jpg","/articles/harry-kane-bbc-sports-personality-year-2026.jpg","/articles/karahantepe-turkiye-neolithic-stone-carvings.jpg","/articles/uganda-cricket-grandmothers-community-healthy-aging.jpg","/articles/morocco-law-43-22-alternative-sentences-justice.jpg"].includes(source)) return { creditText: "AI-assisted editorial illustration supplied for PRESDA. Not a documentary photograph." };
   // Supplied AI historical illustrations; no unverified creator or licence is asserted.
   if (["/articles/abel-tasman-new-zealand-december-13-1642.jpg","/articles/wold-cottage-meteorite-december-13-1795.jpg"].includes(source)) return { creditText: "AI-generated historical illustration supplied for PRESDA. Not an archival photograph." };

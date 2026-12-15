@@ -1,0 +1,154 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/same-sex-behavior-animals-scientific-evidence/",
+  "path": "/es/articles/same-sex-behavior-animals-scientific-evidence/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-15",
+    "terminologyChecked": true
+  },
+  "title": "Conductas sexuales entre animales del mismo sexo",
+  "seoTitle": "Animales del mismo sexo: conductas y evidencia científica",
+  "seoTitleAbsolute": true,
+  "description": "Qué revelan estudios de macacos, albatros y otros mamíferos sobre las conductas entre individuos del mismo sexo y los límites de su interpretación.",
+  "excerpt": "Qué revelan estudios de macacos, albatros y otros mamíferos sobre las conductas entre individuos del mismo sexo y los límites de su interpretación.",
+  "headlineHighlights": {
+    "red": "animales",
+    "gold": "mismo sexo"
+  },
+  "keywords": [
+    "animales",
+    "mismo sexo"
+  ],
+  "searchIntent": "Qué revelan estudios de macacos, albatros y otros mamíferos sobre las conductas entre individuos del mismo sexo y los límites de su interpretación.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "image": {
+    "src": "/articles/same-sex-behavior-animals-scientific-evidence.jpg",
+    "alt": "Ilustración asistida por IA de dos leones machos con las cabezas juntas",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El comportamiento animal va más allá de un relato centrado solo en reproducirse. Se han documentado cortejo, monta, contacto genital y formación de parejas entre animales del mismo sexo en numerosos grupos. No son conductas equivalentes ni revelan automáticamente una identidad sexual comparable a la humana. La pregunta científica exige precisar qué se observó, cómo se midió y qué explicaciones respaldan las pruebas. [Fuente · www.nature.com](https://www.nature.com/articles/s41467-023-41290-x)"
+    },
+    {
+      "type": "heading",
+      "text": "Observar antes de interpretar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Hay que distinguir acto sexual, afiliación, juego y proximidad. Dos leones que se frotan la cabeza pueden expresar contacto social; la imagen no demuestra una interacción sexual ni una orientación. Un vínculo duradero y una monta puntual también pertenecen a niveles distintos. Importan las definiciones, la identificación del sexo y el seguimiento repetido. Cada método aporta información con límites propios. [Fuente · www.nature.com](https://www.nature.com/articles/s41467-023-41290-x)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[DEC15_EVERGREEN_766]]",
+      "caption": "Qué contaron los estudios",
+      "headings": [
+        "Estudio",
+        "Hallazgo y límite"
+      ],
+      "rows": [
+        [
+          "Mamíferos, 2023",
+          "261 especies documentadas, sin censo exhaustivo"
+        ],
+        [
+          "Macacos, 2023",
+          "236 machos; categorías de monta solapadas"
+        ],
+        [
+          "Albatros, 2008",
+          "39 parejas de hembras entre 125 en una colonia"
+        ],
+        [
+          "Interpretación",
+          "Los actos no definen identidades humanas"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Un análisis de 2023 en Nature Communications reunió observaciones en 261 especies de mamíferos, pertenecientes a 62 familias y 12 órdenes. No es un censo exhaustivo. La falta de publicaciones puede reflejar escasa observación. El esfuerzo de investigación, la cautividad y las prácticas de registro influyen en los patrones. Un recuento de especies documentadas no equivale a una prevalencia universal. [Fuente · www.nature.com](https://www.nature.com/articles/s41467-023-41290-x)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué midió el estudio de los macacos"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una investigación de 2023 en Nature Ecology & Evolution siguió a 236 machos de macaco rhesus en Cayo Santiago, Puerto Rico, durante tres años. Registró monta entre machos en el 72% y monta entre sexos distintos en el 46%. Las categorías se solapan. Son actos observados en esa muestra, no porcentajes de orientación en todos los monos. El entorno insular y la selección de machos limitan la generalización. [Fuente · www.nature.com](https://www.nature.com/articles/s41559-023-02111-y) [Fuente · www.imperial.ac.uk](https://www.imperial.ac.uk/news/245895/study-shows-same/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La monta entre machos se asoció con apoyo en coaliciones y no se detectó un coste reproductivo en la muestra. El análisis sugirió además un componente heredable modesto. La heredabilidad es una propiedad estadística de una población bajo ciertas condiciones, no la prueba de un gen único ni de una identidad fija. Estas asociaciones permiten investigar funciones sociales sin demostrar la finalidad de cada acto. [Fuente · www.nature.com](https://www.nature.com/articles/s41559-023-02111-y) [Fuente · www.imperial.ac.uk](https://www.imperial.ac.uk/news/245895/study-shows-same/)"
+    },
+    {
+      "type": "heading",
+      "text": "Los albatros muestran otro patrón"
+    },
+    {
+      "type": "paragraph",
+      "text": "En Kaena Point, en Oahu, Hawái, un estudio publicado en 2008 identificó genéticamente 39 parejas de hembras entre 125 parejas de albatros de Laysan, el 31%. La colonia, con más hembras, se observó entre 2004 y 2007. Las compañeras podían incubar y criar un polluelo de un huevo fecundado por un macho. No era reproducción sin machos. Estudios posteriores analizaron sus consecuencias reproductivas en relación con las oportunidades demográficas. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC2610150/) [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3866402/)"
+    },
+    {
+      "type": "heading",
+      "text": "Varias explicaciones y conclusiones delimitadas"
+    },
+    {
+      "type": "paragraph",
+      "text": "La comparación de mamíferos encontró asociaciones con la sociabilidad y la agresión letal dentro del mismo sexo, compatibles con hipótesis de vínculo social y gestión de conflictos. Correlación no significa causa, intención ni ventaja universal. Aprendizaje, estructura social y ecología pueden interactuar; no toda conducta necesita una única función adaptativa. Describir esta diversidad no diagnostica identidades humanas ni establece juicios morales sobre las personas. [Fuente · www.nature.com](https://www.nature.com/articles/s41467-023-41290-x)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Distinguir conducta y experiencia inferida también importa en [los estudios del duelo animal](/articles/animal-grief-science-loss-animal-kingdom/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.nature.com",
+      "url": "https://www.nature.com/articles/s41467-023-41290-x"
+    },
+    {
+      "label": "Fuente · www.nature.com",
+      "url": "https://www.nature.com/articles/s41559-023-02111-y"
+    },
+    {
+      "label": "Fuente · www.imperial.ac.uk",
+      "url": "https://www.imperial.ac.uk/news/245895/study-shows-same/"
+    },
+    {
+      "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610150/"
+    },
+    {
+      "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866402/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Todo contacto cercano es sexual?",
+      "answer": "No. Afiliación, juego, vínculo de pareja y acto sexual requieren definiciones distintas."
+    },
+    {
+      "question": "¿Los porcentajes de macacos miden orientación?",
+      "answer": "No, describen montas observadas en una muestra, con categorías solapadas."
+    },
+    {
+      "question": "¿Las parejas de hembras de albatros se reproducen sin machos?",
+      "answer": "No. Los huevos estudiados habían sido fecundados por machos."
+    },
+    {
+      "question": "¿Existe una explicación universal?",
+      "answer": "No. Los contextos varían y las correlaciones no prueban una función única."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

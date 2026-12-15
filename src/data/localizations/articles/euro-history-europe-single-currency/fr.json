@@ -1,0 +1,174 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/euro-history-europe-single-currency/",
+  "path": "/fr/articles/euro-history-europe-single-currency/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-15",
+    "terminologyChecked": true
+  },
+  "title": "L’euro: comment l’Europe a créé une monnaie unique",
+  "seoTitle": "L’euro: histoire de la monnaie unique européenne",
+  "seoTitleAbsolute": true,
+  "description": "Maastricht, lancement en 1999, espèces en 2002: comprendre la création de l’euro, sa gouvernance, ses avantages et ses contraintes.",
+  "excerpt": "Maastricht, lancement en 1999, espèces en 2002: comprendre la création de l’euro, sa gouvernance, ses avantages et ses contraintes.",
+  "headlineHighlights": {
+    "red": "euro",
+    "gold": "monnaie unique"
+  },
+  "keywords": [
+    "euro",
+    "monnaie unique"
+  ],
+  "searchIntent": "Maastricht, lancement en 1999, espèces en 2002: comprendre la création de l’euro, sa gouvernance, ses avantages et ses contraintes.",
+  "category": "Business",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "image": {
+    "src": "/articles/euro-history-europe-single-currency.jpg",
+    "alt": "Illustration assistée par IA de billets inspirés de l’euro et d’un drapeau européen",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "L’euro a changé les paiements, l’épargne et la comparaison des prix. Sa principale innovation est pourtant institutionnelle: plusieurs pays ont accepté de partager une monnaie et une politique monétaire. Une ambition économique, faciliter le fonctionnement du marché commun, s’est associée à un projet politique de rapprochement entre États. Son histoire dépasse donc le remplacement des billets: elle réunit traités, préparatifs techniques, décisions collectives et réponses aux crises. [Source · european-union.europa.eu](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en) [Source · www.ecb.europa.eu](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Pourquoi rapprocher marché et monnaie"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le commerce transfrontalier impliquait aussi des monnaies différentes. Une variation de change pouvait modifier la valeur d’un contrat; voyageurs et entreprises supportaient des frais de conversion. Une monnaie commune supprime ce risque entre ses membres et facilite les comparaisons. Elle n’efface ni les écarts de salaires, de productivité ou de fiscalité, ni le risque de change dans les échanges avec des pays utilisant une autre monnaie. [Source · european-union.europa.eu](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[DEC15_EVERGREEN_763]]",
+      "caption": "Repères essentiels",
+      "headings": [
+        "Étape",
+        "Contexte vérifié"
+      ],
+      "rows": [
+        [
+          "Maastricht",
+          "Signature en 1992; entrée en vigueur en 1993"
+        ],
+        [
+          "Lancement",
+          "1er janvier 1999; onze pays"
+        ],
+        [
+          "Espèces",
+          "1er janvier 2002; douze pays"
+        ],
+        [
+          "Membres",
+          "Bulgarie en 2026; 21 États de l’UE en décembre 2026"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Maastricht ouvre la voie juridique"
+    },
+    {
+      "type": "paragraph",
+      "text": "La coopération monétaire s’est construite sur plusieurs décennies. Le traité de Maastricht, signé le 7 février 1992 et entré en vigueur le 1er novembre 1993, a établi le cadre de l’Union économique et monétaire. Les critères de convergence portent notamment sur l’inflation, les finances publiques, la stabilité du change et les taux d’intérêt à long terme. Ils visaient une participation durable, sans garantir que les économies subiraient ensuite les mêmes chocs ou progresseraient au même rythme. [Source · www.ecb.europa.eu](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html) [Source · www.ecb.europa.eu](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.em.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Deux étapes distinctes: 1999 et 2002"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le 1er janvier 1999, onze pays ont adopté l’euro pour les comptes, les opérations financières et une politique monétaire commune. Les taux de conversion étaient fixés irrévocablement, tandis que les espèces nationales circulaient encore. La Grèce a rejoint l’ensemble en 2001. Les billets et pièces en euros sont arrivés le 1er janvier 2002 dans douze pays. Confondre ces dates revient à confondre la naissance de la monnaie avec l’arrivée des espèces. Banques, commerces, systèmes de paiement et ménages ont dû s’adapter ensemble. [Source · www.ecb.europa.eu](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html) [Source · www.consilium.europa.eu](https://www.consilium.europa.eu/en/topics/the-euro/)"
+    },
+    {
+      "type": "heading",
+      "text": "Qui gouverne la monnaie?"
+    },
+    {
+      "type": "paragraph",
+      "text": "Créée en 1998, la Banque centrale européenne forme l’Eurosystème avec les banques centrales nationales des pays de l’euro. Son Conseil des gouverneurs décide de la politique monétaire commune. Les gouvernements conservent d’importantes responsabilités budgétaires et économiques dans le cadre européen. L’évaluation stratégique de 2025 a confirmé un objectif symétrique d’inflation de 2% à moyen terme. Cet objectif ne garantit pas une hausse identique des prix dans chaque pays ni pour chaque panier de consommation. [Source · www.ecb.europa.eu](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html) [Source · www.ecb.europa.eu](https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250630~aabf988af8.en.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Une monnaie commune impose aussi des contraintes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un membre ne peut plus dévaluer sa monnaie face aux autres membres ni fixer son propre taux directeur. L’ajustement passe par d’autres canaux: prix, productivité, emploi, finances publiques et investissement. La crise des dettes souveraines a montré comment les difficultés bancaires et budgétaires pouvaient se renforcer. Le Mécanisme européen de stabilité, établi en 2012, et les progrès vers l’union bancaire ont répondu à ces tensions. Le système évolue, sans que tous les risques ou désaccords aient disparu. [Source · www.ecb.europa.eu](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.em.html) [Source · www.esm.europa.eu](https://www.esm.europa.eu/about-us/history)"
+    },
+    {
+      "type": "heading",
+      "text": "La zone euro ne couvre pas toute l’Union"
+    },
+    {
+      "type": "paragraph",
+      "text": "La Bulgarie a adopté l’euro le 1er janvier 2026, devenant le vingt-et-unième membre de l’Union à l’utiliser. Ce décompte correspond à décembre 2026. Zone euro et Union européenne restent deux ensembles distincts, et le continent européen est encore plus vaste. L’adhésion suppose des conditions juridiques et économiques. Une monnaie européenne unique ne signifie donc pas une participation de tous les pays d’Europe. [Source · www.consilium.europa.eu](https://www.consilium.europa.eu/en/topics/the-euro/) [Source · www.ecb.europa.eu](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’euro associe une facilité quotidienne à une gouvernance collective. Une pièce traverse les frontières parce que des institutions, des systèmes de paiement et des accords politiques soutiennent sa valeur et son acceptation. Comprendre cette organisation permet de mieux saisir ses acquis comme les débats qu’elle suscite."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour replacer cette transition dans le temps long, lire [l’histoire de la monnaie](/articles/history-of-money-gold-paper-digital/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · european-union.europa.eu",
+      "url": "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en"
+    },
+    {
+      "label": "Source · www.ecb.europa.eu",
+      "url": "https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html"
+    },
+    {
+      "label": "Source · www.ecb.europa.eu",
+      "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.em.html"
+    },
+    {
+      "label": "Source · www.consilium.europa.eu",
+      "url": "https://www.consilium.europa.eu/en/topics/the-euro/"
+    },
+    {
+      "label": "Source · www.ecb.europa.eu",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250630~aabf988af8.en.html"
+    },
+    {
+      "label": "Source · www.esm.europa.eu",
+      "url": "https://www.esm.europa.eu/about-us/history"
+    },
+    {
+      "label": "Source · www.ecb.europa.eu",
+      "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’euro date-t-il de 1999 ou de 2002?",
+      "answer": "La monnaie a été lancée en 1999; billets et pièces sont arrivés en 2002."
+    },
+    {
+      "question": "Tous les pays de l’UE l’utilisent-ils?",
+      "answer": "Non, ils sont 21 en décembre 2026."
+    },
+    {
+      "question": "Qui décide de la politique monétaire?",
+      "answer": "Le Conseil des gouverneurs de la BCE, au sein de l’Eurosystème."
+    },
+    {
+      "question": "Existe-t-il un budget national unique?",
+      "answer": "Non. Les gouvernements gardent des responsabilités budgétaires dans le cadre européen."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

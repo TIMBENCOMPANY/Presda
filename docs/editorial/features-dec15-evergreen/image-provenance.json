@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-15",
+  "attestationQuestion": "For these five new images, do you hold publication rights, and are all five AI-generated or AI-assisted editorial illustrations?",
+  "attestationAnswer": "yes",
+  "creator": "Not independently established. No creator or licence URL asserted.",
+  "images": [
+    {
+      "id": "763",
+      "slug": "euro-history-europe-single-currency",
+      "image": "/articles/euro-history-europe-single-currency.jpg",
+      "original": "8ed78341-997d-4a4e-a52e-2fa715f84a98/1000100696.png",
+      "originalAttachmentSha256": "ff01b141a365affaf8741c50b7975e3444a7d0d8ae15dd572d48a0a3194f00c5",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 178464,
+      "sourceSha256": "ff01b141a365affaf8741c50b7975e3444a7d0d8ae15dd572d48a0a3194f00c5",
+      "sha256": "ff01b141a365affaf8741c50b7975e3444a7d0d8ae15dd572d48a0a3194f00c5",
+      "words": [
+        682,
+        600,
+        499,
+        587
+      ],
+      "attachmentRoot": "ea0f278a-f9cc-4a5d-931b-795d2fbb49d5"
+    },
+    {
+      "id": "764",
+      "slug": "abdel-halim-hafez-voice-legacy-historic-funeral",
+      "image": "/articles/abdel-halim-hafez-voice-legacy-historic-funeral.jpg",
+      "original": "326e0e6d-2440-46ee-9cd8-9238247d613f/1000100694.png",
+      "originalAttachmentSha256": "0695379ad3e2f71f1a763e13c4bf3bb0096d1ccb71a2eaf3e2eeeb76f63d1845",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 143704,
+      "sourceSha256": "0695379ad3e2f71f1a763e13c4bf3bb0096d1ccb71a2eaf3e2eeeb76f63d1845",
+      "sha256": "0695379ad3e2f71f1a763e13c4bf3bb0096d1ccb71a2eaf3e2eeeb76f63d1845",
+      "words": [
+        646,
+        602,
+        488,
+        602
+      ],
+      "attachmentRoot": "ea0f278a-f9cc-4a5d-931b-795d2fbb49d5"
+    },
+    {
+      "id": "765",
+      "slug": "opium-history-empires-wars-medicine",
+      "image": "/articles/opium-history-empires-wars-medicine.jpg",
+      "original": "93c2797f-3680-4f51-9dc9-2cc869be5f81/1000100692.png",
+      "originalAttachmentSha256": "d5a0d7967170a9114d0a0d63f9b39ef8a4c7e3e7379c101d4410ad3888b2e56c",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 139029,
+      "sourceSha256": "d5a0d7967170a9114d0a0d63f9b39ef8a4c7e3e7379c101d4410ad3888b2e56c",
+      "sha256": "d5a0d7967170a9114d0a0d63f9b39ef8a4c7e3e7379c101d4410ad3888b2e56c",
+      "words": [
+        614,
+        521,
+        454,
+        499
+      ],
+      "attachmentRoot": "ea0f278a-f9cc-4a5d-931b-795d2fbb49d5"
+    },
+    {
+      "id": "766",
+      "slug": "same-sex-behavior-animals-scientific-evidence",
+      "image": "/articles/same-sex-behavior-animals-scientific-evidence.jpg",
+      "original": "516f01cc-e568-4473-b55f-c4e461c084d9/1000100695.png",
+      "originalAttachmentSha256": "9e48894502adec03db1fdfc19a8b9f98ba11db03a1ec1e72056222b6307f6e42",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 177686,
+      "sourceSha256": "9e48894502adec03db1fdfc19a8b9f98ba11db03a1ec1e72056222b6307f6e42",
+      "sha256": "9e48894502adec03db1fdfc19a8b9f98ba11db03a1ec1e72056222b6307f6e42",
+      "words": [
+        605,
+        506,
+        466,
+        482
+      ],
+      "attachmentRoot": "ea0f278a-f9cc-4a5d-931b-795d2fbb49d5"
+    },
+    {
+      "id": "767",
+      "slug": "animal-grief-science-loss-animal-kingdom",
+      "image": "/articles/animal-grief-science-loss-animal-kingdom.jpg",
+      "original": "d65b14f2-2e76-45ed-8523-6e872360ce5c/1000100693.png",
+      "originalAttachmentSha256": "54aaa820461ff843c9d841e65696b7f0ab18960e61805dd6dc9421ed756095e9",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 162487,
+      "sourceSha256": "54aaa820461ff843c9d841e65696b7f0ab18960e61805dd6dc9421ed756095e9",
+      "sha256": "54aaa820461ff843c9d841e65696b7f0ab18960e61805dd6dc9421ed756095e9",
+      "words": [
+        700,
+        578,
+        524,
+        538
+      ],
+      "attachmentRoot": "ea0f278a-f9cc-4a5d-931b-795d2fbb49d5"
+    }
+  ]
+}

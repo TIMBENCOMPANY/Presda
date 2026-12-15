@@ -1,0 +1,158 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/animal-grief-science-loss-animal-kingdom/",
+  "path": "/es/articles/animal-grief-science-loss-animal-kingdom/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-15",
+    "terminologyChecked": true
+  },
+  "title": "¿Los animales viven el duelo? La ciencia de la pérdida",
+  "seoTitle": "¿Los animales viven el duelo? Evidencia científica",
+  "seoTitleAbsolute": true,
+  "description": "Qué revelan los estudios de primates, elefantes y perros sobre las respuestas a la muerte y los límites de interpretar sus emociones.",
+  "excerpt": "Qué revelan los estudios de primates, elefantes y perros sobre las respuestas a la muerte y los límites de interpretar sus emociones.",
+  "headlineHighlights": {
+    "red": "animales",
+    "gold": "ciencia"
+  },
+  "keywords": [
+    "animales",
+    "ciencia"
+  ],
+  "searchIntent": "Qué revelan los estudios de primates, elefantes y perros sobre las respuestas a la muerte y los límites de interpretar sus emociones.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "image": {
+    "src": "/articles/animal-grief-science-loss-animal-kingdom.jpg",
+    "alt": "Ilustración asistida por IA de elefantes junto a otro elefante tendido",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Un elefante toca huesos, una madre primate transporta a su cría muerta y un perro cambia tras perder a un compañero. ¿Los animales viven el duelo? La investigación documenta respuestas a la muerte y a la separación en varias especies. Observar una conducta no permite conocer directamente una experiencia subjetiva. Hay que tomarla en serio distinguiendo apego, angustia y comprensión de la muerte. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/) [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué puede medir la investigación"
+    },
+    {
+      "type": "paragraph",
+      "text": "Se pueden medir permanencia junto a un cuerpo, contactos, vocalizaciones, alimentación, sueño y actividad social. Comparar individuos conocidos y desconocidos u objetos distintos permite contrastar explicaciones. Ningún gesto es una prueba universal de duelo. La angustia por separación puede aparecer sin un cadáver, y el interés por restos no demuestra necesariamente que se comprenda la irreversibilidad de la muerte. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/) [Fuente · www.savetheelephants.org](https://www.savetheelephants.org/wp-content/uploads/2016/11/2006DeathofMatriarch.pdf)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[DEC15_EVERGREEN_767]]",
+      "caption": "Pruebas y límites",
+      "headings": [
+        "Investigación",
+        "Alcance del resultado"
+      ],
+      "rows": [
+        [
+          "Primates, 2021",
+          "409 casos publicados de 50 especies, sin encuesta de prevalencia"
+        ],
+        [
+          "Elefantes, 2006",
+          "Interés por restos de su especie; rituales no demostrados"
+        ],
+        [
+          "Perros, 2022",
+          "Informes de 426 adultos, sin medir sentimientos directamente"
+        ],
+        [
+          "Interpretación",
+          "Responder a la pérdida y comprender la muerte son distintos"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Un estudio comparativo de 2021 reunió 409 casos publicados de 50 especies de primates. Sus modelos relacionaron el transporte del cadáver con factores como la edad materna y las circunstancias de la muerte; las crías fallecidas más jóvenes tendían a ser transportadas durante más tiempo. No todos los casos implicaban transporte. No fue una encuesta aleatoria ni una medida de la prevalencia del duelo en los primates. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/)"
+    },
+    {
+      "type": "heading",
+      "text": "Elefantes: la atención no demuestra un ritual"
+    },
+    {
+      "type": "paragraph",
+      "text": "Experimentos publicados en Biology Letters en 2006 compararon el interés de elefantes africanos por cráneos, marfil, madera y cráneos de otros grandes mamíferos. Los materiales de su propia especie despertaron un interés particular. El resultado no demuestra reconocimiento de un pariente, ceremonias funerarias ni creencias sobre otra vida. Las comparaciones delimitan la interpretación frente a relatos espectaculares basados en una imagen. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Otro estudio de campo de 2006 describió respuestas alrededor de una matriarca agonizante y después muerta, incluida atención de individuos ajenos a su familia inmediata. Un caso detallado no establece frecuencias generales ni sentimientos individuales. Una ilustración de elefantes junto a un animal tendido tampoco demuestra su muerte, el duelo de los demás ni una observación científica real. [Fuente · www.savetheelephants.org](https://www.savetheelephants.org/wp-content/uploads/2016/11/2006DeathofMatriarch.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Qué muestran los estudios de animales de compañía"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un estudio de 2022 en Scientific Reports analizó cuestionarios de 426 adultos italianos cuyos perros habían perdido a otro perro del hogar. Los propietarios describieron cambios en juego, comida, sueño o miedo. La calidad de la relación y el estado emocional del propietario influyeron en los informes. Son observaciones retrospectivas, sujetas a selección, memoria e interpretación, no declaraciones directas de los perros ni un experimento aleatorio. [Fuente · www.nature.com](https://www.nature.com/articles/s41598-022-05669-y)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Una muerte también altera rutinas, atención humana y entorno social, sin excluir la angustia por perder al compañero. Hacen falta observaciones repetidas y comparaciones adecuadas. Para quienes cuidan animales, convienen atención y rutinas previsibles en lugar de un diagnóstico improvisado. Cambios persistentes o preocupantes de apetito o conducta requieren evaluación veterinaria porque una enfermedad puede producir signos similares. No debe forzarse un encuentro con un cadáver para comprobar una teoría. [Fuente · www.nature.com](https://www.nature.com/articles/s41598-022-05669-y) [Fuente · www.bluecross.org.uk](https://www.bluecross.org.uk/advice/dog/how-to-help-a-grieving-dog)"
+    },
+    {
+      "type": "heading",
+      "text": "Una pregunta abierta con pruebas importantes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Algunas especies muestran respuestas prolongadas y socialmente relevantes después de una muerte; interpretarlas como semejantes al duelo puede ser plausible. Eso no demuestra un fenómeno universal ni una experiencia idéntica a la humana. La terminología precisa evita tanto exagerar como descartar los hallazgos. Comprender la pérdida exige observar conductas, contrastar explicaciones y reconocer lo que sigue siendo inaccesible. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/) [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/) [Fuente · www.nature.com](https://www.nature.com/articles/s41598-022-05669-y)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para ampliar el contexto social, explora [los vínculos entre elefantes](/articles/asian-elephant-social-bonds-sri-lanka-study/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/"
+    },
+    {
+      "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/"
+    },
+    {
+      "label": "Fuente · www.savetheelephants.org",
+      "url": "https://www.savetheelephants.org/wp-content/uploads/2016/11/2006DeathofMatriarch.pdf"
+    },
+    {
+      "label": "Fuente · www.nature.com",
+      "url": "https://www.nature.com/articles/s41598-022-05669-y"
+    },
+    {
+      "label": "Fuente · www.bluecross.org.uk",
+      "url": "https://www.bluecross.org.uk/advice/dog/how-to-help-a-grieving-dog"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Transportar una cría muerta prueba duelo?",
+      "answer": "Documenta una respuesta a la pérdida, pero no establece toda la experiencia subjetiva."
+    },
+    {
+      "question": "¿Los elefantes celebran funerales?",
+      "answer": "Se observa atención a restos y moribundos, sin demostrar rituales semejantes a los funerales humanos."
+    },
+    {
+      "question": "¿Qué midió el estudio de perros?",
+      "answer": "Cambios comunicados retrospectivamente por propietarios tras la muerte de otro perro del hogar."
+    },
+    {
+      "question": "¿Qué hacer ante cambios preocupantes?",
+      "answer": "Mantener cuidados atentos y solicitar evaluación veterinaria si persisten o preocupan, porque también pueden indicar enfermedad."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

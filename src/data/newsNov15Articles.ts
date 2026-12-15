@@ -1,6 +1,460 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "763",
+    "slug": "euro-history-europe-single-currency",
+    "title": "The Euro: How Europe Created a Single Currency",
+    "seoTitle": "The Euro: How Europe Created a Single Currency",
+    "seoTitleAbsolute": true,
+    "metaDescription": "From Maastricht to the 1999 launch and 2002 cash changeover: how the euro works, why Europe created it and what sharing a currency requires.",
+    "excerpt": "From Maastricht to the 1999 launch and 2002 cash changeover: how the euro works, why Europe created it and what sharing a currency requires.",
+    "category": "Business",
+    "schemaType": "Article",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/euro-history-europe-single-currency.jpg",
+    "coverAlt": "AI-assisted illustration of euro-style banknotes with a European flag",
+    "headlineHighlights": {
+      "red": "Euro",
+      "gold": "Single Currency"
+    },
+    "tags": [
+      "Euro",
+      "Business"
+    ],
+    "content": [
+      "The euro changed how Europeans pay, save and compare prices, but its most consequential innovation is institutional: countries agreed to share a currency and a monetary policy. The project joined an economic ambition, making a common market work more smoothly, to a political one, binding participating states more closely together. Its history is therefore more than a change of banknotes. It is a sequence of treaties, technical preparations, public choices and responses to crises. [European Union: history and purpose of the euro](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en) [ECB: Economic and Monetary Union chronology](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html)",
+      "## Why a common market sought a common currency",
+      "Trading across a border once also meant trading between currencies. Exchange-rate movements could alter the value of an export contract, while travellers and firms paid conversion costs. A shared currency removes exchange-rate risk between its members and makes prices easier to compare. It does not remove differences in wages, productivity or taxation. Nor does it eliminate currency risk when a euro-area business trades with a country using another currency. The gains are specific, not a promise that every economic difference will disappear. [European Union: history and purpose of the euro](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en)",
+      "[[DEC15_EVERGREEN_763]]",
+      "## Maastricht created the legal route",
+      "European monetary cooperation developed over decades rather than beginning with a single announcement. The Maastricht Treaty, signed on February 7, 1992 and in force from November 1, 1993, established the legal framework for Economic and Monetary Union. Preparations included convergence requirements concerning inflation, public finances, exchange-rate stability and long-term interest rates. These conditions were intended to make membership durable. Meeting entry tests, however, could not guarantee that every participating economy would face the same shocks or grow at the same pace afterwards. [ECB: Economic and Monetary Union chronology](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html) [ECB: the Maastricht Treaty](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.em.html)",
+      "## 1999 and 2002 were different milestones",
+      "On January 1, 1999, eleven countries adopted the euro for accounting, financial transactions and a shared monetary policy. Their exchange rates were irrevocably fixed, while national notes and coins remained in circulation during the transition. Greece joined in 2001. Euro banknotes and coins entered circulation on January 1, 2002 in twelve countries. Thus, saying that the euro began in 2002 confuses the cash changeover with the currency’s earlier legal and financial launch. The transition required banks, payment systems, retailers and households to adapt together. [ECB: Economic and Monetary Union chronology](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html) [Council of the EU: euro area and cash changeover](https://www.consilium.europa.eu/en/topics/the-euro/)",
+      "## Who governs the currency?",
+      "The European Central Bank was established in 1998. Together with the national central banks of countries using the euro, it forms the Eurosystem. The ECB’s Governing Council sets the single monetary policy; national governments still make important budgetary and economic decisions within European rules. The ECB’s 2025 strategy assessment reaffirmed a symmetric inflation target of 2% over the medium term. That is a policy objective for the euro area, not a guarantee that every country or every household’s shopping basket will experience exactly 2% inflation each year. [ECB: Economic and Monetary Union chronology](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html) [ECB: 2025 monetary-policy strategy assessment](https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250630~aabf988af8.en.html)",
+      "## Sharing money also means sharing constraints",
+      "A member cannot independently devalue its own national currency against its euro-area partners or set a separate national policy rate. Adjustment must instead involve other channels, including prices, productivity, employment, public finances and investment. The sovereign-debt crisis exposed how banking problems and government finances could reinforce one another. Institutions such as the European Stability Mechanism, established in 2012, and moves towards banking union developed in response. These changes illustrate an evolving system, not proof that all risks have been resolved or that every policy choice is uncontested. [ECB: the Maastricht Treaty](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.em.html) [European Stability Mechanism: institutional history](https://www.esm.europa.eu/about-us/history)",
+      "## The euro area is not the whole European Union",
+      "Bulgaria adopted the euro on January 1, 2026, becoming the twenty-first EU member to use it. This membership figure is dated to December 2026. The euro area and the European Union remain distinct groups, and Europe as a continent is larger than either. Accession involves legal and economic conditions, not simply replacing the name on a banknote. Distinguishing these institutions prevents a common misunderstanding: a single European currency does not mean that every European country participates in it. [Council of the EU: euro area and cash changeover](https://www.consilium.europa.eu/en/topics/the-euro/) [ECB: Bulgaria introduces the euro](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html)",
+      "The euro’s importance rests on this combination of everyday convenience and collective governance. A coin can pass easily across borders because institutions, payment systems and political agreements sustain its value and acceptance. Understanding that machinery makes both the achievements and the arguments surrounding the currency more intelligible.",
+      "For the longer transition from metal to modern payment systems, read [the history of money](/articles/history-of-money-gold-paper-digital/)."
+    ],
+    "references": [
+      {
+        "name": "European Union: history and purpose of the euro",
+        "url": "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en"
+      },
+      {
+        "name": "ECB: Economic and Monetary Union chronology",
+        "url": "https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html"
+      },
+      {
+        "name": "ECB: the Maastricht Treaty",
+        "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.em.html"
+      },
+      {
+        "name": "Council of the EU: euro area and cash changeover",
+        "url": "https://www.consilium.europa.eu/en/topics/the-euro/"
+      },
+      {
+        "name": "ECB: 2025 monetary-policy strategy assessment",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250630~aabf988af8.en.html"
+      },
+      {
+        "name": "European Stability Mechanism: institutional history",
+        "url": "https://www.esm.europa.eu/about-us/history"
+      },
+      {
+        "name": "ECB: Bulgaria introduces the euro",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html"
+      }
+    ],
+    "relatedSlugs": [
+      "history-of-money-gold-paper-digital",
+      "first-atm-barclays-enfield-1967-banking"
+    ],
+    "faq": [
+      {
+        "question": "Did the euro start in 1999 or 2002?",
+        "answer": "It launched in 1999; banknotes and coins followed in 2002."
+      },
+      {
+        "question": "Does every EU country use the euro?",
+        "answer": "No. As of December 2026, 21 EU countries use it."
+      },
+      {
+        "question": "Who sets the common monetary policy?",
+        "answer": "The ECB’s Governing Council, within the Eurosystem of the ECB and participating national central banks."
+      },
+      {
+        "question": "Does a single currency mean a single national budget?",
+        "answer": "No. National governments retain important fiscal responsibilities within European rules."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "764",
+    "slug": "abdel-halim-hafez-voice-legacy-historic-funeral",
+    "title": "Abdel Halim Hafez: The Voice That Moved Millions and His Historic Funeral",
+    "seoTitle": "Abdel Halim Hafez: His Voice, Legacy and 1977 Funeral",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Explore Abdel Halim Hafez’s songs, cinema and cultural legacy, his death in 1977 and what archival sources establish about his historic Cairo funeral.",
+    "excerpt": "Explore Abdel Halim Hafez’s songs, cinema and cultural legacy, his death in 1977 and what archival sources establish about his historic Cairo funeral.",
+    "category": "World",
+    "schemaType": "Article",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/abdel-halim-hafez-voice-legacy-historic-funeral.jpg",
+    "coverAlt": "AI-assisted historical illustration imagining a Cairo funeral procession for Abdel Halim Hafez",
+    "headlineHighlights": {
+      "red": "Abdel Halim Hafez",
+      "gold": "Historic Funeral"
+    },
+    "tags": [
+      "Abdel Halim Hafez",
+      "World"
+    ],
+    "content": [
+      "Abdel Halim Hafez helped make the popular Arabic song an intensely personal experience shared by a vast public. Radio, cinema and recordings carried his performances beyond the concert hall, linking romantic storytelling with a changing twentieth-century Arab world. His death on March 30, 1977 brought mourners into Cairo’s streets. The funeral remains part of his cultural memory, but its significance is best understood through documented images and attributed estimates rather than an unsupported, exact crowd total. [Egypt State Information Service: biography and cultural legacy](https://sis.gov.eg/en/media-center/news/egypt-s-abdel-halim-hafez-strong-presence-despite-the-departure/) [AP Archive: 1977 Cairo funeral footage and contemporary crowd estimate](https://www.youtube.com/watch?v=MaqTVQx4Y6s)",
+      "## From Shabana to Hafez",
+      "Born on June 21, 1929 in the Egyptian village of al-Halawat, he was named Abdel Halim Ali Ismail Shabana. His professional surname came from radio executive Hafez Abdel Wahab, according to Egypt’s State Information Service biography. That connection places radio within the story of his emergence, not merely within the later distribution of his songs. His familiar nickname, the Dark-Skinned Nightingale, expressed the association between a distinctive voice and a public persona. It was an affectionate cultural epithet, not a musical category. [Egypt State Information Service: biography and cultural legacy](https://sis.gov.eg/en/media-center/news/egypt-s-abdel-halim-hafez-strong-presence-despite-the-departure/) [Museum of Islam: Abdel Halim Hafez biography](https://islam.museum/ar/person/abdel-halim-hafez/)",
+      "[[DEC15_EVERGREEN_764]]",
+      "## The screen gave the voice a face",
+      "His major starring films in 1955 included Lahn al-Wafa and Ayyamna al-Helwa. Cinema allowed audiences to encounter the singer as a romantic protagonist, with songs integrated into the dramatic action. That fusion mattered: a recording could recall a character, a scene and an imagined love story as well as a melody. His later film career included Abi Fawq al-Shagara in 1969. The screen characters should still be distinguished from the performer’s private life; fictional romances are not biographical evidence. [Egypt State Information Service: biography and cultural legacy](https://sis.gov.eg/en/media-center/news/egypt-s-abdel-halim-hafez-strong-presence-despite-the-departure/)",
+      "## An individual voice built through collaboration",
+      "The singer worked with major composers and poets, including Mohamed El Mougy and Kamal El Tawil. The recording credits for Qari’at al-Fingan identify Nizar Qabbani as lyricist and El Mougy as composer, with the recording associated with 1976. Such credits reveal the collective craft behind a performance often remembered through one voice. Melody, poetry, orchestration and interpretation contribute different elements. Hafez’s repertoire also ranged between shorter screen songs and extended concert pieces, so one familiar recording cannot stand for his entire musical output. [Egypt State Information Service: biography and cultural legacy](https://sis.gov.eg/en/media-center/news/egypt-s-abdel-halim-hafez-strong-presence-despite-the-departure/) [Licensed recording credits: Qareat Al Fengan, composer and lyricist](https://www.youtube.com/watch?v=gHCGzsefZJU)",
+      "His rise also coincided with the political and cultural world shaped by Egypt’s 1952 revolution. Patriotic songs associated him with the national project, while romantic performances connected with individual longing and disappointment. Those registers can coexist within a career. Reading the work carefully means attending to the subject and circumstances of each song, rather than assuming every performance carries an identical political message. [Egypt State Information Service: biography and cultural legacy](https://sis.gov.eg/en/media-center/news/egypt-s-abdel-halim-hafez-strong-presence-despite-the-departure/)",
+      "## Death in London and mourning in Cairo",
+      "Hafez died in London on March 30, 1977, aged 47, before his forty-eighth birthday. Biographical accounts describe a long history of illness, including schistosomiasis. His funeral in Cairo became a major public gathering. AP Archive’s description of its 1977 footage estimates up to 100,000 people, while the later State Information Service retrospective says over 100,000. These are attributed estimates from different accounts, not an exact census. The footage’s catalogue date should also not automatically be treated as the procession’s precise date. [Egypt State Information Service: biography and cultural legacy](https://sis.gov.eg/en/media-center/news/egypt-s-abdel-halim-hafez-strong-presence-despite-the-departure/) [AP Archive: 1977 Cairo funeral footage and contemporary crowd estimate](https://www.youtube.com/watch?v=MaqTVQx4Y6s)",
+      "The procession’s historical importance does not depend on inflating the attendance. It shows how a public performer could become part of listeners’ private emotional lives, and how that attachment could be expressed collectively after his death. Archival photographs and contemporary footage document the gathering. The sepia illustration supplied for this article serves a different purpose: it evokes the event without authenticating a particular street, portrait, crowd arrangement or camera position.",
+      "## A legacy kept alive by listening",
+      "His continuing presence can be encountered through films, surviving performances and recordings whose credits remain available to new listeners. That material allows appreciation to move beyond a legend of tragic loss towards the detail of the work itself. The funeral explains something about his place in public memory; the music explains why listeners continue returning to the voice. [Egypt State Information Service: biography and cultural legacy](https://sis.gov.eg/en/media-center/news/egypt-s-abdel-halim-hafez-strong-presence-despite-the-departure/) [Licensed recording credits: Qareat Al Fengan, composer and lyricist](https://www.youtube.com/watch?v=gHCGzsefZJU)",
+      "Explore a very different period in the country’s cultural history in [ancient Egypt and the Nile](/articles/ancient-egypt-pharaohs-nile-3000-years-history/)."
+    ],
+    "references": [
+      {
+        "name": "Egypt State Information Service: biography and cultural legacy",
+        "url": "https://sis.gov.eg/en/media-center/news/egypt-s-abdel-halim-hafez-strong-presence-despite-the-departure/"
+      },
+      {
+        "name": "AP Archive: 1977 Cairo funeral footage and contemporary crowd estimate",
+        "url": "https://www.youtube.com/watch?v=MaqTVQx4Y6s"
+      },
+      {
+        "name": "Museum of Islam: Abdel Halim Hafez biography",
+        "url": "https://islam.museum/ar/person/abdel-halim-hafez/"
+      },
+      {
+        "name": "Licensed recording credits: Qareat Al Fengan, composer and lyricist",
+        "url": "https://www.youtube.com/watch?v=gHCGzsefZJU"
+      },
+      {
+        "name": "Google Arts and Culture: archival funeral photograph catalogue",
+        "url": "https://artsandculture.google.com/asset/abdel-halim-hafez-funeral/8QGbW9sMAFr_aw?hl=en"
+      }
+    ],
+    "relatedSlugs": [
+      "ancient-egypt-pharaohs-nile-3000-years-history"
+    ],
+    "faq": [
+      {
+        "question": "What was his birth name?",
+        "answer": "Abdel Halim Ali Ismail Shabana. Hafez was his professional surname."
+      },
+      {
+        "question": "How old was he when he died?",
+        "answer": "He was 47 on March 30, 1977, before his forty-eighth birthday."
+      },
+      {
+        "question": "How many people attended the funeral?",
+        "answer": "Accounts give approximate figures around 100,000. AP Archive says up to 100,000; a later Egyptian state-information retrospective says over 100,000. Neither is an exact census."
+      },
+      {
+        "question": "Is the hero image an authentic funeral photograph?",
+        "answer": "No. It is an AI-assisted historical illustration."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "765",
+    "slug": "opium-history-empires-wars-medicine",
+    "title": "Opium: The Drug That Shaped Empires, Wars and Medicine",
+    "seoTitle": "Opium: Medicine, Empires and the Opium Wars",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Explore opium’s archaeological evidence, medical uses, imperial trade and the Opium Wars, with a clear explanation of opioid risks.",
+    "excerpt": "Explore opium’s archaeological evidence, medical uses, imperial trade and the Opium Wars, with a clear explanation of opioid risks.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/opium-history-empires-wars-medicine.jpg",
+    "coverAlt": "AI-assisted illustration of poppy pods and flowers in an imagined historic port warehouse",
+    "headlineHighlights": {
+      "red": "Opium",
+      "gold": "Medicine"
+    },
+    "tags": [
+      "Opium",
+      "History"
+    ],
+    "content": [
+      "Opium sits at the intersection of medicine, commerce and coercion. Derived from the opium poppy, it supplied important pain-relieving substances while also becoming a commodity around which empires organized revenue and fought wars. Its history cannot be reduced to either a medical breakthrough or a story of intoxication. The same pharmacological properties that relieved suffering also created risks of dependence and fatal overdose, especially when products were poorly standardized or used without appropriate supervision. [National Library of Medicine: opium in medical history](https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html) [DEA: opium fact sheet](https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf)",
+      "## A plant, a substance and a family of medicines",
+      "Opium is the dried latex of Papaver somniferum and contains several alkaloids, including morphine and codeine. These are naturally occurring opiates. The broader term opioid also includes substances made by modifying natural compounds and fully synthetic drugs. Heroin is derived chemically from morphine; fentanyl is synthetic and is not a natural constituent of the poppy. Treating all these substances as interchangeable obscures major differences in potency, formulation and risk. [DEA: opium fact sheet](https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf) [DEA: narcotics and opioid terminology](https://www.dea.gov/sites/default/files/2025-01/Narcotics-Drug-Fact-Sheet.pdf)",
+      "[[DEC15_EVERGREEN_765]]",
+      "Archaeology offers evidence of use without providing access to an ancient person’s sensations. A 2022 study in Archaeometry identified opium residues in pottery from Late Bronze Age burials at Tel Yehud, in present-day Israel, dated to the fourteenth century BCE. The chemical evidence and burial context matter; they do not establish a precise dose, a universal ritual or exactly what participants experienced. Claims about the first use anywhere require more caution than a finding from one excavated site. [Linares and colleagues: Late Bronze Age opium residues](https://cris.tau.ac.il/en/publications/opium-trade-and-use-during-the-late-bronze-age-organic-residue-an-2/)",
+      "## From remedies to standardized alkaloids",
+      "The isolation of morphine in the early nineteenth century made it possible to study and administer a defined active compound rather than a variable mixture. Hypodermic injection and expanding pharmaceutical markets later changed medical practice. The US National Library of Medicine documents the widespread presence of opium and morphine in nineteenth-century remedies, including products marketed for children. Historical advertising is evidence of commercial practice, not proof that such treatments were safe or effective. Opioids remain useful medicines for selected indications, but their benefits require careful clinical judgment. [National Library of Medicine: opium in medical history](https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html) [WHO: opioid overdose](https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/)",
+      "## The Opium Wars and imperial trade",
+      "British trade connected opium produced in India with Chinese markets, helping finance imports such as tea, silk and porcelain. Chinese authorities confronted smuggling, financial pressures and the drug’s social consequences. Their suppression of the trade in 1839 precipitated the First Opium War, fought from 1839 to 1842 by Britain, using British and Indian forces, against Qing China. The Treaty of Nanking in 1842 imposed an indemnity, opened five treaty ports and ceded Hong Kong to Britain. It should not be described as a treaty that itself legalized opium. [National Army Museum: First China War](https://www.nam.ac.uk/explore/first-china-war-1839-1842) [National Army Museum: Second China War](https://www.nam.ac.uk/explore/second-china-war)",
+      "The Second Opium War, from 1856 to 1860, brought Britain and France into another campaign against China and produced further concessions. These were two distinct wars, not a single uninterrupted conflict. Opium was central to the trading system, but diplomatic demands, commercial access and imperial power also shaped the confrontations. A balanced account recognizes Chinese political agency and resistance while describing the unequal military pressure behind the settlement, rather than presenting coercive expansion as a neutral exchange between equal partners. [National Army Museum: Second China War](https://www.nam.ac.uk/explore/second-china-war)",
+      "## Regulation, medicine and the modern legacy",
+      "The Shanghai Opium Commission of 1909 and the Hague International Opium Convention of 1912 marked the development of international drug control. The convention was not an instant worldwide ban that ended supply or dependence. Today, the World Health Organization emphasizes both access to appropriate pain treatment and the dangers of opioid overdose, especially respiratory depression. Dependence and substance use disorders call for evidence-based care rather than moral blame. Opium’s enduring lesson is that a substance’s medical value does not remove the need for safeguards, and that control policies must be judged by their effects on people. [WHO: opioid overdose](https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/) [UNODC: a century of international drug control](https://unodc.org/documents/data-and-analysis/Studies/100_Years_of_Drug_Control.pdf)",
+      "For a complementary account of reward and addiction, read [how dopamine works](/articles/dopamine-brain-motivation-reward-addiction/)."
+    ],
+    "references": [
+      {
+        "name": "National Library of Medicine: opium in medical history",
+        "url": "https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html"
+      },
+      {
+        "name": "DEA: opium fact sheet",
+        "url": "https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf"
+      },
+      {
+        "name": "DEA: narcotics and opioid terminology",
+        "url": "https://www.dea.gov/sites/default/files/2025-01/Narcotics-Drug-Fact-Sheet.pdf"
+      },
+      {
+        "name": "Linares and colleagues: Late Bronze Age opium residues",
+        "url": "https://cris.tau.ac.il/en/publications/opium-trade-and-use-during-the-late-bronze-age-organic-residue-an-2/"
+      },
+      {
+        "name": "National Army Museum: First China War",
+        "url": "https://www.nam.ac.uk/explore/first-china-war-1839-1842"
+      },
+      {
+        "name": "National Army Museum: Second China War",
+        "url": "https://www.nam.ac.uk/explore/second-china-war"
+      },
+      {
+        "name": "WHO: opioid overdose",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/"
+      },
+      {
+        "name": "UNODC: a century of international drug control",
+        "url": "https://unodc.org/documents/data-and-analysis/Studies/100_Years_of_Drug_Control.pdf"
+      }
+    ],
+    "relatedSlugs": [
+      "dopamine-brain-motivation-reward-addiction"
+    ],
+    "faq": [
+      {
+        "question": "Is opium the same as every opioid?",
+        "answer": "No. Opium is a plant-derived mixture; opioids include natural, modified and fully synthetic substances."
+      },
+      {
+        "question": "Did the 1842 treaty legalize opium?",
+        "answer": "The Treaty of Nanking opened ports and imposed other concessions; it should not itself be described as legalizing opium."
+      },
+      {
+        "question": "Why did morphine change medicine?",
+        "answer": "Isolating a defined active compound helped standardize study and treatment, while exposing serious risks requiring clinical safeguards."
+      },
+      {
+        "question": "Does medical usefulness make opioids harmless?",
+        "answer": "No. They can cause dependence and life-threatening respiratory depression. Appropriate medical care matters."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "766",
+    "slug": "same-sex-behavior-animals-scientific-evidence",
+    "title": "Same-Sex Behavior in Animals: The Scientific Evidence",
+    "seoTitle": "Same-Sex Behavior in Animals: Scientific Evidence",
+    "seoTitleAbsolute": true,
+    "metaDescription": "What macaque, albatross and mammal studies reveal about same-sex behavior, with clear distinctions between observations and interpretations.",
+    "excerpt": "What macaque, albatross and mammal studies reveal about same-sex behavior, with clear distinctions between observations and interpretations.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/same-sex-behavior-animals-scientific-evidence.jpg",
+    "coverAlt": "AI-assisted illustration of two male lions resting with their heads together",
+    "headlineHighlights": {
+      "red": "Same-Sex Behavior",
+      "gold": "Evidence"
+    },
+    "tags": [
+      "Same-Sex Behavior",
+      "Science"
+    ],
+    "content": [
+      "Animal behavior is more varied than a simple account centered only on reproduction suggests. Researchers have documented courtship, mounting, genital contact and pair formation between animals of the same sex across many groups. These observations are real scientific subjects, but they are not interchangeable behaviors and do not automatically reveal a human-like sexual identity. The useful questions concern what researchers observed, how they measured it and which explanations the evidence can actually support. [Gómez and colleagues: evolution of same-sex sexual behaviour in mammals](https://www.nature.com/articles/s41467-023-41290-x)",
+      "## Observation comes before interpretation",
+      "A description should distinguish a sexual act from affiliation, play or physical proximity. Two lions resting together or rubbing heads may show social contact; the image alone cannot establish a sexual interaction or an orientation. Likewise, a long-term same-sex pair bond is a relationship pattern, whereas a mounting event is a particular action. Definitions and the sexing of individuals matter. Field observations, genetic sex identification and repeated monitoring provide different kinds of information, each with limits. [Gómez and colleagues: evolution of same-sex sexual behaviour in mammals](https://www.nature.com/articles/s41467-023-41290-x)",
+      "[[DEC15_EVERGREEN_766]]",
+      "A 2023 Nature Communications analysis compiled reports of same-sex sexual behavior in 261 mammal species, representing 62 families and 12 orders. This is a documented sample from the available literature, not a complete census of mammals. A species without a published report may be understudied rather than incapable of the behavior. Observation effort, captive versus wild settings and reporting practices can affect apparent patterns. Broad statements about nature should therefore identify the dataset rather than turn a literature count into a universal prevalence estimate. [Gómez and colleagues: evolution of same-sex sexual behaviour in mammals](https://www.nature.com/articles/s41467-023-41290-x)",
+      "## What the macaque study measured",
+      "Research published in Nature Ecology & Evolution in 2023 followed 236 male rhesus macaques on Cayo Santiago, Puerto Rico, over three years. Researchers recorded same-sex mounting in 72% of the sampled males and different-sex mounting in 46%. The categories overlap: an individual could participate in both. These percentages describe observed mounting in that study population, not the proportion of all monkeys with a particular orientation. The island’s research setting and the focus on males also limit generalization to other populations and species. [Clive and colleagues: same-sex behaviour in rhesus macaques](https://www.nature.com/articles/s41559-023-02111-y) [Imperial College London: rhesus macaque study methods and findings](https://www.imperial.ac.uk/news/245895/study-shows-same/)",
+      "Same-sex mounting was associated with coalitionary support, and the researchers found no evidence of a reproductive cost in this sample. Their analyses also suggested a modest heritable component to variation in the behavior. Heritability is a population-level statistical property under particular conditions, not a claim that a single gene determines a fixed identity. Associations with cooperation support questions about social function, but do not demonstrate that every event creates an alliance or that all species share the same explanation. [Clive and colleagues: same-sex behaviour in rhesus macaques](https://www.nature.com/articles/s41559-023-02111-y) [Imperial College London: rhesus macaque study methods and findings](https://www.imperial.ac.uk/news/245895/study-shows-same/)",
+      "## Albatross pairs show a different pattern",
+      "In a study of Laysan albatrosses at Kaena Point on Oahu, Hawaii, genetic sex identification revealed 39 female-female pairs among 125 pairs, or 31%. Published in 2008, the research concerned a female-biased colony monitored from 2004 to 2007. Female partners could cooperate in incubation and chick care after eggs had been fertilized by males. This is not reproduction without males. Later longitudinal research examined the reproductive consequences of these partnerships. Their value depends on demographic opportunities, and they should not be presented as identical in outcome to every male-female pairing. [Young and colleagues: female-female Laysan albatross pairs](https://pmc.ncbi.nlm.nih.gov/articles/PMC2610150/) [Young and VanderWerf: reproductive consequences of albatross pairing](https://pmc.ncbi.nlm.nih.gov/articles/PMC3866402/)",
+      "## Multiple explanations, bounded conclusions",
+      "The mammal comparison found associations with sociality and within-sex lethal aggression, consistent with hypotheses involving bonding and conflict management. Comparative correlations do not prove causation, a conscious motive or a universal evolutionary advantage. Learning, social structure and ecological opportunity may interact, and some behaviors need not have a single adaptive function. Science gains precision by comparing alternatives and reporting uncertainty. Animal observations illuminate biological diversity; they neither diagnose human identities nor provide a moral verdict about people. [Gómez and colleagues: evolution of same-sex sexual behaviour in mammals](https://www.nature.com/articles/s41467-023-41290-x)",
+      "The distinction between behavior and inferred experience also matters in [research on animal grief](/articles/animal-grief-science-loss-animal-kingdom/)."
+    ],
+    "references": [
+      {
+        "name": "Gómez and colleagues: evolution of same-sex sexual behaviour in mammals",
+        "url": "https://www.nature.com/articles/s41467-023-41290-x"
+      },
+      {
+        "name": "Clive and colleagues: same-sex behaviour in rhesus macaques",
+        "url": "https://www.nature.com/articles/s41559-023-02111-y"
+      },
+      {
+        "name": "Imperial College London: rhesus macaque study methods and findings",
+        "url": "https://www.imperial.ac.uk/news/245895/study-shows-same/"
+      },
+      {
+        "name": "Young and colleagues: female-female Laysan albatross pairs",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2610150/"
+      },
+      {
+        "name": "Young and VanderWerf: reproductive consequences of albatross pairing",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3866402/"
+      }
+    ],
+    "relatedSlugs": [
+      "animal-grief-science-loss-animal-kingdom",
+      "asian-elephant-social-bonds-sri-lanka-study"
+    ],
+    "faq": [
+      {
+        "question": "Is every close interaction sexual?",
+        "answer": "No. Affiliation, play, pair bonds and sexual acts require distinct definitions and evidence."
+      },
+      {
+        "question": "Do the macaque percentages describe orientation?",
+        "answer": "No. They describe observed mounting in a particular sample, with overlapping categories."
+      },
+      {
+        "question": "Can female albatross pairs reproduce without males?",
+        "answer": "No. The documented pairs cared for eggs fertilized by males."
+      },
+      {
+        "question": "Is there one explanation across all species?",
+        "answer": "No. Social and ecological contexts differ, and correlations do not prove a universal function."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "767",
+    "slug": "animal-grief-science-loss-animal-kingdom",
+    "title": "Do Animals Grieve? The Science of Loss in the Animal Kingdom",
+    "seoTitle": "Do Animals Grieve? Evidence and Limits of the Research",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Explore studies of primates, elephants and dogs to understand animal responses to death, grief-like behavior and the limits of scientific inference.",
+    "excerpt": "Explore studies of primates, elephants and dogs to understand animal responses to death, grief-like behavior and the limits of scientific inference.",
+    "category": "Science",
+    "schemaType": "Article",
+    "date": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/animal-grief-science-loss-animal-kingdom.jpg",
+    "coverAlt": "AI-assisted illustration of elephants gathered around an elephant lying on the ground",
+    "headlineHighlights": {
+      "red": "Animals",
+      "gold": "Science"
+    },
+    "tags": [
+      "Animals",
+      "Science"
+    ],
+    "content": [
+      "An elephant touches a dead animal’s bones. A primate mother carries her infant after it has died. A dog behaves differently after losing a companion. Such observations raise a compelling question: do animals grieve? Research documents meaningful responses to death and separation in several species, but observing a behavior is different from directly knowing another creature’s subjective experience. The strongest scientific account takes these responses seriously while distinguishing evidence of attachment, distress and altered behavior from claims about a human-like understanding of death. [Fernández-Fueyo and colleagues: primate infant corpse carrying](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/) [McComb and colleagues: elephants and remains of their own species](https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/)",
+      "## What researchers can measure",
+      "Scientists can record time spent near a body, attempts to touch or lift it, vocalizations, feeding, sleep and social activity. They can compare responses to familiar and unfamiliar individuals or to different objects. These measures help test explanations, but no single movement serves as a universal grief test. Separation distress can occur without a corpse, and interest in remains does not necessarily demonstrate knowledge that death is irreversible. The concepts are related questions, not synonyms. Species-specific sensory abilities and social relationships also shape what a response looks like. [Fernández-Fueyo and colleagues: primate infant corpse carrying](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/) [Douglas-Hamilton and colleagues: responses to a dying and dead matriarch](https://www.savetheelephants.org/wp-content/uploads/2016/11/2006DeathofMatriarch.pdf)",
+      "[[DEC15_EVERGREEN_767]]",
+      "A 2021 comparative study assembled 409 published cases involving 50 primate species to examine mothers’ responses to infant deaths. Its models associated corpse carrying with factors including maternal age and the circumstances of death; younger dead infants tended to be carried longer. Not every reported case involved carrying. This was a compilation of published observations rather than a random population survey, so the figures should not be presented as the prevalence of grief across primates. Reporting opportunities and differences between species matter. [Fernández-Fueyo and colleagues: primate infant corpse carrying](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/)",
+      "## Elephant evidence: attention is not a funeral ritual",
+      "Experiments published in Biology Letters in 2006 tested African elephants’ interest in skulls and ivory compared with wood and skulls of other large mammals. Elephants showed particular interest in material from their own species. That result supports a distinctive response to elephant remains. It does not establish that they identified a relative, performed a burial ceremony or held beliefs about an afterlife. Controlled comparisons narrow the interpretation, making the finding more informative than a dramatic story attached to a photograph. [McComb and colleagues: elephants and remains of their own species](https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/)",
+      "A separate 2006 field study described elephants’ responses around a dying and dead matriarch, including attention from individuals beyond her immediate family. A detailed case can reveal behavior worth investigating without establishing how often it occurs or what every participant feels. The distinction is especially important for illustrations: an imagined scene of elephants around a prone animal cannot establish that the animal is dead, that the others are grieving or that any scientific observation occurred there. [Douglas-Hamilton and colleagues: responses to a dying and dead matriarch](https://www.savetheelephants.org/wp-content/uploads/2016/11/2006DeathofMatriarch.pdf)",
+      "## What companion-animal studies tell us",
+      "In 2022, a Scientific Reports study analyzed questionnaires from 426 Italian adults whose dogs had lost another dog in the household. Owners reported changes in behaviors such as play, eating, sleep and fearfulness. Relationship quality between the dogs and the owner’s own emotional state were relevant to the reports. These are meaningful observations, but they come from people describing their animals retrospectively, not from dogs reporting their feelings or a randomized experiment. Selection, memory and observer interpretation can influence the result. [Uccheddu and colleagues: owner-reported responses in dogs after loss](https://www.nature.com/articles/s41598-022-05669-y)",
+      "A household death also changes routines, human attention and the social environment. These factors may contribute to behavior without ruling out distress related to the lost companion. Researchers need repeated observations and suitable comparisons to separate competing explanations. For caregivers, the practical response is attentive care and predictable routines rather than a self-diagnosis based on a checklist. Persistent or concerning changes in appetite, activity or behavior warrant veterinary assessment because illness can produce similar signs. No animal should be forced into an encounter with a body to test a theory about grief. [Uccheddu and colleagues: owner-reported responses in dogs after loss](https://www.nature.com/articles/s41598-022-05669-y) [Blue Cross: helping a dog after the loss of a companion](https://www.bluecross.org.uk/advice/dog/how-to-help-a-grieving-dog)",
+      "## An open question with substantial evidence",
+      "The evidence supports a nuanced answer: some animals show prolonged and socially meaningful responses after a death, and grief-like interpretations can be scientifically plausible. It does not justify saying that every species grieves, that every individual responds alike or that the underlying experience matches a human account. Careful terminology protects the finding from both exaggeration and dismissal. Understanding loss in other species begins with observing what they do, testing alternatives and being explicit about what remains inaccessible. [Fernández-Fueyo and colleagues: primate infant corpse carrying](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/) [McComb and colleagues: elephants and remains of their own species](https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/) [Uccheddu and colleagues: owner-reported responses in dogs after loss](https://www.nature.com/articles/s41598-022-05669-y)",
+      "For more on the social relationships behind these questions, explore [elephant social bonds](/articles/asian-elephant-social-bonds-sri-lanka-study/)."
+    ],
+    "references": [
+      {
+        "name": "Fernández-Fueyo and colleagues: primate infant corpse carrying",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/"
+      },
+      {
+        "name": "McComb and colleagues: elephants and remains of their own species",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/"
+      },
+      {
+        "name": "Douglas-Hamilton and colleagues: responses to a dying and dead matriarch",
+        "url": "https://www.savetheelephants.org/wp-content/uploads/2016/11/2006DeathofMatriarch.pdf"
+      },
+      {
+        "name": "Uccheddu and colleagues: owner-reported responses in dogs after loss",
+        "url": "https://www.nature.com/articles/s41598-022-05669-y"
+      },
+      {
+        "name": "Blue Cross: helping a dog after the loss of a companion",
+        "url": "https://www.bluecross.org.uk/advice/dog/how-to-help-a-grieving-dog"
+      }
+    ],
+    "relatedSlugs": [
+      "asian-elephant-social-bonds-sri-lanka-study",
+      "same-sex-behavior-animals-scientific-evidence"
+    ],
+    "faq": [
+      {
+        "question": "Does carrying a dead infant prove grief?",
+        "answer": "It documents a response to loss, but one behavior alone cannot establish the full subjective experience."
+      },
+      {
+        "question": "Do elephants hold funerals?",
+        "answer": "Research documents attention to remains and dying individuals; it does not establish human-like funeral rituals."
+      },
+      {
+        "question": "What did the dog study measure?",
+        "answer": "Owners’ retrospective reports of behavioral changes after another dog in the household died."
+      },
+      {
+        "question": "What should a caregiver do about concerning changes?",
+        "answer": "Maintain attentive care and seek veterinary assessment for persistent or concerning changes, which can also reflect illness."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
     "id": "758",
     "slug": "walid-regragui-stade-rennais-head-coach-december-2026",
     "title": "Walid Regragui: From Morocco’s World Cup Hero to Stade Rennais Head Coach",

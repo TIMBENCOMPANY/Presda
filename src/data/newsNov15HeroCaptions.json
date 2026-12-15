@@ -1732,5 +1732,35 @@
     "fr": "Illustration éditoriale assistée par IA. Juge, personne surveillée et scène de travail imaginés, sans représentation d’une affaire réelle.",
     "ar": "رسم تحريري بمساعدة الذكاء الاصطناعي، بشخصيات ومشاهد متخيلة لا توثق قضية حقيقية.",
     "es": "Ilustración editorial asistida por IA. El juez, la persona vigilada y la escena de trabajo son imaginados; no documentan un caso real."
+  },
+  "euro-history-europe-single-currency": {
+    "en": "AI-assisted editorial illustration. The banknotes are imagined representations, not accurate reproductions or images of a newly issued series.",
+    "fr": "Illustration éditoriale assistée par IA. Billets imaginés, sans reproduction exacte ni représentation d’une nouvelle série émise.",
+    "ar": "رسم تحريري بمساعدة الذكاء الاصطناعي. الأوراق تمثيلات متخيلة، وليست نسخا دقيقة أو صورا لإصدار نقدي جديد.",
+    "es": "Ilustración editorial asistida por IA. Los billetes son representaciones imaginadas, no reproducciones exactas ni imágenes de una nueva serie emitida."
+  },
+  "abdel-halim-hafez-voice-legacy-historic-funeral": {
+    "en": "AI-assisted historical illustration, not an archival photograph. The scene and crowd arrangement are imagined and cannot establish attendance or the procession’s route.",
+    "fr": "Illustration historique assistée par IA, pas une photographie d’archives. La scène imaginée ne permet d’établir ni l’affluence ni l’itinéraire du cortège.",
+    "ar": "رسم تاريخي بمساعدة الذكاء الاصطناعي، وليس صورة أرشيفية. المشهد وترتيب الحشود متخيلان ولا يثبتان عدد الحضور أو مسار الجنازة.",
+    "es": "Ilustración histórica asistida por IA, no fotografía de archivo. La escena imaginada no demuestra la asistencia ni el recorrido del cortejo."
+  },
+  "opium-history-empires-wars-medicine": {
+    "en": "AI-assisted historical illustration supplied for PRESDA. This imagined port scene is not an archival photograph.",
+    "fr": "Illustration historique assistée par IA fournie à PRESDA. Ce port imaginé n’est pas une photographie d’archives.",
+    "ar": "رسم تاريخي بمساعدة الذكاء الاصطناعي مقدم إلى PRESDA. مشهد الميناء متخيل وليس صورة أرشيفية.",
+    "es": "Ilustración histórica asistida por IA proporcionada a PRESDA. La escena portuaria es imaginaria y no es una fotografía de archivo."
+  },
+  "same-sex-behavior-animals-scientific-evidence": {
+    "en": "AI-assisted editorial illustration supplied for PRESDA. This imagined social contact is not a documented sexual interaction; the pose alone establishes neither sexual behavior nor orientation.",
+    "fr": "Illustration éditoriale assistée par IA fournie à PRESDA. Ce contact social imaginé n’est pas une interaction sexuelle documentée; la pose seule n’établit ni comportement sexuel ni orientation.",
+    "ar": "رسم تحريري بمساعدة الذكاء الاصطناعي مقدم إلى PRESDA. التواصل الاجتماعي متخيل وليس تفاعلا جنسيا موثقا؛ ولا تثبت الوضعية وحدها سلوكا جنسيا أو توجها.",
+    "es": "Ilustración editorial asistida por IA proporcionada a PRESDA. Este contacto social imaginado no documenta una interacción sexual; la postura no establece conducta sexual ni orientación."
+  },
+  "animal-grief-science-loss-animal-kingdom": {
+    "en": "AI-assisted scientific illustration supplied for PRESDA. This imagined scene is not a research photograph and establishes neither death nor the animals’ emotional state.",
+    "fr": "Illustration scientifique assistée par IA fournie à PRESDA. Cette scène imaginée n’est pas une photographie de recherche et ne prouve ni décès ni état émotionnel.",
+    "ar": "رسم علمي بمساعدة الذكاء الاصطناعي مقدم إلى PRESDA. المشهد متخيل وليس صورة بحثية، ولا يثبت موت الحيوان أو الحالة العاطفية للفيلة.",
+    "es": "Ilustración científica asistida por IA proporcionada a PRESDA. La escena imaginada no es una fotografía de investigación ni establece muerte o estado emocional."
   }
 }

@@ -1,0 +1,166 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/opium-history-empires-wars-medicine/",
+  "path": "/fr/articles/opium-history-empires-wars-medicine/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-15",
+    "terminologyChecked": true
+  },
+  "title": "L’opium: entre médecine, empires et guerres",
+  "seoTitle": "L’opium: histoire, médecine et guerres",
+  "seoTitleAbsolute": true,
+  "description": "Des vestiges archéologiques aux guerres de l’opium, comprendre le commerce impérial, les usages médicaux et les risques des opioïdes.",
+  "excerpt": "Des vestiges archéologiques aux guerres de l’opium, comprendre le commerce impérial, les usages médicaux et les risques des opioïdes.",
+  "headlineHighlights": {
+    "red": "opium",
+    "gold": "médecine"
+  },
+  "keywords": [
+    "opium",
+    "médecine"
+  ],
+  "searchIntent": "Des vestiges archéologiques aux guerres de l’opium, comprendre le commerce impérial, les usages médicaux et les risques des opioïdes.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "image": {
+    "src": "/articles/opium-history-empires-wars-medicine.jpg",
+    "alt": "Illustration assistée par IA de pavots dans un entrepôt portuaire historique imaginé",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "L’opium se trouve au croisement de la médecine, du commerce et de la contrainte. Issu du pavot à opium, il a fourni des substances essentielles contre la douleur, tout en devenant une marchandise dont les empires tiraient des revenus et autour de laquelle ils ont mené des guerres. Son histoire associe soulagement, dépendance et risques d’intoxication, particulièrement lorsque les produits étaient mal standardisés ou utilisés sans encadrement adapté. [Source · www.nlm.nih.gov](https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html) [Source · www.dea.gov](https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Une plante et plusieurs catégories de substances"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’opium est le latex séché de Papaver somniferum. Il contient notamment la morphine et la codéine, des opiacés naturels. Le mot opioïde englobe aussi des substances obtenues par modification chimique et des molécules entièrement synthétiques. L’héroïne dérive de la morphine; le fentanyl est synthétique et ne constitue pas un composant naturel du pavot. Puissance, formulation et risques diffèrent considérablement. [Source · www.dea.gov](https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf) [Source · www.dea.gov](https://www.dea.gov/sites/default/files/2025-01/Narcotics-Drug-Fact-Sheet.pdf)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[DEC15_EVERGREEN_765]]",
+      "caption": "Repères historiques",
+      "headings": [
+        "Sujet",
+        "Contexte vérifié"
+      ],
+      "rows": [
+        [
+          "Substance",
+          "Latex séché de Papaver somniferum"
+        ],
+        [
+          "Première guerre",
+          "1839–1842"
+        ],
+        [
+          "Seconde guerre",
+          "1856–1860"
+        ],
+        [
+          "Convention",
+          "La Haye, 1912"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "L’archéologie documente des usages sans révéler les sensations individuelles. Une étude publiée en 2022 dans Archaeometry a identifié des résidus d’opium dans des poteries de sépultures du Bronze récent à Tel Yehud, dans l’actuel Israël, datées du XIVe siècle avant notre ère. Ces traces et leur contexte ne donnent ni dose précise, ni rituel universel, ni accès à l’expérience des participants. [Source · cris.tau.ac.il](https://cris.tau.ac.il/en/publications/opium-trade-and-use-during-the-late-bronze-age-organic-residue-an-2/)"
+    },
+    {
+      "type": "heading",
+      "text": "Des remèdes aux alcaloïdes isolés"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’isolement de la morphine au début du XIXe siècle a permis d’étudier un principe actif défini plutôt qu’un mélange variable. L’injection hypodermique et l’industrie pharmaceutique ont ensuite transformé les pratiques. La National Library of Medicine américaine documente l’opium et la morphine dans des remèdes du XIXe siècle, parfois destinés aux enfants. Ces publicités témoignent d’un commerce, pas de sa sécurité. Les opioïdes conservent des indications médicales qui exigent une évaluation clinique. [Source · www.nlm.nih.gov](https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/)"
+    },
+    {
+      "type": "heading",
+      "text": "Les guerres de l’opium et le commerce impérial"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le commerce britannique reliait l’opium indien au marché chinois et contribuait à financer les importations de thé, de soie et de porcelaine. Les autorités chinoises affrontaient contrebande, pressions financières et conséquences sociales. La répression du trafic en 1839 a précipité la première guerre de l’opium, de 1839 à 1842, menée contre les Qing par des forces britanniques et indiennes. Le traité de Nankin de 1842 a imposé une indemnité, ouvert cinq ports et cédé Hong Kong. Il n’a pas lui-même légalisé l’opium. [Source · www.nam.ac.uk](https://www.nam.ac.uk/explore/first-china-war-1839-1842) [Source · www.nam.ac.uk](https://www.nam.ac.uk/explore/second-china-war)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La seconde guerre, de 1856 à 1860, a engagé la Grande-Bretagne et la France contre la Chine et imposé de nouvelles concessions. Il s’agit de deux conflits distincts. L’opium était central, mais les exigences diplomatiques, l’accès commercial et la puissance impériale comptaient aussi. Un récit équilibré reconnaît les décisions et résistances chinoises ainsi que l’inégalité militaire qui pesait sur les accords. [Source · www.nam.ac.uk](https://www.nam.ac.uk/explore/second-china-war)"
+    },
+    {
+      "type": "heading",
+      "text": "Réglementation et héritage médical"
+    },
+    {
+      "type": "paragraph",
+      "text": "La commission de Shanghai de 1909 et la convention internationale de La Haye de 1912 ont jalonné le contrôle international des drogues. Cette convention n’a pas supprimé instantanément l’offre ou la dépendance. L’OMS souligne à la fois l’accès à un traitement adapté de la douleur et les risques de surdose, notamment la dépression respiratoire. Les troubles liés à l’usage de substances appellent des soins fondés sur les preuves, sans jugement moral. Valeur médicale et précautions restent indissociables. [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/) [Source · unodc.org](https://unodc.org/documents/data-and-analysis/Studies/100_Years_of_Drug_Control.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour compléter le sujet de la récompense et de l’addiction, lire [le rôle de la dopamine](/articles/dopamine-brain-motivation-reward-addiction/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · www.nlm.nih.gov",
+      "url": "https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html"
+    },
+    {
+      "label": "Source · www.dea.gov",
+      "url": "https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf"
+    },
+    {
+      "label": "Source · www.dea.gov",
+      "url": "https://www.dea.gov/sites/default/files/2025-01/Narcotics-Drug-Fact-Sheet.pdf"
+    },
+    {
+      "label": "Source · cris.tau.ac.il",
+      "url": "https://cris.tau.ac.il/en/publications/opium-trade-and-use-during-the-late-bronze-age-organic-residue-an-2/"
+    },
+    {
+      "label": "Source · www.nam.ac.uk",
+      "url": "https://www.nam.ac.uk/explore/first-china-war-1839-1842"
+    },
+    {
+      "label": "Source · www.nam.ac.uk",
+      "url": "https://www.nam.ac.uk/explore/second-china-war"
+    },
+    {
+      "label": "Source · www.who.int",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/"
+    },
+    {
+      "label": "Source · unodc.org",
+      "url": "https://unodc.org/documents/data-and-analysis/Studies/100_Years_of_Drug_Control.pdf"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’opium désigne-t-il tous les opioïdes?",
+      "answer": "Non. C’est un mélange végétal; les opioïdes incluent aussi des substances modifiées et synthétiques."
+    },
+    {
+      "question": "Le traité de 1842 a-t-il légalisé l’opium?",
+      "answer": "Le traité de Nankin a ouvert des ports et imposé des concessions; il ne faut pas lui attribuer cette légalisation."
+    },
+    {
+      "question": "Pourquoi isoler la morphine était-il important?",
+      "answer": "Cela a permis d’étudier un principe actif défini, avec des risques nécessitant un encadrement clinique."
+    },
+    {
+      "question": "Un usage médical garantit-il l’absence de danger?",
+      "answer": "Non. Dépendance et dépression respiratoire potentiellement mortelle restent possibles."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

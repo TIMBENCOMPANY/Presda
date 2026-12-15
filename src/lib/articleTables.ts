@@ -8,6 +8,150 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[DEC15_EVERGREEN_763]]": {
+    "caption": "Key milestones",
+    "headers": [
+      "Milestone",
+      "Verified context"
+    ],
+    "rows": [
+      [
+        "Maastricht",
+        "Signed 1992; in force 1993"
+      ],
+      [
+        "Launch",
+        "January 1, 1999; eleven countries"
+      ],
+      [
+        "Cash",
+        "January 1, 2002; twelve countries"
+      ],
+      [
+        "Membership",
+        "Bulgaria joined in 2026; 21 EU members as of December 2026"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC15_EVERGREEN_764]]": {
+    "caption": "Life and evidence",
+    "headers": [
+      "Milestone",
+      "Context"
+    ],
+    "rows": [
+      [
+        "Birth",
+        "June 21, 1929; al-Halawat, Egypt"
+      ],
+      [
+        "Screen career",
+        "Major starring films in 1955"
+      ],
+      [
+        "Recording",
+        "Qari’at al-Fingan associated with 1976"
+      ],
+      [
+        "Death",
+        "March 30, 1977; London; aged 47"
+      ],
+      [
+        "Funeral",
+        "Cairo; crowd estimates require attribution"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC15_EVERGREEN_765]]": {
+    "caption": "Key historical distinctions",
+    "headers": [
+      "Subject",
+      "Verified context"
+    ],
+    "rows": [
+      [
+        "Substance",
+        "Dried latex of Papaver somniferum"
+      ],
+      [
+        "First war",
+        "1839–1842"
+      ],
+      [
+        "Second war",
+        "1856–1860"
+      ],
+      [
+        "Convention",
+        "The Hague, 1912"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC15_EVERGREEN_766]]": {
+    "caption": "What the studies actually counted",
+    "headers": [
+      "Study",
+      "Finding and boundary"
+    ],
+    "rows": [
+      [
+        "Mammals, 2023",
+        "Reports in 261 species, not a complete census"
+      ],
+      [
+        "Macaques, 2023",
+        "236 sampled males; mounting categories overlap"
+      ],
+      [
+        "Albatrosses, 2008",
+        "39 of 125 pairs were female-female at one colony"
+      ],
+      [
+        "Interpretation",
+        "Behaviors do not establish human-like identities"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC15_EVERGREEN_767]]": {
+    "caption": "Evidence and its boundaries",
+    "headers": [
+      "Research",
+      "What it can establish"
+    ],
+    "rows": [
+      [
+        "Primates, 2021",
+        "409 published cases across 50 species, not a prevalence survey"
+      ],
+      [
+        "Elephants, 2006",
+        "Special interest in own-species remains, not proven rituals"
+      ],
+      [
+        "Dogs, 2022",
+        "Reports from 426 adults, not direct measures of feelings"
+      ],
+      [
+        "Interpretation",
+        "Responses to loss and understanding death are distinct"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[DEC14_758]]": {
     "caption": "Coaching milestones",
     "headers": [

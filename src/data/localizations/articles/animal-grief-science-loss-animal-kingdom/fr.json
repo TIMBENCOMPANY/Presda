@@ -1,0 +1,158 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/animal-grief-science-loss-animal-kingdom/",
+  "path": "/fr/articles/animal-grief-science-loss-animal-kingdom/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-15",
+    "terminologyChecked": true
+  },
+  "title": "Les animaux ressentent-ils le deuil? Ce que dit la science",
+  "seoTitle": "Le deuil chez les animaux: ce que montrent les études",
+  "seoTitleAbsolute": true,
+  "description": "Primates, éléphants et chiens: comprendre leurs réactions à la mort, les comportements évoquant le deuil et les limites des recherches.",
+  "excerpt": "Primates, éléphants et chiens: comprendre leurs réactions à la mort, les comportements évoquant le deuil et les limites des recherches.",
+  "headlineHighlights": {
+    "red": "animaux",
+    "gold": "science"
+  },
+  "keywords": [
+    "animaux",
+    "science"
+  ],
+  "searchIntent": "Primates, éléphants et chiens: comprendre leurs réactions à la mort, les comportements évoquant le deuil et les limites des recherches.",
+  "category": "Science",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "image": {
+    "src": "/articles/animal-grief-science-loss-animal-kingdom.jpg",
+    "alt": "Illustration assistée par IA d’éléphants autour d’un éléphant couché",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Un éléphant touche des os, une mère primate porte son petit mort, un chien change de comportement après la disparition d’un compagnon. Les animaux vivent-ils un deuil? La recherche documente des réactions à la mort et à la séparation chez plusieurs espèces. Mais observer un acte ne donne pas directement accès à une expérience subjective. Il faut prendre ces réponses au sérieux tout en distinguant attachement, détresse et compréhension de la mort. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/) [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que les chercheurs peuvent mesurer"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les chercheurs mesurent le temps passé près d’un corps, les contacts, les vocalisations, l’alimentation, le sommeil ou l’activité sociale. Des comparaisons entre individus familiers et inconnus ou entre objets permettent de tester des explications. Aucun geste ne constitue toutefois un test universel du deuil. La détresse de séparation peut exister sans cadavre, et l’intérêt pour des restes ne démontre pas nécessairement la compréhension de l’irréversibilité de la mort. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/) [Source · www.savetheelephants.org](https://www.savetheelephants.org/wp-content/uploads/2016/11/2006DeathofMatriarch.pdf)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[DEC15_EVERGREEN_767]]",
+      "caption": "Données et limites",
+      "headings": [
+        "Recherche",
+        "Portée du résultat"
+      ],
+      "rows": [
+        [
+          "Primates, 2021",
+          "409 cas publiés, 50 espèces; pas une enquête de prévalence"
+        ],
+        [
+          "Éléphants, 2006",
+          "Intérêt pour les restes de leur espèce; rituels non démontrés"
+        ],
+        [
+          "Chiens, 2022",
+          "Déclarations de 426 adultes; pas de mesure directe des émotions"
+        ],
+        [
+          "Interprétation",
+          "Réagir à une perte et comprendre la mort sont distincts"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Une étude comparative de 2021 a rassemblé 409 cas publiés concernant 50 espèces de primates. Elle associait le transport du corps à des facteurs comme l’âge maternel et les circonstances du décès; les petits morts plus jeunes étaient généralement portés plus longtemps. Tous les cas n’impliquaient pas un transport. Ce recueil d’observations publiées n’était pas une enquête aléatoire et ne mesure pas la prévalence du deuil chez les primates. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/)"
+    },
+    {
+      "type": "heading",
+      "text": "Les éléphants: attention ne signifie pas rituel"
+    },
+    {
+      "type": "paragraph",
+      "text": "Des expériences publiées en 2006 dans Biology Letters ont comparé l’intérêt d’éléphants d’Afrique pour des crânes, de l’ivoire, du bois et des crânes d’autres grands mammifères. Les éléments de leur propre espèce suscitaient un intérêt particulier. Ce résultat ne prouve ni reconnaissance d’un parent, ni cérémonie funéraire, ni croyance en un au-delà. Les comparaisons précisent l’interprétation au lieu de lui ajouter un récit spectaculaire. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une autre étude de terrain de 2006 a décrit des réactions autour d’une matriarche mourante puis morte, y compris l’attention d’éléphants extérieurs à sa famille immédiate. Un cas détaillé ne donne ni fréquence générale ni accès aux sentiments de chacun. Une illustration imaginée d’éléphants autour d’un animal couché ne prouve donc ni sa mort, ni un deuil, ni l’existence d’une observation scientifique. [Source · www.savetheelephants.org](https://www.savetheelephants.org/wp-content/uploads/2016/11/2006DeathofMatriarch.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Ce que montrent les études sur les animaux de compagnie"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une étude de 2022 dans Scientific Reports a analysé les questionnaires de 426 adultes italiens dont le chien avait perdu un autre chien du foyer. Les propriétaires rapportaient des changements de jeu, d’alimentation, de sommeil ou de peur. La qualité de la relation et l’état émotionnel du propriétaire intervenaient dans les résultats. Ces observations sont rétrospectives et sensibles à la sélection, à la mémoire et à l’interprétation, sans être des déclarations directes des chiens. [Source · www.nature.com](https://www.nature.com/articles/s41598-022-05669-y)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un décès modifie aussi les routines, l’attention humaine et le cadre social, sans exclure une détresse liée au compagnon perdu. Des observations répétées et des comparaisons adaptées sont nécessaires. Pour les responsables d’animaux, mieux vaut des soins attentifs et des repères réguliers qu’un diagnostic improvisé. Des changements persistants ou inquiétants d’appétit ou de comportement justifient un avis vétérinaire, car une maladie peut produire des signes similaires. [Source · www.nature.com](https://www.nature.com/articles/s41598-022-05669-y) [Source · www.bluecross.org.uk](https://www.bluecross.org.uk/advice/dog/how-to-help-a-grieving-dog)"
+    },
+    {
+      "type": "heading",
+      "text": "Une question ouverte, des données substantielles"
+    },
+    {
+      "type": "paragraph",
+      "text": "Certaines espèces montrent des réponses prolongées et socialement significatives après une mort; une interprétation en termes de deuil peut être plausible. Cela ne démontre ni un phénomène universel ni une expérience identique à celle des humains. Un vocabulaire précis protège les résultats de l’exagération comme du rejet. Comprendre la perte exige d’observer, de comparer les explications et d’indiquer ce qui demeure inaccessible. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/) [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/) [Source · www.nature.com](https://www.nature.com/articles/s41598-022-05669-y)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour approfondir les relations sociales, découvrir [les liens entre éléphants](/articles/asian-elephant-social-bonds-sri-lanka-study/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Source · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8441129/"
+    },
+    {
+      "label": "Source · pmc.ncbi.nlm.nih.gov",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1617198/"
+    },
+    {
+      "label": "Source · www.savetheelephants.org",
+      "url": "https://www.savetheelephants.org/wp-content/uploads/2016/11/2006DeathofMatriarch.pdf"
+    },
+    {
+      "label": "Source · www.nature.com",
+      "url": "https://www.nature.com/articles/s41598-022-05669-y"
+    },
+    {
+      "label": "Source · www.bluecross.org.uk",
+      "url": "https://www.bluecross.org.uk/advice/dog/how-to-help-a-grieving-dog"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Porter un petit mort prouve-t-il un deuil?",
+      "answer": "Cela documente une réaction à la perte, sans établir toute l’expérience subjective."
+    },
+    {
+      "question": "Les éléphants organisent-ils des funérailles?",
+      "answer": "La recherche montre une attention aux restes et aux mourants, sans démontrer des rituels comparables aux funérailles humaines."
+    },
+    {
+      "question": "Que mesurait l’étude sur les chiens?",
+      "answer": "Des changements rapportés rétrospectivement par les propriétaires après la mort d’un autre chien du foyer."
+    },
+    {
+      "question": "Que faire face à des changements inquiétants?",
+      "answer": "Assurer des soins attentifs et demander un avis vétérinaire si les changements persistent ou inquiètent."
+    }
+  ],
+  "readingTimeMinutes": 4
+}
