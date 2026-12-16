@@ -10,13 +10,13 @@
     "terminologyChecked": true
   },
   "title": "Casablanca contra Madrid: la batalla por la final del Mundial 2030",
-  "excerpt": "Marruecos construye un estadio para 115.000 espectadores. Madrid ofrece el Bernabéu renovado. Ambos quieren la final, pero la FIFA no se la ha concedido a ninguno.",
+  "excerpt": "La FIFA incluyó a 15 ciudades en su programa de visitas. Casablanca y Madrid ilustran dos maneras de organizar la salida del público tras la final.",
   "headlineHighlights": {
     "red": "Casablanca contra Madrid",
     "gold": "Mundial 2030"
   },
   "seoTitle": "Final del Mundial 2030: Casablanca frente a Madrid",
-  "description": "¿Hassan II o el Bernabéu? Los argumentos de Marruecos y España, las obras y la decisión pendiente de la FIFA sobre la final del Mundial 2030.",
+  "description": "Casablanca, Madrid y Barcelona figuran en el programa de visitas de la FIFA. Comparamos estadios y conexiones de transporte para la final de 2030.",
   "keywords": [
     "final Mundial 2030",
     "Marruecos Mundial 2030",
@@ -31,7 +31,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-03",
-  "updatedAt": "2026-10-03",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/casablanca-madrid-2030-world-cup-final.png",
     "alt": "Ilustración editorial del Bernabéu de Madrid junto a un estadio marroquí inspirado en una tienda, no una fotografía del Hassan II terminado"
@@ -43,11 +43,11 @@
     },
     {
       "type": "paragraph",
-      "text": "A 3 de octubre de 2026, la pregunta sigue abierta. La FIFA no ha adjudicado la final a ninguno de los dos estadios ni países. Marruecos, España y Portugal son los anfitriones principales confirmados, mientras Argentina, Paraguay y Uruguay organizarán un partido conmemorativo del centenario cada uno. Elegir los países y designar la sede de la final son decisiones distintas. [FIFA, países anfitriones del Mundial de 2030](https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-2030-hosts-qualified-bidding-spain-argentina-morocco-uruguay-portugal-paraguay) [Reuters, vía Geo Super: declaración de Lekjaa y respuesta de FIFA, 10 de septiembre de 2026](https://www.geosuper.tv/amp/59495-moroccan-federation-chief-says-casablanca-will-host-2030-world-cup-final)"
+      "text": "El 27 de octubre, la FIFA incluyó a Casablanca y Madrid entre las 15 ciudades candidatas que tenía previsto visitar en noviembre y diciembre de 2026. Barcelona también figuraba en la lista. Las inspecciones abarcarían los estadios y las infraestructuras que les dan servicio. El comunicado no designó ninguna sede para la final. [FIFA, anuncio de visitas del 27 de octubre de 2026](https://inside.fifa.com/tournament-organisation/news/world-cup-2030-venue-selection-visits-morocco-portugal-spain)"
     },
     {
       "type": "paragraph",
-      "text": "La pugna reúne dos propuestas diferentes: una enorme instalación marroquí vinculada a un proyecto de desarrollo nacional y un estadio madrileño en funcionamiento, integrado en una capital mundial del fútbol. Ninguna se reduce a su aforo. La final necesita una ciudad, una red de transporte y una organización que funcionen conjuntamente bajo una presión extraordinaria."
+      "text": "Marruecos, Portugal y España acogerán la mayor parte del torneo. Argentina, Paraguay y Uruguay organizarán un partido del centenario cada uno. La final plantea una cuestión concreta de transporte. ¿Cómo llegarán los espectadores de un estadio lleno a las estaciones, los hoteles y los aeropuertos esa misma noche? [FIFA, países anfitriones del Mundial de 2030](https://www.fifa.com/en/tournaments/mens/worldcup/articles/world-cup-2030-hosts-qualified-bidding-spain-argentina-morocco-uruguay-portugal-paraguay)"
     },
     {
       "type": "heading",
@@ -290,12 +290,16 @@
     {
       "label": "FIFA: proceso de organización y evaluación de 2030",
       "url": "https://inside.fifa.com/tournament-organisation/world-cup-2030"
+    },
+    {
+      "label": "FIFA, anuncio de visitas del 27 de octubre de 2026",
+      "url": "https://inside.fifa.com/tournament-organisation/news/world-cup-2030-venue-selection-visits-morocco-portugal-spain"
     }
   ],
   "faq": [
     {
       "question": "¿Dónde se jugará la final del Mundial 2030?",
-      "answer": "A 3 de octubre de 2026, la FIFA no ha anunciado la sede. Hassan II y el Santiago Bernabéu son propuestas; el Camp Nou también figura como posible sede en la evaluación de candidatura."
+      "answer": "El programa de visitas del 27 de octubre no designó sede para la final. La evaluación de la candidatura contemplaba el estadio Hassan II, el Santiago Bernabéu y el Camp Nou."
     },
     {
       "question": "¿Ha ganado Marruecos el derecho a organizar la final?",

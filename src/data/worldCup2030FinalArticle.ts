@@ -18,22 +18,23 @@ export const worldCup2030Sources = {
  access:{name:"Spain's official tourism portal: Madrid airport connections",url:"https://www.spain.info/en/aeroplane/adolfo-suarez-madrid-barajas-airport/"},
  metro:{name:"CRTM: Bernabéu station redevelopment and 2027 target",url:"https://www.crtm.es/comunicacion/sala-de-prensa/noticias/noticias/06032026-la-comunidad-de-madrid-supera-el-40-de-las-obras-de-la-estacion-de-metro-santiago-bernabeu-y-reabrira-manana-al-trafico-el-paseo-de-la-castellana-en-superficie/?lang=es"},
  champion:{name:"FIFA: Spain's 2026 World Cup title",url:"https://inside.fifa.com/organisation/media-releases/spain-unprecedented-global-double-new-milestones-historic-world-cup-2026"},
- process:{name:"FIFA: 2030 hosting and evaluation process",url:"https://inside.fifa.com/tournament-organisation/world-cup-2030"}
+ process:{name:"FIFA: 2030 hosting and evaluation process",url:"https://inside.fifa.com/tournament-organisation/world-cup-2030"},
+ visits:{"name":"FIFA, venue visits announced October 27, 2026","url":"https://inside.fifa.com/tournament-organisation/news/world-cup-2030-venue-selection-visits-morocco-portugal-spain"}
 };
 const cite=(...keys:(keyof typeof worldCup2030Sources)[])=>" "+keys.map(k=>`[${worldCup2030Sources[k].name}](${worldCup2030Sources[k].url})`).join(" ");
 export const worldCup2030FinalArticle:Article={
  id:"183",slug:"casablanca-madrid-2030-world-cup-final",title:"Casablanca vs Madrid: The Battle to Host the 2030 World Cup Final",
  seoTitle:"2030 World Cup Final: Casablanca vs Madrid Explained",
- metaDescription:"Hassan II Stadium or the Bernabéu? Compare Morocco and Spain's cases for the 2030 World Cup final, the projects and FIFA's still-pending decision.",
- excerpt:"Morocco is building a 115,000-seat stadium. Madrid offers the renovated Bernabéu. Both want the final, but FIFA has awarded it to neither. Inside the projects, claims and practical questions.",
- headlineHighlights:{red:"Casablanca vs Madrid",gold:"2030 World Cup Final"},category:"Sport",schemaType:"NewsArticle",date:"2026-10-03",lastUpdated:"2026-10-03",author:"PRESDA Editorial",status:"published",readingTime:"11 min read",
+ metaDescription:"FIFA listed Casablanca, Madrid and Barcelona for venue visits. Compare stadium plans and transport options for the 2030 World Cup final.",
+ excerpt:"FIFA listed 15 candidate cities for inspection. Casablanca and Madrid illustrate two different approaches to moving a full stadium of spectators after the final.",
+ headlineHighlights:{red:"Casablanca vs Madrid",gold:"2030 World Cup Final"},category:"Sport",schemaType:"NewsArticle",date:"2026-10-03",lastUpdated:"2026-12-17",author:"PRESDA Editorial",status:"published",readingTime:"11 min read",
  coverImage:"/articles/casablanca-madrid-2030-world-cup-final.png",coverAlt:"Editorial illustration juxtaposing Madrid's Bernabéu and a tent-inspired Moroccan stadium, not a photograph of a completed Hassan II Stadium",homepageImagePosition:"50% 65%",
  tags:["2030 World Cup final","Morocco World Cup 2030","Spain World Cup 2030","Casablanca World Cup final","Madrid World Cup final","Hassan II Stadium","Grand Stade Hassan II","Santiago Bernabéu 2030","Morocco vs Spain 2030 World Cup","2030 World Cup final stadium"],
  relatedSlugs:["lionel-messi-last-dance-argentina-farewell","luis-de-la-fuente-ucam-honorary-doctorate","world-cup-2026-countdown","achraf-hakimi-king-of-africa"],
  content:[
  "When the 2030 World Cup reaches its final night, will football’s biggest match be played under the giant tent of Morocco’s new Hassan II Stadium near Casablanca, or inside Madrid’s Santiago Bernabéu?",
- "As of October 3, 2026, that question remains open. FIFA has not awarded the final to either stadium or country. Morocco, Spain and Portugal are confirmed as the main hosts, while Argentina, Paraguay and Uruguay will each stage a centenary celebration match. Choosing the countries and choosing the final venue are separate decisions."+cite("hosts","reuters"),
- "The contest brings together two distinct propositions: an immense new Moroccan arena designed around a national development project, and an operating Madrid stadium embedded in a global football capital. Neither proposition can be reduced to its seating total. The final needs a city, transport system and event operation capable of working together under exceptional pressure.",
+ "FIFA’s October 27 programme put Casablanca and Madrid on a list of 15 candidate host cities for visits in November and December 2026. Barcelona was on it too. Inspectors were to examine stadiums and the infrastructure serving them. The announcement named no venue for the final."+cite("visits"),
+ "Morocco, Portugal and Spain will host most of the tournament. Argentina, Paraguay and Uruguay will each stage a centenary match. Within the main host countries, the final poses a distinct transport problem. How will spectators leave a full stadium and reach trains, hotels and airports on the same night?"+cite("hosts"),
  "## WHAT FIFA HAS CONFIRMED, AND WHAT IT HAS NOT",
  "FIFA's Congress appointed the hosts on December 11, 2024. The centenary arrangement links the main tournament across the Mediterranean with the competition's South American origins. It does not constitute an allocation of the final. Portugal remains a main co-host even though the public argument examined here has centred on Morocco and Spain."+cite("hosts"),
  "In September, Reuters reported FIFA's response to the Moroccan federation president's claim: ‘a decision will be made by FIFA in due course.’ That is the governing body's position, rather than a promise to either side. A national federation's confidence cannot substitute for an official venue announcement."+cite("reuters"),
@@ -76,10 +77,25 @@ export const worldCup2030FinalArticle:Article={
  "The public statements have moved faster than the formal decision. Lekjaa has claimed the final for Benslimane; Louzán has pressed Spain's case. FIFA has awarded it to neither. Until the governing body announces its choice, the question at the heart of this shared World Cup remains genuinely open: where will the 2030 World Cup final actually be played?",
  "Sources checked October 3, 2026. Bid figures are labelled by their 2024 reporting date; project completion dates remain targets. The hero is an editorial illustration, not a documentary photograph of two completed stadiums."
  ],references:Object.values(worldCup2030Sources),faq:[
- {question:"Where will the 2030 World Cup final be played?",answer:"FIFA has not announced the final venue as of October 3, 2026. Hassan II Stadium and the Santiago Bernabéu are proposals, and Camp Nou also appears in the bid evaluation as a possible final venue."},
- {question:"Has Morocco won the right to host the final?",answer:"No final allocation has been announced. Fouzi Lekjaa's September statement was an official's claim. FIFA said the decision would be made in due course."},
- {question:"How big will Hassan II Stadium be?",answer:"The planned capacity is 115,000 seats. The stadium is under construction in Benslimane province near Casablanca, with Populous citing a 2028 completion target in July 2026."},
- {question:"Why do Bernabéu capacity figures differ?",answer:"Madrid's tourism page lists 80,242 seats, while FIFA's 2024 bid table records 78,297 gross seats for the submitted configuration. Neither should be presented as the confirmed ticket inventory for a 2030 final."},
- {question:"Which countries will host the 2030 World Cup?",answer:"Morocco, Portugal and Spain will host the main tournament. Argentina, Paraguay and Uruguay will each host one centenary celebration match."}
+   {
+     "question": "Where will the 2030 World Cup final be played?",
+     "answer": "The October 27 inspection programme did not designate a final venue. The bid evaluation considered Hassan II Stadium, the Santiago Bernabéu and Camp Nou as possibilities."
+   },
+   {
+     "question": "Has Morocco won the right to host the final?",
+     "answer": "No final allocation has been announced. Fouzi Lekjaa's September statement was an official's claim. FIFA said the decision would be made in due course."
+   },
+   {
+     "question": "How big will Hassan II Stadium be?",
+     "answer": "The planned capacity is 115,000 seats. The stadium is under construction in Benslimane province near Casablanca, with Populous citing a 2028 completion target in July 2026."
+   },
+   {
+     "question": "Why do Bernabéu capacity figures differ?",
+     "answer": "Madrid's tourism page lists 80,242 seats, while FIFA's 2024 bid table records 78,297 gross seats for the submitted configuration. Neither should be presented as the confirmed ticket inventory for a 2030 final."
+   },
+   {
+     "question": "Which countries will host the 2030 World Cup?",
+     "answer": "Morocco, Portugal and Spain will host the main tournament. Argentina, Paraguay and Uruguay will each host one centenary celebration match."
+   }
  ]
 };

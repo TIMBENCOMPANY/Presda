@@ -27309,7 +27309,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-19",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -27346,7 +27346,7 @@ export const newsNov15Articles: Article[] = [
       "Formula 1’s corporate release recalls earlier on-track activities, including LEGO vehicle appearances at Miami and Silverstone. Those events belong to the promotional history of the partnership. The consumer Speed Champions sets and the large drivable builds are different products with very different purposes. [Formula 1: November 19 full-grid collection and event announcement](https://corp.formula1.com/formula-1-and-the-lego-group-take-partnership-to-the-next-level-as-first-ever-full-grid-f1-driver-lego-minifigures-revealed/)",
       "### The Las Vegas activity is a separate event",
       "The partners also announced a LEGO Race ahead of the Las Vegas Grand Prix on Saturday, November 21. Formula 1 says the mini cars first shown at the 2026 British Grand Prix use more than 28,000 bricks each and can reach up to 25 km/h. Those specifications describe the event vehicles, not the boxed Speed Champions cars. [Formula 1: November 19 full-grid collection and event announcement](https://corp.formula1.com/formula-1-and-the-lego-group-take-partnership-to-the-next-level-as-first-ever-full-grid-f1-driver-lego-minifigures-revealed/)",
-      "The driver lineup for that promotional activity was still to be revealed in the material checked. It would be inaccurate to infer that all 22 championship drivers will race those vehicles, simply because all 22 appear in the minifigure range. The two announcements share branding but require separate factual descriptions.",
+      "On November 21, eleven guests drove the miniature cars in Las Vegas, one for each team. DJ FISHER won for Red Bull Racing. The field included singer LISA, actor Hannah Waddingham and chef Gordon Ramsay. The toy collection depicts the 22 championship drivers. [LEGO, November 21 race result and participants](https://www.lego.com/en-ca/aboutus/news/2026/november/lego-f1-las-vegas-grand-prix-lego-race)",
       "## What collectors should check",
       "A useful first step is to decide whether the appeal lies in building, displaying a car or collecting a particular driver. The full-grid announcement makes all those approaches possible, but buying every set is not necessary to enjoy the range. The companies have announced a product collection, not a requirement to complete it.",
       "Exact contents matter. The official consumer guide says the figures are included with the team car sets; it does not describe a separate randomised minifigure series. Readers should not assume blind-bag distribution, guaranteed rarity or future resale values unless an official listing establishes the relevant details. [LEGO: team-set contents, 22 drivers and retail timing](https://www.lego.com/en-us/categories/f1/article/minifigures)",
@@ -27356,7 +27356,7 @@ export const newsNov15Articles: Article[] = [
       "For the competition’s wider ambitions, PRESDA’s report on [Formula 1’s Rwanda expansion story](/articles/formula-1-returns-africa-rwanda-deal/) provides another perspective on how the championship seeks audiences beyond its established settings. The toy partnership operates on a different scale, but likewise places the sport in new spaces and everyday conversations.",
       "Readers interested in participation beyond watching can also explore [how video games became a global industry](/articles/video-games-arcades-global-empire/). Building and gaming are different activities, yet both show how a sporting identity can become something fans actively arrange, interpret and share rather than only observe.",
       "## The confirmed news, and what remains ahead",
-      "The reveal establishes a full 2026-grid collection: 11 teams and 22 driver minifigures, sold through team car sets. Pre-orders are opening in selected regions, while March 1, 2027 remains the announced product release date. The Las Vegas promotional race has its own schedule and should not be confused with retail availability.",
+      "The eleven team sets are scheduled for March 1, 2027. The year on the release calendar can be misleading for collectors. The cars and the driver pairings represent the 2026 grid. [LEGO Group: November 18 official collection announcement](https://www.lego.com/en-mx/aboutus/news/2026/november/lego-f1-las-vegas-grand-prix-2027-portfolio-reveal)",
       "For fans, the novelty is concrete: the grid’s human cast joins the cars in brick form. Whether someone builds a single favourite team or assembles a larger display, the important distinction is between what has been unveiled now and what will arrive next year. That clarity makes the reveal more useful than a headline suggesting every figure is already in stores."
     ],
     "references": [
@@ -27371,6 +27371,10 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "LEGO: team-set contents, 22 drivers and retail timing",
         "url": "https://www.lego.com/en-us/categories/f1/article/minifigures"
+      },
+      {
+        "name": "LEGO, November 21 race result and participants",
+        "url": "https://www.lego.com/en-ca/aboutus/news/2026/november/lego-f1-las-vegas-grand-prix-lego-race"
       }
     ],
     "relatedSlugs": [
@@ -27396,7 +27400,7 @@ export const newsNov15Articles: Article[] = [
       },
       {
         "question": "Is the Las Vegas LEGO Race the product launch?",
-        "answer": "No. The announced November 21 promotional race uses drivable LEGO vehicles. It is separate from the boxed sets’ March retail release."
+        "answer": "No. Guests drove the minicars on November 21, 2026. The boxed sets are due on March 1, 2027."
       }
     ],
     "readingTime": "8 min read"
