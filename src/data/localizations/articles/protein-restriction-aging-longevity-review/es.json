@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-15",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/protein-restriction-aging-nutrition-research.jpg",
     "alt": "Ilustración de legumbres, cereales, salmón y huevos junto a un reloj de arena y material científico",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Un estudio puede seguir a ratones hasta el final de su vida, mientras que un ensayo breve en personas mide cómo reacciona una hormona a una dieta. La revisión de Cell Metabolism reúne ambos enfoques y cita 361 referencias. Algunos animales vivieron más con menos proteínas. Los ensayos revisados no demuestran que ocurra lo mismo en personas. [Fuente: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+      "text": "Un estudio con ratones puede seguir a los animales durante toda su vida. Un ensayo breve en personas puede medir cómo responde una hormona a un cambio de dieta. En Cell Press Blue, Bailey A. Knopf y Dudley W. Lamming revisan estudios en los que limitar las proteínas o ciertos aminoácidos prolongó la vida de algunos animales. Queda por determinar si ocurre lo mismo en las personas. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los experimentos modifican la cantidad total de proteínas, su proporción frente a los carbohidratos o la cantidad de un aminoácido concreto. Son intervenciones distintas. Restringir la metionina o la isoleucina puede ayudar a detectar qué componente provoca una respuesta. Los resultados dependen de la especie, la dieta y las condiciones del experimento. [Fuente: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+      "text": "Los experimentos modifican la cantidad total de proteínas, su proporción frente a los carbohidratos o la cantidad de un aminoácido concreto. Son intervenciones distintas. Restringir la metionina o la isoleucina puede ayudar a detectar qué componente provoca una respuesta. Los resultados dependen de la especie, la dieta y las condiciones del experimento. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "FGF21 es una hormona que interviene en la respuesta a los nutrientes disponibles. En estudios con ratones, los animales que carecían de ella no obtuvieron el beneficio de longevidad observado con la restricción proteica. La revisión también analiza cómo detectan las células los aminoácidos mediante vías como mTORC1 y GCN2. Estos experimentos sirven para probar mecanismos en animales. [Fuente: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+      "text": "FGF21 es una hormona que interviene en la respuesta a los nutrientes disponibles. En estudios con ratones, los animales que carecían de ella no obtuvieron el beneficio de longevidad observado con la restricción proteica. La revisión también analiza cómo detectan las células los aminoácidos mediante vías como mTORC1 y GCN2. Estos experimentos sirven para probar mecanismos en animales. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un estudio de Nature Metabolism en hombres delgados observó un aumento de FGF21 y un cambio en la energía necesaria para mantener el peso. Una respuesta metabólica a corto plazo no permite saber si los participantes conservarán la salud durante más tiempo, enfermarán menos o vivirán más. Esos resultados exigirían un seguimiento más largo. [Fuente: doi.org](https://doi.org/10.1038/s42255-025-01236-7)"
+      "text": "Un estudio de Nature Metabolism en hombres delgados observó un aumento de FGF21 y un cambio en la energía necesaria para mantener el peso. Una respuesta metabólica a corto plazo no permite saber si los participantes conservarán la salud durante más tiempo, enfermarán menos o vivirán más. Esos resultados exigirían un seguimiento más largo. [Ensayo en humanos publicado en Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las proteínas también ayudan a conservar los músculos y la capacidad física. La edad, la actividad, el estado de salud y los alimentos que sustituyan a las proteínas pueden alterar el balance. Otros ensayos podrían medir la función física y la salud a largo plazo junto con los biomarcadores. La revisión plantea una pregunta científica sin fijar una cantidad universal. [Fuente: www.eufic.org](https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging)"
+      "text": "Las proteínas también ayudan a conservar los músculos y la capacidad física. La edad, la actividad, el estado de salud y los alimentos que sustituyan a las proteínas pueden alterar el balance. Otros ensayos podrían medir la función física y la salud a largo plazo junto con los biomarcadores. La revisión plantea una pregunta científica sin fijar una cantidad universal. [Consejo Europeo de Información sobre la Alimentación](https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging)"
     },
     {
       "type": "paragraph",
@@ -79,7 +79,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Reducir las proteínas en una dieta de laboratorio plantea otra pregunta: ¿con qué se sustituyen? Pueden cambiar a la vez la energía total y las proporciones de carbohidratos y grasas. Los investigadores distinguen reducir toda la proteína de restringir un aminoácido concreto. Son intervenciones que pueden poner a prueba mecanismos distintos, por lo que la revisión las examina por separado. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+      "text": "Reducir las proteínas en una dieta de laboratorio plantea otra pregunta: ¿con qué se sustituyen? Pueden cambiar a la vez la energía total y las proporciones de carbohidratos y grasas. Los investigadores distinguen reducir toda la proteína de restringir un aminoácido concreto. Son intervenciones que pueden poner a prueba mecanismos distintos, por lo que la revisión las examina por separado. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
     },
     {
       "type": "heading",
@@ -87,7 +87,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una intervención puede modificar una hormona o un indicador metabólico durante el estudio. Eso muestra cómo responde el organismo en esas condiciones. Demostrar un beneficio para el envejecimiento humano exigiría medir un cambio duradero en la salud o la supervivencia, con seguimiento suficiente y una comparación que permita aislar el efecto. Los resultados en animales y las respuestas medidas en personas representan niveles distintos de evidencia. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+      "text": "Una intervención puede modificar una hormona o un indicador metabólico durante el estudio. Eso muestra cómo responde el organismo en esas condiciones. Demostrar un beneficio para el envejecimiento humano exigiría medir un cambio duradero en la salud o la supervivencia, con seguimiento suficiente y una comparación que permita aislar el efecto. Los resultados en animales y las respuestas medidas en personas representan niveles distintos de evidencia. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
     },
     {
       "type": "heading",
@@ -95,7 +95,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un marcador sanguíneo puede indicar que el organismo respondió a una dieta. Para demostrar un envejecimiento más lento, un ensayo tendría que seguir resultados como la capacidad física o las enfermedades asociadas con la edad durante el tiempo suficiente para distinguir un efecto duradero de una respuesta breve. Incluso un cambio reproducible en un marcador no revela si esa dieta ayuda a las personas mayores a conservar la fuerza. [Fuente · Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/) [Fuente · Nature Metabolism human trial](https://doi.org/10.1038/s42255-025-01236-7)"
+      "text": "Un marcador sanguíneo puede indicar que el organismo respondió a una dieta. Para demostrar un envejecimiento más lento, un ensayo tendría que seguir resultados como la capacidad física o las enfermedades asociadas con la edad durante el tiempo suficiente para distinguir un efecto duradero de una respuesta breve. Incluso un cambio reproducible en un marcador no revela si esa dieta ayuda a las personas mayores a conservar la fuerza. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/) [Ensayo en humanos publicado en Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
     },
     {
       "type": "subheading",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Si baja la proporción de calorías procedente de las proteínas, cambia otro componente. Los investigadores deben averiguar cuál, si el aporte energético total fue semejante y si las demás características de las dietas eran comparables. También cuentan los aminoácidos. Modificar uno solo responde a una pregunta más acotada que sustituir un alimento completo, que puede alterar además la ingesta de fibra o grasa. [Fuente · Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+      "text": "Si baja la proporción de calorías procedente de las proteínas, cambia otro componente. Los investigadores deben averiguar cuál, si el aporte energético total fue semejante y si las demás características de las dietas eran comparables. También cuentan los aminoácidos. Modificar uno solo responde a una pregunta más acotada que sustituir un alimento completo, que puede alterar además la ingesta de fibra o grasa. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
     },
     {
       "type": "table",
@@ -135,22 +135,22 @@
   ],
   "sources": [
     {
-      "label": "Fuente: pmc.ncbi.nlm.nih.gov",
+      "label": "Revisión de Knopf y Lamming en Cell Press Blue",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/"
     },
     {
-      "label": "Fuente: doi.org",
+      "label": "Ensayo en humanos publicado en Nature Metabolism",
       "url": "https://doi.org/10.1038/s42255-025-01236-7"
     },
     {
-      "label": "Fuente: www.eufic.org",
+      "label": "Consejo Europeo de Información sobre la Alimentación",
       "url": "https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging"
     }
   ],
   "faq": [
     {
-      "question": "¿La revisión probó 361 dietas en personas?",
-      "answer": "Cita 361 referencias que incluyen estudios en animales, de laboratorio y en humanos."
+      "question": "¿Qué cambió en el ensayo en personas?",
+      "answer": "En los hombres delgados estudiados aumentaron el nivel de FGF21 en sangre y la energía necesaria para mantener el peso al reducir las proteínas. El ensayo midió cambios metabólicos a corto plazo."
     },
     {
       "question": "¿Se demostró una vida más larga en humanos?",

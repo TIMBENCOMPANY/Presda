@@ -3,14 +3,14 @@ export const featuresNov15Articles: Article[] = [
   {
     "id": "464",
     "slug": "protein-restriction-aging-longevity-review",
-    "title": "Can eating less protein slow aging? What a review with 361 references found",
+    "title": "Can eating less protein slow aging? What human studies can tell us",
     "seoTitle": "Protein restriction and aging: animal and human evidence",
     "metaDescription": "Some animals lived longer on lower-protein diets. Human research mainly measured short-term metabolic changes. Here is what the review can establish.",
     "excerpt": "Some animals lived longer on lower-protein diets. Human research mainly measured short-term metabolic changes. Here is what the review can establish.",
     "category": "Science",
     "schemaType": "NewsArticle",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -25,30 +25,30 @@ export const featuresNov15Articles: Article[] = [
       "Science"
     ],
     "content": [
-      "A mouse lifespan study can follow a group of animals to the end of their lives while a short human trial can record how a hormone responds to a new diet. Both belong in a review of protein restriction, but they answer different questions. The Cell Metabolism review draws on 361 references and finds that lower protein intake extended life in some animal models. No trial in the review establishes that reducing protein extends human lifespan. [Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
+      "A mouse study can follow animals throughout their lives. A short human trial can show how a change in diet affects a hormone. In their review in Cell Press Blue, Bailey A. Knopf and Dudley W. Lamming examine evidence that restricting protein or specific amino acids extended life in some animal models. How long people live on these diets remains an open question. [Knopf and Lamming, Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
       "## What the animal studies show",
-      "Experiments can change total protein, the ratio of protein to carbohydrates, or the amount of a particular amino acid. Those are separate interventions. Studies of methionine or isoleucine restriction, for example, can reveal which parts of a diet drive a response. Outcomes depend on the species, diet and experimental conditions. [Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
+      "Experiments can change total protein, the ratio of protein to carbohydrates, or the amount of a particular amino acid. Those are separate interventions. Studies of methionine or isoleucine restriction, for example, can reveal which parts of a diet drive a response. Outcomes depend on the species, diet and experimental conditions. [Knopf and Lamming, Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
       "### Why researchers track FGF21",
-      "FGF21 is a hormone involved in the response to nutrient availability. In one line of mouse research, animals lacking that hormone did not get the lifespan benefit seen under protein restriction. The review also discusses how cells sense amino acids through pathways that include mTORC1 and GCN2. These experiments help test causal mechanisms in animals. [Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
+      "FGF21 is a hormone involved in the response to nutrient availability. In one line of mouse research, animals lacking that hormone did not get the lifespan benefit seen under protein restriction. The review also discusses how cells sense amino acids through pathways that include mTORC1 and GCN2. These experiments help test causal mechanisms in animals. [Knopf and Lamming, Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
       "## What researchers measured in people",
       "A Nature Metabolism study in lean men found higher circulating FGF21 and a change in the energy needed to maintain body weight during protein restriction. A metabolic response over a short period cannot establish whether participants will stay healthy for longer, develop fewer diseases or live longer. Human trials designed around those outcomes would need much longer follow-up. [Nature Metabolism human trial](https://doi.org/10.1038/s42255-025-01236-7)",
       "## Why this does not set a protein target",
       "Protein also helps maintain muscle and physical function. Age, activity, health and what replaces the protein in a diet can change the trade-offs. A useful next test would track physical function and longer-term health alongside biomarkers. For now, the review frames a research question and offers no universal intake target for aging. [European Food Information Council](https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging)",
       "[Related coverage](/articles/anti-aging-can-we-slow-down-human-aging/).",
       "## Why the comparison diet matters",
-      "Reducing protein in a laboratory diet raises a second question: what replaces it? A diet can change in several ways at once, including its total energy and the balance of carbohydrate and fat. Researchers also distinguish diets with less total protein from diets that restrict a particular amino acid. Those interventions can test different mechanisms, so a result from one cannot automatically be assigned to the other. The review discusses them separately. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
+      "Reducing protein in a laboratory diet raises a second question: what replaces it? A diet can change in several ways at once, including its total energy and the balance of carbohydrate and fat. Researchers also distinguish diets with less total protein from diets that restrict a particular amino acid. Those interventions can test different mechanisms, so a result from one cannot automatically be assigned to the other. The review discusses them separately. [Knopf and Lamming, Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
       "## From a biological mechanism to a human outcome",
-      "An intervention may change a hormone or a metabolic measurement during a study. That can show how the body responds under those conditions. To establish a benefit for aging in people, researchers would need outcomes that measure a lasting change in health or survival, with enough follow-up and a comparison capable of separating the intervention from other causes. The animal findings and measured human responses therefore belong at different levels of evidence. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
+      "An intervention may change a hormone or a metabolic measurement during a study. That can show how the body responds under those conditions. To establish a benefit for aging in people, researchers would need outcomes that measure a lasting change in health or survival, with enough follow-up and a comparison capable of separating the intervention from other causes. The animal findings and measured human responses therefore belong at different levels of evidence. [Knopf and Lamming, Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
       "## What would show slower aging in people?",
-      "A blood marker can indicate that the body responded to a diet. To establish slower aging, a trial would need to show that meaningful outcomes, such as physical function or age-related disease, changed over enough time to distinguish an enduring effect from a short-term response. Even a reproducible result for one marker does not tell researchers whether the same diet helps older adults maintain strength. [Source · Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/) [Source · Nature Metabolism human trial](https://doi.org/10.1038/s42255-025-01236-7)",
+      "A blood marker can indicate that the body responded to a diet. To establish slower aging, a trial would need to show that meaningful outcomes, such as physical function or age-related disease, changed over enough time to distinguish an enduring effect from a short-term response. Even a reproducible result for one marker does not tell researchers whether the same diet helps older adults maintain strength. [Knopf and Lamming, Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/) [Source · Nature Metabolism human trial](https://doi.org/10.1038/s42255-025-01236-7)",
       "### What replaces the protein matters",
-      "A diet with a lower share of calories from protein necessarily changes something else. Researchers must ask what replaced it, whether participants ate the same total calories and whether the diets matched in other respects. Comparing diets also requires attention to individual amino acids. An experiment that changes one amino acid tests a narrower question than replacing a whole food, which can also change fibre or fat intake. [Source · Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
+      "A diet with a lower share of calories from protein necessarily changes something else. Researchers must ask what replaced it, whether participants ate the same total calories and whether the diets matched in other respects. Comparing diets also requires attention to individual amino acids. An experiment that changes one amino acid tests a narrower question than replacing a whole food, which can also change fibre or fat intake. [Knopf and Lamming, Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)",
       "[[UPGRADE_464]]",
       "For another example of how a scientific number depends on what researchers measured, see [PRESDA’s guide to comparisons of human DNA](/articles/how-much-dna-humans-share-other-species/)."
     ],
     "references": [
       {
-        "name": "Cell Metabolism review",
+        "name": "Knopf and Lamming, Cell Press Blue",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/"
       },
       {
@@ -65,8 +65,8 @@ export const featuresNov15Articles: Article[] = [
     ],
     "faq": [
       {
-        "question": "Did the review test 361 diets in people?",
-        "answer": "No. It cites 361 references across animal, laboratory and human research."
+        "question": "What changed in the human trial?",
+        "answer": "In lean men, circulating FGF21 rose and maintaining body weight required more energy during protein restriction. The trial measured metabolism over a short period."
       },
       {
         "question": "Did the review prove longer life in people?",

@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Un dispositivo experimental llamado NEUSLeeP se asoció a una primera fase de sueño REM más temprana en un estudio pequeño publicado en junio de 2026 en Nature Communications. En los 26 registros válidos, el tiempo medio hasta la primera fase REM pasó de 177 a 134,7 minutos. El equipo resumió la diferencia en unos 43 minutos. La medida corresponde a una fase posterior al inicio del sueño y no significa que los voluntarios se durmieran antes. [Fuente · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+      "text": "Un estudio publicado en junio de 2026 en Nature Communications comparó dos noches de sueño de 26 participantes con datos válidos. La primera noche se simuló la estimulación. La segunda, el parche NEUSLeeP emitió ultrasonidos focalizados. La primera fase de sueño con movimientos oculares rápidos (REM) comenzó en promedio unos 43 minutos antes la segunda noche. Este dato no indica cuánto tardaron en dormirse. [Estudio publicado en Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El estudio incluyó a 28 personas, 16 en el grupo sano y 12 con síntomas de insomnio. Dos registros tenían demasiado ruido y se descartaron. Todos pasaron por una noche de estimulación simulada y otra con ultrasonidos activos, en ese orden. Un especialista clasificó las fases. La proporción en REM subió del 16,3 % al 20,9 %, es decir, 4,6 puntos porcentuales. No se detectaron cambios significativos en la eficiencia general ni en los despertares. [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+      "text": "El estudio incluyó a 28 personas, 16 en el grupo sano y 12 con síntomas de insomnio. Dos registros tenían demasiado ruido y se descartaron. Todos pasaron por una noche de estimulación simulada y otra con ultrasonidos activos, en ese orden. Un especialista clasificó las fases. La proporción en REM subió del 16,3 % al 20,9 %, es decir, 4,6 puntos porcentuales. No se detectaron cambios significativos en la eficiencia general ni en los despertares. [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
     },
     {
       "type": "table",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los sueños vívidos resultan frecuentes en REM, pero el estudio clasificó señales fisiológicas y no analizó el contenido de los sueños. Las mediciones de actividad cerebral y movimientos oculares permiten reconocer la fase. Su llegada, el momento de dormirse y la duración total del sueño son medidas diferentes. El artículo de PRESDA sobre [la parálisis del sueño](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) explica otro vínculo entre esa fisiología y la consciencia. [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)"
+      "text": "Los sueños vívidos resultan frecuentes en REM, pero el estudio clasificó señales fisiológicas y no analizó el contenido de los sueños. Las mediciones de actividad cerebral y movimientos oculares permiten reconocer la fase. Su llegada, el momento de dormirse y la duración total del sueño son medidas diferentes. El artículo de PRESDA sobre [la parálisis del sueño](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) explica otro vínculo entre esa fisiología y la consciencia. [NHLBI, fases del sueño](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)"
     },
     {
       "type": "heading",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El dispositivo flexible combina electrodos para registrar actividad eléctrica con un componente que envía ultrasonidos focalizados a través del cráneo. Los investigadores se dirigieron al núcleo subtalámico, una estructura profunda que forma parte de las redes estudiadas. El formato permite examinar si el contacto permanece estable durante el registro nocturno. El estudio no demuestra que un aparato doméstico pueda localizar el objetivo o reproducir el efecto de forma segura. [Fuente · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+      "text": "El dispositivo flexible combina electrodos para registrar actividad eléctrica con un componente que envía ultrasonidos focalizados a través del cráneo. Los investigadores se dirigieron al núcleo subtalámico, una estructura profunda que forma parte de las redes estudiadas. El formato permite examinar si el contacto permanece estable durante el registro nocturno. El estudio no demuestra que un aparato doméstico pueda localizar el objetivo o reproducir el efecto de forma segura. [Estudio publicado en Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
     },
     {
       "type": "subheading",
@@ -89,7 +89,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Todos empezaron con la simulación, pues el equipo no sabía si la estimulación dejaría un efecto residual que alterara una noche de control posterior. El orden fijo dificulta distinguir el efecto del aparato del de dormir por segunda vez en un laboratorio. La reducción del tiempo hasta REM fue estadísticamente significativa en el grupo sano y en conjunto. El grupo con insomnio por sí solo no demostró el mismo beneficio. [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+      "text": "Todos empezaron con la simulación, pues el equipo no sabía si la estimulación dejaría un efecto residual que alterara una noche de control posterior. El orden fijo dificulta distinguir el efecto del aparato del de dormir por segunda vez en un laboratorio. La reducción del tiempo hasta REM fue estadísticamente significativa en el grupo sano y en conjunto. El grupo con insomnio por sí solo no demostró el mismo beneficio. [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
     },
     {
       "type": "heading",
@@ -97,7 +97,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Hacen falta estudios más amplios que midan si el resultado se reproduce en otras personas y persiste más de una noche. También conviene medir el funcionamiento durante el día, la calidad percibida y las dificultades para conciliar o mantener el sueño. Quedan por estudiar la seguridad y la tolerancia. Este experimento permite examinar una fase del sueño en condiciones controladas y no establece una terapia para el insomnio. [Fuente · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+      "text": "Hacen falta estudios más amplios que midan si el resultado se reproduce en otras personas y persiste más de una noche. También conviene medir el funcionamiento durante el día, la calidad percibida y las dificultades para conciliar o mantener el sueño. Quedan por estudiar la seguridad y la tolerancia. Este experimento permite examinar una fase del sueño en condiciones controladas y no establece una terapia para el insomnio. [Estudio publicado en Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
     },
     {
       "type": "subheading",
@@ -105,20 +105,20 @@
     },
     {
       "type": "paragraph",
-      "text": "La media agrupa a personas que llegan a REM en momentos diferentes. El artículo señala una dispersión amplia en ambas condiciones. El cambio puede ser mucho menor o mayor que la media en cada participante. El aumento de 4,6 puntos describe cómo se distribuyó el tiempo de sueño, pero no indica por sí mismo si alguien se sintió más descansado. Los registros individuales y el seguimiento ayudarían a interpretar el efecto práctico. [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+      "text": "La tabla 1 recoge medias redondeadas de 177 y 134 minutos para las dos noches. En los 11 participantes con síntomas de insomnio fueron de 176 y 146 minutos. En ese subgrupo la diferencia no alcanzó significación estadística (p = 0,209). La media global incluye a 15 participantes sanos y no permite predecir el beneficio para una persona con insomnio. [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
     }
   ],
   "sources": [
     {
-      "label": "Referencia en inglés · Nature Communications study",
+      "label": "Estudio publicado en Nature Communications",
       "url": "https://www.nature.com/articles/s41467-026-73787-6"
     },
     {
-      "label": "Referencia en inglés · Study methods and figures",
+      "label": "Métodos y tablas de resultados",
       "url": "https://www.nature.com/articles/s41467-026-73787-6_reference.pdf"
     },
     {
-      "label": "Fuente · www.nhlbi.nih.gov",
+      "label": "NHLBI, fases del sueño",
       "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"
     }
   ],

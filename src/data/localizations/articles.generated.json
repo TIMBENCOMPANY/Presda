@@ -490691,7 +490691,7 @@
       "reviewedAt": "2026-11-15",
       "terminologyChecked": true
     },
-    "title": "هل يبطئ تناول بروتين أقل الشيخوخة؟ قراءة في مراجعة تستند إلى 361 مرجعاً",
+    "title": "هل يبطئ تناول بروتين أقل الشيخوخة؟ ما تقوله الدراسات البشرية",
     "seoTitle": "خفض البروتين والشيخوخة: الأدلة الحيوانية والبشرية",
     "description": "عاشت بعض الحيوانات مدة أطول مع خفض البروتين. أما الدراسات البشرية فقاست أساساً تغيرات أيضية قصيرة الأمد.",
     "excerpt": "عاشت بعض الحيوانات مدة أطول مع خفض البروتين. أما الدراسات البشرية فقاست أساساً تغيرات أيضية قصيرة الأمد.",
@@ -490707,7 +490707,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-15",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/protein-restriction-aging-nutrition-research.jpg",
       "alt": "رسم توضيحي لبقول وحبوب وسلمون وبيض بجانب ساعة رملية وأدوات بحثية",
@@ -490717,7 +490717,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "قد تتابع دراسةٌ فئراناً حتى نهاية حياتها، فيما تقيس تجربة بشرية قصيرة استجابة هرمون لتغيير الغذاء. وتجمع مراجعة في «سيل ميتابوليزم» بين النوعين وتستند إلى 361 مرجعاً. وأطال خفض البروتين عمر بعض الحيوانات في المختبر، ولم تثبت التجارب التي تناولتها المراجعة أثراً مماثلاً على عمر البشر. [المصدر: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "يمكن تتبّع الفئران طوال حياتها، بينما تستطيع تجربة بشرية قصيرة قياس استجابة هرمون لتغيّر الغذاء. وفي مراجعة نشرتها دورية Cell Press Blue، استعرض بيلي نوبف ودادلي لامينغ تجارب أطال فيها تقليل البروتين أو بعض الأحماض الأمينية عمر حيوانات المختبر في بعض الحالات. وما زال أثر ذلك في عمر الإنسان غير محسوم. [مراجعة نوبف ولامينغ في Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -490725,7 +490725,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تُغيّر التجارب كمية البروتين الكلية أو نسبته إلى الكربوهيدرات أو مقدار حمض أميني بعينه. وهذه تدخلات مختلفة. وقد يكشف خفض الميثيونين أو الآيزوليوسين مثلاً عن مكوّن الغذاء المسؤول عن الاستجابة. وتتأثر النتائج بالنوع الحيواني والنظام الغذائي وظروف التجربة. [المصدر: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "تُغيّر التجارب كمية البروتين الكلية أو نسبته إلى الكربوهيدرات أو مقدار حمض أميني بعينه. وهذه تدخلات مختلفة. وقد يكشف خفض الميثيونين أو الآيزوليوسين مثلاً عن مكوّن الغذاء المسؤول عن الاستجابة. وتتأثر النتائج بالنوع الحيواني والنظام الغذائي وظروف التجربة. [مراجعة نوبف ولامينغ في Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "subheading",
@@ -490733,7 +490733,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يشارك هرمون FGF21 في الاستجابة لتوافر المغذيات. وفي تجارب على الفئران، لم تستفد الحيوانات التي تفتقر إليه من الزيادة في العمر التي لوحظت مع خفض البروتين. وتناقش المراجعة أيضاً مسارات تستشعر عبرها الخلايا الأحماض الأمينية، منها mTORC1 وGCN2. وتساعد هذه التجارب على اختبار الآليات لدى الحيوانات. [المصدر: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "يشارك هرمون FGF21 في الاستجابة لتوافر المغذيات. وفي تجارب على الفئران، لم تستفد الحيوانات التي تفتقر إليه من الزيادة في العمر التي لوحظت مع خفض البروتين. وتناقش المراجعة أيضاً مسارات تستشعر عبرها الخلايا الأحماض الأمينية، منها mTORC1 وGCN2. وتساعد هذه التجارب على اختبار الآليات لدى الحيوانات. [مراجعة نوبف ولامينغ في Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -490741,7 +490741,7 @@
       },
       {
         "type": "paragraph",
-        "text": "وجدت دراسة في «نيتشر ميتابوليزم» لدى رجال نحيفين ارتفاعاً في FGF21 وتغيراً في الطاقة اللازمة للحفاظ على الوزن أثناء خفض البروتين. ولا تبيّن الاستجابة الأيضية القصيرة ما إذا كان المشاركون سيعيشون مدة أطول أو سيصابون بأمراض أقل. ويتطلب اختبار هذه النتائج متابعة أطول بكثير. [المصدر: doi.org](https://doi.org/10.1038/s42255-025-01236-7)"
+        "text": "وجدت دراسة في «نيتشر ميتابوليزم» لدى رجال نحيفين ارتفاعاً في FGF21 وتغيراً في الطاقة اللازمة للحفاظ على الوزن أثناء خفض البروتين. ولا تبيّن الاستجابة الأيضية القصيرة ما إذا كان المشاركون سيعيشون مدة أطول أو سيصابون بأمراض أقل. ويتطلب اختبار هذه النتائج متابعة أطول بكثير. [تجربة بشرية منشورة في Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
       },
       {
         "type": "heading",
@@ -490749,7 +490749,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يسهم البروتين أيضاً في الحفاظ على العضلات والقدرة البدنية. وتتغير الموازنة بحسب العمر والنشاط والحالة الصحية وما يحل محل البروتين في الغذاء. وقد تقيس أبحاث لاحقة القدرة البدنية والصحة على الأمد الطويل إلى جانب المؤشرات الحيوية. وتطرح المراجعة سؤالاً بحثياً من دون تحديد كمية تناسب الجميع. [المصدر: www.eufic.org](https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging)"
+        "text": "يسهم البروتين أيضاً في الحفاظ على العضلات والقدرة البدنية. وتتغير الموازنة بحسب العمر والنشاط والحالة الصحية وما يحل محل البروتين في الغذاء. وقد تقيس أبحاث لاحقة القدرة البدنية والصحة على الأمد الطويل إلى جانب المؤشرات الحيوية. وتطرح المراجعة سؤالاً بحثياً من دون تحديد كمية تناسب الجميع. [المجلس الأوروبي للمعلومات الغذائية](https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging)"
       },
       {
         "type": "paragraph",
@@ -490761,7 +490761,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يفتح خفض البروتين في تجربة غذائية سؤالاً آخر: ما الذي يحل محله؟ قد تتغير عدة أمور معاً، منها مجموع الطاقة ونسب الكربوهيدرات والدهون. ويميّز الباحثون بين خفض جميع البروتينات وتقييد حمض أميني محدد. وقد يختبر كل تدخل آلية مختلفة؛ لذلك تناقش المراجعة النوعين على حدة. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "يفتح خفض البروتين في تجربة غذائية سؤالاً آخر: ما الذي يحل محله؟ قد تتغير عدة أمور معاً، منها مجموع الطاقة ونسب الكربوهيدرات والدهون. ويميّز الباحثون بين خفض جميع البروتينات وتقييد حمض أميني محدد. وقد يختبر كل تدخل آلية مختلفة؛ لذلك تناقش المراجعة النوعين على حدة. [مراجعة نوبف ولامينغ في Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -490769,7 +490769,7 @@
       },
       {
         "type": "paragraph",
-        "text": "قد يغير تدخل غذائي مستوى هرمون أو مؤشراً للاستقلاب خلال الدراسة. ويبين ذلك كيف يستجيب الجسم في تلك الظروف. أما إثبات فائدة تتعلق بالشيخوخة لدى البشر فيحتاج إلى قياس أثر مستمر في الصحة أو البقاء، ومتابعة كافية ومقارنة تفصل أثر التدخل عن العوامل الأخرى. لذلك تختلف قوة الاستدلال بين تجارب الحيوانات والاستجابات المقيسة لدى البشر. [المصدر · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "قد يغير تدخل غذائي مستوى هرمون أو مؤشراً للاستقلاب خلال الدراسة. ويبين ذلك كيف يستجيب الجسم في تلك الظروف. أما إثبات فائدة تتعلق بالشيخوخة لدى البشر فيحتاج إلى قياس أثر مستمر في الصحة أو البقاء، ومتابعة كافية ومقارنة تفصل أثر التدخل عن العوامل الأخرى. لذلك تختلف قوة الاستدلال بين تجارب الحيوانات والاستجابات المقيسة لدى البشر. [مراجعة نوبف ولامينغ في Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -490777,7 +490777,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يمكن لمؤشر في الدم أن يبيّن أن الجسم استجاب لتغير غذائي. ولإثبات تباطؤ الشيخوخة يلزم تتبّع نتائج ذات أثر ملموس، مثل القدرة البدنية أو الأمراض المرتبطة بالعمر، لمدة تكفي للتمييز بين الأثر الدائم والاستجابة المؤقتة. وحتى تكرار تغيّر مؤشر معين لا يكشف ما إذا كان النظام نفسه سيساعد كبار السن على الاحتفاظ بقوتهم. [المصدر · Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/) [المصدر · Nature Metabolism human trial](https://doi.org/10.1038/s42255-025-01236-7)"
+        "text": "يمكن لمؤشر في الدم أن يبيّن أن الجسم استجاب لتغير غذائي. ولإثبات تباطؤ الشيخوخة يلزم تتبّع نتائج ذات أثر ملموس، مثل القدرة البدنية أو الأمراض المرتبطة بالعمر، لمدة تكفي للتمييز بين الأثر الدائم والاستجابة المؤقتة. وحتى تكرار تغيّر مؤشر معين لا يكشف ما إذا كان النظام نفسه سيساعد كبار السن على الاحتفاظ بقوتهم. [مراجعة نوبف ولامينغ في Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/) [تجربة بشرية منشورة في Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
       },
       {
         "type": "subheading",
@@ -490785,7 +490785,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يؤدي انخفاض حصة السعرات الآتية من البروتين إلى تغيّر مكوّن آخر بالضرورة. ولذلك يدرس الباحثون ما حلّ محله، وما إذا بقي إجمالي السعرات متقارباً وتشابهت بقية مكوّنات النظام الغذائي. كما ينبغي التمييز بين الأحماض الأمينية. فتغيير حمض أميني واحد يختبر سؤالاً أضيق من استبدال غذاء كامل قد يغيّر أيضاً كمية الألياف أو الدهون. [المصدر · Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "يؤدي انخفاض حصة السعرات الآتية من البروتين إلى تغيّر مكوّن آخر بالضرورة. ولذلك يدرس الباحثون ما حلّ محله، وما إذا بقي إجمالي السعرات متقارباً وتشابهت بقية مكوّنات النظام الغذائي. كما ينبغي التمييز بين الأحماض الأمينية. فتغيير حمض أميني واحد يختبر سؤالاً أضيق من استبدال غذاء كامل قد يغيّر أيضاً كمية الألياف أو الدهون. [مراجعة نوبف ولامينغ في Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "table",
@@ -490817,22 +490817,22 @@
     ],
     "sources": [
       {
-        "label": "المصدر: pmc.ncbi.nlm.nih.gov",
+        "label": "مراجعة نوبف ولامينغ في Cell Press Blue",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/"
       },
       {
-        "label": "المصدر: doi.org",
+        "label": "تجربة بشرية منشورة في Nature Metabolism",
         "url": "https://doi.org/10.1038/s42255-025-01236-7"
       },
       {
-        "label": "المصدر: www.eufic.org",
+        "label": "المجلس الأوروبي للمعلومات الغذائية",
         "url": "https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging"
       }
     ],
     "faq": [
       {
-        "question": "هل اختبرت المراجعة 361 حمية على البشر؟",
-        "answer": "استندت إلى 361 مرجعاً تشمل أبحاثاً حيوانية ومخبرية وبشرية."
+        "question": "ماذا تغيّر في التجربة البشرية؟",
+        "answer": "عند تقليل البروتين ارتفع مستوى هرمون FGF21 في دم الرجال النحيفين المشاركين، واحتاجوا إلى طاقة أكبر للحفاظ على وزنهم. وقاست التجربة تغيرات قصيرة المدى في الأيض."
       },
       {
         "question": "هل ثبت أن البشر يعيشون مدة أطول؟",
@@ -490868,7 +490868,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-15",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/protein-restriction-aging-nutrition-research.jpg",
       "alt": "Ilustración de legumbres, cereales, salmón y huevos junto a un reloj de arena y material científico",
@@ -490878,7 +490878,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Un estudio puede seguir a ratones hasta el final de su vida, mientras que un ensayo breve en personas mide cómo reacciona una hormona a una dieta. La revisión de Cell Metabolism reúne ambos enfoques y cita 361 referencias. Algunos animales vivieron más con menos proteínas. Los ensayos revisados no demuestran que ocurra lo mismo en personas. [Fuente: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "Un estudio con ratones puede seguir a los animales durante toda su vida. Un ensayo breve en personas puede medir cómo responde una hormona a un cambio de dieta. En Cell Press Blue, Bailey A. Knopf y Dudley W. Lamming revisan estudios en los que limitar las proteínas o ciertos aminoácidos prolongó la vida de algunos animales. Queda por determinar si ocurre lo mismo en las personas. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -490886,7 +490886,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Los experimentos modifican la cantidad total de proteínas, su proporción frente a los carbohidratos o la cantidad de un aminoácido concreto. Son intervenciones distintas. Restringir la metionina o la isoleucina puede ayudar a detectar qué componente provoca una respuesta. Los resultados dependen de la especie, la dieta y las condiciones del experimento. [Fuente: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "Los experimentos modifican la cantidad total de proteínas, su proporción frente a los carbohidratos o la cantidad de un aminoácido concreto. Son intervenciones distintas. Restringir la metionina o la isoleucina puede ayudar a detectar qué componente provoca una respuesta. Los resultados dependen de la especie, la dieta y las condiciones del experimento. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "subheading",
@@ -490894,7 +490894,7 @@
       },
       {
         "type": "paragraph",
-        "text": "FGF21 es una hormona que interviene en la respuesta a los nutrientes disponibles. En estudios con ratones, los animales que carecían de ella no obtuvieron el beneficio de longevidad observado con la restricción proteica. La revisión también analiza cómo detectan las células los aminoácidos mediante vías como mTORC1 y GCN2. Estos experimentos sirven para probar mecanismos en animales. [Fuente: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "FGF21 es una hormona que interviene en la respuesta a los nutrientes disponibles. En estudios con ratones, los animales que carecían de ella no obtuvieron el beneficio de longevidad observado con la restricción proteica. La revisión también analiza cómo detectan las células los aminoácidos mediante vías como mTORC1 y GCN2. Estos experimentos sirven para probar mecanismos en animales. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -490902,7 +490902,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Un estudio de Nature Metabolism en hombres delgados observó un aumento de FGF21 y un cambio en la energía necesaria para mantener el peso. Una respuesta metabólica a corto plazo no permite saber si los participantes conservarán la salud durante más tiempo, enfermarán menos o vivirán más. Esos resultados exigirían un seguimiento más largo. [Fuente: doi.org](https://doi.org/10.1038/s42255-025-01236-7)"
+        "text": "Un estudio de Nature Metabolism en hombres delgados observó un aumento de FGF21 y un cambio en la energía necesaria para mantener el peso. Una respuesta metabólica a corto plazo no permite saber si los participantes conservarán la salud durante más tiempo, enfermarán menos o vivirán más. Esos resultados exigirían un seguimiento más largo. [Ensayo en humanos publicado en Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
       },
       {
         "type": "heading",
@@ -490910,7 +490910,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Las proteínas también ayudan a conservar los músculos y la capacidad física. La edad, la actividad, el estado de salud y los alimentos que sustituyan a las proteínas pueden alterar el balance. Otros ensayos podrían medir la función física y la salud a largo plazo junto con los biomarcadores. La revisión plantea una pregunta científica sin fijar una cantidad universal. [Fuente: www.eufic.org](https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging)"
+        "text": "Las proteínas también ayudan a conservar los músculos y la capacidad física. La edad, la actividad, el estado de salud y los alimentos que sustituyan a las proteínas pueden alterar el balance. Otros ensayos podrían medir la función física y la salud a largo plazo junto con los biomarcadores. La revisión plantea una pregunta científica sin fijar una cantidad universal. [Consejo Europeo de Información sobre la Alimentación](https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging)"
       },
       {
         "type": "paragraph",
@@ -490922,7 +490922,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Reducir las proteínas en una dieta de laboratorio plantea otra pregunta: ¿con qué se sustituyen? Pueden cambiar a la vez la energía total y las proporciones de carbohidratos y grasas. Los investigadores distinguen reducir toda la proteína de restringir un aminoácido concreto. Son intervenciones que pueden poner a prueba mecanismos distintos, por lo que la revisión las examina por separado. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "Reducir las proteínas en una dieta de laboratorio plantea otra pregunta: ¿con qué se sustituyen? Pueden cambiar a la vez la energía total y las proporciones de carbohidratos y grasas. Los investigadores distinguen reducir toda la proteína de restringir un aminoácido concreto. Son intervenciones que pueden poner a prueba mecanismos distintos, por lo que la revisión las examina por separado. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -490930,7 +490930,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Una intervención puede modificar una hormona o un indicador metabólico durante el estudio. Eso muestra cómo responde el organismo en esas condiciones. Demostrar un beneficio para el envejecimiento humano exigiría medir un cambio duradero en la salud o la supervivencia, con seguimiento suficiente y una comparación que permita aislar el efecto. Los resultados en animales y las respuestas medidas en personas representan niveles distintos de evidencia. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "Una intervención puede modificar una hormona o un indicador metabólico durante el estudio. Eso muestra cómo responde el organismo en esas condiciones. Demostrar un beneficio para el envejecimiento humano exigiría medir un cambio duradero en la salud o la supervivencia, con seguimiento suficiente y una comparación que permita aislar el efecto. Los resultados en animales y las respuestas medidas en personas representan niveles distintos de evidencia. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -490938,7 +490938,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Un marcador sanguíneo puede indicar que el organismo respondió a una dieta. Para demostrar un envejecimiento más lento, un ensayo tendría que seguir resultados como la capacidad física o las enfermedades asociadas con la edad durante el tiempo suficiente para distinguir un efecto duradero de una respuesta breve. Incluso un cambio reproducible en un marcador no revela si esa dieta ayuda a las personas mayores a conservar la fuerza. [Fuente · Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/) [Fuente · Nature Metabolism human trial](https://doi.org/10.1038/s42255-025-01236-7)"
+        "text": "Un marcador sanguíneo puede indicar que el organismo respondió a una dieta. Para demostrar un envejecimiento más lento, un ensayo tendría que seguir resultados como la capacidad física o las enfermedades asociadas con la edad durante el tiempo suficiente para distinguir un efecto duradero de una respuesta breve. Incluso un cambio reproducible en un marcador no revela si esa dieta ayuda a las personas mayores a conservar la fuerza. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/) [Ensayo en humanos publicado en Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
       },
       {
         "type": "subheading",
@@ -490946,7 +490946,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Si baja la proporción de calorías procedente de las proteínas, cambia otro componente. Los investigadores deben averiguar cuál, si el aporte energético total fue semejante y si las demás características de las dietas eran comparables. También cuentan los aminoácidos. Modificar uno solo responde a una pregunta más acotada que sustituir un alimento completo, que puede alterar además la ingesta de fibra o grasa. [Fuente · Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "Si baja la proporción de calorías procedente de las proteínas, cambia otro componente. Los investigadores deben averiguar cuál, si el aporte energético total fue semejante y si las demás características de las dietas eran comparables. También cuentan los aminoácidos. Modificar uno solo responde a una pregunta más acotada que sustituir un alimento completo, que puede alterar además la ingesta de fibra o grasa. [Revisión de Knopf y Lamming en Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "table",
@@ -490978,22 +490978,22 @@
     ],
     "sources": [
       {
-        "label": "Fuente: pmc.ncbi.nlm.nih.gov",
+        "label": "Revisión de Knopf y Lamming en Cell Press Blue",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/"
       },
       {
-        "label": "Fuente: doi.org",
+        "label": "Ensayo en humanos publicado en Nature Metabolism",
         "url": "https://doi.org/10.1038/s42255-025-01236-7"
       },
       {
-        "label": "Fuente: www.eufic.org",
+        "label": "Consejo Europeo de Información sobre la Alimentación",
         "url": "https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging"
       }
     ],
     "faq": [
       {
-        "question": "¿La revisión probó 361 dietas en personas?",
-        "answer": "Cita 361 referencias que incluyen estudios en animales, de laboratorio y en humanos."
+        "question": "¿Qué cambió en el ensayo en personas?",
+        "answer": "En los hombres delgados estudiados aumentaron el nivel de FGF21 en sangre y la energía necesaria para mantener el peso al reducir las proteínas. El ensayo midió cambios metabólicos a corto plazo."
       },
       {
         "question": "¿Se demostró una vida más larga en humanos?",
@@ -491029,7 +491029,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-15",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/protein-restriction-aging-nutrition-research.jpg",
       "alt": "Illustration montrant des légumineuses, des céréales, du saumon et des œufs près d’un sablier et de matériel scientifique",
@@ -491039,7 +491039,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Une étude peut suivre des souris jusqu’à la fin de leur vie, tandis qu’un court essai chez l’humain peut mesurer la réaction d’une hormone à un changement alimentaire. La revue de Cell Metabolism, qui s’appuie sur 361 références, couvre ces deux approches. Certains animaux ont vécu plus longtemps avec moins de protéines. Aucun essai de la revue n’établit un tel effet chez l’être humain. [Source: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "Une étude chez la souris peut suivre les animaux toute leur vie. Un essai de courte durée chez l’humain peut mesurer la réponse hormonale à un changement alimentaire. Dans Cell Press Blue, Bailey A. Knopf et Dudley W. Lamming examinent les travaux où la restriction de protéines ou de certains acides aminés a prolongé la vie de certains animaux. L’effet sur la longévité humaine reste à établir. [Revue de Knopf et Lamming dans Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -491047,7 +491047,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les expériences modifient la quantité totale de protéines, leur proportion dans l’alimentation ou la quantité d’un acide aminé particulier. Ces interventions sont distinctes. Restreindre la méthionine ou l’isoleucine, par exemple, peut révéler quels composants entraînent une réponse. Les résultats dépendent de l’espèce, du régime et des conditions de l’expérience. [Source: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "Les expériences modifient la quantité totale de protéines, leur proportion dans l’alimentation ou la quantité d’un acide aminé particulier. Ces interventions sont distinctes. Restreindre la méthionine ou l’isoleucine, par exemple, peut révéler quels composants entraînent une réponse. Les résultats dépendent de l’espèce, du régime et des conditions de l’expérience. [Revue de Knopf et Lamming dans Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "subheading",
@@ -491055,7 +491055,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La FGF21 est une hormone qui participe à la réponse aux nutriments disponibles. Dans des études sur des souris, celles qui en étaient dépourvues n’ont pas bénéficié du gain de longévité observé avec la restriction protéique. La revue examine aussi comment les cellules détectent les acides aminés, notamment via mTORC1 et GCN2. Ces expériences aident à tester des mécanismes chez l’animal. [Source: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "La FGF21 est une hormone qui participe à la réponse aux nutriments disponibles. Dans des études sur des souris, celles qui en étaient dépourvues n’ont pas bénéficié du gain de longévité observé avec la restriction protéique. La revue examine aussi comment les cellules détectent les acides aminés, notamment via mTORC1 et GCN2. Ces expériences aident à tester des mécanismes chez l’animal. [Revue de Knopf et Lamming dans Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -491063,7 +491063,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Dans une étude de Nature Metabolism, des hommes minces ont présenté une hausse de la FGF21 circulante et une modification de l’énergie nécessaire pour maintenir leur poids. Une réponse métabolique à court terme ne suffit pas à déterminer si les participants resteront en bonne santé plus longtemps, auront moins de maladies ou vivront plus vieux. Il faudrait un suivi bien plus long. [Source: doi.org](https://doi.org/10.1038/s42255-025-01236-7)"
+        "text": "Dans une étude de Nature Metabolism, des hommes minces ont présenté une hausse de la FGF21 circulante et une modification de l’énergie nécessaire pour maintenir leur poids. Une réponse métabolique à court terme ne suffit pas à déterminer si les participants resteront en bonne santé plus longtemps, auront moins de maladies ou vivront plus vieux. Il faudrait un suivi bien plus long. [Essai chez l’humain publié dans Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
       },
       {
         "type": "heading",
@@ -491071,7 +491071,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les protéines contribuent aussi au maintien des muscles et des capacités physiques. L’âge, l’activité, l’état de santé et les aliments consommés en remplacement peuvent changer le bilan. De futurs essais pourraient suivre les capacités physiques et la santé à long terme en plus des biomarqueurs. La revue pose une question de recherche sans définir d’apport universel. [Source: www.eufic.org](https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging)"
+        "text": "Les protéines contribuent aussi au maintien des muscles et des capacités physiques. L’âge, l’activité, l’état de santé et les aliments consommés en remplacement peuvent changer le bilan. De futurs essais pourraient suivre les capacités physiques et la santé à long terme en plus des biomarqueurs. La revue pose une question de recherche sans définir d’apport universel. [Conseil européen de l’information sur l’alimentation](https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging)"
       },
       {
         "type": "paragraph",
@@ -491083,7 +491083,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Réduire les protéines dans un régime expérimental pose une autre question : par quoi les remplace-t-on ? Plusieurs facteurs peuvent changer à la fois, notamment l’apport énergétique total et l’équilibre entre glucides et lipides. Les chercheurs distinguent la baisse des protéines totales de la restriction d’un acide aminé précis. Ces interventions peuvent tester des mécanismes différents. La revue les examine séparément. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "Réduire les protéines dans un régime expérimental pose une autre question : par quoi les remplace-t-on ? Plusieurs facteurs peuvent changer à la fois, notamment l’apport énergétique total et l’équilibre entre glucides et lipides. Les chercheurs distinguent la baisse des protéines totales de la restriction d’un acide aminé précis. Ces interventions peuvent tester des mécanismes différents. La revue les examine séparément. [Revue de Knopf et Lamming dans Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -491091,7 +491091,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Une intervention peut modifier une hormone ou un marqueur métabolique pendant l’étude. Cela renseigne sur la réponse dans ces conditions. Pour établir un bénéfice sur le vieillissement humain, il faudrait mesurer un effet durable sur la santé ou la survie, avec un suivi suffisant et une comparaison qui isole l’effet de l’intervention. Les résultats animaux et les réponses humaines mesurées relèvent donc de niveaux de preuve différents. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "Une intervention peut modifier une hormone ou un marqueur métabolique pendant l’étude. Cela renseigne sur la réponse dans ces conditions. Pour établir un bénéfice sur le vieillissement humain, il faudrait mesurer un effet durable sur la santé ou la survie, avec un suivi suffisant et une comparaison qui isole l’effet de l’intervention. Les résultats animaux et les réponses humaines mesurées relèvent donc de niveaux de preuve différents. [Revue de Knopf et Lamming dans Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "heading",
@@ -491099,7 +491099,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Un marqueur sanguin peut indiquer que l’organisme a réagi à l’alimentation. Pour démontrer un ralentissement du vieillissement, un essai devrait suivre assez longtemps des résultats concrets, comme la fonction physique ou les maladies liées à l’âge, afin de distinguer un effet durable d’une réponse brève. Même reproductible, un changement biologique ne garantit pas que des personnes âgées conserveront leur force. [Source · Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/) [Source · Nature Metabolism human trial](https://doi.org/10.1038/s42255-025-01236-7)"
+        "text": "Un marqueur sanguin peut indiquer que l’organisme a réagi à l’alimentation. Pour démontrer un ralentissement du vieillissement, un essai devrait suivre assez longtemps des résultats concrets, comme la fonction physique ou les maladies liées à l’âge, afin de distinguer un effet durable d’une réponse brève. Même reproductible, un changement biologique ne garantit pas que des personnes âgées conserveront leur force. [Revue de Knopf et Lamming dans Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/) [Essai chez l’humain publié dans Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
       },
       {
         "type": "subheading",
@@ -491107,7 +491107,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Une moindre part de calories issues des protéines modifie forcément autre chose. Il faut savoir ce qui les a remplacées, si l’apport énergétique total était comparable et si le reste des régimes était similaire. Les acides aminés comptent aussi. Modifier un seul acide aminé pose une question plus précise que remplacer un aliment entier, ce qui peut aussi changer l’apport en fibres ou en matières grasses. [Source · Cell Metabolism review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
+        "text": "Une moindre part de calories issues des protéines modifie forcément autre chose. Il faut savoir ce qui les a remplacées, si l’apport énergétique total était comparable et si le reste des régimes était similaire. Les acides aminés comptent aussi. Modifier un seul acide aminé pose une question plus précise que remplacer un aliment entier, ce qui peut aussi changer l’apport en fibres ou en matières grasses. [Revue de Knopf et Lamming dans Cell Press Blue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/)"
       },
       {
         "type": "table",
@@ -491139,22 +491139,22 @@
     ],
     "sources": [
       {
-        "label": "Source: pmc.ncbi.nlm.nih.gov",
+        "label": "Revue de Knopf et Lamming dans Cell Press Blue",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13501984/"
       },
       {
-        "label": "Source: doi.org",
+        "label": "Essai chez l’humain publié dans Nature Metabolism",
         "url": "https://doi.org/10.1038/s42255-025-01236-7"
       },
       {
-        "label": "Source: www.eufic.org",
+        "label": "Conseil européen de l’information sur l’alimentation",
         "url": "https://www.eufic.org/en/misinformation/article/what-journalists-need-to-know-about-protein-restriction-and-healthy-aging"
       }
     ],
     "faq": [
       {
-        "question": "La revue a-t-elle testé 361 régimes chez l’humain ?",
-        "answer": "Elle cite 361 références comprenant des travaux sur l’animal, en laboratoire et chez l’humain."
+        "question": "Qu’a montré l’essai chez l’humain ?",
+        "answer": "Chez les hommes minces étudiés, la baisse des apports en protéines a fait augmenter le taux sanguin de FGF21 et les besoins énergétiques pour maintenir le poids. L’essai portait sur le métabolisme à court terme."
       },
       {
         "question": "La longévité humaine est-elle démontrée ?",
@@ -592339,7 +592339,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "ارتبطت لاصقة NEUSLeeP التجريبية ببدء أول مرحلة من نوم حركة العين السريعة في وقت أبكر، في دراسة صغيرة نشرتها نيتشر كوميونيكيشنز في يونيو 2026. وبين 26 تسجيلاً صالحاً للتحليل، هبط متوسط الانتظار من 177 دقيقة إلى 134.7 دقيقة. وقدّر الباحثون الفرق بنحو 43 دقيقة. ويخص الرقم مرحلة تبدأ بعد الدخول في النوم، ولا يعني أن المشاركين غفوا أسرع. [المصدر · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [المصدر · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "قارنت دراسة نشرتها دورية Nature Communications في يونيو 2026 بين ليلتين من النوم لدى 26 مشاركًا توفرت لهم بيانات صالحة للتحليل. حاكى الباحثون التحفيز في الليلة الأولى، وفي الثانية أطلقت لاصقة NEUSLeeP موجات فوق صوتية مركزة. وبدأت أول مرحلة من نوم حركة العين السريعة في الليلة الثانية أبكر بنحو 43 دقيقة في المتوسط. ولا يقيس هذا الفرق المدة التي احتاجها المشاركون للاستغراق في النوم. [الدراسة المنشورة في Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [منهج الدراسة وجداول النتائج](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "heading",
@@ -592347,7 +592347,7 @@
       },
       {
         "type": "paragraph",
-        "text": "شارك 28 شخصاً، منهم 16 في مجموعة سليمة و12 لديهم أعراض أرق. واستُبعد تسجيلان بسبب التشويش. خضع الجميع لتحفيز وهمي في الليلة الأولى وموجات فوق صوتية فعلية في الثانية. وصنّف مختص مراحل النوم. وارتفعت حصة نوم حركة العين السريعة من 16.3٪ إلى 20.9٪، أي 4.6 نقاط مئوية. ولم ترصد الدراسة تغيراً معنوياً في كفاءة النوم الإجمالية أو الاستيقاظ. [المصدر · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "شارك 28 شخصاً، منهم 16 في مجموعة سليمة و12 لديهم أعراض أرق. واستُبعد تسجيلان بسبب التشويش. خضع الجميع لتحفيز وهمي في الليلة الأولى وموجات فوق صوتية فعلية في الثانية. وصنّف مختص مراحل النوم. وارتفعت حصة نوم حركة العين السريعة من 16.3٪ إلى 20.9٪، أي 4.6 نقاط مئوية. ولم ترصد الدراسة تغيراً معنوياً في كفاءة النوم الإجمالية أو الاستيقاظ. [منهج الدراسة وجداول النتائج](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "table",
@@ -592377,7 +592377,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تشيع الأحلام الواضحة في هذه المرحلة، لكن الباحثين اعتمدوا على الإشارات الفسيولوجية ولم يقيسوا محتوى الأحلام. وتساعد حركة العين ونشاط الدماغ في تمييزها. ووقت ظهورها يختلف عن لحظة بدء النوم وعن مدة النوم الإجمالية. وللمزيد عن الصلة بين هذه المرحلة والوعي، اقرأ [شرح بريزدا لشلل النوم](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/). [المصدر · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)"
+        "text": "تشيع الأحلام الواضحة في هذه المرحلة، لكن الباحثين اعتمدوا على الإشارات الفسيولوجية ولم يقيسوا محتوى الأحلام. وتساعد حركة العين ونشاط الدماغ في تمييزها. ووقت ظهورها يختلف عن لحظة بدء النوم وعن مدة النوم الإجمالية. وللمزيد عن الصلة بين هذه المرحلة والوعي، اقرأ [شرح بريزدا لشلل النوم](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/). [المعهد الوطني الأمريكي للقلب والرئة والدم، مراحل النوم](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)"
       },
       {
         "type": "heading",
@@ -592385,7 +592385,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تجمع اللاصقة المرنة بين أقطاب ترصد النشاط الكهربائي ومكوّن يرسل موجات فوق صوتية مركزة عبر الجمجمة. استهدف الفريق النواة تحت المهاد، وهي بنية عميقة ضمن الشبكات المدروسة. ويفيد الشكل القابل للارتداء في اختبار ثبات الاتصال أثناء رصد الإشارات الليلية. ولا تثبت التجربة أن جهازاً منزلياً يستطيع تحديد الهدف وإعادة النتيجة بأمان. [المصدر · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [المصدر · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "تجمع اللاصقة المرنة بين أقطاب ترصد النشاط الكهربائي ومكوّن يرسل موجات فوق صوتية مركزة عبر الجمجمة. استهدف الفريق النواة تحت المهاد، وهي بنية عميقة ضمن الشبكات المدروسة. ويفيد الشكل القابل للارتداء في اختبار ثبات الاتصال أثناء رصد الإشارات الليلية. ولا تثبت التجربة أن جهازاً منزلياً يستطيع تحديد الهدف وإعادة النتيجة بأمان. [الدراسة المنشورة في Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [منهج الدراسة وجداول النتائج](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "subheading",
@@ -592393,7 +592393,7 @@
       },
       {
         "type": "paragraph",
-        "text": "بدأ جميع المشاركين بالتحفيز الوهمي لأن الباحثين لم يعرفوا إن كانت آثار التحفيز الفعلي قد تستمر إلى ليلة المقارنة. لكن الترتيب الثابت يصعّب فصل أثر الجهاز عن أثر الاعتياد على المختبر في الليلة الثانية. وكان تقصير وقت الوصول إلى المرحلة ذا دلالة إحصائية في المجموعة السليمة والتحليل المجمع. ولم تثبت مجموعة المصابين بأعراض الأرق وحدها فائدة مماثلة. [المصدر · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "بدأ جميع المشاركين بالتحفيز الوهمي لأن الباحثين لم يعرفوا إن كانت آثار التحفيز الفعلي قد تستمر إلى ليلة المقارنة. لكن الترتيب الثابت يصعّب فصل أثر الجهاز عن أثر الاعتياد على المختبر في الليلة الثانية. وكان تقصير وقت الوصول إلى المرحلة ذا دلالة إحصائية في المجموعة السليمة والتحليل المجمع. ولم تثبت مجموعة المصابين بأعراض الأرق وحدها فائدة مماثلة. [منهج الدراسة وجداول النتائج](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "heading",
@@ -592401,7 +592401,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تحتاج النتيجة إلى تجارب أكبر للتحقق من تكرارها لدى مجموعات أخرى واستمرارها بعد ليلة واحدة. ومن المهم قياس أثر اللاصقة على نشاط النهار وجودة النوم كما يصفها الشخص، وصعوبة بدء النوم أو استمراره. ويحتاج الأمان ومدى تقبّل الجهاز إلى متابعة أيضاً. وتبين الدراسة إمكانية قياس مرحلة واحدة والتأثير فيها ضمن ظروف البحث، دون إثبات علاج للأرق. [المصدر · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [المصدر · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "تحتاج النتيجة إلى تجارب أكبر للتحقق من تكرارها لدى مجموعات أخرى واستمرارها بعد ليلة واحدة. ومن المهم قياس أثر اللاصقة على نشاط النهار وجودة النوم كما يصفها الشخص، وصعوبة بدء النوم أو استمراره. ويحتاج الأمان ومدى تقبّل الجهاز إلى متابعة أيضاً. وتبين الدراسة إمكانية قياس مرحلة واحدة والتأثير فيها ضمن ظروف البحث، دون إثبات علاج للأرق. [الدراسة المنشورة في Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [منهج الدراسة وجداول النتائج](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "subheading",
@@ -592409,20 +592409,20 @@
       },
       {
         "type": "paragraph",
-        "text": "يجمع المتوسط نتائج أشخاص يبدأ لديهم نوم حركة العين السريعة في أوقات مختلفة. وتشير الدراسة إلى تفاوت واسع بين الأفراد في كلتا الحالتين. لذلك قد يكون التغير عند بعض المشاركين أقل أو أكبر من المتوسط. كما أن الزيادة البالغة 4.6 نقاط تصف توزيع وقت النوم بين المراحل ولا تكشف وحدها شعور الشخص بالراحة. وتفيد متابعة الأفراد في فهم الأثر العملي. [المصدر · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "يورد الجدول الأول متوسطين مقربين قدرهما 177 و134 دقيقة لليلتي الدراسة. أما لدى المشاركين الـ11 الذين ظهرت عليهم أعراض الأرق، فبلغ المتوسط 176 ثم 146 دقيقة. ولم يبلغ الفرق في هذه المجموعة مستوى الدلالة الإحصائية (p = 0.209). ويشمل المتوسط العام 15 مشاركًا من الأصحاء أيضًا، فلا يمكن استخدامه للتنبؤ بمقدار التحسن لدى شخص مصاب بالأرق. [منهج الدراسة وجداول النتائج](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       }
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · Nature Communications study",
+        "label": "الدراسة المنشورة في Nature Communications",
         "url": "https://www.nature.com/articles/s41467-026-73787-6"
       },
       {
-        "label": "وصف المرجع بالإنجليزية · Study methods and figures",
+        "label": "منهج الدراسة وجداول النتائج",
         "url": "https://www.nature.com/articles/s41467-026-73787-6_reference.pdf"
       },
       {
-        "label": "المصدر · www.nhlbi.nih.gov",
+        "label": "المعهد الوطني الأمريكي للقلب والرئة والدم، مراحل النوم",
         "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"
       }
     ],
@@ -592475,7 +592475,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Un dispositivo experimental llamado NEUSLeeP se asoció a una primera fase de sueño REM más temprana en un estudio pequeño publicado en junio de 2026 en Nature Communications. En los 26 registros válidos, el tiempo medio hasta la primera fase REM pasó de 177 a 134,7 minutos. El equipo resumió la diferencia en unos 43 minutos. La medida corresponde a una fase posterior al inicio del sueño y no significa que los voluntarios se durmieran antes. [Fuente · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "Un estudio publicado en junio de 2026 en Nature Communications comparó dos noches de sueño de 26 participantes con datos válidos. La primera noche se simuló la estimulación. La segunda, el parche NEUSLeeP emitió ultrasonidos focalizados. La primera fase de sueño con movimientos oculares rápidos (REM) comenzó en promedio unos 43 minutos antes la segunda noche. Este dato no indica cuánto tardaron en dormirse. [Estudio publicado en Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "heading",
@@ -592483,7 +592483,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El estudio incluyó a 28 personas, 16 en el grupo sano y 12 con síntomas de insomnio. Dos registros tenían demasiado ruido y se descartaron. Todos pasaron por una noche de estimulación simulada y otra con ultrasonidos activos, en ese orden. Un especialista clasificó las fases. La proporción en REM subió del 16,3 % al 20,9 %, es decir, 4,6 puntos porcentuales. No se detectaron cambios significativos en la eficiencia general ni en los despertares. [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "El estudio incluyó a 28 personas, 16 en el grupo sano y 12 con síntomas de insomnio. Dos registros tenían demasiado ruido y se descartaron. Todos pasaron por una noche de estimulación simulada y otra con ultrasonidos activos, en ese orden. Un especialista clasificó las fases. La proporción en REM subió del 16,3 % al 20,9 %, es decir, 4,6 puntos porcentuales. No se detectaron cambios significativos en la eficiencia general ni en los despertares. [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "table",
@@ -592513,7 +592513,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Los sueños vívidos resultan frecuentes en REM, pero el estudio clasificó señales fisiológicas y no analizó el contenido de los sueños. Las mediciones de actividad cerebral y movimientos oculares permiten reconocer la fase. Su llegada, el momento de dormirse y la duración total del sueño son medidas diferentes. El artículo de PRESDA sobre [la parálisis del sueño](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) explica otro vínculo entre esa fisiología y la consciencia. [Fuente · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)"
+        "text": "Los sueños vívidos resultan frecuentes en REM, pero el estudio clasificó señales fisiológicas y no analizó el contenido de los sueños. Las mediciones de actividad cerebral y movimientos oculares permiten reconocer la fase. Su llegada, el momento de dormirse y la duración total del sueño son medidas diferentes. El artículo de PRESDA sobre [la parálisis del sueño](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) explica otro vínculo entre esa fisiología y la consciencia. [NHLBI, fases del sueño](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)"
       },
       {
         "type": "heading",
@@ -592521,7 +592521,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El dispositivo flexible combina electrodos para registrar actividad eléctrica con un componente que envía ultrasonidos focalizados a través del cráneo. Los investigadores se dirigieron al núcleo subtalámico, una estructura profunda que forma parte de las redes estudiadas. El formato permite examinar si el contacto permanece estable durante el registro nocturno. El estudio no demuestra que un aparato doméstico pueda localizar el objetivo o reproducir el efecto de forma segura. [Fuente · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "El dispositivo flexible combina electrodos para registrar actividad eléctrica con un componente que envía ultrasonidos focalizados a través del cráneo. Los investigadores se dirigieron al núcleo subtalámico, una estructura profunda que forma parte de las redes estudiadas. El formato permite examinar si el contacto permanece estable durante el registro nocturno. El estudio no demuestra que un aparato doméstico pueda localizar el objetivo o reproducir el efecto de forma segura. [Estudio publicado en Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "subheading",
@@ -592529,7 +592529,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Todos empezaron con la simulación, pues el equipo no sabía si la estimulación dejaría un efecto residual que alterara una noche de control posterior. El orden fijo dificulta distinguir el efecto del aparato del de dormir por segunda vez en un laboratorio. La reducción del tiempo hasta REM fue estadísticamente significativa en el grupo sano y en conjunto. El grupo con insomnio por sí solo no demostró el mismo beneficio. [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "Todos empezaron con la simulación, pues el equipo no sabía si la estimulación dejaría un efecto residual que alterara una noche de control posterior. El orden fijo dificulta distinguir el efecto del aparato del de dormir por segunda vez en un laboratorio. La reducción del tiempo hasta REM fue estadísticamente significativa en el grupo sano y en conjunto. El grupo con insomnio por sí solo no demostró el mismo beneficio. [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "heading",
@@ -592537,7 +592537,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Hacen falta estudios más amplios que midan si el resultado se reproduce en otras personas y persiste más de una noche. También conviene medir el funcionamiento durante el día, la calidad percibida y las dificultades para conciliar o mantener el sueño. Quedan por estudiar la seguridad y la tolerancia. Este experimento permite examinar una fase del sueño en condiciones controladas y no establece una terapia para el insomnio. [Fuente · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "Hacen falta estudios más amplios que midan si el resultado se reproduce en otras personas y persiste más de una noche. También conviene medir el funcionamiento durante el día, la calidad percibida y las dificultades para conciliar o mantener el sueño. Quedan por estudiar la seguridad y la tolerancia. Este experimento permite examinar una fase del sueño en condiciones controladas y no establece una terapia para el insomnio. [Estudio publicado en Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "subheading",
@@ -592545,20 +592545,20 @@
       },
       {
         "type": "paragraph",
-        "text": "La media agrupa a personas que llegan a REM en momentos diferentes. El artículo señala una dispersión amplia en ambas condiciones. El cambio puede ser mucho menor o mayor que la media en cada participante. El aumento de 4,6 puntos describe cómo se distribuyó el tiempo de sueño, pero no indica por sí mismo si alguien se sintió más descansado. Los registros individuales y el seguimiento ayudarían a interpretar el efecto práctico. [Fuente · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "La tabla 1 recoge medias redondeadas de 177 y 134 minutos para las dos noches. En los 11 participantes con síntomas de insomnio fueron de 176 y 146 minutos. En ese subgrupo la diferencia no alcanzó significación estadística (p = 0,209). La media global incluye a 15 participantes sanos y no permite predecir el beneficio para una persona con insomnio. [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       }
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · Nature Communications study",
+        "label": "Estudio publicado en Nature Communications",
         "url": "https://www.nature.com/articles/s41467-026-73787-6"
       },
       {
-        "label": "Referencia en inglés · Study methods and figures",
+        "label": "Métodos y tablas de resultados",
         "url": "https://www.nature.com/articles/s41467-026-73787-6_reference.pdf"
       },
       {
-        "label": "Fuente · www.nhlbi.nih.gov",
+        "label": "NHLBI, fases del sueño",
         "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"
       }
     ],
@@ -592611,7 +592611,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le dispositif expérimental NEUSLeeP a été associé à un premier épisode de sommeil paradoxal plus précoce dans une petite étude publiée en juin 2026 dans Nature Communications. Sur 26 enregistrements exploitables, le délai moyen est passé de 177 à 134,7 minutes entre les deux nuits. Les auteurs résument la réduction à environ 43 minutes. La mesure concerne une phase survenant après l’endormissement et ne renseigne pas sur la rapidité avec laquelle les volontaires se sont endormis. [Source · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [Source · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "Une étude publiée en juin 2026 dans Nature Communications compare deux nuits de sommeil chez 26 personnes dont les données étaient exploitables. La première nuit, la stimulation était simulée. La seconde, le patch NEUSLeeP a délivré des ultrasons focalisés. Le premier épisode de sommeil paradoxal est survenu en moyenne 43 minutes plus tôt la deuxième nuit. Ce délai ne mesure pas la vitesse d’endormissement. [Étude parue dans Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [Méthodes et tableaux de résultats](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "heading",
@@ -592619,7 +592619,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les chercheurs ont recruté 28 personnes, dont 16 dans le groupe en bonne santé et 12 avec des symptômes d’insomnie. Deux enregistrements trop bruités ont été écartés. La première nuit servait de comparaison avec une stimulation simulée. La seconde comportait des ultrasons actifs. Un spécialiste a classé les phases du sommeil. La part du sommeil paradoxal a progressé de 16,3 % à 20,9 %, soit 4,6 points. L’efficacité globale du sommeil et les réveils n’ont pas changé de façon significative. [Source · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "Les chercheurs ont recruté 28 personnes, dont 16 dans le groupe en bonne santé et 12 avec des symptômes d’insomnie. Deux enregistrements trop bruités ont été écartés. La première nuit servait de comparaison avec une stimulation simulée. La seconde comportait des ultrasons actifs. Un spécialiste a classé les phases du sommeil. La part du sommeil paradoxal a progressé de 16,3 % à 20,9 %, soit 4,6 points. L’efficacité globale du sommeil et les réveils n’ont pas changé de façon significative. [Méthodes et tableaux de résultats](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "table",
@@ -592649,7 +592649,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les rêves vifs y sont fréquents, mais les chercheurs ont classé des signaux physiologiques sans mesurer le contenu des rêves. Les mouvements des yeux et l’activité cérébrale aident à repérer cette phase. Son délai d’apparition, la durée totale de sommeil et l’endormissement sont trois mesures distinctes. Le dossier sur [la paralysie du sommeil](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) explique un autre lien entre cette phase et la conscience. [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)"
+        "text": "Les rêves vifs y sont fréquents, mais les chercheurs ont classé des signaux physiologiques sans mesurer le contenu des rêves. Les mouvements des yeux et l’activité cérébrale aident à repérer cette phase. Son délai d’apparition, la durée totale de sommeil et l’endormissement sont trois mesures distinctes. Le dossier sur [la paralysie du sommeil](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) explique un autre lien entre cette phase et la conscience. [NHLBI, les phases du sommeil](https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep)"
       },
       {
         "type": "heading",
@@ -592657,7 +592657,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le dispositif souple associe des électrodes à un composant qui envoie des ultrasons focalisés à travers le crâne. L’équipe visait le noyau sous-thalamique, une structure profonde liée aux réseaux étudiés. Le format portable permet d’examiner si le contact reste stable assez longtemps pour recueillir les signaux pendant la nuit. Cela ne démontre pas qu’un appareil domestique pourrait trouver la cible et reproduire l’effet en toute sécurité. [Source · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [Source · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "Le dispositif souple associe des électrodes à un composant qui envoie des ultrasons focalisés à travers le crâne. L’équipe visait le noyau sous-thalamique, une structure profonde liée aux réseaux étudiés. Le format portable permet d’examiner si le contact reste stable assez longtemps pour recueillir les signaux pendant la nuit. Cela ne démontre pas qu’un appareil domestique pourrait trouver la cible et reproduire l’effet en toute sécurité. [Étude parue dans Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [Méthodes et tableaux de résultats](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "subheading",
@@ -592665,7 +592665,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Tous les volontaires ont commencé par la stimulation simulée, car l’équipe ignorait si une stimulation active pouvait avoir des effets résiduels. Il devient alors difficile de séparer l’effet éventuel du dispositif de celui d’une deuxième nuit dans un lieu déjà connu. La réduction du délai était statistiquement significative dans le groupe en bonne santé et dans l’analyse globale. Le sous-groupe avec symptômes d’insomnie ne suffit pas à établir le même bénéfice. [Source · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "Tous les volontaires ont commencé par la stimulation simulée, car l’équipe ignorait si une stimulation active pouvait avoir des effets résiduels. Il devient alors difficile de séparer l’effet éventuel du dispositif de celui d’une deuxième nuit dans un lieu déjà connu. La réduction du délai était statistiquement significative dans le groupe en bonne santé et dans l’analyse globale. Le sous-groupe avec symptômes d’insomnie ne suffit pas à établir le même bénéfice. [Méthodes et tableaux de résultats](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "heading",
@@ -592673,7 +592673,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Une étude plus vaste devrait examiner si le résultat se répète dans d’autres groupes et au-delà d’une seule nuit de stimulation. Il faudrait aussi mesurer la qualité ressentie, le fonctionnement pendant la journée et d’éventuels changements dans les difficultés à s’endormir ou à rester endormi. La sécurité et la tolérance demandent également un suivi. Cette expérience porte sur une phase du sommeil en laboratoire. Elle ne valide pas un traitement de l’insomnie. [Source · www.nature.com (1)](https://www.nature.com/articles/s41467-026-73787-6) [Source · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "Une étude plus vaste devrait examiner si le résultat se répète dans d’autres groupes et au-delà d’une seule nuit de stimulation. Il faudrait aussi mesurer la qualité ressentie, le fonctionnement pendant la journée et d’éventuels changements dans les difficultés à s’endormir ou à rester endormi. La sécurité et la tolérance demandent également un suivi. Cette expérience porte sur une phase du sommeil en laboratoire. Elle ne valide pas un traitement de l’insomnie. [Étude parue dans Nature Communications](https://www.nature.com/articles/s41467-026-73787-6) [Méthodes et tableaux de résultats](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "subheading",
@@ -592681,20 +592681,20 @@
       },
       {
         "type": "paragraph",
-        "text": "La moyenne regroupe des personnes qui n’entrent pas en sommeil paradoxal au même moment. L’article fait état d’une dispersion importante dans les deux conditions. Certaines personnes ont donc pu connaître des changements beaucoup plus modestes ou plus marqués que la moyenne. La hausse de 4,6 points décrit la répartition du sommeil entre les phases, sans renseigner à elle seule sur le sentiment de repos. Il faut aussi examiner les trajectoires individuelles. [Source · www.nature.com (2)](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "Le tableau 1 donne des moyennes arrondies de 177 et 134 minutes pour les deux nuits. Chez les 11 participants présentant des symptômes d’insomnie, elles étaient de 176 et 146 minutes. Dans ce sous-groupe, la différence reste statistiquement incertaine (p = 0,209). La moyenne globale inclut aussi 15 personnes en bonne santé. Elle ne permet pas de prévoir le bénéfice pour une personne souffrant d’insomnie. [Méthodes et tableaux de résultats](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       }
     ],
     "sources": [
       {
-        "label": "Référence en anglais · Nature Communications study",
+        "label": "Étude parue dans Nature Communications",
         "url": "https://www.nature.com/articles/s41467-026-73787-6"
       },
       {
-        "label": "Référence en anglais · Study methods and figures",
+        "label": "Méthodes et tableaux de résultats",
         "url": "https://www.nature.com/articles/s41467-026-73787-6_reference.pdf"
       },
       {
-        "label": "Source · www.nhlbi.nih.gov",
+        "label": "NHLBI, les phases du sommeil",
         "url": "https://www.nhlbi.nih.gov/health/sleep/stages-of-sleep"
       }
     ],
