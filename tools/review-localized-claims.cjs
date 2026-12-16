@@ -16,7 +16,7 @@ const plain = s => String(s ?? '').replace(/\[([^\]]*)\]\(((?:[^()]|\([^()]*\))+
   .replace(/[\u06f0-\u06f9]/g, d => String(d.charCodeAt(0) - 1776))
   .replace(/٫/g, '.').replace(/٪/g, '%').replace(/[\u200e\u200f\u061c]/g, '')
 function values(s) {
-  const text = plain(s).replace(/(\d)\s*(?:per\s?cent|pour cent|por ciento|في المئة|في المائة)(?![\p{L}])/giu, '$1%')
+  const text = plain(s).replace(/(\d)\s*(?:per\s?cent|pour cent|por ciento|(?:في\s+|ب)الم(?:ئ|ائ)ة)(?![\p{L}])/giu, '$1%')
   const years = [...text.matchAll(/(?<![\d.,])(?:1[5-9]|20)\d{2}(?!\d)/g)].map(m => m[0])
   const percentages = [...text.matchAll(/(?<![\d.,])\d+(?:[.,]\d+)?(?=\s*%)/g)]
     .map(m => String(Number(m[0].replace(',', '.'))))
