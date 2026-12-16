@@ -28,7 +28,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/robotaxi-showroom-ai-editorial-illustration.png",
     "alt": "تصور تحريري مولد بالذكاء الاصطناعي لمركبات Tesla وWaymo وZoox في صالة عرض، وليس معرضاً مشتركاً حقيقياً"
@@ -177,31 +177,31 @@
       "url": "https://www.tesla.com/support/robotaxi"
     },
     {
-      "label": "Tesla, September 3, 2026: Cybercab launch in Austin",
+      "label": "Tesla · إطلاق سايبركاب في أوستن في سبتمبر 2026",
       "url": "https://www.youtube.com/watch?v=grdt05okn3Q"
     },
     {
-      "label": "Tesla: Q2 2026 shareholder update",
+      "label": "Tesla · تقرير الربع الثاني من 2026",
       "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026049213/tsla-20260722-gen.pdf"
     },
     {
-      "label": "Tesla: Full Self-Driving (Supervised) responsibilities",
+      "label": "Tesla · مسؤوليات السائق عند استخدام FSD تحت الإشراف",
       "url": "https://www.tesla.com/support/fsd"
     },
     {
-      "label": "NHTSA: automation levels and vehicle safety",
+      "label": "NHTSA · مستويات الأتمتة والسلامة",
       "url": "https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety"
     },
     {
-      "label": "Waymo: current rider cities and upcoming markets",
+      "label": "Waymo · المدن المخدومة والتوسعات المرتقبة",
       "url": "https://waymo.com/updates/"
     },
     {
-      "label": "Waymo: current sustainability disclosure and weekly trips",
+      "label": "Waymo · الاستدامة والرحلات الأسبوعية",
       "url": "https://waymo.com/sustainability/"
     },
     {
-      "label": "Waymo, February 24, 2026: expansion and year-end ride target",
+      "label": "Waymo · التوسع والعدد المستهدف للرحلات عام 2026",
       "url": "https://www.waymo.com/blog/2026/02/dallas-houston-san-antonio-orlando/"
     },
     {
@@ -209,87 +209,87 @@
       "url": "https://waymo.com/blog/2026/09/ride-in-las-vegas/"
     },
     {
-      "label": "Waymo: cameras, lidar, radar and computing",
+      "label": "Waymo · الكاميرات والليدار والرادار والمعالجة",
       "url": "https://waymo.com/waymo-driver/"
     },
     {
-      "label": "Zoox: vehicle and sensor architecture",
+      "label": "Zoox · تصميم المركبة وأجهزة الاستشعار",
       "url": "https://zoox.com/know-your-ride"
     },
     {
-      "label": "Amazon: acquisition of Zoox, June 2020",
+      "label": "Amazon · الاستحواذ على زوكس في يونيو 2020",
       "url": "https://www.aboutamazon.com/news/company-news/were-acquiring-zoox-to-help-bring-their-vision-of-autonomous-ride-hailing-to-reality"
     },
     {
-      "label": "NHTSA, July 30, 2026: Zoox commercial exemption",
+      "label": "NHTSA · الإعفاء التجاري لزوكس في يوليو 2026",
       "url": "https://www.nhtsa.gov/press-releases/cutting-red-tape-safely-fast-track-automated-vehicle"
     },
     {
-      "label": "FOX5, August 11, 2026: Zoox begins charging in Las Vegas",
+      "label": "FOX5 · بدء رحلات زوكس المدفوعة في لاس فيغاس",
       "url": "https://www.fox5vegas.com/2026/08/11/zoox-begins-charging-robotaxi-rides-las-vegas-more-autonomous-vehicle-companies-look-move-traditional-driver-moves-out/"
     },
     {
-      "label": "AP, July 30, 2026: Zoox approval and free rides",
+      "label": "AP · تصريح زوكس والرحلات المجانية",
       "url": "https://apnews.com/article/1bdb3bb8ecc80a23721504315cfa50ce"
     },
     {
-      "label": "Baidu: Q1 2026 results, driverless rides and reporting scope",
+      "label": "Baidu · الرحلات بلا سائق ونطاق تقرير الربع الأول من 2026",
       "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-first-quarter-2026-results/"
     },
     {
-      "label": "Baidu: Q2 2026 results, Dubai operations and overseas testing",
+      "label": "Baidu · الربع الثاني من 2026 وعمليات دبي والتجارب الخارجية",
       "url": "https://ir.baidu.com/news-releases/news-release-details/baidu-announces-second-quarter-2026-results"
     },
     {
-      "label": "Baidu: mainland driverless operations and cities",
+      "label": "Baidu · القيادة الذاتية في البر الصيني الرئيسي",
       "url": "https://baidu.gcs-web.com/baidu-general-business"
     },
     {
-      "label": "Baidu: original Apollo RT6 announcement, July 2022",
+      "label": "Baidu · تقديم أبولو RT6 في يوليو 2022",
       "url": "https://www.prnewswire.com/news-releases/baidu-unveils-next-gen-autonomous-vehicle-ready-to-provide-driverless-robotaxi-half-of-taxi-fares-301590644.html"
     },
     {
-      "label": "NHTSA, September 4, 2026: Cybercab certification audit",
+      "label": "NHTSA · تدقيق اعتماد سايبركاب في سبتمبر 2026",
       "url": "https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification"
     },
     {
-      "label": "Reuters, September 4, 2026: Cybercab certification investigation",
+      "label": "Reuters · التحقيق في اعتماد سايبركاب",
       "url": "https://www.investing.com/news/stock-market-news/us-auto-safety-regulator-opens-probe-into-nearly-1000-tesla-cybercabs-4889162"
     },
     {
-      "label": "NHTSA: crash reporting data and comparison limitations",
+      "label": "NHTSA · بيانات الحوادث وحدود المقارنة",
       "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting"
     },
     {
-      "label": "Waymo: safety impact, methodology and human benchmarks",
+      "label": "Waymo · السلامة والمنهجية والمقارنة بالسائقين البشر",
       "url": "https://waymo.com/safety/impact/"
     },
     {
-      "label": "NTSB: January 2026 Waymo school-bus investigation",
+      "label": "NTSB · تحقيق يناير 2026 بشأن وايمو وحافلة مدرسية",
       "url": "https://www-s.ntsb.gov/investigations/Pages/HWY26FH007.aspx"
     },
     {
-      "label": "Waymo, February 2, 2026: $16 billion equity financing",
+      "label": "Waymo · تمويل بالأسهم بقيمة 16 مليار دولار",
       "url": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/"
     },
     {
-      "label": "Waymo, October 8, 2026: $5 billion debt financing",
+      "label": "Waymo · تمويل بالدين بقيمة 5 مليارات دولار",
       "url": "https://www.waymo.com/blog/2026/10/waymo-closes-5-billion-debt-financing/"
     },
     {
-      "label": "Pony.ai: Q2 2026 financial results",
+      "label": "Pony.ai · نتائج الربع الثاني من 2026",
       "url": "https://ir.pony.ai/news-releases/news-release-details/pony-ai-inc-reports-second-quarter-2026-financial-results-total"
     },
     {
-      "label": "WeRide, April 2, 2026: paid driverless Dubai launch with Uber",
+      "label": "WeRide · إطلاق رحلات مدفوعة بلا سائق في دبي مع أوبر",
       "url": "https://www.weride.ai/posts/wto0bxj7pxpdn174wokkr0g4"
     },
     {
-      "label": "AP: Uber and Wayve London service with safety drivers",
+      "label": "AP · أوبر ووايف في لندن مع سائقي سلامة",
       "url": "https://apnews.com/article/uber-robotaxi-britain-london-330871ae708637f9d7afa12d0ebce478"
     },
     {
-      "label": "NHTSA: Zoox recall 26E044, July 16, 2026",
+      "label": "NHTSA · استدعاء زوكس 26E044 في يوليو 2026",
       "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E044-2993.pdf"
     }
   ],
