@@ -29,8 +29,8 @@
   "searchIntent": "La compra de Warner Bros. Discovery se cerró el 6 de octubre. Propiedad, financiación, estudios y planes para HBO Max y Paramount+ bajo Skydance.",
   "faq": [
     {
-      "question": "¿Ha cerrado la compra de Warner Bros. por Paramount?",
-      "answer": "Sí. La operación cerró el 6 de octubre de 2026 y Warner Bros. Discovery pasó a ser una filial íntegramente participada de Skydance Corporation."
+      "question": "¿Qué pasó con la entidad jurídica Warner Bros. Discovery?",
+      "answer": "Según el documento del 6 de octubre de 2026, Warner Bros. Discovery absorbió la filial creada para la fusión y pasó a ser propiedad de Skydance."
     },
     {
       "question": "¿Quién controla el grupo?",
@@ -52,7 +52,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La gran consolidación de Hollywood ya es un hecho. Paramount cerró la adquisición de Warner Bros. Discovery el 6 de octubre de 2026. La matriz se llama ahora Skydance Corporation y WBD es su filial íntegramente participada. El cambio de propietario está completado. [Formulario 8-K del cierre](https://ir.paramount.com/static-files/7794ee1d-aac9-40d1-8d9b-9716b2cab799)"
+      "text": "El 6 de octubre de 2026, Paramount completó la compra de Warner Bros. Discovery. El documento de cierre identifica a Skydance Corporation como matriz. Warner Bros. Discovery siguió existiendo como filial íntegramente propiedad de Skydance. [Formulario 8-K del cierre](https://ir.paramount.com/static-files/7794ee1d-aac9-40d1-8d9b-9716b2cab799) [Skydance: anuncio del cierre](https://paramount.gcs-web.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating)"
     },
     {
       "type": "paragraph",

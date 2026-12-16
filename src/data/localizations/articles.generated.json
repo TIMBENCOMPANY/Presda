@@ -41400,7 +41400,7 @@
     "faq": [
       {
         "question": "هل أعلنت أبل النظارات؟",
-        "answer": "لا. يستند موعد 2027 والتصميم إلى تقارير عن خطط قيد التطوير."
+        "answer": "تحدّث تقرير بلومبرغ في 15 نوفمبر 2026 عن احتمال طرح النظارات في 2027. وكان الموعد تقديرًا نقلته الوكالة، ولم يكن إعلانًا من أبل."
       },
       {
         "question": "هل تحتوي النظارات على شاشة؟",
@@ -41549,7 +41549,7 @@
     "faq": [
       {
         "question": "¿Apple ya anunció las gafas?",
-        "answer": "No a fecha de la noticia, el 15 de noviembre de 2026. El diseño y el posible lanzamiento en 2027 proceden de información publicada por Bloomberg."
+        "answer": "El 15 de noviembre de 2026, Bloomberg informó de un posible lanzamiento en 2027. Era una previsión recogida por el medio, sin fecha de estreno anunciada por Apple."
       },
       {
         "question": "¿Se espera que tengan pantalla?",
@@ -41698,7 +41698,7 @@
     "faq": [
       {
         "question": "Apple a-t-elle annoncé les lunettes ?",
-        "answer": "Au 15 novembre 2026, date de cet article, Apple ne les avait pas annoncées. Le design et la sortie envisagée en 2027 reposent sur des informations de Bloomberg."
+        "answer": "Le 15 novembre 2026, Bloomberg évoquait un lancement possible en 2027. Cette date relevait des projets rapportés par Bloomberg et ne constituait pas une annonce d’Apple."
       },
       {
         "question": "Un écran est-il prévu ?",
@@ -152985,8 +152985,8 @@
     "title": "دي إتش إل: ثلاثة مؤسسين غيروا التوصيل الدولي",
     "seoTitle": "دي إتش إل: المؤسسون الثلاثة وصعود التوصيل السريع",
     "seoTitleAbsolute": true,
-    "description": "من نقل الوثائق عام 1969 إلى شبكة عالمية: مؤسسو دي إتش إل وتوسعها وملكيتها وأرقام مجموعة DHL الموثقة لعام 2025.",
-    "excerpt": "من نقل الوثائق عام 1969 إلى شبكة عالمية: مؤسسو دي إتش إل وتوسعها وملكيتها وأرقام مجموعة DHL الموثقة لعام 2025.",
+    "description": "بدأت دي إتش إل بنقل الوثائق في 1969. كم بلغ الربح التشغيلي لكل 100 يورو من الإيرادات في 2025 و2024؟",
+    "excerpt": "بدأت دي إتش إل بنقل الوثائق في 1969. كم بلغ الربح التشغيلي لكل 100 يورو من الإيرادات في 2025 و2024؟",
     "headlineHighlights": {
       "red": "دي إتش إل",
       "gold": "التوصيل الدولي"
@@ -152995,7 +152995,7 @@
       "دي إتش إل",
       "التوصيل الدولي"
     ],
-    "searchIntent": "من نقل الوثائق عام 1969 إلى شبكة عالمية: مؤسسو دي إتش إل وتوسعها وملكيتها وأرقام مجموعة DHL الموثقة لعام 2025.",
+    "searchIntent": "بدأت دي إتش إل بنقل الوثائق في 1969. كم بلغ الربح التشغيلي لكل 100 يورو من الإيرادات في 2025 و2024؟",
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-01",
@@ -153116,7 +153116,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يسجل التقرير السنوي لإجمالي سنة 2025 إيرادات 82.855 مليار يورو وأرباحا تشغيلية قبل الفوائد والضرائب بقيمة 6.103 مليارات. ويذكر إعلان 5 مارس 2026 انخفاض الإيرادات 1.6% وارتفاع الأرباح التشغيلية 3.7% مقارنة بـ2024. وهذه نتائج المجموعة كلها. [DHL Group · المؤشرات المالية والنتائج في التقرير السنوي لعام 2025](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/) [DHL · النتائج السنوية المنشورة في 5 مارس 2026](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html)"
+        "text": "بين 2024 و2025 تراجعت إيرادات مجموعة دي إتش إل بنسبة 1.6% من 84.186 إلى 82.855 مليار يورو. وارتفع الربح التشغيلي قبل الفوائد والضرائب بنسبة 3.7% من 5.886 إلى 6.103 مليارات يورو. وبقسمة الربح التشغيلي على الإيرادات نحصل على هامش التشغيل. فمقابل كل 100 يورو من الإيرادات حقّقت المجموعة ربحًا تشغيليًا يقارب 7.37 يورو في 2025 مقابل 6.99 يورو في 2024. وتشمل الأرقام كلّ القطاعات ومنها دي إتش إل إكسبرس. [DHL Group · المؤشرات المالية والنتائج في التقرير السنوي لعام 2025](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/) [DHL · النتائج السنوية المنشورة في 5 مارس 2026](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html)"
       },
       {
         "type": "paragraph",
@@ -153203,8 +153203,8 @@
     "title": "DHL: tres fundadores que transformaron el reparto internacional",
     "seoTitle": "DHL: tres fundadores y el auge del transporte exprés",
     "seoTitleAbsolute": true,
-    "description": "Cómo Dalsey, Hillblom y Lynn crearon DHL en 1969: expansión, compra por Deutsche Post y cifras verificadas del grupo correspondientes a 2025.",
-    "excerpt": "Cómo Dalsey, Hillblom y Lynn crearon DHL en 1969: expansión, compra por Deutsche Post y cifras verificadas del grupo correspondientes a 2025.",
+    "description": "DHL empezó a transportar documentos en 1969. ¿Qué beneficio operativo generó por cada 100 euros de ingresos en 2025 y 2024?",
+    "excerpt": "DHL empezó a transportar documentos en 1969. ¿Qué beneficio operativo generó por cada 100 euros de ingresos en 2025 y 2024?",
     "headlineHighlights": {
       "red": "DHL",
       "gold": "reparto internacional"
@@ -153213,7 +153213,7 @@
       "DHL",
       "reparto internacional"
     ],
-    "searchIntent": "Cómo Dalsey, Hillblom y Lynn crearon DHL en 1969: expansión, compra por Deutsche Post y cifras verificadas del grupo correspondientes a 2025.",
+    "searchIntent": "DHL empezó a transportar documentos en 1969. ¿Qué beneficio operativo generó por cada 100 euros de ingresos en 2025 y 2024?",
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-01",
@@ -153334,7 +153334,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Para el ejercicio 2025, el informe anual registra ingresos de 82.855 millones de euros y EBIT de 6.103 millones. El comunicado del 5 de marzo de 2026 señala una caída de ingresos del 1,6 % y un aumento del beneficio operativo del 3,7 %. Son cifras de todo el grupo. [DHL Group · Indicadores financieros y resultados del informe anual de 2025](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/) [DHL · Resultados anuales del 5 de marzo de 2026](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html)"
+        "text": "Entre 2024 y 2025, los ingresos de DHL Group cayeron un 1,6 %, de 84.186 a 82.855 millones de euros. El beneficio operativo (EBIT) aumentó un 3,7 %, de 5.886 a 6.103 millones. Al dividir el EBIT por los ingresos se obtiene el margen. Por cada 100 euros de ingresos, el grupo generó unos 7,37 euros de beneficio operativo en 2025, frente a 6,99 euros en 2024. Las cifras incluyen todas las divisiones, entre ellas DHL Express. [DHL Group · Indicadores financieros y resultados del informe anual de 2025](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/) [DHL · Resultados anuales del 5 de marzo de 2026](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html)"
       },
       {
         "type": "paragraph",
@@ -153421,8 +153421,8 @@
     "title": "DHL : trois fondateurs qui ont transformé la livraison internationale",
     "seoTitle": "DHL : trois fondateurs et l’essor de la livraison express",
     "seoTitleAbsolute": true,
-    "description": "De la livraison de documents en 1969 au réseau mondial : les fondateurs de DHL, son expansion, son rachat et les résultats vérifiés du groupe en 2025.",
-    "excerpt": "De la livraison de documents en 1969 au réseau mondial : les fondateurs de DHL, son expansion, son rachat et les résultats vérifiés du groupe en 2025.",
+    "description": "DHL a commencé par transporter des documents en 1969. Quel bénéfice d’exploitation pour 100 € de ventes en 2025 et 2024 ?",
+    "excerpt": "DHL a commencé par transporter des documents en 1969. Quel bénéfice d’exploitation pour 100 € de ventes en 2025 et 2024 ?",
     "headlineHighlights": {
       "red": "DHL",
       "gold": "livraison internationale"
@@ -153431,7 +153431,7 @@
       "DHL",
       "livraison internationale"
     ],
-    "searchIntent": "De la livraison de documents en 1969 au réseau mondial : les fondateurs de DHL, son expansion, son rachat et les résultats vérifiés du groupe en 2025.",
+    "searchIntent": "DHL a commencé par transporter des documents en 1969. Quel bénéfice d’exploitation pour 100 € de ventes en 2025 et 2024 ?",
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-01",
@@ -153552,7 +153552,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Pour l’exercice 2025, le rapport annuel indique 82,855 milliards d’euros de chiffre d’affaires et 6,103 milliards d’EBIT. Le communiqué du 5 mars 2026 précise une baisse des revenus de 1,6 % et une hausse du résultat opérationnel de 3,7 %. Il s’agit du groupe entier. [DHL Group · Indicateurs financiers et résultats du rapport annuel 2025](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/) [DHL · Résultats annuels publiés le 5 mars 2026](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html)"
+        "text": "Entre 2024 et 2025, le chiffre d’affaires de DHL Group a reculé de 1,6 %, de 84,186 à 82,855 milliards d’euros. Le résultat d’exploitation (EBIT) a progressé de 3,7 %, de 5,886 à 6,103 milliards. En divisant le résultat d’exploitation par le chiffre d’affaires, on obtient la marge. Pour 100 € de ventes, le groupe dégageait environ 7,37 € de bénéfice d’exploitation en 2025, contre 6,99 € en 2024. Ces chiffres couvrent toutes les divisions, dont DHL Express. [DHL Group · Indicateurs financiers et résultats du rapport annuel 2025](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/) [DHL · Résultats annuels publiés le 5 mars 2026](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html)"
       },
       {
         "type": "paragraph",
@@ -170579,8 +170579,8 @@
     },
     "title": "إد شيران في تشيلي : جدل بشأن قمصان بالستينو",
     "seoTitle": "حفل إد شيران في تشيلي واتهامات منع قمصان بالستينو",
-    "description": "اتهم مشجعون الأمن بعرقلة دخولهم بملابس بالستينو في حفل 21 نوفمبر 2026. النادي يطلب تفسيرا، والمنظم يقول إنهم دخلوا لاحقا.",
-    "excerpt": "اتهم مشجعون الأمن بعرقلة دخولهم بملابس بالستينو في حفل 21 نوفمبر 2026. النادي يطلب تفسيرا، والمنظم يقول إنهم دخلوا لاحقا.",
+    "description": "قال مشجعون إن ارتداء قمصان بالستينو عرقل دخولهم حفل إد شيران في تشيلي يوم 21 نوفمبر 2026. وذكرت شركة دي جي ميديوس المنظّمة أنهم دخلوا في النهاية.",
+    "excerpt": "قال مشجعون إن ارتداء قمصان بالستينو عرقل دخولهم حفل إد شيران في تشيلي يوم 21 نوفمبر 2026. وذكرت شركة دي جي ميديوس المنظّمة أنهم دخلوا في النهاية.",
     "headlineHighlights": {
       "red": "إد شيران",
       "gold": "بالستينو"
@@ -170589,7 +170589,7 @@
       "إد شيران",
       "بالستينو"
     ],
-    "searchIntent": "اتهم مشجعون الأمن بعرقلة دخولهم بملابس بالستينو في حفل 21 نوفمبر 2026. النادي يطلب تفسيرا، والمنظم يقول إنهم دخلوا لاحقا.",
+    "searchIntent": "قال مشجعون إن ارتداء قمصان بالستينو عرقل دخولهم حفل إد شيران في تشيلي يوم 21 نوفمبر 2026. وذكرت شركة دي جي ميديوس المنظّمة أنهم دخلوا في النهاية.",
     "category": "Paparazzi",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-24",
@@ -170760,8 +170760,8 @@
     },
     "title": "ED SHEERAN EN CHILE: POLÉMICA POR LAS CAMISETAS DE PALESTINO",
     "seoTitle": "Ed Sheeran en Chile: denuncias por camisetas de Palestino",
-    "description": "Fans denunciaron restricciones por ropa de Palestino el 21 de noviembre de 2026. El club pide explicaciones; el promotor dice que finalmente entraron.",
-    "excerpt": "Fans denunciaron restricciones por ropa de Palestino el 21 de noviembre de 2026. El club pide explicaciones; el promotor dice que finalmente entraron.",
+    "description": "Hinchas con camisetas de Palestino denunciaron trabas en el concierto de Ed Sheeran en Chile del 21 de noviembre de 2026. DG Medios dice que al final entraron.",
+    "excerpt": "Hinchas con camisetas de Palestino denunciaron trabas en el concierto de Ed Sheeran en Chile del 21 de noviembre de 2026. DG Medios dice que al final entraron.",
     "headlineHighlights": {
       "red": "ED SHEERAN",
       "gold": "PALESTINO"
@@ -170770,7 +170770,7 @@
       "ED SHEERAN",
       "PALESTINO"
     ],
-    "searchIntent": "Fans denunciaron restricciones por ropa de Palestino el 21 de noviembre de 2026. El club pide explicaciones; el promotor dice que finalmente entraron.",
+    "searchIntent": "Hinchas con camisetas de Palestino denunciaron trabas en el concierto de Ed Sheeran en Chile del 21 de noviembre de 2026. DG Medios dice que al final entraron.",
     "category": "Paparazzi",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-24",
@@ -170941,8 +170941,8 @@
     },
     "title": "ED SHEERAN AU CHILI : POLÉMIQUE AUTOUR DES MAILLOTS DE PALESTINO",
     "seoTitle": "Ed Sheeran au Chili : les accusations liées aux maillots Palestino",
-    "description": "Des fans dénoncent des restrictions liées aux maillots Palestino le 21 novembre 2026. Le club réclame des réponses ; le promoteur dit qu’ils sont entrés.",
-    "excerpt": "Des fans dénoncent des restrictions liées aux maillots Palestino le 21 novembre 2026. Le club réclame des réponses ; le promoteur dit qu’ils sont entrés.",
+    "description": "Des fans en maillot de Palestino signalent des difficultés à entrer au concert chilien d’Ed Sheeran du 21 novembre 2026. Selon DG Medios, ils ont pu entrer.",
+    "excerpt": "Des fans en maillot de Palestino signalent des difficultés à entrer au concert chilien d’Ed Sheeran du 21 novembre 2026. Selon DG Medios, ils ont pu entrer.",
     "headlineHighlights": {
       "red": "ED SHEERAN",
       "gold": "PALESTINO"
@@ -170951,7 +170951,7 @@
       "ED SHEERAN",
       "PALESTINO"
     ],
-    "searchIntent": "Des fans dénoncent des restrictions liées aux maillots Palestino le 21 novembre 2026. Le club réclame des réponses ; le promoteur dit qu’ils sont entrés.",
+    "searchIntent": "Des fans en maillot de Palestino signalent des difficultés à entrer au concert chilien d’Ed Sheeran du 21 novembre 2026. Selon DG Medios, ils ont pu entrer.",
     "category": "Paparazzi",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-24",
@@ -343596,7 +343596,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يظهر شكل الصليب في كنيسة بيتي غيورغيس بوضوح لمن يقف على سطح الأرض عند حافة الخندق. وحين يقترب الزائر من المدخل عبر المسار السفلي، يرى الجدران والممر قبل أن تتاح له رؤية هيئة السقف كاملة. تكشف كل زاوية جانباً من تصميم البناء. فمن الأعلى يظهر توزيع أجزائه، ومن الأسفل يتضح كيف يصل المصلّون إلى الباب وما موقع الكنيسة بالنسبة إلى الصخر المحيط. وتفيد الزاويتان أيضاً في فهم أعمال الحفظ. فالمياه المتدفقة على منحدر قد تتجمع في الفراغات المحفورة حول الكنائس. وأي عمل يغيّر انسيابها أو حركة الناس قد يؤدي إلى آثار تتجاوز المكان الذي تجري فيه الأشغال مباشرة. لذلك تهم دراسة الممرات والصخور المحيطة إلى جانب فحص السقوف والجدران نفسها. وقد شمل إدراج الموقع في قائمة التراث العالمي سنة 1978 مجموعة الكنائس في سياقها. ويعيش هذا السياق اليوم مع استمرار الصلاة والحج، إذ يمر أهل المنطقة والزوار في بعض المسارات نفسها لأسباب مختلفة. ومن ثم فإن تغيير طريق الوصول يعني أكثر من تعديل في خريطة الزيارة. فقد يغيّر حركة الحجاج في أيام العبادة أو ترتيب الدخول إلى مبنى ما. ويتطلب تقدير أثره النظر إلى استعمال المسارات وإلى علاقتها بطبيعة الأرض وتجمع المياه في المواسم المختلفة. [اليونسكو، كنائس لاليبيلا المحفورة في الصخر](https://whc.unesco.org/en/list/18/) [UNESCO · البعثة الاستشارية إلى لاليبيلا](https://whc.unesco.org/document/169702)"
+        "text": "أدرجت اليونسكو كنائس لاليبيلا الإحدى عشرة المحفورة في الصخر على قائمة التراث العالمي عام 1978. وفي كنيسة بيتي غيورغيس يظهر الصليب الذي يرسمه السقف بوضوح من حافة الخندق على الهضبة. وعند النزول نحو الباب تملأ الجدران والممرّ مجال الرؤية. وللمنظورين أهميتهما في صون الموقع، فالمياه المنحدرة من الهضبة قد تتجمّع حول الكنيسة، وقد يؤثّر تغيير قنوات التصريف في المسارات التي يسلكها المصلّون. [اليونسكو، كنائس لاليبيلا المحفورة في الصخر](https://whc.unesco.org/en/list/18/) [UNESCO · البعثة الاستشارية إلى لاليبيلا](https://whc.unesco.org/document/169702)"
       },
       {
         "type": "paragraph",
@@ -343781,7 +343781,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La cruz de Biete Ghiorgis se distingue especialmente bien desde el borde superior de la excavación. Al avanzar hacia la entrada, lo que primero se aprecia son las paredes y el pasadizo. Desde la superficie se lee la planta del edificio. Desde abajo se entiende el trayecto que permite llegar hasta él. Ambos puntos de vista ayudan a explicar por qué la conservación debe incluir la roca que rodea las iglesias. El agua que baja por una ladera puede acumularse en los espacios excavados y una obra que altera el drenaje o la circulación puede tener efectos más allá del lugar en el que se interviene. La inscripción en la Lista del Patrimonio Mundial en 1978 reconoció el conjunto. Al valorar su conservación conviene prestar atención a los caminos, al estado de las superficies expuestas y al funcionamiento de cada iglesia como lugar de culto. Una barrera o un paso nuevo repercuten en las personas que acuden a rezar o participan en celebraciones religiosas, además de cambiar la experiencia de los visitantes. [UNESCO, iglesias excavadas en la roca de Lalibela](https://whc.unesco.org/en/list/18/) [UNESCO · Misión consultiva en Lalibela](https://whc.unesco.org/document/169702)"
+        "text": "En 1978, la UNESCO inscribió las once iglesias excavadas en la roca de Lalibela en la Lista del Patrimonio Mundial. En Biete Ghiorgis, la cruz del techo se aprecia mejor desde el borde de la zanja. Al bajar hacia la puerta, las paredes y el pasadizo ocupan la vista. Ambas perspectivas ayudan a entender la conservación. El agua que baja de la meseta puede acumularse al pie de la iglesia y modificar el drenaje puede afectar a los caminos de los fieles. [UNESCO, iglesias excavadas en la roca de Lalibela](https://whc.unesco.org/en/list/18/) [UNESCO · Misión consultiva en Lalibela](https://whc.unesco.org/document/169702)"
       },
       {
         "type": "paragraph",
@@ -343966,7 +343966,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La croix de Biete Ghiorgis se distingue particulièrement bien depuis le plateau, au-dessus de la tranchée. En approchant par l’accès à la porte, on voit surtout les parois et le passage qui mène à l’église. Ces points de vue renseignent sur deux aspects du même édifice. Le premier montre le dessin d’ensemble, tandis que le second révèle la relation entre la façade et la circulation des fidèles. Cette relation importe également pour la conservation. Les eaux qui descendent une pente peuvent s’accumuler dans les espaces creusés autour des bâtiments. Un ouvrage qui modifie l’écoulement ou le passage des visiteurs peut donc avoir des effets en dehors de la zone directement traitée. L’inscription au patrimoine mondial en 1978 porte sur l’ensemble des églises et leur environnement. Pour comprendre la protection du site, il faut regarder comment le relief, les chemins et les lieux de culte s’articulent. Les besoins des fidèles qui fréquentent les églises restent eux aussi présents dans les décisions relatives aux accès. [UNESCO, églises creusées dans le roc à Lalibela](https://whc.unesco.org/en/list/18/) [UNESCO · Mission consultative à Lalibela](https://whc.unesco.org/document/169702)"
+        "text": "En 1978, l’UNESCO a inscrit les onze églises creusées dans le roc de Lalibela au patrimoine mondial. À Biete Ghiorgis, on distingue mieux la croix du toit depuis le plateau, au bord de la tranchée. En descendant vers la porte, on voit surtout le passage et les parois. Ces deux points de vue éclairent les enjeux de conservation. L’eau du plateau peut s’accumuler au pied de l’église et la modification des rigoles peut affecter les chemins des fidèles. [UNESCO, églises creusées dans le roc à Lalibela](https://whc.unesco.org/en/list/18/) [UNESCO · Mission consultative à Lalibela](https://whc.unesco.org/document/169702)"
       },
       {
         "type": "paragraph",
@@ -459055,8 +459055,8 @@
     "searchIntent": "اكتمل الاستحواذ على وارنر براذرز ديسكفري في 6 أكتوبر. تعرف على ملكية سكاي دانس وتمويلها واستوديوهاتها وخطط HBO Max وParamount+.",
     "faq": [
       {
-        "question": "هل اكتمل الاستحواذ على وارنر براذرز؟",
-        "answer": "نعم. أغلقت الصفقة في 6 أكتوبر 2026، وأصبحت وارنر براذرز ديسكفري شركة تابعة مملوكة بالكامل لسكاي دانس كوربوريشن."
+        "question": "ماذا حدث للكيان القانوني لوارنر براذرز ديسكفري؟",
+        "answer": "وفق إفصاح 6 أكتوبر 2026 اندمجت الشركة التابعة المخصّصة لإتمام الصفقة في وارنر براذرز ديسكفري، التي استمرّت تحت ملكية سكاي دانس."
       },
       {
         "question": "من يسيطر على المجموعة؟",
@@ -459078,7 +459078,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "اكتملت أحدث صفقات التكتل الكبرى في هوليوود. أغلقت باراماونت الاستحواذ على وارنر براذرز ديسكفري في 6 أكتوبر 2026. وأصبح اسم الشركة الأم سكاي دانس كوربوريشن، فيما صارت WBD شركة تابعة مملوكة لها بالكامل. انتقال الملكية حدث بالفعل. [إفصاح الإغلاق 8-K](https://ir.paramount.com/static-files/7794ee1d-aac9-40d1-8d9b-9716b2cab799)"
+        "text": "أتمّت باراماونت الاستحواذ على وارنر براذرز ديسكفري في 6 أكتوبر 2026. ويحدّد إفصاح إغلاق الصفقة شركة سكاي دانس كوربوريشن بوصفها الشركة الأم. واحتفظت وارنر براذرز ديسكفري بكيانها القانوني شركةً تابعة مملوكة بالكامل لسكاي دانس. [إفصاح الإغلاق 8-K](https://ir.paramount.com/static-files/7794ee1d-aac9-40d1-8d9b-9716b2cab799) [سكاي دانس: إعلان الإتمام](https://paramount.gcs-web.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating)"
       },
       {
         "type": "paragraph",
@@ -459247,8 +459247,8 @@
     "searchIntent": "La compra de Warner Bros. Discovery se cerró el 6 de octubre. Propiedad, financiación, estudios y planes para HBO Max y Paramount+ bajo Skydance.",
     "faq": [
       {
-        "question": "¿Ha cerrado la compra de Warner Bros. por Paramount?",
-        "answer": "Sí. La operación cerró el 6 de octubre de 2026 y Warner Bros. Discovery pasó a ser una filial íntegramente participada de Skydance Corporation."
+        "question": "¿Qué pasó con la entidad jurídica Warner Bros. Discovery?",
+        "answer": "Según el documento del 6 de octubre de 2026, Warner Bros. Discovery absorbió la filial creada para la fusión y pasó a ser propiedad de Skydance."
       },
       {
         "question": "¿Quién controla el grupo?",
@@ -459270,7 +459270,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La gran consolidación de Hollywood ya es un hecho. Paramount cerró la adquisición de Warner Bros. Discovery el 6 de octubre de 2026. La matriz se llama ahora Skydance Corporation y WBD es su filial íntegramente participada. El cambio de propietario está completado. [Formulario 8-K del cierre](https://ir.paramount.com/static-files/7794ee1d-aac9-40d1-8d9b-9716b2cab799)"
+        "text": "El 6 de octubre de 2026, Paramount completó la compra de Warner Bros. Discovery. El documento de cierre identifica a Skydance Corporation como matriz. Warner Bros. Discovery siguió existiendo como filial íntegramente propiedad de Skydance. [Formulario 8-K del cierre](https://ir.paramount.com/static-files/7794ee1d-aac9-40d1-8d9b-9716b2cab799) [Skydance: anuncio del cierre](https://paramount.gcs-web.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating)"
       },
       {
         "type": "paragraph",
@@ -459439,8 +459439,8 @@
     "searchIntent": "Le rachat de Warner Bros. Discovery a été finalisé le 6 octobre. Actionnariat, financement, studios et projets pour HBO Max et Paramount+ expliqués.",
     "faq": [
       {
-        "question": "Le rachat de Warner Bros. par Paramount est-il finalisé ?",
-        "answer": "Oui. Il a été finalisé le 6 octobre 2026. Warner Bros. Discovery est devenue une filiale à 100 % de Skydance Corporation."
+        "question": "Qu’est devenue la société Warner Bros. Discovery sur le plan juridique ?",
+        "answer": "Selon le document du 6 octobre 2026, Warner Bros. Discovery a absorbé la filiale créée pour la fusion et a poursuivi son activité sous le contrôle de Skydance."
       },
       {
         "question": "Qui contrôle le nouveau groupe ?",
@@ -459462,7 +459462,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le dernier grand rapprochement de Hollywood est finalisé. Paramount a achevé le rachat de Warner Bros. Discovery le 6 octobre 2026. La société mère s’appelle désormais Skydance Corporation, dont WBD est une filiale à 100 %. Le changement de propriétaire est effectif. [Formulaire 8-K de finalisation](https://ir.paramount.com/static-files/7794ee1d-aac9-40d1-8d9b-9716b2cab799)"
+        "text": "Le 6 octobre 2026, Paramount a finalisé le rachat de Warner Bros. Discovery. Le document de clôture identifie Skydance Corporation comme société mère. Warner Bros. Discovery a conservé son existence juridique en tant que filiale détenue intégralement par Skydance. [Formulaire 8-K de finalisation](https://ir.paramount.com/static-files/7794ee1d-aac9-40d1-8d9b-9716b2cab799) [Skydance : annonce de finalisation](https://paramount.gcs-web.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating)"
       },
       {
         "type": "paragraph",
@@ -543747,8 +543747,8 @@
     },
     "title": "سبيس إكس وتسلا تنهيان محادثات الاندماج",
     "seoTitle": "سبيس إكس وتسلا تنهيان محادثات الاندماج",
-    "description": "أعلنت سبيس إكس وتسلا في 7 ديسمبر 2026 انتهاء المفاوضات بسبب خلافات شملت تقييم الشركتين.",
-    "excerpt": "أعلنت سبيس إكس وتسلا في 7 ديسمبر 2026 انتهاء المفاوضات بسبب خلافات شملت تقييم الشركتين.",
+    "description": "في 7 ديسمبر 2026 أفصحت تسلا وسبيس إكس عن تعذّر اتفاق لجنتيهما على شروط الاندماج، ومنها كيفية تقييم الشركتين.",
+    "excerpt": "في 7 ديسمبر 2026 أفصحت تسلا وسبيس إكس عن تعذّر اتفاق لجنتيهما على شروط الاندماج، ومنها كيفية تقييم الشركتين.",
     "headlineHighlights": {
       "red": "سبيس إكس وتسلا",
       "gold": "محادثات الاندماج"
@@ -543757,7 +543757,7 @@
       "سبيس إكس وتسلا",
       "محادثات الاندماج"
     ],
-    "searchIntent": "أعلنت سبيس إكس وتسلا في 7 ديسمبر 2026 انتهاء المفاوضات بسبب خلافات شملت تقييم الشركتين.",
+    "searchIntent": "في 7 ديسمبر 2026 أفصحت تسلا وسبيس إكس عن تعذّر اتفاق لجنتيهما على شروط الاندماج، ومنها كيفية تقييم الشركتين.",
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-13",
@@ -543852,8 +543852,8 @@
     },
     "title": "SpaceX y Tesla ponen fin a las negociaciones de fusión",
     "seoTitle": "SpaceX y Tesla ponen fin a las negociaciones de fusión",
-    "description": "El 7 de diciembre de 2026, SpaceX y Tesla anunciaron el fin de las negociaciones. Uno de los desacuerdos fue la valoración de las empresas.",
-    "excerpt": "El 7 de diciembre de 2026, SpaceX y Tesla anunciaron el fin de las negociaciones. Uno de los desacuerdos fue la valoración de las empresas.",
+    "description": "El 7 de diciembre de 2026, Tesla y SpaceX comunicaron que sus comités no lograron acordar las condiciones de la fusión, incluida la valoración de las empresas.",
+    "excerpt": "El 7 de diciembre de 2026, Tesla y SpaceX comunicaron que sus comités no lograron acordar las condiciones de la fusión, incluida la valoración de las empresas.",
     "headlineHighlights": {
       "red": "SpaceX y Tesla",
       "gold": "fusión"
@@ -543862,7 +543862,7 @@
       "SpaceX y Tesla",
       "fusión"
     ],
-    "searchIntent": "El 7 de diciembre de 2026, SpaceX y Tesla anunciaron el fin de las negociaciones. Uno de los desacuerdos fue la valoración de las empresas.",
+    "searchIntent": "El 7 de diciembre de 2026, Tesla y SpaceX comunicaron que sus comités no lograron acordar las condiciones de la fusión, incluida la valoración de las empresas.",
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-13",
@@ -543957,8 +543957,8 @@
     },
     "title": "SpaceX et Tesla mettent fin aux discussions sur leur fusion",
     "seoTitle": "SpaceX et Tesla mettent fin aux discussions sur leur fusion",
-    "description": "Le 7 décembre 2026, SpaceX et Tesla ont annoncé la fin des négociations. Les points de désaccord portaient notamment sur la valorisation des entreprises.",
-    "excerpt": "Le 7 décembre 2026, SpaceX et Tesla ont annoncé la fin des négociations. Les points de désaccord portaient notamment sur la valorisation des entreprises.",
+    "description": "Le 7 décembre 2026, Tesla et SpaceX ont annoncé que leurs comités ne s’étaient pas entendus sur les conditions de la fusion, notamment la valorisation.",
+    "excerpt": "Le 7 décembre 2026, Tesla et SpaceX ont annoncé que leurs comités ne s’étaient pas entendus sur les conditions de la fusion, notamment la valorisation.",
     "headlineHighlights": {
       "red": "SpaceX et Tesla",
       "gold": "fusion"
@@ -543967,7 +543967,7 @@
       "SpaceX et Tesla",
       "fusion"
     ],
-    "searchIntent": "Le 7 décembre 2026, SpaceX et Tesla ont annoncé la fin des négociations. Les points de désaccord portaient notamment sur la valorisation des entreprises.",
+    "searchIntent": "Le 7 décembre 2026, Tesla et SpaceX ont annoncé que leurs comités ne s’étaient pas entendus sur les conditions de la fusion, notamment la valorisation.",
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-13",
@@ -619745,7 +619745,7 @@
       },
       {
         "type": "paragraph",
-        "text": "بدأت قصة لعب ألونسو مع ريال سوسيداد، حيث جاء عبر بيئة كرة القدم الباسكية وأصبح قائد الفريق الأول. لقد منحه ليفربول مسرحًا عالميًا. لقد كان جزءًا من الفريق الفائز بدوري أبطال أوروبا موسم 2004/2005 ولا يزال مرتبطًا بواحدة من أكثر النهائيات الأوروبية دراماتيكية على الإطلاق. أضاف ريال مدريد طبقة أخرى: ألقاب الدوري الإسباني وكأس الملك ودوري أبطال أوروبا 2013-2014. أكمل بايرن ميونيخ مسيرته مع أندية النخبة بفوزه بثلاثة ألقاب في الدوري الألماني قبل أن يعتزل كلاعب في عام 2017."
+        "text": "انتقل تشابي ألونسو من ريال سوسيداد إلى ليفربول. وفي نهائي دوري أبطال أوروبا لموسم 2004/05 في إسطنبول، تابع الكرة بعد تصدّي الحارس لركلة الجزاء التي سدّدها، فسجّل هدف التعادل 3–3 أمام ميلان. وفاز مع ريال مدريد بالدوري وكأس الملك مرتين ودوري أبطال أوروبا لموسم 2013/14. واختتم مسيرته لاعبًا مع بايرن ميونيخ عام 2017. [ليفربول · هدف التعادل لألونسو في إسطنبول](https://www.liverpoolfc.com/news/liverpools-greatest-no54-xabi-alonso) [ريال مدريد: ملف تعريف أسطورة النادي تشابي ألونسو](https://www.realmadrid.com/en-US/the-club/history/football-legends/xabier-alonso-olano)"
       },
       {
         "type": "paragraph",
@@ -619772,7 +619772,7 @@
             "2004-2009",
             "ليفربول",
             "لاعب",
-            "فاز بدوري أبطال أوروبا موسم 2004/2005 وأصبح مرجعًا لخط الوسط في عصر الدوري الإنجليزي الممتاز"
+            "فاز بدوري أبطال أوروبا في موسم 2004/05 وسجّل هدف التعادل في النهائي أمام ميلان."
           ],
           [
             "2009-2014",
@@ -620123,6 +620123,10 @@
       {
         "label": "الجارديان: تشيلسي في محادثات بشأن إميليانو مارتينيز",
         "url": "https://www.theguardian.com/football/2026/aug/26/chelsea-emiliano-martinez-aston-villa-goalkeeper"
+      },
+      {
+        "label": "ليفربول · هدف التعادل لألونسو في إسطنبول",
+        "url": "https://www.liverpoolfc.com/news/liverpools-greatest-no54-xabi-alonso"
       }
     ],
     "faq": [
@@ -620224,7 +620228,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La historia de Alonso como jugador profesional comenzó en la Real Sociedad, donde pasó por el entorno del fútbol vasco y llegó a ser líder del primer equipo. Liverpool le dio un escenario global. Formó parte del equipo que ganó la Liga de Campeones 2004/05 y sigue asociado a una de las finales europeas más dramáticas jamás disputadas. El Real Madrid añadió otro estrato: LaLiga, Copa del Rey y la Liga de Campeones 2013/14. El Bayern de Múnich completó el arco de clubes de élite con tres títulos de la Bundesliga antes de retirarse como jugador en 2017."
+        "text": "Xabi Alonso pasó de la Real Sociedad al Liverpool. En la final de la Liga de Campeones 2004/05 en Estambul, recogió el rechace de su penalti para marcar el 3–3 ante el Milan. Con el Real Madrid ganó la Liga, dos Copas del Rey y la Liga de Campeones 2013/14. Terminó su carrera como jugador en el Bayern de Múnich en 2017. [Liverpool FC · El empate de Alonso en Estambul](https://www.liverpoolfc.com/news/liverpools-greatest-no54-xabi-alonso) [Real Madrid: perfil de la leyenda del club Xabi Alonso](https://www.realmadrid.com/en-US/the-club/history/football-legends/xabier-alonso-olano)"
       },
       {
         "type": "paragraph",
@@ -620602,6 +620606,10 @@
       {
         "label": "The Guardian: Chelsea en conversaciones sobre Emiliano Martínez",
         "url": "https://www.theguardian.com/football/2026/aug/26/chelsea-emiliano-martinez-aston-villa-goalkeeper"
+      },
+      {
+        "label": "Liverpool FC · El empate de Alonso en Estambul",
+        "url": "https://www.liverpoolfc.com/news/liverpools-greatest-no54-xabi-alonso"
       }
     ],
     "faq": [
@@ -620703,7 +620711,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La carrière professionnelle d'Alonso a commencé à la Real Sociedad, où il a traversé le milieu du football basque et est devenu leader de l'équipe première. Liverpool lui a offert une scène mondiale. Il faisait partie de l'équipe vainqueur de la Ligue des champions 2004/05 et reste associé à l'une des finales européennes les plus dramatiques jamais disputées. Le Real Madrid a ajouté une autre couche : la Liga, les trophées de la Copa del Rey et la Ligue des Champions 2013/14. Le Bayern Munich a complété l'arc des clubs d'élite avec trois titres de Bundesliga avant de prendre sa retraite en tant que joueur en 2017."
+        "text": "Xabi Alonso a quitté la Real Sociedad pour Liverpool. En finale de la Ligue des champions 2004/05 à Istanbul, il a repris le ballon après son penalty repoussé pour égaliser à 3–3 face à l’AC Milan. Avec le Real Madrid, il a remporté le championnat, deux Coupes du Roi et la Ligue des champions 2013/14. Il a terminé sa carrière de joueur au Bayern Munich en 2017. [Liverpool FC · Égalisation d’Alonso à Istanbul](https://www.liverpoolfc.com/news/liverpools-greatest-no54-xabi-alonso) [Real Madrid : profil de la légende du club Xabi Alonso](https://www.realmadrid.com/en-US/the-club/history/football-legends/xabier-alonso-olano)"
       },
       {
         "type": "paragraph",
@@ -621081,6 +621089,10 @@
       {
         "label": "The Guardian : Chelsea en pourparlers sur Emiliano Martinez",
         "url": "https://www.theguardian.com/football/2026/aug/26/chelsea-emiliano-martinez-aston-villa-goalkeeper"
+      },
+      {
+        "label": "Liverpool FC · Égalisation d’Alonso à Istanbul",
+        "url": "https://www.liverpoolfc.com/news/liverpools-greatest-no54-xabi-alonso"
       }
     ],
     "faq": [

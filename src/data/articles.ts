@@ -29514,7 +29514,7 @@ export const articles: Article[] = [
       "For wider context, read PRESDA's [Sport coverage](/category/sport/), our profile of [Football's Greatest Generation](/articles/the-last-dance-footballs-greatest-generation/) and the Morocco-era player profiles on [Achraf Hakimi](/articles/achraf-hakimi-king-of-africa/) and [Yassine Bounou](/articles/yassine-bounou-africas-safest-hands/).",
       "## Who Is Xabi Alonso?",
       "Xabi Alonso is one of the defining midfielders of the 21st century. He was never the loudest footballer on the pitch, but he was often the player who controlled the emotional speed of the match. His passes changed the angle of attacks. His positioning protected teams before danger became visible. His career turned the deep midfielder into a role of rhythm, control and authority.",
-      "Alonso's senior playing story began at Real Sociedad, where he came through the Basque football environment and became a first-team leader. Liverpool gave him a global stage. He was part of the 2004/05 Champions League-winning side and remains associated with one of the most dramatic European finals ever played. Real Madrid added another layer: LaLiga, Copa del Rey trophies and the 2013/14 Champions League. Bayern Munich completed the elite-club arc with three Bundesliga titles before he retired as a player in 2017.",
+      "Xabi Alonso moved from Real Sociedad to Liverpool. In the 2004/05 Champions League final in Istanbul, he followed up his saved penalty to make it 3–3 against AC Milan. At Real Madrid he won the league, two Copa del Rey finals and the 2013/14 Champions League. He ended his playing career at Bayern Munich in 2017. [Liverpool FC · Alonso’s equaliser in Istanbul](https://www.liverpoolfc.com/news/liverpools-greatest-no54-xabi-alonso) [Real Madrid: Xabi Alonso club legend profile](https://www.realmadrid.com/en-US/the-club/history/football-legends/xabier-alonso-olano)",
       "For Spain, Alonso belonged to the national team's golden era. FIFA and Real Madrid profile him with 114 Spain caps, and his international honors include UEFA EURO 2008, the 2010 FIFA World Cup and UEFA EURO 2012. That Spain side was built on patience, technical superiority and positional understanding. It is impossible to understand Alonso the coach without understanding that education.",
       "[[XABI_ALONSO_CAREER_TIMELINE_TABLE]]",
       "## From Player To Coach",
@@ -29613,6 +29613,10 @@ export const articles: Article[] = [
       {
         "name": "The Guardian: Chelsea in talks over Emiliano Martinez",
         "url": "https://www.theguardian.com/football/2026/aug/26/chelsea-emiliano-martinez-aston-villa-goalkeeper"
+      },
+      {
+        "name": "Liverpool FC · Alonso’s equaliser in Istanbul",
+        "url": "https://www.liverpoolfc.com/news/liverpools-greatest-no54-xabi-alonso"
       }
     ],
     "tags": [

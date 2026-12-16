@@ -31,7 +31,7 @@ export const paramountWarnerArticle: Article = {
   ],
   "relatedSlugs": [],
   "content": [
-    "Hollywood’s latest consolidation is complete. Paramount closed its acquisition of Warner Bros. Discovery on October 6, 2026. The parent is now Skydance Corporation, and WBD is its wholly owned subsidiary. This is a completed change of ownership, not an agreement awaiting closing. [Closing Form 8-K](https://ir.paramount.com/static-files/7794ee1d-aac9-40d1-8d9b-9716b2cab799)",
+    "On October 6, 2026, Paramount completed its acquisition of Warner Bros. Discovery. The closing filing identifies Skydance Corporation as the parent company. Warner Bros. Discovery survived the merger as a wholly owned subsidiary. [Closing Form 8-K](https://ir.paramount.com/static-files/7794ee1d-aac9-40d1-8d9b-9716b2cab799) [Skydance: completion announcement](https://paramount.gcs-web.com/news-releases/news-release-details/paramount-completes-acquisition-warner-bros-discovery-creating)",
     "The mountain and the shield now answer to the same corporate leadership. Their shared ownership brings film, television, streaming, news and sports into one group. It does not mean that the Paramount and Warner Bros. studio identities have vanished, or that every service has already become one product.",
     "## ONE PARENT, A LARGE COLLECTION OF BRANDS",
     "The portfolio includes Paramount Pictures, Warner Bros., New Line and DC Studios; HBO and HBO Max; Paramount+ and Pluto TV; CBS and CNN; and brands including Nickelodeon, MTV, Discovery, HGTV and Cartoon Network. Film and television production sit alongside subscription, advertising and licensing businesses. [SEC: agreement and asset portfolio](https://www.sec.gov/Archives/edgar/data/2041610/000110465926021911/tm2533570d75_ex99-1.htm)",
@@ -94,8 +94,8 @@ export const paramountWarnerArticle: Article = {
   ],
   "faq": [
     {
-      "question": "Has the Paramount and Warner Bros. deal closed?",
-      "answer": "Yes. The acquisition closed on October 6, 2026, with Warner Bros. Discovery becoming a wholly owned subsidiary of Skydance Corporation."
+      "question": "What happened to the Warner Bros. Discovery legal entity?",
+      "answer": "Under the October 6, 2026 filing, the merger subsidiary was absorbed into Warner Bros. Discovery, which continued under Skydance ownership."
     },
     {
       "question": "Who controls the combined company?",
