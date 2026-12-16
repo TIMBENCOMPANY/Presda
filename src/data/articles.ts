@@ -11926,7 +11926,7 @@ export const articles: Article[] = [
     "slug": "morocco-history-dynasties-kingdom-independence",
     "title": "MOROCCO: HOW A KINGDOM SURVIVED DYNASTIES, EMPIRES AND COLONIAL POWERS",
     "seoTitle": "History of Morocco: Dynasties, Empire and Independence",
-    "metaDescription": "Explore Morocco’s history from Amazigh roots and imperial dynasties to colonial rule and independence, with the Rif War and the nuanced 1777 U.S. story.",
+    "metaDescription": "Morocco’s history from its Amazigh roots and imperial cities to the Rif War, the protectorates and independence in 1956.",
     "schemaType": "Article",
     "headlineHighlights": {
       "red": "MOROCCO",
@@ -11935,7 +11935,7 @@ export const articles: Article[] = [
     "excerpt": "From Amazigh roots and the imperial cities of Fez and Marrakech to the Rif War and independence: how Morocco repeatedly rebuilt royal authority through conquest, diplomacy and adaptation.",
     "category": "History",
     "date": "2026-09-16",
-    "lastUpdated": "2026-09-16",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/morocco-history-dynasties-kingdom-independence.webp",
     "coverAlt": "Editorial historical reconstruction of a Moroccan ruler on horseback beneath a red royal parasol, with artistic banners; not a documented bay’a ceremony",
