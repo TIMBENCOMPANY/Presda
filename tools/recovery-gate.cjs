@@ -17,6 +17,8 @@ function validateEdition(row) {
   for (const {name,label,url:href} of refs) {
     const text=(name??label)?.trim()
     assert.ok(text && !labels.has(text),url+' ambiguous reference '+text)
+    assert.ok(!/^(?:(?:source|fuente|المصدر)\s*[:·]\s*)?(?:https?:\/\/)?[a-z0-9.-]+\.[a-z]{2,}\/?$/i.test(text),
+      url+' domain-only reference '+text)
     labels.add(text)
     const u=new URL(href,'https://presda.com/')
     assert.ok(u.protocol==='https:' && !u.username && !u.password && !urls.has(u.href),url+' invalid or repeated URL '+href)

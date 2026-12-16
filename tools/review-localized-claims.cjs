@@ -84,7 +84,7 @@ function run(out) {
         const labels = (r.sources || []).map(x=>x.label)
         if (labels.some(x=>!x?.trim()) || labels.length!==new Set(labels).size)
           flags.push({field:'references',kind:'empty or repeated reference label'})
-        const generic = labels.filter(x=>/^(Source|Fuente|المصدر) · (?:www\.|[a-z\d.-]+\.[a-z]{2,})/i.test(x)).length
+        const generic = labels.filter(x=>/^(?:(?:source|fuente|المصدر)\s*[:·]\s*)?(?:https?:\/\/)?[a-z0-9.-]+\.[a-z]{2,}\/?$/i.test(x.trim())).length
         const hash = crypto.createHash('sha256').update(JSON.stringify([article,r])).digest('hex')
         batch.push({slug:article.slug,path:r.path,locale:r.locale,hash,reviewer:r.review?.reviewer,
           checkedBlocks:blocks.length,checkedSources:labels.length,generic,flags})

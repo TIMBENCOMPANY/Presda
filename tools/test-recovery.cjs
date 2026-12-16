@@ -16,6 +16,9 @@ const { validateEdition } = require('./recovery-gate.cjs')
 const ref={name:'Study',url:'https://example.org/study'}
 const fixture={title:'Title',seo:'Title',description:'Summary',published:'2026-11-01',updated:'2026-11-01',url:'/test/',refs:[ref],image:'/hero.jpg',alt:'Description'}
 validateEdition(fixture)
+for (const label of ['example.org','Source · example.org','Fuente: www.example.org','المصدر · example.org','https://example.org/'])
+  assert.throws(()=>validateEdition({...fixture,refs:[{label,url:ref.url}]}),/domain-only reference/)
+validateEdition({...fixture,refs:[{...ref,name:'Example.org · 2025 survey methods'}]})
 for(const bad of [{seo:''},{alt:''},{updated:'2026-10-01'},{updated:'2026-02-30'},{refs:[]},{refs:[ref,{...ref,name:'Other'}]},{refs:[ref,{...ref,url:'https://example.org/other'}]},{refs:[{...ref,url:'javascript:alert(1)'}]}])
   assert.throws(()=>validateEdition({...fixture,...bad}))
 require('./register-typescript.cjs')
