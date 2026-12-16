@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/molly-falco-pig-kidney-one-year.jpg",
     "alt": "رسم تحريري بالذكاء الاصطناعي لمريضة متخيلة مع تصور لخنزير وكلية",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تستخدم هذه الزراعة خلايا أو أنسجة أو أعضاء حية من حيوان غير بشري لدى الإنسان. وتربط FDA تطويرها بنقص الأعضاء البشرية. كلية الخنزير عضو حيواني معدل لزيادة التوافق، وليست كلية بشرية نمت داخل خنزير ولا جهاز غسيل ميكانيكياً. [المصدر · www.fda.gov](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation)"
+      "text": "تستخدم هذه الزراعة خلايا أو أنسجة أو أعضاء حية من حيوان غير بشري لدى الإنسان. وتربط FDA تطويرها بنقص الأعضاء البشرية. كلية الخنزير عضو حيواني معدل لزيادة التوافق، وليست كلية بشرية نمت داخل خنزير ولا جهاز غسيل ميكانيكياً. [FDA · زرع الأعضاء بين الأنواع ومخاطر العدوى](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation)"
     },
     {
       "type": "paragraph",
@@ -139,7 +139,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ويصف تقرير في The Lancet عام 2026 متلقياً آخر أمضى 271 يوماً دون غسيل بعد زراعة في 25 يناير 2025. يمكن أن تجتمع الوظيفة المفيدة وفقدان العضو لاحقاً في تاريخ بحثي واحد. ينبغي مقارنة الحالات بحذر، لا دمجها في قصة نجاح متصاعد بلا انقطاع. [المصدر · www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S014067362601295X)"
+      "text": "ويصف تقرير في The Lancet عام 2026 متلقياً آخر أمضى 271 يوماً دون غسيل بعد زراعة في 25 يناير 2025. يمكن أن تجتمع الوظيفة المفيدة وفقدان العضو لاحقاً في تاريخ بحثي واحد. ينبغي مقارنة الحالات بحذر، لا دمجها في قصة نجاح متصاعد بلا انقطاع. [The Lancet · دراسة عام 2026 عن استخدام كلية خنزير مؤقتا لحين زرع كلية بشرية](https://www.sciencedirect.com/science/article/pii/S014067362601295X)"
     },
     {
       "type": "subheading",
@@ -167,7 +167,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تحذر FDA من عوامل معدية معروفة وغير معروفة ومن الانتقال بين الأنواع. وتوضح مراجعة في دورية CDC عام 2024 أهمية القطعان المفحوصة والاختبارات ومراقبة المتلقين. تعطيل تسلسلات فيروسية معروفة لا يلغي احتمال مسببات أخرى أو الحاجة للمتابعة. [المصدر · www.fda.gov](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation) [المصدر · wwwnc.cdc.gov](https://wwwnc.cdc.gov/eid/article/30/7/24-0273_article)"
+      "text": "تحذر FDA من عوامل معدية معروفة وغير معروفة ومن الانتقال بين الأنواع. وتوضح مراجعة في دورية CDC عام 2024 أهمية القطعان المفحوصة والاختبارات ومراقبة المتلقين. تعطيل تسلسلات فيروسية معروفة لا يلغي احتمال مسببات أخرى أو الحاجة للمتابعة. [FDA · زرع الأعضاء بين الأنواع ومخاطر العدوى](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation) [CDC · مخاطر العدوى في زرع الأعضاء بين الأنواع وفق منشور يوليو 2024](https://wwwnc.cdc.gov/eid/article/30/7/24-0273_article)"
     },
     {
       "type": "paragraph",
@@ -200,15 +200,15 @@
       "url": "https://www.nature.com/articles/s41467-025-63153-3"
     },
     {
-      "label": "المصدر · www.sciencedirect.com",
+      "label": "The Lancet · دراسة عام 2026 عن استخدام كلية خنزير مؤقتا لحين زرع كلية بشرية",
       "url": "https://www.sciencedirect.com/science/article/pii/S014067362601295X"
     },
     {
-      "label": "المصدر · www.fda.gov",
+      "label": "FDA · زرع الأعضاء بين الأنواع ومخاطر العدوى",
       "url": "https://www.fda.gov/vaccines-blood-biologics/xenotransplantation"
     },
     {
-      "label": "المصدر · wwwnc.cdc.gov",
+      "label": "CDC · مخاطر العدوى في زرع الأعضاء بين الأنواع وفق منشور يوليو 2024",
       "url": "https://wwwnc.cdc.gov/eid/article/30/7/24-0273_article"
     }
   ],

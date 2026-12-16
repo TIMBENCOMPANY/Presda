@@ -26,7 +26,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/meta-muse-charm-black-background-hero-2026.jpg",
     "alt": "Ilustración de producto asistida por IA de una mano con un dispositivo y un avatar sobre fondo negro",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La iniciativa busca llevar los agentes más allá de una ventana de chat. Un agente es software que ayuda a realizar tareas de varios pasos, a veces mediante servicios conectados. Un aparato independiente cambia la forma de acceder a ese software. Por sí solo no garantiza mayor precisión, acceso ilimitado a plataformas ajenas ni la ejecución de cualquier transacción. [Fuente · s21.q4cdn.com](https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf)"
+      "text": "La iniciativa busca llevar los agentes más allá de una ventana de chat. Un agente es software que ayuda a realizar tareas de varios pasos, a veces mediante servicios conectados. Un aparato independiente cambia la forma de acceder a ese software. Por sí solo no garantiza mayor precisión, acceso ilimitado a plataformas ajenas ni la ejecución de cualquier transacción. [Meta · Transcripción de la conferencia de resultados del tercer trimestre de 2026](https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf)"
     },
     {
       "type": "table",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La oferta incluye 12 meses de servicio Verizon en zonas de cobertura de Estados Unidos. Después hace falta un plan de pago, sujeto a condiciones. El precio del hardware y el coste continuado de la conexión son distintos. El anuncio no fija una factura universal para el segundo año. Convertir dólares tampoco equivale a confirmar un precio de venta en España o Francia. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Fuente · www.meta.com](https://www.meta.com/legal/disclosures/)"
+      "text": "La oferta incluye 12 meses de servicio Verizon en zonas de cobertura de Estados Unidos. Después hace falta un plan de pago, sujeto a condiciones. El precio del hardware y el coste continuado de la conexión son distintos. El anuncio no fija una factura universal para el segundo año. Convertir dólares tampoco equivale a confirmar un precio de venta en España o Francia. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Meta · Información de la tienda y condiciones del servicio](https://www.meta.com/legal/disclosures/)"
     },
     {
       "type": "paragraph",
@@ -123,11 +123,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La interfaz gira alrededor de un agente con nombre, aspecto y voz personalizables. Las animaciones crean cercanía, pero no demuestran comprensión humana ni exactitud constante. Al delegar citas, compras o viajes, sigue siendo necesario comprobar nombres, fechas, precios, permisos y confirmaciones finales antes de dar una tarea por terminada. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Fuente · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+      "text": "La interfaz gira alrededor de un agente con nombre, aspecto y voz personalizables. Las animaciones crean cercanía, pero no demuestran comprensión humana ni exactitud constante. Al delegar citas, compras o viajes, sigue siendo necesario comprobar nombres, fechas, precios, permisos y confirmaciones finales antes de dar una tarea por terminada. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Meta · Política de privacidad](https://www.facebook.com/privacy/policy/)"
     },
     {
       "type": "paragraph",
-      "text": "La asistencia puede utilizar fotografías, peticiones habladas o datos de cuentas conectadas. La política de privacidad complementa el anuncio porque comodidad y tratamiento de datos son cuestiones diferentes. Conviene revisar permisos y controles de la cuenta. Desbloquear mediante huella es una función de acceso al aparato, no una descripción completa del ciclo de los datos. [Fuente · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+      "text": "La asistencia puede utilizar fotografías, peticiones habladas o datos de cuentas conectadas. La política de privacidad complementa el anuncio porque comodidad y tratamiento de datos son cuestiones diferentes. Conviene revisar permisos y controles de la cuenta. Desbloquear mediante huella es una función de acceso al aparato, no una descripción completa del ciclo de los datos. [Meta · Política de privacidad](https://www.facebook.com/privacy/policy/)"
     },
     {
       "type": "heading",
@@ -148,15 +148,15 @@
       "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
     },
     {
-      "label": "Fuente · s21.q4cdn.com",
+      "label": "Meta · Transcripción de la conferencia de resultados del tercer trimestre de 2026",
       "url": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf"
     },
     {
-      "label": "Fuente · www.meta.com",
+      "label": "Meta · Información de la tienda y condiciones del servicio",
       "url": "https://www.meta.com/legal/disclosures/"
     },
     {
-      "label": "Fuente · www.facebook.com",
+      "label": "Meta · Política de privacidad",
       "url": "https://www.facebook.com/privacy/policy/"
     }
   ],

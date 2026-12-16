@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/molly-falco-pig-kidney-one-year.jpg",
     "alt": "Ilustración editorial con IA de una paciente imaginaria y un cerdo y riñón conceptuales",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El xenotrasplante utiliza en humanos células, tejidos u órganos vivos de animales no humanos. La FDA relaciona su desarrollo con la escasez de órganos humanos. El riñón porcino sigue siendo un órgano animal modificado para mejorar compatibilidad, no un riñón humano cultivado dentro de un cerdo ni un aparato de diálisis. [Fuente · www.fda.gov](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation)"
+      "text": "El xenotrasplante utiliza en humanos células, tejidos u órganos vivos de animales no humanos. La FDA relaciona su desarrollo con la escasez de órganos humanos. El riñón porcino sigue siendo un órgano animal modificado para mejorar compatibilidad, no un riñón humano cultivado dentro de un cerdo ni un aparato de diálisis. [FDA · Xenotrasplantes y riesgos de infección](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation)"
     },
     {
       "type": "paragraph",
@@ -139,7 +139,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un caso publicado en The Lancet en 2026 describe a otro receptor con 271 días sin diálisis tras un trasplante del 25 de enero de 2025. Función útil y posterior pérdida del injerto pueden coexistir en la misma trayectoria. Los casos deben compararse sin mezclarse en un relato de éxito continuo. [Fuente · www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S014067362601295X)"
+      "text": "Un caso publicado en The Lancet en 2026 describe a otro receptor con 271 días sin diálisis tras un trasplante del 25 de enero de 2025. Función útil y posterior pérdida del injerto pueden coexistir en la misma trayectoria. Los casos deben compararse sin mezclarse en un relato de éxito continuo. [The Lancet · Estudio de 2026 sobre un riñón porcino como puente al trasplante humano](https://www.sciencedirect.com/science/article/pii/S014067362601295X)"
     },
     {
       "type": "subheading",
@@ -167,7 +167,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La FDA advierte sobre agentes conocidos y desconocidos y transmisión entre especies. Una revisión de la revista de los CDC de 2024 explica la importancia de rebaños controlados, pruebas y seguimiento de receptores. Editar secuencias virales conocidas no elimina otros patógenos posibles ni la necesidad de vigilancia. [Fuente · www.fda.gov](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation) [Fuente · wwwnc.cdc.gov](https://wwwnc.cdc.gov/eid/article/30/7/24-0273_article)"
+      "text": "La FDA advierte sobre agentes conocidos y desconocidos y transmisión entre especies. Una revisión de la revista de los CDC de 2024 explica la importancia de rebaños controlados, pruebas y seguimiento de receptores. Editar secuencias virales conocidas no elimina otros patógenos posibles ni la necesidad de vigilancia. [FDA · Xenotrasplantes y riesgos de infección](https://www.fda.gov/vaccines-blood-biologics/xenotransplantation) [CDC · Riesgos infecciosos en xenotrasplantes, publicación de julio de 2024](https://wwwnc.cdc.gov/eid/article/30/7/24-0273_article)"
     },
     {
       "type": "paragraph",
@@ -200,15 +200,15 @@
       "url": "https://www.nature.com/articles/s41467-025-63153-3"
     },
     {
-      "label": "Fuente · www.sciencedirect.com",
+      "label": "The Lancet · Estudio de 2026 sobre un riñón porcino como puente al trasplante humano",
       "url": "https://www.sciencedirect.com/science/article/pii/S014067362601295X"
     },
     {
-      "label": "Fuente · www.fda.gov",
+      "label": "FDA · Xenotrasplantes y riesgos de infección",
       "url": "https://www.fda.gov/vaccines-blood-biologics/xenotransplantation"
     },
     {
-      "label": "Fuente · wwwnc.cdc.gov",
+      "label": "CDC · Riesgos infecciosos en xenotrasplantes, publicación de julio de 2024",
       "url": "https://wwwnc.cdc.gov/eid/article/30/7/24-0273_article"
     }
   ],

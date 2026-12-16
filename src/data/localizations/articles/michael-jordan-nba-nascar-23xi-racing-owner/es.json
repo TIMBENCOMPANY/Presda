@@ -26,7 +26,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/michael-jordan-nba-nascar-23xi-racing-owner.jpg",
     "alt": "Montaje editorial generado con IA de Michael Jordan, recuerdos de baloncesto y un coche 23 imaginario",
@@ -95,7 +95,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El Basketball Hall of Fame describe una figura cuya influencia superó la competición. Convertir el rendimiento en una identidad reconocible fue central para su carrera comercial. El vínculo útil con NASCAR es organizativo: un nombre atrae atención, mientras que la continuidad exige elegir personas, aportar recursos y construir una estructura capaz de funcionar sin depender de su rostro más famoso. [Fuente · www.hoophall.com](https://www.hoophall.com/hall-of-famers/michael-jordan)"
+      "text": "El Basketball Hall of Fame describe una figura cuya influencia superó la competición. Convertir el rendimiento en una identidad reconocible fue central para su carrera comercial. El vínculo útil con NASCAR es organizativo: un nombre atrae atención, mientras que la continuidad exige elegir personas, aportar recursos y construir una estructura capaz de funcionar sin depender de su rostro más famoso. [Basketball Hall of Fame · Perfil de Michael Jordan](https://www.hoophall.com/hall-of-famers/michael-jordan)"
     },
     {
       "type": "heading",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La historia corporativa de Nike sitúa el lanzamiento de la primera zapatilla Air Jordan en 1985. La relación generó una gran marca deportiva y una actividad más allá del salario del jugador. Un producto firmado, un contrato comercial y la propiedad de una escudería son negocios distintos. Mezclarlos para inventar ingresos anuales o afirmar que Jordan posee personalmente Nike sería engañoso. [Fuente · investors.nike.com](https://investors.nike.com/news-events/press-releases/detail/480/nike-names-executive-garry-cook-to-lead-jordan-brand)"
+      "text": "La historia corporativa de Nike sitúa el lanzamiento de la primera zapatilla Air Jordan en 1985. La relación generó una gran marca deportiva y una actividad más allá del salario del jugador. Un producto firmado, un contrato comercial y la propiedad de una escudería son negocios distintos. Mezclarlos para inventar ingresos anuales o afirmar que Jordan posee personalmente Nike sería engañoso. [Nike · Lanzamiento de las Air Jordan en 1985](https://investors.nike.com/news-events/press-releases/detail/480/nike-names-executive-garry-cook-to-lead-jordan-brand)"
     },
     {
       "type": "subheading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Jordan pasó a controlar la franquicia NBA de Charlotte en 2010. La venta de su participación mayoritaria al grupo encabezado por Gabe Plotkin y Rick Schnall se completó el 3 de agosto de 2023, conservando una parte minoritaria en esa operación. El orden importa: el proyecto NASCAR comenzó cuando todavía controlaba los Hornets, no como una ocurrencia posterior a la venta. [Fuente · api-hub.nba.com](https://api-hub.nba.com/news/michael-jordans-sale-of-majority-ownership-of-hornets-finalized)"
+      "text": "Jordan pasó a controlar la franquicia NBA de Charlotte en 2010. La venta de su participación mayoritaria al grupo encabezado por Gabe Plotkin y Rick Schnall se completó el 3 de agosto de 2023, conservando una parte minoritaria en esa operación. El orden importa: el proyecto NASCAR comenzó cuando todavía controlaba los Hornets, no como una ocurrencia posterior a la venta. [NBA · Cierre de la venta de la participación mayoritaria de los Hornets en 2023](https://api-hub.nba.com/news/michael-jordans-sale-of-majority-ownership-of-hornets-finalized)"
     },
     {
       "type": "paragraph",
@@ -224,15 +224,15 @@
       "url": "https://www.usab.com/players/michael-jordan"
     },
     {
-      "label": "Fuente · www.hoophall.com",
+      "label": "Basketball Hall of Fame · Perfil de Michael Jordan",
       "url": "https://www.hoophall.com/hall-of-famers/michael-jordan"
     },
     {
-      "label": "Fuente · investors.nike.com",
+      "label": "Nike · Lanzamiento de las Air Jordan en 1985",
       "url": "https://investors.nike.com/news-events/press-releases/detail/480/nike-names-executive-garry-cook-to-lead-jordan-brand"
     },
     {
-      "label": "Fuente · api-hub.nba.com",
+      "label": "NBA · Cierre de la venta de la participación mayoritaria de los Hornets en 2023",
       "url": "https://api-hub.nba.com/news/michael-jordans-sale-of-majority-ownership-of-hornets-finalized"
     },
     {

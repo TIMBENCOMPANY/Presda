@@ -26,7 +26,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/meta-muse-charm-black-background-hero-2026.jpg",
     "alt": "Illustration produit assistée par IA : une main tient un appareil avec un avatar sur fond noir",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette démarche veut rendre les agents accessibles au-delà d’une fenêtre de discussion. Un agent est un logiciel conçu pour aider à accomplir des tâches en plusieurs étapes, parfois avec des services connectés. Un appareil séparé change la manière d’y accéder. Il ne garantit pas, à lui seul, une meilleure exactitude, un accès illimité aux plateformes tierces ou l’exécution de toutes les transactions demandées. [Source · s21.q4cdn.com](https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf)"
+      "text": "Cette démarche veut rendre les agents accessibles au-delà d’une fenêtre de discussion. Un agent est un logiciel conçu pour aider à accomplir des tâches en plusieurs étapes, parfois avec des services connectés. Un appareil séparé change la manière d’y accéder. Il ne garantit pas, à lui seul, une meilleure exactitude, un accès illimité aux plateformes tierces ou l’exécution de toutes les transactions demandées. [Meta · Transcription de la conférence sur les résultats du troisième trimestre 2026](https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf)"
     },
     {
       "type": "table",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’offre comprend 12 mois de connexion Verizon dans les zones couvertes aux États-Unis. Un forfait payant devient nécessaire ensuite, selon les conditions applicables. Le prix du matériel et le coût durable de la connexion sont donc distincts. L’annonce ne fixe pas une facture universelle pour la deuxième année. Une conversion des dollars ne constitue pas davantage un prix de vente français ou espagnol. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Source · www.meta.com](https://www.meta.com/legal/disclosures/)"
+      "text": "L’offre comprend 12 mois de connexion Verizon dans les zones couvertes aux États-Unis. Un forfait payant devient nécessaire ensuite, selon les conditions applicables. Le prix du matériel et le coût durable de la connexion sont donc distincts. L’annonce ne fixe pas une facture universelle pour la deuxième année. Une conversion des dollars ne constitue pas davantage un prix de vente français ou espagnol. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Meta · Informations de la boutique et conditions de service](https://www.meta.com/legal/disclosures/)"
     },
     {
       "type": "paragraph",
@@ -123,11 +123,11 @@
     },
     {
       "type": "paragraph",
-      "text": "L’interface met en scène un agent dont on choisit le nom, l’apparence et la voix. Animations et réactions donnent une impression de proximité. Elles ne prouvent ni compréhension humaine ni exactitude systématique. Pour les rendez-vous, achats ou voyages, il reste nécessaire de vérifier noms, dates, prix, autorisations et confirmation finale avant de considérer une tâche comme accomplie. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Source · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+      "text": "L’interface met en scène un agent dont on choisit le nom, l’apparence et la voix. Animations et réactions donnent une impression de proximité. Elles ne prouvent ni compréhension humaine ni exactitude systématique. Pour les rendez-vous, achats ou voyages, il reste nécessaire de vérifier noms, dates, prix, autorisations et confirmation finale avant de considérer une tâche comme accomplie. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Meta · Politique de confidentialité](https://www.facebook.com/privacy/policy/)"
     },
     {
       "type": "paragraph",
-      "text": "L’assistance personnelle peut mobiliser une photographie, une demande orale ou des informations de compte connecté. La politique de confidentialité complète donc l’annonce : simplicité d’usage et traitement des données sont deux questions distinctes. Il faut examiner les autorisations accordées et les contrôles applicables au compte. Le déverrouillage par empreinte ne décrit pas à lui seul tout le parcours des données. [Source · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+      "text": "L’assistance personnelle peut mobiliser une photographie, une demande orale ou des informations de compte connecté. La politique de confidentialité complète donc l’annonce : simplicité d’usage et traitement des données sont deux questions distinctes. Il faut examiner les autorisations accordées et les contrôles applicables au compte. Le déverrouillage par empreinte ne décrit pas à lui seul tout le parcours des données. [Meta · Politique de confidentialité](https://www.facebook.com/privacy/policy/)"
     },
     {
       "type": "heading",
@@ -148,15 +148,15 @@
       "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
     },
     {
-      "label": "Source · s21.q4cdn.com",
+      "label": "Meta · Transcription de la conférence sur les résultats du troisième trimestre 2026",
       "url": "https://s21.q4cdn.com/399680738/files/content_files/META-Q3-2026-Earnings-Call-Transcript.pdf"
     },
     {
-      "label": "Source · www.meta.com",
+      "label": "Meta · Informations de la boutique et conditions de service",
       "url": "https://www.meta.com/legal/disclosures/"
     },
     {
-      "label": "Source · www.facebook.com",
+      "label": "Meta · Politique de confidentialité",
       "url": "https://www.facebook.com/privacy/policy/"
     }
   ],
