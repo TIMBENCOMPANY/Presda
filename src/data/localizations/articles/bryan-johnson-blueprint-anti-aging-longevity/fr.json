@@ -9,14 +9,14 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "Bryan Johnson : le millionnaire qui veut empêcher son corps de vieillir",
-  "excerpt": "Il a fait fortune dans les paiements. Bryan Johnson a depuis transformé son corps en expérience suivie de près, et sa quête de temps supplémentaire en entreprise.",
+  "title": "Bryan Johnson et les limites des tests de vieillissement de Blueprint",
+  "excerpt": "Bryan Johnson publie ses résultats personnels et vend les produits Blueprint. Que révèlent ses tests sur le vieillissement et la durée de vie ?",
   "headlineHighlights": {
     "red": "Bryan Johnson",
-    "gold": "vieillir"
+    "gold": "Blueprint"
   },
-  "seoTitle": "Bryan Johnson : Blueprint et sa quête de longévité",
-  "description": "Fortune, alimentation, routine et expériences de Bryan Johnson : comprendre Blueprint et son objectif pour 2039, sans confondre ses déclarations et les preuves.",
+  "seoTitle": "Bryan Johnson et les limites des tests de vieillissement de Blueprint",
+  "description": "Bryan Johnson publie ses résultats personnels et vend les produits Blueprint. Que révèlent ses tests sur le vieillissement et la durée de vie ?",
   "keywords": [
     "Bryan Johnson",
     "Project Blueprint",
@@ -27,11 +27,11 @@
     "longévité",
     "compléments alimentaires"
   ],
-  "searchIntent": "Comprendre le parcours de Bryan Johnson, sa routine Blueprint et les limites scientifiques de ses résultats.",
+  "searchIntent": "Bryan Johnson publie ses résultats personnels et vend les produits Blueprint. Que révèlent ses tests sur le vieillissement et la durée de vie ?",
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-02",
-  "updatedAt": "2026-10-02",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/bryan-johnson-presda-ai-editorial-2026.jpg",
     "alt": "Visuel éditorial par IA de Bryan Johnson sur un appareil de musculation, sans preuve d’une séance documentée ni d’un résultat de santé"
@@ -39,7 +39,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Bryan Johnson a organisé son existence autour d’une question que peu de gens peuvent explorer à plein temps : jusqu’où peut-on agir sur son propre vieillissement ? Avec Project Blueprint, cet entrepreneur de la technologie fait de ses repas, de son sommeil, de ses exercices et de ses examens une expérience exceptionnellement publique. Il en est à la fois le sujet, le financeur et le principal ambassadeur commercial."
+      "text": "Le 20 mai 2025, Bryan Johnson a publié deux chiffres tirés de ses tests de vieillissement. Le score le plus bas qu’il annonce est de 0,48. La moyenne des trois tests atteint 0,54. Lequel retenir pour un titre ? La question compte d’autant plus que Johnson vend aussi des produits sous la marque Blueprint. [Johnson : résultats DunedinPACE déclarés](https://blueprint.bryanjohnson.com/blogs/news/i-have-the-world-s-slowest-speed-of-aging) [Blueprint : catalogue commercial](https://blueprint.bryanjohnson.com/)"
     },
     {
       "type": "paragraph",
@@ -175,7 +175,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En mai 2025, Johnson a publié un meilleur résultat DunedinPACE de 0,48 et une moyenne de trois tests de 0,54. Ce sont des résultats qu’il rapporte sur une estimation du rythme de vieillissement fondée sur la méthylation de l’ADN, pas la preuve que son âge chronologique est divisé par deux. Ses anniversaires moins fréquents sont une métaphore. [Johnson : résultats DunedinPACE déclarés](https://blueprint.bryanjohnson.com/blogs/news/i-have-the-world-s-slowest-speed-of-aging)"
+      "text": "DunedinPACE estime un rythme de vieillissement à partir de profils de méthylation de l’ADN. Le minimum ne retient qu’un test. La moyenne tient compte des trois mesures. Aucun de ces chiffres ne permet de savoir quel résultat Johnson aurait obtenu pendant la même période sans suivre son programme. [Johnson : résultats DunedinPACE déclarés](https://blueprint.bryanjohnson.com/blogs/news/i-have-the-world-s-slowest-speed-of-aging) [Nature Aging : analyse de CALERIE](https://www.nature.com/articles/s43587-022-00357-y)"
     },
     {
       "type": "paragraph",
@@ -191,7 +191,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La restriction calorique illustre cette distinction. Une analyse de l’essai randomisé CALERIE a constaté un ralentissement selon DunedinPACE, sans changement significatif selon PhenoAge ou GrimAge. Elle n’établit pas que le protocole de Johnson prolonge la vie. Un signal biologique prometteur justifie la recherche, pas un certificat de rajeunissement. [Nature Aging : analyse de CALERIE](https://www.nature.com/articles/s43587-022-00357-y)"
+      "text": "L’essai CALERIE permet une comparaison avec un groupe témoin. Les chercheurs ont analysé les prélèvements sanguins de 197 participants à une étude randomisée de deux ans sur la restriction calorique. DunedinPACE a indiqué un léger ralentissement. Les variations de deux autres indicateurs, PhenoAge et GrimAge, n’étaient pas statistiquement significatives. L’essai portait sur la restriction calorique et ne permet pas de conclure que Blueprint prolonge la vie. [Nature Aging : analyse de CALERIE](https://www.nature.com/articles/s43587-022-00357-y)"
     },
     {
       "type": "paragraph",
@@ -211,7 +211,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’histoire humaine est déjà singulière : un entrepreneur fortuné a fait de la lutte contre sa détérioration le principe organisateur de son existence. Son argent lui donne une capacité extraordinaire de mesure et d’expérimentation. Il ne remplace ni des années de suivi, ni une comparaison randomisée, ni la certitude. C’est cette distance qui rend Blueprint fascinant sans en faire une preuve."
+      "text": "Trois questions permettent de lire les prochains résultats de Johnson. A-t-il choisi un chiffre parmi plusieurs tests ? Y avait-il un groupe témoin ? Le suivi a-t-il duré assez longtemps pour observer une différence de fréquence des maladies ou de survie ? Ses résultats personnels indiquent avant tout ce que le test a mesuré à une date donnée."
     },
     {
       "type": "paragraph",

@@ -9,14 +9,14 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "Bryan Johnson: el millonario que intenta frenar su propio envejecimiento",
-  "excerpt": "Hizo fortuna con los pagos digitales. Ahora Bryan Johnson ha convertido su cuerpo en un experimento vigilado y su búsqueda de más tiempo en un negocio.",
+  "title": "Bryan Johnson y los límites de las pruebas de edad de Blueprint",
+  "excerpt": "Bryan Johnson publica sus resultados personales y vende productos de Blueprint. ¿Qué revelan esas pruebas sobre el envejecimiento y la duración de la vida?",
   "headlineHighlights": {
     "red": "Bryan Johnson",
-    "gold": "envejecimiento"
+    "gold": "Blueprint"
   },
-  "seoTitle": "Bryan Johnson: Blueprint y su experimento contra la edad",
-  "description": "Fortuna, dieta, rutina y experimentos de Bryan Johnson: qué es Blueprint, qué persigue para 2039 y qué diferencia sus afirmaciones de la evidencia científica.",
+  "seoTitle": "Bryan Johnson y los límites de las pruebas de edad de Blueprint",
+  "description": "Bryan Johnson publica sus resultados personales y vende productos de Blueprint. ¿Qué revelan esas pruebas sobre el envejecimiento y la duración de la vida?",
   "keywords": [
     "Bryan Johnson",
     "Project Blueprint",
@@ -27,11 +27,11 @@
     "longevidad",
     "suplementos"
   ],
-  "searchIntent": "Conocer a Bryan Johnson, su rutina Blueprint y las limitaciones científicas de sus resultados.",
+  "searchIntent": "Bryan Johnson publica sus resultados personales y vende productos de Blueprint. ¿Qué revelan esas pruebas sobre el envejecimiento y la duración de la vida?",
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-02",
-  "updatedAt": "2026-10-02",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/bryan-johnson-presda-ai-editorial-2026.jpg",
     "alt": "Representación editorial con IA de Bryan Johnson en una máquina de gimnasio; no acredita una sesión documentada ni un resultado de salud"
@@ -39,7 +39,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Bryan Johnson ha organizado su vida alrededor de una pregunta que pocos pueden investigar a tiempo completo: ¿cuánto control puede ejercer una persona sobre su envejecimiento? Con Project Blueprint, el empresario tecnológico ha convertido comidas, sueño, ejercicio y mediciones médicas en un experimento extraordinariamente público. Es su participante, financiador y principal promotor comercial."
+      "text": "El 20 de mayo de 2025, Bryan Johnson publicó dos cifras de sus pruebas de envejecimiento. El valor más bajo que comunicó fue de 0,48 y la media de las tres pruebas fue de 0,54. ¿Qué cifra merece aparecer en un titular? La elección importa porque Johnson también vende productos de la marca Blueprint. [Johnson: resultados DunedinPACE declarados](https://blueprint.bryanjohnson.com/blogs/news/i-have-the-world-s-slowest-speed-of-aging) [Blueprint: catálogo comercial](https://blueprint.bryanjohnson.com/)"
     },
     {
       "type": "paragraph",
@@ -175,7 +175,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En mayo de 2025, Johnson divulgó un mejor resultado DunedinPACE de 0,48 y una media de tres pruebas de 0,54. Son resultados autodeclarados de una estimación del ritmo de envejecimiento basada en la metilación del ADN, no una reducción a la mitad de su edad cronológica. Hablar de cumpleaños menos frecuentes es una metáfora. [Johnson: resultados DunedinPACE declarados](https://blueprint.bryanjohnson.com/blogs/news/i-have-the-world-s-slowest-speed-of-aging)"
+      "text": "DunedinPACE estima un ritmo de envejecimiento a partir de patrones de metilación del ADN. El mínimo recoge una sola prueba. La media tiene en cuenta las tres mediciones. Ninguna de esas cifras permite saber qué resultado habría obtenido Johnson en el mismo periodo sin seguir su rutina. [Johnson: resultados DunedinPACE declarados](https://blueprint.bryanjohnson.com/blogs/news/i-have-the-world-s-slowest-speed-of-aging) [Nature Aging: análisis de CALERIE](https://www.nature.com/articles/s43587-022-00357-y)"
     },
     {
       "type": "paragraph",
@@ -191,7 +191,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La restricción calórica ilustra la diferencia. Un análisis del ensayo aleatorizado CALERIE encontró una ralentización según DunedinPACE, pero no cambios significativos según PhenoAge o GrimAge. No demostró que el régimen de Johnson prolongue la vida. Una señal prometedora justifica investigar, no certificar rejuvenecimiento. [Nature Aging: análisis de CALERIE](https://www.nature.com/articles/s43587-022-00357-y)"
+      "text": "El ensayo CALERIE permite comparar con un grupo de control. Los investigadores analizaron muestras de sangre de 197 participantes en un estudio aleatorizado de dos años sobre restricción calórica. DunedinPACE indicó una ligera ralentización. Los cambios en otros dos indicadores, PhenoAge y GrimAge, no fueron estadísticamente significativos. El ensayo estudió la restricción calórica y no permite concluir que Blueprint prolongue la vida. [Nature Aging: análisis de CALERIE](https://www.nature.com/articles/s43587-022-00357-y)"
     },
     {
       "type": "paragraph",
@@ -211,7 +211,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La historia humana ya resulta singular: un empresario rico ha hecho de evitar el deterioro el principio organizador de su vida. El dinero compra una capacidad extraordinaria para medir y experimentar. No compra los años de seguimiento que faltan, una comparación aleatorizada ni certeza. Esa distancia hace fascinante el proyecto sin convertirlo en prueba."
+      "text": "Ante el próximo resultado que publique Johnson cabe hacer tres preguntas. ¿Se eligió entre varias pruebas? ¿Hubo un grupo de control? ¿Se hizo un seguimiento suficiente para observar diferencias en la aparición de enfermedades o en la supervivencia? Sus resultados personales muestran ante todo qué registró una prueba en una fecha concreta."
     },
     {
       "type": "paragraph",
