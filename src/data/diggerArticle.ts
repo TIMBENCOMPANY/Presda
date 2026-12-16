@@ -2,20 +2,20 @@ import type { Article } from "@/data/articles";
 export const diggerArticle: Article = {
   "id": "194",
   "slug": "tom-cruise-digger-box-office-opening-losses",
-  "title": "Tom Cruise’s $180 Million ‘Digger’ Crashes With Just $8 Million Opening",
-  "seoTitle": "Tom Cruise’s Digger: $8M Opening and Reported Losses",
+  "title": "Digger opens to an estimated $8 million in North America",
+  "seoTitle": "Digger opens to an estimated $8 million in North America",
   "metaDescription": "Digger opens to about $8 million in North America and $20 million worldwide. Reported budgets and loss forecasts remain estimates disputed in part by Warner Bros.",
   "excerpt": "Digger opens to about $8 million in North America and $20 million worldwide. Reported budgets and loss forecasts remain estimates disputed in part by Warner Bros.",
   "category": "Paparazzi",
   "schemaType": "NewsArticle",
   "date": "2026-10-05",
-  "lastUpdated": "2026-10-05",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "3 min read",
   "headlineHighlights": {
-    "red": "Tom Cruise’s",
-    "gold": "$8 Million"
+    "red": "Digger",
+    "gold": "$8 million"
   },
   "coverImage": "/articles/tom-cruise-digger-box-office.png",
   "coverAlt": "AI-generated editorial illustration of Tom Cruise outside a cinema at night, not a photograph of the Digger premiere or an official film still",
@@ -32,7 +32,7 @@ export const diggerArticle: Article = {
     "michael-jackson-life-music-legacy-king-of-pop"
   ],
   "content": [
-    "Tom Cruise’s Digger has opened to an estimated $8 million from 3,321 North American theaters, a bruising start for a film whose production cost Variety puts at $160 million to $180 million. The $180 million in the headline is the upper end of that reported range, not a studio-confirmed final budget. [Variety: opening-weekend estimates](https://au.variety.com/2026/film/news/digger-box-office-majorly-bombs-verity-scores-40986/)",
+    "Variety estimated that Digger, starring Tom Cruise, earned $8 million at 3,321 North American theaters on its opening weekend. The figure measures ticket sales before theaters take their share. It cannot by itself establish the studio’s loss. [Variety: opening-weekend estimates](https://au.variety.com/2026/film/news/digger-box-office-majorly-bombs-verity-scores-40986/)",
     "Directed by Alejandro González Iñárritu, the satire added roughly $12 million overseas for a $20 million global opening. These are opening-weekend estimates: Variety reported that rivals expected the domestic total could settle closer to $7.5 million when actual receipts were counted. [Variety: opening-weekend estimates](https://au.variety.com/2026/film/news/digger-box-office-majorly-bombs-verity-scores-40986/)",
     "## A BIG BET MEETS WEAK WORD OF MOUTH",
     "Cruise’s move into an expensive original satire has struggled to attract the audience its costs require. TheWrap reported a C+ CinemaScore and a 47% “definite recommend” result from PostTrak. Its October 4 report cited 51% positive reviews on Rotten Tomatoes, indicating divided critics rather than universal rejection. Such measures describe different samples, not a single public verdict. [TheWrap: audience and critical reception](https://www.thewrap.com/creative-content/movies/verity-digger-box-office-bomb/)",

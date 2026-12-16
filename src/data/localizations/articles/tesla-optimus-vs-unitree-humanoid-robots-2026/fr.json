@@ -28,7 +28,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-09",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/tesla-optimus-unitree-humanoid-robots.png",
     "alt": "Illustration conceptuelle générée par IA de robots humanoïdes inspirés de Tesla et Unitree dans une usine sombre, ni photographie ni représentation exacte des modèles actuels"
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La course aux robots humanoïdes avance à deux rythmes : celui des objectifs industriels et celui des machines que les clients peuvent acheter et utiliser. En octobre 2026, comparer Optimus de Tesla à Unitree exige de distinguer ces rythmes avant de désigner un vainqueur."
+      "text": "Dans son bilan du troisième trimestre 2026, Tesla indique avoir lancé la production d’Optimus à Fremont. Pour comparer ces robots à ceux d’Unitree, un acheteur a encore besoin de connaître les délais de livraison, le prix et les tâches que chacun peut accomplir sans aide. [Tesla, bilan du troisième trimestre 2026](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf)"
     },
     {
       "type": "paragraph",
@@ -253,6 +253,10 @@
   ],
   "sources": [
     {
+      "label": "Tesla, bilan du troisième trimestre 2026",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf"
+    },
+    {
       "label": "Tesla : bilan Q4 2025",
       "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
     },
@@ -332,7 +336,7 @@
   "faq": [
     {
       "question": "Peut-on acheter Optimus en octobre 2026 ?",
-      "answer": "Aucune disponibilité au détail n’a été vérifiée. Le bilan Q2 de Tesla décrit des installations en construction et des premières unités pour l’apprentissage interne, pas des ventes clients confirmées."
+      "answer": "Le rapport du troisième trimestre confirme la production à Fremont sans préciser de conditions de vente aux particuliers."
     },
     {
       "question": "Livrer davantage prouve-t-il une meilleure autonomie ?",

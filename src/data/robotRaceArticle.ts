@@ -10,7 +10,7 @@ export const robotRaceArticle: Article = {
   "category": "AI",
   "schemaType": "Article",
   "date": "2026-10-09",
-  "lastUpdated": "2026-10-09",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
@@ -30,7 +30,7 @@ export const robotRaceArticle: Article = {
   ],
   "relatedSlugs": ["china-robot-revolution-industrial-automation", "byd-overtakes-tesla-annual-bev-sales", "from-ai-to-si-super-intelligence-trump-musk"],
   "content": [
-    "The humanoid robot race has two clocks. One measures what manufacturers hope to build; the other measures what customers can buy and use. In October 2026, comparing Tesla’s Optimus with Unitree means separating those clocks before declaring a winner.",
+    "Tesla reported in its third quarter update for 2026 that it had begun producing Optimus robots in Fremont. That answers a manufacturing question. A buyer comparing Optimus with Unitree still needs delivery terms, a price and a list of tasks each robot can perform without assistance. [Tesla Q3 2026 update](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf)",
     "Our assessment: Unitree has the clearer commercial hardware position in this pairing. Tesla is pursuing a much larger production vision. Neither shipment volume nor an impressive demonstration establishes leadership in safe, general-purpose autonomy. AgiBot, Figure and UBTECH also make this far more than a two-company contest.",
     "## OPTIMUS: A PRODUCTION VISION, NOT A RETAIL PRODUCT",
     "Tesla’s Q4 2025 disclosure names Gen 3 as its first Optimus design intended for mass production, succeeding version 2.5 with a new hand design. This is a verified development roadmap, not evidence of an available consumer product. A planned unveiling date should not be treated as a completed launch. [Tesla Q4 2025 update](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf)",
@@ -71,7 +71,7 @@ export const robotRaceArticle: Article = {
   "faq": [
   {
     "question": "Can you buy Tesla Optimus in October 2026?",
-    "answer": "No retail availability was verified in the sources reviewed. Tesla’s Q2 update describes factory construction and initial robots for internal training, not confirmed customer sales."
+    "answer": "The third quarter report confirms production in Fremont. It gives no retail ordering terms for households."
   },
   {
     "question": "Does Unitree’s shipment lead prove better autonomy?",
@@ -83,6 +83,7 @@ export const robotRaceArticle: Article = {
   }
 ],
   "references": [
+      {"name":"Tesla Q3 2026 update","url":"https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf"},
     {
       "name": "Tesla Q4 2025 update",
       "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"

@@ -8355,7 +8355,7 @@ export const articleTables: Record<string, ArticleTableConfig> = {
     "rowKeyIndex": 0
   },
   "[[SPOTLIGHT5_546]]": {
-    "caption": "The Rock and Survivor Series: historical record and current plans",
+    "caption": "The Rock at Survivor Series over three decades",
     "headers": [
       "Date or detail",
       "Verified point"
@@ -8374,8 +8374,8 @@ export const articleTables: Record<string, ArticleTableConfig> = {
         "Daikin Park, Houston event"
       ],
       [
-        "Match status at publication",
-        "No Rock match announced here"
+        "Closing gesture",
+        "Microphone and sunglasses left in the ring"
       ]
     ],
     "minWidthClass": "min-w-[400px]",

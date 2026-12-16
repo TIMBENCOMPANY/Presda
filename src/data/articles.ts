@@ -31721,23 +31721,23 @@ export const articles: Article[] = [
   {
     "id": "015",
     "slug": "the-last-dance-footballs-greatest-generation",
-    "title": "THE LAST DANCE: FOOTBALL'S GREATEST GENERATION",
-    "seoTitle": "Football's Greatest Generation: Messi, Ronaldo & The End of an Era",
-    "metaDescription": "A data-led history of football's greatest generation: Messi, Ronaldo, Neymar, Modric, Benzema, Kroos, Neuer, Ramos and the end of a golden era.",
+    "title": "Messi, Ronaldo and the players who shaped their era",
+    "seoTitle": "Messi, Ronaldo and the players who shaped their era",
+    "metaDescription": "Messi and Ronaldo lead an era of Champions League records. How should we compare their goals with the contributions of midfielders, defenders and goalkeepers?",
     "headlineHighlights": {
-      "red": "LAST DANCE",
-      "gold": "GREATEST GENERATION"
+      "red": "Messi",
+      "gold": "Ronaldo"
     },
     "excerpt": "Messi, Ronaldo, Neymar, Modric, Benzema, Suarez, Lewandowski, Kroos, Neuer and Ramos defined a football generation shaped by records, rivalries, tactics, trophies and global media.",
     "category": "Sport",
     "date": "2026-06-03",
-    "lastUpdated": "2026-09-02",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/the-last-dance-football-2026.png",
     "coverAlt": "Lionel Messi, Cristiano Ronaldo, and Neymar walking toward a stadium for the 2026 World Cup final chapter",
     "content": [
-      "Every football era has stars. Very few have a whole weather system. From the mid-2000s to the mid-2020s, football lived inside one of the most concentrated periods of individual greatness the sport has ever seen: Lionel Messi and Cristiano Ronaldo at the center, Neymar as the era's most magnetic artist, Luka Modric and Toni Kroos controlling time, Karim Benzema, Luis Suarez and Robert Lewandowski redefining elite forward play, Manuel Neuer changing the goalkeeper's job, and Sergio Ramos turning central defending into theatre, leadership and late goals.",
-      "Calling it football's greatest generation is an argument, not a scientific fact. Pele, Johan Cruyff, Diego Maradona, Franz Beckenbauer, Zinedine Zidane, Ronaldo Nazario and Ronaldinho all belong to older legends' rooms. But the Messi-Ronaldo generation is historically special because it combined peak talent, longevity, tactical revolution, Champions League dominance, World Cup drama, social media scale and commercial power in a way no earlier generation could replicate.",
+      "Cristiano Ronaldo and Lionel Messi occupy the top two places on UEFA’s Champions League scoring list. The same table tells us little about how Luka Modrić escaped pressure or how Manuel Neuer defended the space behind his back line.",
+      "Even among forwards, totals depend on how many matches a team could play under the tournament format of its day. Comparing players across eras means asking how often they played and what their coaches asked them to do.",
       "This article uses verified records where they are stable and explains methodology where statistics differ. Career goal totals, for example, can vary by source because databases classify friendlies, youth matches, regional cups and abandoned competitions differently. Ballon d'Or wins, Champions League goals, World Cup titles and official major trophies are clearer.",
       "For wider PRESDA football context, read our analysis of [FIFA World Cup 2026 records and economic impact](/articles/world-cup-2026-countdown/), the story of [Achraf Hakimi's Morocco career](/articles/achraf-hakimi-king-of-africa/), [Yassine Bounou's goalkeeper legacy](/articles/yassine-bounou-africas-safest-hands/) and our [Sport coverage](/category/sport/).",
       "## Why The Mid-2000s To Mid-2020s Felt Different",
@@ -31929,8 +31929,8 @@ export const articles: Article[] = [
     "coverAlt": "World Cup 2026 football jerseys from Morocco, Brazil, Argentina, and Tunisia on a black premium sportswear background",
     "homepageImagePosition": "50% 46%",
     "content": [
-      "The FIFA World Cup 2026 sponsors story is bigger than logos on boards. The tournament in Canada, Mexico and the United States is a commercial platform for mobility, payments, travel, consumer goods, technology, media, hospitality, finance, food, beverage, logistics and fan experience.",
-      "Search interest around World Cup 2026 sponsors, FIFA World Cup 2026 sponsors and World Cup 2026 brands usually has one question underneath it: which companies are officially connected to the tournament, and what do those partnerships actually mean?",
+      "Visa is a FIFA Partner. Does a company supplying a single service at the World Cup hold the same rights? To compare the brands at the 2026 tournament, start with the scope of each agreement.",
+      "Check which competitions the deal covers, where the company can use tournament branding and how long its rights last.",
       "The answer starts with FIFA's sponsorship structure. FIFA lists different categories of commercial affiliates, including FIFA Partners, FIFA World Cup Sponsors, FIFA World Cup Sponsor Plus, Tournament Supporters and suppliers. These tiers are not interchangeable. A FIFA Partner has broad global rights across FIFA competitions and activities, while a FIFA World Cup Sponsor is connected to a specific edition of the tournament.",
       "For more tournament context, read PRESDA's [World Cup 2026 Countdown](/articles/world-cup-2026-countdown/), the wider [Sport coverage](/category/sport/), and our business analysis of [the world's most valuable companies in 2026](/articles/worlds-most-valuable-companies-in-2026/).",
       "## Official FIFA Partners For World Cup 2026",
@@ -31972,7 +31972,7 @@ export const articles: Article[] = [
       "Sport Business"
     ],
     "readingTime": "7 MIN READ",
-    "lastUpdated": "2026-09-01",
+    "lastUpdated": "2026-12-16",
     "faq": [
       {
         "question": "Who are the official FIFA Partners for World Cup 2026?",

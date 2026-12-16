@@ -24939,69 +24939,61 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "546",
     "slug": "the-rock-survivor-series-2026-appearance-anniversary",
-    "title": "THE ROCK CONFIRMS SURVIVOR SERIES APPEARANCE FOR WWE DEBUT ANNIVERSARY",
-    "seoTitle": "The Rock confirms Survivor Series 2026 appearance",
-    "metaDescription": "WWE confirms The Rock will attend Survivor Series in Houston on November 28, marking 30 years since his debut. An appearance is announced, not a booked match.",
-    "excerpt": "WWE confirms The Rock will attend Survivor Series in Houston on November 28, marking 30 years since his debut. An appearance is announced, not a booked match.",
+    "title": "The Rock marks 30 years since his WWE debut at Survivor Series",
+    "seoTitle": "The Rock marks 30 years since his WWE debut at Survivor Series",
+    "metaDescription": "At Survivor Series on November 28, 2026, Dwayne Johnson left his microphone and sunglasses in the ring, three decades after his debut as Rocky Maivia.",
+    "excerpt": "At Survivor Series on November 28, 2026, Dwayne Johnson left his microphone and sunglasses in the ring, three decades after his debut as Rocky Maivia.",
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/the-rock-survivor-series-2026-appearance-anniversary.jpg",
-    "coverAlt": "Supplied editorial illustration of Dwayne The Rock Johnson with Survivor Series branding, not a photograph of the forthcoming event",
+    "coverAlt": "Editorial illustration of Dwayne Johnson with Survivor Series branding",
     "headlineHighlights": {
-      "red": "THE ROCK",
-      "gold": "WWE DEBUT ANNIVERSARY"
+      "red": "The Rock",
+      "gold": "30"
     },
     "tags": [
       "THE ROCK",
       "Paparazzi"
     ],
     "content": [
-      "The Rock is heading to Survivor Series, but the confirmed announcement is about an appearance, not a booked match. WWE says Dwayne Johnson will be in Houston for Survivor Series: WarGames on November 28, 2026, marking 30 years since his WWE debut. The company published its confirmation on November 18 after his announcement on ESPN’s The Pat McAfee Show. [WWE: official November 18 appearance announcement](https://www.wwe.com/article/survivor-series/the-rock-is-coming-to-survivor-series)",
-      "The distinction leaves room for the occasion to matter without inventing a storyline. Survivor Series is where Johnson first appeared in WWE as Rocky Maivia in 1996. Returning to the event for its anniversary connects one of wrestling’s most recognizable figures with the starting point of a career that later crossed into mainstream film and entertainment.",
+      "Dwayne Johnson looked back on his wrestling career at Daikin Park in Houston on November 28, 2026. At the end of his Survivor Series appearance, he left two familiar props in the ring, his microphone and his sunglasses. [WWE, November 28 results](https://www.wwe.com/shows/survivor-series-wargames/2026/results) [WWE, Houston venue](https://corporate.wwe.com/about/news/2026/07-13-2026)",
+      "WWE had announced his visit on November 18. Its account of the show describes a retrospective. The gesture alone does not establish a retirement date. [WWE, November 18 announcement](https://www.wwe.com/article/survivor-series/the-rock-is-coming-to-survivor-series) [WWE, Survivor Series 2026](https://www.wwe.com/shows/survivor-series-wargames/2026)",
       "[[SPOTLIGHT5_546]]",
-      "## What WWE has actually announced",
-      "WWE’s current announcement establishes Johnson’s intended attendance in Houston. It does not announce an opponent, a match stipulation or his participation in either WarGames contest. Those would be additional booking decisions, requiring their own confirmation. Describing the appearance as an in-ring comeback would therefore claim more than the release supports. [WWE: official November 18 appearance announcement](https://www.wwe.com/article/survivor-series/the-rock-is-coming-to-survivor-series)",
-      "For fans, that still makes the date significant. An appearance can involve an address, a segment or a celebration without being a competitive match. The present evidence does not identify which form Johnson’s participation will take. Rumours about confrontations or future rivals are not necessary to explain the anniversary, and they should not be promoted to confirmed news.",
-      "## Houston hosts the 2026 event",
-      "WWE’s July 13 corporate announcement identifies Daikin Park as the venue for the November 28 show, in partnership with Houston First Corporation and the Houston Astros. It also records the event’s return to Houston for the first time since 2017. The venue announcement and Johnson’s later confirmation are separate developments in the same event calendar. [WWE Corporate: July 13 Houston venue announcement](https://corporate.wwe.com/about/news/2026/07-13-2026)",
-      "The current WWE event page advertises a U.S. start time of 6 p.m. Eastern and 3 p.m. Pacific, with access through ESPN’s Unlimited plan. Viewers elsewhere should consult WWE’s regional viewing information rather than assume a U.S. subscription arrangement applies in every country. Event listings can distinguish venue entry times from the advertised broadcast start. [WWE: current Survivor Series WarGames event page](https://www.wwe.com/shows/survivor-series-wargames/2026)",
-      "### An appearance is different from a place on the card",
-      "The card belongs to the event’s competitive programme; Johnson’s announcement belongs to the list of confirmed appearances. They should be read together without being merged. An evolving show can add new details, but future additions cannot be treated as already published simply because a famous name is involved. The official event page remains the appropriate reference for later changes.",
       "## The 1996 debut behind the anniversary",
-      "WWE’s archive dates Rocky Maivia’s debut to November 17, 1996, at Madison Square Garden. He appeared in a traditional Survivor Series elimination match and finished as his team’s sole survivor. That historical record explains the anniversary more precisely than a general reference to three decades of fame. The 2026 event falls in the anniversary month, not on the exact calendar date of the debut. [WWE archive: November 17, 1996 debut at Madison Square Garden](https://www.wwe.com/shows/survivorseries/great-wwe-moments-at-madison-square-garden)",
-      "The name and persona evolved, but the connection to Survivor Series remained. For an audience that knows Johnson first through films, the anniversary points back to a live wrestling introduction. For longtime viewers, it supplies a chronological link between the early character and the performer who became The Rock, rather than a claim that his career has been one uninterrupted run of weekly appearances.",
+      "WWE’s archive dates Rocky Maivia’s debut to November 17, 1996, at Madison Square Garden. He appeared in a traditional Survivor Series elimination match and finished as his team’s sole survivor. That historical record explains the anniversary more precisely than a general reference to three decades of fame. The 2026 event falls in the anniversary month, not on the exact calendar date of the debut. [WWE, 1996 debut](https://www.wwe.com/shows/survivorseries/great-wwe-moments-at-madison-square-garden)",
       "## A career crossing wrestling and popular culture",
-      "WWE’s official profile traces Johnson’s progression from the son of wrestler Rocky Johnson to a champion and film star. It also records his WrestleMania XL tag-team match in 2024, when he partnered Roman Reigns against Cody Rhodes and Seth Rollins. That context prevents the Houston appearance from being inaccurately described as his first return to WWE since the 1990s. [WWE: official career profile and WrestleMania XL context](https://www.wwe.com/superstars/the-rock)",
-      "The movement between sport, entertainment and a wider public career has many forms. PRESDA’s [profile of David Beckham’s business activities](/articles/david-beckham-billion-dollar-fortune-business-empire/) explores another athlete’s expansion beyond competition. Johnson’s particular story remains rooted in wrestling performance, and the confirmed Survivor Series appearance revisits that foundation rather than announcing a new business deal.",
-      "## What to watch for before November 28",
-      "The immediate news is complete: WWE has confirmed Johnson’s planned attendance at a forthcoming Houston event tied to his debut anniversary. Any subsequent match announcement should be reported separately with its own date and official source. As of November 20, the show has not happened, and neither a result nor a specific role for Johnson can be reported in advance. [WWE: official November 18 appearance announcement](https://www.wwe.com/article/survivor-series/the-rock-is-coming-to-survivor-series)",
-      "The supplied Survivor Series hero is an editorial illustration, not photography from the future show. It captures the subject of the announcement while the article keeps the calendar clear. Thirty years after Rocky Maivia’s introduction, The Rock’s presence is confirmed; what he will do once he arrives is a different question."
+      "WWE’s official profile traces Johnson’s progression from the son of wrestler Rocky Johnson to a champion and film star. It also records his WrestleMania XL tag-team match in 2024, when he partnered Roman Reigns against Cody Rhodes and Seth Rollins. That context prevents the Houston appearance from being inaccurately described as his first return to WWE since the 1990s. [WWE, career profile](https://www.wwe.com/superstars/the-rock)",
+      "The cover is an editorial illustration of Johnson, not a photograph from Houston."
     ],
     "references": [
       {
-        "name": "WWE: official November 18 appearance announcement",
+        "name": "WWE, November 18 announcement",
         "url": "https://www.wwe.com/article/survivor-series/the-rock-is-coming-to-survivor-series"
       },
       {
-        "name": "WWE Corporate: July 13 Houston venue announcement",
+        "name": "WWE, Houston venue",
         "url": "https://corporate.wwe.com/about/news/2026/07-13-2026"
       },
       {
-        "name": "WWE archive: November 17, 1996 debut at Madison Square Garden",
+        "name": "WWE, 1996 debut",
         "url": "https://www.wwe.com/shows/survivorseries/great-wwe-moments-at-madison-square-garden"
       },
       {
-        "name": "WWE: official career profile and WrestleMania XL context",
+        "name": "WWE, career profile",
         "url": "https://www.wwe.com/superstars/the-rock"
       },
       {
-        "name": "WWE: current Survivor Series WarGames event page",
+        "name": "WWE, Survivor Series 2026",
         "url": "https://www.wwe.com/shows/survivor-series-wargames/2026"
+      },
+      {
+        "name": "WWE, November 28 results",
+        "url": "https://www.wwe.com/shows/survivor-series-wargames/2026/results"
       }
     ],
     "relatedSlugs": [
@@ -25009,23 +25001,11 @@ export const newsNov15Articles: Article[] = [
     ],
     "faq": [
       {
-        "question": "Is The Rock confirmed for Survivor Series 2026?",
-        "answer": "Yes. WWE’s November 18 announcement confirms that he plans to be in Houston for the November 28 event."
-      },
-      {
-        "question": "Has WWE announced a match for The Rock in this release?",
-        "answer": "No. The cited announcement confirms an appearance, without an opponent, stipulation or announced WarGames participation."
-      },
-      {
         "question": "Why is this a 30th-anniversary appearance?",
         "answer": "Johnson debuted as Rocky Maivia at Survivor Series on November 17, 1996, at Madison Square Garden. The 2026 show takes place in the anniversary month."
-      },
-      {
-        "question": "Where and when is Survivor Series 2026?",
-        "answer": "It is scheduled for November 28 at Daikin Park in Houston. WWE advertises a 6 p.m. Eastern U.S. broadcast start; regional viewing arrangements vary."
       }
     ],
-    "readingTime": "5 min read"
+    "readingTime": "2 min read"
   },
   {
     "id": "537",

@@ -190,22 +190,22 @@ export const extinctionTartary2026Articles: Article[] = [
   {
     "id": "298",
     "slug": "tartaria-lost-empire-history-conspiracy",
-    "title": "Tartaria: The Lost Empire That Never Existed?",
-    "seoTitle": "Tartaria Explained: Historic Maps and Mud Flood Claims",
+    "title": "What Tartary meant on old maps of Asia",
+    "seoTitle": "What Tartary meant on old maps of Asia",
     "metaDescription": "What did Tartary mean? Explore authentic maps, Tatar history, Mongol khanates and architecture, and examine unsupported Tartaria and Mud Flood claims.",
     "excerpt": "What did Tartary mean? Explore authentic maps, Tatar history, Mongol khanates and architecture, and examine unsupported Tartaria and Mud Flood claims.",
     "category": "World",
     "schemaType": "Article",
     "date": "2026-10-20",
-    "lastUpdated": "2026-10-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "10 min read",
     "coverImage": "/articles/tartaria-2026-hero.jpg",
     "coverAlt": "PRESDA AI-generated symbolic illustration: an imagined city, airship and map. Not an archival photograph, a real location or evidence of a Tartarian empire.",
     "headlineHighlights": {
-      "red": "Tartaria",
-      "gold": "Lost Empire"
+      "red": "Tartary",
+      "gold": "Asia"
     },
     "tags": [
       "History",

@@ -9,10 +9,10 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "EL ÚLTIMO BAILE: LA MEJOR GENERACIÓN DEL FÚTBOL",
+  "title": "Messi, Ronaldo y los jugadores que marcaron su época",
   "excerpt": "Messi, Ronaldo, Neymar, Modric, Benzema, Suárez, Lewandowski, Kroos, Neuer y Ramos definieron una generación futbolística marcada por récords, rivalidades, tácticas, trofeos y medios globales.",
-  "seoTitle": "La mejor generación del fútbol: Messi, Ronaldo y el fin de una era",
-  "description": "Una historia basada en datos de la mejor generación del fútbol: Messi, Ronaldo, Neymar, Modric, Benzema, Kroos, Neuer, Ramos y el fin de una era dorada.",
+  "seoTitle": "Messi, Ronaldo y los jugadores que marcaron su época",
+  "description": "Messi y Ronaldo marcaron una época en la Liga de Campeones. ¿Cómo comparar sus goles con el trabajo de medios, defensas y porteros?",
   "keywords": [
     "Deporte",
     "Copa del Mundo 2026",
@@ -31,7 +31,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-06-03",
-  "updatedAt": "2026-09-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/the-last-dance-football-2026.png",
     "alt": "Lionel Messi, Cristiano Ronaldo y Neymar caminando hacia un estadio para el capítulo final del Mundial 2026"
@@ -39,11 +39,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Cada época del fútbol tiene estrellas. Muy pocas tienen un sistema meteorológico completo. Desde mediados de la década de 2000 hasta mediados de la década de 2020, el fútbol vivió uno de los períodos más concentrados de grandeza individual que el deporte haya visto jamás: Lionel Messi y Cristiano Ronaldo en el centro, Neymar como el artista más magnético de la época, Luka Modric y Toni Kroos controlando el tiempo, Karim Benzema, Luis Suárez y Robert Lewandowski redefiniendo el juego delantero de élite, Manuel Neuer cambiando el trabajo del portero y Sergio Ramos convirtiendo la defensa central en teatro, liderazgo y goles tardíos."
+      "text": "Cristiano Ronaldo y Lionel Messi encabezan la clasificación de goleadores de la Liga de Campeones de la UEFA. Esa tabla dice poco de cómo Luka Modrić superaba la presión o de cómo Manuel Neuer cubría los espacios a espaldas de sus defensas."
     },
     {
       "type": "paragraph",
-      "text": "Llamarla la mejor generación del fútbol es un argumento, no un hecho científico. Pelé, Johan Cruyff, Diego Maradona, Franz Beckenbauer, Zinedine Zidane, Ronaldo Nazario y Ronaldinho pertenecen a salas de leyendas más antiguas. Pero la generación Messi-Ronaldo es históricamente especial porque combinó el máximo talento, la longevidad, la revolución táctica, el dominio de la Liga de Campeones, el drama de la Copa Mundial, la escala de las redes sociales y el poder comercial de una manera que ninguna generación anterior pudo replicar."
+      "text": "Incluso entre delanteros, los totales dependen de cuántos partidos permitía disputar el formato de cada época. Para comparar generaciones hay que tener en cuenta el tiempo de juego y la función que asignaba cada entrenador."
     },
     {
       "type": "paragraph",
@@ -520,8 +520,8 @@
     }
   ],
   "headlineHighlights": {
-    "red": "FÚTBOL",
-    "gold": "ÚLTIMO BAILE"
+    "red": "Messi",
+    "gold": "Ronaldo"
   },
   "readingTimeMinutes": 17
 }

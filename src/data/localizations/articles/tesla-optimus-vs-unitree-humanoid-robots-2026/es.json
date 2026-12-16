@@ -28,7 +28,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-09",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/tesla-optimus-unitree-humanoid-robots.png",
     "alt": "Ilustración conceptual generada por IA de humanoides inspirados en Tesla y Unitree en una fábrica oscura, no una fotografía ni una representación exacta de modelos actuales"
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La carrera de los humanoides tiene dos relojes: lo que los fabricantes esperan construir y lo que sus clientes pueden comprar y utilizar. En octubre de 2026, comparar Optimus de Tesla con Unitree exige separar ambos antes de declarar un ganador."
+      "text": "Tesla informó en su balance del tercer trimestre de 2026 de que había iniciado la producción de Optimus en Fremont. Para compararlo con los robots de Unitree, un comprador necesita saber el plazo de entrega, el precio y las tareas que cada modelo realiza sin ayuda. [Tesla, informe del tercer trimestre de 2026](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf)"
     },
     {
       "type": "paragraph",
@@ -253,6 +253,10 @@
   ],
   "sources": [
     {
+      "label": "Tesla, informe del tercer trimestre de 2026",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf"
+    },
+    {
       "label": "Tesla: informe Q4 2025",
       "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q4-2025-Update.pdf"
     },
@@ -332,7 +336,7 @@
   "faq": [
     {
       "question": "¿Se puede comprar Optimus en octubre de 2026?",
-      "answer": "No se verificó disponibilidad minorista. El informe Q2 de Tesla describe construcción y primeras unidades para entrenamiento interno, no ventas confirmadas a clientes."
+      "answer": "El informe del tercer trimestre confirma la producción en Fremont sin especificar condiciones de venta a particulares."
     },
     {
       "question": "¿Más envíos demuestran mayor autonomía?",

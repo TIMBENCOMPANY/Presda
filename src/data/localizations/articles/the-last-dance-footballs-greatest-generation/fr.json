@@ -9,10 +9,10 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "LA DERNIÈRE DANSE : LA PLUS GRANDE GÉNÉRATION DU FOOTBALL",
+  "title": "Messi, Ronaldo et les joueurs qui ont marqué leur époque",
   "excerpt": "Messi, Ronaldo, Neymar, Modric, Benzema, Suarez, Lewandowski, Kroos, Neuer et Ramos ont défini une génération de football façonnée par les records, les rivalités, les tactiques, les trophées et les médias mondiaux.",
-  "seoTitle": "La plus grande génération du football : Messi, Ronaldo et la fin d'une époque",
-  "description": "Une histoire basée sur les données de la plus grande génération du football : Messi, Ronaldo, Neymar, Modric, Benzema, Kroos, Neuer, Ramos et la fin d'un âge d'or.",
+  "seoTitle": "Messi, Ronaldo et les joueurs qui ont marqué leur époque",
+  "description": "Messi et Ronaldo ont marqué une époque en Ligue des champions. Comment comparer leurs buts au travail des milieux, des défenseurs et des gardiens ?",
   "keywords": [
     "Sport",
     "Coupe du monde 2026",
@@ -31,7 +31,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-06-03",
-  "updatedAt": "2026-09-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/the-last-dance-football-2026.png",
     "alt": "Lionel Messi, Cristiano Ronaldo et Neymar se dirigent vers un stade pour le chapitre final de la Coupe du monde 2026"
@@ -39,11 +39,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Chaque époque du football a ses stars. Très peu créent tout un climat autour d’elles. Du milieu des années 2000 au milieu des années 2020, le football a vécu l'une des périodes de grandeur individuelle les plus concentrées que le sport ait jamais connues : Lionel Messi et Cristiano Ronaldo au centre, Neymar comme l'artiste le plus magnétique de l'époque, Luka Modric et Toni Kroos contrôlant le temps, Karim Benzema, Luis Suarez et Robert Lewandowski redéfinissant le jeu des attaquants d'élite, Manuel Neuer changeant le poste de gardien de but et Sergio Ramos transformant la défense centrale en théâtre, leadership et buts en fin de match."
+      "text": "Cristiano Ronaldo et Lionel Messi occupent les deux premières places du classement des buteurs de la Ligue des champions établi par l’UEFA. Ce tableau dit peu de la façon dont Luka Modrić échappait au pressing ou dont Manuel Neuer couvrait les espaces derrière sa défense."
     },
     {
       "type": "paragraph",
-      "text": "La qualifier de plus grande génération du football est un argument et non un fait scientifique. Pelé, Johan Cruyff, Diego Maradona, Franz Beckenbauer, Zinedine Zidane, Ronaldo Nazario et Ronaldinho appartiennent tous à des générations de légende antérieures. Mais la génération Messi-Ronaldo est historiquement spéciale car elle combine talent de pointe, longévité, révolution tactique, domination de la Ligue des champions, drame de la Coupe du monde, échelle des médias sociaux et puissance commerciale d'une manière qu'aucune génération précédente ne pouvait reproduire."
+      "text": "Même entre attaquants, les totaux dépendent du nombre de rencontres que permettait la formule de chaque époque. Il faut aussi comparer le temps de jeu et le rôle confié par les entraîneurs."
     },
     {
       "type": "paragraph",
@@ -520,8 +520,8 @@
     }
   ],
   "headlineHighlights": {
-    "red": "FOOTBALL",
-    "gold": "DERNIÈRE DANSE"
+    "red": "Messi",
+    "gold": "Ronaldo"
   },
   "readingTimeMinutes": 18
 }
