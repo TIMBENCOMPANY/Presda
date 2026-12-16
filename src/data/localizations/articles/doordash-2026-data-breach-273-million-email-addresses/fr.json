@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "DoorDash confirme un incident touchant les coordonnées d’utilisateurs. Have I Been Pwned recense 273,9 millions d’adresses électroniques distinctes dans des données attribuées à la fuite de 2026. Cela ne prouve pas que 273,9 millions de clients individuels ont été touchés. L’entreprise ne publie pas de total de personnes concernées ; adresse, ligne de base de données, compte et personne ne sont pas des unités interchangeables. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Source · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      "text": "DoorDash confirme un incident touchant les coordonnées d’utilisateurs. Have I Been Pwned recense 273,9 millions d’adresses électroniques distinctes dans des données attribuées à la fuite de 2026. Cela ne prouve pas que 273,9 millions de clients individuels ont été touchés. L’entreprise ne publie pas de total de personnes concernées ; adresse, ligne de base de données, compte et personne ne sont pas des unités interchangeables. [DoorDash, incident de sécurité de novembre 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Source · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
     },
     {
       "type": "heading",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’entreprise dit avoir découvert l’accès non autorisé en novembre, l’avoir interrompu, puis avoir enquêté et corrigé les systèmes concernés. Les données citées sont surtout noms, courriels, numéros de téléphone, adresses de livraison et lieux de dépôt, avec des différences selon les utilisateurs. DoorDash indique que les mots de passe, cartes de paiement et coordonnées bancaires complètes n’ont pas été consultés. Il s’agit de ses conclusions, pas d’une garantie contre tout détournement futur des coordonnées. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+      "text": "L’entreprise dit avoir découvert l’accès non autorisé en novembre, l’avoir interrompu, puis avoir enquêté et corrigé les systèmes concernés. Les données citées sont surtout noms, courriels, numéros de téléphone, adresses de livraison et lieux de dépôt, avec des différences selon les utilisateurs. DoorDash indique que les mots de passe, cartes de paiement et coordonnées bancaires complètes n’ont pas été consultés. Il s’agit de ses conclusions, pas d’une garantie contre tout détournement futur des coordonnées. [DoorDash, incident de sécurité de novembre 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
     },
     {
       "type": "table",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Pour un sous-ensemble relativement limité de livreurs, la notice évoque aussi les nombres de livraisons, dates de première livraison et certains montants de primes de parrainage. Elle exclut l’accès aux numéros d’identification officiels et informations de permis des livreurs. Aucun effectif n’est publié pour ce groupe. Le total d’adresses électroniques ne peut donc pas devenir un décompte de livreurs, clients ou commerçants. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
+      "text": "Pour un sous-ensemble relativement limité de livreurs, la notice évoque aussi les nombres de livraisons, dates de première livraison et certains montants de primes de parrainage. Elle exclut l’accès aux numéros d’identification officiels et informations de permis des livreurs. Aucun effectif n’est publié pour ce groupe. Le total d’adresses électroniques ne peut donc pas devenir un décompte de livreurs, clients ou commerçants. [DoorDash, incident de sécurité de novembre 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident)"
     },
     {
       "type": "heading",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "DoorDash attribue l’accès à des outils automatisés d’IA. Cela ne démontre ni attaque entièrement autonome ni modèle particulier. Les détails techniques restent limités. Le reportage de BleepingComputer du 3 décembre distingue la période de recherche de failles, du 22 octobre au 25 novembre, d’une durée prouvée d’accès réussi. Une revendication ultérieure ne constitue pas une attribution par l’entreprise. [Source · help.doordash.com](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Source · www.bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
+      "text": "DoorDash attribue l’accès à des outils automatisés d’IA. Cela ne démontre ni attaque entièrement autonome ni modèle particulier. Les détails techniques restent limités. Le reportage de BleepingComputer du 3 décembre distingue la période de recherche de failles, du 22 octobre au 25 novembre, d’une durée prouvée d’accès réussi. Une revendication ultérieure ne constitue pas une attribution par l’entreprise. [DoorDash, incident de sécurité de novembre 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Source · www.bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
     },
     {
       "type": "heading",
@@ -112,7 +112,7 @@
   ],
   "sources": [
     {
-      "label": "Source · help.doordash.com",
+      "label": "DoorDash, incident de sécurité de novembre 2026",
       "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
     },
     {

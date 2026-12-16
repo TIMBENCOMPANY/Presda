@@ -29,7 +29,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-09-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/domain-investing-premium-domain-sales.png",
     "alt": "Imagen editorial conceptual con ventas de dominios premium como AI.com, Voice.com y Chat.com en una pantalla de compraventa digital"
@@ -37,7 +37,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "En abril de 2025 se informó de la venta de AI.com por 70 millones de dólares. Según esas informaciones, el comprador fue Kris Marszalek, consejero delegado de Crypto.com, y el vendedor, el inversor en dominios Arsyan Ismail."
+      "text": "La compra de AI.com por 70 millones de dólares se hizo pública en febrero de 2026. Según The Block, que cita al Financial Times, Kris Marszalek, director ejecutivo de Crypto.com, adquirió el dominio en abril de 2025. [The Block, información publicada en febrero de 2026](https://www.theblock.co/news/business/2026-02-08-crypto-com-ceo-kris-marszalek-bought-ai-com-for-70-million-in-crypto-plans-super-bowl-debut-388975)"
     },
     {
       "type": "paragraph",
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una historia viral sobre su origen cuenta que Ismail eligió AI.com porque A. I. coincidía con sus iniciales, y algunas versiones afirman que lo registró por poco dinero en los primeros tiempos de internet. Se repite mucho, pero las versiones públicas se contradicen y no cuentan con documentación independiente suficiente para darla por demostrada. La versión prudente es esta: AI.com tuvo propietario desde una etapa temprana, se conservó durante décadas y adquirió una fuerza excepcional cuando la IA se convirtió en la categoría tecnológica que marcó los años veinte del siglo XXI."
+      "text": "Para calcular la rentabilidad del vendedor habría que conocer el precio de compra, el tiempo de tenencia, las renovaciones y la comisión del intermediario."
     },
     {
       "type": "paragraph",
@@ -626,7 +626,11 @@
   ],
   "sources": [
     {
-      "label": "Domain Name Wire: actualidad del sector y ventas de dominios",
+      "label": "The Block, información publicada en febrero de 2026",
+      "url": "https://www.theblock.co/news/business/2026-02-08-crypto-com-ceo-kris-marszalek-bought-ai-com-for-70-million-in-crypto-plans-super-bowl-debut-388975"
+    },
+    {
+      "label": "Domain Name Wire, noticias sobre dominios",
       "url": "https://domainnamewire.com/"
     },
     {

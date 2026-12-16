@@ -158,22 +158,22 @@ export const newsOct23BatchArticles: Article[] = [
   {
     "id": "319",
     "slug": "ebola-bundibugyo-nigeria-imported-case-october-2026",
-    "title": "Ebola Spreads Beyond Congo as Nigeria Confirms an Imported Case",
-    "seoTitle": "Ebola in Nigeria: Imported Case and October 2026 Update",
-    "metaDescription": "Nigeria confirms an imported Bundibugyo case. Dated WHO figures, Kenya's linked cluster, transmission, contact tracing and vaccine research explained.",
-    "excerpt": "Nigeria confirms an imported Bundibugyo case. Dated WHO figures, Kenya's linked cluster, transmission, contact tracing and vaccine research explained.",
+    "title": "Nigeria Declares End of Ebola Outbreak After One Imported Case",
+    "seoTitle": "Nigeria Declares End of Ebola Outbreak After One Imported Case",
+    "metaDescription": "Nigeria declared its Ebola outbreak over on December 8, 2026. WHO reported no further cases after the one confirmed in October. The declaration applies to Nigeria.",
+    "excerpt": "Nigeria declared its Ebola outbreak over on December 8, 2026. WHO reported no further cases after the one confirmed in October. The declaration applies to Nigeria.",
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-10-23",
-    "lastUpdated": "2026-10-23",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
-    "readingTime": "6 min read",
+    "readingTime": "2 min read",
     "coverImage": "/articles/news-oct23-ebola-hero.png",
     "coverAlt": "AI illustration of protected health workers examining samples in an imagined field laboratory",
     "headlineHighlights": {
-      "red": "Ebola",
-      "gold": "Imported Case"
+      "red": "Nigeria",
+      "gold": "Ebola"
     },
     "tags": [
       "Ebola",
@@ -182,78 +182,26 @@ export const newsOct23BatchArticles: Article[] = [
       "Public health"
     ],
     "content": [
-      "Nigeria has confirmed an imported case of Bundibugyo virus disease, extending the international reach of the Ebola outbreak that began in the Democratic Republic of the Congo in May 2026. Confirmation of one patient in Abuja is a serious public-health event. It is not, on its own, evidence of sustained community transmission in Nigeria. WHO's October 20 statement describes a patient in isolation, an activated national response and investigations into her exposure history. [WHO: Nigeria's imported case](https://www.afro.who.int/countries/nigeria/news/nigeria-confirms-imported-case-ebola-bundibugyo-virus-disease)",
-      "The distinction is central to understanding this outbreak. A country can diagnose a traveler infected elsewhere, identify secondary cases among close contacts, or face transmission chains spreading through communities. Those situations require different assessments. A map that colors every country in the same way can conceal more than it explains.",
-      "## What is known about the Nigerian patient?",
-      "According to WHO, the woman arrived from Uganda on October 3, developed symptoms on October 7 and sought care at a private facility in Abuja on October 11. Laboratory confirmation came on October 20. Authorities initially identified 44 contacts for monitoring and strengthened infection-control measures at the facility. That is a dated contact count, not a guarantee that investigators have identified everyone who may have been exposed. [WHO case chronology and response](https://www.afro.who.int/countries/nigeria/news/nigeria-confirms-imported-case-ebola-bundibugyo-virus-disease)",
-      "On October 22, AP reported that Africa CDC was investigating whether the first patients detected in Kenya and Nigeria had interacted at Entebbe airport on October 3. The possible link remained under investigation. AP also reported disagreement over claims that the Nigerian patient had traveled to Congo. The source of infection must therefore remain unresolved in this account; a transit itinerary does not establish where transmission occurred. [AP reporting on the Africa CDC briefing](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/22/first-ebola-patients-in-nigeria-and-kenya-might-have-crossed-paths-at-uganda-airport)",
-      "## The numbers, with their reporting dates",
-      "WHO's weekly report using data through October 19 records 9,637 confirmed cases and 4,646 confirmed deaths in Congo, across 66 health zones in eight provinces. It gives a crude case-fatality ratio of 48.2%. These are reported confirmed cases and deaths, not an estimate of every infection. Surveillance gaps, delays and evolving outcomes affect interpretation. [WHO weekly situation report 23](https://www.afro.who.int/countries/nigeria/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation)",
-      "A later ECDC update, published October 22 and citing Congolese data through October 20, gives 9,704 confirmed cases and 4,687 related deaths in Congo. The difference reflects different reporting cutoffs; the two snapshots should not be blended into a single supposedly simultaneous total. The same ECDC update lists nine confirmed cases, including one death, in Kenya as of October 22. [ECDC dated country update](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-22)",
-      "AP's October 22 account of Africa CDC data reports that only about 20% of confirmed cases were among known contacts and roughly 60% of deaths occurred in the community rather than treatment centers. Those indicators describe gaps in detection and access to care. They are not additional case totals and should not be added to WHO's figures. [Associated Press, Africa CDC briefing on Nigeria and Kenya, October 22, 2026](https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/22/first-ebola-patients-in-nigeria-and-kenya-might-have-crossed-paths-at-uganda-airport)",
-      "## Which countries have reported cases, and what does that mean?",
-      "Congo remains the center of sustained transmission. In Kenya, the nine confirmed cases were linked to an imported patient, with infections among relatives and healthcare personnel. The US CDC's October 20 summary says Kenya's health ministry had reported no community spread. A documented cluster involves transmission, but it is not equivalent to evidence of widespread, unlinked community circulation. Nigeria's single imported case must likewise be distinguished from such circulation. [US CDC country summary](https://www.cdc.gov/ebola/situation-summary/)",
-      "Uganda previously recorded 20 confirmed cases and two confirmed deaths; its earlier outbreak was declared over internationally on August 27 after the surveillance interval. France recorded one imported infection in June with no identified secondary transmission. WHO also documented two patients diagnosed in Congo and medically evacuated to Germany. Those patients are included in Congo's count, not evidence of acquisition in Germany. South Sudan's preparedness activities and geographic risk should not be mistaken for a confirmed case. [UKHSA outbreak chronology](https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations) [WHO on imported cases and evacuations](https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON617) [US CDC on South Sudan's status](https://www.cdc.gov/port-health/media/pdfs/2026/09/September-T42-Order_clean_10Sept26.pdf)",
-      "## How Bundibugyo virus is transmitted",
-      "Ebola disease spreads through direct contact of broken skin or mucous membranes with infected blood or body fluids, including contact with contaminated objects. WHO says people do not transmit the disease before symptoms develop. The incubation period is two to 21 days. Close care of a sick person, unsafe handling of a deceased person and inadequate protection in healthcare settings are important routes of exposure. Mere travel through a country does not establish infection. [WHO Ebola disease fact sheet](https://www.who.int/news-room/fact-sheets/detail/ebola-disease)",
-      "Early symptoms can resemble other illnesses. Laboratory testing is needed to confirm a suspected infection; a photograph, fever or travel history cannot diagnose it. Prompt, professionally organized care matters. WHO emphasizes that intensive supportive treatment, including rehydration and management of symptoms, can improve survival. The lack of an approved virus-specific medicine does not mean there is no useful treatment or no reason to seek care. [WHO on diagnosis and supportive care](https://www.who.int/news-room/fact-sheets/detail/ebola-disease)",
-      "## Why tracing contacts remains essential",
-      "Contact tracing identifies people with a plausible exposure, follows their health and enables rapid assessment if symptoms appear. The task is not simply to collect names. Teams need safe access, reliable communication, laboratory capacity and enough trust for families to report illness. WHO describes insecurity, population displacement and restricted humanitarian access as major obstacles in Congo. [WHO outbreak response overview](https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026)",
-      "Nigeria's incident management system and facility-level infection-control response are designed to interrupt transmission early. WHO also calls for preparedness at points of entry and in both public and private healthcare facilities. Its October 20 statement advises against restrictions on travel and trade with affected countries. That recommendation should be distinguished from the separate entry rules governments may impose. [WHO regional preparedness recommendations](https://www.afro.who.int/countries/nigeria/news/nigeria-confirms-imported-case-ebola-bundibugyo-virus-disease)",
-      "## Vaccine research is not the same as proven protection",
-      "There is no licensed vaccine or specific therapeutic established for Bundibugyo virus disease in the reviewed October guidance. Vaccines licensed against Ebola virus of the Zaire species cannot simply be assumed equally effective against Bundibugyo. ECDC describes candidate platforms in development and research into possible cross-protection with Ervebo. Use within a research protocol is not proof of efficacy against this virus. [ECDC on vaccines and research](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-06)",
-      "In an October 22 interview with Channels Television, Africa CDC director-general Jean Kaseya discussed clinical trials, including an Egyptian-manufactured candidate. That describes research activity, not an approval or a demonstrated reduction in deaths. Results require evaluation of safety and effectiveness. PRESDA's feature on the [history and future of medicine](/articles/history-future-of-medicine/) provides broader context for the distinction between a promising intervention and an established treatment. [Kaseya interview](https://www.channelstv.com/2026/10/22/video-why-vaccines-arent-available-for-latest-ebola-outbreak-africa-cdc/)",
-      "## What remains uncertain",
-      "The Nigerian patient's precise exposure, the completeness of contact lists and the true extent of missed transmission remain under investigation. This article was checked on October 23, 2026, using the dated surveillance snapshots identified above. New cases or revised classifications can change the picture. The immediate factual conclusion is narrower than an alarmist regional headline: an imported case has been confirmed in Nigeria while Congo's large outbreak continues and Kenya manages a linked cluster. The hero is an AI-generated illustration, not a photograph of these patients or an actual response operation."
+      "Nigeria declared its Ebola outbreak over on December 8, 2026. The World Health Organization reported that the country had detected no further infections following a single imported case of disease caused by Bundibugyo virus. [WHO Africa, December 8 declaration](https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission)",
+      "## Why the October and December reports differ",
+      "On October 20, Nigeria confirmed the case in the Federal Capital Territory, which includes Abuja. That announcement established that a patient had been diagnosed in Nigeria. It did not establish a chain of local infections. [WHO Africa, October 20 confirmation](https://www.afro.who.int/countries/nigeria/news/nigeria-confirms-imported-case-ebola-bundibugyo-virus-disease)",
+      "The patient was medically evacuated on October 26. WHO said 42 days had elapsed since the evacuation when Nigeria announced the end of the outbreak. Everyone identified as a contact completed follow-up without developing symptoms. [WHO Africa, December 8 declaration](https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission)",
+      "## What the declaration covers",
+      "The declaration covers Nigeria alone. In its October 22 regional update, the European Centre for Disease Prevention and Control reported 9,704 confirmed cases in the Democratic Republic of the Congo, including 4,687 deaths, using data through October 20. These figures describe the situation in October and should not be read as a December tally. [ECDC, October 22 regional update](https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-22)",
+      "This article originally reported the imported case on October 23. The December 16 update adds the national outcome. For historical context, see [how medicine has changed](/articles/history-future-of-medicine/)."
     ],
     "references": [
       {
-        "name": "WHO regional preparedness recommendations",
+        "name": "WHO Africa, December 8 declaration",
+        "url": "https://www.afro.who.int/countries/nigeria/news/nigeria-ends-ebola-outbreak-after-stopping-further-transmission"
+      },
+      {
+        "name": "WHO Africa, October 20 confirmation",
         "url": "https://www.afro.who.int/countries/nigeria/news/nigeria-confirms-imported-case-ebola-bundibugyo-virus-disease"
       },
       {
-        "name": "Associated Press, Africa CDC briefing on Nigeria and Kenya, October 22, 2026",
-        "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/22/first-ebola-patients-in-nigeria-and-kenya-might-have-crossed-paths-at-uganda-airport"
-      },
-      {
-        "name": "WHO weekly situation report 23",
-        "url": "https://www.afro.who.int/countries/nigeria/publication/ebola-bundibugyo-virus-disease-outbreak-democratic-republic-congo-uganda-weekly-external-situation"
-      },
-      {
-        "name": "ECDC dated country update",
+        "name": "ECDC, October 22 regional update",
         "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-22"
-      },
-      {
-        "name": "US CDC country summary",
-        "url": "https://www.cdc.gov/ebola/situation-summary/"
-      },
-      {
-        "name": "UKHSA outbreak chronology",
-        "url": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations"
-      },
-      {
-        "name": "WHO on imported cases and evacuations",
-        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON617"
-      },
-      {
-        "name": "US CDC on South Sudan's status",
-        "url": "https://www.cdc.gov/port-health/media/pdfs/2026/09/September-T42-Order_clean_10Sept26.pdf"
-      },
-      {
-        "name": "WHO on diagnosis and supportive care",
-        "url": "https://www.who.int/news-room/fact-sheets/detail/ebola-disease"
-      },
-      {
-        "name": "WHO outbreak response overview",
-        "url": "https://www.who.int/emergencies/situations/ebola-outbreak---drc-2026"
-      },
-      {
-        "name": "ECDC on vaccines and research",
-        "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-10-06"
-      },
-      {
-        "name": "Kaseya interview",
-        "url": "https://www.channelstv.com/2026/10/22/video-why-vaccines-arent-available-for-latest-ebola-outbreak-africa-cdc/"
       }
     ],
     "relatedSlugs": [

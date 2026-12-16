@@ -25857,22 +25857,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "535",
     "slug": "divock-origi-harvard-crossover-business-retirement",
-    "title": "DIVOCK ORIGI JOINS HARVARD’S ATHLETE BUSINESS PROGRAMME AFTER RETIREMENT",
+    "title": "Divock Origi’s Retirement and Reports of a Harvard Business Programme",
     "seoTitle": "Divock Origi at Harvard: the athlete business programme",
     "metaDescription": "After retiring in June 2026, Divock Origi is reported to be taking Harvard Business School’s Crossover programme. What it teaches and how it differs from an MBA.",
     "excerpt": "After retiring in June 2026, Divock Origi is reported to be taking Harvard Business School’s Crossover programme. What it teaches and how it differs from an MBA.",
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/divock-origi-harvard-crossover-business-retirement.jpg",
     "coverAlt": "Supplied editorial illustration of Divock Origi in a Harvard-themed setting, not verified attendance or campus photography",
     "headlineHighlights": {
-      "red": "DIVOCK ORIGI",
-      "gold": "HARVARD’S ATHLETE BUSINESS PROGRAMME"
+      "red": "Divock Origi",
+      "gold": "Harvard"
     },
     "tags": [
       "DIVOCK ORIGI",
@@ -27828,22 +27828,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "512",
     "slug": "egypt-saqqara-250-ancient-coffins-discovery",
-    "title": "HUNDREDS OF ANCIENT COFFINS DISCOVERED IN EGYPT",
-    "seoTitle": "Egypt’s 250 Saqqara coffins: the discovery explained",
+    "title": "The 250 Painted Coffins Egypt Unveiled at Saqqara in 2022",
+    "seoTitle": "The 250 Painted Coffins Egypt Unveiled at Saqqara in 2022",
     "metaDescription": "What Egypt’s May 2022 announcement established about 250 painted coffins at Saqqara, their Late Period context and the research still needed.",
     "excerpt": "What Egypt’s May 2022 announcement established about 250 painted coffins at Saqqara, their Late Period context and the research still needed.",
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-18",
-    "lastUpdated": "2026-11-18",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/egypt-saqqara-250-ancient-coffins-discovery.jpg",
     "coverAlt": "Editorial illustration of conservators working beside painted Egyptian coffins at an excavation",
     "headlineHighlights": {
-      "red": "ANCIENT COFFINS",
-      "gold": "EGYPT"
+      "red": "250 Painted Coffins",
+      "gold": "Saqqara"
     },
     "tags": [
       "ANCIENT COFFINS",

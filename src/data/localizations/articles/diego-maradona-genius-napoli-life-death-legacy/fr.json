@@ -9,11 +9,11 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "DIEGO MARADONA : LE GÉNIE, LA FOLIE ET LA FIN TRAGIQUE D’UN DIEU DU FOOTBALL",
+  "title": "Diego Maradona, le Mondial 1986 avec l’Argentine et les années à Naples",
   "excerpt": "De Villa Fiorito au sommet du football mondial, Diego Maradona est devenu l’âme de l’Argentine et de Naples. Talent extraordinaire, dépendance, célébrité dangereuse : au 16 septembre 2026, les soins précédant sa mort restent examinés par la justice.",
   "headlineHighlights": {
-    "red": "DIEGO MARADONA",
-    "gold": "DIEU DU FOOTBALL"
+    "red": "Diego Maradona",
+    "gold": "Naples"
   },
   "seoTitle": "Diego Maradona : biographie, Naples, Mondial 1986 et mort",
   "description": "De Villa Fiorito à Naples et au Mondial 1986 : génie, dépendance, mythes Ferrari, mort de Maradona et situation du procès au 16 septembre 2026.",
@@ -58,7 +58,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Diego Armando Maradona est né le 30 octobre 1960 à l’hôpital Evita de Lanús, dans l’agglomération de Buenos Aires. Il a grandi à Villa Fiorito. La distinction compte : le quartier qui l’a façonné n’est pas le lieu de l’hôpital inscrit sur son acte de naissance. La Fédération argentine de football commémore à la fois ses origines et la carrière extraordinaire qui a suivi. [AFA : souvenir de la naissance de Maradona](https://www.afa.com.ar/app/posts/el-recuerdo-eterno-del-futbol-argentino-para-el-diego)."
+      "text": "Diego Armando Maradona est né le 30 octobre 1960 à l’hôpital Evita de Lanús, dans l’agglomération de Buenos Aires. Il a grandi à Villa Fiorito. La distinction compte : le quartier qui l’a façonné n’est pas le lieu de l’hôpital inscrit sur son acte de naissance. La Fédération argentine de football commémore à la fois ses origines et la carrière extraordinaire qui a suivi. [Fédération argentine, anniversaire de la naissance de Maradona](https://www.afa.com.ar/app/posts/el-recuerdo-eterno-del-futbol-argentino-para-el-diego)."
     },
     {
       "type": "paragraph",
@@ -479,7 +479,7 @@
   ],
   "sources": [
     {
-      "label": "AFA : souvenir de la naissance de Maradona",
+      "label": "Fédération argentine, anniversaire de la naissance de Maradona",
       "url": "https://www.afa.com.ar/app/posts/el-recuerdo-eterno-del-futbol-argentino-para-el-diego"
     },
     {

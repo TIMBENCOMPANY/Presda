@@ -9,11 +9,11 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "DIEGO MARADONA: EL GENIO, LA LOCURA Y EL TRÁGICO FINAL DE UN DIOS DEL FÚTBOL",
+  "title": "Diego Maradona, el Mundial de 1986 con Argentina y sus años en Nápoles",
   "excerpt": "De Villa Fiorito a la cima del fútbol mundial, Diego Maradona se convirtió en el alma de Argentina y Nápoles. Su vida unió un talento extraordinario con la adicción, una fama peligrosa y una muerte cuya atención médica sigue bajo examen judicial.",
   "headlineHighlights": {
-    "red": "DIEGO MARADONA",
-    "gold": "UN DIOS DEL FÚTBOL"
+    "red": "Diego Maradona",
+    "gold": "Nápoles"
   },
   "seoTitle": "Diego Maradona: biografía, Napoli, 1986 y su muerte | PRESDA",
   "description": "La vida de Maradona desde Villa Fiorito al Napoli y México 1986: genio, adicción, mitos de Ferrari, su muerte y el juicio a 16 de septiembre de 2026.",
@@ -56,7 +56,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Diego Armando Maradona nació el 30 de octubre de 1960 en el Hospital Evita de Lanús, en el área metropolitana de Buenos Aires. Creció en Villa Fiorito. La distinción importa: el barrio que lo formó no era la ubicación del hospital que figura en su nacimiento. La Asociación del Fútbol Argentino conmemora tanto sus orígenes como la extraordinaria carrera posterior. [AFA: el recuerdo del nacimiento de Maradona](https://www.afa.com.ar/app/posts/el-recuerdo-eterno-del-futbol-argentino-para-el-diego)"
+      "text": "Diego Armando Maradona nació el 30 de octubre de 1960 en el Hospital Evita de Lanús, en el área metropolitana de Buenos Aires. Creció en Villa Fiorito. La distinción importa: el barrio que lo formó no era la ubicación del hospital que figura en su nacimiento. La Asociación del Fútbol Argentino conmemora tanto sus orígenes como la extraordinaria carrera posterior. [AFA, aniversario del nacimiento de Maradona](https://www.afa.com.ar/app/posts/el-recuerdo-eterno-del-futbol-argentino-para-el-diego)"
     },
     {
       "type": "paragraph",
@@ -477,7 +477,7 @@
   ],
   "sources": [
     {
-      "label": "AFA: el recuerdo del nacimiento de Maradona",
+      "label": "AFA, aniversario del nacimiento de Maradona",
       "url": "https://www.afa.com.ar/app/posts/el-recuerdo-eterno-del-futbol-argentino-para-el-diego"
     },
     {

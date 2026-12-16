@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "El 22 de diciembre de 1849, según el calendario juliano que utilizaba Rusia, Fiódor Dostoyevski estaba en la plaza Semiónovski de San Petersburgo bajo una condena a muerte. La ejecución no se produciría. Nicolás I ya había conmutado la pena, pero el indulto debía anunciarse cuando los preparativos parecieran completos. El Estado había organizado una escena para que los condenados creyeran que su vida terminaba. Dostoyevski tenía veintiocho años. [Museo Dostoyevski: cronología](https://www.md.spb.ru/dostoevskij/biografiya/)"
+      "text": "El 22 de diciembre de 1849, según el calendario juliano que utilizaba Rusia, Fiódor Dostoyevski estaba en la plaza Semiónovski de San Petersburgo bajo una condena a muerte. La ejecución no se produciría. Nicolás I ya había conmutado la pena, pero el indulto debía anunciarse cuando los preparativos parecieran completos. El Estado había organizado una escena para que los condenados creyeran que su vida terminaba. Dostoyevski tenía veintiocho años. [Museo Dostoievski, cronología](https://www.md.spb.ru/dostoevskij/biografiya/)"
     },
     {
       "type": "paragraph",
@@ -226,7 +226,7 @@
   ],
   "sources": [
     {
-      "label": "Museo Dostoyevski: cronología",
+      "label": "Museo Dostoievski, cronología",
       "url": "https://www.md.spb.ru/dostoevskij/biografiya/"
     },
     {

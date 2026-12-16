@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le 22 décembre 1849, selon le calendrier julien alors utilisé en Russie, Fiodor Dostoïevski se tient sur la place Semionovski de Saint-Pétersbourg, condamné à mort. L’exécution n’aura pas lieu. Nicolas Ier a déjà commué la peine, mais la grâce doit être annoncée lorsque les préparatifs semblent achevés. L’État a organisé une scène destinée à faire croire aux condamnés que leur vie s’achève. Dostoïevski a vingt-huit ans. [Musée Dostoïevski : chronologie](https://www.md.spb.ru/dostoevskij/biografiya/)"
+      "text": "Le 22 décembre 1849, selon le calendrier julien alors utilisé en Russie, Fiodor Dostoïevski se tient sur la place Semionovski de Saint-Pétersbourg, condamné à mort. L’exécution n’aura pas lieu. Nicolas Ier a déjà commué la peine, mais la grâce doit être annoncée lorsque les préparatifs semblent achevés. L’État a organisé une scène destinée à faire croire aux condamnés que leur vie s’achève. Dostoïevski a vingt-huit ans. [Musée Dostoïevski, chronologie](https://www.md.spb.ru/dostoevskij/biografiya/)"
     },
     {
       "type": "paragraph",
@@ -226,7 +226,7 @@
   ],
   "sources": [
     {
-      "label": "Musée Dostoïevski : chronologie",
+      "label": "Musée Dostoïevski, chronologie",
       "url": "https://www.md.spb.ru/dostoevskij/biografiya/"
     },
     {

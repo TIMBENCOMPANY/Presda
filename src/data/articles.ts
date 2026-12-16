@@ -14116,18 +14116,18 @@ export const articles: Article[] = [
   {
     "id": "081",
     "slug": "diego-maradona-genius-napoli-life-death-legacy",
-    "title": "DIEGO MARADONA: THE GENIUS, THE MADNESS AND THE TRAGIC END OF A FOOTBALL GOD",
+    "title": "Diego Maradona, Argentina’s 1986 World Cup and His Years at Napoli",
     "seoTitle": "Diego Maradona: Biography, Napoli, 1986 & His Death | PRESDA",
     "metaDescription": "Diego Maradona’s life from Villa Fiorito to Napoli and 1986: genius, addiction, Ferrari myths, his death and the medical trial’s September 2026 status.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "DIEGO MARADONA",
-      "gold": "A FOOTBALL GOD"
+      "red": "Diego Maradona",
+      "gold": "Napoli"
     },
     "excerpt": "From Villa Fiorito to the summit of world football, Diego Maradona became the soul of Argentina and Naples. His life joined extraordinary skill with addiction, dangerous fame and a death whose medical care remains under legal scrutiny.",
     "category": "Sport",
     "date": "2026-09-16",
-    "lastUpdated": "2026-09-16",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/diego-maradona-genius-napoli-life-death-legacy.webp",
     "coverAlt": "Cinematic editorial reconstruction of Diego Maradona in an Argentina shirt with Naples and scenes from his football career; not a documentary photograph of one moment",
@@ -16222,17 +16222,17 @@ export const articles: Article[] = [
       "Domains can cost almost nothing to register, yet the best names have sold for tens of millions of dollars. What makes a few words on the internet become valuable digital real estate?",
     category: "Business",
     date: "2026-09-15",
-    lastUpdated: "2026-09-15",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/domain-investing-premium-domain-sales.png",
     coverAlt:
       "Conceptual editorial image showing premium domain sales for AI.com, Voice.com and Chat.com on a digital trading screen.",
     homepageImagePosition: "50% 50%",
     content: [
-      "In April 2025, AI.com was reported sold for $70 million. The reported buyer was Kris Marszalek, CEO of Crypto.com. The reported seller was domain investor Arsyan Ismail.",
+      "The $70 million purchase of AI.com became public in February 2026. The Block, citing the Financial Times, reported that Crypto.com chief executive Kris Marszalek had bought the domain in April 2025. [The Block, February 2026 reporting on the sale](https://www.theblock.co/news/business/2026-02-08-crypto-com-ceo-kris-marszalek-bought-ai-com-for-70-million-in-crypto-plans-super-bowl-debut-388975)",
       "If accurate, the sale captured the strange economics of domain investing perfectly: two letters, one dot, one extension, and a price higher than many companies ever reach.",
       "AI.com became extraordinarily valuable because the artificial-intelligence boom turned two letters into a global category. AI was no longer only a technical abbreviation. It became the word investors, founders, customers, journalists and governments used every day.",
-      "A viral origin story says Ismail originally chose AI.com because A.I. matched his initials, and some versions claim he registered it cheaply in the early internet era. That story is repeated often, but public versions conflict and are not independently documented enough to treat as settled fact. The safe version is this: AI.com was owned early, held for decades, and became uniquely powerful when AI became the defining technology category of the 2020s.",
+      "A sale price says little about the seller’s return without the purchase price, holding period, renewal expenses and brokerage costs.",
       "The lesson is not that every domain investor is one lucky registration away from $70 million. The lesson is harsher and more useful: a domain is not valuable because registration costs money. It is valuable because the supply of a specific name is exactly one.",
       "For related PRESDA context on digital markets, read [Money: How Paper, Gold and Numbers Came to Rule the World](/articles/history-of-money-gold-paper-digital/) and [AI Race: China vs America](/articles/us-china-ai-race-control-powerful-technology/).",
       "## What Is Domain Investing?",
@@ -16382,6 +16382,7 @@ export const articles: Article[] = [
       url: "https://www.dnjournal.com/"
     },
     references: [
+      { name: "The Block, February 2026 reporting on the sale", url: "https://www.theblock.co/news/business/2026-02-08-crypto-com-ceo-kris-marszalek-bought-ai-com-for-70-million-in-crypto-plans-super-bowl-debut-388975" },
       {
         name: "Domain Name Wire - domain industry news and sale reporting",
         url: "https://domainnamewire.com/"

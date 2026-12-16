@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-20",
     "terminologyChecked": true
   },
-  "title": "ديفوك أوريغي يلتحق ببرنامج هارفارد للأعمال المخصص للرياضيين بعد الاعتزال",
+  "title": "اعتزال ديفوك أوريغي وتقارير عن مشاركته في برنامج بجامعة هارفارد",
   "seoTitle": "ديفوك أوريغي في هارفارد: برنامج الأعمال بعد الاعتزال",
   "description": "بعد اعتزاله في يونيو ٢٠٢٦، يشارك ديفوك أوريغي وفق التقارير في برنامج Crossover بكلية هارفارد للأعمال. كيف يعمل ولماذا لا يعني دراسة ماجستير؟",
   "excerpt": "بعد اعتزاله في يونيو ٢٠٢٦، يشارك ديفوك أوريغي وفق التقارير في برنامج Crossover بكلية هارفارد للأعمال. كيف يعمل ولماذا لا يعني دراسة ماجستير؟",
   "headlineHighlights": {
     "red": "ديفوك أوريغي",
-    "gold": "برنامج هارفارد"
+    "gold": "هارفارد"
   },
   "keywords": [
     "ديفوك أوريغي",
@@ -25,7 +25,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/divock-origi-harvard-crossover-business-retirement.jpg",
     "alt": "رسم تحريري مقدّم لديفوك أوريغي في مشهد يستحضر هارفارد، لا صورة موثقة لحضوره أو للحرم الجامعي",
@@ -39,7 +39,7 @@
     },
     {
       "type": "paragraph",
-      "text": "هناك تصحيحان أساسيان. أُعلن اعتزاله كلاعب في يونيو ٢٠٢٦، ولم يُستنتج فقط من غيابه عن فريق. كما أن Crossover برنامج للرياضيين يمتد فصلاً دراسياً، وليس دليلاً على التحاقه بماجستير إدارة الأعمال في هارفارد أو تخرجه فيه. تزيد هذه الدقة وضوح القصة من دون تقليل أهمية التعلم. [المصدر · www.liverpoolfc.com](https://www.liverpoolfc.com/news/divock-origi-announces-retirement-football) [المصدر · www.hbs.edu](https://www.hbs.edu/crossover) [المصدر · www.tuttomercatoweb.com](https://www.tuttomercatoweb.com/serie-a/milan-universita-origi-iscritto-harvard-voglio-perfezionare-business-2294010)"
+      "text": "هناك تصحيحان أساسيان. أُعلن اعتزاله كلاعب في يونيو ٢٠٢٦، ولم يُستنتج فقط من غيابه عن فريق. كما أن Crossover برنامج للرياضيين يمتد فصلاً دراسياً، وليس دليلاً على التحاقه بماجستير إدارة الأعمال في هارفارد أو تخرجه فيه. تزيد هذه الدقة وضوح القصة من دون تقليل أهمية التعلم. [نادي ليفربول، إعلان اعتزال أوريغي](https://www.liverpoolfc.com/news/divock-origi-announces-retirement-football) [المصدر · www.hbs.edu](https://www.hbs.edu/crossover) [المصدر · www.tuttomercatoweb.com](https://www.tuttomercatoweb.com/serie-a/milan-universita-origi-iscritto-harvard-voglio-perfezionare-business-2294010)"
     },
     {
       "type": "table",
@@ -110,7 +110,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يسجل إعلان ليفربول الرسمي قرار أوريغي الاعتزال في الحادية والثلاثين. أحرز ٤١ هدفاً في ١٧٥ مباراة للنادي. وحددت مساهمته في دوري الأبطال ٢٠١٩ صورته الأشهر: هدفان في الفوز على برشلونة ٤–٠ بإياب نصف النهائي، ثم الهدف الثاني في النهائي أمام توتنهام. [المصدر · www.liverpoolfc.com](https://www.liverpoolfc.com/news/divock-origi-announces-retirement-football)"
+      "text": "يسجل إعلان ليفربول الرسمي قرار أوريغي الاعتزال في الحادية والثلاثين. أحرز ٤١ هدفاً في ١٧٥ مباراة للنادي. وحددت مساهمته في دوري الأبطال ٢٠١٩ صورته الأشهر: هدفان في الفوز على برشلونة ٤–٠ بإياب نصف النهائي، ثم الهدف الثاني في النهائي أمام توتنهام. [نادي ليفربول، إعلان اعتزال أوريغي](https://www.liverpoolfc.com/news/divock-origi-announces-retirement-football)"
     },
     {
       "type": "paragraph",
@@ -167,7 +167,7 @@
   ],
   "sources": [
     {
-      "label": "المصدر · www.liverpoolfc.com",
+      "label": "نادي ليفربول، إعلان اعتزال أوريغي",
       "url": "https://www.liverpoolfc.com/news/divock-origi-announces-retirement-football"
     },
     {
