@@ -30,7 +30,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/mafia-history-organized-crime-empire.png",
     "alt": "رسم أصلي تجريدي من PRESDA لشبكة ووثيقة، ولا يصور أشخاصا حقيقيين أو مسرح جريمة أو شبكة إجرامية موثقة"
@@ -122,7 +122,7 @@
     },
     {
       "type": "paragraph",
-      "text": "استخدمت جماعات المافيا التسلسل الهرمي والعضوية والرتب والفرق والزعماء والوسطاء وقواعد الطاعة، مع اختلاف بنيتها باختلاف المنظمة والعصر. [UNODC: organized crime models and structures](https://sherloc.unodc.org/cld/en/education/tertiary/organized-crime/module-7/key-issues/models-and-structure.html)"
+      "text": "استخدمت جماعات المافيا التسلسل الهرمي والعضوية والرتب والفرق والزعماء والوسطاء وقواعد الطاعة، مع اختلاف بنيتها باختلاف المنظمة والعصر. [UNODC · هياكل الجريمة المنظمة](https://sherloc.unodc.org/cld/en/education/tertiary/organized-crime/module-7/key-issues/models-and-structure.html)"
     },
     {
       "type": "paragraph",
@@ -170,7 +170,7 @@
     },
     {
       "type": "paragraph",
-      "text": "صنفت السلطات الأوروبية والإيطالية مراراً شبكات ندرانغيتا لاعباً رئيسياً في الجريمة المنظمة الدولية. [Eurojust: 2023 international Ndrangheta investigation](https://www.eurojust.europa.eu/news/ndrangheta-mafia-members-arrested-investigation-belgium-italy-and-germany)"
+      "text": "صنفت السلطات الأوروبية والإيطالية مراراً شبكات ندرانغيتا لاعباً رئيسياً في الجريمة المنظمة الدولية. [Eurojust · التحقيق الدولي بشأن ندرانغيتا عام 2023](https://www.eurojust.europa.eu/news/ndrangheta-mafia-members-arrested-investigation-belgium-italy-and-germany)"
     },
     {
       "type": "paragraph",
@@ -254,7 +254,7 @@
     },
     {
       "type": "paragraph",
-      "text": "أُدين في النهاية بالتهرب الضريبي، لا بجرائم القتل المرتبطة بعالمه. [FBI: Al Capone case history](https://www.fbi.gov/history/cases-and-criminals/al-capone)"
+      "text": "أُدين في النهاية بالتهرب الضريبي، لا بجرائم القتل المرتبطة بعالمه. [FBI · تاريخ قضية آل كابوني](https://www.fbi.gov/history/cases-and-criminals/al-capone)"
     },
     {
       "type": "paragraph",
@@ -418,7 +418,7 @@
     },
     {
       "type": "paragraph",
-      "text": "أجاز ريكو للمدعين استهداف أنماط الابتزاز والمنظمة التي تقف خلف الجرائم بدلاً من التعامل مع كل مخالفة كأنها معزولة. [US Sentencing Commission: 2025 RICO primer](https://www.ussc.gov/sites/default/files/pdf/training/primers/2025_Primer_RICO.pdf)"
+      "text": "أجاز ريكو للمدعين استهداف أنماط الابتزاز والمنظمة التي تقف خلف الجرائم بدلاً من التعامل مع كل مخالفة كأنها معزولة. [US Sentencing Commission · دليل قانون ريكو لعام 2025](https://www.ussc.gov/sites/default/files/pdf/training/primers/2025_Primer_RICO.pdf)"
     },
     {
       "type": "paragraph",
@@ -494,7 +494,7 @@
     },
     {
       "type": "paragraph",
-      "text": "جعلت قوانين اليابان ومراسيم الاستبعاد المناهضة للياكوزا استخدام البنوك والمكاتب والعقود والعقارات والتأمين والعلاقات التجارية العادية أصعب على الجماعات. [Japan National Police Agency: organized crime department](https://www.npa.go.jp/english/bureau/organized_crime_department/)"
+      "text": "جعلت قوانين اليابان ومراسيم الاستبعاد المناهضة للياكوزا استخدام البنوك والمكاتب والعقود والعقارات والتأمين والعلاقات التجارية العادية أصعب على الجماعات. [الشرطة الوطنية اليابانية · إدارة مكافحة الجريمة المنظمة](https://www.npa.go.jp/english/bureau/organized_crime_department/)"
     },
     {
       "type": "paragraph",
@@ -655,27 +655,27 @@
       "url": "https://www.fbi.gov/history/cases-and-criminals/la-cosa-nostra"
     },
     {
-      "label": "UNODC: organized crime models and structures",
+      "label": "UNODC · هياكل الجريمة المنظمة",
       "url": "https://sherloc.unodc.org/cld/en/education/tertiary/organized-crime/module-7/key-issues/models-and-structure.html"
     },
     {
-      "label": "Eurojust: 2023 international Ndrangheta investigation",
+      "label": "Eurojust · التحقيق الدولي بشأن ندرانغيتا عام 2023",
       "url": "https://www.eurojust.europa.eu/news/ndrangheta-mafia-members-arrested-investigation-belgium-italy-and-germany"
     },
     {
-      "label": "FBI: Al Capone case history",
+      "label": "FBI · تاريخ قضية آل كابوني",
       "url": "https://www.fbi.gov/history/cases-and-criminals/al-capone"
     },
     {
-      "label": "US Sentencing Commission: 2025 RICO primer",
+      "label": "US Sentencing Commission · دليل قانون ريكو لعام 2025",
       "url": "https://www.ussc.gov/sites/default/files/pdf/training/primers/2025_Primer_RICO.pdf"
     },
     {
-      "label": "Japan National Police Agency: organized crime department",
+      "label": "الشرطة الوطنية اليابانية · إدارة مكافحة الجريمة المنظمة",
       "url": "https://www.npa.go.jp/english/bureau/organized_crime_department/"
     },
     {
-      "label": "Europol: 2025 organized crime threat assessment, executive summary",
+      "label": "Europol · تقييم التهديدات لعام 2025",
       "url": "https://www.europol.europa.eu/cms/sites/default/files/documents/EU-SOCTA%202025%20-%20Executive%20Summary.pdf"
     }
   ],
