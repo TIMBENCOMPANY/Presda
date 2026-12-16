@@ -3,6 +3,7 @@ import premiumSupportingMedia from "@/data/premiumSupportingMedia.json";
 const publicDomain = "https://creativecommons.org/publicdomain/mark/1.0/";
 
 type EvidencePhoto = {
+  archived?: boolean;
   afterBlock: number;
   file: string;
   localizedFiles?: Partial<Record<Locale, string>>;
@@ -250,6 +251,8 @@ const evidence: Partial<Record<string, EvidencePhoto>> = {
   }
 },
 "brahim-diaz-real-madrid-contract-2031-report": {
+  // Pre-confirmation timeline retained for history only.
+  archived: true,
   "afterBlock": 12,
   "file": "careers5-brahim-facts-en.png",
   "localizedFiles": {
@@ -418,6 +421,8 @@ const evidence: Partial<Record<string, EvidencePhoto>> = {
   }
 },
 "the-rock-survivor-series-2026-appearance-anniversary": {
+  // The event preview was superseded by the results.
+  archived: true,
   "afterBlock": 12,
   "file": "spotlight5-rock-facts-en.png",
   "localizedFiles": {
@@ -1335,14 +1340,14 @@ export function getFeatureEvidence(slug: string, index: number) {
   const premium = (premiumSupportingMedia as Record<string, EvidencePhoto[]>)[slug];
   if (premium) return premium.find(photo => photo.afterBlock === index);
   const item = evidence[slug];
-  return item?.afterBlock === index ? item : undefined;
+  return item && !item.archived && item.afterBlock === index ? item : undefined;
 }
 
 export function getFeatureEvidenceImage(slug: string, locale: Locale) {
   const premium = (premiumSupportingMedia as Record<string, EvidencePhoto[]>)[slug]?.[0];
   if (premium) return `/articles/${premium.localizedFiles?.[locale] ?? premium.file}`;
   const photo = evidence[slug];
-  return photo ? `/articles/${photo.localizedFiles?.[locale] ?? photo.file}` : undefined;
+  return photo && !photo.archived ? `/articles/${photo.localizedFiles?.[locale] ?? photo.file}` : undefined;
 }
 
 export function getFeatureEvidenceImages(slug: string, locale: Locale) {

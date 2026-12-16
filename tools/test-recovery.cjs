@@ -29,6 +29,12 @@ assert.deepEqual(dateFlags.map(x=>x.alsoVisible),[true,false])
 const {getPublishedArticles}=require('../src/data/articles.ts')
 const { getArticleFaqs }=require('../src/lib/articleSeo.ts')
 const {organizationJsonLd}=require('../src/lib/seo.ts')
+const {getFeatureEvidence,getFeatureEvidenceImages}=require('../src/data/featureEvidencePhotos.ts')
+for (const key of ['brahim-diaz-real-madrid-contract-2031-report','the-rock-survivor-series-2026-appearance-anniversary']) {
+  assert.equal(getFeatureEvidence(key,12),undefined)
+  for(const lang of ['en','fr','es','ar']) assert.deepEqual(getFeatureEvidenceImages(key,lang),[])
+}
+assert.ok(getFeatureEvidence('1904-olympic-marathon-st-louis',14))
 const {getAdSenseAccountConfig}=require('../src/lib/adsenseAccountConfig.ts')
 const {parseAdSenseConfig}=require('../src/lib/adsenseConfig.ts')
 const slug=s=>getPublishedArticles().find(a=>a.slug.startsWith(s))

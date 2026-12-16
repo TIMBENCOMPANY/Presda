@@ -18,6 +18,38 @@ const { getPublishedArticles } = require('../src/data/articles.ts')
 const { ArticleLayout } = require('../src/components/ArticleLayout.tsx')
 const { LocalizedPublication } = require('../src/components/LocalizedPublication.tsx')
 const { publishedTranslations } = require('../src/lib/i18n/registry.ts')
+const { articleEditorialSitemapImages } = require('../src/lib/articleEditorialImages.ts')
+const variantsByOriginal = require('../src/data/editorialImageVariants.json')
+const origin = 'https://presda.com'
+function sourcePath(src) {
+  if (!src || src.startsWith('data:')) return ''
+  const u = new URL(src,origin)
+  if (u.origin !== origin) return u.href
+  return u.pathname==='/_next/image' ? u.searchParams.get('url') : u.pathname
+}
+function inspectFigures(html, slug, locale) {
+  const expected = new Set(articleEditorialSitemapImages(slug,locale).map(sourcePath))
+  const embedded = new Set()
+  const figures = []
+  for (const [block] of html.matchAll(/<figure\b[^>]*>[\s\S]*?<\/figure>/gi)) {
+    const caption = unescapeText((block.match(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/i)?.[1] || '').replace(/<[^>]*>/g,'')).trim()
+    const credits = [...block.matchAll(/<a\b[^>]*>/gi)].map(([a])=>attr(a,'href')).filter(h=>/^https?:/.test(h))
+    for (const [tag] of block.matchAll(/<img\b[^>]*>/gi)) {
+      const src=sourcePath(attr(tag,'src'))
+      const variants = [...new Set(attr(tag,'srcset').split(/,\s+/).map(s=>sourcePath(s.trim().split(/\s/)[0])).filter(Boolean))]
+      for (const item of [src,...variants]) if (item) embedded.add(item)
+      figures.push({src,variants,caption,credits,alt:attr(tag,'alt'),width:attr(tag,'width'),height:attr(tag,'height'),loading:attr(tag,'loading')})
+    }
+  }
+  // The original can be represented by a WebP variant on the page.
+  const unlisted = [...embedded].filter(s=>!expected.has(s))
+  const unmatched = [...expected].filter(s=>!embedded.has(s) && !variantsByOriginal[s]?.some(v=>embedded.has(v.src)))
+  if (unlisted.length || unmatched.length || figures.some(f=>!f.alt.trim() || !f.caption || !f.src || !Number(f.width) || !Number(f.height))) {
+    console.error('Check figure markup and image sitemap', slug, locale, {unlisted,unmatched})
+    process.exitCode=1
+  }
+  return {figures,unlisted,unmatched}
+}
 
 const folder = process.argv[2]
 assert(folder, 'Specify a local report folder')
@@ -45,7 +77,8 @@ for (let i=0; i<all.length; i+=20) {
       const links = [...new Set([...html.matchAll(/<a\b[^>]+>/g)].map(m=>attr(m[0],'href')).filter(Boolean))]
       rows.push({slug:article.slug,locale:record?.locale||'en',pathname,h1,hero:attr(hero,'src'),
         priority:attr(hero,'fetchpriority'),loading:attr(hero,'loading'),width:attr(hero,'width'),height:attr(hero,'height'),
-        missingAlt:images.filter(x=>!/\salt="/i.test(x)).length,captions,links})
+        missingAlt:images.filter(x=>!/\salt="/i.test(x)).length,captions,links,
+        ...inspectFigures(html,article.slug,record?.locale||'en')})
       count++
       if (h1!==1 || !hero) {console.warn('Check title or lead image',pathname);process.exitCode=1}
     }
