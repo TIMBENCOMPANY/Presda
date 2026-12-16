@@ -31,7 +31,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-09-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ayyubid-dynasty-saladin-jerusalem.png",
     "alt": "Reconstrucción editorial de Saladino acercándose a la Jerusalén controlada por los cruzados antes de su rendición en 1187"
@@ -191,7 +191,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La arquitectura ayubí sobrevive en ciudadelas, murallas, mezquitas, madrasas, hospitales y mausoleos. La Ciudadela de El Cairo, iniciada bajo Saladino y completada por sus sucesores, se convirtió en un centro de gobierno para dinastías posteriores. Las fundaciones educativas suníes remodelaron El Cairo, Damasco y Alepo después del período fatimí, mientras que las fortificaciones respondieron a las presiones militares de las guerras cruzadas y regionales. Las mujeres de la dinastía, incluidas Shajar al-Durr y familiares de Saladino, también encargaron edificios importantes."
+      "text": "La arquitectura ayubí sobrevive en ciudadelas, murallas, mezquitas, madrasas, hospitales y mausoleos. La Ciudadela de El Cairo, iniciada bajo Saladino y completada por sus sucesores, se convirtió en un centro de gobierno para dinastías posteriores. [Ministerio de Turismo y Antigüedades de Egipto, Ciudadela de El Cairo](https://egymonuments.gov.eg/archaeological-sites/cairo-citadel/) Las fundaciones educativas suníes remodelaron El Cairo, Damasco y Alepo después del período fatimí, mientras que las fortificaciones respondieron a las presiones militares de las guerras cruzadas y regionales. Las mujeres de la dinastía, incluidas Shajar al-Durr y familiares de Saladino, también encargaron edificios importantes."
     },
     {
       "type": "heading",
@@ -256,8 +256,8 @@
       "url": "https://www.metmuseum.org/es/essays/the-art-of-the-ayyubid-period-ca-1171-1260"
     },
     {
-      "label": "Gobierno de El Cairo: Ciudadela de Saladino",
-      "url": "https://cairo.gov.eg/en/culture/cairo-history/ancient-landmarks/salah-el-din-citadel/"
+      "label": "Ministerio de Turismo y Antigüedades de Egipto, Ciudadela de El Cairo",
+      "url": "https://egymonuments.gov.eg/archaeological-sites/cairo-citadel/"
     },
     {
       "label": "Ministerio egipcio de Turismo y Antigüedades: Ciudadela de Salah al-Din",

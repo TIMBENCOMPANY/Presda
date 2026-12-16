@@ -21443,7 +21443,7 @@ export const articles: Article[] = [
       "## The People Who Cannot Stop Breaking Records",
       "For some people, record breaking becomes a lifestyle.",
       "Guinness says it no longer monitors an overall leaderboard for most records broken because the titles are so different, but it names prolific record breakers including Silvio Sabba, Ashrita Furman, David Rush and Andre Ortolf.",
-      "David Rush is one of the clearest modern examples. Guinness coverage has described him as holding around 200 records in late 2025, while Guinness Kids described him in 2026 as a record-breaking figure with more than 350 Guinness World Records titles. The difference is a useful warning: totals change fast and depend on whether someone is counting current titles, lifetime titles or titles broken over time.",
+      "In 2026, Guinness World Records Kids reported that David Rush had broken more than 350 records. That is a cumulative count. If someone later beats one of his marks, the achievement remains in his history even though he no longer holds that title. [Guinness World Records Kids: David Rush record-breaking legend](https://kids.guinnessworldrecords.com/news/2026/5/legend-david-rush-whos-broken-350-world-records-joins-tinkercasts-epic-game-show)",
       "Serial record breakers often look playful from the outside. But the routine can involve repeated failures, video review, precise rules, witnesses, strength training, balance work, memory training and a willingness to lose publicly.",
       "Their real talent may be recovery. A failed attempt becomes data.",
       "## How Do You Break A Guinness World Record?",
@@ -30515,7 +30515,7 @@ export const articles: Article[] = [
       "GTA VI returns to that symbolic geography with a modern lens. Leonida lets Rockstar broaden the setting beyond a single city into beaches, highways, suburbs, wetlands, clubs, convenience stores, social media scenes and criminal networks. The promotional material suggests a world shaped by phones, spectacle, surveillance, livestreams and the performative absurdity of modern life.",
       "Jason and Lucia matter because they change the emotional frame. Rockstar's Trailer 2 description presents them as a pair who must rely on each other when a score goes wrong. Lucia is also historically significant because she is the first female protagonist placed at the center of a mainline 3D Grand Theft Auto marketing campaign.",
       "## Trailer 1 And Trailer 2: Records, Reach And Hype",
-      "GTA 6's first trailer became a cultural event in its own right. Guinness World Records reported that Trailer 1 reached 90,421,491 YouTube views in its first 24 hours and broke multiple YouTube records for a videogame reveal.",
+      "Guinness World Records counted 90,421,491 YouTube views for the first GTA VI trailer in its first 24 hours. The record concerns YouTube alone. Comparing it with a total from several platforms would change the audience being measured. [Guinness World Records: GTA VI trailer YouTube records](https://www.guinnessworldrecords.com/news/2023/12/grand-theft-auto-vi-first-look-becomes-most-viewed-videogame-trailer-in-24-hours-762030)",
       "Trailer 2 used a different kind of scale. Rockstar reported more than 475 million views across platforms in 24 hours. That cross-platform number should not be compared casually with the Guinness YouTube-only record because the measurement methods are different. Still, it shows how GTA 6 operates across YouTube, X, TikTok, Instagram, gaming media, creators and mainstream entertainment coverage at once.",
       "[[GTA6_TRAILER_RECORDS_TABLE]]",
       "The trailers also show why GTA can move outside gaming. Fans dissected locations, cars, character expressions, radio clues, wildlife, interiors, police details, social-media parodies and background jokes. A GTA trailer is not just advertising. It becomes raw material for analysis, remixing and community storytelling.",
@@ -34940,7 +34940,7 @@ export const articles: Article[] = [
       "The Ayyubids united Egypt and much of Syria through a flexible family confederation. Saladin’s victory at Hattin and negotiated reconquest of Jerusalem made the dynasty central to the history of the Crusades.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-09-29",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/ayyubid-dynasty-saladin-jerusalem.png",
     coverAlt:
@@ -34985,7 +34985,7 @@ export const articles: Article[] = [
       "Ayyubid branches remained in Damascus, Aleppo, Hama, Homs and the Jazira. Mongol expansion transformed the political map after 1258. In 1260, the Mongol destruction of the Syrian Ayyubid kingdom allowed the Mamluks to seize former Ayyubid territories after their victory at Ayn Jalut. Independent Ayyubid power declined, but the branch at Hisn Kayfa in southeastern Anatolia survived for centuries, until the fifteenth century according to Encyclopaedia Iranica.",
       "## LEGACY OF THE AYYUBIDS",
       "Saladin became different figures in different memories. Muslim chroniclers praised his defense of Islam and restoration of Jerusalem, Kurdish and Arab communities incorporated him into distinct histories, and European writers gradually transformed him into a courteous chivalric opponent. None of these memories is a neutral biography. His actual career included coalition-building, taxation, siege warfare, executions and pragmatic treaties as well as personal piety and political skill.",
-      "Ayyubid architecture survives in citadels, city walls, mosques, madrasas, hospitals and mausoleums. The Cairo Citadel, begun under Saladin and completed by successors, became a government center for later dynasties. Sunni educational foundations reshaped Cairo, Damascus and Aleppo after the Fatimid period, while fortifications answered the military pressures of Crusader and regional warfare. Women of the dynasty, including Shajar al-Durr and Saladin’s relatives, also commissioned important buildings.",
+      "Ayyubid architecture survives in citadels, city walls, mosques, madrasas, hospitals and mausoleums. The Cairo Citadel, begun under Saladin and completed by successors, became a government center for later dynasties. [Egyptian Ministry of Tourism and Antiquities, Cairo Citadel](https://egymonuments.gov.eg/archaeological-sites/cairo-citadel/) Sunni educational foundations reshaped Cairo, Damascus and Aleppo after the Fatimid period, while fortifications answered the military pressures of Crusader and regional warfare. Women of the dynasty, including Shajar al-Durr and Saladin’s relatives, also commissioned important buildings.",
       "## FREQUENTLY ASKED QUESTIONS",
       "**Was the Ayyubid state a centralized empire?**",
       "No. It was a dynastic confederation. Saladin and later sultans controlled major centers, but relatives and military governors ruled provinces with substantial autonomy and sometimes fought one another.",
@@ -35004,40 +35004,40 @@ export const articles: Article[] = [
       "> The Ayyubid achievement was a negotiated family confederation that connected Egypt’s wealth to Syria’s armies and made Jerusalem’s conquest possible.",
     references: [
       {
-        name: "Encyclopaedia Iranica: Ayyubids",
-        url: "https://www.iranicaonline.org/articles/ayyubids/"
+        "name": "Encyclopaedia Iranica: Ayyubids",
+        "url": "https://www.iranicaonline.org/articles/ayyubids/"
       },
       {
-        name: "Metropolitan Museum of Art: The Art of the Ayyubid Period",
-        url: "https://www.metmuseum.org/es/essays/the-art-of-the-ayyubid-period-ca-1171-1260"
+        "name": "Metropolitan Museum of Art: The Art of the Ayyubid Period",
+        "url": "https://www.metmuseum.org/es/essays/the-art-of-the-ayyubid-period-ca-1171-1260"
       },
       {
-        name: "Government of Cairo: Saladin Citadel",
-        url: "https://cairo.gov.eg/en/culture/cairo-history/ancient-landmarks/salah-el-din-citadel/"
+        "name": "Egyptian Ministry of Tourism and Antiquities, Cairo Citadel",
+        "url": "https://egymonuments.gov.eg/archaeological-sites/cairo-citadel/"
       },
       {
-        name: "Egyptian Ministry of Tourism and Antiquities: Citadel of Salah al-Din",
-        url: "https://egymonuments.gov.eg/monuments/the-towers-citadel-of-salah-al-din-ayyubi/"
+        "name": "Egyptian Ministry of Tourism and Antiquities: Citadel of Salah al-Din",
+        "url": "https://egymonuments.gov.eg/monuments/the-towers-citadel-of-salah-al-din-ayyubi/"
       },
       {
-        name: "White Rose Research: Saladin and the Fatimid book collections",
-        url: "https://eprints.whiterose.ac.uk/id/eprint/127978/"
+        "name": "White Rose Research: Saladin and the Fatimid book collections",
+        "url": "https://eprints.whiterose.ac.uk/id/eprint/127978/"
       },
       {
-        name: "Fordham University: Medieval accounts of Hattin",
-        url: "https://sourcebooks.fordham.edu/source/1187hattin.asp"
+        "name": "Fordham University: Medieval accounts of Hattin",
+        "url": "https://sourcebooks.fordham.edu/source/1187hattin.asp"
       },
       {
-        name: "Cambridge University Press: Crusader states",
-        url: "https://www.cambridge.org/core/books/abs/geography-technology-and-war/twelfth-and-thirteenth-centuries-the-crusader-states/DA3244B529BC962292C0149B263B9B12"
+        "name": "Cambridge University Press: Crusader states",
+        "url": "https://www.cambridge.org/core/books/abs/geography-technology-and-war/twelfth-and-thirteenth-centuries-the-crusader-states/DA3244B529BC962292C0149B263B9B12"
       },
       {
-        name: "PRESDA: Jerusalem’s layered history",
-        url: "https://presda.com/articles/jerusalem-3000-years-kingdoms-faith-conquest/"
+        "name": "PRESDA: Jerusalem’s layered history",
+        "url": "https://presda.com/articles/jerusalem-3000-years-kingdoms-faith-conquest/"
       },
       {
-        name: "PRESDA: Ottoman Empire history",
-        url: "https://presda.com/articles/ottoman-empire-rise-and-fall/"
+        "name": "PRESDA: Ottoman Empire history",
+        "url": "https://presda.com/articles/ottoman-empire-rise-and-fall/"
       }
     ],
     tags: [

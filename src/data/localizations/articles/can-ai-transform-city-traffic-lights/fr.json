@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le premier essai SURTRAC couvrait neuf carrefours du quartier East Liberty à Pittsburgh. Un article de Carnegie Mellon publié en 2013 rapportait des baisses pondérées d’environ 25 % du temps de trajet et 40 % de l’attente, par comparaison de parcours avant et après installation. La baisse d’environ 21 % des émissions était modélisée, pas mesurée dans toute la ville. [Source: www.ri.cmu.edu](https://www.ri.cmu.edu/pub_files/2013/1/13-0315.pdf)"
+      "text": "Le projet pilote SURTRAC portait sur neuf carrefours du quartier d’East Liberty à Pittsburgh. En comparant les trajets avant et après l’installation, les chercheurs ont calculé des baisses pondérées de 25,79 % du temps de trajet et de 40,64 % du temps d’attente. La baisse estimée de 21,48 % des émissions provient d’un modèle. L’étude n’a pas mesuré la pollution à l’échelle de Pittsburgh. [ICAPS 2013, résultats du projet pilote SURTRAC](https://cdn.aaai.org/ojs/13594/13594-40-17112-1-2-20201228.pdf)"
     },
     {
       "type": "paragraph",
@@ -94,8 +94,8 @@
       "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/asct-faqs.cfm"
     },
     {
-      "label": "Source: www.ri.cmu.edu",
-      "url": "https://www.ri.cmu.edu/pub_files/2013/1/13-0315.pdf"
+      "label": "ICAPS 2013, résultats du projet pilote SURTRAC",
+      "url": "https://cdn.aaai.org/ojs/13594/13594-40-17112-1-2-20201228.pdf"
     },
     {
       "label": "Source: sites.research.google",

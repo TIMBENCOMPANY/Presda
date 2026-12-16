@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-10-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/butterfly-effect-hero.png",
     "alt": "رسم فني مولد بالذكاء الاصطناعي لفراشة ملكية وسط أنماط تخيلية، وليس محاكاة علمية أو دليلا على أن حشرة سببت عاصفة."
@@ -77,7 +77,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تخيل حالتين ابتدائيتين متقاربتين جدا في النموذج نفسه. تحولهما القاعدة ذاتها في كل خطوة. وفي النظام الفوضوي قد ينمو التباعد بينهما في البداية على نحو أسي تقريبي: يتضخم الفرق، ثم يتضخم الفرق المتسع مرة أخرى. ويصطدم النمو أخيرا بالحدود الفيزيائية أو الرياضية للنظام. لا يعني التباعد الأسي طاقة لا نهائية أو عاصفة لا نهائية الحجم. [الحساسية للشروط الابتدائية](https://www.scholarpedia.org/article/Butterfly_effect)"
+      "text": "تخيل حالتين ابتدائيتين متقاربتين جدا في النموذج نفسه. تحولهما القاعدة ذاتها في كل خطوة. وفي النظام الفوضوي قد ينمو التباعد بينهما في البداية على نحو أسي تقريبي: يتضخم الفرق، ثم يتضخم الفرق المتسع مرة أخرى. ويصطدم النمو أخيرا بالحدود الفيزيائية أو الرياضية للنظام. لا يعني التباعد الأسي طاقة لا نهائية أو عاصفة لا نهائية الحجم. [الحساسية للشروط الابتدائية](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/chapter003.html)"
     },
     {
       "type": "paragraph",
@@ -239,8 +239,8 @@
       "url": "https://www.lorenz.mit.edu/chaos-at-50"
     },
     {
-      "label": "Scholarpedia: Butterfly effect",
-      "url": "https://www.scholarpedia.org/article/Butterfly_effect"
+      "label": "مطبعة معهد ماساتشوستس للتقنية، الميكانيكا الكلاسيكية والمسارات الفوضوية، الفصل الثالث",
+      "url": "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/chapter003.html"
     },
     {
       "label": "May: Simple mathematical models (1976)",

@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El ensayo inicial de SURTRAC abarcó nueve cruces de East Liberty, en Pittsburgh. Un artículo de Carnegie Mellon de 2013 comunicó reducciones ponderadas cercanas al 25 % en tiempo de viaje y al 40 % en espera, comparando recorridos anteriores y posteriores a la instalación. La reducción de emisiones de alrededor del 21 % fue modelizada, no una medición directa de toda la ciudad. [Fuente: www.ri.cmu.edu](https://www.ri.cmu.edu/pub_files/2013/1/13-0315.pdf)"
+      "text": "La prueba piloto de SURTRAC abarcó nueve cruces del barrio de East Liberty en Pittsburgh. Al comparar recorridos antes y después de la instalación, los investigadores calcularon reducciones ponderadas del 25,79 % en el tiempo de viaje y del 40,64 % en el de espera. La reducción estimada del 21,48 % en las emisiones procede de un modelo. El estudio no midió la contaminación de toda la ciudad. [ICAPS 2013, resultados de la prueba piloto de SURTRAC](https://cdn.aaai.org/ojs/13594/13594-40-17112-1-2-20201228.pdf)"
     },
     {
       "type": "paragraph",
@@ -94,8 +94,8 @@
       "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/asct-faqs.cfm"
     },
     {
-      "label": "Fuente: www.ri.cmu.edu",
-      "url": "https://www.ri.cmu.edu/pub_files/2013/1/13-0315.pdf"
+      "label": "ICAPS 2013, resultados de la prueba piloto de SURTRAC",
+      "url": "https://cdn.aaai.org/ojs/13594/13594-40-17112-1-2-20201228.pdf"
     },
     {
       "label": "Fuente: sites.research.google",

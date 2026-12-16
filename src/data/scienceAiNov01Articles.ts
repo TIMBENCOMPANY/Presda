@@ -113,7 +113,7 @@ export const scienceAiNov01Articles: Article[] = [
       "Adaptive control gathers traffic data, evaluates conditions and changes timing in response. The US Federal Highway Administration describes this as an established transport technology. “Adaptive” does not automatically mean machine learning: a signal can react through rules or optimisation. Reliable detection and communications are prerequisites, whatever label is on the software. [FHWA, adaptive signal control FAQ](https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/asct-faqs.cfm)",
       "AI can add forecasts or help search for better timing plans. But a junction is not an isolated puzzle. Releasing one queue may send vehicles into a blocked downstream street. A useful system has to consider neighbouring signals and changing demand, while engineers define which objectives and constraints actually matter.",
       "## What the Pittsburgh pilot actually showed",
-      "The original SURTRAC pilot covered nine intersections in Pittsburgh’s East Liberty district. A 2013 Carnegie Mellon paper reported weighted reductions of about 25% in travel time and 40% in waiting time, comparing drive-through surveys before and after installation. Its roughly 21% emissions reduction was a modelled estimate, not direct citywide pollution measurement. [Smith et al., SURTRAC pilot paper (2013)](https://www.ri.cmu.edu/pub_files/2013/1/13-0315.pdf)",
+      "The SURTRAC pilot covered nine intersections in Pittsburgh’s East Liberty district. Comparing drives before and after installation, researchers reported weighted reductions of 25.79% in travel time and 40.64% in waiting time. The estimated 21.48% reduction in emissions came from a model. The study did not measure pollution across Pittsburgh. [ICAPS 2013, SURTRAC pilot results](https://cdn.aaai.org/ojs/13594/13594-40-17112-1-2-20201228.pdf)",
       "Those are encouraging results, with a specific boundary: a small before-and-after deployment is not a randomised guarantee for every street network. Demand, roadworks and the quality of previous timings can change the comparison. Cities should ask for the baseline and evaluation method before treating a percentage as a procurement promise.",
       "## Green Light illustrates a different route",
       "Google’s Green Light uses AI and driving trends from Google Maps to recommend signal changes for engineers to review and implement. Google describes early potential for up to 30% fewer stops and up to 10% lower greenhouse-gas emissions, with emissions assessed through models. These are provider-reported potentials, not guaranteed averages or independent safety findings. [Google Research, Green Light](https://sites.research.google/greenlight/)",
@@ -129,8 +129,8 @@ export const scienceAiNov01Articles: Article[] = [
         "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/asct-faqs.cfm"
       },
       {
-        "name": "Smith et al., SURTRAC pilot paper (2013)",
-        "url": "https://www.ri.cmu.edu/pub_files/2013/1/13-0315.pdf"
+        "name": "ICAPS 2013, SURTRAC pilot results",
+        "url": "https://cdn.aaai.org/ojs/13594/13594-40-17112-1-2-20201228.pdf"
       },
       {
         "name": "Google Research, Green Light",

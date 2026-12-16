@@ -40,12 +40,12 @@ export const psgQsiArticle: Article = {
     "The strongest case for his leadership is continuity of ambition through failure. The strongest criticism is that continuity at the top did not always produce a coherent football structure underneath. These are assessments, not accounting facts. An owner can provide exceptional resources and still make expensive recruitment mistakes; a president can oversee success without being the sole author of a tactical breakthrough. PSG’s story is an institutional achievement with an unusually visible leader.",
     "## Neymar, Mbappé and Messi: the superstar experiment",
     "Neymar’s 2017 move from Barcelona, through his €222 million release clause, changed the scale of the transfer market. Mbappé arrived from Monaco that summer on an initial loan with a subsequent permanent transfer reported at €180 million. These headline amounts describe transfer arrangements, not the players’ complete employment costs. Salaries, bonuses, commissions and accounting treatment are separate matters. [Reuters: Neymar’s record move](https://www.investing.com/news/general-news/soccer-neymar-denies-money-was-motivation-for-record-deal-514766) [Reuters: Mbappé and PSG’s spending](https://sports.yahoo.com/soccer-psg-chief-says-nothing-hide-over-neymar-114002359--sow.html)",
-    "Messi’s arrival in 2021 added another extraordinary name. PSG officially announced a two-year contract with an option for a further year. The attraction was sporting and commercial: exceptional players could win matches while carrying the club into conversations far beyond France. But celebrity is not a defensive system. Assembling spectacular individuals does not automatically solve pressing, balance, injury disruption or the distribution of responsibility. [PSG: Messi’s contract announcement](https://news.psg.fr/communiques-de-presse/equipe-premiere/leo-messi-signe-au-paris-saint-germain)",
+    "Messi joined Paris in 2021 on a two-year contract with an option for a third year, The Guardian reported. The length of that agreement gave the club a short window to fit him into an attack that already included Neymar and Kylian Mbappé. [The Guardian, Messi contract terms in 2021](https://www.theguardian.com/football/2021/aug/10/lionel-messi-heading-to-paris-to-seal-psg-move-after-agreeing-two-year-contract)",
     "## The defeats that money could not prevent",
     "The most brutal illustration came in March 2017. PSG took a 4–0 first-leg lead to Barcelona and lost the return 6–1, going out 6–5 on aggregate. A position of apparent control became one of the competition’s defining collapses. Luis Enrique, later entrusted with PSG’s transformation, was then coaching Barcelona. [UEFA: the 2017 reversal](https://www.uefa.com/uefachampionsleague/news/025b-0f02f40a13ff-11dbfceea451-1000--champions-league-classics-barcelona-6-1-paris/)",
     "In 2020, Paris reached the final but lost 1–0 to Bayern Munich. That run showed that the project could reach the last match without guaranteeing it could win it. European knockout football exposes weaknesses quickly, while injuries and individual moments can decide close contests. PSG’s disappointments were not evidence that investment was irrelevant. They showed why investment alone cannot explain the outcome. [UEFA: Paris and Bayern’s final history](https://www.uefa.com/news/025f-0fd682a7776c-cf86f236346f-1000--head-to-head-paris-vs-bayern/)",
     "## Luis Enrique’s revolution: talent working together",
-    "PSG appointed Luis Enrique in July 2023. The later transformation was not simply a rejection of expensive players. It was a reordering of priorities: mobility, collective pressure and the willingness to work within a shared structure. UEFA’s technical analysis of the 2025 final emphasised the movement and positional versatility that unsettled Inter. [PSG: appointment](https://news.psg.fr/communiques-de-presse/equipe-premiere/luis-enrique-nomme-nouvel-entraineur-du-paris-saint-germain) [UEFA: Paris’s movement](https://www.uefa.com/uefachampionsleague/news/029a-1de59ec3c409-b73cdfba5169-1000--in-the-zone-how-paris-movement-bewildered-inter/)",
+    "PSG appointed Luis Enrique in July 2023. The later transformation was not simply a rejection of expensive players. It was a reordering of priorities: mobility, collective pressure and the willingness to work within a shared structure. UEFA’s technical analysis of the 2025 final emphasised the movement and positional versatility that unsettled Inter. [PSG, Luis Enrique coaching profile](https://www.psg.fr/en/staff/luis-enrique) [UEFA: Paris’s movement](https://www.uefa.com/uefachampionsleague/news/029a-1de59ec3c409-b73cdfba5169-1000--in-the-zone-how-paris-movement-bewildered-inter/)",
     "The practical difference is visible when possession changes hands. Pressing works when distances and reactions are coordinated, not when one forward chases alone. Rotating positions can create passing options while asking opponents to make difficult marking decisions. Players still need exceptional technique, but their abilities become mutually reinforcing. PSG’s evolution offers a more persuasive explanation than the claim that individual greatness had somehow stopped mattering. [UEFA: pressing and performance](https://www.uefa.com/uefachampionsleague/news/029a-1de9d126962d-87e708b9adaf-1000--champions-league-performance-insights-paris-pressing-and/)",
     "## Two European crowns, two different tests",
     "On 31 May 2025 in Munich, PSG beat Inter 5–0 to claim their first Champions League title. Désiré Doué scored twice. It was the largest winning margin in a European Cup or Champions League final. The result provided the breakthrough that domestic success and global visibility had never quite supplied. [UEFA: 2025 final](https://www.uefa.com/uefachampionsleague/news/0299-1de417608530-15b01ff7b150-1000--paris-win-champions-league-desire-doue-double-helps-secure/)",
@@ -92,8 +92,8 @@ export const psgQsiArticle: Article = {
       "url": "https://sports.yahoo.com/soccer-psg-chief-says-nothing-hide-over-neymar-114002359--sow.html"
     },
     {
-      "name": "PSG: Messi’s contract announcement",
-      "url": "https://news.psg.fr/communiques-de-presse/equipe-premiere/leo-messi-signe-au-paris-saint-germain"
+      "name": "The Guardian, Messi contract terms in 2021",
+      "url": "https://www.theguardian.com/football/2021/aug/10/lionel-messi-heading-to-paris-to-seal-psg-move-after-agreeing-two-year-contract"
     },
     {
       "name": "UEFA: the 2017 reversal",
@@ -104,8 +104,8 @@ export const psgQsiArticle: Article = {
       "url": "https://www.uefa.com/news/025f-0fd682a7776c-cf86f236346f-1000--head-to-head-paris-vs-bayern/"
     },
     {
-      "name": "PSG: appointment",
-      "url": "https://news.psg.fr/communiques-de-presse/equipe-premiere/luis-enrique-nomme-nouvel-entraineur-du-paris-saint-germain"
+      "name": "PSG, Luis Enrique coaching profile",
+      "url": "https://www.psg.fr/en/staff/luis-enrique"
     },
     {
       "name": "UEFA: Paris’s movement",

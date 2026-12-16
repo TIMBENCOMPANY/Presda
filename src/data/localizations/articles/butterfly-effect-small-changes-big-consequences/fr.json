@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-10-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/butterfly-effect-hero.png",
     "alt": "Illustration artistique générée par IA : un monarque parmi des courbes imaginaires, et non une simulation scientifique ou la preuve qu’un insecte provoque une tempête."
@@ -77,7 +77,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Imaginons deux états de départ presque identiques dans un même modèle. À chaque étape, la même règle les transforme. Dans un régime chaotique, leur séparation peut d’abord croître approximativement de façon exponentielle : l’écart est amplifié, puis cet écart agrandi est amplifié à nouveau. La croissance rencontre finalement les limites physiques ou mathématiques du système. Elle ne signifie ni énergie infinie ni tempête infiniment grande. [Sensibilité aux conditions initiales](https://www.scholarpedia.org/article/Butterfly_effect)"
+      "text": "Imaginons deux états de départ presque identiques dans un même modèle. À chaque étape, la même règle les transforme. Dans un régime chaotique, leur séparation peut d’abord croître approximativement de façon exponentielle : l’écart est amplifié, puis cet écart agrandi est amplifié à nouveau. La croissance rencontre finalement les limites physiques ou mathématiques du système. Elle ne signifie ni énergie infinie ni tempête infiniment grande. [Sensibilité aux conditions initiales](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/chapter003.html)"
     },
     {
       "type": "paragraph",
@@ -239,8 +239,8 @@
       "url": "https://www.lorenz.mit.edu/chaos-at-50"
     },
     {
-      "label": "Scholarpedia: Butterfly effect",
-      "url": "https://www.scholarpedia.org/article/Butterfly_effect"
+      "label": "MIT Press, mécanique classique et trajectoires chaotiques, chapitre 3",
+      "url": "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/chapter003.html"
     },
     {
       "label": "May: Simple mathematical models (1976)",

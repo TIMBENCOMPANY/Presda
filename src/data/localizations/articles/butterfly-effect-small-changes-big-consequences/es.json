@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-10-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/butterfly-effect-hero.png",
     "alt": "Ilustración artística generada por IA de una mariposa monarca entre patrones imaginarios, no una simulación científica ni evidencia de una tormenta causada por un insecto."
@@ -77,7 +77,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Imaginemos dos estados iniciales casi idénticos en el mismo modelo. Cada paso los transforma según una misma regla. En un régimen caótico, su separación puede crecer al principio de forma aproximadamente exponencial: una discrepancia se amplifica y la discrepancia ampliada vuelve a amplificarse. Finalmente aparecen los límites físicos o matemáticos del sistema. La separación exponencial no significa energía infinita ni una tormenta infinitamente grande. [Sensibilidad a las condiciones iniciales](https://www.scholarpedia.org/article/Butterfly_effect)"
+      "text": "Imaginemos dos estados iniciales casi idénticos en el mismo modelo. Cada paso los transforma según una misma regla. En un régimen caótico, su separación puede crecer al principio de forma aproximadamente exponencial: una discrepancia se amplifica y la discrepancia ampliada vuelve a amplificarse. Finalmente aparecen los límites físicos o matemáticos del sistema. La separación exponencial no significa energía infinita ni una tormenta infinitamente grande. [Sensibilidad a las condiciones iniciales](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/chapter003.html)"
     },
     {
       "type": "paragraph",
@@ -239,8 +239,8 @@
       "url": "https://www.lorenz.mit.edu/chaos-at-50"
     },
     {
-      "label": "Scholarpedia: Butterfly effect",
-      "url": "https://www.scholarpedia.org/article/Butterfly_effect"
+      "label": "MIT Press, mecánica clásica y trayectorias caóticas, capítulo 3",
+      "url": "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/chapter003.html"
     },
     {
       "label": "May: Simple mathematical models (1976)",

@@ -13042,14 +13042,17 @@ export const newsNov15Articles: Article[] = [
       "The rocket, spacecraft and destination were Chinese. Pakistan supplied a participant and research through the bilateral programme. Describing that accurately does not diminish the accomplishment; it identifies which institutions provided which capabilities. Astronaut participation, satellite ownership and the ability to launch people independently are different categories of space achievement.",
       "The distinction also appears in earlier space history. PRESDA’s [Astérix feature](/articles/asterix-satellite-france-november-26-1965/) examines why a country’s first satellite and its first independently launched satellite need careful wording. Historical comparisons are useful when they clarify the achievement rather than turn unlike missions into a simplistic ranking.",
       "## Diplomacy and a dated update from orbit",
-      "Pakistan’s Press Information Department published presidential correspondence on November 25 celebrating the cooperation. China’s State Council Information Office described the mission’s international significance in a November 27 account. These are primary records of official aims and responses, not independent measurements of how the flight changed public attitudes or economic performance. [Pakistan Press Information Department, November 25, 2026: presidential correspondence](https://pid.gov.pk/site/press_detail/34968) [China State Council Information Office, November 27, 2026: international space cooperation](https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html)",
+      "Pakistan published presidential correspondence about the cooperation on November 25. On November 29, Xinhua reported a call between Prime Minister Shehbaz Sharif and astronaut Muhammad Zeeshan Ali aboard the Chinese space station. These accounts document official engagement. Measuring any effect on public opinion or the economy would require separate evidence. [Pakistan Press Information Department, November 28, 2026: conversation with Ali aboard Tiangong](https://pid.gov.pk/site/press_detail/35027) [Xinhua, November 29 report on the space station call](https://english.news.cn/20261129/c11cd10cba6542bb8e6b32ff2011f983/c.html)",
       "On November 28, Pakistan reported a live conversation between Ali aboard Tiangong and national leaders. This supplies a clear follow-up point after launch and entry. Return schedules remain schedules until a dated operational record confirms landing; this report does not turn a planned next step into a completed event. [Pakistan Press Information Department, November 28, 2026: conversation with Ali aboard Tiangong](https://pid.gov.pk/site/press_detail/35027)",
       "## The milestone and the work that follows",
       "The durable story is a verified orbital visit, the programme that enabled it and the research it carries. Its long-term significance will be assessed through sustained training, scientific outputs and further cooperation. Those possibilities should remain possibilities until the institutions demonstrate them.",
       "For another view of how scientists investigate Earth beyond everyday observation, explore [Pangaea and continental reconstruction](/articles/pangaea-supercontinent-continental-drift/) and [the Red Sea’s seabed brine pools](/articles/red-sea-brine-pools-underwater-lakes/)."
     ],
     "references": [
-      {"name":"CNA on the return flight","url":"https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816"},
+      {
+        "name": "CNA on the return flight",
+        "url": "https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816"
+      },
       {
         "name": "SUPARCO Mission Hub: selection, launch, docking and research timeline",
         "url": "https://astronaut.suparco.gov.pk/timeline"
@@ -13063,8 +13066,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://pc.gov.pk/web/press/get_press/1804"
       },
       {
-        "name": "China State Council Information Office, November 27, 2026: international space cooperation",
-        "url": "https://english.scio.gov.cn/m/in-depth/2026-11/27/content_118791483.html"
+        "name": "Xinhua, November 29 report on the space station call",
+        "url": "https://english.news.cn/20261129/c11cd10cba6542bb8e6b32ff2011f983/c.html"
       },
       {
         "name": "Virgin Galactic, October 6, 2023: Galactic 04 and Namira Salim",
@@ -16892,7 +16895,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "Article",
     "date": "2026-11-27",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -16909,14 +16912,14 @@ export const newsNov15Articles: Article[] = [
       "Levulinates"
     ],
     "content": [
-      "Mathieu Flamini’s business story became public while he was still an Arsenal midfielder. In 2015, reporting revealed a venture developed with Pasquale Granata around bio-based chemicals. It was an unusual parallel career: not a restaurant or a product carrying a footballer’s signature, but an attempt to sell industrial ingredients to companies making other products. [The Standard, December 1, 2015: early venture account](https://app.standard.co.uk/sport/football/arsenal-midfielder-mathieu-flamini-proud-and-excited-about-ps200m-gf-biochemicals-business-project-a3127046.html)",
+      "Mathieu Flamini’s business story became public while he was still an Arsenal midfielder. In 2015, reporting revealed a venture developed with Pasquale Granata around bio-based chemicals. It was an unusual parallel career: not a restaurant or a product carrying a footballer’s signature, but an attempt to sell industrial ingredients to companies making other products. [The Standard, Flamini interview, December 2015](https://www.standard.co.uk/sport/football/arsenal-midfielder-mathieu-flamini-proud-and-excited-about-ps200m-gf-biochemicals-business-project-a3127046.html)",
       "The enterprise is GFBiochemicals, whose current presentation identifies Flamini as co-founder and chief executive. The most useful verified financial milestone is a €15 million Series A announced in May 2022. That is money raised by a company for its development, not proof of a personal fortune. Understanding the chemistry and the commercial model produces a better story than repeating wealth rankings. [GFBiochemicals: current company history and leadership](https://www.gfbiochemicals.com/company) [Sofinnova Partners, May 5, 2022: €15m Series A and CEO appointment](https://sofinnovapartners.com/news/gfbiochemicals-raises-eur15m-series-a-advance-mission-end-chemical)",
       "## What does GFBiochemicals actually do?",
       "The company develops levulinate technologies and derivatives, using bio-based chemistry for ingredients intended to replace selected petrochemical components. Its RE:CHEMISTRY brand markets products for uses including coatings, cleaning formulations and personal care. These are business-to-business ingredients: the customer may be a manufacturer whose finished product carries an entirely different brand. [GFBiochemicals: current company history and leadership](https://www.gfbiochemicals.com/company) [RE:CHEMISTRY: products and application markets](https://www.re-chemistry.com/)",
       "[[VENTURES27_619]]",
       "## The early timeline has two dates that should not be blurred",
-      "The Standard’s December 2015 account traced the venture with Granata to 2008. That was the year Flamini agreed to leave Arsenal for AC Milan, a move documented by UEFA. The business interest therefore overlapped his playing career, rather than appearing only after his retirement. [The Standard, December 1, 2015: early venture account](https://app.standard.co.uk/sport/football/arsenal-midfielder-mathieu-flamini-proud-and-excited-about-ps200m-gf-biochemicals-business-project-a3127046.html) [UEFA, May 5, 2008: Arsenal to AC Milan move](https://www.uefa.com/news-media/news/01cd-0e6f5d30af66-746fbfcba603-1000--flamini-agrees-to-milan-move/)",
-      "The company’s current timeline, however, labels 2013 as its foundation year. This feature retains both attributions. It does not turn the difference into an invented legal incorporation date or claim that the sources provide an explanation they do not. The secure narrative is that the work preceded its public football-news profile in 2015. [GFBiochemicals: current company history and leadership](https://www.gfbiochemicals.com/company) [The Standard, December 1, 2015: early venture account](https://app.standard.co.uk/sport/football/arsenal-midfielder-mathieu-flamini-proud-and-excited-about-ps200m-gf-biochemicals-business-project-a3127046.html)",
+      "The Standard’s December 2015 account traced the venture with Granata to 2008. That was the year Flamini agreed to leave Arsenal for AC Milan, a move documented by UEFA. The business interest therefore overlapped his playing career, rather than appearing only after his retirement. [The Standard, Flamini interview, December 2015](https://www.standard.co.uk/sport/football/arsenal-midfielder-mathieu-flamini-proud-and-excited-about-ps200m-gf-biochemicals-business-project-a3127046.html) [UEFA, May 5, 2008: Arsenal to AC Milan move](https://www.uefa.com/news-media/news/01cd-0e6f5d30af66-746fbfcba603-1000--flamini-agrees-to-milan-move/)",
+      "The company’s current timeline, however, labels 2013 as its foundation year. This feature retains both attributions. It does not turn the difference into an invented legal incorporation date or claim that the sources provide an explanation they do not. The secure narrative is that the work preceded its public football-news profile in 2015. [GFBiochemicals: current company history and leadership](https://www.gfbiochemicals.com/company) [The Standard, Flamini interview, December 2015](https://www.standard.co.uk/sport/football/arsenal-midfielder-mathieu-flamini-proud-and-excited-about-ps200m-gf-biochemicals-business-project-a3127046.html)",
       "### The co-founder and the specialist organisation",
       "Granata belongs in the account alongside Flamini. The company is presented as a joint entrepreneurial undertaking, supported by research, development and industrial work. Describing a footballer as its co-founder does not mean that he personally invented every process or performed every experiment. [GFBiochemicals: current company history and leadership](https://www.gfbiochemicals.com/company)",
       "That division of roles is central to the business. A public-facing founder can attract attention and build relationships, while scientific and operational teams have to make the proposition work. The commercial product is an ingredient with a specified application, not the fame of the person introducing the company.",
@@ -16952,8 +16955,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://sofinnovapartners.com/news/gfbiochemicals-raises-eur15m-series-a-advance-mission-end-chemical"
       },
       {
-        "name": "The Standard, December 1, 2015: early venture account",
-        "url": "https://app.standard.co.uk/sport/football/arsenal-midfielder-mathieu-flamini-proud-and-excited-about-ps200m-gf-biochemicals-business-project-a3127046.html"
+        "name": "The Standard, Flamini interview, December 2015",
+        "url": "https://www.standard.co.uk/sport/football/arsenal-midfielder-mathieu-flamini-proud-and-excited-about-ps200m-gf-biochemicals-business-project-a3127046.html"
       },
       {
         "name": "GFBiochemicals announcement carried by Biomass Magazine, February 22, 2016: Segetis acquisition",
@@ -18109,7 +18112,7 @@ export const newsNov15Articles: Article[] = [
       "The banner appeared before the league-phase encounter on matchday five. Bruno Fernandes scored twice for United and Luis Suárez twice for Sporting. Fernandes was therefore both an opponent in the present and a figure honoured in the home crowd’s account of its past. [Manchester United, November 25, 2026: Sporting 2 United 2](https://www.manutd.com/en/news/match-report-sporting-lisbon-manchester-united-25-november-2026) [UEFA: Sporting CP v Manchester United, matchday five facts](https://www.uefa.com/uefachampionsleague/news/02ab-221de4aaea34-0edfa4e86b5b-1000--champions-league-matchday-5-sporting-cp-vs-manchester-un/) [Manchester United: Fernandes and the pre-match banner](https://www.manutd.com/en/news/what-we-noticed-man-utd-game-away-sporting-nov-2026)",
       "[[SPORTING26_604]]",
       "## What does the 1906 tifo mean?",
-      "Sporting’s own anniversary announcement supplies the essential explanation: the club was founded in 1906 and marked 120 years on July 1, 2026. November 25 was not its birthday. The tifo belonged to an anniversary year already reflected in the club’s commemorative activities. [UEFA, Sporting CP foundation date](https://www.uefa.com/newsfiles/461350.pdf#page=225)",
+      "UEFA records July 1, 1906 as Sporting’s founding date. Its 120th anniversary therefore fell on July 1, 2026. The November 25 display celebrated the anniversary year several months after the birthday itself. [UEFA, Sporting CP foundation date](https://www.uefa.com/newsfiles/461350.pdf#page=225)",
       "The composition made that history legible at stadium scale. The founding year dominated; the players stood beneath it. Read as a visual statement, this places the institution above any single career. That is an interpretation of the design, not a quotation from its creators or an independently verified account of their intentions.",
       "### A supporters’ display, not a transfer announcement",
       "A tifo is a large coordinated supporters’ display, often using banners or cards. This one honoured football memory. Neither the banner nor the reporting cited here establishes a Ronaldo return to Sporting, a new playing agreement or his presence at the match. A tribute should not be turned into a transfer story.",
@@ -18127,13 +18130,13 @@ export const newsNov15Articles: Article[] = [
       "Coates offers another kind of connection. The Uruguayan defender played for Sporting from 2016 to 2024 and was part of its league-winning teams in 2021 and 2024. His place in the banner recognises a sustained Sporting chapter, rather than the route to Manchester. He and Fernandes should not be described as Sporting academy graduates simply because both became important players there. [FútbolUy, November 25, 2026: Coates in the giant banner](https://www.montevideo.com.uy/Deportes/Champions-Hinchas-del-Sporting-homenajearon-a-Sebastian-Coates-en-un-telon-gigante-uc983506)",
       "The remaining portraits require care. PRESDA has not verified an official complete left-to-right identification key. Fan suggestions and an AI-enhanced image are insufficient to settle every face. The names above are corroborated; the wider historical figures discussed below provide context and are not presented as additional confirmed portrait identifications.",
       "## Beyond Ronaldo: understanding 120 years of Sporting",
-      "An anniversary spanning twelve decades cannot be reduced to the export of modern stars. Sporting’s historical vocabulary includes the Cinco Violinos, the celebrated attacking line of Jesus Correia, Vasques, Peyroteo, Travassos and Albano. The club continues to invoke that group when explaining its football heritage. [Diário de Notícias, the Cinco Violinos](https://www.dn.pt/arquivo/diario-de-noticias/cinco-violinos.html)",
+      "Diário de Notícias dates the first appearance together of Sporting’s celebrated Cinco Violinos to November 24, 1946. Travassos, Albano, Peyroteo, Vasques and Jesus Correia formed the attacking line remembered by that nickname. [Diário de Notícias, the Cinco Violinos](https://www.dn.pt/arquivo/diario-de-noticias/cinco-violinos.html)",
       "That older collective identity helps explain the appeal of a multi-generation display. A famous individual can draw worldwide attention to a banner, while the club’s meaning to supporters reaches across teams and eras. The tifo invites a second look beyond its most internationally recognisable figure.",
       "### The European triumph that links Sporting and United",
       "The clubs’ shared history also predates Ronaldo. In the 1963/64 European Cup Winners’ Cup, Sporting recovered from a 4–1 defeat at Old Trafford by winning 5–0 at home, progressing 6–4 on aggregate. UEFA’s matchday background records that extraordinary reversal. [UEFA: Sporting CP v Manchester United, matchday five facts](https://www.uefa.com/uefachampionsleague/news/02ab-221de4aaea34-0edfa4e86b5b-1000--champions-league-matchday-5-sporting-cp-vs-manchester-un/)",
       "Sporting went on to lift the trophy. After a 3–3 final against MTK Budapest in Brussels, João Morais scored directly from a corner in the replay in Antwerp on May 15, 1964, securing a 1–0 victory. The United connection therefore includes European competition and collective achievement, not only later transfers. [UEFA: Sporting’s 1964 Cup Winners’ Cup triumph](https://pt.uefa.com/news-media/news/025d-0f84321e454b-2f7e791310e4-1000--1963-64-morais-resolve-para-o-sporting/)",
       "## An academy legacy larger than one superstar",
-      "Sporting’s academy history deserves the same precision as the shirt number. The modern Alcochete campus opened in 2002, but the club’s development work did not begin with that building. Its official twentieth-anniversary reflection stresses the longer project and the contribution of talent development associated with Aurélio Pereira. The institution helped produce careers before the campus existed. [A Bola, opening of the Alcochete academy](https://www.abola.pt/noticias/casas-do-leao-em-dia-de-aniversario-2023080923565930243)",
+      "A Bola dates the formal opening of Sporting’s academy at Alcochete to June 21, 2002. That date marks the inauguration of the campus. The club had developed players long before it opened. [A Bola, opening of the Alcochete academy](https://www.abola.pt/noticias/casas-do-leao-em-dia-de-aniversario-2023080923565930243)",
       "The name Academia Cristiano Ronaldo is itself part of the club’s continuing relationship with its former player. Another tangible tribute came in 2023, when Ronaldo’s name was placed at Gate 7 at José Alvalade following members’ approval. The banner joins a landscape of recognition that includes facilities, museum objects and the stadium itself. [A Bola, opening of the Alcochete academy](https://www.abola.pt/noticias/casas-do-leao-em-dia-de-aniversario-2023080923565930243) [A Bola, October 27, 2023: Ronaldo honoured at Gate 7](https://www.abola.pt/noticias/cristiano-ronaldo-ja-esta-identificado-na-porta-7-do-estadio-jose-alvalade-2023102720501691468)",
       "For a comparison with another player whose influence became part of a club’s identity, read PRESDA’s [Johan Cruyff profile](/articles/johan-cruyff-man-changed-football-forever/). Our [feature on Ronaldo’s Shanghai museum statue](/articles/cristiano-ronaldo-seven-metre-statue-cr7-museum-shanghai-2026/) explores a different form of commemoration, while [the psychology of football fandom](/articles/football-fans-psychology-passion-rivalry-violence/) examines the bonds behind collective displays.",
       "## How to read the image responsibly",
@@ -21195,7 +21198,7 @@ export const newsNov15Articles: Article[] = [
       "LVMH’s Fenty Beauty profile identifies Rihanna as founder and describes a brand built around inclusion across skin tones. It records 40 foundation shades at launch. That is a more useful starting point for discussing her business influence than attaching an unsupported fortune estimate to a street photograph. [LVMH: Fenty Beauty’s identity and original shade range](https://www.lvmh.com/en/our-maisons/perfumes-cosmetics/fenty-beauty-by-rihanna/)",
       "The product question is substantive: who can find a matching shade, and whether a range addresses people previously underserved. LVMH presents that ambition as central to the brand. A corporate description establishes the intended positioning; it is not a substitute for independent evidence about every customer’s experience or current sales. [LVMH: Fenty Beauty’s identity and original shade range](https://www.lvmh.com/en/our-maisons/perfumes-cosmetics/fenty-beauty-by-rihanna/)",
       "## The Fenty x PUMA connection",
-      "Rihanna’s official website recorded the Fenty x PUMA Avanti launch on September 15, 2023. PUMA’s release described the shoe as a combination of the leather design of its King football boot and the outsole of the Easy Rider running shoe, bringing sporting references into a fashion product. [Vogue, Rihanna on the Avanti launch](https://www.vogue.com/article/rihanna-relaunches-fenty-puma-sneakers) [PUMA: the Fenty x PUMA Avanti design and launch](https://about.puma.com/en/newsroom/news/fenty-x-puma-officially-back-rihanna-launches-avanti)",
+      "In an interview with Rihanna, Vogue reported that the Fenty x PUMA Avanti would go on sale on September 15, 2023. PUMA described the design as combining the leather upper of its King football boot with the outsole of the Easy Rider running shoe. [Vogue, Rihanna on the Avanti launch](https://www.vogue.com/article/rihanna-relaunches-fenty-puma-sneakers) [PUMA: the Fenty x PUMA Avanti design and launch](https://about.puma.com/en/newsroom/news/fenty-x-puma-officially-back-rihanna-launches-avanti)",
       "That history makes the distinction between sporting equipment and lifestyle design especially interesting. A familiar silhouette can move from performance context to everyday dress while retaining recognisable references. It is an example of the design work behind a celebrity label, rather than proof that any item seen in an outing belongs to that label.",
       "For a broader account of her career, see [PRESDA’s profile of Rihanna’s music and beauty businesses](/articles/rihanna-barbados-music-fenty-beauty-empire/). The new Beverly Hills appearance is a separate news item and does not replace or rewrite that existing coverage.",
       "## The limits of a public sighting",
@@ -22603,7 +22606,7 @@ export const newsNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-22",
-    "lastUpdated": "2026-11-22",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -22638,7 +22641,7 @@ export const newsNov15Articles: Article[] = [
       "That limitation does not diminish its insight. Art can make a problem vivid without solving it as an empirical study. The work invites questions about what people permit themselves to do, how a group changes an individual’s sense of responsibility and what happens when ordinary limits are suspended. Those are interpretations the performance supports, rather than laboratory findings it proves.",
       "### Permission, agency and responsibility",
       "One way to read Rhythm 0 is as a test of the distance between being permitted to act and choosing how to act. An instruction can create a situation, but it cannot make every action ethically equivalent. The performance’s power comes from leaving viewers with that unresolved burden rather than supplying a reassuring conclusion in advance.",
-      "Another reading concerns the gendered body presented to public judgment. Abramović’s stillness turned spectators’ attention into a material force. The body on display was exposed to interpretation as well as physical contact. The work continues to provoke because it asks the viewer to consider the position of the person being watched, as well as the freedom of those doing the watching. [Tel Aviv Museum of Art: Rhythm 0 exhibition context](https://www.tamuseum.art/en/exhibition/marina-abramovic-rhythm-0-1974/)[SALT: Rhythm 0 documentation and context](https://saltonline.org/en/rhythm-0-marina-abramovic-738)",
+      "Art21 and SALT document the 1974 performance. One way to read it is to ask who held power when a woman stood still and an audience could decide how to respond. The record shows actions, but it cannot tell us what every spectator thought. [Art21, Rhythm 0 in the 1970s survey](https://art21.org/gallery/marina-abramovic-artwork-survey-1970s/) [SALT: Rhythm 0 documentation and context](https://saltonline.org/en/rhythm-0-marina-abramovic-738)",
       "## How an event becomes a museum work",
       "The original six hours cannot be recovered simply by displaying a photograph. Museums preserve documents, objects, images and accounts that allow later audiences to study what occurred. IMMA’s collection includes a framed photograph and a text panel; MoMA’s retrospective documentation identifies slide projection and objects. These are forms of transmission, not the original event happening again. [MoMA: Abramović’s account of Rhythm 0](https://www.moma.org/audio/playlist/243/3118)[IMMA: Rhythm 0 collection record](https://imma.ie/collection/rhythm-0/)",
       "That distinction is essential when an image circulates by itself. A still can show an object, an expression or a moment, but it cannot reveal the entire sequence, the atmosphere over six hours or every spectator’s actions. A caption and a source are therefore part of responsible viewing. They place the image inside a documented work rather than allowing it to stand as a self-explanatory spectacle.",
@@ -22660,8 +22663,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://imma.ie/collection/rhythm-0/"
       },
       {
-        "name": "Tel Aviv Museum of Art: Rhythm 0 exhibition context",
-        "url": "https://www.tamuseum.art/en/exhibition/marina-abramovic-rhythm-0-1974/"
+        "name": "Art21, Rhythm 0 in the 1970s survey",
+        "url": "https://art21.org/gallery/marina-abramovic-artwork-survey-1970s/"
       },
       {
         "name": "SALT: Rhythm 0 documentation and context",

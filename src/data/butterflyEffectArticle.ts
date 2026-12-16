@@ -9,7 +9,7 @@ export const butterflyEffectArticle: Article = {
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-15",
-  "lastUpdated": "2026-10-15",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
@@ -37,7 +37,7 @@ export const butterflyEffectArticle: Article = {
     "His 1963 paper, Deterministic Nonperiodic Flow, studied a reduced convection model with three nonlinear differential equations. This was a different model from the twelve-equation calculation behind the 1961 story. Its solutions could remain bounded while failing to settle into a repeating cycle and remaining unstable to small disturbances. The result brought a practical forecasting problem into the language of dynamical systems. [Lorenz, 1963](https://journals.ametsoc.org/doi/abs/10.1175/1520-0469%281963%29020%3C0130%3Adnf%3E2.0.CO%3B2)",
     "The famous two-lobed Lorenz attractor is a picture of trajectories in a mathematical state space. Its curves do not show the flight of a butterfly or the path of a storm across a map. They show how the model’s variables evolve together. The structure matters: apparently erratic motion can occupy an organized region rather than roam everywhere without constraint. [MIT Lorenz Center](https://www.lorenz.mit.edu/chaos-at-50)",
     "## How can a tiny difference become large?",
-    "Imagine two nearly identical starting states in the same model. Each step transforms them according to the same rule. In a chaotic regime, their separation can initially grow roughly exponentially: a small discrepancy is amplified, then the amplified discrepancy is amplified again. Growth eventually meets the system’s physical or mathematical limits. Exponential separation does not mean infinite energy or an infinitely large storm. [Sensitivity to initial conditions](https://www.scholarpedia.org/article/Butterfly_effect)",
+    "Imagine two nearly identical starting states in the same model. Each step transforms them according to the same rule. In a chaotic regime, their separation can initially grow roughly exponentially: a small discrepancy is amplified, then the amplified discrepancy is amplified again. Growth eventually meets the system’s physical or mathematical limits. Exponential separation does not mean infinite energy or an infinitely large storm. [Sensitivity to initial conditions](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/chapter003.html)",
     "A useful analogy is repeatedly folding and stretching a sheet of dough. Points that began close together can end up far apart, even though the dough stays on the table. This is an illustration of stretching and confinement, not a literal model of the atmosphere. The combination helps explain why chaos can destroy detailed predictability while preserving a recognizable overall pattern.",
     "Nonlinearity means that doubling an input need not double the response. Feedback can reinforce a change, oppose it or redirect it. Yet nonlinear does not automatically mean chaotic. The same model can approach a stable state for one choice of parameters and show irregular dynamics for another. The conditions and the time horizon matter as much as the size of the initial disturbance.",
     "## A small equation with a complicated future",
@@ -90,8 +90,8 @@ export const butterflyEffectArticle: Article = {
       "url": "https://www.lorenz.mit.edu/chaos-at-50"
     },
     {
-      "name": "Scholarpedia: Butterfly effect",
-      "url": "https://www.scholarpedia.org/article/Butterfly_effect"
+      "name": "MIT Press, Structure and Interpretation of Classical Mechanics, chapter 3",
+      "url": "https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/chapter003.html"
     },
     {
       "name": "May: Simple mathematical models (1976)",

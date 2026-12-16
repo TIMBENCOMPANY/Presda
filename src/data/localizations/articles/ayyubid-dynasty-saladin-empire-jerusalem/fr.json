@@ -31,7 +31,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-09-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ayyubid-dynasty-saladin-jerusalem.png",
     "alt": "Reconstitution éditoriale de Saladin approchant de Jérusalem tenue par les croisés avant sa capitulation en 1187"
@@ -191,7 +191,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L'architecture ayyoubide survit dans les citadelles, les remparts, les mosquées, les madrasas, les hôpitaux et les mausolées. La Citadelle du Caire, commencée sous Saladin et achevée par ses successeurs, devint un centre gouvernemental pour les dynasties ultérieures. Les fondations éducatives sunnites ont remodelé Le Caire, Damas et Alep après la période fatimide, tandis que les fortifications répondaient aux pressions militaires des croisés et de la guerre régionale. Les femmes de la dynastie, dont Shajar al-Durr et les proches de Saladin, ont également commandé des bâtiments importants."
+      "text": "L'architecture ayyoubide survit dans les citadelles, les remparts, les mosquées, les madrasas, les hôpitaux et les mausolées. La Citadelle du Caire, commencée sous Saladin et achevée par ses successeurs, devint un centre gouvernemental pour les dynasties ultérieures. [Ministère égyptien du Tourisme et des Antiquités, citadelle du Caire](https://egymonuments.gov.eg/archaeological-sites/cairo-citadel/) Les fondations éducatives sunnites ont remodelé Le Caire, Damas et Alep après la période fatimide, tandis que les fortifications répondaient aux pressions militaires des croisés et de la guerre régionale. Les femmes de la dynastie, dont Shajar al-Durr et les proches de Saladin, ont également commandé des bâtiments importants."
     },
     {
       "type": "heading",
@@ -256,8 +256,8 @@
       "url": "https://www.metmuseum.org/es/essays/the-art-of-the-ayyubid-period-ca-1171-1260"
     },
     {
-      "label": "Gouvernement du Caire : Citadelle de Saladin",
-      "url": "https://cairo.gov.eg/en/culture/cairo-history/ancient-landmarks/salah-el-din-citadel/"
+      "label": "Ministère égyptien du Tourisme et des Antiquités, citadelle du Caire",
+      "url": "https://egymonuments.gov.eg/archaeological-sites/cairo-citadel/"
     },
     {
       "label": "Ministère égyptien du Tourisme et des Antiquités : Citadelle de Salah al-Din",
