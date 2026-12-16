@@ -28844,7 +28844,7 @@ export const articles: Article[] = [
     "coverImage": "/images/articles/xabi-alonso-chelsea-spotlight-2026.webp",
     "coverAlt": "Xabi Alonso cinematic football poster with Chelsea flag",
     "content": [
-      "Chelsea appointed Xabi Alonso on a four-year contract starting July 1, 2026. His first decisions at Stamford Bridge offered a test of how much of his approach at Bayer Leverkusen would travel with him.",
+      "Chelsea announced Xabi Alonso’s appointment on 17 May 2026. His four-year contract began on 1 July. His first matches at Stamford Bridge offered a chance to see which parts of his approach at Bayer Leverkusen he would keep. [Premier League, Alonso’s appointment](https://www.premierleague.com/en/news/4658426/xabi-alonso-appointed-chelsea-manager) [Premier League analysis of Alonso’s contract and role](https://www.premierleague.com/en/news/4677087/analysis-how-will-chelsea-look-under-alonso)",
       "The attraction is clear. Alonso arrived with the authority of a world-class playing career, a historic Bayer Leverkusen title project, a bruising but instructive Real Madrid spell, and a coaching reputation built around control, positional intelligence and calm authority. Chelsea arrived with talent, money, pressure and the need for a coherent football identity after years of turbulence.",
       "This article separates confirmed facts from interpretation. Alonso's Chelsea appointment, playing honors, Spain career, Leverkusen trophies and early 2026/27 results are supported by official or reputable reporting. Tactical analysis is presented as analysis, not as statistical proof. Early Chelsea form is promising, but a few matches cannot answer whether a long-term rebuild has truly begun.",
       "For wider context, read PRESDA's [Sport coverage](/category/sport/), our profile of [Football's Greatest Generation](/articles/the-last-dance-footballs-greatest-generation/) and the Morocco-era player profiles on [Achraf Hakimi](/articles/achraf-hakimi-king-of-africa/) and [Yassine Bounou](/articles/yassine-bounou-africas-safest-hands/).",
@@ -28872,7 +28872,7 @@ export const articles: Article[] = [
       "Chelsea chose Alonso because the club needed a coach who could make talent feel connected. The post-2022 Chelsea era has been defined by managerial change, major spending, squad churn and a constant search for a settled football identity. Good players arrived, but the team too often looked like a collection of profiles rather than a synchronized side.",
       "A four-year contract beginning July 2026 signals that Chelsea wanted to present this as more than a short-term rescue job. Alonso offers a story ownership can sell: elite playing pedigree, Bundesliga-winning coaching evidence, tactical sophistication and the aura of a manager still early enough in his career to grow with the squad.",
       "The risk is that Chelsea's impatience can swallow projects before they mature. Alonso's appeal is structure, but structure takes repetition. Pressing angles, rest defence, build-up spacing and attacking rotations are not installed by reputation. They are built through training, selection consistency and trust.",
-      "The early 2026/27 start has helped. Chelsea opened the Premier League season with wins over Fulham and Brighton, then beat Luton Town in the League Cup. Reuters and Chelsea's own reporting framed the start as positive, with attacking signs around Cole Palmer and Morgan Rogers. That is useful evidence, but it is not a title forecast.",
+      "On 27 August 2026, Chelsea beat Luton Town 2–0 at Stamford Bridge after a goalless first half. That result secured a fourth-round League Cup tie against Leeds. It earned Chelsea no Premier League points. [EFL match report, Chelsea 2–0 Luton Town](https://www.efl.com/news/2026/august/27/carabao-cup--chelsea-defeat-luton-to-set-up-leeds-tie/)",
       "## Xabi Alonso's Tactics",
       "The lazy description of Alonso is that he is a back-three coach. The more useful description is that he is a structure coach. At Leverkusen, the back three gave him central security and released wing-backs high. At other clubs, the same principles can appear through a back four, inverted full-backs, midfield rotations or asymmetric buildup.",
       "His teams generally want clean first progression. Centre-backs split intelligently, midfielders offer receiving angles, and wide players stretch the pitch so central players have room to turn. Possession is not decoration. It is a way to move the opponent until a passing lane, switch or third-man combination appears.",
@@ -28903,8 +28903,8 @@ export const articles: Article[] = [
     },
     "references": [
       {
-        "name": "Chelsea FC: Xabi Alonso appointed head coach",
-        "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-appointed-chelsea-manager"
+        "name": "Premier League, Alonso’s appointment",
+        "url": "https://www.premierleague.com/en/news/4658426/xabi-alonso-appointed-chelsea-manager"
       },
       {
         "name": "Real Madrid: Xabi Alonso appointed Real Madrid coach",
@@ -28939,8 +28939,8 @@ export const articles: Article[] = [
         "url": "https://www.reuters.com/sports/soccer/chelsea-beat-brighton-4-2-alonso-maintains-perfect-start-2026-08-23/"
       },
       {
-        "name": "Chelsea FC: Chelsea beat Luton Town in the League Cup",
-        "url": "https://www.chelseafc.com/en/match/chelsea-vs-luton-town-english-league-cup-2026-08-27"
+        "name": "EFL match report, Chelsea 2–0 Luton Town",
+        "url": "https://www.efl.com/news/2026/august/27/carabao-cup--chelsea-defeat-luton-to-set-up-leeds-tie/"
       },
       {
         "name": "The Guardian: Premier League summer 2026 transfer window verdict",
@@ -28953,6 +28953,10 @@ export const articles: Article[] = [
       {
         "name": "Liverpool FC · Alonso’s equaliser in Istanbul",
         "url": "https://www.liverpoolfc.com/news/liverpools-greatest-no54-xabi-alonso"
+      },
+      {
+        "name": "Premier League analysis of Alonso’s contract and role",
+        "url": "https://www.premierleague.com/en/news/4677087/analysis-how-will-chelsea-look-under-alonso"
       }
     ],
     "tags": [

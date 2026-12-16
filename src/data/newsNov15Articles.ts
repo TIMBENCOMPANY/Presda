@@ -19676,8 +19676,8 @@ export const newsNov15Articles: Article[] = [
       "Price: USD $30,802,500. Origin: Italy. Basis: 1994 auction result. [Guinness World Records, illustrated manuscript](https://www.guinnessworldrecords.com/world-records/most-expensive-manuscript-that-is-illustrated)",
       "Leonardo’s scientific notebook preserves observations and drawings about the physical world in his own hand. Bill Gates acquired it at Christie’s in November 1994. The attraction is not a printed first edition but direct evidence of an extraordinary mind at work. Inflation-adjusted lists sometimes put it first; this nominal-price ranking deliberately does not mix those different calculations.",
       "## #2. Book of Mormon printer’s manuscript",
-      "Price: USD $35,000,000. Origin: United States. Basis: 2017 disclosed private purchase. [Church of Jesus Christ · Book of Mormon printer’s manuscript acquisition](https://www.churchofjesuschrist.org/church/news/church-buys-printers-manuscript-of-book-of-mormon-from-community-of-christ?_r=1&lang=eng)",
-      "The manuscript used in preparing the first printing was purchased from Community of Christ in September 2017. The buyer’s announcement identifies the $35 million price, also recorded in the seller’s audited financial statements. This is unusually strong disclosure for a private manuscript transaction. Its religious and textual significance must be distinguished from any claim that ordinary printed copies share its value.",
+      "Price paid in a private sale in September 2017, US$35 million. [Deseret News, printer’s manuscript sale (2017)](https://www.deseret.com/2017/9/20/20619977/lds-church-buys-printer-s-manuscript-of-book-of-mormon-for-record-35-million/)",
+      "Community of Christ sold the manuscript used by the printer of the Book of Mormon. Deseret News attributed the price to the seller’s press release. The transaction valued that working manuscript. It provides no price benchmark for an ordinary printed copy.",
       "## #1. Codex Sassoon 1053",
       "Price: USD $38,100,000. Origin: Eastern Mediterranean or Middle East; exact place uncertain. Basis: 2023 auction result. [ANU Museum · Codex Sassoon history](https://anumuseum.org.il/codex-sassoon/)",
       "This near-complete Hebrew Bible dates to around the ninth or tenth century. Alfred H. Moses acquired it at Sotheby’s in May 2023 and donated it to ANU, the Museum of the Jewish People. The museum’s account confirms the $38.1 million price. Its combination of antiquity, extensive surviving text and cultural importance makes it the highest nominal cash sale in this defined book selection.",
@@ -19742,8 +19742,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.guinnessworldrecords.com/world-records/most-expensive-manuscript-that-is-illustrated"
       },
       {
-        "name": "Church of Jesus Christ · Book of Mormon printer’s manuscript acquisition",
-        "url": "https://www.churchofjesuschrist.org/church/news/church-buys-printers-manuscript-of-book-of-mormon-from-community-of-christ?_r=1&lang=eng"
+        "name": "Deseret News, printer’s manuscript sale (2017)",
+        "url": "https://www.deseret.com/2017/9/20/20619977/lds-church-buys-printer-s-manuscript-of-book-of-mormon-for-record-35-million/"
       },
       {
         "name": "ANU Museum · Codex Sassoon history",
@@ -25120,7 +25120,7 @@ export const newsNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -25136,7 +25136,7 @@ export const newsNov15Articles: Article[] = [
     ],
     "content": [
       "George Weah’s journey contains two different kinds of public recognition. In 1995, a football jury placed him at the top of its profession. More than two decades later, Liberian voters entrusted him with the presidency. The connection made him a globally distinctive figure, but the two roles were never interchangeable: sporting greatness could create recognition without answering the demands of government.",
-      "Weah served as Liberia’s president from January 22, 2018, until the transfer of power on January 22, 2024. He is a former president, not the incumbent. His story includes electoral defeat, a Senate seat, victory and ultimately a peaceful concession after losing the 2023 election. [Executive Mansion: archived Weah biography, frozen historical material](https://www.weah.emansion.gov.lr/senior-management/president) [AP Archive: January 22, 2018 inauguration](https://www.youtube.com/watch?v=ciYK7BrFE-Y) [OHCHR: Liberia’s 2023 elections and January 2024 transition](https://liberia.un.org/sites/default/files/2024-08/OHCHR%20Public%20Report%20Human%20Rights%20in%20the%202023%20electoral%20context%20in%20Liberia.pdf)",
+      "George Weah served as Liberia’s president from 22 January 2018 to 22 January 2024. He conceded defeat in the 2023 election and handed power to Joseph Boakai. [AP Archive: January 22, 2018 inauguration](https://www.youtube.com/watch?v=ciYK7BrFE-Y) [OHCHR: Liberia’s 2023 elections and January 2024 transition](https://liberia.un.org/sites/default/files/2024-08/OHCHR%20Public%20Report%20Human%20Rights%20in%20the%202023%20electoral%20context%20in%20Liberia.pdf)",
       "[[ENTERPRISE5_538]]",
       "## The 1995 award was a historical breakthrough",
       "The Ballon d’Or’s official ranking lists Weah as its 1995 winner, representing Liberia and the clubs Paris Saint-Germain and AC Milan. Jürgen Klinsmann finished second and Jari Litmanen third. The record places his achievement in a specific season of international football rather than reducing it to a retrospective political symbol. [Ballon d’Or: official 1995 ranking](https://ballondor.com/all-rankings?year=1995)",
@@ -25147,7 +25147,7 @@ export const newsNov15Articles: Article[] = [
       "For a player from Liberia, international visibility also carried a wider significance. A national team competes through institutions, resources and a pool of eligible players; it cannot simply reproduce the strength of one star’s club. The contrast helps explain why Weah’s achievements were both personally exceptional and symbolically important beyond the teams that employed him.",
       "The image of a footballer representing a country abroad later became part of his political appeal. But public identification should not be mistaken for a guaranteed political mandate. To become president, he still had to enter elections, build a political organisation and face voters who could choose someone else.",
       "## The road to office included losing",
-      "Weah did not move directly from a trophy ceremony to the presidency. The archived Executive Mansion biography records his defeat by Ellen Johnson Sirleaf in the 2005 presidential runoff and his election to represent Montserrado County in the Senate in 2014. That page is frozen historical material, not a current officeholder directory. [Executive Mansion: archived Weah biography, frozen historical material](https://www.weah.emansion.gov.lr/senior-management/president)",
+      "Weah lost the 2005 presidential election to Ellen Johnson Sirleaf. Nine years later, in 2014, he won a Senate seat representing Montserrado County, which includes Monrovia. [Al Jazeera, Montserrado Senate election (2014)](https://www.aljazeera.com/sports/2014/12/28/ex-football-star-scores-liberia-senate-seat)",
       "The sequence complicates the easy claim that celebrity alone carried him into power. Recognition may help a candidate become known, but an electoral career also involves setbacks and the gradual accumulation of political experience. His eventual victory came after an earlier loss and a period in the legislature, not as an immediate reward for sporting fame.",
       "In December 2017, he defeated Joseph Boakai in the presidential runoff. AP’s inauguration reporting records his swearing-in on January 22, 2018, succeeding Ellen Johnson Sirleaf. The handover was significant for a country rebuilding its institutions after civil wars that had ended in 2003. [AP Archive: January 22, 2018 inauguration](https://www.youtube.com/watch?v=ciYK7BrFE-Y) [OHCHR: Liberia’s 2023 elections and January 2024 transition](https://liberia.un.org/sites/default/files/2024-08/OHCHR%20Public%20Report%20Human%20Rights%20in%20the%202023%20electoral%20context%20in%20Liberia.pdf)",
       "### A presidency has a different scorecard",
@@ -25177,8 +25177,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.lemonde.fr/archives/article/1995/12/27/le-footballeur-george-weah-elu-ballon-d-or-1995_3892305_1819218.html"
       },
       {
-        "name": "Executive Mansion: archived Weah biography, frozen historical material",
-        "url": "https://www.weah.emansion.gov.lr/senior-management/president"
+        "name": "Al Jazeera, Montserrado Senate election (2014)",
+        "url": "https://www.aljazeera.com/sports/2014/12/28/ex-football-star-scores-liberia-senate-seat"
       },
       {
         "name": "AP Archive: January 22, 2018 inauguration",
@@ -25952,7 +25952,7 @@ export const newsNov15Articles: Article[] = [
       "Keeping this chronology intact matters. A wine initiative can remain interesting months after its first coverage because it reveals how an athlete uses a familiar public identity outside sport. There is no need to manufacture immediacy by moving the launch into the present or treating an old event listing as an upcoming appearance.",
       "The sequence also offers a better way to follow future developments. A named product, a producer’s confirmation and a dated appearance are specific milestones. Claims about expansion or business success would need their own evidence, such as new official announcements or published operating results, rather than being inferred from the existence of a collaboration.",
       "## The football career he left behind",
-      "Hazard announced his retirement on October 10, 2023, aged 32. Chelsea’s official account records 352 appearances and 110 goals across seven years, with two Premier League titles among his honours. The Premier League separately records the retirement announcement. These are firm career facts, not a conclusion drawn from his involvement in another industry. [Chelsea FC: Hazard’s retirement and career](https://www.chelseafc.com/en/news/article/chelsea-legend-eden-hazard-announces-retirement) [Premier League: October 10, 2023 retirement announcement](https://www.premierleague.com/en/news/3733199)",
+      "Hazard retired on 10 October 2023 at 32. Two familiar totals describe different parts of his Chelsea career. UEFA counts 110 goals in 352 matches across all competitions. The Premier League counts 85 goals in league matches alone. Those 85 are included in the 110. [UEFA, Hazard’s Chelsea record in all competitions](https://www.uefa.com/uefachampionsleague/news/0268-1219c8bafcb3-bcb2731acf5e-1000--madrid-vs-chelsea-facts/) [Premier League: October 10, 2023 retirement announcement](https://www.premierleague.com/en/news/3733199)",
       "He moved from Chelsea to Real Madrid in 2019 and later ended his playing career. His Chelsea years remain central to his public identity: a player associated with balance, dribbling and the ability to disrupt a defence. That identity is the background against which supporters notice a bottle carrying his name.",
       "The change in daily purpose is significant even without assuming that he has exchanged football for a full-time cellar job. Retirement can create room for projects with a different calendar, different collaborators and less dependence on the weekly performance cycle. The available evidence shows one such project, not an exclusive definition of his entire life after sport.",
       "## What a signature collection can offer a producer",
@@ -25980,8 +25980,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.thegrandsouthampton.co.uk/events/an-evening-with-eden/"
       },
       {
-        "name": "Chelsea FC: Hazard’s retirement and career",
-        "url": "https://www.chelseafc.com/en/news/article/chelsea-legend-eden-hazard-announces-retirement"
+        "name": "UEFA, Hazard’s Chelsea record in all competitions",
+        "url": "https://www.uefa.com/uefachampionsleague/news/0268-1219c8bafcb3-bcb2731acf5e-1000--madrid-vs-chelsea-facts/"
       },
       {
         "name": "Premier League: October 10, 2023 retirement announcement",
