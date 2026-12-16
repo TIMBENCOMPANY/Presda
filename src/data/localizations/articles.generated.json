@@ -148406,14 +148406,14 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "الاكتئاب: ماذا يحدث فعلاً داخل الدماغ؟",
-    "excerpt": "الاكتئاب ليس حزناً عادياً، ولا مجرد اختلال كيميائي. فهو يتداخل مع المزاج والمكافأة والضغط والنوم والذاكرة والدافعية وشبكات دماغية تختلف من شخص إلى آخر.",
+    "title": "الاكتئاب والدماغ: ماذا تكشف صور الرنين المغناطيسي؟",
+    "excerpt": "تكشف صور الدماغ أنماطًا مشتركة بين مجموعات من الناس. كيف يقيّم المختصّ الاكتئاب في ضوء تغيّر النوم وفقدان الاهتمام والحياة اليومية والسلامة؟",
     "headlineHighlights": {
       "red": "الاكتئاب",
-      "gold": "داخل الدماغ"
+      "gold": "الدماغ"
     },
-    "seoTitle": "الاكتئاب والدماغ: الأعراض والآليات وما يقوله العلم",
-    "description": "كيف يؤثر الاكتئاب في الدماغ؟ شرح للأعراض وشبكات المزاج والسيروتونين وهرمونات الضغط والنوم واللدونة العصبية والعلاج، بعيداً عن التبسيط.",
+    "seoTitle": "الاكتئاب والدماغ: ماذا تكشف صور الرنين المغناطيسي؟",
+    "description": "تكشف صور الدماغ أنماطًا مشتركة بين مجموعات من الناس. كيف يقيّم المختصّ الاكتئاب في ضوء تغيّر النوم وفقدان الاهتمام والحياة اليومية والسلامة؟",
     "keywords": [
       "الاكتئاب والدماغ",
       "أعراض الاكتئاب",
@@ -148421,7 +148421,7 @@
       "اللدونة العصبية",
       "الاكتئاب المقاوم للعلاج"
     ],
-    "searchIntent": "فهم ما يحدث في الدماغ أثناء الاكتئاب والفرق بين الحزن والاضطراب السريري، مع توضيح حدود التصوير ونظرية الاختلال الكيميائي وخيارات العلاج المدعومة بالأدلة.",
+    "searchIntent": "تكشف صور الدماغ أنماطًا مشتركة بين مجموعات من الناس. كيف يقيّم المختصّ الاكتئاب في ضوء تغيّر النوم وفقدان الاهتمام والحياة اليومية والسلامة؟",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-08",
@@ -148437,443 +148437,63 @@
       },
       {
         "type": "paragraph",
-        "text": "سريرياً، يُعد [الاكتئاب](https://www.who.int/news-room/fact-sheets/detail/depression) اضطراباً نفسياً يتضمن تغيرات مستمرة في المزاج والاهتمام والطاقة والنوم والشهية والتركيز والحركة وتقدير الذات، وأحياناً أفكاراً عن الموت. ويعتمد التشخيص على أنماط الأعراض ومدتها وتأثيرها في أداء الشخص والتقييم السريري، لا على شعور واحد أو صورة واحدة للدماغ."
-      },
-      {
-        "type": "paragraph",
-        "text": "تفيد عبارة «الاكتئاب والدماغ» لأن للاكتئاب جانباً بيولوجياً إلى جانب بُعديه النفسي والاجتماعي. لكنها قد تضلل أيضاً إذا أوحت بأن الحالة مجرد مفتاح واحد معطّل."
-      },
-      {
-        "type": "paragraph",
-        "text": "ليس الاكتئاب مجرد اختلال كيميائي، ولا يتطابق لدى الجميع. وحتى عندما يكشف تصوير الدماغ فروقاً على مستوى المجموعات، لا تكفي تلك الصور وحدها لتشخيص شخص بعينه."
-      },
-      {
-        "type": "paragraph",
-        "text": "الصورة الرئيسية المرفقة استعارة بصرية مبسطة. ولا ينبغي قراءة تسمياتها التي تقابل بين الدماغ السليم والمكتئب باعتبارها حقائق تشخيصية حرفية. فالاكتئاب الفعلي يختلف كثيراً بين الأشخاص، ولا يمكن التشخيص السريري من صورة واحدة للدماغ."
-      },
-      {
-        "type": "paragraph",
-        "text": "للمزيد من شروح العلوم في PRESDA، اقرأ [لماذا نحلم؟](/articles/why-do-we-dream/) و[تشارلز داروين ونظرية التطور](/articles/charles-darwin-theory-of-evolution/)."
+        "text": "إذا كنت تخشى أن تؤذي نفسك في وقت قريب، فاتصل الآن بخدمات الطوارئ المحلية أو بخطّ مساعدة للأزمات. يمكنك طلب المساعدة قبل مرور أسبوعين. تحدّث إلى شخص تثق به وتواصل مع مختصّ صحي. [منظمة الصحة العالمية، الاضطراب الاكتئابي](https://www.who.int/news-room/fact-sheets/detail/depression)"
       },
       {
         "type": "heading",
-        "text": "ما الاكتئاب من المنظور السريري؟"
+        "text": "ماذا يقيس التصوير بالرنين المغناطيسي؟"
       },
       {
         "type": "paragraph",
-        "text": "الاكتئاب الجسيم أكثر من مجرد أسبوع سيئ."
+        "text": "تخيّل شخصين توقّفا عن عزف الموسيقى. يجد الأول صعوبة في البدء لكنه يستمتع بالعزف ما إن تنطلق النغمات الأولى. ويتشوّق الثاني إلى العزف لكنه لا يشعر بمتعة تُذكر حين يعزف. قد يخفي التغيّر نفسه في العادات تجربتين مختلفتين. ويدرس الباحثون توقّع المكافأة والاستجابة لتلقّيها كلًّا على حدة. [تحليل تلوي · معالجة إشارات المكافأة في الاكتئاب](https://pubmed.ncbi.nlm.nih.gov/29921146/)"
       },
       {
         "type": "paragraph",
-        "text": "تصف مراجع طبية مثل منظمة الصحة العالمية والمعهد الوطني للصحة النفسية الاكتئاب بأنه اضطراب قد يؤثر في المزاج والتفكير والسلوك والوظائف الجسدية."
+        "text": "جمعت مراجعة نتائج 38 دراسة بالرنين المغناطيسي الوظيفي و12 دراسة للنشاط الكهربائي للدماغ. وفي دراسات الرنين كان متوسط نشاط منطقة تُسمّى الجسم المخطّط أقل لدى المجموعات المصابة بالاكتئاب لحظة إبلاغ المشاركين بنتيجة المكافأة. تتعلق النتيجة بلحظة محدّدة من مهمّة بحثية، ولا تخبرنا بما يشعر به أيّ من العازفين. [تحليل تلوي · معالجة إشارات المكافأة في الاكتئاب](https://pubmed.ncbi.nlm.nih.gov/29921146/)"
       },
       {
         "type": "paragraph",
-        "text": "تشمل أعراضه الشائعة استمرار انخفاض المزاج وفقدان الاهتمام أو المتعة والتعب وتغير النوم أو الشهية وصعوبة التركيز والشعور بانعدام القيمة أو الذنب المفرط وبطء الحركة أو الهياج الحركي، وتكرر الأفكار عن الموت أو إيذاء النفس."
-      },
-      {
-        "type": "paragraph",
-        "text": "لا تظهر كل الأعراض لدى كل شخص. فبعضهم ينام أكثر من اللازم، وآخرون لا يستطيعون النوم. ويفقد بعضهم الشهية، فيما يأكل آخرون أكثر. ويبدو بعضهم بطيئاً بوضوح، بينما يواصل آخرون أداء مهامهم ظاهرياً ويكابدون داخلياً."
-      },
-      {
-        "type": "paragraph",
-        "text": "وهذا التنوع أحد أسباب عدم اختزال الاكتئاب في رسم تخطيطي واحد للدماغ."
+        "text": "أمّا الرنين المغناطيسي البنيوي فيدرس تركيب الدماغ. وفي دراسة شملت 187 شخصًا مصابًا بالاكتئاب، اختلفت من شخص إلى آخر المناطق التي ابتعد فيها حجم المادة الرمادية كثيرًا عن النطاق المرجعي. والصورة المقسومة إلى نصفين في أعلى المقال رسم توضيحي. ولا يمكن تشخيص الاكتئاب بمقارنة صورة دماغ شخص بأحد النصفين. [دراسة بالرنين المغناطيسي البنيوي · الفروق الفردية في الاكتئاب](https://pubmed.ncbi.nlm.nih.gov/37579934/)"
       },
       {
         "type": "heading",
-        "text": "الحزن والاكتئاب: ما الفرق؟"
+        "text": "ما الذي يمكنك مناقشته في الموعد؟"
       },
       {
         "type": "paragraph",
-        "text": "الحزن شعور إنساني طبيعي."
+        "text": "تساعد الأمثلة المحدّدة في شرح ما يحدث. متى أصبح العمل أو الدراسة أو العناية بنفسك أو لقاء الأصدقاء أصعب؟ هل تغيّر نومك أو شهيتك أو تركيزك؟ اذكر النوبات السابقة والأدوية التي تتناولها وأيّ أفكار عن إيذاء نفسك. وقد تسبّب حالات صحية مثل اضطرابات الغدّة الدرقية أعراضًا مشابهة. [المعهد الوطني للصحة النفسية: الاكتئاب](https://www.nimh.nih.gov/health/topics/depression) [NICE NG222 · تقييم الاكتئاب وعلاجه لدى البالغين](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)"
       },
       {
         "type": "paragraph",
-        "text": "يحزن الناس بعد فقد أو خلاف أو خيبة أمل أو إنهاك. وقد يكون الحزن مؤلماً من دون أن يكون اضطراباً."
-      },
-      {
-        "type": "paragraph",
-        "text": "يختلف الاكتئاب السريري لأن الأعراض تستمر وتجتمع وتؤثر في الحياة اليومية. وقد يظهر من دون سبب خارجي واضح واحد، أو يتطور بعد ضغط أو حداد أو مرض أو صدمة أو تغيرات كبرى في الحياة."
-      },
-      {
-        "type": "paragraph",
-        "text": "ينظر المختص في مدة الأعراض وشدتها وتأثيرها في الأداء والتاريخ الطبي والأدوية وتعاطي المواد والحالات النفسية الأخرى ومخاوف السلامة."
-      },
-      {
-        "type": "paragraph",
-        "text": "ليس المقصود تحويل كل إحساس بالحزن إلى تشخيص، بل التعرف إلى النمط حين يتجاوز الحزن المعتاد ويستحق الرعاية."
+        "text": "قد يسألك المختصّ أيضًا عن فترات ارتفع فيها مزاجك أو زادت طاقتك بصورة غير معتادة. يساعد هذا التاريخ على تقييم احتمال ارتباط نوبة الاكتئاب بـ[الاضطراب ثنائي القطب](/articles/bipolar-disorder-mood-episodes-science/)، وقد يؤثّر ذلك في اختيار العلاج. [NICE NG222 · تقييم الاكتئاب وعلاجه لدى البالغين](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)"
       },
       {
         "type": "heading",
-        "text": "ماذا يُظهر تصوير الدماغ فعلاً؟"
+        "text": "الفرق بين تفسير السبب وتقييم العلاج"
       },
       {
         "type": "paragraph",
-        "text": "ساعد تصوير الدماغ الباحثين على دراسة الاكتئاب، لكن له حدوداً."
+        "text": "تتداخل في الاكتئاب عوامل اجتماعية ونفسية وبيولوجية. ودرس الباحثون السيروتونين والعلاقة بين الجهازين العصبي والمناعي. لا يثبت تحسّن شخص مع مضادّ للاكتئاب أن نقص السيروتونين سبّب أعراضه. وتبحث دراسات العلاج مدى تحسّن شعور الناس وقدرتهم على أداء مهامهم اليومية وما يواجهونه من آثار جانبية. [منظمة الصحة العالمية، الاضطراب الاكتئابي](https://www.who.int/news-room/fact-sheets/detail/depression) [مجلة الطب النفسي الجزيئي: نظرية السيروتونين للاكتئاب، مراجعة شاملة منهجية للأدلة](https://www.nature.com/articles/s41380-022-01661-0) [Nature Reviews Neuroscience · الجهازان العصبي والمناعي والاكتئاب](https://www.nature.com/articles/nrn.2016.69)"
       },
       {
         "type": "paragraph",
-        "text": "قد تُظهر دراسات التصوير بالرنين المغناطيسي والرنين المغناطيسي الوظيفي والتصوير المقطعي بالإصدار البوزيتروني فروقاً في البنية والنشاط والاتصال والأيض بين مجموعات مصابة بالاكتئاب ومجموعات ضابطة."
-      },
-      {
-        "type": "paragraph",
-        "text": "درس الباحثون مناطق ودوائر مرتبطة بالعاطفة والمكافأة والذاكرة والانتباه وتنظيم استجابة الضغط. ومنها القشرة أمام الجبهية والقشرة الحزامية الأمامية واللوزة الدماغية والحُصين والجسم المخطط، وشبكات تنسق الانتباه والتفكير الداخلي."
-      },
-      {
-        "type": "paragraph",
-        "text": "لكن متوسطات المجموعات لا تعادل تشخيص الأفراد."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد يختلف شخصان مصابان بالاكتئاب في نمط الأعراض والسمات البيولوجية. وقد يشترك شخص غير مصاب ببعض سمات التصوير التي تظهر في عينات البحث. ولذلك فالتصوير أداة بحثية قوية، لكنه ليس فحصاً سريرياً بسيطاً يصنف الشخص إلى مكتئب أو غير مكتئب."
-      },
-      {
-        "type": "paragraph",
-        "text": "تحافظ علوم الأعصاب المسؤولة على وضوح هذا التمييز."
-      },
-      {
-        "type": "heading",
-        "text": "شبكات الدماغ المرتبطة بالمزاج والضغط النفسي"
-      },
-      {
-        "type": "paragraph",
-        "text": "لا يدير الدماغ المزاج من مركز صغير واحد للاكتئاب."
-      },
-      {
-        "type": "paragraph",
-        "text": "يعتمد المزاج على شبكات متفاعلة."
-      },
-      {
-        "type": "paragraph",
-        "text": "تساعد دوائر المكافأة على تحديد ما إذا كانت الأنشطة تثير الدافعية أو المتعة. وتشمل هذه الدوائر مسارات مرتبطة بالدوبامين ومناطق مثل الجسم المخطط."
-      },
-      {
-        "type": "paragraph",
-        "text": "تربط دوائر الذاكرة والعاطفة الخبرة الحالية بالتعلم السابق والخوف والحزن والتهديد والمعنى. وكثيراً ما تُدرس اللوزة الدماغية والحُصين في هذا السياق."
-      },
-      {
-        "type": "paragraph",
-        "text": "تساعد المناطق أمام الجبهية في التخطيط واتخاذ القرار والانتباه وتنظيم العواطف والتفكير المرن."
-      },
-      {
-        "type": "paragraph",
-        "text": "وتساعد شبكات واسعة النطاق، مثل شبكة الوضع الافتراضي وشبكة البروز وشبكات التحكم التنفيذي، على تنسيق التفكير المتمحور حول الذات والانتباه إلى الإشارات المهمة والتحكم الموجه نحو الأهداف."
-      },
-      {
-        "type": "paragraph",
-        "text": "كثيراً ما يجد الباحثون في الاكتئاب تغيراً في نشاط بعض هذه الأنظمة أو اتصالها. لكن النمط لا يتطابق لدى الجميع."
-      },
-      {
-        "type": "heading",
-        "text": "السيروتونين والدوبامين والنورإبينفرين"
-      },
-      {
-        "type": "paragraph",
-        "text": "كثيراً ما يُفسَّر الاكتئاب بنقص السيروتونين."
-      },
-      {
-        "type": "paragraph",
-        "text": "وهذا تبسيط مفرط."
-      },
-      {
-        "type": "paragraph",
-        "text": "السيروتونين والدوبامين والنورإبينفرين نواقل عصبية تشارك في المزاج والمكافأة واليقظة والنوم والشهية والتعلم ووظائف أخرى كثيرة. وتؤثر مضادات اكتئاب عديدة في هذه الأنظمة، ولا سيما إشارات السيروتونين والنورإبينفرين."
-      },
-      {
-        "type": "paragraph",
-        "text": "لكن لا يمكن تفسير الاكتئاب بالكامل بانخفاض مادة كيميائية واحدة بالطريقة نفسها التي نقيس بها انخفاض سكر الدم."
-      },
-      {
-        "type": "paragraph",
-        "text": "ساعدت الرواية القديمة عن الاختلال الكيميائي على تقليل الوصمة بإظهار أن الاكتئاب ليس إخفاقاً أخلاقياً. لكن علوم الأعصاب الحديثة تتعامل معه بوصفه اضطراباً معقداً تتداخل فيه الدوائر العصبية وبيولوجيا الضغط والعوامل الوراثية والبيئة وفرضيات الالتهاب والإدراك والنوم واللدونة العصبية والسياق الاجتماعي."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد تساعد مضادات الاكتئاب كثيرين، لكن ذلك لا يثبت أن سبب الاكتئاب هو حصراً نقص ناقل عصبي واحد."
-      },
-      {
-        "type": "heading",
-        "text": "هرمونات الضغط والجسم"
-      },
-      {
-        "type": "paragraph",
-        "text": "يرتبط الاكتئاب بأنظمة استجابة الجسم للضغط."
-      },
-      {
-        "type": "paragraph",
-        "text": "يساعد محور الوطاء والنخامى والكظر، الذي يُختصر غالباً إلى HPA، على تنظيم استجابات الضغط. والكورتيزول أحد هرمونات الضغط المهمة في هذا النظام."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد يؤثر الضغط المزمن في النوم والإشارات المناعية والأيض والذاكرة وتنظيم العواطف. ووجدت الأبحاث تغيرات في محور HPA لدى بعض المصابين بالاكتئاب، لكن ليس في كل الحالات."
-      },
-      {
-        "type": "paragraph",
-        "text": "يساعد ذلك على تفسير الإحساس الجسدي بالاكتئاب."
-      },
-      {
-        "type": "paragraph",
-        "text": "فهو ليس مجرد فكرة حزينة. وقد يتضمن التعب والألم وتغير الشهية واضطراب النوم وبطء الحركة وشعوراً بأن الجسم عالق في حالة تهديد أو انطفاء."
-      },
-      {
-        "type": "heading",
-        "text": "الوراثة والبيئة والخبرة الحياتية"
-      },
-      {
-        "type": "paragraph",
-        "text": "ينشأ الاكتئاب عادةً من تفاعل عوامل متعددة."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد تؤثر الوراثة في القابلية للإصابة، لكن لا يوجد جين واحد للاكتئاب يحدد المصير."
-      },
-      {
-        "type": "paragraph",
-        "text": "للبيئة أهمية. فقد تسهم الصدمات والضغط المزمن والعزلة والفقر والتمييز والمرض والفقد والتاريخ العائلي والتحولات الكبرى في الحياة في زيادة الخطر."
-      },
-      {
-        "type": "paragraph",
-        "text": "تشكل الخبرة الحياتية الدماغ، ويشكل الدماغ كيفية معالجة تلك الخبرة."
-      },
-      {
-        "type": "paragraph",
-        "text": "وهذه العلاقة المتبادلة أحد أسباب أن الاكتئاب ليس بيولوجياً بحتاً أو نفسياً بحتاً، بل يجمع الجانبين وأكثر."
-      },
-      {
-        "type": "heading",
-        "text": "النوم والاكتئاب"
-      },
-      {
-        "type": "paragraph",
-        "text": "يرتبط النوم والاكتئاب ارتباطاً وثيقاً."
-      },
-      {
-        "type": "paragraph",
-        "text": "يعاني بعض المصابين الأرق، وينام آخرون أكثر بكثير من المعتاد ويظلون منهكين. وقد تضطرب مواعيد النوم وأنماط نوم حركة العين السريعة والإيقاعات اليومية جميعاً."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد يزيد سوء النوم تدهور المزاج والتركيز وتنظيم العواطف. وقد يجعل الاكتئاب أيضاً الحفاظ على نوم صحي أصعب."
-      },
-      {
-        "type": "paragraph",
-        "text": "لهذه العلاقة المتبادلة أهمية سريرية، لأن تحسين النوم غالباً ما يكون جزءاً من التعافي، حتى عندما لا يفسر النوم وحده المرض كله."
-      },
-      {
-        "type": "heading",
-        "text": "اللدونة العصبية"
-      },
-      {
-        "type": "paragraph",
-        "text": "تعني اللدونة العصبية أن الدماغ قادر على التغير بفعل الخبرة والتعلم والضغط والعلاج."
-      },
-      {
-        "type": "paragraph",
-        "text": "تدرس أبحاث الاكتئاب على نحو متزايد كيف قد يؤثر الضغط المزمن واضطرابات المزاج في لدونة الدوائر المرتبطة بالعاطفة والمكافأة والإدراك."
-      },
-      {
-        "type": "paragraph",
-        "text": "ولا يعني ذلك أن الناس يستطيعون التخلص من الاكتئاب بمجرد تغيير أفكارهم."
-      },
-      {
-        "type": "paragraph",
-        "text": "بل يعني أن الدماغ المصاب بالاكتئاب ليس جامداً إلى الأبد. فالعلاج النفسي والأدوية وتحسين النوم والرياضة والتواصل الاجتماعي وعلاجات تحفيز الدماغ والوقت قد تتفاعل جميعاً مع قدرة الدماغ على التكيف."
-      },
-      {
-        "type": "paragraph",
-        "text": "التعافي ممكن، لكن طريقه يختلف من شخص لآخر."
-      },
-      {
-        "type": "heading",
-        "text": "الدافعية والتركيز والمتعة"
-      },
-      {
-        "type": "paragraph",
-        "text": "من أقسى سمات الاكتئاب أنه قد يضعف الأدوات اللازمة للتعافي نفسه."
-      },
-      {
-        "type": "paragraph",
-        "text": "عندما تضطرب دوائر المكافأة وأنظمة الضغط، قد تفقد الأنشطة الممتعة إحساسها المجزي. ويُسمى ذلك انعدام التلذذ."
-      },
-      {
-        "type": "paragraph",
-        "text": "وعندما تتعرض أنظمة الانتباه والتحكم التنفيذي للإجهاد، قد تصبح القراءة أو العمل أو التخطيط أو اتخاذ القرارات صعبة على نحو غير معتاد."
-      },
-      {
-        "type": "paragraph",
-        "text": "وعندما يضطرب النوم، يزداد تراجع التركيز."
-      },
-      {
-        "type": "paragraph",
-        "text": "وعندما يتكرر التفكير الناقد للذات، قد يعلق الذهن في دوائر من الذنب أو اليأس."
-      },
-      {
-        "type": "paragraph",
-        "text": "لهذا فإن مطالبة المصاب بالاكتئاب بأن يبذل جهداً أكبر فحسب تنم عن سوء فهم للحالة. فقد يؤثر الاكتئاب مباشرةً في الأنظمة المرتبطة بالجهد والمتعة والتخطيط."
-      },
-      {
-        "type": "heading",
-        "text": "العلاج النفسي"
-      },
-      {
-        "type": "paragraph",
-        "text": "العلاج النفسي علاج للاكتئاب تدعمه الأدلة."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد تساعد مناهج مختلفة بطرق مختلفة. يعمل العلاج المعرفي السلوكي على أنماط التفكير والسلوك، ويركز العلاج النفسي التفاعلي على العلاقات والأدوار الحياتية، ويساعد التنشيط السلوكي الناس على إعادة بناء أنماط نشاط قد تعيد الشعور بالمكافأة والتنظيم."
-      },
-      {
-        "type": "paragraph",
-        "text": "لا يعني اللجوء إلى العلاج النفسي أن الاكتئاب وهمي."
-      },
-      {
-        "type": "paragraph",
-        "text": "فالكلام والتعلم وممارسة سلوكيات جديدة ومعالجة الخبرات قد تغير كيفية توقع الدماغ واستجابته وتنظيمه للعواطف."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد يُستخدم العلاج النفسي وحده في الاكتئاب الخفيف إلى المتوسط. وفي الحالات الأشد، قد يُجمع مع الأدوية أو علاجات أخرى."
-      },
-      {
-        "type": "heading",
-        "text": "مضادات الاكتئاب"
-      },
-      {
-        "type": "paragraph",
-        "text": "قد تخفف مضادات الاكتئاب الأعراض لدى كثيرين، ولا سيما في الحالات المتوسطة إلى الشديدة."
-      },
-      {
-        "type": "paragraph",
-        "text": "تشمل الفئات الشائعة مثبطات استرداد السيروتونين الانتقائية ومثبطات استرداد السيروتونين والنورإبينفرين، وأدوية أخرى ذات آليات مختلفة."
-      },
-      {
-        "type": "paragraph",
-        "text": "لا تزال الكيفية الدقيقة التي تحقق بها مضادات الاكتئاب التحسن السريري قيد الدراسة. فقد تبدأ تأثيراتها الكيميائية المبكرة سريعاً، لكن تحسن المزاج يستغرق غالباً أسابيع. ويشير ذلك إلى أهمية محتملة للتغيرات اللاحقة في التكيف العصبي وأنظمة الضغط واللدونة."
-      },
-      {
-        "type": "paragraph",
-        "text": "ليست مضادات الاكتئاب سحراً ولا بديلاً عن الشخصية. يستجيب بعض الناس جيداً، ويستجيب آخرون جزئياً، ولا يستجيب بعضهم للدواء الأول. وقد تحدث آثار جانبية."
-      },
-      {
-        "type": "paragraph",
-        "text": "ينبغي اتخاذ القرارات الدوائية مع مختصين مؤهلين، ولا سيما حين تكون الأعراض شديدة أو معقدة أو مصحوبة بمخاوف تتعلق بالسلامة."
-      },
-      {
-        "type": "heading",
-        "text": "الرياضة والنوم والدعم الاجتماعي"
-      },
-      {
-        "type": "paragraph",
-        "text": "قد تكون للعوامل المساندة أهمية."
+        "text": "قد يفيد العلاج النفسي أو الدوائي. ناقش تفضيلاتك والآثار الجانبية والمتابعة مع المختصّ المعالج. وقد يؤدّي إيقاف مضادّ الاكتئاب فجأة إلى أعراض انسحابية، فاستشر من وصفه لك قبل إجراء أيّ تغيير. [المعهد الوطني للصحة النفسية: أدوية الصحة النفسية](https://www.nimh.nih.gov/health/topics/mental-health-medications) [NICE NG222 · تقييم الاكتئاب وعلاجه لدى البالغين](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)"
       },
       {
         "type": "paragraph",
         "text": "خلصت مراجعة شملت 218 دراسة عشوائية إلى أن النشاط البدني قد يخفف أعراض الاكتئاب. وتفاوتت درجة الثقة في التقديرات وكانت منخفضة في كثير من الأحيان. أما الوقاية من الإصابة بالاكتئاب فهي مسألة مختلفة. [مراجعة تجارب النشاط البدني](https://pubmed.ncbi.nlm.nih.gov/38355154/)"
       },
       {
-        "type": "paragraph",
-        "text": "قد تدعم عادات النوم تنظيم العواطف، وقد يخفف التواصل الاجتماعي العزلة ويساعد الناس على الحفاظ على تماسكهم خلال التعافي. وقد تهم أيضاً التغذية والتعرض لضوء النهار وتقليل إساءة استخدام الكحول وعلاج الحالات الطبية."
-      },
-      {
-        "type": "paragraph",
-        "text": "هذه عوامل مساندة، وليست اختبارات أخلاقية."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد يعرف المصاب بالاكتئاب أن الرياضة أو التواصل قد يفيدانه، ويجدهما رغم ذلك بالغَي الصعوبة. وهذه الصعوبة جزء من المرض."
-      },
-      {
         "type": "heading",
-        "text": "الاكتئاب المقاوم للعلاج"
+        "text": "عندما تستمرّ الأعراض"
       },
       {
         "type": "paragraph",
-        "text": "لا تستجيب بعض حالات الاكتئاب بما يكفي لعلاجات الخط الأول."
-      },
-      {
-        "type": "paragraph",
-        "text": "يعني الاكتئاب المقاوم للعلاج عادةً استمرار الأعراض رغم تجارب علاجية كافية، مع اختلاف التعريفات."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد تشمل الخيارات تغيير الدواء أو الجمع بين أدوية أو إضافة علاج نفسي أو معالجة اضطرابات النوم والحالات الطبية والنظر في علاجات متخصصة."
-      },
-      {
-        "type": "paragraph",
-        "text": "يستخدم التحفيز المغناطيسي عبر الجمجمة، أو TMS، نبضات مغناطيسية لتحفيز مناطق مستهدفة من الدماغ، ويُستخدم لبعض أشكال الاكتئاب."
-      },
-      {
-        "type": "paragraph",
-        "text": "يُعد العلاج بالتخليج الكهربائي، أو ECT، من أكثر علاجات الاكتئاب الشديد فاعلية، ولا سيما عندما تكون الأعراض مهددة للحياة أو ذهانية أو مقاومة لعلاجات أخرى. ويُجرى العلاج الحديث تحت إشراف طبي وبالتخدير، لا على صورة المشاهد المخيفة الشائعة في الأفلام القديمة."
+        "text": "إذا استمرّت الأعراض يمكن للمختصّ إعادة تقييم التشخيص والعلاجات السابقة. وقد ينظر فريق متخصّص في علاجات تحفيز الدماغ لبعض الحالات. وتختلف المنافع المتوقّعة والمخاطر والمتطلّبات العملية باختلاف العلاج. [المعهد الوطني للصحة النفسية: علاجات تحفيز الدماغ](https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies)"
       },
       {
         "type": "paragraph",
         "text": "في الولايات المتحدة، أجازت إدارة الغذاء والدواء بخاخ الإسكيتامين الأنفي للبالغين المصابين بالاكتئاب المقاوم للعلاج. أما الكيتامين فمعتمد للتخدير، واستخدامه لعلاج الاكتئاب خارج نطاق الاستطباب المعتمد. ويتطلب العلاجان تقييماً ومتابعة من مختصين. [نشرة الدواء الأمريكية](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf) [إدارة الغذاء والدواء عن الكيتامين](https://www.fda.gov/drugs/news-events-human-drugs/understanding-current-use-ketamine-emerging-areas-therapeutic-interest-06272024)"
-      },
-      {
-        "type": "paragraph",
-        "text": "ينبغي مناقشة هذه العلاجات مع مختصين مؤهلين لأن فوائدها ومخاطرها وملاءمتها تختلف."
-      },
-      {
-        "type": "heading",
-        "text": "ما الذي لم يفهمه العلم بعد؟"
-      },
-      {
-        "type": "paragraph",
-        "text": "تقدمت أبحاث الاكتئاب كثيراً، لكن أسئلة كبيرة لا تزال قائمة."
-      },
-      {
-        "type": "paragraph",
-        "text": "لا يملك العلماء حتى الآن فحصاً بيولوجياً واحداً يشخص الاكتئاب لدى الجميع. ولا يفهمون تماماً لماذا يستجيب شخص لعلاج ولا يستجيب آخر. ولم يصلوا بعد إلى خريطة كاملة تربط كل نمط من الأعراض بآلية دماغية محددة."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد يتبين في النهاية أن فهم الاكتئاب بوصفه مجموعة من الحالات المترابطة أدق من اعتباره مرضاً واحداً ذا سبب واحد."
-      },
-      {
-        "type": "paragraph",
-        "text": "ليس عدم اليقين هذا إخفاقاً، بل هو الحد الذي يواصل البحث تجاوزه."
-      },
-      {
-        "type": "paragraph",
-        "text": "يستطيع العلم الجيد الإقرار بالأمرين معاً: الاكتئاب حقيقي وله أساس بيولوجي مهم، وبيولوجيته لا تزال أعقد من أي شعار مبسط."
-      },
-      {
-        "type": "heading",
-        "text": "التعافي"
-      },
-      {
-        "type": "paragraph",
-        "text": "الدماغ المصاب بالاكتئاب ليس دماغاً مدمراً."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد تتحسن الأعراض وتعود القدرة على أداء المهام والمتعة والتركيز ويستقر النوم. ويمكن للناس إعادة بناء حياتهم بعد نوبات شديدة."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد يشمل التعافي العلاج النفسي والأدوية والدعم الاجتماعي وتغييرات نمط الحياة والرعاية الطبية والمساندة في الأزمات أو العلاجات المتقدمة. وقد يكون سريعاً لدى بعض الناس وبطيئاً لدى آخرين."
-      },
-      {
-        "type": "paragraph",
-        "text": "أهم رسالة علمية هي أيضاً أكثرها إنسانية."
-      },
-      {
-        "type": "paragraph",
-        "text": "الاكتئاب ليس عيباً في الشخصية."
-      },
-      {
-        "type": "paragraph",
-        "text": "إنه حالة جدية قابلة للعلاج، يتداخل فيها الدماغ والجسم والنفس والعالم المحيط بالإنسان."
-      },
-      {
-        "type": "paragraph",
-        "text": "ولا يجعل فهم هذا التعقيد الاكتئاب أقل حقيقة."
-      },
-      {
-        "type": "paragraph",
-        "text": "بل يجعل تصور التعافي أسهل."
       }
     ],
     "sources": [
@@ -148906,44 +148526,27 @@
         "url": "https://www.nature.com/articles/s41380-022-01661-0"
       },
       {
-        "label": "نيتشر ريفيوز نيوروساينس: البيولوجيا العصبية للاكتئاب",
+        "label": "Nature Reviews Neuroscience · الجهازان العصبي والمناعي والاكتئاب",
         "url": "https://www.nature.com/articles/nrn.2016.69"
       },
       {
-        "label": "جاما للطب النفسي: ارتباط التمارين الرياضية بالاكتئاب",
+        "label": "JAMA Psychiatry · النشاط البدني وخطر الإصابة بالاكتئاب",
         "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2790780"
+      },
+      {
+        "label": "دراسة بالرنين المغناطيسي البنيوي · الفروق الفردية في الاكتئاب",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37579934/"
+      },
+      {
+        "label": "NICE NG222 · تقييم الاكتئاب وعلاجه لدى البالغين",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      },
+      {
+        "label": "تحليل تلوي · معالجة إشارات المكافأة في الاكتئاب",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29921146/"
       }
     ],
-    "faq": [
-      {
-        "question": "هل يمكن تشخيص الاكتئاب من صورة للدماغ؟",
-        "answer": "لا. تصوير الدماغ مهم للبحث، لكن تشخيص الاكتئاب يعتمد على التقييم السريري للأعراض ومدتها وتأثيرها في الأداء والتاريخ المرضي وعوامل السلامة."
-      },
-      {
-        "question": "هل الاكتئاب مجرد اختلال كيميائي؟",
-        "answer": "لا. للنواقل العصبية مثل السيروتونين والدوبامين والنورإبينفرين أهمية، لكن الاكتئاب يتضمن تفاعلات معقدة بين دوائر الدماغ وبيولوجيا الضغط والوراثة والبيئة والنوم والخبرة الحياتية."
-      },
-      {
-        "question": "ما مناطق الدماغ المرتبطة بالاكتئاب؟",
-        "answer": "كثيراً ما تدرس الأبحاث القشرة أمام الجبهية والقشرة الحزامية الأمامية واللوزة الدماغية والحُصين والجسم المخطط وشبكات واسعة النطاق تشارك في المكافأة والذاكرة والعاطفة والانتباه والضغط."
-      },
-      {
-        "question": "لماذا يقلل الاكتئاب الدافعية والمتعة؟",
-        "answer": "قد يؤثر الاكتئاب في أنظمة المكافأة والضغط، فتبدو الأنشطة التي تحمل معنى عادةً أقل إمتاعاً، ويصبح التخطيط وبذل الجهد والتركيز أصعب."
-      },
-      {
-        "question": "هل تعمل مضادات الاكتئاب فوراً؟",
-        "answer": "قد تبدأ تأثيراتها الكيميائية المبكرة سريعاً، لكن تحسن الأعراض يستغرق غالباً أسابيع، مما يشير إلى دور للتكيف الدماغي واللدونة في مراحل لاحقة."
-      },
-      {
-        "question": "ما الاكتئاب المقاوم للعلاج؟",
-        "answer": "يشير عموماً إلى اكتئاب لا يتحسن بما يكفي بعد محاولات علاجية كافية، مع اختلاف التعريفات واحتمال الحاجة إلى رعاية متخصصة."
-      },
-      {
-        "question": "هل يمكن التعافي من الاكتئاب؟",
-        "answer": "نعم. الاكتئاب قابل للعلاج، ويتحسن كثيرون بالعلاج النفسي أو الأدوية أو التغييرات المساندة أو علاجات تحفيز الدماغ أو الجمع بين أشكال الرعاية."
-      }
-    ]
+    "faq": []
   },
   {
     "locale": "es",
@@ -148956,14 +148559,14 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "DEPRESIÓN: ¿QUÉ OCURRE REALMENTE EN EL CEREBRO?",
-    "excerpt": "La depresión no es tristeza corriente ni un simple desequilibrio químico. Afecta al ánimo, la recompensa, el estrés, el sueño, la memoria, la motivación y redes cerebrales que varían de una persona a otra.",
+    "title": "Depresión y cerebro: ¿qué muestra una resonancia?",
+    "excerpt": "Las imágenes cerebrales revelan patrones en grupos. La evaluación de la depresión también tiene en cuenta el sueño, el interés, la vida diaria y la seguridad.",
     "headlineHighlights": {
-      "red": "DEPRESIÓN",
-      "gold": "EN EL CEREBRO"
+      "red": "Depresión",
+      "gold": "cerebro"
     },
-    "seoTitle": "Depresión y cerebro: lo que realmente muestra la ciencia",
-    "description": "Qué ocurre en el cerebro con la depresión: síntomas, redes del ánimo, serotonina, hormonas del estrés, sueño, neuroplasticidad y tratamientos.",
+    "seoTitle": "Depresión y cerebro: ¿qué muestra una resonancia?",
+    "description": "Las imágenes cerebrales revelan patrones en grupos. La evaluación de la depresión también tiene en cuenta el sueño, el interés, la vida diaria y la seguridad.",
     "keywords": [
       "depresión y cerebro",
       "síntomas de depresión",
@@ -148971,7 +148574,7 @@
       "neuroplasticidad",
       "tratamiento de la depresión"
     ],
-    "searchIntent": "Comprender la depresión desde la neurociencia, distinguirla de la tristeza y conocer qué se sabe sobre sus mecanismos y tratamientos sin reducirla a un desequilibrio químico.",
+    "searchIntent": "Las imágenes cerebrales revelan patrones en grupos. La evaluación de la depresión también tiene en cuenta el sueño, el interés, la vida diaria y la seguridad.",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-08",
@@ -148987,443 +148590,63 @@
       },
       {
         "type": "paragraph",
-        "text": "Desde el punto de vista clínico, la [depresión](https://www.who.int/news-room/fact-sheets/detail/depression) es un trastorno de salud mental que implica cambios persistentes en el ánimo, el interés, la energía, el sueño, el apetito, la concentración, el movimiento, la autoestima y, en ocasiones, pensamientos de muerte. El diagnóstico depende de patrones de síntomas, su duración, la afectación del funcionamiento y una evaluación clínica, no de una sola emoción ni de una única imagen cerebral."
-      },
-      {
-        "type": "paragraph",
-        "text": "Hablar de depresión y cerebro resulta útil porque la depresión es biológica, además de psicológica y social. Pero también puede inducir a error si hace parecer que el trastorno consiste en un único interruptor averiado."
-      },
-      {
-        "type": "paragraph",
-        "text": "La depresión no es un simple desequilibrio químico. No es idéntica en todas las personas. Y aunque las técnicas de imagen cerebral detecten diferencias entre grupos, esas imágenes no permiten diagnosticar por sí solas a una persona."
-      },
-      {
-        "type": "paragraph",
-        "text": "La imagen de cabecera es una metáfora visual simplificada. Sus etiquetas de cerebro sano y deprimido no deben interpretarse como hechos diagnósticos literales. La depresión real varía considerablemente entre personas, y el diagnóstico clínico no puede establecerse a partir de una única imagen del cerebro."
-      },
-      {
-        "type": "paragraph",
-        "text": "Para leer más artículos de divulgación científica de PRESDA, véanse [¿por qué soñamos?](/articles/why-do-we-dream/) y [Charles Darwin y la teoría de la evolución](/articles/charles-darwin-theory-of-evolution/)."
+        "text": "Si crees que podrías hacerte daño de forma inminente, llama ahora a los servicios de emergencias de tu zona o a una línea de crisis. Puedes pedir ayuda antes de que pasen dos semanas. Habla con alguien de confianza y contacta con un profesional de la salud. [OMS, trastorno depresivo](https://www.who.int/news-room/fact-sheets/detail/depression)"
       },
       {
         "type": "heading",
-        "text": "Qué es la depresión desde el punto de vista clínico"
+        "text": "Qué mide una resonancia"
       },
       {
         "type": "paragraph",
-        "text": "La depresión mayor es más que pasar una mala semana."
+        "text": "Imagina a dos personas que han dejado de tocar música. A una le cuesta empezar, pero disfruta en cuanto toca las primeras notas. La otra espera con ganas el momento de tocar, aunque apenas siente placer al hacerlo. Un mismo cambio de rutina puede ocultar experiencias distintas. Los investigadores pueden estudiar por separado la anticipación de una recompensa y la respuesta al recibirla. [Metaanálisis · Procesamiento de recompensas en la depresión](https://pubmed.ncbi.nlm.nih.gov/29921146/)"
       },
       {
         "type": "paragraph",
-        "text": "Referencias médicas como la Organización Mundial de la Salud y el Instituto Nacional de la Salud Mental describen la depresión como un trastorno que puede afectar al ánimo, el pensamiento, la conducta y el funcionamiento físico."
+        "text": "Una revisión reunió 38 estudios de resonancia magnética funcional y 12 de actividad eléctrica cerebral. En los de resonancia, los grupos con depresión mostraron en promedio menos actividad en el cuerpo estriado al recibir información sobre el resultado de la recompensa. Ese dato corresponde a un momento concreto de la tarea. No nos dice cómo se siente cada músico. [Metaanálisis · Procesamiento de recompensas en la depresión](https://pubmed.ncbi.nlm.nih.gov/29921146/)"
       },
       {
         "type": "paragraph",
-        "text": "Entre sus síntomas habituales figuran el ánimo bajo persistente, la pérdida de interés o placer, la fatiga, los cambios de sueño o apetito, la dificultad para concentrarse, los sentimientos de inutilidad o culpa excesiva, el enlentecimiento o la agitación de los movimientos y los pensamientos recurrentes de muerte o autolesión."
-      },
-      {
-        "type": "paragraph",
-        "text": "No todas las personas presentan todos los síntomas. Algunas duermen demasiado; otras no pueden dormir. Unas pierden el apetito; otras comen más. Algunas muestran una lentitud visible; otras siguen desenvolviéndose exteriormente mientras sufren por dentro."
-      },
-      {
-        "type": "paragraph",
-        "text": "Esa variabilidad es una de las razones por las que la depresión no debe reducirse a un único dibujo esquemático del cerebro."
+        "text": "La resonancia estructural estudia la anatomía. En un estudio que incluyó a 187 personas con depresión, las zonas donde el volumen de sustancia gris se apartaba mucho de los valores de referencia variaban de una persona a otra. La imagen dividida de la portada es una ilustración. Comparar una resonancia con una de sus mitades no permite diagnosticar depresión. [Estudio de resonancia estructural · Variaciones individuales en la depresión](https://pubmed.ncbi.nlm.nih.gov/37579934/)"
       },
       {
         "type": "heading",
-        "text": "Tristeza y depresión"
+        "text": "Qué comentar en la consulta"
       },
       {
         "type": "paragraph",
-        "text": "La tristeza es una emoción humana normal."
+        "text": "Los ejemplos concretos ayudan. ¿Desde cuándo te cuesta trabajar, estudiar, cuidarte o ver a tus amistades? ¿Han cambiado el sueño, el apetito o la concentración? Comenta los episodios anteriores, los medicamentos que tomas y cualquier pensamiento de hacerte daño. Algunas afecciones, como los trastornos de la tiroides, pueden causar síntomas parecidos. [Instituto Nacional de la Salud Mental: depresión](https://www.nimh.nih.gov/health/topics/depression) [NICE NG222 · Evaluación y tratamiento de la depresión en adultos](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)"
       },
       {
         "type": "paragraph",
-        "text": "Las personas sienten tristeza después de una pérdida, un conflicto, una decepción o una etapa de agotamiento. La tristeza puede doler sin constituir un trastorno."
-      },
-      {
-        "type": "paragraph",
-        "text": "La depresión clínica se distingue porque los síntomas persisten, aparecen conjuntamente e interfieren en la vida cotidiana. Puede surgir sin una causa externa evidente o desarrollarse después de estrés, duelo, enfermedad, trauma o cambios vitales importantes."
-      },
-      {
-        "type": "paragraph",
-        "text": "El profesional clínico valora la duración, la gravedad, la afectación del funcionamiento, los antecedentes médicos, la medicación, el consumo de sustancias, otros trastornos de salud mental y los posibles riesgos para la seguridad de la persona."
-      },
-      {
-        "type": "paragraph",
-        "text": "No se trata de convertir cada sentimiento de tristeza en un diagnóstico. Se trata de reconocer cuándo un conjunto de síntomas va más allá de la tristeza habitual y merece atención."
+        "text": "El profesional también puede preguntar por periodos de ánimo inusualmente elevado o de mayor energía. Estos antecedentes ayudan a valorar si la depresión podría formar parte de un [trastorno bipolar](/articles/bipolar-disorder-mood-episodes-science/), algo que puede cambiar la elección del tratamiento. [NICE NG222 · Evaluación y tratamiento de la depresión en adultos](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)"
       },
       {
         "type": "heading",
-        "text": "Qué muestran realmente las imágenes cerebrales"
+        "text": "Distinguir las causas de los efectos del tratamiento"
       },
       {
         "type": "paragraph",
-        "text": "Las técnicas de imagen cerebral han ayudado a investigar la depresión, pero tienen límites."
+        "text": "En la depresión intervienen factores sociales, psicológicos y biológicos. Se han estudiado la serotonina y las relaciones entre los sistemas nervioso e inmunitario. Mejorar con un antidepresivo no demuestra que una carencia de serotonina causara los síntomas. Los estudios de tratamiento evalúan el bienestar, la capacidad de realizar actividades diarias y los efectos adversos. [OMS, trastorno depresivo](https://www.who.int/news-room/fact-sheets/detail/depression) [Molecular Psychiatry: teoría serotoninérgica de la depresión, revisión sistemática de revisiones de la evidencia](https://www.nature.com/articles/s41380-022-01661-0) [Nature Reviews Neuroscience · Sistemas neuroinmunitarios y depresión](https://www.nature.com/articles/nrn.2016.69)"
       },
       {
         "type": "paragraph",
-        "text": "Los estudios con resonancia magnética, resonancia magnética funcional y tomografía por emisión de positrones pueden mostrar diferencias de estructura, actividad, conectividad y metabolismo entre grupos de personas con depresión y grupos de control."
-      },
-      {
-        "type": "paragraph",
-        "text": "Se han estudiado áreas y circuitos relacionados con la emoción, la recompensa, la memoria, la atención y la regulación del estrés. Entre ellos figuran la corteza prefrontal, la corteza cingulada anterior, la amígdala, el hipocampo, el cuerpo estriado y las redes que coordinan la atención y el pensamiento interno."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pero los promedios de un grupo no equivalen a un diagnóstico individual."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dos personas con depresión pueden tener patrones de síntomas y perfiles biológicos distintos. Una persona sin depresión puede compartir algunas características de imagen observadas en muestras de investigación. Por tanto, estas técnicas son valiosas para investigar, pero no constituyen una prueba clínica sencilla que indique «con depresión» o «sin depresión»."
-      },
-      {
-        "type": "paragraph",
-        "text": "La neurociencia responsable mantiene clara esa diferencia."
-      },
-      {
-        "type": "heading",
-        "text": "Redes cerebrales que intervienen en el ánimo y el estrés"
-      },
-      {
-        "type": "paragraph",
-        "text": "El cerebro no dirige el estado de ánimo desde un diminuto centro de la depresión."
-      },
-      {
-        "type": "paragraph",
-        "text": "El ánimo depende de redes que interactúan."
-      },
-      {
-        "type": "paragraph",
-        "text": "Los circuitos de recompensa ayudan a determinar si las actividades resultan motivadoras o placenteras. Incluyen vías relacionadas con la dopamina y regiones como el cuerpo estriado."
-      },
-      {
-        "type": "paragraph",
-        "text": "Los circuitos de memoria y emoción conectan la experiencia presente con el aprendizaje previo, el miedo, el duelo, la amenaza y el significado. La amígdala y el hipocampo suelen estudiarse en este contexto."
-      },
-      {
-        "type": "paragraph",
-        "text": "Las regiones prefrontales contribuyen a la planificación, la toma de decisiones, la atención, la regulación emocional y la flexibilidad del pensamiento."
-      },
-      {
-        "type": "paragraph",
-        "text": "Redes de gran escala, como la red neuronal por defecto, la red de saliencia y las redes de control ejecutivo, ayudan a coordinar el pensamiento centrado en uno mismo, la atención a señales importantes y el control orientado a objetivos."
-      },
-      {
-        "type": "paragraph",
-        "text": "En la depresión, los investigadores encuentran a menudo alteraciones de la actividad o la conectividad en algunos de estos sistemas. Pero el patrón no es idéntico en todas las personas."
-      },
-      {
-        "type": "heading",
-        "text": "Serotonina, dopamina y noradrenalina"
-      },
-      {
-        "type": "paragraph",
-        "text": "La depresión suele explicarse como una falta de serotonina."
-      },
-      {
-        "type": "paragraph",
-        "text": "Esa explicación es demasiado simple."
-      },
-      {
-        "type": "paragraph",
-        "text": "La serotonina, la dopamina y la noradrenalina son neurotransmisores que intervienen en el ánimo, la recompensa, la alerta, el sueño, el apetito, el aprendizaje y muchas otras funciones. Numerosos antidepresivos actúan sobre estos sistemas, especialmente sobre la señalización de la serotonina y la noradrenalina."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pero la depresión no puede explicarse por completo como una sustancia química baja del mismo modo que se mide un nivel bajo de azúcar en sangre."
-      },
-      {
-        "type": "paragraph",
-        "text": "El antiguo relato del desequilibrio químico ayudó a reducir el estigma al mostrar que la depresión no es una falta moral. Sin embargo, la neurociencia actual la aborda como un trastorno complejo que incluye circuitos, biología del estrés, genética, entorno, hipótesis sobre la inflamación, cognición, sueño, neuroplasticidad y contexto social."
-      },
-      {
-        "type": "paragraph",
-        "text": "Los antidepresivos pueden ayudar a muchas personas, pero eso no demuestra que la depresión se deba únicamente a la escasez de un neurotransmisor."
-      },
-      {
-        "type": "heading",
-        "text": "Las hormonas del estrés y el cuerpo"
-      },
-      {
-        "type": "paragraph",
-        "text": "La depresión está conectada con los sistemas de respuesta al estrés del organismo."
-      },
-      {
-        "type": "paragraph",
-        "text": "El eje hipotálamo-hipófisis-suprarrenal, también conocido por las siglas HPA en inglés, ayuda a regular la respuesta al estrés. El cortisol es una de las hormonas del estrés importantes en este sistema."
-      },
-      {
-        "type": "paragraph",
-        "text": "El estrés crónico puede afectar al sueño, la señalización inmunitaria, el metabolismo, la memoria y la regulación emocional. La investigación ha detectado cambios en el eje HPA en algunas personas con depresión, aunque no en todos los casos."
-      },
-      {
-        "type": "paragraph",
-        "text": "Esto ayuda a explicar por qué la depresión puede sentirse físicamente."
-      },
-      {
-        "type": "paragraph",
-        "text": "No es solo un pensamiento triste. Puede implicar fatiga, dolor, cambios de apetito, alteraciones del sueño, lentitud de movimiento y un cuerpo que parece atrapado en un estado de amenaza o de apagamiento."
-      },
-      {
-        "type": "heading",
-        "text": "Genética, entorno y experiencia vital"
-      },
-      {
-        "type": "paragraph",
-        "text": "La depresión suele surgir de factores que interactúan."
-      },
-      {
-        "type": "paragraph",
-        "text": "La genética puede influir en la vulnerabilidad, pero no existe un único gen de la depresión que determine el destino."
-      },
-      {
-        "type": "paragraph",
-        "text": "El entorno importa. Los traumas, el estrés crónico, el aislamiento, la pobreza, la discriminación, la enfermedad, el duelo, los antecedentes familiares y las grandes transiciones vitales pueden contribuir al riesgo."
-      },
-      {
-        "type": "paragraph",
-        "text": "La experiencia vital moldea el cerebro, y el cerebro moldea cómo se procesa esa experiencia."
-      },
-      {
-        "type": "paragraph",
-        "text": "Esa relación circular es una de las razones por las que la depresión no es puramente biológica ni puramente psicológica. Es ambas cosas y más."
-      },
-      {
-        "type": "heading",
-        "text": "Sueño y depresión"
-      },
-      {
-        "type": "paragraph",
-        "text": "El sueño y la depresión están estrechamente relacionados."
-      },
-      {
-        "type": "paragraph",
-        "text": "Algunas personas con depresión tienen insomnio. Otras duermen mucho más de lo habitual y aun así se sienten agotadas. Los horarios de sueño, los patrones del sueño REM y los ritmos circadianos pueden verse alterados."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dormir mal puede empeorar el ánimo, la concentración y la regulación emocional. A su vez, la depresión puede dificultar mantener un sueño saludable."
-      },
-      {
-        "type": "paragraph",
-        "text": "Esta relación bidireccional importa clínicamente porque mejorar el sueño suele formar parte de la recuperación, aunque el sueño por sí solo no explique toda la enfermedad."
-      },
-      {
-        "type": "heading",
-        "text": "Neuroplasticidad"
-      },
-      {
-        "type": "paragraph",
-        "text": "La neuroplasticidad significa que el cerebro puede cambiar mediante la experiencia, el aprendizaje, el estrés y el tratamiento."
-      },
-      {
-        "type": "paragraph",
-        "text": "La investigación sobre la depresión estudia cada vez más cómo el estrés crónico y los trastornos del ánimo pueden afectar a la plasticidad de los circuitos relacionados con la emoción, la recompensa y la cognición."
-      },
-      {
-        "type": "paragraph",
-        "text": "Esto no significa que una persona pueda salir de la depresión simplemente pensando de otra manera."
-      },
-      {
-        "type": "paragraph",
-        "text": "Significa que el cerebro con depresión no queda congelado para siempre. La psicoterapia, la medicación, la mejora del sueño, el ejercicio, los vínculos sociales, los tratamientos de estimulación cerebral y el tiempo pueden interactuar con su capacidad de adaptación."
-      },
-      {
-        "type": "paragraph",
-        "text": "La recuperación es posible, pero el camino no es idéntico para todos."
-      },
-      {
-        "type": "heading",
-        "text": "Motivación, concentración y placer"
-      },
-      {
-        "type": "paragraph",
-        "text": "Uno de los aspectos más crueles de la depresión es que puede atacar las herramientas necesarias para recuperarse."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cuando se alteran los circuitos de recompensa y los sistemas de estrés, las actividades agradables pueden dejar de resultar gratificantes. Esto se denomina anhedonia."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cuando los sistemas de atención y control ejecutivo están sobrecargados, leer, trabajar, planificar o tomar decisiones puede resultar inusualmente difícil."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cuando el sueño se altera, la concentración empeora aún más."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cuando el pensamiento autocrítico se vuelve repetitivo, la mente puede quedar atrapada en círculos de culpa o desesperanza."
-      },
-      {
-        "type": "paragraph",
-        "text": "Por eso, decirle a una persona con depresión que simplemente se esfuerce más revela una comprensión equivocada del trastorno. La depresión puede afectar directamente a los sistemas implicados en el esfuerzo, el placer y la planificación."
-      },
-      {
-        "type": "heading",
-        "text": "Psicoterapia"
-      },
-      {
-        "type": "paragraph",
-        "text": "La psicoterapia es un tratamiento de la depresión respaldado por la evidencia."
-      },
-      {
-        "type": "paragraph",
-        "text": "Los distintos enfoques pueden ayudar de distintas maneras. La terapia cognitivo-conductual trabaja con patrones de pensamiento y conducta. La terapia interpersonal se centra en las relaciones y los roles vitales. La activación conductual ayuda a reconstruir patrones de actividad que pueden recuperar la gratificación y la estructura cotidiana."
-      },
-      {
-        "type": "paragraph",
-        "text": "Recurrir a terapia no significa que la depresión sea imaginaria."
-      },
-      {
-        "type": "paragraph",
-        "text": "Hablar, aprender, practicar conductas nuevas y elaborar las experiencias puede cambiar la forma en que el cerebro anticipa, responde y regula las emociones."
-      },
-      {
-        "type": "paragraph",
-        "text": "En la depresión leve o moderada, la psicoterapia puede utilizarse por sí sola. En casos más graves, puede combinarse con medicación u otros tratamientos."
-      },
-      {
-        "type": "heading",
-        "text": "Antidepresivos"
-      },
-      {
-        "type": "paragraph",
-        "text": "Los antidepresivos pueden reducir los síntomas en muchas personas, especialmente en la depresión moderada o grave."
-      },
-      {
-        "type": "paragraph",
-        "text": "Entre las clases habituales se encuentran los inhibidores selectivos de la recaptación de serotonina, los inhibidores de la recaptación de serotonina y noradrenalina y otros fármacos con mecanismos diferentes."
-      },
-      {
-        "type": "paragraph",
-        "text": "Todavía se investiga cómo producen exactamente la mejoría clínica. Sus primeros efectos químicos pueden comenzar con rapidez, pero la mejora del ánimo suele tardar semanas. Esto sugiere que pueden importar los cambios posteriores en la adaptación neuronal, los sistemas de estrés y la plasticidad."
-      },
-      {
-        "type": "paragraph",
-        "text": "Los antidepresivos no son mágicos ni sustituyen la personalidad. Algunas personas responden bien. Otras lo hacen parcialmente. Algunas no responden al primer medicamento. Pueden producirse efectos secundarios."
-      },
-      {
-        "type": "paragraph",
-        "text": "Las decisiones sobre medicación deben tomarse con profesionales clínicos cualificados, especialmente cuando los síntomas son graves, complejos o van acompañados de riesgos para la seguridad de la persona."
-      },
-      {
-        "type": "heading",
-        "text": "Ejercicio, sueño y apoyo social"
-      },
-      {
-        "type": "paragraph",
-        "text": "Los factores de apoyo pueden importar."
+        "text": "La psicoterapia y los medicamentos pueden ayudar. Comenta tus preferencias, los efectos adversos y el seguimiento con el profesional que te atiende. Suspender un antidepresivo de golpe puede provocar síntomas de retirada. Consulta antes cualquier cambio con quien te lo recetó. [Instituto Nacional de la Salud Mental: medicamentos para la salud mental](https://www.nimh.nih.gov/health/topics/mental-health-medications) [NICE NG222 · Evaluación y tratamiento de la depresión en adultos](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)"
       },
       {
         "type": "paragraph",
         "text": "Una revisión de 218 estudios aleatorizados indica que el ejercicio puede aliviar los síntomas depresivos. La confianza en las estimaciones varió y a menudo fue baja. Prevenir la aparición de depresión es una cuestión distinta. [Revisión de ensayos sobre ejercicio](https://pubmed.ncbi.nlm.nih.gov/38355154/)"
       },
       {
-        "type": "paragraph",
-        "text": "Las rutinas de sueño pueden favorecer la regulación emocional. Los vínculos sociales pueden reducir el aislamiento y ayudar a conservar puntos de apoyo durante la recuperación. También pueden importar la alimentación, la exposición a la luz diurna, la reducción del consumo problemático de alcohol y el tratamiento de otras enfermedades."
-      },
-      {
-        "type": "paragraph",
-        "text": "Son factores de apoyo, no pruebas de valor moral."
-      },
-      {
-        "type": "paragraph",
-        "text": "Una persona con depresión puede saber que el ejercicio o la compañía podrían ayudarla y, aun así, encontrarlos extremadamente difíciles. Esa dificultad forma parte de la enfermedad."
-      },
-      {
         "type": "heading",
-        "text": "Depresión resistente al tratamiento"
+        "text": "Si persisten los síntomas"
       },
       {
         "type": "paragraph",
-        "text": "Algunos casos de depresión no responden adecuadamente a los tratamientos de primera línea."
-      },
-      {
-        "type": "paragraph",
-        "text": "La depresión resistente al tratamiento suele referirse a la persistencia de los síntomas pese a intentos de tratamiento adecuados, aunque las definiciones varían."
-      },
-      {
-        "type": "paragraph",
-        "text": "Las opciones pueden incluir cambiar o combinar medicamentos, añadir psicoterapia, abordar problemas del sueño u otras enfermedades y valorar tratamientos especializados."
-      },
-      {
-        "type": "paragraph",
-        "text": "La estimulación magnética transcraneal, o EMT, utiliza pulsos magnéticos para estimular regiones cerebrales específicas y se emplea en algunas formas de depresión."
-      },
-      {
-        "type": "paragraph",
-        "text": "La terapia electroconvulsiva, o TEC, es uno de los tratamientos más eficaces para la depresión grave, especialmente cuando los síntomas ponen en peligro la vida, son psicóticos o resisten otros tratamientos. La TEC moderna se realiza bajo supervisión médica y con anestesia, no como las imágenes aterradoras que suelen mostrar las películas antiguas."
+        "text": "Si los síntomas persisten, el profesional puede revisar el diagnóstico y los tratamientos anteriores. En algunos casos, un equipo especializado puede considerar la estimulación cerebral. Los posibles beneficios, riesgos y requisitos prácticos varían según el tratamiento. [Instituto Nacional de la Salud Mental: terapias de estimulación cerebral](https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies)"
       },
       {
         "type": "paragraph",
         "text": "En Estados Unidos, la FDA ha autorizado la esketamina nasal para adultos con depresión resistente al tratamiento. La ketamina está autorizada como anestésico. Su uso para la depresión queda fuera de la indicación aprobada. Ambas requieren evaluación y seguimiento especializados. [Ficha de la FDA](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf) [La FDA sobre la ketamina](https://www.fda.gov/drugs/news-events-human-drugs/understanding-current-use-ketamine-emerging-areas-therapeutic-interest-06272024)"
-      },
-      {
-        "type": "paragraph",
-        "text": "Estos tratamientos deben abordarse con profesionales cualificados porque sus beneficios, riesgos e idoneidad varían."
-      },
-      {
-        "type": "heading",
-        "text": "Lo que la ciencia todavía no comprende"
-      },
-      {
-        "type": "paragraph",
-        "text": "La investigación sobre la depresión ha avanzado enormemente, pero siguen abiertas preguntas importantes."
-      },
-      {
-        "type": "paragraph",
-        "text": "Los científicos aún no disponen de una prueba biológica que diagnostique la depresión en todas las personas. No comprenden por completo por qué alguien responde a un tratamiento y otra persona no. Tampoco tienen todavía un mapa completo que vincule cada patrón de síntomas con un mecanismo cerebral concreto."
-      },
-      {
-        "type": "paragraph",
-        "text": "Puede que, con el tiempo, la depresión se comprenda mejor como un grupo de trastornos relacionados que como una sola enfermedad con una única causa."
-      },
-      {
-        "type": "paragraph",
-        "text": "Esa incertidumbre no es un fracaso. Es la frontera del conocimiento."
-      },
-      {
-        "type": "paragraph",
-        "text": "La buena ciencia puede afirmar ambas cosas a la vez: la depresión es real y tiene relevancia biológica, y su biología sigue siendo más compleja que cualquier lema sencillo."
-      },
-      {
-        "type": "heading",
-        "text": "Recuperación"
-      },
-      {
-        "type": "paragraph",
-        "text": "Un cerebro con depresión no es un cerebro destruido."
-      },
-      {
-        "type": "paragraph",
-        "text": "Los síntomas pueden mejorar. Se puede recuperar el funcionamiento. El placer puede volver. La concentración puede restablecerse. El sueño puede estabilizarse. Las personas pueden reconstruir su vida después de episodios graves."
-      },
-      {
-        "type": "paragraph",
-        "text": "La recuperación puede incluir terapia, medicación, apoyo social, cambios de hábitos, atención médica, ayuda en crisis o tratamientos avanzados. Puede ser rápida para algunas personas y lenta para otras."
-      },
-      {
-        "type": "paragraph",
-        "text": "El mensaje científico más importante es también el más humano."
-      },
-      {
-        "type": "paragraph",
-        "text": "La depresión no es un defecto de carácter."
-      },
-      {
-        "type": "paragraph",
-        "text": "Es un trastorno serio y tratable que implica el cerebro, el cuerpo, la mente y el mundo que rodea a la persona."
-      },
-      {
-        "type": "paragraph",
-        "text": "Comprender esa complejidad no hace que la depresión sea menos real."
-      },
-      {
-        "type": "paragraph",
-        "text": "Hace más fácil imaginar la recuperación."
       }
     ],
     "sources": [
@@ -149456,44 +148679,27 @@
         "url": "https://www.nature.com/articles/s41380-022-01661-0"
       },
       {
-        "label": "Nature Reviews Neuroscience: neurobiología de la depresión",
+        "label": "Nature Reviews Neuroscience · Sistemas neuroinmunitarios y depresión",
         "url": "https://www.nature.com/articles/nrn.2016.69"
       },
       {
-        "label": "JAMA Psychiatry: asociación entre ejercicio y depresión",
+        "label": "JAMA Psychiatry · Actividad física y riesgo de depresión",
         "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2790780"
+      },
+      {
+        "label": "Estudio de resonancia estructural · Variaciones individuales en la depresión",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37579934/"
+      },
+      {
+        "label": "NICE NG222 · Evaluación y tratamiento de la depresión en adultos",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      },
+      {
+        "label": "Metaanálisis · Procesamiento de recompensas en la depresión",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29921146/"
       }
     ],
-    "faq": [
-      {
-        "question": "¿Puede diagnosticarse la depresión con una imagen cerebral?",
-        "answer": "No. Las técnicas de imagen cerebral son valiosas para investigar, pero la depresión se diagnostica mediante una evaluación clínica de los síntomas, su duración, la afectación del funcionamiento, los antecedentes y los factores de seguridad."
-      },
-      {
-        "question": "¿La depresión es solo un desequilibrio químico?",
-        "answer": "No. Neurotransmisores como la serotonina, la dopamina y la noradrenalina importan, pero la depresión implica interacciones complejas entre circuitos cerebrales, biología del estrés, genética, entorno, sueño y experiencia vital."
-      },
-      {
-        "question": "¿Qué áreas cerebrales intervienen en la depresión?",
-        "answer": "La investigación estudia a menudo la corteza prefrontal, la corteza cingulada anterior, la amígdala, el hipocampo, el cuerpo estriado y las redes de gran escala implicadas en la recompensa, la memoria, la emoción, la atención y el estrés."
-      },
-      {
-        "question": "¿Por qué la depresión reduce la motivación y el placer?",
-        "answer": "La depresión puede afectar a los sistemas de recompensa y estrés, haciendo que actividades normalmente significativas resulten menos gratificantes y dificultando la planificación, el esfuerzo y la concentración."
-      },
-      {
-        "question": "¿Los antidepresivos actúan de inmediato?",
-        "answer": "Sus primeros efectos químicos pueden comenzar con rapidez, pero la mejoría de los síntomas suele tardar semanas, lo que sugiere la intervención de procesos posteriores de adaptación y plasticidad cerebral."
-      },
-      {
-        "question": "¿Qué es la depresión resistente al tratamiento?",
-        "answer": "En general, se refiere a una depresión que no mejora adecuadamente después de suficientes intentos de tratamiento, aunque las definiciones varían y puede ser necesaria atención especializada."
-      },
-      {
-        "question": "¿Es posible recuperarse de la depresión?",
-        "answer": "Sí. La depresión es tratable, y muchas personas mejoran con psicoterapia, medicación, cambios de apoyo, tratamientos de estimulación cerebral o combinaciones de cuidados."
-      }
-    ]
+    "faq": []
   },
   {
     "locale": "fr",
@@ -149506,14 +148712,14 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "DÉPRESSION : QUE SE PASSE-T-IL VRAIMENT DANS LE CERVEAU ?",
-    "excerpt": "La dépression n’est ni une tristesse ordinaire ni un simple déséquilibre chimique. Elle implique l’humeur, la récompense, le stress, le sommeil, la mémoire, la motivation et des réseaux cérébraux qui varient selon les personnes.",
+    "title": "Dépression et cerveau : que montre une IRM ?",
+    "excerpt": "L’imagerie révèle des tendances à l’échelle d’un groupe. Le diagnostic de dépression tient compte du sommeil, de la perte d’intérêt, du quotidien et de la sécurité.",
     "headlineHighlights": {
-      "red": "DÉPRESSION",
-      "gold": "DANS LE CERVEAU"
+      "red": "Dépression",
+      "gold": "cerveau"
     },
-    "seoTitle": "Dépression et cerveau : ce que montre vraiment la science",
-    "description": "Symptômes, réseaux de l’humeur, sérotonine, stress, sommeil, neuroplasticité et traitements : comprendre les liens entre dépression et cerveau.",
+    "seoTitle": "Dépression et cerveau : que montre une IRM ?",
+    "description": "L’imagerie révèle des tendances à l’échelle d’un groupe. Le diagnostic de dépression tient compte du sommeil, de la perte d’intérêt, du quotidien et de la sécurité.",
     "keywords": [
       "dépression cerveau",
       "dépression sérotonine",
@@ -149522,7 +148728,7 @@
       "dépression résistante traitements",
       "symptômes dépression"
     ],
-    "searchIntent": "Comprendre les mécanismes cérébraux de la dépression, les limites de l’imagerie et de l’explication par un déséquilibre chimique, ainsi que les traitements et les possibilités de rétablissement.",
+    "searchIntent": "L’imagerie révèle des tendances à l’échelle d’un groupe. Le diagnostic de dépression tient compte du sommeil, de la perte d’intérêt, du quotidien et de la sécurité.",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-08",
@@ -149538,443 +148744,63 @@
       },
       {
         "type": "paragraph",
-        "text": "Sur le plan clinique, la [dépression](https://www.who.int/news-room/fact-sheets/detail/depression) est un trouble psychique impliquant des changements persistants de l’humeur, de l’intérêt, de l’énergie, du sommeil, de l’appétit, de la concentration, des mouvements, de l’estime de soi et, parfois, des pensées liées à la mort. Le diagnostic dépend d’un ensemble de symptômes, de leur durée, de leur retentissement et d’une évaluation clinique, et non d’une seule émotion ou d’une seule image du cerveau."
-      },
-      {
-        "type": "paragraph",
-        "text": "Parler de « dépression et cerveau » est utile, car la dépression est biologique autant que psychologique et sociale. Mais cette expression peut aussi tromper si elle donne l’impression qu’un unique interrupteur est en panne."
-      },
-      {
-        "type": "paragraph",
-        "text": "La dépression n’est pas un simple déséquilibre chimique. Elle n’est pas identique chez tous. Et même lorsque l’imagerie cérébrale révèle des différences entre groupes, ces images ne permettent pas à elles seules de diagnostiquer une personne."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’image principale fournie est une métaphore visuelle simplifiée. Les mentions opposant un cerveau « sain » à un cerveau « déprimé » ne doivent pas être interprétées comme des faits diagnostiques littéraux. La dépression varie considérablement selon les personnes, et une seule image cérébrale ne permet pas de poser un diagnostic clinique."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pour d’autres éclairages scientifiques de PRESDA, découvrez [pourquoi nous rêvons](/articles/why-do-we-dream/) et [Charles Darwin et la théorie de l’évolution](/articles/charles-darwin-theory-of-evolution/)."
+        "text": "Si vous pensez risquer de vous faire du mal dans l’immédiat, appelez les urgences locales ou une ligne de crise dès maintenant. Vous pouvez demander de l’aide sans attendre deux semaines. Parlez de vos difficultés à une personne de confiance et contactez un professionnel de santé. [OMS, comprendre la dépression](https://www.who.int/news-room/fact-sheets/detail/depression)"
       },
       {
         "type": "heading",
-        "text": "La dépression sur le plan clinique"
+        "text": "Ce que mesure une IRM"
       },
       {
         "type": "paragraph",
-        "text": "Une dépression caractérisée dépasse une mauvaise semaine."
+        "text": "Imaginez deux personnes qui ont cessé de jouer de la musique. La première a du mal à s’y mettre mais prend plaisir à jouer dès les premières notes. La seconde attend ce moment avec envie puis éprouve peu de plaisir en jouant. Un même changement d’habitude peut recouvrir des expériences différentes. Les chercheurs étudient séparément l’anticipation et la réaction à une récompense. [Méta-analyse · Traitement de la récompense dans la dépression](https://pubmed.ncbi.nlm.nih.gov/29921146/)"
       },
       {
         "type": "paragraph",
-        "text": "Des références médicales comme l’Organisation mondiale de la santé et le National Institute of Mental Health décrivent un trouble pouvant affecter l’humeur, la pensée, le comportement et le fonctionnement physique."
+        "text": "Une synthèse portant sur 38 études par IRM fonctionnelle et 12 études de l’activité électrique cérébrale a examiné ce processus. En IRM, les groupes souffrant de dépression présentaient en moyenne une activité plus faible dans le striatum au moment où ils apprenaient le résultat lié à la récompense. Cette observation concerne un instant précis de la tâche. Elle ne révèle pas ce que ressent chacun des deux musiciens. [Méta-analyse · Traitement de la récompense dans la dépression](https://pubmed.ncbi.nlm.nih.gov/29921146/)"
       },
       {
         "type": "paragraph",
-        "text": "Les symptômes fréquents comprennent une humeur durablement dépressive, la perte d’intérêt ou de plaisir, la fatigue, des modifications du sommeil ou de l’appétit, des difficultés de concentration, un sentiment de dévalorisation ou une culpabilité excessive, un ralentissement ou une agitation des mouvements, et des pensées récurrentes de mort ou d’automutilation."
-      },
-      {
-        "type": "paragraph",
-        "text": "Tout le monde ne présente pas tous les symptômes. Certaines personnes dorment trop ; d’autres ne parviennent pas à dormir. Certaines perdent l’appétit ; d’autres mangent davantage. Certaines paraissent visiblement ralenties ; d’autres continuent à fonctionner en apparence tout en luttant intérieurement."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cette diversité explique en partie pourquoi on ne peut réduire la dépression à un seul schéma caricatural du cerveau."
+        "text": "L’IRM structurelle étudie l’anatomie. Dans une étude incluant 187 personnes souffrant de dépression, les régions où le volume de matière grise s’écartait nettement des valeurs de référence variaient selon les individus. L’image en deux parties qui ouvre cet article est une illustration. On ne peut pas diagnostiquer une dépression en comparant une IRM à l’une de ses moitiés. [Étude par IRM structurelle · Variations individuelles dans la dépression](https://pubmed.ncbi.nlm.nih.gov/37579934/)"
       },
       {
         "type": "heading",
-        "text": "Tristesse et dépression : quelle différence ?"
+        "text": "De quoi parler en consultation ?"
       },
       {
         "type": "paragraph",
-        "text": "La tristesse est une émotion humaine normale."
+        "text": "Des exemples concrets peuvent aider. Depuis quand est-il plus difficile de travailler, d’étudier, de prendre soin de vous ou de voir vos proches ? Votre sommeil, votre appétit ou votre concentration ont-ils changé ? Signalez les épisodes passés, vos médicaments et toute pensée de vous faire du mal. Des troubles de la thyroïde peuvent notamment provoquer des symptômes similaires. [National Institute of Mental Health : dépression](https://www.nimh.nih.gov/health/topics/depression) [NICE NG222 · Évaluation et traitement de la dépression chez l’adulte](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)"
       },
       {
         "type": "paragraph",
-        "text": "On peut être triste après une perte, un conflit, une déception ou un épuisement. La tristesse peut être douloureuse sans constituer un trouble."
-      },
-      {
-        "type": "paragraph",
-        "text": "La dépression clinique se distingue par des symptômes persistants, associés entre eux et perturbant la vie quotidienne. Elle peut apparaître sans cause extérieure évidente, ou se développer après un stress, un deuil, une maladie, un traumatisme ou un changement majeur de vie."
-      },
-      {
-        "type": "paragraph",
-        "text": "Le professionnel examine la durée, la gravité, le retentissement, les antécédents médicaux, les médicaments, la consommation de substances, les autres troubles psychiques et les risques pour la sécurité de la personne."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’objectif n’est pas de transformer chaque sentiment de tristesse en diagnostic. Il est de reconnaître quand un ensemble de manifestations dépasse la tristesse ordinaire et nécessite des soins."
+        "text": "Le soignant pourra aussi demander si vous avez connu des périodes d’euphorie ou d’énergie inhabituelle. Ces antécédents aident à déterminer si l’épisode dépressif pourrait relever d’un [trouble bipolaire](/articles/bipolar-disorder-mood-episodes-science/), ce qui peut modifier le choix du traitement. [NICE NG222 · Évaluation et traitement de la dépression chez l’adulte](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)"
       },
       {
         "type": "heading",
-        "text": "Ce que montre réellement l’imagerie cérébrale"
+        "text": "Distinguer les causes et les effets du traitement"
       },
       {
         "type": "paragraph",
-        "text": "L’imagerie cérébrale a aidé les chercheurs à étudier la dépression, mais elle a ses limites."
+        "text": "Des facteurs sociaux, psychologiques et biologiques interviennent dans la dépression. Les chercheurs étudient la sérotonine ainsi que les liens entre systèmes nerveux et immunitaire. Une amélioration sous antidépresseur ne prouve pas qu’un manque de sérotonine a causé les symptômes. Les études de traitement évaluent le bien-être, la vie quotidienne et les effets indésirables. [OMS, comprendre la dépression](https://www.who.int/news-room/fact-sheets/detail/depression) [Molecular Psychiatry : théorie sérotoninergique de la dépression, synthèse systématique des revues de la littérature](https://www.nature.com/articles/s41380-022-01661-0) [Nature Reviews Neuroscience · Systèmes neuro-immunitaires et dépression](https://www.nature.com/articles/nrn.2016.69)"
       },
       {
         "type": "paragraph",
-        "text": "Les études par IRM, IRM fonctionnelle et tomographie par émission de positons peuvent montrer des différences de structure, d’activité, de connectivité et de métabolisme entre des groupes de personnes dépressives et des groupes témoins."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les chercheurs ont étudié des régions et des circuits impliqués dans les émotions, la récompense, la mémoire, l’attention et la régulation du stress. Cela comprend le cortex préfrontal, le cortex cingulaire antérieur, l’amygdale, l’hippocampe, le striatum et les réseaux qui coordonnent l’attention et la pensée intérieure."
-      },
-      {
-        "type": "paragraph",
-        "text": "Mais des moyennes de groupe ne sont pas un diagnostic individuel."
-      },
-      {
-        "type": "paragraph",
-        "text": "Deux personnes dépressives peuvent présenter des symptômes et des profils biologiques différents. Une personne non dépressive peut partager certaines caractéristiques d’imagerie observées dans les échantillons de recherche. L’imagerie est donc un outil puissant pour la recherche, pas un test clinique simple répondant « dépressif » ou « non dépressif »."
-      },
-      {
-        "type": "paragraph",
-        "text": "Des neurosciences rigoureuses maintiennent clairement cette distinction."
-      },
-      {
-        "type": "heading",
-        "text": "Les réseaux cérébraux de l’humeur et du stress"
-      },
-      {
-        "type": "paragraph",
-        "text": "Le cerveau ne commande pas l’humeur depuis un minuscule « centre de la dépression »."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’humeur dépend de réseaux qui interagissent."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les circuits de la récompense contribuent à déterminer si une activité paraît motivante ou agréable. Ils impliquent des voies liées à la dopamine et des régions comme le striatum."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les circuits de la mémoire et des émotions relient l’expérience présente aux apprentissages passés, à la peur, au deuil, à la menace et au sens donné aux événements. L’amygdale et l’hippocampe sont souvent étudiés dans ce contexte."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les régions préfrontales participent à la planification, à la prise de décision, à l’attention, à la régulation émotionnelle et à la souplesse de la pensée."
-      },
-      {
-        "type": "paragraph",
-        "text": "De vastes réseaux, comme le réseau du mode par défaut, le réseau de saillance et les réseaux de contrôle exécutif, coordonnent la pensée centrée sur soi, l’attention aux signaux importants et le contrôle orienté vers un objectif."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dans la dépression, les chercheurs observent souvent une activité ou une connectivité modifiée dans certains de ces systèmes. Mais le profil n’est pas identique chez tous."
-      },
-      {
-        "type": "heading",
-        "text": "Sérotonine, dopamine et noradrénaline"
-      },
-      {
-        "type": "paragraph",
-        "text": "On explique souvent la dépression par un manque de sérotonine."
-      },
-      {
-        "type": "paragraph",
-        "text": "C’est trop simple."
-      },
-      {
-        "type": "paragraph",
-        "text": "La sérotonine, la dopamine et la noradrénaline sont des neurotransmetteurs impliqués dans l’humeur, la récompense, la vigilance, le sommeil, l’appétit, l’apprentissage et bien d’autres fonctions. De nombreux antidépresseurs agissent sur ces systèmes, particulièrement sur la transmission des signaux de la sérotonine et de la noradrénaline."
-      },
-      {
-        "type": "paragraph",
-        "text": "Mais on ne peut expliquer entièrement la dépression par le faible niveau d’une seule substance, comme on mesure une glycémie basse."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’ancien récit du déséquilibre chimique a contribué à réduire la stigmatisation en montrant que la dépression n’est pas une faute morale. Les neurosciences actuelles la considèrent toutefois comme un trouble complexe impliquant les circuits cérébraux, la biologie du stress, la génétique, l’environnement, des hypothèses inflammatoires, la cognition, le sommeil, la neuroplasticité et le contexte social."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les antidépresseurs peuvent aider de nombreuses personnes, mais cela ne prouve pas que la dépression soit causée uniquement par le manque d’un neurotransmetteur."
-      },
-      {
-        "type": "heading",
-        "text": "Les hormones du stress et le corps"
-      },
-      {
-        "type": "paragraph",
-        "text": "La dépression est liée aux systèmes corporels de réponse au stress."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’axe hypothalamo-hypophyso-surrénalien, souvent abrégé en axe HPA d’après l’anglais, contribue à réguler ces réponses. Le cortisol est l’une des hormones importantes de ce système."
-      },
-      {
-        "type": "paragraph",
-        "text": "Le stress chronique peut affecter le sommeil, les signaux immunitaires, le métabolisme, la mémoire et la régulation émotionnelle. Des recherches ont observé des modifications de l’axe HPA chez certaines personnes dépressives, mais pas dans tous les cas."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cela aide à comprendre pourquoi la dépression peut se ressentir physiquement."
-      },
-      {
-        "type": "paragraph",
-        "text": "Elle ne se résume pas à une pensée triste. Elle peut comprendre fatigue, douleurs, changements d’appétit, perturbations du sommeil, ralentissement des mouvements et impression que le corps reste bloqué dans la menace ou la mise à l’arrêt."
-      },
-      {
-        "type": "heading",
-        "text": "Génétique, environnement et vécu"
-      },
-      {
-        "type": "paragraph",
-        "text": "La dépression résulte généralement de facteurs qui interagissent."
-      },
-      {
-        "type": "paragraph",
-        "text": "La génétique peut influencer la vulnérabilité, mais aucun « gène de la dépression » unique ne détermine le destin."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’environnement compte. Traumatisme, stress chronique, isolement, pauvreté, discrimination, maladie, deuil, antécédents familiaux et transitions majeures de vie peuvent tous contribuer au risque."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’expérience façonne le cerveau, et le cerveau façonne la manière dont l’expérience est traitée."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cette relation circulaire explique en partie pourquoi la dépression n’est ni purement biologique ni purement psychologique. Elle est les deux, et davantage encore."
-      },
-      {
-        "type": "heading",
-        "text": "Sommeil et dépression"
-      },
-      {
-        "type": "paragraph",
-        "text": "Sommeil et dépression sont étroitement liés."
-      },
-      {
-        "type": "paragraph",
-        "text": "Certaines personnes dépressives souffrent d’insomnie. D’autres dorment beaucoup plus que d’habitude et restent épuisées. Les horaires de sommeil, l’organisation du sommeil paradoxal et les rythmes circadiens peuvent tous être perturbés."
-      },
-      {
-        "type": "paragraph",
-        "text": "Un mauvais sommeil peut aggraver l’humeur, la concentration et la régulation émotionnelle. La dépression peut aussi compliquer le maintien d’un sommeil de qualité."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cette relation réciproque importe en clinique : améliorer le sommeil fait souvent partie du rétablissement, même lorsqu’il n’explique pas à lui seul l’ensemble de la maladie."
-      },
-      {
-        "type": "heading",
-        "text": "La neuroplasticité"
-      },
-      {
-        "type": "paragraph",
-        "text": "La neuroplasticité désigne la capacité du cerveau à se modifier sous l’effet de l’expérience, de l’apprentissage, du stress et des traitements."
-      },
-      {
-        "type": "paragraph",
-        "text": "La recherche sur la dépression étudie de plus en plus la manière dont le stress chronique et les troubles de l’humeur peuvent affecter la plasticité des circuits liés aux émotions, à la récompense et à la cognition."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cela ne signifie pas qu’il suffise de penser autrement pour sortir de la dépression."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cela signifie que le cerveau d’une personne dépressive n’est pas figé pour toujours. Psychothérapie, médicaments, amélioration du sommeil, activité physique, liens sociaux, traitements de stimulation cérébrale et temps peuvent interagir avec sa capacité d’adaptation."
-      },
-      {
-        "type": "paragraph",
-        "text": "Le rétablissement est possible, mais le chemin n’est pas le même pour tous."
-      },
-      {
-        "type": "heading",
-        "text": "Motivation, concentration et plaisir"
-      },
-      {
-        "type": "paragraph",
-        "text": "L’un des aspects les plus cruels de la dépression est qu’elle peut attaquer les ressources nécessaires au rétablissement."
-      },
-      {
-        "type": "paragraph",
-        "text": "Lorsque les circuits de la récompense et les systèmes de stress sont perturbés, des activités agréables peuvent cesser de procurer du plaisir. C’est l’anhédonie."
-      },
-      {
-        "type": "paragraph",
-        "text": "Lorsque les systèmes d’attention et de contrôle exécutif sont mis à mal, lire, travailler, planifier ou décider peut devenir inhabituellement difficile."
-      },
-      {
-        "type": "paragraph",
-        "text": "Lorsque le sommeil est perturbé, la concentration se dégrade davantage."
-      },
-      {
-        "type": "paragraph",
-        "text": "Lorsque l’autocritique devient répétitive, l’esprit peut s’enfermer dans des boucles de culpabilité ou de désespoir."
-      },
-      {
-        "type": "paragraph",
-        "text": "C’est pourquoi dire à une personne dépressive de « faire un effort » méconnaît le trouble. La dépression peut affecter directement les systèmes impliqués dans l’effort, le plaisir et la planification."
-      },
-      {
-        "type": "heading",
-        "text": "La psychothérapie"
-      },
-      {
-        "type": "paragraph",
-        "text": "La psychothérapie est un traitement de la dépression dont l’efficacité est étayée par la recherche."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les différentes approches peuvent aider de différentes manières. La thérapie cognitivo-comportementale travaille sur les schémas de pensée et de comportement. La thérapie interpersonnelle s’intéresse aux relations et aux rôles dans la vie. L’activation comportementale aide à reconstruire des habitudes d’activité susceptibles de rétablir des sources de satisfaction et une organisation quotidienne."
-      },
-      {
-        "type": "paragraph",
-        "text": "Suivre une thérapie ne signifie pas que la dépression est imaginaire."
-      },
-      {
-        "type": "paragraph",
-        "text": "Parler, apprendre, pratiquer de nouveaux comportements et élaborer son vécu peuvent modifier la manière dont le cerveau anticipe, réagit et régule les émotions."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dans une dépression légère à modérée, la psychothérapie peut être utilisée seule. Dans une dépression plus sévère, elle peut être associée à des médicaments ou à d’autres traitements."
-      },
-      {
-        "type": "heading",
-        "text": "Les antidépresseurs"
-      },
-      {
-        "type": "paragraph",
-        "text": "Les antidépresseurs peuvent réduire les symptômes chez de nombreuses personnes, notamment dans les dépressions modérées à sévères."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les classes courantes comprennent les inhibiteurs sélectifs de la recapture de la sérotonine, les inhibiteurs de la recapture de la sérotonine et de la noradrénaline, ainsi que d’autres médicaments aux mécanismes différents."
-      },
-      {
-        "type": "paragraph",
-        "text": "La manière exacte dont les antidépresseurs produisent une amélioration clinique reste étudiée. Leurs premiers effets chimiques peuvent commencer rapidement, mais l’amélioration de l’humeur prend souvent plusieurs semaines. Cela suggère l’importance possible de changements ultérieurs dans l’adaptation neuronale, les systèmes du stress et la plasticité."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les antidépresseurs ne sont ni magiques ni des remplacements de personnalité. Certaines personnes répondent bien, d’autres partiellement. Certaines ne répondent pas au premier médicament. Des effets indésirables sont possibles."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les décisions médicamenteuses doivent être prises avec des professionnels qualifiés, particulièrement lorsque les symptômes sont sévères, complexes ou accompagnés de risques pour la sécurité de la personne."
-      },
-      {
-        "type": "heading",
-        "text": "Activité physique, sommeil et soutien social"
-      },
-      {
-        "type": "paragraph",
-        "text": "Les facteurs de soutien peuvent compter."
+        "text": "La psychothérapie et les médicaments peuvent aider. Discutez de vos préférences, des effets indésirables et du suivi avec votre soignant. Un arrêt brutal des antidépresseurs peut provoquer des symptômes de sevrage. Consultez le prescripteur avant toute modification. [National Institute of Mental Health : médicaments en santé mentale](https://www.nimh.nih.gov/health/topics/mental-health-medications) [NICE NG222 · Évaluation et traitement de la dépression chez l’adulte](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)"
       },
       {
         "type": "paragraph",
         "text": "Une synthèse de 218 études randomisées indique que l’exercice peut atténuer les symptômes dépressifs. Le degré de confiance dans les estimations varie et reste souvent faible. La prévention de la dépression est une autre question. [Synthèse des essais sur l’exercice](https://pubmed.ncbi.nlm.nih.gov/38355154/)"
       },
       {
-        "type": "paragraph",
-        "text": "Des habitudes de sommeil régulières peuvent soutenir la régulation émotionnelle. Les liens sociaux peuvent réduire l’isolement et aider à conserver des repères pendant le rétablissement. L’alimentation, l’exposition à la lumière du jour, la réduction des consommations problématiques d’alcool et le traitement des maladies physiques peuvent aussi compter."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ce sont des soutiens, pas des épreuves morales."
-      },
-      {
-        "type": "paragraph",
-        "text": "Une personne dépressive peut savoir que l’activité physique ou les relations pourraient l’aider tout en les trouvant extrêmement difficiles. Cette difficulté fait partie de la maladie."
-      },
-      {
         "type": "heading",
-        "text": "La dépression résistante aux traitements"
+        "text": "Si les symptômes persistent"
       },
       {
         "type": "paragraph",
-        "text": "Certaines dépressions ne répondent pas suffisamment aux traitements de première intention."
-      },
-      {
-        "type": "paragraph",
-        "text": "La dépression résistante désigne généralement des symptômes persistants malgré des essais thérapeutiques adéquats, même si les définitions varient."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les possibilités comprennent un changement de médicament, des associations médicamenteuses, l’ajout d’une psychothérapie, la prise en charge du sommeil ou de maladies physiques et l’examen de traitements spécialisés."
-      },
-      {
-        "type": "paragraph",
-        "text": "La stimulation magnétique transcrânienne, ou TMS, utilise des impulsions magnétiques pour stimuler des régions cérébrales ciblées et intervient dans certaines formes de dépression."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’électroconvulsivothérapie, ou ECT, est l’un des traitements les plus efficaces de la dépression sévère, notamment lorsque les symptômes mettent la vie en danger, comportent des manifestations psychotiques ou résistent à d’autres traitements. L’ECT moderne se pratique sous surveillance médicale et anesthésie, loin des images effrayantes souvent montrées dans les films anciens."
+        "text": "Si les symptômes persistent, le médecin peut réexaminer le diagnostic et les traitements déjà essayés. Dans certains cas, une équipe spécialisée peut envisager une stimulation cérébrale. Les bénéfices attendus, les risques et les contraintes varient selon la méthode. [National Institute of Mental Health : traitements de stimulation cérébrale](https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies)"
       },
       {
         "type": "paragraph",
         "text": "Aux États-Unis, la FDA a autorisé l’eskétamine par voie nasale chez les adultes souffrant de dépression résistante aux traitements. La kétamine est autorisée en anesthésie. Son utilisation contre la dépression se fait hors indication. Ces traitements nécessitent une évaluation et un suivi spécialisés. [Notice de la FDA](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf) [La FDA sur la kétamine](https://www.fda.gov/drugs/news-events-human-drugs/understanding-current-use-ketamine-emerging-areas-therapeutic-interest-06272024)"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ces traitements doivent être discutés avec des professionnels qualifiés, car leurs bénéfices, leurs risques et leur pertinence varient."
-      },
-      {
-        "type": "heading",
-        "text": "Ce que la science ne comprend pas encore"
-      },
-      {
-        "type": "paragraph",
-        "text": "La recherche sur la dépression a énormément progressé, mais de grandes questions restent ouvertes."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les scientifiques ne disposent toujours pas d’un test biologique unique permettant de diagnostiquer la dépression chez tous. Ils ne comprennent pas entièrement pourquoi une personne répond à un traitement et une autre non. Ils n’ont pas encore une carte complète reliant chaque profil de symptômes à un mécanisme cérébral précis."
-      },
-      {
-        "type": "paragraph",
-        "text": "La dépression pourrait finalement être mieux comprise comme un ensemble d’affections apparentées que comme une maladie unique ayant une cause unique."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cette incertitude n’est pas un échec. Elle marque la frontière de la recherche."
-      },
-      {
-        "type": "paragraph",
-        "text": "Une science rigoureuse peut affirmer simultanément que la dépression est réelle et possède une dimension biologique, et que cette biologie reste plus complexe que n’importe quel slogan."
-      },
-      {
-        "type": "heading",
-        "text": "Le rétablissement"
-      },
-      {
-        "type": "paragraph",
-        "text": "Le cerveau d’une personne dépressive n’est pas un cerveau irrémédiablement abîmé."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les symptômes peuvent s’améliorer. Le fonctionnement quotidien peut revenir. Le plaisir peut réapparaître. La concentration peut se rétablir. Le sommeil peut se stabiliser. Des personnes reconstruisent leur vie après des épisodes sévères."
-      },
-      {
-        "type": "paragraph",
-        "text": "Le rétablissement peut associer thérapie, médicaments, soutien social, changements d’habitudes de vie, soins médicaux, aide en situation de crise ou traitements avancés. Il peut être rapide pour certains et lent pour d’autres."
-      },
-      {
-        "type": "paragraph",
-        "text": "Le message scientifique le plus important est aussi le plus humain."
-      },
-      {
-        "type": "paragraph",
-        "text": "La dépression n’est pas un défaut de caractère."
-      },
-      {
-        "type": "paragraph",
-        "text": "C’est une affection sérieuse et traitable qui implique le cerveau, le corps, la vie psychique et le monde entourant la personne."
-      },
-      {
-        "type": "paragraph",
-        "text": "Comprendre cette complexité ne rend pas la dépression moins réelle."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cela rend le rétablissement plus facile à envisager."
       }
     ],
     "sources": [
@@ -150007,44 +148833,27 @@
         "url": "https://www.nature.com/articles/s41380-022-01661-0"
       },
       {
-        "label": "Nature Reviews Neuroscience : neurobiologie de la dépression",
+        "label": "Nature Reviews Neuroscience · Systèmes neuro-immunitaires et dépression",
         "url": "https://www.nature.com/articles/nrn.2016.69"
       },
       {
-        "label": "JAMA Psychiatry : association entre activité physique et dépression",
+        "label": "JAMA Psychiatry · Activité physique et risque de dépression",
         "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2790780"
+      },
+      {
+        "label": "Étude par IRM structurelle · Variations individuelles dans la dépression",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37579934/"
+      },
+      {
+        "label": "NICE NG222 · Évaluation et traitement de la dépression chez l’adulte",
+        "url": "https://www.nice.org.uk/guidance/ng222/chapter/recommendations"
+      },
+      {
+        "label": "Méta-analyse · Traitement de la récompense dans la dépression",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29921146/"
       }
     ],
-    "faq": [
-      {
-        "question": "Peut-on diagnostiquer une dépression avec une image du cerveau ?",
-        "answer": "Non. L’imagerie cérébrale est précieuse pour la recherche, mais le diagnostic repose sur une évaluation clinique des symptômes, de leur durée, de leur retentissement, des antécédents et des risques pour la sécurité de la personne."
-      },
-      {
-        "question": "La dépression est-elle un simple déséquilibre chimique ?",
-        "answer": "Non. Des neurotransmetteurs comme la sérotonine, la dopamine et la noradrénaline comptent, mais la dépression implique des interactions complexes entre circuits cérébraux, biologie du stress, génétique, environnement, sommeil et vécu."
-      },
-      {
-        "question": "Quelles régions du cerveau sont impliquées dans la dépression ?",
-        "answer": "La recherche étudie souvent le cortex préfrontal, le cortex cingulaire antérieur, l’amygdale, l’hippocampe, le striatum et de vastes réseaux impliqués dans la récompense, la mémoire, les émotions, l’attention et le stress."
-      },
-      {
-        "question": "Pourquoi la dépression réduit-elle la motivation et le plaisir ?",
-        "answer": "La dépression peut affecter les systèmes de récompense et de stress, rendant moins gratifiantes des activités habituellement porteuses de sens et compliquant la planification, l’effort et la concentration."
-      },
-      {
-        "question": "Les antidépresseurs agissent-ils immédiatement ?",
-        "answer": "Leurs premiers effets chimiques peuvent commencer rapidement, mais l’amélioration des symptômes prend souvent plusieurs semaines, ce qui suggère l’intervention ultérieure de l’adaptation cérébrale et de la plasticité."
-      },
-      {
-        "question": "Qu’est-ce qu’une dépression résistante aux traitements ?",
-        "answer": "Ce terme désigne généralement une dépression qui ne s’améliore pas suffisamment après des essais thérapeutiques adéquats. Les définitions varient et une prise en charge spécialisée peut être nécessaire."
-      },
-      {
-        "question": "Peut-on se rétablir d’une dépression ?",
-        "answer": "Oui. La dépression se traite, et de nombreuses personnes vont mieux grâce à la psychothérapie, aux médicaments, à des changements favorables, à la stimulation cérébrale ou à des soins combinés."
-      }
-    ]
+    "faq": []
   },
   {
     "locale": "ar",
