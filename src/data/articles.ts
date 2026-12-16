@@ -8719,18 +8719,18 @@ export const articles: Article[] = [
   {
     "id": "101",
     "slug": "world-most-underrated-countries-to-visit",
-    "title": "THE WORLD’S MOST UNDERRATED COUNTRIES TO VISIT",
-    "seoTitle": "15 Underrated Countries to Visit: Costs and Best Seasons",
+    "title": "15 countries to explore by season, budget and travel time",
+    "seoTitle": "15 countries to explore by season, budget and travel time",
     "metaDescription": "Explore 15 underrated countries with standout experiences, best seasons, realistic daily budget estimates, entry guidance and honest travel trade-offs.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "UNDERRATED",
-      "gold": "COUNTRIES"
+      "red": "15 countries",
+      "gold": "budget"
     },
     "excerpt": "Fifteen countries worth a closer look, with memorable experiences, realistic budgets, the right seasons and the practical details that make a trip work.",
     "category": "Travel",
     "date": "2026-09-17",
-    "lastUpdated": "2026-09-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/world-most-underrated-countries-travel.webp",
     "coverAlt": "Editorial travel composite of mountains, lakes, coastal towns and a traveler beside a destination signpost",
@@ -30114,7 +30114,7 @@ export const articles: Article[] = [
     "coverAlt": "Worker seated beside a humanoid robot in a modern office, representing AI agents and the future of work",
     "homepageImagePosition": "50% 48%",
     "content": [
-      "Will AI agents replace jobs in 2026? The honest answer is more precise than a yes or no. AI agents are already changing how people research, write, code, analyze documents, handle customer requests and manage routine digital work. But the strongest evidence points first to task disruption, not the instant disappearance of entire occupations.",
+      "The International Labour Organization estimated in 2025 that one in four workers worldwide had a job with some exposure to generative AI. That estimate covers tasks a model might perform. It cannot tell us how many people will lose jobs to AI agents in 2026.",
       "That distinction matters for workers, employers and policymakers. A job is usually a bundle of tasks: communication, judgment, routine administration, analysis, coordination, ethics, accountability and relationship-building. AI agents can now handle some of those tasks with impressive speed, but they still need clear goals, good data, human review and responsible deployment.",
       "This PRESDA guide explains what is actually happening with AI replacing jobs in 2026: which tasks are most exposed, which jobs are more likely to be assisted than replaced, what new skills are emerging and why human responsibility still matters. For broader context, read PRESDA's [OpenAI model coverage](/articles/openai-next-gen-model/), our look at [AI elderly care in Japan](/articles/japan-enters-ai-care-era/) and our [AI coverage](/category/ai/).",
       "## Short Answer: AI Agents Replace Tasks Before Whole Jobs",
@@ -30171,7 +30171,7 @@ export const articles: Article[] = [
       "AI agents future of work"
     ],
     "readingTime": "8 min read",
-    "lastUpdated": "2026-09-01",
+    "lastUpdated": "2026-12-16",
     "faq": [
       {
         "question": "Will AI agents replace jobs in 2026?",
@@ -30368,20 +30368,20 @@ export const articles: Article[] = [
     "slug": "xabi-alonso-chelsea-pressure",
     "title": "Xabi Alonso At Chelsea: Tactics, Career & The New Stamford Bridge Era",
     "seoTitle": "Xabi Alonso at Chelsea: Tactics, Career, Record & New Era",
-    "metaDescription": "A verified profile of Xabi Alonso at Chelsea: his tactics, playing career, Leverkusen revolution, Real Madrid spell and early 2026/27 Chelsea signs.",
+    "metaDescription": "How Xabi Alonso’s playing career and his work at Leverkusen shaped his first tactical decisions at Chelsea in 2026.",
     "headlineHighlights": {
       "red": "Xabi Alonso",
       "gold": "Chelsea"
     },
-    "excerpt": "Xabi Alonso's Chelsea project brings one of Europe's most studied young coaches into Stamford Bridge's restless search for structure, control and sustained success.",
+    "excerpt": "How Xabi Alonso’s playing career and his work at Leverkusen shaped his first tactical decisions at Chelsea in 2026.",
     "category": "Sport",
     "date": "2026-05-22",
-    "lastUpdated": "2026-09-03",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/xabi-alonso-chelsea-spotlight-2026.webp",
     "coverAlt": "Xabi Alonso cinematic football poster with Chelsea flag",
     "content": [
-      "Xabi Alonso at Chelsea is no longer a hypothetical. As of September 3, 2026, Chelsea list Alonso as head coach after appointing him on a four-year contract beginning July 1, 2026. The move places one of Europe's most studied tactical managers inside one of the Premier League's most demanding football environments.",
+      "Chelsea appointed Xabi Alonso on a four-year contract starting July 1, 2026. His first decisions at Stamford Bridge offered a test of how much of his approach at Bayer Leverkusen would travel with him.",
       "The attraction is clear. Alonso arrived with the authority of a world-class playing career, a historic Bayer Leverkusen title project, a bruising but instructive Real Madrid spell, and a coaching reputation built around control, positional intelligence and calm authority. Chelsea arrived with talent, money, pressure and the need for a coherent football identity after years of turbulence.",
       "This article separates confirmed facts from interpretation. Alonso's Chelsea appointment, playing honors, Spain career, Leverkusen trophies and early 2026/27 results are supported by official or reputable reporting. Tactical analysis is presented as analysis, not as statistical proof. Early Chelsea form is promising, but a few matches cannot answer whether a long-term rebuild has truly begun.",
       "For wider context, read PRESDA's [Sport coverage](/category/sport/), our profile of [Football's Greatest Generation](/articles/the-last-dance-footballs-greatest-generation/) and the Morocco-era player profiles on [Achraf Hakimi](/articles/achraf-hakimi-king-of-africa/) and [Yassine Bounou](/articles/yassine-bounou-africas-safest-hands/).",
@@ -30503,8 +30503,8 @@ export const articles: Article[] = [
     "readingTime": "12 min read",
     "faq": [
       {
-        "question": "Is Xabi Alonso Chelsea manager in 2026?",
-        "answer": "Yes. Chelsea announced Xabi Alonso as head coach on a four-year contract beginning July 1, 2026."
+        "question": "When did Alonso’s Chelsea contract begin?",
+        "answer": "Chelsea announced a four-year term starting July 1, 2026."
       },
       {
         "question": "What is Xabi Alonso known for tactically?",

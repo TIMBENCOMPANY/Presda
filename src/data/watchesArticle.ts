@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const watchesArticle: Article = {
   "id": "229",
   "slug": "world-most-expensive-watches-2026",
-  "title": "THE WORLD'S MOST EXPENSIVE WATCHES IN 2026",
-  "seoTitle": "Most Expensive Watches in 2026: Prices vs Auction Records",
+  "title": "Ten luxury watches and the difference between asking prices and sales",
+  "seoTitle": "Ten luxury watches and the difference between asking prices and sales",
   "metaDescription": "Ten extraordinary watches, their documented prices and auction results, plus the estimates that do not withstand scrutiny. A sourced luxury guide.",
   "excerpt": "Ten extraordinary watches, their documented prices and auction results, plus the estimates that do not withstand scrutiny. A sourced luxury guide.",
   "category": "Lifestyle",
   "schemaType": "Article",
   "date": "2026-10-10",
-  "lastUpdated": "2026-10-10",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "10 min read",
   "headlineHighlights": {
-    "red": "THE WORLD'S MOST EXPENSIVE",
-    "gold": "WATCHES IN 2026"
+    "red": "watches",
+    "gold": "asking prices"
   },
   "coverImage": "/articles/luxury-watches-ai-editorial-illustration.png",
   "coverAlt": "AI-generated editorial illustration of luxury watches in presentation boxes, not authentic photographs of the listed models",

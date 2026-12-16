@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const paintingsArticle: Article = {
   "id": "238",
   "slug": "world-most-expensive-paintings-ever-sold",
-  "title": "THE WORLD'S MOST EXPENSIVE PAINTINGS EVER SOLD",
-  "seoTitle": "15 Most Expensive Paintings Ever Sold: Verified Prices",
+  "title": "15 major painting sales at auction and in private",
+  "seoTitle": "15 major painting sales at auction and in private",
   "metaDescription": "Explore record painting sales through 11 October 2026, with exact auction prices, qualified private-sale figures, original artwork images and sources.",
   "excerpt": "Explore record painting sales through 11 October 2026, with exact auction prices, qualified private-sale figures, original artwork images and sources.",
   "category": "Lifestyle",
   "schemaType": "Article",
   "date": "2026-10-11",
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "16 min read",
   "headlineHighlights": {
-    "red": "PAINTINGS",
-    "gold": ""
+    "red": "painting sales",
+    "gold": "auction"
   },
   "coverImage": "/articles/paintings-gilded-gallery-ai.png",
   "coverAlt": "AI-generated editorial illustration of an imagined gilded gallery with three painting-like images, not a real exhibition or faithful reproductions of the artworks",
@@ -28,7 +28,7 @@ export const paintingsArticle: Article = {
     "art collecting"
   ],
   "content": [
-    "The surprise goes beyond money. A familiar face, a pair of card players or a field of apparently unstructured paint becomes the meeting point of history, scarcity, scholarship and the ambitions of a handful of collectors. When the auctioneer lowers the hammer, those forces briefly acquire a number.",
+    "Christie’s reported $450,312,500 for Salvator Mundi in 2017, including the buyer’s premium. Comparing that total with a private sale requires knowing which fees, if any, the private figure includes.",
     "That number needs interpretation. This feature, checked through 11 October 2026, brings together fifteen of the highest documented or credibly reported nominal painting-sale prices. It includes public auctions and private transactions, but does not pretend their evidence is identical. The seven auction results below are published totals including buyer’s premium. Private figures retain their qualifications. ",
     "## How to read the ranking",
     "Amounts are historical US dollars, without inflation adjustment. Approximate private figures determine provisional positions, not mathematical certainty: a reported sum near $250 million cannot be treated like an independently disclosed invoice to the dollar. Each work appears once at its selected high-price transaction. For Gauguin, court-documented $210 million evidence replaces the early $300 million story. For Klimt’s Wasserschlangen II, a September 2012 invoice described in a court complaint is distinguished from later reporting that gives 2013. A complaint is a party’s account, not a judicial finding of wrongdoing. Original titles identify the exact objects, especially where an artist painted several versions.",
@@ -67,7 +67,7 @@ export const paintingsArticle: Article = {
     "Its attraction combines the history of modern painting with a conversation across generations of artists. Picasso does not simply reproduce Delacroix; he changes the visual language through which figures and space are organised. That makes the painting an example of cultural continuity as well as artistic disruption.  The work’s historical auction-record status belongs to 2015. Presenting an old record without its date would mislead readers about a market that has continued to change.",
     "## 12. Nu couché, Amedeo Modigliani",
     "Modigliani’s Nu couché, catalogued by Christie’s as 1917–18, achieved $170,405,000 including premium in New York on 9 November 2015. It belonged to The Artist’s Muse evening sale. This is the red-background reclining nude measuring approximately 60 by 92 centimetres, not the larger nude sold at Sotheby’s in 2018. It belongs to the artist’s modernist Parisian work, often grouped under the École de Paris. The catalogue’s object history connects it to the dealer Léopold Zborowski and subsequent Italian collections, providing a more informative context than the sale number alone. [Nu couché: sale evidence](https://www.christies.com/en/stories/modigliani-nu-couche-reclining-nude-leads-a-night-of-records-in-new-york-8e69a9e7b7a946c6b02fe926ebad92a0)",
-    "The figure’s extended contours and the contrast between skin and surrounding colour create a composition that is both direct and highly constructed. Its significance lies within Modigliani’s treatment of the nude, rather than a claim that nudity automatically produces high prices. The exact canvas’s exhibition and collecting history distinguish it from related works. We reproduce the public-domain image that matches this transaction. ",
+    "The elongated figure and red background help identify the work, but similar titles can cause confusion. To check the 2015 sale, match the dimensions and auction date to the Christie’s catalogue before comparing prices.",
     "## 13. Masterpiece, Roy Lichtenstein",
     "Lichtenstein painted Masterpiece in 1962, using the comic-derived language associated with early Pop Art. Its $165 million private sale in 2017 is supported by reporting and by Christie’s later account of Agnes Gund’s collection. Gund used proceeds to establish Art for Justice, with a founding donation of $100 million. That donation should not be confused with the full painting price. The transaction was not a public auction, and no exact closing day is asserted here. The foundation’s catalogue raisonné provides an authoritative image and object record for the specific painting. [Masterpiece: sale evidence](https://press.christies.com/wp-content/uploads/2026/02/5c83866d2577685f188cee75325afd8e.pdf) [Lichtenstein catalogue raisonné](https://www.lichtensteincatalogue.org/catalogue/entry.php?id=418)",
     "The picture’s title is part of its wit. A painting can comment on recognition and success while eventually becoming a trophy in the very market it appears to examine. Its later role in funding criminal-justice reform adds another dimension: a privately owned cultural object can be converted into resources for a public purpose.  Artistic value, a negotiated sale price and the use of sale proceeds remain three related yet different stories.",

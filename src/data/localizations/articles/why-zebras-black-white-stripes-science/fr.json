@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/why-zebras-black-white-stripes-ai-editorial.webp",
     "alt": "Illustration éditoriale par IA d’un zèbre entier aux rayures noires et blanches près de la végétation"
@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Un zèbre semble se signaler à tous. Dans l’herbe, la poussière ou les arbres, ses rayures paraissent impossibles à manquer. Mais l’évolution pose une question plus difficile que leur effet visuel sur nous : quel avantage procurent-elles à l’animal qui les porte ?"
+      "text": "Quand des chercheurs ont couvert des chevaux de couvertures rayées, moins de taons se sont posés sur le tissu qu’avec des couvertures unies, noires ou blanches. En changeant le motif sur un même cheval, ils ont pu mieux isoler l’effet des rayures."
     },
     {
       "type": "heading",
@@ -90,7 +90,7 @@
   ],
   "sources": [
     {
-      "label": "Référence en anglais · Caro et al., PLOS ONE (2019)",
+      "label": "Caro et ses collègues, étude de 2019 sur les taons et les rayures",
       "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831"
     },
     {

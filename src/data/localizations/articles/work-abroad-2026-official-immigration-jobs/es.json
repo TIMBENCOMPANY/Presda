@@ -60,7 +60,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Express Entry gestiona el Programa Federal de Trabajadores Calificados, la Clase de Experiencia Canadiense y el Programa Federal de Oficios Calificados. Los candidatos elegibles crean un perfil con puntos CRS. IRCC emite invitaciones por rondas. Solo quien recibe una invitación presenta la solicitud correspondiente de residencia permanente; entrar en el grupo no autoriza a trabajar. [IRCC: Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html) [IRCC: create an Express Entry profile](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/create-profile.html)"
+      "text": "Express Entry gestiona el Programa Federal de Trabajadores Calificados, la Clase de Experiencia Canadiense y el Programa Federal de Oficios Calificados. Los candidatos elegibles crean un perfil con puntos CRS. IRCC emite invitaciones por rondas. Solo quien recibe una invitación presenta la solicitud correspondiente de residencia permanente; entrar en el grupo no autoriza a trabajar. [Inmigración de Canadá, funcionamiento de Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html) [IRCC: create an Express Entry profile](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/create-profile.html)"
     },
     {
       "type": "paragraph",
@@ -265,7 +265,7 @@
   ],
   "sources": [
     {
-      "label": "IRCC: Express Entry",
+      "label": "Inmigración de Canadá, funcionamiento de Express Entry",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
     },
     {

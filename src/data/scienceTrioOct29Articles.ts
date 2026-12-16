@@ -3,22 +3,22 @@ export const scienceTrioOct29Articles: Article[] = [
   {
     "id": "356",
     "slug": "wild-tiger-mothers-surprising-cub-care-behavior",
-    "title": "Wild Tiger Mothers Reveal Surprising New Behavior",
-    "seoTitle": "Wild Tiger Mothers: Rare Cub-Care Behavior Explained",
+    "title": "Tigresses in Nepal filmed apparently sharing cub care",
+    "seoTitle": "Tigresses in Nepal filmed apparently sharing cub care",
     "metaDescription": "PBS footage from Nepal shows a tigress apparently caring for another mother's cubs. What was observed, what remains uncertain and why it matters.",
     "excerpt": "PBS footage from Nepal shows a tigress apparently caring for another mother's cubs. What was observed, what remains uncertain and why it matters.",
     "category": "Science",
     "schemaType": "NewsArticle",
     "date": "2026-10-29",
-    "lastUpdated": "2026-10-29",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
     "coverImage": "/articles/tiger-mother-cubs-editorial.webp",
     "coverAlt": "Adult tiger resting with three cubs on straw in an enclosure",
     "headlineHighlights": {
-      "red": "Wild Tiger Mothers",
-      "gold": "Surprising New Behavior"
+      "red": "Tigresses",
+      "gold": "Nepal"
     },
     "tags": [
       "Tigers",

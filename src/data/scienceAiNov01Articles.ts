@@ -10,7 +10,7 @@ export const scienceAiNov01Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-01",
-    "lastUpdated": "2026-11-01",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/why-zebras-black-white-stripes-ai-editorial.webp",
@@ -26,7 +26,7 @@ export const scienceAiNov01Articles: Article[] = [
       "Biting flies"
     ],
     "content": [
-      "A zebra seems to advertise itself. Against grass, dust or trees, its stripes look almost impossible to miss. Yet an evolutionary explanation has to answer a harder question than why the pattern looks striking to us: what advantage could it give the animal wearing it?",
+      "When researchers put striped coats on horses, fewer horseflies landed on the fabric than when the same animals wore plain black or white coats. Changing the pattern while keeping the horse the same helped isolate the effect of stripes.",
       "## The short answer: stripes interfere with biting flies",
       "The strongest experimental explanation is that stripes reduce successful landings by biting flies, especially horseflies. In a 2019 study, flies approached zebras and horses, but landed less often on zebras. Striped coats placed on horses also reduced landings on the covered areas. This is protection against landing, not an invisible shield against every insect. [Caro et al., PLOS ONE (2019)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831)",
       "The coats are a crucial part of the experiment. Comparing a horse with a zebra leaves differences in smell, movement and temperament. Changing the pattern worn by the same kind of animal helps isolate the visual effect. The useful question becomes whether a fly can complete its final approach, rather than whether it notices a zebra at all.",

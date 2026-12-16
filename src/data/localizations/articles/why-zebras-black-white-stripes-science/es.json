@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/why-zebras-black-white-stripes-ai-editorial.webp",
     "alt": "Ilustración editorial con IA de una cebra de cuerpo entero con rayas blancas y negras junto a vegetación"
@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Una cebra parece anunciar su presencia. Entre hierba, polvo o árboles, sus rayas resultan difíciles de ignorar. Pero una explicación evolutiva debe responder a una pregunta más exigente que su efecto visual en nosotros: ¿qué ventaja ofrecen al animal que las lleva?"
+      "text": "Los investigadores pusieron mantas de rayas a varios caballos. Se posaron menos tábanos en la tela que cuando esos mismos animales llevaban mantas lisas, blancas o negras. Cambiar el dibujo sin cambiar de caballo ayudó a aislar el efecto de las rayas."
     },
     {
       "type": "heading",
@@ -90,7 +90,7 @@
   ],
   "sources": [
     {
-      "label": "Referencia en inglés · Caro et al., PLOS ONE (2019)",
+      "label": "Caro y colaboradores, estudio de 2019 sobre tábanos y rayas",
       "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0210831"
     },
     {

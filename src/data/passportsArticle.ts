@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const passportsArticle: Article = {
   "id": "227",
   "slug": "world-most-powerful-passports-2026-henley-index",
-  "title": "THE WORLD'S MOST POWERFUL PASSPORTS IN 2026",
-  "seoTitle": "Most Powerful Passports 2026: Henley Rankings and Scores",
+  "title": "Passport rankings in the October 2026 Henley index",
+  "seoTitle": "Passport rankings in the October 2026 Henley index",
   "metaDescription": "The October 9, 2026 Henley ranking: all top 20 positions, African and Arab leaders, Morocco, the US, visa rules and the global mobility gap.",
   "excerpt": "The October 9, 2026 Henley ranking: all top 20 positions, African and Arab leaders, Morocco, the US, visa rules and the global mobility gap.",
   "category": "Travel",
   "schemaType": "NewsArticle",
   "date": "2026-10-10",
-  "lastUpdated": "2026-10-10",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "10 min read",
   "headlineHighlights": {
-    "red": "THE WORLD'S MOST POWERFUL",
-    "gold": "PASSPORTS IN 2026"
+    "red": "Passport",
+    "gold": "October 2026"
   },
   "coverImage": "/articles/passports-2026-ai-editorial-illustration.png",
   "coverAlt": "AI-generated editorial illustration of five passports in a nighttime office, not authentic passport specimens or a ranking photograph",

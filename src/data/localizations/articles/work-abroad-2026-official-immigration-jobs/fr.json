@@ -60,7 +60,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Entrée express gère le Programme des travailleurs qualifiés, la Catégorie de l’expérience canadienne et le Programme des métiers spécialisés. Les candidats admissibles créent un profil classé par le Système de classement global. IRCC envoie des invitations par rondes. Seuls les candidats invités peuvent déposer la demande correspondante de résidence permanente ; le bassin n’autorise pas à travailler. [IRCC: Express Entry](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html) [IRCC: create an Express Entry profile](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/create-profile.html)"
+      "text": "Entrée express gère le Programme des travailleurs qualifiés, la Catégorie de l’expérience canadienne et le Programme des métiers spécialisés. Les candidats admissibles créent un profil classé par le Système de classement global. IRCC envoie des invitations par rondes. Seuls les candidats invités peuvent déposer la demande correspondante de résidence permanente ; le bassin n’autorise pas à travailler. [Immigration Canada, fonctionnement d’Entrée express](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html) [IRCC: create an Express Entry profile](https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/create-profile.html)"
     },
     {
       "type": "paragraph",
@@ -265,7 +265,7 @@
   ],
   "sources": [
     {
-      "label": "IRCC: Express Entry",
+      "label": "Immigration Canada, fonctionnement d’Entrée express",
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry.html"
     },
     {
