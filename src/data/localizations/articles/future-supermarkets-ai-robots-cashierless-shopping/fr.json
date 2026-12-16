@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-10-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/supermarket-2026-hero.png",
     "alt": "Illustration éditoriale générée par IA pour PRESDA : clients et chariot intelligent dans un supermarché imaginaire. Ce n’est pas une photographie d’un dispositif Amazon, Walmart ou Carrefour."
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Amazon décrit Just Walk Out comme une combinaison de vision par ordinateur, de fusion de données issues de capteurs et d’IA pour identifier les actions d’achat. Le système déduit ce qui a été pris, reposé et acheté ; il ne comprend pas parfaitement toutes les situations. Des produits semblables, un article remis au mauvais endroit ou des personnes faisant leurs courses ensemble posent des difficultés concrètes. Un service crédible doit permettre de corriger une facturation erronée et de joindre quelqu’un. [Source: www.aboutamazon.com](https://www.aboutamazon.com/news/retail/how-does-amazon-just-walk-out-work)"
+      "text": "Amazon décrit Just Walk Out comme une combinaison de vision par ordinateur, de fusion de données issues de capteurs et d’IA pour identifier les actions d’achat. Le système déduit ce qui a été pris, reposé et acheté ; il ne comprend pas parfaitement toutes les situations. Des produits semblables, un article remis au mauvais endroit ou des personnes faisant leurs courses ensemble posent des difficultés concrètes. Un service crédible doit permettre de corriger une facturation erronée et de joindre quelqu’un. [Amazon - identification et suivi des achats dans les magasins sans caisse](https://www.aboutamazon.com/news/retail/how-does-amazon-just-walk-out-work)"
     },
     {
       "type": "heading",
@@ -57,7 +57,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’expérience d’Amazon invite à ne pas confondre démonstration impressionnante et modèle économique inévitable. En janvier 2026, l’entreprise a annoncé la fermeture des magasins physiques Amazon Go et Amazon Fresh, certains devant devenir des Whole Foods Market. Elle expliquait que ses formats alimentaires sous marque Amazon n’avaient pas atteint l’expérience différenciée et l’équilibre économique nécessaires à une expansion à grande échelle. Cette décision concernait ces formats physiques, sans signifier la disparition de son activité alimentaire en ligne. [Source: www.aboutamazon.com](https://www.aboutamazon.com/news/retail/amazon-just-walk-out-dash-cart-grocery-shopping-checkout-stores) [Source: apnews.com](https://apnews.com/article/6db095b6631fecfe03e5f2fc2ad63b69)"
+      "text": "L’expérience d’Amazon invite à ne pas confondre démonstration impressionnante et modèle économique inévitable. En janvier 2026, l’entreprise a annoncé la fermeture des magasins physiques Amazon Go et Amazon Fresh, certains devant devenir des Whole Foods Market. Elle expliquait que ses formats alimentaires sous marque Amazon n’avaient pas atteint l’expérience différenciée et l’équilibre économique nécessaires à une expansion à grande échelle. Cette décision concernait ces formats physiques, sans signifier la disparition de son activité alimentaire en ligne. [Amazon · Nouvelle stratégie commerciale](https://www.aboutamazon.com/news/retail/amazon-just-walk-out-dash-cart-grocery-shopping-checkout-stores) [AP · Fermetures de magasins](https://apnews.com/article/6db095b6631fecfe03e5f2fc2ad63b69)"
     },
     {
       "type": "paragraph",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Dash Cart remanié d’Amazon illustre une autre approche. Les fonctions présentées comprennent un total actualisé, un lecteur de codes, une balance pour les fruits et légumes et une voie de sortie dédiée qui déclenche le paiement. Amazon cite des Whole Foods à McKinney, Reston et Westford parmi les premiers sites de cette génération et annonce une extension à des dizaines de magasins d’ici fin 2026. Cet objectif ne doit pas être présenté comme un déploiement déjà achevé. [Source: www.aboutamazon.com](https://www.aboutamazon.com/news/retail/amazon-redesigned-dash-cart-whole-foods-market)"
+      "text": "Le Dash Cart remanié d’Amazon illustre une autre approche. Les fonctions présentées comprennent un total actualisé, un lecteur de codes, une balance pour les fruits et légumes et une voie de sortie dédiée qui déclenche le paiement. Amazon cite des Whole Foods à McKinney, Reston et Westford parmi les premiers sites de cette génération et annonce une extension à des dizaines de magasins d’ici fin 2026. Cet objectif ne doit pas être présenté comme un déploiement déjà achevé. [Amazon · Nouvelle version du Dash Cart](https://www.aboutamazon.com/news/retail/amazon-redesigned-dash-cart-whole-foods-market)"
     },
     {
       "type": "paragraph",
@@ -81,11 +81,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Walmart a présenté Sparky en juin 2025 comme un assistant d’IA générative capable notamment de résumer les avis et de recommander des produits. L’annonce évoquait aussi des fonctions futures, dont le réapprovisionnement automatique et la réservation de services. Ces promesses ne doivent pas être confondues avec des fonctions disponibles partout dès le lancement. Une interface conversationnelle peut faciliter l’exploration d’un grand catalogue, mais ses réponses doivent correspondre aux produits, stocks, prix et conditions de livraison réels. [Source: corporate.walmart.com](https://corporate.walmart.com/news/2025/06/06/walmart-the-future-of-shopping-is-agentic-meet-sparky)"
+      "text": "Walmart a présenté Sparky en juin 2025 comme un assistant d’IA générative capable notamment de résumer les avis et de recommander des produits. L’annonce évoquait aussi des fonctions futures, dont le réapprovisionnement automatique et la réservation de services. Ces promesses ne doivent pas être confondues avec des fonctions disponibles partout dès le lancement. Une interface conversationnelle peut faciliter l’exploration d’un grand catalogue, mais ses réponses doivent correspondre aux produits, stocks, prix et conditions de livraison réels. [Walmart · Lancement de Sparky](https://corporate.walmart.com/news/2025/06/06/walmart-the-future-of-shopping-is-agentic-meet-sparky)"
     },
     {
       "type": "paragraph",
-      "text": "Chez Sam’s Club, qui appartient à Walmart, un autre projet de vision par ordinateur contrôle les achats à la sortie. L’entreprise annonçait plus de 120 sites équipés en avril 2024. Il s’agit d’une étape datée, pas du nombre actuel de magasins. Le dispositif réduit le recours à la vérification manuelle du ticket après paiement ; il ne faut pas le présenter comme une copie du suivi dans tout le magasin d’Amazon. Distinguer transaction et vérification aide à comprendre la technologie et à évaluer ses bénéfices. [Source: corporate.walmart.com](https://corporate.walmart.com/about/samsclub/news/2024/04/30/sams-club-deploys-ai-powered-exit-technology-at-120-locations-leading-retail-industry-with-customer-experience-innovation)"
+      "text": "Chez Sam’s Club, qui appartient à Walmart, un autre projet de vision par ordinateur contrôle les achats à la sortie. L’entreprise annonçait plus de 120 sites équipés en avril 2024. Il s’agit d’une étape datée, pas du nombre actuel de magasins. Le dispositif réduit le recours à la vérification manuelle du ticket après paiement ; il ne faut pas le présenter comme une copie du suivi dans tout le magasin d’Amazon. Distinguer transaction et vérification aide à comprendre la technologie et à évaluer ses bénéfices. [Sam’s Club · Technologie de sortie des magasins](https://corporate.walmart.com/about/samsclub/news/2024/04/30/sams-club-deploys-ai-powered-exit-technology-at-120-locations-leading-retail-industry-with-customer-experience-innovation)"
     },
     {
       "type": "heading",
@@ -93,11 +93,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le magasin test Flash 10/10 de Carrefour a ouvert à Paris en novembre 2021 avec la technologie d’AiFi. L’annonce décrivait une reconnaissance des produits sans scan individuel, suivie d’une validation du panier et d’un paiement sans contact sur une borne. Elle prévoyait également une solution de paiement en espèces et quatre employés pour faire fonctionner le magasin. Ce n’était pas une promesse de transformer tous les Carrefour en commerces sans personnel, et l’annonce de lancement ne suffit pas à établir son implantation actuelle. [Source: www.carrefour.com](https://www.carrefour.com/en/news/2021/carrefour-launches-carrefour-flash-1010-its-next-generation-concept-store)"
+      "text": "Le magasin test Flash 10/10 de Carrefour a ouvert à Paris en novembre 2021 avec la technologie d’AiFi. L’annonce décrivait une reconnaissance des produits sans scan individuel, suivie d’une validation du panier et d’un paiement sans contact sur une borne. Elle prévoyait également une solution de paiement en espèces et quatre employés pour faire fonctionner le magasin. Ce n’était pas une promesse de transformer tous les Carrefour en commerces sans personnel, et l’annonce de lancement ne suffit pas à établir son implantation actuelle. [Carrefour · Lancement de Flash](https://www.carrefour.com/en/news/2021/carrefour-launches-carrefour-flash-1010-its-next-generation-concept-store)"
     },
     {
       "type": "paragraph",
-      "text": "En ligne, Carrefour a suivi une autre voie avec Hopla, annoncé en juin 2023 pour composer des paniers selon un budget, des menus ou des contraintes alimentaires. Sa présentation de 2026 décrit des fonctions supplémentaires d’analyse du panier et des images ainsi qu’une aide au choix alimentaire. Il s’agit d’un accompagnement logiciel, pas d’un robot physique dans les allées. Les suggestions personnalisées doivent rester des suggestions : un dialogue fluide ne peut remplacer de manière sûre les étiquettes, les informations sur les allergènes et, si nécessaire, un avis professionnel. [Source: www.carrefour.com](https://www.carrefour.com/en/news/2023/carrefour-integrates-openai-technologies-and-launches-generative-ai-powered-shopping) [Source: www.carrefour.com](https://www.carrefour.com/en/news/2026/carrefour-puts-artificial-intelligence-service-eating-better-hopla)"
+      "text": "En ligne, Carrefour a suivi une autre voie avec Hopla, annoncé en juin 2023 pour composer des paniers selon un budget, des menus ou des contraintes alimentaires. Sa présentation de 2026 décrit des fonctions supplémentaires d’analyse du panier et des images ainsi qu’une aide au choix alimentaire. Il s’agit d’un accompagnement logiciel, pas d’un robot physique dans les allées. Les suggestions personnalisées doivent rester des suggestions : un dialogue fluide ne peut remplacer de manière sûre les étiquettes, les informations sur les allergènes et, si nécessaire, un avis professionnel. [Carrefour · Lancement de Hopla](https://www.carrefour.com/en/news/2023/carrefour-integrates-openai-technologies-and-launches-generative-ai-powered-shopping) [Carrefour · Mise à jour de Hopla en 2026](https://www.carrefour.com/en/news/2026/carrefour-puts-artificial-intelligence-service-eating-better-hopla)"
     },
     {
       "type": "heading",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’image de l’assistant humanoïde détourne l’attention de machines moins théâtrales. En janvier 2022, Sam’s Club a annoncé l’ajout de tours d’analyse des stocks à ses autolaveuses robotisées, avec Brain Corp et Tennant. Cette double fonction avait un objectif pratique : en circulant dans le bâtiment, les machines pouvaient recueillir des informations sur les stocks, l’emplacement des produits, la conformité de l’agencement et les prix affichés, tout en remplissant une fonction de nettoyage. [Source: corporate.walmart.com](https://corporate.walmart.com/about/samsclub/news/2022/01/27/sams-club-begins-national-deployment-of-automated-inventory-analytics-robots)"
+      "text": "L’image de l’assistant humanoïde détourne l’attention de machines moins théâtrales. En janvier 2022, Sam’s Club a annoncé l’ajout de tours d’analyse des stocks à ses autolaveuses robotisées, avec Brain Corp et Tennant. Cette double fonction avait un objectif pratique : en circulant dans le bâtiment, les machines pouvaient recueillir des informations sur les stocks, l’emplacement des produits, la conformité de l’agencement et les prix affichés, tout en remplissant une fonction de nettoyage. [Sam’s Club · Robots d’inventaire](https://corporate.walmart.com/about/samsclub/news/2022/01/27/sams-club-begins-national-deployment-of-automated-inventory-analytics-robots)"
     },
     {
       "type": "paragraph",
@@ -117,7 +117,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les systèmes de prévision cherchent à relier demande et réapprovisionnement. Une prévision utile doit composer avec les promotions, la météo, les événements locaux et les habitudes changeantes. Les ventes seules peuvent tromper : un produit peut sembler impopulaire parce qu’il était indisponible. Il faut donc rapprocher les données de stock de la réalité physique. Dans sa présentation logistique de 2025, Walmart décrit la prévision assistée par IA, l’orientation des stocks et l’automatisation comme des composantes d’un ensemble. Ce sont des descriptions de l’entreprise, pas une preuve indépendante de la disparition des ruptures. [Source: corporate.walmart.com](https://corporate.walmart.com/news/2025/07/17/walmarts-us-supply-chain-playbook-goes-global-and-its-reinventing-retail-at-scale)"
+      "text": "Les systèmes de prévision cherchent à relier demande et réapprovisionnement. Une prévision utile doit composer avec les promotions, la météo, les événements locaux et les habitudes changeantes. Les ventes seules peuvent tromper : un produit peut sembler impopulaire parce qu’il était indisponible. Il faut donc rapprocher les données de stock de la réalité physique. Dans sa présentation logistique de 2025, Walmart décrit la prévision assistée par IA, l’orientation des stocks et l’automatisation comme des composantes d’un ensemble. Ce sont des descriptions de l’entreprise, pas une preuve indépendante de la disparition des ruptures. [Walmart · Chaîne d’approvisionnement](https://corporate.walmart.com/news/2025/07/17/walmarts-us-supply-chain-playbook-goes-global-and-its-reinventing-retail-at-scale)"
     },
     {
       "type": "paragraph",
@@ -129,11 +129,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Les étiquettes électroniques remplacent les affichettes papier et facilitent la diffusion des changements de prix approuvés. En mars 2026, Walmart indiquait qu’environ 2 300 établissements américains les utilisaient et prévoyait une couverture nationale dans l’année suivante. L’entreprise décrit aussi des signaux lumineux aidant les salariés à localiser les produits pour le réassort et les commandes en ligne. Ce chiffre est un état des lieux communiqué par l’entreprise ; l’extension constitue un objectif. [Source: corporate.walmart.com](https://corporate.walmart.com/news/2026/03/02/how-the-shelf-got-smarter-and-our-jobs-got-easier)"
+      "text": "Les étiquettes électroniques remplacent les affichettes papier et facilitent la diffusion des changements de prix approuvés. En mars 2026, Walmart indiquait qu’environ 2 300 établissements américains les utilisaient et prévoyait une couverture nationale dans l’année suivante. L’entreprise décrit aussi des signaux lumineux aidant les salariés à localiser les produits pour le réassort et les commandes en ligne. Ce chiffre est un état des lieux communiqué par l’entreprise ; l’extension constitue un objectif. [Walmart · Annonce de mars 2026](https://corporate.walmart.com/news/2026/03/02/how-the-shelf-got-smarter-and-our-jobs-got-easier)"
     },
     {
       "type": "paragraph",
-      "text": "Un écran numérique n’est pas en soi un algorithme décidant du prix à facturer à une personne. Walmart affirme que ses étiquettes affichent uniformément des prix fixés de façon centrale et ne servent pas à personnaliser les prix en rayon. Il faut distinguer cette politique de ce que la technologie pourrait permettre. Le distributeur doit néanmoins faire concorder rayon, application, promotion et caisse. Une mise à jour plus rapide n’est un progrès que si l’information reste exacte et compréhensible. [Source: corporate.walmart.com](https://corporate.walmart.com/about/everyday-affordability/digital-shelf-labels)"
+      "text": "Un écran numérique n’est pas en soi un algorithme décidant du prix à facturer à une personne. Walmart affirme que ses étiquettes affichent uniformément des prix fixés de façon centrale et ne servent pas à personnaliser les prix en rayon. Il faut distinguer cette politique de ce que la technologie pourrait permettre. Le distributeur doit néanmoins faire concorder rayon, application, promotion et caisse. Une mise à jour plus rapide n’est un progrès que si l’information reste exacte et compréhensible. [Walmart · Explication de la tarification](https://corporate.walmart.com/about/everyday-affordability/digital-shelf-labels)"
     },
     {
       "type": "heading",
@@ -153,11 +153,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le suivi des produits par caméra, les profils de fidélité et l’identification biométrique sont des processus distincts. L’un n’implique pas automatiquement les autres. Amazon affirme que Just Walk Out suit l’activité d’achat sans recourir à la reconnaissance faciale ni à l’identification biométrique. Cela ne règle pas toutes les questions : les clients doivent comprendre quelles données sont collectées, combien de temps elles sont conservées, qui y accède et comment elles sont reliées aux paiements ou aux comptes. [Source: www.aboutamazon.com](https://www.aboutamazon.com/news/retail/how-does-amazon-just-walk-out-work)"
+      "text": "Le suivi des produits par caméra, les profils de fidélité et l’identification biométrique sont des processus distincts. L’un n’implique pas automatiquement les autres. Amazon affirme que Just Walk Out suit l’activité d’achat sans recourir à la reconnaissance faciale ni à l’identification biométrique. Cela ne règle pas toutes les questions : les clients doivent comprendre quelles données sont collectées, combien de temps elles sont conservées, qui y accède et comment elles sont reliées aux paiements ou aux comptes. [Amazon - identification et suivi des achats dans les magasins sans caisse](https://www.aboutamazon.com/news/retail/how-does-amazon-just-walk-out-work)"
     },
     {
       "type": "paragraph",
-      "text": "Les conclusions intermédiaires publiées en janvier 2025 par la Federal Trade Commission américaine examinaient l’utilisation possible de données personnelles par les intermédiaires de tarification pour influencer prix et promotions. Elles justifient l’examen de ces pratiques sans prouver que chaque supermarché cité individualise ses prix. Les questions concrètes sont précises : peut-on acheter sans programme de fidélité, refuser le profilage facultatif et contester une donnée erronée ? Des réponses claires inspirent davantage confiance qu’une promesse d’anonymat dont les limites ne sont pas expliquées. [Source: www.ftc.gov](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer)"
+      "text": "Les conclusions intermédiaires publiées en janvier 2025 par la Federal Trade Commission américaine examinaient l’utilisation possible de données personnelles par les intermédiaires de tarification pour influencer prix et promotions. Elles justifient l’examen de ces pratiques sans prouver que chaque supermarché cité individualise ses prix. Les questions concrètes sont précises : peut-on acheter sans programme de fidélité, refuser le profilage facultatif et contester une donnée erronée ? Des réponses claires inspirent davantage confiance qu’une promesse d’anonymat dont les limites ne sont pas expliquées. [FTC · Tarification fondée sur la surveillance](https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer)"
     },
     {
       "type": "heading",
@@ -177,7 +177,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’automatisation peut réduire la demande pour certaines tâches tout en créant du travail ailleurs. Le Bureau of Labor Statistics américain prévoit une baisse de 6 % de l’emploi des caissiers entre 2025 et 2035, tout en anticipant de nombreux postes à pourvoir pour remplacer les personnes quittant le métier ou la vie active. Il s’agit d’une projection américaine pour le commerce, pas d’une prévision mondiale des supermarchés ni d’une mesure des pertes attribuables uniquement à l’IA. [Source: www.bls.gov](https://www.bls.gov/ooh/sales/cashiers.htm)"
+      "text": "L’automatisation peut réduire la demande pour certaines tâches tout en créant du travail ailleurs. Le Bureau of Labor Statistics américain prévoit une baisse de 6 % de l’emploi des caissiers entre 2025 et 2035, tout en anticipant de nombreux postes à pourvoir pour remplacer les personnes quittant le métier ou la vie active. Il s’agit d’une projection américaine pour le commerce, pas d’une prévision mondiale des supermarchés ni d’une mesure des pertes attribuables uniquement à l’IA. [BLS · Perspectives d’emploi en caisse](https://www.bls.gov/ooh/sales/cashiers.htm)"
     },
     {
       "type": "paragraph",
@@ -214,59 +214,59 @@
       "url": "https://www.aboutamazon.com/news/retail/how-does-amazon-just-walk-out-work"
     },
     {
-      "label": "Amazon’s updated retail strategy",
+      "label": "Amazon · Nouvelle stratégie commerciale",
       "url": "https://www.aboutamazon.com/news/retail/amazon-just-walk-out-dash-cart-grocery-shopping-checkout-stores"
     },
     {
-      "label": "Associated Press on the closures",
+      "label": "AP · Fermetures de magasins",
       "url": "https://apnews.com/article/6db095b6631fecfe03e5f2fc2ad63b69"
     },
     {
-      "label": "Amazon’s redesigned Dash Cart",
+      "label": "Amazon · Nouvelle version du Dash Cart",
       "url": "https://www.aboutamazon.com/news/retail/amazon-redesigned-dash-cart-whole-foods-market"
     },
     {
-      "label": "Walmart’s Sparky launch",
+      "label": "Walmart · Lancement de Sparky",
       "url": "https://corporate.walmart.com/news/2025/06/06/walmart-the-future-of-shopping-is-agentic-meet-sparky"
     },
     {
-      "label": "Sam’s Club exit technology",
+      "label": "Sam’s Club · Technologie de sortie des magasins",
       "url": "https://corporate.walmart.com/about/samsclub/news/2024/04/30/sams-club-deploys-ai-powered-exit-technology-at-120-locations-leading-retail-industry-with-customer-experience-innovation"
     },
     {
-      "label": "Carrefour’s Flash launch",
+      "label": "Carrefour · Lancement de Flash",
       "url": "https://www.carrefour.com/en/news/2021/carrefour-launches-carrefour-flash-1010-its-next-generation-concept-store"
     },
     {
-      "label": "Hopla’s original launch",
+      "label": "Carrefour · Lancement de Hopla",
       "url": "https://www.carrefour.com/en/news/2023/carrefour-integrates-openai-technologies-and-launches-generative-ai-powered-shopping"
     },
     {
-      "label": "Carrefour’s 2026 Hopla update",
+      "label": "Carrefour · Mise à jour de Hopla en 2026",
       "url": "https://www.carrefour.com/en/news/2026/carrefour-puts-artificial-intelligence-service-eating-better-hopla"
     },
     {
-      "label": "Sam’s Club inventory robots",
+      "label": "Sam’s Club · Robots d’inventaire",
       "url": "https://corporate.walmart.com/about/samsclub/news/2022/01/27/sams-club-begins-national-deployment-of-automated-inventory-analytics-robots"
     },
     {
-      "label": "Walmart’s supply-chain account",
+      "label": "Walmart · Chaîne d’approvisionnement",
       "url": "https://corporate.walmart.com/news/2025/07/17/walmarts-us-supply-chain-playbook-goes-global-and-its-reinventing-retail-at-scale"
     },
     {
-      "label": "Walmart’s March 2026 update",
+      "label": "Walmart · Annonce de mars 2026",
       "url": "https://corporate.walmart.com/news/2026/03/02/how-the-shelf-got-smarter-and-our-jobs-got-easier"
     },
     {
-      "label": "Walmart’s pricing explanation",
+      "label": "Walmart · Explication de la tarification",
       "url": "https://corporate.walmart.com/about/everyday-affordability/digital-shelf-labels"
     },
     {
-      "label": "FTC surveillance-pricing findings",
+      "label": "FTC · Tarification fondée sur la surveillance",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2025/01/ftc-surveillance-pricing-study-indicates-wide-range-personal-data-used-set-individualized-consumer"
     },
     {
-      "label": "BLS cashier outlook",
+      "label": "BLS · Perspectives d’emploi en caisse",
       "url": "https://www.bls.gov/ooh/sales/cashiers.htm"
     }
   ],

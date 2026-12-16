@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-20",
-  "updatedAt": "2026-10-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/electric-cars-2026-hero.png",
     "alt": "Ilustración editorial generada por IA para PRESDA: un camión portavehículos en una carretera costera imaginaria. No es una fotografía de un envío, lugar o evento real."
@@ -37,7 +37,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La distinción central es entre lo que se compra hoy y lo que sigue circulando. Según la Agencia Internacional de la Energía, los eléctricos representaron una cuarta parte de las ventas mundiales de coches nuevos en 2025, pero alrededor del 5% del parque existente. Ambas cifras son compatibles: renovar un parque requiere mucho más tiempo que cambiar un escaparate. Este artículo utiliza el informe de la AIE de 2026, su actualización de julio y publicaciones oficiales de fabricantes. Las políticas se comprobaron el 20 de octubre de 2026. [Fuente: www.iea.org](https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars)"
+      "text": "La distinción central es entre lo que se compra hoy y lo que sigue circulando. Según la Agencia Internacional de la Energía, los eléctricos representaron una cuarta parte de las ventas mundiales de coches nuevos en 2025, pero alrededor del 5% del parque existente. Ambas cifras son compatibles: renovar un parque requiere mucho más tiempo que cambiar un escaparate. Este artículo utiliza el informe de la AIE de 2026, su actualización de julio y publicaciones oficiales de fabricantes. Las políticas se comprobaron el 20 de octubre de 2026. [AIE, India y mercados emergentes](https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars)"
     },
     {
       "type": "heading",
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un vehículo eléctrico de batería, o BEV, almacena electricidad en una batería recargable y utiliza un motor eléctrico, sin motor de gasolina ni diésel. El frenado regenerativo recupera parte de la energía al desacelerar. Un híbrido enchufable, o PHEV, combina recarga externa y motor de combustión. Su consumo depende mucho de la frecuencia de carga, la longitud de los trayectos y cuándo funciona el motor térmico. [Fuente: afdc.energy.gov](https://afdc.energy.gov/vehicles/electric)"
+      "text": "Un vehículo eléctrico de batería, o BEV, almacena electricidad en una batería recargable y utiliza un motor eléctrico, sin motor de gasolina ni diésel. El frenado regenerativo recupera parte de la energía al desacelerar. Un híbrido enchufable, o PHEV, combina recarga externa y motor de combustión. Su consumo depende mucho de la frecuencia de carga, la longitud de los trayectos y cuándo funciona el motor térmico. [AFDC · Aspectos que valorar antes de la compra](https://afdc.energy.gov/vehicles/electric)"
     },
     {
       "type": "paragraph",
@@ -57,11 +57,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Las ventas mundiales de coches eléctricos superaron los 20 millones en 2025, un 20% más que el año anterior. Los modelos exclusivamente de batería representaron el 65% de esas ventas. Las diferencias regionales fueron grandes: los eléctricos se acercaron al 55% de las ventas nuevas en China, alcanzaron el 28% en Europa y quedaron justo por debajo del 10% en Estados Unidos. Son porcentajes de ventas nuevas, no de vehículos en circulación, y Europa no equivale a la Unión Europea. [Fuente: www.iea.org](https://www.iea.org/reports/global-ev-outlook-2026/executive-summary)"
+      "text": "Las ventas mundiales de coches eléctricos superaron los 20 millones en 2025, un 20% más que el año anterior. Los modelos exclusivamente de batería representaron el 65% de esas ventas. Las diferencias regionales fueron grandes: los eléctricos se acercaron al 55% de las ventas nuevas en China, alcanzaron el 28% en Europa y quedaron justo por debajo del 10% en Estados Unidos. Son porcentajes de ventas nuevas, no de vehículos en circulación, y Europa no equivale a la Unión Europea. [AIE · Resumen de escenarios](https://www.iea.org/reports/global-ev-outlook-2026/executive-summary)"
     },
     {
       "type": "paragraph",
-      "text": "La actualización de julio de 2026 complica cualquier relato de crecimiento lineal. Los eléctricos representaron el 24% de las ventas mundiales de coches en el primer semestre, mientras su volumen fue ligeramente inferior al del mismo periodo de 2025. El crecimiento del segundo trimestre casi compensó la caída inicial. La AIE pasó a prever una cuota anual del 29% y un crecimiento de ventas de aproximadamente el 10%. Es una previsión, no el resultado definitivo de 2026, y sustituye la estimación del 28% publicada en mayo. [Fuente: www.iea.org](https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty/executive-summary)"
+      "text": "La actualización de julio de 2026 complica cualquier relato de crecimiento lineal. Los eléctricos representaron el 24% de las ventas mundiales de coches en el primer semestre, mientras su volumen fue ligeramente inferior al del mismo periodo de 2025. El crecimiento del segundo trimestre casi compensó la caída inicial. La AIE pasó a prever una cuota anual del 29% y un crecimiento de ventas de aproximadamente el 10%. Es una previsión, no el resultado definitivo de 2026, y sustituye la estimación del 28% publicada en mayo. [AIE · Mercado en julio de 2026](https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty/executive-summary)"
     },
     {
       "type": "paragraph",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "China reúne un enorme mercado interno, fabricantes de baterías, proveedores y una competencia intensa. Su ventaja no consiste solo en vender muchos coches eléctricos. Puede desarrollar plataformas, obtener celdas y ampliar la producción dentro de un ecosistema industrial denso. La AIE estima que produjo casi tres cuartas partes de los coches eléctricos mundiales en 2025. También fabrican allí empresas extranjeras, por lo que hay que distinguir ubicación de producción y nacionalidad de marca. [Fuente: www.iea.org](https://www.iea.org/reports/global-ev-outlook-2026)"
+      "text": "China reúne un enorme mercado interno, fabricantes de baterías, proveedores y una competencia intensa. Su ventaja no consiste solo en vender muchos coches eléctricos. Puede desarrollar plataformas, obtener celdas y ampliar la producción dentro de un ecosistema industrial denso. La AIE estima que produjo casi tres cuartas partes de los coches eléctricos mundiales en 2025. También fabrican allí empresas extranjeras, por lo que hay que distinguir ubicación de producción y nacionalidad de marca. [AIE · Producción y comercio](https://www.iea.org/reports/global-ev-outlook-2026)"
     },
     {
       "type": "paragraph",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El repunte europeo de 2025 fue considerable: se vendieron 4,2 millones de coches eléctricos, con normas de emisiones más exigentes impulsando oferta y precios. Dentro de la UE, la cuota quedó ligeramente por debajo del 27%. Sin embargo, Noruega, Alemania, Francia y los mercados del sur siguen siendo distintos. Fiscalidad de vehículos de empresa, ingresos, recarga en edificios y modelos pequeños asequibles importan tanto como el debate continental. [Fuente: www.iea.org](https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars)"
+      "text": "El repunte europeo de 2025 fue considerable: se vendieron 4,2 millones de coches eléctricos, con normas de emisiones más exigentes impulsando oferta y precios. Dentro de la UE, la cuota quedó ligeramente por debajo del 27%. Sin embargo, Noruega, Alemania, Francia y los mercados del sur siguen siendo distintos. Fiscalidad de vehículos de empresa, ingresos, recarga en edificios y modelos pequeños asequibles importan tanto como el debate continental. [AIE, India y mercados emergentes](https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars)"
     },
     {
       "type": "paragraph",
@@ -101,11 +101,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Japón recuerda que el éxito híbrido no equivale a una rápida adopción enchufable. En 2025, los eléctricos fueron menos del 3% de las ventas nuevas, mientras los híbridos convencionales representaron alrededor de un tercio, según la AIE. La estrategia multivía de Toyota abarca híbridos, enchufables, eléctricos de batería e hidrógeno. Intenta responder a mercados distintos, pero mantiene abierta la cuestión estratégica de cuánto crecerá la demanda exclusivamente eléctrica. [Fuente: global.toyota](https://global.toyota/pages/global_toyota/ir/library/annual/2025_001_integrated_en.pdf)"
+      "text": "Japón recuerda que el éxito híbrido no equivale a una rápida adopción enchufable. En 2025, los eléctricos fueron menos del 3% de las ventas nuevas, mientras los híbridos convencionales representaron alrededor de un tercio, según la AIE. La estrategia multivía de Toyota abarca híbridos, enchufables, eléctricos de batería e hidrógeno. Intenta responder a mercados distintos, pero mantiene abierta la cuestión estratégica de cuánto crecerá la demanda exclusivamente eléctrica. [Toyota · Informe integrado](https://global.toyota/pages/global_toyota/ir/library/annual/2025_001_integrated_en.pdf)"
     },
     {
       "type": "paragraph",
-      "text": "Las ventas de coches eléctricos en India aumentaron un 75% en 2025, hasta unas 165.000 unidades y cerca del 4% del mercado. Tata y Mahindra representaron aproximadamente el 60% mediante producción nacional. Pero los coches solo cuentan una parte de la movilidad india. Escúteres, motos y vehículos de tres ruedas eléctricos atienden otros presupuestos y desplazamientos diarios. Medir la transición únicamente mediante turismos caros deja fuera aplicaciones importantes. [Fuente: www.iea.org](https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars)"
+      "text": "Las ventas de coches eléctricos en India aumentaron un 75% en 2025, hasta unas 165.000 unidades y cerca del 4% del mercado. Tata y Mahindra representaron aproximadamente el 60% mediante producción nacional. Pero los coches solo cuentan una parte de la movilidad india. Escúteres, motos y vehículos de tres ruedas eléctricos atienden otros presupuestos y desplazamientos diarios. Medir la transición únicamente mediante turismos caros deja fuera aplicaciones importantes. [AIE, India y mercados emergentes](https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars)"
     },
     {
       "type": "paragraph",
@@ -117,11 +117,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Tesla entregó 1.636.129 vehículos en 2025. BYD declaró 2.256.714 turismos eléctricos de batería, además de una gran actividad de híbridos enchufables. Comparar Tesla con todos los vehículos de nueva energía de BYD exagera la diferencia exclusivamente eléctrica. El volumen de turismos de batería de BYD ya era mayor, pero las categorías deben explicitarse. Rentabilidad, garantías y precios sostenibles son cuestiones diferentes del volumen de ventas. [Fuente: ir.tesla.com](https://ir.tesla.com/_flysystem/s3/sec/000162828026000016/tsla-20260102-gen.pdf) [Fuente: www1.hkexnews.hk](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0101/2026010100129.pdf)"
+      "text": "Tesla entregó 1.636.129 vehículos en 2025. BYD declaró 2.256.714 turismos eléctricos de batería, además de una gran actividad de híbridos enchufables. Comparar Tesla con todos los vehículos de nueva energía de BYD exagera la diferencia exclusivamente eléctrica. El volumen de turismos de batería de BYD ya era mayor, pero las categorías deben explicitarse. Rentabilidad, garantías y precios sostenibles son cuestiones diferentes del volumen de ventas. [Tesla · Entregas en 2025](https://ir.tesla.com/_flysystem/s3/sec/000162828026000016/tsla-20260102-gen.pdf) [BYD · Informe anual de 2025 y cifras de diciembre](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0101/2026010100129.pdf)"
     },
     {
       "type": "paragraph",
-      "text": "Volkswagen Group declaró 983.120 entregas eléctricas de batería en 2025, un 32% más, incluidos vehículos comerciales pesados. Sus marcas y fábricas forman una organización distinta de Tesla o BYD. El negocio híbrido de Toyota ofrece otra estrategia: mejorar la eficiencia térmica mientras desarrolla otras motorizaciones. Hyundai, Kia, BMW, Renault, Geely y nuevos fabricantes amplían la competencia. Ninguna estrategia elimina el riesgo de ejecución. [Fuente: annualreport2025.volkswagen-group.com](https://annualreport2025.volkswagen-group.com/group-management-report/business-development/deliveries.html)"
+      "text": "Volkswagen Group declaró 983.120 entregas eléctricas de batería en 2025, un 32% más, incluidos vehículos comerciales pesados. Sus marcas y fábricas forman una organización distinta de Tesla o BYD. El negocio híbrido de Toyota ofrece otra estrategia: mejorar la eficiencia térmica mientras desarrolla otras motorizaciones. Hyundai, Kia, BMW, Renault, Geely y nuevos fabricantes amplían la competencia. Ninguna estrategia elimina el riesgo de ejecución. [Volkswagen Group · Entregas de 2025](https://annualreport2025.volkswagen-group.com/group-management-report/business-development/deliveries.html)"
     },
     {
       "type": "paragraph",
@@ -133,7 +133,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las baterías de ion-litio constituyen una familia tecnológica. El litio-ferrofosfato, o LFP, evita níquel y cobalto en el cátodo y se utiliza donde importan coste y durabilidad. Las químicas ricas en níquel pueden ofrecer mayor densidad energética cuando peso y autonomía son prioritarios. Diseño del conjunto, gestión térmica y calidad de fabricación también cuentan. El nombre de una química no predice por sí solo el rendimiento de un vehículo. [Fuente: www.iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries)"
+      "text": "Las baterías de ion-litio constituyen una familia tecnológica. El litio-ferrofosfato, o LFP, evita níquel y cobalto en el cátodo y se utiliza donde importan coste y durabilidad. Las químicas ricas en níquel pueden ofrecer mayor densidad energética cuando peso y autonomía son prioritarios. Diseño del conjunto, gestión térmica y calidad de fabricación también cuentan. El nombre de una química no predice por sí solo el rendimiento de un vehículo. [AIE · Baterías de vehículos eléctricos](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries)"
     },
     {
       "type": "paragraph",
@@ -145,7 +145,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cargar en casa convierte estacionamiento en repostaje. El lugar de trabajo ofrece una oportunidad similar. La carga rápida pública es crucial para viajes largos y hogares sin aparcamiento privado, pero contar enchufes es solo el principio. Fiabilidad, accesibilidad, pagos, compatibilidad y potencia cuando llegan varios coches a la vez determinan la utilidad real de la infraestructura. [Fuente: www.iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10)"
+      "text": "Cargar en casa convierte estacionamiento en repostaje. El lugar de trabajo ofrece una oportunidad similar. La carga rápida pública es crucial para viajes largos y hogares sin aparcamiento privado, pero contar enchufes es solo el principio. Fiabilidad, accesibilidad, pagos, compatibilidad y potencia cuando llegan varios coches a la vez determinan la utilidad real de la infraestructura. [AIE · Infraestructura de recarga](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10)"
     },
     {
       "type": "paragraph",
@@ -157,7 +157,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La comparación útil considera compra o arrendamiento, financiación, depreciación, seguro, energía, mantenimiento y reventa. Los BEV evitan cambios de aceite y muchos componentes térmicos, pero neumáticos, suspensión, reparaciones y seguro siguen costando dinero. Una factura energética menor no compensa automáticamente un precio alto o una depreciación rápida. La segunda mano amplía el acceso y da más importancia al estado de la batería y las garantías transferibles. [Fuente: afdc.energy.gov](https://afdc.energy.gov/vehicles/electric)"
+      "text": "La comparación útil considera compra o arrendamiento, financiación, depreciación, seguro, energía, mantenimiento y reventa. Los BEV evitan cambios de aceite y muchos componentes térmicos, pero neumáticos, suspensión, reparaciones y seguro siguen costando dinero. Una factura energética menor no compensa automáticamente un precio alto o una depreciación rápida. La segunda mano amplía el acceso y da más importancia al estado de la batería y las garantías transferibles. [AFDC · Aspectos que valorar antes de la compra](https://afdc.energy.gov/vehicles/electric)"
     },
     {
       "type": "paragraph",
@@ -169,11 +169,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Un eléctrico no emite gases de escape al circular, pero no carece de impactos. Su batería requiere energía y materiales; generar electricidad puede emitir gases de efecto invernadero; neumáticos y carreteras siguen produciendo partículas. La comparación debe incluir extracción, fabricación, suministro energético, conducción y fin de vida de ambos vehículos. También debe comparar tamaños y usos razonablemente similares, no un SUV eléctrico con un coche de gasolina diminuto. [Fuente: www.iea.org](https://www.iea.org/reports/ev-battery-supply-chain-sustainability)"
+      "text": "Un eléctrico no emite gases de escape al circular, pero no carece de impactos. Su batería requiere energía y materiales; generar electricidad puede emitir gases de efecto invernadero; neumáticos y carreteras siguen produciendo partículas. La comparación debe incluir extracción, fabricación, suministro energético, conducción y fin de vida de ambos vehículos. También debe comparar tamaños y usos razonablemente similares, no un SUV eléctrico con un coche de gasolina diminuto. [AIE · Sostenibilidad del suministro de baterías](https://www.iea.org/reports/ev-battery-supply-chain-sustainability)"
     },
     {
       "type": "paragraph",
-      "text": "Un análisis del ICCT de 2025 estimó emisiones de gases de efecto invernadero durante el ciclo de vida un 73% menores para eléctricos vendidos en la UE que para equivalentes de gasolina, según su mezcla eléctrica proyectada y otras hipótesis. Es un resultado europeo modelizado, no un porcentaje universal. Electricidad más limpia mejora la comparación; una red intensiva en carbono, una batería enorme o poco uso durante la vida útil pueden reducir la ventaja. Las emisiones climáticas tampoco representan todo el daño ambiental. [Fuente: theicct.org](https://theicct.org/publication/electric-cars-life-cycle-analysis-emissions-europe-jul25/)"
+      "text": "Un análisis del ICCT de 2025 estimó emisiones de gases de efecto invernadero durante el ciclo de vida un 73% menores para eléctricos vendidos en la UE que para equivalentes de gasolina, según su mezcla eléctrica proyectada y otras hipótesis. Es un resultado europeo modelizado, no un porcentaje universal. Electricidad más limpia mejora la comparación; una red intensiva en carbono, una batería enorme o poco uso durante la vida útil pueden reducir la ventaja. Las emisiones climáticas tampoco representan todo el daño ambiental. [ICCT · Evaluación del ciclo de vida en Europa](https://theicct.org/publication/electric-cars-life-cycle-analysis-emissions-europe-jul25/)"
     },
     {
       "type": "paragraph",
@@ -185,11 +185,11 @@
     },
     {
       "type": "paragraph",
-      "text": "El marco adoptado por la UE establece una reducción del 100% de las emisiones medias de CO2 del escape de coches y furgonetas nuevos desde 2035 respecto al objetivo de 2021. No ordena desguazar los vehículos existentes. En diciembre de 2025, la Comisión propuso cambiar el objetivo al 90%, con compensaciones relacionadas con combustibles sostenibles y acero europeo bajo en carbono. Una propuesta no constituye por sí misma un reglamento sustitutorio aprobado. [Fuente: www.europarl.europa.eu](https://www.europarl.europa.eu/news/en/press-room/20230210IPR74715/fit-for-55-zero-co2-emissions-for-new-cars-and-vans-in-2035) [Fuente: www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/env/2026/03/17/)"
+      "text": "El marco adoptado por la UE establece una reducción del 100% de las emisiones medias de CO2 del escape de coches y furgonetas nuevos desde 2035 respecto al objetivo de 2021. No ordena desguazar los vehículos existentes. En diciembre de 2025, la Comisión propuso cambiar el objetivo al 90%, con compensaciones relacionadas con combustibles sostenibles y acero europeo bajo en carbono. Una propuesta no constituye por sí misma un reglamento sustitutorio aprobado. [Parlamento Europeo · Marco aprobado](https://www.europarl.europa.eu/news/en/press-room/20230210IPR74715/fit-for-55-zero-co2-emissions-for-new-cars-and-vans-in-2035) [Consejo de la Unión Europea · Revisión en debate](https://www.consilium.europa.eu/en/meetings/env/2026/03/17/)"
     },
     {
       "type": "paragraph",
-      "text": "Los documentos comprobados muestran un debate aún cambiante. El 16 de octubre de 2026, Francia y Alemania anunciaron un enfoque común sobre descarbonización, flexibilidad regulatoria y fabricación europea, indicando que trabajarían con sus socios para alcanzar un acuerdo. Esa declaración documenta alineamiento político, no la finalización del proceso legislativo europeo. Hay que distinguir el marco existente, el mecanismo propuesto por la Comisión y las posteriores posiciones negociadoras. [Fuente: www.elysee.fr](https://www.elysee.fr/emmanuel-macron/2026/10/16/declaration-de-presse-conjointe-franco-allemande-sur-lavenir-de-lindustrie-automobile-europeenne)"
+      "text": "Los documentos comprobados muestran un debate aún cambiante. El 16 de octubre de 2026, Francia y Alemania anunciaron un enfoque común sobre descarbonización, flexibilidad regulatoria y fabricación europea, indicando que trabajarían con sus socios para alcanzar un acuerdo. Esa declaración documenta alineamiento político, no la finalización del proceso legislativo europeo. Hay que distinguir el marco existente, el mecanismo propuesto por la Comisión y las posteriores posiciones negociadoras. [Élysée · Declaración conjunta del 16 de octubre de 2026](https://www.elysee.fr/emmanuel-macron/2026/10/16/declaration-de-presse-conjointe-franco-allemande-sur-lavenir-de-lindustrie-automobile-europeenne)"
     },
     {
       "type": "heading",
@@ -209,11 +209,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Para 2030, importa que modelos asequibles, recarga fiable y capacidad industrial crezcan conjuntamente. El informe 2026 de la AIE proyecta que los vehículos eléctricos de carretera podrían evitar alrededor de 5 millones de barriles diarios de demanda petrolera en 2030. Es demanda evitada frente a un escenario sin esos vehículos, no una garantía de que el consumo total caiga exactamente esa cantidad. Los turismos son solo una parte de la electrificación vial. [Fuente: www.iea.org](https://www.iea.org/reports/global-ev-outlook-2026/outlook-for-electric-mobility-chap-9-11)"
+      "text": "Para 2030, importa que modelos asequibles, recarga fiable y capacidad industrial crezcan conjuntamente. El informe 2026 de la AIE proyecta que los vehículos eléctricos de carretera podrían evitar alrededor de 5 millones de barriles diarios de demanda petrolera en 2030. Es demanda evitada frente a un escenario sin esos vehículos, no una garantía de que el consumo total caiga exactamente esa cantidad. Los turismos son solo una parte de la electrificación vial. [AIE · Perspectivas de la movilidad eléctrica](https://www.iea.org/reports/global-ev-outlook-2026/outlook-for-electric-mobility-chap-9-11)"
     },
     {
       "type": "paragraph",
-      "text": "Para 2035, los escenarios exploratorios de la AIE sitúan los eléctricos alrededor de la mitad de las ventas mundiales de coches nuevos. El informe diferencia el escenario de políticas actuales del de políticas declaradas, con hipótesis distintas. Son proyecciones condicionales y con grandes diferencias entre mercados. No equivalen a una prohibición mundial del motor térmico ni demuestran que la mitad de todo el parque será eléctrica para entonces. [Fuente: www.iea.org](https://www.iea.org/reports/global-ev-outlook-2026/executive-summary)"
+      "text": "Para 2035, los escenarios exploratorios de la AIE sitúan los eléctricos alrededor de la mitad de las ventas mundiales de coches nuevos. El informe diferencia el escenario de políticas actuales del de políticas declaradas, con hipótesis distintas. Son proyecciones condicionales y con grandes diferencias entre mercados. No equivalen a una prohibición mundial del motor térmico ni demuestran que la mitad de todo el parque será eléctrica para entonces. [AIE · Resumen de escenarios](https://www.iea.org/reports/global-ev-outlook-2026/executive-summary)"
     },
     {
       "type": "paragraph",
@@ -242,67 +242,67 @@
       "url": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars"
     },
     {
-      "label": "US Alternative Fuels Data Center: ownership considerations",
+      "label": "AFDC · Aspectos que valorar antes de la compra",
       "url": "https://afdc.energy.gov/vehicles/electric"
     },
     {
-      "label": "IEA: scenario summary",
+      "label": "AIE · Resumen de escenarios",
       "url": "https://www.iea.org/reports/global-ev-outlook-2026/executive-summary"
     },
     {
-      "label": "IEA: July 2026 market update",
+      "label": "AIE · Mercado en julio de 2026",
       "url": "https://www.iea.org/reports/electric-car-markets-in-a-time-of-uncertainty/executive-summary"
     },
     {
-      "label": "IEA: manufacturing and trade",
+      "label": "AIE · Producción y comercio",
       "url": "https://www.iea.org/reports/global-ev-outlook-2026"
     },
     {
-      "label": "Toyota: integrated report",
+      "label": "Toyota · Informe integrado",
       "url": "https://global.toyota/pages/global_toyota/ir/library/annual/2025_001_integrated_en.pdf"
     },
     {
-      "label": "Tesla: 2025 deliveries",
+      "label": "Tesla · Entregas en 2025",
       "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026000016/tsla-20260102-gen.pdf"
     },
     {
-      "label": "BYD: December and full-year 2025 disclosure",
+      "label": "BYD · Informe anual de 2025 y cifras de diciembre",
       "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0101/2026010100129.pdf"
     },
     {
-      "label": "Volkswagen Group: 2025 deliveries",
+      "label": "Volkswagen Group · Entregas de 2025",
       "url": "https://annualreport2025.volkswagen-group.com/group-management-report/business-development/deliveries.html"
     },
     {
-      "label": "IEA: electric vehicle batteries",
+      "label": "AIE · Baterías de vehículos eléctricos",
       "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries"
     },
     {
-      "label": "IEA: charging infrastructure",
+      "label": "AIE · Infraestructura de recarga",
       "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-charging-chap-6-and-10"
     },
     {
-      "label": "IEA: battery supply-chain sustainability",
+      "label": "AIE · Sostenibilidad del suministro de baterías",
       "url": "https://www.iea.org/reports/ev-battery-supply-chain-sustainability"
     },
     {
-      "label": "ICCT: European life-cycle assessment",
+      "label": "ICCT · Evaluación del ciclo de vida en Europa",
       "url": "https://theicct.org/publication/electric-cars-life-cycle-analysis-emissions-europe-jul25/"
     },
     {
-      "label": "European Parliament: adopted framework",
+      "label": "Parlamento Europeo · Marco aprobado",
       "url": "https://www.europarl.europa.eu/news/en/press-room/20230210IPR74715/fit-for-55-zero-co2-emissions-for-new-cars-and-vans-in-2035"
     },
     {
-      "label": "Council: revision under discussion",
+      "label": "Consejo de la Unión Europea · Revisión en debate",
       "url": "https://www.consilium.europa.eu/en/meetings/env/2026/03/17/"
     },
     {
-      "label": "Élysée: joint declaration of 16 October 2026",
+      "label": "Élysée · Declaración conjunta del 16 de octubre de 2026",
       "url": "https://www.elysee.fr/emmanuel-macron/2026/10/16/declaration-de-presse-conjointe-franco-allemande-sur-lavenir-de-lindustrie-automobile-europeenne"
     },
     {
-      "label": "IEA: outlook for electric mobility",
+      "label": "AIE · Perspectivas de la movilidad eléctrica",
       "url": "https://www.iea.org/reports/global-ev-outlook-2026/outlook-for-electric-mobility-chap-9-11"
     }
   ],

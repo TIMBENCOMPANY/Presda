@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-22",
-  "updatedAt": "2026-10-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/discovery-darksky-hero.png",
     "alt": "Ilustración de observadores junto a un observatorio de montaña bajo una Vía Láctea luminosa"
@@ -45,11 +45,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La iluminación urbana se dispersa en la atmósfera y produce un resplandor que reduce el contraste de los objetos débiles. Alejarse permite descubrir estrellas y bandas de polvo que siempre estuvieron allí. La adaptación visual también importa: pantallas y faros pueden deshacer el beneficio de esperar tranquilamente. Elija un espacio seguro y abierto, deje que sus ojos se acostumbren y utilice solo la luz necesaria para moverse. [Fuente: science.nasa.gov](https://science.nasa.gov/solar-system/how-to-find-good-places-to-stargaze/)"
+      "text": "La iluminación urbana se dispersa en la atmósfera y produce un resplandor que reduce el contraste de los objetos débiles. Alejarse permite descubrir estrellas y bandas de polvo que siempre estuvieron allí. La adaptación visual también importa: pantallas y faros pueden deshacer el beneficio de esperar tranquilamente. Elija un espacio seguro y abierto, deje que sus ojos se acostumbren y utilice solo la luz necesaria para moverse. [NASA, cómo elegir dónde observar las estrellas](https://science.nasa.gov/solar-system/how-to-find-good-places-to-stargaze/)"
     },
     {
       "type": "paragraph",
-      "text": "El cielo visto directamente es más sutil que las fotografías. Las exposiciones largas acumulan luz y muestran colores y detalles que el ojo desnudo no distingue. La Vía Láctea suele parecer pálida y nebulosa. No es una versión decepcionante de una foto, sino otra experiencia, con una escala y quietud imposibles de reproducir en pantalla. Nuestro artículo sobre el universo aporta el contexto científico. [Fuente: science.nasa.gov](https://science.nasa.gov/solar-system/skywatching/night-sky-network/augusts-night-sky-notes-the-great-rift/) [Lectura relacionada 2](/articles/our-universe-big-bang-end-of-time/)"
+      "text": "El cielo visto directamente es más sutil que las fotografías. Las exposiciones largas acumulan luz y muestran colores y detalles que el ojo desnudo no distingue. La Vía Láctea suele parecer pálida y nebulosa. No es una versión decepcionante de una foto, sino otra experiencia, con una escala y quietud imposibles de reproducir en pantalla. Nuestro artículo sobre el universo aporta el contexto científico. [NASA · Gran Grieta de la Vía Láctea](https://science.nasa.gov/solar-system/skywatching/night-sky-network/augusts-night-sky-notes-the-great-rift/) [Lectura relacionada 2](/articles/our-universe-big-bang-end-of-time/)"
     },
     {
       "type": "heading",
@@ -57,7 +57,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una Reserva Internacional de Cielo Oscuro protege un núcleo oscuro con apoyo del territorio circundante; un parque combina conservación, iluminación responsable y educación pública. La certificación acredita una gestión, pero no garantiza cielos despejados ni acceso nocturno ilimitado. Otras organizaciones utilizan denominaciones diferentes. Compruebe quién certifica y cómo funciona la visita, en vez de considerar equivalentes todos los logotipos. [Fuente: darksky.org](https://darksky.org/what-we-do/international-dark-sky-places/dark-sky-place-types/)"
+      "text": "Una Reserva Internacional de Cielo Oscuro protege un núcleo oscuro con apoyo del territorio circundante; un parque combina conservación, iluminación responsable y educación pública. La certificación acredita una gestión, pero no garantiza cielos despejados ni acceso nocturno ilimitado. Otras organizaciones utilizan denominaciones diferentes. Compruebe quién certifica y cómo funciona la visita, en vez de considerar equivalentes todos los logotipos. [DarkSky International · Categorías de sitios](https://darksky.org/what-we-do/international-dark-sky-places/dark-sky-place-types/)"
     },
     {
       "type": "paragraph",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El norte de Chile reúne paisajes desérticos y grandes instalaciones astronómicas. Paranal ejemplifica la diferencia entre visitar un centro científico y observar por placer. ESO anuncia actualmente visitas gratuitas los sábados con inscripción obligatoria. Son recorridos diurnos programados. Los visitantes organizan el transporte y no pueden alojarse en la Residencia del observatorio. [Fuente: eso.org](https://eso.org/public/about-eso/visitors/paranal/)"
+      "text": "El norte de Chile reúne paisajes desérticos y grandes instalaciones astronómicas. Paranal ejemplifica la diferencia entre visitar un centro científico y observar por placer. ESO anuncia actualmente visitas gratuitas los sábados con inscripción obligatoria. Son recorridos diurnos programados. Los visitantes organizan el transporte y no pueden alojarse en la Residencia del observatorio. [ESO · Visitas a Paranal](https://eso.org/public/about-eso/visitors/paranal/)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "NamibRand es una Reserva Internacional de Cielo Oscuro que protege tanto el paisaje desértico como la noche. Es una buena opción para integrar la astronomía en una estancia más larga en la naturaleza. La autoridad turística namibia señala el frío nocturno del invierno desértico y las lluvias estivales. Visitar un país cálido también puede exigir ropa de abrigo importante para la noche. [Fuente: darksky.org](https://darksky.org/places/namibrand-dark-sky-reserve/) [Fuente: visitnamibia.com.na](https://visitnamibia.com.na/climate/)"
+      "text": "NamibRand es una Reserva Internacional de Cielo Oscuro que protege tanto el paisaje desértico como la noche. Es una buena opción para integrar la astronomía en una estancia más larga en la naturaleza. La autoridad turística namibia señala el frío nocturno del invierno desértico y las lluvias estivales. Visitar un país cálido también puede exigir ropa de abrigo importante para la noche. [DarkSky · Reserva de NamibRand](https://darksky.org/places/namibrand-dark-sky-reserve/) [Namibia Tourism · Clima de Namibia](https://visitnamibia.com.na/climate/)"
     },
     {
       "type": "paragraph",
@@ -93,11 +93,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La Reserva Internacional Aoraki Mackenzie permite explorar el cielo austral desde la Isla Sur. En torno al lago Tekapo / Takapō, la astronomía puede acompañarse de una comprensión de las relaciones maoríes con el cielo. Elija guías que expliquen el origen de sus conocimientos culturales y distingan las tradiciones vivas del entretenimiento genérico sobre constelaciones. [Fuente: darksky.org](https://darksky.org/places/aoraki-mackenzie-dark-sky-reserve/0/)"
+      "text": "La Reserva Internacional Aoraki Mackenzie permite explorar el cielo austral desde la Isla Sur. En torno al lago Tekapo / Takapō, la astronomía puede acompañarse de una comprensión de las relaciones maoríes con el cielo. Elija guías que expliquen el origen de sus conocimientos culturales y distingan las tradiciones vivas del entretenimiento genérico sobre constelaciones. [DarkSky · Reserva Aoraki Mackenzie](https://darksky.org/places/aoraki-mackenzie-dark-sky-reserve/0/)"
     },
     {
       "type": "paragraph",
-      "text": "Dark Sky Project diferencia sus experiencias exteriores en Mount John y el observatorio privado de Cowan de una actividad interior independiente de las nubes. La distinción importa al comparar entradas: una presentación interior puede ser excelente sin equivaler a una noche despejada al telescopio. El invierno austral ofrece noches largas y frías; el verano modifica el horario de oscuridad. Lea las condiciones de cancelación antes de pagar. [Fuente: darkskyproject.co.nz](https://darkskyproject.co.nz/experiences/) [Fuente: darkskyproject.co.nz](https://darkskyproject.co.nz/terms-and-conditions/)"
+      "text": "Dark Sky Project diferencia sus experiencias exteriores en Mount John y el observatorio privado de Cowan de una actividad interior independiente de las nubes. La distinción importa al comparar entradas: una presentación interior puede ser excelente sin equivaler a una noche despejada al telescopio. El invierno austral ofrece noches largas y frías; el verano modifica el horario de oscuridad. Lea las condiciones de cancelación antes de pagar. [Dark Sky Project · Actividades disponibles](https://darkskyproject.co.nz/experiences/) [Dark Sky Project · Condiciones de visita](https://darkskyproject.co.nz/terms-and-conditions/)"
     },
     {
       "type": "heading",
@@ -105,11 +105,11 @@
     },
     {
       "type": "paragraph",
-      "text": "El observatorio del Roque de los Muchachos, en La Palma, ofrece visitas reservadas con antelación y dirigidas por especialistas. El IAC especifica que son diurnas y dependen del tiempo y de la actividad científica. Conocer un observatorio operativo tiene una finalidad diferente de una excursión nocturna autorizada. La meteorología de montaña, los cierres y los tiempos de conducción merecen tanta atención como las imágenes de los telescopios. [Fuente: www.iac.es](https://www.iac.es/en/observatorios-de-canarias/roque-de-los-muchachos-observatory/visits)"
+      "text": "El observatorio del Roque de los Muchachos, en La Palma, ofrece visitas reservadas con antelación y dirigidas por especialistas. El IAC especifica que son diurnas y dependen del tiempo y de la actividad científica. Conocer un observatorio operativo tiene una finalidad diferente de una excursión nocturna autorizada. La meteorología de montaña, los cierres y los tiempos de conducción merecen tanta atención como las imágenes de los telescopios. [IAC · Visitas al Roque de los Muchachos](https://www.iac.es/en/observatorios-de-canarias/roque-de-los-muchachos-observatory/visits)"
     },
     {
       "type": "paragraph",
-      "text": "En Portugal, el observatorio oficial Dark Sky Alqueva, en Cumeada, combina turismo rural con observación guiada. Visit Portugal también presenta el Observatorio del Lago Alqueva, otra instalación cerca de Monsaraz. Compruebe qué recinto y punto de encuentro identifica su reserva. Es una opción para unir astronomía, pueblos, gastronomía y paisaje sin organizar todo el viaje alrededor de una instalación científica remota. [Fuente: www.visitportugal.com](https://www.visitportugal.com/en/content/observatorio-oficial-dark-sky-alqueva) [Fuente: www.visitportugal.com](https://www.visitportugal.com/en/content/observat%C3%B3rio-do-lago-alqueva-ola)"
+      "text": "En Portugal, el observatorio oficial Dark Sky Alqueva, en Cumeada, combina turismo rural con observación guiada. Visit Portugal también presenta el Observatorio del Lago Alqueva, otra instalación cerca de Monsaraz. Compruebe qué recinto y punto de encuentro identifica su reserva. Es una opción para unir astronomía, pueblos, gastronomía y paisaje sin organizar todo el viaje alrededor de una instalación científica remota. [Visit Portugal · Observatorio de Cumeada](https://www.visitportugal.com/en/content/observatorio-oficial-dark-sky-alqueva) [Visit Portugal · Observatorio del lago de Alqueva](https://www.visitportugal.com/en/content/observat%C3%B3rio-do-lago-alqueva-ola)"
     },
     {
       "type": "heading",
@@ -117,11 +117,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Natural Bridges, en Utah, permite observar desde lugares como el aparcamiento del centro de visitantes y el camping. El NPS señala el verano como una buena época para la Vía Láctea, aunque las nubes y el monzón pueden interferir. No es necesario recorrer un sendero pedregoso a oscuras para vivir una noche memorable. Un espacio conocido y autorizado suele ser la mejor primera elección. [Fuente: www.nps.gov](https://www.nps.gov/nabr/planyourvisit/summer.htm)"
+      "text": "Natural Bridges, en Utah, permite observar desde lugares como el aparcamiento del centro de visitantes y el camping. El NPS señala el verano como una buena época para la Vía Láctea, aunque las nubes y el monzón pueden interferir. No es necesario recorrer un sendero pedregoso a oscuras para vivir una noche memorable. Un espacio conocido y autorizado suele ser la mejor primera elección. [NPS · Verano en Natural Bridges](https://www.nps.gov/nabr/planyourvisit/summer.htm)"
     },
     {
       "type": "paragraph",
-      "text": "Northumberland ofrece una experiencia distinta: oscuridad dentro de un paisaje británico habitado, con largas tardes de observación en otoño e invierno. Su parque nacional publica una guía práctica. Las nubes representan una limitación real; la flexibilidad vale más que prometerse una fotografía concreta. Un destino cercano que permita varios intentos puede ser mejor para usted que un lugar célebre extranjero disponible solo una noche. [Fuente: www.northumberlandnationalpark.org.uk](https://www.northumberlandnationalpark.org.uk/wp-content/uploads/2020/11/Northumberland-National-Park-Stargazing-Guide.pdf)"
+      "text": "Northumberland ofrece una experiencia distinta: oscuridad dentro de un paisaje británico habitado, con largas tardes de observación en otoño e invierno. Su parque nacional publica una guía práctica. Las nubes representan una limitación real; la flexibilidad vale más que prometerse una fotografía concreta. Un destino cercano que permita varios intentos puede ser mejor para usted que un lugar célebre extranjero disponible solo una noche. [Northumberland National Park · Guía de observación de estrellas](https://www.northumberlandnationalpark.org.uk/wp-content/uploads/2020/11/Northumberland-National-Park-Stargazing-Guide.pdf)"
     },
     {
       "type": "heading",
@@ -129,7 +129,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un viaje para ver la Vía Láctea necesita algo más que una luna nueva en el calendario. La posición del centro galáctico cambia con la hora y la estación, mientras la latitud determina su altura. Consulte una aplicación de planetario para el lugar y la fecha exactos, incluidos salida y puesta de la Luna y final del crepúsculo. La ausencia de Luna no sirve si el objeto buscado está bajo el horizonte. La NASA explica el valor de las noches estivales oscuras para observadores del norte. [Fuente: science.nasa.gov](https://science.nasa.gov/solar-system/whats-up-july-2026-skywatching-tips-from-nasa/?trk=article-ssr-frontend-pulse_little-text-block)"
+      "text": "Un viaje para ver la Vía Láctea necesita algo más que una luna nueva en el calendario. La posición del centro galáctico cambia con la hora y la estación, mientras la latitud determina su altura. Consulte una aplicación de planetario para el lugar y la fecha exactos, incluidos salida y puesta de la Luna y final del crepúsculo. La ausencia de Luna no sirve si el objeto buscado está bajo el horizonte. La NASA explica el valor de las noches estivales oscuras para observadores del norte. [NASA · Vía Láctea y cielo de julio](https://science.nasa.gov/solar-system/whats-up-july-2026-skywatching-tips-from-nasa/?trk=article-ssr-frontend-pulse_little-text-block)"
     },
     {
       "type": "paragraph",
@@ -141,7 +141,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los costes van desde una salida local hasta unas vacaciones especializadas. En octubre de 2026, Natural Bridges anuncia 20 dólares estadounidenses por vehículo privado, válidos durante siete días. La visita pública a Paranal es gratuita, pero llegar hasta allí no lo es. Ninguna cifra representa un viaje completo. Separe la observación del transporte, alojamiento, comidas, alquiler de material y costes asociados a una cancelación. [Fuente: www.nps.gov](https://www.nps.gov/nabr/planyourvisit/fees.htm)"
+      "text": "Los costes van desde una salida local hasta unas vacaciones especializadas. En octubre de 2026, Natural Bridges anuncia 20 dólares estadounidenses por vehículo privado, válidos durante siete días. La visita pública a Paranal es gratuita, pero llegar hasta allí no lo es. Ninguna cifra representa un viaje completo. Separe la observación del transporte, alojamiento, comidas, alquiler de material y costes asociados a una cancelación. [NPS · Tarifas de Natural Bridges](https://www.nps.gov/nabr/planyourvisit/fees.htm)"
     },
     {
       "type": "paragraph",
@@ -153,7 +153,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Empiece con un trípode estable, batería cargada y una cámara o teléfono con ajustes nocturnos apropiados. Enfoque con cuidado y revise una toma de prueba. Una exposición más larga no siempre mejora la foto: la rotación terrestre convierte estrellas en trazos y las luces cercanas pueden saturar la escena. La guía de fotografía con móviles de la NASA explica las posibilidades y limitaciones de las cámaras pequeñas. [Fuente: assets.science.nasa.gov](https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Astrophotography_Guide.pdf)"
+      "text": "Empiece con un trípode estable, batería cargada y una cámara o teléfono con ajustes nocturnos apropiados. Enfoque con cuidado y revise una toma de prueba. Una exposición más larga no siempre mejora la foto: la rotación terrestre convierte estrellas en trazos y las luces cercanas pueden saturar la escena. La guía de fotografía con móviles de la NASA explica las posibilidades y limitaciones de las cámaras pequeñas. [NASA · Astrofotografía con el móvil](https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Astrophotography_Guide.pdf)"
     },
     {
       "type": "paragraph",
@@ -165,7 +165,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La iluminación responsable no significa apagarlo todo sin considerar la seguridad. DarkSky y la Illuminating Engineering Society recomiendan luz útil, dirigida con precisión, limitada a la intensidad necesaria, encendida solo cuando hace falta y sin exceso de componente azul. Los visitantes pueden apoyar ese enfoque al elegir alojamiento, reducir luces decorativas y respetar las normas locales. [Fuente: darksky.org](https://darksky.org/RESOURCES/guides-and-how-tos/lighting-principles/)"
+      "text": "La iluminación responsable no significa apagarlo todo sin considerar la seguridad. DarkSky y la Illuminating Engineering Society recomiendan luz útil, dirigida con precisión, limitada a la intensidad necesaria, encendida solo cuando hace falta y sin exceso de componente azul. Los visitantes pueden apoyar ese enfoque al elegir alojamiento, reducir luces decorativas y respetar las normas locales. [DarkSky / IES · Principios de iluminación](https://darksky.org/RESOURCES/guides-and-how-tos/lighting-principles/)"
     },
     {
       "type": "paragraph",
@@ -178,71 +178,71 @@
       "url": "https://science.nasa.gov/solar-system/how-to-find-good-places-to-stargaze/"
     },
     {
-      "label": "NASA: the Great Rift",
+      "label": "NASA · Gran Grieta de la Vía Láctea",
       "url": "https://science.nasa.gov/solar-system/skywatching/night-sky-network/augusts-night-sky-notes-the-great-rift/"
     },
     {
-      "label": "DarkSky International: place types",
+      "label": "DarkSky International · Categorías de sitios",
       "url": "https://darksky.org/what-we-do/international-dark-sky-places/dark-sky-place-types/"
     },
     {
-      "label": "ESO: public visits to Paranal",
+      "label": "ESO · Visitas a Paranal",
       "url": "https://eso.org/public/about-eso/visitors/paranal/"
     },
     {
-      "label": "DarkSky: NamibRand",
+      "label": "DarkSky · Reserva de NamibRand",
       "url": "https://darksky.org/places/namibrand-dark-sky-reserve/"
     },
     {
-      "label": "Namibia Tourism: climate",
+      "label": "Namibia Tourism · Clima de Namibia",
       "url": "https://visitnamibia.com.na/climate/"
     },
     {
-      "label": "DarkSky: Aoraki Mackenzie",
+      "label": "DarkSky · Reserva Aoraki Mackenzie",
       "url": "https://darksky.org/places/aoraki-mackenzie-dark-sky-reserve/0/"
     },
     {
-      "label": "Dark Sky Project: experiences",
+      "label": "Dark Sky Project · Actividades disponibles",
       "url": "https://darkskyproject.co.nz/experiences/"
     },
     {
-      "label": "Dark Sky Project: terms",
+      "label": "Dark Sky Project · Condiciones de visita",
       "url": "https://darkskyproject.co.nz/terms-and-conditions/"
     },
     {
-      "label": "IAC: Roque de los Muchachos visits",
+      "label": "IAC · Visitas al Roque de los Muchachos",
       "url": "https://www.iac.es/en/observatorios-de-canarias/roque-de-los-muchachos-observatory/visits"
     },
     {
-      "label": "Visit Portugal: Cumeada observatory",
+      "label": "Visit Portugal · Observatorio de Cumeada",
       "url": "https://www.visitportugal.com/en/content/observatorio-oficial-dark-sky-alqueva"
     },
     {
-      "label": "Visit Portugal: Alqueva Lake Observatory",
+      "label": "Visit Portugal · Observatorio del lago de Alqueva",
       "url": "https://www.visitportugal.com/en/content/observat%C3%B3rio-do-lago-alqueva-ola"
     },
     {
-      "label": "NPS: summer at Natural Bridges",
+      "label": "NPS · Verano en Natural Bridges",
       "url": "https://www.nps.gov/nabr/planyourvisit/summer.htm"
     },
     {
-      "label": "Northumberland National Park: stargazing guide",
+      "label": "Northumberland National Park · Guía de observación de estrellas",
       "url": "https://www.northumberlandnationalpark.org.uk/wp-content/uploads/2020/11/Northumberland-National-Park-Stargazing-Guide.pdf"
     },
     {
-      "label": "NASA: July skywatching and the Milky Way",
+      "label": "NASA · Vía Láctea y cielo de julio",
       "url": "https://science.nasa.gov/solar-system/whats-up-july-2026-skywatching-tips-from-nasa/?trk=article-ssr-frontend-pulse_little-text-block"
     },
     {
-      "label": "NPS: Natural Bridges fees",
+      "label": "NPS · Tarifas de Natural Bridges",
       "url": "https://www.nps.gov/nabr/planyourvisit/fees.htm"
     },
     {
-      "label": "NASA: smartphone astrophotography",
+      "label": "NASA · Astrofotografía con el móvil",
       "url": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/a/Astrophotography_Guide.pdf"
     },
     {
-      "label": "DarkSky and IES: lighting principles",
+      "label": "DarkSky / IES · Principios de iluminación",
       "url": "https://darksky.org/RESOURCES/guides-and-how-tos/lighting-principles/"
     }
   ],

@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/blackhole-2026-hero.jpg",
     "alt": "Ilustración aportada de un disco luminoso deformado por lente gravitatoria. No muestra una observación del interior ni una escala real."
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una vía establecida comienza cuando una estrella masiva deja de sostener su núcleo contra la gravedad. Según el núcleo y la historia estelar, el colapso puede dejar una estrella de neutrones o producir un agujero negro. No todas las estrellas que mueren se convierten en uno, y el Sol carece de masa suficiente para seguir esa ruta. Los agujeros negros también crecen al acumular materia y fusionarse, sin absorber automáticamente todo a cualquier distancia. [Fuente: science.nasa.gov](https://science.nasa.gov/universe/black-holes/types/)"
+      "text": "Una vía establecida comienza cuando una estrella masiva deja de sostener su núcleo contra la gravedad. Según el núcleo y la historia estelar, el colapso puede dejar una estrella de neutrones o producir un agujero negro. No todas las estrellas que mueren se convierten en uno, y el Sol carece de masa suficiente para seguir esa ruta. Los agujeros negros también crecen al acumular materia y fusionarse, sin absorber automáticamente todo a cualquier distancia. [NASA, tipos de agujeros negros](https://science.nasa.gov/universe/black-holes/types/)"
     },
     {
       "type": "paragraph",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Para un agujero ideal sin rotación ni carga, el radio del horizonte es 2GM/c²: G representa la constante gravitatoria, M la masa y c la velocidad de la luz. Una masa solar corresponde aproximadamente a tres kilómetros de radio. Es una relación de escala, no la afirmación de que ese objeto deba formarse mediante colapso estelar ordinario. La rotación modifica la geometría, por lo que la fórmula no es universal. [Fuente: www.nasa.gov](https://www.nasa.gov/wp-content/uploads/2013/05/black_hole_math.pdf)"
+      "text": "Para un agujero ideal sin rotación ni carga, el radio del horizonte es 2GM/c²: G representa la constante gravitatoria, M la masa y c la velocidad de la luz. Una masa solar corresponde aproximadamente a tres kilómetros de radio. Es una relación de escala, no la afirmación de que ese objeto deba formarse mediante colapso estelar ordinario. La rotación modifica la geometría, por lo que la fórmula no es universal. [NASA · Matemáticas de los agujeros negros](https://www.nasa.gov/wp-content/uploads/2013/05/black_hole_math.pdf)"
     },
     {
       "type": "heading",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El gas que cae hacia un agujero negro puede formar un disco de acreción caliente fuera del horizonte. Procesos disipativos y magnéticos liberan energía en el flujo. La gravedad curva las trayectorias luminosas y deforma la imagen del disco. Los arcos brillantes de las ilustraciones representan esa materia y las lentes gravitacionales, no llamas visibles dentro de una cavidad. [Fuente: science.nasa.gov](https://science.nasa.gov/universe/black-holes/anatomy/)"
+      "text": "El gas que cae hacia un agujero negro puede formar un disco de acreción caliente fuera del horizonte. Procesos disipativos y magnéticos liberan energía en el flujo. La gravedad curva las trayectorias luminosas y deforma la imagen del disco. Los arcos brillantes de las ilustraciones representan esa materia y las lentes gravitacionales, no llamas visibles dentro de una cavidad. [NASA · Anatomía de un agujero negro](https://science.nasa.gov/universe/black-holes/anatomy/)"
     },
     {
       "type": "paragraph",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las visualizaciones relativistas de la NASA calculan trayectorias de luz y movimiento de cámara para explorar estos recorridos. Ilustran un modelo, no observan un descenso real. En un agujero bastante grande, las fuerzas de marea en el horizonte pueden ser relativamente modestas. Eso no permite regresar: unas condiciones locales normales pueden coexistir con la pérdida irreversible de comunicación hacia fuera. [Fuente: science.nasa.gov](https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/)"
+      "text": "Las visualizaciones relativistas de la NASA calculan trayectorias de luz y movimiento de cámara para explorar estos recorridos. Ilustran un modelo, no observan un descenso real. En un agujero bastante grande, las fuerzas de marea en el horizonte pueden ser relativamente modestas. Eso no permite regresar: unas condiciones locales normales pueden coexistir con la pérdida irreversible de comunicación hacia fuera. [NASA · Simulación de una caída](https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/)"
     },
     {
       "type": "heading",
@@ -97,7 +97,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La relatividad distingue el tiempo medido a lo largo de una trayectoria de las coordenadas usadas para describir los acontecimientos. Confundirlos crea la impresión de que alguien cruza y nunca cruza el horizonte. La coordenada temporal exterior de Schwarzschild deja de funcionar adecuadamente allí, sin demostrar una pared física. Caer tampoco concede automáticamente una visión de todo el futuro infinito del universo. [Fuente: www.as.utexas.edu](https://www.as.utexas.edu/astronomy/education/fall13/wheeler/secure/rev.ex4.fall.13.pdf)"
+      "text": "La relatividad distingue el tiempo medido a lo largo de una trayectoria de las coordenadas usadas para describir los acontecimientos. Confundirlos crea la impresión de que alguien cruza y nunca cruza el horizonte. La coordenada temporal exterior de Schwarzschild deja de funcionar adecuadamente allí, sin demostrar una pared física. Caer tampoco concede automáticamente una visión de todo el futuro infinito del universo. [Universidad de Texas · Apuntes de astronomía](https://www.as.utexas.edu/astronomy/education/fall13/wheeler/secure/rev.ex4.fall.13.pdf)"
     },
     {
       "type": "heading",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El estiramiento peligroso procede de fuerzas de marea: la gravedad cambia entre distintas partes de un objeto. Unos pies más próximos y una cabeza más alejada no siguen exactamente la misma tendencia. En un marco de caída apropiado, el cuerpo se estira en una dirección y se comprime en otras. El principio también interviene en las mareas comunes, pero cerca de objetos compactos los gradientes pueden ser destructivos. [Fuente: science.nasa.gov](https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/)"
+      "text": "El estiramiento peligroso procede de fuerzas de marea: la gravedad cambia entre distintas partes de un objeto. Unos pies más próximos y una cabeza más alejada no siguen exactamente la misma tendencia. En un marco de caída apropiado, el cuerpo se estira en una dirección y se comprime en otras. El principio también interviene en las mareas comunes, pero cerca de objetos compactos los gradientes pueden ser destructivos. [NASA · Disrupción por fuerzas de marea](https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/)"
     },
     {
       "type": "paragraph",
@@ -117,7 +117,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En la solución ideal de Schwarzschild, el movimiento interior termina en una singularidad donde la curvatura crece sin límite. Los teoremas generales establecen, bajo determinados supuestos, que no todas las trayectorias de caída libre pueden prolongarse indefinidamente. No describen la composición microscópica de un objeto final. Presentar la singularidad como una bolita fotografiada de densidad infinita convierte un límite matemático en una falsa observación. [Fuente: doi.org](https://doi.org/10.1098/rspa.1970.0021)"
+      "text": "En la solución ideal de Schwarzschild, el movimiento interior termina en una singularidad donde la curvatura crece sin límite. Los teoremas generales establecen, bajo determinados supuestos, que no todas las trayectorias de caída libre pueden prolongarse indefinidamente. No describen la composición microscópica de un objeto final. Presentar la singularidad como una bolita fotografiada de densidad infinita convierte un límite matemático en una falsa observación. [Hawking y Penrose · Teorema de singularidades](https://doi.org/10.1098/rspa.1970.0021)"
     },
     {
       "type": "paragraph",
@@ -129,7 +129,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El cálculo de Stephen Hawking predice radiación térmica de campos cuánticos en el espacio-tiempo de un agujero negro. Si pierde más energía de la que absorbe, disminuye su masa. En el caso simple, los menores son más calientes. Los agujeros astrofísicos deberían ser extremadamente fríos y su radiación no se ha detectado directamente. La luz caliente de un disco de acreción responde a otro mecanismo. [Fuente: doi.org](https://doi.org/10.1007/BF02345020)"
+      "text": "El cálculo de Stephen Hawking predice radiación térmica de campos cuánticos en el espacio-tiempo de un agujero negro. Si pierde más energía de la que absorbe, disminuye su masa. En el caso simple, los menores son más calientes. Los agujeros astrofísicos deberían ser extremadamente fríos y su radiación no se ha detectado directamente. La luz caliente de un disco de acreción responde a otro mecanismo. [Hawking · Cálculo de la radiación](https://doi.org/10.1007/BF02345020)"
     },
     {
       "type": "paragraph",
@@ -141,11 +141,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La evolución cuántica ordinaria conserva la información que describe un estado físico completo. El escenario inicial de evaporación parecía permitir su desaparición en radiación térmica sin rasgos distintivos. Esa tensión es la paradoja de la información. Trata estados cuánticos y correlaciones, no la posibilidad de reconstruir un objeto con herramientas cotidianas. Perder acceso práctico y destruir información fundamentalmente son afirmaciones distintas. [Fuente: doi.org](https://doi.org/10.1103/PhysRevD.14.2460)"
+      "text": "La evolución cuántica ordinaria conserva la información que describe un estado físico completo. El escenario inicial de evaporación parecía permitir su desaparición en radiación térmica sin rasgos distintivos. Esa tensión es la paradoja de la información. Trata estados cuánticos y correlaciones, no la posibilidad de reconstruir un objeto con herramientas cotidianas. Perder acceso práctico y destruir información fundamentalmente son afirmaciones distintas. [Hawking · Análisis de 1976](https://doi.org/10.1103/PhysRevD.14.2460)"
     },
     {
       "type": "paragraph",
-      "text": "La investigación sobre holografía y entrelazamiento cuántico ha progresado mucho en modelos controlados. Cálculos de entropía de la radiación recuperan comportamientos compatibles con conservar información. Son pistas importantes, no observaciones directas del interior de agujeros astrofísicos. Tampoco ofrecen un relato universalmente verificado de cualquier caída. Resolver un modelo y establecer experimentalmente una explicación de la naturaleza siguen siendo logros diferentes. [Fuente: doi.org](https://doi.org/10.1038/s42254-019-0146-z)"
+      "text": "La investigación sobre holografía y entrelazamiento cuántico ha progresado mucho en modelos controlados. Cálculos de entropía de la radiación recuperan comportamientos compatibles con conservar información. Son pistas importantes, no observaciones directas del interior de agujeros astrofísicos. Tampoco ofrecen un relato universalmente verificado de cualquier caída. Resolver un modelo y establecer experimentalmente una explicación de la naturaleza siguen siendo logros diferentes. [Maldacena · Perspectiva del investigador](https://doi.org/10.1038/s42254-019-0146-z)"
     },
     {
       "type": "heading",
@@ -153,7 +153,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La primera señal gravitacional observada por LIGO el 14 de septiembre de 2015, anunciada en febrero de 2016, correspondía a la fusión de dos agujeros negros. El Event Horizon Telescope publicó una imagen del entorno de M87* en 2019 y de Sagitario A* en 2022. Estas observaciones prueban la gravedad intensa mediante señales exteriores. La sombra oscura no es una fotografía resuelta del interior, ni su tamaño aparente equivale simplemente al diámetro del horizonte. [Fuente: ligo.org](https://ligo.org/detections/gw150914/) [Fuente: www.eso.org](https://www.eso.org/public/news/eso2208-eht-mw/)"
+      "text": "La primera señal gravitacional observada por LIGO el 14 de septiembre de 2015, anunciada en febrero de 2016, correspondía a la fusión de dos agujeros negros. El Event Horizon Telescope publicó una imagen del entorno de M87* en 2019 y de Sagitario A* en 2022. Estas observaciones prueban la gravedad intensa mediante señales exteriores. La sombra oscura no es una fotografía resuelta del interior, ni su tamaño aparente equivale simplemente al diámetro del horizonte. [LIGO · Detección de GW150914](https://ligo.org/detections/gw150914/) [ESO · Observación de Sagitario A*](https://www.eso.org/public/news/eso2208-eht-mw/)"
     },
     {
       "type": "paragraph",
@@ -166,47 +166,47 @@
       "url": "https://science.nasa.gov/universe/black-holes/types/"
     },
     {
-      "label": "NASA’s black-hole mathematics",
+      "label": "NASA · Matemáticas de los agujeros negros",
       "url": "https://www.nasa.gov/wp-content/uploads/2013/05/black_hole_math.pdf"
     },
     {
-      "label": "NASA’s anatomy guide",
+      "label": "NASA · Anatomía de un agujero negro",
       "url": "https://science.nasa.gov/universe/black-holes/anatomy/"
     },
     {
-      "label": "NASA’s simulated plunge",
+      "label": "NASA · Simulación de una caída",
       "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/"
     },
     {
-      "label": "University of Texas astronomy notes",
+      "label": "Universidad de Texas · Apuntes de astronomía",
       "url": "https://www.as.utexas.edu/astronomy/education/fall13/wheeler/secure/rev.ex4.fall.13.pdf"
     },
     {
-      "label": "NASA on tidal disruption",
+      "label": "NASA · Disrupción por fuerzas de marea",
       "url": "https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/"
     },
     {
-      "label": "Hawking and Penrose’s singularity theorem",
+      "label": "Hawking y Penrose · Teorema de singularidades",
       "url": "https://doi.org/10.1098/rspa.1970.0021"
     },
     {
-      "label": "Hawking’s detailed radiation calculation",
+      "label": "Hawking · Cálculo de la radiación",
       "url": "https://doi.org/10.1007/BF02345020"
     },
     {
-      "label": "Hawking’s 1976 analysis",
+      "label": "Hawking · Análisis de 1976",
       "url": "https://doi.org/10.1103/PhysRevD.14.2460"
     },
     {
-      "label": "Maldacena’s research perspective",
+      "label": "Maldacena · Perspectiva del investigador",
       "url": "https://doi.org/10.1038/s42254-019-0146-z"
     },
     {
-      "label": "LIGO’s detection record",
+      "label": "LIGO · Detección de GW150914",
       "url": "https://ligo.org/detections/gw150914/"
     },
     {
-      "label": "ESO on Sagittarius A*",
+      "label": "ESO · Observación de Sagitario A*",
       "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
     }
   ],

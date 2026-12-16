@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/blackhole-2026-hero.jpg",
     "alt": "Illustration fournie : disque lumineux déformé par lentille gravitationnelle. Ni observation de l’intérieur ni schéma à l’échelle."
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une voie établie commence lorsqu’une étoile massive ne peut plus soutenir son cœur contre la gravité. Selon le cœur et l’histoire de l’étoile, l’effondrement peut laisser une étoile à neutrons ou produire un trou noir. Toutes les étoiles mourantes ne deviennent pas des trous noirs, et le Soleil n’est pas assez massif pour suivre cette voie. Les trous noirs grandissent aussi par accrétion et par fusion, sans aspirer automatiquement tout ce qui existe à n’importe quelle distance. [Source: science.nasa.gov](https://science.nasa.gov/universe/black-holes/types/)"
+      "text": "Une voie établie commence lorsqu’une étoile massive ne peut plus soutenir son cœur contre la gravité. Selon le cœur et l’histoire de l’étoile, l’effondrement peut laisser une étoile à neutrons ou produire un trou noir. Toutes les étoiles mourantes ne deviennent pas des trous noirs, et le Soleil n’est pas assez massif pour suivre cette voie. Les trous noirs grandissent aussi par accrétion et par fusion, sans aspirer automatiquement tout ce qui existe à n’importe quelle distance. [NASA, catégories de trous noirs](https://science.nasa.gov/universe/black-holes/types/)"
     },
     {
       "type": "paragraph",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Pour un trou noir idéal sans rotation ni charge, le rayon de l’horizon vaut 2GM/c² : G est la constante gravitationnelle, M la masse et c la vitesse de la lumière. Une masse solaire correspond à environ trois kilomètres de rayon. Cette relation d’échelle ne signifie pas qu’un tel objet se forme nécessairement par effondrement stellaire ordinaire. La rotation modifie la géométrie, donc cette formule simple n’est pas universelle. [Source: www.nasa.gov](https://www.nasa.gov/wp-content/uploads/2013/05/black_hole_math.pdf)"
+      "text": "Pour un trou noir idéal sans rotation ni charge, le rayon de l’horizon vaut 2GM/c² : G est la constante gravitationnelle, M la masse et c la vitesse de la lumière. Une masse solaire correspond à environ trois kilomètres de rayon. Cette relation d’échelle ne signifie pas qu’un tel objet se forme nécessairement par effondrement stellaire ordinaire. La rotation modifie la géométrie, donc cette formule simple n’est pas universelle. [NASA · Mathématiques des trous noirs](https://www.nasa.gov/wp-content/uploads/2013/05/black_hole_math.pdf)"
     },
     {
       "type": "heading",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le gaz attiré vers un trou noir peut former un disque d’accrétion chaud à l’extérieur de l’horizon. Les processus dissipatifs et magnétiques libèrent de l’énergie dans cet écoulement. La gravité courbe les trajets lumineux et déforme l’image du disque. Les arcs brillants des illustrations représentent cette matière et les effets de lentille, pas des flammes visibles au fond d’une cavité. [Source: science.nasa.gov](https://science.nasa.gov/universe/black-holes/anatomy/)"
+      "text": "Le gaz attiré vers un trou noir peut former un disque d’accrétion chaud à l’extérieur de l’horizon. Les processus dissipatifs et magnétiques libèrent de l’énergie dans cet écoulement. La gravité courbe les trajets lumineux et déforme l’image du disque. Les arcs brillants des illustrations représentent cette matière et les effets de lentille, pas des flammes visibles au fond d’une cavité. [NASA · Anatomie d’un trou noir](https://science.nasa.gov/universe/black-holes/anatomy/)"
     },
     {
       "type": "paragraph",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les visualisations relativistes de la NASA calculent les trajets de lumière et le mouvement d’une caméra pour explorer de tels parcours. Elles illustrent un modèle, sans observer une descente réelle. Pour un trou noir assez grand, les forces de marée à l’horizon peuvent être relativement modestes. Cela ne permet aucun retour : des conditions locales ordinaires peuvent coexister avec la perte irréversible de communication vers l’extérieur. [Source: science.nasa.gov](https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/)"
+      "text": "Les visualisations relativistes de la NASA calculent les trajets de lumière et le mouvement d’une caméra pour explorer de tels parcours. Elles illustrent un modèle, sans observer une descente réelle. Pour un trou noir assez grand, les forces de marée à l’horizon peuvent être relativement modestes. Cela ne permet aucun retour : des conditions locales ordinaires peuvent coexister avec la perte irréversible de communication vers l’extérieur. [NASA · Simulation d’une chute](https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/)"
     },
     {
       "type": "heading",
@@ -97,7 +97,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La relativité distingue le temps mesuré le long d’une trajectoire des coordonnées utilisées pour décrire les événements. Leur confusion donne l’impression qu’un voyageur franchit et ne franchit jamais l’horizon. La coordonnée temporelle extérieure de Schwarzschild devient inadéquate à cette frontière, ce qui ne prouve pas l’existence d’un mur. Tomber ne donne pas non plus automatiquement accès à tout l’avenir infini de l’Univers. [Source: www.as.utexas.edu](https://www.as.utexas.edu/astronomy/education/fall13/wheeler/secure/rev.ex4.fall.13.pdf)"
+      "text": "La relativité distingue le temps mesuré le long d’une trajectoire des coordonnées utilisées pour décrire les événements. Leur confusion donne l’impression qu’un voyageur franchit et ne franchit jamais l’horizon. La coordonnée temporelle extérieure de Schwarzschild devient inadéquate à cette frontière, ce qui ne prouve pas l’existence d’un mur. Tomber ne donne pas non plus automatiquement accès à tout l’avenir infini de l’Univers. [Université du Texas · Notes d’astronomie](https://www.as.utexas.edu/astronomy/education/fall13/wheeler/secure/rev.ex4.fall.13.pdf)"
     },
     {
       "type": "heading",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’étirement dangereux provient des forces de marée : la gravité varie entre les différentes parties d’un objet. Des pieds plus proches du trou noir et une tête plus éloignée ne suivent pas la même tendance. Dans un référentiel de chute adapté, l’objet s’allonge dans une direction et se comprime dans les autres. Le principe existe dans les marées ordinaires, mais les gradients près d’un objet compact peuvent devenir destructeurs. [Source: science.nasa.gov](https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/)"
+      "text": "L’étirement dangereux provient des forces de marée : la gravité varie entre les différentes parties d’un objet. Des pieds plus proches du trou noir et une tête plus éloignée ne suivent pas la même tendance. Dans un référentiel de chute adapté, l’objet s’allonge dans une direction et se comprime dans les autres. Le principe existe dans les marées ordinaires, mais les gradients près d’un objet compact peuvent devenir destructeurs. [NASA · Dislocation par effet de marée](https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/)"
     },
     {
       "type": "paragraph",
@@ -117,7 +117,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Dans la solution idéale de Schwarzschild, le mouvement intérieur aboutit à une singularité où la courbure diverge. Les théorèmes généraux de singularité établissent, sous certaines hypothèses, que les trajectoires de chute libre ne peuvent pas toujours être prolongées indéfiniment. Ils ne décrivent pas la composition microscopique d’un objet final. Présenter la singularité comme un grain photographié de matière infiniment dense transforme une limite mathématique en fausse observation. [Source: doi.org](https://doi.org/10.1098/rspa.1970.0021)"
+      "text": "Dans la solution idéale de Schwarzschild, le mouvement intérieur aboutit à une singularité où la courbure diverge. Les théorèmes généraux de singularité établissent, sous certaines hypothèses, que les trajectoires de chute libre ne peuvent pas toujours être prolongées indéfiniment. Ils ne décrivent pas la composition microscopique d’un objet final. Présenter la singularité comme un grain photographié de matière infiniment dense transforme une limite mathématique en fausse observation. [Hawking et Penrose · Théorème des singularités](https://doi.org/10.1098/rspa.1970.0021)"
     },
     {
       "type": "paragraph",
@@ -129,7 +129,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le calcul de Stephen Hawking prédit un rayonnement thermique des champs quantiques dans l’espace-temps d’un trou noir. Si celui-ci perd plus d’énergie qu’il n’en absorbe, sa masse diminue. Dans le cas simple, les plus petits sont les plus chauds. Les trous noirs astrophysiques devraient être extrêmement froids et leur rayonnement n’a pas été détecté directement. La lumière chaude d’un disque d’accrétion relève d’un autre mécanisme. [Source: doi.org](https://doi.org/10.1007/BF02345020)"
+      "text": "Le calcul de Stephen Hawking prédit un rayonnement thermique des champs quantiques dans l’espace-temps d’un trou noir. Si celui-ci perd plus d’énergie qu’il n’en absorbe, sa masse diminue. Dans le cas simple, les plus petits sont les plus chauds. Les trous noirs astrophysiques devraient être extrêmement froids et leur rayonnement n’a pas été détecté directement. La lumière chaude d’un disque d’accrétion relève d’un autre mécanisme. [Hawking · Calcul du rayonnement](https://doi.org/10.1007/BF02345020)"
     },
     {
       "type": "paragraph",
@@ -141,11 +141,11 @@
     },
     {
       "type": "paragraph",
-      "text": "L’évolution quantique ordinaire conserve l’information décrivant un état physique complet. Le scénario initial d’évaporation semblait permettre sa disparition dans un rayonnement thermique sans particularités. Cette tension constitue le paradoxe de l’information. Il concerne les états quantiques et leurs corrélations, pas la capacité à reconstruire un objet avec des outils ordinaires. Perdre un accès pratique et détruire fondamentalement l’information sont deux affirmations distinctes. [Source: doi.org](https://doi.org/10.1103/PhysRevD.14.2460)"
+      "text": "L’évolution quantique ordinaire conserve l’information décrivant un état physique complet. Le scénario initial d’évaporation semblait permettre sa disparition dans un rayonnement thermique sans particularités. Cette tension constitue le paradoxe de l’information. Il concerne les états quantiques et leurs corrélations, pas la capacité à reconstruire un objet avec des outils ordinaires. Perdre un accès pratique et détruire fondamentalement l’information sont deux affirmations distinctes. [Hawking · Analyse de 1976](https://doi.org/10.1103/PhysRevD.14.2460)"
     },
     {
       "type": "paragraph",
-      "text": "Les recherches sur l’holographie et l’intrication quantique ont beaucoup progressé dans des modèles contrôlés. Des calculs d’entropie du rayonnement retrouvent un comportement compatible avec la conservation de l’information. Ces résultats sont des indices importants, pas une observation directe de l’intérieur d’un trou noir astrophysique. Ils ne fournissent pas un récit universellement vérifié de chaque chute. Résoudre un modèle et établir expérimentalement une explication de la nature restent différents. [Source: doi.org](https://doi.org/10.1038/s42254-019-0146-z)"
+      "text": "Les recherches sur l’holographie et l’intrication quantique ont beaucoup progressé dans des modèles contrôlés. Des calculs d’entropie du rayonnement retrouvent un comportement compatible avec la conservation de l’information. Ces résultats sont des indices importants, pas une observation directe de l’intérieur d’un trou noir astrophysique. Ils ne fournissent pas un récit universellement vérifié de chaque chute. Résoudre un modèle et établir expérimentalement une explication de la nature restent différents. [Maldacena · Point de vue du chercheur](https://doi.org/10.1038/s42254-019-0146-z)"
     },
     {
       "type": "heading",
@@ -153,7 +153,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le premier signal gravitationnel observé par LIGO le 14 septembre 2015, annoncé en février 2016, correspond à la fusion de deux trous noirs. L’Event Horizon Telescope publie une image de l’environnement de M87* en 2019, puis de Sagittarius A* en 2022. Ces observations testent la gravité forte par des signaux extérieurs. L’ombre sombre n’est pas une photographie résolue de l’intérieur, et sa taille apparente n’est pas simplement le diamètre de l’horizon. [Source: ligo.org](https://ligo.org/detections/gw150914/) [Source: www.eso.org](https://www.eso.org/public/news/eso2208-eht-mw/)"
+      "text": "Le premier signal gravitationnel observé par LIGO le 14 septembre 2015, annoncé en février 2016, correspond à la fusion de deux trous noirs. L’Event Horizon Telescope publie une image de l’environnement de M87* en 2019, puis de Sagittarius A* en 2022. Ces observations testent la gravité forte par des signaux extérieurs. L’ombre sombre n’est pas une photographie résolue de l’intérieur, et sa taille apparente n’est pas simplement le diamètre de l’horizon. [LIGO · Détection de GW150914](https://ligo.org/detections/gw150914/) [ESO · Observation de Sagittarius A*](https://www.eso.org/public/news/eso2208-eht-mw/)"
     },
     {
       "type": "paragraph",
@@ -166,47 +166,47 @@
       "url": "https://science.nasa.gov/universe/black-holes/types/"
     },
     {
-      "label": "NASA’s black-hole mathematics",
+      "label": "NASA · Mathématiques des trous noirs",
       "url": "https://www.nasa.gov/wp-content/uploads/2013/05/black_hole_math.pdf"
     },
     {
-      "label": "NASA’s anatomy guide",
+      "label": "NASA · Anatomie d’un trou noir",
       "url": "https://science.nasa.gov/universe/black-holes/anatomy/"
     },
     {
-      "label": "NASA’s simulated plunge",
+      "label": "NASA · Simulation d’une chute",
       "url": "https://science.nasa.gov/universe/black-holes/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/"
     },
     {
-      "label": "University of Texas astronomy notes",
+      "label": "Université du Texas · Notes d’astronomie",
       "url": "https://www.as.utexas.edu/astronomy/education/fall13/wheeler/secure/rev.ex4.fall.13.pdf"
     },
     {
-      "label": "NASA on tidal disruption",
+      "label": "NASA · Dislocation par effet de marée",
       "url": "https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/"
     },
     {
-      "label": "Hawking and Penrose’s singularity theorem",
+      "label": "Hawking et Penrose · Théorème des singularités",
       "url": "https://doi.org/10.1098/rspa.1970.0021"
     },
     {
-      "label": "Hawking’s detailed radiation calculation",
+      "label": "Hawking · Calcul du rayonnement",
       "url": "https://doi.org/10.1007/BF02345020"
     },
     {
-      "label": "Hawking’s 1976 analysis",
+      "label": "Hawking · Analyse de 1976",
       "url": "https://doi.org/10.1103/PhysRevD.14.2460"
     },
     {
-      "label": "Maldacena’s research perspective",
+      "label": "Maldacena · Point de vue du chercheur",
       "url": "https://doi.org/10.1038/s42254-019-0146-z"
     },
     {
-      "label": "LIGO’s detection record",
+      "label": "LIGO · Détection de GW150914",
       "url": "https://ligo.org/detections/gw150914/"
     },
     {
-      "label": "ESO on Sagittarius A*",
+      "label": "ESO · Observation de Sagittarius A*",
       "url": "https://www.eso.org/public/news/eso2208-eht-mw/"
     }
   ],
