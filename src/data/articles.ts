@@ -29869,87 +29869,32 @@ export const articles: Article[] = [
   {
     "id": "015",
     "slug": "the-last-dance-footballs-greatest-generation",
-    "title": "Messi, Ronaldo and the players who shaped their era",
-    "seoTitle": "Messi, Ronaldo and the players who shaped their era",
-    "metaDescription": "Messi and Ronaldo lead an era of Champions League records. How should we compare their goals with the contributions of midfielders, defenders and goalkeepers?",
+    "title": "Messi and Ronaldo through two Champions League measures",
+    "seoTitle": "Messi and Ronaldo through two Champions League measures",
+    "metaDescription": "Cristiano Ronaldo scored more Champions League goals. Lionel Messi scored more per appearance. Two corners show how much both measures leave out.",
     "headlineHighlights": {
       "red": "Messi",
       "gold": "Ronaldo"
     },
-    "excerpt": "Messi, Ronaldo, Neymar, Modric, Benzema, Suarez, Lewandowski, Kroos, Neuer and Ramos defined a football generation shaped by records, rivalries, tactics, trophies and global media.",
+    "excerpt": "Cristiano Ronaldo scored more Champions League goals. Lionel Messi scored more per appearance. Two corners show how much both measures leave out.",
     "category": "Sport",
     "date": "2026-06-03",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/the-last-dance-football-2026.png",
-    "coverAlt": "Lionel Messi, Cristiano Ronaldo, and Neymar walking toward a stadium for the 2026 World Cup final chapter",
+    "coverAlt": "Illustration of Messi, Cristiano Ronaldo and Neymar walking towards a stadium",
     "content": [
-      "Cristiano Ronaldo and Lionel Messi occupy the top two places on UEFA’s Champions League scoring list. The same table tells us little about how Luka Modrić escaped pressure or how Manuel Neuer defended the space behind his back line.",
-      "Even among forwards, totals depend on how many matches a team could play under the tournament format of its day. Comparing players across eras means asking how often they played and what their coaches asked them to do.",
-      "This article uses verified records where they are stable and explains methodology where statistics differ. Career goal totals, for example, can vary by source because databases classify friendlies, youth matches, regional cups and abandoned competitions differently. Ballon d'Or wins, Champions League goals, World Cup titles and official major trophies are clearer.",
-      "For wider PRESDA football context, read our analysis of [FIFA World Cup 2026 records and economic impact](/articles/world-cup-2026-countdown/), the story of [Achraf Hakimi's Morocco career](/articles/achraf-hakimi-king-of-africa/), [Yassine Bounou's goalkeeper legacy](/articles/yassine-bounou-africas-safest-hands/) and our [Sport coverage](/category/sport/).",
-      "## Why The Mid-2000s To Mid-2020s Felt Different",
-      "The football greatest generation debate starts with timing. The period from roughly 2005 to 2026 sits between two versions of the sport. It began in an age still shaped by broadcast television, print mythology and club identity. It ended in a game ruled by social video, global streaming, data departments, super-club academies, player brands and tactical systems that can travel around the world in a week.",
-      "The players who dominated that bridge had to adapt constantly. Messi went from a right-sided teenage dribbler to a false nine, a playmaker, a World Cup captain and a late-career controller. Ronaldo moved from elastic winger to penalty-box machine, then into a veteran scorer built around movement and timing. Modric and Kroos survived multiple tactical cycles. Neuer turned goalkeeping into territory control. Ramos became both defender and attacking weapon.",
-      "Longevity is the key. Many generations produce a peak. This one produced a decade and a half of repeated peaks. The best football players of the 21st century did not only win once. They returned season after season to the same stages: Champions League semi-finals, Ballon d'Or podiums, World Cup knockouts, Clasico nights, title races and international finals.",
-      "## Messi Vs Ronaldo: The Rivalry That Defined The Era",
-      "The Messi vs Ronaldo era became football's central debate because it had everything: contrasting styles, rival clubs, repeated records and two players who seemed to answer each other across seasons. Messi represented low-center-of-gravity invention, chance creation, dribbling and decision-making in tight spaces. Ronaldo represented vertical power, finishing, aerial dominance, self-reinvention and a competitive mentality that became part of his brand.",
-      "Their rivalry was not only Barcelona against Real Madrid, but that setting turned it into global theatre. El Clasico became a live referendum on football taste. One side saw Messi as genius: football compressed into touch, angle and timing. The other saw Ronaldo as willpower: the athlete who built himself into one of history's most complete scorers.",
-      "The numbers made the argument last. Messi won a men's-record eight Ballon d'Or awards. Ronaldo won five. UEFA lists Ronaldo as the all-time Champions League top scorer with 140 goals and Messi second with 129. At international level, FIFA and UEFA have repeatedly recognized Ronaldo's men's international scoring record, while Messi completed Argentina's long pursuit of a senior World Cup title in 2022.",
+      "Cristiano Ronaldo has an 11-goal lead over Lionel Messi in UEFA’s Champions League scoring table. He also made 20 more appearances. Divide goals by appearances and the order reverses. [UEFA: Champions League all-time top scorers](https://www.uefa.com/uefachampionsleague/history/rankings/players/goals_scored/) [UEFA: Cristiano Ronaldo in the Champions League, records and statistics](https://www.uefa.com/uefachampionsleague/news/02a7-2136b8f054ea-76a61b3f9d24-1000--cristiano-ronaldo-in-the-champions-league-records-stats-wh/) [UEFA: Lionel Messi in the Champions League, records and statistics](https://www.uefa.com/uefachampionsleague/news/02a7-212c29181390-c681db1beaba-1000--lionel-messi-in-the-champions-league-records-stats-who-he-/)",
       "[[MESSI_RONALDO_ERA_TABLE]]",
-      "## Ballon d'Or Dominance And Individual Awards",
-      "The Ballon d'Or tells the story of the era in one list. Between 2008 and 2023, Messi and Ronaldo won 13 Ballon d'Or awards between them. That level of dominance is unprecedented in the modern men's game. It meant that entire seasons by other legends could still end in second place because the standard at the top was almost absurd.",
-      "Modric's 2018 Ballon d'Or mattered partly because it interrupted the Messi-Ronaldo pattern. Benzema's 2022 award mattered because it showed how a player from the same generation could step into the spotlight after years of operating inside another superstar's gravity. The era was not only two names, but the two names set the scale.",
-      "Awards are imperfect. They reflect voting, narratives, trophies and timing as well as performance. But over a long period, they still reveal something. This generation created a level of individual consistency that made football feel statistical and mythological at the same time.",
-      "## Champions League Records And Club Dominance",
-      "The Champions League was the cathedral of this generation. Ronaldo's five titles and scoring record, Messi's four titles and Barcelona peak, Modric and Kroos' Real Madrid dynasty, Benzema's late-career takeover, Ramos' final goals and Neuer's Bayern Munich command all belong to the same European story.",
-      "Real Madrid's run from 2014 to 2018, including three straight Champions League titles under Zinedine Zidane, is central to the period. Barcelona's 2009 and 2011 teams under Pep Guardiola remain reference points for positional play, pressing, midfield control and Messi's false-nine role. Bayern Munich's 2013 and 2020 teams showed two different versions of German physical and tactical dominance.",
-      "The Champions League also made the generation global. Midweek nights in Madrid, Barcelona, Manchester, Munich, Turin and Paris became worldwide appointment viewing. Short clips carried bicycle kicks, solo runs, free-kicks, penalty saves and last-minute headers to fans who might never visit those stadiums.",
-      "## Major Players Of Football's Golden Generation",
-      "A generation is bigger than its two loudest names. Neymar gave the era beauty and volatility. Suarez gave it bite, movement and one of the greatest striker peaks of the 2010s. Lewandowski delivered relentless penalty-box precision. Modric, Kroos, Xavi, Andres Iniesta and Sergio Busquets shaped midfield thinking. Ramos, Gerard Pique, Dani Alves, Marcelo, Philipp Lahm and Thiago Silva defined elite defending in different ways.",
-      "Goalkeepers also mattered. Neuer's aggressive starting position changed how teams thought about space behind the defensive line. Gianluigi Buffon bridged older and modern eras. Iker Casillas and Thibaut Courtois had defining Champions League and international moments. The era was not only forwards collecting highlights; it was whole systems being rebuilt around elite specialists.",
+      "## How to read a lead that changes hands",
+      "Messi’s 129 goals in 163 appearances give about 0.791 per game. Ronaldo’s 140 in 183 give about 0.765. To reproduce the table, round each original fraction once. Rounding the intermediate figures a second time can change a result. [UEFA: Cristiano Ronaldo in the Champions League, records and statistics](https://www.uefa.com/uefachampionsleague/news/02a7-2136b8f054ea-76a61b3f9d24-1000--cristiano-ronaldo-in-the-champions-league-records-stats-wh/) [UEFA: Lionel Messi in the Champions League, records and statistics](https://www.uefa.com/uefachampionsleague/news/02a7-212c29181390-c681db1beaba-1000--lionel-messi-in-the-champions-league-records-stats-who-he-/)",
+      "A late substitute and a starter who finishes the match both record one appearance. For a comparison per 90 minutes you would need the minutes each played. Even that rate would leave out who took penalties and what each coach asked his forwards to do.",
+      "## A calendar with two more matches",
+      "Comparing this generation with its successors introduces another difference. From 2024/25 a club plays eight opponents in the league phase. The old group stage gave it six games against three opponents. Even before the knockouts a player who starts every match now has two more opportunities to score. [UEFA, league phase from 2024/25](https://www.uefa.com/uefachampionsleague/news/0268-12157d69ce2d-9f011c70f6fa-1000--new-format-fo/)",
+      "## Who saw the opening?",
+      "In 2019 Liverpool needed a fourth goal at Anfield to get past Barcelona after losing the first leg 3–0. Trent Alexander-Arnold took a quick corner and Divock Origi finished. In the 2024 final, Dani Carvajal headed in a Toni Kroos corner to put Real Madrid ahead against Dortmund. [UEFA, Liverpool 4–0 Barcelona in 2019](https://www.uefa.com/uefachampionsleague/news/0251-0e99aae66a0d-4ef82ebc84f0-1000--liverpool-4-0-barcelona-champions-league-at-a-glance/) [UEFA, the 2024 final at Wembley](https://www.uefa.com/uefachampionsleague/news/028e-1b07e18d875a-ba78e4b9d9fc-1000--highlights-report-madrid-win-champions-league/)",
       "[[FOOTBALL_GENERATION_PLAYERS_TABLE]]",
-      "## World Cup Achievements And International Trophies",
-      "The World Cup gave the generation its deepest emotional tests. Messi's Argentina lost the 2014 final, then returned years later to win the 2022 World Cup in Qatar, completing the most important gap in his career narrative. FIFA also records Messi as the first player to win the World Cup Golden Ball twice, in 2014 and 2022.",
-      "Ronaldo never won the World Cup, but his international career cannot be reduced to that absence. Portugal won UEFA EURO 2016 and the UEFA Nations League in 2019, then added another Nations League title in 2025. Ronaldo also became the first male player to score at five World Cups and continued extending the men's international scoring record.",
-      "Modric led Croatia to the 2018 World Cup final and a third-place finish in 2022, winning the 2018 Golden Ball as the tournament's best player. Ramos, Pique, Busquets, Xavi and Iniesta were central to Spain's 2008-2012 run, one of the greatest international cycles in football history: EURO 2008, World Cup 2010 and EURO 2012.",
-      "Neymar's Brazil story is more complicated. He won Olympic gold in 2016 and the Confederations Cup in 2013, but injuries and tournament exits kept the senior World Cup dream unresolved. That contrast is part of the era: not every great career receives a neat ending.",
-      "## Goals, Assists And The Problem Of Counting Greatness",
-      "Goals are the simplest comparison and the most seductive trap. Ronaldo's career is the clearest scoring case because official bodies have celebrated his move beyond 900 senior goals and his records in men's international football and the Champions League. Messi's verified senior total is also beyond 850, with elite assist and chance-creation numbers that make goals alone an incomplete measure.",
-      "Assists are even more difficult to compare across eras and databases. Some competitions did not track assists consistently. Some sources include deflections, won penalties or secondary assists; others do not. That is why this article treats assists as context, not a single definitive leaderboard.",
-      "The real lesson is that Messi and Ronaldo made statistical comparison mainstream. Before them, fans debated greatness mostly through memory, trophies and style. During their era, every league weekend became a spreadsheet argument: goals per game, non-penalty goals, expected goals, assists, dribbles, chances created, knockout goals, free-kicks, weak foot, headers and longevity.",
-      "## Guardiola, Mourinho And The Coaches Who Shaped The Era",
-      "Players made the era visible, but coaches gave it shape. Pep Guardiola's Barcelona changed how elite teams thought about space, pressing, midfield overloads and controlled possession. [Jose Mourinho's Inter and Real Madrid](/articles/mourinho-real-madrid-return-signal/) pushed the opposite emotional register: transition, defensive organization, confrontation, speed and psychological intensity.",
-      "Their rivalry mirrored Messi and Ronaldo. Guardiola's Barcelona gave Messi the perfect technical ecosystem. Mourinho's Madrid hardened Ronaldo's counter-attacking dominance and turned Clasico into a strategic and cultural battle. Later, Carlo Ancelotti, Zinedine Zidane, Jurgen Klopp, Luis Enrique, Diego Simeone, Hansi Flick and others added their own versions of structure, pressing and emotional management.",
-      "The tactical changes were enormous. Full-backs became playmakers. Goalkeepers became passers. Wingers became inverted scorers. Forwards became press triggers. Midfielders had to defend, create and control tempo. The greatest football era argument is not only about players; it is about how those players survived repeated tactical revolutions.",
-      "## Real Madrid Vs Barcelona And El Clasico's Global Peak",
-      "No rivalry concentrated the generation like Real Madrid versus Barcelona. In the late 2000s and 2010s, El Clasico became more than a Spanish fixture. It was a global media event with Messi, Ronaldo, Xavi, Iniesta, Busquets, Puyol, Pique, Neymar, Suarez, Benzema, Bale, Modric, Kroos, Ramos, Marcelo and Casemiro all passing through its peak years.",
-      "The matches had tactical meaning and celebrity gravity. Barcelona represented academy continuity, positional play and Messi's genius. Madrid represented European power, transition, Ronaldo's hunger and Champions League inevitability. The rivalry produced some of the most watched and debated club matches in modern football.",
-      "El Clasico also globalized La Liga. Fans who had no local connection to Spain built identities around Barcelona and Madrid. Shirts, video games, social media clips and Champions League nights turned the rivalry into a language of football allegiance.",
-      "## Social Media And Football Globalization",
-      "This generation became great at the exact moment football became permanently online. Ronaldo and Messi were not only watched; they were clipped, memed, compared, branded and translated into every platform. Neymar's style was perfect for short video. Mbappe and Haaland inherited a football economy already built around instant global distribution.",
-      "The commercial effect was huge. Superstar players drove shirt sales, sponsor campaigns, preseason tours, streaming subscriptions, social followings and club valuations. A transfer was no longer only a sporting decision; it could shift attention across continents.",
-      "That globalization changed pressure too. A bad performance could become worldwide content within minutes. A teenager could be turned into the next great hope before completing a full season. The Messi-Ronaldo generation created the scale that the next generation now has to survive.",
-      "## How This Generation Compares With Pele And Maradona Era Legends",
-      "Comparing eras is necessary and unfair. Pele played in a different world: fewer global broadcasts, different pitches, different travel, different defensive rules and different club structures. [Maradona](/articles/diego-maradona-genius-napoli-life-death-legacy/) carried teams through a more physical era with less protection and less sports-science support. Cruyff changed the game's ideas as much as its highlights.",
-      "The modern generation had advantages: better medicine, nutrition, data, training, pitches and commercial support. It also faced new pressures: relentless schedules, global scrutiny, tactical analysis, defensive athleticism and the expectation to produce for club and country across multiple competitions every year.",
-      "So the strongest claim is not that this generation is objectively greater than every previous one. It is that no generation before it combined verified statistical scale, individual awards, Champions League repetition, international drama, tactical transformation and global digital reach at the same time.",
-      "## The Transition To Mbappe, Haaland And Lamine Yamal",
-      "The next era is already here. Kylian Mbappe and Erling Haaland are not prospects; they are established superstars with elite Champions League and international expectations. Lamine Yamal represents something different: a player raised entirely inside the post-Messi digital football world, where every touch can become a global clip.",
-      "Jude Bellingham, Vinicius Junior, Jamal Musiala, Pedri, Florian Wirtz and others are part of the same transition. They inherit better data, bigger platforms and higher expectations. They also inherit a problem: Messi and Ronaldo stretched the definition of normal greatness so far that even extraordinary careers can look unfinished by comparison.",
-      "The new generation may not need to copy the old one. Football may become less about two players owning the sport and more about several stars sharing the spotlight across clubs, leagues and national teams. That could be healthier, even if it feels less mythic.",
-      "## Reasonable Counterarguments",
-      "The case against calling this football's greatest generation is serious. Some fans will argue that the Pele era had more World Cup weight, that the Maradona era had more individual burden, that the 1970s and 1980s had richer tactical variety, or that the early 2000s generation with Zidane, Ronaldo Nazario, Ronaldinho, Henry and Maldini was more artistically balanced.",
-      "There is also a club-football bias in the Messi-Ronaldo generation. Because the Champions League became the dominant weekly global stage, European club success can overshadow international football, South American leagues, African football, women's football and players outside the richest competitions.",
-      "Those counterarguments are healthy. They keep historical analysis honest. The point is not to close the debate. The point is to explain why the mid-2000s to mid-2020s deserve a place near the top of it.",
-      "## Why Fans Call It The Last Dance",
-      "The phrase \"The Last Dance\" works because fans can feel the era ending before it fully disappears. Messi and Ronaldo are no longer at the center of European club football. Neymar's career has been interrupted by injuries. Modric, Kroos, Ramos, Suarez, Benzema and Lewandowski have already moved into final chapters, retirements or late-career roles.",
-      "That does not make the new era weaker. It makes the old one complete. For nearly twenty years, football had a cast of legends who kept returning to the biggest stages and forcing the sport to raise its standards.",
-      "> The end of an era is not the death of football. It is the moment history finally becomes visible.",
-      "## Final Word",
-      "Football's greatest generation is not a title that can be awarded like a trophy. It is a historical argument built from evidence: Ballon d'Or dominance, Champions League records, World Cup moments, tactical evolution, longevity, social-media reach and the emotional memory of millions of supporters.",
-      "Messi and Ronaldo were the center of it, but they were not alone. Neymar, Modric, Benzema, Suarez, Lewandowski, Kroos, Neuer, Ramos and many others gave the era its depth. Together, they made football feel larger, faster, smarter, more global and more intensely watched than ever.",
-      "The next generation will create its own language. But the generation now leaving the stage gave modern football its defining vocabulary."
+      "A goals table gives Origi and Carvajal one each for those moves. It gives Alexander-Arnold and Kroos zero. To compare the two corner takers, watch when the first looked up and where the second placed the ball. For a goalkeeper’s view of the same sport, see [our profile of Yassine Bounou](/articles/yassine-bounou-africas-safest-hands/)."
     ],
     "source": {
       "name": "FIFA, UEFA and Ballon d'Or records",
@@ -29969,95 +29914,26 @@ export const articles: Article[] = [
         "url": "https://www.uefa.com/uefachampionsleague/news/02a7-212c29181390-c681db1beaba-1000--lionel-messi-in-the-champions-league-records-stats-who-he-/"
       },
       {
-        "name": "Ballon d'Or: Official awards platform",
-        "url": "https://www.ballondor.com/"
+        "name": "UEFA, league phase from 2024/25",
+        "url": "https://www.uefa.com/uefachampionsleague/news/0268-12157d69ce2d-9f011c70f6fa-1000--new-format-fo/"
       },
       {
-        "name": "FIFA: Lionel Messi World Cup records and statistics",
-        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/lionel-messi-argentina-stats-records"
+        "name": "UEFA, Liverpool 4–0 Barcelona in 2019",
+        "url": "https://www.uefa.com/uefachampionsleague/news/0251-0e99aae66a0d-4ef82ebc84f0-1000--liverpool-4-0-barcelona-champions-league-at-a-glance/"
       },
       {
-        "name": "FIFA: Cristiano Ronaldo World Cup profile",
-        "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/26-superstars-cristiano-ronaldo"
-      },
-      {
-        "name": "UEFA: Portugal win UEFA Nations League 2025",
-        "url": "https://www.uefa.com/uefanationsleague/news/029a-1df53929d986-6bea6cfa72a3-1000/"
-      },
-      {
-        "name": "FIFA: Spain crowned champions at FIFA World Cup 2026",
-        "url": "https://inside.fifa.com/news/new-york-jersey-stadium-spain-world-champions-mbappe-haaland"
-      },
-      {
-        "name": "Real Madrid: Luka Modric profile",
-        "url": "https://www.realmadrid.com/en-US/football/first-team/players/luka-modric"
-      },
-      {
-        "name": "Real Madrid: Toni Kroos profile",
-        "url": "https://www.realmadrid.com/en-US/football/first-team/players/toni-kroos"
-      },
-      {
-        "name": "FC Bayern: Manuel Neuer profile",
-        "url": "https://fcbayern.com/en/teams/first-team/manuel-neuer"
-      },
-      {
-        "name": "FC Barcelona: Lionel Messi official honours",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/players/4974/lionel-messi"
-      },
-      {
-        "name": "Inter Miami CF: Lionel Messi profile",
-        "url": "https://www.intermiamicf.com/players/lionel-messi/"
+        "name": "UEFA, the 2024 final at Wembley",
+        "url": "https://www.uefa.com/uefachampionsleague/news/028e-1b07e18d875a-ba78e4b9d9fc-1000--highlights-report-madrid-win-champions-league/"
       }
     ],
     "tags": [
-      "Sport",
-      "World Cup 2026",
-      "Football",
-      "football greatest generation",
-      "Messi Ronaldo generation",
-      "Messi vs Ronaldo era",
-      "best football players of the 21st century",
-      "Messi",
-      "Ronaldo",
-      "Neymar",
-      "Ballon d'Or",
-      "Champions League"
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Champions League",
+      "goals per appearance"
     ],
-    "readingTime": "14 min read",
-    "faq": [
-      {
-        "question": "What is meant by football's greatest generation?",
-        "answer": "In this article, football's greatest generation refers to the elite group that dominated roughly from the mid-2000s to the mid-2020s, led by Lionel Messi and Cristiano Ronaldo and supported by players such as Neymar, Luka Modric, Karim Benzema, Luis Suarez, Robert Lewandowski, Toni Kroos, Manuel Neuer and Sergio Ramos."
-      },
-      {
-        "question": "Was the Messi Ronaldo generation the greatest football era ever?",
-        "answer": "It is a historical argument rather than an objective fact. The Messi-Ronaldo era has an unusually strong case because of Ballon d'Or dominance, Champions League records, World Cup moments, longevity, tactical change and global digital reach."
-      },
-      {
-        "question": "How many Ballon d'Or awards did Messi and Ronaldo win?",
-        "answer": "Lionel Messi won eight Ballon d'Or awards, the men's record. Cristiano Ronaldo won five. Together they dominated the award across much of the modern era."
-      },
-      {
-        "question": "Who scored more Champions League goals, Messi or Ronaldo?",
-        "answer": "UEFA lists Cristiano Ronaldo as the Champions League's all-time top scorer with 140 goals, ahead of Lionel Messi with 129."
-      },
-      {
-        "question": "Why was El Clasico so important in this generation?",
-        "answer": "El Clasico concentrated many of the era's defining figures in one rivalry: Messi, Ronaldo, Neymar, Suarez, Benzema, Modric, Kroos, Ramos, Xavi, Iniesta and others. It turned Barcelona versus Real Madrid into a global football event."
-      },
-      {
-        "question": "How did tactics change during this era?",
-        "answer": "The era saw positional play, high pressing, inverted wingers, attacking full-backs, ball-playing goalkeepers and data-led recruitment become central to elite football. Coaches such as Pep Guardiola, Jose Mourinho, Carlo Ancelotti, Jurgen Klopp and Zinedine Zidane shaped that evolution."
-      },
-      {
-        "question": "Who represents the next football generation?",
-        "answer": "Kylian Mbappe, Erling Haaland, Lamine Yamal, Jude Bellingham, Vinicius Junior, Jamal Musiala, Pedri and Florian Wirtz are among the players most associated with the next era."
-      },
-      {
-        "question": "Why do career goal totals differ between sources?",
-        "answer": "Different databases classify competitions differently. Some include certain friendlies, regional cups or unofficial matches while others count only senior competitive goals, so responsible comparisons should state the method used."
-      }
-    ]
+    "readingTime": "2 min read",
+    "faq": []
   },
   {
     "id": "016",

@@ -10946,37 +10946,54 @@ export const articleTables: Record<string, ArticleTableConfig> = {
   ]
 },
   "[[MESSI_RONALDO_ERA_TABLE]]": {
-    caption: "Messi vs Ronaldo era snapshot. Career goal totals are rounded because official and statistical databases update and classify competitions differently.",
-    headers: ["Category", "Lionel Messi", "Cristiano Ronaldo"],
-    minWidthClass: "min-w-[760px]",
-    boldColumnIndex: 0,
-    rowKeyIndex: 0,
-    rows: [
-      ["Career senior goals", "850+ confirmed senior goals; exact live totals vary by database", "900+ confirmed senior goals; exact live totals vary by database"],
-      ["Ballon d'Or", "8 wins, the men's record", "5 wins"],
-      ["Champions League", "4 titles with Barcelona; 129 goals in the competition", "5 titles; all-time Champions League top scorer with 140 goals"],
-      ["World Cup", "Champion in 2022; Golden Ball in 2014 and 2022", "Five tournaments scored in; no World Cup title"],
-      ["Major senior international trophies", "World Cup 2022, Copa America 2021 and 2024, Finalissima 2022", "EURO 2016, UEFA Nations League 2019 and 2025"],
-      ["Era-defining record", "Most Ballon d'Or wins and a complete club/international trophy arc", "All-time men's international goals record and Champions League scoring record"]
+    "caption": "UEFA Champions League records, excluding qualifying. Rates rounded to two decimals.",
+    "headers": [
+      "Measure",
+      "Lionel Messi",
+      "Cristiano Ronaldo"
+    ],
+    "minWidthClass": "min-w-[620px]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0,
+    "rows": [
+      [
+        "Goals",
+        "129",
+        "140"
+      ],
+      [
+        "Appearances",
+        "163",
+        "183"
+      ],
+      [
+        "Goals per appearance",
+        "0.79",
+        "0.77"
+      ]
     ]
   },
   "[[FOOTBALL_GENERATION_PLAYERS_TABLE]]": {
-    caption: "Major figures of the mid-2000s to mid-2020s football generation.",
-    headers: ["Player", "Country", "Position", "Major Trophies", "Ballon d'Or", "Key Historical Achievement"],
-    minWidthClass: "min-w-[980px]",
-    boldColumnIndex: 0,
-    rowKeyIndex: 0,
-    rows: [
-      ["Lionel Messi", "Argentina", "Forward", "World Cup, Copa America, Champions League, La Liga, Ligue 1", "8", "Completed the modern trophy arc and set the men's Ballon d'Or record"],
-      ["Cristiano Ronaldo", "Portugal", "Forward", "EURO, Nations League, Champions League, Premier League, La Liga, Serie A", "5", "Set the men's international goals record and Champions League scoring record"],
-      ["Neymar", "Brazil", "Forward", "Champions League, Libertadores, Olympic gold, domestic league titles", "0", "Linked Brazilian flair to the social-media superstar era"],
-      ["Luka Modric", "Croatia", "Midfielder", "Champions League, La Liga, World Cup runner-up and third place", "1", "Broke the Messi-Ronaldo Ballon d'Or sequence in 2018"],
-      ["Karim Benzema", "France", "Forward", "Champions League, La Liga, Nations League", "1", "Became Real Madrid's post-Ronaldo attacking leader"],
-      ["Luis Suarez", "Uruguay", "Forward", "Champions League, Copa America, La Liga, Eredivisie", "0", "One of the era's most complete centre-forwards"],
-      ["Robert Lewandowski", "Poland", "Forward", "Champions League, Bundesliga, La Liga", "0", "Defined elite penalty-box scoring across Germany and Spain"],
-      ["Toni Kroos", "Germany", "Midfielder", "World Cup, Champions League, La Liga, Bundesliga", "0", "Set the passing rhythm for Germany, Bayern and Real Madrid"],
-      ["Manuel Neuer", "Germany", "Goalkeeper", "World Cup, Champions League, Bundesliga", "0", "Redefined the modern sweeper-keeper role"],
-      ["Sergio Ramos", "Spain", "Defender", "World Cup, EURO, Champions League, La Liga", "0", "A central defender whose goals and leadership shaped a dynasty"]
+    "caption": "Two corners in UEFA match reports",
+    "headers": [
+      "Match",
+      "Corner taker",
+      "Scorer"
+    ],
+    "minWidthClass": "min-w-[620px]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0,
+    "rows": [
+      [
+        "Liverpool v Barcelona, 2019",
+        "Trent Alexander-Arnold",
+        "Divock Origi"
+      ],
+      [
+        "Dortmund v Real Madrid, 2024",
+        "Toni Kroos",
+        "Dani Carvajal"
+      ]
     ]
   },
   "[[GATES_FOUNDATION_KEY_STATS_TABLE]]": {
