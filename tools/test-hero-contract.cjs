@@ -4,6 +4,16 @@ const assert = require('assert/strict');
 const postcss = require('postcss');
 const css = fs.readFileSync('src/app/globals.css', 'utf8');
 const layout = fs.readFileSync('src/components/ArticleLayout.tsx', 'utf8');
+// The first child is now the heading, not the former category link.
+postcss.parse(css).walkRules(rule => {
+  if (!rule.selector.includes('[data-article-locale="ar"]') ||
+      !rule.selector.includes('.article-hero--universe')) return;
+  if (/\.article-hero-(?:content\s*>\s*div:first-child|heading|title)\s*$/.test(rule.selector)) {
+    rule.walkDecls('direction', d => assert.notEqual(d.value, 'ltr', 'Keep the Arabic Universe heading RTL'));
+  }
+});
+assert.match(layout, /<h2 className="[^"]*\[overflow-wrap:anywhere\][^"]*" id=\{articleSectionId\(index\)\}/,
+  'Allow an oversized section heading to wrap within narrow article columns');
 const contract = css.slice(css.indexOf('/* Shared desktop contract'));
 assert(contract.startsWith('/* Shared desktop contract'), 'Shared hero contract must exist');
 const rules = postcss.parse(contract);

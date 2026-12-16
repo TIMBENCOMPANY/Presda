@@ -299,7 +299,7 @@ function ArticleContentBlock({ block, index, locale = "en" }: { block: string; i
 
   if (block.startsWith("## ")) {
     return (
-      <h2 className="scroll-mt-28 pt-8 text-balance font-display text-2xl font-extrabold uppercase leading-[1.1] text-[color:var(--text)] [hyphens:none] [overflow-wrap:normal] [word-break:normal] sm:text-4xl sm:leading-[1.06]" id={articleSectionId(index)}>
+      <h2 className="scroll-mt-28 pt-8 text-balance font-display text-2xl font-extrabold uppercase leading-[1.1] text-[color:var(--text)] [hyphens:none] [overflow-wrap:anywhere] [word-break:normal] sm:text-4xl sm:leading-[1.06]" id={articleSectionId(index)}>
         {block.replace(/^##\s+/, "")}
       </h2>
     );

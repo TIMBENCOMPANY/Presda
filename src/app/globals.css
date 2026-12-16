@@ -704,8 +704,6 @@ html[dir="rtl"] .home-latest-copy { padding-left: 44px; padding-right: 12px; }
   .article-hero--universe .article-hero-shade { background: linear-gradient(90deg,rgba(0,0,0,.86),rgba(0,0,0,.64) 36%,rgba(0,0,0,.12) 75%); }
 }
 [data-article-locale="ar"] .article-hero--universe .article-hero-shade { transform: none; }
-[data-article-locale="ar"] .article-hero--universe .article-hero-content > div:first-child { direction: ltr; }
-[data-article-locale="ar"] .article-hero--universe .article-hero-content > div:first-child a { direction: rtl; }
 .article-hero--universe .article-hero-title,
 .article-hero--universe .article-hero-heading > div { margin-left: 0; margin-right: auto; }
 
