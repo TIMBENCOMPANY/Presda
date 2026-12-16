@@ -26,7 +26,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/luxembourg-free-public-transport-explained.jpg",
     "alt": "Ilustración editorial con IA de un tranvía y pasajeros imaginarios en un entorno inspirado en Luxemburgo",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Luxemburgo hizo gratuito el transporte público interior ordinario en 2020: autobuses, tranvía y trenes de segunda clase para residentes y visitantes. Se convirtió en una experiencia nacional reconocible, aunque primera clase ferroviaria y tarifas transfronterizas aplicables no desaparecieron. [Fuente · luxembourg.public.lu (1)](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [Fuente · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
+      "text": "Luxemburgo hizo gratuito el transporte público interior ordinario en 2020: autobuses, tranvía y trenes de segunda clase para residentes y visitantes. Se convirtió en una experiencia nacional reconocible, aunque primera clase ferroviaria y tarifas transfronterizas aplicables no desaparecieron. [Fuente · luxembourg.public.lu (1)](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [Comisión Europea · Implantación del transporte gratuito en 2020](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
     },
     {
       "type": "paragraph",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El portal nacional y la información contemporánea de la Comisión Europea identifican el 29 de febrero de 2020 como primer día sin tarifas ordinarias. Algunos balances gubernamentales citan el 1 de marzo. Ambos remiten al mismo fin de semana; el 29 también está documentado por la prensa de aquel día. [Fuente · luxembourg.public.lu (1)](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [Fuente · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en) [RTL - ingresos por billetes al implantarse la gratuidad en febrero de 2020](https://today.rtl.lu/news/luxembourg/everything-you-need-to-know-about-free-public-transport-1476746)"
+      "text": "El portal nacional y la información contemporánea de la Comisión Europea identifican el 29 de febrero de 2020 como primer día sin tarifas ordinarias. Algunos balances gubernamentales citan el 1 de marzo. Ambos remiten al mismo fin de semana; el 29 también está documentado por la prensa de aquel día. [Fuente · luxembourg.public.lu (1)](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [Comisión Europea · Implantación del transporte gratuito en 2020](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en) [RTL - ingresos por billetes al implantarse la gratuidad en febrero de 2020](https://today.rtl.lu/news/luxembourg/everything-you-need-to-know-about-free-public-transport-1476746)"
     },
     {
       "type": "table",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Administración de Transporte Público registra cambios desde el 1 de enero de 2026 para RegioZone y abonos de primera clase. Esas categorías coexisten con la red interior gratuita. Un consejo antiguo sobre billetes no permanece vigente para siempre. [Fuente · www.mobiliteit.lu](https://www.mobiliteit.lu/en/tickets-page/harmonisation-and-digitalisation-of-cross-border-and-1st-class-tickets/)"
+      "text": "La Administración de Transporte Público registra cambios desde el 1 de enero de 2026 para RegioZone y abonos de primera clase. Esas categorías coexisten con la red interior gratuita. Un consejo antiguo sobre billetes no permanece vigente para siempre. [Administración de Transporte Público · Trayectos transfronterizos y primera clase](https://www.mobiliteit.lu/en/tickets-page/harmonisation-and-digitalisation-of-cross-border-and-1st-class-tickets/)"
     },
     {
       "type": "paragraph",
@@ -131,7 +131,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Comisión Europea citó congestión, contaminación y apoyo a personas con menos ingresos entre los motivos. Son objetivos relacionados, pero diferentes. Abaratar un desplazamiento necesario puede ayudar a un hogar sin convencer automáticamente a un conductor de abandonar el coche. [Fuente · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
+      "text": "La Comisión Europea citó congestión, contaminación y apoyo a personas con menos ingresos entre los motivos. Son objetivos relacionados, pero diferentes. Abaratar un desplazamiento necesario puede ayudar a un hogar sin convencer automáticamente a un conductor de abandonar el coche. [Comisión Europea · Implantación del transporte gratuito en 2020](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
     },
     {
       "type": "paragraph",
@@ -204,7 +204,7 @@
       "url": "https://luxembourg.public.lu/en/living/mobility/public-transport.html"
     },
     {
-      "label": "Fuente · urban-mobility-observatory.transport.ec.europa.eu",
+      "label": "Comisión Europea · Implantación del transporte gratuito en 2020",
       "url": "https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en"
     },
     {
@@ -216,7 +216,7 @@
       "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/21-backes-securite-tp.html"
     },
     {
-      "label": "Fuente · www.mobiliteit.lu",
+      "label": "Administración de Transporte Público · Trayectos transfronterizos y primera clase",
       "url": "https://www.mobiliteit.lu/en/tickets-page/harmonisation-and-digitalisation-of-cross-border-and-1st-class-tickets/"
     },
     {

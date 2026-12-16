@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/lucy-fossil-discovery-1974-human-evolution.jpg",
     "alt": "Illustration du visage reconstitué de Lucy près d’une présentation de fossiles",
@@ -56,7 +56,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’expédition constituait aussi une entreprise collective. Johanson et Gray firent la découverte sur le terrain, au sein de l’International Afar Research Expedition associant notamment Johanson, le géologue Maurice Taieb et le paléoanthropologue Yves Coppens. La rétrospective d’ASU replace ce moment célèbre dans une recherche géologique et paléontologique durable, plutôt que dans la chance d’un explorateur solitaire. [Source · news.asu.edu](https://news.asu.edu/20241121-science-and-technology-lucys-lasting-legacy-donald-johanson-reflects-discovery-lifetime)"
+      "text": "L’expédition constituait aussi une entreprise collective. Johanson et Gray firent la découverte sur le terrain, au sein de l’International Afar Research Expedition associant notamment Johanson, le géologue Maurice Taieb et le paléoanthropologue Yves Coppens. La rétrospective d’ASU replace ce moment célèbre dans une recherche géologique et paléontologique durable, plutôt que dans la chance d’un explorateur solitaire. [Université d’État de l’Arizona · Découverte de Lucy et recherches en cours](https://news.asu.edu/20241121-science-and-technology-lucys-lasting-legacy-donald-johanson-reflects-discovery-lifetime)"
     },
     {
       "type": "subheading",
@@ -80,7 +80,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Son espèce associait un petit cerveau à des adaptations à une bipédie régulière. Cette combinaison contestait le scénario simple selon lequel un grand cerveau d’aspect humain aurait nécessairement précédé une manière humaine de se tenir et de se déplacer. Le Natural History Museum souligne les indices présents dans la colonne, le bassin, les jambes et les pieds, sans assimiler exactement cette démarche à la nôtre. [Source · www.nhm.ac.uk](https://www.nhm.ac.uk/discover/australopithecus-afarensis-lucy-species.html)"
+      "text": "Son espèce associait un petit cerveau à des adaptations à une bipédie régulière. Cette combinaison contestait le scénario simple selon lequel un grand cerveau d’aspect humain aurait nécessairement précédé une manière humaine de se tenir et de se déplacer. Le Natural History Museum souligne les indices présents dans la colonne, le bassin, les jambes et les pieds, sans assimiler exactement cette démarche à la nôtre. [Natural History Museum · Présentation de l’espèce Australopithecus afarensis](https://www.nhm.ac.uk/discover/australopithecus-afarensis-lucy-species.html)"
     },
     {
       "type": "paragraph",
@@ -143,7 +143,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette courte chronologie distingue la découverte de la dénomination scientifique. Lucy n’a pas reçu son attribution formelle à une espèce dès l’apparition du premier fragment. Les découvertes ultérieures ont encore modifié les comparaisons accessibles aux chercheurs. [Source · www.nhm.ac.uk](https://www.nhm.ac.uk/discover/australopithecus-afarensis-lucy-species.html)"
+      "text": "Cette courte chronologie distingue la découverte de la dénomination scientifique. Lucy n’a pas reçu son attribution formelle à une espèce dès l’apparition du premier fragment. Les découvertes ultérieures ont encore modifié les comparaisons accessibles aux chercheurs. [Natural History Museum · Présentation de l’espèce Australopithecus afarensis](https://www.nhm.ac.uk/discover/australopithecus-afarensis-lucy-species.html)"
     },
     {
       "type": "heading",
@@ -175,7 +175,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un article de Nature publié en 2016 a proposé que certaines fractures correspondent à une chute mortelle d’une hauteur importante. Les auteurs présentaient une interprétation des dommages osseux. De son côté, l’IHO indique qu’aucune cause de décès n’a été déterminée. Un récit rigoureux conserve cette différence entre hypothèse explicative et conclusion établie. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27571283/) [Université d’État de l’Arizona - découverte et anatomie du squelette de Lucy](https://iho.asu.edu/node/15)"
+      "text": "Un article de Nature publié en 2016 a proposé que certaines fractures correspondent à une chute mortelle d’une hauteur importante. Les auteurs présentaient une interprétation des dommages osseux. De son côté, l’IHO indique qu’aucune cause de décès n’a été déterminée. Un récit rigoureux conserve cette différence entre hypothèse explicative et conclusion établie. [Nature · Hypothèse de la chute mortelle proposée par Kappelman et ses collègues](https://pubmed.ncbi.nlm.nih.gov/27571283/) [Université d’État de l’Arizona - découverte et anatomie du squelette de Lucy](https://iho.asu.edu/node/15)"
     },
     {
       "type": "paragraph",
@@ -204,7 +204,7 @@
       "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/al-288-1"
     },
     {
-      "label": "Source · www.nhm.ac.uk",
+      "label": "Natural History Museum · Présentation de l’espèce Australopithecus afarensis",
       "url": "https://www.nhm.ac.uk/discover/australopithecus-afarensis-lucy-species.html"
     },
     {
@@ -216,11 +216,11 @@
       "url": "https://humanorigins.si.edu/evidence/human-fossils/species/australopithecus-afarensis"
     },
     {
-      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "label": "Nature · Hypothèse de la chute mortelle proposée par Kappelman et ses collègues",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27571283/"
     },
     {
-      "label": "Source · news.asu.edu",
+      "label": "Université d’État de l’Arizona · Découverte de Lucy et recherches en cours",
       "url": "https://news.asu.edu/20241121-science-and-technology-lucys-lasting-legacy-donald-johanson-reflects-discovery-lifetime"
     },
     {

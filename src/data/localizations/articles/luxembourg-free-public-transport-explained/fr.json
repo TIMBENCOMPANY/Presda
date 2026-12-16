@@ -26,7 +26,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/luxembourg-free-public-transport-explained.jpg",
     "alt": "Illustration éditoriale par IA d’un tram et de voyageurs imaginaires dans un décor inspiré du Luxembourg",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "En 2020, le Luxembourg a rendu gratuits les transports publics intérieurs ordinaires : bus, tram et trains de deuxième classe pour résidents et visiteurs. Cette expérience nationale a attiré l’attention internationale. Mais première classe ferroviaire et tarifs transfrontaliers applicables n’ont pas disparu. [Source · luxembourg.public.lu (1)](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [Source · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
+      "text": "En 2020, le Luxembourg a rendu gratuits les transports publics intérieurs ordinaires : bus, tram et trains de deuxième classe pour résidents et visiteurs. Cette expérience nationale a attiré l’attention internationale. Mais première classe ferroviaire et tarifs transfrontaliers applicables n’ont pas disparu. [Source · luxembourg.public.lu (1)](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [Commission européenne · Mise en place de la gratuité en 2020](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
     },
     {
       "type": "paragraph",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le portail national et le compte rendu contemporain de la Commission européenne situent l’arrêt des tarifs ordinaires au 29 février 2020. Certains bilans gouvernementaux évoquent le 1er mars. Les deux dates renvoient au même week-end de lancement ; le 29 février est aussi documenté par la presse du premier jour. [Source · luxembourg.public.lu (1)](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [Source · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en) [RTL - recettes de billetterie lors du passage à la gratuité en février 2020](https://today.rtl.lu/news/luxembourg/everything-you-need-to-know-about-free-public-transport-1476746)"
+      "text": "Le portail national et le compte rendu contemporain de la Commission européenne situent l’arrêt des tarifs ordinaires au 29 février 2020. Certains bilans gouvernementaux évoquent le 1er mars. Les deux dates renvoient au même week-end de lancement ; le 29 février est aussi documenté par la presse du premier jour. [Source · luxembourg.public.lu (1)](https://luxembourg.public.lu/en/living/mobility/public-transport.html) [Commission européenne · Mise en place de la gratuité en 2020](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en) [RTL - recettes de billetterie lors du passage à la gratuité en février 2020](https://today.rtl.lu/news/luxembourg/everything-you-need-to-know-about-free-public-transport-1476746)"
     },
     {
       "type": "table",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’Administration des transports publics décrit des modifications au 1er janvier 2026 pour les bus RegioZone et les abonnements de première classe. Ces catégories payantes coexistent avec le réseau intérieur gratuit. Les anciens conseils de billetterie ne restent donc pas forcément valables. [Source · www.mobiliteit.lu](https://www.mobiliteit.lu/en/tickets-page/harmonisation-and-digitalisation-of-cross-border-and-1st-class-tickets/)"
+      "text": "L’Administration des transports publics décrit des modifications au 1er janvier 2026 pour les bus RegioZone et les abonnements de première classe. Ces catégories payantes coexistent avec le réseau intérieur gratuit. Les anciens conseils de billetterie ne restent donc pas forcément valables. [Administration des transports publics · Trajets transfrontaliers et première classe](https://www.mobiliteit.lu/en/tickets-page/harmonisation-and-digitalisation-of-cross-border-and-1st-class-tickets/)"
     },
     {
       "type": "paragraph",
@@ -131,7 +131,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le compte rendu européen du lancement cite congestion, pollution et soutien aux personnes à revenus modestes. Ces objectifs sont liés mais différents. Réduire le coût d’un déplacement nécessaire peut aider un ménage sans convaincre automatiquement un automobiliste de changer de mode. [Source · urban-mobility-observatory.transport.ec.europa.eu](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
+      "text": "Le compte rendu européen du lancement cite congestion, pollution et soutien aux personnes à revenus modestes. Ces objectifs sont liés mais différents. Réduire le coût d’un déplacement nécessaire peut aider un ménage sans convaincre automatiquement un automobiliste de changer de mode. [Commission européenne · Mise en place de la gratuité en 2020](https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en)"
     },
     {
       "type": "paragraph",
@@ -204,7 +204,7 @@
       "url": "https://luxembourg.public.lu/en/living/mobility/public-transport.html"
     },
     {
-      "label": "Source · urban-mobility-observatory.transport.ec.europa.eu",
+      "label": "Commission européenne · Mise en place de la gratuité en 2020",
       "url": "https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/luxembourg-first-country-free-public-transport-2020-03-09_en"
     },
     {
@@ -216,7 +216,7 @@
       "url": "https://gouvernement.lu/fr/actualites/toutes_actualites/communiques/2026/07-juillet/21-backes-securite-tp.html"
     },
     {
-      "label": "Source · www.mobiliteit.lu",
+      "label": "Administration des transports publics · Trajets transfrontaliers et première classe",
       "url": "https://www.mobiliteit.lu/en/tickets-page/harmonisation-and-digitalisation-of-cross-border-and-1st-class-tickets/"
     },
     {

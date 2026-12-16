@@ -26,7 +26,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-08",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026.jpg",
     "alt": "Ilustración editorial de IA de Jeff Bezos junto al estadio de Anfield",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El club identifica tres organismos: el Independent Football Regulator, la Premier League y WSL Football. Señala que sus decisiones permiten avanzar hacia la finalización. La autorización regulatoria y el cierre legal son hitos distintos; el anuncio no confirma por separado que todos los trámites finales hayan concluido. [Fuente · www.liverpoolfc.com (1)](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Fuente · www.gov.uk](https://www.gov.uk/government/organisations/independent-football-regulator)"
+      "text": "El club identifica tres organismos: el Independent Football Regulator, la Premier League y WSL Football. Señala que sus decisiones permiten avanzar hacia la finalización. La autorización regulatoria y el cierre legal son hitos distintos; el anuncio no confirma por separado que todos los trámites finales hayan concluido. [Fuente · www.liverpoolfc.com (1)](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Gobierno británico · Regulador independiente del fútbol](https://www.gov.uk/government/organisations/independent-football-regulator)"
     },
     {
       "type": "table",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Sky Sports informa de una participación cercana al 38% y una valoración superior a 7.000 millones de dólares. Son cifras publicadas por el medio, ausentes del comunicado de aprobación. Valorar todo el club no equivale a dinero recibido por su tesorería, presupuesto de fichajes ni aportación individual de Bezos. Estas diferencias evitan convertir una valoración en una promesa de gasto. [Fuente · www.skysports.com](https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake)"
+      "text": "Sky Sports informa de una participación cercana al 38% y una valoración superior a 7.000 millones de dólares. Son cifras publicadas por el medio, ausentes del comunicado de aprobación. Valorar todo el club no equivale a dinero recibido por su tesorería, presupuesto de fichajes ni aportación individual de Bezos. Estas diferencias evitan convertir una valoración en una promesa de gasto. [Sky Sports · Participación y valoración publicadas el 7 de diciembre de 2026](https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake)"
     },
     {
       "type": "subheading",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El regulador define su misión como proteger la sostenibilidad del fútbol inglés en beneficio de aficionados y comunidades. Una autorización es un control de gobernanza, no un pronóstico deportivo. No garantiza títulos, ingresos futuros ni rentabilidad. La riqueza de los inversores no sustituye información concreta sobre los planes del club. [Fuente · www.gov.uk](https://www.gov.uk/government/organisations/independent-football-regulator)"
+      "text": "El regulador define su misión como proteger la sostenibilidad del fútbol inglés en beneficio de aficionados y comunidades. Una autorización es un control de gobernanza, no un pronóstico deportivo. No garantiza títulos, ingresos futuros ni rentabilidad. La riqueza de los inversores no sustituye información concreta sobre los planes del club. [Gobierno británico · Regulador independiente del fútbol](https://www.gov.uk/government/organisations/independent-football-regulator)"
     },
     {
       "type": "heading",
@@ -120,11 +120,11 @@
       "url": "https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc"
     },
     {
-      "label": "Fuente · www.gov.uk",
+      "label": "Gobierno británico · Regulador independiente del fútbol",
       "url": "https://www.gov.uk/government/organisations/independent-football-regulator"
     },
     {
-      "label": "Fuente · www.skysports.com",
+      "label": "Sky Sports · Participación y valoración publicadas el 7 de diciembre de 2026",
       "url": "https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake"
     }
   ],

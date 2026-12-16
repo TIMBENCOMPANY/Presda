@@ -26,7 +26,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-08",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026.jpg",
     "alt": "Illustration éditoriale IA de Jeff Bezos devant le stade d’Anfield",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le club cite trois organismes : l’Independent Football Regulator, la Premier League et WSL Football. Il précise que leurs décisions permettent à l’opération d’avancer vers sa finalisation. Une autorisation et la réalisation juridique de la vente constituent deux étapes distinctes. Le communiqué ne confirme donc pas séparément que toutes les formalités de clôture sont terminées. [Source · www.liverpoolfc.com (1)](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Source · www.gov.uk](https://www.gov.uk/government/organisations/independent-football-regulator)"
+      "text": "Le club cite trois organismes : l’Independent Football Regulator, la Premier League et WSL Football. Il précise que leurs décisions permettent à l’opération d’avancer vers sa finalisation. Une autorisation et la réalisation juridique de la vente constituent deux étapes distinctes. Le communiqué ne confirme donc pas séparément que toutes les formalités de clôture sont terminées. [Source · www.liverpoolfc.com (1)](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Gouvernement britannique · Régulateur indépendant du football](https://www.gov.uk/government/organisations/independent-football-regulator)"
     },
     {
       "type": "table",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Sky Sports évoque environ 38 % et une valorisation du club supérieure à 7 milliards de dollars. Ce sont des chiffres rapportés par le média, absents du communiqué d’autorisation. La valeur de l’ensemble du club ne correspond ni à une somme versée au club, ni à un budget de transferts, ni à l’apport personnel de Bezos. Ces distinctions évitent de transformer une valorisation en promesse de dépenses. [Source · www.skysports.com](https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake)"
+      "text": "Sky Sports évoque environ 38 % et une valorisation du club supérieure à 7 milliards de dollars. Ce sont des chiffres rapportés par le média, absents du communiqué d’autorisation. La valeur de l’ensemble du club ne correspond ni à une somme versée au club, ni à un budget de transferts, ni à l’apport personnel de Bezos. Ces distinctions évitent de transformer une valorisation en promesse de dépenses. [Sky Sports · Participation et valorisation rapportées le 7 décembre 2026](https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake)"
     },
     {
       "type": "subheading",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le régulateur présente sa mission comme la protection de la pérennité du football anglais au bénéfice des supporters et des communautés locales. Une autorisation constitue une étape de gouvernance, pas une prévision sportive. Elle ne garantit ni trophées, ni recettes futures, ni rentabilité. La fortune des investisseurs ne remplace pas des informations précises sur les projets du club. [Source · www.gov.uk](https://www.gov.uk/government/organisations/independent-football-regulator)"
+      "text": "Le régulateur présente sa mission comme la protection de la pérennité du football anglais au bénéfice des supporters et des communautés locales. Une autorisation constitue une étape de gouvernance, pas une prévision sportive. Elle ne garantit ni trophées, ni recettes futures, ni rentabilité. La fortune des investisseurs ne remplace pas des informations précises sur les projets du club. [Gouvernement britannique · Régulateur indépendant du football](https://www.gov.uk/government/organisations/independent-football-regulator)"
     },
     {
       "type": "heading",
@@ -120,11 +120,11 @@
       "url": "https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc"
     },
     {
-      "label": "Source · www.gov.uk",
+      "label": "Gouvernement britannique · Régulateur indépendant du football",
       "url": "https://www.gov.uk/government/organisations/independent-football-regulator"
     },
     {
-      "label": "Source · www.skysports.com",
+      "label": "Sky Sports · Participation et valorisation rapportées le 7 décembre 2026",
       "url": "https://www.skysports.com/football/news/13621190/liverpool-key-questions-answered-as-jeff-bezos-consortium-wins-ifr-approval-to-buy-reds-stake"
     }
   ],
