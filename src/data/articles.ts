@@ -427,7 +427,7 @@ export const articles: Article[] = [
       "The indigénat was a regime of administrative sanctions imposed on colonial subjects. Gregory Mann's research on French West Africa shows how changing legal statuses and coercive powers contradicted imperial claims about the rule of law. Calling an empire republican did not make citizenship equal throughout its territories. [Gregory Mann: What Was the Indigénat?](https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/what-was-the-indigenat-the-empire-of-law-in-french-west-africa/810EDF938EBEE6729BB17626132366A4)",
       "North and West Africa already contained complex political, linguistic and commercial worlds. PRESDA's histories of the [Amazigh peoples](/articles/amazigh-imazighen-north-africa-history/) and the [Mali Empire](/articles/mali-empire-mansa-musa-gold-pilgrimage-history/) place colonial conquest within those longer histories. French occupation did not mark the beginning of African statecraft or exchange.",
       "### Resistance was part of the conquest itself",
-      "In Algeria, Emir Abd el-Kader organized resistance before his surrender in 1847 and subsequent imprisonment in France. His defeat did not establish that conquest had been accepted by the population. The history of military resistance and the later history of independence movements belong to different periods of a continuing struggle over authority. [Mucem: Abd el-Kader, historical exhibition dossier](https://www.mucem.org/sites/default/files/2022-04/Mucem_Dossierpedagogique_AbdelKader_V5.pdf)",
+      "In Algeria, Emir Abd el-Kader organized resistance before his surrender in 1847 and subsequent imprisonment in France. His defeat did not establish that conquest had been accepted by the population. The history of military resistance and the later history of independence movements belong to different periods of a continuing struggle over authority. [Mucem, Abd el-Kader exhibition and the surrender of 1847](https://mucem.org/expositions/abd-el-kader/)",
       "Samori Touré built a powerful West African state and resisted French expansion through warfare and negotiation before his capture in 1898. His history also involved conflict with neighboring populations. Recognizing resistance does not require turning its leaders into uncomplicated heroes or treating African societies as a single united bloc. [Larousse: Samori Touré](https://www.larousse.fr/encyclopedie/personnage/Samori_Tour%C3%A9/142931)",
       "Resistance extended beyond organized armies. Avoiding recruitment, moving away from demands for labor, petitioning officials and organizing politically could all challenge colonial authority. Cooperation, too, could be tactical and constrained. A person dealing with an administrator was not necessarily consenting to the system that made that encounter unavoidable.",
       "## FRENCH RULE IN INDOCHINA",
@@ -561,8 +561,8 @@ export const articles: Article[] = [
         "url": "https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/what-was-the-indigenat-the-empire-of-law-in-french-west-africa/810EDF938EBEE6729BB17626132366A4"
       },
       {
-        "name": "Mucem: Abd el-Kader, historical exhibition dossier",
-        "url": "https://www.mucem.org/sites/default/files/2022-04/Mucem_Dossierpedagogique_AbdelKader_V5.pdf"
+        "name": "Mucem, Abd el-Kader exhibition and the surrender of 1847",
+        "url": "https://mucem.org/expositions/abd-el-kader/"
       },
       {
         "name": "Larousse: Samori Touré",
@@ -12609,7 +12609,7 @@ export const articles: Article[] = [
       "The First World War drew on imperial soldiers, labor and resources. Its settlement extended British responsibilities into former German and Ottoman territories, often through the League of Nations mandate system. Palestine, Iraq and Tanganyika illustrate this new political geography. Mandates had a different international legal basis from outright annexation, even when their administration perpetuated unequal imperial power. [US Office of the Historian: the mandate system and territories](https://history.state.gov/historicaldocuments/frus1943/d364)",
       "The empire could therefore reach its greatest mapped extent at the same time that its underlying position was becoming more contested. Area was not the same thing as strength, and a new responsibility was not necessarily a new source of profit.",
       "## AMRITSAR, GANDHI AND THE POLITICS OF RESISTANCE",
-      "In 1919, repression undermined hopes that wartime service would be rewarded with meaningful political freedom in India. At Amritsar, troops under Reginald Dyer fired on an unarmed gathering at Jallianwala Bagh. Hundreds died. Official counts and later estimates differ; the massacre's importance does not depend on presenting one contested total as complete. [The National Archives: loyalty, dissent and Amritsar](https://www.nationalarchives.gov.uk/education/resources/loyalty-dissent/)",
+      "In 1919, repression undermined hopes that wartime service would be rewarded with meaningful political freedom in India. At Amritsar, troops under Reginald Dyer fired on an unarmed gathering at Jallianwala Bagh. Hundreds died. Official counts and later estimates differ; the massacre's importance does not depend on presenting one contested total as complete. [House of Lords, debate on General Dyer and Amritsar, July 19, 1920](https://api.parliament.uk/historic-hansard/lords/1920/jul/19/punjab-disturbances-the-case-of-general)",
       "Gandhi helped make mass nonviolent resistance a central force in the struggle against British rule. But independence was not achieved by one man alone. Congress politicians, other nationalist movements, workers, soldiers and competing visions of India's future shaped events. In 1942 Gandhi launched Quit India after the wartime government had committed India to war without consulting its elected provincial representatives. [National Army Museum collection: Gandhi and the Congress movement](https://collection.nam.ac.uk/detail.php?acc=2005-04-10-232)",
       "Resistance took different forms across the empire: petitions and elections, strikes and boycotts, rural movements, armed struggle and international campaigning. These were not merely reactions arriving at the end of an otherwise accepted system. Opposition accompanied imperial expansion and helped determine how it changed.",
       "## IRELAND: THE EMPIRE'S NEARBY CONTRADICTION",
@@ -12799,8 +12799,8 @@ export const articles: Article[] = [
         "url": "https://history.state.gov/historicaldocuments/frus1943/d364"
       },
       {
-        "name": "The National Archives: loyalty, dissent and Amritsar",
-        "url": "https://www.nationalarchives.gov.uk/education/resources/loyalty-dissent/"
+        "name": "House of Lords, debate on General Dyer and Amritsar, July 19, 1920",
+        "url": "https://api.parliament.uk/historic-hansard/lords/1920/jul/19/punjab-disturbances-the-case-of-general"
       },
       {
         "name": "National Army Museum collection: Gandhi and the Congress movement",
@@ -22762,7 +22762,7 @@ export const articles: Article[] = [
       "## The Gold Standard",
       "The gold standard tied a country's currency to a defined amount of gold.",
       "In practice, the system varied by country and period. The nineteenth-century international gold standard was not a single machine with identical rules everywhere.",
-      "The [Bank of England](https://www.bankofengland.co.uk/explainers/what-was-the-gold-standard) explains that the gold standard limited monetary policy because central banks had to maintain convertibility and defend gold reserves.",
+      "The [Bank of England](https://www.bankofengland.co.uk/speech/2026/may/andrew-bailey-speech-at-the-reykjavik-2026-economic-conference) explains that the gold standard limited monetary policy because central banks had to maintain convertibility and defend gold reserves.",
       "Supporters valued the system because it appeared to impose discipline and exchange-rate stability.",
       "Critics point out that it could transmit financial stress, deepen downturns and force painful deflationary adjustments.",
       "The First World War disrupted gold convertibility in many countries. Attempts to restore the old order after the war proved fragile.",
@@ -22874,8 +22874,8 @@ export const articles: Article[] = [
         url: "https://www.usgs.gov/centers/national-minerals-information-center/gold-statistics-and-information"
       },
       {
-        name: "Bank of England: What was the gold standard?",
-        url: "https://www.bankofengland.co.uk/explainers/what-was-the-gold-standard"
+        name: "Bank of England, Andrew Bailey on gold convertibility and monetary policy, May 2026",
+        url: "https://www.bankofengland.co.uk/speech/2026/may/andrew-bailey-speech-at-the-reykjavik-2026-economic-conference"
       },
       {
         name: "Federal Reserve History: Gold Convertibility Ends",

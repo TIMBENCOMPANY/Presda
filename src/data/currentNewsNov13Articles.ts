@@ -159,7 +159,7 @@ export const currentNewsNov13Articles: Article[] = [
     "content": [
       "Agile Robots said on November 12 that it had raised $500 million in a funding round led by SoftBank. Reuters reported that the deal valued the Munich-based robotics company at $8.5 billion, with NVIDIA and Hitachi among the participating investors. The amount represents the whole round. The valuation is the price implied for the company by the financing. [Reuters: Funding and valuation](https://www.investing.com/news/stock-market-news/softbank-nvidia-back-germanys-agile-robots-at-85-billion-valuation-5020769)",
       "## What does Agile Robots build?",
-      "The company introduced its Agile ONE humanoid in November 2025 as a platform for industrial work. It sits alongside a catalogue of robotic arms, a dexterous robotic hand and mobile systems. The range matters because manufacturers choose automation around a task. A fixed arm can serve a repeatable station, while a mobile platform can move material between locations. [Agile Robots: Agile ONE announcement](https://www.agile-robots.com/media/files/New_website/Solutions/Agile_ONE/Agile_ONE_Media_Kit/01_Press_Release/Agile_Robots_Press_release_Agile_ONE_eng.pdf)",
+      "The company introduced its Agile ONE humanoid in November 2025 as a platform for industrial work. It sits alongside a catalogue of robotic arms, a dexterous robotic hand and mobile systems. The range matters because manufacturers choose automation around a task. A fixed arm can serve a repeatable station, while a mobile platform can move material between locations. [Agile Robots, introduction of Agile ONE in November 2025](https://www.agile-robots.com/en/about-us/)",
       "### What a factory would need to measure",
       "A factory pilot can ask how often a robot completes a task without intervention, how long it takes, and how much time maintenance consumes. Those are useful questions when a machine is expected to work near people and handle items that may differ from one shift to the next. The funding figure alone supplies none of those operating measurements.",
       "## SoftBank’s earlier interest in robotics",
@@ -173,8 +173,8 @@ export const currentNewsNov13Articles: Article[] = [
         "url": "https://www.investing.com/news/stock-market-news/softbank-nvidia-back-germanys-agile-robots-at-85-billion-valuation-5020769"
       },
       {
-        "name": "Agile Robots: Agile ONE announcement",
-        "url": "https://www.agile-robots.com/media/files/New_website/Solutions/Agile_ONE/Agile_ONE_Media_Kit/01_Press_Release/Agile_Robots_Press_release_Agile_ONE_eng.pdf"
+        "name": "Agile Robots, introduction of Agile ONE in November 2025",
+        "url": "https://www.agile-robots.com/en/about-us/"
       },
       {
         "name": "SoftBank: Investor briefing",
