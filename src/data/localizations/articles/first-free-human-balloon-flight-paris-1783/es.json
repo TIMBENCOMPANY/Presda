@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-22",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/first-free-human-balloon-flight-paris-1783.jpg",
     "alt": "Reconstrucción moderna facilitada de dos pioneros en globo sobre París",
@@ -39,7 +39,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Fue el primer vuelo humano libre y sin amarras en globo del que existe constancia. La precisión importa: una ascensión cautiva no es un viaje independiente y un globo de aire caliente no es un avión propulsado. Dentro de esos límites, el breve recorrido cambió lo que los seres humanos podían demostrar mediante la experiencia. [Fuente · www.loc.gov (2)](https://www.loc.gov/exhibits/dreamofflight/dream-dream.html)[Fuente · www.guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/385167-first-free-manned-balloon-flight)"
+      "text": "Fue el primer vuelo humano libre y sin amarras en globo del que existe constancia. La precisión importa: una ascensión cautiva no es un viaje independiente y un globo de aire caliente no es un avión propulsado. Dentro de esos límites, el breve recorrido cambió lo que los seres humanos podían demostrar mediante la experiencia. [Fuente · www.loc.gov (2)](https://www.loc.gov/exhibits/dreamofflight/dream-dream.html)[Guinness World Records · Primer vuelo tripulado en globo libre](https://www.guinnessworldrecords.com/world-records/385167-first-free-manned-balloon-flight)"
     },
     {
       "type": "table",
@@ -74,7 +74,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Joseph-Michel y Jacques-Étienne Montgolfier desarrollaron el globo de aire caliente práctico. Su apellido quedó unido a la máquina, pero los ocupantes del 21 de noviembre fueron Pilâtre de Rozier, experimentador y divulgador científico, y Arlandes, oficial militar. Inventar el vehículo y ofrecerse a subir en él eran funciones relacionadas, pero distintas. [Museo del Vuelo, recorrido y duración del vuelo del 21 de noviembre](https://www.museumofflight.org/exhibits-and-events/exhibits/montgolfier-brothers-balloon)[Fuente · www.si.edu](https://www.si.edu/object/nasm_A20000711000)"
+      "text": "Joseph-Michel y Jacques-Étienne Montgolfier desarrollaron el globo de aire caliente práctico. Su apellido quedó unido a la máquina, pero los ocupantes del 21 de noviembre fueron Pilâtre de Rozier, experimentador y divulgador científico, y Arlandes, oficial militar. Inventar el vehículo y ofrecerse a subir en él eran funciones relacionadas, pero distintas. [Museo del Vuelo, recorrido y duración del vuelo del 21 de noviembre](https://www.museumofflight.org/exhibits-and-events/exhibits/montgolfier-brothers-balloon)[Smithsonian · Los vuelos en globo en el siglo XVIII](https://www.si.edu/object/nasm_A20000711000)"
     },
     {
       "type": "paragraph",
@@ -86,7 +86,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El Smithsonian sitúa la demostración pública de los Montgolfier en Annonay el 4 de junio de 1783. Los experimentos avanzaron rápidamente de probar la sustentación a considerar pasajeros vivos. El logro era práctico: una envoltura con aire caliente podía elevarse, mantenerse un tiempo y transportar una carga. [Fuente · www.si.edu](https://www.si.edu/object/nasm_A20000711000)"
+      "text": "El Smithsonian sitúa la demostración pública de los Montgolfier en Annonay el 4 de junio de 1783. Los experimentos avanzaron rápidamente de probar la sustentación a considerar pasajeros vivos. El logro era práctico: una envoltura con aire caliente podía elevarse, mantenerse un tiempo y transportar una carga. [Smithsonian · Los vuelos en globo en el siglo XVIII](https://www.si.edu/object/nasm_A20000711000)"
     },
     {
       "type": "paragraph",
@@ -98,7 +98,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El 19 de septiembre de 1783, un globo Montgolfier transportó una oveja, un pato y un gallo desde Versalles ante la corte. La historia del palacio presenta el ensayo como un paso importante hacia el vuelo humano. No fue el viaje de 25 minutos sobre París y su fecha no debe trasladarse al logro posterior. [Fuente · en.chateauversailles.fr](https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight)"
+      "text": "El 19 de septiembre de 1783, un globo Montgolfier transportó una oveja, un pato y un gallo desde Versalles ante la corte. La historia del palacio presenta el ensayo como un paso importante hacia el vuelo humano. No fue el viaje de 25 minutos sobre París y su fecha no debe trasladarse al logro posterior. [Palacio de Versalles · Vuelo de animales del 19 de septiembre de 1783](https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight)"
     },
     {
       "type": "paragraph",
@@ -175,7 +175,7 @@
       "url": "https://www.loc.gov/exhibits/dreamofflight/dream-dream.html"
     },
     {
-      "label": "Fuente · en.chateauversailles.fr",
+      "label": "Palacio de Versalles · Vuelo de animales del 19 de septiembre de 1783",
       "url": "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight"
     },
     {
@@ -187,11 +187,11 @@
       "url": "https://www.loc.gov/item/2002721989/"
     },
     {
-      "label": "Fuente · www.guinnessworldrecords.com",
+      "label": "Guinness World Records · Primer vuelo tripulado en globo libre",
       "url": "https://www.guinnessworldrecords.com/world-records/385167-first-free-manned-balloon-flight"
     },
     {
-      "label": "Fuente · www.si.edu",
+      "label": "Smithsonian · Los vuelos en globo en el siglo XVIII",
       "url": "https://www.si.edu/object/nasm_A20000711000"
     }
   ],

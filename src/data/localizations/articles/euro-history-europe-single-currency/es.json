@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-15",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/euro-history-europe-single-currency.jpg",
     "alt": "Ilustración asistida por IA de billetes inspirados en el euro y una bandera europea",
@@ -87,7 +87,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El 1 de enero de 1999, once países adoptaron el euro para cuentas, operaciones financieras y una política monetaria común. Los tipos de conversión quedaron fijados irrevocablemente, aunque el efectivo nacional siguió circulando durante la transición. Grecia se incorporó en 2001. Los billetes y monedas de euro llegaron el 1 de enero de 2002 a doce países. Confundir ambas fechas mezcla el nacimiento de la moneda con la llegada del efectivo. Bancos, comercios, sistemas de pago y hogares tuvieron que adaptarse conjuntamente. [Fuente · www.ecb.europa.eu (2)](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html) [Fuente · www.consilium.europa.eu](https://www.consilium.europa.eu/en/topics/the-euro/)"
+      "text": "El 1 de enero de 1999, once países adoptaron el euro para cuentas, operaciones financieras y una política monetaria común. Los tipos de conversión quedaron fijados irrevocablemente, aunque el efectivo nacional siguió circulando durante la transición. Grecia se incorporó en 2001. Los billetes y monedas de euro llegaron el 1 de enero de 2002 a doce países. Confundir ambas fechas mezcla el nacimiento de la moneda con la llegada del efectivo. Bancos, comercios, sistemas de pago y hogares tuvieron que adaptarse conjuntamente. [Fuente · www.ecb.europa.eu (2)](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html) [Consejo de la UE · Zona del euro y puesta en circulación de billetes y monedas](https://www.consilium.europa.eu/en/topics/the-euro/)"
     },
     {
       "type": "heading",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un miembro no puede devaluar una moneda nacional frente a sus socios del euro ni fijar un tipo de interés oficial propio. El ajuste pasa por precios, productividad, empleo, cuentas públicas e inversión. La crisis de deuda soberana mostró cómo los problemas bancarios y estatales podían reforzarse. El Mecanismo Europeo de Estabilidad, establecido en 2012, y los avances hacia la unión bancaria respondieron a esas tensiones. Son cambios de un sistema en evolución, no pruebas de que hayan desaparecido todos los riesgos o desacuerdos. [Fuente · www.ecb.europa.eu (3)](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.em.html) [Fuente · www.esm.europa.eu](https://www.esm.europa.eu/about-us/history)"
+      "text": "Un miembro no puede devaluar una moneda nacional frente a sus socios del euro ni fijar un tipo de interés oficial propio. El ajuste pasa por precios, productividad, empleo, cuentas públicas e inversión. La crisis de deuda soberana mostró cómo los problemas bancarios y estatales podían reforzarse. El Mecanismo Europeo de Estabilidad, establecido en 2012, y los avances hacia la unión bancaria respondieron a esas tensiones. Son cambios de un sistema en evolución, no pruebas de que hayan desaparecido todos los riesgos o desacuerdos. [Fuente · www.ecb.europa.eu (3)](https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.em.html) [Mecanismo Europeo de Estabilidad · Historia de la institución](https://www.esm.europa.eu/about-us/history)"
     },
     {
       "type": "heading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Bulgaria adoptó el euro el 1 de enero de 2026 y pasó a ser el vigesimoprimer miembro de la UE en utilizarlo. Esa cifra corresponde a diciembre de 2026. Eurozona y Unión Europea siguen siendo grupos distintos, y el continente europeo es más amplio que ambos. La adhesión exige condiciones jurídicas y económicas. Una moneda europea única no significa que todos los países europeos participen en ella. [Fuente · www.consilium.europa.eu](https://www.consilium.europa.eu/en/topics/the-euro/) [Fuente · www.ecb.europa.eu (7)](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html)"
+      "text": "Bulgaria adoptó el euro el 1 de enero de 2026 y pasó a ser el vigesimoprimer miembro de la UE en utilizarlo. Esa cifra corresponde a diciembre de 2026. Eurozona y Unión Europea siguen siendo grupos distintos, y el continente europeo es más amplio que ambos. La adhesión exige condiciones jurídicas y económicas. Una moneda europea única no significa que todos los países europeos participen en ella. [Consejo de la UE · Zona del euro y puesta en circulación de billetes y monedas](https://www.consilium.europa.eu/en/topics/the-euro/) [Fuente · www.ecb.europa.eu (7)](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html)"
     },
     {
       "type": "paragraph",
@@ -136,7 +136,7 @@
       "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/maastricht_treaty.em.html"
     },
     {
-      "label": "Fuente · www.consilium.europa.eu",
+      "label": "Consejo de la UE · Zona del euro y puesta en circulación de billetes y monedas",
       "url": "https://www.consilium.europa.eu/en/topics/the-euro/"
     },
     {
@@ -144,7 +144,7 @@
       "url": "https://www.ecb.europa.eu/press/pr/date/2025/html/ecb.pr250630~aabf988af8.en.html"
     },
     {
-      "label": "Fuente · www.esm.europa.eu",
+      "label": "Mecanismo Europeo de Estabilidad · Historia de la institución",
       "url": "https://www.esm.europa.eu/about-us/history"
     },
     {

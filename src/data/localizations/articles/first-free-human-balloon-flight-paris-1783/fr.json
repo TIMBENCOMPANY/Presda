@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-22",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/first-free-human-balloon-flight-paris-1783.jpg",
     "alt": "Reconstitution moderne fournie de deux pionniers en ballon au-dessus de Paris",
@@ -39,7 +39,7 @@
     },
     {
       "type": "paragraph",
-      "text": "C’était le premier vol humain documenté en ballon libre, sans attache au sol. Cette précision définit l’exploit : une ascension captive n’est pas un voyage indépendant, et un ballon à air chaud n’est pas un avion motorisé. Dans ces limites, ce bref trajet a changé ce que l’être humain pouvait démontrer par l’expérience. [Source · www.loc.gov (2)](https://www.loc.gov/exhibits/dreamofflight/dream-dream.html)[Source · www.guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/385167-first-free-manned-balloon-flight)"
+      "text": "C’était le premier vol humain documenté en ballon libre, sans attache au sol. Cette précision définit l’exploit : une ascension captive n’est pas un voyage indépendant, et un ballon à air chaud n’est pas un avion motorisé. Dans ces limites, ce bref trajet a changé ce que l’être humain pouvait démontrer par l’expérience. [Source · www.loc.gov (2)](https://www.loc.gov/exhibits/dreamofflight/dream-dream.html)[Guinness World Records · Premier vol habité en ballon libre](https://www.guinnessworldrecords.com/world-records/385167-first-free-manned-balloon-flight)"
     },
     {
       "type": "table",
@@ -74,7 +74,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Joseph-Michel et Jacques-Étienne Montgolfier ont développé le ballon à air chaud pratique. Leur nom a désigné la machine, mais les passagers du 21 novembre étaient Pilâtre de Rozier, expérimentateur et enseignant scientifique, et d’Arlandes, officier. Inventer le véhicule et accepter d’y prendre place étaient deux rôles liés, mais distincts. [Musée de l’aviation, trajet et durée du vol du 21 novembre](https://www.museumofflight.org/exhibits-and-events/exhibits/montgolfier-brothers-balloon)[Source · www.si.edu](https://www.si.edu/object/nasm_A20000711000)"
+      "text": "Joseph-Michel et Jacques-Étienne Montgolfier ont développé le ballon à air chaud pratique. Leur nom a désigné la machine, mais les passagers du 21 novembre étaient Pilâtre de Rozier, expérimentateur et enseignant scientifique, et d’Arlandes, officier. Inventer le véhicule et accepter d’y prendre place étaient deux rôles liés, mais distincts. [Musée de l’aviation, trajet et durée du vol du 21 novembre](https://www.museumofflight.org/exhibits-and-events/exhibits/montgolfier-brothers-balloon)[Smithsonian · L’aérostation au XVIIIe siècle](https://www.si.edu/object/nasm_A20000711000)"
     },
     {
       "type": "paragraph",
@@ -86,7 +86,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Smithsonian situe la démonstration publique des Montgolfier à Annonay le 4 juin 1783. Les expériences ont rapidement évolué, de la preuve de portance vers la question des passagers vivants. L’avancée était concrète : une enveloppe d’air chauffé pouvait s’élever, rester en l’air un certain temps et emporter une charge. [Source · www.si.edu](https://www.si.edu/object/nasm_A20000711000)"
+      "text": "Le Smithsonian situe la démonstration publique des Montgolfier à Annonay le 4 juin 1783. Les expériences ont rapidement évolué, de la preuve de portance vers la question des passagers vivants. L’avancée était concrète : une enveloppe d’air chauffé pouvait s’élever, rester en l’air un certain temps et emporter une charge. [Smithsonian · L’aérostation au XVIIIe siècle](https://www.si.edu/object/nasm_A20000711000)"
     },
     {
       "type": "paragraph",
@@ -98,7 +98,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le 19 septembre 1783, un ballon Montgolfier a emporté un mouton, un canard et un coq depuis Versailles devant la cour. L’histoire du Château de Versailles présente cet essai animal comme une étape majeure vers le vol humain. Il ne faut pas le confondre avec les 25 minutes au-dessus de Paris, ni attribuer sa date à l’exploit suivant. [Source · en.chateauversailles.fr](https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight)"
+      "text": "Le 19 septembre 1783, un ballon Montgolfier a emporté un mouton, un canard et un coq depuis Versailles devant la cour. L’histoire du Château de Versailles présente cet essai animal comme une étape majeure vers le vol humain. Il ne faut pas le confondre avec les 25 minutes au-dessus de Paris, ni attribuer sa date à l’exploit suivant. [Château de Versailles · Vol des animaux du 19 septembre 1783](https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight)"
     },
     {
       "type": "paragraph",
@@ -175,7 +175,7 @@
       "url": "https://www.loc.gov/exhibits/dreamofflight/dream-dream.html"
     },
     {
-      "label": "Source · en.chateauversailles.fr",
+      "label": "Château de Versailles · Vol des animaux du 19 septembre 1783",
       "url": "https://en.chateauversailles.fr/discover/history/key-dates/first-hot-air-balloon-flight"
     },
     {
@@ -187,11 +187,11 @@
       "url": "https://www.loc.gov/item/2002721989/"
     },
     {
-      "label": "Source · www.guinnessworldrecords.com",
+      "label": "Guinness World Records · Premier vol habité en ballon libre",
       "url": "https://www.guinnessworldrecords.com/world-records/385167-first-free-manned-balloon-flight"
     },
     {
-      "label": "Source · www.si.edu",
+      "label": "Smithsonian · L’aérostation au XVIIIe siècle",
       "url": "https://www.si.edu/object/nasm_A20000711000"
     }
   ],

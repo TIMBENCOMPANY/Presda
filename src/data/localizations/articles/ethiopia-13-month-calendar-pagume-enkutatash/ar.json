@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ethiopia-13-month-calendar-pagume-enkutatash.jpg",
     "alt": "رسم تحريري لاحتفال رأس السنة الإثيوبية مع زهور صفراء وكنيسة منحوتة في الصخر",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "يقسّم التقويم الإثيوبي السنة الشمسية إلى ثلاثة عشر شهراً. لكل شهر من الأشهر الاثني عشر الأولى ثلاثون يوماً، وللشهر الأخير، باغومي، خمسة أيام في السنة العادية وستة في الكبيسة. ويظل إجمالي السنة 365 أو 366 يوماً، مع توزيع مختلف عن التقويم الميلادي. وتبدأ السنة في الأول من مسكرم، الذي يوافق عادةً 11 أو 12 سبتمبر في الفترة الحالية. ويُعرف الاحتفال برأس السنة باسم إنكوتاتاش. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [المصدر · unicode-org.github.io](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html) [المصدر · www.ena.et](https://www.ena.et/web/eng/w/en_16865) [المصدر · visitethiopia.et](https://visitethiopia.et/brochures/ethiopian-festivals/download)"
+      "text": "يقسّم التقويم الإثيوبي السنة الشمسية إلى ثلاثة عشر شهراً. لكل شهر من الأشهر الاثني عشر الأولى ثلاثون يوماً، وللشهر الأخير، باغومي، خمسة أيام في السنة العادية وستة في الكبيسة. ويظل إجمالي السنة 365 أو 366 يوماً، مع توزيع مختلف عن التقويم الميلادي. وتبدأ السنة في الأول من مسكرم، الذي يوافق عادةً 11 أو 12 سبتمبر في الفترة الحالية. ويُعرف الاحتفال برأس السنة باسم إنكوتاتاش. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html) [وكالة الأنباء الإثيوبية · التقويم المحلي](https://www.ena.et/web/eng/w/en_16865) [Visit Ethiopia · دليل الاحتفالات الإثيوبية](https://visitethiopia.et/brochures/ethiopian-festivals/download)"
     },
     {
       "type": "heading",
@@ -70,7 +70,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تبلغ أيام الأشهر الاثني عشر 360 يوماً. ويحتوي باغومي الأيام الخمسة المتبقية، ويُضاف إليه يوم في السنة الكبيسة. وتختلف أطوال الشهور الميلادية ويُوضع اليوم الإضافي فيها في فبراير. أما النظام الإثيوبي الذي توثقه يونيكود فيضعه في نهاية السنة. ويعد كلاهما وسيلة لتقريب عدد صحيح من الأيام إلى دورة شمسية تتجاوز 365 يوماً بقليل. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [المصدر · unicode-org.github.io](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
+      "text": "تبلغ أيام الأشهر الاثني عشر 360 يوماً. ويحتوي باغومي الأيام الخمسة المتبقية، ويُضاف إليه يوم في السنة الكبيسة. وتختلف أطوال الشهور الميلادية ويُوضع اليوم الإضافي فيها في فبراير. أما النظام الإثيوبي الذي توثقه يونيكود فيضعه في نهاية السنة. ويعد كلاهما وسيلة لتقريب عدد صحيح من الأيام إلى دورة شمسية تتجاوز 365 يوماً بقليل. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
     },
     {
       "type": "subheading",
@@ -78,7 +78,7 @@
     },
     {
       "type": "paragraph",
-      "text": "على من يقرأ تاريخاً في باغومي أن يعرف السنة. فلا يوجد اليوم السادس إلا في السنة الكبيسة. وقد يكتب اسم الشهر بأكثر من صيغة عند نقله إلى لغة أخرى. ويمكن التحقق من موضعه ونوع التقويم قبل افتراض أن الاسم المختلف يشير إلى شهر آخر. وإذا اقتصر التاريخ على أرقام، قد ينتهي الأمر بقراءته على أنه تاريخ ميلادي. ويمنع ذكر التقويم هذا الالتباس. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [المصدر · unicode-org.github.io](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
+      "text": "على من يقرأ تاريخاً في باغومي أن يعرف السنة. فلا يوجد اليوم السادس إلا في السنة الكبيسة. وقد يكتب اسم الشهر بأكثر من صيغة عند نقله إلى لغة أخرى. ويمكن التحقق من موضعه ونوع التقويم قبل افتراض أن الاسم المختلف يشير إلى شهر آخر. وإذا اقتصر التاريخ على أرقام، قد ينتهي الأمر بقراءته على أنه تاريخ ميلادي. ويمنع ذكر التقويم هذا الالتباس. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
     },
     {
       "type": "heading",
@@ -86,7 +86,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ينتمي إلى تقاليد التقويم الإثيوبي وله بنية قريبة من التقويم القبطي. وتوضح وثائق يونيكود أن النظامين يمكن أن يشتركا في طريقة الحساب مع اختلاف نقطة البداية. ويعكس ترتيب اثني عشر شهراً طويلاً وفترة قصيرة طريقة قديمة لتنظيم السنة الشمسية. وللتقويم اليوم أهمية مدنية ودينية. ويشرح الملخص الإحصائي لإقليم أوروميا كيف تعرض الجهات المختلفة البيانات وفق أعراف تقويمية متعددة. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [المصدر · unicode-org.github.io](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html) [المصدر · ethiopianembassy.org](https://ethiopianembassy.org/culture/)"
+      "text": "ينتمي إلى تقاليد التقويم الإثيوبي وله بنية قريبة من التقويم القبطي. وتوضح وثائق يونيكود أن النظامين يمكن أن يشتركا في طريقة الحساب مع اختلاف نقطة البداية. ويعكس ترتيب اثني عشر شهراً طويلاً وفترة قصيرة طريقة قديمة لتنظيم السنة الشمسية. وللتقويم اليوم أهمية مدنية ودينية. ويشرح الملخص الإحصائي لإقليم أوروميا كيف تعرض الجهات المختلفة البيانات وفق أعراف تقويمية متعددة. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html) [سفارة إثيوبيا · الثقافة والتقاليد](https://ethiopianembassy.org/culture/)"
     },
     {
       "type": "subheading",
@@ -94,7 +94,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يبدأ كل نظام ترقيم من مرجع زمني. ويستند الترقيم الإثيوبي المعتاد والترقيم الميلادي إلى حسابين مختلفين في التقليد المسيحي. وتبدأ السنة كذلك في موعد مختلف. لذا تتداخل سنة ميلادية واحدة مع أجزاء من سنتين إثيوبيتين. وقد يساعد طرح سبعة أو ثمانية على التقدير، لكنه لا يحدد الشهر واليوم. ويستلزم التحويل معرفة التاريخ كاملاً وتحديد التقويم الذي ينتمي إليه. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [المصدر · unicode-org.github.io](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
+      "text": "يبدأ كل نظام ترقيم من مرجع زمني. ويستند الترقيم الإثيوبي المعتاد والترقيم الميلادي إلى حسابين مختلفين في التقليد المسيحي. وتبدأ السنة كذلك في موعد مختلف. لذا تتداخل سنة ميلادية واحدة مع أجزاء من سنتين إثيوبيتين. وقد يساعد طرح سبعة أو ثمانية على التقدير، لكنه لا يحدد الشهر واليوم. ويستلزم التحويل معرفة التاريخ كاملاً وتحديد التقويم الذي ينتمي إليه. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
     },
     {
       "type": "heading",
@@ -102,7 +102,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يأتي إنكوتاتاش في الأول من مسكرم. وتربطه وكالة الأنباء الإثيوبية بنهاية موسم الأمطار وبزهور أدي أبابا الصفراء. وتعرض السفارة أيضاً علاقته بمناسبات دينية. وتحدد القاعدة الحسابية موعد السنة، في حين تعطي العاداتُ اليومَ معنى اجتماعياً يتعلمه الناس وينقلونه. وقد تتشارك الأسر الموعد وتختلف في تفاصيل الاحتفال. [المصدر · www.ena.et](https://www.ena.et/web/eng/w/en_16865) [المصدر · ethiopianembassy.org](https://ethiopianembassy.org/culture/) [المصدر · visitethiopia.et](https://visitethiopia.et/brochures/ethiopian-festivals/download)"
+      "text": "يأتي إنكوتاتاش في الأول من مسكرم. وتربطه وكالة الأنباء الإثيوبية بنهاية موسم الأمطار وبزهور أدي أبابا الصفراء. وتعرض السفارة أيضاً علاقته بمناسبات دينية. وتحدد القاعدة الحسابية موعد السنة، في حين تعطي العاداتُ اليومَ معنى اجتماعياً يتعلمه الناس وينقلونه. وقد تتشارك الأسر الموعد وتختلف في تفاصيل الاحتفال. [وكالة الأنباء الإثيوبية · التقويم المحلي](https://www.ena.et/web/eng/w/en_16865) [سفارة إثيوبيا · الثقافة والتقاليد](https://ethiopianembassy.org/culture/) [Visit Ethiopia · دليل الاحتفالات الإثيوبية](https://visitethiopia.et/brochures/ethiopian-festivals/download)"
     },
     {
       "type": "subheading",
@@ -110,7 +110,7 @@
     },
     {
       "type": "paragraph",
-      "text": "إذا أضيف يوم في آخر باغومي يتأخر اليوم الأول من السنة التالية يوماً بالنسبة إلى التواريخ الميلادية القريبة. ويصلح 11 أو 12 سبتمبر دليلاً في الفترة الحالية. فالتقويم الميلادي يستثني بعض السنوات الواقعة عند حدود القرون من قاعدة الكبس، بينما يحتفظ الإثيوبي بدورة من أربع سنوات. ولذلك يكون التحويل الكامل أفضل من تطبيق قاعدة سبتمبر على فترات طويلة من التاريخ. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [المصدر · unicode-org.github.io](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html) [المصدر · visitethiopia.et](https://visitethiopia.et/brochures/ethiopian-festivals/download)"
+      "text": "إذا أضيف يوم في آخر باغومي يتأخر اليوم الأول من السنة التالية يوماً بالنسبة إلى التواريخ الميلادية القريبة. ويصلح 11 أو 12 سبتمبر دليلاً في الفترة الحالية. فالتقويم الميلادي يستثني بعض السنوات الواقعة عند حدود القرون من قاعدة الكبس، بينما يحتفظ الإثيوبي بدورة من أربع سنوات. ولذلك يكون التحويل الكامل أفضل من تطبيق قاعدة سبتمبر على فترات طويلة من التاريخ. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html) [Visit Ethiopia · دليل الاحتفالات الإثيوبية](https://visitethiopia.et/brochures/ethiopian-festivals/download)"
     },
     {
       "type": "heading",
@@ -118,7 +118,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يوافق 11 سبتمبر 2026 الأول من مسكرم عام 2019 في التقويم الإثيوبي. وهو عام كبيس وفي باغومي ستة أيام. ويبدأ العام التالي في 12 سبتمبر 2027. وفي المقابل، كل من 2026 و2027 عام عادي في النظام الميلادي. لذلك لا يكفي التحقق من وجود 29 فبراير لمعرفة طول باغومي. يبدأ الحساب بتحديد السنة الإثيوبية ثم تحويل التاريخ كاملاً. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [المصدر · unicode-org.github.io](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
+      "text": "يوافق 11 سبتمبر 2026 الأول من مسكرم عام 2019 في التقويم الإثيوبي. وهو عام كبيس وفي باغومي ستة أيام. ويبدأ العام التالي في 12 سبتمبر 2027. وفي المقابل، كل من 2026 و2027 عام عادي في النظام الميلادي. لذلك لا يكفي التحقق من وجود 29 فبراير لمعرفة طول باغومي. يبدأ الحساب بتحديد السنة الإثيوبية ثم تحويل التاريخ كاملاً. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
     },
     {
       "type": "subheading",
@@ -126,7 +126,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قد يذكر تقرير عن الدراسة أو الإنفاق عام 2019 من دون توضيح النظام. وحتى مع معرفة التقويم، يمكن أن تبدأ السنة المالية في موعد مختلف، كما يشرح الملخص الإحصائي لأوروميا. ويمكن أن يحفظ الاقتباس تاريخ الوثيقة ويضيف مكافئه. وعند استخدام فترة زمنية، من المفيد أيضاً أن يبيّن ما إذا كان اليوم الأول والأخير داخلها. وهكذا يستطيع قارئ آخر إعادة الحساب ومعرفة ما تغطيه الأرقام. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [المصدر · unicode-org.github.io](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
+      "text": "قد يذكر تقرير عن الدراسة أو الإنفاق عام 2019 من دون توضيح النظام. وحتى مع معرفة التقويم، يمكن أن تبدأ السنة المالية في موعد مختلف، كما يشرح الملخص الإحصائي لأوروميا. ويمكن أن يحفظ الاقتباس تاريخ الوثيقة ويضيف مكافئه. وعند استخدام فترة زمنية، من المفيد أيضاً أن يبيّن ما إذا كان اليوم الأول والأخير داخلها. وهكذا يستطيع قارئ آخر إعادة الحساب ومعرفة ما تغطيه الأرقام. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
     },
     {
       "type": "heading",
@@ -142,7 +142,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قد تكون الملاحظة القصيرة أوضح من رقم محوّل بلا تفسير. احتفظ بالتاريخ الأصلي واذكر نوع التقويم وأضف المقابل إذا أمكن إثباته. وفي مثال 2026، يفيد ذكر أن السنة تنتهي في 11 سبتمبر 2027 وأن التالية تبدأ في 12 سبتمبر. ويقل الالتباس حين تُستخدم كتابة متسقة لمسكرم وباغومي. وإذا كتب المصدر اسماً بطريقة مختلفة، يمكن الحفاظ عليها في الاقتباس وشرح المقابل في النص. وتساعد القاعدة نفسها عند المقارنة بين مواعيد وثائق من مؤسستين. فقد تنشر إحداهما تقريراً عن سنة تقويمية فيما تنشر الثانية أرقاماً عن فترة مالية تحمل الاسم نفسه. ويحتاج القارئ حينئذ إلى أول يوم وآخر يوم وما يعنيه اسم الفترة لدى كل جهة. كما أن تاريخ نشر التقرير يختلف عن الفترة التي يصفها. وقد يكون تاريخ ما كافياً لتحديد موعد عيد، بينما لا يكفي وحده لتحديد الأشهر المشمولة في دراسة. ولتجنّب الخطأ يمكن الرجوع إلى الجهة التي نشرت الوثيقة، وقراءة شرحها للأعمدة والعناوين، وتسجيل طريقة التحويل بجانب النتيجة. بهذا يستطيع شخص آخر قراءة المصدر وفهم المواضع التي قُرئت كما هي والمواضع التي استُخدم فيها تحويل. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [المصدر · unicode-org.github.io](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
+      "text": "قد تكون الملاحظة القصيرة أوضح من رقم محوّل بلا تفسير. احتفظ بالتاريخ الأصلي واذكر نوع التقويم وأضف المقابل إذا أمكن إثباته. وفي مثال 2026، يفيد ذكر أن السنة تنتهي في 11 سبتمبر 2027 وأن التالية تبدأ في 12 سبتمبر. ويقل الالتباس حين تُستخدم كتابة متسقة لمسكرم وباغومي. وإذا كتب المصدر اسماً بطريقة مختلفة، يمكن الحفاظ عليها في الاقتباس وشرح المقابل في النص. وتساعد القاعدة نفسها عند المقارنة بين مواعيد وثائق من مؤسستين. فقد تنشر إحداهما تقريراً عن سنة تقويمية فيما تنشر الثانية أرقاماً عن فترة مالية تحمل الاسم نفسه. ويحتاج القارئ حينئذ إلى أول يوم وآخر يوم وما يعنيه اسم الفترة لدى كل جهة. كما أن تاريخ نشر التقرير يختلف عن الفترة التي يصفها. وقد يكون تاريخ ما كافياً لتحديد موعد عيد، بينما لا يكفي وحده لتحديد الأشهر المشمولة في دراسة. ولتجنّب الخطأ يمكن الرجوع إلى الجهة التي نشرت الوثيقة، وقراءة شرحها للأعمدة والعناوين، وتسجيل طريقة التحويل بجانب النتيجة. بهذا يستطيع شخص آخر قراءة المصدر وفهم المواضع التي قُرئت كما هي والمواضع التي استُخدم فيها تحويل. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
     },
     {
       "type": "heading",
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قد يبدو تحويل التاريخ بطرح رقم من السنة خطوة سريعة. لكن السنة الإثيوبية تبدأ داخل سنة ميلادية وتنتهي داخل سنة أخرى. وينتمي باغومي إلى السنة التي تنتهي. وفي مثال 2019 الإثيوبي يوافق اليوم السادس منه 11 سبتمبر 2027، فيما يبدأ التاريخ الإثيوبي التالي في 12 سبتمبر. وإذا دوّن شخص الشهر والسنة فحسب بقي حد الانتقال غامضاً. ويمكن تجنب ذلك بالاحتفاظ باليوم وبنوع التقويم كما يظهران في المصدر. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [المصدر · unicode-org.github.io](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
+      "text": "قد يبدو تحويل التاريخ بطرح رقم من السنة خطوة سريعة. لكن السنة الإثيوبية تبدأ داخل سنة ميلادية وتنتهي داخل سنة أخرى. وينتمي باغومي إلى السنة التي تنتهي. وفي مثال 2019 الإثيوبي يوافق اليوم السادس منه 11 سبتمبر 2027، فيما يبدأ التاريخ الإثيوبي التالي في 12 سبتمبر. وإذا دوّن شخص الشهر والسنة فحسب بقي حد الانتقال غامضاً. ويمكن تجنب ذلك بالاحتفاظ باليوم وبنوع التقويم كما يظهران في المصدر. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
     },
     {
       "type": "paragraph",
@@ -163,19 +163,19 @@
       "url": "https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf"
     },
     {
-      "label": "المصدر · unicode-org.github.io",
+      "label": "Unicode ICU · توثيق التقويم الإثيوبي",
       "url": "https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html"
     },
     {
-      "label": "المصدر · www.ena.et",
+      "label": "وكالة الأنباء الإثيوبية · التقويم المحلي",
       "url": "https://www.ena.et/web/eng/w/en_16865"
     },
     {
-      "label": "المصدر · ethiopianembassy.org",
+      "label": "سفارة إثيوبيا · الثقافة والتقاليد",
       "url": "https://ethiopianembassy.org/culture/"
     },
     {
-      "label": "المصدر · visitethiopia.et",
+      "label": "Visit Ethiopia · دليل الاحتفالات الإثيوبية",
       "url": "https://visitethiopia.et/brochures/ethiopian-festivals/download"
     }
   ],
