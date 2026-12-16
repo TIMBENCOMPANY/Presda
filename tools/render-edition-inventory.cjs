@@ -18,6 +18,8 @@ const { getPublishedArticles, getRelatedArticles } = require('../src/data/articl
 const { ArticleLayout } = require('../src/components/ArticleLayout.tsx')
 const { LocalizedPublication } = require('../src/components/LocalizedPublication.tsx')
 const { publishedTranslations } = require('../src/lib/i18n/registry.ts')
+const { getArticleFaqs, hasArticleSpecificFaqs, faqJsonLd } = require('../src/lib/articleSeo.ts')
+const { translationFaqJsonLd } = require('../src/lib/i18n/metadata.ts')
 const { articleEditorialSitemapImages } = require('../src/lib/articleEditorialImages.ts')
 const variantsByOriginal = require('../src/data/editorialImageVariants.json')
 const origin = 'https://presda.com'
@@ -68,6 +70,17 @@ for (let i=0; i<all.length; i+=20) {
       pathname = record?.path || en
       const tree = record ? React.createElement(LocalizedPublication,{record}) : React.createElement(ArticleLayout,{article,relatedArticles:getRelatedArticles(article,5)})
       const html = renderToStaticMarkup(tree)
+      const faq = record ? record.faq || [] : getArticleFaqs(article)
+      const schema = record ? translationFaqJsonLd(record) :
+        hasArticleSpecificFaqs(article) ? faqJsonLd(faq) : null
+      const faqSection = html.match(/<section\b[^>]*aria-labelledby="article-faq"[^>]*>([\s\S]*?)<\/section>/)?.[1] || ''
+      const displayed = (faqSection.match(/<details\b/g) || []).length
+      assert.equal(displayed,faq.length,pathname+' visible FAQ count')
+      if (schema) {
+        assert.ok(displayed,pathname+' empty FAQ schema')
+        assert.deepEqual(schema.mainEntity.map(q=>[q.name,q.acceptedAnswer.text]),
+          faq.map(q=>[q.question,q.answer]),pathname+' FAQ data')
+      }
       const h1 = (html.match(/<h1\b/g)||[]).length
       const images = [...html.matchAll(/<img\b[^>]+>/g)].map(m=>m[0])
       const alt = record?.image.alt || article.coverAlt
@@ -78,6 +91,7 @@ for (let i=0; i<all.length; i+=20) {
       rows.push({slug:article.slug,locale:record?.locale||'en',pathname,h1,hero:attr(hero,'src'),
         priority:attr(hero,'fetchpriority'),loading:attr(hero,'loading'),width:attr(hero,'width'),height:attr(hero,'height'),
         missingAlt:images.filter(x=>!/\salt="/i.test(x)).length,captions,links,
+        displayedFaqs:displayed,schemaFaqs:schema?.mainEntity.length || 0,
         ...inspectFigures(html,article.slug,record?.locale||'en')})
       count++
       if (h1!==1 || !hero) {console.warn('Check title or lead image',pathname);process.exitCode=1}
