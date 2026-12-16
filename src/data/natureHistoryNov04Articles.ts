@@ -10,7 +10,7 @@ export const natureHistoryNov04Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-04",
-    "lastUpdated": "2026-11-04",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/red-lipped-batfish-walking-seafloor-editorial.jpg",
@@ -26,7 +26,7 @@ export const natureHistoryNov04Articles: Article[] = [
       "Adaptation"
     ],
     "content": [
-      "Some fish announce themselves with speed. This one makes an entrance by taking its time. Close to the seabed, a broad-bodied animal props itself on its fins, apparently wearing a startling pair of red lips. The red-lipped batfish is real, but the familiar joke about lipstick can distract from its more interesting achievement: using a fish’s equipment to move through a world of sand, rock and small prey.",
+      "Watch the red-lipped batfish from the side and the most striking feature is below its mouth. The fish plants its fins on the seabed, lifts its body and takes what looks like a step. A photograph from the front shows the scarlet lips. A side view shows how a fish can move across the sand without swimming above it. [Galapagos Conservation Trust: red-lipped batfish](https://galapagosconservation.org.uk/species/red-lipped-batfish/)",
       "## A fish built for the bottom",
       "Its scientific name is Ogcocephalus darwini. Galapagos Conservation Trust describes it as a bottom dweller around the Galápagos, living on sandy reef bottoms and the ocean floor. Its brownish-grey upper surface is much less theatrical than its mouth. Seen from above against the substrate, the body offers a different visual story from the close-up portraits that made the species an internet favourite. [Galapagos Conservation Trust: red-lipped batfish](https://galapagosconservation.org.uk/species/red-lipped-batfish/)",
       "## Walking with fins, not feet",
@@ -80,7 +80,7 @@ export const natureHistoryNov04Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-04",
-    "lastUpdated": "2026-11-04",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/giant-flying-fox-philippines-spread-wings-editorial.jpg",
@@ -102,7 +102,7 @@ export const natureHistoryNov04Articles: Article[] = [
       "## A large wingspan, a much smaller body",
       "The University of Michigan’s Animal Diversity Web reports wingspans of approximately 1.51 to 1.7 metres, but head-and-body lengths of about 18 to 29 centimetres. Those measurements describe different things. A person’s height cannot sensibly be compared with a bat’s body by substituting wingspan for length. The thin wing membranes stretch across elongated fingers, turning a compact mammal into an expansive flying surface when opened. [University of Michigan: Acerodon jubatus](https://animaldiversity.org/accounts/Acerodon_jubatus/)",
       "## The forest behind the spectacle",
-      "These bats rest in trees and forage preferentially in primary forest or good-quality secondary forest. Their reliance on fruit makes their relationship with plants central to the story; fruit bats can transport seeds as they feed and travel. A surviving roost alone is therefore not the whole conservation picture. Animals also need feeding habitat within reach, and a landscape that allows movement between the places where they rest and eat. [University of Michigan: Acerodon jubatus](https://animaldiversity.org/accounts/Acerodon_jubatus/)",
+      "A protected roost can be a long flight from dinner. The University of Michigan’s Animal Diversity Web reports that these bats may fly up to 16 km from their roost to feed. Figs are a staple. Protecting the trees where a colony spends the day therefore addresses only part of its needs. The fruiting trees it visits at night may stand in another patch of forest. [University of Michigan: Acerodon jubatus](https://animaldiversity.org/accounts/Acerodon_jubatus/)",
       "## An endangered animal, not a monster",
       "Bat Conservation International’s profile lists the species as Endangered and describes the harm caused by disturbance at roosts. Hunting and habitat loss add pressure. Its fruit-based diet is nothing like the blood-feeding life suggested by vampire imagery. An impressive photograph should invite curiosity, not persecution. The most consequential question is not how frightening the wings look, but whether enough intact forest and undisturbed resting places remain for the animals to keep using them. [Bat Conservation International: Acerodon jubatus](https://www.batcon.org/bat/acerodon-jubatus/)",
       "Related reading: [The remarkable aye-aye of Madagascar](/articles/aye-aye-madagascar-primate-tap-foraging/)."

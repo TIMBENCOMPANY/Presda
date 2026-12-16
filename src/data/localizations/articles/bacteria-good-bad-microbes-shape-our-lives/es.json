@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-18",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/bacteria-hero.png",
     "alt": "Ilustración científica con IA de microbios de colores con forma de bastón en un paisaje de apariencia microscópica"
@@ -177,7 +177,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El término más amplio resistencia a los antimicrobianos incluye virus, hongos y parásitos, además de bacterias. Distinguir categorías evita estadísticas engañosas y soluciones irreales. Mejor prescripción, prevención, vigilancia y desarrollo de terapias deben actuar conjuntamente. Un compuesto prometedor en laboratorio no es automáticamente un medicamento seguro y un antibiótico nuevo tampoco es un recurso ilimitado. El desafío consiste en conservar tratamientos eficaces y garantizar que lleguen a quienes los necesitan. Investigación y acceso equitativo son objetivos complementarios."
+      "text": "Cuando un titular cita muertes vinculadas a la resistencia a los medicamentos, conviene comprobar qué infecciones abarca la estimación. La resistencia de las bacterias a los antibióticos forma parte de la resistencia a los antimicrobianos. Esta categoría incluye también a los virus resistentes a los antivirales, los hongos resistentes a los antifúngicos y los parásitos resistentes a los fármacos que los combaten. Un recuento limitado a las infecciones bacterianas deja fuera esos otros grupos. [OMS · Resistencia a los antimicrobianos](https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance)"
     },
     {
       "type": "heading",

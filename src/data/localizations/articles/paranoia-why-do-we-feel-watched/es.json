@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-12",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/paranoia-urban-crowd-ai.png",
     "alt": "Ilustración generada por IA de una persona preocupada entre una multitud urbana con cámaras e imágenes de ojos, sin prueba de vigilancia"
@@ -130,7 +130,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El ensayo OASIS de 2017 asignó aleatoriamente a 3755 universitarios con insomnio a TCC digital para insomnio o práctica habitual. A diez semanas, mejoró el insomnio y redujo más modestamente puntuaciones de paranoia, con un tamaño de efecto estandarizado de 0,19. Esa cifra describe una diferencia en una escala, no un porcentaje curado. El resultado respalda el sueño como contribuyente potencialmente modificable en esa población. [Ensayo aleatorizado OASIS, 2017](https://ora.ox.ac.uk/objects/uuid%3A7043720e-1dd3-4a19-9775-d59905e58e11)"
+      "text": "En el ensayo OASIS de 2017 se asignó al azar a 3755 universitarios con insomnio a una terapia cognitivo-conductual del sueño por internet o a la atención habitual. A las diez semanas, la diferencia entre grupos fue mayor para el insomnio que para la paranoia. Los tamaños del efecto estandarizados fueron 1,11 y 0,19, respectivamente. El segundo valor expresa la diferencia entre las puntuaciones de los grupos en unidades de desviación estándar. No significa que se recuperara el 19 % de los estudiantes. [Ensayo aleatorizado OASIS, 2017](https://ora.ox.ac.uk/objects/uuid%3A7043720e-1dd3-4a19-9775-d59905e58e11)"
     },
     {
       "type": "paragraph",

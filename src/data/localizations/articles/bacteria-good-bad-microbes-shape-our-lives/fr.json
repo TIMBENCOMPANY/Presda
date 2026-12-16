@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-18",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/bacteria-hero.png",
     "alt": "Illustration scientifique par IA de microbes colorés en forme de bâtonnets dans un paysage évoquant la microscopie"
@@ -177,7 +177,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’antibiorésistance bactérienne fait partie d’un phénomène plus large, la résistance aux antimicrobiens, qui concerne aussi virus, champignons et parasites. Distinguer ces catégories évite statistiques trompeuses et solutions irréalistes. Prescription adaptée, prévention, surveillance et nouveaux traitements doivent progresser ensemble. Une molécule prometteuse au laboratoire n’est pas automatiquement un médicament sûr ; un nouvel antibiotique n’est pas une ressource illimitée. Il faut préserver l’efficacité des traitements tout en assurant leur accès à ceux qui en ont besoin. Progrès scientifique et équité sont complémentaires."
+      "text": "Quand un titre annonce un nombre de décès liés à la résistance aux traitements, quelles infections le calcul prend-il en compte ? La résistance des bactéries aux antibiotiques est une forme de résistance aux antimicrobiens. La notion englobe aussi les virus résistants aux antiviraux, les champignons résistants aux antifongiques et les parasites résistants aux médicaments qui les ciblent. Un décompte limité aux infections bactériennes ne couvre donc pas toutes ces situations. [OMS · Résistance aux antimicrobiens](https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance)"
     },
     {
       "type": "heading",

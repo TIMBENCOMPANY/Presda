@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-10",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/voyager-golden-record-spacecraft-message-ai-editorial-illustration.jpg",
     "alt": "Ilustración con IA de una sonda similar a Voyager junto a un disco dorado ampliado con símbolos de su cubierta.",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La cubierta explicativa es una pieza distinta del conjunto. Sus diagramas muestran disco y aguja, definen tiempos mediante una transición del átomo de hidrógeno y explican cómo reconstruir imágenes. Un mapa sitúa el Sistema Solar respecto a 14 púlsares. Son puentes propuestos entre física e interpretación, no garantía de que otra inteligencia los descifre. Incluso un mensaje basado en la naturaleza requiere reconocer sus convenciones. [NASA · Interpretación de la cubierta del disco de oro](https://science.nasa.gov/mission/voyager/golden-record-cover/)"
+      "text": "La cubierta ofrece una forma de comprobar la reconstrucción de las imágenes. La primera debe mostrar un círculo. Si aparece un óvalo achatado, se puede ajustar la escala horizontal respecto de la vertical hasta recuperar el círculo. Un diagrama utiliza una transición del átomo de hidrógeno para indicar la velocidad de reproducción, una vuelta cada 3,6 segundos. Otro sitúa el Sol respecto a 14 púlsares. [NASA · Interpretación de la cubierta del disco de oro](https://science.nasa.gov/mission/voyager/golden-record-cover/)"
     },
     {
       "type": "heading",

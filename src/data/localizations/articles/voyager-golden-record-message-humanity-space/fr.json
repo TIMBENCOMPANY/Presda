@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-10",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/voyager-golden-record-spacecraft-message-ai-editorial-illustration.jpg",
     "alt": "Illustration par IA d’une sonde évoquant Voyager près d’un disque doré agrandi aux motifs de sa couverture.",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La couverture explicative est une partie distincte de l’ensemble. Ses diagrammes montrent disque et pointe de lecture, définissent des durées à partir d’une transition de l’atome d’hydrogène et expliquent la reconstruction des images. Une carte situe le Système solaire par rapport à 14 pulsars. Ce sont des passerelles proposées entre physique et interprétation, pas la garantie qu’une autre intelligence les comprendra. Même la nature exige ici un lecteur capable d’en reconnaître les conventions. [NASA · Lecture de la pochette du disque d’or](https://science.nasa.gov/mission/voyager/golden-record-cover/)"
+      "text": "Le coffret propose un moyen de vérifier le décodage des images. La première doit montrer un cercle. Si le résultat ressemble à un ovale aplati, il suffit de modifier l’échelle horizontale par rapport à la verticale jusqu’à retrouver un cercle. Un schéma utilise une transition de l’atome d’hydrogène pour indiquer la vitesse de lecture, un tour en 3,6 secondes. Un autre situe le Soleil par rapport à 14 pulsars. [NASA · Lecture de la pochette du disque d’or](https://science.nasa.gov/mission/voyager/golden-record-cover/)"
     },
     {
       "type": "heading",

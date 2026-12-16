@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-12",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/paranoia-urban-crowd-ai.png",
     "alt": "Illustration générée par IA d’une personne inquiète dans une foule urbaine, avec caméras et images d’yeux, sans preuve de surveillance"
@@ -130,7 +130,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’essai OASIS de 2017 a réparti aléatoirement 3755 étudiants souffrant d’insomnie entre TCC numérique de l’insomnie et pratiques habituelles. À dix semaines, l’intervention améliorait le sommeil et réduisait plus modestement les scores de paranoïa, avec une taille d’effet standardisée de 0,19. Ce chiffre décrit une différence sur une échelle, pas un pourcentage de guérison. Le résultat soutient un rôle potentiellement modifiable du sommeil dans cette population. [Essai randomisé OASIS, 2017](https://ora.ox.ac.uk/objects/uuid%3A7043720e-1dd3-4a19-9775-d59905e58e11)"
+      "text": "En 2017, les chercheurs de l’essai OASIS ont réparti au hasard 3 755 étudiants souffrant d’insomnie entre une thérapie cognitivo-comportementale du sommeil en ligne et les soins habituels. Au bout de dix semaines, l’écart entre les groupes était plus marqué pour l’insomnie que pour les pensées paranoïaques. Les tailles d’effet standardisées étaient respectivement de 1,11 et 0,19. Ce dernier chiffre exprime un écart entre les scores des groupes en unités d’écart-type. Il ne signifie pas que 19 % des étudiants ont guéri. [Essai randomisé OASIS, 2017](https://ora.ox.ac.uk/objects/uuid%3A7043720e-1dd3-4a19-9775-d59905e58e11)"
     },
     {
       "type": "paragraph",
