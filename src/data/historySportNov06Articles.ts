@@ -268,7 +268,7 @@ export const historySportNov06Articles: Article[] = [
       "## The printed evidence has its own history",
       "The Folger Shakespeare Library distinguishes the early printed versions: a first quarto in 1597 and a second in 1599, with later editions and editorial decisions shaping the text readers encounter. These surviving books are concrete evidence for the play’s transmission. Their differences remind us that even a famous literary work has a material history. They do not provide missing birth certificates for Romeo and Juliet. The history of a text and the historical truth of its plot require different questions. [Folger Shakespeare Library: textual notes and early editions](https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/textual-notes/)",
       "## Were there real lovers behind it?",
-      "The Metropolitan Opera’s educational guide places the Montecchi in Verona and the Cappelletti in Cremona. It identifies no historical connection between the two families. Finding both names in Italian history therefore gives us no evidence for a feud between them or for the lovers in the play. The illustration imagines Shakespeare’s characters. [Metropolitan Opera: Romeo and Juliet, fact and fiction](https://www.metopera.org/discover/education/educator-guides/romeo-et-juliette/fun-facts/)",
+      "The Folger Shakespeare Library can point to a surviving copy of Arthur Brooke’s poem and to earlier Italian versions of the story. Those texts document how a plot travelled between writers. Recognizable family names in a story cannot establish that the two lovers lived or died as the play describes. [Folgerpedia, literary sources and the Folger copy of Brooke’s poem](https://folgerpedia.folger.edu/Romeo_and_Juliet)",
       "Related reading: [The layered history of Valentine’s Day](/articles/valentines-day-february-14-history-facts-myths/)."
     ],
     "references": [
@@ -285,8 +285,8 @@ export const historySportNov06Articles: Article[] = [
         "url": "https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/textual-notes/"
       },
       {
-        "name": "Metropolitan Opera: Romeo and Juliet, fact and fiction",
-        "url": "https://www.metopera.org/discover/education/educator-guides/romeo-et-juliette/fun-facts/"
+        "url": "https://folgerpedia.folger.edu/Romeo_and_Juliet",
+        "name": "Folgerpedia, literary sources and the Folger copy of Brooke’s poem"
       }
     ],
     "relatedSlugs": [
