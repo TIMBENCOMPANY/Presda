@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-07",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
     "alt": "Illustration conceptuelle d’un adulte face à des tâches concurrentes sur un bureau encombré",
@@ -95,7 +95,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’hyperfocalisation désigne une absorption prolongée, parfois accompagnée d’une difficulté à décrocher ou à percevoir d’autres demandes. Une étude par questionnaires publiée en 2019 l’associait à davantage de symptômes de TDAH. Les définitions restent variables et ce phénomène existe aussi sans TDAH. Ce n’est ni un critère diagnostique autonome ni un superpouvoir universel ; une période productive peut faire négliger sommeil ou obligations. [Hupfeld et al. · Hyperfocalisation chez l’adulte](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Ashinoff & Abu-Akel · Synthèse sur l’hyperfocalisation](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+      "text": "Une activité peut absorber toute l’attention au point de faire oublier un repas ou un rendez-vous. Dans une étude par questionnaire publiée en 2019, les adultes présentant davantage de symptômes de TDAH ont déclaré vivre plus souvent ces épisodes d’hyperfocalisation. Les auteurs ont ensuite précisé que, pour les loisirs, la réponse « une fois par semaine » manquait. Une personne ayant ce rythme ne pouvait donc pas le décrire exactement. Ces données reposent sur les déclarations des participants. L’hyperfocalisation seule ne permet pas de diagnostiquer un TDAH. [Hupfeld et al. · Hyperfocalisation chez l’adulte](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Hupfeld et ses collègues, rectificatif sur le questionnaire](https://pubmed.ncbi.nlm.nih.gov/30848446/) [Ashinoff & Abu-Akel · Synthèse sur l’hyperfocalisation](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
     },
     {
       "type": "heading",
@@ -162,6 +162,10 @@
     {
       "label": "NICE NG87 · Recommandations sur le TDAH",
       "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+    },
+    {
+      "label": "Hupfeld et ses collègues, rectificatif sur le questionnaire",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30848446/"
     }
   ],
   "faq": [

@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/immortal-jellyfish-ai-editorial-illustration.png",
     "alt": "Ilustración editorial generada por IA de una medusa imaginada a la derecha en aguas azules iluminadas por el sol, no una fotografía científica ni una representación exacta de Turritopsis dohrnii"
@@ -162,7 +162,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La lección no es que la reversión desapareciera. Es que identificar animales, definir etapas y comparar condiciones constituye parte esencial de la explicación. Dos muestras etiquetadas con nombres parecidos pueden no representar la misma especie o estado. Un artículo responsable debe explicar tanto el hallazgo como los límites que especialistas han señalado."
+      "text": "Una segunda corrección en 2023 se refería al proceso editorial. La revista aclaró que un integrante del consejo editorial figuraba como inventor en patentes de tecnologías que incluían la regeneración de tejidos. Esta declaración es independiente del debate sobre las especies comparadas. Para evaluar los resultados hay que conocer la especie, la madurez del animal y la duración de las observaciones. [PNAS, declaración editorial (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/)"
     },
     {
       "type": "heading",
@@ -332,6 +332,10 @@
     {
       "label": "Velasco-Muñoz y colegas: revisión sobre envejecimiento, 2025",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39719736/"
+    },
+    {
+      "label": "PNAS, declaración editorial (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/"
     }
   ]
 }

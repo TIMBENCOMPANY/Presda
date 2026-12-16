@@ -10,7 +10,7 @@ export const conspiracyArticle: Article = {
   category: "Science",
   schemaType: "Article",
   date: "2026-10-12",
-  lastUpdated: "2026-12-16",
+  lastUpdated: "2026-12-17",
   author: "PRESDA Editorial",
   status: "published",
   readingTime: "11 min read",
@@ -26,7 +26,7 @@ export const conspiracyArticle: Article = {
     "A sudden crisis, an opaque institution or a frightening loss can leave people with little control and incomplete information. A conspiracy account offers agents and intention where the official record may appear confusing. Reviews identify epistemic motives, such as wanting understanding, existential motives, such as wanting security and control, and social motives, such as protecting a valued identity. These are possible correlates, not a diagnosis and not proof that every believer shares one motive. [Douglas, Sutton and Cichocka, 2017](https://pubmed.ncbi.nlm.nih.gov/29276345/)",
     "The direction of cause is difficult to establish. Distrust may make a theory attractive, while a persuasive theory may deepen distrust. Political exclusion, historical abuse and poor institutional transparency can give suspicion a rational starting point. That context deserves attention, but it cannot by itself verify a claim about a particular plot. Evidence has to connect the named people, actions, dates and outcome.",
     "## The brain connects dots, sometimes too readily",
-    "Humans learn by detecting patterns. The same useful ability can produce false positives when information is noisy. In laboratory experiments, participants induced to feel less control perceived more illusory patterns in random material. This supports a bounded claim: loss of control can affect pattern perception under some experimental conditions. It does not show that people facing uncertainty inevitably become conspiracists. [Whitson and Galinsky, 2008](https://pubmed.ncbi.nlm.nih.gov/18832647/)",
+    "Seeing a pattern in random dots and believing that people secretly coordinated an event are different judgments. In 2008, Whitson and Galinsky reported that a diminished sense of control could encourage people to see connections in unrelated material. In 2018, van Elk and Lodder found no evidence of the predicted effect in seven experiments, one of which tested conspiracy beliefs. A person’s sense of control alone tells us little about which explanation they will accept. [Whitson & Galinsky (2008), Lacking control increases illusory pattern perception](https://pubmed.ncbi.nlm.nih.gov/18832647/) [Science, correction notice for the 2008 paper](https://pubmed.ncbi.nlm.nih.gov/43165693/) [Van Elk and Lodder, seven experiments (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)",
     "Other experiments have linked illusory pattern perception with conspiracy and supernatural beliefs. The work helps test a proposed mechanism, but laboratory images and short tasks are not equivalent to real-world political judgment. Researchers also study intentionality bias: a tendency, in some settings, to infer deliberate agency behind events. Such tendencies may help explain why a large outcome can seem to require a single large plan, but this remains one strand in a complex research field. [van Prooijen, Douglas and De Inocencio, 2018](https://pubmed.ncbi.nlm.nih.gov/29695889/)",
     "Confirmation bias describes the pull to notice, remember or interpret information in ways that support an existing expectation. It affects ordinary reasoning, not only people who believe conspiracies. Search feeds can make the effect visible: a person sees confirming clips repeatedly, while contradictory evidence seems scarce or compromised. A useful response is to write down in advance what evidence would count against the claim, then apply that rule consistently.",
     "## Identity, belonging and the appeal of special knowledge",
@@ -52,18 +52,62 @@ export const conspiracyArticle: Article = {
     "Healthy skepticism keeps two possibilities open: powerful people can conceal wrongdoing, and an allegation can be mistaken. The difference is made by records, independent checks, precise claims and willingness to revise. When uncertainty feels unbearable, a hidden plot offers closure. Science asks for something harder and more useful: a conclusion that remains answerable to evidence.",
   ],
   references: [
-    { name: "Douglas, Sutton & Cichocka (2017), The Psychology of Conspiracy Theories", url: "https://pubmed.ncbi.nlm.nih.gov/29276345/" },
-    { name: "Whitson & Galinsky (2008), Lacking control increases illusory pattern perception", url: "https://pubmed.ncbi.nlm.nih.gov/18832647/" },
-    { name: "van Prooijen, Douglas & De Inocencio (2018), Connecting the dots", url: "https://pubmed.ncbi.nlm.nih.gov/29695889/" },
-    { name: "Imhoff & Lamberty (2017), Too special to be duped", url: "https://doi.org/10.1002/ejsp.2265" },
-    { name: "Cinelli et al. (2021), The echo chamber effect on social media", url: "https://doi.org/10.1073/pnas.2023301118" },
-    { name: "Vosoughi, Roy & Aral (2018), The spread of true and false news online", url: "https://pubmed.ncbi.nlm.nih.gov/29590045/" },
-    { name: "NASA, History of lunar exploration", url: "https://science.nasa.gov/solar-system/moon/history-of-lunar-exploration/" },
-    { name: "NIST, World Trade Center investigation", url: "https://www.nist.gov/world-trade-center-investigation/about-investigation" },
-    { name: "WHO SAGO, Independent assessment of SARS-CoV-2 origins (2025)", url: "https://www.who.int/publications/m/item/independent-assessment-of-the-origins-of-sars-cov-2-from-the-scientific-advisory-group-for-the-origins-of-novel-pathogens/" },
-    { name: "U.S. Department of Justice Office of Inspector General, FBI and COINTELPRO", url: "https://oig.justice.gov/sites/default/files/legacy/special/0509/final.pdf" },
-    { name: "Ludwig Maximilian University of Munich, The Illuminati (1776)", url: "https://www.lmu.de/en/about-lmu/lmu-at-a-glance/history/1776/" },
-    { name: "American Psychological Association, Consensus resources on misinformation", url: "https://www.apa.org/pubs/reports/misinformation-consensus-statement.pdf" }
+    {
+      "name": "Douglas, Sutton & Cichocka (2017), The Psychology of Conspiracy Theories",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29276345/"
+    },
+    {
+      "name": "Whitson & Galinsky (2008), Lacking control increases illusory pattern perception",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18832647/"
+    },
+    {
+      "name": "van Prooijen, Douglas & De Inocencio (2018), Connecting the dots",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29695889/"
+    },
+    {
+      "name": "Imhoff & Lamberty (2017), Too special to be duped",
+      "url": "https://doi.org/10.1002/ejsp.2265"
+    },
+    {
+      "name": "Cinelli et al. (2021), The echo chamber effect on social media",
+      "url": "https://doi.org/10.1073/pnas.2023301118"
+    },
+    {
+      "name": "Vosoughi, Roy & Aral (2018), The spread of true and false news online",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29590045/"
+    },
+    {
+      "name": "NASA, History of lunar exploration",
+      "url": "https://science.nasa.gov/solar-system/moon/history-of-lunar-exploration/"
+    },
+    {
+      "name": "NIST, World Trade Center investigation",
+      "url": "https://www.nist.gov/world-trade-center-investigation/about-investigation"
+    },
+    {
+      "name": "WHO SAGO, Independent assessment of SARS-CoV-2 origins (2025)",
+      "url": "https://www.who.int/publications/m/item/independent-assessment-of-the-origins-of-sars-cov-2-from-the-scientific-advisory-group-for-the-origins-of-novel-pathogens/"
+    },
+    {
+      "name": "U.S. Department of Justice Office of Inspector General, FBI and COINTELPRO",
+      "url": "https://oig.justice.gov/sites/default/files/legacy/special/0509/final.pdf"
+    },
+    {
+      "name": "Ludwig Maximilian University of Munich, The Illuminati (1776)",
+      "url": "https://www.lmu.de/en/about-lmu/lmu-at-a-glance/history/1776/"
+    },
+    {
+      "name": "American Psychological Association, Consensus resources on misinformation",
+      "url": "https://www.apa.org/pubs/reports/misinformation-consensus-statement.pdf"
+    },
+    {
+      "name": "Van Elk and Lodder, seven experiments (2018)",
+      "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+    },
+    {
+      "name": "Science, correction notice for the 2008 paper",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
+    }
   ],
   faq: [
     { question: "Are all conspiracy theories false?", answer: "No. Secret coordination and documented conspiracies have occurred. The term describes a kind of claim, not its truth value. Evaluate each allegation using authenticated evidence, corroboration, scope and alternative explanations." },

@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/evil-eye-beliefs-culture-modern-psychology.jpg",
     "alt": "Illustration assistée par IA d’une perle bleue en forme d’œil dans un décor historique imaginé",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La recherche teste des questions plus limitées sur incertitude et motifs perçus. Les expériences de Whitson et Galinsky en 2008 examinent si un moindre sentiment de contrôle augmente la perception de liens dans des éléments sans rapport. Elles suggèrent des mécanismes possibles de recherche d’ordre, sans prouver une origine unique des traditions, une réponse identique de chacun ou l’équivalence entre laboratoire et vie religieuse. [Whitson & Galinsky · Contrôle et perception de motifs illusoires](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+      "text": "Le sentiment d’impuissance conduit-il à relier des événements indépendants ? Whitson et Galinsky ont observé cet effet en 2008. En 2018, van Elk et Lodder ne l’ont pas retrouvé dans sept expériences portant notamment sur la pensée magique. Aucune de ces séries n’explique comment une famille en vient à croire au mauvais œil ni le sens qu’elle donne à un geste de protection. [Whitson & Galinsky · Contrôle et perception de motifs illusoires](https://pubmed.ncbi.nlm.nih.gov/18832647/) [Science, rectificatif relatif à l’article de 2008](https://pubmed.ncbi.nlm.nih.gov/43165693/) [Van Elk et Lodder, sept expériences (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)"
     },
     {
       "type": "heading",
@@ -170,6 +170,14 @@
     {
       "label": "Effet nocebo · Synthèse des expériences",
       "url": "https://pubmed.ncbi.nlm.nih.gov/34405336/"
+    },
+    {
+      "label": "Van Elk et Lodder, sept expériences (2018)",
+      "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+    },
+    {
+      "label": "Science, rectificatif relatif à l’article de 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
     }
   ],
   "faq": [

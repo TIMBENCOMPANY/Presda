@@ -10,7 +10,7 @@ export const immortalJellyfishArticle: Article = {
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-11",
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-12-17",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "11 min read",
@@ -58,7 +58,7 @@ export const immortalJellyfishArticle: Article = {
     "DNA repair is essential cellular maintenance, while telomeres are chromosome-end structures whose biology contributes to genome stability. Neither phrase translates into a simple longevity guarantee. A gene’s presence, extra copies or altered expression can suggest a role without demonstrating its effect on an entire organism. Comparing genomes helps generate hypotheses; manipulating candidates and observing consequences is needed to test the causal explanation.",
     "## A published scientific debate matters",
     "In a [2023 PNAS letter](https://pmc.ncbi.nlm.nih.gov/articles/PMC10089194/), marine biologist Maria Pia Miglietta challenged aspects of the comparison, species identification and experimental interpretation. [Pascual-Torner and Víctor Quesada replied](https://pmc.ncbi.nlm.nih.gov/articles/PMC10089189/), defending their conclusions and methods. A subsequent [correction](https://pmc.ncbi.nlm.nih.gov/articles/PMC10083558/) added species-identification sequence information. It was an addition of documentation, not an announcement that the entire study had been retracted.",
-    "For readers, the lesson is methodological rather than personal. A relative described as non-rejuvenating in one experiment should not automatically become a permanent, universal contrast. Different species, maturity stages and observation windows can change what is measured. The existence of a debate does not erase observed reversal in T. dohrnii. It does mean that specific genomic explanations deserve scrutiny and should remain hypotheses until stronger functional evidence supports them.",
+    "A second correction in 2023 concerned the journal’s handling of the paper. The editors disclosed that an editorial board member was named as an inventor on patents covering technologies including tissue regeneration. That disclosure is separate from the question of which species the researchers compared. To assess a claim about rejuvenation, check the species, the animal’s maturity and how long the researchers watched it. [PNAS, editorial disclosure (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/)",
     "## Other jellyfish make the comparison more interesting",
     "There is no single ordinary jellyfish life cycle shared without variation by every species. Hydrozoans and the larger true jellyfish have different developmental details, and some cnidarians can regress or regenerate in ways unlike T. dohrnii. The scientifically useful comparison is specific: what species, what life stage, what treatment and what outcome? Simply dividing every jellyfish into immortal and mortal boxes loses that information.",
     "A [2024 Nature Communications study](https://www.nature.com/articles/s41467-024-49848-z) generated genomic resources for T. rubra and Aurelia coerulea and examined T. rubra’s reverse development with single-cell analyses. It associated the cyst stage with diapause-related activity, suggesting a survival strategy linked to a resting state. This was not proof that T. rubra lives forever. It reinforces the need to distinguish reversal, prolonged dormancy and demonstrated repeated rejuvenation.",
@@ -171,6 +171,10 @@ export const immortalJellyfishArticle: Article = {
     {
       "name": "Velasco-Muñoz and colleagues: aging review, 2025",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39719736/"
+    },
+    {
+      "name": "PNAS, editorial disclosure (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/"
     }
   ],
   "relatedSlugs": [

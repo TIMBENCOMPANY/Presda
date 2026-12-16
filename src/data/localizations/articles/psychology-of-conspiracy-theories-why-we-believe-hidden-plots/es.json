@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-12",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/conspiracy-psychology-ai.png",
     "alt": "Ilustración editorial generada por IA de un investigador ficticio ante un collage de motivos conspirativos, sin valor documental"
@@ -62,7 +62,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Detectar patrones ayuda a aprender. Esa capacidad también genera falsos positivos ante datos ruidosos. En experimentos de laboratorio, participantes a quienes se hizo sentir menos control percibieron más patrones ilusorios en materiales aleatorios. La conclusión es acotada: perder control puede influir en la percepción bajo ciertas condiciones experimentales. No significa que toda incertidumbre produzca creencias conspirativas. [Whitson y Galinsky, 2008](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+      "text": "Ver un patrón en puntos distribuidos al azar y creer que varias personas organizaron un suceso en secreto son juicios distintos. En 2008, Whitson y Galinsky observaron que sentir menos control podía favorecer la percepción de conexiones ilusorias. En 2018, van Elk y Lodder no encontraron indicios del efecto previsto en siete experimentos, uno de ellos sobre creencias conspirativas. La sensación de control por sí sola dice poco sobre qué explicación aceptará una persona. [Whitson y Galinsky (2008), Lacking control increases illusory pattern perception](https://pubmed.ncbi.nlm.nih.gov/18832647/) [Science, fe de erratas del artículo de 2008](https://pubmed.ncbi.nlm.nih.gov/43165693/) [Van Elk y Lodder, siete experimentos (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)"
     },
     {
       "type": "paragraph",
@@ -210,6 +210,14 @@
     {
       "label": "APA, Recursos sobre desinformación",
       "url": "https://www.apa.org/pubs/reports/misinformation-consensus-statement.pdf"
+    },
+    {
+      "label": "Van Elk y Lodder, siete experimentos (2018)",
+      "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+    },
+    {
+      "label": "Science, fe de erratas del artículo de 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
     }
   ],
   "faq": [

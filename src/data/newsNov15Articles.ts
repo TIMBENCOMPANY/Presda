@@ -3585,7 +3585,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-12-07",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -3611,7 +3611,7 @@ export const newsNov15Articles: Article[] = [
       "Executive functions help maintain goals, hold information in working memory, inhibit a response and switch between tasks. ADHD can make these processes less reliable, especially when a task is repetitive, delayed in reward or poorly structured. Someone may understand exactly what needs doing yet struggle to initiate it, organize the steps or estimate time. These are functional difficulties, not evidence of laziness. [NIMH: ADHD, what you need to know](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [Faraone and colleagues, 2021: International ADHD consensus](https://pubmed.ncbi.nlm.nih.gov/33549739/)",
       "Laboratory tests can reveal average differences in attention, inhibition and reward processing, but findings overlap substantially with those of people without ADHD. Not everyone shows the same cognitive profile. No single executive-function task, brain scan or blood test establishes the diagnosis, and a normal test result does not automatically rule it out. [Faraone and colleagues, 2021: International ADHD consensus](https://pubmed.ncbi.nlm.nih.gov/33549739/) [World Federation of ADHD: 2026 consensus update](https://pubmed.ncbi.nlm.nih.gov/43044899/)",
       "### Hyperfocus does not contradict attention difficulties",
-      "Hyperfocus describes prolonged absorption in an engaging activity, sometimes with difficulty disengaging or noticing other demands. Adults with higher ADHD symptoms reported more hyperfocus in a 2019 questionnaire study. However, definitions and measurement remain inconsistent, and hyperfocus also occurs outside ADHD. It is not a standalone diagnostic criterion or a universal superpower. A productive period can still carry costs if meals, sleep or obligations are missed. [Hupfeld and colleagues, 2019: Hyperfocus in adult ADHD](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Ashinoff and Abu-Akel: Hyperfocus review](https://pubmed.ncbi.nlm.nih.gov/31541305/)",
+      "Hyperfocus can mean getting so absorbed in a task that a meal or an appointment passes unnoticed. In a 2019 questionnaire study, adults with more ADHD symptoms reported more frequent hyperfocus. The authors later pointed out that the hobby questions lacked an option for once a week. Someone with exactly that routine could not report it precisely. The study describes what participants reported. Hyperfocus alone cannot diagnose ADHD. [Hupfeld and colleagues, 2019: Hyperfocus in adult ADHD](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Hupfeld and colleagues, correction to the questionnaire](https://pubmed.ncbi.nlm.nih.gov/30848446/) [Ashinoff and Abu-Akel: Hyperfocus review](https://pubmed.ncbi.nlm.nih.gov/31541305/)",
       "## Brain mechanisms, genes and environment",
       "Research implicates distributed networks supporting attention, cognitive control and motivation, rather than a single damaged attention center. Dopamine and noradrenaline help regulate signaling in these circuits. Effective medicines can influence these systems, but treatment response does not prove a simple chemical deficiency. Our [dopamine explainer](/articles/dopamine-brain-motivation-reward-addiction/) explains why one neurotransmitter cannot account for a whole person’s behavior. [Faraone and colleagues, 2021: International ADHD consensus](https://pubmed.ncbi.nlm.nih.gov/33549739/) [World Federation of ADHD: 2026 consensus update](https://pubmed.ncbi.nlm.nih.gov/43044899/)",
       "ADHD runs in families, and many genetic variants contribute small effects to susceptibility. Environmental and developmental factors also matter. Associations involving prenatal exposures or adversity need careful interpretation because shared family influences and confounding can complicate causation. Parenting style alone does not explain ADHD, and there is no single gene that determines an individual outcome. [Faraone and colleagues, 2021: International ADHD consensus](https://pubmed.ncbi.nlm.nih.gov/33549739/) [World Federation of ADHD: 2026 consensus update](https://pubmed.ncbi.nlm.nih.gov/43044899/)",
@@ -3650,6 +3650,10 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "NICE NG87: ADHD recommendations",
         "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+      },
+      {
+        "name": "Hupfeld and colleagues, correction to the questionnaire",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30848446/"
       }
     ],
     "relatedSlugs": [
@@ -5275,7 +5279,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-12-05",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -5302,7 +5306,7 @@ export const newsNov15Articles: Article[] = [
       "An eye-shaped charm is usually a protective response to the feared evil eye, not the harmful gaze itself. In contemporary life, the same motif may express faith, family tradition, identity, decoration or fashion. Its meaning cannot be read reliably from appearance alone. Asking how a particular person understands an object is more informative than assuming that wearing it reveals a single belief system.",
       "## How psychology studies meaning and misfortune",
       "Confirmation bias describes a tendency to seek or interpret information in ways that support an existing belief. Someone who expects harm after praise may remember the praise that preceded a setback and overlook many compliments followed by nothing unusual. This is a possible reasoning pattern, not a diagnosis of a community or an explanation proven for every believer. The same bias can affect scientific, political and financial judgments. [APA Dictionary of Psychology: confirmation bias](https://dictionary.apa.org/confirmation-bias)",
-      "Research can test narrower questions about uncertainty and perceived patterns. Whitson and Galinsky’s 2008 experiments examined whether reduced feelings of control increased the perception of meaningful connections in unrelated material. Such findings suggest possible psychological routes to finding order in uncertain situations. They do not prove that all traditions share one origin, that every participant responds identically or that a laboratory task reproduces a person’s entire religious life. [Whitson and Galinsky: control and illusory pattern perception, 2008](https://pubmed.ncbi.nlm.nih.gov/18832647/)",
+      "Does feeling powerless make unrelated events look connected? Whitson and Galinsky reported that effect in 2008. In 2018, van Elk and Lodder found no evidence for it across seven experiments that included tests of magical thinking. Neither series tells us how a particular family came to believe in the evil eye or what a protective gesture means to them. [Whitson and Galinsky: control and illusory pattern perception, 2008](https://pubmed.ncbi.nlm.nih.gov/18832647/) [Science, correction notice for the 2008 paper](https://pubmed.ncbi.nlm.nih.gov/43165693/) [Van Elk and Lodder, seven experiments (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)",
       "## Nocebo effects are real, but they are not a curse",
       "Negative expectations can influence symptoms such as pain in controlled experimental and clinical contexts. Nocebo research studies these effects through expectations, learning and context. Symptoms affected by such processes are not necessarily invented or consciously produced. However, these studies do not demonstrate that another person’s envy emits a harmful force. Applying them to a particular story about the evil eye is an interpretation that requires evidence of its own. [Grosso and colleagues: nocebo risk factors, review of reviews, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/) [The Nocebo Effect: review of contemporary experimental research, 2021](https://pubmed.ncbi.nlm.nih.gov/34405336/)",
       "The reverse mistake is to attribute every unexplained symptom to expectation. Illness, environmental exposure, chance and many other factors can produce symptoms or misfortune. An event following a compliment does not establish that the compliment caused it. Scientific investigation compares alternative explanations, uses appropriate controls and asks whether a result can be reproduced. Personal testimony can identify an experience without settling its cause. [Grosso and colleagues: nocebo risk factors, review of reviews, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11252084/)",
@@ -5345,6 +5349,14 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "The Nocebo Effect: review of contemporary experimental research, 2021",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34405336/"
+      },
+      {
+        "name": "Van Elk and Lodder, seven experiments (2018)",
+        "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+      },
+      {
+        "name": "Science, correction notice for the 2008 paper",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
       }
     ],
     "relatedSlugs": [

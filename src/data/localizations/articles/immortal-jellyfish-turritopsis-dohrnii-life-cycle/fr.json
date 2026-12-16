@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/immortal-jellyfish-ai-editorial-illustration.png",
     "alt": "Illustration éditoriale générée par IA d’une méduse imaginaire à droite dans une eau bleue éclairée par le soleil, ni photographie scientifique ni représentation exacte de Turritopsis dohrnii"
@@ -162,7 +162,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La leçon concerne les méthodes plutôt que les personnes. Un parent décrit comme incapable de rajeunir dans une expérience ne devient pas automatiquement un contraste universel et permanent. Espèce, maturité et durée d’observation modifient ce qui est mesuré. Ce débat n’efface pas l’inversion observée chez T. dohrnii. Il signifie que les explications génomiques précises doivent être examinées et rester des hypothèses jusqu’à l’obtention de preuves fonctionnelles plus robustes."
+      "text": "Un second rectificatif en 2023 concernait le traitement de l’article par la revue. La rédaction a signalé qu’un membre du comité de rédaction figurait parmi les inventeurs de technologies brevetées portant notamment sur la régénération des tissus. Cette déclaration est distincte du débat sur les espèces comparées. Pour juger les résultats, il faut identifier l’espèce, le stade de maturité de l’animal et la durée du suivi. [PNAS, déclaration de la rédaction (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/)"
     },
     {
       "type": "heading",
@@ -332,6 +332,10 @@
     {
       "label": "Velasco-Muñoz et collègues : revue sur le vieillissement, 2025",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39719736/"
+    },
+    {
+      "label": "PNAS, déclaration de la rédaction (2023)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/"
     }
   ]
 }

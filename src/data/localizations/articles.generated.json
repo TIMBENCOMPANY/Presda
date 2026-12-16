@@ -10518,7 +10518,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
       "alt": "رسم تصوري لشخص بالغ أمام مهام متنافسة على مكتب مزدحم",
@@ -10587,7 +10587,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يصف التركيز المفرط استغراقا طويلا في نشاط جذاب مع صعوبة الانفصال عنه أو ملاحظة مطالب أخرى أحيانا. وربطت دراسة استبيانية منشورة عام 2019 ازدياد أعراض الاضطراب بكثرة هذه التجارب. لكن تعريف الظاهرة وقياسها غير موحدين، وتحدث أيضا خارج ADHD. وهي ليست معيار تشخيص مستقلا أو قدرة خارقة عامة، وقد تأتي الإنتاجية على حساب النوم أو الطعام أو الالتزامات. [Hupfeld et al. · التركيز المفرط لدى البالغين](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Ashinoff & Abu-Akel · مراجعة عن التركيز المفرط](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+        "text": "قد يستغرق المرء في نشاط إلى حدّ أن يفوته موعد أو وجبة طعام. وفي دراسة اعتمدت على استبيان عام 2019، أفاد البالغون الذين ظهرت لديهم أعراض أكثر لاضطراب فرط الحركة وتشتت الانتباه بتكرار نوبات التركيز المفرط بوتيرة أعلى. وأوضح الباحثون لاحقًا أن خيار «مرة في الأسبوع» غاب عن أسئلة الهوايات، فلم يتمكن من ينطبق عليه هذا الوصف من تحديد الوتيرة بدقة. وتعكس النتائج إفادات المشاركين، ولا يكفي التركيز المفرط وحده لتشخيص الاضطراب. [Hupfeld et al. · التركيز المفرط لدى البالغين](https://pubmed.ncbi.nlm.nih.gov/30267329/) [هوبفيلد وزملاؤها، تصحيح بشأن الاستبيان](https://pubmed.ncbi.nlm.nih.gov/30848446/) [Ashinoff & Abu-Akel · مراجعة عن التركيز المفرط](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
       },
       {
         "type": "heading",
@@ -10654,6 +10654,10 @@
       {
         "label": "NICE NG87 · توصيات بشأن اضطراب فرط الحركة وتشتت الانتباه",
         "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+      },
+      {
+        "label": "هوبفيلد وزملاؤها، تصحيح بشأن الاستبيان",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30848446/"
       }
     ],
     "faq": [
@@ -10708,7 +10712,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
       "alt": "Ilustración conceptual de un adulto ante tareas simultáneas en un escritorio desordenado",
@@ -10777,7 +10781,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El hiperfoco describe absorción prolongada en una actividad atractiva, a veces con dificultad para desconectar. Un estudio con cuestionarios de 2019 lo asoció con más síntomas de TDAH. Sin embargo, definiciones y medidas varían, y también aparece fuera del trastorno. No es un criterio diagnóstico independiente ni un superpoder universal; la productividad puede tener costes para sueño u obligaciones. [Hupfeld et al. · Hiperconcentración en adultos](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Ashinoff & Abu-Akel · Revisión sobre la hiperconcentración](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+        "text": "El hiperfoco puede absorber tanto la atención que se pase por alto una comida o una cita. En un estudio de 2019, los adultos con más síntomas de TDAH declararon experimentar hiperfoco con mayor frecuencia. Los autores aclararon después que en las preguntas sobre aficiones faltaba la opción «una vez por semana». Quien seguía ese ritmo no podía indicarlo con precisión. El estudio recoge lo que declararon los participantes. El hiperfoco por sí solo no permite diagnosticar el TDAH. [Hupfeld et al. · Hiperconcentración en adultos](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Hupfeld y colaboradores, corrección del cuestionario](https://pubmed.ncbi.nlm.nih.gov/30848446/) [Ashinoff & Abu-Akel · Revisión sobre la hiperconcentración](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
       },
       {
         "type": "heading",
@@ -10844,6 +10848,10 @@
       {
         "label": "NICE NG87 · Recomendaciones sobre el TDAH",
         "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+      },
+      {
+        "label": "Hupfeld y colaboradores, corrección del cuestionario",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30848446/"
       }
     ],
     "faq": [
@@ -10898,7 +10906,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
       "alt": "Illustration conceptuelle d’un adulte face à des tâches concurrentes sur un bureau encombré",
@@ -10967,7 +10975,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’hyperfocalisation désigne une absorption prolongée, parfois accompagnée d’une difficulté à décrocher ou à percevoir d’autres demandes. Une étude par questionnaires publiée en 2019 l’associait à davantage de symptômes de TDAH. Les définitions restent variables et ce phénomène existe aussi sans TDAH. Ce n’est ni un critère diagnostique autonome ni un superpouvoir universel ; une période productive peut faire négliger sommeil ou obligations. [Hupfeld et al. · Hyperfocalisation chez l’adulte](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Ashinoff & Abu-Akel · Synthèse sur l’hyperfocalisation](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+        "text": "Une activité peut absorber toute l’attention au point de faire oublier un repas ou un rendez-vous. Dans une étude par questionnaire publiée en 2019, les adultes présentant davantage de symptômes de TDAH ont déclaré vivre plus souvent ces épisodes d’hyperfocalisation. Les auteurs ont ensuite précisé que, pour les loisirs, la réponse « une fois par semaine » manquait. Une personne ayant ce rythme ne pouvait donc pas le décrire exactement. Ces données reposent sur les déclarations des participants. L’hyperfocalisation seule ne permet pas de diagnostiquer un TDAH. [Hupfeld et al. · Hyperfocalisation chez l’adulte](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Hupfeld et ses collègues, rectificatif sur le questionnaire](https://pubmed.ncbi.nlm.nih.gov/30848446/) [Ashinoff & Abu-Akel · Synthèse sur l’hyperfocalisation](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
       },
       {
         "type": "heading",
@@ -11034,6 +11042,10 @@
       {
         "label": "NICE NG87 · Recommandations sur le TDAH",
         "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+      },
+      {
+        "label": "Hupfeld et ses collègues, rectificatif sur le questionnaire",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30848446/"
       }
     ],
     "faq": [
@@ -184784,7 +184796,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-05",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/evil-eye-beliefs-culture-modern-psychology.jpg",
       "alt": "رسم بمساعدة الذكاء الاصطناعي لخرزة عين زرقاء في مشهد تاريخي متخيّل",
@@ -184869,7 +184881,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تختبر الأبحاث أسئلة أضيق عن عدم اليقين والأنماط المدركة. فقد درست تجارب ويتسون وغالينسكي سنة 2008 ما إذا كان تراجع الشعور بالتحكم يزيد إدراك روابط ذات معنى بين عناصر غير مترابطة. وتقترح النتائج مسارات نفسية للبحث عن النظام، لكنها لا تثبت أصلا واحدا لكل التقاليد أو استجابة متطابقة للجميع أو أن المختبر يعيد إنتاج الحياة الدينية كاملة. [Whitson & Galinsky · التحكم وإدراك الأنماط الوهمية](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+        "text": "هل يدفع الشعور بالعجز إلى الربط بين أحداث لا علاقة بينها؟ رصد ويتسون وغالينسكي هذا الأثر عام 2008. وفي عام 2018 لم يجد فان إلك ولودر دليلًا عليه في سبع تجارب شملت اختبارات للتفكير السحري. ولا تفسّر أيّ من المجموعتين كيف نشأ الاعتقاد بالعين لدى أسرة بعينها أو معنى إشارة تتخذها اتقاءً لها. [Whitson & Galinsky · التحكم وإدراك الأنماط الوهمية](https://pubmed.ncbi.nlm.nih.gov/18832647/) [مجلة ساينس، تصحيح يخصّ بحث 2008](https://pubmed.ncbi.nlm.nih.gov/43165693/) [فان إلك ولودر، سبع تجارب (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)"
       },
       {
         "type": "heading",
@@ -184928,6 +184940,14 @@
       {
         "label": "تأثير النوسيبو · مراجعة التجارب",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34405336/"
+      },
+      {
+        "label": "فان إلك ولودر، سبع تجارب (2018)",
+        "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+      },
+      {
+        "label": "مجلة ساينس، تصحيح يخصّ بحث 2008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
       }
     ],
     "faq": [
@@ -184978,7 +184998,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-05",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/evil-eye-beliefs-culture-modern-psychology.jpg",
       "alt": "Ilustración asistida por IA de una cuenta azul con forma de ojo en un entorno histórico imaginado",
@@ -185063,7 +185083,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La investigación prueba preguntas más acotadas sobre incertidumbre y patrones. Los experimentos de Whitson y Galinsky de 2008 estudiaron si sentirse con menos control aumentaba la percepción de conexiones en material no relacionado. Sugieren vías posibles para buscar orden, sin probar un origen común de todas las tradiciones, respuestas idénticas ni que una tarea reproduzca toda la vida religiosa. [Whitson & Galinsky · Control y percepción de patrones ilusorios](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+        "text": "¿Sentirse impotente lleva a relacionar hechos independientes? Whitson y Galinsky observaron ese efecto en 2008. En 2018, van Elk y Lodder no encontraron pruebas de ese efecto en siete experimentos que incluían pruebas de pensamiento mágico. Ninguna de las dos series explica cómo una familia llegó a creer en el mal de ojo ni qué significado da a un gesto de protección. [Whitson & Galinsky · Control y percepción de patrones ilusorios](https://pubmed.ncbi.nlm.nih.gov/18832647/) [Science, fe de erratas del artículo de 2008](https://pubmed.ncbi.nlm.nih.gov/43165693/) [Van Elk y Lodder, siete experimentos (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)"
       },
       {
         "type": "heading",
@@ -185122,6 +185142,14 @@
       {
         "label": "Efecto nocebo · Revisión experimental",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34405336/"
+      },
+      {
+        "label": "Van Elk y Lodder, siete experimentos (2018)",
+        "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+      },
+      {
+        "label": "Science, fe de erratas del artículo de 2008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
       }
     ],
     "faq": [
@@ -185172,7 +185200,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-05",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/evil-eye-beliefs-culture-modern-psychology.jpg",
       "alt": "Illustration assistée par IA d’une perle bleue en forme d’œil dans un décor historique imaginé",
@@ -185257,7 +185285,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La recherche teste des questions plus limitées sur incertitude et motifs perçus. Les expériences de Whitson et Galinsky en 2008 examinent si un moindre sentiment de contrôle augmente la perception de liens dans des éléments sans rapport. Elles suggèrent des mécanismes possibles de recherche d’ordre, sans prouver une origine unique des traditions, une réponse identique de chacun ou l’équivalence entre laboratoire et vie religieuse. [Whitson & Galinsky · Contrôle et perception de motifs illusoires](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+        "text": "Le sentiment d’impuissance conduit-il à relier des événements indépendants ? Whitson et Galinsky ont observé cet effet en 2008. En 2018, van Elk et Lodder ne l’ont pas retrouvé dans sept expériences portant notamment sur la pensée magique. Aucune de ces séries n’explique comment une famille en vient à croire au mauvais œil ni le sens qu’elle donne à un geste de protection. [Whitson & Galinsky · Contrôle et perception de motifs illusoires](https://pubmed.ncbi.nlm.nih.gov/18832647/) [Science, rectificatif relatif à l’article de 2008](https://pubmed.ncbi.nlm.nih.gov/43165693/) [Van Elk et Lodder, sept expériences (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)"
       },
       {
         "type": "heading",
@@ -185316,6 +185344,14 @@
       {
         "label": "Effet nocebo · Synthèse des expériences",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34405336/"
+      },
+      {
+        "label": "Van Elk et Lodder, sept expériences (2018)",
+        "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+      },
+      {
+        "label": "Science, rectificatif relatif à l’article de 2008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
       }
     ],
     "faq": [
@@ -290907,7 +290943,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-10-11",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/immortal-jellyfish-ai-editorial-illustration.png",
       "alt": "رسم تحريري مولد بالذكاء الاصطناعي لقنديل بحر متخيل على اليمين في مياه زرقاء مضاءة بالشمس، وليس صورة علمية أو تمثيلا دقيقا لقنديل Turritopsis dohrnii"
@@ -291040,7 +291076,7 @@
       },
       {
         "type": "paragraph",
-        "text": "لا يعني النقاش أن ظاهرة عكس النمو اختفت. بل يؤكد أن تحديد الحيوانات وتعريف المراحل ومقارنة الظروف عناصر من التفسير نفسه. قد لا تمثل عينتان تحملان أسماء متقاربة النوع نفسه أو الحالة النمائية نفسها. وينبغي للمقال المسؤول عرض الاكتشاف والتحفظات التي طرحها المختصون، دون تحويل الخلاف إلى إنكار شامل أو يقين مبالغ فيه."
+        "text": "تناول تصحيح ثانٍ عام 2023 الإجراءات التحريرية للمجلة. وأفادت المجلة بأن اسم أحد أعضاء هيئة التحرير يرد بصفته مخترعًا في براءات تخصّ تقنيات منها تجديد الأنسجة. وهذا الإفصاح منفصل عن النقاش حول الأنواع التي قارنها الباحثون. ولتقييم النتائج ينبغي معرفة النوع ومرحلة نضج الحيوان ومدة مراقبته. [مجلة PNAS، إفصاح هيئة التحرير (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/)"
       },
       {
         "type": "heading",
@@ -291210,6 +291246,10 @@
       {
         "label": "فيلاسكو مونيوز وزملاؤه: مراجعة الشيخوخة، 2025",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39719736/"
+      },
+      {
+        "label": "مجلة PNAS، إفصاح هيئة التحرير (2023)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/"
       }
     ]
   },
@@ -291244,7 +291284,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-10-11",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/immortal-jellyfish-ai-editorial-illustration.png",
       "alt": "Ilustración editorial generada por IA de una medusa imaginada a la derecha en aguas azules iluminadas por el sol, no una fotografía científica ni una representación exacta de Turritopsis dohrnii"
@@ -291377,7 +291417,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La lección no es que la reversión desapareciera. Es que identificar animales, definir etapas y comparar condiciones constituye parte esencial de la explicación. Dos muestras etiquetadas con nombres parecidos pueden no representar la misma especie o estado. Un artículo responsable debe explicar tanto el hallazgo como los límites que especialistas han señalado."
+        "text": "Una segunda corrección en 2023 se refería al proceso editorial. La revista aclaró que un integrante del consejo editorial figuraba como inventor en patentes de tecnologías que incluían la regeneración de tejidos. Esta declaración es independiente del debate sobre las especies comparadas. Para evaluar los resultados hay que conocer la especie, la madurez del animal y la duración de las observaciones. [PNAS, declaración editorial (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/)"
       },
       {
         "type": "heading",
@@ -291547,6 +291587,10 @@
       {
         "label": "Velasco-Muñoz y colegas: revisión sobre envejecimiento, 2025",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39719736/"
+      },
+      {
+        "label": "PNAS, declaración editorial (2023)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/"
       }
     ]
   },
@@ -291581,7 +291625,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-10-11",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/immortal-jellyfish-ai-editorial-illustration.png",
       "alt": "Illustration éditoriale générée par IA d’une méduse imaginaire à droite dans une eau bleue éclairée par le soleil, ni photographie scientifique ni représentation exacte de Turritopsis dohrnii"
@@ -291714,7 +291758,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La leçon concerne les méthodes plutôt que les personnes. Un parent décrit comme incapable de rajeunir dans une expérience ne devient pas automatiquement un contraste universel et permanent. Espèce, maturité et durée d’observation modifient ce qui est mesuré. Ce débat n’efface pas l’inversion observée chez T. dohrnii. Il signifie que les explications génomiques précises doivent être examinées et rester des hypothèses jusqu’à l’obtention de preuves fonctionnelles plus robustes."
+        "text": "Un second rectificatif en 2023 concernait le traitement de l’article par la revue. La rédaction a signalé qu’un membre du comité de rédaction figurait parmi les inventeurs de technologies brevetées portant notamment sur la régénération des tissus. Cette déclaration est distincte du débat sur les espèces comparées. Pour juger les résultats, il faut identifier l’espèce, le stade de maturité de l’animal et la durée du suivi. [PNAS, déclaration de la rédaction (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/)"
       },
       {
         "type": "heading",
@@ -291884,6 +291928,10 @@
       {
         "label": "Velasco-Muñoz et collègues : revue sur le vieillissement, 2025",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39719736/"
+      },
+      {
+        "label": "PNAS, déclaration de la rédaction (2023)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10523477/"
       }
     ]
   },
@@ -474314,7 +474362,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/conspiracy-psychology-ai.png",
       "alt": "رسم تحريري مولد بالذكاء الاصطناعي لمحقق متخيل أمام مجموعة من رموز المؤامرة، وليس صورة وثائقية"
@@ -474348,7 +474396,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يساعد اكتشاف الأنماط على التعلم، لكنه قد ينتج استنتاجات خاطئة حين تكون البيانات مشوشة. في تجارب مخبرية، رأى مشاركون شعروا بانخفاض السيطرة أنماطاً وهمية أكثر في مواد عشوائية. تدعم النتيجة ادعاءً محدوداً: قد يؤثر الشعور بفقدان السيطرة في إدراك الأنماط ضمن شروط تجريبية معينة. ولا تعني أن عدم اليقين يحول الناس حتماً إلى مؤمنين بالمؤامرات. [ويتسون وغالينسكي، 2008](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+        "text": "يختلف تمييز نمط بين نقاط موزّعة عشوائيًا عن الاعتقاد بأن مجموعة من الأشخاص دبّرت حدثًا في السر. وفي عام 2008 وجد ويتسون وغالينسكي أن تراجع الشعور بالتحكّم قد يدفع المرء إلى تصوّر روابط وهمية. وفي عام 2018 لم يجد فان إلك ولودر دليلًا على الأثر المتوقع في سبع تجارب تناولت إحداها الإيمان بنظريات المؤامرة. ولا يكفي شعور الفرد بالتحكّم للتنبؤ بالتفسير الذي سيتبنّاه. [Whitson & Galinsky (2008), Lacking control increases illusory pattern perception](https://pubmed.ncbi.nlm.nih.gov/18832647/) [مجلة ساينس، تصحيح يخصّ بحث 2008](https://pubmed.ncbi.nlm.nih.gov/43165693/) [فان إلك ولودر، سبع تجارب (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)"
       },
       {
         "type": "paragraph",
@@ -474496,6 +474544,14 @@
       {
         "label": "الجمعية الأمريكية لعلم النفس، موارد المعلومات المضللة",
         "url": "https://www.apa.org/pubs/reports/misinformation-consensus-statement.pdf"
+      },
+      {
+        "label": "فان إلك ولودر، سبع تجارب (2018)",
+        "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+      },
+      {
+        "label": "مجلة ساينس، تصحيح يخصّ بحث 2008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
       }
     ],
     "faq": [
@@ -474551,7 +474607,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/conspiracy-psychology-ai.png",
       "alt": "Ilustración editorial generada por IA de un investigador ficticio ante un collage de motivos conspirativos, sin valor documental"
@@ -474585,7 +474641,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Detectar patrones ayuda a aprender. Esa capacidad también genera falsos positivos ante datos ruidosos. En experimentos de laboratorio, participantes a quienes se hizo sentir menos control percibieron más patrones ilusorios en materiales aleatorios. La conclusión es acotada: perder control puede influir en la percepción bajo ciertas condiciones experimentales. No significa que toda incertidumbre produzca creencias conspirativas. [Whitson y Galinsky, 2008](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+        "text": "Ver un patrón en puntos distribuidos al azar y creer que varias personas organizaron un suceso en secreto son juicios distintos. En 2008, Whitson y Galinsky observaron que sentir menos control podía favorecer la percepción de conexiones ilusorias. En 2018, van Elk y Lodder no encontraron indicios del efecto previsto en siete experimentos, uno de ellos sobre creencias conspirativas. La sensación de control por sí sola dice poco sobre qué explicación aceptará una persona. [Whitson y Galinsky (2008), Lacking control increases illusory pattern perception](https://pubmed.ncbi.nlm.nih.gov/18832647/) [Science, fe de erratas del artículo de 2008](https://pubmed.ncbi.nlm.nih.gov/43165693/) [Van Elk y Lodder, siete experimentos (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)"
       },
       {
         "type": "paragraph",
@@ -474733,6 +474789,14 @@
       {
         "label": "APA, Recursos sobre desinformación",
         "url": "https://www.apa.org/pubs/reports/misinformation-consensus-statement.pdf"
+      },
+      {
+        "label": "Van Elk y Lodder, siete experimentos (2018)",
+        "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+      },
+      {
+        "label": "Science, fe de erratas del artículo de 2008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
       }
     ],
     "faq": [
@@ -474788,7 +474852,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-12",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/conspiracy-psychology-ai.png",
       "alt": "Illustration éditoriale générée par IA d’un enquêteur imaginaire devant un collage de motifs complotistes, sans valeur documentaire"
@@ -474822,7 +474886,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La détection des motifs permet d’apprendre. Mais cette capacité utile produit aussi des faux positifs lorsque les données sont bruitées. Dans des expériences de laboratoire, des participants amenés à se sentir moins maîtres de la situation ont davantage perçu des motifs illusoires dans des séquences aléatoires. La conclusion est limitée : la perte de contrôle peut influer sur la perception dans certaines conditions expérimentales. Elle ne transforme pas toute incertitude en croyance complotiste. [Whitson et Galinsky, 2008](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+        "text": "Distinguer un motif dans des points épars et croire que des personnes ont secrètement organisé un événement sont deux jugements différents. En 2008, Whitson et Galinsky ont observé qu’une perte de contrôle ressentie pouvait favoriser la perception de liens illusoires. En 2018, van Elk et Lodder n’ont pas retrouvé l’effet attendu dans sept expériences, dont une sur les croyances complotistes. Le seul sentiment de contrôle renseigne peu sur l’explication qu’une personne retiendra. [Whitson et Galinsky (2008), Lacking control increases illusory pattern perception](https://pubmed.ncbi.nlm.nih.gov/18832647/) [Science, rectificatif relatif à l’article de 2008](https://pubmed.ncbi.nlm.nih.gov/43165693/) [Van Elk et Lodder, sept expériences (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)"
       },
       {
         "type": "paragraph",
@@ -474970,6 +475034,14 @@
       {
         "label": "American Psychological Association, ressources sur la désinformation",
         "url": "https://www.apa.org/pubs/reports/misinformation-consensus-statement.pdf"
+      },
+      {
+        "label": "Van Elk et Lodder, sept expériences (2018)",
+        "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+      },
+      {
+        "label": "Science, rectificatif relatif à l’article de 2008",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
       }
     ],
     "faq": [

@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-12",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/conspiracy-psychology-ai.png",
     "alt": "Illustration éditoriale générée par IA d’un enquêteur imaginaire devant un collage de motifs complotistes, sans valeur documentaire"
@@ -62,7 +62,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La détection des motifs permet d’apprendre. Mais cette capacité utile produit aussi des faux positifs lorsque les données sont bruitées. Dans des expériences de laboratoire, des participants amenés à se sentir moins maîtres de la situation ont davantage perçu des motifs illusoires dans des séquences aléatoires. La conclusion est limitée : la perte de contrôle peut influer sur la perception dans certaines conditions expérimentales. Elle ne transforme pas toute incertitude en croyance complotiste. [Whitson et Galinsky, 2008](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+      "text": "Distinguer un motif dans des points épars et croire que des personnes ont secrètement organisé un événement sont deux jugements différents. En 2008, Whitson et Galinsky ont observé qu’une perte de contrôle ressentie pouvait favoriser la perception de liens illusoires. En 2018, van Elk et Lodder n’ont pas retrouvé l’effet attendu dans sept expériences, dont une sur les croyances complotistes. Le seul sentiment de contrôle renseigne peu sur l’explication qu’une personne retiendra. [Whitson et Galinsky (2008), Lacking control increases illusory pattern perception](https://pubmed.ncbi.nlm.nih.gov/18832647/) [Science, rectificatif relatif à l’article de 2008](https://pubmed.ncbi.nlm.nih.gov/43165693/) [Van Elk et Lodder, sept expériences (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)"
     },
     {
       "type": "paragraph",
@@ -210,6 +210,14 @@
     {
       "label": "American Psychological Association, ressources sur la désinformation",
       "url": "https://www.apa.org/pubs/reports/misinformation-consensus-statement.pdf"
+    },
+    {
+      "label": "Van Elk et Lodder, sept expériences (2018)",
+      "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+    },
+    {
+      "label": "Science, rectificatif relatif à l’article de 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
     }
   ],
   "faq": [

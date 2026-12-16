@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-07",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/adhd-adults-attention-executive-function-hyperfocus.jpg",
     "alt": "Ilustración conceptual de un adulto ante tareas simultáneas en un escritorio desordenado",
@@ -95,7 +95,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El hiperfoco describe absorción prolongada en una actividad atractiva, a veces con dificultad para desconectar. Un estudio con cuestionarios de 2019 lo asoció con más síntomas de TDAH. Sin embargo, definiciones y medidas varían, y también aparece fuera del trastorno. No es un criterio diagnóstico independiente ni un superpoder universal; la productividad puede tener costes para sueño u obligaciones. [Hupfeld et al. · Hiperconcentración en adultos](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Ashinoff & Abu-Akel · Revisión sobre la hiperconcentración](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
+      "text": "El hiperfoco puede absorber tanto la atención que se pase por alto una comida o una cita. En un estudio de 2019, los adultos con más síntomas de TDAH declararon experimentar hiperfoco con mayor frecuencia. Los autores aclararon después que en las preguntas sobre aficiones faltaba la opción «una vez por semana». Quien seguía ese ritmo no podía indicarlo con precisión. El estudio recoge lo que declararon los participantes. El hiperfoco por sí solo no permite diagnosticar el TDAH. [Hupfeld et al. · Hiperconcentración en adultos](https://pubmed.ncbi.nlm.nih.gov/30267329/) [Hupfeld y colaboradores, corrección del cuestionario](https://pubmed.ncbi.nlm.nih.gov/30848446/) [Ashinoff & Abu-Akel · Revisión sobre la hiperconcentración](https://pubmed.ncbi.nlm.nih.gov/31541305/)"
     },
     {
       "type": "heading",
@@ -162,6 +162,10 @@
     {
       "label": "NICE NG87 · Recomendaciones sobre el TDAH",
       "url": "https://www.nice.org.uk/guidance/ng87/chapter/recommendations"
+    },
+    {
+      "label": "Hupfeld y colaboradores, corrección del cuestionario",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30848446/"
     }
   ],
   "faq": [

@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/evil-eye-beliefs-culture-modern-psychology.jpg",
     "alt": "Ilustración asistida por IA de una cuenta azul con forma de ojo en un entorno histórico imaginado",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La investigación prueba preguntas más acotadas sobre incertidumbre y patrones. Los experimentos de Whitson y Galinsky de 2008 estudiaron si sentirse con menos control aumentaba la percepción de conexiones en material no relacionado. Sugieren vías posibles para buscar orden, sin probar un origen común de todas las tradiciones, respuestas idénticas ni que una tarea reproduzca toda la vida religiosa. [Whitson & Galinsky · Control y percepción de patrones ilusorios](https://pubmed.ncbi.nlm.nih.gov/18832647/)"
+      "text": "¿Sentirse impotente lleva a relacionar hechos independientes? Whitson y Galinsky observaron ese efecto en 2008. En 2018, van Elk y Lodder no encontraron pruebas de ese efecto en siete experimentos que incluían pruebas de pensamiento mágico. Ninguna de las dos series explica cómo una familia llegó a creer en el mal de ojo ni qué significado da a un gesto de protección. [Whitson & Galinsky · Control y percepción de patrones ilusorios](https://pubmed.ncbi.nlm.nih.gov/18832647/) [Science, fe de erratas del artículo de 2008](https://pubmed.ncbi.nlm.nih.gov/43165693/) [Van Elk y Lodder, siete experimentos (2018)](https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf)"
     },
     {
       "type": "heading",
@@ -170,6 +170,14 @@
     {
       "label": "Efecto nocebo · Revisión experimental",
       "url": "https://pubmed.ncbi.nlm.nih.gov/34405336/"
+    },
+    {
+      "label": "Van Elk y Lodder, siete experimentos (2018)",
+      "url": "https://pure.uva.nl/ws/files/30029453/155_2116_3_PB.pdf"
+    },
+    {
+      "label": "Science, fe de erratas del artículo de 2008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165693/"
     }
   ],
   "faq": [
