@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Les créateurs Snapchat peuvent désormais construire des expériences de réalité augmentée avec Claude Code, Codex ou Cursor. Snap a annoncé Easy Lens CLI le 18 novembre 2026 : un outil gratuit reliant un assistant existant à sa chaîne de création de Lenses. Le changement concerne l’accès au développement, dans un environnement déjà utilisé par le créateur. [Source · newsroom.snap.com (1)](https://newsroom.snap.com/introducing-easy-lens-cli)"
+      "text": "Les créateurs Snapchat peuvent désormais construire des expériences de réalité augmentée avec Claude Code, Codex ou Cursor. Snap a annoncé Easy Lens CLI le 18 novembre 2026 : un outil gratuit reliant un assistant existant à sa chaîne de création de Lenses. Le changement concerne l’accès au développement, dans un environnement déjà utilisé par le créateur. [Snap, lancement d’Easy Lens CLI](https://newsroom.snap.com/introducing-easy-lens-cli)"
     },
     {
       "type": "paragraph",
@@ -74,7 +74,7 @@
     },
     {
       "type": "paragraph",
-      "text": "CLI signifie interface en ligne de commande. L’outil relie ici un assistant de code IA aux fonctions de création de Snap. L’assistant exécute des étapes techniques tandis que le créateur définit le résultat. Selon Snap, il fonctionne sur Mac, Windows et Linux avec un compte Snapchat. [Source · newsroom.snap.com (1)](https://newsroom.snap.com/introducing-easy-lens-cli)"
+      "text": "CLI signifie interface en ligne de commande. L’outil relie ici un assistant de code IA aux fonctions de création de Snap. L’assistant exécute des étapes techniques tandis que le créateur définit le résultat. Selon Snap, il fonctionne sur Mac, Windows et Linux avec un compte Snapchat. [Snap, lancement d’Easy Lens CLI](https://newsroom.snap.com/introducing-easy-lens-cli)"
     },
     {
       "type": "paragraph",
@@ -90,7 +90,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Snap cite les jeux Web Lens avec classements et l’adaptation de jeux de navigateur existants. Le périmètre dépasse les effets de visage et ouvre une voie de distribution aux développeurs, sans garantir que tout projet sera transférable à l’identique. [Source · newsroom.snap.com (1)](https://newsroom.snap.com/introducing-easy-lens-cli)"
+      "text": "Snap cite les jeux Web Lens avec classements et l’adaptation de jeux de navigateur existants. Le périmètre dépasse les effets de visage et ouvre une voie de distribution aux développeurs, sans garantir que tout projet sera transférable à l’identique. [Snap, lancement d’Easy Lens CLI](https://newsroom.snap.com/introducing-easy-lens-cli)"
     },
     {
       "type": "heading",
@@ -98,7 +98,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En juin 2025, Snap présentait des outils expérimentaux web et iOS et décrivait Easy Lens comme une capacité existante de création par instruction. L’entreprise distinguait ces accès simplifiés de l’application professionnelle Lens Studio sur ordinateur. Novembre 2026 n’est donc pas le début de toute création de Lenses assistée par IA. [Source · newsroom.snap.com (2)](https://newsroom.snap.com/lens-studio-ios-app-web-2025)"
+      "text": "En juin 2025, Snap présentait des outils expérimentaux web et iOS et décrivait Easy Lens comme une capacité existante de création par instruction. L’entreprise distinguait ces accès simplifiés de l’application professionnelle Lens Studio sur ordinateur. Novembre 2026 n’est donc pas le début de toute création de Lenses assistée par IA. [Snap · Outils de création web et iOS en juin 2025](https://newsroom.snap.com/lens-studio-ios-app-web-2025)"
     },
     {
       "type": "paragraph",
@@ -110,7 +110,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Snap annonce plus de 100 blocs AR et plus de 50 générateurs d’éléments IA utilisables par les assistants. Il s’agit de ressources proposées, pas d’expériences originales déjà achevées. Une Lens doit encore avoir une intention et un langage visuel et interactif cohérent. [Source · newsroom.snap.com (1)](https://newsroom.snap.com/introducing-easy-lens-cli)"
+      "text": "Snap annonce plus de 100 blocs AR et plus de 50 générateurs d’éléments IA utilisables par les assistants. Il s’agit de ressources proposées, pas d’expériences originales déjà achevées. Une Lens doit encore avoir une intention et un langage visuel et interactif cohérent. [Snap, lancement d’Easy Lens CLI](https://newsroom.snap.com/introducing-easy-lens-cli)"
     },
     {
       "type": "paragraph",
@@ -134,7 +134,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Snap indique que les Lenses issues du CLI suivent les mêmes contrôles de contenu, examen et publication que celles des applications Easy Lens. L’assistant peut préparer et soumettre un projet ; sa capacité à manipuler l’outil ne lui permet pas de contourner la modération. [Source · newsroom.snap.com (1)](https://newsroom.snap.com/introducing-easy-lens-cli)"
+      "text": "Snap indique que les Lenses issues du CLI suivent les mêmes contrôles de contenu, examen et publication que celles des applications Easy Lens. L’assistant peut préparer et soumettre un projet ; sa capacité à manipuler l’outil ne lui permet pas de contourner la modération. [Snap, lancement d’Easy Lens CLI](https://newsroom.snap.com/introducing-easy-lens-cli)"
     },
     {
       "type": "paragraph",
@@ -146,7 +146,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Snap annonce 1,8 million de dollars versés à la communauté Lens+ le mois précédent, octobre 2026. C’est un total de programme, ni le revenu habituel d’un créateur ni une somme attribuable au nouveau CLI. [Source · newsroom.snap.com (1)](https://newsroom.snap.com/introducing-easy-lens-cli)"
+      "text": "Snap annonce 1,8 million de dollars versés à la communauté Lens+ le mois précédent, octobre 2026. C’est un total de programme, ni le revenu habituel d’un créateur ni une somme attribuable au nouveau CLI. [Snap, lancement d’Easy Lens CLI](https://newsroom.snap.com/introducing-easy-lens-cli)"
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
       "url": "https://newsroom.snap.com/introducing-easy-lens-cli"
     },
     {
-      "label": "Référence en anglais · Snap: earlier web and iOS authoring tools, June 2025",
+      "label": "Snap · Outils de création web et iOS en juin 2025",
       "url": "https://newsroom.snap.com/lens-studio-ios-app-web-2025"
     },
     {

@@ -30,7 +30,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/SUMERIANS-mesopotamia-epic-gilgamesh-akkad.png",
     "alt": "إعادة تصور تحريرية لمدينة سومرية قديمة في جنوب بلاد الرافدين، وليست صورة أثرية موثقة"
@@ -419,7 +419,7 @@
       "url": "https://www.metmuseum.org/essays/the-ubaid-period-5500-4000-b-c"
     },
     {
-      "label": "University of Chicago ISAC: Iraq and Mesopotamia",
+      "label": "ISAC · العراق وبلاد الرافدين",
       "url": "https://isac.uchicago.edu/explore-oi/iraq"
     },
     {
@@ -427,23 +427,23 @@
       "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/heartland_of_cities.pdf"
     },
     {
-      "label": "Penn Museum: Lagash Archaeological Project",
+      "label": "Penn Museum · مشروع آثار لجش",
       "url": "https://www.penn.museum/research/project.php?pid=219"
     },
     {
-      "label": "Penn Museum: City of the Moon",
+      "label": "Penn Museum · مدينة القمر",
       "url": "https://www.penn.museum/sites/expedition/city-of-the-moon/"
     },
     {
-      "label": "The Met: Ur, the ziggurat",
+      "label": "The Met · زقورة أور",
       "url": "https://www.metmuseum.org/essays/ur-the-ziggurat"
     },
     {
-      "label": "The Met: The origins of writing",
+      "label": "The Met · نشأة الكتابة",
       "url": "https://www.metmuseum.org/essays/the-origins-of-writing"
     },
     {
-      "label": "British Museum: How to write cuneiform",
+      "label": "British Museum · الكتابة المسمارية",
       "url": "https://www.britishmuseum.org/blog/how-write-cuneiform"
     },
     {
@@ -451,43 +451,43 @@
       "url": "https://myslu.stlawu.edu/~dmel/mesomath/3mill/index.html"
     },
     {
-      "label": "The Met: Art of the Ancient Near East, educator resource",
+      "label": "The Met · دليل تعليمي لفنون الشرق الأدنى القديم",
       "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Art_of_the_Ancient_Near_East_A_Resource_for_Educators.pdf"
     },
     {
-      "label": "ORACC: Enlil",
+      "label": "ORACC · الإله إنليل",
       "url": "https://oracc.museum.upenn.edu/amgg/listofdeities/enlil/"
     },
     {
-      "label": "ORACC: Enki/Ea",
+      "label": "ORACC · الإله إنكي أو إيا",
       "url": "https://oracc.museum.upenn.edu/amgg/listofdeities/enki/"
     },
     {
-      "label": "ORACC: Inanna/Ishtar",
+      "label": "ORACC · الإلهة إنانا أو عشتار",
       "url": "https://oracc.museum.upenn.edu/amgg/listofdeities/inanaitar/"
     },
     {
-      "label": "Oxford ETCSL: Gilgamesh and Huwawa, version A",
+      "label": "Oxford ETCSL · جلجامش وخومبابا، النسخة أ",
       "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.1.8.1.5"
     },
     {
-      "label": "University of Chicago: A Journey to the City of the Gods",
+      "label": "University of Chicago · رحلة إلى مدينة الآلهة",
       "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/oimp36.pdf"
     },
     {
-      "label": "British Museum: The Flood Tablet",
+      "label": "British Museum · لوح الطوفان",
       "url": "https://www.britishmuseum.org/collection/object/W_K-3375"
     },
     {
-      "label": "British Museum: The Standard of Ur",
+      "label": "British Museum · راية أور",
       "url": "https://www.britishmuseum.org/collection/object/W_1928-1010-3"
     },
     {
-      "label": "The Met: The Akkadian period",
+      "label": "The Met · العصر الأكدي",
       "url": "https://www.metmuseum.org/essays/the-akkadian-period-ca-2350-2150-b-c"
     },
     {
-      "label": "The Met: Neo-Sumerian cylinder seal, Ur III period",
+      "label": "The Met · ختم أسطواني سومري حديث من عهد سلالة أور الثالثة",
       "url": "https://www.metmuseum.org/art/collection/search/323879"
     },
     {
@@ -499,11 +499,11 @@
       "url": "https://www.jstor.org/stable/jj.25577265"
     },
     {
-      "label": "The Met: Ancient Near Eastern Seals",
+      "label": "The Met · أختام الشرق الأدنى القديم",
       "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Ancient_Art_in_Miniature_Ancient_Near_Eastern_Seals_from_the_Collection_of_Martin_and_Sarah_Cherkask.pdf"
     },
     {
-      "label": "Oxford ETCSL: The Sumerian language",
+      "label": "Oxford ETCSL · اللغة السومرية",
       "url": "https://etcsl.orinst.ox.ac.uk/edition2/language.php"
     },
     {
@@ -515,23 +515,23 @@
       "url": "https://www.cambridge.org/core/journals/antiquity/article/abs/earliest-evidence-of-wheeled-vehicles-in-europe-and-the-near-east/4835B594180234DC116F6F0105771573"
     },
     {
-      "label": "ORACC: Anunna, the divine group",
+      "label": "ORACC · مجموعة آلهة الأنونا",
       "url": "https://oracc.museum.upenn.edu/amgg/listofdeities/anunna/"
     },
     {
-      "label": "Oxford: Electronic Text Corpus of Sumerian Literature",
+      "label": "Oxford · المجموعة الإلكترونية للأدب السومري",
       "url": "https://etcsl.orinst.ox.ac.uk/"
     },
     {
-      "label": "British Museum: A library fit for a king",
+      "label": "British Museum · مكتبة ملكية",
       "url": "https://www.britishmuseum.org/blog/library-fit-king"
     },
     {
-      "label": "The Met: The Old Assyrian period",
+      "label": "The Met · العصر الآشوري القديم",
       "url": "https://www.metmuseum.org/essays/the-old-assyrian-period"
     },
     {
-      "label": "Penn Museum: Partners in search of the past",
+      "label": "Penn Museum · شركاء في البحث عن الماضي",
       "url": "https://www.penn.museum/sites/expedition/partners-in-search-of-the-past/"
     }
   ],
