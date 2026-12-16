@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-13",
     "terminologyChecked": true
   },
-  "title": "CUERVOS: LAS AVES NEGRAS QUE BURLAN A LOS HUMANOS",
+  "title": "Qué revela la fabricación de herramientas sobre la inteligencia de los cuervos",
   "seoTitle": "Inteligencia de los cuervos: herramientas, memoria y ciencia",
   "description": "Herramientas, reconocimiento de rostros, llamadas contadas y reuniones junto a sus muertos: las pruebas sobre la inteligencia de los cuervos y sus límites.",
   "excerpt": "Un alambre curvado, un rostro recordado, una secuencia de llamadas: los córvidos poseen mentes extraordinarias. La investigación no demuestra una superioridad general sobre los humanos.",
   "headlineHighlights": {
-    "red": "CUERVOS",
-    "gold": "BURLAN"
+    "red": "herramientas",
+    "gold": "cuervos"
   },
   "keywords": [
     "inteligencia de los cuervos",
@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-13",
-  "updatedAt": "2026-10-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/crows-gothic-puzzle-illustration.png",
     "alt": "Ilustración artística generada por IA de dos córvidos negros manipulando piedras y una caja de ingenio en un escenario oscuro, sin representar un experimento documentado"
@@ -214,7 +214,7 @@
   ],
   "sources": [
     {
-      "label": "Revisión de la curvatura de herramientas, 2016",
+      "label": "Estudio sobre cómo doblan herramientas los cuervos de Nueva Caledonia",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5108972/"
     },
     {

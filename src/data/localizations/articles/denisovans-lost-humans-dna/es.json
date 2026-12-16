@@ -9,14 +9,14 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "LOS DENISOVANOS: LOS HUMANOS DESAPARECIDOS QUE AÚN VIVEN EN NUESTRO ADN",
+  "title": "Qué revelan el ADN y los fósiles sobre los denisovanos",
   "excerpt": "Identificados inicialmente a partir de poco más que un fragmento de hueso y ADN antiguo, los denisovanos fueron una enigmática población humana que habitó distintas regiones de Asia. Desaparecieron hace miles de años, pero parte de ellos sobrevive en los genomas de personas actuales.",
   "quote": "Los denisovanos desaparecieron como población diferenciada, pero su historia no terminó. Pasó a formar parte de nosotros.",
   "headlineHighlights": {
-    "red": "DENISOVANOS",
-    "gold": "AÚN VIVEN EN NUESTRO ADN"
+    "red": "ADN",
+    "gold": "denisovanos"
   },
-  "seoTitle": "Denisovanos: quiénes fueron y cómo perduran en nuestro ADN",
+  "seoTitle": "Qué revelan el ADN y los fósiles sobre los denisovanos",
   "description": "Quiénes fueron los denisovanos, cómo los identificó el ADN antiguo y qué relación tuvieron con neandertales y Homo sapiens. Su huella genética sigue entre nosotros.",
   "keywords": [
     "denisovanos",
@@ -30,7 +30,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-11",
-  "updatedAt": "2026-09-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/denisovans-lost-humans-dna.png",
     "alt": "Recreación editorial cinematográfica de PRESDA de un humano arcaico en una cueva prehistórica, que ilustra la historia denisovana sin representar una reconstrucción auténtica de su aspecto"
@@ -687,7 +687,7 @@
   ],
   "sources": [
     {
-      "label": "Nature: denisovanos del suroeste de China y sus estrategias de subsistencia",
+      "label": "Nature, denisovanos del suroeste de China",
       "url": "https://www.nature.com/articles/s41586-026-10997-4"
     },
     {

@@ -4735,7 +4735,7 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "724",
     "slug": "cristiano-ronaldo-son-ufc-fight-night-riyadh-2026",
-    "title": "Cristiano Ronaldo and His Son Steal the Spotlight at UFC Fight Night in Riyadh",
+    "title": "Cristiano Ronaldo and His Son at UFC Fight Night in Riyadh",
     "seoTitle": "Cristiano Ronaldo and Son at UFC Fight Night in Riyadh",
     "seoTitleAbsolute": true,
     "metaDescription": "Ronaldo and Cristiano Jr. attended UFC in Riyadh on December 5, 2026. Explore their public appearance, verified fight results and his combat-sports interest.",
@@ -4743,7 +4743,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-12-06",
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,

@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-13",
     "terminologyChecked": true
   },
-  "title": "CORBEAUX : CES OISEAUX NOIRS QUI DÉJOUENT LES HUMAINS",
+  "title": "Ce que la fabrication d’outils révèle de l’intelligence des corbeaux",
   "seoTitle": "Intelligence des corbeaux : outils, mémoire et expériences",
   "description": "Outils, reconnaissance des visages, cris dénombrés et rassemblements autour des morts : ce que les expériences révèlent sur les corbeaux et leurs limites.",
   "excerpt": "Un fil recourbé, un visage mémorisé, des cris dénombrés : les corvidés possèdent des capacités remarquables. Leur intelligence n’a pourtant rien d’une supériorité générale sur les humains.",
   "headlineHighlights": {
-    "red": "CORBEAUX",
-    "gold": "DÉJOUENT"
+    "red": "outils",
+    "gold": "corbeaux"
   },
   "keywords": [
     "intelligence des corbeaux",
@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-13",
-  "updatedAt": "2026-10-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/crows-gothic-puzzle-illustration.png",
     "alt": "Illustration artistique générée par IA de deux corvidés noirs manipulant des pierres et une boîte à énigme dans un décor sombre, sans représenter une expérience documentée"
@@ -214,7 +214,7 @@
   ],
   "sources": [
     {
-      "label": "Réévaluation de la courbure des outils, 2016",
+      "label": "Étude sur la courbure des outils chez le corbeau calédonien",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5108972/"
     },
     {

@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const deepSeaVirusesArticle: Article = {
   "id": "211",
   "slug": "deep-sea-viruses-clarion-clipperton-discovery",
-  "title": "DEEP-SEA VIRUSES SCIENCE HAS NEVER SEEN BEFORE",
+  "title": "A Survey of Deep-Sea Viruses in the Clarion-Clipperton Zone",
   "seoTitle": "Deep-Sea Viruses: What the New Pacific Genome Study Found",
   "metaDescription": "A Pacific seabed survey catalogued 11,742 sequence-based viral groups. What their novelty means for marine ecology and mining assessments.",
   "excerpt": "A Pacific seabed survey catalogued 11,742 sequence-based viral groups. What their novelty means for marine ecology and mining assessments.",
   "category": "Science",
   "schemaType": "NewsArticle",
   "date": "2026-10-08",
-  "lastUpdated": "2026-10-08",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "7 min read",
   "headlineHighlights": {
-    "red": "DEEP-SEA VIRUSES",
-    "gold": "NEVER SEEN BEFORE"
+    "red": "Deep-Sea Viruses",
+    "gold": "Clarion-Clipperton"
   },
   "coverImage": "/articles/deep-sea-viruses-rov-conceptual-illustration.png",
   "coverAlt": "AI-generated conceptual illustration of an ROV at a hydrothermal vent, not a photograph of the Clarion-Clipperton sediment discovery",

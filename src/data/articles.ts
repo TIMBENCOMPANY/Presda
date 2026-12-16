@@ -20764,19 +20764,19 @@ export const articles: Article[] = [
   {
     id: "057",
     slug: "denisovans-lost-humans-dna",
-    title: "THE DENISOVANS: THE LOST HUMANS WHO STILL LIVE IN OUR DNA",
-    seoTitle: "Denisovans: The Lost Humans Who Still Live in Our DNA",
+    title: "How DNA and Fossils Reveal Denisovan History",
+    seoTitle: "How DNA and Fossils Reveal Denisovan History",
     metaDescription:
       "Who were the Denisovans? Discover the mysterious ancient humans identified through DNA, their relationship with Neanderthals and Homo sapiens, and why Denisovan DNA still survives in people today.",
     headlineHighlights: {
-      red: "DENISOVANS",
-      gold: "STILL LIVE IN OUR DNA"
+      red: "DNA",
+      gold: "Denisovan History"
     },
     excerpt:
       "Known first from little more than a fragment of bone and ancient DNA, the Denisovans were a mysterious human population that once lived across Asia. They disappeared thousands of years ago - but part of them survives inside the genomes of people alive today.",
     category: "Science",
     date: "2026-09-11",
-    lastUpdated: "2026-09-11",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/denisovans-lost-humans-dna.png",
     coverAlt:

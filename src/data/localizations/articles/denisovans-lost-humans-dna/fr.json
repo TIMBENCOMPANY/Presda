@@ -9,14 +9,14 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "Les Dénisoviens : ces humains disparus qui vivent encore dans notre ADN",
+  "title": "Ce que l’ADN et les fossiles révèlent des Dénisoviens",
   "excerpt": "D’abord connus par un simple fragment d’os et de l’ADN ancien, les Dénisoviens formaient une mystérieuse population humaine autrefois présente en Asie. Ils ont disparu il y a des milliers d’années, mais une part d’eux subsiste dans le génome de personnes vivant aujourd’hui.",
   "quote": "Les Dénisoviens ont disparu comme population distincte, mais leur histoire ne s’est pas arrêtée. Elle s’est transmise jusqu’à nous.",
   "headlineHighlights": {
-    "red": "Dénisoviens",
-    "gold": "vivent encore dans notre ADN"
+    "red": "ADN",
+    "gold": "Dénisoviens"
   },
-  "seoTitle": "Dénisoviens : ces humains disparus encore présents dans notre ADN",
+  "seoTitle": "Ce que l’ADN et les fossiles révèlent des Dénisoviens",
   "description": "Qui étaient les Dénisoviens ? ADN ancien, liens avec Néandertal et Homo sapiens, fossiles asiatiques et héritage génétique dans les populations actuelles.",
   "keywords": [
     "Dénisoviens",
@@ -30,7 +30,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-11",
-  "updatedAt": "2026-09-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/denisovans-lost-humans-dna.png",
     "alt": "Reconstitution éditoriale cinématographique de PRESDA montrant un humain archaïque dans une grotte préhistorique, pour illustrer l’histoire dénisovienne sans prétendre restituer fidèlement son apparence"
@@ -687,7 +687,7 @@
   ],
   "sources": [
     {
-      "label": "Nature : les Dénisoviens du sud-ouest chinois et leurs stratégies de subsistance",
+      "label": "Nature, Dénisoviens du sud-ouest de la Chine",
       "url": "https://www.nature.com/articles/s41586-026-10997-4"
     },
     {
