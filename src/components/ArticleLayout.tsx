@@ -186,6 +186,7 @@ import { DeLaFuenteTimeline } from "@/components/DeLaFuenteTimeline";
 import { OctopusMindGraphic } from "@/components/OctopusMindGraphic";
 import { CasablancaFossilsGraphics } from "@/components/CasablancaFossilsGraphics";
 import { CancerProgressGraphics } from "@/components/CancerProgressGraphics";
+import { LeadImageNote } from "@/components/LeadImageNote";
 import { Lunar5gGraphics } from "@/components/Lunar5gGraphics";
 import { RetinalRepairGraphic } from "@/components/RetinalRepairGraphic";
 import { SharkHearingGraphics } from "@/components/SharkHearingGraphics";
@@ -474,6 +475,7 @@ export function ArticleLayout({ article, relatedArticles, locale = "en", canonic
           {locale === "ar" && <noscript><style>{"html[lang=ar] .article-hero { visibility: visible !important; }"}</style></noscript>}
           {locale === "ar" && <script data-arabic-initial-hero-fit dangerouslySetInnerHTML={{ __html: arabicHeroInitialFitScript }} />}
         </header>
+        <LeadImageNote src={article.coverImage} locale={locale} />
         {article.slug in historyBusinessNov08HeroCaptions && <p data-history-business-nov08-hero-caption className="mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]">{historyBusinessNov08HeroCaptions[article.slug as keyof typeof historyBusinessNov08HeroCaptions][locale]}</p>}
         {article.slug in newsSportTechNov08HeroCaptions && <p data-news-sport-tech-nov08-hero-caption className="mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]">{newsSportTechNov08HeroCaptions[article.slug as keyof typeof newsSportTechNov08HeroCaptions][locale]}</p>}
         {article.slug in heritageEnterpriseNov08HeroCaptions && <p data-heritage-enterprise-nov08-hero-caption className="mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]">{heritageEnterpriseNov08HeroCaptions[article.slug as keyof typeof heritageEnterpriseNov08HeroCaptions][locale]}</p>}
