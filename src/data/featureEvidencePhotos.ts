@@ -738,7 +738,7 @@ const evidence: Partial<Record<string, EvidencePhoto>> = {
   }
 },
 "nike-formula-1-apparel-uniform-partner-2027": {
-  "afterBlock": 12,
+  "afterBlock": 4,
   "file": "nov20-nike-facts-en.png",
   "localizedFiles": {
     "en": "nov20-nike-facts-en.png",

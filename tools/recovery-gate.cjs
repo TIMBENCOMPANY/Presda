@@ -46,6 +46,7 @@ function gate(){
   assert.ok(!ads.enabled && !ads.cmpEnabled && !ads.manualSlotId)
   assert.equal(fs.readFileSync('public/ads.txt','utf8').trim(),'google.com, pub-5518078159259141, DIRECT, f08c47fec0942fa0')
   const articles=getPublishedArticles()
+  const { getFeatureEvidence, getFeatureEvidenceImages } = require('../src/data/featureEvidencePhotos.ts')
   const translations=publishedTranslations.filter(r=>r.kind==='article')
   const byKey=new Map(translations.map(x=>[x.locale+x.englishPath,x]))
   const editions=[], issues=[]
@@ -53,6 +54,12 @@ function gate(){
   assert.equal(articles.length*3,translations.length)
   const dims=require('../src/lib/image-dimensions.generated.json')
   for (const a of articles){
+    // Shorter articles must keep every supporting image in reach of the renderer.
+    const placements=a.content.map((_,i)=>getFeatureEvidence(a.slug,i)).filter(Boolean)
+    for(const locale of ['en','fr','ar','es']){
+      const placed=placements.map(photo=>'/articles/'+(photo.localizedFiles?.[locale]??photo.file))
+      assert.deepEqual(placed.sort(),[...getFeatureEvidenceImages(a.slug,locale)].sort(),a.slug+' '+locale+' supporting image outside article')
+    }
     const original=baseline[a.slug], en='/articles/'+a.slug+'/'
     assert.equal(original.id,a.id,en)
     assert.equal(original.date,a.date,en+' original date')
