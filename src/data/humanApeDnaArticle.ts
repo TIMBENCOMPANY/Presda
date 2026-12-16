@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const humanApeDnaArticle: Article = {
   "id": "220",
   "slug": "humans-apes-dna-similarity-chimpanzees-evolution",
-  "title": "HUMANS AND APES: WHY DO WE SHARE 98% OF OUR DNA?",
-  "seoTitle": "Human and Ape DNA: What the 98–99% Similarity Means",
-  "metaDescription": "What 98–99% human and ape DNA similarity measures, why estimates vary, and what chromosome 2 and gene regulation reveal about our shared ancestry.",
-  "excerpt": "What 98–99% human and ape DNA similarity measures, why estimates vary, and what chromosome 2 and gene regulation reveal about our shared ancestry.",
+  "title": "Why the 2005 human and chimpanzee DNA study gave two different percentages",
+  "seoTitle": "Why the 2005 human and chimpanzee DNA study gave two different percentages",
+  "metaDescription": "Why directly comparable human and chimpanzee DNA was almost 99% identical in a 2005 study and how counting insertions and deletions changed the estimate.",
+  "excerpt": "Why directly comparable human and chimpanzee DNA was almost 99% identical in a 2005 study and how counting insertions and deletions changed the estimate.",
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-09",
-  "lastUpdated": "2026-10-09",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "10 min read",
   "headlineHighlights": {
-    "red": "HUMANS AND APES",
-    "gold": "98% OF OUR DNA"
+    "red": "DNA",
+    "gold": "two different percentages"
   },
   "coverImage": "/articles/human-chimpanzee-dna-conceptual-illustration.png",
   "coverAlt": "AI-generated conceptual illustration of a human and chimpanzee beside a DNA motif, not an actual experiment or identified subjects",

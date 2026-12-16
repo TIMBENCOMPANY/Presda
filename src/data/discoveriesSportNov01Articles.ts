@@ -3,21 +3,21 @@ export const discoveriesSportNov01Articles: Article[] = [
   {
     "id": "370",
     "slug": "infernogallus-jamesi-fruit-eating-dinosaur",
-    "title": "SCIENTISTS DISCOVER A DINOSAUR THAT ATE FRUIT",
-    "seoTitle": "Infernogallus: Scientists Identify a Fruit-Eating Dinosaur",
+    "title": "How the jaws of Infernogallus point to a diet of soft fruit",
+    "seoTitle": "How the jaws of Infernogallus point to a diet of soft fruit",
     "metaDescription": "Meet Infernogallus jamesi, a small dinosaur with unusual jaws. Discover why scientists infer a fruit-rich diet and what its fossil skull actually reveals.",
     "excerpt": "Meet Infernogallus jamesi, a small dinosaur with unusual jaws. Discover why scientists infer a fruit-rich diet and what its fossil skull actually reveals.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-01",
-    "lastUpdated": "2026-11-01",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/infernogallus-fruit-eating-dinosaur-editorial.webp",
     "coverAlt": "Conceptual illustration of a dinosaur eating fruit, not an anatomical reconstruction of Infernogallus",
     "headlineHighlights": {
-      "red": "DINOSAUR",
-      "gold": "ATE FRUIT"
+      "red": "Infernogallus",
+      "gold": "soft fruit"
     },
     "tags": [
       "Infernogallus jamesi",

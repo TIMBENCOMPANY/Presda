@@ -23414,22 +23414,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "560",
     "slug": "inca-mummies-coca-alcohol-harmine-sacrifice-study-2026",
-    "title": "INCA MUMMIES REVEAL COCA, ALCOHOL AND RITUAL DRUG USE",
-    "seoTitle": "Inca mummies reveal coca and alcohol in sacrificial rituals",
+    "title": "What tests of eight Inca mummies revealed about coca use",
+    "seoTitle": "What tests of eight Inca mummies revealed about coca use",
     "metaDescription": "A November 2026 study of eight Inca mummies found evidence of coca, alcohol-related compounds and harmine. What the results do and do not prove.",
     "excerpt": "A November 2026 study of eight Inca mummies found evidence of coca, alcohol-related compounds and harmine. What the results do and do not prove.",
     "category": "History",
     "schemaType": "NewsArticle",
     "date": "2026-11-21",
-    "lastUpdated": "2026-11-21",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/inca-mummies-coca-alcohol-harmine-sacrifice-study-2026.jpg",
     "coverAlt": "Supplied editorial visual of preserved remains in a museum-style display; the individual is not authenticated as a study participant",
     "headlineHighlights": {
-      "red": "INCA MUMMIES",
-      "gold": "RITUAL DRUG USE"
+      "red": "eight Inca mummies",
+      "gold": "coca"
     },
     "tags": [
       "INCA MUMMIES",

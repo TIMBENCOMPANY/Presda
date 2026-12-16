@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La primera taza puede parecer un ritual privado. En conjunto, esas tazas forman una economía global. La ONUDI, la Organización de las Naciones Unidas para el Desarrollo Industrial, calcula el consumo diario de café en más de 3 mil millones de tazas. Su publicación de abril de 2025 proporciona la estimación detrás de este titular; no es un recuento recién medido de bebidas servidas el 1 de octubre de 2026. [ONUDI: estimación del consumo diario mundial de café, 10 de abril de 2025](https://www.unido.org/news/unido-leads-ai-sustainability-dialogue-google-cloud-next-25-driving-innovation-climate-resilient-coffee-supply-chains-beyond)"
+      "text": "La primera taza puede parecer un ritual privado. En conjunto, esas tazas forman una economía global. La ONUDI, la Organización de las Naciones Unidas para el Desarrollo Industrial, calcula el consumo diario de café en más de 3 mil millones de tazas. Su publicación de abril de 2025 proporciona la estimación detrás de este titular; no es un recuento recién medido de bebidas servidas el 1 de octubre de 2026. [ONUDI - estimación del consumo diario de café en abril de 2025](https://www.unido.org/news/unido-leads-ai-sustainability-dialogue-google-cloud-next-25-driving-innovation-climate-resilient-coffee-supply-chains-beyond)"
     },
     {
       "type": "paragraph",
@@ -239,7 +239,7 @@
   ],
   "sources": [
     {
-      "label": "ONUDI: estimación del consumo diario mundial de café, 10 de abril de 2025",
+      "label": "ONUDI - estimación del consumo diario de café en abril de 2025",
       "url": "https://www.unido.org/news/unido-leads-ai-sustainability-dialogue-google-cloud-next-25-driving-innovation-climate-resilient-coffee-supply-chains-beyond"
     },
     {
