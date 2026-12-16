@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-10-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ham-hero.png",
     "alt": "إعادة تصور تاريخية بمساعدة الذكاء الاصطناعي لشمبانزي يجري إعداده بجوار كبسولة فضائية متخيلة."
@@ -109,7 +109,7 @@
     },
     {
       "type": "paragraph",
-      "text": "لم تتبع الرحلة المسار المخطط. يصف تقرير ميركوري نفاد الوقود الدافع وتشغيل تسلسل إلغاء المهمة قبل تغير حالة وسائل الحماية المعنية بإيقاف المحرك. أضاف نظام الإنقاذ سرعة، فتجاوزت المركبة منطقة الهبوط البحري المحددة بنحو 110 أميال بحرية. لذلك لا ينبغي الخلط بين نجاح الاستعادة وعمل الصاروخ على نحو مرض تماما. [ناسا: التقرير التقني لميركوري](https://sma.nasa.gov/SignificantIncidents/assets/1.-project-review.pdf)"
+      "text": "يقارن المتحف الوطني للطيران والفضاء بمؤسسة سميثسونيان بين خطة الرحلة وما حدث بالفعل. بلغت الكبسولة ارتفاع 157 ميلًا بدلًا من 115 ميلًا. وهبطت في البحر على بعد 422 ميلًا من نقطة الانطلاق في اتجاه الرحلة بدلًا من 290 ميلًا. وتوضح المسافة الثانية أين كان على فرق الإنقاذ البحث عن الكبسولة. [المتحف الوطني للطيران والفضاء بمؤسسة سميثسونيان، رحلة هام وكبسولته](https://airandspace.si.edu/stories/editorial/mercury-primate-capsule-and-ham-astrochimp)"
     },
     {
       "type": "paragraph",
@@ -206,8 +206,8 @@
       "url": "https://commons.wikimedia.org/wiki/File:Ham_with_bio-sensors_attached.jpg"
     },
     {
-      "label": "ناسا: التقرير التقني لميركوري",
-      "url": "https://sma.nasa.gov/SignificantIncidents/assets/1.-project-review.pdf"
+      "url": "https://airandspace.si.edu/stories/editorial/mercury-primate-capsule-and-ham-astrochimp",
+      "label": "المتحف الوطني للطيران والفضاء بمؤسسة سميثسونيان، رحلة هام وكبسولته"
     },
     {
       "label": "ناسا: تطوير ريدستون",

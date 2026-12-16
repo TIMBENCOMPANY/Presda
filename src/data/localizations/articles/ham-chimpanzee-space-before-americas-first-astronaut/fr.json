@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-10-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ham-hero.png",
     "alt": "Reconstitution assistée par IA d’un chimpanzé préparé près d’une capsule spatiale imaginée."
@@ -109,7 +109,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le vol ne suit pas la trajectoire prévue. Le bilan technique de Mercury décrit un épuisement des ergols déclenchant la séquence d’abandon avant le changement d’état des protections de coupure concernées. Le système de sauvetage ajoute de la vitesse, et la capsule dépasse la zone d’amerrissage prévue d’environ 110 milles nautiques. Le sauvetage réussi ne doit donc pas être confondu avec un fonctionnement entièrement satisfaisant du lanceur. [NASA : bilan technique de Mercury](https://sma.nasa.gov/SignificantIncidents/assets/1.-project-review.pdf)"
+      "text": "Le musée national de l’air et de l’espace du Smithsonian compare le vol prévu au vol réel. La capsule a atteint 157 miles d’altitude au lieu des 115 prévus. Elle a amerri à 422 miles du point de départ dans l’axe du vol au lieu de 290. Cette seconde mesure indique où les secours devaient chercher la capsule en mer. [Musée national de l’air et de l’espace du Smithsonian, le vol et la capsule de Ham](https://airandspace.si.edu/stories/editorial/mercury-primate-capsule-and-ham-astrochimp)"
     },
     {
       "type": "paragraph",
@@ -206,8 +206,8 @@
       "url": "https://commons.wikimedia.org/wiki/File:Ham_with_bio-sensors_attached.jpg"
     },
     {
-      "label": "NASA : bilan technique de Mercury",
-      "url": "https://sma.nasa.gov/SignificantIncidents/assets/1.-project-review.pdf"
+      "url": "https://airandspace.si.edu/stories/editorial/mercury-primate-capsule-and-ham-astrochimp",
+      "label": "Musée national de l’air et de l’espace du Smithsonian, le vol et la capsule de Ham"
     },
     {
       "label": "NASA : développement de Redstone",

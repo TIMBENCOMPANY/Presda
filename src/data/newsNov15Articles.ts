@@ -9427,7 +9427,7 @@ export const newsNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-30",
-    "lastUpdated": "2026-11-30",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -9451,13 +9451,13 @@ export const newsNov15Articles: Article[] = [
       "[[ORIGINS33_675]]",
       "For each entry, the comparison separates an origin claim from documented teaching, formal recognition and later continuity. An interruption, relocation, refoundation or merger is identified where relevant. The institution’s own account is checked against archival or academic work when the date is qualified or its meaning disputed. A present-day university’s website does not prove that it offered unchanged degrees centuries ago.",
       "## 1. Al-Qarawiyyin, Fez: the traditional date of 859",
-      "The institution’s own history describes a gradual development from worship to scholarly circles and a fuller university role, especially under the Marinids. Al-Tazi’s account places the mosque’s foundation in 859. Its later importance involved teaching, endowments, books and the institutions supporting students, not simply the survival of a building. [Abdelhadi al-Tazi and Engin Beksac, TDV: the Qarawiyyin mosque, teaching and architecture](https://islamansiklopedisi.org.tr/karaviyyin-camii) [Al-Qarawiyyin University presidency: institutional history](https://uaq.ma/index.php/80-2014-02-01-11-46-25)",
+      "The history of al-Qarawiyyin starts with a mosque. The account in the TDV Encyclopaedia of Islam dates its foundation in Fez to 859 and describes later teaching and patronage. A foundation date for a building and the history of the classes held there are different kinds of evidence. [Abdelhadi al-Tazi and Engin Beksac, TDV: the Qarawiyyin mosque, teaching and architecture](https://islamansiklopedisi.org.tr/karaviyyin-camii)",
       "### Fatima al-Fihri: a founder in tradition and historical debate",
       "The foundation tradition credits Fatima al-Fihri, from a family associated with Kairouan, with devoting inherited wealth to the mosque. It is a powerful account of a woman acting as a patron of learning and religious life. It should be presented as the transmitted foundation tradition, not expanded into an invented contemporary diary or verified childhood biography. [Abdelhadi al-Tazi and Engin Beksac, TDV: the Qarawiyyin mosque, teaching and architecture](https://islamansiklopedisi.org.tr/karaviyyin-camii)",
       "The detailed story is associated with Ibn Abi Zar’s fourteenth-century Rawd al-Qirtas, written centuries after the attributed event. Historian Chafik Benchekroun questions its reliability and argues that Fatima’s historicity is uncertain. His reading of an inscription dated 877 also challenges the familiar account; the inscription’s relationship to the original mosque has itself been debated. [Chafik T. Benchekroun, Al-Masaq (2011): critical study of Idrisid history and the foundation tradition](https://www.academia.edu/6652457/Les_Idrissides_Lhistoire_contre_son_histoire_Al_Masaq_23_3_2011_pp_171_188_)",
       "These arguments should not be turned either into proof of every traditional detail or into a declaration that a modern scholar has conclusively disproved a woman’s existence. The evidence supports attribution and qualification. Al-Qarawiyyin’s documented later scholarly life does not depend on filling the gaps in its founder’s biography with confident invention. [Abdelhadi al-Tazi and Engin Beksac, TDV: the Qarawiyyin mosque, teaching and architecture](https://islamansiklopedisi.org.tr/karaviyyin-camii) [Chafik T. Benchekroun, Al-Masaq (2011): critical study of Idrisid history and the foundation tradition](https://www.academia.edu/6652457/Les_Idrissides_Lhistoire_contre_son_histoire_Al_Masaq_23_3_2011_pp_171_188_)",
       "### What continuity means here",
-      "Guinness recognizes continuity of higher learning; the university’s history describes organizational development and reform. Those statements answer different questions. It is reasonable to explain the institution’s exceptional longevity while avoiding the claim that a modern degree-granting university, with today’s administrative structure, existed unchanged in 859. [Guinness World Records: oldest higher-learning institution](https://www.guinnessworldrecords.com/world-records/oldest-university) [Al-Qarawiyyin University presidency: institutional history](https://uaq.ma/index.php/80-2014-02-01-11-46-25)",
+      "Guinness recognizes continuity of education at al-Qarawiyyin. Its record concerns how long the institution has operated. It does not establish that students in 859 followed today’s university curriculum or received the same qualifications. [Guinness World Records: oldest higher-learning institution](https://www.guinnessworldrecords.com/world-records/oldest-university)",
       "## 2. Al-Azhar, Cairo: 970–972",
       "Al-Azhar’s official account dates the mosque’s construction to 970–972 and distinguishes its later educational development and university reforms in 1961. The early date belongs to the Fatimid mosque’s origin, not the opening of all present faculties. Its long scholarly tradition and modern institutional structure should be described together, without projecting one backwards onto the other. [Al-Azhar: mosque foundation, teaching history and modern university reform](https://azhar.eg/en/Al-Azhar-Mosque/Mosque-News/ArtMID/9560/ArticleID/46011/About-Al-Azhar-Mosque)",
       "## 3. Bologna: the conventional date of 1088",
@@ -9502,10 +9502,6 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "Chafik T. Benchekroun, Al-Masaq (2011): critical study of Idrisid history and the foundation tradition",
         "url": "https://www.academia.edu/6652457/Les_Idrissides_Lhistoire_contre_son_histoire_Al_Masaq_23_3_2011_pp_171_188_"
-      },
-      {
-        "name": "Al-Qarawiyyin University presidency: institutional history",
-        "url": "https://uaq.ma/index.php/80-2014-02-01-11-46-25"
       },
       {
         "name": "Al-Azhar: mosque foundation, teaching history and modern university reform",
@@ -16411,7 +16407,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-27",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -16429,7 +16425,7 @@ export const newsNov15Articles: Article[] = [
     ],
     "content": [
       "Petr Čech’s first competitive ice hockey match ended in a scene football supporters could recognise: a goalkeeper facing a decisive shootout. On October 13, 2019, months after the end of his professional football career, he helped Guildford Phoenix win against a Swindon side and was named man of the match. The setting was new; the responsibility of protecting a goal was familiar. [The Standard, October 13, 2019: Guildford debut](https://www.standard.co.uk/sport/chelsea-legend-petr-cech-stars-ice-hockey-debut-for-guildford-phoenix-a4260471.html)",
-      "It was the beginning of a genuine second sporting chapter. Čech went on to play for several British hockey clubs, contribute to a Guildford treble and make a brief professional appearance with Belfast Giants. The career is remarkable precisely when its scale is kept clear: lower-tier competitive hockey and later Elite League opportunities, rather than an invented move into the NHL. [Chelmsford Chieftains: 2022/23 signing and Guildford treble](https://www.chelmsfordchieftains.com/News/NewsReport/1) [Belfast Giants, November 26, 2023: report of professional debut](https://www.belfastgiants.com/news/five-star-giants-break-losing-streak-with-victory-over-clan) [England Ice Hockey, December 5, 2025: Haringey signing](https://englandicehockey.com/ex-chelsea-and-arsenal-goalkeeper-petr-cech-finds-new-home-in-nihl/)",
+      "Čech’s first hockey season began with Guildford Phoenix. By 2021/22 he was part of a team that won three trophies. His brief appearance for Belfast Giants came later, in 2023. [Belfast Giants, November 26, 2023: report of professional debut](https://www.belfastgiants.com/news/five-star-giants-break-losing-streak-with-victory-over-clan) [England Ice Hockey, December 5, 2025: Haringey signing](https://englandicehockey.com/ex-chelsea-and-arsenal-goalkeeper-petr-cech-finds-new-home-in-nihl/)",
       "## How did Petr Čech become an ice hockey player?",
       "Čech retired from professional football at the end of the 2018/19 season, then joined Guildford in October. England Ice Hockey’s account explains that he had played hockey as a youngster before focusing on football. His move was therefore a return to an early interest, undertaken after a career that had required years of specialisation in another sport. [England Ice Hockey, December 5, 2025: Haringey signing](https://englandicehockey.com/ex-chelsea-and-arsenal-goalkeeper-petr-cech-finds-new-home-in-nihl/) [Premier League, January 15, 2019: retirement announcement](https://www.premierleague.com/en/news/975480)",
       "[[VENTURES27_615]]",
@@ -16440,10 +16436,10 @@ export const newsNov15Articles: Article[] = [
       "The most interesting part of the transition is that both identities could exist together. Čech could bring the concentration and preparation of an elite footballer while accepting instruction in a different sporting environment. His established reputation gave the experiment visibility. It could not make the unfamiliar movements disappear.",
       "That helps explain why the Guildford debut mattered beyond its result. It gave a famous former player an ordinary sporting test: train, join an existing team and perform when selected. The shootout provided a memorable ending, but the willingness to enter competition was the more lasting decision.",
       "## Guildford was more than a one-match appearance",
-      "The October 2019 debut is sometimes remembered as a celebrity novelty. The subsequent record shows a longer commitment. Chelmsford’s own announcement for the 2022/23 season describes Čech arriving after a successful Guildford campaign in which the Phoenix won a treble. The achievement belonged to that team and its level of competition. [Chelmsford Chieftains: 2022/23 signing and Guildford treble](https://www.chelmsfordchieftains.com/News/NewsReport/1)",
+      "The dates in England Ice Hockey’s account put the treble in perspective. Čech joined Guildford in October 2019. The three trophies came in the 2021/22 season, more than two years after that debut. [England Ice Hockey, December 5, 2025: Haringey signing](https://englandicehockey.com/ex-chelsea-and-arsenal-goalkeeper-petr-cech-finds-new-home-in-nihl/)",
       "A treble should therefore be reported without borrowing the prestige of a different league. Its importance lies in Čech participating in a continuing club project, with teammates and seasonal objectives, rather than merely posing in hockey equipment. The period also makes clear that his second career cannot be reduced to the first viral video.",
       "### Chelmsford and Oxford extended the route",
-      "Chelmsford Chieftains and Oxford City Stars followed Guildford in his British hockey story. England Ice Hockey’s later profile records that sequence. Moving between these clubs placed him within the sport’s own network of selection, training and team needs, where his football identity was useful publicity but not the only reason a goalkeeper was required. [Chelmsford Chieftains: 2022/23 signing and Guildford treble](https://www.chelmsfordchieftains.com/News/NewsReport/1) [England Ice Hockey, December 5, 2025: Haringey signing](https://englandicehockey.com/ex-chelsea-and-arsenal-goalkeeper-petr-cech-finds-new-home-in-nihl/)",
+      "After Guildford, Čech played for Chelmsford Chieftains and then Oxford City Stars. [England Ice Hockey, December 5, 2025: Haringey signing](https://englandicehockey.com/ex-chelsea-and-arsenal-goalkeeper-petr-cech-finds-new-home-in-nihl/)",
       "It is more accurate to describe these as stages in a club career than as an uninterrupted climb towards global hockey stardom. Team roles and opportunities vary. A short-term requirement for experienced cover is a different proposition from being signed as a permanent first-choice player in a top league.",
       "## What happened with Belfast Giants?",
       "Belfast’s report, published on November 26, 2023, describes a late appearance in a 5–1 victory over Glasgow Clan. Čech replaced Tyler Beskorowany near the end; the starting netminder was credited with the win. The occasion marked Čech’s professional debut, but it was a brief contribution to a match the Giants were already winning. [Belfast Giants, November 26, 2023: report of professional debut](https://www.belfastgiants.com/news/five-star-giants-break-losing-streak-with-victory-over-clan)",
@@ -16469,10 +16465,6 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "The Standard, October 13, 2019: Guildford debut",
         "url": "https://www.standard.co.uk/sport/chelsea-legend-petr-cech-stars-ice-hockey-debut-for-guildford-phoenix-a4260471.html"
-      },
-      {
-        "name": "Chelmsford Chieftains: 2022/23 signing and Guildford treble",
-        "url": "https://www.chelmsfordchieftains.com/News/NewsReport/1"
       },
       {
         "name": "Belfast Giants, November 26, 2023: report of professional debut",

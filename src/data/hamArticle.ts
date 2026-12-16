@@ -9,7 +9,7 @@ export const hamArticle: Article = {
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-16",
-  "lastUpdated": "2026-10-16",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "10 min read",
@@ -46,7 +46,7 @@ export const hamArticle: Article = {
     "Photographs taken on launch day show biological sensors attached to Ham while handlers prepared him. Monitoring bodily responses alongside his lever operations allowed investigators to connect behavior with the physical stresses of flight. The sensors and task records were evidence about a particular animal on a particular journey. They were never a guarantee that every human body, every spacecraft system or a much longer mission would behave the same way. [NASA biological-monitoring photograph](https://commons.wikimedia.org/wiki/File:Ham_with_bio-sensors_attached.jpg)",
     "His survival and continued responses were meaningful results. Their limits matter just as much. A correct lever movement does not measure comfort, freedom from distress or consent. Nor does a photograph of a chimpanzee's face establish happiness. Reading the mission carefully requires holding the technical finding and the animal's vulnerability together, rather than using one to erase the other.",
     "## Trouble above Earth, danger on the ocean",
-    "The flight did not follow its intended trajectory. NASA's project review describes propellant depletion triggering the abort sequence before the relevant cutoff protections had changed state. The escape system added velocity, and the spacecraft overshot its intended landing area by approximately 110 nautical miles. The successful recovery therefore should not be mistaken for an entirely successful performance by the launch vehicle. [Mercury project review](https://sma.nasa.gov/SignificantIncidents/assets/1.-project-review.pdf)",
+    "The Smithsonian’s National Air and Space Museum compares the planned flight with the actual one. The capsule reached 157 miles above Earth instead of the planned 115. It landed 422 miles downrange instead of 290. The second pair of figures tells recovery crews where to look for the capsule at sea. [Smithsonian National Air and Space Museum, Ham’s flight and capsule](https://airandspace.si.edu/stories/editorial/mercury-primate-capsule-and-ham-astrochimp)",
     "Reentry imposed a peak deceleration of about 14.7 times Earth's gravity. After splashdown, water entered the spacecraft, although Ham remained protected inside his own enclosure. Recovery crews brought him back alive. The mission demonstrated that a trained primate could continue working during this short spaceflight, while simultaneously exposing problems that engineers had to address before putting a person aboard. [NASA mission analysis](https://www.nasa.gov/wp-content/uploads/2023/04/sp-4537.pdf)",
     "## The road to Alan Shepard",
     "NASA's launch-vehicle history connects the MR-2 problems with the decision to fly another uncrewed booster-development test. That flight, Mercury-Redstone BD, succeeded on March 24, 1961. Shepard followed on May 5 aboard Freedom 7. Ham was part of the evidence behind that achievement, alongside extensive ground testing, engineering revisions and other flights. Saying that he alone made human spaceflight possible would exaggerate both the experiment and its place in a collective program. [Mercury-Redstone development history](https://www.nasa.gov/history/mercury-redstone-launch-vehicle/)",
@@ -100,8 +100,8 @@ export const hamArticle: Article = {
       "url": "https://commons.wikimedia.org/wiki/File:Ham_with_bio-sensors_attached.jpg"
     },
     {
-      "name": "Mercury project review",
-      "url": "https://sma.nasa.gov/SignificantIncidents/assets/1.-project-review.pdf"
+      "url": "https://airandspace.si.edu/stories/editorial/mercury-primate-capsule-and-ham-astrochimp",
+      "name": "Smithsonian National Air and Space Museum, Ham’s flight and capsule"
     },
     {
       "name": "Mercury-Redstone development history",

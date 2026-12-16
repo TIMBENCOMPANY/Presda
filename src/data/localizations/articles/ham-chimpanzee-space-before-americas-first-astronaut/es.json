@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-10-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ham-hero.png",
     "alt": "Reconstrucción asistida por IA de un chimpancé preparado junto a una cápsula espacial imaginada."
@@ -109,7 +109,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El vuelo no siguió la trayectoria prevista. El informe técnico de Mercury describe cómo el agotamiento del propelente activó la secuencia de aborto antes de que cambiaran de estado las protecciones de corte correspondientes. El sistema de escape añadió velocidad y la cápsula sobrepasó la zona de amerizaje prevista en aproximadamente 110 millas náuticas. El rescate exitoso no equivale, por tanto, a un funcionamiento enteramente satisfactorio del lanzador. [NASA: informe técnico de Mercury](https://sma.nasa.gov/SignificantIncidents/assets/1.-project-review.pdf)"
+      "text": "El Museo Nacional del Aire y el Espacio del Smithsonian compara el vuelo previsto con el real. La cápsula alcanzó 157 millas de altitud en lugar de las 115 previstas. Amerizó a 422 millas del punto de partida en la dirección del vuelo en vez de a 290. Esta segunda medida indica dónde debían buscarla los equipos de rescate. [Museo Nacional del Aire y el Espacio del Smithsonian, vuelo y cápsula de Ham](https://airandspace.si.edu/stories/editorial/mercury-primate-capsule-and-ham-astrochimp)"
     },
     {
       "type": "paragraph",
@@ -206,8 +206,8 @@
       "url": "https://commons.wikimedia.org/wiki/File:Ham_with_bio-sensors_attached.jpg"
     },
     {
-      "label": "NASA: informe técnico de Mercury",
-      "url": "https://sma.nasa.gov/SignificantIncidents/assets/1.-project-review.pdf"
+      "url": "https://airandspace.si.edu/stories/editorial/mercury-primate-capsule-and-ham-astrochimp",
+      "label": "Museo Nacional del Aire y el Espacio del Smithsonian, vuelo y cápsula de Ham"
     },
     {
       "label": "NASA: desarrollo de Redstone",

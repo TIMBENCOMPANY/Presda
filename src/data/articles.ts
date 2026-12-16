@@ -2240,7 +2240,7 @@ export const articles: Article[] = [
       "Distilled alcohol circulated in medical and technical settings before large commercial markets for spirits developed. European wine-distilling traditions helped establish brandy and other eaux-de-vie. As trade expanded, a concentrated product could travel through different markets from the wine used to make it. The chronology is regional and uneven, not one moment when the whole world switched from beer to liquor. [European Review: Wine and France, a brief history](https://www.cambridge.org/core/journals/european-review/article/wine-and-france-a-brief-history/7CB9F6C094C3833A05FE519132BBF551)",
       "## WHISKY, VODKA, GIN AND RUM: DIFFERENT ROUTES TO THE MODERN BAR",
       "Scotland’s exchequer records contain a famous reference to whisky production in 1494. It is an archival landmark, not a birth certificate proving that nobody distilled grain earlier. The history of whisky includes regional traditions, later commercial organization and changing regulation; a surviving record establishes what was documented, not an exclusive claim to invention. [National Records of Scotland: Exchequer records and whisky in 1494](https://www.nrscotland.gov.uk/learning-and-events/research-guides/exchequer-records/)",
-      "Vodka illustrates how a drink becomes entangled with national history. The Vodka Museum’s Polish exhibition follows changing production, industrial development and state involvement, including the State Alcohol Monopoly. It is more useful to examine such institutions than to imagine that one named inventor created the entire later category. [Vodka Museum: Main historical exhibition](https://muzeumwodki.pl/en/main-exhibition/)",
+      "The Polish Vodka Museum in Warsaw occupies a former rectification plant. The building itself documents the industrial side of the story. Its exhibition also looks back at agricultural distilleries. Neither the location of a museum nor the age of its building can settle who first made a drink. [Polish Vodka Museum, Warsaw, exhibition setting](https://muzeumpolskiejwodki.pl/en/tours-and-tasting/standard/)",
       "Gin’s English expansion shows how policy could transform consumption. London Museum traces the eighteenth-century Gin Craze through cheap supply, taxes, availability and attempts at control. Hogarth’s Gin Lane, published in 1751, belongs to that conflict. Its nightmare streets were a persuasive image, not a neutral survey of every London household. The episode combined real harm with judgments about poverty, gender and public order. [London Museum: The eighteenth-century Gin Craze](https://www.londonmuseum.org.uk/collections/london-stories/gin-craze-ruin-1700s-london/)",
       "Rum followed another route. Caribbean sugar production generated materials that could be fermented and distilled, making the spirit part of a plantation economy. Its history cannot be separated from the people compelled to work within that system. [Smithsonian National Museum of American History: Rum](https://americanhistory.si.edu/explore/exhibitions/on-the-water/online/living-atlantic-world/new-tastes-new-trades/rum)",
       "These traditions did not replace the world’s fermented drinks. Wine, beer, sake, chicha and other beverages continued alongside increasingly varied spirits. A modern drinks shelf hides histories that developed through different crops, technologies, laws and distributions of power.",
@@ -2406,8 +2406,8 @@ export const articles: Article[] = [
         "url": "https://www.nrscotland.gov.uk/learning-and-events/research-guides/exchequer-records/"
       },
       {
-        "name": "Vodka Museum: Main historical exhibition",
-        "url": "https://muzeumwodki.pl/en/main-exhibition/"
+        "url": "https://muzeumpolskiejwodki.pl/en/tours-and-tasting/standard/",
+        "name": "Polish Vodka Museum, Warsaw, exhibition setting"
       },
       {
         "name": "London Museum: The eighteenth-century Gin Craze",
