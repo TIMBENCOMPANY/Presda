@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-11",
     "terminologyChecked": true
   },
-  "title": "MÁS ALLÁ DEL LUJO: LOS HOTELES MÁS SINGULARES DEL MUNDO",
+  "title": "Hoteles singulares y costes de la estancia",
   "seoTitle": "10 hoteles extraordinarios: precios verificados y consejos",
   "description": "Iglús de cristal, suites submarinas, habitaciones de hielo y cápsulas suspendidas. Diez alojamientos con fotos oficiales, tarifas fechadas y consejos.",
   "excerpt": "Iglús de cristal, suites submarinas, habitaciones de hielo y cápsulas suspendidas. Diez alojamientos con fotos oficiales, tarifas fechadas y consejos.",
   "headlineHighlights": {
-    "red": "HOTELES",
-    "gold": ""
+    "red": "Hoteles singulares",
+    "gold": "costes"
   },
   "keywords": [
     "hoteles singulares",
@@ -28,7 +28,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/unique-hotels-aurora-glass-igloo-ai.png",
     "alt": "Ilustración editorial generada por IA de un iglú de cristal de lujo a la derecha, bajo una aurora en un paisaje nevado imaginario"
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los equivalentes en dólares se redondean para planificar. La tabla del Banco Central Europeo del 9 de octubre de 2026 ofrece 1,1206 USD y 11,1675 SEK por euro. Las coronas se dividen primero por 11,1675 y después se multiplican por 1,1206. Las comisiones bancarias y la conversión final del hotel pueden variar. Cuando no pudimos establecer un precio actual, lo indicamos: una pregunta pendiente resulta más útil que una tarifa antigua presentada como ganga. Se excluyen viajes internacionales y extras no incluidos expresamente. [BCE: tipos de referencia, 9 de octubre de 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.fr.html)"
+      "text": "Los equivalentes en dólares se redondean para planificar. La tabla del Banco Central Europeo del 9 de octubre de 2026 ofrece 1,1206 USD y 11,1675 SEK por euro. Las coronas se dividen primero por 11,1675 y después se multiplican por 1,1206. Las comisiones bancarias y la conversión final del hotel pueden variar. Cuando no pudimos establecer un precio actual, lo indicamos: una pregunta pendiente resulta más útil que una tarifa antigua presentada como ganga. Se excluyen viajes internacionales y extras no incluidos expresamente. [Banco Central Europeo, tipos de referencia del 9 de octubre de 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.fr.html)"
     },
     {
       "type": "heading",
@@ -249,7 +249,7 @@
   ],
   "sources": [
     {
-      "label": "BCE: tipos de referencia, 9 de octubre de 2026",
+      "label": "Banco Central Europeo, tipos de referencia del 9 de octubre de 2026",
       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.fr.html"
     },
     {

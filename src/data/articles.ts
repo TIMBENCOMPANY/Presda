@@ -5346,18 +5346,18 @@ export const articles: Article[] = [
   {
     "id": "115",
     "slug": "bermuda-triangle-ships-planes-mystery-reality",
-    "title": "THE BERMUDA TRIANGLE: WHAT REALLY HAPPENED TO THE SHIPS AND PLANES THAT VANISHED?",
+    "title": "The Bermuda Triangle and the Evidence on Disappearances",
     "seoTitle": "Bermuda Triangle: What Happened to Missing Ships and Planes?",
     "metaDescription": "Investigate the Bermuda Triangle through Flight 19, USS Cyclops, Star Tiger and Star Ariel. What is documented, what is plausible, and what remains unresolved?",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "THE BERMUDA TRIANGLE",
-      "gold": "VANISHED"
+      "red": "Bermuda Triangle",
+      "gold": "Disappearances"
     },
     "excerpt": "Real disappearances, incomplete evidence and a legend that grew around them. The case files reveal a more complicated story than either a supernatural mystery or a single neat solution.",
     "category": "World",
     "date": "2026-09-20",
-    "lastUpdated": "2026-09-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/bermuda-Triangle-ships-planes.png",
     "coverAlt": "Artistic illustration of a ship in rough seas and aircraft above and below the water, evoking Bermuda Triangle mythology rather than a documented incident",

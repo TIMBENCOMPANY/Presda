@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const uniqueHotelsArticle: Article = {
   "id": "237",
   "slug": "beyond-luxury-world-most-unique-hotels",
-  "title": "BEYOND LUXURY: THE WORLD'S MOST UNIQUE HOTELS",
+  "title": "Unusual Hotels and the Practical Costs of Staying There",
   "seoTitle": "10 Unique Hotels Worldwide: Verified Rates & Travel Guide",
   "metaDescription": "Explore glass igloos, underwater suites, ice rooms and cliffside capsules. Ten extraordinary stays with official photos, dated rates and practical advice.",
   "excerpt": "Explore glass igloos, underwater suites, ice rooms and cliffside capsules. Ten extraordinary stays with official photos, dated rates and practical advice.",
   "category": "Travel",
   "schemaType": "Article",
   "date": "2026-10-11",
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "13 min read",
   "headlineHighlights": {
-    "red": "UNIQUE HOTELS",
-    "gold": ""
+    "red": "Unusual Hotels",
+    "gold": "Costs"
   },
   "coverImage": "/articles/unique-hotels-aurora-glass-igloo-ai.png",
   "coverAlt": "AI-generated editorial illustration of a luxury glass igloo on the right beneath an aurora in an imagined snowy landscape",

@@ -9,11 +9,11 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "Triangle des Bermudes : qu’est-il vraiment arrivé aux navires et avions disparus ?",
+  "title": "Le triangle des Bermudes et les données sur les disparitions",
   "excerpt": "Des disparitions réelles, des preuves incomplètes et une légende construite autour d’elles. Les dossiers révèlent une histoire plus complexe qu’un mystère surnaturel ou qu’une solution unique et définitive.",
   "headlineHighlights": {
-    "red": "Triangle des Bermudes",
-    "gold": "navires et avions disparus"
+    "red": "triangle des Bermudes",
+    "gold": "disparitions"
   },
   "seoTitle": "Triangle des Bermudes : disparitions, preuves et explications",
   "description": "Vol 19, USS Cyclops, Star Tiger et autres disparitions : ce que les enquêtes établissent sur le triangle des Bermudes et ce qui reste sans réponse.",
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Selon la NOAA, il n’a pas été démontré que les disparitions mystérieuses soient plus fréquentes ici que dans d’autres vastes zones océaniques très fréquentées. Cette conclusion porte sur le phénomène supposé, pas sur la résolution de chaque accident pris individuellement. Garder ces questions séparées est essentiel pour comprendre le triangle des Bermudes. [NOAA : qu’est-ce que le triangle des Bermudes ?](https://oceanservice.noaa.gov/facts/bermudatri.html)"
+      "text": "Selon la NOAA, il n’a pas été démontré que les disparitions mystérieuses soient plus fréquentes ici que dans d’autres vastes zones océaniques très fréquentées. Cette conclusion porte sur le phénomène supposé, pas sur la résolution de chaque accident pris individuellement. Garder ces questions séparées est essentiel pour comprendre le triangle des Bermudes. [NOAA, les disparitions dans le triangle des Bermudes](https://oceanservice.noaa.gov/facts/bermudatri.html)"
     },
     {
       "type": "paragraph",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La NOAA précise que le triangle n’a pas de limites officiellement définies et que son nom n’est pas reconnu comme appellation géographique officielle par l’U.S. Board on Geographic Names. Sa superficie dépend donc du contour choisi par l’auteur. Donner une surface exacte sans définir ce contour crée une fausse précision. [NOAA : qu’est-ce que le triangle des Bermudes ?](https://oceanservice.noaa.gov/facts/bermudatri.html)"
+      "text": "La NOAA précise que le triangle n’a pas de limites officiellement définies et que son nom n’est pas reconnu comme appellation géographique officielle par l’U.S. Board on Geographic Names. Sa superficie dépend donc du contour choisi par l’auteur. Donner une surface exacte sans définir ce contour crée une fausse précision. [NOAA, les disparitions dans le triangle des Bermudes](https://oceanservice.noaa.gov/facts/bermudatri.html)"
     },
     {
       "type": "paragraph",
@@ -281,7 +281,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les éruptions de méthane sont parfois proposées comme une solution d’apparence naturelle. La NOAA les mentionne parmi les explications avancées tout en distinguant plausibilité scientifique et preuves. Aucune des conclusions d’enquête citées ici n’établit un dégagement de méthane comme cause des pertes examinées. [NOAA : qu’est-ce que le triangle des Bermudes ?](https://oceanservice.noaa.gov/facts/bermudatri.html)"
+      "text": "Les éruptions de méthane sont parfois proposées comme une solution d’apparence naturelle. La NOAA les mentionne parmi les explications avancées tout en distinguant plausibilité scientifique et preuves. Aucune des conclusions d’enquête citées ici n’établit un dégagement de méthane comme cause des pertes examinées. [NOAA, les disparitions dans le triangle des Bermudes](https://oceanservice.noaa.gov/facts/bermudatri.html)"
     },
     {
       "type": "paragraph",
@@ -417,7 +417,7 @@
     },
     {
       "type": "paragraph",
-      "text": "[NOAA : qu’est-ce que le triangle des Bermudes ?](https://oceanservice.noaa.gov/facts/bermudatri.html)"
+      "text": "[NOAA, les disparitions dans le triangle des Bermudes](https://oceanservice.noaa.gov/facts/bermudatri.html)"
     },
     {
       "type": "paragraph",
@@ -494,7 +494,7 @@
   ],
   "sources": [
     {
-      "label": "NOAA : qu’est-ce que le triangle des Bermudes ?",
+      "label": "NOAA, les disparitions dans le triangle des Bermudes",
       "url": "https://oceanservice.noaa.gov/facts/bermudatri.html"
     },
     {

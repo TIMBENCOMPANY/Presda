@@ -10,9 +10,9 @@
     "terminologyChecked": true
   },
   "title": "BepiColombo : la mission européenne et japonaise vers Mercure",
-  "seoTitle": "BepiColombo : arrivée à Mercure et objectifs scientifiques",
-  "description": "BepiColombo approche de Mercure. Deux orbiteurs, une capture prévue en novembre 2026 et des observations dès avril 2027 pour explorer les énigmes de la planète.",
-  "excerpt": "BepiColombo approche de Mercure. Deux orbiteurs, une capture prévue en novembre 2026 et des observations dès avril 2027 pour explorer les énigmes de la planète.",
+  "seoTitle": "BepiColombo en orbite autour de Mercure, la séparation de Mio",
+  "description": "BepiColombo est entrée en orbite autour de Mercure en novembre 2026. Mio s’est séparée en décembre. Pourquoi étudier la même planète depuis deux orbites ?",
+  "excerpt": "BepiColombo est entrée en orbite autour de Mercure en novembre 2026. Mio s’est séparée en décembre. Pourquoi étudier la même planète depuis deux orbites ?",
   "headlineHighlights": {
     "red": "BepiColombo",
     "gold": "vers Mercure"
@@ -21,11 +21,11 @@
     "BepiColombo",
     "vers Mercure"
   ],
-  "searchIntent": "BepiColombo approche de Mercure. Deux orbiteurs, une capture prévue en novembre 2026 et des observations dès avril 2027 pour explorer les énigmes de la planète.",
+  "searchIntent": "BepiColombo est entrée en orbite autour de Mercure en novembre 2026. Mio s’est séparée en décembre. Pourquoi étudier la même planète depuis deux orbites ?",
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-27",
-  "updatedAt": "2026-10-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bepicolombo-mercury-esa-jaxa-ai-editorial.webp",
     "alt": "Illustration conceptuelle IA d’une sonde approchant de Mercure sous la lumière solaire"
@@ -37,7 +37,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Au 27 octobre 2026, la mission conjointe de l’Agence spatiale européenne et de l’agence japonaise JAXA approche de Mercure, sans encore occuper ses orbites scientifiques définitives. Les mises à jour d’ESA prévoient la capture le 21 novembre 2026, la séparation des deux orbiteurs les 9 et 10 décembre, puis les opérations scientifiques régulières à partir d’avril 2027. Ce sont des étapes prévues, pas des réussites déjà acquises. [Source: www.esa.int (1)](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury)"
+      "text": "Les deux sondes de BepiColombo sont désormais en orbite autour de Mercure. Les engins européen et japonais sont arrivés ensemble, puis se sont séparés le 10 décembre 2026, heure du Japon. Ces deux étapes expliquent les différentes dates associées à leur arrivée. [JAXA, séparation de Mio](https://www.isas.jaxa.jp/en/topics/004721.html) [ESA, étapes de l’arrivée](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury)"
     },
     {
       "type": "heading",
@@ -77,19 +77,19 @@
     },
     {
       "type": "heading",
-      "text": "Où en est la mission en octobre 2026 ?"
+      "text": "De l’arrivée à deux orbiteurs autonomes"
     },
     {
       "type": "paragraph",
-      "text": "ESA annonce la séparation réussie du module de transfert le 3 septembre 2026. Cet élément fournissait propulsion et puissance pendant la croisière interplanétaire. Son départ marque une transition, tandis que les deux orbiteurs scientifiques restent associés pour la phase suivante. Une séparation réussie ne doit pas être confondue avec une insertion réussie autour de Mercure."
+      "text": "Le module de transfert s’est détaché le 3 septembre 2026. Les deux sondes scientifiques sont restées solidaires. Selon la JAXA, elles se sont placées en orbite autour de Mercure le 22 novembre 2026, heure du Japon. [JAXA, mise en orbite autour de Mercure](https://www.isas.jaxa.jp/en/topics/004702.html)"
     },
     {
       "type": "subheading",
-      "text": "La capture ouvre une nouvelle séquence"
+      "text": "Le premier signal de Mio après la séparation"
     },
     {
       "type": "paragraph",
-      "text": "La capture prévue le 21 novembre sera suivie d’autres manœuvres et du déploiement des deux orbiteurs. Avril 2027 reste l’objectif publié pour la science régulière. Une chronologie rigoureuse distingue donc arrivée, séparation et observations scientifiques. Affirmer que la sonde réalise déjà un relevé orbital complet en octobre effacerait plusieurs étapes délicates encore à venir."
+      "text": "Mio s’est détachée de la sonde européenne Mercury Planetary Orbiter le 10 décembre à 7 h 47 au Japon. Il était alors 22 h 47 UTC le 9 décembre. La JAXA a ensuite reçu un signal radio émis par l’antenne à gain moyen de Mio. [JAXA, séparation de Mio](https://www.isas.jaxa.jp/en/topics/004721.html)"
     },
     {
       "type": "heading",
@@ -138,7 +138,7 @@
   ],
   "sources": [
     {
-      "label": "Référence en anglais · ESA: latest arrival updates",
+      "label": "ESA, étapes de l’arrivée",
       "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
     },
     {
@@ -160,6 +160,14 @@
     {
       "label": "Référence en anglais · NASA: Mercury facts",
       "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+      "label": "JAXA, séparation de Mio",
+      "url": "https://www.isas.jaxa.jp/en/topics/004721.html"
+    },
+    {
+      "label": "JAXA, mise en orbite autour de Mercure",
+      "url": "https://www.isas.jaxa.jp/en/topics/004702.html"
     }
   ],
   "faq": []

@@ -9,11 +9,11 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "Triángulo de las Bermudas: ¿qué ocurrió con los barcos y aviones desaparecidos?",
+  "title": "El triángulo de las Bermudas y los datos sobre desapariciones",
   "excerpt": "Desapariciones reales, pruebas incompletas y una leyenda que creció a su alrededor. Los expedientes revelan una historia más compleja que un misterio sobrenatural o una solución única y sencilla.",
   "headlineHighlights": {
-    "red": "Triángulo de las Bermudas",
-    "gold": "desaparecidos"
+    "red": "triángulo de las Bermudas",
+    "gold": "desapariciones"
   },
   "seoTitle": "Triángulo de las Bermudas: desapariciones, pruebas y mitos",
   "description": "Vuelo 19, USS Cyclops, Star Tiger y Star Ariel: qué se sabe de las desapariciones del Triángulo de las Bermudas y qué sigue sin resolverse.",
@@ -46,7 +46,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La NOAA considera que no se ha demostrado una mayor frecuencia de desapariciones misteriosas aquí que en otras grandes regiones oceánicas muy transitadas. Esa conclusión se refiere al supuesto patrón, no afirma que todos los accidentes individuales estén resueltos. Separar ambas preguntas es la clave para comprender el Triángulo de las Bermudas. [NOAA: ¿qué es el Triángulo de las Bermudas?](https://oceanservice.noaa.gov/facts/bermudatri.html)"
+      "text": "La NOAA considera que no se ha demostrado una mayor frecuencia de desapariciones misteriosas aquí que en otras grandes regiones oceánicas muy transitadas. Esa conclusión se refiere al supuesto patrón, no afirma que todos los accidentes individuales estén resueltos. Separar ambas preguntas es la clave para comprender el Triángulo de las Bermudas. [NOAA, desapariciones en el triángulo de las Bermudas](https://oceanservice.noaa.gov/facts/bermudatri.html)"
     },
     {
       "type": "paragraph",
@@ -62,7 +62,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La NOAA señala que no tiene límites oficiales y que la Junta de Nombres Geográficos de Estados Unidos no lo reconoce como nombre geográfico oficial. Su tamaño depende, por tanto, del contorno que elija cada autor. Dar una superficie exacta sin definirlo crea una falsa precisión. [NOAA: ¿qué es el Triángulo de las Bermudas?](https://oceanservice.noaa.gov/facts/bermudatri.html)"
+      "text": "La NOAA señala que no tiene límites oficiales y que la Junta de Nombres Geográficos de Estados Unidos no lo reconoce como nombre geográfico oficial. Su tamaño depende, por tanto, del contorno que elija cada autor. Dar una superficie exacta sin definirlo crea una falsa precisión. [NOAA, desapariciones en el triángulo de las Bermudas](https://oceanservice.noaa.gov/facts/bermudatri.html)"
     },
     {
       "type": "paragraph",
@@ -282,7 +282,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las liberaciones de metano también se presentan a veces como una solución de apariencia natural. La NOAA las incluye entre las propuestas, distinguiendo plausibilidad científica y pruebas. Ninguna conclusión de las investigaciones citadas aquí establece una liberación de metano como causa de estas pérdidas. [NOAA: ¿qué es el Triángulo de las Bermudas?](https://oceanservice.noaa.gov/facts/bermudatri.html)"
+      "text": "Las liberaciones de metano también se presentan a veces como una solución de apariencia natural. La NOAA las incluye entre las propuestas, distinguiendo plausibilidad científica y pruebas. Ninguna conclusión de las investigaciones citadas aquí establece una liberación de metano como causa de estas pérdidas. [NOAA, desapariciones en el triángulo de las Bermudas](https://oceanservice.noaa.gov/facts/bermudatri.html)"
     },
     {
       "type": "paragraph",
@@ -418,7 +418,7 @@
     },
     {
       "type": "paragraph",
-      "text": "[NOAA: ¿qué es el Triángulo de las Bermudas?](https://oceanservice.noaa.gov/facts/bermudatri.html)"
+      "text": "[NOAA, desapariciones en el triángulo de las Bermudas](https://oceanservice.noaa.gov/facts/bermudatri.html)"
     },
     {
       "type": "paragraph",
@@ -495,7 +495,7 @@
   ],
   "sources": [
     {
-      "label": "NOAA: ¿qué es el Triángulo de las Bermudas?",
+      "label": "NOAA, desapariciones en el triángulo de las Bermudas",
       "url": "https://oceanservice.noaa.gov/facts/bermudatri.html"
     },
     {

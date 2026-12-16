@@ -248,13 +248,13 @@ export const natureCultureOct27Articles: Article[] = [
     "id": "345",
     "slug": "bepicolombo-europe-japan-mission-mercury",
     "title": "BepiColombo: Europe and Japan's Mission to Mercury",
-    "seoTitle": "BepiColombo: Mercury Mission, November 2026 Arrival and Science",
-    "metaDescription": "ESA and JAXA's BepiColombo approaches Mercury. Explore the two orbiters, the planned November 2026 capture, April 2027 science and the planet's unsolved puzzles.",
-    "excerpt": "ESA and JAXA's BepiColombo approaches Mercury. Explore the two orbiters, the planned November 2026 capture, April 2027 science and the planet's unsolved puzzles.",
+    "seoTitle": "BepiColombo at Mercury, From Orbit Insertion to Mio’s Separation",
+    "metaDescription": "BepiColombo entered Mercury orbit in November 2026. Japan’s Mio separated in December. Learn why the two spacecraft study the same planet from different orbits.",
+    "excerpt": "BepiColombo entered Mercury orbit in November 2026. Japan’s Mio separated in December. Learn why the two spacecraft study the same planet from different orbits.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-10-27",
-    "lastUpdated": "2026-10-27",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
@@ -271,7 +271,7 @@ export const natureCultureOct27Articles: Article[] = [
     ],
     "content": [
       "Mercury looks close to the Sun and far from everyday experience. Reaching it is not simply a matter of pointing a spacecraft inward: the vehicle must lose enough orbital energy to remain beside a small planet deep in the Sun's gravitational field. BepiColombo's long journey is an exercise in controlled arrival, not a race across the shortest distance.",
-      "As of 27 October 2026, the joint European Space Agency and Japan Aerospace Exploration Agency mission is approaching Mercury, not yet operating in its final science orbits. ESA's arrival updates schedule capture for 21 November 2026, separation of the two scientific orbiters for 9–10 December and routine science from April 2027. These are planned milestones, not completed achievements. [ESA: latest arrival updates](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury)",
+      "Both BepiColombo spacecraft are now orbiting Mercury. The European and Japanese orbiters arrived joined together, then separated on December 10, 2026, Japan time. This distinction explains why the mission has two arrival milestones. [JAXA, separation of Mio](https://www.isas.jaxa.jp/en/topics/004721.html) [ESA, arrival updates](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury)",
       "## One mission, two complementary observatories",
       "BepiColombo carries ESA's Mercury Planetary Orbiter, or MPO, and JAXA's Mercury Magnetospheric Orbiter, known as Mio. MPO will investigate the planet's surface, composition and interior; Mio will examine its magnetic environment and surrounding plasma. Using two observatories makes it possible to study different parts of an interacting system rather than expecting one spacecraft to measure everything from one position. [NASA: BepiColombo mission overview](https://science.nasa.gov/mission/bepicolombo/)",
       "### What Japan's Mio brings",
@@ -281,10 +281,10 @@ export const natureCultureOct27Articles: Article[] = [
       "## Why getting nearer the Sun takes so long",
       "The mission launched on 20 October 2018 from Europe's Spaceport on an Ariane 5. Its route combined propulsion with nine planetary flybys: one of Earth, two of Venus and six of Mercury. These encounters reshaped the trajectory rather than serving as sightseeing stops. The final Mercury flyby occurred on 8 January 2025.",
       "A spacecraft departing Earth already carries Earth's motion around the Sun. It cannot become a Mercury orbiter merely by falling inward; arrival speed and direction must be suitable for capture. Solar-electric propulsion and repeated gravity assists allow the mission to change that motion gradually. The difficulty is matching an orbit, not simply covering kilometres. [Spanish Space Agency: BepiColombo's approach](https://www.aee.gob.es/Noticias/2026/septiembre/bepi-colombo.html)",
-      "## Where the mission stands in October 2026",
-      "ESA reports that the Mercury Transfer Module separated successfully on 3 September 2026. This was the propulsion and power element used during the interplanetary cruise. Its departure marked a transition in the mission, while the two scientific orbiters remained together for the next phase. A successful separation should not be confused with successful Mercury orbit insertion.",
-      "### Capture is the beginning of another sequence",
-      "The planned 21 November capture is followed by further manoeuvres and the deployment of separate orbiters. April 2027 is the published target for routine science. A responsible mission timeline therefore distinguishes arrival, separation and scientific operations. Describing the spacecraft as already delivering a full orbital survey in October would skip several difficult steps that still lie ahead.",
+      "## From arrival to two independent orbiters",
+      "The transfer module detached on September 3, 2026. The two science spacecraft remained connected. JAXA dates their insertion into orbit around Mercury to November 22, 2026, Japan time. [JAXA, Mercury orbit insertion](https://www.isas.jaxa.jp/en/topics/004702.html)",
+      "### The first signal from Mio after separation",
+      "Mio separated from Europe’s Mercury Planetary Orbiter at 07:47 in Japan on December 10. That was 22:47 UTC on December 9. JAXA reported receiving a radio signal from Mio through its medium-gain antenna after separation. [JAXA, separation of Mio](https://www.isas.jaxa.jp/en/topics/004721.html)",
       "## The puzzles Mercury leaves unresolved",
       "Mercury has an unusually large metallic core, a heavily cratered surface and a thin exosphere rather than a substantial atmosphere. NASA describes surface temperatures reaching about 430°C in sunlight and falling to about minus 180°C at night. These are planetary surface conditions, not a claim that every spacecraft component experiences the same temperature. [NASA: Mercury facts](https://science.nasa.gov/mercury/facts/)",
       "### Ice on a scorched planet",
@@ -299,7 +299,7 @@ export const natureCultureOct27Articles: Article[] = [
     ],
     "references": [
       {
-        "name": "ESA: latest arrival updates",
+        "name": "ESA, arrival updates",
         "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
       },
       {
@@ -321,6 +321,14 @@ export const natureCultureOct27Articles: Article[] = [
       {
         "name": "NASA: Mercury facts",
         "url": "https://science.nasa.gov/mercury/facts/"
+      },
+      {
+        "name": "JAXA, separation of Mio",
+        "url": "https://www.isas.jaxa.jp/en/topics/004721.html"
+      },
+      {
+        "name": "JAXA, Mercury orbit insertion",
+        "url": "https://www.isas.jaxa.jp/en/topics/004702.html"
       }
     ],
     "relatedSlugs": [

@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-11",
     "terminologyChecked": true
   },
-  "title": "AU-DELÀ DU LUXE : LES HÔTELS LES PLUS SINGULIERS DU MONDE",
+  "title": "Hôtels insolites et coût réel du séjour",
   "seoTitle": "10 hôtels extraordinaires : tarifs vérifiés et conseils",
   "description": "Igloos de verre, suites sous-marines, chambres de glace et capsules suspendues : dix séjours singuliers, photos officielles, tarifs datés et conseils.",
   "excerpt": "Igloos de verre, suites sous-marines, chambres de glace et capsules suspendues : dix séjours singuliers, photos officielles, tarifs datés et conseils.",
   "headlineHighlights": {
-    "red": "HÔTELS",
-    "gold": ""
+    "red": "Hôtels insolites",
+    "gold": "séjour"
   },
   "keywords": [
     "hôtels insolites",
@@ -28,7 +28,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/unique-hotels-aurora-glass-igloo-ai.png",
     "alt": "Illustration éditoriale générée par IA : igloo de verre luxueux à droite, aurore et paysage enneigé imaginaire"
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les conversions en dollars sont arrondies pour faciliter la préparation. La Banque centrale européenne indique, le 9 octobre 2026, 1,1206 USD et 11,1675 SEK pour un euro. Les montants en couronnes sont donc divisés par 11,1675 puis multipliés par 1,1206. Les frais bancaires et la conversion finale de l'hôtel peuvent différer. Lorsqu'aucun prix actuel n'a pu être établi, nous le précisons : une question tarifaire ouverte vaut mieux qu'un ancien prix présenté comme une affaire. Le transport international et les suppléments non expressément inclus restent exclus. [BCE : taux de référence, 9 octobre 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.fr.html)"
+      "text": "Les conversions en dollars sont arrondies pour faciliter la préparation. La Banque centrale européenne indique, le 9 octobre 2026, 1,1206 USD et 11,1675 SEK pour un euro. Les montants en couronnes sont donc divisés par 11,1675 puis multipliés par 1,1206. Les frais bancaires et la conversion finale de l'hôtel peuvent différer. Lorsqu'aucun prix actuel n'a pu être établi, nous le précisons : une question tarifaire ouverte vaut mieux qu'un ancien prix présenté comme une affaire. Le transport international et les suppléments non expressément inclus restent exclus. [Banque centrale européenne, cours de référence du 9 octobre 2026](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.fr.html)"
     },
     {
       "type": "heading",
@@ -249,7 +249,7 @@
   ],
   "sources": [
     {
-      "label": "BCE : taux de référence, 9 octobre 2026",
+      "label": "Banque centrale européenne, cours de référence du 9 octobre 2026",
       "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.fr.html"
     },
     {
