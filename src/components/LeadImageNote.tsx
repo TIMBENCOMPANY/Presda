@@ -3,6 +3,30 @@ import notes from "@/data/recoveryImageNotes.json";
 // Apply only to the specific assets with documented production descriptions.
 // A replacement at the same path needs a fresh editorial review.
 const labels = {
+  historical: {
+    en: "Artistic reconstruction of the scene.",
+    fr: "Reconstitution artistique de la scène.",
+    es: "Recreación artística de la escena.",
+    ar: "تصوّر فني للمشهد."
+  },
+  drawing: {
+    en: "Editorial illustration.",
+    fr: "Image d’illustration.",
+    es: "Ilustración editorial.",
+    ar: "صورة توضيحية."
+  },
+  montage: {
+    en: "Composite image.",
+    fr: "Montage visuel.",
+    es: "Imagen compuesta.",
+    ar: "صورة مركّبة."
+  },
+  poster: {
+    en: "Poster artwork.",
+    fr: "Visuel d’affiche.",
+    es: "Diseño de cartel.",
+    ar: "تصميم ملصق."
+  },
   illustration: {
     en: "Editorial illustration created with AI.",
     fr: "Illustration éditoriale réalisée avec l’aide de l’IA.",
@@ -25,10 +49,10 @@ const labels = {
 
 export function LeadImageNote({ src, locale }: { src: string; locale: keyof typeof labels.illustration }) {
   const key = (notes as Record<string, string>)[src];
-  if (key !== "illustration" && key !== "species" && key !== "reconstruction") return null;
+  if (!Object.hasOwn(labels, key)) return null;
   return (
     <p data-lead-image-note={key} dir={locale === "ar" ? "rtl" : "ltr"} className="mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]">
-      {labels[key][locale]}
+      {labels[key as keyof typeof labels][locale]}
     </p>
   );
 }
