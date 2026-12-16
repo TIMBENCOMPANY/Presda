@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-10",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dolphin-house-presda-ai-editorial-2026.jpg",
     "alt": "Visuel éditorial par IA d’une femme près d’un dauphin dans un bassin pour l’article sur Dolphin House, pas une photographie d’archives"
@@ -96,12 +96,12 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette révision conserve le sujet historique en retirant les anecdotes graphiques et le cadrage sensationnaliste. Elle repose sur des récits publiés et des recherches, sans nouvel accès aux archives du laboratoire ni entretien inédit. Le visuel principal est créé avec l’IA pour PRESDA ; ce n’est pas une photographie d’archives ni une preuve d’une interaction documentée à Dolphin House."
+      "text": "L’image en tête d’article est une illustration du cadre de recherche réalisée avec l’aide de l’IA. Elle ne documente pas les échanges entre Lovatt et Peter. Le récit s’appuie sur des témoignages et des études publiés."
     }
   ],
   "sources": [
     {
-      "label": "The Guardian: 2014 retrospective on Dolphin House",
+      "label": "The Guardian, récit de l’expérience de 1965",
       "url": "https://www.theguardian.com/environment/2014/jun/08/the-dolphin-who-loved-me"
     },
     {

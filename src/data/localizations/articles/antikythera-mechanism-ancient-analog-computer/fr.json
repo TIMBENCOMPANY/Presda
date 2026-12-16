@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/antikythera-mechanism-ancient-analog-computer.jpg",
     "alt": "Illustration éditoriale fournie inspirée du mécanisme d’Anticythère, sans identification comme photographie du musée.",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le mécanisme d’Anticythère est le plus ancien calculateur astronomique à engrenages conservé que nous connaissions. Souvent qualifié de premier ordinateur analogique, cet instrument du monde grec antique représente les cycles célestes par des roues de bronze. Son importance tient à cette prouesse mécanique, pas à l’apparition inexplicable d’un appareil électronique dans l’Antiquité. [Source · olympicgames.culture.gov.gr](https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html)"
+      "text": "La machine d’Anticythère est le plus ancien calculateur astronomique à engrenages conservé que l’on connaisse. Il y a plus de deux millénaires, ses concepteurs ont utilisé des roues dentées en bronze pour représenter des cycles célestes. On parle de calculateur analogique parce que la position d’une pièce mobile représentait une grandeur, par exemple la phase d’un cycle. [Ministère grec de la Culture, notice sur la machine](https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html)"
     },
     {
       "type": "paragraph",
@@ -74,7 +74,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le ministère grec de la Culture décrit un instrument calculant les mouvements du Soleil et de la Lune, probablement aussi des cinq planètes connues dans l’Antiquité, et prédisant notamment les éclipses. Il servait également aux calendriers et aux célébrations panhelléniques, reliant ainsi le ciel à l’organisation du temps humain. [Source · olympicgames.culture.gov.gr](https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html)"
+      "text": "Le ministère grec de la Culture décrit un instrument calculant les mouvements du Soleil et de la Lune, probablement aussi des cinq planètes connues dans l’Antiquité, et prédisant notamment les éclipses. Il servait également aux calendriers et aux célébrations panhelléniques, reliant ainsi le ciel à l’organisation du temps humain. [Ministère grec de la Culture, notice sur la machine](https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html)"
     },
     {
       "type": "paragraph",
@@ -110,7 +110,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le catalogue ministériel propose une datation probable de 150–100 avant notre ère. La date précise reste discutée ; l’origine d’un cycle astronomique calculé n’est pas nécessairement l’année de fabrication. L’instrument peut également être plus ancien que le naufrage qui l’a préservé. [Source · olympicgames.culture.gov.gr](https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html)"
+      "text": "Le catalogue ministériel propose une datation probable de 150–100 avant notre ère. La date précise reste discutée ; l’origine d’un cycle astronomique calculé n’est pas nécessairement l’année de fabrication. L’instrument peut également être plus ancien que le naufrage qui l’a préservé. [Ministère grec de la Culture, notice sur la machine](https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html)"
     },
     {
       "type": "paragraph",
@@ -122,7 +122,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les inscriptions grecques constituent une partie essentielle des preuves. Certaines portent sur les calculs astronomiques et calendaires, d’autres sur l’utilisation. Le texte peut révéler une fonction que les seules pièces mécaniques conservées ne suffiraient pas à expliquer. [Source · olympicgames.culture.gov.gr](https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html)"
+      "text": "Les inscriptions grecques constituent une partie essentielle des preuves. Certaines portent sur les calculs astronomiques et calendaires, d’autres sur l’utilisation. Le texte peut révéler une fonction que les seules pièces mécaniques conservées ne suffiraient pas à expliquer. [Ministère grec de la Culture, notice sur la machine](https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html)"
     },
     {
       "type": "paragraph",
@@ -146,7 +146,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2021, l’équipe d’UCL publie dans Scientific Reports une proposition pour l’affichage frontal du cosmos. Elle associe vestiges et inscriptions à une reconstruction de la présentation du Soleil, de la Lune et des planètes. C’est une tentative majeure d’expliquer les engrenages manquants, pas la découverte d’un instrument intact. [Source · www.nature.com](https://www.nature.com/articles/s41598-021-84310-w)"
+      "text": "En 2021, l’équipe d’UCL publie dans Scientific Reports une proposition pour l’affichage frontal du cosmos. Elle associe vestiges et inscriptions à une reconstruction de la présentation du Soleil, de la Lune et des planètes. C’est une tentative majeure d’expliquer les engrenages manquants, pas la découverte d’un instrument intact. [Freeth et coll., modèle du cosmos publié en 2021](https://www.nature.com/articles/s41598-021-84310-w)"
     },
     {
       "type": "paragraph",
@@ -191,7 +191,7 @@
   ],
   "sources": [
     {
-      "label": "Source · olympicgames.culture.gov.gr",
+      "label": "Ministère grec de la Culture, notice sur la machine",
       "url": "https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html"
     },
     {
@@ -203,7 +203,7 @@
       "url": "https://www.ucl.ac.uk/news/2021/mar/experts-recreate-mechanical-cosmos-worlds-first-computer"
     },
     {
-      "label": "Source · www.nature.com",
+      "label": "Freeth et coll., modèle du cosmos publié en 2021",
       "url": "https://www.nature.com/articles/s41598-021-84310-w"
     }
   ],

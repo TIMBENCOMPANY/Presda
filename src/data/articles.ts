@@ -21877,7 +21877,7 @@ export const articles: Article[] = [
   "excerpt": "A neutral history of the Dolphin House communication study, what vocal imitation can show, and the scientific and animal-welfare limits of the experiment.",
   "category": "Science",
   "date": "2026-09-10",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "coverImage": "/articles/dolphin-house-presda-ai-editorial-2026.jpg",
   "heroPreserveAspect": true,
@@ -21899,7 +21899,7 @@ export const articles: Article[] = [
     "NOAA’s species account describes bottlenose dolphins as social marine mammals and places their behaviour within a wider biological and conservation context. That context helps readers avoid treating a single historical case as a complete picture of dolphin life. [NOAA Fisheries](https://www.fisheries.noaa.gov/species/common-bottlenose-dolphin)",
     "## How to read the legacy",
     "Dolphin House is useful as a case study in asking better research questions. It illustrates the gap between an ambitious aim, a memorable observation and the evidence needed for a scientific conclusion. It should not be presented as proof of human language acquisition or as a model for recreating close-contact experiments.",
-    "This revision retains the historical subject while removing graphic anecdotes and sensational framing. It draws on published historical accounts and research, not new access to laboratory records or interviews. The hero is an AI editorial visual created for PRESDA, not an archival photograph or evidence of a documented interaction at Dolphin House."
+    "The lead image is an AI-assisted illustration of the research setting. It cannot document how Lovatt and Peter interacted. The account above draws on published recollections and studies."
   ],
   "references": [
     {

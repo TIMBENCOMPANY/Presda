@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/idrisid-dynasty-medieval-morocco-volubilis.jpg",
     "alt": "Illustration historique par IA d’un souverain idrisside imaginé près de Volubilis",
@@ -147,12 +147,12 @@
     },
     {
       "type": "paragraph",
-      "text": "Croiser ces sources rend l’apport idrisside plus clair. La filiation d’un exilé, l’initiative politique amazighe, une ville post-romaine habitée et l’essor de Fès expliquent ensemble un nouveau pouvoir. Ce récit donne de la profondeur aux fondations du Maroc médiéval sans effacer les sociétés qui les ont rendues possibles. [Fouilles de Walila au début de la période islamique (2022)](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [TDV, les souverains idrissides et le morcellement du pouvoir](https://islamansiklopedisi.org.tr/idrisiler)"
+      "text": "Deux noms sur une carte peuvent masquer la continuité d’un lieu. Volubilis est le nom familier aux lecteurs de l’histoire romaine. Walila désigne la ville des premiers siècles de l’islam. En confrontant les plans de fouilles à l’histoire de la dynastie, on peut distinguer les lieux où les habitants vivaient et travaillaient des territoires sur lesquels les souverains revendiquaient leur autorité. [Fouilles de Walila au début de la période islamique (2022)](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [TDV, les souverains idrissides et le morcellement du pouvoir](https://islamansiklopedisi.org.tr/idrisiler)"
     }
   ],
   "sources": [
     {
-      "label": "Fouilles de Walila au début de la période islamique (2022)",
+      "label": "Fentress, Fenwick et Limane, fouilles de Walila en contexte islamique",
       "url": "https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf"
     },
     {

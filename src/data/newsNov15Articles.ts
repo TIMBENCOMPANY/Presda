@@ -4857,7 +4857,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-12-06",
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -4872,20 +4872,14 @@ export const newsNov15Articles: Article[] = [
       "Paparazzi"
     ],
     "content": [
-      "Brad Pitt and Ines de Ramon appeared together in Paris on December 4, 2026, attending the premiere of The Further Mis-Adventures of Cliff Booth. Reporting by Tommy McArdle, carried by AOL from PEOPLE, places the couple at the film’s promotional event, while on-site arrival footage independently corroborates the date and their joint appearance. [Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026](https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html) [Paris Videostars: on-site arrival footage, December 4, 2026](https://www.youtube.com/watch?v=PZ5__BkA5cA)",
+      "Brad Pitt and Ines de Ramon attended the Paris premiere of The Further Mis-Adventures of Cliff Booth at Le Grand Rex on December 4, 2026. Pitt returns to the role of the Hollywood stuntman in a film directed by David Fincher. [Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026](https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html) [Paris Videostars: on-site arrival footage, December 4, 2026](https://www.youtube.com/watch?v=PZ5__BkA5cA)",
       "## A public appearance at Le Grand Rex",
-      "The Paris engagement took place at Le Grand Rex. The reporting describes Pitt in a dark blue ensemble with a long coat and de Ramon in a silver gown with a coat. Those are observations about a public red-carpet appearance. They do not establish private conversations, future relationship plans or the meaning of every gesture captured by photographers. [Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026](https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html) [Paris Videostars: on-site arrival footage, December 4, 2026](https://www.youtube.com/watch?v=PZ5__BkA5cA)",
-      "The significance of the evening was straightforward: Pitt was promoting a new film while de Ramon joined him at a public industry occasion. Photographs and arrival footage document a particular moment. They should be dated and placed in their event context rather than reused to suggest an unrelated recent outing. This article concerns the December 4 Paris premiere, not an unspecified sighting elsewhere in the city. [Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026](https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html) [Paris Videostars: on-site arrival footage, December 4, 2026](https://www.youtube.com/watch?v=PZ5__BkA5cA)",
+      "The arrival footage shows the pair posing for photographers outside the cinema. The AI-assisted Paris street scene at the top of this page is an editorial illustration. The links here lead to coverage of the event itself. [Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026](https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html) [Paris Videostars: on-site arrival footage, December 4, 2026](https://www.youtube.com/watch?v=PZ5__BkA5cA)",
+      "The December 4 date refers to the Paris event. French coverage uses the title Les Nouvelles Mésaventures de Cliff Booth, which helps identify the same film in local listings. [Madame Figaro, coverage from Le Grand Rex](https://madame.lefigaro.fr/cinema/a-paris-brad-pitt-et-ines-de-ramon-font-sensation-sur-le-tapis-rouge-du-grand-rex-20261205)",
       "[[SPOTLIGHT44_722]]",
       "## Returning to Cliff Booth",
       "Pitt reprises Cliff Booth, the character he played in Once Upon a Time... in Hollywood. The Academy’s official record identifies him as the winner of the supporting actor Oscar at the 2020 ceremony for that performance in the 2019 film. That award belongs to the earlier production and should not be presented as a prize already won by the new movie. [Netflix Media Center: The Further Mis-Adventures of Cliff Booth](https://media.netflix.com/en/only-on-netflix/82054606) [Academy of Motion Picture Arts and Sciences: 2020 supporting actor winner](https://www.oscars.org/oscars/ceremonies/2020)",
-      "Netflix’s official media listing identifies the new production as The Further Mis-Adventures of Cliff Booth and gives November 25, 2026 for its IMAX release and December 23 for Netflix. The Paris premiere is a separate promotional event on December 4. Keeping those dates apart avoids confusing a red-carpet appearance with a film’s theatrical opening or streaming availability. Platform schedules can change after publication. [Netflix Media Center: The Further Mis-Adventures of Cliff Booth](https://media.netflix.com/en/only-on-netflix/82054606)",
-      "### What the official film information establishes",
-      "The film’s distributor provides the basis for its title and release schedule. The public-appearance reporting provides the basis for describing Pitt and de Ramon together in Paris. These sources answer different questions. A promotional listing does not document a couple’s private life, while a photograph from a premiere does not, by itself, establish worldwide release arrangements. [Tommy McArdle, PEOPLE reporting via AOL: Paris appearance, December 4, 2026](https://www.aol.com/articles/brad-pitt-arrives-paris-premiere-212857000.html) [Netflix Media Center: The Further Mis-Adventures of Cliff Booth](https://media.netflix.com/en/only-on-netflix/82054606)",
-      "## The limits of red-carpet reporting",
-      "There is no verified engagement or marriage announcement attached to this appearance in the sources used here. A joint outing is evidence that the two attended the event together, not confirmation of a new relationship milestone. No private dialogue, unnamed insider account or interpretation of their feelings is presented as an established fact.",
-      "## A dated moment in the film’s publicity campaign",
-      "For readers following Pitt’s screen work, the Paris appearance connects a visible public event with his return to a familiar character. The verified details are the pair’s attendance, the December 4 date and the film being promoted. The article was checked on December 6, 2026."
+      "Netflix’s official media listing identifies the new production as The Further Mis-Adventures of Cliff Booth and gives November 25, 2026 for its IMAX release and December 23 for Netflix. The Paris premiere is a separate promotional event on December 4. Keeping those dates apart avoids confusing a red-carpet appearance with a film’s theatrical opening or streaming availability. Platform schedules can change after publication. [Netflix Media Center: The Further Mis-Adventures of Cliff Booth](https://media.netflix.com/en/only-on-netflix/82054606)"
     ],
     "references": [
       {
@@ -7240,7 +7234,7 @@ export const newsNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-12-01",
-    "lastUpdated": "2026-12-01",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -7274,7 +7268,7 @@ export const newsNov15Articles: Article[] = [
       "After Idris II’s death in 828, authority was distributed among descendants. Fez remained important, but rival branches and local alliances limited centralized control. In the tenth century, the competition between Fatimid power in North Africa and the Umayyads of Córdoba drew the western Maghreb into a wider struggle. Idrisid rulers sometimes survived by negotiating these rival claims. [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler)",
       "The conventional end date of 974 marks a major defeat of Hasan ibn Kannun and the removal of his branch from power. Accounts extending the dynasty to 985 include a short-lived restoration in the 980s. Neither date should be used to imply an uninterrupted, equally powerful kingdom from the late eighth century to its final year. [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler)",
       "The dynasty’s memory outlasted its government. The shrines associated with Idris I near Volubilis and Idris II in Fez became major places of devotion. Their later buildings and political meanings belong to subsequent history, too. Sacred memory preserves attachment and identity; archaeology asks different questions about occupation, chronology and material life. [ICOMOS: Volubilis, post-Roman occupation and Idris I](https://whc.unesco.org/archive/advisory_body_evaluation/836bis.pdf) [UNESCO: Medina of Fez and its successive historical layers](https://whc.unesco.org/en/list/170/)",
-      "The Idrisid contribution is clearest when these forms of evidence are kept in conversation. A refugee’s lineage, Amazigh political initiative, an inhabited post-Roman town and the growth of Fez together explain a new center of power. That account gives medieval Morocco foundations with depth, without erasing the societies that made them possible. [Fentress, Fenwick and Limane: excavations at early Islamic Walila, Archaeology International, 2022](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler)"
+      "Two names on a map can hide the continuity of a single place. Volubilis is the name familiar from Roman history. Walila appears in accounts of the early Islamic town. Reading the excavation plans alongside the dynastic history helps separate two questions. Where did people live and work, and who claimed authority over them? [Fentress, Fenwick and Limane: excavations at early Islamic Walila, Archaeology International, 2022](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf) [Muhammed Rezûk, TDV: Idrisid rulers and political fragmentation](https://islamansiklopedisi.org.tr/idrisiler)"
     ],
     "references": [
       {
@@ -17390,7 +17384,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-27",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -17435,7 +17429,7 @@ export const newsNov15Articles: Article[] = [
       "That distinction also separates the documentary from Looking for Eric. One examines a real public figure; the other uses an imagined version of that figure inside fiction. Keeping the forms separate lets readers understand his filmography without confusing appearances, performances and biographical storytelling.",
       "## A second career without erasing the first",
       "Cantona’s route has a useful counterpart in [Fabien Barthez’s move into motor racing](/articles/fabien-barthez-world-cup-gt-racing-le-mans/): both stories become richer when the later profession is treated as actual work with its own standards. For another view of cinema’s lasting cultural power, read [the history of Casablanca](/articles/casablanca-film-premiere-november-26-1942/).",
-      "The supplied hero is an AI-generated football-and-cinema illustration, not a film still or archival photograph. The documented career is more varied than that single composite can show. Its defining feature is not that Cantona stopped being recognisable, but that he repeatedly placed that recognisable presence inside new kinds of stories."
+      "The AI-generated illustration combines a stadium and a film set. Cantona’s 1995 screen credit gives the overlap a date. Audiences could already see him in a cinema while he was still playing for Manchester United."
     ],
     "references": [
       {
@@ -23595,7 +23589,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-21",
-    "lastUpdated": "2026-11-21",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -23615,7 +23609,7 @@ export const newsNov15Articles: Article[] = [
       "[[NOV22FIVE_561]]",
       "## What Lavigne and her representative confirmed",
       "The core news is straightforward: Lavigne, 42, welcomed her first child, a daughter. ABC News reported confirmation from a representative on the day of the social-media announcement. The representative also said she had been spending time with her family while working on a new album and thanked fans for their support. That provides an attributed update on her work and family life. It does not supply an album title, a release date or a timetable for returning to live performances. [ABC News via Good Morning America: announcement and representative confirmation](https://www.goodmorningamerica.com/culture/story/avril-lavigne-announces-birth-1st-child-daughter-138113798)",
-      "Keeping those boundaries intact makes the story more useful, not less complete. A public announcement can confirm a major event without opening every part of a family’s private life. No name or precise birth date should be inferred from the day a photograph was posted. Nor does the appearance of an adult hand in a family image provide a reliable method of identifying a parent whose identity has not been announced. [ABC News via Good Morning America: announcement and representative confirmation](https://www.goodmorningamerica.com/culture/story/avril-lavigne-announces-birth-1st-child-daughter-138113798)",
+      "November 13 dates the public announcement. The account from ABC News gives no precise birth date, so the two dates should be kept separate. [ABC News via Good Morning America: announcement and representative confirmation](https://www.goodmorningamerica.com/culture/story/avril-lavigne-announces-birth-1st-child-daughter-138113798)",
       "## An announcement in a familiar visual language",
       "Rolling Stone Canada’s account places the photographs and the singer’s short caption at the center of the announcement. The message referred to the baby as a princess, a phrase recognizable within Lavigne’s public pop-punk persona. The photographs described by news outlets communicated affection through details rather than a lengthy statement: a hand held by adults, a parent cradling a newborn and shoes arranged on a skateboard. Their meaning did not depend on publishing additional identifying information about the child. [Rolling Stone Canada: November 13 announcement](https://ca.rollingstone.com/music/avril-lavigne-welcomes-first-child-2678394376/)[ABC News via Good Morning America: announcement and representative confirmation](https://www.goodmorningamerica.com/culture/story/avril-lavigne-announces-birth-1st-child-daughter-138113798)",
       "### A personal milestone is not a new stage identity",
@@ -26243,7 +26237,7 @@ export const newsNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -26258,7 +26252,7 @@ export const newsNov15Articles: Article[] = [
       "History"
     ],
     "content": [
-      "The Antikythera mechanism is the oldest known surviving geared astronomical calculator, often called the world’s first analog computer. Built in the ancient Greek world more than two thousand years ago, it represented celestial cycles through the movement of bronze gears. Its significance lies in that mechanical achievement, not in a claim that it was an electronic computer mysteriously misplaced in antiquity. [Greek Ministry of Culture: mechanism catalogue](https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html)",
+      "The Antikythera mechanism is the oldest known surviving geared astronomical calculator. More than two thousand years ago, its makers used bronze gears to represent cycles in the sky. The description “analog computer” refers to how it calculated. The position of a moving part represented a quantity such as the phase of a cycle. [Greek Ministry of Culture: mechanism catalogue](https://olympicgames.culture.gov.gr/en/texnologia/1_Mixanismos-Antikithirwn.html)",
       "Today the remains are kept at the National Archaeological Museum in Athens. What looks at first like a damaged mass of metal contains evidence of a sophisticated relationship between observation, mathematics and craftsmanship. Reading it has required archaeologists, historians of astronomy, imaging specialists and engineers to work on the same object.",
       "[[NOV20_BATCH_528]]",
       "## What was the mechanism designed to do?",
@@ -28569,7 +28563,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "Article",
     "date": "2026-11-18",
-    "lastUpdated": "2026-11-18",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -28609,7 +28603,7 @@ export const newsNov15Articles: Article[] = [
       "## Why access matters especially for girls",
       "The operator identifies distance and restrictions on girls’ travel as barriers that a nearby collection route can reduce. Keeping education close to a community can also make the service more acceptable to families. The programme connects schooling with information about rights and opportunities for women and girls. These are the organisation’s stated aims and explanations. To establish how much any outcome changed, an evaluation would still need attendance, progression and comparison data, together with the views of the families involved. [Shidhulai programme description](https://shidhulai.org/our-work.html)",
       "### What recognition can and cannot establish",
-      "The initiative was selected for the UNESCO Confucius Literacy Prize 2025, with the formal presentation described in UNESCO’s 2026 report. The recognition concerns innovation and educational access in difficult geography. It is evidence of institutional recognition, while a claim about examination results or a reduction in dropout requires its own data. Keeping those measures distinct makes the achievement easier to assess. A programme can be valuable and still require careful measurement of what it delivers over time. [UNESCO 2025 literacy prize announcement](https://www.unesco.org/en/articles/bangladeshs-sidhulai-swanirvar-sangstha-receives-unesco-confucius-literacy-prize-2025?hub=67252-2)",
+      "UNESCO’s account of June 10, 2026 describes the 2025 Confucius Prize for Literacy. The two years refer to the award cycle and the publication date. To assess the schools’ effect on literacy, a reader would also need attendance records and comparable reading assessments before and after a flood season. [UNESCO 2025 literacy prize announcement](https://www.unesco.org/en/articles/bangladeshs-sidhulai-swanirvar-sangstha-receives-unesco-confucius-literacy-prize-2025?hub=67252-2)",
       "## What else does the wider fleet provide?",
       "The organisation describes library boats with books and digital resources, training facilities and floating health services. UNDP’s study places these activities within outreach to communities isolated by seasonal water. A school boat is therefore one element in a wider service network. A family may need information about agriculture or healthcare as well as a child’s lessons. Sharing a water-based approach across those tasks can make local navigation and docking knowledge useful for more than one public need. [Shidhulai programme description](https://shidhulai.org/our-work.html) [UNDP Equator Prize programme study](https://sustainabledevelopment.un.org/content/documents/731undp.pdf)",
       "### Shared infrastructure has coordination costs",
