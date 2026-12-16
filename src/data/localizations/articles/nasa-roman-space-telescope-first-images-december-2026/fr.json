@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-08",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/nasa-roman-space-telescope-first-images-december-2026.jpg",
     "alt": "Illustration éditoriale IA du télescope Roman sur un fond spatial stylisé",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La galerie officielle va des pouponnières stellaires au centre galactique et aux galaxies lointaines. L’intérêt de Roman ne se limite pas à la beauté des images. Associer un vaste champ à des détails fins permet de relier les objets à leur environnement et d’examiner rapidement de nombreuses cibles. Une région isolée est utile ; une vaste vue précise éclaire aussi le système auquel elle appartient. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Source · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+      "text": "La galerie officielle va des pouponnières stellaires au centre galactique et aux galaxies lointaines. L’intérêt de Roman ne se limite pas à la beauté des images. Associer un vaste champ à des détails fins permet de relier les objets à leur environnement et d’examiner rapidement de nombreuses cibles. Une région isolée est utile ; une vaste vue précise éclaire aussi le système auquel elle appartient. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Space Telescope Science Institute · Premières images de Roman en vue agrandie](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
     },
     {
       "type": "table",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ces observations démontrent des capacités d’imagerie, de couverture et d’étalonnage. Elles ne résolvent pas seules l’énergie sombre ni l’identité des particules de matière noire. Il faudra des relevés calibrés et des analyses de populations. Les couleurs visibles ne sont pas non plus une vue à l’œil nu : les mesures infrarouges doivent être représentées. Les données et leur traitement documenté comptent autant que l’image. [Source · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images) [Source · science.nasa.gov (4)](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/)"
+      "text": "Ces observations démontrent des capacités d’imagerie, de couverture et d’étalonnage. Elles ne résolvent pas seules l’énergie sombre ni l’identité des particules de matière noire. Il faudra des relevés calibrés et des analyses de populations. Les couleurs visibles ne sont pas non plus une vue à l’œil nu : les mesures infrarouges doivent être représentées. Les données et leur traitement documenté comptent autant que l’image. [Space Telescope Science Institute · Premières images de Roman en vue agrandie](https://www.stsci.edu/roman/news-and-events/roman-first-images) [Source · science.nasa.gov (4)](https://science.nasa.gov/mission/roman-space-telescope/wide-field-instrument/)"
     },
     {
       "type": "heading",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La galerie NASA et le visualiseur de STScI permettent d’examiner les observations à une échelle impossible dans une couverture de magazine. On peut y explorer la Carène, Orion et le centre galactique. La publication marque une nouvelle capacité d’observation ; la suite scientifique dépendra des mesures répétées, bien au-delà de la célébration des premières images. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Source · www.stsci.edu](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
+      "text": "La galerie NASA et le visualiseur de STScI permettent d’examiner les observations à une échelle impossible dans une couverture de magazine. On peut y explorer la Carène, Orion et le centre galactique. La publication marque une nouvelle capacité d’observation ; la suite scientifique dépendra des mesures répétées, bien au-delà de la célébration des premières images. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/roman-space-telescope/first-images/) [Space Telescope Science Institute · Premières images de Roman en vue agrandie](https://www.stsci.edu/roman/news-and-events/roman-first-images)"
     }
   ],
   "sources": [
@@ -132,7 +132,7 @@
       "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
     },
     {
-      "label": "Source · www.stsci.edu",
+      "label": "Space Telescope Science Institute · Premières images de Roman en vue agrandie",
       "url": "https://www.stsci.edu/roman/news-and-events/roman-first-images"
     },
     {
