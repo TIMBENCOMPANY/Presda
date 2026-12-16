@@ -28,7 +28,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/plastic-surgery-clinic-ai-editorial-illustration.png",
     "alt": "رسم تحريري مولد بالذكاء الاصطناعي لحقن تجميلية في عيادة، لا يصور مريضة حقيقية ولا يقدم عرضا لتقنية موصى بها"
@@ -209,7 +209,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تقدم [جداول أتعاب ASPS لعام 2024](https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf) نطاقات لأتعاب الجراح، لا التكلفة الكاملة. التخدير والمنشأة والفحوص والملابس وغياب العمل والمراجعات قد تغير الفاتورة. لا نضرب أتعابا أمريكية بأعداد عالمية لاختراع إيرادات الصناعة. تختلف التوقعات التجارية بحسب ما تشمله، وتبقى تقديرات لا حسابات عالمية مدققة. المقارنة العملية تبدأ بتحديد ما يشمله السعر المعلن وما يدفع بصورة منفصلة. وقد يختلف نطاق التقدير التجاري من جهة إلى أخرى، لذلك يجب الفصل بين توقعات السوق والأتعاب الفردية والإيرادات المحققة بدلا من عرضها كرقم اقتصادي واحد."
+      "text": "ماذا يشمل عرض السعر؟ توضح [الجمعية الأمريكية لجراحي التجميل](https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/cost) أن أتعاب الجرّاح في عمليات تكبير الثدي بالولايات المتحدة لا تشمل تكاليف التخدير وغرفة العمليات. اطلب تفصيل البنود قبل مقارنة عرضين. وضرب أتعاب الجرّاح الأمريكي في عدد العمليات حول العالم يعطي تقديرًا مضللًا للإنفاق."
     },
     {
       "type": "paragraph",
@@ -371,8 +371,8 @@
       "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     },
     {
-      "label": "ASPS: إحصاءات وأتعاب 2024",
-      "url": "https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf"
+      "label": "الجمعية الأمريكية لجراحي التجميل، تكاليف تكبير الثدي",
+      "url": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/cost"
     },
     {
       "label": "GMC: الموافقة والشباب والتسويق",

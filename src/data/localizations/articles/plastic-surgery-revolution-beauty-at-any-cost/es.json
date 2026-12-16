@@ -28,7 +28,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/plastic-surgery-clinic-ai-editorial-illustration.png",
     "alt": "Ilustración editorial generada por IA de inyecciones estéticas en una clínica, no una paciente real ni una demostración de técnica recomendada"
@@ -209,7 +209,7 @@
     },
     {
       "type": "paragraph",
-      "text": "[Las tablas de honorarios ASPS 2024](https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf) presentan rangos de honorarios del cirujano, no todos los gastos. Anestesia, centro, pruebas, prendas, ausencias laborales y revisiones cambian la factura. No multiplicamos tarifas estadounidenses por procedimientos mundiales para inventar ingresos. Las previsiones comerciales varían por cobertura y son estimaciones, no una contabilidad mundial auditada."
+      "text": "¿Qué incluye el presupuesto? En el caso del aumento de pecho en Estados Unidos, [la Sociedad Estadounidense de Cirujanos Plásticos](https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/cost) explica que los honorarios del cirujano excluyen la anestesia y el quirófano. Conviene pedir un desglose para comparar presupuestos. Multiplicar esos honorarios por el número mundial de intervenciones daría una estimación engañosa del gasto."
     },
     {
       "type": "paragraph",
@@ -371,8 +371,8 @@
       "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     },
     {
-      "label": "ASPS: estadísticas y honorarios 2024",
-      "url": "https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf"
+      "label": "ASPS, costes del aumento de pecho",
+      "url": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/cost"
     },
     {
       "label": "GMC: consentimiento, jóvenes y publicidad",

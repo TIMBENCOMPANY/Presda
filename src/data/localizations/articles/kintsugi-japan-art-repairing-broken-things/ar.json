@@ -25,7 +25,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-27",
-  "updatedAt": "2026-10-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/kintsugi-urushi-gold-ceramic-repair-ai-editorial.webp",
     "alt": "رسم بالذكاء الاصطناعي لحرفي يضع خطوطا ذهبية على وعاء خزفي مرمم"
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قبل استخدام قطعة مرممة للطعام أو الشراب، احصل على إرشادات صريحة تخص نظام الإصلاح الكامل والاستخدام المقصود. لا تستنتج الملاءمة من اللون الذهبي أو كلمة طبيعي أو مظهر سطح متصلب. اتبع تعليمات الصانع بشأن الحرارة والغسل والتصلب. وقد يسبب الأوروشي غير المتصلب تفاعلات جلدية تحسسية بحسب إرشادات المتحف، لذا ينبغي للمبتدئين تعلم التعامل معه من مدرب مؤهل لا ارتجاله انطلاقا من صورة. [المصدر: www.vam.ac.uk (7)](https://www.vam.ac.uk/__data/assets/pdf_file/0003/177204/15743_file.pdf)"
+      "text": "إذا أردت تقديم حساء ساخن في وعاء مرمّم، فاسأل المرمّم عن مدى ملاءمة المواد المستخدمة لملامسة الطعام في تلك الحرارة. وتشرح [ورشة لايكسايد للفخار](https://lakesidepottery.com/Pages/Pottery-tips/epoxy-food-safety-ceramic-pottery-repair.htm) حدود استخدام القطع التي تُرمّم بالإيبوكسي لأغراض الزينة. أما في الترميم التقليدي، فقد وثّقت [دراسة عن طلاء اللك الياباني](https://pubmed.ncbi.nlm.nih.gov/1451490/) تفاعلات تحسسية جلدية عند ملامسة الأوروشي. اطلب إرشاد مختص قبل التعامل مع اللك الخام."
     },
     {
       "type": "heading",
@@ -154,8 +154,8 @@
       "url": "https://www.vam.ac.uk/shop/homeware/kintsugi-gold-repair-kit-160088.html"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · V&A Conservation Journal",
-      "url": "https://www.vam.ac.uk/__data/assets/pdf_file/0003/177204/15743_file.pdf"
+      "label": "ورشة لايكسايد للفخار، ملامسة الإيبوكسي للأغذية",
+      "url": "https://lakesidepottery.com/Pages/Pottery-tips/epoxy-food-safety-ceramic-pottery-repair.htm"
     }
   ],
   "faq": []

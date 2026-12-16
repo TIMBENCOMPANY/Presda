@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-10-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/netflix-layoffs-hero.png",
     "alt": "Ilustración editorial con IA de la entrada de un campus de Netflix de día, no una fotografía documental"
@@ -34,7 +34,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Netflix elimina aproximadamente 1.000 empleos, cerca del 6 % de su plantilla, en su mayor ronda de despidos desde 2022. Reuters informó de la decisión el 14 de octubre de 2026, citando al Wall Street Journal y un mensaje interno dirigido a los trabajadores. [Reuters, vía Boursorama](https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960)"
+      "text": "El 14 de octubre de 2026, [Reuters](https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527) informó de que Netflix iba a suprimir unos 1.000 puestos, cerca del 6 % de su plantilla. La agencia consultó una nota interna sobre el mayor recorte de personal de la empresa desde 2022."
     },
     {
       "type": "paragraph",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Según Reuters, que recoge la información del Journal, los codirectores ejecutivos Greg Peters y Ted Sarandos comunicaron que la mayoría de los recortes afectaría a producto, tecnología, asuntos jurídicos y recursos humanos. Las cifras son aproximadas, no un recuento final y auditado de salidas individuales. [Reuters](https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960)"
+      "text": "En un correo al personal consultado por [Reuters](https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527), los codirectores ejecutivos Greg Peters y Ted Sarandos señalaron que la mayoría de los recortes afectaría a los equipos de producto, tecnología, asuntos jurídicos y recursos humanos. La cifra global no desglosa los puestos por departamento."
     },
     {
       "type": "paragraph",
@@ -64,7 +64,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El mensaje de los dirigentes, recogido por el Journal y resumido por Reuters, sitúa los recortes en una revisión de personas y recursos. Eso explica las prioridades de la dirección, pero no demuestra de forma independiente que cada puesto eliminado fuese innecesario. Enlazamos el reportaje original del Journal; los detalles departamentales se atribuyen a través de Reuters. [The Wall Street Journal](https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3)"
+      "text": "[The Wall Street Journal](https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3) también informó de los recortes. La dirección habló de un cambio de prioridades. Para evaluar sus efectos habría que saber qué proyectos perdieron personal y cuánto trabajo se trasladó a otros equipos."
     },
     {
       "type": "paragraph",
@@ -133,15 +133,15 @@
   ],
   "sources": [
     {
-      "label": "Reuters vía Boursorama",
-      "url": "https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960"
+      "label": "Reuters en MarketScreener, 14 de octubre de 2026",
+      "url": "https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527"
     },
     {
       "label": "TechCrunch: confirmación de Netflix",
       "url": "https://techcrunch.com/2026/10/14/netflix-to-lay-off-1000-staff-amid-intensifying-competition-for-user-attention/"
     },
     {
-      "label": "Wall Street Journal, citado a través de Reuters",
+      "label": "The Wall Street Journal",
       "url": "https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3"
     },
     {

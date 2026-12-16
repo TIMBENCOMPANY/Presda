@@ -9,7 +9,7 @@ export const netflixLayoffsArticle: Article = {
   "category": "Business",
   "schemaType": "NewsArticle",
   "date": "2026-10-14",
-  "lastUpdated": "2026-10-14",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "5 min read",
@@ -26,14 +26,14 @@ export const netflixLayoffsArticle: Article = {
     "AI"
   ],
   "content": [
-    "Netflix is eliminating roughly 1,000 jobs, about 6% of its workforce, in its largest round of layoffs since 2022. Reuters reported the decision on October 14, 2026, citing The Wall Street Journal and an internal message to employees. [Reuters, via Boursorama](https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960)",
+    "On October 14, 2026, [Reuters](https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527) reported that Netflix was cutting roughly 1,000 jobs, about 6% of its workforce. The agency reviewed an internal memo describing the company’s largest cuts since 2022.",
     "Netflix also confirmed the workforce reduction directly to TechCrunch. [TechCrunch](https://techcrunch.com/2026/10/14/netflix-to-lay-off-1000-staff-amid-intensifying-competition-for-user-attention/)",
     "Behind the percentage is a difficult business contradiction: a company can generate billions in profit and still decide that it employs too many people in particular functions. The relevant question is not simply whether Netflix is successful, but what management believes its next phase requires, and what employees will lose in that transition.",
     "## Which teams are affected?",
-    "According to Reuters’s account of the Journal’s reporting, co-chief executives Greg Peters and Ted Sarandos told employees that most reductions would fall in product, technology, legal and human resources. The figures are approximate. They should not be read as a final, audited count of individual departures. [Reuters](https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960)",
+    "In an email to staff reviewed by [Reuters](https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527), co-CEOs Greg Peters and Ted Sarandos said most cuts would affect product, technology, legal and human resources teams. The overall estimate gives no breakdown by department.",
     "The departments matter. This is not a reported cancellation of 1,000 productions or a tally of actors and crew losing contracts. Product and technology shape the viewing service; legal and HR support the organization behind it. A departmental announcement also does not establish which countries, offices or particular teams will carry the greatest burden.",
     "## Restructuring a profitable business",
-    "The leadership message, as reported by the Journal and summarized by Reuters, places the cuts within a reassessment of people and resources. That describes management’s priorities; it does not independently demonstrate that every eliminated role was unnecessary. The Journal’s original report is linked here, with the departmental details attributed through Reuters. [The Wall Street Journal](https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3)",
+    "[The Wall Street Journal](https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3) also reported the cuts. Management described a shift in priorities. Evaluating its effects would require knowing which projects lost staff and how much work moved to other teams.",
     "Netflix’s July 16 shareholder letter reported second-quarter revenue of $12.56 billion, up 13.4% from a year earlier, and net income of $3.401 billion. Operating margin was 33.4%. Those results describe a profitable, growing company, not a business whose sales have stopped. [Netflix: Q2 2026 shareholder letter](https://www.sec.gov/Archives/edgar/data/1065280/000106528026000211/ex991_q226.htm)",
     "Growth and the pace of growth are different measures. A business can sell more while expanding more slowly, and investors can demand higher efficiency even when earnings remain strong. Layoffs may lower recurring payroll costs, but they can also bring transition costs, lost expertise and execution risks. The announcement alone cannot settle the balance.",
     "## The competition is for an evening, not just a subscription",
@@ -52,15 +52,15 @@ export const netflixLayoffsArticle: Article = {
   ],
   "references": [
     {
-      "name": "Reuters, October 14, 2026, via Boursorama",
-      "url": "https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960"
+      "name": "Reuters via MarketScreener, October 14, 2026",
+      "url": "https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527"
     },
     {
       "name": "TechCrunch: company confirmation",
       "url": "https://techcrunch.com/2026/10/14/netflix-to-lay-off-1000-staff-amid-intensifying-competition-for-user-attention/"
     },
     {
-      "name": "The Wall Street Journal: original report, cited via Reuters",
+      "name": "The Wall Street Journal",
       "url": "https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3"
     },
     {

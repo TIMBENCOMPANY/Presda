@@ -84,7 +84,7 @@ export const natureCultureOct27Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-10-27",
-    "lastUpdated": "2026-10-27",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
@@ -373,7 +373,7 @@ export const natureCultureOct27Articles: Article[] = [
       "Japan House's introductory workshop openly uses shortcuts so participants can complete an object within a short session; it also specifies powdered brass for that offering. That transparency is useful. A class can introduce principles without reproducing every stage, material or timescale of a traditional commission. Ask what you will actually use, what remains to cure afterwards and what the finished object is intended for. [Japan House: introductory workshop](https://www.japanhouselondon.uk/venue-hire/cultural-offerings/an-introduction-to-kintsugi-workshop/)",
       "## Modern kits and the questions worth asking",
       "Products sold as kintsugi kits are not all equivalent. The V&A shop, for example, lists a modern repair kit with adhesive and a gold-coloured mixture. Its existence illustrates the difference between a contemporary activity inspired by the appearance of kintsugi and a commission specified in traditional lacquer and precious-metal powder. Neither label tells the full story without a materials list. [V&A: repair kit](https://www.vam.ac.uk/shop/homeware/kintsugi-gold-repair-kit-160088.html)",
-      "Before using a repaired piece for food or drink, obtain explicit guidance for the complete repair system and intended use. Do not infer suitability from a gold colour, the word natural or the appearance of a cured surface. Follow the maker's instructions on heat, washing and curing. Uncured urushi can cause allergic skin reactions, as V&A conservation guidance notes, so beginners should learn material handling from a qualified instructor rather than improvise from a photograph. [V&A Conservation Journal](https://www.vam.ac.uk/__data/assets/pdf_file/0003/177204/15743_file.pdf)",
+      "If a bowl will hold hot soup, ask the restorer whether the finished repair is suitable for contact with food at that temperature. [Lakeside Pottery](https://lakesidepottery.com/Pages/Pottery-tips/epoxy-food-safety-ceramic-pottery-repair.htm) explains why an epoxy repair intended for display can limit how a vessel is used. A separate risk arises during traditional repairs. [Research on Japanese lacquer](https://pubmed.ncbi.nlm.nih.gov/1451490/) documents allergic skin reactions to urushi. Seek qualified instruction before handling raw lacquer.",
       "## Beyond the slogan about beautiful imperfections",
       "Kintsugi is often discussed alongside wabi-sabi and as a metaphor for resilience. Those interpretations can be meaningful without reducing a varied Japanese craft tradition to one national philosophy or presenting ceramic repair as a proven psychological treatment. A repaired bowl is an object with a material history; any personal analogy belongs to the person making it.",
       "### Is every broken object a candidate?",
@@ -406,8 +406,8 @@ export const natureCultureOct27Articles: Article[] = [
         "url": "https://www.vam.ac.uk/shop/homeware/kintsugi-gold-repair-kit-160088.html"
       },
       {
-        "name": "V&A Conservation Journal",
-        "url": "https://www.vam.ac.uk/__data/assets/pdf_file/0003/177204/15743_file.pdf"
+        "name": "Lakeside Pottery on epoxy repairs and food contact",
+        "url": "https://lakesidepottery.com/Pages/Pottery-tips/epoxy-food-safety-ceramic-pottery-repair.htm"
       }
     ],
     "relatedSlugs": [

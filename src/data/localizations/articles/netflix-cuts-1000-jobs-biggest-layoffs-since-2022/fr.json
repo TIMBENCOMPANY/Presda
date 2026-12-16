@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-10-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/netflix-layoffs-hero.png",
     "alt": "Illustration éditoriale par IA d’une entrée de campus Netflix en plein jour, sans valeur de photographie documentaire"
@@ -34,7 +34,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Netflix supprime environ 1 000 emplois, soit près de 6 % de ses effectifs, dans sa plus importante vague de licenciements depuis 2022. Reuters a rapporté cette décision le 14 octobre 2026, en citant le Wall Street Journal et un message interne adressé aux salariés. [Reuters, via Boursorama](https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960)"
+      "text": "Le 14 octobre 2026, [Reuters](https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527) a annoncé que Netflix supprimait environ 1 000 postes, soit près de 6 % de ses effectifs. L’agence a consulté une note interne sur cette réduction d’effectifs, la plus importante depuis 2022."
     },
     {
       "type": "paragraph",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Selon le compte rendu de Reuters du reportage du Journal, les codirecteurs généraux Greg Peters et Ted Sarandos ont annoncé que les suppressions toucheraient surtout les produits, la technologie, le juridique et les ressources humaines. Les chiffres restent approximatifs, et ne constituent pas un décompte définitif et audité des départs. [Reuters](https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960)"
+      "text": "Dans un courriel au personnel consulté par [Reuters](https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527), les codirecteurs généraux Greg Peters et Ted Sarandos indiquent que les équipes produit, technologie, affaires juridiques et ressources humaines concentreraient la majorité des suppressions. Le chiffre global ne précise pas la répartition par service."
     },
     {
       "type": "paragraph",
@@ -64,7 +64,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le message des dirigeants, rapporté par le Journal et résumé par Reuters, inscrit les coupes dans une réévaluation des ressources humaines et financières. Il expose des priorités de direction, sans démontrer indépendamment que chaque poste supprimé était superflu. Voici le reportage original du Journal ; les détails départementaux sont attribués par l’intermédiaire de Reuters. [The Wall Street Journal](https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3)"
+      "text": "Le [Wall Street Journal](https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3) a également fait état des suppressions de postes. La direction évoque une révision des priorités. Pour en mesurer les effets, il faudrait savoir quels projets ont perdu des effectifs et quelle charge de travail a été transférée à d’autres équipes."
     },
     {
       "type": "paragraph",
@@ -133,15 +133,15 @@
   ],
   "sources": [
     {
-      "label": "Reuters via Boursorama",
-      "url": "https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960"
+      "label": "Reuters sur MarketScreener, 14 octobre 2026",
+      "url": "https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527"
     },
     {
       "label": "TechCrunch : confirmation de Netflix",
       "url": "https://techcrunch.com/2026/10/14/netflix-to-lay-off-1000-staff-amid-intensifying-competition-for-user-attention/"
     },
     {
-      "label": "Wall Street Journal, cité via Reuters",
+      "label": "The Wall Street Journal",
       "url": "https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3"
     },
     {

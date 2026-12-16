@@ -15,7 +15,7 @@ export const asanteSources={
  war1900:{name:"National Army Museum: the War of the Golden Stool",url:"https://www.nam.ac.uk/explore/their-own-words-major-general-sir-charles-melliss"},
  heritage:{name:"UNESCO: Asante Traditional Buildings",url:"https://whc.unesco.org/en/list/35/"},
  constitution:{name:"Ghana Judicial Service: constitutional provisions on chieftaincy",url:"https://www.judicial.gov.gh/index.php/chieftancy"},
- palace:{name:"Manhyia Palace: the Golden Stool at the 2024 royal jubilee",url:"https://manhyiapalace.org/otumfuo25-golden-stool-takes-centre-stage/"},
+ palace:{name:"JoyNews on the Golden Stool at the silver jubilee",url:"https://www.myjoyonline.com/asantehene-25-the-man-who-carried-the-revered-golden-stool/"},
  loans:{name:"V&A: the history and 2024 loan of Asante gold",url:"https://www.vam.ac.uk/articles/a-history-of-asante-gold-at-the-vanda"}
 };
 const cite=(...keys:(keyof typeof asanteSources)[])=>" "+keys.map(k=>`[${asanteSources[k].name}](${asanteSources[k].url})`).join(" ");
@@ -25,7 +25,7 @@ export const asanteArticle: Article={
  seoTitle:"Asante Empire: Gold, the Golden Stool and War with Britain",
  metaDescription:"Explore the Asante Empire, from Osei Tutu and Kumasi to gold, slavery, Prempeh I, Yaa Asantewaa, British conquest and its living legacy in Ghana.",
  excerpt:"A kingdom built around Kumasi turned gold, alliances and military power into an empire. Britain could seize its capital and exile its king, but Asante identity survived.",
- headlineHighlights:{red:"The Asante Empire",gold:"Resisted Britain"},category:"History",schemaType:"Article",date:"2026-10-02",lastUpdated:"2026-10-02",author:"PRESDA Editorial",status:"published",readingTime:"9 min read",
+ headlineHighlights:{red:"The Asante Empire",gold:"Resisted Britain"},category:"History",schemaType:"Article",date:"2026-10-02",lastUpdated:"2026-12-16",author:"PRESDA Editorial",status:"published",readingTime:"9 min read",
  coverImage:"/articles/asante-empire-golden-stool.png",coverAlt:"AI-generated historical illustration of an Asante ruler beside a golden ceremonial stool, not an authenticated portrait or exact reconstruction of the sacred Golden Stool",homepageImagePosition:"75% 30%",
  tags:["Asante Empire","Ashanti Empire","Osei Tutu","Golden Stool","Kumasi","Yaa Asantewaa","Prempeh I","Anglo-Asante wars","Ghana history"],
  relatedSlugs:["kingdom-of-benin-west-african-power-history","mali-empire-mansa-musa-gold-pilgrimage-history","british-empire-history-rise-fall-global-legacy"],
@@ -69,7 +69,7 @@ export const asanteArticle: Article={
  "Prempeh I returned in 1924. Colonial authorities initially treated him as a private person, while many Asante continued to recognize his royal standing; he was later recognized as Kumasihene. These distinctions show how colonial government could restrict an office without extinguishing its legitimacy among the people who sustained it."+cite("prempeh"),
  "## A LIVING LEGACY IN GHANA",
  "Ghana became independent on March 6, 1957. Today, Asante identity and the monarchy exist within that sovereign republic, not as a separate internationally sovereign empire. Ghana's Constitution guarantees the institution of chieftaincy while barring chiefs from active party politics. Traditional authority and republican government operate within the same national framework."+cite("ghana","constitution"),
- "The Golden Stool remains a living symbol, not merely an exhibit illustrating a vanished civilization. Manhyia Palace documented its ceremonial appearance beside Otumfuo Osei Tutu II during his 2024 silver jubilee. That continuing significance helps explain why questions about royal regalia, museums and ownership remain politically and emotionally important."+cite("palace"),
+ "On May 12, 2024, the Golden Stool was displayed at the gathering marking 25 years of Otumfuo Osei Tutu II’s reign. The occasion helps explain why discussions of royal regalia in museums also concern who can bring these objects into public life and on what occasions."+cite("palace"),
  "In 2024, Asante regalia from the V&A and British Museum returned to Kumasi under loan arrangements. A loan permits display without necessarily transferring ownership, so it should not be described as full restitution. The objects' return to view in Ghana reopened questions about the legacy of conquest and who should control the material heritage of a people."+cite("loans"),
  "The Asante story holds several truths together. It is a history of statecraft and artistry, wealth and coercion, military expansion and resistance to colonial domination. Britain ended the empire's sovereignty. It did not make Kumasi, the Golden Stool or Asante historical memory irrelevant to Ghana's present.",
  "The hero is an AI-generated historical illustration. Its ruler, setting and ceremonial stool are not authenticated portraits or exact reconstructions. Sacred tradition is identified as tradition; the narrative draws on historical scholarship, Ghanaian institutions and museum records."

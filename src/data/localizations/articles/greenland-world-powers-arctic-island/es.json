@@ -29,7 +29,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-01",
-  "updatedAt": "2026-10-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/greenland-denmark-us-arctic-island.png",
     "alt": "Ilustración editorial de una persona con vistas a un asentamiento costero groenlandés, bandera de Groenlandia, icebergs, patrullero y cúpula de radar"
@@ -241,7 +241,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El panorama económico publicado por Statistics Greenland identifica el pescado y el marisco como exportaciones centrales y registra la importante subvención global anual de Dinamarca. Esa estructura ayuda a explicar por qué los servicios públicos, el empleo y los ingresos futuros son importantes en el debate. El desarrollo minero es una posible fuente de diversificación, pero los posibles ingresos mineros no pueden tratarse como ingresos ya disponibles para financiar un estado independiente. [Estadísticas Groenlandia: Groenlandia en cifras 2025](https://stat.gl/publ/en/GF/2025/pdf/Greenland%20in%20Figures%202025.pdf)"
+      "text": "Las exportaciones de pescado generan ingresos para empresas y trabajadores del sector pesquero de Groenlandia. La transferencia anual de Dinamarca va directamente al presupuesto público. Por ello, las ventas previstas de una mina dicen poco sobre los fondos que quedarían para servicios públicos. [Banco Nacional de Dinamarca, economía de Groenlandia](https://www.nationalbanken.dk/media/ixmd0nrj/reforms-can-make-greenlands-economy-more-self-sustaining.pdf)"
     },
     {
       "type": "paragraph",
@@ -402,8 +402,8 @@
       "url": "https://www.investing.com/news/commodities-news/greenland-election-tests-independence-ambitions-as-us-interest-looms-3919511"
     },
     {
-      "label": "Estadísticas Groenlandia: Groenlandia en cifras 2025",
-      "url": "https://stat.gl/publ/en/GF/2025/pdf/Greenland%20in%20Figures%202025.pdf"
+      "label": "Banco Nacional de Dinamarca, economía de Groenlandia",
+      "url": "https://www.nationalbanken.dk/media/ixmd0nrj/reforms-can-make-greenlands-economy-more-self-sustaining.pdf"
     },
     {
       "label": "Universidad de Groenlandia: investigación independiente del DIU, 9 de septiembre de 2025",

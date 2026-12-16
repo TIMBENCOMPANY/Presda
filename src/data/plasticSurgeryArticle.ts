@@ -10,7 +10,7 @@ export const plasticSurgeryArticle: Article = {
   "category": "Lifestyle",
   "schemaType": "Article",
   "date": "2026-10-10",
-  "lastUpdated": "2026-10-10",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "14 min read",
@@ -69,7 +69,7 @@ export const plasticSurgeryArticle: Article = {
     "Regret can involve the aesthetic outcome, complications, costs or a changed preference. Revision may address a technical issue; repeat treatments may be planned maintenance. Neither automatically proves pathology. Still, a moving target that no result satisfies deserves careful discussion. Clinics should record patient-reported outcomes and complaints, not just selected before-and-after photographs, and make room for outcomes that do not fit their marketing.",
     "## The business of beauty and medical tourism",
     "The country graphic compares estimated activity, not revenue or national safety. The US leads total volume in the ISAPS table, while Brazil leads surgical volume; South Korea and Turkey are substantial markets with different procedure mixes. These totals are not resident prevalence, per-capita rankings or a measure of surgeons’ skill. International patients and repeat treatments can contribute to a country’s recorded activity.",
-    "Price comparisons need equally careful boundaries. [ASPS’ 2024 fee tables](https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf) report projected surgeon-fee ranges rather than the full cost of every treatment. Anesthesia, facilities, tests, garments, time away from work and revisions can change the bill. This feature does not multiply those US fees by global procedure counts to invent industry revenue. Commercial market forecasts vary by what they include and remain estimates, not audited worldwide receipts.",
+    "What does a quoted fee cover? For breast augmentation in the United States, [the American Society of Plastic Surgeons](https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/cost) explains that the surgeon’s fee excludes anesthesia and operating room charges. Ask for an itemized estimate before comparing two quotes. Multiplying a US surgeon’s fee by the worldwide number of procedures would give a misleading estimate of total spending.",
     "Turkey, Brazil, the US and South Korea should not be treated as single-quality systems. Clinics within a country vary. A lower quote abroad may reflect different costs or an incomplete package; a high domestic price does not guarantee better care. Ask who performs the operation, where it happens, which charges are excluded and who pays if the result requires treatment after returning home.",
     "[CDC’s June 2026 investigation](https://wwwnc.cdc.gov/eid/article/32/6/25-1883_article) reviewed adverse outcomes among US residents travelling for cosmetic procedures, including domestic travel. It documents infection-control and follow-up concerns, but its selected consultations cannot yield a complication rate for all medical tourists. That distinction prevents a real warning from becoming a misleading country ranking. [CDC travel guidance](https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html) also highlights the difficulty and expense of managing complications across borders.",
     "The economic tension is straightforward: providers sell an intervention while patients need independent information about its limits. Financing and repeat subscriptions can make initial access easier while expanding long-term commitments. Transparent total pricing, realistic aftercare and the freedom to refuse extras are therefore part of quality. An attractive hotel or persuasive coordinator is not evidence that the medical arrangements have been independently checked.",
@@ -185,8 +185,8 @@ export const plasticSurgeryArticle: Article = {
       "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     },
     {
-      "name": "ASPS: 2024 statistics and surgeon fee ranges",
-      "url": "https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf"
+      "name": "ASPS on the costs of breast augmentation",
+      "url": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/cost"
     },
     {
       "name": "GMC: cosmetic interventions, consent, young people and marketing",

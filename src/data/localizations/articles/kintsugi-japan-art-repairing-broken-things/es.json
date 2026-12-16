@@ -25,7 +25,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-27",
-  "updatedAt": "2026-10-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/kintsugi-urushi-gold-ceramic-repair-ai-editorial.webp",
     "alt": "Ilustración con IA de un artesano aplicando juntas doradas a un cuenco de cerámica reparado"
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Antes de utilizar una pieza reparada para comer o beber, obtenga indicaciones explícitas sobre el sistema completo y el uso previsto. No deduzca su idoneidad por el color dorado, la palabra natural o el aspecto endurecido. Siga las instrucciones del fabricante sobre calor, lavado y curado. El urushi sin curar puede provocar reacciones cutáneas alérgicas, según la documentación de conservación del V&A; los principiantes deben aprender su manejo con un instructor cualificado, no improvisarlo desde una fotografía. [Fuente: www.vam.ac.uk (7)](https://www.vam.ac.uk/__data/assets/pdf_file/0003/177204/15743_file.pdf)"
+      "text": "Si quiere servir sopa caliente en un cuenco restaurado, pregunte si la reparación permite el contacto con alimentos a esa temperatura. [Lakeside Pottery](https://lakesidepottery.com/Pages/Pottery-tips/epoxy-food-safety-ceramic-pottery-repair.htm) explica las limitaciones de las reparaciones con epoxi para piezas decorativas. La técnica tradicional presenta otro riesgo. Un [estudio sobre la laca japonesa](https://pubmed.ncbi.nlm.nih.gov/1451490/) documenta reacciones alérgicas en la piel por contacto con el urushi. Antes de manipular la laca cruda, busque orientación profesional."
     },
     {
       "type": "heading",
@@ -154,8 +154,8 @@
       "url": "https://www.vam.ac.uk/shop/homeware/kintsugi-gold-repair-kit-160088.html"
     },
     {
-      "label": "Referencia en inglés · V&A Conservation Journal",
-      "url": "https://www.vam.ac.uk/__data/assets/pdf_file/0003/177204/15743_file.pdf"
+      "label": "Lakeside Pottery, resinas epoxi y contacto con alimentos",
+      "url": "https://lakesidepottery.com/Pages/Pottery-tips/epoxy-food-safety-ceramic-pottery-repair.htm"
     }
   ],
   "faq": []

@@ -34,7 +34,7 @@
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-03",
-  "updatedAt": "2026-10-03",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/michael-jackson-life-music-legacy.jpg",
     "alt": "صورة مقربة لمايكل جاكسون أمام خلفية داكنة"
@@ -74,7 +74,7 @@
     },
     {
       "type": "paragraph",
-      "text": "أظهرت Don’t Stop ’Til You Get Enough وRock with You بناء موسيقيا محكما خلف متعة الرقص. كان الصوت الحاد والتنفس والنبر الإيقاعي جزءا من التوزيع. استمرت شراكته مع جونز في Thriller وBad، لكن الإنجاز شارك فيه أيضا كتّاب الأغاني والعازفون ومهندسو الصوت والموزعون، ولم يكن نتاج النجم وحده. [قاعة مشاهير الروك: مايكل جاكسون](https://rockhall.com/inductees/michael-jackson/) [تركة جاكسون: الألبومات الرسمية](https://www.michaeljackson.com/the-artist/albums)"
+      "text": "أظهرت Don’t Stop ’Til You Get Enough وRock with You بناء موسيقيا محكما خلف متعة الرقص. كان الصوت الحاد والتنفس والنبر الإيقاعي جزءا من التوزيع. استمرت شراكته مع جونز في Thriller وBad، لكن الإنجاز شارك فيه أيضا كتّاب الأغاني والعازفون ومهندسو الصوت والموزعون، ولم يكن نتاج النجم وحده. [قاعة مشاهير الروك: مايكل جاكسون](https://rockhall.com/inductees/michael-jackson/) [ألبومات مايكل جاكسون على موقعه الرسمي، Off the Wall](https://www.michaeljackson.com/albums/off-the-wall/)"
     },
     {
       "type": "heading",
@@ -110,7 +110,7 @@
     },
     {
       "type": "paragraph",
-      "text": "صدر Bad عام 1987 وأصبح أول ألبوم يضم خمس أغنيات منفردة تتصدر القائمة الأمريكية. وقدمت مرحلته أيضا Smooth Criminal، التي حوّلت مشهد ملهى ليلي إلى تمرين في التشويق عبر رقص جماعي محكم. أثبت النجاح أن مسيرة جاكسون العالمية أكبر من ألبوم سابق استثنائي واحد. [قاعة مشاهير الروك: مايكل جاكسون](https://rockhall.com/inductees/michael-jackson/) [تركة جاكسون: الألبومات الرسمية](https://www.michaeljackson.com/the-artist/albums)"
+      "text": "صدر Bad عام 1987 وأصبح أول ألبوم يضم خمس أغنيات منفردة تتصدر القائمة الأمريكية. وقدمت مرحلته أيضا Smooth Criminal، التي حوّلت مشهد ملهى ليلي إلى تمرين في التشويق عبر رقص جماعي محكم. أثبت النجاح أن مسيرة جاكسون العالمية أكبر من ألبوم سابق استثنائي واحد. [قاعة مشاهير الروك: مايكل جاكسون](https://rockhall.com/inductees/michael-jackson/) [الألبومات الرسمية، Bad](https://www.michaeljackson.com/albums/bad/)"
     },
     {
       "type": "heading",
@@ -178,7 +178,7 @@
     },
     {
       "type": "paragraph",
-      "text": "صدر HIStory: Past, Present and Future, Book I عام 1995، جامعا مختارات سابقة ومواد جديدة. تنتمي Scream مع جانيت جاكسون وEarth Song وThey Don’t Care About Us إلى مرحلة برز فيها الغضب والتدقيق العام والقضايا الاجتماعية. وتلاها Invincible عام 2001، آخر ألبوم استوديو صدر له في حياته. [تركة جاكسون: الألبومات الرسمية](https://www.michaeljackson.com/the-artist/albums)"
+      "text": "صدر HIStory: Past, Present and Future, Book I عام 1995، جامعا مختارات سابقة ومواد جديدة. تنتمي Scream مع جانيت جاكسون وEarth Song وThey Don’t Care About Us إلى مرحلة برز فيها الغضب والتدقيق العام والقضايا الاجتماعية. وتلاها Invincible عام 2001، آخر ألبوم استوديو صدر له في حياته. [الألبومات الرسمية، HIStory](https://www.michaeljackson.com/albums/history-past-present-and-future-book-i/)"
     },
     {
       "type": "paragraph",
@@ -359,8 +359,8 @@
       "url": "https://music.apple.com/us/album/dangerous/322847038"
     },
     {
-      "label": "تركة جاكسون: الألبومات الرسمية",
-      "url": "https://www.michaeljackson.com/the-artist/albums"
+      "label": "ألبومات مايكل جاكسون على موقعه الرسمي، Off the Wall",
+      "url": "https://www.michaeljackson.com/albums/off-the-wall/"
     },
     {
       "label": "أسوشيتد برس، التسوية المدنية في صحيفة ذا أوبزرفر، 26 يناير 1994، ص 6",

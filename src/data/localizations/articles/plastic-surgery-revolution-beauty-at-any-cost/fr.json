@@ -28,7 +28,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/plastic-surgery-clinic-ai-editorial-illustration.png",
     "alt": "Illustration éditoriale générée par IA d’injections esthétiques en clinique, sans représenter une véritable patiente ni une technique recommandée"
@@ -209,7 +209,7 @@
     },
     {
       "type": "paragraph",
-      "text": "[Les tableaux de tarifs ASPS 2024](https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf) présentent des fourchettes d’honoraires de chirurgien, non tous les coûts. Anesthésie, établissement, examens, vêtements compressifs, absence professionnelle et reprises changent la facture. Cette enquête ne multiplie pas des honoraires américains par des actes mondiaux pour inventer un revenu sectoriel. Les prévisions commerciales dépendent de leur périmètre ; ce sont des estimations, pas des recettes mondiales auditées."
+      "text": "Que comprend le devis ? Pour une augmentation mammaire aux États-Unis, [la société américaine de chirurgie plastique](https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/cost) précise que les honoraires du chirurgien excluent l’anesthésie et les frais de bloc opératoire. Demandez le détail des postes pour comparer deux devis. Multiplier les seuls honoraires américains par le nombre mondial d’interventions donnerait une estimation trompeuse des dépenses."
     },
     {
       "type": "paragraph",
@@ -371,8 +371,8 @@
       "url": "https://www.cdc.gov/yellow-book/hcp/health-care-abroad/medical-tourism.html"
     },
     {
-      "label": "ASPS : statistiques et honoraires 2024",
-      "url": "https://www.plasticsurgery.org/documents/news/statistics/2024/plastic-surgery-statistics-report-2024.pdf"
+      "label": "ASPS, coût d’une augmentation mammaire",
+      "url": "https://www.plasticsurgery.org/cosmetic-procedures/breast-augmentation/cost"
     },
     {
       "label": "GMC : consentement, jeunes et publicité",

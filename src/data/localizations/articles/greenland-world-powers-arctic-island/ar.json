@@ -29,7 +29,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-01",
-  "updatedAt": "2026-10-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/greenland-denmark-us-arctic-island.png",
     "alt": "رسم توضيحي تحريري لشخص يطل على مستوطنة ساحلية في جرينلاند وعلم جرينلاند والجبال الجليدية وسفينة الدورية وقبة الرادار"
@@ -241,7 +241,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تحدد النظرة العامة الاقتصادية المنشورة لهيئة إحصاءات جرينلاند الأسماك والأطعمة البحرية كصادرات مركزية وتسجل المنحة السنوية الكبيرة التي تقدمها الدانمرك. ويساعد هذا الهيكل في تفسير أهمية الخدمات العامة والتوظيف والإيرادات المستقبلية في هذا النقاش. وتشكل تنمية المعادن أحد المصادر المحتملة للتنويع، ولكن لا يمكن التعامل مع الدخل المحتمل للمنجم باعتباره إيرادات متاحة بالفعل لتمويل دولة مستقلة. [إحصائيات جرينلاند: جرينلاند في أرقام 2025](https://stat.gl/publ/en/GF/2025/pdf/Greenland%20in%20Figures%202025.pdf)"
+      "text": "تدرّ صادرات الأسماك دخلًا على شركات الصيد والعاملين فيها في غرينلاند، فيما تدخل المنحة الدنماركية السنوية مباشرة في الموازنة العامة. لذلك يصعب الاستدلال من مبيعات منجم متوقعة على حجم الأموال التي ستتاح لتمويل الخدمات العامة. [البنك المركزي الدنماركي، اقتصاد غرينلاند](https://www.nationalbanken.dk/media/ixmd0nrj/reforms-can-make-greenlands-economy-more-self-sustaining.pdf)"
     },
     {
       "type": "paragraph",
@@ -402,8 +402,8 @@
       "url": "https://www.investing.com/news/commodities-news/greenland-election-tests-independence-ambitions-as-us-interest-looms-3919511"
     },
     {
-      "label": "إحصائيات جرينلاند: جرينلاند في أرقام 2025",
-      "url": "https://stat.gl/publ/en/GF/2025/pdf/Greenland%20in%20Figures%202025.pdf"
+      "label": "البنك المركزي الدنماركي، اقتصاد غرينلاند",
+      "url": "https://www.nationalbanken.dk/media/ixmd0nrj/reforms-can-make-greenlands-economy-more-self-sustaining.pdf"
     },
     {
       "label": "جامعة جرينلاند: تحقيق مستقل حول اللولب، 9 سبتمبر 2025",

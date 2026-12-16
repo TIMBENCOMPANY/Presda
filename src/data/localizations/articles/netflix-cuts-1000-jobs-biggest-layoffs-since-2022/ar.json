@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-10-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/netflix-layoffs-hero.png",
     "alt": "رسم تحريري مولد بالذكاء الاصطناعي لمدخل مجمع يحمل علامة نتفليكس نهارا، وليس صورة توثيقية"
@@ -34,7 +34,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "تلغي نتفليكس نحو ألف وظيفة، أي قرابة 6% من قوتها العاملة، في أكبر موجة تسريح لديها منذ 2022. ونقلت رويترز القرار في 14 أكتوبر 2026، استنادا إلى وول ستريت جورنال ورسالة داخلية موجهة إلى الموظفين. [رويترز عبر بورصوراما](https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960)"
+      "text": "أفادت [رويترز](https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527) في 14 أكتوبر 2026 بأن نتفليكس تعتزم إلغاء نحو ألف وظيفة، أي قرابة 6% من قوتها العاملة. واطلعت الوكالة على مذكرة داخلية بشأن أكبر خفض للوظائف في الشركة منذ عام 2022."
     },
     {
       "type": "paragraph",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "بحسب رواية رويترز لتقرير الصحيفة، أبلغ الرئيسان التنفيذيان المشاركان غريغ بيترز وتيد ساراندوس الموظفين أن معظم التخفيضات ستطال فرق المنتجات والتكنولوجيا والشؤون القانونية والموارد البشرية. والأرقام تقريبية، وليست إحصاء نهائيا مدققا لأسماء المغادرين. [رويترز](https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960)"
+      "text": "وفي رسالة إلى الموظفين اطلعت عليها [رويترز](https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527)، أوضح الرئيسان التنفيذيان المشاركان غريغ بيترز وتيد ساراندوس أن معظم التخفيضات ستطال فرق المنتجات والتكنولوجيا والشؤون القانونية والموارد البشرية. ولا يبيّن الرقم الإجمالي حصة كل قسم."
     },
     {
       "type": "paragraph",
@@ -64,7 +64,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تضع رسالة الإدارة، كما نقلتها الصحيفة ولخصتها رويترز، التخفيضات ضمن مراجعة توزيع العاملين والموارد. وهذا يشرح أولويات الإدارة، لكنه لا يثبت بصورة مستقلة أن كل وظيفة ملغاة كانت غير ضرورية. نرفق تقرير الصحيفة الأصلي، مع إسناد تفاصيل الأقسام إلى رواية رويترز عنه. [وول ستريت جورنال](https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3)"
+      "text": "وتناولت [وول ستريت جورنال](https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3) التخفيضات أيضًا. وتحدثت الإدارة عن تغيير الأولويات. ولتقييم أثره، يلزم معرفة المشاريع التي تقلّصت فرقها وحجم العمل الذي انتقل إلى فرق أخرى."
     },
     {
       "type": "paragraph",
@@ -133,15 +133,15 @@
   ],
   "sources": [
     {
-      "label": "رويترز عبر بورصوراما",
-      "url": "https://www.boursorama.com/bourse/actualites/netflix-supprime-environ-6-de-ses-effectifs-dans-le-cadre-de-la-plus-importante-vague-de-licenciements-depuis-2022-selon-le-wsj-8cd433f3f3dd1451cdfe2da948726960"
+      "label": "رويترز عبر ماركت سكرينر، 14 أكتوبر 2026",
+      "url": "https://www.marketscreener.com/news/netflix-cuts-about-6-of-jobs-in-biggest-layoff-since-2022-wsj-reports-ce785dd2df8ef527"
     },
     {
       "label": "تك كرانش: تأكيد الشركة",
       "url": "https://techcrunch.com/2026/10/14/netflix-to-lay-off-1000-staff-amid-intensifying-competition-for-user-attention/"
     },
     {
-      "label": "وول ستريت جورنال، نقلا عبر رويترز",
+      "label": "وول ستريت جورنال",
       "url": "https://www.wsj.com/business/media/netflix-eliminates-about-6-of-staff-in-biggest-cuts-since-2022-0a2d8ec3"
     },
     {
