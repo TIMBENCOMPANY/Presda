@@ -27,7 +27,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/france-student-protests-ai-editorial-illustration.png",
     "alt": "رسم تحريري مولد بالذكاء الاصطناعي لاحتجاج قرب قوس النصر، وليس صورة حقيقية لمظاهرات أكتوبر 2026"
@@ -172,11 +172,11 @@
   ],
   "sources": [
     {
-      "label": "Élysée: Macron’s September 30 remarks in Spain",
+      "label": "Élysée · تصريحات ماكرون في إسبانيا يوم 30 سبتمبر",
       "url": "https://www.elysee.fr/emmanuel-macron/2026/09/30/visite-detat-en-espagne"
     },
     {
-      "label": "Élysée: Constitution, Article 6 and consecutive presidential terms",
+      "label": "Élysée · المادة السادسة من الدستور الفرنسي",
       "url": "https://www.elysee.fr/la-presidence/la-constitution-de-la-cinquieme-republique"
     },
     {
@@ -184,59 +184,59 @@
       "url": "https://uk.marketscreener.com/news/french-student-protesters-vow-to-keep-up-their-fight-after-scoring-first-win-ce785ddfd18cf423"
     },
     {
-      "label": "AP, October 4: origins of the school protests",
+      "label": "AP · بدايات احتجاجات طلاب الثانوي",
       "url": "https://apnews.com/article/8d7e85c276be051571d4df7df442cb9e"
     },
     {
-      "label": "Le Monde, October 5: origins, demands and education context",
+      "label": "Le Monde · المطالب والسياق التعليمي",
       "url": "https://www.lemonde.fr/en/france/article/2026/10/05/why-french-high-schoolers-are-protesting-and-why-their-movement-is-already-historic_6758257_7.html"
     },
     {
-      "label": "AP, October 1: prime minister convenes crisis meeting",
+      "label": "AP · اجتماع الأزمة في 1 أكتوبر",
       "url": "https://apnews.com/article/0d1dc395f7e69ebcd115eca632c6165d"
     },
     {
-      "label": "Education Ministry, October 6: consultation and October 4 government roadmap",
+      "label": "وزارة التعليم · مشاورات 6 أكتوبر",
       "url": "https://www.education.gouv.fr/lyceennes-lyceens-vous-avez-la-parole-506143"
     },
     {
-      "label": "AP, October 6: nationwide rallies and government response",
+      "label": "AP · التجمعات في أنحاء البلاد يوم 6 أكتوبر",
       "url": "https://apnews.com/article/dd78a1a2b80d4c84a92bcdde6f96e988"
     },
     {
-      "label": "AFP, October 6: turnout, peaceful marches and incidents",
+      "label": "AFP · المشاركة والحوادث يوم 6 أكتوبر",
       "url": "https://www.afp.com/en/gen-z-has-risen-tens-thousands-mass-tense-france-school-protests"
     },
     {
-      "label": "CGT, October 6: organizer turnout estimate and demands",
+      "label": "CGT · تقدير النقابة لأعداد المشاركين",
       "url": "https://www.cgt.fr/comm-de-presse/apres-la-maree-humaine-du-6-octobre-le-gouvernement-doit-repondre-sans-delai-aux-revendications-des"
     },
     {
-      "label": "Reuters, October 8: ministry figures and teacher announcement",
+      "label": "Reuters · أرقام الوزارة في 8 أكتوبر",
       "url": "https://www.boursorama.com/impots/actualites/en-direct-france-trois-mille-enseignants-en-renfort-dit-geffray-apres-l-acte-iv-du-mouvement-lyceen-9937fcf2b1708b0017059923534412d4"
     },
     {
-      "label": "Le Monde, October 9: reporting on the October 8 demonstrations",
+      "label": "Le Monde · تقرير عن احتجاجات 8 أكتوبر",
       "url": "https://www.lemonde.fr/en/france/article/2026/10/09/high-school-protests-draw-tens-of-thousands-across-france-for-second-time-in-a-week_6758404_7.html"
     },
     {
-      "label": "Justice Ministry, October 9: judicial figures as of October 8 at 17:00",
+      "label": "وزارة العدل · الحصيلة القضائية حتى 8 أكتوبر",
       "url": "https://www.justice.gouv.fr/actualites/espace-presse/bilan-judiciaire-violences-urbaines-marge-du-mouvement-lyceen-0"
     },
     {
-      "label": "Le Monde / AFP, October 9: Interior Ministry confirms 24 IGPN investigations",
+      "label": "Le Monde / AFP · تحقيقات المفتشية العامة للشرطة",
       "url": "https://www.lemonde.fr/societe/live/2026/10/09/en-direct-mobilisation-lyceenne-plus-de-6-800-personnes-placees-en-garde-a-vue-moins-de-la-moitie-font-l-objet-de-poursuites-selon-le-gouvernement_6788487_3224.html"
     },
     {
-      "label": "Le Monde, October 7: limited provisional suspension of EF-SON grenades",
+      "label": "Le Monde · الإجراء المؤقت في 7 أكتوبر",
       "url": "https://www.lemonde.fr/en/france/article/2026/10/07/what-is-the-ef-son-stun-grenade-france-has-suspended-after-it-mutilated-a-high-schooler_6758348_7.html"
     },
     {
-      "label": "Ifop / LCI: October 6–7 survey, results and methodology",
+      "label": "Ifop / LCI · منهجية استطلاع 6 و7 أكتوبر ونتائجه",
       "url": "https://www.ifopgroup.com/article/les-francais-et-le-mouvement-des-lyceens/"
     },
     {
-      "label": "SNES-FSU: call for a strike on October 13",
+      "label": "SNES-FSU · دعوة إلى الإضراب في 13 أكتوبر",
       "url": "https://www.snes.edu/agissons/campagnes/en-greve-le-13-octobre/"
     }
   ],

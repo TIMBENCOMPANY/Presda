@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-05",
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/free-will-decisions-diverging-paths-conceptual-editorial.jpg",
     "alt": "Ilustración conceptual de una persona ante dos caminos, como metáfora de las decisiones y el libre albedrío.",
@@ -124,7 +124,7 @@
       "url": "https://plato.stanford.edu/entries/freewill/"
     },
     {
-      "label": "Referencia en inglés · Libet and colleagues: conscious intention and cerebral activity, 1983",
+      "label": "Libet et al. · Intención consciente y actividad cerebral",
       "url": "https://pubmed.ncbi.nlm.nih.gov/6640273/"
     },
     {
@@ -140,11 +140,11 @@
       "url": "https://elifesciences.org/articles/39787"
     },
     {
-      "label": "Referencia en inglés · Schultze-Kraft and colleagues: cancelling self-initiated movements, 2016",
+      "label": "Schultze-Kraft et al. · Interrupción del movimiento voluntario",
       "url": "https://pubmed.ncbi.nlm.nih.gov/26668390/"
     },
     {
-      "label": "Referencia en inglés · Stanford Encyclopedia of Philosophy: compatibilism",
+      "label": "Stanford Encyclopedia of Philosophy · Compatibilismo",
       "url": "https://plato.stanford.edu/entries/compatibilism/"
     }
   ],
