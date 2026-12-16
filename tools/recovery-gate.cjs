@@ -8,6 +8,13 @@ const canonical = path => 'https://presda.com'+path
 const date = value => /^\d{4}-\d{2}-\d{2}$/.test(value) &&
   !isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0,10) === value
 
+function validateInlineLabels(url, article) {
+  // Hosts may occur in prose. Reject only placeholder labels on actual links.
+  const text = JSON.stringify([article.content, article.faq])
+  const match = text.match(/\[(?:source|fuente|المصدر)\s*[:·]\s*(?:https?:\/\/)?[a-z0-9.-]+\.[a-z]{2,}\/?\]\(https?:\/\//i)
+  assert.ok(!match, url+' domain-only inline source '+match?.[0])
+}
+
 function validateEdition(row) {
   const {url, title, seo, description, published, updated, refs, alt, image} = row
   for (const v of [title,seo,description,alt,image]) assert.ok(v?.trim(),url+' missing metadata')
@@ -68,6 +75,7 @@ function gate(){
       const item={url,title:record?.title??a.title,seo:record?.seoTitle??a.seoTitle,description:record?.description??a.metaDescription,
         published:record?.publishedAt??a.date,updated:record?.updatedAt??a.lastUpdated??a.date,refs:record?.sources??a.references,alt:record?.image.alt??a.coverAlt,image:a.coverImage}
       validateEdition(item)
+      validateInlineLabels(url,record??a)
       assert.deepEqual(getLanguageAlternates(path),expected,url+' hreflang')
       for(const [dest,target] of Object.entries(routes))assert.equal(languageDestination(path,dest,translationRoutes),target,url+' selector '+dest)
       editions.push(item)
@@ -78,5 +86,5 @@ function gate(){
   fs.writeFileSync('.seo-cache/recovery-issues.json',JSON.stringify(issues,null,2))
   console.log('Recovery gate:',editions.length,'editions,',editions.length*4,'language destinations,',issues.length,'dimension flags')
 }
-module.exports={gate,validateEdition}
+module.exports={gate,validateEdition,validateInlineLabels}
 if(require.main===module)gate()

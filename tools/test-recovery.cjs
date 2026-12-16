@@ -12,7 +12,13 @@ assert.equal(classification({error:'ENOTFOUND'}),'unresolved')
 const scrubbed=report(articleUrl,{status:200,final:'https://example.org/?ticket=test',location:'/?ticket=test'})
 assert.equal(scrubbed.final,'https://example.org/')
 assert.ok(!Object.hasOwn(scrubbed,'location'))
-const { validateEdition } = require('./recovery-gate.cjs')
+const { validateEdition, validateInlineLabels } = require('./recovery-gate.cjs')
+for (const label of ['Source : example.org','Source · example.org','Fuente: example.org','المصدر: example.org']) {
+  const text = '['+label+'](https://example.org/research)'
+  for (const article of [{content:[text]}, {content:[{text}]}, {faq:[{answer:text}]}])
+    assert.throws(()=>validateInlineLabels('/test/',article),/domain-only inline source/)
+}
+validateInlineLabels('/test/',{content:['Source: example.org', '[Source · example.org survey results](https://example.org/data)']})
 const ref={name:'Study',url:'https://example.org/study'}
 const fixture={title:'Title',seo:'Title',description:'Summary',published:'2026-11-01',updated:'2026-11-01',url:'/test/',refs:[ref],image:'/hero.jpg',alt:'Description'}
 validateEdition(fixture)
