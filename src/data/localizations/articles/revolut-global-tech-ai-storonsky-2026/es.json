@@ -11,8 +11,8 @@
   },
   "title": "REVOLUT: DE BANCO DIGITAL A GIGANTE TECNOLÓGICO GLOBAL",
   "seoTitle": "Revolut: ambición tecnológica, IA y valoración privada",
-  "description": "Nik Storonsky quiere superar la banca. Modelos de IA, resultados de 2025, valoración privada reportada de 115.000 millones de dólares y licencias.",
-  "excerpt": "Nik Storonsky quiere superar la banca. Modelos de IA, resultados de 2025, valoración privada reportada de 115.000 millones de dólares y licencias.",
+  "description": "Revolut confirmó en noviembre de 2026 una valoración de 115.000 millones de dólares. ¿Qué revelan sus beneficios, sus herramientas de IA y sus licencias bancarias?",
+  "excerpt": "Revolut confirmó en noviembre de 2026 una valoración de 115.000 millones de dólares. ¿Qué revelan sus beneficios, sus herramientas de IA y sus licencias bancarias?",
   "headlineHighlights": {
     "red": "REVOLUT",
     "gold": "GIGANTE TECNOLÓGICO GLOBAL"
@@ -23,7 +23,7 @@
     "Nik Storonsky",
     "PRAGMA"
   ],
-  "searchIntent": "Nik Storonsky quiere superar la banca. Modelos de IA, resultados de 2025, valoración privada reportada de 115.000 millones de dólares y licencias.",
+  "searchIntent": "Revolut confirmó en noviembre de 2026 una valoración de 115.000 millones de dólares. ¿Qué revelan sus beneficios, sus herramientas de IA y sus licencias bancarias?",
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-10",
@@ -91,11 +91,11 @@
     },
     {
       "type": "paragraph",
-      "text": "[Reuters informó de una valoración implícita de 115.000 millones de dólares en la venta secundaria de julio de 2026](https://live.euronext.com/en/financial-news/revolut-starts-share-sale-115-billion-valuation-source-says), citando a una fuente conocedora. Su cobertura de octubre mantuvo esa valoración privada. Entre los hitos previos están [la serie E de 800 millones de dólares a 33.000 millones de valoración en 2021](https://www.revolut.com/news/revolut_raises_800m_series_e_funding_from_softbank_vision_fund_2_and_tiger_global/) y [la venta de acciones completada a 75.000 millones en noviembre de 2025](https://www.revolut.com/news/revolut_completes_fundraising_process_establishing_75_billion_valuation/), con Coatue, Greenoaks, Dragoneer, Fidelity y NVentures, entre otros. Son operaciones distintas, no una cotización pública continua."
+      "text": "El 4 de noviembre de 2026, Revolut confirmó que su última ronda de financiación valoraba la empresa en 115.000 millones de dólares. Reuters había adelantado esa cifra en julio, según una fuente conocedora del proyecto de venta de acciones. En noviembre de 2025, Revolut había anunciado una valoración de 75.000 millones. Ninguna de esas cifras indica el importe de las acciones vendidas. [Revolut · Cierre de la financiación y valoración de 115.000 millones de dólares el 4 de noviembre de 2026](https://www.revolut.com/en-ES/news/revolut_completes_fundraising_process_establishing_115_billion_valuation/) [Reuters / Euronext · Valoración de 115.000 millones de dólares según Reuters](https://live.euronext.com/en/financial-news/revolut-starts-share-sale-115-billion-valuation-source-says) [Revolut · Valoración de 75.000 millones de dólares el 24 de noviembre de 2025](https://www.revolut.com/news/revolut_completes_fundraising_process_establishing_75_billion_valuation/)"
     },
     {
       "type": "paragraph",
-      "text": "En una venta secundaria, los accionistas existentes venden títulos y reciben liquidez. No significa automáticamente que la empresa obtenga esa suma como financiación nueva. Una valoración privada de capital no es ingreso ni efectivo, y tampoco capitalización bursátil. Compararla con bancos cotizados exige considerar diferencias de liquidez, derechos, información y fechas."
+      "text": "En la serie E de 2021, los inversores aportaron 800 millones de dólares y la empresa se valoró en 33.000 millones. En una venta secundaria, quienes venden las acciones existentes reciben el dinero. Para comparar la valoración con la capitalización de un banco cotizado conviene comprobar la fecha de la operación y los derechos de las acciones. [Revolut · Serie E de 800 millones de dólares en julio de 2021](https://www.revolut.com/news/revolut_raises_800m_series_e_funding_from_softbank_vision_fund_2_and_tiger_global/)"
     },
     {
       "type": "heading",
@@ -242,12 +242,16 @@
     {
       "label": "Reuters · Competencia bancaria, 4 de octubre de 2026",
       "url": "https://www.investing.com/news/economy-news/revoluts-rise-to-become-europes-115-billion-big-bank-rival-4930922"
+    },
+    {
+      "label": "Revolut · Cierre de la financiación y valoración de 115.000 millones de dólares el 4 de noviembre de 2026",
+      "url": "https://www.revolut.com/en-ES/news/revolut_completes_fundraising_process_establishing_115_billion_valuation/"
     }
   ],
   "faq": [
     {
       "question": "¿Revolut vale 115.000 millones de dólares en bolsa?",
-      "answer": "No. Es una valoración privada implícita reportada en una venta secundaria, no capitalización bursátil."
+      "answer": "No. Revolut anunció esa valoración el 4 de noviembre de 2026 al cerrar una ronda privada de financiación."
     },
     {
       "question": "¿Cuál fue el beneficio de Revolut en 2025?",

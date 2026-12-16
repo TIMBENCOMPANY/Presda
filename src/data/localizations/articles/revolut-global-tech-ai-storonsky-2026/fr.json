@@ -11,8 +11,8 @@
   },
   "title": "REVOLUT : DE LA BANQUE NUMÉRIQUE AU GÉANT TECHNOLOGIQUE MONDIAL",
   "seoTitle": "Revolut : ambition technologique, IA et valorisation privée",
-  "description": "Nik Storonsky veut dépasser la banque. Modèles d’IA, résultats 2025, valorisation privée annoncée de 115 milliards de dollars et défis réglementaires.",
-  "excerpt": "Nik Storonsky veut dépasser la banque. Modèles d’IA, résultats 2025, valorisation privée annoncée de 115 milliards de dollars et défis réglementaires.",
+  "description": "Revolut a confirmé en novembre 2026 une valorisation de 115 milliards de dollars. Que révèlent ses bénéfices, ses outils d’IA et ses agréments bancaires ?",
+  "excerpt": "Revolut a confirmé en novembre 2026 une valorisation de 115 milliards de dollars. Que révèlent ses bénéfices, ses outils d’IA et ses agréments bancaires ?",
   "headlineHighlights": {
     "red": "REVOLUT",
     "gold": "GÉANT TECHNOLOGIQUE MONDIAL"
@@ -23,7 +23,7 @@
     "Nik Storonsky",
     "PRAGMA"
   ],
-  "searchIntent": "Nik Storonsky veut dépasser la banque. Modèles d’IA, résultats 2025, valorisation privée annoncée de 115 milliards de dollars et défis réglementaires.",
+  "searchIntent": "Revolut a confirmé en novembre 2026 une valorisation de 115 milliards de dollars. Que révèlent ses bénéfices, ses outils d’IA et ses agréments bancaires ?",
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-10",
@@ -91,11 +91,11 @@
     },
     {
       "type": "paragraph",
-      "text": "[Reuters rapporte une valorisation implicite de 115 milliards de dollars pour la vente secondaire de juillet 2026](https://live.euronext.com/en/financial-news/revolut-starts-share-sale-115-billion-valuation-source-says), selon une source connaissant les conditions. Sa couverture d’octobre utilise encore cette valeur privée. Parmi les jalons antérieurs figurent [la série E de 800 millions de dollars à 33 milliards de valorisation en 2021](https://www.revolut.com/news/revolut_raises_800m_series_e_funding_from_softbank_vision_fund_2_and_tiger_global/) et [la vente d’actions finalisée à 75 milliards en novembre 2025](https://www.revolut.com/news/revolut_completes_fundraising_process_establishing_75_billion_valuation/), avec notamment Coatue, Greenoaks, Dragoneer, Fidelity et NVentures. Ce sont des opérations différentes, pas un cours boursier continu."
+      "text": "Le 4 novembre 2026, Revolut a confirmé que sa dernière levée de fonds valorisait le groupe à 115 milliards de dollars. Reuters avait avancé ce chiffre en juillet, citant une source au fait du projet de cession d’actions. En novembre 2025, Revolut avait annoncé une valorisation de 75 milliards de dollars. Les deux montants désignent la valeur de l’entreprise, sans indiquer le montant des actions cédées. [Revolut · Clôture du financement et valorisation de 115 milliards de dollars le 4 novembre 2026](https://www.revolut.com/en-ES/news/revolut_completes_fundraising_process_establishing_115_billion_valuation/) [Reuters / Euronext · Valorisation de 115 milliards de dollars selon Reuters](https://live.euronext.com/en/financial-news/revolut-starts-share-sale-115-billion-valuation-source-says) [Revolut · Valorisation de 75 milliards de dollars le 24 novembre 2025](https://www.revolut.com/news/revolut_completes_fundraising_process_establishing_75_billion_valuation/)"
     },
     {
       "type": "paragraph",
-      "text": "Dans une vente secondaire, des actionnaires existants cèdent leurs titres. Ils reçoivent des liquidités, sans que le groupe obtienne automatiquement un financement neuf équivalent. Une valorisation privée des capitaux propres n’est ni un revenu ni de la trésorerie, et n’est pas une capitalisation boursière. Comparer avec des banques cotées suppose de tenir compte de la liquidité, des droits des titres, de l’information et des dates."
+      "text": "Lors de la série E de 2021, les investisseurs ont apporté 800 millions de dollars pour une valorisation de 33 milliards. Lors d’une cession sur le marché secondaire, le prix des actions existantes revient aux vendeurs. Pour comparer une valorisation privée à la capitalisation d’une banque cotée, il faut examiner la date de la transaction et les droits attachés aux titres. [Revolut · Série E de 800 millions de dollars en juillet 2021](https://www.revolut.com/news/revolut_raises_800m_series_e_funding_from_softbank_vision_fund_2_and_tiger_global/)"
     },
     {
       "type": "heading",
@@ -242,12 +242,16 @@
     {
       "label": "Reuters · Concurrence bancaire, 4 octobre 2026",
       "url": "https://www.investing.com/news/economy-news/revoluts-rise-to-become-europes-115-billion-big-bank-rival-4930922"
+    },
+    {
+      "label": "Revolut · Clôture du financement et valorisation de 115 milliards de dollars le 4 novembre 2026",
+      "url": "https://www.revolut.com/en-ES/news/revolut_completes_fundraising_process_establishing_115_billion_valuation/"
     }
   ],
   "faq": [
     {
       "question": "Revolut vaut-il 115 milliards de dollars en Bourse ?",
-      "answer": "Non. Il s’agit d’une valorisation privée implicite rapportée pour une vente secondaire, pas d’une capitalisation boursière."
+      "answer": "Non. Revolut a annoncé cette valorisation le 4 novembre 2026 à la clôture d’une levée de fonds privée."
     },
     {
       "question": "Quel était le bénéfice de Revolut en 2025 ?",

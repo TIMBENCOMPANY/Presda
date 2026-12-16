@@ -5,12 +5,12 @@ export const revolutArticle: Article = {
   "slug": "revolut-global-tech-ai-storonsky-2026",
   "title": "REVOLUT: FROM DIGITAL BANK TO GLOBAL TECH GIANT",
   "seoTitle": "Revolut’s Global Tech Ambition: AI, Profits and $115B Valuation",
-  "metaDescription": "Nik Storonsky wants Revolut to grow beyond banking. Explore its AI models, 2025 financial results, reported $115B private valuation and licensing challenges.",
-  "excerpt": "Nik Storonsky wants Revolut to grow beyond banking. Explore its AI models, 2025 financial results, reported $115B private valuation and licensing challenges.",
+  "metaDescription": "Revolut confirmed a $115 billion valuation in November 2026. How do its profits, AI products and banking licences measure up to its ambitions?",
+  "excerpt": "Revolut confirmed a $115 billion valuation in November 2026. How do its profits, AI products and banking licences measure up to its ambitions?",
   "category": "Business",
   "schemaType": "NewsArticle",
   "date": "2026-10-10",
-  "lastUpdated": "2026-10-10",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
@@ -47,8 +47,8 @@ export const revolutArticle: Article = {
     "[The audited consolidated income statement, page 96](https://assets.revolut.com/pdf/annualreport2025.pdf), records 2025 revenue of £4.516 billion, compared with £3.090 billion in 2024. Profit before tax rose from £1.089 billion to £1.713 billion; net profit increased from £790 million to £1.305 billion. These are group results, not the earnings of each licensed bank. The [results announcement](https://www.revolut.com/en-GB/news/revolut_reports_record_profit_of_2_3bn_for_2025_as_revenue_surges_to_6bn/) translates 2025 revenue to about $6 billion and pretax profit to $2.3 billion for context. Reported growth rates use GBP; dollar conversions should not be used to reconstruct them.",
     "Retail customers increased from 52.5 million to 68.3 million at the respective 2024 and 2025 year-ends. Business customers rose from 578,000 to 767,000. The report’s pretax margin was 37.9%, versus 35.2%. Total customer balances of £50.2 billion include partner savings and Flexible Cash Funds as well as on-balance-sheet deposits. They are not all deposits held directly by Revolut banks. The later claim of more than 80 million customers in [August 2026](https://www.revolut.com/news/revolut_announces_launch_of_dedicated_ai_research_division_revolut_research/) is a newer company milestone, not a replacement for the year-end comparison or a count of monthly active users.",
     "## A $115 billion private valuation, not a stock-market value",
-    "[Reuters reported a $115 billion implied valuation in the July 2026 secondary sale](https://live.euronext.com/en/financial-news/revolut-starts-share-sale-115-billion-valuation-source-says), citing a person familiar with the terms. Its October coverage continued to use that private valuation. Earlier milestones include [the $800 million Series E at a $33 billion valuation in 2021](https://www.revolut.com/news/revolut_raises_800m_series_e_funding_from_softbank_vision_fund_2_and_tiger_global/) and [the completed share sale at $75 billion in November 2025](https://www.revolut.com/news/revolut_completes_fundraising_process_establishing_75_billion_valuation/), involving investors including Coatue, Greenoaks, Dragoneer and Fidelity, with participation from NVentures. These are different transactions, not one continuous public share-price history.",
-    "In a secondary sale, existing holders sell shares. That provides liquidity to those sellers and does not automatically mean the company receives the same amount as new funding. An implied private equity valuation is neither revenue nor cash in the bank, and it is not public market capitalization. Comparisons with listed banks must account for different liquidity, share rights, information and valuation dates.",
+    "On November 4, 2026, Revolut confirmed that its latest fundraising valued the company at $115 billion. Reuters had reported that figure in July, citing a source familiar with a proposed share sale. Revolut’s November 2025 announcement put the company’s value at $75 billion. Neither figure measures the amount of stock sold. [Revolut: fundraising close and $115 billion valuation on November 4, 2026](https://www.revolut.com/en-ES/news/revolut_completes_fundraising_process_establishing_115_billion_valuation/) [Reuters via Euronext: reported $115 billion secondary valuation, July 22, 2026](https://live.euronext.com/en/financial-news/revolut-starts-share-sale-115-billion-valuation-source-says) [Revolut: $75 billion company valuation, November 24, 2025](https://www.revolut.com/news/revolut_completes_fundraising_process_establishing_75_billion_valuation/)",
+    "The 2021 Series E illustrates the difference. Investors put in $800 million at a valuation of $33 billion. In a secondary sale, the money for existing shares goes to the sellers. To compare a private valuation with a listed bank’s market value, check the transaction date and the rights attached to the shares. [Revolut: $800 million Series E, July 2021](https://www.revolut.com/news/revolut_raises_800m_series_e_funding_from_softbank_vision_fund_2_and_tiger_global/)",
     "## Global expansion: licences have different meanings",
     "In Britain, [Revolut announced on March 11, 2026 that the PRA had lifted mobilisation restrictions](https://www.revolut.com/news/revolut_launches_uk_bank/) and permitted Revolut Bank UK Ltd to launch. The [Bank of England’s current list](https://www.bankofengland.co.uk/prudential-regulation/new-bank-start-up-unit/new-banks-authorised-since-2013) identifies the entity as authorised. The announced migration was phased: e-money accounts and bank deposits have different legal arrangements. A group licence milestone does not establish the provider or protection attached to every customer’s specific account.",
     "[Revolut announced a full French banking licence for Revolut Bank S.A. on August 10](https://www.revolut.com/fr-FR/news/revolut_receives_french_banking_licence/), following assessment by the ACPR and ECB and an ECB decision. It describes a dual-hub model retaining Revolut Bank UAB in Lithuania. Serving further Western European markets through the French entity is a phased plan. The new Western European headquarters in Paris is scheduled for 2027, not already open under that announcement.",
@@ -69,7 +69,7 @@ export const revolutArticle: Article = {
   "faq": [
     {
       "question": "Is Revolut worth $115 billion on the stock market?",
-      "answer": "No. The figure is a reported implied private valuation from a secondary share sale, not public market capitalization."
+      "answer": "No. Revolut announced that valuation on November 4, 2026, at the close of a private fundraising round."
     },
     {
       "question": "What was Revolut’s 2025 profit?",
@@ -130,7 +130,7 @@ export const revolutArticle: Article = {
       "url": "https://assets.revolut.com/pdf/annualreport2024.pdf"
     },
     {
-      "name": "Revolut: completed $75 billion share sale, November 24, 2025",
+      "name": "Revolut: $75 billion company valuation, November 24, 2025",
       "url": "https://www.revolut.com/news/revolut_completes_fundraising_process_establishing_75_billion_valuation/"
     },
     {
@@ -168,6 +168,10 @@ export const revolutArticle: Article = {
     {
       "name": "Reuters, October 4, 2026: Revolut and established-bank competition",
       "url": "https://www.investing.com/news/economy-news/revoluts-rise-to-become-europes-115-billion-big-bank-rival-4930922"
+    },
+    {
+      "name": "Revolut: fundraising close and $115 billion valuation on November 4, 2026",
+      "url": "https://www.revolut.com/en-ES/news/revolut_completes_fundraising_process_establishing_115_billion_valuation/"
     }
   ]
 };
