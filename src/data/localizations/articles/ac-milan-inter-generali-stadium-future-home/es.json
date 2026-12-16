@@ -25,7 +25,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-30",
-  "updatedAt": "2026-10-30",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/milan-inter-generali-stadium-ai-editorial-concept.webp",
     "alt": "Concepto editorial de IA de un estadio con el nombre Generali Stadium iluminado en rojo y azul ante un Milán imaginado"
@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "El AC Milan y el Inter han presentado Generali Stadium como su futura casa, dando nombre y una visión arquitectónica a uno de los proyectos de construcción más importantes del fútbol italiano. El anuncio del 29 de octubre de 2026 corresponde a un diseño y un plan de desarrollo, no a la apertura de un recinto terminado. Los aficionados han visto lo que los clubes pretenden construir; todavía quedan pasos importantes antes del primer partido. [Fuente: www.inter.it](https://www.inter.it/en/news/inter-milan-generali-stadium-new-milano-stadium)"
+      "text": "El AC Milan y el Inter han presentado Generali Stadium como su futura casa, dando nombre y una visión arquitectónica a uno de los proyectos de construcción más importantes del fútbol italiano. El anuncio del 29 de octubre de 2026 corresponde a un diseño y un plan de desarrollo, no a la apertura de un recinto terminado. Los aficionados han visto lo que los clubes pretenden construir; todavía quedan pasos importantes antes del primer partido. [Inter · Calendario del proyecto del estadio](https://www.inter.it/en/news/inter-milan-generali-stadium-new-milano-stadium)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los clubes prevén comenzar las obras en 2028 y apuntan a la temporada 2031/32 para el primer partido, sujetos a las autorizaciones necesarias. El proyecto forma parte de un área de regeneración urbana de unos 281.000 metros cuadrados. El calendario es un objetivo condicionado; la superficie corresponde al desarrollo más amplio, no solo al terreno de juego o al graderío. Confundir esos alcances distorsionaría la dimensión de la propuesta. [Fuente: www.inter.it](https://www.inter.it/en/news/inter-milan-generali-stadium-new-milano-stadium)"
+      "text": "Los clubes prevén comenzar las obras en 2028 y apuntan a la temporada 2031/32 para el primer partido, sujetos a las autorizaciones necesarias. El proyecto forma parte de un área de regeneración urbana de unos 281.000 metros cuadrados. El calendario es un objetivo condicionado; la superficie corresponde al desarrollo más amplio, no solo al terreno de juego o al graderío. Confundir esos alcances distorsionaría la dimensión de la propuesta. [Inter · Calendario del proyecto del estadio](https://www.inter.it/en/news/inter-milan-generali-stadium-new-milano-stadium)"
     },
     {
       "type": "subheading",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Generali es el socio que da nombre al nuevo recinto y un socio oficial de seguros de ambos clubes. El anuncio de la aseguradora establece una relación comercial con el estadio y los equipos. Los comunicados revisados no ofrecen el importe de los derechos de denominación ni la duración del contrato. Ninguno de esos datos puede presentarse responsablemente como una cifra verificada. [Fuente: www.generali.com](https://www.generali.com/media/News/2026/Generali-becomes-Naming-Partner-of-the-new-stadium-of-AC-Milan-and-FC-Internazionale-Milano)"
+      "text": "Generali es el socio que da nombre al nuevo recinto y un socio oficial de seguros de ambos clubes. El anuncio de la aseguradora establece una relación comercial con el estadio y los equipos. Los comunicados revisados no ofrecen el importe de los derechos de denominación ni la duración del contrato. Ninguno de esos datos puede presentarse responsablemente como una cifra verificada. [Generali · Anuncio de la alianza](https://www.generali.com/media/News/2026/Generali-becomes-Naming-Partner-of-the-new-stadium-of-AC-Milan-and-FC-Internazionale-Milano)"
     },
     {
       "type": "paragraph",
@@ -114,7 +114,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.inter.it",
+      "label": "Inter · Calendario del proyecto del estadio",
       "url": "https://www.inter.it/en/news/inter-milan-generali-stadium-new-milano-stadium"
     },
     {
@@ -126,7 +126,7 @@
       "url": "https://www.acmilan.com/en/news/articles/club/2025-11-05/ac-milan-and-fc-internazionale-milano-complete-the-acquisition-of-the-san-siro-great-urban-function"
     },
     {
-      "label": "Fuente: www.generali.com",
+      "label": "Generali · Anuncio de la alianza",
       "url": "https://www.generali.com/media/News/2026/Generali-becomes-Naming-Partner-of-the-new-stadium-of-AC-Milan-and-FC-Internazionale-Milano"
     }
   ],

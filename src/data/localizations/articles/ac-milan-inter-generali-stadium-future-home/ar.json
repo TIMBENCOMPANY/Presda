@@ -25,7 +25,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-30",
-  "updatedAt": "2026-10-30",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/milan-inter-generali-stadium-ai-editorial-concept.webp",
     "alt": "تصور تحريري بالذكاء الاصطناعي لملعب باسم جينيرالي مضاء بالأحمر والأزرق أمام أفق متخيل لميلانو"
@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "كشف ميلان وإنتر عن جينيرالي ستاديوم بوصفه مقرهما المستقبلي، ليمنحا اسما ورؤية معمارية لأحد أهم مشروعات البناء في كرة القدم الإيطالية. ويتعلق إعلان 29 أكتوبر 2026 بتصميم وخطة تطوير، وليس بافتتاح منشأة مكتملة. شاهد المشجعون ما يعتزم الناديان بناءه، لكن خطوات كبيرة ما زالت تفصل هذا التصور عن المباراة الأولى. [المصدر: www.inter.it](https://www.inter.it/en/news/inter-milan-generali-stadium-new-milano-stadium)"
+      "text": "كشف ميلان وإنتر عن جينيرالي ستاديوم بوصفه مقرهما المستقبلي، ليمنحا اسما ورؤية معمارية لأحد أهم مشروعات البناء في كرة القدم الإيطالية. ويتعلق إعلان 29 أكتوبر 2026 بتصميم وخطة تطوير، وليس بافتتاح منشأة مكتملة. شاهد المشجعون ما يعتزم الناديان بناءه، لكن خطوات كبيرة ما زالت تفصل هذا التصور عن المباراة الأولى. [Inter · الجدول الزمني لمشروع الملعب](https://www.inter.it/en/news/inter-milan-generali-stadium-new-milano-stadium)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يتوقع الناديان بدء البناء في 2028، ويستهدفان موسم 2031/32 لإقامة المباراة الأولى، رهنا بالحصول على الموافقات اللازمة. ويقع المشروع ضمن نطاق تجديد حضري أوسع تبلغ مساحته نحو 281 ألف متر مربع. فالجدول الزمني هدف مشروط، والمساحة تخص التطوير الأوسع، لا أرضية اللعب أو وعاء المدرجات وحده. والخلط بين هذه المقاييس يشوه فهم حجم المشروع. [المصدر: www.inter.it](https://www.inter.it/en/news/inter-milan-generali-stadium-new-milano-stadium)"
+      "text": "يتوقع الناديان بدء البناء في 2028، ويستهدفان موسم 2031/32 لإقامة المباراة الأولى، رهنا بالحصول على الموافقات اللازمة. ويقع المشروع ضمن نطاق تجديد حضري أوسع تبلغ مساحته نحو 281 ألف متر مربع. فالجدول الزمني هدف مشروط، والمساحة تخص التطوير الأوسع، لا أرضية اللعب أو وعاء المدرجات وحده. والخلط بين هذه المقاييس يشوه فهم حجم المشروع. [Inter · الجدول الزمني لمشروع الملعب](https://www.inter.it/en/news/inter-milan-generali-stadium-new-milano-stadium)"
     },
     {
       "type": "subheading",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "جينيرالي شريك تسمية المنشأة الجديدة وشريك تأمين رسمي لكلا الناديين. ويثبت إعلان شركة التأمين علاقة تجارية بالملعب والفريقين. ولا تحدد البيانات التي تمت مراجعتها قيمة حقوق التسمية أو مدة العقد؛ لذلك لا يمكن تقديم أي منهما باعتباره رقما ماليا متحققا منه. [المصدر: www.generali.com](https://www.generali.com/media/News/2026/Generali-becomes-Naming-Partner-of-the-new-stadium-of-AC-Milan-and-FC-Internazionale-Milano)"
+      "text": "جينيرالي شريك تسمية المنشأة الجديدة وشريك تأمين رسمي لكلا الناديين. ويثبت إعلان شركة التأمين علاقة تجارية بالملعب والفريقين. ولا تحدد البيانات التي تمت مراجعتها قيمة حقوق التسمية أو مدة العقد؛ لذلك لا يمكن تقديم أي منهما باعتباره رقما ماليا متحققا منه. [Generali · إعلان الشراكة](https://www.generali.com/media/News/2026/Generali-becomes-Naming-Partner-of-the-new-stadium-of-AC-Milan-and-FC-Internazionale-Milano)"
     },
     {
       "type": "paragraph",
@@ -114,7 +114,7 @@
   ],
   "sources": [
     {
-      "label": "المصدر: www.inter.it",
+      "label": "Inter · الجدول الزمني لمشروع الملعب",
       "url": "https://www.inter.it/en/news/inter-milan-generali-stadium-new-milano-stadium"
     },
     {
@@ -126,7 +126,7 @@
       "url": "https://www.acmilan.com/en/news/articles/club/2025-11-05/ac-milan-and-fc-internazionale-milano-complete-the-acquisition-of-the-san-siro-great-urban-function"
     },
     {
-      "label": "المصدر: www.generali.com",
+      "label": "Generali · إعلان الشراكة",
       "url": "https://www.generali.com/media/News/2026/Generali-becomes-Naming-Partner-of-the-new-stadium-of-AC-Milan-and-FC-Internazionale-Milano"
     }
   ],

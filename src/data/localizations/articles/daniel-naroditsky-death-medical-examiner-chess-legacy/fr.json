@@ -25,7 +25,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/daniel-naroditsky-chess-memorial-ai-illustration.jpg",
     "alt": "Illustration générée par IA d’un mémorial imaginaire à Daniel Naroditsky, avec un motif d’échecs et des fleurs.",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Naroditsky a remporté le championnat du monde des jeunes des moins de 12 ans en 2007 avant de devenir grand maître, auteur et entraîneur. Il a enseigné au Charlotte Chess Center et touché un public plus large grâce aux cours en ligne et aux commentaires en direct. Il rendait accessible le raisonnement derrière un coup. Le public pouvait suivre la façon dont un joueur d’élite comparait des options, repérait une menace et adaptait son plan. [Source: www.fide.com](https://www.fide.com/daniel-naroditsky-1995-2025/)"
+      "text": "Naroditsky a remporté le championnat du monde des jeunes des moins de 12 ans en 2007 avant de devenir grand maître, auteur et entraîneur. Il a enseigné au Charlotte Chess Center et touché un public plus large grâce aux cours en ligne et aux commentaires en direct. Il rendait accessible le raisonnement derrière un coup. Le public pouvait suivre la façon dont un joueur d’élite comparait des options, repérait une menace et adaptait son plan. [FIDE · Hommage à Daniel Naroditsky](https://www.fide.com/daniel-naroditsky-1995-2025/)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Naroditsky a continué de jouer au plus haut niveau tout en enseignant et en commentant. Il a remporté le championnat national américain de blitz en août 2025. Le blitz récompense les décisions rapides sous une forte contrainte de temps, et ses cours montraient au public le raisonnement qui précède ces décisions. Son travail en compétition et dans l’enseignement explique l’ampleur des hommages des joueurs et des élèves. [Source: apnews.com](https://apnews.com/article/755ccf6ebc0b6c69d1bd9fa5d8c81516)"
+      "text": "Naroditsky a continué de jouer au plus haut niveau tout en enseignant et en commentant. Il a remporté le championnat national américain de blitz en août 2025. Le blitz récompense les décisions rapides sous une forte contrainte de temps, et ses cours montraient au public le raisonnement qui précède ces décisions. Son travail en compétition et dans l’enseignement explique l’ampleur des hommages des joueurs et des élèves. [AP · Naroditsky, joueur et pédagogue](https://apnews.com/article/755ccf6ebc0b6c69d1bd9fa5d8c81516)"
     },
     {
       "type": "paragraph",
@@ -80,11 +80,11 @@
       "url": "https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report"
     },
     {
-      "label": "Source: www.fide.com",
+      "label": "FIDE · Hommage à Daniel Naroditsky",
       "url": "https://www.fide.com/daniel-naroditsky-1995-2025/"
     },
     {
-      "label": "Source: apnews.com",
+      "label": "AP · Naroditsky, joueur et pédagogue",
       "url": "https://apnews.com/article/755ccf6ebc0b6c69d1bd9fa5d8c81516"
     }
   ],

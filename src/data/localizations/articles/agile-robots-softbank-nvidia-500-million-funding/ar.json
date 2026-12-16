@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-13",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/agile-robots-softbank-nvidia-humanoid.jpg",
     "alt": "رسم لروبوت شبيه بالإنسان أمام شعاري سوفت بنك وإنفيديا",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "كانت سوفت بنك قد أدرجت أجايل روبوتس ضمن استثماراتها في الروبوتات في عرض للمستثمرين يغطي الفترة حتى ديسمبر 2025. وتضيف جولة نوفمبر رقماً جديداً إلى هذه العلاقة، وتجمع مستثمرين لهم اهتمامات في الرقائق والهندسة الصناعية والأتمتة. [المصدر: group.softbank](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2025/investor-svf_q3fy2025_01_en.pdf)"
+      "text": "كانت سوفت بنك قد أدرجت أجايل روبوتس ضمن استثماراتها في الروبوتات في عرض للمستثمرين يغطي الفترة حتى ديسمبر 2025. وتضيف جولة نوفمبر رقماً جديداً إلى هذه العلاقة، وتجمع مستثمرين لهم اهتمامات في الرقائق والهندسة الصناعية والأتمتة. [SoftBank · العرض المقدّم للمستثمرين](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2025/investor-svf_q3fy2025_01_en.pdf)"
     },
     {
       "type": "heading",
@@ -80,7 +80,7 @@
       "url": "https://www.agile-robots.com/en/about-us/"
     },
     {
-      "label": "المصدر: group.softbank",
+      "label": "SoftBank · العرض المقدّم للمستثمرين",
       "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2025/investor-svf_q3fy2025_01_en.pdf"
     }
   ],

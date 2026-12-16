@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-29",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/al-khwarizmi-algebra-ai-editorial.webp",
     "alt": "رسم بالذكاء الاصطناعي للخوارزمي مع مخطوطات وأداة ورموز جبرية حديثة"
@@ -105,11 +105,11 @@
     },
     {
       "type": "paragraph",
-      "text": "يمكن تتبع انتقال المعرفة من خلال الشواهد المحفوظة. تحتفظ مكتبات بودليان بمخطوط عربي للجبر يحمل رقم MS. Huntington 214. وتوثق الجمعية الرياضية الأمريكية نسخة لاتينية أنجزت في ترير عام 1456، وتعود إلى ترجمة جيرارد الكريموني. وهذه شواهد على تاريخ طويل من النسخ والتعليم وإعادة التفسير، وليست صفحات بخط الخوارزمي نفسه. [المصدر: digital.bodleian.ox.ac.uk](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [المصدر: old.maa.org (3)](https://old.maa.org/node/1409908)"
+      "text": "يمكن تتبع انتقال المعرفة من خلال الشواهد المحفوظة. تحتفظ مكتبات بودليان بمخطوط عربي للجبر يحمل رقم MS. Huntington 214. وتوثق الجمعية الرياضية الأمريكية نسخة لاتينية أنجزت في ترير عام 1456، وتعود إلى ترجمة جيرارد الكريموني. وهذه شواهد على تاريخ طويل من النسخ والتعليم وإعادة التفسير، وليست صفحات بخط الخوارزمي نفسه. [Bodleian · مخطوط هنتنغتون 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [المصدر: old.maa.org (3)](https://old.maa.org/node/1409908)"
     },
     {
       "type": "paragraph",
-      "text": "ويصف سجل آخر في المكتبة البريطانية شرحا أنجز عام 1211 وحفظ في نسخة مؤرخة بعام 1627. ويذكرنا وجوده بأن القصة لم تكن مجرد انتقال في اتجاه واحد نحو أوروبا. فقد استمر القراء في شرح العمل وتطويره بالعربية على مدى قرون. [المصدر: searcharchives.bl.uk](https://searcharchives.bl.uk/catalog/040-003372164)"
+      "text": "ويصف سجل آخر في المكتبة البريطانية شرحا أنجز عام 1211 وحفظ في نسخة مؤرخة بعام 1627. ويذكرنا وجوده بأن القصة لم تكن مجرد انتقال في اتجاه واحد نحو أوروبا. فقد استمر القراء في شرح العمل وتطويره بالعربية على مدى قرون. [British Library · شرح عن الخوارزمي](https://searcharchives.bl.uk/catalog/040-003372164)"
     },
     {
       "type": "subheading",
@@ -142,11 +142,11 @@
       "url": "https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of"
     },
     {
-      "label": "المصدر: digital.bodleian.ox.ac.uk",
+      "label": "Bodleian · مخطوط هنتنغتون 214",
       "url": "https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/"
     },
     {
-      "label": "المصدر: searcharchives.bl.uk",
+      "label": "British Library · شرح عن الخوارزمي",
       "url": "https://searcharchives.bl.uk/catalog/040-003372164"
     }
   ],

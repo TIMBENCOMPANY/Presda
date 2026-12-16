@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-11",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/alexander-the-great-lost-tomb-alexandria-ai-illustration.jpg",
     "alt": "Ilustración de IA de Alejandro Magno junto a una entrada funeraria imaginaria sobre la antigua Alejandría.",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los generales de Alejandro se disputaron el imperio tras su muerte. Ptolomeo se hizo con el cuerpo y lo llevó a Egipto, donde estableció su dinastía. Poseer los restos vinculaba al nuevo régimen con el conquistador de una manera que una proclamación no podía igualar. Los relatos discrepan sobre los pasos intermedios. Pausanias menciona un primer entierro en Menfis y un traslado bajo Ptolomeo II. Estrabón resume el recorrido y atribuye el entierro en Alejandría al primer Ptolomeo. [Fuente: www.theoi.com](https://www.theoi.com/Text/Pausanias1A.html)"
+      "text": "Los generales de Alejandro se disputaron el imperio tras su muerte. Ptolomeo se hizo con el cuerpo y lo llevó a Egipto, donde estableció su dinastía. Poseer los restos vinculaba al nuevo régimen con el conquistador de una manera que una proclamación no podía igualar. Los relatos discrepan sobre los pasos intermedios. Pausanias menciona un primer entierro en Menfis y un traslado bajo Ptolomeo II. Estrabón resume el recorrido y atribuye el entierro en Alejandría al primer Ptolomeo. [Pausanias · Descripción de Grecia, libro I, 6–7](https://www.theoi.com/Text/Pausanias1A.html)"
     },
     {
       "type": "subheading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Alejandría se reconstruyó muchas veces y gran parte de la ciudad antigua yace bajo edificios posteriores. Las excavaciones dependen de lo que permita la ciudad actual. Algunos lugares propuestos se han investigado, pero una estructura cerca de un cruce plausible todavía necesita una datación segura y pruebas que la vinculen al entierro. Tampoco hay una fecha documentada de la desaparición. Daños, reutilización, abandono y capas posteriores pueden volver irreconocible un monumento sin demostrar qué ocurrió con este. [Fuente: archive.archaeology.org](https://archive.archaeology.org/online/features/alexander/tomb.html)"
+      "text": "Alejandría se reconstruyó muchas veces y gran parte de la ciudad antigua yace bajo edificios posteriores. Las excavaciones dependen de lo que permita la ciudad actual. Algunos lugares propuestos se han investigado, pero una estructura cerca de un cruce plausible todavía necesita una datación segura y pruebas que la vinculen al entierro. Tampoco hay una fecha documentada de la desaparición. Daños, reutilización, abandono y capas posteriores pueden volver irreconocible un monumento sin demostrar qué ocurrió con este. [Archaeological Institute of America · Investigaciones en Alejandría](https://archive.archaeology.org/online/features/alexander/tomb.html)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El Sarcófago de Alejandro en Estambul procede de la necrópolis real de Sidón. Su nombre moderno alude a la figura identificada como Alejandro en sus relieves. El servicio de museos turco propone como posible ocupante a Abdalónimo, rey de Sidón. La pieza recuerda que identificar a un soberano en una imagen y determinar quién fue enterrado dentro son afirmaciones arqueológicas distintas. [Fuente: turkishmuseums.kprod.kultur.gov.tr](https://turkishmuseums.kprod.kultur.gov.tr/blog/detail/5-must-see-artifacts-in-istanbul-archaeology-museums/10054/4)"
+      "text": "El Sarcófago de Alejandro en Estambul procede de la necrópolis real de Sidón. Su nombre moderno alude a la figura identificada como Alejandro en sus relieves. El servicio de museos turco propone como posible ocupante a Abdalónimo, rey de Sidón. La pieza recuerda que identificar a un soberano en una imagen y determinar quién fue enterrado dentro son afirmaciones arqueológicas distintas. [Turkish Museums · Sarcófago de Alejandro](https://turkishmuseums.kprod.kultur.gov.tr/blog/detail/5-must-see-artifacts-in-istanbul-archaeology-museums/10054/4)"
     },
     {
       "type": "heading",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Suetonio cuenta que Octaviano vio los restos de Alejandro tras tomar Alejandría en 30 a. C. Según el biógrafo, el futuro emperador rindió honores a Alejandro y declinó ver los restos de los Ptolomeos. La escena procede de una biografía muy posterior y revela cómo los autores romanos enmarcaron el encuentro. La memoria de Alejandro podía servir a otro conquistador incluso después de la caída de la dinastía que levantó el monumento. [Fuente : penelope.uchicago.edu](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Augustus%2A.html)"
+      "text": "Suetonio cuenta que Octaviano vio los restos de Alejandro tras tomar Alejandría en 30 a. C. Según el biógrafo, el futuro emperador rindió honores a Alejandro y declinó ver los restos de los Ptolomeos. La escena procede de una biografía muy posterior y revela cómo los autores romanos enmarcaron el encuentro. La memoria de Alejandro podía servir a otro conquistador incluso después de la caída de la dinastía que levantó el monumento. [Suetonio · Vida de Augusto, capítulo 18](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Augustus%2A.html)"
     },
     {
       "type": "paragraph",
@@ -88,19 +88,19 @@
       "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A1%2A.html"
     },
     {
-      "label": "Fuente: www.theoi.com",
+      "label": "Pausanias · Descripción de Grecia, libro I, 6–7",
       "url": "https://www.theoi.com/Text/Pausanias1A.html"
     },
     {
-      "label": "Fuente: archive.archaeology.org",
+      "label": "Archaeological Institute of America · Investigaciones en Alejandría",
       "url": "https://archive.archaeology.org/online/features/alexander/tomb.html"
     },
     {
-      "label": "Fuente: turkishmuseums.kprod.kultur.gov.tr",
+      "label": "Turkish Museums · Sarcófago de Alejandro",
       "url": "https://turkishmuseums.kprod.kultur.gov.tr/blog/detail/5-must-see-artifacts-in-istanbul-archaeology-museums/10054/4"
     },
     {
-      "label": "Fuente : penelope.uchicago.edu",
+      "label": "Suetonio · Vida de Augusto, capítulo 18",
       "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Augustus%2A.html"
     }
   ],

@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-29",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/al-khwarizmi-algebra-ai-editorial.webp",
     "alt": "Ilustración con IA de al-Juarismi con manuscritos, un instrumento y símbolos algebraicos modernos"
@@ -105,11 +105,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La transmisión puede seguirse a través de objetos conservados. Las Bibliotecas Bodleianas custodian un manuscrito árabe del álgebra, MS. Huntington 214. La MAA documenta una copia latina realizada en Tréveris en 1456, derivada de la traducción de Gerardo de Cremona. Son testimonios de una larga historia de copia, enseñanza y reinterpretación, no páginas autógrafas escritas por al-Juarismi. [Fuente: digital.bodleian.ox.ac.uk](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [Fuente: old.maa.org (3)](https://old.maa.org/node/1409908)"
+      "text": "La transmisión puede seguirse a través de objetos conservados. Las Bibliotecas Bodleianas custodian un manuscrito árabe del álgebra, MS. Huntington 214. La MAA documenta una copia latina realizada en Tréveris en 1456, derivada de la traducción de Gerardo de Cremona. Son testimonios de una larga historia de copia, enseñanza y reinterpretación, no páginas autógrafas escritas por al-Juarismi. [Bodleian · Manuscrito Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [Fuente: old.maa.org (3)](https://old.maa.org/node/1409908)"
     },
     {
       "type": "paragraph",
-      "text": "Otro registro, en la British Library, describe un comentario terminado en 1211 y conservado en una copia de 1627. Su existencia recuerda que la historia no consistió simplemente en una transferencia hacia Europa. Durante siglos, lectores en lengua árabe siguieron explicando y desarrollando la obra. [Fuente: searcharchives.bl.uk](https://searcharchives.bl.uk/catalog/040-003372164)"
+      "text": "Otro registro, en la British Library, describe un comentario terminado en 1211 y conservado en una copia de 1627. Su existencia recuerda que la historia no consistió simplemente en una transferencia hacia Europa. Durante siglos, lectores en lengua árabe siguieron explicando y desarrollando la obra. [British Library · Comentario sobre Al-Juarismi](https://searcharchives.bl.uk/catalog/040-003372164)"
     },
     {
       "type": "subheading",
@@ -142,11 +142,11 @@
       "url": "https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of"
     },
     {
-      "label": "Fuente: digital.bodleian.ox.ac.uk",
+      "label": "Bodleian · Manuscrito Huntington 214",
       "url": "https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/"
     },
     {
-      "label": "Fuente: searcharchives.bl.uk",
+      "label": "British Library · Comentario sobre Al-Juarismi",
       "url": "https://searcharchives.bl.uk/catalog/040-003372164"
     }
   ],

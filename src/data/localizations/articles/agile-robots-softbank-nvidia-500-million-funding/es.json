@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-13",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/agile-robots-softbank-nvidia-humanoid.jpg",
     "alt": "Ilustración de un robot humanoide ante los logotipos de SoftBank y NVIDIA",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "SoftBank ya había incluido a Agile Robots entre sus inversiones en robótica en una presentación que abarcaba hasta diciembre de 2025. La ronda de noviembre pone una cifra nueva a esa relación y reúne a inversores vinculados a los chips, la ingeniería industrial y la automatización. [Fuente: group.softbank](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2025/investor-svf_q3fy2025_01_en.pdf)"
+      "text": "SoftBank ya había incluido a Agile Robots entre sus inversiones en robótica en una presentación que abarcaba hasta diciembre de 2025. La ronda de noviembre pone una cifra nueva a esa relación y reúne a inversores vinculados a los chips, la ingeniería industrial y la automatización. [SoftBank · Presentación a inversores](https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2025/investor-svf_q3fy2025_01_en.pdf)"
     },
     {
       "type": "heading",
@@ -80,7 +80,7 @@
       "url": "https://www.agile-robots.com/en/about-us/"
     },
     {
-      "label": "Fuente: group.softbank",
+      "label": "SoftBank · Presentación a inversores",
       "url": "https://group.softbank/media/Project/sbg/sbg/pdf/ir/presentations/2025/investor-svf_q3fy2025_01_en.pdf"
     }
   ],
