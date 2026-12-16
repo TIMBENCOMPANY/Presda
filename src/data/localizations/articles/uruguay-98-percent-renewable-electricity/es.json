@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-17",
     "terminologyChecked": true
   },
-  "title": "URUGUAY, EL PAÍS QUE GENERA EL 98 % DE SU ELECTRICIDAD CON RENOVABLES",
-  "seoTitle": "Uruguay: el 98 % de su electricidad fue renovable en 2025",
+  "title": "Las renovables aportaron el 98 % de la electricidad de la red uruguaya en 2025",
+  "seoTitle": "Las renovables aportaron el 98 % de la electricidad de la red uruguaya en 2025",
   "description": "La hidráulica, el viento, la biomasa y el sol aportaron el 98 % de la generación eléctrica uruguaya en 2025. Cómo se transformó el sistema.",
   "excerpt": "La hidráulica, el viento, la biomasa y el sol aportaron el 98 % de la generación eléctrica uruguaya en 2025. Cómo se transformó el sistema.",
   "headlineHighlights": {
-    "red": "URUGUAY",
-    "gold": "98 %"
+    "red": "98 %",
+    "gold": "uruguaya"
   },
   "keywords": [
     "URUGUAY",
@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/uruguay-98-percent-renewable-electricity.jpg",
     "alt": "Ilustración de la bandera uruguaya frente a aerogeneradores",
@@ -155,7 +155,7 @@
   ],
   "sources": [
     {
-      "label": "Referencia en inglés · Presidency of Uruguay electricity report",
+      "label": "Presidencia de Uruguay, generación eléctrica en 2025",
       "url": "https://www.gub.uy/presidencia/comunicacion/noticias/2025-98-generacion-electrica-uruguay-fue-origen-renovable"
     },
     {

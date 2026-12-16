@@ -27044,22 +27044,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "518",
     "slug": "trump-xi-putin-shenzhen-three-way-summit-2026",
-    "title": "TRUMP, XI AND PUTIN HOLD HISTORIC THREE-WAY SUMMIT IN CHINA",
-    "seoTitle": "Trump, Xi and Putin meet in Shenzhen: what is confirmed",
-    "metaDescription": "Trump, Xi and Putin meet in China on November 19. The confirmed summit, its APEC setting and the distinction between talks and agreed outcomes.",
-    "excerpt": "Trump, Xi and Putin meet in China on November 19. The confirmed summit, its APEC setting and the distinction between talks and agreed outcomes.",
+    "title": "What Trump, Xi and Putin agreed in Shenzhen",
+    "seoTitle": "What Trump, Xi and Putin agreed in Shenzhen",
+    "metaDescription": "On November 19, 2026, Trump, Xi and Putin issued a declaration in Shenzhen on energy supplies, UN reform and further talks on nuclear risks.",
+    "excerpt": "On November 19, 2026, Trump, Xi and Putin issued a declaration in Shenzhen on energy supplies, UN reform and further talks on nuclear risks.",
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-19",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/trump-xi-putin-shenzhen-three-way-summit-2026.jpg",
     "coverAlt": "Supplied editorial illustration depicting Donald Trump, Xi Jinping and Vladimir Putin at a meeting in China",
     "headlineHighlights": {
-      "red": "TRUMP, XI AND PUTIN",
-      "gold": "CHINA"
+      "red": "Trump",
+      "gold": "Shenzhen"
     },
     "tags": [
       "TRUMP, XI AND PUTIN",
@@ -27067,7 +27067,7 @@ export const newsNov15Articles: Article[] = [
     ],
     "content": [
       "Donald Trump, Xi Jinping and Vladimir Putin met in Shenzhen on November 19, 2026, bringing the leaders of the United States, China and Russia into the same room during the APEC gathering. The Associated Press reported that the three-way talks had begun, following China’s official announcement of the meeting on November 16. The encounter is a diplomatic milestone, not evidence by itself that the three governments have settled their disputes. [AP: live reporting of the November 19 three-way meeting](https://apnews.com/article/3d0f8ed366d6084e1cfe12a4d8020c55) [China foreign ministry: official three-way summit announcement](https://www.fmprc.gov.cn/eng/xw/wsrc/202611/t20261116_12059663.html) [Chinese government portal: November 19 confirmation of the summit](https://english.www.gov.cn/news/202611/19/content_WS6afeb546c6d00ca5f9a0e76a.html)",
-      "The image of the three presidents together carries obvious weight. Their countries shape international security, trade and the strategic choices of many other states. But the substance of a summit lies in what the participants agree, how precisely they define it and whether they follow through. A historic meeting and a historic agreement are different news events.",
+      "The three presidents issued a four-point declaration that day. It calls for UN reform, more supplies of refined petroleum products and dialogue on reducing nuclear risks. It also sets out their shared position on the jurisdiction of international courts. [November 19 joint declaration](https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html)",
       "[[NOV19_NEWS4_518]]",
       "## What is confirmed about the meeting?",
       "China’s foreign ministry announced that Xi would hold a China-Russia-US summit with Putin and Trump in Shenzhen on November 19. The announcement identified the participants, place and date, without publishing a negotiated agenda or a package of agreed outcomes. It therefore provides a primary source for the planned format, rather than proof of a settlement. [China foreign ministry: official three-way summit announcement](https://www.fmprc.gov.cn/eng/xw/wsrc/202611/t20261116_12059663.html)",
@@ -27087,7 +27087,7 @@ export const newsNov15Articles: Article[] = [
       "Arms-control discussions are particularly vulnerable to oversized headlines. A proposal to talk is not a negotiated treaty. A political assurance is not the same as an agreed verification mechanism. Even a signed text needs scrutiny of its scope, obligations, timetable and the steps required for implementation.",
       "In a three-way setting, readers should ask which countries would be covered and what kinds of weapons or activities any proposal concerns. Without those details, a broad statement about reducing danger is a diplomatic signal, not a measurable disarmament programme. This report does not infer new limits or inspection arrangements that have not been published.",
       "### What would count as a concrete development?",
-      "A named follow-up meeting, an agreed negotiating mandate or a published joint text would each be more specific than a general expression of goodwill. They would still need to be assessed on their own terms. The question is not whether a statement sounds ambitious, but whether it identifies an action that can later be checked.",
+      "Point four commits the three governments to dialogue. It sets no date for a first round.",
       "The same discipline applies to claims about conflicts. Discussion of a war does not establish agreement among the people and governments directly affected by it. A summit involving three powerful states cannot, through a photograph alone, demonstrate that fighting has stopped or that a political settlement has been accepted.",
       "## Trade, technology and the economic backdrop",
       "APEC’s preparatory work highlighted trade, artificial intelligence, supply-chain resilience and economic uncertainty. Those issues explain why the wider gathering matters to businesses and households, beyond the personal relationships between leaders. Changes in policy can affect investment decisions, production networks and the costs of moving goods across borders. [APEC: trade, AI and economic cooperation before leaders’ week](https://apec.org/press/news-releases/2026/apec-advances-trade--ai-cooperation-ahead-of-leaders--week)",
@@ -27095,10 +27095,11 @@ export const newsNov15Articles: Article[] = [
       "Readers can explore the technological dimension in PRESDA’s account of [the US-China AI competition](/articles/us-china-ai-race-control-powerful-technology/). That context helps explain why strategic stability and economic competition can coexist in the same relationship, without assuming that this meeting has resolved either issue.",
       "## How to read the next announcements",
       "The strongest follow-up reporting will compare the participating governments’ published accounts, identify points of convergence and note what remains unstated. Differences between readouts can be informative. One government’s emphasis on an issue does not necessarily establish that the other two adopted its interpretation.",
-      "Dates are equally important. An announcement before November 19 establishes an intention; a report from the room establishes that an encounter happened; a later joint document may establish an outcome. Those stages should remain visible in an account of a fast-moving diplomatic event.",
-      "As checked on November 19, the confirmed significance is the three leaders’ meeting in Shenzhen. It creates an opportunity for direct diplomacy at a moment of substantial international concern. Whether it becomes a turning point will depend on specific decisions and implementation, rather than the historic weight of the photograph alone."
+      "The November 16 announcement named the participants. The November 19 declaration records the positions they shared after meeting.",
+      "Energy provides one test of implementation. The presidents proposed increasing supplies of refined products without specifying volumes or delivery dates. A future change in exports would need separate evidence linking it to this pledge."
     ],
     "references": [
+      {"name":"November 19 joint declaration","url":"https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html"},
       {
         "name": "AP: live reporting of the November 19 three-way meeting",
         "url": "https://apnews.com/article/3d0f8ed366d6084e1cfe12a4d8020c55"
@@ -27151,7 +27152,7 @@ export const newsNov15Articles: Article[] = [
       },
       {
         "question": "What should readers watch next?",
-        "answer": "Official readouts, any joint text, named follow-up talks and concrete implementation measures will provide stronger evidence of results than broad statements of goodwill."
+        "answer": "Dates for further talks and specific supply commitments would help measure progress on the declaration."
       }
     ],
     "readingTime": "7 min read"
@@ -27483,22 +27484,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "516",
     "slug": "turkey-constitutional-court-prostitution-law-article-128-2026",
-    "title": "TURKEY'S TOP COURT STRIKES DOWN 96-YEAR-OLD PROSTITUTION LAW",
+    "title": "Turkey’s Constitutional Court annuls a 1930 provision on prostitution",
     "seoTitle": "Turkey court annuls Article 128: what the prostitution ruling means",
     "metaDescription": "Turkey’s Constitutional Court annuls a 1930 provision underpinning state-supervised prostitution. What changed, when it took effect and what it does not ban.",
     "excerpt": "Turkey’s Constitutional Court annuls a 1930 provision underpinning state-supervised prostitution. What changed, when it took effect and what it does not ban.",
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-19",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/turkey-constitutional-court-prostitution-law-article-128-2026.jpg",
     "coverAlt": "Editorial illustration of the Turkish flag outside a building bearing the Constitutional Court’s name",
     "headlineHighlights": {
-      "red": "TURKEY'S TOP COURT",
-      "gold": "PROSTITUTION LAW"
+      "red": "Constitutional Court",
+      "gold": "1930"
     },
     "tags": [
       "TURKEY'S TOP COURT",
@@ -30674,22 +30675,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "483",
     "slug": "uruguay-98-percent-renewable-electricity",
-    "title": "URUGUAY: THE COUNTRY POWERED BY 98% RENEWABLE ELECTRICITY",
-    "seoTitle": "How Uruguay generated 98% renewable electricity in 2025",
+    "title": "Renewables supplied 98% of Uruguay’s grid electricity in 2025",
+    "seoTitle": "Renewables supplied 98% of Uruguay’s grid electricity in 2025",
     "metaDescription": "Uruguay generated 98% of its grid electricity from renewables in 2025. How hydro, wind and long-term power contracts shaped the result.",
     "excerpt": "Uruguay generated 98% of its grid electricity from renewables in 2025. How hydro, wind and long-term power contracts shaped the result.",
     "category": "World",
     "schemaType": "Article",
     "date": "2026-11-17",
-    "lastUpdated": "2026-11-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/uruguay-98-percent-renewable-electricity.jpg",
     "coverAlt": "Editorial illustration of the Uruguayan flag in front of wind turbines",
     "headlineHighlights": {
-      "red": "URUGUAY",
-      "gold": "98% RENEWABLE"
+      "red": "98%",
+      "gold": "Uruguay"
     },
     "tags": [
       "URUGUAY",

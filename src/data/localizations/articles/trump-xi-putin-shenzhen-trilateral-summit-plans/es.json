@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-14",
     "terminologyChecked": true
   },
-  "title": "Trump, Xi y Putin planean una reunión a tres en Shenzhen",
-  "seoTitle": "Trump, Xi y Putin planean una reunión a tres en Shenzhen",
-  "description": "La Casa Blanca confirmó planes para reunirse al margen de APEC. La cita aún no se ha celebrado y no se espera un acuerdo.",
-  "excerpt": "La Casa Blanca confirmó planes para reunirse al margen de APEC. La cita aún no se ha celebrado y no se espera un acuerdo.",
+  "title": "Los preparativos de la cumbre de Shenzhen antes del 19 de noviembre",
+  "seoTitle": "Los preparativos de la cumbre de Shenzhen antes del 19 de noviembre",
+  "description": "Qué confirmó la Casa Blanca antes de la cita en Shenzhen y qué anunciaron los tres presidentes el 19 de noviembre de 2026.",
+  "excerpt": "Qué confirmó la Casa Blanca antes de la cita en Shenzhen y qué anunciaron los tres presidentes el 19 de noviembre de 2026.",
   "headlineHighlights": {
-    "red": "Trump, Xi y Putin",
-    "gold": "Shenzhen"
+    "red": "Shenzhen",
+    "gold": "19 de noviembre"
   },
   "keywords": [
     "Trump, Xi y Putin",
@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-14",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/trump-xi-putin-shenzhen-trilateral-talks.jpg",
     "alt": "Escena imaginada de Donald Trump, Xi Jinping y Vladímir Putin ante sus banderas",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Donald Trump, Xi Jinping y Vladímir Putin planean reunirse en Shenzhen el jueves 19 de noviembre de 2026 al margen del foro de Cooperación Económica Asia-Pacífico, según Associated Press, que citó la confirmación de la Casa Blanca. La reunión aún no se ha celebrado. Un funcionario estadounidense anticipó una primera conversación sobre desarme nuclear, sin anuncios de acuerdos. [Fuente: apnews.com](https://apnews.com/article/trump-xi-putin-summit-china-5fe92253ef38100bae913834a9b74d72)"
+      "text": "Antes de la cumbre, AP informó de que la Casa Blanca preveía un primer intercambio sin acuerdo formal. [AP, preparativos de la cumbre](https://apnews.com/article/trump-xi-putin-summit-china-5fe92253ef38100bae913834a9b74d72) Donald Trump, Xi Jinping y Vladímir Putin se reunieron en Shenzhen el 19 de noviembre de 2026 y se comprometieron en una declaración a continuar el diálogo. [Declaración conjunta del 19 de noviembre](https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html)"
     },
     {
       "type": "heading",
@@ -47,7 +47,7 @@
     },
     {
       "type": "subheading",
-      "text": "Qué queda por concretar"
+      "text": "Las dudas previas a la cumbre"
     },
     {
       "type": "paragraph",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "[el acuerdo de defensa entre Turquía y Catar](/articles/turkiye-qatar-mutual-defence-agreement-istanbul/)"
+      "text": "[Qué anunciaron los tres presidentes en Shenzhen](/articles/trump-xi-putin-shenzhen-three-way-summit-2026/)"
     },
     {
       "type": "heading",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Associated Press informó de que Trump planeaba viajar a Shenzhen tras su paso por Filipinas. La agencia señaló el comercio como prioridad de la visita a China antes del diálogo previsto con Xi y Putin sobre arsenales nucleares. La reunión sigue figurando en la agenda futura. Ofrece una oportunidad para conversar y deja abiertas tanto sus conclusiones como la posibilidad de compromisos escritos. [Fuente · apnews.com](https://apnews.com/article/30ac0f6937301f36904808f278b79b1e)"
+      "text": "El 15 de noviembre, AP informó de que Trump planeaba viajar a Shenzhen tras visitar Filipinas. La agenda incluía conversaciones comerciales y la reunión trilateral prevista. [Fuente · apnews.com](https://apnews.com/article/30ac0f6937301f36904808f278b79b1e)"
     },
     {
       "type": "heading",
@@ -139,7 +139,11 @@
   ],
   "sources": [
     {
-      "label": "Fuente: apnews.com",
+      "label": "Declaración conjunta del 19 de noviembre",
+      "url": "https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html"
+    },
+    {
+      "label": "AP, preparativos de la cumbre",
       "url": "https://apnews.com/article/trump-xi-putin-summit-china-5fe92253ef38100bae913834a9b74d72"
     },
     {
@@ -166,10 +170,10 @@
   "faq": [
     {
       "question": "¿Ya se celebró la reunión?",
-      "answer": "No. Está prevista para el 19 de noviembre en Shenzhen."
+      "answer": "Sí. Los tres dirigentes se reunieron en Shenzhen el 19 de noviembre de 2026 y publicaron una declaración conjunta."
     },
     {
-      "question": "¿Se espera un acuerdo nuclear?",
+      "question": "¿Qué esperaba Estados Unidos antes de la reunión?",
       "answer": "Un funcionario estadounidense dijo a AP que no se esperaba el anuncio de un acuerdo."
     }
   ],

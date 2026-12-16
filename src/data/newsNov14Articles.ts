@@ -94,39 +94,39 @@ export const newsNov14Articles: Article[] = [
   {
     "id": "457",
     "slug": "trump-xi-putin-shenzhen-trilateral-summit-plans",
-    "title": "Trump, Xi and Putin plan three-way talks in Shenzhen",
-    "seoTitle": "Trump, Xi and Putin plan three-way talks in Shenzhen",
-    "metaDescription": "The White House confirmed plans for talks on the sidelines of APEC. The meeting has yet to take place, and no agreement is expected.",
-    "excerpt": "The White House confirmed plans for talks on the sidelines of APEC. The meeting has yet to take place, and no agreement is expected.",
+    "title": "How the Shenzhen summit took shape before November 19",
+    "seoTitle": "How the Shenzhen summit took shape before November 19",
+    "metaDescription": "What the White House confirmed before the Shenzhen meeting and what the three presidents announced on November 19, 2026.",
+    "excerpt": "What the White House confirmed before the Shenzhen meeting and what the three presidents announced on November 19, 2026.",
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-14",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/trump-xi-putin-shenzhen-trilateral-talks.jpg",
     "coverAlt": "Imagined scene of Donald Trump, Xi Jinping and Vladimir Putin in front of their national flags",
     "headlineHighlights": {
-      "red": "Trump, Xi and Putin",
-      "gold": "Shenzhen"
+      "red": "Shenzhen",
+      "gold": "November 19"
     },
     "tags": [
       "Trump, Xi and Putin",
       "World"
     ],
     "content": [
-      "Donald Trump, Xi Jinping and Vladimir Putin plan to meet in Shenzhen on Thursday, November 19, 2026, on the sidelines of the Asia-Pacific Economic Cooperation gathering, according to the Associated Press, which cited White House confirmation. The meeting has yet to take place. A U.S. official told AP the administration expected an opening conversation on nuclear disarmament, with no agreement expected to be announced. [Associated Press](https://apnews.com/article/trump-xi-putin-summit-china-5fe92253ef38100bae913834a9b74d72)",
+      "Before the summit, AP reported that the White House expected an initial discussion without a formal deal. [Associated Press](https://apnews.com/article/trump-xi-putin-summit-china-5fe92253ef38100bae913834a9b74d72) Donald Trump, Xi Jinping and Vladimir Putin met in Shenzhen on November 19, 2026. They issued a declaration committing to further dialogue. [November 19 joint declaration](https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html)",
       "## Why nuclear diplomacy is on the table",
       "The White House had already said in September that Trump advocated arms-control talks involving the United States, Russia and China. New START, the last bilateral nuclear arms treaty between Washington and Moscow, expired in February. Bringing Beijing into a discussion would add a third government to a process once organised around two arsenals. Each government would still have to agree on what gets counted and how any promises would be verified. [White House](https://www.whitehouse.gov/fact-sheets/2026/09/fact-sheet-president-donald-j-trump-advances-a-fair-and-reciprocal-relationship-with-china-while-hosting-historic-state-visit/)",
-      "### What remains unsettled",
+      "### What was still open before the summit",
       "Reuters reported that organisers had yet to settle an agenda or a format. The three governments arrive with different interests and differently sized arsenals. A first meeting can establish whether there is enough common ground for follow-up talks. A timetable, a joint statement or an agreed negotiating process would each be a separate development. [Reuters](https://www.investing.com/news/world-news/analysisa-new-yalta-trump-and-putin-push-for-a-meeting-that-xi-is-wary-of-hosting-5027297)",
       "## How the meeting fits into APEC",
       "APEC lists its leaders’ meeting for November 18–19 and brings together 21 economies to discuss regional cooperation. The planned three-way conversation sits alongside that economic programme. Its diplomatic significance would come from direct contact among the three leaders at a time of tension. Any outcome would have to be assessed through the governments’ accounts after the meeting. [APEC Secretariat](https://www.apec.org/press/blogs/2026/apec-economic-leaders-week-2026-why-it-matters)",
       "## Related coverage",
-      "[Türkiye and Qatar’s defence agreement](/articles/turkiye-qatar-mutual-defence-agreement-istanbul/)",
+      "[What the three presidents announced in Shenzhen](/articles/trump-xi-putin-shenzhen-three-way-summit-2026/)",
       "## Where the proposed talks stand on November 15",
-      "The Associated Press reported on November 15 that Trump planned to travel to Shenzhen after his stop in the Philippines. Its account described trade as a focus in China ahead of the planned discussion with Xi and Putin on nuclear stockpiles. The meeting remains ahead on the reported itinerary. Its scheduling gives the leaders an opportunity to talk, while the outcome and any written commitments remain open. [Source · apnews.com](https://apnews.com/article/30ac0f6937301f36904808f278b79b1e)",
+      "On November 15, AP reported that Trump planned to travel to Shenzhen after visiting the Philippines. Trade featured on the itinerary alongside the proposed trilateral meeting. [Source · apnews.com](https://apnews.com/article/30ac0f6937301f36904808f278b79b1e)",
       "## What belongs to APEC’s agenda",
       "APEC describes itself as an economic forum. Its agenda includes trade and investment cooperation. Talks between three visiting or host leaders can take place alongside that agenda without turning decisions on nuclear policy into APEC decisions. [Source · apec.org](https://www.apec.org/press/blogs/2026/apec-economic-leaders-week-2026-why-it-matters)",
       "## What would count as progress on nuclear diplomacy?",
@@ -139,6 +139,7 @@ export const newsNov14Articles: Article[] = [
       "[The Türkiye–Qatar defence agreement](/articles/turkiye-qatar-mutual-defence-agreement-istanbul/) offers a separate example of what a public signing can establish and what remains for implementation."
     ],
     "references": [
+      {"name":"November 19 joint declaration","url":"https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html"},
       {
         "name": "Associated Press",
         "url": "https://apnews.com/article/trump-xi-putin-summit-china-5fe92253ef38100bae913834a9b74d72"
@@ -170,10 +171,10 @@ export const newsNov14Articles: Article[] = [
     "faq": [
       {
         "question": "Has the summit happened?",
-        "answer": "No. It is planned for November 19 in Shenzhen."
+        "answer": "Yes. The three leaders met in Shenzhen on November 19, 2026, and published a joint declaration."
       },
       {
-        "question": "Is a nuclear deal expected?",
+        "question": "What did the US expect before the meeting?",
         "answer": "A U.S. official told AP that no agreement was expected to be announced."
       }
     ],

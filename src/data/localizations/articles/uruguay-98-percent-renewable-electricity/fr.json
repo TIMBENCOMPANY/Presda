@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-17",
     "terminologyChecked": true
   },
-  "title": "L’URUGUAY, LE PAYS QUI PRODUIT 98 % DE SON ÉLECTRICITÉ À PARTIR DE RENOUVELABLES",
-  "seoTitle": "Uruguay : 98 % d’électricité renouvelable en 2025",
+  "title": "En 2025, les renouvelables ont fourni 98 % de l’électricité du réseau uruguayen",
+  "seoTitle": "En 2025, les renouvelables ont fourni 98 % de l’électricité du réseau uruguayen",
   "description": "Hydraulique, éolien, biomasse et solaire ont fourni 98 % de la production électrique uruguayenne en 2025. Comment le pays a transformé son réseau.",
   "excerpt": "Hydraulique, éolien, biomasse et solaire ont fourni 98 % de la production électrique uruguayenne en 2025. Comment le pays a transformé son réseau.",
   "headlineHighlights": {
-    "red": "URUGUAY",
-    "gold": "98 %"
+    "red": "98 %",
+    "gold": "uruguayen"
   },
   "keywords": [
     "URUGUAY",
@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/uruguay-98-percent-renewable-electricity.jpg",
     "alt": "Illustration du drapeau uruguayen devant des éoliennes",
@@ -155,7 +155,7 @@
   ],
   "sources": [
     {
-      "label": "Référence en anglais · Presidency of Uruguay electricity report",
+      "label": "Présidence uruguayenne, production électrique en 2025",
       "url": "https://www.gub.uy/presidencia/comunicacion/noticias/2025-98-generacion-electrica-uruguay-fue-origen-renovable"
     },
     {
