@@ -7,6 +7,15 @@ for(const bad of [{seo:''},{alt:''},{updated:'2026-10-01'},{updated:'2026-02-30'
   assert.throws(()=>validateEdition({...fixture,...bad}))
 require('./register-typescript.cjs')
 const { values, evaluate } = require('./review-localized-claims.cjs')
+for (const range of ['2025/26','2025–26','2025-26','٢٠٢٥/٢٦'])
+  assert.deepEqual(values(range).years,['2025','2026'])
+assert.deepEqual(values('1999–00').years,['1999','2000'])
+assert.deepEqual(values('2005–06').years,['2005','2006'])
+for (const date of ['2005-06','2005/06/18','2005-06-12','2005–07','2005–06%'])
+  assert.deepEqual(values(date).years,['2005'])
+const seasonFlags=[]
+evaluate('2025/26','2025–2027','es','title',seasonFlags)
+assert.equal(seasonFlags[0].kind,'years')
 for (const v of ['٥٩٫٨ بالمئة','59.8 بالمائة','59,8 في المائة','59,8 por ciento','59,8 pour cent','59.8%'])
   assert.deepEqual(values(v).percentages,['59.8'])
 const discrepancies=[]

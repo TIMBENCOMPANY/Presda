@@ -18,7 +18,15 @@ const plain = s => String(s ?? '').replace(/\[([^\]]*)\]\(((?:[^()]|\([^()]*\))+
 function values(s, includeLabels = false) {
   const input = includeLabels ? String(s ?? '').replace(/\[([^\]]*)\]\(((?:[^()]|\([^()]*\))+)\)/g, '$1') : s
   const text = plain(input).replace(/(\d)\s*(?:per\s?cent|pour cent|por ciento|(?:في\s+|ب)الم(?:ئ|ائ)ة)(?![\p{L}])/giu, '$1%')
-  const years = [...text.matchAll(/(?<![\d.,])(?:1[5-9]|20)\d{2}(?!\d)/g)].map(m => m[0])
+  // Compare consecutive season endpoints. Preserve ambiguous month forms
+  // (2005-06) unless the typographic range mark makes the interval explicit.
+  const ranges = text.replace(/(?<![\d.,])((?:1[5-9]|20)\d{2})([–/-])(\d\d)(?!\d|[/-]\d|[.,]\d|%)/g,
+    (match, start, separator, end) => {
+      const next = Number(start) + 1
+      if (next % 100 !== Number(end) || (separator !== '–' && Number(end) >= 1 && Number(end) <= 12)) return match
+      return start + '–' + next
+    })
+  const years = [...ranges.matchAll(/(?<![\d.,])(?:1[5-9]|20)\d{2}(?!\d)/g)].map(m => m[0])
   const percentages = [...text.matchAll(/(?<![\d.,])\d+(?:[.,]\d+)?(?=\s*%)/g)]
     .map(m => String(Number(m[0].replace(',', '.'))))
   return { years, percentages }
