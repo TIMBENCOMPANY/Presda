@@ -1,4 +1,17 @@
 const assert = require('node:assert/strict')
+const {report}=require('./citation-response.cjs')
+const articleUrl='https://example.org/long-path/to/original-document'
+const classification=result=>report(articleUrl,{status:200,...result}).assessment
+assert.equal(classification({title:'404 - page not found | Example'}),'possible-soft-404')
+assert.equal(classification({title:'Client Challenge'}),'check-access')
+assert.equal(classification({status:410}),'missing')
+assert.equal(classification({status:403}),'check-access')
+assert.equal(classification({final:'https://example.org/en/'}),'check-landing-page')
+assert.equal(classification({title:'How to interpret a 404 response'}),'response-received')
+assert.equal(classification({error:'ENOTFOUND'}),'unresolved')
+const scrubbed=report(articleUrl,{status:200,final:'https://example.org/?ticket=test',location:'/?ticket=test'})
+assert.equal(scrubbed.final,'https://example.org/')
+assert.ok(!Object.hasOwn(scrubbed,'location'))
 const { validateEdition } = require('./recovery-gate.cjs')
 const ref={name:'Study',url:'https://example.org/study'}
 const fixture={title:'Title',seo:'Title',description:'Summary',published:'2026-11-01',updated:'2026-11-01',url:'/test/',refs:[ref],image:'/hero.jpg',alt:'Description'}

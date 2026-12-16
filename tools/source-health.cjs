@@ -1,5 +1,6 @@
 // Public HTTPS references only. No credentials, no cookies, no automatic URL rewrites.
 const fs = require('node:fs'), https = require('node:https'), dns = require('node:dns').promises
+const {report} = require('./citation-response.cjs')
 const file = process.argv[2], output = process.argv[3]
 if (!file || !output) throw Error('Usage: node tools/source-health.cjs url-list.json results.jsonl')
 const finished = new Set(fs.existsSync(output) ? fs.readFileSync(output,'utf8').split(/\r?\n/).filter(Boolean).map(s=>JSON.parse(s).url) : [])
@@ -39,7 +40,7 @@ async function worker(){
     const [host,urls]=pair,url=urls.shift();locks.set(host,Infinity)
     if(!urls.length)queues.delete(host)
     const result=await check(url).catch(e=>({error:e.code||e.message}))
-    fs.appendFileSync(output,JSON.stringify({url,at:new Date().toISOString(),...result})+'\n')
+    fs.appendFileSync(output,JSON.stringify({url,at:new Date().toISOString(),...report(url,result)})+'\n')
     if(result.status===429){
       console.warn('Rate limit, deferred remaining URLs for',host)
       queues.delete(host)
