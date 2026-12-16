@@ -9,14 +9,14 @@
     "reviewedAt": "2026-12-07",
     "terminologyChecked": true
   },
-  "title": "Trastorno bipolar: la ciencia de los episodios extremos del ánimo",
-  "seoTitle": "Trastorno bipolar: episodios, diagnóstico y tratamiento",
+  "title": "Trastorno bipolar: cómo distinguir la manía de la hipomanía",
+  "seoTitle": "Trastorno bipolar: cómo distinguir la manía de la hipomanía",
   "seoTitleAbsolute": true,
   "description": "Manía, hipomanía y depresión: cómo se distinguen de cambios cotidianos y qué sabemos sobre mecanismos, diagnóstico y atención continuada.",
   "excerpt": "Manía, hipomanía y depresión: cómo se distinguen de cambios cotidianos y qué sabemos sobre mecanismos, diagnóstico y atención continuada.",
   "headlineHighlights": {
     "red": "Trastorno bipolar",
-    "gold": "episodios"
+    "gold": "hipomanía"
   },
   "keywords": [
     "Trastorno bipolar",
@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-07",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/bipolar-disorder-mood-episodes-science.jpg",
     "alt": "Retrato conceptual dividido con estados de ánimo contrastantes e imágenes cerebrales simbólicas",
@@ -131,7 +131,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Psicoeducación, trabajo familiar y terapias sobre ritmos cotidianos ayudan a reconocer señales tempranas y mantener la atención. Sueño regular y apoyo práctico complementan el tratamiento, sin garantizar prevención. Agitación grave, psicosis, peligro inmediato o incapacidad para atender necesidades básicas requieren evaluación urgente. La atención respeta autonomía y no reduce a nadie a su diagnóstico. [NIMH · Guía del trastorno bipolar](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trastorno bipolar](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      "text": "Un familiar puede notar un cambio brusco en el sueño o en la velocidad del habla antes que la propia persona. Acordar de antemano a quién llamar ayuda a actuar ante las primeras señales. El NICE recomienda una evaluación urgente por un especialista en salud mental si se sospecha un episodio de manía o una depresión grave, o si existe peligro para la persona o para los demás. Se puede pedir ayuda sin esperar a que transcurran los plazos descritos arriba. [NICE CG185 · Recomendaciones sobre el trastorno bipolar](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) [NIMH · Guía del trastorno bipolar](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trastorno bipolar](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
     }
   ],
   "sources": [
@@ -160,27 +160,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/29536616/"
     }
   ],
-  "faq": [
-    {
-      "question": "¿Es simple variabilidad del humor?",
-      "answer": "No. Los episodios cambian de forma sostenida ánimo, energía, sueño y funcionamiento y requieren evaluación."
-    },
-    {
-      "question": "¿Significa tener dos personalidades?",
-      "answer": "No. Se refiere a episodios del ánimo, no a identidades separadas."
-    },
-    {
-      "question": "¿El bipolar II siempre es leve?",
-      "answer": "No. La ausencia de manía no convierte la depresión mayor en leve o insignificante."
-    },
-    {
-      "question": "¿Una imagen cerebral confirma el diagnóstico?",
-      "answer": "No. Se necesita historia clínica longitudinal y valoración de otras explicaciones."
-    },
-    {
-      "question": "¿Pueden existir períodos estables?",
-      "answer": "Sí. Los patrones varían y la atención puede favorecer estabilidad y calidad de vida."
-    }
-  ],
+  "faq": [],
   "readingTimeMinutes": 5
 }

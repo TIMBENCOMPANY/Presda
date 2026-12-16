@@ -64,8 +64,7 @@ export const paranoiaArticle: Article = {
     "This was a specific trial in UK services, not proof that everyone recovers or that therapy replaces medication. Participants and therapists could not be blinded to treatment, although outcome assessors were masked. Treatments can differ in availability and effect. The clinical cases in these studies are real, but no individual testimony has been invented here. A group average supports a treatment question while leaving room for different personal paths and non-response.",
     "For psychosis, NHS guidance describes combinations of medication, talking therapies and social support tailored to the underlying cause and individual needs. Antipsychotic medicines can help some symptoms, but benefits and adverse effects require discussion with a prescriber. Medication should not be started, changed or stopped on the basis of an article. Early-intervention services can also support education, employment and families. Recovery can mean reduced distress and a fuller life as well as symptom change. [NHS: psychosis treatment](https://www.nhs.uk/mental-health/conditions/psychosis/treatment/)",
     "## Living with uncertainty without being ruled by it",
-    "If suspicious thoughts persist, intensify or interfere with sleep, relationships or daily functioning, a qualified clinician can help assess what is happening. Sudden confusion or immediate danger calls for urgent local medical assistance. Seeking help does not require proving a diagnosis first. Equally, people should not be told that documented harassment is merely a symptom. Good care can consider real circumstances while helping someone evaluate interpretations that have become distressing.",
-    "We judge other minds without direct access to their intentions. Sometimes fear turns uncertainty into apparent inevitability. Research offers hope because several processes can change. As our investigation of [hypnosis](/articles/can-hypnosis-really-control-your-mind/) explores, experience and explanation require careful separation. Feeling safe enough means recovering room to consider alternatives, reconnect and choose a life larger than the threat."
+    "If suspicious thoughts persist or start disrupting sleep, work or relationships, speak with a health professional. Describe what happened, what you noticed and how it affected your routine. A report of harassment deserves to be taken seriously. If someone suddenly becomes confused or is in immediate danger, call local emergency services now. [NIMH: understanding psychosis](https://www.nimh.nih.gov/health/publications/understanding-psychosis) [NHS, sudden confusion and emergency assessment](https://www.nhs.uk/symptoms/confusion/)"
   ],
   "faq": [
     {
@@ -145,6 +144,10 @@ export const paranoiaArticle: Article = {
     {
       "name": "NHS: psychosis treatment",
       "url": "https://www.nhs.uk/mental-health/conditions/psychosis/treatment/"
+    },
+    {
+      "name": "NHS, sudden confusion and emergency assessment",
+      "url": "https://www.nhs.uk/symptoms/confusion/"
     }
   ],
   "relatedSlugs": [

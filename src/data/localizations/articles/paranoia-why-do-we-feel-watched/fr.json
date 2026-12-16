@@ -190,11 +190,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Si les pensées persistent, s’intensifient ou perturbent sommeil, relations et fonctionnement, un professionnel peut aider à comprendre. Confusion soudaine ou danger immédiat nécessitent une assistance médicale locale urgente. Nul besoin de prouver un diagnostic avant de chercher de l’aide. Un harcèlement documenté ne doit pas être réduit à un symptôme. Les soins peuvent considérer la réalité des circonstances tout en évaluant des interprétations devenues éprouvantes."
-    },
-    {
-      "type": "paragraph",
-      "text": "Nous jugeons d’autres esprits sans connaître directement leurs intentions. La peur transforme parfois l’incertitude en fatalité apparente. Plusieurs processus peuvent changer, d’où l’espoir offert par la recherche. Notre enquête sur [l’hypnose](/articles/can-hypnosis-really-control-your-mind/) distingue également expérience et explication. Se sentir suffisamment en sécurité, c’est retrouver la possibilité d’envisager des alternatives, de renouer des liens et de choisir une vie plus vaste que la menace."
+      "text": "Si la méfiance persiste ou perturbe le sommeil, le travail ou les relations, parlez-en à un professionnel de santé. Décrivez les faits, ce que vous avez remarqué et les répercussions sur votre quotidien. Tout signalement de harcèlement mérite d’être pris au sérieux. Si une personne devient soudainement confuse ou court un danger immédiat, appelez les secours sans attendre. [NIMH : comprendre la psychose](https://www.nimh.nih.gov/health/publications/understanding-psychosis) [NHS, confusion soudaine et prise en charge urgente](https://www.nhs.uk/symptoms/confusion/)"
     }
   ],
   "faq": [
@@ -275,6 +271,10 @@
     {
       "label": "NHS : traitement des psychoses",
       "url": "https://www.nhs.uk/mental-health/conditions/psychosis/treatment/"
+    },
+    {
+      "label": "NHS, confusion soudaine et prise en charge urgente",
+      "url": "https://www.nhs.uk/symptoms/confusion/"
     }
   ]
 }

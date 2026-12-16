@@ -4083,7 +4083,7 @@ export const articles: Article[] = [
     "excerpt": "When an episode feels beyond someone’s control, the explanation matters. Explore cultural beliefs, involuntary seizures and what medical evidence can actually establish.",
     "category": "Science",
     "date": "2026-09-22",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/possession-psychogenic-seizures-science.png",
     "coverAlt": "Conceptual illustration of a distressed person with family and a clinician beside brain-monitoring displays, not a documented medical case",
@@ -4173,7 +4173,7 @@ export const articles: Article[] = [
       "Reality: A person can value religious support and still receive neurological and mental health care. Respect includes listening, protecting consent and avoiding harmful practices. Clinicians can explain what evidence supports without turning an appointment into an argument about the person’s entire worldview.",
       "## IF SOMEONE HAS A SEIZURE-LIKE EPISODE",
       "Prioritize safety rather than attempting to decide whether an episode is epileptic, functional or spiritual. Stay with the person, clear nearby hazards, cushion the head if they are on the ground and time the episode. Do not hold them down, put objects in their mouth or give food or drink before they are fully alert. Turn them gently onto their side when possible to help keep the airway clear. [CDC: Seizure first aid](https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html)",
-      "Seek emergency help for a first seizure, an episode lasting more than five minutes, repeated seizures without recovery, breathing difficulty, serious injury or a seizure in water. Sudden confusion or severe illness also requires urgent assessment. People with an established diagnosis should have an individualized response plan; bystanders should not withhold help because they assume an event is functional. [CDC: Seizure first aid](https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html) [NHS: Sudden confusion and delirium](https://www.nhs.uk/symptoms/confusion/)",
+      "Call local emergency services for a first seizure, a seizure lasting more than five minutes, another seizure soon afterward, a seizure in water or an injury during the seizure. Also call if the person has trouble breathing or waking up afterward, or has diabetes and loses consciousness. Sudden confusion needs immediate medical attention. Follow any individual care plan and never delay help because you think an episode might be functional. [CDC: Seizure first aid](https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html) [NHS: Sudden confusion and delirium](https://www.nhs.uk/symptoms/confusion/)",
       "The hero image is a conceptual illustration, not a documented clinical episode or diagnostic evidence. This article explains general principles and cannot identify the cause of a particular person’s symptoms.",
       "## WHAT SCIENCE CAN, AND CANNOT, CONCLUDE",
       "Science can test specific, measurable claims about brain activity, heart rhythm, sleep, metabolism, behaviour and psychological processes. It can identify recognized conditions, assess competing explanations and investigate treatments. It can also specify where a test is limited or a diagnosis remains uncertain.",
@@ -15073,7 +15073,7 @@ export const articles: Article[] = [
     "excerpt": "Alzheimer’s changes the brain long before daily life begins to unravel. Inside the science of memory loss, the limits of new treatments and the human connections that still matter.",
     "category": "Science",
     "date": "2026-09-15",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/alzheimers-disease-brain-memory-loss.webp",
     "coverAlt": "Conceptual editorial illustration of an older man holding a family photograph, with fading scenes of a lifetime behind him; an illustration of memory loss, not a documentary patient portrait",
@@ -15186,7 +15186,7 @@ export const articles: Article[] = [
       "There is also a narrower scientific reason to avoid equating forgotten events with an absence of feeling. In a small 2014 study, 17 people with probable Alzheimer’s watched emotionally evocative film clips. Feelings could persist even when their memory for the clips was severely impaired. [“Feelings Without Memory in Alzheimer Disease”](https://pmc.ncbi.nlm.nih.gov/articles/PMC4175156/) does not prove that emotion remains untouched at every stage; it shows why recall and emotional experience should not be treated as identical.",
       "A familiar song may invite engagement. A gentle interaction may bring comfort. A difficult encounter may leave distress that the person cannot explain. No single response is guaranteed, and families should not feel they have failed when a hoped-for moment of recognition does not arrive.",
       "Alzheimer’s can profoundly change a life and a relationship. Being honest about those losses is compatible with continuing to address, include and care for the person who is present. The ethical answer is not that nothing changes. It is that change does not cancel the responsibility to treat someone as a person.",
-      "The work of science is to understand what can be preserved, treated and eventually prevented. The work of care is already here: to make life safer, more comfortable and more connected while that research continues. When memory becomes unreliable, another person’s patience should not have to be."
+      "For a first appointment, bring a description of one change in an ordinary routine. For example, did someone who used to pay bills on time begin paying the same bill twice? Bring a list of medicines too. If the person wants company, someone they trust can describe changes they have noticed and help remember the next steps. [NHS, preparing for a memory assessment](https://www.nhs.uk/conditions/alzheimers-disease/diagnosis/)"
     ],
     "references": [
       {
@@ -15264,6 +15264,10 @@ export const articles: Article[] = [
       {
         "name": "NIH/NIA: support for caregivers",
         "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself"
+      },
+      {
+        "name": "NHS, preparing for a memory assessment",
+        "url": "https://www.nhs.uk/conditions/alzheimers-disease/diagnosis/"
       }
     ],
     "tags": [
@@ -24367,7 +24371,7 @@ export const articles: Article[] = [
       "Brain scans can reveal patterns across groups. Learn why depression assessment also considers daily life, sleep, loss of interest and safety.",
     category: "Science",
     date: "2026-09-08",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-17",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/depression-what-happens-in-the-brain.webp",
     coverAlt:
@@ -24386,7 +24390,7 @@ export const articles: Article[] = [
       "## How treatment evidence differs from a theory of cause",
       "Depression involves social, psychological and biological factors. Researchers have studied serotonin and links between the nervous and immune systems. A person’s response to an antidepressant cannot establish that a shortage of serotonin caused their symptoms. Treatment studies ask whether people feel and function better and what adverse effects they experience. [World Health Organization - Depressive disorder](https://www.who.int/news-room/fact-sheets/detail/depression) [Molecular Psychiatry - The serotonin theory of depression: a systematic umbrella review of the evidence](https://www.nature.com/articles/s41380-022-01661-0) [Nature Reviews Neuroscience · Neuroimmune systems in depression](https://www.nature.com/articles/nrn.2016.69)",
       "Psychotherapy and medicines can help. Discuss preferences, side effects and follow-up with the treating clinician. Stopping an antidepressant abruptly can cause withdrawal symptoms. Discuss changes with the prescriber first. [National Institute of Mental Health - Mental Health Medications](https://www.nimh.nih.gov/health/topics/mental-health-medications) [NICE NG222 · Assessing and treating depression in adults](https://www.nice.org.uk/guidance/ng222/chapter/recommendations)",
-      "A review of 218 randomized studies found that exercise can reduce depressive symptoms. Confidence in the estimates varied and was often low. An association with a lower risk of developing depression answers a different question. [Review of exercise trials](https://pubmed.ncbi.nlm.nih.gov/38355154/)",
+      "A review of 218 randomized studies involving 14,170 people examined exercise as a treatment for depression. Walking or jogging reduced symptoms on average compared with active controls such as usual care. The reviewers rated their confidence in that estimate as low, so the size of the benefit remains uncertain. A separate question is whether physical activity reduces the risk of developing depression. [Review of exercise trials](https://pubmed.ncbi.nlm.nih.gov/38355154/)",
       "## When symptoms persist",
       "If symptoms persist, a clinician can reassess the diagnosis and treatment history. Specialist options for some people include brain stimulation therapies. The expected benefits, risks and practical demands differ between treatments. [National Institute of Mental Health - Brain Stimulation Therapies](https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies)",
       "In the United States, the FDA has approved nasal esketamine for adults with treatment-resistant depression. Ketamine is approved for anesthesia. Its use for depression is off-label. These drugs require specialist assessment and monitoring. [FDA prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf) [FDA on ketamine](https://www.fda.gov/drugs/news-events-human-drugs/understanding-current-use-ketamine-emerging-areas-therapeutic-interest-06272024)"

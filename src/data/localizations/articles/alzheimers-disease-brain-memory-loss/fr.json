@@ -30,7 +30,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/alzheimers-disease-brain-memory-loss.webp",
     "alt": "Illustration éditoriale conceptuelle d'un homme plus âgé tenant une photo de famille, avec des scènes de disparition d'une vie derrière lui ; une illustration de la perte de mémoire, pas un portrait documentaire d'un patient"
@@ -466,7 +466,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le travail de la science consiste à comprendre ce qui peut être préservé, traité et finalement évité. Le travail de soins est déjà là : rendre la vie plus sûre, plus confortable et plus connectée pendant que la recherche se poursuit. Lorsque la mémoire devient peu fiable, la patience d’une autre personne ne devrait pas avoir à l’être."
+      "text": "Pour une première consultation, préparez un exemple de changement dans une habitude quotidienne. La personne qui réglait ses factures à temps a-t-elle commencé à payer deux fois la même facture ? Apportez aussi la liste de ses médicaments. Si elle le souhaite, un proche peut l’accompagner, décrire les changements observés et l’aider à se souvenir des prochaines étapes. [NHS, préparer une consultation pour des troubles de mémoire](https://www.nhs.uk/conditions/alzheimers-disease/diagnosis/)"
     }
   ],
   "sources": [
@@ -545,6 +545,10 @@
     {
       "label": "NIH/NIA : soutien aux soignants",
       "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself"
+    },
+    {
+      "label": "NHS, préparer une consultation pour des troubles de mémoire",
+      "url": "https://www.nhs.uk/conditions/alzheimers-disease/diagnosis/"
     }
   ],
   "headlineHighlights": {

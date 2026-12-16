@@ -9,14 +9,14 @@
     "reviewedAt": "2026-12-07",
     "terminologyChecked": true
   },
-  "title": "Trouble bipolaire : la science derrière les épisodes de l’humeur",
-  "seoTitle": "Trouble bipolaire : épisodes, diagnostic et traitements",
+  "title": "Trouble bipolaire : distinguer la manie de l’hypomanie",
+  "seoTitle": "Trouble bipolaire : distinguer la manie de l’hypomanie",
   "seoTitleAbsolute": true,
   "description": "Manie, hypomanie et dépression : comprendre les épisodes bipolaires, leurs mécanismes, le diagnostic et les soins au long cours.",
   "excerpt": "Manie, hypomanie et dépression : comprendre les épisodes bipolaires, leurs mécanismes, le diagnostic et les soins au long cours.",
   "headlineHighlights": {
     "red": "Trouble bipolaire",
-    "gold": "épisodes"
+    "gold": "hypomanie"
   },
   "keywords": [
     "Trouble bipolaire",
@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-07",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/bipolar-disorder-mood-episodes-science.jpg",
     "alt": "Portrait conceptuel contrastant deux humeurs avec des images cérébrales symboliques",
@@ -131,7 +131,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Psychoéducation, travail avec la famille et thérapies des rythmes quotidiens aident à repérer les signes précoces et poursuivre les soins. Sommeil régulier et soutien pratique complètent le traitement sans garantir l’absence de rechute. Agitation sévère, psychose, danger immédiat ou impossibilité de répondre aux besoins essentiels nécessitent une évaluation urgente. Les soins respectent l’autonomie et ne réduisent pas la personne au diagnostic. [NIMH · Comprendre le trouble bipolaire](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trouble bipolaire](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      "text": "Un proche peut remarquer un changement soudain du sommeil ou du débit de parole avant la personne concernée. Décider ensemble à l’avance qui appeler aide à réagir dès les premiers signes. Selon le NICE, une suspicion de manie ou de dépression sévère, ou un danger pour soi ou pour autrui, justifie une évaluation urgente par un spécialiste de la santé mentale. On peut demander de l’aide sans attendre que les durées évoquées plus haut soient atteintes. [NICE CG185 · Prise en charge du trouble bipolaire](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) [NIMH · Comprendre le trouble bipolaire](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trouble bipolaire](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
     }
   ],
   "sources": [
@@ -160,27 +160,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/29536616/"
     }
   ],
-  "faq": [
-    {
-      "question": "La bipolarité est-elle une simple humeur changeante ?",
-      "answer": "Non. Les épisodes modifient durablement humeur, énergie, sommeil et fonctionnement, avec une évaluation clinique nécessaire."
-    },
-    {
-      "question": "Signifie-t-elle une double personnalité ?",
-      "answer": "Non. Elle concerne des épisodes de l’humeur, pas des identités distinctes."
-    },
-    {
-      "question": "La bipolarité II est-elle toujours légère ?",
-      "answer": "Non. L’absence de manie ne rend pas les épisodes dépressifs majeurs bénins."
-    },
-    {
-      "question": "Un scanner confirme-t-il le diagnostic ?",
-      "answer": "Non. Le diagnostic repose sur l’histoire clinique et l’évaluation d’autres explications."
-    },
-    {
-      "question": "Peut-on connaître des périodes stables ?",
-      "answer": "Oui. Les trajectoires varient, et les soins peuvent favoriser stabilité et qualité de vie."
-    }
-  ],
+  "faq": [],
   "readingTimeMinutes": 5
 }

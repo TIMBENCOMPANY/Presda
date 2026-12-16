@@ -3616,7 +3616,7 @@ export const newsNov15Articles: Article[] = [
       "Research implicates distributed networks supporting attention, cognitive control and motivation, rather than a single damaged attention center. Dopamine and noradrenaline help regulate signaling in these circuits. Effective medicines can influence these systems, but treatment response does not prove a simple chemical deficiency. Our [dopamine explainer](/articles/dopamine-brain-motivation-reward-addiction/) explains why one neurotransmitter cannot account for a whole person’s behavior. [Faraone and colleagues, 2021: International ADHD consensus](https://pubmed.ncbi.nlm.nih.gov/33549739/) [World Federation of ADHD: 2026 consensus update](https://pubmed.ncbi.nlm.nih.gov/43044899/)",
       "ADHD runs in families, and many genetic variants contribute small effects to susceptibility. Environmental and developmental factors also matter. Associations involving prenatal exposures or adversity need careful interpretation because shared family influences and confounding can complicate causation. Parenting style alone does not explain ADHD, and there is no single gene that determines an individual outcome. [Faraone and colleagues, 2021: International ADHD consensus](https://pubmed.ncbi.nlm.nih.gov/33549739/) [World Federation of ADHD: 2026 consensus update](https://pubmed.ncbi.nlm.nih.gov/43044899/)",
       "## How an adult assessment works",
-      "Symptoms must occur in at least two settings, such as home and work. A clinician may ask how often someone misses a deadline at work and whether the same difficulty affects paying bills at home. [NIMH: ADHD, what you need to know](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) Assessment examines a persistent developmental pattern, impairment across settings and alternative explanations. Under commonly used diagnostic criteria, several symptoms must have been present before age 12. Interviews, records and information from people who know the individual may help reconstruct that history. Rating scales support assessment but do not replace clinical judgment. Recent distraction alone, particularly during sleep loss or illness, is insufficient. [NIMH: ADHD in adults](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [NICE NG87: ADHD recommendations](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)",
+      "A clinician asks whether difficulties occur in at least two settings. Someone who misses deadlines at work might also forget to pay bills at home. How long has that been happening, and what problems has it caused? A questionnaire can help organise those examples. NICE advises against making a diagnosis on the strength of a rating scale alone. [NIMH: ADHD in adults](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [NIMH: ADHD, what you need to know](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [NICE NG87: ADHD recommendations](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)",
       "Clinicians distinguish longstanding attention difficulties from episodic changes in mood and energy, while recognizing that conditions can coexist. The article on [bipolar disorder](/articles/bipolar-disorder-mood-episodes-science/) explains this important distinction. An educational article or online questionnaire cannot settle that differential diagnosis. [NIMH: ADHD in adults](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [NICE NG87: ADHD recommendations](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)",
       "## Treatment and practical support",
       "Treatment may combine medication, structured psychological interventions and changes to the environment. Stimulant and non-stimulant options require individualized prescribing and monitoring of benefits, side effects and health risks. Medication should not be borrowed, shared or adjusted through trial and error without the prescriber. Cognitive behavioral approaches can help with planning, coping and associated difficulties, while reasonable adjustments can reduce unnecessary barriers. [NIMH: ADHD in adults](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [NICE NG87: ADHD recommendations](https://www.nice.org.uk/guidance/ng87/chapter/recommendations)",
@@ -3715,7 +3715,7 @@ export const newsNov15Articles: Article[] = [
     "content": [
       "Obsessive-compulsive disorder, or OCD, involves intrusive, unwanted obsessions and/or repetitive compulsions that consume time or cause significant distress or impairment. It is not simply liking a tidy room. A person may recognize that a feared outcome is unlikely and still feel driven to check, repeat, avoid or seek certainty. Effective treatment can interrupt that cycle and improve daily life. [NIMH: Obsessive-compulsive disorder](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [American Psychiatric Association: OCD and related disorders](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)",
       "## Obsessions and compulsions are different",
-      "Obsessions are recurrent thoughts, urges or images experienced as intrusive and unwanted. Themes can include contamination, responsibility for harm, uncertainty, symmetry, religion or sexual content. The distress often comes from what the person fears the thought might mean. An unwanted intrusive thought is not the same as a wish, intention or statement of character. [NIMH: Obsessive-compulsive disorder](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [American Psychiatric Association: OCD and related disorders](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)",
+      "Obsessions are recurring, unwanted thoughts, urges or images. They can concern contamination, symmetry, religion, sex or a fear of hurting someone. The thought itself can be frightening precisely because the person does not want it to happen. NICE cautions that clinicians can misinterpret these themes as signs of danger. If there is doubt about risk, it recommends consulting a mental health professional with expertise in OCD. [NIMH: Obsessive-compulsive disorder](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [American Psychiatric Association: OCD and related disorders](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [NICE CG31: OCD treatment recommendations](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)",
       "[[MIND47_731]]",
       "Compulsions are repeated behaviors or mental acts performed to reduce distress or prevent a feared event, often according to rigid rules. Visible examples include washing and checking. Less visible ones include counting, mentally reviewing an event, repeating phrases or repeatedly requesting reassurance. The act may briefly relieve anxiety without resolving the underlying uncertainty. OCD can therefore remain hidden from people nearby. [NIMH: Obsessive-compulsive disorder](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [American Psychiatric Association: OCD and related disorders](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)",
       "## Why the cycle persists",
@@ -3791,23 +3791,23 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "732",
     "slug": "bipolar-disorder-mood-episodes-science",
-    "title": "Bipolar Disorder: The Science Behind Extreme Mood Episodes",
-    "seoTitle": "Bipolar Disorder: Mood Episodes, Diagnosis and Treatment",
+    "title": "Bipolar disorder: how mania and hypomania differ",
+    "seoTitle": "Bipolar disorder: how mania and hypomania differ",
     "seoTitleAbsolute": true,
     "metaDescription": "How mania, hypomania and depression differ from ordinary mood changes, with the science of bipolar disorder, assessment and long-term care.",
     "excerpt": "How mania, hypomania and depression differ from ordinary mood changes, with the science of bipolar disorder, assessment and long-term care.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-12-07",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/bipolar-disorder-mood-episodes-science.jpg",
     "coverAlt": "Conceptual split portrait showing contrasting moods with symbolic brain imagery",
     "headlineHighlights": {
-      "red": "Bipolar Disorder",
-      "gold": "Mood Episodes"
+      "red": "Bipolar disorder",
+      "gold": "hypomania"
     },
     "tags": [
       "Bipolar disorder",
@@ -3834,7 +3834,7 @@ export const newsNov15Articles: Article[] = [
       "ADHD, anxiety and other conditions can coexist or share some symptoms. A clinician distinguishes persistent developmental difficulties from a clear episodic change in mood and energy. Our [adult ADHD article](/articles/adhd-adults-attention-executive-function-hyperfocus/) develops this comparison. Neither a single energetic day nor an online mood questionnaire settles the diagnosis. [NIMH: Bipolar disorder](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [American Psychiatric Association: Bipolar disorders](https://www.psychiatry.org/patients-families/bipolar-disorders/what-are-bipolar-disorders)",
       "## Treatment combines acute care and prevention",
       "Treatment can include mood-stabilizing medicines or selected antipsychotics, alongside psychological and social interventions. Acute mania, bipolar depression and long-term prevention may require different plans. Lithium, for example, needs clinical and laboratory monitoring. Pregnancy, other medicines and medical conditions affect prescribing choices. Antidepressants alone are generally avoided in bipolar I because of the risk of destabilization; changes should be discussed with the treating clinician, not made independently. [NIMH: Bipolar disorder](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [WHO: Bipolar disorder fact sheet](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [CANMAT and ISBD, 2018: Bipolar treatment guidelines](https://pubmed.ncbi.nlm.nih.gov/29536616/)",
-      "Psychoeducation, family-focused work and therapies addressing daily rhythms can help people recognize early warning signs and sustain treatment. Consistent sleep opportunities and practical social support matter, but are complements to care rather than guaranteed prevention. Severe agitation, psychosis, immediate safety concerns or inability to care for basic needs warrant urgent professional assessment. Recovery-oriented care respects autonomy and does not reduce the person to their diagnosis. [NIMH: Bipolar disorder](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [WHO: Bipolar disorder fact sheet](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+      "A family member might notice a sudden change in sleep or speech before the person experiencing it does. Agreeing in advance whom to call can help everyone act on those early signs. NICE recommends urgent specialist mental health assessment for suspected mania or severe depression, or if someone poses a danger to themselves or others. There is no need to wait for the episode durations described above to pass before seeking help. [NICE CG185: Bipolar disorder recommendations](https://www.nice.org.uk/guidance/cg185/chapter/recommendations) [NIMH: Bipolar disorder](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [WHO: Bipolar disorder fact sheet](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
     ],
     "references": [
       {
@@ -3867,28 +3867,7 @@ export const newsNov15Articles: Article[] = [
       "biological-clock-circadian-rhythms",
       "dopamine-brain-motivation-reward-addiction"
     ],
-    "faq": [
-      {
-        "question": "Is bipolar disorder ordinary moodiness?",
-        "answer": "No. Episodes involve sustained changes in mood, energy, sleep and functioning that need clinical assessment."
-      },
-      {
-        "question": "Does bipolar disorder mean two personalities?",
-        "answer": "No. It concerns mood episodes, not separate identities."
-      },
-      {
-        "question": "Is bipolar II always mild?",
-        "answer": "No. The absence of mania does not make major depressive episodes mild or unimportant."
-      },
-      {
-        "question": "Can a brain scan confirm the diagnosis?",
-        "answer": "No. Diagnosis relies on clinical history over time and assessment of other explanations."
-      },
-      {
-        "question": "Can people have stable periods?",
-        "answer": "Yes. Patterns vary, and treatment and support can help sustain stability and quality of life."
-      }
-    ],
+    "faq": [],
     "readingTime": "5 min read"
   },
   {
@@ -5424,7 +5403,7 @@ export const newsNov15Articles: Article[] = [
       "A 2016 review pooled 51 studies. An estimated 6.9% of people had walked in their sleep at least once in their lives. The 95% confidence interval ran from 4.6% to 10.3%, with large differences between studies. When the question covered only the previous year, the estimates were 5.0% for children and 1.5% for adults. Someone who sleepwalked once in childhood and never again would count in the lifetime estimate but, years later, would be absent from the past-year total. [Stallman and Kohler: prevalence systematic review, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5104520/)",
       "Family history increases the likelihood, and sleepwalking is more common in children. Sleep deprivation, stress, fever, alcohol and certain medicines can be associated with episodes. Sleep apnea or other conditions that fragment sleep can also contribute to arousals. These are risk factors and possible triggers, not a formula that predicts an episode in every person. A clinician can review the pattern and possible contributors rather than assuming one universal cause. [NHS: sleepwalking and safety, reviewed April 2025](https://www.nhs.uk/conditions/sleepwalking/) [American Academy of Sleep Medicine: sleepwalking](https://sleepeducation.org/sleep-disorders/sleepwalking/)",
       "## Helping safely during an episode",
-      "The NHS advises gently guiding a sleepwalking person back to bed. If waking is necessary, do it gently: abrupt awakening can cause confusion, fear or agitation. The claim that waking a sleepwalker is inherently fatal is a myth, but startling or struggling with someone can create avoidable danger. The priority is preventing injury and moving calmly, not forcing a conversation with a person who cannot respond normally. [NHS: sleepwalking and safety, reviewed April 2025](https://www.nhs.uk/conditions/sleepwalking/)",
+      "If someone is sleepwalking, the NHS advises gently guiding them back to bed. If you need to wake them, do so gently. Waking suddenly can leave them confused, frightened or upset. When it is safe to do so, note when the episode happened and what you saw. The person may remember very little of it in the morning. [NHS: sleepwalking and safety, reviewed April 2025](https://www.nhs.uk/conditions/sleepwalking/)",
       "Practical prevention includes clearing trip hazards, securing sharp objects and considering door alarms if leaving the home is a risk. Children who sleepwalk should not use a top bunk. Doors and windows need a safety plan that also preserves emergency escape. A regular sleep routine and a sleep diary can help identify patterns. Do not stop a prescribed medicine independently; discuss suspected medication effects with a healthcare professional. [NHS: sleepwalking and safety, reviewed April 2025](https://www.nhs.uk/conditions/sleepwalking/) [Mayo Clinic: symptoms, risk factors and when to seek care](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506)",
       "## When assessment matters",
       "Professional assessment matters when episodes cause injury, threaten safety, repeatedly disrupt sleep or accompany marked daytime sleepiness or breathing pauses. New adult-onset behavior also deserves attention. Diagnosis begins with history, witness accounts and review of other conditions and medicines. A sleep study may be useful in selected cases, especially when events are atypical or another disorder is suspected. Not everyone needs overnight testing or medication. [Mayo Clinic: symptoms, risk factors and when to seek care](https://www.mayoclinic.org/diseases-conditions/sleepwalking/symptoms-causes/syc-20353506) [Mayo Clinic: sleepwalking diagnosis and treatment](https://www.mayoclinic.org/diseases-conditions/sleepwalking/diagnosis-treatment/drc-20353511)",

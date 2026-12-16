@@ -30,7 +30,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/alzheimers-disease-brain-memory-loss.webp",
     "alt": "Ilustración editorial conceptual de un hombre mayor sosteniendo una fotografía familiar, con escenas desvaídas de su vida detrás de él; una ilustración de la pérdida de memoria, no un retrato documental de un paciente"
@@ -466,7 +466,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La labor de la ciencia es comprender qué se puede preservar, tratar y, en última instancia, prevenir. El trabajo de la atención ya está aquí: hacer la vida más segura, más cómoda y más conectada mientras continúa la investigación. Cuando la memoria se vuelve poco confiable, la paciencia de otra persona no debería serlo."
+      "text": "Para la primera consulta, prepara un ejemplo de un cambio en la rutina. ¿Ha empezado a pagar dos veces la misma factura alguien que antes llevaba las cuentas al día? Lleva también una lista de los medicamentos. Si la persona desea compañía, alguien de confianza puede describir los cambios que ha observado y ayudarle a recordar los pasos siguientes. [NHS, cómo preparar una consulta por problemas de memoria](https://www.nhs.uk/conditions/alzheimers-disease/diagnosis/)"
     }
   ],
   "sources": [
@@ -545,6 +545,10 @@
     {
       "label": "NIH/NIA: apoyo a los cuidadores",
       "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself"
+    },
+    {
+      "label": "NHS, cómo preparar una consulta por problemas de memoria",
+      "url": "https://www.nhs.uk/conditions/alzheimers-disease/diagnosis/"
     }
   ],
   "headlineHighlights": {

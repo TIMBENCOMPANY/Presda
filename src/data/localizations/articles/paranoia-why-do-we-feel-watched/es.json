@@ -190,11 +190,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Si las ideas persisten, aumentan o interfieren con sueño, relaciones o funcionamiento, un profesional puede ayudar a evaluar lo ocurrido. Confusión súbita o peligro inmediato requiere asistencia médica local urgente. Buscar ayuda no exige demostrar primero un diagnóstico. Tampoco debería reducirse el acoso documentado a un síntoma. La buena atención considera circunstancias reales mientras ayuda a examinar interpretaciones que se vuelven angustiosas."
-    },
-    {
-      "type": "paragraph",
-      "text": "Juzgamos otras mentes sin conocer directamente sus intenciones. A veces el miedo transforma incertidumbre en aparente inevitabilidad. La investigación ofrece esperanza porque varios procesos pueden cambiar. Nuestra investigación de [la hipnosis](/articles/can-hypnosis-really-control-your-mind/) distingue igualmente experiencia y explicación. Sentirse suficientemente seguro significa recuperar espacio para considerar alternativas, reconectar y elegir una vida más amplia que la amenaza."
+      "text": "Si la desconfianza persiste o empieza a afectar al sueño, al trabajo o a las relaciones, consulta a un profesional de la salud. Describe lo ocurrido, lo que observaste y cómo cambió tu rutina. Cualquier relato de acoso merece atención. Si alguien presenta confusión repentina o corre peligro inmediato, llama a emergencias de inmediato. [NIMH: entender la psicosis](https://www.nimh.nih.gov/health/publications/understanding-psychosis) [NHS, confusión repentina y atención urgente](https://www.nhs.uk/symptoms/confusion/)"
     }
   ],
   "faq": [
@@ -275,6 +271,10 @@
     {
       "label": "NHS: tratamiento de psicosis",
       "url": "https://www.nhs.uk/mental-health/conditions/psychosis/treatment/"
+    },
+    {
+      "label": "NHS, confusión repentina y atención urgente",
+      "url": "https://www.nhs.uk/symptoms/confusion/"
     }
   ]
 }
