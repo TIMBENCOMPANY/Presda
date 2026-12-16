@@ -15,8 +15,9 @@ const plain = s => String(s ?? '').replace(/\[([^\]]*)\]\(((?:[^()]|\([^()]*\))+
   .replace(/[\u0660-\u0669]/g, d => String(d.charCodeAt(0) - 1632))
   .replace(/[\u06f0-\u06f9]/g, d => String(d.charCodeAt(0) - 1776))
   .replace(/٫/g, '.').replace(/٪/g, '%').replace(/[\u200e\u200f\u061c]/g, '')
-function values(s) {
-  const text = plain(s).replace(/(\d)\s*(?:per\s?cent|pour cent|por ciento|(?:في\s+|ب)الم(?:ئ|ائ)ة)(?![\p{L}])/giu, '$1%')
+function values(s, includeLabels = false) {
+  const input = includeLabels ? String(s ?? '').replace(/\[([^\]]*)\]\(((?:[^()]|\([^()]*\))+)\)/g, '$1') : s
+  const text = plain(input).replace(/(\d)\s*(?:per\s?cent|pour cent|por ciento|(?:في\s+|ب)الم(?:ئ|ائ)ة)(?![\p{L}])/giu, '$1%')
   const years = [...text.matchAll(/(?<![\d.,])(?:1[5-9]|20)\d{2}(?!\d)/g)].map(m => m[0])
   const percentages = [...text.matchAll(/(?<![\d.,])\d+(?:[.,]\d+)?(?=\s*%)/g)]
     .map(m => String(Number(m[0].replace(',', '.'))))
@@ -26,7 +27,13 @@ function evaluate(en, translation, locale, field, flags) {
   const left = values(en), right = values(translation)
   for (const unit of Object.keys(left)) {
     const a = [...new Set(left[unit])].sort(), b = [...new Set(right[unit])].sort()
-    if (a.join() !== b.join()) flags.push({field, kind:unit, en:a, local:b})
+    if (a.join() !== b.join()) {
+      // A translator may place the date inside the clickable citation.
+      // Retain the signal: a citation date may differ from an event date.
+      const visibleEn = values(en,true)[unit], visibleLocal = values(translation,true)[unit]
+      const alsoVisible = a.every(v=>visibleLocal.includes(v)) && b.every(v=>visibleEn.includes(v))
+      flags.push({field, kind:unit, en:a, local:b, alsoVisible})
+    }
   }
   const copy = plain(translation)
   if (copy.trim().length >= 55 && copy === plain(en)) flags.push({field, kind:'identical text'})

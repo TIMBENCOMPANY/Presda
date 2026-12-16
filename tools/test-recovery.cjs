@@ -12,6 +12,11 @@ for (const v of ['٥٩٫٨ بالمئة','59.8 بالمائة','59,8 في الم
 const discrepancies=[]
 evaluate('59.8%','٥٩٫٧ بالمئة','ar','claim',discrepancies)
 assert.equal(discrepancies[0].kind,'percentages')
+assert.equal(discrepancies[0].alsoVisible,false)
+const dateFlags=[]
+evaluate('In 2026 [study](https://example.org/2026)','[Estudio de 2026](https://example.org/2026)','es','date',dateFlags)
+evaluate('In 2026 [study](https://example.org/2026)','[Estudio de 2025](https://example.org/2026)','es','year',dateFlags)
+assert.deepEqual(dateFlags.map(x=>x.alsoVisible),[true,false])
 const {getPublishedArticles}=require('../src/data/articles.ts')
 const { getArticleFaqs }=require('../src/lib/articleSeo.ts')
 const {organizationJsonLd}=require('../src/lib/seo.ts')
