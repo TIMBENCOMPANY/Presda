@@ -6,10 +6,7 @@ const account = JSON.parse(await readFile(new URL("./config/adsense-account.json
 const securityHeaders = [
   {
     key: "Content-Security-Policy",
-    value: contentSecurityPolicy({
-      adsensePrepared: account.servingEnabled === true && process.env.ADSENSE_CSP_PREPARED === "true",
-      cmpPrepared: account.servingEnabled === true && process.env.GOOGLE_CMP_ENABLED === "true"
-    })
+    value: releasePolicy(account, process.env)
   },
   {
     key: "X-Frame-Options",
