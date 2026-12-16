@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bee-hero.png",
     "alt": "Illustration scientifique générée par IA pour PRESDA : abeilles sur un rayon de miel doré"
@@ -45,11 +45,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Les abeilles descendent d’ancêtres apparentés aux guêpes. Une transformation alimentaire fondamentale a placé le pollen et le nectar au cœur de l’approvisionnement des jeunes. Les plantes à fleurs offraient de la nourriture ; les insectes visiteurs pouvaient transporter leur pollen. Au fil d’immenses périodes, ces échanges ont contribué à façonner la diversité des deux groupes. Une analyse publiée en 2023, associant données génomiques, fossiles et répartition géographique, situe l’origine des abeilles autour de 120 millions d’années, dans l’ouest du Gondwana. Cette reconstruction reste une inférence scientifique, pas un lieu de naissance directement observé. [Source: pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/37506702/)"
+      "text": "Les abeilles descendent d’ancêtres apparentés aux guêpes. Une transformation alimentaire fondamentale a placé le pollen et le nectar au cœur de l’approvisionnement des jeunes. Les plantes à fleurs offraient de la nourriture ; les insectes visiteurs pouvaient transporter leur pollen. Au fil d’immenses périodes, ces échanges ont contribué à façonner la diversité des deux groupes. Une analyse publiée en 2023, associant données génomiques, fossiles et répartition géographique, situe l’origine des abeilles autour de 120 millions d’années, dans l’ouest du Gondwana. Cette reconstruction reste une inférence scientifique, pas un lieu de naissance directement observé. [Histoire évolutive des abeilles](https://pubmed.ncbi.nlm.nih.gov/37506702/)"
     },
     {
       "type": "paragraph",
-      "text": "Cette évolution n’a pas produit un mode de vie unique. Beaucoup d’espèces sont solitaires : une femelle construit et approvisionne son propre nid, sans rejoindre une communauté permanente d’ouvrières. Les bourdons forment des colonies sociales dont le rythme saisonnier diffère de celui des abeilles mellifères. Les mélipones offrent d’autres variantes de coopération. Les rayons remplis de miel et les grandes colonies pérennes décrits ici relèvent de la biologie des abeilles mellifères. Assimiler toutes les abeilles à ce modèle masque leurs différents besoins en fleurs, sites de nidification et mesures de conservation. [Source: si.edu](https://www.si.edu/object/siris_sil_1169474)"
+      "text": "Cette évolution n’a pas produit un mode de vie unique. Beaucoup d’espèces sont solitaires : une femelle construit et approvisionne son propre nid, sans rejoindre une communauté permanente d’ouvrières. Les bourdons forment des colonies sociales dont le rythme saisonnier diffère de celui des abeilles mellifères. Les mélipones offrent d’autres variantes de coopération. Les rayons remplis de miel et les grandes colonies pérennes décrits ici relèvent de la biologie des abeilles mellifères. Assimiler toutes les abeilles à ce modèle masque leurs différents besoins en fleurs, sites de nidification et mesures de conservation. [Smithsonian Libraries · Abeilles solitaires](https://www.si.edu/object/siris_sil_1169474)"
     },
     {
       "type": "heading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La reine est avant tout la femelle reproductrice. Les ouvrières accomplissent l’essentiel des activités nécessaires à la société. Signaux chimiques, contacts, mouvements et conditions locales influencent la suite des événements. Une ouvrière confrontée à des larves affamées ou à une variation de température peut réagir sans ordre royal. L’organisation ressemble donc davantage à un réseau de rétroactions qu’à une monarchie. Son ordre apparent naît d’ajustements continus, pas d’un plan général détenu par un seul insecte. [Source: extension.psu.edu](https://extension.psu.edu/beekeeping-honey-bees)"
+      "text": "La reine est avant tout la femelle reproductrice. Les ouvrières accomplissent l’essentiel des activités nécessaires à la société. Signaux chimiques, contacts, mouvements et conditions locales influencent la suite des événements. Une ouvrière confrontée à des larves affamées ou à une variation de température peut réagir sans ordre royal. L’organisation ressemble donc davantage à un réseau de rétroactions qu’à une monarchie. Son ordre apparent naît d’ajustements continus, pas d’un plan général détenu par un seul insecte. [Penn State · Biologie et apiculture](https://extension.psu.edu/beekeeping-honey-bees)"
     },
     {
       "type": "heading",
@@ -69,11 +69,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Reines et ouvrières sont des femelles, mais leurs trajectoires divergent au stade larvaire. La nutrition joue un rôle central : les larves élevées comme reines reçoivent durablement une alimentation glandulaire abondante dans des cellules spécialisées. Celle-ci influence la croissance et le développement reproducteur par des mécanismes physiologiques et moléculaires interdépendants. L’idée d’un ingrédient magique transformant simplement une ouvrière en souveraine est réductrice. Le moment, la quantité et la composition des repas comptent, tout comme les réponses biologiques de la larve. [Source: extension.psu.edu](https://extension.psu.edu/an-introduction-to-queen-honey-bee-development)"
+      "text": "Reines et ouvrières sont des femelles, mais leurs trajectoires divergent au stade larvaire. La nutrition joue un rôle central : les larves élevées comme reines reçoivent durablement une alimentation glandulaire abondante dans des cellules spécialisées. Celle-ci influence la croissance et le développement reproducteur par des mécanismes physiologiques et moléculaires interdépendants. L’idée d’un ingrédient magique transformant simplement une ouvrière en souveraine est réductrice. Le moment, la quantité et la composition des repas comptent, tout comme les réponses biologiques de la larve. [Penn State · Développement de la reine](https://extension.psu.edu/an-introduction-to-queen-honey-bee-development)"
     },
     {
       "type": "paragraph",
-      "text": "Une jeune reine s’accouple généralement avec plusieurs mâles pendant ses vols nuptiaux. Elle conserve du sperme pour féconder ultérieurement ses œufs. Son activité reproductrice peut durer plusieurs années, mais sa longévité et ses performances varient. Ses phéromones participent à la régulation des comportements et de la reproduction ; les ouvrières peuvent cependant l’évaluer et la remplacer. Ce remplacement peut suivre une baisse de performance ou la disparition de la reine. La continuité de la colonie prime sur la permanence d’un individu. [Source: extension.psu.edu](https://extension.psu.edu/honey-bee-genetics-basics)"
+      "text": "Une jeune reine s’accouple généralement avec plusieurs mâles pendant ses vols nuptiaux. Elle conserve du sperme pour féconder ultérieurement ses œufs. Son activité reproductrice peut durer plusieurs années, mais sa longévité et ses performances varient. Ses phéromones participent à la régulation des comportements et de la reproduction ; les ouvrières peuvent cependant l’évaluer et la remplacer. Ce remplacement peut suivre une baisse de performance ou la disparition de la reine. La continuité de la colonie prime sur la permanence d’un individu. [Penn State · Génétique de l’abeille](https://extension.psu.edu/honey-bee-genetics-basics)"
     },
     {
       "type": "heading",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette souplesse est indispensable, car le travail n’arrive pas à rythme constant. Une floraison peut rendre le nectar momentanément abondant ; la pluie peut interrompre brutalement sa récolte. Il faut concilier les besoins immédiats des larves et les risques des sorties. Les ouvrières sont habituellement inactives sur le plan reproducteur, mais dire qu’elles ne peuvent jamais pondre serait faux. Dans certaines circonstances, notamment en l’absence de reine, elles peuvent pondre des œufs non fécondés. La coopération comporte des mécanismes limitant les conflits reproducteurs, sans en supprimer la possibilité évolutive. [Source: extension.psu.edu](https://extension.psu.edu/honey-bee-management-throughout-the-seasons)"
+      "text": "Cette souplesse est indispensable, car le travail n’arrive pas à rythme constant. Une floraison peut rendre le nectar momentanément abondant ; la pluie peut interrompre brutalement sa récolte. Il faut concilier les besoins immédiats des larves et les risques des sorties. Les ouvrières sont habituellement inactives sur le plan reproducteur, mais dire qu’elles ne peuvent jamais pondre serait faux. Dans certaines circonstances, notamment en l’absence de reine, elles peuvent pondre des œufs non fécondés. La coopération comporte des mécanismes limitant les conflits reproducteurs, sans en supprimer la possibilité évolutive. [Penn State · Cycle de vie de la colonie](https://extension.psu.edu/honey-bee-management-throughout-the-seasons)"
     },
     {
       "type": "heading",
@@ -97,7 +97,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Leur système reproducteur est dit haplodiploïde. Normalement, les œufs fécondés deviennent des femelles, les œufs non fécondés des mâles. Ce résumé ne décrit toutefois pas toute la détermination du sexe : certaines combinaisons génétiques peuvent aussi produire des mâles diploïdes. La parenté a contribué à l’évolution de la coopération, mais la génétique seule n’explique pas toute la vie sociale. L’écologie, les soins parentaux et les avantages d’une nidification coordonnée comptent également. Le guide PRESDA consacré à l’ADN et à l’hérédité explique ces principes généraux. [PRESDA : ADN humain](/articles/human-dna-code-that-builds-us/) [Source: extension.psu.edu](https://extension.psu.edu/honey-bee-genetics-basics)"
+      "text": "Leur système reproducteur est dit haplodiploïde. Normalement, les œufs fécondés deviennent des femelles, les œufs non fécondés des mâles. Ce résumé ne décrit toutefois pas toute la détermination du sexe : certaines combinaisons génétiques peuvent aussi produire des mâles diploïdes. La parenté a contribué à l’évolution de la coopération, mais la génétique seule n’explique pas toute la vie sociale. L’écologie, les soins parentaux et les avantages d’une nidification coordonnée comptent également. Le guide PRESDA consacré à l’ADN et à l’hérédité explique ces principes généraux. [PRESDA : ADN humain](/articles/human-dna-code-that-builds-us/) [Penn State · Génétique de l’abeille](https://extension.psu.edu/honey-bee-genetics-basics)"
     },
     {
       "type": "heading",
@@ -109,7 +109,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’essaimage révèle aussi les limites de cette organisation apparemment fluide. De nouvelles reines doivent émerger et s’établir ; la météo peut perturber l’accouplement ; il faut trouver un nid. Les apiculteurs cherchent notamment à maîtriser l’essaimage parce qu’il réduit la main-d’œuvre restant dans la ruche. Pour une colonie non gérée, c’est pourtant une reproduction, pas une panne. Cette distinction sépare les intérêts biologiques des abeilles des objectifs pratiques de production de miel. [Source: extension.psu.edu](https://extension.psu.edu/beekeeping-cell-builder-basics)"
+      "text": "L’essaimage révèle aussi les limites de cette organisation apparemment fluide. De nouvelles reines doivent émerger et s’établir ; la météo peut perturber l’accouplement ; il faut trouver un nid. Les apiculteurs cherchent notamment à maîtriser l’essaimage parce qu’il réduit la main-d’œuvre restant dans la ruche. Pour une colonie non gérée, c’est pourtant une reproduction, pas une panne. Cette distinction sépare les intérêts biologiques des abeilles des objectifs pratiques de production de miel. [Penn State · Cellules royales et essaimage](https://extension.psu.edu/beekeeping-cell-builder-basics)"
     },
     {
       "type": "heading",
@@ -117,11 +117,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Une butineuse peut communiquer la direction et la distance d’une source alimentaire intéressante grâce à la danse frétillante. Sur un rayon vertical, l’angle du segment frétillant par rapport à la verticale indique une direction relative au Soleil. Sa durée transmet une information liée à la distance. Les suiveuses combinent ces signaux avec d’autres indices, notamment les odeurs. La danse ne transmet pas une carte au sens humain et ne garantit pas que chaque recrue trouvera la même fleur. [Source: si.edu](https://www.si.edu/object/whats-waggle-dance-and-why-do-honey-bees-do-it:yt_LU_KD1enR3Q)"
+      "text": "Une butineuse peut communiquer la direction et la distance d’une source alimentaire intéressante grâce à la danse frétillante. Sur un rayon vertical, l’angle du segment frétillant par rapport à la verticale indique une direction relative au Soleil. Sa durée transmet une information liée à la distance. Les suiveuses combinent ces signaux avec d’autres indices, notamment les odeurs. La danse ne transmet pas une carte au sens humain et ne garantit pas que chaque recrue trouvera la même fleur. [Smithsonian · Danse frétillante](https://www.si.edu/object/whats-waggle-dance-and-why-do-honey-bees-do-it:yt_LU_KD1enR3Q)"
     },
     {
       "type": "paragraph",
-      "text": "L’expérience contribue, de manière remarquable, à affiner ce système hérité. En 2023, une expérience a montré que des abeilles privées de l’occasion de suivre des danseuses expérimentées avant leurs premières danses commettaient davantage d’erreurs de direction et de distance. Certains problèmes s’amélioraient avec la pratique, mais les erreurs de distance persistaient. Cela ne signifie pas que les abeilles apprennent une langue comme les enfants. L’apprentissage social intervient dans un comportement souvent imaginé entièrement programmé. L’évolution fournit un cadre que l’expérience peut calibrer. [Source: pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/36893231/)"
+      "text": "L’expérience contribue, de manière remarquable, à affiner ce système hérité. En 2023, une expérience a montré que des abeilles privées de l’occasion de suivre des danseuses expérimentées avant leurs premières danses commettaient davantage d’erreurs de direction et de distance. Certains problèmes s’amélioraient avec la pratique, mais les erreurs de distance persistaient. Cela ne signifie pas que les abeilles apprennent une langue comme les enfants. L’apprentissage social intervient dans un comportement souvent imaginé entièrement programmé. L’évolution fournit un cadre que l’expérience peut calibrer. [PubMed · Apprentissage social de la danse](https://pubmed.ncbi.nlm.nih.gov/36893231/)"
     },
     {
       "type": "heading",
@@ -129,7 +129,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Quand un essaim cherche un logement, les éclaireuses inspectent des sites candidats et recrutent d’autres abeilles par leurs danses. Les meilleurs sites peuvent susciter un recrutement plus soutenu ; les signaux concurrents et les inspections indépendantes influencent l’issue. Les chercheurs ont également observé des signaux d’arrêt inhibiteurs adressés aux danseuses promouvant d’autres sites. Ces interactions aident à éviter une division indéfinie. L’accord émerge de changements d’activité dans le groupe, plutôt que d’un choix proclamé par la reine. [Source: pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/22157081/)"
+      "text": "Quand un essaim cherche un logement, les éclaireuses inspectent des sites candidats et recrutent d’autres abeilles par leurs danses. Les meilleurs sites peuvent susciter un recrutement plus soutenu ; les signaux concurrents et les inspections indépendantes influencent l’issue. Les chercheurs ont également observé des signaux d’arrêt inhibiteurs adressés aux danseuses promouvant d’autres sites. Ces interactions aident à éviter une division indéfinie. L’accord émerge de changements d’activité dans le groupe, plutôt que d’un choix proclamé par la reine. [PubMed · Signaux d’arrêt et décisions collectives](https://pubmed.ncbi.nlm.nih.gov/22157081/)"
     },
     {
       "type": "paragraph",
@@ -141,11 +141,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le miel provient principalement du nectar floral, recueilli dans un jabot spécialisé puis rapporté au nid. Les abeilles transfèrent et transforment le liquide, ajoutant des enzymes qui modifient ses sucres. La perte d’eau concentre le mélange ; ventilation et étalement du nectar favorisent l’évaporation. Le miel mûr est stocké dans des cellules de cire que les ouvrières peuvent operculer. Il constitue surtout une réserve énergétique permettant de traverser les périodes pauvres en nectar frais. [Source: ars.usda.gov](https://www.ars.usda.gov/research/publications/publication/?seqNo115=126568)"
+      "text": "Le miel provient principalement du nectar floral, recueilli dans un jabot spécialisé puis rapporté au nid. Les abeilles transfèrent et transforment le liquide, ajoutant des enzymes qui modifient ses sucres. La perte d’eau concentre le mélange ; ventilation et étalement du nectar favorisent l’évaporation. Le miel mûr est stocké dans des cellules de cire que les ouvrières peuvent operculer. Il constitue surtout une réserve énergétique permettant de traverser les périodes pauvres en nectar frais. [USDA · Chimie du miel](https://www.ars.usda.gov/research/publications/publication/?seqNo115=126568)"
     },
     {
       "type": "paragraph",
-      "text": "Sa composition varie selon les fleurs et la transformation. Les sucres concentrés, l’acidité et d’autres propriétés inhibent de nombreux microorganismes, mais le miel n’est pas stérile ni absolument inaltérable. Le pollen apporte des éléments nutritionnels supplémentaires, notamment protéines et lipides, absents en quantité suffisante du miel seul. Le nid conserve donc des ressources complémentaires plutôt qu’un aliment parfait. La récolte humaine implique aussi un compromis biologique : les abeilles doivent garder assez de réserves pour survivre. Leurs stocks servent d’abord leur alimentation, pas un surplus destiné aux humains. [Source: ars.usda.gov](https://www.ars.usda.gov/ARSUserFiles/20220500/atlasofthehoneybee.pdf)"
+      "text": "Sa composition varie selon les fleurs et la transformation. Les sucres concentrés, l’acidité et d’autres propriétés inhibent de nombreux microorganismes, mais le miel n’est pas stérile ni absolument inaltérable. Le pollen apporte des éléments nutritionnels supplémentaires, notamment protéines et lipides, absents en quantité suffisante du miel seul. Le nid conserve donc des ressources complémentaires plutôt qu’un aliment parfait. La récolte humaine implique aussi un compromis biologique : les abeilles doivent garder assez de réserves pour survivre. Leurs stocks servent d’abord leur alimentation, pas un surplus destiné aux humains. [USDA · Anatomie de l’abeille domestique](https://www.ars.usda.gov/ARSUserFiles/20220500/atlasofthehoneybee.pdf)"
     },
     {
       "type": "heading",
@@ -157,7 +157,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une étude publiée en 2021 montre l’emploi de tailles intermédiaires, de formes irrégulières et de modifications progressives d’orientation pour réunir des rayons décalés. Les cellules non hexagonales ne diminuent pas cet accomplissement. Elles révèlent au contraire une capacité d’adaptation : la colonie produit une structure cohérente sans que chaque ouvrière dispose d’un plan. L’architecture naît du travail local, des propriétés de la cire et des réactions aux constructions voisines. [Source: pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/34312229/)"
+      "text": "Une étude publiée en 2021 montre l’emploi de tailles intermédiaires, de formes irrégulières et de modifications progressives d’orientation pour réunir des rayons décalés. Les cellules non hexagonales ne diminuent pas cet accomplissement. Elles révèlent au contraire une capacité d’adaptation : la colonie produit une structure cohérente sans que chaque ouvrière dispose d’un plan. L’architecture naît du travail local, des propriétés de la cire et des réactions aux constructions voisines. [PubMed · Construction des rayons irréguliers](https://pubmed.ncbi.nlm.nih.gov/34312229/)"
     },
     {
       "type": "heading",
@@ -169,7 +169,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Par temps froid, les abeilles se regroupent et utilisent l’énergie stockée pour entretenir des conditions convenables. Par forte chaleur, l’accès à l’eau et les propriétés physiques du nid deviennent importants. La recherche montre que densité du groupe et production individuelle de chaleur contribuent à cette thermorégulation sociale. C’est une autre tâche distribuée, reliant physiologie et comportement collectif. Elle révèle aussi une vulnérabilité : un manque de nourriture, d’eau ou d’ouvrières en bonne santé peut compromettre le système protégeant la génération suivante. [Source: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC8079341/)"
+      "text": "Par temps froid, les abeilles se regroupent et utilisent l’énergie stockée pour entretenir des conditions convenables. Par forte chaleur, l’accès à l’eau et les propriétés physiques du nid deviennent importants. La recherche montre que densité du groupe et production individuelle de chaleur contribuent à cette thermorégulation sociale. C’est une autre tâche distribuée, reliant physiologie et comportement collectif. Elle révèle aussi une vulnérabilité : un manque de nourriture, d’eau ou d’ouvrières en bonne santé peut compromettre le système protégeant la génération suivante. [PubMed Central · Régulation thermique de la colonie](https://pmc.ncbi.nlm.nih.gov/articles/PMC8079341/)"
     },
     {
       "type": "heading",
@@ -177,7 +177,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Lorsqu’une abeille visite des fleurs, du pollen peut adhérer à son corps et atteindre les structures réceptives d’une autre fleur. Cela peut favoriser la fécondation et la production de graines. Le résultat dépend de la plante et du visiteur : certaines fleurs nécessitent une manipulation particulière et toutes les visites n’ont pas la même efficacité. Les abeilles mellifères sont d’importantes pollinisatrices agricoles parce que leurs colonies peuvent être gérées et transportées. Cela ne les rend pas interchangeables avec tous les pollinisateurs sauvages. [Source: nrcs.usda.gov](https://www.nrcs.usda.gov/conservation-basics/animals/insects-pollinators)"
+      "text": "Lorsqu’une abeille visite des fleurs, du pollen peut adhérer à son corps et atteindre les structures réceptives d’une autre fleur. Cela peut favoriser la fécondation et la production de graines. Le résultat dépend de la plante et du visiteur : certaines fleurs nécessitent une manipulation particulière et toutes les visites n’ont pas la même efficacité. Les abeilles mellifères sont d’importantes pollinisatrices agricoles parce que leurs colonies peuvent être gérées et transportées. Cela ne les rend pas interchangeables avec tous les pollinisateurs sauvages. [USDA · Insectes et pollinisateurs](https://www.nrcs.usda.gov/conservation-basics/animals/insects-pollinators)"
     },
     {
       "type": "paragraph",
@@ -189,11 +189,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Varroa destructor est une menace majeure pour les colonies d’abeilles mellifères occidentales. Cet acarien parasite endommage les abeilles et participe à la transmission et à l’amplification de virus, notamment celui des ailes déformées. La recherche a corrigé sa description habituelle comme simple consommateur de sang : il se nourrit principalement du corps gras, un tissu essentiel au métabolisme, aux réserves et à l’immunité. Cette découverte a transformé la compréhension biologique des dégâts qu’il provoque. [Source: ars.usda.gov](https://www.ars.usda.gov/ARSUserFiles/333/Bauchan/Varroa%20destructor%20PNAS%20%20Ramsey%202019.pdf)"
+      "text": "Varroa destructor est une menace majeure pour les colonies d’abeilles mellifères occidentales. Cet acarien parasite endommage les abeilles et participe à la transmission et à l’amplification de virus, notamment celui des ailes déformées. La recherche a corrigé sa description habituelle comme simple consommateur de sang : il se nourrit principalement du corps gras, un tissu essentiel au métabolisme, aux réserves et à l’immunité. Cette découverte a transformé la compréhension biologique des dégâts qu’il provoque. [USDA · Alimentation du varroa](https://www.ars.usda.gov/ARSUserFiles/333/Bauchan/Varroa%20destructor%20PNAS%20%20Ramsey%202019.pdf)"
     },
     {
       "type": "paragraph",
-      "text": "Les menaces ne sont pas indépendantes. Des recherches de l’USDA ont étudié comment Varroa et les infections virales peuvent accroître la sensibilité aux insecticides. L’exposition dépend du produit, de la dose, du moment et de la voie ; l’état de la colonie modifie le résultat. La disparition d’habitats réduit les ressources et les extrêmes météorologiques perturbent le butinage. Une explication crédible ne cherche pas une cause universelle à toutes les pertes. Mortalité des colonies gérées, déclin des abeilles sauvages et syndrome précis d’effondrement des colonies sont des préoccupations liées, pas des indicateurs synonymes. [Source: ars.usda.gov](https://www.ars.usda.gov/news-events/news/research-news/2023/varroa-mites-and-deformed-wing-virus-make-honeybees-more-susceptible-to-insecticides/)"
+      "text": "Les menaces ne sont pas indépendantes. Des recherches de l’USDA ont étudié comment Varroa et les infections virales peuvent accroître la sensibilité aux insecticides. L’exposition dépend du produit, de la dose, du moment et de la voie ; l’état de la colonie modifie le résultat. La disparition d’habitats réduit les ressources et les extrêmes météorologiques perturbent le butinage. Une explication crédible ne cherche pas une cause universelle à toutes les pertes. Mortalité des colonies gérées, déclin des abeilles sauvages et syndrome précis d’effondrement des colonies sont des préoccupations liées, pas des indicateurs synonymes. [USDA · Interaction des facteurs de stress](https://www.ars.usda.gov/news-events/news/research-news/2023/varroa-mites-and-deformed-wing-virus-make-honeybees-more-susceptible-to-insecticides/)"
     },
     {
       "type": "heading",
@@ -201,11 +201,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La conservation doit couvrir toute la saison, pas seulement une floraison printanière spectaculaire. Un paysage doit offrir des fleurs accessibles à différentes périodes, des sites de nidification et une moindre exposition aux pressions nocives. Le changement climatique peut modifier floraison et activité, avec des conséquences variables selon les espèces et les lieux. Sécheresse, chaleur et décalages saisonniers créent des difficultés même lorsque fleurs et abeilles demeurent présentes. La recherche régionale est indispensable : il n’existe pas de calendrier mondial unique des risques. [Source: climatehubs.usda.gov](https://www.climatehubs.usda.gov/hubs/northwest/topic/northwest-pollinators-and-climate-change)"
+      "text": "La conservation doit couvrir toute la saison, pas seulement une floraison printanière spectaculaire. Un paysage doit offrir des fleurs accessibles à différentes périodes, des sites de nidification et une moindre exposition aux pressions nocives. Le changement climatique peut modifier floraison et activité, avec des conséquences variables selon les espèces et les lieux. Sécheresse, chaleur et décalages saisonniers créent des difficultés même lorsque fleurs et abeilles demeurent présentes. La recherche régionale est indispensable : il n’existe pas de calendrier mondial unique des risques. [USDA · Pollinisateurs et changement climatique](https://www.climatehubs.usda.gov/hubs/northwest/topic/northwest-pollinators-and-climate-change)"
     },
     {
       "type": "paragraph",
-      "text": "Pour les colonies gérées, de bonnes pratiques incluent surveillance des parasites, alimentation suffisante et interventions adaptées aux connaissances scientifiques. Pour les abeilles sauvages, conserver habitats et ressources de nidification est souvent plus pertinent qu’installer une ruche. Ces objectifs peuvent coexister, mais ne se confondent pas. La question utile n’est pas simplement le nombre d’abeilles présentes. Il faut savoir si un lieu entretient les différentes espèces et interactions dont dépend la résilience de la pollinisation. [Source: aglab.ars.usda.gov](https://aglab.ars.usda.gov/fuel-your-curiosity/insects/buzz-about-bees)"
+      "text": "Pour les colonies gérées, de bonnes pratiques incluent surveillance des parasites, alimentation suffisante et interventions adaptées aux connaissances scientifiques. Pour les abeilles sauvages, conserver habitats et ressources de nidification est souvent plus pertinent qu’installer une ruche. Ces objectifs peuvent coexister, mais ne se confondent pas. La question utile n’est pas simplement le nombre d’abeilles présentes. Il faut savoir si un lieu entretient les différentes espèces et interactions dont dépend la résilience de la pollinisation. [USDA · Recherche sur les pollinisateurs](https://aglab.ars.usda.gov/fuel-your-curiosity/insects/buzz-about-bees)"
     },
     {
       "type": "heading",
@@ -213,7 +213,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le voyage d’une butineuse n’est pas seulement une réponse aux instructions reçues dans la ruche. Les abeilles apprennent aussi le paysage par leur propre expérience. La navigation associe informations sensorielles, éléments visuels mémorisés et indices directionnels. Les expériences de reconnaissance d’un lieu familier montrent comment le panorama peut aider à retrouver une destination. Une zone fleurie appartient ainsi au monde appris par un individu, plutôt qu’à un simple ensemble de coordonnées fourni par une autre abeille. [Source: pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/15660249/)"
+      "text": "Le voyage d’une butineuse n’est pas seulement une réponse aux instructions reçues dans la ruche. Les abeilles apprennent aussi le paysage par leur propre expérience. La navigation associe informations sensorielles, éléments visuels mémorisés et indices directionnels. Les expériences de reconnaissance d’un lieu familier montrent comment le panorama peut aider à retrouver une destination. Une zone fleurie appartient ainsi au monde appris par un individu, plutôt qu’à un simple ensemble de coordonnées fourni par une autre abeille. [PubMed · Reconnaissance des lieux familiers](https://pubmed.ncbi.nlm.nih.gov/15660249/)"
     },
     {
       "type": "paragraph",
@@ -225,7 +225,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La proximité favorise la coopération, mais aussi les infections. Parmi les défenses existe le comportement hygiénique : les ouvrières peuvent détecter un couvain problématique, ouvrir les cellules operculées et en retirer le contenu. Éliminer des individus malades ou parasités peut limiter certaines menaces avant leur propagation. Ce comportement varie entre colonies et selon l’état du couvain, ce qui en fait un sujet important pour la recherche et la sélection. [Source: pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/30212863/)"
+      "text": "La proximité favorise la coopération, mais aussi les infections. Parmi les défenses existe le comportement hygiénique : les ouvrières peuvent détecter un couvain problématique, ouvrir les cellules operculées et en retirer le contenu. Éliminer des individus malades ou parasités peut limiter certaines menaces avant leur propagation. Ce comportement varie entre colonies et selon l’état du couvain, ce qui en fait un sujet important pour la recherche et la sélection. [PubMed · Couvain et comportement hygiénique](https://pubmed.ncbi.nlm.nih.gov/30212863/)"
     },
     {
       "type": "paragraph",
@@ -237,7 +237,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les abeilles hébergent aussi des microorganismes intestinaux. Des expériences étudient comment les jeunes ouvrières acquièrent leurs communautés bactériennes caractéristiques par l’environnement de la ruche et les interactions associées à la vie collective. C’est un niveau supplémentaire d’organisation : une société d’insectes contient des communautés microbiennes dans ses membres. Les recherches sur les voies d’acquisition expliquent pourquoi l’environnement d’une jeune abeille compte autant que son développement propre. [Source: pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/25239900/)"
+      "text": "Les abeilles hébergent aussi des microorganismes intestinaux. Des expériences étudient comment les jeunes ouvrières acquièrent leurs communautés bactériennes caractéristiques par l’environnement de la ruche et les interactions associées à la vie collective. C’est un niveau supplémentaire d’organisation : une société d’insectes contient des communautés microbiennes dans ses membres. Les recherches sur les voies d’acquisition expliquent pourquoi l’environnement d’une jeune abeille compte autant que son développement propre. [PubMed · Microbiote intestinal des abeilles](https://pubmed.ncbi.nlm.nih.gov/25239900/)"
     },
     {
       "type": "paragraph",
@@ -249,7 +249,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Caméras modernes et suivi informatique permettent d’observer des portions bien plus importantes de la colonie. En 2021, une étude a démontré un suivi sans marqueurs sur des rayons naturels, ouvrant la voie à l’analyse des déplacements et interactions sans étiqueter chaque abeille. Ces outils enregistrent finement les comportements ; ils ne donnent pas un accès direct à l’expérience ou aux intentions. Des expériences rigoureuses restent nécessaires pour expliquer les phénomènes observés. [Source: pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/33741938/)"
+      "text": "Caméras modernes et suivi informatique permettent d’observer des portions bien plus importantes de la colonie. En 2021, une étude a démontré un suivi sans marqueurs sur des rayons naturels, ouvrant la voie à l’analyse des déplacements et interactions sans étiqueter chaque abeille. Ces outils enregistrent finement les comportements ; ils ne donnent pas un accès direct à l’expérience ou aux intentions. Des expériences rigoureuses restent nécessaires pour expliquer les phénomènes observés. [PubMed · Suivi de toute la colonie](https://pubmed.ncbi.nlm.nih.gov/33741938/)"
     },
     {
       "type": "paragraph",
@@ -266,91 +266,91 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/37506702/"
     },
     {
-      "label": "Smithsonian Libraries: The Solitary Bees",
+      "label": "Smithsonian Libraries · Abeilles solitaires",
       "url": "https://www.si.edu/object/siris_sil_1169474"
     },
     {
-      "label": "Penn State: beekeeping biology and management",
+      "label": "Penn State · Biologie et apiculture",
       "url": "https://extension.psu.edu/beekeeping-honey-bees"
     },
     {
-      "label": "Queen development",
+      "label": "Penn State · Développement de la reine",
       "url": "https://extension.psu.edu/an-introduction-to-queen-honey-bee-development"
     },
     {
-      "label": "Honeybee genetics basics",
+      "label": "Penn State · Génétique de l’abeille",
       "url": "https://extension.psu.edu/honey-bee-genetics-basics"
     },
     {
-      "label": "Penn State: colony life cycle",
+      "label": "Penn State · Cycle de vie de la colonie",
       "url": "https://extension.psu.edu/honey-bee-management-throughout-the-seasons"
     },
     {
-      "label": "Penn State: queen cells and swarming",
+      "label": "Penn State · Cellules royales et essaimage",
       "url": "https://extension.psu.edu/beekeeping-cell-builder-basics"
     },
     {
-      "label": "Smithsonian: the waggle dance",
+      "label": "Smithsonian · Danse frétillante",
       "url": "https://www.si.edu/object/whats-waggle-dance-and-why-do-honey-bees-do-it:yt_LU_KD1enR3Q"
     },
     {
-      "label": "Social learning of the waggle dance",
+      "label": "PubMed · Apprentissage social de la danse",
       "url": "https://pubmed.ncbi.nlm.nih.gov/36893231/"
     },
     {
-      "label": "Stop signals and collective decisions",
+      "label": "PubMed · Signaux d’arrêt et décisions collectives",
       "url": "https://pubmed.ncbi.nlm.nih.gov/22157081/"
     },
     {
-      "label": "USDA: honey chemistry",
+      "label": "USDA · Chimie du miel",
       "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=126568"
     },
     {
-      "label": "USDA: anatomy and biology of the honeybee",
+      "label": "USDA · Anatomie de l’abeille domestique",
       "url": "https://www.ars.usda.gov/ARSUserFiles/20220500/atlasofthehoneybee.pdf"
     },
     {
-      "label": "Imperfect comb and architectural ability",
+      "label": "PubMed · Construction des rayons irréguliers",
       "url": "https://pubmed.ncbi.nlm.nih.gov/34312229/"
     },
     {
-      "label": "Colony thermal homeostasis",
+      "label": "PubMed Central · Régulation thermique de la colonie",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8079341/"
     },
     {
-      "label": "USDA: insects and pollinators",
+      "label": "USDA · Insectes et pollinisateurs",
       "url": "https://www.nrcs.usda.gov/conservation-basics/animals/insects-pollinators"
     },
     {
-      "label": "Varroa feeding research",
+      "label": "USDA · Alimentation du varroa",
       "url": "https://www.ars.usda.gov/ARSUserFiles/333/Bauchan/Varroa%20destructor%20PNAS%20%20Ramsey%202019.pdf"
     },
     {
-      "label": "USDA: interacting stressors",
+      "label": "USDA · Interaction des facteurs de stress",
       "url": "https://www.ars.usda.gov/news-events/news/research-news/2023/varroa-mites-and-deformed-wing-virus-make-honeybees-more-susceptible-to-insecticides/"
     },
     {
-      "label": "USDA: pollinators and climate change",
+      "label": "USDA · Pollinisateurs et changement climatique",
       "url": "https://www.climatehubs.usda.gov/hubs/northwest/topic/northwest-pollinators-and-climate-change"
     },
     {
-      "label": "USDA: pollinator research",
+      "label": "USDA · Recherche sur les pollinisateurs",
       "url": "https://aglab.ars.usda.gov/fuel-your-curiosity/insects/buzz-about-bees"
     },
     {
-      "label": "Recognition of familiar places",
+      "label": "PubMed · Reconnaissance des lieux familiers",
       "url": "https://pubmed.ncbi.nlm.nih.gov/15660249/"
     },
     {
-      "label": "Research on brood and hygienic behavior",
+      "label": "PubMed · Couvain et comportement hygiénique",
       "url": "https://pubmed.ncbi.nlm.nih.gov/30212863/"
     },
     {
-      "label": "Acquisition of the honeybee gut microbiota",
+      "label": "PubMed · Microbiote intestinal des abeilles",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25239900/"
     },
     {
-      "label": "Whole-colony tracking",
+      "label": "PubMed · Suivi de toute la colonie",
       "url": "https://pubmed.ncbi.nlm.nih.gov/33741938/"
     }
   ],
