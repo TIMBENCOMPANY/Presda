@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-02",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/sasanian-empire-persia-before-islam.jpg",
     "alt": "رسم بالذكاء الاصطناعي لملك فارسي متخيل في مشهد يجمع فترات فنية قديمة مختلفة",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تسجل النقوش والنقود الألقاب والصيغ الدينية وصور الشرعية المتغيرة. تظهر الدراهم الفضية غالبا ملكا متوجا ومذبح نار، وتوثق الأختام أشخاصا ووظائف خارج البلاط أيضا. تساعد هذه الشواهد على اختبار الروايات المتأخرة. ومشهد الصيد الملكي خطاب سياسي لا توثيق حرفي لكل رحلة صيد. [المصدر · www.iranicaonline.org (3)](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [المصدر · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf)"
+      "text": "تسجل النقوش والنقود الألقاب والصيغ الدينية وصور الشرعية المتغيرة. تظهر الدراهم الفضية غالبا ملكا متوجا ومذبح نار، وتوثق الأختام أشخاصا ووظائف خارج البلاط أيضا. تساعد هذه الشواهد على اختبار الروايات المتأخرة. ومشهد الصيد الملكي خطاب سياسي لا توثيق حرفي لكل رحلة صيد. [المصدر · www.iranicaonline.org (3)](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [The Met · فهرس الأختام الساسانية](https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf)"
     },
     {
       "type": "heading",
@@ -123,7 +123,7 @@
     },
     {
       "type": "paragraph",
-      "text": "بقيت قصور ومدن مخططة ونقوش صخرية في فارس، منها مواقع مرتبطة بأردشير وشابور. جمعت العمارة التقاليد الإيرانية وتكييف عناصر من الثقافات المجاورة. ويشتهر إيوان المدائن بقبوه الآجري الضخم، لكن تأريخ المباني القديمة ونسبتها قد يكونان أقل يقينا من الوصف الشائع. [متحف المتروبوليتان للفنون - الإمبراطورية الساسانية من 224 إلى 651](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/1568/)"
+      "text": "بقيت قصور ومدن مخططة ونقوش صخرية في فارس، منها مواقع مرتبطة بأردشير وشابور. جمعت العمارة التقاليد الإيرانية وتكييف عناصر من الثقافات المجاورة. ويشتهر إيوان المدائن بقبوه الآجري الضخم، لكن تأريخ المباني القديمة ونسبتها قد يكونان أقل يقينا من الوصف الشائع. [متحف المتروبوليتان للفنون - الإمبراطورية الساسانية من 224 إلى 651](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [UNESCO · المشهد الأثري الساساني في منطقة فارس](https://whc.unesco.org/en/list/1568/)"
     },
     {
       "type": "paragraph",
@@ -168,7 +168,7 @@
       "url": "https://www.iranicaonline.org/articles/arab-ii/"
     },
     {
-      "label": "المصدر · whc.unesco.org",
+      "label": "UNESCO · المشهد الأثري الساساني في منطقة فارس",
       "url": "https://whc.unesco.org/en/list/1568/"
     },
     {
@@ -176,7 +176,7 @@
       "url": "https://www.iranicaonline.org/articles/christianity-i/"
     },
     {
-      "label": "المصدر · resources.metmuseum.org",
+      "label": "The Met · فهرس الأختام الساسانية",
       "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf"
     }
   ],

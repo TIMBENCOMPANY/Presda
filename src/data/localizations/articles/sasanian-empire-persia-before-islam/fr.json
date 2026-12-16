@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-02",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/sasanian-empire-persia-before-islam.jpg",
     "alt": "Illustration par IA d’un roi perse imaginé dans un décor mêlant plusieurs périodes antiques",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Inscriptions et monnaies conservent titres, formules religieuses et représentations de la légitimité. Les drachmes montrent souvent un souverain couronné et un autel du feu ; les sceaux documentent aussi des personnes et des fonctions hors de la cour. Ces objets permettent de confronter les récits tardifs. Une chasse royale reste une image politique, pas le compte rendu de chaque chasse. [Source · www.iranicaonline.org (3)](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [Source · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf)"
+      "text": "Inscriptions et monnaies conservent titres, formules religieuses et représentations de la légitimité. Les drachmes montrent souvent un souverain couronné et un autel du feu ; les sceaux documentent aussi des personnes et des fonctions hors de la cour. Ces objets permettent de confronter les récits tardifs. Une chasse royale reste une image politique, pas le compte rendu de chaque chasse. [Source · www.iranicaonline.org (3)](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [The Met · Catalogue des sceaux sassanides](https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf)"
     },
     {
       "type": "heading",
@@ -123,7 +123,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Palais, villes planifiées et reliefs subsistent dans le Fars, notamment sur des sites liés à Ardachir et Shapur. L’architecture associe traditions iraniennes et emprunts adaptés aux cultures voisines. La voûte monumentale de Ctésiphon reste célèbre, mais la datation et l’attribution des bâtiments anciens peuvent être moins certaines que ne le laissent croire les descriptions populaires. [Metropolitan Museum of Art - Empire sassanide de 224 à 651](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Source · whc.unesco.org](https://whc.unesco.org/en/list/1568/)"
+      "text": "Palais, villes planifiées et reliefs subsistent dans le Fars, notamment sur des sites liés à Ardachir et Shapur. L’architecture associe traditions iraniennes et emprunts adaptés aux cultures voisines. La voûte monumentale de Ctésiphon reste célèbre, mais la datation et l’attribution des bâtiments anciens peuvent être moins certaines que ne le laissent croire les descriptions populaires. [Metropolitan Museum of Art - Empire sassanide de 224 à 651](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [UNESCO · Paysage archéologique sassanide de la région du Fars](https://whc.unesco.org/en/list/1568/)"
     },
     {
       "type": "paragraph",
@@ -168,7 +168,7 @@
       "url": "https://www.iranicaonline.org/articles/arab-ii/"
     },
     {
-      "label": "Source · whc.unesco.org",
+      "label": "UNESCO · Paysage archéologique sassanide de la région du Fars",
       "url": "https://whc.unesco.org/en/list/1568/"
     },
     {
@@ -176,7 +176,7 @@
       "url": "https://www.iranicaonline.org/articles/christianity-i/"
     },
     {
-      "label": "Source · resources.metmuseum.org",
+      "label": "The Met · Catalogue des sceaux sassanides",
       "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf"
     }
   ],

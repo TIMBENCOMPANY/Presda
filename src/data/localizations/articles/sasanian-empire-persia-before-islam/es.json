@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-02",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/sasanian-empire-persia-before-islam.jpg",
     "alt": "Ilustración con IA de un rey persa imaginado en una escena que combina varias épocas antiguas",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Inscripciones y monedas registran títulos, fórmulas religiosas e imágenes de legitimidad. Las dracmas suelen mostrar un rey coronado y un altar del fuego; los sellos documentan personas y cargos fuera de la corte. Permiten contrastar narraciones posteriores. Una escena de caza real es una imagen política, no el registro literal de cada cacería. [Fuente · www.iranicaonline.org (3)](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [Fuente · resources.metmuseum.org](https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf)"
+      "text": "Inscripciones y monedas registran títulos, fórmulas religiosas e imágenes de legitimidad. Las dracmas suelen mostrar un rey coronado y un altar del fuego; los sellos documentan personas y cargos fuera de la corte. Permiten contrastar narraciones posteriores. Una escena de caza real es una imagen política, no el registro literal de cada cacería. [Fuente · www.iranicaonline.org (3)](https://www.iranicaonline.org/articles/kingship/kingship-iv-in-sasanian-iran/) [The Met · Catálogo de sellos sasánidas](https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf)"
     },
     {
       "type": "heading",
@@ -123,7 +123,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En Fars sobreviven palacios, ciudades planificadas y relieves, incluidos lugares vinculados a Ardashir y Sapor. La arquitectura combinó tradiciones iranias con adaptaciones vecinas. La bóveda monumental de ladrillo de Ctesifonte es otro vestigio célebre, aunque la datación y atribución de los edificios pueden ser menos seguras de lo que sugieren las descripciones populares. [Museo Metropolitano de Arte - Imperio sasánida de 224 a 651](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/1568/)"
+      "text": "En Fars sobreviven palacios, ciudades planificadas y relieves, incluidos lugares vinculados a Ardashir y Sapor. La arquitectura combinó tradiciones iranias con adaptaciones vecinas. La bóveda monumental de ladrillo de Ctesifonte es otro vestigio célebre, aunque la datación y atribución de los edificios pueden ser menos seguras de lo que sugieren las descripciones populares. [Museo Metropolitano de Arte - Imperio sasánida de 224 a 651](https://www.metmuseum.org/essays/the-sasanian-empire-224-651-a-d) [UNESCO · Paisaje arqueológico sasánida de la región de Fars](https://whc.unesco.org/en/list/1568/)"
     },
     {
       "type": "paragraph",
@@ -168,7 +168,7 @@
       "url": "https://www.iranicaonline.org/articles/arab-ii/"
     },
     {
-      "label": "Fuente · whc.unesco.org",
+      "label": "UNESCO · Paisaje arqueológico sasánida de la región de Fars",
       "url": "https://whc.unesco.org/en/list/1568/"
     },
     {
@@ -176,7 +176,7 @@
       "url": "https://www.iranicaonline.org/articles/christianity-i/"
     },
     {
-      "label": "Fuente · resources.metmuseum.org",
+      "label": "The Met · Catálogo de sellos sasánidas",
       "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Sasanian_Stamp_Seals_in_The_Metropolitan_Museum_of_Art.pdf"
     }
   ],

@@ -26,7 +26,7 @@
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-27",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/selena-gomez-francia-raisa-kidney-donation-2017.jpg",
     "alt": "Ilustración editorial generada con IA que imagina a Selena Gomez y Francia Raisa juntas",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Gomez recibió uno de los riñones de Raisa después de que una enfermedad renal asociada al lupus hiciera necesario el trasplante. El registro público sitúa la intervención en el verano de 2017 y la revelación en septiembre. No permite inventar un día exacto ni reconstruir expedientes clínicos privados. Las dos mujeres hablaron después de su experiencia en una entrevista conjunta con TODAY. [Fundación Nacional del Riñón - anuncio del trasplante de Selena Gomez en septiembre de 2017](https://www.kidney.org/news-stories/selena-gomez-reveals-she-had-kidney-transplant) [Fuente · www.youtube.com](https://www.youtube.com/watch?v=3HaqZjj0qvY)"
+      "text": "Gomez recibió uno de los riñones de Raisa después de que una enfermedad renal asociada al lupus hiciera necesario el trasplante. El registro público sitúa la intervención en el verano de 2017 y la revelación en septiembre. No permite inventar un día exacto ni reconstruir expedientes clínicos privados. Las dos mujeres hablaron después de su experiencia en una entrevista conjunta con TODAY. [Fundación Nacional del Riñón - anuncio del trasplante de Selena Gomez en septiembre de 2017](https://www.kidney.org/news-stories/selena-gomez-reveals-she-had-kidney-transplant) [TODAY · Entrevista conjunta a Gomez y Raisa sobre el trasplante](https://www.youtube.com/watch?v=3HaqZjj0qvY)"
     },
     {
       "type": "table",
@@ -115,11 +115,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Raisa es una actriz con una trayectoria que no se limita a la donación. Los materiales oficiales de grown-ish y How I Met Your Father la incluyen entre sus intérpretes. Recordar su trabajo evita que la expresión «la amiga que donó un riñón» sustituya toda su identidad. Un acto extraordinario no agota la vida de una persona. [Fuente · press.hulu.com](https://press.hulu.com/shows/how-i-met-your-father/) [Fuente · abc.com](https://abc.com/news/05b3b602-8377-4688-8564-4b5538321793/category/1138628)"
+      "text": "Raisa es una actriz con una trayectoria que no se limita a la donación. Los materiales oficiales de grown-ish y How I Met Your Father la incluyen entre sus intérpretes. Recordar su trabajo evita que la expresión «la amiga que donó un riñón» sustituya toda su identidad. Un acto extraordinario no agota la vida de una persona. [Hulu · Reparto de la serie Cómo conocí a tu padre](https://press.hulu.com/shows/how-i-met-your-father/) [ABC · Reparto de la serie grown-ish](https://abc.com/news/05b3b602-8377-4688-8564-4b5538321793/category/1138628)"
     },
     {
       "type": "paragraph",
-      "text": "En la entrevista conjunta, ambas describieron la operación y la recuperación desde perspectivas diferentes. Una afrontaba el fallo de un órgano esencial. La otra aceptaba una cirugía sin beneficio terapéutico personal. Son experiencias conectadas, pero la convalecencia de la donante no debería desaparecer cuando la mejoría de la receptora ocupa los titulares. [Fuente · www.youtube.com](https://www.youtube.com/watch?v=3HaqZjj0qvY)"
+      "text": "En la entrevista conjunta, ambas describieron la operación y la recuperación desde perspectivas diferentes. Una afrontaba el fallo de un órgano esencial. La otra aceptaba una cirugía sin beneficio terapéutico personal. Son experiencias conectadas, pero la convalecencia de la donante no debería desaparecer cuando la mejoría de la receptora ocupa los titulares. [TODAY · Entrevista conjunta a Gomez y Raisa sobre el trasplante](https://www.youtube.com/watch?v=3HaqZjj0qvY)"
     },
     {
       "type": "subheading",
@@ -127,7 +127,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Donar en vida no es una prueba de lealtad. Las orientaciones estadounidenses de HRSA y OPTN exigen consentimiento informado, evaluación de los riesgos médicos y psicosociales y protección de la autonomía. También describen la función de un defensor independiente de la persona donante y la posibilidad de rechazar o abandonar el proceso. [Fuente · www.hrsa.gov](https://www.hrsa.gov/optn/professionals/resources/guidance-for-the-informed-consent-of-living-donors)"
+      "text": "Donar en vida no es una prueba de lealtad. Las orientaciones estadounidenses de HRSA y OPTN exigen consentimiento informado, evaluación de los riesgos médicos y psicosociales y protección de la autonomía. También describen la función de un defensor independiente de la persona donante y la posibilidad de rechazar o abandonar el proceso. [HRSA / OPTN · Consentimiento informado de donantes vivos](https://www.hrsa.gov/optn/professionals/resources/guidance-for-the-informed-consent-of-living-donors)"
     },
     {
       "type": "paragraph",
@@ -176,7 +176,7 @@
       "url": "https://www.kidney.org/news-stories/selena-gomez-reveals-she-had-kidney-transplant"
     },
     {
-      "label": "Fuente · www.youtube.com",
+      "label": "TODAY · Entrevista conjunta a Gomez y Raisa sobre el trasplante",
       "url": "https://www.youtube.com/watch?v=3HaqZjj0qvY"
     },
     {
@@ -188,15 +188,15 @@
       "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/kidney-transplant/"
     },
     {
-      "label": "Fuente · www.hrsa.gov",
+      "label": "HRSA / OPTN · Consentimiento informado de donantes vivos",
       "url": "https://www.hrsa.gov/optn/professionals/resources/guidance-for-the-informed-consent-of-living-donors"
     },
     {
-      "label": "Fuente · press.hulu.com",
+      "label": "Hulu · Reparto de la serie Cómo conocí a tu padre",
       "url": "https://press.hulu.com/shows/how-i-met-your-father/"
     },
     {
-      "label": "Fuente · abc.com",
+      "label": "ABC · Reparto de la serie grown-ish",
       "url": "https://abc.com/news/05b3b602-8377-4688-8564-4b5538321793/category/1138628"
     }
   ],
