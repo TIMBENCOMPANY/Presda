@@ -21635,37 +21635,37 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "576",
     "slug": "zlatan-ibrahimovic-mobland-season-three-casting-report",
-    "title": "ZLATAN IBRAHIMOVIĆ REPORTEDLY JOINS MOBLAND SEASON THREE AS A VILLAIN",
-    "seoTitle": "Zlatan Ibrahimović linked to MobLand season three villain role",
+    "title": "Why reports linked Zlatan Ibrahimović to MobLand season three",
+    "seoTitle": "Why reports linked Zlatan Ibrahimović to MobLand season three",
     "metaDescription": "The Sun reports a MobLand role for Zlatan Ibrahimović. What is reported, what Paramount confirms about season three, and why his casting remains unconfirmed.",
     "excerpt": "The Sun reports a MobLand role for Zlatan Ibrahimović. What is reported, what Paramount confirms about season three, and why his casting remains unconfirmed.",
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-23",
-    "lastUpdated": "2026-11-23",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/zlatan-ibrahimovic-mobland-season-three-casting-report.jpg",
     "coverAlt": "Supplied editorial composite of Zlatan Ibrahimović with Tom Hardy, Helen Mirren and Pierce Brosnan against a London backdrop",
     "headlineHighlights": {
-      "red": "ZLATAN IBRAHIMOVIĆ",
-      "gold": "MOBLAND SEASON THREE"
+      "red": "Zlatan Ibrahimović",
+      "gold": "MobLand"
     },
     "tags": [
       "ZLATAN IBRAHIMOVIĆ",
       "Paparazzi"
     ],
     "content": [
-      "Zlatan Ibrahimović has been linked to a villain role in the third season of MobLand, but his casting is not officially confirmed in the production material reviewed for this article. The report originated with The Sun on November 22, 2026, citing an unnamed source. Aftonbladet’s follow-up explicitly noted the absence of confirmation from the production. The appropriate headline is therefore that Ibrahimović reportedly joins the series, rather than that Paramount has announced his role. [The Sun: original casting report, November 22, 2026](https://www.thesun.co.uk/sport/41109619/zlatan-ibrahimovic-joins-gangster-drama-mobland-as-villain/)[Aftonbladet: report attribution and absence of production confirmation](https://www.aftonbladet.se/sportbladet/fotboll/a/KL3AB7/uppgifter-zlatan-ibrahimovic-klar-for-mobland)",
+      "On November 22, 2026, The Sun cited an unnamed source who said Zlatan Ibrahimović would play a villain in MobLand. Aftonbladet attributed the report to the British paper. Neither account provided a casting statement from Paramount. [The Sun: original casting report, November 22, 2026](https://www.thesun.co.uk/sport/41109619/zlatan-ibrahimovic-joins-gangster-drama-mobland-as-villain/) [Aftonbladet: report attribution and absence of production confirmation](https://www.aftonbladet.se/sportbladet/fotboll/a/KL3AB7/uppgifter-zlatan-ibrahimovic-klar-for-mobland)",
       "There is a separate, confirmed development: Paramount announced on November 20 that production on season three had begun that week. Tom Hardy, Pierce Brosnan and Helen Mirren are returning. Those facts establish that another season is being made; they do not, on their own, establish that every performer named in subsequent reports has joined its cast. [Paramount: official season-three production announcement](https://www.paramountpressexpress.com/paramount-plus/shows/mobland/releases/?view=113634-production-begins-on-season-three-of-the-hit-paramount-original-series-mobland)",
       "[[QUAD24_576]]",
       "## Where the casting report comes from",
       "The Sun’s article, published on November 22 and attributed to journalist Hannah Hope, says the former footballer has secured a villain role. Its account relies on an unnamed source describing enthusiasm about his involvement and his suitability for an imposing screen presence. The article does not provide an official character announcement or a named production representative confirming the casting. [The Sun: original casting report, November 22, 2026](https://www.thesun.co.uk/sport/41109619/zlatan-ibrahimovic-joins-gangster-drama-mobland-as-villain/)",
       "The report was subsequently carried by other outlets, including Aftonbladet. That spread explains why the claim has attracted attention, but repetition is not the same as several independent confirmations. When articles trace their information back to the same original source, the underlying evidence remains a report from that source, however widely it circulates. [Aftonbladet: report attribution and absence of production confirmation](https://www.aftonbladet.se/sportbladet/fotboll/a/KL3AB7/uppgifter-zlatan-ibrahimovic-klar-for-mobland)",
       "### What can and cannot be stated now",
-      "The confirmed proposition is that a reputable newspaper has published the casting report. The unconfirmed proposition is the casting itself. The materials reviewed do not establish an official character name, episode count, contractual details or the precise importance of a possible role. Describing Ibrahimović as the season’s principal antagonist would add a detail that the available evidence does not support.",
-      "The lack of an official confirmation is not a denial. Casting announcements may appear at different points during production, and a report may later prove accurate. Until that happens, the useful editorial distinction is between a plausible, attributable report and an established production credit. That distinction applies to the headline, the article and its translated editions alike.",
+      "The report gives no character name or episode count. Calling Ibrahimović the season’s main antagonist would go beyond the information available.",
+      "The sequence matters here. Paramount issued its production notice two days before the casting story appeared, so that notice cannot be a response to the report.",
       "## What Paramount confirms about season three",
       "Paramount’s November 20 release says the new season is produced in association with Paramount Television Studios and 101 Studios. It confirms Hardy’s return as Harry da Souza, the fixer at the center of the story, alongside Brosnan and Mirren as Conrad and Maeve Harrigan, the crime family’s patriarch and matriarch. Ibrahimović is not named in that release. [Paramount: official season-three production announcement](https://www.paramountpressexpress.com/paramount-plus/shows/mobland/releases/?view=113634-production-begins-on-season-three-of-the-hit-paramount-original-series-mobland)",
       "The announcement also states that the second-season finale is streaming on Paramount+. Its list of season-two performers should not be mistaken for a complete new season-three cast announcement. Publicity material can describe the program’s existing ensemble and its returning leads without disclosing every performer who may appear in later episodes. [Paramount: official season-three production announcement](https://www.paramountpressexpress.com/paramount-plus/shows/mobland/releases/?view=113634-production-begins-on-season-three-of-the-hit-paramount-original-series-mobland)",
@@ -29203,7 +29203,7 @@ export const newsNov15Articles: Article[] = [
       },
       {
         "question": "Did slavery end in Zanzibar in 1873?",
-        "answer": "The market closed and maritime transport was prohibited in 1873. Slavery’s legal status was abolished in 1897."
+        "answer": "The market closed in 1873. The decree abolishing the legal status of slavery followed in 1897."
       },
       {
         "question": "Were all enslaved people transported onward?",

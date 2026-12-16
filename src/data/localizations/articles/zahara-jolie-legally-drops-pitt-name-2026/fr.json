@@ -9,9 +9,9 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "Zahara, la fille de Brad Pitt, abandonne légalement le nom de famille de son père",
+  "title": "Le tribunal approuve le changement de nom de Zahara Marley Jolie",
   "excerpt": "Un juge de Los Angeles a autorisé Zahara à porter légalement le nom de Zahara Marley Jolie. Voici ce qu'établissent les articles fondés sur les dossiers judiciaires et en quoi les situations de ses frères et sœurs diffèrent.",
-  "seoTitle": "Zahara abandonne légalement Pitt : le tribunal approuve le nom Jolie",
+  "seoTitle": "Le tribunal approuve le changement de nom de Zahara Marley Jolie",
   "description": "Le changement de nom de Zahara en Zahara Marley Jolie, approuvé le 28 septembre 2026 : sources judiciaires, usage public antérieur et situations distinctes de ses frères et sœurs.",
   "keywords": [
     "Zahara Jolie",
@@ -25,7 +25,7 @@
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-01",
-  "updatedAt": "2026-10-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/zahara-marley-jolie-name-change-2026.png",
     "alt": "Illustration éditoriale d'Angelina Jolie, de Zahara plus jeune et de Brad Pitt marchant ensemble"
@@ -89,7 +89,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Vivienne : usage public et requête en attente. PEOPLE a rapporté qu'elle avait demandé à porter le nom de Vivienne Marcheline Jolie et publié l'avis légal requis. Selon cet article, son audience était fixée au 2 novembre 2026. L'article de USA TODAY du 29 septembre décrivait toujours l'affaire comme étant en cours. Elle figurait déjà sous le nom de Vivienne Jolie dans le programme de The Outsiders à Broadway. [PEOPLE : requête de Vivienne et audience prévue, 21 août 2026](https://people.com/brad-pitt-angelina-jolie-daughter-vivienne-takes-next-legal-step-to-change-name-12065415) [USA TODAY : reportage judiciaire, 29 septembre 2026, via AOL](https://www.aol.com/articles/angelina-jolie-brad-pitts-daughter-134324000.html)"
+      "text": "En septembre, la demande de Vivienne était encore en cours selon la presse. [PEOPLE : requête de Vivienne et audience prévue, 21 août 2026](https://people.com/brad-pitt-angelina-jolie-daughter-vivienne-takes-next-legal-step-to-change-name-12065415) [USA TODAY : reportage judiciaire, 29 septembre 2026, via AOL](https://www.aol.com/articles/angelina-jolie-brad-pitts-daughter-134324000.html) Le 2 novembre 2026, USA TODAY a indiqué que le tribunal de Los Angeles avait accepté sa demande de porter légalement le nom de Vivienne Marcheline Jolie. [USA TODAY via AOL, 2 novembre](https://www.aol.com/articles/angelina-jolie-brad-pitts-youngest-235559000.html)"
     },
     {
       "type": "paragraph",
@@ -121,10 +121,14 @@
     },
     {
       "type": "paragraph",
-      "text": "Informations vérifiées au 1er octobre 2026. L'image principale fournie est une illustration éditoriale représentant la famille à une époque antérieure, et non une photographie de la procédure judiciaire de septembre 2026."
+      "text": "L’illustration de couverture représente la famille plusieurs années auparavant. Elle ne montre pas la procédure judiciaire de septembre 2026."
     }
   ],
   "sources": [
+    {
+      "label": "USA TODAY via AOL, 2 novembre",
+      "url": "https://www.aol.com/articles/angelina-jolie-brad-pitts-youngest-235559000.html"
+    },
     {
       "label": "PEOPLE : Changement de nom de Zahara approuvé par le tribunal, 28 septembre 2026",
       "url": "https://people.com/angelina-jolie-brad-pitt-daughter-zahara-drops-pitt-from-last-name-12145815"
@@ -177,12 +181,12 @@
     },
     {
       "question": "Le changement de nom légal de Vivienne a-t-il été approuvé ?",
-      "answer": "Le dernier rapport judiciaire examiné décrivait toujours sa requête comme étant en attente, avec une audience prévue le 2 novembre 2026. Son utilisation publique antérieure de Vivienne Jolie est distincte de l'approbation légale."
+      "answer": "Oui. USA TODAY a annoncé cette décision le 2 novembre 2026 en citant un document judiciaire."
     }
   ],
   "headlineHighlights": {
-    "red": "Zahara",
-    "gold": "nom de famille"
+    "red": "tribunal",
+    "gold": "Zahara Marley Jolie"
   },
   "readingTimeMinutes": 6
 }

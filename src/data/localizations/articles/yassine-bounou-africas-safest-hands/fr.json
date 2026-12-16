@@ -27,7 +27,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-06-24",
-  "updatedAt": "2026-09-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/editorial/yassine-bounou.jpg",
     "alt": "Illustration vectorielle originale de PRESDA : un ballon et un but évoquent le rôle de gardien, sans représenter un joueur ou un match."
@@ -35,11 +35,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La carrière de Yassine Bounou s'est construite sur une autorité sereine. Alors que le football moderne célèbre souvent la vitesse, le bruit et la réaction instantanée, le gardien de but marocain a gagné le respect du monde entier grâce à son timing, sa maîtrise de la surface de réparation et sa capacité à garder son calme lorsque l’émotion gagne le match."
+      "text": "En finale de la Ligue Europa 2023, Séville et la Roma étaient à égalité après prolongation (1–1). Yassine Bounou, surnommé Bono, a aidé Séville à s’imposer 4–1 aux tirs au but."
     },
     {
       "type": "paragraph",
-      "text": "Pour beaucoup de supporters qui cherchent à connaître le parcours et le palmarès de Yassine Bounou, le gardien marocain surnommé Bono, l’histoire commence au Qatar en 2022. Pourtant, son ascension dépasse largement ce tournoi. Elle comprend des années en Espagne, des performances déterminantes en Ligue Europa avec Séville, un transfert à Al Hilal et une reconnaissance répétée de la CAF parmi les meilleurs gardiens africains."
+      "text": "Avec le Maroc, il a fêté sa [100e sélection](/articles/yassine-bounou-niger-penalty-morocco-caps/) à Casablanca face au Niger. Ce cap concerne uniquement les rencontres en équipe nationale."
     },
     {
       "type": "heading",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La reconnaissance de la CAF a placé ces performances en club dans un contexte africain plus large. La CAF a nommé Bounou meilleur gardien africain en 2023, et a ensuite annoncé qu'il était à nouveau gardien de but masculin de l'année lors des CAF Awards 2025. La CAF l'a également nommé gardien de but du tournoi de la CAN 2025 après la campagne du Maroc."
+      "text": "La CAF a élu Bounou meilleur gardien africain en 2023, 2025 et 2026. À Lagos en 2026, il est devenu le premier triple lauréat. Le prix du meilleur gardien de la CAN 2025 récompensait séparément ses prestations dans cette compétition. [CAF, troisième titre en 2026](https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/)"
     },
     {
       "type": "heading",
@@ -140,6 +140,10 @@
   ],
   "sources": [
     {
+      "label": "CAF, troisième titre en 2026",
+      "url": "https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/"
+    },
+    {
       "label": "FIFA : Bounou et le Maroc envisagent de nouveaux succès",
       "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/yassine-bounou-morocco-interview"
     },
@@ -183,7 +187,7 @@
     },
     {
       "question": "Quelles récompenses individuelles Yassine Bounou a-t-il remportées ?",
-      "answer": "Bounou a remporté le Trophée LaLiga Zamora, le Joueur du match de la finale de l'UEFA Europa League en 2023, le Gardien de but masculin de l'année de la CAF en 2023 et 2025 et le Gardien du tournoi de la CAN 2025."
+      "answer": "Il a notamment été élu gardien de l’année par la CAF en 2023, 2025 et 2026, meilleur gardien de la CAN 2025 et homme du match de la finale de Ligue Europa 2023."
     },
     {
       "question": "Pourquoi Yassine Bounou s'appelle Bono ?",

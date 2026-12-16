@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-04",
     "terminologyChecked": true
   },
-  "title": "ZHENG HE: EL ALMIRANTE CHINO QUE CONQUISTÓ LOS MARES",
-  "seoTitle": "Zheng He: siete viajes que proyectaron el poder Ming",
+  "title": "Zheng He y los siete viajes de la flota Ming",
+  "seoTitle": "Zheng He y los siete viajes de la flota Ming",
   "description": "Explora los siete viajes de Zheng He entre 1405 y 1433, las redes del Índico y la combinación de diplomacia, comercio y fuerza de las flotas Ming.",
   "excerpt": "Explora los siete viajes de Zheng He entre 1405 y 1433, las redes del Índico y la combinación de diplomacia, comercio y fuerza de las flotas Ming.",
   "headlineHighlights": {
-    "red": "ZHENG HE",
-    "gold": "CONQUISTÓ LOS MARES"
+    "red": "Zheng He",
+    "gold": "siete viajes"
   },
   "keywords": [
     "ZHENG HE",
@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-04",
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/zheng-he-ming-fleet-historical-reconstruction.jpg",
     "alt": "Reconstrucción histórica imaginada de Zheng He junto a una flota de inspiración Ming con velas rojas.",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La llegada de una gran flota era un acontecimiento político antes que una escena pintoresca. Los barcos transportaban personas, bienes y mensajes sobre el soberano que los enviaba. Los viajes de Zheng He hicieron visible ese poder por el Índico. Decir que conquistó los mares es una metáfora de alcance y organización, no que conquistara cada costa, circunnavegara el planeta o entrara en un océano sin historia."
+      "text": "Entre 1405 y 1433, Zheng He dirigió siete expediciones para la corte Ming. Sus flotas siguieron rutas conocidas por los comerciantes del océano Índico. ¿Qué cambiaba en los puertos cuando llegaban los enviados del emperador?"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El Museo de Historia de Hong Kong sitúa los siete viajes entre 1405 y 1433, de los reinados de Yongle a Xuande. Zheng He era un eunuco de la corte Ming que se convirtió en el comandante central asociado a las expediciones. Sus destinos abarcaron el sudeste asiático y el mundo del Índico. Fue un programa imperial sostenido con rutas cambiantes, no un único viaje ininterrumpido. [Fuente: hk.history.museum](https://hk.history.museum/en/web/mh/exhibition/2006_past_07.html)"
+      "text": "El Museo de Historia de Hong Kong sitúa los siete viajes entre 1405 y 1433, de los reinados de Yongle a Xuande. Zheng He era un eunuco de la corte Ming que se convirtió en el comandante central asociado a las expediciones. Sus destinos abarcaron el sudeste asiático y el mundo del Índico. Fue un programa imperial sostenido con rutas cambiantes, no un único viaje ininterrumpido. [Museo de Historia de Hong Kong, Zheng He](https://hk.history.museum/en/web/mh/exhibition/2006_past_07.html)"
     },
     {
       "type": "heading",
@@ -80,7 +80,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: hk.history.museum",
+      "label": "Museo de Historia de Hong Kong, Zheng He",
       "url": "https://hk.history.museum/en/web/mh/exhibition/2006_past_07.html"
     },
     {

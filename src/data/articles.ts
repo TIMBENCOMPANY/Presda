@@ -32620,14 +32620,14 @@ export const articles: Article[] = [
       "Yassine Bounou, known globally as Bono, has become Morocco's defining modern goalkeeper through Sevilla's European nights, Al Hilal trophies and landmark moments with the Atlas Lions.",
     category: "Sport",
     date: "2026-06-24",
-    lastUpdated: "2026-09-02",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/editorial/yassine-bounou.jpg",
     coverAlt: "Original PRESDA vector illustration of a football and goal, representing goalkeeping without depicting a player or match.",
     homepageImagePosition: "50% 22%",
     content: [
-      "Yassine Bounou's career has been built on calm authority. While modern football often celebrates speed, noise and instant reaction, Morocco's goalkeeper has earned global respect through timing, penalty-box control and a habit of staying clear when the match becomes emotional.",
-      "For many supporters searching for Yassine Bounou Morocco, Bono Morocco goalkeeper or Yassine Bounou achievements, the story starts with Qatar 2022. But Bounou's rise is deeper than one tournament. It includes years in Spain, defining UEFA Europa League performances with Sevilla, a move to Al Hilal, and repeated recognition from CAF as one of Africa's elite goalkeepers.",
+      "In the 2023 Europa League final, Sevilla and Roma remained level at 1–1 after extra time. Moroccan goalkeeper Yassine Bounou, also known as Bono, helped Sevilla win the shootout 4–1.",
+      "With Morocco, his [100th international appearance](/articles/yassine-bounou-niger-penalty-morocco-caps/) came against Niger in Casablanca. That milestone counts matches for his country alone, across several clubs and competitions.",
       "## Who Is Yassine Bounou?",
       "Yassine Bounou, widely known as Bono, is the Moroccan national-team goalkeeper and an Al Hilal player. Al Hilal's official profile lists him as a goalkeeper who joined the Saudi club in the 2023/24 season and made his debut on August 24, 2023, against Al-Raed.",
       "Bounou's public identity is strongly tied to Morocco. He has been one of the faces of the Atlas Lions' modern rise, from the 2022 FIFA World Cup run to later continental recognition. FIFA's 2026 profile of Morocco framed him as a central figure in a team still carrying confidence from Qatar.",
@@ -32638,7 +32638,7 @@ export const articles: Article[] = [
       "## Yassine Bounou Trophies And Major Achievements",
       "The safest way to understand Yassine Bounou trophies is to separate team trophies from individual awards. With Sevilla, the headline achievements are the UEFA Europa League titles in 2019/20 and 2022/23. UEFA's report from the 2023 final records Sevilla beating Roma on penalties, with Bounou saving twice in the shoot-out.",
       "His individual career also carries weight. Sevilla announced that Bounou won the 2021/22 Zamora Trophy, awarded to the goalkeeper with the best goals-conceded record in LaLiga. UEFA also named him Player of the Match in the 2023 Europa League final after his penalty saves helped Sevilla lift the trophy.",
-      "CAF recognition placed that club form inside a wider African context. CAF named Bounou Best African Goalkeeper in 2023, and later reported that he was Men's Goalkeeper of the Year again at the CAF Awards 2025. CAF also named him AFCON 2025 Goalkeeper of the Tournament after Morocco's campaign.",
+      "CAF named Bounou its men’s goalkeeper of the year in 2023, 2025 and 2026. The 2026 ceremony in Lagos made him the first three-time winner. His goalkeeper award at the 2025 Africa Cup of Nations was a separate honour for one tournament. [CAF, third award in 2026](https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/)",
       "## Bono And Morocco's World Cup Legacy",
       "For Morocco, Bounou's defining global stage remains the 2022 FIFA World Cup. He was central to the Atlas Lions' historic run to the semi-finals, a campaign that changed how Morocco, African football and Arab football were discussed around the world.",
       "His penalty-shootout performance against Spain became one of the tournament's most memorable goalkeeper moments. It was not only about the saves. It was about presence: the way Bounou made a high-pressure shootout feel controlled, almost quiet, while Morocco moved into a new level of football history.",
@@ -32657,6 +32657,7 @@ export const articles: Article[] = [
       name: "PRESDA Sport Coverage"
     },
     references: [
+      {"name":"CAF, third award in 2026","url":"https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/"},
       {
         name: "FIFA: Bounou and Morocco eye further success",
         url: "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/yassine-bounou-morocco-interview"
@@ -32716,7 +32717,7 @@ export const articles: Article[] = [
       {
         question: "What individual awards has Yassine Bounou won?",
         answer:
-          "Bounou has won the LaLiga Zamora Trophy, UEFA Europa League final Player of the Match in 2023, CAF Men's Goalkeeper of the Year in 2023 and 2025, and AFCON 2025 Goalkeeper of the Tournament."
+          "His honours include CAF’s annual goalkeeping award in 2023, 2025 and 2026, the 2025 Africa Cup of Nations goalkeeping award and the 2023 Europa League final Player of the Match award."
       },
       {
         question: "Why is Yassine Bounou called Bono?",

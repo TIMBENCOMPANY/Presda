@@ -9,9 +9,9 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "Zahara, hija de Brad Pitt, elimina legalmente el apellido Pitt",
+  "title": "Un tribunal aprueba el cambio de nombre de Zahara Marley Jolie",
   "excerpt": "Un juez de Los Ángeles aprobó Zahara Marley Jolie como su nombre legal. Esto es lo que establece el informe judicial y en qué se diferencian los casos de sus hermanos.",
-  "seoTitle": "Zahara elimina legalmente el apellido Pitt y adopta Jolie",
+  "seoTitle": "Un tribunal aprueba el cambio de nombre de Zahara Marley Jolie",
   "description": "El cambio de nombre de Zahara el 28 de septiembre de 2026 a Zahara Marley Jolie, el informe judicial, su uso público anterior y los estados legales separados de sus hermanos.",
   "keywords": [
     "Zahara Jolie",
@@ -25,7 +25,7 @@
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-01",
-  "updatedAt": "2026-10-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/zahara-marley-jolie-name-change-2026.png",
     "alt": "Ilustración editorial de Angelina Jolie, una Zahara más joven y Brad Pitt caminando juntos"
@@ -89,7 +89,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Vivienne: uso público y una petición pendiente. PEOPLE informó que solicitó adoptar el nombre Vivienne Marcheline Jolie y publicó el aviso legal requerido. Según el informe, su audiencia estaba prevista para el 2 de noviembre de 2026. El relato de USA TODAY del 29 de septiembre aún describía el caso como pendiente. Ya había aparecido como Vivienne Jolie en el programa de Broadway The Outsiders. [PEOPLE: Petición de Vivienne y audiencia programada, 21 de agosto de 2026](https://people.com/brad-pitt-angelina-jolie-daughter-vivienne-takes-next-legal-step-to-change-name-12065415) [USA TODAY: informe del expediente judicial, 29 de septiembre de 2026, vía AOL](https://www.aol.com/articles/angelina-jolie-brad-pitts-daughter-134324000.html)"
+      "text": "En septiembre, la prensa indicaba que la solicitud de Vivienne seguía pendiente. [PEOPLE: Petición de Vivienne y audiencia programada, 21 de agosto de 2026](https://people.com/brad-pitt-angelina-jolie-daughter-vivienne-takes-next-legal-step-to-change-name-12065415) [USA TODAY: informe del expediente judicial, 29 de septiembre de 2026, vía AOL](https://www.aol.com/articles/angelina-jolie-brad-pitts-daughter-134324000.html) El 2 de noviembre de 2026, USA TODAY informó de que un tribunal de Los Ángeles había aprobado su solicitud para usar legalmente el nombre de Vivienne Marcheline Jolie. [USA TODAY vía AOL, 2 de noviembre](https://www.aol.com/articles/angelina-jolie-brad-pitts-youngest-235559000.html)"
     },
     {
       "type": "paragraph",
@@ -121,10 +121,14 @@
     },
     {
       "type": "paragraph",
-      "text": "Información verificada al 1 de octubre de 2026. La imagen principal de la familia proporcionada es una ilustración editorial que representa a la familia en años anteriores, no una fotografía de los procedimientos judiciales de septiembre de 2026."
+      "text": "La ilustración de portada representa a la familia años atrás. No es una fotografía del proceso judicial de septiembre de 2026."
     }
   ],
   "sources": [
+    {
+      "label": "USA TODAY vía AOL, 2 de noviembre",
+      "url": "https://www.aol.com/articles/angelina-jolie-brad-pitts-youngest-235559000.html"
+    },
     {
       "label": "PEOPLE: Cambio de nombre de Zahara aprobado por el tribunal, 28 de septiembre de 2026",
       "url": "https://people.com/angelina-jolie-brad-pitt-daughter-zahara-drops-pitt-from-last-name-12145815"
@@ -177,12 +181,12 @@
     },
     {
       "question": "¿Se ha aprobado el cambio de nombre legal de Vivienne?",
-      "answer": "El último informe judicial revisado aún describía su petición como pendiente, con una audiencia programada para el 2 de noviembre de 2026. Su uso público anterior de Vivienne Jolie está separado de la aprobación legal."
+      "answer": "Sí. USA TODAY informó de la aprobación el 2 de noviembre de 2026 y citó un documento judicial."
     }
   ],
   "headlineHighlights": {
-    "red": "Zahara",
-    "gold": "apellido Pitt"
+    "red": "tribunal",
+    "gold": "Zahara Marley Jolie"
   },
   "readingTimeMinutes": 5
 }

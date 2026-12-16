@@ -210,21 +210,21 @@ export const natureHistoryNov04Articles: Article[] = [
   {
     "id": "392",
     "slug": "zheng-he-chinese-admiral-seven-indian-ocean-voyages",
-    "title": "ZHENG HE: THE CHINESE ADMIRAL WHO CONQUERED THE SEAS",
-    "seoTitle": "Zheng He: Seven Voyages That Projected Ming Power",
+    "title": "Zheng He and the seven voyages of the Ming fleet",
+    "seoTitle": "Zheng He and the seven voyages of the Ming fleet",
     "metaDescription": "Explore Zheng He’s seven voyages from 1405 to 1433, the Indian Ocean networks he entered and the diplomacy, trade and force behind the Ming fleets.",
     "excerpt": "Explore Zheng He’s seven voyages from 1405 to 1433, the Indian Ocean networks he entered and the diplomacy, trade and force behind the Ming fleets.",
     "category": "World",
     "schemaType": "Article",
     "date": "2026-11-04",
-    "lastUpdated": "2026-11-04",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/zheng-he-ming-fleet-historical-reconstruction.jpg",
     "coverAlt": "Imagined historical reconstruction of Zheng He beside a Ming-inspired fleet with red sails.",
     "headlineHighlights": {
-      "red": "ZHENG HE",
-      "gold": "CONQUERED THE SEAS"
+      "red": "Zheng He",
+      "gold": "seven voyages"
     },
     "tags": [
       "Zheng He",
@@ -233,7 +233,7 @@ export const natureHistoryNov04Articles: Article[] = [
       "Maritime history"
     ],
     "content": [
-      "The arrival of a great fleet was a political event before it was a picturesque scene. Ships carried people, goods and messages about the ruler who had sent them. Zheng He’s voyages made that proposition visible across the Indian Ocean. To say that he conquered the seas is a metaphor for reach and organisation, not a claim that he conquered every shore, circumnavigated the globe or sailed into an ocean without history.",
+      "Between 1405 and 1433, Zheng He led seven expeditions for the Ming court. His fleets followed routes already familiar to Indian Ocean merchants. What did the arrival of ships carrying an emperor’s envoys change for the ports they visited?",
       "## Seven expeditions, 1405 to 1433",
       "The Hong Kong Museum of History places the seven voyages between 1405 and 1433, from the reign of the Yongle emperor to that of Xuande. Zheng He was a Ming court eunuch who became the central commander associated with these expeditions. The destinations lay across Southeast Asia and the Indian Ocean world. The sequence matters: this was a sustained imperial programme with changing routes, not a single uninterrupted voyage. [Hong Kong Museum of History: Zheng He](https://hk.history.museum/en/web/mh/exhibition/2006_past_07.html)",
       "## An already connected ocean",

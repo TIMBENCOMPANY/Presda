@@ -10,7 +10,7 @@ export const featuresNov14Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-14",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -47,7 +47,7 @@ export const featuresNov14Articles: Article[] = [
       "### Three different measures of the same career",
       "FIFA credits Bounou with four clean sheets at the 2022 World Cup. The round of 16 match against Spain accounts for one of them because it finished 0–0 after extra time. The two kicks he saved in the shootout decided who advanced, but shootout kicks are recorded separately from goals and penalty saves during play. That distinction helps explain why two compilations can describe his achievements very differently. [Source · fifa.com](https://www.fifa.com/en/articles/the-best-fifa-mens-goalkeeper-shortlist-nominees-alisson-bounou-courtois-ederson-martinez) [Source · fifa.com](https://www.fifa.com/es/articles/marruecos-dio-el-golpe-y-elimino-a-espana-por-penales-copa-mundial-qatar-2022)",
       "[[UPGRADE_454]]",
-      "A tournament award is a separate measure again. CAF named him the goalkeeper of the tournament at AFCON 2025. Its award describes his performance across that edition, while FIFA’s clean-sheet total applies only to Qatar 2022. [Source · CAF Golden Glove](https://www.cafonline.com/afcon2025/news/yassine-bounou-wins-totalenergies-caf-afcon-2025-goalkeeper-of-the-tournament/)"
+      "CAF selected Bounou as goalkeeper of the tournament at the 2025 Africa Cup of Nations. FIFA’s clean-sheet count for Qatar 2022 covers an entirely different set of matches. [Source · CAF Golden Glove](https://www.cafonline.com/afcon2025/news/yassine-bounou-wins-totalenergies-caf-afcon-2025-goalkeeper-of-the-tournament/)"
     ],
     "references": [
       {

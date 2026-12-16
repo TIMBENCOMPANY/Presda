@@ -25,7 +25,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-14",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/yassine-bounou-morocco-tribute-illustration.jpg",
     "alt": "Hommage imaginé avec Yassine Bounou et un enfant tenant un maillot marocain portant le numéro 100",
@@ -107,7 +107,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une sélection correspond à une apparition en équipe nationale. Elle ne précise ni le temps de jeu ni si le gardien a gardé sa cage inviolée. Le Maroc a encaissé un but contre le Niger, même si Bounou a arrêté un penalty. Le score et l’arrêt décrivent donc deux aspects distincts de sa centième sélection. [Source · Match sheet](https://www.live-result.com/football/matches/match1815008_Morocco-Niger-live-online) [Source · african.football](https://african.football/morocco-goalkeeper-yassine-bounou-marks-100th-cap-in-5-1-win-over-niger/)"
+      "text": "Une sélection correspond à une apparition en équipe nationale. Elle ne précise ni le temps de jeu ni si le gardien a gardé sa cage inviolée. Le Maroc a encaissé un but contre le Niger, même si Bounou a arrêté un penalty. Le score et l’arrêt décrivent donc deux aspects distincts de sa centième sélection. [Feuille de match Maroc–Niger](https://www.live-result.com/football/matches/match1815008_Morocco-Niger-live-online) [Source · african.football](https://african.football/morocco-goalkeeper-yassine-bounou-marks-100th-cap-in-5-1-win-over-niger/)"
     },
     {
       "type": "subheading",
@@ -142,12 +142,12 @@
     },
     {
       "type": "paragraph",
-      "text": "Une distinction individuelle mesure encore autre chose. La CAF l’a désigné meilleur gardien de la CAN 2025. Son prix porte sur cette édition, alors que le total de la FIFA concerne uniquement le Mondial au Qatar. [Source · CAF Golden Glove](https://www.cafonline.com/afcon2025/news/yassine-bounou-wins-totalenergies-caf-afcon-2025-goalkeeper-of-the-tournament/)"
+      "text": "La CAF a élu Bounou meilleur gardien de la CAN 2025. Le nombre de rencontres sans but encaissé comptabilisé par la FIFA au Qatar en 2022 concerne une autre compétition. [Source · CAF Golden Glove](https://www.cafonline.com/afcon2025/news/yassine-bounou-wins-totalenergies-caf-afcon-2025-goalkeeper-of-the-tournament/)"
     }
   ],
   "sources": [
     {
-      "label": "Source · Match sheet",
+      "label": "Feuille de match Maroc–Niger",
       "url": "https://www.live-result.com/football/matches/match1815008_Morocco-Niger-live-online"
     },
     {
