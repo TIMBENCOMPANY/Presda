@@ -58,7 +58,7 @@ export const anneHathawayArticle: Article = {
     "The range continues a career that brought her to wide attention through The Princess Diaries and The Devil Wears Prada. PORTER's profile traced that progression through her later dramatic work and her continuing ambition to take on new challenges." + cite("porter"),
     "Her awards record includes the supporting actress Oscar for Les Misérables at the 2013 Academy Awards. The Academy's official record confirms that win, a major milestone in a career that has moved between comedy, drama and musical performance." + cite("oscar"),
     "The Verity premiere brings those professional and personal stories into the same frame: a major release, an established career and a pregnancy Hathaway has chosen to acknowledge publicly. The confirmed facts are enough to tell that story without guessing what comes next for her family.",
-    "Information checked as of October 1, 2026. The supplied hero is an editorial illustration of a premiere-style appearance, not a verified documentary photograph from the September 29 event."
+    "Information checked as of October 1, 2026. The lead image is an editorial illustration of a premiere-style appearance, not a verified documentary photograph from the September 29 event."
   ],
   faq: [
     { question: "Did Anne Hathaway first announce her pregnancy at the Verity premiere?", answer: "No. She announced her third pregnancy in June 2026. Her September 29 appearance was a later maternity red-carpet moment." },

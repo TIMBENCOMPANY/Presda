@@ -78,7 +78,7 @@ export const cancerProgressArticle: Article = {
     "New cellular treatments, combinations and better selection of patients may extend existing gains. Blood-based multi-cancer detection is another frontier, but finding a signal does not itself show that screening saves lives. NCI’s screening research programme is designed to test emerging technologies against outcomes that matter, including illness and death. No promised shortcut removes the need for rigorous trials. [NCI: cancer immunotherapy](https://www.cancer.gov/about-cancer/treatment/types/immunotherapy) [NCI: screening research](https://www.cancer.gov/research/areas/screening)",
     "## WHICH CANCERS HAVE WE LEARNED TO BEAT?",
     "We have learned to cure many cases of some cancers, prevent others, and keep more diseases controlled for longer. We have not learned to defeat every stage or subtype, and we have not made effective care equally accessible. The most convincing account of fifty years is neither a triumphal slogan nor a verdict of failure: it is a set of substantial, measurable advances beside needs that remain urgent.",
-    "The supplied hero is an AI-generated conceptual laboratory illustration. Its ribbon and molecular imagery are symbolic, not photographs of cancer cells, a clinical scan interpretation or evidence for a treatment."
+    "The lead image is an AI-generated conceptual laboratory illustration. Its ribbon and molecular imagery are symbolic, not photographs of cancer cells, a clinical scan interpretation or evidence for a treatment."
   ],
   "references": [
     {

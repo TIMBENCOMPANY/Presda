@@ -66,7 +66,7 @@ export const tysonNetflixArticle: Article = {
     "## WHAT TO KNOW BEFORE WATCHING",
     "The release date, format, director and official trailer are confirmed. Detailed claims made inside the finished episodes can only be assessed once the relevant material is available. This preview does not assume what any interviewee will say or present Netflix's promotional framing as an independent conclusion.",
     "For more on sporting legacies, read [PRESDA's feature on football's greatest generation](/articles/the-last-dance-footballs-greatest-generation/). For another source-led screen project explainer, see [Hans Zimmer and the Battle of Yarmouk project](/articles/hans-zimmer-saudi-arabia-battle-of-yarmouk-project/).",
-    "Information checked on October 2, 2026. The supplied hero is an editorial illustration, not an authenticated Netflix publicity photograph."
+    "Information checked on October 2, 2026. The lead image is an editorial illustration, not an authenticated Netflix publicity photograph."
   ],
   faq: [
     { question: "When is the Mike Tyson documentary release date?", answer: "Netflix has announced October 13, 2026 for TYSON." },

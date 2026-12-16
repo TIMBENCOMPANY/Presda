@@ -57,7 +57,7 @@ export const hansZimmerArticle: Article = {
     "No reviewed source establishes Zimmer's final scoring credit, a completed recording, a soundtrack release or official adoption of his proposed anthem arrangement. Further confirmation would need to identify the specific work and its status, rather than simply repeat the January meeting announcement.",
     "The distinction is useful beyond this project. Announcing an intention, preparing a film, shooting it and releasing its music are different milestones. Keeping the dates and speakers attached to each claim makes the account clearer without dismissing the ambitions behind it.",
     "For more music coverage, explore [PRESDA's explanation of Taylor Swift's Spotify records](/articles/taylor-swift-spotify-records-2026-patient-zero/) and [our profile of Avicii's life and music](/articles/avicii-life-music-death-tim-bergling/).",
-    "Checked as of October 2, 2026. The supplied hero is an editorial illustration, not an authenticated photograph of the January meeting."
+    "Checked as of October 2, 2026. The lead image is an editorial illustration, not an authenticated photograph of the January meeting."
   ],
   faq: [
     { question: "Has Hans Zimmer completed the Battle of Yarmouk score?", answer: "The reviewed sources do not confirm either a completed score or a signed scoring commitment by Zimmer." },

@@ -76,7 +76,7 @@ export const singaporeArticle: Article = {
     "The most transferable lessons are practical: make rules predictable, connect investment promotion to infrastructure and skills, treat housing as part of the economy, and maintain institutions after the launch ceremony. A country can begin with a dependable permit process or a well-connected industrial area rather than trying to reproduce Singapore’s entire model at once.",
     "The least transferable features are its precise location, city-state scale and particular history. A large federation must coordinate more governments and regions; a landlocked country needs a different trade strategy. Policies should be adapted to those constraints and assessed against local outcomes. Copying a skyline, a tax rate or a slogan is much easier than building the competence behind them.",
     "Singapore’s achievement is that it made limited territory perform many roles: home, factory, port, financial centre and research base. Its next challenge is ensuring that this usefulness translates into a good life across generations. For a different small-country example of institution-building, read PRESDA’s [analysis of Estonia’s digital government](/articles/estonia-digital-government-e-id-x-road/).",
-    "Sources checked on 4 October 2026. Statistics retain their reference years and should not be read as a single-year comparison. The supplied hero is an illustrative Singapore cityscape, not evidence for an economic claim."
+    "Sources checked on 4 October 2026. Statistics retain their reference years and should not be read as a single-year comparison. The lead image is an illustrative Singapore cityscape, not evidence for an economic claim."
   ],
   "references": [
     {

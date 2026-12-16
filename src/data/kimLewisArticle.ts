@@ -34,7 +34,7 @@ export const kimLewisArticle: Article = {
   ],
   "content": [
     "Kim Kardashian and Lewis Hamilton attended the Lucas Museum’s opening celebration in Los Angeles on September 19, 2026. A photograph Kardashian later shared from Paris showed the pair kissing. In an October interview she declined to discuss Hamilton in detail. [Vogue](https://www.vogue.com/article/kim-kardashian-and-lewis-hamilton-lucas-museum) [Us Weekly: Paris](https://www.usmagazine.com/celebrity-news/news/kim-kardashian-packs-on-the-pda-with-lewis-hamilton-in-paris/) [Us Weekly: October interview](https://www.usmagazine.com/celebrity-news/news/kim-kardashian-and-lewis-hamiltons-relationship-timeline/)",
-    "The supplied hero is an AI-generated editorial illustration. It does not document an actual arrival, outfit or moment at the museum.",
+    "The lead image is an AI-generated editorial illustration. It does not document an actual arrival, outfit or moment at the museum.",
     "## FRIENDS BEFORE THE ROMANCE",
     "Their connection predates the 2026 headlines. ELLE traces their acquaintance to at least 2014. Kardashian is the television personality and Skims entrepreneur; Hamilton is the British Ferrari driver and seven-time Formula 1 world champion. Their overlapping worlds of sport, entertainment and fashion help explain why they were familiar faces to one another long before dating speculation. [ELLE](https://www.elle.com/culture/celebrities/a70234459/kim-kardashian-lewis-hamilton-relationship-timeline/) [Formula 1](https://www.formula1.com/en/drivers/lewis-hamilton)",
     "## FROM SIGHTINGS TO SHARED POSTS",

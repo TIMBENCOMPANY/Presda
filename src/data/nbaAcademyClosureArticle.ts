@@ -43,7 +43,7 @@ export const nbaAcademyClosureArticle:Article={
  "## WHY THE CLOSURE MATTERS",
  "PRESDA analysis: the central question is whether a global hub preserves access as well as concentrating expertise. Assessment should track how many African prospects receive places, educational support and durable next-step opportunities, including those who never reach the NBA. Star alumni demonstrate what a pathway can make possible, but cannot alone measure its reach.",
  "African talent will continue to emerge through clubs, federations, schools and other academies. The closure removes one NBA-run institution, not African basketball itself. As in the wider discussion of [Africa's place in major global sporting projects](/articles/casablanca-madrid-2030-world-cup-final/), investment announcements and local opportunity are related questions that still need to be judged separately.",
- "Editorial note: the supplied hero is an AI-generated editorial illustration. It does not depict an identified academy student or document the actual Saly facility. Sources checked on October 5, 2026."
+ "Editorial note: the lead image is an AI-generated editorial illustration. It does not depict an identified academy student or document the actual Saly facility. Sources checked on October 5, 2026."
  ],references:nbaAcademyClosureSources,faq:[
  {question:"When did NBA Academy Africa open?",answer:"The program officially opened in Thiès in May 2017. Its main training facility in Saly opened in November 2018. Reuters reported its closure on October 1, 2026."},
  {question:"How many players did it train?",answer:"Former academic-planning head Michael Abbott told Reuters that around 110 students had trained since 2018. This is an approximate cumulative figure, not an annual intake."},

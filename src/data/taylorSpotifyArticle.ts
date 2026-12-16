@@ -58,7 +58,7 @@ export const taylorSpotifyArticle: Article = {
     "The phrase most streamed female artist in 2026 needs a time window attached. In this news, it refers to one day's listening, not cumulative streams for the entire year. Monthly listeners, followers and daily streams are also different measures, and none should substitute for the missing artist-wide figure.",
     "These are Spotify achievements. They do not establish records across Apple Music, YouTube, physical sales, radio or the music industry as a whole. They demonstrate the scale of this release's performance on one major platform, within the categories reported.",
     "For a different view of a music career extending across industries, read [PRESDA's feature on Rihanna's music and Fenty businesses](/articles/rihanna-barbados-music-fenty-beauty-empire/). Our [Avicii profile](/articles/avicii-life-music-death-tim-bergling/) explores another influential catalogue and the person behind it.",
-    "Information checked as of October 1, 2026. Contemporary record claims are attributed to the reporting above; historical rankings and chart methodology come from Spotify. The supplied hero is an editorial illustration, not a documentary photograph of a Spotify event or an endorsement."
+    "Information checked as of October 1, 2026. Contemporary record claims are attributed to the reporting above; historical rankings and chart methodology come from Spotify. The lead image is an editorial illustration, not a documentary photograph of a Spotify event or an endorsement."
   ],
   faq: [
     { question: "What two Spotify records did Taylor Swift set in September 2026?", answer: "She set the year's female single-day records for a song, Patient Zero, and for an artist's catalogue-wide streams." },

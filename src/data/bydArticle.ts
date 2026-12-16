@@ -57,7 +57,7 @@ export const bydArticle: Article = {
     "The IEA’s 2026 report finds that nearly 70% of BEVs sold in China in 2025 were cheaper than comparable combustion cars before incentives. That is an industry measure, not a BYD-only result, and it cannot be applied automatically to other markets. It nevertheless shows how far the cost discussion has moved beyond electric cars as exclusively premium purchases. [IEA: global electric car market, 2026 report](https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars)",
     "BYD’s rise raises the competitive standard for price, battery engineering and manufacturing scale. Its next challenge is to turn volume into durable trust and healthy returns across very different markets. For buyers, the useful question is increasingly which electric car fits their budget and charging needs. For automakers, it is how to meet that expectation without losing money.",
     "Read more about the industrial context in PRESDA’s [China robot revolution feature](/articles/china-robot-revolution-industrial-automation/).",
-    "Image note: the supplied hero is an AI-generated editorial illustration, not a documentary photograph or confirmation of a particular BYD production model."
+    "Image note: the lead image is an AI-generated editorial illustration, not a documentary photograph or confirmation of a particular BYD production model."
   ],
   "references": [
     {

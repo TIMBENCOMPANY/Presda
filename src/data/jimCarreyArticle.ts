@@ -60,7 +60,7 @@ export const jimCarreyArticle: Article = {
     "His recent screen work includes Sonic the Hedgehog 3, in which Paramount credits him as both Ivo Robotnik and Gerald Robotnik. That dual role brought his physical comedy to another generation of viewers." + cite("sonic"),
     "Carrey also appeared at the 2025 Rock & Roll Hall of Fame ceremony to induct Soundgarden. The institution's official recording documents his tribute to the band. He was the induction speaker, not an inductee himself." + cite("rockhall"),
     "Together with the César appearance, those events show a continuing public presence built around selected projects and honours. The marriage announcement adds a confirmed personal milestone, without turning the couple's private life into an open record.",
-    "Reporting checked as of October 1, 2026. The supplied hero is an editorial illustration of an awards-style appearance, not a verified photograph of the private wedding."
+    "Reporting checked as of October 1, 2026. The lead image is an editorial illustration of an awards-style appearance, not a verified photograph of the private wedding."
   ],
   faq: [
     { question: "When was Jim Carrey's marriage to Min Ah confirmed?", answer: "A spokesperson confirmed the marriage to PEOPLE on September 30, 2026. That is the announcement date; the reporting reviewed does not establish the exact wedding date." },
