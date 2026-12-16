@@ -21,7 +21,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/cancer-research-conceptual-laboratory.png",
     "alt": "Ilustración conceptual de laboratorio generada con IA, con lazo y formas moleculares simbólicos; no muestra células cancerosas reales ni pruebas terapéuticas"
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El sesgo de adelanto diagnóstico inicia antes el reloj de supervivencia aunque la fecha de muerte no cambie. El sobrediagnóstico identifica tumores que nunca habrían causado daño. Ambos pueden mejorar artificialmente la supervivencia a cinco años. Por eso cuentan los ensayos aleatorizados y la mortalidad. Detectar más casos no demuestra por sí solo que se prolonguen vidas. [NCI: cómo interpretar el cribado](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean)"
+      "text": "Imaginemos que una prueba detecta a los 63 años un cáncer que habría causado síntomas a los 67. Si la persona muere a los 70 en ambos casos, la supervivencia medida pasa de tres a siete años. Entra así en la estadística de supervivencia a cinco años sin haber vivido más. Es el sesgo de adelanto diagnóstico. El sobrediagnóstico consiste en detectar un cáncer que nunca habría causado daño. Para saber si el cribado salva vidas, los investigadores comparan la mortalidad de los grupos invitados al cribado con la de los grupos de control. [NCI: cómo interpretar el cribado](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean)"
     },
     {
       "type": "heading",

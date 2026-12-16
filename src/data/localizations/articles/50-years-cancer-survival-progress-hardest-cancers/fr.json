@@ -21,7 +21,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/cancer-research-conceptual-laboratory.png",
     "alt": "Illustration conceptuelle de laboratoire générée par IA avec ruban et formes moléculaires symboliques, sans photographie de cellules cancéreuses ni preuve thérapeutique"
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le biais d’avance au diagnostic fait démarrer plus tôt le compteur de survie, même si la date du décès ne change pas. Le surdiagnostic découvre des tumeurs qui n’auraient jamais nui. Les deux peuvent améliorer artificiellement la survie à cinq ans. Les essais randomisés et la mortalité sont donc essentiels. Diagnostiquer davantage ne démontre pas à lui seul que des vies sont prolongées. [NCI : comprendre les statistiques du dépistage](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean)"
+      "text": "Imaginons un cancer détecté à 63 ans par dépistage qui aurait provoqué des symptômes à 67 ans. Si la personne meurt à 70 ans dans les deux cas, la survie mesurée passe de trois à sept ans. Elle entre donc dans le calcul des survivants à cinq ans sans avoir vécu plus longtemps. C’est le biais d’avance au diagnostic. Le surdiagnostic consiste, lui, à découvrir un cancer qui n’aurait jamais causé de dommage. Pour savoir si le dépistage sauve des vies, les chercheurs comparent la mortalité entre les groupes invités au dépistage et les groupes témoins. [NCI : comprendre les statistiques du dépistage](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean)"
     },
     {
       "type": "heading",

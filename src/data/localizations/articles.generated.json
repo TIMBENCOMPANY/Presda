@@ -2281,7 +2281,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/cancer-research-conceptual-laboratory.png",
       "alt": "رسم تصوري لمختبر مولد بالذكاء الاصطناعي مع شريط وأشكال جزيئية رمزية، وليس صورة خلايا سرطانية حقيقية أو دليلا علاجيا"
@@ -2365,7 +2365,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يبدأ انحياز تقديم التشخيص ساعة البقاء مبكرا حتى لو لم يتغير موعد الوفاة. ويكشف فرط التشخيص أوراما لم تكن ستسبب أذى. يمكن لكليهما تحسين بقاء خمس سنوات دون منع وفاة. لذلك تهم التجارب العشوائية ونتائج الوفيات. قد ينقذ الكشف المبكر الحياة، لكن زيادة عدد التشخيصات وحدها لا تثبت ذلك. [المعهد الوطني للسرطان: تفسير إحصاءات الكشف المبكر](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean)"
+        "text": "لنفترض أن الفحص المبكر كشف سرطانًا في سن 63 عامًا، وأن الأعراض كانت ستظهر في سن 67 عامًا. إذا توفي الشخص في سن 70 عامًا في الحالتين، ترتفع مدة البقاء المحسوبة منذ التشخيص من ثلاث سنوات إلى سبع. فيُحتسب ضمن من عاشوا خمس سنوات بعد التشخيص من دون أن يطول عمره. هذا هو انحياز التبكير بالتشخيص. أما الإفراط في التشخيص فيعني اكتشاف سرطان ما كان ليتسبب في ضرر. ولمعرفة ما إذا كان الفحص ينقذ الأرواح، يقارن الباحثون معدلات الوفاة بين المجموعات المدعوة للفحص والمجموعات الضابطة. [المعهد الوطني للسرطان: تفسير إحصاءات الكشف المبكر](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean)"
       },
       {
         "type": "heading",
@@ -2577,7 +2577,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/cancer-research-conceptual-laboratory.png",
       "alt": "Ilustración conceptual de laboratorio generada con IA, con lazo y formas moleculares simbólicos; no muestra células cancerosas reales ni pruebas terapéuticas"
@@ -2661,7 +2661,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El sesgo de adelanto diagnóstico inicia antes el reloj de supervivencia aunque la fecha de muerte no cambie. El sobrediagnóstico identifica tumores que nunca habrían causado daño. Ambos pueden mejorar artificialmente la supervivencia a cinco años. Por eso cuentan los ensayos aleatorizados y la mortalidad. Detectar más casos no demuestra por sí solo que se prolonguen vidas. [NCI: cómo interpretar el cribado](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean)"
+        "text": "Imaginemos que una prueba detecta a los 63 años un cáncer que habría causado síntomas a los 67. Si la persona muere a los 70 en ambos casos, la supervivencia medida pasa de tres a siete años. Entra así en la estadística de supervivencia a cinco años sin haber vivido más. Es el sesgo de adelanto diagnóstico. El sobrediagnóstico consiste en detectar un cáncer que nunca habría causado daño. Para saber si el cribado salva vidas, los investigadores comparan la mortalidad de los grupos invitados al cribado con la de los grupos de control. [NCI: cómo interpretar el cribado](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean)"
       },
       {
         "type": "heading",
@@ -2873,7 +2873,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/cancer-research-conceptual-laboratory.png",
       "alt": "Illustration conceptuelle de laboratoire générée par IA avec ruban et formes moléculaires symboliques, sans photographie de cellules cancéreuses ni preuve thérapeutique"
@@ -2957,7 +2957,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le biais d’avance au diagnostic fait démarrer plus tôt le compteur de survie, même si la date du décès ne change pas. Le surdiagnostic découvre des tumeurs qui n’auraient jamais nui. Les deux peuvent améliorer artificiellement la survie à cinq ans. Les essais randomisés et la mortalité sont donc essentiels. Diagnostiquer davantage ne démontre pas à lui seul que des vies sont prolongées. [NCI : comprendre les statistiques du dépistage](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean)"
+        "text": "Imaginons un cancer détecté à 63 ans par dépistage qui aurait provoqué des symptômes à 67 ans. Si la personne meurt à 70 ans dans les deux cas, la survie mesurée passe de trois à sept ans. Elle entre donc dans le calcul des survivants à cinq ans sans avoir vécu plus longtemps. C’est le biais d’avance au diagnostic. Le surdiagnostic consiste, lui, à découvrir un cancer qui n’aurait jamais causé de dommage. Pour savoir si le dépistage sauve des vies, les chercheurs comparent la mortalité entre les groupes invités au dépistage et les groupes témoins. [NCI : comprendre les statistiques du dépistage](https://www.cancer.gov/about-cancer/screening/research/what-screening-statistics-mean)"
       },
       {
         "type": "heading",
@@ -61249,7 +61249,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-08",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg",
       "alt": "رسم علمي بالذكاء الاصطناعي لخلايا ورمية، وليس صورة من دراسة باف",
@@ -61306,7 +61306,7 @@
       },
       {
         "type": "paragraph",
-        "text": "عطل الباحثون وظيفة باف بحذف ARID1A وبالتثبيط الدوائي في أنظمة تجريبية ثديية. وفحصوا إتاحة الكروماتين وارتباط البروتينات والتلامسات الثلاثية الأبعاد. وكانت النتيجة المركزية زيادة الإتاحة في مواقع ارتباط CTCF بعد فقد وظيفة باف. وساعد تعطيل الشركاء المقترحين في اختبار ضرورتهم للتغيرات، بدلا من مجرد ملاحظة وجودهم معها. [Nature · مجمّعات SWI/SNF وبروتين CTCF والكوهيسين](https://www.nature.com/articles/s41586-026-11197-w)"
+        "text": "قارن الفريق خلايا من سرطان الغدد اللمفاوية وأخرى من سرطان الثدي، بوجود حذف يمس جين ARID1A وفي غيابه. يحمل هذا الجين تعليمات صنع أحد مكونات مركّب BAF. وبعد الحذف، ارتبطت كمية أكبر من بروتين CTCF بمناطق من الحمض النووي أصبحت متاحة للارتباط. وكانت الزيادة أكبر في السلالة الخلوية لسرطان الغدد اللمفاوية. وهذا يعني أن أثر الآلية المشتركة قد يختلف في شدته بين الخلايا. [Nature · مجمّعات SWI/SNF وبروتين CTCF والكوهيسين](https://www.nature.com/articles/s41586-026-11197-w)"
       },
       {
         "type": "heading",
@@ -61411,7 +61411,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-08",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg",
       "alt": "Ilustración científica de IA de células tumorales, ajena a las imágenes del estudio BAF",
@@ -61468,7 +61468,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El equipo alteró BAF mediante eliminación de ARID1A e inhibición farmacológica en sistemas experimentales de mamíferos. Examinó accesibilidad de cromatina, unión de proteínas y contactos tridimensionales. El hallazgo central fue mayor acceso a sitios de CTCF tras perder función BAF. Perturbar los posibles socios permitió comprobar su necesidad para los cambios, en vez de observar únicamente su coexistencia. [Nature · Complejos SWI/SNF, CTCF y cohesina](https://www.nature.com/articles/s41586-026-11197-w)"
+        "text": "El equipo comparó células de linfoma y de cáncer de mama con y sin una deleción que afectaba a ARID1A, un gen que codifica una parte del complejo BAF. Tras la deleción, una mayor cantidad de proteína CTCF se unió a las regiones del ADN que se habían vuelto accesibles. El aumento fue mayor en la línea celular de linfoma. Un mecanismo compartido puede así manifestarse con distinta intensidad según las células. [Nature · Complejos SWI/SNF, CTCF y cohesina](https://www.nature.com/articles/s41586-026-11197-w)"
       },
       {
         "type": "heading",
@@ -61573,7 +61573,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-08",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg",
       "alt": "Illustration scientifique IA de cellules tumorales, distincte des images de l’étude BAF",
@@ -61630,7 +61630,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’équipe a perturbé BAF par suppression d’ARID1A et inhibition pharmacologique dans des systèmes expérimentaux de mammifères. Elle a étudié accessibilité de la chromatine, fixation des protéines et contacts tridimensionnels. L’observation centrale est un accès accru aux sites de CTCF après perte de fonction de BAF. Perturber les partenaires supposés permettait de tester leur nécessité, au-delà d’une simple présence simultanée. [Nature · Complexes SWI/SNF, CTCF et cohésine](https://www.nature.com/articles/s41586-026-11197-w)"
+        "text": "L’équipe a comparé des cellules de lymphome et de cancer du sein avec et sans délétion touchant ARID1A, un gène qui code un composant du complexe BAF. Après la délétion, davantage de protéine CTCF se fixait aux régions de l’ADN devenues accessibles. Cette augmentation était plus marquée dans la lignée de lymphome. Un mécanisme commun peut donc se manifester avec une intensité différente selon les cellules. [Nature · Complexes SWI/SNF, CTCF et cohésine](https://www.nature.com/articles/s41586-026-11197-w)"
       },
       {
         "type": "heading",
@@ -98133,7 +98133,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يهم هذا التمييز أيضا عند السؤال عن صافي ثروته. سعر بيع شركة ليس بيانا مدققا لثروة مؤسسها الحالية. لا تحدد المصادر التي راجعناها رقما حاليا موثوقا، ولذلك لا ننسب إليه واحدا. فالاستثمارات وحصص الملكية والضرائب والإنفاق تفصل بين صفقة كبرى وأصول شخصية."
+        "text": "لتقدير ما حصل عليه جونسون فعليًا، نحتاج إلى معرفة كيفية توزيع ثمن البيع بين المساهمين والضرائب التي دفعها. وحتى هذا الحساب يخص صفقة عام 2013 وحدها. ولا يكفي إعلان الصفقة لتحديد ثروته اليوم. [إيباي، إتمام الاستحواذ على برينتري](https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx)"
       },
       {
         "type": "paragraph",
@@ -98470,7 +98470,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La distinción también importa al hablar del patrimonio de Bryan Johnson. El precio de una compañía no es una declaración auditada de la riqueza actual de su fundador. Las fuentes revisadas no permiten asignarle una cifra actual fiable. Inversiones, participaciones, impuestos y gastos separan la operación empresarial de los activos personales."
+        "text": "Para estimar cuánto recibió Johnson habría que conocer el reparto del precio de venta entre los accionistas y los impuestos que pagó. Incluso ese cálculo se limitaría a la venta de 2013. El anuncio de la operación no permite determinar su patrimonio actual. [eBay, cierre de la compra de Braintree](https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx)"
       },
       {
         "type": "paragraph",
@@ -98807,7 +98807,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Cette distinction compte aussi pour comprendre sa fortune. Le prix d’une entreprise ne constitue pas un bilan audité du patrimoine actuel de son fondateur. Les sources consultées ne permettent pas d’attribuer à Johnson un montant actuel fiable. Participations, investissements, impôts et dépenses séparent une transaction spectaculaire du patrimoine personnel."
+        "text": "Pour estimer ce que Johnson a réellement touché, il faudrait connaître la répartition du prix de vente entre les actionnaires et les impôts qu’il a payés. Même ce calcul ne porterait que sur la vente de 2013. Le communiqué ne permet pas de chiffrer son patrimoine actuel. [eBay, clôture du rachat de Braintree](https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx)"
       },
       {
         "type": "paragraph",
@@ -149547,7 +149547,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/designer-babies-ivf-embryo-selection-genetics.png",
       "alt": "يد بقفاز تحمل طبقًا فيه رسم مكبّر لجنين أمام شاشات تعرض معلومات وراثية"
@@ -149583,7 +149583,7 @@
       },
       {
         "type": "paragraph",
-        "text": "قارنت دراسة نُشرت في مجلة Cell عام 2019 بين توقعات الطول المستندة إلى بيانات وراثية والطول الفعلي للإخوة في أسر كثيرة الأبناء. وفي معظم هذه الأسر لم يكن صاحب أعلى درجة وراثية هو الأطول. قارنت الدراسة بين أبناء وُلدوا بالفعل، وهي توضح حدود التنبؤ داخل الأسرة الواحدة ولا تخبر الوالدين بطول طفلهما في المستقبل. [كارافاني وآخرون، سِل 2019: محدودية فائدة التحري عن الصفات متعددة الجينات للأجنة](https://pubmed.ncbi.nlm.nih.gov/31761530/)"
+        "text": "في دراسة نشرتها مجلة Cell عام 2019، رتّب الباحثون الإخوة في كل أسرة بحسب درجاتهم الجينية المتوقعة للطول. وفي 7 أسر فقط من أصل 28 أسرة كبيرة، كان صاحب أعلى درجة هو الأطول فعلًا بعد مراعاة العمر والجنس. وشملت المقارنة أبناء وُلدوا بالفعل. وتبيّن النسبة مدى توافق التوقع مع القياس داخل تلك الأسر، ولا تتنبأ بنتيجة دورة إخصاب في المختبر. [كارافاني وآخرون، سِل 2019: محدودية فائدة التحري عن الصفات متعددة الجينات للأجنة](https://pubmed.ncbi.nlm.nih.gov/31761530/)"
       },
       {
         "type": "paragraph",
@@ -149681,7 +149681,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/designer-babies-ivf-embryo-selection-genetics.png",
       "alt": "Una mano enguantada sostiene una placa con un embrión ilustrado a gran escala junto a pantallas con datos genéticos"
@@ -149717,7 +149717,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Un estudio publicado en Cell en 2019 comparó las predicciones genéticas de estatura con las estaturas reales en familias numerosas. En la mayoría de ellas, el hermano con la puntuación más alta no era el de mayor estatura. La comparación se hizo entre hijos ya nacidos. Ilustra la incertidumbre dentro de una familia sin permitir que los futuros padres sepan cuánto medirá su hijo. [Karavani y colaboradores (2019), Cell: utilidad limitada del análisis de rasgos poligénicos en embriones](https://pubmed.ncbi.nlm.nih.gov/31761530/)"
+        "text": "En un estudio publicado en Cell en 2019, los investigadores ordenaron a los hermanos de cada familia según su puntuación genética para la estatura. Solo en 7 de las 28 familias numerosas estudiadas el hermano con mayor puntuación fue también el más alto tras ajustar por edad y sexo. Los hijos ya habían nacido. Esa proporción indica con qué frecuencia coincidieron las predicciones y las mediciones dentro de esas familias y no permite predecir el resultado de un ciclo de FIV. [Karavani y colaboradores (2019), Cell: utilidad limitada del análisis de rasgos poligénicos en embriones](https://pubmed.ncbi.nlm.nih.gov/31761530/)"
       },
       {
         "type": "paragraph",
@@ -149810,7 +149810,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/designer-babies-ivf-embryo-selection-genetics.png",
       "alt": "Une main gantée tient une boîte où figure un embryon agrandi devant des écrans de génétique"
@@ -149846,7 +149846,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Une étude publiée dans Cell en 2019 a comparé les prédictions génétiques de taille aux tailles observées dans des familles nombreuses. Dans la plupart de ces fratries, l’enfant ayant le score le plus élevé n’était pas le plus grand. La comparaison portait sur des enfants déjà nés. Elle illustre l’incertitude au sein d’une famille sans permettre de prévoir la taille d’un futur enfant. [Karavani et collègues (2019), Cell : utilité limitée du dépistage des traits polygéniques chez les embryons](https://pubmed.ncbi.nlm.nih.gov/31761530/)"
+        "text": "En 2019, une étude publiée dans Cell a classé les enfants de chaque famille selon leur score génétique de prédiction de la taille. Dans seulement 7 des 28 familles nombreuses étudiées, l’enfant ayant le score le plus élevé était aussi le plus grand après correction pour l’âge et le sexe. Ces enfants étaient déjà nés. Cette proportion mesure la concordance des classements au sein de ces familles et ne prédit pas l’issue d’un cycle de FIV. [Karavani et collègues (2019), Cell : utilité limitée du dépistage des traits polygéniques chez les embryons](https://pubmed.ncbi.nlm.nih.gov/31761530/)"
       },
       {
         "type": "paragraph",
@@ -371700,7 +371700,7 @@
       },
       {
         "type": "paragraph",
-        "text": "التقدم العلمي اليوم هو القدرة على فصل أسئلة كانت تُطرح معاً. يستطيع الباحثون تحديد الجزيئات وقياس التعرض ومقارنة علاج مضبوط بدواء وهمي ورصد الآثار غير المرغوبة. هكذا تصبح النبتة المألوفة مدخلاً إلى بيولوجيا معقدة. وما زال تاريخها السياسي يؤثر في الإتاحة والمواقف، لكن الحماس والمنع لا يعوضان تجربة مصممة بعناية."
+        "text": "لفهم نتيجة أي دراسة، تحقّق من المستحضر الذي اختبره الباحثون والحالة التي درسوها والنتيجة التي قاسوها. فمثلًا، لا تكشف تجربة أحصت نوبات الصرع أثناء العلاج بالكانابيديول الموصوف طبيًا ما إذا كان زيت آخر من زيوت CBD سيخفف الألم. فالمستحضر مختلف والسؤال مختلف أيضًا. [ديفينسكي وزملاؤه، تجربة متلازمة درافيه](https://pubmed.ncbi.nlm.nih.gov/28538134/) [FDA · تنظيم منتجات القنب والكانابيديول](https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd)"
       },
       {
         "type": "heading",
@@ -372016,7 +372016,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El avance científico permite separar preguntas antes confundidas. Se pueden identificar moléculas, medir la exposición, comparar un tratamiento definido con placebo y registrar efectos adversos. Una planta conocida abre así una puerta a una biología compleja. Su historia política sigue influyendo en el acceso y las actitudes, pero ni el entusiasmo ni la prohibición sustituyen un experimento bien diseñado."
+        "text": "Para interpretar un resultado, conviene comprobar qué producto se estudió, para qué enfermedad y qué se midió. Por ejemplo, un ensayo que cuenta las crisis epilépticas durante el tratamiento con cannabidiol de prescripción no permite saber si otro aceite de CBD aliviará el dolor. Cambian tanto el preparado como la pregunta. [Devinsky y colaboradores, ensayo sobre el síndrome de Dravet](https://pubmed.ncbi.nlm.nih.gov/28538134/) [FDA · Regulación del cannabis y del CBD](https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd)"
       },
       {
         "type": "heading",
@@ -372332,7 +372332,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’avancée scientifique consiste aujourd’hui à séparer des questions autrefois confondues. On peut identifier les molécules, mesurer l’exposition, comparer un traitement défini à un placebo et suivre ses effets indésirables. Une plante familière ouvre ainsi sur une biologie complexe. Son histoire politique influence toujours l’accès et les attitudes, mais ni l’enthousiasme ni l’interdiction ne remplacent une expérience bien conçue."
+        "text": "Pour interpréter un résultat, vérifiez le produit étudié, la maladie et le critère mesuré. Par exemple, un essai qui compte les crises d’épilepsie sous cannabidiol sur ordonnance ne permet pas de savoir si une autre huile de CBD soulagera une douleur. Le produit et la question ont tous deux changé. [Devinsky et coll., essai sur le syndrome de Dravet](https://pubmed.ncbi.nlm.nih.gov/28538134/) [FDA · Réglementation du cannabis et du CBD](https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd)"
       },
       {
         "type": "heading",
@@ -391078,7 +391078,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg",
       "alt": "رسم مولد بالذكاء الاصطناعي لجهاز أكوراي هيليكس وطبيب بجوار علم المغرب",
@@ -391124,7 +391124,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تعلن أكوراي إمكان خفض زمن تشغيل الحزمة إلى دقيقتين. وهذا هو زمن توصيل الإشعاع العلاجي فقط، بينما تشمل الزيارة التموضع والتصوير والتحقق من المحاذاة وإجراءات السلامة. تختلف المدة بحسب الخطة وسير العمل. والعبارة ادعاء أداء من المصنع، لا قياس منشور لكل جلسة أولى في تمارة أو لمدة علاج السرطان كاملا. [Accuray · خصائص نظام هيليكس](https://www.accuray.com/helix/) [NCI · العلاج الإشعاعي الخارجي](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
+        "text": "الدقيقتان اللتان تعلن عنهما أكوراي هما أقصر مدة يذكرها المصنع لإيصال الإشعاع نفسه. قبل ذلك يضبط الفريق وضعية المريض ويلتقط الصور ويتحقق من المحاذاة. ولترتيب المواصلات، من المفيد سؤال العيادة عن الوقت المتوقع من الوصول حتى المغادرة. ولا يجيب الرقم الذي تذكره الشركة عن هذا السؤال. [Accuray · خصائص نظام هيليكس](https://www.accuray.com/helix/) [NCI · العلاج الإشعاعي الخارجي](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
       },
       {
         "type": "paragraph",
@@ -391292,7 +391292,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg",
       "alt": "Ilustración generada con IA de un sistema Accuray Helix y un profesional junto a la bandera marroquí",
@@ -391338,7 +391338,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Accuray anuncia tiempos de haz activo de apenas dos minutos. Eso mide únicamente la emisión de radiación terapéutica. La cita incluye posicionamiento, imágenes y comprobaciones de alineación y seguridad. Su duración depende del plan y del proceso. Es una afirmación de rendimiento del fabricante, no una medición publicada de cada primera sesión ni de todo el tratamiento oncológico. [Accuray · Características del sistema Helix](https://www.accuray.com/helix/) [NCI · Radioterapia externa](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
+        "text": "Los dos minutos que anuncia Accuray corresponden al tiempo mínimo de irradiación. Antes, el equipo debe colocar al paciente, obtener imágenes y comprobar la alineación. Para organizar el transporte conviene preguntar a la clínica cuánto tiempo hay que reservar desde la llegada hasta la salida. La cifra del fabricante no responde a esa pregunta. [Accuray · Características del sistema Helix](https://www.accuray.com/helix/) [NCI · Radioterapia externa](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
       },
       {
         "type": "paragraph",
@@ -391506,7 +391506,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg",
       "alt": "Illustration générée par IA d’un appareil de radiothérapie Accuray Helix et d’un soignant au Maroc",
@@ -391552,7 +391552,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Accuray annonce un temps de faisceau actif pouvant descendre à deux minutes. Il s’agit uniquement du temps de délivrance des rayonnements thérapeutiques. Le rendez-vous comprend aussi installation, imagerie et vérifications. Sa durée dépend du plan et de l’organisation. Cette indication du fabricant ne mesure ni chaque première séance réalisée à Témara ni la durée d’une prise en charge complète du cancer. [Accuray · Caractéristiques du système Helix](https://www.accuray.com/helix/) [NCI · Radiothérapie externe](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
+        "text": "Les deux minutes annoncées par Accuray correspondent à la durée minimale d’irradiation. L’équipe doit d’abord installer le patient, réaliser des images et vérifier le positionnement. Pour organiser son transport, mieux vaut demander à la clinique combien de temps prévoir entre l’arrivée et le départ. Le chiffre du fabricant ne répond pas à cette question. [Accuray · Caractéristiques du système Helix](https://www.accuray.com/helix/) [NCI · Radiothérapie externe](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
       },
       {
         "type": "paragraph",
@@ -471557,7 +471557,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-15",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/protein-restriction-aging-nutrition-research.jpg",
       "alt": "رسم توضيحي لبقول وحبوب وسلمون وبيض بجانب ساعة رملية وأدوات بحثية",
@@ -471591,7 +471591,7 @@
       },
       {
         "type": "paragraph",
-        "text": "خلال خمسة أسابيع من تقليل البروتين، احتاج الرجال النحيفون المشاركون في دراسة نُشرت في Nature Metabolism إلى طاقة أكبر للحفاظ على وزنهم، وارتفع مستوى هرمون FGF21 في الدم. أما قياس عدد السنوات التي يعيشونها من دون مرض أو معرفة طول أعمارهم فيتطلب متابعة أطول بكثير. [تجربة بشرية منشورة في Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
+        "text": "على مدى خمسة أسابيع، عدّل الباحثون حصص الطعام لمجموعة من الرجال النحفاء الأصحاء للحفاظ على ثبات وزنهم. وفي المجموعة التي حلّت فيها الكربوهيدرات محل جزء من البروتين، زادت الطاقة التي وفّرها الطعام في نهاية الأسبوع الخامس بنسبة 19% مقارنة ببداية الدراسة. وارتفع أيضًا مستوى هرمون FGF21 في الدم. يوضح هذا التعديل مقدار الطاقة اللازمة لتثبيت الوزن أثناء التجربة، ولا يبيّن عدد السنوات التي سيعيشها المشاركون بصحة جيدة. [تجربة بشرية منشورة في Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
       },
       {
         "type": "heading",
@@ -471718,7 +471718,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-15",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/protein-restriction-aging-nutrition-research.jpg",
       "alt": "Ilustración de legumbres, cereales, salmón y huevos junto a un reloj de arena y material científico",
@@ -471752,7 +471752,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Durante cinco semanas de restricción de proteínas, los hombres delgados de un estudio publicado en Nature Metabolism necesitaron más energía para mantener su peso y aumentaron sus niveles de FGF21 en sangre. Para saber cuántos años vivirían sin enfermedades o cuál sería su longevidad haría falta un seguimiento mucho más largo. [Ensayo en humanos publicado en Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
+        "text": "Durante cinco semanas, los investigadores ajustaron las raciones de hombres delgados y sanos para mantener estable su peso. En el grupo que sustituyó parte de las proteínas por hidratos de carbono, al final de la quinta semana el aporte energético superaba en un 19 % al inicial. También aumentó la concentración de la hormona FGF21 en la sangre. El ajuste indica cuánta energía hizo falta para mantener el peso durante el experimento. No permite calcular cuántos años vivirán los participantes con buena salud. [Ensayo en humanos publicado en Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
       },
       {
         "type": "heading",
@@ -471879,7 +471879,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-15",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/protein-restriction-aging-nutrition-research.jpg",
       "alt": "Illustration montrant des légumineuses, des céréales, du saumon et des œufs près d’un sablier et de matériel scientifique",
@@ -471913,7 +471913,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Pendant cinq semaines de restriction protéique, les hommes minces qui participaient à une étude publiée dans Nature Metabolism ont eu besoin de plus d’énergie pour maintenir leur poids. Leur taux sanguin de FGF21 a augmenté. Pour savoir combien d’années ils vivraient en bonne santé ou quelle serait leur longévité, il faudrait les suivre bien plus longtemps. [Essai chez l’humain publié dans Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
+        "text": "Pendant cinq semaines, les chercheurs ont ajusté les rations d’hommes minces en bonne santé pour maintenir leur poids. Dans le groupe où des glucides remplaçaient une partie des protéines, l’apport énergétique à la fin de la cinquième semaine dépassait de 19 % celui du début de l’étude. Le taux sanguin de l’hormone FGF21 a également augmenté. Cet ajustement renseigne sur l’énergie nécessaire pour garder un poids stable pendant l’expérience. Il ne permet pas d’estimer la durée de vie en bonne santé. [Essai chez l’humain publié dans Nature Metabolism](https://doi.org/10.1038/s42255-025-01236-7)"
       },
       {
         "type": "heading",
@@ -472041,7 +472041,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt.jpg",
       "alt": "رسم تصوري بألوان متغيرة وانعكاس جمجمة رمزي لتغير الإدراك",
@@ -472051,7 +472051,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "قد تغير المواد المهلوسة المخلة بالإدراك الإحساس والوجدان والزمن والشعور بالذات بعمق. وينتمي LSD والسيلوسيبين وDMT إلى مجموعة تسمى المهلوسات الكلاسيكية السيروتونينية. وتتيح تأثيراتها دراسة علاقة الوعي بنشاط الدماغ، لكنها تحمل مخاطر صحية، ولا يمكن نقل نتائج التجارب الخاضعة للإشراف مباشرة إلى الاستخدام خارجها. [NIDA · المهلوسات والمواد المسببة للانفصال عن الواقع](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Nichols · مراجعة عن المهلوسات](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+        "text": "قد يشعر الشخص تحت تأثير المهلوسات بأن الوقت يمر أسرع أو أبطأ من المعتاد. وقد يتغير أيضًا إدراكه لما حوله ومشاعره وإحساسه بذاته. وينتمي كل من LSD والسيلوسيبين وDMT إلى المهلوسات الكلاسيكية التي تؤثر في نظام السيروتونين. ويدرس الباحثون آثارها لفهم العلاقة بين نشاط الدماغ والتجربة الواعية. ولا تثبت الدراسات التي تُجرى تحت إشراف متخصصين على متطوعين مختارين أن تناول هذه المواد بلا إشراف آمن. [NIDA · المهلوسات والمواد المسببة للانفصال عن الواقع](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Nichols · مراجعة عن المهلوسات](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
       },
       {
         "type": "heading",
@@ -472215,7 +472215,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt.jpg",
       "alt": "Ilustración psicodélica conceptual con colores distorsionados y un reflejo simbólico de calavera",
@@ -472225,7 +472225,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Los psicodélicos pueden cambiar profundamente la percepción, la emoción, el tiempo y el sentido del yo. LSD, psilocibina y DMT pertenecen a los psicodélicos serotoninérgicos clásicos. Sus efectos permiten investigar la relación entre experiencia consciente y actividad cerebral. También entrañan riesgos, y los experimentos supervisados no equivalen al consumo sin supervisión. [NIDA · Sustancias psicodélicas y disociativas](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Nichols · Revisión sobre psicodélicos](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+        "text": "Bajo los efectos de los psicodélicos, el tiempo puede parecer más lento o más rápido. También pueden cambiar las percepciones, las emociones y el sentido de la propia identidad. El LSD, la psilocibina y la DMT son psicodélicos serotoninérgicos clásicos. Sus efectos permiten estudiar la relación entre la actividad cerebral y la experiencia consciente. Los estudios con voluntarios seleccionados y bajo supervisión no demuestran que consumir estas sustancias sin supervisión sea seguro. [NIDA · Sustancias psicodélicas y disociativas](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Nichols · Revisión sobre psicodélicos](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
       },
       {
         "type": "heading",
@@ -472389,7 +472389,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/psychedelics-brain-consciousness-lsd-psilocybin-dmt.jpg",
       "alt": "Illustration psychédélique conceptuelle avec couleurs déformées et reflet symbolique de crâne",
@@ -472399,7 +472399,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Les psychédéliques peuvent modifier profondément la perception, les émotions, le temps et le sentiment de soi. LSD, psilocybine et DMT appartiennent aux psychédéliques classiques sérotoninergiques. Ils permettent d’étudier les relations entre expérience consciente et activité cérébrale. Ils présentent aussi des risques, et les résultats d’expériences encadrées ne se transposent pas directement à un usage sans supervision. [NIDA · Psychédéliques et substances dissociatives](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Nichols · Synthèse sur les psychédéliques](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
+        "text": "Sous l’effet des psychédéliques, le temps peut sembler passer plus vite ou plus lentement. Les perceptions, les émotions et le sentiment d’identité peuvent aussi changer. Le LSD, la psilocybine et la DMT sont des psychédéliques sérotoninergiques classiques. Les chercheurs étudient leurs effets pour comprendre les liens entre activité cérébrale et expérience consciente. Les essais encadrés menés auprès de volontaires sélectionnés ne permettent pas de conclure qu’une consommation sans surveillance est sans danger. [NIDA · Psychédéliques et substances dissociatives](https://nida.nih.gov/research-topics/psychedelic-dissociative-drugs) [Nichols · Synthèse sur les psychédéliques](https://pubmed.ncbi.nlm.nih.gov/26841800/)"
       },
       {
         "type": "heading",
@@ -483409,7 +483409,7 @@
       },
       {
         "type": "paragraph",
-        "text": "العضيات نماذج منظمة تشبه أجزاء من نسيج الشبكية. يستخدم المعهد الوطني للعيون عضيات مشتقة من خلايا جذعية بشرية وفأرية لدراسة المرض ونقل الجينات. تتيح الوصول التجريبي إلى نسيج يصعب دراسته، لكنها ليست عيوناً كاملة بدورة دموية طبيعية وتفاعلات مناعية واتصال وظيفي بدماغ إنسان. [المعهد الوطني للعيون: عضيات الشبكية وأبحاث AAV](https://www.nei.nih.gov/research-and-training/research-labs-and-branches/ocular-gene-therapy-core)"
+        "text": "العضيّ الشبكي بنية صغيرة ينمّيها الباحثون من خلايا جذعية وتحاكي بعض خصائص شبكية العين. ويستخدم المعهد الوطني الأمريكي للعيون نماذج من هذا النوع مصدرها خلايا بشرية أو خلايا فئران لاختبار قدرة ناقل فيروسي على إيصال مادة وراثية. ويمكن للباحثين تحديد الخلايا التي تلقتها. لكن النموذج غير متصل بدماغ إنسان، ولذلك لا تكشف التجربة وحدها ما قد يراه المريض. [المعهد الوطني للعيون: عضيات الشبكية وأبحاث AAV](https://www.nei.nih.gov/research-and-training/research-labs-and-branches/ocular-gene-therapy-core)"
       },
       {
         "type": "heading",
@@ -483602,7 +483602,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Los organoides son modelos estructurados que se parecen a partes del tejido retiniano. El National Eye Institute utiliza organoides derivados de células madre humanas y de ratón para estudiar enfermedades y transferencia génica. Permiten acceder a tejidos difíciles de investigar. Siguen siendo modelos, no ojos completos con circulación normal, interacción inmunitaria y conexión funcional al cerebro de una persona. [National Eye Institute: organoides de retina e investigación AAV](https://www.nei.nih.gov/research-and-training/research-labs-and-branches/ocular-gene-therapy-core)"
+        "text": "Un organoide de retina es una pequeña estructura cultivada a partir de células madre que reproduce algunos rasgos de la retina. En el Instituto Nacional del Ojo de Estados Unidos se utilizan organoides de células humanas o de ratón para estudiar cómo un vector viral transporta material genético. Se puede observar qué células lo reciben. Como el organoide carece de conexión con el cerebro de una persona, el experimento por sí solo no revela qué vería un paciente. [National Eye Institute: organoides de retina e investigación AAV](https://www.nei.nih.gov/research-and-training/research-labs-and-branches/ocular-gene-therapy-core)"
       },
       {
         "type": "heading",
@@ -483795,7 +483795,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les organoïdes sont des modèles structurés ressemblant à certaines parties de la rétine. Le National Eye Institute emploie des organoïdes issus de cellules souches humaines ou murines pour étudier les maladies et le transfert de gènes. Ils donnent accès à un tissu difficile à étudier, mais ne constituent pas des yeux complets avec circulation normale, interactions immunitaires et connexion fonctionnelle au cerveau humain. [National Eye Institute : organoïdes rétiniens et recherche AAV](https://www.nei.nih.gov/research-and-training/research-labs-and-branches/ocular-gene-therapy-core)"
+        "text": "Un organoïde rétinien est une petite structure cultivée à partir de cellules souches qui reproduit certains traits de la rétine. Au National Eye Institute américain, des chercheurs utilisent des organoïdes issus de cellules humaines ou de souris pour tester le transfert de matériel génétique par un vecteur viral. Ils peuvent observer quelles cellules le reçoivent. En l’absence de connexion au cerveau d’une personne, cette expérience ne suffit pas à déterminer ce que verrait un patient. [National Eye Institute : organoïdes rétiniens et recherche AAV](https://www.nei.nih.gov/research-and-training/research-labs-and-branches/ocular-gene-therapy-core)"
       },
       {
         "type": "heading",
@@ -569285,7 +569285,7 @@
       },
       {
         "type": "paragraph",
-        "text": "شارك 28 شخصاً، منهم 16 في مجموعة سليمة و12 لديهم أعراض أرق. واستُبعد تسجيلان بسبب التشويش. خضع الجميع لتحفيز وهمي في الليلة الأولى وموجات فوق صوتية فعلية في الثانية. وصنّف مختص مراحل النوم. وارتفعت حصة نوم حركة العين السريعة من 16.3٪ إلى 20.9٪، أي 4.6 نقاط مئوية. ولم ترصد الدراسة تغيراً معنوياً في كفاءة النوم الإجمالية أو الاستيقاظ. [منهج الدراسة وجداول النتائج](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "ضمّت الدراسة 16 متطوعًا سليمًا و12 شخصًا لديهم أعراض أرق. وأفسد التشويش تسجيلين، فشمل التحليل بيانات 26 شخصًا. وقيّم اختصاصي النوم تسجيلات الليلة الأولى التي استُخدم فيها تحفيز وهمي والليلة الثانية التي استُخدمت فيها الموجات فوق الصوتية فعليًا. ارتفعت حصة نوم حركة العين السريعة من 16.3% إلى 20.9%، بفارق 4.6 نقاط مئوية. وحُسبت النسبة من وقت النوم الفعلي بعد استبعاد فترات اليقظة في السرير. ولم ترصد الدراسة تغيرًا ذا دلالة إحصائية في كفاءة النوم أو عدد مرات الاستيقاظ. [منهج الدراسة وجداول النتائج](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "table",
@@ -569421,7 +569421,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El estudio incluyó a 28 personas, 16 en el grupo sano y 12 con síntomas de insomnio. Dos registros tenían demasiado ruido y se descartaron. Todos pasaron por una noche de estimulación simulada y otra con ultrasonidos activos, en ese orden. Un especialista clasificó las fases. La proporción en REM subió del 16,3 % al 20,9 %, es decir, 4,6 puntos porcentuales. No se detectaron cambios significativos en la eficiencia general ni en los despertares. [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "Participaron 16 voluntarios sanos y 12 personas con síntomas de insomnio. Las interferencias inutilizaron dos registros, por lo que se analizaron los datos de 26 personas. Un especialista evaluó los registros de la primera noche con estimulación simulada y de la segunda con ultrasonidos activos. La proporción de sueño REM pasó del 16,3 % al 20,9 %, una diferencia de 4,6 puntos porcentuales. El cálculo excluye el tiempo que los participantes pasaron despiertos en la cama. El estudio no detectó cambios significativos en la eficiencia del sueño ni en el número de despertares. [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "table",
@@ -569557,7 +569557,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les chercheurs ont recruté 28 personnes, dont 16 dans le groupe en bonne santé et 12 avec des symptômes d’insomnie. Deux enregistrements trop bruités ont été écartés. La première nuit servait de comparaison avec une stimulation simulée. La seconde comportait des ultrasons actifs. Un spécialiste a classé les phases du sommeil. La part du sommeil paradoxal a progressé de 16,3 % à 20,9 %, soit 4,6 points. L’efficacité globale du sommeil et les réveils n’ont pas changé de façon significative. [Méthodes et tableaux de résultats](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+        "text": "L’équipe a recruté 16 volontaires en bonne santé et 12 personnes présentant des symptômes d’insomnie. Deux enregistrements trop perturbés par des parasites ont ramené l’effectif analysé à 26 personnes. Un spécialiste a évalué les tracés de la première nuit avec stimulation simulée et de la seconde avec ultrasons actifs. La part du sommeil paradoxal est passée de 16,3 % à 20,9 %, soit 4,6 points de pourcentage de plus. Le calcul porte sur le temps de sommeil et exclut les périodes d’éveil au lit. L’étude n’a décelé aucun changement significatif de l’efficacité du sommeil ni du nombre de réveils. [Méthodes et tableaux de résultats](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
       },
       {
         "type": "table",

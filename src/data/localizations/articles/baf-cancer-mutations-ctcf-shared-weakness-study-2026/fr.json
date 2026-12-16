@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-08",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg",
     "alt": "Illustration scientifique IA de cellules tumorales, distincte des images de l’étude BAF",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’équipe a perturbé BAF par suppression d’ARID1A et inhibition pharmacologique dans des systèmes expérimentaux de mammifères. Elle a étudié accessibilité de la chromatine, fixation des protéines et contacts tridimensionnels. L’observation centrale est un accès accru aux sites de CTCF après perte de fonction de BAF. Perturber les partenaires supposés permettait de tester leur nécessité, au-delà d’une simple présence simultanée. [Nature · Complexes SWI/SNF, CTCF et cohésine](https://www.nature.com/articles/s41586-026-11197-w)"
+      "text": "L’équipe a comparé des cellules de lymphome et de cancer du sein avec et sans délétion touchant ARID1A, un gène qui code un composant du complexe BAF. Après la délétion, davantage de protéine CTCF se fixait aux régions de l’ADN devenues accessibles. Cette augmentation était plus marquée dans la lignée de lymphome. Un mécanisme commun peut donc se manifester avec une intensité différente selon les cellules. [Nature · Complexes SWI/SNF, CTCF et cohésine](https://www.nature.com/articles/s41586-026-11197-w)"
     },
     {
       "type": "heading",

@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-08",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg",
     "alt": "Ilustración científica de IA de células tumorales, ajena a las imágenes del estudio BAF",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El equipo alteró BAF mediante eliminación de ARID1A e inhibición farmacológica en sistemas experimentales de mamíferos. Examinó accesibilidad de cromatina, unión de proteínas y contactos tridimensionales. El hallazgo central fue mayor acceso a sitios de CTCF tras perder función BAF. Perturbar los posibles socios permitió comprobar su necesidad para los cambios, en vez de observar únicamente su coexistencia. [Nature · Complejos SWI/SNF, CTCF y cohesina](https://www.nature.com/articles/s41586-026-11197-w)"
+      "text": "El equipo comparó células de linfoma y de cáncer de mama con y sin una deleción que afectaba a ARID1A, un gen que codifica una parte del complejo BAF. Tras la deleción, una mayor cantidad de proteína CTCF se unió a las regiones del ADN que se habían vuelto accesibles. El aumento fue mayor en la línea celular de linfoma. Un mecanismo compartido puede así manifestarse con distinta intensidad según las células. [Nature · Complejos SWI/SNF, CTCF y cohesina](https://www.nature.com/articles/s41586-026-11197-w)"
     },
     {
       "type": "heading",

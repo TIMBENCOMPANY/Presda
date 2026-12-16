@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-07",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg",
     "alt": "Ilustración generada con IA de un sistema Accuray Helix y un profesional junto a la bandera marroquí",
@@ -72,7 +72,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Accuray anuncia tiempos de haz activo de apenas dos minutos. Eso mide únicamente la emisión de radiación terapéutica. La cita incluye posicionamiento, imágenes y comprobaciones de alineación y seguridad. Su duración depende del plan y del proceso. Es una afirmación de rendimiento del fabricante, no una medición publicada de cada primera sesión ni de todo el tratamiento oncológico. [Accuray · Características del sistema Helix](https://www.accuray.com/helix/) [NCI · Radioterapia externa](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
+      "text": "Los dos minutos que anuncia Accuray corresponden al tiempo mínimo de irradiación. Antes, el equipo debe colocar al paciente, obtener imágenes y comprobar la alineación. Para organizar el transporte conviene preguntar a la clínica cuánto tiempo hay que reservar desde la llegada hasta la salida. La cifra del fabricante no responde a esa pregunta. [Accuray · Características del sistema Helix](https://www.accuray.com/helix/) [NCI · Radioterapia externa](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
     },
     {
       "type": "paragraph",
