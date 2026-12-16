@@ -5,8 +5,8 @@ export const newsSportNov12Articles: Article[] = [
     "slug": "jensen-huang-resigns-nvidia-ceo-colette-kress",
     "title": "Jensen Huang resigned and returned as NVIDIA CEO in November 2026",
     "seoTitle": "Jensen Huang resigned and returned as NVIDIA CEO in November 2026",
-    "metaDescription": "Jensen Huang resigned in November 2026, then returned on November 23. This updated report distinguishes the earlier transition from NVIDIA’s current leadership.",
-    "excerpt": "Jensen Huang resigned in November 2026, then returned on November 23. This updated report distinguishes the earlier transition from NVIDIA’s current leadership.",
+    "metaDescription": "NVIDIA’s board reinstated Jensen Huang on November 22, 2026 and announced the decision the next day. Colette Kress had served as interim CEO.",
+    "excerpt": "NVIDIA’s board reinstated Jensen Huang on November 22, 2026 and announced the decision the next day. Colette Kress had served as interim CEO.",
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-12",
@@ -25,7 +25,7 @@ export const newsSportNov12Articles: Article[] = [
       "Business"
     ],
     "content": [
-    "Update, December 8, 2026: NVIDIA announced on November 23 that Jensen Huang had been reinstated as president, chief executive and a board director, effective immediately. Colette Kress remains chief financial officer and Harvey C. Jones remains board chair. The resignation and interim appointment described below are the earlier November 11–12 events, not the current leadership arrangement. [NVIDIA: November 23 reinstatement](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)",
+      "NVIDIA’s board reinstated Jensen Huang as president, CEO and director on November 22, 2026. The decision took effect that day. The company announced it on November 23. This account follows the earlier resignation and the interim appointment of CFO Colette Kress. [NVIDIA, Form 8-K for November 22](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) [NVIDIA: November 23 reinstatement](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)",
       "NVIDIA announced on November 12, 2026, that co-founder Jensen Huang had resigned as chief executive, president and board member. The company’s Form 8-K says directors accepted his resignation with immediate effect on November 11. The change ends a 33-year tenure dating back to NVIDIA’s founding in 1993. The board appointed finance chief Colette Kress interim CEO and opened a search for a permanent successor. [NVIDIA Form 8-K and transition release](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)",
       "## What the board confirmed about the investigation",
       "On November 8, NVIDIA said an independent committee of directors would examine reports that Huang had been targeted by a foreign intelligence effort. The board said at the time that it had no reason to believe U.S. national security or NVIDIA secrets had been compromised. That was the board’s assessment when it announced the inquiry. Its public statement left the underlying allegations to be investigated. [NVIDIA board statement, November 8](https://investor.nvidia.com/news/press-release-details/2026/Statement-from-NVIDIA-Board-of-Directors/default.aspx)",
@@ -34,11 +34,14 @@ export const newsSportNov12Articles: Article[] = [
       "## Kress takes charge while the board searches",
       "Kress has run NVIDIA’s finance organization since 2013. She keeps her job as chief financial officer during the interim appointment. Directors also appointed Harvey C. Jones, a board member since 1993, as chair. The company said it would consider candidates from inside and outside NVIDIA for the permanent CEO post. [NVIDIA Form 8-K and transition release](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)",
       "## What comes next for NVIDIA?",
-      "The November 12 announcement scheduled fiscal third-quarter results for November 17 and described an interim leadership arrangement. NVIDIA’s subsequent November 23 announcement reinstated Huang. The earlier announcement records what the board said at that stage; it does not establish who leads the company now. [NVIDIA: November 23 reinstatement](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)",
+      "Two dates appear in the public record because the filing records the vote and the press release records the announcement. Our [report on Huang’s return](/articles/jensen-huang-reinstated-nvidia-ceo-november-2026/) covers the board’s subsequent disclosures. [NVIDIA, Form 8-K for November 22](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)",
       "Related reading · [NVIDIA and Meta’s AI partnership](/articles/nvidia-meta-three-billion-investment-muse-ai-partnership/)."
     ],
     "references": [
-    {"name":"NVIDIA: November 23 reinstatement","url":"https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"},
+      {
+        "name": "NVIDIA: November 23 reinstatement",
+        "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/"
+      },
       {
         "name": "NVIDIA Form 8-K and transition release",
         "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm"
@@ -50,6 +53,10 @@ export const newsSportNov12Articles: Article[] = [
       {
         "name": "NVIDIA independent directors’ statement, November 10",
         "url": "https://nvidianews.nvidia.com/news/statement-from-the-independent-members-of-the-nvidia-board"
+      },
+      {
+        "name": "NVIDIA, Form 8-K for November 22",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
       }
     ],
     "relatedSlugs": [

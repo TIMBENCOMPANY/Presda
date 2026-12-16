@@ -9,26 +9,23 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "Avicii: vida, música y muerte de una leyenda del EDM",
+  "title": "Avicii y la música de Tim Bergling",
   "excerpt": "De Levels y Wake Me Up a los problemas de Tim Bergling con las giras y la salud: la historia de Avicii, su muerte en Omán a los 28 años y el legado que dejó.",
   "headlineHighlights": {
     "red": "Avicii",
-    "gold": "leyenda del EDM"
+    "gold": "Tim Bergling"
   },
-  "seoTitle": "Avicii: vida, música, muerte y legado de Tim Bergling",
+  "seoTitle": "Avicii y la música de Tim Bergling",
   "description": "Conoce la historia de Avicii: sus grandes canciones, el abandono de las giras, su muerte en Omán y el legado musical y humano de Tim Bergling.",
   "keywords": [
-    "Avicii biografía",
-    "Tim Bergling",
-    "muerte de Avicii",
-    "canciones de Avicii",
-    "Fundación Tim Bergling"
+    "Avicii",
+    "Tim Bergling"
   ],
-  "searchIntent": "Conocer la trayectoria de Avicii, sus canciones, los motivos para dejar las giras, los hechos confirmados sobre su muerte y su legado.",
+  "searchIntent": "Avicii y la música de Tim Bergling",
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-07",
-  "updatedAt": "2026-09-07",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/avicii-life-music-death-tim-bergling.jpg",
     "alt": "Avicii actuando al anochecer ante las luces de un festival y una multitud"
@@ -128,7 +125,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Relatos posteriores de fuentes fiables identificaron su muerte como un suicidio. PRESDA no incluye detalles gráficos porque la relevancia pública de esta historia está en la salud mental, la presión y el coste humano que puede esconder un éxito extraordinario."
+      "text": "Tim Bergling murió por suicidio. Lo ocurrido durante sus giras no basta para explicar su muerte. [Fundación Tim Bergling](https://www.timberglingfoundation.org/aktuellt/minnesplatsen-fr-tim-avicii-bergling-invigs-den-1-september)"
     },
     {
       "type": "paragraph",
@@ -164,7 +161,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Su familia creó después la Fundación Tim Bergling en su memoria."
+      "text": "En 2019, sus padres, Klas Bergling y Anki Lidén, crearon la Fundación Tim Bergling. [Historia de la fundación](https://www.timberglingfoundation.org/stiftelsen)"
     },
     {
       "type": "paragraph",
@@ -184,23 +181,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Pero su historia también representa el coste humano que puede haber detrás de un éxito excepcional."
-    },
-    {
-      "type": "paragraph",
-      "text": "Tim Bergling alcanzó la fama mundial antes de cumplir 30 años, sin que eso lo protegiera de la enfermedad física, la presión o el sufrimiento emocional."
-    },
-    {
-      "type": "paragraph",
-      "text": "Su carrera fue breve."
-    },
-    {
-      "type": "paragraph",
-      "text": "Su influencia no lo fue."
-    },
-    {
-      "type": "paragraph",
-      "text": "Años después de su muerte, las melodías de Avicii siguen llenando festivales, listas de reproducción y estadios de todo el mundo. La historia de la persona que las creó continúa recordándonos que el éxito y el bienestar no son lo mismo."
+      "text": "Si estás pensando en el suicidio, habla con alguien de confianza o [busca una línea de ayuda en tu país](https://findahelpline.com/). Si corres peligro inmediato, llama a los servicios de emergencia."
     }
   ],
   "sources": [

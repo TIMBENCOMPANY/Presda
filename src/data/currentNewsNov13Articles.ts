@@ -71,35 +71,35 @@ export const currentNewsNov13Articles: Article[] = [
   {
     "id": "446",
     "slug": "spacex-tesla-merger-talks-november-2026",
-    "title": "SpaceX and Tesla merger talks advance, Bloomberg reports",
-    "seoTitle": "SpaceX and Tesla merger talks: What Bloomberg reported",
-    "metaDescription": "Bloomberg reports progress in private merger talks between SpaceX and Tesla, with December and early 2027 discussed as possible announcement windows.",
-    "excerpt": "Bloomberg reports progress in private merger talks between SpaceX and Tesla, with December and early 2027 discussed as possible announcement windows.",
+    "title": "SpaceX and Tesla end merger talks over valuation and other terms",
+    "seoTitle": "SpaceX and Tesla end merger talks over valuation and other terms",
+    "metaDescription": "In December 7 filings, SpaceX and Tesla said their committees could not agree on the terms of a combination, including how to value the businesses.",
+    "excerpt": "In December 7 filings, SpaceX and Tesla said their committees could not agree on the terms of a combination, including how to value the businesses.",
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-13",
-    "lastUpdated": "2026-11-13",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/spacex-tesla-elon-musk-merger-illustration.jpg",
     "coverAlt": "Illustrated portrait of Elon Musk between SpaceX and Tesla signs",
     "headlineHighlights": {
-      "red": "merger talks",
-      "gold": "Bloomberg reports"
+      "red": "SpaceX and Tesla",
+      "gold": "end merger talks"
     },
     "tags": [
       "merger talks",
       "Business"
     ],
     "content": [
-      "SpaceX and Tesla have made progress in private negotiations over a possible merger, Bloomberg reported on November 12, citing people familiar with the talks. Those people said an announcement could come as early as December 2026, while early 2027 was also discussed. The report describes negotiations. It gives no signed agreement, final price or closing date. [Bloomberg: November merger talks](https://news.bloomberglaw.com/mergers-and-acquisitions/spacex-and-tesla-talks-on-record-merger-are-said-to-progress)",
-      "## What was known before November",
-      "Elon Musk had already publicly entertained the possibility in October. Axios reported that the two companies had formed special committees to discuss a transaction. That earlier step gave the idea a formal route to discussion. November’s reporting adds a possible timetable, based on unnamed sources, while leaving the outcome open. [Axios: October committee formation](https://www.axios.com/2026/10/21/tesla-spacex-merger-elon-musk)",
+      "SpaceX and Tesla ended their merger discussions on December 7, 2026. Tesla told the US Securities and Exchange Commission that the two special committees could not settle the terms, including valuation. SpaceX separately announced that it had stopped evaluating the combination. [Tesla, December 7 Form 8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm) [SpaceX, December 7 statement](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/)",
+      "## How the talks developed",
+      "In October, Axios reported that the companies had set up special committees. On November 12, Bloomberg reported progress and suggested an announcement might come in December or early 2027. Those dates came from people familiar with the talks. Neither company had committed to that timetable. [Axios: October committee formation](https://www.axios.com/2026/10/21/tesla-spacex-merger-elon-musk) [Bloomberg: November merger talks](https://news.bloomberglaw.com/mergers-and-acquisitions/spacex-and-tesla-talks-on-record-merger-are-said-to-progress)",
       "### Why governance matters",
       "Tesla sells vehicles and energy products, while SpaceX operates launch services and the Starlink satellite network. A combination would put those businesses under one corporate structure. Musk’s leadership of both companies makes the terms especially important. Investors would need to know how the businesses are valued and how each board evaluates a transaction involving the same chief executive. [Associated Press: The businesses and ownership questions](https://apnews.com/article/e828348887c5855c22cb2be5c83beb46)",
-      "## What would establish a deal?",
-      "A joint announcement or a filing disclosing a definitive agreement would mark a different stage from the talks Bloomberg described. It could show the proposed structure, what shareholders would receive and which approvals the companies expect to seek. The date of an announcement, if one comes, would also be separate from the date a merger actually closes.",
+      "## What changed on December 7",
+      "Tesla dissolved its special committee and ended the engagements of the advisers working for it. That distinction matters for investors reading the November report. The companies ended the negotiations themselves. There was no agreed transaction awaiting a closing date. [Tesla, December 7 Form 8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm)",
       "## Tesla’s market context",
       "Tesla’s vehicle business faces competition independently of the talks. PRESDA has covered [BYD overtaking Tesla in annual battery-electric sales](/articles/byd-overtakes-tesla-annual-bev-sales/), a measure of competition in one part of the business that a combined company would inherit."
     ],
@@ -115,6 +115,14 @@ export const currentNewsNov13Articles: Article[] = [
       {
         "name": "Associated Press: The businesses and ownership questions",
         "url": "https://apnews.com/article/e828348887c5855c22cb2be5c83beb46"
+      },
+      {
+        "name": "Tesla, December 7 Form 8-K",
+        "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+      },
+      {
+        "name": "SpaceX, December 7 statement",
+        "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/"
       }
     ],
     "relatedSlugs": [
@@ -122,12 +130,12 @@ export const currentNewsNov13Articles: Article[] = [
     ],
     "faq": [
       {
-        "question": "Have SpaceX and Tesla announced a merger agreement?",
-        "answer": "Bloomberg reported private talks on November 12. Its report did not establish a signed deal."
+        "question": "Did the companies agree on a price?",
+        "answer": "Tesla identified valuation as one of the unresolved issues."
       },
       {
-        "question": "When could an announcement come?",
-        "answer": "Bloomberg’s sources discussed December 2026 and early 2027 as possible windows."
+        "question": "What happened to Tesla’s special committee?",
+        "answer": "Tesla dissolved it and ended its advisers’ engagements."
       }
     ],
     "readingTime": "2 min read"

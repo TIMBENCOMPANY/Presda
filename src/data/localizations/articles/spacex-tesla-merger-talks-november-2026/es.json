@@ -9,23 +9,23 @@
     "reviewedAt": "2026-11-13",
     "terminologyChecked": true
   },
-  "title": "SpaceX y Tesla avanzan en las conversaciones de fusión, según Bloomberg",
-  "seoTitle": "Fusión de SpaceX y Tesla: qué ha publicado Bloomberg",
-  "description": "Bloomberg informa de avances en las conversaciones de fusión entre SpaceX y Tesla. Se barajan diciembre y principios de 2027 para un anuncio.",
-  "excerpt": "Bloomberg informa de avances en las conversaciones de fusión entre SpaceX y Tesla. Se barajan diciembre y principios de 2027 para un anuncio.",
+  "title": "SpaceX y Tesla ponen fin a las negociaciones de fusión",
+  "seoTitle": "SpaceX y Tesla ponen fin a las negociaciones de fusión",
+  "description": "El 7 de diciembre de 2026, SpaceX y Tesla anunciaron el fin de las negociaciones. Uno de los desacuerdos fue la valoración de las empresas.",
+  "excerpt": "El 7 de diciembre de 2026, SpaceX y Tesla anunciaron el fin de las negociaciones. Uno de los desacuerdos fue la valoración de las empresas.",
   "headlineHighlights": {
-    "red": "conversaciones de fusión",
-    "gold": "Bloomberg"
+    "red": "SpaceX y Tesla",
+    "gold": "fusión"
   },
   "keywords": [
-    "conversaciones de fusión",
-    "Bloomberg"
+    "SpaceX y Tesla",
+    "fusión"
   ],
-  "searchIntent": "Bloomberg informa de avances en las conversaciones de fusión entre SpaceX y Tesla. Se barajan diciembre y principios de 2027 para un anuncio.",
+  "searchIntent": "El 7 de diciembre de 2026, SpaceX y Tesla anunciaron el fin de las negociaciones. Uno de los desacuerdos fue la valoración de las empresas.",
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-13",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/spacex-tesla-elon-musk-merger-illustration.jpg",
     "alt": "Retrato ilustrado de Elon Musk entre los logotipos de SpaceX y Tesla",
@@ -35,15 +35,15 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "SpaceX y Tesla han avanzado en negociaciones privadas sobre una posible fusión, informó Bloomberg el 12 de noviembre, citando a personas al tanto de las conversaciones. Según esas fuentes, el anuncio podría llegar en diciembre de 2026, aunque también se ha hablado de principios de 2027. La información describe unas negociaciones sin anunciar un acuerdo firmado, un precio final ni una fecha de cierre. [Fuente: news.bloomberglaw.com](https://news.bloomberglaw.com/mergers-and-acquisitions/spacex-and-tesla-talks-on-record-merger-are-said-to-progress)"
+      "text": "SpaceX y Tesla dieron por terminadas las conversaciones el 7 de diciembre de 2026. Tesla comunicó al regulador bursátil estadounidense que los comités especiales de ambas empresas no lograron acordar las condiciones, entre ellas la valoración. SpaceX anunció por separado que había dejado de estudiar la operación. [Tesla, informe del 7 de diciembre a la SEC](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm) [SpaceX, comunicado del 7 de diciembre](https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/)"
     },
     {
       "type": "heading",
-      "text": "Qué se sabía antes de noviembre"
+      "text": "Cómo avanzaron las negociaciones"
     },
     {
       "type": "paragraph",
-      "text": "Elon Musk ya había planteado en público esa posibilidad en octubre. Axios informó de que ambas compañías habían constituido comités especiales para estudiar una transacción. Ese paso dio a las conversaciones un cauce formal. La información de noviembre añade un posible calendario, atribuido a fuentes anónimas, sin despejar el desenlace. [Fuente: www.axios.com](https://www.axios.com/2026/10/21/tesla-spacex-merger-elon-musk)"
+      "text": "En octubre, Axios informó de la creación de comités especiales. El 12 de noviembre, Bloomberg habló de avances y de un posible anuncio en diciembre o a principios de 2027. Las fechas procedían de personas cercanas a las negociaciones. Ninguna de las empresas se había comprometido a cumplir ese calendario. [Fuente: www.axios.com](https://www.axios.com/2026/10/21/tesla-spacex-merger-elon-musk) [Fuente: news.bloomberglaw.com](https://news.bloomberglaw.com/mergers-and-acquisitions/spacex-and-tesla-talks-on-record-merger-are-said-to-progress)"
     },
     {
       "type": "subheading",
@@ -55,11 +55,11 @@
     },
     {
       "type": "heading",
-      "text": "¿Qué confirmaría un acuerdo?"
+      "text": "Qué cambió el 7 de diciembre"
     },
     {
       "type": "paragraph",
-      "text": "Un comunicado conjunto o un documento regulatorio que revele un acuerdo definitivo marcaría una etapa distinta. Podría detallar la estructura propuesta, qué recibirían los accionistas y qué autorizaciones prevén solicitar las empresas. Si llega el anuncio, su fecha también será distinta de la del cierre efectivo."
+      "text": "Tesla disolvió su comité especial y puso fin a los contratos de sus asesores. La distinción importa para quienes consulten la noticia de noviembre. La negociación terminó antes de que hubiera una operación acordada y pendiente de cierre. [Tesla, informe del 7 de diciembre a la SEC](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm)"
     },
     {
       "type": "heading",
@@ -82,16 +82,24 @@
     {
       "label": "Fuente: apnews.com",
       "url": "https://apnews.com/article/e828348887c5855c22cb2be5c83beb46"
+    },
+    {
+      "label": "Tesla, informe del 7 de diciembre a la SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm"
+    },
+    {
+      "label": "SpaceX, comunicado del 7 de diciembre",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/"
     }
   ],
   "faq": [
     {
-      "question": "¿Han anunciado SpaceX y Tesla un acuerdo?",
-      "answer": "Bloomberg informó el 12 de noviembre de conversaciones privadas, sin confirmar la firma de un acuerdo."
+      "question": "¿Acordaron las empresas un precio?",
+      "answer": "Tesla señaló la valoración entre los puntos sin resolver."
     },
     {
-      "question": "¿Cuándo podría anunciarse?",
-      "answer": "Las fuentes de Bloomberg mencionaron diciembre de 2026 y principios de 2027 como posibles fechas."
+      "question": "¿Qué ocurrió con el comité especial de Tesla?",
+      "answer": "Tesla lo disolvió y dio por terminados los contratos de sus asesores."
     }
   ]
 }

@@ -11,17 +11,18 @@
   },
   "title": "Jensen Huang dejó la dirección de NVIDIA y volvió al cargo en noviembre de 2026",
   "seoTitle": "Jensen Huang dejó la dirección de NVIDIA y volvió al cargo en noviembre de 2026",
-  "description": "Jensen Huang dimitió en noviembre de 2026 y regresó el 23 de noviembre. Este informe distingue aquella transición de la dirección actual de NVIDIA.",
-  "excerpt": "Jensen Huang dimitió en noviembre de 2026 y regresó el 23 de noviembre. Este informe distingue aquella transición de la dirección actual de NVIDIA.",
+  "description": "El consejo de NVIDIA restituyó a Jensen Huang en el cargo el 22 de noviembre de 2026 y lo anunció al día siguiente. Colette Kress había ocupado el puesto de forma interina.",
+  "excerpt": "El consejo de NVIDIA restituyó a Jensen Huang en el cargo el 22 de noviembre de 2026 y lo anunció al día siguiente. Colette Kress había ocupado el puesto de forma interina.",
   "headlineHighlights": {
     "red": "Jensen Huang",
     "gold": "NVIDIA"
   },
   "keywords": [
-    "JENSEN HUANG",
-    "TRAS 33 AÑOS"
+    "Jensen Huang",
+    "NVIDIA",
+    "Colette Kress"
   ],
-  "searchIntent": "Jensen Huang dimitió en noviembre de 2026 y regresó el 23 de noviembre. Este informe distingue aquella transición de la dirección actual de NVIDIA.",
+  "searchIntent": "El consejo de NVIDIA restituyó a Jensen Huang en el cargo el 22 de noviembre de 2026 y lo anunció al día siguiente. Colette Kress había ocupado el puesto de forma interina.",
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-12",
@@ -35,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Actualización del 8 de diciembre de 2026: NVIDIA anunció el 23 de noviembre la reincorporación inmediata de Jensen Huang como presidente, consejero delegado y miembro del consejo. Colette Kress sigue como directora financiera y Harvey C. Jones como presidente del consejo. La dimisión y el nombramiento interino descritos a continuación corresponden a los hechos del 11 y 12 de noviembre, no a la dirección actual. [NVIDIA: reincorporación del 23 de noviembre](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
+      "text": "El 22 de noviembre de 2026 el consejo de NVIDIA restituyó a Jensen Huang como presidente, director ejecutivo y consejero con efecto inmediato. La empresa lo anunció el 23 de noviembre. Este artículo reconstruye la dimisión y el nombramiento interino de la directora financiera Colette Kress. [NVIDIA, informe a la SEC sobre el 22 de noviembre](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) [NVIDIA: 23 November 2026](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
     },
     {
       "type": "paragraph",
@@ -71,7 +72,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El comunicado del 12 de noviembre programaba los resultados del tercer trimestre fiscal para el 17 de noviembre y describía una dirección interina. El anuncio posterior del 23 de noviembre restituyó a Huang. El primer documento describe una etapa anterior, no la dirección actual. [NVIDIA](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/)"
+      "text": "Las dos fechas corresponden a la votación del consejo y al anuncio público. Nuestra [crónica del regreso de Huang](/articles/jensen-huang-reinstated-nvidia-ceo-november-2026/) recoge las explicaciones del consejo. [NVIDIA, informe a la SEC sobre el 22 de noviembre](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)"
     },
     {
       "type": "paragraph",
@@ -94,6 +95,10 @@
     {
       "label": "Fuente: nvidianews.nvidia.com",
       "url": "https://nvidianews.nvidia.com/news/statement-from-the-independent-members-of-the-nvidia-board"
+    },
+    {
+      "label": "NVIDIA, informe a la SEC sobre el 22 de noviembre",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm"
     }
   ],
   "faq": [

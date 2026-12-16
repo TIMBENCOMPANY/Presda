@@ -28858,19 +28858,19 @@ export const articles: Article[] = [
   {
     id: "028",
     slug: "avicii-life-music-death-tim-bergling",
-    title: "Avicii: The Life, Music and Tragic Death of an EDM Legend",
-    seoTitle: "Avicii: Life, Music, Death and the Story of Tim Bergling",
+    title: "Avicii and the Music of Tim Bergling",
+    seoTitle: "Avicii and the Music of Tim Bergling",
     metaDescription:
       "The story of Avicii: from Levels and Wake Me Up to Tim Bergling's struggles with touring and health, his death in Oman at 28, and the legacy he left behind.",
     headlineHighlights: {
       red: "Avicii",
-      gold: "EDM Legend"
+      gold: "Tim Bergling"
     },
     excerpt:
       "The story of Avicii: from Levels and Wake Me Up to Tim Bergling's struggles with touring and health, his death in Oman at 28, and the legacy he left behind.",
     category: "Paparazzi",
     date: "2026-09-07",
-    lastUpdated: "2026-09-07",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/avicii-life-music-death-tim-bergling.jpg",
     coverAlt: "Avicii performing at dusk before festival lights and a large crowd",
@@ -28899,7 +28899,7 @@ export const articles: Article[] = [
       "On April 20, he was found dead in Muscat. He was 28 years old.",
       "His death shocked the music industry and millions of fans around the world.",
       "His family later released a statement describing a deeply sensitive person who struggled with questions about meaning, happiness and life.",
-      "Subsequent authoritative accounts identified his death as suicide. PRESDA is not including graphic details because the public significance of the story is about mental health, pressure and the human cost that can sit behind extraordinary success.",
+      "Tim Bergling died by suicide. The events of his touring career alone cannot explain his death. [Tim Bergling Foundation](https://www.timberglingfoundation.org/aktuellt/minnesplatsen-fr-tim-avicii-bergling-invigs-den-1-september)",
       "The tragedy also intensified discussion about mental health, pressure and burnout within the entertainment industry.",
       "## The Music He Left Behind",
       "Avicii had already created an extraordinary catalogue before his death.",
@@ -28908,16 +28908,12 @@ export const articles: Article[] = [
       "After his death, collaborators completed music Bergling had been working on.",
       "The posthumous album TIM was released in 2019.",
       "## The Tim Bergling Foundation",
-      "His family later established the Tim Bergling Foundation in his memory.",
+      "In 2019, his parents Klas Bergling and Anki Lidén founded the Tim Bergling Foundation. [Foundation history](https://www.timberglingfoundation.org/stiftelsen)",
       "Its work has included mental-health and suicide-prevention initiatives, particularly involving young people.",
       "His name has also remained visible in Sweden through projects including Avicii Arena and the Avicii Experience in Stockholm.",
       "## More Than An EDM Star",
       "Avicii helped transform electronic dance music from a club and festival phenomenon into a central part of global pop culture.",
-      "But his story also represents the human cost that can exist behind extraordinary success.",
-      "Tim Bergling achieved worldwide fame before turning 30, yet fame did not protect him from physical illness, pressure or emotional suffering.",
-      "His career was short.",
-      "His influence was not.",
-      "Years after his death, Avicii's melodies continue to fill festivals, playlists and stadiums around the world, while the story of the person behind them remains an important reminder that success and wellbeing are not the same thing."
+      "If you are thinking about suicide, tell someone you trust or [find a helpline in your country](https://findahelpline.com/). In immediate danger, contact local emergency services."
     ],
     references: [
       {
@@ -29425,8 +29421,8 @@ export const articles: Article[] = [
   {
   "id": "002",
   "slug": "worlds-most-valuable-companies-in-2026",
-  "title": "Most Valuable Companies In The World 2026: Market Cap Ranking",
-  "seoTitle": "Most Valuable Companies in the World 2026 by Market Cap",
+  "title": "How Market Cap Works Across Ten Listed Companies in 2026",
+  "seoTitle": "How Market Cap Works Across Ten Listed Companies in 2026",
   "metaDescription": "How to read market-cap rankings in 2026 and compare ten listed-company business models, with valuation definitions, sources and limits.",
   "headlineHighlights": {
     "red": "Market Cap",
@@ -29500,7 +29496,7 @@ export const articles: Article[] = [
     "Technology"
   ],
   "readingTime": "9 min read",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-16",
   "faq": [
     {
       "question": "Which company is most valuable in 2026?",
@@ -30546,17 +30542,17 @@ export const articles: Article[] = [
   {
     "id": "008",
     "slug": "gta6-trailer-culture-shift",
-    "title": "GTA VI: Why The Biggest Game Of A Generation Became A Cultural Phenomenon",
-    "seoTitle": "GTA VI: Trailer Records, Pre-Launch Hype & Cultural Impact",
-    "metaDescription": "How GTA VI became a cultural phenomenon before launch: trailer records, GTA V sales and budget claims, with a link to the November 19 release report.",
+    "title": "GTA VI and the Cultural Phenomenon Before Launch",
+    "seoTitle": "GTA VI and the Cultural Phenomenon Before Launch",
+    "metaDescription": "A look back at trailer records, audience expectations and budget claims before GTA VI launched on November 19, 2026.",
     "headlineHighlights": {
       "red": "GTA VI",
       "gold": "Cultural Phenomenon"
     },
-    "excerpt": "GTA 6 is no longer just a sequel. It is a verified business, culture and technology event built on GTA V's 230M-plus sold-in legacy.",
+    "excerpt": "A look back at trailer records, audience expectations and budget claims before GTA VI launched on November 19, 2026.",
     "category": "Lifestyle",
     "date": "2026-05-21",
-    "lastUpdated": "2026-09-02",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/gta6-culture-moment-2026.webp",
     "coverAlt": "GTA 6 neon Vice City cinematic poster",
@@ -30626,7 +30622,7 @@ export const articles: Article[] = [
       "## Final Word",
       "GTA 6 became a cultural phenomenon before launch because it carries three decades of franchise memory and more than a decade of GTA V momentum. It has verified records, confirmed release plans, proven commercial lineage and a level of public attention most entertainment brands never reach.",
       "The responsible way to cover it is with excitement and discipline. The release date is confirmed. The platforms are confirmed. The Trailer 1 Guinness record is confirmed. GTA V's 230M-plus sold-in figure is confirmed. But the budget, launch revenue and long-term sales remain open questions until Rockstar, Take-Two or audited market sources verify them.",
-      "That tension is what makes GTA VI fascinating. It is already a spectacle. Now it has to become a game."
+      "Trailer views measured attention before release. Evaluating the launch requires separate evidence about sales, active players and the period each figure covers."
     ],
     "source": {
       "name": "PRESDA Lifestyle Coverage",
@@ -30684,12 +30680,12 @@ export const articles: Article[] = [
     "readingTime": "14 min read",
     "faq": [
       {
-        "question": "What is the GTA 6 release date?",
-        "answer": "Rockstar Games lists Grand Theft Auto VI as coming on November 19, 2026."
+        "question": "When did GTA VI launch?",
+        "answer": "Rockstar announced the release on November 19, 2026."
       },
       {
-        "question": "What platforms is GTA 6 launching on?",
-        "answer": "The confirmed launch platforms are PlayStation 5 and Xbox Series X|S. No official PC release date had been announced as of September 2, 2026."
+        "question": "What were the launch platforms?",
+        "answer": "PlayStation 5 and Xbox Series X|S."
       },
       {
         "question": "How much does GTA 6 cost?",
@@ -33173,7 +33169,7 @@ export const articles: Article[] = [
       "Editorial illustration of an Ethiopian emperor receiving tribute in a richly decorated highland court",
     homepageImagePosition: "50% 50%",
     content: [
-      "The Ethiopian Empire was a monarchy in the Horn of Africa, conventionally dated from Yekuno Amlak’s accession in 1270 to Haile Selassie’s overthrow in 1974. Italy occupied Ethiopia from 1936 to 1941, but the occupation was relatively brief and followed a long history of Ethiopian sovereignty, state-building and resistance. [Library of Congress: Ethiopia](https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf)",
+      "The Ethiopian Empire’s conventional starting date, 1270, marks the accession of Yekuno Amlak and the rise of the Solomonic dynasty. Two dates mark its end. The military deposed Haile Selassie in September 1974 and formally abolished the monarchy in March 1975. These dates describe a political institution. Ethiopia’s history stretches back much further. [Library of Congress: Ethiopia](https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf) [Historical chronology, March 1975](https://www.cia.gov/readingroom/docs/CIA-RDP79-01051A000800010004-5.pdf#page=74)",
       "Its history reaches back to [Aksum](/articles/kingdom-aksum-africa-trade-faith/), yet Aksum and the later Ethiopian Empire were different political formations. Aksum was a first-millennium kingdom centered in northern Ethiopia and Eritrea. The medieval and modern empire emerged through new dynasties, capitals, military systems and relationships among Christian highland societies, Muslim states and peoples speaking many languages. The distinction matters because continuity existed, but no single state ruled the same territory for 2,000 years.",
       "## AKSUM AND THE ROOTS OF CHRISTIAN ETHIOPIA",
       "Aksum flourished from roughly the first century BCE into the first millennium CE, controlling Red Sea trade and maintaining links with Arabia, the eastern Mediterranean and the Nile world. Its rulers minted coins, erected monumental stelae and adopted Christianity in the fourth century under King Ezana. Aksum's decline shifted political power southward and inland, but Christian institutions, Ge'ez literature and memories of Aksum remained powerful resources for later rulers. Archaeology and written traditions point to both continuity and transformation rather than an unbroken imperial government. [Smithsonian Libraries: Foundations of an African civilisation](https://www.si.edu/object/siris_sil_993207)",

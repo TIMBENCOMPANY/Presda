@@ -18034,15 +18034,15 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "609",
     "slug": "kanye-west-bianca-censori-reported-december-vow-renewal-2026",
-    "title": "Kanye West and Bianca Censori Reportedly Plan a December Vow Renewal",
-    "seoTitle": "Kanye West and Bianca Censori: Reported December Vow Renewal",
+    "title": "Kanye West and Bianca Censori Vow Renewal Claim Traces to One Caller",
+    "seoTitle": "Kanye West and Bianca Censori Vow Renewal Claim Traces to One Caller",
     "seoTitleAbsolute": true,
     "metaDescription": "A radio caller identifying herself as Bianca Censori’s relative prompted reports of a December 2026 vow renewal with Ye. What is reported and still unconfirmed.",
     "excerpt": "A radio caller identifying herself as Bianca Censori’s relative prompted reports of a December 2026 vow renewal with Ye. What is reported and still unconfirmed.",
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-27",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -18060,31 +18060,18 @@ export const newsNov15Articles: Article[] = [
     ],
     "content": [
       "Kanye West and Bianca Censori are reportedly considering a December 2026 vow renewal, following a radio caller’s claim that relatives were preparing to travel for a celebration. The caller, identified as Kelly, described herself as connected to Censori’s family. Reports of her comments do not amount to a direct announcement by the couple. [Us Weekly, November 27, 2026: attributed vow-renewal report](https://www.usmagazine.com/celebrity-news/news/kanye-west-bianca-censori-reportedly-renewing-wedding-vows/) [Nine, November 26, 2026: the radio caller’s account](https://www.nine.com.au/entertainment/celebrity/kanye-west-aussie-wife-bianca-censori-wedding-plans-revealed-20261127-p61hnd.html)",
-      "The clearest headline is therefore about a reported vow renewal, not a confirmed second wedding. No exact ceremony date or venue has been verified in the sources used for this article, and the existence of several reports should not be mistaken for several independent confirmations.",
       "## Where the story originated",
       "Us Weekly’s November 27 account and Nine’s coverage identify the Australian radio programme Fifi, Fev & Nick as the source of the claim. Kelly said she was a first cousin of Censori’s mother and described family travel for a December celebration. Her stated connection is part of the report; it has not been independently authenticated by PRESDA. [Us Weekly, November 27, 2026: attributed vow-renewal report](https://www.usmagazine.com/celebrity-news/news/kanye-west-bianca-censori-reportedly-renewing-wedding-vows/) [Nine, November 26, 2026: the radio caller’s account](https://www.nine.com.au/entertainment/celebrity/kanye-west-aussie-wife-bianca-censori-wedding-plans-revealed-20261127-p61hnd.html)",
       "[[STARS27_609]]",
       "## What was claimed, and what was not",
       "The account describes an already married couple planning to repeat their vows. That is narrower than the suggestion that they are entering a new marriage. The caller also said she had not been invited. Those details place limits on how much first-hand knowledge can reasonably be assumed from the conversation. [Us Weekly, November 27, 2026: attributed vow-renewal report](https://www.usmagazine.com/celebrity-news/news/kanye-west-bianca-censori-reportedly-renewing-wedding-vows/)",
-      "The reports differ on the precise day of the broadcast. This article therefore identifies the dated November 26–27 coverage without assigning an unverified broadcast date. The month mentioned for the possible ceremony is December; the uncertainty belongs to the underlying plan as well as its practical details.",
-      "### The couple have not supplied a verified public plan here",
       "Us Weekly said it had sought comment from West’s representative. That is the magazine’s reporting step, not evidence that PRESDA spoke to the couple. The reviewed sources do not establish a direct statement announcing a ceremony, its location or a final guest list. [Us Weekly, November 27, 2026: attributed vow-renewal report](https://www.usmagazine.com/celebrity-news/news/kanye-west-bianca-censori-reportedly-renewing-wedding-vows/)",
-      "Without that next layer of evidence, the appropriate verbs remain reported and claimed. A relative’s account may be newsworthy, but it should not be rewritten as a signed invitation or a completed event. The distinction should survive the headline, summary, table and translated editions.",
-      "## Why vow renewal is the more accurate description",
-      "The coverage places West and Censori’s original marriage in December 2022. Contemporary reporting in early 2023 already described a private ceremony, although public information at that stage was limited. The current story concerns a possible later celebration, not a newly established relationship. [Us Weekly, November 27, 2026: attributed vow-renewal report](https://www.usmagazine.com/celebrity-news/news/kanye-west-bianca-censori-reportedly-renewing-wedding-vows/) [Associated Press, January 25, 2023: contemporary relationship reporting](https://apnews.com/article/5aef8f0edc3b919f3131fae3a6137b88)",
-      "A vow renewal is ordinarily a ceremony in which a married couple repeats commitments. Using that description does not establish a divorce, remarriage or change in legal status. Nothing in the radio account is a basis for reporting those developments, and this article makes no such claim.",
-      "### A private first ceremony does not prove a later one",
-      "It is easy to build an appealing narrative around a small original ceremony followed by a larger gathering. But a plausible sequence is not evidence that the second event is booked. The reported December plan needs its own confirmation, separate from the history of the marriage.",
       "## Repetition is not independent confirmation",
       "The reviewed articles trace the new claim back to the same radio conversation. A later article may add context or repeat a passage, but that does not mean a second family member has corroborated the plan. Readers should be able to follow the attribution to its origin rather than encounter an expanding circle of anonymous certainty. [Nine, November 26, 2026: the radio caller’s account](https://www.nine.com.au/entertainment/celebrity/kanye-west-aussie-wife-bianca-censori-wedding-plans-revealed-20261127-p61hnd.html) [AOL, November 27, 2026: report and limits on confirmation](https://www.aol.com/articles/kanye-west-bianca-censori-reportedly-015103000.html)",
       "That also applies to fan-circulated invitations or save-the-date images. AOL’s account notes unauthenticated material being shared online. This article does not reproduce it or adopt an exact date and location from it. A polished graphic can circulate widely without an authenticated connection to the people named. [AOL, November 27, 2026: report and limits on confirmation](https://www.aol.com/articles/kanye-west-bianca-censori-reportedly-015103000.html)",
-      "## What could establish the next stage of the story?",
-      "A direct public announcement, a verifiable statement from a representative or reliable reporting based on an authenticated invitation could clarify the plan. Until then, the useful update is limited: a caller claimed there would be a December vow renewal, outlets reported it, and the central practical details remain unverified.",
-      "Nor can a reported celebration settle broader questions about a private relationship. It does not prove a reconciliation, a particular motive or an account of earlier disagreements. Those claims would require separate evidence and are not necessary to explain the current news.",
       "For another public celebrity milestone, see PRESDA’s [Hailey Bieber birthday report](/articles/hailey-bieber-30th-birthday-justin-bahamas-2026/). Our [Miley Cyrus wedding coverage](/articles/miley-cyrus-maxx-morando-palm-springs-wedding-2026/) and [Paparazzi section](/category/paparazzi/) provide related reading, with each story retaining its own evidence and level of confirmation.",
       "## A portrait is not ceremony evidence",
-      "The supplied image of West and Censori is retained as an editorial portrait. It does not document a vow renewal, identify a venue or authenticate a wedding date. No event photographer, invitation designer or attendee is invented to fill those gaps.",
-      "The responsible conclusion remains provisional. There is a specific, attributable report worth explaining, but not yet a verified public ceremony to announce as fact. Keeping that boundary visible is more informative than allowing the phrase second wedding to imply certainty the record does not provide."
+      "The portrait shows West and Censori. It provides no evidence of a December ceremony."
     ],
     "references": [
       {
@@ -18110,14 +18097,6 @@ export const newsNov15Articles: Article[] = [
     ],
     "faq": [
       {
-        "question": "Are Kanye West and Bianca Censori confirmed to be having another wedding?",
-        "answer": "No direct announcement by the couple is established here. The reports concern a possible vow renewal described by a radio caller claiming a family connection."
-      },
-      {
-        "question": "When is the reported ceremony?",
-        "answer": "The caller’s account points to December 2026. No exact date or venue has been verified for this article."
-      },
-      {
         "question": "Why call it a vow renewal rather than a second wedding?",
         "answer": "The account describes an already married couple repeating their vows. It does not establish a new marriage, divorce or remarriage."
       },
@@ -18126,7 +18105,7 @@ export const newsNov15Articles: Article[] = [
         "answer": "Not necessarily. The reviewed reports trace back to the same radio claim. Repetition is not independent confirmation."
       }
     ],
-    "readingTime": "6 min read"
+    "readingTime": "3 min read"
   },
   {
     "id": "604",
