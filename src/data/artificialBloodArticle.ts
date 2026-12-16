@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const artificialBloodArticle: Article = {
   "id": "228",
   "slug": "artificial-blood-lab-grown-red-cells-restore-japan",
-  "title": "CAN SCIENTISTS CREATE ARTIFICIAL BLOOD?",
-  "seoTitle": "Artificial Blood in 2026: RESTORE, Lab-Grown Cells and Japan",
+  "title": "Lab-grown red cells and oxygen carriers: how close are we to artificial blood?",
+  "seoTitle": "Lab-grown red cells and oxygen carriers: how close are we to artificial blood?",
   "metaDescription": "What lab-grown red cells and artificial oxygen carriers can do, what RESTORE and Japanese trials have shown, and why donated blood remains essential.",
   "excerpt": "What lab-grown red cells and artificial oxygen carriers can do, what RESTORE and Japanese trials have shown, and why donated blood remains essential.",
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-10",
-  "lastUpdated": "2026-10-10",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "11 min read",
   "headlineHighlights": {
-    "red": "CAN SCIENTISTS CREATE",
-    "gold": "ARTIFICIAL BLOOD"
+    "red": "red cells",
+    "gold": "artificial blood"
   },
   "coverImage": "/articles/artificial-blood-donation-ai-editorial-illustration.png",
   "coverAlt": "AI-generated editorial illustration of a volunteer blood donation bag, not an authentic trial photograph or an artificial blood product",
@@ -28,8 +28,8 @@ export const artificialBloodArticle: Article = {
     "Transfusion science"
   ],
   "content": [
-    "Scientists can grow human red blood cells outside the body and build particles that carry oxygen. What they have not established is a fully functional manufactured replacement for all of human blood. The most useful question in October 2026 is therefore not whether artificial blood exists, but which function a product replaces, what has been tested in people and what remains experimental.",
-    "This investigation separates three things: biological red cells made in culture, non-cellular oxygen carriers and complete blood. Evidence was checked through October 10, 2026. Trial registration, permission to conduct a study and completion of follow-up do not equal proven clinical benefit or routine regulatory approval. In particular, the reviewed sources do not yet establish final comparative RESTORE results or patient efficacy for Japan’s NMU-HbV.",
+    "How long do red cells grown in a laboratory survive in circulation? The British RESTORE trial compares small transfusions of these cells with standard donated red cells in healthy volunteers. That comparison can tell researchers about the lifespan of the cells. It cannot tell them how well an entire unit of manufactured blood would work in an emergency. [NHSBT: RESTORE phase I trial design](https://www.nhsbt.nhs.uk/clinical-trials-unit/trials-and-studies/blood-and-transfusion/restore/)",
+    "Red cells, oxygen-carrying particles and whole blood serve different purposes. Here we distinguish what researchers plan to measure in trials such as RESTORE and Japan’s NMU-HbV from benefits demonstrated in patients.",
     "Illustration note: the donation-bag hero is an AI-generated editorial illustration, not a photograph of a RESTORE participant, Japanese trial or approved artificial-blood product. The depicted bag and label are not evidence of a real transfusion, dose or universal compatibility.",
     "## Blood is a system, not just a red liquid",
     "[NIH’s explanation of blood components](https://www.nhlbi.nih.gov/health/blood-tests) distinguishes oxygen-carrying red cells, immune white cells, platelets that help stop bleeding and the liquid plasma. Hemoglobin inside red cells binds oxygen for delivery to tissues. Plasma contains proteins and other substances; clotting relies on more than oxygen transport. Reproducing one of these functions does not reproduce the entire system.",

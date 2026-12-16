@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-10",
     "terminologyChecked": true
   },
-  "title": "¿PUEDEN LOS CIENTÍFICOS CREAR SANGRE ARTIFICIAL?",
-  "seoTitle": "Sangre artificial en 2026: RESTORE, células cultivadas y Japón",
+  "title": "Glóbulos rojos de laboratorio y transportadores de oxígeno: ¿qué falta para crear sangre artificial?",
+  "seoTitle": "Glóbulos rojos de laboratorio y transportadores de oxígeno: ¿qué falta para crear sangre artificial?",
   "description": "Qué pueden hacer las células cultivadas y los transportadores de oxígeno, qué muestran RESTORE y Japón y por qué las donaciones siguen siendo esenciales.",
   "excerpt": "Qué pueden hacer las células cultivadas y los transportadores de oxígeno, qué muestran RESTORE y Japón y por qué las donaciones siguen siendo esenciales.",
   "headlineHighlights": {
-    "red": "¿PUEDEN LOS CIENTÍFICOS CREAR",
-    "gold": "SANGRE ARTIFICIAL"
+    "red": "Glóbulos rojos",
+    "gold": "sangre artificial"
   },
   "keywords": [
     "Sangre artificial",
@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/artificial-blood-donation-ai-editorial-illustration.png",
     "alt": "Ilustración editorial generada por IA de una bolsa de donación, no una fotografía auténtica de un ensayo ni un producto de sangre artificial"
@@ -36,11 +36,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Los científicos pueden cultivar glóbulos rojos humanos y fabricar partículas que transportan oxígeno. No han establecido un reemplazo fabricado de todas las funciones de la sangre. En octubre de 2026, la pregunta útil es qué función sustituye cada producto, qué se ha probado en personas y qué sigue siendo experimental."
+      "text": "¿Cuánto sobreviven en la circulación los glóbulos rojos cultivados en laboratorio? El ensayo británico RESTORE compara pequeñas transfusiones de estas células con las de glóbulos rojos de donaciones convencionales en voluntarios sanos. Esa comparación permite estudiar la vida de las células, pero no indica cómo funcionaría una unidad completa de sangre fabricada en laboratorio en una urgencia. [NHS Blood and Transplant, ensayo RESTORE](https://www.nhsbt.nhs.uk/clinical-trials-unit/trials-and-studies/blood-and-transfusion/restore/)"
     },
     {
       "type": "paragraph",
-      "text": "La investigación separa células biológicas cultivadas, transportadores de oxígeno no celulares y sangre completa. Las pruebas se verificaron hasta el 10 de octubre de 2026. Registro, autorización del ensayo y final del seguimiento no equivalen a beneficio demostrado ni aprobación rutinaria. Las fuentes revisadas no establecen resultados comparativos finales de RESTORE ni eficacia de NMU-HbV en pacientes."
+      "text": "Los glóbulos rojos, las partículas que transportan oxígeno y la sangre completa cumplen funciones distintas. En RESTORE y el proyecto japonés NMU-HbV conviene distinguir los objetivos de los ensayos de los beneficios demostrados en pacientes."
     },
     {
       "type": "paragraph",

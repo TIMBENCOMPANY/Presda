@@ -18343,7 +18343,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/alcohol-brain-memory-emotions-behavior.jpg",
       "alt": "رسم تصوري لدماغ داخل كأس يحتوي سائلا كهرمانيا",
@@ -18428,7 +18428,7 @@
       },
       {
         "type": "paragraph",
-        "text": "فحصت دراسة من البنك الحيوي البريطاني عام 2022 بيانات 36,678 بالغا في منتصف العمر وأعمار أكبر، ووجدت ارتباطات بين الاستهلاك وقياسات المادة الرمادية والبيضاء. كانت رصدية، فلا تثبت أن كمية محددة سببت تغيرات دماغ شخص معين، وقد تبقى عوامل مربكة. وفي المقابل لا تحول حدود الاستدلال الفردي الكحول إلى علاج لصحة الدماغ. [دافييه وزملاؤه، الكحول وحجم الدماغ](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+        "text": "حلّلت دراسة عام 2022 من بيانات البنك الحيوي البريطاني صور أدمغة 36٬678 شخصًا من أصول أوروبية في منتصف العمر وما بعده. وارتبط ارتفاع استهلاك الكحول بحسب إفادات المشاركين بصغر حجم المادة الرمادية واختلافات في بنية المادة البيضاء. ولا تمثّل العينة سوى شريحة من السكان، كما لا تكشف المقارنة بين أشخاص يستهلكون كميات مختلفة كيف سيتغيّر دماغ شخص بعينه إذا خفّض استهلاكه. [دافييه وزملاؤه، الكحول وحجم الدماغ](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
       },
       {
         "type": "paragraph",
@@ -18525,7 +18525,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/alcohol-brain-memory-emotions-behavior.jpg",
       "alt": "Ilustración conceptual de un cerebro dentro de un vaso con líquido ámbar",
@@ -18610,7 +18610,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Un estudio observacional de UK Biobank de 2022 examinó a 36.678 adultos de mediana edad y mayores y encontró asociaciones entre consumo y medidas de materia gris y blanca. No demuestra que una cantidad concreta causara los cambios de un individuo; pueden persistir factores de confusión. Esa limitación tampoco convierte el alcohol en un tratamiento cerebral. [Daviet y colaboradores, alcohol y volumen cerebral](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+        "text": "En 2022, un estudio del UK Biobank analizó imágenes cerebrales de 36.678 adultos de mediana edad y mayores de ascendencia europea. Un mayor consumo declarado de alcohol se asoció con un menor volumen de sustancia gris y diferencias en la estructura de la sustancia blanca. La muestra solo representa a una parte de la población. Comparar a personas con distintos niveles de consumo no permite saber cómo cambiaría el cerebro de cada una si bebiera menos. [Daviet y colaboradores, alcohol y volumen cerebral](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
       },
       {
         "type": "paragraph",
@@ -18707,7 +18707,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-06",
-    "updatedAt": "2026-12-06",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/alcohol-brain-memory-emotions-behavior.jpg",
       "alt": "Illustration conceptuelle d’un cerveau dans un verre de liquide ambré",
@@ -18792,7 +18792,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Une étude de 2022 portant sur 36 678 adultes d’âge moyen ou avancé de la UK Biobank a observé des associations entre consommation et mesures de substance grise et blanche. Cette étude observationnelle ne prouve pas qu’une quantité précise a causé les changements d’un individu ; des facteurs confondants peuvent subsister. Cette limite ne transforme pas pour autant l’alcool en traitement cérébral. [Daviet et coll., alcool et volume cérébral](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+        "text": "En 2022, une étude de la UK Biobank a porté sur les images cérébrales de 36 678 adultes d’âge moyen ou avancé d’ascendance européenne. Une consommation déclarée d’alcool plus élevée était associée à un volume de matière grise plus faible et à des différences de structure de la matière blanche. Cet échantillon ne représente qu’une partie de la population. Comparer des personnes ayant des consommations différentes ne permet pas de prédire comment le cerveau de chacune évoluerait si elle buvait moins. [Daviet et coll., alcool et volume cérébral](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
       },
       {
         "type": "paragraph",
@@ -48615,13 +48615,13 @@
       "reviewedAt": "2026-10-10",
       "terminologyChecked": true
     },
-    "title": "هل يستطيع العلماء تصنيع دم اصطناعي؟",
-    "seoTitle": "الدم الاصطناعي في 2026: تجربة RESTORE والأبحاث اليابانية",
+    "title": "كريات الدم الحمراء المستنبتة ونواقل الأكسجين.. أين وصل تطوير الدم الاصطناعي؟",
+    "seoTitle": "كريات الدم الحمراء المستنبتة ونواقل الأكسجين.. أين وصل تطوير الدم الاصطناعي؟",
     "description": "ما الذي تستطيع الخلايا الحمراء المزروعة وناقلات الأكسجين فعله؟ أدلة RESTORE واليابان وحدود التجارب ولماذا يبقى التبرع بالدم ضرورياً.",
     "excerpt": "ما الذي تستطيع الخلايا الحمراء المزروعة وناقلات الأكسجين فعله؟ أدلة RESTORE واليابان وحدود التجارب ولماذا يبقى التبرع بالدم ضرورياً.",
     "headlineHighlights": {
-      "red": "هل يستطيع العلماء",
-      "gold": "تصنيع دم اصطناعي"
+      "red": "كريات الدم الحمراء",
+      "gold": "الدم الاصطناعي"
     },
     "keywords": [
       "الدم الاصطناعي",
@@ -48634,7 +48634,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-10",
-    "updatedAt": "2026-10-10",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/artificial-blood-donation-ai-editorial-illustration.png",
       "alt": "رسم تحريري مولد بالذكاء الاصطناعي لكيس تبرع بالدم، وليس صورة حقيقية لتجربة أو منتج دم اصطناعي"
@@ -48642,11 +48642,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "يستطيع العلماء زراعة خلايا دم حمراء بشرية خارج الجسم وتصنيع جسيمات تنقل الأكسجين. لكنهم لم يثبتوا بديلاً مصنعاً يؤدي جميع وظائف الدم البشري. لذلك فالسؤال المفيد في أكتوبر 2026 هو: أي وظيفة يستبدلها المنتج، وما الذي اختبر في البشر، وما الذي ما زال تجريبياً؟"
+        "text": "كم تعيش كريات الدم الحمراء المستنبتة في المختبر بعد دخولها مجرى الدم؟ تقارن تجربة RESTORE البريطانية لدى متطوعين أصحاء بين نقل كميات صغيرة من هذه الكريات ونقل كريات حمراء من تبرعات تقليدية. وتساعد المقارنة على دراسة عمر الخلايا، لكنها لا تبيّن مدى فاعلية نقل وحدة كاملة من الدم المصنّع مخبريًا في حالات الطوارئ. [هيئة الدم وزراعة الأعضاء البريطانية، تجربة RESTORE](https://www.nhsbt.nhs.uk/clinical-trials-unit/trials-and-studies/blood-and-transfusion/restore/)"
       },
       {
         "type": "paragraph",
-        "text": "يفصل التحقيق بين الخلايا الحمراء البيولوجية المزروعة وناقلات الأكسجين غير الخلوية والدم الكامل. جرى التحقق حتى 10 أكتوبر 2026. لا يساوي تسجيل التجربة أو السماح بإجرائها أو انتهاء المتابعة فائدة سريرية مثبتة أو اعتماداً روتينياً. لا تثبت المصادر المراجعة بعد النتائج المقارنة النهائية لـRESTORE أو فعالية NMU-HbV لدى المرضى."
+        "text": "تختلف وظائف كريات الدم الحمراء والجسيمات الناقلة للأكسجين والدم الكامل. وفي تجربة RESTORE ومشروع NMU-HbV الياباني من المهم التمييز بين ما يسعى الباحثون إلى قياسه وما ثبت من فوائد للمرضى."
       },
       {
         "type": "paragraph",
@@ -48925,13 +48925,13 @@
       "reviewedAt": "2026-10-10",
       "terminologyChecked": true
     },
-    "title": "¿PUEDEN LOS CIENTÍFICOS CREAR SANGRE ARTIFICIAL?",
-    "seoTitle": "Sangre artificial en 2026: RESTORE, células cultivadas y Japón",
+    "title": "Glóbulos rojos de laboratorio y transportadores de oxígeno: ¿qué falta para crear sangre artificial?",
+    "seoTitle": "Glóbulos rojos de laboratorio y transportadores de oxígeno: ¿qué falta para crear sangre artificial?",
     "description": "Qué pueden hacer las células cultivadas y los transportadores de oxígeno, qué muestran RESTORE y Japón y por qué las donaciones siguen siendo esenciales.",
     "excerpt": "Qué pueden hacer las células cultivadas y los transportadores de oxígeno, qué muestran RESTORE y Japón y por qué las donaciones siguen siendo esenciales.",
     "headlineHighlights": {
-      "red": "¿PUEDEN LOS CIENTÍFICOS CREAR",
-      "gold": "SANGRE ARTIFICIAL"
+      "red": "Glóbulos rojos",
+      "gold": "sangre artificial"
     },
     "keywords": [
       "Sangre artificial",
@@ -48944,7 +48944,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-10",
-    "updatedAt": "2026-10-10",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/artificial-blood-donation-ai-editorial-illustration.png",
       "alt": "Ilustración editorial generada por IA de una bolsa de donación, no una fotografía auténtica de un ensayo ni un producto de sangre artificial"
@@ -48952,11 +48952,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Los científicos pueden cultivar glóbulos rojos humanos y fabricar partículas que transportan oxígeno. No han establecido un reemplazo fabricado de todas las funciones de la sangre. En octubre de 2026, la pregunta útil es qué función sustituye cada producto, qué se ha probado en personas y qué sigue siendo experimental."
+        "text": "¿Cuánto sobreviven en la circulación los glóbulos rojos cultivados en laboratorio? El ensayo británico RESTORE compara pequeñas transfusiones de estas células con las de glóbulos rojos de donaciones convencionales en voluntarios sanos. Esa comparación permite estudiar la vida de las células, pero no indica cómo funcionaría una unidad completa de sangre fabricada en laboratorio en una urgencia. [NHS Blood and Transplant, ensayo RESTORE](https://www.nhsbt.nhs.uk/clinical-trials-unit/trials-and-studies/blood-and-transfusion/restore/)"
       },
       {
         "type": "paragraph",
-        "text": "La investigación separa células biológicas cultivadas, transportadores de oxígeno no celulares y sangre completa. Las pruebas se verificaron hasta el 10 de octubre de 2026. Registro, autorización del ensayo y final del seguimiento no equivalen a beneficio demostrado ni aprobación rutinaria. Las fuentes revisadas no establecen resultados comparativos finales de RESTORE ni eficacia de NMU-HbV en pacientes."
+        "text": "Los glóbulos rojos, las partículas que transportan oxígeno y la sangre completa cumplen funciones distintas. En RESTORE y el proyecto japonés NMU-HbV conviene distinguir los objetivos de los ensayos de los beneficios demostrados en pacientes."
       },
       {
         "type": "paragraph",
@@ -49235,13 +49235,13 @@
       "reviewedAt": "2026-10-10",
       "terminologyChecked": true
     },
-    "title": "LES SCIENTIFIQUES PEUVENT-ILS CRÉER DU SANG ARTIFICIEL ?",
-    "seoTitle": "Sang artificiel en 2026 : RESTORE, globules cultivés et Japon",
+    "title": "Globules rouges cultivés et transporteurs d’oxygène : où en est le sang artificiel ?",
+    "seoTitle": "Globules rouges cultivés et transporteurs d’oxygène : où en est le sang artificiel ?",
     "description": "Globules rouges cultivés et transporteurs artificiels : résultats établis, essais RESTORE et japonais, limites et rôle indispensable des dons de sang.",
     "excerpt": "Globules rouges cultivés et transporteurs artificiels : résultats établis, essais RESTORE et japonais, limites et rôle indispensable des dons de sang.",
     "headlineHighlights": {
-      "red": "LES SCIENTIFIQUES PEUVENT-ILS CRÉER",
-      "gold": "DU SANG ARTIFICIEL"
+      "red": "Globules rouges",
+      "gold": "sang artificiel"
     },
     "keywords": [
       "Sang artificiel",
@@ -49254,7 +49254,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-10",
-    "updatedAt": "2026-10-10",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/artificial-blood-donation-ai-editorial-illustration.png",
       "alt": "Illustration éditoriale générée par IA d’une poche de don de sang, pas une photographie authentique d’essai ni un produit de sang artificiel"
@@ -49262,11 +49262,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Les scientifiques peuvent cultiver des globules rouges humains et fabriquer des particules transportant l’oxygène. Ils n’ont toutefois pas établi un substitut fabriqué reproduisant toutes les fonctions du sang. En octobre 2026, la question utile est donc de savoir quelle fonction un produit remplace, ce qui a été testé chez l’humain et ce qui reste expérimental."
+        "text": "Combien de temps des globules rouges cultivés en laboratoire survivent-ils dans la circulation sanguine ? L’essai britannique RESTORE compare chez des volontaires en bonne santé de petites transfusions de ces cellules à celles de globules rouges issus de dons classiques. On peut ainsi étudier la durée de vie des cellules sans pour autant connaître l’efficacité d’une poche entière de sang fabriqué en laboratoire en situation d’urgence. [NHS Blood and Transplant, essai RESTORE](https://www.nhsbt.nhs.uk/clinical-trials-unit/trials-and-studies/blood-and-transfusion/restore/)"
       },
       {
         "type": "paragraph",
-        "text": "Cette enquête distingue globules biologiques cultivés, transporteurs d’oxygène non cellulaires et sang complet. Les preuves ont été vérifiées au 10 octobre 2026. Enregistrement, autorisation d’essai et fin du suivi ne signifient ni bénéfice clinique démontré ni autorisation de routine. Les sources examinées n’établissent pas encore les résultats comparatifs définitifs de RESTORE ni l’efficacité de NMU-HbV chez des patients."
+        "text": "Les globules rouges, les particules qui transportent l’oxygène et le sang total ont des fonctions différentes. Pour RESTORE et le projet japonais NMU-HbV, il faut distinguer les objectifs des essais des bénéfices démontrés chez les patients."
       },
       {
         "type": "paragraph",
@@ -107419,13 +107419,13 @@
       "reviewedAt": "2026-10-11",
       "terminologyChecked": true
     },
-    "title": "هل يستطيع التنويم الإيحائي حقاً التحكم في عقلك؟",
-    "seoTitle": "هل يتحكم التنويم الإيحائي في العقل؟ ما تقوله الأدلة العلمية",
+    "title": "التنويم الإيحائي.. كيف يتغيّر الانتباه والإدراك؟",
+    "seoTitle": "التنويم الإيحائي.. كيف يتغيّر الانتباه والإدراك؟",
     "description": "ما الذي يمكن أن يغيره التنويم الإيحائي، وما حدوده؟ تحقيق في دراسات الدماغ والتجارب العلاجية يميز الفائدة المحتملة من أساطير التحكم بالعقل.",
     "excerpt": "ما الذي يمكن أن يغيره التنويم الإيحائي، وما حدوده؟ تحقيق في دراسات الدماغ والتجارب العلاجية يميز الفائدة المحتملة من أساطير التحكم بالعقل.",
     "headlineHighlights": {
       "red": "التنويم الإيحائي",
-      "gold": "عقلك"
+      "gold": "الإدراك"
     },
     "keywords": [
       "علم التنويم الإيحائي",
@@ -107438,7 +107438,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-10-11",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/hypnosis-pocket-watch-ai.png",
       "alt": "رسم تحريري مولد بالذكاء الاصطناعي لامرأة مستلقية وممارس يحمل ساعة جيب، وليس صورة لجلسة علاج حقيقية"
@@ -107450,7 +107450,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يمكن للتنويم الإيحائي أن يغير الانتباه والإدراك والإحساس بملكية الفعل. لكن ذلك لا يثبت أن ممارساً يستطيع امتلاك عقل إنسان آخر. اللغز العلمي أعمق من إجابة السينما: كيف تساعد الكلمات على تغيير تجربة مباشرة مثل الألم، مع بقاء الشخص مستيقظاً وقادراً على الرفض؟ تدعم الأدلة التي تحققنا منها حتى 11 أكتوبر 2026 بعض الاستخدامات العملية. لكنها تكشف أيضاً المسافة بين تجربة مخبرية مدهشة وادعاء واسع ينطبق على جميع الناس في كل الظروف."
+        "text": "قد يغيّر الإيحاء إحساس الشخص بحركة ما. أما معرفة مدى استفادة المريض من التنويم فتتطلب أدلة من نوع آخر. فقد سجّلت بعض الدراسات انخفاضًا في القلق المرتبط بالإجراءات الطبية أو علاج الأسنان، لكن المركز الوطني الأمريكي للصحة التكميلية والتكاملية يرى أن مجمل الأدلة على هذه الفائدة لا يزال غير حاسم. [تعريف القسم 30 في الجمعية الأمريكية لعلم النفس، 2015](https://pubmed.ncbi.nlm.nih.gov/25365125/) [NIH NCCIH: الأدلة السريرية وعدم يقين التوصيات](https://www.nccih.nih.gov/health/hypnosis)"
       },
       {
         "type": "heading",
@@ -107729,13 +107729,13 @@
       "reviewedAt": "2026-10-11",
       "terminologyChecked": true
     },
-    "title": "¿PUEDE LA HIPNOSIS CONTROLAR REALMENTE TU MENTE?",
-    "seoTitle": "¿Puede la hipnosis controlar la mente? Ciencia y evidencia",
+    "title": "Hipnosis y sugestión: ¿qué cambia en la atención y la percepción?",
+    "seoTitle": "Hipnosis y sugestión: ¿qué cambia en la atención y la percepción?",
     "description": "Qué puede cambiar la hipnosis, cuáles son sus límites y cómo los estudios cerebrales y clínicos separan la utilidad terapéutica de los mitos del control mental.",
     "excerpt": "Qué puede cambiar la hipnosis, cuáles son sus límites y cómo los estudios cerebrales y clínicos separan la utilidad terapéutica de los mitos del control mental.",
     "headlineHighlights": {
-      "red": "HIPNOSIS",
-      "gold": "MENTE"
+      "red": "Hipnosis",
+      "gold": "percepción"
     },
     "keywords": [
       "ciencia de la hipnosis",
@@ -107748,7 +107748,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-10-11",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/hypnosis-pocket-watch-ai.png",
       "alt": "Ilustración editorial generada por IA de una mujer recostada y un profesional con un reloj de bolsillo, no una fotografía de un tratamiento real"
@@ -107760,7 +107760,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La hipnosis puede modificar la atención, la percepción y la sensación de ser autor de nuestros actos. Eso no demuestra que un hipnotizador pueda apropiarse de otra mente. El enigma científico es más interesante que la respuesta cinematográfica: ¿cómo puede el lenguaje cambiar algo tan inmediato como el dolor mientras la persona permanece despierta y puede negarse? La evidencia verificada hasta el 11 de octubre de 2026 respalda algunos usos, pero también revela la distancia entre experimentos sorprendentes y afirmaciones generales."
+        "text": "Una sugestión puede cambiar cómo se percibe un movimiento. Saber si la hipnosis ayuda a un paciente requiere otro tipo de pruebas. Algunos estudios indican que reduce la ansiedad ante procedimientos médicos o dentales, pero el centro estadounidense NCCIH considera que los datos en conjunto aún no son concluyentes para este uso. [Definición de la División 30 de la APA, 2015](https://pubmed.ncbi.nlm.nih.gov/25365125/) [NIH NCCIH: evidencia clínica e incertidumbre de las guías](https://www.nccih.nih.gov/health/hypnosis)"
       },
       {
         "type": "heading",
@@ -108039,13 +108039,13 @@
       "reviewedAt": "2026-10-11",
       "terminologyChecked": true
     },
-    "title": "L’HYPNOSE PEUT-ELLE VRAIMENT CONTRÔLER VOTRE ESPRIT ?",
-    "seoTitle": "Hypnose et contrôle de l’esprit : ce que démontre la science",
+    "title": "Hypnose et suggestion : comment évoluent l’attention et la perception ?",
+    "seoTitle": "Hypnose et suggestion : comment évoluent l’attention et la perception ?",
     "description": "Ce que l’hypnose peut modifier, ses limites et les études cérébrales et cliniques qui distinguent une aide thérapeutique des mythes du contrôle mental.",
     "excerpt": "Ce que l’hypnose peut modifier, ses limites et les études cérébrales et cliniques qui distinguent une aide thérapeutique des mythes du contrôle mental.",
     "headlineHighlights": {
-      "red": "HYPNOSE",
-      "gold": "ESPRIT"
+      "red": "Hypnose",
+      "gold": "perception"
     },
     "keywords": [
       "science de l’hypnose",
@@ -108058,7 +108058,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-10-11",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/hypnosis-pocket-watch-ai.png",
       "alt": "Illustration éditoriale générée par IA d’une femme allongée et d’un praticien tenant une montre, pas une photographie de soins réels"
@@ -108070,7 +108070,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’hypnose peut modifier l’attention, la perception et le sentiment d’être l’auteur de ses actes. Cela ne démontre pas qu’un hypnotiseur puisse s’approprier l’esprit d’autrui. L’énigme scientifique dépasse la réponse du cinéma : comment des mots peuvent-ils changer une expérience aussi immédiate que la douleur, sans supprimer l’éveil ni la possibilité de refuser ? Les données vérifiées au 11 octobre 2026 soutiennent certains usages, mais révèlent aussi l’écart entre expériences saisissantes et affirmations générales."
+        "text": "Une suggestion peut modifier la sensation associée à un mouvement. Pour savoir si l’hypnose aide un patient, il faut d’autres données. Certaines études rapportent une baisse de l’anxiété liée aux soins médicaux ou dentaires, mais le centre américain NCCIH juge l’ensemble des résultats encore peu concluants pour cet usage. [Définition APA Division 30, 2015](https://pubmed.ncbi.nlm.nih.gov/25365125/) [NIH NCCIH : données cliniques et incertitude des recommandations](https://www.nccih.nih.gov/health/hypnosis)"
       },
       {
         "type": "heading",
@@ -295197,13 +295197,13 @@
       "reviewedAt": "2026-10-19",
       "terminologyChecked": true
     },
-    "title": "الدماغ البشري: أعقد عضو نعرفه",
-    "seoTitle": "الدماغ البشري: الذاكرة والوعي وأسرار علوم الأعصاب",
+    "title": "كيف قدّر الباحثون عدد الخلايا العصبية في الدماغ بنحو 86 مليارًا؟",
+    "seoTitle": "كيف قدّر الباحثون عدد الخلايا العصبية في الدماغ بنحو 86 مليارًا؟",
     "description": "استكشف تشريح الدماغ و86 مليار عصبون والذاكرة والوعي والنوم والمرونة العصبية، مع التمييز بين الاكتشافات العلمية والأسئلة المفتوحة.",
     "excerpt": "استكشف تشريح الدماغ و86 مليار عصبون والذاكرة والوعي والنوم والمرونة العصبية، مع التمييز بين الاكتشافات العلمية والأسئلة المفتوحة.",
     "headlineHighlights": {
-      "red": "الدماغ البشري",
-      "gold": "أعقد عضو نعرفه"
+      "red": "الدماغ",
+      "gold": "86 مليارًا"
     },
     "keywords": [
       "الدماغ البشري",
@@ -295213,7 +295213,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-19",
-    "updatedAt": "2026-10-19",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/brain-hero.png",
       "alt": "رسم تشريحي مولد بالذكاء الاصطناعي لصالح PRESDA لدماغ بشري وردي من الجانب على خلفية رمادية"
@@ -295225,7 +295225,7 @@
       },
       {
         "type": "paragraph",
-        "text": "الدماغ البشري هو العضو المركزي للجهاز العصبي، وينسق الإحساس والحركة وتنظيم وظائف الجسم والإدراك. ووصفه بأنه أعقد عضو نعرفه يعبر عن حجم شبكاته المتفاعلة، وليس ترتيباً علمياً يقوم على مقياس متفق عليه عالمياً. تفسر علوم الأعصاب كثيراً من خصائص خلاياه ودوائره، لكنها لا تقدم بعد وصفاً كاملاً لكيفية إنتاج هذه العمليات لذكرى من الطفولة أو قرار صعب أو شعور الإنسان بأنه ذاته."
+        "text": "يستند التقدير الشائع البالغ 86 مليار خلية عصبية إلى متوسط حُسب من أدمغة رجال بالغين. فكيف توصّل الباحثون إلى هذا العدد، وما الأسئلة التي تظلّ بلا إجابة عن الذاكرة والوعي بعد إحصاء الخلايا؟ [أزيفيدو وزملاؤه، تقدير عدد الخلايا العصبية](https://pubmed.ncbi.nlm.nih.gov/19226510/)"
       },
       {
         "type": "heading",
@@ -295527,13 +295527,13 @@
       "reviewedAt": "2026-10-19",
       "terminologyChecked": true
     },
-    "title": "El cerebro humano: el órgano más complejo que conocemos",
-    "seoTitle": "El cerebro humano: memoria, conciencia y neurociencia",
+    "title": "Cómo se estimó que el cerebro tiene 86.000 millones de neuronas",
+    "seoTitle": "Cómo se estimó que el cerebro tiene 86.000 millones de neuronas",
     "description": "Anatomía, 86.000 millones de neuronas, memoria, conciencia, sueño y neuroplasticidad: descubrimientos y preguntas abiertas sobre el cerebro.",
     "excerpt": "Anatomía, 86.000 millones de neuronas, memoria, conciencia, sueño y neuroplasticidad: descubrimientos y preguntas abiertas sobre el cerebro.",
     "headlineHighlights": {
-      "red": "El cerebro humano",
-      "gold": "el órgano más complejo"
+      "red": "cerebro",
+      "gold": "86.000 millones"
     },
     "keywords": [
       "El cerebro humano",
@@ -295543,7 +295543,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-19",
-    "updatedAt": "2026-10-19",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/brain-hero.png",
       "alt": "Ilustración anatómica generada por IA para PRESDA de un cerebro humano rosado de perfil sobre fondo gris"
@@ -295555,7 +295555,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El cerebro humano es el órgano central del sistema nervioso: coordina sensaciones, movimientos, regulación corporal y cognición. Llamarlo el órgano más complejo que conocemos expresa la magnitud de sus redes interactivas, no una competición científica con una puntuación universalmente aceptada. La neurociencia explica mucho sobre sus células y circuitos. Todavía no puede describir por completo cómo esos procesos producen un recuerdo infantil, una decisión difícil o la sensación de ser alguien."
+        "text": "La cifra de 86.000 millones de neuronas procede de una media calculada en cerebros de varones adultos. ¿Cómo se obtuvo esa estimación y qué preguntas sobre la memoria y la conciencia quedan abiertas al contar las células? [Azevedo y colaboradores, estimación del número de neuronas](https://pubmed.ncbi.nlm.nih.gov/19226510/)"
       },
       {
         "type": "heading",
@@ -295857,13 +295857,13 @@
       "reviewedAt": "2026-10-19",
       "terminologyChecked": true
     },
-    "title": "Le cerveau humain : l’organe le plus complexe que nous connaissions",
-    "seoTitle": "Le cerveau humain : mémoire, conscience et neurosciences",
+    "title": "Comment les chercheurs ont estimé à 86 milliards le nombre de neurones du cerveau",
+    "seoTitle": "Comment les chercheurs ont estimé à 86 milliards le nombre de neurones du cerveau",
     "description": "Anatomie, 86 milliards de neurones, mémoire, conscience, sommeil et neuroplasticité : explorez les découvertes et les mystères du cerveau.",
     "excerpt": "Anatomie, 86 milliards de neurones, mémoire, conscience, sommeil et neuroplasticité : explorez les découvertes et les mystères du cerveau.",
     "headlineHighlights": {
-      "red": "Le cerveau humain",
-      "gold": "le plus complexe"
+      "red": "cerveau",
+      "gold": "86 milliards"
     },
     "keywords": [
       "Le cerveau humain",
@@ -295873,7 +295873,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-19",
-    "updatedAt": "2026-10-19",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/brain-hero.png",
       "alt": "Illustration anatomique générée par IA pour PRESDA : cerveau humain rose vu de profil sur fond gris"
@@ -295885,7 +295885,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le cerveau humain est l’organe central du système nerveux. Il coordonne les sensations, les mouvements, la régulation du corps et la cognition. Le qualifier d’organe le plus complexe que nous connaissions traduit l’ampleur de ses réseaux en interaction, plutôt qu’un classement scientifique fondé sur un critère universel. Les neurosciences expliquent beaucoup de choses sur ses cellules et ses circuits. Elles ne savent pas encore décrire entièrement comment ces processus font naître un souvenir d’enfance, une décision difficile ou le sentiment d’être soi."
+        "text": "Le chiffre souvent cité de 86 milliards de neurones est une moyenne calculée sur des cerveaux d’hommes adultes. Comment les chercheurs ont-ils obtenu cette estimation et quelles questions sur la mémoire et la conscience restent ouvertes ? [Azevedo et coll., estimation du nombre de neurones](https://pubmed.ncbi.nlm.nih.gov/19226510/)"
       },
       {
         "type": "heading",

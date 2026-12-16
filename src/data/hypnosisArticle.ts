@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const hypnosisArticle: Article = {
   "id": "240",
   "slug": "can-hypnosis-really-control-your-mind",
-  "title": "CAN HYPNOSIS REALLY CONTROL YOUR MIND?",
-  "seoTitle": "Can Hypnosis Control Your Mind? Brain Science and Evidence",
+  "title": "Hypnosis and suggestion: what changes in attention and perception?",
+  "seoTitle": "Hypnosis and suggestion: what changes in attention and perception?",
   "metaDescription": "What hypnosis can change, what it cannot prove, and how brain studies and clinical trials separate useful treatment from myths about mind control.",
   "excerpt": "What hypnosis can change, what it cannot prove, and how brain studies and clinical trials separate useful treatment from myths about mind control.",
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-11",
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "11 min read",
   "headlineHighlights": {
-    "red": "HYPNOSIS",
-    "gold": "MIND"
+    "red": "Hypnosis",
+    "gold": "perception"
   },
   "coverImage": "/articles/hypnosis-pocket-watch-ai.png",
   "coverAlt": "AI-generated editorial illustration of a reclining woman and a clinician holding a pocket watch, not an authentic treatment photograph",
@@ -29,7 +29,7 @@ export const hypnosisArticle: Article = {
   ],
   "content": [
     "Imagine being told that your hand is becoming lighter. You know there is no invisible string attached to it. Yet, in a compelling hypnotic experience, its movement can feel less like a decision than something unfolding by itself. The unsettling question is not simply whether the hand rises. It is who seems to be doing the raising.",
-    "Hypnosis can alter attention, perception and the experience of agency. That does not establish that a hypnotist can take ownership of another person's mind. The scientific puzzle is more interesting than the cinematic answer: how can language help change something as immediate as pain, while leaving people awake and capable of refusing? Evidence checked through 11 October 2026 supports some practical applications, but also exposes the distance between striking experiments and sweeping claims.",
+    "A suggestion can change how a movement feels. Testing whether hypnosis helps a patient takes a different kind of evidence. For example, some studies report less anxiety around medical or dental procedures, but the US National Center for Complementary and Integrative Health considers the overall evidence for this use inconclusive. [APA Division 30 definition, 2015](https://pubmed.ncbi.nlm.nih.gov/25365125/) [NIH NCCIH: clinical evidence and guideline uncertainty](https://www.nccih.nih.gov/health/hypnosis)",
     "## From Mesmer's invisible fluid to Braid's nervous sleep",
     "In eighteenth-century Europe, Franz Anton Mesmer explained his treatments through animal magnetism, a supposed fluid connecting bodies. In 1784, French royal commissioners investigated magnetic practices and rejected the proposed fluid as an explanation. Their work helped shift attention toward imagination and expectation. It did not prove that every reported experience was fraudulent, or settle everything now called hypnosis. A failed explanation and an unreal experience are different propositions. [History of hypnosis, 2025 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC12233205/)",
     "James Braid, a Scottish surgeon working in Manchester, moved the discussion toward attention and physiology. His 1843 book Neurypnology popularised hypnotism and described a form of nervous sleep. The vocabulary outlived the sleep analogy. Modern clinical hypnosis developed through later disagreements over suggestion, consciousness and treatment, rather than a single inventor's discovery. Its history is a useful warning: a persuasive theory can become attached to genuine experiences without correctly explaining them.",

@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/alcohol-brain-memory-emotions-behavior.jpg",
     "alt": "Ilustración conceptual de un cerebro dentro de un vaso con líquido ámbar",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un estudio observacional de UK Biobank de 2022 examinó a 36.678 adultos de mediana edad y mayores y encontró asociaciones entre consumo y medidas de materia gris y blanca. No demuestra que una cantidad concreta causara los cambios de un individuo; pueden persistir factores de confusión. Esa limitación tampoco convierte el alcohol en un tratamiento cerebral. [Daviet y colaboradores, alcohol y volumen cerebral](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+      "text": "En 2022, un estudio del UK Biobank analizó imágenes cerebrales de 36.678 adultos de mediana edad y mayores de ascendencia europea. Un mayor consumo declarado de alcohol se asoció con un menor volumen de sustancia gris y diferencias en la estructura de la sustancia blanca. La muestra solo representa a una parte de la población. Comparar a personas con distintos niveles de consumo no permite saber cómo cambiaría el cerebro de cada una si bebiera menos. [Daviet y colaboradores, alcohol y volumen cerebral](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
     },
     {
       "type": "paragraph",

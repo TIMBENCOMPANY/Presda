@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-19",
     "terminologyChecked": true
   },
-  "title": "Le cerveau humain : l’organe le plus complexe que nous connaissions",
-  "seoTitle": "Le cerveau humain : mémoire, conscience et neurosciences",
+  "title": "Comment les chercheurs ont estimé à 86 milliards le nombre de neurones du cerveau",
+  "seoTitle": "Comment les chercheurs ont estimé à 86 milliards le nombre de neurones du cerveau",
   "description": "Anatomie, 86 milliards de neurones, mémoire, conscience, sommeil et neuroplasticité : explorez les découvertes et les mystères du cerveau.",
   "excerpt": "Anatomie, 86 milliards de neurones, mémoire, conscience, sommeil et neuroplasticité : explorez les découvertes et les mystères du cerveau.",
   "headlineHighlights": {
-    "red": "Le cerveau humain",
-    "gold": "le plus complexe"
+    "red": "cerveau",
+    "gold": "86 milliards"
   },
   "keywords": [
     "Le cerveau humain",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/brain-hero.png",
     "alt": "Illustration anatomique générée par IA pour PRESDA : cerveau humain rose vu de profil sur fond gris"
@@ -37,7 +37,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le cerveau humain est l’organe central du système nerveux. Il coordonne les sensations, les mouvements, la régulation du corps et la cognition. Le qualifier d’organe le plus complexe que nous connaissions traduit l’ampleur de ses réseaux en interaction, plutôt qu’un classement scientifique fondé sur un critère universel. Les neurosciences expliquent beaucoup de choses sur ses cellules et ses circuits. Elles ne savent pas encore décrire entièrement comment ces processus font naître un souvenir d’enfance, une décision difficile ou le sentiment d’être soi."
+      "text": "Le chiffre souvent cité de 86 milliards de neurones est une moyenne calculée sur des cerveaux d’hommes adultes. Comment les chercheurs ont-ils obtenu cette estimation et quelles questions sur la mémoire et la conscience restent ouvertes ? [Azevedo et coll., estimation du nombre de neurones](https://pubmed.ncbi.nlm.nih.gov/19226510/)"
     },
     {
       "type": "heading",

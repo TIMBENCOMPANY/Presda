@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-10",
     "terminologyChecked": true
   },
-  "title": "LES SCIENTIFIQUES PEUVENT-ILS CRÉER DU SANG ARTIFICIEL ?",
-  "seoTitle": "Sang artificiel en 2026 : RESTORE, globules cultivés et Japon",
+  "title": "Globules rouges cultivés et transporteurs d’oxygène : où en est le sang artificiel ?",
+  "seoTitle": "Globules rouges cultivés et transporteurs d’oxygène : où en est le sang artificiel ?",
   "description": "Globules rouges cultivés et transporteurs artificiels : résultats établis, essais RESTORE et japonais, limites et rôle indispensable des dons de sang.",
   "excerpt": "Globules rouges cultivés et transporteurs artificiels : résultats établis, essais RESTORE et japonais, limites et rôle indispensable des dons de sang.",
   "headlineHighlights": {
-    "red": "LES SCIENTIFIQUES PEUVENT-ILS CRÉER",
-    "gold": "DU SANG ARTIFICIEL"
+    "red": "Globules rouges",
+    "gold": "sang artificiel"
   },
   "keywords": [
     "Sang artificiel",
@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-10",
-  "updatedAt": "2026-10-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/artificial-blood-donation-ai-editorial-illustration.png",
     "alt": "Illustration éditoriale générée par IA d’une poche de don de sang, pas une photographie authentique d’essai ni un produit de sang artificiel"
@@ -36,11 +36,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Les scientifiques peuvent cultiver des globules rouges humains et fabriquer des particules transportant l’oxygène. Ils n’ont toutefois pas établi un substitut fabriqué reproduisant toutes les fonctions du sang. En octobre 2026, la question utile est donc de savoir quelle fonction un produit remplace, ce qui a été testé chez l’humain et ce qui reste expérimental."
+      "text": "Combien de temps des globules rouges cultivés en laboratoire survivent-ils dans la circulation sanguine ? L’essai britannique RESTORE compare chez des volontaires en bonne santé de petites transfusions de ces cellules à celles de globules rouges issus de dons classiques. On peut ainsi étudier la durée de vie des cellules sans pour autant connaître l’efficacité d’une poche entière de sang fabriqué en laboratoire en situation d’urgence. [NHS Blood and Transplant, essai RESTORE](https://www.nhsbt.nhs.uk/clinical-trials-unit/trials-and-studies/blood-and-transfusion/restore/)"
     },
     {
       "type": "paragraph",
-      "text": "Cette enquête distingue globules biologiques cultivés, transporteurs d’oxygène non cellulaires et sang complet. Les preuves ont été vérifiées au 10 octobre 2026. Enregistrement, autorisation d’essai et fin du suivi ne signifient ni bénéfice clinique démontré ni autorisation de routine. Les sources examinées n’établissent pas encore les résultats comparatifs définitifs de RESTORE ni l’efficacité de NMU-HbV chez des patients."
+      "text": "Les globules rouges, les particules qui transportent l’oxygène et le sang total ont des fonctions différentes. Pour RESTORE et le projet japonais NMU-HbV, il faut distinguer les objectifs des essais des bénéfices démontrés chez les patients."
     },
     {
       "type": "paragraph",

@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-11",
     "terminologyChecked": true
   },
-  "title": "¿PUEDE LA HIPNOSIS CONTROLAR REALMENTE TU MENTE?",
-  "seoTitle": "¿Puede la hipnosis controlar la mente? Ciencia y evidencia",
+  "title": "Hipnosis y sugestión: ¿qué cambia en la atención y la percepción?",
+  "seoTitle": "Hipnosis y sugestión: ¿qué cambia en la atención y la percepción?",
   "description": "Qué puede cambiar la hipnosis, cuáles son sus límites y cómo los estudios cerebrales y clínicos separan la utilidad terapéutica de los mitos del control mental.",
   "excerpt": "Qué puede cambiar la hipnosis, cuáles son sus límites y cómo los estudios cerebrales y clínicos separan la utilidad terapéutica de los mitos del control mental.",
   "headlineHighlights": {
-    "red": "HIPNOSIS",
-    "gold": "MENTE"
+    "red": "Hipnosis",
+    "gold": "percepción"
   },
   "keywords": [
     "ciencia de la hipnosis",
@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/hypnosis-pocket-watch-ai.png",
     "alt": "Ilustración editorial generada por IA de una mujer recostada y un profesional con un reloj de bolsillo, no una fotografía de un tratamiento real"
@@ -40,7 +40,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La hipnosis puede modificar la atención, la percepción y la sensación de ser autor de nuestros actos. Eso no demuestra que un hipnotizador pueda apropiarse de otra mente. El enigma científico es más interesante que la respuesta cinematográfica: ¿cómo puede el lenguaje cambiar algo tan inmediato como el dolor mientras la persona permanece despierta y puede negarse? La evidencia verificada hasta el 11 de octubre de 2026 respalda algunos usos, pero también revela la distancia entre experimentos sorprendentes y afirmaciones generales."
+      "text": "Una sugestión puede cambiar cómo se percibe un movimiento. Saber si la hipnosis ayuda a un paciente requiere otro tipo de pruebas. Algunos estudios indican que reduce la ansiedad ante procedimientos médicos o dentales, pero el centro estadounidense NCCIH considera que los datos en conjunto aún no son concluyentes para este uso. [Definición de la División 30 de la APA, 2015](https://pubmed.ncbi.nlm.nih.gov/25365125/) [NIH NCCIH: evidencia clínica e incertidumbre de las guías](https://www.nccih.nih.gov/health/hypnosis)"
     },
     {
       "type": "heading",

@@ -2,22 +2,22 @@ import type { Article } from "@/data/articles";
 export const brainArticle: Article = {
   "id": "288",
   "slug": "human-brain-most-complex-organ",
-  "title": "The Human Brain: The Most Complex Organ We Know",
-  "seoTitle": "The Human Brain: Memory, Consciousness and Neuroscience",
+  "title": "How researchers counted the brain’s estimated 86 billion neurons",
+  "seoTitle": "How researchers counted the brain’s estimated 86 billion neurons",
   "metaDescription": "Explore brain anatomy, 86 billion neurons, memory, consciousness, sleep and neuroplasticity, separating discoveries from unanswered questions.",
   "excerpt": "Explore brain anatomy, 86 billion neurons, memory, consciousness, sleep and neuroplasticity, separating discoveries from unanswered questions.",
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-19",
-  "lastUpdated": "2026-10-19",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "15 min read",
   "coverImage": "/articles/brain-hero.png",
   "coverAlt": "PRESDA AI-generated anatomical illustration of a pink human brain viewed from the side on a grey background",
   "headlineHighlights": {
-    "red": "The Human Brain",
-    "gold": "The Most Complex Organ We Know"
+    "red": "brain",
+    "gold": "86 billion neurons"
   },
   "tags": [
     "Human Brain",
@@ -28,7 +28,7 @@ export const brainArticle: Article = {
   ],
   "content": [
     "Before you finish this sentence, your brain has already performed an extraordinary act. Light has become electrical activity, marks have become language, and language has acquired meaning. You may hear an inner voice, remember something you read years ago or notice a sound elsewhere in the room. None of this requires you to supervise the individual cells involved. The organ doing the work is also creating your experience of watching it happen.",
-    "The human brain is the central organ of the nervous system, coordinating sensation, movement, bodily regulation and cognition. Calling it the most complex organ we know expresses the scale of its interacting networks, not a scientific competition with a universally agreed score. Neuroscience can explain much about its cells and circuits. It cannot yet give a complete account of how those processes produce a remembered childhood, a difficult decision or the feeling of being someone.",
+    "The often quoted figure of 86 billion neurons comes from an average measured in adult male brains. How do researchers arrive at that figure, and what does counting cells leave unexplained about memory and consciousness? [Azevedo and colleagues, 2009](https://pubmed.ncbi.nlm.nih.gov/19226510/)",
     "## A living landscape inside the skull",
     "The brain is protected by the skull, membranes called meninges and cerebrospinal fluid. Its folded outer surface is part of the cerebrum, whose two hemispheres communicate through pathways including the corpus callosum. The folds increase the cortical surface that fits inside the head. Grey matter contains many neuronal cell bodies and local connections; white matter contains bundles of axons, many wrapped in insulating myelin. These are interacting tissues, not separate thinking and wiring departments. [NINDS: brain anatomy](https://www.ninds.nih.gov/sites/default/files/2025-05/know-your-brain-brian-basics.pdf)",
     "Frontal regions contribute to planning, movement and behavioural control; parietal regions integrate bodily and spatial information; temporal regions participate in hearing, language and memory; occipital regions are central to vision. Yet these labels describe emphases, not exclusive territories. Reading a face or following a conversation recruits multiple areas. A coloured map showing a single region lighting up is a simplification of coordinated activity that is already occurring across the brain.",

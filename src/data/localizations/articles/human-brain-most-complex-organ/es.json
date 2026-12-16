@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-19",
     "terminologyChecked": true
   },
-  "title": "El cerebro humano: el órgano más complejo que conocemos",
-  "seoTitle": "El cerebro humano: memoria, conciencia y neurociencia",
+  "title": "Cómo se estimó que el cerebro tiene 86.000 millones de neuronas",
+  "seoTitle": "Cómo se estimó que el cerebro tiene 86.000 millones de neuronas",
   "description": "Anatomía, 86.000 millones de neuronas, memoria, conciencia, sueño y neuroplasticidad: descubrimientos y preguntas abiertas sobre el cerebro.",
   "excerpt": "Anatomía, 86.000 millones de neuronas, memoria, conciencia, sueño y neuroplasticidad: descubrimientos y preguntas abiertas sobre el cerebro.",
   "headlineHighlights": {
-    "red": "El cerebro humano",
-    "gold": "el órgano más complejo"
+    "red": "cerebro",
+    "gold": "86.000 millones"
   },
   "keywords": [
     "El cerebro humano",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/brain-hero.png",
     "alt": "Ilustración anatómica generada por IA para PRESDA de un cerebro humano rosado de perfil sobre fondo gris"
@@ -37,7 +37,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El cerebro humano es el órgano central del sistema nervioso: coordina sensaciones, movimientos, regulación corporal y cognición. Llamarlo el órgano más complejo que conocemos expresa la magnitud de sus redes interactivas, no una competición científica con una puntuación universalmente aceptada. La neurociencia explica mucho sobre sus células y circuitos. Todavía no puede describir por completo cómo esos procesos producen un recuerdo infantil, una decisión difícil o la sensación de ser alguien."
+      "text": "La cifra de 86.000 millones de neuronas procede de una media calculada en cerebros de varones adultos. ¿Cómo se obtuvo esa estimación y qué preguntas sobre la memoria y la conciencia quedan abiertas al contar las células? [Azevedo y colaboradores, estimación del número de neuronas](https://pubmed.ncbi.nlm.nih.gov/19226510/)"
     },
     {
       "type": "heading",
