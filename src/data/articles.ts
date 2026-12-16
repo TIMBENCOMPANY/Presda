@@ -2168,18 +2168,18 @@ export const articles: Article[] = [
   {
     "id": "126",
     "slug": "history-of-alcohol-beer-wine-spirits",
-    "title": "ALCOHOL: 10,000-YEAR HISTORY OF HUMANITY’S FAVORITE DRINK",
+    "title": "A history of alcohol from ancient brewing to modern drinking customs",
     "seoTitle": "History of Alcohol: From Ancient Beer to Modern Spirits",
     "metaDescription": "Explore the history of alcohol, from prehistoric beer and ancient wine to distilled spirits, drinking culture and what alcohol does to the body.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "ALCOHOL",
-      "gold": "10,000-YEAR HISTORY"
+      "red": "alcohol",
+      "gold": "ancient brewing"
     },
     "excerpt": "From prehistoric fermentation to the modern bar, the global story of beer, wine and spirits, their cultural power and their effects on the human body.",
     "category": "Lifestyle",
     "date": "2026-09-22",
-    "lastUpdated": "2026-09-22",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/alcohol-humanity-favorite-drink-beer-wine-history.png",
     "coverAlt": "Editorial montage of ancient brewing, Egyptian and Mediterranean wine culture, a distillation vessel and a modern beer drinker",
@@ -2187,7 +2187,7 @@ export const articles: Article[] = [
     "content": [
       "A clay vessel can outlive the drink it once held by thousands of years. The liquid disappears, the people who shared it leave no names, and the celebration ends. Yet traces absorbed into pottery can survive, allowing archaeologists to ask a remarkably intimate question: what were people drinking before written history began?",
       "The history of alcohol has no known inventor and no single starting date. Evidence ranges from a mixed fermented drink in Neolithic China to early grape wine in the Caucasus and an interpretation of brewing remains older still. What follows is a history of discoveries, technologies and social choices, not a straight line from one civilization to every other. [Stanford: Evidence for brewing at Raqefet Cave](https://news.stanford.edu/stories/2018/09/crafting-beer-lead-cereal-cultivation) [Penn Museum: Fermented beverages of prehistoric China](https://www.penn.museum/research/project.php?pid=12) [McGovern and colleagues, PNAS: Early Neolithic wine of Georgia](https://pmc.ncbi.nlm.nih.gov/articles/PMC5715782/)",
-      "The title’s 10,000 years is a broad frame, not a proven birthday. Nor does humanity’s favorite drink mean that everyone drinks, or that alcohol outranks water, tea or coffee by a measured global total. Abstinence belongs to this story too. Alcohol has accompanied hospitality and celebration, but also coercion, dependence, illness and political conflict.",
+      "A residue can tell us something about what a vessel held. It tells us much less about who drank from it, how often or who chose to abstain. Those questions matter when tracing the place of alcohol in hospitality, religious observance and public health.",
       "The supplied hero is an imaginative editorial montage of brewing, wine, distillation and modern drinking across different periods. It is not a reconstruction of one historical scene.",
       "## WHO INVENTED ALCOHOL?",
       "No identifiable person invented alcoholic drinks. Fermentation is a biological process: yeasts convert suitable sugars into ethanol and carbon dioxide. Humans learned to encourage a transformation that can also occur without them. A forgotten container of fruit or a stored mixture might have suggested the possibility, but no archaeological discovery identifies the first accidental sip. Plausible scenarios are not recorded events. [Institut Pasteur: Fermentation research, 1847–1862](https://www.pasteur.fr/en/about-us/early-years-1847-1862) [National Cancer Institute: Alcohol and cancer risk](https://www.cancer.gov/about-cancer/causes-prevention/risk/alcohol/alcohol-fact-sheet)",
@@ -22649,7 +22649,7 @@ export const articles: Article[] = [
       "From ancient Egypt and the first gold coins to African empires, colonial conquest, the Gold Rush and modern central banks - why has humanity valued gold for thousands of years?",
     category: "Business",
     date: "2026-09-10",
-    lastUpdated: "2026-09-10",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/history-of-gold-open-vault-gold-bars-approved.jpg",
     heroPreserveAspect: true,
@@ -22806,7 +22806,7 @@ export const articles: Article[] = [
       "Gold has no earnings, no dividend and no coupon. Its price reflects investor expectations, real interest rates, currency movements, central-bank demand, jewelry demand, mining supply and fear.",
       "A more accurate statement is this: gold has often acted as a hedge against extreme uncertainty and loss of confidence in financial systems, but it is not a guaranteed short-term inflation shield.",
       "## How Much Gold Exists?",
-      "The World Gold Council estimates that humanity has mined more than 216,000 metric tonnes of gold above ground, with most of it still existing in some recoverable form because gold is rarely destroyed. Its [above-ground gold stock data](https://www.gold.org/goldhub/data/how-much-gold) separates jewelry, private investment, official holdings and other uses.",
+      "In its [November 3, 2026 update](https://www.gold.org/goldhub/data/how-much-gold), the World Gold Council estimated that people had mined about 222,600 metric tonnes of gold throughout history. Roughly two thirds came out of the ground after 1950. The figure counts gold already extracted, including metal that has since been melted down and reused.",
       "That number is different from reserves.",
       "Above-ground stock means gold already mined and still present in human hands.",
       "Reserves mean known deposits that can be economically extracted under current conditions.",
@@ -26004,27 +26004,27 @@ export const articles: Article[] = [
   {
     id: "037",
     slug: "happiest-countries-in-the-world-2026",
-    title: "THE HAPPIEST COUNTRIES IN THE WORLD - AND WHY THEY KEEP WINNING",
+    title: "World Happiness Report 2026 puts Finland first and Costa Rica fourth",
     seoTitle: "Happiest Countries in the World 2026 - And Why",
     metaDescription:
       "Explore the happiest countries in the world in 2026, why Finland ranks No. 1 and what trust, health, freedom and support reveal.",
     headlineHighlights: {
-      red: "HAPPIEST COUNTRIES",
-      gold: "WHY THEY KEEP WINNING"
+      red: "Finland",
+      gold: "Costa Rica"
     },
     excerpt:
       "Finland is No. 1 for the ninth year in a row. But the world's happiest countries reveal something deeper: happiness is not simply about wealth - trust, social support, health, freedom and everyday quality of life matter too.",
     category: "Lifestyle",
     date: "2026-09-08",
-    lastUpdated: "2026-09-08",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/happiest-countries-in-the-world-2026.jpg",
     coverAlt:
       "People enjoying a bright Scandinavian lakeside landscape representing happiness, social connection and quality of life in Finland",
     homepageImagePosition: "50% 48%",
     content: [
-      "Finland is the happiest country in the world again.",
-      "According to the World Happiness Report 2026, Finland ranks No. 1 for the ninth consecutive year with a life-evaluation score of 7.764.",
+      "Finland ranks first in the 2026 World Happiness Report. The ranking compares national averages of people’s answers to a question about their own lives.",
+      "Finland’s average was 7.764 out of 10, putting it first for the ninth year in a row. Costa Rica scored 7.439 and came fourth.",
       "That does not mean Finns walk around smiling every minute of every day.",
       "The ranking is not a measurement of constant joy.",
       "It measures how people evaluate their lives as a whole.",
@@ -27443,19 +27443,19 @@ export const articles: Article[] = [
   {
     id: "033",
     slug: "history-of-egyptian-pyramids",
-    title: "THE PYRAMIDS: HOW ANCIENT EGYPT BUILT THE IMPOSSIBLE",
+    title: "How ancient Egyptians built the pyramids and what remains uncertain",
     seoTitle: "History of the Egyptian Pyramids: How Were They Built?",
     metaDescription:
       "Explore Egyptian pyramid history, from Djoser and Sneferu to Giza, Khufu, pyramid workers, construction evidence and mysteries that remain.",
     headlineHighlights: {
-      red: "PYRAMIDS",
-      gold: "ANCIENT EGYPT"
+      red: "ancient Egyptians",
+      gold: "pyramids"
     },
     excerpt:
       "More than 4,500 years ago, ancient Egyptians built monuments so enormous and precise that they still inspire mystery today. But the real story of the pyramids may be more fascinating than the myths.",
     category: "History",
     date: "2026-09-08",
-    lastUpdated: "2026-09-08",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/history-of-egyptian-pyramids.jpg",
     coverAlt:
