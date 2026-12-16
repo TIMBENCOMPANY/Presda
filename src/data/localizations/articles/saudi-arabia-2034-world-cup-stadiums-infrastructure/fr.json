@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "L’Arabie saoudite prépare la Coupe du monde de football 2034 autour d’un dossier prévoyant 15 stades dans cinq villes hôtes : Riyad, Djeddah, Al Khobar, Abha et NEOM. La FIFA lui a attribué l’organisation le 11 décembre 2024. L’attribution est acquise ; les plans des enceintes, les échéances et les engagements de transport ne sont pas tous réalisés ni restés inchangés. [FIFA : attribution de 2034 et documents de candidature](https://football-technology.fifa.com/tournament-organisation/world-cup-2034)"
+      "text": "L’Arabie saoudite prépare la Coupe du monde de football 2034 autour d’un dossier prévoyant 15 stades dans cinq villes hôtes : Riyad, Djeddah, Al Khobar, Abha et NEOM. La FIFA lui a attribué l’organisation le 11 décembre 2024. L’attribution est acquise ; les plans des enceintes, les échéances et les engagements de transport ne sont pas tous réalisés ni restés inchangés. [FIFA - choix du pays hôte de 2034 et dossier de candidature](https://football-technology.fifa.com/tournament-organisation/world-cup-2034)"
     },
     {
       "type": "paragraph",
@@ -267,7 +267,7 @@
   ],
   "sources": [
     {
-      "label": "FIFA : attribution de 2034 et documents de candidature",
+      "label": "FIFA - choix du pays hôte de 2034 et dossier de candidature",
       "url": "https://football-technology.fifa.com/tournament-organisation/world-cup-2034"
     },
     {
@@ -321,7 +321,7 @@
   ],
   "faq": [
     {
-      "question": "Combien de stades prévoit la candidature saoudienne ?",
+      "question": "Combien de stades prévoit la candidature saoudienne pour 2034 ?",
       "answer": "Le dossier initial en compte 15 : huit à Riyad, quatre à Djeddah et un à Al Khobar, Abha et NEOM. Ce plan daté ne prouve pas que toutes les enceintes sont achevées."
     },
     {

@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Arabia Saudí prepara el Mundial de fútbol de 2034 con una candidatura basada en 15 estadios repartidos entre cinco ciudades anfitrionas: Riad, Yeda, Al Khobar, Abha y NEOM. La FIFA confirmó la adjudicación el 11 de diciembre de 2024. La sede está decidida; los diseños, plazos y compromisos de transporte no están todos terminados ni se han mantenido sin cambios. [FIFA: adjudicación de 2034 y documentos de candidatura](https://football-technology.fifa.com/tournament-organisation/world-cup-2034)"
+      "text": "Arabia Saudí prepara el Mundial de fútbol de 2034 con una candidatura basada en 15 estadios repartidos entre cinco ciudades anfitrionas: Riad, Yeda, Al Khobar, Abha y NEOM. La FIFA confirmó la adjudicación el 11 de diciembre de 2024. La sede está decidida; los diseños, plazos y compromisos de transporte no están todos terminados ni se han mantenido sin cambios. [FIFA - elección de la sede de 2034 y expediente de candidatura](https://football-technology.fifa.com/tournament-organisation/world-cup-2034)"
     },
     {
       "type": "paragraph",
@@ -267,7 +267,7 @@
   ],
   "sources": [
     {
-      "label": "FIFA: adjudicación de 2034 y documentos de candidatura",
+      "label": "FIFA - elección de la sede de 2034 y expediente de candidatura",
       "url": "https://football-technology.fifa.com/tournament-organisation/world-cup-2034"
     },
     {
@@ -321,7 +321,7 @@
   ],
   "faq": [
     {
-      "question": "¿Cuántos estadios incluye la candidatura saudí?",
+      "question": "¿Cuántos estadios incluye la candidatura saudí para 2034?",
       "answer": "El dossier original propone 15: ocho en Riad, cuatro en Yeda y uno en Al Khobar, Abha y NEOM. Es un plan fechado, no una prueba de que todos estén terminados."
     },
     {

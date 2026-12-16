@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-23",
     "terminologyChecked": true
   },
-  "title": "Des scientifiques développent une technologie pour envoyer des odeurs par Internet",
-  "seoTitle": "Scentronic : transmettre des odeurs par Internet",
+  "title": "Comment Scentronic reproduit une odeur à partir de données transmises par Internet",
+  "seoTitle": "Comment Scentronic reproduit une odeur à partir de données transmises par Internet",
   "description": "Le prototype Scentronic reconnaît cinq odeurs et déclenche leur diffusion à distance. Recherche de l'Ohio State, tests humains, limites et applications.",
   "excerpt": "Le prototype Scentronic reconnaît cinq odeurs et déclenche leur diffusion à distance. Recherche de l'Ohio State, tests humains, limites et applications.",
   "headlineHighlights": {
-    "red": "scientifiques",
-    "gold": "odeurs par Internet"
+    "red": "Scentronic",
+    "gold": "odeur"
   },
   "keywords": [
     "scientifiques",
@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-23",
-  "updatedAt": "2026-10-23",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/news-oct23-late-scent-hero.png",
     "alt": "Illustration IA d'un laboratoire imaginaire avec une interface olfactive"

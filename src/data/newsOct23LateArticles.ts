@@ -3,22 +3,22 @@ export const newsOct23LateArticles: Article[] = [
   {
     "id": "321",
     "slug": "scentronic-smells-internet-ohio-state-research",
-    "title": "Scientists Develop Technology to Send Smells Over the Internet",
-    "seoTitle": "Scentronic: Sending Smells Over the Internet, Explained",
+    "title": "How Scentronic recreates a smell using data sent over the internet",
+    "seoTitle": "How Scentronic recreates a smell using data sent over the internet",
     "metaDescription": "Ohio State's Scentronic prototype recognizes five odors and triggers remote fragrance release. Explore the research, human tests, limitations and applications.",
     "excerpt": "Ohio State's Scentronic prototype recognizes five odors and triggers remote fragrance release. Explore the research, human tests, limitations and applications.",
     "category": "AI",
     "schemaType": "NewsArticle",
     "date": "2026-10-23",
-    "lastUpdated": "2026-10-23",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "6 min read",
     "coverImage": "/articles/news-oct23-late-scent-hero.png",
     "coverAlt": "AI illustration of an imagined fragrance laboratory with a scent interface",
     "headlineHighlights": {
-      "red": "Scientists",
-      "gold": "Smells Over the Internet"
+      "red": "Scentronic",
+      "gold": "data"
     },
     "tags": [
       "Scentronic",

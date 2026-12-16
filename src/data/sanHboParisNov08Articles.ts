@@ -3,22 +3,22 @@ export const sanHboParisNov08Articles: Article[] = [
   {
     "id": "424",
     "slug": "san-peoples-southern-africa-deep-ancestry-living-cultures",
-    "title": "THE SAN PEOPLE: AMONG THE OLDEST LIVING HUMAN LINEAGES ON EARTH",
+    "title": "San peoples of southern Africa and what ancestry studies can tell us",
     "seoTitle": "San Peoples: Deep Ancestry, Rock Art and Living Cultures",
     "metaDescription": "Explore San ancestry, languages, rock art and modern southern African communities, and why genetics cannot identify them as the world’s “first people”.",
     "excerpt": "Explore San ancestry, languages, rock art and modern southern African communities, and why genetics cannot identify them as the world’s “first people”.",
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-08",
-    "lastUpdated": "2026-11-08",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/san-southern-africa-heritage-rock-art-ai-editorial-illustration.jpg",
     "coverAlt": "AI illustration of imagined San people near a fire and painted rock in a southern African landscape.",
     "headlineHighlights": {
-      "red": "THE SAN PEOPLE",
-      "gold": "OLDEST LIVING HUMAN LINEAGES"
+      "red": "San peoples",
+      "gold": "southern Africa"
     },
     "tags": [
       "San peoples",
