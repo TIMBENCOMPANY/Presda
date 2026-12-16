@@ -9,9 +9,9 @@
     "reviewedAt": "2026-10-01",
     "terminologyChecked": true
   },
-  "title": "ALZHEIMER : QUE SE PASSE-T-IL LORSQUE LE CERVEAU COMMENCE À VOUS OUBLIER ?",
+  "title": "Maladie d’Alzheimer : les changements de mémoire que les proches peuvent remarquer",
   "excerpt": "La maladie d’Alzheimer modifie le cerveau bien avant que la vie quotidienne ne commence à se détériorer. Au cœur de la science de la perte de mémoire, les limites des nouveaux traitements et les liens humains qui comptent encore.",
-  "seoTitle": "Maladie d'Alzheimer : mémoire, symptômes et traitement | PRESDA",
+  "seoTitle": "Maladie d’Alzheimer : les changements de mémoire que les proches peuvent remarquer",
   "description": "Explorez les symptômes de la maladie d’Alzheimer, l’amyloïde, la protéine tau et la perte de mémoire, l’évolution du diagnostic et des traitements, et ce que la maladie signifie pour les patients et leurs familles.",
   "keywords": [
     "La maladie d'Alzheimer",
@@ -38,11 +38,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Une question ordinaire peut devenir le premier avertissement d’une famille. A quelle heure partons-nous ? Une réponse est donnée, comprise et apparemment oubliée. Quelques minutes plus tard, la question revient. La répétition à elle seule ne permet pas d'établir un diagnostic. Mais lorsque les conversations, les itinéraires et les responsabilités familiers deviennent de plus en plus difficiles à maintenir, quelque chose de plus qu'une distraction quotidienne peut se produire."
-    },
-    {
-      "type": "paragraph",
-      "text": "La maladie d’Alzheimer menace les capacités qui nous aident à reconnaître que notre vie est la nôtre. Cela rend la discussion effrayante et facile à déformer. Il ne s’agit ni d’un vieillissement inéluctable, ni d’un simple vidage d’un classeur mental. Il s’agit d’une maladie progressive des cellules cérébrales vivantes, de leurs connexions et des systèmes qui permettent aux individus de se souvenir, d’interpréter et d’agir."
+      "text": "Répéter une question peut être un signe précoce de la maladie d’Alzheimer. C’est souvent l’évolution des habitudes qui alerte les proches. Une personne qui réglait seule ses factures peut commencer à oublier des paiements ou mettre bien plus de temps à accomplir des tâches familières. Ces observations aident le médecin à évaluer les changements, mais aucune ne suffit à poser le diagnostic. [Institut national américain du vieillissement, maladie d’Alzheimer](https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet)"
     },
     {
       "type": "paragraph",
@@ -552,8 +548,8 @@
     }
   ],
   "headlineHighlights": {
-    "red": "ALZHEIMER",
-    "gold": "VOUS OUBLIER"
+    "red": "Alzheimer",
+    "gold": "mémoire"
   },
   "readingTimeMinutes": 25
 }

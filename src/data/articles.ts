@@ -15062,25 +15062,24 @@ export const articles: Article[] = [
   {
     "id": "078",
     "slug": "alzheimers-disease-brain-memory-loss",
-    "title": "ALZHEIMER’S: WHAT HAPPENS WHEN THE BRAIN BEGINS TO FORGET YOU?",
-    "seoTitle": "Alzheimer’s Disease: Memory, Symptoms & Treatment | PRESDA",
+    "title": "Alzheimer’s disease: how memory changes and what families may notice",
+    "seoTitle": "Alzheimer’s disease: how memory changes and what families may notice",
     "metaDescription": "Explore Alzheimer’s symptoms, amyloid, tau and memory loss, how diagnosis and treatments are changing, and what the disease means for patients and families.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "ALZHEIMER’S",
-      "gold": "FORGET YOU?"
+      "red": "Alzheimer’s disease",
+      "gold": "memory"
     },
     "excerpt": "Alzheimer’s changes the brain long before daily life begins to unravel. Inside the science of memory loss, the limits of new treatments and the human connections that still matter.",
     "category": "Science",
     "date": "2026-09-15",
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/alzheimers-disease-brain-memory-loss.webp",
     "coverAlt": "Conceptual editorial illustration of an older man holding a family photograph, with fading scenes of a lifetime behind him; an illustration of memory loss, not a documentary patient portrait",
     "homepageImagePosition": "72% 20%",
     "content": [
-      "An ordinary question can become a family’s first warning. What time are we leaving? An answer is given, understood and apparently forgotten. Minutes later, the question returns. The repetition alone cannot establish a diagnosis. But when familiar conversations, routes and responsibilities become steadily harder to hold together, something more than everyday distraction may be happening.",
-      "Alzheimer’s disease threatens abilities that help us recognize our lives as our own. That makes it frightening to discuss and easy to misrepresent. It is neither inevitable aging nor a simple emptying of a mental filing cabinet. It is a progressive disease of living brain cells, their connections and the systems that allow people to remember, interpret and act.",
+      "Repeating a question can be an early sign of Alzheimer’s disease. What matters to a family is often the pattern of change. Someone who used to manage household bills without help may start missing payments or take much longer to finish familiar tasks. These details can help a clinician assess what has changed, although no single example establishes the diagnosis. [NIH/NIA: Alzheimer’s disease overview](https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet)",
       "The title’s image of a brain forgetting its owner is a metaphor. A person with Alzheimer’s does not become less human as their abilities change. Understanding the biology matters; so does understanding the person who must live with it.",
       "This article reflects evidence and regulatory information checked on September 15, 2026. Treatment approvals described below refer to the United States; availability and eligibility vary internationally. The supplied hero is a conceptual editorial illustration of memory loss, not a documentary portrait or a representation of every patient’s experience.",
       "## Alzheimer’s, Dementia and Normal Aging Are Different",

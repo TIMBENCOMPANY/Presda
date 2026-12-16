@@ -9,9 +9,9 @@
     "reviewedAt": "2026-10-01",
     "terminologyChecked": true
   },
-  "title": "ALZHEIMER: ¿QUÉ PASA CUANDO EL CEREBRO EMPIEZA A OLVIDARTE?",
+  "title": "Enfermedad de Alzheimer: cambios en la memoria que pueden observar las familias",
   "excerpt": "El Alzheimer cambia el cerebro mucho antes de que la vida diaria comience a desmoronarse. Dentro de la ciencia de la pérdida de memoria, los límites de los nuevos tratamientos y las conexiones humanas que aún importan.",
-  "seoTitle": "Enfermedad de Alzheimer: memoria, síntomas y tratamiento | PRESDA",
+  "seoTitle": "Enfermedad de Alzheimer: cambios en la memoria que pueden observar las familias",
   "description": "Explore los síntomas del Alzheimer, el amiloide, la tau y la pérdida de memoria, cómo están cambiando el diagnóstico y los tratamientos, y qué significa la enfermedad para los pacientes y sus familias.",
   "keywords": [
     "enfermedad de alzheimer",
@@ -38,11 +38,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Una pregunta común y corriente puede convertirse en la primera advertencia de una familia. ¿A qué hora nos vamos? Una respuesta se da, se comprende y aparentemente se olvida. Minutos después, vuelve la pregunta. La repetición por sí sola no puede establecer un diagnóstico. Pero cuando las conversaciones, rutas conocidas y responsabilidades habituales se vuelven cada vez más difíciles de mantener, es posible que esté sucediendo algo más que la distracción cotidiana."
-    },
-    {
-      "type": "paragraph",
-      "text": "La enfermedad de Alzheimer amenaza las capacidades que nos ayudan a reconocer nuestras vidas como propias. Eso hace que sea aterrador discutirlo y fácil tergiversarlo. No se trata de un envejecimiento inevitable ni de un simple vaciado de un archivador mental. Es una enfermedad progresiva de las células cerebrales vivas, sus conexiones y los sistemas que permiten a las personas recordar, interpretar y actuar."
+      "text": "Repetir una pregunta puede ser un signo temprano de la enfermedad de Alzheimer. A menudo la familia se fija en cómo cambian las rutinas. Alguien que antes gestionaba las facturas sin ayuda puede empezar a olvidar pagos o tardar mucho más en realizar tareas habituales. Estos detalles orientan la evaluación médica, aunque ninguno basta para establecer el diagnóstico. [Instituto Nacional sobre el Envejecimiento de EE. UU., enfermedad de Alzheimer](https://www.nia.nih.gov/health/alzheimers-and-dementia/alzheimers-disease-fact-sheet)"
     },
     {
       "type": "paragraph",
@@ -552,8 +548,8 @@
     }
   ],
   "headlineHighlights": {
-    "red": "ALZHEIMER",
-    "gold": "EL CEREBRO"
+    "red": "Alzheimer",
+    "gold": "memoria"
   },
   "readingTimeMinutes": 23
 }
