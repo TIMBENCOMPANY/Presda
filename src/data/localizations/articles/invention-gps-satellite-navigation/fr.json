@@ -36,11 +36,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le GPS détermine la position d’un récepteur en mesurant le temps de trajet de signaux radio émis par des satellites dont la position est connue. Une solution autonome en trois dimensions utilise normalement au moins quatre satellites pour calculer la position et l’erreur d’horloge du récepteur. Le point bleu ne provient pas d’une photographie prise depuis l’espace. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
+      "text": "Le GPS détermine la position d’un récepteur en mesurant le temps de trajet de signaux radio émis par des satellites dont la position est connue. Une solution autonome en trois dimensions utilise normalement au moins quatre satellites pour calculer la position et l’erreur d’horloge du récepteur. Le point bleu ne provient pas d’une photographie prise depuis l’espace. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [GPS.gov · Présentation du système](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
-      "text": "Cette invention collective est passée de la navigation militaire à une infrastructure civile. Derrière la simplicité du smartphone se trouvent des prévisions orbitales, des stations au sol, des horloges atomiques et des décennies de miniaturisation. Le résultat paraît immédiat parce que cette complexité reste invisible pour l’utilisateur. [Source · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+      "text": "Cette invention collective est passée de la navigation militaire à une infrastructure civile. Derrière la simplicité du smartphone se trouvent des prévisions orbitales, des stations au sol, des horloges atomiques et des décennies de miniaturisation. Le résultat paraît immédiat parce que cette complexité reste invisible pour l’utilisateur. [DARPA · Histoire du GPS](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Après le lancement de Spoutnik en 1957, des chercheurs utilisent les variations de fréquence de ses émissions pour déterminer son orbite. L’idée fonctionne aussi à l’inverse : connaître une orbite permet de situer un récepteur. Cette méthode fondée sur l’effet Doppler inspire Transit, système de navigation de la marine américaine. [Source · www.darpa.mil (1)](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation) [Naval History and Heritage Command · Histoire de la navigation par satellite](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+      "text": "Après le lancement de Spoutnik en 1957, des chercheurs utilisent les variations de fréquence de ses émissions pour déterminer son orbite. L’idée fonctionne aussi à l’inverse : connaître une orbite permet de situer un récepteur. Cette méthode fondée sur l’effet Doppler inspire Transit, système de navigation de la marine américaine. [DARPA - Transit et les débuts de la navigation par satellite](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation) [Naval History and Heritage Command · Histoire de la navigation par satellite](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
     },
     {
       "type": "table",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’ARPA finance son développement en 1958 et un satellite de navigation atteint l’orbite en 1960. Transit est un précurseur important, mais ne correspond pas au GPS actuel sous un autre nom. Sa méthode et sa couverture diffèrent du positionnement continu développé ensuite. [Source · www.darpa.mil (1)](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation)"
+      "text": "L’ARPA finance son développement en 1958 et un satellite de navigation atteint l’orbite en 1960. Transit est un précurseur important, mais ne correspond pas au GPS actuel sous un autre nom. Sa méthode et sa couverture diffèrent du positionnement continu développé ensuite. [DARPA - Transit et les débuts de la navigation par satellite](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation)"
     },
     {
       "type": "heading",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le programme moderne prend forme en 1973, dans un effort de défense réunissant des recherches antérieures. Les programmes 621B de l’armée de l’air et Timation de la marine contribuent à sa conception. La direction du programme par Bradford Parkinson et les travaux de Roger Easton sur le temps font partie d’une histoire impliquant de nombreuses équipes. [Source · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [Naval History and Heritage Command · Histoire de la navigation par satellite](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+      "text": "Le programme moderne prend forme en 1973, dans un effort de défense réunissant des recherches antérieures. Les programmes 621B de l’armée de l’air et Timation de la marine contribuent à sa conception. La direction du programme par Bradford Parkinson et les travaux de Roger Easton sur le temps font partie d’une histoire impliquant de nombreuses équipes. [DARPA · Histoire du GPS](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [Naval History and Heritage Command · Histoire de la navigation par satellite](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
     },
     {
       "type": "paragraph",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les satellites émettent des informations temporelles et orbitales. Le récepteur compare l’émission à l’arrivée pour estimer une distance. Comme sa propre horloge comporte un décalage, on parle de pseudodistance. Plusieurs mesures permettent de calculer trois coordonnées et une correction de l’horloge. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
+      "text": "Les satellites émettent des informations temporelles et orbitales. Le récepteur compare l’émission à l’arrivée pour estimer une distance. Comme sa propre horloge comporte un décalage, on parle de pseudodistance. Plusieurs mesures permettent de calculer trois coordonnées et une correction de l’horloge. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [GPS.gov · Présentation du système](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
@@ -139,11 +139,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Conçu pour un usage militaire, le GPS offre aussi un signal civil accessible sans abonnement au service satellitaire. En mai 2000, les États-Unis cessent d’utiliser la disponibilité sélective, qui dégradait volontairement la précision civile. Cette décision améliore l’utilité du positionnement pour les utilisateurs civils. [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/) [Source · archive.gps.gov (7)](https://archive.gps.gov/systems/gps/modernization/sa/)"
+      "text": "Conçu pour un usage militaire, le GPS offre aussi un signal civil accessible sans abonnement au service satellitaire. En mai 2000, les États-Unis cessent d’utiliser la disponibilité sélective, qui dégradait volontairement la précision civile. Cette décision améliore l’utilité du positionnement pour les utilisateurs civils. [GPS.gov · Présentation du système](https://archive.gps.gov/systems/gps/) [GPS.gov · Historique de la disponibilité sélective](https://archive.gps.gov/systems/gps/modernization/sa/)"
     },
     {
       "type": "paragraph",
-      "text": "Elle ne supprime pas les erreurs et ne crée pas à elle seule les applications de navigation. L’accès aux signaux et la réduction de la taille des récepteurs sont deux évolutions distinctes, dont la combinaison rend la navigation portable pratique. [Source · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [Source · archive.gps.gov (7)](https://archive.gps.gov/systems/gps/modernization/sa/)"
+      "text": "Elle ne supprime pas les erreurs et ne crée pas à elle seule les applications de navigation. L’accès aux signaux et la réduction de la taille des récepteurs sont deux évolutions distinctes, dont la combinaison rend la navigation portable pratique. [DARPA · Histoire du GPS](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [GPS.gov · Historique de la disponibilité sélective](https://archive.gps.gov/systems/gps/modernization/sa/)"
     },
     {
       "type": "heading",
@@ -151,11 +151,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Immeubles, arbres et ponts peuvent masquer ou réfléchir les signaux. L’atmosphère, la géométrie des satellites et la conception du récepteur comptent également. Les indications archivées de GPS.gov évoquent environ 4,9 mètres pour un smartphone sous ciel dégagé : un ordre de grandeur typique, pas une garantie universelle. [Source · archive.gps.gov (6)](https://archive.gps.gov/systems/gps/performance/accuracy/)"
+      "text": "Immeubles, arbres et ponts peuvent masquer ou réfléchir les signaux. L’atmosphère, la géométrie des satellites et la conception du récepteur comptent également. Les indications archivées de GPS.gov évoquent environ 4,9 mètres pour un smartphone sous ciel dégagé : un ordre de grandeur typique, pas une garantie universelle. [GPS.gov · Précision et erreurs locales](https://archive.gps.gov/systems/gps/performance/accuracy/)"
     },
     {
       "type": "paragraph",
-      "text": "Des équipements spécialisés, plusieurs fréquences et des corrections permettent une précision bien supérieure dans de bonnes conditions. La qualité du signal spatial ne se confond pas avec l’erreur réelle de l’utilisateur. Une mauvaise adresse peut aussi provenir de la carte, sans panne de réception satellitaire. [Source · archive.gps.gov (6)](https://archive.gps.gov/systems/gps/performance/accuracy/)"
+      "text": "Des équipements spécialisés, plusieurs fréquences et des corrections permettent une précision bien supérieure dans de bonnes conditions. La qualité du signal spatial ne se confond pas avec l’erreur réelle de l’utilisateur. Une mauvaise adresse peut aussi provenir de la carte, sans panne de réception satellitaire. [GPS.gov · Précision et erreurs locales](https://archive.gps.gov/systems/gps/performance/accuracy/)"
     },
     {
       "type": "heading",
@@ -163,11 +163,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le GPS fournit positionnement, navigation et temps. Il sert à synchroniser des systèmes autant qu’à guider des véhicules. Son segment spatial émet, le segment de contrôle surveille et actualise, et les récepteurs forment le segment utilisateur. La fiabilité dépend des trois ensembles. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
+      "text": "Le GPS fournit positionnement, navigation et temps. Il sert à synchroniser des systèmes autant qu’à guider des véhicules. Son segment spatial émet, le segment de contrôle surveille et actualise, et les récepteurs forment le segment utilisateur. La fiabilité dépend des trois ensembles. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [GPS.gov · Présentation du système](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
-      "text": "GPS désigne la constellation américaine ; GNSS englobe plusieurs systèmes de navigation satellitaire. Un téléphone peut en combiner plusieurs avec d’autres sources de localisation. La carte, la connexion mobile et le récepteur remplissent des fonctions différentes, même lorsqu’un écran unique les rassemble. [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
+      "text": "GPS désigne la constellation américaine ; GNSS englobe plusieurs systèmes de navigation satellitaire. Un téléphone peut en combiner plusieurs avec d’autres sources de localisation. La carte, la connexion mobile et le récepteur remplissent des fonctions différentes, même lorsqu’un écran unique les rassemble. [GPS.gov · Présentation du système](https://archive.gps.gov/systems/gps/)"
     }
   ],
   "sources": [
@@ -176,7 +176,7 @@
       "url": "https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation"
     },
     {
-      "label": "Référence en anglais · DARPA: miniaturized GPS receivers and the 1973 system",
+      "label": "DARPA · Histoire du GPS",
       "url": "https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers"
     },
     {
@@ -188,15 +188,15 @@
       "url": "https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/"
     },
     {
-      "label": "Référence en anglais · GPS.gov official archive: system overview",
+      "label": "GPS.gov · Présentation du système",
       "url": "https://archive.gps.gov/systems/gps/"
     },
     {
-      "label": "Référence en anglais · GPS.gov official archive: accuracy and local sources of error",
+      "label": "GPS.gov · Précision et erreurs locales",
       "url": "https://archive.gps.gov/systems/gps/performance/accuracy/"
     },
     {
-      "label": "Référence en anglais · GPS.gov official archive: Selective Availability",
+      "label": "GPS.gov · Historique de la disponibilité sélective",
       "url": "https://archive.gps.gov/systems/gps/modernization/sa/"
     },
     {
