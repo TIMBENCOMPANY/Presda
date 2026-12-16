@@ -71,11 +71,11 @@ export const featuresNov14Articles: Article[] = [
         "url": "https://african.football/morocco-goalkeeper-yassine-bounou-marks-100th-cap-in-5-1-win-over-niger/"
       },
       {
-        "name": "Source · fifa.com",
+        "name": "FIFA, shortlist for The Best men’s goalkeeper",
         "url": "https://www.fifa.com/en/articles/the-best-fifa-mens-goalkeeper-shortlist-nominees-alisson-bounou-courtois-ederson-martinez"
       },
       {
-        "name": "Source · fifa.com",
+        "name": "FIFA, Morocco and Spain in the 2022 World Cup shootout",
         "url": "https://www.fifa.com/es/articles/marruecos-dio-el-golpe-y-elimino-a-espana-por-penales-copa-mundial-qatar-2022"
       }
     ],
@@ -152,7 +152,7 @@ export const featuresNov14Articles: Article[] = [
         "url": "https://www.bloomsbury.com/uk/42-tales-from-life-9781035924370/"
       },
       {
-        "name": "Oxford University Press",
+        "name": "Oxford University Press, ISBN 9780198788607",
         "url": "https://www.oup.com.au/books/general-interest/biological-sciences/9780198788607"
       },
       {
@@ -164,7 +164,7 @@ export const featuresNov14Articles: Article[] = [
         "url": "https://commons.wikimedia.org/wiki/File:Haeckel_Stephoidea_edit.jpg"
       },
       {
-        "name": "Oxford University Press",
+        "name": "Oxford University Press, ISBN 9780198788782",
         "url": "https://www.oup.com.au/books/general-interest/biological-sciences/9780198788782"
       }
     ],

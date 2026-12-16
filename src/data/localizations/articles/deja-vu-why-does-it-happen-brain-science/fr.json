@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dejavu-science-dream-brain-science.png",
     "alt": "Illustration artistique d’un homme sur un pont dans une ville historique, avec une silhouette répétée évoquant l’étrange familiarité du déjà-vu"
@@ -459,20 +459,6 @@
     {
       "label": "NHS : épilepsie, symptômes et situations nécessitant de l’aide",
       "url": "https://www.nhs.uk/conditions/epilepsy/"
-    }
-  ],
-  "faq": [
-    {
-      "question": "De quoi parle cet article de PRESDA ?",
-      "answer": "Un instant nouveau semble soudain appartenir à vos souvenirs. Ce que la familiarité, les expériences sur la mémoire et les neurosciences révèlent du déjà-vu, et ce qui reste incertain."
-    },
-    {
-      "question": "À quelle rubrique appartient cet article ?",
-      "answer": "Cet article appartient à la rubrique Science de PRESDA."
-    },
-    {
-      "question": "Qui a publié cet article ?",
-      "answer": "L’article « DÉJÀ-VU : POURQUOI CETTE IMPRESSION ? CE QU’EXPLIQUENT LES NEUROSCIENCES » a été publié par PRESDA Editorial sur PRESDA."
     }
   ]
 }

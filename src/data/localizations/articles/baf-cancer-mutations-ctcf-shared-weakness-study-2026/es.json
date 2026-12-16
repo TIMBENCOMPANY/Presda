@@ -107,7 +107,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La aplicación exige un fármaco adecuado, resultados reproducibles, toxicidad aceptable y ensayos humanos que demuestren seguridad y beneficio en poblaciones definidas. El NCI explica que las terapias dirigidas suelen requerir biomarcadores y pueden presentar resistencia y efectos adversos. Una alteración BAF no es una prescripción. Las opciones establecidas y los ensayos legítimos deben discutirse con oncología. [Fuente · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [Fuente · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
+      "text": "La aplicación exige un fármaco adecuado, resultados reproducibles, toxicidad aceptable y ensayos humanos que demuestren seguridad y beneficio en poblaciones definidas. El NCI explica que las terapias dirigidas suelen requerir biomarcadores y pueden presentar resistencia y efectos adversos. Una alteración BAF no es una prescripción. Las opciones establecidas y los ensayos legítimos deben discutirse con oncología. [Fuente · www.cancer.gov (3)](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [Fuente · www.cancer.gov (4)](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
       "url": "https://www.nature.com/articles/s41586-026-11197-w"
     },
     {
-      "label": "Fuente · www.cancer.gov",
+      "label": "Referencia en inglés · National Cancer Institute: targeted cancer therapy",
       "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies"
     },
     {
-      "label": "Fuente · www.cancer.gov",
+      "label": "Referencia en inglés · National Cancer Institute: cancer clinical trials",
       "url": "https://www.cancer.gov/about-cancer/treatment/clinical-trials"
     }
   ],

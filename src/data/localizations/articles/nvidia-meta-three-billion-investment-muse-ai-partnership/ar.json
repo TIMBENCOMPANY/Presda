@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قدمت Meta خدمة Muse في سبتمبر بوصفها وكيلا شخصيا للذكاء الاصطناعي يعمل عبر واجهته الخاصة وWhatsApp. ويتجاوز هدفه المعلن الإجابة عن الأسئلة إلى استخدام أدوات لتنفيذ المهام. وتصف Meta آلة افتراضية آمنة ومنفصلة تضم متصفحا باعتبارها جزءا من النظام الذي يدعم هذه الإجراءات. [المصدر: about.fb.com](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)"
+      "text": "قدمت Meta خدمة Muse في سبتمبر بوصفها وكيلا شخصيا للذكاء الاصطناعي يعمل عبر واجهته الخاصة وWhatsApp. ويتجاوز هدفه المعلن الإجابة عن الأسئلة إلى استخدام أدوات لتنفيذ المهام. وتصف Meta آلة افتراضية آمنة ومنفصلة تضم متصفحا باعتبارها جزءا من النظام الذي يدعم هذه الإجراءات. [المصدر: about.fb.com (3)](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)"
     },
     {
       "type": "paragraph",
@@ -77,7 +77,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قدمت Meta في أكتوبر نموذجي Muse Wonder وWonder Full. توفر النماذج قدرات يمكن للمنتجات الاستفادة منها، بينما يضيف الوكيل واجهات وأدوات وضوابط. ويصف إعلان النماذج توزيعها عبر منتجات للمطورين والبرمجة، إلى جانب خطط للوكيل. التعامل مع جميع هذه الطبقات كتطبيق واحد يحجب ما تستهدف الشراكة تحسينه. [المصدر: about.fb.com](https://about.fb.com/news/2026/10/introducing-muse-wonder-models/)"
+      "text": "قدمت Meta في أكتوبر نموذجي Muse Wonder وWonder Full. توفر النماذج قدرات يمكن للمنتجات الاستفادة منها، بينما يضيف الوكيل واجهات وأدوات وضوابط. ويصف إعلان النماذج توزيعها عبر منتجات للمطورين والبرمجة، إلى جانب خطط للوكيل. التعامل مع جميع هذه الطبقات كتطبيق واحد يحجب ما تستهدف الشراكة تحسينه. [المصدر: about.fb.com (5)](https://about.fb.com/news/2026/10/introducing-muse-wonder-models/)"
     },
     {
       "type": "heading",
@@ -109,7 +109,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تصف Meta استراتيجيتها للبنية التحتية بأنها مزيج من رقائقها الخاصة وشركاء خارجيين، منهم NVIDIA وAMD وAWS. وهذا سياق مهم: لا يثبت الاتفاق علاقة توريد حصرية، ولا تخلي Meta عن مشروعاتها التقنية الأخرى. [المصدر: about.fb.com](https://about.fb.com/news/2026/06/what-is-compute-power-meta-ai-infrastructure/)"
+      "text": "تصف Meta استراتيجيتها للبنية التحتية بأنها مزيج من رقائقها الخاصة وشركاء خارجيين، منهم NVIDIA وAMD وAWS. وهذا سياق مهم: لا يثبت الاتفاق علاقة توريد حصرية، ولا تخلي Meta عن مشروعاتها التقنية الأخرى. [المصدر: about.fb.com (7)](https://about.fb.com/news/2026/06/what-is-compute-power-meta-ai-infrastructure/)"
     },
     {
       "type": "paragraph",
@@ -138,7 +138,7 @@
       "url": "https://www.investing.com/news/stock-market-news/nvidia-meta-partner-on-muse-agent-as-nvidia-invests-3-billion-4974243"
     },
     {
-      "label": "المصدر: about.fb.com",
+      "label": "وصف المرجع بالإنجليزية · Meta's Muse launch",
       "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
     },
     {
@@ -146,7 +146,7 @@
       "url": "https://ai.meta.com/muse/"
     },
     {
-      "label": "المصدر: about.fb.com",
+      "label": "وصف المرجع بالإنجليزية · Meta: Muse Wonder models",
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
     },
     {
@@ -154,7 +154,7 @@
       "url": "https://www.nvidia.com/en-us/glossary/ai-inference/"
     },
     {
-      "label": "المصدر: about.fb.com",
+      "label": "وصف المرجع بالإنجليزية · Meta: computing infrastructure",
       "url": "https://about.fb.com/news/2026/06/what-is-compute-power-meta-ai-infrastructure/"
     }
   ],

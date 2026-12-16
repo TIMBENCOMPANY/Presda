@@ -21,3 +21,21 @@ export function contentSecurityPolicy({ adsensePrepared = false, cmpPrepared = f
     "media-src 'self'", "worker-src 'self' blob:", "manifest-src 'self'", "upgrade-insecure-requests"
   ].join("; ");
 }
+
+// A locked release must not open extra hosts because of stale host variables.
+export function releasePolicy(account, env) {
+  const unlocked = account.servingEnabled === true;
+  return contentSecurityPolicy({
+    adsensePrepared: unlocked && env.ADSENSE_CSP_PREPARED === "true",
+    cmpPrepared: unlocked && env.GOOGLE_CMP_ENABLED === "true"
+  });
+}
+
+// Offline rehearsal only. Never attach this policy to static/cached HTML.
+// A serving route must generate a fresh nonce and apply it to every trusted
+// script on *the same response*, including Next bootstrap and CMP scripts.
+export function nonceRehearsal(nonce) {
+  if (!/^[A-Za-z0-9+/_-]{22,}={0,2}$/.test(nonce)) throw new Error("Missing or malformed nonce");
+  const base = contentSecurityPolicy({adsensePrepared:true,cmpPrepared:true});
+  return base.replace(/script-src [^;]+/, "script-src 'nonce-" + nonce + "' 'strict-dynamic'");
+}

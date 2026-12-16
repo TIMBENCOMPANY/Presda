@@ -27,7 +27,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/football-fans-ultras-hooligans-violence-team.png",
     "alt": "رسم توضيحي فني للملعب لمشجع يرتدي وشاحًا، مع المشجعين والأعلام والدخان والشرطة في المدرجات"
@@ -486,20 +486,6 @@
     {
       "label": "موسوعة ستانفورد للفلسفة: فلسفة الرياضة",
       "url": "https://plato.stanford.edu/entries/sport/"
-    }
-  ],
-  "faq": [
-    {
-      "question": "ما هو موضوع مقالة PRESDA هذه؟",
-      "answer": "لماذا قد يبدو النادي كأنه عائلة، ويمكن أن تبدو الهزيمة شخصية، ويمكن أن تلهم نفس الروابط التضامن أو العداء. البحث وراء مشجعي كرة القدم."
-    },
-    {
-      "question": "إلى أي فئة تنتمي هذه القصة؟",
-      "answer": "هذه القصة جزء من تغطية نمط الحياة لـ PRESDA."
-    },
-    {
-      "question": "من نشر هذا المقال؟",
-      "answer": "مشجعو كرة القدم: علم النفس وراء العاطفة والتنافس والعنف نشرته هيئة تحرير PRESDA على موقع PRESDA."
     }
   ],
   "headlineHighlights": {

@@ -29,7 +29,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-17",
-  "updatedAt": "2026-09-17",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/carthage-hannibal-punic-empire.webp",
     "alt": "إعادة تصور تحريرية لقائد قرطاجي يطل على ميناء مضاء بالقمر في تونس القديمة"
@@ -400,20 +400,6 @@
     {
       "label": "ليفيوس: قرطاج الرومانية",
       "url": "https://www.livius.org/articles/place/carthage/roman-carthage/"
-    }
-  ],
-  "faq": [
-    {
-      "question": "ما موضوع هذه المقالة من PRESDA؟",
-      "answer": "قوة بحرية من شمال أفريقيا، وقائد هزّ روما، وحضارة أوسع من حروبها. اكتشف ثروة قرطاج وسكانها وتدميرها وإرثها المختلف عليه."
-    },
-    {
-      "question": "إلى أي قسم تنتمي هذه القصة؟",
-      "answer": "تندرج هذه القصة ضمن تغطية التاريخ في PRESDA."
-    },
-    {
-      "question": "من نشر هذه المقالة؟",
-      "answer": "نشرت هيئة تحرير PRESDA مقالة «قرطاج: الإمبراطورية التي كادت تُركع روما» على PRESDA."
     }
   ]
 }

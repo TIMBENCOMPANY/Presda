@@ -83,11 +83,11 @@ export const photographyArticle: Article = {
       "url": "https://www.hrc.utexas.edu/niepce-heliograph/"
     },
     {
-      "name": "The Met",
+      "name": "The Met, Louis Daguerre and photography",
       "url": "https://www.metmuseum.org/essays/daguerre-1787-1851-and-the-invention-of-photography"
     },
     {
-      "name": "The Met",
+      "name": "The Met, William Henry Fox Talbot and photography",
       "url": "https://www.metmuseum.org/essays/william-henry-fox-talbot-1800-1877-and-the-invention-of-photography"
     },
     {
@@ -99,7 +99,7 @@ export const photographyArticle: Article = {
       "url": "https://siarchives.si.edu/blog/highlight-photo-cold-vault-gelatin-dry-plate-negatives"
     },
     {
-      "name": "George Eastman Museum",
+      "name": "George Eastman Museum, 1888 Kodak camera",
       "url": "https://collections.eastman.org/objects/560428/1888-kodak-camera"
     },
     {
@@ -107,7 +107,7 @@ export const photographyArticle: Article = {
       "url": "https://www.kodak.com/en/company/page/photography-history/"
     },
     {
-      "name": "George Eastman Museum",
+      "name": "George Eastman Museum, from camera obscura to Kodak",
       "url": "https://www.eastman.org/camera-obscura-revolutionary-kodak"
     },
     {

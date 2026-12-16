@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Una lata Red Bull es un producto; una carrera, película o partido asociado a la marca es una experiencia. La empresa reunió ambas cosas bajo el mismo nombre. Lanzada en Austria el 1 de abril de 1987, la bebida internacional dio lugar a un negocio que patrocina atletas, opera equipos y produce entretenimiento. Su expansión va mucho más allá de un logotipo sobre un coche. [Fuente: www.redbull.com](https://www.redbull.com/int-en/energydrink/company-profile)"
+      "text": "Una lata Red Bull es un producto; una carrera, película o partido asociado a la marca es una experiencia. La empresa reunió ambas cosas bajo el mismo nombre. Lanzada en Austria el 1 de abril de 1987, la bebida internacional dio lugar a un negocio que patrocina atletas, opera equipos y produce entretenimiento. Su expansión va mucho más allá de un logotipo sobre un coche. [Fuente: www.redbull.com (1)](https://www.redbull.com/int-en/energydrink/company-profile)"
     },
     {
       "type": "heading",
@@ -79,7 +79,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El fútbol añadió aficionados locales, calendarios de liga y formación juvenil. El resumen de Red Bull fecha su entrada en Salzburgo en 2005, Nueva York en 2006 y Leipzig en 2009. Eso no convierte a todos los clubes en instituciones nuevas: Salzburgo y Nueva York tenían historia previa. Compartir marca tampoco implica idéntico control jurídico en todos los sistemas nacionales. [Fuente: www.redbull.com](https://www.redbull.com/nl-nl/red-bull-voetbalclubs-overzicht)"
+      "text": "El fútbol añadió aficionados locales, calendarios de liga y formación juvenil. El resumen de Red Bull fecha su entrada en Salzburgo en 2005, Nueva York en 2006 y Leipzig en 2009. Eso no convierte a todos los clubes en instituciones nuevas: Salzburgo y Nueva York tenían historia previa. Compartir marca tampoco implica idéntico control jurídico en todos los sistemas nacionales. [Fuente: www.redbull.com (6)](https://www.redbull.com/nl-nl/red-bull-voetbalclubs-overzicht)"
     },
     {
       "type": "heading",
@@ -108,7 +108,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.redbull.com",
+      "label": "Referencia en inglés · Red Bull: company profile and 1987 launch",
       "url": "https://www.redbull.com/int-en/energydrink/company-profile"
     },
     {
@@ -128,7 +128,7 @@
       "url": "https://www.formula1.com/en/information/red-bull-racing-year-by-year.5gsBMoMf3DhOSBOJ8Cx8Bi"
     },
     {
-      "label": "Fuente: www.redbull.com",
+      "label": "Referencia en inglés · Red Bull: football clubs and entry dates",
       "url": "https://www.redbull.com/nl-nl/red-bull-voetbalclubs-overzicht"
     }
   ],

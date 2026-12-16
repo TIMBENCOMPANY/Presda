@@ -57,7 +57,7 @@ export const bradleyGigiArticle: Article = {
       "url": "https://www.cosmopolitan.com/entertainment/celebs/a74027736/are-gigi-hadid-and-bradley-cooper-maddied/"
     },
     {
-      "name": "ELLE",
+      "name": "ELLE, the Boucheron ring",
       "url": "https://www.elle.com/culture/celebrities/a73358095/gigi-hadid-boucheron-ring-bradley-cooper-details/"
     },
     {
@@ -77,7 +77,7 @@ export const bradleyGigiArticle: Article = {
       "url": "https://www.glamour.com/story/gigi-hadid-and-bradley-cooper-timeline"
     },
     {
-      "name": "ELLE",
+      "name": "ELLE, rings and marriage speculation",
       "url": "https://www.elle.com/culture/celebrities/a73336394/gigi-hadid-bradley-cooper-new-rings-marriage-rumors-explained/"
     },
     {

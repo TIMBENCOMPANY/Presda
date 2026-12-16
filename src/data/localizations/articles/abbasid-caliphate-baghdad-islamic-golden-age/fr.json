@@ -30,7 +30,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/abbasid-caliphate-baghdad-islamic-golden-age.webp",
     "alt": "Reconstitution historique éditoriale de savants partageant un manuscrit illustré devant une vue imaginée de Bagdad abbasside"
@@ -601,20 +601,6 @@
     {
       "label": "Encyclopædia Iranica : Nasir al-Din al-Tusi",
       "url": "https://www.iranicaonline.org/articles/%E1%B9%ADusi-na%E1%B9%A3ir-al-din-i-biography/"
-    }
-  ],
-  "faq": [
-    {
-      "question": "De quoi parle cet article de PRESDA ?",
-      "answer": "Une ville de califes, de marchands, de traducteurs et de savants a fait dialoguer des traditions lointaines. Comment Bagdad abbasside a transformé le savoir et pourquoi son héritage a survécu à 1258."
-    },
-    {
-      "question": "À quelle rubrique appartient cet article ?",
-      "answer": "Cet article fait partie de la rubrique Histoire de PRESDA."
-    },
-    {
-      "question": "Qui a publié cet article ?",
-      "answer": "L’article « CALIFAT ABBASSIDE : QUAND BAGDAD EST DEVENUE LE CENTRE DU MONDE » a été publié par la rédaction de PRESDA sur PRESDA."
     }
   ]
 }

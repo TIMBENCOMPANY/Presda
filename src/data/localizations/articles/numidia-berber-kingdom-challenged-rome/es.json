@@ -31,7 +31,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-09-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/numidia-berber-kingdom-algeria.png",
     "alt": "Ilustración editorial de un rey númida y caballería con vistas a una ciudad y montañas del Mediterráneo norteafricano"
@@ -183,14 +183,6 @@
     },
     {
       "type": "paragraph",
-      "text": "**¿Dónde estaba Numidia?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Numidia se centró principalmente en lo que hoy es el norte y el este de Argelia, con un territorio que se extendió a partes del actual Túnez y regiones vecinas en diferentes períodos. Sus fronteras históricas cambiaron y no coinciden con la Argelia moderna."
-    },
-    {
-      "type": "paragraph",
       "text": "**¿Eran los númidas bereberes?**"
     },
     {
@@ -204,30 +196,6 @@
     {
       "type": "paragraph",
       "text": "La caballería ligera númida utilizó la velocidad, la exploración, el hostigamiento y las retiradas fingidas. Sus pequeños caballos y su movilidad fueron eficaces en terrenos del norte de África y los convirtieron en valiosos aliados en las guerras del Mediterráneo."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Quién era Masinisa?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Masinisa fue un rey masilios que se alió con Escipión el Africano, ayudó a derrotar a Sífax y Aníbal y unificó gran parte de Numidia después de la batalla de Zama en 202 a. C."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Qué fue la Guerra Yugurtina?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Fue la guerra de Roma contra el rey númida Yugurta, fechada convencionalmente entre el 112 y el 105 a. C. La resistencia de Yugurta y el soborno romano se convirtieron en el tema de la influyente pero fuertemente moralizada historia de Salustio."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Cuándo se convirtió Numidia en romana?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "El control romano se desarrolló por etapas. La derrota de Juba I en 46 a. C. puso fin a su reino independiente, pero los gobernantes posteriores, los acuerdos clientelistas y las reorganizaciones provinciales significaron que la incorporación fue un proceso más que un simple evento."
     }
   ],
   "sources": [

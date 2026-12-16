@@ -36,11 +36,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "يحدد GPS موقع جهاز الاستقبال بقياس زمن وصول إشارات راديوية من أقمار معروفة المواقع. ويحتاج الحل المستقل المعتاد في ثلاثة أبعاد إلى أربعة أقمار على الأقل لحساب الموقع وخطأ ساعة الجهاز. فالنقطة الزرقاء نتيجة حساب للزمن والهندسة، وليست صورة يلتقطها قمر للشخص في الشارع. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+      "text": "يحدد GPS موقع جهاز الاستقبال بقياس زمن وصول إشارات راديوية من أقمار معروفة المواقع. ويحتاج الحل المستقل المعتاد في ثلاثة أبعاد إلى أربعة أقمار على الأقل لحساب الموقع وخطأ ساعة الجهاز. فالنقطة الزرقاء نتيجة حساب للزمن والهندسة، وليست صورة يلتقطها قمر للشخص في الشارع. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
-      "text": "كان الاختراع جهداً هندسياً جماعياً انتقل من الملاحة العسكرية إلى البنية الأساسية المدنية. وتخفي سهولة الهاتف تنبؤات بالمدارات ومحطات تحكم وساعات ذرية وعقوداً من تطوير أجهزة أصغر. لا يرى المستخدم هذه المنظومة، لكنه يعتمد على عمل أجزائها معاً. [المصدر · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+      "text": "كان الاختراع جهداً هندسياً جماعياً انتقل من الملاحة العسكرية إلى البنية الأساسية المدنية. وتخفي سهولة الهاتف تنبؤات بالمدارات ومحطات تحكم وساعات ذرية وعقوداً من تطوير أجهزة أصغر. لا يرى المستخدم هذه المنظومة، لكنه يعتمد على عمل أجزائها معاً. [المصدر · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "بعد إطلاق سبوتنيك عام 1957 وجد باحثون أن تغير تردد إشاراته يساعد على حساب مداره. ويمكن عكس المبدأ: إذا عرفنا مدار القمر أمكن استخدام الإشارة لتحديد موقع المستقبل. قامت على تأثير دوبلر منظومة ترانزيت المبكرة التابعة للبحرية الأمريكية. [المصدر · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation) [المصدر · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+      "text": "بعد إطلاق سبوتنيك عام 1957 وجد باحثون أن تغير تردد إشاراته يساعد على حساب مداره. ويمكن عكس المبدأ: إذا عرفنا مدار القمر أمكن استخدام الإشارة لتحديد موقع المستقبل. قامت على تأثير دوبلر منظومة ترانزيت المبكرة التابعة للبحرية الأمريكية. [المصدر · www.darpa.mil (1)](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation) [المصدر · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
     },
     {
       "type": "table",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "مولت ARPA تطوير ترانزيت عام 1958، ووصل قمر ملاحي إلى المدار عام 1960. كان النظام سلفاً مهماً، لكنه ليس GPS الحالي باسم مختلف. فقد اختلفت طريقة القياس والتغطية عن منظومة تحديد الموقع المستمر التي تطورت لاحقاً. [المصدر · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation)"
+      "text": "مولت ARPA تطوير ترانزيت عام 1958، ووصل قمر ملاحي إلى المدار عام 1960. كان النظام سلفاً مهماً، لكنه ليس GPS الحالي باسم مختلف. فقد اختلفت طريقة القياس والتغطية عن منظومة تحديد الموقع المستمر التي تطورت لاحقاً. [المصدر · www.darpa.mil (1)](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation)"
     },
     {
       "type": "heading",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تبلور البرنامج الحديث عام 1973 ضمن جهد دفاعي أمريكي جمع أبحاثاً سابقة، منها برنامج 621B للقوات الجوية وتايميشن للبحرية. وتدخل قيادة برادفورد باركنسون للبرنامج وأعمال روجر إيستون في التوقيت ضمن تاريخ شاركت فيه مؤسسات وفرق كثيرة، لا مخترع منفرد فقط. [المصدر · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+      "text": "تبلور البرنامج الحديث عام 1973 ضمن جهد دفاعي أمريكي جمع أبحاثاً سابقة، منها برنامج 621B للقوات الجوية وتايميشن للبحرية. وتدخل قيادة برادفورد باركنسون للبرنامج وأعمال روجر إيستون في التوقيت ضمن تاريخ شاركت فيه مؤسسات وفرق كثيرة، لا مخترع منفرد فقط. [المصدر · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
     },
     {
       "type": "paragraph",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تبث الأقمار معلومات عن التوقيت والمدار. ويقارن الجهاز زمن الإرسال بزمن الاستقبال لتقدير المسافة. ولأن ساعته ليست مطابقة تماماً لساعات الأقمار، يسمى القياس مسافة كاذبة أو شبه مسافة. وتتيح القياسات المتعددة حساب إحداثيات المكان الثلاثة وتصحيح انحراف الساعة. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+      "text": "تبث الأقمار معلومات عن التوقيت والمدار. ويقارن الجهاز زمن الإرسال بزمن الاستقبال لتقدير المسافة. ولأن ساعته ليست مطابقة تماماً لساعات الأقمار، يسمى القياس مسافة كاذبة أو شبه مسافة. وتتيح القياسات المتعددة حساب إحداثيات المكان الثلاثة وتصحيح انحراف الساعة. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
@@ -139,11 +139,11 @@
     },
     {
       "type": "paragraph",
-      "text": "بدأ GPS لأغراض عسكرية، لكن خدمته المدنية أصبحت متاحة من دون اشتراك في إشارة الأقمار. وفي مايو 2000 أوقفت الولايات المتحدة الإتاحة الانتقائية، أي الإضعاف المتعمد لدقة الاستخدام المدني. جعل ذلك تحديد الموقع أكثر فائدة للمستخدمين المدنيين في العالم. [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/) [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/modernization/sa/)"
+      "text": "بدأ GPS لأغراض عسكرية، لكن خدمته المدنية أصبحت متاحة من دون اشتراك في إشارة الأقمار. وفي مايو 2000 أوقفت الولايات المتحدة الإتاحة الانتقائية، أي الإضعاف المتعمد لدقة الاستخدام المدني. جعل ذلك تحديد الموقع أكثر فائدة للمستخدمين المدنيين في العالم. [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/) [المصدر · archive.gps.gov (7)](https://archive.gps.gov/systems/gps/modernization/sa/)"
     },
     {
       "type": "paragraph",
-      "text": "لم يلغ القرار كل الأخطاء، ولم ينشئ تطبيقات الملاحة وحده. فتحسين الإشارات وتصغير إلكترونيات الاستقبال مساران مختلفان اجتمعا لجعل الملاحة المحمولة عملية. ولذلك لا يصح اختزال ظهور الهاتف الملاحي في قرار سياسي واحد أو شريحة إلكترونية واحدة. [المصدر · www.darpa.mil](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/modernization/sa/)"
+      "text": "لم يلغ القرار كل الأخطاء، ولم ينشئ تطبيقات الملاحة وحده. فتحسين الإشارات وتصغير إلكترونيات الاستقبال مساران مختلفان اجتمعا لجعل الملاحة المحمولة عملية. ولذلك لا يصح اختزال ظهور الهاتف الملاحي في قرار سياسي واحد أو شريحة إلكترونية واحدة. [المصدر · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · archive.gps.gov (7)](https://archive.gps.gov/systems/gps/modernization/sa/)"
     },
     {
       "type": "heading",
@@ -151,11 +151,11 @@
     },
     {
       "type": "paragraph",
-      "text": "قد تحجب المباني والأشجار والجسور الإشارات أو تعكسها. وتؤثر أيضاً ظروف الغلاف الجوي وتوزيع الأقمار وتصميم الجهاز. وتورد إرشادات GPS.gov المؤرشفة نحو 4.9 أمتار لدقة هاتف نموذجية تحت سماء مكشوفة، لا ضماناً لكل جهاز وشارع ووقت. [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/performance/accuracy/)"
+      "text": "قد تحجب المباني والأشجار والجسور الإشارات أو تعكسها. وتؤثر أيضاً ظروف الغلاف الجوي وتوزيع الأقمار وتصميم الجهاز. وتورد إرشادات GPS.gov المؤرشفة نحو 4.9 أمتار لدقة هاتف نموذجية تحت سماء مكشوفة، لا ضماناً لكل جهاز وشارع ووقت. [المصدر · archive.gps.gov (6)](https://archive.gps.gov/systems/gps/performance/accuracy/)"
     },
     {
       "type": "paragraph",
-      "text": "يمكن للمستقبلات المتخصصة والترددات المتعددة وخدمات التصحيح تحقيق دقة أعلى بكثير في ظروف مناسبة. فدقة الإشارة في الفضاء ليست خطأ موقع المستخدم نفسه. وقد يكون الوصول إلى عنوان خاطئ ناتجاً من بيانات الخريطة، لا خلل قياس الإشارات الفضائية. [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/performance/accuracy/)"
+      "text": "يمكن للمستقبلات المتخصصة والترددات المتعددة وخدمات التصحيح تحقيق دقة أعلى بكثير في ظروف مناسبة. فدقة الإشارة في الفضاء ليست خطأ موقع المستخدم نفسه. وقد يكون الوصول إلى عنوان خاطئ ناتجاً من بيانات الخريطة، لا خلل قياس الإشارات الفضائية. [المصدر · archive.gps.gov (6)](https://archive.gps.gov/systems/gps/performance/accuracy/)"
     },
     {
       "type": "heading",
@@ -163,20 +163,20 @@
     },
     {
       "type": "paragraph",
-      "text": "يوفر GPS تحديد الموقع والملاحة والتوقيت، فتساعد ساعاته على مزامنة أنظمة متعددة. يبث القطاع الفضائي الإشارات، ويراقب قطاع التحكم المنظومة ويحدثها، وتشكل أجهزة الاستقبال قطاع المستخدم. لذلك يحتاج التشغيل الموثوق إلى أكثر من إطلاق أقمار في المدار. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+      "text": "يوفر GPS تحديد الموقع والملاحة والتوقيت، فتساعد ساعاته على مزامنة أنظمة متعددة. يبث القطاع الفضائي الإشارات، ويراقب قطاع التحكم المنظومة ويحدثها، وتشكل أجهزة الاستقبال قطاع المستخدم. لذلك يحتاج التشغيل الموثوق إلى أكثر من إطلاق أقمار في المدار. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
-      "text": "يشير GPS إلى الكوكبة الأمريكية، بينما GNSS اسم أوسع لأنظمة الملاحة الفضائية. وقد يجمع الهاتف عدة كوكبات مع مدخلات أخرى لتحديد المكان. وتؤدي الخريطة واتصال البيانات ومستقبل الأقمار وظائف مختلفة، رغم ظهورها معاً على شاشة واحدة. [المصدر · archive.gps.gov](https://archive.gps.gov/systems/gps/)"
+      "text": "يشير GPS إلى الكوكبة الأمريكية، بينما GNSS اسم أوسع لأنظمة الملاحة الفضائية. وقد يجمع الهاتف عدة كوكبات مع مدخلات أخرى لتحديد المكان. وتؤدي الخريطة واتصال البيانات ومستقبل الأقمار وظائف مختلفة، رغم ظهورها معاً على شاشة واحدة. [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
     }
   ],
   "sources": [
     {
-      "label": "المصدر · www.darpa.mil",
+      "label": "وصف المرجع بالإنجليزية · DARPA: Transit and the origins of satellite navigation",
       "url": "https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation"
     },
     {
-      "label": "المصدر · www.darpa.mil",
+      "label": "وصف المرجع بالإنجليزية · DARPA: miniaturized GPS receivers and the 1973 system",
       "url": "https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers"
     },
     {
@@ -188,15 +188,15 @@
       "url": "https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/"
     },
     {
-      "label": "المصدر · archive.gps.gov",
+      "label": "وصف المرجع بالإنجليزية · GPS.gov official archive: system overview",
       "url": "https://archive.gps.gov/systems/gps/"
     },
     {
-      "label": "المصدر · archive.gps.gov",
+      "label": "وصف المرجع بالإنجليزية · GPS.gov official archive: accuracy and local sources of error",
       "url": "https://archive.gps.gov/systems/gps/performance/accuracy/"
     },
     {
-      "label": "المصدر · archive.gps.gov",
+      "label": "وصف المرجع بالإنجليزية · GPS.gov official archive: Selective Availability",
       "url": "https://archive.gps.gov/systems/gps/modernization/sa/"
     },
     {

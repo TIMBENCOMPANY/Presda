@@ -31,7 +31,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/armenian-history.png",
     "alt": "Reconstitution éditoriale d'un ancien dirigeant arménien surplombant une forteresse de montagne et les hauts plateaux arméniens"
@@ -190,46 +190,6 @@
       "text": "QUESTIONS FRÉQUEMMENT POSÉES"
     },
     {
-      "type": "paragraph",
-      "text": "**Ourartu était-il la même chose que l'ancienne Arménie ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Ourartu a occupé une grande partie des hauts plateaux arméniens ultérieurs et a laissé d'importantes forteresses et ouvrages d'irrigation, mais sa langue et son identité politique étaient distinctes de celles attestées plus tard chez les Arméniens. Une certaine continuité régionale et culturelle est possible, mais les historiens ne traitent pas l’Ourartu et l’Arménie comme des États ou des peuples identiques."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Quelle était la taille de l'empire de Tigrane le Grand ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Tigrane dirigeait un puissant noyau arménien et étendit brièvement son autorité à toute la Syrie, le nord de la Mésopotamie et les régions voisines. Les récits anciens et les cartes ultérieures peuvent exagérer le contrôle uniforme. Certaines régions étaient gouvernées directement, tandis que d'autres payaient un tribut, hébergeaient des garnisons ou suivaient les dirigeants alliés."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Pourquoi Rome a-t-elle vaincu Tigrane ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Les armées romaines combinaient une logistique disciplinée, des commandants expérimentés et une pression politique à un moment où l'expansion de Tigrane dépassait sa base administrative. Lucullus a capturé Tigranocerta et Pompée a imposé un accord qui a laissé l'Arménie indépendante dans son noyau mais a supprimé la plupart des conquêtes occidentales."
-    },
-    {
-      "type": "paragraph",
-      "text": "**L'Arménie est-elle devenue chrétienne exactement en 301 ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "301 est la date traditionnelle associée à la conversion de Tiridate III et de Grégoire l'Illuminateur. La chronologie est débattue et de nombreux chercheurs placent l'adoption officielle au début du IVe siècle, parfois vers 314. L'année exacte ne doit pas être présentée comme un fait établi."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Qu'est-il arrivé à l'ancienne monarchie arménienne ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "La partition romaine et sassanide réduisit son territoire et la monarchie arsacide prit fin au Ve siècle. Les nobles, les évêques, les villes et les monastères arméniens ont continué sous la direction des gouverneurs impériaux, préservant les institutions qui ont ensuite soutenu les royaumes bagratide et cilicien."
-    },
-    {
       "type": "heading",
       "text": "SOURCES ET LECTURES COMPLÉMENTAIRES"
     },
@@ -273,7 +233,7 @@
     },
     {
       "label": "Musée Gulbenkian : Tétradrachme de Tigrane le Grand",
-      "url": "https://gulbenkian.pt/museu/en/works/tetradrachm-of-tigranes-the-great-coin/"
+      "url": "https://gulbenkian.pt/museu/en/works/tetradrachm-of-tigranes-ii-the-great-coin/"
     },
     {
       "label": "UNESCO : Site archéologique d'Ani",

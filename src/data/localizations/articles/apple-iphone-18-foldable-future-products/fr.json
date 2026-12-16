@@ -27,7 +27,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-10",
-  "updatedAt": "2026-09-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/apple-iphone-18-foldable-future-products.webp",
     "alt": "Illustration éditoriale PRESDA de l’iPhone 18 Pro, d’un concept d’iPhone pliant et d’un symbole Apple lumineux dans une scène sombre haut de gamme"
@@ -470,20 +470,6 @@
     {
       "label": "SEC des États-Unis : formulaire 10-K d’Apple pour l’exercice 2025",
       "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm"
-    }
-  ],
-  "faq": [
-    {
-      "question": "De quoi parle cet article de PRESDA ?",
-      "answer": "Apple ouvre un nouveau cycle matériel avec l’iPhone 18 Pro, son premier iPhone pliant et une place croissante pour l’IA. L’article examine ce que ces produits révèlent de sa stratégie future."
-    },
-    {
-      "question": "Dans quelle rubrique figure cet article ?",
-      "answer": "Il appartient à la rubrique Business de PRESDA."
-    },
-    {
-      "question": "Qui a publié cet article ?",
-      "answer": "LA NOUVELLE ÈRE D’APPLE : iPHONE 18, MODÈLES PLIANTS ET AVENIR DE SON ÉCOSYSTÈME a été publié sur PRESDA par PRESDA Editorial."
     }
   ]
 }

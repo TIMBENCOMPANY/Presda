@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Voyager 1 se trouve déjà à plus d’un jour-lumière de la Terre. La NASA confirme le franchissement du seuil le 18 novembre 2026 vers 10 h 16 UTC, à environ 25,902 milliards de kilomètres, soit 16,094 milliards de miles. Il s’agit d’une distance, et non d’un déplacement de la sonde à la vitesse de la lumière. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)"
+      "text": "Voyager 1 se trouve déjà à plus d’un jour-lumière de la Terre. La NASA confirme le franchissement du seuil le 18 novembre 2026 vers 10 h 16 UTC, à environ 25,902 milliards de kilomètres, soit 16,094 milliards de miles. Il s’agit d’une distance, et non d’un déplacement de la sonde à la vitesse de la lumière. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)"
     },
     {
       "type": "paragraph",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un jour-lumière correspond à la distance parcourue par la lumière dans le vide en 24 heures. À 299 792,458 kilomètres par seconde, cela représente environ 25,902 milliards de kilomètres. L’année-lumière emploie une année au lieu d’un jour. Voyager 1 n’a pas franchi une année-lumière : elle a mis plus de 49 ans pour atteindre cette séparation. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+      "text": "Un jour-lumière correspond à la distance parcourue par la lumière dans le vide en 24 heures. À 299 792,458 kilomètres par seconde, cela représente environ 25,902 milliards de kilomètres. L’année-lumière emploie une année au lieu d’un jour. Voyager 1 n’a pas franchi une année-lumière : elle a mis plus de 49 ans pour atteindre cette séparation. [Source · science.nasa.gov (4)](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
     },
     {
       "type": "table",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette unité rend la distance sensible sous forme d’attente. Une transmission radio nécessite environ une journée à l’aller et une autre pour une réponse immédiate. Traitement et programmation peuvent ajouter des délais. Les deux jours expliquent le trajet des signaux, sans garantir le délai opérationnel de chaque commande. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/)"
+      "text": "Cette unité rend la distance sensible sous forme d’attente. Une transmission radio nécessite environ une journée à l’aller et une autre pour une réponse immédiate. Traitement et programmation peuvent ajouter des délais. Les deux jours expliquent le trajet des signaux, sans garantir le délai opérationnel de chaque commande. [Source · science.nasa.gov (4)](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/)"
     },
     {
       "type": "heading",
@@ -99,11 +99,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La distance à la Terre diffère de celle au Soleil et de la longueur totale du trajet. La Terre tourne elle aussi autour du Soleil. Son mouvement explique pourquoi le compteur géocentrique ne progresse pas à un rythme fixe déduit uniquement de la vitesse de la sonde par rapport au Soleil. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+      "text": "La distance à la Terre diffère de celle au Soleil et de la longueur totale du trajet. La Terre tourne elle aussi autour du Soleil. Son mouvement explique pourquoi le compteur géocentrique ne progresse pas à un rythme fixe déduit uniquement de la vitesse de la sonde par rapport au Soleil. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
     },
     {
       "type": "paragraph",
-      "text": "La valeur du 29 novembre correspond à environ 173,3 unités astronomiques depuis la Terre. Une unité astronomique vaut approximativement la distance moyenne Terre-Soleil. La valeur est arrondie, puisque les deux objets continuent de bouger. Pour une donnée ultérieure, le compteur de la NASA est préférable à un chiffre daté lu comme s’il était direct. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "La valeur du 29 novembre correspond à environ 173,3 unités astronomiques depuis la Terre. Une unité astronomique vaut approximativement la distance moyenne Terre-Soleil. La valeur est arrondie, puisque les deux objets continuent de bouger. Pour une donnée ultérieure, le compteur de la NASA est préférable à un chiffre daté lu comme s’il était direct. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "subheading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le service public de la NASA fournit deux positions horodatées avec des distances séparées à la Terre et au Soleil. Le calcul utilise les entrées terrestres autour de 20 h UTC et l’interpolation du compteur NASA. Les données et le calcul sont conservés dans le dossier de vérification. L’heure fixe permet la reproduction sans revendiquer une précision éditoriale au mètre. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "Le service public de la NASA fournit deux positions horodatées avec des distances séparées à la Terre et au Soleil. Le calcul utilise les entrées terrestres autour de 20 h UTC et l’interpolation du compteur NASA. Les données et le calcul sont conservés dans le dossier de vérification. L’heure fixe permet la reproduction sans revendiquer une précision éditoriale au mètre. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "heading",
@@ -119,11 +119,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Voyager 1 a décollé le 5 septembre 1977, après Voyager 2. Les numéros n’indiquent pas l’ordre de lancement. Sa route plus rapide lui permit de dépasser sa jumelle cette année-là. Ses rencontres planétaires majeures furent Jupiter le 5 mars 1979 et Saturne le 12 novembre 1980. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/timeline/)"
+      "text": "Voyager 1 a décollé le 5 septembre 1977, après Voyager 2. Les numéros n’indiquent pas l’ordre de lancement. Sa route plus rapide lui permit de dépasser sa jumelle cette année-là. Ses rencontres planétaires majeures furent Jupiter le 5 mars 1979 et Saturne le 12 novembre 1980. [Source · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov (6)](https://science.nasa.gov/mission/voyager/timeline/)"
     },
     {
       "type": "paragraph",
-      "text": "Les observations transformèrent la connaissance des géantes et de leurs lunes. Le passage près de Titan contribua à orienter la trajectoire hors du parcours planétaire. C’est Voyager 2, et non Voyager 1, qui visita ensuite Uranus et Neptune. Le nom commun de la mission ne doit pas confondre leurs itinéraires. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+      "text": "Les observations transformèrent la connaissance des géantes et de leurs lunes. Le passage près de Titan contribua à orienter la trajectoire hors du parcours planétaire. C’est Voyager 2, et non Voyager 1, qui visita ensuite Uranus et Neptune. Le nom commun de la mission ne doit pas confondre leurs itinéraires. [Source · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
     },
     {
       "type": "heading",
@@ -131,11 +131,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le 14 février 1990, Voyager 1 regarda en arrière pour l’image terrestre appelée Pale Blue Dot. Elle appartient à une autre phase de la mission. Notre illustration d’ouverture n’est pas davantage une nouvelle photographie prise près de la sonde ; la Terre n’y est pas représentée à une échelle réaliste. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/timeline/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+      "text": "Le 14 février 1990, Voyager 1 regarda en arrière pour l’image terrestre appelée Pale Blue Dot. Elle appartient à une autre phase de la mission. Notre illustration d’ouverture n’est pas davantage une nouvelle photographie prise près de la sonde ; la Terre n’y est pas représentée à une échelle réaliste. [Source · science.nasa.gov (6)](https://science.nasa.gov/mission/voyager/timeline/) [Source · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
     },
     {
       "type": "paragraph",
-      "text": "Voyager 1 franchit l’héliopause le 25 août 2012. Cette frontière sépare l’héliosphère, dominée par le vent solaire et son environnement magnétique, du milieu extérieur. La NASA confirma ce franchissement en 2013. La date du phénomène et celle de sa confirmation scientifique constituent deux jalons distincts. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/timeline/)"
+      "text": "Voyager 1 franchit l’héliopause le 25 août 2012. Cette frontière sépare l’héliosphère, dominée par le vent solaire et son environnement magnétique, du milieu extérieur. La NASA confirma ce franchissement en 2013. La date du phénomène et celle de sa confirmation scientifique constituent deux jalons distincts. [Source · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov (6)](https://science.nasa.gov/mission/voyager/timeline/)"
     },
     {
       "type": "subheading",
@@ -143,7 +143,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ici, le milieu interstellaire désigne l’extérieur de l’héliopause. Voyager 1 n’a pas pour autant dépassé le lointain nuage d’Oort ni cessé de subir la gravité solaire. La FAQ de la NASA explique que la limite du Système solaire dépend de ce que l’on mesure. Une formule spectaculaire ne doit pas effacer cette distinction. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+      "text": "Ici, le milieu interstellaire désigne l’extérieur de l’héliopause. Voyager 1 n’a pas pour autant dépassé le lointain nuage d’Oort ni cessé de subir la gravité solaire. La FAQ de la NASA explique que la limite du Système solaire dépend de ce que l’on mesure. Une formule spectaculaire ne doit pas effacer cette distinction. [Source · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
     },
     {
       "type": "heading",
@@ -151,11 +151,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le jalon a coïncidé avec un problème technique. Le communiqué du 19 novembre indique l’absence de données scientifiques ou techniques depuis le 14, malgré la réception d’une porteuse radio. Les ingénieurs utilisèrent cette porteuse et les calculs de trajectoire pour confirmer la distance. Recevoir un signal ne signifiait donc pas rétablir les données scientifiques. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+      "text": "Le jalon a coïncidé avec un problème technique. Le communiqué du 19 novembre indique l’absence de données scientifiques ou techniques depuis le 14, malgré la réception d’une porteuse radio. Les ingénieurs utilisèrent cette porteuse et les calculs de trajectoire pour confirmer la distance. Recevoir un signal ne signifiait donc pas rétablir les données scientifiques. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
     },
     {
       "type": "paragraph",
-      "text": "Le point du 18 novembre décrivait l’enquête après détection de la porteuse sans données attendues par une antenne à Canberra. Le communiqué du 19 reste la dernière annonce détaillée trouvée parmi les sources primaires vérifiées pour cet article le 29 novembre. Il n’établit pas une récupération ultérieure ; aucune date de rétablissement n’est supposée. [Source · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+      "text": "Le point du 18 novembre décrivait l’enquête après détection de la porteuse sans données attendues par une antenne à Canberra. Le communiqué du 19 reste la dernière annonce détaillée trouvée parmi les sources primaires vérifiées pour cet article le 29 novembre. Il n’établit pas une récupération ultérieure ; aucune date de rétablissement n’est supposée. [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
     },
     {
       "type": "subheading",
@@ -163,7 +163,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les pages générales décrivent le rôle scientifique de la mission, les points techniques datés ses interruptions précises. Une présentation générale de mission active ne doit pas annuler l’information plus spécifique sur les données manquantes. On peut rapporter ensemble le record et le problème sans dire que la sonde est totalement muette ou entièrement rétablie. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+      "text": "Les pages générales décrivent le rôle scientifique de la mission, les points techniques datés ses interruptions précises. Une présentation générale de mission active ne doit pas annuler l’information plus spécifique sur les données manquantes. On peut rapporter ensemble le record et le problème sans dire que la sonde est totalement muette ou entièrement rétablie. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
     },
     {
       "type": "heading",
@@ -171,11 +171,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Voyager utilise la radio et le Deep Space Network de la NASA. Les ingénieurs doivent tenir compte de la faiblesse du signal et de son temps de trajet. Impossible de vérifier instantanément l’effet d’une commande. L’organisation doit intégrer un délai passé de minutes pendant les rencontres planétaires à environ une journée par trajet. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+      "text": "Voyager utilise la radio et le Deep Space Network de la NASA. Les ingénieurs doivent tenir compte de la faiblesse du signal et de son temps de trajet. Impossible de vérifier instantanément l’effet d’une commande. L’organisation doit intégrer un délai passé de minutes pendant les rencontres planétaires à environ une journée par trajet. [Source · science.nasa.gov (4)](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [Source · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
     },
     {
       "type": "paragraph",
-      "text": "L’électricité provient de générateurs thermoélectriques à radioisotopes, qui transforment la chaleur d’une désintégration radioactive. Ce ne sont ni des panneaux solaires ni des moteurs-fusées nucléaires. Leur puissance diminue avec le temps ; l’équipe économise l’énergie en gérant équipements et instruments. La sonde peut continuer sa route après la fin de ses communications. [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+      "text": "L’électricité provient de générateurs thermoélectriques à radioisotopes, qui transforment la chaleur d’une désintégration radioactive. Ce ne sont ni des panneaux solaires ni des moteurs-fusées nucléaires. Leur puissance diminue avec le temps ; l’équipe économise l’énergie en gérant équipements et instruments. La sonde peut continuer sa route après la fin de ses communications. [Source · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
     },
     {
       "type": "heading",
@@ -183,11 +183,11 @@
     },
     {
       "type": "paragraph",
-      "text": "L’intérêt de Voyager dépasse l’éloignement. Les sondes ont échantillonné des milieux qu’aucun engin ultérieur n’a encore atteints, pour étudier la rencontre entre influence solaire et matière interstellaire. Ces mesures et la difficulté de les obtenir donnent au record sa portée scientifique. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/voyager-1/)"
+      "text": "L’intérêt de Voyager dépasse l’éloignement. Les sondes ont échantillonné des milieux qu’aucun engin ultérieur n’a encore atteints, pour étudier la rencontre entre influence solaire et matière interstellaire. Ces mesures et la difficulté de les obtenir donnent au record sa portée scientifique. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/)"
     },
     {
       "type": "paragraph",
-      "text": "Les deux sondes emportent aussi des disques d’or avec des sons et images de la Terre. Ce projet culturel est distinct du système radio des contrôleurs. Il s’agit d’objets physiques destinés à un éventuel découvreur futur, et non d’émetteurs diffusant de la musique entre les étoiles. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+      "text": "Les deux sondes emportent aussi des disques d’or avec des sons et images de la Terre. Ce projet culturel est distinct du système radio des contrôleurs. Il s’agit d’objets physiques destinés à un éventuel découvreur futur, et non d’émetteurs diffusant de la musique entre les étoiles. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
     },
     {
       "type": "heading",
@@ -199,7 +199,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette endurance est aussi celle des équipes terrestres. Entretenir un système ancien, comprendre des signaux retardés et rapporter honnêtement les incertitudes prolongent le geste du lancement. Un jour-lumière mesure à la fois une séparation physique et la patience nécessaire pour continuer à apprendre. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+      "text": "Cette endurance est aussi celle des équipes terrestres. Entretenir un système ancien, comprendre des signaux retardés et rapporter honnêtement les incertitudes prolongent le geste du lancement. Un jour-lumière mesure à la fois une séparation physique et la patience nécessaire pour continuer à apprendre. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
     }
   ],
   "sources": [
@@ -208,7 +208,7 @@
       "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
     },
     {
-      "label": "Source · science.nasa.gov",
+      "label": "Référence en anglais · NASA Science: Voyager position tracker and distance definitions",
       "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
     },
     {
@@ -216,23 +216,23 @@
       "url": "https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json"
     },
     {
-      "label": "Source · science.nasa.gov",
+      "label": "Référence en anglais · NASA Science: what is a light-day?",
       "url": "https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/"
     },
     {
-      "label": "Source · science.nasa.gov",
+      "label": "Référence en anglais · NASA Science: Voyager 1 mission history",
       "url": "https://science.nasa.gov/mission/voyager/voyager-1/"
     },
     {
-      "label": "Source · science.nasa.gov",
+      "label": "Référence en anglais · NASA Science: Voyager mission timeline",
       "url": "https://science.nasa.gov/mission/voyager/timeline/"
     },
     {
-      "label": "Source · science.nasa.gov",
+      "label": "Référence en anglais · NASA Science: Voyager frequently asked questions",
       "url": "https://science.nasa.gov/mission/voyager/frequently-asked-questions/"
     },
     {
-      "label": "Source · science.nasa.gov",
+      "label": "Référence en anglais · NASA Voyager team, November 18, 2026: science and engineering data issue",
       "url": "https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/"
     }
   ],

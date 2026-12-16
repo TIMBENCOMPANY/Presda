@@ -72,6 +72,7 @@ export function organizationJsonLd() {
     "@id": `${siteUrl}/#organization`,
     name: siteName,
     url: siteUrl,
+    founder: { "@type": "Person", name: "TIM BEN", "@id": absoluteUrl("/about/#founder"), url: absoluteUrl("/about/#founder") },
     publishingPrinciples: absoluteUrl("/editorial-policy/"),
     correctionsPolicy: absoluteUrl("/corrections-policy/"),
     logo: {

@@ -93,20 +93,7 @@ export function getArticleFaqs(article: Article): ArticleFaq[] {
     }
   }
 
-  return [
-    {
-      question: `What is this PRESDA article about?`,
-      answer: article.excerpt
-    },
-    {
-      question: `Which category does this story belong to?`,
-      answer: `This story is part of PRESDA's ${categoryLabels[article.category]} coverage.`
-    },
-    {
-      question: `Who published this article?`,
-      answer: `${article.title} was published by ${article.author} on PRESDA.`
-    }
-  ];
+  return [];
 }
 
 export function hasArticleSpecificFaqs(article: Article): article is Article & { faq: ArticleFaq[] } {

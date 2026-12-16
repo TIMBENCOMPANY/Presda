@@ -19616,19 +19616,19 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.royalsavannahs.com/pages/faqs"
       },
       {
-        "name": "cfa.org",
+        "name": "CFA breed profile, Birman",
         "url": "https://cfa.org/breed/birman/"
       },
       {
-        "name": "cfa.org",
+        "name": "CFA breed profile, Ragdoll",
         "url": "https://cfa.org/breed/ragdoll/"
       },
       {
-        "name": "tica.org",
+        "name": "TICA breed profile, Donskoy",
         "url": "https://tica.org/breed/donskoy/"
       },
       {
-        "name": "tica.org",
+        "name": "TICA breed profile, Savannah",
         "url": "https://tica.org/breed/savannah/"
       }
     ],
@@ -19762,7 +19762,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://antiquesandthearts.com/sixteenth-century-talmud-setsnew-world-auction-record-for-judaica/"
       },
       {
-        "name": "christies.com",
+        "name": "Christie’s, George Washington’s Acts of Congress",
         "url": "https://www.christies.com/presscenter/pdf/2012/GWactsofcongress_NewYork_22June.pdf"
       },
       {
@@ -19770,7 +19770,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://press.christies.com/wp-content/uploads/2023/09/6c7fecf02a9aab7e0a5b8107eb8c97af.pdf"
       },
       {
-        "name": "guinnessworldrecords.com",
+        "name": "Guinness World Records, natural history book auction",
         "url": "https://www.guinnessworldrecords.com/world-records/684321-most-expensive-natural-history-book-sold-at-auction"
       },
       {
@@ -19778,7 +19778,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.upi.com/amp/Archives/1983/12/18/West-Germany-takes-biggest-auction-prize/6490440571600/"
       },
       {
-        "name": "christies.com",
+        "name": "Christie’s Hong Kong, sale 2819",
         "url": "https://www.christies.com/en/auction/auction-2819-hgk"
       },
       {
@@ -19794,7 +19794,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.cguardian.com/zxzx/jdxw/gsxw/2018/06/9952.shtml"
       },
       {
-        "name": "guinnessworldrecords.com",
+        "name": "Guinness World Records, illustrated manuscript",
         "url": "https://www.guinnessworldrecords.com/world-records/most-expensive-manuscript-that-is-illustrated"
       },
       {
@@ -19931,7 +19931,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://fe1.rmsothebys.com/stories/all/years-of-firsts-and-milestones/"
       },
       {
-        "name": "classic-car-auctions.info",
+        "name": "Classic Car Auctions, RM Sotheby’s 2015 results",
         "url": "https://www.classic-car-auctions.info/news/press-releases/2015-rm-sothebys-annual-results-overview-press-release/"
       },
       {
@@ -19939,7 +19939,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.hagerty.co.uk/articles/auction-analysis-top-sales-and-july-round-up/"
       },
       {
-        "name": "backoffice.rmsothebys.com",
+        "name": "RM Sotheby’s, 1996 McLaren F1 GTR, lot R0170",
         "url": "https://backoffice.rmsothebys.com/auctions/mo26/lots/r0170-1996-mclaren-f1-gtr/"
       },
       {
@@ -19947,11 +19947,11 @@ export const newsNov15Articles: Article[] = [
         "url": "https://conseilmaisonsdevente.fr/sites/default/files/communique_de_presse_artcurial_salon_retromobile_-_05.02.2016.pdf"
       },
       {
-        "name": "backoffice.rmsothebys.com",
+        "name": "RM Sotheby’s, Paris auction results",
         "url": "https://backoffice.rmsothebys.com/media-center/press-releases/rm-sotheby-s-paris-sale-generates-69-073-275-to-become-europe-s-highest-ever-grossing-sale-in-collector-car-auction-history/"
       },
       {
-        "name": "classic-car-auctions.info",
+        "name": "Classic Car Auctions, 1962 Ferrari 250 GTO Bianco Speciale",
         "url": "https://www.classic-car-auctions.info/records/1962-ferrari-250-gto-bianco-speciale-sold/"
       },
       {
@@ -19959,7 +19959,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://classicmotorsports.com/news/who-took-delivery-of-bianco-speciale-david-sk-lee-did/"
       },
       {
-        "name": "backoffice.rmsothebys.com",
+        "name": "RM Sotheby’s, first Ferrari EV auction",
         "url": "https://backoffice.rmsothebys.com/stories/first-ferrari-ev-sells-for-40-million-becoming-the-most-expensive-new-car-ever-sold-at-auction/"
       },
       {
@@ -19967,15 +19967,15 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.goodingco.com/press/article/43-million-shelby-cobra-daytona-coupe-comes-out-on-top-at-2026-car-week-across-all-auction-sales-becomes-highest-grossing-american-car-of-all-time"
       },
       {
-        "name": "rmsothebys.com",
+        "name": "RM Sotheby’s, 1962 Ferrari 250 GTO by Scaglietti, lot R0117",
         "url": "https://rmsothebys.com/auctions/mo18/lots/r0117-1962-ferrari-250-gto-by-scaglietti/"
       },
       {
-        "name": "rmsothebys.com",
+        "name": "RM Sotheby’s, GTO sale",
         "url": "https://rmsothebys.com/GTO/"
       },
       {
-        "name": "rmsothebys.com",
+        "name": "RM Sotheby’s, 1954 Mercedes-Benz W 196 R, lot R0001",
         "url": "https://rmsothebys.com/auctions/tt25/lots/r0001-1954-mercedesbenz-w-196-r-stromlinienwagen/"
       },
       {
@@ -20247,27 +20247,27 @@ export const newsNov15Articles: Article[] = [
     ],
     "references": [
       {
-        "name": "freshplaza.com",
+        "name": "FreshPlaza, white strawberries in Japan",
         "url": "https://www.freshplaza.com/north-america/article/2176673/these-white-strawberries-sell-for-10-a-piece-in-japan/"
       },
       {
-        "name": "melissas.com",
+        "name": "Melissa’s, Pinkglow pineapple",
         "url": "https://www.melissas.com/collections/all-fruit/products/pinkglow-pineapple"
       },
       {
-        "name": "miamifruit.org",
+        "name": "Miami Fruit, pink guava",
         "url": "https://miamifruit.org/products/pink-guava"
       },
       {
-        "name": "miamifruit.org",
+        "name": "Miami Fruit, finger limes",
         "url": "https://miamifruit.org/products/finger-caviar-lime-box"
       },
       {
-        "name": "miamifruit.org",
+        "name": "Miami Fruit, mangosteen",
         "url": "https://miamifruit.org/products/mangosteen-box"
       },
       {
-        "name": "melissas.com",
+        "name": "Melissa’s, Rubyglow pineapples",
         "url": "https://www.melissas.com/products/rubyglow-pineapples"
       },
       {
@@ -20287,7 +20287,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://asianews.network/premium-persimmons-fetch-record-%C2%A51-11-million-for-pair-of-tenka-fubu-brand-from-japans-gifu/"
       },
       {
-        "name": "freshplaza.com",
+        "name": "FreshPlaza, Japanese orange auction",
         "url": "https://www.freshplaza.com/north-america/article/9265959/crate-of-oranges-sells-for-9-600-in-japan/"
       },
       {
@@ -20295,7 +20295,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://bernama.com/en/news.php?id=2509048"
       },
       {
-        "name": "freshplaza.com",
+        "name": "FreshPlaza, Japanese grape auction",
         "url": "https://www.freshplaza.com/asia/article/9340148/japanese-grapes-fetch-1-4-million-yen/"
       },
       {
@@ -22074,9 +22074,9 @@ export const newsNov15Articles: Article[] = [
       "Those questions can be asked without inventing promised economic returns. Construction spending, visitor numbers and long-term benefit are different measures, and a host-city announcement supplies none of them automatically. A sound account of the event’s significance begins with the confirmed format and locations, then evaluates the eventual delivery rather than treating the announcement as a completed legacy.",
       "## Qualification is moving on a separate track",
       "CAF reported on November 18 that Benin, Burkina Faso, Cameroon, Mali, Morocco and Senegal had qualified after Matchday 4 concluded on November 17. Together with the three automatic host qualifiers, that made nine confirmed finalists at the time of the report. The six qualified visiting teams are not another version of the six-city list: one describes participants, the other locations. [CAF: nine finalists confirmed after Matchday 4](https://www.cafonline.com/afcon/news/six-nations-book-totalenergies-caf-afcon-pamoja-2027-places-as-matchday-4-concludes/)",
-      "The remaining qualifying matches are scheduled for March 2027. CAF’s draw announcement specifies Matchdays 5 and 6 within the March 22–30 international window. The qualification process must finish before the final field and associated tournament planning can be treated as complete. A country’s presence in a qualifying group is not yet the same thing as a confirmed place in the finals. [CAF: qualifying windows and qualification rules](https://www.cafonline.com/afcon2025/news/totalenergies-caf-africa-cup-of-nations-kenya-tanzania-and-uganda-2027-qualifiers-draw-to-be-conducted-on-tuesday-afternoon/)",
+      "The remaining qualifying matches are scheduled for March 2027. CAF’s draw announcement specifies Matchdays 5 and 6 within the March 22–30 international window. The qualification process must finish before the final field and associated tournament planning can be treated as complete. A country’s presence in a qualifying group is not yet the same thing as a confirmed place in the finals. [CAF: qualifying windows and qualification rules](https://www.cafonline.com/afcon2025/news/road-to-east-africa-caf-announces-kick-off-final-and-qualifiers-dates-for-the-totalenergies-caf-africa-cup-of-nations-pamoja-2027/)",
       "### How the host groups are treated",
-      "CAF’s rules give the co-hosts automatic places irrespective of their qualifying results. In a group containing a host, the highest-placed other team qualifies alongside that host. In the other groups, the top two progress. That distinction explains why reading a table without its qualification rule can mislead supporters about how many open places remain. [CAF: qualifying windows and qualification rules](https://www.cafonline.com/afcon2025/news/totalenergies-caf-africa-cup-of-nations-kenya-tanzania-and-uganda-2027-qualifiers-draw-to-be-conducted-on-tuesday-afternoon/)",
+      "CAF’s rules give the co-hosts automatic places irrespective of their qualifying results. In a group containing a host, the highest-placed other team qualifies alongside that host. In the other groups, the top two progress. That distinction explains why reading a table without its qualification rule can mislead supporters about how many open places remain. [CAF: qualifying windows and qualification rules](https://www.cafonline.com/afcon2025/news/road-to-east-africa-caf-announces-kick-off-final-and-qualifiers-dates-for-the-totalenergies-caf-africa-cup-of-nations-pamoja-2027/)",
       "The June 19 opening date and July 17 final date are already established. The eventual combination of teams, stadiums and kickoff times is another layer of information. Keeping the two separate allows a reader to follow the tournament’s progress without confusing a calendar announcement, a city reveal and a completed fixture list.",
       "## What the announcement means for supporters",
       "The clearest immediate change is that the tournament has a named six-city geography. Supporters can now distinguish the official destinations from earlier suggestions or speculation. They should still look to CAF and the host federations for the actual match schedule and venue assignments, rather than assuming that an illustration of a stadium indicates which round it will receive. [Football Kenya Federation: official PAMOJA host-city list](https://footballkenya.org/pamoja-afcon)",
@@ -22108,7 +22108,7 @@ export const newsNov15Articles: Article[] = [
       },
       {
         "name": "CAF: qualifying windows and qualification rules",
-        "url": "https://www.cafonline.com/afcon2025/news/totalenergies-caf-africa-cup-of-nations-kenya-tanzania-and-uganda-2027-qualifiers-draw-to-be-conducted-on-tuesday-afternoon/"
+        "url": "https://www.cafonline.com/afcon2025/news/road-to-east-africa-caf-announces-kick-off-final-and-qualifiers-dates-for-the-totalenergies-caf-africa-cup-of-nations-pamoja-2027/"
       }
     ],
     "relatedSlugs": [
@@ -31101,7 +31101,7 @@ export const newsNov15Articles: Article[] = [
       "Japanese settlement and state control expanded after Hokkaido was incorporated under the Meiji government. Ainu communities faced policies that pushed assimilation and restricted access to places where people hunted and fished. The 1899 law often translated as the Hokkaido Former Aborigines Protection Act is central to accounts of that period. Its historical name contains a term now regarded as offensive. The word “protection” in the title can obscure what the law meant for a population pressured to change how it used land and passed on its language. [Japan Tourism Agency on Ainu trade](https://www.mlit.go.jp/tagengo-db/en/R6-00256.html) [UNESCO on the Ainu language](https://www.unesco.org/en/articles/saga-ainu-language-0)",
       "Assimilation can work through practical rules as well as official labels. If a community loses access to a river, the loss includes a food source, alongside opportunities to teach the knowledge and vocabulary associated with fishing. If children are discouraged from using a language at school, a decision made in a classroom can change the language spoken at home years later. These examples help explain why adding a museum exhibition or a language course today addresses only part of what communities experienced.",
       "## The people who carried the language forward",
-      "The Ainu language is distinct from Japanese. One account of its survival begins with what speakers chose to record. Chiri Yukie wrote down and translated oral epics known as kamuyyukar. Japan’s tourism agency credits her compilation of thirteen epics with bringing Ainu-language writing into print through the work of an Ainu author. A printed text allows a reader to return to particular words and compare them with a translation. Performance and teaching give those words another life, because readers cannot learn every aspect of spoken language from a book alone. [Japan Tourism Agency on Chiri Yukie](https://www.mlit.go.jp/kankocho/content/001881948.pdf)",
+      "The Ainu language is distinct from Japanese. One account of its survival begins with what speakers chose to record. Chiri Yukie wrote down and translated oral epics known as kamuyyukar. Japan’s tourism agency credits her compilation of thirteen epics with bringing Ainu-language writing into print through the work of an Ainu author. A printed text allows a reader to return to particular words and compare them with a translation. Performance and teaching give those words another life, because readers cannot learn every aspect of spoken language from a book alone. [Japan Tourism Agency on Chiri Yukie](https://www.mlit.go.jp/tagengo-db/en/R6-00268.html)",
       "### From oral epics to community radio",
       "UNESCO describes efforts to teach Ainu through regional classes and highlights the radio initiative backed by Shigeru Kayano, who served in Japan’s parliament. A recording and a conversation solve different problems. A learner can listen to a recording repeatedly, but a teacher can respond when the learner hesitates or mispronounces a word. Community education needs both, as well as occasions to use the language. The presence of courses and archives shows the work being done. It does not by itself tell us how many people use Ainu daily. [UNESCO on the Ainu language](https://www.unesco.org/en/articles/saga-ainu-language-0)",
       "## From cultural promotion to legal recognition",
@@ -31130,7 +31130,7 @@ export const newsNov15Articles: Article[] = [
       },
       {
         "name": "Japan Tourism Agency on Chiri Yukie",
-        "url": "https://www.mlit.go.jp/kankocho/content/001881948.pdf"
+        "url": "https://www.mlit.go.jp/tagengo-db/en/R6-00268.html"
       },
       {
         "name": "Japan Ministry of Land, Infrastructure, Transport and Tourism",
@@ -31302,22 +31302,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "480",
     "slug": "ultrasound-patch-rem-sleep-43-minutes-study",
-    "title": "NEW ULTRASOUND PATCH HELPS PEOPLE REACH DREAM SLEEP 43 MINUTES FASTER",
-    "seoTitle": "Ultrasound patch study: first REM sleep 43 minutes earlier",
-    "metaDescription": "In a small two-night study, an experimental ultrasound patch shifted first REM sleep earlier. The result does not establish an insomnia treatment.",
-    "excerpt": "In a small two-night study, an experimental ultrasound patch shifted first REM sleep earlier. The result does not establish an insomnia treatment.",
+    "title": "First REM sleep came about 43 minutes earlier on the second night of a small ultrasound study",
+    "seoTitle": "First REM sleep on night two of an ultrasound study",
+    "metaDescription": "The 26 participants with usable recordings all had the control night first. That makes it hard to separate the effect of ultrasound from the experience of sleeping in the lab a second time.",
+    "excerpt": "The 26 participants with usable recordings all had the control night first. That makes it hard to separate the effect of ultrasound from the experience of sleeping in the lab a second time.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-16",
-    "lastUpdated": "2026-11-16",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/ultrasound-patch-rem-sleep-editorial-illustration.jpg",
     "coverAlt": "Concept illustration of a sleeping person with a wearable patch and a monitoring screen",
     "headlineHighlights": {
-      "red": "ULTRASOUND PATCH",
-      "gold": "43 MINUTES FASTER"
+      "red": "43 minutes",
+      "gold": "second night"
     },
     "tags": [
       "ULTRASOUND PATCH",

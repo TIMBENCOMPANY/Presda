@@ -3,22 +3,22 @@ export const newsSportNov12Articles: Article[] = [
   {
     "id": "437",
     "slug": "jensen-huang-resigns-nvidia-ceo-colette-kress",
-    "title": "JENSEN HUANG RESIGNS AS NVIDIA CEO AFTER 33 YEARS",
-    "seoTitle": "Jensen Huang Resigns as NVIDIA CEO; Colette Kress Steps In",
+    "title": "Jensen Huang resigned and returned as NVIDIA CEO in November 2026",
+    "seoTitle": "Jensen Huang resigned and returned as NVIDIA CEO in November 2026",
     "metaDescription": "Jensen Huang resigned in November 2026, then returned on November 23. This updated report distinguishes the earlier transition from NVIDIA’s current leadership.",
     "excerpt": "Jensen Huang resigned in November 2026, then returned on November 23. This updated report distinguishes the earlier transition from NVIDIA’s current leadership.",
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-12",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/jensen-huang-nvidia-ceo-transition-ai-illustration.jpg",
     "coverAlt": "AI illustration of Jensen Huang standing outside a building bearing the NVIDIA logo.",
     "headlineHighlights": {
-      "red": "JENSEN HUANG",
-      "gold": "AFTER 33 YEARS"
+      "red": "Jensen Huang",
+      "gold": "NVIDIA"
     },
     "tags": [
       "JENSEN HUANG",

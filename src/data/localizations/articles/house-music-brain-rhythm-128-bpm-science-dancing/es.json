@@ -28,7 +28,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/house-music-brain-rhythm-128-bpm-science-dancing.webp",
     "alt": "Ilustración editorial de un DJ en una fiesta junto a una piscina al atardecer, al lado de una representación conceptual del cerebro con la etiqueta BPM 128"
@@ -88,7 +88,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El techno de Detroit se desarrolló en paralelo al house. Juan Atkins, Derrick May y Kevin Saunderson, conocidos como los Belleville Three, fueron centrales en sus inicios. House y techno intercambiaron influencias y pistas, pero el techno tiene su propio linaje musical y relación con Detroit. Fundirlos en un solo género oculta la creatividad de ambas ciudades. [Sociedad Histórica de Detroit: recurso sobre su legado musical](https://www.detroithistorical.org/sites/default/files/lessonPlans/Detroit.Musical.LegacyFINAL.pdf)"
+      "text": "El techno de Detroit se desarrolló en paralelo al house. Juan Atkins, Derrick May y Kevin Saunderson, conocidos como los Belleville Three, fueron centrales en sus inicios. House y techno intercambiaron influencias y pistas, pero el techno tiene su propio linaje musical y relación con Detroit. Fundirlos en un solo género oculta la creatividad de ambas ciudades. [Sociedad Histórica de Detroit: recurso sobre su legado musical](https://www.detroithistorical.org/learn/educator-portal/lesson-plans/musical-legacy-detroit)"
     },
     {
       "type": "paragraph",
@@ -402,7 +402,7 @@
     },
     {
       "label": "Sociedad Histórica de Detroit: recurso sobre su legado musical",
-      "url": "https://www.detroithistorical.org/sites/default/files/lessonPlans/Detroit.Musical.LegacyFINAL.pdf"
+      "url": "https://www.detroithistorical.org/learn/educator-portal/lesson-plans/musical-legacy-detroit"
     },
     {
       "label": "British Culture Archive: acid house",
@@ -507,20 +507,6 @@
     {
       "label": "Tarr y colaboradores: baile, sincronía y vínculos sociales",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4650190/"
-    }
-  ],
-  "faq": [
-    {
-      "question": "¿De qué trata este artículo de PRESDA?",
-      "answer": "De Frankie Knuckles y las pistas de Chicago a los sistemas cerebrales de tiempo y recompensa: por qué un ritmo nos mueve y qué falla en la célebre afirmación sobre 128 BPM."
-    },
-    {
-      "question": "¿A qué categoría pertenece este artículo?",
-      "answer": "Este artículo forma parte de la sección de Estilo de vida de PRESDA."
-    },
-    {
-      "question": "¿Quién publicó este artículo?",
-      "answer": "MÚSICA HOUSE: ¿POR QUÉ UN RITMO HACE MOVER TU CUERPO? fue publicado por PRESDA Editorial en PRESDA."
     }
   ]
 }

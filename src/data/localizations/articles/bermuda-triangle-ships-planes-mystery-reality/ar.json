@@ -29,7 +29,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bermuda-Triangle-ships-planes.png",
     "alt": "رسم فني لسفينة في بحر هائج وطائرات فوق الماء وتحته، يستحضر أسطورة مثلث برمودا ولا يمثل حادثة موثقة"
@@ -568,20 +568,6 @@
     {
       "label": "قيادة التاريخ والتراث البحري: فقدان الرحلة 19",
       "url": "https://www.history.navy.mil/browse-by-topic/disasters-and-phenomena/flight-19.html"
-    }
-  ],
-  "faq": [
-    {
-      "question": "عن ماذا يتحدث هذا المقال من PRESDA؟",
-      "answer": "حوادث اختفاء حقيقية وأدلة ناقصة وأسطورة نمت حولها. تكشف ملفات القضايا قصة أعقد من لغز خارق للطبيعة أو حل واحد بسيط."
-    },
-    {
-      "question": "إلى أي قسم ينتمي هذا الموضوع؟",
-      "answer": "ينتمي هذا الموضوع إلى تغطية العالم في PRESDA."
-    },
-    {
-      "question": "من نشر هذا المقال؟",
-      "answer": "نشر فريق تحرير PRESDA مقال «مثلث برمودا: ماذا حدث حقاً للسفن والطائرات التي اختفت؟» على PRESDA."
     }
   ]
 }

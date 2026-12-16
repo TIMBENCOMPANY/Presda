@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dejavu-science-dream-brain-science.png",
     "alt": "Ilustración artística de un hombre en un puente de una ciudad histórica, con una figura repetida que sugiere la extraña familiaridad del déjà vu"
@@ -459,20 +459,6 @@
     {
       "url": "https://www.nhs.uk/conditions/epilepsy/",
       "label": "NHS: epilepsia, síntomas y cuándo pedir ayuda"
-    }
-  ],
-  "faq": [
-    {
-      "question": "¿De qué trata este artículo de PRESDA?",
-      "answer": "Un momento nuevo parece de pronto un recuerdo. Explora lo que la familiaridad, los experimentos de memoria y la neurociencia revelan sobre el déjà vu, y lo que sigue sin saberse."
-    },
-    {
-      "question": "¿A qué sección pertenece este artículo?",
-      "answer": "Este artículo forma parte de la sección de Ciencia de PRESDA."
-    },
-    {
-      "question": "¿Quién publicó este artículo?",
-      "answer": "«DÉJÀ VU: POR QUÉ OCURRE Y QUÉ DICE LA NEUROCIENCIA» fue publicado por el equipo editorial de PRESDA en PRESDA."
     }
   ]
 }

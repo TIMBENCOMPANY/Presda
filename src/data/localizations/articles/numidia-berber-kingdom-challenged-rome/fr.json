@@ -31,7 +31,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-09-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/numidia-berber-kingdom-algeria.png",
     "alt": "Illustration éditoriale d'un roi numide et d'une cavalerie surplombant une ville et des montagnes méditerranéennes d'Afrique du Nord"
@@ -183,14 +183,6 @@
     },
     {
       "type": "paragraph",
-      "text": "**Où était la Numidie ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "La Numidie était principalement centrée dans le nord et l'est de l'Algérie actuelle, avec un territoire qui s'étendait à différentes périodes dans certaines parties de la Tunisie moderne et des régions voisines. Ses frontières historiques ont changé et ne correspondent pas à l'Algérie moderne."
-    },
-    {
-      "type": "paragraph",
       "text": "**Les Numides étaient-ils des Berbères ?**"
     },
     {
@@ -204,30 +196,6 @@
     {
       "type": "paragraph",
       "text": "La cavalerie légère numide utilisait la vitesse, la reconnaissance, le harcèlement et feignait la retraite. Leurs petits chevaux et leur mobilité étaient efficaces sur le terrain nord-africain et en faisaient de précieux alliés dans les guerres méditerranéennes."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Qui était Massinissa ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Massinissa était un roi Massyles qui s'est allié à Scipion l'Africain, a aidé à vaincre Syphax et Hannibal et a unifié une grande partie de la Numidie après la bataille de Zama en 202 avant notre ère."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Qu'était la guerre de Jugurtha ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Il s’agissait de la guerre de Rome contre le roi numide Jugurtha, datée conventionnellement de 112 à 105 avant notre ère. La résistance de Jugurtha et la corruption romaine sont devenues le sujet de l’histoire influente mais fortement moralisée de Salluste."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Quand la Numidie est-elle devenue romaine ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Le contrôle romain s'est développé par étapes. La défaite de Juba Ier en 46 avant notre ère a mis fin à l’indépendance de son royaume, mais les dirigeants ultérieurs, les liens de dépendance envers Rome et les réorganisations provinciales signifient que l’incorporation était un processus plutôt qu’un simple événement."
     }
   ],
   "sources": [

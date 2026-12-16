@@ -30,7 +30,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/persian-empire-cyrus-great-achaemenid-history.webp",
     "alt": "تصور تاريخي تحريري لملك فارسي على عرش يعلو مدينة إمبراطورية متخيلة؛ ليس صورة حقيقية لكورش"
@@ -565,20 +565,6 @@
     {
       "label": "الموسوعة الإيرانية: غوغميلا",
       "url": "https://www.iranicaonline.org/articles/gaugamela/"
-    }
-  ],
-  "faq": [
-    {
-      "question": "عمّ يتحدث هذا المقال من PRESDA؟",
-      "answer": "فتح كورش الممالك، وواجه خلفاؤه التحدي الأكبر: حكمها. رحلة إلى قوة الإمبراطورية الفارسية الأخمينية وتعقيدها وإرثها الباقي."
-    },
-    {
-      "question": "إلى أي قسم ينتمي هذا المقال؟",
-      "answer": "يندرج هذا المقال ضمن تغطية التاريخ في PRESDA."
-    },
-    {
-      "question": "من نشر هذا المقال؟",
-      "answer": "نشر فريق تحرير PRESDA مقال «الإمبراطورية الفارسية: كيف بنى كورش الكبير أول قوة عظمى؟» على PRESDA."
     }
   ]
 }

@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Una cantidad desconocida, un problema práctico y un método repetible: esa combinación sostiene la reputación de al-Juarismi. En la Bagdad del siglo IX, Muhammad ibn Musa al-Juarismi ayudó a convertir la resolución de ecuaciones en un campo sistemático. Su álgebra estaba escrita con palabras, sin las cadenas de letras y signos habituales en las aulas actuales. Su influencia permanece tanto en la práctica matemática como en el nombre de la disciplina. [Fuente: mathshistory.st-andrews.ac.uk](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
+      "text": "Una cantidad desconocida, un problema práctico y un método repetible: esa combinación sostiene la reputación de al-Juarismi. En la Bagdad del siglo IX, Muhammad ibn Musa al-Juarismi ayudó a convertir la resolución de ecuaciones en un campo sistemático. Su álgebra estaba escrita con palabras, sin las cadenas de letras y signos habituales en las aulas actuales. Su influencia permanece tanto en la práctica matemática como en el nombre de la disciplina. [Fuente: mathshistory.st-andrews.ac.uk (1)](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
     },
     {
       "type": "heading",
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Su vida suele situarse aproximadamente entre 780 y 850, aunque su lugar de nacimiento y parte de su biografía siguen siendo inciertos. El contexto mejor documentado de su carrera es Bagdad y la corte abasí, especialmente durante el reinado del califa al-Mamún, de 813 a 833. Testimonios posteriores lo vinculan con Bayt al-Hikma, traducido habitualmente como Casa de la Sabiduría. Los historiadores discuten qué significaba esa relación; no debe imaginarse automáticamente una universidad de investigación moderna. [Fuente: mathshistory.st-andrews.ac.uk](https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf)"
+      "text": "Su vida suele situarse aproximadamente entre 780 y 850, aunque su lugar de nacimiento y parte de su biografía siguen siendo inciertos. El contexto mejor documentado de su carrera es Bagdad y la corte abasí, especialmente durante el reinado del califa al-Mamún, de 813 a 833. Testimonios posteriores lo vinculan con Bayt al-Hikma, traducido habitualmente como Casa de la Sabiduría. Los historiadores discuten qué significaba esa relación; no debe imaginarse automáticamente una universidad de investigación moderna. [Fuente: mathshistory.st-andrews.ac.uk (2)](https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf)"
     },
     {
       "type": "paragraph",
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Su tratado, fechado habitualmente hacia 825, organizó métodos para resolver problemas lineales y cuadráticos. El título árabe incluye al-jabr y al-muqabala, términos que suelen traducirse como restauración y equilibrio o reducción. La Mathematical Association of America describe seis tipos de ecuaciones, clasificados por combinaciones de cuadrados, raíces y números. En ese lenguaje, una raíz representa una cantidad desconocida; un cuadrado, esa cantidad multiplicada por sí misma. [Fuente: old.maa.org](https://old.maa.org/node/1409908)"
+      "text": "Su tratado, fechado habitualmente hacia 825, organizó métodos para resolver problemas lineales y cuadráticos. El título árabe incluye al-jabr y al-muqabala, términos que suelen traducirse como restauración y equilibrio o reducción. La Mathematical Association of America describe seis tipos de ecuaciones, clasificados por combinaciones de cuadrados, raíces y números. En ese lenguaje, una raíz representa una cantidad desconocida; un cuadrado, esa cantidad multiplicada por sí misma. [Fuente: old.maa.org (3)](https://old.maa.org/node/1409908)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Al-Juarismi explicaba los cálculos mediante palabras y demostraciones geométricas. No escribía la fórmula cuadrática moderna en una pizarra. El proyecto educativo de la MAA sobre su obra muestra cómo completar el cuadrado puede comprenderse mediante un cuadrado geométrico real. La ilustración de este artículo emplea símbolos modernos como recurso visual, no como reconstrucción de su manuscrito. [Fuente: old.maa.org](https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of)"
+      "text": "Al-Juarismi explicaba los cálculos mediante palabras y demostraciones geométricas. No escribía la fórmula cuadrática moderna en una pizarra. El proyecto educativo de la MAA sobre su obra muestra cómo completar el cuadrado puede comprenderse mediante un cuadrado geométrico real. La ilustración de este artículo emplea símbolos modernos como recurso visual, no como reconstrucción de su manuscrito. [Fuente: old.maa.org (4)](https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of)"
     },
     {
       "type": "heading",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Consideremos x² + 10x = 39, expresado aquí en notación moderna. La mitad de diez es cinco; su cuadrado es veinticinco. Al añadir veinticinco a ambos lados obtenemos x² + 10x + 25 = 64. El lado izquierdo es ahora (x + 5)². Tomando la raíz cuadrada positiva resulta x + 5 = 8 y, por tanto, x = 3. La sustitución permite comprobarlo: nueve más treinta son treinta y nueve. Este ejemplo ilustra el método descrito en los estudios históricos. [Fuente: mathshistory.st-andrews.ac.uk](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
+      "text": "Consideremos x² + 10x = 39, expresado aquí en notación moderna. La mitad de diez es cinco; su cuadrado es veinticinco. Al añadir veinticinco a ambos lados obtenemos x² + 10x + 25 = 64. El lado izquierdo es ahora (x + 5)². Tomando la raíz cuadrada positiva resulta x + 5 = 8 y, por tanto, x = 3. La sustitución permite comprobarlo: nueve más treinta son treinta y nueve. Este ejemplo ilustra el método descrito en los estudios históricos. [Fuente: mathshistory.st-andrews.ac.uk (1)](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
     },
     {
       "type": "subheading",
@@ -93,11 +93,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Los objetivos prácticos del tratado incluían las herencias, el comercio y la medición de terrenos. El álgebra no se presentaba como simple adorno intelectual. Permitía organizar una situación con cantidades conocidas y desconocidas en un problema resoluble por un lector preparado. La abstracción resultaba útil: cuestiones reales diferentes podían compartir una misma estructura matemática. [Fuente: mathshistory.st-andrews.ac.uk](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
+      "text": "Los objetivos prácticos del tratado incluían las herencias, el comercio y la medición de terrenos. El álgebra no se presentaba como simple adorno intelectual. Permitía organizar una situación con cantidades conocidas y desconocidas en un problema resoluble por un lector preparado. La abstracción resultaba útil: cuestiones reales diferentes podían compartir una misma estructura matemática. [Fuente: mathshistory.st-andrews.ac.uk (1)](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
     },
     {
       "type": "paragraph",
-      "text": "Sus intereses también abarcaban las tablas astronómicas y la geografía. La Biographical Encyclopedia of Astronomers sitúa esos trabajos en el intercambio y la adaptación de materiales indios y griegos. Su carrera pertenece así a una historia más amplia del cálculo, la observación y la transmisión, no a la de una invención aislada. [Fuente: mathshistory.st-andrews.ac.uk](https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf)"
+      "text": "Sus intereses también abarcaban las tablas astronómicas y la geografía. La Biographical Encyclopedia of Astronomers sitúa esos trabajos en el intercambio y la adaptación de materiales indios y griegos. Su carrera pertenece así a una historia más amplia del cálculo, la observación y la transmisión, no a la de una invención aislada. [Fuente: mathshistory.st-andrews.ac.uk (2)](https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf)"
     },
     {
       "type": "heading",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La transmisión puede seguirse a través de objetos conservados. Las Bibliotecas Bodleianas custodian un manuscrito árabe del álgebra, MS. Huntington 214. La MAA documenta una copia latina realizada en Tréveris en 1456, derivada de la traducción de Gerardo de Cremona. Son testimonios de una larga historia de copia, enseñanza y reinterpretación, no páginas autógrafas escritas por al-Juarismi. [Fuente: digital.bodleian.ox.ac.uk](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [Fuente: old.maa.org](https://old.maa.org/node/1409908)"
+      "text": "La transmisión puede seguirse a través de objetos conservados. Las Bibliotecas Bodleianas custodian un manuscrito árabe del álgebra, MS. Huntington 214. La MAA documenta una copia latina realizada en Tréveris en 1456, derivada de la traducción de Gerardo de Cremona. Son testimonios de una larga historia de copia, enseñanza y reinterpretación, no páginas autógrafas escritas por al-Juarismi. [Fuente: digital.bodleian.ox.ac.uk](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [Fuente: old.maa.org (3)](https://old.maa.org/node/1409908)"
     },
     {
       "type": "paragraph",
@@ -126,19 +126,19 @@
   ],
   "sources": [
     {
-      "label": "Fuente: mathshistory.st-andrews.ac.uk",
+      "label": "Referencia en inglés · MacTutor: the treatise's practical purpose",
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
     },
     {
-      "label": "Fuente: mathshistory.st-andrews.ac.uk",
+      "label": "Referencia en inglés · Biographical Encyclopedia of Astronomers: scientific works",
       "url": "https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf"
     },
     {
-      "label": "Fuente: old.maa.org",
+      "label": "Referencia en inglés · MAA: Latin manuscript history",
       "url": "https://old.maa.org/node/1409908"
     },
     {
-      "label": "Fuente: old.maa.org",
+      "label": "Referencia en inglés · MAA: completing the square through primary sources",
       "url": "https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of"
     },
     {

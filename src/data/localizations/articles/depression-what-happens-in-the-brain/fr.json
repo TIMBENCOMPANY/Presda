@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/depression-what-happens-in-the-brain.webp",
     "alt": "Illustration neuroscientifique simplifiée d’un cerveau divisé comparant des schémas liés à l’humeur, au stress et aux connexions cérébrales"
@@ -381,7 +381,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Des données montrent que l’activité physique régulière améliore les symptômes dépressifs chez de nombreuses personnes, sans qu’il faille la présenter comme une solution universelle."
+      "text": "Une synthèse de 218 études randomisées indique que l’exercice peut atténuer les symptômes dépressifs. Le degré de confiance dans les estimations varie et reste souvent faible. La prévention de la dépression est une autre question. [Synthèse des essais sur l’exercice](https://pubmed.ncbi.nlm.nih.gov/38355154/)"
     },
     {
       "type": "paragraph",
@@ -421,7 +421,7 @@
     },
     {
       "type": "paragraph",
-      "text": "D’autres traitements, dont la kétamine ou l’eskétamine dans les cadres cliniques autorisés, font aussi partie de la prise en charge actuelle pour certains patients sélectionnés."
+      "text": "Aux États-Unis, la FDA a autorisé l’eskétamine par voie nasale chez les adultes souffrant de dépression résistante aux traitements. La kétamine est autorisée en anesthésie. Son utilisation contre la dépression se fait hors indication. Ces traitements nécessitent une évaluation et un suivi spécialisés. [Notice de la FDA](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf) [La FDA sur la kétamine](https://www.fda.gov/drugs/news-events-human-drugs/understanding-current-use-ketamine-emerging-areas-therapeutic-interest-06272024)"
     },
     {
       "type": "paragraph",

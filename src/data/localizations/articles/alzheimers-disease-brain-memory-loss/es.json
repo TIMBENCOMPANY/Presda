@@ -30,7 +30,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-09-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/alzheimers-disease-brain-memory-loss.webp",
     "alt": "Ilustración editorial conceptual de un hombre mayor sosteniendo una fotografía familiar, con escenas desvaídas de su vida detrás de él; una ilustración de la pérdida de memoria, no un retrato documental de un paciente"
@@ -549,20 +549,6 @@
     {
       "label": "NIH/NIA: apoyo a los cuidadores",
       "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself"
-    }
-  ],
-  "faq": [
-    {
-      "question": "¿De qué trata este artículo de PRESDA?",
-      "answer": "El Alzheimer cambia el cerebro mucho antes de que la vida diaria comience a desmoronarse. Dentro de la ciencia de la pérdida de memoria, los límites de los nuevos tratamientos y las conexiones humanas que aún importan."
-    },
-    {
-      "question": "¿A qué categoría pertenece esta historia?",
-      "answer": "Esta historia es parte de la cobertura de Ciencia de PRESDA."
-    },
-    {
-      "question": "¿Quién publicó este artículo?",
-      "answer": "PRESDA Editorial publicó «ALZHEIMER: ¿QUÉ PASA CUANDO EL CEREBRO EMPIEZA A OLVIDARTE?» en PRESDA."
     }
   ],
   "headlineHighlights": {

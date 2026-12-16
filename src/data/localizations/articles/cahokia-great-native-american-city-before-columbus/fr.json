@@ -31,7 +31,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-09-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/cahokia-native-americans-mississippian.png",
     "alt": "Reconstitution éditoriale de Cahokia avec des monticules de terre, une grande place, des poteaux en bois et le paysage du fleuve Mississippi"
@@ -199,14 +199,6 @@
     },
     {
       "type": "paragraph",
-      "text": "**Où se trouvait Cahokia ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Cahokia se trouvait dans l'American Bottom, près de l'actuel Saint-Louis, principalement dans l'Illinois moderne, sur le site historique d'État de Cahokia Mounds."
-    },
-    {
-      "type": "paragraph",
       "text": "**Cahokia était-il un empire ?**"
     },
     {
@@ -215,35 +207,11 @@
     },
     {
       "type": "paragraph",
-      "text": "**Combien de personnes vivaient à Cahokia ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "L'UNESCO résume les estimations d'environ 10 000 à 20 000 personnes à l’apogée de la ville, tandis que les estimations plus larges du Grand Cahokia peuvent être plus élevées. Il s’agit de modèles scientifiques et non de chiffres de recensement."
-    },
-    {
-      "type": "paragraph",
       "text": "**À quoi servait Monks Mound ?**"
     },
     {
       "type": "paragraph",
       "text": "Monks Mound était une plateforme massive à plusieurs niveaux qui portait d’importantes constructions et matérialisait l’autorité publique. Il ne s'agissait pas principalement d'un tumulus funéraire, bien que d'autres tumulus de Cahokia servaient à des fins funéraires."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Les Cahokiens ont-ils pratiqué le sacrifice humain ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Le monticule 72 contient des sépultures que de nombreux chercheurs interprètent comme des preuves de sacrifices humains ou de violences rituelles mortelles. La chronologie, les identités et les significations restent des sujets de débat archéologique permanent."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Pourquoi Cahokia a-t-elle décliné ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Le déclin de Cahokia après environ 1200 impliquait probablement une interaction entre des facteurs environnementaux, politiques, sociaux et économiques. Aucune cause unique avérée n’explique le dépeuplement de la ville."
     }
   ],
   "sources": [

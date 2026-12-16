@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "L’opium se trouve au croisement de la médecine, du commerce et de la contrainte. Issu du pavot à opium, il a fourni des substances essentielles contre la douleur, tout en devenant une marchandise dont les empires tiraient des revenus et autour de laquelle ils ont mené des guerres. Son histoire associe soulagement, dépendance et risques d’intoxication, particulièrement lorsque les produits étaient mal standardisés ou utilisés sans encadrement adapté. [Source · www.nlm.nih.gov](https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html) [Source · www.dea.gov](https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf)"
+      "text": "L’opium se trouve au croisement de la médecine, du commerce et de la contrainte. Issu du pavot à opium, il a fourni des substances essentielles contre la douleur, tout en devenant une marchandise dont les empires tiraient des revenus et autour de laquelle ils ont mené des guerres. Son histoire associe soulagement, dépendance et risques d’intoxication, particulièrement lorsque les produits étaient mal standardisés ou utilisés sans encadrement adapté. [Source · www.nlm.nih.gov](https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html) [Source · www.dea.gov (2)](https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf)"
     },
     {
       "type": "heading",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’opium est le latex séché de Papaver somniferum. Il contient notamment la morphine et la codéine, des opiacés naturels. Le mot opioïde englobe aussi des substances obtenues par modification chimique et des molécules entièrement synthétiques. L’héroïne dérive de la morphine; le fentanyl est synthétique et ne constitue pas un composant naturel du pavot. Puissance, formulation et risques diffèrent considérablement. [Source · www.dea.gov](https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf) [Source · www.dea.gov](https://www.dea.gov/sites/default/files/2025-01/Narcotics-Drug-Fact-Sheet.pdf)"
+      "text": "L’opium est le latex séché de Papaver somniferum. Il contient notamment la morphine et la codéine, des opiacés naturels. Le mot opioïde englobe aussi des substances obtenues par modification chimique et des molécules entièrement synthétiques. L’héroïne dérive de la morphine; le fentanyl est synthétique et ne constitue pas un composant naturel du pavot. Puissance, formulation et risques diffèrent considérablement. [Source · www.dea.gov (2)](https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf) [Source · www.dea.gov (3)](https://www.dea.gov/sites/default/files/2025-01/Narcotics-Drug-Fact-Sheet.pdf)"
     },
     {
       "type": "table",
@@ -91,11 +91,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le commerce britannique reliait l’opium indien au marché chinois et contribuait à financer les importations de thé, de soie et de porcelaine. Les autorités chinoises affrontaient contrebande, pressions financières et conséquences sociales. La répression du trafic en 1839 a précipité la première guerre de l’opium, de 1839 à 1842, menée contre les Qing par des forces britanniques et indiennes. Le traité de Nankin de 1842 a imposé une indemnité, ouvert cinq ports et cédé Hong Kong. Il n’a pas lui-même légalisé l’opium. [Source · www.nam.ac.uk](https://www.nam.ac.uk/explore/first-china-war-1839-1842) [Source · www.nam.ac.uk](https://www.nam.ac.uk/explore/second-china-war)"
+      "text": "Le commerce britannique reliait l’opium indien au marché chinois et contribuait à financer les importations de thé, de soie et de porcelaine. Les autorités chinoises affrontaient contrebande, pressions financières et conséquences sociales. La répression du trafic en 1839 a précipité la première guerre de l’opium, de 1839 à 1842, menée contre les Qing par des forces britanniques et indiennes. Le traité de Nankin de 1842 a imposé une indemnité, ouvert cinq ports et cédé Hong Kong. Il n’a pas lui-même légalisé l’opium. [Source · www.nam.ac.uk (5)](https://www.nam.ac.uk/explore/first-china-war-1839-1842) [Source · www.nam.ac.uk (6)](https://www.nam.ac.uk/explore/second-china-war)"
     },
     {
       "type": "paragraph",
-      "text": "La seconde guerre, de 1856 à 1860, a engagé la Grande-Bretagne et la France contre la Chine et imposé de nouvelles concessions. Il s’agit de deux conflits distincts. L’opium était central, mais les exigences diplomatiques, l’accès commercial et la puissance impériale comptaient aussi. Un récit équilibré reconnaît les décisions et résistances chinoises ainsi que l’inégalité militaire qui pesait sur les accords. [Source · www.nam.ac.uk](https://www.nam.ac.uk/explore/second-china-war)"
+      "text": "La seconde guerre, de 1856 à 1860, a engagé la Grande-Bretagne et la France contre la Chine et imposé de nouvelles concessions. Il s’agit de deux conflits distincts. L’opium était central, mais les exigences diplomatiques, l’accès commercial et la puissance impériale comptaient aussi. Un récit équilibré reconnaît les décisions et résistances chinoises ainsi que l’inégalité militaire qui pesait sur les accords. [Source · www.nam.ac.uk (6)](https://www.nam.ac.uk/explore/second-china-war)"
     },
     {
       "type": "heading",
@@ -116,11 +116,11 @@
       "url": "https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html"
     },
     {
-      "label": "Source · www.dea.gov",
+      "label": "Référence en anglais · DEA: opium fact sheet",
       "url": "https://www.dea.gov/sites/default/files/2025-01/Opium-Drug-Fact-Sheet_0.pdf"
     },
     {
-      "label": "Source · www.dea.gov",
+      "label": "Référence en anglais · DEA: narcotics and opioid terminology",
       "url": "https://www.dea.gov/sites/default/files/2025-01/Narcotics-Drug-Fact-Sheet.pdf"
     },
     {
@@ -128,11 +128,11 @@
       "url": "https://cris.tau.ac.il/en/publications/opium-trade-and-use-during-the-late-bronze-age-organic-residue-an-2/"
     },
     {
-      "label": "Source · www.nam.ac.uk",
+      "label": "Référence en anglais · National Army Museum: First China War",
       "url": "https://www.nam.ac.uk/explore/first-china-war-1839-1842"
     },
     {
-      "label": "Source · www.nam.ac.uk",
+      "label": "Référence en anglais · National Army Museum: Second China War",
       "url": "https://www.nam.ac.uk/explore/second-china-war"
     },
     {

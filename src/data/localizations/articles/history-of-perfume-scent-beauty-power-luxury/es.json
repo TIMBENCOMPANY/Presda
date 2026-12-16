@@ -29,7 +29,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/history-of-perfume-scent-beauty-power-luxury.webp",
     "alt": "Ilustración editorial conceptual de un perfumista oliendo una tira olfativa en un taller soleado, junto a frascos, una rosa, jazmín y materiales aromáticos; no es una fotografía histórica"
@@ -668,20 +668,6 @@
     {
       "label": "Estudio sobre el café y el olfato",
       "url": "https://pubmed.ncbi.nlm.nih.gov/21667761/"
-    }
-  ],
-  "faq": [
-    {
-      "question": "¿De qué trata este artículo de PRESDA?",
-      "answer": "De los rituales antiguos y las cortes reales a Grasse, la química moderna y los frascos de diseñador, el perfume se convirtió en un lenguaje invisible de belleza y estatus. Su historia es tan compleja como los aromas que recordamos."
-    },
-    {
-      "question": "¿A qué categoría pertenece este artículo?",
-      "answer": "Este artículo forma parte de la sección Estilo de vida de PRESDA."
-    },
-    {
-      "question": "¿Quién publicó este artículo?",
-      "answer": "PERFUME: CÓMO EL AROMA SE CONVIRTIÓ EN SÍMBOLO DE BELLEZA, PODER Y LUJO fue publicado por PRESDA Editorial en PRESDA."
     }
   ]
 }

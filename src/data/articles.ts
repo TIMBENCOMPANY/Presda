@@ -1090,7 +1090,7 @@ export const articles: Article[] = [
       "Land grievances divided the countryside. Industrial conflict challenged urban order. Demands for representation collided with autocracy, while national movements questioned imperial authority. Military and civilian elites increasingly doubted the government's competence. These were different problems, and the people opposing the regime did not all want the same future.",
       "The immediate mechanism was the loss of effective authority in the capital, including the breakdown of military obedience. Long-standing grievances explain vulnerability; the circumstances of 1917 explain why vulnerability became revolution. Historians disagree over how viable the monarchy might have been without the war, so its collapse should not be presented as predetermined decades in advance. [Library of Congress Country Study: Revolutions and Civil War](https://countrystudies.us/russia/8.htm)",
       "## FROM RUSSIAN EMPIRE TO SOVIET UNION",
-      "The Soviet Union did not immediately replace the tsar on the day he abdicated. The February Revolution ended monarchical rule and produced a Provisional Government, alongside the growing authority of soviets representing workers and soldiers. The Bolsheviks seized power later in the October Revolution. These events occurred in March and November respectively under the Gregorian calendar. [The National Archives: The Russian Revolution](https://www.nationalarchives.gov.uk/education/students/videos/spotlight-on/spotlight-on-russian-revolution/)",
+      "The Soviet Union did not immediately replace the tsar on the day he abdicated. The February Revolution ended monarchical rule and produced a Provisional Government, alongside the growing authority of soviets representing workers and soldiers. The Bolsheviks seized power later in the October Revolution. These events occurred in March and November respectively under the Gregorian calendar. [The National Archives: The Russian Revolution](https://cdn.nationalarchives.gov.uk/documents/education/spotlight-on-the-russian-revolution.pdf)",
       "Civil war, foreign intervention and competing national projects followed. Bolshevik victory over much of the former empire was a contested process, not a simple administrative renaming. The USSR was established in 1922 with a different ideology, constitutional form and ruling organization, while inheriting important territories, institutions and problems from the imperial past. [1914–1918 Online: Russian Civil War](https://encyclopedia.1914-1918-online.net/article/russian-civil-war/?version=1.0)",
       "Continuity and rupture both matter. A common geographical inheritance does not make tsarist and Soviet rule identical, just as revolutionary language does not eliminate every inherited relationship. PRESDA's [history of the Soviet Union](/articles/soviet-union-history-rise-collapse-ussr/) follows the subsequent state from its creation to its dissolution.",
       "## MYTH VS REALITY: THE RUSSIAN EMPIRE",
@@ -1213,7 +1213,7 @@ export const articles: Article[] = [
       },
       {
         "name": "The National Archives: The Russian Revolution",
-        "url": "https://www.nationalarchives.gov.uk/education/students/videos/spotlight-on/spotlight-on-russian-revolution/"
+        "url": "https://cdn.nationalarchives.gov.uk/documents/education/spotlight-on-the-russian-revolution.pdf"
       },
       {
         "name": "1914–1918 Online: Russian Civil War",
@@ -3798,8 +3798,8 @@ export const articles: Article[] = [
       "Understanding Soviet history requires holding those realities together. Neither a parade of rockets nor a catalogue of prisons can explain the whole society. The central story is how revolutionary promises became institutions, how those institutions mobilized immense resources, and why they eventually lost the capacity to hold a multinational state together.",
       "## FROM THE RUSSIAN REVOLUTION TO BOLSHEVIK RULE",
       "### 1917 brought two revolutions",
-      "The First World War intensified shortages, military failure and distrust of the monarchy. In 1917, the February Revolution ended tsarist rule. A provisional government struggled for authority alongside soviets, councils representing workers and soldiers. The Bolsheviks, led by Vladimir Lenin, seized power in the October Revolution. These familiar names use Russia’s old calendar: the revolutions occurred in March and November under the Gregorian calendar used today. [The National Archives: The Russian Revolution](https://www.nationalarchives.gov.uk/education/students/videos/spotlight-on/spotlight-on-russian-revolution/)",
-      "Lenin did not personally overthrow the tsar in a single uninterrupted revolution. The monarchy had already fallen when his party overthrew the provisional government. Political alternatives existed, and the outcome was contested rather than inevitable. Like the upheavals explored in PRESDA’s [history of the French Revolution and its aftermath](/articles/france-history-kings-revolution-empire-republic/), the Russian Revolution became a struggle over who could speak for the people. [The National Archives: The Russian Revolution](https://www.nationalarchives.gov.uk/education/students/videos/spotlight-on/spotlight-on-russian-revolution/)",
+      "The First World War intensified shortages, military failure and distrust of the monarchy. In 1917, the February Revolution ended tsarist rule. A provisional government struggled for authority alongside soviets, councils representing workers and soldiers. The Bolsheviks, led by Vladimir Lenin, seized power in the October Revolution. These familiar names use Russia’s old calendar: the revolutions occurred in March and November under the Gregorian calendar used today. [The National Archives: The Russian Revolution](https://cdn.nationalarchives.gov.uk/documents/education/spotlight-on-the-russian-revolution.pdf)",
+      "Lenin did not personally overthrow the tsar in a single uninterrupted revolution. The monarchy had already fallen when his party overthrew the provisional government. Political alternatives existed, and the outcome was contested rather than inevitable. Like the upheavals explored in PRESDA’s [history of the French Revolution and its aftermath](/articles/france-history-kings-revolution-empire-republic/), the Russian Revolution became a struggle over who could speak for the people. [The National Archives: The Russian Revolution](https://cdn.nationalarchives.gov.uk/documents/education/spotlight-on-the-russian-revolution.pdf)",
       "### Civil war hardened the new state",
       "Bolshevik victory did not bring peace. Civil war, foreign intervention and struggles over territory devastated the former empire. Political policing became embedded in the new regime. The Library of Congress’s archival exhibition documents repression under Lenin as well as its later expansion under Stalin. Revolutionary claims to represent workers did not produce an open contest between parties. [Library of Congress: Revelations from the Russian Archives](https://www.loc.gov/exhibits/archives/intn)",
       "By 1921, economic breakdown and resistance forced a retreat from wartime controls. Lenin’s New Economic Policy allowed a partial return to markets while retaining state control over strategic sectors. In a contemporary speech, Lenin openly defended the retreat. It is evidence of tactical flexibility, but also a political justification written by the leader responsible for the policy. Markets and political freedom did not advance together. [Lenin, October 1921: Explaining the New Economic Policy](https://www.marxists.org/archive/lenin/works/1921/oct/29.htm)",
@@ -3899,7 +3899,7 @@ export const articles: Article[] = [
     "references": [
       {
         "name": "The National Archives: The Russian Revolution",
-        "url": "https://www.nationalarchives.gov.uk/education/students/videos/spotlight-on/spotlight-on-russian-revolution/"
+        "url": "https://cdn.nationalarchives.gov.uk/documents/education/spotlight-on-the-russian-revolution.pdf"
       },
       {
         "name": "Lenin, October 1921: Explaining the New Economic Policy",
@@ -5873,7 +5873,7 @@ export const articles: Article[] = [
       "### CREDIBLE EVIDENCE: SECRECY CAN LEAVE OBSERVERS WITHOUT AN EXPLANATION",
       "Classified flight activity can explain why a witness saw a real object that remained unidentified to them. Historical records support that mechanism. Applying it to any individual report still requires a match between the observation and a documented activity. A plausible mechanism is a starting point, not a completed investigation.",
       "### DISPUTED CLAIM: RECOVERED ALIEN CRAFT ARE BEING REVERSE-ENGINEERED",
-      "In its 2024 Historical Record Report, Volume I, the Pentagon’s All-domain Anomaly Resolution Office, or AARO, said it found no evidence that reviewed government investigations had confirmed extraterrestrial technology, and no empirical evidence for the alleged extraterrestrial reverse-engineering programs it examined. Those are attributed findings from a government review, not a claim that every classified file is open to the public. [AARO (2024): Historical Record Report, Volume I](https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Volume_1_2024.pdf)",
+      "In its 2024 Historical Record Report, Volume I, the Pentagon’s All-domain Anomaly Resolution Office, or AARO, said it found no evidence that reviewed government investigations had confirmed extraterrestrial technology, and no empirical evidence for the alleged extraterrestrial reverse-engineering programs it examined. Those are attributed findings from a government review, not a claim that every classified file is open to the public. [AARO (2024): Historical Record Report, Volume I](https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf)",
       "Associated Press independently reported the review’s conclusions and the continuing controversy around allegations of concealed recovery programs. Reporting a dispute does not require treating the competing claims as equally supported. Public evidence must still carry the conclusion. [Associated Press (2024): Pentagon historical study finds no evidence of extraterrestrial technology](https://apnews.com/article/9a32aba88eb610cf16b2e9f0908704b3)",
       "### UNSUPPORTED THEORY: ALIEN BODIES OR A SECRET AGREEMENT EXPLAIN THE BASE",
       "A guarded perimeter, a redaction or an official refusal to discuss operations does not demonstrate alien bodies, an extraterrestrial treaty or a hidden civilization. Those conclusions add specific content to an information gap. They need positive evidence of that content, not merely evidence that secrecy exists.",
@@ -5915,7 +5915,7 @@ export const articles: Article[] = [
       "[U.S. Government Accountability Office (1995): Search for records concerning the 1947 crash near Roswell](https://www.gao.gov/products/nsiad-95-187)",
       "[National Geographic: How aliens and UFOs became part of Area 51 lore](https://www.nationalgeographic.com/culture/article/area-51-aliens-ufos-real-history)",
       "[Royal Society of Chemistry: Moscovium, element 115](https://periodic-table.rsc.org/element/115/moscovium)",
-      "[AARO (2024): Historical Record Report, Volume I](https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Volume_1_2024.pdf)",
+      "[AARO (2024): Historical Record Report, Volume I](https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf)",
       "[NASA (2023): UAP Independent Study Team report](https://science.nasa.gov/wp-content/uploads/2023/09/uap-independent-study-team-final-report.pdf)",
       "[NASA: Unidentified anomalous phenomena, frequently asked questions](https://science.nasa.gov/uap/faqs/)",
       "[Nellis Air Force Base: Nevada Test and Training Range](https://www.nellis.af.mil/Units/Direct-Reporting-Units-of-the-USAFWC/NTTR/)",
@@ -5990,7 +5990,7 @@ export const articles: Article[] = [
       },
       {
         "name": "AARO (2024): Historical Record Report, Volume I",
-        "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Volume_1_2024.pdf"
+        "url": "https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf"
       },
       {
         "name": "NASA (2023): UAP Independent Study Team report",
@@ -11951,7 +11951,7 @@ export const articles: Article[] = [
       "Roman-era Mauretania Tingitana, organized in the first century CE, covered part of northern present-day Morocco. Its name should not be confused with the modern state of Mauritania. Roman roads, garrisons and towns did not mean that all the territory of today's Morocco had become uniformly Roman. Frontier studies instead reveal particular corridors of control and interaction, especially around Tingis, modern Tangier, and the northern interior. [Académie des Inscriptions: the southern frontier of Mauretania Tingitana](https://www.persee.fr/doc/crai_0065-0536_1990_num_134_2_14875)",
       "## ISLAM, IDRIS I AND THE RISE OF FEZ",
       "Arab-Islamic expansion reached the far west of North Africa in the late seventh and early eighth centuries. Conquest did not instantly produce either a uniformly Arabic-speaking population or permanent obedience to distant caliphs. Islamization, linguistic change and political allegiance followed different rhythms. Amazigh communities became central participants in new Islamic states, including movements that challenged the authority of the eastern caliphates. [Amira Bennison: Morocco's medieval empires](https://onlinelibrary.wiley.com/doi/full/10.1002/9781118455074.wbeoe209)",
-      "Idris I arrived as a refugee from the eastern Islamic world and established a base among local supporters around Walili, near Volubilis, in the late eighth century. His position combined alliances with Amazigh groups and descent from the Prophet Muhammad's family. The Idrisid state conventionally begins in 788 or 789; choosing one of those dates does not establish an unchanged modern nation-state from that moment onward. His successors ruled a realm that fragmented among branches of the family. [Larousse: the Idrisids](https://www.larousse.fr/encyclopedie/groupe-personnage/Idrisides/124712)",
+      "Idris I arrived as a refugee from the eastern Islamic world and established a base among local supporters around Walili, near Volubilis, in the late eighth century. His position combined alliances with Amazigh groups and descent from the Prophet Muhammad's family. [The Idrisid state](/articles/idrisid-dynasty-medieval-morocco-volubilis/) conventionally begins in 788 or 789; choosing one of those dates does not establish an unchanged modern nation-state from that moment onward. His successors ruled a realm that fragmented among branches of the family. [Larousse: the Idrisids](https://www.larousse.fr/encyclopedie/groupe-personnage/Idrisides/124712)",
       "Fez grew under the Idrisids and their successors into a political and intellectual center. Its importance outlasted any one ruling house. Mosques, learning, crafts and commercial networks made the city valuable to later dynasties, which could claim legitimacy by patronizing institutions already respected by its inhabitants. Its particularly rich surviving medieval fabric owes much to the Marinid period of the thirteenth and fourteenth centuries. [UNESCO: Medina of Fez](https://whc.unesco.org/en/list/170/)",
       "That is one recurring pattern in Moroccan history: a dynasty might lose its throne while a city retained its capacity to confer prestige on the next dynasty.",
       "## THE ALMORAVIDS: FROM THE SAHARA TO AL-ANDALUS",
@@ -12288,7 +12288,7 @@ export const articles: Article[] = [
       "The TB-303 tells a related story of creative repurposing. Its distinctive bass synthesis became central to acid house, with DJ Pierre and Phuture among the crucial pioneers. The machine did not contain a genre by itself. Musicians found an expressive language in its controls and sound. Technology expanded what a small group of people could make; the scene decided what those sounds meant. [Roland’s 303 history and DJ Pierre material](https://www.roland.com/uk/promos/303day/)",
       "## FROM LOCAL DANCE FLOORS TO A WORLDWIDE CULTURE",
       "The history is a network, not a straight arrow from Chicago to every other city. New York was already an essential source of disco and DJ culture. Larry Levan’s Paradise Garage, active from 1977 to 1987, cultivated an influential relationship between sound system, DJ and a largely gay Black audience. Chicago and New York shared people, records and ideas; New York was not simply a later recipient of Chicago’s invention. [NYC LGBTQ Historic Sites Project: Paradise Garage](https://www.nyclgbtsites.org/site/paradise-garage/)",
-      "Detroit’s techno developed alongside house. Juan Atkins, Derrick May and Kevin Saunderson, known as the Belleville Three, were central to its early history. House and techno exchanged influences and dance floors, but techno has its own musical lineage and relationship with Detroit. Collapsing the two into one genre obscures the creativity of both cities. [Detroit Historical Society’s musical legacy resource](https://www.detroithistorical.org/sites/default/files/lessonPlans/Detroit.Musical.LegacyFINAL.pdf)",
+      "Detroit’s techno developed alongside house. Juan Atkins, Derrick May and Kevin Saunderson, known as the Belleville Three, were central to its early history. House and techno exchanged influences and dance floors, but techno has its own musical lineage and relationship with Detroit. Collapsing the two into one genre obscures the creativity of both cities. [Detroit Historical Society’s musical legacy resource](https://www.detroithistorical.org/learn/educator-portal/lesson-plans/musical-legacy-detroit)",
       "Across the Atlantic, imported records and specialist shops connected American dance music with existing British club cultures. Ibiza added another route: the eclectic Balearic approach encountered there influenced British DJs and parties. By 1988, acid house had expanded through clubs, warehouses and temporary venues. London’s Shoom and Manchester’s Haçienda were important, but no single club explains the whole transformation. [British Culture Archive: acid house](https://britishculturearchive.co.uk/acid-house/)",
       "The London Museum’s acid-house badge captures how music became a wider youth identity: the smiley face, parties and the “Second Summer of Love.” Its account connects Chicago house, Detroit techno and music brought from Ibiza. European scenes helped amplify those sounds internationally, while subsequent local scenes reshaped them again. House became a shared musical language without acquiring one fixed accent. [London Museum: acid-house badge](https://www.londonmuseum.org.uk/collections/v/object-465796/badge-lapel-badge/)",
       "The later world of internationally touring dance artists belongs to that expanded story. PRESDA’s biography of [Avicii and his musical legacy](/articles/avicii-life-music-death-tim-bergling/) explores a different chapter in electronic music’s passage from local scenes to global celebrity.",
@@ -12391,7 +12391,7 @@ export const articles: Article[] = [
       },
       {
         "name": "Detroit Historical Society’s musical legacy resource",
-        "url": "https://www.detroithistorical.org/sites/default/files/lessonPlans/Detroit.Musical.LegacyFINAL.pdf"
+        "url": "https://www.detroithistorical.org/learn/educator-portal/lesson-plans/musical-legacy-detroit"
       },
       {
         "name": "British Culture Archive: acid house",
@@ -12585,7 +12585,7 @@ export const articles: Article[] = [
       "A second war, fought in 1856–1860 with French participation, imposed further concessions. These conflicts belong to Chinese history as invasions and violations of sovereignty, as well as to British imperial history as demonstrations of military reach. Remembering only the growth of ports and commerce removes the force that helped determine the terms. [MIT Visualizing Cultures: the Opium Wars](https://visualizingcultures.mit.edu/opium_wars_01/ow1_essay01.html)",
       "## AFRICA AND THE BOER WARS",
       "The late nineteenth-century partition known as the Scramble for Africa involved competing European states, commercial ambitions, local negotiations and conquest. Britain was a major participant, not the owner of the whole continent. Nor were the eventual borders simply completed at one European meeting: their formation involved subsequent agreements, geography and African political realities as well as external imposition. [American Political Science Review: how colonial African borders formed](https://doi.org/10.1017/S0003055424000054)",
-      "The Boer conflicts demonstrate both British limits and the enormous coercive resources it could mobilize. The First Boer War of 1880–1881 followed Britain's annexation of the Transvaal; the larger South African War lasted from 1899 to 1902. These were struggles over political power in a region where African societies also faced dispossession and exclusion. [The National Archives: the South African War](https://www.nationalarchives.gov.uk/education/resources/the-south-african-war-how-did-the-british-conduct-war-in-1899-1902/)",
+      "The Boer conflicts demonstrate both British limits and the enormous coercive resources it could mobilize. The First Boer War of 1880–1881 followed Britain's annexation of the Transvaal; the larger South African War lasted from 1899 to 1902. These were struggles over political power in a region where African societies also faced dispossession and exclusion. [The National Archives: the South African War](https://cdn.nationalarchives.gov.uk/documents/education/the-south-african-war.pdf)",
       "During the later war, British forces destroyed farms and confined Boer civilians and Black Africans in camps. Inadequate food, sanitation and medical care produced mass death. The National Army Museum gives approximately 28,000 Boer deaths, mainly women and children, and around half that number among Black Africans in separate camps. These are historical estimates, not grounds for excluding less thoroughly recorded victims from the story. [National Army Museum: the Boer War and its camps](https://www.nam.ac.uk/explore/boer-war)",
       "The Union of South Africa followed in 1910. Reconciliation between British and Afrikaner political leaders did not bring equal political power to the Black majority. The settlement helped consolidate white minority rule, demonstrating how an imperial transition could accommodate former enemies while excluding much of the population. [South African History Online: the background to the ANC](https://sahistory.org.za/article/anc-origins-and-background)",
       "## THE WEALTH AND THE COST",
@@ -12625,7 +12625,7 @@ export const articles: Article[] = [
       "The rushed transfer, institutional failures and competing political projects all require examination. No single slogan explains the catastrophe. Independence was a profound achievement, but the manner of transition left disputes and wounds that sovereignty alone could not resolve. For Britain, losing command of India's resources and army also transformed what it could attempt elsewhere.",
       "## SUEZ AND THE MANY ROADS OUT OF EMPIRE",
       "In 1956 Egypt's Gamal Abdel Nasser nationalized the Suez Canal Company. Britain and France, acting in secret collaboration with Israel, invaded Egypt. International opposition, especially American pressure, and Britain's financial vulnerability forced a withdrawal. The crisis demonstrated that possessing military forces did not guarantee freedom to use them successfully against the wishes of more powerful allies. [National Army Museum: the Suez Crisis](https://www.nam.ac.uk/explore/suez-crisis)",
-      "Suez was a turning point in prestige and strategy, not an event that ended every colonial relationship overnight. Decolonization continued at different speeds. Ghana became independent in 1957, Nigeria in 1960, and other African territories followed their own political paths. [The National Archives: wartime propaganda and West African independence](https://www.nationalarchives.gov.uk/education/resources/wartime-propaganda/)",
+      "Suez was a turning point in prestige and strategy, not an event that ended every colonial relationship overnight. Decolonization continued at different speeds. Ghana became independent in 1957, Nigeria in 1960, and other African territories followed their own political paths. [The National Archives: wartime propaganda and West African independence](https://cdn.nationalarchives.gov.uk/documents/education/wartime-propaganda.pdf)",
       "Malaya gained independence in 1957 while the Emergency continued. Its transition unfolded alongside counterinsurgency, resettlement and political negotiation. The existence of a negotiated constitutional settlement does not mean the preceding process was peaceful. [National Army Museum: the Malayan Emergency](https://www.nam.ac.uk/explore/malayan-emergency)",
       "Kenya, independent in 1963, provides another decisive correction to that myth. In 2013 the British government acknowledged torture and ill-treatment during the colonial emergency and announced a settlement with Kenyan claimants. It expressed regret while maintaining its legal position on liability. This was documented abuse, not merely a later allegation generated by changing attitudes toward empire. [UK government: settlement of Mau Mau claims](https://www.gov.uk/government/news/statement-to-parliament-on-settlement-of-mau-mau-claims)",
       "In the Caribbean, Jamaica and Trinidad and Tobago became independent in 1962. Political activism and labor struggles formed part of this wider transformation. Migration to Britain also brought people shaped by colonial connections into the former imperial center, where they helped rebuild society while confronting racism and exclusion. [UK government: independence and country-name chronology](https://www.gov.uk/government/publications/country-names/timeline-of-country-name-changes-in-hmg-use-1919-to-present) [The National Archives: postwar Caribbean migration](https://www.nationalarchives.gov.uk/explore-the-collection/explore-by-time-period/postwar/postwar-caribbean-migration/)",
@@ -12756,7 +12756,7 @@ export const articles: Article[] = [
       },
       {
         "name": "The National Archives: the South African War",
-        "url": "https://www.nationalarchives.gov.uk/education/resources/the-south-african-war-how-did-the-british-conduct-war-in-1899-1902/"
+        "url": "https://cdn.nationalarchives.gov.uk/documents/education/the-south-african-war.pdf"
       },
       {
         "name": "National Army Museum: the Boer War and its camps",
@@ -12836,7 +12836,7 @@ export const articles: Article[] = [
       },
       {
         "name": "The National Archives: wartime propaganda and West African independence",
-        "url": "https://www.nationalarchives.gov.uk/education/resources/wartime-propaganda/"
+        "url": "https://cdn.nationalarchives.gov.uk/documents/education/wartime-propaganda.pdf"
       },
       {
         "name": "National Army Museum: the Malayan Emergency",
@@ -16392,7 +16392,7 @@ export const articles: Article[] = [
       },
       {
         name: "MicroStrategy SEC filings - Voice.com domain sale reporting",
-        url: "https://www.sec.gov/Archives/edgar/data/1050446/000119312519208674/d783325d10q.htm"
+        url: "https://www.sec.gov/Archives/edgar/data/1050446/000156459019038406/mstr-10q_20190930.htm"
       },
       {
         name: "ICANN - Uniform Domain Name Dispute Resolution Policy",
@@ -17060,7 +17060,7 @@ export const articles: Article[] = [
       },
       {
         name: "National Archives - Indian Removal Act and related records",
-        url: "https://www.archives.gov/milestone-documents/indian-removal-act"
+        url: "https://www.archives.gov/milestone-documents/jacksons-message-to-congress-on-indian-removal"
       },
       {
         name: "National Congress of American Indians - tribal sovereignty and policy resources",
@@ -17400,7 +17400,7 @@ export const articles: Article[] = [
       },
       {
         "name": "National Academies - human genome editing reports",
-        "url": "https://www.nationalacademies.org/our-work/human-genome-editing-science-ethics-and-governance"
+        "url": "https://www.nationalacademies.org/publications/24623"
       }
     ],
     tags: [
@@ -17980,7 +17980,7 @@ export const articles: Article[] = [
     references: [
       {
         name: "Pony.ai - company news and autonomous driving updates",
-        url: "https://www.pony.ai/news"
+        url: "https://www.pony.ai/press?lang=en"
       },
       {
         name: "SAE International - Levels of driving automation",
@@ -18297,7 +18297,7 @@ export const articles: Article[] = [
       },
       {
         name: "International Energy Agency - Oil market reports",
-        url: "https://www.iea.org/topics/oil-market-report"
+        url: "https://www.iea.org/data-and-statistics/data-product/oil-market-report-omr"
       },
       {
         name: "OPEC - Annual Statistical Bulletin",
@@ -18525,11 +18525,11 @@ export const articles: Article[] = [
       },
       {
         name: "The White House - America's AI Action Plan",
-        url: "https://www.whitehouse.gov/briefings-statements/2025/07/fact-sheet-president-donald-j-trump-unveils-americas-ai-action-plan/"
+        url: "https://www.whitehouse.gov/releases/2025/07/white-house-unveils-americas-ai-action-plan/"
       },
       {
         name: "Bureau of Industry and Security - Export Administration Regulations",
-        url: "https://www.bis.gov/ear"
+        url: "https://www.bis.gov/regulations/ear"
       },
       {
         name: "NVIDIA - Data Center AI platforms",
@@ -18549,7 +18549,7 @@ export const articles: Article[] = [
       },
       {
         name: "OpenAI - Models",
-        url: "https://openai.com/models"
+        url: "https://developers.openai.com/api/docs/models/all?site_locale=en"
       },
       {
         name: "OECD - Artificial intelligence policy observatory",
@@ -18811,7 +18811,7 @@ export const articles: Article[] = [
     references: [
       {
         name: "Royal Collection Trust - Leonardo da Vinci",
-        url: "https://www.rct.uk/collection/themes/trails/leonardo-da-vinci"
+        url: "https://www.rct.uk/collection/topics/leonardo-da-vinci"
       },
       {
         name: "The Metropolitan Museum of Art - Leonardo da Vinci",
@@ -18900,268 +18900,62 @@ export const articles: Article[] = [
     ]
   },
   {
-    id: "064",
-    slug: "sarco-capsule-assisted-dying-switzerland",
-    title: "SARCO: THE CAPSULE THAT CHANGED THE DEBATE OVER ASSISTED DYING IN SWITZERLAND",
-    seoTitle: "Sarco Capsule: Assisted Dying and the Switzerland Debate | PRESDA",
-    metaDescription:
-      "What is the Sarco capsule, what happened when it was first used in Switzerland, and why did it trigger arrests, legal questions and a new debate over assisted dying?",
-    headlineHighlights: {
-      red: "SARCO",
-      gold: "ASSISTED DYING"
+    "id": "064",
+    "slug": "sarco-capsule-assisted-dying-switzerland",
+    "title": "Sarco in Switzerland: what the 2024 investigation established",
+    "seoTitle": "Sarco in Switzerland: what the 2024 investigation established",
+    "metaDescription": "The Swiss regulator classified the device in August. In December, Schaffhausen prosecutors explained why they had released the last person in custody.",
+    "headlineHighlights": {
+      "red": "Sarco",
+      "gold": "Switzerland"
     },
-    excerpt:
-      "After the Sarco capsule was used in Switzerland for the first known time in 2024, one death triggered arrests, a criminal investigation and a wider question about choice, law and protection.",
-    category: "World",
-    date: "2026-09-14",
-    lastUpdated: "2026-09-14",
-    author: "PRESDA Editorial",
-    coverImage: "/articles/sarco-capsule-assisted-dying-switzerland.png",
-    coverAlt:
-      "Original PRESDA illustration of balanced scales and a document for legal and ethical reporting; no person, capsule or operating procedure is depicted",
-    homepageImagePosition: "50% 50%",
-    content: [
-      "In September 2024, an unusual capsule in northern Switzerland became the center of an international controversy.",
-      "A 64-year-old American woman died using the Sarco capsule near Merishausen in the canton of Schaffhausen. The event was described in major reporting as the first known use of the device.",
-      "Police arrived. People connected to the event were arrested. Prosecutors opened a criminal investigation.",
-      "Within hours, a device presented by its advocates as a new expression of personal autonomy had become a legal and ethical test case.",
-      "The question was not only what happened inside one capsule. It was larger and harder: what is Sarco, and why did one death create such a large debate?",
-      "This article is not an instruction manual and does not describe how to obtain, construct, activate or operate any assisted-death device. It examines the public record, the law and the ethical arguments around the case.",
-      "For wider PRESDA context on technology, law and human vulnerability, read [AI elderly care in Japan](/articles/japan-enters-ai-care-era/), [the history of medicine](/articles/history-future-of-medicine/) and PRESDA's [World coverage](/category/world/).",
-      "## What Is The Sarco Capsule?",
-      "Sarco is a capsule concept associated with assisted-dying campaigner Philip Nitschke and Exit International. It was designed as a self-operated assisted-death device and promoted by supporters as a way to shift the final act away from conventional medical settings.",
-      "Its appearance is part of why it became famous. Sarco looks less like a hospital instrument and more like a futuristic pod. That design made it instantly media-friendly and deeply unsettling to critics.",
-      "At the highest level, publicly described accounts say the concept involves changing the atmosphere inside an enclosed capsule by using nitrogen so that oxygen is displaced. PRESDA is not publishing operational details, quantities, timing or procedural steps.",
-      "The controversy begins with that design choice. Sarco turns an end-of-life decision into a technological object, and that makes society ask whether changing the form of death changes how we understand death itself.",
-      "## Why Does Sarco Look So Different?",
-      "Traditional assisted suicide usually involves medical assessment, safeguards, medication and organizations or professionals working within a legal framework.",
-      "Sarco attracted attention because its creators tried to rethink the final act as a technology-mediated process. That shift matters. A capsule can make the process appear clean, private and controlled. To supporters, that can symbolize autonomy. To critics, it can look like dangerous normalization.",
-      "Design is never neutral in a subject like this. A device can make an act seem clinical, futuristic or detached from the emotional reality around it.",
-      "The social question is uncomfortable: does changing the design of death change how society thinks about death?",
-      "## What Happened In Switzerland In 2024?",
-      "On September 23, 2024, the Sarco capsule was used near Merishausen in the canton of Schaffhausen. Major reporting identified the person who died as a 64-year-old American woman.",
-      "Authorities were notified, and prosecutors opened a criminal investigation. Several people connected to the event were detained or arrested as Swiss authorities examined the circumstances surrounding the death.",
-      "The case quickly became international because it sat at the intersection of Swiss assisted-suicide law, device regulation, end-of-life ethics and the public shock of a machine designed for death.",
-      "The most important point is precision: the investigation did not mean that assisted suicide is categorically illegal in Switzerland. It meant authorities were examining whether the conduct surrounding this specific death, device and event complied with Swiss law.",
-      "## Why Were People Arrested?",
-      "It would be misleading to write that people were arrested simply because assisted suicide is illegal. Switzerland is known for permitting assisted suicide under particular legal conditions.",
-      "The arrests related to the circumstances of the Sarco case. Swiss prosecutors investigated possible violations of law, including questions around assistance, oversight, the device and the circumstances of the death.",
-      "Later reporting said suspicion of intentional homicide had been ruled out, while the investigation into alleged inciting and aiding or abetting suicide continued. Allegations and investigative steps should not be treated as convictions.",
-      "That distinction is essential. A controversial death can trigger a criminal investigation even in a country whose legal framework allows some forms of assisted suicide.",
-      "## Assisted Suicide Is Not The Same As Euthanasia",
-      "Swiss law draws a sharp distinction between direct active euthanasia and assisted suicide.",
-      "Direct active euthanasia means another person deliberately performs the act that directly causes death. Swiss official guidance describes this as punishable under criminal law.",
-      "Assisted suicide is different: the person performs the final act themselves. Swiss Penal Code Article 115 focuses on assistance to suicide when it is carried out for selfish or self-serving motives.",
-      "That is why the words matter. Euthanasia Switzerland, assisted dying Switzerland and assisted suicide Switzerland are often mixed together in public debate, but they are not legally identical concepts.",
-      "## Why Switzerland Is Different",
-      "Switzerland's assisted-suicide framework is unusual because it does not operate through the same model as many countries with physician-assisted-dying statutes.",
-      "The legal focus under Article 115 is not simply whether assistance occurred. It is especially whether the assistance was motivated by selfish interests. In practice, Swiss assisted-suicide organizations operate within a framework that emphasizes capacity, voluntariness and absence of improper motive.",
-      "That does not mean anything goes. Capacity, informed consent, documentation, medical context, organizational procedures and criminal law all matter.",
-      "It is also too simple to say suicide tourism is just legal in Switzerland. The reality is a narrower and more complex legal structure that has made Switzerland a focal point for international end-of-life debates.",
-      "## Is Sarco Legal In Switzerland?",
-      "There is no responsible simple sentence saying Switzerland approved Sarco.",
-      "Swissmedic said in August 2024 that Sarco did not fall under therapeutic-products legislation as a medicinal product or medical device. According to Swissmedic, its purpose fundamentally conflicted with the medical purpose required for classification as a therapeutic product.",
-      "That finding was not the same thing as approving Sarco. It also was not a simple Swissmedic ban. It meant Sarco was outside Swissmedic's therapeutic-products classification framework, while other legal questions remained.",
-      "Swiss authorities also raised separate questions about the device and the use of nitrogen. The legal debate therefore sits across several areas: assisted-suicide law, product/device regulation, public safety and criminal investigation.",
-      "## The Nitrogen Question",
-      "Swissmedic described the publicly presented concept as one in which nitrogen changes the composition of air inside the closed capsule by displacing oxygen.",
-      "That high-level description is enough to understand the legal and regulatory debate. This article does not provide concentrations, flow rates, timings, equipment lists, activation steps or any reproduction guidance.",
-      "The nitrogen question matters because it changes the case from a familiar assisted-suicide model into a dispute about a device, a gas, oversight and accountability.",
-      "When technology becomes part of the final act, regulators must ask not only whether the individual had capacity, but also whether the device, process and surrounding assistance met legal standards.",
-      "## Why Is Sarco So Controversial?",
-      "Sarco caused more controversy than ordinary assisted suicide because it concentrates several fears in one object.",
-      "It is technological. It looks automated. It appears to reduce visible medical involvement. It is portable in concept. It was promoted publicly before the legal status was settled. It also produced striking images that traveled quickly across global media.",
-      "For supporters, those features can represent control, privacy and autonomy. For critics, they raise alarms about normalization, insufficient oversight and the possibility that a machine could obscure human vulnerability.",
-      "Technology can change not only what people can do, but how an act feels to society.",
-      "## The Argument For Personal Choice",
-      "Supporters of assisted dying often begin with autonomy. They argue that competent adults facing terminal illness, irreversible decline or unbearable suffering should have meaningful control over end-of-life decisions under safeguards.",
-      "For some right-to-die advocates, dignity means not being forced through a final period of suffering that the person finds intolerable. Control, timing, privacy and the ability to say goodbye can matter deeply.",
-      "Supporters also argue that criminalizing assistance can drive desperate decisions into secrecy, while regulated systems can create transparency and safeguards.",
-      "Those arguments do not answer every concern, but they explain why assisted-dying debates are not simply abstract legal disputes. They are about fear, pain, dignity and control.",
-      "## The Argument Against",
-      "Critics focus on vulnerability. They worry about coercion, depression, temporary despair, family pressure, financial pressure, disability discrimination and mistakes in capacity assessment.",
-      "Opponents argue that a person can appear to choose death while being shaped by loneliness, inadequate care, untreated mental illness, poverty or a feeling of being a burden.",
-      "They also fear normalization: if assisted death becomes easier, more technological or more socially accepted, vulnerable people may receive the message that their lives are less worth protecting.",
-      "The strongest critics are not only asking whether a decision is voluntary. They are asking what conditions made the decision feel necessary.",
-      "## Who Decides Whether Someone Can Make The Decision?",
-      "Decision-making capacity is one of the hardest questions in assisted-dying law.",
-      "A person may have a severe illness and still possess full decision-making capacity. They may understand their situation, weigh options, communicate a consistent decision and act without coercion.",
-      "Conversely, a desire to die can sometimes be influenced by treatable psychiatric illness, temporary crisis, fear, pain, social isolation or pressure from others.",
-      "That is why safeguards matter. Capacity is not a slogan; it is an assessment of understanding, voluntariness, consistency and context. The Sarco debate intensified because critics asked whether a technology-centered process could ever assess those human realities adequately.",
-      "## Terminal Illness Vs Unbearable Suffering",
-      "One major policy question is whether assisted dying should be limited to people expected to die soon.",
-      "Some jurisdictions require terminal illness or a prognosis of limited life expectancy. Others focus more broadly on unbearable suffering, incurability or medical conditions that may not lead to imminent death.",
-      "The difference matters. A terminal-illness model narrows eligibility but can exclude people with severe long-term suffering. A suffering-based model may feel more humane to supporters but raises harder questions about capacity, prognosis and social vulnerability.",
-      "There is no single international model. Laws differ sharply, even among countries that permit some form of assisted dying.",
-      "## What About People With Mental Illness?",
-      "Psychiatric cases create some of the most difficult ethical questions.",
-      "Mental illness can involve suffering that is profound and persistent. At the same time, suicidal desire can be a symptom of treatable illness or temporary crisis. Distinguishing durable, informed refusal from treatable despair is extremely hard.",
-      "No responsible framework should present assisted dying as a solution to depression or temporary crisis. Mental health, capacity, prognosis and treatment options require extraordinary care.",
-      "The Sarco debate matters here because critics fear that a device-centered model could make an irreversible decision feel too detached from ongoing care.",
-      "## Disability Rights And The Fear Of Pressure",
-      "Many disability-rights critics argue that assisted-dying systems can become dangerous when people lack adequate support.",
-      "Poor access to care, loneliness, inaccessible housing, financial hardship and social prejudice can make life feel unbearable in ways that are not caused by disability itself, but by society's failure to support disabled people.",
-      "Supporters of assisted dying respond that disabled people should not be treated as incapable of autonomy. They argue that respect includes taking disabled people's decisions seriously.",
-      "Both concerns are real: autonomy matters, and so does the social pressure created when care is inadequate.",
-      "## The Role Of Palliative Care",
-      "Palliative care is not the same as giving up. It focuses on relieving pain, managing symptoms, supporting mental and social needs, helping families and planning for the end of life.",
-      "In many assisted-dying debates, palliative care is raised as a safeguard: before someone asks for death, have they had real access to pain relief, counseling, social support and practical care?",
-      "But palliative care and assisted dying are not identical policy questions. Some people who support strong palliative care still support assisted dying under strict conditions. Some opponents argue that better palliative care would reduce requests for assisted death.",
-      "The shared point is that end-of-life decisions should not be made in abandonment.",
-      "## What Do Doctors Think?",
-      "There is no single medical opinion on assisted dying.",
-      "Some doctors emphasize preserving life and worry that participation in assisted death changes the role of medicine. Others emphasize relieving suffering and respecting patient autonomy under strict safeguards.",
-      "Professional conscience also matters. Even in jurisdictions where assisted dying is legal, individual clinicians may object to participation, while others may see it as part of compassionate end-of-life care.",
-      "The medical debate is not only technical. It asks what medicine is for when cure is no longer possible.",
-      "## Where Is Assisted Dying Legal?",
-      "Assisted-dying laws vary widely across the world, and the categories are not interchangeable.",
-      "Switzerland permits assisted suicide under its distinctive criminal-law framework. The Netherlands, Belgium and Luxembourg allow regulated euthanasia and assisted suicide under defined conditions. Spain permits euthanasia and assisted dying under a statutory framework. Austria permits assisted suicide under specific conditions following constitutional litigation and legislation.",
-      "Canada has a system known as medical assistance in dying, or MAID, with eligibility rules that have been politically and ethically contested, especially around mental illness.",
-      "New Zealand and parts of Australia permit assisted dying under statutory frameworks. In the United States, only certain jurisdictions have physician-assisted-dying laws, generally built around terminal illness and self-administration.",
-      "The legal map should never be reduced to legal or illegal. Eligibility, safeguards, medical roles, waiting periods, reporting rules and terminology differ enormously.",
-      "## The Netherlands And Belgium",
-      "The Netherlands and Belgium are often discussed because their systems permit euthanasia under defined legal conditions.",
-      "That makes them different from Switzerland, where the legal distinction between direct active euthanasia and assisted suicide is central.",
-      "Dutch and Belgian frameworks require due-care criteria, reporting and oversight. They have also generated debate over psychiatric suffering, dementia, minors and the boundaries of unbearable suffering.",
-      "Those countries show that legalizing one form of assisted dying does not end the debate. It moves the debate into safeguards, eligibility and oversight.",
-      "## Canada And Medical Assistance In Dying",
-      "Canada's MAID framework has become one of the world's most debated assisted-dying systems.",
-      "At a high level, MAID permits medical assistance in dying for eligible people under federal law, but the details have changed and remain politically contested.",
-      "One major controversy involves eligibility where mental illness is the sole underlying medical condition. Canada delayed that expansion, with the federal government setting a later date for eligibility rather than allowing it immediately.",
-      "The Canadian debate shows how quickly assisted-dying law can move from end-stage physical illness to much harder questions about disability, mental illness, suffering and social support.",
-      "## The United States: A Different Model",
-      "The United States does not have one national assisted-dying law.",
-      "Several jurisdictions permit physician-assisted dying, generally for terminally ill adults who meet specific eligibility conditions. Oregon's Death with Dignity Act became the best-known early model, and other jurisdictions adopted related approaches.",
-      "These laws differ from Switzerland's framework. They usually involve physicians, prognosis requirements, formal requests, waiting periods or reporting rules, and self-administration by the patient.",
-      "This article does not provide instructions for obtaining medication. The relevant point is legal structure: US laws are narrower and more medicalized than the Swiss assisted-suicide model.",
-      "## Technology Is Changing The Right-To-Die Debate",
-      "Historically, assisted-dying debates centered on doctors, medication, hospitals, law, capacity and patient autonomy.",
-      "Sarco introduced another question: what happens when technology enters the final decision?",
-      "A device can concentrate authority in design. It can make an act look standardized. It can also create unclear accountability: who is responsible for screening, oversight, technical reliability and emergency intervention?",
-      "Future debates may involve remote oversight, software prompts, automated checks or other technologies. Those possibilities should be approached cautiously. The more technology enters end-of-life decisions, the more important human safeguards become.",
-      "## Can A Machine Ever Replace A Doctor At The End Of Life?",
-      "A machine can execute a process. It cannot truly understand suffering.",
-      "It cannot assess family pressure in the way a careful human process can. It cannot know whether fear is temporary, whether depression is treatable, whether a person feels like a burden or whether someone has been subtly pressured.",
-      "That does not prove doctors always get the decision right. Human systems fail too. But Sarco forces a stark question: can a technological process ever carry the moral weight of a final human decision?",
-      "This is where the Sarco debate becomes larger than Sarco itself.",
-      "## What Happened After The First Sarco Death?",
-      "After the September 2024 death, Swiss authorities continued investigating the circumstances of the case. People connected with the event were questioned, and reporting focused heavily on the role of Florian Willet, then associated with The Last Resort, a Swiss group linked to the case.",
-      "AP later reported that suspicion of intentional homicide had been ruled out, while investigation into alleged inciting and aiding or abetting suicide continued. The same reporting said applications to use Sarco had been suspended after the case.",
-      "Reporting in 2025 said Willet had died, based on statements from assisted-dying advocates. That later development did not resolve the legal questions raised by the 2024 Sarco case.",
-      "As of publication, the public record does not support describing Sarco as routinely used in Switzerland. The 2024 event remains the first publicly known use and the case that triggered major legal scrutiny.",
-      "## Is Sarco Still Being Used?",
-      "There is no evidence that Sarco is being routinely used across Switzerland.",
-      "The first publicly known use in 2024 triggered arrests, legal scrutiny and an investigation. Major reporting later said applications had been suspended.",
-      "That status matters because some headlines made Sarco sound like an available Swiss service or an officially approved device. The verified picture is different: a contested device, one publicly known use, regulatory uncertainty and continuing debate.",
-      "Sarco became globally famous before it became legally settled.",
-      "## Sarco: Myth Vs Reality",
-      "MYTH: Switzerland officially approved the Sarco capsule.",
-      "REALITY: The legal and regulatory situation has been contested, and Swiss authorities raised serious legal questions.",
-      "MYTH: Euthanasia and assisted suicide are the same thing.",
-      "REALITY: Swiss law treats direct active euthanasia and assisted suicide very differently.",
-      "MYTH: Sarco is routinely used across Switzerland.",
-      "REALITY: The first publicly known use in 2024 triggered a criminal investigation rather than widespread adoption.",
-      "MYTH: Swissmedic officially approved Sarco as a medical device.",
-      "REALITY: Swissmedic concluded that Sarco does not qualify as a therapeutic product under therapeutic-products legislation.",
-      "MYTH: The Sarco debate is only about technology.",
-      "REALITY: It touches law, medicine, autonomy, disability rights, mental health, palliative care and the state's responsibility to protect vulnerable people.",
-      "## The Question Sarco Did Not Answer",
-      "Technology can change the mechanics surrounding assisted death. It can change the setting, the image, the language and the public reaction.",
-      "But technology cannot answer the moral question.",
-      "When does protecting life become restricting autonomy?",
-      "And when does respecting autonomy risk abandoning someone who could have been helped?",
-      "There is no simple technical solution to that conflict.",
-      "## The Debate Remains Unresolved",
-      "Sarco became famous because it looked like something from the future. But the argument it exposed is ancient: who owns the final decision over a human life?",
-      "Switzerland's experience shows why the answer cannot be reduced to a machine, a law or a slogan.",
-      "For supporters, assisted dying can represent autonomy and relief from unbearable suffering. For critics, expanding access risks placing vulnerable people in danger at precisely the moment they most need protection.",
-      "Sarco may be a new machine.",
-      "The question behind it is much older, and remains unresolved."
+    "excerpt": "The Swiss regulator classified the device in August. In December, Schaffhausen prosecutors explained why they had released the last person in custody.",
+    "category": "World",
+    "date": "2026-09-14",
+    "lastUpdated": "2026-12-16",
+    "author": "PRESDA Editorial",
+    "coverImage": "/articles/sarco-capsule-assisted-dying-switzerland.png",
+    "coverAlt": "Original PRESDA illustration of balanced scales and a document for legal and ethical reporting; no person, capsule or operating procedure is depicted",
+    "homepageImagePosition": "50% 50%",
+    "content": [
+      "If you are thinking about suicide, talk to someone you trust or [find support in your country](https://findahelpline.com/). In immediate danger, contact local emergency services.",
+      "The death involving Sarco in Switzerland in September 2024 raised two separate questions. Which agency could regulate the device? And was there evidence to bring a criminal case against anyone involved? The agencies addressed different parts of the story.",
+      "## What the regulator decided",
+      "On August 5, before the death, Swissmedic concluded that Sarco fell outside the definition of a therapeutic product. That decision defined the limits of the agency’s authority. It gave no assurance of safety or permission to use the device. [Geneva government summary of the Swissmedic decision](https://ge.ch/grandconseil/data/texte/Q04015A.pdf#page=2)",
+      "## Why release from custody matters",
+      "On September 23, Schaffhausen prosecutors opened a case under Article 115 of the Swiss Criminal Code. On December 2, they announced the release of the last person in custody. The evidence no longer supported a strong suspicion of intentional homicide. Suspicion under Article 115 remained at that point. Prosecutors stressed the presumption of innocence. [Schaffhausen police statement](https://www.shpol.ch/CMS/Webseite/Schaffhauser-Polizei-15817912-DE.html)",
+      "The Swiss Federal Office of Justice explains that a self-serving motive is a key element of the offence of assisting suicide under Article 115. A decision on detention leaves the question of guilt open. This account covers the public record through December 2, 2024. [Federal Office of Justice on Swiss law](https://www.bj.admin.ch/en/the-various-forms-of-euthanasia)"
     ],
-    source: {
-      name: "Reuters - First known Sarco capsule use in Switzerland",
-      url: "https://www.reuters.com/world/europe/several-detained-switzerland-over-death-us-woman-suicide-capsule-2024-09-24/"
+    "source": {
+      "name": "Schaffhausen police statement",
+      "url": "https://www.shpol.ch/CMS/Webseite/Schaffhauser-Polizei-15817912-DE.html"
     },
-    references: [
+    "references": [
       {
-        name: "Swiss Federal Office of Justice - Assisted suicide and euthanasia",
-        url: "https://www.bj.admin.ch/bj/en/home/gesellschaft/gesetzgebung/archiv/sterbehilfe.html"
+        "name": "find support in your country",
+        "url": "https://findahelpline.com/"
       },
       {
-        name: "Swissmedic - Sarco suicide capsule classification assessment",
-        url: "https://www.swissmedic.ch/swissmedic/en/home.html"
+        "name": "Geneva government summary of the Swissmedic decision",
+        "url": "https://ge.ch/grandconseil/data/texte/Q04015A.pdf#page=2"
       },
       {
-        name: "Associated Press - Sarco capsule case update and suspended applications",
-        url: "https://apnews.com/article/switzerland-suicide-capsule-sarco-5e244c0fe0c1adfe6580f2f260f1357b"
+        "name": "Schaffhausen police statement",
+        "url": "https://www.shpol.ch/CMS/Webseite/Schaffhauser-Polizei-15817912-DE.html"
       },
       {
-        name: "BBC - Sarco capsule first use in Switzerland",
-        url: "https://www.bbc.com/news/articles/cly3j0j1j2do"
-      },
-      {
-        name: "Government of Canada - Medical assistance in dying",
-        url: "https://www.canada.ca/en/health-canada/services/health-services-benefits/medical-assistance-dying.html"
-      },
-      {
-        name: "Oregon Health Authority - Death with Dignity Act",
-        url: "https://www.oregon.gov/oha/ph/providerpartnerresources/evaluationresearch/deathwithdignityact/pages/index.aspx"
-      },
-      {
-        name: "Government of the Netherlands - Euthanasia, assisted suicide and non-resuscitation",
-        url: "https://www.government.nl/topics/euthanasia"
-      },
-      {
-        name: "Belgium Federal Public Service Health - Euthanasia",
-        url: "https://www.health.belgium.be/en/health/taking-care-yourself/end-life/euthanasia"
-      },
-      {
-        name: "World Health Organization - Palliative care",
-        url: "https://www.who.int/news-room/fact-sheets/detail/palliative-care"
+        "name": "Federal Office of Justice on Swiss law",
+        "url": "https://www.bj.admin.ch/en/the-various-forms-of-euthanasia"
       }
     ],
-    tags: [
-      "Sarco capsule",
+    "tags": [
       "Sarco",
-      "Sarco Switzerland",
-      "assisted dying Switzerland",
-      "assisted suicide Switzerland",
-      "Swiss suicide capsule",
-      "right to die",
-      "euthanasia Switzerland",
-      "assisted suicide law Switzerland",
-      "end of life Switzerland",
-      "right to die debate",
-      "World"
+      "Switzerland",
+      "Article 115",
+      "Schaffhausen"
     ],
-    readingTime: "16 min read",
-    faq: [
-      {
-        question: "What is the Sarco capsule?",
-        answer:
-          "Sarco is a self-operated assisted-death capsule concept associated with Philip Nitschke and Exit International. It became internationally controversial after its first known use in Switzerland in 2024."
-      },
-      {
-        question: "Was Sarco approved by Switzerland?",
-        answer:
-          "No simple approval statement is accurate. Swissmedic said Sarco did not qualify as a therapeutic product under therapeutic-products legislation, while separate legal questions remained around its use."
-      },
-      {
-        question: "Is assisted suicide legal in Switzerland?",
-        answer:
-          "Swiss law treats assisted suicide differently from direct active euthanasia. Article 115 focuses particularly on assistance motivated by selfish interests, but specific cases can still trigger criminal investigation."
-      },
-      {
-        question: "Is euthanasia the same as assisted suicide in Switzerland?",
-        answer:
-          "No. Direct active euthanasia involves another person performing the act that directly causes death and remains punishable. Assisted suicide involves the individual performing the final act themselves."
-      },
-      {
-        question: "Is Sarco routinely used in Switzerland?",
-        answer:
-          "No. The public record does not support describing Sarco as routinely used. The first publicly known use in 2024 triggered arrests, legal scrutiny and a criminal investigation."
-      }
-    ]
+    "readingTime": "2 min read",
+    "faq": []
   },
   {
     id: "063",
@@ -20880,7 +20674,7 @@ export const articles: Article[] = [
       },
       {
         name: "FDA: Casgevy approval information",
-        url: "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/casgevy"
+        url: "https://www.fda.gov/vaccines-blood-biologics/casgevy"
       },
       {
         name: "NHGRI: Human Genome Project completion and history",
@@ -21464,7 +21258,7 @@ export const articles: Article[] = [
     references: [
       {
         name: "NobelPrize.org: Alfred Nobel biography",
-        url: "https://www.nobelprize.org/alfred-nobel/alfred-nobel-biographical/"
+        url: "https://www.nobelprize.org/alfred-nobel/"
       },
       {
         name: "NobelPrize.org: Alfred Nobel's will",
@@ -21480,7 +21274,7 @@ export const articles: Article[] = [
       },
       {
         name: "NobelPrize.org: Marie Curie facts",
-        url: "https://www.nobelprize.org/prizes/facts/marie-curie-facts/"
+        url: "https://www.nobelprize.org/prizes/physics/1903/marie-curie/facts/"
       },
       {
         name: "NobelPrize.org: The Nobel Prize in Physics 1921",
@@ -21512,7 +21306,7 @@ export const articles: Article[] = [
       },
       {
         name: "Nobel Foundation: Annual Review 2025",
-        url: "https://www.nobelprize.org/uploads/2026/05/annual-review-2025.pdf"
+        url: "https://www.nobelprize.org/uploads/2026/04/annual-review-2025.pdf"
       },
       {
         name: "NobelPrize.org: Nobel Prize announcements 2026",
@@ -21791,7 +21585,7 @@ export const articles: Article[] = [
       },
       {
         name: "Guinness World Records: Records you think will never be broken",
-        url: "https://dev-micro.guinnessworldrecords.com/news/2025/2/records-you-think-will-never-be-broken-from-fastest-speed-in-a-car-to-most-lightning-strikes-survived"
+        url: "https://www.guinnessworldrecords.com/news/2025/2/records-you-think-will-never-be-broken-from-fastest-speed-on-water-to-tallest-man-ever"
       },
       {
         name: "Guinness World Records Kids: David Rush record-breaking legend",
@@ -22458,7 +22252,7 @@ export const articles: Article[] = [
       "The transformation was not instant and it was not inevitable.",
       "It took industrial policy, manufacturing ambition, family control, risk, engineering scale, export discipline and a willingness to move from one category to the next before competitors were comfortable.",
       "## A Small Trading Company In 1938",
-      "Samsung was founded by Lee Byung-chul in 1938 in Daegu, Korea. Samsung's own [company heritage materials](https://www.samsung.com/us/about-us/company-info/heritage/) describe the business as beginning with trading, food and regional commerce before expanding into broader industries.",
+      "Samsung was founded by Lee Byung-chul in 1938 in Daegu, Korea. Samsung's own [company heritage materials](https://www.samsung.com/us/about-us/leadership-and-mission/heritage/) describe the business as beginning with trading, food and regional commerce before expanding into broader industries.",
       "The famous 'selling food' hook is true only if it is kept precise.",
       "Samsung was not a restaurant and not a modern grocery chain.",
       "It was a trading company that handled goods such as dried fish, noodles, groceries and other local products, moving them through regional markets.",
@@ -22538,7 +22332,7 @@ export const articles: Article[] = [
       "When the smartphone market shifted after the iPhone, Samsung was one of the few companies able to respond with enough hardware ambition and production capacity to compete globally.",
       "## Galaxy S And The Smartphone Breakthrough",
       "The Galaxy S line became Samsung's global smartphone breakthrough.",
-      "Samsung Newsroom's [Galaxy S history](https://news.samsung.com/global/galaxy-history-the-evolution-of-galaxy-s) traces the line from the original Galaxy S in 2010 through later generations that emphasized display quality, cameras, processing power and Android integration.",
+      "Samsung Newsroom's [Galaxy S history](https://news.samsung.com/global/from-zero-to-infinity-the-five-year-journey-of-the-samsung-galaxy-s) traces the line from the original Galaxy S in 2010 through later generations that emphasized display quality, cameras, processing power and Android integration.",
       "Galaxy S gave Samsung a clear premium identity against Apple.",
       "The competition was not just technical.",
       "It was cultural.",
@@ -22565,7 +22359,7 @@ export const articles: Article[] = [
       "## The Galaxy Note 7 Setback",
       "Samsung's rise also includes serious setbacks.",
       "The Galaxy Note 7 recall in 2016 remains one of the most important safety crises in modern consumer electronics.",
-      "The U.S. Consumer Product Safety Commission announced a [formal recall of Galaxy Note7 smartphones](https://www.cpsc.gov/Recalls/2017/Samsung-Recalls-Galaxy-Note7-Smartphones) because batteries could overheat and pose fire and burn hazards. Samsung also published its own [global exchange and safety communications](https://news.samsung.com/global/statement-on-galaxy-note7).",
+      "The U.S. Consumer Product Safety Commission announced a [formal recall of Galaxy Note7 smartphones](https://www.cpsc.gov/Recalls/2016/Samsung-Recalls-Galaxy-Note7-Smartphones) because batteries could overheat and pose fire and burn hazards. Samsung also published its own [global exchange and safety communications](https://news.samsung.com/global/statement-on-galaxy-note7).",
       "The recall damaged trust and forced Samsung to overhaul parts of its battery safety and quality process.",
       "It also showed the risk of competing at high speed in complex hardware.",
       "A smartphone is not one product.",
@@ -22581,7 +22375,7 @@ export const articles: Article[] = [
       "A foldable phone is both a device and a display technology showcase.",
       "## Samsung Today",
       "Samsung today is a global technology group centered publicly around Samsung Electronics but supported by a wider Samsung ecosystem.",
-      "Samsung Electronics reports across major business areas including Device eXperience, semiconductors and display-related operations in its [investor materials and annual reports](https://www.samsung.com/global/ir/reports-disclosures/annual-reports/).",
+      "Samsung Electronics reports across major business areas including Device eXperience, semiconductors and display-related operations in its [investor materials and annual reports](https://www.samsung.com/global/ir/reports-disclosures/sustainability-reports/).",
       "Its products include Galaxy smartphones, foldables, tablets, watches, earbuds, televisions, displays, home appliances, memory chips, storage, image sensors and AI-enabled devices.",
       "Samsung also supplies components to other companies that may compete with it in finished products.",
       "That is unusual but powerful.",
@@ -22616,7 +22410,7 @@ export const articles: Article[] = [
     references: [
       {
         name: "Samsung: Company Heritage",
-        url: "https://www.samsung.com/us/about-us/company-info/heritage/"
+        url: "https://www.samsung.com/us/about-us/leadership-and-mission/heritage/"
       },
       {
         name: "Samsung Semiconductor: History",
@@ -22628,11 +22422,11 @@ export const articles: Article[] = [
       },
       {
         name: "Samsung Newsroom: Galaxy History - The Evolution of Galaxy S",
-        url: "https://news.samsung.com/global/galaxy-history-the-evolution-of-galaxy-s"
+        url: "https://news.samsung.com/global/from-zero-to-infinity-the-five-year-journey-of-the-samsung-galaxy-s"
       },
       {
         name: "U.S. Consumer Product Safety Commission: Samsung Recalls Galaxy Note7 Smartphones",
-        url: "https://www.cpsc.gov/Recalls/2017/Samsung-Recalls-Galaxy-Note7-Smartphones"
+        url: "https://www.cpsc.gov/Recalls/2016/Samsung-Recalls-Galaxy-Note7-Smartphones"
       },
       {
         name: "Samsung Newsroom: Statement on Galaxy Note7",
@@ -22640,7 +22434,7 @@ export const articles: Article[] = [
       },
       {
         name: "Samsung Investor Relations: Annual Reports",
-        url: "https://www.samsung.com/global/ir/reports-disclosures/annual-reports/"
+        url: "https://www.samsung.com/global/ir/reports-disclosures/sustainability-reports/"
       }
     ],
     tags: [
@@ -23326,7 +23120,7 @@ export const articles: Article[] = [
     content: [
       "The history of dinosaurs is not a short story about monsters that appeared, roared and vanished.",
       "It is one of the longest and most successful chapters in the history of life on land.",
-      "Dinosaurs first appeared during the Triassic Period, more than 230 million years ago. Non-avian dinosaurs disappeared at the end of the Cretaceous, about 66 million years ago, a boundary tied to the [Chicxulub impact evidence](https://www.usgs.gov/centers/geology-geophysics-and-geochemistry-science-center/science/chicxulub-impact-event). That means dinosaurs existed for more than 160 million years before the catastrophe that transformed Earth.",
+      "Dinosaurs first appeared during the Triassic Period, more than 230 million years ago. Non-avian dinosaurs disappeared at the end of the Cretaceous, about 66 million years ago, a boundary tied to the [Chicxulub impact evidence](https://www.usgs.gov/chicxulub-impact-event). That means dinosaurs existed for more than 160 million years before the catastrophe that transformed Earth.",
       "Humans have existed for only a tiny fraction of that time.",
       "We never lived with non-avian dinosaurs.",
       "Everything we know about them comes from evidence left behind: bones, teeth, eggs, nests, footprints, skin impressions, feathers, stomach contents, coprolites, microscopic bone structure, rock layers and chemical traces in the Earth itself.",
@@ -23534,11 +23328,11 @@ export const articles: Article[] = [
       },
       {
         name: "Natural History Museum London - What Is a Dinosaur?",
-        url: "https://www.nhm.ac.uk/discover/what-is-a-dinosaur.html"
+        url: "https://www.nhm.ac.uk/discover/where-did-dinosaurs-come-from.html"
       },
       {
         name: "Natural History Museum London - Why Did the Dinosaurs Die Out?",
-        url: "https://www.nhm.ac.uk/discover/why-did-the-dinosaurs-die-out.html"
+        url: "https://www.nhm.ac.uk/discover/how-an-asteroid-caused-extinction-of-dinosaurs.html"
       },
       {
         name: "University of California Museum of Paleontology - The Dinosauria",
@@ -23550,7 +23344,7 @@ export const articles: Article[] = [
       },
       {
         name: "USGS - Chicxulub Impact Event",
-        url: "https://www.usgs.gov/centers/geology-geophysics-and-geochemistry-science-center/science/chicxulub-impact-event"
+        url: "https://www.usgs.gov/chicxulub-impact-event"
       },
       {
         name: "Science - Extraterrestrial Cause for the Cretaceous-Tertiary Extinction",
@@ -23905,7 +23699,7 @@ export const articles: Article[] = [
       },
       {
         name: "UNESCO - Languages in Education and Endangered Languages",
-        url: "https://www.unesco.org/en/languages"
+        url: "https://www.unesco.org/en/languages-education"
       },
       {
         name: "Encyclopaedia Britannica - Indo-European Languages",
@@ -24221,7 +24015,7 @@ export const articles: Article[] = [
       },
       {
         name: "UK National Archives - Titanic",
-        url: "https://www.nationalarchives.gov.uk/titanic/"
+        url: "https://cdn.nationalarchives.gov.uk/documents/education/titanic.pdf"
       },
       {
         name: "NOAA - RMS Titanic Maritime Heritage",
@@ -24229,7 +24023,7 @@ export const articles: Article[] = [
       },
       {
         name: "Woods Hole Oceanographic Institution - Titanic",
-        url: "https://www.whoi.edu/know-your-ocean/ocean-topics/underwater-archaeology/titanic/"
+        url: "https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/rms-titanic/"
       },
       {
         name: "National Museums Northern Ireland - Titanic Belfast and Titanic History",
@@ -24903,7 +24697,7 @@ export const articles: Article[] = [
       "Depression is not ordinary sadness and not simply a chemical imbalance. It involves mood, reward, stress, sleep, memory, motivation and brain networks that vary from person to person.",
     category: "Science",
     date: "2026-09-08",
-    lastUpdated: "2026-09-08",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/depression-what-happens-in-the-brain.webp",
     coverAlt:
@@ -24996,7 +24790,7 @@ export const articles: Article[] = [
       "Medication decisions should be made with qualified clinicians, especially when symptoms are severe, complex or accompanied by safety concerns.",
       "## Exercise, Sleep and Social Support",
       "Supportive factors can matter.",
-      "Regular physical activity has evidence for improving depressive symptoms in many people, though it should not be framed as a cure-all.",
+      "A review of 218 randomized studies found that exercise can reduce depressive symptoms. Confidence in the estimates varied and was often low. An association with a lower risk of developing depression answers a different question. [Review of exercise trials](https://pubmed.ncbi.nlm.nih.gov/38355154/)",
       "Sleep routines can support emotional regulation. Social connection can reduce isolation and help people stay anchored during recovery. Nutrition, daylight exposure, reduced alcohol misuse and treatment of medical conditions can also matter.",
       "These factors are supportive, not moral tests.",
       "A person with depression may know that exercise or connection could help and still find them extremely difficult. That difficulty is part of the illness.",
@@ -25006,7 +24800,7 @@ export const articles: Article[] = [
       "Options can include changing medication, combining medications, adding psychotherapy, addressing sleep or medical conditions, and considering specialist treatments.",
       "Transcranial magnetic stimulation, or TMS, uses magnetic pulses to stimulate targeted brain regions and is used for some forms of depression.",
       "Electroconvulsive therapy, or ECT, is one of the most effective treatments for severe depression, especially when symptoms are life-threatening, psychotic or resistant to other treatments. Modern ECT is performed under medical supervision with anesthesia, not like the frightening images often shown in old films.",
-      "Other treatments, including ketamine or esketamine in approved clinical contexts, are also part of modern depression care for selected patients.",
+      "In the United States, the FDA has approved nasal esketamine for adults with treatment-resistant depression. Ketamine is approved for anesthesia. Its use for depression is off-label. These drugs require specialist assessment and monitoring. [FDA prescribing information](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf) [FDA on ketamine](https://www.fda.gov/drugs/news-events-human-drugs/understanding-current-use-ketamine-emerging-areas-therapeutic-interest-06272024)",
       "These treatments should be discussed with qualified professionals because benefits, risks and suitability vary.",
       "## What Science Still Does Not Understand",
       "Depression research has advanced enormously, but major questions remain.",
@@ -25039,7 +24833,7 @@ export const articles: Article[] = [
       },
       {
         name: "National Institute of Mental Health - Brain Stimulation Therapies",
-        url: "https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies"
+        url: "https://www.nimh.nih.gov/health/topics/brain-stimulation-therapies/brain-stimulation-therapies"
       },
       {
         name: "Mayo Clinic - Depression",
@@ -25534,7 +25328,7 @@ export const articles: Article[] = [
       },
       {
         name: "ESA - Planck and the Cosmic Microwave Background",
-        url: "https://www.esa.int/Science_Exploration/Space_Science/Planck"
+        url: "https://www.esa.int/media/planck-and-the-cosmic-microwave-background"
       },
       {
         name: "Event Horizon Telescope - First Sagittarius A* Results",
@@ -25739,19 +25533,19 @@ export const articles: Article[] = [
     references: [
       {
         name: "Darwin Correspondence Project - Charles Darwin: a biography",
-        url: "https://www.darwinproject.ac.uk/charles-darwin-a-biography"
+        url: "https://www.darwinproject.ac.uk/about-darwin"
       },
       {
         name: "Darwin Correspondence Project - The Beagle voyage",
-        url: "https://www.darwinproject.ac.uk/commentary/life-sciences/beagle-voyage"
+        url: "https://www.darwinproject.ac.uk/commentary/voyage-hms-beagle"
       },
       {
         name: "Natural History Museum - Charles Darwin and evolution",
-        url: "https://www.nhm.ac.uk/discover/charles-darwin-theory-evolution-natural-selection.html"
+        url: "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html"
       },
       {
         name: "The Royal Society - Darwin and Wallace",
-        url: "https://royalsociety.org/news-resources/projects/evolution/darwin-wallace/"
+        url: "https://catalogues.royalsociety.org/calmview/Record.aspx?id=MC%2F23%2F259&src=CalmView.Catalog"
       },
       {
         name: "Smithsonian National Museum of Natural History - Introduction to Human Evolution",
@@ -26127,7 +25921,7 @@ export const articles: Article[] = [
       },
       {
         name: "English Heritage - The Viking Raid on Lindisfarne",
-        url: "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history-and-stories/viking-raid/"
+        url: "https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid/?view=Standard"
       },
       {
         name: "Encyclopaedia Britannica - Viking",
@@ -30678,7 +30472,7 @@ export const articles: Article[] = [
       },
       {
         "name": "UEFA: Atalanta end Leverkusen unbeaten run in Europa League final",
-        "url": "https://www.uefa.com/uefaeuropaleague/news/028d-1afa379eb06d-5d9720169ca6-1000--atalanta-3-0-leverkusen-lookman-hat-trick-seals-europa-league/"
+        "url": "https://www.uefa.com/uefaeuropaleague/news/028d-1af3bf5e7e68-7d9202792002-1000%E2%80%93atalanta-3-0-leverkusen-lookman-treble-brings-uefa-europ/"
       },
       {
         "name": "beIN Sports/AFP: Xabi Alonso leaves Real Madrid by mutual consent",
@@ -31412,7 +31206,7 @@ export const articles: Article[] = [
       },
       {
         "name": "The Global Fund: Bill & Melinda Gates Foundation partnership",
-        "url": "https://www.theglobalfund.org/en/private-ngo-partners/resource-mobilization/bill-melinda-gates-foundation/"
+        "url": "https://www.theglobalfund.org/en/private-sector-and-philanthropy/profiles/gates-foundation/"
       },
       {
         "name": "UNICEF: Bill & Melinda Gates Foundation partnership",
@@ -32023,12 +31817,12 @@ export const articles: Article[] = [
     ],
     "source": {
       "name": "FIFA, UEFA and Ballon d'Or records",
-      "url": "https://www.uefa.com/uefachampionsleague/history/rankings/players/goals/"
+      "url": "https://www.uefa.com/uefachampionsleague/history/rankings/players/goals_scored/"
     },
     "references": [
       {
         "name": "UEFA: Champions League all-time top scorers",
-        "url": "https://www.uefa.com/uefachampionsleague/history/rankings/players/goals/"
+        "url": "https://www.uefa.com/uefachampionsleague/history/rankings/players/goals_scored/"
       },
       {
         "name": "UEFA: Cristiano Ronaldo in the Champions League, records and statistics",
@@ -32052,7 +31846,7 @@ export const articles: Article[] = [
       },
       {
         "name": "UEFA: Portugal win UEFA Nations League 2025",
-        "url": "https://www.uefa.com/uefanationsleague/news/029a-1e4f8b63d3a1-c2934d0c100c-1000--portugal-2-2-spain-aet-portugal-win-5-3-on-pens-portugal/"
+        "url": "https://www.uefa.com/uefanationsleague/news/029a-1df53929d986-6bea6cfa72a3-1000/"
       },
       {
         "name": "FIFA: Spain crowned champions at FIFA World Cup 2026",
@@ -32457,7 +32251,7 @@ export const articles: Article[] = [
       },
       {
         "name": "Royal Horticultural Society: Plants for pollinators",
-        "url": "https://www.rhs.org.uk/science/conservation-biodiversity/plants-for-pollinators"
+        "url": "https://www.rhs.org.uk/wildlife/native-and-non-native-plants-for-pollinators"
       },
       {
         "name": "The King’s Foundation (April 4, 2026): Beckham and the Curious Garden",
@@ -33372,7 +33166,7 @@ export const articles: Article[] = [
       "From the Solomonic restoration of 1270 to Adwa, Italian occupation and the fall of Haile Selassie, Ethiopia's imperial history was shaped by faith, expansion, regional rivalry and determined resistance.",
     category: "History",
     date: "2026-09-28",
-    lastUpdated: "2026-11-20",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/ethiopian-emperor-receiving-tribute.png",
     coverAlt:
@@ -33412,17 +33206,9 @@ export const articles: Article[] = [
       "## THE LEGACY OF THE ETHIOPIAN EMPIRE",
       "The Ethiopian Empire left institutions and symbols that still shape the Horn of Africa: the prestige of the imperial title, Ethiopian Orthodox art and scholarship, Addis Ababa's diplomatic role, and memories of Adwa and resistance to fascism. It also left unresolved arguments about land, language, religion, center and periphery, and the violence of nineteenth-century expansion. Oromo, Amhara, Tigrayan, Somali, Eritrean and other historical perspectives do not fit one official story.",
       "Ethiopia's imperial history is best understood as a long process of state formation rather than a single unbroken tradition. Aksum provided ancient precedents, the Solomonic dynasty built a Christian monarchy after 1270, regional powers repeatedly reshaped the state, and modern rulers expanded and centralized it under pressure from European empires. Comparing it with other African state traditions, such as the [Kingdom of Benin](/articles/kingdom-of-benin-west-african-power-history/), helps keep Ethiopia's story within the continent's wider history of institutions and power. Its legacy combines sovereignty and resistance with conquest, hierarchy and contested belonging.",
-      "## FREQUENTLY ASKED QUESTIONS",
-      "**Was Aksum the same state as the Ethiopian Empire?**",
-      "No. Aksum was an ancient kingdom centered in northern Ethiopia and Eritrea. The Ethiopian Empire emerged through later medieval and modern dynasties, while retaining important religious, cultural and political connections to Aksum.",
+      "## The Solomonic claim to royal descent",
       "**Did the Solomonic dynasty really descend from Solomon and the Queen of Sheba?**",
-      "The dynasty claimed this descent through the story of Menelik I. It was an important royal tradition and source of legitimacy, but historians do not treat the genealogy as established historical fact.",
-      "**What happened at Adwa?**",
-      "On 1 March 1896, Menelik II's Ethiopian army defeated Italy's invading force. The victory forced Italy to recognize Ethiopian independence and became a major symbol of African resistance to European colonialism.",
-      "**Was Ethiopia colonized?**",
-      "Italy occupied Ethiopia from 1936 to 1941 and used brutal counterinsurgency and chemical weapons. The occupation was relatively brief and resisted, but saying Ethiopia was never colonized erases this period.",
-      "**When did the Ethiopian Empire end?**",
-      "The Derg deposed Haile Selassie in 1974 and abolished the monarchy in 1975. Military rule continued until 1991, but the imperial political system ended with the revolution."
+      "The dynasty claimed this descent through the story of Menelik I. It was an important royal tradition and source of legitimacy, but historians do not treat the genealogy as established historical fact."
     ],
     quote:
       "> Ethiopia's imperial history was built through continuity and change, sovereignty and expansion, faith and resistance.",
@@ -33460,7 +33246,7 @@ export const articles: Article[] = [
         url: "https://history.state.gov/historicaldocuments/frus1936v03/d85"
       },
       {
-        name: "Library of Congress: Ethiopia country study",
+        name: "Library of Congress, Federal Research Division, Ethiopia country profile, April 2005",
         url: "https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf"
       }
     ],
@@ -33523,7 +33309,7 @@ export const articles: Article[] = [
       "Known to its Soninke heirs as Wagadu and to Arabic writers as Ghana, this western Sahelian state grew powerful by taxing trade, protecting routes and negotiating between gold producers and Saharan merchants.",
     category: "History",
     date: "2026-09-28",
-    lastUpdated: "2026-09-28",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/ghana-empire-wagadu-gold.png",
     coverAlt:
@@ -33565,18 +33351,7 @@ export const articles: Article[] = [
       "## WAGADU'S LEGACY",
       "Wagadu remains alive in Soninke oral tradition, family histories, songs and narratives of migration. These traditions connect present communities to an ancestral homeland and explain political change through drought, conflict, sacred obligations and the movement of peoples. They are not merely folklore added to an archaeological story. They are historical sources that preserve perspectives absent from medieval Arabic texts, even though they must be interpreted alongside archaeology and written evidence.",
       "The name Ghana later acquired a new life. When the modern Republic of Ghana became independent in 1957, its leaders chose the name as a reference to African political achievement and anti-colonial dignity. The modern state is not the geographic continuation of the medieval empire, but the choice reflects how Wagadu became a symbol of African history around the world. PRESDA's [history of the Ethiopian Empire](/articles/ethiopian-empire-700-years-kings-faith-resistance/) follows another African imperial tradition whose modern legacy also exceeds a single national story.",
-      "The Ghana Empire was a real but partly unknowable Sahelian state. Its Soninke rulers made power from trade, taxation, military protection and religious negotiation. Gold mattered, but so did salt, water, labor, diplomacy and institutions. Kumbi Saleh is an archaeological window, not a complete answer. Its legacy belongs to written West African history and living Soninke memory.",
-      "## FREQUENTLY ASKED QUESTIONS",
-      "**Was the Ghana Empire located in modern Ghana?**",
-      "No. The medieval Ghana Empire was centered mainly in parts of present-day southeastern Mauritania and western Mali. The modern Republic of Ghana adopted the name after independence in 1957 to honor the older empire.",
-      "**What were Wagadu and Ghana?**",
-      "Wagadu is the Soninke name for an ancestral kingdom remembered in oral traditions. Ghana is the name used by medieval Arabic writers for the ruler, state or region they encountered through trans-Saharan trade. Scholars debate the exact relationship between the terms.",
-      "**Did Ghana control all West African gold mines?**",
-      "No. Gold came from producing regions farther south, including areas associated with Bambuk and the Senegal River valley. Ghana became wealthy by protecting trade and taxing movement between gold producers and Saharan markets.",
-      "**Was Kumbi Saleh definitely the capital?**",
-      "Kumbi Saleh is a leading archaeological candidate for a major Ghanaian city, but its exact relationship to the royal capital described by medieval writers remains uncertain. The royal court may have moved between centers.",
-      "**Did the Almoravids conquer Ghana in 1076?**",
-      "That claim is disputed. The evidence does not clearly document a single Almoravid conquest of Ghana in 1076. Almoravid expansion and changing trade routes may have contributed to regional instability, but the empire's decline was probably more complex."
+      "The Ghana Empire was a real but partly unknowable Sahelian state. Its Soninke rulers made power from trade, taxation, military protection and religious negotiation. Gold mattered, but so did salt, water, labor, diplomacy and institutions. Kumbi Saleh is an archaeological window, not a complete answer. Its legacy belongs to written West African history and living Soninke memory."
     ],
     quote:
       "> Wagadu's wealth came from the political power to connect gold, salt, people and markets across the Sahel.",
@@ -33673,7 +33448,7 @@ export const articles: Article[] = [
       "Between the eleventh and fifteenth centuries, Shona ancestors built Great Zimbabwe into a powerful southern African center of farming, cattle keeping, craft production and Indian Ocean trade.",
     category: "History",
     date: "2026-09-28",
-    lastUpdated: "2026-09-28",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/great-zimbabwe-africa-royal-court-stone-fortress.png",
     coverAlt:
@@ -33717,17 +33492,7 @@ export const articles: Article[] = [
       "Great Zimbabwe's legacy also belongs within the wider history of African states. Like the [Ghana Empire](/articles/ghana-empire-wagadu-kingdom-gold/) and the [Ethiopian Empire](/articles/ethiopian-empire-700-years-kings-faith-resistance/), it grew through local institutions connected to wider commerce and political networks. Its builders were not mysterious outsiders. They were African engineers, farmers, artisans, traders, rulers and ritual specialists who created a city whose stone architecture still challenges the old colonial habit of looking elsewhere for African achievement.",
       "## FREQUENTLY ASKED QUESTIONS",
       "**Where was Great Zimbabwe located?**",
-      "Great Zimbabwe was located in southeastern Africa near modern Masvingo in Zimbabwe, on a granite plateau between the highveld and the routes leading toward the Indian Ocean coast.",
-      "**Who built Great Zimbabwe?**",
-      "African communities related to the ancestors of Shona-speaking peoples built and occupied Great Zimbabwe. Archaeology identifies it as an indigenous Iron Age southern African center, not a city built by foreigners or biblical figures.",
-      "**What is the Great Enclosure?**",
-      "The Great Enclosure is the largest monumental complex at Great Zimbabwe. Its dry-stone walls, internal passages and Conical Tower created a powerful setting for elite residence, ceremony and political display, although the exact function of each feature remains uncertain.",
-      "**Did Great Zimbabwe trade with China and the Indian Ocean?**",
-      "Yes. Imported glass beads, Chinese and Persian ceramics, and coins associated with Kilwa show that Great Zimbabwe participated in long-distance trade through African routes connecting the interior to the Indian Ocean.",
-      "**Why did Great Zimbabwe decline?**",
-      "The decline during the fifteenth century probably had several causes, including environmental pressure, changing trade routes, cattle and resource demands, and political reorganization. It was not a single event with one proven explanation.",
-      "**Why is Great Zimbabwe important to modern Zimbabwe?**",
-      "The modern country took its name from the Shona term associated with stone houses or settlements at Great Zimbabwe. The ruins became a symbol of African historical achievement and national sovereignty, and the site was listed by UNESCO in 1986."
+      "Great Zimbabwe was located in southeastern Africa near modern Masvingo in Zimbabwe, on a granite plateau between the highveld and the routes leading toward the Indian Ocean coast."
     ],
     quote:
       "> Great Zimbabwe's walls are evidence of African engineering, political imagination and connections across the Indian Ocean.",
@@ -33820,7 +33585,7 @@ export const articles: Article[] = [
       "England emerged through centuries of Anglo-Saxon consolidation, Viking settlement, Norman conquest, dynastic conflict and constitutional change before joining Scotland in Great Britain in 1707.",
     category: "History",
     date: "2026-09-28",
-    lastUpdated: "2026-09-28",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/kingdom-england-king-river-fortress.png",
     coverAlt:
@@ -33870,16 +33635,8 @@ export const articles: Article[] = [
       "The Kingdom of England left a language, legal tradition, church establishment, parliamentary history and national mythology that continued after 1707. Its borders and institutions were made through conquest and negotiation with Wales, Scotland, Ireland and communities within England. The story includes constitutional change and cultural creativity alongside coercion, inequality and war.",
       "England did not emerge in one moment. Anglo-Saxon kingdoms, Viking settlement, Wessex state-building, Æthelstan, Norman conquest, Plantagenet administration, Tudor religious change and Stuart crises each reshaped it. Comparing this sequence with PRESDA's [Ghana Empire history](/articles/ghana-empire-wagadu-kingdom-gold/) and [Ethiopian Empire history](/articles/ethiopian-empire-700-years-kings-faith-resistance/) keeps the story within wider state formation and prevents the later British Empire being projected backward.",
       "## FREQUENTLY ASKED QUESTIONS",
-      "**When did the Kingdom of England begin?**",
-      "England emerged gradually from several Anglo-Saxon kingdoms. Æthelstan's victories in the 920s and 930s gave him the strongest early claim to rule all England, although the kingdom's institutions continued to develop afterward.",
       "**What was the Danelaw?**",
-      "The Danelaw was a region of northern and eastern England where Danish political influence, settlement and law were especially strong after the Viking conquests. It was a negotiated cultural and political zone rather than a perfectly fixed border.",
-      "**Did the Union of the Crowns unite England and Scotland?**",
-      "No. In 1603 James VI of Scotland became James I of England, creating one monarch for two separate kingdoms. England and Scotland remained separate states until the Acts of Union took effect in 1707.",
-      "**What happened to the Kingdom of England in 1707?**",
-      "The Acts of Union united England and Scotland into the Kingdom of Great Britain on 1 May 1707. The separate Kingdom of England ended as a legal state, although many English institutions continued within Great Britain.",
-      "**Is the Kingdom of England the same as the British Empire?**",
-      "No. England was a European kingdom that ended as a separate state in 1707. Great Britain was the state created by the 1707 union, while the British Empire was a later overseas imperial system connected to Britain."
+      "The Danelaw was a region of northern and eastern England where Danish political influence, settlement and law were especially strong after the Viking conquests. It was a negotiated cultural and political zone rather than a perfectly fixed border."
     ],
     quote:
       "> England was made through centuries of regional kingdoms, conquest, negotiation and constitutional change before it became part of Great Britain.",
@@ -33974,7 +33731,7 @@ export const articles: Article[] = [
       "From its highland capital and Red Sea port to Ezana's conversion and Kaleb's campaign in Yemen, Aksum connected Africa, Arabia and the wider ancient world.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-09-29",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/kingdom-aksum-aksumite-king-stone-city.png",
     coverAlt:
@@ -34020,18 +33777,7 @@ export const articles: Article[] = [
       "## LEGACY IN ETHIOPIA AND ERITREA",
       "Aksum's legacy is visible in Ethiopian and Eritrean landscapes, languages, religious traditions and national histories. Its stelae and ruins are evidence of a sophisticated African state, not monuments requiring a foreign builder. The city remains an Ethiopian Orthodox pilgrimage center, while Adulis anchors Eritrea's maritime history. UNESCO protects the ensemble, though conservation challenges remain.",
       "The later Ethiopian Empire drew on Aksumite memory, Christianity and northern sacred sites, but it was a distinct formation. Its Solomonic dynasty emerged in 1270 after the Zagwe period, centuries after Aksum's political order changed. PRESDA's [Ethiopian Empire history](/articles/ethiopian-empire-700-years-kings-faith-resistance/) traces that state and explains why continuity is not an unbroken government.",
-      "Aksum combined local state-building with international connection. It made the Red Sea a space of African power, used coins and inscriptions to project authority, adopted Christianity through its own institutions and negotiated with Kush, Arabia, Rome and Byzantium. It remains an ancient center of trade and faith, remembered through evidence and living traditions that must be kept distinct from established history.",
-      "## FREQUENTLY ASKED QUESTIONS",
-      "**Was Aksum a coastal city?**",
-      "No. Aksum was an inland highland capital in present-day northern Ethiopia. Adulis, on the Eritrean Red Sea coast, was its major port and maritime gateway.",
-      "**Did Aksum destroy the Kingdom of Kush?**",
-      "Aksumite kings, especially Ezana, campaigned westward as Kushite power was changing, but the claim that Aksum alone destroyed Meroë around 350 CE is debated. Kush's decline was a longer process with political and economic causes that remain under study.",
-      "**When did Aksum become Christian?**",
-      "Christianity became established at the Aksumite court in the fourth century, during the reign of Ezana. The tradition of Frumentius explains the conversion, while inscriptions and coins provide independent evidence for the king's changing religious identity.",
-      "**What was Aksum's port?**",
-      "Adulis was the principal Red Sea port. It connected the inland capital and African trade routes to Arabia, Roman and Byzantine markets and Indian Ocean shipping.",
-      "**Is Aksum the same as the later Ethiopian Empire?**",
-      "No. Aksum was an ancient kingdom of the first millennium. The later Ethiopian Empire developed through different dynasties and institutions, although its rulers preserved Aksumite memories and Christian traditions."
+      "Aksum combined local state-building with international connection. It made the Red Sea a space of African power, used coins and inscriptions to project authority, adopted Christianity through its own institutions and negotiated with Kush, Arabia, Rome and Byzantium. It remains an ancient center of trade and faith, remembered through evidence and living traditions that must be kept distinct from established history."
     ],
     quote:
       "> Aksum was an inland African kingdom whose roads, coins and port connected highland power to the Red Sea and the wider ancient world.",
@@ -34124,7 +33870,7 @@ export const articles: Article[] = [
       "From Jayavarman II and Angkor Wat to Jayavarman VII and the water system that sustained a vast urban landscape, the Khmer Empire shaped mainland Southeast Asia.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-09-29",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/khmer-empire-elephant-procession-angkor-sunset.png",
     coverAlt:
@@ -34168,18 +33914,7 @@ export const articles: Article[] = [
       "## SURVIVAL AND LEGACY",
       "Khmer civilization survived the movement of the royal court. Khmer language, Theravada Buddhist practice, court ritual, sculpture, dance and architectural forms continued through later Cambodian kingdoms. Angkor Wat remained a place of pilgrimage and became a national symbol during the formation of modern Cambodia. Its central towers appear on the Cambodian flag, linking present identity to a complex past rather than to a single imperial triumph. The continuity and transformation described in PRESDA's [Ethiopian Empire history](/articles/ethiopian-empire-700-years-kings-faith-resistance/) offers another comparison between ancient centers and later states.",
       "UNESCO inscribed Angkor as a World Heritage Site in 1992. The protected area includes capitals and monuments from the ninth to the fifteenth centuries, as well as villages and living traditions. APSARA National Authority works with Cambodian communities and international partners to conserve temples, water systems and forests. Preservation must balance archaeology, religious use, tourism and the rights of people who live in the region. [UNESCO: Angkor World Heritage](https://whc.unesco.org/en/list/668)",
-      "The Khmer Empire's legacy is not a story of mysterious builders or a civilization that disappeared without trace. It is the history of Cambodian and regional communities who built an urban world through labor, belief, engineering, trade and political negotiation. Angkor's monuments are extraordinary, but the civilization also lives in the people, language and traditions that endured after the imperial center changed.",
-      "## FREQUENTLY ASKED QUESTIONS",
-      "**Who founded the Khmer Empire?**",
-      "Jayavarman II is conventionally credited with establishing the foundations of the Angkorian Khmer Empire in the early ninth century. The exact 802 consecration date comes from later inscriptions, and unification was a process rather than one single event.",
-      "**Was Angkor Wat originally Buddhist?**",
-      "No. Suryavarman II built Angkor Wat as a Hindu state temple dedicated to Vishnu. It later became an important Buddhist sanctuary, and both histories remain visible in the monument.",
-      "**What was Angkor Thom?**",
-      "Angkor Thom was a walled capital founded by Jayavarman VII in the late twelfth century. The Bayon, with its famous face towers and bas-reliefs, stood at its center.",
-      "**Why did Angkor decline?**",
-      "Political change, warfare, shifting trade networks, religious transformation, maintenance pressures and severe drought and flood episodes all contributed. No single cause explains the long transition.",
-      "**Was Angkor abandoned after 1431?**",
-      "No. Royal power moved toward other centers, but people continued to live, worship and work around Angkor. Many monuments remained active Buddhist sites, and Khmer civilization continued beyond the imperial capital."
+      "The Khmer Empire's legacy is not a story of mysterious builders or a civilization that disappeared without trace. It is the history of Cambodian and regional communities who built an urban world through labor, belief, engineering, trade and political negotiation. Angkor's monuments are extraordinary, but the civilization also lives in the people, language and traditions that endured after the imperial center changed."
     ],
     quote:
       "> Angkor was a living urban world where Khmer rulers joined temples, rice fields, reservoirs and regional trade into a changing civilization.",
@@ -34272,7 +34007,7 @@ export const articles: Article[] = [
       "Hungary's history runs from Magyar state formation and Saint Stephen to the Ottoman frontier, Habsburg rule, Austria-Hungary and the kingless kingdom of 1920–1946.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-11-20",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/kingdom-hungary-regal-king-danube.png",
     coverAlt:
@@ -34315,18 +34050,7 @@ export const articles: Article[] = [
       "On 1 February 1946, Hungary became a republic and the Kingdom of Hungary ended. The abolition closed a constitutional era that had included the medieval crown, Habsburg rule, Austria-Hungary and the interwar regency, but it did not erase the cultural memory attached to Saint Stephen, the Holy Crown, Mohács, 1848 and Budapest.",
       "## LEGACY",
       "The Kingdom of Hungary's legacy is a layered history rather than a single national storyline. Medieval counties, the crown and Christian institutions shaped later constitutional language. Ottoman and Habsburg centuries left architecture, religious communities and mixed regional identities. The 1848 revolution remains a symbol of constitutional aspiration, while the Compromise of 1867 represents both modernization and the limits of imperial compromise.",
-      "Hungarian history also belongs to the wider history of European state formation. Like the [Kingdom of England](/articles/kingdom-england-anglo-saxons-united-crown/), Hungary changed through conquest, dynastic succession, negotiated privileges and constitutional crises. Its borders and political names changed repeatedly, while language, institutions and cultural memory connected different eras. The most accurate account therefore distinguishes the medieval kingdom, Habsburg Hungary, Austria-Hungary and the kingless kingdom of 1920–1946 rather than treating them as one unchanged state.",
-      "## FREQUENTLY ASKED QUESTIONS",
-      "**When was the Christian Kingdom of Hungary formed?**",
-      "Stephen I was crowned around Christmas 1000 or on 1 January 1001. His government organized counties, dioceses and royal institutions that established a Christian kingdom in the Carpathian Basin.",
-      "**What was the Golden Bull of 1222?**",
-      "The Golden Bull was a charter issued under Andrew II that confirmed noble privileges and placed limits on some royal actions. It was an important medieval constitutional text, not a modern democratic constitution.",
-      "**What happened at Mohács in 1526?**",
-      "The Ottoman army defeated Hungary on 29 August 1526. King Louis II died while fleeing, and rival claimants then drew the Habsburgs and Ottomans deeper into Hungarian succession politics.",
-      "**What were the three parts of Hungary after Mohács?**",
-      "Royal Hungary was ruled by the Habsburgs, central Hungary including Buda was governed by the Ottoman Empire, and the Eastern Hungarian Kingdom developed into the Ottoman-aligned Principality of Transylvania.",
-      "**Was Hungary still a kingdom between 1920 and 1946?**",
-      "Yes. Parliament restored the kingdom's legal form in 1920, but no king was enthroned. Regent Miklós Horthy governed until 1944, and the monarchy was abolished when Hungary became a republic on 1 February 1946."
+      "Hungarian history also belongs to the wider history of European state formation. Like the [Kingdom of England](/articles/kingdom-england-anglo-saxons-united-crown/), Hungary changed through conquest, dynastic succession, negotiated privileges and constitutional crises. Its borders and political names changed repeatedly, while language, institutions and cultural memory connected different eras. The most accurate account therefore distinguishes the medieval kingdom, Habsburg Hungary, Austria-Hungary and the kingless kingdom of 1920–1946 rather than treating them as one unchanged state."
     ],
     quote:
       "> Hungary's thousand-year history is a succession of different kingdoms and constitutional orders shaped by the Danube, the steppe and the Ottoman frontier.",
@@ -34423,7 +34147,7 @@ export const articles: Article[] = [
       "Ranjit Singh united Sikh misls into a diverse Punjabi kingdom whose Lahore court, Khalsa Army and frontier campaigns shaped the nineteenth-century Punjab.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-09-29",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/sikh-empire-golden-temple-maharaja-sunset.png",
     coverAlt:
@@ -34466,18 +34190,7 @@ export const articles: Article[] = [
       "## LEGACY IN PUNJAB AND SIKH HISTORY",
       "The Sikh Empire's legacy is shared across a Punjab divided by the 1947 partition between India and Pakistan. Lahore, Amritsar, Multan, Kashmir and Peshawar now belong to different political jurisdictions, and modern Punjab regions do not reproduce the empire's borders. Sikh communities worldwide remember Ranjit Singh as a ruler who protected Sikh institutions and built a powerful Punjabi state, while historians also examine taxation, conquest, social hierarchy and the experiences of Muslims, Hindus and other subjects.",
       "The empire's military traditions influenced colonial recruitment and later Sikh political memory. Its architecture, paintings, arms and manuscripts survive in museums, gurdwaras and historic cities. Ranjit Singh's gilding of the Golden Temple remains an important chapter in the shrine's long history, not a claim that the empire and Sikhism were the same institution.",
-      "Like the [Kingdom of Hungary](/articles/kingdom-hungary-thousand-years-heart-europe/), the Sikh Empire shows how a state can be remembered across later borders and constitutional changes. Its history is best understood as a short-lived but consequential kingdom created by political consolidation in a diverse region. Sikhism is a living faith with a much longer history, and the modern Punjab is a different political geography.",
-      "## FREQUENTLY ASKED QUESTIONS",
-      "**When was the Sikh Empire founded?**",
-      "Ranjit Singh captured Lahore in 1799 and was proclaimed Maharaja in 1801. These events mark the formation of the centralized Sikh kingdom, although its territories and institutions developed over time.",
-      "**Was the Sikh Empire religiously homogeneous?**",
-      "No. Sikhs formed the ruling core, but Muslims, Hindus and other communities lived throughout the kingdom and served in its administration, army, economy and court culture.",
-      "**What did the Treaty of Amritsar of 1809 do?**",
-      "It fixed the Sutlej as a boundary between the Company's protected sphere and Ranjit Singh's kingdom, limiting his expansion among cis-Sutlej chiefs while preserving his authority west of the river.",
-      "**How did the Sikh Empire end?**",
-      "After Ranjit Singh's death in 1839, succession struggles weakened the Lahore state. The First Anglo-Sikh War ended in 1846, the Second Anglo-Sikh War ended in 1849, and the East India Company annexed Punjab.",
-      "**What happened to Duleep Singh and the Koh-i-Noor?**",
-      "The child Maharaja Duleep Singh was deposed after annexation and placed under British supervision. The Koh-i-Noor was surrendered under the 1849 Treaty of Lahore and transferred to Queen Victoria."
+      "Like the [Kingdom of Hungary](/articles/kingdom-hungary-thousand-years-heart-europe/), the Sikh Empire shows how a state can be remembered across later borders and constitutional changes. Its history is best understood as a short-lived but consequential kingdom created by political consolidation in a diverse region. Sikhism is a living faith with a much longer history, and the modern Punjab is a different political geography."
     ],
     quote:
       "> Ranjit Singh's Punjab was a diverse kingdom built through alliances, military reform, revenue and religious patronage in a contested frontier region.",
@@ -34570,7 +34283,7 @@ export const articles: Article[] = [
       "From Raden Wijaya’s 1293 foundation to Hayam Wuruk and Trowulan, Majapahit connected Java to Southeast Asian trade through a web of varied political relationships.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-09-29",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/majapahit-king-sunrise-harbor.png",
     coverAlt:
@@ -34620,16 +34333,8 @@ export const articles: Article[] = [
       "Majapahit remained influential through language, court ritual, temple traditions, literature and ideas of Nusantara. Modern Indonesia adopted Majapahit imagery in national symbolism, and the oath of Gajah Mada is often presented as a historical precursor to the country’s territorial unity. That modern use is meaningful, but it should not project a twentieth-century nation-state backward onto a fourteenth-century mandala polity.",
       "Archaeology at Trowulan, surviving manuscripts and regional memories continue to expand knowledge of Majapahit. The kingdom’s legacy lies in Java’s literary and artistic traditions, in the history of Southeast Asian seaways and in the evidence that political power in the archipelago was negotiated through farming, ports, ritual, war and diplomacy. Its maritime reach was substantial precisely because it connected different communities without making them all identical.",
       "## FREQUENTLY ASKED QUESTIONS",
-      "**When was Majapahit founded?**",
-      "Majapahit was founded in eastern Java in 1293 by Raden Wijaya, who became Kertarajasa Jayawardhana after using and then expelling a Yuan expedition that had intervened in Java.",
-      "**Was Majapahit the same as modern Indonesia?**",
-      "No. Majapahit was a Javanese kingdom whose strongest authority was in eastern Java. Court texts list many islands and ports, but relationships ranged from direct rule to tribute, alliance and claimed influence.",
-      "**What is the Nagarakretagama?**",
-      "It is an Old Javanese court poem composed by Mpu Prapanca in 1365. It is a major source for Hayam Wuruk’s reign, ceremonies and political geography, but its panegyric purpose means it must be compared with archaeology and other records.",
       "**What was Gajah Mada’s Palapa oath?**",
       "The Pararaton records an oath in which Gajah Mada says he will not enjoy rest until places in the Nusantara are brought into the king’s orbit. The later text documents political ambition, not proof that every named place was a centrally governed province.",
-      "**When did Majapahit end?**",
-      "There is no universally accepted single date. Javanese tradition often gives 1478, while many historians place the final loss of the court’s political power around 1527 amid the rise of Demak and other Muslim coastal states.",
       "**What can visitors see at Trowulan?**",
       "Trowulan preserves archaeological remains including red-brick structures, gates, bathing places, reservoirs, canals, terracotta objects and imported ceramics. The landscape represents a former capital zone, though not every feature can be matched directly to the Nagarakretagama’s descriptions."
     ],
@@ -34721,7 +34426,7 @@ export const articles: Article[] = [
       "From Massinissa’s cavalry alliance at Zama to Jugurtha’s war against Rome, Numidia was a changing North African kingdom shaped by diplomacy, agriculture and war.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-09-29",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/numidia-berber-kingdom-algeria.png",
     coverAlt:
@@ -34764,18 +34469,10 @@ export const articles: Article[] = [
       "Numidia’s long-term legacy is larger than the image of a cavalry force hired by Rome. Massinissa’s kingdom demonstrates that Indigenous North African rulers could use Mediterranean diplomacy while building their own institutions. Jugurtha’s war reveals how a local succession crisis could become a test of Roman republican politics. Cirta, royal tombs, inscriptions, coins and rural settlements provide material evidence for a society whose history was not preserved only in Roman literary memory.",
       "The connection between Numidians and later Amazigh or Berber populations is historically important, but it should be described with care. Ancient communities changed languages, alliances and identities, and modern Amazigh identity includes many regions and historical experiences. Numidia was one chapter in North Africa’s history, not a fixed blueprint for a modern state. Its story remains compelling because it shows an African kingdom negotiating power among Carthage, Rome, Mauretania and its own neighboring communities.",
       "## FREQUENTLY ASKED QUESTIONS",
-      "**Where was Numidia?**",
-      "Numidia was centered mainly in present-day northern and eastern Algeria, with territory that extended into parts of modern Tunisia and neighboring regions at different periods. Its historical borders changed and do not match modern Algeria.",
       "**Were the Numidians Berbers?**",
       "Numidians were Indigenous peoples of ancient North Africa and are often connected to the wider Amazigh or Berber population. The ancient labels and modern identity are related, but they are not exact equivalents.",
       "**Why was Numidian cavalry famous?**",
-      "Numidian light cavalry used speed, scouting, harassment and feigned retreats. Their small horses and mobility were effective in North African terrain and made them valuable allies in Mediterranean wars.",
-      "**Who was Massinissa?**",
-      "Massinissa was a Massylii king who allied with Scipio Africanus, helped defeat Syphax and Hannibal, and unified much of Numidia after the Battle of Zama in 202 BCE.",
-      "**What was the Jugurthine War?**",
-      "It was Rome’s war against the Numidian king Jugurtha, conventionally dated 112–105 BCE. Jugurtha’s resistance and Roman bribery became the subject of Sallust’s influential but strongly moralized history.",
-      "**When did Numidia become Roman?**",
-      "Roman control developed in stages. Juba I’s defeat in 46 BCE ended his independent kingdom, but later rulers, client arrangements and provincial reorganizations mean that incorporation was a process rather than one simple event."
+      "Numidian light cavalry used speed, scouting, harassment and feigned retreats. Their small horses and mobility were effective in North African terrain and made them valuable allies in Mediterranean wars."
     ],
     quote:
       "> Numidia was a North African kingdom whose rulers turned cavalry, agriculture and Mediterranean diplomacy into tools of political survival between Carthage and Rome.",
@@ -34862,7 +34559,7 @@ export const articles: Article[] = [
       "Near present-day St. Louis, Cahokia became the largest known pre-Columbian urban center north of Mexico, organized around mounds, plazas, farming and river trade.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-09-29",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/cahokia-native-americans-mississippian.png",
     coverAlt:
@@ -34909,18 +34606,10 @@ export const articles: Article[] = [
       "Cahokia Mounds State Historic Site preserves Monks Mound, the Grand Plaza, Woodhenge reconstructions, palisade areas and other archaeological features. UNESCO inscribed the site as a World Heritage Site in 1982. Preservation remains urgent because roads, farming, construction and earlier collecting destroyed many mounds and buried contexts. The surviving landscape represents only part of the former city and its surrounding settlements.",
       "Cahokia matters because it changes the scale of North American history. It demonstrates that Indigenous societies built a major urban center through agriculture, river transport, trade, ritual and coordinated labor long before Columbus. Its history also rewards caution. Cahokia was neither an isolated mystery nor an empire with a known royal dynasty. It was a changing city in a sophisticated Mississippian world, and its legacy belongs to the continuing history of Indigenous North America.",
       "## FREQUENTLY ASKED QUESTIONS",
-      "**Where was Cahokia located?**",
-      "Cahokia stood in the American Bottom near present-day St. Louis, primarily in modern Illinois at the Cahokia Mounds State Historic Site.",
       "**Was Cahokia an empire?**",
       "Cahokia was a large urban and ceremonial center with regional influence. Scholars debate whether it is best described as a city-state, complex chiefdom or another kind of polity. There is no evidence for a named empire or dynasty in the modern sense.",
-      "**How many people lived at Cahokia?**",
-      "UNESCO summarizes estimates of about 10,000 to 20,000 people at the city’s peak, while wider Greater Cahokia estimates can be higher. These are scholarly models, not census figures.",
       "**What was Monks Mound used for?**",
-      "Monks Mound was a massive, multi-stage platform that supported important structures and public authority. It was not primarily a burial mound, although other Cahokia mounds served funerary purposes.",
-      "**Did Cahokians practice human sacrifice?**",
-      "Mound 72 contains burials that many researchers interpret as evidence of human sacrifice or lethal ritual violence. The chronology, identities and meanings remain subjects of ongoing archaeological debate.",
-      "**Why did Cahokia decline?**",
-      "Cahokia’s decline after roughly 1200 likely involved interacting environmental, political, social and economic factors. No single proven cause explains the city’s depopulation."
+      "Monks Mound was a massive, multi-stage platform that supported important structures and public authority. It was not primarily a burial mound, although other Cahokia mounds served funerary purposes."
     ],
     quote:
       "> Cahokia was a sophisticated Indigenous city whose mounds, farms, river networks and ceremonies connected the Mississippi Valley long before European colonization.",
@@ -35011,7 +34700,7 @@ export const articles: Article[] = [
       "From the Norman conquest and Roger II’s Palermo to Frederick II, the Sicilian Vespers and the Kingdom of the Two Sicilies, Sicily was a Mediterranean crossroads shaped by cooperation and conflict.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-09-29",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/kingdom-of-sicily-crowned-king-palermo.png",
     coverAlt:
@@ -35059,18 +34748,8 @@ export const articles: Article[] = [
       "The Kingdom of Sicily’s legacy is not a simple tale of harmonious multiculturalism or inevitable Italian unity. Its rulers used Arabic, Greek and Latin knowledge, employed people from different communities and sponsored extraordinary art. They also seized land, imposed unequal status, persecuted rebels and displaced Muslims. The same court that produced the Palatine Chapel could order military campaigns and deportations.",
       "Sicily’s medieval history matters because it shows how political power worked across the Mediterranean. The island was a strategic center, but the kingdom also depended on southern mainland cities, ports, rural estates and maritime routes. Its story links Byzantine and Muslim Sicily to Norman state building, Hohenstaufen law, Angevin and Aragonese rivalry, and the Bourbon state that preceded modern Italy.",
       "## FREQUENTLY ASKED QUESTIONS",
-      "**When was the Kingdom of Sicily created?**",
-      "Roger II was crowned king in Palermo in 1130 after the Hauteville dynasty consolidated Sicily and much of southern mainland Italy. The conquest and state formation had developed gradually over earlier decades.",
-      "**Did the Kingdom of Sicily include mainland Italy?**",
-      "Yes. The medieval kingdom originally included Sicily, Calabria, Apulia and other southern mainland territories. After 1282, the island and mainland were ruled by rival dynasties and are often called Sicily and Naples for clarity.",
-      "**Was Norman Sicily religiously tolerant?**",
-      "Norman rulers allowed Latin Christian, Greek Christian, Muslim and Jewish communities to exist and used Arabic, Greek and Latin administration. This cooperation coexisted with discrimination, rebellion, religious pressure and later forced displacement of Muslims.",
-      "**What was the Sicilian Vespers?**",
-      "It was a revolt that began in Palermo in 1282 against Charles I of Anjou. Peter III of Aragon’s intervention turned it into a wider war. Later legendary details should not replace the documented political and social causes.",
       "**What happened to Sicilian Muslims under Frederick II?**",
-      "After revolts, Frederick II deported many Sicilian Muslims to Lucera in Apulia, where they lived under controlled but protected status and served the crown. The settlement was destroyed by Charles II in 1300.",
-      "**When was the Kingdom of the Two Sicilies formed?**",
-      "Ferdinand of Bourbon created the Kingdom of the Two Sicilies in 1815, with Naples as its political center. It ended during Italian unification in 1860–1861."
+      "After revolts, Frederick II deported many Sicilian Muslims to Lucera in Apulia, where they lived under controlled but protected status and served the crown. The settlement was destroyed by Charles II in 1300."
     ],
     quote:
       "> Medieval Sicily was a kingdom of cultural exchange and hard political power, where Arabic, Greek and Latin traditions met under rulers who could cooperate with communities and coerce them in the same reign.",
@@ -35166,7 +34845,7 @@ export const articles: Article[] = [
       "Jerusalem’s history is a layered record of settlements, kingdoms, empires and living religious traditions. Archaeology, sacred texts and political claims illuminate different parts of the city’s past and must be kept distinct.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-09-29",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/jerusalem-quds-night-dome-rock.png",
     coverAlt:
@@ -35219,16 +34898,10 @@ export const articles: Article[] = [
       "The Old City and its Walls were placed on UNESCO’s World Heritage List in 1981 at Jordan’s request and remain on the List of World Heritage in Danger. UNESCO’s listing recognizes the city’s outstanding religious and historic significance without deciding modern sovereignty. Worship, archaeology, conservation and security are therefore intertwined with legal and political disputes that no historical article can resolve.",
       "Jerusalem’s legacy lies in its layers rather than in a single unbroken claim. Bronze Age settlement, Judahite memory, the Second Temple, Roman and Byzantine pilgrimage, Islamic architecture, Crusader conquest, Mamluk and Ottoman urban life, and modern division all remain visible. Studying the city responsibly means identifying which evidence supports which claim, acknowledging uncertainty and treating living communities as part of its history rather than as obstacles to a preferred ancient narrative.",
       "## FREQUENTLY ASKED QUESTIONS",
-      "**How old is Jerusalem?**",
-      "Archaeological evidence shows a settled urban community in the Bronze Age, more than three thousand years ago. The exact date of the earliest settlement depends on how archaeologists define the city and interpret early layers.",
       "**Did King David capture Jerusalem?**",
       "The Hebrew Bible says David captured the city and made it his capital. Archaeology supports the existence of a Davidic dynasty but cannot independently verify every detail of the capture story or the scale of the united monarchy.",
-      "**Are the Dome of the Rock and Al-Aqsa Mosque the same building?**",
-      "No. The Dome of the Rock is a shrine built under Abd al-Malik in 688–692. Al-Aqsa Mosque is the congregational mosque on the southern side of the Haram al-Sharif. Al-Aqsa can also refer to the wider sanctuary in Islamic usage.",
       "**What happened when Saladin took Jerusalem in 1187?**",
       "After the Crusader defeat at Hattin, Jerusalem surrendered on 2 October 1187. Many Christians left after paying ransom, some remained or returned, and Islamic worship was restored at the Haram. The surrender was negotiated but still involved unequal and coercive conditions.",
-      "**Who controls Jerusalem today?**",
-      "Israel controls the city’s municipal government and security, while the final status of East Jerusalem is internationally disputed. Jordan’s Waqf administers religious affairs at the Haram under the contested status quo. Sovereignty, custodianship and access are distinct issues.",
       "**Why is Jerusalem sacred to three religions?**",
       "Judaism connects the city to the First and Second Temple traditions; Christianity centers the Passion, death and resurrection of Jesus; Islam associates Jerusalem with the Night Journey, the first qibla and the Haram al-Sharif. Each tradition has its own texts, rituals and historical development."
     ],
@@ -35358,7 +35031,7 @@ export const articles: Article[] = [
       "King Guy was captured along with many nobles, and the True Cross was taken. The defeat destroyed the principal field army that defended the Kingdom of Jerusalem. Saladin’s forces then moved rapidly against Crusader strongholds. Acre, Jaffa, Ascalon and other towns surrendered or were captured, often after local negotiations. Some garrisons resisted, but the Crusader state’s network of castles could not replace the army lost at Hattin.",
       "Raynald of Châtillon was brought before Saladin after the battle. Several contemporary Muslim and Christian accounts connect his execution to his attacks and his refusal to accept Islam. Later stories add dramatic dialogue and details that cannot all be verified. The safest conclusion is that Saladin ordered Raynald killed while sparing King Guy and many other captives, a political act that combined punishment, mercy and the management of elite prisoners.",
       "## JERUSALEM IN 1187: SURRENDER AND RESTORATION",
-      "[Jerusalem](/articles/jerusalem-3000-years-kingdoms-faith-conquest/) was still under Crusader Christian rule when Saladin’s army arrived. The city’s defenders were led by Balian of Ibelin, while many nobles and soldiers had been captured at Hattin. The siege began in September and ended with a negotiated surrender on 2 October 1187. This was a conquest of the Crusader kingdom’s capital, not a city taken from an already established Ayyubid administration.",
+      "[Jerusalem](https://presda.com/articles/jerusalem-3000-years-kingdoms-faith-conquest/) was still under Crusader Christian rule when Saladin’s army arrived. The city’s defenders were led by Balian of Ibelin, while many nobles and soldiers had been captured at Hattin. The siege began in September and ended with a negotiated surrender on 2 October 1187. This was a conquest of the Crusader kingdom’s capital, not a city taken from an already established Ayyubid administration.",
       "The Crusaders had transformed the Haram al-Sharif. The Dome of the Rock was used as the Templum Domini, and a cross was placed above its dome. The southern mosque was used by the Templars as a headquarters and palace. After the surrender, Saladin removed the cross, cleansed the shrine according to Islamic practice and restored Muslim worship in the Haram. These actions were both religious and political, declaring a new order in the city’s most contested sacred space.",
       "Surrender terms allowed many Christian inhabitants to leave after paying ransom. Wealthier residents, churches and military orders helped raise money, but some poor people could not pay and were enslaved or remained vulnerable. Eastern Christian communities often received different treatment from Latin clergy, and later traditions emphasize Saladin’s generosity in ways that should be balanced against coercion and displacement. The 1187 settlement was less indiscriminate than the Crusader massacre of Muslims and Jews in 1099, but it was not free of violence or unequal status.",
       "The contrast between 1099 and 1187 should not become a morality play. Both conquests were acts of war shaped by siege conditions, religious claims, ransom and control of urban populations. Modern historians compare Latin, Arabic and Hebrew sources because each has rhetorical purposes. Saladin’s decision to negotiate Jerusalem’s surrender helped him consolidate power, while his restoration of Islamic worship made the conquest a lasting symbol.",
@@ -35425,11 +35098,11 @@ export const articles: Article[] = [
       },
       {
         name: "PRESDA: Jerusalem’s layered history",
-        url: "/articles/jerusalem-3000-years-kingdoms-faith-conquest/"
+        url: "https://presda.com/articles/jerusalem-3000-years-kingdoms-faith-conquest/"
       },
       {
         name: "PRESDA: Ottoman Empire history",
-        url: "/articles/ottoman-empire-rise-and-fall/"
+        url: "https://presda.com/articles/ottoman-empire-rise-and-fall/"
       }
     ],
     tags: [
@@ -35485,7 +35158,7 @@ export const articles: Article[] = [
       "The Jurchen Jin ruled a multiethnic empire across Manchuria and northern China for more than a century before a long Mongol war ended the dynasty in 1234.",
     category: "History",
     date: "2026-09-29",
-    lastUpdated: "2026-09-29",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/jin-dynasty-jurchen-china-history.png",
     coverAlt:
@@ -35527,12 +35200,8 @@ export const articles: Article[] = [
       "Jin history also clarifies the Mongol conquest. Genghis Khan was the war’s initiator, not its finisher. The Jin survived him, survived the fall of Zhongdu and resisted through the reigns of later Mongol khans. Their final defeat required sustained campaigns, Southern Song cooperation and the capture of Caizhou. The story complicates the image of an unstoppable Mongol victory and shows how imperial conquest depended on local alliances, engineers, supply and political fracture.",
       "The Jurchen Jin should therefore be remembered as a state with its own institutions and historical agency. It was shaped by the steppe and forests of northeast Asia, transformed by the conquest of northern China and destroyed in a war that prepared the Mongols for the Southern Song. Its legacy belongs to the connected history of Jurchens, Khitans, Chinese, Koreans, Mongols and the many communities that lived across medieval East Asia.",
       "## FREQUENTLY ASKED QUESTIONS",
-      "**Which Jin Dynasty does this article cover?**",
-      "It covers the Jurchen Jin Dynasty of 1115–1234, not the earlier Western and Eastern Jin dynasties that ruled parts of China from 266 to 420.",
       "**Who founded the Jurchen Jin?**",
       "Wanyan Aguda, later Emperor Taizu, proclaimed the Jin in 1115 after organizing a rebellion against the Khitan Liao Dynasty.",
-      "**What was the Jingkang Incident?**",
-      "In 1127, Jin forces captured the Northern Song capital at Bianjing, present-day Kaifeng, and took the Song emperors and much of the imperial household north. The Southern Song then ruled from the south.",
       "**Was Zhongdu the end of the Jin Dynasty?**",
       "No. Mongol forces captured Zhongdu, near present-day Beijing, in 1215, but the Jin court moved to Kaifeng and continued resisting until 1234.",
       "**Did Genghis Khan conquer the Jin Dynasty?**",
@@ -35569,11 +35238,11 @@ export const articles: Article[] = [
       },
       {
         name: "PRESDA: Mongol Empire history",
-        url: "/articles/mongol-empire-genghis-khan-conquests-legacy/"
+        url: "https://presda.com/articles/mongol-empire-genghis-khan-conquests-legacy/"
       },
       {
         name: "PRESDA: Han Dynasty history",
-        url: "/articles/han-dynasty-china-silk-road-history-legacy/"
+        url: "https://presda.com/articles/han-dynasty-china-silk-road-history-legacy/"
       }
     ],
     tags: [

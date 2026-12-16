@@ -32,7 +32,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-09-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dutch-empire-europe-slave-trade-netherlands.png",
     "alt": "Reconstrucción editorial de un barco mercante holandés y el puerto de Ámsterdam durante la época imperial holandesa"
@@ -187,46 +187,6 @@
       "text": "PREGUNTAS FRECUENTES"
     },
     {
-      "type": "paragraph",
-      "text": "**¿Era la VOC el gobierno holandés?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "No. La VOC era una compañía con carta de privilegios, pero los Estados Generales le otorgaron poderes para celebrar tratados, construir fuertes, nombrar funcionarios y hacer la guerra. Por lo tanto, su gobierno podía asemejarse al de un Estado y al mismo tiempo seguir rindiendo cuentas ante los directores y accionistas de la empresa."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Qué pasó en las Islas Banda?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "En 1621, la VOC utilizó la fuerza militar después de que las comunidades bandanesas resistieran su monopolio de las especias. Mucha gente fue asesinada, expulsada o esclavizada, y las islas se reorganizaron en plantaciones vigiladas de nuez moscada. El evento es un ejemplo central de violencia colonial en la era VOC."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿El Imperio holandés dependía de la esclavitud?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Sí. La mano de obra esclavizada sustentaba las plantaciones, los hogares, los puertos y las operaciones de las empresas en el Atlántico, el Cabo, el sur de Asia y el sudeste asiático. La WIC transportó a africanos esclavizados, mientras que la VOC y las autoridades coloniales también esclavizaron y desplazaron a personas en el mundo del Océano Índico."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Era Nueva Ámsterdam lo mismo que Nueva York?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Nueva Ámsterdam fue el asentamiento holandés en Manhattan dentro de Nueva Holanda. Inglaterra la capturó en 1664 y la rebautizó como Nueva York. La influencia holandesa siguió siendo visible en los nombres, la arquitectura y los registros, pero la colonia pasó a ser inglesa en virtud de tratados posteriores."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Cuándo terminó el Imperio holandés?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "No hubo un final único. La VOC desapareció en 1799, el dominio colonial directo se expandió en el siglo XIX, Indonesia se independizó en 1949 y Surinam en 1975, mientras que los Países Bajos retuvieron territorios caribeños bajo acuerdos constitucionales cambiantes."
-    },
-    {
       "type": "heading",
       "text": "FUENTES Y LECTURAS ADICIONALES"
     },
@@ -266,7 +226,7 @@
     },
     {
       "label": "Archivo Nacional: Historia colonial holandesa",
-      "url": "https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/nederlandse-koloniale-geschiedenis"
+      "url": "https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/koloniale-geschiedenis"
     }
   ],
   "faq": [

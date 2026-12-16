@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En la entrada original de Google, Andy Rubin, responsable de plataformas móviles, diferenció expresamente el anuncio del rumoreado Gphone. Android se presentó como un conjunto de sistema operativo, interfaz y aplicaciones desarrollado con socios. El texto avisaba de que los teléfonos llegarían después. Confundir esa fecha con el primer día de venta de un Android mezcla anuncio de plataforma y lanzamiento comercial. [Fuente: Google](https://googleblog.blogspot.com/2007/11/wheres-my-gphone.html)"
+      "text": "En la entrada original de Google, Andy Rubin, responsable de plataformas móviles, diferenció expresamente el anuncio del rumoreado Gphone. Android se presentó como un conjunto de sistema operativo, interfaz y aplicaciones desarrollado con socios. El texto avisaba de que los teléfonos llegarían después. Confundir esa fecha con el primer día de venta de un Android mezcla anuncio de plataforma y lanzamiento comercial. [Fuente: Google (1)](https://googleblog.blogspot.com/2007/11/wheres-my-gphone.html)"
     },
     {
       "type": "heading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El comunicado de la Open Handset Alliance nombró 34 empresas fundadoras: fabricantes, operadoras y proveedores tecnológicos, entre ellos HTC, T-Mobile, Qualcomm y Motorola. La estrategia afrontaba un problema de coordinación entre hardware, redes, herramientas y aplicaciones. La apertura era también una propuesta comercial para reducir barreras de desarrollo. Eran objetivos declarados, no garantía de que todos los futuros dispositivos fueran idénticos o igualmente abiertos. [Fuente: Open Handset Alliance](https://www.openhandsetalliance.com/press_110507.html)"
+      "text": "El comunicado de la Open Handset Alliance nombró 34 empresas fundadoras: fabricantes, operadoras y proveedores tecnológicos, entre ellos HTC, T-Mobile, Qualcomm y Motorola. La estrategia afrontaba un problema de coordinación entre hardware, redes, herramientas y aplicaciones. La apertura era también una propuesta comercial para reducir barreras de desarrollo. Eran objetivos declarados, no garantía de que todos los futuros dispositivos fueran idénticos o igualmente abiertos. [Fuente: Open Handset Alliance (2)](https://www.openhandsetalliance.com/press_110507.html)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El 23 de septiembre de 2008, Google presentó el primer teléfono Android, el T-Mobile G1, desarrollado con HTC y T-Mobile. El proyecto previo adquiría un objeto reconocible para el consumidor, con desarrolladores y aplicaciones en el centro. La importancia histórica de Android supera el aspecto de ese primer aparato: la apuesta era que una base común pudiera sostener teléfonos y experiencias diferentes. [Fuente: Google](https://googleblog.blogspot.com/2008/09/first-android-powered-phone.html)"
+      "text": "El 23 de septiembre de 2008, Google presentó el primer teléfono Android, el T-Mobile G1, desarrollado con HTC y T-Mobile. El proyecto previo adquiría un objeto reconocible para el consumidor, con desarrolladores y aplicaciones en el centro. La importancia histórica de Android supera el aspecto de ese primer aparato: la apuesta era que una base común pudiera sostener teléfonos y experiencias diferentes. [Fuente: Google (3)](https://googleblog.blogspot.com/2008/09/first-android-powered-phone.html)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Otra fecha completa la cronología: el 21 de octubre de 2008, Google y la alianza anunciaron la disponibilidad pública del código mediante Android Open Source Project. Anuncio, primer teléfono y publicación del código fueron hitos separados. El software abierto tampoco significa que cada servicio, acuerdo comercial o aplicación del aparato forme parte del mismo código. Distinguir esas etapas explica mejor el logro que un único día milagroso. [Fuente: Open Handset Alliance](https://www.openhandsetalliance.com/press_102108.html)"
+      "text": "Otra fecha completa la cronología: el 21 de octubre de 2008, Google y la alianza anunciaron la disponibilidad pública del código mediante Android Open Source Project. Anuncio, primer teléfono y publicación del código fueron hitos separados. El software abierto tampoco significa que cada servicio, acuerdo comercial o aplicación del aparato forme parte del mismo código. Distinguir esas etapas explica mejor el logro que un único día milagroso. [Fuente: Open Handset Alliance (4)](https://www.openhandsetalliance.com/press_102108.html)"
     },
     {
       "type": "paragraph",
@@ -80,19 +80,19 @@
   ],
   "sources": [
     {
-      "label": "Fuente: Google",
+      "label": "Referencia en inglés · Google: the Android announcement, 5 November 2007",
       "url": "https://googleblog.blogspot.com/2007/11/wheres-my-gphone.html"
     },
     {
-      "label": "Fuente: Open Handset Alliance",
+      "label": "Referencia en inglés · Open Handset Alliance: the 2007 announcement",
       "url": "https://www.openhandsetalliance.com/press_110507.html"
     },
     {
-      "label": "Fuente: Google",
+      "label": "Referencia en inglés · Google: the first Android-powered phone",
       "url": "https://googleblog.blogspot.com/2008/09/first-android-powered-phone.html"
     },
     {
-      "label": "Fuente: Open Handset Alliance",
+      "label": "Referencia en inglés · Open Handset Alliance: source-code release, October 2008",
       "url": "https://www.openhandsetalliance.com/press_102108.html"
     }
   ],

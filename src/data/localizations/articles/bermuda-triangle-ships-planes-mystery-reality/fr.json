@@ -29,7 +29,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-20",
-  "updatedAt": "2026-09-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bermuda-Triangle-ships-planes.png",
     "alt": "Illustration artistique d’un navire dans une mer agitée et d’avions au-dessus et sous l’eau, évoquant la légende du triangle des Bermudes plutôt qu’un événement documenté."
@@ -568,20 +568,6 @@
     {
       "label": "Naval History and Heritage Command : la perte du vol 19",
       "url": "https://www.history.navy.mil/browse-by-topic/disasters-and-phenomena/flight-19.html"
-    }
-  ],
-  "faq": [
-    {
-      "question": "De quoi parle cet article de PRESDA ?",
-      "answer": "Des disparitions réelles, des preuves incomplètes et une légende construite autour d’elles. Les dossiers révèlent une histoire plus complexe qu’un mystère surnaturel ou qu’une solution unique et définitive."
-    },
-    {
-      "question": "À quelle rubrique appartient cet article ?",
-      "answer": "Cet article fait partie de la rubrique Monde de PRESDA."
-    },
-    {
-      "question": "Qui a publié cet article ?",
-      "answer": "« Triangle des Bermudes : qu’est-il vraiment arrivé aux navires et avions disparus ? » a été publié par PRESDA Editorial sur PRESDA."
     }
   ]
 }

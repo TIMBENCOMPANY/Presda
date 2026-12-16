@@ -29,7 +29,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-09-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/muhammad-ali-fighter-bigger-than-boxing.webp",
     "alt": "Montage éditorial conceptuel de Muhammad Ali en peignoir et gants de boxe, avec des images de l’époque des droits civiques et de La Mecque ; plusieurs périodes réunies, et non une photographie historique unique"
@@ -712,20 +712,6 @@
     {
       "label": "PBS : reportage sur le décès et l’annonce familiale",
       "url": "https://www.pbs.org/newshour/amp/nation/muhammad-ali-died-from-septic-shock-family-spokesman-says"
-    }
-  ],
-  "faq": [
-    {
-      "question": "Quel est le sujet de cet article de PRESDA ?",
-      "answer": "Champion du monde, privé d’années décisives pour son refus de la conscription au Vietnam, devenu musulman et contestataire public de l’Amérique, Muhammad Ali s’est imposé parmi les athlètes les plus célèbres de l’histoire. Ses plus grands combats n’ont pas tous eu lieu sur un ring."
-    },
-    {
-      "question": "À quelle rubrique appartient cet article ?",
-      "answer": "Cet article fait partie de la rubrique Sport de PRESDA."
-    },
-    {
-      "question": "Qui a publié cet article ?",
-      "answer": "L’article « MUHAMMAD ALI : LE COMBATTANT QUI A DÉPASSÉ LA BOXE » a été publié par PRESDA Editorial sur PRESDA."
     }
   ]
 }

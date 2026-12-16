@@ -28,7 +28,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/house-music-brain-rhythm-128-bpm-science-dancing.webp",
     "alt": "رسم تحريري لمنسق موسيقى وشاشة تصورية لعدد الضربات في الدقيقة، مع رسم فني للدماغ وموجة صوتية لا يمثلان قياسات فعلية"
@@ -88,7 +88,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تطورت موسيقى التكنو في ديترويت بالتوازي مع الهاوس. وكان خوان أتكينز وديريك ماي وكيفن سوندرسون، المعروفون باسم «ثلاثي بيلفيل»، محوريين في تاريخها المبكر. تبادل الهاوس والتكنو التأثيرات وساحات الرقص، لكن للتكنو جذوره الموسيقية الخاصة وعلاقته بديترويت. ودمجهما في نوع واحد يحجب إبداع المدينتين. [مورد جمعية ديترويت التاريخية عن التراث الموسيقي](https://www.detroithistorical.org/sites/default/files/lessonPlans/Detroit.Musical.LegacyFINAL.pdf)"
+      "text": "تطورت موسيقى التكنو في ديترويت بالتوازي مع الهاوس. وكان خوان أتكينز وديريك ماي وكيفن سوندرسون، المعروفون باسم «ثلاثي بيلفيل»، محوريين في تاريخها المبكر. تبادل الهاوس والتكنو التأثيرات وساحات الرقص، لكن للتكنو جذوره الموسيقية الخاصة وعلاقته بديترويت. ودمجهما في نوع واحد يحجب إبداع المدينتين. [مورد جمعية ديترويت التاريخية عن التراث الموسيقي](https://www.detroithistorical.org/learn/educator-portal/lesson-plans/musical-legacy-detroit)"
     },
     {
       "type": "paragraph",
@@ -401,7 +401,7 @@
       "label": "مشروع المواقع التاريخية لمجتمع الميم في نيويورك: Paradise Garage"
     },
     {
-      "url": "https://www.detroithistorical.org/sites/default/files/lessonPlans/Detroit.Musical.LegacyFINAL.pdf",
+      "url": "https://www.detroithistorical.org/learn/educator-portal/lesson-plans/musical-legacy-detroit",
       "label": "مورد جمعية ديترويت التاريخية عن التراث الموسيقي"
     },
     {
@@ -507,20 +507,6 @@
     {
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4650190/",
       "label": "تار وزملاؤها: الرقص والتزامن والروابط الاجتماعية"
-    }
-  ],
-  "faq": [
-    {
-      "question": "ما موضوع هذا المقال في PRESDA؟",
-      "answer": "من فرانكي ناكلز وساحات الرقص في شيكاغو إلى أنظمة التوقيت والمكافأة في الدماغ: لماذا يدفعنا الإيقاع إلى الحركة، وما الذي تخطئ فيه مقولة 128 ضربة في الدقيقة الشهيرة."
-    },
-    {
-      "question": "إلى أي قسم ينتمي هذا المقال؟",
-      "answer": "يندرج هذا المقال ضمن تغطية قسم نمط الحياة في PRESDA."
-    },
-    {
-      "question": "من نشر هذا المقال؟",
-      "answer": "نشر فريق تحرير PRESDA مقال «موسيقى الهاوس: لماذا يدفعك الإيقاع إلى الحركة؟» على موقع PRESDA."
     }
   ]
 }

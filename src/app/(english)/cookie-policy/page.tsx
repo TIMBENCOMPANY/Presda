@@ -16,6 +16,7 @@ export default function CookiePolicyPage() {
       description="This policy explains current cookies and similar technologies, planned advertising, and available controls. Updated October 9, 2026."
       canonicalPath="/cookie-policy/"
       sections={[
+        { title: "Separate choices", body: ["Accepting Google Analytics permits optional audience measurement. It does not grant permission to serve advertising. Use the analytics settings in the footer to change your decision."] },
         {
           title: "What Cookies Are",
           body: [

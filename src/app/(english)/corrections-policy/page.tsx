@@ -24,9 +24,14 @@ export default function CorrectionsPolicyPage() {
           ]
         },
         {
+          title: "A published correction",
+          body: ["On December 8, 2026, PRESDA withdrew historical rankings and market values from its company comparison because it could not substantiate a comparable data set. The article retains its original date and explains the change."],
+          links: [{ href: "/articles/worlds-most-valuable-companies-in-2026/", label: "Read the market value correction" }]
+        },
+        {
           title: "Review Process",
           body: [
-            "The editorial team reviews correction requests as promptly as possible. We check the original source material, compare credible references, and evaluate whether the article requires an update.",
+            "Please include the article link, language, disputed wording and supporting document. A correction to a name, number or quotation should be checked against the corresponding translations as well.",
             "If a correction is needed, PRESDA updates the relevant content and may add a note when the change materially affects the meaning of the article."
           ]
         },

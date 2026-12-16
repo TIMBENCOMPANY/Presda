@@ -31,7 +31,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/armenian-history.png",
     "alt": "Reconstrucción editorial de un antiguo gobernante armenio con vistas a una fortaleza montañosa y las tierras altas de Armenia"
@@ -190,46 +190,6 @@
       "text": "PREGUNTAS FRECUENTES"
     },
     {
-      "type": "paragraph",
-      "text": "**¿Era Urartu lo mismo que la antigua Armenia?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Urartu ocupó gran parte de las tierras altas armenias posteriores y dejó importantes fortalezas y obras de riego, pero su idioma e identidad política eran distintos de la evidencia armenia posterior. Es posible cierta continuidad regional y cultural, pero los historiadores no tratan a Urartu y Armenia como estados o pueblos idénticos."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Qué tamaño tenía el imperio de Tigranes el Grande?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Tigranes gobernó un poderoso núcleo armenio y extendió brevemente su autoridad por Siria, el norte de Mesopotamia y las regiones vecinas. Los relatos antiguos y los mapas posteriores pueden exagerar el control uniforme. Algunas áreas estaban gobernadas directamente, mientras que otras pagaban tributos, albergaban guarniciones o seguían a gobernantes aliados."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Por qué Roma derrotó a Tigranes?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Los ejércitos romanos combinaron una logística disciplinada, comandantes experimentados y presión política en un momento en que la expansión de Tigranes había superado su base administrativa. Lúculo capturó Tigranocerta y Pompeyo forzó un acuerdo que dejó a Armenia independiente en su núcleo pero eliminó la mayoría de las conquistas occidentales."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Armenia se hizo cristiana exactamente en el año 301?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "301 es la fecha tradicional asociada con la conversión de Tiridates III y Gregorio el Iluminador. La cronología es objeto de debate y muchos estudiosos sitúan la adopción oficial a principios del siglo IV, a veces alrededor del año 314. El año exacto no debe presentarse como un hecho establecido."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Qué pasó con la antigua monarquía armenia?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "La partición romana y sasánida redujo su territorio y la monarquía arsácida terminó en el siglo V. Los nobles, obispos, ciudades y monasterios armenios continuaron bajo gobernadores imperiales, preservando las instituciones que más tarde apoyaron a los reinos bagrátidas y cilicios."
-    },
-    {
       "type": "heading",
       "text": "FUENTES Y LECTURAS ADICIONALES"
     },
@@ -273,7 +233,7 @@
     },
     {
       "label": "Museo Gulbenkian: Tetradracma de Tigranes el Grande",
-      "url": "https://gulbenkian.pt/museu/en/works/tetradrachm-of-tigranes-the-great-coin/"
+      "url": "https://gulbenkian.pt/museu/en/works/tetradrachm-of-tigranes-ii-the-great-coin/"
     },
     {
       "label": "UNESCO: Sitio Arqueológico de Ani",

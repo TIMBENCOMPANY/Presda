@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/endless-scrolling-family-phone-addiction.webp",
     "alt": "Illustration éditoriale d’une famille assise ensemble, chacun absorbé séparément par un téléphone ou une tablette"
@@ -523,20 +523,6 @@
     {
       "label": "American Academy of Pediatrics : établir un plan familial pour les médias",
       "url": "https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx"
-    }
-  ],
-  "faq": [
-    {
-      "question": "De quoi parle cet article de PRESDA ?",
-      "answer": "Une notification devient une heure. Découvrez ce que la recherche dit du défilement, du sommeil, de l’attention et des relations, puis testez sept jours d’usage plus volontaire du téléphone."
-    },
-    {
-      "question": "À quelle rubrique appartient cet article ?",
-      "answer": "Cet article appartient à la rubrique Science de PRESDA."
-    },
-    {
-      "question": "Qui a publié cet article ?",
-      "answer": "L’article « VOTRE TÉLÉPHONE CAPTE VOTRE ATTENTION : LA SCIENCE DU DÉFILEMENT SANS FIN » a été publié par PRESDA Editorial sur PRESDA."
     }
   ]
 }

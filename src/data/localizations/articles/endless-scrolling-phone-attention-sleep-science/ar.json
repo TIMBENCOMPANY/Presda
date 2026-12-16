@@ -30,7 +30,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/endless-scrolling-family-phone-addiction.webp",
     "alt": "رسم تحريري لأسرة تجلس معاً بينما ينشغل كل فرد بهاتف أو جهاز لوحي"
@@ -525,20 +525,6 @@
     {
       "label": "الأكاديمية الأمريكية لطب الأطفال: إعداد خطة أسرية لاستخدام الوسائط",
       "url": "https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx"
-    }
-  ],
-  "faq": [
-    {
-      "question": "ما موضوع هذا المقال في PRESDA؟",
-      "answer": "إشعار واحد يتحول إلى ساعة. اكتشف ما تكشفه الأبحاث عن التمرير والنوم والانتباه والعلاقات، وجرّب سبعة أيام من استخدام الهاتف بوعي أكبر."
-    },
-    {
-      "question": "إلى أي قسم ينتمي هذا المقال؟",
-      "answer": "ينتمي هذا المقال إلى تغطية العلوم في PRESDA."
-    },
-    {
-      "question": "من نشر هذا المقال؟",
-      "answer": "نشر فريق تحرير PRESDA مقال «هاتفك يستحوذ على انتباهك: علم التمرير بلا نهاية» على PRESDA."
     }
   ]
 }

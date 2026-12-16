@@ -37,7 +37,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-28",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ethiopian-emperor-receiving-tribute.png",
     "alt": "Illustration éditoriale d'un empereur éthiopien recevant un tribut dans une cour richement décorée des hauts plateaux"
@@ -177,15 +177,7 @@
     },
     {
       "type": "heading",
-      "text": "QUESTIONS FRÉQUEMMENT POSÉES"
-    },
-    {
-      "type": "paragraph",
-      "text": "**Aksoum était-il le même État que l'Empire éthiopien ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Non. Aksoum était un ancien royaume centré sur le nord de l’Éthiopie et de l’Érythrée. L'Empire éthiopien a émergé au cours des dynasties médiévales et modernes ultérieures, tout en conservant d'importants liens religieux, culturels et politiques avec Aksoum."
+      "text": "Les origines revendiquées par la dynastie salomonide"
     },
     {
       "type": "paragraph",
@@ -194,30 +186,6 @@
     {
       "type": "paragraph",
       "text": "La dynastie a revendiqué cette descendance à travers l'histoire de Ménélik Ier. Il s'agissait d'une tradition royale importante et d'une source de légitimité, mais les historiens ne traitent pas la généalogie comme un fait historique établi."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Que s'est-il passé à Adwa ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Le 1er mars 1896, l’armée éthiopienne de Ménélik II bat les forces d’invasion italiennes. Cette victoire a forcé l’Italie à reconnaître l’indépendance de l’Éthiopie et est devenue un symbole majeur de la résistance africaine au colonialisme européen."
-    },
-    {
-      "type": "paragraph",
-      "text": "**L'Éthiopie a-t-elle été colonisée ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "L’Italie a occupé l’Éthiopie de 1936 à 1941 et a eu recours à une contre-insurrection brutale et à des armes chimiques. L’occupation a été relativement brève et a rencontré une résistance, mais dire que l’Éthiopie n’a jamais été colonisée efface cette période."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Quand l'Empire éthiopien a-t-il pris fin ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Le Derg a déposé Haïlé Sélassié en 1974 et aboli la monarchie en 1975. Le régime militaire s'est poursuivi jusqu'en 1991, mais le système politique impérial a pris fin avec la révolution."
     }
   ],
   "sources": [
@@ -254,7 +222,7 @@
       "url": "https://history.state.gov/historicaldocuments/frus1936v03/d85"
     },
     {
-      "label": "Bibliothèque du Congrès : étude de pays sur l'Éthiopie",
+      "label": "Bibliothèque du Congrès, profil de l’Éthiopie, avril 2005",
       "url": "https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf"
     }
   ],

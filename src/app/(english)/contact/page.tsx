@@ -68,7 +68,7 @@ const contactTypes: ContactType[] = [
   },
   {
     title: "Corrections",
-    description: "Report factual errors, attribution issues, or missing context.",
+    description: "Include the article URL, language, passage and evidence. Please omit private health records and unnecessary personal details.",
     icon: BadgeCheck
   },
   {

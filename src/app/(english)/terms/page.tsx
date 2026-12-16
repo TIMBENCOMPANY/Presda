@@ -16,6 +16,7 @@ export default function TermsPage() {
       description="These terms explain the basic rules for accessing PRESDA, using its content, and contacting the publication."
       canonicalPath="/terms/"
       sections={[
+        { title: "Images and reuse", body: ["An image credit identifies a source. It does not grant permission to republish the image. Check the licence for each asset and contact the rights holder before reuse."] },
         {
           title: "Use Of The Site",
           body: [

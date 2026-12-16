@@ -129,11 +129,11 @@ export const extinctionTartary2026Articles: Article[] = [
         "url": "https://www.nma.gov.au/defining-moments/resources/extinction-of-thylacine"
       },
       {
-        "name": "Natural History Museum",
+        "name": "Natural History Museum, the dodo",
         "url": "https://www.nhm.ac.uk/discover/the-dodo-bird-the-real-facts-about-this-icon-of-extinction.html"
       },
       {
-        "name": "Natural History Museum",
+        "name": "Natural History Museum, the great auk",
         "url": "https://www.nhm.ac.uk/discover/worlds-collide-great-auk.html"
       },
       {
@@ -149,7 +149,7 @@ export const extinctionTartary2026Articles: Article[] = [
         "url": "https://www.quaggaproject.org/"
       },
       {
-        "name": "Natural History Museum",
+        "name": "Natural History Museum, the giant deer",
         "url": "https://www.nhm.ac.uk/discover/irish-elk-giant-deer.html"
       },
       {
@@ -169,11 +169,11 @@ export const extinctionTartary2026Articles: Article[] = [
         "url": "https://www.sciencedirect.com/science/article/pii/S096098222031071X"
       },
       {
-        "name": "New Zealand Birds Online",
+        "name": "New Zealand Birds Online, Haast’s eagle",
         "url": "https://www.nzbirdsonline.org.nz/species/haasts-eagle"
       },
       {
-        "name": "New Zealand Birds Online",
+        "name": "New Zealand Birds Online, South Island giant moa",
         "url": "https://www.nzbirdsonline.org.nz/species/south-island-giant-moa"
       },
       {

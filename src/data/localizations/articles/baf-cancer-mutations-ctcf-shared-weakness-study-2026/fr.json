@@ -107,7 +107,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Il faut un médicament adapté, des résultats reproductibles, une toxicité acceptable et des essais humains établissant sécurité et bénéfice dans des populations définies. Le NCI rappelle que les thérapies ciblées nécessitent souvent des biomarqueurs et peuvent rencontrer résistances et effets indésirables. Une mutation BAF ne constitue pas une prescription. Les choix de soins et d’essais doivent être discutés avec l’équipe d’oncologie. [Source · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [Source · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
+      "text": "Il faut un médicament adapté, des résultats reproductibles, une toxicité acceptable et des essais humains établissant sécurité et bénéfice dans des populations définies. Le NCI rappelle que les thérapies ciblées nécessitent souvent des biomarqueurs et peuvent rencontrer résistances et effets indésirables. Une mutation BAF ne constitue pas une prescription. Les choix de soins et d’essais doivent être discutés avec l’équipe d’oncologie. [Source · www.cancer.gov (3)](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [Source · www.cancer.gov (4)](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
       "url": "https://www.nature.com/articles/s41586-026-11197-w"
     },
     {
-      "label": "Source · www.cancer.gov",
+      "label": "Référence en anglais · National Cancer Institute: targeted cancer therapy",
       "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies"
     },
     {
-      "label": "Source · www.cancer.gov",
+      "label": "Référence en anglais · National Cancer Institute: cancer clinical trials",
       "url": "https://www.cancer.gov/about-cancer/treatment/clinical-trials"
     }
   ],

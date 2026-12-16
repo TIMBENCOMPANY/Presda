@@ -7,10 +7,10 @@ import { ANALYTICS_PREFERENCE_AGE, ANALYTICS_PREFERENCE_KEY, applyAnalyticsConse
   parseAnalyticsPreference, type AnalyticsChoice, type AnalyticsPreference } from "@/lib/analyticsConsent";
 
 const copy = {
-  en: { title: "Analytics preferences", text: "May we use Google Analytics cookies to understand visits and improve PRESDA? Analytics is optional. Advertising stays disabled. You can change your choice below at any time.", accept: "Accept analytics", reject: "Reject analytics", privacy: "Privacy policy", session: "Your browser cannot save this choice. It applies to this tab only.", signal: "Your browser privacy signal is active. Analytics remains disabled.", close: "Close" },
-  fr: { title: "Préférences statistiques", text: "Pouvons-nous utiliser les cookies Google Analytics pour comprendre les visites et améliorer PRESDA ? Les statistiques sont facultatives. La publicité reste désactivée. Vous pouvez modifier votre choix à tout moment ci-dessous.", accept: "Accepter les statistiques", reject: "Refuser les statistiques", privacy: "Politique de confidentialité", session: "Votre navigateur ne peut pas enregistrer ce choix. Il s’applique uniquement à cet onglet.", signal: "Le signal de confidentialité de votre navigateur est actif. Les statistiques restent désactivées.", close: "Fermer" },
-  es: { title: "Preferencias de analítica", text: "¿Podemos usar cookies de Google Analytics para entender las visitas y mejorar PRESDA? La analítica es opcional. La publicidad sigue desactivada. Puedes cambiar tu elección abajo en cualquier momento.", accept: "Aceptar analítica", reject: "Rechazar analítica", privacy: "Política de privacidad", session: "Tu navegador no puede guardar esta elección. Solo se aplica a esta pestaña.", signal: "La señal de privacidad de tu navegador está activa. La analítica permanece desactivada.", close: "Cerrar" },
-  ar: { title: "تفضيلات التحليلات", text: "هل تسمح باستخدام ملفات تعريف الارتباط في Google Analytics لفهم الزيارات وتحسين PRESDA؟ التحليلات اختيارية. تبقى الإعلانات معطلة. يمكنك تغيير اختيارك أدناه في أي وقت.", accept: "قبول التحليلات", reject: "رفض التحليلات", privacy: "سياسة الخصوصية", session: "لا يمكن لمتصفحك حفظ هذا الاختيار. ينطبق على علامة التبويب هذه فقط.", signal: "إشارة الخصوصية في متصفحك مفعلة. تبقى التحليلات معطلة.", close: "إغلاق" }
+  en: { title: "Analytics preferences", text: "May we use optional Google Analytics cookies to measure visits? Change your choice in the footer. Ads are off.", accept: "Accept analytics", reject: "Reject analytics", privacy: "Privacy policy", session: "Your browser cannot save this choice. It applies to this tab only.", signal: "Your browser privacy signal is active. Analytics remains disabled.", close: "Close" },
+  fr: { title: "Préférences statistiques", text: "Acceptez-vous les cookies facultatifs de Google Analytics pour mesurer les visites ? Choix modifiable en bas de page. Publicité désactivée.", accept: "Accepter les statistiques", reject: "Refuser les statistiques", privacy: "Politique de confidentialité", session: "Votre navigateur ne peut pas enregistrer ce choix. Il s’applique uniquement à cet onglet.", signal: "Le signal de confidentialité de votre navigateur est actif. Les statistiques restent désactivées.", close: "Fermer" },
+  es: { title: "Preferencias de analítica", text: "¿Aceptas las cookies opcionales de Google Analytics para medir visitas? Puedes cambiarlo al pie de página. Sin anuncios.", accept: "Aceptar analítica", reject: "Rechazar analítica", privacy: "Política de privacidad", session: "Tu navegador no puede guardar esta elección. Solo se aplica a esta pestaña.", signal: "La señal de privacidad de tu navegador está activa. La analítica permanece desactivada.", close: "Cerrar" },
+  ar: { title: "تفضيلات التحليلات", text: "هل تسمح بملفات تعريف ارتباط Google Analytics الاختيارية لقياس الزيارات؟ يمكنك تغيير قرارك أسفل الصفحة. الإعلانات معطلة.", accept: "قبول التحليلات", reject: "رفض التحليلات", privacy: "سياسة الخصوصية", session: "لا يمكن لمتصفحك حفظ هذا الاختيار. ينطبق على علامة التبويب هذه فقط.", signal: "إشارة الخصوصية في متصفحك مفعلة. تبقى التحليلات معطلة.", close: "إغلاق" }
 };
 const ConsentContext = createContext<{ reopen: () => void } | null>(null);
 const duration = {
@@ -113,19 +113,19 @@ export function AnalyticsConsentProvider({ children, locale }: { children: React
     setOpen(true);
     requestAnimationFrame(() => panel.current?.focus());
   }
-  const buttonClass = "min-h-11 rounded border border-[color:var(--border)] bg-[color:var(--bg)] px-4 py-2 text-sm font-semibold hover:border-[#FF1A1A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#FF1A1A] disabled:cursor-not-allowed disabled:opacity-50";
+  const buttonClass = "min-h-11 rounded border border-[color:var(--border)] bg-[color:var(--bg)] px-2 py-2 text-sm font-semibold hover:border-[#FF1A1A] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#FF1A1A] disabled:cursor-not-allowed disabled:opacity-50";
 
   return <ConsentContext.Provider value={{ reopen }}>
     {children}
     {open && <section ref={panel} tabIndex={-1} role="region" aria-labelledby="analytics-consent-title" data-analytics-consent
-      className="fixed inset-x-4 bottom-4 z-[100] mx-auto max-h-[80dvh] max-w-2xl overflow-y-auto rounded-lg border border-[color:var(--border)] bg-[color:var(--bg)] p-4 text-start text-[color:var(--text)] shadow-2xl sm:p-6">
-      <h2 id="analytics-consent-title" className="text-lg font-bold">{t.title}</h2>
-      <p className="mt-2 text-sm leading-6">{t.text}</p>
-      {!storageFailed && <p className="mt-2 text-sm">{duration[locale]}</p>}
-      <Link prefetch={false} className="mt-2 inline-block text-sm underline" href="/privacy-policy/">{t.privacy}</Link>
+      className="fixed inset-x-2 bottom-2 sm:inset-x-4 sm:bottom-4 z-[100] mx-auto max-h-[80dvh] max-w-2xl overflow-y-auto rounded-lg border border-[color:var(--border)] bg-[color:var(--bg)] p-3 text-start text-[color:var(--text)] shadow-2xl sm:p-4">
+      <h2 id="analytics-consent-title" className="text-base font-bold">{t.title}</h2>
+      <p className="mt-1 text-sm leading-5">{t.text}</p>
+      {!storageFailed && <span className="me-2 text-xs">{duration[locale]}</span>}
+      <Link prefetch={false} className="mt-1 inline-block text-xs underline" href="/privacy-policy/">{t.privacy}</Link>
       {privacyDenied && <p role="status" className="mt-2 text-sm">{t.signal}</p>}
       {storageFailed && <p role="status" className="mt-2 text-sm">{t.session}</p>}
-      <div className="mt-4 flex flex-wrap gap-3">
+      <div className="mt-2 flex flex-wrap gap-2">
         <button type="button" className={buttonClass} onClick={() => choose("rejected")}>{t.reject}</button>
         <button type="button" className={buttonClass} disabled={privacyDenied} onClick={() => choose("accepted")}>{t.accept}</button>
         {preference && <button type="button" className={buttonClass} onClick={close}>{t.close}</button>}

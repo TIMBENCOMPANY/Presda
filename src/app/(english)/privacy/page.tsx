@@ -16,6 +16,7 @@ export default function PrivacyPage() {
       description="PRESDA respects reader privacy and explains how information may be collected, used, protected, and controlled. Updated October 9, 2026."
       canonicalPath="/privacy-policy/"
       sections={[
+        { title: "Reporting an error", body: ["When you send a correction, include the public article link and the source that supports your request. Avoid sending identity documents, private health information or personal details about someone else."] },
         {
           title: "Information We Collect",
           body: [

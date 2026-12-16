@@ -71,7 +71,7 @@ export const watchesArticle: Article = {
     "Rarity alone is insufficient. Four surviving examples matter only when collectors also want the reference and trust its authentication. Condition, original dials, replacement parts, servicing history, archives and provenance can change bids. In a charity sale, philanthropic motivation and competitive publicity can add another influence. The price is therefore a result of a particular object meeting particular buyers, not an objective measure of its usefulness.",
     "That helps explain why gold content or a complication count cannot predict the final ranking. A quartz jewellery watch and a perpetual-calendar chronograph solve different creative problems. A larger stone total does not automatically mean better stones; a tourbillon does not by itself prove superior real-world accuracy. Their craft deserves close inspection rather than a single universal score.",
     "## The luxury-watch market in 2026",
-    "[The Federation of the Swiss Watch Industry’s 2025 report, published January 29, 2026](https://www.fhs.swiss/eng/2026_01_29_statistics.html) records CHF 25.6 billion of watch-industry exports, down 1.7% from 2024. Wristwatch export volume fell 4.8% to 14.6 million. [Its current statistics page](https://www.fhs.swiss/eng/statistics.html) lists August 2026 exports up 9.1% year on year, with one more working day, and schedules September figures for October 20. A single improving month is not a completed annual recovery.",
+    "[The Federation of the Swiss Watch Industry’s 2025 report, published January 29, 2026](https://extranet.fhs.swiss/pdf/communique_250112_a.pdf) records CHF 25.6 billion of watch-industry exports, down 1.7% from 2024. Wristwatch export volume fell 4.8% to 14.6 million. [Its current statistics page](https://www.fhs.swiss/eng/statistics.html) lists August 2026 exports up 9.1% year on year, with one more working day, and schedules September figures for October 20. A single improving month is not a completed annual recovery.",
     "These are export values, not retail spending or the resale performance of a named watch. Exceptional auction lots can set records while ordinary inventory faces weaker demand. Advertised prices, dealer asking prices, auction estimates and realised results answer different questions. No figure in this feature guarantees investment returns, immediate liquidity or a future sale at the same amount.",
     "## What a careful collector should check",
     "Start with the exact reference and object, not the nickname. Read the condition report and archives, confirm whether the figure includes premium, and calculate taxes, insurance, transport and servicing separately. Historical currency conversions are useful context but are not today’s executable exchange rates. A current independent appraisal is needed for present insurance value; an old headline is insufficient.",
@@ -190,7 +190,7 @@ export const watchesArticle: Article = {
     },
     {
       "name": "FH: Swiss watch exports in 2025, January 29, 2026",
-      "url": "https://www.fhs.swiss/eng/2026_01_29_statistics.html"
+      "url": "https://extranet.fhs.swiss/pdf/communique_250112_a.pdf"
     },
     {
       "name": "FH: current August 2026 statistics and release schedule",

@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Una comparación de referencia halló cerca de un 98,8 % de letras idénticas en las secuencias alineadas de humanos y chimpancés. La cifra resulta de restar un 1,23 % de sustituciones al 100 %. Contar genes compartidos o comparar cromosomas completos responde a otra pregunta. La distinción importa más cuanto mayor es la distancia evolutiva. [Fuente: www.nature.com](https://www.nature.com/articles/nature04072)"
+      "text": "Una comparación de referencia halló cerca de un 98,8 % de letras idénticas en las secuencias alineadas de humanos y chimpancés. La cifra resulta de restar un 1,23 % de sustituciones al 100 %. Contar genes compartidos o comparar cromosomas completos responde a otra pregunta. La distinción importa más cuanto mayor es la distancia evolutiva. [Fuente: www.nature.com (1)](https://www.nature.com/articles/nature04072)"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una alineación coloca secuencias correspondientes lado a lado y mide coincidencias exactas en posiciones comparables. Inserciones, pérdidas, duplicaciones y reordenamientos afectan a lo que puede alinearse. La ortología pregunta si dos genes descienden del mismo gen ancestral. En una correspondencia uno a uno hay una copia en cada especie según las reglas del estudio. [Fuente: www.nature.com](https://www.nature.com/articles/nature04072)"
+      "text": "Una alineación coloca secuencias correspondientes lado a lado y mide coincidencias exactas en posiciones comparables. Inserciones, pérdidas, duplicaciones y reordenamientos afectan a lo que puede alinearse. La ortología pregunta si dos genes descienden del mismo gen ancestral. En una correspondencia uno a uno hay una copia en cada especie según las reglas del estudio. [Fuente: www.nature.com (1)](https://www.nature.com/articles/nature04072)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El estudio del gorila estimó una divergencia humano-gorila de alrededor del 1,75 %, equivalente a un 98,25 % de identidad con esa medida. Algunas regiones cuentan una historia distinta: una variante ancestral puede persistir durante varias separaciones y distribuirse de manera diferente. En conjunto, el humano y el chimpancé están más emparentados entre sí que con el gorila. [Fuente: www.nature.com](https://www.nature.com/articles/nature10842)"
+      "text": "El estudio del gorila estimó una divergencia humano-gorila de alrededor del 1,75 %, equivalente a un 98,25 % de identidad con esa medida. Algunas regiones cuentan una historia distinta: una variante ancestral puede persistir durante varias separaciones y distribuirse de manera diferente. En conjunto, el humano y el chimpancé están más emparentados entre sí que con el gorila. [Fuente: www.nature.com (2)](https://www.nature.com/articles/nature10842)"
     },
     {
       "type": "heading",
@@ -126,7 +126,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Alrededor del 60 % de los genes del pollo codificantes de proteínas tenían un equivalente humano único. Es una fracción de genes del pollo y no se compara directamente con el 98,8 % de identidad entre letras alineadas de humanos y chimpancés. Ambos datos registran la ascendencia común a escalas distintas. [Fuente: www.nature.com](https://www.nature.com/articles/nature03154)"
+      "text": "Alrededor del 60 % de los genes del pollo codificantes de proteínas tenían un equivalente humano único. Es una fracción de genes del pollo y no se compara directamente con el 98,8 % de identidad entre letras alineadas de humanos y chimpancés. Ambos datos registran la ascendencia común a escalas distintas. [Fuente: www.nature.com (5)](https://www.nature.com/articles/nature03154)"
     },
     {
       "type": "heading",
@@ -134,7 +134,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El genoma de Arabidopsis reveló genes conservados entre eucariotas y familias características de plantas. Mecanismos antiguos ayudan a empaquetar el ADN y mantener la célula. Un porcentaje universal ocultaría la diferencia entre esa herencia común y secuencias de trayectorias muy distintas. [Fuente: www.nature.com](https://www.nature.com/articles/35048692)"
+      "text": "El genoma de Arabidopsis reveló genes conservados entre eucariotas y familias características de plantas. Mecanismos antiguos ayudan a empaquetar el ADN y mantener la célula. Un porcentaje universal ocultaría la diferencia entre esa herencia común y secuencias de trayectorias muy distintas. [Fuente: www.nature.com (6)](https://www.nature.com/articles/35048692)"
     },
     {
       "type": "paragraph",
@@ -163,11 +163,11 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.nature.com",
+      "label": "Referencia en inglés · Chimpanzee genome consortium",
       "url": "https://www.nature.com/articles/nature04072"
     },
     {
-      "label": "Fuente: www.nature.com",
+      "label": "Referencia en inglés · Gorilla genome study",
       "url": "https://www.nature.com/articles/nature10842"
     },
     {
@@ -179,11 +179,11 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2680341/"
     },
     {
-      "label": "Fuente: www.nature.com",
+      "label": "Referencia en inglés · Chicken genome consortium",
       "url": "https://www.nature.com/articles/nature03154"
     },
     {
-      "label": "Fuente: www.nature.com",
+      "label": "Referencia en inglés · Arabidopsis Genome Initiative",
       "url": "https://www.nature.com/articles/35048692"
     },
     {

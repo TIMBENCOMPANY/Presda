@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-08",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/baf-cancer-mutations-ctcf-shared-weakness-study-2026.jpg",
     "alt": "رسم علمي بالذكاء الاصطناعي لخلايا ورمية، وليس صورة من دراسة باف",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "نشرت الورقة في 28 أكتوبر 2026 بعنوان يصف تشكيل مجمعات SWI/SNF لبنية الكروماتين الثلاثية الأبعاد عبر CTCF والكوهيسين. ويشرح إعلان وايل كورنيل ميديسن مسارا يربط خلل باف بتغير نشاط الجينات. وهذا بحث آلي وقبل سريري؛ فرقم 20% يصف انتشار عائلة طفرات، لا نسبة استجابة مسجلة في تجربة علاجية. [المصدر · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [المصدر · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      "text": "نشرت الورقة في 28 أكتوبر 2026 بعنوان يصف تشكيل مجمعات SWI/SNF لبنية الكروماتين الثلاثية الأبعاد عبر CTCF والكوهيسين. ويشرح إعلان وايل كورنيل ميديسن مسارا يربط خلل باف بتغير نشاط الجينات. وهذا بحث يدرس الآلية البيولوجية في مرحلة ما قبل التجارب السريرية؛ فرقم 20% يصف انتشار عائلة طفرات، لا نسبة استجابة مسجلة في تجربة علاجية. [المصدر · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [المصدر · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
     },
     {
       "type": "table",
@@ -107,7 +107,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يتطلب الانتقال دواء مناسبا ونتائج قابلة للتكرار وسمية مقبولة وتجارب بشرية تثبت الأمان والفائدة لفئات محددة. ويشرح المعهد الوطني للسرطان أن العلاجات الموجهة تحتاج غالبا فحوص مؤشرات حيوية وقد تواجه مقاومة وآثارا جانبية. ولا تكفي طفرة باف لوصفة علاجية. وينبغي مناقشة الرعاية المثبتة والتجارب المعتمدة مع فريق الأورام، لا تغييرها بسبب عنوان بحثي. [المصدر · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [المصدر · www.cancer.gov](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
+      "text": "يتطلب الانتقال دواء مناسبا ونتائج قابلة للتكرار وسمية مقبولة وتجارب بشرية تثبت الأمان والفائدة لفئات محددة. ويشرح المعهد الوطني للسرطان أن العلاجات الموجهة تحتاج غالبا فحوص مؤشرات حيوية وقد تواجه مقاومة وآثارا جانبية. ولا تكفي طفرة باف لوصفة علاجية. وينبغي مناقشة الرعاية المثبتة والتجارب المعتمدة مع فريق الأورام، لا تغييرها بسبب عنوان بحثي. [المصدر · www.cancer.gov (3)](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [المصدر · www.cancer.gov (4)](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
       "url": "https://www.nature.com/articles/s41586-026-11197-w"
     },
     {
-      "label": "المصدر · www.cancer.gov",
+      "label": "وصف المرجع بالإنجليزية · National Cancer Institute: targeted cancer therapy",
       "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies"
     },
     {
-      "label": "المصدر · www.cancer.gov",
+      "label": "وصف المرجع بالإنجليزية · National Cancer Institute: cancer clinical trials",
       "url": "https://www.cancer.gov/about-cancer/treatment/clinical-trials"
     }
   ],

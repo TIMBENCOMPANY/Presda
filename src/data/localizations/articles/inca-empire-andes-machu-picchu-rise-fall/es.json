@@ -28,7 +28,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/inca-empire-andean-civilization.webp",
     "alt": "Recreación histórica editorial de un gobernante inca ante terrazas andinas, edificios de piedra y caminos de montaña; no es el retrato literal de un soberano concreto"
@@ -627,20 +627,6 @@
     {
       "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594",
       "label": "UNESCO: renovación anual del puente Q’eswachaka"
-    }
-  ],
-  "faq": [
-    {
-      "question": "¿De qué trata este artículo de PRESDA?",
-      "answer": "Caminos cruzaban pasos de montaña, cuerdas anudadas registraban riquezas y andenes alimentaban un imperio. Descubre cómo los incas gobernaron los Andes y por qué su caída fue mucho más que una batalla."
-    },
-    {
-      "question": "¿A qué categoría pertenece este artículo?",
-      "answer": "Este artículo forma parte de la sección de Historia de PRESDA."
-    },
-    {
-      "question": "¿Quién publicó este artículo?",
-      "answer": "El equipo editorial de PRESDA publicó «Imperio inca: cómo los Andes sostuvieron un mundo sobre las nubes» en PRESDA."
     }
   ]
 }

@@ -32,7 +32,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-29",
-  "updatedAt": "2026-09-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dutch-empire-europe-slave-trade-netherlands.png",
     "alt": "Reconstitution éditoriale d'un navire marchand néerlandais et du port d'Amsterdam à l'époque impériale néerlandaise"
@@ -187,46 +187,6 @@
       "text": "QUESTIONS FRÉQUEMMENT POSÉES"
     },
     {
-      "type": "paragraph",
-      "text": "**La VOC était-elle le gouvernement néerlandais ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Non. La VOC était une société à charte, mais les États généraux lui accordaient le pouvoir de conclure des traités, de construire des forts, de nommer des fonctionnaires et de faire la guerre. Son autorité pouvait donc ressembler à celle d’un gouvernement tout en restant soumise aux directeurs et aux actionnaires de la compagnie."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Que s'est-il passé dans les îles Banda ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "En 1621, la VOC a eu recours à la force militaire après que les communautés bandanaises ont résisté à son monopole sur les épices. De nombreuses personnes ont été tuées, expulsées ou réduites en esclavage, et les îles ont été réorganisées en plantations de muscade gardées. L’événement est un exemple central de violence coloniale à l’ère de la VOC."
-    },
-    {
-      "type": "paragraph",
-      "text": "**L'Empire néerlandais dépendait-il de l'esclavage ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Oui. Le travail des personnes asservies soutenait les plantations, les ménages, les ports et les opérations des entreprises dans l'Atlantique, au Cap, en Asie du Sud et en Asie du Sud-Est. La WIC a transporté des esclaves africains, tandis que la VOC et les autorités coloniales ont également réduit en esclavage et déplacé des personnes dans le monde de l’océan Indien."
-    },
-    {
-      "type": "paragraph",
-      "text": "**La Nouvelle-Amsterdam était-elle la même chose que New York ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "La Nouvelle-Amsterdam était la colonie néerlandaise de Manhattan, en Nouvelle-Néerlande. L'Angleterre s'en empara en 1664 et la rebaptisa New York. L'influence hollandaise est restée visible dans les noms, l'architecture et les archives, mais la colonie est devenue anglaise dans le cadre des traités ultérieurs."
-    },
-    {
-      "type": "paragraph",
-      "text": "**Quand l'Empire néerlandais a-t-il pris fin ?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Il n’y avait pas de fin unique. La VOC a disparu en 1799, la domination coloniale directe s'est étendue au XIXe siècle, l'Indonésie est devenue indépendante en 1949 et le Suriname en 1975, tandis que les Pays-Bas ont conservé les territoires des Caraïbes dans le cadre de modifications constitutionnelles."
-    },
-    {
       "type": "heading",
       "text": "SOURCES ET LECTURES COMPLÉMENTAIRES"
     },
@@ -266,7 +226,7 @@
     },
     {
       "label": "Nationaal Archief : histoire coloniale néerlandaise",
-      "url": "https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/nederlandse-koloniale-geschiedenis"
+      "url": "https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/koloniale-geschiedenis"
     }
   ],
   "faq": [

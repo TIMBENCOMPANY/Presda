@@ -30,7 +30,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-09-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/alzheimers-disease-brain-memory-loss.webp",
     "alt": "Illustration éditoriale conceptuelle d'un homme plus âgé tenant une photo de famille, avec des scènes de disparition d'une vie derrière lui ; une illustration de la perte de mémoire, pas un portrait documentaire d'un patient"
@@ -549,20 +549,6 @@
     {
       "label": "NIH/NIA : soutien aux soignants",
       "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself"
-    }
-  ],
-  "faq": [
-    {
-      "question": "De quoi parle cet article PRESDA ?",
-      "answer": "La maladie d’Alzheimer modifie le cerveau bien avant que la vie quotidienne ne commence à se détériorer. Au cœur de la science de la perte de mémoire, les limites des nouveaux traitements et les liens humains qui comptent encore."
-    },
-    {
-      "question": "À quelle catégorie appartient cette histoire ?",
-      "answer": "Cette histoire fait partie de la couverture scientifique de PRESDA."
-    },
-    {
-      "question": "Qui a publié cet article ?",
-      "answer": "ALZHEIMER : QUE SE PASSE-T-IL LORSQUE LE CERVEAU COMMENCE À VOUS OUBLIER ? a été publié par PRESDA Editorial sur PRESDA."
     }
   ],
   "headlineHighlights": {

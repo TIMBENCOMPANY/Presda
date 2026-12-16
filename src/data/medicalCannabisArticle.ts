@@ -94,7 +94,7 @@ export const medicalCannabisArticle: Article = {
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210365s023lbl.pdf"
     },
     {
-      "name": "FDA",
+      "name": "FDA, regulation of cannabis and CBD products",
       "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd"
     },
     {
@@ -110,23 +110,23 @@ export const medicalCannabisArticle: Article = {
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK618045/"
     },
     {
-      "name": "CDC",
+      "name": "CDC, cannabis questions and answers",
       "url": "https://www.cdc.gov/cannabis/faq/"
     },
     {
-      "name": "CDC",
+      "name": "CDC, cannabis and mental health",
       "url": "https://www.cdc.gov/cannabis/health-effects/mental-health.html"
     },
     {
-      "name": "FDA",
+      "name": "FDA, cannabis during pregnancy and breastfeeding",
       "url": "https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding"
     },
     {
-      "name": "FDA",
+      "name": "FDA, cannabis products and safety evidence",
       "url": "https://www.fda.gov/consumers/consumer-updates/what-you-need-know-and-what-were-working-find-out-about-products-containing-cannabis-or-cannabis"
     },
     {
-      "name": "CDC",
+      "name": "CDC, cannabis and driving",
       "url": "https://www.cdc.gov/cannabis/health-effects/driving.html"
     },
     {

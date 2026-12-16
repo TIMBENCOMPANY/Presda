@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Kimi Antonelli terminó la temporada 2026 de Fórmula 1 como campeón del mundo, con 442 puntos para Mercedes en el documento final de la FIA. A los 20 años ya había asegurado el título antes de Abu Dabi. El logro no necesita confundirse con ganar la última carrera, en la que acabó tercero. [Fuente · www.fia.com](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf) [Fuente · www.fia.com](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf)"
+      "text": "Kimi Antonelli terminó la temporada 2026 de Fórmula 1 como campeón del mundo, con 442 puntos para Mercedes en el documento final de la FIA. A los 20 años ya había asegurado el título antes de Abu Dabi. El logro no necesita confundirse con ganar la última carrera, en la que acabó tercero. [Fuente · www.fia.com (1)](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf) [Fuente · www.fia.com (2)](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf)"
     },
     {
       "type": "heading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El título se decidió en el Gran Premio de Ciudad de México el 1 de noviembre de 2026. El informe de la FIA, publicado el día 2, confirmó que el tercer puesto le dio su primer campeonato y el récord de campeón más joven de la historia. No necesitaba ganar la carrera: sumar los puntos suficientes también es disciplina de campeón. [Fuente · www.fia.com](https://www.fia.com/news/f1-antonelli-crowned-f1s-youngest-world-champion-verstappen-wins-mexico-city)"
+      "text": "El título se decidió en el Gran Premio de Ciudad de México el 1 de noviembre de 2026. El informe de la FIA, publicado el día 2, confirmó que el tercer puesto le dio su primer campeonato y el récord de campeón más joven de la historia. No necesitaba ganar la carrera: sumar los puntos suficientes también es disciplina de campeón. [Fuente · www.fia.com (6)](https://www.fia.com/news/f1-antonelli-crowned-f1s-youngest-world-champion-verstappen-wins-mexico-city)"
     },
     {
       "type": "subheading",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La tabla final de la FIA sitúa a Antonelli con 442 puntos, delante de Max Verstappen, 341, y George Russell, 294. La ficha de F1 registra diez victorias, dieciocho podios y siete poles de Gran Premio en veintitrés carreras. Su victoria en Sprint pertenece a otra categoría: sumarla a los triunfos de Gran Premio inflaría el total. [Fuente · www.fia.com](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf) [Fuente · www.formula1.com](https://www.formula1.com/en/drivers/kimi-antonelli)"
+      "text": "La tabla final de la FIA sitúa a Antonelli con 442 puntos, delante de Max Verstappen, 341, y George Russell, 294. La ficha de F1 registra diez victorias, dieciocho podios y siete poles de Gran Premio en veintitrés carreras. Su victoria en Sprint pertenece a otra categoría: sumarla a los triunfos de Gran Premio inflaría el total. [Fuente · www.fia.com (1)](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf) [Fuente · www.formula1.com](https://www.formula1.com/en/drivers/kimi-antonelli)"
     },
     {
       "type": "heading",
@@ -127,7 +127,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La clasificación final de Abu Dabi, emitida por la FIA el 6 de diciembre a las 22:45, coloca primero a Verstappen, segundo a Oscar Piastri y tercero a Antonelli. El documento del campeonato llegó a las 22:55. Los registros finales prevalecen sobre previas y comentarios iniciales. La ilustración también es conceptual, no prueba de una entrega concreta. [Fuente · www.fia.com](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf)"
+      "text": "La clasificación final de Abu Dabi, emitida por la FIA el 6 de diciembre a las 22:45, coloca primero a Verstappen, segundo a Oscar Piastri y tercero a Antonelli. El documento del campeonato llegó a las 22:55. Los registros finales prevalecen sobre previas y comentarios iniciales. La ilustración también es conceptual, no prueba de una entrega concreta. [Fuente · www.fia.com (2)](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf)"
     },
     {
       "type": "heading",
@@ -140,11 +140,11 @@
   ],
   "sources": [
     {
-      "label": "Fuente · www.fia.com",
+      "label": "Referencia en inglés · FIA: final championship points, Abu Dhabi, document 64, 6 December 2026",
       "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf"
     },
     {
-      "label": "Fuente · www.fia.com",
+      "label": "Referencia en inglés · FIA: final Abu Dhabi race classification, document 63, 6 December 2026",
       "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf"
     },
     {
@@ -160,7 +160,7 @@
       "url": "https://www.formula1.com/en/drivers/kimi-antonelli"
     },
     {
-      "label": "Fuente · www.fia.com",
+      "label": "Referencia en inglés · FIA: youngest champion confirmed in Mexico City, 2 November 2026",
       "url": "https://www.fia.com/news/f1-antonelli-crowned-f1s-youngest-world-champion-verstappen-wins-mexico-city"
     },
     {

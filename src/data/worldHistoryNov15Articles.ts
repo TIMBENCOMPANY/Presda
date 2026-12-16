@@ -381,11 +381,11 @@ export const worldHistoryNov15Articles: Article[] = [
         "url": "https://whc.unesco.org/en/list/715/"
       },
       {
-        "name": "Source · whc.unesco.org",
+        "name": "UNESCO World Heritage listing 222",
         "url": "https://whc.unesco.org/en/glossary/222"
       },
       {
-        "name": "Source · whc.unesco.org",
+        "name": "UNESCO World Heritage maps",
         "url": "https://whc.unesco.org/en/list/1453/maps/"
       }
     ],

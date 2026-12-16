@@ -12,22 +12,23 @@ import { toCategorySlug } from "@/lib/categories";
 import { siteUrl } from "@/lib/seo";
 
 const staticRouteDates: Record<string, string> = {
-  "/about/": "2026-06-26",
-  "/contact/": "2026-06-26",
-  "/authors/": "2026-06-26",
-  "/editorial-policy/": "2026-06-26",
-  "/corrections-policy/": "2026-06-26",
+  "/ai-transparency/": "2026-12-16",
+  "/about/": "2026-12-16",
+  "/contact/": "2026-12-16",
+  "/authors/": "2026-12-16",
+  "/editorial-policy/": "2026-12-16",
+  "/corrections-policy/": "2026-12-16",
   "/newsletter/": "2026-06-26",
-  "/privacy-policy/": "2026-06-26",
-  "/cookie-policy/": "2026-06-26",
-  "/terms/": "2026-06-26"
+  "/privacy-policy/": "2026-12-16",
+  "/cookie-policy/": "2026-12-16",
+  "/terms/": "2026-12-16"
 };
 
 function latestArticleUpdate(articles: ReturnType<typeof getPublishedArticles>) {
   return articles.reduce((latest, article) => {
     const updated = getArticleLastUpdated(article);
     return updated > latest ? updated : latest;
-  }, "2026-06-26");
+  }, "2026-12-16");
 }
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -37,6 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/",
     "/articles/",
     "/about/",
+    "/ai-transparency/",
     "/contact/",
     "/authors/",
     "/editorial-policy/",

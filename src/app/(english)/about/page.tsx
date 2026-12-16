@@ -76,16 +76,17 @@ export default function AboutPage() {
               Stories That Shape <span className="text-[#E8C97A]">The World</span>
             </h1>
             <p className="mt-5 max-w-xl text-sm leading-6 text-[color:var(--home-muted)] sm:mt-6 sm:text-base sm:leading-7 lg:text-lg">
-              PRESDA is a modern independent digital news and media platform built for global readers, sharp context, and a premium visual reading experience.
+              PRESDA publishes news and explainers in English, French, Arabic and Spanish.
             </p>
             <p className="mt-3 max-w-xl text-sm leading-6 text-[color:var(--home-muted)] sm:text-base sm:leading-7">
-              PRESDA is independently owned and operated. Editorial responsibility rests with the Publisher &amp; Editor-in-Chief. Readers can send questions about sources, editorial decisions or corrections to contact@presda.com.
+              <span id="founder" className="block font-semibold">TIM BEN, Founder of PRESDA</span> PRESDA is independently owned and operated. Editorial responsibility rests with the Publisher &amp; Editor-in-Chief. Readers can send questions about sources, editorial decisions or corrections to contact@presda.com.
             </p>
             <div className="mt-6 flex flex-wrap gap-3 sm:mt-8">
               <Link href="/articles/" className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#FF1A1A] px-4 py-3 font-display text-[11px] font-extrabold uppercase tracking-wide text-white shadow-[0_18px_42px_rgba(196,0,25,0.24)] transition hover:brightness-110 sm:w-auto sm:px-5 sm:text-xs">
                 Read PRESDA
                 <ArrowRight className="h-4 w-4" strokeWidth={1.5} />
               </Link>
+              <Link href="/ai-transparency/" className="inline-flex min-h-11 items-center text-sm underline">How PRESDA uses AI</Link>
               <Link href="/editorial-policy/" className="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-[color:var(--home-border)] px-4 py-3 font-display text-[11px] font-extrabold uppercase tracking-wide text-[color:var(--home-text)] transition hover:border-[#FF1A1A] hover:text-[#FF1A1A] sm:w-auto sm:px-5 sm:text-xs">
                 Editorial Standards
               </Link>

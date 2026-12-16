@@ -33,7 +33,7 @@ export default function AuthorsPage() {
             PRESDA Authors
           </h1>
           <p className="mt-4 max-w-3xl text-sm leading-7 text-[color:var(--home-muted)] sm:mt-5 sm:text-base">
-            Meet the editorial team and contributor desks behind PRESDA reporting, explainers, and analysis.
+            PRESDA Editorial and PRESDA Sport are shared bylines. A byline identifies the publishing desk. It does not certify individual or clinical review. <Link href="/about/#founder" className="underline">TIM BEN founded PRESDA.</Link> See <Link href="/ai-transparency/" className="underline">how AI assists production</Link>.
           </p>
         </header>
 

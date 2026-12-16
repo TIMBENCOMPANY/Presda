@@ -37,7 +37,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Au 27 octobre 2026, la mission conjointe de l’Agence spatiale européenne et de l’agence japonaise JAXA approche de Mercure, sans encore occuper ses orbites scientifiques définitives. Les mises à jour d’ESA prévoient la capture le 21 novembre 2026, la séparation des deux orbiteurs les 9 et 10 décembre, puis les opérations scientifiques régulières à partir d’avril 2027. Ce sont des étapes prévues, pas des réussites déjà acquises. [Source: www.esa.int](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury)"
+      "text": "Au 27 octobre 2026, la mission conjointe de l’Agence spatiale européenne et de l’agence japonaise JAXA approche de Mercure, sans encore occuper ses orbites scientifiques définitives. Les mises à jour d’ESA prévoient la capture le 21 novembre 2026, la séparation des deux orbiteurs les 9 et 10 décembre, puis les opérations scientifiques régulières à partir d’avril 2027. Ce sont des étapes prévues, pas des réussites déjà acquises. [Source: www.esa.int (1)](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury)"
     },
     {
       "type": "heading",
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "BepiColombo transporte le Mercury Planetary Orbiter européen, ou MPO, et le Mercury Magnetospheric Orbiter japonais, nommé Mio. MPO étudiera la surface, la composition et l’intérieur de la planète ; Mio, son environnement magnétique et le plasma alentour. Deux observatoires permettent d’examiner différentes parties d’un système en interaction, au lieu de demander à un seul engin de tout mesurer depuis une seule position. [Source: science.nasa.gov](https://science.nasa.gov/mission/bepicolombo/)"
+      "text": "BepiColombo transporte le Mercury Planetary Orbiter européen, ou MPO, et le Mercury Magnetospheric Orbiter japonais, nommé Mio. MPO étudiera la surface, la composition et l’intérieur de la planète ; Mio, son environnement magnétique et le plasma alentour. Deux observatoires permettent d’examiner différentes parties d’un système en interaction, au lieu de demander à un seul engin de tout mesurer depuis une seule position. [Source: science.nasa.gov (2)](https://science.nasa.gov/mission/bepicolombo/)"
     },
     {
       "type": "subheading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La liste des instruments d’ESA comprend des systèmes d’imagerie, des spectromètres, un altimètre laser, un magnétomètre et une expérience de radioscience. Leurs mesures peuvent relier la forme du terrain à ses matériaux, à la gravité et aux propriétés magnétiques. Une photographie montre une structure ; un ensemble coordonné de mesures permet de tester des explications sur sa formation. [Source: www.esa.int](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet)"
+      "text": "La liste des instruments d’ESA comprend des systèmes d’imagerie, des spectromètres, un altimètre laser, un magnétomètre et une expérience de radioscience. Leurs mesures peuvent relier la forme du terrain à ses matériaux, à la gravité et aux propriétés magnétiques. Une photographie montre une structure ; un ensemble coordonné de mesures permet de tester des explications sur sa formation. [Source: www.esa.int (4)](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet)"
     },
     {
       "type": "heading",
@@ -97,7 +97,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Mercure possède un noyau métallique inhabituellement grand, une surface cratérisée et une exosphère ténue plutôt qu’une atmosphère épaisse. NASA décrit des températures de surface atteignant environ 430 °C au soleil et descendant vers moins 180 °C la nuit. Il s’agit des conditions du sol planétaire, pas d’une température identique pour chaque composant des sondes. [Source: science.nasa.gov](https://science.nasa.gov/mercury/facts/)"
+      "text": "Mercure possède un noyau métallique inhabituellement grand, une surface cratérisée et une exosphère ténue plutôt qu’une atmosphère épaisse. NASA décrit des températures de surface atteignant environ 430 °C au soleil et descendant vers moins 180 °C la nuit. Il s’agit des conditions du sol planétaire, pas d’une température identique pour chaque composant des sondes. [Source: science.nasa.gov (6)](https://science.nasa.gov/mercury/facts/)"
     },
     {
       "type": "subheading",
@@ -138,11 +138,11 @@
   ],
   "sources": [
     {
-      "label": "Source: www.esa.int",
+      "label": "Référence en anglais · ESA: latest arrival updates",
       "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
     },
     {
-      "label": "Source: science.nasa.gov",
+      "label": "Référence en anglais · NASA: BepiColombo mission overview",
       "url": "https://science.nasa.gov/mission/bepicolombo/"
     },
     {
@@ -150,7 +150,7 @@
       "url": "https://www.jaxa.jp/projects/sas/bepi/index_j.html"
     },
     {
-      "label": "Source: www.esa.int",
+      "label": "Référence en anglais · ESA: mission factsheet",
       "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet"
     },
     {
@@ -158,7 +158,7 @@
       "url": "https://www.aee.gob.es/Noticias/2026/septiembre/bepi-colombo.html"
     },
     {
-      "label": "Source: science.nasa.gov",
+      "label": "Référence en anglais · NASA: Mercury facts",
       "url": "https://science.nasa.gov/mercury/facts/"
     }
   ],

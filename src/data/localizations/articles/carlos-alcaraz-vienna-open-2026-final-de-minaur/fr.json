@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Carlos Alcaraz a remporté l’Erste Bank Open 2026 à Vienne le 1er novembre, en battant Alex de Minaur 6–1, 6–4. Le compte rendu officiel confirme le résultat, une finale de 87 minutes et son premier titre dans l’épreuve. La deuxième tête de série a terminé sa semaine sans perdre un set. [Source: www.erstebank-open.com](https://www.erstebank-open.com/en/news/storys/alcaraz-gewinnt-erste-bank-open-2026)"
+      "text": "Carlos Alcaraz a remporté l’Erste Bank Open 2026 à Vienne le 1er novembre, en battant Alex de Minaur 6–1, 6–4. Le compte rendu officiel confirme le résultat, une finale de 87 minutes et son premier titre dans l’épreuve. La deuxième tête de série a terminé sa semaine sans perdre un set. [Source: www.erstebank-open.com (1)](https://www.erstebank-open.com/en/news/storys/alcaraz-gewinnt-erste-bank-open-2026)"
     },
     {
       "type": "heading",
@@ -53,11 +53,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Alcaraz avait atteint sa première finale viennoise en battant Daniil Medvedev 6–4, 7–6(2), le 31 octobre. Ce résultat officiel rappelle qu’il avait déjà négocié un jeu décisif face à un ancien vainqueur à Vienne. Ne perdre aucun set ne signifie pas que chaque manche de la semaine ait été facile. [Source: www.erstebank-open.com](https://www.erstebank-open.com/en/news/storys/alcaraz-schlaegt-medvedev)"
+      "text": "Alcaraz avait atteint sa première finale viennoise en battant Daniil Medvedev 6–4, 7–6(2), le 31 octobre. Ce résultat officiel rappelle qu’il avait déjà négocié un jeu décisif face à un ancien vainqueur à Vienne. Ne perdre aucun set ne signifie pas que chaque manche de la semaine ait été facile. [Source: www.erstebank-open.com (2)](https://www.erstebank-open.com/en/news/storys/alcaraz-schlaegt-medvedev)"
     },
     {
       "type": "paragraph",
-      "text": "De Minaur avait obtenu l’autre place en finale en battant la première tête de série Alexander Zverev 6–4, 1–6, 7–6(4). Son parcours a empêché une finale entre les deux premières têtes de série. Le futur finaliste disposait donc d’une victoire majeure de son côté du tableau, au-delà de son rôle dans le score final. [Source: www.erstebank-open.com](https://www.erstebank-open.com/en/news/storys/de-minaur-crasht-traumfinale)"
+      "text": "De Minaur avait obtenu l’autre place en finale en battant la première tête de série Alexander Zverev 6–4, 1–6, 7–6(4). Son parcours a empêché une finale entre les deux premières têtes de série. Le futur finaliste disposait donc d’une victoire majeure de son côté du tableau, au-delà de son rôle dans le score final. [Source: www.erstebank-open.com (3)](https://www.erstebank-open.com/en/news/storys/de-minaur-crasht-traumfinale)"
     },
     {
       "type": "heading",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La présence d’Alcaraz était elle-même un ajout tardif : les organisateurs avaient annoncé son entrée le 15 octobre. Sa seule participation précédente à Vienne remontait à 2021. Cinq ans plus tard, son retour s’est conclu par un premier titre. Ce tournoi ajouté tardivement a ainsi pris une place particulière dans sa saison, avec un sacre sans set perdu. [Source: www.erstebank-open.com](https://www.erstebank-open.com/en/news/storys/carlos-alcaraz-kommt-nach-wien)"
+      "text": "La présence d’Alcaraz était elle-même un ajout tardif : les organisateurs avaient annoncé son entrée le 15 octobre. Sa seule participation précédente à Vienne remontait à 2021. Cinq ans plus tard, son retour s’est conclu par un premier titre. Ce tournoi ajouté tardivement a ainsi pris une place particulière dans sa saison, avec un sacre sans set perdu. [Source: www.erstebank-open.com (5)](https://www.erstebank-open.com/en/news/storys/carlos-alcaraz-kommt-nach-wien)"
     },
     {
       "type": "heading",
@@ -86,15 +86,15 @@
   ],
   "sources": [
     {
-      "label": "Source: www.erstebank-open.com",
+      "label": "Référence en anglais · Erste Bank Open, official final report (1 November 2026)",
       "url": "https://www.erstebank-open.com/en/news/storys/alcaraz-gewinnt-erste-bank-open-2026"
     },
     {
-      "label": "Source: www.erstebank-open.com",
+      "label": "Référence en anglais · Erste Bank Open, Alcaraz–Medvedev semi-final report",
       "url": "https://www.erstebank-open.com/en/news/storys/alcaraz-schlaegt-medvedev"
     },
     {
-      "label": "Source: www.erstebank-open.com",
+      "label": "Référence en anglais · Erste Bank Open, De Minaur–Zverev semi-final report",
       "url": "https://www.erstebank-open.com/en/news/storys/de-minaur-crasht-traumfinale"
     },
     {
@@ -102,7 +102,7 @@
       "url": "https://www.atptour.com/en/news/what-is-the-2026-atp-tour-calendar/"
     },
     {
-      "label": "Source: www.erstebank-open.com",
+      "label": "Référence en anglais · Erste Bank Open, entry announcement (15 October 2026)",
       "url": "https://www.erstebank-open.com/en/news/storys/carlos-alcaraz-kommt-nach-wien"
     }
   ],

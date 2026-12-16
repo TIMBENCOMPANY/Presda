@@ -52,7 +52,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les dinosaures sont apparus au Trias, il y a plus de 230 millions d’années. Les dinosaures non aviens ont disparu à la fin du Crétacé, il y a environ 66 millions d’années, une limite associée aux [indices de l’impact de Chicxulub](https://www.usgs.gov/centers/geology-geophysics-and-geochemistry-science-center/science/chicxulub-impact-event). Les dinosaures ont donc existé pendant plus de 160 millions d’années avant la catastrophe qui a transformé la Terre."
+      "text": "Les dinosaures sont apparus au Trias, il y a plus de 230 millions d’années. Les dinosaures non aviens ont disparu à la fin du Crétacé, il y a environ 66 millions d’années, une limite associée aux [indices de l’impact de Chicxulub](https://www.usgs.gov/chicxulub-impact-event). Les dinosaures ont donc existé pendant plus de 160 millions d’années avant la catastrophe qui a transformé la Terre."
     },
     {
       "type": "paragraph",
@@ -874,7 +874,7 @@
     },
     {
       "label": "USGS : événement d’impact de Chicxulub",
-      "url": "https://www.usgs.gov/centers/geology-geophysics-and-geochemistry-science-center/science/chicxulub-impact-event"
+      "url": "https://www.usgs.gov/chicxulub-impact-event"
     },
     {
       "label": "Science : Archaeopteryx et les origines des oiseaux",

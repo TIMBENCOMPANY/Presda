@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La mort d’une étoile ne laisse pas forcément une scène vide et simple. Autour de la naine blanche J1328−1450, des astronomes ont identifié deux anneaux gazeux de débris distincts. Annoncée par l’ESO le 27 octobre 2026, cette découverte révèle une architecture singulière de vestiges planétaires. Le mystère concerne sa persistance, plutôt que l’existence du signal lumineux. [Source: www.eso.org](https://www.eso.org/public/news/eso2613/)"
+      "text": "La mort d’une étoile ne laisse pas forcément une scène vide et simple. Autour de la naine blanche J1328−1450, des astronomes ont identifié deux anneaux gazeux de débris distincts. Annoncée par l’ESO le 27 octobre 2026, cette découverte révèle une architecture singulière de vestiges planétaires. Le mystère concerne sa persistance, plutôt que l’existence du signal lumineux. [Source: www.eso.org (1)](https://www.eso.org/public/news/eso2613/)"
     },
     {
       "type": "heading",
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les chercheurs ont utilisé X-shooter sur le Very Large Telescope de l’ESO, au Chili. Un spectrographe sépare la lumière selon ses longueurs d’onde et permet d’étudier composition et mouvement. Le gaz qui s’approche et celui qui s’éloigne contribuent différemment au profil d’une raie d’émission. Lire ce profil ressemble à distinguer les notes d’un accord : le motif révèle davantage qu’une simple luminosité globale. [Source: www.eso.org](https://www.eso.org/public/teles-instr/paranal-observatory/vlt/vlt-instr/x-shooter/)"
+      "text": "Les chercheurs ont utilisé X-shooter sur le Very Large Telescope de l’ESO, au Chili. Un spectrographe sépare la lumière selon ses longueurs d’onde et permet d’étudier composition et mouvement. Le gaz qui s’approche et celui qui s’éloigne contribuent différemment au profil d’une raie d’émission. Lire ce profil ressemble à distinguer les notes d’un accord : le motif révèle davantage qu’une simple luminosité globale. [Source: www.eso.org (3)](https://www.eso.org/public/teles-instr/paranal-observatory/vlt/vlt-instr/x-shooter/)"
     },
     {
       "type": "paragraph",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une naine blanche est le noyau compact laissé lorsqu’une étoile comparable au Soleil expulse ses couches externes. Elle reste chaude et lumineuse en se refroidissant progressivement, même si la fusion durable qui alimentait sa vie antérieure a cessé. Le guide stellaire de la NASA explique pourquoi le mot morte désigne une étape d’évolution, et non l’extinction immédiate de toute lumière. [Source: science.nasa.gov](https://science.nasa.gov/universe/stars/types/)"
+      "text": "Une naine blanche est le noyau compact laissé lorsqu’une étoile comparable au Soleil expulse ses couches externes. Elle reste chaude et lumineuse en se refroidissant progressivement, même si la fusion durable qui alimentait sa vie antérieure a cessé. Le guide stellaire de la NASA explique pourquoi le mot morte désigne une étape d’évolution, et non l’extinction immédiate de toute lumière. [Source: science.nasa.gov (5)](https://science.nasa.gov/universe/stars/types/)"
     },
     {
       "type": "heading",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les deux anneaux présentent des différences chimiques : le magnésium est bien plus présent dans l’anneau interne. Les chercheurs envisagent des corps de compositions différentes ou des couches distinctes d’un corps disloqué. Les objets survivants proposés n’ont pas été photographiés directement. Leur existence et leurs dimensions estimées relèvent donc de l’inférence, et de nouvelles observations doivent éprouver le modèle. [Source: www.eso.org](https://www.eso.org/public/news/eso2613/)"
+      "text": "Les deux anneaux présentent des différences chimiques : le magnésium est bien plus présent dans l’anneau interne. Les chercheurs envisagent des corps de compositions différentes ou des couches distinctes d’un corps disloqué. Les objets survivants proposés n’ont pas été photographiés directement. Leur existence et leurs dimensions estimées relèvent donc de l’inférence, et de nouvelles observations doivent éprouver le modèle. [Source: www.eso.org (1)](https://www.eso.org/public/news/eso2613/)"
     },
     {
       "type": "heading",
@@ -77,7 +77,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les systèmes planétaires peuvent subsister sous des formes transformées après l’évolution de leur étoile. Les observations Webb de WD 1856 b présentées par la NASA concernent un autre système à naine blanche, avec une planète géante survivante. Il s’agit d’un autre objet et d’autres preuves. Ces études rendent l’avenir des systèmes planétaires observable, sans résoudre le sort précis de chaque monde. [Source: science.nasa.gov](https://science.nasa.gov/missions/webb/nasas-webb-studies-how-planet-survived-death-of-its-star/)"
+      "text": "Les systèmes planétaires peuvent subsister sous des formes transformées après l’évolution de leur étoile. Les observations Webb de WD 1856 b présentées par la NASA concernent un autre système à naine blanche, avec une planète géante survivante. Il s’agit d’un autre objet et d’autres preuves. Ces études rendent l’avenir des systèmes planétaires observable, sans résoudre le sort précis de chaque monde. [Source: science.nasa.gov (6)](https://science.nasa.gov/missions/webb/nasas-webb-studies-how-planet-survived-death-of-its-star/)"
     },
     {
       "type": "paragraph",
@@ -90,7 +90,7 @@
   ],
   "sources": [
     {
-      "label": "Source: www.eso.org",
+      "label": "Référence en anglais · ESO: composition and proposed surviving bodies",
       "url": "https://www.eso.org/public/news/eso2613/"
     },
     {
@@ -98,7 +98,7 @@
       "url": "https://warwick.ac.uk/news/pressreleases/astronomers-spot-unique/"
     },
     {
-      "label": "Source: www.eso.org",
+      "label": "Référence en anglais · ESO: X-shooter instrument",
       "url": "https://www.eso.org/public/teles-instr/paranal-observatory/vlt/vlt-instr/x-shooter/"
     },
     {
@@ -106,11 +106,11 @@
       "url": "https://www.nature.com/articles/s41550-026-03004-3"
     },
     {
-      "label": "Source: science.nasa.gov",
+      "label": "Référence en anglais · NASA: types of stars and white dwarfs",
       "url": "https://science.nasa.gov/universe/stars/types/"
     },
     {
-      "label": "Source: science.nasa.gov",
+      "label": "Référence en anglais · NASA: Webb studies WD 1856 b",
       "url": "https://science.nasa.gov/missions/webb/nasas-webb-studies-how-planet-survived-death-of-its-star/"
     }
   ],

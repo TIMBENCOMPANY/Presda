@@ -1,13 +1,14 @@
 /** @type {import('next').NextConfig} */
-import { contentSecurityPolicy } from "./config/content-security-policy.mjs";
+import { releasePolicy } from "./config/content-security-policy.mjs";
 import { readFile } from "node:fs/promises";
 
+const account = JSON.parse(await readFile(new URL("./config/adsense-account.json", import.meta.url), "utf8"));
 const securityHeaders = [
   {
     key: "Content-Security-Policy",
     value: contentSecurityPolicy({
-      adsensePrepared: process.env.ADSENSE_CSP_PREPARED === "true",
-      cmpPrepared: process.env.GOOGLE_CMP_ENABLED === "true"
+      adsensePrepared: account.servingEnabled === true && process.env.ADSENSE_CSP_PREPARED === "true",
+      cmpPrepared: account.servingEnabled === true && process.env.GOOGLE_CMP_ENABLED === "true"
     })
   },
   {

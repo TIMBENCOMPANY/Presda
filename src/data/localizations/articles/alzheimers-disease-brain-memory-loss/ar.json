@@ -30,7 +30,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-09-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/alzheimers-disease-brain-memory-loss.webp",
     "alt": "رسم توضيحي تحريري مفاهيمي لرجل كبير السن يحمل صورة عائلية، وخلفه مشاهد باهتة من حياته؛ رسم توضيحي لفقدان الذاكرة، وليس صورة وثائقية للمريض"
@@ -549,20 +549,6 @@
     {
       "label": "المعاهد الوطنية للصحة/NIA: دعم مقدمي الرعاية",
       "url": "https://www.nia.nih.gov/health/alzheimers-caregiving/alzheimers-caregiving-caring-yourself"
-    }
-  ],
-  "faq": [
-    {
-      "question": "ما هو موضوع مقالة PRESDA هذه؟",
-      "answer": "يغيّر مرض الزهايمر الدماغ قبل أن تضطرب الحياة اليومية بوقت طويل. نظرة إلى علم فقدان الذاكرة وحدود العلاجات الجديدة والروابط الإنسانية التي تظل مهمة."
-    },
-    {
-      "question": "إلى أي فئة تنتمي هذه القصة؟",
-      "answer": "هذه القصة جزء من تغطية PRESDA العلمية."
-    },
-    {
-      "question": "من نشر هذا المقال؟",
-      "answer": "مرض الزهايمر: ماذا يحدث عندما يبدأ الدماغ في نسيانك؟ تم نشره بواسطة هيئة تحرير PRESDA على PRESDA."
     }
   ],
   "headlineHighlights": {

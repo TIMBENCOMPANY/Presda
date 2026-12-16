@@ -19,7 +19,7 @@ export default function EditorialPolicyPage() {
         {
           title: "Accuracy",
           body: [
-            "PRESDA aims to publish accurate, fair, and clearly presented journalism. We verify facts before publication and update stories when important new information becomes available.",
+            "PRESDA aims to publish accurate, fair, and clearly presented journalism. A report should distinguish what a document establishes from our interpretation. When facts change, the original publication date remains part of the record.",
             "When facts are uncertain or still developing, our coverage should make that uncertainty clear to readers."
           ]
         },
@@ -27,13 +27,13 @@ export default function EditorialPolicyPage() {
           title: "Sourcing",
           body: [
             "PRESDA relies on official records, direct statements, credible news organizations, expert context, public data, and clearly attributed sources.",
-            "Anonymous or sensitive sourcing is handled with care and should be used only when it adds meaningful public value."
+            "A press release establishes what an organization says. Independent evidence is needed to evaluate a disputed claim. A private-life rumor repeated by several outlets may still come from a single source."
           ]
         },
         {
           title: "Fact-Checking",
           body: [
-            "Editorial review covers claims, dates, names, numbers, quotes, context, and source reliability before publication.",
+            "Check a figure against the original table, including its date, units and population. For a study, identify the design and limitations. A reported association alone cannot show causation.",
             "Opinion, analysis, speculation, and reported fact should be clearly separated so readers understand what is known and what is interpretation."
           ]
         },
@@ -51,7 +51,7 @@ export default function EditorialPolicyPage() {
             "Readers can report potential errors by contacting contact@presda.com.",
             "Meaningful corrections are reviewed and handled according to the PRESDA corrections policy."
           ],
-          links: [{ href: "/corrections-policy/", label: "Corrections Policy" }]
+          links: [{ href: "/ai-transparency/", label: "AI and translation policy" }, { href: "/corrections-policy/", label: "Corrections Policy" }]
         }
       ]}
     />

@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Une comparaison de référence trouve environ 98,8 % de lettres identiques dans les séquences alignées de l’humain et du chimpanzé. Ce chiffre correspond à 100 % moins 1,23 % de substitutions. Un pourcentage de gènes communs ou une comparaison de chromosomes entiers répond à une autre question. La distinction devient cruciale quand les espèces sont plus éloignées. [Source: www.nature.com](https://www.nature.com/articles/nature04072)"
+      "text": "Une comparaison de référence trouve environ 98,8 % de lettres identiques dans les séquences alignées de l’humain et du chimpanzé. Ce chiffre correspond à 100 % moins 1,23 % de substitutions. Un pourcentage de gènes communs ou une comparaison de chromosomes entiers répond à une autre question. La distinction devient cruciale quand les espèces sont plus éloignées. [Source: www.nature.com (1)](https://www.nature.com/articles/nature04072)"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un alignement place côte à côte les séquences correspondantes et mesure l’identité des positions comparables. Insertions, délétions, copies supplémentaires et réarrangements changent la part qu’on peut aligner. L’orthologie cherche plutôt si deux gènes descendent du même gène ancestral. En correspondance un à un, chaque espèce possède une copie correspondante selon les règles de l’étude. [Source: www.nature.com](https://www.nature.com/articles/nature04072)"
+      "text": "Un alignement place côte à côte les séquences correspondantes et mesure l’identité des positions comparables. Insertions, délétions, copies supplémentaires et réarrangements changent la part qu’on peut aligner. L’orthologie cherche plutôt si deux gènes descendent du même gène ancestral. En correspondance un à un, chaque espèce possède une copie correspondante selon les règles de l’étude. [Source: www.nature.com (1)](https://www.nature.com/articles/nature04072)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’étude du génome du gorille a estimé à environ 1,75 % la divergence humain-gorille, soit environ 98,25 % d’identité selon cette mesure. Certaines régions racontent une histoire différente : une variante ancestrale peut persister après plusieurs séparations et se répartir différemment chez les descendants. Dans l’ensemble, humains et chimpanzés restent plus proches entre eux que du gorille. [Source: www.nature.com](https://www.nature.com/articles/nature10842)"
+      "text": "L’étude du génome du gorille a estimé à environ 1,75 % la divergence humain-gorille, soit environ 98,25 % d’identité selon cette mesure. Certaines régions racontent une histoire différente : une variante ancestrale peut persister après plusieurs séparations et se répartir différemment chez les descendants. Dans l’ensemble, humains et chimpanzés restent plus proches entre eux que du gorille. [Source: www.nature.com (2)](https://www.nature.com/articles/nature10842)"
     },
     {
       "type": "heading",
@@ -126,7 +126,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Environ 60 % des gènes codant des protéines chez le poulet avaient un équivalent humain unique dans l’étude du consortium. Cette fraction de gènes du poulet ne se compare pas directement aux 98,8 % de lettres identiques entre humain et chimpanzé. Les deux résultats renseignent sur la parenté à des échelles différentes. [Source: www.nature.com](https://www.nature.com/articles/nature03154)"
+      "text": "Environ 60 % des gènes codant des protéines chez le poulet avaient un équivalent humain unique dans l’étude du consortium. Cette fraction de gènes du poulet ne se compare pas directement aux 98,8 % de lettres identiques entre humain et chimpanzé. Les deux résultats renseignent sur la parenté à des échelles différentes. [Source: www.nature.com (5)](https://www.nature.com/articles/nature03154)"
     },
     {
       "type": "heading",
@@ -134,7 +134,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le génome de l’arabette révèle à la fois des gènes conservés chez les eucaryotes et des familles caractéristiques des plantes. Des mécanismes anciens contribuent à organiser l’ADN et au fonctionnement cellulaire. Un pourcentage universel masquerait la différence entre cet héritage commun et des séquences aux histoires très différentes. [Source: www.nature.com](https://www.nature.com/articles/35048692)"
+      "text": "Le génome de l’arabette révèle à la fois des gènes conservés chez les eucaryotes et des familles caractéristiques des plantes. Des mécanismes anciens contribuent à organiser l’ADN et au fonctionnement cellulaire. Un pourcentage universel masquerait la différence entre cet héritage commun et des séquences aux histoires très différentes. [Source: www.nature.com (6)](https://www.nature.com/articles/35048692)"
     },
     {
       "type": "paragraph",
@@ -163,11 +163,11 @@
   ],
   "sources": [
     {
-      "label": "Source: www.nature.com",
+      "label": "Référence en anglais · Chimpanzee genome consortium",
       "url": "https://www.nature.com/articles/nature04072"
     },
     {
-      "label": "Source: www.nature.com",
+      "label": "Référence en anglais · Gorilla genome study",
       "url": "https://www.nature.com/articles/nature10842"
     },
     {
@@ -179,11 +179,11 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2680341/"
     },
     {
-      "label": "Source: www.nature.com",
+      "label": "Référence en anglais · Chicken genome consortium",
       "url": "https://www.nature.com/articles/nature03154"
     },
     {
-      "label": "Source: www.nature.com",
+      "label": "Référence en anglais · Arabidopsis Genome Initiative",
       "url": "https://www.nature.com/articles/35048692"
     },
     {

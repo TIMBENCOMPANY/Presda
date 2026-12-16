@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/depression-what-happens-in-the-brain.webp",
     "alt": "Ilustración divulgativa de un cerebro dividido que compara patrones del estado de ánimo, el estrés y las conexiones como metáfora de la depresión"
@@ -380,7 +380,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Existe evidencia de que la actividad física regular mejora los síntomas depresivos en muchas personas, aunque no debe presentarse como una cura universal."
+      "text": "Una revisión de 218 estudios aleatorizados indica que el ejercicio puede aliviar los síntomas depresivos. La confianza en las estimaciones varió y a menudo fue baja. Prevenir la aparición de depresión es una cuestión distinta. [Revisión de ensayos sobre ejercicio](https://pubmed.ncbi.nlm.nih.gov/38355154/)"
     },
     {
       "type": "paragraph",
@@ -420,7 +420,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Otros tratamientos, entre ellos la ketamina o la esketamina en contextos clínicos autorizados, también forman parte de la atención actual a determinados pacientes con depresión."
+      "text": "En Estados Unidos, la FDA ha autorizado la esketamina nasal para adultos con depresión resistente al tratamiento. La ketamina está autorizada como anestésico. Su uso para la depresión queda fuera de la indicación aprobada. Ambas requieren evaluación y seguimiento especializados. [Ficha de la FDA](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/211243s016lbl.pdf) [La FDA sobre la ketamina](https://www.fda.gov/drugs/news-events-human-drugs/understanding-current-use-ketamine-emerging-areas-therapeutic-interest-06272024)"
     },
     {
       "type": "paragraph",

@@ -28,7 +28,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-09-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/pablo-escobar-medellin-cartel-wealth-rise-fall.webp",
     "alt": "Reconstrucción editorial cinematográfica de Pablo Escobar mirando una ciudad colombiana desde la terraza de una hacienda; no es una fotografía de archivo ni una escena documentada"
@@ -707,20 +707,6 @@
     {
       "label": "Universidad Nacional de Colombia: diseño del memorial",
       "url": "https://medellin.unal.edu.co/noticias/2468-arquitectos-de-la-sede-disenaron-el-parque-memorial-que-sustituira-al-edificio-monaco.html"
-    }
-  ],
-  "faq": [
-    {
-      "question": "¿De qué trata este artículo de PRESDA?",
-      "answer": "La cocaína convirtió a Pablo Escobar en multimillonario. La corrupción y el terror le ayudaron a desafiar a las instituciones colombianas. Detrás de las mansiones y los mitos hay violencia política, pérdidas civiles y consecuencias que perduraron tras su muerte."
-    },
-    {
-      "question": "¿A qué categoría pertenece este artículo?",
-      "answer": "Este artículo forma parte de la sección Mundo de PRESDA."
-    },
-    {
-      "question": "¿Quién publicó este artículo?",
-      "answer": "PABLO ESCOBAR: CÓMO UN IMPERIO DE LA DROGA LO ENRIQUECIÓ HASTA DESAFIAR AL ESTADO fue publicado por PRESDA Editorial en PRESDA."
     }
   ]
 }

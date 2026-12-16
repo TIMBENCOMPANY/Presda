@@ -28,7 +28,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-09-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/muhammad-ali-fighter-bigger-than-boxing.webp",
     "alt": "Montaje editorial conceptual de Muhammad Ali con bata y guantes de boxeo, imágenes de la época de los derechos civiles y La Meca; combina etapas de su vida y no es una única fotografía histórica"
@@ -711,20 +711,6 @@
     {
       "label": "PBS: noticia del fallecimiento y anuncio de la familia",
       "url": "https://www.pbs.org/newshour/amp/nation/muhammad-ali-died-from-septic-shock-family-spokesman-says"
-    }
-  ],
-  "faq": [
-    {
-      "question": "¿De qué trata este artículo de PRESDA?",
-      "answer": "Ganó títulos mundiales, perdió años de plenitud deportiva por negarse a ser reclutado para Vietnam, abrazó el islam, desafió públicamente a Estados Unidos y se convirtió en uno de los deportistas más reconocidos de la historia. Los combates más importantes de Muhammad Ali no siempre se libraron sobre un cuadrilátero."
-    },
-    {
-      "question": "¿A qué categoría pertenece esta historia?",
-      "answer": "Esta historia forma parte de la cobertura de Deportes de PRESDA."
-    },
-    {
-      "question": "¿Quién publicó este artículo?",
-      "answer": "MUHAMMAD ALI: EL LUCHADOR QUE FUE MUCHO MÁS QUE UN BOXEADOR fue publicado por PRESDA Editorial en PRESDA."
     }
   ]
 }

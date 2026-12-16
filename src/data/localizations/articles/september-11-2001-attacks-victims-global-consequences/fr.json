@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le matin du 11 septembre 2001, des voyageurs prennent l’avion, des employés rejoignent leur bureau et la journée de travail commence. Dix-neuf terroristes d’Al-Qaïda détournent quatre avions de ligne. Ces attentats coordonnés tuent 2 977 personnes, sans compter les auteurs, à New York, au Pentagone et à bord du vol 93 en Pennsylvanie. [Source · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Source · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs)"
+      "text": "Le matin du 11 septembre 2001, des voyageurs prennent l’avion, des employés rejoignent leur bureau et la journée de travail commence. Dix-neuf terroristes d’Al-Qaïda détournent quatre avions de ligne. Ces attentats coordonnés tuent 2 977 personnes, sans compter les auteurs, à New York, au Pentagone et à bord du vol 93 en Pennsylvanie. [Source · www.911memorial.org (1)](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Source · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs)"
     },
     {
       "type": "paragraph",
@@ -95,7 +95,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Dans le vol United Airlines 93, des appels téléphoniques informent passagers et équipage des autres attentats. Ils résistent aux pirates de l’air. L’avion s’écrase vers 10 h 03 près de Shanksville, dans le comté de Somerset, en Pennsylvanie, tuant 40 passagers et membres d’équipage. Les sources établissent leur résistance, sans autoriser des dialogues inventés ni la certitude d’une reprise du cockpit. [Source · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Source · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
+      "text": "Dans le vol United Airlines 93, des appels téléphoniques informent passagers et équipage des autres attentats. Ils résistent aux pirates de l’air. L’avion s’écrase vers 10 h 03 près de Shanksville, dans le comté de Somerset, en Pennsylvanie, tuant 40 passagers et membres d’équipage. Les sources établissent leur résistance, sans autoriser des dialogues inventés ni la certitude d’une reprise du cockpit. [Source · www.911memorial.org (1)](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Source · www.nps.gov](https://www.nps.gov/flni/learn/historyculture/september-11-2001-timeline.htm)"
     },
     {
       "type": "heading",
@@ -107,7 +107,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les 2 983 noms inscrits au mémorial de New York comprennent aussi les six morts de l’attentat du World Trade Center du 26 février 1993. Ce total commémoratif ne révise donc pas le bilan de 2001. Les décès ultérieurs associés aux maladies liées aux expositions relèvent encore d’une autre catégorie. [Source · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs) [Source · www.911memorial.org](https://www.911memorial.org/visit/memorial/about-memorial) [Source · www.cdc.gov](https://www.cdc.gov/WTC/conditions.html)"
+      "text": "Les 2 983 noms inscrits au mémorial de New York comprennent aussi les six morts de l’attentat du World Trade Center du 26 février 1993. Ce total commémoratif ne révise donc pas le bilan de 2001. Les décès ultérieurs associés aux maladies liées aux expositions relèvent encore d’une autre catégorie. [Source · 911memorial.org](https://911memorial.org/digital-learning-experience-faqs) [Source · www.911memorial.org (12)](https://www.911memorial.org/visit/memorial/about-memorial) [Source · www.cdc.gov](https://www.cdc.gov/WTC/conditions.html)"
     },
     {
       "type": "heading",
@@ -155,7 +155,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Mémoriaux, objets personnels, témoignages et archives officielles conservent des preuves de nature différente. Un objet éclaire une vie, un relevé de vol établit une séquence et une enquête publique évalue des institutions. Ces sources se complètent sans se remplacer et permettent de dépasser les seules images les plus connues. [Source · www.911memorial.org](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Source · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
+      "text": "Mémoriaux, objets personnels, témoignages et archives officielles conservent des preuves de nature différente. Un objet éclaire une vie, un relevé de vol établit une séquence et une enquête publique évalue des institutions. Ces sources se complètent sans se remplacer et permettent de dépasser les seules images les plus connues. [Source · www.911memorial.org (1)](https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top) [Source · www.911commission.gov](https://www.911commission.gov/report/911Report.pdf)"
     },
     {
       "type": "paragraph",
@@ -164,7 +164,7 @@
   ],
   "sources": [
     {
-      "label": "Source · www.911memorial.org",
+      "label": "Référence en anglais · National September 11 Memorial & Museum: events of the day",
       "url": "https://www.911memorial.org/learn/resources/911-primer/module-1-events-day?stream=top"
     },
     {
@@ -208,7 +208,7 @@
       "url": "https://www.pentagonmemorial.org/frequently-asked-questions/"
     },
     {
-      "label": "Source · www.911memorial.org",
+      "label": "Référence en anglais · National September 11 Memorial & Museum: the memorial and its 2,983 names",
       "url": "https://www.911memorial.org/visit/memorial/about-memorial"
     }
   ],

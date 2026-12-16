@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "L’horloge biologique permet à l’organisme d’anticiper le jour et la nuit. Les rythmes circadiens sont des cycles produits de l’intérieur, d’une durée proche de 24 heures. Ils influencent sommeil, vigilance, température, hormones et métabolisme. Leur horaire peut évoluer, mais changer de fuseau ou de travail ne remet pas instantanément tout le corps à l’heure. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      "text": "L’horloge biologique permet à l’organisme d’anticiper le jour et la nuit. Les rythmes circadiens sont des cycles produits de l’intérieur, d’une durée proche de 24 heures. Ils influencent sommeil, vigilance, température, hormones et métabolisme. Leur horaire peut évoluer, mais changer de fuseau ou de travail ne remet pas instantanément tout le corps à l’heure. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov (2)](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
     },
     {
       "type": "heading",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le noyau suprachiasmatique, situé dans l’hypothalamus, coordonne une grande partie de cette organisation temporelle. Il reçoit des informations lumineuses provenant de la rétine. Le foie et d’autres organes possèdent aussi leurs propres horloges. Ce noyau ressemble davantage à un chef d’orchestre qu’à un interrupteur contrôlant directement chaque événement cellulaire. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      "text": "Le noyau suprachiasmatique, situé dans l’hypothalamus, coordonne une grande partie de cette organisation temporelle. Il reçoit des informations lumineuses provenant de la rétine. Le foie et d’autres organes possèdent aussi leurs propres horloges. Ce noyau ressemble davantage à un chef d’orchestre qu’à un interrupteur contrôlant directement chaque événement cellulaire. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · pubmed.ncbi.nlm.nih.gov (3)](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
     },
     {
       "type": "table",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Dans les cellules des mammifères, CLOCK et BMAL1 contribuent à activer des gènes comme PER et CRY. Leurs produits s’accumulent puis freinent une partie du processus ; leur dégradation permet ensuite un nouveau cycle. Ces boucles moléculaires interagissent avec de nombreux autres gènes. Une activité rythmique peut ainsi persister sans indication horaire extérieure, tout en restant sensible à l’environnement. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      "text": "Dans les cellules des mammifères, CLOCK et BMAL1 contribuent à activer des gènes comme PER et CRY. Leurs produits s’accumulent puis freinent une partie du processus ; leur dégradation permet ensuite un nouveau cycle. Ces boucles moléculaires interagissent avec de nombreux autres gènes. Une activité rythmique peut ainsi persister sans indication horaire extérieure, tout en restant sensible à l’environnement. [Source · pubmed.ncbi.nlm.nih.gov (3)](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
     },
     {
       "type": "heading",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La lumière est un synchroniseur majeur : elle contribue à aligner les rythmes internes sur le jour extérieur. Son effet dépend de l’heure, de l’intensité, de la durée et du spectre lumineux. Une lumière vespérale peut retarder l’horloge dans certaines conditions. Cela ne revient pas à déclarer tout écran nocif : l’exposition totale et les activités qui prolongent l’éveil comptent aussi. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      "text": "La lumière est un synchroniseur majeur : elle contribue à aligner les rythmes internes sur le jour extérieur. Son effet dépend de l’heure, de l’intensité, de la durée et du spectre lumineux. Une lumière vespérale peut retarder l’horloge dans certaines conditions. Cela ne revient pas à déclarer tout écran nocif : l’exposition totale et les activités qui prolongent l’éveil comptent aussi. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov (2)](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
     },
     {
       "type": "paragraph",
@@ -95,7 +95,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le modèle à deux processus distingue le rythme circadien de la pression homéostatique de sommeil, qui augmente généralement pendant l’éveil et diminue pendant le sommeil. Leur interaction influence l’endormissement et la vigilance. Une personne fatiguée peut retrouver temporairement de l’éveil sous l’effet circadien. Une grasse matinée ne suffit donc pas à effacer un horaire régulièrement perturbé. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/26762182/)"
+      "text": "Le modèle à deux processus distingue le rythme circadien de la pression homéostatique de sommeil, qui augmente généralement pendant l’éveil et diminue pendant le sommeil. Leur interaction influence l’endormissement et la vigilance. Une personne fatiguée peut retrouver temporairement de l’éveil sous l’effet circadien. Une grasse matinée ne suffit donc pas à effacer un horaire régulièrement perturbé. [Source · pubmed.ncbi.nlm.nih.gov (4)](https://pubmed.ncbi.nlm.nih.gov/26762182/)"
     },
     {
       "type": "heading",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le prix Nobel de physiologie ou médecine 2017 a récompensé Jeffrey C. Hall, Michael Rosbash et Michael W. Young pour leurs découvertes sur les mécanismes moléculaires des rythmes circadiens. Leurs travaux chez la drosophile ont montré comment des protéines règlent leur propre production. Des principes sont communs aux horloges humaines, mais les mécanismes des insectes et des mammifères ne sont pas identiques. [Source · www.nobelprize.org](https://www.nobelprize.org/prizes/medicine/2017/summary/) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
+      "text": "Le prix Nobel de physiologie ou médecine 2017 a récompensé Jeffrey C. Hall, Michael Rosbash et Michael W. Young pour leurs découvertes sur les mécanismes moléculaires des rythmes circadiens. Leurs travaux chez la drosophile ont montré comment des protéines règlent leur propre production. Des principes sont communs aux horloges humaines, mais les mécanismes des insectes et des mammifères ne sont pas identiques. [Source · www.nobelprize.org](https://www.nobelprize.org/prizes/medicine/2017/summary/) [Source · pubmed.ncbi.nlm.nih.gov (3)](https://pubmed.ncbi.nlm.nih.gov/27990019/)"
     },
     {
       "type": "heading",
@@ -111,11 +111,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le chronotype décrit les préférences horaires de sommeil et d’activité. Âge, gènes et environnement y contribuent ; être du soir n’est ni de la paresse ni automatiquement une maladie. Un conflit durable avec les horaires imposés peut toutefois poser problème. Travail posté et voyages rapides peuvent diminuer la vigilance. Les associations avec des maladies chroniques ne prouvent pas que l’horloge en soit l’unique cause. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
+      "text": "Le chronotype décrit les préférences horaires de sommeil et d’activité. Âge, gènes et environnement y contribuent ; être du soir n’est ni de la paresse ni automatiquement une maladie. Un conflit durable avec les horaires imposés peut toutefois poser problème. Travail posté et voyages rapides peuvent diminuer la vigilance. Les associations avec des maladies chroniques ne prouvent pas que l’horloge en soit l’unique cause. [Source · nigms.nih.gov](https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms) [Source · www.nhlbi.nih.gov (2)](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders)"
     },
     {
       "type": "paragraph",
-      "text": "L’évaluation peut s’appuyer sur l’histoire du sommeil, un agenda et, si nécessaire, l’actigraphie ou d’autres examens. Une montre connectée ne pose pas seule un diagnostic. Des horaires réguliers et une lumière bien programmée peuvent aider, mais le traitement dépend du trouble. Mélatonine et luminothérapie nécessitent de considérer horaire, contre-indications et interactions ; aucun dosage ou calendrier ne convient universellement. [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders) [Source · www.nhlbi.nih.gov](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment)"
+      "text": "L’évaluation peut s’appuyer sur l’histoire du sommeil, un agenda et, si nécessaire, l’actigraphie ou d’autres examens. Une montre connectée ne pose pas seule un diagnostic. Des horaires réguliers et une lumière bien programmée peuvent aider, mais le traitement dépend du trouble. Mélatonine et luminothérapie nécessitent de considérer horaire, contre-indications et interactions ; aucun dosage ou calendrier ne convient universellement. [Source · www.nhlbi.nih.gov (2)](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders) [Source · www.nhlbi.nih.gov (6)](https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment)"
     },
     {
       "type": "paragraph",
@@ -128,15 +128,15 @@
       "url": "https://nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms"
     },
     {
-      "label": "Source · www.nhlbi.nih.gov",
+      "label": "Référence en anglais · NHLBI: Circadian rhythm disorders",
       "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders"
     },
     {
-      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "label": "Référence en anglais · Takahashi, 2017: Mammalian circadian clock",
       "url": "https://pubmed.ncbi.nlm.nih.gov/27990019/"
     },
     {
-      "label": "Source · pubmed.ncbi.nlm.nih.gov",
+      "label": "Référence en anglais · Borbély and colleagues, 2016: Two-process sleep regulation",
       "url": "https://pubmed.ncbi.nlm.nih.gov/26762182/"
     },
     {
@@ -144,7 +144,7 @@
       "url": "https://www.nobelprize.org/prizes/medicine/2017/summary/"
     },
     {
-      "label": "Source · www.nhlbi.nih.gov",
+      "label": "Référence en anglais · NHLBI: Treatment of circadian rhythm disorders",
       "url": "https://www.nhlbi.nih.gov/health/circadian-rhythm-disorders/treatment"
     }
   ],

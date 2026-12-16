@@ -2,7 +2,7 @@ import { getPublishedArticles } from "@/data/articles";
 import { fromCategorySlug } from "@/lib/categories";
 import { getAuthorProfiles } from "@/lib/authors";
 
-const staticPaths = new Set(["/", "/articles/", "/about/", "/contact/", "/authors/", "/editorial-policy/", "/corrections-policy/", "/newsletter/", "/trending/", "/privacy-policy/", "/cookie-policy/", "/terms/"]);
+const staticPaths = new Set(["/", "/articles/", "/about/", "/ai-transparency/", "/contact/", "/authors/", "/editorial-policy/", "/corrections-policy/", "/newsletter/", "/trending/", "/privacy-policy/", "/cookie-policy/", "/terms/"]);
 export function isEnglishPage(path: string) {
   if (staticPaths.has(path)) return true;
   const articleSlug = path.match(/^\/articles\/([^/]+)\/$/)?.[1];

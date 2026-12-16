@@ -37,7 +37,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-28",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ethiopian-emperor-receiving-tribute.png",
     "alt": "Ilustración editorial de un emperador etíope recibiendo homenaje en una corte de las tierras altas ricamente decorada"
@@ -177,15 +177,7 @@
     },
     {
       "type": "heading",
-      "text": "PREGUNTAS FRECUENTES"
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Era Aksum el mismo estado que el Imperio etíope?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "No. Aksum era un antiguo reino centrado en el norte de Etiopía y Eritrea. El Imperio etíope surgió a través de dinastías medievales y modernas posteriores, conservando importantes conexiones religiosas, culturales y políticas con Aksum."
+      "text": "La ascendencia reivindicada por la dinastía salomónica"
     },
     {
       "type": "paragraph",
@@ -194,30 +186,6 @@
     {
       "type": "paragraph",
       "text": "La dinastía reclamó esta ascendencia a través de la historia de Menelik I. Era una importante tradición real y fuente de legitimidad, pero los historiadores no tratan la genealogía como un hecho histórico establecido."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Qué pasó en Adwa?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "El 1 de marzo de 1896, el ejército etíope de Menelik II derrotó a la fuerza invasora de Italia. La victoria obligó a Italia a reconocer la independencia de Etiopía y se convirtió en un símbolo importante de la resistencia africana al colonialismo europeo."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Fue colonizada Etiopía?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Italia ocupó Etiopía de 1936 a 1941 y empleó armas químicas y brutales medidas de contrainsurgencia. La ocupación fue relativamente breve y encontró resistencia, pero decir que Etiopía nunca fue colonizada borra este período."
-    },
-    {
-      "type": "paragraph",
-      "text": "**¿Cuándo terminó el Imperio Etíope?**"
-    },
-    {
-      "type": "paragraph",
-      "text": "El Derg depuso a Haile Selassie en 1974 y abolió la monarquía en 1975. El gobierno militar continuó hasta 1991, pero el sistema político imperial terminó con la revolución."
     }
   ],
   "sources": [
@@ -254,7 +222,7 @@
       "url": "https://history.state.gov/historicaldocuments/frus1936v03/d85"
     },
     {
-      "label": "Biblioteca del Congreso: estudio de país de Etiopía",
+      "label": "Biblioteca del Congreso, perfil de Etiopía, abril de 2005",
       "url": "https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf"
     }
   ],

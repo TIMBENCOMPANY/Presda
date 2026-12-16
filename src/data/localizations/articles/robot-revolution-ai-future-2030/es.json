@@ -33,7 +33,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-10",
-  "updatedAt": "2026-09-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/robot-revolution-ai-future-2030.webp",
     "alt": "Ciudad futurista cinematográfica con un robot humanoide, vehículos autónomos y robots de reparto que ilustran cómo la IA podría mejorar la vida cotidiana para 2030."
@@ -900,20 +900,6 @@
     {
       "label": "Foro Económico Mundial: Informe sobre el Futuro del Empleo 2025",
       "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
-    }
-  ],
-  "faq": [
-    {
-      "question": "¿De qué trata este artículo de PRESDA?",
-      "answer": "La IA empieza a salir de las pantallas y entrar en el mundo físico. Desde los coches autónomos y los robots humanoides hasta la medicina, las fábricas, la agricultura y el hogar, la siguiente fase de la inteligencia artificial podría transformar la vida diaria antes de lo que muchos esperan."
-    },
-    {
-      "question": "¿A qué categoría pertenece esta historia?",
-      "answer": "Esta historia forma parte de la cobertura de PRESDA sobre inteligencia artificial."
-    },
-    {
-      "question": "¿Quién publicó este artículo?",
-      "answer": "«La revolución de los robots: cómo la IA podría cambiar la vida cotidiana para 2030» fue publicado por PRESDA Editorial en PRESDA."
     }
   ]
 }

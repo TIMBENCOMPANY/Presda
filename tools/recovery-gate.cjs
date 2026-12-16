@@ -1,0 +1,80 @@
+// Deterministic checks only. A green result is never evidence of a human review.
+const fs = require('node:fs')
+const crypto = require('node:crypto')
+const assert = require('node:assert/strict')
+const baseline = require('../config/recovery-baseline.json')
+const hash = x => crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex')
+const canonical = path => 'https://presda.com'+path
+const date = value => /^\d{4}-\d{2}-\d{2}$/.test(value) &&
+  !isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0,10) === value
+
+function validateEdition(row) {
+  const {url, title, seo, description, published, updated, refs, alt, image} = row
+  for (const v of [title,seo,description,alt,image]) assert.ok(v?.trim(),url+' missing metadata')
+  assert.ok(date(published) && date(updated) && published<=updated,url+' invalid dates')
+  assert.ok(refs.length,url+' missing references')
+  const urls=new Set(), labels=new Set()
+  for (const {name,label,url:href} of refs) {
+    const text=(name??label)?.trim()
+    assert.ok(text && !labels.has(text),url+' ambiguous reference '+text)
+    labels.add(text)
+    const u=new URL(href,'https://presda.com/')
+    assert.ok(u.protocol==='https:' && !u.username && !u.password && !urls.has(u.href),url+' invalid or repeated URL '+href)
+    urls.add(u.href)
+  }
+}
+
+function gate(){
+  require('./register-typescript.cjs')
+  const { getPublishedArticles } = require('../src/data/articles.ts')
+  const { publishedTranslations, getLanguageAlternates, translationRoutes } = require('../src/lib/i18n/registry.ts')
+  const { languageDestination } = require('../src/lib/i18n/routing.ts')
+  const { getAdSenseAccountConfig } = require('../src/lib/adsenseAccountConfig.ts')
+  const account = require('../config/adsense-account.json')
+  const ads = getAdSenseAccountConfig({...process.env,ADSENSE_ENABLED:'true',GOOGLE_CMP_ENABLED:'true'})
+  assert.equal(account.clientId,'ca-pub-5518078159259141')
+  assert.equal(account.servingEnabled,false,'Recovery advertising lock')
+  assert.ok(!ads.enabled && !ads.cmpEnabled && !ads.manualSlotId)
+  assert.equal(fs.readFileSync('public/ads.txt','utf8').trim(),'google.com, pub-5518078159259141, DIRECT, f08c47fec0942fa0')
+  const articles=getPublishedArticles()
+  const translations=publishedTranslations.filter(r=>r.kind==='article')
+  const byKey=new Map(translations.map(x=>[x.locale+x.englishPath,x]))
+  const editions=[], issues=[]
+  assert.deepEqual(articles.map(x=>x.slug).sort(),Object.keys(baseline).sort(),'Recovery freeze: preserve all baseline slugs. New articles require release review.')
+  assert.equal(articles.length*3,translations.length)
+  const dims=require('../src/lib/image-dimensions.generated.json')
+  for (const a of articles){
+    const original=baseline[a.slug], en='/articles/'+a.slug+'/'
+    assert.equal(original.id,a.id,en)
+    assert.equal(original.date,a.date,en+' original date')
+    assert.equal(original.cover,a.coverImage,en+' hero changed without a provenance decision')
+    assert.ok(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(a.slug),a.slug)
+    const routes={en,fr:original.fr[0],ar:original.ar[0],es:original.es[0]}
+    const expected=Object.fromEntries(Object.entries(routes).map(([k,v])=>[k,canonical(v)]))
+    expected['x-default']=canonical(en)
+    for (const [l,path] of Object.entries(routes)){
+      const record=l==='en'?null:byKey.get(l+en),url=canonical(path)
+      if(l!=='en'){
+        assert.equal(record?.path,path,url)
+        assert.equal(record.publishedAt,original[l][2]??a.date,url)
+        assert.equal(hash(record.review),original[l][1],url+' original review provenance changed')
+        assert.equal(record.image.src,a.coverImage,url+' image mismatch')
+        assert.deepEqual(record.sources.map(r=>r.url),a.references.map(r=>r.url),url+' citation mismatch')
+        if(l==='ar')assert.ok(/\p{Script=Arabic}/u.test(record.title+' '+record.description),url+' no Arabic script')
+        if(record.image.width && dims[a.coverImage] && (record.image.width!==dims[a.coverImage].width || record.image.height!==dims[a.coverImage].height))issues.push([url,'hero dimensions differ from registry'])
+      }
+      const item={url,title:record?.title??a.title,seo:record?.seoTitle??a.seoTitle,description:record?.description??a.metaDescription,
+        published:record?.publishedAt??a.date,updated:record?.updatedAt??a.lastUpdated??a.date,refs:record?.sources??a.references,alt:record?.image.alt??a.coverAlt,image:a.coverImage}
+      validateEdition(item)
+      assert.deepEqual(getLanguageAlternates(path),expected,url+' hreflang')
+      for(const [dest,target] of Object.entries(routes))assert.equal(languageDestination(path,dest,translationRoutes),target,url+' selector '+dest)
+      editions.push(item)
+    }
+  }
+  assert.equal(new Set(editions.map(x=>x.url)).size,editions.length)
+  fs.mkdirSync('.seo-cache',{recursive:true})
+  fs.writeFileSync('.seo-cache/recovery-issues.json',JSON.stringify(issues,null,2))
+  console.log('Recovery gate:',editions.length,'editions,',editions.length*4,'language destinations,',issues.length,'dimension flags')
+}
+module.exports={gate,validateEdition}
+if(require.main===module)gate()
