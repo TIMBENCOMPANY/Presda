@@ -15,6 +15,18 @@ function validateInlineLabels(url, article) {
   assert.ok(!match, url+' domain-only inline source '+match?.[0])
 }
 
+// Original titles and proper names can be intentional. Report for review only.
+function copiedInlineLabels(article, translation) {
+  const body = JSON.stringify([translation.content, translation.faq])
+  const local = new Map(translation.sources.map(r => [r.url, r.label]))
+  return article.references.flatMap(({url, name}) => {
+    if (!local.has(url) || local.get(url) === name) return []
+    const marker = JSON.stringify('['+name+']('+url+')').slice(1,-1)
+    const occurrences = body.split(marker).length - 1
+    return occurrences ? [{url, name, localized:local.get(url), occurrences}] : []
+  })
+}
+
 function validateEdition(row) {
   const {url, title, seo, description, published, updated, refs, alt, image} = row
   for (const v of [title,seo,description,alt,image]) assert.ok(v?.trim(),url+' missing metadata')
@@ -49,7 +61,7 @@ function gate(){
   const { getFeatureEvidence, getFeatureEvidenceImages } = require('../src/data/featureEvidencePhotos.ts')
   const translations=publishedTranslations.filter(r=>r.kind==='article')
   const byKey=new Map(translations.map(x=>[x.locale+x.englishPath,x]))
-  const editions=[], issues=[]
+  const editions=[], issues=[], labelChecks=[]
   assert.deepEqual(articles.map(x=>x.slug).sort(),Object.keys(baseline).sort(),'Recovery freeze: preserve all baseline slugs. New articles require release review.')
   assert.equal(articles.length*3,translations.length)
   const dims=require('../src/lib/image-dimensions.generated.json')
@@ -76,6 +88,7 @@ function gate(){
         assert.equal(hash(record.review),original[l][1],url+' original review provenance changed')
         assert.equal(record.image.src,a.coverImage,url+' image mismatch')
         assert.deepEqual(record.sources.map(r=>r.url),a.references.map(r=>r.url),url+' citation mismatch')
+        for (const finding of copiedInlineLabels(a,record)) labelChecks.push({edition:url,...finding})
         if(l==='ar')assert.ok(/\p{Script=Arabic}/u.test(record.title+' '+record.description),url+' no Arabic script')
         if(record.image.width && dims[a.coverImage] && (record.image.width!==dims[a.coverImage].width || record.image.height!==dims[a.coverImage].height))issues.push([url,'hero dimensions differ from registry'])
       }
@@ -91,7 +104,9 @@ function gate(){
   assert.equal(new Set(editions.map(x=>x.url)).size,editions.length)
   fs.mkdirSync('.seo-cache',{recursive:true})
   fs.writeFileSync('.seo-cache/recovery-issues.json',JSON.stringify(issues,null,2))
+  fs.writeFileSync('.seo-cache/inline-language-review.json',JSON.stringify(labelChecks,null,2))
+  if (labelChecks.length) console.warn(labelChecks.length+' inline citation labels need language review')
   console.log('Recovery gate:',editions.length,'editions,',editions.length*4,'language destinations,',issues.length,'dimension flags')
 }
-module.exports={gate,validateEdition,validateInlineLabels}
+module.exports={gate,validateEdition,validateInlineLabels,copiedInlineLabels}
 if(require.main===module)gate()

@@ -27,7 +27,16 @@ assert.equal(classification({error:'ENOTFOUND'}),'unresolved')
 const scrubbed=report(articleUrl,{status:200,final:'https://example.org/?ticket=test',location:'/?ticket=test'})
 assert.equal(scrubbed.final,'https://example.org/')
 assert.ok(!Object.hasOwn(scrubbed,'location'))
-const { validateEdition, validateInlineLabels } = require('./recovery-gate.cjs')
+const { validateEdition, validateInlineLabels, copiedInlineLabels } = require('./recovery-gate.cjs')
+{
+  const url='https://example.org/document_(2026)', name='Evidence for "A"'
+  const article={references:[{name,url}]}
+  const citation='['+name+']('+url+')'
+  const local={sources:[{label:'Données',url}],content:[{text:citation}],faq:[{answer:citation}]}
+  assert.equal(copiedInlineLabels(article,local)[0].occurrences,2)
+  assert.deepEqual(copiedInlineLabels(article,{...local,sources:[{label:name,url}]}),[])
+  assert.deepEqual(copiedInlineLabels(article,{...local,content:[name],faq:[]}),[])
+}
 for (const label of ['Source : example.org','Source · example.org','Fuente: example.org','المصدر: example.org',
   'Source · example.org (2)','Fuente: example.org (13)','المصدر · example.org (3)']) {
   const text = '['+label+'](https://example.org/research)'
