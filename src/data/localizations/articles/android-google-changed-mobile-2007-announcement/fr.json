@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-05",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/android-google-mobile-platform-history-editorial.jpg",
     "alt": "Illustration éditoriale conceptuelle d’une mascotte verte de type Android près d’un téléphone non identifié.",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le 23 septembre 2008, Google présenta le premier téléphone Android, le T-Mobile G1, développé avec HTC et T-Mobile. Le projet de plateforme prenait la forme d’un objet destiné au public. L’annonce plaçait aussi les développeurs et les applications au cœur du récit. L’importance historique d’Android dépasse pourtant l’apparence de ce premier appareil : le pari consistait à faire d’une base commune le support de téléphones et d’expériences variés. [Google, premier téléphone Android](https://googleblog.blogspot.com/2008/09/first-android-powered-phone.html)"
+      "text": "Le 23 septembre 2008, T-Mobile a annoncé le G1, premier téléphone sous Android. HTC en assurait la fabrication. Le récit du lancement publié par Google souligne ce qui changeait pour les développeurs. Ils pouvaient désormais concevoir leurs applications pour un appareil doté d’un écran tactile, d’un clavier physique et d’une connexion aux données mobiles. [Google, premier téléphone Android](https://googleblog.blogspot.com/2008/09/first-android-powered-phone.html)"
     },
     {
       "type": "heading",

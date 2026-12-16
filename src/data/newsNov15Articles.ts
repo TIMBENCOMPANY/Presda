@@ -1990,7 +1990,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-12-10",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -2019,7 +2019,7 @@ export const newsNov15Articles: Article[] = [
       "## The earlier cuts are a different event",
       "In December 2023, Spotify announced an approximately 17% reduction in headcount. Earlier that year it had also reorganised its podcast business. Those announcements provide historical context for a company repeatedly changing its operating model. They should not be relabelled as the 2026 round, and percentages from different years cannot simply be added because the underlying workforce changes. Nor does the December 2026 memo establish that artificial intelligence replaced each departing employee. It describes organisational choices, without supplying that causal evidence. [Spotify December 2023 headcount announcement](https://newsroom.spotify.com/2023-12-04/an-update-on-december-2023-organizational-changes/) [Spotify June 2023 podcast reorganisation](https://newsroom.spotify.com/2023-06-05/an-update-on-changes-to-spotifys-podcast-business-june-2023/)",
       "## What to watch next",
-      "The next meaningful updates are the outcome of local consultations, the final scope of the proposed 2027 changes and subsequent financial reporting. Reported subscriber and revenue growth can be tracked separately from restructuring costs. Readers should also distinguish a management target from achieved savings and a new organisational chart from improved performance. The immediate, verified news remains approximately 400 jobs cut; the consequences for products, employees and profitability will emerge over a longer period.",
+      "Two employees leaving Spotify could receive different packages. The company said regular pay would continue through the end of 2026, followed by severance averaging seven months. Local notice requirements and other factors affect the amount. A reader trying to estimate the cost of the cuts cannot simply multiply seven months of salary by the number of announced departures. [Spotify official December 9, 2026 organisational announcement](https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/)",
       "For the platform’s music side, read [Taylor Swift’s Spotify records](/articles/taylor-swift-spotify-records-2026-patient-zero/)."
     ],
     "references": [
@@ -2706,7 +2706,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-12-08",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -2729,7 +2729,7 @@ export const newsNov15Articles: Article[] = [
       "## What the 273.9 million figure measures",
       "Have I Been Pwned added its DoorDash 2026 entry on December 7. It describes receiving a collection of about 274 million unique email addresses allegedly obtained in the breach. It separately records an attacker claim about more than 300 million rows and a published sample of 6.9 million consumer rows. The large row claim belongs to the attackers; it is not an audited count of distinct victims. [Have I Been Pwned: DoorDash 2026 entry, added December 7](https://haveibeenpwned.com/Breach/DoorDash2026)",
       "### Why an address is not a person",
-      "One person can use several addresses, while a shared address may serve several people. Rows may also repeat information about the same account. Deduplicating email strings can remove exact address repeats without resolving these identity questions. No public reconciliation of the leaked dataset with unique active DoorDash customers is established here. The responsible headline keeps the measured unit visible.",
+      "Consider three hypothetical rows. Two contain the same personal email address and the third contains a shared household address. Removing the duplicate leaves two addresses. It still tells us neither how many people use them nor how many have active DoorDash accounts. The figure from Have I Been Pwned counts addresses in the material it received. [Have I Been Pwned: DoorDash 2026 entry, added December 7](https://haveibeenpwned.com/Breach/DoorDash2026)",
       "## The role of AI and the limits of attribution",
       "DoorDash attributes the access to automated AI tools. That does not demonstrate a fully autonomous attack or identify a particular model. Technical details remain limited. BleepingComputer’s December 3 reporting distinguishes a probing window of October 22 to November 25 from an established duration of successful access. DoorDash’s notice does not identify the attackers; a later group’s claim should not silently become the company’s attribution. [DoorDash: November 2026 security incident notice](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [BleepingComputer: initial disclosure, December 3, 2026](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)",
       "## Practical precautions for users",
@@ -5088,7 +5088,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-12-05",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -5109,7 +5109,7 @@ export const newsNov15Articles: Article[] = [
       "Market aggregates differ by provider, token coverage and measurement time. This article uses the supported broader description of a selloff exceeding $200 billion in reported market value and explains its limitations. A reader comparing reports should compare the same provider, the same asset universe and the same two timestamps before treating two totals as contradictory. [Axios: the December 5 crypto market-value selloff](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [CoinGecko: market capitalization methodology](https://www.coingecko.com/en/methodology)",
       "[[SIGNALS43_717]]",
       "## Market capitalization is not cash leaving",
-      "A token’s market capitalization is generally its price multiplied by its circulating supply. CoinGecko defines its global aggregate as the sum of market capitalizations of the projects it tracks. If a marginal trade sets a lower price, that price can revalue a much larger supply. The resulting decline in market value is not equivalent to every holder selling, nor to the same quantity of dollars physically leaving exchanges. [CoinGecko: market capitalization methodology](https://www.coingecko.com/en/methodology)",
+      "Suppose a token has one million units in circulation. At $10 each, its market capitalization is $10 million. If the quoted price drops to $8 and the supply stays the same, the market cap falls by $2 million. That calculation needs only two prices and a supply figure. It tells us nothing about how many units changed hands. CoinGecko adds the market values of the projects it tracks to calculate its global figure. [CoinGecko: market capitalization methodology](https://www.coingecko.com/en/methodology)",
       "### Three losses that should not be confused",
       "A mark-to-market loss is a reduction in the current value of holdings. A realized loss arises when an asset is sold below its relevant acquisition cost. A liquidation closes a leveraged position when collateral no longer satisfies the venue’s rules. Liquidation statistics measure positions closed under particular reporting methods; they are not another name for the total market-cap decline. Adding these figures together would mix different concepts and could double-count exposure.",
       "## Why security fears mattered",
@@ -19286,7 +19286,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-25",
-    "lastUpdated": "2026-11-25",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -19332,7 +19332,7 @@ export const newsNov15Articles: Article[] = [
       "The same dataset separates battery-electric, plug-in-hybrid and hybrid-electric cars. Combining them into an undefined electric total can conceal important differences in how vehicles are powered and used. It can also make one article’s percentage appear to contradict another when the regions or categories differ. For a business entering Europe, that is more than a statistical footnote: product positioning, customer expectations and service requirements depend on the actual vehicles and countries being addressed. [ACEA, November 24, 2026: January–October EU registrations, provisional data](https://www.acea.auto/files/Press_release_car_registrations_October_2026.pdf)",
       "A strong launch would connect that market research to an offer a customer can actually evaluate. The relevant comparison includes purchase or finance terms, space, daily charging, assistance features and access to repairs, not just a prototype’s headline performance. Xiaomi can use engineering and brand recognition to attract attention; earning repeat trust requires the ordinary ownership experience to support the promise. That outcome remains ahead of the company, rather than something its 2027 announcement has already demonstrated.",
       "## The practical milestones to watch next",
-      "For customers, the next meaningful announcements are the exact local models, certified specifications, usable range and charging information, complete prices, warranty terms and an operating service network. For the company, the test is whether those pieces arrive together in the markets it actually launches. Europe is not one contract, and a Germany target should not be rewritten as simultaneous sales in every European country.",
+      "A prospective buyer in Germany can put the 2027 plan to a simple test. Does the local contract name the seller, specify the version of the car and set out who handles warranty repairs? A dealer recruitment page answers none of those questions. A contract in Germany would still say little about delivery dates in France or Spain. [Xiaomi Auto: official European entry target and sales disclaimer](https://www.xiaomiauto.com/global) [Reuters, November 24, 2026, via MarketScreener: Germany target and financial context](https://uk.marketscreener.com/news/xiaomi-third-quarter-profit-falls-57-as-ev-sales-decline-ce7851dbd98af224)",
       "PRESDA’s [analysis of Toyota beyond cars](/articles/toyota-beyond-cars-woven-city-living-laboratory/) considers another attempt to build a broader mobility business. Our [guide to documented car auction prices](/articles/most-expensive-cars-auction-records/) examines a very different market and explains why a verified transaction is not the same as an estimate. Xiaomi’s European story currently belongs to the preparation stage: a stated 2027 target, concrete groundwork and important customer details still to come."
     ],
     "references": [
@@ -21528,7 +21528,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-23",
-    "lastUpdated": "2026-11-23",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -21549,7 +21549,7 @@ export const newsNov15Articles: Article[] = [
       "[[QUAD24_575]]",
       "## What NVIDIA has officially confirmed",
       "NVIDIA says its directors voted unanimously after discussions and meetings with Huang. The board’s statement says it was satisfied about his candor and ability to lead. That explains the rationale the directors chose to publish; it does not disclose the full content of their deliberations, and the announcement should not be expanded into an account of private meetings that has not been established. [NVIDIA: official reinstatement announcement, November 23](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director)",
-      "The SEC filing provides the clearest date for the formal action. It records reinstatement on November 22 and attaches the press release dated November 23. Reporting both dates avoids confusing the board’s effective decision with the day the company announced it publicly. The filing also confirms that Kress continues in her finance role following the change. [SEC: NVIDIA Form 8-K reporting November 22 reinstatement](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)",
+      "The dates are visible in two places on the Form 8-K. The first page lists November 22 as the earliest event reported. The signature page is dated November 23 and bears Colette Kress’s name as chief financial officer. The first date records when the board acted. The second tells investors when Kress signed the disclosure. [SEC: NVIDIA Form 8-K reporting November 22 reinstatement](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm)",
       "### The earlier transition was a resignation",
       "NVIDIA’s November 12 announcement said Huang had resigned as president, chief executive and director, with Kress appointed interim CEO while retaining her existing responsibilities. The board said it would consider internal and external candidates for a permanent successor. PRESDA’s earlier report on [Huang’s resignation and Kress’s interim appointment](/articles/jensen-huang-resigns-nvidia-ceo-colette-kress/) covers that first transition. [NVIDIA: November 12 CEO transition announcement](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition)",
       "The reinstatement changes that succession process. It does not mean Kress had been appointed permanently and then removed, nor does it justify describing Huang’s original departure as a dismissal when the company’s announcement called it a resignation. Titles and dates matter because they define who had formal authority during each stage.",
@@ -27230,7 +27230,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-19",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -27255,7 +27255,7 @@ export const newsNov15Articles: Article[] = [
       "The figure must not be confused with total trade, which adds exports and imports. Nor is it a trillion-dollar trade surplus, which would require subtracting imports from exports. These are different economic measures, and substituting one for another can dramatically distort a headline’s meaning.",
       "It is also not a direct measure of GDP or household income. An exported product can incorporate imported materials and components. The selling price recorded at the border is therefore not the same as the domestic value added during production, or the amount ultimately paid to workers and suppliers in South Korea.",
       "## The acceleration behind the milestone",
-      "The latest complete monthly picture available in the sources checked was October. In its November 2 release, the ministry reported October goods exports of US$115.28 billion, up 93.7% from a year earlier. Imports were US$72.78 billion, leaving a monthly trade surplus of US$42.50 billion. [MOTIR: October 2026 exports and semiconductor figures](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2773/view)",
+      "October provides a baseline for the November milestone. On November 2 the ministry reported October exports of $115.28 billion, up 93.7% year on year. Imports of $72.78 billion left a monthly surplus of $42.50 billion. [MOTIR: October 2026 exports and semiconductor figures](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2773/view)",
       "For January through October, the ministry reported cumulative exports of US$930.0 billion. That is a different time window from the November 19 trillion-dollar crossing. The figures fit a sequence of announcements, not competing estimates of the same ten-month total. Keeping the periods explicit makes the record intelligible. [MOTIR: October 2026 exports and semiconductor figures](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2773/view)",
       "The monthly data also show why a large percentage increase needs context. Year-on-year growth compares with the corresponding earlier period. It does not mean exports rose by that percentage from the previous month. Working days, product prices and the composition of shipments can all affect comparisons.",
       "## Semiconductors and the wider industrial base",
@@ -27275,9 +27275,9 @@ export const newsNov15Articles: Article[] = [
       "### A national record is not a household balance sheet",
       "The benefits of export growth depend on how business activity translates into wages, supplier income, investment and public revenue. A national record does not prove that every region, worker or small enterprise is experiencing the same improvement. Distribution is a separate question requiring separate evidence.",
       "The government’s stated interest in connecting export strength with regional activity and employment should therefore be treated as a policy objective, rather than a result already demonstrated by the trillion-dollar tally. The news is stronger when it reports both the achievement and the limits of the measure.",
-      "## What the final-year figures will add",
-      "The next monthly releases will clarify how the record developed across products and destinations. The eventual annual data will allow fuller comparisons of exports, imports and the trade balance. Readers should check whether any quoted ranking concerns goods alone, includes services or uses a different statistical basis.",
-      "As of November 19, the verified milestone is clear: provisional cumulative goods exports have crossed US$1 trillion for the first time. It is a major achievement for South Korea’s export economy. Understanding what it measures makes that achievement more meaningful, without turning it into an unsupported claim about every aspect of national prosperity."
+      "## What the November figures added",
+      "On December 1, the ministry reported that exports from January through November reached $1.05 trillion. That total includes the shipments that took the country past the trillion-dollar threshold on November 19. Adding the two figures would count most of the same exports twice. [MOTIR, November trade results published December 1](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view?bbsCdN=2)",
+      "For November alone, exports of $121.64 billion minus imports of $73.03 billion left a trade surplus of $48.61 billion. December’s shipments still have to be included before the full year can be compared with 2025. [MOTIR, November trade results published December 1](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view?bbsCdN=2)"
     ],
     "references": [
       {
@@ -27295,6 +27295,10 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "MOTIR: November 17 Incheon New Port visit",
         "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172418/view"
+      },
+      {
+        "name": "MOTIR, November trade results published December 1",
+        "url": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view?bbsCdN=2"
       }
     ],
     "relatedSlugs": [

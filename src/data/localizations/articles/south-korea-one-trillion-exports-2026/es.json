@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-19",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/south-korea-one-trillion-exports-2026.jpg",
     "alt": "Ilustración editorial facilitada de la bandera surcoreana, grúas de contenedores y un carguero ante una ciudad",
@@ -98,7 +98,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Octubre ofrece el último panorama mensual completo en las fuentes verificadas. El comunicado ministerial del 2 de noviembre recoge exportaciones de bienes de 115.280 millones de dólares, un 93,7 % más interanual. Las importaciones fueron de 72.780 millones, dejando un superávit mensual de 42.500 millones. [MOTIR · Exportaciones y cifras de semiconductores de octubre de 2026](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2773/view)"
+      "text": "Los datos de octubre permiten poner en contexto el hito de noviembre. El 2 de noviembre, el ministerio comunicó exportaciones de 115.280 millones de dólares en octubre, un 93,7 % más que un año antes. Con unas importaciones de 72.780 millones, el superávit mensual fue de 42.500 millones de dólares. [MOTIR · Exportaciones y cifras de semiconductores de octubre de 2026](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2773/view)"
     },
     {
       "type": "paragraph",
@@ -178,15 +178,15 @@
     },
     {
       "type": "heading",
-      "text": "Qué aportarán las cifras definitivas"
+      "text": "Qué aportan los datos de noviembre"
     },
     {
       "type": "paragraph",
-      "text": "Las próximas publicaciones aclararán la evolución por productos y destinos. Los datos anuales permitirán comparar exportaciones, importaciones y saldo comercial de forma más completa. Conviene comprobar si un ranking contempla solo bienes, incluye servicios o utiliza otra base estadística."
+      "text": "El 1 de diciembre, el ministerio comunicó que las exportaciones de enero a noviembre alcanzaron 1,05 billones de dólares. El total incluye los envíos con los que se superó el billón de dólares el 19 de noviembre. Sumar las dos cifras supondría contar dos veces la mayor parte de las exportaciones. [MOTIR, comercio de noviembre publicado el 1 de diciembre](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view?bbsCdN=2)"
     },
     {
       "type": "paragraph",
-      "text": "Al 19 de noviembre, el hito verificado es claro: las exportaciones provisionales acumuladas de bienes han superado por primera vez un billón de dólares. Es un gran logro para la economía exportadora surcoreana. Comprender la medida lo hace más significativo, sin convertirlo en una afirmación sin respaldo sobre toda la prosperidad nacional."
+      "text": "Solo en noviembre, las exportaciones de 121.640 millones de dólares menos las importaciones de 73.030 millones dejaron un superávit de 48.610 millones de dólares. Faltan los envíos de diciembre para poder comparar el año completo con 2025. [MOTIR, comercio de noviembre publicado el 1 de diciembre](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view?bbsCdN=2)"
     }
   ],
   "sources": [
@@ -205,6 +205,10 @@
     {
       "label": "MOTIR · Visita al nuevo puerto de Incheon el 17 de noviembre",
       "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172418/view"
+    },
+    {
+      "label": "MOTIR, comercio de noviembre publicado el 1 de diciembre",
+      "url": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view?bbsCdN=2"
     }
   ],
   "faq": [

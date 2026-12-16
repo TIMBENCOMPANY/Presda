@@ -88,7 +88,7 @@ export const newsSportNov12Articles: Article[] = [
     "category": "AI",
     "schemaType": "NewsArticle",
     "date": "2026-11-12",
-    "lastUpdated": "2026-11-12",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -111,7 +111,7 @@ export const newsSportNov12Articles: Article[] = [
       "## Privacy inside a shared home",
       "Amazon says the camera is off while docked, and an LED indicates recording. It also says footage will use Ring’s TAKE encryption. A flying camera raises a practical question about where video can be captured, even if it records only on flights. In a shared home, agreed patrol points and clear expectations for visitors matter alongside the hardware controls. The cloud processing described in the announcement also matters when considering how the system handles an interior map. [Amazon: Ring Robotics announcement](https://www.aboutamazon.com/news/devices/ring-drone-cam-rover-cam-security-robot)",
       "## Price, timing and limits",
-      "Ring specifies indoor use and warns that the drone may miss sudden or unexpected obstacles. Amazon’s January shipping date applies to the U.S. announcement. The device is suited to a short look at a selected part of a home, and its usefulness will depend on the layout and the routes residents can safely designate. [Ring Drone Cam safety documentation](https://ring.com/support/articles/ks7h3/Safety-and-compliance-information-for-the-Ring-Drone-Cam)",
+      "Amazon gave the two cameras different US shipping dates. December 16, 2026 was the date announced for the Rover Cam. The flying Drone Cam was scheduled for January 27, 2027. Ring specifies indoor use for the Drone Cam and warns that it may miss unexpected obstacles. [Amazon: Ring Robotics announcement](https://www.aboutamazon.com/news/devices/ring-drone-cam-rover-cam-security-robot) [Ring Drone Cam safety documentation](https://ring.com/support/articles/ks7h3/Safety-and-compliance-information-for-the-Ring-Drone-Cam)",
       "Related reading · [How Android changed mobile platforms](/articles/android-google-changed-mobile-2007-announcement/)."
     ],
     "references": [

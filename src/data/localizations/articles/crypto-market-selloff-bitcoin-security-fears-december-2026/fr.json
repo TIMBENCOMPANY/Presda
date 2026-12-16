@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026.jpg",
     "alt": "Montage assisté par IA : un trader inquiet, des jetons symboliques et un graphique illustratif en baisse",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La capitalisation d’un jeton correspond généralement au cours multiplié par l’offre en circulation. CoinGecko additionne les capitalisations des projets suivis pour établir son agrégat mondial. Une transaction à un cours inférieur peut revaloriser à la baisse une offre bien plus importante. Cette perte de valeur ne signifie ni que tous les détenteurs ont vendu, ni qu’autant de dollars ont quitté les plateformes. [CoinGecko · Calcul de la capitalisation](https://www.coingecko.com/en/methodology)"
+      "text": "Imaginons un million de jetons en circulation. À 10 dollars l’unité, leur capitalisation atteint 10 millions de dollars. Si le cours tombe à 8 dollars et que le nombre de jetons reste stable, la capitalisation baisse de 2 millions de dollars. Il suffit de deux cours et du nombre de jetons pour faire le calcul. On ignore toujours combien de jetons ont changé de mains. CoinGecko additionne les capitalisations des projets suivis pour obtenir son total mondial. [CoinGecko · Calcul de la capitalisation](https://www.coingecko.com/en/methodology)"
     },
     {
       "type": "subheading",

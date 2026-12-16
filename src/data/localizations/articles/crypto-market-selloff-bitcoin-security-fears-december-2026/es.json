@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026.jpg",
     "alt": "Montaje asistido por IA de un operador preocupado, monedas simbólicas y un gráfico bajista ilustrativo",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La capitalización de una moneda suele ser su precio multiplicado por la oferta circulante. CoinGecko suma las capitalizaciones de los proyectos que sigue para obtener su agregado mundial. Una operación a menor precio puede revalorizar una oferta mucho mayor. La caída resultante no significa que todos hayan vendido ni que esa misma cantidad de dólares haya abandonado las plataformas. [CoinGecko · Cálculo de la capitalización de mercado](https://www.coingecko.com/en/methodology)"
+      "text": "Supongamos que hay un millón de unidades de un criptoactivo en circulación. A 10 dólares por unidad, su capitalización es de 10 millones de dólares. Si el precio baja a 8 dólares y la cantidad en circulación sigue igual, la capitalización cae 2 millones de dólares. Para calcularlo bastan dos precios y la cantidad en circulación. Seguimos sin saber cuántas unidades cambiaron de manos. CoinGecko suma las capitalizaciones de los proyectos que sigue para obtener la cifra mundial. [CoinGecko · Cálculo de la capitalización de mercado](https://www.coingecko.com/en/methodology)"
     },
     {
       "type": "subheading",

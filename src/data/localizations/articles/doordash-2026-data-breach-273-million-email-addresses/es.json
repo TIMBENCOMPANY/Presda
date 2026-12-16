@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-08",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/doordash-2026-data-breach-273-million-email-addresses.jpg",
     "alt": "Ilustración editorial de IA de una aplicación de reparto y una alerta de ciberseguridad",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una persona puede usar varios correos y una dirección compartida puede servir a varias personas. Las filas también pueden repetir una cuenta. Eliminar direcciones idénticas no resuelve esas cuestiones de identidad. Aquí no se acredita una conciliación pública con clientes activos individuales de DoorDash. Un titular riguroso mantiene visible la unidad medida."
+      "text": "Imaginemos tres filas. Dos contienen el mismo correo personal y la tercera, una dirección compartida por una familia. Al eliminar el duplicado quedan dos direcciones. Aún no sabemos cuántas personas las usan ni cuántas tienen una cuenta activa de DoorDash. La cifra de Have I Been Pwned corresponde a las direcciones presentes en los datos que recibió. [Have I Been Pwned · Ficha de la filtración de datos de DoorDash de 2026](https://haveibeenpwned.com/Breach/DoorDash2026)"
     },
     {
       "type": "heading",

@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-19",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/south-korea-one-trillion-exports-2026.jpg",
     "alt": "Illustration éditoriale fournie du drapeau sud-coréen, de grues à conteneurs et d’un cargo devant une ville",
@@ -98,7 +98,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Dans les sources vérifiées, octobre fournit le dernier tableau mensuel complet. Le communiqué ministériel du 2 novembre chiffre les exportations de biens à 115,28 milliards de dollars, en hausse de 93,7 % sur un an. Les importations atteignent 72,78 milliards, pour un excédent mensuel de 42,50 milliards. [MOTIR · Exportations et chiffres des semi-conducteurs en octobre 2026](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2773/view)"
+      "text": "Les chiffres d’octobre permettent de situer le seuil atteint en novembre. Le 2 novembre, le ministère a annoncé des exportations de 115,28 milliards de dollars en octobre, en hausse de 93,7 % sur un an. Les importations de 72,78 milliards ont laissé un excédent mensuel de 42,50 milliards de dollars. [MOTIR · Exportations et chiffres des semi-conducteurs en octobre 2026](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2773/view)"
     },
     {
       "type": "paragraph",
@@ -178,15 +178,15 @@
     },
     {
       "type": "heading",
-      "text": "Ce qu’apporteront les chiffres annuels définitifs"
+      "text": "Ce que montrent les chiffres de novembre"
     },
     {
       "type": "paragraph",
-      "text": "Les publications suivantes préciseront l’évolution par produits et destinations. Les données annuelles permettront de comparer plus complètement exportations, importations et solde commercial. Il faudra vérifier si chaque classement porte uniquement sur les biens, inclut les services ou utilise une autre base statistique."
+      "text": "Le 1er décembre, le ministère a annoncé que les exportations de janvier à novembre atteignaient 1 050 milliards de dollars. Ce total comprend les expéditions qui avaient permis de franchir le seuil des 1 000 milliards le 19 novembre. Additionner les deux chiffres reviendrait à compter deux fois l’essentiel des exportations. [MOTIR, commerce de novembre publié le 1er décembre](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view?bbsCdN=2)"
     },
     {
       "type": "paragraph",
-      "text": "Au 19 novembre, le jalon vérifié est clair : les exportations cumulées provisoires de biens ont franchi pour la première fois 1 000 milliards de dollars. C’est une réussite majeure pour l’économie exportatrice sud-coréenne. Comprendre ce qu’elle mesure permet de l’apprécier sans y voir une preuve de prospérité dans tous les domaines."
+      "text": "Pour le seul mois de novembre, les exportations de 121,64 milliards de dollars moins les importations de 73,03 milliards donnent un excédent de 48,61 milliards de dollars. Il faudra encore intégrer les livraisons de décembre pour comparer l’année entière à 2025. [MOTIR, commerce de novembre publié le 1er décembre](https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view?bbsCdN=2)"
     }
   ],
   "sources": [
@@ -205,6 +205,10 @@
     {
       "label": "MOTIR · Visite du nouveau port d’Incheon le 17 novembre",
       "url": "https://www.motir.go.kr/kor/article/ATCL3f49a5a8c/172418/view"
+    },
+    {
+      "label": "MOTIR, commerce de novembre publié le 1er décembre",
+      "url": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2816/view?bbsCdN=2"
     }
   ],
   "faq": [
