@@ -581,7 +581,7 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "764",
     "slug": "abdel-halim-hafez-voice-legacy-historic-funeral",
-    "title": "Abdel Halim Hafez: The Voice That Moved Millions and His Historic Funeral",
+    "title": "Abdel Halim Hafez, His Songs and the 1977 Cairo Funeral",
     "seoTitle": "Abdel Halim Hafez: His Voice, Legacy and 1977 Funeral",
     "seoTitleAbsolute": true,
     "metaDescription": "Explore Abdel Halim Hafez’s songs, cinema and cultural legacy, his death in 1977 and what archival sources establish about his historic Cairo funeral.",
@@ -589,7 +589,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "Article",
     "date": "2026-12-15",
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -597,7 +597,7 @@ export const newsNov15Articles: Article[] = [
     "coverAlt": "AI-assisted historical illustration imagining a Cairo funeral procession for Abdel Halim Hafez",
     "headlineHighlights": {
       "red": "Abdel Halim Hafez",
-      "gold": "Historic Funeral"
+      "gold": "Cairo Funeral"
     },
     "tags": [
       "Abdel Halim Hafez",
@@ -30411,22 +30411,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "489",
     "slug": "72-days-andes-flight-571-survival",
-    "title": "72 DAYS IN THE ANDES: THE IMPOSSIBLE SURVIVAL",
+    "title": "Flight 571 and the 72 Days in the Andes",
     "seoTitle": "72 days in the Andes: how 16 people survived Flight 571",
     "metaDescription": "The true story of Uruguayan Air Force Flight 571, the October 1972 crash, the avalanche, the trek for help and the December rescue of 16 survivors.",
     "excerpt": "The true story of Uruguayan Air Force Flight 571, the October 1972 crash, the avalanche, the trek for help and the December rescue of 16 survivors.",
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-17",
-    "lastUpdated": "2026-11-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/72-days-andes-flight-571-survival.jpg",
     "coverAlt": "Illustration of people sheltering next to a broken aircraft fuselage in the snowy Andes",
     "headlineHighlights": {
-      "red": "72 DAYS",
-      "gold": "ANDES"
+      "red": "Flight 571",
+      "gold": "72 Days"
     },
     "tags": [
       "72 DAYS",
@@ -30590,22 +30590,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "491",
     "slug": "1904-olympic-marathon-st-louis",
-    "title": "THE 1904 OLYMPIC MARATHON: THE STRANGEST RACE EVER",
+    "title": "How Thomas Hicks Won the 1904 Olympic Marathon",
     "seoTitle": "The 1904 Olympic marathon: Hicks, Lorz and St. Louis",
     "metaDescription": "The course, heat and disputed stories behind the 1904 St. Louis Olympic marathon, from Fred Lorz’s car ride to Thomas Hicks’s official victory.",
     "excerpt": "The course, heat and disputed stories behind the 1904 St. Louis Olympic marathon, from Fred Lorz’s car ride to Thomas Hicks’s official victory.",
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-17",
-    "lastUpdated": "2026-11-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/1904-olympic-marathon-st-louis.jpg",
     "coverAlt": "Editorial recreation of runners on a dusty road during the 1904 St. Louis Olympics",
     "headlineHighlights": {
-      "red": "1904 OLYMPIC MARATHON",
-      "gold": "STRANGEST RACE"
+      "red": "Thomas Hicks",
+      "gold": "1904 Olympic Marathon"
     },
     "tags": [
       "1904 OLYMPIC MARATHON",

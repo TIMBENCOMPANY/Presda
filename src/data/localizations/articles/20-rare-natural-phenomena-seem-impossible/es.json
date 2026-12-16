@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-19",
     "terminologyChecked": true
   },
-  "title": "20 fenómenos naturales raros que parecen imposibles",
+  "title": "20 fenómenos naturales explicados, de los duendes rojos al mar luminoso",
   "seoTitle": "20 fenómenos naturales raros explicados por la ciencia",
-  "description": "Explora veinte fenómenos extraordinarios con explicaciones, lugares documentados e imágenes con licencia, desde sprites hasta el Catatumbo.",
+  "description": "¿Por qué brilla el mar y cómo se forman los duendes rojos sobre las tormentas? La ciencia de 20 fenómenos y los lugares donde se observaron.",
   "excerpt": "Explora veinte fenómenos extraordinarios con explicaciones, lugares documentados e imágenes con licencia, desde sprites hasta el Catatumbo.",
   "headlineHighlights": {
     "red": "fenómenos naturales",
-    "gold": "imposibles"
+    "gold": "mar luminoso"
   },
   "keywords": [
     "fenómenos naturales",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/phenomena-2026-premium-hero.png",
     "alt": "Ilustración editorial aprobada que combina olas luminosas y aurora. No es fotografía documental de un acontecimiento simultáneo verificado."
@@ -298,7 +298,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: oceanservice.noaa.gov",
+      "label": "NOAA, cómo se produce la bioluminiscencia",
       "url": "https://oceanservice.noaa.gov/facts/biolum.html"
     },
     {

@@ -214,21 +214,21 @@ export const premiumBatch2026Articles: Article[] = [
   {
     "id": "296",
     "slug": "20-rare-natural-phenomena-seem-impossible",
-    "title": "20 Rare Natural Phenomena That Seem Impossible",
+    "title": "20 Natural Phenomena Explained, From Red Sprites to Glowing Seas",
     "seoTitle": "20 Rare Natural Phenomena Explained With Scientific Evidence",
-    "metaDescription": "Discover 20 extraordinary natural phenomena, their science, documented locations and licensed images, from red sprites to Catatumbo lightning.",
+    "metaDescription": "How do oceans glow and what causes red sprites above thunderstorms? Explore the science behind 20 phenomena and where observers have recorded them.",
     "excerpt": "Discover 20 extraordinary natural phenomena, their science, documented locations and licensed images, from red sprites to Catatumbo lightning.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-10-19",
-    "lastUpdated": "2026-10-19",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/phenomena-2026-premium-hero.png",
     "coverAlt": "Approved editorial illustration combining luminous surf and auroral scenery. Not a documentary photograph of a verified simultaneous event.",
     "headlineHighlights": {
       "red": "Natural Phenomena",
-      "gold": "Impossible"
+      "gold": "Glowing Seas"
     },
     "tags": [
       "Natural Phenomena",

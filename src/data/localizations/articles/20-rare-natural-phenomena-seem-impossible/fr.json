@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-19",
     "terminologyChecked": true
   },
-  "title": "20 phénomènes naturels rares qui semblent impossibles",
+  "title": "20 phénomènes naturels expliqués, des sylphes rouges aux mers lumineuses",
   "seoTitle": "20 phénomènes naturels rares expliqués par la science",
-  "description": "Découvrez vingt phénomènes extraordinaires, leurs mécanismes, lieux documentés et images sous licence, des sylphes au Catatumbo.",
+  "description": "Pourquoi la mer brille-t-elle et comment naissent les sylphes rouges au-dessus des orages ? Voici 20 phénomènes et les lieux où ils ont été observés.",
   "excerpt": "Découvrez vingt phénomènes extraordinaires, leurs mécanismes, lieux documentés et images sous licence, des sylphes au Catatumbo.",
   "headlineHighlights": {
     "red": "phénomènes naturels",
-    "gold": "impossibles"
+    "gold": "mers lumineuses"
   },
   "keywords": [
     "phénomènes naturels",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/phenomena-2026-premium-hero.png",
     "alt": "Illustration éditoriale approuvée associant vagues lumineuses et aurore. Pas une photographie documentaire d’un événement simultané vérifié."
@@ -298,7 +298,7 @@
   ],
   "sources": [
     {
-      "label": "Source: oceanservice.noaa.gov",
+      "label": "NOAA, mécanisme de la bioluminescence",
       "url": "https://oceanservice.noaa.gov/facts/biolum.html"
     },
     {

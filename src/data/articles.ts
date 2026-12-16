@@ -12886,18 +12886,18 @@ export const articles: Article[] = [
   {
     "id": "085",
     "slug": "abbasid-caliphate-baghdad-islamic-golden-age",
-    "title": "ABBASID CALIPHATE: WHEN BAGHDAD BECAME THE CENTER OF THE WORLD",
+    "title": "How Translation Shaped Science in Abbasid Baghdad",
     "seoTitle": "Abbasid Caliphate: Baghdad & the Islamic Golden Age | PRESDA",
     "metaDescription": "Explore Abbasid Baghdad, the House of Wisdom, al-Khwarizmi and the Islamic Golden Age, and separate the Mongol sack of 1258 from enduring legends.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "ABBASID CALIPHATE",
-      "gold": "CENTER OF THE WORLD"
+      "red": "Translation",
+      "gold": "Abbasid Baghdad"
     },
     "excerpt": "A city of caliphs, merchants, translators and scholars brought distant traditions into conversation. How Abbasid Baghdad reshaped knowledge and why its legacy survived 1258.",
     "category": "History",
     "date": "2026-09-16",
-    "lastUpdated": "2026-09-16",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/abbasid-caliphate-baghdad-islamic-golden-age.webp",
     "coverAlt": "Editorial historical reconstruction of scholars sharing an illustrated manuscript above an imagined Abbasid Baghdad skyline",

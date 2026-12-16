@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "En el invierno de 1925, Nome necesitaba una medicina que no podía llegar por una ruta normal. La difteria amenazaba la población de Alaska; la antitoxina estaba al otro lado de aguas heladas y cientos de kilómetros de senderos. La solución fue un relevo de trineos. Los Archivos de Alaska registran 674 millas entre Nenana y Nome en 127,5 horas. Fue un logro colectivo, no el milagro de un solo perro. [Fuente: archives.alaska.gov](https://archives.alaska.gov/education/serum.html)"
+      "text": "En el invierno de 1925, Nome necesitaba una medicina que no podía llegar por una ruta normal. La difteria amenazaba la población de Alaska; la antitoxina estaba al otro lado de aguas heladas y cientos de kilómetros de senderos. La solución fue un relevo de trineos. Los Archivos de Alaska registran 674 millas entre Nenana y Nome en 127,5 horas. Fue un logro colectivo, no el milagro de un solo perro. [Archivos de Alaska, el relevo de 1925](https://archives.alaska.gov/education/serum.html)"
     },
     {
       "type": "heading",
@@ -112,7 +112,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: archives.alaska.gov",
+      "label": "Archivos de Alaska, el relevo de 1925",
       "url": "https://archives.alaska.gov/education/serum.html"
     },
     {

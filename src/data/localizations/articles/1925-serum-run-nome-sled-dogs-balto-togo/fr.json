@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Durant l’hiver 1925, Nome avait besoin d’un médicament impossible à livrer normalement. La diphtérie menaçait cette ville d’Alaska, tandis que l’antitoxine se trouvait au-delà des eaux gelées et de centaines de kilomètres de pistes. La solution fut un relais d’attelages. Les archives de l’Alaska indiquent 674 miles entre Nenana et Nome, parcourus en 127,5 heures. Une réussite collective, pas le miracle d’un seul chien. [Source: archives.alaska.gov](https://archives.alaska.gov/education/serum.html)"
+      "text": "Durant l’hiver 1925, Nome avait besoin d’un médicament impossible à livrer normalement. La diphtérie menaçait cette ville d’Alaska, tandis que l’antitoxine se trouvait au-delà des eaux gelées et de centaines de kilomètres de pistes. La solution fut un relais d’attelages. Les archives de l’Alaska indiquent 674 miles entre Nenana et Nome, parcourus en 127,5 heures. Une réussite collective, pas le miracle d’un seul chien. [Archives de l’Alaska, le relais de 1925](https://archives.alaska.gov/education/serum.html)"
     },
     {
       "type": "heading",
@@ -112,7 +112,7 @@
   ],
   "sources": [
     {
-      "label": "Source: archives.alaska.gov",
+      "label": "Archives de l’Alaska, le relais de 1925",
       "url": "https://archives.alaska.gov/education/serum.html"
     },
     {
