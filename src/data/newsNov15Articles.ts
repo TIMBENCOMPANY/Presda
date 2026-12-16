@@ -13005,7 +13005,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Science",
     "schemaType": "NewsArticle",
     "date": "2026-11-29",
-    "lastUpdated": "2026-11-29",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -13026,7 +13026,7 @@ export const newsNov15Articles: Article[] = [
       "## The flight the official record confirms",
       "SUPARCO identifies Ali as a payload specialist flying with Chinese astronauts Tang Hongbo and Wu Yi. Shenzhou-24 launched from the Jiuquan Satellite Launch Center on a Long March 2F rocket. The agency’s timeline reports a subsequent automated rendezvous and docking with the forward port of Tiangong’s Tianhe core module on November 25. [SUPARCO Mission Hub: selection, launch, docking and research timeline](https://astronaut.suparco.gov.pk/timeline)",
       "[[EARTH29_646]]",
-      "Pakistan’s Planning Ministry published its own dated account of the launch on November 25. The primary records therefore support launch, arrival and station participation, rather than only training or a seat reservation. They should not be used to claim a completed return or final scientific results that those announcements do not establish. [Pakistan Planning Ministry, November 25, 2026: launch announcement](https://pc.gov.pk/web/press/get_press/1804)",
+      "Pakistan’s Planning Ministry documented the launch on November 25, 2026. [Pakistan Planning Ministry, November 25, 2026: launch announcement](https://pc.gov.pk/web/press/get_press/1804) Five days later, on November 30, Ali landed in China aboard Shenzhou-23. The two spacecraft numbers refer to different legs of his journey. He travelled to the station on Shenzhou-24 and came home on Shenzhou-23. [CNA on the return flight](https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816)",
       "## Why “first orbital astronaut” is the accurate distinction",
       "Virgin Galactic’s October 6, 2023 mission release lists Namira Salim from Pakistan among the passengers on Galactic 04. It reports a completed flight and an apogee of 54 miles. This was a suborbital spaceplane journey, not a flight that circled Earth or docked with a station. It predates Ali’s mission by more than three years. [Virgin Galactic, October 6, 2023: Galactic 04 and Namira Salim](https://investors.virgingalactic.com/news/news-details/2023/Virgin-Galactic-Completes-Fifth-Successful-Human-Spaceflight-in-Five-Months/default.aspx)",
       "### Altitude alone does not make an orbit",
@@ -13034,7 +13034,7 @@ export const newsNov15Articles: Article[] = [
       "Calling Ali simply the first Pakistani ever to fly to space would reproduce official celebratory wording without that necessary context. Calling him Pakistan’s first orbital astronaut and Tiangong’s first foreign visitor preserves the verified achievement while acknowledging the earlier flight.",
       "## The agreement behind the mission",
       "SUPARCO’s programme account describes an agreement with the China Manned Space Agency in February 2025 to select and train Pakistani candidates for participation at the Chinese station. Its mission timeline subsequently identifies Ali and Khurram Daud as the selected candidates, with Daud serving as backup. Cooperation involved selection, medical and aptitude assessment, training and operational preparation. [SUPARCO: astronaut cooperation programme](https://suparco.gov.pk/major-programmes/astronaut-program.html) [SUPARCO Mission Hub: selection, launch, docking and research timeline](https://astronaut.suparco.gov.pk/timeline)",
-      "An older programme page can still describe a flight as a future aim after a later mission update confirms it occurred. That is why the chronology matters: the February 2025 agreement establishes the framework, while November 2026 operational updates establish the actual flight. They are not competing versions of the same event.",
+      "The February 2025 agreement set out the framework for cooperation. Flight records from November 2026 show when the two countries put that agreement into practice.",
       "## What the research programme is intended to investigate",
       "The mission hub describes four Pakistani research projects involving composite shielding, self-healing materials, quinoa and the growth of microalgae and cyanobacteria. These span materials science and biological questions about working in space. Ali’s payload-specialist role connects the national milestone to experiments that require preparation, handling and observation. [SUPARCO Mission Hub: selection, launch, docking and research timeline](https://astronaut.suparco.gov.pk/timeline)",
       "These are descriptions of research objectives, not proof that a new shield, crop or life-support system is ready for use. A space experiment needs suitable measurements, controls and analysis. Exposure, installation, sample return and publication can be distinct stages. The scientific value will depend on the evidence produced, not on a national first alone.",
@@ -13049,6 +13049,7 @@ export const newsNov15Articles: Article[] = [
       "For another view of how scientists investigate Earth beyond everyday observation, explore [Pangaea and continental reconstruction](/articles/pangaea-supercontinent-continental-drift/) and [the Red Sea’s seabed brine pools](/articles/red-sea-brine-pools-underwater-lakes/)."
     ],
     "references": [
+      {"name":"CNA on the return flight","url":"https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816"},
       {
         "name": "SUPARCO Mission Hub: selection, launch, docking and research timeline",
         "url": "https://astronaut.suparco.gov.pk/timeline"
@@ -26518,22 +26519,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "522",
     "slug": "potatoes-simulated-lunar-soil-oregon-state-2026",
-    "title": "SCIENTISTS GROW EDIBLE POTATOES IN SIMULATED MOON SOIL",
-    "seoTitle": "Potatoes in simulated Moon soil: what the study found",
+    "title": "What researchers learned from potatoes grown in simulated lunar soil",
+    "seoTitle": "What researchers learned from potatoes grown in simulated lunar soil",
     "metaDescription": "Oregon State researchers grow potatoes in amended lunar-soil simulants. The November 2026 paper, nutritional findings and limits before lunar farming.",
     "excerpt": "Oregon State researchers grow potatoes in amended lunar-soil simulants. The November 2026 paper, nutritional findings and limits before lunar farming.",
     "category": "Science",
     "schemaType": "NewsArticle",
     "date": "2026-11-19",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/potatoes-simulated-lunar-soil-oregon-state-2026.jpg",
     "coverAlt": "Supplied editorial illustration of potato plants growing in a controlled greenhouse with a lunar-style landscape outside",
     "headlineHighlights": {
-      "red": "POTATOES",
-      "gold": "MOON SOIL"
+      "red": "potatoes",
+      "gold": "simulated lunar soil"
     },
     "tags": [
       "POTATOES",

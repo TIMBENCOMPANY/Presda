@@ -1,5 +1,6 @@
 import type { Article } from "@/data/articles";
 export const pandaDiplomacySources={
+ debut:{"name":"Zoo Atlanta debut announcement","url":"https://zooatlanta.org/press-release/debut-day-set-for-ping-ping-and-fu-shuang-in-the-all-new-arthur-m-blank-panda-grove/"},
  arrival:{name:"Zoo Atlanta: The Giant Pandas Have Landed, September 27, 2026",url:"https://zooatlanta.org/pandas-have-landed/"},
  announcement:{name:"Reuters via MarketScreener: Xi announces the pandas’ imminent arrival, September 24, 2026",url:"https://www.marketscreener.com/news/china-s-xi-says-pandas-will-soon-arrive-in-atlanta-ce785aded081f32c"},
  agreement:{name:"Reuters via MarketScreener: giant pandas arrive for a 10-year stay, September 27, 2026",url:"https://www.marketscreener.com/news/giant-pandas-arrive-at-zoo-atlanta-for-10-year-stay-ce785adcd88ef124"},
@@ -15,7 +16,7 @@ export const pandaDiplomacyArticle:Article={
  seoTitle:"Panda Diplomacy: Two Giant Pandas Arrive in Atlanta",
  metaDescription:"Ping Ping and Fu Shuang arrived at Zoo Atlanta on September 27, 2026. Inside the 10-year conservation loan, quarantine and symbolism after the Trump-Xi summit.",
  excerpt:"Two pandas, a dedicated aircraft and a diplomatic message. Atlanta’s new arrivals renew conservation ties with China, without settling the wider disputes between Beijing and Washington.",
- headlineHighlights:{red:"Panda Diplomacy Returns",gold:"Two Giant Pandas to Atlanta"},category:"World",schemaType:"NewsArticle",date:"2026-10-04",lastUpdated:"2026-10-04",author:"PRESDA Editorial",status:"published",readingTime:"5 min read",
+ headlineHighlights:{red:"Panda Diplomacy Returns",gold:"Two Giant Pandas to Atlanta"},category:"World",schemaType:"NewsArticle",date:"2026-10-04",lastUpdated:"2026-12-16",author:"PRESDA Editorial",status:"published",readingTime:"5 min read",
  coverImage:"/articles/panda-diplomacy-atlanta.png",coverAlt:"Editorial illustration of Xi Jinping and Donald Trump behind two giant pandas, with national flags and an aircraft at twilight",homepageImagePosition:"50% 50%",
  tags:["panda diplomacy","Zoo Atlanta pandas","Ping Ping","Fu Shuang","China US relations","Trump Xi summit","giant panda conservation"],relatedSlugs:["south-korea-viral-shark-busan","china-robot-revolution-industrial-automation","de-extinction-bringing-extinct-animals-back-science"],
  content:[
@@ -26,9 +27,9 @@ export const pandaDiplomacyArticle:Article={
  "The partnership did not begin at the September summit. Zoo Atlanta’s FAQ dates the agreement’s announcement to April 23, 2026. Xi’s September remarks supplied the imminent arrival timing. Separating those milestones avoids suggesting that the animals’ transfer was improvised during the leaders’ meeting."+cite("faq"),
  "## WHO ARE PING PING AND FU SHUANG?",
  "Ping Ping is male and was born on March 17, 2020. Fu Shuang is female and was born on October 18, 2020. Both come from the Chengdu Research Base of Giant Panda Breeding in China. Their arrival introduces a new pair to Atlanta, rather than bringing back the animals that left in 2024."+cite("arrival","atlanta"),
- "## WHEN CAN VISITORS SEE THEM?",
- "As of the October 4 source check, Zoo Atlanta says the pandas are not yet on public view. Its arrival announcement describes a routine quarantine of around a month in a biosecure part of the new panda complex. That approximate period is not a confirmed opening date."+cite("arrival"),
- "In a September 28 Reuters interview, Zoo Atlanta president and CEO Raymond King said the public debut would depend on how the animals adjusted. Chinese colleagues had arrived before the bears to check the transformed habitat, and he expected them to remain for several months to assist the transition. His advice was practical: wait for the zoo’s announcement before planning a visit specifically to see the pandas."+cite("interview"),
+ "## When did Zoo Atlanta schedule the public debut?",
+ "The zoo announced the pandas’ arrival on September 27, 2026."+cite("arrival")+cite("debut"),
+ "In a September 28 interview with Reuters, zoo president Raymond King explained why the dates differed. The team wanted to see how the pair adjusted to their surroundings before introducing visitors."+cite("interview"),
  "## WHY ATLANTA’S RETURN MATTERS",
  "Atlanta’s earlier panda program lasted 25 years. Lun Lun, Yang Yang and their two youngest offspring, Ya Lun and Xi Lun, left for China on October 12, 2024. The original pair had seven cubs, all now living in China. The new arrivals restore a familiar part of the city’s zoo after an absence of nearly two years."+cite("atlanta"),
  "Reuters identifies Atlanta alongside the Smithsonian’s National Zoo in Washington and San Diego Zoo as the three American zoos housing giant pandas. The return is therefore significant locally and nationally, but it is not the first restoration of panda cooperation anywhere in the United States."+cite("agreement"),
@@ -41,12 +42,12 @@ export const pandaDiplomacyArticle:Article={
  "## WHAT THE PANDAS DO, AND DO NOT, SAY ABOUT RELATIONS",
  "The summit took place against continuing disputes over trade, technology and Taiwan. Reporting published by The Irish Times, drawing on Guardian and Reuters material, described the gap between the leaders’ cooperative language and deeper strategic competition. Two pandas do not resolve those questions, nor does their arrival establish that the countries have reached a comprehensive political settlement."+cite("relations"),
  "PRESDA analysis: the significance lies in a visible, limited channel of cooperation. A government can support a conservation exchange while maintaining disagreements elsewhere. The pandas give the public an approachable symbol of contact, but interpreting that symbol as proof of lasting geopolitical reconciliation would go beyond the evidence.",
- "For Zoo Atlanta, the next milestone is more immediate: completing the animals’ adjustment and announcing when visitors can meet them. For Washington and Beijing, the photographs offer a message of goodwill. The conservation agreement and the broader relationship should be judged on their own outcomes, rather than asking two bears to stand in for an entire foreign policy.",
- "Editorial note: the hero is an editorial illustration, not a photograph of Trump and Xi with the pandas or a record of their transport. Arrival, loan and visitor information checked against the sources on October 4, 2026."
+ "A public appearance is easy to date. The longer conservation partnership has a different timescale, measured in years of care and collaboration between the institutions.",
+ "The lead image is an editorial illustration. It does not document the transfer or a meeting between the presidents and the pandas."
  ],references:Object.values(pandaDiplomacySources),faq:[
  {question:"When did Ping Ping and Fu Shuang arrive in Atlanta?",answer:"They arrived on September 27, 2026, on a dedicated FedEx Panda Express Boeing 777, according to Zoo Atlanta."},
  {question:"Were the pandas permanently gifted to the United States?",answer:"No. They are in Atlanta under a 10-year conservation loan agreement between Zoo Atlanta and the China Wildlife Conservation Association, as reported by Reuters."},
- {question:"When will the pandas go on public view?",answer:"No public debut date was announced in the sources checked on October 4. Zoo Atlanta described quarantine lasting around a month and said it would announce visitor access later."},
+ {question:"What date did the zoo announce for the public debut?",answer:"The zoo announced November 6, 2026."},
  {question:"Did the agreement begin at the Trump-Xi summit?",answer:"No. Zoo Atlanta announced the agreement on April 23, 2026. Xi’s September 24 remarks confirmed that the pair would arrive within days."},
  {question:"Does their arrival mean U.S.-China disputes are resolved?",answer:"No. It demonstrates a conservation exchange and a public gesture of goodwill, not a settlement of wider trade, technology or security disagreements."}
  ]

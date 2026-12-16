@@ -30,7 +30,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-04",
-  "updatedAt": "2026-10-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/panda-diplomacy-atlanta.png",
     "alt": "Illustration éditoriale de Xi Jinping et Donald Trump derrière deux pandas géants, avec des drapeaux et un avion au crépuscule"
@@ -66,15 +66,15 @@
     },
     {
       "type": "heading",
-      "text": "QUAND LE PUBLIC POURRA-T-IL LES VOIR ?"
+      "text": "Quelle date le zoo a-t-il annoncée pour la première présentation ?"
     },
     {
       "type": "paragraph",
-      "text": "Lors de la vérification des sources le 4 octobre, Zoo Atlanta indiquait que les pandas n’étaient pas encore visibles. Son communiqué d’arrivée prévoyait une quarantaine habituelle d’environ un mois dans une zone biosécurisée du nouveau complexe. Cette durée indicative n’est pas une date d’ouverture confirmée. [Zoo Atlanta : arrivée des pandas, 27 septembre 2026](https://zooatlanta.org/pandas-have-landed/)"
+      "text": "Le zoo a annoncé l’arrivée des pandas le 27 septembre 2026. [Zoo Atlanta : arrivée des pandas, 27 septembre 2026](https://zooatlanta.org/pandas-have-landed/) Il a ensuite fixé au 6 novembre leur première présentation au public dans l’espace Arthur M. Blank Panda Grove. [Annonce de présentation du zoo](https://zooatlanta.org/press-release/debut-day-set-for-ping-ping-and-fu-shuang-in-the-all-new-arthur-m-blank-panda-grove/)"
     },
     {
       "type": "paragraph",
-      "text": "Interrogé par Reuters le 28 septembre, Raymond King, président-directeur général du zoo, a expliqué que la présentation au public dépendrait de l’adaptation des animaux. Des collègues chinois étaient arrivés avant eux pour vérifier l’habitat transformé et devaient rester plusieurs mois pour faciliter la transition. Son conseil était concret : attendre l’annonce du zoo avant d’organiser une visite spécialement pour les pandas. [Reuters : entretien avec Raymond King, 28 septembre 2026](https://www.reutersconnect.com/item/pandas-one-thing-everybody-agrees-on-as-us-china-bring-bears-back-to-atlanta/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBNjA1MzI4MDkyMDI2UlAx/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwNDYwNTMyODA5MjAyNlJQMQ)"
+      "text": "Le 28 septembre, le président du zoo, Raymond King, a expliqué à Reuters que son équipe souhaitait observer comment les pandas s’adaptaient à leur environnement avant d’accueillir le public. [Reuters : entretien avec Raymond King, 28 septembre 2026](https://www.reutersconnect.com/item/pandas-one-thing-everybody-agrees-on-as-us-china-bring-bears-back-to-atlanta/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBNjA1MzI4MDkyMDI2UlAx/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX0xWQTAwNDYwNTMyODA5MjAyNlJQMQ)"
     },
     {
       "type": "heading",
@@ -126,14 +126,18 @@
     },
     {
       "type": "paragraph",
-      "text": "Pour Zoo Atlanta, la prochaine étape est plus immédiate : achever l’adaptation des animaux et annoncer leur présentation au public. Pour Washington et Pékin, les images portent un message de bonne volonté. L’accord de conservation et la relation politique doivent être jugés sur leurs résultats respectifs, sans demander à deux ours d’incarner toute une politique étrangère."
+      "text": "La première présentation au public tient en une date. Le partenariat de conservation se mesure en années de soins et de collaboration entre les établissements."
     },
     {
       "type": "paragraph",
-      "text": "Note éditoriale : l’image principale est une illustration, pas une photographie de Trump et Xi avec les pandas ni un document sur leur transport. Arrivée, prêt et informations de visite vérifiés dans les sources le 4 octobre 2026."
+      "text": "L’image principale est une illustration éditoriale. Elle ne documente ni le transfert ni une rencontre des présidents avec les pandas."
     }
   ],
   "sources": [
+    {
+      "label": "Annonce de présentation du zoo",
+      "url": "https://zooatlanta.org/press-release/debut-day-set-for-ping-ping-and-fu-shuang-in-the-all-new-arthur-m-blank-panda-grove/"
+    },
     {
       "label": "Zoo Atlanta : arrivée des pandas, 27 septembre 2026",
       "url": "https://zooatlanta.org/pandas-have-landed/"
@@ -177,8 +181,8 @@
       "answer": "Non. Reuters rapporte un prêt de conservation de dix ans entre Zoo Atlanta et l’Association chinoise pour la conservation de la faune sauvage."
     },
     {
-      "question": "Quand les pandas seront-ils visibles ?",
-      "answer": "Aucune date de présentation n’était annoncée dans les sources vérifiées le 4 octobre. Le zoo prévoyait environ un mois de quarantaine et une annonce ultérieure concernant les visites."
+      "question": "Quelle date le zoo a-t-il annoncée pour la présentation au public ?",
+      "answer": "Le zoo a annoncé le 6 novembre 2026."
     },
     {
       "question": "L’accord est-il né au sommet Trump-Xi ?",

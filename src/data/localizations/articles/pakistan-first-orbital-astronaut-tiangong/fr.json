@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/pakistan-first-orbital-astronaut-tiangong.jpg",
     "alt": "Illustration éditoriale par IA d’un astronaute pakistanais imaginaire dans une station conceptuelle",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le ministère pakistanais de la Planification a publié son propre récit daté du lancement. Les sources établissent donc décollage, arrivée et participation à bord, pas seulement entraînement ou réservation. Elles ne prouvent ni retour achevé ni résultats scientifiques définitifs. [Source · pc.gov.pk](https://pc.gov.pk/web/press/get_press/1804)"
+      "text": "Le ministère pakistanais de la Planification a documenté le lancement du 25 novembre 2026. [Source · pc.gov.pk](https://pc.gov.pk/web/press/get_press/1804) Cinq jours plus tard, le 30 novembre, Ali a atterri en Chine à bord de Shenzhou-23. Les numéros correspondent aux deux trajets. Il a rejoint la station à bord de Shenzhou-24 et en est revenu à bord de Shenzhou-23. [CNA sur le vol de retour](https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816)"
     },
     {
       "type": "heading",
@@ -123,7 +123,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une ancienne page peut encore présenter le vol comme futur alors qu’une actualisation ultérieure confirme sa réalisation. L’accord de 2025 définit le cadre ; les comptes rendus de novembre 2026 établissent le vol. La date des documents explique cette différence."
+      "text": "L’accord de février 2025 a défini le cadre de la coopération. Les données de vol de novembre 2026 montrent quand les deux pays ont concrétisé cet accord."
     },
     {
       "type": "heading",
@@ -175,6 +175,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "CNA sur le vol de retour",
+      "url": "https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816"
+    },
     {
       "label": "Source · astronaut.suparco.gov.pk",
       "url": "https://astronaut.suparco.gov.pk/timeline"

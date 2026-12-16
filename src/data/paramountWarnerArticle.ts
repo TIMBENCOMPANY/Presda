@@ -3,18 +3,18 @@ import type { Article } from "@/data/articles";
 export const paramountWarnerArticle: Article = {
   "id": "185",
   "slug": "paramount-warner-bros-110-billion-hollywood-deal",
-  "title": "HOLLYWOOD HAS A NEW GIANT: PARAMOUNT AND WARNER BROS ARE NOW ONE",
+  "title": "Warner Bros. Discovery became a Skydance subsidiary after the Paramount deal",
   "seoTitle": "Paramount and Warner Bros Merger Closes: Skydance Explained",
   "metaDescription": "Paramount completed its Warner Bros. Discovery acquisition on October 6. Inside Skydance’s ownership, financing, studios and plans for HBO Max and Paramount+.",
   "excerpt": "Paramount completed its Warner Bros. Discovery acquisition on October 6. Inside Skydance’s ownership, financing, studios and plans for HBO Max and Paramount+.",
   "headlineHighlights": {
-    "red": "HOLLYWOOD HAS A NEW GIANT",
-    "gold": "PARAMOUNT AND WARNER BROS"
+    "red": "Warner Bros. Discovery",
+    "gold": "Skydance"
   },
   "category": "Business",
   "schemaType": "NewsArticle",
   "date": "2026-10-06",
-  "lastUpdated": "2026-10-07",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "5 min read",

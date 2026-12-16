@@ -13161,18 +13161,18 @@ export const articles: Article[] = [
   {
     "id": "084",
     "slug": "persian-empire-cyrus-great-achaemenid-history",
-    "title": "PERSIAN EMPIRE: HOW CYRUS THE GREAT BUILT THE FIRST GREAT SUPERPOWER",
+    "title": "Cyrus the Great and the rise of the Persian Empire",
     "seoTitle": "Persian Empire: Cyrus, Darius & Achaemenid History | PRESDA",
     "metaDescription": "Explore the Persian Empire from Cyrus and the Cyrus Cylinder to Darius, Xerxes, Persepolis and Alexander, with history separated from popular myth.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "PERSIAN EMPIRE",
-      "gold": "FIRST GREAT SUPERPOWER"
+      "red": "Cyrus the Great",
+      "gold": "Persian Empire"
     },
     "excerpt": "Cyrus conquered kingdoms. His successors faced the greater challenge of governing them. Inside the power, complexity and enduring legacy of the Achaemenid Persian Empire.",
     "category": "History",
     "date": "2026-09-16",
-    "lastUpdated": "2026-09-16",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/persian-empire-cyrus-great-achaemenid-history.webp",
     "coverAlt": "Editorial historical reconstruction of a Persian king on a throne above an imagined imperial city; not a literal portrait of Cyrus",
@@ -29715,24 +29715,24 @@ export const articles: Article[] = [
   {
     "id": "004",
     "slug": "palestine-a-humanitarian-crisis-the-world-cannot-ignore",
-    "title": "Palestine Humanitarian Crisis: Gaza Aid, Food, Water And Healthcare In 2026",
-    "seoTitle": "Palestine Humanitarian Crisis 2026: Gaza Aid, Food, Water and Healthcare",
-    "metaDescription": "A factual 2026 guide to the Palestine humanitarian crisis, Gaza aid access, food insecurity, water, healthcare and how to read reported figures.",
+    "title": "Gaza aid in 2026 and what the UN’s December truck figures measure",
+    "seoTitle": "Gaza aid in 2026 and what the UN’s December truck figures measure",
+    "metaDescription": "Gaza aid access in 2026. What UN figures for December 1–7 count, alongside the August record of access to food, water and health care.",
     "headlineHighlights": {
-      "red": "Palestine",
-      "gold": "Gaza"
+      "red": "Gaza aid",
+      "gold": "December"
     },
-    "excerpt": "The Palestine humanitarian crisis in 2026 is defined by civilian protection, aid access, food insecurity, water and sanitation risks, and intense pressure on Gaza's health system.",
+    "excerpt": "Gaza aid access in 2026. What UN figures for December 1–7 count, alongside the August record of access to food, water and health care.",
     "category": "World",
     "date": "2026-05-29",
-    "lastUpdated": "2026-09-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/palestine-quds-israel.png",
     "coverAlt": "Respectful editorial visual representing the Palestine humanitarian crisis and urgent aid needs in Gaza",
     "content": [
-      "The Palestine humanitarian crisis in 2026 is, first of all, a civilian emergency. In Gaza, families continue to face overlapping pressures: unsafe shelter, damaged infrastructure, restricted movement, food insecurity, water and sanitation risks, and a health system operating under severe strain.",
-      "This article focuses on the Gaza humanitarian situation through a factual, non-partisan humanitarian lens. Figures in Gaza change frequently and some casualty data is reported by local authorities before it can be independently verified. For that reason, the most responsible way to read the crisis is to check who reported a number, when it was reported, and whether a UN agency has verified it or is citing another source.",
-      "Reporting period: this article uses the August 2026 snapshots and the [OCHA situation report dated 28 August](https://www.ochaopt.org/content/humanitarian-situation-report-28-august-2026), published on 29 August. Its figures are dated observations, not live totals; reporting periods differ between sectors. Readers should consult the linked agency updates for subsequent changes.",
+      "Between December 1 and 7, 2026, 539 trucks were listed for entry into Gaza with supplies for UN agencies and other aid partners. The UN humanitarian office, citing the Logistics Cluster, reported that 394 of those trucks were unloaded at Kerem Shalom, also known as Karem Abu Salem. [OCHA, December 10 report](https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026)",
+      "An unloading count measures one stage of the journey. It does not tell us how much food reached a household or whether a clinic received the supplies it needed. Answering those questions requires evidence from distribution points and health facilities.",
+      "The December figures above cover that week only. The sections below describe conditions in August 2026 using dated sector reports and the [OCHA situation report dated 28 August](https://www.ochaopt.org/content/humanitarian-situation-report-28-august-2026). The periods and units differ, so the numbers cannot establish an overall trend.",
       "For wider context, follow PRESDA's [World coverage](/category/world/) and our reporting on how major global events intersect with diplomacy, public institutions and civilian life.",
       "## Gaza Humanitarian Crisis In 2026: What The Emergency Means",
       "A humanitarian crisis is not one shortage. It is a chain reaction across food, water, medicine, shelter, protection, electricity, sanitation, roads and communications. When several of those systems fail at once, daily life becomes fragile even before new violence or displacement occurs.",
@@ -29773,6 +29773,7 @@ export const articles: Article[] = [
       "url": "https://www.ochaopt.org/updates"
     },
     "references": [
+      {"name":"OCHA, December 10 report","url":"https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"},
       {
         "name": "UN OCHA oPt: Humanitarian Situation Report | 28 August 2026",
         "url": "https://www.ochaopt.org/content/humanitarian-situation-report-28-august-2026"

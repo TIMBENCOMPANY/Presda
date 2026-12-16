@@ -9,10 +9,10 @@
     "reviewedAt": "2026-10-01",
     "terminologyChecked": true
   },
-  "title": "Crisis humanitaria palestina: ayuda, alimentos, agua y atención sanitaria en Gaza en 2026",
-  "excerpt": "La crisis humanitaria palestina en 2026 se define por la protección de los civiles, el acceso a la ayuda, la inseguridad alimentaria, los riesgos de agua y saneamiento y la intensa presión sobre el sistema de salud de Gaza.",
-  "seoTitle": "Crisis humanitaria palestina 2026: ayuda, alimentos, agua y atención sanitaria en Gaza",
-  "description": "Una guía objetiva de 2026 sobre la crisis humanitaria de Palestina, el acceso a la ayuda en Gaza, la inseguridad alimentaria, el agua, la atención médica y cómo leer las cifras reportadas.",
+  "title": "Ayuda en Gaza en 2026, qué miden las cifras de la ONU sobre camiones en diciembre",
+  "excerpt": "La ayuda en Gaza en 2026. Qué miden los datos de la ONU del 1 al 7 de diciembre y qué se sabía en agosto del acceso a alimentos, agua y atención sanitaria.",
+  "seoTitle": "Ayuda en Gaza en 2026, qué miden las cifras de la ONU sobre camiones en diciembre",
+  "description": "La ayuda en Gaza en 2026. Qué miden los datos de la ONU del 1 al 7 de diciembre y qué se sabía en agosto del acceso a alimentos, agua y atención sanitaria.",
   "keywords": [
     "Mundo",
     "Palestina",
@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-05-29",
-  "updatedAt": "2026-09-17",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/palestine-quds-israel.png",
     "alt": "Imagen editorial respetuosa que representa la crisis humanitaria de Palestina y las necesidades urgentes de ayuda en Gaza."
@@ -33,15 +33,15 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La crisis humanitaria palestina de 2026 es, ante todo, una emergencia civil. En Gaza, las familias siguen enfrentando presiones superpuestas: alojamiento inseguro, infraestructura dañada, movimiento restringido, inseguridad alimentaria, riesgos de agua y saneamiento, y un sistema de salud que opera bajo severa presión."
+      "text": "Del 1 al 7 de diciembre de 2026, las listas de entrada en Gaza incluían 539 camiones con suministros para organismos de la ONU y otros socios humanitarios. La oficina humanitaria de la ONU, citando al grupo logístico, indicó que 394 de esos camiones se descargaron en el paso de Kerem Shalom, también llamado Karem Abu Salem. [OCHA, informe del 10 de diciembre](https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026)"
     },
     {
       "type": "paragraph",
-      "text": "Este artículo se centra en la situación humanitaria de Gaza desde una perspectiva humanitaria objetiva y no partidista. Las cifras en Gaza cambian con frecuencia y las autoridades locales informan algunos datos sobre víctimas antes de que puedan ser verificados de forma independiente. Por esa razón, la forma más responsable de leer la crisis es comprobar quién informó una cifra, cuándo se informó y si una agencia de la ONU la ha verificado o está citando otra fuente."
+      "text": "La descarga mide una etapa del recorrido. La cifra no indica cuánta comida recibió una familia ni si una clínica obtuvo el material que necesitaba. Para saberlo hacen falta datos de los puntos de distribución y los centros sanitarios."
     },
     {
       "type": "paragraph",
-      "text": "Período del informe: este artículo utiliza las instantáneas de agosto de 2026 y el [informe de situación de OCHA del 28 de agosto](https://www.ochaopt.org/content/humanitarian-situation-report-28-august-2026), publicado el 29 de agosto. Sus cifras son observaciones fechadas, no totales en tiempo real; los períodos de presentación de informes difieren entre sectores. Los lectores deben consultar las actualizaciones de las agencias vinculadas para conocer los cambios posteriores."
+      "text": "Las cifras de diciembre corresponden solo a esa semana. Los apartados siguientes describen la situación de agosto de 2026 a partir de informes sectoriales y del documento siguiente, [informe de situación de OCHA del 28 de agosto](https://www.ochaopt.org/content/humanitarian-situation-report-28-august-2026). Los periodos y las unidades son distintos y no permiten determinar una tendencia general."
     },
     {
       "type": "paragraph",
@@ -182,6 +182,10 @@
   ],
   "sources": [
     {
+      "label": "OCHA, informe del 10 de diciembre",
+      "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026"
+    },
+    {
       "label": "OCHA ONU TPO: Informe de situación humanitaria | 28 de agosto de 2026",
       "url": "https://www.ochaopt.org/content/humanitarian-situation-report-28-august-2026"
     },
@@ -233,8 +237,8 @@
     }
   ],
   "headlineHighlights": {
-    "red": "Crisis humanitaria palestina",
-    "gold": "Gaza"
+    "red": "Gaza",
+    "gold": "diciembre"
   },
   "readingTimeMinutes": 9
 }

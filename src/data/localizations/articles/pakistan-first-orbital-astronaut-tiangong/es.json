@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/pakistan-first-orbital-astronaut-tiangong.jpg",
     "alt": "Ilustración editorial con IA de un astronauta pakistaní imaginario en una estación conceptual",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El Ministerio de Planificación publicó también un relato fechado del lanzamiento. Las fuentes respaldan despegue, llegada y participación, no solo formación o reserva. No establecen un regreso completado ni resultados científicos finales. [Fuente · pc.gov.pk](https://pc.gov.pk/web/press/get_press/1804)"
+      "text": "El Ministerio de Planificación de Pakistán documentó el lanzamiento del 25 de noviembre de 2026. [Fuente · pc.gov.pk](https://pc.gov.pk/web/press/get_press/1804) Cinco días después, el 30 de noviembre, Ali aterrizó en China a bordo de Shenzhou-23. Los números corresponden a dos trayectos distintos. Viajó a la estación en Shenzhou-24 y regresó en Shenzhou-23. [CNA sobre el regreso](https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816)"
     },
     {
       "type": "heading",
@@ -123,7 +123,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una página antigua puede seguir presentando el vuelo como objetivo futuro aunque una actualización posterior confirme su realización. El acuerdo establece el marco; las noticias de noviembre de 2026 establecen el vuelo. Las fechas explican esa diferencia."
+      "text": "El acuerdo de febrero de 2025 estableció el marco de cooperación. Los registros de vuelo de noviembre de 2026 muestran cuándo los dos países lo pusieron en práctica."
     },
     {
       "type": "heading",
@@ -175,6 +175,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "CNA sobre el regreso",
+      "url": "https://www.channelnewsasia.com/asia/china-shenzhou-23-spacecraft-pakistani-astronaut-returns-safely-6591816"
+    },
     {
       "label": "Fuente · astronaut.suparco.gov.pk",
       "url": "https://astronaut.suparco.gov.pk/timeline"
