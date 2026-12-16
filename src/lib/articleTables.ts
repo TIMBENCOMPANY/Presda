@@ -8131,7 +8131,7 @@ export const articleTables: Record<string, ArticleTableConfig> = {
     "rowKeyIndex": 0
   },
   "[[CAREERS5_548]]": {
-    "caption": "Brahim Díaz: official milestones and the new report",
+    "caption": "Brahim Díaz contract timeline",
     "headers": [
       "Date or record",
       "Evidence status"
@@ -8150,8 +8150,8 @@ export const articleTables: Record<string, ArticleTableConfig> = {
         "Published end date: June 2027"
       ],
       [
-        "November 20, 2026 reports",
-        "June 2031 reported, confirmation pending"
+        "November 27, 2026",
+        "Contract extended through June 30, 2031"
       ]
     ],
     "minWidthClass": "min-w-[400px]",

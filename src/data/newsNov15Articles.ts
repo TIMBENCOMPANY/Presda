@@ -24256,50 +24256,40 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "548",
     "slug": "brahim-diaz-real-madrid-contract-2031-report",
-    "title": "BRAHIM DÍAZ REPORTEDLY AGREES NEW REAL MADRID CONTRACT UNTIL 2031",
-    "seoTitle": "Brahim Díaz’s reported Real Madrid contract to 2031",
-    "metaDescription": "Reports link Brahim Díaz to a Real Madrid deal through June 2031. What the reporting says, what the club has confirmed and how his career reached this point.",
-    "excerpt": "Reports link Brahim Díaz to a Real Madrid deal through June 2031. What the reporting says, what the club has confirmed and how his career reached this point.",
+    "title": "Real Madrid Confirms Brahim Díaz Extension to 2031",
+    "seoTitle": "Real Madrid Confirms Brahim Díaz Extension to 2031",
+    "metaDescription": "Real Madrid announced on November 27, 2026 that Morocco international Brahim Díaz will remain under contract until June 30, 2031.",
+    "excerpt": "Real Madrid announced on November 27, 2026 that Morocco international Brahim Díaz will remain under contract until June 30, 2031.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/brahim-diaz-real-madrid-contract-2031-report.jpg",
     "coverAlt": "Supplied original visual of Brahim Díaz signing a document in a Real Madrid setting, not evidence of a verified 2031 contract-signing ceremony",
     "headlineHighlights": {
-      "red": "BRAHIM DÍAZ",
-      "gold": "REPORTEDLY"
+      "red": "Brahim Díaz",
+      "gold": "2031"
     },
     "tags": [
       "BRAHIM DÍAZ",
       "Sport"
     ],
     "content": [
-      "Brahim Díaz has reportedly agreed a new Real Madrid contract running to June 2031, but the distinction between a reported agreement and an official announcement matters. November 20, 2026 coverage by Le360 attributes the claim to journalist Marcos Benito of El Chiringuito. At the time of this article’s checks, a corresponding Brahim renewal statement was not located in Real Madrid’s official announcements. [Le360: November 20 report attributing the 2031 claim to El Chiringuito](https://sport.le360.ma/football/mercato/real-madrid-brahim-diaz-aurait-signe-jusquen-2031-avec-une-clause-a-un-milliard-deuros_CXSFC2CSJ5CI5F6U3JNBX57MJQ/) [Real Madrid: official announcements checked for confirmation](https://www.realmadrid.com/es-ES/noticias/club/comunicados)",
-      "The report would put the Moroccan international’s long-term future at the club on a firmer footing. It would not guarantee a place in the starting eleven, establish his salary or make every reported financial term official. The reliable starting point is a clearly attributed contract story, read alongside the club’s published record of his career.",
+      "Real Madrid announced on November 27, 2026 that Morocco international Brahim Díaz will remain under contract until June 30, 2031. [Real Madrid, renewal announcement](https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-renovacion-de-brahim-27-11-2026)",
+      "The club counted 173 appearances and seven titles for Díaz at the time of the announcement. Those figures refer to his Madrid career, separate from his appearances for Morocco.",
       "[[CAREERS5_548]]",
-      "## What is reported, and what the club has published",
-      "The latest coverage describes an agreement through June 2031 and says a formal announcement is expected later. That expected announcement should remain a reported next step, not a promised date. The supplied signing image is a preserved editorial visual; it is not independent evidence that a ceremony or the reported contract signing took place. [Le360: November 20 report attributing the 2031 claim to El Chiringuito](https://sport.le360.ma/football/mercato/real-madrid-brahim-diaz-aurait-signe-jusquen-2031-avec-une-clause-a-un-milliard-deuros_CXSFC2CSJ5CI5F6U3JNBX57MJQ/)",
-      "Real Madrid’s June 2023 statement provides an important reference point: it announced Brahim’s return from AC Milan as a player contracted through June 30, 2027. It also recorded his arrival at Madrid in January 2019 and his loan move to Milan in September 2020. Those are explicit club statements, unlike the still-attributed 2031 report. [Real Madrid: June 2023 announcement specifying June 2027](https://www.realmadrid.com/en-US/news/club/announcements/official-announcement-brahim-diaz)",
-      "There is a further reason to avoid presenting the new date as already settled public documentation. AS coverage has referred to an agreement through 2030, including in its November 20 account of Madrid’s renewal programme. Different reports are not interchangeable. A future official statement could resolve that difference; until then, readers should know which source supplies which date. [AS: November 20 coverage referring to an earlier 2030 agreement](https://as.com/futbol/primera/el-madrid-asegura-su-futuro-f202611-n/)",
-      "### A reported release clause is not a market valuation",
-      "The El Chiringuito reporting relayed by Le360 also refers to a €1 billion release clause. That figure should be attributed with the same caution as the end date. It is not a disclosed transfer bid, company-style valuation or a payment Madrid has received. It also provides no reliable basis for inventing the player’s wages or the total cost of the agreement. [Le360: November 20 report attributing the 2031 claim to El Chiringuito](https://sport.le360.ma/football/mercato/real-madrid-brahim-diaz-aurait-signe-jusquen-2031-avec-une-clause-a-un-milliard-deuros_CXSFC2CSJ5CI5F6U3JNBX57MJQ/)",
-      "If June 2031 is confirmed, it would sit four years beyond the June 2027 end date in the club’s published 2023 announcement. That comparison explains the significance without claiming that the paperwork is necessarily a new five-year contract starting on publication day. Signature date, effective date and expiry date are different pieces of information, and not all have been officially released.",
+      "## How the contract changed",
+      "Our original November 20 report relied on Le360. The club confirmed the end date a week later. Its statement gives no salary or release clause. The image above does not document a signing ceremony. [Le360: November 20 report attributing the 2031 claim to El Chiringuito](https://sport.le360.ma/football/mercato/real-madrid-brahim-diaz-aurait-signe-jusquen-2031-avec-une-clause-a-un-milliard-deuros_CXSFC2CSJ5CI5F6U3JNBX57MJQ/)",
+      "In June 2023, when Díaz returned from AC Milan, Madrid specified an end date of June 30, 2027. The newly published date is four years later. [Real Madrid: June 2023 announcement specifying June 2027](https://www.realmadrid.com/en-US/news/club/announcements/official-announcement-brahim-diaz)",
       "## A career shaped by development away from Madrid",
       "Brahim’s route was not a straight climb from a Madrid academy into its first team. The club’s official player profile traces his Manchester City background, his first Madrid period in 2019–20, three seasons at Milan from 2020 to 2023 and his return to Spain. The sequence helps explain why retaining him is about an experienced squad member, rather than simply another young arrival. [Real Madrid: official player profile and current-season statistics](https://www.realmadrid.com/en-US/football/first-team/players/brahim-diaz)",
       "Madrid’s account of his 2023 return highlights Milan’s 2022 Serie A title and the club’s run to the Champions League semi-finals in his final loan season. Playing in a different league gave him a substantial chapter outside the Bernabéu. It also means a contract report in 2026 should be understood against years of senior football, rather than only his latest minutes. [Real Madrid: account of Brahim’s 2023 return and Milan development](https://www.realmadrid.com/en-US/news/football/first-team/latest-news/brahim-diaz-returns-to-real-madrid)",
-      "## Security and selection are separate questions",
-      "The official Madrid profile, checked on November 20, listed nine appearances, 249 minutes and two assists in its 2026–27 global statistics. These are a dated snapshot, not an estimate of his total future contribution. They provide context for why discussion of a long deal can coexist with questions about regular playing time. [Real Madrid: official player profile and current-season statistics](https://www.realmadrid.com/en-US/football/first-team/players/brahim-diaz)",
-      "For a club, retaining an attacker can preserve options across a demanding season. For a player, a longer agreement may offer continuity while leaving the sporting challenge intact. Neither point proves the private reasoning of the negotiators. It is more useful to distinguish the employment relationship from weekly selection than to turn a renewal report into a guarantee of a bigger role.",
       "## Why the story also matters in Morocco",
       "Reuters documented Brahim’s inclusion in Morocco’s squad in March 2024 after his decision to represent the national team rather than Spain. That international choice gives his Madrid future a wider audience: Moroccan supporters follow how national-team players develop in elite club environments, even when their club and international roles differ. [Reuters: Morocco selection and international decision, March 2024](https://www.reuters.com/sports/soccer/real-madrids-diaz-represent-morocco-2024-03-13/)",
-      "His journey can be read alongside PRESDA’s [profile of Achraf Hakimi’s rise](/articles/achraf-hakimi-king-of-africa/), another Moroccan international with a major European career. The comparison concerns pathways and public interest, not identical contracts, positions or playing styles. Brahim’s particular question is whether the reported longer commitment will be confirmed in the club’s own words.",
-      "## What would turn the report into confirmation",
-      "The decisive next evidence would be an official Real Madrid announcement or an on-record confirmation from the relevant parties specifying the term. A widely repeated report can be credible without becoming a club communiqué. Repetition alone does not independently verify a date, a clause or an agreed salary.",
-      "For now, the headline can responsibly say that a 2031 deal is reported. The established background is his Madrid and Milan career, his Morocco international status and the older published 2027 term. Keeping those levels of evidence distinct gives readers a clearer football story than a signing headline that runs ahead of the official record."
+      "His journey can be read alongside PRESDA’s [profile of Achraf Hakimi’s rise](/articles/achraf-hakimi-king-of-africa/), another Moroccan international with a major European career. The comparison concerns pathways and public interest, not identical contracts, positions or playing styles. Brahim’s particular question is whether the reported longer commitment will be confirmed in the club’s own words."
     ],
     "references": [
       {
@@ -24307,8 +24297,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://sport.le360.ma/football/mercato/real-madrid-brahim-diaz-aurait-signe-jusquen-2031-avec-une-clause-a-un-milliard-deuros_CXSFC2CSJ5CI5F6U3JNBX57MJQ/"
       },
       {
-        "name": "Real Madrid: official announcements checked for confirmation",
-        "url": "https://www.realmadrid.com/es-ES/noticias/club/comunicados"
+        "url": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-renovacion-de-brahim-27-11-2026",
+        "name": "Real Madrid, renewal announcement"
       },
       {
         "name": "Real Madrid: June 2023 announcement specifying June 2027",
@@ -24334,25 +24324,8 @@ export const newsNov15Articles: Article[] = [
     "relatedSlugs": [
       "achraf-hakimi-king-of-africa"
     ],
-    "faq": [
-      {
-        "question": "Has Real Madrid officially confirmed Brahim Díaz’s 2031 contract here?",
-        "answer": "A corresponding official statement was not located during this article’s November 20 checks. The 2031 claim is attributed to reporting, not presented as a club announcement."
-      },
-      {
-        "question": "Who is the reported source of the 2031 agreement?",
-        "answer": "Le360’s November 20 coverage attributes it to Marcos Benito of El Chiringuito. Earlier AS coverage has referred to 2030, making source attribution important."
-      },
-      {
-        "question": "What did Real Madrid’s earlier official statement say?",
-        "answer": "Its June 2023 announcement said Brahim returned from AC Milan as a Madrid player through June 30, 2027."
-      },
-      {
-        "question": "Is the reported €1 billion clause his market value or salary?",
-        "answer": "No. It is a reported contractual release-clause figure. It is not a verified salary, transfer bid or market valuation."
-      }
-    ],
-    "readingTime": "6 min read"
+    "faq": [],
+    "readingTime": "3 min read"
   },
   {
     "id": "549",

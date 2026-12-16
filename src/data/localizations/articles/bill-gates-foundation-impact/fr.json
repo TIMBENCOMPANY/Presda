@@ -9,9 +9,9 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "Fondation Gates : 110 milliards de dollars, 25 ans et son impact mondial",
+  "title": "La Fondation Gates a distribué 110,9 milliards de dollars à fin 2025",
   "excerpt": "Un regard vérifié et basé sur des données sur les dépenses de la Fondation Gates, les subventions, le travail de santé mondiale, les critiques et le plan de mobilisation de ses ressources d'ici 2045.",
-  "seoTitle": "Impact de la Fondation Gates : 110 milliards de dollars, 25 ans et le plan 2045",
+  "seoTitle": "La Fondation Gates a distribué 110,9 milliards de dollars à fin 2025",
   "description": "Un guide basé sur des données sur la Fondation Gates : historique, subventions, dépenses, impact sur la santé mondiale, critiques, plan de 200 milliards de dollars et fermeture en 2045.",
   "keywords": [
     "Affaires",
@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-05-18",
-  "updatedAt": "2026-09-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/bill-gates-foundation-impact-2026.webp",
     "alt": "Affiche cinématographique de la Fondation Bill Gates avec des panneaux sur la santé mondiale et l'innovation"
@@ -34,7 +34,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La Fondation Gates est l’une des plus grandes institutions philanthropiques privées de l’histoire moderne. Depuis 2000, elle a contribué à remodeler la manière dont les gouvernements, les groupes de recherche, les alliances vaccinales, les agences de santé et les organisations de développement parlent de progrès mesurables. Son ampleur est inhabituelle. Son influence est inhabituelle. Il en va de même pour l’examen minutieux qui l’entoure."
+      "text": "La Fondation Gates distingue les subventions versées de l’ensemble des dépenses caritatives. Pour comparer deux donateurs, il faut choisir le même indicateur. Les seules subventions excluent les autres dépenses caritatives. Les additionner au total reviendrait à les compter deux fois."
     },
     {
       "type": "paragraph",
@@ -465,7 +465,7 @@
   ],
   "sources": [
     {
-      "label": "Rapport annuel 2025 de la Fondation Gates",
+      "label": "Fondation Gates, rapport annuel 2025",
       "url": "https://www.gatesfoundation.org/about/financials/annual-reports/annual-report-2025"
     },
     {
@@ -533,7 +533,7 @@
   ],
   "headlineHighlights": {
     "red": "Fondation Gates",
-    "gold": "impact mondial"
+    "gold": "110,9 milliards"
   },
   "readingTimeMinutes": 19
 }

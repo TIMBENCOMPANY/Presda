@@ -9,9 +9,9 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "Fundación Gates: 110 mil millones de dólares, 25 años y su impacto global",
+  "title": "La Fundación Gates distribuyó 110.900 millones de dólares hasta 2025",
   "excerpt": "Una mirada verificada y basada en datos al gasto, las subvenciones, el trabajo de salud global, las críticas y el plan de la Fundación Gates para agotar su patrimonio en 2045.",
-  "seoTitle": "Impacto de la Fundación Gates: 110 mil millones de dólares, 25 años y el Plan 2045",
+  "seoTitle": "La Fundación Gates distribuyó 110.900 millones de dólares hasta 2025",
   "description": "Una guía basada en datos sobre la Fundación Gates: historia, subvenciones, gastos, impacto en la salud global, críticas, plan de 200 mil millones de dólares y cierre en 2045.",
   "keywords": [
     "Negocio",
@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-05-18",
-  "updatedAt": "2026-09-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/bill-gates-foundation-impact-2026.webp",
     "alt": "Póster cinematográfico de la Fundación Gates con paneles de innovación y salud global"
@@ -34,7 +34,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La Fundación Gates es una de las instituciones filantrópicas privadas más grandes de la historia moderna. Desde el año 2000, ha ayudado a remodelar la forma en que los gobiernos, los grupos de investigación, las alianzas de vacunas, las agencias de salud y las organizaciones de desarrollo hablan sobre avances mensurables. Su escala es inusual. Su influencia es inusual. También lo es el escrutinio a su alrededor."
+      "text": "La Fundación Gates distingue entre las subvenciones pagadas y el total de desembolsos benéficos. Para comparar dos donantes hay que usar la misma medida. Las subvenciones excluyen otros gastos benéficos y sumarlas al total supondría contarlas dos veces."
     },
     {
       "type": "paragraph",
@@ -465,7 +465,7 @@
   ],
   "sources": [
     {
-      "label": "Informe anual de la Fundación Gates 2025",
+      "label": "Fundación Gates, informe anual de 2025",
       "url": "https://www.gatesfoundation.org/about/financials/annual-reports/annual-report-2025"
     },
     {
@@ -533,7 +533,7 @@
   ],
   "headlineHighlights": {
     "red": "Fundación Gates",
-    "gold": "impacto global"
+    "gold": "110.900 millones"
   },
   "readingTimeMinutes": 18
 }

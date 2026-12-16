@@ -31077,22 +31077,22 @@ export const articles: Article[] = [
   {
     "id": "011",
     "slug": "bill-gates-foundation-impact",
-    "title": "Gates Foundation: $110 Billion, 25 Years and Its Global Impact",
-    "seoTitle": "Gates Foundation Impact: $110 Billion, 25 Years and the 2045 Plan",
+    "title": "Gates Foundation Reports $110.9 Billion in Distributions Through 2025",
+    "seoTitle": "Gates Foundation Reports $110.9 Billion in Distributions Through 2025",
     "metaDescription": "A data-led guide to the Gates Foundation: history, grants, spending, global health impact, criticisms, $200B plan and 2045 closure.",
     "headlineHighlights": {
       "red": "Gates Foundation",
-      "gold": "$110 Billion"
+      "gold": "$110.9 Billion"
     },
     "excerpt": "A verified, data-led look at Gates Foundation spending, grants, global health work, criticism and the plan to spend down by 2045.",
     "category": "Business",
     "date": "2026-05-18",
-    "lastUpdated": "2026-09-02",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/bill-gates-foundation-impact-2026.webp",
     "coverAlt": "Bill Gates foundation cinematic poster with global health and innovation panels",
     "content": [
-      "The Gates Foundation is one of the largest private philanthropic institutions in modern history. Since 2000, it has helped reshape how governments, research groups, vaccine alliances, health agencies and development organizations talk about measurable progress. Its scale is unusual. Its influence is unusual. So is the scrutiny around it.",
+      "The Gates Foundation publishes separate figures for grants and total charitable distributions. The difference matters when comparing its spending with another donor’s. Counting just grants excludes other charitable expenses. Adding grants to total distributions would count those payments twice.",
       "The headline number is big: the foundation reports $110.9 billion in total charitable distributions through the fourth quarter of 2025. It also reports $90.0 billion in total grant payments, $8.47 billion in charitable support during 2025, an $89 billion endowment at the end of 2025, 2,506 grants approved in 2025 and work reaching 143 countries that year. In January 2026, its board endorsed a $9 billion annual payout commitment.",
       "Those figures make the Gates Foundation a defining case study in 21st-century philanthropy. But money alone is not the story. The harder question is impact: what changed, who else made it happen, what can be measured, and where private philanthropy becomes too powerful for comfort.",
       "This article treats the Gates Foundation as both a data story and a public-interest story. It looks at the foundation's history, spending, grants, global health work, education programs, criticisms, governance and future strategy, including the plan to spend more than $200 billion through 2045 and close by the end of that year. For more context on technology, capital and public influence, read PRESDA's [Business coverage](/category/business/) and [AI coverage](/category/ai/).",

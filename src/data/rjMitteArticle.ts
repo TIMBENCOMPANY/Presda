@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const rjMitteArticle: Article = {
   "id": "251",
   "slug": "breaking-bad-actor-rj-mitte-dies-at-34",
-  "title": "RJ MITTE DIES AT 34: REPRESENTATIVE SAYS DEATH WAS SUICIDE",
-  "seoTitle": "RJ Mitte Dies at 34: Representative Says Death Was Suicide",
-  "metaDescription": "RJ Mitte’s representative says he died by suicide. Brownsville police are still investigating, with medical findings pending. Updated October 13, 2026.",
-  "excerpt": "A representative says the Breaking Bad actor died by suicide. Brownsville police continue investigating, and official medical findings remain pending. Bryan Cranston has shared a tribute.",
+  "title": "RJ Mitte, Breaking Bad Actor and Disability Advocate, Dies at 34",
+  "seoTitle": "RJ Mitte, Breaking Bad Actor and Disability Advocate, Dies at 34",
+  "metaDescription": "RJ Mitte played Walter White Jr. in Breaking Bad. His colleagues remember his acting and his work for disability inclusion after his death on October 12, 2026.",
+  "excerpt": "RJ Mitte played Walter White Jr. in Breaking Bad. His colleagues remember his acting and his work for disability inclusion after his death on October 12, 2026.",
   "category": "Paparazzi",
   "schemaType": "NewsArticle",
   "date": "2026-10-12",
-  "lastUpdated": "2026-10-13",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
-  "readingTime": "5 min read",
+  "readingTime": "4 min read",
   "headlineHighlights": {
-    "red": "RJ MITTE",
-    "gold": "REPRESENTATIVE SAYS"
+    "red": "RJ Mitte",
+    "gold": "Breaking Bad"
   },
   "coverImage": "/articles/rj-mitte-gage-skidmore-2018.jpg",
   "coverAlt": "Actor RJ Mitte speaks during the Breaking Bad reunion panel at San Diego Comic-Con in 2018",
@@ -28,11 +28,8 @@ export const rjMitteArticle: Article = {
     "Cerebral palsy"
   ],
   "content": [
-    "RJ Mitte, who played Walter White Jr. on Breaking Bad, died by suicide, his representative has said. Reuters reports that a publicist confirmed the statement, while Variety reports the representative’s confirmation to PEOPLE. Mitte died in Brownsville, Texas, on October 12, 2026, aged 34.",
-    "News update: October 13, 2026. Brownsville police are still investigating. The cause and manner of death remain pending an official determination, and the medical examiner’s findings have not been publicly released in the reports reviewed for this update. The representative’s statement is not a substitute for those findings.",
-    "## What the representatives and authorities have confirmed",
-    "Mitte’s representatives initially announced his death and remembered his acting, philanthropy and disability advocacy, asking for privacy for those close to him. The later statement that he died by suicide adds to that earlier account. Reuters independently reports the publicist’s confirmation; Variety attributes its report to PEOPLE.",
-    "A Cameron County justice of the peace previously told the Associated Press that she declared Mitte dead at about 1:30 p.m. in Brownsville and that an autopsy would be performed. The police statement quoted in Variety’s update says the cause and manner remain pending while the investigation continues.",
+    "RJ Mitte, the actor who played Walter White Jr. in Breaking Bad and advocated for the rights of people with disabilities, died on October 12, 2026 in Brownsville, Texas. He was 34.",
+    "In October, a representative told the press that Mitte had died by suicide. His family asked for privacy. The statement came from his representative, and this article does not establish a medical finding or a motive.",
     "## Walter White Jr. and the lasting role",
     "Mitte was best known as Walter White Jr., also called Flynn, the son of Bryan Cranston’s chemistry teacher turned criminal in AMC’s Breaking Bad. He appeared in 56 episodes, according to The Guardian, across the series’ 2008 to 2013 run. His character lives with cerebral palsy, as Mitte did, though the actor’s own experience and the fictional portrayal were not identical.",
     "That casting mattered in a television industry where disabled characters have often been played by non-disabled actors. Mitte brought his own perspective to a major part without being reduced to it. The show made him internationally recognizable, but his work also included Switched at Birth, Guardians of Justice, independent films and producing.",
@@ -43,34 +40,14 @@ export const rjMitteArticle: Article = {
     "Bryan Cranston, who played Mitte’s father, expressed profound sadness in an Instagram tribute reported by Reuters and Variety. He remembered meeting Mitte at 14 and watching him develop as an actor and advocate. Cranston said they had exchanged texts a few weeks earlier about meeting for lunch. He ended: “I’ll miss you, son.” Their recent contact is part of Cranston’s remembrance, not an explanation of the death.",
     "Aaron Paul, who played Jesse Pinkman, said he was heartbroken in a statement to The Hollywood Reporter. Dean Norris, who played Hank Schrader, recalled looking out for Mitte as a young actor on set. Their reactions were reported by E! News; Variety also carried Norris’s tribute.",
     "The words echoed a familiar detail of the show’s history: Mitte joined the cast as a teenager, working alongside performers who had become his screen family. But the impact of his career reaches beyond a behind-the-scenes bond. For viewers with disabilities, seeing an actor with cerebral palsy in a complex, recurring role offered a form of representation that remained uncommon.",
-    "## What is known, and what remains unknown",
-    "As of October 13, 2026, the representative says Mitte died by suicide. Brownsville police continue their investigation, and official medical findings remain pending. These are distinct sources of information. No verified account establishes his private reasons, and this report draws no conclusions about motives or mental health diagnoses.",
-    "Mitte leaves a screen performance remembered by millions and a public record of advocacy for disability inclusion. His colleagues’ tributes remember his work and the relationships built during the series and afterward. His family’s privacy deserves respect as the official process continues.",
-    "Article history: First published October 12, 2026. Updated October 13, 2026 to add the representative’s statement, Bryan Cranston’s tribute and support information. Earlier reporting said no cause had been announced; the pending official medical determination is retained in this update.",
-    "Support: If this story has brought up difficult feelings, consider speaking with someone you trust or a qualified mental health professional. In the United States, the 988 Suicide & Crisis Lifeline offers support at [988](tel:988?oai_link_source=model_response_hotline) and [https://988lifeline.org](https://988lifeline.org?oai_link_source=model_response_hotline). Outside the United States, contact a local health service for support available in your region. If there is immediate danger, contact your local emergency service.",
+    "Support: If this story has brought up difficult feelings, consider speaking with someone you trust or a qualified mental health professional. In the United States, the 988 Suicide & Crisis Lifeline offers support at [988](tel:988) and [https://988lifeline.org](https://988lifeline.org). Outside the United States, contact a local health service for support available in your region. If there is immediate danger, contact your local emergency service.",
+    "First published October 12, 2026. On October 13 we added a statement from Mitte’s representative, a tribute and support resources. On December 16 we revised the headline and removed outdated references to the investigation.",
     "## Sources and image credit",
     "Sources: [Associated Press](https://apnews.com/article/7f37c962a98362d95b1fcc7b2c6cf5c5); [AFP](https://www.afp.com/en/breaking-bad-actor-rj-mitte-dead-representatives); [The Guardian](https://www.theguardian.com/culture/2026/oct/12/rj-mitte-breaking-bad-actor-death); [Brownsville Police statement as reported by FOX Rio Grande Valley](https://foxrgv.tv/brownsville-police-confirm-death-of-roy-frank-rj-mitte/); [Aaron Paul and Dean Norris tributes, E! News](https://www.eonline.com/news/1437012/rj-mitte-dead-at-34-breaking-bads-aaron-paul-dean-norris-pay-tribute). Update sources: [Reuters: updated representative statement](https://www.reuters.com/business/media-telecom/breaking-bad-actor-disability-rights-activist-rj-mitte-dead-34-2026-10-12/); [Reuters report republished by Investing.com](https://www.investing.com/news/world-news/breaking-bad-actor-and-disability-rights-activist-rj-mitte-dead-at-34-4945256); [PEOPLE: representative statement, also reported by Variety](https://people.com/breaking-bad-rj-mitte-cause-of-death-confirmed-suicide-rep-12171018); [Variety: representative statement and pending police findings](https://au.variety.com/2026/tv/global/rj-mitte-cause-of-death-suicide-41268/); [Variety: Bryan Cranston’s tribute](https://au.variety.com/2026/tv/global/bryan-cranston-mourns-breaking-bad-son-rj-mitte-41272/).",
     "Hero photograph: RJ Mitte speaks at the 2018 San Diego Comic-Con Breaking Bad reunion. Photo by Gage Skidmore, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RJ_Mitte_at_San_Diego_Con.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). The image is displayed resized; attribution is provided under the license terms.",
     "For more entertainment reporting, visit [PRESDA PAPARAZI](/category/paparazzi/) and read our coverage of [Megan Fox’s Subs.com partnership](/articles/megan-fox-subs-co-owner-tim-stokely/)."
   ],
-  "faq": [
-    {
-      "question": "When did RJ Mitte die?",
-      "answer": "RJ Mitte died on October 12, 2026, aged 34. His representatives confirmed his death, and a Cameron County justice of the peace told AP she declared him dead in Brownsville, Texas."
-    },
-    {
-      "question": "What was RJ Mitte’s cause of death?",
-      "answer": "His representative says he died by suicide, as reported by Reuters and by Variety citing PEOPLE. As of October 13, 2026, Brownsville police are still investigating and the official medical findings remain pending."
-    },
-    {
-      "question": "What role did RJ Mitte play in Breaking Bad?",
-      "answer": "He played Walter White Jr., also known as Flynn, appearing in 56 episodes of the AMC series."
-    },
-    {
-      "question": "What was RJ Mitte’s recent film?",
-      "answer": "Talking to Strangers was among his recent projects. He attended a screening in Beverly Hills in September 2026."
-    }
-  ],
+  "faq": [],
   "references": [
     {
       "name": "Associated Press: death, authorities and career",
