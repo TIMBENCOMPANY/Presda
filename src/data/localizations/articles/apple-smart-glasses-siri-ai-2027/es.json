@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-15",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/apple-smart-glasses-siri-ai-concept.jpg",
     "alt": "Concepto de gafas de Apple con gráficos imaginarios de Siri sobre las lentes",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Apple apunta a 2027 para presentar sus primeras gafas inteligentes, según Mark Gurman, de Bloomberg. El plan descrito contempla mostrarlas en su conferencia de desarrolladores y venderlas hacia finales de año, según avance el proyecto. La idea consiste en pedirle a Siri que ejecute acciones de aplicaciones del iPhone mientras el teléfono permanece en el bolsillo. Apple aún no ha anunciado el producto, el precio ni la fecha de venta. [Bloomberg, boletín Power On sobre los planes de Apple](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [Fuente · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
+      "text": "Apple apunta a 2027 para presentar sus primeras gafas inteligentes, según Mark Gurman, de Bloomberg. El plan descrito contempla mostrarlas en su conferencia de desarrolladores y venderlas hacia finales de año, según avance el proyecto. La idea consiste en pedirle a Siri que ejecute acciones de aplicaciones del iPhone mientras el teléfono permanece en el bolsillo. Apple aún no ha anunciado el producto, el precio ni la fecha de venta. [Bloomberg, boletín Power On sobre los planes de Apple](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [Digital Trends · Posibles funciones de las gafas inteligentes](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los informes apuntan a cámaras, micrófonos y altavoces en la montura. Esa combinación favorece el uso de la voz. Siri podría responder usando información visual cuando resulte pertinente. Informaciones anteriores también mencionaban llamadas, reproducción de audio y notificaciones. Esas funciones se pueden ofrecer sin proyectar mapas ni mensajes delante del usuario. [Fuente · www.macrumors.com](https://www.macrumors.com/2026/07/26/apple-smart-glasses-wwdc-2027-report/) [Fuente · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
+      "text": "Los informes apuntan a cámaras, micrófonos y altavoces en la montura. Esa combinación favorece el uso de la voz. Siri podría responder usando información visual cuando resulte pertinente. Informaciones anteriores también mencionaban llamadas, reproducción de audio y notificaciones. Esas funciones se pueden ofrecer sin proyectar mapas ni mensajes delante del usuario. [MacRumors · Información de Bloomberg sobre las gafas de Apple](https://www.macrumors.com/2026/07/26/apple-smart-glasses-wwdc-2027-report/) [Digital Trends · Posibles funciones de las gafas inteligentes](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las informaciones describen un primer modelo sin pantalla. Los gráficos de la ilustración son imaginarios. Sin pantalla, las indicaciones podrían darse en voz alta y una confirmación podría oírse o llegar al móvil vinculado. Eso cambia qué aplicaciones resultan adecuadas. Preguntar por el próximo giro lleva segundos. Elegir entre varias direcciones casi idénticas suele ser más fácil en una pantalla. [Fuente · www.macrumors.com](https://www.macrumors.com/2026/07/26/apple-smart-glasses-wwdc-2027-report/)"
+      "text": "Las informaciones describen un primer modelo sin pantalla. Los gráficos de la ilustración son imaginarios. Sin pantalla, las indicaciones podrían darse en voz alta y una confirmación podría oírse o llegar al móvil vinculado. Eso cambia qué aplicaciones resultan adecuadas. Preguntar por el próximo giro lleva segundos. Elegir entre varias direcciones casi idénticas suele ser más fácil en una pantalla. [MacRumors · Información de Bloomberg sobre las gafas de Apple](https://www.macrumors.com/2026/07/26/apple-smart-glasses-wwdc-2027-report/)"
     },
     {
       "type": "table",
@@ -82,7 +82,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En la documentación de Apple, App Intents permite a los desarrolladores exponer acciones y datos a Siri y a otras funciones del sistema. Una aplicación musical puede declarar una acción para reproducir un álbum. Así Siri sabe qué acción llamar y qué álbum indicar. Según Bloomberg, el producto aprovecharía las aplicaciones existentes del iPhone sin una tienda propia para las gafas de primera generación. [Fuente · developer.apple.com](https://developer.apple.com/documentation/appintents) [Bloomberg, boletín Power On sobre los planes de Apple](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [Fuente · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
+      "text": "En la documentación de Apple, App Intents permite a los desarrolladores exponer acciones y datos a Siri y a otras funciones del sistema. Una aplicación musical puede declarar una acción para reproducir un álbum. Así Siri sabe qué acción llamar y qué álbum indicar. Según Bloomberg, el producto aprovecharía las aplicaciones existentes del iPhone sin una tienda propia para las gafas de primera generación. [Apple Developer · Documentación de App Intents](https://developer.apple.com/documentation/appintents) [Bloomberg, boletín Power On sobre los planes de Apple](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [Digital Trends · Posibles funciones de las gafas inteligentes](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
     },
     {
       "type": "subheading",
@@ -90,7 +90,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Imaginemos una reserva en un restaurante. Si existe una acción compatible, Siri podría enviar la hora y el número de comensales. Un depósito podría requerir confirmación. El ejemplo explica cómo funcionaría el sistema y no corresponde a una prestación anunciada. El resultado depende de las acciones que ofrezca cada aplicación, los permisos y el modo en que el teléfono gestiona el acceso y los pagos. Instalar una aplicación no vuelve accesibles por voz todos sus controles. [Fuente · developer.apple.com](https://developer.apple.com/documentation/appintents) [Fuente · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
+      "text": "Imaginemos una reserva en un restaurante. Si existe una acción compatible, Siri podría enviar la hora y el número de comensales. Un depósito podría requerir confirmación. El ejemplo explica cómo funcionaría el sistema y no corresponde a una prestación anunciada. El resultado depende de las acciones que ofrezca cada aplicación, los permisos y el modo en que el teléfono gestiona el acceso y los pagos. Instalar una aplicación no vuelve accesibles por voz todos sus controles. [Apple Developer · Documentación de App Intents](https://developer.apple.com/documentation/appintents) [Digital Trends · Posibles funciones de las gafas inteligentes](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
     },
     {
       "type": "heading",
@@ -102,11 +102,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La vista previa para desarrolladores de Siri IA explica cómo hacer que el asistente encuentre acciones y contenido de las aplicaciones. Ese trabajo puede avanzar en dispositivos que ya existen. Si las gafas usan el mismo sistema, los desarrolladores podrían probar acciones antes de la venta. Para los compradores quedaría saber qué idiomas y servicios funcionan desde el primer día y si necesitan conexión a internet. La vista previa no resuelve esas dudas sobre las gafas. [Fuente · developer.apple.com](https://developer.apple.com/documentation/appintents)"
+      "text": "La vista previa para desarrolladores de Siri IA explica cómo hacer que el asistente encuentre acciones y contenido de las aplicaciones. Ese trabajo puede avanzar en dispositivos que ya existen. Si las gafas usan el mismo sistema, los desarrolladores podrían probar acciones antes de la venta. Para los compradores quedaría saber qué idiomas y servicios funcionan desde el primer día y si necesitan conexión a internet. La vista previa no resuelve esas dudas sobre las gafas. [Apple Developer · Documentación de App Intents](https://developer.apple.com/documentation/appintents)"
     },
     {
       "type": "paragraph",
-      "text": "Una cámara a la altura de los ojos cambia el contexto de una foto. Importa saber cuándo se activa, si otros pueden ver un indicador y qué ocurre con las imágenes captadas. Además, la cámara, el audio y las conexiones inalámbricas consumen energía de una batería pequeña. Se desconocen el precio, la autonomía, los teléfonos compatibles y el tratamiento de las imágenes mientras Apple no publique las especificaciones. [Fuente · www.macrumors.com](https://www.macrumors.com/2026/07/26/apple-smart-glasses-wwdc-2027-report/)"
+      "text": "Una cámara a la altura de los ojos cambia el contexto de una foto. Importa saber cuándo se activa, si otros pueden ver un indicador y qué ocurre con las imágenes captadas. Además, la cámara, el audio y las conexiones inalámbricas consumen energía de una batería pequeña. Se desconocen el precio, la autonomía, los teléfonos compatibles y el tratamiento de las imágenes mientras Apple no publique las especificaciones. [MacRumors · Información de Bloomberg sobre las gafas de Apple](https://www.macrumors.com/2026/07/26/apple-smart-glasses-wwdc-2027-report/)"
     },
     {
       "type": "paragraph",
@@ -119,15 +119,15 @@
       "url": "https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan"
     },
     {
-      "label": "Fuente · developer.apple.com",
+      "label": "Apple Developer · Documentación de App Intents",
       "url": "https://developer.apple.com/documentation/appintents"
     },
     {
-      "label": "Fuente · www.digitaltrends.com",
+      "label": "Digital Trends · Posibles funciones de las gafas inteligentes",
       "url": "https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/"
     },
     {
-      "label": "Fuente · www.macrumors.com",
+      "label": "MacRumors · Información de Bloomberg sobre las gafas de Apple",
       "url": "https://www.macrumors.com/2026/07/26/apple-smart-glasses-wwdc-2027-report/"
     }
   ],

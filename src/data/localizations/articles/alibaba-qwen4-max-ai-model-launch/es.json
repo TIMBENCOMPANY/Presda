@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Alibaba lanzó Qwen4-Max el 16 de noviembre de 2026 tras una fase de acceso limitado. El modelo estrella admite imágenes y ofrece una ventana de contexto de un millón de tokens. La empresa lo dirige a tareas que requieren más de una respuesta breve, como examinar gráficos o trabajar en un proyecto de código. El estreno añade un servicio alojado a la lista de sistemas avanzados que pueden comparar los desarrolladores. [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [Fuente · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
+      "text": "Alibaba lanzó Qwen4-Max el 16 de noviembre de 2026 tras una fase de acceso limitado. El modelo estrella admite imágenes y ofrece una ventana de contexto de un millón de tokens. La empresa lo dirige a tareas que requieren más de una respuesta breve, como examinar gráficos o trabajar en un proyecto de código. El estreno añade un servicio alojado a la lista de sistemas avanzados que pueden comparar los desarrolladores. [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [TechNode · Precios de la API de Qwen4-Max](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
     },
     {
       "type": "heading",
@@ -98,11 +98,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Alibaba ofrece la API y un plan de tokens en QwenCloud y también cita QwenWork y QwenStudio. El precio destacado, 0,075 dólares por millón de tokens, se aplica a las entradas elegibles que ya están en la caché implícita. Las entradas nuevas y las respuestas pueden tener otras tarifas. Para presupuestar el servicio, interesa mirar la tabla completa y medir el coste por tarea resuelta. [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [Fuente · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
+      "text": "Alibaba ofrece la API y un plan de tokens en QwenCloud y también cita QwenWork y QwenStudio. El precio destacado, 0,075 dólares por millón de tokens, se aplica a las entradas elegibles que ya están en la caché implícita. Las entradas nuevas y las respuestas pueden tener otras tarifas. Para presupuestar el servicio, interesa mirar la tabla completa y medir el coste por tarea resuelta. [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [TechNode · Precios de la API de Qwen4-Max](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
     },
     {
       "type": "paragraph",
-      "text": "Los pesos del modelo Max permanecen cerrados. Alibaba prevé otros modelos Qwen4 más pequeños con pesos descargables, una diferencia importante para las organizaciones que gestionan su propia infraestructura. Véase también [cómo Samsung invierte en centros de datos de IA](/articles/samsung-ai-data-center-expansion/). [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [Fuente · thenextweb.com](https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights)"
+      "text": "Los pesos del modelo Max permanecen cerrados. Alibaba prevé otros modelos Qwen4 más pequeños con pesos descargables, una diferencia importante para las organizaciones que gestionan su propia infraestructura. Véase también [cómo Samsung invierte en centros de datos de IA](/articles/samsung-ai-data-center-expansion/). [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [The Next Web · Lanzamiento de Qwen4-Max](https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights)"
     },
     {
       "type": "subheading",
@@ -119,11 +119,11 @@
       "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1"
     },
     {
-      "label": "Fuente · technode.com",
+      "label": "TechNode · Precios de la API de Qwen4-Max",
       "url": "https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/"
     },
     {
-      "label": "Fuente · thenextweb.com",
+      "label": "The Next Web · Lanzamiento de Qwen4-Max",
       "url": "https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights"
     }
   ],

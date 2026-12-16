@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "أطلقت علي بابا نموذج Qwen4-Max في 16 نوفمبر 2026 بعد إتاحته لفترة محدودة في وقت سابق من الشهر. ويجمع النموذج بين تحليل الصور ونافذة سياق تبلغ مليون رمز. وتطرحه الشركة لمهام تستغرق أكثر من إجابة سريعة، مثل قراءة رسوم بيانية أو العمل على مشروع برمجي. ويضيف الإطلاق خدمة جديدة يمكن مقارنتها بالنماذج الرائدة. [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [المصدر · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
+      "text": "أطلقت علي بابا نموذج Qwen4-Max في 16 نوفمبر 2026 بعد إتاحته لفترة محدودة في وقت سابق من الشهر. ويجمع النموذج بين تحليل الصور ونافذة سياق تبلغ مليون رمز. وتطرحه الشركة لمهام تستغرق أكثر من إجابة سريعة، مثل قراءة رسوم بيانية أو العمل على مشروع برمجي. ويضيف الإطلاق خدمة جديدة يمكن مقارنتها بالنماذج الرائدة. [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [TechNode · أسعار واجهة Qwen4-Max](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
     },
     {
       "type": "heading",
@@ -98,11 +98,11 @@
     },
     {
       "type": "paragraph",
-      "text": "تعرض الشركة واجهة برمجية وباقة رموز عبر QwenCloud، وتذكر أيضاً QwenWork وQwenStudio. ويخص سعر 0.075 دولار لكل مليون رمز المدخلات المؤهلة لإعادة الاستخدام من الذاكرة المؤقتة الضمنية. وقد يكون للمدخلات الجديدة والمخرجات سعر مختلف. لذلك يفيد قياس التكلفة لكل مهمة مكتملة ومراجعة جدول الأسعار كاملاً. [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [المصدر · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
+      "text": "تعرض الشركة واجهة برمجية وباقة رموز عبر QwenCloud، وتذكر أيضاً QwenWork وQwenStudio. ويخص سعر 0.075 دولار لكل مليون رمز المدخلات المؤهلة لإعادة الاستخدام من الذاكرة المؤقتة الضمنية. وقد يكون للمدخلات الجديدة والمخرجات سعر مختلف. لذلك يفيد قياس التكلفة لكل مهمة مكتملة ومراجعة جدول الأسعار كاملاً. [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [TechNode · أسعار واجهة Qwen4-Max](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
     },
     {
       "type": "paragraph",
-      "text": "تُقدّم الشركة النموذج الأبرز كخدمة مستضافة بأوزان مغلقة. وتعتزم إتاحة نماذج أصغر من عائلة Qwen4 بأوزان قابلة للتنزيل. وهذا مهم للمؤسسات التي تحتاج إلى تشغيل النماذج داخل بنيتها التحتية. اقرأ أيضاً [استثمارات سامسونغ في مراكز بيانات الذكاء الاصطناعي](/articles/samsung-ai-data-center-expansion/). [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [المصدر · thenextweb.com](https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights)"
+      "text": "تُقدّم الشركة النموذج الأبرز كخدمة مستضافة بأوزان مغلقة. وتعتزم إتاحة نماذج أصغر من عائلة Qwen4 بأوزان قابلة للتنزيل. وهذا مهم للمؤسسات التي تحتاج إلى تشغيل النماذج داخل بنيتها التحتية. اقرأ أيضاً [استثمارات سامسونغ في مراكز بيانات الذكاء الاصطناعي](/articles/samsung-ai-data-center-expansion/). [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [The Next Web · إطلاق Qwen4-Max](https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights)"
     },
     {
       "type": "subheading",
@@ -119,11 +119,11 @@
       "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1"
     },
     {
-      "label": "المصدر · technode.com",
+      "label": "TechNode · أسعار واجهة Qwen4-Max",
       "url": "https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/"
     },
     {
-      "label": "المصدر · thenextweb.com",
+      "label": "The Next Web · إطلاق Qwen4-Max",
       "url": "https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights"
     }
   ],
