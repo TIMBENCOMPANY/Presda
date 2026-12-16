@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-05",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/crypto-market-selloff-bitcoin-security-fears-december-2026.jpg",
     "alt": "Montage assisté par IA : un trader inquiet, des jetons symboliques et un graphique illustratif en baisse",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La baisse du bitcoin des 4 et 5 décembre 2026 devient une épreuve de confiance pour les actifs numériques. Les investisseurs réagissent aux avertissements sur la recherche cryptographique et les implications possibles de l’intelligence artificielle. Axios rapporte plus de 200 milliards de dollars de valeur de marché perdus en une journée. Il s’agit d’une estimation datée des valorisations, pas d’un montant d’argent retiré du système financier. [Associated Press, chute du bitcoin le 4 décembre](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d) [Source · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security)"
+      "text": "La baisse du bitcoin des 4 et 5 décembre 2026 devient une épreuve de confiance pour les actifs numériques. Les investisseurs réagissent aux avertissements sur la recherche cryptographique et les implications possibles de l’intelligence artificielle. Axios rapporte plus de 200 milliards de dollars de valeur de marché perdus en une journée. Il s’agit d’une estimation datée des valorisations, pas d’un montant d’argent retiré du système financier. [Associated Press, chute du bitcoin le 4 décembre](https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d) [Axios · Chute des cryptomonnaies le 5 décembre](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security)"
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les agrégats varient selon le fournisseur, les jetons retenus et l’heure. Cet article retient la formulation étayée d’une baisse de valeur rapportée supérieure à 200 milliards, avec ses limites. Pour comparer deux chiffres, il faut aligner fournisseur, périmètre et deux instants de mesure. [Source · www.axios.com](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [Source · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+      "text": "Les agrégats varient selon le fournisseur, les jetons retenus et l’heure. Cet article retient la formulation étayée d’une baisse de valeur rapportée supérieure à 200 milliards, avec ses limites. Pour comparer deux chiffres, il faut aligner fournisseur, périmètre et deux instants de mesure. [Axios · Chute des cryptomonnaies le 5 décembre](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [CoinGecko · Calcul de la capitalisation](https://www.coingecko.com/en/methodology)"
     },
     {
       "type": "table",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La capitalisation d’un jeton correspond généralement au cours multiplié par l’offre en circulation. CoinGecko additionne les capitalisations des projets suivis pour établir son agrégat mondial. Une transaction à un cours inférieur peut revaloriser à la baisse une offre bien plus importante. Cette perte de valeur ne signifie ni que tous les détenteurs ont vendu, ni qu’autant de dollars ont quitté les plateformes. [Source · www.coingecko.com](https://www.coingecko.com/en/methodology)"
+      "text": "La capitalisation d’un jeton correspond généralement au cours multiplié par l’offre en circulation. CoinGecko additionne les capitalisations des projets suivis pour établir son agrégat mondial. Une transaction à un cours inférieur peut revaloriser à la baisse une offre bien plus importante. Cette perte de valeur ne signifie ni que tous les détenteurs ont vendu, ni qu’autant de dollars ont quitté les plateformes. [CoinGecko · Calcul de la capitalisation](https://www.coingecko.com/en/methodology)"
     },
     {
       "type": "subheading",
@@ -107,11 +107,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le document primaire central est la déclaration conjointe du 2 décembre de l’Office of the National Cyber Director, de la NSA et de la CISA. Des entreprises américaines d’IA y signalent des découvertes touchant certaines méthodes cryptographiques utilisées. Mais les agences estiment que ces avancées ne constituent pas une menace immédiate et généralisée. Elles demandent modernisation et coordination, sans annoncer que le bitcoin est cassé. [Source · www.whitehouse.gov](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf)"
+      "text": "Le document primaire central est la déclaration conjointe du 2 décembre de l’Office of the National Cyber Director, de la NSA et de la CISA. Des entreprises américaines d’IA y signalent des découvertes touchant certaines méthodes cryptographiques utilisées. Mais les agences estiment que ces avancées ne constituent pas une menace immédiate et généralisée. Elles demandent modernisation et coordination, sans annoncer que le bitcoin est cassé. [ONCD, NSA, CISA · Déclaration du 2 décembre sur le chiffrement](https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf)"
     },
     {
       "type": "paragraph",
-      "text": "La cryptographie n’est pas une serrure unique. Signatures numériques, établissement de clés et chiffrement répondent à des fonctions différentes ; une avancée contre une construction ne défait pas automatiquement toutes les autres. Le programme post-quantique du NIST établit des normes pour les clés et signatures. Il éclaire la préparation à long terme, sans dater une éventuelle défaillance d’une cryptomonnaie ni garantir sa valeur financière. [Source · csrc.nist.gov](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography)"
+      "text": "La cryptographie n’est pas une serrure unique. Signatures numériques, établissement de clés et chiffrement répondent à des fonctions différentes ; une avancée contre une construction ne défait pas automatiquement toutes les autres. Le programme post-quantique du NIST établit des normes pour les clés et signatures. Il éclaire la préparation à long terme, sans dater une éventuelle défaillance d’une cryptomonnaie ni garantir sa valeur financière. [NIST · Programme de cryptographie post-quantique](https://csrc.nist.gov/Projects/Post-Quantum-Cryptography)"
     },
     {
       "type": "heading",
@@ -123,11 +123,11 @@
     },
     {
       "type": "paragraph",
-      "text": "L’économie peut renforcer ces pressions. Un financement plus cher renchérit le levier ; les anticipations de croissance modifient l’appétit pour le risque. Le rapport américain du 4 décembre décrit l’emploi de novembre comme pratiquement stable, avec une baisse préliminaire de 6 000 postes et un chômage à 4,0 %. Ce contexte ne chiffre pas sa contribution au recul du bitcoin et ne tranche pas la prochaine décision de taux. [Source · www.bls.gov](https://www.bls.gov/news.release/archives/empsit_12042026.htm)"
+      "text": "L’économie peut renforcer ces pressions. Un financement plus cher renchérit le levier ; les anticipations de croissance modifient l’appétit pour le risque. Le rapport américain du 4 décembre décrit l’emploi de novembre comme pratiquement stable, avec une baisse préliminaire de 6 000 postes et un chômage à 4,0 %. Ce contexte ne chiffre pas sa contribution au recul du bitcoin et ne tranche pas la prochaine décision de taux. [BLS · Rapport sur l’emploi de novembre 2026](https://www.bls.gov/news.release/archives/empsit_12042026.htm)"
     },
     {
       "type": "paragraph",
-      "text": "Une nouvelle déclaration primaire est publiée le 5 décembre. Anthropic et OpenAI indiquent avoir trouvé séparément, lors de tests de modèles non publiés, des faiblesses mathématiques qui ne touchent pas les normes post-quantiques du NIST et ne constituent pas une menace immédiate pour le public. Les entreprises disent restreindre l’accès à ces découvertes. Cette précision éclaire les ventes, sans démontrer une attaque réussie contre le bitcoin. [Source · www.anthropic.com](https://www.anthropic.com/news/joint-statement-cryptography)"
+      "text": "Une nouvelle déclaration primaire est publiée le 5 décembre. Anthropic et OpenAI indiquent avoir trouvé séparément, lors de tests de modèles non publiés, des faiblesses mathématiques qui ne touchent pas les normes post-quantiques du NIST et ne constituent pas une menace immédiate pour le public. Les entreprises disent restreindre l’accès à ces découvertes. Cette précision éclaire les ventes, sans démontrer une attaque réussie contre le bitcoin. [Anthropic, OpenAI · Déclaration commune sur la cryptographie](https://www.anthropic.com/news/joint-statement-cryptography)"
     },
     {
       "type": "heading",
@@ -144,27 +144,27 @@
       "url": "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d"
     },
     {
-      "label": "Source · www.axios.com",
+      "label": "Axios · Chute des cryptomonnaies le 5 décembre",
       "url": "https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security"
     },
     {
-      "label": "Source · www.coingecko.com",
+      "label": "CoinGecko · Calcul de la capitalisation",
       "url": "https://www.coingecko.com/en/methodology"
     },
     {
-      "label": "Source · www.whitehouse.gov",
+      "label": "ONCD, NSA, CISA · Déclaration du 2 décembre sur le chiffrement",
       "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/Encryption-Statement.pdf"
     },
     {
-      "label": "Source · csrc.nist.gov",
+      "label": "NIST · Programme de cryptographie post-quantique",
       "url": "https://csrc.nist.gov/Projects/Post-Quantum-Cryptography"
     },
     {
-      "label": "Source · www.bls.gov",
+      "label": "BLS · Rapport sur l’emploi de novembre 2026",
       "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
     },
     {
-      "label": "Source · www.anthropic.com",
+      "label": "Anthropic, OpenAI · Déclaration commune sur la cryptographie",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography"
     }
   ],

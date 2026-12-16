@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Un estudio de Nature propone una explicación de cómo ciertas mutaciones en un complejo regulador de genes favorecen el cáncer. Afecta a alteraciones relacionadas con BAF, una familia descrita en alrededor del 20% de los cánceres humanos. Los investigadores identifican una dependencia de CTCF y la organización del ADN que podría orientar nuevos fármacos. No demuestran curar a uno de cada cinco pacientes ni un tratamiento único eficaz para todos esos tumores. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      "text": "Un estudio de Nature propone una explicación de cómo ciertas mutaciones en un complejo regulador de genes favorecen el cáncer. Afecta a alteraciones relacionadas con BAF, una familia descrita en alrededor del 20% de los cánceres humanos. Los investigadores identifican una dependencia de CTCF y la organización del ADN que podría orientar nuevos fármacos. No demuestran curar a uno de cada cinco pacientes ni un tratamiento único eficaz para todos esos tumores. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Nature · Complejos SWI/SNF, CTCF y cohesina](https://www.nature.com/articles/s41586-026-11197-w)"
     },
     {
       "type": "heading",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Publicado el 28 de octubre de 2026, el trabajo se titula SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine describe un mecanismo que conecta la disfunción de BAF con cambios de actividad génica. Es investigación mecanística y preclínica. El 20% expresa la frecuencia de una familia de mutaciones, no una tasa de respuesta observada en un ensayo clínico. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      "text": "Publicado el 28 de octubre de 2026, el trabajo se titula SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine describe un mecanismo que conecta la disfunción de BAF con cambios de actividad génica. Es investigación mecanística y preclínica. El 20% expresa la frecuencia de una familia de mutaciones, no una tasa de respuesta observada en un ensayo clínico. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Nature · Complejos SWI/SNF, CTCF y cohesina](https://www.nature.com/articles/s41586-026-11197-w)"
     },
     {
       "type": "table",
@@ -79,11 +79,11 @@
     },
     {
       "type": "paragraph",
-      "text": "El ADN se empaqueta con proteínas formando cromatina. Su organización influye en las interacciones entre genes y elementos reguladores. BAF pertenece a los complejos remodeladores SWI/SNF, que utilizan energía para modificar ese empaquetado. CTCF y cohesina organizan límites y bucles. Alterar esa arquitectura puede cambiar la actividad de genes sin modificar sus secuencias, extendiendo el efecto de un regulador a numerosas posiciones. [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      "text": "El ADN se empaqueta con proteínas formando cromatina. Su organización influye en las interacciones entre genes y elementos reguladores. BAF pertenece a los complejos remodeladores SWI/SNF, que utilizan energía para modificar ese empaquetado. CTCF y cohesina organizan límites y bucles. Alterar esa arquitectura puede cambiar la actividad de genes sin modificar sus secuencias, extendiendo el efecto de un regulador a numerosas posiciones. [Nature · Complejos SWI/SNF, CTCF y cohesina](https://www.nature.com/articles/s41586-026-11197-w)"
     },
     {
       "type": "paragraph",
-      "text": "El equipo alteró BAF mediante eliminación de ARID1A e inhibición farmacológica en sistemas experimentales de mamíferos. Examinó accesibilidad de cromatina, unión de proteínas y contactos tridimensionales. El hallazgo central fue mayor acceso a sitios de CTCF tras perder función BAF. Perturbar los posibles socios permitió comprobar su necesidad para los cambios, en vez de observar únicamente su coexistencia. [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      "text": "El equipo alteró BAF mediante eliminación de ARID1A e inhibición farmacológica en sistemas experimentales de mamíferos. Examinó accesibilidad de cromatina, unión de proteínas y contactos tridimensionales. El hallazgo central fue mayor acceso a sitios de CTCF tras perder función BAF. Perturbar los posibles socios permitió comprobar su necesidad para los cambios, en vez de observar únicamente su coexistencia. [Nature · Complejos SWI/SNF, CTCF y cohesina](https://www.nature.com/articles/s41586-026-11197-w)"
     },
     {
       "type": "heading",
@@ -124,7 +124,7 @@
       "url": "https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations"
     },
     {
-      "label": "Fuente · www.nature.com",
+      "label": "Nature · Complejos SWI/SNF, CTCF y cohesina",
       "url": "https://www.nature.com/articles/s41586-026-11197-w"
     },
     {
