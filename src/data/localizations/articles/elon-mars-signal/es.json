@@ -29,7 +29,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-05-20",
-  "updatedAt": "2026-09-02",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/elon-musk-mars-signal-2026.webp",
     "alt": "Elon Musk sobre una ciudad futurista con las marcas SpaceX y Tesla"
@@ -333,11 +333,11 @@
     },
     {
       "type": "paragraph",
-      "text": "El estado actual basado en la evidencia es más simple. La propia página de SpaceX sobre Marte dice que los vuelos de carga a la superficie marciana no comienzan antes de 2028. Esa es una aspiración ligada a la preparación futura de Starship, no una prueba de que la carga aterrizará con éxito en esa ventana. Ninguna fuente autorizada confirma un año específico de aterrizaje en Marte con tripulación a partir del 2 de septiembre de 2026."
+      "text": "SpaceX sitúa el inicio de los vuelos de carga a la superficie de Marte en 2028 como muy pronto. La tarifa publicada es de 100 millones de dólares por tonelada métrica. Transportar una tonelada completa a ese precio supondría un coste medio de 100.000 dólares por kilogramo. [SpaceX, objetivos del programa marciano](https://www.spacex.com/humanspaceflight/mars)"
     },
     {
       "type": "paragraph",
-      "text": "Esto no significa que el plan para Marte carezca de sentido. SpaceX suele utilizar objetivos ambiciosos para impulsar el ritmo de desarrollo. Pero un objetivo fallido debe leerse como parte del patrón histórico: la compañía puede moverse rápidamente según los estándares de la industria espacial y al mismo tiempo tardar más de lo que sugieren las declaraciones públicas más dramáticas de Musk."
+      "text": "Para enviar un instrumento pequeño habría que consultar la carga mínima, la integración y la entrega en superficie. La media calculada para una tonelada no permite saber cuánto costaría enviar un kilo por separado. El calendario de carga tampoco fija la fecha de un aterrizaje tripulado. [SpaceX, objetivos del programa marciano](https://www.spacex.com/humanspaceflight/mars)"
     },
     {
       "type": "heading",

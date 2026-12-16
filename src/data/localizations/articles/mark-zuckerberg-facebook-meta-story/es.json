@@ -28,7 +28,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/mark-zuckerberg-meta-building-approved.jpg",
     "alt": "Imagen editorial de Mark Zuckerberg ante un edificio acristalado con el nombre y el logotipo de Meta."
@@ -140,7 +140,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En su formulario 10-K de 2025, Meta declaró unos ingresos totales de 164.500 millones de dólares correspondientes a 2024, con una inmensa mayoría procedente de la publicidad. El segmento Family of Apps generó casi todos los ingresos, mientras que Reality Labs aportó una cantidad mucho menor y registró grandes pérdidas operativas vinculadas a inversiones a largo plazo en el metaverso y los dispositivos."
+      "text": "Según su informe anual, Meta ingresó 200.970 millones de dólares en 2025, frente a 164.500 millones en 2024. La publicidad aportó 196.180 millones en 2025, cerca del 97,6 % de los ingresos de todo el grupo, incluida la división Reality Labs. [Meta Platforms, formulario 10-K de 2025, desglose de ingresos](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm)"
     },
     {
       "type": "paragraph",
@@ -483,6 +483,10 @@
     {
       "label": "Chan Zuckerberg Initiative: información sobre CZI",
       "url": "https://chanzuckerberg.com/about/"
+    },
+    {
+      "label": "Meta Platforms, formulario 10-K de 2025, desglose de ingresos",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
     }
   ],
   "faq": [

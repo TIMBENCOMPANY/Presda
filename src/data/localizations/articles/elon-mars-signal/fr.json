@@ -29,7 +29,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-05-20",
-  "updatedAt": "2026-09-02",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/elon-musk-mars-signal-2026.webp",
     "alt": "Elon Musk au-dessus d'une ville futuriste avec les marques SpaceX et Tesla"
@@ -333,11 +333,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le statut actuel, fondé sur des preuves, est plus simple. La propre page Mars de SpaceX indique que les vols cargo vers la surface martienne ne commenceront pas avant 2028. Il s'agit d'une aspiration liée à la préparation future de Starship, et non d'une preuve que le fret atterrira avec succès dans cette fenêtre. Aucune source faisant autorité ne confirme une année spécifique d’atterrissage sur Mars avec équipage au 2 septembre 2026."
+      "text": "SpaceX envisage ses premiers vols de fret vers la surface de Mars au plus tôt en 2028. Le tarif affiché est de 100 millions de dollars la tonne. Pour une tonne entière transportée à ce tarif, le coût moyen serait de 100 000 dollars par kilogramme. [SpaceX, objectifs du programme martien](https://www.spacex.com/humanspaceflight/mars)"
     },
     {
       "type": "paragraph",
-      "text": "Cela ne rend pas le plan Mars dénué de sens. SpaceX utilise souvent des objectifs ambitieux pour accélérer le rythme de développement. Mais un objectif manqué doit être interprété comme faisant partie du modèle historique : l’entreprise peut agir rapidement selon les normes de l’industrie spatiale tout en prenant plus de temps que ne le suggèrent les déclarations publiques les plus dramatiques de Musk."
+      "text": "Pour un petit instrument, il resterait à se renseigner sur la charge minimale, l’intégration et la livraison au sol. La moyenne calculée pour une tonne ne permet pas de chiffrer un envoi isolé d’un kilogramme. Le calendrier du fret laisse aussi ouverte la date d’un atterrissage habité. [SpaceX, objectifs du programme martien](https://www.spacex.com/humanspaceflight/mars)"
     },
     {
       "type": "heading",

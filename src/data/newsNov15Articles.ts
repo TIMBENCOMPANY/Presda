@@ -16266,15 +16266,15 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "624",
     "slug": "shakira-pies-descalzos-foundation-education-schools",
-    "title": "How Shakira Is Transforming Lives Through Education",
-    "seoTitle": "Shakira’s Pies Descalzos Foundation: Schools and Education",
+    "title": "How Shakira’s Pies Descalzos Foundation helps fund schools in Colombia",
+    "seoTitle": "How Shakira’s Pies Descalzos Foundation helps fund schools in Colombia",
     "seoTitleAbsolute": true,
     "metaDescription": "How Shakira’s Pies Descalzos Foundation supports education in Colombia, with documented school projects, dated activity figures and public partnerships.",
     "excerpt": "How Shakira’s Pies Descalzos Foundation supports education in Colombia, with documented school projects, dated activity figures and public partnerships.",
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-11-27",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -16282,7 +16282,7 @@ export const newsNov15Articles: Article[] = [
     "coverAlt": "AI-generated editorial illustration imagining Shakira in a classroom with books and a globe",
     "headlineHighlights": {
       "red": "Shakira",
-      "gold": "Education"
+      "gold": "schools"
     },
     "tags": [
       "Shakira",
@@ -16339,7 +16339,7 @@ export const newsNov15Articles: Article[] = [
       "The credit is therefore both personal and collective. Creating and publicly supporting a long-running foundation is a meaningful part of Shakira’s public life. Teaching a class, managing an educational project and keeping a public school functioning are other kinds of contribution. A complete account recognizes those roles together rather than turning the communities served into a passive background for a celebrity portrait.",
       "## A documented contribution, with the long term still in view",
       "The strongest evidence is concrete: a foundation dating to 1997, public cooperation agreements, named schools, annual activity figures and a current government financing record. These support a substantial account of educational work. They do not establish a single verified total for every unique life changed, nor prove that every participant’s later outcome was caused by the foundation alone.",
-      "Shakira’s contribution is most convincing when described through that real structure. Her visibility helps open doors; educators, families and partner institutions keep the work grounded. A school that remains useful, a child able to continue learning and an organization willing to report what it does are less theatrical than a slogan, but they explain why education has become an enduring part of her story beyond music."
+      "In Tibú, the two reported contributions add up to 21.335 billion Colombian pesos. The foundation’s share works out to about 46% and the national government’s to 54%. To see whether the school is reaching its capacity, the next figure to look for is actual enrolment per shift. [Norte de Santander, March 31, 2026 report, page 8: Tibú school and financing](https://administrador.nortedesantander.gov.co/wp-content/uploads/2026/05/Gestion-NdS-1erT-2026-10-EDUCACION.pdf)"
     ],
     "references": [
       {

@@ -28,7 +28,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/mark-zuckerberg-meta-building-approved.jpg",
     "alt": "Image éditoriale représentant Mark Zuckerberg devant un bâtiment vitré portant le nom et le logo Meta."
@@ -140,7 +140,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Dans son formulaire 10-K de 2025, Meta indique un chiffre d’affaires total de 164,50 milliards de dollars pour 2024, dont l’immense majorité provient de la publicité. Le segment Family of Apps génère presque tout le chiffre d’affaires, tandis que Reality Labs reste une source de revenus bien plus modeste, avec de lourdes pertes d’exploitation liées aux investissements de long terme dans le métavers et les appareils."
+      "text": "Selon son rapport annuel, Meta a réalisé un chiffre d’affaires de 200,97 milliards de dollars en 2025, contre 164,50 milliards en 2024. La publicité a rapporté 196,18 milliards en 2025, soit environ 97,6 % des recettes du groupe, branche Reality Labs comprise. [Meta Platforms, formulaire 10-K de 2025, ventilation du chiffre d’affaires](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm)"
     },
     {
       "type": "paragraph",
@@ -483,6 +483,10 @@
     {
       "label": "Chan Zuckerberg Initiative : présentation de CZI",
       "url": "https://chanzuckerberg.com/about/"
+    },
+    {
+      "label": "Meta Platforms, formulaire 10-K de 2025, ventilation du chiffre d’affaires",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
     }
   ],
   "faq": [

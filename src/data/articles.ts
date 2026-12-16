@@ -24469,7 +24469,7 @@ export const articles: Article[] = [
       "Mark Zuckerberg built Facebook from a Harvard project into Meta, one of the world's most powerful technology companies, reshaping communication, advertising, privacy and AI.",
     category: "Business",
     date: "2026-09-08",
-    lastUpdated: "2026-09-08",
+    lastUpdated: "2026-12-17",
     author: "PRESDA Editorial",
     coverImage: "/articles/mark-zuckerberg-meta-building-approved.jpg",
     heroPreserveAspect: true,
@@ -24503,7 +24503,7 @@ export const articles: Article[] = [
       "## How Meta Makes Money",
       "Meta's business model is primarily advertising.",
       "Advertisers pay to reach people across Facebook, Instagram, Messenger, WhatsApp and related services. Meta's systems use signals from user activity, content engagement, advertiser goals and machine-learning models to place ads.",
-      "In its 2025 Form 10-K, Meta reported $164.50 billion in total revenue for 2024, with advertising making up the overwhelming majority of that revenue. Its Family of Apps segment generated nearly all company revenue, while Reality Labs remained a much smaller revenue source with large operating losses tied to long-term metaverse and device investments.",
+      "Meta’s 2025 annual filing puts revenue at $200.97 billion, up from $164.50 billion in 2024. Advertising accounted for $196.18 billion in 2025, about 97.6% of the total. That share compares advertising sales with all revenue across the company, including Reality Labs. [Meta Platforms, 2025 Form 10-K, revenue by source](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm)",
       "Those figures matter because they explain why Meta's strategic debates are so intense. Privacy rules, ad targeting, platform safety, creator products, AI recommendations and competition from TikTok, Apple, Google and others all affect the core economic engine.",
       "Meta is not simply a social app company. It is one of the world's largest advertising businesses.",
       "## Facebook IPO",
@@ -24583,40 +24583,44 @@ export const articles: Article[] = [
     ],
     references: [
       {
-        name: "Meta Investor Relations - Annual Reports and SEC Filings",
-        url: "https://investor.atmeta.com/financials/sec-filings/default.aspx"
+        "name": "Meta Investor Relations - Annual Reports and SEC Filings",
+        "url": "https://investor.atmeta.com/financials/sec-filings/default.aspx"
       },
       {
-        name: "Meta - Company Information",
-        url: "https://about.meta.com/company-info/"
+        "name": "Meta - Company Information",
+        "url": "https://about.meta.com/company-info/"
       },
       {
-        name: "Meta Newsroom - Facebook to Acquire Instagram",
-        url: "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/"
+        "name": "Meta Newsroom - Facebook to Acquire Instagram",
+        "url": "https://about.fb.com/news/2012/04/facebook-to-acquire-instagram/"
       },
       {
-        name: "Meta Newsroom - Facebook to Acquire WhatsApp",
-        url: "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/"
+        "name": "Meta Newsroom - Facebook to Acquire WhatsApp",
+        "url": "https://about.fb.com/news/2014/02/facebook-to-acquire-whatsapp/"
       },
       {
-        name: "Meta Newsroom - Facebook Company Is Now Meta",
-        url: "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/"
+        "name": "Meta Newsroom - Facebook Company Is Now Meta",
+        "url": "https://about.fb.com/news/2021/10/facebook-company-is-now-meta/"
       },
       {
-        name: "Federal Trade Commission - FTC Imposes $5 Billion Penalty and Sweeping New Privacy Restrictions on Facebook",
-        url: "https://www.ftc.gov/news-events/news/press-releases/2019/07/ftc-imposes-5-billion-penalty-sweeping-new-privacy-restrictions-facebook"
+        "name": "Federal Trade Commission - FTC Imposes $5 Billion Penalty and Sweeping New Privacy Restrictions on Facebook",
+        "url": "https://www.ftc.gov/news-events/news/press-releases/2019/07/ftc-imposes-5-billion-penalty-sweeping-new-privacy-restrictions-facebook"
       },
       {
-        name: "U.S. Securities and Exchange Commission - Facebook to Pay $100 Million for Misleading Investors About the Risks It Faced From Misuse of User Data",
-        url: "https://www.sec.gov/newsroom/press-releases/2019-140"
+        "name": "U.S. Securities and Exchange Commission - Facebook to Pay $100 Million for Misleading Investors About the Risks It Faced From Misuse of User Data",
+        "url": "https://www.sec.gov/newsroom/press-releases/2019-140"
       },
       {
-        name: "Meta AI - Llama",
-        url: "https://ai.meta.com/llama/"
+        "name": "Meta AI - Llama",
+        "url": "https://ai.meta.com/llama/"
       },
       {
-        name: "Chan Zuckerberg Initiative - About CZI",
-        url: "https://chanzuckerberg.com/about/"
+        "name": "Chan Zuckerberg Initiative - About CZI",
+        "url": "https://chanzuckerberg.com/about/"
+      },
+      {
+        "name": "Meta Platforms, 2025 Form 10-K, revenue by source",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm"
       }
     ],
     tags: [
@@ -28869,7 +28873,7 @@ export const articles: Article[] = [
     "excerpt": "Elon Musk Mars ambitions depend on Starship, orbital refueling, Mars propellant production and a long list of technical problems still unsolved.",
     "category": "Business",
     "date": "2026-05-20",
-    "lastUpdated": "2026-09-02",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/elon-musk-mars-signal-2026.webp",
     "coverAlt": "Elon Musk above a futuristic city with SpaceX and Tesla branding",
@@ -28924,8 +28928,8 @@ export const articles: Article[] = [
       "The milestone table shows a pattern: SpaceX has a record of converting improbable launch goals into operating systems, but Starship still has to prove the pieces that make Mars possible. The gap between a spectacular test flight and a reliable interplanetary system is large.",
       "## Timelines: Original Targets Vs Current Status",
       "Musk's Mars timelines have historically been aggressive. He has previously discussed uncrewed Mars missions, crewed landings and large settlements on schedules that did not happen. That matters because readers should not treat a Musk target as the same thing as a NASA commitment, FAA license, funded mission plan or operational capability.",
-      "The current evidence-based status is simpler. SpaceX's own Mars page says cargo flights to the Martian surface start no earlier than 2028. That is an aspiration tied to future Starship readiness, not proof that cargo will land successfully in that window. No authoritative source confirms a specific crewed Mars landing year as of September 2, 2026.",
-      "This does not make the Mars plan meaningless. SpaceX often uses ambitious targets to drive development pace. But a missed target should be read as part of the historical pattern: the company can move fast by space-industry standards while still taking longer than Musk's most dramatic public statements suggest.",
+      "SpaceX lists 2028 as the earliest start for cargo flights to the Martian surface. Its published rate is $100 million per metric ton. At that rate a one-ton payload would cost $100,000 per kilogram on average. The calculation assumes the entire ton travels at the quoted price. [SpaceX: Mars and making life multiplanetary](https://www.spacex.com/humanspaceflight/mars)",
+      "A customer with a small instrument would still need to ask about minimum loads, integration and surface delivery. The average above cannot establish a price for a single kilogram shipped on its own. The cargo schedule also leaves the date of a crewed landing open. [SpaceX: Mars and making life multiplanetary](https://www.spacex.com/humanspaceflight/mars)",
       "## Mars Vs Moon Strategy",
       "The Moon and Mars are often framed as rivals, but for engineering they can be sequential. The Moon is closer, communication is faster and emergency return is more plausible. Mars is farther, more autonomous and more demanding.",
       "NASA's Artemis approach treats the Moon as a proving ground for deep-space systems. Musk's public emphasis has often been Mars-first in spirit, but SpaceX's NASA work means Starship must also serve lunar goals. The two strategies overlap when they test landing, refueling, surface operations and crew safety.",
