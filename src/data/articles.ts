@@ -21050,7 +21050,7 @@ export const articles: Article[] = [
       "From Marie Curie and Albert Einstein to breakthroughs in medicine, literature and peace, the Nobel Prize has spent more than a century honoring discoveries, ideas and people that changed humanity.",
     category: "Science",
     date: "2026-09-11",
-    lastUpdated: "2026-09-11",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/nobel-prize-history-winners-discoveries.png",
     coverAlt:
@@ -21186,8 +21186,8 @@ export const articles: Article[] = [
       "The difference is not a scandal. It is a timeline.",
       "## How Much Money Does A Nobel Prize Winner Get?",
       "A Nobel laureate receives three things: a Nobel medal, a personal diploma and a monetary award.",
-      "According to the Nobel Foundation's latest official annual reporting available before the 2026 announcements, the prize amount is SEK 11 million for each full prize.",
-      "Because the 2026 Nobel Prize announcements had not yet occurred as of September 11, 2026, PRESDA is using the current official Nobel Foundation amount available at publication: SEK 11 million per prize category.",
+      "For the 2026 awards, the Nobel Foundation set the value of a full prize at 12 million Swedish kronor (SEK). The 2026 physics announcement lists that amount. [Nobel Prize in Physics 2026, official release](https://www.nobelprize.org/prizes/physics/2026/press-release/)",
+      "A half share therefore amounts to SEK 6 million. A quarter share amounts to SEK 3 million. The prize announcement specifies how the award is divided.",
       "If one person receives the prize, that laureate receives the full monetary award. If two or three laureates share a prize, the Nobel statutes allow the amount to be divided equally or divided so that one half goes to one contribution and the other half is split between two others, depending on the prize decision.",
       "Approximate conversions change with exchange rates, so the Swedish kronor figure is the authoritative amount.",
       "## Does The Nobel Prize Make You Rich?",
@@ -21351,7 +21351,7 @@ export const articles: Article[] = [
       {
         question: "How much money does a Nobel Prize winner get?",
         answer:
-          "The current official Nobel Foundation amount available before the 2026 announcements is SEK 11 million for each full prize. The money is divided if a prize is shared."
+          "A full 2026 prize was worth SEK 12 million. A recipient of a shared prize receives the specified fraction."
       },
       {
         question: "Is there a Nobel Prize in mathematics?",
@@ -22935,20 +22935,17 @@ export const articles: Article[] = [
       "An Adidas accessibility campaign featuring an Israeli military veteran who lost a leg in 2021 has triggered international boycott calls, criticism from pro-Palestinian activists and an apology from the sportswear giant.",
     category: "Business",
     date: "2026-09-10",
-    lastUpdated: "2026-09-10",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/adidas-campaign-israel-single-show-war-palestine.png",
     coverAlt:
       "Cinematic Adidas Single Shoe billboard beside a war-damaged urban scene, symbolizing boycott controversy and global brand risk",
     homepageImagePosition: "50% 45%",
     content: [
-      "Adidas built the idea around accessibility.",
-      "The reaction became political almost immediately.",
+      "An Adidas Israel promotion for the Single Shoe service prompted boycott calls and an apology from the company. [Anadolu Agency](https://www.aa.com.tr/en/world/adidas-apologizes-after-campaign-featuring-former-israeli-soldier-sparks-boycott-calls/4049606)",
       "A local Adidas Israel promotion for the brand's Single Shoe service featured Shalev Biton, an Israeli athlete and former soldier who lost his left leg after being wounded during military service in May 2021.",
       "The campaign was intended to highlight a service that lets eligible customers with limb differences or other relevant needs buy one shoe instead of a full pair.",
       "But once the promotion circulated online, pro-Palestinian activists and other critics framed it against the ongoing Gaza war, the humanitarian crisis in Gaza and the large number of Palestinians living with traumatic injuries.",
-      "The result was a familiar modern business problem: a campaign created for one market became a global reputational crisis within hours.",
-      "This is what is known, what is disputed and what social media often got wrong.",
       "## A Campaign Built Around Inclusion Became a Global Controversy",
       "The controversy centered on Adidas Israel's local Single Shoe activation, not a worldwide Adidas campaign.",
       "The promotion featured Biton as an amputee athlete and former Israeli military veteran. Reporting from [Anadolu Agency](https://www.aa.com.tr/en/world/adidas-apologizes-after-campaign-featuring-former-israeli-soldier-sparks-boycott-calls/4049606) and [The Jerusalem Post](https://www.jpost.com/diaspora/antisemitism/article-907991) described the campaign as an Israeli-market activation that spread far beyond its original audience after criticism circulated online.",
@@ -23030,17 +23027,8 @@ export const articles: Article[] = [
       "What timing will audiences notice?",
       "What claims might people infer that the company did not intend to make?",
       "And what factual errors might spread once the campaign leaves the controlled environment of a marketing launch?",
-      "## The Bigger Question",
-      "The Adidas story does not have to flatten into a slogan.",
-      "Accessibility matters.",
-      "Biton's disability and athletic identity should not be mocked or denied.",
-      "Gaza's humanitarian catastrophe and the experiences of Palestinians living with traumatic injuries also matter.",
-      "Boycott criticism can be discussed as political speech.",
-      "Company responses can be evaluated.",
-      "And misinformation can still be corrected.",
-      "That is the harder version of the conversation.",
-      "But it is also the more useful one.",
-      "The question for Adidas is not only whether one campaign should have been pulled back or apologized for.",
+      "## Access to the service and criticism of the campaign",
+      "A customer may need to buy a single shoe. The decision to offer that option is distinct from the decision about whom to feature in an advertisement. The criticism of this promotion concerned the public meaning of the casting choice during the war in Gaza.",
       "It is whether a global brand can understand that accessibility, war, nationalism, disability and consumer activism do not exist in separate boxes once a campaign reaches the internet. For more PRESDA context, read our humanitarian overview of [Palestine and Gaza](/articles/palestine-a-humanitarian-crisis-the-world-cannot-ignore/), our Business coverage of [World Cup brands and sponsors](/articles/the-brands-behind-world-cup-2026/) and the wider [Business archive](/category/business/)."
     ],
     references: [
@@ -28690,13 +28678,13 @@ export const articles: Article[] = [
   "excerpt": "Updated September 2026: the ten-year sentence in the Paris appeal, the announced cassation challenge and the separate Saint-Tropez and extortion proceedings.",
   "category": "Paparazzi",
   "date": "2026-09-07",
-  "lastUpdated": "2026-09-27",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "coverImage": "/images/articles/saad-lamjarred-french-court-cases.jpg",
   "coverAlt": "Original PRESDA illustration of a courthouse and scales; not a photograph of Saad Lamjarred or an actual hearing",
   "homepageImagePosition": "50% 38%",
   "content": [
-    "Saad Lamjarred is one of Morocco's most internationally known pop singers, but during the past decade his career has also been closely followed because of several serious legal cases in France.",
+    "This account covers the French court proceedings involving Moroccan singer Saad Lamjarred through September 27, 2026. The Paris and Saint-Tropez cases concern different events, judgments and appeals.",
     "## SEPTEMBER 2026 UPDATE",
     "On September 26, 2026, the Val-de-Marne appeals assize court in Créteil sentenced Saad Lamjarred to ten years in prison in the Laura Prioul case concerning the 2016 Paris incident, increasing his six-year sentence from 2023. The prosecution had requested eight years. The court ordered detention, and he was incarcerated following the verdict.",
     "His defense announced a pourvoi en cassation, a challenge concerning the application of law and procedure rather than a fresh trial of the facts. Lamjarred continues to contest the rape allegation. The separate five-year sentence imposed in May 2026 over the 2018 Saint-Tropez case has also been appealed.",
@@ -28765,8 +28753,7 @@ export const articles: Article[] = [
     "The September 26 appeal judgment increased the six-year sentence imposed in Paris in 2023. It is the latest judgment in that case, not a new sentence in the Saint-Tropez proceedings.",
     "In the separate 2018 Saint-Tropez case, the five-year sentence imposed on May 15, 2026 has been appealed.",
     "The two sentences arise from separate cases and should not be added together to assert a total prison term. Their procedural status must be explained separately.",
-    "The announced pourvoi en cassation means the legal process in the Paris case may continue through a review of law and procedure. Announcing that challenge does not itself quash the verdict or amount to an acquittal.",
-    "The cases remain among the most closely watched legal controversies involving a major Arab music star."
+    "The announced pourvoi en cassation means the legal process in the Paris case may continue through a review of law and procedure. Announcing that challenge does not itself quash the verdict or amount to an acquittal."
   ],
   "references": [
     {
@@ -33873,7 +33860,7 @@ export const articles: Article[] = [
       "Editorial illustration of a Khmer ruler and elephant procession beside Angkor Wat at sunset",
     homepageImagePosition: "50% 50%",
     content: [
-      "The Khmer Empire was the most powerful state in mainland Southeast Asia for much of the ninth through fifteenth centuries. Its heartland lay in modern Cambodia, around the great urban complex of Angkor, while its influence at different times reached parts of present-day Thailand, Laos and Vietnam. Khmer rulers built temples, roads, reservoirs and canals that joined political power to an intensely managed monsoon landscape. Angkor Wat became its most famous monument, but the civilization was far larger than one temple.",
+      "Between the ninth and fifteenth centuries, successive Khmer rulers built capitals in the Angkor region of present-day Cambodia. Angkor Wat occupies only part of that landscape. Roads, reservoirs and canals help trace the connections between the temples and the communities that supported them. [UNESCO, Angkor](https://whc.unesco.org/en/list/668)",
       "The empire did not appear fully formed, and Angkor did not vanish in a single mysterious collapse. Kings competed, religions changed, regional wars shifted the balance of power, trade routes moved toward river and coastal centers, and extreme droughts and floods tested the water network. People continued to live around Angkor after royal power moved elsewhere. The Khmer state changed; Khmer civilization survived.",
       "## ORIGINS AND JAYAVARMAN II",
       "Before Angkor, communities in the lower Mekong and Tonle Sap regions farmed rice, fished, traded and built smaller political centers. Earlier polities often grouped by historians under names such as Funan and Chenla connected the region to South China, India and maritime Southeast Asia. These labels come from limited inscriptions and external accounts, so they should not be treated as simple names for one continuous nation.",

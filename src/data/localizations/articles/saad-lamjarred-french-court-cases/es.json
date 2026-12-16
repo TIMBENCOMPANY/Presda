@@ -28,7 +28,7 @@
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-07",
-  "updatedAt": "2026-09-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/saad-lamjarred-french-court-cases.jpg",
     "alt": "Ilustración original de PRESDA de un tribunal y una balanza; no es una fotografía de Saad Lamjarred ni de una audiencia real"
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Saad Lamjarred es uno de los cantantes de pop marroquíes más conocidos internacionalmente, pero en la última década su carrera también ha estado bajo escrutinio por varias causas judiciales graves en Francia."
+      "text": "Esta reconstrucción abarca los procedimientos en Francia que afectan al cantante marroquí Saad Lamjarred hasta el 27 de septiembre de 2026. Los casos de París y Saint-Tropez corresponden a hechos, sentencias y recursos distintos."
     },
     {
       "type": "heading",
@@ -313,15 +313,11 @@
     {
       "type": "paragraph",
       "text": "El anuncio de un pourvoi en cassation significa que el procedimiento del caso de París puede continuar mediante una revisión del derecho y las normas procesales. Anunciar ese recurso no anula por sí mismo la sentencia ni equivale a una absolución."
-    },
-    {
-      "type": "paragraph",
-      "text": "Estas causas siguen figurando entre las controversias judiciales más seguidas que afectan a una gran estrella de la música árabe."
     }
   ],
   "sources": [
     {
-      "label": "Associated Press: condena del cantante marroquí Saad Lamjarred por violación en París",
+      "label": "Associated Press, sentencia de París de 2023",
       "url": "https://apnews.com/article/bc0974916d25a3035acbe2c2f8dd2afa"
     },
     {

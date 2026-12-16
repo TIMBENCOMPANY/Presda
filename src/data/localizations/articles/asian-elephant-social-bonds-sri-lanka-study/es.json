@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Durante más de una década, investigadores registraron qué hembras salvajes de elefante asiático pasaban tiempo juntas en el parque nacional de Udawalawe. Las comunidades grandes dieron paso a grupos más pequeños y menos conectados. El estudio publicado en Science en noviembre de 2026 sitúa el cambio tras un periodo en que las pérdidas se acumularon más rápido que las incorporaciones. [Fuente: www.science.org](https://www.science.org/doi/10.1126/science.aef6714)"
+      "text": "Durante más de una década, investigadores registraron qué hembras salvajes de elefante asiático pasaban tiempo juntas en el parque nacional de Udawalawe. Las comunidades grandes dieron paso a grupos más pequeños y menos conectados. El estudio publicado en Science en noviembre de 2026 sitúa el cambio tras un periodo en que las pérdidas se acumularon más rápido que las incorporaciones. [Science, estudio de Madsen y colaboradores sobre las elefantas de Sri Lanka](https://www.science.org/doi/10.1126/science.aef6714)"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El análisis siguió a 443 hembras durante doce años, de 2007 a 2018. Una red social representa a los individuos y sus asociaciones observadas. Comparar encuentros repetidos permite saber si las compañeras habituales siguen vinculadas y si persisten los lazos entre grupos. [Fuente: doi.org](https://doi.org/10.5061/dryad.n5tb2rc95)"
+      "text": "El análisis siguió a 443 hembras durante doce años, de 2007 a 2018. Una red social representa a los individuos y sus asociaciones observadas. Comparar encuentros repetidos permite saber si las compañeras habituales siguen vinculadas y si persisten los lazos entre grupos. [Dryad, datos anuales y código de análisis de las redes sociales](https://doi.org/10.5061/dryad.n5tb2rc95)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Dos hembras que rara vez se encuentran pueden unir grupos que de otro modo quedarían separados. Cuando se pierden muchas conexiones de este tipo, las compañeras cercanas pueden seguir juntas mientras la comunidad se fragmenta. El equipo también detectó cambios entre las hembras presentes durante todo el estudio. La red cambió incluso entre individuos que siguieron bajo observación. [Fuente: www.science.org](https://www.science.org/doi/10.1126/science.aef6714)"
+      "text": "Dos hembras que rara vez se encuentran pueden unir grupos que de otro modo quedarían separados. Cuando se pierden muchas conexiones de este tipo, las compañeras cercanas pueden seguir juntas mientras la comunidad se fragmenta. El equipo también detectó cambios entre las hembras presentes durante todo el estudio. La red cambió incluso entre individuos que siguieron bajo observación. [Science, estudio de Madsen y colaboradores sobre las elefantas de Sri Lanka](https://www.science.org/doi/10.1126/science.aef6714)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una desaparición del seguimiento puede corresponder a una muerte o a una salida permanente. Los autores plantean presiones posibles, como los conflictos con personas y la pérdida de conectividad del hábitat. El estudio describe una población de hembras y no permite generalizar a todos los elefantes asiáticos. Para la conservación, propone seguir las relaciones además de contar individuos. [Fuente: today.ucsd.edu](https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks)"
+      "text": "Una desaparición del seguimiento puede corresponder a una muerte o a una salida permanente. Los autores plantean presiones posibles, como los conflictos con personas y la pérdida de conectividad del hábitat. El estudio describe una población de hembras y no permite generalizar a todos los elefantes asiáticos. Para la conservación, propone seguir las relaciones además de contar individuos. [Universidad de California en San Diego, contexto del estudio](https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks)"
     },
     {
       "type": "heading",
@@ -72,15 +72,15 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.science.org",
+      "label": "Science, estudio de Madsen y colaboradores sobre las elefantas de Sri Lanka",
       "url": "https://www.science.org/doi/10.1126/science.aef6714"
     },
     {
-      "label": "Fuente: doi.org",
+      "label": "Dryad, datos anuales y código de análisis de las redes sociales",
       "url": "https://doi.org/10.5061/dryad.n5tb2rc95"
     },
     {
-      "label": "Fuente: today.ucsd.edu",
+      "label": "Universidad de California en San Diego, contexto del estudio",
       "url": "https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks"
     }
   ],

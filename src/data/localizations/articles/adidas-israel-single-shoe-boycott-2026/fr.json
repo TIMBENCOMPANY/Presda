@@ -27,7 +27,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-10",
-  "updatedAt": "2026-09-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/adidas-campaign-israel-single-show-war-palestine.png",
     "alt": "Illustration cinématographique d’une affiche Adidas Single Shoe près d’un paysage urbain détruit par la guerre, évoquant le boycott et les risques pour une marque mondiale"
@@ -35,11 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Adidas avait construit son idée autour de l’accessibilité."
-    },
-    {
-      "type": "paragraph",
-      "text": "La réaction est presque immédiatement devenue politique."
+      "text": "Une publicité d’Adidas Israël pour le service Single Shoe a suscité des appels au boycott et des excuses de la marque. [Agence Anadolu](https://www.aa.com.tr/en/world/adidas-apologizes-after-campaign-featuring-former-israeli-soldier-sparks-boycott-calls/4049606)"
     },
     {
       "type": "paragraph",
@@ -52,14 +48,6 @@
     {
       "type": "paragraph",
       "text": "Mais lorsque la promotion a circulé en ligne, des militants pro-palestiniens et d’autres critiques l’ont replacée dans le contexte de la guerre en cours à Gaza, de la crise humanitaire et du grand nombre de Palestiniens vivant avec des blessures traumatiques."
-    },
-    {
-      "type": "paragraph",
-      "text": "Le résultat illustre un problème bien connu des entreprises contemporaines : une campagne conçue pour un marché est devenue, en quelques heures, une crise de réputation mondiale."
-    },
-    {
-      "type": "paragraph",
-      "text": "Voici ce qui est connu, ce qui est contesté et ce que les réseaux sociaux ont souvent mal présenté."
     },
     {
       "type": "heading",
@@ -387,47 +375,11 @@
     },
     {
       "type": "heading",
-      "text": "La question de fond"
+      "text": "Accès au service et critiques de la campagne"
     },
     {
       "type": "paragraph",
-      "text": "L’affaire Adidas ne doit pas être réduite à un slogan."
-    },
-    {
-      "type": "paragraph",
-      "text": "L’accessibilité compte."
-    },
-    {
-      "type": "paragraph",
-      "text": "Le handicap et le parcours sportif de Biton ne doivent être ni moqués ni niés."
-    },
-    {
-      "type": "paragraph",
-      "text": "La catastrophe humanitaire à Gaza et l’expérience des Palestiniens vivant avec des blessures traumatiques comptent également."
-    },
-    {
-      "type": "paragraph",
-      "text": "Les critiques appelant au boycott peuvent être discutées comme une expression politique."
-    },
-    {
-      "type": "paragraph",
-      "text": "Les réponses de l’entreprise peuvent être évaluées."
-    },
-    {
-      "type": "paragraph",
-      "text": "Et les fausses informations peuvent être corrigées."
-    },
-    {
-      "type": "paragraph",
-      "text": "C’est une discussion plus exigeante."
-    },
-    {
-      "type": "paragraph",
-      "text": "Mais aussi plus utile."
-    },
-    {
-      "type": "paragraph",
-      "text": "Pour Adidas, la question ne se limite pas à savoir s’il fallait retirer une campagne ou présenter des excuses."
+      "text": "Une personne peut avoir besoin d’acheter une seule chaussure. Proposer cette option et choisir qui la présente dans une publicité sont deux décisions distinctes. Les critiques portaient sur la signification du choix de l’ambassadeur pendant la guerre à Gaza."
     },
     {
       "type": "paragraph",
@@ -436,7 +388,7 @@
   ],
   "sources": [
     {
-      "label": "Anadolu : excuses d’Adidas après une campagne avec un ancien soldat israélien et des appels au boycott",
+      "label": "Anadolu, excuses d’Adidas et appels au boycott",
       "url": "https://www.aa.com.tr/en/world/adidas-apologizes-after-campaign-featuring-former-israeli-soldier-sparks-boycott-calls/4049606"
     },
     {

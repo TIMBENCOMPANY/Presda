@@ -40,7 +40,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "L'Empire khmer était l'État le plus puissant de l'Asie du Sud-Est continentale pendant une grande partie du IXe au XVe siècle. Son cœur se trouvait dans le Cambodge moderne, autour du grand complexe urbain d’Angkor, tandis que son influence a atteint à différentes époques certaines parties de la Thaïlande, du Laos et du Vietnam actuels. Les dirigeants khmers ont construit des temples, des routes, des réservoirs et des canaux qui ont uni le pouvoir politique à un paysage de mousson soigneusement aménagé. Angkor Vat est devenu son monument le plus célèbre, mais la civilisation était bien plus grande qu'un temple."
+      "text": "Du IXe au XVe siècle, les souverains khmers ont établi plusieurs capitales dans la région d’Angkor, au Cambodge actuel. Angkor Vat ne représente qu’une partie du site. Routes, réservoirs et canaux permettent de retracer les liens entre les temples et les communautés qui en assuraient le fonctionnement. [UNESCO, Angkor](https://whc.unesco.org/en/list/668)"
     },
     {
       "type": "paragraph",
@@ -193,7 +193,7 @@
   ],
   "sources": [
     {
-      "label": "UNESCO : Centre du patrimoine mondial d'Angkor",
+      "label": "UNESCO, Angkor au patrimoine mondial",
       "url": "https://whc.unesco.org/en/list/668"
     },
     {

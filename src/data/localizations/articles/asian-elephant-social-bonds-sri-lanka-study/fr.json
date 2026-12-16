@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Pendant plus de dix ans, des chercheurs ont relevé quelles femelles d’éléphants d’Asie se fréquentaient dans le parc national d’Udawalawe. De grandes communautés ont cédé la place à des groupes plus petits et moins reliés entre eux. L’étude publiée dans Science en novembre 2026 situe ce changement après une période où les départs se sont accumulés plus vite que les arrivées. [Source: www.science.org](https://www.science.org/doi/10.1126/science.aef6714)"
+      "text": "Pendant plus de dix ans, des chercheurs ont relevé quelles femelles d’éléphants d’Asie se fréquentaient dans le parc national d’Udawalawe. De grandes communautés ont cédé la place à des groupes plus petits et moins reliés entre eux. L’étude publiée dans Science en novembre 2026 situe ce changement après une période où les départs se sont accumulés plus vite que les arrivées. [Science, étude de Madsen et coll. sur les éléphantes du Sri Lanka](https://www.science.org/doi/10.1126/science.aef6714)"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’analyse a porté sur 443 femelles suivies de 2007 à 2018, soit douze ans. Un réseau social représente les individus et les associations observées entre eux. La comparaison des rencontres répétées permet de voir si des partenaires habituelles restent liées et si des liens relient encore différents groupes. [Source: doi.org](https://doi.org/10.5061/dryad.n5tb2rc95)"
+      "text": "L’analyse a porté sur 443 femelles suivies de 2007 à 2018, soit douze ans. Un réseau social représente les individus et les associations observées entre eux. La comparaison des rencontres répétées permet de voir si des partenaires habituelles restent liées et si des liens relient encore différents groupes. [Dryad, données annuelles et code d’analyse des réseaux sociaux](https://doi.org/10.5061/dryad.n5tb2rc95)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Deux femelles qui se rencontrent rarement peuvent relier des groupes autrement séparés. Si ces liens disparaissent en nombre, des partenaires proches peuvent continuer de se fréquenter tandis que la communauté se fragmente. L’équipe a aussi relevé des changements parmi les femelles suivies durant toute l’étude. Le réseau a donc évolué même entre individus restés sous observation. [Source: www.science.org](https://www.science.org/doi/10.1126/science.aef6714)"
+      "text": "Deux femelles qui se rencontrent rarement peuvent relier des groupes autrement séparés. Si ces liens disparaissent en nombre, des partenaires proches peuvent continuer de se fréquenter tandis que la communauté se fragmente. L’équipe a aussi relevé des changements parmi les femelles suivies durant toute l’étude. Le réseau a donc évolué même entre individus restés sous observation. [Science, étude de Madsen et coll. sur les éléphantes du Sri Lanka](https://www.science.org/doi/10.1126/science.aef6714)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une disparition du suivi peut correspondre à une mort ou à un départ définitif. Les auteurs évoquent plusieurs pressions possibles, dont les conflits avec les humains et la fragmentation de l’habitat. L’étude porte sur une population de femelles et ne permet pas de généraliser le résultat à tous les éléphants d’Asie. Elle invite à suivre les relations sociales parallèlement aux effectifs. [Source: today.ucsd.edu](https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks)"
+      "text": "Une disparition du suivi peut correspondre à une mort ou à un départ définitif. Les auteurs évoquent plusieurs pressions possibles, dont les conflits avec les humains et la fragmentation de l’habitat. L’étude porte sur une population de femelles et ne permet pas de généraliser le résultat à tous les éléphants d’Asie. Elle invite à suivre les relations sociales parallèlement aux effectifs. [Université de Californie à San Diego, contexte de l’étude](https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks)"
     },
     {
       "type": "heading",
@@ -72,15 +72,15 @@
   ],
   "sources": [
     {
-      "label": "Source: www.science.org",
+      "label": "Science, étude de Madsen et coll. sur les éléphantes du Sri Lanka",
       "url": "https://www.science.org/doi/10.1126/science.aef6714"
     },
     {
-      "label": "Source: doi.org",
+      "label": "Dryad, données annuelles et code d’analyse des réseaux sociaux",
       "url": "https://doi.org/10.5061/dryad.n5tb2rc95"
     },
     {
-      "label": "Source: today.ucsd.edu",
+      "label": "Université de Californie à San Diego, contexte de l’étude",
       "url": "https://today.ucsd.edu/story/elephants-found-to-be-increasingly-isolated-leading-to-fractured-social-networks"
     }
   ],

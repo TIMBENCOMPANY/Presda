@@ -40,7 +40,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "El Imperio Jemer fue el estado más poderoso del sudeste asiático continental durante gran parte del siglo IX al XV. Su corazón se encontraba en la Camboya moderna, alrededor del gran complejo urbano de Angkor, mientras que su influencia llegó en diferentes momentos a partes de lo que hoy es Tailandia, Laos y Vietnam. Los gobernantes jemeres construyeron templos, carreteras, embalses y canales que unieron el poder político a un paisaje monzónico intensamente gestionado. Angkor Wat se convirtió en su monumento más famoso, pero la civilización era mucho más grande que un templo."
+      "text": "Entre los siglos IX y XV, sucesivos soberanos jemeres fundaron capitales en la región de Angkor, en la actual Camboya. Angkor Wat ocupa solo una parte de ese paisaje. Caminos, embalses y canales permiten rastrear las conexiones entre los templos y las comunidades que los mantenían. [UNESCO, Angkor](https://whc.unesco.org/en/list/668)"
     },
     {
       "type": "paragraph",
@@ -193,7 +193,7 @@
   ],
   "sources": [
     {
-      "label": "UNESCO: Centro del Patrimonio Mundial de Angkor",
+      "label": "UNESCO, Angkor en la Lista del Patrimonio Mundial",
       "url": "https://whc.unesco.org/en/list/668"
     },
     {

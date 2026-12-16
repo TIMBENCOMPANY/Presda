@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-11",
-  "updatedAt": "2026-09-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/nobel-prize-history-winners-discoveries.png",
     "alt": "Illustration éditoriale cinématographique de l’histoire scientifique des Nobel avec Alfred Nobel, Marie Curie, Albert Einstein, une médaille, de la verrerie de laboratoire et une cérémonie officielle"
@@ -553,11 +553,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Selon le dernier rapport annuel officiel de la Fondation Nobel disponible avant les annonces de 2026, chaque prix complet est doté de 11 millions de couronnes suédoises."
+      "text": "En 2026, la Fondation Nobel a fixé la dotation d’un prix entier à 12 millions de couronnes suédoises (SEK). Ce montant figure dans le communiqué du prix de physique. [Communiqué du prix Nobel de physique 2026](https://www.nobelprize.org/prizes/physics/2026/press-release/)"
     },
     {
       "type": "paragraph",
-      "text": "Les annonces de 2026 n’ayant pas encore eu lieu au 11 septembre 2026, PRESDA utilise le montant officiel disponible à la publication : 11 millions de couronnes suédoises par catégorie."
+      "text": "Une moitié du prix représente donc 6 millions de couronnes et un quart, 3 millions. Le communiqué précise la répartition entre les lauréats."
     },
     {
       "type": "paragraph",
@@ -897,7 +897,7 @@
     },
     {
       "question": "Combien reçoit un lauréat du prix Nobel ?",
-      "answer": "Le montant officiel de la Fondation Nobel disponible avant les annonces de 2026 est de 11 millions de couronnes suédoises pour chaque prix complet. La somme est divisée lorsque le prix est partagé."
+      "answer": "En 2026, un prix entier valait 12 millions de couronnes suédoises. Si le prix est partagé, chaque lauréat reçoit la part annoncée."
     },
     {
       "question": "Existe-t-il un Nobel de mathématiques ?",

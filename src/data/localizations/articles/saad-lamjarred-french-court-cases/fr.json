@@ -29,7 +29,7 @@
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-07",
-  "updatedAt": "2026-09-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/saad-lamjarred-french-court-cases.jpg",
     "alt": "Illustration originale de PRESDA représentant un tribunal et une balance ; pas une photographie de Saad Lamjarred ou d’une audience réelle"
@@ -37,7 +37,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Saad Lamjarred est l’un des chanteurs pop marocains les plus connus à l’international. Mais, au cours de la dernière décennie, sa carrière a aussi été suivie de près en raison de plusieurs graves affaires judiciaires en France."
+      "text": "Ce récit couvre les procédures françaises concernant le chanteur marocain Saad Lamjarred jusqu’au 27 septembre 2026. Les affaires de Paris et de Saint-Tropez portent sur des faits, des jugements et des recours distincts."
     },
     {
       "type": "heading",
@@ -314,15 +314,11 @@
     {
       "type": "paragraph",
       "text": "Le pourvoi en cassation annoncé signifie que la procédure dans l’affaire parisienne peut se poursuivre par un contrôle du droit et de la procédure. L’annonce de ce recours ne casse pas, à elle seule, le verdict et ne constitue pas un acquittement."
-    },
-    {
-      "type": "paragraph",
-      "text": "Ces affaires restent parmi les controverses judiciaires les plus suivies concernant une grande vedette de la musique arabe."
     }
   ],
   "sources": [
     {
-      "label": "Associated Press : le chanteur marocain Saad Lamjarred condamné pour viol à Paris",
+      "label": "Associated Press, jugement de Paris en 2023",
       "url": "https://apnews.com/article/bc0974916d25a3035acbe2c2f8dd2afa"
     },
     {
