@@ -26,7 +26,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-02",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/juan-mata-common-goal-one-percent-movement.jpg",
     "alt": "Ilustración editorial asistida por IA que imagina a Juan Mata con niños en un campo de fútbol",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "El 4 de agosto de 2017, Juan Mata planteó al fútbol una pregunta que iba más allá del campo: ¿qué podría conseguir si su riqueza sirviera a un propósito social compartido? En un texto personal, el jugador del Manchester United comprometió el 1 % de su salario a Common Goal e invitó a otros a sumarse. El porcentaje era sencillo; la ambición dependía de multiplicarlo. [Juan Mata - compromiso de destinar el 1 % de su sueldo a Common Goal](https://www.theplayerstribune.com/articles/juan-mata-manchester-united-common-goal) [Fuente · rfef.es](https://rfef.es/es/juan-mata-encabeza-proyecto-solidario-nivel-global)"
+      "text": "El 4 de agosto de 2017, Juan Mata planteó al fútbol una pregunta que iba más allá del campo: ¿qué podría conseguir si su riqueza sirviera a un propósito social compartido? En un texto personal, el jugador del Manchester United comprometió el 1 % de su salario a Common Goal e invitó a otros a sumarse. El porcentaje era sencillo; la ambición dependía de multiplicarlo. [Juan Mata - compromiso de destinar el 1 % de su sueldo a Common Goal](https://www.theplayerstribune.com/articles/juan-mata-manchester-united-common-goal) [Real Federación Española de Fútbol · Iniciativa solidaria de Juan Mata](https://rfef.es/es/juan-mata-encabeza-proyecto-solidario-nivel-global)"
     },
     {
       "type": "heading",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Mata aportó la visibilidad del deporte de élite a personas que ya trabajaban con el fútbol en sus comunidades. La historia de Common Goal vincula la iniciativa de 2017 con streetfootballworld, cuya red nació en 2002. Jürgen Griesbeck y Thomas Preiss figuran entre sus colaboradores. Mata fue un catalizador público, sin que las asociaciones locales y su experiencia surgieran únicamente tras su anuncio. [Fuente · juanmata8.com](https://juanmata8.com/en/common-goal/) [Fuente · www.common-goal.org (3)](https://www.common-goal.org/about-us)"
+      "text": "Mata aportó la visibilidad del deporte de élite a personas que ya trabajaban con el fútbol en sus comunidades. La historia de Common Goal vincula la iniciativa de 2017 con streetfootballworld, cuya red nació en 2002. Jürgen Griesbeck y Thomas Preiss figuran entre sus colaboradores. Mata fue un catalizador público, sin que las asociaciones locales y su experiencia surgieran únicamente tras su anuncio. [Juan Mata · Relato personal de los inicios de Common Goal](https://juanmata8.com/en/common-goal/) [Fuente · www.common-goal.org (3)](https://www.common-goal.org/about-us)"
     },
     {
       "type": "paragraph",
@@ -132,7 +132,7 @@
       "url": "https://www.theplayerstribune.com/articles/juan-mata-manchester-united-common-goal"
     },
     {
-      "label": "Fuente · juanmata8.com",
+      "label": "Juan Mata · Relato personal de los inicios de Common Goal",
       "url": "https://juanmata8.com/en/common-goal/"
     },
     {
@@ -156,7 +156,7 @@
       "url": "https://www.common-goal.org/create-the-space"
     },
     {
-      "label": "Fuente · rfef.es",
+      "label": "Real Federación Española de Fútbol · Iniciativa solidaria de Juan Mata",
       "url": "https://rfef.es/es/juan-mata-encabeza-proyecto-solidario-nivel-global"
     }
   ],
