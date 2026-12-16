@@ -42,7 +42,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El síndrome de Down es una condición genética causada por una copia completa o parcial adicional del cromosoma 21. Este material genético adicional influye en el desarrollo y aumenta la probabilidad de algunas afecciones de salud. Sus efectos varían mucho de una persona a otra. La trisomía 21 es la forma más común, pero también existen formas por translocación y mosaico. [Fuente o lectura relacionada](https://www.cdc.gov/birth-defects/about/down-syndrome.html)"
+      "text": "El síndrome de Down es una condición genética causada por una copia completa o parcial adicional del cromosoma 21. Este material genético adicional influye en el desarrollo y aumenta la probabilidad de algunas afecciones de salud. Sus efectos varían mucho de una persona a otra. La trisomía 21 es la forma más común, pero también existen formas por translocación y mosaico. [CDC, información sobre el síndrome de Down](https://www.cdc.gov/birth-defects/about/down-syndrome.html)"
     },
     {
       "type": "paragraph",
@@ -54,7 +54,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los cromosomas son estructuras que contienen ADN y muchos genes. La mayoría de las células del cuerpo humano suelen tener 46 cromosomas dispuestos en 23 pares. En la trisomía 21 completa hay tres copias separadas del cromosoma 21, en lugar de dos, por lo que suele haber 47 cromosomas en total. El nombre describe esa copia adicional; no define un nivel fijo de capacidad. [Fuente o lectura relacionada](https://www.cdc.gov/birth-defects/about/down-syndrome.html) [Fuente o lectura relacionada](https://medlineplus.gov/genetics/condition/down-syndrome/)"
+      "text": "Los cromosomas son estructuras que contienen ADN y muchos genes. La mayoría de las células del cuerpo humano suelen tener 46 cromosomas dispuestos en 23 pares. En la trisomía 21 completa hay tres copias separadas del cromosoma 21, en lugar de dos, por lo que suele haber 47 cromosomas en total. El nombre describe esa copia adicional; no define un nivel fijo de capacidad. [CDC, información sobre el síndrome de Down](https://www.cdc.gov/birth-defects/about/down-syndrome.html) [Fuente o lectura relacionada](https://medlineplus.gov/genetics/condition/down-syndrome/)"
     },
     {
       "type": "paragraph",
@@ -78,7 +78,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En la trisomía 21 completa hay tres copias separadas del cromosoma 21. Los CDC indican que representa cerca del 95 % de los casos. Esa proporción describe la distribución de las configuraciones cromosómicas, no la proporción de personas que desarrollarán una afección de salud o tendrán cierto resultado de desarrollo. [Fuente o lectura relacionada](https://www.cdc.gov/birth-defects/about/down-syndrome.html)"
+      "text": "En la trisomía 21 completa hay tres copias separadas del cromosoma 21. Los CDC indican que representa cerca del 95 % de los casos. Esa proporción describe la distribución de las configuraciones cromosómicas, no la proporción de personas que desarrollarán una afección de salud o tendrán cierto resultado de desarrollo. [CDC, información sobre el síndrome de Down](https://www.cdc.gov/birth-defects/about/down-syndrome.html)"
     },
     {
       "type": "paragraph",
@@ -347,7 +347,7 @@
   ],
   "sources": [
     {
-      "label": "CDC: información sobre el síndrome de Down",
+      "label": "CDC, información sobre el síndrome de Down",
       "url": "https://www.cdc.gov/birth-defects/about/down-syndrome.html"
     },
     {

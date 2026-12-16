@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/neuralink-link-pivotal-trial-approval.jpg",
     "alt": "رسم تحريري بالذكاء الاصطناعي لإيلون ماسك مع تصور لزرعة دماغية",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "أعلنت نيورالينك في 25 نوفمبر 2026 حصولها على موافقة إدارة الغذاء والدواء الأميركية لإطلاق تجربة LINK المحورية، لدراسة أشخاص يعانون شللاً شديداً بسبب التصلب الجانبي الضموري. إنها خطوة في التطوير السريري، وليست اعتماداً لبيع زرعة دماغية علاجاً روتينياً. [المصدر · neuralink.com (1)](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)"
+      "text": "أعلنت نيورالينك في 25 نوفمبر 2026 حصولها على موافقة إدارة الغذاء والدواء الأميركية لإطلاق تجربة LINK المحورية، لدراسة أشخاص يعانون شللاً شديداً بسبب التصلب الجانبي الضموري. إنها خطوة في التطوير السريري، وليست اعتماداً لبيع زرعة دماغية علاجاً روتينياً. [نيورالينك، إعلان 25 نوفمبر بشأن تجربة LINK المحورية](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)"
     },
     {
       "type": "paragraph",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تقول نيورالينك إن LINK ستقيّم السلامة والفعالية والتحكم بالأجهزة الرقمية والنتائج الوظيفية والموثوقية طويلة الأمد في مراكز متعددة. وتصفها بأنها أول تجربة محورية أميركية لواجهة دماغ وحاسوب مزروعة. هذه أسبقية تصف بها الشركة دراستها، وليست مقارنة مستقلة بجميع البروتوكولات المنافسة. [المصدر · neuralink.com (1)](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)"
+      "text": "تقول نيورالينك إن LINK ستقيّم السلامة والفعالية والتحكم بالأجهزة الرقمية والنتائج الوظيفية والموثوقية طويلة الأمد في مراكز متعددة. وتصفها بأنها أول تجربة محورية أميركية لواجهة دماغ وحاسوب مزروعة. هذه أسبقية تصف بها الشركة دراستها، وليست مقارنة مستقلة بجميع البروتوكولات المنافسة. [نيورالينك، إعلان 25 نوفمبر بشأن تجربة LINK المحورية](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)"
     },
     {
       "type": "table",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يرد خبر الموافقة المحددة في إعلان نيورالينك الأساسي. وتشرح وثائق FDA الإطار التنظيمي، لكنها لا تنشر خطاب الموافقة الموجه للشركة. وتوضح أسئلتها الشائعة القيود التنظيمية على كشف معلومات الأجهزة التجريبية. لذا لا يثبت غياب بيان صحفي من الوكالة اعتماداً تجارياً ولا عدم مشروعية الدراسة. [المصدر · www.fda.gov (6)](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/faqs-about-investigational-device-exemption)"
+      "text": "أعلنت نيورالينك في 25 نوفمبر 2026 أنها حصلت على إذن ببدء التجربة المحورية. وتشرح وثائق FDA الإطار التنظيمي، لكنها لا تنشر خطاب الموافقة الموجه للشركة. وتوضح أسئلتها الشائعة القيود التنظيمية على كشف معلومات الأجهزة التجريبية. لذا لا يثبت غياب بيان صحفي من الوكالة اعتماداً تجارياً ولا عدم مشروعية الدراسة. [إدارة الغذاء والدواء الأمريكية، أسئلة حول الأجهزة قيد الدراسة](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/faqs-about-investigational-device-exemption)"
     },
     {
       "type": "paragraph",
@@ -164,7 +164,7 @@
   ],
   "sources": [
     {
-      "label": "وصف المرجع بالإنجليزية · Neuralink, November 25, 2026: LINK pivotal study announcement",
+      "label": "نيورالينك، إعلان 25 نوفمبر بشأن تجربة LINK المحورية",
       "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
     },
     {
@@ -184,7 +184,7 @@
       "url": "https://www.nature.com/articles/s41586-023-06377-x"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · FDA: questions about investigational device exemptions and disclosure",
+      "label": "إدارة الغذاء والدواء الأمريكية، أسئلة حول الأجهزة قيد الدراسة",
       "url": "https://www.fda.gov/medical-devices/investigational-device-exemption-ide/faqs-about-investigational-device-exemption"
     },
     {

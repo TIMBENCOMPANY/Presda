@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Neuralink a annoncé le 25 novembre 2026 que la FDA américaine avait autorisé le lancement de son LINK Pivotal Study, destiné à des personnes présentant une paralysie sévère liée à la sclérose latérale amyotrophique, ou SLA. Cette étape de recherche ne constitue pas une autorisation de vendre un implant cérébral comme traitement courant. [Source · neuralink.com (1)](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)"
+      "text": "Neuralink a annoncé le 25 novembre 2026 que la FDA américaine avait autorisé le lancement de son LINK Pivotal Study, destiné à des personnes présentant une paralysie sévère liée à la sclérose latérale amyotrophique, ou SLA. Cette étape de recherche ne constitue pas une autorisation de vendre un implant cérébral comme traitement courant. [Neuralink, annonce du 25 novembre sur l’étude pivot LINK](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)"
     },
     {
       "type": "paragraph",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’entreprise décrit une évaluation de la sécurité et de l’efficacité, du contrôle numérique, des résultats fonctionnels et de la fiabilité à long terme dans plusieurs centres. Elle présente LINK comme le premier essai pivot américain d’une interface cerveau-ordinateur implantable. Cette priorité est sa propre qualification, pas une comparaison indépendante de tous les protocoles concurrents. [Source · neuralink.com (1)](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)"
+      "text": "L’entreprise décrit une évaluation de la sécurité et de l’efficacité, du contrôle numérique, des résultats fonctionnels et de la fiabilité à long terme dans plusieurs centres. Elle présente LINK comme le premier essai pivot américain d’une interface cerveau-ordinateur implantable. Cette priorité est sa propre qualification, pas une comparaison indépendante de tous les protocoles concurrents. [Neuralink, annonce du 25 novembre sur l’étude pivot LINK](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)"
     },
     {
       "type": "table",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le feu vert précis du 25 novembre est rapporté par l’annonce primaire de Neuralink. Les documents de la FDA expliquent le cadre, mais ne reproduisent pas la lettre adressée à l’entreprise. Son FAQ précise les limites réglementaires de divulgation des informations sur les dispositifs expérimentaux. L’absence d’un communiqué public de l’agence ne prouve donc ni une autorisation commerciale ni une étude illégale. [Source · www.fda.gov (6)](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/faqs-about-investigational-device-exemption)"
+      "text": "Le feu vert précis du 25 novembre est rapporté par l’annonce primaire de Neuralink. Les documents de la FDA expliquent le cadre, mais ne reproduisent pas la lettre adressée à l’entreprise. Son FAQ précise les limites réglementaires de divulgation des informations sur les dispositifs expérimentaux. L’absence d’un communiqué public de l’agence ne prouve donc ni une autorisation commerciale ni une étude illégale. [FDA, questions sur les dispositifs expérimentaux](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/faqs-about-investigational-device-exemption)"
     },
     {
       "type": "paragraph",
@@ -164,7 +164,7 @@
   ],
   "sources": [
     {
-      "label": "Référence en anglais · Neuralink, November 25, 2026: LINK pivotal study announcement",
+      "label": "Neuralink, annonce du 25 novembre sur l’étude pivot LINK",
       "url": "https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/"
     },
     {
@@ -184,7 +184,7 @@
       "url": "https://www.nature.com/articles/s41586-023-06377-x"
     },
     {
-      "label": "Référence en anglais · FDA: questions about investigational device exemptions and disclosure",
+      "label": "FDA, questions sur les dispositifs expérimentaux",
       "url": "https://www.fda.gov/medical-devices/investigational-device-exemption-ide/faqs-about-investigational-device-exemption"
     },
     {
