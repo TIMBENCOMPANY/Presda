@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/polygraph-interrogation-ai.png",
     "alt": "Ilustración editorial generada por IA de un interrogatorio, con una persona sentada a la derecha y un polígrafo visible, sin representar un caso real"
@@ -79,7 +79,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La revisión del National Research Council de 2003 concluyó que las pruebas sobre incidentes concretos, en las poblaciones estudiadas sin entrenamiento en contramedidas, distinguían respuestas mejor que el azar, pero lejos de la perfección. Advirtió que los sesgos probablemente exageraban el rendimiento real y que no cabía trasladarlo directamente al control de seguridad. Esto no equivale a negar toda capacidad de detección ni a asignar una cifra impresionante a cada examen. [National Research Council, 2003](https://www.nationalacademies.org/read/10420/chapter/2)"
+      "text": "La revisión del National Research Council de 2003 concluyó que las pruebas sobre incidentes concretos, en las poblaciones estudiadas sin entrenamiento en contramedidas, distinguían respuestas mejor que el azar, pero lejos de la perfección. Advirtió que los sesgos probablemente exageraban el rendimiento real y que no cabía trasladarlo directamente al control de seguridad. Esto no equivale a negar toda capacidad de detección ni a asignar una cifra impresionante a cada examen. [National Research Council · Informe de 2003 sobre el polígrafo](https://www.nationalacademies.org/read/10420/chapter/2)"
     },
     {
       "type": "paragraph",
@@ -234,7 +234,7 @@
       "url": "https://www.apa.org/topics/cognitive-neuroscience/polygraph"
     },
     {
-      "label": "National Research Council, 2003",
+      "label": "National Research Council · Informe de 2003 sobre el polígrafo",
       "url": "https://www.nationalacademies.org/read/10420/chapter/2"
     },
     {

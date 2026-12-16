@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/polygraph-interrogation-ai.png",
     "alt": "Illustration éditoriale générée par IA d’un interrogatoire avec une personne assise à droite et un polygraphe visible, sans représenter une affaire réelle"
@@ -79,7 +79,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La revue du National Research Council de 2003 concluait que, dans les populations étudiées sans entraînement aux contre-mesures, les tests sur un incident précis distinguaient les réponses mieux que le hasard, mais loin de la perfection. Les biais pouvaient surestimer la performance réelle ; les résultats ne se transposaient pas simplement au contrôle de sécurité. Cette conclusion ne signifie ni absence totale de détection ni justification d’un taux impressionnant applicable à chaque examen. [National Research Council, 2003](https://www.nationalacademies.org/read/10420/chapter/2)"
+      "text": "La revue du National Research Council de 2003 concluait que, dans les populations étudiées sans entraînement aux contre-mesures, les tests sur un incident précis distinguaient les réponses mieux que le hasard, mais loin de la perfection. Les biais pouvaient surestimer la performance réelle ; les résultats ne se transposaient pas simplement au contrôle de sécurité. Cette conclusion ne signifie ni absence totale de détection ni justification d’un taux impressionnant applicable à chaque examen. [National Research Council · Rapport de 2003 sur le polygraphe](https://www.nationalacademies.org/read/10420/chapter/2)"
     },
     {
       "type": "paragraph",
@@ -234,7 +234,7 @@
       "url": "https://www.apa.org/topics/cognitive-neuroscience/polygraph"
     },
     {
-      "label": "National Research Council, 2003",
+      "label": "National Research Council · Rapport de 2003 sur le polygraphe",
       "url": "https://www.nationalacademies.org/read/10420/chapter/2"
     },
     {
