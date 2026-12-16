@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-13",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/spain-housing-wage-protests-madrid.jpg",
     "alt": "Foule illustrée avec des pancartes sur le logement et les salaires à Madrid",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le préavis liait le logement aux conditions de travail. L’UGT et les CCOO ont appelé à la grève avec des syndicats de locataires et d’autres organisations. Les revendications comprenaient davantage de logements publics et un nouvel accord sur le salaire minimum. Pour les locataires, les salaires déterminent ce qui reste après le loyer. Les règles du bail et de l’expulsion déterminent aussi s’ils peuvent rester chez eux. [Source: www.ugt.es](https://www.ugt.es/ugt-registra-la-convocatoria-de-huelga-general-del-11-de-noviembre-para-reclamar-soluciones-la)"
+      "text": "Le préavis liait le logement aux conditions de travail. L’UGT et les CCOO ont appelé à la grève avec des syndicats de locataires et d’autres organisations. Les revendications comprenaient davantage de logements publics et un nouvel accord sur le salaire minimum. Pour les locataires, les salaires déterminent ce qui reste après le loyer. Les règles du bail et de l’expulsion déterminent aussi s’ils peuvent rester chez eux. [UGT · Préavis de grève et revendications](https://www.ugt.es/ugt-registra-la-convocatoria-de-huelga-general-del-11-de-noviembre-para-reclamar-soluciones-la)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Dans sa couverture du 11 novembre, RTVE a cité la police municipale de Barcelone, qui estimait à environ 40 000 le nombre de manifestants dans la ville. Le média a aussi signalé une forte mobilisation à Madrid malgré la pluie. Le chiffre barcelonais concerne le défilé local. La participation à la grève relève d’un autre décompte. [Source: www.rtve.es](https://www.rtve.es/noticias/20261111/huelga-general-11n-manifestaciones-madrid-barcelona/17309817.shtml)"
+      "text": "Dans sa couverture du 11 novembre, RTVE a cité la police municipale de Barcelone, qui estimait à environ 40 000 le nombre de manifestants dans la ville. Le média a aussi signalé une forte mobilisation à Madrid malgré la pluie. Le chiffre barcelonais concerne le défilé local. La participation à la grève relève d’un autre décompte. [RTVE · Manifestations à Madrid et Barcelone](https://www.rtve.es/noticias/20261111/huelga-general-11n-manifestaciones-madrid-barcelona/17309817.shtml)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le 12 novembre, la chambre basse intérimaire a validé des mesures destinées à limiter les expulsions et la spéculation immobilière, selon l’Associated Press. Le vote portait sur le logement. Les revendications salariales relevaient d’un autre dossier. Les effets dépendront de la mise en œuvre des mesures, dont la durée pourrait aussi dépendre du résultat électoral, selon AP. [Source: apnews.com](https://apnews.com/article/d73fcfb03e4d13e46da6b9762810a450)"
+      "text": "Le 12 novembre, la chambre basse intérimaire a validé des mesures destinées à limiter les expulsions et la spéculation immobilière, selon l’Associated Press. Le vote portait sur le logement. Les revendications salariales relevaient d’un autre dossier. Les effets dépendront de la mise en œuvre des mesures, dont la durée pourrait aussi dépendre du résultat électoral, selon AP. [AP · Vote parlementaire sur le logement](https://apnews.com/article/d73fcfb03e4d13e46da6b9762810a450)"
     },
     {
       "type": "heading",
@@ -76,15 +76,15 @@
       "url": "https://efe.com/english/economy/2026-11-11/spain-general-strike/"
     },
     {
-      "label": "Source: www.ugt.es",
+      "label": "UGT · Préavis de grève et revendications",
       "url": "https://www.ugt.es/ugt-registra-la-convocatoria-de-huelga-general-del-11-de-noviembre-para-reclamar-soluciones-la"
     },
     {
-      "label": "Source: www.rtve.es",
+      "label": "RTVE · Manifestations à Madrid et Barcelone",
       "url": "https://www.rtve.es/noticias/20261111/huelga-general-11n-manifestaciones-madrid-barcelona/17309817.shtml"
     },
     {
-      "label": "Source: apnews.com",
+      "label": "AP · Vote parlementaire sur le logement",
       "url": "https://apnews.com/article/d73fcfb03e4d13e46da6b9762810a450"
     }
   ],

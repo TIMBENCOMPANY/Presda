@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-13",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/rubiks-cube-erno-rubik-hungary-production.jpg",
     "alt": "Ilustración de Ernő Rubik con un cubo, Budapest y una línea de producción",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Según Associated Press, la planta prevé fabricar un millón de cubos al año. Es un objetivo de producción. El anuncio se refiere a la actividad de esa fábrica, mientras que Spin Master conserva la marca. Las cifras del acto no permiten saber qué proporción de la producción mundial saldrá de allí. [Fuente: apnews.com](https://apnews.com/article/1b76b906cca395c1ab55eea0ab43419a)"
+      "text": "Según Associated Press, la planta prevé fabricar un millón de cubos al año. Es un objetivo de producción. El anuncio se refiere a la actividad de esa fábrica, mientras que Spin Master conserva la marca. Las cifras del acto no permiten saber qué proporción de la producción mundial saldrá de allí. [AP · Objetivo de producción del cubo de Rubik](https://apnews.com/article/1b76b906cca395c1ab55eea0ab43419a)"
     },
     {
       "type": "subheading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Rubik inventó el cubo en 1974 y el lanzamiento mundial llegó en 1980, según Spin Master, que adquirió la marca en 2021. El rompecabezas siguió siendo reconocible al pasar del juego doméstico a las competiciones cronometradas y las adaptaciones digitales. La línea húngara devuelve al país de origen una parte del negocio mundial. [Fuente: www.spinmaster.com](https://www.spinmaster.com/en-GB/corporate/media/press-releases/122968)"
+      "text": "Rubik inventó el cubo en 1974 y el lanzamiento mundial llegó en 1980, según Spin Master, que adquirió la marca en 2021. El rompecabezas siguió siendo reconocible al pasar del juego doméstico a las competiciones cronometradas y las adaptaciones digitales. La línea húngara devuelve al país de origen una parte del negocio mundial. [Spin Master · Historia de la marca](https://www.spinmaster.com/en-GB/corporate/media/press-releases/122968)"
     },
     {
       "type": "heading",
@@ -76,11 +76,11 @@
       "url": "https://www.jaszbereny.hu/hirek/a-rubik-kocka-hazatert/23968/"
     },
     {
-      "label": "Fuente: apnews.com",
+      "label": "AP · Objetivo de producción del cubo de Rubik",
       "url": "https://apnews.com/article/1b76b906cca395c1ab55eea0ab43419a"
     },
     {
-      "label": "Fuente: www.spinmaster.com",
+      "label": "Spin Master · Historia de la marca",
       "url": "https://www.spinmaster.com/en-GB/corporate/media/press-releases/122968"
     }
   ],

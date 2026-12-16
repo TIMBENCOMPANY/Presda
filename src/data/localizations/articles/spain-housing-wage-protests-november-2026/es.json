@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-13",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/spain-housing-wage-protests-madrid.jpg",
     "alt": "Ilustración de una multitud con pancartas sobre vivienda y salarios en Madrid",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La convocatoria vinculó la vivienda con las condiciones laborales. UGT y CCOO se unieron a sindicatos de inquilinos y otras organizaciones. Entre las demandas figuraban más vivienda pública y un nuevo acuerdo sobre el salario mínimo. Para los hogares de alquiler, el sueldo determina cuánto queda tras pagar la renta y las normas sobre contratos y desahucios influyen en si pueden seguir en casa. [Fuente: www.ugt.es](https://www.ugt.es/ugt-registra-la-convocatoria-de-huelga-general-del-11-de-noviembre-para-reclamar-soluciones-la)"
+      "text": "La convocatoria vinculó la vivienda con las condiciones laborales. UGT y CCOO se unieron a sindicatos de inquilinos y otras organizaciones. Entre las demandas figuraban más vivienda pública y un nuevo acuerdo sobre el salario mínimo. Para los hogares de alquiler, el sueldo determina cuánto queda tras pagar la renta y las normas sobre contratos y desahucios influyen en si pueden seguir en casa. [UGT · Convocatoria de huelga y reivindicaciones](https://www.ugt.es/ugt-registra-la-convocatoria-de-huelga-general-del-11-de-noviembre-para-reclamar-soluciones-la)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "RTVE citó a la Guardia Urbana en su cobertura del 11 de noviembre y situó en unas 40.000 personas la asistencia a la marcha de Barcelona. También informó de una amplia movilización en Madrid pese a la lluvia. La cifra barcelonesa estima la asistencia a una marcha. El seguimiento laboral de la huelga se mide por separado. [Fuente: www.rtve.es](https://www.rtve.es/noticias/20261111/huelga-general-11n-manifestaciones-madrid-barcelona/17309817.shtml)"
+      "text": "RTVE citó a la Guardia Urbana en su cobertura del 11 de noviembre y situó en unas 40.000 personas la asistencia a la marcha de Barcelona. También informó de una amplia movilización en Madrid pese a la lluvia. La cifra barcelonesa estima la asistencia a una marcha. El seguimiento laboral de la huelga se mide por separado. [RTVE · Marchas en Madrid y Barcelona](https://www.rtve.es/noticias/20261111/huelga-general-11n-manifestaciones-madrid-barcelona/17309817.shtml)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El 12 de noviembre, la cámara baja interina ratificó medidas para limitar los desahucios y la especulación inmobiliaria, según Associated Press. La votación abordó la vivienda. La reivindicación salarial seguía siendo una cuestión separada. El efecto de las medidas dependerá de su aplicación y, según AP, su duración podría depender del resultado electoral. [Fuente: apnews.com](https://apnews.com/article/d73fcfb03e4d13e46da6b9762810a450)"
+      "text": "El 12 de noviembre, la cámara baja interina ratificó medidas para limitar los desahucios y la especulación inmobiliaria, según Associated Press. La votación abordó la vivienda. La reivindicación salarial seguía siendo una cuestión separada. El efecto de las medidas dependerá de su aplicación y, según AP, su duración podría depender del resultado electoral. [AP · Votación parlamentaria sobre vivienda](https://apnews.com/article/d73fcfb03e4d13e46da6b9762810a450)"
     },
     {
       "type": "heading",
@@ -76,15 +76,15 @@
       "url": "https://efe.com/english/economy/2026-11-11/spain-general-strike/"
     },
     {
-      "label": "Fuente: www.ugt.es",
+      "label": "UGT · Convocatoria de huelga y reivindicaciones",
       "url": "https://www.ugt.es/ugt-registra-la-convocatoria-de-huelga-general-del-11-de-noviembre-para-reclamar-soluciones-la"
     },
     {
-      "label": "Fuente: www.rtve.es",
+      "label": "RTVE · Marchas en Madrid y Barcelona",
       "url": "https://www.rtve.es/noticias/20261111/huelga-general-11n-manifestaciones-madrid-barcelona/17309817.shtml"
     },
     {
-      "label": "Fuente: apnews.com",
+      "label": "AP · Votación parlamentaria sobre vivienda",
       "url": "https://apnews.com/article/d73fcfb03e4d13e46da6b9762810a450"
     }
   ],

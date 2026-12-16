@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-04",
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/red-lipped-batfish-walking-seafloor-editorial.jpg",
     "alt": "تصوير تحريري مقدم لسمكة خفاش حمراء الشفاه تستند إلى زعانف تشبه الأطراف على قاع البحر.",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "الأطراف الظاهرة زعانف تسند الحيوان عندما يستقر أو يتحرك فوق القاع، وليست أطراف حيوان بري عاد إلى البحر. كما يستطيع السباحة. ووصفه بالسمكة التي تمشي مفيد لتقريب حركته، بشرط ألا يتحول إلى ادعاء بأنه تخلى عن السباحة أو امتلك ركبتين وقدمين شبيهتين بالبشر. [المصدر: datazone.darwinfoundation.org](https://datazone.darwinfoundation.org/en/checklist/?species=7663)"
+      "text": "الأطراف الظاهرة زعانف تسند الحيوان عندما يستقر أو يتحرك فوق القاع، وليست أطراف حيوان بري عاد إلى البحر. كما يستطيع السباحة. ووصفه بالسمكة التي تمشي مفيد لتقريب حركته، بشرط ألا يتحول إلى ادعاء بأنه تخلى عن السباحة أو امتلك ركبتين وقدمين شبيهتين بالبشر. [مؤسسة تشارلز داروين · أنواع جزر غالاباغوس](https://datazone.darwinfoundation.org/en/checklist/?species=7663)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يُعتقد أن بنية على الرأس تسمى الإليسيوم تساعد على جذب الفرائس. ويذكر ملف الحماية أسماكاً صغيرة وقشريات ورخويات ضمن غذائه. إنها حياة مفترس صغير. ويهم هذا التمييز أيضاً عند قراءة الرسوم: قد يوحي الوضع بنشاط ما، لكن الصورة الثابتة لا تثبت ما كان الحيوان يصطاده ولا كيفية إمساكه به. [صندوق حماية غالاباغوس: وظيفة الإغراء المقترحة](https://galapagosconservation.org.uk/species/red-lipped-batfish/) [المصدر: biogeodb.stri.si.edu](https://biogeodb.stri.si.edu/sftep/en/thefishes/species/776)"
+      "text": "يُعتقد أن بنية على الرأس تسمى الإليسيوم تساعد على جذب الفرائس. ويذكر ملف الحماية أسماكاً صغيرة وقشريات ورخويات ضمن غذائه. إنها حياة مفترس صغير. ويهم هذا التمييز أيضاً عند قراءة الرسوم: قد يوحي الوضع بنشاط ما، لكن الصورة الثابتة لا تثبت ما كان الحيوان يصطاده ولا كيفية إمساكه به. [صندوق حماية غالاباغوس: وظيفة الإغراء المقترحة](https://galapagosconservation.org.uk/species/red-lipped-batfish/) [Smithsonian · سمكة الخفاش في غالاباغوس](https://biogeodb.stri.si.edu/sftep/en/thefishes/species/776)"
     },
     {
       "type": "heading",
@@ -80,11 +80,11 @@
       "url": "https://galapagosconservation.org.uk/species/red-lipped-batfish/"
     },
     {
-      "label": "المصدر: datazone.darwinfoundation.org",
+      "label": "مؤسسة تشارلز داروين · أنواع جزر غالاباغوس",
       "url": "https://datazone.darwinfoundation.org/en/checklist/?species=7663"
     },
     {
-      "label": "المصدر: biogeodb.stri.si.edu",
+      "label": "Smithsonian · سمكة الخفاش في غالاباغوس",
       "url": "https://biogeodb.stri.si.edu/sftep/en/thefishes/species/776"
     }
   ],

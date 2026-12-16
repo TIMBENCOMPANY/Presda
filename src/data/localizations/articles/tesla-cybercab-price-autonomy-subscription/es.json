@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-15",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/tesla-cybercab-gold-butterfly-doors.jpg",
     "alt": "Tesla Cybercab dorado con ambas puertas de mariposa abiertas en una calle",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El contrato estadounidense indica que el Cybercab solo funciona con una suscripción activa. Incluye conducción autónoma, conectividad, asistencia remota y prestaciones específicas de servicio y auxilio en carretera. El propietario paga el seguro, la matriculación, la recarga y el estacionamiento. Doce mensualidades suman 3.588 dólares al precio anunciado. [Fuente: www.tesla.com](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "El contrato estadounidense indica que el Cybercab solo funciona con una suscripción activa. Incluye conducción autónoma, conectividad, asistencia remota y prestaciones específicas de servicio y auxilio en carretera. El propietario paga el seguro, la matriculación, la recarga y el estacionamiento. Doce mensualidades suman 3.588 dólares al precio anunciado. [Tesla · Contrato de suscripción Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El contrato del 12 de noviembre distingue los viajes autónomos del control manual limitado en la pantalla. Este último sirve para mover el coche distancias cortas a un máximo de 2 mph, exige una licencia estadounidense válida y no se destina a vías públicas. Si se suspende el acceso a la conducción autónoma, la pantalla no permite terminar un viaje normal por carretera. El contrato limita también la ocupación a dos personas y detalla las reglas sobre sistemas de retención y menores. [Fuente · Tesla, Cybercab Autonomy Subscription Agreement](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "El contrato del 12 de noviembre distingue los viajes autónomos del control manual limitado en la pantalla. Este último sirve para mover el coche distancias cortas a un máximo de 2 mph, exige una licencia estadounidense válida y no se destina a vías públicas. Si se suspende el acceso a la conducción autónoma, la pantalla no permite terminar un viaje normal por carretera. El contrato limita también la ocupación a dos personas y detalla las reglas sobre sistemas de retención y menores. [Tesla · Contrato de suscripción Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Tesla exige inspecciones y mantenimiento para mantener activa la suscripción. El propietario recibe avisos en la aplicación y el coche puede ir vacío a un centro de Tesla o ser trasladado. El contrato distingue los trabajos cubiertos por su anexo de las reparaciones adicionales que precisan autorización. Tesla se reserva el derecho de restringir el funcionamiento si se omite una inspección o se rechaza una reparación que considera necesaria. Al calcular el coste, también importa la disponibilidad de talleres y citas. [Fuente · Tesla, Cybercab Autonomy Subscription Agreement](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "Tesla exige inspecciones y mantenimiento para mantener activa la suscripción. El propietario recibe avisos en la aplicación y el coche puede ir vacío a un centro de Tesla o ser trasladado. El contrato distingue los trabajos cubiertos por su anexo de las reparaciones adicionales que precisan autorización. Tesla se reserva el derecho de restringir el funcionamiento si se omite una inspección o se rechaza una reparación que considera necesaria. Al calcular el coste, también importa la disponibilidad de talleres y citas. [Tesla · Contrato de suscripción Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "subheading",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El acuerdo enumera datos identificables de diagnóstico y uso procedentes del vehículo y la aplicación. Incluye ejemplos como ubicación, vídeo exterior, imágenes del habitáculo y audio en ciertas situaciones de asistencia. Tesla indica un plazo de conservación predeterminado de 30 días, mientras que las solicitudes de asistencia y los incidentes se tratan según su aviso de privacidad. Las cláusulas describen las prácticas declaradas por la empresa. [Fuente · Tesla, Cybercab Autonomy Subscription Agreement](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "El acuerdo enumera datos identificables de diagnóstico y uso procedentes del vehículo y la aplicación. Incluye ejemplos como ubicación, vídeo exterior, imágenes del habitáculo y audio en ciertas situaciones de asistencia. Tesla indica un plazo de conservación predeterminado de 30 días, mientras que las solicitudes de asistencia y los incidentes se tratan según su aviso de privacidad. Las cláusulas describen las prácticas declaradas por la empresa. [Tesla · Contrato de suscripción Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "heading",
@@ -118,7 +118,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El biplaza con puertas de mariposa carece de volante y pedales para que un conductor tome el control. Los pasajeros indican el destino en el software de Tesla. El funcionamiento exige conectividad y actualizaciones. Tesla puede limitar los recorridos según la zona, la vía, la hora o las condiciones. Para el comprador importa saber si sus destinos habituales están cubiertos. [Fuente: www.tesla.com](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "El biplaza con puertas de mariposa carece de volante y pedales para que un conductor tome el control. Los pasajeros indican el destino en el software de Tesla. El funcionamiento exige conectividad y actualizaciones. Tesla puede limitar los recorridos según la zona, la vía, la hora o las condiciones. Para el comprador importa saber si sus destinos habituales están cubiertos. [Tesla · Contrato de suscripción Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "heading",
@@ -126,7 +126,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Tesla informó en su balance trimestral de que ya incorporaba el Cybercab a su flota Robotaxi de Austin. La venta por invitación añade ingresos a los que generan los viajes. Ambos modelos dependen de las zonas en las que Tesla pueda operar y mantener los vehículos. La oferta inicial no establece disponibilidad nacional ni garantiza ingresos por viajes a los propietarios. [Fuente: assets-ir.tesla.com](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf)"
+      "text": "Tesla informó en su balance trimestral de que ya incorporaba el Cybercab a su flota Robotaxi de Austin. La venta por invitación añade ingresos a los que generan los viajes. Ambos modelos dependen de las zonas en las que Tesla pueda operar y mantener los vehículos. La oferta inicial no establece disponibilidad nacional ni garantiza ingresos por viajes a los propietarios. [Tesla · Informe del tercer trimestre de 2026](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf)"
     },
     {
       "type": "paragraph",
@@ -138,7 +138,7 @@
     },
     {
       "type": "paragraph",
-      "text": "A la tarifa anunciada de 299 dólares al mes, doce mensualidades de pago suman 3.588 dólares antes de impuestos. El precio base más esas cuotas asciende a 33.578 dólares sin otros cargos, si la tarifa se mantiene. Es un cálculo ilustrativo del coste recurrente. Cada comprador debe consultar las condiciones de su invitación. [Fuente · investing.com](https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212) [Fuente · tesla.com](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "A la tarifa anunciada de 299 dólares al mes, doce mensualidades de pago suman 3.588 dólares antes de impuestos. El precio base más esas cuotas asciende a 33.578 dólares sin otros cargos, si la tarifa se mantiene. Es un cálculo ilustrativo del coste recurrente. Cada comprador debe consultar las condiciones de su invitación. [Fuente · investing.com](https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212) [Tesla · Contrato de suscripción Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "heading",
@@ -155,11 +155,11 @@
       "url": "https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212"
     },
     {
-      "label": "Fuente: www.tesla.com",
+      "label": "Tesla · Contrato de suscripción Autonomy",
       "url": "https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale"
     },
     {
-      "label": "Fuente: assets-ir.tesla.com",
+      "label": "Tesla · Informe del tercer trimestre de 2026",
       "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
     },
     {

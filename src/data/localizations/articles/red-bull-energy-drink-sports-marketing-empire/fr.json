@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-08",
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/red-bull-energy-drink-sports-empire-ai-editorial-illustration.jpg",
     "alt": "Illustration par IA d’une canette Red Bull entourée d’une voiture de course, d’un avion et de sports extrêmes.",
@@ -43,11 +43,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Red Bull n’est pas sorti d’un laboratoire autrichien sans antécédent. L’entrepreneur thaïlandais Chaleo Yoovidhya développa l’activité à l’origine de Krating Daeng au sein de l’entreprise devenue TCP Group. Son histoire replace Chaleo et la Thaïlande au cœur de la boisson initiale. La marque internationale relève d’une adaptation et d’un partenariat, pas d’une invention sans racines asiatiques. [Source: www.tcp.com](https://www.tcp.com/en/about-tcp/company-history)"
+      "text": "Red Bull n’est pas sorti d’un laboratoire autrichien sans antécédent. L’entrepreneur thaïlandais Chaleo Yoovidhya développa l’activité à l’origine de Krating Daeng au sein de l’entreprise devenue TCP Group. Son histoire replace Chaleo et la Thaïlande au cœur de la boisson initiale. La marque internationale relève d’une adaptation et d’un partenariat, pas d’une invention sans racines asiatiques. [TCP Group · Origines thaïlandaises de l’entreprise](https://www.tcp.com/en/about-tcp/company-history)"
     },
     {
       "type": "paragraph",
-      "text": "Dietrich Mateschitz vit la possibilité de porter la boisson vers de nouveaux marchés et s’associa à Chaleo en 1984. La version internationale fut adaptée aux consommateurs occidentaux, notamment par la gazéification. Il faut distinguer le précurseur thaïlandais, le partenariat de 1984 et le lancement autrichien de 1987. Présenter Mateschitz comme l’unique inventeur efface cette collaboration. [Source: www.the-independent.com](https://www.the-independent.com/news/obituaries/chaleo-yoovidhya-recluse-who-created-the-red-bull-energy-drink-7579362.html)"
+      "text": "Dietrich Mateschitz vit la possibilité de porter la boisson vers de nouveaux marchés et s’associa à Chaleo en 1984. La version internationale fut adaptée aux consommateurs occidentaux, notamment par la gazéification. Il faut distinguer le précurseur thaïlandais, le partenariat de 1984 et le lancement autrichien de 1987. Présenter Mateschitz comme l’unique inventeur efface cette collaboration. [The Independent · Chaleo Yoovidhya et le partenariat international](https://www.the-independent.com/news/obituaries/chaleo-yoovidhya-recluse-who-created-the-red-bull-energy-drink-7579362.html)"
     },
     {
       "type": "heading",
@@ -63,7 +63,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les médias prolongent cette stratégie au-delà d’une publicité. Fondée en 2007, Red Bull Media House produit et distribue sous licence films, émissions et retransmissions. Une compétition peut alimenter un direct, un documentaire et des vidéos courtes. L’entreprise participe ainsi à la fabrication du spectacle au lieu de seulement acheter un espace autour du programme d’un autre. [Source: www.redbullmediahouse.com](https://www.redbullmediahouse.com/en/about-us/)"
+      "text": "Les médias prolongent cette stratégie au-delà d’une publicité. Fondée en 2007, Red Bull Media House produit et distribue sous licence films, émissions et retransmissions. Une compétition peut alimenter un direct, un documentaire et des vidéos courtes. L’entreprise participe ainsi à la fabrication du spectacle au lieu de seulement acheter un espace autour du programme d’un autre. [Red Bull Media House · Histoire et modèle de production](https://www.redbullmediahouse.com/en/about-us/)"
     },
     {
       "type": "heading",
@@ -71,7 +71,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Red Bull racheta l’écurie Jaguar en 2004 et Red Bull Racing débuta en 2005. Les premiers titres constructeurs et pilotes arrivèrent en 2010, Sebastian Vettel remportant ce dernier. Ces étapes marquent le passage de la visibilité à la responsabilité : exploiter une écurie exige ingénieurs, usines, recrutement et décisions sportives. La marque s’associait à des résultats qu’elle contribuait à produire. [Source: www.formula1.com](https://www.formula1.com/en/information/red-bull-racing-year-by-year.5gsBMoMf3DhOSBOJ8Cx8Bi)"
+      "text": "Red Bull racheta l’écurie Jaguar en 2004 et Red Bull Racing débuta en 2005. Les premiers titres constructeurs et pilotes arrivèrent en 2010, Sebastian Vettel remportant ce dernier. Ces étapes marquent le passage de la visibilité à la responsabilité : exploiter une écurie exige ingénieurs, usines, recrutement et décisions sportives. La marque s’associait à des résultats qu’elle contribuait à produire. [Formula 1 · Saisons de Red Bull Racing](https://www.formula1.com/en/information/red-bull-racing-year-by-year.5gsBMoMf3DhOSBOJ8Cx8Bi)"
     },
     {
       "type": "heading",
@@ -112,19 +112,19 @@
       "url": "https://www.redbull.com/int-en/energydrink/company-profile"
     },
     {
-      "label": "Source: www.tcp.com",
+      "label": "TCP Group · Origines thaïlandaises de l’entreprise",
       "url": "https://www.tcp.com/en/about-tcp/company-history"
     },
     {
-      "label": "Source: www.the-independent.com",
+      "label": "The Independent · Chaleo Yoovidhya et le partenariat international",
       "url": "https://www.the-independent.com/news/obituaries/chaleo-yoovidhya-recluse-who-created-the-red-bull-energy-drink-7579362.html"
     },
     {
-      "label": "Source: www.redbullmediahouse.com",
+      "label": "Red Bull Media House · Histoire et modèle de production",
       "url": "https://www.redbullmediahouse.com/en/about-us/"
     },
     {
-      "label": "Source: www.formula1.com",
+      "label": "Formula 1 · Saisons de Red Bull Racing",
       "url": "https://www.formula1.com/en/information/red-bull-racing-year-by-year.5gsBMoMf3DhOSBOJ8Cx8Bi"
     },
     {

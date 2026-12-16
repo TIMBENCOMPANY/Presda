@@ -33,11 +33,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le café traverse déjà un appel vidéo sous forme d'image, de description ou de bruit de moulin. Son arôme reste plus difficile à partager. Des chercheurs de l'université d'État de l'Ohio et du Zhejiang Laboratory ont présenté Scentronic, un système reliant la détection électronique des odeurs à un diffuseur distant. La réalisation repose sur une chaîne fonctionnelle entre analyse et émission, avec une limite essentielle : les données passent par Internet, tandis que l'odeur est produite sur place à partir de substances déjà présentes dans le récepteur. [Source: europepmc.org](https://europepmc.org/article/MED/42905806)"
+      "text": "Le café traverse déjà un appel vidéo sous forme d'image, de description ou de bruit de moulin. Son arôme reste plus difficile à partager. Des chercheurs de l'université d'État de l'Ohio et du Zhejiang Laboratory ont présenté Scentronic, un système reliant la détection électronique des odeurs à un diffuseur distant. La réalisation repose sur une chaîne fonctionnelle entre analyse et émission, avec une limite essentielle : les données passent par Internet, tandis que l'odeur est produite sur place à partir de substances déjà présentes dans le récepteur. [Europe PMC · Résumé de l’étude sur les odeurs](https://europepmc.org/article/MED/42905806)"
     },
     {
       "type": "paragraph",
-      "text": "Publié dans Science Advances le 21 octobre 2026, le travail de Chunyu Yang et de ses collègues associe apprentissage automatique, capteurs de gaz, communication en réseau et interface piézoélectrique portable. Parler d'envoi d'odeurs est un raccourci commode. Comprendre ce qui est réellement transmis permet de saisir l'intérêt de l'expérience, mais aussi pourquoi un téléphone ordinaire ne peut pas encore télécharger le parfum de n'importe quel objet placé devant lui. [Source: doi.org](https://doi.org/10.1126/sciadv.aee9266)"
+      "text": "Publié dans Science Advances le 21 octobre 2026, le travail de Chunyu Yang et de ses collègues associe apprentissage automatique, capteurs de gaz, communication en réseau et interface piézoélectrique portable. Parler d'envoi d'odeurs est un raccourci commode. Comprendre ce qui est réellement transmis permet de saisir l'intérêt de l'expérience, mais aussi pourquoi un téléphone ordinaire ne peut pas encore télécharger le parfum de n'importe quel objet placé devant lui. [Science Advances · Article original sur Scentronic](https://doi.org/10.1126/sciadv.aee9266)"
     },
     {
       "type": "heading",
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le système recueille d'abord les réponses de capteurs de gaz exposés à une odeur. Un modèle entraîné les classe dans une catégorie connue. Une connexion en ligne transmet ce résultat au dispositif récepteur, qui diffuse une fragrance préparée correspondante. La démonstration portait sur le café, la bière, le gâteau, l'orange et le vin rouge. Ces cinq exemples familiers définissent le répertoire effectivement testé, sans établir une capacité illimitée à reproduire le monde chimique. [Source: www.channelnewsasia.com](https://www.channelnewsasia.com/business/new-scentronic-technology-can-detect-and-transmit-aromas-remotely-6486011)"
+      "text": "Le système recueille d'abord les réponses de capteurs de gaz exposés à une odeur. Un modèle entraîné les classe dans une catégorie connue. Une connexion en ligne transmet ce résultat au dispositif récepteur, qui diffuse une fragrance préparée correspondante. La démonstration portait sur le café, la bière, le gâteau, l'orange et le vin rouge. Ces cinq exemples familiers définissent le répertoire effectivement testé, sans établir une capacité illimitée à reproduire le monde chimique. [Reuters · Contraintes du prototype](https://www.channelnewsasia.com/business/new-scentronic-technology-can-detect-and-transmit-aromas-remotely-6486011)"
     },
     {
       "type": "paragraph",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La comparaison avec l'humain est instructive. Selon le National Institute on Deafness and Other Communication Disorders américain, des molécules présentes dans l'air stimulent les récepteurs de neurones sensoriels olfactifs, qui transmettent des signaux au cerveau. Une molécule peut activer plusieurs récepteurs. Les arômes qui remontent de la bouche vers le nez contribuent aussi fortement à la flaveur. Une interface numérique doit finalement fournir un stimulus chimique perceptible par ce système biologique ; une notification à l'écran ne suffit pas. [Source: www.nidcd.nih.gov](https://www.nidcd.nih.gov/health/smell-disorders)"
+      "text": "La comparaison avec l'humain est instructive. Selon le National Institute on Deafness and Other Communication Disorders américain, des molécules présentes dans l'air stimulent les récepteurs de neurones sensoriels olfactifs, qui transmettent des signaux au cerveau. Une molécule peut activer plusieurs récepteurs. Les arômes qui remontent de la bouche vers le nez contribuent aussi fortement à la flaveur. Une interface numérique doit finalement fournir un stimulus chimique perceptible par ce système biologique ; une notification à l'écran ne suffit pas. [NIDCD · Fonctionnement de l’odorat](https://www.nidcd.nih.gov/health/smell-disorders)"
     },
     {
       "type": "heading",
@@ -69,11 +69,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le résumé scientifique décrit une plateforme intégrée de détection distante et de stimulation olfactive, ainsi que des démonstrations associant odorat et goût. Il établit que ces éléments peuvent fonctionner ensemble. Il ne démontre ni un format universel de codage des odeurs, ni une efficacité clinique, ni l'exactitude de toutes les transmissions dans la vie réelle. Chacune de ces affirmations nécessiterait des expériences spécifiques. [Source: europepmc.org](https://europepmc.org/article/MED/42905806)"
+      "text": "Le résumé scientifique décrit une plateforme intégrée de détection distante et de stimulation olfactive, ainsi que des démonstrations associant odorat et goût. Il établit que ces éléments peuvent fonctionner ensemble. Il ne démontre ni un format universel de codage des odeurs, ni une efficacité clinique, ni l'exactitude de toutes les transmissions dans la vie réelle. Chacune de ces affirmations nécessiterait des expériences spécifiques. [Europe PMC · Résumé de l’étude sur les odeurs](https://europepmc.org/article/MED/42905806)"
     },
     {
       "type": "paragraph",
-      "text": "Le compte rendu de Science X rapporte des essais auprès de 14 volontaires en bonne santé : les odeurs individuelles étaient reconnues dans environ 73 % des cas, et les paires dans environ 71 %. Il s'agit de résultats d'identification humaine dans une expérience limitée, pas d'un score global du détecteur IA. Le même compte rendu mentionne une réponse de 0,6 seconde pour une partie du système, alors que la classification d'odeurs alimentaires complexes demandait de quelques secondes à plusieurs dizaines de secondes. Ces chiffres ne promettent donc pas une transmission instantanée et parfaite. [Source: techxplore.com](https://techxplore.com/news/2026-10-scientists-aromas-internet.html)"
+      "text": "Le compte rendu de Science X rapporte des essais auprès de 14 volontaires en bonne santé : les odeurs individuelles étaient reconnues dans environ 73 % des cas, et les paires dans environ 71 %. Il s'agit de résultats d'identification humaine dans une expérience limitée, pas d'un score global du détecteur IA. Le même compte rendu mentionne une réponse de 0,6 seconde pour une partie du système, alors que la classification d'odeurs alimentaires complexes demandait de quelques secondes à plusieurs dizaines de secondes. Ces chiffres ne promettent donc pas une transmission instantanée et parfaite. [Science X · Résultats et limites de l’expérience](https://techxplore.com/news/2026-10-scientists-aromas-internet.html)"
     },
     {
       "type": "paragraph",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le récepteur est un équipement matériel, pas une mise à jour qui ajouterait un sens à un appareil existant. Yang a expliqué à Reuters qu'élargir le répertoire demanderait à la fois d'entraîner le détecteur sur de nouvelles odeurs et de fournir les liquides correspondants. Les réservoirs et atomiseurs prennent de la place : un accessoire connecté paraît donc plus accessible qu'une bibliothèque illimitée de fragrances intégrée au téléphone. Les sources consultées n'établissent ni date de commercialisation ni prix public. [Source: www.channelnewsasia.com](https://www.channelnewsasia.com/business/new-scentronic-technology-can-detect-and-transmit-aromas-remotely-6486011)"
+      "text": "Le récepteur est un équipement matériel, pas une mise à jour qui ajouterait un sens à un appareil existant. Yang a expliqué à Reuters qu'élargir le répertoire demanderait à la fois d'entraîner le détecteur sur de nouvelles odeurs et de fournir les liquides correspondants. Les réservoirs et atomiseurs prennent de la place : un accessoire connecté paraît donc plus accessible qu'une bibliothèque illimitée de fragrances intégrée au téléphone. Les sources consultées n'établissent ni date de commercialisation ni prix public. [Reuters · Contraintes du prototype](https://www.channelnewsasia.com/business/new-scentronic-technology-can-detect-and-transmit-aromas-remotely-6486011)"
     },
     {
       "type": "paragraph",
@@ -97,7 +97,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Scentronic n'a pas inventé la diffusion électronique d'odeurs. Une autre étude, parue dans Nature Communications en 2024, examinait des générateurs miniaturisés et des interfaces portables assistées par IA pour la réalité mixte. Elle abordait les délais de réponse, la consommation et l'encombrement. Ces résultats éclairent les recherches du domaine, mais ne doivent pas être attribués au système de l'Ohio ou servir à exagérer ses performances. Les prototypes répondent à des questions expérimentales différentes. [Source: www.nature.com](https://www.nature.com/articles/s41467-024-48884-z.pdf)"
+      "text": "Scentronic n'a pas inventé la diffusion électronique d'odeurs. Une autre étude, parue dans Nature Communications en 2024, examinait des générateurs miniaturisés et des interfaces portables assistées par IA pour la réalité mixte. Elle abordait les délais de réponse, la consommation et l'encombrement. Ces résultats éclairent les recherches du domaine, mais ne doivent pas être attribués au système de l'Ohio ou servir à exagérer ses performances. Les prototypes répondent à des questions expérimentales différentes. [Nature Communications · Dispositifs olfactifs portables](https://www.nature.com/articles/s41467-024-48884-z.pdf)"
     },
     {
       "type": "paragraph",
@@ -109,7 +109,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les auteurs évoquent des usages possibles dans la recherche sensorielle et les interactions multisensorielles. Une diffusion contrôlée pourrait aider à étudier la perception ; son association à des signaux visuels ou gustatifs pourrait créer de nouveaux environnements expérimentaux. Ces perspectives ne démontrent pas que Scentronic diagnostique ou traite une maladie. Un usage clinique demanderait une validation adaptée, et un usage grand public une évaluation des expositions répétées, de l'ergonomie et de la fiabilité. [Source: europepmc.org](https://europepmc.org/article/MED/42905806)"
+      "text": "Les auteurs évoquent des usages possibles dans la recherche sensorielle et les interactions multisensorielles. Une diffusion contrôlée pourrait aider à étudier la perception ; son association à des signaux visuels ou gustatifs pourrait créer de nouveaux environnements expérimentaux. Ces perspectives ne démontrent pas que Scentronic diagnostique ou traite une maladie. Un usage clinique demanderait une validation adaptée, et un usage grand public une évaluation des expositions répétées, de l'ergonomie et de la fiabilité. [Europe PMC · Résumé de l’étude sur les odeurs](https://europepmc.org/article/MED/42905806)"
     },
     {
       "type": "paragraph",
@@ -118,27 +118,27 @@
   ],
   "sources": [
     {
-      "label": "Source: europepmc.org",
+      "label": "Europe PMC · Résumé de l’étude sur les odeurs",
       "url": "https://europepmc.org/article/MED/42905806"
     },
     {
-      "label": "Source: doi.org",
+      "label": "Science Advances · Article original sur Scentronic",
       "url": "https://doi.org/10.1126/sciadv.aee9266"
     },
     {
-      "label": "Source: www.channelnewsasia.com",
+      "label": "Reuters · Contraintes du prototype",
       "url": "https://www.channelnewsasia.com/business/new-scentronic-technology-can-detect-and-transmit-aromas-remotely-6486011"
     },
     {
-      "label": "Source: www.nidcd.nih.gov",
+      "label": "NIDCD · Fonctionnement de l’odorat",
       "url": "https://www.nidcd.nih.gov/health/smell-disorders"
     },
     {
-      "label": "Source: techxplore.com",
+      "label": "Science X · Résultats et limites de l’expérience",
       "url": "https://techxplore.com/news/2026-10-scientists-aromas-internet.html"
     },
     {
-      "label": "Source: www.nature.com",
+      "label": "Nature Communications · Dispositifs olfactifs portables",
       "url": "https://www.nature.com/articles/s41467-024-48884-z.pdf"
     }
   ],

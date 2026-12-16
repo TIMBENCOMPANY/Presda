@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-29",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/red-sprites-upper-atmosphere-storm-ai-illustration.webp",
     "alt": "Illustration IA de filaments rouges au-dessus de nuages orageux lointains et d'un océan sombre"
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Des travaux hébergés par la NASA situent les émissions typiques des sprites entre environ 50 et 90 kilomètres d'altitude, pendant quelques millisecondes. Une grande partie de cette activité se déroule dans la mésosphère. La lumière rouge est associée à l'excitation de l'azote atmosphérique ; certaines structures inférieures peuvent paraître bleues. Il s'agit d'un processus atmosphérique, pas d'une flamme au-dessus des nuages. [Source: ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19980020650)"
+      "text": "Des travaux hébergés par la NASA situent les émissions typiques des sprites entre environ 50 et 90 kilomètres d'altitude, pendant quelques millisecondes. Une grande partie de cette activité se déroule dans la mésosphère. La lumière rouge est associée à l'excitation de l'azote atmosphérique ; certaines structures inférieures peuvent paraître bleues. Il s'agit d'un processus atmosphérique, pas d'une flamme au-dessus des nuages. [NASA · Étude des farfadets et des jets lumineux](https://ntrs.nasa.gov/citations/19980020650)"
     },
     {
       "type": "heading",
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les observateurs terrestres regardent les orages à l'horizon, tandis que l'orbite offre un autre point de vue. L'Atmosphere-Space Interactions Monitor, ou ASIM, de l'Agence spatiale européenne a été lancé en avril 2018 puis installé sur le module Columbus de la Station spatiale internationale. Il associe des instruments optiques à des détecteurs de rayonnements plus énergétiques pour étudier l'atmosphère au-dessus des orages. [Source: www.esa.int](https://www.esa.int/ESA_Multimedia/Videos/2018/05/Space_Storm_Hunter_s_trip_to_space)"
+      "text": "Les observateurs terrestres regardent les orages à l'horizon, tandis que l'orbite offre un autre point de vue. L'Atmosphere-Space Interactions Monitor, ou ASIM, de l'Agence spatiale européenne a été lancé en avril 2018 puis installé sur le module Columbus de la Station spatiale internationale. Il associe des instruments optiques à des détecteurs de rayonnements plus énergétiques pour étudier l'atmosphère au-dessus des orages. [ESA · Voyage d’ASIM dans l’espace](https://www.esa.int/ESA_Multimedia/Videos/2018/05/Space_Storm_Hunter_s_trip_to_space)"
     },
     {
       "type": "paragraph",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Lancé en 2022, le projet de science participative Spritacular de la NASA recueille des observations de ces événements difficiles à saisir. Une contribution utile ne se résume pas à son impact visuel : le lieu et l'heure sont indispensables pour relier l'image à un orage. Conserver le fichier original et les conditions d'observation est plus utile qu'une publication fortement retouchée et dépourvue de contexte. [Source: science.nasa.gov](https://science.nasa.gov/citizen-science/spritacular/)"
+      "text": "Lancé en 2022, le projet de science participative Spritacular de la NASA recueille des observations de ces événements difficiles à saisir. Une contribution utile ne se résume pas à son impact visuel : le lieu et l'heure sont indispensables pour relier l'image à un orage. Conserver le fichier original et les conditions d'observation est plus utile qu'une publication fortement retouchée et dépourvue de contexte. [NASA · Projet Spritacular](https://science.nasa.gov/citizen-science/spritacular/)"
     },
     {
       "type": "heading",
@@ -138,7 +138,7 @@
       "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/types/"
     },
     {
-      "label": "Source: ntrs.nasa.gov",
+      "label": "NASA · Étude des farfadets et des jets lumineux",
       "url": "https://ntrs.nasa.gov/citations/19980020650"
     },
     {
@@ -150,7 +150,7 @@
       "url": "https://www.nasa.gov/general/spritacular-nasas-new-citizen-science-project-to-capture-elusive-upper-atmospheric-electrical-phenomena-on-camera/"
     },
     {
-      "label": "Source: www.esa.int",
+      "label": "ESA · Voyage d’ASIM dans l’espace",
       "url": "https://www.esa.int/ESA_Multimedia/Videos/2018/05/Space_Storm_Hunter_s_trip_to_space"
     },
     {
@@ -158,7 +158,7 @@
       "url": "https://www.nasa.gov/missions/station/iss-research/studying-storms-from-space-station/"
     },
     {
-      "label": "Source: science.nasa.gov",
+      "label": "NASA · Projet Spritacular",
       "url": "https://science.nasa.gov/citizen-science/spritacular/"
     }
   ],

@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-13",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/rubiks-cube-erno-rubik-hungary-production.jpg",
     "alt": "Illustration d’Ernő Rubik avec un cube, Budapest et une chaîne de production",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Selon l’Associated Press, l’usine prévoit de produire un million de cubes par an. Il s’agit d’un objectif industriel. L’annonce porte sur la production de ce site, tandis que Spin Master reste propriétaire de la marque. Les chiffres annoncés ne permettent pas de connaître la part future de l’usine dans la production mondiale. [Source: apnews.com](https://apnews.com/article/1b76b906cca395c1ab55eea0ab43419a)"
+      "text": "Selon l’Associated Press, l’usine prévoit de produire un million de cubes par an. Il s’agit d’un objectif industriel. L’annonce porte sur la production de ce site, tandis que Spin Master reste propriétaire de la marque. Les chiffres annoncés ne permettent pas de connaître la part future de l’usine dans la production mondiale. [AP · Objectif de production du Rubik’s Cube](https://apnews.com/article/1b76b906cca395c1ab55eea0ab43419a)"
     },
     {
       "type": "subheading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Rubik a inventé le cube en 1974 et le lancement mondial a eu lieu en 1980, selon Spin Master, qui a acquis la marque en 2021. Le casse-tête est resté reconnaissable alors que ses usages se sont étendus aux compétitions chronométrées et aux adaptations numériques. La nouvelle ligne ramène une partie de cette activité mondiale dans son pays d’origine. [Source: www.spinmaster.com](https://www.spinmaster.com/en-GB/corporate/media/press-releases/122968)"
+      "text": "Rubik a inventé le cube en 1974 et le lancement mondial a eu lieu en 1980, selon Spin Master, qui a acquis la marque en 2021. Le casse-tête est resté reconnaissable alors que ses usages se sont étendus aux compétitions chronométrées et aux adaptations numériques. La nouvelle ligne ramène une partie de cette activité mondiale dans son pays d’origine. [Spin Master · Histoire de la marque](https://www.spinmaster.com/en-GB/corporate/media/press-releases/122968)"
     },
     {
       "type": "heading",
@@ -76,11 +76,11 @@
       "url": "https://www.jaszbereny.hu/hirek/a-rubik-kocka-hazatert/23968/"
     },
     {
-      "label": "Source: apnews.com",
+      "label": "AP · Objectif de production du Rubik’s Cube",
       "url": "https://apnews.com/article/1b76b906cca395c1ab55eea0ab43419a"
     },
     {
-      "label": "Source: www.spinmaster.com",
+      "label": "Spin Master · Histoire de la marque",
       "url": "https://www.spinmaster.com/en-GB/corporate/media/press-releases/122968"
     }
   ],

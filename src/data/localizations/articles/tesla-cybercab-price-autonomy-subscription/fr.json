@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-15",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/tesla-cybercab-gold-butterfly-doors.jpg",
     "alt": "Tesla Cybercab doré aux portes en élytre ouvertes dans une rue",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le contrat américain prévoit que le Cybercab ne fonctionne qu’avec un abonnement actif. Il inclut la conduite autonome, la connectivité, l’assistance à distance et certaines prestations d’entretien et de dépannage. L’assurance, l’immatriculation, la recharge et le stationnement restent à la charge du propriétaire. Douze mois payants reviennent à 3 588 dollars au tarif annoncé. [Source: www.tesla.com](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "Le contrat américain prévoit que le Cybercab ne fonctionne qu’avec un abonnement actif. Il inclut la conduite autonome, la connectivité, l’assistance à distance et certaines prestations d’entretien et de dépannage. L’assurance, l’immatriculation, la recharge et le stationnement restent à la charge du propriétaire. Douze mois payants reviennent à 3 588 dollars au tarif annoncé. [Tesla · Contrat d’abonnement Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le contrat du 12 novembre distingue les trajets autonomes de la commande manuelle limitée sur l’écran. Celle-ci sert aux manœuvres sur de courtes distances, jusqu’à 2 mph, exige un permis américain valide et n’est pas prévue pour la voie publique. Elle ne permet donc pas de terminer un trajet routier ordinaire si l’accès au système autonome est suspendu. Le contrat limite aussi le véhicule à deux occupants et précise les règles concernant les dispositifs de retenue et les mineurs. [Source · Tesla, Cybercab Autonomy Subscription Agreement](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "Le contrat du 12 novembre distingue les trajets autonomes de la commande manuelle limitée sur l’écran. Celle-ci sert aux manœuvres sur de courtes distances, jusqu’à 2 mph, exige un permis américain valide et n’est pas prévue pour la voie publique. Elle ne permet donc pas de terminer un trajet routier ordinaire si l’accès au système autonome est suspendu. Le contrat limite aussi le véhicule à deux occupants et précise les règles concernant les dispositifs de retenue et les mineurs. [Tesla · Contrat d’abonnement Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Selon Tesla, un abonnement actif exige des inspections et un entretien. Le propriétaire reçoit les notifications dans l’application. La voiture peut rejoindre un centre Tesla à vide ou y être transportée. Le contrat distingue les opérations couvertes par son annexe des réparations supplémentaires à autoriser. Tesla se réserve la possibilité de restreindre l’usage si une inspection est manquée ou si une réparation qu’elle juge nécessaire à la sécurité est refusée. Pour l’acheteur, l’accès à un centre et aux rendez-vous compte donc autant que les frais récurrents. [Source · Tesla, Cybercab Autonomy Subscription Agreement](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "Selon Tesla, un abonnement actif exige des inspections et un entretien. Le propriétaire reçoit les notifications dans l’application. La voiture peut rejoindre un centre Tesla à vide ou y être transportée. Le contrat distingue les opérations couvertes par son annexe des réparations supplémentaires à autoriser. Tesla se réserve la possibilité de restreindre l’usage si une inspection est manquée ou si une réparation qu’elle juge nécessaire à la sécurité est refusée. Pour l’acheteur, l’accès à un centre et aux rendez-vous compte donc autant que les frais récurrents. [Tesla · Contrat d’abonnement Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "subheading",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le contrat prévoit la collecte de données identifiantes de diagnostic et d’usage depuis la voiture et l’application. Il cite la localisation, les vidéos extérieures, les images de l’habitacle et, dans certaines situations d’assistance, des sons. Tesla annonce une conservation par défaut de 30 jours, avec un traitement distinct des demandes d’assistance et des événements de sécurité selon sa politique de confidentialité. Ces clauses décrivent les pratiques annoncées par Tesla. [Source · Tesla, Cybercab Autonomy Subscription Agreement](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "Le contrat prévoit la collecte de données identifiantes de diagnostic et d’usage depuis la voiture et l’application. Il cite la localisation, les vidéos extérieures, les images de l’habitacle et, dans certaines situations d’assistance, des sons. Tesla annonce une conservation par défaut de 30 jours, avec un traitement distinct des demandes d’assistance et des événements de sécurité selon sa politique de confidentialité. Ces clauses décrivent les pratiques annoncées par Tesla. [Tesla · Contrat d’abonnement Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "heading",
@@ -118,7 +118,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les portes en élytre s’ouvrent sur deux places, sans volant ni pédales pour reprendre la conduite. Les passagers indiquent leur destination via le logiciel de Tesla. Le service exige une connexion et des mises à jour. Tesla peut limiter les trajets selon la zone, la voie, l’heure ou les conditions. Pour un acheteur, la première question est de savoir si ses destinations habituelles sont desservies. [Source: www.tesla.com](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "Les portes en élytre s’ouvrent sur deux places, sans volant ni pédales pour reprendre la conduite. Les passagers indiquent leur destination via le logiciel de Tesla. Le service exige une connexion et des mises à jour. Tesla peut limiter les trajets selon la zone, la voie, l’heure ou les conditions. Pour un acheteur, la première question est de savoir si ses destinations habituelles sont desservies. [Tesla · Contrat d’abonnement Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "heading",
@@ -126,7 +126,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Tesla a indiqué dans son bilan trimestriel avoir commencé à intégrer le Cybercab à sa flotte Robotaxi à Austin. La vente sur invitation ajoute une source de revenus aux courses payantes. Les deux activités dépendent des zones où Tesla peut exploiter et entretenir les véhicules. L’offre initiale ne fixe ni disponibilité nationale ni possibilité garantie de percevoir des recettes de courses. [Source: assets-ir.tesla.com](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf)"
+      "text": "Tesla a indiqué dans son bilan trimestriel avoir commencé à intégrer le Cybercab à sa flotte Robotaxi à Austin. La vente sur invitation ajoute une source de revenus aux courses payantes. Les deux activités dépendent des zones où Tesla peut exploiter et entretenir les véhicules. L’offre initiale ne fixe ni disponibilité nationale ni possibilité garantie de percevoir des recettes de courses. [Tesla · Bilan du troisième trimestre 2026](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf)"
     },
     {
       "type": "paragraph",
@@ -138,7 +138,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Au tarif annoncé de 299 dollars par mois, douze mois payants ajoutent 3 588 dollars hors taxes. Le prix de base et ces douze mois représentent ensemble 33 578 dollars avant les autres frais, si le tarif reste stable. Ce calcul illustre la charge récurrente. Chaque acheteur doit consulter les conditions de sa propre invitation. [Source · investing.com](https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212) [Source · tesla.com](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
+      "text": "Au tarif annoncé de 299 dollars par mois, douze mois payants ajoutent 3 588 dollars hors taxes. Le prix de base et ces douze mois représentent ensemble 33 578 dollars avant les autres frais, si le tarif reste stable. Ce calcul illustre la charge récurrente. Chaque acheteur doit consulter les conditions de sa propre invitation. [Source · investing.com](https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212) [Tesla · Contrat d’abonnement Autonomy](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)"
     },
     {
       "type": "heading",
@@ -155,11 +155,11 @@
       "url": "https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212"
     },
     {
-      "label": "Source: www.tesla.com",
+      "label": "Tesla · Contrat d’abonnement Autonomy",
       "url": "https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale"
     },
     {
-      "label": "Source: assets-ir.tesla.com",
+      "label": "Tesla · Bilan du troisième trimestre 2026",
       "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf"
     },
     {

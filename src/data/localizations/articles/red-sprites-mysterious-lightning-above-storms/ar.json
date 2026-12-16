@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-29",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/red-sprites-upper-atmosphere-storm-ai-illustration.webp",
     "alt": "رسم مولد بالذكاء الاصطناعي لخيوط حمراء فوق سحب عاصفة بعيدة ومحيط مظلم"
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تضع أبحاث تستضيفها ناسا انبعاثات العفاريت النموذجية على ارتفاع يتراوح تقريبا بين 50 و90 كيلومترا، ولمدة بضعة أجزاء من الألف من الثانية. ويقع جزء كبير من هذا النشاط في طبقة الميزوسفير. يرتبط الضوء الأحمر بإثارة النيتروجين الجوي، وقد تبدو بعض البنى السفلية زرقاء. نحن أمام عملية فيزيائية جوية، لا لهب يحترق فوق السحب. [المصدر: ntrs.nasa.gov](https://ntrs.nasa.gov/citations/19980020650)"
+      "text": "تضع أبحاث تستضيفها ناسا انبعاثات العفاريت النموذجية على ارتفاع يتراوح تقريبا بين 50 و90 كيلومترا، ولمدة بضعة أجزاء من الألف من الثانية. ويقع جزء كبير من هذا النشاط في طبقة الميزوسفير. يرتبط الضوء الأحمر بإثارة النيتروجين الجوي، وقد تبدو بعض البنى السفلية زرقاء. نحن أمام عملية فيزيائية جوية، لا لهب يحترق فوق السحب. [NASA · دراسة العفاريت الحمراء والنفاثات الضوئية](https://ntrs.nasa.gov/citations/19980020650)"
     },
     {
       "type": "heading",
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يراقب الراصد الأرضي العواصف عبر الأفق، بينما تقدم الأجهزة المدارية منظورا مختلفا. أطلقت وكالة الفضاء الأوروبية مرصد التفاعلات بين الغلاف الجوي والفضاء ASIM في أبريل 2018، وثبتته على وحدة كولومبوس في محطة الفضاء الدولية. يجمع المرصد أدوات بصرية وكواشف لإشعاعات أعلى طاقة لدراسة الأجواء فوق العواصف. [المصدر: www.esa.int](https://www.esa.int/ESA_Multimedia/Videos/2018/05/Space_Storm_Hunter_s_trip_to_space)"
+      "text": "يراقب الراصد الأرضي العواصف عبر الأفق، بينما تقدم الأجهزة المدارية منظورا مختلفا. أطلقت وكالة الفضاء الأوروبية مرصد التفاعلات بين الغلاف الجوي والفضاء ASIM في أبريل 2018، وثبتته على وحدة كولومبوس في محطة الفضاء الدولية. يجمع المرصد أدوات بصرية وكواشف لإشعاعات أعلى طاقة لدراسة الأجواء فوق العواصف. [ESA · رحلة مرصد ASIM إلى الفضاء](https://www.esa.int/ESA_Multimedia/Videos/2018/05/Space_Storm_Hunter_s_trip_to_space)"
     },
     {
       "type": "paragraph",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يدعو مشروع ناسا للعلوم التشاركية Spritacular، الذي أطلق عام 2022، إلى تقديم رصود لهذه الأحداث الصعبة الالتقاط. ولا تعتمد فائدة المساهمة على جمالها فقط؛ فالمكان والوقت ضروريان لربط الصورة بعاصفة معينة. والاحتفاظ بالملف الأصلي وتسجيل ظروف الرصد أكثر فائدة من منشور معدل بشدة وخال من السياق. [المصدر: science.nasa.gov](https://science.nasa.gov/citizen-science/spritacular/)"
+      "text": "يدعو مشروع ناسا للعلوم التشاركية Spritacular، الذي أطلق عام 2022، إلى تقديم رصود لهذه الأحداث الصعبة الالتقاط. ولا تعتمد فائدة المساهمة على جمالها فقط؛ فالمكان والوقت ضروريان لربط الصورة بعاصفة معينة. والاحتفاظ بالملف الأصلي وتسجيل ظروف الرصد أكثر فائدة من منشور معدل بشدة وخال من السياق. [NASA · مشروع سبرِتاكيولار](https://science.nasa.gov/citizen-science/spritacular/)"
     },
     {
       "type": "heading",
@@ -138,7 +138,7 @@
       "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/types/"
     },
     {
-      "label": "المصدر: ntrs.nasa.gov",
+      "label": "NASA · دراسة العفاريت الحمراء والنفاثات الضوئية",
       "url": "https://ntrs.nasa.gov/citations/19980020650"
     },
     {
@@ -150,7 +150,7 @@
       "url": "https://www.nasa.gov/general/spritacular-nasas-new-citizen-science-project-to-capture-elusive-upper-atmospheric-electrical-phenomena-on-camera/"
     },
     {
-      "label": "المصدر: www.esa.int",
+      "label": "ESA · رحلة مرصد ASIM إلى الفضاء",
       "url": "https://www.esa.int/ESA_Multimedia/Videos/2018/05/Space_Storm_Hunter_s_trip_to_space"
     },
     {
@@ -158,7 +158,7 @@
       "url": "https://www.nasa.gov/missions/station/iss-research/studying-storms-from-space-station/"
     },
     {
-      "label": "المصدر: science.nasa.gov",
+      "label": "NASA · مشروع سبرِتاكيولار",
       "url": "https://science.nasa.gov/citizen-science/spritacular/"
     }
   ],
