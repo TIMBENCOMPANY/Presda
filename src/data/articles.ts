@@ -33137,7 +33137,7 @@ export const articles: Article[] = [
       "The occupation lasted from 1936 to 1941. Italy never fully controlled the countryside, and Ethiopian resistance groups remained active. British and Commonwealth forces, together with Ethiopian fighters, drove Italian forces out during the East African campaign. Haile Selassie returned to Addis Ababa in 1941. The episode explains why the slogan that Ethiopia was never colonized is misleading: Italy did occupy the country, but the occupation was brief, fiercely resisted and did not erase Ethiopia's longer sovereign history. [Library of Congress: Ethiopia country study](https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf)",
       "## REVOLUTION AND THE END OF THE MONARCHY",
       "After 1941, Haile Selassie pursued centralization, education and international diplomacy. Ethiopia became a founding member of the United Nations and hosted the Organization of African Unity in Addis Ababa in 1963. Yet the imperial government faced land inequality, regional rebellion, Eritrean conflict, political repression and criticism that modernization benefited the court more than rural people.",
-      "A famine, military mutinies and a crisis of legitimacy brought revolution in 1974. The Derg, a committee of military officers, deposed Haile Selassie in September and abolished the monarchy in 1975. The new government nationalized land and adopted Marxist policies, but it also ruled through executions, the Red Terror, war and coercion. The Derg remained in power until 1991. The imperial era therefore ended through a domestic political revolution, not through direct European conquest.",
+      "On September 12, 1974, the military committee known as the Derg deposed and imprisoned Haile Selassie. Why do some chronologies give 1975 as the end of the empire? For several months a constitutional monarchy was still under consideration. In March 1975 the Derg revoked royal titles and abandoned that proposal. The emperor had lost power about six months before the monarchy itself disappeared. [Library of Congress · Ethiopia, A Country Study, the struggle for power in 1974–77](https://tile.loc.gov/storage-services/master/frd/frdcstdy/et/ethiopiacountrys00ofca_0/ethiopiacountrys00ofca_0.pdf#page=96)",
       "## THE LEGACY OF THE ETHIOPIAN EMPIRE",
       "The Ethiopian Empire left institutions and symbols that still shape the Horn of Africa: the prestige of the imperial title, Ethiopian Orthodox art and scholarship, Addis Ababa's diplomatic role, and memories of Adwa and resistance to fascism. It also left unresolved arguments about land, language, religion, center and periphery, and the violence of nineteenth-century expansion. Oromo, Amhara, Tigrayan, Somali, Eritrean and other historical perspectives do not fit one official story.",
       "Ethiopia's imperial history is best understood as a long process of state formation rather than a single unbroken tradition. Aksum provided ancient precedents, the Solomonic dynasty built a Christian monarchy after 1270, regional powers repeatedly reshaped the state, and modern rulers expanded and centralized it under pressure from European empires. Comparing it with other African state traditions, such as the [Kingdom of Benin](/articles/kingdom-of-benin-west-african-power-history/), helps keep Ethiopia's story within the continent's wider history of institutions and power. Its legacy combines sovereignty and resistance with conquest, hierarchy and contested belonging.",
@@ -33149,40 +33149,44 @@ export const articles: Article[] = [
       "> Ethiopia's imperial history was built through continuity and change, sovereignty and expansion, faith and resistance.",
     references: [
       {
-        name: "Smithsonian Libraries: History of Ethiopia",
-        url: "https://www.si.edu/object/history-ethiopia%3Asiris_sil_1102287"
+        "name": "Smithsonian Libraries: History of Ethiopia",
+        "url": "https://www.si.edu/object/history-ethiopia%3Asiris_sil_1102287"
       },
       {
-        name: "Smithsonian Libraries: Foundations of an African civilisation",
-        url: "https://www.si.edu/object/siris_sil_993207"
+        "name": "Smithsonian Libraries: Foundations of an African civilisation",
+        "url": "https://www.si.edu/object/siris_sil_993207"
       },
       {
-        name: "Cambridge University Press: Ethiopian state formation",
-        url: "https://www.cambridge.org/core/books/ethiopias-developmental-state/ethiopian-state-formation-and-the-revolutionary-origins-of-eprdf-dominance/B289BE6923C0C6CBC67A288E31CCB1F3"
+        "name": "Cambridge University Press: Ethiopian state formation",
+        "url": "https://www.cambridge.org/core/books/ethiopias-developmental-state/ethiopian-state-formation-and-the-revolutionary-origins-of-eprdf-dominance/B289BE6923C0C6CBC67A288E31CCB1F3"
       },
       {
-        name: "Encyclopedia.com: Ahmad ibn Ibrahim al-Ghazi",
-        url: "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ahmad-ibn-ibrahim-al-ghazi-1506-1543"
+        "name": "Encyclopedia.com: Ahmad ibn Ibrahim al-Ghazi",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ahmad-ibn-ibrahim-al-ghazi-1506-1543"
       },
       {
-        name: "Metropolitan Museum of Art: Eastern Africa, 1600 to 1800",
-        url: "https://82nd-and-fifth.metmuseum.org/toah/ht/09/afa.html"
+        "name": "Metropolitan Museum of Art: Eastern Africa, 1600 to 1800",
+        "url": "https://82nd-and-fifth.metmuseum.org/toah/ht/09/afa.html"
       },
       {
-        name: "British Museum: the Maqdala collection",
-        url: "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/maqdala-collection"
+        "name": "British Museum: the Maqdala collection",
+        "url": "https://www.britishmuseum.org/about-us/british-museum-story/contested-objects-collection/maqdala-collection"
       },
       {
-        name: "UNESCO: Ethiopia, Eritrea and the Battle of Adua",
-        url: "https://whc.unesco.org/document/155767"
+        "name": "UNESCO: Ethiopia, Eritrea and the Battle of Adua",
+        "url": "https://whc.unesco.org/document/155767"
       },
       {
-        name: "U.S. Office of the Historian: Italian use of mustard gas in Ethiopia",
-        url: "https://history.state.gov/historicaldocuments/frus1936v03/d85"
+        "name": "U.S. Office of the Historian: Italian use of mustard gas in Ethiopia",
+        "url": "https://history.state.gov/historicaldocuments/frus1936v03/d85"
       },
       {
-        name: "Library of Congress, Federal Research Division, Ethiopia country profile, April 2005",
-        url: "https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf"
+        "name": "Library of Congress, Federal Research Division, Ethiopia country profile, April 2005",
+        "url": "https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf"
+      },
+      {
+        "name": "Library of Congress · Ethiopia, A Country Study, the struggle for power in 1974–77",
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/et/ethiopiacountrys00ofca_0/ethiopiacountrys00ofca_0.pdf#page=96"
       }
     ],
     tags: [

@@ -40195,7 +40195,7 @@
       },
       {
         "type": "paragraph",
-        "text": "هذا حساب تناظري لأن حركة مادية تمثل كمية متغيرة. يتعامل المستخدم مع نموذج ميكانيكي، لا برنامج حديث. وكان الإنجاز تحويل معرفة فلكية صعبة إلى أداة قابلة للتشغيل وصغيرة بما يسمح بحملها."
+        "text": "لنتخيّل ترسًا له 60 سنًّا يدير ترسًا آخر له 20 سنًّا. في دورة واحدة للترس الكبير تمرّ 60 سنًّا بنقطة التلامس، فيدور الترس الصغير ثلاث دورات في الاتجاه المعاكس. اخترنا هذه الأعداد لتبسيط الفكرة. أمّا إعادة بناء الآلية القديمة فتتطلّب أدلّة على العدد الفعلي للأسنان ومواضع التروس المفقودة. [فريث وزملاؤه، نموذج الكون المنشور عام 2021](https://www.nature.com/articles/s41598-021-84310-w)"
       },
       {
         "type": "heading",
@@ -40424,7 +40424,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Es cálculo analógico porque el movimiento físico representa una cantidad cambiante. Se utiliza un modelo mecánico, no un programa moderno. El logro consistió en convertir conocimientos astronómicos difíciles en un instrumento operativo suficientemente pequeño para transportarse."
+        "text": "Imaginemos una rueda de 60 dientes que mueve otra de 20. Por cada vuelta de la grande pasan 60 dientes por el punto de contacto. La pequeña da tres vueltas en sentido contrario. Son cifras sencillas para ilustrar el principio. Reconstruir el mecanismo antiguo exige indicios sobre el número real de dientes y la posición de las ruedas que faltan. [Freeth y colaboradores, modelo del cosmos de 2021](https://www.nature.com/articles/s41598-021-84310-w)"
       },
       {
         "type": "heading",
@@ -40653,7 +40653,7 @@
       },
       {
         "type": "paragraph",
-        "text": "C’est du calcul analogique : un mouvement physique représente une grandeur variable. L’utilisateur manipule un modèle mécanique plutôt qu’un programme moderne. La réussite consiste à rendre utilisable un savoir astronomique difficile dans un instrument assez petit pour être transporté."
+        "text": "Imaginez une roue de 60 dents qui en entraîne une de 20. En un tour de la grande roue, 60 dents passent au point de contact. La petite roue fait donc trois tours en sens inverse. Ces nombres simples illustrent le principe. Pour reconstituer le mécanisme antique, il faut des indices sur le nombre réel de dents et sur la position des roues manquantes. [Freeth et coll., modèle du cosmos publié en 2021](https://www.nature.com/articles/s41598-021-84310-w)"
       },
       {
         "type": "heading",
@@ -187607,7 +187607,7 @@
       },
       {
         "type": "paragraph",
-        "text": "أدت المجاعة والتمردات العسكرية وأزمة الشرعية إلى الثورة في عام 1974. وقام \"الدرغ\"، وهو لجنة من ضباط الجيش، بخلع هيلا سيلاسي في سبتمبر/أيلول وألغى النظام الملكي في عام 1975. قامت الحكومة الجديدة بتأميم الأراضي وتبنت سياسات ماركسية، لكنها حكمت أيضًا من خلال عمليات الإعدام والإرهاب الأحمر والحرب والإكراه. وظل الدرغ في السلطة حتى عام 1991. وبالتالي انتهى العصر الإمبراطوري من خلال ثورة سياسية داخلية، وليس من خلال الغزو الأوروبي المباشر."
+        "text": "في 12 سبتمبر 1974 عزل المجلس العسكري المعروف باسم الدِرغ الإمبراطور هيلا سيلاسي وسجنه. فلماذا تؤرّخ بعض المراجع نهاية الإمبراطورية بعام 1975؟ ظلّ اقتراح إقامة ملكية دستورية مطروحًا عدة أشهر. وفي مارس 1975 ألغى الدِرغ الألقاب الملكية وتخلّى عن الاقتراح. وهكذا استمرّ النظام الملكي قرابة ستة أشهر بعد سقوط الإمبراطور. [مكتبة الكونغرس · إثيوبيا والصراع على السلطة من 1974 إلى 1977](https://tile.loc.gov/storage-services/master/frd/frdcstdy/et/ethiopiacountrys00ofca_0/ethiopiacountrys00ofca_0.pdf#page=96)"
       },
       {
         "type": "heading",
@@ -187670,6 +187670,10 @@
       {
         "label": "مكتبة الكونغرس، ملف إثيوبيا، أبريل 2005",
         "url": "https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf"
+      },
+      {
+        "label": "مكتبة الكونغرس · إثيوبيا والصراع على السلطة من 1974 إلى 1977",
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/et/ethiopiacountrys00ofca_0/ethiopiacountrys00ofca_0.pdf#page=96"
       }
     ],
     "faq": [
@@ -187859,7 +187863,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Una hambruna, motines militares y una crisis de legitimidad provocaron la revolución en 1974. El Derg, un comité de oficiales militares, depuso a Haile Selassie en septiembre y abolió la monarquía en 1975. El nuevo gobierno nacionalizó tierras y adoptó políticas marxistas, pero también gobernó mediante ejecuciones, el Terror Rojo, la guerra y la coerción. El Derg permaneció en el poder hasta 1991. Por tanto, la era imperial terminó mediante una revolución política interna, no mediante una conquista europea directa."
+        "text": "El 12 de septiembre de 1974, el comité militar conocido como Derg depuso y encarceló a Haile Selassie. ¿Por qué algunas cronologías sitúan el fin del imperio en 1975? Durante meses se contempló la posibilidad de una monarquía constitucional. En marzo de 1975, el Derg revocó los títulos reales y abandonó el proyecto. La monarquía sobrevivió unos seis meses a la caída del emperador. [Biblioteca del Congreso · Etiopía, la lucha por el poder de 1974 a 1977](https://tile.loc.gov/storage-services/master/frd/frdcstdy/et/ethiopiacountrys00ofca_0/ethiopiacountrys00ofca_0.pdf#page=96)"
       },
       {
         "type": "heading",
@@ -187922,6 +187926,10 @@
       {
         "label": "Biblioteca del Congreso, perfil de Etiopía, abril de 2005",
         "url": "https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf"
+      },
+      {
+        "label": "Biblioteca del Congreso · Etiopía, la lucha por el poder de 1974 a 1977",
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/et/ethiopiacountrys00ofca_0/ethiopiacountrys00ofca_0.pdf#page=96"
       }
     ],
     "faq": [
@@ -188111,7 +188119,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Une famine, des mutineries militaires et une crise de légitimité ont provoqué la révolution en 1974. Le Derg, un comité d'officiers militaires, a déposé Haïlé Sélassié en septembre et a aboli la monarchie en 1975. Le nouveau gouvernement a nationalisé les terres et adopté des politiques marxistes, mais il a également gouverné par les exécutions, la Terreur rouge, la guerre et la coercition. Le Derg est resté au pouvoir jusqu’en 1991. L’ère impériale s’est donc terminée par une révolution politique intérieure et non par une conquête européenne directe."
+        "text": "Le 12 septembre 1974, le comité militaire appelé Derg a déposé et emprisonné Haïlé Sélassié. Pourquoi certaines chronologies font-elles durer l’Empire jusqu’en 1975 ? Pendant plusieurs mois, le projet d’une monarchie constitutionnelle restait à l’étude. En mars 1975, le Derg a supprimé les titres royaux et abandonné le projet. La monarchie a donc survécu environ six mois à la chute de l’empereur. [Bibliothèque du Congrès · Éthiopie, la lutte pour le pouvoir de 1974 à 1977](https://tile.loc.gov/storage-services/master/frd/frdcstdy/et/ethiopiacountrys00ofca_0/ethiopiacountrys00ofca_0.pdf#page=96)"
       },
       {
         "type": "heading",
@@ -188174,6 +188182,10 @@
       {
         "label": "Bibliothèque du Congrès, profil de l’Éthiopie, avril 2005",
         "url": "https://tile.loc.gov/storage-services/master/frd/copr/Ethiopia.pdf"
+      },
+      {
+        "label": "Bibliothèque du Congrès · Éthiopie, la lutte pour le pouvoir de 1974 à 1977",
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/et/ethiopiacountrys00ofca_0/ethiopiacountrys00ofca_0.pdf#page=96"
       }
     ],
     "faq": [
@@ -302332,11 +302344,11 @@
       },
       {
         "type": "subheading",
-        "text": "مقر الحاكم تفسير أثري لا صورة شخصية"
+        "text": "من سكن خارج أسوار وليلي؟"
       },
       {
         "type": "paragraph",
-        "text": "درس الباحثون مجمعا إسلاميا مبكرا مرتبطا بالفترة الإدريسية، بالاعتماد على المباني والخزف والنقود والتأريخ. ويتطلب نسب مبنى بعينه إلى إدريس الأول استدلالا سياقيا، فلا تقدم غرفة منقبة صورة موثقة لوجهه أو ملابسه أو أحاديثه الخاصة. ويهم هذا التمييز عند استخدام رسوم تاريخية متخيلة. [حفريات وليلي في صدر الإسلام (2022)](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)"
+        "text": "خارج الأسوار، إلى الجنوب مما يسمّيه علماء الآثار الحي العربي، كشف فريق مغربي بريطاني عن ثلاثة مبانٍ ذات أفنية وحمّام. ويرجّح الباحثون أن المجمّع شُيّد في أواخر القرن الثامن أو أوائل القرن التاسع الميلادي. ويتوافق هذا التأريخ مع احتمال إقامة إدريس الأول وإدريس الثاني فيه. وتكشف الآثار عن نمط الحياة في وليلي أكثر مما تكشف عن هوية من سكن هذه الغرف. [فنتريس وفينويك وليمان، حفريات وليلي في العصر الإسلامي المبكر](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)"
       },
       {
         "type": "paragraph",
@@ -302534,11 +302546,11 @@
       },
       {
         "type": "subheading",
-        "text": "Una residencia principesca exige interpretación"
+        "text": "¿Quién vivía fuera de las murallas de Walila?"
       },
       {
         "type": "paragraph",
-        "text": "Los investigadores estudian un conjunto islámico temprano asociado al período idrisí mediante edificios, cerámica, monedas y dataciones. Atribuir una estructura concreta a Idrís I requiere un argumento contextual. Ninguna habitación excavada ofrece un retrato verificado, una vestimenta segura o sus conversaciones privadas. [Excavaciones en la Walila del primer periodo islámico (2022)](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)"
+        "text": "Fuera de las murallas, al sur de la zona que los arqueólogos llaman el barrio árabe, un equipo marroquí y británico descubrió tres edificios con patio y un hammam. Los investigadores sitúan la construcción a finales del siglo VIII o principios del IX. Las fechas permiten plantear que allí residieran Idrís I e Idrís II. Los restos revelan más sobre la vida en Walila que sobre la identidad de quienes ocuparon esas habitaciones. [Fentress, Fenwick y Limane, excavaciones de la Walila islámica](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)"
       },
       {
         "type": "paragraph",
@@ -302736,11 +302748,11 @@
       },
       {
         "type": "subheading",
-        "text": "Une résidence princière reste une interprétation"
+        "text": "Qui habitait hors des murs de Walila ?"
       },
       {
         "type": "paragraph",
-        "text": "Les chercheurs étudient un ensemble islamique ancien associé à la période idrisside à partir des bâtiments, céramiques, monnaies et datations. L’attribution précise à Idriss Ier repose sur le contexte. Aucun espace fouillé ne fournit un portrait vérifié, un costume certain ou ses conversations privées. [Fouilles de Walila au début de la période islamique (2022)](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)"
+        "text": "Hors des remparts, au sud du secteur que les archéologues appellent le quartier arabe, une équipe maroco-britannique a mis au jour trois bâtiments à cour et un hammam. Les chercheurs situent la construction à la fin du VIIIᵉ siècle ou au début du IXᵉ. Ces dates permettent d’envisager une résidence d’Idriss Ier et d’Idriss II. Les vestiges éclairent mieux la vie à Walila que l’identité des occupants de ces pièces. [Fentress, Fenwick et Limane, fouilles de Walila en contexte islamique](https://discovery.ucl.ac.uk/10163409/1/Fentress%20et%20al%202022_Volubilis.pdf)"
       },
       {
         "type": "paragraph",
