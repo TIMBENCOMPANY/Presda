@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-26",
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/black-friday-electronics-shopping-editorial.webp",
     "alt": "Illustration IA de clients et d'affiches Black Friday dans un magasin d'électronique imaginé"
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le récit historique de GBH mentionne une tentative infructueuse, en 1961, de rebaptiser la journée Big Friday. L'épisode résume le changement de perspective : les commerçants voulaient transformer les difficultés vécues par les employés municipaux en opportunité commerciale. L'expression est finalement devenue un atout, ses connotations négatives se muant en promesse de bonnes affaires. [Source: www.wgbh.org](https://www.wgbh.org/news/local/2015-11-25/how-black-friday-got-its-name-its-not-what-you-think)"
+      "text": "Le récit historique de GBH mentionne une tentative infructueuse, en 1961, de rebaptiser la journée Big Friday. L'épisode résume le changement de perspective : les commerçants voulaient transformer les difficultés vécues par les employés municipaux en opportunité commerciale. L'expression est finalement devenue un atout, ses connotations négatives se muant en promesse de bonnes affaires. [GBH · Origine du nom Black Friday](https://www.wgbh.org/news/local/2015-11-25/how-black-friday-got-its-name-its-not-what-you-think)"
     },
     {
       "type": "heading",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Même aux États-Unis, Black Friday et Cyber Monday ne dominent pas tous les indicateurs simultanément. Adobe estime les dépenses en ligne américaines à 11,8 milliards de dollars pour le Black Friday 2025 et à 14,25 milliards pour le Cyber Monday. Ce sont des montants nominaux estimés pour un marché défini, pas des ventes mondiales ni un comptage des entrées en magasin. [Source: news.adobe.com](https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record?no_head=1)"
+      "text": "Même aux États-Unis, Black Friday et Cyber Monday ne dominent pas tous les indicateurs simultanément. Adobe estime les dépenses en ligne américaines à 11,8 milliards de dollars pour le Black Friday 2025 et à 14,25 milliards pour le Cyber Monday. Ce sont des montants nominaux estimés pour un marché défini, pas des ventes mondiales ni un comptage des entrées en magasin. [Adobe · Bilan de la Cyber Week 2025](https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record?no_head=1)"
     },
     {
       "type": "heading",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La National Retail Federation et Prosper Insights & Analytics estiment que 202,9 millions de consommateurs ont acheté pendant les cinq jours de Thanksgiving au Cyber Monday en 2025. Il s'agit d'une enquête sur un long week-end, pas de 202,9 millions de transactions le seul vendredi ni d'un total mondial. Son périmètre diffère de celui des dépenses numériques d'Adobe. [Source: nrf.com](https://nrf.com/media-center/press-releases/thanksgiving-holiday-weekend-draws-a-record-203-million-shoppers)"
+      "text": "La National Retail Federation et Prosper Insights & Analytics estiment que 202,9 millions de consommateurs ont acheté pendant les cinq jours de Thanksgiving au Cyber Monday en 2025. Il s'agit d'une enquête sur un long week-end, pas de 202,9 millions de transactions le seul vendredi ni d'un total mondial. Son périmètre diffère de celui des dépenses numériques d'Adobe. [NRF · Enquête de 2025 sur les achats des fêtes](https://nrf.com/media-center/press-releases/thanksgiving-holiday-weekend-draws-a-record-203-million-shoppers)"
     },
     {
       "type": "paragraph",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le prix de référence ancre la comparaison. S'il est rarement payé, l'économie apparente peut dépasser le gain réel face aux solutions ordinaires. Un compteur peut presser l'acheteur avant qu'il vérifie le modèle, les frais ou le vendeur. La Federal Trade Commission américaine a documenté les minuteurs trompeurs et conditions dissimulées parmi les procédés numériques manipulateurs. Tous les compteurs ne sont pas trompeurs, mais leur fonctionnement mérite examen. [Source: www.ftc.gov](https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers)"
+      "text": "Le prix de référence ancre la comparaison. S'il est rarement payé, l'économie apparente peut dépasser le gain réel face aux solutions ordinaires. Un compteur peut presser l'acheteur avant qu'il vérifie le modèle, les frais ou le vendeur. La Federal Trade Commission américaine a documenté les minuteurs trompeurs et conditions dissimulées parmi les procédés numériques manipulateurs. Tous les compteurs ne sont pas trompeurs, mais leur fonctionnement mérite examen. [FTC · Interfaces trompeuses](https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers)"
     },
     {
       "type": "paragraph",
@@ -166,19 +166,19 @@
       "url": "https://whyy.org/articles/the-marathon-known-as-black-friday-actually-has-its-roots-in-philadelphia/"
     },
     {
-      "label": "Source: www.wgbh.org",
+      "label": "GBH · Origine du nom Black Friday",
       "url": "https://www.wgbh.org/news/local/2015-11-25/how-black-friday-got-its-name-its-not-what-you-think"
     },
     {
-      "label": "Source: news.adobe.com",
+      "label": "Adobe · Bilan de la Cyber Week 2025",
       "url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record?no_head=1"
     },
     {
-      "label": "Source: nrf.com",
+      "label": "NRF · Enquête de 2025 sur les achats des fêtes",
       "url": "https://nrf.com/media-center/press-releases/thanksgiving-holiday-weekend-draws-a-record-203-million-shoppers"
     },
     {
-      "label": "Source: www.ftc.gov",
+      "label": "FTC · Interfaces trompeuses",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers"
     }
   ],

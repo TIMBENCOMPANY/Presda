@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-25",
-  "updatedAt": "2026-10-25",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/business-oct25-cocacola-hero.png",
     "alt": "Scène ancienne imaginaire générée par IA avec un camion Coca-Cola et un livreur portant des bouteilles"
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L'histoire publiée par la Royal Society of Chemistry décrit l'usage initial de feuilles de coca et de noix de kola, associées respectivement à la cocaïne et à la caféine. Ce passé ne doit pas être projeté sur la boisson actuelle : Coca-Cola indique que ses produits ne contiennent pas de cocaïne. L'existence d'une recette protégée ne permet pas non plus à un journaliste de la reconstituer à partir de rumeurs en ligne. [Source: edu.rsc.org](https://edu.rsc.org/soundbite/coca-cola/2021233.article) [Source: www.coca-colacompany.com (4)](https://www.coca-colacompany.com/about-us/faq/rumors-and-misinformation)"
+      "text": "L'histoire publiée par la Royal Society of Chemistry décrit l'usage initial de feuilles de coca et de noix de kola, associées respectivement à la cocaïne et à la caféine. Ce passé ne doit pas être projeté sur la boisson actuelle : Coca-Cola indique que ses produits ne contiennent pas de cocaïne. L'existence d'une recette protégée ne permet pas non plus à un journaliste de la reconstituer à partir de rumeurs en ligne. [Royal Society of Chemistry · Histoire chimique du cola](https://edu.rsc.org/soundbite/coca-cola/2021233.article) [Source: www.coca-colacompany.com (4)](https://www.coca-colacompany.com/about-us/faq/rumors-and-misinformation)"
     },
     {
       "type": "paragraph",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La bouteille contour est issue de la Root Glass Company de Terre Haute, dans l'Indiana. Son brevet de dessin date du 16 novembre 1915 et son adoption commerciale de 1916. L'Archives Foundation documente sa place dans l'histoire du design américain. Cet emballage familier n'accompagnait donc pas les débuts de la boisson en 1886. [Source: archivesfoundation.org](https://archivesfoundation.org/documents/coca-cola-bottle-celebrating-100-years-american-icon/)"
+      "text": "La bouteille contour est issue de la Root Glass Company de Terre Haute, dans l'Indiana. Son brevet de dessin date du 16 novembre 1915 et son adoption commerciale de 1916. L'Archives Foundation documente sa place dans l'histoire du design américain. Cet emballage familier n'accompagnait donc pas les débuts de la boisson en 1886. [National Archives Foundation · Brevet de la bouteille](https://archivesfoundation.org/documents/coca-cola-bottle-celebrating-100-years-american-icon/)"
     },
     {
       "type": "paragraph",
@@ -101,7 +101,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un autre mythe attribue à Coca-Cola l'invention du Père Noël ou de son costume rouge. À partir de 1931, les illustrations d'Haddon Sundblom contribuent à populariser une représentation chaleureuse et ronde du personnage. Mais le Père Noël et ses habits rouges existaient déjà. Le St. Nicholas Center retrace cette histoire plus ancienne et permet de reconnaître l'influence de la marque sans lui attribuer toute une tradition culturelle. [Source: www.stnicholascenter.org](https://www.stnicholascenter.org/who-is-st-nicholas/origin-of-santa)"
+      "text": "Un autre mythe attribue à Coca-Cola l'invention du Père Noël ou de son costume rouge. À partir de 1931, les illustrations d'Haddon Sundblom contribuent à populariser une représentation chaleureuse et ronde du personnage. Mais le Père Noël et ses habits rouges existaient déjà. Le St. Nicholas Center retrace cette histoire plus ancienne et permet de reconnaître l'influence de la marque sans lui attribuer toute une tradition culturelle. [St. Nicholas Center · Évolution du Père Noël](https://www.stnicholascenter.org/who-is-st-nicholas/origin-of-santa)"
     },
     {
       "type": "paragraph",
@@ -145,7 +145,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Pepsi Challenge, lancé en 1975, donne une place importante aux dégustations comparatives dans la rivalité. Ces tests offrent au concurrent un argument publicitaire puissant, mais une comparaison brève ne résume pas les décisions d'achat. Familiarité, disponibilité, prix et occasion comptent aussi. Les archives de PepsiCo datent la campagne ; leurs affirmations promotionnelles restent le récit d'un concurrent. [Source: www.pepsico.com](https://www.pepsico.com/newsroom/stories/2026/pepsi-history-brads-drink-iconic-american-brand)"
+      "text": "Le Pepsi Challenge, lancé en 1975, donne une place importante aux dégustations comparatives dans la rivalité. Ces tests offrent au concurrent un argument publicitaire puissant, mais une comparaison brève ne résume pas les décisions d'achat. Familiarité, disponibilité, prix et occasion comptent aussi. Les archives de PepsiCo datent la campagne ; leurs affirmations promotionnelles restent le récit d'un concurrent. [PepsiCo · Archives historiques](https://www.pepsico.com/newsroom/stories/2026/pepsi-history-brads-drink-iconic-american-brand)"
     },
     {
       "type": "paragraph",
@@ -186,7 +186,7 @@
       "url": "https://www.coca-colacompany.com/about-us/history/the-asa-candler-era"
     },
     {
-      "label": "Source: edu.rsc.org",
+      "label": "Royal Society of Chemistry · Histoire chimique du cola",
       "url": "https://edu.rsc.org/soundbite/coca-cola/2021233.article"
     },
     {
@@ -198,7 +198,7 @@
       "url": "https://www.coca-colacompany.com/about-us/history/dispensing-refreshment-these-innovations-that-have-helped-spread-enjoyment"
     },
     {
-      "label": "Source: archivesfoundation.org",
+      "label": "National Archives Foundation · Brevet de la bouteille",
       "url": "https://archivesfoundation.org/documents/coca-cola-bottle-celebrating-100-years-american-icon/"
     },
     {
@@ -210,7 +210,7 @@
       "url": "https://www.coca-colacompany.com/about-us/history/id-like-to-buy-the-world-a-coke"
     },
     {
-      "label": "Source: www.stnicholascenter.org",
+      "label": "St. Nicholas Center · Évolution du Père Noël",
       "url": "https://www.stnicholascenter.org/who-is-st-nicholas/origin-of-santa"
     },
     {
@@ -230,7 +230,7 @@
       "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001628280-26-006642/a2025q4earningsreleaseex-9.htm"
     },
     {
-      "label": "Source: www.pepsico.com",
+      "label": "PepsiCo · Archives historiques",
       "url": "https://www.pepsico.com/newsroom/stories/2026/pepsi-history-brads-drink-iconic-american-brand"
     },
     {

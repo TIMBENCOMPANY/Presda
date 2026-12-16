@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-03",
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dancing-plague-1518-strasbourg-historical-reconstruction.jpg",
     "alt": "Reconstrucción histórica editorial de personas bailando en una calle inspirada en la Estrasburgo del siglo XVI.",
@@ -47,7 +47,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La mujer conocida habitualmente como Frau Troffea pertenece a una transmisión narrativa más compleja. La investigación histórica de ARTE explica que Paracelso formuló su relato después de los hechos, no como un observador moderno entrevistando a una primera paciente. Repetir un nombre no convierte cada anécdota asociada en prueba contemporánea. La cautela también corresponde a los diálogos detallados, los motivos privados y las escenas que después parecen presenciadas directamente. [Fuente: www.arte.tv](https://www.arte.tv/fr/videos/122554-001-A/danse-mortelle/)"
+      "text": "La mujer conocida habitualmente como Frau Troffea pertenece a una transmisión narrativa más compleja. La investigación histórica de ARTE explica que Paracelso formuló su relato después de los hechos, no como un observador moderno entrevistando a una primera paciente. Repetir un nombre no convierte cada anécdota asociada en prueba contemporánea. La cautela también corresponde a los diálogos detallados, los motivos privados y las escenas que después parecen presenciadas directamente. [ARTE · Investigación sobre Estrasburgo en 1518](https://www.arte.tv/fr/videos/122554-001-A/danse-mortelle/)"
     },
     {
       "type": "heading",
@@ -63,7 +63,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una revisión histórica publicada en Public Health en 1997 examinó causas propuestas de la manía danzante, desde intoxicaciones hasta adversidad social, y señaló que su etiología exacta seguía sin aclararse. Consideró una combinación de contexto cultural y circunstancias sociales difíciles, no una causa única establecida. Es una interpretación retrospectiva, no un resultado de laboratorio de 1518. Describirla con cuidado permite analizarla sin fingir un diagnóstico de aquellos pacientes. [Fuente: pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/9242030/)"
+      "text": "Una revisión histórica publicada en Public Health en 1997 examinó causas propuestas de la manía danzante, desde intoxicaciones hasta adversidad social, y señaló que su etiología exacta seguía sin aclararse. Consideró una combinación de contexto cultural y circunstancias sociales difíciles, no una causa única establecida. Es una interpretación retrospectiva, no un resultado de laboratorio de 1518. Describirla con cuidado permite analizarla sin fingir un diagnóstico de aquellos pacientes. [Public Health · Estudio de Donaldson, Cavanagh y Rankin](https://pubmed.ncbi.nlm.nih.gov/9242030/)"
     },
     {
       "type": "paragraph",
@@ -88,11 +88,11 @@
       "url": "https://pedagogie.ac-strasbourg.fr/artsplastiques/toutes-les-actualites/actualite/article/a-voir-1518-la-fievre-de-la-danse-musee-de-loeuvre-notre-dame-du-20-octobre-2018-au-24-f"
     },
     {
-      "label": "Fuente: www.arte.tv",
+      "label": "ARTE · Investigación sobre Estrasburgo en 1518",
       "url": "https://www.arte.tv/fr/videos/122554-001-A/danse-mortelle/"
     },
     {
-      "label": "Fuente: pubmed.ncbi.nlm.nih.gov",
+      "label": "Public Health · Estudio de Donaldson, Cavanagh y Rankin",
       "url": "https://pubmed.ncbi.nlm.nih.gov/9242030/"
     }
   ],

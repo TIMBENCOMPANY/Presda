@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-03",
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/blood-falls-antarctica-red-ice-editorial.jpg",
     "alt": "Representación editorial suministrada de agua roja junto al hielo antártico, no una observación autenticada de Blood Falls.",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2023, Johns Hopkins informó de que la microscopía electrónica había revelado diminutas nanoesferas ricas en hierro en material superficial muestreado. Su oxidación ayuda a explicar el rojo. No eran simplemente los minerales cristalinos que se esperaba identificar. El detalle importa porque un instrumento adecuado para una estructura puede pasar por alto otra. La explicación conocida del hierro que reacciona tras exponerse gana precisión al estudiar el material que lo contiene. [Fuente: hub.jhu.edu](https://hub.jhu.edu/2023/06/26/blood-falls-mystery/)"
+      "text": "En 2023, Johns Hopkins informó de que la microscopía electrónica había revelado diminutas nanoesferas ricas en hierro en material superficial muestreado. Su oxidación ayuda a explicar el rojo. No eran simplemente los minerales cristalinos que se esperaba identificar. El detalle importa porque un instrumento adecuado para una estructura puede pasar por alto otra. La explicación conocida del hierro que reacciona tras exponerse gana precisión al estudiar el material que lo contiene. [Johns Hopkins · Estudio de nanoesferas](https://hub.jhu.edu/2023/06/26/blood-falls-mystery/)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2017, un equipo utilizó sondeo por radioeco para seguir la salmuera dentro del hielo. La Universidad de Alaska Fairbanks explicó que la sal reduce la temperatura de congelación y que la propia congelación libera calor al hielo vecino. Estos procesos ayudan a mantener movimiento líquido donde se congelaría agua menos salada. Es un sistema concreto de circulación glacial, no una prueba de que los glaciares antárticos sean cálidos por dentro ni de que todo vertido rojo tenga el mismo origen. [Fuente: www.uaf.edu](https://www.uaf.edu/news/archives/news-archives-2010-2021/researchers-solve-the-100-year-old-mystery-of-blood-falls.php)"
+      "text": "En 2017, un equipo utilizó sondeo por radioeco para seguir la salmuera dentro del hielo. La Universidad de Alaska Fairbanks explicó que la sal reduce la temperatura de congelación y que la propia congelación libera calor al hielo vecino. Estos procesos ayudan a mantener movimiento líquido donde se congelaría agua menos salada. Es un sistema concreto de circulación glacial, no una prueba de que los glaciares antárticos sean cálidos por dentro ni de que todo vertido rojo tenga el mismo origen. [University of Alaska Fairbanks · Estudio por radar de 2017](https://www.uaf.edu/news/archives/news-archives-2010-2021/researchers-solve-the-100-year-old-mystery-of-blood-falls.php)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La investigación continuó en 2026. Un estudio de Nature Geoscience dirigido por Angela Zoumplis presentó pruebas moleculares de una comunidad marina relicta en el sistema alimentado por salmuera. El resumen de Nature Portfolio señala que respaldan un origen marino y hacen poco probable que los vientos actuales expliquen por sí solos esa señal. No ofrecen una fecha exacta de aislamiento del agua. Reforzar la evidencia de un origen no equivale a completar toda su cronología. [Fuente: www.natureasia.com](https://www.natureasia.com/en/info/press-releases/detail/9404)"
+      "text": "La investigación continuó en 2026. Un estudio de Nature Geoscience dirigido por Angela Zoumplis presentó pruebas moleculares de una comunidad marina relicta en el sistema alimentado por salmuera. El resumen de Nature Portfolio señala que respaldan un origen marino y hacen poco probable que los vientos actuales expliquen por sí solos esa señal. No ofrecen una fecha exacta de aislamiento del agua. Reforzar la evidencia de un origen no equivale a completar toda su cronología. [Nature Portfolio · Comunidades marinas](https://www.natureasia.com/en/info/press-releases/detail/9404)"
     },
     {
       "type": "paragraph",
@@ -88,15 +88,15 @@
       "url": "https://astrobiology.nasa.gov/news/life-in-the-extreme-surviving-beneath-a-glacier-part-i/"
     },
     {
-      "label": "Fuente: hub.jhu.edu",
+      "label": "Johns Hopkins · Estudio de nanoesferas",
       "url": "https://hub.jhu.edu/2023/06/26/blood-falls-mystery/"
     },
     {
-      "label": "Fuente: www.uaf.edu",
+      "label": "University of Alaska Fairbanks · Estudio por radar de 2017",
       "url": "https://www.uaf.edu/news/archives/news-archives-2010-2021/researchers-solve-the-100-year-old-mystery-of-blood-falls.php"
     },
     {
-      "label": "Fuente: www.natureasia.com",
+      "label": "Nature Portfolio · Comunidades marinas",
       "url": "https://www.natureasia.com/en/info/press-releases/detail/9404"
     }
   ],

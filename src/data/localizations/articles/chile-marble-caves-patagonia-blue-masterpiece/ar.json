@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-29",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/chile-marble-caves-general-carrera-patagonia.webp",
     "alt": "أقواس رخامية منحوتة ومياه فيروزية في كهوف الرخام ببحيرة جنرال كاريرا في تشيلي"
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يشمل الاسم عادة كنيسة الرخام وكاتدرائية الرخام والكهوف المرتبطة بهما. وتسجل هيئة الآثار الوطنية في تشيلي الموقع محمية طبيعية أُعلنت عام 1994. إنه مشهد جيولوجي محمي، وليس مرفقاً مشيداً يظل دخوله متاحاً دائماً. [المصدر: www.monumentos.gob.cl](https://www.monumentos.gob.cl/monumentos/santuarios-de-la-naturaleza/capillas-de-marmol)"
+      "text": "يشمل الاسم عادة كنيسة الرخام وكاتدرائية الرخام والكهوف المرتبطة بهما. وتسجل هيئة الآثار الوطنية في تشيلي الموقع محمية طبيعية أُعلنت عام 1994. إنه مشهد جيولوجي محمي، وليس مرفقاً مشيداً يظل دخوله متاحاً دائماً. [مجلس المعالم الوطنية في تشيلي](https://www.monumentos.gob.cl/monumentos/santuarios-de-la-naturaleza/capillas-de-marmol)"
     },
     {
       "type": "paragraph",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ينصح دليل إقليمي يستضيفه مركز أبحاث النظم البيئية في باتاغونيا بإحكام سترات النجاة واتباع تعليمات المرشد بشأن الجلوس. ويؤكد أيضاً أهمية الملابس الدافئة لشيوع الرياح على البحيرة. هذه التفاصيل العملية أهم من الوعد بالوصول إلى كل فتحة. [المصدر: ciep.cl](https://ciep.cl/inicio/wp-content/uploads/2025/04/aysen_una_patagonia_por_descubrir_.pdf)"
+      "text": "ينصح دليل إقليمي يستضيفه مركز أبحاث النظم البيئية في باتاغونيا بإحكام سترات النجاة واتباع تعليمات المرشد بشأن الجلوس. ويؤكد أيضاً أهمية الملابس الدافئة لشيوع الرياح على البحيرة. هذه التفاصيل العملية أهم من الوعد بالوصول إلى كل فتحة. [CIEP · دليل طريق كاريتيرا أوسترال](https://ciep.cl/inicio/wp-content/uploads/2025/04/aysen_una_patagonia_por_descubrir_.pdf)"
     },
     {
       "type": "heading",
@@ -125,7 +125,7 @@
     },
     {
       "type": "paragraph",
-      "text": "في لقطة استرشادية لأسعار الحجز جرى التحقق منها في 28 أكتوبر 2026، يعرض موقع Tuki جولة تقليدية بقارب بمحرك تبدأ من 25,000 بيزو تشيلي، وخيار كاياك يبدأ من 55,000 بيزو. هذه أسعار بداية يعلنها بائع، وليست رسماً منظماً للدخول أو ضماناً للتوافر. تحقق من العرض النهائي لتاريخ رحلتك قبل الشراء. [المصدر: tuki.cl](https://tuki.cl/guias/puerto-rio-tranquilo-marble-caves-tours-prices)"
+      "text": "في لقطة استرشادية لأسعار الحجز جرى التحقق منها في 28 أكتوبر 2026، يعرض موقع Tuki جولة تقليدية بقارب بمحرك تبدأ من 25,000 بيزو تشيلي، وخيار كاياك يبدأ من 55,000 بيزو. هذه أسعار بداية يعلنها بائع، وليست رسماً منظماً للدخول أو ضماناً للتوافر. تحقق من العرض النهائي لتاريخ رحلتك قبل الشراء. [Tuki · الجولات وأسعارها](https://tuki.cl/guias/puerto-rio-tranquilo-marble-caves-tours-prices)"
     },
     {
       "type": "heading",
@@ -146,7 +146,7 @@
       "url": "https://chile.travel/en/attractions/general-carrera-lake-and-marble-caves/"
     },
     {
-      "label": "المصدر: www.monumentos.gob.cl",
+      "label": "مجلس المعالم الوطنية في تشيلي",
       "url": "https://www.monumentos.gob.cl/monumentos/santuarios-de-la-naturaleza/capillas-de-marmol"
     },
     {
@@ -154,11 +154,11 @@
       "url": "https://chile.travel/blog/capillas-de-marmol-como-visitarlas-y-su-sorprendente-conexion-con-la-antigua-grecia/"
     },
     {
-      "label": "المصدر: ciep.cl",
+      "label": "CIEP · دليل طريق كاريتيرا أوسترال",
       "url": "https://ciep.cl/inicio/wp-content/uploads/2025/04/aysen_una_patagonia_por_descubrir_.pdf"
     },
     {
-      "label": "المصدر: tuki.cl",
+      "label": "Tuki · الجولات وأسعارها",
       "url": "https://tuki.cl/guias/puerto-rio-tranquilo-marble-caves-tours-prices"
     }
   ],

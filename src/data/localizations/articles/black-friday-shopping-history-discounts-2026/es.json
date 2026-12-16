@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-26",
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/black-friday-electronics-shopping-editorial.webp",
     "alt": "Ilustración con IA de compradores y carteles de Black Friday en una tienda de electrónica imaginada"
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El relato histórico de GBH menciona un intento fallido de 1961 de rebautizarlo como Big Friday. Resume el cambio de perspectiva: lo que los trabajadores municipales vivían como congestión, los comerciantes querían presentarlo como oportunidad. La expresión terminó siendo un activo y sus connotaciones negativas se transformaron en promesa de gangas. [Fuente: www.wgbh.org](https://www.wgbh.org/news/local/2015-11-25/how-black-friday-got-its-name-its-not-what-you-think)"
+      "text": "El relato histórico de GBH menciona un intento fallido de 1961 de rebautizarlo como Big Friday. Resume el cambio de perspectiva: lo que los trabajadores municipales vivían como congestión, los comerciantes querían presentarlo como oportunidad. La expresión terminó siendo un activo y sus connotaciones negativas se transformaron en promesa de gangas. [GBH · Origen del nombre Black Friday](https://www.wgbh.org/news/local/2015-11-25/how-black-friday-got-its-name-its-not-what-you-think)"
     },
     {
       "type": "heading",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Incluso en Estados Unidos, Black Friday y Cyber Monday no lideran todos los indicadores simultáneamente. Adobe estimó 11.800 millones de dólares de gasto online estadounidense en Black Friday de 2025 y 14.250 millones en Cyber Monday. Son importes nominales estimados para un mercado definido, no ventas mundiales ni entradas en tiendas físicas. [Fuente: news.adobe.com](https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record?no_head=1)"
+      "text": "Incluso en Estados Unidos, Black Friday y Cyber Monday no lideran todos los indicadores simultáneamente. Adobe estimó 11.800 millones de dólares de gasto online estadounidense en Black Friday de 2025 y 14.250 millones en Cyber Monday. Son importes nominales estimados para un mercado definido, no ventas mundiales ni entradas en tiendas físicas. [Adobe · Resultados de la Cyber Week 2025](https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record?no_head=1)"
     },
     {
       "type": "heading",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La National Retail Federation y Prosper Insights & Analytics calcularon que 202,9 millones de consumidores compraron durante los cinco días de Acción de Gracias a Cyber Monday de 2025. Es una encuesta sobre un periodo prolongado, no 202,9 millones de transacciones del viernes ni un total mundial. Su alcance difiere de las estimaciones digitales de Adobe. [Fuente: nrf.com](https://nrf.com/media-center/press-releases/thanksgiving-holiday-weekend-draws-a-record-203-million-shoppers)"
+      "text": "La National Retail Federation y Prosper Insights & Analytics calcularon que 202,9 millones de consumidores compraron durante los cinco días de Acción de Gracias a Cyber Monday de 2025. Es una encuesta sobre un periodo prolongado, no 202,9 millones de transacciones del viernes ni un total mundial. Su alcance difiere de las estimaciones digitales de Adobe. [NRF · Encuesta de compras festivas de 2025](https://nrf.com/media-center/press-releases/thanksgiving-holiday-weekend-draws-a-record-203-million-shoppers)"
     },
     {
       "type": "paragraph",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El precio de referencia ancla la comparación. Si rara vez se paga, el ahorro aparente puede exagerar la ventaja frente a alternativas habituales. Un contador puede apresurar la decisión antes de comprobar modelo, envío o vendedor. La Federal Trade Commission estadounidense ha documentado temporizadores engañosos y condiciones ocultas entre los patrones de diseño manipuladores. No convierte todos los contadores en engaños, pero justifica examinarlos. [Fuente: www.ftc.gov](https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers)"
+      "text": "El precio de referencia ancla la comparación. Si rara vez se paga, el ahorro aparente puede exagerar la ventaja frente a alternativas habituales. Un contador puede apresurar la decisión antes de comprobar modelo, envío o vendedor. La Federal Trade Commission estadounidense ha documentado temporizadores engañosos y condiciones ocultas entre los patrones de diseño manipuladores. No convierte todos los contadores en engaños, pero justifica examinarlos. [FTC · Interfaces engañosas](https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers)"
     },
     {
       "type": "paragraph",
@@ -166,19 +166,19 @@
       "url": "https://whyy.org/articles/the-marathon-known-as-black-friday-actually-has-its-roots-in-philadelphia/"
     },
     {
-      "label": "Fuente: www.wgbh.org",
+      "label": "GBH · Origen del nombre Black Friday",
       "url": "https://www.wgbh.org/news/local/2015-11-25/how-black-friday-got-its-name-its-not-what-you-think"
     },
     {
-      "label": "Fuente: news.adobe.com",
+      "label": "Adobe · Resultados de la Cyber Week 2025",
       "url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record?no_head=1"
     },
     {
-      "label": "Fuente: nrf.com",
+      "label": "NRF · Encuesta de compras festivas de 2025",
       "url": "https://nrf.com/media-center/press-releases/thanksgiving-holiday-weekend-draws-a-record-203-million-shoppers"
     },
     {
-      "label": "Fuente: www.ftc.gov",
+      "label": "FTC · Interfaces engañosas",
       "url": "https://www.ftc.gov/news-events/news/press-releases/2022/09/ftc-report-shows-rise-sophisticated-dark-patterns-designed-trick-trap-consumers"
     }
   ],

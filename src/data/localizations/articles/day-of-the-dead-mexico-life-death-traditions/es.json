@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-26",
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/day-of-the-dead-catrina-marigolds-editorial.webp",
     "alt": "Ilustración con IA de una Catrina, cempasúchil y velas en un cementerio mexicano imaginado"
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El Instituto Nacional de Antropología e Historia subraya esas contribuciones indígenas, católicas, rurales y urbanas. En comunidades indígenas, la fiesta también puede vincularse al ciclo agrícola y conectar el recuerdo con la organización del trabajo y la vida colectiva. Esa perspectiva la sitúa mucho más allá de una exposición anual de adornos. [Fuente: www.patrimoniomundialmexico.inah.gob.mx](https://www.patrimoniomundialmexico.inah.gob.mx/publico/listado_elementos_detalle.php?idLista=MQ%3D%3D)"
+      "text": "El Instituto Nacional de Antropología e Historia subraya esas contribuciones indígenas, católicas, rurales y urbanas. En comunidades indígenas, la fiesta también puede vincularse al ciclo agrícola y conectar el recuerdo con la organización del trabajo y la vida colectiva. Esa perspectiva la sitúa mucho más allá de una exposición anual de adornos. [INAH · Patrimonio y vida comunitaria](https://www.patrimoniomundialmexico.inah.gob.mx/publico/listado_elementos_detalle.php?idLista=MQ%3D%3D)"
     },
     {
       "type": "heading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los recursos educativos mexicanos explican el agua como hospitalidad para las almas, las velas como guía y la sal mediante ideas de purificación. Son significados rituales, no afirmaciones científicas sobre los muertos. La importancia también está en preparar la ofrenda: elegir una fotografía, cocinar una receta recordada y contar la vida de un familiar a una generación más joven. [Fuente: nuevaescuelamexicana.sep.gob.mx](https://nuevaescuelamexicana.sep.gob.mx/contenido/recurso/elementos-basicos-para-la-ofrenda-de-dia-de-muertos/)"
+      "text": "Los recursos educativos mexicanos explican el agua como hospitalidad para las almas, las velas como guía y la sal mediante ideas de purificación. Son significados rituales, no afirmaciones científicas sobre los muertos. La importancia también está en preparar la ofrenda: elegir una fotografía, cocinar una receta recordada y contar la vida de un familiar a una generación más joven. [Secretaría de Educación Pública · Elementos de la ofrenda](https://nuevaescuelamexicana.sep.gob.mx/contenido/recurso/elementos-basicos-para-la-ofrenda-de-dia-de-muertos/)"
     },
     {
       "type": "heading",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El cempasúchil suele adornar altares y tumbas o formar caminos. En muchas tradiciones, su color y aroma ayudan a guiar a los difuntos. Pan de muerto, frutas, calaveritas de azúcar y platos favoritos hacen de la conmemoración una experiencia de sabores además de imágenes. Los objetos importan porque se preparan y utilizan, no únicamente porque resultan fotogénicos. [Fuente: www.gob.mx](https://www.gob.mx/agricultura/articulos/dia-de-muertos-una-tradicion-muy-viva?idiom=es)"
+      "text": "El cempasúchil suele adornar altares y tumbas o formar caminos. En muchas tradiciones, su color y aroma ayudan a guiar a los difuntos. Pan de muerto, frutas, calaveritas de azúcar y platos favoritos hacen de la conmemoración una experiencia de sabores además de imágenes. Los objetos importan porque se preparan y utilizan, no únicamente porque resultan fotogénicos. [Secretaría de Agricultura · Tradición viva](https://www.gob.mx/agricultura/articulos/dia-de-muertos-una-tradicion-muy-viva?idiom=es)"
     },
     {
       "type": "paragraph",
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El elegante esqueleto asociado hoy con la fiesta tiene una historia visual moderna. La figura satírica de José Guadalupe Posada y su posterior desarrollo en el arte mexicano contribuyeron a la Catrina actual. No debe presentarse como un atuendo utilizado sin cambios desde los aztecas. La guía educativa del Mexic-Arte Museum sitúa la imagen de Posada dentro de esa trayectoria artística. [Fuente: mexic-artemuseum.org](https://mexic-artemuseum.org/wp-content/uploads/2020/10/Day-of-the-Death-Guide.pdf)"
+      "text": "El elegante esqueleto asociado hoy con la fiesta tiene una historia visual moderna. La figura satírica de José Guadalupe Posada y su posterior desarrollo en el arte mexicano contribuyeron a la Catrina actual. No debe presentarse como un atuendo utilizado sin cambios desde los aztecas. La guía educativa del Mexic-Arte Museum sitúa la imagen de Posada dentro de esa trayectoria artística. [Mexic-Arte Museum · Guía del Día de Muertos](https://mexic-artemuseum.org/wp-content/uploads/2020/10/Day-of-the-Death-Guide.pdf)"
     },
     {
       "type": "paragraph",
@@ -154,19 +154,19 @@
       "url": "https://ich.unesco.org/en/lists?RL=00054"
     },
     {
-      "label": "Fuente: www.patrimoniomundialmexico.inah.gob.mx",
+      "label": "INAH · Patrimonio y vida comunitaria",
       "url": "https://www.patrimoniomundialmexico.inah.gob.mx/publico/listado_elementos_detalle.php?idLista=MQ%3D%3D"
     },
     {
-      "label": "Fuente: nuevaescuelamexicana.sep.gob.mx",
+      "label": "Secretaría de Educación Pública · Elementos de la ofrenda",
       "url": "https://nuevaescuelamexicana.sep.gob.mx/contenido/recurso/elementos-basicos-para-la-ofrenda-de-dia-de-muertos/"
     },
     {
-      "label": "Fuente: www.gob.mx",
+      "label": "Secretaría de Agricultura · Tradición viva",
       "url": "https://www.gob.mx/agricultura/articulos/dia-de-muertos-una-tradicion-muy-viva?idiom=es"
     },
     {
-      "label": "Fuente: mexic-artemuseum.org",
+      "label": "Mexic-Arte Museum · Guía del Día de Muertos",
       "url": "https://mexic-artemuseum.org/wp-content/uploads/2020/10/Day-of-the-Death-Guide.pdf"
     }
   ],

@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/cretodorus-noonoo-cretaceous-amber-insect-editorial.webp",
     "alt": "Ilustración conceptual de un insecto alado en ámbar, no una fotografía ni reconstrucción anatómica de Cretodorus noonoo"
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Universidad de Tel Aviv describe piezas bucales que alcanzaban casi el doble de la longitud corporal. Los pliegues transversales eran estructurales, no simple decoración. Los investigadores infieren flexibilidad y resistencia al colapso o acodamiento, una combinación útil para explorar espacios estrechos. «Noo-Noo» alude a la aspiradora de nariz larga de los Teletubbies. [Fuente: english.tau.ac.il](https://english.tau.ac.il/research/meet-noo-noo)"
+      "text": "La Universidad de Tel Aviv describe piezas bucales que alcanzaban casi el doble de la longitud corporal. Los pliegues transversales eran estructurales, no simple decoración. Los investigadores infieren flexibilidad y resistencia al colapso o acodamiento, una combinación útil para explorar espacios estrechos. «Noo-Noo» alude a la aspiradora de nariz larga de los Teletubbies. [Universidad de Tel Aviv · Investigación sobre Noo-Noo](https://english.tau.ac.il/research/meet-noo-noo)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La edad corresponde al contexto geológico del ámbar, no a un reloj dentro del insecto. Estudios de circones asociados al ámbar de Kachin, en Myanmar, sitúan los depósitos en unos 99 millones de años. El animal vivía en el Cretácico. Su descripción formal no tiene esa edad: ese acto científico ocurrió en 2026. [Fuente: www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0195667112000535)"
+      "text": "La edad corresponde al contexto geológico del ámbar, no a un reloj dentro del insecto. Estudios de circones asociados al ámbar de Kachin, en Myanmar, sitúan los depósitos en unos 99 millones de años. El animal vivía en el Cretácico. Su descripción formal no tiene esa edad: ese acto científico ocurrió en 2026. [Cretaceous Research · Estudio de Shi y su equipo de 2012](https://www.sciencedirect.com/science/article/pii/S0195667112000535)"
     },
     {
       "type": "paragraph",
@@ -94,11 +94,11 @@
       "url": "https://www.mdpi.com/2075-4450/17/8/789"
     },
     {
-      "label": "Fuente: english.tau.ac.il",
+      "label": "Universidad de Tel Aviv · Investigación sobre Noo-Noo",
       "url": "https://english.tau.ac.il/research/meet-noo-noo"
     },
     {
-      "label": "Fuente: www.sciencedirect.com",
+      "label": "Cretaceous Research · Estudio de Shi y su equipo de 2012",
       "url": "https://www.sciencedirect.com/science/article/pii/S0195667112000535"
     }
   ],

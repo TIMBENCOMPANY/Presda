@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-27",
-  "updatedAt": "2026-10-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/chefchaouen-blue-city-rif-morocco-ai-editorial.webp",
     "alt": "Illustration IA d’une ruelle bleue dominant Chefchaouen et le Rif au coucher du soleil"
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Chefchaouen fait partie des communautés associées à la reconnaissance de la diète méditerranéenne au patrimoine culturel immatériel de l’UNESCO. Le mot « diète » ne désigne pas seulement une formule nutritionnelle : il englobe les savoirs, la préparation et les pratiques sociales du repas. Cette reconnaissance n’est pas une inscription de la médina bleue elle-même au patrimoine mondial. [Source: ich.unesco.org](https://ich.unesco.org/en/RL/mediterranean-diet-00884)"
+      "text": "Chefchaouen fait partie des communautés associées à la reconnaissance de la diète méditerranéenne au patrimoine culturel immatériel de l’UNESCO. Le mot « diète » ne désigne pas seulement une formule nutritionnelle : il englobe les savoirs, la préparation et les pratiques sociales du repas. Cette reconnaissance n’est pas une inscription de la médina bleue elle-même au patrimoine mondial. [UNESCO · Régime méditerranéen](https://ich.unesco.org/en/RL/mediterranean-diet-00884)"
     },
     {
       "type": "paragraph",
@@ -138,7 +138,7 @@
       "url": "https://www.visitmorocco.com/en/travel/chefchaouen"
     },
     {
-      "label": "Source: ich.unesco.org",
+      "label": "UNESCO · Régime méditerranéen",
       "url": "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
     }
   ],

@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-27",
-  "updatedAt": "2026-10-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/chefchaouen-blue-city-rif-morocco-ai-editorial.webp",
     "alt": "رسم بالذكاء الاصطناعي لزقاق أزرق يطل على شفشاون وجبال الريف عند الغروب"
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "شفشاون إحدى المجتمعات المرتبطة باعتراف اليونسكو بحمية البحر المتوسط تراثا ثقافيا غير مادي. ولا تعني الحمية هنا وصفة غذائية فحسب، بل معارف إعداد الطعام والممارسات الاجتماعية المحيطة بالأكل. وهذا الاعتراف ليس إدراجا للمدينة العتيقة الزرقاء نفسها ضمن مواقع التراث العالمي. [المصدر: ich.unesco.org](https://ich.unesco.org/en/RL/mediterranean-diet-00884)"
+      "text": "شفشاون إحدى المجتمعات المرتبطة باعتراف اليونسكو بحمية البحر المتوسط تراثا ثقافيا غير مادي. ولا تعني الحمية هنا وصفة غذائية فحسب، بل معارف إعداد الطعام والممارسات الاجتماعية المحيطة بالأكل. وهذا الاعتراف ليس إدراجا للمدينة العتيقة الزرقاء نفسها ضمن مواقع التراث العالمي. [UNESCO · النظام الغذائي المتوسطي](https://ich.unesco.org/en/RL/mediterranean-diet-00884)"
     },
     {
       "type": "paragraph",
@@ -138,7 +138,7 @@
       "url": "https://www.visitmorocco.com/en/travel/chefchaouen"
     },
     {
-      "label": "المصدر: ich.unesco.org",
+      "label": "UNESCO · النظام الغذائي المتوسطي",
       "url": "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
     }
   ],

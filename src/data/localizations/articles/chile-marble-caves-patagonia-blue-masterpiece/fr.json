@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-29",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/chile-marble-caves-general-carrera-patagonia.webp",
     "alt": "Arches de marbre sculptées et eau turquoise aux grottes de marbre du lac General Carrera au Chili"
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ce nom désigne couramment la Chapelle de marbre, la Cathédrale de marbre et les cavernes associées. L'autorité chilienne des monuments nationaux répertorie le lieu comme sanctuaire naturel, protégé depuis 1994. C'est un paysage géologique protégé, pas une attraction construite dont l'intérieur serait accessible en permanence. [Source: www.monumentos.gob.cl](https://www.monumentos.gob.cl/monumentos/santuarios-de-la-naturaleza/capillas-de-marmol)"
+      "text": "Ce nom désigne couramment la Chapelle de marbre, la Cathédrale de marbre et les cavernes associées. L'autorité chilienne des monuments nationaux répertorie le lieu comme sanctuaire naturel, protégé depuis 1994. C'est un paysage géologique protégé, pas une attraction construite dont l'intérieur serait accessible en permanence. [Conseil des monuments nationaux du Chili](https://www.monumentos.gob.cl/monumentos/santuarios-de-la-naturaleza/capillas-de-marmol)"
     },
     {
       "type": "paragraph",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un guide régional hébergé par le Centro de Investigación en Ecosistemas de la Patagonia recommande d'attacher correctement le gilet de sauvetage et de suivre les consignes de placement dans le bateau. Il insiste aussi sur des vêtements chauds, le vent étant fréquent sur le lac. Ces détails comptent davantage qu'une promesse d'entrer dans chaque ouverture. [Source: ciep.cl](https://ciep.cl/inicio/wp-content/uploads/2025/04/aysen_una_patagonia_por_descubrir_.pdf)"
+      "text": "Un guide régional hébergé par le Centro de Investigación en Ecosistemas de la Patagonia recommande d'attacher correctement le gilet de sauvetage et de suivre les consignes de placement dans le bateau. Il insiste aussi sur des vêtements chauds, le vent étant fréquent sur le lac. Ces détails comptent davantage qu'une promesse d'entrer dans chaque ouverture. [CIEP · Guide de la Carretera Austral](https://ciep.cl/inicio/wp-content/uploads/2025/04/aysen_una_patagonia_por_descubrir_.pdf)"
     },
     {
       "type": "heading",
@@ -125,7 +125,7 @@
     },
     {
       "type": "paragraph",
-      "text": "À titre indicatif, lors d'une vérification le 28 octobre 2026, Tuki affichait une excursion classique en bateau à partir de 25 000 CLP et une option kayak à partir de 55 000 CLP. Ce sont des prix d'appel du vendeur, pas un droit d'entrée réglementé ni une garantie de disponibilité. Vérifiez l'offre datée finale avant l'achat. [Source: tuki.cl](https://tuki.cl/guias/puerto-rio-tranquilo-marble-caves-tours-prices)"
+      "text": "À titre indicatif, lors d'une vérification le 28 octobre 2026, Tuki affichait une excursion classique en bateau à partir de 25 000 CLP et une option kayak à partir de 55 000 CLP. Ce sont des prix d'appel du vendeur, pas un droit d'entrée réglementé ni une garantie de disponibilité. Vérifiez l'offre datée finale avant l'achat. [Tuki · Excursions et tarifs](https://tuki.cl/guias/puerto-rio-tranquilo-marble-caves-tours-prices)"
     },
     {
       "type": "heading",
@@ -146,7 +146,7 @@
       "url": "https://chile.travel/en/attractions/general-carrera-lake-and-marble-caves/"
     },
     {
-      "label": "Source: www.monumentos.gob.cl",
+      "label": "Conseil des monuments nationaux du Chili",
       "url": "https://www.monumentos.gob.cl/monumentos/santuarios-de-la-naturaleza/capillas-de-marmol"
     },
     {
@@ -154,11 +154,11 @@
       "url": "https://chile.travel/blog/capillas-de-marmol-como-visitarlas-y-su-sorprendente-conexion-con-la-antigua-grecia/"
     },
     {
-      "label": "Source: ciep.cl",
+      "label": "CIEP · Guide de la Carretera Austral",
       "url": "https://ciep.cl/inicio/wp-content/uploads/2025/04/aysen_una_patagonia_por_descubrir_.pdf"
     },
     {
-      "label": "Source: tuki.cl",
+      "label": "Tuki · Excursions et tarifs",
       "url": "https://tuki.cl/guias/puerto-rio-tranquilo-marble-caves-tours-prices"
     }
   ],

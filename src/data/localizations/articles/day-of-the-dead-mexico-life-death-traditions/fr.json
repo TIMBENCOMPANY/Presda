@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-26",
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/day-of-the-dead-catrina-marigolds-editorial.webp",
     "alt": "Illustration IA d'une Catrina, de fleurs et de bougies dans un cimetière mexicain imaginé"
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L'Institut national d'anthropologie et d'histoire du Mexique souligne ces apports autochtones, catholiques, ruraux et urbains. Dans les communautés autochtones, la fête peut aussi s'articuler au cycle agricole, reliant le souvenir à l'organisation du travail et de la vie collective. Cette lecture dépasse largement l'idée d'un décor annuel. [Source: www.patrimoniomundialmexico.inah.gob.mx](https://www.patrimoniomundialmexico.inah.gob.mx/publico/listado_elementos_detalle.php?idLista=MQ%3D%3D)"
+      "text": "L'Institut national d'anthropologie et d'histoire du Mexique souligne ces apports autochtones, catholiques, ruraux et urbains. Dans les communautés autochtones, la fête peut aussi s'articuler au cycle agricole, reliant le souvenir à l'organisation du travail et de la vie collective. Cette lecture dépasse largement l'idée d'un décor annuel. [INAH · Patrimoine et vie communautaire](https://www.patrimoniomundialmexico.inah.gob.mx/publico/listado_elementos_detalle.php?idLista=MQ%3D%3D)"
     },
     {
       "type": "heading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les ressources éducatives mexicaines présentent l'eau comme accueil des âmes, les bougies comme guide et le sel à travers la purification. Ce sont des significations rituelles, non des affirmations scientifiques. L'importance de l'offrande tient aussi au travail de préparation : choisir une image, cuisiner une recette conservée en mémoire et raconter la vie d'un proche aux plus jeunes. [Source: nuevaescuelamexicana.sep.gob.mx](https://nuevaescuelamexicana.sep.gob.mx/contenido/recurso/elementos-basicos-para-la-ofrenda-de-dia-de-muertos/)"
+      "text": "Les ressources éducatives mexicaines présentent l'eau comme accueil des âmes, les bougies comme guide et le sel à travers la purification. Ce sont des significations rituelles, non des affirmations scientifiques. L'importance de l'offrande tient aussi au travail de préparation : choisir une image, cuisiner une recette conservée en mémoire et raconter la vie d'un proche aux plus jeunes. [Ministère mexicain de l’Éducation · Éléments de l’offrande](https://nuevaescuelamexicana.sep.gob.mx/contenido/recurso/elementos-basicos-para-la-ofrenda-de-dia-de-muertos/)"
     },
     {
       "type": "heading",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le cempasúchil, fleur de tagète vivement colorée, orne souvent autels et tombes ou forme un chemin. Dans plusieurs traditions, sa couleur et son parfum guident les défunts. Pan de muerto, fruits, crânes en sucre et plats favoris font de la commémoration une fête des goûts autant que des images. Ces objets ont du sens parce qu'ils sont préparés et utilisés, pas seulement parce qu'ils sont photogéniques. [Source: www.gob.mx](https://www.gob.mx/agricultura/articulos/dia-de-muertos-una-tradicion-muy-viva?idiom=es)"
+      "text": "Le cempasúchil, fleur de tagète vivement colorée, orne souvent autels et tombes ou forme un chemin. Dans plusieurs traditions, sa couleur et son parfum guident les défunts. Pan de muerto, fruits, crânes en sucre et plats favoris font de la commémoration une fête des goûts autant que des images. Ces objets ont du sens parce qu'ils sont préparés et utilisés, pas seulement parce qu'ils sont photogéniques. [Ministère mexicain de l’Agriculture · Tradition vivante](https://www.gob.mx/agricultura/articulos/dia-de-muertos-una-tradicion-muy-viva?idiom=es)"
     },
     {
       "type": "paragraph",
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le squelette élégant associé aujourd'hui à la fête possède une histoire visuelle moderne. La figure satirique de José Guadalupe Posada, puis ses transformations dans l'art mexicain, ont contribué à la Catrina actuelle. Il serait faux d'en faire un costume inchangé depuis les Aztèques. Le guide pédagogique du Mexic-Arte Museum situe l'image de Posada dans ce parcours artistique. [Source: mexic-artemuseum.org](https://mexic-artemuseum.org/wp-content/uploads/2020/10/Day-of-the-Death-Guide.pdf)"
+      "text": "Le squelette élégant associé aujourd'hui à la fête possède une histoire visuelle moderne. La figure satirique de José Guadalupe Posada, puis ses transformations dans l'art mexicain, ont contribué à la Catrina actuelle. Il serait faux d'en faire un costume inchangé depuis les Aztèques. Le guide pédagogique du Mexic-Arte Museum situe l'image de Posada dans ce parcours artistique. [Mexic-Arte Museum · Guide du jour des morts](https://mexic-artemuseum.org/wp-content/uploads/2020/10/Day-of-the-Death-Guide.pdf)"
     },
     {
       "type": "paragraph",
@@ -154,19 +154,19 @@
       "url": "https://ich.unesco.org/en/lists?RL=00054"
     },
     {
-      "label": "Source: www.patrimoniomundialmexico.inah.gob.mx",
+      "label": "INAH · Patrimoine et vie communautaire",
       "url": "https://www.patrimoniomundialmexico.inah.gob.mx/publico/listado_elementos_detalle.php?idLista=MQ%3D%3D"
     },
     {
-      "label": "Source: nuevaescuelamexicana.sep.gob.mx",
+      "label": "Ministère mexicain de l’Éducation · Éléments de l’offrande",
       "url": "https://nuevaescuelamexicana.sep.gob.mx/contenido/recurso/elementos-basicos-para-la-ofrenda-de-dia-de-muertos/"
     },
     {
-      "label": "Source: www.gob.mx",
+      "label": "Ministère mexicain de l’Agriculture · Tradition vivante",
       "url": "https://www.gob.mx/agricultura/articulos/dia-de-muertos-una-tradicion-muy-viva?idiom=es"
     },
     {
-      "label": "Source: mexic-artemuseum.org",
+      "label": "Mexic-Arte Museum · Guide du jour des morts",
       "url": "https://mexic-artemuseum.org/wp-content/uploads/2020/10/Day-of-the-Death-Guide.pdf"
     }
   ],

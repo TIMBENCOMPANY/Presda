@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/cretodorus-noonoo-cretaceous-amber-insect-editorial.webp",
     "alt": "Illustration conceptuelle d’un insecte ailé dans l’ambre, pas une photographie ni une reconstitution de Cretodorus noonoo"
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’université de Tel-Aviv décrit des pièces buccales atteignant presque deux fois la longueur du corps. Leurs plis transversaux étaient structurels, pas simplement décoratifs. Les chercheurs y voient une combinaison de souplesse et de résistance à l’écrasement ou au pliage, utile dans des espaces étroits. Le surnom « Noo-Noo » évoque l’aspirateur au long nez des Teletubbies. [Source: english.tau.ac.il](https://english.tau.ac.il/research/meet-noo-noo)"
+      "text": "L’université de Tel-Aviv décrit des pièces buccales atteignant presque deux fois la longueur du corps. Leurs plis transversaux étaient structurels, pas simplement décoratifs. Les chercheurs y voient une combinaison de souplesse et de résistance à l’écrasement ou au pliage, utile dans des espaces étroits. Le surnom « Noo-Noo » évoque l’aspirateur au long nez des Teletubbies. [Université de Tel-Aviv · Recherches sur Noo-Noo](https://english.tau.ac.il/research/meet-noo-noo)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’âge concerne le contexte géologique de l’ambre, pas une horloge interne à l’insecte. Des travaux sur les zircons associés à l’ambre de Kachin, au Myanmar, situent les dépôts autour de 99 millions d’années. L’animal vivait donc au Crétacé. Sa description formelle, elle, n’est pas aussi ancienne : cet acte scientifique date de 2026. [Source: www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0195667112000535)"
+      "text": "L’âge concerne le contexte géologique de l’ambre, pas une horloge interne à l’insecte. Des travaux sur les zircons associés à l’ambre de Kachin, au Myanmar, situent les dépôts autour de 99 millions d’années. L’animal vivait donc au Crétacé. Sa description formelle, elle, n’est pas aussi ancienne : cet acte scientifique date de 2026. [Cretaceous Research · Étude de Shi et ses collègues en 2012](https://www.sciencedirect.com/science/article/pii/S0195667112000535)"
     },
     {
       "type": "paragraph",
@@ -94,11 +94,11 @@
       "url": "https://www.mdpi.com/2075-4450/17/8/789"
     },
     {
-      "label": "Source: english.tau.ac.il",
+      "label": "Université de Tel-Aviv · Recherches sur Noo-Noo",
       "url": "https://english.tau.ac.il/research/meet-noo-noo"
     },
     {
-      "label": "Source: www.sciencedirect.com",
+      "label": "Cretaceous Research · Étude de Shi et ses collègues en 2012",
       "url": "https://www.sciencedirect.com/science/article/pii/S0195667112000535"
     }
   ],

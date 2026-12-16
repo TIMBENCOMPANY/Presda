@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-03",
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/blood-falls-antarctica-red-ice-editorial.jpg",
     "alt": "Représentation éditoriale fournie d’eau rouge au pied d’un glacier antarctique, pas une observation authentifiée de Blood Falls.",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2023, Johns Hopkins a rapporté que la microscopie électronique révélait de minuscules nanosphères riches en fer dans les matériaux de surface prélevés. Leur oxydation contribue à expliquer le rouge. Ces particules n’étaient pas simplement les minéraux cristallins attendus. Ce détail importe : un instrument adapté à une structure peut en manquer une autre. L’explication familière du fer réagissant après exposition gagne en précision lorsque le matériau lui-même peut être étudié. [Source: hub.jhu.edu](https://hub.jhu.edu/2023/06/26/blood-falls-mystery/)"
+      "text": "En 2023, Johns Hopkins a rapporté que la microscopie électronique révélait de minuscules nanosphères riches en fer dans les matériaux de surface prélevés. Leur oxydation contribue à expliquer le rouge. Ces particules n’étaient pas simplement les minéraux cristallins attendus. Ce détail importe : un instrument adapté à une structure peut en manquer une autre. L’explication familière du fer réagissant après exposition gagne en précision lorsque le matériau lui-même peut être étudié. [Johns Hopkins · Étude des nanosphères](https://hub.jhu.edu/2023/06/26/blood-falls-mystery/)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2017, une équipe a utilisé le sondage radar pour suivre le passage de la saumure dans la glace. L’université d’Alaska à Fairbanks explique que le sel abaisse la température de congélation, tandis que la formation de glace libère de la chaleur alentour. Ces processus favorisent un mouvement liquide dans des conditions où une eau moins salée gèlerait. Ce réseau particulier ne prouve ni que les glaciers antarctiques sont chauds à l’intérieur ni que chaque écoulement rouge a la même origine. [Source: www.uaf.edu](https://www.uaf.edu/news/archives/news-archives-2010-2021/researchers-solve-the-100-year-old-mystery-of-blood-falls.php)"
+      "text": "En 2017, une équipe a utilisé le sondage radar pour suivre le passage de la saumure dans la glace. L’université d’Alaska à Fairbanks explique que le sel abaisse la température de congélation, tandis que la formation de glace libère de la chaleur alentour. Ces processus favorisent un mouvement liquide dans des conditions où une eau moins salée gèlerait. Ce réseau particulier ne prouve ni que les glaciers antarctiques sont chauds à l’intérieur ni que chaque écoulement rouge a la même origine. [University of Alaska Fairbanks · Étude radar de 2017](https://www.uaf.edu/news/archives/news-archives-2010-2021/researchers-solve-the-100-year-old-mystery-of-blood-falls.php)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’enquête s’est poursuivie en 2026. Une étude de Nature Geoscience dirigée par Angela Zoumplis présente des indices moléculaires d’une communauté marine relictuelle dans le système alimenté par la saumure. Le résumé de Nature Portfolio indique qu’ils soutiennent une origine marine et rendent peu probable une explication reposant uniquement sur les vents actuels. Ils ne datent pas précisément l’isolement de l’eau. Renforcer une hypothèse d’origine ne signifie pas établir toute la chronologie. [Source: www.natureasia.com](https://www.natureasia.com/en/info/press-releases/detail/9404)"
+      "text": "L’enquête s’est poursuivie en 2026. Une étude de Nature Geoscience dirigée par Angela Zoumplis présente des indices moléculaires d’une communauté marine relictuelle dans le système alimenté par la saumure. Le résumé de Nature Portfolio indique qu’ils soutiennent une origine marine et rendent peu probable une explication reposant uniquement sur les vents actuels. Ils ne datent pas précisément l’isolement de l’eau. Renforcer une hypothèse d’origine ne signifie pas établir toute la chronologie. [Nature Portfolio · Communautés marines](https://www.natureasia.com/en/info/press-releases/detail/9404)"
     },
     {
       "type": "paragraph",
@@ -88,15 +88,15 @@
       "url": "https://astrobiology.nasa.gov/news/life-in-the-extreme-surviving-beneath-a-glacier-part-i/"
     },
     {
-      "label": "Source: hub.jhu.edu",
+      "label": "Johns Hopkins · Étude des nanosphères",
       "url": "https://hub.jhu.edu/2023/06/26/blood-falls-mystery/"
     },
     {
-      "label": "Source: www.uaf.edu",
+      "label": "University of Alaska Fairbanks · Étude radar de 2017",
       "url": "https://www.uaf.edu/news/archives/news-archives-2010-2021/researchers-solve-the-100-year-old-mystery-of-blood-falls.php"
     },
     {
-      "label": "Source: www.natureasia.com",
+      "label": "Nature Portfolio · Communautés marines",
       "url": "https://www.natureasia.com/en/info/press-releases/detail/9404"
     }
   ],

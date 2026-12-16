@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-27",
-  "updatedAt": "2026-10-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/chefchaouen-blue-city-rif-morocco-ai-editorial.webp",
     "alt": "Ilustración con IA de un callejón azul sobre Chefchaouen y el Rif al atardecer"
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Chefchaouen es una de las comunidades vinculadas al reconocimiento de la dieta mediterránea como patrimonio cultural inmaterial de la UNESCO. Aquí, dieta significa algo más que una fórmula nutricional: incluye conocimientos, preparación de alimentos y prácticas sociales de la comida. Este reconocimiento no es una inscripción de la medina azul como sitio del Patrimonio Mundial. [Fuente: ich.unesco.org](https://ich.unesco.org/en/RL/mediterranean-diet-00884)"
+      "text": "Chefchaouen es una de las comunidades vinculadas al reconocimiento de la dieta mediterránea como patrimonio cultural inmaterial de la UNESCO. Aquí, dieta significa algo más que una fórmula nutricional: incluye conocimientos, preparación de alimentos y prácticas sociales de la comida. Este reconocimiento no es una inscripción de la medina azul como sitio del Patrimonio Mundial. [UNESCO · Dieta mediterránea](https://ich.unesco.org/en/RL/mediterranean-diet-00884)"
     },
     {
       "type": "paragraph",
@@ -138,7 +138,7 @@
       "url": "https://www.visitmorocco.com/en/travel/chefchaouen"
     },
     {
-      "label": "Fuente: ich.unesco.org",
+      "label": "UNESCO · Dieta mediterránea",
       "url": "https://ich.unesco.org/en/RL/mediterranean-diet-00884"
     }
   ],

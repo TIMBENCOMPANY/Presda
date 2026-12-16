@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Green Light de Google utilise l’IA et les tendances de déplacement de Google Maps pour recommander des changements que les ingénieurs examinent et appliquent. Google évoque un potentiel initial allant jusqu’à 30 % d’arrêts en moins et 10 % d’émissions de gaz à effet de serre en moins, évaluées par modèles. Ce ne sont ni des moyennes garanties ni des conclusions indépendantes sur la sécurité. [Source: sites.research.google](https://sites.research.google/greenlight/)"
+      "text": "Green Light de Google utilise l’IA et les tendances de déplacement de Google Maps pour recommander des changements que les ingénieurs examinent et appliquent. Google évoque un potentiel initial allant jusqu’à 30 % d’arrêts en moins et 10 % d’émissions de gaz à effet de serre en moins, évaluées par modèles. Ce ne sont ni des moyennes garanties ni des conclusions indépendantes sur la sécurité. [Google Research · Projet Green Light](https://sites.research.google/greenlight/)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les recommandations de la FHWA signalent que les systèmes adaptatifs apportent parfois peu de progrès face à des réglages existants déjà optimisés. Maintenance, référence crédible et essai réversible sont donc essentiels. L’IA peut mieux coordonner un espace routier limité ; elle ne supprime pas tous les goulets ni ne décide seule des priorités de transport. Une modernisation réussie part d’un objectif public et vérifie si la technologie le sert. [Source: ops.fhwa.dot.gov](https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter9.htm)"
+      "text": "Les recommandations de la FHWA signalent que les systèmes adaptatifs apportent parfois peu de progrès face à des réglages existants déjà optimisés. Maintenance, référence crédible et essai réversible sont donc essentiels. L’IA peut mieux coordonner un espace routier limité ; elle ne supprime pas tous les goulets ni ne décide seule des priorités de transport. Une modernisation réussie part d’un objectif public et vérifie si la technologie le sert. [FHWA · Réglage des feux, chapitre 9](https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter9.htm)"
     },
     {
       "type": "paragraph",
@@ -98,11 +98,11 @@
       "url": "https://cdn.aaai.org/ojs/13594/13594-40-17112-1-2-20201228.pdf"
     },
     {
-      "label": "Source: sites.research.google",
+      "label": "Google Research · Projet Green Light",
       "url": "https://sites.research.google/greenlight/"
     },
     {
-      "label": "Source: ops.fhwa.dot.gov",
+      "label": "FHWA · Réglage des feux, chapitre 9",
       "url": "https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter9.htm"
     }
   ],

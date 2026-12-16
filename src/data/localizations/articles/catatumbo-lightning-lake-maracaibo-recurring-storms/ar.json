@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-02",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/catatumbo-lightning-lake-maracaibo-editorial.webp",
     "alt": "تصوير تحريري لصواعق متعددة فوق بحيرة تحت سحب بنفسجية؛ ليس رصداً علمياً مقيساً لبرق كاتاتومبو."
@@ -49,11 +49,11 @@
     },
     {
       "type": "paragraph",
-      "text": "تصف الجمعية الأمريكية للأرصاد بيئة تساعد فيها تيارات الرياح الساحلية والجبلية على نشوء العواصف. فالهواء الدافئ الرطب والتضاريس المحيطة والرياح المتغيرة خلال اليوم تهيئ للحمل الحراري العميق. ويبني صعود الهواء السحب، بينما تتحكم ظروف الغلاف الجوي الأوسع في تطور كل حالة. الجغرافيا عامل متكرر وليست مفتاحاً يضمن البرق كل ليلة. [المصدر: www.ametsoc.org](https://www.ametsoc.org/ams/about-ams/news/news-releases/scientists-locate-world-s-top-lightning-hotspot/)"
+      "text": "تصف الجمعية الأمريكية للأرصاد بيئة تساعد فيها تيارات الرياح الساحلية والجبلية على نشوء العواصف. فالهواء الدافئ الرطب والتضاريس المحيطة والرياح المتغيرة خلال اليوم تهيئ للحمل الحراري العميق. ويبني صعود الهواء السحب، بينما تتحكم ظروف الغلاف الجوي الأوسع في تطور كل حالة. الجغرافيا عامل متكرر وليست مفتاحاً يضمن البرق كل ليلة. [American Meteorological Society · المناطق الأكثر تعرضًا للصواعق](https://www.ametsoc.org/ams/about-ams/news/news-releases/scientists-locate-world-s-top-lightning-hotspot/)"
     },
     {
       "type": "paragraph",
-      "text": "ينتمي البرق نفسه إلى فيزياء العواصف الرعدية. فتساعد تفاعلات الجسيمات داخل العاصفة على فصل الشحنات، وتسمح الحقول الكهربائية القوية بحدوث تفريغ. وتميز كاتاتومبو هو تواتر العواصف، لا خضوع كهربائه لقوانين مختلفة. إنه نظام جوي يعمل بتغير مستمر، لا بتكرار متطابق. [المصدر: www.nssl.noaa.gov](https://www.nssl.noaa.gov/education/svrwx101/lightning/)"
+      "text": "ينتمي البرق نفسه إلى فيزياء العواصف الرعدية. فتساعد تفاعلات الجسيمات داخل العاصفة على فصل الشحنات، وتسمح الحقول الكهربائية القوية بحدوث تفريغ. وتميز كاتاتومبو هو تواتر العواصف، لا خضوع كهربائه لقوانين مختلفة. إنه نظام جوي يعمل بتغير مستمر، لا بتكرار متطابق. [NOAA · كيف يتشكل البرق](https://www.nssl.noaa.gov/education/svrwx101/lightning/)"
     },
     {
       "type": "heading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "درست ورقة من 2025 النشاط بين عامي 2014 و2024. ووجدت ارتباطات بين التوزيع الساعي للبرق والحمل الحراري العميق، وبين تغيراته الموسمية ومتوسط حرارة ماء البحيرة. ويقترح الباحثون أن البحيرة توفر بخار الماء للأنظمة المتطورة. تدعم الارتباطات هذا التفسير دون إثبات سبب وحيد. كما أن النمط اليومي أو الموسمي المألوف لا يجعل كل ليلة قابلة للتنبؤ. [المصدر: agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD044030)"
+      "text": "درست ورقة من 2025 النشاط بين عامي 2014 و2024. ووجدت ارتباطات بين التوزيع الساعي للبرق والحمل الحراري العميق، وبين تغيراته الموسمية ومتوسط حرارة ماء البحيرة. ويقترح الباحثون أن البحيرة توفر بخار الماء للأنظمة المتطورة. تدعم الارتباطات هذا التفسير دون إثبات سبب وحيد. كما أن النمط اليومي أو الموسمي المألوف لا يجعل كل ليلة قابلة للتنبؤ. [JGR Atmospheres · دراسة بايساك وزملائه](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD044030)"
     },
     {
       "type": "heading",
@@ -86,15 +86,15 @@
       "url": "https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/"
     },
     {
-      "label": "المصدر: www.ametsoc.org",
+      "label": "American Meteorological Society · المناطق الأكثر تعرضًا للصواعق",
       "url": "https://www.ametsoc.org/ams/about-ams/news/news-releases/scientists-locate-world-s-top-lightning-hotspot/"
     },
     {
-      "label": "المصدر: www.nssl.noaa.gov",
+      "label": "NOAA · كيف يتشكل البرق",
       "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"
     },
     {
-      "label": "المصدر: agupubs.onlinelibrary.wiley.com",
+      "label": "JGR Atmospheres · دراسة بايساك وزملائه",
       "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD044030"
     }
   ],

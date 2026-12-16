@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Green Light de Google utiliza IA y tendencias de conducción de Google Maps para recomendar cambios que los ingenieros revisan y aplican. Google describe un potencial inicial de hasta un 30 % menos de paradas y un 10 % menos de emisiones de gases de efecto invernadero, estimadas con modelos. Son potenciales comunicados por el proveedor, no medias garantizadas ni conclusiones independientes de seguridad. [Fuente: sites.research.google](https://sites.research.google/greenlight/)"
+      "text": "Green Light de Google utiliza IA y tendencias de conducción de Google Maps para recomendar cambios que los ingenieros revisan y aplican. Google describe un potencial inicial de hasta un 30 % menos de paradas y un 10 % menos de emisiones de gases de efecto invernadero, estimadas con modelos. Son potenciales comunicados por el proveedor, no medias garantizadas ni conclusiones independientes de seguridad. [Google Research · Proyecto Green Light](https://sites.research.google/greenlight/)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las orientaciones de la FHWA señalan que los sistemas adaptativos a veces mejoran poco frente a controles existentes bien ajustados. Son esenciales el mantenimiento, una referencia creíble y un ensayo reversible. La IA puede coordinar mejor un espacio viario limitado, pero no eliminar por sí sola todos los cuellos de botella ni decidir las prioridades urbanas. La mejora empieza por un objetivo público y comprueba si la tecnología lo cumple. [Fuente: ops.fhwa.dot.gov](https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter9.htm)"
+      "text": "Las orientaciones de la FHWA señalan que los sistemas adaptativos a veces mejoran poco frente a controles existentes bien ajustados. Son esenciales el mantenimiento, una referencia creíble y un ensayo reversible. La IA puede coordinar mejor un espacio viario limitado, pero no eliminar por sí sola todos los cuellos de botella ni decidir las prioridades urbanas. La mejora empieza por un objetivo público y comprueba si la tecnología lo cumple. [FHWA · Programación de semáforos, capítulo 9](https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter9.htm)"
     },
     {
       "type": "paragraph",
@@ -98,11 +98,11 @@
       "url": "https://cdn.aaai.org/ojs/13594/13594-40-17112-1-2-20201228.pdf"
     },
     {
-      "label": "Fuente: sites.research.google",
+      "label": "Google Research · Proyecto Green Light",
       "url": "https://sites.research.google/greenlight/"
     },
     {
-      "label": "Fuente: ops.fhwa.dot.gov",
+      "label": "FHWA · Programación de semáforos, capítulo 9",
       "url": "https://ops.fhwa.dot.gov/publications/fhwahop08024/chapter9.htm"
     }
   ],

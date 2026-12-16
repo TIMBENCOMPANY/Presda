@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "JAXA présente Mio comme un observatoire de la magnétosphère et de l’environnement spatial de Mercure, conçu pour résister à un fort rayonnement solaire. Ses instruments examinent champs magnétiques, particules, ondes et poussières. Ils relient une planète rocheuse au vent solaire qui l’entoure : Mercure n’est pas seulement un objet couvert de cratères, mais un corps en interaction permanente avec son étoile. [Source: www.jaxa.jp](https://www.jaxa.jp/projects/sas/bepi/index_j.html)"
+      "text": "JAXA présente Mio comme un observatoire de la magnétosphère et de l’environnement spatial de Mercure, conçu pour résister à un fort rayonnement solaire. Ses instruments examinent champs magnétiques, particules, ondes et poussières. Ils relient une planète rocheuse au vent solaire qui l’entoure : Mercure n’est pas seulement un objet couvert de cratères, mais un corps en interaction permanente avec son étoile. [JAXA · Sonde Mio](https://www.jaxa.jp/projects/sas/bepi/index_j.html)"
     },
     {
       "type": "subheading",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une sonde quittant la Terre possède déjà le mouvement orbital de notre planète autour du Soleil. Elle ne devient pas un satellite de Mercure simplement en tombant vers l’intérieur : sa vitesse et sa direction doivent permettre la capture. La propulsion électrique solaire et les assistances gravitationnelles répétées modifient progressivement ce mouvement. La difficulté est de rejoindre une orbite, pas seulement de parcourir des kilomètres. [Source: www.aee.gob.es](https://www.aee.gob.es/Noticias/2026/septiembre/bepi-colombo.html)"
+      "text": "Une sonde quittant la Terre possède déjà le mouvement orbital de notre planète autour du Soleil. Elle ne devient pas un satellite de Mercure simplement en tombant vers l’intérieur : sa vitesse et sa direction doivent permettre la capture. La propulsion électrique solaire et les assistances gravitationnelles répétées modifient progressivement ce mouvement. La difficulté est de rejoindre une orbite, pas seulement de parcourir des kilomètres. [Agence spatiale espagnole · Approche de BepiColombo](https://www.aee.gob.es/Noticias/2026/septiembre/bepi-colombo.html)"
     },
     {
       "type": "heading",
@@ -146,7 +146,7 @@
       "url": "https://science.nasa.gov/mission/bepicolombo/"
     },
     {
-      "label": "Source: www.jaxa.jp",
+      "label": "JAXA · Sonde Mio",
       "url": "https://www.jaxa.jp/projects/sas/bepi/index_j.html"
     },
     {
@@ -154,7 +154,7 @@
       "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet"
     },
     {
-      "label": "Source: www.aee.gob.es",
+      "label": "Agence spatiale espagnole · Approche de BepiColombo",
       "url": "https://www.aee.gob.es/Noticias/2026/septiembre/bepi-colombo.html"
     },
     {

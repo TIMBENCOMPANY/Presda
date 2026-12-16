@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-29",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/einstein-cosmic-equations-dark-energy-ai-editorial.webp",
     "alt": "Portrait éditorial d'Albert Einstein généré par IA, entouré d'images cosmiques conceptuelles et de symboles mathématiques"
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "UC Davis a présenté ces recherches le 27 mai 2026. Un titre publié en octobre ne doit donc pas donner l'impression d'une découverte annoncée ce jour-là. Blake Temple, professeur émérite de mathématiques à UC Davis et auteur correspondant, estime que cette instabilité pourrait fournir une explication dans la théorie d'Einstein sans introduire d'énergie noire. C'est l'interprétation des chercheurs, pas un remplacement consensuel du modèle cosmologique standard. [Source: www.ucdavis.edu](https://www.ucdavis.edu/blog/taking-dark-energy-out-equation)"
+      "text": "UC Davis a présenté ces recherches le 27 mai 2026. Un titre publié en octobre ne doit donc pas donner l'impression d'une découverte annoncée ce jour-là. Blake Temple, professeur émérite de mathématiques à UC Davis et auteur correspondant, estime que cette instabilité pourrait fournir une explication dans la théorie d'Einstein sans introduire d'énergie noire. C'est l'interprétation des chercheurs, pas un remplacement consensuel du modèle cosmologique standard. [UC Davis · Position de l’observateur](https://www.ucdavis.edu/blog/taking-dark-energy-out-equation)"
     },
     {
       "type": "heading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 1998, deux équipes étudiant des supernovas lointaines de type Ia ont obtenu des observations indiquant une accélération de l'expansion. Saul Perlmutter, Brian Schmidt et Adam Riess ont reçu le prix Nobel de physique 2011 pour cette découverte. La mesure déterminante concernait le rapport entre distance et expansion cosmique ; ce n'était pas la détection en laboratoire d'une nouvelle substance. [Source: www.nobelprize.org](https://www.nobelprize.org/prizes/physics/2011/press-release/?print=1)"
+      "text": "En 1998, deux équipes étudiant des supernovas lointaines de type Ia ont obtenu des observations indiquant une accélération de l'expansion. Saul Perlmutter, Brian Schmidt et Adam Riess ont reçu le prix Nobel de physique 2011 pour cette découverte. La mesure déterminante concernait le rapport entre distance et expansion cosmique ; ce n'était pas la détection en laboratoire d'une nouvelle substance. [Prix Nobel · Récit de la découverte](https://www.nobelprize.org/prizes/physics/2011/press-release/?print=1)"
     },
     {
       "type": "paragraph",
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "UC Davis évoque également le principe copernicien : notre position d'observation ne devrait pas avoir de statut cosmique privilégié. Une alternative sphériquement symétrique introduit un centre ; il faut alors préciser où des observateurs peuvent se trouver tout en percevant un ciel comparable au nôtre. C'est une question de modélisation, pas une preuve que la Terre occupe le centre de l'Univers. Temple conteste l'application du principe aux descriptions concurrentes ; son argument ne mesure pas la position terrestre dans un tel modèle. [Source: www.ucdavis.edu](https://www.ucdavis.edu/blog/taking-dark-energy-out-equation)"
+      "text": "UC Davis évoque également le principe copernicien : notre position d'observation ne devrait pas avoir de statut cosmique privilégié. Une alternative sphériquement symétrique introduit un centre ; il faut alors préciser où des observateurs peuvent se trouver tout en percevant un ciel comparable au nôtre. C'est une question de modélisation, pas une preuve que la Terre occupe le centre de l'Univers. Temple conteste l'application du principe aux descriptions concurrentes ; son argument ne mesure pas la position terrestre dans un tel modèle. [UC Davis · Position de l’observateur](https://www.ucdavis.edu/blog/taking-dark-energy-out-equation)"
     },
     {
       "type": "heading",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les recherches observationnelles récentes montrent pourquoi ces comparaisons exigent de la prudence. L'analyse DESI de mars 2025 utilisait près de 15 millions de galaxies et de quasars, avec d'autres jeux de données. La collaboration a signalé des indices renforcés d'une possible évolution de l'énergie noire. Cette hypothèse diffère d'un Univers sans énergie noire : ces indices ne confirment pas indépendamment le modèle Alexander-Temple-Vogler. [Source: newscenter.lbl.gov](https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/)"
+      "text": "Les recherches observationnelles récentes montrent pourquoi ces comparaisons exigent de la prudence. L'analyse DESI de mars 2025 utilisait près de 15 millions de galaxies et de quasars, avec d'autres jeux de données. La collaboration a signalé des indices renforcés d'une possible évolution de l'énergie noire. Cette hypothèse diffère d'un Univers sans énergie noire : ces indices ne confirment pas indépendamment le modèle Alexander-Temple-Vogler. [Berkeley Lab · Résultats de DESI](https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/)"
     },
     {
       "type": "subheading",
@@ -134,11 +134,11 @@
       "url": "https://doi.org/10.1098/rspa.2025.0912"
     },
     {
-      "label": "Source: www.ucdavis.edu",
+      "label": "UC Davis · Position de l’observateur",
       "url": "https://www.ucdavis.edu/blog/taking-dark-energy-out-equation"
     },
     {
-      "label": "Source: www.nobelprize.org",
+      "label": "Prix Nobel · Récit de la découverte",
       "url": "https://www.nobelprize.org/prizes/physics/2011/press-release/?print=1"
     },
     {
@@ -150,7 +150,7 @@
       "url": "https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/expand-our-knowledge-of-dark-energy/"
     },
     {
-      "label": "Source: newscenter.lbl.gov",
+      "label": "Berkeley Lab · Résultats de DESI",
       "url": "https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/"
     }
   ],

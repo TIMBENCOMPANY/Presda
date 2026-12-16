@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "JAXA describe Mio como un observatorio de la magnetosfera y el entorno espacial de Mercurio, construido para soportar una intensa exposición solar. Sus instrumentos investigan campos magnéticos, partículas, ondas y polvo. El trabajo conecta un planeta rocoso con el viento solar que lo rodea: Mercurio no es solo un objeto lleno de cráteres, sino un cuerpo que interactúa continuamente con su estrella. [Fuente: www.jaxa.jp](https://www.jaxa.jp/projects/sas/bepi/index_j.html)"
+      "text": "JAXA describe Mio como un observatorio de la magnetosfera y el entorno espacial de Mercurio, construido para soportar una intensa exposición solar. Sus instrumentos investigan campos magnéticos, partículas, ondas y polvo. El trabajo conecta un planeta rocoso con el viento solar que lo rodea: Mercurio no es solo un objeto lleno de cráteres, sino un cuerpo que interactúa continuamente con su estrella. [JAXA · Sonda Mio](https://www.jaxa.jp/projects/sas/bepi/index_j.html)"
     },
     {
       "type": "subheading",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una nave que sale de la Tierra ya lleva el movimiento terrestre alrededor del Sol. No se convierte en orbitador de Mercurio simplemente cayendo hacia dentro: velocidad y dirección deben permitir la captura. La propulsión eléctrica solar y las asistencias gravitatorias repetidas cambian ese movimiento gradualmente. La dificultad es ajustar una órbita, no solo recorrer kilómetros. [Fuente: www.aee.gob.es](https://www.aee.gob.es/Noticias/2026/septiembre/bepi-colombo.html)"
+      "text": "Una nave que sale de la Tierra ya lleva el movimiento terrestre alrededor del Sol. No se convierte en orbitador de Mercurio simplemente cayendo hacia dentro: velocidad y dirección deben permitir la captura. La propulsión eléctrica solar y las asistencias gravitatorias repetidas cambian ese movimiento gradualmente. La dificultad es ajustar una órbita, no solo recorrer kilómetros. [Agencia Espacial Española · Aproximación de BepiColombo](https://www.aee.gob.es/Noticias/2026/septiembre/bepi-colombo.html)"
     },
     {
       "type": "heading",
@@ -146,7 +146,7 @@
       "url": "https://science.nasa.gov/mission/bepicolombo/"
     },
     {
-      "label": "Fuente: www.jaxa.jp",
+      "label": "JAXA · Sonda Mio",
       "url": "https://www.jaxa.jp/projects/sas/bepi/index_j.html"
     },
     {
@@ -154,7 +154,7 @@
       "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet"
     },
     {
-      "label": "Fuente: www.aee.gob.es",
+      "label": "Agencia Espacial Española · Aproximación de BepiColombo",
       "url": "https://www.aee.gob.es/Noticias/2026/septiembre/bepi-colombo.html"
     },
     {

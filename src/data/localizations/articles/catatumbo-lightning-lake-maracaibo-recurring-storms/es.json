@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-02",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/catatumbo-lightning-lake-maracaibo-editorial.webp",
     "alt": "Representación editorial de rayos sobre un lago bajo nubes violetas; no es una observación científica medida del Catatumbo."
@@ -49,11 +49,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La American Meteorological Society describe un entorno donde los flujos de viento costeros y montañosos ayudan a desencadenar tormentas. Aire cálido y húmedo, relieve y vientos que cambian durante el día favorecen la convección profunda. El ascenso construye nubes, mientras la atmósfera regional condiciona cada episodio. La geografía es un ingrediente recurrente, no un interruptor que garantice rayos todas las noches. [Fuente: www.ametsoc.org](https://www.ametsoc.org/ams/about-ams/news/news-releases/scientists-locate-world-s-top-lightning-hotspot/)"
+      "text": "La American Meteorological Society describe un entorno donde los flujos de viento costeros y montañosos ayudan a desencadenar tormentas. Aire cálido y húmedo, relieve y vientos que cambian durante el día favorecen la convección profunda. El ascenso construye nubes, mientras la atmósfera regional condiciona cada episodio. La geografía es un ingrediente recurrente, no un interruptor que garantice rayos todas las noches. [American Meteorological Society · Zonas con más rayos](https://www.ametsoc.org/ams/about-ams/news/news-releases/scientists-locate-world-s-top-lightning-hotspot/)"
     },
     {
       "type": "paragraph",
-      "text": "El rayo pertenece a la física de las tormentas. Las interacciones de partículas ayudan a separar cargas; campos eléctricos suficientemente intensos permiten una descarga. Catatumbo destaca por la frecuencia de las tormentas, no porque su electricidad siga otras leyes. Es un sistema meteorológico variable, no una repetición perfecta. [Fuente: www.nssl.noaa.gov](https://www.nssl.noaa.gov/education/svrwx101/lightning/)"
+      "text": "El rayo pertenece a la física de las tormentas. Las interacciones de partículas ayudan a separar cargas; campos eléctricos suficientemente intensos permiten una descarga. Catatumbo destaca por la frecuencia de las tormentas, no porque su electricidad siga otras leyes. Es un sistema meteorológico variable, no una repetición perfecta. [NOAA · Formación de los rayos](https://www.nssl.noaa.gov/education/svrwx101/lightning/)"
     },
     {
       "type": "heading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un estudio de 2025 examinó la actividad entre 2014 y 2024. Relacionó la distribución horaria de los rayos con la convección profunda y sus variaciones estacionales con la temperatura media del agua. Los autores sugieren que el lago aporta vapor a los sistemas tormentosos. La correlación apoya esa interpretación sin probar una causa única. Un patrón conocido no hace predecible cada noche. [Fuente: agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD044030)"
+      "text": "Un estudio de 2025 examinó la actividad entre 2014 y 2024. Relacionó la distribución horaria de los rayos con la convección profunda y sus variaciones estacionales con la temperatura media del agua. Los autores sugieren que el lago aporta vapor a los sistemas tormentosos. La correlación apoya esa interpretación sin probar una causa única. Un patrón conocido no hace predecible cada noche. [JGR Atmospheres · Estudio de Baissac y su equipo](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD044030)"
     },
     {
       "type": "heading",
@@ -86,15 +86,15 @@
       "url": "https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/"
     },
     {
-      "label": "Fuente: www.ametsoc.org",
+      "label": "American Meteorological Society · Zonas con más rayos",
       "url": "https://www.ametsoc.org/ams/about-ams/news/news-releases/scientists-locate-world-s-top-lightning-hotspot/"
     },
     {
-      "label": "Fuente: www.nssl.noaa.gov",
+      "label": "NOAA · Formación de los rayos",
       "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"
     },
     {
-      "label": "Fuente: agupubs.onlinelibrary.wiley.com",
+      "label": "JGR Atmospheres · Estudio de Baissac y su equipo",
       "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD044030"
     }
   ],

@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-02",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/catatumbo-lightning-lake-maracaibo-editorial.webp",
     "alt": "Représentation éditoriale d’éclairs au-dessus d’un lac sous des nuages violets ; pas une observation scientifique mesurée."
@@ -49,11 +49,11 @@
     },
     {
       "type": "paragraph",
-      "text": "L’American Meteorological Society décrit un milieu où les vents côtiers et montagneux contribuent au déclenchement des orages. Air chaud et humide, relief et circulation variant au fil du jour favorisent la convection profonde. L’air ascendant construit les nuages, tandis que l’atmosphère plus large conditionne chaque épisode. La géographie est un ingrédient récurrent, pas un interrupteur garantissant la foudre chaque nuit. [Source: www.ametsoc.org](https://www.ametsoc.org/ams/about-ams/news/news-releases/scientists-locate-world-s-top-lightning-hotspot/)"
+      "text": "L’American Meteorological Society décrit un milieu où les vents côtiers et montagneux contribuent au déclenchement des orages. Air chaud et humide, relief et circulation variant au fil du jour favorisent la convection profonde. L’air ascendant construit les nuages, tandis que l’atmosphère plus large conditionne chaque épisode. La géographie est un ingrédient récurrent, pas un interrupteur garantissant la foudre chaque nuit. [American Meteorological Society · Régions les plus foudroyées](https://www.ametsoc.org/ams/about-ams/news/news-releases/scientists-locate-world-s-top-lightning-hotspot/)"
     },
     {
       "type": "paragraph",
-      "text": "La foudre relève de la physique des orages. Les interactions entre particules contribuent à séparer les charges ; des champs électriques suffisamment forts permettent une décharge. Le Catatumbo est exceptionnel par la fréquence des orages, pas parce que son électricité obéirait à d’autres lois. Le spectacle est celui d’un système météorologique variable, pas d’une répétition parfaite. [Source: www.nssl.noaa.gov](https://www.nssl.noaa.gov/education/svrwx101/lightning/)"
+      "text": "La foudre relève de la physique des orages. Les interactions entre particules contribuent à séparer les charges ; des champs électriques suffisamment forts permettent une décharge. Le Catatumbo est exceptionnel par la fréquence des orages, pas parce que son électricité obéirait à d’autres lois. Le spectacle est celui d’un système météorologique variable, pas d’une répétition parfaite. [NOAA · Formation des éclairs](https://www.nssl.noaa.gov/education/svrwx101/lightning/)"
     },
     {
       "type": "heading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une étude de 2025 a examiné la période de 2014 à 2024. Elle relie les distributions horaires de la foudre à la convection profonde et ses variations saisonnières à la température moyenne de l’eau. Les auteurs suggèrent que le lac fournit de la vapeur aux systèmes orageux. Ces corrélations soutiennent une interprétation sans prouver une cause unique. Un rythme familier ne rend pas chaque nuit prévisible. [Source: agupubs.onlinelibrary.wiley.com](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD044030)"
+      "text": "Une étude de 2025 a examiné la période de 2014 à 2024. Elle relie les distributions horaires de la foudre à la convection profonde et ses variations saisonnières à la température moyenne de l’eau. Les auteurs suggèrent que le lac fournit de la vapeur aux systèmes orageux. Ces corrélations soutiennent une interprétation sans prouver une cause unique. Un rythme familier ne rend pas chaque nuit prévisible. [JGR Atmospheres · Étude de Baissac et ses collègues](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD044030)"
     },
     {
       "type": "heading",
@@ -86,15 +86,15 @@
       "url": "https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/"
     },
     {
-      "label": "Source: www.ametsoc.org",
+      "label": "American Meteorological Society · Régions les plus foudroyées",
       "url": "https://www.ametsoc.org/ams/about-ams/news/news-releases/scientists-locate-world-s-top-lightning-hotspot/"
     },
     {
-      "label": "Source: www.nssl.noaa.gov",
+      "label": "NOAA · Formation des éclairs",
       "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/"
     },
     {
-      "label": "Source: agupubs.onlinelibrary.wiley.com",
+      "label": "JGR Atmospheres · Étude de Baissac et ses collègues",
       "url": "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD044030"
     }
   ],

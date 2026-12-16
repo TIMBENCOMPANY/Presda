@@ -25,7 +25,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-03",
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/cats-of-istanbul-street-cats-galata-editorial.jpg",
     "alt": "Deux chats reposent sur un mur devant la tour de Galata dans un visuel éditorial fourni d’Istanbul.",
@@ -47,7 +47,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La présentation du film décrit des chats entre vie domestique et indépendance. Cette idée culturelle est éclairante si elle n’efface pas les différences entre individus. Un chat familier peut compter plusieurs personnes qui s’occupent régulièrement de lui sans habiter chez aucune. Le qualifier de membre de la famille exprime un lien et une responsabilité. Cela ne dit pas automatiquement qui organise les soins, paie la facture ou remarque son absence. [Source: www.kedifilm.com](https://www.kedifilm.com/about)"
+      "text": "La présentation du film décrit des chats entre vie domestique et indépendance. Cette idée culturelle est éclairante si elle n’efface pas les différences entre individus. Un chat familier peut compter plusieurs personnes qui s’occupent régulièrement de lui sans habiter chez aucune. Le qualifier de membre de la famille exprime un lien et une responsabilité. Cela ne dit pas automatiquement qui organise les soins, paie la facture ou remarque son absence. [Kedi · Présentation du film](https://www.kedifilm.com/about)"
     },
     {
       "type": "heading",
@@ -55,11 +55,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La prise en charge possède aussi une dimension institutionnelle. Le service vétérinaire de la municipalité métropolitaine mentionne vaccination, stérilisation, traitement et enregistrement des animaux parmi ses activités. Ce tableau est plus solide que l’image romantique d’une ville où la gentillesse résoudrait tout. Une gamelle ou une photo se voit immédiatement ; les soins cliniques et leur suivi sont moins visibles. Le lien humain et l’infrastructure pratique font tous deux partie du récit. [Source: tarim.ibb.istanbul](https://tarim.ibb.istanbul/veteriner-hizmetleri-mudurlugu/hakkimizda.html)"
+      "text": "La prise en charge possède aussi une dimension institutionnelle. Le service vétérinaire de la municipalité métropolitaine mentionne vaccination, stérilisation, traitement et enregistrement des animaux parmi ses activités. Ce tableau est plus solide que l’image romantique d’une ville où la gentillesse résoudrait tout. Une gamelle ou une photo se voit immédiatement ; les soins cliniques et leur suivi sont moins visibles. Le lien humain et l’infrastructure pratique font tous deux partie du récit. [Municipalité d’Istanbul · Services vétérinaires](https://tarim.ibb.istanbul/veteriner-hizmetleri-mudurlugu/hakkimizda.html)"
     },
     {
       "type": "paragraph",
-      "text": "Un exemple récent vient de la municipalité de Fatih. Son annonce du 31 octobre 2026 décrit une aide au transport pour les habitants organisant la stérilisation d’au moins trois chats des rues. Il s’agit d’un programme de district, pas d’un service garanti partout à Istanbul. Son intérêt réside dans le lien entre habitants et soins professionnels : l’affection collective devient concrète lorsqu’une inquiétude peut déboucher sur une démarche organisée. [Source: www.fatih.bel.tr](https://www.fatih.bel.tr/tr/main/news/fatihte-sokak-kedilerinin-kisirlastirilmasina/11767)"
+      "text": "Un exemple récent vient de la municipalité de Fatih. Son annonce du 31 octobre 2026 décrit une aide au transport pour les habitants organisant la stérilisation d’au moins trois chats des rues. Il s’agit d’un programme de district, pas d’un service garanti partout à Istanbul. Son intérêt réside dans le lien entre habitants et soins professionnels : l’affection collective devient concrète lorsqu’une inquiétude peut déboucher sur une démarche organisée. [Municipalité de Fatih · Soins aux chats errants](https://www.fatih.bel.tr/tr/main/news/fatihte-sokak-kedilerinin-kisirlastirilmasina/11767)"
     },
     {
       "type": "heading",
@@ -88,15 +88,15 @@
       "url": "https://www.istanbulmodern.org/en/film/cat"
     },
     {
-      "label": "Source: www.kedifilm.com",
+      "label": "Kedi · Présentation du film",
       "url": "https://www.kedifilm.com/about"
     },
     {
-      "label": "Source: tarim.ibb.istanbul",
+      "label": "Municipalité d’Istanbul · Services vétérinaires",
       "url": "https://tarim.ibb.istanbul/veteriner-hizmetleri-mudurlugu/hakkimizda.html"
     },
     {
-      "label": "Source: www.fatih.bel.tr",
+      "label": "Municipalité de Fatih · Soins aux chats errants",
       "url": "https://www.fatih.bel.tr/tr/main/news/fatihte-sokak-kedilerinin-kisirlastirilmasina/11767"
     }
   ],
