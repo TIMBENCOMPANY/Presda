@@ -29976,24 +29976,24 @@ export const articles: Article[] = [
   {
     "id": "006",
     "slug": "openai-next-gen-model",
-    "title": "OpenAI Next Generation Models: What Is Confirmed In 2026",
-    "seoTitle": "OpenAI Next Generation Model: What Is Confirmed in 2026",
-    "metaDescription": "A clear 2026 guide to OpenAI next generation models, confirmed capabilities, GPT-5, GPT-5.6 safety context, agents and what remains speculation.",
+    "title": "OpenAI’s GPT-6.3 Astra API release and what it means for ChatGPT users",
+    "seoTitle": "OpenAI’s GPT-6.3 Astra API release and what it means for ChatGPT users",
+    "metaDescription": "OpenAI announced GPT-6.3 Astra in its API on December 11, 2026. What an API release tells you about model access and what to check separately in ChatGPT.",
     "headlineHighlights": {
-      "red": "Next Generation",
-      "gold": "OpenAI"
+      "red": "GPT-6.3 Astra",
+      "gold": "ChatGPT"
     },
-    "excerpt": "OpenAI's next generation model story is no longer about one vague launch. In 2026, it is about confirmed progress in reasoning, multimodal systems, agents, safety and real-world usefulness.",
+    "excerpt": "OpenAI announced GPT-6.3 Astra in its API on December 11, 2026. What an API release tells you about model access and what to check separately in ChatGPT.",
     "category": "AI",
     "date": "2026-05-27",
-    "lastUpdated": "2026-09-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/sam-altman-openai-next-gen-2026.webp",
     "coverAlt": "Sam Altman and OpenAI cinematic PRESDA poster on a dark background",
     "content": [
-      "What has OpenAI actually announced, and what remains a prediction? Its model releases and safety publications offer firmer evidence than rumored launch dates. This guide explains the confirmed direction of its reasoning, multimodal and agentic systems, the limits of those claims, and what readers should check before choosing a model.",
-      "The confirmed picture is more specific. OpenAI's public materials show a model roadmap centered on stronger reasoning, multimodal capability, agentic work, safety evaluations and practical usefulness. The company has described GPT-5 as a major public model generation, while its deployment safety materials describe GPT-5.6 as a newer model family with stronger capability and tailored safeguards. Anything beyond OpenAI's own announcements should be treated as speculation.",
-      "## What OpenAI Has Confirmed In 2026",
+      "OpenAI’s December 11, 2026 release notes announced GPT-6.3 Astra in the OpenAI API. For a developer, that entry identifies a model to look up in the API reference. A ChatGPT subscriber still needs to check which models their plan offers. [OpenAI model release notes](https://help.openai.com/en/articles/9624314-model-release-notes)",
+      "A product name can cover several releases. To compare two announcements, write down the exact model identifier, the product named in the announcement and the date. A change in any one of them can change who has access.",
+      "## What earlier GPT-5 reports can tell us",
       "OpenAI's official GPT-5 page describes GPT-5 as a major step in intelligence and usefulness, with thinking built in and broader support across subjects such as math, science, finance, law and writing. That matters because the next generation of AI models is not only about producing fluent text. It is about whether a system can reason, follow instructions, use tools, handle context and help people complete real work.",
       "OpenAI's Deployment Safety Hub also describes GPT-5.6 as a family of models with different performance and cost profiles. The safety card frames the launch around capability, safeguards and risk evaluation rather than hype. That distinction is important: a frontier model is not just a product upgrade. It is a system that must be evaluated for what it can do, where it can fail and how it should be deployed.",
       "## OpenAI Next Model: Confirmed Facts Versus Speculation",
@@ -30017,7 +30017,7 @@ export const articles: Article[] = [
       "## What To Watch Next",
       "The safest way to follow OpenAI future models is to watch official OpenAI announcements, model documentation, release notes and safety cards. Major reporting can add context, but primary sources should set the factual baseline.",
       "Useful questions include: has OpenAI named the model? Has it published a system card or safety evaluation? Is the model available in ChatGPT, the API or both? Are capabilities described with benchmarks, examples or limits? Has OpenAI explained how the model should and should not be used?",
-      "> The next generation of AI will be defined by usefulness, but also by proof.",
+      "For example, a supplier might say its writing tool uses an OpenAI model. Ask which version processed your document and on what date. A benchmark published after that date may describe a different version.",
       "## Final Word",
       "For anyone deciding whether a new model is useful, the practical test is the work it can reliably complete. Compare its documented capabilities, limitations, availability and cost with the task in front of you. Stronger reasoning or a better benchmark result can matter, but neither removes the need to check important outputs.",
       "What remains uncertain should stay uncertain. Model names, exact launch dates, benchmark scores and future capabilities should come from OpenAI or clearly identified reporting before being stated as fact. For more PRESDA context, read [Why people trust AI like a friend](/articles/why-people-trust-ai-like-a-friend/), [Will AI agents replace jobs?](/articles/will-ai-agents-replace-jobs/) and the wider [AI coverage](/category/ai/)."
@@ -30038,12 +30038,12 @@ export const articles: Article[] = [
     "readingTime": "7 min read",
     "faq": [
       {
-        "question": "What is OpenAI's next generation model?",
-        "answer": "OpenAI's confirmed public materials in 2026 point to a model direction built around stronger reasoning, multimodal capability, agentic workflows, safety evaluations and practical usefulness. PRESDA avoids naming unannounced future models unless OpenAI confirms them."
+        "question": "What did OpenAI announce on December 11, 2026?",
+        "answer": "Its model notes introduced GPT-6.3 Astra in the OpenAI API."
       },
       {
-        "question": "Has OpenAI announced a new model in 2026?",
-        "answer": "OpenAI's official materials should be the factual baseline for any model announcement. By September 2, 2026, OpenAI public pages and safety materials described GPT-5 and GPT-5.6-related model information, but unsupported model names or release dates should not be treated as confirmed."
+        "question": "Does that release establish availability on every ChatGPT plan?",
+        "answer": "No. Check the model options offered in the relevant ChatGPT account."
       },
       {
         "question": "What makes next generation AI models different?",
@@ -30059,6 +30059,7 @@ export const articles: Article[] = [
       }
     ],
     "references": [
+      {"name":"OpenAI model release notes","url":"https://help.openai.com/en/articles/9624314-model-release-notes"},
       {
         "name": "OpenAI: GPT-5 is here",
         "url": "https://openai.com/gpt-5/"

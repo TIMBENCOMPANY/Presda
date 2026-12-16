@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-22",
     "terminologyChecked": true
   },
-  "title": "DES FOSSILES D’ORQUES FONT REMONTER LA CHASSE AUX GRANDES PROIES À PLUS DE DEUX MILLIONS D’ANNÉES",
-  "seoTitle": "Des fossiles d’orques éclairent la chasse aux grandes proies il y a plus de deux millions d’années",
+  "title": "Des fossiles d’orques suggèrent une adaptation à la chasse aux grandes proies il y a plus de deux millions d’années",
+  "seoTitle": "Des fossiles d’orques suggèrent une adaptation à la chasse aux grandes proies il y a plus de deux millions d’années",
   "description": "Des fossiles de mer du Nord datés de 2,6 à 2,1 millions d’années éclairent la prédation chez Orcinus. Les preuves, les comparaisons et leurs limites.",
   "excerpt": "Des fossiles de mer du Nord datés de 2,6 à 2,1 millions d’années éclairent la prédation chez Orcinus. Les preuves, les comparaisons et leurs limites.",
   "headlineHighlights": {
-    "red": "FOSSILES D’ORQUES",
-    "gold": "DEUX MILLIONS D’ANNÉES"
+    "red": "orques",
+    "gold": "grandes proies"
   },
   "keywords": [
     "FOSSILES D’ORQUES",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-22",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/orca-fossils-large-prey-hunting-two-million-years.jpg",
     "alt": "Illustration fournie comparant une orque actuelle, un parent ancien et des mâchoires",
@@ -39,7 +39,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le résultat appelle une formulation plus précise que « les orques sont devenues des super-prédateurs il y a deux millions d’années ». Il apporte une preuve ancienne d’adaptation aux grandes proies dans la lignée. Il ne date pas exactement l’origine du comportement, ne démontre pas un régime uniforme et n’établit pas que les fossiles appartiennent à l’espèce actuelle Orcinus orca. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC13762349/)"
+      "text": "Un fossile peut donner un âge minimal à un caractère. Si ces animaux étaient déjà adaptés à la capture de grandes proies, cette capacité a pu apparaître plus tôt. Pour en dater l’origine, il faudrait des indices chez des parents plus anciens."
     },
     {
       "type": "table",

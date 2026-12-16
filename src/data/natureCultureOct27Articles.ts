@@ -173,22 +173,22 @@ export const natureCultureOct27Articles: Article[] = [
   {
     "id": "344",
     "slug": "orangutan-mothers-playdates-study",
-    "title": "Orangutan Mothers Arrange Playdates for Their Babies",
-    "seoTitle": "Orangutan Mothers and Playdates: What the 2026 Study Found",
+    "title": "How orangutan mothers helped their young find playmates in a 2026 study",
+    "seoTitle": "How orangutan mothers helped their young find playmates in a 2026 study",
     "metaDescription": "A 15-year study of wild Bornean orangutans links mothers’ movements to infant play. Explore the evidence, feeding costs and limits of the playdate comparison.",
     "excerpt": "A 15-year study of wild Bornean orangutans links mothers’ movements to infant play. Explore the evidence, feeding costs and limits of the playdate comparison.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-10-27",
-    "lastUpdated": "2026-10-27",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
     "coverImage": "/articles/orangutan-mothers-young-social-play-ai-editorial.webp",
     "coverAlt": "AI illustration of an orangutan mother and young playing in the forest canopy",
     "headlineHighlights": {
-      "red": "Orangutan Mothers",
-      "gold": "Playdates"
+      "red": "orangutan mothers",
+      "gold": "playmates"
     },
     "tags": [
       "Orangutan Mothers",

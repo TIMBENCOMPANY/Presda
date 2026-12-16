@@ -22496,22 +22496,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "567",
     "slug": "orca-fossils-large-prey-hunting-two-million-years",
-    "title": "ORCA FOSSILS PUSH LARGE-PREY HUNTING BACK MORE THAN TWO MILLION YEARS",
-    "seoTitle": "Orca fossils reveal large-prey hunting over two million years ago",
+    "title": "Orca fossils suggest adaptations for hunting large prey over two million years ago",
+    "seoTitle": "Orca fossils suggest adaptations for hunting large prey over two million years ago",
     "metaDescription": "North Sea fossils dated to 2.6–2.1 million years ago suggest large-prey hunting evolved early in Orcinus. Explore the evidence and its limits.",
     "excerpt": "North Sea fossils dated to 2.6–2.1 million years ago suggest large-prey hunting evolved early in Orcinus. Explore the evidence and its limits.",
     "category": "Science",
     "schemaType": "NewsArticle",
     "date": "2026-11-22",
-    "lastUpdated": "2026-11-22",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/orca-fossils-large-prey-hunting-two-million-years.jpg",
     "coverAlt": "Supplied illustration comparing a living orca, an ancient relative and jaw diagrams",
     "headlineHighlights": {
-      "red": "ORCA FOSSILS",
-      "gold": "TWO MILLION YEARS"
+      "red": "Orca fossils",
+      "gold": "large prey"
     },
     "tags": [
       "ORCA FOSSILS",
@@ -22519,7 +22519,7 @@ export const newsNov15Articles: Article[] = [
     ],
     "content": [
       "A handful of bones recovered from the southern North Sea has pushed a familiar predator’s history much deeper into the past. A study published in PeerJ on November 10, 2026, describes large ancient members of the orca genus with anatomy suited to tackling substantial prey. Sediment attached to one skull fragment dates that specimen to approximately 2.6–2.1 million years ago. [Bakker and colleagues: PeerJ paper, November 10, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13762349/)[PubMed: publication record and abstract, DOI 10.7717/peerj.21890](https://pubmed.ncbi.nlm.nih.gov/43032379/)",
-      "The finding supports a more precise headline than “orcas became super-predators two million years ago.” It provides early evidence of large-prey hunting within the lineage. It does not identify the exact moment the behavior originated, prove that every ancient orca hunted the same animals, or establish that the fragmentary fossils belong to the living species Orcinus orca. [Bakker and colleagues: PeerJ paper, November 10, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13762349/)",
+      "A fossil can set a lower bound on the age of a trait. If these animals were already adapted to taking large prey, that ability could have appeared earlier. Establishing when it first arose would require evidence from older relatives.",
       "[[PREMIUM5B_567]]",
       "## What the researchers found",
       "Hidde Bakker and colleagues studied five fossil remains: two incomplete crania, part of a lower jaw and two fused atlas–axis neck complexes. The material was recovered by fishing vessels and is held at the Natural History Museum Rotterdam. Comparisons with living orcas produced estimated lengths of roughly 7.2–7.7 meters for the larger individuals, within the range of very large modern males. [Bakker and colleagues: PeerJ paper, November 10, 2026](https://pmc.ncbi.nlm.nih.gov/articles/PMC13762349/)",
@@ -28351,22 +28351,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "507",
     "slug": "night-witches-soviet-women-night-bombers",
-    "title": "THE NIGHT WITCHES: THE WOMEN WHO TERRIFIED NAZI PILOTS",
-    "seoTitle": "The Night Witches: Soviet women and the night bombing war",
+    "title": "The Soviet women of the 588th Regiment known as the Night Witches",
+    "seoTitle": "The Soviet women of the 588th Regiment known as the Night Witches",
     "metaDescription": "Who the Night Witches were, how their Po-2 biplanes operated and what the 588th regiment’s missions, crews and wartime losses reveal.",
     "excerpt": "Who the Night Witches were, how their Po-2 biplanes operated and what the 588th regiment’s missions, crews and wartime losses reveal.",
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-18",
-    "lastUpdated": "2026-11-18",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/night-witches-soviet-women-night-bombers.jpg",
     "coverAlt": "Editorial reconstruction of Soviet women aviators beside a biplane, distinct from an archival photograph",
     "headlineHighlights": {
-      "red": "NIGHT WITCHES",
-      "gold": "WOMEN"
+      "red": "588th Regiment",
+      "gold": "Night Witches"
     },
     "tags": [
       "NIGHT WITCHES",
@@ -29016,22 +29016,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "504",
     "slug": "ota-benga-african-man-exhibited-bronx-zoo",
-    "title": "OTA BENGA: THE AFRICAN MAN EXHIBITED IN A ZOO",
-    "seoTitle": "Ota Benga: the man exhibited at the Bronx Zoo in 1906",
+    "title": "Ota Benga and the campaign against his exhibition at the Bronx Zoo in 1906",
+    "seoTitle": "Ota Benga and the campaign against his exhibition at the Bronx Zoo in 1906",
     "metaDescription": "The documented history of Ota Benga, the Black ministers who challenged his exhibition, his life in Virginia and the Bronx Zoo’s institutional reckoning.",
     "excerpt": "The documented history of Ota Benga, the Black ministers who challenged his exhibition, his life in Virginia and the Bronx Zoo’s institutional reckoning.",
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-17",
-    "lastUpdated": "2026-11-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/ota-benga-african-man-exhibited-bronx-zoo.jpg",
     "coverAlt": "Editorial reconstruction imagining Ota Benga at the Bronx Zoo; this supplied image is not an archival photograph",
     "headlineHighlights": {
-      "red": "OTA BENGA",
-      "gold": "ZOO"
+      "red": "Ota Benga",
+      "gold": "Bronx Zoo"
     },
     "tags": [
       "OTA BENGA",

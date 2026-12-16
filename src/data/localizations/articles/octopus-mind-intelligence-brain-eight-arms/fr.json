@@ -32,7 +32,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Un bras disparaît dans une fissure du récif. Ses ventouses rencontrent une surface, détectent des substances et ajustent leur prise. Un autre bras explore ailleurs, tandis que les yeux surveillent l’eau. L’étonnement ne vient pas seulement de ces actions simultanées : une grande partie du traitement nerveux se déroule hors du cerveau central. [Distributed control · 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9339708/) [Chemotactile sensing · Cell, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7605239/)"
+      "text": "Un bras disparaît dans une fissure du récif. Ses ventouses rencontrent une surface, détectent des substances et ajustent leur prise. Un autre bras explore ailleurs, tandis que les yeux surveillent l’eau. L’étonnement ne vient pas seulement de ces actions simultanées : une grande partie du traitement nerveux se déroule hors du cerveau central. [Étude de 2022 sur la coordination des bras du poulpe](https://pmc.ncbi.nlm.nih.gov/articles/PMC9339708/) [Chemotactile sensing · Cell, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7605239/)"
     },
     {
       "type": "paragraph",
@@ -44,11 +44,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le chiffre d’environ 500 millions de neurones provient d’estimations concernant le poulpe commun, Octopus vulgaris. Il ne décrit pas toutes les espèces. Une synthèse de 2022 rapporte quelque 170 millions de neurones dans le cerveau central, lobes optiques compris, et 350 millions dans le système périphérique des bras. Ces estimations arrondies expliquent le total souvent résumé à un demi-milliard. Ce nombre n’est pas une note d’intelligence. [Distributed control · 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9339708/)"
+      "text": "Le chiffre d’environ 500 millions de neurones provient d’estimations concernant le poulpe commun, Octopus vulgaris. Il ne décrit pas toutes les espèces. Une synthèse de 2022 rapporte quelque 170 millions de neurones dans le cerveau central, lobes optiques compris, et 350 millions dans le système périphérique des bras. Ces estimations arrondies expliquent le total souvent résumé à un demi-milliard. Ce nombre n’est pas une note d’intelligence. [Étude de 2022 sur la coordination des bras du poulpe](https://pmc.ncbi.nlm.nih.gov/articles/PMC9339708/)"
     },
     {
       "type": "paragraph",
-      "text": "Le cerveau central intègre les informations et participe au choix des comportements ; les volumineux lobes optiques traitent la vision. Les cordons nerveux axiaux et leurs circuits associés assurent une part importante du traitement sensoriel et moteur dans les bras. L’information circule néanmoins entre bras et cerveau. Le centre n’a pas à préciser chaque mouvement de ventouse, mais aucun bras ne constitue un animal distinct. [Distributed control · 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9339708/)"
+      "text": "Le cerveau central intègre les informations et participe au choix des comportements ; les volumineux lobes optiques traitent la vision. Les cordons nerveux axiaux et leurs circuits associés assurent une part importante du traitement sensoriel et moteur dans les bras. L’information circule néanmoins entre bras et cerveau. Le centre n’a pas à préciser chaque mouvement de ventouse, mais aucun bras ne constitue un animal distinct. [Étude de 2022 sur la coordination des bras du poulpe](https://pmc.ncbi.nlm.nih.gov/articles/PMC9339708/)"
     },
     {
       "type": "heading",
@@ -56,7 +56,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’expression « neuf cerveaux » est frappante, mais trompeuse au sens anatomique. Un cerveau central coexiste avec d’importants circuits nerveux dans huit bras. Ceux-ci ne contiennent pas huit copies miniatures du cerveau. Réactivité locale et coordination ne prouvent pas huit esprits indépendants. La vraie question porte sur l’articulation entre traitement local et commande centrale. [Distributed control · 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9339708/)"
+      "text": "L’expression « neuf cerveaux » est frappante, mais trompeuse au sens anatomique. Un cerveau central coexiste avec d’importants circuits nerveux dans huit bras. Ceux-ci ne contiennent pas huit copies miniatures du cerveau. Réactivité locale et coordination ne prouvent pas huit esprits indépendants. La vraie question porte sur l’articulation entre traitement local et commande centrale. [Étude de 2022 sur la coordination des bras du poulpe](https://pmc.ncbi.nlm.nih.gov/articles/PMC9339708/)"
     },
     {
       "type": "heading",
@@ -177,7 +177,7 @@
   ],
   "sources": [
     {
-      "label": "Distributed control · 2022",
+      "label": "Étude de 2022 sur la coordination des bras du poulpe",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9339708/"
     },
     {

@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "NVIDIA prévoit d'investir 3 milliards de dollars dans Meta dans le cadre d'une offre d'actions, parallèlement à une collaboration élargie sur Muse et sa famille de modèles d'IA. L'accord associe un engagement financier à des travaux sur l'infrastructure informatique des services de Meta. Il s'agit d'un investissement annoncé, pas de la preuve que l'opération est déjà finalisée. [Source: nvidianews.nvidia.com](https://nvidianews.nvidia.com/news/nvidia-and-meta-to-expand-collaboration-on-muse-and-muse-family-of-models-amid-robust-growth)"
+      "text": "NVIDIA prévoit d'investir 3 milliards de dollars dans Meta dans le cadre d'une offre d'actions, parallèlement à une collaboration élargie sur Muse et sa famille de modèles d'IA. L'accord associe un engagement financier à des travaux sur l'infrastructure informatique des services de Meta. Il s'agit d'un investissement annoncé, pas de la preuve que l'opération est déjà finalisée. [NVIDIA - annonce du projet d’investissement dans Meta](https://nvidianews.nvidia.com/news/nvidia-and-meta-to-expand-collaboration-on-muse-and-muse-family-of-models-amid-robust-growth)"
     },
     {
       "type": "heading",
@@ -130,7 +130,7 @@
   ],
   "sources": [
     {
-      "label": "Source: nvidianews.nvidia.com",
+      "label": "NVIDIA - annonce du projet d’investissement dans Meta",
       "url": "https://nvidianews.nvidia.com/news/nvidia-and-meta-to-expand-collaboration-on-muse-and-muse-family-of-models-amid-robust-growth"
     },
     {

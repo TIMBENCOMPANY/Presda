@@ -9,10 +9,10 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "Modèles OpenAI nouvelle génération : ce qui est confirmé en 2026",
-  "excerpt": "L’histoire du modèle de nouvelle génération d’OpenAI ne se résume plus à un vague lancement. En 2026, il s’agit de progrès confirmés en matière de raisonnement, de systèmes multimodaux, d’agents, de sécurité et d’utilité réelle.",
-  "seoTitle": "Modèle OpenAI nouvelle génération : ce qui est confirmé en 2026",
-  "description": "Un guide 2026 clair sur les modèles OpenAI de nouvelle génération, les capacités confirmées, le contexte de sécurité GPT-5, GPT-5.6, les agents et ce qui reste des spéculations.",
+  "title": "GPT-6.3 Astra dans l’API OpenAI, quelles conséquences pour les utilisateurs de ChatGPT ?",
+  "excerpt": "OpenAI a annoncé GPT-6.3 Astra dans son API le 11 décembre 2026. Que confirme cette annonce et comment vérifier la disponibilité dans ChatGPT ?",
+  "seoTitle": "GPT-6.3 Astra dans l’API OpenAI, quelles conséquences pour les utilisateurs de ChatGPT ?",
+  "description": "OpenAI a annoncé GPT-6.3 Astra dans son API le 11 décembre 2026. Que confirme cette annonce et comment vérifier la disponibilité dans ChatGPT ?",
   "keywords": [
     "Modèle OpenAI de nouvelle génération",
     "prochain modèle OpenAI",
@@ -27,7 +27,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-05-27",
-  "updatedAt": "2026-09-17",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/sam-altman-openai-next-gen-2026.webp",
     "alt": "Affiche cinématographique PRESDA de Sam Altman et OpenAI sur fond sombre"
@@ -35,15 +35,15 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Qu’a réellement annoncé OpenAI et qu’est-ce qui reste une prédiction ? Ses versions de modèles et ses publications sur la sécurité offrent des preuves plus solides que les rumeurs sur les dates de lancement. Ce guide explique l'orientation confirmée de son raisonnement, ses systèmes multimodaux et agentiques, les limites de ces affirmations et ce que les lecteurs doivent vérifier avant de choisir un modèle."
+      "text": "Dans ses notes du 11 décembre 2026, OpenAI a annoncé GPT-6.3 Astra dans son API. Les développeurs peuvent y relever le nom du modèle à rechercher dans la documentation. Pour ChatGPT, il faut vérifier la liste proposée avec son abonnement. [Notes de version des modèles OpenAI](https://help.openai.com/en/articles/9624314-model-release-notes)"
     },
     {
       "type": "paragraph",
-      "text": "Les éléments confirmés dessinent un tableau plus précis. Les documents publics d'OpenAI présentent une feuille de route pour les modèles centrée sur un raisonnement plus solide, une capacité multimodale, des tâches effectuées par des agents, des évaluations de sécurité et une utilité pratique. La société a décrit le GPT-5 comme une génération de modèles publics majeurs, tandis que ses documents de sécurité de déploiement décrivent le GPT-5.6 comme une famille de modèles plus récente avec des capacités plus fortes et des protections sur mesure. Tout ce qui va au-delà des propres annonces d'OpenAI doit être traité comme de la spéculation."
+      "text": "Un nom commercial peut recouvrir plusieurs versions. Pour comparer deux annonces, relevez l’identifiant précis du modèle, le produit concerné et la date. Chacun de ces éléments peut modifier les conditions d’accès."
     },
     {
       "type": "heading",
-      "text": "Ce qu'OpenAI a confirmé en 2026"
+      "text": "Que nous apprennent les rapports antérieurs sur GPT-5 ?"
     },
     {
       "type": "paragraph",
@@ -138,8 +138,8 @@
       "text": "Les questions utiles incluent : OpenAI a-t-il nommé le modèle ? A-t-il publié une fiche système ou une évaluation de sécurité ? Le modèle est-il disponible dans ChatGPT, l'API ou les deux ? Les capacités sont-elles décrites avec des références, des exemples ou des limites ? OpenAI a-t-il expliqué comment le modèle doit et ne doit pas être utilisé ?"
     },
     {
-      "type": "quote",
-      "text": "La prochaine génération d’IA sera définie par son utilité, mais aussi par sa preuve."
+      "type": "paragraph",
+      "text": "Prenons un outil de rédaction qui utilise un modèle OpenAI. Demandez quelle version a traité votre document et à quelle date. Un test publié plus tard peut concerner une autre version."
     },
     {
       "type": "heading",
@@ -155,6 +155,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Notes de version des modèles OpenAI",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
     {
       "label": "OpenAI : GPT-5 est là",
       "url": "https://openai.com/gpt-5/"
@@ -190,12 +194,12 @@
   ],
   "faq": [
     {
-      "question": "Quel est le modèle de nouvelle génération d’OpenAI ?",
-      "answer": "Les documents publics confirmés d'OpenAI en 2026 indiquent une direction de modèle construite autour d'un raisonnement plus solide, d'une capacité multimodale, de processus faisant intervenir des agents, d'évaluations de sécurité et d'utilité pratique. PRESDA évite de nommer de futurs modèles non annoncés à moins qu'OpenAI ne les confirme."
+      "question": "Qu’a annoncé OpenAI le 11 décembre 2026 ?",
+      "answer": "Ses notes de version annonçaient GPT-6.3 Astra dans l’API OpenAI."
     },
     {
-      "question": "OpenAI a-t-il annoncé un nouveau modèle en 2026 ?",
-      "answer": "Les documents officiels d'OpenAI devraient constituer la base factuelle de toute annonce de modèle. Jusqu'au 2 septembre 2026, les pages publiques et les documents de sécurité d'OpenAI décrivaient les informations sur les modèles liés à GPT-5 et GPT-5.6, mais les noms de modèles ou les dates de sortie non étayés ne doivent pas être traités comme confirmés."
+      "question": "Cette annonce garantit-elle l’accès avec tous les abonnements ChatGPT ?",
+      "answer": "Non. Consultez les modèles proposés dans le compte ChatGPT concerné."
     },
     {
       "question": "Qu’est-ce qui différencie les modèles d’IA de nouvelle génération ?",
@@ -211,8 +215,8 @@
     }
   ],
   "headlineHighlights": {
-    "red": "OpenAI",
-    "gold": "nouvelle génération"
+    "red": "GPT-6.3 Astra",
+    "gold": "ChatGPT"
   },
   "readingTimeMinutes": 7
 }
