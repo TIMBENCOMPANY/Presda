@@ -33,7 +33,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-03",
-  "updatedAt": "2026-10-03",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/seoul-physical-ai-robots.png",
     "alt": "Illustration éditoriale d’un boulevard futuriste de Séoul avec des robots et un bus d’apparence autonome, sans représenter des services réellement déployés"
@@ -121,7 +121,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le calendrier a déjà évolué. La stratégie initiale prévoyait un robotaxi de niveau 4 en octobre 2026 ; la notice d’août vise plutôt novembre à Sangam. Nous retenons cette échéance plus récente sans présenter le lancement comme effectué. Le niveau 4 concerne la conduite automatisée dans des conditions définies, pas la possibilité de rouler partout et par tous les temps. L’utilité dépend du périmètre réel de fonctionnement. [Séoul : stratégie annoncée le 30 janvier 2026](https://english.seoul.go.kr/mayor-oh-se-hoon-unveils-vision-for-seoul-as-a-global-leader-in-physical-ai-turning-the-city-into-a-platform-for-technology-demonstration/) [Séoul : taxis et calendrier révisé de Sangam, août 2026](https://english.seoul.go.kr/late-night-driverless-taxi-service-in-gangnam-to-expand-from-7-vehicles-to-19-expected-to-improve-nighttime-mobility-convenience/)"
+      "text": "En janvier 2026, Séoul prévoyait de lancer son premier robotaxi de niveau 4 en octobre. En août, la ville a annoncé qu’elle visait désormais novembre, dans le quartier de Sangam. Aucun des deux communiqués ne confirme la mise en service. La conduite automatisée de niveau 4 dépend de conditions précises. Pour les voyageurs, il reste donc essentiel de connaître le parcours et les horaires. [Séoul : stratégie annoncée le 30 janvier 2026](https://english.seoul.go.kr/mayor-oh-se-hoon-unveils-vision-for-seoul-as-a-global-leader-in-physical-ai-turning-the-city-into-a-platform-for-technology-demonstration/) [Séoul : taxis et calendrier révisé de Sangam, août 2026](https://english.seoul.go.kr/late-night-driverless-taxi-service-in-gangnam-to-expand-from-7-vehicles-to-19-expected-to-improve-nighttime-mobility-convenience/)"
     },
     {
       "type": "heading",
