@@ -25,7 +25,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-13",
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/mauricio-pochettino-manchester-united-crest.jpg",
     "alt": "Portrait illustré de Mauricio Pochettino près de l’écusson de Manchester United",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "United avait annoncé le départ de Carrick la veille. Dans son communiqué, le club a rappelé qu’après son retour en janvier, l’équipe avait gagné douze de ses dix-sept derniers matchs de championnat en 2025–2026 et terminé troisième. Le club a invoqué un début de saison décevant pour expliquer ce nouveau changement. [Source: www.manutd.com](https://www.manutd.com/en/news/club-statement-on-michael-carrick-departure?t=y)"
+      "text": "United avait annoncé le départ de Carrick la veille. Dans son communiqué, le club a rappelé qu’après son retour en janvier, l’équipe avait gagné douze de ses dix-sept derniers matchs de championnat en 2025–2026 et terminé troisième. Le club a invoqué un début de saison décevant pour expliquer ce nouveau changement. [Manchester United · Départ de Carrick](https://www.manutd.com/en/news/club-statement-on-michael-carrick-departure?t=y)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Pochettino a dirigé Southampton, Tottenham et Chelsea en Angleterre. Avec les Spurs, il a atteint la finale de la Ligue des champions en 2019. Il a aussi entraîné le Paris Saint-Germain avant de prendre la sélection américaine. En club, il travaillera avec ses joueurs chaque semaine, à un rythme différent de celui des rassemblements internationaux. [Source: www.skysports.com](https://www.skysports.com/football/news/13611631/mauricio-pochettino-to-manchester-united-how-uniteds-pursuit-of-former-tottenham-and-chelsea-manager-unfolded)"
+      "text": "Pochettino a dirigé Southampton, Tottenham et Chelsea en Angleterre. Avec les Spurs, il a atteint la finale de la Ligue des champions en 2019. Il a aussi entraîné le Paris Saint-Germain avant de prendre la sélection américaine. En club, il travaillera avec ses joueurs chaque semaine, à un rythme différent de celui des rassemblements internationaux. [Sky Sports · Retour de Pochettino en Angleterre](https://www.skysports.com/football/news/13611631/mauricio-pochettino-to-manchester-united-how-uniteds-pursuit-of-former-tottenham-and-chelsea-manager-unfolded)"
     },
     {
       "type": "heading",
@@ -76,11 +76,11 @@
       "url": "https://apnews.com/article/5f28d4506d3e200759024745237e6fd0"
     },
     {
-      "label": "Source: www.manutd.com",
+      "label": "Manchester United · Départ de Carrick",
       "url": "https://www.manutd.com/en/news/club-statement-on-michael-carrick-departure?t=y"
     },
     {
-      "label": "Source: www.skysports.com",
+      "label": "Sky Sports · Retour de Pochettino en Angleterre",
       "url": "https://www.skysports.com/football/news/13611631/mauricio-pochettino-to-manchester-united-how-uniteds-pursuit-of-former-tottenham-and-chelsea-manager-unfolded"
     }
   ],

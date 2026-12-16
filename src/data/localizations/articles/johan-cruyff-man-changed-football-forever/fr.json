@@ -25,7 +25,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-31",
-  "updatedAt": "2026-10-31",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/johan-cruyff-total-football-netherlands-editorial.webp",
     "alt": "Portrait éditorial représentant Johan Cruyff en maillot orange des Pays-Bas dans un stade."
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cruyff remporte trois Coupes d’Europe consécutives avec l’Ajax, en 1971, 1972 et 1973. Il gagne ensuite la compétition comme entraîneur du Barça en 1992. Ce passage du jeu à la transmission est singulier : il éprouve une philosophie offensive dans les choix d’un joueur, puis la reconstruit à travers les responsabilités d’un entraîneur. [Source: www.uefa.com](https://www.uefa.com/uefachampionsleague/news/0253-0d7ef5d2ec3e-8486433222f9-1000--cruyff-talks-final-memories-and-coaching-legacy/)"
+      "text": "Cruyff remporte trois Coupes d’Europe consécutives avec l’Ajax, en 1971, 1972 et 1973. Il gagne ensuite la compétition comme entraîneur du Barça en 1992. Ce passage du jeu à la transmission est singulier : il éprouve une philosophie offensive dans les choix d’un joueur, puis la reconstruit à travers les responsabilités d’un entraîneur. [UEFA · Cruyff, joueur et entraîneur](https://www.uefa.com/uefachampionsleague/news/0253-0d7ef5d2ec3e-8486433222f9-1000--cruyff-talks-final-memories-and-coaching-legacy/)"
     },
     {
       "type": "heading",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Face à la Suède, le 19 juin 1974, Cruyff ramène le ballon derrière sa jambe d’appui et échappe à Jan Olsson. Le célèbre crochet résume son football en miniature : suggérer une direction, comprendre la réaction adverse, puis en choisir une autre. La FIFA conserve cet épisode parmi les gestes marquants du tournoi. [Source: www.fifa.com](https://www.fifa.com/en/tournaments/mens/worldcup/articles/johan-cruyff-turn-netherlands-1974)"
+      "text": "Face à la Suède, le 19 juin 1974, Cruyff ramène le ballon derrière sa jambe d’appui et échappe à Jan Olsson. Le célèbre crochet résume son football en miniature : suggérer une direction, comprendre la réaction adverse, puis en choisir une autre. La FIFA conserve cet épisode parmi les gestes marquants du tournoi. [FIFA · Le crochet de Cruyff](https://www.fifa.com/en/tournaments/mens/worldcup/articles/johan-cruyff-turn-netherlands-1974)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Arrivé au Barça en 1973, Cruyff contribue au titre de champion d’Espagne de 1973/74. Revenu comme entraîneur en 1988, il conduit le club à quatre championnats consécutifs et à sa première Coupe d’Europe en 1992. Avec la Dream Team, l’ambition offensive devient une attente institutionnelle plutôt qu’une promesse recommencée à chaque nomination. [Source: www.fcbarcelona.com](https://www.fcbarcelona.com/en/news/1136578/40-years-since-cruyffs-arrival/amp)"
+      "text": "Arrivé au Barça en 1973, Cruyff contribue au titre de champion d’Espagne de 1973/74. Revenu comme entraîneur en 1988, il conduit le club à quatre championnats consécutifs et à sa première Coupe d’Europe en 1992. Avec la Dream Team, l’ambition offensive devient une attente institutionnelle plutôt qu’une promesse recommencée à chaque nomination. [FC Barcelona · Arrivée de Cruyff et Dream Team](https://www.fcbarcelona.com/en/news/1136578/40-years-since-cruyffs-arrival/amp)"
     },
     {
       "type": "heading",
@@ -106,11 +106,11 @@
       "url": "https://inside.fifa.com/en/news/the-watchmaker-behind-the-clockwork-oranje"
     },
     {
-      "label": "Source: www.uefa.com",
+      "label": "UEFA · Cruyff, joueur et entraîneur",
       "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d7ef5d2ec3e-8486433222f9-1000--cruyff-talks-final-memories-and-coaching-legacy/"
     },
     {
-      "label": "Source: www.fifa.com",
+      "label": "FIFA · Le crochet de Cruyff",
       "url": "https://www.fifa.com/en/tournaments/mens/worldcup/articles/johan-cruyff-turn-netherlands-1974"
     },
     {
@@ -118,7 +118,7 @@
       "url": "https://inside.fifa.com/tournaments/mens/worldcup/1974germany/news/neeskens-just-about-holds-his-nerve-2840562"
     },
     {
-      "label": "Source: www.fcbarcelona.com",
+      "label": "FC Barcelona · Arrivée de Cruyff et Dream Team",
       "url": "https://www.fcbarcelona.com/en/news/1136578/40-years-since-cruyffs-arrival/amp"
     }
   ],

@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-26",
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/lula-brazil-2026-election-editorial-illustration.webp",
     "alt": "Portrait éditorial IA de Lula devant le drapeau brésilien et le Congrès national"
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Chambre des députés brésilienne rappelle que Flávio Bolsonaro avait remporté le premier tour avec 47,03 %, contre 45,16 % pour Lula. Aucun candidat n'avait obtenu la majorité absolue des suffrages valides, d'où le second tour. La chambre présente ce renversement comme la première victoire présidentielle au second tour d'un candidat arrivé deuxième au premier. [Source: www.camara.leg.br](https://www.camara.leg.br/noticias/1313705-lula-e-reeleito-presidente-com-quase-52-dos-votos-validos-no-2o-turno)"
+      "text": "La Chambre des députés brésilienne rappelle que Flávio Bolsonaro avait remporté le premier tour avec 47,03 %, contre 45,16 % pour Lula. Aucun candidat n'avait obtenu la majorité absolue des suffrages valides, d'où le second tour. La chambre présente ce renversement comme la première victoire présidentielle au second tour d'un candidat arrivé deuxième au premier. [Chambre des députés du Brésil · Résultats électoraux](https://www.camara.leg.br/noticias/1313705-lula-e-reeleito-presidente-com-quase-52-dos-votos-validos-no-2o-turno)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Lula a déjà exercé la présidence de 2003 à 2010, puis est revenu au pouvoir en 2023. Cette nouvelle victoire prolonge une carrière qui a marqué les débats sur les politiques sociales, le développement économique et la place internationale du Brésil. Reuters décrit un quatrième mandat présidentiel inédit. Il s'agit d'un quatrième mandat au total, et non de quatre mandats sans interruption. [Source: noticias.uol.com.br](https://noticias.uol.com.br/ultimas-noticias/reuters/2026/10/25/lula-conquista-historico-4-mandato-presidencial-com-virada-inedita.htm)"
+      "text": "Lula a déjà exercé la présidence de 2003 à 2010, puis est revenu au pouvoir en 2023. Cette nouvelle victoire prolonge une carrière qui a marqué les débats sur les politiques sociales, le développement économique et la place internationale du Brésil. Reuters décrit un quatrième mandat présidentiel inédit. Il s'agit d'un quatrième mandat au total, et non de quatre mandats sans interruption. [Reuters / UOL · Victoire de Lula pour un quatrième mandat](https://noticias.uol.com.br/ultimas-noticias/reuters/2026/10/25/lula-conquista-historico-4-mandato-presidencial-com-virada-inedita.htm)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Flávio Bolsonaro n'a pas reconnu sa défaite. Reuters rapporte ce refus, et AP indique qu'il entend demander l'annulation du scrutin après une prolongation contestée du vote. Selon AP, les deux candidats avaient demandé une prolongation dans un contexte de difficultés de transport. Une objection, une démarche juridique annoncée et une décision judiciaire ne sont pas équivalentes : les sources citées n'établissent ni une annulation ni une fraude ayant modifié le résultat. [Source: www.investing.com](https://www.investing.com/news/world-news/brazil-heads-back-to-the-future-as-flavio-bolsonaro-refuses-to-recognize-lula-win-4971510) [Source: apnews.com (6)](https://apnews.com/article/0ef0b7b949fea74ff119c3f81453416b)"
+      "text": "Flávio Bolsonaro n'a pas reconnu sa défaite. Reuters rapporte ce refus, et AP indique qu'il entend demander l'annulation du scrutin après une prolongation contestée du vote. Selon AP, les deux candidats avaient demandé une prolongation dans un contexte de difficultés de transport. Une objection, une démarche juridique annoncée et une décision judiciaire ne sont pas équivalentes : les sources citées n'établissent ni une annulation ni une fraude ayant modifié le résultat. [Reuters · Réaction de Bolsonaro aux résultats](https://www.investing.com/news/world-news/brazil-heads-back-to-the-future-as-flavio-bolsonaro-refuses-to-recognize-lula-win-4971510) [Source: apnews.com (6)](https://apnews.com/article/0ef0b7b949fea74ff119c3f81453416b)"
     },
     {
       "type": "paragraph",
@@ -130,11 +130,11 @@
       "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/presidente-do-tse-anuncia-reeleicao-de-lula-e-faz-balanco-do-2o-turno-das-eleicoes-2026"
     },
     {
-      "label": "Source: www.camara.leg.br",
+      "label": "Chambre des députés du Brésil · Résultats électoraux",
       "url": "https://www.camara.leg.br/noticias/1313705-lula-e-reeleito-presidente-com-quase-52-dos-votos-validos-no-2o-turno"
     },
     {
-      "label": "Source: noticias.uol.com.br",
+      "label": "Reuters / UOL · Victoire de Lula pour un quatrième mandat",
       "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/10/25/lula-conquista-historico-4-mandato-presidencial-com-virada-inedita.htm"
     },
     {
@@ -142,7 +142,7 @@
       "url": "https://apnews.com/article/b68d2e2e315644e62de8f6839e8ddcff"
     },
     {
-      "label": "Source: www.investing.com",
+      "label": "Reuters · Réaction de Bolsonaro aux résultats",
       "url": "https://www.investing.com/news/world-news/brazil-heads-back-to-the-future-as-flavio-bolsonaro-refuses-to-recognize-lula-win-4971510"
     },
     {
