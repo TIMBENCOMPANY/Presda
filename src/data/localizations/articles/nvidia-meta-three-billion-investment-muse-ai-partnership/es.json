@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Meta presentó Muse en septiembre como un agente personal de IA accesible desde su propia interfaz y WhatsApp. Su propósito declarado va más allá de responder preguntas: puede utilizar herramientas para ejecutar tareas. Meta describe una máquina virtual segura e independiente, con navegador, como parte del sistema que permite esas acciones. [Fuente: about.fb.com (3)](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)"
+      "text": "Meta presentó Muse en septiembre como un agente personal de IA accesible desde su propia interfaz y WhatsApp. Su propósito declarado va más allá de responder preguntas: puede utilizar herramientas para ejecutar tareas. Meta describe una máquina virtual segura e independiente, con navegador, como parte del sistema que permite esas acciones. [Meta · Lanzamiento de Muse](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/)"
     },
     {
       "type": "paragraph",
@@ -77,7 +77,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En octubre, Meta presentó Muse Wonder y Wonder Full. Los modelos aportan capacidades a los productos; el agente añade interfaces, herramientas y controles. El anuncio de los modelos describe su distribución mediante productos para desarrolladores y programación, además de planes para el agente. Confundir estas capas oculta qué pretende mejorar la colaboración. [Fuente: about.fb.com (5)](https://about.fb.com/news/2026/10/introducing-muse-wonder-models/)"
+      "text": "En octubre, Meta presentó Muse Wonder y Wonder Full. Los modelos aportan capacidades a los productos; el agente añade interfaces, herramientas y controles. El anuncio de los modelos describe su distribución mediante productos para desarrolladores y programación, además de planes para el agente. Confundir estas capas oculta qué pretende mejorar la colaboración. [Meta · Modelos Muse Wonder](https://about.fb.com/news/2026/10/introducing-muse-wonder-models/)"
     },
     {
       "type": "heading",
@@ -109,7 +109,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Meta describe su infraestructura como una combinación de chips propios y socios externos, entre ellos NVIDIA, AMD y AWS. Ese contexto importa: el acuerdo no demuestra una relación exclusiva ni el abandono de los demás proyectos tecnológicos de Meta. [Fuente: about.fb.com (7)](https://about.fb.com/news/2026/06/what-is-compute-power-meta-ai-infrastructure/)"
+      "text": "Meta describe su infraestructura como una combinación de chips propios y socios externos, entre ellos NVIDIA, AMD y AWS. Ese contexto importa: el acuerdo no demuestra una relación exclusiva ni el abandono de los demás proyectos tecnológicos de Meta. [Meta · Infraestructura informática](https://about.fb.com/news/2026/06/what-is-compute-power-meta-ai-infrastructure/)"
     },
     {
       "type": "paragraph",
@@ -138,7 +138,7 @@
       "url": "https://www.investing.com/news/stock-market-news/nvidia-meta-partner-on-muse-agent-as-nvidia-invests-3-billion-4974243"
     },
     {
-      "label": "Referencia en inglés · Meta's Muse launch",
+      "label": "Meta · Lanzamiento de Muse",
       "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
     },
     {
@@ -146,7 +146,7 @@
       "url": "https://ai.meta.com/muse/"
     },
     {
-      "label": "Referencia en inglés · Meta: Muse Wonder models",
+      "label": "Meta · Modelos Muse Wonder",
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
     },
     {
@@ -154,7 +154,7 @@
       "url": "https://www.nvidia.com/en-us/glossary/ai-inference/"
     },
     {
-      "label": "Referencia en inglés · Meta: computing infrastructure",
+      "label": "Meta · Infraestructura informática",
       "url": "https://about.fb.com/news/2026/06/what-is-compute-power-meta-ai-infrastructure/"
     }
   ],

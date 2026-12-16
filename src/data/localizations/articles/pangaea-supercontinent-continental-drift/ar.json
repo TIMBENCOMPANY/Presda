@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تصف USGS منشورات ألفريد فيغنر في 1912 بأنها صياغة رئيسية للانجراف القاري. جعلت أحافير متشابهة وتكوينات صخرية متوافقة وآثار مناخ قديم فكرة الاتصال معقولة. كانت أوضاع القارات الحالية وحدها عاجزة عن تفسير بعض الروابط. [المصدر · pubs.usgs.gov (2)](https://pubs.usgs.gov/gip/dynamic/historical.html)"
+      "text": "تصف USGS منشورات ألفريد فيغنر في 1912 بأنها صياغة رئيسية للانجراف القاري. جعلت أحافير متشابهة وتكوينات صخرية متوافقة وآثار مناخ قديم فكرة الاتصال معقولة. كانت أوضاع القارات الحالية وحدها عاجزة عن تفسير بعض الروابط. [USGS · تاريخ الانجراف القاري](https://pubs.usgs.gov/gip/dynamic/historical.html)"
     },
     {
       "type": "paragraph",
@@ -123,7 +123,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تشدد USGS على حداثة القاع وبنيته وانعكاسات المجال المغناطيسي وانتشار القاع وتوزع الزلازل والبراكين. أمكن تفسير الأشرطة المغناطيسية المتناوبة على جانبي الحيود مع نشوء القشرة المحيطية وحركتها. [المصدر · pubs.usgs.gov (3)](https://pubs.usgs.gov/gip/dynamic/developing.html)"
+      "text": "تشدد USGS على حداثة القاع وبنيته وانعكاسات المجال المغناطيسي وانتشار القاع وتوزع الزلازل والبراكين. أمكن تفسير الأشرطة المغناطيسية المتناوبة على جانبي الحيود مع نشوء القشرة المحيطية وحركتها. [USGS · تطور نظرية الصفائح التكتونية](https://pubs.usgs.gov/gip/dynamic/developing.html)"
     },
     {
       "type": "subheading",
@@ -131,7 +131,7 @@
     },
     {
       "type": "paragraph",
-      "text": "الصفيحة كتلة من الغلاف الصخري قد تضم أجزاء قارية ومحيطية. لا تتطلب النظرية الحديثة أن تشق قارة منفردة طريقها عبر قاع ثابت. تنشأ مواد محيطية عند الحدود المتباعدة، فيما تستوعب حدود أخرى التقارب أو الحركة الجانبية. ويوفر ذلك إطاراً فيزيائياً أوسع. [المصدر · pubs.usgs.gov (4)](https://pubs.usgs.gov/gip/dynamic/tectonic.html)"
+      "text": "الصفيحة كتلة من الغلاف الصخري قد تضم أجزاء قارية ومحيطية. لا تتطلب النظرية الحديثة أن تشق قارة منفردة طريقها عبر قاع ثابت. تنشأ مواد محيطية عند الحدود المتباعدة، فيما تستوعب حدود أخرى التقارب أو الحركة الجانبية. ويوفر ذلك إطاراً فيزيائياً أوسع. [USGS · تعريف الصفيحة التكتونية](https://pubs.usgs.gov/gip/dynamic/tectonic.html)"
     },
     {
       "type": "paragraph",
@@ -167,7 +167,7 @@
     },
     {
       "type": "paragraph",
-      "text": "لم تكن بانجيا أول تجمع قاري. توضح USGS أن التاريخ الأقدم يُستعاد أساساً من صخور وأحافير وبنى قارية محفوظة، لأن كثيراً من القاع المحيطي القديم أُعيد تدويره. لذلك تختلف اكتمالات السجلات القديمة عن الأحواض الأحدث. [المصدر · pubs.usgs.gov (5)](https://pubs.usgs.gov/gip/dynamic/Pangaea.html)"
+      "text": "لم تكن بانجيا أول تجمع قاري. توضح USGS أن التاريخ الأقدم يُستعاد أساساً من صخور وأحافير وبنى قارية محفوظة، لأن كثيراً من القاع المحيطي القديم أُعيد تدويره. لذلك تختلف اكتمالات السجلات القديمة عن الأحواض الأحدث. [USGS · ما قبل تفكك بانجيا](https://pubs.usgs.gov/gip/dynamic/Pangaea.html)"
     },
     {
       "type": "paragraph",
@@ -192,19 +192,19 @@
       "url": "https://www.usgs.gov/faqs/what-was-pangea"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · US Geological Survey: historical perspective on continental drift",
+      "label": "USGS · تاريخ الانجراف القاري",
       "url": "https://pubs.usgs.gov/gip/dynamic/historical.html"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · US Geological Survey: developing plate-tectonic theory",
+      "label": "USGS · تطور نظرية الصفائح التكتونية",
       "url": "https://pubs.usgs.gov/gip/dynamic/developing.html"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · US Geological Survey: what a tectonic plate is",
+      "label": "USGS · تعريف الصفيحة التكتونية",
       "url": "https://pubs.usgs.gov/gip/dynamic/tectonic.html"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · US Geological Survey: before the breakup of Pangaea",
+      "label": "USGS · ما قبل تفكك بانجيا",
       "url": "https://pubs.usgs.gov/gip/dynamic/Pangaea.html"
     },
     {
