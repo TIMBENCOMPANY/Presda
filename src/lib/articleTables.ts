@@ -8123,7 +8123,7 @@ export const articleTables: Record<string, ArticleTableConfig> = {
       ],
       [
         "November 25, 2026",
-        "Scheduled Apple TV release"
+        "Apple TV release"
       ]
     ],
     "minWidthClass": "min-w-[400px]",

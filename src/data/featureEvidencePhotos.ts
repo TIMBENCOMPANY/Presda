@@ -230,7 +230,7 @@ const evidence: Partial<Record<string, EvidencePhoto>> = {
   }
 },
 "levi-mcconaughey-hollywood-films-lost-bus-warrior-kid": {
-  "afterBlock": 12,
+  "afterBlock": 7,
   "file": "careers5-levi-facts-en.png",
   "localizedFiles": {
     "en": "careers5-levi-facts-en.png",

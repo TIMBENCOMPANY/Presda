@@ -15554,7 +15554,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-11-28",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -15591,7 +15591,7 @@ export const newsNov15Articles: Article[] = [
       "BevNET’s contemporaneous reporting also discussed the round and the company’s expansion plans. It described priorities in marketing and new markets, alongside work with sales partners. The record supports a business raising resources for growth; it does not support inventing ownership percentages or projecting future profits from the fame of its founders. [BevNET, February 19, 2025: financing and expansion reporting](https://www.bevnet.com/spirits/2025/brothers-bond-bourbon-lands-7-5m-talks-global-expansion)",
       "### Why a whiskey business needs patient capital",
       "Whiskey carries a practical timing problem: stock can occupy barrels and storage before it becomes a sale. Packaging, shipping, sales support and distribution also require money. Financing can help a company build those capabilities, but does not prove that every planned market has already become profitable.",
-      "The distinction is especially useful with private companies. A funding announcement is a specific disclosed event. Annual revenue, margins and founder wealth are different questions. An engaging business story can explain the commercial model without filling those gaps with speculative rankings.",
+      "The $7.5 million in 029 Group’s February 2025 announcement went into a financing round for Brother’s Bond. To estimate either founder’s income from the business, a reader would need separate figures for compensation and any distributions to owners. [029 Group, February 20, 2025: USD 7.5 million financing](https://www.029-group.com/_files/ugd/ffd810_c17e39903efc44039eb33c26e3159e28.pdf)",
       "## From fan recognition to travel retail",
       "Hanna’s September 2026 interview discussed the brand’s travel-retail development and its 2025 partnership with Gebr. Heinemann. Airports offer an international setting where the actors’ recognition can cross national television markets. That is a distribution opportunity, not a guarantee that awareness will become repeat demand. [The Moodie Davitt Report, September 2026: Vincent Hanna interview](https://moodiedavittreport.com/interview-brothers-bond-bourbons-vincent-hanna-on-how-a-friendship-became-a-global-brand-and-what-comes-next/)",
       "On October 21, 2026, the American Whiskey Association announced Brother’s Bond’s membership and Hanna’s appointment to its board. The statement also listed a portfolio extending across bourbon expressions and American blended rye. It is a concrete recent development in the company’s industry presence, rather than a claim that the association has certified its commercial success. [American Whiskey Association, October 21, 2026: membership and Hanna board appointment](https://american-whiskey.org/news/brothers-bond-joins-the-american-whiskey-association-vincent-hanna-joins-board-of-directors/)",
@@ -15957,7 +15957,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-11-27",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -16017,7 +16017,7 @@ export const newsNov15Articles: Article[] = [
       "The award also created an obvious temptation to rewrite every earlier hardship as preparation for triumph. That is an attractive dramatic shape, but it is not a factual explanation. Addiction, legal trouble and damaged professional relationships were not necessary steps toward an Oscar. The achievement lies in rebuilding a life and a working career despite those difficulties, not in suggesting that the difficulties were fortunate or useful.",
       "## The comeback is larger than its ending",
       "Downey’s record contains an early Oscar nomination, imprisonment, further setbacks, a return through smaller and larger productions, years of franchise work and finally a supporting Oscar. Keeping those stages distinct preserves the scale of the change. It also makes the story less dependent on a misleading overnight transformation: the career that reached the Academy stage in 2024 had been rebuilt over many years.",
-      "The lasting lesson is not that everyone can reproduce a famous actor’s opportunities. It is that a person should not be reduced permanently to the worst period of a life, and that professional success is not the only form of recovery worth recognizing. Downey’s Oscar is a documented cinematic achievement. His public story of rebuilding deserves to be told with the same care for people and facts as the films that made the comeback visible."
+      "The Academy recognised Downey’s supporting role in Oppenheimer in 2024. His account of recovery belongs to a different timeline. He dates his sobriety to 2003, more than two decades before that ceremony. [Academy, March 10, 2024: supporting actor winner](https://www.oscars.org/oscars/ceremonies/2024) [The Standard: Downey’s account of sobriety since 2003](https://www.standard.co.uk/showbiz/my-six-drugfree-years-feel-like-a-lifetime-says-robert-downey-jr-6524387.html)"
     ],
     "references": [
       {
@@ -18918,7 +18918,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-25",
-    "lastUpdated": "2026-11-25",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -18964,7 +18964,7 @@ export const newsNov15Articles: Article[] = [
       "Travolta was not the only opening-night recipient. The official programme also named Maria de Medeiros, Stephen Frears, Mike Newell and Margarethe von Trotta, and local coverage recorded the presentations. The list places an American screen celebrity alongside performers and filmmakers with different careers. It is another reason not to describe the evening as a single winner defeating a field of acting nominees. These honors can be shared across a programme without becoming a ranking of all the artists’ achievements. [Torino Film Festival: official 2026 programme](https://torinofilmfest.org/tt-contenuto/uploads/programma/26/TFF_2026_web.pdf) [Torino Oggi, November 24, 2026: opening ceremony and award recipients](https://www.torinoggi.it/2026/11/24/sommario/ristoblog-acqua-hydra/leggi-notizia/argomenti/cultura-e-spettacoli-7/articolo/torino-film-festival-da-john-travolta-a-giovanna-mezzogiorno-parata-di-stelle-apre-la-44esima-ediz.html)",
       "For readers planning what to watch, that distinction is useful. A competitive award directs attention to a particular recent film or role; a career honor opens a route through decades of work, including experiments and changes of medium. The Turin context makes both approaches available at once: an established actor receives recognition while a new directing project gives the audience something specific to investigate now. The result is more informative than a headline that merely declares him a legend.",
       "## How to revisit a career without turning it into a slogan",
-      "The most rewarding way to approach the honor is to watch across contrasts: the restless ambition of Saturday Night Fever, the stylization of Grease, the criminal casualness of Pulp Fiction and the comic poise of Get Shorty. No single label, whether dancer, action star or comeback actor, covers all of those choices. A career award is an invitation to notice the differences as well as the familiar star image.",
+      "Seventeen years separate Travolta’s two nominations for leading actor. The Academy listed Saturday Night Fever at the 1978 ceremony and Pulp Fiction in 1995. The same category took in both a Brooklyn dancer and a Los Angeles hitman. [Academy: 1978 ceremony and Saturday Night Fever nomination](https://www.oscars.org/oscars/ceremonies/1978) [Academy: 1995 ceremony and Pulp Fiction nomination](https://www.oscars.org/oscars/ceremonies/1995)",
       "PRESDA’s related coverage explores other ways screen careers develop: [Keanu Reeves and ARCH Motorcycle](/articles/keanu-reeves-arch-motorcycle-gard-hollinger-business/) examines a venture beyond acting, while [Levi McConaughey’s early film roles](/articles/levi-mcconaughey-hollywood-films-lost-bus-warrior-kid/) concerns a career beginning. Travolta’s Turin appearance sits at a different point, where a substantial body of work and a new creative role can share the same evening."
     ],
     "references": [
@@ -24111,47 +24111,38 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "547",
     "slug": "levi-mcconaughey-hollywood-films-lost-bus-warrior-kid",
-    "title": "LEVI MCCONAUGHEY: MATTHEW MCCONAUGHEY’S SON STEPS INTO THE HOLLYWOOD SPOTLIGHT",
-    "seoTitle": "Levi McConaughey: from The Lost Bus to Way of the Warrior Kid",
-    "metaDescription": "Levi McConaughey’s early acting career spans The Lost Bus and Way of the Warrior Kid. The verified credits, release dates and context behind his Hollywood spotlight.",
-    "excerpt": "Levi McConaughey’s early acting career spans The Lost Bus and Way of the Warrior Kid. The verified credits, release dates and context behind his Hollywood spotlight.",
+    "title": "Levi McConaughey plays Kenny in Way of the Warrior Kid",
+    "seoTitle": "Levi McConaughey plays Kenny in Way of the Warrior Kid",
+    "metaDescription": "Levi McConaughey played his father’s on-screen son in The Lost Bus. His second film puts him in the school story of Marc, played by Jude Hill.",
+    "excerpt": "Levi McConaughey played his father’s on-screen son in The Lost Bus. His second film puts him in the school story of Marc, played by Jude Hill.",
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/levi-mcconaughey-hollywood-films-lost-bus-warrior-kid.jpg",
     "coverAlt": "Supplied original hero of Levi and Matthew McConaughey with a film-festival backdrop, not verified as photography from the November 2026 premiere",
     "headlineHighlights": {
-      "red": "LEVI MCCONAUGHEY",
-      "gold": "HOLLYWOOD SPOTLIGHT"
+      "red": "Levi McConaughey",
+      "gold": "Kenny"
     },
     "tags": [
       "LEVI MCCONAUGHEY",
       "Paparazzi"
     ],
     "content": [
-      "Levi McConaughey is entering Hollywood with a famous surname, but his early career is now defined by something more tangible: released screen work and another film on the way. The 18-year-old son of Matthew McConaughey and Camila Alves attended the Los Angeles premiere of Way of the Warrior Kid on November 19, 2026, according to PEOPLE’s report the following morning. [PEOPLE: November 19 premiere appearance, reported November 20](https://people.com/matthew-mcconaughey-children-livingston-and-vida-support-brother-levi-at-way-of-the-warrior-kid-premiere-12266745)",
-      "The appearance comes after his supporting performance in The Lost Bus, released in 2025. Apple lists him in the cast of Way of the Warrior Kid, which is scheduled to arrive globally on Apple TV on November 25. That makes the current moment a second step in a screen career, with a public premiere preceding the new film’s general availability. [Apple: Way of the Warrior Kid trailer and November 25 release](https://www.apple.com/tv-pr/news/2026/10/apple-original-films-unveils-way-of-the-warrior-kid-trailer/)",
+      "Levi McConaughey plays Kenny in Way of the Warrior Kid. Apple TV lists Jude Hill as Marc, the schoolboy at the centre of the story, and Chris Pratt as his uncle Jake. Those credits put McConaughey in the supporting cast. [Apple TV, cast and characters](https://tv.apple.com/us/collection/cast--crew/uts.col.CastAndCrew.umc.cmc.21vzhs44oeejdkoxenkcdmre0)",
+      "The film reached Apple TV on November 25, 2026, six days after its Los Angeles premiere. A year earlier, audiences had seen Levi alongside his father Matthew McConaughey in The Lost Bus. [Apple: November 20 premiere announcement and November 25 release](https://www.apple.com/tv-pr/news/2026/11/apple-original-films-celebrates-the-world-premiere-of-way-of-the-warrior-kid/) [Apple: The Lost Bus premiere at TIFF, September 2025](https://www.apple.com/tv-pr/news/2025/09/apple-original-films-celebrates-the-world-premiere-of-the-lost-bus-at-the-toronto-international-film-festival/)",
       "[[CAREERS5_547]]",
-      "## Two films, two different kinds of spotlight",
+      "## The Lost Bus and a father-son casting choice",
       "The Lost Bus brought Levi into a production led by his father and America Ferrera, with Paul Greengrass directing. Apple’s September 2025 premiere announcement names him among the supporting cast who attended the Toronto International Film Festival. The film reached select cinemas on September 19 and Apple’s streaming service on October 3 that year. Those are release milestones, separate from the dates a young actor first joins a production. [Apple: The Lost Bus premiere at TIFF, September 2025](https://www.apple.com/tv-pr/news/2025/09/apple-original-films-celebrates-the-world-premiere-of-the-lost-bus-at-the-toronto-international-film-festival/)",
-      "In its contemporary review, the Associated Press identified Levi as Matthew McConaughey’s actual son playing his character’s teenage son, and described the performance as small but effective. That is a specific critical assessment of a supporting role, not evidence of a major lead or a completed artistic identity. For a new actor, even a brief part provides a first public piece of work that can be assessed beyond family resemblance. [AP: contemporary review of The Lost Bus and Levi’s supporting performance](https://apnews.com/article/18471922ec0515e5e6382b2703e9d720)",
-      "### A premiere is not the streaming launch",
-      "Apple’s November 20 premiere announcement confirms Levi among the cast attending the previous evening’s event at AMC The Grove in Los Angeles. It separately specifies November 25 for the global streaming debut. A red-carpet appearance therefore marks the presentation of the new work, while the wider audience must still wait for its release. [Apple: November 20 premiere announcement and November 25 release](https://www.apple.com/tv-pr/news/2026/11/apple-original-films-celebrates-the-world-premiere-of-way-of-the-warrior-kid/)",
-      "The distinction is useful for anyone following an emerging performer. Casting is an employment announcement; a premiere is a public presentation; a theatrical opening and a streaming launch are distribution events. They can occur years apart and in a different order across projects. Levi’s short filmography already shows why a career should be reconstructed from all those stages, rather than one old headline.",
-      "## What Way of the Warrior Kid actually promises",
-      "Apple describes the new film as an adaptation of Jocko Willink’s novel, directed by McG from a screenplay by Will Staples. Jude Hill plays Marc, a boy struggling with bullying and confidence; Chris Pratt plays his uncle Jake, a Navy SEAL recovering from injury. Linda Cardellini plays Marc’s mother. Levi is included in the supporting cast, not identified as the central child protagonist. [Apple: Way of the Warrior Kid trailer and November 25 release](https://www.apple.com/tv-pr/news/2026/10/apple-original-films-unveils-way-of-the-warrior-kid-trailer/)",
-      "The publisher’s premise focuses on resilience and personal discipline rather than simply teaching a child to fight. That gives the film a different framework from the wildfire survival drama of The Lost Bus. It does not, however, establish the size of Levi’s part or how audiences will respond to it. This is a career profile based on credits and announcements, not a review of his unreleased performance.",
-      "## The advantages and pressures of a recognizable name",
-      "A famous parent makes a new actor instantly newsworthy. The same visibility also encourages an unusually early verdict: either a presumed natural successor or someone assumed to be trading entirely on family access. Neither conclusion can be settled by a red-carpet photograph. The professional record remains more modest and more useful: two credited productions, one already released and the next approaching its streaming launch.",
-      "Matthew has offered his own account of how that first opportunity developed. PEOPLE reported his statement at the 2025 Toronto festival that he withheld Levi’s surname when putting him forward for consideration in The Lost Bus. It is an attributed account from a parent involved in the film, not independent proof that an audition eliminated every advantage associated with the family. [PEOPLE: Matthew McConaughey’s account of the audition process](https://people.com/matthew-mcconaughey-son-levi-last-name-audition-lost-bus-toronto-film-festival-11803365)",
-      "The meaningful question is therefore what the younger McConaughey does with an opening, not whether a surname alone can predict a career. Acting alongside established performers creates opportunities to learn working methods; it also exposes the work to comparison. Longevity will require choices and performances that have not happened yet. It would be premature to invent future contracts, earnings or guaranteed stardom.",
-      "## Family support without a manufactured private story",
-      "The November premiere coverage describes a public family appearance supporting Levi’s next film. That can be reported without expanding into the private lives of his younger siblings or assigning feelings to people from a single photograph. At 18, Levi is becoming a public performer in his own right; the relevant developments are his work and the occasions on which he presents it. [PEOPLE: November 19 premiere appearance, reported November 20](https://people.com/matthew-mcconaughey-children-livingston-and-vida-support-brother-levi-at-way-of-the-warrior-kid-premiere-12266745)",
-      "PRESDA’s [profile of Ouarzazate’s filmmaking industry](/articles/ouarzazate-morocco-africas-hollywood/) provides a different view of the work and production systems behind screen entertainment. For Levi, the next concrete milestone is November 25. Until that release, the clearest account is also the most interesting: a young actor moving from a small role beside his father into a separate ensemble, with the larger career still to be built."
+      "In The Lost Bus, the family connection is part of the casting. Levi plays the teenage son of Matthew’s character. The Associated Press singled out the effectiveness of his brief performance in its review. [AP: contemporary review of The Lost Bus and Levi’s supporting performance](https://apnews.com/article/18471922ec0515e5e6382b2703e9d720)",
+      "## Two dates for one film",
+      "The November 19 photographs come from AMC The Grove in Los Angeles. Apple published the premiere announcement the following day. The streaming date on the same announcement refers to when viewers could watch from home. [Apple: November 20 premiere announcement and November 25 release](https://www.apple.com/tv-pr/news/2026/11/apple-original-films-celebrates-the-world-premiere-of-way-of-the-warrior-kid/)",
+      "## The story behind the cast list",
+      "McG directed the adaptation of Jocko Willink’s novel from a screenplay by Will Staples. Marc struggles with bullying as he approaches high school. Jake, recovering from an injury, becomes his mentor. Linda Cardellini plays Sarah. [Apple: Way of the Warrior Kid trailer and November 25 release](https://www.apple.com/tv-pr/news/2026/10/apple-original-films-unveils-way-of-the-warrior-kid-trailer/) [Apple TV, cast and characters](https://tv.apple.com/us/collection/cast--crew/uts.col.CastAndCrew.umc.cmc.21vzhs44oeejdkoxenkcdmre0)"
     ],
     "references": [
       {
@@ -24163,43 +24154,22 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.apple.com/tv-pr/news/2025/09/apple-original-films-celebrates-the-world-premiere-of-the-lost-bus-at-the-toronto-international-film-festival/"
       },
       {
-        "name": "PEOPLE: November 19 premiere appearance, reported November 20",
-        "url": "https://people.com/matthew-mcconaughey-children-livingston-and-vida-support-brother-levi-at-way-of-the-warrior-kid-premiere-12266745"
-      },
-      {
         "name": "AP: contemporary review of The Lost Bus and Levi’s supporting performance",
         "url": "https://apnews.com/article/18471922ec0515e5e6382b2703e9d720"
       },
       {
-        "name": "PEOPLE: Matthew McConaughey’s account of the audition process",
-        "url": "https://people.com/matthew-mcconaughey-son-levi-last-name-audition-lost-bus-toronto-film-festival-11803365"
-      },
-      {
         "name": "Apple: November 20 premiere announcement and November 25 release",
         "url": "https://www.apple.com/tv-pr/news/2026/11/apple-original-films-celebrates-the-world-premiere-of-way-of-the-warrior-kid/"
+      },
+      {
+        "name": "Apple TV, cast and characters",
+        "url": "https://tv.apple.com/us/collection/cast--crew/uts.col.CastAndCrew.umc.cmc.21vzhs44oeejdkoxenkcdmre0"
       }
     ],
     "relatedSlugs": [
       "ouarzazate-morocco-africas-hollywood"
     ],
-    "faq": [
-      {
-        "question": "Who are Levi McConaughey’s parents?",
-        "answer": "He is the son of actor Matthew McConaughey and Camila Alves. Contemporary November 2026 premiere coverage identifies him as 18."
-      },
-      {
-        "question": "What was Levi McConaughey’s released acting debut?",
-        "answer": "The Lost Bus, released in 2025, preceded Way of the Warrior Kid. The new film’s November 2026 premiere and streaming release mark a later step in his career."
-      },
-      {
-        "question": "Is Levi the lead in Way of the Warrior Kid?",
-        "answer": "Apple names him in the supporting cast. Jude Hill plays Marc, the central child character, alongside Chris Pratt and Linda Cardellini."
-      },
-      {
-        "question": "When is Way of the Warrior Kid released?",
-        "answer": "Apple’s October 27 announcement schedules its global Apple TV debut for November 25, 2026. The November 19 premiere was a separate event."
-      }
-    ],
+    "faq": [],
     "readingTime": "6 min read"
   },
   {
@@ -24588,7 +24558,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -24620,7 +24590,7 @@ export const newsNov15Articles: Article[] = [
       "The musical influence of family is a recurring theme in popular culture, but each story has its own evidence. PRESDA’s [account of Michael Jackson’s life and musical legacy](/articles/michael-jackson-life-music-legacy-king-of-pop/) explores a different performing-family history. Hernandez’s importance here is established by his own interview and his son’s tribute, rather than by comparisons of fame or commercial success.",
       "## What is confirmed, and what remains private",
       "The confirmed news is that Mars publicly mourned Hernandez on November 19 and that his father was reported to have died at 74. The testimony about their musical relationship spans an older interview and the current tribute. The precise death date, medical circumstances and any private arrangements should remain separate from those established facts. [Us Weekly: reported death at 74, November 19](https://www.usmagazine.com/celebrity-news/news/bruno-mars-announces-father-peter-hernandezs-death-at-74/)",
-      "Remembering Hernandez as a working musician gives the announcement its fuller context. Before the international stages, there was a family show in Hawaii and a father passing on a love of performing. That is the legacy Mars chose to emphasize in a farewell that deserves to be reported with both clarity and restraint."
+      "For his farewell, Mars chose a black-and-white photograph of the two embracing. In the caption he remembered his father as the man who taught him music and raised six children. [ABC News: November 19 tribute and the singer’s own words](https://abcnews.com/amp/GMA/Culture/bruno-mars-remembers-late-father-musical-lessons-passed/story?id=138303867)"
     ],
     "references": [
       {
@@ -24673,7 +24643,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -24701,11 +24671,11 @@ export const newsNov15Articles: Article[] = [
       "A negotiated arrangement can address immediate support while other matters remain open. California Courts’ public guidance explains that parents who agree on child support can ask to make their agreement a court order. The guidance also distinguishes an agreement between parents from the court process that gives it formal effect. This is general procedural context, not additional evidence about Brown’s particular filings. [California Courts: preparing a child-support agreement](https://selfhelp.courts.ca.gov/request-for-order/child-support/prepare-agreement)",
       "The same court system treats custody decisions and financial support as related but distinct issues. Its guidance discusses decision-making about a child’s life separately from support and additional expenses. A reported agreement on a monthly payment therefore should not be read as proof of a final custody outcome. The sources cited here do not establish such an outcome. [California Courts: custody and support agreements](https://selfhelp.courts.ca.gov/propose-and-negotiate-custody-and-support-agreements)",
       "## What the December talks could change",
-      "The next reported step is a voluntary settlement conference in December. It may provide an opportunity to resolve outstanding issues, but an expected discussion is not a guaranteed settlement. The precise outcome, any replacement payment amount and the ultimate custody arrangements remain matters for the parties and the court process. [Law Commentary: temporary terms and December conference](https://www.lawcommentary.com/articles/chris-brown-diamond-brown-12000-child-support-agreement)",
+      "In November, Law Commentary reported that a voluntary settlement conference was scheduled for December. That report describes the plan for the meeting and gives no outcome. [Law Commentary: temporary terms and December conference](https://www.lawcommentary.com/articles/chris-brown-diamond-brown-12000-child-support-agreement)",
       "That leaves a clear distinction for readers: the current payment terms are reported; a future comprehensive deal is not. Claims about what either side will win, or what a judge will eventually decide, would go beyond the available information. This article does not adopt disputed social-media allegations as findings of fact.",
       "## Covering the public case without confusing the families",
       "The reported arrangement concerns Lovely and Diamond Brown. The supplied courtroom-themed hero is an editorial composite, not a photograph from a hearing. Its child inset has not been authenticated as Lovely and should not be used to identify the child involved. Financial reporting does not require disclosing a minor’s private routine or turning an illustrative image into evidence.",
-      "Celebrity headlines often bring family life into the same frame as professional success. PRESDA’s [profile of Rihanna’s music and beauty businesses](/articles/rihanna-barbados-music-fenty-beauty-empire/) addresses that public-career sphere from a different angle. Here the useful news remains specific: a documented, temporary support arrangement, with recurring payments, retroactive support and legal costs kept distinct."
+      "The $12,000 figure covers one month under the November 18 arrangement. Multiplying it by twelve would assume the terms held for a full year, something the temporary agreement did not establish. [Billboard: November 18 temporary agreement in legal filings](https://www.billboard.com/business/legal/chris-brown-to-increase-child-support-to-ex-diamond-1236385727/) [PEOPLE: November 19 court-document reporting](https://people.com/chris-brown-ordered-to-pay-12k-a-month-in-child-support-to-ex-diamond-brown-12264990)"
     ],
     "references": [
       {
@@ -24762,7 +24732,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -24793,7 +24763,7 @@ export const newsNov15Articles: Article[] = [
       "That sequence has limits as evidence. A photograph shows a moment, not the full state of a private relationship. Public affection can be reported directly without treating it as proof that every earlier rumour was true or false. The available material supports the kiss and the shared evening; it does not supply a reliable forecast of what comes next.",
       "## What the images do, and do not, document",
       "The dated photographs referenced by PEOPLE and Vogue are the reporting evidence for the event. The hero supplied for this PRESDA article is presented as an editorial illustration, not authenticated as one of those November 18 photographs. Its caption makes that distinction so that the visual treatment does not acquire a false documentary claim. [PEOPLE: November 19 report, syndicated on Yahoo](https://nz.news.yahoo.com/kylie-jenner-timoth-e-chalamet-103748824.html)",
-      "The news is therefore specific and complete on its own terms: Jenner and Chalamet attended the Lakers’ home game against Utah and were photographed kissing courtside. The calendar, venue and result are verifiable; the pair’s private intentions are not part of the announcement. A public date night can be covered engagingly without turning a familiar gesture into a promise the couple never made."
+      "The photographs appeared in PEOPLE’s November 19 coverage. The NBA records the game under November 18, the night Utah beat the Lakers 109–97 in Los Angeles. [PEOPLE: November 19 report, syndicated on Yahoo](https://nz.news.yahoo.com/kylie-jenner-timoth-e-chalamet-103748824.html) [NBA: official November 18 game record](https://www.nba.com/game/0022600268?resume=true)"
     ],
     "references": [
       {
@@ -29180,7 +29150,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-17",
-    "lastUpdated": "2026-11-17",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -29220,7 +29190,7 @@ export const newsNov15Articles: Article[] = [
       "Bond has changed actors across multiple decades while remaining recognisable as a series. Putting a new actor in the role gives the filmmakers an opportunity to choose how closely a new interpretation follows the preceding one. The setting, the relationships and the way the film treats intelligence work will matter as much as the person wearing the tuxedo. The creative changes named by Amazon MGM make the next production a milestone even before those choices are visible. The announcement tells us who has been entrusted with making them. More specific conclusions should follow the next pieces of evidence, not precede them. [Amazon MGM Studios casting announcement, November 16, 2026](https://www.aboutamazon.com/news/entertainment/james-bond-robert-pattinson-cast-amazon-mgm-film) [Amazon MGM Studios screenwriter announcement](https://www.aboutamazon.com/news/entertainment/amazon-mgm-studios-james-bond-screenwriter-steven-knight) [Official James Bond website](https://www.007.com/)",
       "## How to read the milestones in order",
       "The studio’s separate announcements show how the public record accumulated. Reporting on the 2025 arrangement described who would have creative control. The production and writing announcements established the people developing the film. The November 2026 release added the performer who will play the lead. Taken together, these dates let a reader reconstruct the project so far without treating every piece of reporting as a production milestone. [Amazon MGM Studios casting announcement, November 16, 2026](https://www.aboutamazon.com/news/entertainment/james-bond-robert-pattinson-cast-amazon-mgm-film) [Amazon MGM Studios screenwriter announcement](https://www.aboutamazon.com/news/entertainment/amazon-mgm-studios-james-bond-screenwriter-steven-knight)",
-      "The distinction also matters when talking about the film in a year when the actor has work elsewhere. A statement about Pattinson’s work on a different film can be verified for that production. It does not establish how Bond will be scheduled or what sets will be used. The fact that studios can announce a cast member before offering a release date is particularly important here. The statement has value for what it actually confirms. [Amazon MGM Studios casting announcement, November 16, 2026](https://www.aboutamazon.com/news/entertainment/james-bond-robert-pattinson-cast-amazon-mgm-film) [Associated Press reporting on the casting](https://apnews.com/article/4545b257a9924895a69623332db50c97)"
+      "The November 16 announcement names Robert Pattinson as Bond, Denis Villeneuve as director and Steven Knight as screenwriter. It assigns no release date to their film. The reference to Dune: Part Three in Pattinson’s biography concerns a separate Villeneuve production. [Amazon MGM Studios casting announcement, November 16, 2026](https://www.aboutamazon.com/news/entertainment/james-bond-robert-pattinson-cast-amazon-mgm-film) [Associated Press reporting on the casting](https://apnews.com/article/4545b257a9924895a69623332db50c97)"
     ],
     "references": [
       {

@@ -279,7 +279,7 @@ export const currentNewsNov13Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-13",
-    "lastUpdated": "2026-11-13",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -302,7 +302,7 @@ export const currentNewsNov13Articles: Article[] = [
       "## The film behind the premiere",
       "Universal Pictures lists November 25, 2026, as the film’s U.S. theatrical release date. The studio’s materials feature Grande alongside Ben Stiller and Robert De Niro. The Beacon Theatre screening was the world premiere, ahead of the date listed for general theatrical release. [Universal Pictures: U.S. release and cast](https://www.universalpictures.com/movies/focker-in-law/home/)",
       "## The public record of a premiere",
-      "The event photographs establish who attended and where they posed. The timeline is separate from the couple’s private plans. Our coverage of [Katy Perry and Justin Trudeau](/articles/katy-perry-and-justin-trudeau-spark-global-speculation/) also traces how public sightings become entertainment news."
+      "Vogue dates the photographs to November 11 at New York’s Beacon Theatre. Universal lists November 25 for the US theatrical release. The two weeks between those dates separate the premiere guests’ first look from the public opening. [Vogue: Premiere photographs and fashion reporting](https://www.vogue.com/article/ariana-grande-ricky-alvarez-red-carpet-debut-2026-11-12) [Universal Pictures: U.S. release and cast](https://www.universalpictures.com/movies/focker-in-law/home/)"
     ],
     "references": [
       {

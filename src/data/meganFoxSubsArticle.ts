@@ -10,7 +10,7 @@ export const meganFoxSubsArticle: Article = {
   "category": "Paparazzi",
   "schemaType": "NewsArticle",
   "date": "2026-10-10",
-  "lastUpdated": "2026-10-10",
+  "lastUpdated": "2026-12-17",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "5 min read",
@@ -49,7 +49,7 @@ export const meganFoxSubsArticle: Article = {
   "PRESDA analysis: the partnership illustrates a shift from selling access to a celebrity’s content toward sharing in the infrastructure that distributes it. Subscription income and equity are separate: one depends on fan payments, the other on the value and terms of ownership. Neither can be calculated from publicity alone.",
   "The opportunity also carries obligations. A sustained service needs reliable access, clear billing, secure handling of personal data and content that meets subscribers’ expectations. Whether this partnership becomes a durable business will depend on retention and execution, rather than the intensity of its first day online.",
   "## Editorial verification and image disclosure",
-  "Reporting checked October 10, 2026. The company announcement is a primary source for the partnership; independent coverage provides context, while the traffic claim remains attributed. No valuation, revenue, equity percentage or guaranteed earnings is asserted. The hero is an original PRESDA subscription-business graphic, not a photograph of Fox, promotional material or subscriber content.",
+  "Subs.com announced the ownership deal on October 9. The launch traffic figure comes from press reporting and gives no measure of paid subscriptions. The lead illustration depicts the subscription business and does not show Fox or subscriber material. [Subs.com: October 9 co-ownership announcement via PR Newswire](https://www.prnewswire.com/news-releases/megan-fox-becomes-co-owner-of-subscom-and-launches-official-page-302904954.html) [Page Six: original launch-traffic report, October 9](https://pagesix.com/2026/10/09/celebrity-news/megan-fox-launches-exclusive-paid-content-site-with-onlyfans-founder-see-the-steamy-new-images-for-subs/)",
   "For more reporting on celebrity careers and public appearances, read [PRESDA’s PAPARAZI coverage](/category/paparazzi/) and [Anne Hathaway at the Verity premiere](/articles/anne-hathaway-baby-bump-verity-premiere-2026/)."
 ],
   "faq": [
