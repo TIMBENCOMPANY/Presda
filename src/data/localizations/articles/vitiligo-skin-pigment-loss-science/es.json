@@ -12,8 +12,8 @@
   "title": "Vitíligo: por qué algunas zonas de piel pierden color",
   "seoTitle": "Vitíligo: causas de la despigmentación y tratamientos",
   "seoTitleAbsolute": true,
-  "description": "Qué ocurre con los melanocitos, por qué el vitíligo no se contagia y qué pueden lograr los tratamientos, con autorizaciones estadounidenses verificadas en 2026.",
-  "excerpt": "Qué ocurre con los melanocitos, por qué el vitíligo no se contagia y qué pueden lograr los tratamientos, con autorizaciones estadounidenses verificadas en 2026.",
+  "description": "Cómo afecta el vitíligo a la pigmentación, cómo se mide la repigmentación facial en los ensayos y qué tratamientos se han autorizado en Estados Unidos.",
+  "excerpt": "Cómo afecta el vitíligo a la pigmentación, cómo se mide la repigmentación facial en los ensayos y qué tratamientos se han autorizado en Estados Unidos.",
   "headlineHighlights": {
     "red": "Vitíligo",
     "gold": "pierden color"
@@ -22,11 +22,11 @@
     "Vitíligo",
     "pierden color"
   ],
-  "searchIntent": "Qué ocurre con los melanocitos, por qué el vitíligo no se contagia y qué pueden lograr los tratamientos, con autorizaciones estadounidenses verificadas en 2026.",
+  "searchIntent": "Cómo afecta el vitíligo a la pigmentación, cómo se mide la repigmentación facial en los ensayos y qué tratamientos se han autorizado en Estados Unidos.",
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/vitiligo-skin-pigment-loss-science.jpg",
     "alt": "Retrato editorial con IA de una mujer imaginaria con zonas de piel despigmentada",
@@ -171,7 +171,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Según la FDA, en los dos ensayos fundamentales alrededor del 30% de participantes tratados logró a las 24 semanas una mejora de al menos el 75% en el índice facial F-VASI, frente a alrededor del 10% con la crema de comparación. No significa que se curara el 75% de pacientes o que recuperaran el 75% del pigmento corporal. [FDA, indicación de la crema de ruxolitinib](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older) [Fuente · doi.org](https://doi.org/10.1056/NEJMoa2118828)"
+      "text": "En la semana 24 se contó cuántos participantes habían mejorado al menos un 75 % en una escala de gravedad del vitíligo facial. En TRuE-V1 alcanzaron ese umbral el 29,8 % con crema de ruxolitinib y el 7,4 % con la base de la crema sin principio activo. En TRuE-V2 las cifras fueron del 30,9 % y el 11,4 %, respectivamente. El umbral del 75 % mide el cambio en la puntuación facial y no equivale a una tasa de curación. [Fuente · doi.org](https://doi.org/10.1056/NEJMoa2118828)"
     },
     {
       "type": "subheading",

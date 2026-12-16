@@ -3,8 +3,8 @@ import type { Article } from "@/data/articles";
 export const plasticSurgeryArticle: Article = {
   "id": "231",
   "slug": "plastic-surgery-revolution-beauty-at-any-cost",
-  "title": "THE PLASTIC SURGERY REVOLUTION: BEAUTY AT ANY COST",
-  "seoTitle": "Plastic Surgery in 2026: ISAPS Data, Benefits and Risks",
+  "title": "Cosmetic surgery: how to read the global figures and weigh the risks",
+  "seoTitle": "Cosmetic surgery: how to read the global figures and weigh the risks",
   "metaDescription": "An evidence-based investigation of cosmetic surgery, social media, satisfaction, medical tourism and procedure-specific risks, using the ISAPS 2025 survey.",
   "excerpt": "An evidence-based investigation of cosmetic surgery, social media, satisfaction, medical tourism and procedure-specific risks, using the ISAPS 2025 survey.",
   "category": "Lifestyle",
@@ -15,8 +15,8 @@ export const plasticSurgeryArticle: Article = {
   "status": "published",
   "readingTime": "14 min read",
   "headlineHighlights": {
-    "red": "PLASTIC SURGERY",
-    "gold": "BEAUTY"
+    "red": "Cosmetic surgery",
+    "gold": "risks"
   },
   "coverImage": "/articles/plastic-surgery-clinic-ai-editorial-illustration.png",
   "coverAlt": "AI-generated editorial illustration of cosmetic injections in a modern clinic, not a photograph of an actual patient or a demonstration of recommended technique",
@@ -28,8 +28,8 @@ export const plasticSurgeryArticle: Article = {
     "Medical tourism"
   ],
   "content": [
-    "Cosmetic surgery changes anatomy to alter appearance; non-surgical aesthetic treatments change features without an operation. Neither is a promise of happiness. In 2026, their appeal sits at the intersection of personal agency, medical capability and an increasingly commercial culture of looking better. The essential question is whether the choice is informed, proportionate and genuinely the patient’s own.",
-    "The scale is striking. The newly released ISAPS survey estimates more than 35 million procedures performed by plastic surgeons in 2025. Behind that aggregate are people seeking modest changes, major transformations, relief from longstanding discomfort or a sense that their reflection better fits their identity. There are also patients who experience complications, disappointment or pressure to keep changing. Both realities deserve attention without turning ordinary patients into cautionary caricatures.",
+    "Plastic surgeons performed an estimated 17.9 million cosmetic operations and 17.3 million nonsurgical aesthetic procedures worldwide in 2025, according to the International Society of Aesthetic Plastic Surgery. The second figure includes treatments that a person can have more than once. Counting procedures tells us how busy practices were, but leaves the number of individual patients unknown. [ISAPS: 2025 official release](https://www.isaps.org/discover/about-isaps/global-statistics/global-survey-2025-full-report-and-press-releases/)",
+    "For someone considering a procedure, the more useful questions concern the expected change, how long it may last, which complications could occur and who would provide follow-up care after returning home.",
     "## Why people change their appearance",
     "There is no single cosmetic-surgery personality. [Psychiatrist Martha Ward’s 2025 review](https://pubmed.ncbi.nlm.nih.gov/40516983/) describes interacting motivations involving media, relationships and life events. A useful consultation explores the individual goal rather than assuming vanity: an unwanted feature, changes after pregnancy or weight loss, aging, confidence, identity, or the wish to stop thinking constantly about one part of the body.",
     "Personal choice and external influence can coexist. Someone may freely want a procedure while navigating an environment that rewards particular faces, body shapes or signs of youth. A partner’s criticism, perceived workplace expectations or repeated comparisons can change what feels desirable. These are possible influences to explore, not explanations that should be imposed on every patient. The same intervention can have very different meanings for different people.",

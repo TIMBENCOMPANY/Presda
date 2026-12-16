@@ -12,8 +12,8 @@
   "title": "Vitiligo : pourquoi la peau perd sa couleur",
   "seoTitle": "Vitiligo : comprendre la dépigmentation et les traitements",
   "seoTitleAbsolute": true,
-  "description": "Cellules pigmentaires, auto-immunité, diagnostic et soins : comprendre le vitiligo sans idées reçues, avec les autorisations américaines vérifiées en 2026.",
-  "excerpt": "Cellules pigmentaires, auto-immunité, diagnostic et soins : comprendre le vitiligo sans idées reçues, avec les autorisations américaines vérifiées en 2026.",
+  "description": "Comment le vitiligo modifie la pigmentation de la peau, comment les essais mesurent la repigmentation du visage et quels traitements sont autorisés aux États-Unis.",
+  "excerpt": "Comment le vitiligo modifie la pigmentation de la peau, comment les essais mesurent la repigmentation du visage et quels traitements sont autorisés aux États-Unis.",
   "headlineHighlights": {
     "red": "Vitiligo",
     "gold": "perd sa couleur"
@@ -22,11 +22,11 @@
     "Vitiligo",
     "perd sa couleur"
   ],
-  "searchIntent": "Cellules pigmentaires, auto-immunité, diagnostic et soins : comprendre le vitiligo sans idées reçues, avec les autorisations américaines vérifiées en 2026.",
+  "searchIntent": "Comment le vitiligo modifie la pigmentation de la peau, comment les essais mesurent la repigmentation du visage et quels traitements sont autorisés aux États-Unis.",
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/vitiligo-skin-pigment-loss-science.jpg",
     "alt": "Portrait éditorial par IA d’une femme imaginaire présentant des zones dépigmentées",
@@ -171,7 +171,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Dans les deux essais pivots, environ 30 % des participants traités atteignaient à 24 semaines une amélioration d’au moins 75 % de l’indice facial F-VASI, contre environ 10 % avec la crème de comparaison, selon la FDA. Cela ne signifie ni 75 % de patients guéris ni 75 % de repigmentation du corps entier. [FDA, indication de la crème au ruxolitinib](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older) [Source · doi.org](https://doi.org/10.1056/NEJMoa2118828)"
+      "text": "À la semaine 24, les chercheurs ont compté les participants dont le score de sévérité du vitiligo facial s’était amélioré d’au moins 75 %. Dans TRuE-V1, 29,8 % ont atteint ce seuil avec la crème au ruxolitinib contre 7,4 % avec la crème sans principe actif. Dans TRuE-V2, ces proportions étaient de 30,9 % et 11,4 %. Le seuil de 75 % indique l’ampleur du changement du score facial et ne correspond pas à un taux de guérison. [Source · doi.org](https://doi.org/10.1056/NEJMoa2118828)"
     },
     {
       "type": "subheading",
