@@ -26,7 +26,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/best-airlines-2026-skytrax-top-10.jpg",
     "alt": "Composition par IA imaginant plusieurs avions internationaux près d’un terminal",
@@ -44,7 +44,7 @@
     },
     {
       "type": "heading",
-      "text": "Les dix premières compagnies officielles"
+      "text": "Les dix premières compagnies du classement Skytrax 2026"
     },
     {
       "type": "paragraph",
@@ -259,7 +259,7 @@
   "faq": [
     {
       "question": "Quelle compagnie est première en 2026 ?",
-      "answer": "Singapore Airlines domine le classement général Skytrax devant Qatar Airways et Cathay Pacific."
+      "answer": "En 2026, Singapore Airlines arrive en tête du classement général de Skytrax, devant Qatar Airways et Cathay Pacific."
     },
     {
       "question": "Quand les prix sont-ils annoncés ?",
@@ -271,7 +271,7 @@
     },
     {
       "question": "La gagnante possède-t-elle la meilleure classe affaires ?",
-      "answer": "Pas forcément. Qatar Airways remporte la classe affaires ; Singapore Airlines gagne le général et la classe économique."
+      "answer": "Pas forcément. En 2026, Qatar Airways a remporté le prix de la meilleure classe affaires. Singapore Airlines a gagné au classement général et en classe économique."
     }
   ],
   "readingTimeMinutes": 5

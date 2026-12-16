@@ -203,7 +203,7 @@
         "answer": "قطع جزءاً من مسار السباق في سيارة ثم واصل على قدميه."
       },
       {
-        "question": "كم عداءً أنهى الماراثون؟",
+        "question": "كم عدّاءً أكمل الماراثون الأولمبي في سانت لويس عام 1904؟",
         "answer": "سجّل 14 عداءً من أصل 32 نتيجة نهائية رسمية."
       }
     ],
@@ -413,7 +413,7 @@
         "answer": "Recorrió parte de la ruta en coche y después regresó a pie."
       },
       {
-        "question": "¿Cuántos corredores terminaron?",
+        "question": "¿Cuántos corredores terminaron el maratón olímpico de San Luis de 1904?",
         "answer": "Catorce de los 32 que tomaron la salida se clasificaron oficialmente."
       }
     ],
@@ -623,7 +623,7 @@
         "answer": "Il a parcouru une partie du trajet en voiture avant de reprendre à pied."
       },
       {
-        "question": "Combien ont terminé ?",
+        "question": "Combien de coureurs ont terminé le marathon olympique de 1904 à Saint-Louis ?",
         "answer": "Quatorze des 32 partants figurent au classement officiel."
       }
     ],
@@ -54208,7 +54208,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/asterix-satellite-france-november-26-1965.jpg",
       "alt": "رسم لصاروخ مستوحى من ديامان ينطلق قرب العلم الفرنسي",
@@ -54222,7 +54222,7 @@
       },
       {
         "type": "paragraph",
-        "text": "هذا التفريق أساس الذكرى. فقد تصمم دولة قمرا ثم تعتمد على غيرها لحمله إلى المدار. أثبتت فرنسا قدرتها على توفير الصاروخ والحمولة معا. ومثل الجسم الصغير أعلى ديامان منظومة صناعية وسياسية أوسع بكثير من حجمه."
+        "text": "قد تصنع دولة قمرًا اصطناعيًا وتعتمد على دولة أخرى لوضعه في المدار. وفي 26 نوفمبر 1965 أثبتت فرنسا قدرتها على توفير القمر أستيريكس وصاروخ الإطلاق ديامان معًا."
       },
       {
         "type": "heading",
@@ -54458,7 +54458,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/asterix-satellite-france-november-26-1965.jpg",
       "alt": "Ilustración de un cohete inspirado en Diamant despegando junto a una bandera francesa",
@@ -54472,7 +54472,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Esa diferencia define el aniversario. Un país puede diseñar un satélite y depender de otro para enviarlo al espacio. Francia demostró que podía proporcionar tanto el vehículo como la carga. El pequeño objeto sobre Diamant representaba un sistema industrial y político mucho mayor."
+        "text": "Un país puede construir un satélite y depender de otro para ponerlo en órbita. El 26 de noviembre de 1965, Francia demostró que podía aportar tanto el satélite Astérix como el lanzador Diamant."
       },
       {
         "type": "heading",
@@ -54708,7 +54708,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/asterix-satellite-france-november-26-1965.jpg",
       "alt": "Illustration d’une fusée inspirée de Diamant au décollage près d’un drapeau français",
@@ -54722,7 +54722,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Cette nuance est au cœur de l’anniversaire. Concevoir un satellite peut laisser un pays dépendant d’un autre pour le lancer. La France démontre alors sa capacité à fournir le véhicule autant que la charge utile. Le petit engin au sommet de Diamant représente un système industriel et politique beaucoup plus vaste."
+        "text": "Un pays peut construire un satellite et dépendre d’un autre pour sa mise en orbite. Le 26 novembre 1965, la France a démontré qu’elle pouvait fournir à la fois le satellite Astérix et le lanceur Diamant."
       },
       {
         "type": "heading",
@@ -54869,7 +54869,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le visuel fourni est une illustration générée par IA. Il ne documente ni les proportions exactes ni les inscriptions ou l’échappement du véhicule réel. Les récits du CNES renvoient à de véritables archives permettant de comparer engin historique et représentations ultérieures."
+        "text": "L’image est une illustration générée par IA et ne constitue pas une photographie d’archives de 1965. Il ne documente ni les proportions exactes ni les inscriptions ou l’échappement du véhicule réel. Les récits du CNES renvoient à de véritables archives permettant de comparer engin historique et représentations ultérieures."
       },
       {
         "type": "paragraph",
@@ -77824,7 +77824,7 @@
     "category": "Travel",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/best-airlines-2026-skytrax-top-10.jpg",
       "alt": "تركيب بالذكاء الاصطناعي لطائرات شركات دولية متخيلة قرب مبنى واحد",
@@ -77842,7 +77842,7 @@
       },
       {
         "type": "heading",
-        "text": "الشركات العشر في الترتيب الرسمي"
+        "text": "أفضل عشر شركات طيران في تصنيف سكاي تراكس لعام 2026"
       },
       {
         "type": "paragraph",
@@ -78057,7 +78057,7 @@
     "faq": [
       {
         "question": "ما الشركة الأولى لعام 2026؟",
-        "answer": "الخطوط السنغافورية في الترتيب العام لجوائز سكاي تراكس، تليها القطرية وكاثي باسيفيك."
+        "answer": "تصدّرت الخطوط الجوية السنغافورية تصنيف سكاي تراكس العام لعام 2026، تلتها الخطوط الجوية القطرية ثم كاثي باسيفيك."
       },
       {
         "question": "متى أعلنت الجوائز؟",
@@ -78069,7 +78069,7 @@
       },
       {
         "question": "هل الفائزة هي الأفضل في درجة الأعمال؟",
-        "answer": "ليس بالضرورة. فازت القطرية بجائزة درجة الأعمال، بينما فازت السنغافورية بالترتيب العام والدرجة الاقتصادية."
+        "answer": "ليس بالضرورة. ففي عام 2026 فازت الخطوط الجوية القطرية بجائزة أفضل درجة أعمال، وفازت الخطوط الجوية السنغافورية بالتصنيف العام وجائزة أفضل درجة اقتصادية."
       }
     ],
     "readingTimeMinutes": 5
@@ -78102,7 +78102,7 @@
     "category": "Travel",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/best-airlines-2026-skytrax-top-10.jpg",
       "alt": "Composición con IA de aviones internacionales imaginados junto a una terminal",
@@ -78120,7 +78120,7 @@
       },
       {
         "type": "heading",
-        "text": "Los diez primeros puestos oficiales"
+        "text": "Las diez primeras aerolíneas de la clasificación de Skytrax de 2026"
       },
       {
         "type": "paragraph",
@@ -78335,7 +78335,7 @@
     "faq": [
       {
         "question": "¿Qué aerolínea es primera en 2026?",
-        "answer": "Singapore Airlines encabeza el resultado general de Skytrax, seguida de Qatar Airways y Cathay Pacific."
+        "answer": "En 2026, Singapore Airlines encabezó la clasificación general de Skytrax, por delante de Qatar Airways y Cathay Pacific."
       },
       {
         "question": "¿Cuándo se anunciaron los premios?",
@@ -78347,7 +78347,7 @@
       },
       {
         "question": "¿La ganadora tiene la mejor clase ejecutiva?",
-        "answer": "No necesariamente. Qatar Airways ganó clase ejecutiva; Singapore Airlines ganó el resultado general y clase económica."
+        "answer": "No necesariamente. En 2026, Qatar Airways ganó el premio a la mejor clase ejecutiva. Singapore Airlines se impuso en la clasificación general y en clase económica."
       }
     ],
     "readingTimeMinutes": 5
@@ -78380,7 +78380,7 @@
     "category": "Travel",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/best-airlines-2026-skytrax-top-10.jpg",
       "alt": "Composition par IA imaginant plusieurs avions internationaux près d’un terminal",
@@ -78398,7 +78398,7 @@
       },
       {
         "type": "heading",
-        "text": "Les dix premières compagnies officielles"
+        "text": "Les dix premières compagnies du classement Skytrax 2026"
       },
       {
         "type": "paragraph",
@@ -78613,7 +78613,7 @@
     "faq": [
       {
         "question": "Quelle compagnie est première en 2026 ?",
-        "answer": "Singapore Airlines domine le classement général Skytrax devant Qatar Airways et Cathay Pacific."
+        "answer": "En 2026, Singapore Airlines arrive en tête du classement général de Skytrax, devant Qatar Airways et Cathay Pacific."
       },
       {
         "question": "Quand les prix sont-ils annoncés ?",
@@ -78625,7 +78625,7 @@
       },
       {
         "question": "La gagnante possède-t-elle la meilleure classe affaires ?",
-        "answer": "Pas forcément. Qatar Airways remporte la classe affaires ; Singapore Airlines gagne le général et la classe économique."
+        "answer": "Pas forcément. En 2026, Qatar Airways a remporté le prix de la meilleure classe affaires. Singapore Airlines a gagné au classement général et en classe économique."
       }
     ],
     "readingTimeMinutes": 5
@@ -86045,8 +86045,8 @@
     "title": "ميلاد الأمم المتحدة: ميثاق من أجل السلام",
     "seoTitle": "ميلاد الأمم المتحدة: كيف نشأ ميثاق 1945؟",
     "seoTitleAbsolute": true,
-    "description": "من دبلوماسية الحرب إلى مؤتمر سان فرانسيسكو: تواريخ تأسيس الأمم المتحدة، ودور الميثاق، والتوازن بين المساواة القانونية ونفوذ القوى الكبرى.",
-    "excerpt": "من دبلوماسية الحرب إلى مؤتمر سان فرانسيسكو: تواريخ تأسيس الأمم المتحدة، ودور الميثاق، والتوازن بين المساواة القانونية ونفوذ القوى الكبرى.",
+    "description": "وُقّع ميثاق الأمم المتحدة في 26 يونيو 1945 ودخل حيّز التنفيذ في 24 أكتوبر من العام نفسه. لماذا نميّز بين التاريخين عند الحديث عن تأسيس المنظمة؟",
+    "excerpt": "وُقّع ميثاق الأمم المتحدة في 26 يونيو 1945 ودخل حيّز التنفيذ في 24 أكتوبر من العام نفسه. لماذا نميّز بين التاريخين عند الحديث عن تأسيس المنظمة؟",
     "headlineHighlights": {
       "red": "الأمم المتحدة",
       "gold": "ميثاق من أجل السلام"
@@ -86055,11 +86055,11 @@
       "الأمم المتحدة",
       "ميثاق من أجل السلام"
     ],
-    "searchIntent": "من دبلوماسية الحرب إلى مؤتمر سان فرانسيسكو: تواريخ تأسيس الأمم المتحدة، ودور الميثاق، والتوازن بين المساواة القانونية ونفوذ القوى الكبرى.",
+    "searchIntent": "وُقّع ميثاق الأمم المتحدة في 26 يونيو 1945 ودخل حيّز التنفيذ في 24 أكتوبر من العام نفسه. لماذا نميّز بين التاريخين عند الحديث عن تأسيس المنظمة؟",
     "category": "History",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-30",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/birth-united-nations-charter-1945.jpg",
       "alt": "رسم بالذكاء الاصطناعي لمراسم توقيع دبلوماسية دولية متخيلة",
@@ -86513,8 +86513,8 @@
     "title": "Naissance de l’ONU : une Charte pour la paix",
     "seoTitle": "Naissance de l’ONU : comprendre la Charte de 1945",
     "seoTitleAbsolute": true,
-    "description": "De la diplomatie de guerre à San Francisco : les étapes de la création de l’ONU, le rôle de la Charte et le compromis entre égalité des États et grandes puissances.",
-    "excerpt": "De la diplomatie de guerre à San Francisco : les étapes de la création de l’ONU, le rôle de la Charte et le compromis entre égalité des États et grandes puissances.",
+    "description": "La Charte des Nations Unies a été signée le 26 juin 1945 et est entrée en vigueur le 24 octobre. Pourquoi distingue-t-on ces deux dates ?",
+    "excerpt": "La Charte des Nations Unies a été signée le 26 juin 1945 et est entrée en vigueur le 24 octobre. Pourquoi distingue-t-on ces deux dates ?",
     "headlineHighlights": {
       "red": "l’ONU",
       "gold": "Charte pour la paix"
@@ -86523,11 +86523,11 @@
       "l’ONU",
       "Charte pour la paix"
     ],
-    "searchIntent": "De la diplomatie de guerre à San Francisco : les étapes de la création de l’ONU, le rôle de la Charte et le compromis entre égalité des États et grandes puissances.",
+    "searchIntent": "La Charte des Nations Unies a été signée le 26 juin 1945 et est entrée en vigueur le 24 octobre. Pourquoi distingue-t-on ces deux dates ?",
     "category": "History",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-30",
-    "updatedAt": "2026-11-30",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/birth-united-nations-charter-1945.jpg",
       "alt": "Illustration par IA d’une cérémonie diplomatique internationale imaginaire",
@@ -116058,7 +116058,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/casablanca-film-premiere-november-26-1942.jpg",
       "alt": "رسم بالأبيض والأسود مستوحى من بوغارت وبرغمان في مقهى بطابع كازابلانكا",
@@ -116179,11 +116179,11 @@
       },
       {
         "type": "paragraph",
-        "text": "في 2 مارس 1944 فاز كازابلانكا بثلاث جوائز من ثمانية ترشيحات: أفضل فيلم والإخراج لكورتيز والسيناريو للأخوين إبستين وكوك. ترشح بوغارت ورينز دون فوز. أما برغمان فترشحت في ذلك العام عن For Whom the Bell Tolls لا عن كازابلانكا. [المصدر · www.oscars.org](https://www.oscars.org/oscars/ceremonies/1944)"
+        "text": "في حفل الأوسكار الذي أقيم في 2 مارس 1944 لتكريم أفلام عام 1943، فاز كازابلانكا بثلاث جوائز من ثمانية ترشيحات: أفضل فيلم والإخراج لكورتيز والسيناريو للأخوين إبستين وكوك. ترشح بوغارت ورينز دون فوز. أما برغمان فترشحت في ذلك العام عن For Whom the Bell Tolls لا عن كازابلانكا. [أكاديمية فنون وعلوم الصور المتحركة، جوائز وترشيحات حفل 1944](https://www.oscars.org/oscars/ceremonies/1944)"
       },
       {
         "type": "paragraph",
-        "text": "كرم الحفل موسم إصدار 1943. ويشرح اختلاف عرض نيويورك عن الإصدار العام والأهلية للجوائز لماذا يظهر فيلم يرتبط بعام 1942 في حفل موسم لاحق. ليست كل هذه التواريخ عروضا أولى متكافئة. [معهد الفيلم الأمريكي، فريق فيلم كازابلانكا وإنتاجه](https://catalog.afi.com/Film/27175-CASABLANCA) [المصدر · www.oscars.org](https://www.oscars.org/oscars/ceremonies/1944)"
+        "text": "ويشرح اختلاف عرض نيويورك عن الإصدار العام والأهلية للجوائز لماذا يظهر فيلم يرتبط بعام 1942 في حفل موسم لاحق. ليست كل هذه التواريخ عروضا أولى متكافئة. [معهد الفيلم الأمريكي، فريق فيلم كازابلانكا وإنتاجه](https://catalog.afi.com/Film/27175-CASABLANCA) [أكاديمية فنون وعلوم الصور المتحركة، جوائز وترشيحات حفل 1944](https://www.oscars.org/oscars/ceremonies/1944)"
       },
       {
         "type": "subheading",
@@ -116211,7 +116211,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يؤرخ AFI الإنتاج من 25 مايو إلى 3 أغسطس 1942. تبعه افتتاح نيويورك في 26 نوفمبر، والإصدار الأمريكي العام في 23 يناير 1943، ثم جوائز 2 مارس 1944. وجاء الاختيار للسجل الوطني عام 1989. لكل محطة وظيفة مختلفة في صناعة الكلاسيكية. [معهد الفيلم الأمريكي، فريق فيلم كازابلانكا وإنتاجه](https://catalog.afi.com/Film/27175-CASABLANCA) [المصدر · www.oscars.org](https://www.oscars.org/oscars/ceremonies/1944) [المصدر · blogs.loc.gov (8)](https://blogs.loc.gov/now-see-hear/2018/11/reading-the-film-registry-casablanca-1942/)"
+        "text": "يؤرخ AFI الإنتاج من 25 مايو إلى 3 أغسطس 1942. تبعه افتتاح نيويورك في 26 نوفمبر، والإصدار الأمريكي العام في 23 يناير 1943، ثم جوائز 2 مارس 1944. وجاء الاختيار للسجل الوطني عام 1989. لكل محطة وظيفة مختلفة في صناعة الكلاسيكية. [معهد الفيلم الأمريكي، فريق فيلم كازابلانكا وإنتاجه](https://catalog.afi.com/Film/27175-CASABLANCA) [أكاديمية فنون وعلوم الصور المتحركة، جوائز وترشيحات حفل 1944](https://www.oscars.org/oscars/ceremonies/1944) [المصدر · blogs.loc.gov (8)](https://blogs.loc.gov/now-see-hear/2018/11/reading-the-film-registry-casablanca-1942/)"
       },
       {
         "type": "heading",
@@ -116236,7 +116236,7 @@
         "url": "https://www.loc.gov/item/today-in-history/november-26"
       },
       {
-        "label": "المصدر · www.oscars.org",
+        "label": "أكاديمية فنون وعلوم الصور المتحركة، جوائز وترشيحات حفل 1944",
         "url": "https://www.oscars.org/oscars/ceremonies/1944"
       },
       {
@@ -116308,7 +116308,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/casablanca-film-premiere-november-26-1942.jpg",
       "alt": "Ilustración en blanco y negro inspirada en Bogart y Bergman en un café de estilo Casablanca",
@@ -116429,11 +116429,11 @@
       },
       {
         "type": "paragraph",
-        "text": "El 2 de marzo de 1944, Casablanca ganó tres premios de ocho nominaciones: Película, Dirección para Curtiz y Guion para los Epstein y Koch. Bogart y Rains fueron nominados, pero no ganaron. Bergman fue nominada aquel año por Por quién doblan las campanas, no por Casablanca. [Fuente · www.oscars.org](https://www.oscars.org/oscars/ceremonies/1944)"
+        "text": "En los Óscar del 2 de marzo de 1944, que premiaron las películas de 1943, Casablanca ganó tres premios de ocho nominaciones: Película, Dirección para Curtiz y Guion para los Epstein y Koch. Bogart y Rains fueron nominados, pero no ganaron. Bergman fue nominada aquel año por Por quién doblan las campanas, no por Casablanca. [Academia de Hollywood, premios y candidaturas de 1944](https://www.oscars.org/oscars/ceremonies/1944)"
       },
       {
         "type": "paragraph",
-        "text": "La ceremonia reconocía la temporada de estrenos de 1943. Apertura neoyorquina, distribución nacional y elegibilidad para premios no son hitos idénticos. Esa diferencia explica por qué una obra asociada a 1942 figura en los galardones de una temporada posterior. [Instituto de Cine Estadounidense, créditos y producción de Casablanca](https://catalog.afi.com/Film/27175-CASABLANCA) [Fuente · www.oscars.org](https://www.oscars.org/oscars/ceremonies/1944)"
+        "text": "Apertura neoyorquina, distribución nacional y elegibilidad para premios no son hitos idénticos. Esa diferencia explica por qué una obra asociada a 1942 figura en los galardones de una temporada posterior. [Instituto de Cine Estadounidense, créditos y producción de Casablanca](https://catalog.afi.com/Film/27175-CASABLANCA) [Academia de Hollywood, premios y candidaturas de 1944](https://www.oscars.org/oscars/ceremonies/1944)"
       },
       {
         "type": "subheading",
@@ -116461,7 +116461,7 @@
       },
       {
         "type": "paragraph",
-        "text": "AFI fecha la producción entre el 25 de mayo y el 3 de agosto de 1942. Después llegaron Nueva York, el 26 de noviembre; el estreno nacional, el 23 de enero de 1943; y los Oscar, el 2 de marzo de 1944. La selección para el registro ocurrió en 1989. Cada fecha describe una etapa distinta. [Instituto de Cine Estadounidense, créditos y producción de Casablanca](https://catalog.afi.com/Film/27175-CASABLANCA) [Fuente · www.oscars.org](https://www.oscars.org/oscars/ceremonies/1944) [Fuente · blogs.loc.gov (8)](https://blogs.loc.gov/now-see-hear/2018/11/reading-the-film-registry-casablanca-1942/)"
+        "text": "AFI fecha la producción entre el 25 de mayo y el 3 de agosto de 1942. Después llegaron Nueva York, el 26 de noviembre; el estreno nacional, el 23 de enero de 1943; y los Oscar, el 2 de marzo de 1944. La selección para el registro ocurrió en 1989. Cada fecha describe una etapa distinta. [Instituto de Cine Estadounidense, créditos y producción de Casablanca](https://catalog.afi.com/Film/27175-CASABLANCA) [Academia de Hollywood, premios y candidaturas de 1944](https://www.oscars.org/oscars/ceremonies/1944) [Fuente · blogs.loc.gov (8)](https://blogs.loc.gov/now-see-hear/2018/11/reading-the-film-registry-casablanca-1942/)"
       },
       {
         "type": "heading",
@@ -116486,7 +116486,7 @@
         "url": "https://www.loc.gov/item/today-in-history/november-26"
       },
       {
-        "label": "Fuente · www.oscars.org",
+        "label": "Academia de Hollywood, premios y candidaturas de 1944",
         "url": "https://www.oscars.org/oscars/ceremonies/1944"
       },
       {
@@ -116558,7 +116558,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-26",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/casablanca-film-premiere-november-26-1942.jpg",
       "alt": "Illustration en noir et blanc inspirée de Bogart et Bergman dans un café évoquant Casablanca",
@@ -116679,11 +116679,11 @@
       },
       {
         "type": "paragraph",
-        "text": "Le 2 mars 1944, Casablanca remporte trois récompenses sur huit nominations : meilleur film, réalisation pour Curtiz et scénario pour les Epstein et Koch. Bogart et Rains sont nommés sans gagner. Bergman est nommée cette année-là pour Pour qui sonne le glas, et non pour Casablanca. [Source · www.oscars.org](https://www.oscars.org/oscars/ceremonies/1944)"
+        "text": "Aux Oscars du 2 mars 1944, qui distinguent les films de 1943, Casablanca remporte trois récompenses sur huit nominations : meilleur film, réalisation pour Curtiz et scénario pour les Epstein et Koch. Bogart et Rains sont nommés sans gagner. Bergman est nommée cette année-là pour Pour qui sonne le glas, et non pour Casablanca. [Académie des Oscars, palmarès de la cérémonie de 1944](https://www.oscars.org/oscars/ceremonies/1944)"
       },
       {
         "type": "paragraph",
-        "text": "Cette cérémonie honore la saison de sortie 1943. Première new-yorkaise, diffusion nationale et éligibilité aux prix ne désignent pas le même jalon. Leur distinction explique pourquoi une œuvre généralement datée de 1942 apparaît dans le palmarès d’une saison ultérieure. [Institut américain du cinéma, générique et production de Casablanca](https://catalog.afi.com/Film/27175-CASABLANCA) [Source · www.oscars.org](https://www.oscars.org/oscars/ceremonies/1944)"
+        "text": "Première new-yorkaise, diffusion nationale et éligibilité aux prix ne désignent pas le même jalon. Leur distinction explique pourquoi une œuvre généralement datée de 1942 apparaît dans le palmarès d’une saison ultérieure. [Institut américain du cinéma, générique et production de Casablanca](https://catalog.afi.com/Film/27175-CASABLANCA) [Académie des Oscars, palmarès de la cérémonie de 1944](https://www.oscars.org/oscars/ceremonies/1944)"
       },
       {
         "type": "subheading",
@@ -116711,7 +116711,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’AFI date la production du 25 mai au 3 août 1942. Viennent ensuite New York, le 26 novembre, la sortie nationale du 23 janvier 1943, puis les Oscars du 2 mars 1944. Le National Film Registry l’accueille en 1989. Chaque date raconte une phase différente, du tournage à la conservation. [Institut américain du cinéma, générique et production de Casablanca](https://catalog.afi.com/Film/27175-CASABLANCA) [Source · www.oscars.org](https://www.oscars.org/oscars/ceremonies/1944) [Source · blogs.loc.gov (8)](https://blogs.loc.gov/now-see-hear/2018/11/reading-the-film-registry-casablanca-1942/)"
+        "text": "L’AFI date la production du 25 mai au 3 août 1942. Viennent ensuite New York, le 26 novembre, la sortie nationale du 23 janvier 1943, puis les Oscars du 2 mars 1944. Le National Film Registry l’accueille en 1989. Chaque date raconte une phase différente, du tournage à la conservation. [Institut américain du cinéma, générique et production de Casablanca](https://catalog.afi.com/Film/27175-CASABLANCA) [Académie des Oscars, palmarès de la cérémonie de 1944](https://www.oscars.org/oscars/ceremonies/1944) [Source · blogs.loc.gov (8)](https://blogs.loc.gov/now-see-hear/2018/11/reading-the-film-registry-casablanca-1942/)"
       },
       {
         "type": "heading",
@@ -116736,7 +116736,7 @@
         "url": "https://www.loc.gov/item/today-in-history/november-26"
       },
       {
-        "label": "Source · www.oscars.org",
+        "label": "Académie des Oscars, palmarès de la cérémonie de 1944",
         "url": "https://www.oscars.org/oscars/ceremonies/1944"
       },
       {
@@ -232285,8 +232285,8 @@
     },
     "title": "غريزمان يفوز بجائزة أفضل وافد جديد في الدوري الأميركي",
     "seoTitle": "غريزمان أفضل وافد جديد في MLS لعام ٢٠٢٦",
-    "description": "الدوري الأميركي يكرّم أنطوان غريزمان لاعب أورلاندو. الأهداف والتمريرات والتصويت والمعنى الدقيق لجائزة أفضل وافد جديد في موسمه الأول.",
-    "excerpt": "الدوري الأميركي يكرّم أنطوان غريزمان لاعب أورلاندو. الأهداف والتمريرات والتصويت والمعنى الدقيق لجائزة أفضل وافد جديد في موسمه الأول.",
+    "description": "اختار الدوري الأمريكي مهاجم أورلاندو سيتي أنطوان غريزمان أفضل وافد جديد لعام 2026. تعرف إلى أهدافه وتمريراته الحاسمة ونتائج التصويت.",
+    "excerpt": "اختار الدوري الأمريكي مهاجم أورلاندو سيتي أنطوان غريزمان أفضل وافد جديد لعام 2026. تعرف إلى أهدافه وتمريراته الحاسمة ونتائج التصويت.",
     "headlineHighlights": {
       "red": "غريزمان",
       "gold": "أفضل وافد جديد"
@@ -232295,11 +232295,11 @@
       "غريزمان",
       "أفضل وافد جديد"
     ],
-    "searchIntent": "الدوري الأميركي يكرّم أنطوان غريزمان لاعب أورلاندو. الأهداف والتمريرات والتصويت والمعنى الدقيق لجائزة أفضل وافد جديد في موسمه الأول.",
+    "searchIntent": "اختار الدوري الأمريكي مهاجم أورلاندو سيتي أنطوان غريزمان أفضل وافد جديد لعام 2026. تعرف إلى أهدافه وتمريراته الحاسمة ونتائج التصويت.",
     "category": "Sport",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-19",
-    "updatedAt": "2026-11-19",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/griezmann-mls-newcomer-year-2026.jpg",
       "alt": "رسم تحريري مقدّم لأنطوان غريزمان بألوان أورلاندو حاملاً كأساً، وليس صورة حفل متحققاً منها",
@@ -232526,8 +232526,8 @@
     },
     "title": "GRIEZMANN GANA EL PREMIO A LA INCORPORACIÓN DEL AÑO DE LA MLS",
     "seoTitle": "Griezmann, Incorporación del Año 2026 de la MLS",
-    "description": "La MLS premia a Antoine Griezmann, de Orlando City. Goles, asistencias, votación y significado preciso del reconocimiento a su primera temporada.",
-    "excerpt": "La MLS premia a Antoine Griezmann, de Orlando City. Goles, asistencias, votación y significado preciso del reconocimiento a su primera temporada.",
+    "description": "La MLS eligió a Antoine Griezmann, delantero del Orlando City, como mejor incorporación de 2026. Sus goles, asistencias y resultados en la votación.",
+    "excerpt": "La MLS eligió a Antoine Griezmann, delantero del Orlando City, como mejor incorporación de 2026. Sus goles, asistencias y resultados en la votación.",
     "headlineHighlights": {
       "red": "GRIEZMANN",
       "gold": "INCORPORACIÓN DEL AÑO"
@@ -232536,11 +232536,11 @@
       "GRIEZMANN",
       "INCORPORACIÓN DEL AÑO"
     ],
-    "searchIntent": "La MLS premia a Antoine Griezmann, de Orlando City. Goles, asistencias, votación y significado preciso del reconocimiento a su primera temporada.",
+    "searchIntent": "La MLS eligió a Antoine Griezmann, delantero del Orlando City, como mejor incorporación de 2026. Sus goles, asistencias y resultados en la votación.",
     "category": "Sport",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-19",
-    "updatedAt": "2026-11-19",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/griezmann-mls-newcomer-year-2026.jpg",
       "alt": "Ilustración editorial facilitada de Antoine Griezmann con los colores de Orlando y un trofeo, sin verificar como fotografía de ceremonia",
@@ -232767,8 +232767,8 @@
     },
     "title": "GRIEZMANN REMPORTE LE TITRE DE RECRUE DE L’ANNÉE EN MLS",
     "seoTitle": "Griezmann, Recrue de l’année 2026 en MLS",
-    "description": "La MLS récompense Antoine Griezmann d’Orlando City. Ses buts, passes décisives, résultats du vote et le sens précis du titre de Recrue de l’année.",
-    "excerpt": "La MLS récompense Antoine Griezmann d’Orlando City. Ses buts, passes décisives, résultats du vote et le sens précis du titre de Recrue de l’année.",
+    "description": "Antoine Griezmann, attaquant d’Orlando City, a été élu recrue de l’année 2026 en MLS. Ses buts, ses passes décisives et les résultats du vote.",
+    "excerpt": "Antoine Griezmann, attaquant d’Orlando City, a été élu recrue de l’année 2026 en MLS. Ses buts, ses passes décisives et les résultats du vote.",
     "headlineHighlights": {
       "red": "GRIEZMANN",
       "gold": "RECRUE DE L’ANNÉE"
@@ -232777,11 +232777,11 @@
       "GRIEZMANN",
       "RECRUE DE L’ANNÉE"
     ],
-    "searchIntent": "La MLS récompense Antoine Griezmann d’Orlando City. Ses buts, passes décisives, résultats du vote et le sens précis du titre de Recrue de l’année.",
+    "searchIntent": "Antoine Griezmann, attaquant d’Orlando City, a été élu recrue de l’année 2026 en MLS. Ses buts, ses passes décisives et les résultats du vote.",
     "category": "Sport",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-19",
-    "updatedAt": "2026-11-19",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/griezmann-mls-newcomer-year-2026.jpg",
       "alt": "Illustration éditoriale fournie représentant Antoine Griezmann aux couleurs d’Orlando avec un trophée, sans identification comme photographie de cérémonie",
@@ -257274,14 +257274,14 @@
       "terminologyChecked": true
     },
     "title": "تاريخ الطب ومستقبله: من الأعشاب القديمة إلى الجينوم والذكاء الاصطناعي",
-    "excerpt": "من ألواح بلاد الرافدين إلى كريسبر والذكاء الاصطناعي، يروي تاريخ الطب كيف تعلم البشر تفسير المرض والوقاية منه وعلاجه، وما الذي قد يحمله المستقبل بحلول عام 2035.",
+    "excerpt": "كيف غيّرت اللقاحات والإنسولين والمضادات الحيوية رعاية المرضى؟ رحلة في تاريخ الطب حتى عصر الجينوم والذكاء الاصطناعي، مع تصوّر محتمل لمستشفى المستقبل.",
     "quote": "تاريخ الطب هو قصة تعلّم البشر تحويل المعاناة إلى دليل، والدليل إلى رعاية.",
     "headlineHighlights": {
       "red": "تاريخ الطب",
       "gold": "مستقبله"
     },
-    "seoTitle": "تاريخ الطب ومستقبله: محطات كبرى من العصور القديمة إلى 2035",
-    "description": "استكشف تاريخ الطب من العلاجات القديمة ونظرية الجراثيم إلى اللقاحات والإنسولين والمضادات الحيوية والجينوم وكريسبر والذكاء الاصطناعي والطب المتوقع بحلول 2035.",
+    "seoTitle": "تاريخ الطب من العلاجات القديمة إلى الجينوم والذكاء الاصطناعي",
+    "description": "كيف غيّرت اللقاحات والإنسولين والمضادات الحيوية رعاية المرضى؟ رحلة في تاريخ الطب حتى عصر الجينوم والذكاء الاصطناعي، مع تصوّر محتمل لمستشفى المستقبل.",
     "keywords": [
       "تاريخ الطب",
       "مستقبل الطب",
@@ -257291,11 +257291,11 @@
       "كريسبر والطب",
       "الذكاء الاصطناعي الطبي"
     ],
-    "searchIntent": "التعرف إلى أهم محطات تاريخ الطب والاختراقات الطبية الراهنة والمستقبلية، مع التمييز بين العلاجات المعتمدة والآمال البحثية.",
+    "searchIntent": "كيف غيّرت اللقاحات والإنسولين والمضادات الحيوية رعاية المرضى؟ رحلة في تاريخ الطب حتى عصر الجينوم والذكاء الاصطناعي، مع تصوّر محتمل لمستشفى المستقبل.",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-12",
-    "updatedAt": "2026-09-12",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/history-future-of-medicine.png",
       "alt": "صورة تحريرية ترمز إلى تطور الطب من المعرفة القديمة إلى الجينوم والتقنيات الطبية الحديثة"
@@ -316637,8 +316637,8 @@
     },
     "title": "فنادق الكبسولات في اليابان: النوم في أصغر المساحات",
     "seoTitle": "فنادق الكبسولات اليابانية: التاريخ والأسعار ودليل الإقامة",
-    "description": "دليل فنادق الكبسولات في أوساكا وناريتا وهانيدا: التاريخ والأسعار المنشورة والخصوصية وسهولة الوصول وقواعد الإقامة وما ينبغي التحقق منه قبل الحجز.",
-    "excerpt": "دليل فنادق الكبسولات في أوساكا وناريتا وهانيدا: التاريخ والأسعار المنشورة والخصوصية وسهولة الوصول وقواعد الإقامة وما ينبغي التحقق منه قبل الحجز.",
+    "description": "من أول فندق كبسولات في أوساكا عام 1979 إلى فنادق ناريتا وهانيدا، كيف تقارن الأسعار والخصوصية وسهولة الوصول قبل الحجز؟",
+    "excerpt": "من أول فندق كبسولات في أوساكا عام 1979 إلى فنادق ناريتا وهانيدا، كيف تقارن الأسعار والخصوصية وسهولة الوصول قبل الحجز؟",
     "headlineHighlights": {
       "red": "فنادق الكبسولات",
       "gold": "أصغر المساحات"
@@ -316647,11 +316647,11 @@
       "فنادق الكبسولات",
       "أصغر المساحات"
     ],
-    "searchIntent": "دليل فنادق الكبسولات في أوساكا وناريتا وهانيدا: التاريخ والأسعار المنشورة والخصوصية وسهولة الوصول وقواعد الإقامة وما ينبغي التحقق منه قبل الحجز.",
+    "searchIntent": "من أول فندق كبسولات في أوساكا عام 1979 إلى فنادق ناريتا وهانيدا، كيف تقارن الأسعار والخصوصية وسهولة الوصول قبل الحجز؟",
     "category": "Travel",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-25",
-    "updatedAt": "2026-10-25",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/features-oct25-capsule-hero.png",
       "alt": "تصور مولد بالذكاء الاصطناعي لكبسولات نوم مضاءة على جانبي ممر فندقي"
@@ -316847,8 +316847,8 @@
     },
     "title": "Hoteles cápsula de Japón: dormir en los espacios más pequeños",
     "seoTitle": "Hoteles cápsula en Japón: historia, precios y consejos",
-    "description": "De Osaka a Narita y Haneda: historia de los hoteles cápsula, tarifas publicadas, privacidad, accesibilidad y detalles prácticos para elegir y reservar.",
-    "excerpt": "De Osaka a Narita y Haneda: historia de los hoteles cápsula, tarifas publicadas, privacidad, accesibilidad y detalles prácticos para elegir y reservar.",
+    "description": "Desde el primer hotel cápsula de Osaka en 1979 hasta los de Narita y Haneda, compara tarifas, privacidad y accesibilidad antes de reservar.",
+    "excerpt": "Desde el primer hotel cápsula de Osaka en 1979 hasta los de Narita y Haneda, compara tarifas, privacidad y accesibilidad antes de reservar.",
     "headlineHighlights": {
       "red": "Hoteles cápsula",
       "gold": "espacios más pequeños"
@@ -316857,11 +316857,11 @@
       "Hoteles cápsula",
       "espacios más pequeños"
     ],
-    "searchIntent": "De Osaka a Narita y Haneda: historia de los hoteles cápsula, tarifas publicadas, privacidad, accesibilidad y detalles prácticos para elegir y reservar.",
+    "searchIntent": "Desde el primer hotel cápsula de Osaka en 1979 hasta los de Narita y Haneda, compara tarifas, privacidad y accesibilidad antes de reservar.",
     "category": "Travel",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-25",
-    "updatedAt": "2026-10-25",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/features-oct25-capsule-hero.png",
       "alt": "Ilustración conceptual con IA de cápsulas iluminadas en el pasillo de un hotel"
@@ -317057,8 +317057,8 @@
     },
     "title": "Hôtels capsules au Japon : dormir dans les plus petits espaces",
     "seoTitle": "Hôtels capsules au Japon : histoire, prix et conseils",
-    "description": "Osaka, Narita et Haneda : découvrez les hôtels capsules japonais, leurs tarifs publiés, leurs règles, l'intimité et les précautions avant de réserver.",
-    "excerpt": "Osaka, Narita et Haneda : découvrez les hôtels capsules japonais, leurs tarifs publiés, leurs règles, l'intimité et les précautions avant de réserver.",
+    "description": "Du premier hôtel capsule ouvert à Osaka en 1979 aux établissements de Narita et Haneda, comparez les tarifs, l’intimité et les conditions d’accès.",
+    "excerpt": "Du premier hôtel capsule ouvert à Osaka en 1979 aux établissements de Narita et Haneda, comparez les tarifs, l’intimité et les conditions d’accès.",
     "headlineHighlights": {
       "red": "Hôtels capsules",
       "gold": "plus petits espaces"
@@ -317067,11 +317067,11 @@
       "Hôtels capsules",
       "plus petits espaces"
     ],
-    "searchIntent": "Osaka, Narita et Haneda : découvrez les hôtels capsules japonais, leurs tarifs publiés, leurs règles, l'intimité et les précautions avant de réserver.",
+    "searchIntent": "Du premier hôtel capsule ouvert à Osaka en 1979 aux établissements de Narita et Haneda, comparez les tarifs, l’intimité et les conditions d’accès.",
     "category": "Travel",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-25",
-    "updatedAt": "2026-10-25",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/features-oct25-capsule-hero.png",
       "alt": "Illustration conceptuelle générée par IA de capsules de sommeil éclairées dans un couloir"
@@ -584891,8 +584891,8 @@
     },
     "title": "المحكمة الدستورية التركية تلغي حكما من قانون عام 1930 بشأن البغاء",
     "seoTitle": "تركيا: ماذا يغيّر إلغاء المادة ١٢٨ بشأن البغاء؟",
-    "description": "المحكمة الدستورية تلغي أساساً قانونياً لتنظيم البغاء تحت إشراف الدولة. شرح نطاق الحكم وتاريخ سريانه وما لا يقرره من تجريم جديد.",
-    "excerpt": "المحكمة الدستورية تلغي أساساً قانونياً لتنظيم البغاء تحت إشراف الدولة. شرح نطاق الحكم وتاريخ سريانه وما لا يقرره من تجريم جديد.",
+    "description": "ألغت المحكمة الدستورية التركية المادة 128 من قانون الصحة العامة الصادر عام 1930. ما أثر القرار على تنظيم البغاء وما حدود نطاقه؟",
+    "excerpt": "ألغت المحكمة الدستورية التركية المادة 128 من قانون الصحة العامة الصادر عام 1930. ما أثر القرار على تنظيم البغاء وما حدود نطاقه؟",
     "headlineHighlights": {
       "red": "المحكمة الدستورية",
       "gold": "1930"
@@ -584901,7 +584901,7 @@
       "المحكمة الدستورية التركية",
       "البغاء"
     ],
-    "searchIntent": "المحكمة الدستورية تلغي أساساً قانونياً لتنظيم البغاء تحت إشراف الدولة. شرح نطاق الحكم وتاريخ سريانه وما لا يقرره من تجريم جديد.",
+    "searchIntent": "ألغت المحكمة الدستورية التركية المادة 128 من قانون الصحة العامة الصادر عام 1930. ما أثر القرار على تنظيم البغاء وما حدود نطاقه؟",
     "category": "World",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-19",
@@ -585108,8 +585108,8 @@
     },
     "title": "El Tribunal Constitucional turco anula una disposición de 1930 sobre prostitución",
     "seoTitle": "Turquía: qué cambia al anularse el artículo 128",
-    "description": "El Constitucional anula la base de un sistema de prostitución supervisada por el Estado. Alcance del fallo, fecha de efecto y límites jurídicos.",
-    "excerpt": "El Constitucional anula la base de un sistema de prostitución supervisada por el Estado. Alcance del fallo, fecha de efecto y límites jurídicos.",
+    "description": "El Tribunal Constitucional de Turquía anuló el artículo 128 de la ley de salud pública de 1930. ¿Qué cambia en la regulación de la prostitución?",
+    "excerpt": "El Tribunal Constitucional de Turquía anuló el artículo 128 de la ley de salud pública de 1930. ¿Qué cambia en la regulación de la prostitución?",
     "headlineHighlights": {
       "red": "Tribunal Constitucional",
       "gold": "1930"
@@ -585118,7 +585118,7 @@
       "CONSTITUCIONAL TURCO",
       "PROSTITUCIÓN"
     ],
-    "searchIntent": "El Constitucional anula la base de un sistema de prostitución supervisada por el Estado. Alcance del fallo, fecha de efecto y límites jurídicos.",
+    "searchIntent": "El Tribunal Constitucional de Turquía anuló el artículo 128 de la ley de salud pública de 1930. ¿Qué cambia en la regulación de la prostitución?",
     "category": "World",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-19",
@@ -585325,8 +585325,8 @@
     },
     "title": "La Cour constitutionnelle turque annule une disposition de 1930 sur la prostitution",
     "seoTitle": "Turquie : ce que change l’annulation de l’article 128",
-    "description": "La Cour constitutionnelle annule une disposition encadrant la prostitution sous contrôle public. Portée de l’arrêt, date d’effet et limites de la décision.",
-    "excerpt": "La Cour constitutionnelle annule une disposition encadrant la prostitution sous contrôle public. Portée de l’arrêt, date d’effet et limites de la décision.",
+    "description": "En Turquie, la Cour constitutionnelle a annulé l’article 128 de la loi de 1930 sur la santé publique. Quelle est la portée de cette décision sur la prostitution ?",
+    "excerpt": "En Turquie, la Cour constitutionnelle a annulé l’article 128 de la loi de 1930 sur la santé publique. Quelle est la portée de cette décision sur la prostitution ?",
     "headlineHighlights": {
       "red": "Cour constitutionnelle",
       "gold": "1930"
@@ -585335,7 +585335,7 @@
       "COUR CONSTITUTIONNELLE TURQUE",
       "PROSTITUTION"
     ],
-    "searchIntent": "La Cour constitutionnelle annule une disposition encadrant la prostitution sous contrôle public. Portée de l’arrêt, date d’effet et limites de la décision.",
+    "searchIntent": "En Turquie, la Cour constitutionnelle a annulé l’article 128 de la loi de 1930 sur la santé publique. Quelle est la portée de cette décision sur la prostitution ?",
     "category": "World",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-19",
@@ -620258,7 +620258,7 @@
     "category": "Sport",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-05-28",
-    "updatedAt": "2026-09-02",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/world-cup-usa-canada-mexico.png",
       "alt": "كأس العالم لكرة القدم 2026 باستضافة الولايات المتحدة والمكسيك وكندا"
@@ -620610,10 +620610,10 @@
       },
       {
         "question": "كم مباراة أُقيمت في كأس العالم 2026؟",
-        "answer": "تضمنت البطولة 104 مباريات في كندا والمكسيك والولايات المتحدة."
+        "answer": "أُقيمت في كأس العالم 2026 مباريات بلغ عددها 104 في كندا والمكسيك والولايات المتحدة."
       },
       {
-        "question": "كم بلغ إجمالي الحضور؟",
+        "question": "كم بلغ إجمالي الحضور الجماهيري في كأس العالم 2026؟",
         "answer": "أعلن فيفا إجمالي حضور 6,810,966 مشجعاً، بمتوسط 65,490 وإشغال 99.7 بالمئة من سعة الملاعب."
       },
       {
@@ -620664,7 +620664,7 @@
     "category": "Sport",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-05-28",
-    "updatedAt": "2026-09-02",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/world-cup-usa-canada-mexico.png",
       "alt": "Mundial de la FIFA 2026 organizado por Estados Unidos, México y Canadá"
@@ -621012,11 +621012,11 @@
       },
       {
         "question": "¿Cuántas selecciones participaron en el Mundial 2026?",
-        "answer": "Fue el primer Mundial masculino de la FIFA con 48 selecciones, frente a las 32 del formato anterior."
+        "answer": "El Mundial de 2026 fue el primero de la FIFA en categoría masculina con 48 selecciones, frente a las 32 del formato anterior."
       },
       {
         "question": "¿Cuántos partidos se jugaron en el Mundial 2026?",
-        "answer": "Se disputaron 104 partidos en Canadá, México y Estados Unidos."
+        "answer": "En el Mundial de 2026 se disputaron 104 partidos en Canadá, México y Estados Unidos."
       },
       {
         "question": "¿Cuál fue la asistencia total del Mundial 2026?",
