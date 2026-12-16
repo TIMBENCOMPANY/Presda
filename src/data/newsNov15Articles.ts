@@ -23319,22 +23319,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "559",
     "slug": "rafael-nadal-real-madrid-board-directors-2026",
-    "title": "RAFAEL NADAL JOINS REAL MADRID’S BOARD AFTER 99.5% APPROVAL",
+    "title": "Rafael Nadal joins Real Madrid’s board with 99.5% of the vote",
     "seoTitle": "Rafael Nadal joins Real Madrid’s board after member vote",
     "metaDescription": "Real Madrid ratified Rafael Nadal’s board appointment on November 21, 2026, with 99.5% approval. His role, career and club ties explained.",
     "excerpt": "Real Madrid ratified Rafael Nadal’s board appointment on November 21, 2026, with 99.5% approval. His role, career and club ties explained.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-21",
-    "lastUpdated": "2026-11-21",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/rafael-nadal-real-madrid-board-directors-2026.jpg",
     "coverAlt": "Supplied editorial portrait of Rafael Nadal beside Real Madrid branding, not authenticated appointment-day photography",
     "headlineHighlights": {
-      "red": "RAFAEL NADAL",
-      "gold": "REAL MADRID’S BOARD"
+      "red": "Rafael Nadal",
+      "gold": "99.5%"
     },
     "tags": [
       "RAFAEL NADAL",

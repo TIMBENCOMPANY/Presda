@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-12",
     "terminologyChecked": true
   },
-  "title": "LA PSICOLOGÍA DE LAS SECTAS: POR QUÉ SEGUIMOS CIEGAMENTE",
+  "title": "Pertenencia y presión en los grupos de alto control",
   "seoTitle": "Psicología de las sectas: pertenencia, obediencia y control",
   "description": "Cómo la pertenencia puede convertirse en control coercitivo. Estudios de Asch y Milgram, casos documentados, límites científicos y autonomía.",
   "excerpt": "Cómo la pertenencia puede convertirse en control coercitivo. Estudios de Asch y Milgram, casos documentados, límites científicos y autonomía.",
   "headlineHighlights": {
-    "red": "SECTAS",
-    "gold": ""
+    "red": "Pertenencia",
+    "gold": "alto control"
   },
   "keywords": [
     "psicología de las sectas",
@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/cults-psychology-ai.png",
     "alt": "Ilustración editorial generada por IA de un público anónimo ante un orador desenfocado, sin representar un grupo real"
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Imagina una sala en la que todos aplauden una afirmación que te inquieta. Nada te impide guardar silencio. Sin embargo, ese silencio parece de pronto demasiado visible. Miras a quienes te recibieron, te ayudaron y te hicieron sentir comprendido. La pregunta cambia: ya no importa solamente si la afirmación es cierta, sino cuánto podría costarte discrepar. Es una escena imaginada, no el testimonio de una persona superviviente. Pero su tensión plantea un problema científico real."
+      "text": "El deseo de pertenecer es humano. En 1995, Roy Baumeister y Mark Leary revisaron los estudios sobre la importancia de los vínculos duraderos. Para entender cuándo un grupo unido ejerce coacción, conviene preguntar qué ocurre con esos vínculos cuando alguien discrepa o intenta marcharse. [Baumeister y Leary, 1995](https://doi.org/10.1037/0033-2909.117.3.497)"
     },
     {
       "type": "paragraph",

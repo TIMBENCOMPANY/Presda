@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const cultsArticle: Article = {
   "id": "241",
   "slug": "psychology-of-cults-why-people-follow-blindly",
-  "title": "THE PSYCHOLOGY OF CULTS: WHY PEOPLE FOLLOW BLINDLY",
+  "title": "How belonging and pressure shape life in high-control groups",
   "seoTitle": "The Psychology of Cults: Belonging, Obedience and Control",
   "metaDescription": "How belonging and group pressure can become coercive control. Original Asch and Milgram research, documented cases, limits and ways to protect autonomy.",
   "excerpt": "How belonging and group pressure can become coercive control. Original Asch and Milgram research, documented cases, limits and ways to protect autonomy.",
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-11",
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "12 min read",
   "headlineHighlights": {
-    "red": "CULTS",
-    "gold": ""
+    "red": "belonging",
+    "gold": "high-control groups"
   },
   "coverImage": "/articles/cults-psychology-ai.png",
   "coverAlt": "AI-generated editorial illustration of an anonymous audience facing a blurred speaker, not a photograph of an actual group",
@@ -28,7 +28,7 @@ export const cultsArticle: Article = {
     "obedience"
   ],
   "content": [
-    "Imagine a room where everyone applauds a claim you find troubling. Nothing prevents you from remaining silent. Yet silence suddenly feels conspicuous. You glance at the people who welcomed you, helped you and made you feel understood. The question changes: not simply whether the claim is true, but what disagreeing might cost. This is an imagined scene, not testimony from a survivor. Its tension opens a real scientific problem.",
+    "Belonging is an ordinary human motive. In 1995, Roy Baumeister and Mark Leary reviewed evidence for the importance of lasting social bonds. To understand when a close group becomes coercive, ask what happens to those bonds when someone disagrees or tries to leave. [Baumeister and Leary, 1995](https://doi.org/10.1037/0033-2909.117.3.497)",
     "People can conform, obey or defend a group while still thinking intensely. What narrows is sometimes the freedom to test conclusions, access alternatives or act on doubt. This investigation, with sources checked on 12 October 2026, examines how ordinary social needs can intersect with extraordinary control. Its title is a question about behaviour, not a diagnosis of everyone who joins an unconventional community.",
     "## Belonging is a need, not a defect",
     "Friendship, faith, political action and shared interests can provide meaning and mutual protection. Roy Baumeister and Mark Leary's 1995 review argued that forming enduring interpersonal attachments is a fundamental human motivation. That helps explain why acceptance matters; it does not establish that loneliness automatically produces recruitment into abusive groups. People may join for service, knowledge, ambition, companionship or convictions they sincerely hold. [Baumeister and Leary, 1995](https://doi.org/10.1037/0033-2909.117.3.497)",

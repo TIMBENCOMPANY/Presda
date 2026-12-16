@@ -10,7 +10,7 @@ export const conspiracyArticle: Article = {
   category: "Science",
   schemaType: "Article",
   date: "2026-10-12",
-  lastUpdated: "2026-10-12",
+  lastUpdated: "2026-12-16",
   author: "PRESDA Editorial",
   status: "published",
   readingTime: "11 min read",
@@ -20,7 +20,7 @@ export const conspiracyArticle: Article = {
   tags: ["conspiracy theories", "psychology", "cognitive bias", "misinformation", "critical thinking"],
   relatedSlugs: ["psychology-of-cults-why-people-follow-blindly", "paranoia-why-do-we-feel-watched"],
   content: [
-    "A wall of photographs, red string and clipped headlines seems to promise an answer: one hand, one plan, one explanation for events that otherwise feel chaotic. It is a familiar image because the mind is drawn to connections. Yet a connection is not proof of coordination. The central question is not whether a story feels coherent, but whether reliable evidence supports its specific claims.",
+    "Why might a hidden plot feel persuasive? A 2017 review grouped possible motives into three broad needs, for understanding, for security and for a positive view of oneself or one’s group. The authors left an important question open. Does adopting the belief actually satisfy those needs? [Douglas, Sutton and Cichocka, 2017](https://pubmed.ncbi.nlm.nih.gov/29276345/)",
     "Psychologists use conspiracy belief to describe acceptance of claims that powerful actors secretly coordinate to achieve a hidden, usually harmful goal. The label alone settles nothing. Governments and companies have sometimes concealed real wrongdoing. A sound investigation distinguishes documented coordination from an allegation that has not met its burden of evidence. This article reviews research and examples available through October 2026.",
     "## Uncertainty invites explanation, not necessarily conspiracy",
     "A sudden crisis, an opaque institution or a frightening loss can leave people with little control and incomplete information. A conspiracy account offers agents and intention where the official record may appear confusing. Reviews identify epistemic motives, such as wanting understanding, existential motives, such as wanting security and control, and social motives, such as protecting a valued identity. These are possible correlates, not a diagnosis and not proof that every believer shares one motive. [Douglas, Sutton and Cichocka, 2017](https://pubmed.ncbi.nlm.nih.gov/29276345/)",

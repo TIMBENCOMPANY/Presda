@@ -10,7 +10,7 @@ export const ownershipBatchArticles: Article[] = [
     "category": "Lifestyle",
     "schemaType": "Article",
     "date": "2026-10-22",
-    "lastUpdated": "2026-10-22",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "8 min read",
@@ -27,7 +27,7 @@ export const ownershipBatchArticles: Article[] = [
       "Identity"
     ],
     "content": [
-      "The small square of paper is almost weightless. Yet to its owner, a stamp can hold a country, a childhood and the memory of someone who taught them how to look. A watch may perform no task that a phone cannot do more accurately. An old car may demand more attention than it gives convenience. Their attraction begins where usefulness stops being the only measure of value.",
+      "A stamp inherited from a parent can be worth more to its owner than a rarer stamp bought yesterday. Russell Belk’s 1988 work on possessions and identity offers one explanation. An object can become part of how someone remembers and describes their own life. [Belk, 1988](https://criticalmanagement.uniud.it/fileadmin/user_upload/Belk_1988.pdf)",
       "Collecting is the deliberate selection and organization of objects that acquire meaning together. People collect for pleasure, knowledge, identity, connection and sometimes financial return. These motives overlap, but none explains every collector. Understanding the habit means taking both the objects and the people seriously, without reducing affection to a diagnosis or turning an auction price into proof of happiness.",
       "## When possessions become part of a person",
       "In his influential 1988 paper on the extended self, consumer researcher Russell Belk explored how possessions contribute to identity. An object can represent a relationship, achievement or version of ourselves. A collection makes those associations visible: a shelf of cameras can describe an education in photography; coins can express a fascination with vanished political worlds. This is an interpretive framework, not a claim that everyone needs possessions to have a stable identity. [Russell Belk: Possessions and the Extended Self](https://criticalmanagement.uniud.it/fileadmin/user_upload/Belk_1988.pdf)",

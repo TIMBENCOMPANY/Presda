@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los sprites pertenecen a los eventos luminosos transitorios, conocidos como TLE. A diferencia del rayo convencional, su luz característica aparece muy por encima de la nube de tormenta. La NOAA los distingue de los chorros azules y de los anillos expansivos llamados ELVES. Una fotografía de un sprite no muestra, por tanto, un rayo corriente que simplemente continúa hacia el espacio. [Fuente: www.nssl.noaa.gov](https://www.nssl.noaa.gov/education/svrwx101/lightning/types/)"
+      "text": "Los sprites pertenecen a los eventos luminosos transitorios, conocidos como TLE. A diferencia del rayo convencional, su luz característica aparece muy por encima de la nube de tormenta. La NOAA los distingue de los chorros azules y de los anillos expansivos llamados ELVES. Una fotografía de un sprite no muestra, por tanto, un rayo corriente que simplemente continúa hacia el espacio. [NOAA - fenómenos luminosos sobre las tormentas](https://www.nssl.noaa.gov/education/svrwx101/lightning/types/)"
     },
     {
       "type": "paragraph",
@@ -134,7 +134,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.nssl.noaa.gov",
+      "label": "NOAA - fenómenos luminosos sobre las tormentas",
       "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/types/"
     },
     {

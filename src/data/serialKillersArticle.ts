@@ -10,7 +10,7 @@ export const serialKillersArticle: Article = {
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-11",
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "12 min read",
@@ -28,7 +28,7 @@ export const serialKillersArticle: Article = {
     "neuroscience and violence"
   ],
   "content": [
-    "An investigator studies a board covered with photographs. The temptation is to imagine that the connecting thread will eventually reveal a single explanation: a damaged brain, an abusive childhood, a personality without conscience. The board in our illustration is fictional. The desire for an explanation is real. Repeated murder makes us search for a boundary between ordinary people and those capable of extraordinary harm.",
+    "An FBI review of serial murder found no single profile or motive that fits every case. That finding limits what readers can infer from a biography. Learning that an offender experienced a particular hardship tells us little about the many people who faced the same hardship and never harmed anyone. [FBI multidisciplinary report](https://www.fbi.gov/stats-services/publications/serial-murder/serial-murder-july-2008-pdf)",
     "Science offers no clean boundary of that kind. It offers definitions, imperfect observations and competing explanations. A case file can establish acts; an interview can suggest motives; a brain scan can reveal a statistical difference. None provides an unobstructed view into a person's inner life. This investigation draws on official records and peer-reviewed research checked in October 2026, while keeping victims and the limits of knowledge in view.",
     "## A category of crime, not a diagnosis",
     "The FBI's 2008 multidisciplinary report defines serial murder as the unlawful killing of at least two victims by the same offender or offenders in separate events. This is an investigative definition, not a mental disorder. It separates a repeated pattern from killings within one event without telling us why either occurred. The report rejects a universal offender profile and cautions against familiar myths about intelligence, motives and social isolation. [FBI multidisciplinary report, 2008](https://www.fbi.gov/stats-services/publications/serial-murder/serial-murder-july-2008-pdf)",

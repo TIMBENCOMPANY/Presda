@@ -10,7 +10,7 @@ export const jealousyArticle: Article = {
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-12",
-  "lastUpdated": "2026-10-12",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "10 min read",
@@ -28,7 +28,7 @@ export const jealousyArticle: Article = {
     "relationship trust"
   ],
   "content": [
-    "A phone lights up between two people who thought they knew each other. A name appears, a reply arrives late, and an ordinary evening acquires a second story. Perhaps there is a betrayal. Perhaps there is nothing. In this imagined opening, the most important event happens before either person speaks: uncertainty starts to feel like evidence.",
+    "The American Psychological Association describes jealousy as involving three positions, the person who feels jealous, someone they value and a perceived rival. The word “perceived” matters. Feeling threatened tells us how a situation looks to one person. It cannot establish what another person has done. [APA Dictionary of Psychology](https://dictionary.apa.org/jealousy)",
     "Jealousy can make a valued relationship feel suddenly precarious. It draws together fear, anger, sadness and comparison, sometimes producing a reasonable conversation and sometimes an investigation with no satisfactory ending. Understanding it requires separating emotion, interpretation and action. Feeling threatened does not establish infidelity, and feeling hurt does not give anyone authority over another person's freedom. This investigation draws on research checked in October 2026.",
     "## Jealousy is not simply another word for envy",
     "The American Psychological Association defines jealousy around a threatened valued relationship and a real or perceived rival. Envy concerns wanting an advantage or quality someone else has. You may envy another person's confidence while fearing that your partner finds them more attractive. Those experiences can overlap, but the questions differ: wanting what someone has versus fearing the loss of what matters to you. [APA: jealousy](https://dictionary.apa.org/jealousy) [APA: envy](https://dictionary.apa.org/envy)",

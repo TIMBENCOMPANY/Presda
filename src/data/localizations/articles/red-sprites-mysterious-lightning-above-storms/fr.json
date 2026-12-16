@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les sprites appartiennent aux événements lumineux transitoires, ou TLE. Contrairement à la foudre ordinaire, leur lumière caractéristique apparaît très au-dessus du nuage orageux. La NOAA les distingue des jets bleus et des anneaux lumineux en expansion appelés ELVES. Un sprite photographié n'est donc pas un éclair classique qui se prolongerait simplement vers l'espace. [Source: www.nssl.noaa.gov](https://www.nssl.noaa.gov/education/svrwx101/lightning/types/)"
+      "text": "Les sprites appartiennent aux événements lumineux transitoires, ou TLE. Contrairement à la foudre ordinaire, leur lumière caractéristique apparaît très au-dessus du nuage orageux. La NOAA les distingue des jets bleus et des anneaux lumineux en expansion appelés ELVES. Un sprite photographié n'est donc pas un éclair classique qui se prolongerait simplement vers l'espace. [NOAA - phénomènes lumineux au-dessus des orages](https://www.nssl.noaa.gov/education/svrwx101/lightning/types/)"
     },
     {
       "type": "paragraph",
@@ -134,7 +134,7 @@
   ],
   "sources": [
     {
-      "label": "Source: www.nssl.noaa.gov",
+      "label": "NOAA - phénomènes lumineux au-dessus des orages",
       "url": "https://www.nssl.noaa.gov/education/svrwx101/lightning/types/"
     },
     {

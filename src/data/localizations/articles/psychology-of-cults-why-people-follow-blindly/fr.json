@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-12",
     "terminologyChecked": true
   },
-  "title": "LA PSYCHOLOGIE DES SECTES : POURQUOI SUIVONS-NOUS AVEUGLÉMENT ?",
+  "title": "Appartenance et pression dans les groupes à forte emprise",
   "seoTitle": "Psychologie des sectes : appartenance, obéissance et emprise",
   "description": "Comment l’appartenance peut devenir une emprise coercitive. Expériences d’Asch et Milgram, cas documentés, limites scientifiques et autonomie.",
   "excerpt": "Comment l’appartenance peut devenir une emprise coercitive. Expériences d’Asch et Milgram, cas documentés, limites scientifiques et autonomie.",
   "headlineHighlights": {
-    "red": "SECTES",
-    "gold": ""
+    "red": "Appartenance",
+    "gold": "forte emprise"
   },
   "keywords": [
     "psychologie des sectes",
@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/cults-psychology-ai.png",
     "alt": "Illustration éditoriale générée par IA montrant un public anonyme face à un orateur flou, sans représenter un groupe réel"
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Imaginez une salle où chacun applaudit une affirmation qui vous dérange. Rien ne vous interdit de rester silencieux. Pourtant, ce silence devient soudain très visible. Vous regardez les personnes qui vous ont accueilli, aidé et compris. La question se déplace : il ne s’agit plus seulement de savoir si cette affirmation est vraie, mais de mesurer ce que coûterait un désaccord. Cette scène est imaginaire, pas le témoignage d’une victime. Sa tension pose toutefois un véritable problème scientifique."
+      "text": "Le besoin d’appartenance est courant. En 1995, Roy Baumeister et Mark Leary ont examiné les recherches sur l’importance des liens durables. Pour comprendre comment un groupe soudé peut devenir coercitif, demandons-nous ce que deviennent ces liens lorsqu’une personne conteste une décision ou souhaite partir. [Baumeister et Leary, 1995](https://doi.org/10.1037/0033-2909.117.3.497)"
     },
     {
       "type": "paragraph",

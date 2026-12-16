@@ -10,7 +10,7 @@ export const brandsArticle: Article = {
   "category": "Lifestyle",
   "schemaType": "Article",
   "date": "2026-10-11",
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "14 min read",
@@ -29,7 +29,7 @@ export const brandsArticle: Article = {
     "Brand loyalty"
   ],
   "content": [
-    "Imagine standing outside a shop at dusk. Two bags might carry the same things; two watches might tell the same time. Yet one name makes you slow down. Before you inspect a seam or a movement, the object has acquired a history, an audience and a possible place in your life. This is an imagined scene, not an observed customer interview. It captures a familiar commercial puzzle: why can a recognizable name change what something seems worth?",
+    "In a 1989 review, Akshay Rao and Kent Monroe found that buyers associated price and brand name with product quality. The studies measured perceived quality. To find out whether a more expensive bag lasts longer, a buyer would still need evidence about the stitching, materials and wear. [Rao and Monroe, 1989](https://journals.sagepub.com/doi/10.1177/002224378902600309)",
     "Consumers pay brand premiums for a mixture of functional benefits, expectations, trust, emotional meaning and social recognition. Neuroscience experiments illuminate parts of that process; economic theories explain particular incentives. Neither proves that expensive purchases are automatically irrational. The harder question is what a buyer receives for the additional money, and how clearly that buyer can distinguish a measurable advantage from an attractive story.",
     "## What exactly are we buying when we buy a brand?",
     "A brand is more than a logo. It is a set of associations attached to an identifiable seller: what the product does, how it looks, what happens when it fails and what using it may communicate. A familiar name can compress this information into a quick decision. That can be helpful when inspecting every alternative would take more time than the purchase deserves. Familiarity, however, can also substitute for comparison precisely when comparison matters most.",
