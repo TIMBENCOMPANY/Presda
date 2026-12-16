@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Una comparación de referencia halló cerca de un 98,8 % de letras idénticas en las secuencias alineadas de humanos y chimpancés. La cifra resulta de restar un 1,23 % de sustituciones al 100 %. Contar genes compartidos o comparar cromosomas completos responde a otra pregunta. La distinción importa más cuanto mayor es la distancia evolutiva. [Fuente: www.nature.com (1)](https://www.nature.com/articles/nature04072)"
+      "text": "Una comparación de referencia halló cerca de un 98,8 % de letras idénticas en las secuencias alineadas de humanos y chimpancés. La cifra resulta de restar un 1,23 % de sustituciones al 100 %. Contar genes compartidos o comparar cromosomas completos responde a otra pregunta. La distinción importa más cuanto mayor es la distancia evolutiva. [Nature - comparación de los genomas humano y del chimpancé en 2005](https://www.nature.com/articles/nature04072)"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una alineación coloca secuencias correspondientes lado a lado y mide coincidencias exactas en posiciones comparables. Inserciones, pérdidas, duplicaciones y reordenamientos afectan a lo que puede alinearse. La ortología pregunta si dos genes descienden del mismo gen ancestral. En una correspondencia uno a uno hay una copia en cada especie según las reglas del estudio. [Fuente: www.nature.com (1)](https://www.nature.com/articles/nature04072)"
+      "text": "Una alineación coloca secuencias correspondientes lado a lado y mide coincidencias exactas en posiciones comparables. Inserciones, pérdidas, duplicaciones y reordenamientos afectan a lo que puede alinearse. La ortología pregunta si dos genes descienden del mismo gen ancestral. En una correspondencia uno a uno hay una copia en cada especie según las reglas del estudio. [Nature - comparación de los genomas humano y del chimpancé en 2005](https://www.nature.com/articles/nature04072)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El estudio del gorila estimó una divergencia humano-gorila de alrededor del 1,75 %, equivalente a un 98,25 % de identidad con esa medida. Algunas regiones cuentan una historia distinta: una variante ancestral puede persistir durante varias separaciones y distribuirse de manera diferente. En conjunto, el humano y el chimpancé están más emparentados entre sí que con el gorila. [Fuente: www.nature.com (2)](https://www.nature.com/articles/nature10842)"
+      "text": "El estudio del gorila estimó una divergencia humano-gorila de alrededor del 1,75 %, equivalente a un 98,25 % de identidad con esa medida. Algunas regiones cuentan una historia distinta: una variante ancestral puede persistir durante varias separaciones y distribuirse de manera diferente. En conjunto, el humano y el chimpancé están más emparentados entre sí que con el gorila. [Nature · Genoma del gorila](https://www.nature.com/articles/nature10842)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2025, un estudio de Nature publicó secuencias de referencia mucho más completas para seis especies de simios no humanos. El equipo ensambló 215 cromosomas sin huecos de extremo a extremo. Las comparaciones anteriores veían mejor las regiones fáciles de ensamblar y alinear. Las repeticiones, grandes duplicaciones y zonas complejas de los extremos son más difíciles de situar. Las lecturas largas y las referencias más completas permiten estudiar mejor esas regiones y plantear preguntas que van más allá de las letras distintas en un alineamiento sencillo. [Fuente · Yoo et al., Nature](https://pubmed.ncbi.nlm.nih.gov/39131277/)"
+      "text": "En 2025, un estudio de Nature publicó secuencias de referencia mucho más completas para seis especies de simios no humanos. El equipo ensambló 215 cromosomas sin huecos de extremo a extremo. Las comparaciones anteriores veían mejor las regiones fáciles de ensamblar y alinear. Las repeticiones, grandes duplicaciones y zonas complejas de los extremos son más difíciles de situar. Las lecturas largas y las referencias más completas permiten estudiar mejor esas regiones y plantear preguntas que van más allá de las letras distintas en un alineamiento sencillo. [Nature · Estudio de Yoo y su equipo](https://pubmed.ncbi.nlm.nih.gov/39131277/)"
     },
     {
       "type": "subheading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La estimación clásica para el chimpancé describe las letras alineadas. En las comparaciones de simios del estudio reciente, entre el 12,5 y el 27,3 % de un genoma no se alineaba o no encajaba en una correspondencia simple uno a uno. El intervalo abarca comparaciones distintas y mide otro fenómeno. Restarlo de 100 no produce una nueva cifra de identidad entre humanos y chimpancés. Hay que revisar qué genomas se usaron y cómo se trataron sustituciones, inserciones, pérdidas, copias adicionales y bloques difíciles de emparejar. [Fuente · Yoo et al., Nature](https://pubmed.ncbi.nlm.nih.gov/39131277/) [Fuente · Chimpanzee Sequencing and Analysis Consortium](https://www.nature.com/articles/nature04072)"
+      "text": "La estimación clásica para el chimpancé describe las letras alineadas. En las comparaciones de simios del estudio reciente, entre el 12,5 y el 27,3 % de un genoma no se alineaba o no encajaba en una correspondencia simple uno a uno. El intervalo abarca comparaciones distintas y mide otro fenómeno. Restarlo de 100 no produce una nueva cifra de identidad entre humanos y chimpancés. Hay que revisar qué genomas se usaron y cómo se trataron sustituciones, inserciones, pérdidas, copias adicionales y bloques difíciles de emparejar. [Nature · Estudio de Yoo y su equipo](https://pubmed.ncbi.nlm.nih.gov/39131277/) [Fuente · Chimpanzee Sequencing and Analysis Consortium](https://www.nature.com/articles/nature04072)"
     },
     {
       "type": "heading",
@@ -126,7 +126,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Alrededor del 60 % de los genes del pollo codificantes de proteínas tenían un equivalente humano único. Es una fracción de genes del pollo y no se compara directamente con el 98,8 % de identidad entre letras alineadas de humanos y chimpancés. Ambos datos registran la ascendencia común a escalas distintas. [Fuente: www.nature.com (5)](https://www.nature.com/articles/nature03154)"
+      "text": "Alrededor del 60 % de los genes del pollo codificantes de proteínas tenían un equivalente humano único. Es una fracción de genes del pollo y no se compara directamente con el 98,8 % de identidad entre letras alineadas de humanos y chimpancés. Ambos datos registran la ascendencia común a escalas distintas. [Nature · Consorcio del genoma del pollo](https://www.nature.com/articles/nature03154)"
     },
     {
       "type": "heading",
@@ -134,7 +134,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El genoma de Arabidopsis reveló genes conservados entre eucariotas y familias características de plantas. Mecanismos antiguos ayudan a empaquetar el ADN y mantener la célula. Un porcentaje universal ocultaría la diferencia entre esa herencia común y secuencias de trayectorias muy distintas. [Fuente: www.nature.com (6)](https://www.nature.com/articles/35048692)"
+      "text": "El genoma de Arabidopsis reveló genes conservados entre eucariotas y familias características de plantas. Mecanismos antiguos ayudan a empaquetar el ADN y mantener la célula. Un porcentaje universal ocultaría la diferencia entre esa herencia común y secuencias de trayectorias muy distintas. [Nature · Proyecto del genoma de Arabidopsis](https://www.nature.com/articles/35048692)"
     },
     {
       "type": "paragraph",
@@ -167,7 +167,7 @@
       "url": "https://www.nature.com/articles/nature04072"
     },
     {
-      "label": "Referencia en inglés · Gorilla genome study",
+      "label": "Nature · Genoma del gorila",
       "url": "https://www.nature.com/articles/nature10842"
     },
     {
@@ -179,11 +179,11 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2680341/"
     },
     {
-      "label": "Referencia en inglés · Chicken genome consortium",
+      "label": "Nature · Consorcio del genoma del pollo",
       "url": "https://www.nature.com/articles/nature03154"
     },
     {
-      "label": "Referencia en inglés · Arabidopsis Genome Initiative",
+      "label": "Nature · Proyecto del genoma de Arabidopsis",
       "url": "https://www.nature.com/articles/35048692"
     },
     {
@@ -195,7 +195,7 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/"
     },
     {
-      "label": "Fuente · Yoo et al., Nature",
+      "label": "Nature · Estudio de Yoo y su equipo",
       "url": "https://pubmed.ncbi.nlm.nih.gov/39131277/"
     }
   ],

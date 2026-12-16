@@ -144,63 +144,63 @@
   ],
   "sources": [
     {
-      "label": "NHGRI, 2005 genome comparison: comparable sequences versus insertions and deletions",
+      "label": "NHGRI · Comparaison des génomes de 2005",
       "url": "https://www.genome.gov/15515096/2005-release-new-genome-comparison-finds-chimps-humans-very-similar-at-dna-level"
     },
     {
-      "label": "Chimpanzee Sequencing and Analysis Consortium, Nature (2005), Initial sequence of the chimpanzee genome",
+      "label": "Nature · Consortium du génome du chimpanzé",
       "url": "https://www.nature.com/articles/nature04072"
     },
     {
-      "label": "Yoo et al., Nature (2025), Complete sequencing of ape genomes",
+      "label": "Yoo et al. · Génomes des grands singes",
       "url": "https://www.nature.com/articles/s41586-025-08816-3"
     },
     {
-      "label": "NHGRI, DNA Sequencing Fact Sheet",
+      "label": "NHGRI · Séquençage de l’ADN",
       "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"
     },
     {
-      "label": "NHGRI, Comparative Genomics Fact Sheet",
+      "label": "NHGRI · Génomique comparative",
       "url": "https://www.genome.gov/about-genomics/fact-sheets/Comparative-Genomics-Fact-Sheet"
     },
     {
-      "label": "Prüfer et al., Nature (2012), The bonobo genome compared with chimpanzee and human genomes",
+      "label": "Prüfer et al. · Génome du bonobo",
       "url": "https://www.nature.com/articles/nature11128"
     },
     {
-      "label": "Scally et al., Nature (2012), Insights into hominid evolution from the gorilla genome sequence",
+      "label": "Scally et al. · Évolution des hominidés",
       "url": "https://www.nature.com/articles/nature10842"
     },
     {
-      "label": "Smithsonian Human Origins, Genetics: human and chimpanzee ancestry",
+      "label": "Smithsonian · Génétique humaine et chimpanzés",
       "url": "https://humanorigins.si.edu/evidence/genetics"
     },
     {
-      "label": "Ijdo et al., PNAS (1991), Origin of human chromosome 2: an ancestral telomere-telomere fusion",
+      "label": "Ijdo et al. · Origine du chromosome 2 humain",
       "url": "https://doi.org/10.1073/pnas.88.20.9051"
     },
     {
-      "label": "Fan et al., Genome Research (2002), Genomic structure of the ancestral chromosome fusion site",
+      "label": "Fan et al. · Site de fusion chromosomique ancestrale",
       "url": "https://genome.cshlp.org/content/12/11/1651.full.pdf"
     },
     {
-      "label": "Kanton et al., Nature (2019), Organoid single-cell genomic atlas of brain development",
+      "label": "Kanton et al. · Génomique unicellulaire des organoïdes",
       "url": "https://www.nature.com/articles/s41586-019-1654-9"
     },
     {
-      "label": "Heide et al., Science (2020), ARHGAP11B and fetal marmoset neocortex development",
+      "label": "Heide et al. · Étude du développement cérébral du ouistiti",
       "url": "https://doi.org/10.1126/science.abb2401"
     },
     {
-      "label": "NHGRI, Genetic Drift",
+      "label": "NHGRI · Dérive génétique",
       "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift"
     },
     {
-      "label": "Hublin et al., Nature (2017), New fossils from Jebel Irhoud and the pan-African origin of Homo sapiens",
+      "label": "Hublin et al. · Fossiles de Djebel Irhoud",
       "url": "https://www.nature.com/articles/nature22336"
     },
     {
-      "label": "Richter et al., Nature (2017), The age of the hominin fossils from Jebel Irhoud",
+      "label": "Richter et al. · Datation des fossiles",
       "url": "https://www.nature.com/articles/nature22335"
     }
   ],
