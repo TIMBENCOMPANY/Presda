@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Agile Robots anunció el 12 de noviembre que había captado 500 millones de dólares en una ronda liderada por SoftBank. Reuters informó de que la operación valoró en 8.500 millones de dólares a la empresa de Múnich y de que NVIDIA y Hitachi participaron. La primera cifra corresponde al total captado. La segunda es la valoración implícita de la compañía. [Fuente: www.investing.com](https://www.investing.com/news/stock-market-news/softbank-nvidia-back-germanys-agile-robots-at-85-billion-valuation-5020769)"
+      "text": "Agile Robots anunció el 12 de noviembre que había captado 500 millones de dólares en una ronda liderada por SoftBank. Reuters informó de que la operación valoró en 8.500 millones de dólares a la empresa de Múnich y de que NVIDIA y Hitachi participaron. La primera cifra corresponde al total captado. La segunda es la valoración implícita de la compañía. [Reuters, importe de la ronda y valoración](https://www.investing.com/news/stock-market-news/softbank-nvidia-back-germanys-agile-robots-at-85-billion-valuation-5020769)"
     },
     {
       "type": "heading",
@@ -72,7 +72,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.investing.com",
+      "label": "Reuters, importe de la ronda y valoración",
       "url": "https://www.investing.com/news/stock-market-news/softbank-nvidia-back-germanys-agile-robots-at-85-billion-valuation-5020769"
     },
     {

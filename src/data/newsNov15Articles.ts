@@ -6023,7 +6023,7 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "710",
     "slug": "achraf-hakimi-caf-african-player-year-2026",
-    "title": "Achraf Hakimi Wins the 2026 CAF African Ballon d’Or",
+    "title": "Achraf Hakimi Wins the 2026 CAF Men’s Player of the Year Award",
     "seoTitle": "Achraf Hakimi Wins CAF African Player of the Year 2026",
     "seoTitleAbsolute": true,
     "metaDescription": "Achraf Hakimi wins CAF’s 2026 Men’s Player of the Year in Lagos, retaining his crown. Verified award details, PSG season highlights and Morocco context.",
@@ -6031,7 +6031,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-12-02",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -6039,7 +6039,7 @@ export const newsNov15Articles: Article[] = [
     "coverAlt": "AI-assisted illustration of Achraf Hakimi holding a gold CAF-style football award",
     "headlineHighlights": {
       "red": "Achraf Hakimi",
-      "gold": "2026 CAF African Ballon d’Or"
+      "gold": "2026 CAF"
     },
     "tags": [
       "Achraf Hakimi",

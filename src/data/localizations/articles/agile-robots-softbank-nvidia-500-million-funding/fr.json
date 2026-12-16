@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Agile Robots a annoncé le 12 novembre avoir levé 500 millions de dollars lors d’un tour mené par SoftBank. Selon Reuters, l’opération valorise l’entreprise munichoise à 8,5 milliards de dollars. NVIDIA et Hitachi font partie des investisseurs. Le premier montant correspond à l’ensemble des fonds levés. Le second est la valeur de l’entreprise implicite dans l’opération. [Source: www.investing.com](https://www.investing.com/news/stock-market-news/softbank-nvidia-back-germanys-agile-robots-at-85-billion-valuation-5020769)"
+      "text": "Agile Robots a annoncé le 12 novembre avoir levé 500 millions de dollars lors d’un tour mené par SoftBank. Selon Reuters, l’opération valorise l’entreprise munichoise à 8,5 milliards de dollars. NVIDIA et Hitachi font partie des investisseurs. Le premier montant correspond à l’ensemble des fonds levés. Le second est la valeur de l’entreprise implicite dans l’opération. [Reuters, montant du financement et valorisation](https://www.investing.com/news/stock-market-news/softbank-nvidia-back-germanys-agile-robots-at-85-billion-valuation-5020769)"
     },
     {
       "type": "heading",
@@ -72,7 +72,7 @@
   ],
   "sources": [
     {
-      "label": "Source: www.investing.com",
+      "label": "Reuters, montant du financement et valorisation",
       "url": "https://www.investing.com/news/stock-market-news/softbank-nvidia-back-germanys-agile-robots-at-85-billion-valuation-5020769"
     },
     {

@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const aiDangerArticle: Article = {
   "id": "221",
   "slug": "ai-danger-development-pause-coxon-hinton-sanders",
-  "title": "THE AI DANGER: WHY EXPERTS ARE CALLING FOR A PAUSE",
+  "title": "Why Some Researchers Want a Pause in AI Development",
   "seoTitle": "AI Development Pause: Coxon, Hinton and Sanders Explained",
   "metaDescription": "Why Jacob Coxon, Geoffrey Hinton and Bernie Sanders warn about advanced AI, how their proposals differ, and what a verifiable pause would require.",
   "excerpt": "Why Jacob Coxon, Geoffrey Hinton and Bernie Sanders warn about advanced AI, how their proposals differ, and what a verifiable pause would require.",
   "category": "AI",
   "schemaType": "Article",
   "date": "2026-10-09",
-  "lastUpdated": "2026-10-09",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "12 min read",
   "headlineHighlights": {
-    "red": "THE AI DANGER",
-    "gold": "A PAUSE"
+    "red": "Researchers",
+    "gold": "AI Development"
   },
   "coverImage": "/articles/jacob-coxon-ai-safety-editorial-illustration.png",
   "coverAlt": "AI-generated editorial illustration inspired by Jacob Coxon in an imagined interview, with OpenAI, Anthropic and Google DeepMind logos; not a real photograph or proof of affiliation",

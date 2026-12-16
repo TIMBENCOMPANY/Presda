@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-21",
     "terminologyChecked": true
   },
-  "title": "Afrique : les destinations de voyage les plus méconnues",
+  "title": "15 destinations en Afrique, de Tafraoute à Kairouan",
   "seoTitle": "15 destinations africaines méconnues : guide pratique",
   "description": "Quinze destinations africaines, de Tafraoute à Rodrigues : cultures, paysages, saisons, accès, budget et précautions pour préparer son voyage.",
   "excerpt": "Quinze destinations africaines, de Tafraoute à Rodrigues : cultures, paysages, saisons, accès, budget et précautions pour préparer son voyage.",
   "headlineHighlights": {
-    "red": "Afrique",
-    "gold": "les plus méconnues"
+    "red": "15 destinations",
+    "gold": "Afrique"
   },
   "keywords": [
     "Afrique",
@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-21",
-  "updatedAt": "2026-10-21",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/travel-africa-hero.png",
     "alt": "Illustration éditoriale générée par IA pour PRESDA : paysage côtier africain imaginé, sans identification à un lieu réel documenté."
@@ -178,7 +178,7 @@
   ],
   "sources": [
     {
-      "label": "Moroccan tourism office: regional landscapes",
+      "label": "Office national marocain du tourisme, paysages du Maroc",
       "url": "https://www.visitmorocco.com/sites/default/files/atoms/files/Brochure%20Maroc%20G%C2%82n%C2%82ral%20FR%20WEB.pdf"
     },
     {

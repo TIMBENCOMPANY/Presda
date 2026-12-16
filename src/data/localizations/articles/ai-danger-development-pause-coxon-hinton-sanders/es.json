@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-09",
     "terminologyChecked": true
   },
-  "title": "EL PELIGRO DE LA IA: POR QUÉ LOS EXPERTOS PIDEN UNA PAUSA",
+  "title": "Por qué algunos investigadores piden una pausa en el desarrollo de la IA",
   "seoTitle": "Pausa de la IA: Coxon, Hinton y Sanders, explicados",
   "description": "Las advertencias de Jacob Coxon, Geoffrey Hinton y Bernie Sanders, sus diferencias y las condiciones para una pausa verificable de la IA avanzada.",
   "excerpt": "Las advertencias de Jacob Coxon, Geoffrey Hinton y Bernie Sanders, sus diferencias y las condiciones para una pausa verificable de la IA avanzada.",
   "headlineHighlights": {
-    "red": "EL PELIGRO DE LA IA",
-    "gold": "UNA PAUSA"
+    "red": "investigadores",
+    "gold": "desarrollo de la IA"
   },
   "keywords": [
     "Pausa de la IA: Coxon, Hinton y Sanders, explicados",
@@ -27,7 +27,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-09",
-  "updatedAt": "2026-10-09",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/jacob-coxon-ai-safety-editorial-illustration.png",
     "alt": "Ilustración editorial generada con IA inspirada en Jacob Coxon en una entrevista imaginada con logotipos de OpenAI, Anthropic y Google DeepMind; no es una foto real ni acredita afiliación"
@@ -188,7 +188,7 @@
   ],
   "sources": [
     {
-      "label": "New York City Council, 5 October 2026: hearing and Coxon testimony",
+      "label": "Concejo Municipal de Nueva York, testimonio de Jacob Coxon del 5 de octubre de 2026",
       "url": "https://council.nyc.gov/press/2026/10/05/3278/"
     },
     {

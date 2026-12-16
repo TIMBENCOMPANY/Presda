@@ -3,22 +3,22 @@ export const travelBatchArticles: Article[] = [
   {
     "id": "303",
     "slug": "africa-underrated-travel-destinations",
-    "title": "Africa’s Most Underrated Travel Destinations",
+    "title": "15 Places to Explore in Africa, From Tafraoute to Kairouan",
     "seoTitle": "15 Underrated African Destinations: A Practical Travel Guide",
     "metaDescription": "Explore 15 African destinations with cultural context, seasonal advice, access, cost drivers and planning cautions, from Tafraoute to Rodrigues.",
     "excerpt": "Explore 15 African destinations with cultural context, seasonal advice, access, cost drivers and planning cautions, from Tafraoute to Rodrigues.",
     "category": "Travel",
     "schemaType": "Article",
     "date": "2026-10-21",
-    "lastUpdated": "2026-10-21",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "11 min read",
     "coverImage": "/articles/travel-africa-hero.png",
     "coverAlt": "PRESDA AI-generated editorial illustration of an imagined African coastal landscape. It does not depict a verified destination or documentary scene.",
     "headlineHighlights": {
-      "red": "Africa’s",
-      "gold": "Underrated Travel Destinations"
+      "red": "15 Places",
+      "gold": "Africa"
     },
     "tags": [
       "Africa",
