@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Locale } from "@/lib/i18n/routing";
-import { languageDestination } from "@/lib/i18n/routing";
+import { articleReferenceHref, languageDestination } from "@/lib/i18n/routing";
 import { translationRoutes } from "@/lib/i18n/registry";
 
 /** Editorial markdown links only. React escapes text; no HTML is accepted. */
@@ -9,7 +9,10 @@ export function LocalizedInlineText({ text, locale }: { text: string; locale: Lo
     if (part.startsWith("**") && part.endsWith("**")) return <strong key={index}>{part.slice(2, -2)}</strong>;
     const match = part.match(/^\[([^\]]+)\]\(((?:[^()]|\([^()]*\))+)\)$/);
     if (!match) return part;
-    const [, label, target] = match;
+    const [, label, original] = match;
+    const target = original.startsWith("https://presda.com/articles/")
+      ? articleReferenceHref(original, locale, translationRoutes)
+      : original;
     if (target.startsWith("/") && !target.startsWith("//")) {
       const [path, fragment] = target.split("#", 2);
       const destination = languageDestination(path, locale, translationRoutes);

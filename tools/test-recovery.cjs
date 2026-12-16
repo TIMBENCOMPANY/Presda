@@ -30,6 +30,13 @@ for(const bad of [{seo:''},{alt:''},{updated:'2026-10-01'},{updated:'2026-02-30'
   assert.throws(()=>validateEdition({...fixture,...bad}))
 require('./register-typescript.cjs')
 const { articleReferenceHref } = require('../src/lib/i18n/routing.ts')
+const { LocalizedInlineText } = require('../src/components/LocalizedInlineText.tsx')
+for (const locale of ['ar','fr','es']) {
+  const article = '/articles/psychology-of-brands-why-we-pay-more-for-a-name/'
+  const inline = url => LocalizedInlineText({text:'[Read]('+url+')',locale}).find(x=>x?.props)?.props.href
+  assert.equal(inline('https://presda.com'+article),'/'+locale+article)
+  assert.equal(inline('https://example.com'+article),'https://example.com'+article)
+}
 const articleRoutes = [{locale:'ar',englishPath:'/articles/history/',path:'/ar/articles/history/'}]
 const articleRef='https://presda.com/articles/history/'
 assert.equal(articleReferenceHref(articleRef,'ar',articleRoutes),articleRoutes[0].path)
