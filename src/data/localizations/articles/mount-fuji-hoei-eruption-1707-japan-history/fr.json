@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le 16 décembre 1707, le mont Fuji est entré en éruption sur son flanc sud-est. L’éruption Hōei a dispersé des matériaux volcaniques vers l’est du Japon et laissé un cratère visible. Son héritage ne se résume pas à une explosion spectaculaire: les dépôts ont perturbé l’agriculture et favorisé des inondations ultérieures. Les reconstitutions japonaises situent la fin de l’activité principale au début de janvier 1708, bien avant la disparition de ses conséquences sociales. [Source · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Source · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf)"
+      "text": "Le 16 décembre 1707, le mont Fuji est entré en éruption sur son flanc sud-est. L’éruption Hōei a dispersé des matériaux volcaniques vers l’est du Japon et laissé un cratère visible. Son héritage ne se résume pas à une explosion spectaculaire: les dépôts ont perturbé l’agriculture et favorisé des inondations ultérieures. Les reconstitutions japonaises situent la fin de l’activité principale au début de janvier 1708, bien avant la disparition de ses conséquences sociales. [Agence météorologique japonaise - chronologie des éruptions du mont Fuji](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Source · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf)"
     },
     {
       "type": "heading",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Fuji est un stratovolcan, construit par des activités répétées plutôt que par un événement unique. L’UNESCO décrit ce sommet de 3 776 mètres comme un paysage culturel façonné par les pèlerinages, les pratiques religieuses et les arts. Son inscription en 2013 concerne ce patrimoine culturel. Elle ne signifie pas la fin de l’activité géologique. Sa silhouette régulière peut masquer la diversité des éruptions sommitales et latérales de son histoire. [Source · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Source · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
+      "text": "Le Fuji est un stratovolcan, construit par des activités répétées plutôt que par un événement unique. L’UNESCO décrit ce sommet de 3 776 mètres comme un paysage culturel façonné par les pèlerinages, les pratiques religieuses et les arts. Son inscription en 2013 concerne ce patrimoine culturel. Elle ne signifie pas la fin de l’activité géologique. Sa silhouette régulière peut masquer la diversité des éruptions sommitales et latérales de son histoire. [Agence météorologique japonaise - chronologie des éruptions du mont Fuji](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Source · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
     },
     {
       "type": "table",
@@ -115,7 +115,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La planification japonaise étudie les éruptions passées pour envisager les effets de retombées sur des territoires très connectés. Un scénario sert à préparer, pas à annoncer une éruption imminente. L’histoire Hōei réunit dépôts, archives et transformations des moyens de subsistance. Elle rappelle qu’un paysage culturel admiré reste un système géologique. Reconnaître sa valeur artistique et spirituelle est compatible avec une compréhension documentée de ses risques. [Source · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Source · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html) [Source · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
+      "text": "La planification japonaise étudie les éruptions passées pour envisager les effets de retombées sur des territoires très connectés. Un scénario sert à préparer, pas à annoncer une éruption imminente. L’histoire Hōei réunit dépôts, archives et transformations des moyens de subsistance. Elle rappelle qu’un paysage culturel admiré reste un système géologique. Reconnaître sa valeur artistique et spirituelle est compatible avec une compréhension documentée de ses risques. [Agence météorologique japonaise - chronologie des éruptions du mont Fuji](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Source · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html) [Source · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
     },
     {
       "type": "paragraph",
@@ -124,7 +124,7 @@
   ],
   "sources": [
     {
-      "label": "Source · www.data.jma.go.jp",
+      "label": "Agence météorologique japonaise - chronologie des éruptions du mont Fuji",
       "url": "https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html"
     },
     {

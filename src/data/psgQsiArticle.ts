@@ -2,22 +2,22 @@ import type { Article } from "@/data/articles";
 export const psgQsiArticle: Article = {
   "id": "302",
   "slug": "nasser-al-khelaifi-psg-qsi-70-million-transformation",
-  "title": "Nasser Al-Khelaifi: The €70 Million Deal That Changed PSG Forever",
-  "seoTitle": "Al-Khelaifi and PSG: The €70m Deal, QSI and European Success",
+  "title": "How QSI acquired PSG and where Nasser Al-Khelaifi fits in",
+  "seoTitle": "How QSI acquired PSG and where Nasser Al-Khelaifi fits in",
   "metaDescription": "How QSI transformed PSG from its 2011 takeover to two European titles: Al-Khelaifi, superstar spending, financial growth and Luis Enrique’s revolution.",
   "excerpt": "How QSI transformed PSG from its 2011 takeover to two European titles: Al-Khelaifi, superstar spending, financial growth and Luis Enrique’s revolution.",
   "category": "Sport",
   "schemaType": "Article",
   "date": "2026-10-20",
-  "lastUpdated": "2026-10-20",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
   "coverImage": "/articles/psg-qsi-hero.png",
   "coverAlt": "PRESDA AI-generated editorial illustration of Nasser Al-Khelaifi in an imagined PSG office. The trophies and setting are illustrative, not a documentary photograph or verified trophy-room inventory.",
   "headlineHighlights": {
-    "red": "Nasser Al-Khelaifi",
-    "gold": "Changed PSG Forever"
+    "red": "QSI",
+    "gold": "PSG"
   },
   "tags": [
     "Paris Saint-Germain",
@@ -27,7 +27,7 @@ export const psgQsiArticle: Article = {
     "Football finance"
   ],
   "content": [
-    "Paris Saint-Germain’s transformation is often compressed into a seductive equation: buy a football club for €70 million, fill it with superstars, then watch it become a European giant. The real story is more demanding. It involves an acquisition in stages, years of additional investment, costly disappointments and a gradual change in what the team expected from its most talented players.",
+    "Two figures recur in accounts of Qatar Sports Investments and Paris Saint-Germain. One is a share of the club, 70%. The other is a reported purchase price, €70 million. They describe different aspects of a takeover that took place in stages.",
     "By October 2026, PSG had won consecutive Champions League titles. Nasser Al-Khelaifi had become the public face of that transformation, but the ownership distinction matters: Qatar Sports Investments, or QSI, acquired PSG. Al-Khelaifi led the project as chairman and club president; he did not personally purchase the club. The reported €70 million is an entry figure, not the total cost of building modern PSG.",
     "## What did the €70 million actually buy?",
     "QSI took a 70% controlling stake in 2011. In March 2012, Reuters reported the purchase of the remaining 30%. These were separate steps toward full ownership, not a single personal transaction by the president. Contemporary reporting establishes the sequence more securely than the familiar headline price establishes a complete acquisition accounting. [Reuters: the remaining stake](https://www.moneycontrol.com/news/business/wire-news/-2009413.html)",

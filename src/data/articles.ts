@@ -9234,18 +9234,18 @@ export const articles: Article[] = [
   {
     "id": "099",
     "slug": "naza-documentary-israel-filmmakers-citizenship-controversy",
-    "title": "NAZA: WHY ISRAELI LEADERS WANT TO PUNISH THE FILMMAKERS BEHIND THE GAZA DOCUMENTARY",
-    "seoTitle": "NAZA Controversy: Gaza Film, IDF Response and Citizenship Threats",
-    "metaDescription": "What NAZA alleges, why Israeli leaders want action against its filmmakers, and what Netanyahu’s proposed citizenship laws would mean. Facts and responses.",
+    "title": "NAZA and the September 2026 calls to revoke the filmmakers’ citizenship",
+    "seoTitle": "NAZA and the September 2026 calls to revoke the filmmakers’ citizenship",
+    "metaDescription": "What Israeli officials proposed in September 2026 after the Gaza documentary NAZA screened in Venice, and what the public record showed by September 17.",
     "schemaType": "NewsArticle",
     "headlineHighlights": {
       "red": "NAZA",
-      "gold": "GAZA DOCUMENTARY"
+      "gold": "September 2026"
     },
-    "excerpt": "A Venice-winning Gaza documentary has become a dispute over military accountability, free expression and citizenship. What is confirmed, what is alleged and what Israeli leaders are proposing.",
+    "excerpt": "What Israeli officials proposed in September 2026 after the Gaza documentary NAZA screened in Venice, and what the public record showed by September 17.",
     "category": "World",
     "date": "2026-09-17",
-    "lastUpdated": "2026-09-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/naza-israel-film-documentary-war-palestine.webp",
     "coverAlt": "Editorial mural illustration of NAZA filmmakers Yuval Abraham and Rachel Szor with hostile graffiti; not an arrest photograph or a verified documentary scene",
@@ -9262,7 +9262,7 @@ export const articles: Article[] = [
       "Benjamin Netanyahu"
     ],
     "content": [
-      "Developing story. Reporting checked on September 17, 2026. This article distinguishes verified events, testimony, official responses and proposals. Yuval Abraham and Rachel Szor’s Israeli citizenship has NOT been revoked in the reporting reviewed for this publication.",
+      "This article covers events through September 17, 2026. Israeli officials called for action against filmmakers Yuval Abraham and Rachel Szor. The reports available by that date documented a demand to revoke citizenship, without establishing that a revocation had taken place.",
       "NAZA arrived in Venice as a documentary about the conduct of Israel’s war in Gaza. Within days, the argument had expanded to whether the Israeli filmmakers behind it should face legal action or lose their citizenship. On September 16, Prime Minister Benjamin Netanyahu promised legislation targeting people who defame Israeli soldiers. [Reuters: Netanyahu’s proposed measures](https://www.marketscreener.com/news/netanyahu-steps-up-threats-against-directors-of-gaza-documentary-naza-ce785bd2d18ef221)",
       "There are two questions here, and neither answers the other. Are the film’s allegations supported by evidence? And what limits should a state place on citizens who publish allegations against its armed forces? A festival prize does not establish a legal finding. An official condemnation does not, by itself, disprove testimony.",
       "Image note: the hero is an editorial illustration/reconstruction of hostile mural imagery. The painted accusations, targeting symbols and placards are not PRESDA’s characterization of the filmmakers, evidence of criminal guilt, or documentation of their arrest. It is not presented as an authenticated photograph of a particular mural.",
@@ -9296,7 +9296,7 @@ export const articles: Article[] = [
       "Zamir instructed the military’s legal leadership to examine possible action concerning the film and those involved. He separately ordered examination of suspected disclosure of classified material. The distinction matters: a proposed defamation action and an inquiry into a possible leak concern different questions. An instruction to examine a case is not a finding of guilt. [The Times of Israel: legal and information-security inquiries](https://www.timesofisrael.com/idf-chief-floats-legal-action-against-naza-film-orders-probe-of-leaked-material/)",
       "On September 16, Netanyahu said he would advance two bills: one concerning citizenship withdrawal for defaming soldiers, and another multiplying statutory defamation damages by 20. Reuters reported these as promised measures. Their eventual text, legislative progress and application cannot be assumed from the announcement. [Reuters: two proposed bills](https://www.marketscreener.com/news/netanyahu-steps-up-threats-against-directors-of-gaza-documentary-naza-ce785bd2d18ef221)",
       "## CAN ISRAEL ACTUALLY STRIP THEIR CITIZENSHIP?",
-      "As of this article’s reporting check, Abraham and Szor have not been stripped of citizenship. A minister’s demand does not itself alter their nationality. Nor should the existence of a citizenship-revocation power be confused with a general power to remove citizenship for criticizing the military.",
+      "A minister’s public request and a formal decision affecting a person’s nationality are different records. The September coverage cited here establishes the former.",
       "Israel already has legislation allowing revocation in specified circumstances. In its account of the 2022 Supreme Court ruling, Adalah, a legal-rights organization involved in the litigation, explains that Article 11(b)(2) permits an interior-minister application to the judiciary over a legally defined breach of loyalty. The court described its use as exceptional. Adalah opposed the power and should be read as a participant in that legal dispute. [Adalah: explanation of the 2022 ruling](https://www.adalah.org/en/content/view/10693)",
       "That background is narrower than the claim that a culture minister can cancel someone’s passport because of a documentary. Whether any existing provision could lawfully apply to these filmmakers would require a specific legal basis, evidence and the relevant process. The new measures Netanyahu described must also be distinguished from existing law. This article does not predict how a court would rule on a bill that has not been examined here in final enacted form.",
       "President Isaac Herzog rejected the citizenship idea as having no prospect while also criticizing the film, according to The Times of Israel. His position illustrates that opposition to NAZA and opposition to stripping its directors’ nationality can coexist. [The Times of Israel: Herzog and the citizenship proposal](https://www.timesofisrael.com/pm-pledges-bill-to-strip-citizenship-from-those-who-smear-idf-abroad-amid-naza-outcry/)",
@@ -16742,15 +16742,15 @@ export const articles: Article[] = [
       "Long before the United States existed, hundreds of Indigenous nations built communities, governments, trade networks and cultures across North America.",
     category: "History",
     date: "2026-09-15",
-    lastUpdated: "2026-09-15",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/native-americans-history-indigenous-peoples.png",
     coverAlt:
       "Cinematic editorial reconstruction of a Plains Indigenous rider overlooking a nighttime camp, river valley and bison under a full moon.",
     homepageImagePosition: "50% 50%",
     content: [
-      "Before there was an America, there was no United States, no New York, no Washington, no border with Canada or Mexico.",
-      "Yet North America was not empty.",
+      "How many Indigenous nations lived in North America before the United States existed? The modern federal register cannot answer that question. It describes a legal relationship with a government that did not yet exist.",
+      "A better starting point is a map of rivers, food sources and trade routes. It helps explain how communities separated by long distances could exchange goods and ideas.",
       "Across forests, deserts, coasts, plains, river valleys and Arctic landscapes lived diverse Indigenous societies with languages, governments, economies, religions, alliances, rivalries and trade networks.",
       "The history of Native Americans is not simply the story of what happened after Europeans arrived. It is the history of peoples who had already been shaping the continent for thousands of years.",
       "And they are still here.",

@@ -19782,23 +19782,23 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "591",
     "slug": "most-expensive-cars-auction-records",
-    "title": "THE 15 MOST EXPENSIVE CARS SOLD AT AUCTION",
-    "seoTitle": "15 Most Expensive Cars at Auction: Verified Sale Records",
+    "title": "15 high-priced car auctions and the vehicles behind the bids",
+    "seoTitle": "15 high-priced car auctions and the vehicles behind the bids",
     "seoTitleAbsolute": true,
     "metaDescription": "From Ferrari competition legends to the Mercedes Uhlenhaut Coupé, compare 15 documented car auction results, with original currencies and charity sales explained.",
     "excerpt": "From Ferrari competition legends to the Mercedes Uhlenhaut Coupé, compare 15 documented car auction results, with original currencies and charity sales explained.",
     "category": "Lifestyle",
     "schemaType": "Article",
     "date": "2026-11-25",
-    "lastUpdated": "2026-11-25",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/most-expensive-cars-auction-records.jpg",
     "coverAlt": "Supplied editorial image of Bugatti, Ferrari and Rolls-Royce cars outside a grand house",
     "headlineHighlights": {
-      "red": "15 MOST EXPENSIVE CARS",
-      "gold": "AT AUCTION"
+      "red": "car auctions",
+      "gold": "bids"
     },
     "tags": [
       "Collector cars",
@@ -19951,23 +19951,23 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "592",
     "slug": "most-expensive-horses-auction-records",
-    "title": "15 OF THE MOST EXPENSIVE HORSES SOLD AT AUCTION",
-    "seoTitle": "15 Most Expensive Horses at Auction: Verified Prices",
+    "title": "15 high-priced Thoroughbreds sold at auction",
+    "seoTitle": "15 high-priced Thoroughbreds sold at auction",
     "seoTitleAbsolute": true,
     "metaDescription": "Compare 15 major Thoroughbred auction records, including The Green Monkey and the 2026 Flightline colt, with pedigrees, currencies and ownership caveats.",
     "excerpt": "Compare 15 major Thoroughbred auction records, including The Green Monkey and the 2026 Flightline colt, with pedigrees, currencies and ownership caveats.",
     "category": "Lifestyle",
     "schemaType": "Article",
     "date": "2026-11-25",
-    "lastUpdated": "2026-11-25",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/most-expensive-horses-auction-records.jpg",
     "coverAlt": "Supplied illustration of three horses standing outside stables",
     "headlineHighlights": {
-      "red": "MOST EXPENSIVE HORSES",
-      "gold": "AT AUCTION"
+      "red": "Thoroughbreds",
+      "gold": "auction"
     },
     "tags": [
       "Thoroughbreds",
@@ -20101,23 +20101,23 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "593",
     "slug": "most-expensive-fruits-prices-records",
-    "title": "15 EXPENSIVE FRUITS: VERIFIED LOT PRICES COMPARED",
-    "seoTitle": "15 Expensive Fruits: Auction Lots and Retail Prices Explained",
+    "title": "15 fruit prices from auction bids to retail offers",
+    "seoTitle": "15 fruit prices from auction bids to retail offers",
     "seoTitleAbsolute": true,
     "metaDescription": "Compare 15 documented fruit-price examples, from festival durian bids to specialty retail offers, with USD figures, exact units and clear evidence labels.",
     "excerpt": "Compare 15 documented fruit-price examples, from festival durian bids to specialty retail offers, with USD figures, exact units and clear evidence labels.",
     "category": "Lifestyle",
     "schemaType": "Article",
     "date": "2026-11-25",
-    "lastUpdated": "2026-11-25",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/most-expensive-fruits-prices-records.jpg",
     "coverAlt": "Supplied illustration of premium melon, mango, grapes, strawberries and mangosteen",
     "headlineHighlights": {
-      "red": "15 EXPENSIVE FRUITS",
-      "gold": "PRICES COMPARED"
+      "red": "fruit prices",
+      "gold": "auction bids"
     },
     "tags": [
       "Luxury fruit",
@@ -27706,22 +27706,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "511",
     "slug": "morocco-independence-day-71-years-1955-2026",
-    "title": "MOROCCO'S INDEPENDENCE DAY: 71 YEARS OF FREEDOM AND SOVEREIGNTY",
+    "title": "Why Morocco marks Independence Day on November 18",
     "seoTitle": "Morocco Independence Day: why 2026 marks 71 years",
     "metaDescription": "Why Morocco celebrates November 18, how Mohammed V’s return shaped independence, and how the 1955 milestone connects with recognition in 1956.",
     "excerpt": "Why Morocco celebrates November 18, how Mohammed V’s return shaped independence, and how the 1955 milestone connects with recognition in 1956.",
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-18",
-    "lastUpdated": "2026-11-18",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/morocco-independence-day-71-years-1955-2026.jpg",
     "coverAlt": "Supplied colorized image of a Moroccan signing scene, with original photographic provenance unverified",
     "headlineHighlights": {
-      "red": "MOROCCO'S INDEPENDENCE DAY",
-      "gold": "71 YEARS"
+      "red": "Morocco",
+      "gold": "November 18"
     },
     "tags": [
       "MOROCCO'S INDEPENDENCE DAY",
