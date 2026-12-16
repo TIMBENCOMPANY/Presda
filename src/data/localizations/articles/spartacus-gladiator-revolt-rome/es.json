@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-02",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/spartacus-gladiator-revolt-rome.jpg",
     "alt": "Ilustración histórica con IA de un Espartaco imaginado ante un anfiteatro anacrónico",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los gladiadores se entrenaban para combates organizados como espectáculo comercial. Muchos eran esclavizados, pero también había voluntarios libres: gladiador no era sinónimo de esclavo. La rebelión atrajo a trabajadores rurales esclavizados y otros participantes. Las conquistas y la propiedad agraria romanas favorecían la coerción y explotación de numerosas personas vulnerables. [Fuente · doi.org (3)](https://doi.org/10.1093/acrefore/9780199381135.013.6030) [Fuente · www.metmuseum.org](https://www.metmuseum.org/essays/gladiators-types-and-training)"
+      "text": "Los gladiadores se entrenaban para combates organizados como espectáculo comercial. Muchos eran esclavizados, pero también había voluntarios libres: gladiador no era sinónimo de esclavo. La rebelión atrajo a trabajadores rurales esclavizados y otros participantes. Las conquistas y la propiedad agraria romanas favorecían la coerción y explotación de numerosas personas vulnerables. [Fuente · doi.org (3)](https://doi.org/10.1093/acrefore/9780199381135.013.6030) [The Met · Estudio histórico sobre los gladiadores romanos](https://www.metmuseum.org/essays/gladiators-types-and-training)"
     },
     {
       "type": "heading",
@@ -135,7 +135,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Espartaco habría muerto en los combates finales. Apiano afirma que su cuerpo no apareció y relata la crucifixión de 6.000 cautivos en el camino entre Capua y Roma. Es una cifra antigua, no un recuento independiente moderno. No demuestra que Espartaco fuera crucificado, como sugieren algunas dramatizaciones. [Fuente · penelope.uchicago.edu (2)](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Fuente · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS)"
+      "text": "Espartaco habría muerto en los combates finales. Apiano afirma que su cuerpo no apareció y relata la crucifixión de 6.000 cautivos en el camino entre Capua y Roma. Es una cifra antigua, no un recuento independiente moderno. No demuestra que Espartaco fuera crucificado, como sugieren algunas dramatizaciones. [Fuente · penelope.uchicago.edu (2)](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [American Film Institute · Producción y contexto histórico de la película Espartaco de 1960](https://catalog.afi.com/Film/53291-SPARTACUS)"
     },
     {
       "type": "paragraph",
@@ -147,7 +147,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los movimientos políticos, la literatura y el cine lo convirtieron en símbolo de libertad. La película de Stanley Kubrick de 1960, basada en Howard Fast, ejemplifica esa reinvención. Sus frases célebres son escritura dramática, no diálogo antiguo recuperado. La ilustración también imagina un rostro y una arena: el edificio semejante al Coliseo es posterior, pues el de Roma abrió en 80 d. C. [Fuente · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS) [Fuente · colosseo.it](https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/) [Fuente · doi.org (7)](https://doi.org/10.1017/S0533245100021660)"
+      "text": "Los movimientos políticos, la literatura y el cine lo convirtieron en símbolo de libertad. La película de Stanley Kubrick de 1960, basada en Howard Fast, ejemplifica esa reinvención. Sus frases célebres son escritura dramática, no diálogo antiguo recuperado. La ilustración también imagina un rostro y una arena: el edificio semejante al Coliseo es posterior, pues el de Roma abrió en 80 d. C. [American Film Institute · Producción y contexto histórico de la película Espartaco de 1960](https://catalog.afi.com/Film/53291-SPARTACUS) [Parque Arqueológico del Coliseo · Decoración de la época inaugural](https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/) [Fuente · doi.org (7)](https://doi.org/10.1017/S0533245100021660)"
     }
   ],
   "sources": [
@@ -164,15 +164,15 @@
       "url": "https://doi.org/10.1093/acrefore/9780199381135.013.6030"
     },
     {
-      "label": "Fuente · www.metmuseum.org",
+      "label": "The Met · Estudio histórico sobre los gladiadores romanos",
       "url": "https://www.metmuseum.org/essays/gladiators-types-and-training"
     },
     {
-      "label": "Fuente · catalog.afi.com",
+      "label": "American Film Institute · Producción y contexto histórico de la película Espartaco de 1960",
       "url": "https://catalog.afi.com/Film/53291-SPARTACUS"
     },
     {
-      "label": "Fuente · colosseo.it",
+      "label": "Parque Arqueológico del Coliseo · Decoración de la época inaugural",
       "url": "https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/"
     },
     {

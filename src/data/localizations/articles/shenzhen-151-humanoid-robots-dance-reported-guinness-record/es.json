@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-22",
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/shenzhen-151-humanoid-robots-dance-reported-guinness-record.jpg",
     "alt": "Imagen editorial suministrada de humanoides ante un panel que menciona 151 robots y Guinness",
@@ -39,7 +39,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La cifra es clara en los reportes; la clasificación exacta exige mayor cuidado. Gasgoo describió un desafío para reunir al mayor número de robots humanoides bailando simultáneamente en una hora. Al publicar, PRESDA no pudo vincular independientemente el acto con una ficha pública de Guinness. Por eso el titular atribuye el récord a los reportes. [Fuente · autonews.gasgoo.com](https://autonews.gasgoo.com/articles/news/151-humanoid-robots-successfully-challenge-guinness-world-record-2123030218822037505)"
+      "text": "La cifra es clara en los reportes; la clasificación exacta exige mayor cuidado. Gasgoo describió un desafío para reunir al mayor número de robots humanoides bailando simultáneamente en una hora. Al publicar, PRESDA no pudo vincular independientemente el acto con una ficha pública de Guinness. Por eso el titular atribuye el récord a los reportes. [Gasgoo · Organizadores y categoría anunciada para el baile de una hora](https://autonews.gasgoo.com/articles/news/151-humanoid-robots-successfully-challenge-guinness-world-record-2123030218822037505)"
     },
     {
       "type": "table",
@@ -74,11 +74,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Según Gasgoo, la exhibición tuvo lugar en el distrito de Longgang, con una coalición encabezada por la oficina local de inteligencia artificial y robótica e integrada por la tienda de robots 6S, EngineAI y otras empresas. Su relato indica que un juez presente anunció 151 participantes válidos. Es una descripción atribuida del desafío, no un conteo realizado por PRESDA. [Fuente · autonews.gasgoo.com](https://autonews.gasgoo.com/articles/news/151-humanoid-robots-successfully-challenge-guinness-world-record-2123030218822037505)"
+      "text": "Según Gasgoo, la exhibición tuvo lugar en el distrito de Longgang, con una coalición encabezada por la oficina local de inteligencia artificial y robótica e integrada por la tienda de robots 6S, EngineAI y otras empresas. Su relato indica que un juez presente anunció 151 participantes válidos. Es una descripción atribuida del desafío, no un conteo realizado por PRESDA. [Gasgoo · Organizadores y categoría anunciada para el baile de una hora](https://autonews.gasgoo.com/articles/news/151-humanoid-robots-successfully-challenge-guinness-world-record-2123030218822037505)"
     },
     {
       "type": "paragraph",
-      "text": "El reporte de VnExpress del 19 de noviembre precisa la composición: participaron 20 T800 junto con máquinas de firmas como Unitree y AgiBot. Por tanto, no corresponde resumir la exhibición como «151 robots T800». Un grupo mixto puede contribuir a una misma demostración sin compartir modelo o fabricante. [Fuente · e.vnexpress.net](https://e.vnexpress.net/news/tech/tech-news/151-humanoid-robots-in-china-set-guinness-world-record-with-synchronized-dance-5146907.html)"
+      "text": "El reporte de VnExpress del 19 de noviembre precisa la composición: participaron 20 T800 junto con máquinas de firmas como Unitree y AgiBot. Por tanto, no corresponde resumir la exhibición como «151 robots T800». Un grupo mixto puede contribuir a una misma demostración sin compartir modelo o fabricante. [VnExpress · Empresas participantes y veinte robots T800](https://e.vnexpress.net/news/tech/tech-news/151-humanoid-robots-in-china-set-guinness-world-record-with-synchronized-dance-5146907.html)"
     },
     {
       "type": "subheading",
@@ -98,11 +98,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La página general de Guinness sobre el mayor número de robots bailando simultáneamente documenta otra categoría con pequeños Alpha 1S. Su descripción identifica máquinas de menos de 40 centímetros. Basta ese antecedente para entender por qué 151 grandes humanoides no deben anunciarse como la mayor reunión histórica de robots bailarines de cualquier tipo. [Fuente · www.guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/82589-most-robots-dancing-simultaneously)"
+      "text": "La página general de Guinness sobre el mayor número de robots bailando simultáneamente documenta otra categoría con pequeños Alpha 1S. Su descripción identifica máquinas de menos de 40 centímetros. Basta ese antecedente para entender por qué 151 grandes humanoides no deben anunciarse como la mayor reunión histórica de robots bailarines de cualquier tipo. [Guinness World Records · Récord independiente del número de robots que bailan a la vez](https://www.guinnessworldrecords.com/world-records/82589-most-robots-dancing-simultaneously)"
     },
     {
       "type": "paragraph",
-      "text": "El Gobierno de Jinan también informó de una actuación de 110 humanoides AgiBot Expedition A3 el 24 de octubre de 2026. Ese acto aporta contexto sobre la rápida sucesión de demostraciones públicas. No debe considerarse automáticamente un récord anterior directamente comparable sin establecer la equivalencia de las condiciones y la categoría formal. [Fuente · english.jinan.gov.cn](https://english.jinan.gov.cn/col/col108322/art/2026/art_747a0b4fcb034777888734c72ae68f02.html)"
+      "text": "El Gobierno de Jinan también informó de una actuación de 110 humanoides AgiBot Expedition A3 el 24 de octubre de 2026. Ese acto aporta contexto sobre la rápida sucesión de demostraciones públicas. No debe considerarse automáticamente un récord anterior directamente comparable sin establecer la equivalencia de las condiciones y la categoría formal. [Municipio de Jinan · Crónica del baile de robots humanoides del 24 de octubre de 2026](https://english.jinan.gov.cn/col/col108322/art/2026/art_747a0b4fcb034777888734c72ae68f02.html)"
     },
     {
       "type": "subheading",
@@ -146,7 +146,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La página oficial del G1 de Unitree ilustra cómo un fabricante describe las capacidades de un modelo, su configuración y su plataforma de desarrollo. Esa información ayuda a entender la categoría de hardware, pero las especificaciones de un robot no corresponden a toda una flota mixta. Los reportes de Shenzhen no justifican considerar técnicamente idénticos a los 151 participantes. [Fuente · www.unitree.com](https://www.unitree.com/g1/)"
+      "text": "La página oficial del G1 de Unitree ilustra cómo un fabricante describe las capacidades de un modelo, su configuración y su plataforma de desarrollo. Esa información ayuda a entender la categoría de hardware, pero las especificaciones de un robot no corresponden a toda una flota mixta. Los reportes de Shenzhen no justifican considerar técnicamente idénticos a los 151 participantes. [Unitree · Ficha técnica oficial del robot G1](https://www.unitree.com/g1/)"
     },
     {
       "type": "paragraph",
@@ -187,23 +187,23 @@
       "url": "https://kyma.com/news/national-world/2026/11/18/robots-set-record-for-synchronized-dancing/"
     },
     {
-      "label": "Fuente · autonews.gasgoo.com",
+      "label": "Gasgoo · Organizadores y categoría anunciada para el baile de una hora",
       "url": "https://autonews.gasgoo.com/articles/news/151-humanoid-robots-successfully-challenge-guinness-world-record-2123030218822037505"
     },
     {
-      "label": "Fuente · e.vnexpress.net",
+      "label": "VnExpress · Empresas participantes y veinte robots T800",
       "url": "https://e.vnexpress.net/news/tech/tech-news/151-humanoid-robots-in-china-set-guinness-world-record-with-synchronized-dance-5146907.html"
     },
     {
-      "label": "Fuente · www.guinnessworldrecords.com",
+      "label": "Guinness World Records · Récord independiente del número de robots que bailan a la vez",
       "url": "https://www.guinnessworldrecords.com/world-records/82589-most-robots-dancing-simultaneously"
     },
     {
-      "label": "Fuente · www.unitree.com",
+      "label": "Unitree · Ficha técnica oficial del robot G1",
       "url": "https://www.unitree.com/g1/"
     },
     {
-      "label": "Fuente · english.jinan.gov.cn",
+      "label": "Municipio de Jinan · Crónica del baile de robots humanoides del 24 de octubre de 2026",
       "url": "https://english.jinan.gov.cn/col/col108322/art/2026/art_747a0b4fcb034777888734c72ae68f02.html"
     }
   ],

@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-02",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/spartacus-gladiator-revolt-rome.jpg",
     "alt": "Illustration historique par IA d’un Spartacus imaginé devant un amphithéâtre anachronique",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les gladiateurs s’entraînent pour des combats organisés en spectacles commerciaux. Beaucoup sont esclaves, mais il existe aussi des volontaires libres : les deux termes ne sont pas synonymes. Le soulèvement attire notamment des travailleurs ruraux asservis. Conquêtes et structures foncières romaines permettent la contrainte et l’exploitation de nombreuses personnes vulnérables. [Source · doi.org (3)](https://doi.org/10.1093/acrefore/9780199381135.013.6030) [Source · www.metmuseum.org](https://www.metmuseum.org/essays/gladiators-types-and-training)"
+      "text": "Les gladiateurs s’entraînent pour des combats organisés en spectacles commerciaux. Beaucoup sont esclaves, mais il existe aussi des volontaires libres : les deux termes ne sont pas synonymes. Le soulèvement attire notamment des travailleurs ruraux asservis. Conquêtes et structures foncières romaines permettent la contrainte et l’exploitation de nombreuses personnes vulnérables. [Source · doi.org (3)](https://doi.org/10.1093/acrefore/9780199381135.013.6030) [The Met · Étude historique sur les gladiateurs romains](https://www.metmuseum.org/essays/gladiators-types-and-training)"
     },
     {
       "type": "heading",
@@ -135,7 +135,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Spartacus aurait été tué dans les derniers combats. Appien précise que son corps ne fut pas retrouvé et rapporte la crucifixion de 6 000 captifs sur la route de Capoue à Rome. Ce chiffre vient d’un récit antique, pas d’un décompte indépendant. Il n’établit pas la crucifixion de Spartacus, contrairement à certaines fictions. [Source · penelope.uchicago.edu (2)](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [Source · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS)"
+      "text": "Spartacus aurait été tué dans les derniers combats. Appien précise que son corps ne fut pas retrouvé et rapporte la crucifixion de 6 000 captifs sur la route de Capoue à Rome. Ce chiffre vient d’un récit antique, pas d’un décompte indépendant. Il n’établit pas la crucifixion de Spartacus, contrairement à certaines fictions. [Source · penelope.uchicago.edu (2)](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Appian/Civil_Wars/1%2A.html) [American Film Institute · Production et contexte historique du film Spartacus de 1960](https://catalog.afi.com/Film/53291-SPARTACUS)"
     },
     {
       "type": "paragraph",
@@ -147,7 +147,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Mouvements politiques, littérature et cinéma font ensuite de Spartacus un symbole de liberté. Le film de Stanley Kubrick, sorti en 1960 d’après Howard Fast, illustre cette réinvention. Ses déclarations célèbres sont écrites pour la fiction. L’image fournie imagine aussi un visage et une arène ; le bâtiment évoquant le Colisée est anachronique, celui-ci ouvrant en 80 apr. J.-C. [Source · catalog.afi.com](https://catalog.afi.com/Film/53291-SPARTACUS) [Source · colosseo.it](https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/) [Source · doi.org (7)](https://doi.org/10.1017/S0533245100021660)"
+      "text": "Mouvements politiques, littérature et cinéma font ensuite de Spartacus un symbole de liberté. Le film de Stanley Kubrick, sorti en 1960 d’après Howard Fast, illustre cette réinvention. Ses déclarations célèbres sont écrites pour la fiction. L’image fournie imagine aussi un visage et une arène ; le bâtiment évoquant le Colisée est anachronique, celui-ci ouvrant en 80 apr. J.-C. [American Film Institute · Production et contexte historique du film Spartacus de 1960](https://catalog.afi.com/Film/53291-SPARTACUS) [Parc archéologique du Colisée · Décors de l’époque de l’inauguration](https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/) [Source · doi.org (7)](https://doi.org/10.1017/S0533245100021660)"
     }
   ],
   "sources": [
@@ -164,15 +164,15 @@
       "url": "https://doi.org/10.1093/acrefore/9780199381135.013.6030"
     },
     {
-      "label": "Source · www.metmuseum.org",
+      "label": "The Met · Étude historique sur les gladiateurs romains",
       "url": "https://www.metmuseum.org/essays/gladiators-types-and-training"
     },
     {
-      "label": "Source · catalog.afi.com",
+      "label": "American Film Institute · Production et contexte historique du film Spartacus de 1960",
       "url": "https://catalog.afi.com/Film/53291-SPARTACUS"
     },
     {
-      "label": "Source · colosseo.it",
+      "label": "Parc archéologique du Colisée · Décors de l’époque de l’inauguration",
       "url": "https://colosseo.it/en/event/the-colosseums-stucco-decorations-live-restoration/"
     },
     {

@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/snapchat-easy-lens-cli-ai-coding-tools-2026.jpg",
     "alt": "Illustration éditoriale fournie d’effets AR imaginaires sur un téléphone, sans identification comme capture d’Easy Lens CLI.",
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La documentation réserve Lens+ Payouts aux créateurs approuvés et aux Lenses exclusives éligibles, avec une rémunération liée à l’engagement des abonnés. Elle précise que l’inscription ne garantit aucun paiement. Publier et remplir les conditions d’un programme de revenus sont deux étapes différentes. [Source · www.developers.snap.com](https://www.developers.snap.com/lens-studio/monetization/lens-creator-rewards/lens-plus-payouts)"
+      "text": "La documentation réserve Lens+ Payouts aux créateurs approuvés et aux Lenses exclusives éligibles, avec une rémunération liée à l’engagement des abonnés. Elle précise que l’inscription ne garantit aucun paiement. Publier et remplir les conditions d’un programme de revenus sont deux étapes différentes. [Snap · Documentation des rémunérations du programme Lens+](https://www.developers.snap.com/lens-studio/monetization/lens-creator-rewards/lens-plus-payouts)"
     },
     {
       "type": "subheading",
@@ -187,7 +187,7 @@
       "url": "https://newsroom.snap.com/lens-studio-ios-app-web-2025"
     },
     {
-      "label": "Source · www.developers.snap.com",
+      "label": "Snap · Documentation des rémunérations du programme Lens+",
       "url": "https://www.developers.snap.com/lens-studio/monetization/lens-creator-rewards/lens-plus-payouts"
     }
   ],
