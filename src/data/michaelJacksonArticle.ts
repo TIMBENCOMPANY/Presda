@@ -156,7 +156,7 @@ export const michaelJacksonArticle: Article = {
   "status": "published",
   "readingTime": "15 min read",
   "coverImage": "/articles/michael-jackson-life-music-legacy.jpg",
-  "coverAlt": "Close-up portrait of Michael Jackson against a dark background",
+  "coverAlt": "Close portrait of Michael Jackson with a curl of hair across his forehead",
   "homepageImagePosition": "70% 40%",
   "tags": [
     "Michael Jackson",

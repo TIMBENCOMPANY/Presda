@@ -1,3 +1,4 @@
+import editorialHeroContext from "@/data/editorialHeroContext.json";
 import finalClearanceHeroCaptions from "@/data/finalClearanceHeroCaptions.json";
 import redResolutionHeroCaptions from "@/data/redResolutionHeroCaptions.json";
 import palmeirasNov29HeroCaptions from "@/data/palmeirasNov29HeroCaptions.json";
@@ -360,6 +361,7 @@ function formatHeroDate(date: string) {
 }
 
 export function ArticleLayout({ article, relatedArticles, locale = "en", canonicalPath, relatedPaths, localizedBlocks }: ArticleLayoutProps) {
+  const contextNote = editorialHeroContext[article.coverImage as keyof typeof editorialHeroContext];
   const t = messages[locale];
   const labels = articleLabels[locale];
   const premiumHeroHighlights = getPremiumHeroHighlights(article.slug, locale);
@@ -493,6 +495,7 @@ export function ArticleLayout({ article, relatedArticles, locale = "en", canonic
         {article.slug in newsNov15HeroCaptions && <p data-news-nov15-hero-caption className={`mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]${turningArabicHero ? " max-[480px]:min-h-[65px]" : ""}${stableArabicMobileHero ? " max-lg:min-h-[43px]" : ""}${foundationsArabicHero ? foundationsLongArabicDeck ? " max-[480px]:min-h-[45px]" : " max-[480px]:min-h-[65px]" : ""}`}>{newsNov15HeroCaptions[article.slug as keyof typeof newsNov15HeroCaptions][locale]}</p>}
         {article.slug in featuresNov15HeroCaptions && <p data-features-nov15-hero-caption className="mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]">{featuresNov15HeroCaptions[article.slug as keyof typeof featuresNov15HeroCaptions][locale]}</p>}
         {article.slug in worldHistoryNov15HeroCaptions && <p data-world-history-nov15-hero-caption className="mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]">{worldHistoryNov15HeroCaptions[article.slug as keyof typeof worldHistoryNov15HeroCaptions][locale]}</p>}
+        {contextNote?.slug === article.slug && <p data-hero-context className="mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]">{contextNote.captions[locale]}</p>}
         {article.slug !== "sex-education-beyond-the-taboo" && article.slug in finalClearanceHeroCaptions && <p data-final-clearance-caption className="mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]">{finalClearanceHeroCaptions[article.slug as keyof typeof finalClearanceHeroCaptions][locale]}</p>}
         {article.slug in redResolutionHeroCaptions && <p data-red-resolution-caption className="mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]">{redResolutionHeroCaptions[article.slug as keyof typeof redResolutionHeroCaptions][locale]}</p>}
         {article.slug in palmeirasNov29HeroCaptions && <p data-palmeiras-hero-caption className="mt-3 text-xs leading-relaxed text-[color:var(--home-muted)]">{palmeirasNov29HeroCaptions[article.slug as keyof typeof palmeirasNov29HeroCaptions][locale]}</p>}

@@ -58,6 +58,13 @@ function gate(){
   assert.ok(!ads.enabled && !ads.cmpEnabled && !ads.manualSlotId)
   assert.equal(fs.readFileSync('public/ads.txt','utf8').trim(),'google.com, pub-5518078159259141, DIRECT, f08c47fec0942fa0')
   const articles=getPublishedArticles()
+  for (const [src,{slug,captions}] of Object.entries(require('../src/data/editorialHeroContext.json'))) {
+    assert.equal(articles.find(a=>a.slug===slug)?.coverImage,src,slug+' stale cover context')
+    const labels=['en','fr','ar','es'].map(locale=>captions[locale]?.trim())
+    assert(labels.every(x=>x && !/\u2014|^TBD$/i.test(x)),slug+' invalid cover caption')
+    assert.equal(new Set(labels).size,4,slug+' untranslated cover context')
+    assert(/\p{Script=Arabic}/u.test(captions.ar),slug+' Arabic cover context')
+  }
   const { getFeatureEvidence, getFeatureEvidenceImages } = require('../src/data/featureEvidencePhotos.ts')
   const translations=publishedTranslations.filter(r=>r.kind==='article')
   const byKey=new Map(translations.map(x=>[x.locale+x.englishPath,x]))

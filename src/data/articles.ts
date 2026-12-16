@@ -17143,7 +17143,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/articles/designer-babies-ivf-embryo-selection-genetics.png",
     coverAlt:
-      "A fertility scientist examines an embryo alongside genetic and chromosome imagery in a modern IVF laboratory.",
+      "A gloved hand holds a dish with an enlarged embryo illustration beside genetic displays",
     homepageImagePosition: "50% 50%",
     content: [
       "A family asking whether a child could inherit a known condition and a family asking about the chance of illness decades later may both hear the phrase “embryo testing”. The evidence behind the answers differs. Three abbreviations help explain why.",
@@ -17230,7 +17230,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/articles/hachiko-why-dogs-loyal-to-humans.png",
     coverAlt:
-      "An Akita inspired by Hachikō waits outside a historic Japanese railway station as commuters pass in the early morning.",
+      "An Akita sits facing a station entrance as people pass in the rain",
     homepageImagePosition: "50% 50%",
     content: [
       "Hachikō was an Akita who became famous for returning to Shibuya Station after his owner, Professor Hidesaburō Ueno, died in 1925. His story is real, but the familiar account of an unchanging daily commute mixes documented history with later retelling.",
@@ -17519,7 +17519,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/articles/self-driving-trucks-future-truck-drivers.png",
     coverAlt:
-      "A truck driver watches two futuristic autonomous trucks travel along a highway at night.",
+      "A person sits beside a highway as two trucks approach at night.",
     homepageImagePosition: "50% 50%",
     content: [
       "Self-driving trucks use automated driving systems to move freight. Driverless Level 4 trucks can handle the driving task within defined routes and conditions, but they cannot drive everywhere. Some already carry commercial loads; others remain in testing. They can replace driving on particular journeys without replacing every part of a truck driver's job.",
@@ -17866,7 +17866,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/articles/who-controls-world-oil-middle-east-opec.png",
     coverAlt:
-      "Cinematic editorial image of a Gulf oil producer overlooking an oil field, refinery and tanker at sunset.",
+      "A figure stands near a pumpjack overlooking a ship and industrial towers at sunset.",
     homepageImagePosition: "50% 50%",
     content: [
       "Oil is not just fuel. It is revenue, logistics, shipping, aviation, petrochemicals, military mobility, inflation risk and diplomatic leverage.",
@@ -18385,7 +18385,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/articles/lonely-genius-great-minds-solitude-creativity.png",
     coverAlt:
-      "Cinematic editorial composition inspired by Leonardo da Vinci, Vincent van Gogh, Isaac Newton and Nikola Tesla working alone among art, books, experiments and inventions.",
+      "Figures working in a shared study with drawings, books and a night sky",
     homepageImagePosition: "50% 50%",
     content: [
       "The [Mona Lisa](/articles/mona-lisa-lisa-gherardini-woman-behind-smile/) shows what Leonardo da Vinci chose to put on a finished panel. His surviving drawings preserve other stages of his work, including studies of anatomy and movement. Neither tells us exactly how much time he spent alone. [Royal Collection Trust - Leonardo da Vinci](https://www.rct.uk/collection/topics/leonardo-da-vinci)",
@@ -21143,7 +21143,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/articles/guinness-world-records-strangest-hardest-records.png",
     coverAlt:
-      "Cinematic museum-style Guinness World Records exhibit with a visitor looking at strange record objects and a large Guinness World Records wall emblem",
+      "A visitor facing a bell, a clock and a Guinness World Records sign in a display room",
     homepageImagePosition: "50% 46%",
     content: [
       "Humans have always wanted to know who is fastest, who is strongest, who is tallest, what is largest, what lasts the longest and what seems almost impossible.",
@@ -21412,7 +21412,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/cats-humans-domestication-history.webp",
     coverAlt:
-      "Black domestic cat resting on a person's shoulder at golden sunset, evoking the long history of cats living near human settlements",
+      "A black cat perched on a person’s shoulder overlooking a riverside settlement",
     homepageImagePosition: "62% 44%",
     content: [
       "A cat asleep beside a human looks ordinary because it happens in millions of homes every day.",
@@ -21734,7 +21734,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/robot-revolution-ai-future-2030.webp",
     coverAlt:
-      "Cinematic future city with humanoid robot, autonomous vehicles and delivery robots showing how AI could improve everyday life by 2030",
+      "A humanoid robot and a wheeled delivery box share a city sidewalk with pedestrians.",
     homepageImagePosition: "50% 45%",
     content: [
       "For years, most people experienced AI through screens: search engines, recommendation systems, assistants and chatbots.",
@@ -22711,7 +22711,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/articles/adidas-campaign-israel-single-show-war-palestine.png",
     coverAlt:
-      "Editorial illustration juxtaposing an Adidas billboard and damaged buildings. The scene is symbolic.",
+      "An Adidas poster and a Palestinian flag in a scene of destruction",
     homepageImagePosition: "50% 45%",
     content: [
       "Adidas Arabia apologized on September 7, 2026, after a promotion in Israel featured Shalev Biton, an athlete who lost his left leg during Israeli military service in 2021. The campaign prompted calls for a boycott. Anadolu reported that the regional account issued the apology and that the brand’s global accounts had issued no equivalent statement at the time of its report. [Anadolu · Adidas Arabia statement, September 8 report](https://www.aa.com.tr/en/middle-east/adidas-arabia-apologizes-over-campaign-featuring-former-israeli-soldier-as-global-accounts-remain-silent/4050171) [Anadolu Agency: Adidas apologizes after campaign featuring former Israeli soldier sparks boycott calls](https://www.aa.com.tr/en/world/adidas-apologizes-after-campaign-featuring-former-israeli-soldier-sparks-boycott-calls/4049606)",
@@ -22789,7 +22789,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/dinosaurs-rise-fall-fossils-extinction.webp",
     coverAlt:
-      "Prehistoric valley at sunrise with T. rex, sauropods, flying reptiles and an asteroid streaking across the sky",
+      "A large predatory dinosaur and long-necked dinosaurs beside a lake with flying reptiles overhead",
     homepageImagePosition: "50% 45%",
     content: [
       "The history of dinosaurs is not a short story about monsters that appeared, roared and vanished.",
@@ -23101,7 +23101,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/how-humans-learned-to-speak.webp",
     coverAlt:
-      "Early humans communicating near cave paintings with symbols, ancient scripts and alphabets showing the evolution of language",
+      "A prehistoric scene overlaid with examples of later writing systems",
     homepageImagePosition: "50% 46%",
     content: [
       "The evolution of human language is one of the most important unsolved stories in science.",
@@ -23465,7 +23465,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/titanic-what-really-happened.webp",
     coverAlt:
-      "RMS Titanic sailing at night near a moonlit iceberg in the North Atlantic before the 1912 disaster",
+      "A four-funnel ocean liner approaches an iceberg under moonlight.",
     homepageImagePosition: "50% 45%",
     content: [
       "Titanic is often remembered as a symbol before it is understood as a real ship.",
@@ -23783,7 +23783,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/ancient-greece-civilization-history.webp",
     coverAlt:
-      "Ancient Greek philosophers, soldiers, temples and the Acropolis in a cinematic historical scene",
+      "A group in discussion below the Acropolis in an imagined ancient Athens",
     homepageImagePosition: "50% 45%",
     content: [
       "Ancient Greece was never a single country in the modern sense.",
@@ -24104,7 +24104,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/history-of-slavery.webp",
     coverAlt:
-      "Colonial port scene showing the Atlantic slave trade, ships, chains, maps and forced human commerce",
+      "People led in chains towards ships as a merchant sits beside a ledger",
     homepageImagePosition: "50% 45%",
     content: [
       "The history of slavery is not the story of one country, one religion, one empire or one race.",
@@ -24478,7 +24478,7 @@ export const articles: Article[] = [
     coverImage: "/articles/mark-zuckerberg-meta-building-approved.jpg",
     heroPreserveAspect: true,
     coverAlt:
-      "Editorial image depicting Mark Zuckerberg outside a glass building with the Meta name and logo.",
+      "Mark Zuckerberg depicted in front of a glass facade with the Meta logo",
     homepageImagePosition: "58% 45%",
     content: [
       "Mark Zuckerberg is one of the defining business figures of the internet age.",
@@ -24695,7 +24695,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/carl-sagan-journey-through-our-universe.webp",
     coverAlt:
-      "Carl Sagan beside Earth, planets, galaxies and the Voyager Golden Record in a cinematic universe scene",
+      "Carl Sagan portrayed alongside a galaxy, Earth and the Voyager Golden Record",
     homepageImagePosition: "58% 45%",
     content: [
       "Carl Sagan taught millions of people to look up and feel both smaller and more responsible.",
@@ -24968,7 +24968,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/charles-darwin-theory-of-evolution.webp",
     coverAlt:
-      "Charles Darwin studying natural history specimens in a Victorian study with the HMS Beagle visible near a coastal landscape",
+      "A portrait of Darwin with a sailing ship, specimens and a DNA helix",
     homepageImagePosition: "52% 45%",
     content: [
       "Charles Darwin changed the way humans understand life on Earth.",
@@ -25189,7 +25189,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/history-of-the-vikings.jpg",
     coverAlt:
-      "Cinematic Scandinavian fjord scene with a historically plausible Viking longship, Norse travelers and coastal settlement at sunrise",
+      "A longship approaching a mountain settlement across a fjord",
     homepageImagePosition: "50% 48%",
     content: [
       "The Vikings became famous because frightened writers remembered their ships arriving without warning.",
@@ -25587,7 +25587,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/happiest-countries-in-the-world-2026.jpg",
     coverAlt:
-      "People enjoying a bright Scandinavian lakeside landscape representing happiness, social connection and quality of life in Finland",
+      "People gathered above a lakeside town beside a Finnish flag",
     homepageImagePosition: "50% 48%",
     content: [
       "Finland topped the 2026 World Happiness Report for the ninth year running, with an average life evaluation of 7.764 out of 10. The closest finish came just below it. Iceland took second place by one thousandth of a point over Denmark. [World Happiness Report 2026 - Official report](https://worldhappiness.report/ed/2026/) [Statistical appendix, scores and rank intervals (PDF)](https://files.worldhappiness.report/WHR26_Statistical_Appendix.pdf#page=27)",
@@ -25675,7 +25675,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/magic-paranormal-james-randi.jpg",
     coverAlt:
-      "Cinematic contrast between occult and magical imagery and James Randi's scientific challenge offering one million dollars for evidence of paranormal ability",
+      "James Randi portrayed beside a million-dollar sign, a skull and candles",
     homepageImagePosition: "50% 45%",
     content: [
       "Imagine someone correctly calls the colour of a hidden card eight times in ten tries. Would you pay out a million dollars? Before you decide, ask how many people tried and whether you saw all the results.",
@@ -25738,7 +25738,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/ottoman-empire-rise-and-fall.jpg",
     coverAlt:
-      "Cinematic sunrise view of an Ottoman sultan overlooking Istanbul, the Golden Horn and an imperial harbor",
+      "An Ottoman ruler overlooking domes, minarets and a harbour",
     homepageImagePosition: "50% 38%",
     content: [
       "The Ottoman Empire began as one small frontier principality in northwestern Anatolia.",
@@ -26041,7 +26041,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/history-of-chess.jpg",
     coverAlt:
-      "Cinematic representation of the history of chess, from its ancient origins and traditional pieces to the modern competitive game",
+      "Chess pieces in front of a montage of cities and players from different eras",
     homepageImagePosition: "50% 44%",
     content: [
       "Put a queen on d4 on an empty chessboard. She can reach seven other squares on her row, seven on her file and thirteen on the two diagonals. That gives her 27 choices. A medieval player would have recognized the board but found that freedom of movement astonishing.",
@@ -26279,7 +26279,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/horse-history-human-civilization.jpg",
     coverAlt:
-      "Cinematic historical representation of the horse's role in human civilization, from ancient riders and warfare to transportation and modern history",
+      "Horses and riders shown alongside a steam train and a modern car",
     homepageImagePosition: "50% 44%",
     content: [
       "Today, the horse is often associated with sport, racing, farms or tradition.",
@@ -26623,7 +26623,7 @@ export const articles: Article[] = [
     lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/real-history-of-coffee.jpg",
-    coverAlt: "The historical journey of coffee from Ethiopia and Yemen through the Ottoman Empire and Europe to Brazil",
+    coverAlt: "A man sips coffee over a map scattered with coffee beans.",
     homepageImagePosition: "50% 44%",
     content: [
       "Where did coffee come from? A botanist looking for wild Arabica can point to the forests of Kafa in Ethiopia. A merchant looking for the source of a shipment marked Mocha would look across the Red Sea to Yemen. The name on a sack can tell you where beans changed hands without telling you where the trees grew. [UNESCO Courier: Ethiopia, Home of Coffee](https://courier.unesco.org/en/articles/ethiopia-home-coffee) [British Museum, Ottoman coffee trade (PDF, p. 8)](https://www.britishmuseum.org/sites/default/files/2021-10/Life_in_a_cup_coffee_culture_in_the_Islamic_world_large_print_guide_1021.pdf#page=8)",
@@ -26707,7 +26707,7 @@ export const articles: Article[] = [
     lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/why-do-we-dream.jpg",
-    coverAlt: "Sleeping person with a glowing brain visualization showing REM sleep and dream science",
+    coverAlt: "A glowing outline of a brain and lines resembling waves float above a sleeper.",
     homepageImagePosition: "50% 46%",
     content: [
       "How long did you dream last night? What you remember in the morning is a poor measure of the answer.",
@@ -27062,7 +27062,7 @@ export const articles: Article[] = [
     lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/avicii-life-music-death-tim-bergling.jpg",
-    coverAlt: "Avicii performing at dusk before festival lights and a large crowd",
+    coverAlt: "A depiction of Avicii at a DJ console facing a crowd at dusk",
     homepageImagePosition: "42% 38%",
     content: [
       "Avicii became one of the defining artists of electronic dance music, turning festival sounds into songs heard around the world. Behind the global success, however, was Tim Bergling, a young Swedish musician whose rapid rise to fame came with intense pressure, health problems and a growing discomfort with life on tour.",
@@ -27194,7 +27194,7 @@ export const articles: Article[] = [
     lastUpdated: "2026-09-17",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/galileo-and-the-church.jpg",
-    coverAlt: "Galileo Galilei before the Roman Inquisition during his 1633 trial over heliocentrism",
+    coverAlt: "Galileo portrayed at a desk before a tribunal in a candlelit room",
     homepageImagePosition: "46% 38%",
     content: [
       "Galileo Galilei is remembered as one of the central figures of the Scientific Revolution. But his observations of the heavens eventually placed him at the center of one of history's most famous conflicts between scientific inquiry, religious authority and the interpretation of evidence.",
@@ -27730,7 +27730,7 @@ export const articles: Article[] = [
     "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/katy-perry-justin-trudeau-2026.webp",
-    "coverAlt": "Red carpet media lights representing global celebrity speculation",
+    "coverAlt": "Two people in evening clothes outdoors at night with a lit tower in the distance",
     "homepageImagePosition": "50% 34%",
     "content": [
       "In July 2025, the Associated Press reported that Katy Perry and former Canadian prime minister Justin Trudeau had dinner together in Montreal. The dinner established where they had been seen together. It could not establish when they began dating.",
@@ -27879,7 +27879,7 @@ export const articles: Article[] = [
     "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/palestine-quds-israel.png",
-    "coverAlt": "Respectful editorial visual representing the Palestine humanitarian crisis and urgent aid needs in Gaza",
+    "coverAlt": "A Palestinian flag above a view of Jerusalem and the Dome of the Rock at sunset",
     "content": [
       "Between December 1 and 7, 2026, 539 trucks were listed for entry into Gaza with supplies for UN agencies and other aid partners. The UN humanitarian office, citing the Logistics Cluster, reported that 394 of those trucks were unloaded at Kerem Shalom, also known as Karem Abu Salem. [OCHA, December 10 report](https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026)",
       "An unloading count measures one stage of the journey. It does not tell us how much food reached a household or whether a clinic received the supplies it needed. Answering those questions requires evidence from distribution points and health facilities.",
@@ -28002,7 +28002,7 @@ export const articles: Article[] = [
     "lastUpdated": "2026-09-17",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/dubai-emirate-future-city-technology-smart.png",
-    "coverAlt": "Futuristic Dubai skyline with flying vehicles and sunset light",
+    "coverAlt": "A person looks out over an imagined skyline of Dubai",
     "content": [
       "Dubai's future city story is often told through towers, islands and cinematic skyline images. But in 2026, the more useful way to understand Dubai urban development is through the official plans underneath the spectacle: Dubai 2040 Urban Master Plan, Dubai Economic Agenda D33, Digital Dubai, Metro Blue Line, clean energy targets, autonomous transport strategy and artificial intelligence policy.",
       "That makes the future of Dubai more than a visual brand. It is a test of whether a fast-growing global city can connect architecture, mobility, public services, climate strategy and economic ambition into daily life that works for residents, visitors and businesses.",
@@ -28261,7 +28261,7 @@ export const articles: Article[] = [
     "date": "2026-09-01",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/ai-agents-jobs-2026.webp",
-    "coverAlt": "Worker seated beside a humanoid robot in a modern office, representing AI agents and the future of work",
+    "coverAlt": "A person and a humanoid robot sit at an office desk with an open laptop.",
     "homepageImagePosition": "50% 48%",
     "content": [
       "The International Labour Organization estimated in 2025 that one in four workers worldwide had a job with some exposure to generative AI. That estimate covers tasks a model might perform. It cannot tell us how many people will lose jobs to AI agents in 2026.",
@@ -28395,7 +28395,7 @@ export const articles: Article[] = [
     "date": "2026-09-01",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/ai-becoming-a-friend-not-just-a-tool.png",
-    "coverAlt": "A person and a friendly robot embracing at sunset, representing AI companionship and emotional support",
+    "coverAlt": "A person hugs a humanoid robot on a sofa overlooking a city at sunset.",
     "homepageImagePosition": "38% 50%",
     "content": [
       "If you had a secret to share, whom would you tell first? In a survey covering four countries, about one in five respondents chose a chatbot.",
@@ -28880,7 +28880,7 @@ export const articles: Article[] = [
     "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/elon-musk-mars-signal-2026.webp",
-    "coverAlt": "Elon Musk above a futuristic city with SpaceX and Tesla branding",
+    "coverAlt": "A portrait of Elon Musk beside a rocket and launch towers at sunset",
     "content": [
       "Elon Musk Mars plans are among the most ambitious technology stories of the 21st century. The simple version is famous: SpaceX wants to make humanity multiplanetary by building a transportation system that can eventually carry people and cargo to Mars. The real version is harder, stranger and more interesting.",
       "SpaceX has changed spaceflight already. Falcon 9 reuse is operational. Crew Dragon has carried astronauts. Starlink has made satellite communications a commercial infrastructure business. Starship has flown a series of dramatic integrated tests, some ending in explosions, others delivering increasingly useful data on staging, reentry, splashdown and recovery.",
@@ -29060,7 +29060,7 @@ export const articles: Article[] = [
     "lastUpdated": "2026-09-02",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/world-cup-usa-canada-mexico.png",
-    "coverAlt": "FIFA World Cup 2026 hosted by the United States, Mexico and Canada",
+    "coverAlt": "A gold trophy in a stadium with the flags of the United States, Canada and Mexico.",
     "content": [
       "The FIFA World Cup 2026 was not simply a bigger World Cup. It was the first real test of a new tournament model: 48 teams, 104 matches, three host countries, 16 host cities and a competition stretched across Canada, Mexico and the United States.",
       "By the time Spain beat Argentina 1-0 after extra time in the final at New York New Jersey Stadium on 19 July 2026, FIFA had a record-breaking event to sell and football had a more complicated question to answer. Did expansion make the World Cup richer, more inclusive and more global, or did it make the tournament harder to follow, more expensive and more commercially intense?",
@@ -29722,7 +29722,7 @@ export const articles: Article[] = [
     "lastUpdated": "2026-09-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/jose-mourinho-madrid-return-2026.webp",
-    "coverAlt": "Jose Mourinho with Real Madrid crest and Santiago Bernabeu stadium",
+    "coverAlt": "José Mourinho portrayed with the Real Madrid crest against stadium lights",
     "content": [
       "José Mourinho has returned to Real Madrid. On June 11, 2026, the club announced Mourinho as first-team coach for three seasons through June 30, 2029, with Mourinho joining on July 13 for the start of preseason. That makes this more than nostalgia. It is an official second era for one of the most polarizing and successful managers in modern football.",
       "The old Mourinho return-rumor framing is finished. The question now is sharper: can the coach who gave Real Madrid a record-breaking 2011/12 league season, broke into three consecutive Champions League semi-finals and fought Guardiola's Barcelona at peak intensity still build an elite Madrid side in 2026?",
@@ -29893,7 +29893,7 @@ export const articles: Article[] = [
     "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/the-last-dance-football-2026.png",
-    "coverAlt": "Illustration of Messi, Cristiano Ronaldo and Neymar walking towards a stadium",
+    "coverAlt": "Three figures in Messi, Ronaldo and Neymar shirts face a floodlit stadium.",
     "content": [
       "Cristiano Ronaldo has an 11-goal lead over Lionel Messi in UEFA’s Champions League scoring table. He also made 20 more appearances. Divide goals by appearances and the order reverses. [UEFA: Champions League all-time top scorers](https://www.uefa.com/uefachampionsleague/history/rankings/players/goals_scored/) [UEFA: Cristiano Ronaldo in the Champions League, records and statistics](https://www.uefa.com/uefachampionsleague/news/02a7-2136b8f054ea-76a61b3f9d24-1000--cristiano-ronaldo-in-the-champions-league-records-stats-wh/) [UEFA: Lionel Messi in the Champions League, records and statistics](https://www.uefa.com/uefachampionsleague/news/02a7-212c29181390-c681db1beaba-1000--lionel-messi-in-the-champions-league-records-stats-who-he-/)",
       "[[MESSI_RONALDO_ERA_TABLE]]",
@@ -29961,7 +29961,7 @@ export const articles: Article[] = [
     "date": "2026-06-04",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/world-cup-2026-brands-kits.png",
-    "coverAlt": "World Cup 2026 football jerseys from Morocco, Brazil, Argentina, and Tunisia on a black premium sportswear background",
+    "coverAlt": "Four football shirts hang below sportswear logos and a world map.",
     "homepageImagePosition": "50% 46%",
     "content": [
       "Visa is a FIFA Partner. Does a company supplying a single service at the World Cup hold the same rights? To compare the brands at the 2026 tournament, start with the scope of each agreement.",
@@ -30210,7 +30210,7 @@ export const articles: Article[] = [
     "lastUpdated": "2026-09-20",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/david-beckham-beekeeping.webp",
-    "coverAlt": "David Beckham standing beside beehives at sunset with bees flying around him",
+    "coverAlt": "David Beckham depicted holding a honeycomb frame beside hives at sunset",
     "content": [
       "David Beckham’s best-documented hobbies include beekeeping and gardening. He has described learning to keep bees with his children, while The King’s Foundation has documented his interest in rural skills. Fashion, football ownership and charity work are also part of his public life, but they are professional commitments rather than interchangeable hobbies. [The King’s Foundation’s ambassador announcement](https://kings-foundation.org/david-beckham-becomes-an-ambassador-for-the-kings-foundation/)",
       "The answer is not one hobby. Beckham's post-football identity has spread across beekeeping, gardening, countryside life, food, fashion, business, club ownership and charity work. Some of those interests are public projects. Others are quieter rituals that make his image feel less like a frozen sports brand and more like a person still learning new things.",
@@ -30330,7 +30330,7 @@ export const articles: Article[] = [
     "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/jebel-irhoud-morocco-marrakesh.png",
-    "coverAlt": "Jebel Irhoud archaeological discovery in Morocco with fossils, excavation site, and map marker",
+    "coverAlt": "Two people examine rocky ground above a valley with mountains in the distance.",
     "content": [
       "Jebel Irhoud is an archaeological and fossil site in Morocco that changed the way scientists talk about human origins. The site is best known for fossil remains assigned to early Homo sapiens and dated to about 315,000 years ago, far older than the simplified timelines that once placed modern human origins mostly around 200,000 years ago in East Africa.",
       "“We are all Moroccans” is a playful way of asking where our species began. A fossil can place a population in a particular landscape at a particular time. It cannot establish that everyone alive today descends from the people who lived at that site. The significance of Jebel Irhoud lies in how early it places people with features of Homo sapiens in northwestern Africa. [Nature: New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens](https://www.nature.com/articles/nature22336) [PubMed: Richter et al. 2017 Jebel Irhoud dating paper](https://pubmed.ncbi.nlm.nih.gov/28593967/)",
@@ -30928,7 +30928,7 @@ export const articles: Article[] = [
     author: "PRESDA Sport",
     coverImage: "/articles/uzbekistan-chess-champions-samarkand-2026.png",
     coverAlt:
-      "Uzbekistan's chess Olympiad team with national flags and Samarkand architecture during the 2026 FIDE Chess Olympiad",
+      "Five figures behind chess pieces beside the Uzbek flag and the word Uzbekistan.",
     homepageImagePosition: "50% 46%",
     content: [
       "Uzbekistan won the Open section of the 46th FIDE Chess Olympiad on Sunday, September 27, 2026, turning home advantage in Samarkand into a second Olympiad gold. The hosts defeated Ukraine 2.5-1.5 in the final round and finished the team competition with 20 match points.",
@@ -32877,7 +32877,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/articles/jerusalem-quds-night-dome-rock.png",
     coverAlt:
-      "Editorial night view of the Dome of the Rock and Jerusalem’s historic walls under a full moon",
+      "The golden Dome of the Rock and stone walls under a bright moon in Jerusalem",
     homepageImagePosition: "50% 50%",
     content: [
       "Jerusalem is one of the world’s oldest continuously inhabited cities and one of its most contested sacred places. Its story runs from Bronze Age hilltop settlement to the capital of ancient Judah, a Roman and Byzantine city, a center of Islamic pilgrimage, the prize of Crusader and Muslim armies, an Ottoman provincial city and the modern focus of competing national claims. No single tradition explains all of its past. Archaeological evidence, biblical and Islamic traditions, later chronicles and modern legal positions answer different questions.",

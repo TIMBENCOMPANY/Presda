@@ -90,6 +90,10 @@ for (let i=0; i<all.length; i+=20) {
       const header = html.split('</header>')[1]?.split('flow-root')[0] || ''
       const captions = [...header.matchAll(/<p\b[^>]*>(.*?)<\/p>/gs)].map(m=>unescapeText(m[1].replace(/<[^>]*>/g,''))).filter(Boolean)
       const links = [...new Set([...html.matchAll(/<a\b[^>]+>/g)].map(m=>attr(m[0],'href')).filter(Boolean))]
+      const context = require('../src/data/editorialHeroContext.json')[article.coverImage]
+      if (context?.slug === article.slug) {
+        assert.deepEqual(captions,[context.captions[record?.locale||'en']],pathname+' cover context')
+      } else assert(!header.includes('data-hero-context'),pathname+' unexpected caption')
       const edition = record ? translationArticle(record,article) : article
       const blocks = getArticleContentWithoutInlineFaq(edition)
       const duplicates = blocks.length - withoutRepeatedBibliography(edition,blocks).length

@@ -136,7 +136,7 @@ export const messiFarewellArticle: Article = {
   "status": "published",
   "readingTime": "12 min read",
   "coverImage": "/articles/lionel-messi-argentina-farewell.jpg",
-  "coverAlt": "Editorial portrait of Lionel Messi beside an Argentina shirt bearing his number 10",
+  "coverAlt": "Lionel Messi’s portrait beside a blue and white number 10 shirt",
   "homepageImagePosition": "40% 40%",
   "tags": [
     "Lionel Messi final Argentina game",
