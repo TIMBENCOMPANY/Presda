@@ -1,4 +1,15 @@
 const assert = require('node:assert/strict')
+{
+  const {gaps}=require('./check-image-coverage.cjs')
+  const src='/articles/picture.webp',url='/image-assets/01234567890123456789/640.webp'
+  const verify=(pairs,exists=()=>true)=>gaps(new Map([[src,[640,1280,2560]]]),{[src]:{width:800}},{[src]:pairs},exists)
+  const complete=[[640,url],[800,src]]
+  assert.deepEqual(verify(complete),[])
+  assert.ok(verify(undefined).length)
+  assert.ok(verify([[800,src]]).length)
+  assert.ok(verify(complete,v=>v!==url).length)
+  assert.ok(verify([[640,src],[800,src]]).length)
+}
 const {report}=require('./citation-response.cjs')
 const articleUrl='https://example.org/long-path/to/original-document'
 const classification=result=>report(articleUrl,{status:200,...result}).assessment

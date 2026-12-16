@@ -2,6 +2,8 @@ const assert = require('node:assert/strict');
 require('./register-typescript.cjs');
 const { accurateImageCandidates } = require('../src/lib/responsiveImage.ts');
 const manifest = require('../src/lib/image-manifest.generated.json');
+const coverage = require('./check-image-coverage.cjs').check();
+assert.equal(coverage.issues.length,0,'Run prepare-images on the complete asset tree. First gaps '+JSON.stringify(coverage.issues.slice(0,3)));
 let tested = 0;
 for (const variants of Object.values(manifest)) {
   const [width, src] = variants.at(-1);
