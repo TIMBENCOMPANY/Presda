@@ -17225,15 +17225,15 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "612",
     "slug": "sadio-mane-bambali-school-hospital-community",
-    "title": "How Sadio Mané Helped Transform Bambali, His Childhood Village",
-    "seoTitle": "Sadio Mané’s Bambali: School, Hospital and Community Projects",
+    "title": "Sadio Mané in Bambali, from a school to a mango project",
+    "seoTitle": "Sadio Mané in Bambali, from a school to a mango project",
     "seoTitleAbsolute": true,
-    "metaDescription": "The documented story of Sadio Mané’s support for Bambali in Senegal, from a secondary school and hospital to the announced SM10 Agro investment.",
-    "excerpt": "The documented story of Sadio Mané’s support for Bambali in Senegal, from a secondary school and hospital to the announced SM10 Agro investment.",
+    "metaDescription": "Sadio Mané helped fund a school and hospital in Bambali, Senegal. His SM10 Agro project aims to reduce mango losses after harvest.",
+    "excerpt": "Sadio Mané helped fund a school and hospital in Bambali, Senegal. His SM10 Agro project aims to reduce mango losses after harvest.",
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-27",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -17250,35 +17250,18 @@ export const newsNov15Articles: Article[] = [
       "Socrates Award"
     ],
     "content": [
-      "Sadio Mané’s relationship with Bambali is visible in something more durable than a homecoming photograph: a secondary school and a hospital financed in the place where he grew up. The village, also written Bambaly, lies in Senegal’s southern Sédhiou region, in Casamance. Its connection to a globally known footballer has become a story about what sporting success can make possible close to home. [CNN, June 22, 2021: Bambali’s hospital and school](https://kvia.com/cnn-sports/2021/06/22/sadio-mane-donates-693000-to-fund-hospital-in-his-hometown-in-senegal/) [Africanews, June 24, 2021: hospital opening and reported CFA cost](https://fr.africanews.com/2021/06/24/senegal-sadio-mane-offre-un-hopital-a-son-village-de-bambaly/)",
-      "The evidence is compelling without the familiar internet exaggerations. Contemporary reporting documents the school in 2019 and the hospital’s inauguration on June 20, 2021. A later agro-industrial investment adds another chapter, but it must be described as an announced project rather than a completed transformation of the local economy. [CNN, June 22, 2021: Bambali’s hospital and school](https://kvia.com/cnn-sports/2021/06/22/sadio-mane-donates-693000-to-fund-hospital-in-his-hometown-in-senegal/) [Journal du Togo, June 21, 2021: hospital inaugurated the previous Sunday](https://www.journaldutogo.com/sadio-mane-offre-un-hopital-a-son-village-natal/) [RTS, September 20, 2026: launch of SM10 Agro](https://www.rts.sn/actualite/detail/general/bambali-lancement-du-projet-agro-industriel-de-117-milliards-de-francs-cfa-porte-par-sadio-mane)",
-      "## What has Mané actually supported in Bambali?",
-      "CNN’s June 2021 report identifies a secondary school funded in 2019 and the new health facility. Africanews reported the hospital’s cost at about 350 million CFA francs, with construction beginning in 2019. Keeping that reported local-currency figure avoids presenting varying dollar or sterling conversions as different donations. It is a reported project cost, not an independently audited account of all Mané’s philanthropy. [CNN, June 22, 2021: Bambali’s hospital and school](https://kvia.com/cnn-sports/2021/06/22/sadio-mane-donates-693000-to-fund-hospital-in-his-hometown-in-senegal/) [Africanews, June 24, 2021: hospital opening and reported CFA cost](https://fr.africanews.com/2021/06/24/senegal-sadio-mane-offre-un-hopital-a-son-village-de-bambaly/)",
+      "When Sadio Mané presented SM10 Agro in his home village of Bambali in September 2026, he described a problem that begins after the harvest. He estimated that the Sédhiou region of southern Senegal loses 30% to 40% of its mangoes because it lacks storage and processing facilities. [Senegalese Press Agency, Mané on the mango harvest in Sédhiou](https://aps.sn/sadio-mane-va-investir-11-milliards-de-francs-cfa-dans-un-parc-agro-industriel-a-bambali-son-village-natal/)",
+      "Senegal’s public broadcaster RTS reported a groundbreaking on September 19 and put the planned investment at 11.7 billion CFA francs. To see whether it works, follow the fruit. How much of each harvest reaches a buyer or a processing plant, and how much spoils? The launch figures give no answer yet. [RTS, September 20, 2026: launch of SM10 Agro](https://www.rts.sn/actualite/detail/general/bambali-lancement-du-projet-agro-industriel-de-117-milliards-de-francs-cfa-porte-par-sadio-mane)",
+      "## What the school director saw",
+      "School director Ousmane Mané told Africanews he remembered difficult conditions when he started work in Bambali. What made the promise of an equipped, fenced secondary school tangible for him was seeing construction begin. CNN reported a donation towards the school in 2019. [Africanews, school director Ousmane Mané on the new building](https://fr.africanews.com/2018/05/30/senegal-sadio-mane-au-service-de-sa-communaute/) [CNN, June 22, 2021: Bambali’s hospital and school](https://kvia.com/cnn-sports/2021/06/22/sadio-mane-donates-693000-to-fund-hospital-in-his-hometown-in-senegal/)",
       "[[LEGACY27_612]]",
-      "## Why a school changes the meaning of a football homecoming",
-      "For a successful player, returning home can be a celebration of an exceptional individual journey. Funding a school changes the emphasis. The investment is relevant to children whose ambitions may have nothing to do with becoming professional athletes. It places education, rather than football talent alone, within the story of what a sporting career can contribute.",
-      "That does not mean a building guarantees examination results or equal access for every child. Teachers, administration, materials and families make education function over time. The documented contribution is the facility and its financing. Its broader significance is the decision to support an institution that can serve people beyond the small number who might follow the same sporting route.",
-      "### A personal commitment expressed before the opening",
-      "In an April 2020 Reuters interview carried by South Africa’s public broadcaster SABC, Mané described a longstanding wish to help his community obtain medical care and education. That dated account is useful because it predates the hospital’s inauguration. It places the later facility within an expressed intention, rather than inventing a motivation from photographs taken after completion. [SABC/Reuters, April 8, 2020: Mané on supporting his community](https://www.sabcnews.com/sabcnews/i-miss-football-but-life-is-more-important-mane-on-covid-19/)",
-      "The story does not require a romantic picture of a village waiting passively for rescue. Bambali had a community, families and local institutions before its most famous son became wealthy. His contribution is best understood as resources brought into that existing social world, with the possibility of strengthening services people already needed.",
-      "## The hospital: a private contribution connected to public care",
-      "The hospital was inaugurated on June 20, 2021, after a construction period reported to have begun in 2019. Africanews described it as a facility offered to the state and intended to serve the surrounding area as well as Bambali itself. That combination matters: a privately financed building was being connected to a public responsibility for care. [Africanews, June 24, 2021: hospital opening and reported CFA cost](https://fr.africanews.com/2021/06/24/senegal-sadio-mane-offre-un-hopital-a-son-village-de-bambaly/) [Journal du Togo, June 21, 2021: hospital inaugurated the previous Sunday](https://www.journaldutogo.com/sadio-mane-offre-un-hopital-a-son-village-natal/)",
-      "Before the inauguration, Senegal’s presidency reported Mané’s meeting with President Macky Sall on June 10. The statement said he sought state support for medical personnel. It provides a practical detail often missing from celebrity philanthropy stories: construction and staffing are different tasks, and the second does not automatically follow from the first. [Senegal presidency’s June 10, 2021 statement, reproduced by This Is Anfield](https://www.thisisanfield.com/2021/06/sadio-mane-meets-president-of-senegal-for-hometown-hospital-project/)",
-      "### What a reported budget can and cannot tell us",
-      "The approximately CFA350 million reported cost describes the scale of one facility. It is not evidence that every health need in the area was met, nor a measure of patient outcomes. Those questions would require information about staffing, services, supplies, access and care over time. None should be inferred simply from the price of construction.",
-      "This is not a reason to diminish the contribution. A completed health facility is a substantial undertaking. It is a reason to describe the achievement accurately, preserving the distinction between the footballer who financed infrastructure and the professionals and institutions needed to make it a functioning service.",
-      "## The Socrates Award recognised a different kind of football achievement",
-      "On October 17, 2022, Mané became the first recipient of the Socrates Award at the Ballon d’Or ceremony. Peace and Sport describes the prize as recognition for solidarity and social commitment in football. It was a distinct award, not a claim that Mané had won the Ballon d’Or itself. [Peace and Sport: 2022 Socrates Award](https://www.peace-sport.org/images/stories/newsletter/ballondor/ballondor.html)",
-      "The recognition helps explain why Bambali became part of his international reputation. Football had given him a global platform, but the award directed attention towards a use of that success beyond sporting performance. A school and a hospital were achievements expressed in buildings and services rather than scorelines.",
-      "## A new economic chapter: the announced SM10 Agro project",
-      "Senegalese public broadcaster RTS reported that a groundbreaking ceremony for SM10 Agro took place in Bambali on September 19, 2026. Its report, published the next day, put the announced investment at CFA11.7 billion and described a project centred on mango production and processing. That is a different scale and type of undertaking from a school or health facility. [RTS, September 20, 2026: launch of SM10 Agro](https://www.rts.sn/actualite/detail/general/bambali-lancement-du-projet-agro-industriel-de-117-milliards-de-francs-cfa-porte-par-sadio-mane)",
-      "The economic logic is to retain more value locally by connecting agricultural production with processing. But the launch establishes an intention and the beginning of a project, not completed output, realised profits or a verified number of permanent jobs. The reported investment is therefore kept separate from the earlier hospital cost rather than added into an invented lifetime donation total.",
-      "## Why the village should remain visible in its own story",
-      "Celebrity philanthropy can make an individual so prominent that the community disappears behind the donor’s image. In Bambali’s case, the more useful questions concern what the facilities do, who operates them and how residents use them. Mané’s financial role is significant without making every teacher, clinician or farmer incidental to his biography.",
-      "Comparable care is needed when reading about [Marcus Rashford’s campaign against child hunger](/articles/marcus-rashford-childhood-poverty-child-hunger-campaign/) or [Didier Drogba’s education and health work](/articles/didier-drogba-africa-education-health-foundation-legacy/). Advocacy, charitable funding and public provision can interact. They should not be collapsed into a single claim that a sportsman personally delivered every outcome.",
-      "## A legacy that can be described without myths",
-      "The hero supplied for this article is an AI-generated editorial illustration of an imagined school visit. The children and setting are not evidence of an actual encounter or verified beneficiaries. The factual foundation is instead the dated reporting, the presidency’s statement and the award organisers’ account.",
-      "Mané’s contribution to Bambali does not need unsupported claims about paying every household, funding an entire village or solving every local problem. A school, an inaugurated hospital and a new investment initiative already form an unusual sporting legacy. Its strongest feature is the continued connection between a childhood place and the resources of a career that carried its most famous resident far beyond it."
+      "In an April 2020 interview with Reuters, the footballer spoke of wanting children to attend school and residents to have access to care. The school visit pictured at the top of this article is an AI-generated illustration. It depicts no verified encounter with the children shown. [SABC/Reuters, April 8, 2020: Mané on supporting his community](https://www.sabcnews.com/sabcnews/i-miss-football-but-life-is-more-important-mane-on-covid-19/)",
+      "## A hospital needs staff as well as a building",
+      "Africanews put construction costs at about 350 million CFA francs. The hospital was inaugurated on June 20, 2021. Ten days earlier, according to a statement from Senegal’s presidency, Mané had asked President Macky Sall for help securing medical staff. [Africanews, June 24, 2021: hospital opening and reported CFA cost](https://fr.africanews.com/2021/06/24/senegal-sadio-mane-offre-un-hopital-a-son-village-de-bambaly/) [Journal du Togo, June 21, 2021: hospital inaugurated the previous Sunday](https://www.journaldutogo.com/sadio-mane-offre-un-hopital-a-son-village-natal/) [Senegal presidency’s June 10, 2021 statement, reproduced by This Is Anfield](https://www.thisisanfield.com/2021/06/sadio-mane-meets-president-of-senegal-for-hometown-hospital-project/)",
+      "The hospital figure and the SM10 Agro budget answer different questions. The first is a reported construction cost. The second is planned business investment. Adding them together would overstate what the public record establishes about personal donations.",
+      "## Recognition in football",
+      "On October 17, 2022, Mané became the first recipient of the Socrates Award for social commitment at the Ballon d’Or ceremony. The award preceded the public launch of SM10 Agro by nearly four years. [Peace and Sport: 2022 Socrates Award](https://www.peace-sport.org/images/stories/newsletter/ballondor/ballondor.html) [RTS, September 20, 2026: launch of SM10 Agro](https://www.rts.sn/actualite/detail/general/bambali-lancement-du-projet-agro-industriel-de-117-milliards-de-francs-cfa-porte-par-sadio-mane)",
+      "For a comparison with work organised through a foundation, read about [Didier Drogba’s health and education projects](/articles/didier-drogba-africa-education-health-foundation-legacy/)."
     ],
     "references": [
       {
@@ -17308,6 +17291,14 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "SABC/Reuters, April 8, 2020: Mané on supporting his community",
         "url": "https://www.sabcnews.com/sabcnews/i-miss-football-but-life-is-more-important-mane-on-covid-19/"
+      },
+      {
+        "name": "Senegalese Press Agency, Mané on the mango harvest in Sédhiou",
+        "url": "https://aps.sn/sadio-mane-va-investir-11-milliards-de-francs-cfa-dans-un-parc-agro-industriel-a-bambali-son-village-natal/"
+      },
+      {
+        "name": "Africanews, school director Ousmane Mané on the new building",
+        "url": "https://fr.africanews.com/2018/05/30/senegal-sadio-mane-au-service-de-sa-communaute/"
       }
     ],
     "relatedSlugs": [
@@ -17315,25 +17306,8 @@ export const newsNov15Articles: Article[] = [
       "didier-drogba-africa-education-health-foundation-legacy",
       "fabien-barthez-world-cup-gt-racing-le-mans"
     ],
-    "faq": [
-      {
-        "question": "Where is Sadio Mané’s childhood village?",
-        "answer": "Bambali, also written Bambaly, is in the Sédhiou region of Casamance in southern Senegal."
-      },
-      {
-        "question": "Did Mané fund a hospital in Bambali?",
-        "answer": "Yes. Contemporary reports describe the facility inaugurated on June 20, 2021, with a reported cost of about CFA350 million."
-      },
-      {
-        "question": "What was the Socrates Award?",
-        "answer": "A prize recognising social commitment in football. Mané received its inaugural edition on October 17, 2022; it was not the Ballon d’Or playing award."
-      },
-      {
-        "question": "Is SM10 Agro already a proven completed success?",
-        "answer": "RTS reported its September 19, 2026 groundbreaking and an announced CFA11.7bn investment. That establishes a project launch, not verified production or employment outcomes."
-      }
-    ],
-    "readingTime": "7 min read"
+    "faq": [],
+    "readingTime": "2 min read"
   },
   {
     "id": "613",
