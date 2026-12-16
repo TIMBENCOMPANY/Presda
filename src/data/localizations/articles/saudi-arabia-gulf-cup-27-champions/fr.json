@@ -24,7 +24,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-06",
-  "updatedAt": "2026-10-06",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/saudi-gulf-cup-27.png",
     "alt": "Illustration éditoriale générée par IA d’un tifo saoudien dans un stade de nuit, sans représenter une photographie de la finale ou de la remise du trophée"
@@ -84,7 +84,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les précédents titres saoudiens remontaient à 1994, 2002 et à l’édition 2003–04, achevée début 2004. Cette dernière explique à la fois la référence fréquente au titre de 2003 et l’attente d’environ 22 ans qui s’achève à Djeddah. Le succès de 2026 porte le total à quatre. [AGCFF : historique](https://agcff.com/1030/) [Reuters : attente saoudienne](https://www.khaleejtimes.com/sports/football/uae-beat-oman-gulf-cup-final-against-saudi-arabia)"
+      "text": "La Confédération asiatique de football recense les victoires saoudiennes de 1994, 2002 et 2003. Saudipedia indique que le Koweït a accueilli l’édition 2003 et que le titre remporté à domicile en 2026 est le quatrième de l’Arabie saoudite. [AFC, les trois premiers titres saoudiens en Coupe du Golfe](https://www.the-afc.com/en/west/saudi_arabia.html) [Saudipedia, résultats par édition de la Coupe du Golfe](https://saudipedia.com/en/saudi-arabia-national-football-team)"
     },
     {
       "type": "heading",
@@ -117,12 +117,12 @@
       "url": "https://www.saff.com.sa/en/news.php?id=4174"
     },
     {
-      "label": "AGCFF : palmarès saoudien",
-      "url": "https://agcff.com/en/ksa/"
+      "url": "https://www.the-afc.com/en/west/saudi_arabia.html",
+      "label": "AFC, les trois premiers titres saoudiens en Coupe du Golfe"
     },
     {
-      "label": "AGCFF : histoire du tournoi",
-      "url": "https://agcff.com/1030/"
+      "url": "https://saudipedia.com/en/saudi-arabia-national-football-team",
+      "label": "Saudipedia, résultats par édition de la Coupe du Golfe"
     },
     {
       "label": "SAFF : annonce du tournoi à Djeddah",
@@ -152,7 +152,7 @@
     },
     {
       "question": "Combien de Coupes du Golfe l’Arabie saoudite a-t-elle gagnées ?",
-      "answer": "Le sacre de 2026 est son quatrième, après 1994, 2002 et l’édition 2003–04."
+      "answer": "Quatre à la fin de 2026. Saudipedia répertorie les éditions victorieuses de 1994, 2002, 2003 et 2026."
     }
   ]
 }

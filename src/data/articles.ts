@@ -17858,7 +17858,7 @@ export const articles: Article[] = [
       "Oil still moves economies, armies and global markets. But control is not one thing: reserves, production, exports, spare capacity, refining, shipping and price influence all tell different stories.",
     category: "Business",
     date: "2026-09-14",
-    lastUpdated: "2026-09-14",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/who-controls-world-oil-middle-east-opec.png",
     coverAlt:
@@ -17902,7 +17902,7 @@ export const articles: Article[] = [
       "Saudi Arabia also plays a central role inside OPEC and OPEC+. It can support production cuts, increase supply under some conditions, or shape market expectations through signals.",
       "That does not mean Saudi Arabia controls oil prices. It means Saudi decisions can strongly influence supply and sentiment in a market where many other forces also matter.",
       "## Aramco: The Company Built On Oil",
-      "Saudi Aramco is one of the most important companies in the world because it sits at the center of Saudi petroleum power.",
+      "Aramco reported net income of $93.4 billion in 2025, down from $106.2 billion in 2024. Its annual report also shows adjusted net income of $104.7 billion for 2025. To measure the year-on-year change, compare the same line in both columns. On the unadjusted basis the decline was 12.1%. [Aramco 2025 annual report, consolidated income (PDF)](https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf#page=41)",
       "Its history runs from foreign concession origins to national control and eventual partial stock-market listing. Today it operates enormous upstream assets, refining and downstream businesses, and exports that are central to Saudi state revenue.",
       "Aramco's scale is difficult to compare with ordinary private oil majors because it is deeply tied to the Saudi state and manages one of the world's largest low-cost petroleum resource bases.",
       "That scale does not make the company immune to oil prices. Aramco's profits still rise and fall with global markets, production policy and demand.",
@@ -18047,40 +18047,40 @@ export const articles: Article[] = [
     },
     references: [
       {
-        name: "U.S. Energy Information Administration - World oil transit chokepoints",
-        url: "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
+        "name": "U.S. Energy Information Administration - World oil transit chokepoints",
+        "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
       },
       {
-        name: "U.S. Energy Information Administration - Petroleum and other liquids",
-        url: "https://www.eia.gov/petroleum/"
+        "name": "U.S. Energy Information Administration - Petroleum and other liquids",
+        "url": "https://www.eia.gov/petroleum/"
       },
       {
-        name: "International Energy Agency - Oil market reports",
-        url: "https://www.iea.org/data-and-statistics/data-product/oil-market-report-omr"
+        "name": "International Energy Agency - Oil market reports",
+        "url": "https://www.iea.org/data-and-statistics/data-product/oil-market-report-omr"
       },
       {
-        name: "OPEC - Annual Statistical Bulletin",
-        url: "https://asb.opec.org/"
+        "name": "OPEC - Annual Statistical Bulletin",
+        "url": "https://asb.opec.org/"
       },
       {
-        name: "Energy Institute - Statistical Review of World Energy",
-        url: "https://www.energyinst.org/statistical-review"
+        "name": "Energy Institute - Statistical Review of World Energy",
+        "url": "https://www.energyinst.org/statistical-review"
       },
       {
-        name: "Saudi Aramco - Annual reports and results",
-        url: "https://www.aramco.com/en/investors/investors/annual-reports"
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf#page=41",
+        "name": "Aramco 2025 annual report, consolidated income (PDF)"
       },
       {
-        name: "ADNOC - Investor relations and operations",
-        url: "https://www.adnoc.ae/en/investors"
+        "name": "ADNOC - Investor relations and operations",
+        "url": "https://www.adnoc.ae/en/investors"
       },
       {
-        name: "International Monetary Fund - Commodity and energy analysis",
-        url: "https://www.imf.org/en/Research/commodity-prices"
+        "name": "International Monetary Fund - Commodity and energy analysis",
+        "url": "https://www.imf.org/en/Research/commodity-prices"
       },
       {
-        name: "Reuters - Energy news",
-        url: "https://www.reuters.com/business/energy/"
+        "name": "Reuters - Energy news",
+        "url": "https://www.reuters.com/business/energy/"
       }
     ],
     tags: [

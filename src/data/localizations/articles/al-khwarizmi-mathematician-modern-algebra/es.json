@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Su tratado, fechado habitualmente hacia 825, organizó métodos para resolver problemas lineales y cuadráticos. El título árabe incluye al-jabr y al-muqabala, términos que suelen traducirse como restauración y equilibrio o reducción. La Mathematical Association of America describe seis tipos de ecuaciones, clasificados por combinaciones de cuadrados, raíces y números. En ese lenguaje, una raíz representa una cantidad desconocida; un cuadrado, esa cantidad multiplicada por sí misma. [MAA · Historia de los manuscritos latinos](https://old.maa.org/node/1409908)"
+      "text": "MacTutor describe seis formas básicas en el álgebra de al-Juarismi. El autor clasificaba los problemas según las cantidades presentes a cada lado de la ecuación. La raíz representa la incógnita y el cuadrado su producto por sí misma. El título alude a dos operaciones, al-jabr y al-muqabala, que suelen traducirse como restauración y equilibrio. [MacTutor, aplicaciones del tratado de álgebra](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Al-Juarismi explicaba los cálculos mediante palabras y demostraciones geométricas. No escribía la fórmula cuadrática moderna en una pizarra. El proyecto educativo de la MAA sobre su obra muestra cómo completar el cuadrado puede comprenderse mediante un cuadrado geométrico real. La ilustración de este artículo emplea símbolos modernos como recurso visual, no como reconstrucción de su manuscrito. [MAA · Completar el cuadrado en las fuentes originales](https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of)"
+      "text": "Veamos un ejemplo moderno. Un cuadrado de lado x y dos franjas de dimensiones x por 3 suman un área de x² + 6x. Al colocar las franjas junto a dos lados contiguos, queda una esquina de 3 por 3. Al sumar 9 se completa un cuadrado de área (x + 3)². La notación es moderna. La figura explica el nombre del método. [MacTutor, aplicaciones del tratado de álgebra](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/) [Danny Otero, cómo completar el cuadrado (2019)](https://digitalcommons.ursinus.edu/triumphs_precalc/4/)"
     },
     {
       "type": "heading",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La transmisión puede seguirse a través de objetos conservados. Las Bibliotecas Bodleianas custodian un manuscrito árabe del álgebra, MS. Huntington 214. La MAA documenta una copia latina realizada en Tréveris en 1456, derivada de la traducción de Gerardo de Cremona. Son testimonios de una larga historia de copia, enseñanza y reinterpretación, no páginas autógrafas escritas por al-Juarismi. [Bodleian · Manuscrito Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [MAA · Historia de los manuscritos latinos](https://old.maa.org/node/1409908)"
+      "text": "Dos fichas de biblioteca ilustran la circulación del texto. La Bodleiana conserva un manuscrito árabe con la signatura Huntington 214. El manuscrito latino Plimpton 188 de Columbia procede de Alemania y data de alrededor de 1456. Es la fecha de la copia, varios siglos posterior a la redacción de la obra. [Bodleian · Manuscrito Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [Bibliotecas de Columbia, manuscrito Plimpton 188](https://online-exhibitions.library.columbia.edu/items/show/7)"
     },
     {
       "type": "paragraph",
@@ -134,12 +134,12 @@
       "url": "https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf"
     },
     {
-      "label": "MAA · Historia de los manuscritos latinos",
-      "url": "https://old.maa.org/node/1409908"
+      "url": "https://online-exhibitions.library.columbia.edu/items/show/7",
+      "label": "Bibliotecas de Columbia, manuscrito Plimpton 188"
     },
     {
-      "label": "MAA · Completar el cuadrado en las fuentes originales",
-      "url": "https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of"
+      "url": "https://digitalcommons.ursinus.edu/triumphs_precalc/4/",
+      "label": "Danny Otero, cómo completar el cuadrado (2019)"
     },
     {
       "label": "Bodleian · Manuscrito Huntington 214",

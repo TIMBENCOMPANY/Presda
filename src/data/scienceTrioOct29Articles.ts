@@ -88,7 +88,7 @@ export const scienceTrioOct29Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-10-29",
-    "lastUpdated": "2026-10-29",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
@@ -110,10 +110,10 @@ export const scienceTrioOct29Articles: Article[] = [
       "Al-Khwarizmi is usually dated to around 780 to around 850, but his birthplace and parts of his biography remain uncertain. The secure setting for his scholarly career is Baghdad and the Abbasid court, especially the reign of the caliph al-Ma'mun, from 813 to 833. Later testimony associates him with the Bayt al-Hikma, often translated as the House of Wisdom. Historians debate what that affiliation meant; it should not be imagined automatically as a modern research university. [Biographical Encyclopedia of Astronomers: life and institutional context](https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf)",
       "That uncertainty is worth preserving. A precise birthplace or a picturesque scene inside a vast academy may make a biography smoother, but neither is necessary to explain his achievement. What survives most clearly is a body of mathematical and astronomical work, created in an intellectual world that used and transformed knowledge from several traditions.",
       "## What did al-Khwarizmi contribute to algebra?",
-      "His treatise, commonly dated to about 825, organized methods for solving linear and quadratic problems. Its Arabic title includes al-jabr and al-muqabala, usually rendered as restoration and balancing or reduction. The Mathematical Association of America describes six standard equation types, classified by combinations of squares, roots and numbers. In this language, a root represents an unknown quantity; a square represents that quantity multiplied by itself. [MAA: a Latin manuscript of the Algebra](https://old.maa.org/node/1409908)",
+      "MacTutor describes six standard forms in al-Khwarizmi’s algebra. He grouped problems by the quantities on each side of an equation. A root stands for the unknown, a square for the unknown multiplied by itself. The title names two operations, al-jabr and al-muqabala, often translated as restoration and balancing. [MacTutor: the treatise's practical purpose](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)",
       "The important move was organizational. Instead of treating each problem as an isolated puzzle, a reader could recognize its form and apply an appropriate procedure. This is one reason the work belongs in the history of algebra as a discipline, even though solving problems involving unknown quantities was much older.",
       "### Equations before modern symbols",
-      "Al-Khwarizmi explained calculations rhetorically, using prose and geometrical demonstrations. He did not write the modern quadratic formula on a blackboard. The MAA's teaching project on his work shows how completing the square can be understood through an actual geometric square. The illustration accompanying this article uses modern symbols as a visual shorthand, not as a reconstruction of his manuscript. [MAA: completing the square through primary sources](https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of)",
+      "Consider a modern example. A square of side x and two strips of size x by 3 have a combined area of x² + 6x. Place the strips along adjacent sides of the square. A corner measuring 3 by 3 is missing. Adding 9 fills the corner and gives a square of area (x + 3)². The symbols are modern. The geometric argument explains the name “completing the square”. [MacTutor: the treatise's practical purpose](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/) [Danny Otero, completing the square (2019)](https://digitalcommons.ursinus.edu/triumphs_precalc/4/)",
       "## A calculation that still makes sense",
       "Consider x² + 10x = 39, expressed here in modern notation. Half of ten is five; its square is twenty-five. Adding twenty-five to both sides gives x² + 10x + 25 = 64. The left side is now (x + 5)². Taking the positive square root gives x + 5 = 8, and therefore x = 3. Substitution checks the answer: nine plus thirty equals thirty-nine. This example illustrates the method discussed in the historical accounts. [MacTutor: the quadratic example](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)",
       "### Why modern algebra also gives a second answer",
@@ -123,7 +123,7 @@ export const scienceTrioOct29Articles: Article[] = [
       "The treatise's practical aims included inheritance, commerce and measuring land. Algebra was not presented merely as intellectual decoration. It could organize a situation involving known and unknown quantities into a problem that a trained reader could solve. The method made abstraction useful: different real-world questions could share the same mathematical structure. [MacTutor: the treatise's practical purpose](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)",
       "His interests also extended to astronomical tables and geography. The Biographical Encyclopedia of Astronomers situates these works within the exchange and adaptation of Indian and Greek materials. Al-Khwarizmi's career therefore belongs to a broader history of calculation, observation and transmission, rather than to a single invention made in isolation. [Biographical Encyclopedia of Astronomers: scientific works](https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf)",
       "## From Arabic manuscripts to European readers",
-      "The transmission can be followed through surviving objects. The Bodleian Libraries preserve an Arabic manuscript of the algebra as MS. Huntington 214. The MAA documents a Latin copy made in Trier in 1456, derived from Gerard of Cremona's translation. These are witnesses to a long life of copying, teaching and reinterpretation, not autograph pages written by al-Khwarizmi himself. [Bodleian: MS. Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [MAA: Latin manuscript history](https://old.maa.org/node/1409908)",
+      "Two library records show how the text travelled. The Bodleian holds an Arabic manuscript under the shelfmark Huntington 214. Columbia’s Plimpton MS 188 is a Latin manuscript from Germany dated to about 1456. That date belongs to the surviving copy, centuries after al-Khwarizmi wrote the work. [Bodleian: MS. Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [Columbia University Libraries, Plimpton MS 188](https://online-exhibitions.library.columbia.edu/items/show/7)",
       "Another record, at the British Library, describes a commentary completed in 1211 and preserved in a copy dated 1627. Its existence is a reminder that the story was not simply a one-way handover to Europe. Readers continued to explain and develop the work in Arabic over centuries. [British Library: commentary on al-Khwarizmi](https://searcharchives.bl.uk/catalog/040-003372164)",
       "### Did he invent algorithms and zero?",
       "Neither claim is accurate as a literal first invention. The word algorithm derives from Latin forms of his name, while his arithmetic helped transmit Indian place-value methods. A word's ancestry is not proof that its namesake invented every procedure it now describes. His achievement is substantial without making him the sole origin of computation or the inventor of zero.",
@@ -139,12 +139,12 @@ export const scienceTrioOct29Articles: Article[] = [
         "url": "https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf"
       },
       {
-        "name": "MAA: Latin manuscript history",
-        "url": "https://old.maa.org/node/1409908"
+        "url": "https://online-exhibitions.library.columbia.edu/items/show/7",
+        "name": "Columbia University Libraries, Plimpton MS 188"
       },
       {
-        "name": "MAA: completing the square through primary sources",
-        "url": "https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of"
+        "url": "https://digitalcommons.ursinus.edu/triumphs_precalc/4/",
+        "name": "Danny Otero, completing the square (2019)"
       },
       {
         "name": "Bodleian: MS. Huntington 214",

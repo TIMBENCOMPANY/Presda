@@ -16957,7 +16957,7 @@
       },
       {
         "type": "paragraph",
-        "text": "نظم كتابه، الذي يؤرخ عادة بنحو 825، طرقا لحل مسائل خطية وتربيعية. ويتضمن عنوانه كلمتي الجبر والمقابلة، في إشارة إلى استكمال الحدود وموازنتها أو اختزالها. وتعرض الجمعية الرياضية الأمريكية ستة أنواع معيارية من المعادلات، مصنفة بحسب تراكيب الأموال والجذور والأعداد. وفي هذا الاصطلاح، يمثل الجذر الكمية المجهولة، ويمثل المال مربعها، أي حاصل ضربها في نفسها. [MAA · تاريخ المخطوطات اللاتينية](https://old.maa.org/node/1409908)"
+        "text": "يعرض موقع ماكتيوتر ست صور أساسية للمعادلات في جبر الخوارزمي. صنف الخوارزمي المسائل بحسب المقادير الموجودة في طرفي المعادلة. فالجذر هو المقدار المجهول، والمال حاصل ضربه في نفسه. ويشير عنوان الكتاب إلى عمليتين هما الجبر والمقابلة. [ماك تيودور، التطبيقات العملية لكتاب الجبر](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
       },
       {
         "type": "paragraph",
@@ -16969,7 +16969,7 @@
       },
       {
         "type": "paragraph",
-        "text": "شرح الخوارزمي الحساب بالنثر والبراهين الهندسية. ولم يكن يكتب القانون الحديث لحل المعادلة التربيعية على لوح. ويبين مشروع تعليمي للجمعية الرياضية الأمريكية كيف تفهم طريقة إكمال المربع باستخدام مربع هندسي فعلي. أما رسم هذا المقال فيستخدم رموزا حديثة اختصارا بصريا، وليس إعادة بناء لمخطوطه. [MAA · إكمال المربع في المصادر الأصلية](https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of)"
+        "text": "لنأخذ مثالًا بالرموز الحديثة. لدينا مربع طول ضلعه س وشريطان طول كل منهما س وعرضه 3. مجموع المساحات س² + 6س. إذا وضعنا الشريطين بمحاذاة ضلعين متجاورين، بقي ركن فارغ أبعاده 3 في 3. بإضافة مساحة قدرها 9 نحصل على مربع مساحته (س + 3)². ومن هنا تفهم تسمية الطريقة بإكمال المربع. [ماك تيودور، التطبيقات العملية لكتاب الجبر](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/) [داني أوتيرو، إكمال المربع (2019)](https://digitalcommons.ursinus.edu/triumphs_precalc/4/)"
       },
       {
         "type": "heading",
@@ -17009,7 +17009,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يمكن تتبع انتقال المعرفة من خلال الشواهد المحفوظة. تحتفظ مكتبات بودليان بمخطوط عربي للجبر يحمل رقم MS. Huntington 214. وتوثق الجمعية الرياضية الأمريكية نسخة لاتينية أنجزت في ترير عام 1456، وتعود إلى ترجمة جيرارد الكريموني. وهذه شواهد على تاريخ طويل من النسخ والتعليم وإعادة التفسير، وليست صفحات بخط الخوارزمي نفسه. [Bodleian · مخطوط هنتنغتون 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [MAA · تاريخ المخطوطات اللاتينية](https://old.maa.org/node/1409908)"
+        "text": "يوضح سجلان في مكتبتين كيف انتقل النص. تحتفظ مكتبة بودلي بنسخة عربية تحمل رقم هنتنغتون 214. وفي جامعة كولومبيا نسخة لاتينية من ألمانيا تحمل رقم بليمبتون 188 ويعود تاريخها إلى نحو عام 1456. وهذا تاريخ النسخة المحفوظة، بعد قرون من تأليف الخوارزمي للكتاب. [Bodleian · مخطوط هنتنغتون 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [مكتبات جامعة كولومبيا، مخطوط بليمبتون 188](https://online-exhibitions.library.columbia.edu/items/show/7)"
       },
       {
         "type": "paragraph",
@@ -17038,12 +17038,12 @@
         "url": "https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf"
       },
       {
-        "label": "MAA · تاريخ المخطوطات اللاتينية",
-        "url": "https://old.maa.org/node/1409908"
+        "url": "https://online-exhibitions.library.columbia.edu/items/show/7",
+        "label": "مكتبات جامعة كولومبيا، مخطوط بليمبتون 188"
       },
       {
-        "label": "MAA · إكمال المربع في المصادر الأصلية",
-        "url": "https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of"
+        "url": "https://digitalcommons.ursinus.edu/triumphs_precalc/4/",
+        "label": "داني أوتيرو، إكمال المربع (2019)"
       },
       {
         "label": "Bodleian · مخطوط هنتنغتون 214",
@@ -17111,7 +17111,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Su tratado, fechado habitualmente hacia 825, organizó métodos para resolver problemas lineales y cuadráticos. El título árabe incluye al-jabr y al-muqabala, términos que suelen traducirse como restauración y equilibrio o reducción. La Mathematical Association of America describe seis tipos de ecuaciones, clasificados por combinaciones de cuadrados, raíces y números. En ese lenguaje, una raíz representa una cantidad desconocida; un cuadrado, esa cantidad multiplicada por sí misma. [MAA · Historia de los manuscritos latinos](https://old.maa.org/node/1409908)"
+        "text": "MacTutor describe seis formas básicas en el álgebra de al-Juarismi. El autor clasificaba los problemas según las cantidades presentes a cada lado de la ecuación. La raíz representa la incógnita y el cuadrado su producto por sí misma. El título alude a dos operaciones, al-jabr y al-muqabala, que suelen traducirse como restauración y equilibrio. [MacTutor, aplicaciones del tratado de álgebra](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
       },
       {
         "type": "paragraph",
@@ -17123,7 +17123,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Al-Juarismi explicaba los cálculos mediante palabras y demostraciones geométricas. No escribía la fórmula cuadrática moderna en una pizarra. El proyecto educativo de la MAA sobre su obra muestra cómo completar el cuadrado puede comprenderse mediante un cuadrado geométrico real. La ilustración de este artículo emplea símbolos modernos como recurso visual, no como reconstrucción de su manuscrito. [MAA · Completar el cuadrado en las fuentes originales](https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of)"
+        "text": "Veamos un ejemplo moderno. Un cuadrado de lado x y dos franjas de dimensiones x por 3 suman un área de x² + 6x. Al colocar las franjas junto a dos lados contiguos, queda una esquina de 3 por 3. Al sumar 9 se completa un cuadrado de área (x + 3)². La notación es moderna. La figura explica el nombre del método. [MacTutor, aplicaciones del tratado de álgebra](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/) [Danny Otero, cómo completar el cuadrado (2019)](https://digitalcommons.ursinus.edu/triumphs_precalc/4/)"
       },
       {
         "type": "heading",
@@ -17163,7 +17163,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La transmisión puede seguirse a través de objetos conservados. Las Bibliotecas Bodleianas custodian un manuscrito árabe del álgebra, MS. Huntington 214. La MAA documenta una copia latina realizada en Tréveris en 1456, derivada de la traducción de Gerardo de Cremona. Son testimonios de una larga historia de copia, enseñanza y reinterpretación, no páginas autógrafas escritas por al-Juarismi. [Bodleian · Manuscrito Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [MAA · Historia de los manuscritos latinos](https://old.maa.org/node/1409908)"
+        "text": "Dos fichas de biblioteca ilustran la circulación del texto. La Bodleiana conserva un manuscrito árabe con la signatura Huntington 214. El manuscrito latino Plimpton 188 de Columbia procede de Alemania y data de alrededor de 1456. Es la fecha de la copia, varios siglos posterior a la redacción de la obra. [Bodleian · Manuscrito Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [Bibliotecas de Columbia, manuscrito Plimpton 188](https://online-exhibitions.library.columbia.edu/items/show/7)"
       },
       {
         "type": "paragraph",
@@ -17192,12 +17192,12 @@
         "url": "https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf"
       },
       {
-        "label": "MAA · Historia de los manuscritos latinos",
-        "url": "https://old.maa.org/node/1409908"
+        "url": "https://online-exhibitions.library.columbia.edu/items/show/7",
+        "label": "Bibliotecas de Columbia, manuscrito Plimpton 188"
       },
       {
-        "label": "MAA · Completar el cuadrado en las fuentes originales",
-        "url": "https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of"
+        "url": "https://digitalcommons.ursinus.edu/triumphs_precalc/4/",
+        "label": "Danny Otero, cómo completar el cuadrado (2019)"
       },
       {
         "label": "Bodleian · Manuscrito Huntington 214",
@@ -17265,7 +17265,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Son traité, généralement daté d'environ 825, organise des méthodes de résolution de problèmes linéaires et quadratiques. Son titre arabe comprend al-jabr et al-muqabala, habituellement traduits par restauration et équilibrage ou réduction. La Mathematical Association of America décrit six types d'équations, classés selon les combinaisons de carrés, de racines et de nombres. Dans ce vocabulaire, une racine représente une quantité inconnue ; un carré représente cette quantité multipliée par elle-même. [MAA · Histoire des manuscrits latins](https://old.maa.org/node/1409908)"
+        "text": "MacTutor distingue six formes types dans l’algèbre d’al-Khwarizmi. Il classait les problèmes selon les quantités présentes de chaque côté de l’équation. La racine désigne l’inconnue et le carré son produit par elle-même. Le titre évoque deux opérations, al-jabr et al-muqabala, souvent traduites par restauration et équilibrage. [MacTutor, les applications du traité d’algèbre](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
       },
       {
         "type": "paragraph",
@@ -17277,7 +17277,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Al-Khwarizmi expliquait ses calculs en prose et par des démonstrations géométriques. Il n'écrivait pas la formule moderne du second degré sur un tableau. Le projet pédagogique de la MAA consacré à son travail montre comment la complétion du carré s'éclaire par un véritable carré géométrique. L'illustration de cet article emploie des symboles modernes comme raccourci visuel, pas comme reconstitution d'un manuscrit. [MAA · Complétion du carré dans les sources originales](https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of)"
+        "text": "Prenons un exemple moderne. Un carré de côté x et deux bandes de dimensions x et 3 ont une aire totale de x² + 6x. Plaçons les bandes le long de deux côtés adjacents. Il manque un coin de 3 sur 3. En ajoutant 9, on complète le carré et son aire vaut (x + 3)². La notation est moderne. La figure explique le nom de la méthode. [MacTutor, les applications du traité d’algèbre](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/) [Danny Otero, la complétion du carré (2019)](https://digitalcommons.ursinus.edu/triumphs_precalc/4/)"
       },
       {
         "type": "heading",
@@ -17317,7 +17317,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Cette transmission se lit dans les objets conservés. Les bibliothèques Bodléiennes possèdent un manuscrit arabe de l'algèbre, MS. Huntington 214. La MAA documente une copie latine réalisée à Trèves en 1456, issue de la traduction de Gérard de Crémone. Ces témoins racontent une longue histoire de copie, d'enseignement et de réinterprétation. Ce ne sont pas des pages autographes d'Al-Khwarizmi. [Bodleian · Manuscrit Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [MAA · Histoire des manuscrits latins](https://old.maa.org/node/1409908)"
+        "text": "Deux notices de bibliothèque illustrent la circulation du texte. La Bodléienne conserve un manuscrit arabe sous la cote Huntington 214. À Columbia, le manuscrit latin Plimpton 188 provient d’Allemagne et date d’environ 1456. Cette date est celle de la copie, plusieurs siècles après la rédaction du traité. [Bodleian · Manuscrit Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [Bibliothèques de Columbia, manuscrit Plimpton 188](https://online-exhibitions.library.columbia.edu/items/show/7)"
       },
       {
         "type": "paragraph",
@@ -17346,12 +17346,12 @@
         "url": "https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf"
       },
       {
-        "label": "MAA · Histoire des manuscrits latins",
-        "url": "https://old.maa.org/node/1409908"
+        "url": "https://online-exhibitions.library.columbia.edu/items/show/7",
+        "label": "Bibliothèques de Columbia, manuscrit Plimpton 188"
       },
       {
-        "label": "MAA · Complétion du carré dans les sources originales",
-        "url": "https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of"
+        "url": "https://digitalcommons.ursinus.edu/triumphs_precalc/4/",
+        "label": "Danny Otero, la complétion du carré (2019)"
       },
       {
         "label": "Bodleian · Manuscrit Huntington 214",
@@ -512897,7 +512897,7 @@
     "category": "Sport",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-06",
-    "updatedAt": "2026-10-06",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/saudi-gulf-cup-27.png",
       "alt": "رسم تحريري مولد بالذكاء الاصطناعي لتيفو سعودي في ملعب ليلي، وليس صورة للنهائي أو مراسم تسليم الكأس"
@@ -512957,7 +512957,7 @@
       },
       {
         "type": "paragraph",
-        "text": "جاءت الألقاب السعودية السابقة في 1994 و2002 ونسخة 2003–04 التي انتهت مطلع 2004. ويوضح موعد النسخة الأخيرة سبب الإشارة المتكررة إلى لقب 2003، وكذلك الحديث عن انتظار يقارب 22 عاماً انتهى في جدة. ورفع انتصار 2026 الحصيلة إلى أربعة ألقاب. [الاتحاد الخليجي: السجل التاريخي](https://agcff.com/1030/) [رويترز: انتظار اللقب](https://www.khaleejtimes.com/sports/football/uae-beat-oman-gulf-cup-final-against-saudi-arabia)"
+        "text": "يسجل الاتحاد الآسيوي لكرة القدم ألقاب السعودية السابقة في كأس الخليج أعوام 1994 و2002 و2003. وتذكر سعوديبيديا أن الكويت استضافت نسخة 2003، وأن لقب 2026 الذي حققته السعودية على أرضها هو الرابع في تاريخ مشاركاتها. [الاتحاد الآسيوي، ألقاب السعودية الثلاثة الأولى في كأس الخليج](https://www.the-afc.com/en/west/saudi_arabia.html) [سعوديبيديا، نتائج المنتخب في دورات كأس الخليج](https://saudipedia.com/en/saudi-arabia-national-football-team)"
       },
       {
         "type": "heading",
@@ -512990,12 +512990,12 @@
         "url": "https://www.saff.com.sa/en/news.php?id=4174"
       },
       {
-        "label": "الاتحاد الخليجي: ألقاب السعودية",
-        "url": "https://agcff.com/en/ksa/"
+        "url": "https://www.the-afc.com/en/west/saudi_arabia.html",
+        "label": "الاتحاد الآسيوي، ألقاب السعودية الثلاثة الأولى في كأس الخليج"
       },
       {
-        "label": "الاتحاد الخليجي: تاريخ البطولة",
-        "url": "https://agcff.com/1030/"
+        "url": "https://saudipedia.com/en/saudi-arabia-national-football-team",
+        "label": "سعوديبيديا، نتائج المنتخب في دورات كأس الخليج"
       },
       {
         "label": "الاتحاد السعودي: إعلان بطولة جدة",
@@ -513025,7 +513025,7 @@
       },
       {
         "question": "كم مرة فازت السعودية بكأس الخليج؟",
-        "answer": "لقب 2026 هو الرابع، بعد ألقاب 1994 و2002 ونسخة 2003–04."
+        "answer": "أربعة ألقاب حتى عام 2026. وتسجل سعوديبيديا الفوز بنسخ 1994 و2002 و2003 و2026."
       }
     ]
   },
@@ -513055,7 +513055,7 @@
     "category": "Sport",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-06",
-    "updatedAt": "2026-10-06",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/saudi-gulf-cup-27.png",
       "alt": "Ilustración editorial generada con IA de un tifo saudí en un estadio nocturno, no una fotografía de la final ni de la entrega del trofeo"
@@ -513115,7 +513115,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Los títulos saudíes anteriores llegaron en 1994, 2002 y la edición 2003–04, concluida a comienzos de 2004. Esa última edición explica tanto la referencia habitual al título de 2003 como los aproximadamente 22 años de espera que terminaron en Yeda. El triunfo de 2026 eleva el total a cuatro. [AGCFF: historial](https://agcff.com/1030/) [Reuters: espera saudí](https://www.khaleejtimes.com/sports/football/uae-beat-oman-gulf-cup-final-against-saudi-arabia)"
+        "text": "La Confederación Asiática de Fútbol recoge las victorias saudíes de 1994, 2002 y 2003. Saudipedia identifica a Kuwait como sede de la edición de 2003 y registra el título de 2026 en casa como el cuarto de Arabia Saudí. [AFC, los tres primeros títulos saudíes en la Copa del Golfo](https://www.the-afc.com/en/west/saudi_arabia.html) [Saudipedia, resultados por edición de la Copa del Golfo](https://saudipedia.com/en/saudi-arabia-national-football-team)"
       },
       {
         "type": "heading",
@@ -513148,12 +513148,12 @@
         "url": "https://www.saff.com.sa/en/news.php?id=4174"
       },
       {
-        "label": "AGCFF: títulos saudíes",
-        "url": "https://agcff.com/en/ksa/"
+        "url": "https://www.the-afc.com/en/west/saudi_arabia.html",
+        "label": "AFC, los tres primeros títulos saudíes en la Copa del Golfo"
       },
       {
-        "label": "AGCFF: historia del torneo",
-        "url": "https://agcff.com/1030/"
+        "url": "https://saudipedia.com/en/saudi-arabia-national-football-team",
+        "label": "Saudipedia, resultados por edición de la Copa del Golfo"
       },
       {
         "label": "SAFF: anuncio del torneo en Yeda",
@@ -513183,7 +513183,7 @@
       },
       {
         "question": "¿Cuántas Copas del Golfo ha ganado Arabia Saudí?",
-        "answer": "La de 2026 fue su cuarta, tras 1994, 2002 y la edición 2003–04."
+        "answer": "Cuatro hasta 2026. Saudipedia registra los títulos de 1994, 2002, 2003 y 2026."
       }
     ]
   },
@@ -513213,7 +513213,7 @@
     "category": "Sport",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-06",
-    "updatedAt": "2026-10-06",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/saudi-gulf-cup-27.png",
       "alt": "Illustration éditoriale générée par IA d’un tifo saoudien dans un stade de nuit, sans représenter une photographie de la finale ou de la remise du trophée"
@@ -513273,7 +513273,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les précédents titres saoudiens remontaient à 1994, 2002 et à l’édition 2003–04, achevée début 2004. Cette dernière explique à la fois la référence fréquente au titre de 2003 et l’attente d’environ 22 ans qui s’achève à Djeddah. Le succès de 2026 porte le total à quatre. [AGCFF : historique](https://agcff.com/1030/) [Reuters : attente saoudienne](https://www.khaleejtimes.com/sports/football/uae-beat-oman-gulf-cup-final-against-saudi-arabia)"
+        "text": "La Confédération asiatique de football recense les victoires saoudiennes de 1994, 2002 et 2003. Saudipedia indique que le Koweït a accueilli l’édition 2003 et que le titre remporté à domicile en 2026 est le quatrième de l’Arabie saoudite. [AFC, les trois premiers titres saoudiens en Coupe du Golfe](https://www.the-afc.com/en/west/saudi_arabia.html) [Saudipedia, résultats par édition de la Coupe du Golfe](https://saudipedia.com/en/saudi-arabia-national-football-team)"
       },
       {
         "type": "heading",
@@ -513306,12 +513306,12 @@
         "url": "https://www.saff.com.sa/en/news.php?id=4174"
       },
       {
-        "label": "AGCFF : palmarès saoudien",
-        "url": "https://agcff.com/en/ksa/"
+        "url": "https://www.the-afc.com/en/west/saudi_arabia.html",
+        "label": "AFC, les trois premiers titres saoudiens en Coupe du Golfe"
       },
       {
-        "label": "AGCFF : histoire du tournoi",
-        "url": "https://agcff.com/1030/"
+        "url": "https://saudipedia.com/en/saudi-arabia-national-football-team",
+        "label": "Saudipedia, résultats par édition de la Coupe du Golfe"
       },
       {
         "label": "SAFF : annonce du tournoi à Djeddah",
@@ -513341,7 +513341,7 @@
       },
       {
         "question": "Combien de Coupes du Golfe l’Arabie saoudite a-t-elle gagnées ?",
-        "answer": "Le sacre de 2026 est son quatrième, après 1994, 2002 et l’édition 2003–04."
+        "answer": "Quatre à la fin de 2026. Saudipedia répertorie les éditions victorieuses de 1994, 2002, 2003 et 2026."
       }
     ]
   },
@@ -591278,7 +591278,7 @@
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-09-14",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/who-controls-world-oil-middle-east-opec.png",
       "alt": "صورة تحريرية سينمائية لمنتج نفط خليجي يطل على حقل نفطي ومصفاة وناقلة عند الغروب"
@@ -591434,7 +591434,7 @@
       },
       {
         "type": "paragraph",
-        "text": "أرامكو السعودية من أهم شركات العالم لأنها تقع في قلب القوة النفطية السعودية."
+        "text": "بلغ صافي دخل أرامكو 93.4 مليار دولار في 2025 مقابل 106.2 مليار دولار في 2024. ويورد التقرير أيضًا صافي دخل معدّلًا قدره 104.7 مليار دولار لعام 2025. ولقياس التغير السنوي ينبغي مقارنة البند نفسه في العمودين. وبلغ التراجع قبل التعديلات 12.1%. [تقرير أرامكو السنوي لعام 2025، قائمة الدخل الموحدة (PDF)](https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf#page=41)"
       },
       {
         "type": "paragraph",
@@ -592007,8 +592007,8 @@
         "url": "https://www.energyinst.org/statistical-review"
       },
       {
-        "label": "أرامكو السعودية: التقارير السنوية والنتائج",
-        "url": "https://www.aramco.com/en/investors/investors/annual-reports"
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf#page=41",
+        "label": "تقرير أرامكو السنوي لعام 2025، قائمة الدخل الموحدة (PDF)"
       },
       {
         "label": "أدنوك: علاقات المستثمرين والعمليات",
@@ -592076,7 +592076,7 @@
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-09-14",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/who-controls-world-oil-middle-east-opec.png",
       "alt": "Imagen editorial cinematográfica de un productor de petróleo del Golfo contemplando un yacimiento, una refinería y un petrolero al atardecer"
@@ -592232,7 +592232,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Saudi Aramco es una de las empresas más importantes del mundo porque ocupa el centro del poder petrolero saudí."
+        "text": "Aramco declaró un beneficio neto de 93.400 millones de dólares en 2025, frente a 106.200 millones en 2024. El informe también recoge un beneficio neto ajustado de 104.700 millones en 2025. Para medir la variación anual hay que comparar la misma fila de ambas columnas. Sin ajustes, la caída fue del 12,1 %. [Informe anual de Aramco de 2025, resultados consolidados (PDF)](https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf#page=41)"
       },
       {
         "type": "paragraph",
@@ -592805,8 +592805,8 @@
         "url": "https://www.energyinst.org/statistical-review"
       },
       {
-        "label": "Saudi Aramco: informes anuales y resultados",
-        "url": "https://www.aramco.com/en/investors/investors/annual-reports"
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf#page=41",
+        "label": "Informe anual de Aramco de 2025, resultados consolidados (PDF)"
       },
       {
         "label": "ADNOC: relaciones con inversores y operaciones",
@@ -592875,7 +592875,7 @@
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-09-14",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/who-controls-world-oil-middle-east-opec.png",
       "alt": "Image éditoriale cinématographique d’un producteur pétrolier du Golfe dominant un champ pétrolier, une raffinerie et un pétrolier au coucher du soleil"
@@ -593031,7 +593031,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Saudi Aramco est l’une des entreprises les plus importantes du monde parce qu’elle se trouve au cœur de la puissance pétrolière saoudienne."
+        "text": "Aramco a publié un bénéfice net de 93,4 milliards de dollars en 2025, contre 106,2 milliards en 2024. Le rapport indique aussi un bénéfice net ajusté de 104,7 milliards pour 2025. Pour mesurer l’évolution annuelle, il faut suivre la même ligne dans les deux colonnes. Avant ajustement, la baisse atteint 12,1 %. [Rapport annuel 2025 d’Aramco, résultat consolidé (PDF)](https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf#page=41)"
       },
       {
         "type": "paragraph",
@@ -593604,8 +593604,8 @@
         "url": "https://www.energyinst.org/statistical-review"
       },
       {
-        "label": "Saudi Aramco : rapports annuels et résultats",
-        "url": "https://www.aramco.com/en/investors/investors/annual-reports"
+        "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf#page=41",
+        "label": "Rapport annuel 2025 d’Aramco, résultat consolidé (PDF)"
       },
       {
         "label": "ADNOC : relations investisseurs et activités",

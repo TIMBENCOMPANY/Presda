@@ -28,7 +28,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/who-controls-world-oil-middle-east-opec.png",
     "alt": "Imagen editorial cinematográfica de un productor de petróleo del Golfo contemplando un yacimiento, una refinería y un petrolero al atardecer"
@@ -184,7 +184,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Saudi Aramco es una de las empresas más importantes del mundo porque ocupa el centro del poder petrolero saudí."
+      "text": "Aramco declaró un beneficio neto de 93.400 millones de dólares en 2025, frente a 106.200 millones en 2024. El informe también recoge un beneficio neto ajustado de 104.700 millones en 2025. Para medir la variación anual hay que comparar la misma fila de ambas columnas. Sin ajustes, la caída fue del 12,1 %. [Informe anual de Aramco de 2025, resultados consolidados (PDF)](https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf#page=41)"
     },
     {
       "type": "paragraph",
@@ -757,8 +757,8 @@
       "url": "https://www.energyinst.org/statistical-review"
     },
     {
-      "label": "Saudi Aramco: informes anuales y resultados",
-      "url": "https://www.aramco.com/en/investors/investors/annual-reports"
+      "url": "https://www.aramco.com/-/media/publications/corporate-reports/reports-and-presentations/2025/fy/saudi-aramco-ara-2025-english.pdf#page=41",
+      "label": "Informe anual de Aramco de 2025, resultados consolidados (PDF)"
     },
     {
       "label": "ADNOC: relaciones con inversores y operaciones",

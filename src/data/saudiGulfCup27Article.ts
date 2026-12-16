@@ -10,7 +10,7 @@ export const saudiGulfCup27Article: Article = {
   "category": "Sport",
   "schemaType": "NewsArticle",
   "date": "2026-10-06",
-  "lastUpdated": "2026-10-06",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "4 min read",
@@ -38,7 +38,7 @@ export const saudiGulfCup27Article: Article = {
     "## THE UAE’S ROAD TO THE FINAL",
     "The UAE beat Yemen 4–0 and Bahrain 3–0 before drawing 1–1 with Qatar in the group stage. Ousmane Camara’s 22nd-minute goal then delivered a 1–0 semifinal victory over Oman. That sequence brought a side capable of both scoring freely and protecting a narrow lead into the final. [UAE Pro League: tournament route](https://uaepl.ae/en/news-and-gallery/uae-beat-oman-to-set-up-saudi-arabia-clash-in-gulf-cup-27-final)",
     "## A FOURTH CROWN AFTER A LONG WAIT",
-    "Saudi Arabia’s previous titles came in 1994, 2002 and the 2003–04 edition, which finished in early 2004. That last tournament explains both the frequent reference to the 2003 title and the roughly 22-year wait that ended in Jeddah. The 2026 victory raises the total to four. [AGCFF: historical record](https://agcff.com/1030/) [Reuters: Saudi title wait](https://www.khaleejtimes.com/sports/football/uae-beat-oman-gulf-cup-final-against-saudi-arabia)",
+    "The Asian Football Confederation lists Saudi Arabia’s earlier Gulf Cup victories in 1994, 2002 and 2003. Saudipedia lists the 2003 edition under its host, Kuwait, and records the 2026 title on home soil as Saudi Arabia’s fourth. [AFC, Saudi Arabia’s first three Gulf Cup titles](https://www.the-afc.com/en/west/saudi_arabia.html) [Saudipedia, results by Gulf Cup edition](https://saudipedia.com/en/saudi-arabia-national-football-team)",
     "## WHAT THE TITLE MEANS FOR SAUDI FOOTBALL",
     "Winning at home supplies a concrete sporting achievement before Saudi Arabia hosts the 2027 Asian Cup, with the 2034 World Cup further ahead. It does not guarantee success against stronger continental or global opposition. Its immediate value is clear: a regional trophy and a team that converted a perfect group stage into a successful knockout campaign. Read PRESDA’s reporting on [Saudi Arabia’s 2034 stadium and infrastructure plans](/articles/saudi-arabia-2034-world-cup-stadiums-infrastructure/).",
     "Hero image: editorial AI-generated illustration. It does not document the final, a real tifo or a trophy presentation."
@@ -61,12 +61,12 @@ export const saudiGulfCup27Article: Article = {
       "url": "https://www.saff.com.sa/en/news.php?id=4174"
     },
     {
-      "name": "AGCFF: Saudi Arabia honours",
-      "url": "https://agcff.com/en/ksa/"
+      "url": "https://www.the-afc.com/en/west/saudi_arabia.html",
+      "name": "AFC, Saudi Arabia’s first three Gulf Cup titles"
     },
     {
-      "name": "AGCFF: tournament history",
-      "url": "https://agcff.com/1030/"
+      "url": "https://saudipedia.com/en/saudi-arabia-national-football-team",
+      "name": "Saudipedia, results by Gulf Cup edition"
     },
     {
       "name": "SAFF: Jeddah tournament announcement",
@@ -99,7 +99,7 @@ export const saudiGulfCup27Article: Article = {
     },
     {
       "question": "How many Gulf Cup titles have Saudi Arabia won?",
-      "answer": "The 2026 victory was Saudi Arabia’s fourth title, following 1994, 2002 and the 2003–04 edition."
+      "answer": "Four through 2026. Saudipedia lists the winning editions as 1994, 2002, 2003 and 2026."
     }
   ]
 };
