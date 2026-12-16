@@ -15,7 +15,7 @@ const articleUrl='https://example.org/long-path/to/original-document'
 const classification=result=>report(articleUrl,{status:200,...result}).assessment
 assert.equal(classification({title:'404 - page not found | Example'}),'possible-soft-404')
 assert.equal(classification({title:'Client Challenge'}),'check-access')
-for (const title of ['Sorry - Not Allowed', 'Security Check', 'Request Blocked | IT', 'Request Rejected', 'Checking if you&#39;re a real person...', "Making sure you're not a bot!"]) {
+for (const title of ['Site Protection - Verification Required', 'Verificando acceso | Universidad de Chile', 'Güvenlik kontrolü · İSAM Makaleler VT', 'Sorry - Not Allowed', 'Security Check', 'Request Blocked | IT', 'Request Rejected', 'Checking if you&#39;re a real person...', "Making sure you're not a bot!"]) {
   assert.equal(classification({title}), 'check-access', title)
 }
 assert.equal(classification({title:'How to request a security check'}),'response-received')
