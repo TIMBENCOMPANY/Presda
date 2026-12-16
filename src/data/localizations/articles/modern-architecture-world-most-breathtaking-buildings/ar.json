@@ -28,7 +28,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/modern-architecture-heydar-ai.png",
     "alt": "رسم تحريري مولد بالذكاء الاصطناعي لمركز حيدر علييف ليلاً، على اليمين مع سماء مفتوحة على اليسار، وليس صورة حقيقية"
@@ -264,91 +264,91 @@
     },
     {
       "url": "https://www.zha.com/projects/architecture/leeza-soho?disclaimer=true",
-      "label": "Leeza SOHO"
+      "label": "ZHA · برج ليزا سوهو"
     },
     {
       "url": "https://www.globenewswire.com/news-release/2018/06/15/1525109/0/en/Melco-celebrates-opening-of-Morpheus-and-rebrand-of-City-of-Dreams.html",
-      "label": "Morpheus Hotel"
+      "label": "GlobeNewswire · فندق مورفيوس"
     },
     {
       "url": "https://www.zha.com/projects/architecture/beijing-daxing-international-airport?disclaimer=true",
-      "label": "Beijing Daxing International Airport"
+      "label": "ZHA · مطار بكين داشينغ"
     },
     {
       "url": "https://museumofthefuture.ae/en/the-building",
-      "label": "Museum of the Future"
+      "label": "متحف المستقبل · الموقع الرسمي"
     },
     {
       "url": "https://www.henninglarsen.com/projects/harpa",
-      "label": "Harpa"
+      "label": "Henning Larsen · قاعة هاربا الموسيقية"
     },
     {
       "url": "https://www.herzogdemeuron.com/projects/230-elbphilharmonie-hamburg/",
-      "label": "Elbphilharmonie"
+      "label": "Herzog & de Meuron · قاعة إلب فيلهارموني"
     },
     {
       "url": "https://ala.fi/work/helsinki-central-library/",
-      "label": "Oodi"
+      "label": "ALA · مكتبة أودي"
     },
     {
       "url": "https://www.skyscrapercenter.com/building/shanghai-tower/56",
-      "label": "Shanghai Tower"
+      "label": "The Skyscraper Center · برج شنغهاي"
     },
     {
       "url": "https://www.safdiearchitects.com/projects/marina-bay-sands-integrated-resort",
-      "label": "Marina Bay Sands"
+      "label": "Safdie Architects · مشروع مارينا باي ساندز"
     },
     {
       "url": "https://www.oma.com/projects/the-interlace",
-      "label": "The Interlace"
+      "label": "OMA · مجمّع ذا إنترليس"
     },
     {
       "url": "https://www.safdiearchitects.com/projects/jewel-changi-airport",
-      "label": "Jewel Changi Airport"
+      "label": "Safdie Architects · مجمّع جويل في مطار شانغي"
     },
     {
       "url": "https://www.skyscrapercenter.com/building/vancouver-house/13987",
-      "label": "Vancouver House"
+      "label": "The Skyscraper Center · برج فانكوفر هاوس"
     },
     {
       "url": "https://big.dk/projects/copenhill-2391",
-      "label": "CopenHill"
+      "label": "BIG · مشروع كوبنهيل"
     },
     {
       "url": "https://www.operaen.no/en/about-us-oslo-operahouse/about-the-oslo-opera-house/",
-      "label": "Oslo Opera House"
+      "label": "دار أوبرا أوسلو · الموقع الرسمي"
     },
     {
       "url": "https://d3c80vss50ue25.cloudfront.net/media/filer_public/5f/80/5f80e83c-01c3-4838-87dd-cef6756aeb07/09_factsheet_elbphilharmonie.pdf",
-      "label": "Elbphilharmonie official factsheet"
+      "label": "Elbphilharmonie · البيانات التقنية الرسمية"
     },
     {
       "url": "https://oodihelsinki.fi/en/ode-to-steel-arc-installation-begins/",
-      "label": "Oodi project budget"
+      "label": "Oodi · ميزانية المشروع"
     },
     {
       "url": "https://www.pritzkerprize.com/laureates/2004",
-      "label": "Pritzker: Zaha Hadid"
+      "label": "جائزة بريتزكر · زها حديد"
     },
     {
       "url": "https://www.unep.org/resources/report/global-status-report-buildings-and-construction-20242025",
-      "label": "UNEP Global Status Report 2024/2025"
+      "label": "برنامج الأمم المتحدة للبيئة · التقرير العالمي 2024/2025"
     },
     {
       "url": "https://www.gensler.com/projects/shanghai-tower",
-      "label": "Gensler: Shanghai Tower"
+      "label": "Gensler · برج شنغهاي"
     },
     {
       "url": "https://olafureliasson.net/artwork/facades-of-harpa-reykjavik-concert-hall-and-conference-centre-2005-2011/",
-      "label": "Ólafur Elíasson: Harpa facades"
+      "label": "Ólafur Elíasson · واجهات هاربا"
     },
     {
       "url": "https://www.zha.com/about-us/our-story",
-      "label": "ZHA: practice history"
+      "label": "ZHA · تاريخ المكتب المعماري"
     },
     {
       "url": "https://www.copenhill.dk/kontakt/press/Press%20Kit%202019%20-%20NEW%201.pdf",
-      "label": "CopenHill: official 2019 press kit"
+      "label": "CopenHill · الملف الصحفي لعام 2019"
     }
   ]
 }

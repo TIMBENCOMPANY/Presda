@@ -171,7 +171,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Precio: ~$10 USD. Origen: Japón. Referencia: Precio minorista solicitado, 1 fruta, reportaje de 2017. [Fuente · www.freshplaza.com (1)](https://www.freshplaza.com/north-america/article/2176673/these-white-strawberries-sell-for-10-a-piece-in-japan/)"
+      "text": "Precio: ~$10 USD. Origen: Japón. Referencia: Precio minorista solicitado, 1 fruta, reportaje de 2017. [FreshPlaza · Fresas blancas en Japón](https://www.freshplaza.com/north-america/article/2176673/these-white-strawberries-sell-for-10-a-piece-in-japan/)"
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Precio: $29.00 USD. Origen: Costa Rica. Referencia: Precio minorista solicitado, 1 piña, comprobado en 2026. [Fuente · www.melissas.com (2)](https://www.melissas.com/collections/all-fruit/products/pinkglow-pineapple)"
+      "text": "Precio: $29.00 USD. Origen: Costa Rica. Referencia: Precio minorista solicitado, 1 piña, comprobado en 2026. [Melissa’s · Piña Pinkglow](https://www.melissas.com/collections/all-fruit/products/pinkglow-pineapple)"
     },
     {
       "type": "paragraph",
@@ -195,7 +195,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Precio: $37 USD. Origen: Sur de México; oferta enviada desde Florida. Referencia: Precio minorista solicitado, 1 fruta, comprobado en 2026. [Fuente · miamifruit.org (3)](https://miamifruit.org/products/pink-guava)"
+      "text": "Precio: $37 USD. Origen: Sur de México; oferta enviada desde Florida. Referencia: Precio minorista solicitado, 1 fruta, comprobado en 2026. [Miami Fruit · Guayaba rosa](https://miamifruit.org/products/pink-guava)"
     },
     {
       "type": "paragraph",
@@ -207,7 +207,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Precio: $77 USD. Origen: Australia; oferta especializada en Estados Unidos. Referencia: Precio minorista solicitado, 100 g, comprobado en 2026. [Fuente · miamifruit.org (4)](https://miamifruit.org/products/finger-caviar-lime-box)"
+      "text": "Precio: $77 USD. Origen: Australia; oferta especializada en Estados Unidos. Referencia: Precio minorista solicitado, 100 g, comprobado en 2026. [Miami Fruit · Lima dedo](https://miamifruit.org/products/finger-caviar-lime-box)"
     },
     {
       "type": "paragraph",
@@ -219,7 +219,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Precio: $77 USD. Origen: Sudeste asiático; oferta especializada en Estados Unidos. Referencia: Precio minorista solicitado, 1 fruta, preventa comprobada en 2026. [Fuente · miamifruit.org (5)](https://miamifruit.org/products/mangosteen-box)"
+      "text": "Precio: $77 USD. Origen: Sudeste asiático; oferta especializada en Estados Unidos. Referencia: Precio minorista solicitado, 1 fruta, preventa comprobada en 2026. [Miami Fruit · Mangostán](https://miamifruit.org/products/mangosteen-box)"
     },
     {
       "type": "paragraph",
@@ -231,7 +231,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Precio: $395.99 USD. Origen: Costa Rica. Referencia: Precio minorista solicitado, envase anunciado de 1,5 libras, preventa comprobada en 2026. [Fuente · www.melissas.com (6)](https://www.melissas.com/products/rubyglow-pineapples)"
+      "text": "Precio: $395.99 USD. Origen: Costa Rica. Referencia: Precio minorista solicitado, envase anunciado de 1,5 libras, preventa comprobada en 2026. [Melissa’s · Piña Rubyglow](https://www.melissas.com/products/rubyglow-pineapples)"
     },
     {
       "type": "paragraph",
@@ -291,7 +291,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Precio: ~$9,600 USD. Origen: Japón. Referencia: Subasta 2020: 100 frutas, 20 kg, ¥1,000,000. [Fuente · www.freshplaza.com (11)](https://www.freshplaza.com/north-america/article/9265959/crate-of-oranges-sells-for-9-600-in-japan/)"
+      "text": "Precio: ~$9,600 USD. Origen: Japón. Referencia: Subasta 2020: 100 frutas, 20 kg, ¥1,000,000. [FreshPlaza · Subasta de naranjas en Japón](https://www.freshplaza.com/north-america/article/9265959/crate-of-oranges-sells-for-9-600-in-japan/)"
     },
     {
       "type": "paragraph",
@@ -315,7 +315,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Precio: ~$12,700 USD. Origen: Japón. Referencia: Subasta 2021: 1 racimo, ¥1,400,000. [Fuente · www.freshplaza.com (13)](https://www.freshplaza.com/asia/article/9340148/japanese-grapes-fetch-1-4-million-yen/)"
+      "text": "Precio: ~$12,700 USD. Origen: Japón. Referencia: Subasta 2021: 1 racimo, ¥1,400,000. [FreshPlaza · Subasta de uvas en Japón](https://www.freshplaza.com/asia/article/9340148/japanese-grapes-fetch-1-4-million-yen/)"
     },
     {
       "type": "paragraph",
@@ -372,27 +372,27 @@
   ],
   "sources": [
     {
-      "label": "Referencia en inglés · FreshPlaza, white strawberries in Japan",
+      "label": "FreshPlaza · Fresas blancas en Japón",
       "url": "https://www.freshplaza.com/north-america/article/2176673/these-white-strawberries-sell-for-10-a-piece-in-japan/"
     },
     {
-      "label": "Referencia en inglés · Melissa’s, Pinkglow pineapple",
+      "label": "Melissa’s · Piña Pinkglow",
       "url": "https://www.melissas.com/collections/all-fruit/products/pinkglow-pineapple"
     },
     {
-      "label": "Referencia en inglés · Miami Fruit, pink guava",
+      "label": "Miami Fruit · Guayaba rosa",
       "url": "https://miamifruit.org/products/pink-guava"
     },
     {
-      "label": "Referencia en inglés · Miami Fruit, finger limes",
+      "label": "Miami Fruit · Lima dedo",
       "url": "https://miamifruit.org/products/finger-caviar-lime-box"
     },
     {
-      "label": "Referencia en inglés · Miami Fruit, mangosteen",
+      "label": "Miami Fruit · Mangostán",
       "url": "https://miamifruit.org/products/mangosteen-box"
     },
     {
-      "label": "Referencia en inglés · Melissa’s, Rubyglow pineapples",
+      "label": "Melissa’s · Piña Rubyglow",
       "url": "https://www.melissas.com/products/rubyglow-pineapples"
     },
     {
@@ -412,7 +412,7 @@
       "url": "https://asianews.network/premium-persimmons-fetch-record-%C2%A51-11-million-for-pair-of-tenka-fubu-brand-from-japans-gifu/"
     },
     {
-      "label": "Referencia en inglés · FreshPlaza, Japanese orange auction",
+      "label": "FreshPlaza · Subasta de naranjas en Japón",
       "url": "https://www.freshplaza.com/north-america/article/9265959/crate-of-oranges-sells-for-9-600-in-japan/"
     },
     {
@@ -420,7 +420,7 @@
       "url": "https://bernama.com/en/news.php?id=2509048"
     },
     {
-      "label": "Referencia en inglés · FreshPlaza, Japanese grape auction",
+      "label": "FreshPlaza · Subasta de uvas en Japón",
       "url": "https://www.freshplaza.com/asia/article/9340148/japanese-grapes-fetch-1-4-million-yen/"
     },
     {
