@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-14",
     "terminologyChecked": true
   },
-  "title": "UTÉRUS ARTIFICIELS : L’AVENIR DE LA NAISSANCE HUMAINE ?",
+  "title": "Utérus artificiels et limites de la recherche sur la prématurité extrême",
   "seoTitle": "Utérus artificiels : science, risques et avenir de la naissance",
   "description": "Des agneaux du CHOP aux recherches de 2026 : comprendre les utérus artificiels, la grande prématurité, les risques et les limites de l’ectogenèse.",
   "excerpt": "Des agneaux du CHOP aux recherches de 2026 : comprendre les utérus artificiels, la grande prématurité, les risques et les limites de l’ectogenèse.",
   "headlineHighlights": {
-    "red": "UTÉRUS ARTIFICIELS",
-    "gold": "NAISSANCE HUMAINE"
+    "red": "Utérus artificiels",
+    "gold": "prématurité extrême"
   },
   "keywords": [
     "UTÉRUS ARTIFICIELS",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-10-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/artificial-wombs-hero.png",
     "alt": "Illustration éditoriale conceptuelle générée par IA, et non dispositif réel, expérience humaine ou affichage médical exact."
@@ -200,7 +200,7 @@
   ],
   "sources": [
     {
-      "label": "Bashier et al., 2026: preclinical review",
+      "label": "Bashier et ses collègues, revue des études précliniques de 2026",
       "url": "https://www.cureus.com/articles/428509-artificial-womb-technology-a-systematic-review-of-preclinical-evidence-and-implications-for-neonatal-viability-and-intensive-care.pdf"
     },
     {

@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-14",
     "terminologyChecked": true
   },
-  "title": "ÚTEROS ARTIFICIALES: ¿EL FUTURO DEL NACIMIENTO HUMANO?",
+  "title": "Úteros artificiales y límites de la investigación sobre prematuridad extrema",
   "seoTitle": "Úteros artificiales: ciencia, riesgos y futuro del nacimiento",
   "description": "De los corderos del CHOP a la investigación de 2026: úteros artificiales, prematuridad extrema, riesgos médicos y límites de la ectogénesis.",
   "excerpt": "De los corderos del CHOP a la investigación de 2026: úteros artificiales, prematuridad extrema, riesgos médicos y límites de la ectogénesis.",
   "headlineHighlights": {
-    "red": "ÚTEROS ARTIFICIALES",
-    "gold": "NACIMIENTO HUMANO"
+    "red": "Úteros artificiales",
+    "gold": "prematuridad extrema"
   },
   "keywords": [
     "ÚTEROS ARTIFICIALES",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-10-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/artificial-wombs-hero.png",
     "alt": "Ilustración editorial conceptual generada por IA, no un dispositivo real, un experimento humano ni una pantalla médicamente exacta."
@@ -200,7 +200,7 @@
   ],
   "sources": [
     {
-      "label": "Bashier et al., 2026: preclinical review",
+      "label": "Bashier y colaboradores, revisión preclínica de 2026",
       "url": "https://www.cureus.com/articles/428509-artificial-womb-technology-a-systematic-review-of-preclinical-evidence-and-implications-for-neonatal-viability-and-intensive-care.pdf"
     },
     {

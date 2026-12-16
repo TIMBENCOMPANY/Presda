@@ -2844,18 +2844,18 @@ export const articles: Article[] = [
   {
     "id": "124",
     "slug": "assyrian-empire-war-machine-rise-fall",
-    "title": "ASSYRIAN EMPIRE: THE WAR MACHINE THAT TERRIFIED THE ANCIENT WORLD",
+    "title": "The Assyrian Empire Through Palace Reliefs and Royal Archives",
     "seoTitle": "Assyrian Empire: Its Army, Kings and the Fall of Nineveh",
     "metaDescription": "Explore the Assyrian Empire from Ashur to Nineveh: its kings, army, siege warfare, deportations and libraries, and the evidence behind its brutal reputation.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "ASSYRIAN EMPIRE",
-      "gold": "WAR MACHINE"
+      "red": "Assyrian Empire",
+      "gold": "Royal Archives"
     },
     "excerpt": "Behind the terrifying reputation: how armies, engineers, officials and scholars built an empire, and why its greatest cities fell.",
     "category": "History",
     "date": "2026-09-22",
-    "lastUpdated": "2026-09-22",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/assyrians-empire-machine-war-ancient-history.png",
     "coverAlt": "Imaginative reconstruction of an Assyrian king overlooking troops, fortified buildings and monumental palace sculpture",
@@ -5808,18 +5808,18 @@ export const articles: Article[] = [
   {
     "id": "113",
     "slug": "area-51-aliens-myth-reality-secret-aircraft",
-    "title": "AREA 51 AND ALIENS: WHAT IS THE U.S. REALLY HIDING IN THE DESERT?",
+    "title": "Area 51, Its Documented History and the Alien Rumors",
     "seoTitle": "Area 51 and Aliens: Myth, Reality and Secret Aircraft",
     "metaDescription": "Explore Area 51, CIA secrecy, U-2 and A-12 aircraft, Roswell and Bob Lazar. What declassified records reveal, what remains unknown, and where alien claims fail.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "AREA 51 AND ALIENS",
-      "gold": "HIDING IN THE DESERT"
+      "red": "Area 51",
+      "gold": "Documented History"
     },
     "excerpt": "Secret aircraft are documented. Alien spacecraft are not. Inside Groom Lake’s Cold War history, declassified files and the claims that turned a test base into a legend.",
     "category": "World",
     "date": "2026-09-20",
-    "lastUpdated": "2026-09-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/area-51-usa-military-aliens.png",
     "coverAlt": "Fictional illustration of extraterrestrials, a spacecraft and soldiers in a desert, representing Area 51 mythology",

@@ -2,22 +2,22 @@ import type { Article } from "@/data/articles";
 export const artemisArticle: Article = {
   "id": "283",
   "slug": "artemis-2028-nasa-return-moon",
-  "title": "NASA AIMS TO RETURN TO THE MOON AFTER 56 YEARS: ARTEMIS 2028",
+  "title": "Why NASA Is Targeting 2028 for the Artemis IV Moon Landing",
   "seoTitle": "Artemis 2028: NASA’s Moon Return Plan and Remaining Risks",
   "metaDescription": "Artemis II is complete. NASA targets a 2027 orbital test and a 2028 lunar landing. Explore the crews, spacecraft, south pole science, costs and risks.",
   "excerpt": "Artemis II is complete. NASA targets a 2027 orbital test and a 2028 lunar landing. Explore the crews, spacecraft, south pole science, costs and risks.",
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-18",
-  "lastUpdated": "2026-10-18",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
   "coverImage": "/articles/artemis-hero.png",
   "coverAlt": "AI illustration of four astronauts in orange suits against a blue background, not an official NASA crew portrait.",
   "headlineHighlights": {
-    "red": "RETURN TO THE MOON",
-    "gold": "ARTEMIS 2028"
+    "red": "NASA",
+    "gold": "Artemis IV"
   },
   "tags": [
     "Artemis",

@@ -2,22 +2,22 @@ import type { Article } from "@/data/articles";
 export const artificialWombsArticle: Article = {
   "id": "262",
   "slug": "artificial-wombs-future-human-birth",
-  "title": "ARTIFICIAL WOMBS: THE FUTURE OF HUMAN BIRTH?",
+  "title": "Artificial Wombs and the Limits of Research on Extreme Prematurity",
   "seoTitle": "Artificial Wombs: Science, Risks and the Future of Birth",
   "metaDescription": "From CHOP’s lamb experiments to 2026 research, explore artificial womb science, extreme prematurity, medical risks and the limits of complete ectogenesis.",
   "excerpt": "From CHOP’s lamb experiments to 2026 research, explore artificial womb science, extreme prematurity, medical risks and the limits of complete ectogenesis.",
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-14",
-  "lastUpdated": "2026-10-14",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
   "coverImage": "/articles/artificial-wombs-hero.png",
   "coverAlt": "AI-generated conceptual editorial illustration, not a real artificial womb, human experiment or medically accurate display.",
   "headlineHighlights": {
-    "red": "ARTIFICIAL WOMBS",
-    "gold": "HUMAN BIRTH"
+    "red": "Artificial Wombs",
+    "gold": "Extreme Prematurity"
   },
   "tags": [
     "Artificial wombs",

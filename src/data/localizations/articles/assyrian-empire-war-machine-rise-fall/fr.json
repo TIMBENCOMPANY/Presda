@@ -9,11 +9,11 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "EMPIRE ASSYRIEN : ASCENSION, MACHINE DE GUERRE ET CHUTE",
+  "title": "L’Empire assyrien à travers les reliefs des palais et les archives royales",
   "excerpt": "De ses origines autour d’Ashur à la chute de Ninive, l’Assyrie transforma la conquête en domination grâce à l’armée, l’administration et la déportation. Son histoire comprend aussi les villes, le savoir et les vies marquées par l’empire.",
   "headlineHighlights": {
-    "red": "EMPIRE ASSYRIEN",
-    "gold": "MACHINE DE GUERRE"
+    "red": "Empire assyrien",
+    "gold": "archives royales"
   },
   "seoTitle": "Empire assyrien : histoire, armée, conquêtes et chute",
   "description": "L’histoire de l’Empire assyrien, de ses premières cités et rois à la conquête de Ninive, en passant par son armée, son administration et sa bibliothèque.",
@@ -31,7 +31,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/assyrians-empire-machine-war-ancient-history.png",
     "alt": "Reconstitution éditoriale imaginaire d’une armée assyrienne devant une cité fortifiée, sans représenter une campagne ou une ville précise"
@@ -468,7 +468,7 @@
   ],
   "sources": [
     {
-      "label": "British Museum : Présentation des Assyriens",
+      "label": "British Museum, présentation des Assyriens",
       "url": "https://www.britishmuseum.org/blog/introducing-assyrians"
     },
     {

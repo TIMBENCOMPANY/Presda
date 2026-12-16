@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-18",
     "terminologyChecked": true
   },
-  "title": "LA NASA VISE UN RETOUR SUR LA LUNE APRÈS 56 ANS : ARTEMIS 2028",
+  "title": "Pourquoi la NASA vise 2028 pour l’alunissage d’Artemis IV",
   "seoTitle": "Artemis 2028 : le retour lunaire visé par la NASA",
   "description": "Artemis II est achevée. La NASA vise un essai orbital en 2027 et un alunissage en 2028 : équipages, technologies, pôle Sud, coûts et risques.",
   "excerpt": "Artemis II est achevée. La NASA vise un essai orbital en 2027 et un alunissage en 2028 : équipages, technologies, pôle Sud, coûts et risques.",
   "headlineHighlights": {
-    "red": "RETOUR SUR LA LUNE",
-    "gold": "ARTEMIS 2028"
+    "red": "NASA",
+    "gold": "Artemis IV"
   },
   "keywords": [
     "RETOUR SUR LA LUNE",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-18",
-  "updatedAt": "2026-10-18",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/artemis-hero.png",
     "alt": "Illustration par IA de quatre astronautes en combinaison orange sur fond bleu, et non portrait officiel de la NASA."
@@ -178,7 +178,7 @@
   ],
   "sources": [
     {
-      "label": "Référence en anglais · NASA’s Moon-to-Mars programme",
+      "label": "NASA, programme d’exploration de la Lune à Mars",
       "url": "https://www.nasa.gov/humans-in-space/artemis/"
     },
     {

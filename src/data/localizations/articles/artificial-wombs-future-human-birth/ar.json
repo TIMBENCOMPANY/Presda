@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-14",
     "terminologyChecked": true
   },
-  "title": "الأرحام الاصطناعية: مستقبل الولادة البشرية؟",
+  "title": "الأرحام الاصطناعية وحدود أبحاث الولادة المبكرة جداً",
   "seoTitle": "الأرحام الاصطناعية: العلم والمخاطر ومستقبل الولادة",
   "description": "من تجارب الحملان في مستشفى فيلادلفيا إلى أبحاث 2026: علم الأرحام الاصطناعية والخداج الشديد والمخاطر وحدود الحمل الكامل خارج الجسم.",
   "excerpt": "من تجارب الحملان في مستشفى فيلادلفيا إلى أبحاث 2026: علم الأرحام الاصطناعية والخداج الشديد والمخاطر وحدود الحمل الكامل خارج الجسم.",
   "headlineHighlights": {
     "red": "الأرحام الاصطناعية",
-    "gold": "الولادة البشرية"
+    "gold": "الولادة المبكرة"
   },
   "keywords": [
     "الأرحام الاصطناعية",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-10-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/artificial-wombs-hero.png",
     "alt": "رسم تحريري تصوري مولد بالذكاء الاصطناعي، وليس جهازا حقيقيا أو تجربة بشرية أو شاشة طبية دقيقة."
@@ -200,7 +200,7 @@
   ],
   "sources": [
     {
-      "label": "Bashier et al., 2026: preclinical review",
+      "label": "بشير وزملاؤه، مراجعة الأدلة قبل السريرية عام 2026",
       "url": "https://www.cureus.com/articles/428509-artificial-womb-technology-a-systematic-review-of-preclinical-evidence-and-implications-for-neonatal-viability-and-intensive-care.pdf"
     },
     {

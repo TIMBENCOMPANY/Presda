@@ -9,11 +9,11 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "IMPERIO ASIRIO: EL EJÉRCITO, LOS REYES Y LA CAÍDA DE NÍNIVE",
+  "title": "El Imperio asirio a través de los relieves de palacio y los archivos reales",
   "excerpt": "Tras la temible reputación: cómo ejércitos, ingenieros, funcionarios y estudiosos construyeron un imperio, y por qué cayeron sus ciudades más poderosas.",
   "headlineHighlights": {
-    "red": "IMPERIO ASIRIO",
-    "gold": "NÍNIVE"
+    "red": "Imperio asirio",
+    "gold": "archivos reales"
   },
   "seoTitle": "Imperio asirio: su ejército, sus reyes y la caída de Nínive | PRESDA",
   "description": "Explora el Imperio asirio desde Aššur hasta Nínive: sus reyes, su ejército, los asedios, las deportaciones, sus bibliotecas y las pruebas tras su temible reputación.",
@@ -32,7 +32,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/assyrians-empire-machine-war-ancient-history.png",
     "alt": "Reconstrucción imaginaria de un rey asirio que contempla a sus tropas, edificios fortificados y esculturas palaciegas monumentales."
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La antigua Asiria surgió en torno a Aššur, junto al Tigris, en lo que hoy es el norte de Irak. Su mayor expansión llegó bajo los reyes neoasirios del primer milenio antes de la era común. Para entender su imperio hay que seguir tanto a los ejércitos que conquistaban territorios como a las instituciones que convertían la conquista en un dominio duradero. [Museo Británico: presentación de los asirios](https://www.britishmuseum.org/blog/introducing-assyrians)"
+      "text": "La antigua Asiria surgió en torno a Aššur, junto al Tigris, en lo que hoy es el norte de Irak. Su mayor expansión llegó bajo los reyes neoasirios del primer milenio antes de la era común. Para entender su imperio hay que seguir tanto a los ejércitos que conquistaban territorios como a las instituciones que convertían la conquista en un dominio duradero. [Museo Británico, introducción a los asirios](https://www.britishmuseum.org/blog/introducing-assyrians)"
     },
     {
       "type": "paragraph",
@@ -188,7 +188,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Hacia mediados del siglo VIII antes de la era común, Asiria mantenía una fuerza profesional permanente, reforzada con más efectivos. Los pueblos conquistados podían incorporarse al servicio militar. El ejército no estaba compuesto exclusivamente por hombres del núcleo original del imperio. La expansión imperial ayudó a ampliar la fuerza que haría posible seguir expandiéndolo. [Museo Británico: presentación de los asirios](https://www.britishmuseum.org/blog/introducing-assyrians)"
+      "text": "Hacia mediados del siglo VIII antes de la era común, Asiria mantenía una fuerza profesional permanente, reforzada con más efectivos. Los pueblos conquistados podían incorporarse al servicio militar. El ejército no estaba compuesto exclusivamente por hombres del núcleo original del imperio. La expansión imperial ayudó a ampliar la fuerza que haría posible seguir expandiéndolo. [Museo Británico, introducción a los asirios](https://www.britishmuseum.org/blog/introducing-assyrians)"
     },
     {
       "type": "subheading",
@@ -220,7 +220,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los asirios también podían bloquear una ciudad y restringir sus suministros y auxilio en vez de asaltarla de inmediato. La guerra de asedio combinaba ingeniería, tiempo y coacción. El objetivo práctico era vencer la resistencia a un coste aceptable para las fuerzas atacantes, no repetir en todas partes el mismo asalto espectacular. [Museo Británico: presentación de los asirios](https://www.britishmuseum.org/blog/introducing-assyrians)"
+      "text": "Los asirios también podían bloquear una ciudad y restringir sus suministros y auxilio en vez de asaltarla de inmediato. La guerra de asedio combinaba ingeniería, tiempo y coacción. El objetivo práctico era vencer la resistencia a un coste aceptable para las fuerzas atacantes, no repetir en todas partes el mismo asalto espectacular. [Museo Británico, introducción a los asirios](https://www.britishmuseum.org/blog/introducing-assyrians)"
     },
     {
       "type": "subheading",
@@ -469,7 +469,7 @@
   ],
   "sources": [
     {
-      "label": "Museo Británico: presentación de los asirios",
+      "label": "Museo Británico, introducción a los asirios",
       "url": "https://www.britishmuseum.org/blog/introducing-assyrians"
     },
     {
