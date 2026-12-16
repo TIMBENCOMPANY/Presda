@@ -27,7 +27,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-10",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/adidas-campaign-israel-single-show-war-palestine.png",
     "alt": "Une affiche Adidas et un drapeau palestinien dans un paysage de ruines"
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Selon l’Organisation mondiale de la Santé, au moins 22 500 personnes blessées à Gaza jusqu’au 23 juillet 2024 avaient besoin de réadaptation. Ce chiffre inclut les victimes de brûlures graves et de lésions de la colonne vertébrale. L’OMS estimait aussi entre 3 105 et 4 050 le nombre d’amputations de membres. Le premier chiffre compte des personnes, le second des interventions. Ces estimations sont antérieures à la publicité. [OMS : besoins considérables de réadaptation non satisfaits à Gaza](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [ONU Info : amputations et besoins de réadaptation à Gaza](https://news.un.org/en/story/2024/10/1155761)"
+      "text": "Selon l’OMS, au 23 juillet 2024, au moins 22 500 personnes blessées à Gaza avaient besoin de soins de réadaptation prolongés. L’OMS estimait aussi le nombre d’amputations de membres entre 3 105 et 4 050 selon la fréquence supposée des traumatismes multiples. Additionner ces chiffres reviendrait à confondre personnes et amputations. Ces estimations sont antérieures à la publicité. [OMS : besoins considérables de réadaptation non satisfaits à Gaza](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [OMS : estimation des traumatismes à Gaza, page 9](https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf)"
     },
     {
       "type": "heading",
@@ -88,8 +88,8 @@
       "url": "https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza"
     },
     {
-      "label": "ONU Info : amputations et besoins de réadaptation à Gaza",
-      "url": "https://news.un.org/en/story/2024/10/1155761"
+      "url": "https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf",
+      "label": "OMS : estimation des traumatismes à Gaza, page 9"
     },
     {
       "label": "Centre de ressources sur les entreprises et les droits de l’homme : des clubs palestiniens demandent la fin du parrainage de l’IFA",

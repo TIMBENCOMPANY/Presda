@@ -11102,7 +11102,7 @@
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-10",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/adidas-campaign-israel-single-show-war-palestine.png",
       "alt": "ملصق لأديداس وعلم فلسطيني وسط مبانٍ مدمّرة"
@@ -11134,7 +11134,7 @@
       },
       {
         "type": "paragraph",
-        "text": "قدّرت منظمة الصحة العالمية أن ما لا يقل عن 22,500 شخص ممن أُصيبوا في غزة حتى 23 يوليو 2024 احتاجوا إلى إعادة التأهيل، ومنهم مصابون بحروق شديدة وإصابات في العمود الفقري. وقدّرت المنظمة أيضًا عدد عمليات بتر الأطراف بما بين 3,105 و4,050 عملية. يحصي الرقم الأول الأشخاص ويحصي الثاني العمليات، ويتعلق التقديران بفترة سابقة للإعلان. [منظمة الصحة العالمية: احتياجات هائلة غير ملباة لإعادة التأهيل في غزة](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [أخبار الأمم المتحدة: البتر واحتياجات إعادة التأهيل في غزة](https://news.un.org/en/story/2024/10/1155761)"
+        "text": "قدّرت منظمة الصحة العالمية أن ما لا يقل عن 22,500 شخص من المصابين في غزة كانوا بحاجة إلى تأهيل مستمر بحلول 23 يوليو 2024. وتراوح تقديرها لعدد حالات بتر الأطراف بين 3,105 و4,050 تبعًا لافتراضاتها بشأن شيوع الإصابات المتعددة لدى الشخص الواحد. ولا يصح جمع الرقمين لأن الأول يحصي أشخاصًا والثاني حالات بتر. ويسبق التقديران الإعلان. [منظمة الصحة العالمية: احتياجات هائلة غير ملباة لإعادة التأهيل في غزة](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [منظمة الصحة العالمية: تقديرات الإصابات في غزة، الصفحة 9](https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf)"
       },
       {
         "type": "heading",
@@ -11163,8 +11163,8 @@
         "url": "https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza"
       },
       {
-        "label": "أخبار الأمم المتحدة: البتر واحتياجات إعادة التأهيل في غزة",
-        "url": "https://news.un.org/en/story/2024/10/1155761"
+        "url": "https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf",
+        "label": "منظمة الصحة العالمية: تقديرات الإصابات في غزة، الصفحة 9"
       },
       {
         "label": "مركز موارد الأعمال وحقوق الإنسان: أندية فلسطينية تدعو إلى إنهاء رعاية الاتحاد الإسرائيلي",
@@ -11210,7 +11210,7 @@
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-10",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/adidas-campaign-israel-single-show-war-palestine.png",
       "alt": "Un cartel de Adidas y una bandera palestina entre edificios en ruinas"
@@ -11242,7 +11242,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La Organización Mundial de la Salud estimó que al menos 22.500 personas heridas en Gaza hasta el 23 de julio de 2024 necesitaban rehabilitación. La cifra incluye casos de quemaduras graves y lesiones de columna. La OMS estimó por separado entre 3.105 y 4.050 amputaciones de extremidades. El primer dato cuenta personas y el segundo, intervenciones. Ambos corresponden a un periodo anterior al anuncio. [OMS: enormes necesidades de rehabilitación sin cubrir en Gaza](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [Noticias ONU: amputaciones y necesidades de rehabilitación en Gaza](https://news.un.org/en/story/2024/10/1155761)"
+        "text": "Según la OMS, al 23 de julio de 2024 al menos 22.500 personas heridas en Gaza necesitaban rehabilitación continuada. La OMS estimó también entre 3.105 y 4.050 amputaciones de extremidades según la frecuencia prevista de lesiones múltiples. Sumar las cifras mezclaría personas y amputaciones. Ambas estimaciones son anteriores al anuncio. [OMS: enormes necesidades de rehabilitación sin cubrir en Gaza](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [OMS: estimaciones de lesiones en Gaza, página 9](https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf)"
       },
       {
         "type": "heading",
@@ -11271,8 +11271,8 @@
         "url": "https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza"
       },
       {
-        "label": "Noticias ONU: amputaciones y necesidades de rehabilitación en Gaza",
-        "url": "https://news.un.org/en/story/2024/10/1155761"
+        "url": "https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf",
+        "label": "OMS: estimaciones de lesiones en Gaza, página 9"
       },
       {
         "label": "Centro de Información sobre Empresas y Derechos Humanos: clubes palestinos piden terminar el patrocinio de la IFA",
@@ -11318,7 +11318,7 @@
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-10",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/adidas-campaign-israel-single-show-war-palestine.png",
       "alt": "Une affiche Adidas et un drapeau palestinien dans un paysage de ruines"
@@ -11350,7 +11350,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Selon l’Organisation mondiale de la Santé, au moins 22 500 personnes blessées à Gaza jusqu’au 23 juillet 2024 avaient besoin de réadaptation. Ce chiffre inclut les victimes de brûlures graves et de lésions de la colonne vertébrale. L’OMS estimait aussi entre 3 105 et 4 050 le nombre d’amputations de membres. Le premier chiffre compte des personnes, le second des interventions. Ces estimations sont antérieures à la publicité. [OMS : besoins considérables de réadaptation non satisfaits à Gaza](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [ONU Info : amputations et besoins de réadaptation à Gaza](https://news.un.org/en/story/2024/10/1155761)"
+        "text": "Selon l’OMS, au 23 juillet 2024, au moins 22 500 personnes blessées à Gaza avaient besoin de soins de réadaptation prolongés. L’OMS estimait aussi le nombre d’amputations de membres entre 3 105 et 4 050 selon la fréquence supposée des traumatismes multiples. Additionner ces chiffres reviendrait à confondre personnes et amputations. Ces estimations sont antérieures à la publicité. [OMS : besoins considérables de réadaptation non satisfaits à Gaza](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [OMS : estimation des traumatismes à Gaza, page 9](https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf)"
       },
       {
         "type": "heading",
@@ -11379,8 +11379,8 @@
         "url": "https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza"
       },
       {
-        "label": "ONU Info : amputations et besoins de réadaptation à Gaza",
-        "url": "https://news.un.org/en/story/2024/10/1155761"
+        "url": "https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf",
+        "label": "OMS : estimation des traumatismes à Gaza, page 9"
       },
       {
         "label": "Centre de ressources sur les entreprises et les droits de l’homme : des clubs palestiniens demandent la fin du parrainage de l’IFA",
@@ -121816,7 +121816,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/images/articles/charles-darwin-theory-of-evolution.webp",
       "alt": "صورة لداروين مع سفينة شراعية وعيّنات ولولب الحمض النووي"
@@ -121972,7 +121972,7 @@
       },
       {
         "type": "paragraph",
-        "text": "كانت النتيجة عرضاً مشتركاً لأفكار داروين ووالاس أمام الجمعية اللينية في لندن عام 1858."
+        "text": "في 1 يوليو 1858، قُرئ أمام الجمعية اللينيانية في لندن مقال والاس ومقتطفات من أعمال سابقة لداروين. غاب العالمان عن الاجتماع، لكن الحاضرين استمعوا إلى تفسيرين للانتقاء الطبيعي توصل إليهما كل منهما على حدة. [الجمعية اللينيانية: النصوص التي قُرئت في 1 يوليو 1858](https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties)"
       },
       {
         "type": "paragraph",
@@ -122297,8 +122297,8 @@
         "url": "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html"
       },
       {
-        "label": "الجمعية الملكية: سجل الذكرى الخمسين لبحث داروين ووالاس",
-        "url": "https://catalogues.royalsociety.org/calmview/Record.aspx?id=MC%2F23%2F259&src=CalmView.Catalog"
+        "url": "https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties",
+        "label": "الجمعية اللينيانية: النصوص التي قُرئت في 1 يوليو 1858"
       },
       {
         "label": "متحف سميثسونيان الوطني للتاريخ الطبيعي: مقدمة إلى تطور الإنسان",
@@ -122378,7 +122378,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/images/articles/charles-darwin-theory-of-evolution.webp",
       "alt": "Retrato de Darwin con un velero, especímenes y una hélice de ADN"
@@ -122534,7 +122534,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El resultado fue una presentación conjunta de las ideas de Darwin y Wallace ante la Sociedad Linneana de Londres en 1858."
+        "text": "El 1 de julio de 1858 se leyeron ante la Sociedad Linneana de Londres el ensayo de Wallace y fragmentos de trabajos anteriores de Darwin. Ninguno de los dos asistió. El mismo público conoció así dos explicaciones de la selección natural desarrolladas de forma independiente. [Sociedad Linneana: los textos leídos el 1 de julio de 1858](https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties)"
       },
       {
         "type": "paragraph",
@@ -122859,8 +122859,8 @@
         "url": "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html"
       },
       {
-        "label": "Royal Society: archivo del cincuentenario del trabajo de Darwin y Wallace",
-        "url": "https://catalogues.royalsociety.org/calmview/Record.aspx?id=MC%2F23%2F259&src=CalmView.Catalog"
+        "url": "https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties",
+        "label": "Sociedad Linneana: los textos leídos el 1 de julio de 1858"
       },
       {
         "label": "Museo Nacional de Historia Natural del Smithsonian: introducción a la evolución humana",
@@ -122940,7 +122940,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-08",
-    "updatedAt": "2026-09-08",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/images/articles/charles-darwin-theory-of-evolution.webp",
       "alt": "Portrait de Darwin avec un voilier, des spécimens et une hélice d’ADN"
@@ -123096,7 +123096,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Cela a conduit à une présentation conjointe des idées de Darwin et de Wallace devant la Société linnéenne de Londres en 1858."
+        "text": "Le 1er juillet 1858, la Société linnéenne de Londres entendit la lecture de l’essai de Wallace et d’extraits de travaux antérieurs de Darwin. Les deux savants étaient absents. Le public découvrit ainsi deux explications de la sélection naturelle élaborées indépendamment. [Société linnéenne : les textes lus le 1er juillet 1858](https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties)"
       },
       {
         "type": "paragraph",
@@ -123421,8 +123421,8 @@
         "url": "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html"
       },
       {
-        "label": "Royal Society : archives du cinquantenaire du travail de Darwin et Wallace",
-        "url": "https://catalogues.royalsociety.org/calmview/Record.aspx?id=MC%2F23%2F259&src=CalmView.Catalog"
+        "url": "https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties",
+        "label": "Société linnéenne : les textes lus le 1er juillet 1858"
       },
       {
         "label": "Smithsonian National Museum of Natural History : introduction à l’évolution humaine",
@@ -291941,7 +291941,7 @@
     "category": "History",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-16",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/images/articles/inca-empire-andean-civilization.webp",
       "alt": "إعادة تصور تاريخية تحريرية لحاكم إنكي يطل على مدرجات الأنديز ومبانٍ حجرية وطرق جبلية؛ ليست صورة حرفية لحاكم محدد"
@@ -292137,7 +292137,7 @@
       },
       {
         "type": "paragraph",
-        "text": "فرضت الميتا خدمة عمل دورية. قدمت المجتمعات عمالاً للزراعة والبناء والنقل والحاجات العسكرية ومطالب الدولة الأخرى. لم تكن ضرائب عبر رواتب وحسابات مصرفية حديثة؛ فالعمل والسلع مركزيان لموارد الدولة. ونقل نظام الميتماق السكان لأغراض اقتصادية وسياسية، أحياناً بالإكراه وبعيداً عن أوطانهم الأصلية. [مجلة أنال: مؤسسات الأنديز والعمل وإعادة التوطين](https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010)"
+        "text": "ألزم نظام الميتا المجتمعات بتوفير عمال لمشروعات مثل شق الطرق. أما نظام الميتماق فكان ينقل السكان إلى مستوطنات جديدة. وفي ياناويلكا يميز علماء الآثار بين اختيار الموقع وتنظيم المساحة داخله. خدم الموقع مصالح الدولة الزراعية والأمنية، فيما يوحي توزيع المساحات بأن السكان راعوا أيضًا طقوسهم عند تنظيم المكان. [سميثسونيان: بناء الطرق ونظام الميتا](https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html) [مجلة أنتيكويتي: إعادة التوطين في ياناويلكا](https://doi.org/10.15184/aqy.2019.82)"
       },
       {
         "type": "paragraph",
@@ -292474,8 +292474,8 @@
         "url": "https://research-portal.st-andrews.ac.uk/en/publications/writing-with-twisted-cords-the-inscriptive-capacity-of-andean-khi/"
       },
       {
-        "label": "مجلة أنال: مؤسسات الأنديز والعمل وإعادة التوطين",
-        "url": "https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010"
+        "url": "https://doi.org/10.15184/aqy.2019.82",
+        "label": "مجلة أنتيكويتي: إعادة التوطين في ياناويلكا"
       },
       {
         "label": "متحف المتروبوليتان للفنون: قميص إنكي وإنتاج المنسوجات المتخصص",
@@ -292540,6 +292540,10 @@
       {
         "label": "اليونسكو: التجديد السنوي لجسر كيسواتشاكا",
         "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594"
+      },
+      {
+        "label": "سميثسونيان: بناء الطرق ونظام الميتا",
+        "url": "https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html"
       }
     ]
   },
@@ -292573,7 +292577,7 @@
     "category": "History",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-16",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/images/articles/inca-empire-andean-civilization.webp",
       "alt": "Recreación histórica editorial de un gobernante inca ante terrazas andinas, edificios de piedra y caminos de montaña; no es el retrato literal de un soberano concreto"
@@ -292769,7 +292773,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La mita exigía turnos de trabajo. Las comunidades aportaban trabajadores para la agricultura, la construcción, el transporte, las necesidades militares y otras demandas estatales. No era una tributación mediante salarios modernos y cuentas bancarias: el trabajo y los bienes eran recursos centrales del Estado. El sistema mitmaq trasladaba poblaciones con fines económicos y políticos, a veces de manera coercitiva y lejos de sus hogares originales. [Annales: instituciones andinas, trabajo y reasentamiento](https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010)"
+        "text": "La mit’a obligaba a las comunidades a aportar trabajo para obras como la construcción de caminos. El mitmaq implicaba trasladar poblaciones. En Yanawilka, los arqueólogos distinguen entre la elección del lugar y la distribución del espacio. La ubicación convenía a los intereses agrícolas y de seguridad del Estado, mientras que la disposición del asentamiento sugiere que los habitantes también tuvieron en cuenta sus rituales. [Smithsonian: construcción de caminos y mit’a](https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html) [Antiquity: reasentamiento en Yanawilka](https://doi.org/10.15184/aqy.2019.82)"
       },
       {
         "type": "paragraph",
@@ -293106,8 +293110,8 @@
         "label": "Sabine Hyland: la capacidad de inscripción de los quipus andinos"
       },
       {
-        "url": "https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010",
-        "label": "Annales: instituciones andinas, trabajo y reasentamiento"
+        "url": "https://doi.org/10.15184/aqy.2019.82",
+        "label": "Antiquity: reasentamiento en Yanawilka"
       },
       {
         "url": "https://www.metmuseum.org/art/collection/search/314528",
@@ -293172,6 +293176,10 @@
       {
         "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594",
         "label": "UNESCO: renovación anual del puente Q’eswachaka"
+      },
+      {
+        "label": "Smithsonian: construcción de caminos y mit’a",
+        "url": "https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html"
       }
     ]
   },
@@ -293207,7 +293215,7 @@
     "category": "History",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-16",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/images/articles/inca-empire-andean-civilization.webp",
       "alt": "Reconstitution historique éditoriale d’un souverain inca dominant des terrasses andines, des bâtiments de pierre et des routes de montagne, sans représenter un souverain précis"
@@ -293403,7 +293411,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La mit’a imposait un service de travail à tour de rôle. Les communautés fournissaient des travailleurs pour l’agriculture, la construction, les transports, les besoins militaires et d’autres demandes de l’État. Ce n’était pas une fiscalité fondée sur des salaires et des comptes bancaires modernes : le travail et les biens étaient centraux dans les ressources publiques. Les déplacements de populations mitmaq répondaient à des objectifs économiques et politiques, parfois sous la contrainte et loin des lieux d’origine. [Annales : institutions andines, travail et déplacements de population](https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010)"
+        "text": "La mit’a obligeait les communautés à fournir de la main-d’œuvre pour des travaux comme la construction de routes. Le mitmaq impliquait le déplacement de populations. À Yanawilka, les archéologues distinguent le choix du site de son aménagement. L’emplacement répondait aux objectifs agricoles et défensifs de l’État, tandis que l’organisation des lieux suggère que les habitants tenaient aussi compte de leurs rites. [Smithsonian : construction des routes et mit’a](https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html) [Antiquity : déplacement de population à Yanawilka](https://doi.org/10.15184/aqy.2019.82)"
       },
       {
         "type": "paragraph",
@@ -293740,8 +293748,8 @@
         "url": "https://research-portal.st-andrews.ac.uk/en/publications/writing-with-twisted-cords-the-inscriptive-capacity-of-andean-khi/"
       },
       {
-        "label": "Annales : institutions andines, travail et déplacements de population",
-        "url": "https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010"
+        "url": "https://doi.org/10.15184/aqy.2019.82",
+        "label": "Antiquity : déplacement de population à Yanawilka"
       },
       {
         "label": "Metropolitan Museum of Art : une tunique inca et la production textile spécialisée",
@@ -293806,6 +293814,10 @@
       {
         "label": "UNESCO : renouvellement annuel du pont Q’eswachaka",
         "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594"
+      },
+      {
+        "label": "Smithsonian : construction des routes et mit’a",
+        "url": "https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html"
       }
     ]
   },
@@ -600501,7 +600513,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/paintings-gilded-gallery-ai.png",
       "alt": "رسم تحريري مولد بالذكاء الاصطناعي لمعرض ذهبي متخيل وثلاث صور شبيهة بلوحات، وليس معرضاً حقيقياً أو نسخاً أمينة للأعمال الأصلية"
@@ -600609,7 +600621,7 @@
       },
       {
         "type": "paragraph",
-        "text": "حققت شوت سيج بلو مارلين، المؤرخة 1964، مبلغ 195,040,000 دولار مع الرسوم في كريستيز نيويورك يوم 9 مايو 2022، ضمن بيع مجموعة توماس ودوريس أمان. إنها لوحة الخلفية الزرقاء المائلة إلى الأخضر، لا نسخة مارلين أخرى ولا طبعة متعددة النسخ. أدخل فن البوب الإعلان والشهرة والتكرار الآلي إلى فضاء ارتبط بالأشياء الفريدة. يمنح الوجه المعروف وترتيب اللون المميز اللوحة حضوراً يبقى في الذاكرة. لكن انتشار صورتها لا يمحو هوية القماش المحدد الذي تغيرت ملكيته في المزاد أو يجعله مكافئاً لجميع صور مونرو. [Shot Sage Blue Marilyn: مصدر السعر](https://www.christies.com.cn/zh-cn/stories/style-guide-andy-warhol-and-pop-art-b8bd00023e3a442f849732b438ece688)"
+        "text": "حققت شوت سيج بلو مارلين، المؤرخة 1964، مبلغ 195,040,000 دولار مع الرسوم في كريستيز نيويورك يوم 9 مايو 2022، ضمن بيع مجموعة توماس ودوريس أمان. إنها لوحة الخلفية الزرقاء المائلة إلى الأخضر، لا نسخة مارلين أخرى ولا طبعة متعددة النسخ. أدخل فن البوب الإعلان والشهرة والتكرار الآلي إلى فضاء ارتبط بالأشياء الفريدة. يمنح الوجه المعروف وترتيب اللون المميز اللوحة حضوراً يبقى في الذاكرة. لكن انتشار صورتها لا يمحو هوية القماش المحدد الذي تغيرت ملكيته في المزاد أو يجعله مكافئاً لجميع صور مونرو. [كريستيز: نتيجة بيع لوحة وارهول في مايو 2022](https://www.christies.com/stories/20-21-may-2022-marquee-week-sale-results-892c301bd67746f4b8a88a05d30404ad)"
       },
       {
         "type": "paragraph",
@@ -600807,8 +600819,8 @@
         "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2018/44"
       },
       {
-        "label": "Shot Sage Blue Marilyn: مصدر السعر",
-        "url": "https://www.christies.com.cn/zh-cn/stories/style-guide-andy-warhol-and-pop-art-b8bd00023e3a442f849732b438ece688"
+        "url": "https://www.christies.com/stories/20-21-may-2022-marquee-week-sale-results-892c301bd67746f4b8a88a05d30404ad",
+        "label": "كريستيز: نتيجة بيع لوحة وارهول في مايو 2022"
       },
       {
         "label": "No. 6 (Violet, Green and Red): مصدر السعر",
@@ -600906,7 +600918,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/paintings-gilded-gallery-ai.png",
       "alt": "Ilustración editorial generada por IA de una galería dorada imaginaria con tres imágenes pictóricas, no una exposición real ni reproducciones fieles"
@@ -601014,7 +601026,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Shot Sage Blue Marilyn, de 1964, consiguió 195.040.000 dólares con comisión en Christie’s Nueva York el 9 de mayo de 2022, dentro de la colección Thomas y Doris Ammann. Es el lienzo de fondo azul salvia, no otra Marilyn ni una impresión de edición. El arte pop llevó publicidad, celebridad e imágenes repetidas mecánicamente a un ámbito asociado con objetos únicos. Un rostro familiar y una combinación de colores reconocible vuelven memorable esta pintura. Pero su amplia difusión no elimina la identidad material del lienzo vendido ni lo hace equivalente a todas las imágenes de Monroe. [Shot Sage Blue Marilyn: fuente del precio](https://www.christies.com.cn/zh-cn/stories/style-guide-andy-warhol-and-pop-art-b8bd00023e3a442f849732b438ece688)"
+        "text": "Shot Sage Blue Marilyn, de 1964, consiguió 195.040.000 dólares con comisión en Christie’s Nueva York el 9 de mayo de 2022, dentro de la colección Thomas y Doris Ammann. Es el lienzo de fondo azul salvia, no otra Marilyn ni una impresión de edición. El arte pop llevó publicidad, celebridad e imágenes repetidas mecánicamente a un ámbito asociado con objetos únicos. Un rostro familiar y una combinación de colores reconocible vuelven memorable esta pintura. Pero su amplia difusión no elimina la identidad material del lienzo vendido ni lo hace equivalente a todas las imágenes de Monroe. [Christie’s: precio de venta de la obra de Warhol en mayo de 2022](https://www.christies.com/stories/20-21-may-2022-marquee-week-sale-results-892c301bd67746f4b8a88a05d30404ad)"
       },
       {
         "type": "paragraph",
@@ -601212,8 +601224,8 @@
         "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2018/44"
       },
       {
-        "label": "Shot Sage Blue Marilyn: fuente del precio",
-        "url": "https://www.christies.com.cn/zh-cn/stories/style-guide-andy-warhol-and-pop-art-b8bd00023e3a442f849732b438ece688"
+        "url": "https://www.christies.com/stories/20-21-may-2022-marquee-week-sale-results-892c301bd67746f4b8a88a05d30404ad",
+        "label": "Christie’s: precio de venta de la obra de Warhol en mayo de 2022"
       },
       {
         "label": "No. 6 (Violet, Green and Red): fuente del precio",
@@ -601311,7 +601323,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-11",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "image": {
       "src": "/articles/paintings-gilded-gallery-ai.png",
       "alt": "Illustration éditoriale générée par IA d’une galerie dorée imaginaire avec trois images picturales, pas une exposition réelle ni des reproductions fidèles"
@@ -601419,7 +601431,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le Shot Sage Blue Marilyn de 1964 a réalisé 195 040 000 dollars, frais inclus, chez Christie’s à New York le 9 mai 2022, dans la vente de la collection Thomas et Doris Ammann. C’est le tableau au fond bleu sauge, pas une autre Marilyn ni une estampe d’édition. Le Pop Art introduit publicité, célébrité et répétition mécanique dans un domaine associé aux objets uniques. Ici, un visage connu et une combinaison chromatique immédiatement identifiable donnent à la peinture une présence mémorable. Sa familiarité culturelle ne doit pourtant pas effacer l’identité de cette toile. [Shot Sage Blue Marilyn : source du prix](https://www.christies.com.cn/zh-cn/stories/style-guide-andy-warhol-and-pop-art-b8bd00023e3a442f849732b438ece688)"
+        "text": "Le Shot Sage Blue Marilyn de 1964 a réalisé 195 040 000 dollars, frais inclus, chez Christie’s à New York le 9 mai 2022, dans la vente de la collection Thomas et Doris Ammann. C’est le tableau au fond bleu sauge, pas une autre Marilyn ni une estampe d’édition. Le Pop Art introduit publicité, célébrité et répétition mécanique dans un domaine associé aux objets uniques. Ici, un visage connu et une combinaison chromatique immédiatement identifiable donnent à la peinture une présence mémorable. Sa familiarité culturelle ne doit pourtant pas effacer l’identité de cette toile. [Christie’s : résultat de la vente du Warhol en mai 2022](https://www.christies.com/stories/20-21-may-2022-marquee-week-sale-results-892c301bd67746f4b8a88a05d30404ad)"
       },
       {
         "type": "paragraph",
@@ -601617,8 +601629,8 @@
         "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2018/44"
       },
       {
-        "label": "Shot Sage Blue Marilyn : source du prix",
-        "url": "https://www.christies.com.cn/zh-cn/stories/style-guide-andy-warhol-and-pop-art-b8bd00023e3a442f849732b438ece688"
+        "url": "https://www.christies.com/stories/20-21-may-2022-marquee-week-sale-results-892c301bd67746f4b8a88a05d30404ad",
+        "label": "Christie’s : résultat de la vente du Warhol en mai 2022"
       },
       {
         "label": "No. 6 (Violet, Green and Red) : source du prix",

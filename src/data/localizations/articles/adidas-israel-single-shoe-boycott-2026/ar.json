@@ -28,7 +28,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-10",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/adidas-campaign-israel-single-show-war-palestine.png",
     "alt": "ملصق لأديداس وعلم فلسطيني وسط مبانٍ مدمّرة"
@@ -60,7 +60,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قدّرت منظمة الصحة العالمية أن ما لا يقل عن 22,500 شخص ممن أُصيبوا في غزة حتى 23 يوليو 2024 احتاجوا إلى إعادة التأهيل، ومنهم مصابون بحروق شديدة وإصابات في العمود الفقري. وقدّرت المنظمة أيضًا عدد عمليات بتر الأطراف بما بين 3,105 و4,050 عملية. يحصي الرقم الأول الأشخاص ويحصي الثاني العمليات، ويتعلق التقديران بفترة سابقة للإعلان. [منظمة الصحة العالمية: احتياجات هائلة غير ملباة لإعادة التأهيل في غزة](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [أخبار الأمم المتحدة: البتر واحتياجات إعادة التأهيل في غزة](https://news.un.org/en/story/2024/10/1155761)"
+      "text": "قدّرت منظمة الصحة العالمية أن ما لا يقل عن 22,500 شخص من المصابين في غزة كانوا بحاجة إلى تأهيل مستمر بحلول 23 يوليو 2024. وتراوح تقديرها لعدد حالات بتر الأطراف بين 3,105 و4,050 تبعًا لافتراضاتها بشأن شيوع الإصابات المتعددة لدى الشخص الواحد. ولا يصح جمع الرقمين لأن الأول يحصي أشخاصًا والثاني حالات بتر. ويسبق التقديران الإعلان. [منظمة الصحة العالمية: احتياجات هائلة غير ملباة لإعادة التأهيل في غزة](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [منظمة الصحة العالمية: تقديرات الإصابات في غزة، الصفحة 9](https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf)"
     },
     {
       "type": "heading",
@@ -89,8 +89,8 @@
       "url": "https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza"
     },
     {
-      "label": "أخبار الأمم المتحدة: البتر واحتياجات إعادة التأهيل في غزة",
-      "url": "https://news.un.org/en/story/2024/10/1155761"
+      "url": "https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf",
+      "label": "منظمة الصحة العالمية: تقديرات الإصابات في غزة، الصفحة 9"
     },
     {
       "label": "مركز موارد الأعمال وحقوق الإنسان: أندية فلسطينية تدعو إلى إنهاء رعاية الاتحاد الإسرائيلي",

@@ -11392,7 +11392,7 @@ export const articles: Article[] = [
     "excerpt": "Roads crossed mountain passes, knotted cords recorded wealth and terraces fed an empire. Discover how the Inca governed the Andes and why their fall took far more than one battle.",
     "category": "History",
     "date": "2026-09-16",
-    "lastUpdated": "2026-09-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/inca-empire-andean-civilization.webp",
     "coverAlt": "Editorial historical reconstruction of an Inca ruler overlooking Andean terraces, stone buildings and mountain roads; not a literal portrait of a specific ruler",
@@ -11445,7 +11445,7 @@ export const articles: Article[] = [
       "Whether and how some quipus encoded narrative or other non-numerical information remains an active research question. Studies of later Andean cords, including objects communities identify as messages, suggest possibilities beyond numerical totals. Those findings do not mean that scholars can now read every surviving Inca quipu as a paragraph of text. Numerical accounting is firmly established; universal narrative decipherment is not. [Sabine Hyland: the inscriptive capacity of Andean khipus](https://research-portal.st-andrews.ac.uk/en/publications/writing-with-twisted-cords-the-inscriptive-capacity-of-andean-khi/)",
       "## WHAT WAS LIFE LIKE INSIDE THE INCA EMPIRE?",
       "Most people’s lives revolved around households, fields, herds and obligations within local communities. The ayllu linked people through kinship, shared resources and social responsibilities, although its form varied. Inca rule operated through these existing relationships as well as through appointed authorities.",
-      "The mit’a required rotating labor service. Communities supplied workers for agriculture, construction, transport, military needs and other state demands. This was not taxation through modern salaries and bank accounts: labor and goods were central to the state’s resources. Mitmaq resettlement moved populations for economic and political purposes, sometimes coercively and far from their original homes. [Annales: Andean institutions, labor and resettlement](https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010)",
+      "The mit’a required communities to supply labor for projects such as building roads. Mitmaq involved moving people to new settlements. At Yanawilka, archaeologists found a distinction between where people settled and how they used the space. The location suited state interests in farming and security, while the layout suggests that residents also shaped the settlement around their rituals. [Smithsonian: road building and the mit’a](https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html) [Antiquity: resettlement at Yanawilka](https://doi.org/10.15184/aqy.2019.82)",
       "These arrangements could provide access to resources and protection while also restricting choice. A household helping build a road was producing something useful, but that does not make its contribution voluntary. Reciprocity was an important language of government; imperial power determined how far an ordinary community could refuse its demands.",
       "### Women, specialists and unequal lives",
       "Women’s agricultural work, weaving, household management and ritual responsibilities were fundamental. Aclla institutions selected girls and women for specialized service, including textile production and religious or courtly functions. Some acquired prestige, but selection also involved state control over their labor and futures. Fine cloth carried exceptional value: weaving was central to political gifts, ceremony and elite distinction. [Metropolitan Museum of Art: an Inca tunic and specialized textile production](https://www.metmuseum.org/art/collection/search/314528)",
@@ -11595,8 +11595,8 @@ export const articles: Article[] = [
         "url": "https://research-portal.st-andrews.ac.uk/en/publications/writing-with-twisted-cords-the-inscriptive-capacity-of-andean-khi/"
       },
       {
-        "name": "Annales: Andean institutions, labor and resettlement",
-        "url": "https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010"
+        "url": "https://doi.org/10.15184/aqy.2019.82",
+        "name": "Antiquity: resettlement at Yanawilka"
       },
       {
         "name": "Metropolitan Museum of Art: an Inca tunic and specialized textile production",
@@ -11661,6 +11661,10 @@ export const articles: Article[] = [
       {
         "name": "UNESCO: annual renewal of the Q’eswachaka bridge",
         "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594"
+      },
+      {
+        "name": "Smithsonian: road building and the mit’a",
+        "url": "https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html"
       }
     ],
     "tags": [
@@ -22707,7 +22711,7 @@ export const articles: Article[] = [
       "Adidas Arabia apologized after an Israeli ad featuring Shalev Biton prompted boycott calls. The Single Shoe service was already available in Europe.",
     category: "Business",
     date: "2026-09-10",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-17",
     author: "PRESDA Editorial",
     coverImage: "/articles/adidas-campaign-israel-single-show-war-palestine.png",
     coverAlt:
@@ -22720,7 +22724,7 @@ export const articles: Article[] = [
       "That chronology answers one question raised during the boycott. Adidas had already designed the service for a wider public. The decision to feature a former soldier in a particular market was a separate advertising choice. The campaign alone provides no evidence of a supply contract with the Israeli military. [The Jerusalem Post: Adidas campaign featuring wounded former IDF soldier sparks backlash](https://www.jpost.com/diaspora/antisemitism/article-907991)",
       "## Why the choice of spokesperson drew objections",
       "Biton’s injury preceded the war that began in October 2023. Critics questioned the decision to give his experience visibility while Palestinians in Gaza were facing extensive rehabilitation needs. The September statement acknowledged the reaction to the image and apologized to those affected. [Anadolu Agency: Adidas apologizes after campaign featuring former Israeli soldier sparks boycott calls](https://www.aa.com.tr/en/world/adidas-apologizes-after-campaign-featuring-former-israeli-soldier-sparks-boycott-calls/4049606) [Anadolu · Adidas Arabia statement, September 8 report](https://www.aa.com.tr/en/middle-east/adidas-arabia-apologizes-over-campaign-featuring-former-israeli-soldier-as-global-accounts-remain-silent/4050171)",
-      "The World Health Organization estimated that at least 22,500 people injured in Gaza by July 23, 2024 had injuries requiring rehabilitation. This figure includes severe burns and spinal injuries. The same analysis separately estimated 3,105 to 4,050 limb amputations. The first figure counts people and the second counts procedures. Both refer to an earlier period than the advertisement. [World Health Organization: WHO analysis highlights vast unmet rehabilitation needs in Gaza](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [UN News: Gaza amputations and rehabilitation needs](https://news.un.org/en/story/2024/10/1155761)",
+      "By July 23, 2024, at least 22,500 people injured in Gaza needed ongoing rehabilitation, according to WHO estimates. The same analysis estimated 3,105 to 4,050 limb amputations, depending on how often people sustained multiple injuries. Adding the two figures would count different things together. Both estimates predate the advertisement. [World Health Organization: WHO analysis highlights vast unmet rehabilitation needs in Gaza](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [WHO injury estimates for Gaza, page 9](https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf)",
       "## A separate dispute over football sponsorship",
       "In 2018, more than 130 Palestinian sports clubs urged Adidas to end its sponsorship of the Israel Football Association over clubs based in settlements. The Business & Human Rights Resource Centre records their request and the company’s response. That dispute concerned an institutional sponsorship agreement. The 2026 reports concern the selection of an individual for an advertisement. [Business & Human Rights Resource Centre: Palestinian sports clubs urge Adidas to end IFA sponsorship](https://www.business-humanrights.org/en/latest-news/more-than-130-palestinian-sports-clubs-urge-adidas-to-end-sponsorship-of-israel-football-association-over-settlement-teams/)",
       "The cover combines a billboard and damaged buildings in a symbolic illustration. It does not document the location of the advertisement. See also our coverage of [Palestine and Gaza](/articles/palestine-a-humanitarian-crisis-the-world-cannot-ignore/) and [World Cup sponsorships](/articles/the-brands-behind-world-cup-2026/)."
@@ -22739,8 +22743,8 @@ export const articles: Article[] = [
         "url": "https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza"
       },
       {
-        "name": "UN News: Gaza amputations and rehabilitation needs",
-        "url": "https://news.un.org/en/story/2024/10/1155761"
+        "url": "https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf",
+        "name": "WHO injury estimates for Gaza, page 9"
       },
       {
         "name": "Business & Human Rights Resource Centre: Palestinian sports clubs urge Adidas to end IFA sponsorship",
@@ -24964,7 +24968,7 @@ export const articles: Article[] = [
       "Charles Darwin did not discover evolution in a single moment. His theory emerged from travel, evidence, doubt, Alfred Russel Wallace's parallel insight and decades of scientific work.",
     category: "Science",
     date: "2026-09-08",
-    lastUpdated: "2026-09-08",
+    lastUpdated: "2026-12-17",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/charles-darwin-theory-of-evolution.webp",
     coverAlt:
@@ -25008,7 +25012,7 @@ export const articles: Article[] = [
       "Darwin was not alone.",
       "Alfred Russel Wallace, a British naturalist working in Southeast Asia, independently developed a theory of evolution by natural selection.",
       "In 1858, Wallace sent Darwin an essay outlining his idea. Darwin recognized how closely Wallace's theory resembled his own unpublished work.",
-      "The result was a joint presentation of Darwin and Wallace's ideas to the Linnean Society of London in 1858.",
+      "On July 1, 1858, the Linnean Society of London heard Wallace’s essay alongside extracts from Darwin’s earlier work. Neither scientist attended. The papers brought two independent accounts of natural selection before the same audience. [Linnean Society: the papers read on July 1, 1858](https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties)",
       "Wallace's role matters. The theory of natural selection is often associated mainly with Darwin because Darwin developed an unusually broad body of supporting evidence and published the major synthesis in 1859. But Wallace independently reached the central insight and deserves a permanent place in the history of evolutionary biology.",
       "## On the Origin of Species",
       "Darwin published On the Origin of Species in 1859.",
@@ -25089,36 +25093,36 @@ export const articles: Article[] = [
     ],
     references: [
       {
-        name: "Darwin Correspondence Project - Charles Darwin: a biography",
-        url: "https://www.darwinproject.ac.uk/about-darwin"
+        "name": "Darwin Correspondence Project - Charles Darwin: a biography",
+        "url": "https://www.darwinproject.ac.uk/about-darwin"
       },
       {
-        name: "Darwin Correspondence Project - The Beagle voyage",
-        url: "https://www.darwinproject.ac.uk/commentary/voyage-hms-beagle"
+        "name": "Darwin Correspondence Project - The Beagle voyage",
+        "url": "https://www.darwinproject.ac.uk/commentary/voyage-hms-beagle"
       },
       {
-        name: "Natural History Museum - Charles Darwin and evolution",
-        url: "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html"
+        "name": "Natural History Museum - Charles Darwin and evolution",
+        "url": "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html"
       },
       {
-        name: "The Royal Society - Darwin and Wallace",
-        url: "https://catalogues.royalsociety.org/calmview/Record.aspx?id=MC%2F23%2F259&src=CalmView.Catalog"
+        "url": "https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties",
+        "name": "Linnean Society: the papers read on July 1, 1858"
       },
       {
-        name: "Smithsonian National Museum of Natural History - Introduction to Human Evolution",
-        url: "https://humanorigins.si.edu/education/introduction-human-evolution"
+        "name": "Smithsonian National Museum of Natural History - Introduction to Human Evolution",
+        "url": "https://humanorigins.si.edu/education/introduction-human-evolution"
       },
       {
-        name: "Darwin Online - On the Origin of Species, 1859",
-        url: "https://darwin-online.org.uk/contents.html#origin"
+        "name": "Darwin Online - On the Origin of Species, 1859",
+        "url": "https://darwin-online.org.uk/contents.html#origin"
       },
       {
-        name: "Darwin Online - The Descent of Man, 1871",
-        url: "https://darwin-online.org.uk/contents.html#descent"
+        "name": "Darwin Online - The Descent of Man, 1871",
+        "url": "https://darwin-online.org.uk/contents.html#descent"
       },
       {
-        name: "OpenStax, population change and the modern synthesis",
-        url: "https://openstax.org/books/concepts-biology/pages/11-1-discovering-how-populations-change"
+        "name": "OpenStax, population change and the modern synthesis",
+        "url": "https://openstax.org/books/concepts-biology/pages/11-1-discovering-how-populations-change"
       }
     ],
     tags: [

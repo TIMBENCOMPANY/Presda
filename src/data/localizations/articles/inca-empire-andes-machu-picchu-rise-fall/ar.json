@@ -31,7 +31,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/inca-empire-andean-civilization.webp",
     "alt": "إعادة تصور تاريخية تحريرية لحاكم إنكي يطل على مدرجات الأنديز ومبانٍ حجرية وطرق جبلية؛ ليست صورة حرفية لحاكم محدد"
@@ -227,7 +227,7 @@
     },
     {
       "type": "paragraph",
-      "text": "فرضت الميتا خدمة عمل دورية. قدمت المجتمعات عمالاً للزراعة والبناء والنقل والحاجات العسكرية ومطالب الدولة الأخرى. لم تكن ضرائب عبر رواتب وحسابات مصرفية حديثة؛ فالعمل والسلع مركزيان لموارد الدولة. ونقل نظام الميتماق السكان لأغراض اقتصادية وسياسية، أحياناً بالإكراه وبعيداً عن أوطانهم الأصلية. [مجلة أنال: مؤسسات الأنديز والعمل وإعادة التوطين](https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010)"
+      "text": "ألزم نظام الميتا المجتمعات بتوفير عمال لمشروعات مثل شق الطرق. أما نظام الميتماق فكان ينقل السكان إلى مستوطنات جديدة. وفي ياناويلكا يميز علماء الآثار بين اختيار الموقع وتنظيم المساحة داخله. خدم الموقع مصالح الدولة الزراعية والأمنية، فيما يوحي توزيع المساحات بأن السكان راعوا أيضًا طقوسهم عند تنظيم المكان. [سميثسونيان: بناء الطرق ونظام الميتا](https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html) [مجلة أنتيكويتي: إعادة التوطين في ياناويلكا](https://doi.org/10.15184/aqy.2019.82)"
     },
     {
       "type": "paragraph",
@@ -564,8 +564,8 @@
       "url": "https://research-portal.st-andrews.ac.uk/en/publications/writing-with-twisted-cords-the-inscriptive-capacity-of-andean-khi/"
     },
     {
-      "label": "مجلة أنال: مؤسسات الأنديز والعمل وإعادة التوطين",
-      "url": "https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010"
+      "url": "https://doi.org/10.15184/aqy.2019.82",
+      "label": "مجلة أنتيكويتي: إعادة التوطين في ياناويلكا"
     },
     {
       "label": "متحف المتروبوليتان للفنون: قميص إنكي وإنتاج المنسوجات المتخصص",
@@ -630,6 +630,10 @@
     {
       "label": "اليونسكو: التجديد السنوي لجسر كيسواتشاكا",
       "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594"
+    },
+    {
+      "label": "سميثسونيان: بناء الطرق ونظام الميتا",
+      "url": "https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html"
     }
   ]
 }

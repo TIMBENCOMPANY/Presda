@@ -10,7 +10,7 @@ export const paintingsArticle: Article = {
   "category": "Lifestyle",
   "schemaType": "Article",
   "date": "2026-10-11",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "16 min read",
@@ -51,7 +51,7 @@ export const paintingsArticle: Article = {
     "Pollock’s Number 17A dates from 1948 and belongs to Abstract Expressionism. Bloomberg’s account of the 2015 two-painting deal assigned it approximately $200 million. As with Interchange, that separate value is a reported allocation within a private transaction, not a published auction total. September 2015 is the reported period; an exact day and underlying contract are not independently disclosed in the evidence used here. Its position must remain qualified. It is also a different work from Number 7A, 1948, which achieved a public auction record in May 2026. [ArtsJournal, reported prices for Interchange and Number 17A, citing Bloomberg](https://www.artsjournal.com/culturegrrl/2016/02/griffingeffen-the-art-institute-of-chicagos-edlis-misstep.html)",
     "Pollock’s layered marks reward attention to density, rhythm and the relationship between a painted surface and the surrounding space. The viewer need not imagine a hidden figure to find structure. Its appeal to a major collection can lie in the strength of that visual experience and its place in the development of a transformative painting method.  ",
     "## 7. Shot Sage Blue Marilyn, Andy Warhol",
-    "Warhol’s 1964 Shot Sage Blue Marilyn sold for $195,040,000 including premium at Christie’s New York on 9 May 2022. It was offered within the Thomas and Doris Ammann collection sale. This is the sage-blue painting, not one of the other Marilyn compositions or a print from an edition. Pop Art brought advertising, celebrity and mechanically repeated imagery into an arena traditionally associated with unique handmade objects. Here a famous face and an instantly recognisable colour arrangement give the painting a remarkable capacity to remain memorable after a brief encounter. [Shot Sage Blue Marilyn: sale evidence](https://www.christies.com.cn/zh-cn/stories/style-guide-andy-warhol-and-pop-art-b8bd00023e3a442f849732b438ece688)",
+    "Warhol’s 1964 Shot Sage Blue Marilyn sold for $195,040,000 including premium at Christie’s New York on 9 May 2022. It was offered within the Thomas and Doris Ammann collection sale. This is the sage-blue painting, not one of the other Marilyn compositions or a print from an edition. Pop Art brought advertising, celebrity and mechanically repeated imagery into an arena traditionally associated with unique handmade objects. Here a famous face and an instantly recognisable colour arrangement give the painting a remarkable capacity to remain memorable after a brief encounter. [Christie’s: Warhol sale result, May 2022](https://www.christies.com/stories/20-21-may-2022-marquee-week-sale-results-892c301bd67746f4b8a88a05d30404ad)",
     "The price invites a useful paradox: an image concerned with reproduction can become an exceptionally scarce original. Countless people know Warhol’s Marilyn imagery, but familiarity does not make the specific canvas available to every collector. Physical uniqueness, condition and provenance remain distinct from the circulation of the image. That distinction also governs our presentation. A photograph displayed on an auction site does not automatically grant another publisher reproduction rights. ",
     "## 8. No. 6 (Violet, Green and Red), Mark Rothko",
     "Rothko’s No. 6 (Violet, Green and Red), created in 1951, represents the colour-field direction of Abstract Expressionism. Bloomberg reported a private agreement in August 2014 at €140 million, then commonly expressed as approximately $186 million. The dollar number is a reported historical currency equivalent, not evidence of a dollar-denominated payment. The transaction became part of the broader Bouvier–Rybolovlev dispute. Its inclusion here describes a reported acquisition figure; it does not establish the truth of allegations about how the price was negotiated or whether anyone acted unlawfully. [No. 6 (Violet, Green and Red): sale evidence](https://www.bloomberg.com/news/articles/2015-04-27/a-186-million-rothko-pits-russian-tycoon-against-art-merchant)",
@@ -135,8 +135,8 @@ export const paintingsArticle: Article = {
       "url": "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2018/44"
     },
     {
-      "name": "Shot Sage Blue Marilyn: sale evidence",
-      "url": "https://www.christies.com.cn/zh-cn/stories/style-guide-andy-warhol-and-pop-art-b8bd00023e3a442f849732b438ece688"
+      "url": "https://www.christies.com/stories/20-21-may-2022-marquee-week-sale-results-892c301bd67746f4b8a88a05d30404ad",
+      "name": "Christie’s: Warhol sale result, May 2022"
     },
     {
       "name": "No. 6 (Violet, Green and Red): sale evidence",

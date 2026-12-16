@@ -27,7 +27,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-10",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/adidas-campaign-israel-single-show-war-palestine.png",
     "alt": "Un cartel de Adidas y una bandera palestina entre edificios en ruinas"
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Organización Mundial de la Salud estimó que al menos 22.500 personas heridas en Gaza hasta el 23 de julio de 2024 necesitaban rehabilitación. La cifra incluye casos de quemaduras graves y lesiones de columna. La OMS estimó por separado entre 3.105 y 4.050 amputaciones de extremidades. El primer dato cuenta personas y el segundo, intervenciones. Ambos corresponden a un periodo anterior al anuncio. [OMS: enormes necesidades de rehabilitación sin cubrir en Gaza](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [Noticias ONU: amputaciones y necesidades de rehabilitación en Gaza](https://news.un.org/en/story/2024/10/1155761)"
+      "text": "Según la OMS, al 23 de julio de 2024 al menos 22.500 personas heridas en Gaza necesitaban rehabilitación continuada. La OMS estimó también entre 3.105 y 4.050 amputaciones de extremidades según la frecuencia prevista de lesiones múltiples. Sumar las cifras mezclaría personas y amputaciones. Ambas estimaciones son anteriores al anuncio. [OMS: enormes necesidades de rehabilitación sin cubrir en Gaza](https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza) [OMS: estimaciones de lesiones en Gaza, página 9](https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf)"
     },
     {
       "type": "heading",
@@ -88,8 +88,8 @@
       "url": "https://www.who.int/news/item/12-09-2024-who-analysis-highlights-vast-unmet-rehabilitation-needs-in-gaza"
     },
     {
-      "label": "Noticias ONU: amputaciones y necesidades de rehabilitación en Gaza",
-      "url": "https://news.un.org/en/story/2024/10/1155761"
+      "url": "https://cdn.who.int/media/docs/default-source/documents/emergencies/rehab-injury-estimate-gaza---final.pdf",
+      "label": "OMS: estimaciones de lesiones en Gaza, página 9"
     },
     {
       "label": "Centro de Información sobre Empresas y Derechos Humanos: clubes palestinos piden terminar el patrocinio de la IFA",

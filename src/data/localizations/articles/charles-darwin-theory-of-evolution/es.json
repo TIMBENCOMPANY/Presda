@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/charles-darwin-theory-of-evolution.webp",
     "alt": "Retrato de Darwin con un velero, especímenes y una hélice de ADN"
@@ -184,7 +184,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El resultado fue una presentación conjunta de las ideas de Darwin y Wallace ante la Sociedad Linneana de Londres en 1858."
+      "text": "El 1 de julio de 1858 se leyeron ante la Sociedad Linneana de Londres el ensayo de Wallace y fragmentos de trabajos anteriores de Darwin. Ninguno de los dos asistió. El mismo público conoció así dos explicaciones de la selección natural desarrolladas de forma independiente. [Sociedad Linneana: los textos leídos el 1 de julio de 1858](https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties)"
     },
     {
       "type": "paragraph",
@@ -509,8 +509,8 @@
       "url": "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html"
     },
     {
-      "label": "Royal Society: archivo del cincuentenario del trabajo de Darwin y Wallace",
-      "url": "https://catalogues.royalsociety.org/calmview/Record.aspx?id=MC%2F23%2F259&src=CalmView.Catalog"
+      "url": "https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties",
+      "label": "Sociedad Linneana: los textos leídos el 1 de julio de 1858"
     },
     {
       "label": "Museo Nacional de Historia Natural del Smithsonian: introducción a la evolución humana",

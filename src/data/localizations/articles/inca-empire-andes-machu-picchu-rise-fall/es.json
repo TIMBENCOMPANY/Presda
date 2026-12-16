@@ -28,7 +28,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/inca-empire-andean-civilization.webp",
     "alt": "Recreación histórica editorial de un gobernante inca ante terrazas andinas, edificios de piedra y caminos de montaña; no es el retrato literal de un soberano concreto"
@@ -224,7 +224,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La mita exigía turnos de trabajo. Las comunidades aportaban trabajadores para la agricultura, la construcción, el transporte, las necesidades militares y otras demandas estatales. No era una tributación mediante salarios modernos y cuentas bancarias: el trabajo y los bienes eran recursos centrales del Estado. El sistema mitmaq trasladaba poblaciones con fines económicos y políticos, a veces de manera coercitiva y lejos de sus hogares originales. [Annales: instituciones andinas, trabajo y reasentamiento](https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010)"
+      "text": "La mit’a obligaba a las comunidades a aportar trabajo para obras como la construcción de caminos. El mitmaq implicaba trasladar poblaciones. En Yanawilka, los arqueólogos distinguen entre la elección del lugar y la distribución del espacio. La ubicación convenía a los intereses agrícolas y de seguridad del Estado, mientras que la disposición del asentamiento sugiere que los habitantes también tuvieron en cuenta sus rituales. [Smithsonian: construcción de caminos y mit’a](https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html) [Antiquity: reasentamiento en Yanawilka](https://doi.org/10.15184/aqy.2019.82)"
     },
     {
       "type": "paragraph",
@@ -561,8 +561,8 @@
       "label": "Sabine Hyland: la capacidad de inscripción de los quipus andinos"
     },
     {
-      "url": "https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010",
-      "label": "Annales: instituciones andinas, trabajo y reasentamiento"
+      "url": "https://doi.org/10.15184/aqy.2019.82",
+      "label": "Antiquity: reasentamiento en Yanawilka"
     },
     {
       "url": "https://www.metmuseum.org/art/collection/search/314528",
@@ -627,6 +627,10 @@
     {
       "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594",
       "label": "UNESCO: renovación anual del puente Q’eswachaka"
+    },
+    {
+      "label": "Smithsonian: construcción de caminos y mit’a",
+      "url": "https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html"
     }
   ]
 }

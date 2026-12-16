@@ -30,7 +30,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-16",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/inca-empire-andean-civilization.webp",
     "alt": "Reconstitution historique éditoriale d’un souverain inca dominant des terrasses andines, des bâtiments de pierre et des routes de montagne, sans représenter un souverain précis"
@@ -226,7 +226,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La mit’a imposait un service de travail à tour de rôle. Les communautés fournissaient des travailleurs pour l’agriculture, la construction, les transports, les besoins militaires et d’autres demandes de l’État. Ce n’était pas une fiscalité fondée sur des salaires et des comptes bancaires modernes : le travail et les biens étaient centraux dans les ressources publiques. Les déplacements de populations mitmaq répondaient à des objectifs économiques et politiques, parfois sous la contrainte et loin des lieux d’origine. [Annales : institutions andines, travail et déplacements de population](https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010)"
+      "text": "La mit’a obligeait les communautés à fournir de la main-d’œuvre pour des travaux comme la construction de routes. Le mitmaq impliquait le déplacement de populations. À Yanawilka, les archéologues distinguent le choix du site de son aménagement. L’emplacement répondait aux objectifs agricoles et défensifs de l’État, tandis que l’organisation des lieux suggère que les habitants tenaient aussi compte de leurs rites. [Smithsonian : construction des routes et mit’a](https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html) [Antiquity : déplacement de population à Yanawilka](https://doi.org/10.15184/aqy.2019.82)"
     },
     {
       "type": "paragraph",
@@ -563,8 +563,8 @@
       "url": "https://research-portal.st-andrews.ac.uk/en/publications/writing-with-twisted-cords-the-inscriptive-capacity-of-andean-khi/"
     },
     {
-      "label": "Annales : institutions andines, travail et déplacements de population",
-      "url": "https://www.persee.fr/doc/ahess_0395-2649_1978_num_33_5_294010"
+      "url": "https://doi.org/10.15184/aqy.2019.82",
+      "label": "Antiquity : déplacement de population à Yanawilka"
     },
     {
       "label": "Metropolitan Museum of Art : une tunique inca et la production textile spécialisée",
@@ -629,6 +629,10 @@
     {
       "label": "UNESCO : renouvellement annuel du pont Q’eswachaka",
       "url": "https://ich.unesco.org/en/RL/knowledge-skills-and-rituals-related-to-the-annual-renewal-of-the-q-eswachaka-bridge-00594"
+    },
+    {
+      "label": "Smithsonian : construction des routes et mit’a",
+      "url": "https://americanindian.si.edu/inkaroad/inkauniverse/inkaroadexpansion/building-road.html"
     }
   ]
 }

@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-08",
-  "updatedAt": "2026-09-08",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/charles-darwin-theory-of-evolution.webp",
     "alt": "صورة لداروين مع سفينة شراعية وعيّنات ولولب الحمض النووي"
@@ -185,7 +185,7 @@
     },
     {
       "type": "paragraph",
-      "text": "كانت النتيجة عرضاً مشتركاً لأفكار داروين ووالاس أمام الجمعية اللينية في لندن عام 1858."
+      "text": "في 1 يوليو 1858، قُرئ أمام الجمعية اللينيانية في لندن مقال والاس ومقتطفات من أعمال سابقة لداروين. غاب العالمان عن الاجتماع، لكن الحاضرين استمعوا إلى تفسيرين للانتقاء الطبيعي توصل إليهما كل منهما على حدة. [الجمعية اللينيانية: النصوص التي قُرئت في 1 يوليو 1858](https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties)"
     },
     {
       "type": "paragraph",
@@ -510,8 +510,8 @@
       "url": "https://www.nhm.ac.uk/discover/charles-darwin-most-famous-biologist.html"
     },
     {
-      "label": "الجمعية الملكية: سجل الذكرى الخمسين لبحث داروين ووالاس",
-      "url": "https://catalogues.royalsociety.org/calmview/Record.aspx?id=MC%2F23%2F259&src=CalmView.Catalog"
+      "url": "https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties",
+      "label": "الجمعية اللينيانية: النصوص التي قُرئت في 1 يوليو 1858"
     },
     {
       "label": "متحف سميثسونيان الوطني للتاريخ الطبيعي: مقدمة إلى تطور الإنسان",
