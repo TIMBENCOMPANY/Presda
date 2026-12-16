@@ -69,8 +69,8 @@ export const michaelJacksonSources = {
     "url": "https://www.michaeljackson.com/the-artist/albums"
   },
   "settlement": {
-    "name": "Associated Press archive: January 1994 civil settlement",
-    "url": "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1994/rt9401/940126/01260170.htm"
+    "name": "Associated Press, civil settlement reported in The Observer, January 26, 1994, page 6",
+    "url": "https://archives.nd.edu/Observer/v26/1994-01-26_v26_076.pdf#page=6"
   },
   "trial": {
     "name": "Reuters: acquittal on all charges, June 2005",
@@ -208,7 +208,7 @@ export const michaelJacksonArticle: Article = {
     "Dangerous, released in 1991, moved beyond the Jones partnership, with Teddy Riley helping shape its new jack swing sound. Jam and Remember the Time placed Jackson inside a harder rhythmic environment, while Black or White continued his pursuit of a worldwide pop audience. The shift showed an artist adapting to a musical landscape he had already helped change. [Apple Music: Dangerous, track list and production context](https://music.apple.com/us/album/dangerous/322847038)",
     "His major solo tours were Bad, Dangerous and HIStory. Their scale turned songs into large public spectacles, with synchronised movement and theatrical staging. The HIStory tour of 1996–97 was his last world tour. His 1993 Super Bowl halftime appearance further demonstrated how a short televised performance could become a major cultural event. [LOS40: HIStory tour retrospective, September 2026](https://los40.com/2026/09/07/30-anos-del-history-world-tour-la-ultima-y-descomunal-gira-mundial-de-michael-jackson/) [NFL: Super Bowl XXVII archive](https://www.nfl.com/photos/super-bowl-xxvii-09000d5d801f2c87)",
     "## 1993: ALLEGATIONS AND A CIVIL SETTLEMENT",
-    "In 1993, a boy accused Jackson of sexual abuse. Jackson denied wrongdoing. A civil lawsuit was settled in January 1994. Contemporary Associated Press reporting recorded Jackson’s lawyers saying the agreement was not an admission of guilt, while the boy’s lawyer said it did not cover the criminal investigation. A settlement is neither a criminal conviction nor a court finding that an allegation is false. [Associated Press archive: January 1994 civil settlement](https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1994/rt9401/940126/01260170.htm)",
+    "In 1993, a boy accused Jackson of sexual abuse. Jackson denied wrongdoing. A civil lawsuit was settled in January 1994. Contemporary Associated Press reporting recorded Jackson’s lawyers saying the agreement was not an admission of guilt, while the boy’s lawyer said it did not cover the criminal investigation. A settlement is neither a criminal conviction nor a court finding that an allegation is false. [Associated Press, civil settlement reported in The Observer, January 26, 1994, page 6](https://archives.nd.edu/Observer/v26/1994-01-26_v26_076.pdf#page=6)",
     "Prosecutors continued investigating but did not bring criminal charges in 1994. That outcome must be distinguished from the later case involving a different child. Equally, the absence of charges does not establish that the earlier allegations were fabricated. The available legal outcomes should be reported without supplying a verdict that no court delivered. [Rolling Stone: civil trial scheduling, June 2026](https://au.rollingstone.com/music/music-news/michael-jackson-leaving-neverland-abuse-accusers-trial-date-96743/)",
     "## HISTORY, FAMILY AND THE COST OF EXPOSURE",
     "HIStory: Past, Present and Future, Book I arrived in 1995, pairing a retrospective with new material. Scream, with Janet Jackson, Earth Song and They Don’t Care About Us belonged to a period in which anger, public scrutiny and social themes were increasingly prominent in his work. Invincible followed in 2001, his final studio album released during his lifetime. [Michael Jackson estate: official album catalogue](https://www.michaeljackson.com/the-artist/albums)",
@@ -311,8 +311,8 @@ export const michaelJacksonArticle: Article = {
       "url": "https://www.michaeljackson.com/the-artist/albums"
     },
     {
-      "name": "Associated Press archive: January 1994 civil settlement",
-      "url": "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1994/rt9401/940126/01260170.htm"
+      "name": "Associated Press, civil settlement reported in The Observer, January 26, 1994, page 6",
+      "url": "https://archives.nd.edu/Observer/v26/1994-01-26_v26_076.pdf#page=6"
     },
     {
       "name": "Reuters: acquittal on all charges, June 2005",

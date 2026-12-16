@@ -35,7 +35,7 @@ export const sharkHearingArticle: Article = {
     "The shark is already swimming past when an underwater speaker switches on. It turns abruptly and moves away. Seen from a drone, that change of course becomes a measurable clue: the animal has detected something it cannot see and has information about where it came from.",
     "A 2026 field study shows blacktip sharks responding to low-frequency sound at distances reaching 74 metres. Its importance is more specific than the claim that every shark can hear far more than previously thought. The research strengthens evidence for distant sound detection and directional responses in one species. It does not reveal ultrasonic hearing or establish a universal shark hearing range. [Sullivan, Gerstein and Kajiura: original 2026 study](https://doi.org/10.1093/iob/obag033)",
     "## THE STUDY BEHIND THE HEADLINE",
-    "Caroline L. Sullivan, Edmund R. Gerstein and Stephen M. Kajiura of Florida Atlantic University published Orientation of Blacktip Sharks (Carcharhinus limbatus) to Underwater Sound in Integrative Organismal Biology on June 30, 2026. The university highlighted the findings on September 24. This is a field experiment with wild sharks, rather than an aquarium test or a new claim based only on anatomy. [Sullivan, Gerstein and Kajiura: original 2026 study](https://doi.org/10.1093/iob/obag033) [Florida Atlantic University: September 2026 research announcement](https://www.fau.edu/newsdesk/articles/shark-hearing-study.php)",
+    "Caroline L. Sullivan, Edmund R. Gerstein and Stephen M. Kajiura of Florida Atlantic University published Orientation of Blacktip Sharks (Carcharhinus limbatus) to Underwater Sound in Integrative Organismal Biology on June 30, 2026. The university highlighted the findings on September 24. This is a field experiment with wild sharks, rather than an aquarium test or a new claim based only on anatomy. [Sullivan, Gerstein and Kajiura: original 2026 study](https://doi.org/10.1093/iob/obag033) [Florida Atlantic University, shark hearing findings, September 24, 2026](https://www.eurekalert.org/news-releases/1145140)",
     "The team worked in shallow waters off southeastern Florida near the Jupiter, Palm Beach and Pompano Beach inlets. An underwater loudspeaker delivered controlled sounds; hydrophones measured pressure levels and helped model propagation. A drone filmed the sharks, with the boat’s known length providing a scale for measuring response distance. Ambiguous reactions and trials affected by other disturbances were excluded. [Sullivan, Gerstein and Kajiura: original 2026 study](https://doi.org/10.1093/iob/obag033)",
     "## WHAT THE SHARKS RESPONDED TO",
     "The experimental sounds were irregularly pulsed noise in three bands: 100–200 Hz, 200–400 Hz and 400–800 Hz. A 10,000 Hz control elicited no observed responses. The sharks’ average response distances were 40.7, 41.0 and 30.0 metres respectively. The greatest recorded distance, 74.0 metres, occurred in the lowest band. It is an observed maximum under this experiment’s conditions, not a hearing limit for the species. [Sullivan, Gerstein and Kajiura: original 2026 study](https://doi.org/10.1093/iob/obag033)",
@@ -70,8 +70,8 @@ export const sharkHearingArticle: Article = {
       "url": "https://doi.org/10.1093/iob/obag033"
     },
     {
-      "name": "Florida Atlantic University: September 2026 research announcement",
-      "url": "https://www.fau.edu/newsdesk/articles/shark-hearing-study.php"
+      "name": "Florida Atlantic University, shark hearing findings, September 24, 2026",
+      "url": "https://www.eurekalert.org/news-releases/1145140"
     },
     {
       "name": "Chapuis and Collin: peer-reviewed hearing review",

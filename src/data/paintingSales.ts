@@ -54,7 +54,7 @@ export const paintingSales: PaintingSale[] = [
       "Expresionismo abstracto",
       "التعبيرية التجريدية"
     ],
-    "priceSource": "https://www.inkl.com/news/billionaire-griffin-said-to-pay-500-million-for-two-paintings",
+    "priceSource": "https://www.artsjournal.com/culturegrrl/2016/02/griffingeffen-the-art-institute-of-chicagos-edlis-misstep.html",
     "artwork": "https://en.wikipedia.org/wiki/Interchange_(de_Kooning)",
     "artworkCredit": "Wikipedia artwork record"
   },
@@ -185,7 +185,7 @@ export const paintingSales: PaintingSale[] = [
       "Expresionismo abstracto",
       "التعبيرية التجريدية"
     ],
-    "priceSource": "https://www.inkl.com/news/billionaire-griffin-said-to-pay-500-million-for-two-paintings",
+    "priceSource": "https://www.artsjournal.com/culturegrrl/2016/02/griffingeffen-the-art-institute-of-chicagos-edlis-misstep.html",
     "artwork": "https://en.wikipedia.org/wiki/Number_17A",
     "artworkCredit": "Wikipedia artwork record"
   },

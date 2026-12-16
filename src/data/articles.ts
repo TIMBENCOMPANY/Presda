@@ -1031,7 +1031,7 @@ export const articles: Article[] = [
       "The distinction matters when reading dates. The Tsardom, the Romanov dynasty and the Russian Empire overlap, but they are not interchangeable labels. Nor should medieval Rus' be treated as a modern nation-state with today's borders. Later rulers used claims about inheritance and religion to justify authority over territories whose inhabitants had their own political histories.",
       "## PETER THE GREAT: WAR, REFORM AND A NEW CAPITAL",
       "Peter the Great strengthened Russia as a European military power through war, naval development and administrative reform. Victory over [Sweden](/articles/swedish-empire-great-european-power-history/) in the Great Northern War, which ended in 1721, secured important Baltic territories. Peter then assumed the imperial title. His victory at Poltava in 1709 had been a major turning point, but the war continued for years afterward. [Library of Congress Country Study: Early Imperial Russia](https://countrystudies.us/russia/4.htm)",
-      "His interest in foreign expertise was practical. During his visit to England in 1698, he studied shipbuilding and naval organization. The Royal Collection's account places that journey within his broader effort to acquire technical knowledge. Learning from other states did not mean accepting limits on his own power: imported skills could serve an autocratic government. [Royal Collection Trust: Peter the Great](https://www.rct.uk/collection/stories/russian-empires/peter-the-great-1682-1725)",
+      "His interest in foreign expertise was practical. During his visit to England in 1698, he studied shipbuilding and naval organization. The Royal Collection's account places that journey within his broader effort to acquire technical knowledge. Learning from other states did not mean accepting limits on his own power: imported skills could serve an autocratic government. [Royal Collection Trust, Peter the Great in England in 1698](https://www.rct.uk/collection/405645/peter-the-great-tsar-of-russia-1672-1725)",
       "Peter reorganized military and civil service, and his Table of Ranks of 1722 linked advancement to service within an official hierarchy. Reform demanded recruits, revenue and work from the population. The state's greater capacity was therefore also a greater capacity to extract resources. Modernization did not automatically mean freedom for the people who financed it.",
       "### Why build St. Petersburg?",
       "Founded in 1703, St. Petersburg made Russia's Baltic ambitions visible. Its location offered a connection to European maritime routes, while its planned streets, waterways and monumental buildings expressed the authority of a ruler determined to create a new political center. UNESCO describes the city as a major planned urban achievement developed under Peter and his successors. [UNESCO: Historic Centre of Saint Petersburg](https://whc.unesco.org/en/list/540/)",
@@ -1124,8 +1124,8 @@ export const articles: Article[] = [
         "url": "https://countrystudies.us/russia/4.htm"
       },
       {
-        "name": "Royal Collection Trust: Peter the Great",
-        "url": "https://www.rct.uk/collection/stories/russian-empires/peter-the-great-1682-1725"
+        "name": "Royal Collection Trust, Peter the Great in England in 1698",
+        "url": "https://www.rct.uk/collection/405645/peter-the-great-tsar-of-russia-1672-1725"
       },
       {
         "name": "UNESCO: Historic Centre of Saint Petersburg",
@@ -1589,7 +1589,7 @@ export const articles: Article[] = [
       "Approximately 2500–1500 BCE: Kerma developed into a powerful kingdom in Upper Nubia. During the second millennium BCE, Egyptian conquest brought much of Nubia under New Kingdom control. By the early first millennium BCE, an independent southern monarchy was emerging again around Napata.",
       "Late eighth to seventh century BCE: Kushite kings ruled Egypt as its Twenty-fifth Dynasty. Assyrian invasions ended their northern empire, not the Kingdom of Kush. In the following centuries, Meroë became increasingly important; from around the third century BCE it was the principal royal burial center. Central Meroitic power declined by the fourth century CE. These broad phases describe gradual changes, and scholarly period boundaries vary.",
       "## KERMA: AN AFRICAN KINGDOM BEFORE THE KUSHITE PHARAOHS",
-      "Long before Piye entered Egypt, Kerma stood near the Third Cataract in present-day Sudan. Excavations reveal an urban center, fortifications, monumental mudbrick buildings and extensive cemeteries. The surviving deffufas, massive structures associated with religious activity, demonstrate architectural traditions that cannot be reduced to Egyptian pyramid building. [Kerma archaeological mission: Historical overview](https://kerma.ch/en/history/)",
+      "Long before Piye entered Egypt, Kerma stood near the Third Cataract in present-day Sudan. Excavations reveal an urban center, fortifications, monumental mudbrick buildings and extensive cemeteries. The surviving deffufas, massive structures associated with religious activity, demonstrate architectural traditions that cannot be reduced to Egyptian pyramid building. [Kerma archaeological mission, city, necropolis and western Deffufa](https://www.kerma.ch/sites-et-decouvertes.html)",
       "Kerma's strength rested on an agricultural and pastoral economy and on access to exchange routes. Cattle, ivory, gold and other valuable materials helped connect its rulers with wider networks. Its royal tombs expressed enormous differences in status. This was an organized and unequal society with its own political center, rather than a waiting room for Egyptian civilization.",
       "Egyptian expansion during the New Kingdom overturned this balance. The conquest established temples, settlements and systems of administration in Nubia. It also intensified cultural exchange under unequal conditions. Egyptian gods and royal imagery became embedded in local landscapes, but conquest did not erase the people or histories already there. The Museum of Fine Arts, Boston places the occupation broadly between the mid-sixteenth and eleventh centuries BCE. [Museum of Fine Arts, Boston: Ancient Nubia Now](https://www.mfa.org/press-release/nubia)",
       "When Egyptian imperial authority weakened, the south did not simply revert to its earlier form. New rulers inherited a world changed by centuries of interaction. The later Kushite monarchy used some Egyptian institutions and symbols while building authority in Nubian communities and sacred places. Cultural borrowing could become a language of independence.",
@@ -1670,8 +1670,8 @@ export const articles: Article[] = [
         "url": "https://www.metmuseum.org/de/essays/nubia"
       },
       {
-        "name": "Kerma archaeological mission: Historical overview",
-        "url": "https://kerma.ch/en/history/"
+        "name": "Kerma archaeological mission, city, necropolis and western Deffufa",
+        "url": "https://www.kerma.ch/sites-et-decouvertes.html"
       },
       {
         "name": "Museum of Fine Arts, Boston: Ancient Nubia Now",
@@ -8768,7 +8768,7 @@ export const articles: Article[] = [
       "### Plan the trip",
       "When: May, June and September for towns and coast; July through September is usually more practical for high mountain routes, subject to snow and weather. Style: budget to mid-range. Allow roughly $80–130 daily for a comfortable independent trip, less with simple rooms and buses. Best for history, hiking and a mixed coast-and-mountain holiday.",
       "Know before going: mountain transfers and bus connections can dictate the itinerary. Confirm the next connection locally and do not plan a demanding pass crossing on the same day as a flight. Albania is outside Schengen, but entering a neighboring Schengen country brings separate requirements.",
-      "[Destination background](https://albania.al/wp-content/uploads/2019/08/DISCOVER-ALBANIA-compressed.pdf) · [Budget benchmark](https://albaniatravel.org/plan-your-trip/how-much-does-albania-cost/) · [Entry requirements](https://www.gov.uk/foreign-travel-advice/albania/entry-requirements) · [Current travel guidance](https://www.gov.uk/foreign-travel-advice/albania)",
+      "[Destination background](https://akt.gov.al/en/itineraries/trip-to-visit-the-beautiful-Albanian-Riviera/) · [Budget benchmark](https://albaniatravel.org/plan-your-trip/how-much-does-albania-cost/) · [Entry requirements](https://www.gov.uk/foreign-travel-advice/albania/entry-requirements) · [Current travel guidance](https://www.gov.uk/foreign-travel-advice/albania)",
       "## UZBEKISTAN: GIVE THE SILK ROAD CITIES TIME",
       "Uzbekistan offers a concentration of monumental architecture that deserves more than a string of quick photographs. Samarkand’s vast spaces, Bukhara’s walkable historic core and Khiva’s enclosed old city feel different on foot. Markets and ordinary neighborhoods help balance the polished monuments.",
       "Three experiences: visit the Registan in Samarkand; walk Bukhara’s old center at different times of day; explore the lanes and walls of Khiva’s Itchan Kala. For the wider historical setting, read our account of the [Mongol Empire and Central Asia](/articles/mongol-empire-genghis-khan-conquests-legacy/).",
@@ -8889,8 +8889,8 @@ export const articles: Article[] = [
         "url": "https://www.gov.uk/foreign-travel-advice/georgia"
       },
       {
-        "name": "Albania: destination background",
-        "url": "https://albania.al/wp-content/uploads/2019/08/DISCOVER-ALBANIA-compressed.pdf"
+        "name": "Albanian National Tourism Agency, the Albanian Riviera",
+        "url": "https://akt.gov.al/en/itineraries/trip-to-visit-the-beautiful-Albanian-Riviera/"
       },
       {
         "name": "Albania: cost benchmark",
@@ -11437,7 +11437,7 @@ export const articles: Article[] = [
       "The most important correction is that spectacular stonework was not the only Inca building method. Ordinary construction also used smaller stone, earth and perishable materials. A palace wall is evidence of concentrated resources, not a photograph of every household.",
       "## DID THE INCA REALLY BUILD WITHOUT THE WHEEL?",
       "The empire did not depend on a system of wheeled transport. That statement is more defensible than the absolute claim that nobody in the Inca world could have understood a wheel. Wheeled objects are documented elsewhere in the pre-Columbian Americas, including examples from Mexico; they should not be confused with evidence for Inca carts. [Mexico’s INAH: a pre-Columbian wheeled animal figure](https://www.inah.gob.mx/foto-del-dia/perrito-con-ruedas-el-juguete-mas-antiguo-del-mexico-prehispanico)",
-      "Practical transport depends on an entire system: surfaces, gradients, vehicles, animals and the loads being moved. Many Andean routes used stairways and narrow crossings. Llamas were useful pack animals but not substitutes for teams of large draft horses or oxen. The transport network made sense within those conditions. [Yale Peabody Museum: Machu Picchu and the Inca world](https://peabody.yale.edu/sites/default/files/documents/public-education/13%20machu%20picchu.pdf)",
+      "Practical transport depends on an entire system: surfaces, gradients, vehicles, animals and the loads being moved. Many Andean routes used stairways and narrow crossings. Llamas were useful pack animals but not substitutes for teams of large draft horses or oxen. The transport network made sense within those conditions. [Smithsonian, transport on the Inka road system](https://americanindian.si.edu/nk360/inka-innovation/pdf/Lesson-At-A-Glance-InkaRoad-Innovation-FINAL.pdf)",
       "It is misleading to measure this achievement only by a European checklist of missing technologies. The relevant question is whether a system could move people, information and supplies through its own landscape, and the Inca system demonstrably could.",
       "## QUIPU: HOW DO YOU RUN AN EMPIRE WITHOUT CONVENTIONAL WRITING?",
       "A quipu, also spelled khipu, consists of cords arranged with knots and other distinctions. Numerical examples use a decimal system in which knot type and position record values. Colors, cord groupings and relationships between strings help organize information. Trained specialists, often called quipucamayocs, interpreted records used in accounting, population counts and the administration of labor and goods. [Harvard Library: Andean accounting systems](https://library.harvard.edu/about/news/2023-04-12/long-w-2-there-was-quipu-accounting-systems-incan-and-andean-peoples)",
@@ -11462,7 +11462,7 @@ export const articles: Article[] = [
       "Machu Picchu belongs to the fifteenth-century imperial world and is strongly associated with Pachacuti. A leading interpretation identifies it as a royal estate, with residences, agricultural support and spaces for ceremony. Religious and landscape-based interpretations emphasize other dimensions of its purpose; an estate could also be a sacred place. It need not have had only one function. [UNESCO: Historic Sanctuary of Machu Picchu](https://whc.unesco.org/en/list/274)",
       "Radiocarbon research published in 2021 placed occupation approximately between 1420 and 1530, earlier than some chronicle-based reconstructions expected. Those are estimated occupation dates, not an exact construction timetable. The findings illustrate why archaeological evidence can revise familiar ruler chronologies. [Yale: research on Machu Picchu’s earlier occupation](https://news.yale.edu/2021/08/04/machu-picchu-older-expected-study-reveals)",
       "The settlement lost its imperial support system during the upheavals of the sixteenth century and did not become a major Spanish colonial town. Its relatively secluded location mattered, but the precise sequence of abandonment is not fully documented. We should not replace that uncertainty with an elaborate story about a perfectly hidden city.",
-      "Hiram Bingham helped bring Machu Picchu to international attention in 1911. Local people already knew it: Melchor Arteaga guided him toward the ruins. “Rediscovery” is therefore best understood as entry into a particular international archaeological and publicity network, not the first human recognition of an unknown place. [Yale Peabody Museum: the 1911 expedition and local knowledge](https://peabody.yale.edu/sites/default/files/documents/public-education/13%20machu%20picchu.pdf)",
+      "Hiram Bingham helped bring Machu Picchu to international attention in 1911. Local people already knew it: Melchor Arteaga guided him toward the ruins. “Rediscovery” is therefore best understood as entry into a particular international archaeological and publicity network, not the first human recognition of an unknown place. [Peruvian Ministry of Culture, Melchor Arteaga and the 1911 visit to Machu Picchu](https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/26-Art.-Machu-Piqchu-el-mausoleo-del-emperador.pdf)",
       "## THE CIVIL WAR THAT WEAKENED THE EMPIRE BEFORE THE SPANIARDS ARRIVED",
       "Huayna Capac died in the 1520s, although the exact year and diagnosis remain disputed. Smallpox is often identified as the cause, but the retrospective evidence is less decisive than many summaries imply. Colonial descriptions differ, and matching them to a modern disease diagnosis requires caution. Epidemic disease devastated Indigenous populations during the conquest era; that broader fact does not prove the cause of every individual death. [McCaa and colleagues: reassessing the smallpox chronology](https://users.pop.umn.edu/~rmccaa/aha2004/whypox.htm)",
       "The succession crisis developed into war between Huáscar and Atahualpa. It divided royal supporters and armies, spreading violence through the political system. Atahualpa’s forces defeated Huáscar in 1532, shortly before the encounter with Francisco Pizarro. Victory did not immediately heal the divisions or make the conquered population uniformly loyal. [Metropolitan Museum of Art: Golden Kingdoms and the conquest era](https://www.metmuseum.org/exhibitions/listings/2018/golden-kingdoms/exhibition-galleries)",
@@ -11579,8 +11579,8 @@ export const articles: Article[] = [
         "url": "https://www.inah.gob.mx/foto-del-dia/perrito-con-ruedas-el-juguete-mas-antiguo-del-mexico-prehispanico"
       },
       {
-        "name": "Yale Peabody Museum: the 1911 expedition and local knowledge",
-        "url": "https://peabody.yale.edu/sites/default/files/documents/public-education/13%20machu%20picchu.pdf"
+        "name": "Peruvian Ministry of Culture, Melchor Arteaga and the 1911 visit to Machu Picchu",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/26-Art.-Machu-Piqchu-el-mausoleo-del-emperador.pdf"
       },
       {
         "name": "Harvard Library: Andean accounting systems",

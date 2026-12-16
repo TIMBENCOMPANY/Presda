@@ -8639,7 +8639,7 @@ export const newsNov15Articles: Article[] = [
       "[[HORIZONS35_688]]",
       "## Profiles of the ten winning airlines",
       "### 1. Singapore Airlines",
-      "Singapore Airlines won the overall title for the sixth time in the awards’ history. Its Singapore base makes it an important choice for journeys linking Southeast Asia with other continents. In 2026 it also won best economy class, showing why the overall result should not be read purely as a luxury-cabin contest. Its company site separates fleet, heritage and service information, useful when comparing a specific itinerary. [Skytrax: September 18, 2026 awards release](https://www.worldairlineawards.com/singapore-airlines-named-worlds-best-airline-at-2026-world-airline-awards/) [Singapore Airlines: company story, fleet and service](https://www.singaporeair.com/en_UK/us/flying-withus/our-story/) [Skytrax: 2026 economy awards, distinct from the overall ranking](https://www.worldairlineawards.com/worlds-best-economy-class-airlines-2026/)",
+      "Singapore Airlines won the overall title for the sixth time in the awards’ history. Its Singapore base makes it an important choice for journeys linking Southeast Asia with other continents. In 2026 it also won best economy class, showing why the overall result should not be read purely as a luxury-cabin contest. Its company site separates fleet, heritage and service information, useful when comparing a specific itinerary. [Skytrax: September 18, 2026 awards release](https://www.worldairlineawards.com/singapore-airlines-named-worlds-best-airline-at-2026-world-airline-awards/) [Skytrax, Singapore Airlines’ sixth overall win in 2026](https://skytraxratings.com/singapore-airlines-named-worlds-best-airline-at-2026-world-airline-awards) [Skytrax: 2026 economy awards, distinct from the overall ranking](https://www.worldairlineawards.com/worlds-best-economy-class-airlines-2026/)",
       "### 2. Qatar Airways",
       "Qatar Airways finished second overall while winning best business class for the thirteenth time and the inaugural best onboard Wi-Fi award. Its Doha-centered network gives those results practical significance for connecting travelers. Yet an advertised premium seat or connectivity feature should be checked against the booked aircraft. The category awards identify strengths without guaranteeing the identical configuration on every flight. [Skytrax: September 18, 2026 awards release](https://www.worldairlineawards.com/singapore-airlines-named-worlds-best-airline-at-2026-world-airline-awards/) [Qatar Airways: official corporate profile](https://www.qatarairways.com/press-releases/en-WW/about/)",
       "### 3. Cathay Pacific",
@@ -8677,8 +8677,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.worldairlineawards.com/awards-methodology/"
       },
       {
-        "name": "Singapore Airlines: company story, fleet and service",
-        "url": "https://www.singaporeair.com/en_UK/us/flying-withus/our-story/"
+        "name": "Skytrax, Singapore Airlines’ sixth overall win in 2026",
+        "url": "https://skytraxratings.com/singapore-airlines-named-worlds-best-airline-at-2026-world-airline-awards"
       },
       {
         "name": "Qatar Airways: official corporate profile",
