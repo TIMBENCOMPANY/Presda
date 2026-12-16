@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-11",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/cats-humans-domestication-history.webp",
     "alt": "Gato doméstico negro descansando sobre el hombro de una persona al atardecer dorado, evocando la larga historia de convivencia junto a los asentamientos humanos"
@@ -364,11 +364,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La evidencia también respalda el reconocimiento de la voz de sus cuidadores."
+      "text": "En un experimento de 2013, 20 gatos oyeron a tres desconocidos llamarlos por su nombre, uno tras otro, y después a su cuidador, que estaba fuera de su vista. Quince gatos reaccionaron menos a la tercera voz que a la primera. En ese grupo, la respuesta volvió a aumentar al oír la voz conocida. [Saito y Shinozuka, Animal Cognition (2013)](https://pubmed.ncbi.nlm.nih.gov/23525707/)"
     },
     {
       "type": "paragraph",
-      "text": "Un estudio de 2013 en Animal Cognition comprobó si los gatos distinguían la voz de sus cuidadores de voces desconocidas. A menudo mostraban respuestas sutiles, como mover las orejas, la cabeza o la cola, en vez de acercarse de forma llamativa. La conclusión fue que los gatos domésticos pueden distinguir a humanos conocidos utilizando únicamente señales vocales."
+      "text": "La pista estaba en los movimientos de las orejas y la cabeza. Un gato podía distinguir la voz sin maullar ni mover la cola. La prueba medía el reconocimiento de la voz y no permite saber si el gato decidió ignorar la llamada."
     },
     {
       "type": "paragraph",
@@ -597,8 +597,8 @@
       "url": "https://www.nature.com/articles/s41598-019-40616-4"
     },
     {
-      "label": "Animal Cognition: reconocimiento de la voz de sus cuidadores por gatos domésticos",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/23239602/"
+      "label": "Saito y Shinozuka, Animal Cognition (2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23525707/"
     },
     {
       "label": "Current Biology: vínculos de apego entre gatos domésticos y humanos",

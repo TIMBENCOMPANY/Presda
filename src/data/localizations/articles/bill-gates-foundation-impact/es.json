@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-05-18",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/bill-gates-foundation-impact-2026.webp",
     "alt": "Póster cinematográfico de la Fundación Gates con paneles de innovación y salud global"
@@ -348,7 +348,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Fundación Gates es admirada, pero no está exenta de críticas. Académicos y analistas de salud pública han cuestionado si una fundación privada debería tener tal influencia sobre las prioridades de salud global. Otros han argumentado que la financiación para enfermedades específicas a veces puede desviar la atención de necesidades más amplias del sistema de salud, la gobernanza local y la financiación pública a largo plazo."
+      "text": "¿Hasta qué punto se concentraba la financiación? David McCoy y sus colegas analizaron 1094 subvenciones para la salud mundial concedidas entre 1998 y 2007. Veinte organizaciones recibieron el 65 % del importe total. El dato identifica a los beneficiarios directos. Por sí solo no indica dónde se gastó el dinero ni cómo se reparten hoy las subvenciones. [McCoy y colaboradores, The Lancet (2009)](https://pubmed.ncbi.nlm.nih.gov/19427959/)"
     },
     {
       "type": "paragraph",
@@ -493,8 +493,8 @@
       "url": "https://www.unicef.org/partnerships/foundations"
     },
     {
-      "label": "McCoy et al., The Lancet: Concesión de subvenciones de la Fundación Gates en salud global",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/19561365/"
+      "label": "McCoy y colaboradores, The Lancet (2009)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19427959/"
     }
   ],
   "faq": [

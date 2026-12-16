@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-11",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/cats-humans-domestication-history.webp",
     "alt": "Chat domestique noir reposant sur l’épaule d’une personne au coucher de soleil doré, évoquant la longue proximité entre chats et habitats humains"
@@ -365,11 +365,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Les données soutiennent aussi la reconnaissance de cette voix."
+      "text": "En 2013, des chercheurs ont fait écouter à 20 chats trois voix inconnues qui appelaient chaque animal par son nom, puis celle de son propriétaire, hors de sa vue. Quinze chats ont moins réagi à la troisième voix qu’à la première. Dans ce groupe, la réaction a repris de la vigueur à l’écoute de la voix familière. [Saito et Shinozuka, Animal Cognition (2013)](https://pubmed.ncbi.nlm.nih.gov/23525707/)"
     },
     {
       "type": "paragraph",
-      "text": "Une étude de 2013 dans Animal Cognition a testé la capacité des chats à distinguer la voix de leur propriétaire de voix inconnues. Ils manifestaient souvent des réactions discrètes, comme un mouvement d’oreille, de tête ou de queue, plutôt qu’une approche spectaculaire. La conclusion était que les chats domestiques peuvent distinguer des humains familiers par les seuls indices vocaux."
+      "text": "Les mouvements révélateurs étaient ceux des oreilles et de la tête. Un chat pouvait distinguer la voix sans miauler ni remuer la queue. L’expérience portait sur la reconnaissance de la voix. Elle ne permet pas de dire si le chat choisissait d’ignorer l’appel."
     },
     {
       "type": "paragraph",
@@ -598,8 +598,8 @@
       "url": "https://www.nature.com/articles/s41598-019-40616-4"
     },
     {
-      "label": "Animal Cognition : reconnaissance vocale du propriétaire par les chats domestiques",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/23239602/"
+      "label": "Saito et Shinozuka, Animal Cognition (2013)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23525707/"
     },
     {
       "label": "Current Biology : liens d’attachement entre chats domestiques et humains",

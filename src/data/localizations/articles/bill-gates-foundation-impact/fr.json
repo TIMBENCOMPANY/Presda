@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-05-18",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/bill-gates-foundation-impact-2026.webp",
     "alt": "Affiche cinématographique de la Fondation Bill Gates avec des panneaux sur la santé mondiale et l'innovation"
@@ -348,7 +348,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Fondation Gates est admirée, mais elle n’est pas à l’abri des critiques. Les chercheurs et les analystes de la santé publique se demandent si une fondation privée devrait avoir une telle influence sur les priorités mondiales en matière de santé. D’autres ont fait valoir que le financement spécifique à une maladie peut parfois détourner l’attention des besoins plus larges du système de santé, de la gouvernance locale et du financement public à long terme."
+      "text": "Les financements étaient-ils concentrés ? David McCoy et ses collègues ont étudié 1 094 subventions accordées entre 1998 et 2007 dans le domaine de la santé mondiale. Vingt organismes ont reçu 65 % du montant total. Cette part concerne les bénéficiaires directs. Elle ne permet de connaître ni la destination finale des fonds ni la répartition actuelle des subventions. [McCoy et ses collègues, The Lancet (2009)](https://pubmed.ncbi.nlm.nih.gov/19427959/)"
     },
     {
       "type": "paragraph",
@@ -493,8 +493,8 @@
       "url": "https://www.unicef.org/partnerships/foundations"
     },
     {
-      "label": "McCoy et al., The Lancet : octroi de subventions par la Fondation Gates dans le domaine de la santé mondiale",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/19561365/"
+      "label": "McCoy et ses collègues, The Lancet (2009)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19427959/"
     }
   ],
   "faq": [

@@ -21404,7 +21404,7 @@ export const articles: Article[] = [
       "Cats were never domesticated quite like dogs. Thousands of years ago, wildcats began moving closer to human settlements, beginning a relationship that would eventually bring them into our homes and families.",
     category: "Science",
     date: "2026-09-11",
-    lastUpdated: "2026-12-16",
+    lastUpdated: "2026-12-17",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/cats-humans-domestication-history.webp",
     coverAlt:
@@ -21493,8 +21493,8 @@ export const articles: Article[] = [
       "That does not mean cats understand names exactly as humans do. It means the sound pattern has become meaningful through repeated association with attention, food, handling or interaction.",
       "A cat may recognize its name and still decide not to come.",
       "## Do Cats Recognize Their Owner's Voice?",
-      "Evidence also supports owner-voice recognition.",
-      "A 2013 study in Animal Cognition tested whether cats could distinguish their owners' voices from unfamiliar voices. The cats often showed subtle responses such as ear, head or tail movement rather than dramatic approach. The conclusion was that domestic cats can use vocal cues alone to distinguish familiar humans.",
+      "In a 2013 experiment, 20 cats heard three strangers call their names in turn, followed by their owner, who was out of sight. Fifteen cats responded less to the third stranger than to the first. Within that group, responses increased again when the familiar voice played. [Saito and Shinozuka, Animal Cognition (2013)](https://pubmed.ncbi.nlm.nih.gov/23525707/)",
+      "The telltale movements were turns of the ears or head. A cat could distinguish the voice without meowing or moving its tail. The experiment measured recognition, so it cannot tell us whether a cat intended to ignore a call.",
       "That subtlety matters. Cats may recognize more than they reveal through obvious behavior. A dog might run across the room. A cat may rotate one ear and continue resting. Both can be responses; they are just different styles of response.",
       "## Do Cats Form Attachment Bonds With Humans?",
       "Research suggests many cats form attachment bonds with human caregivers.",
@@ -21547,46 +21547,49 @@ export const articles: Article[] = [
       "The cat did not abandon its wild nature to live with humans. Perhaps that is precisely why the relationship survived. For thousands of years, cats have lived beside us, close enough to become family, independent enough to remain unmistakably themselves."
     ],
     references: [
-      { name: "Science, 2025 study of cat dispersal into Europe", url: "https://pubmed.ncbi.nlm.nih.gov/41308130/" },
       {
-        name: "Science: The Near Eastern Origin of Cat Domestication",
-        url: "https://www.science.org/doi/10.1126/science.1139518"
+        "name": "Science, 2025 study of cat dispersal into Europe",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41308130/"
       },
       {
-        name: "Science: Early Taming of the Cat in Cyprus",
-        url: "https://www.science.org/doi/10.1126/science.1095335"
+        "name": "Science: The Near Eastern Origin of Cat Domestication",
+        "url": "https://www.science.org/doi/10.1126/science.1139518"
       },
       {
-        name: "PNAS: Earliest evidence for commensal processes of cat domestication",
-        url: "https://www.pnas.org/doi/10.1073/pnas.1311439110"
+        "name": "Science: Early Taming of the Cat in Cyprus",
+        "url": "https://www.science.org/doi/10.1126/science.1095335"
       },
       {
-        name: "Nature Ecology & Evolution: The palaeogenetics of cat dispersal in the ancient world",
-        url: "https://www.nature.com/articles/s41559-017-0139"
+        "name": "PNAS: Earliest evidence for commensal processes of cat domestication",
+        "url": "https://www.pnas.org/doi/10.1073/pnas.1311439110"
       },
       {
-        name: "Scientific Reports: Domestic cats discriminate their names from other words",
-        url: "https://www.nature.com/articles/s41598-019-40616-4"
+        "name": "Nature Ecology & Evolution: The palaeogenetics of cat dispersal in the ancient world",
+        "url": "https://www.nature.com/articles/s41559-017-0139"
       },
       {
-        name: "Animal Cognition: Vocal recognition of owners by domestic cats",
-        url: "https://pubmed.ncbi.nlm.nih.gov/23239602/"
+        "name": "Scientific Reports: Domestic cats discriminate their names from other words",
+        "url": "https://www.nature.com/articles/s41598-019-40616-4"
       },
       {
-        name: "Current Biology: Attachment bonds between domestic cats and humans",
-        url: "https://www.cell.com/current-biology/fulltext/S0960-9822(19)31086-3"
+        "name": "Saito and Shinozuka, Animal Cognition (2013)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23525707/"
       },
       {
-        name: "Scientific Reports: The role of cat eye narrowing movements in cat-human communication",
-        url: "https://www.nature.com/articles/s41598-020-73426-0"
+        "name": "Current Biology: Attachment bonds between domestic cats and humans",
+        "url": "https://www.cell.com/current-biology/fulltext/S0960-9822(19)31086-3"
       },
       {
-        name: "Smithsonian Magazine: A Brief History of House Cats",
-        url: "https://www.smithsonianmag.com/history/a-brief-history-of-house-cats-158390681/"
+        "name": "Scientific Reports: The role of cat eye narrowing movements in cat-human communication",
+        "url": "https://www.nature.com/articles/s41598-020-73426-0"
       },
       {
-        name: "International Cat Care: Why do cats?",
-        url: "https://icatcare.org/advice/why-do-cats/"
+        "name": "Smithsonian Magazine: A Brief History of House Cats",
+        "url": "https://www.smithsonianmag.com/history/a-brief-history-of-house-cats-158390681/"
+      },
+      {
+        "name": "International Cat Care: Why do cats?",
+        "url": "https://icatcare.org/advice/why-do-cats/"
       }
     ],
     tags: [
@@ -29240,7 +29243,7 @@ export const articles: Article[] = [
     "excerpt": "A verified, data-led look at Gates Foundation spending, grants, global health work, criticism and the plan to spend down by 2045.",
     "category": "Business",
     "date": "2026-05-18",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/bill-gates-foundation-impact-2026.webp",
     "coverAlt": "Bill Gates foundation cinematic poster with global health and innovation panels",
@@ -29297,7 +29300,7 @@ export const articles: Article[] = [
       "Gavi's immunization figures, Global Fund results reporting, WHO disease updates, UNICEF child health data and World Bank development indicators can all help measure the broader world in which Gates funding operates. But none of those outcomes should be attributed only to one private foundation.",
       "A fair reading is this: the Gates Foundation has helped move capital, science and political attention toward problems that were underfunded relative to their human cost. It has also benefited from and depended on public agencies, local workers, national governments and multilateral institutions. The impact is real, but it is shared.",
       "## Criticism, Controversy And The Limits Of Private Philanthropy",
-      "The Gates Foundation is admired, but it is not above criticism. Scholars and public-health analysts have questioned whether a private foundation should have such influence over global health priorities. Others have argued that disease-specific funding can sometimes pull attention away from broader health system needs, local governance and long-term public financing.",
+      "How concentrated was the funding? David McCoy and colleagues examined 1,094 global health grants awarded from 1998 through 2007. Twenty organizations received 65% of the total value. That share measures money awarded to direct recipients. It cannot tell us where those organizations ultimately spent the funds or how grants are distributed today. [McCoy and colleagues, The Lancet (2009)](https://pubmed.ncbi.nlm.nih.gov/19427959/)",
       "There are also questions about transparency, accountability and agenda-setting. The foundation publishes grants and annual reports, but its board and leadership are not elected by the publics affected by its work. That does not make its work illegitimate, but it does mean scrutiny is necessary.",
       "Criticism also comes from within the practical world of development. A grant can look strong in a strategy document and still struggle in a clinic, school, farm or district office. Implementation depends on people, logistics, politics, infrastructure and culture. Philanthropy can reduce friction, but it cannot erase reality.",
       "## Governance, Influence And Accountability",
@@ -29349,8 +29352,8 @@ export const articles: Article[] = [
         "url": "https://www.unicef.org/partnerships/foundations"
       },
       {
-        "name": "McCoy et al., The Lancet: Gates Foundation grant-making in global health",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/19561365/"
+        "name": "McCoy and colleagues, The Lancet (2009)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19427959/"
       }
     ],
     "tags": [
