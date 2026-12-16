@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/republic-venice-maritime-power-history.jpg",
     "alt": "رسم تاريخي بالذكاء الاصطناعي لمسؤولين وتجارة وقارب احتفالي متخيل في البندقية",
@@ -40,7 +40,7 @@
     },
     {
       "type": "paragraph",
-      "text": "كانت المياه حماية ومشكلة تحتاج إلى حل. أتاح الموقع الوصول إلى الأدرياتيك لكن القنوات والملاحة والأساسات تطلبت إدارة مستمرة. لم تظهر المدينة في موضع مثالي جاهز، بل صنع عمل الأجيال بيئة تحمل الحكم والتبادل والعمارة. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/394/)"
+      "text": "كانت المياه حماية ومشكلة تحتاج إلى حل. أتاح الموقع الوصول إلى الأدرياتيك لكن القنوات والملاحة والأساسات تطلبت إدارة مستمرة. لم تظهر المدينة في موضع مثالي جاهز، بل صنع عمل الأجيال بيئة تحمل الحكم والتبادل والعمارة. [UNESCO · البندقية وبحيرتها الشاطئية](https://whc.unesco.org/en/list/394/)"
     },
     {
       "type": "heading",
@@ -115,7 +115,7 @@
     },
     {
       "type": "paragraph",
-      "text": "جسد الدوج الدولة لكن المجالس والهيئات والنخبة الحاكمة وزعت السلطة. حدت القيود وتداخل الاختصاصات من تحويل المنصب إلى ملكية وراثية لأسرة واحدة. لذلك كان قصر الدوج مركزا للحكومة والقضاء بقدر ما كان مقرا للمراسم. [المصدر · www.treccani.it (3)](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/) [المصدر · palazzoducale.visitmuve.it](https://palazzoducale.visitmuve.it/en/building-and-history/)"
+      "text": "جسد الدوج الدولة لكن المجالس والهيئات والنخبة الحاكمة وزعت السلطة. حدت القيود وتداخل الاختصاصات من تحويل المنصب إلى ملكية وراثية لأسرة واحدة. لذلك كان قصر الدوج مركزا للحكومة والقضاء بقدر ما كان مقرا للمراسم. [المصدر · www.treccani.it (3)](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/) [MUVE · قصر الدوق ومؤسسات الحكم وعمارة القصر](https://palazzoducale.visitmuve.it/en/building-and-history/)"
     },
     {
       "type": "subheading",
@@ -135,7 +135,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ركز الترسانة بناء السفن والتخزين والعمالة الماهرة بتنسيق الدولة. ولا تختزل أهميته في ادعاء اختراع المصنع الحديث أو معدل دقيق لسفينة كل يوم. الثابت هو الدور الاستراتيجي لمجمع بحري كبير ومنظم في إدامة دولة بحرية. [المصدر · www.labiennale.org](https://www.labiennale.org/en/venues/arsenale)"
+      "text": "ركز الترسانة بناء السفن والتخزين والعمالة الماهرة بتنسيق الدولة. ولا تختزل أهميته في ادعاء اختراع المصنع الحديث أو معدل دقيق لسفينة كل يوم. الثابت هو الدور الاستراتيجي لمجمع بحري كبير ومنظم في إدامة دولة بحرية. [La Biennale di Venezia · تاريخ دار الصناعة في البندقية](https://www.labiennale.org/en/venues/arsenale)"
     },
     {
       "type": "heading",
@@ -192,7 +192,7 @@
       "url": "https://www.treccani.it/enciclopedia/il-corpo-aristocratico_%28Storia-di-Venezia%29/"
     },
     {
-      "label": "المصدر · palazzoducale.visitmuve.it",
+      "label": "MUVE · قصر الدوق ومؤسسات الحكم وعمارة القصر",
       "url": "https://palazzoducale.visitmuve.it/en/building-and-history/"
     },
     {
@@ -204,11 +204,11 @@
       "url": "https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world"
     },
     {
-      "label": "المصدر · whc.unesco.org",
+      "label": "UNESCO · البندقية وبحيرتها الشاطئية",
       "url": "https://whc.unesco.org/en/list/394/"
     },
     {
-      "label": "المصدر · www.labiennale.org",
+      "label": "La Biennale di Venezia · تاريخ دار الصناعة في البندقية",
       "url": "https://www.labiennale.org/en/venues/arsenale"
     }
   ],

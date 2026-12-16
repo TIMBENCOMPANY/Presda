@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/republic-venice-maritime-power-history.jpg",
     "alt": "Ilustración histórica con IA de dignatarios y una embarcación ceremonial venecianos",
@@ -40,7 +40,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El agua protegía y planteaba problemas. El acceso al Adriático exigía gestionar canales, navegación y cimientos. La ciudad no apareció en un lugar ideal ya resuelto: generaciones de trabajo hicieron posible gobierno, intercambio y monumentos. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/394/)"
+      "text": "El agua protegía y planteaba problemas. El acceso al Adriático exigía gestionar canales, navegación y cimientos. La ciudad no apareció en un lugar ideal ya resuelto: generaciones de trabajo hicieron posible gobierno, intercambio y monumentos. [UNESCO · Venecia y su laguna](https://whc.unesco.org/en/list/394/)"
     },
     {
       "type": "heading",
@@ -115,7 +115,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El dux encarnaba el Estado, pero consejos, magistraturas y patriciado compartían autoridad. Restricciones y competencias superpuestas limitaban una monarquía hereditaria. El palacio era centro de gobierno y justicia tanto como residencia ceremonial. [Fuente · www.treccani.it (3)](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/) [Fuente · palazzoducale.visitmuve.it](https://palazzoducale.visitmuve.it/en/building-and-history/)"
+      "text": "El dux encarnaba el Estado, pero consejos, magistraturas y patriciado compartían autoridad. Restricciones y competencias superpuestas limitaban una monarquía hereditaria. El palacio era centro de gobierno y justicia tanto como residencia ceremonial. [Fuente · www.treccani.it (3)](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/) [MUVE · Palacio Ducal, instituciones y arquitectura](https://palazzoducale.visitmuve.it/en/building-and-history/)"
     },
     {
       "type": "subheading",
@@ -135,7 +135,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El Arsenale concentraba construcción naval, almacenes y trabajo especializado bajo coordinación estatal. No debe reducirse a afirmar que Venecia inventó la fábrica moderna o producía exactamente un barco diario. Fue un gran complejo estratégico para sostener el Estado marítimo. [Fuente · www.labiennale.org](https://www.labiennale.org/en/venues/arsenale)"
+      "text": "El Arsenale concentraba construcción naval, almacenes y trabajo especializado bajo coordinación estatal. No debe reducirse a afirmar que Venecia inventó la fábrica moderna o producía exactamente un barco diario. Fue un gran complejo estratégico para sostener el Estado marítimo. [La Biennale di Venezia · Historia del Arsenal de Venecia](https://www.labiennale.org/en/venues/arsenale)"
     },
     {
       "type": "heading",
@@ -192,7 +192,7 @@
       "url": "https://www.treccani.it/enciclopedia/il-corpo-aristocratico_%28Storia-di-Venezia%29/"
     },
     {
-      "label": "Fuente · palazzoducale.visitmuve.it",
+      "label": "MUVE · Palacio Ducal, instituciones y arquitectura",
       "url": "https://palazzoducale.visitmuve.it/en/building-and-history/"
     },
     {
@@ -204,11 +204,11 @@
       "url": "https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world"
     },
     {
-      "label": "Fuente · whc.unesco.org",
+      "label": "UNESCO · Venecia y su laguna",
       "url": "https://whc.unesco.org/en/list/394/"
     },
     {
-      "label": "Fuente · www.labiennale.org",
+      "label": "La Biennale di Venezia · Historia del Arsenal de Venecia",
       "url": "https://www.labiennale.org/en/venues/arsenale"
     }
   ],

@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/pangaea-supercontinent-continental-drift.jpg",
     "alt": "Illustration éditoriale par IA d’un supercontinent imaginaire, pas une carte paléogéographique validée",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Bibliothèque du Congrès conserve des cartes historiques et évoque une reconstruction de la troisième édition de 1922 de son ouvrage. Ces documents montrent un argument scientifique daté, pas une photographie de l’ancienne Terre. Leur évolution appartient à l’histoire des tests. [Source · blogs.loc.gov](https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/)"
+      "text": "La Bibliothèque du Congrès conserve des cartes historiques et évoque une reconstruction de la troisième édition de 1922 de son ouvrage. Ces documents montrent un argument scientifique daté, pas une photographie de l’ancienne Terre. Leur évolution appartient à l’histoire des tests. [Bibliothèque du Congrès · Cartes historiques et reconstitution de la Pangée](https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/)"
     },
     {
       "type": "heading",
@@ -155,7 +155,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’étendue des terres influence éloignement marin, réchauffement saisonnier et circulation. Une étude de Nature Geoscience de 2023 examine le passage d’une mégamousson pangéenne aux systèmes ultérieurs, à partir de données géologiques et de simulations liées à superficie, latitude et fragmentation. [Source · www.nature.com](https://www.nature.com/articles/s41561-023-01288-y)"
+      "text": "L’étendue des terres influence éloignement marin, réchauffement saisonnier et circulation. Une étude de Nature Geoscience de 2023 examine le passage d’une mégamousson pangéenne aux systèmes ultérieurs, à partir de données géologiques et de simulations liées à superficie, latitude et fragmentation. [Nature Geoscience · Étude de Hu et ses collègues sur la mégamousson de la Pangée](https://www.nature.com/articles/s41561-023-01288-y)"
     },
     {
       "type": "paragraph",
@@ -208,11 +208,11 @@
       "url": "https://pubs.usgs.gov/gip/dynamic/Pangaea.html"
     },
     {
-      "label": "Source · blogs.loc.gov",
+      "label": "Bibliothèque du Congrès · Cartes historiques et reconstitution de la Pangée",
       "url": "https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/"
     },
     {
-      "label": "Source · www.nature.com",
+      "label": "Nature Geoscience · Étude de Hu et ses collègues sur la mégamousson de la Pangée",
       "url": "https://www.nature.com/articles/s41561-023-01288-y"
     }
   ],

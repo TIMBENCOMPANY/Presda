@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/republic-venice-maritime-power-history.jpg",
     "alt": "Illustration historique par IA de dignitaires et d’un bateau cérémoniel vénitiens imaginés",
@@ -40,7 +40,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’eau protège tout en imposant des contraintes. L’accès à l’Adriatique exige gestion des chenaux, navigation et fondations. La ville n’est pas simplement née dans un emplacement idéal : des générations de travail rendent possible gouvernement, échanges et monuments. [Source · whc.unesco.org](https://whc.unesco.org/en/list/394/)"
+      "text": "L’eau protège tout en imposant des contraintes. L’accès à l’Adriatique exige gestion des chenaux, navigation et fondations. La ville n’est pas simplement née dans un emplacement idéal : des générations de travail rendent possible gouvernement, échanges et monuments. [UNESCO · Venise et sa lagune](https://whc.unesco.org/en/list/394/)"
     },
     {
       "type": "heading",
@@ -115,7 +115,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le doge incarne l’État, mais conseils, magistratures et patriciat partagent l’autorité. Restrictions et fonctions superposées limitent la transformation de la charge en monarchie héréditaire. Le palais est ainsi un lieu de gouvernement et de justice autant qu’une résidence cérémonielle. [Source · www.treccani.it (3)](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/) [Source · palazzoducale.visitmuve.it](https://palazzoducale.visitmuve.it/en/building-and-history/)"
+      "text": "Le doge incarne l’État, mais conseils, magistratures et patriciat partagent l’autorité. Restrictions et fonctions superposées limitent la transformation de la charge en monarchie héréditaire. Le palais est ainsi un lieu de gouvernement et de justice autant qu’une résidence cérémonielle. [Source · www.treccani.it (3)](https://www.treccani.it/enciclopedia/le-istituzioni-della-repubblica_%28Storia-di-Venezia%29/) [MUVE · Palais des Doges, institutions et architecture](https://palazzoducale.visitmuve.it/en/building-and-history/)"
     },
     {
       "type": "subheading",
@@ -135,7 +135,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’Arsenale concentre construction, stockage et travail qualifié sous coordination publique. Son importance ne se réduit pas à l’idée d’une usine moderne inventée à Venise ou d’une cadence exacte d’un navire par jour. C’est un grand équipement stratégique pour un État maritime. [Source · www.labiennale.org](https://www.labiennale.org/en/venues/arsenale)"
+      "text": "L’Arsenale concentre construction, stockage et travail qualifié sous coordination publique. Son importance ne se réduit pas à l’idée d’une usine moderne inventée à Venise ou d’une cadence exacte d’un navire par jour. C’est un grand équipement stratégique pour un État maritime. [La Biennale di Venezia · Histoire de l’Arsenal de Venise](https://www.labiennale.org/en/venues/arsenale)"
     },
     {
       "type": "heading",
@@ -192,7 +192,7 @@
       "url": "https://www.treccani.it/enciclopedia/il-corpo-aristocratico_%28Storia-di-Venezia%29/"
     },
     {
-      "label": "Source · palazzoducale.visitmuve.it",
+      "label": "MUVE · Palais des Doges, institutions et architecture",
       "url": "https://palazzoducale.visitmuve.it/en/building-and-history/"
     },
     {
@@ -204,11 +204,11 @@
       "url": "https://www.metmuseum.org/essays/commercial-exchange-diplomacy-and-religious-difference-between-venice-and-the-islamic-world"
     },
     {
-      "label": "Source · whc.unesco.org",
+      "label": "UNESCO · Venise et sa lagune",
       "url": "https://whc.unesco.org/en/list/394/"
     },
     {
-      "label": "Source · www.labiennale.org",
+      "label": "La Biennale di Venezia · Histoire de l’Arsenal de Venise",
       "url": "https://www.labiennale.org/en/venues/arsenale"
     }
   ],

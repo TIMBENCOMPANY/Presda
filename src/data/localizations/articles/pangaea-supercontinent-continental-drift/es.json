@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/pangaea-supercontinent-continental-drift.jpg",
     "alt": "Ilustración editorial con IA de un supercontinente imaginario, no un mapa paleogeográfico validado",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Biblioteca del Congreso conserva mapas históricos y describe una reconstrucción de la tercera edición de 1922 de su obra. Son documentos de un argumento científico fechado, no imágenes de satélite de la Tierra antigua. Sus cambios forman parte de contrastar la idea. [Fuente · blogs.loc.gov](https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/)"
+      "text": "La Biblioteca del Congreso conserva mapas históricos y describe una reconstrucción de la tercera edición de 1922 de su obra. Son documentos de un argumento científico fechado, no imágenes de satélite de la Tierra antigua. Sus cambios forman parte de contrastar la idea. [Biblioteca del Congreso · Mapas históricos y reconstrucción de Pangea](https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/)"
     },
     {
       "type": "heading",
@@ -155,7 +155,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una masa terrestre extensa influye en distancia al mar, calentamiento estacional y circulación. Un estudio de Nature Geoscience de 2023 examinó cómo el megamonzón de Pangea evolucionó hacia sistemas posteriores mediante pruebas geológicas y simulaciones vinculadas a área, latitud y fragmentación. [Fuente · www.nature.com](https://www.nature.com/articles/s41561-023-01288-y)"
+      "text": "Una masa terrestre extensa influye en distancia al mar, calentamiento estacional y circulación. Un estudio de Nature Geoscience de 2023 examinó cómo el megamonzón de Pangea evolucionó hacia sistemas posteriores mediante pruebas geológicas y simulaciones vinculadas a área, latitud y fragmentación. [Nature Geoscience · Estudio de Hu y su equipo sobre el megamonzón de Pangea](https://www.nature.com/articles/s41561-023-01288-y)"
     },
     {
       "type": "paragraph",
@@ -208,11 +208,11 @@
       "url": "https://pubs.usgs.gov/gip/dynamic/Pangaea.html"
     },
     {
-      "label": "Fuente · blogs.loc.gov",
+      "label": "Biblioteca del Congreso · Mapas históricos y reconstrucción de Pangea",
       "url": "https://blogs.loc.gov/maps/2026/04/a-drifting-world-the-supercontinent-of-pangaea/"
     },
     {
-      "label": "Fuente · www.nature.com",
+      "label": "Nature Geoscience · Estudio de Hu y su equipo sobre el megamonzón de Pangea",
       "url": "https://www.nature.com/articles/s41561-023-01288-y"
     }
   ],

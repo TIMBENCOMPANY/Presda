@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/red-sea-brine-pools-underwater-lakes.jpg",
     "alt": "Ilustración editorial con IA de una piscina de salmuera y un vehículo submarino imaginarios",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La NOAA explica que densidad depende de salinidad y temperatura. Las sales disueltas cambian las propiedades del agua. Una salmuera densa puede acumularse bajo agua menos salada en una depresión y formar una interfaz visible. [Fuente · www.noaa.gov](https://www.noaa.gov/jetstream/ocean/sea-water)"
+      "text": "La NOAA explica que densidad depende de salinidad y temperatura. Las sales disueltas cambian las propiedades del agua. Una salmuera densa puede acumularse bajo agua menos salada en una depresión y formar una interfaz visible. [NOAA · Salinidad y densidad del agua de mar](https://www.noaa.gov/jetstream/ocean/sea-water)"
     },
     {
       "type": "table",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "OceanX describe el uso de CTD en la expedición de 2020. Conductividad, temperatura y profundidad, complementadas con sensores y muestras, caracterizan el agua. La conductividad informa sobre salinidad y los perfiles muestran transiciones. [Fuente · oceanx.org](https://oceanx.org/blog/taking-the-ocean-s-pulse/)"
+      "text": "OceanX describe el uso de CTD en la expedición de 2020. Conductividad, temperatura y profundidad, complementadas con sensores y muestras, caracterizan el agua. La conductividad informa sobre salinidad y los perfiles muestran transiciones. [OceanX · Mediciones de conductividad, temperatura y profundidad en el mar Rojo en 2020](https://oceanx.org/blog/taking-the-ocean-s-pulse/)"
     },
     {
       "type": "paragraph",
@@ -127,7 +127,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El relato institucional de KAUST destaca geología, geoquímica y ecología, además de la profundidad relativamente pequeña de Afifi. Origen, ubicación y comunidad deben investigarse conjuntamente, no resumirse con una fórmula universal. [Fuente · www.kaust.edu.sa](https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea)"
+      "text": "El relato institucional de KAUST destaca geología, geoquímica y ecología, además de la profundidad relativamente pequeña de Afifi. Origen, ubicación y comunidad deben investigarse conjuntamente, no resumirse con una fórmula universal. [KAUST · Investigación sobre Afifi y conservación del mar Rojo](https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea)"
     },
     {
       "type": "heading",
@@ -143,7 +143,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un estudio de ISME Journal de 2021 analizó en Suakin Deep un gradiente de salinidad de un metro e identificó comunidades y funciones diferentes. Es otro lugar, no una medición adicional de NEOM, pero demuestra la variación que esconde una frontera visible. [Fuente · academic.oup.com](https://academic.oup.com/ismej/article/15/8/2351/7474512)"
+      "text": "Un estudio de ISME Journal de 2021 analizó en Suakin Deep un gradiente de salinidad de un metro e identificó comunidades y funciones diferentes. Es otro lugar, no una medición adicional de NEOM, pero demuestra la variación que esconde una frontera visible. [The ISME Journal · Estudio de Michoud y su equipo sobre las comunidades microbianas](https://academic.oup.com/ismej/article/15/8/2351/7474512)"
     },
     {
       "type": "paragraph",
@@ -159,7 +159,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2025, Science Advances publicó un registro de 1.600 años de lluvias extremas del norte de Arabia. Sedimentos y modelos investigaban lluvia e inundaciones. Es una ampliación científica, no dieciséis siglos de observaciones meteorológicas directas. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
+      "text": "En 2025, Science Advances publicó un registro de 1.600 años de lluvias extremas del norte de Arabia. Sedimentos y modelos investigaban lluvia e inundaciones. Es una ampliación científica, no dieciséis siglos de observaciones meteorológicas directas. [Science Advances · Reconstrucción de 1.600 años de precipitaciones por Purkis y su equipo](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
     },
     {
       "type": "heading",
@@ -167,7 +167,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una capa no identifica automáticamente una tormenta única. Origen, transporte, fecha y preservación requieren pruebas. El estudio de 2025 discute supuestos sobre lluvia, escorrentía y cuenca. Una reconstrucción no es un pluviómetro ni una predicción segura de una inundación futura. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
+      "text": "Una capa no identifica automáticamente una tormenta única. Origen, transporte, fecha y preservación requieren pruebas. El estudio de 2025 discute supuestos sobre lluvia, escorrentía y cuenca. Una reconstrucción no es un pluviómetro ni una predicción segura de una inundación futura. [Science Advances · Reconstrucción de 1.600 años de precipitaciones por Purkis y su equipo](https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/)"
     },
     {
       "type": "paragraph",
@@ -192,11 +192,11 @@
       "url": "https://www.nature.com/articles/s43247-022-00482-x"
     },
     {
-      "label": "Fuente · www.noaa.gov",
+      "label": "NOAA · Salinidad y densidad del agua de mar",
       "url": "https://www.noaa.gov/jetstream/ocean/sea-water"
     },
     {
-      "label": "Fuente · oceanx.org",
+      "label": "OceanX · Mediciones de conductividad, temperatura y profundidad en el mar Rojo en 2020",
       "url": "https://oceanx.org/blog/taking-the-ocean-s-pulse/"
     },
     {
@@ -204,15 +204,15 @@
       "url": "https://www.nature.com/articles/s41598-020-57416-w"
     },
     {
-      "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+      "label": "Science Advances · Reconstrucción de 1.600 años de precipitaciones por Purkis y su equipo",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11844720/"
     },
     {
-      "label": "Fuente · academic.oup.com",
+      "label": "The ISME Journal · Estudio de Michoud y su equipo sobre las comunidades microbianas",
       "url": "https://academic.oup.com/ismej/article/15/8/2351/7474512"
     },
     {
-      "label": "Fuente · www.kaust.edu.sa",
+      "label": "KAUST · Investigación sobre Afifi y conservación del mar Rojo",
       "url": "https://www.kaust.edu.sa/en/news/aiding-sustainable-conservation-of-the-red-sea"
     }
   ],
