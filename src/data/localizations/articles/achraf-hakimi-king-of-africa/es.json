@@ -27,7 +27,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-06-24",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/achraf-hakimi-presda-ai-editorial-2026.jpg",
     "alt": "Representación editorial con IA de Achraf Hakimi junto a un trofeo de fútbol; no es una fotografía original de un evento"
@@ -96,19 +96,19 @@
       "url": "https://www.psg.fr/en/players/achraf-hakimi"
     },
     {
-      "label": "UEFA: 2025 Champions League final record",
+      "label": "UEFA · Final de la Liga de Campeones de 2025",
       "url": "https://www.uefa.com/uefachampionsleague/match/2044466--paris-vs-inter/"
     },
     {
-      "label": "FIFA: Morocco at Qatar 2022",
+      "label": "FIFA · Marruecos en el Mundial de 2022",
       "url": "https://www.fifa.com/fifaplus/en/articles/morocco-history-makers-at-qatar-2022-world-cup"
     },
     {
-      "label": "CAF: Morocco Olympic bronze, 2024",
+      "label": "CAF · Bronce olímpico de Marruecos en 2024",
       "url": "https://www.cafonline.com/news/morocco-make-history-with-commanding-bronze-medal-victory-over-egypt/"
     },
     {
-      "label": "CAF: 2025 individual award",
+      "label": "CAF · Premio individual de 2025",
       "url": "https://www.cafonline.com/news/achraf-hakimi-ghizlane-chebbak-lead-morocco-s-golden-night-at-caf-awards-2025/"
     }
   ],

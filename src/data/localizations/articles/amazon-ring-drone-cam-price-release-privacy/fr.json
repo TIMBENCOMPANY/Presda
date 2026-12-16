@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/amazon-ring-drone-cam-indoor-security-ai-illustration.jpg",
     "alt": "Illustration générée par IA d’un drone équipé d’une caméra en vol près d’une station de recharge dans un salon.",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ring indique une vidéo 2K, une vue en direct et des projecteurs LED pour les zones sombres. Amazon précise un champ de vision de 148 degrés et une rotation possible sur 360 degrés. La fiche technique ne mentionne ni microphone ni haut-parleur, de sorte que le drone transmet la vidéo sans son ni conversation bidirectionnelle. La ronde couvre les endroits visités par le drone. Cette couverture diffère de la surveillance continue d’une porte par une caméra fixe. [Source: ring.com (2)](https://ring.com/support/products/cameras/ring-drone-cam?page=1)"
+      "text": "Ring indique une vidéo 2K, une vue en direct et des projecteurs LED pour les zones sombres. Amazon précise un champ de vision de 148 degrés et une rotation possible sur 360 degrés. La fiche technique ne mentionne ni microphone ni haut-parleur, de sorte que le drone transmet la vidéo sans son ni conversation bidirectionnelle. La ronde couvre les endroits visités par le drone. Cette couverture diffère de la surveillance continue d’une porte par une caméra fixe. [Ring · Fiche technique de Drone Cam](https://ring.com/support/products/cameras/ring-drone-cam?page=1)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ring réserve l’appareil à un usage intérieur et avertit qu’il peut manquer un obstacle soudain ou inattendu. La date de livraison de janvier concerne l’annonce américaine. L’appareil sert à jeter un bref coup d’œil à une zone choisie. Son intérêt dépendra du plan du logement et des trajets que les occupants peuvent définir en toute sécurité. [Source: ring.com (3)](https://ring.com/support/articles/ks7h3/Safety-and-compliance-information-for-the-Ring-Drone-Cam)"
+      "text": "Ring réserve l’appareil à un usage intérieur et avertit qu’il peut manquer un obstacle soudain ou inattendu. La date de livraison de janvier concerne l’annonce américaine. L’appareil sert à jeter un bref coup d’œil à une zone choisie. Son intérêt dépendra du plan du logement et des trajets que les occupants peuvent définir en toute sécurité. [Ring · Documents de sécurité de Drone Cam](https://ring.com/support/articles/ks7h3/Safety-and-compliance-information-for-the-Ring-Drone-Cam)"
     },
     {
       "type": "paragraph",
@@ -80,11 +80,11 @@
       "url": "https://www.aboutamazon.com/news/devices/ring-drone-cam-rover-cam-security-robot"
     },
     {
-      "label": "Référence en anglais · Ring Drone Cam specifications",
+      "label": "Ring · Fiche technique de Drone Cam",
       "url": "https://ring.com/support/products/cameras/ring-drone-cam?page=1"
     },
     {
-      "label": "Référence en anglais · Ring Drone Cam safety documentation",
+      "label": "Ring · Documents de sécurité de Drone Cam",
       "url": "https://ring.com/support/articles/ks7h3/Safety-and-compliance-information-for-the-Ring-Drone-Cam"
     }
   ],

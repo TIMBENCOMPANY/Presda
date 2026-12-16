@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/amazon-ring-drone-cam-indoor-security-ai-illustration.jpg",
     "alt": "Ilustración de IA de un dron con cámara que vuela junto a una base de carga en un salón.",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ring indica vídeo en 2K, vista en directo y focos LED para poca luz. Amazon especifica un campo de visión de 148 grados y un giro de 360 grados. La ficha técnica indica que carece de micrófono y altavoz, por lo que ofrece vídeo sin sonido ni conversación bidireccional. La ronda cubre los lugares que el dron visita. Es una cobertura diferente a la vigilancia continua de una puerta con una cámara fija. [Fuente: ring.com (2)](https://ring.com/support/products/cameras/ring-drone-cam?page=1)"
+      "text": "Ring indica vídeo en 2K, vista en directo y focos LED para poca luz. Amazon especifica un campo de visión de 148 grados y un giro de 360 grados. La ficha técnica indica que carece de micrófono y altavoz, por lo que ofrece vídeo sin sonido ni conversación bidireccional. La ronda cubre los lugares que el dron visita. Es una cobertura diferente a la vigilancia continua de una puerta con una cámara fija. [Ring · Ficha técnica de Drone Cam](https://ring.com/support/products/cameras/ring-drone-cam?page=1)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ring limita el uso a interiores y advierte de que el dron puede pasar por alto obstáculos repentinos o inesperados. La fecha de enero corresponde al anuncio estadounidense. El dispositivo permite echar un vistazo breve a una zona elegida. Su utilidad dependerá del plano de la vivienda y de los recorridos que sus habitantes puedan fijar con seguridad. [Fuente: ring.com (3)](https://ring.com/support/articles/ks7h3/Safety-and-compliance-information-for-the-Ring-Drone-Cam)"
+      "text": "Ring limita el uso a interiores y advierte de que el dron puede pasar por alto obstáculos repentinos o inesperados. La fecha de enero corresponde al anuncio estadounidense. El dispositivo permite echar un vistazo breve a una zona elegida. Su utilidad dependerá del plano de la vivienda y de los recorridos que sus habitantes puedan fijar con seguridad. [Ring · Documentación de seguridad de Drone Cam](https://ring.com/support/articles/ks7h3/Safety-and-compliance-information-for-the-Ring-Drone-Cam)"
     },
     {
       "type": "paragraph",
@@ -80,11 +80,11 @@
       "url": "https://www.aboutamazon.com/news/devices/ring-drone-cam-rover-cam-security-robot"
     },
     {
-      "label": "Referencia en inglés · Ring Drone Cam specifications",
+      "label": "Ring · Ficha técnica de Drone Cam",
       "url": "https://ring.com/support/products/cameras/ring-drone-cam?page=1"
     },
     {
-      "label": "Referencia en inglés · Ring Drone Cam safety documentation",
+      "label": "Ring · Documentación de seguridad de Drone Cam",
       "url": "https://ring.com/support/articles/ks7h3/Safety-and-compliance-information-for-the-Ring-Drone-Cam"
     }
   ],

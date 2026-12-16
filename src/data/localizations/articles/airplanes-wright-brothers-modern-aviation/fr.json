@@ -29,7 +29,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-10-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/wright-brothers-aviation-reconstruction.png",
     "alt": "Reconstitution artistique générée par IA des frères Wright auprès d’un ancien biplan, ni photographie d’archive ni restitution technique exacte"
@@ -235,39 +235,39 @@
       "url": "https://science.nasa.gov/photojournal/the-wright-brothers/"
     },
     {
-      "label": "Référence en anglais · Smithsonian: flight before the airplane",
+      "label": "Smithsonian · Le vol avant l’avion",
       "url": "https://airandspace.si.edu/explore/stories/flight-airplane"
     },
     {
-      "label": "Référence en anglais · Smithsonian: researching the Wright way",
+      "label": "Smithsonian · Recherches des frères Wright",
       "url": "https://airandspace.si.edu/explore/stories/researching-wright-way"
     },
     {
-      "label": "Référence en anglais · Smithsonian: the 1903 Flyer",
+      "label": "Smithsonian · Le Flyer de 1903",
       "url": "https://airandspace.si.edu/collection-objects/wright-1903-flyer/nasm_A19610048000"
     },
     {
-      "label": "Référence en anglais · NASA: four forces",
+      "label": "NASA · Quatre forces du vol",
       "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/"
     },
     {
-      "label": "Référence en anglais · NASA: lift",
+      "label": "NASA · Portance",
       "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/"
     },
     {
-      "label": "Référence en anglais · NASA: the equal-transit error",
+      "label": "NASA · Erreur du temps de parcours égal",
       "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/wrong1.html"
     },
     {
-      "label": "Référence en anglais · NASA: aerodynamics guide",
+      "label": "NASA · Guide d’aérodynamique",
       "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/learn-about-aerodynamics/"
     },
     {
-      "label": "Référence en anglais · Smithsonian: World War I aviation",
+      "label": "Smithsonian · Aviation de la Première Guerre mondiale",
       "url": "https://airandspace.si.edu/explore/stories/world-war-i-laboratory-air"
     },
     {
-      "label": "Référence en anglais · Smithsonian: Me 262",
+      "label": "Smithsonian · Notice historique du Me 262",
       "url": "https://airandspace.si.edu/collection-objects/messerschmitt-me-262-a-1a-schwalbe-swallow/nasm_A19600328000"
     },
     {
@@ -275,7 +275,7 @@
       "url": "https://www.rafmuseum.org.uk/documents/research/RAF-Historical-Society-Journals/Journal-39.pdf"
     },
     {
-      "label": "Référence en anglais · Smithsonian: making the modern airliner",
+      "label": "Smithsonian · Naissance de l’avion de ligne moderne",
       "url": "https://airandspace.si.edu/stories/editorial/making-modern-airliner"
     },
     {
@@ -283,23 +283,23 @@
       "url": "https://www.airbus.com/sites/default/files/2026-02/airbus_se_report_of_the_board_of_directors_fy_2025_1.pdf"
     },
     {
-      "label": "Référence en anglais · NASA: turbofan engine",
+      "label": "NASA · Turboréacteur à double flux",
       "url": "https://www.grc.nasa.gov/www/k-12/airplane/Animation/turbtyp/etfm.html"
     },
     {
-      "label": "Référence en anglais · NASA: jetliner propulsion",
+      "label": "NASA · Propulsion des avions de ligne",
       "url": "https://spinoff.nasa.gov/node/9964"
     },
     {
-      "label": "Référence en anglais · British Airways: airline history",
+      "label": "British Airways · Histoire de la compagnie",
       "url": "https://www.britishairways.com/en-es/information/about-ba/history-and-heritage/explore-our-past"
     },
     {
-      "label": "Référence en anglais · Smithsonian: the jet age",
+      "label": "Smithsonian · Ère des avions à réaction",
       "url": "https://airandspace.si.edu/jet-age"
     },
     {
-      "label": "Référence en anglais · ICAO: 2025 Safety Report",
+      "label": "OACI · Rapport de sécurité de 2025",
       "url": "https://www.icao.int/sites/default/files/sp-files/safety/Documents/ICAO_SR_2025.pdf"
     },
     {
@@ -311,51 +311,51 @@
       "url": "https://www.boeing.com/commercial/787/by-design"
     },
     {
-      "label": "Référence en anglais · Airbus: A350 materials",
+      "label": "Airbus · Matériaux de l’A350",
       "url": "https://www.aircraft.airbus.com/en/newsroom/case-study/2022-01-a350-less-weight-less-fuel-more-sustainable"
     },
     {
-      "label": "Référence en anglais · British Airways: Concorde",
+      "label": "British Airways · Histoire du Concorde",
       "url": "https://hotline.britishairways.com/content/en/at/information/about-ba/history-and-heritage/celebrating-concorde"
     },
     {
-      "label": "Référence en anglais · NASA: X-15",
+      "label": "NASA · Programme X-15",
       "url": "https://www.nasa.gov/aeronautics/x-15/"
     },
     {
-      "label": "Référence en anglais · Airbus: A380",
+      "label": "Airbus · Présentation de l’A380",
       "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380"
     },
     {
-      "label": "Référence en anglais · FAA: aircraft certification",
+      "label": "FAA · Certification des aéronefs",
       "url": "https://www.faa.gov/aircraft/air_cert/airworthiness_certification"
     },
     {
-      "label": "Référence en anglais · FAA: ADS-B",
+      "label": "FAA · Présentation de l’ADS-B",
       "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
     },
     {
-      "label": "Référence en anglais · FAA: navigation resilience",
+      "label": "FAA · Résilience de la navigation",
       "url": "https://www.faa.gov/air_traffic/publications/atpubs/aip_html/chap1_section_2.html"
     },
     {
-      "label": "Référence en anglais · FAA: flightpath management",
+      "label": "FAA · Gestion de la trajectoire",
       "url": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1041433"
     },
     {
-      "label": "Référence en anglais · NASA: contrail research",
+      "label": "NASA · Études des traînées de condensation",
       "url": "https://www.nasa.gov/news-release/nasa-dlr-study-finds-sustainable-aviation-fuel-can-reduce-contrails/"
     },
     {
-      "label": "Référence en anglais · ICAO: fuel lifecycle",
+      "label": "OACI · Cycle de vie du carburant",
       "url": "https://www.icao.int/CORSIA/fuels-lifecycle"
     },
     {
-      "label": "Référence en anglais · ICAO: climate goal",
+      "label": "OACI · Objectif climatique",
       "url": "https://www.icao.int/environmental-protection/climate-change"
     },
     {
-      "label": "Référence en anglais · NASA: electrified propulsion",
+      "label": "NASA · Propulsion électrique",
       "url": "https://www.nasa.gov/mission/eap/"
     }
   ]

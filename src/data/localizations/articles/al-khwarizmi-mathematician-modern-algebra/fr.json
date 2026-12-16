@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Une quantité inconnue, un problème concret et une méthode reproductible : cette combinaison explique la place durable d'Al-Khwarizmi dans l'histoire des mathématiques. À Bagdad au IXe siècle, Muhammad ibn Musa al-Khwarizmi a contribué à faire de la résolution des équations un domaine organisé. Son algèbre s'écrivait en mots, sans les suites de lettres et de signes familières aux élèves d'aujourd'hui. Son influence demeure dans la pratique mathématique et dans le nom même de la discipline. [Source: mathshistory.st-andrews.ac.uk (1)](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
+      "text": "Une quantité inconnue, un problème concret et une méthode reproductible : cette combinaison explique la place durable d'Al-Khwarizmi dans l'histoire des mathématiques. À Bagdad au IXe siècle, Muhammad ibn Musa al-Khwarizmi a contribué à faire de la résolution des équations un domaine organisé. Son algèbre s'écrivait en mots, sans les suites de lettres et de signes familières aux élèves d'aujourd'hui. Son influence demeure dans la pratique mathématique et dans le nom même de la discipline. [MacTutor, les applications du traité d’algèbre](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
     },
     {
       "type": "heading",
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "On situe généralement sa vie entre environ 780 et environ 850, mais son lieu de naissance et une partie de sa biographie restent incertains. Le cadre le mieux établi de sa carrière est Bagdad et la cour abbasside, notamment sous le calife Al-Ma'mun, qui régna de 813 à 833. Des témoignages ultérieurs l'associent au Bayt al-Hikma, souvent traduit par Maison de la sagesse. Les historiens discutent le sens de ce lien : il ne faut pas imaginer automatiquement une université de recherche moderne. [Source: mathshistory.st-andrews.ac.uk (2)](https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf)"
+      "text": "On situe généralement sa vie entre environ 780 et environ 850, mais son lieu de naissance et une partie de sa biographie restent incertains. Le cadre le mieux établi de sa carrière est Bagdad et la cour abbasside, notamment sous le calife Al-Ma'mun, qui régna de 813 à 833. Des témoignages ultérieurs l'associent au Bayt al-Hikma, souvent traduit par Maison de la sagesse. Les historiens discutent le sens de ce lien : il ne faut pas imaginer automatiquement une université de recherche moderne. [Biographical Encyclopedia of Astronomers · Travaux scientifiques](https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf)"
     },
     {
       "type": "paragraph",
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Son traité, généralement daté d'environ 825, organise des méthodes de résolution de problèmes linéaires et quadratiques. Son titre arabe comprend al-jabr et al-muqabala, habituellement traduits par restauration et équilibrage ou réduction. La Mathematical Association of America décrit six types d'équations, classés selon les combinaisons de carrés, de racines et de nombres. Dans ce vocabulaire, une racine représente une quantité inconnue ; un carré représente cette quantité multipliée par elle-même. [Source: old.maa.org (3)](https://old.maa.org/node/1409908)"
+      "text": "Son traité, généralement daté d'environ 825, organise des méthodes de résolution de problèmes linéaires et quadratiques. Son titre arabe comprend al-jabr et al-muqabala, habituellement traduits par restauration et équilibrage ou réduction. La Mathematical Association of America décrit six types d'équations, classés selon les combinaisons de carrés, de racines et de nombres. Dans ce vocabulaire, une racine représente une quantité inconnue ; un carré représente cette quantité multipliée par elle-même. [MAA · Histoire des manuscrits latins](https://old.maa.org/node/1409908)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Al-Khwarizmi expliquait ses calculs en prose et par des démonstrations géométriques. Il n'écrivait pas la formule moderne du second degré sur un tableau. Le projet pédagogique de la MAA consacré à son travail montre comment la complétion du carré s'éclaire par un véritable carré géométrique. L'illustration de cet article emploie des symboles modernes comme raccourci visuel, pas comme reconstitution d'un manuscrit. [Source: old.maa.org (4)](https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of)"
+      "text": "Al-Khwarizmi expliquait ses calculs en prose et par des démonstrations géométriques. Il n'écrivait pas la formule moderne du second degré sur un tableau. Le projet pédagogique de la MAA consacré à son travail montre comment la complétion du carré s'éclaire par un véritable carré géométrique. L'illustration de cet article emploie des symboles modernes comme raccourci visuel, pas comme reconstitution d'un manuscrit. [MAA · Complétion du carré dans les sources originales](https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of)"
     },
     {
       "type": "heading",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Prenons x² + 10x = 39, écrit ici en notation moderne. La moitié de dix est cinq ; son carré vaut vingt-cinq. Ajouter vingt-cinq aux deux membres donne x² + 10x + 25 = 64. Le membre gauche devient (x + 5)². En prenant la racine carrée positive, on obtient x + 5 = 8, donc x = 3. La vérification est immédiate : neuf plus trente égale trente-neuf. Cet exemple illustre la méthode décrite dans les études historiques. [Source: mathshistory.st-andrews.ac.uk (1)](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
+      "text": "Prenons x² + 10x = 39, écrit ici en notation moderne. La moitié de dix est cinq ; son carré vaut vingt-cinq. Ajouter vingt-cinq aux deux membres donne x² + 10x + 25 = 64. Le membre gauche devient (x + 5)². En prenant la racine carrée positive, on obtient x + 5 = 8, donc x = 3. La vérification est immédiate : neuf plus trente égale trente-neuf. Cet exemple illustre la méthode décrite dans les études historiques. [MacTutor, les applications du traité d’algèbre](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
     },
     {
       "type": "subheading",
@@ -93,11 +93,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le traité visait notamment les héritages, le commerce et la mesure des terres. L'algèbre n'était pas une simple décoration intellectuelle. Elle permettait d'organiser une situation comportant des quantités connues et inconnues en un problème qu'un lecteur formé pouvait résoudre. L'abstraction devenait utile : des questions concrètes différentes pouvaient partager une même structure mathématique. [Source: mathshistory.st-andrews.ac.uk (1)](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
+      "text": "Le traité visait notamment les héritages, le commerce et la mesure des terres. L'algèbre n'était pas une simple décoration intellectuelle. Elle permettait d'organiser une situation comportant des quantités connues et inconnues en un problème qu'un lecteur formé pouvait résoudre. L'abstraction devenait utile : des questions concrètes différentes pouvaient partager une même structure mathématique. [MacTutor, les applications du traité d’algèbre](https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/)"
     },
     {
       "type": "paragraph",
-      "text": "Ses intérêts comprenaient aussi les tables astronomiques et la géographie. La Biographical Encyclopedia of Astronomers situe ces travaux dans les échanges et adaptations de matériaux indiens et grecs. Sa carrière appartient donc à une histoire plus vaste du calcul, de l'observation et de la transmission, plutôt qu'à celle d'une invention isolée. [Source: mathshistory.st-andrews.ac.uk (2)](https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf)"
+      "text": "Ses intérêts comprenaient aussi les tables astronomiques et la géographie. La Biographical Encyclopedia of Astronomers situe ces travaux dans les échanges et adaptations de matériaux indiens et grecs. Sa carrière appartient donc à une histoire plus vaste du calcul, de l'observation et de la transmission, plutôt qu'à celle d'une invention isolée. [Biographical Encyclopedia of Astronomers · Travaux scientifiques](https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf)"
     },
     {
       "type": "heading",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette transmission se lit dans les objets conservés. Les bibliothèques Bodléiennes possèdent un manuscrit arabe de l'algèbre, MS. Huntington 214. La MAA documente une copie latine réalisée à Trèves en 1456, issue de la traduction de Gérard de Crémone. Ces témoins racontent une longue histoire de copie, d'enseignement et de réinterprétation. Ce ne sont pas des pages autographes d'Al-Khwarizmi. [Bodleian · Manuscrit Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [Source: old.maa.org (3)](https://old.maa.org/node/1409908)"
+      "text": "Cette transmission se lit dans les objets conservés. Les bibliothèques Bodléiennes possèdent un manuscrit arabe de l'algèbre, MS. Huntington 214. La MAA documente une copie latine réalisée à Trèves en 1456, issue de la traduction de Gérard de Crémone. Ces témoins racontent une longue histoire de copie, d'enseignement et de réinterprétation. Ce ne sont pas des pages autographes d'Al-Khwarizmi. [Bodleian · Manuscrit Huntington 214](https://digital.bodleian.ox.ac.uk/objects/33861ddb-eb59-4aef-9ded-3eaf11298d7a/) [MAA · Histoire des manuscrits latins](https://old.maa.org/node/1409908)"
     },
     {
       "type": "paragraph",
@@ -130,15 +130,15 @@
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/"
     },
     {
-      "label": "Référence en anglais · Biographical Encyclopedia of Astronomers: scientific works",
+      "label": "Biographical Encyclopedia of Astronomers · Travaux scientifiques",
       "url": "https://mathshistory.st-andrews.ac.uk/BEA/al_khwarizmi_bea.pdf"
     },
     {
-      "label": "Référence en anglais · MAA: Latin manuscript history",
+      "label": "MAA · Histoire des manuscrits latins",
       "url": "https://old.maa.org/node/1409908"
     },
     {
-      "label": "Référence en anglais · MAA: completing the square through primary sources",
+      "label": "MAA · Complétion du carré dans les sources originales",
       "url": "https://old.maa.org/press/periodicals/convergence/completing-the-square-from-the-roots-of-algebra-a-mini-primary-source-project-for-students-of"
     },
     {
