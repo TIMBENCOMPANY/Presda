@@ -99,20 +99,6 @@
     }
   },
   {
-    "slug": "real-history-of-coffee",
-    "locales": [
-      "fr",
-      "es"
-    ],
-    "reason": "Established Italian drink names retain their spelling in French and Spanish; these exact standalone labels only.",
-    "blocks": {
-      "140": "Espresso.",
-      "141": "Cappuccino.",
-      "142": "Latte.",
-      "143": "Macchiato."
-    }
-  },
-  {
     "slug": "titanic-what-really-happened",
     "locales": [
       "fr",
