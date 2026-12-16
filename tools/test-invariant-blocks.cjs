@@ -3,11 +3,14 @@ const { readRecords, sourceBlocks } = require('./translation-library.cjs');
 const { getPublishedArticles } = require('../src/data/articles.ts');
 const { validateArticleParity } = require('./translation-parity.cjs');
 const exceptions = require('./reviewed-invariant-blocks.json');
+// Each mutation below operates on a clone. Read the library once per test run.
+const { additions } = readRecords();
+const articles = getPublishedArticles();
 for (const entry of exceptions) {
-  const source = getPublishedArticles().find(source => source.slug === entry.slug);
+  const source = articles.find(source => source.slug === entry.slug);
   const blocks = sourceBlocks(source);
   for (const locale of entry.locales) {
-    const record = readRecords().additions.find(record => record.locale === locale && record.englishPath === `/articles/${entry.slug}/`);
+    const record = additions.find(record => record.locale === locale && record.englishPath === `/articles/${entry.slug}/`);
     validateArticleParity(record, source);
     for (const [index, text] of Object.entries(entry.blocks)) {
       assert.equal(blocks[index].text, text, 'Reviewed exception still matches the exact source');
