@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-18",
     "terminologyChecked": true
   },
-  "title": "KINDERTRANSPORT: LOS TRENES QUE SALVARON A 10.000 NIÑOS",
+  "title": "Cómo el Kindertransport llevó a casi 10.000 niños a Gran Bretaña",
   "seoTitle": "Kindertransport: cómo escaparon casi 10.000 niños del nazismo",
   "description": "Cómo se organizó el rescate, por qué los padres quedaron atrás y qué ocurrió con los niños al llegar a Gran Bretaña.",
   "excerpt": "Cómo se organizó el rescate, por qué los padres quedaron atrás y qué ocurrió con los niños al llegar a Gran Bretaña.",
   "headlineHighlights": {
-    "red": "KINDERTRANSPORT",
-    "gold": "10.000 NIÑOS"
+    "red": "Kindertransport",
+    "gold": "casi 10.000 niños"
   },
   "keywords": [
     "KINDERTRANSPORT",
@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-18",
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/kindertransport-trains-saved-10000-children.jpg",
     "alt": "Reconstrucción editorial de niños y familias en una despedida ferroviaria que evoca el Kindertransport",
@@ -192,7 +192,7 @@
   ],
   "sources": [
     {
-      "label": "Referencia en inglés · United States Holocaust Memorial Museum overview",
+      "label": "Museo del Holocausto de Estados Unidos - cronología del Kindertransport",
       "url": "https://encyclopedia.ushmm.org/content/en/article/kindertransport-1938-40"
     },
     {

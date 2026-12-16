@@ -3,22 +3,22 @@ export const kiaTalNov09Articles: Article[] = [
   {
     "id": "427",
     "slug": "kia-rafael-nadal-ev4-gt-tennis-clay-sculpture-tribute",
-    "title": "KIA HONORS RAFAEL NADAL WITH A CAR MADE FROM TENNIS COURT CLAY",
+    "title": "Kia honours Rafael Nadal with a full-size clay sculpture of the EV4 GT",
     "seoTitle": "Kia’s Nadal Tribute: The EV4 GT Tennis-Clay Sculpture",
-    "metaDescription": "Kia unveiled a full-size EV4 GT clay sculpture for Rafael Nadal in November 2026. Explore his 63 clay titles and a partnership dating to 2004.",
-    "excerpt": "Kia unveiled a full-size EV4 GT clay sculpture for Rafael Nadal in November 2026. Explore his 63 clay titles and a partnership dating to 2004.",
+    "metaDescription": "Kia made a full-size EV4 GT sculpture for Rafael Nadal using modelling clay and tennis court material. How the tribute relates to 63 titles on clay.",
+    "excerpt": "Kia made a full-size EV4 GT sculpture for Rafael Nadal using modelling clay and tennis court material. How the tribute relates to 63 titles on clay.",
     "category": "Business",
     "schemaType": "Article",
     "date": "2026-11-09",
-    "lastUpdated": "2026-11-09",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/kia-rafael-nadal-ev4-gt-tennis-court-clay-sculpture-tribute.jpg",
     "coverAlt": "Supplied editorial image of Rafael Nadal beside an orange Kia-shaped clay sculpture on a tennis court.",
     "headlineHighlights": {
-      "red": "KIA HONORS RAFAEL NADAL",
-      "gold": "TENNIS COURT CLAY"
+      "red": "Rafael Nadal",
+      "gold": "clay sculpture"
     },
     "tags": [
       "Kia",
@@ -28,7 +28,7 @@ export const kiaTalNov09Articles: Article[] = [
       "Clay sculpture"
     ],
     "content": [
-      "The orange-red form looks like a car, but the point is not to drive it. On November 2, 2026, Kia announced a full-scale EV4 GT clay tribute presented to Rafael Nadal at his academy in Manacor, Mallorca. It connects the material of automotive model-making with the surface on which Nadal built his greatest sporting reputation. The result is a commemorative sculpture, not a road-ready electric vehicle. [Kia: November 2, 2026 EV4 GT clay tribute announcement](https://worldwide.kia.com/en/newsroom/view?id=161961)",
+      "Kia presented Rafael Nadal with a full-size sculpture of the EV4 GT at his academy in Manacor, Mallorca. In its November 2, 2026 global release, the company said the model combined automotive clay with material from tennis courts. [Kia: November 2, 2026 EV4 GT clay tribute announcement](https://worldwide.kia.com/en/newsroom/view?id=161961)",
       "## What exactly did Kia make?",
       "Kia’s campaign describes a one-off sculpture inspired by the proportions of the EV4 GT. Designers and model-makers shaped its surfaces at full scale, using automotive modelling material combined with clay from courts associated with Nadal’s career. White design tape picks out contours that also recall court markings. The resemblance to a finished vehicle is part of the visual joke: something normally expected to move has become a monument. [Kia: King of Clay sculpture and making-of](https://www.kia.com/eu/about-kia/experience-kia/brand/sponsoring/king-of-clay/)",
       "### A sculpture is not a new vehicle specification",
@@ -41,13 +41,14 @@ export const kiaTalNov09Articles: Article[] = [
       "## Why the business story extends beyond a gift",
       "As a piece of sponsorship, the sculpture makes an existing association visible in one image. Clay has a credible role in both tennis and vehicle design, so the link requires less explanation than a generic celebrity appearance. The academy setting adds context. That is an interpretation of the campaign’s construction, not evidence that it increased car sales or changed consumer behaviour. No campaign return on investment can be calculated from an unveiling alone.",
       "## What the November announcement establishes",
-      "The official announcement is dated November 2, 2026 and identifies the academy in Mallorca as the presentation venue. It describes a tribute that combines automotive modelling clay and material from courts connected with Nadal’s titles. Those are the documented claims. The public account is not a published independent audit of the material’s provenance, and the announcement does not turn the sculpture into a road-legal product. [Kia: November 2, 2026 EV4 GT clay tribute announcement](https://worldwide.kia.com/en/newsroom/view?id=161961)",
+      "The [global release](https://worldwide.kia.com/en/newsroom/view?id=161961) is dated November 2, 2026. Kia’s Irish edition carries an earlier date, October 28. These are publication dates. Neither date alone establishes the day Nadal received the sculpture. [Kia Ireland](https://www.kia.com/ie/about-kia/news-and-events/kia-celebrates-rafael-nadals-king-of-clay-legacy/)",
       "## A sporting legacy, made tangible",
       "The most interesting part of the tribute is its restraint. It does not need to break a speed record or promise a revolutionary material. It asks a familiar object to carry the memory of an unfamiliar level of sporting achievement. Read as sculpture, it brings Nadal’s clay-court story and Kia’s design process into the same frame. Read as a new car, it tells the wrong story.",
       "Related reading: [Carlos Alcaraz and his first Paris Masters title](/articles/carlos-alcaraz-first-paris-masters-title-shelton-2026/).",
       "Related reading: [How Red Bull built a sports marketing empire](/articles/red-bull-energy-drink-sports-marketing-empire/)."
     ],
     "references": [
+      {"name":"Kia Ireland","url":"https://www.kia.com/ie/about-kia/news-and-events/kia-celebrates-rafael-nadals-king-of-clay-legacy/"},
       {
         "name": "Kia: November 2, 2026 EV4 GT clay tribute announcement",
         "url": "https://worldwide.kia.com/en/newsroom/view?id=161961"
@@ -80,7 +81,7 @@ export const kiaTalNov09Articles: Article[] = [
       },
       {
         "question": "When and where was the tribute announced?",
-        "answer": "Kia’s official announcement is dated November 2, 2026 and identifies the Rafa Nadal Academy in Manacor, Mallorca, as the presentation venue."
+        "answer": "Kia Ireland dated its release October 28, 2026 and Kia’s global newsroom used November 2. Both identify Nadal’s academy in Manacor, Mallorca, as the venue."
       },
       {
         "question": "What do Nadal’s 63 titles refer to?",

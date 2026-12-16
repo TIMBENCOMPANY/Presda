@@ -29566,25 +29566,25 @@ export const articles: Article[] = [
   {
     "id": "003",
     "slug": "katy-perry-and-justin-trudeau-spark-global-speculation",
-    "title": "Katy Perry & Justin Trudeau: How An Unexpected Romance Became A Global Media Story",
-    "seoTitle": "Katy Perry & Justin Trudeau: Relationship Timeline & What We Know",
-    "metaDescription": "A factual Katy Perry Justin Trudeau relationship timeline: what is confirmed, what was reported, public appearances and why the story went global.",
+    "title": "Katy Perry and Justin Trudeau from the Montreal dinner to public appearances",
+    "seoTitle": "Katy Perry and Justin Trudeau from the Montreal dinner to public appearances",
+    "metaDescription": "A Montreal dinner drew attention in July 2025. Later appearances and Katy Perry’s own account explain how the relationship with Justin Trudeau became public.",
     "headlineHighlights": {
       "red": "Katy Perry",
       "gold": "Justin Trudeau"
     },
-    "excerpt": "The Katy Perry Justin Trudeau story moved from early speculation to a public relationship because it joined pop celebrity, post-politics identity and global media attention.",
+    "excerpt": "A Montreal dinner drew attention in July 2025. Later appearances and Katy Perry’s own account explain how the relationship with Justin Trudeau became public.",
     "category": "Paparazzi",
     "date": "2026-05-30",
-    "lastUpdated": "2026-09-02",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/katy-perry-justin-trudeau-2026.webp",
     "coverAlt": "Red carpet media lights representing global celebrity speculation",
     "homepageImagePosition": "50% 34%",
     "content": [
-      "Katy Perry and Justin Trudeau became one of the most unexpected public pairings of the post-pandemic celebrity era because the story crossed two usually separate worlds. One is pop entertainment: stadium tours, red carpets, fan culture and global music media. The other is political celebrity: a former prime minister moving from office into private/public life while remaining instantly recognizable.",
-      "As of September 2, 2026, the careful way to describe the Katy Perry Justin Trudeau relationship is this: they were first publicly linked in reliable reporting after a Montreal dinner in July 2025, were later seen together at major public events, and by 2026 were being described by established outlets as a public couple. Trudeau should not be described as Canada's current prime minister. He left office in March 2025, when Mark Carney became prime minister.",
-      "The old 'spark speculation' frame is now incomplete. Early speculation was real, but the story did not stay there. What matters now is separating confirmed public facts from reliable reporting and leaving private life private. PRESDA is not treating unsourced claims about marriage, engagement, pregnancy, breakups, private conversations or family reactions as fact.",
+      "In July 2025, the Associated Press reported that Katy Perry and former Canadian prime minister Justin Trudeau had dinner together in Montreal. The dinner established where they had been seen together. It could not establish when they began dating.",
+      "Perry later spoke in an interview about falling in love with Trudeau. Her account answers a question that photographs alone could not. [Elle on Perry’s interview](https://www.elle.com/culture/celebrities/a73595883/katy-perry-justin-trudeau-manifested-love-story-interview/)",
+      "Trudeau had already left office when the Montreal dinner made headlines. Mark Carney succeeded him as prime minister in March 2025.",
       "For more PRESDA coverage of fame, media and public identity, read our [Paparazzi coverage](/category/paparazzi/), [Lifestyle coverage](/category/lifestyle/) and the culture profile [Keanu Reeves kindness and generosity](/articles/keanu-reeves-kindness-powerful/).",
       "## Who Is Katy Perry?",
       "Katy Perry is a global pop artist, television personality and entertainment figure whose career has been built on large-scale hooks, visual reinvention and highly recognizable pop imagery. Her breakthrough era turned songs such as 'I Kissed a Girl,' 'Teenage Dream,' 'Firework' and 'Roar' into international hits, and her public image has long mixed theatrical performance with mainstream celebrity visibility.",
@@ -29640,6 +29640,7 @@ export const articles: Article[] = [
       "url": "/category/paparazzi/"
     },
     "references": [
+      {"name":"Elle on Perry’s interview","url":"https://www.elle.com/culture/celebrities/a73595883/katy-perry-justin-trudeau-manifested-love-story-interview/"},
       {
         "name": "AP: Katy Perry and Orlando Bloom split after years together",
         "url": "https://apnews.com/article/katy-perry-orlando-bloom-split-6be19e77e36b94a7a5d0ee4ad51f8059"
@@ -31356,30 +31357,30 @@ export const articles: Article[] = [
   {
     "id": "013",
     "slug": "keanu-reeves-kindness-powerful",
-    "title": "Keanu Reeves Kindness: Why His Generosity Is So Loved",
-    "seoTitle": "Keanu Reeves Kindness: Generosity, Charity and Acts of Kindness",
-    "metaDescription": "Why is Keanu Reeves loved? A careful look at his kindness, generosity, charity work and documented acts of appreciation without repeating viral myths.",
+    "title": "Keanu Reeves and the charity auction for Camp Rainbow Gold",
+    "seoTitle": "Keanu Reeves and the charity auction for Camp Rainbow Gold",
+    "metaDescription": "Keanu Reeves offered a video call for a charity auction. What that fundraiser and Stand Up To Cancer’s records tell us about his public work.",
     "headlineHighlights": {
       "red": "Keanu Reeves",
-      "gold": "Kindness"
+      "gold": "Camp Rainbow Gold"
     },
-    "excerpt": "Keanu Reeves is loved not only for his films, but for a public reputation built around humility, generosity, charity support and carefully documented acts of kindness.",
+    "excerpt": "Keanu Reeves offered a video call for a charity auction. What that fundraiser and Stand Up To Cancer’s records tell us about his public work.",
     "category": "Paparazzi",
     "date": "2026-05-16",
-    "lastUpdated": "2026-09-02",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/keanu-reeves-kindness-and-generosity-hospital.png",
     "coverAlt": "Editorial illustration of Keanu Reeves visiting a smiling child in a hospital room, representing kindness and generosity",
     "content": [
-      "Keanu Reeves has become one of Hollywood's most loved figures for a reason that goes beyond box office success. Search interest around Keanu Reeves kindness, Keanu Reeves generosity and why Keanu Reeves is loved points to a public fascination with something quieter than fame: the idea that a global movie star can remain grounded, careful and generous without turning every good deed into a campaign.",
-      "That reputation is powerful, but it also requires care. Reeves is the subject of countless viral stories, and not all of them are equally verified. The most honest way to understand his kindness is to separate documented charitable actions and well-sourced gestures from internet myths that have grown around his image.",
+      "In 2020, Keanu Reeves offered 15 minutes of his time on Zoom to help Camp Rainbow Gold, an Idaho charity supporting children with cancer. A bidder could buy the conversation, with the proceeds going to the charity. [Global News on the auction](https://globalnews.ca/news/7072114/keanu-reeves-zoom-auction-cancer-charity/)",
+      "The distinction between giving time and giving money matters here. The price someone pays to speak with an actor tells us nothing about how much of his own income he gives away.",
       "## Why Keanu Reeves Is Loved",
       "Reeves is loved because his public image feels unusually restrained. He has led major franchises, from The Matrix to John Wick, while maintaining a reputation for privacy, humility and respect toward collaborators and fans. Time's 2019 coverage of his internet popularity tied the affection around him to a long pattern of candid public moments, fan encounters and an apparent lack of celebrity entitlement.",
       "That matters in modern celebrity culture. Audiences are used to polished charity announcements, sponsored authenticity and carefully managed social feeds. Reeves often appears different because many of the stories attached to him involve small-scale behavior: waiting in line, thanking crew members, giving attention to fans or supporting causes without making himself the headline.",
       "## Documented Charity Work",
       "The strongest verified charity record around Reeves involves cancer-related causes. Stand Up To Cancer listed Keanu Reeves among the notable film, TV, music and sports figures who appeared in its 2008 campaign materials supporting cancer research fundraising. That is a clear official record of his participation in a major cancer-research initiative.",
       "Reeves has also been repeatedly linked to private support for children's hospitals and cancer research. Because some reporting depends on an older Ladies' Home Journal interview that is not easily available online, PRESDA treats the private-foundation claim carefully: it is widely reported, but exact donation totals should not be repeated unless supported by primary documentation.",
-      "A more directly documented charity example came in 2020, when Reeves donated a 15-minute Zoom call for Camp Rainbow Gold, an Idaho-based children's cancer charity. Local reporting from KTVB and Global News covered the auction as part of the charity's Shine for Camp fundraiser.",
+      "Camp Rainbow Gold offered the call as one lot in its Shine for Camp fundraiser. A total for the whole event would include bids on other items.",
       "## Keanu Reeves Generosity Toward Film Crews",
       "One of the best-sourced examples of Keanu Reeves generosity is the John Wick: Chapter 4 wrap gift story. Vanity Fair reported in October 2021 that Reeves gave personalized Rolex Submariner watches to the film's core stunt team after production, a gesture that became widely shared because it recognized the people whose physical work helps make the franchise possible.",
       "The reason this story resonated is not only the price of the watches. It fit an existing perception of Reeves as someone who respects crews and stunt performers. In action filmmaking, where the star's image depends on a large team of coordinators, doubles, trainers and technicians, public appreciation for that labor carries symbolic weight.",

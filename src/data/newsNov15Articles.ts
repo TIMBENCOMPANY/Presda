@@ -28239,22 +28239,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "506",
     "slug": "kindertransport-trains-saved-10000-children",
-    "title": "KINDERTRANSPORT: THE TRAINS THAT SAVED 10,000 CHILDREN",
+    "title": "How the Kindertransport brought nearly 10,000 children to Britain",
     "seoTitle": "Kindertransport: how nearly 10,000 children escaped Nazi rule",
     "metaDescription": "How the Kindertransport worked, who organised the rescue, why parents stayed behind and what happened to children after reaching Britain.",
     "excerpt": "How the Kindertransport worked, who organised the rescue, why parents stayed behind and what happened to children after reaching Britain.",
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-18",
-    "lastUpdated": "2026-11-18",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/kindertransport-trains-saved-10000-children.jpg",
     "coverAlt": "Editorial reconstruction of children and families at a railway departure associated with the Kindertransport",
     "headlineHighlights": {
-      "red": "KINDERTRANSPORT",
-      "gold": "10,000 CHILDREN"
+      "red": "Kindertransport",
+      "gold": "nearly 10,000 children"
     },
     "tags": [
       "KINDERTRANSPORT",
