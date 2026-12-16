@@ -99,4 +99,3 @@ function run(out) {
 }
 if (require.main === module) run(process.argv[2])
 module.exports = { values, evaluate }
-
