@@ -9,7 +9,7 @@
     "reviewedAt": "2026-10-07",
     "terminologyChecked": true
   },
-  "title": "DE LA IA A LA SI: POR QUÉ LA «SUPERINTELIGENCIA» ESTÁ DE REPENTE EN TODAS PARTES",
+  "title": "Por qué la orden ejecutiva de Trump propone el término «superinteligencia»",
   "excerpt": "El decreto de Trump, el plan SpaceXSI de Musk y el auge de los dominios .si de Eslovenia, con las diferencias entre publicidad, AGI y superinteligencia.",
   "seoTitle": "De IA a SI: Trump, Musk y la superinteligencia",
   "description": "El decreto de Trump, el plan SpaceXSI de Musk y el auge de los dominios .si de Eslovenia, con las diferencias entre publicidad, AGI y superinteligencia.",
@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-06",
-  "updatedAt": "2026-10-06",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ai-to-si-trump-musk.png",
     "alt": "Ilustración editorial generada por IA de Donald Trump y Elon Musk en un anuncio de temática espacial, no una fotografía de un acto documentado"
@@ -155,5 +155,9 @@
       "question": "¿Trump eligió SI por Eslovenia?",
       "answer": "No hay pruebas verificadas de ese motivo ni de un beneficio financiero ligado a los dominios. El sufijo y el lugar de nacimiento de Melania Trump son hechos distintos."
     }
-  ]
+  ],
+  "headlineHighlights": {
+    "red": "Trump",
+    "gold": "superinteligencia"
+  }
 }

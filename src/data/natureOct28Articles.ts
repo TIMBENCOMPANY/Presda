@@ -98,22 +98,22 @@ export const natureOct28Articles: Article[] = [
   {
     "id": "349",
     "slug": "frogs-freeze-come-back-to-life-science",
-    "title": "The Frogs That Freeze and Come Back to Life",
+    "title": "How wood frogs survive freezing in winter",
     "seoTitle": "How Wood Frogs Survive Freezing: The Science Explained",
     "metaDescription": "Wood frogs survive ice in their bodies through extraordinary winter adaptations. Explore glucose, urea, Alaskan research and the limits of freeze tolerance.",
     "excerpt": "Wood frogs survive ice in their bodies through extraordinary winter adaptations. Explore glucose, urea, Alaskan research and the limits of freeze tolerance.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-10-29",
-    "lastUpdated": "2026-10-29",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
     "coverImage": "/articles/freeze-tolerant-frog-winter-editorial-illustration.webp",
     "coverAlt": "Editorial illustration of a frost-covered frog in a winter landscape",
     "headlineHighlights": {
-      "red": "Frogs",
-      "gold": "Life"
+      "red": "wood frogs",
+      "gold": "freezing"
     },
     "tags": [
       "Wood frog",

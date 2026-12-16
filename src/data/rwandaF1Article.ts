@@ -2,22 +2,22 @@ import type { Article } from "@/data/articles";
 export const rwandaF1Article: Article = {
   "id": "261",
   "slug": "formula-1-returns-africa-rwanda-deal",
-  "title": "FORMULA 1 RETURNS TO AFRICA WITH HISTORIC RWANDA DEAL",
+  "title": "Formula 1 signs ten-year deal for a Grand Prix in Rwanda",
   "seoTitle": "Rwanda F1 Deal: Circuit Plans and Early-2030s Debut",
   "metaDescription": "Formula 1 confirms a ten-year Rwanda agreement. Explore Bugesera’s proposed circuit, Africa’s racing history and the questions beyond the announcement.",
   "excerpt": "Formula 1 confirms a ten-year Rwanda agreement. Explore Bugesera’s proposed circuit, Africa’s racing history and the questions beyond the announcement.",
   "category": "Sport",
   "schemaType": "NewsArticle",
   "date": "2026-10-14",
-  "lastUpdated": "2026-10-14",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "6 min read",
   "coverImage": "/articles/rwanda-f1-hero.png",
   "coverAlt": "AI-generated editorial illustration of an imagined race in Rwanda, not a real circuit photograph or approved design.",
   "headlineHighlights": {
-    "red": "FORMULA 1",
-    "gold": "RWANDA"
+    "red": "Formula 1",
+    "gold": "Rwanda"
   },
   "tags": [
     "Formula 1",

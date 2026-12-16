@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const frbRecordArticle: Article = {
   "id": "216",
   "slug": "frb-20240304b-ten-billion-year-signal-cosmic-record",
-  "title": "A SIGNAL FROM 10 BILLION YEARS AGO: A COSMIC RECORD",
+  "title": "Astronomers trace radio burst FRB 20240304B to a galaxy over 10 billion years in the past",
   "seoTitle": "FRB 20240304B: A Signal from Over 10 Billion Years Ago",
   "metaDescription": "MeerKAT detected the burst. Webb found its galaxy. A record redshift opens a window on cosmic history, while the source of the flash remains uncertain.",
   "excerpt": "MeerKAT detected the burst. Webb found its galaxy. A record redshift opens a window on cosmic history, while the source of the flash remains uncertain.",
   "category": "Science",
   "schemaType": "NewsArticle",
   "date": "2026-10-09",
-  "lastUpdated": "2026-10-09",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "8 min read",
   "headlineHighlights": {
-    "red": "10 BILLION YEARS",
-    "gold": "A COSMIC RECORD"
+    "red": "FRB 20240304B",
+    "gold": "10 billion years"
   },
   "coverImage": "/articles/frb-distant-universe-radio-observatory.png",
   "coverAlt": "AI-generated conceptual illustration of a radio observatory beneath a star-filled sky, with a scientist on the right and an imagined signal path, not a photograph of the FRB discovery",

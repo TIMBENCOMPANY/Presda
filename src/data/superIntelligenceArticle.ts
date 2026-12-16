@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const superIntelligenceArticle: Article = {
   "id": "199",
   "slug": "from-ai-to-si-super-intelligence-trump-musk",
-  "title": "FROM AI TO SI: WHY ‘SUPER INTELLIGENCE’ IS SUDDENLY EVERYWHERE",
+  "title": "Why Trump’s executive order calls for the term “super intelligence”",
   "seoTitle": "From AI to SI: Trump, Musk and Super Intelligence",
   "metaDescription": "Trump’s SI naming order, Musk’s SpaceXSI plan and Slovenia’s domain boom explained, with the crucial distinction between branding, AGI and superintelligence.",
   "excerpt": "Trump’s SI naming order, Musk’s SpaceXSI plan and Slovenia’s domain boom explained, with the crucial distinction between branding, AGI and superintelligence.",
   "category": "AI",
   "schemaType": "NewsArticle",
   "date": "2026-10-06",
-  "lastUpdated": "2026-10-06",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "5 min read",
   "headlineHighlights": {
-    "red": "FROM AI TO SI",
-    "gold": "SUPER INTELLIGENCE"
+    "red": "Trump",
+    "gold": "super intelligence"
   },
   "coverImage": "/articles/ai-to-si-trump-musk.png",
   "coverAlt": "AI-generated editorial illustration of Donald Trump and Elon Musk at a space-themed announcement, not a photograph of a documented event",

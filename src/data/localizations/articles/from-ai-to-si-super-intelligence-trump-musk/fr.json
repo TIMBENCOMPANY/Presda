@@ -9,7 +9,7 @@
     "reviewedAt": "2026-10-07",
     "terminologyChecked": true
   },
-  "title": "DE L’IA À LA SI : POURQUOI LA « SUPER INTELLIGENCE » EST SOUDAIN PARTOUT",
+  "title": "Pourquoi le décret de Trump préconise le terme « superintelligence »",
   "excerpt": "Le décret de Trump, le projet SpaceXSI de Musk et la ruée sur les domaines slovènes .si, en distinguant communication politique, AGI et superintelligence.",
   "seoTitle": "De l’IA à la SI : Trump, Musk et la superintelligence",
   "description": "Le décret de Trump, le projet SpaceXSI de Musk et la ruée sur les domaines slovènes .si, en distinguant communication politique, AGI et superintelligence.",
@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-06",
-  "updatedAt": "2026-10-06",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ai-to-si-trump-musk.png",
     "alt": "Illustration éditoriale générée par IA montrant Donald Trump et Elon Musk lors d’une annonce sur le thème spatial, sans représenter une photographie d’un événement documenté"
@@ -155,5 +155,9 @@
       "question": "Trump a-t-il choisi SI à cause de la Slovénie ?",
       "answer": "Aucune preuve vérifiée n’établit ce motif ou un avantage financier lié aux domaines. Le suffixe et le lieu de naissance de Melania Trump sont des faits distincts."
     }
-  ]
+  ],
+  "headlineHighlights": {
+    "red": "Trump",
+    "gold": "superintelligence"
+  }
 }
