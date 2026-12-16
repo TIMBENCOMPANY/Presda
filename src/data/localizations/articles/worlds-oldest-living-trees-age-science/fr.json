@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-27",
-  "updatedAt": "2026-10-27",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ancient-tree-roots-longevity-ai-editorial.webp",
     "alt": "Illustration IA d’un vieil arbre aux racines étendues dans une place historique"
@@ -77,7 +77,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Dans le parc national suédois de Fulufjället, Old Tjikko est un épicéa associé à une histoire clonale d’environ 9 550 ans. Le parc distingue explicitement cette histoire du tronc visible, âgé de quelques centaines d’années seulement. Des branches peuvent s’enraciner et maintenir la continuité lorsque la partie aérienne change. Présenter le tronc actuel comme vieux de 9 550 ans masque précisément la biologie la plus intéressante. [Source: www.sverigesnationalparker.se](https://www.sverigesnationalparker.se/upptack-nationalparkerna/fulufjallets-nationalpark/att-gora-i-parken/sevardheter/old-tjikko)"
+      "text": "Dans le parc national suédois de Fulufjället, Old Tjikko est un épicéa associé à une histoire clonale d’environ 9 550 ans. Le parc distingue explicitement cette histoire du tronc visible, âgé de quelques centaines d’années seulement. Des branches peuvent s’enraciner et maintenir la continuité lorsque la partie aérienne change. Présenter le tronc actuel comme vieux de 9 550 ans masque précisément la biologie la plus intéressante. [Parcs nationaux de Suède · L’arbre Old Tjikko](https://www.sverigesnationalparker.se/upptack-nationalparkerna/fulufjallets-nationalpark/att-gora-i-parken/sevardheter/old-tjikko)"
     },
     {
       "type": "paragraph",
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les estimations de l’âge de Pando varient fortement. Plutôt que de transformer une estimation discutée en record établi, mieux vaut comprendre son problème de survie. Les recommandations de restauration de la Western Aspen Alliance examinent la difficulté de remplacer les tiges vieillissantes lorsque les herbivores freinent les jeunes pousses. Une continuité ancienne dépend encore de la régénération actuelle. [Source: nrfirescience.org](https://nrfirescience.org/sites/default/files/2022-12/WAA_Brief4_Pando_V2_2021_final.pdf)"
+      "text": "Les estimations de l’âge de Pando varient fortement. Plutôt que de transformer une estimation discutée en record établi, mieux vaut comprendre son problème de survie. Les recommandations de restauration de la Western Aspen Alliance examinent la difficulté de remplacer les tiges vieillissantes lorsque les herbivores freinent les jeunes pousses. Une continuité ancienne dépend encore de la régénération actuelle. [Université d’État de l’Utah · Restauration de Pando](https://nrfirescience.org/sites/default/files/2022-12/WAA_Brief4_Pando_V2_2021_final.pdf)"
     },
     {
       "type": "heading",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les affirmations concernant les alerces particulièrement anciens du Chili exigent également de la prudence. Le service chilien de l’agriculture et de l’élevage indique que le Gran Abuelo pourrait dépasser 5 400 ans. Cette formulation conditionnelle doit le rester, surtout face aux records fondés sur les cernes. Un candidat peut avoir une grande importance scientifique sans détenir un record incontesté. [Source: www.sag.gob.cl](https://www.sag.gob.cl/sites/default/files/ALERCE.pdf)"
+      "text": "Les affirmations concernant les alerces particulièrement anciens du Chili exigent également de la prudence. Le service chilien de l’agriculture et de l’élevage indique que le Gran Abuelo pourrait dépasser 5 400 ans. Cette formulation conditionnelle doit le rester, surtout face aux records fondés sur les cernes. Un candidat peut avoir une grande importance scientifique sans détenir un record incontesté. [SAG Chile · Fiche de l’alerce](https://www.sag.gob.cl/sites/default/files/ALERCE.pdf)"
     },
     {
       "type": "heading",
@@ -142,7 +142,7 @@
       "url": "https://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fseprd532455.pdf"
     },
     {
-      "label": "Source: www.sverigesnationalparker.se",
+      "label": "Parcs nationaux de Suède · L’arbre Old Tjikko",
       "url": "https://www.sverigesnationalparker.se/upptack-nationalparkerna/fulufjallets-nationalpark/att-gora-i-parken/sevardheter/old-tjikko"
     },
     {
@@ -150,7 +150,7 @@
       "url": "https://www.fs.usda.gov/NFGEL/documents/publications/DeWoody_etal_pando_2008.pdf"
     },
     {
-      "label": "Source: nrfirescience.org",
+      "label": "Université d’État de l’Utah · Restauration de Pando",
       "url": "https://nrfirescience.org/sites/default/files/2022-12/WAA_Brief4_Pando_V2_2021_final.pdf"
     },
     {
@@ -158,7 +158,7 @@
       "url": "https://www.nps.gov/yose/learn/nature/sequoia-research.htm"
     },
     {
-      "label": "Source: www.sag.gob.cl",
+      "label": "SAG Chile · Fiche de l’alerce",
       "url": "https://www.sag.gob.cl/sites/default/files/ALERCE.pdf"
     },
     {

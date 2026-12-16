@@ -75,11 +75,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Un análisis reciente del archivo SETI de Ohio sitúa la frecuencia cerca de 1420,726 MHz, próxima a la línea de 21 centímetros del hidrógeno neutro. La estrechez atrajo la atención de SETI, pero una frecuencia protegida y un perfil compatible con el haz no identifican al emisor. Ningún transmisor terrestre ha sido confirmado. [Fuente: phl.upr.edu](https://phl.upr.edu/wow/data)"
+      "text": "Un análisis reciente del archivo SETI de Ohio sitúa la frecuencia cerca de 1420,726 MHz, próxima a la línea de 21 centímetros del hidrógeno neutro. La estrechez atrajo la atención de SETI, pero una frecuencia protegida y un perfil compatible con el haz no identifican al emisor. Ningún transmisor terrestre ha sido confirmado. [Arecibo Wow! · Datos del proyecto](https://phl.upr.edu/wow/data)"
     },
     {
       "type": "paragraph",
-      "text": "Un equipo de Arecibo propuso que un destello transitorio pudo intensificar brevemente la emisión de hidrógeno interestelar frío. Sus comparaciones aportan un mecanismo natural posible. Quedan por identificar la nube o el destello del episodio de 1977. [Fuente: arxiv.org](https://arxiv.org/abs/2408.08513)"
+      "text": "Un equipo de Arecibo propuso que un destello transitorio pudo intensificar brevemente la emisión de hidrógeno interestelar frío. Sus comparaciones aportan un mecanismo natural posible. Quedan por identificar la nube o el destello del episodio de 1977. [Arecibo Wow! · Hipótesis del hidrógeno](https://arxiv.org/abs/2408.08513)"
     },
     {
       "type": "heading",
@@ -95,7 +95,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las búsquedas posteriores no han confirmado una repetición. Un modelo puede mostrar que un emisor intermitente pasaría inadvertido, según sus supuestos. Una nueva observación con instrumentos independientes, posición precisa y detalle espectral ayudaría a distinguir interferencia, un fenómeno astrofísico y una fuente tecnológica. [Fuente: academic.oup.com](https://academic.oup.com/mnras/article/515/1/1122/6631556)"
+      "text": "Las búsquedas posteriores no han confirmado una repetición. Un modelo puede mostrar que un emisor intermitente pasaría inadvertido, según sus supuestos. Una nueva observación con instrumentos independientes, posición precisa y detalle espectral ayudaría a distinguir interferencia, un fenómeno astrofísico y una fuente tecnológica. [MNRAS · Análisis de seguimiento de la señal](https://academic.oup.com/mnras/article/515/1/1122/6631556)"
     },
     {
       "type": "heading",
@@ -132,15 +132,15 @@
       "url": "https://www.bigear.org/Wow30th/wow30th.htm"
     },
     {
-      "label": "Fuente: phl.upr.edu",
+      "label": "Arecibo Wow! · Datos del proyecto",
       "url": "https://phl.upr.edu/wow/data"
     },
     {
-      "label": "Fuente: arxiv.org",
+      "label": "Arecibo Wow! · Hipótesis del hidrógeno",
       "url": "https://arxiv.org/abs/2408.08513"
     },
     {
-      "label": "Fuente: academic.oup.com",
+      "label": "MNRAS · Análisis de seguimiento de la señal",
       "url": "https://academic.oup.com/mnras/article/515/1/1122/6631556"
     },
     {

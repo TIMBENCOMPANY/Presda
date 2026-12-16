@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-31",
-  "updatedAt": "2026-10-31",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/youtube-history-three-founders-online-video-editorial.webp",
     "alt": "Scène éditoriale montrant YouTube sur un ordinateur, près d’un appareil photo, d’un casque et d’une tasse rouge."
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Chad Hurley, Steve Chen et Jawed Karim ont fondé YouTube en 2005 après avoir travaillé chez PayPal. Dans le récit rétrospectif de Sequoia, Chen rappelle les incertitudes entourant la diffusion vidéo sur un Web où le haut débit émergeait. Ces trois noms comptent : derrière une marque unique, des collaborateurs affrontaient un problème concret de conception et d’ingénierie. [Source: sequoiacap.com](https://sequoiacap.com/podcast/crucible-moments-youtube)"
+      "text": "Chad Hurley, Steve Chen et Jawed Karim ont fondé YouTube en 2005 après avoir travaillé chez PayPal. Dans le récit rétrospectif de Sequoia, Chen rappelle les incertitudes entourant la diffusion vidéo sur un Web où le haut débit émergeait. Ces trois noms comptent : derrière une marque unique, des collaborateurs affrontaient un problème concret de conception et d’ingénierie. [Sequoia Capital · YouTube vu par son cofondateur Steve Chen](https://sequoiacap.com/podcast/crucible-moments-youtube)"
     },
     {
       "type": "paragraph",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le 9 octobre 2006, Google annonce un accord pour acheter YouTube pour 1,65 milliard de dollars en actions. Le communiqué original, conservé dans un dépôt auprès de la SEC, prévoit le maintien de l’identité du service. Cette date correspond à l’annonce de l’accord, pas à l’achèvement de toutes les démarches juridiques. L’enjeu est l’association d’une communauté vidéo en croissance avec un groupe technologique bien plus vaste. [Source: www.sec.gov](https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm)"
+      "text": "Le 9 octobre 2006, Google annonce un accord pour acheter YouTube pour 1,65 milliard de dollars en actions. Le communiqué original, conservé dans un dépôt auprès de la SEC, prévoit le maintien de l’identité du service. Cette date correspond à l’annonce de l’accord, pas à l’achèvement de toutes les démarches juridiques. L’enjeu est l’association d’une communauté vidéo en croissance avec un groupe technologique bien plus vaste. [SEC · Annonce de l’acquisition par Google](https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm)"
     },
     {
       "type": "heading",
@@ -106,7 +106,7 @@
       "url": "https://blog.youtube/news-and-events/youtube-receives-35m-in-funding-from/"
     },
     {
-      "label": "Source: sequoiacap.com",
+      "label": "Sequoia Capital · YouTube vu par son cofondateur Steve Chen",
       "url": "https://sequoiacap.com/podcast/crucible-moments-youtube"
     },
     {
@@ -118,7 +118,7 @@
       "url": "https://blog.youtube/news-and-events/celebrating-10-years-of-youtube/"
     },
     {
-      "label": "Source: www.sec.gov",
+      "label": "SEC · Annonce de l’acquisition par Google",
       "url": "https://www.sec.gov/Archives/edgar/data/1288776/000119312506206884/dex991.htm"
     },
     {

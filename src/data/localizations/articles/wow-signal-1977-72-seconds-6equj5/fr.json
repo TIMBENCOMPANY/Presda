@@ -75,11 +75,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Une analyse récente des archives du programme SETI de l’Ohio situe la fréquence près de 1420,726 MHz, à proximité de la raie de 21 centimètres de l’hydrogène neutre. La faible largeur a intéressé le SETI. Une fréquence protégée et un profil compatible avec le faisceau ne suffisent toutefois pas à identifier la source. Aucun émetteur terrestre n’a été confirmé. [Source: phl.upr.edu](https://phl.upr.edu/wow/data)"
+      "text": "Une analyse récente des archives du programme SETI de l’Ohio situe la fréquence près de 1420,726 MHz, à proximité de la raie de 21 centimètres de l’hydrogène neutre. La faible largeur a intéressé le SETI. Une fréquence protégée et un profil compatible avec le faisceau ne suffisent toutefois pas à identifier la source. Aucun émetteur terrestre n’a été confirmé. [Arecibo Wow! · Données du projet](https://phl.upr.edu/wow/data)"
     },
     {
       "type": "paragraph",
-      "text": "Une équipe d’Arecibo propose qu’un sursaut ait brièvement amplifié l’émission d’un nuage d’hydrogène froid. La comparaison avec les archives fournit un mécanisme naturel possible. Le nuage et le sursaut de 1977 restent à identifier. [Source: arxiv.org](https://arxiv.org/abs/2408.08513)"
+      "text": "Une équipe d’Arecibo propose qu’un sursaut ait brièvement amplifié l’émission d’un nuage d’hydrogène froid. La comparaison avec les archives fournit un mécanisme naturel possible. Le nuage et le sursaut de 1977 restent à identifier. [Arecibo Wow! · Hypothèse de l’hydrogène](https://arxiv.org/abs/2408.08513)"
     },
     {
       "type": "heading",
@@ -95,7 +95,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les recherches ultérieures n’ont donné aucune répétition confirmée. Un modèle peut montrer qu’un émetteur intermittent passerait parfois inaperçu, selon les hypothèses retenues. Une nouvelle détection par des instruments indépendants, avec une position précise et un spectre détaillé, aiderait à départager interférences, événement astrophysique et source technologique. [Source: academic.oup.com](https://academic.oup.com/mnras/article/515/1/1122/6631556)"
+      "text": "Les recherches ultérieures n’ont donné aucune répétition confirmée. Un modèle peut montrer qu’un émetteur intermittent passerait parfois inaperçu, selon les hypothèses retenues. Une nouvelle détection par des instruments indépendants, avec une position précise et un spectre détaillé, aiderait à départager interférences, événement astrophysique et source technologique. [MNRAS · Analyse de suivi du signal](https://academic.oup.com/mnras/article/515/1/1122/6631556)"
     },
     {
       "type": "heading",
@@ -132,15 +132,15 @@
       "url": "https://www.bigear.org/Wow30th/wow30th.htm"
     },
     {
-      "label": "Source: phl.upr.edu",
+      "label": "Arecibo Wow! · Données du projet",
       "url": "https://phl.upr.edu/wow/data"
     },
     {
-      "label": "Source: arxiv.org",
+      "label": "Arecibo Wow! · Hypothèse de l’hydrogène",
       "url": "https://arxiv.org/abs/2408.08513"
     },
     {
-      "label": "Source: academic.oup.com",
+      "label": "MNRAS · Analyse de suivi du signal",
       "url": "https://academic.oup.com/mnras/article/515/1/1122/6631556"
     },
     {

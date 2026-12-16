@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-08",
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/xinhua-ubtech-humanoid-news-anchors-ai-editorial-illustration.jpg",
     "alt": "Ilustración generada con IA de dos presentadores humanoides realistas en un estudio de televisión azul.",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Xinhua identifica a Xinyu como la figura de apariencia masculina y a Xinyan como la femenina. Según la agencia, tienen proporciones humanas a tamaño real y el cineasta Zhang Yimou dirigió su diseño visual. UBTECH aporta la robótica; Xinhua, el contexto periodístico y la infraestructura de contenidos. Son funciones distintas. El rostro y el vestuario televisivo describen una interfaz, no demuestran criterio periodístico humano. [Fuente: www.xinhuanet.com](https://www.xinhuanet.com/20261105/9d35255d5c494e729b90e3b5228785c2/c.html)"
+      "text": "Xinhua identifica a Xinyu como la figura de apariencia masculina y a Xinyan como la femenina. Según la agencia, tienen proporciones humanas a tamaño real y el cineasta Zhang Yimou dirigió su diseño visual. UBTECH aporta la robótica; Xinhua, el contexto periodístico y la infraestructura de contenidos. Son funciones distintas. El rostro y el vestuario televisivo describen una interfaz, no demuestran criterio periodístico humano. [Xinhua · Presentación de los nuevos robots](https://www.xinhuanet.com/20261105/9d35255d5c494e729b90e3b5228785c2/c.html)"
     },
     {
       "type": "heading",
@@ -67,11 +67,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Xinhua ya presentó en 2018 lectores virtuales desarrollados con Sogou, basados en presentadores humanos y con emisión sintética en pantalla. Son distintos de los humanoides físicos de 2026, pero impiden describir este lanzamiento como el nacimiento de la presentación informativa con IA. Cambió el soporte; la idea del presentador sintético no nació esta semana. [Fuente: www.voanews.com](https://www.voanews.com/a/debut-of-china-ai-anchor-stirs-up-tech-race-debates/4659554.html)"
+      "text": "Xinhua ya presentó en 2018 lectores virtuales desarrollados con Sogou, basados en presentadores humanos y con emisión sintética en pantalla. Son distintos de los humanoides físicos de 2026, pero impiden describir este lanzamiento como el nacimiento de la presentación informativa con IA. Cambió el soporte; la idea del presentador sintético no nació esta semana. [VOA · Presentadores virtuales de Xinhua y Sogou en 2018](https://www.voanews.com/a/debut-of-china-ai-anchor-stirs-up-tech-race-debates/4659554.html)"
     },
     {
       "type": "paragraph",
-      "text": "También hay precedentes físicos. En junio de 2014, el androide japonés Kodomoroid leyó noticias durante una presentación en Tokio, documentada entonces por AFP y SBS. Eso no hace idénticos a todos los robots posteriores, pero vuelve demasiado amplia la expresión primer robot lector de noticias. La formulación defendible atribuye a Xinhua la prioridad reclamada en su categoría concreta de presentadores biónicos humanoides, sin afirmar una validación independiente de esa prioridad mundial. [Fuente: www.sbs.com.au](https://www.sbs.com.au/news/article/japan-unveils-android-newsreader/ud4kv5coe)"
+      "text": "También hay precedentes físicos. En junio de 2014, el androide japonés Kodomoroid leyó noticias durante una presentación en Tokio, documentada entonces por AFP y SBS. Eso no hace idénticos a todos los robots posteriores, pero vuelve demasiado amplia la expresión primer robot lector de noticias. La formulación defendible atribuye a Xinhua la prioridad reclamada en su categoría concreta de presentadores biónicos humanoides, sin afirmar una validación independiente de esa prioridad mundial. [SBS / AFP · Robot presentador japonés de 2014](https://www.sbs.com.au/news/article/japan-unveils-android-newsreader/ud4kv5coe)"
     },
     {
       "type": "heading",
@@ -79,7 +79,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La agencia nacional somalí también informó del lanzamiento y la colaboración Xinhua–UBTECH. La noticia es un movimiento institucional para situar una máquina física en un papel de presentación. No demuestra que investigara por sí sola, cuestionara a un funcionario o verificara una afirmación disputada. Son funciones periodísticas con otras exigencias. Una actuación convincente puede mostrar una interfaz sin demostrar una redacción autónoma. [Fuente: www.sonna.so](https://www.sonna.so/en/article/China-Unveils-Humanoid-Robot-News-Anchors-at-World-Media-Summit)"
+      "text": "La agencia nacional somalí también informó del lanzamiento y la colaboración Xinhua–UBTECH. La noticia es un movimiento institucional para situar una máquina física en un papel de presentación. No demuestra que investigara por sí sola, cuestionara a un funcionario o verificara una afirmación disputada. Son funciones periodísticas con otras exigencias. Una actuación convincente puede mostrar una interfaz sin demostrar una redacción autónoma. [Agencia Nacional de Noticias de Somalia · Presentación en la Cumbre Mundial de Medios](https://www.sonna.so/en/article/China-Unveils-Humanoid-Robot-News-Anchors-at-World-Media-Summit)"
     },
     {
       "type": "heading",
@@ -108,19 +108,19 @@
       "url": "https://www.news.cn/20261105/477229bb06644a29af7c812edd542e5c/c.html"
     },
     {
-      "label": "Fuente: www.xinhuanet.com",
+      "label": "Xinhua · Presentación de los nuevos robots",
       "url": "https://www.xinhuanet.com/20261105/9d35255d5c494e729b90e3b5228785c2/c.html"
     },
     {
-      "label": "Fuente: www.voanews.com",
+      "label": "VOA · Presentadores virtuales de Xinhua y Sogou en 2018",
       "url": "https://www.voanews.com/a/debut-of-china-ai-anchor-stirs-up-tech-race-debates/4659554.html"
     },
     {
-      "label": "Fuente: www.sbs.com.au",
+      "label": "SBS / AFP · Robot presentador japonés de 2014",
       "url": "https://www.sbs.com.au/news/article/japan-unveils-android-newsreader/ud4kv5coe"
     },
     {
-      "label": "Fuente: www.sonna.so",
+      "label": "Agencia Nacional de Noticias de Somalia · Presentación en la Cumbre Mundial de Medios",
       "url": "https://www.sonna.so/en/article/China-Unveils-Humanoid-Robot-News-Anchors-at-World-Media-Summit"
     }
   ],
