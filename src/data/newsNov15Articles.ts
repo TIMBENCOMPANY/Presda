@@ -14604,7 +14604,7 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "631",
     "slug": "cristiano-ronaldo-pestana-cr7-hotels-paris-project",
-    "title": "Cristiano Ronaldo’s Pestana CR7 Hotels Set Their Sights on Paris",
+    "title": "Pestana Plans a Paris Hotel With Cristiano Ronaldo for 2027",
     "seoTitle": "Cristiano Ronaldo’s CR7 Hotels: The Paris Project",
     "seoTitleAbsolute": true,
     "metaDescription": "Pestana CR7 has five operating hotels and a Paris project planned for 2027. Explore Ronaldo’s partnership, expansion and the verified Austerlitz plans.",
@@ -14612,15 +14612,15 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-11-28",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/cristiano-ronaldo-pestana-cr7-hotels-paris-project.jpg",
     "coverAlt": "AI editorial illustration of Cristiano Ronaldo with an imagined CR7 hotel and Paris skyline",
     "headlineHighlights": {
-      "red": "Cristiano Ronaldo",
-      "gold": "Paris"
+      "red": "Pestana",
+      "gold": "Cristiano Ronaldo"
     },
     "tags": [
       "Cristiano Ronaldo",

@@ -92,21 +92,21 @@ export const newsOct29Articles: Article[] = [
   {
     "id": "352",
     "slug": "cristiano-ronaldo-ballon-dor-all-time-paid-fan-vote",
-    "title": "Cristiano Ronaldo Tops All-Time Ballon d'Or Fan Vote",
+    "title": "Ronaldo’s 2008 Season Tops the Ballon d’Or Fan Vote",
     "seoTitle": "Ronaldo Wins B.O.A.T.: A Paid Fan Vote, Not a New Ballon d'Or",
     "metaDescription": "Ronaldo's 2008 season tops the B.O.A.T. paid public vote. What the result means, how repeat entries worked and why his official Ballon d'Or tally stays five.",
     "excerpt": "Ronaldo's 2008 season tops the B.O.A.T. paid public vote. What the result means, how repeat entries worked and why his official Ballon d'Or tally stays five.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-10-29",
-    "lastUpdated": "2026-10-29",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
     "coverImage": "/articles/cristiano-ronaldo-boat-fan-vote-ai-illustration.webp",
     "coverAlt": "AI illustration of Cristiano Ronaldo holding a golden football trophy amid confetti",
     "headlineHighlights": {
-      "red": "Cristiano Ronaldo",
+      "red": "Ronaldo",
       "gold": "Fan Vote"
     },
     "tags": [
