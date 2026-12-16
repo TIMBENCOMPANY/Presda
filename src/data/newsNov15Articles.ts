@@ -17494,7 +17494,7 @@ export const newsNov15Articles: Article[] = [
       "That preparation is more informative than an invented claim that the skills of a goalkeeper automatically made him a racing driver. He had to learn a different set of signals, hazards and responses. The organiser’s account shows repetition and instruction, the less photogenic parts of changing sports.",
       "## The Panis partnership and a move into prototypes",
       "Barthez returned to Le Mans in 2016 with Panis-Barthez Compétition, the team associated with former Formula One driver Olivier Panis. The ACO’s retrospective describes this move into LMP2, a prototype category, after his earlier Ferrari entry. Panis’s F1 background should not be transferred to Barthez by association. [ACO: 2016 retrospective on Barthez and Panis](https://www.24h-lemans.com/fr/actualites/flashback-2016-cyclisme-football-et-24-heures-du-mans-44825)",
-      "In a Ligier JS P2-Nissan, the 2016 entry finished 12th overall and ninth in LMP2. He returned in 2017 in a Ligier JS P217-Gibson, but that attempt ended in retirement. A non-finish is part of the record too. It illustrates the uncertainty of endurance racing more honestly than selecting only the most flattering result. [ACO, January 8, 2020: three Le Mans appearances](https://www.24h-lemans.com/en/news/24-hours-of-le-mans-fabien-barthezs-hat-trick-of-appearances-53251) [ACO: Fabien Barthez’s Le Mans results](https://www.24h-lemans.com/fr/palmares/pilote/fabien-barthez-322)",
+      "In 2016 the Ligier JS P2-Nissan shared by Barthez finished 12th overall and ninth among LMP2 cars. The two positions describe the same finish. The overall table includes cars from other classes. In 2017 his crew retired in a Ligier JS P217-Gibson. [ACO, January 8, 2020: three Le Mans appearances](https://www.24h-lemans.com/en/news/24-hours-of-le-mans-fabien-barthezs-hat-trick-of-appearances-53251) [ACO: Fabien Barthez’s Le Mans results](https://www.24h-lemans.com/fr/palmares/pilote/fabien-barthez-322)",
       "## What the classifications say about a second sporting life",
       "The progression from a national GT title to Le Mans entries gives this career a clear shape. It does not need to be turned into a narrative of inevitable ascent. A championship, a completed endurance race and a retirement are different experiences, each with its own significance for the competitors and their teams.",
       "The shared element is commitment to another sport’s demands. Barthez could bring the experience of elite competition, but he still had to operate within new machinery, rules and relationships. The documented simulator work and the shared results make that commitment visible in a way that a photograph beside a racing car cannot.",
@@ -18697,7 +18697,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-26",
-    "lastUpdated": "2026-11-26",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -18718,7 +18718,7 @@ export const newsNov15Articles: Article[] = [
       "On November 26, 1965, a Diamant-A rocket launched the satellite A-1, nicknamed Astérix, from Hammaguir in Algeria. France became the third country, after the Soviet Union and the United States, to place a satellite in orbit with its own launcher. The precise achievement was independent launch capability, not being only the third nation to possess a satellite. [CNES: sixty years of French space history](https://cnes.fr/histoire) [CNES: when Diamant launched Astérix, technical and institutional history](https://cnes.fr/actualites/y-50-ans-diamant-lancait-asterix-premier-satellite-francais)",
       "The distinction is the heart of the anniversary. A country can design a satellite yet depend on another country to carry it into orbit. In 1965, France demonstrated that it could supply the launcher as well as the payload. The small object at the top of Diamant represented a much larger industrial and political system beneath it.",
       "## What Astérix was designed to prove",
-      "CNES describes A-1 as a technological capsule built by Matra under a military contract. It did not carry a scientific experiment programme. Its principal job was to demonstrate that Diamant could inject a payload into orbit. The Guiana Space Centre gives its mass as approximately forty-two kilograms, tiny beside many later spacecraft but sufficient for this specific test. [CNES: when Diamant launched Astérix, technical and institutional history](https://cnes.fr/actualites/y-50-ans-diamant-lancait-asterix-premier-satellite-francais) [Guiana Space Centre: Diamant programme](https://centrespatialguyanais.cnes.fr/fr/diamant)",
+      "Matra built the A-1 capsule under a military contract. The Guiana Space Centre gives its mass as 42 kilograms. The payload itself was the test. Putting it in orbit would demonstrate that the Diamant launcher worked, so A-1 carried no programme of scientific experiments. [CNES: when Diamant launched Astérix, technical and institutional history](https://cnes.fr/actualites/y-50-ans-diamant-lancait-asterix-premier-satellite-francais) [Guiana Space Centre: Diamant programme](https://centrespatialguyanais.cnes.fr/fr/diamant)",
       "[[DAY26_603]]",
       "That limited objective should not be confused with a lack of significance. A successful launcher must complete a sequence of propulsion, guidance, staging and payload delivery. Sending even a modest demonstrator to orbit validates capabilities that a ground test or a short upward rocket flight cannot establish on its own. The mission was deliberately about the transport system.",
       "### Reaching space and entering orbit are not the same",
@@ -23894,8 +23894,8 @@ export const newsNov15Articles: Article[] = [
         "answer": "Recent record coverage gives 15.315 metres; Alas Harum’s April project announcement gives 18 metres. The reviewed sources do not establish the reason for that difference, so the article does not invent one."
       },
       {
-        "question": "Was the sculpture newly unveiled on November 21?",
-        "answer": "November 20–21 is the period of recent international coverage. Organiser reports an October 25 public unveiling and August 4 verification; the developer had already announced the project in April."
+        "question": "When did the public unveiling take place?",
+        "answer": "Organiser reported on November 20, 2026 that the sculpture was unveiled on October 25, after verification on August 4. The developer had announced the project on April 11. The November date belongs to the news report."
       },
       {
         "question": "Does the supplied hero show the actual rattan sculpture?",
