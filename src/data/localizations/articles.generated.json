@@ -2281,7 +2281,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-10-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/cancer-research-conceptual-laboratory.png",
       "alt": "رسم تصوري لمختبر مولد بالذكاء الاصطناعي مع شريط وأشكال جزيئية رمزية، وليس صورة خلايا سرطانية حقيقية أو دليلا علاجيا"
@@ -2353,7 +2353,7 @@
       },
       {
         "type": "paragraph",
-        "text": "في بيانات الجمعية نفسها كان البقاء النسبي لسرطان الثدي لدى النساء أكبر من 99% عندما كان موضعيا، مقابل 33% عند الانتشار البعيد. كان القولون والمستقيم 91% مقابل 15%، والرئة والشعب 65% مقابل 10%، والبنكرياس 44% مقابل 3%. الموضعية تعني اقتصار المرض على عضو المنشأ، والبعيدة تعني انتقاله إلى مواقع نائية. لا تتطابق فئات السجل مع كل نظم المراحل السريرية. [الجمعية الأمريكية للسرطان: أرقام 2026، الجدولان 7 و8](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf)"
+        "text": "تُظهر بيانات الجمعية الأمريكية للسرطان عن الحالات المشخّصة بين عامي 2015 و2021 أن معدل البقاء النسبي لخمس سنوات لدى النساء المصابات بسرطان الثدي تجاوز 99% حين اقتصر المرض على الثدي، وبلغ 33% عند انتشاره إلى أعضاء بعيدة. وبلغ المعدلان على الترتيب 91% و15% لسرطان القولون والمستقيم، و65% و10% لسرطان الرئة والشعب الهوائية، و44% و3% لسرطان البنكرياس. وقد تختلف فئات الانتشار في السجل عن المراحل المستخدمة في العيادة. [الجمعية الأمريكية للسرطان: أرقام 2026، الجدولان 7 و8](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf)"
       },
       {
         "type": "paragraph",
@@ -2466,7 +2466,7 @@
     ],
     "sources": [
       {
-        "label": "الجمعية الأمريكية للسرطان: أرقام 2026، الجدولان 7 و8",
+        "label": "الجمعية الأمريكية للسرطان، الجدولان 7 و8 من تقرير 2026",
         "url": "https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf"
       },
       {
@@ -2766,7 +2766,7 @@
     ],
     "sources": [
       {
-        "label": "ACS: cifras del cáncer 2026, tablas 7–8",
+        "label": "Sociedad Americana contra el Cáncer, tablas 7 y 8 del informe de 2026",
         "url": "https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf"
       },
       {
@@ -3066,7 +3066,7 @@
     ],
     "sources": [
       {
-        "label": "ACS : chiffres du cancer 2026, tableaux 7–8",
+        "label": "Société américaine du cancer, tableaux 7 et 8 du rapport 2026",
         "url": "https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf"
       },
       {
@@ -10540,7 +10540,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "اضطراب نقص الانتباه وفرط الحركة، أو ADHD، اضطراب نمائي عصبي يتضمن نمطا مستمرا من ضعف الانتباه و/أو فرط الحركة والاندفاع يؤثر في الحياة اليومية. والدماغ الذي لا يهدأ تعبير مجازي لا تعريف طبي، فبعض الأشخاص يظهرون تململا واضحا، بينما يعاني آخرون أساسا التشتت وصعوبة التنظيم أو بدء المهام. ولا يعني الاضطراب انخفاض الذكاء أو عدم الاكتراث. [المصدر · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nimh.nih.gov (2)](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+        "text": "اضطراب نقص الانتباه وفرط الحركة، أو ADHD، اضطراب نمائي عصبي يتضمن نمطا مستمرا من ضعف الانتباه و/أو فرط الحركة والاندفاع يؤثر في الحياة اليومية. والدماغ الذي لا يهدأ تعبير مجازي لا تعريف طبي، فبعض الأشخاص يظهرون تململا واضحا، بينما يعاني آخرون أساسا التشتت وصعوبة التنظيم أو بدء المهام. ولا يعني الاضطراب انخفاض الذكاء أو عدم الاكتراث. [المصدر · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المعهد الوطني الأمريكي للصحة النفسية، اضطراب نقص الانتباه وفرط الحركة](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
       },
       {
         "type": "heading",
@@ -10548,7 +10548,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تبدأ أعراض الاضطراب في الطفولة، وإن تأخر التعرف إليها سنوات. وقد تتحول الحركة الزائدة عند البالغين إلى تململ داخلي بدل الجري أو التسلق. ويمكن للمواعيد المنسية والمشروعات غير المكتملة والقرارات الاندفاعية وصعوبة إدارة المطالب المتنافسة أن تؤثر في العمل والدراسة والعلاقات. وتختلف الأعراض وتأثيراتها بين الأشخاص ومراحل العمر، ولا يستبعد المظهر الهادئ وجود الاضطراب. [المصدر · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المصدر · www.nimh.nih.gov (2)](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+        "text": "تبدأ أعراض الاضطراب في الطفولة، وإن تأخر التعرف إليها سنوات. وقد تتحول الحركة الزائدة عند البالغين إلى تململ داخلي بدل الجري أو التسلق. ويمكن للمواعيد المنسية والمشروعات غير المكتملة والقرارات الاندفاعية وصعوبة إدارة المطالب المتنافسة أن تؤثر في العمل والدراسة والعلاقات. وتختلف الأعراض وتأثيراتها بين الأشخاص ومراحل العمر، ولا يستبعد المظهر الهادئ وجود الاضطراب. [المصدر · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [المعهد الوطني الأمريكي للصحة النفسية، اضطراب نقص الانتباه وفرط الحركة](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
       },
       {
         "type": "table",
@@ -10587,7 +10587,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تساعد الوظائف التنفيذية على حفظ الأهداف والمعلومات في الذاكرة العاملة وكبح الاستجابة والانتقال بين المهام. وقد تصبح أقل ثباتا في هذا الاضطراب، خاصة مع المهام المتكررة أو ضعيفة التنظيم أو المؤجلة المكافأة. فقد يعرف الشخص المطلوب تماما، لكنه يجد صعوبة في البدء أو ترتيب الخطوات أو تقدير الوقت. وهذه صعوبات وظيفية لا دليل على الكسل. [المصدر · www.nimh.nih.gov (2)](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [المصدر · pubmed.ncbi.nlm.nih.gov (3)](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+        "text": "تساعد الوظائف التنفيذية على حفظ الأهداف والمعلومات في الذاكرة العاملة وكبح الاستجابة والانتقال بين المهام. وقد تصبح أقل ثباتا في هذا الاضطراب، خاصة مع المهام المتكررة أو ضعيفة التنظيم أو المؤجلة المكافأة. فقد يعرف الشخص المطلوب تماما، لكنه يجد صعوبة في البدء أو ترتيب الخطوات أو تقدير الوقت. وهذه صعوبات وظيفية لا دليل على الكسل. [المعهد الوطني الأمريكي للصحة النفسية، اضطراب نقص الانتباه وفرط الحركة](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [المصدر · pubmed.ncbi.nlm.nih.gov (3)](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
       },
       {
         "type": "paragraph",
@@ -10644,7 +10644,7 @@
         "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know"
       },
       {
-        "label": "وصف المرجع بالإنجليزية · NIMH: ADHD, what you need to know",
+        "label": "المعهد الوطني الأمريكي للصحة النفسية، اضطراب نقص الانتباه وفرط الحركة",
         "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"
       },
       {
@@ -10730,7 +10730,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "El trastorno por déficit de atención e hiperactividad, o TDAH, es una condición del neurodesarrollo con inatención y/o hiperactividad e impulsividad persistentes que dificultan la vida diaria. Un cerebro que nunca frena es una metáfora, no una definición: algunas personas muestran inquietud y otras, sobre todo, distracción o desorganización. No equivale a poca inteligencia ni falta de interés. [Fuente · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nimh.nih.gov (2)](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+        "text": "El trastorno por déficit de atención e hiperactividad, o TDAH, es una condición del neurodesarrollo con inatención y/o hiperactividad e impulsividad persistentes que dificultan la vida diaria. Un cerebro que nunca frena es una metáfora, no una definición: algunas personas muestran inquietud y otras, sobre todo, distracción o desorganización. No equivale a poca inteligencia ni falta de interés. [Fuente · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [NIMH, guía sobre el TDAH](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
       },
       {
         "type": "heading",
@@ -10738,7 +10738,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Comienza en la infancia, aunque se reconozca mucho después. En adultos, la hiperactividad puede convertirse en inquietud interna. Citas olvidadas, proyectos inconclusos, decisiones impulsivas y demandas simultáneas pueden afectar trabajo, estudios y relaciones. Los síntomas y su impacto varían entre personas y etapas vitales; una apariencia tranquila no excluye el trastorno. [Fuente · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Fuente · www.nimh.nih.gov (2)](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+        "text": "Comienza en la infancia, aunque se reconozca mucho después. En adultos, la hiperactividad puede convertirse en inquietud interna. Citas olvidadas, proyectos inconclusos, decisiones impulsivas y demandas simultáneas pueden afectar trabajo, estudios y relaciones. Los síntomas y su impacto varían entre personas y etapas vitales; una apariencia tranquila no excluye el trastorno. [Fuente · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [NIMH, guía sobre el TDAH](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
       },
       {
         "type": "table",
@@ -10777,7 +10777,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Las funciones ejecutivas ayudan a mantener metas e información en memoria de trabajo, inhibir respuestas y cambiar de tarea. Pueden resultar menos fiables en el TDAH, especialmente ante actividades repetitivas o poco estructuradas. Entender qué hacer no garantiza poder empezar, ordenar pasos o estimar el tiempo. Son dificultades funcionales, no pereza. [Fuente · www.nimh.nih.gov (2)](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [Fuente · pubmed.ncbi.nlm.nih.gov (3)](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+        "text": "Las funciones ejecutivas ayudan a mantener metas e información en memoria de trabajo, inhibir respuestas y cambiar de tarea. Pueden resultar menos fiables en el TDAH, especialmente ante actividades repetitivas o poco estructuradas. Entender qué hacer no garantiza poder empezar, ordenar pasos o estimar el tiempo. Son dificultades funcionales, no pereza. [NIMH, guía sobre el TDAH](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [Fuente · pubmed.ncbi.nlm.nih.gov (3)](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
       },
       {
         "type": "paragraph",
@@ -10834,7 +10834,7 @@
         "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know"
       },
       {
-        "label": "Referencia en inglés · NIMH: ADHD, what you need to know",
+        "label": "NIMH, guía sobre el TDAH",
         "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"
       },
       {
@@ -10920,7 +10920,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le trouble du déficit de l’attention avec ou sans hyperactivité, ou TDAH, est un trouble neurodéveloppemental associant inattention et/ou hyperactivité et impulsivité persistantes, avec un retentissement quotidien. Le cerveau qui ne ralentit jamais est une métaphore : certaines personnes sont agitées, d’autres surtout distraites ou désorganisées. Le TDAH ne traduit ni une faible intelligence ni un manque d’intérêt. [Source · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nimh.nih.gov (2)](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+        "text": "Le trouble du déficit de l’attention avec ou sans hyperactivité, ou TDAH, est un trouble neurodéveloppemental associant inattention et/ou hyperactivité et impulsivité persistantes, avec un retentissement quotidien. Le cerveau qui ne ralentit jamais est une métaphore : certaines personnes sont agitées, d’autres surtout distraites ou désorganisées. Le TDAH ne traduit ni une faible intelligence ni un manque d’intérêt. [Source · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [NIMH, comprendre le TDAH](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
       },
       {
         "type": "heading",
@@ -10928,7 +10928,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le TDAH débute dans l’enfance, même lorsqu’il est reconnu bien plus tard. Chez l’adulte, l’hyperactivité peut devenir une agitation intérieure. Rendez-vous oubliés, projets inachevés, décisions impulsives et exigences concurrentes peuvent affecter travail, études et relations. Les manifestations varient selon la personne et l’étape de vie ; une apparence calme n’exclut pas le trouble. [Source · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [Source · www.nimh.nih.gov (2)](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
+        "text": "Le TDAH débute dans l’enfance, même lorsqu’il est reconnu bien plus tard. Chez l’adulte, l’hyperactivité peut devenir une agitation intérieure. Rendez-vous oubliés, projets inachevés, décisions impulsives et exigences concurrentes peuvent affecter travail, études et relations. Les manifestations varient selon la personne et l’étape de vie ; une apparence calme n’exclut pas le trouble. [Source · www.nimh.nih.gov (1)](https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know) [NIMH, comprendre le TDAH](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know)"
       },
       {
         "type": "table",
@@ -10967,7 +10967,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les fonctions exécutives permettent de garder un objectif, maintenir des informations en mémoire de travail, inhiber une réponse et changer de tâche. Elles peuvent être moins fiables dans le TDAH, surtout face à une activité répétitive ou peu structurée. Comprendre ce qu’il faut faire ne garantit pas de pouvoir commencer, ordonner les étapes ou estimer le temps. Ce n’est pas de la paresse. [Source · www.nimh.nih.gov (2)](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [Source · pubmed.ncbi.nlm.nih.gov (3)](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
+        "text": "Les fonctions exécutives permettent de garder un objectif, maintenir des informations en mémoire de travail, inhiber une réponse et changer de tâche. Elles peuvent être moins fiables dans le TDAH, surtout face à une activité répétitive ou peu structurée. Comprendre ce qu’il faut faire ne garantit pas de pouvoir commencer, ordonner les étapes ou estimer le temps. Ce n’est pas de la paresse. [NIMH, comprendre le TDAH](https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know) [Source · pubmed.ncbi.nlm.nih.gov (3)](https://pubmed.ncbi.nlm.nih.gov/33549739/)"
       },
       {
         "type": "paragraph",
@@ -11024,7 +11024,7 @@
         "url": "https://www.nimh.nih.gov/health/publications/adhd-what-you-need-to-know"
       },
       {
-        "label": "Référence en anglais · NIMH: ADHD, what you need to know",
+        "label": "NIMH, comprendre le TDAH",
         "url": "https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know"
       },
       {
@@ -18584,7 +18584,7 @@
       },
       {
         "type": "paragraph",
-        "text": "فحصت دراسة من البنك الحيوي البريطاني عام 2022 بيانات 36,678 بالغا في منتصف العمر وأعمار أكبر، ووجدت ارتباطات بين الاستهلاك وقياسات المادة الرمادية والبيضاء. كانت رصدية، فلا تثبت أن كمية محددة سببت تغيرات دماغ شخص معين، وقد تبقى عوامل مربكة. وفي المقابل لا تحول حدود الاستدلال الفردي الكحول إلى علاج لصحة الدماغ. [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+        "text": "فحصت دراسة من البنك الحيوي البريطاني عام 2022 بيانات 36,678 بالغا في منتصف العمر وأعمار أكبر، ووجدت ارتباطات بين الاستهلاك وقياسات المادة الرمادية والبيضاء. كانت رصدية، فلا تثبت أن كمية محددة سببت تغيرات دماغ شخص معين، وقد تبقى عوامل مربكة. وفي المقابل لا تحول حدود الاستدلال الفردي الكحول إلى علاج لصحة الدماغ. [دافييه وزملاؤه، الكحول وحجم الدماغ](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
       },
       {
         "type": "paragraph",
@@ -18621,7 +18621,7 @@
         "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol"
       },
       {
-        "label": "المصدر · pubmed.ncbi.nlm.nih.gov",
+        "label": "دافييه وزملاؤه، الكحول وحجم الدماغ",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35246521/"
       },
       {
@@ -18766,7 +18766,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Un estudio observacional de UK Biobank de 2022 examinó a 36.678 adultos de mediana edad y mayores y encontró asociaciones entre consumo y medidas de materia gris y blanca. No demuestra que una cantidad concreta causara los cambios de un individuo; pueden persistir factores de confusión. Esa limitación tampoco convierte el alcohol en un tratamiento cerebral. [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+        "text": "Un estudio observacional de UK Biobank de 2022 examinó a 36.678 adultos de mediana edad y mayores y encontró asociaciones entre consumo y medidas de materia gris y blanca. No demuestra que una cantidad concreta causara los cambios de un individuo; pueden persistir factores de confusión. Esa limitación tampoco convierte el alcohol en un tratamiento cerebral. [Daviet y colaboradores, alcohol y volumen cerebral](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
       },
       {
         "type": "paragraph",
@@ -18803,7 +18803,7 @@
         "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol"
       },
       {
-        "label": "Fuente · pubmed.ncbi.nlm.nih.gov",
+        "label": "Daviet y colaboradores, alcohol y volumen cerebral",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35246521/"
       },
       {
@@ -18948,7 +18948,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Une étude de 2022 portant sur 36 678 adultes d’âge moyen ou avancé de la UK Biobank a observé des associations entre consommation et mesures de substance grise et blanche. Cette étude observationnelle ne prouve pas qu’une quantité précise a causé les changements d’un individu ; des facteurs confondants peuvent subsister. Cette limite ne transforme pas pour autant l’alcool en traitement cérébral. [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
+        "text": "Une étude de 2022 portant sur 36 678 adultes d’âge moyen ou avancé de la UK Biobank a observé des associations entre consommation et mesures de substance grise et blanche. Cette étude observationnelle ne prouve pas qu’une quantité précise a causé les changements d’un individu ; des facteurs confondants peuvent subsister. Cette limite ne transforme pas pour autant l’alcool en traitement cérébral. [Daviet et coll., alcool et volume cérébral](https://pubmed.ncbi.nlm.nih.gov/35246521/)"
       },
       {
         "type": "paragraph",
@@ -18985,7 +18985,7 @@
         "url": "https://www.who.int/news-room/fact-sheets/detail/alcohol"
       },
       {
-        "label": "Source · pubmed.ncbi.nlm.nih.gov",
+        "label": "Daviet et coll., alcool et volume cérébral",
         "url": "https://pubmed.ncbi.nlm.nih.gov/35246521/"
       },
       {
@@ -62999,7 +62999,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "تقترح دراسة في نيتشر تفسيرا لكيفية مساهمة طفرات مجمع بروتيني ينظم الجينات في السرطان. ويتعلق العمل بتغيرات مرتبطة بمجمع باف، وهي فئة تذكر في نحو 20% من السرطانات البشرية. وحدد الباحثون اعتمادا على بروتين CTCF وتنظيم الحمض النووي قد يوجه البحث الدوائي، دون إثبات إمكان شفاء مريض من خمسة أو فعالية علاج واحد لكل هذه السرطانات. [المصدر · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [المصدر · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+        "text": "تقترح دراسة في نيتشر تفسيرا لكيفية مساهمة طفرات مجمع بروتيني ينظم الجينات في السرطان. ويتعلق العمل بتغيرات مرتبطة بمجمع باف، وهي فئة تذكر في نحو 20% من السرطانات البشرية. وحدد الباحثون اعتمادا على بروتين CTCF وتنظيم الحمض النووي قد يوجه البحث الدوائي، دون إثبات إمكان شفاء مريض من خمسة أو فعالية علاج واحد لكل هذه السرطانات. [وايل كورنيل للطب، الطفرات المرتبطة بالسرطان](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [المصدر · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
       },
       {
         "type": "heading",
@@ -63007,7 +63007,7 @@
       },
       {
         "type": "paragraph",
-        "text": "نشرت الورقة في 28 أكتوبر 2026 بعنوان يصف تشكيل مجمعات SWI/SNF لبنية الكروماتين الثلاثية الأبعاد عبر CTCF والكوهيسين. ويشرح إعلان وايل كورنيل ميديسن مسارا يربط خلل باف بتغير نشاط الجينات. وهذا بحث يدرس الآلية البيولوجية في مرحلة ما قبل التجارب السريرية؛ فرقم 20% يصف انتشار عائلة طفرات، لا نسبة استجابة مسجلة في تجربة علاجية. [المصدر · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [المصدر · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+        "text": "نشرت الورقة في 28 أكتوبر 2026 بعنوان يصف تشكيل مجمعات SWI/SNF لبنية الكروماتين الثلاثية الأبعاد عبر CTCF والكوهيسين. ويشرح إعلان وايل كورنيل ميديسن مسارا يربط خلل باف بتغير نشاط الجينات. وهذا بحث يدرس الآلية البيولوجية في مرحلة ما قبل التجارب السريرية؛ فرقم 20% يصف انتشار عائلة طفرات، لا نسبة استجابة مسجلة في تجربة علاجية. [وايل كورنيل للطب، الطفرات المرتبطة بالسرطان](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [المصدر · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
       },
       {
         "type": "table",
@@ -63054,7 +63054,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يذكر الملخص المؤسسي أن حذف CTCF عكس تأثيرات مرتبطة بالخباثة في نموذج حيواني، وأن حذف الشريكين PBAF وISWI منع تأثيرات طفرات باف. وهذه تجارب ترشح أهدافا بيولوجية، ولا تثبت أن دواء سيحاكي الحذف الجيني بأمان في الإنسان أو يصل إلى كل خلية ورمية أو يحمي الأنسجة السليمة التي تحتاج البروتينات نفسها. [المصدر · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+        "text": "يذكر الملخص المؤسسي أن حذف CTCF عكس تأثيرات مرتبطة بالخباثة في نموذج حيواني، وأن حذف الشريكين PBAF وISWI منع تأثيرات طفرات باف. وهذه تجارب ترشح أهدافا بيولوجية، ولا تثبت أن دواء سيحاكي الحذف الجيني بأمان في الإنسان أو يصل إلى كل خلية ورمية أو يحمي الأنسجة السليمة التي تحتاج البروتينات نفسها. [وايل كورنيل للطب، الطفرات المرتبطة بالسرطان](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
       },
       {
         "type": "subheading",
@@ -63062,7 +63062,7 @@
       },
       {
         "type": "paragraph",
-        "text": "كما درس الفريق بيانات بشرية وأبلغ عن ارتباطات تتفق مع الآلية. لكن ارتباط تغير جزيئي بالنتائج لا يساوي إعطاء علاج عشوائيا وقياس فائدته. وقد يؤثر نوع السرطان والطفرات الأخرى وتاريخ العلاج في التفسير. ولا يعني المسار المشترك أن كل أورام باف ذات اعتماد متطابق أو استجابة بالجرعة نفسها. [المصدر · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+        "text": "كما درس الفريق بيانات بشرية وأبلغ عن ارتباطات تتفق مع الآلية. لكن ارتباط تغير جزيئي بالنتائج لا يساوي إعطاء علاج عشوائيا وقياس فائدته. وقد يؤثر نوع السرطان والطفرات الأخرى وتاريخ العلاج في التفسير. ولا يعني المسار المشترك أن كل أورام باف ذات اعتماد متطابق أو استجابة بالجرعة نفسها. [وايل كورنيل للطب، الطفرات المرتبطة بالسرطان](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
       },
       {
         "type": "heading",
@@ -63083,7 +63083,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · research.weill.cornell.edu",
+        "label": "وايل كورنيل للطب، الطفرات المرتبطة بالسرطان",
         "url": "https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations"
       },
       {
@@ -63161,7 +63161,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Un estudio de Nature propone una explicación de cómo ciertas mutaciones en un complejo regulador de genes favorecen el cáncer. Afecta a alteraciones relacionadas con BAF, una familia descrita en alrededor del 20% de los cánceres humanos. Los investigadores identifican una dependencia de CTCF y la organización del ADN que podría orientar nuevos fármacos. No demuestran curar a uno de cada cinco pacientes ni un tratamiento único eficaz para todos esos tumores. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+        "text": "Un estudio de Nature propone una explicación de cómo ciertas mutaciones en un complejo regulador de genes favorecen el cáncer. Afecta a alteraciones relacionadas con BAF, una familia descrita en alrededor del 20% de los cánceres humanos. Los investigadores identifican una dependencia de CTCF y la organización del ADN que podría orientar nuevos fármacos. No demuestran curar a uno de cada cinco pacientes ni un tratamiento único eficaz para todos esos tumores. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
       },
       {
         "type": "heading",
@@ -63169,7 +63169,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Publicado el 28 de octubre de 2026, el trabajo se titula SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine describe un mecanismo que conecta la disfunción de BAF con cambios de actividad génica. Es investigación mecanística y preclínica. El 20% expresa la frecuencia de una familia de mutaciones, no una tasa de respuesta observada en un ensayo clínico. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+        "text": "Publicado el 28 de octubre de 2026, el trabajo se titula SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine describe un mecanismo que conecta la disfunción de BAF con cambios de actividad génica. Es investigación mecanística y preclínica. El 20% expresa la frecuencia de una familia de mutaciones, no una tasa de respuesta observada en un ensayo clínico. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
       },
       {
         "type": "table",
@@ -63216,7 +63216,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El resumen institucional señala que eliminar CTCF revirtió efectos relacionados con malignidad en un modelo animal. Identifica también PBAF e ISWI como socios cuya eliminación bloqueó efectos de las mutaciones BAF. Son candidatos biológicos, no pruebas de que un fármaco pueda reproducir una eliminación genética con seguridad, alcanzar todas las células tumorales o preservar tejidos sanos que necesitan esas proteínas. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+        "text": "El resumen institucional señala que eliminar CTCF revirtió efectos relacionados con malignidad en un modelo animal. Identifica también PBAF e ISWI como socios cuya eliminación bloqueó efectos de las mutaciones BAF. Son candidatos biológicos, no pruebas de que un fármaco pueda reproducir una eliminación genética con seguridad, alcanzar todas las células tumorales o preservar tejidos sanos que necesitan esas proteínas. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
       },
       {
         "type": "subheading",
@@ -63224,7 +63224,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El equipo examinó datos humanos y describió asociaciones compatibles con el mecanismo. Relacionar una alteración molecular con resultados no equivale a asignar aleatoriamente un tratamiento y medir su beneficio. Importan el tumor, otras mutaciones y tratamientos previos. Una vía compartida no hace idénticas todas las dependencias ni garantiza respuesta a una misma dosis. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+        "text": "El equipo examinó datos humanos y describió asociaciones compatibles con el mecanismo. Relacionar una alteración molecular con resultados no equivale a asignar aleatoriamente un tratamiento y medir su beneficio. Importan el tumor, otras mutaciones y tratamientos previos. Una vía compartida no hace idénticas todas las dependencias ni garantiza respuesta a una misma dosis. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
       },
       {
         "type": "heading",
@@ -63245,7 +63245,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · research.weill.cornell.edu",
+        "label": "Weill Cornell Medicine, mutaciones relacionadas con el cáncer",
         "url": "https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations"
       },
       {
@@ -63323,7 +63323,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Une étude de Nature propose une explication à la façon dont des mutations d’un complexe régulateur des gènes favorisent le cancer. Les altérations liées à BAF seraient présentes dans environ 20 % des cancers humains. Les chercheurs décrivent une dépendance impliquant CTCF et l’organisation de l’ADN, susceptible d’orienter la recherche de médicaments. Ils ne démontrent ni guérison d’un patient sur cinq ni traitement unique efficace dans tous ces cancers. [Source · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Source · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+        "text": "Une étude de Nature propose une explication à la façon dont des mutations d’un complexe régulateur des gènes favorisent le cancer. Les altérations liées à BAF seraient présentes dans environ 20 % des cancers humains. Les chercheurs décrivent une dépendance impliquant CTCF et l’organisation de l’ADN, susceptible d’orienter la recherche de médicaments. Ils ne démontrent ni guérison d’un patient sur cinq ni traitement unique efficace dans tous ces cancers. [Weill Cornell Medicine, mutations liées au cancer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Source · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
       },
       {
         "type": "heading",
@@ -63331,7 +63331,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Publié le 28 octobre 2026, l’article s’intitule SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine décrit un mécanisme reliant le dysfonctionnement de BAF à une activité génétique modifiée. Il s’agit d’une recherche mécanistique et préclinique. Les quelque 20 % mesurent la fréquence d’une famille de mutations, pas un taux de réponse dans un essai clinique. [Source · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Source · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+        "text": "Publié le 28 octobre 2026, l’article s’intitule SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine décrit un mécanisme reliant le dysfonctionnement de BAF à une activité génétique modifiée. Il s’agit d’une recherche mécanistique et préclinique. Les quelque 20 % mesurent la fréquence d’une famille de mutations, pas un taux de réponse dans un essai clinique. [Weill Cornell Medicine, mutations liées au cancer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Source · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
       },
       {
         "type": "table",
@@ -63378,7 +63378,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le compte rendu institutionnel rapporte qu’éliminer CTCF inversait des effets liés à la malignité dans un modèle animal. PBAF et ISWI sont aussi identifiés comme partenaires dont la suppression bloquait des effets des mutations BAF. Cela désigne des cibles biologiques. Ce n’est pas la preuve qu’un médicament reproduirait cette suppression sans danger chez l’humain, atteindrait toutes les cellules tumorales ou épargnerait les tissus sains. [Source · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+        "text": "Le compte rendu institutionnel rapporte qu’éliminer CTCF inversait des effets liés à la malignité dans un modèle animal. PBAF et ISWI sont aussi identifiés comme partenaires dont la suppression bloquait des effets des mutations BAF. Cela désigne des cibles biologiques. Ce n’est pas la preuve qu’un médicament reproduirait cette suppression sans danger chez l’humain, atteindrait toutes les cellules tumorales ou épargnerait les tissus sains. [Weill Cornell Medicine, mutations liées au cancer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
       },
       {
         "type": "subheading",
@@ -63386,7 +63386,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’équipe a aussi étudié des données de patients et rapporté des associations compatibles avec le mécanisme. Une association entre altération moléculaire et devenir n’équivaut pas à un traitement attribué au hasard et évalué. Le type de cancer, les autres mutations et les traitements antérieurs comptent. Une voie commune ne rend pas toutes les tumeurs BAF-mutées identiques ni sensibles à une même dose. [Source · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+        "text": "L’équipe a aussi étudié des données de patients et rapporté des associations compatibles avec le mécanisme. Une association entre altération moléculaire et devenir n’équivaut pas à un traitement attribué au hasard et évalué. Le type de cancer, les autres mutations et les traitements antérieurs comptent. Une voie commune ne rend pas toutes les tumeurs BAF-mutées identiques ni sensibles à une même dose. [Weill Cornell Medicine, mutations liées au cancer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
       },
       {
         "type": "heading",
@@ -63407,7 +63407,7 @@
     ],
     "sources": [
       {
-        "label": "Source · research.weill.cornell.edu",
+        "label": "Weill Cornell Medicine, mutations liées au cancer",
         "url": "https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations"
       },
       {
@@ -86312,7 +86312,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "يتضمن الاضطراب ثنائي القطب نوبات تغير المزاج مع تبدلات في الطاقة والنشاط والنوم والتفكير. وليس مرادفا لتقلب المزاج العادي، ولا يعني وجود شخصيتين. وتمثل النوبات ابتعادا مهما عن الأداء المعتاد للشخص. ومع العلاج والدعم المناسبين يمكن تدبير الأعراض والحفاظ على العلاقات ومتابعة حياة ذات معنى. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "يتضمن الاضطراب ثنائي القطب نوبات تغير المزاج مع تبدلات في الطاقة والنشاط والنوم والتفكير. وليس مرادفا لتقلب المزاج العادي، ولا يعني وجود شخصيتين. وتمثل النوبات ابتعادا مهما عن الأداء المعتاد للشخص. ومع العلاج والدعم المناسبين يمكن تدبير الأعراض والحفاظ على العلاقات ومتابعة حياة ذات معنى. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [منظمة الصحة العالمية، الاضطراب ثنائي القطب](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       },
       {
         "type": "heading",
@@ -86371,7 +86371,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يتطلب النمط الأول تاريخ نوبة هوس واحدة على الأقل، وتشيع النوبات الاكتئابية لكنها ليست شرطا لهذا التشخيص. ويجمع النمط الثاني نوبات هوس خفيف واكتئاب جسيم دون تاريخ هوس. وليس مجرد نسخة بسيطة من الأول، فقد يكون الاكتئاب شديدا. أما اضطراب المزاج الدوري فيصف نمطا آخر طويل الأمد من أعراض متقلبة دون عتبات النوبات الكاملة. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "يتطلب النمط الأول تاريخ نوبة هوس واحدة على الأقل، وتشيع النوبات الاكتئابية لكنها ليست شرطا لهذا التشخيص. ويجمع النمط الثاني نوبات هوس خفيف واكتئاب جسيم دون تاريخ هوس. وليس مجرد نسخة بسيطة من الأول، فقد يكون الاكتئاب شديدا. أما اضطراب المزاج الدوري فيصف نمطا آخر طويل الأمد من أعراض متقلبة دون عتبات النوبات الكاملة. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [منظمة الصحة العالمية، الاضطراب ثنائي القطب](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       },
       {
         "type": "heading",
@@ -86383,7 +86383,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يزيد التاريخ العائلي القابلية مع مساهمة جينات كثيرة لا جين حاسم واحد. ولا تعمل الجينات وحدها، فقد يؤثر الضغط والصدمة واضطراب النوم والمواد في مسار الحالة لدى المستعدين. ولا يعني ذلك أن الشخص تسبب في مرضه. ويوضح مقال [الساعة البيولوجية](/articles/biological-clock-circadian-rhythms/) أهمية النوم والتوقيت دون اختزال الاضطراب في مشكلة نوم. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "يزيد التاريخ العائلي القابلية مع مساهمة جينات كثيرة لا جين حاسم واحد. ولا تعمل الجينات وحدها، فقد يؤثر الضغط والصدمة واضطراب النوم والمواد في مسار الحالة لدى المستعدين. ولا يعني ذلك أن الشخص تسبب في مرضه. ويوضح مقال [الساعة البيولوجية](/articles/biological-clock-circadian-rhythms/) أهمية النوم والتوقيت دون اختزال الاضطراب في مشكلة نوم. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [منظمة الصحة العالمية، الاضطراب ثنائي القطب](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       },
       {
         "type": "heading",
@@ -86403,11 +86403,11 @@
       },
       {
         "type": "paragraph",
-        "text": "قد يشمل العلاج مثبتات المزاج أو مضادات ذهان منتقاة مع تدخلات نفسية واجتماعية. وقد تختلف خطة الهوس الحاد والاكتئاب والوقاية الطويلة. فالليثيوم مثلا يحتاج مراقبة سريرية ومخبرية. ويؤثر الحمل والأدوية الأخرى والحالات الطبية في الوصف. وتُتجنب مضادات الاكتئاب وحدها عموما في النمط الأول لخطر زعزعة الاستقرار، وتناقش التغييرات مع الطبيب المعالج ولا تجرى ذاتيا. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [المصدر · pubmed.ncbi.nlm.nih.gov (6)](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
+        "text": "قد يشمل العلاج مثبتات المزاج أو مضادات ذهان منتقاة مع تدخلات نفسية واجتماعية. وقد تختلف خطة الهوس الحاد والاكتئاب والوقاية الطويلة. فالليثيوم مثلا يحتاج مراقبة سريرية ومخبرية. ويؤثر الحمل والأدوية الأخرى والحالات الطبية في الوصف. وتُتجنب مضادات الاكتئاب وحدها عموما في النمط الأول لخطر زعزعة الاستقرار، وتناقش التغييرات مع الطبيب المعالج ولا تجرى ذاتيا. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [منظمة الصحة العالمية، الاضطراب ثنائي القطب](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [المصدر · pubmed.ncbi.nlm.nih.gov (6)](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
       },
       {
         "type": "paragraph",
-        "text": "يساعد التثقيف النفسي والعمل مع الأسرة وعلاجات الإيقاع اليومي في التعرف إلى العلامات المبكرة والاستمرار بالرعاية. وتهم فرص النوم المنتظمة والمساندة العملية، لكنها مكملات لا ضمان للوقاية. ويستدعي الهياج الشديد أو الذهان أو مخاوف السلامة الفورية أو العجز عن تلبية الاحتياجات الأساسية تقييما عاجلا. وتحترم الرعاية الاستقلالية ولا تختزل الشخص في تشخيصه. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [المصدر · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "يساعد التثقيف النفسي والعمل مع الأسرة وعلاجات الإيقاع اليومي في التعرف إلى العلامات المبكرة والاستمرار بالرعاية. وتهم فرص النوم المنتظمة والمساندة العملية، لكنها مكملات لا ضمان للوقاية. ويستدعي الهياج الشديد أو الذهان أو مخاوف السلامة الفورية أو العجز عن تلبية الاحتياجات الأساسية تقييما عاجلا. وتحترم الرعاية الاستقلالية ولا تختزل الشخص في تشخيصه. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [منظمة الصحة العالمية، الاضطراب ثنائي القطب](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       }
     ],
     "sources": [
@@ -86416,7 +86416,7 @@
         "url": "https://www.nimh.nih.gov/health/publications/bipolar-disorder"
       },
       {
-        "label": "المصدر · www.who.int",
+        "label": "منظمة الصحة العالمية، الاضطراب ثنائي القطب",
         "url": "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder"
       },
       {
@@ -86498,7 +86498,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "El trastorno bipolar implica episodios de ánimo alterado junto con cambios de energía, actividad, sueño y pensamiento. No equivale a variaciones cotidianas del humor ni a tener dos personalidades. Los episodios representan un cambio importante respecto al funcionamiento habitual. Con atención y apoyo adecuados se pueden manejar síntomas y mantener relaciones y proyectos vitales. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "El trastorno bipolar implica episodios de ánimo alterado junto con cambios de energía, actividad, sueño y pensamiento. No equivale a variaciones cotidianas del humor ni a tener dos personalidades. Los episodios representan un cambio importante respecto al funcionamiento habitual. Con atención y apoyo adecuados se pueden manejar síntomas y mantener relaciones y proyectos vitales. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trastorno bipolar](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       },
       {
         "type": "heading",
@@ -86557,7 +86557,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El bipolar I requiere al menos un episodio maníaco; la depresión es frecuente, pero no necesaria para ese diagnóstico. El bipolar II combina hipomanía y depresión mayor sin antecedentes de manía. No es simplemente una versión leve, porque la depresión puede ser grave. La ciclotimia describe otro patrón prolongado con síntomas por debajo de episodios completos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "El bipolar I requiere al menos un episodio maníaco; la depresión es frecuente, pero no necesaria para ese diagnóstico. El bipolar II combina hipomanía y depresión mayor sin antecedentes de manía. No es simplemente una versión leve, porque la depresión puede ser grave. La ciclotimia describe otro patrón prolongado con síntomas por debajo de episodios completos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trastorno bipolar](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       },
       {
         "type": "heading",
@@ -86569,7 +86569,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Los antecedentes familiares aumentan susceptibilidad mediante muchos genes, no uno determinante. Estrés, trauma, alteraciones del sueño y sustancias pueden influir en personas vulnerables, sin que estas hayan causado la enfermedad. Nuestro artículo sobre [reloj biológico](/articles/biological-clock-circadian-rhythms/) contextualiza el sueño sin reducir el trastorno a un problema de horarios. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "Los antecedentes familiares aumentan susceptibilidad mediante muchos genes, no uno determinante. Estrés, trauma, alteraciones del sueño y sustancias pueden influir en personas vulnerables, sin que estas hayan causado la enfermedad. Nuestro artículo sobre [reloj biológico](/articles/biological-clock-circadian-rhythms/) contextualiza el sueño sin reducir el trastorno a un problema de horarios. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trastorno bipolar](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       },
       {
         "type": "heading",
@@ -86589,11 +86589,11 @@
       },
       {
         "type": "paragraph",
-        "text": "El tratamiento puede combinar estabilizadores del ánimo o antipsicóticos seleccionados con intervenciones psicológicas y sociales. Manía aguda, depresión y prevención pueden necesitar planes distintos. El litio requiere seguimiento clínico y analítico. Embarazo, otros fármacos y salud física influyen en la prescripción. En bipolar I suelen evitarse antidepresivos solos por riesgo de desestabilización; los cambios deben acordarse con el profesional. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [Fuente · pubmed.ncbi.nlm.nih.gov (6)](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
+        "text": "El tratamiento puede combinar estabilizadores del ánimo o antipsicóticos seleccionados con intervenciones psicológicas y sociales. Manía aguda, depresión y prevención pueden necesitar planes distintos. El litio requiere seguimiento clínico y analítico. Embarazo, otros fármacos y salud física influyen en la prescripción. En bipolar I suelen evitarse antidepresivos solos por riesgo de desestabilización; los cambios deben acordarse con el profesional. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trastorno bipolar](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [Fuente · pubmed.ncbi.nlm.nih.gov (6)](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
       },
       {
         "type": "paragraph",
-        "text": "Psicoeducación, trabajo familiar y terapias sobre ritmos cotidianos ayudan a reconocer señales tempranas y mantener la atención. Sueño regular y apoyo práctico complementan el tratamiento, sin garantizar prevención. Agitación grave, psicosis, peligro inmediato o incapacidad para atender necesidades básicas requieren evaluación urgente. La atención respeta autonomía y no reduce a nadie a su diagnóstico. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "Psicoeducación, trabajo familiar y terapias sobre ritmos cotidianos ayudan a reconocer señales tempranas y mantener la atención. Sueño regular y apoyo práctico complementan el tratamiento, sin garantizar prevención. Agitación grave, psicosis, peligro inmediato o incapacidad para atender necesidades básicas requieren evaluación urgente. La atención respeta autonomía y no reduce a nadie a su diagnóstico. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trastorno bipolar](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       }
     ],
     "sources": [
@@ -86602,7 +86602,7 @@
         "url": "https://www.nimh.nih.gov/health/publications/bipolar-disorder"
       },
       {
-        "label": "Fuente · www.who.int",
+        "label": "OMS, trastorno bipolar",
         "url": "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder"
       },
       {
@@ -86684,7 +86684,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le trouble bipolaire comporte des épisodes d’humeur modifiée associés à des changements d’énergie, d’activité, de sommeil et de pensée. Il ne signifie ni sautes d’humeur ordinaires ni double personnalité. Les épisodes marquent une différence importante avec le fonctionnement habituel. Des soins et soutiens adaptés permettent de gérer les symptômes et de mener une vie riche de relations et de projets. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "Le trouble bipolaire comporte des épisodes d’humeur modifiée associés à des changements d’énergie, d’activité, de sommeil et de pensée. Il ne signifie ni sautes d’humeur ordinaires ni double personnalité. Les épisodes marquent une différence importante avec le fonctionnement habituel. Des soins et soutiens adaptés permettent de gérer les symptômes et de mener une vie riche de relations et de projets. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trouble bipolaire](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       },
       {
         "type": "heading",
@@ -86743,7 +86743,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La bipolarité I suppose au moins un épisode maniaque ; la dépression est fréquente mais n’est pas indispensable au diagnostic. La bipolarité II associe hypomanie et épisodes dépressifs majeurs sans antécédent de manie. Ce n’est pas une forme simplement mineure, car la dépression peut être sévère. La cyclothymie correspond à un autre profil prolongé, sous les seuils d’épisodes complets. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "La bipolarité I suppose au moins un épisode maniaque ; la dépression est fréquente mais n’est pas indispensable au diagnostic. La bipolarité II associe hypomanie et épisodes dépressifs majeurs sans antécédent de manie. Ce n’est pas une forme simplement mineure, car la dépression peut être sévère. La cyclothymie correspond à un autre profil prolongé, sous les seuils d’épisodes complets. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trouble bipolaire](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       },
       {
         "type": "heading",
@@ -86755,7 +86755,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les antécédents familiaux augmentent la susceptibilité, avec de nombreux gènes impliqués. Stress, traumatismes, sommeil perturbé et substances peuvent influencer l’évolution chez une personne vulnérable, sans qu’elle soit responsable de sa maladie. Notre article sur [l’horloge biologique](/articles/biological-clock-circadian-rhythms/) éclaire l’importance du sommeil, sans réduire la bipolarité à un problème d’horaire. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "Les antécédents familiaux augmentent la susceptibilité, avec de nombreux gènes impliqués. Stress, traumatismes, sommeil perturbé et substances peuvent influencer l’évolution chez une personne vulnérable, sans qu’elle soit responsable de sa maladie. Notre article sur [l’horloge biologique](/articles/biological-clock-circadian-rhythms/) éclaire l’importance du sommeil, sans réduire la bipolarité à un problème d’horaire. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trouble bipolaire](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       },
       {
         "type": "heading",
@@ -86775,11 +86775,11 @@
       },
       {
         "type": "paragraph",
-        "text": "Le traitement peut associer régulateurs de l’humeur ou certains antipsychotiques, psychothérapie et soutien social. Manie aiguë, dépression et prévention demandent parfois des stratégies différentes. Le lithium nécessite une surveillance clinique et biologique. Grossesse, autres traitements et santé physique influencent les choix. Les antidépresseurs seuls sont généralement évités dans la bipolarité I en raison du risque de déstabilisation ; toute modification se discute avec le médecin. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [Source · pubmed.ncbi.nlm.nih.gov (6)](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
+        "text": "Le traitement peut associer régulateurs de l’humeur ou certains antipsychotiques, psychothérapie et soutien social. Manie aiguë, dépression et prévention demandent parfois des stratégies différentes. Le lithium nécessite une surveillance clinique et biologique. Grossesse, autres traitements et santé physique influencent les choix. Les antidépresseurs seuls sont généralement évités dans la bipolarité I en raison du risque de déstabilisation ; toute modification se discute avec le médecin. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trouble bipolaire](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder) [Source · pubmed.ncbi.nlm.nih.gov (6)](https://pubmed.ncbi.nlm.nih.gov/29536616/)"
       },
       {
         "type": "paragraph",
-        "text": "Psychoéducation, travail avec la famille et thérapies des rythmes quotidiens aident à repérer les signes précoces et poursuivre les soins. Sommeil régulier et soutien pratique complètent le traitement sans garantir l’absence de rechute. Agitation sévère, psychose, danger immédiat ou impossibilité de répondre aux besoins essentiels nécessitent une évaluation urgente. Les soins respectent l’autonomie et ne réduisent pas la personne au diagnostic. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
+        "text": "Psychoéducation, travail avec la famille et thérapies des rythmes quotidiens aident à repérer les signes précoces et poursuivre les soins. Sommeil régulier et soutien pratique complètent le traitement sans garantir l’absence de rechute. Agitation sévère, psychose, danger immédiat ou impossibilité de répondre aux besoins essentiels nécessitent une évaluation urgente. Les soins respectent l’autonomie et ne réduisent pas la personne au diagnostic. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/bipolar-disorder) [OMS, trouble bipolaire](https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder)"
       }
     ],
     "sources": [
@@ -86788,7 +86788,7 @@
         "url": "https://www.nimh.nih.gov/health/publications/bipolar-disorder"
       },
       {
-        "label": "Source · www.who.int",
+        "label": "OMS, trouble bipolaire",
         "url": "https://www.who.int/news-room/fact-sheets/detail/bipolar-disorder"
       },
       {
@@ -100536,7 +100536,7 @@
     ],
     "sources": [
       {
-        "label": "eBay: الاستحواذ على Braintree في 2013",
+        "label": "إيباي، إتمام الاستحواذ على برينتري",
         "url": "https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx"
       },
       {
@@ -100873,7 +100873,7 @@
     ],
     "sources": [
       {
-        "label": "eBay: compra de Braintree (2013)",
+        "label": "eBay, cierre de la compra de Braintree",
         "url": "https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx"
       },
       {
@@ -101210,7 +101210,7 @@
     ],
     "sources": [
       {
-        "label": "eBay : rachat de Braintree (2013)",
+        "label": "eBay, clôture du rachat de Braintree",
         "url": "https://investors.ebayinc.com/investor-news/press-release-details/2013/EBay-Inc-Completes-Acquisition-of-Global-Payments-Innovator-Braintree/default.aspx"
       },
       {
@@ -141524,7 +141524,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "توفي أستاذ الشطرنج الأمريكي الكبير دانيال ناروديتسكي، المعروف لدى جمهوره باسم دانيا، في شارلوت بولاية كارولاينا الشمالية في أكتوبر 2025 عن 29 عاماً. ورجّح تقرير طبي شرعي أُتيح في يناير 2026 أن الوفاة نجمت عن اضطراب في نظم القلب مرتبط باحتمال إصابة القلب بالساركويد الجهازي. وصنّف التقرير الوفاة على أنها عرضية، وذكر استخدام الميثامفيتامين والكراتوم ضمن العوامل المساهمة. [المصدر: www.theguardian.com](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
+        "text": "توفي أستاذ الشطرنج الأمريكي الكبير دانيال ناروديتسكي، المعروف لدى جمهوره باسم دانيا، في شارلوت بولاية كارولاينا الشمالية في أكتوبر 2025 عن 29 عاماً. ورجّح تقرير طبي شرعي أُتيح في يناير 2026 أن الوفاة نجمت عن اضطراب في نظم القلب مرتبط باحتمال إصابة القلب بالساركويد الجهازي. وصنّف التقرير الوفاة على أنها عرضية، وذكر استخدام الميثامفيتامين والكراتوم ضمن العوامل المساهمة. [الغارديان، تغطية تقرير الطب الشرعي](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
       },
       {
         "type": "heading",
@@ -141532,7 +141532,7 @@
       },
       {
         "type": "paragraph",
-        "text": "وفقاً لصحيفة الغارديان التي حصلت على التقرير، استند الطبيب الشرعي إلى التصوير بعد الوفاة والتحاليل السمية وظروف الواقعة. ولم يُجر تشريح للجثمان. وأظهر التصوير مرضاً حبيبومياً واسعاً في الرئتين، وهو ما اعتبره الطبيب مؤشراً قوياً على الساركويد. ويتسم هذا المرض بتجمعات من الخلايا الالتهابية ويمكن أن يصيب القلب. ويعكس وصف النتيجة بأنها مرجحة حدود الأدلة المتاحة. [المصدر: www.theguardian.com](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
+        "text": "وفقاً لصحيفة الغارديان التي حصلت على التقرير، استند الطبيب الشرعي إلى التصوير بعد الوفاة والتحاليل السمية وظروف الواقعة. ولم يُجر تشريح للجثمان. وأظهر التصوير مرضاً حبيبومياً واسعاً في الرئتين، وهو ما اعتبره الطبيب مؤشراً قوياً على الساركويد. ويتسم هذا المرض بتجمعات من الخلايا الالتهابية ويمكن أن يصيب القلب. ويعكس وصف النتيجة بأنها مرجحة حدود الأدلة المتاحة. [الغارديان، تغطية تقرير الطب الشرعي](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
       },
       {
         "type": "subheading",
@@ -141540,7 +141540,7 @@
       },
       {
         "type": "paragraph",
-        "text": "نسب التقرير إلى المادتين دوراً مساهماً ورجّح اضطراب نظم القلب سبباً للوفاة. وبحسب عرض الغارديان للتقرير، لم يعتبر الطبيب المستويات المكتشفة قاتلة بمفردها ولم يجد دليلاً على جرعة زائدة. ويصف التصنيف العرضي كيفية وقوع الوفاة، بينما يتعلق اضطراب النظم المرجح بسببها الطبي. [المصدر: www.theguardian.com](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
+        "text": "نسب التقرير إلى المادتين دوراً مساهماً ورجّح اضطراب نظم القلب سبباً للوفاة. وبحسب عرض الغارديان للتقرير، لم يعتبر الطبيب المستويات المكتشفة قاتلة بمفردها ولم يجد دليلاً على جرعة زائدة. ويصف التصنيف العرضي كيفية وقوع الوفاة، بينما يتعلق اضطراب النظم المرجح بسببها الطبي. [الغارديان، تغطية تقرير الطب الشرعي](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
       },
       {
         "type": "heading",
@@ -141565,7 +141565,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر: www.theguardian.com",
+        "label": "الغارديان، تغطية تقرير الطب الشرعي",
         "url": "https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report"
       },
       {
@@ -141629,7 +141629,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Daniel Naroditsky, el gran maestro estadounidense conocido como Danya, murió en Charlotte, Carolina del Norte, en octubre de 2025 a los 29 años. Un informe forense divulgado en enero de 2026 señaló una probable arritmia vinculada a una probable afectación cardíaca por sarcoidosis sistémica. Clasificó la muerte como accidental y señaló el consumo de metanfetamina y kratom como factores contribuyentes. [Fuente: www.theguardian.com](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
+        "text": "Daniel Naroditsky, el gran maestro estadounidense conocido como Danya, murió en Charlotte, Carolina del Norte, en octubre de 2025 a los 29 años. Un informe forense divulgado en enero de 2026 señaló una probable arritmia vinculada a una probable afectación cardíaca por sarcoidosis sistémica. Clasificó la muerte como accidental y señaló el consumo de metanfetamina y kratom como factores contribuyentes. [The Guardian, información sobre el informe forense](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
       },
       {
         "type": "heading",
@@ -141637,7 +141637,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Según The Guardian, que obtuvo el informe, el forense se basó en imágenes posteriores a la muerte, análisis toxicológicos y las circunstancias del caso. No se practicó una autopsia. Las imágenes mostraron una extensa enfermedad granulomatosa en los pulmones, un hallazgo que el forense consideró muy indicativo de sarcoidosis. Esta enfermedad implica agrupaciones de células inflamatorias y puede afectar al corazón. La palabra probable refleja los límites de las pruebas disponibles. [Fuente: www.theguardian.com](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
+        "text": "Según The Guardian, que obtuvo el informe, el forense se basó en imágenes posteriores a la muerte, análisis toxicológicos y las circunstancias del caso. No se practicó una autopsia. Las imágenes mostraron una extensa enfermedad granulomatosa en los pulmones, un hallazgo que el forense consideró muy indicativo de sarcoidosis. Esta enfermedad implica agrupaciones de células inflamatorias y puede afectar al corazón. La palabra probable refleja los límites de las pruebas disponibles. [The Guardian, información sobre el informe forense](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
       },
       {
         "type": "subheading",
@@ -141645,7 +141645,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El informe atribuye a las sustancias un papel contribuyente y señala la probable alteración del ritmo como causa. Según la descripción del informe en The Guardian, el forense consideró que las concentraciones no eran letales por sí solas y no halló indicios de sobredosis. La clasificación de accidental se refiere a la manera de morir. La arritmia probable corresponde a la causa médica. [Fuente: www.theguardian.com](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
+        "text": "El informe atribuye a las sustancias un papel contribuyente y señala la probable alteración del ritmo como causa. Según la descripción del informe en The Guardian, el forense consideró que las concentraciones no eran letales por sí solas y no halló indicios de sobredosis. La clasificación de accidental se refiere a la manera de morir. La arritmia probable corresponde a la causa médica. [The Guardian, información sobre el informe forense](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
       },
       {
         "type": "heading",
@@ -141670,7 +141670,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente: www.theguardian.com",
+        "label": "The Guardian, información sobre el informe forense",
         "url": "https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report"
       },
       {
@@ -141734,7 +141734,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Daniel Naroditsky, grand maître américain connu du public sous le nom de Danya, est mort à Charlotte, en Caroline du Nord, en octobre 2025 à 29 ans. Un rapport médico-légal rendu public en janvier 2026 a retenu une arythmie probable liée à une atteinte cardiaque probable de la sarcoïdose systémique. Il a classé le décès comme accidentel et mentionné la consommation de méthamphétamine et de kratom parmi les facteurs contributifs. [Source: www.theguardian.com](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
+        "text": "Daniel Naroditsky, grand maître américain connu du public sous le nom de Danya, est mort à Charlotte, en Caroline du Nord, en octobre 2025 à 29 ans. Un rapport médico-légal rendu public en janvier 2026 a retenu une arythmie probable liée à une atteinte cardiaque probable de la sarcoïdose systémique. Il a classé le décès comme accidentel et mentionné la consommation de méthamphétamine et de kratom parmi les facteurs contributifs. [The Guardian, compte rendu du rapport médico-légal](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
       },
       {
         "type": "heading",
@@ -141742,7 +141742,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Selon The Guardian, qui a obtenu le rapport, le médecin légiste s’est appuyé sur l’imagerie post mortem, les analyses toxicologiques et les circonstances du décès. Aucune autopsie n’a été pratiquée. L’imagerie a révélé une atteinte granulomateuse étendue des poumons, que le médecin a jugée fortement évocatrice d’une sarcoïdose. Cette maladie se caractérise par des amas de cellules inflammatoires et peut atteindre le cœur. Le terme probable reflète les limites des éléments disponibles. [Source: www.theguardian.com](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
+        "text": "Selon The Guardian, qui a obtenu le rapport, le médecin légiste s’est appuyé sur l’imagerie post mortem, les analyses toxicologiques et les circonstances du décès. Aucune autopsie n’a été pratiquée. L’imagerie a révélé une atteinte granulomateuse étendue des poumons, que le médecin a jugée fortement évocatrice d’une sarcoïdose. Cette maladie se caractérise par des amas de cellules inflammatoires et peut atteindre le cœur. Le terme probable reflète les limites des éléments disponibles. [The Guardian, compte rendu du rapport médico-légal](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
       },
       {
         "type": "subheading",
@@ -141750,7 +141750,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le rapport attribue aux substances un rôle contributif et retient le trouble probable du rythme comme cause. Selon le compte rendu du Guardian, le médecin n’a pas jugé les concentrations mortelles à elles seules et n’a relevé aucun élément attestant une surdose. Le caractère accidentel concerne les circonstances du décès. L’arythmie probable en décrit la cause médicale. [Source: www.theguardian.com](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
+        "text": "Le rapport attribue aux substances un rôle contributif et retient le trouble probable du rythme comme cause. Selon le compte rendu du Guardian, le médecin n’a pas jugé les concentrations mortelles à elles seules et n’a relevé aucun élément attestant une surdose. Le caractère accidentel concerne les circonstances du décès. L’arythmie probable en décrit la cause médicale. [The Guardian, compte rendu du rapport médico-légal](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)"
       },
       {
         "type": "heading",
@@ -141775,7 +141775,7 @@
     ],
     "sources": [
       {
-        "label": "Source: www.theguardian.com",
+        "label": "The Guardian, compte rendu du rapport médico-légal",
         "url": "https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report"
       },
       {
@@ -151343,7 +151343,7 @@
     ],
     "sources": [
       {
-        "label": "منظمة الصحة العالمية: الاضطراب الاكتئابي",
+        "label": "منظمة الصحة العالمية، الاضطراب الاكتئابي",
         "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
       },
       {
@@ -151901,7 +151901,7 @@
     ],
     "sources": [
       {
-        "label": "Organización Mundial de la Salud: trastorno depresivo",
+        "label": "OMS, trastorno depresivo",
         "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
       },
       {
@@ -152460,7 +152460,7 @@
     ],
     "sources": [
       {
-        "label": "Organisation mondiale de la santé : trouble dépressif",
+        "label": "OMS, comprendre la dépression",
         "url": "https://www.who.int/news-room/fact-sheets/detail/depression"
       },
       {
@@ -154130,7 +154130,7 @@
     ],
     "sources": [
       {
-        "label": "الجمعية الأمريكية للطب التناسلي 2026: لا يوصى بالتحري متعدد الجينات للأجنة سريرياً",
+        "label": "الجمعية الأمريكية للطب التناسلي، رأي بشأن فحص الأجنة متعدد الجينات",
         "url": "https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/"
       },
       {
@@ -154480,7 +154480,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La opinión del Comité de Ética de ASRM de 2026 no recomienda el PGT-P para uso clínico ni aconseja ofrecerlo como servicio clínico en este momento. Limita su uso a investigaciones supervisadas por una junta institucional de revisión, mientras sigan sin resolverse las dudas de seguridad, eficacia y ética. [Fuente o lectura relacionada](https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/)"
+        "text": "La opinión del Comité de Ética de ASRM de 2026 no recomienda el PGT-P para uso clínico ni aconseja ofrecerlo como servicio clínico en este momento. Limita su uso a investigaciones supervisadas por una junta institucional de revisión, mientras sigan sin resolverse las dudas de seguridad, eficacia y ética. [ASRM, dictamen sobre el cribado poligénico de embriones](https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/)"
       },
       {
         "type": "paragraph",
@@ -155109,7 +155109,7 @@
     ],
     "sources": [
       {
-        "label": "ASRM (2026): el análisis poligénico de embriones no se recomienda para uso clínico",
+        "label": "ASRM, dictamen sobre el cribado poligénico de embriones",
         "url": "https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/"
       },
       {
@@ -156083,7 +156083,7 @@
     ],
     "sources": [
       {
-        "label": "ASRM (2026) : le dépistage embryonnaire polygénique n’est pas recommandé en pratique clinique",
+        "label": "ASRM, avis sur le dépistage polygénique des embryons",
         "url": "https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/"
       },
       {
@@ -390755,7 +390755,7 @@
         "url": "https://www.nature.com/articles/s41582-019-0284-z"
       },
       {
-        "label": "Devinsky et al., 2017",
+        "label": "ديفينسكي وزملاؤه، تجربة متلازمة درافيه",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28538134/"
       },
       {
@@ -391071,7 +391071,7 @@
         "url": "https://www.nature.com/articles/s41582-019-0284-z"
       },
       {
-        "label": "Devinsky et al., 2017",
+        "label": "Devinsky y colaboradores, ensayo sobre el síndrome de Dravet",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28538134/"
       },
       {
@@ -391387,7 +391387,7 @@
         "url": "https://www.nature.com/articles/s41582-019-0284-z"
       },
       {
-        "label": "Devinsky et al., 2017",
+        "label": "Devinsky et coll., essai sur le syndrome de Dravet",
         "url": "https://pubmed.ncbi.nlm.nih.gov/28538134/"
       },
       {
@@ -409947,7 +409947,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "استضاف المغرب أول علاجات سريرية في العالم باستخدام أكوراي هيليكس، وفق إعلان الشركة المصنعة في 3 ديسمبر 2026. وعولج المرضى في مصحة طارق بن زياد للأورام في تمارة قرب الرباط. وتخص السابقة هذا الجهاز تحديدا، لا أول استخدام للعلاج الإشعاعي الموجه بالتصوير المقطعي أو الحلزوني، ولا تثبت وجود علاج يشفي جميع السرطانات. [المصدر · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+        "text": "استضاف المغرب أول علاجات سريرية في العالم باستخدام أكوراي هيليكس، وفق إعلان الشركة المصنعة في 3 ديسمبر 2026. وعولج المرضى في مصحة طارق بن زياد للأورام في تمارة قرب الرباط. وتخص السابقة هذا الجهاز تحديدا، لا أول استخدام للعلاج الإشعاعي الموجه بالتصوير المقطعي أو الحلزوني، ولا تثبت وجود علاج يشفي جميع السرطانات. [أكوراي، الإعلان عن أولى جلسات العلاج في تمارة](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
       },
       {
         "type": "heading",
@@ -409955,7 +409955,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تنتمي المصحة إلى شبكة نوفا فيتا. وأفاد مديرها، اختصاصي العلاج الإشعاعي حليم الصبار، بعلاج ثلاث حالات أولية: لمفومة في منطقة الرأس والعنق، وسرطان الثدي، وساركوما في أحد الأطراف السفلية. وهذه أمراض مختلفة بمسارات علاجية مختلفة. ولم يحدد الإعلان تواريخ البدء الدقيقة أو وصفات المرضى أو اكتمال العلاج أو نتائجه طويلة الأمد. [المصدر · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer) [المصدر · en.hespress.com](https://en.hespress.com/150537-moroccan-clinic-becomes-first-worldwide-to-treat-patients-with-accurays-new-cancer-therapy-system.html)"
+        "text": "تنتمي المصحة إلى شبكة نوفا فيتا. وأفاد مديرها، اختصاصي العلاج الإشعاعي حليم الصبار، بعلاج ثلاث حالات أولية: لمفومة في منطقة الرأس والعنق، وسرطان الثدي، وساركوما في أحد الأطراف السفلية. وهذه أمراض مختلفة بمسارات علاجية مختلفة. ولم يحدد الإعلان تواريخ البدء الدقيقة أو وصفات المرضى أو اكتمال العلاج أو نتائجه طويلة الأمد. [أكوراي، الإعلان عن أولى جلسات العلاج في تمارة](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer) [المصدر · en.hespress.com](https://en.hespress.com/150537-moroccan-clinic-becomes-first-worldwide-to-treat-patients-with-accurays-new-cancer-therapy-system.html)"
       },
       {
         "type": "heading",
@@ -410038,7 +410038,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يصف الإعلان خبرة سريرية أولية، لا تجربة مقارنة. ولا يقدم نتائج طويلة الأمد لضبط الورم أو البقاء أو السمية لدى المرضى الثلاثة. وتقييم الطبيب الإيجابي لمطابقة الجرعة لا يثبت تحسن البقاء مقارنة بأجهزة مناسبة أخرى. تتطلب المقارنة مجموعات محددة وتفاصيل علاجية ومتابعة كافية. [المصدر · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+        "text": "يصف الإعلان خبرة سريرية أولية، لا تجربة مقارنة. ولا يقدم نتائج طويلة الأمد لضبط الورم أو البقاء أو السمية لدى المرضى الثلاثة. وتقييم الطبيب الإيجابي لمطابقة الجرعة لا يثبت تحسن البقاء مقارنة بأجهزة مناسبة أخرى. تتطلب المقارنة مجموعات محددة وتفاصيل علاجية ومتابعة كافية. [أكوراي، الإعلان عن أولى جلسات العلاج في تمارة](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
       },
       {
         "type": "heading",
@@ -410046,7 +410046,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يتعلق الإنجاز بالتطبيق السريري: جهز فريق مغربي نظاما جديدا وبدأ رعاية المرضى بدعم الموزع المحلي T2S والمصنع الدولي. ويظهر ذلك خبرة في إدخال التكنولوجيا العلاجية، لا أن المغرب اخترع هيليكس أو أن الوصول إليه أصبح شاملا. فالابتكار المستدام يتطلب كوادر مدربة وصيانة وضمان جودة ومسارات إحالة وإتاحة مالية. [المصدر · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+        "text": "يتعلق الإنجاز بالتطبيق السريري: جهز فريق مغربي نظاما جديدا وبدأ رعاية المرضى بدعم الموزع المحلي T2S والمصنع الدولي. ويظهر ذلك خبرة في إدخال التكنولوجيا العلاجية، لا أن المغرب اخترع هيليكس أو أن الوصول إليه أصبح شاملا. فالابتكار المستدام يتطلب كوادر مدربة وصيانة وضمان جودة ومسارات إحالة وإتاحة مالية. [أكوراي، الإعلان عن أولى جلسات العلاج في تمارة](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
       },
       {
         "type": "paragraph",
@@ -410055,7 +410055,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · investors.accuray.com",
+        "label": "أكوراي، الإعلان عن أولى جلسات العلاج في تمارة",
         "url": "https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer"
       },
       {
@@ -410161,7 +410161,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Marruecos ha acogido los primeros tratamientos clínicos del mundo con Accuray Helix, según el anuncio del fabricante del 3 de diciembre de 2026. Se realizaron en la Clinique d’Oncologie Tarik Ibn Ziad de Témara, cerca de Rabat. La primicia corresponde a este sistema concreto, no a la invención de la radioterapia helicoidal o guiada por TC, ni demuestra una cura universal del cáncer. [Fuente · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+        "text": "Marruecos ha acogido los primeros tratamientos clínicos del mundo con Accuray Helix, según el anuncio del fabricante del 3 de diciembre de 2026. Se realizaron en la Clinique d’Oncologie Tarik Ibn Ziad de Témara, cerca de Rabat. La primicia corresponde a este sistema concreto, no a la invención de la radioterapia helicoidal o guiada por TC, ni demuestra una cura universal del cáncer. [Accuray, anuncio de los primeros tratamientos en Témara](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
       },
       {
         "type": "heading",
@@ -410169,7 +410169,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La clínica pertenece a la red Nova Vita. Su director, el oncólogo radioterápico Halim Sebbar, describió tres casos iniciales: un linfoma de cabeza y cuello, un cáncer de mama y un sarcoma de una extremidad inferior. Son enfermedades con itinerarios distintos. El comunicado no detalla las fechas exactas de inicio, las prescripciones individuales, la finalización de los tratamientos ni sus resultados a largo plazo. [Fuente · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer) [Fuente · en.hespress.com](https://en.hespress.com/150537-moroccan-clinic-becomes-first-worldwide-to-treat-patients-with-accurays-new-cancer-therapy-system.html)"
+        "text": "La clínica pertenece a la red Nova Vita. Su director, el oncólogo radioterápico Halim Sebbar, describió tres casos iniciales: un linfoma de cabeza y cuello, un cáncer de mama y un sarcoma de una extremidad inferior. Son enfermedades con itinerarios distintos. El comunicado no detalla las fechas exactas de inicio, las prescripciones individuales, la finalización de los tratamientos ni sus resultados a largo plazo. [Accuray, anuncio de los primeros tratamientos en Témara](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer) [Fuente · en.hespress.com](https://en.hespress.com/150537-moroccan-clinic-becomes-first-worldwide-to-treat-patients-with-accurays-new-cancer-therapy-system.html)"
       },
       {
         "type": "heading",
@@ -410252,7 +410252,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El anuncio describe experiencia clínica inicial, no un ensayo comparativo. No aporta resultados a largo plazo de control local, supervivencia o toxicidad para los tres pacientes. Una valoración favorable de la conformación dosimétrica no prueba mayor supervivencia que con otras máquinas adecuadas. Eso requiere grupos definidos, protocolos y seguimiento suficiente. [Fuente · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+        "text": "El anuncio describe experiencia clínica inicial, no un ensayo comparativo. No aporta resultados a largo plazo de control local, supervivencia o toxicidad para los tres pacientes. Una valoración favorable de la conformación dosimétrica no prueba mayor supervivencia que con otras máquinas adecuadas. Eso requiere grupos definidos, protocolos y seguimiento suficiente. [Accuray, anuncio de los primeros tratamientos en Témara](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
       },
       {
         "type": "heading",
@@ -410260,7 +410260,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La contribución es clínica y organizativa: un equipo marroquí puso en servicio un sistema nuevo y comenzó a tratar pacientes con apoyo de T2S y del fabricante internacional. Demuestra capacidad de implantación, no que Marruecos inventara Helix ni que el acceso sea universal. Una innovación sostenible exige formación, mantenimiento, calidad, derivación y accesibilidad económica. [Fuente · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+        "text": "La contribución es clínica y organizativa: un equipo marroquí puso en servicio un sistema nuevo y comenzó a tratar pacientes con apoyo de T2S y del fabricante internacional. Demuestra capacidad de implantación, no que Marruecos inventara Helix ni que el acceso sea universal. Una innovación sostenible exige formación, mantenimiento, calidad, derivación y accesibilidad económica. [Accuray, anuncio de los primeros tratamientos en Témara](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
       },
       {
         "type": "paragraph",
@@ -410269,7 +410269,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · investors.accuray.com",
+        "label": "Accuray, anuncio de los primeros tratamientos en Témara",
         "url": "https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer"
       },
       {
@@ -410375,7 +410375,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le Maroc a accueilli les premiers traitements cliniques au monde avec Accuray Helix, selon l’annonce du fabricant du 3 décembre 2026. Ils ont été réalisés à la Clinique d’Oncologie Tarik Ibn Ziad de Témara, près de Rabat. Cette première concerne ce système précis, pas l’invention de la radiothérapie guidée par scanner ou hélicoïdale, et ne constitue pas une guérison universelle du cancer. [Source · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+        "text": "Le Maroc a accueilli les premiers traitements cliniques au monde avec Accuray Helix, selon l’annonce du fabricant du 3 décembre 2026. Ils ont été réalisés à la Clinique d’Oncologie Tarik Ibn Ziad de Témara, près de Rabat. Cette première concerne ce système précis, pas l’invention de la radiothérapie guidée par scanner ou hélicoïdale, et ne constitue pas une guérison universelle du cancer. [Accuray, annonce des premiers traitements à Témara](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
       },
       {
         "type": "heading",
@@ -410383,7 +410383,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’établissement appartient au réseau Nova Vita. Son directeur, le radiothérapeute Halim Sebbar, a décrit trois premiers cas : un lymphome de la tête et du cou, un cancer du sein et un sarcome d’un membre inférieur. Ces maladies ont des parcours thérapeutiques différents. Le communiqué annonce le début de l’utilisation, sans préciser les dates exactes, les prescriptions individuelles, la fin des traitements ni leurs résultats à long terme. [Source · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer) [Source · en.hespress.com](https://en.hespress.com/150537-moroccan-clinic-becomes-first-worldwide-to-treat-patients-with-accurays-new-cancer-therapy-system.html)"
+        "text": "L’établissement appartient au réseau Nova Vita. Son directeur, le radiothérapeute Halim Sebbar, a décrit trois premiers cas : un lymphome de la tête et du cou, un cancer du sein et un sarcome d’un membre inférieur. Ces maladies ont des parcours thérapeutiques différents. Le communiqué annonce le début de l’utilisation, sans préciser les dates exactes, les prescriptions individuelles, la fin des traitements ni leurs résultats à long terme. [Accuray, annonce des premiers traitements à Témara](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer) [Source · en.hespress.com](https://en.hespress.com/150537-moroccan-clinic-becomes-first-worldwide-to-treat-patients-with-accurays-new-cancer-therapy-system.html)"
       },
       {
         "type": "heading",
@@ -410466,7 +410466,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le communiqué décrit une expérience initiale, pas un essai comparatif. Il ne fournit pas de résultats à long terme sur le contrôle local, la survie ou la toxicité des trois patients. Une appréciation favorable de la conformation de dose ne prouve pas une meilleure survie qu’avec d’autres appareils adaptés. Il faudrait des groupes définis, des protocoles et un suivi suffisant. [Source · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+        "text": "Le communiqué décrit une expérience initiale, pas un essai comparatif. Il ne fournit pas de résultats à long terme sur le contrôle local, la survie ou la toxicité des trois patients. Une appréciation favorable de la conformation de dose ne prouve pas une meilleure survie qu’avec d’autres appareils adaptés. Il faudrait des groupes définis, des protocoles et un suivi suffisant. [Accuray, annonce des premiers traitements à Témara](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
       },
       {
         "type": "heading",
@@ -410474,7 +410474,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’apport est clinique et organisationnel : une équipe marocaine a mis en service un système nouveau et commencé les soins, avec T2S et le fabricant international. Cela témoigne d’une capacité de déploiement, sans signifier une invention marocaine de Helix ni un accès devenu universel. Une innovation durable exige formation, maintenance, assurance qualité, orientation des patients et accessibilité financière. [Source · investors.accuray.com](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
+        "text": "L’apport est clinique et organisationnel : une équipe marocaine a mis en service un système nouveau et commencé les soins, avec T2S et le fabricant international. Cela témoigne d’une capacité de déploiement, sans signifier une invention marocaine de Helix ni un accès devenu universel. Une innovation durable exige formation, maintenance, assurance qualité, orientation des patients et accessibilité financière. [Accuray, annonce des premiers traitements à Témara](https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer)"
       },
       {
         "type": "paragraph",
@@ -410483,7 +410483,7 @@
     ],
     "sources": [
       {
-        "label": "Source · investors.accuray.com",
+        "label": "Accuray, annonce des premiers traitements à Témara",
         "url": "https://investors.accuray.com/news-releases/news-release-details/accuray-announces-moroccan-clinic-first-world-treat-cancer"
       },
       {
@@ -448334,7 +448334,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "يتضمن اضطراب الوسواس القهري أفكارا اقتحامية غير مرغوبة و/أو أفعالا قهرية متكررة تستغرق وقتا أو تسبب ضيقا أو تعطيلا مهما. وهو ليس مجرد تفضيل غرفة مرتبة. فقد يدرك الشخص أن النتيجة المخيفة غير مرجحة، لكنه يشعر بأنه مضطر للتحقق أو التكرار أو التجنب أو طلب اليقين. ويمكن للعلاج الفعال أن يقطع هذه الحلقة ويحسن الحياة اليومية. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+        "text": "يتضمن اضطراب الوسواس القهري أفكارا اقتحامية غير مرغوبة و/أو أفعالا قهرية متكررة تستغرق وقتا أو تسبب ضيقا أو تعطيلا مهما. وهو ليس مجرد تفضيل غرفة مرتبة. فقد يدرك الشخص أن النتيجة المخيفة غير مرجحة، لكنه يشعر بأنه مضطر للتحقق أو التكرار أو التجنب أو طلب اليقين. ويمكن للعلاج الفعال أن يقطع هذه الحلقة ويحسن الحياة اليومية. [المعهد الوطني الأمريكي للصحة النفسية، اضطراب الوسواس القهري](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
       },
       {
         "type": "heading",
@@ -448342,7 +448342,7 @@
       },
       {
         "type": "paragraph",
-        "text": "الوساوس أفكار أو اندفاعات أو صور تتكرر ويختبرها الشخص بوصفها دخيلة وغير مرغوبة. وقد تتعلق بالتلوث أو المسؤولية عن الأذى أو الشك أو التناظر أو الدين أو مضامين جنسية. وكثيرا ما ينشأ الضيق من المعنى الذي يخشى الشخص أن تحمله الفكرة. والفكرة الاقتحامية غير المرغوبة ليست رغبة أو نية أو حكما على شخصية صاحبها. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+        "text": "الوساوس أفكار أو اندفاعات أو صور تتكرر ويختبرها الشخص بوصفها دخيلة وغير مرغوبة. وقد تتعلق بالتلوث أو المسؤولية عن الأذى أو الشك أو التناظر أو الدين أو مضامين جنسية. وكثيرا ما ينشأ الضيق من المعنى الذي يخشى الشخص أن تحمله الفكرة. والفكرة الاقتحامية غير المرغوبة ليست رغبة أو نية أو حكما على شخصية صاحبها. [المعهد الوطني الأمريكي للصحة النفسية، اضطراب الوسواس القهري](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
       },
       {
         "type": "table",
@@ -448373,7 +448373,7 @@
       },
       {
         "type": "paragraph",
-        "text": "الأفعال القهرية سلوكيات أو أفعال ذهنية تكرر لتخفيف الضيق أو منع حدث مخيف، غالبا وفق قواعد جامدة. ومن أمثلتها الظاهرة الغسل والتحقق، والأقل وضوحا العد ومراجعة حدث ذهنيا وتكرار عبارات وطلب الطمأنة باستمرار. وقد يمنح الفعل راحة مؤقتة دون حل الشك الأساسي، لذا قد يظل الاضطراب خفيا عن المحيطين. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+        "text": "الأفعال القهرية سلوكيات أو أفعال ذهنية تكرر لتخفيف الضيق أو منع حدث مخيف، غالبا وفق قواعد جامدة. ومن أمثلتها الظاهرة الغسل والتحقق، والأقل وضوحا العد ومراجعة حدث ذهنيا وتكرار عبارات وطلب الطمأنة باستمرار. وقد يمنح الفعل راحة مؤقتة دون حل الشك الأساسي، لذا قد يظل الاضطراب خفيا عن المحيطين. [المعهد الوطني الأمريكي للصحة النفسية، اضطراب الوسواس القهري](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
       },
       {
         "type": "heading",
@@ -448401,7 +448401,7 @@
       },
       {
         "type": "paragraph",
-        "text": "قد يتجمع الوسواس القهري في الأسر، لكن الاستعداد الموروث ليس مصيرا محتوما. وتساهم تأثيرات جينية ونمائية متعددة، بينما قد يؤثر الضغط والخبرات البيئية في الأعراض. ولا يثبت الارتباط بالشدائد سببا عاما واحدا، كما أن لوم الشخص أو والديه ليس تفسيرا علميا. ولا تستبدل أبحاث التصوير والجينات التقييم السريري. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+        "text": "قد يتجمع الوسواس القهري في الأسر، لكن الاستعداد الموروث ليس مصيرا محتوما. وتساهم تأثيرات جينية ونمائية متعددة، بينما قد يؤثر الضغط والخبرات البيئية في الأعراض. ولا يثبت الارتباط بالشدائد سببا عاما واحدا، كما أن لوم الشخص أو والديه ليس تفسيرا علميا. ولا تستبدل أبحاث التصوير والجينات التقييم السريري. [المعهد الوطني الأمريكي للصحة النفسية، اضطراب الوسواس القهري](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
       },
       {
         "type": "heading",
@@ -448409,7 +448409,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يفحص التقييم مضمون الأعراض ووظيفتها والوقت الذي تستغرقه والضيق والتجنب وتأثيرها في الحياة. وتراعي معايير شائعة أعراضا مستهلكة للوقت، توصف غالبا بأكثر من ساعة يوميا، أو ضيقا أو تعطيلا ذا أهمية سريرية. ولا يحتاج الشخص إلى تجاوز شرط ساعة من الإنترنت لطلب المساعدة. وتتفاوت درجة إدراكه لمبالغة الأعراض. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+        "text": "يفحص التقييم مضمون الأعراض ووظيفتها والوقت الذي تستغرقه والضيق والتجنب وتأثيرها في الحياة. وتراعي معايير شائعة أعراضا مستهلكة للوقت، توصف غالبا بأكثر من ساعة يوميا، أو ضيقا أو تعطيلا ذا أهمية سريرية. ولا يحتاج الشخص إلى تجاوز شرط ساعة من الإنترنت لطلب المساعدة. وتتفاوت درجة إدراكه لمبالغة الأعراض. [المعهد الوطني الأمريكي للصحة النفسية، اضطراب الوسواس القهري](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
       },
       {
         "type": "paragraph",
@@ -448421,11 +448421,11 @@
       },
       {
         "type": "paragraph",
-        "text": "العلاج المعرفي السلوكي مع التعرض ومنع الاستجابة ركيزة علاجية. ويخطط المعالج والشخص لمواجهة محفزات مرتبطة بالوساوس في ظروف مناسبة وآمنة مع العمل على مقاومة الطقس المعتاد أو تغييره. والهدف تحمل عدم اليقين وتعلم استجابات جديدة، لا إثبات أن شيئا سيئا لن يقع أبدا. وهو علاج تعاوني وليس تعريضا قسريا لخطر حقيقي. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+        "text": "العلاج المعرفي السلوكي مع التعرض ومنع الاستجابة ركيزة علاجية. ويخطط المعالج والشخص لمواجهة محفزات مرتبطة بالوساوس في ظروف مناسبة وآمنة مع العمل على مقاومة الطقس المعتاد أو تغييره. والهدف تحمل عدم اليقين وتعلم استجابات جديدة، لا إثبات أن شيئا سيئا لن يقع أبدا. وهو علاج تعاوني وليس تعريضا قسريا لخطر حقيقي. [المعهد الوطني الأمريكي للصحة النفسية، اضطراب الوسواس القهري](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
       },
       {
         "type": "paragraph",
-        "text": "تعد مثبطات إعادة التقاط السيروتونين، ومنها الأدوية الانتقائية، خيارا مثبتا آخر. ويعتمد الاختيار والمراقبة والجمع مع العلاج النفسي على الشدة والتفضيلات والحالات المصاحبة والاستجابة. وقد يستغرق التحسن وقتا، ويناقش تغيير الدواء أو إيقافه مع الواصف. وللأعراض الشديدة المستمرة قد تنظر فرق مختصة في خيارات إضافية، منها تدخلات منتقاة لتنبيه الدماغ بعد موازنة الأدلة والمخاطر. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+        "text": "تعد مثبطات إعادة التقاط السيروتونين، ومنها الأدوية الانتقائية، خيارا مثبتا آخر. ويعتمد الاختيار والمراقبة والجمع مع العلاج النفسي على الشدة والتفضيلات والحالات المصاحبة والاستجابة. وقد يستغرق التحسن وقتا، ويناقش تغيير الدواء أو إيقافه مع الواصف. وللأعراض الشديدة المستمرة قد تنظر فرق مختصة في خيارات إضافية، منها تدخلات منتقاة لتنبيه الدماغ بعد موازنة الأدلة والمخاطر. [المعهد الوطني الأمريكي للصحة النفسية، اضطراب الوسواس القهري](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [المصدر · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
       },
       {
         "type": "heading",
@@ -448433,12 +448433,12 @@
       },
       {
         "type": "paragraph",
-        "text": "قد يخفي الأشخاص الأعراض خوفا من الحكم عليهم أو خجلا من أفكارهم. ويسهل التقييم المحترم الحديث عنها. ويمكن للنوم والدعم الاجتماعي والتعديلات اليومية أن تكمل الرعاية، لكن مطالبة الشخص بالاسترخاء أو وقف التفكير لا تعوض العلاج. وتوضح أبحاث [الميسوفونيا](/articles/misophonia-sound-triggers-brain-research/) أيضا أن تداخل الضيق لا يجعل الحالات المختلفة متطابقة. [المصدر · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (6)](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)"
+        "text": "قد يخفي الأشخاص الأعراض خوفا من الحكم عليهم أو خجلا من أفكارهم. ويسهل التقييم المحترم الحديث عنها. ويمكن للنوم والدعم الاجتماعي والتعديلات اليومية أن تكمل الرعاية، لكن مطالبة الشخص بالاسترخاء أو وقف التفكير لا تعوض العلاج. وتوضح أبحاث [الميسوفونيا](/articles/misophonia-sound-triggers-brain-research/) أيضا أن تداخل الضيق لا يجعل الحالات المختلفة متطابقة. [المعهد الوطني الأمريكي للصحة النفسية، اضطراب الوسواس القهري](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [المصدر · www.psychiatry.org (6)](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)"
       }
     ],
     "sources": [
       {
-        "label": "المصدر · www.nimh.nih.gov",
+        "label": "المعهد الوطني الأمريكي للصحة النفسية، اضطراب الوسواس القهري",
         "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over"
       },
       {
@@ -448524,7 +448524,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "El trastorno obsesivo-compulsivo, o TOC, implica obsesiones intrusivas y/o compulsiones repetitivas que consumen tiempo o causan malestar o deterioro importantes. No es simplemente preferir una habitación ordenada. Alguien puede reconocer que un peligro es improbable y aun así sentirse obligado a comprobar o repetir. El tratamiento puede interrumpir ese ciclo y mejorar la vida diaria. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+        "text": "El trastorno obsesivo-compulsivo, o TOC, implica obsesiones intrusivas y/o compulsiones repetitivas que consumen tiempo o causan malestar o deterioro importantes. No es simplemente preferir una habitación ordenada. Alguien puede reconocer que un peligro es improbable y aun así sentirse obligado a comprobar o repetir. El tratamiento puede interrumpir ese ciclo y mejorar la vida diaria. [NIMH, trastorno obsesivo-compulsivo](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
       },
       {
         "type": "heading",
@@ -448532,7 +448532,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Las obsesiones son pensamientos, impulsos o imágenes recurrentes vividos como intrusivos y no deseados. Pueden referirse a contaminación, responsabilidad por daños, incertidumbre, simetría, religión o sexualidad. El malestar suele relacionarse con el significado temido. Un pensamiento intrusivo no deseado no equivale a un deseo, intención o definición del carácter. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+        "text": "Las obsesiones son pensamientos, impulsos o imágenes recurrentes vividos como intrusivos y no deseados. Pueden referirse a contaminación, responsabilidad por daños, incertidumbre, simetría, religión o sexualidad. El malestar suele relacionarse con el significado temido. Un pensamiento intrusivo no deseado no equivale a un deseo, intención o definición del carácter. [NIMH, trastorno obsesivo-compulsivo](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
       },
       {
         "type": "table",
@@ -448563,7 +448563,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Las compulsiones son conductas o actos mentales repetidos para aliviar malestar o prevenir un acontecimiento temido, a menudo con reglas rígidas. Lavarse o comprobar son visibles; contar, revisar mentalmente, repetir frases o pedir tranquilidad pueden pasar inadvertidos. El alivio puede ser breve y no resolver la incertidumbre. Por eso el TOC puede permanecer oculto. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+        "text": "Las compulsiones son conductas o actos mentales repetidos para aliviar malestar o prevenir un acontecimiento temido, a menudo con reglas rígidas. Lavarse o comprobar son visibles; contar, revisar mentalmente, repetir frases o pedir tranquilidad pueden pasar inadvertidos. El alivio puede ser breve y no resolver la incertidumbre. Por eso el TOC puede permanecer oculto. [NIMH, trastorno obsesivo-compulsivo](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
       },
       {
         "type": "heading",
@@ -448591,7 +448591,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Existe agregación familiar, pero la susceptibilidad heredada no es destino. Intervienen múltiples influencias genéticas y del desarrollo; estrés y ambiente pueden modificar síntomas. La adversidad no constituye una causa universal, y culpar a la persona o a sus padres no es una explicación científica. Imágenes y genética no sustituyen la evaluación clínica. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+        "text": "Existe agregación familiar, pero la susceptibilidad heredada no es destino. Intervienen múltiples influencias genéticas y del desarrollo; estrés y ambiente pueden modificar síntomas. La adversidad no constituye una causa universal, y culpar a la persona o a sus padres no es una explicación científica. Imágenes y genética no sustituyen la evaluación clínica. [NIMH, trastorno obsesivo-compulsivo](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
       },
       {
         "type": "heading",
@@ -448599,7 +448599,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Se valoran contenido y función de los síntomas, tiempo, malestar, evitación e impacto. Los criterios habituales contemplan síntomas que consumen tiempo, a menudo más de una hora diaria, o malestar o deterioro clínicamente significativos. No hace falta superar un cronómetro de internet para pedir ayuda. El grado de conciencia sobre los síntomas varía. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+        "text": "Se valoran contenido y función de los síntomas, tiempo, malestar, evitación e impacto. Los criterios habituales contemplan síntomas que consumen tiempo, a menudo más de una hora diaria, o malestar o deterioro clínicamente significativos. No hace falta superar un cronómetro de internet para pedir ayuda. El grado de conciencia sobre los síntomas varía. [NIMH, trastorno obsesivo-compulsivo](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
       },
       {
         "type": "paragraph",
@@ -448611,11 +448611,11 @@
       },
       {
         "type": "paragraph",
-        "text": "La terapia cognitivo-conductual con exposición y prevención de respuesta, o EPR, es central. Terapeuta y paciente planifican encuentros seguros con desencadenantes mientras trabajan para resistir o modificar el ritual. Se busca tolerar incertidumbre y aprender respuestas nuevas, no garantizar que nunca sucederá nada malo. Es un tratamiento colaborativo, no exposición forzada a peligro real. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+        "text": "La terapia cognitivo-conductual con exposición y prevención de respuesta, o EPR, es central. Terapeuta y paciente planifican encuentros seguros con desencadenantes mientras trabajan para resistir o modificar el ritual. Se busca tolerar incertidumbre y aprender respuestas nuevas, no garantizar que nunca sucederá nada malo. Es un tratamiento colaborativo, no exposición forzada a peligro real. [NIMH, trastorno obsesivo-compulsivo](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
       },
       {
         "type": "paragraph",
-        "text": "Los inhibidores de recaptación de serotonina, incluidos los ISRS, son otra opción establecida. Elección, seguimiento y combinación con psicoterapia dependen de gravedad, preferencias y respuesta. La mejoría puede tardar; los cambios de medicación se consultan con el prescriptor. En síntomas graves persistentes, equipos especializados pueden considerar otras opciones, incluida estimulación cerebral seleccionada, valorando evidencia y riesgos. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+        "text": "Los inhibidores de recaptación de serotonina, incluidos los ISRS, son otra opción establecida. Elección, seguimiento y combinación con psicoterapia dependen de gravedad, preferencias y respuesta. La mejoría puede tardar; los cambios de medicación se consultan con el prescriptor. En síntomas graves persistentes, equipos especializados pueden considerar otras opciones, incluida estimulación cerebral seleccionada, valorando evidencia y riesgos. [NIMH, trastorno obsesivo-compulsivo](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Fuente · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
       },
       {
         "type": "heading",
@@ -448623,12 +448623,12 @@
       },
       {
         "type": "paragraph",
-        "text": "El temor al juicio puede llevar a ocultar síntomas. Una evaluación respetuosa facilita hablar de ellos. Sueño, apoyo social y ajustes cotidianos complementan la atención; pedir relajarse o dejar de pensar no la sustituye. La investigación sobre [misofonía](/articles/misophonia-sound-triggers-brain-research/) también muestra que compartir malestar no convierte condiciones distintas en lo mismo. [Fuente · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (6)](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)"
+        "text": "El temor al juicio puede llevar a ocultar síntomas. Una evaluación respetuosa facilita hablar de ellos. Sueño, apoyo social y ajustes cotidianos complementan la atención; pedir relajarse o dejar de pensar no la sustituye. La investigación sobre [misofonía](/articles/misophonia-sound-triggers-brain-research/) también muestra que compartir malestar no convierte condiciones distintas en lo mismo. [NIMH, trastorno obsesivo-compulsivo](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Fuente · www.psychiatry.org (6)](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)"
       }
     ],
     "sources": [
       {
-        "label": "Fuente · www.nimh.nih.gov",
+        "label": "NIMH, trastorno obsesivo-compulsivo",
         "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over"
       },
       {
@@ -448714,7 +448714,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le trouble obsessionnel-compulsif, ou TOC, associe obsessions intrusives et/ou compulsions répétées qui prennent du temps ou entraînent une détresse ou une gêne importantes. Il ne se résume pas au goût de l’ordre. Une personne peut savoir qu’un danger est improbable et se sentir néanmoins obligée de vérifier ou de répéter. Des traitements efficaces peuvent interrompre ce cycle. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+        "text": "Le trouble obsessionnel-compulsif, ou TOC, associe obsessions intrusives et/ou compulsions répétées qui prennent du temps ou entraînent une détresse ou une gêne importantes. Il ne se résume pas au goût de l’ordre. Une personne peut savoir qu’un danger est improbable et se sentir néanmoins obligée de vérifier ou de répéter. Des traitements efficaces peuvent interrompre ce cycle. [NIMH, trouble obsessionnel compulsif](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
       },
       {
         "type": "heading",
@@ -448722,7 +448722,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les obsessions sont des pensées, images ou impulsions répétées, vécues comme intrusives et non désirées. Elles peuvent concerner contamination, responsabilité, incertitude, symétrie, religion ou sexualité. La souffrance tient souvent au sens redouté de la pensée. Une pensée intrusive non voulue ne constitue ni un souhait, ni une intention, ni une définition du caractère. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+        "text": "Les obsessions sont des pensées, images ou impulsions répétées, vécues comme intrusives et non désirées. Elles peuvent concerner contamination, responsabilité, incertitude, symétrie, religion ou sexualité. La souffrance tient souvent au sens redouté de la pensée. Une pensée intrusive non voulue ne constitue ni un souhait, ni une intention, ni une définition du caractère. [NIMH, trouble obsessionnel compulsif](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
       },
       {
         "type": "table",
@@ -448753,7 +448753,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les compulsions sont des comportements ou actes mentaux répétés pour réduire la détresse ou empêcher un événement redouté, souvent selon des règles rigides. Lavage et vérification sont visibles ; compter, revoir mentalement une scène, répéter des phrases ou demander sans cesse confirmation le sont moins. Le soulagement est parfois bref et l’incertitude demeure. Le trouble peut ainsi rester invisible à l’entourage. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
+        "text": "Les compulsions sont des comportements ou actes mentaux répétés pour réduire la détresse ou empêcher un événement redouté, souvent selon des règles rigides. Lavage et vérification sont visibles ; compter, revoir mentalement une scène, répéter des phrases ou demander sans cesse confirmation le sont moins. Le soulagement est parfois bref et l’incertitude demeure. Le trouble peut ainsi rester invisible à l’entourage. [NIMH, trouble obsessionnel compulsif](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder)"
       },
       {
         "type": "heading",
@@ -448781,7 +448781,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le TOC présente une composante familiale sans déterminisme individuel. Plusieurs influences génétiques et développementales interviennent ; stress et environnement peuvent modifier les symptômes. Une association avec l’adversité ne constitue pas une cause universelle. Accuser la personne ou ses parents n’est pas une explication scientifique. Imagerie et génétique ne remplacent pas l’évaluation clinique. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
+        "text": "Le TOC présente une composante familiale sans déterminisme individuel. Plusieurs influences génétiques et développementales interviennent ; stress et environnement peuvent modifier les symptômes. Une association avec l’adversité ne constitue pas une cause universelle. Accuser la personne ou ses parents n’est pas une explication scientifique. Imagerie et génétique ne remplacent pas l’évaluation clinique. [NIMH, trouble obsessionnel compulsif](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/31371720/)"
       },
       {
         "type": "heading",
@@ -448789,7 +448789,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’évaluation examine contenu, fonction, temps consacré, détresse, évitement et retentissement. Les critères courants retiennent des symptômes chronophages, souvent plus d’une heure par jour, ou une détresse ou gêne cliniquement significative. Il n’est pas nécessaire d’atteindre un seuil au chronomètre pour demander de l’aide. Le degré de recul sur les symptômes varie. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
+        "text": "L’évaluation examine contenu, fonction, temps consacré, détresse, évitement et retentissement. Les critères courants retiennent des symptômes chronophages, souvent plus d’une heure par jour, ou une détresse ou gêne cliniquement significative. Il n’est pas nécessaire d’atteindre un seuil au chronomètre pour demander de l’aide. Le degré de recul sur les symptômes varie. [NIMH, trouble obsessionnel compulsif](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · medlineplus.gov](https://medlineplus.gov/obsessivecompulsivedisorder.html)"
       },
       {
         "type": "paragraph",
@@ -448801,11 +448801,11 @@
       },
       {
         "type": "paragraph",
-        "text": "La thérapie cognitivo-comportementale avec exposition et prévention de la réponse, ou EPR, est centrale. Patient et thérapeute planifient des rencontres adaptées et sûres avec les déclencheurs tout en travaillant sur le rituel habituel. Il s’agit de tolérer l’incertitude et d’apprendre d’autres réponses, pas de garantir l’absence de tout danger. L’EPR est collaborative, sans exposition forcée à un risque réel. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+        "text": "La thérapie cognitivo-comportementale avec exposition et prévention de la réponse, ou EPR, est centrale. Patient et thérapeute planifient des rencontres adaptées et sûres avec les déclencheurs tout en travaillant sur le rituel habituel. Il s’agit de tolérer l’incertitude et d’apprendre d’autres réponses, pas de garantir l’absence de tout danger. L’EPR est collaborative, sans exposition forcée à un risque réel. [NIMH, trouble obsessionnel compulsif](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
       },
       {
         "type": "paragraph",
-        "text": "Les inhibiteurs de recapture de la sérotonine, dont les ISRS, sont une autre option établie. Choix, surveillance et association avec la psychothérapie dépendent notamment de la sévérité et des préférences. L’amélioration peut prendre du temps ; les changements médicamenteux se discutent avec le prescripteur. Pour des symptômes sévères persistants, une équipe spécialisée peut envisager d’autres options, dont certaines stimulations cérébrales. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
+        "text": "Les inhibiteurs de recapture de la sérotonine, dont les ISRS, sont une autre option établie. Choix, surveillance et association avec la psychothérapie dépendent notamment de la sévérité et des préférences. L’amélioration peut prendre du temps ; les changements médicamenteux se discutent avec le prescripteur. Pour des symptômes sévères persistants, une équipe spécialisée peut envisager d’autres options, dont certaines stimulations cérébrales. [NIMH, trouble obsessionnel compulsif](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (2)](https://www.psychiatry.org/patients-families/obsessive-compulsive-disorder/what-is-obsessive-compulsive-disorder) [Source · www.nice.org.uk](https://www.nice.org.uk/guidance/cg31/chapter/Recommendations)"
       },
       {
         "type": "heading",
@@ -448813,12 +448813,12 @@
       },
       {
         "type": "paragraph",
-        "text": "La peur du jugement peut conduire à cacher les symptômes. Une évaluation respectueuse facilite leur expression. Sommeil, soutien social et aménagements peuvent compléter les soins ; demander de se détendre ou de ne plus penser ne les remplace pas. La recherche sur la [misophonie](/articles/misophonia-sound-triggers-brain-research/) rappelle aussi que des détresses communes ne rendent pas les troubles identiques. [Source · www.nimh.nih.gov](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (6)](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)"
+        "text": "La peur du jugement peut conduire à cacher les symptômes. Une évaluation respectueuse facilite leur expression. Sommeil, soutien social et aménagements peuvent compléter les soins ; demander de se détendre ou de ne plus penser ne les remplace pas. La recherche sur la [misophonie](/articles/misophonia-sound-triggers-brain-research/) rappelle aussi que des détresses communes ne rendent pas les troubles identiques. [NIMH, trouble obsessionnel compulsif](https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over) [Source · www.psychiatry.org (6)](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)"
       }
     ],
     "sources": [
       {
-        "label": "Source · www.nimh.nih.gov",
+        "label": "NIMH, trouble obsessionnel compulsif",
         "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over"
       },
       {
@@ -470914,7 +470914,7 @@
         "url": "https://academic.oup.com/schizophreniabulletin/article/50/2/233/7600406"
       },
       {
-        "label": "فريمان وزملاؤه: القطار الافتراضي، 2008",
+        "label": "فريمان وزملاؤه، تجربة القطار الافتراضي",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18378984/"
       },
       {
@@ -471194,7 +471194,7 @@
         "url": "https://academic.oup.com/schizophreniabulletin/article/50/2/233/7600406"
       },
       {
-        "label": "Freeman y colaboradores: tren virtual, 2008",
+        "label": "Freeman y colaboradores, experimento en un tren virtual",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18378984/"
       },
       {
@@ -471474,7 +471474,7 @@
         "url": "https://academic.oup.com/schizophreniabulletin/article/50/2/233/7600406"
       },
       {
-        "label": "Freeman et coll. : train virtuel, 2008",
+        "label": "Freeman et coll., expérience en train virtuel",
         "url": "https://pubmed.ncbi.nlm.nih.gov/18378984/"
       },
       {
@@ -485050,7 +485050,7 @@
         "url": "https://www.nhs.uk/mental-health/conditions/dissociative-disorders/"
       },
       {
-        "label": "لودفيغ وزملاؤه: الضغط وسوء المعاملة في اضطراب الأعراض العصبية الوظيفية، تحليل تلوي 2018",
+        "label": "لودفيغ وزملاؤه، الأحداث المجهدة وسوء المعاملة",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29526521/"
       },
       {
@@ -485591,7 +485591,7 @@
         "url": "https://www.nhs.uk/mental-health/conditions/dissociative-disorders/"
       },
       {
-        "label": "Ludwig y colaboradores: estrés y maltrato en el TNF, metaanálisis de 2018",
+        "label": "Ludwig y colaboradores, sucesos estresantes y maltrato",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29526521/"
       },
       {
@@ -486131,7 +486131,7 @@
         "url": "https://www.nhs.uk/mental-health/conditions/dissociative-disorders/"
       },
       {
-        "label": "Ludwig et coll. : stress et maltraitance dans le TNF, méta-analyse de 2018",
+        "label": "Ludwig et coll., événements stressants et maltraitance",
         "url": "https://pubmed.ncbi.nlm.nih.gov/29526521/"
       },
       {
@@ -491268,11 +491268,11 @@
       },
       {
         "type": "paragraph",
-        "text": "درست تجربة من المرحلة الثانية نشرت عام 2022 السيلوسيبين مع دعم نفسي لدى 233 شخصا يعانون اكتئابا مقاوما للعلاج. ووجد التقييم الرئيسي بعد ثلاثة أسابيع انخفاضا أكبر في الأعراض بإحدى مجموعات الدراسة مقارنة بالمجموعة المقارنة. يدعم ذلك البحث الإضافي ولا يضمن الشفاء أو يلغي أهمية الدعم. وشملت الأحداث الضارة الصداع والغثيان والدوار، مع ضرورة الانتباه إلى نتائج السلامة الخطيرة. [المصدر · pubmed.ncbi.nlm.nih.gov (4)](https://pubmed.ncbi.nlm.nih.gov/36322843/)"
+        "text": "درست تجربة من المرحلة الثانية نشرت عام 2022 السيلوسيبين مع دعم نفسي لدى 233 شخصا يعانون اكتئابا مقاوما للعلاج. ووجد التقييم الرئيسي بعد ثلاثة أسابيع انخفاضا أكبر في الأعراض بإحدى مجموعات الدراسة مقارنة بالمجموعة المقارنة. يدعم ذلك البحث الإضافي ولا يضمن الشفاء أو يلغي أهمية الدعم. وشملت الأحداث الضارة الصداع والغثيان والدوار، مع ضرورة الانتباه إلى نتائج السلامة الخطيرة. [غودوين وزملاؤه، تجربة حول الاكتئاب المقاوم للعلاج](https://pubmed.ncbi.nlm.nih.gov/36322843/)"
       },
       {
         "type": "paragraph",
-        "text": "للتجارب قيود مهمة: قد تكشف التأثيرات الذاتية القوية هوية العلاج، وتؤثر التوقعات في النتائج، ولا تمثل العينات المنتقاة كل أصحاب التاريخ الطبي المعقد. وقد يقصر المتابعة عن كشف الاستمرار أو الأضرار النادرة. والتجربة السريرية والخدمة المنظمة محليا والدواء المرخص فئات مختلفة، ويتحدد الوضع القانوني والطبي بحسب المركب والاستطباب والبلد. [المصدر · pubmed.ncbi.nlm.nih.gov (4)](https://pubmed.ncbi.nlm.nih.gov/36322843/) [المصدر · pubmed.ncbi.nlm.nih.gov (5)](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+        "text": "للتجارب قيود مهمة: قد تكشف التأثيرات الذاتية القوية هوية العلاج، وتؤثر التوقعات في النتائج، ولا تمثل العينات المنتقاة كل أصحاب التاريخ الطبي المعقد. وقد يقصر المتابعة عن كشف الاستمرار أو الأضرار النادرة. والتجربة السريرية والخدمة المنظمة محليا والدواء المرخص فئات مختلفة، ويتحدد الوضع القانوني والطبي بحسب المركب والاستطباب والبلد. [غودوين وزملاؤه، تجربة حول الاكتئاب المقاوم للعلاج](https://pubmed.ncbi.nlm.nih.gov/36322843/) [المصدر · pubmed.ncbi.nlm.nih.gov (5)](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
       },
       {
         "type": "heading",
@@ -491301,7 +491301,7 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/36940333/"
       },
       {
-        "label": "وصف المرجع بالإنجليزية · Goodwin and colleagues, 2022: Psilocybin depression trial",
+        "label": "غودوين وزملاؤه، تجربة حول الاكتئاب المقاوم للعلاج",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36322843/"
       },
       {
@@ -491442,11 +491442,11 @@
       },
       {
         "type": "paragraph",
-        "text": "Un ensayo de fase 2 de 2022 estudió psilocibina con apoyo psicológico en 233 personas con depresión resistente. A las tres semanas, un grupo mostró mayor reducción de síntomas que el comparador. Esto justifica investigar más, pero no garantiza curación ni demuestra que el apoyo sea innecesario. Entre los acontecimientos adversos hubo cefalea, náuseas y mareo; los resultados graves de seguridad requieren atención. [Fuente · pubmed.ncbi.nlm.nih.gov (4)](https://pubmed.ncbi.nlm.nih.gov/36322843/)"
+        "text": "Un ensayo de fase 2 de 2022 estudió psilocibina con apoyo psicológico en 233 personas con depresión resistente. A las tres semanas, un grupo mostró mayor reducción de síntomas que el comparador. Esto justifica investigar más, pero no garantiza curación ni demuestra que el apoyo sea innecesario. Entre los acontecimientos adversos hubo cefalea, náuseas y mareo; los resultados graves de seguridad requieren atención. [Goodwin y colaboradores, ensayo sobre depresión resistente](https://pubmed.ncbi.nlm.nih.gov/36322843/)"
       },
       {
         "type": "paragraph",
-        "text": "Los efectos subjetivos dificultan el enmascaramiento, las expectativas influyen y los participantes seleccionados no representan todos los historiales médicos. Un seguimiento corto puede pasar por alto duración del beneficio o daños infrecuentes. Un ensayo, un servicio regulado localmente y un medicamento autorizado son categorías distintas. El estatus depende de sustancia, indicación y jurisdicción. [Fuente · pubmed.ncbi.nlm.nih.gov (4)](https://pubmed.ncbi.nlm.nih.gov/36322843/) [Fuente · pubmed.ncbi.nlm.nih.gov (5)](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+        "text": "Los efectos subjetivos dificultan el enmascaramiento, las expectativas influyen y los participantes seleccionados no representan todos los historiales médicos. Un seguimiento corto puede pasar por alto duración del beneficio o daños infrecuentes. Un ensayo, un servicio regulado localmente y un medicamento autorizado son categorías distintas. El estatus depende de sustancia, indicación y jurisdicción. [Goodwin y colaboradores, ensayo sobre depresión resistente](https://pubmed.ncbi.nlm.nih.gov/36322843/) [Fuente · pubmed.ncbi.nlm.nih.gov (5)](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
       },
       {
         "type": "heading",
@@ -491475,7 +491475,7 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/36940333/"
       },
       {
-        "label": "Referencia en inglés · Goodwin and colleagues, 2022: Psilocybin depression trial",
+        "label": "Goodwin y colaboradores, ensayo sobre depresión resistente",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36322843/"
       },
       {
@@ -491616,11 +491616,11 @@
       },
       {
         "type": "paragraph",
-        "text": "Dans un essai de phase 2 publié en 2022 auprès de 233 personnes présentant une dépression résistante, la psilocybine a été étudiée avec un soutien psychologique. À trois semaines, un groupe présentait une réduction des symptômes supérieure à celle du groupe comparateur. Cela justifie de poursuivre les recherches, sans garantir une guérison ni rendre l’accompagnement inutile. Céphalées, nausées, vertiges et événements graves imposent une surveillance. [Source · pubmed.ncbi.nlm.nih.gov (4)](https://pubmed.ncbi.nlm.nih.gov/36322843/)"
+        "text": "Dans un essai de phase 2 publié en 2022 auprès de 233 personnes présentant une dépression résistante, la psilocybine a été étudiée avec un soutien psychologique. À trois semaines, un groupe présentait une réduction des symptômes supérieure à celle du groupe comparateur. Cela justifie de poursuivre les recherches, sans garantir une guérison ni rendre l’accompagnement inutile. Céphalées, nausées, vertiges et événements graves imposent une surveillance. [Goodwin et coll., essai sur la dépression résistante](https://pubmed.ncbi.nlm.nih.gov/36322843/)"
       },
       {
         "type": "paragraph",
-        "text": "Les effets subjectifs rendent parfois l’aveugle difficile ; les attentes influencent les résultats, et les participants sélectionnés ne représentent pas toutes les situations médicales. Le suivi peut être insuffisant pour mesurer durabilité et risques rares. Un essai, un service réglementé localement et un médicament autorisé sont des catégories différentes. Leur statut dépend de la substance, de l’indication et du pays. [Source · pubmed.ncbi.nlm.nih.gov (4)](https://pubmed.ncbi.nlm.nih.gov/36322843/) [Source · pubmed.ncbi.nlm.nih.gov (5)](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
+        "text": "Les effets subjectifs rendent parfois l’aveugle difficile ; les attentes influencent les résultats, et les participants sélectionnés ne représentent pas toutes les situations médicales. Le suivi peut être insuffisant pour mesurer durabilité et risques rares. Un essai, un service réglementé localement et un médicament autorisé sont des catégories différentes. Leur statut dépend de la substance, de l’indication et du pays. [Goodwin et coll., essai sur la dépression résistante](https://pubmed.ncbi.nlm.nih.gov/36322843/) [Source · pubmed.ncbi.nlm.nih.gov (5)](https://pubmed.ncbi.nlm.nih.gov/18593734/)"
       },
       {
         "type": "heading",
@@ -491649,7 +491649,7 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/36940333/"
       },
       {
-        "label": "Référence en anglais · Goodwin and colleagues, 2022: Psilocybin depression trial",
+        "label": "Goodwin et coll., essai sur la dépression résistante",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36322843/"
       },
       {
@@ -505087,7 +505087,7 @@
     ],
     "sources": [
       {
-        "label": "إليا وزملاؤها: دراسة RP11 المحكمة، 30 سبتمبر 2026",
+        "label": "إيليا وزملاؤها، دراسة خلايا الشبكية",
         "url": "https://www.nature.com/articles/s41467-026-78065-z"
       },
       {
@@ -505280,7 +505280,7 @@
     ],
     "sources": [
       {
-        "label": "Elia y colaboradores: estudio RP11 revisado por pares, 30 de septiembre de 2026",
+        "label": "Elia y colaboradores, estudio de células de la retina",
         "url": "https://www.nature.com/articles/s41467-026-78065-z"
       },
       {
@@ -505473,7 +505473,7 @@
     ],
     "sources": [
       {
-        "label": "Elia et collègues : étude RP11 évaluée par les pairs, 30 septembre 2026",
+        "label": "Elia et coll., étude de cellules rétiniennes",
         "url": "https://www.nature.com/articles/s41467-026-78065-z"
       },
       {
@@ -529145,7 +529145,7 @@
         "url": "https://findahelpline.com/"
       },
       {
-        "label": "عرض حكومة جنيف لقرار هيئة سويس ميديك",
+        "label": "كانتون جنيف، رأي هيئة سويس ميديك",
         "url": "https://ge.ch/grandconseil/data/texte/Q04015A.pdf#page=2"
       },
       {
@@ -529228,7 +529228,7 @@
         "url": "https://findahelpline.com/"
       },
       {
-        "label": "Resumen del dictamen de Swissmedic por el Gobierno de Ginebra",
+        "label": "Cantón de Ginebra, dictamen de Swissmedic",
         "url": "https://ge.ch/grandconseil/data/texte/Q04015A.pdf#page=2"
       },
       {
@@ -529311,7 +529311,7 @@
         "url": "https://findahelpline.com/"
       },
       {
-        "label": "Synthèse du Conseil d’État genevois sur l’avis de Swissmedic",
+        "label": "Canton de Genève, avis de Swissmedic",
         "url": "https://ge.ch/grandconseil/data/texte/Q04015A.pdf#page=2"
       },
       {
@@ -547002,7 +547002,7 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/1621022/"
       },
       {
-        "label": "مانييري وزملاؤها: EEG، 2021",
+        "label": "ماينييري وزملاؤها، تخطيط الدماغ وشلل النوم",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33283752/"
       },
       {
@@ -547299,7 +547299,7 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/1621022/"
       },
       {
-        "label": "Mainieri y colaboradores: EEG, 2021",
+        "label": "Mainieri y colaboradores, EEG y parálisis del sueño",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33283752/"
       },
       {
@@ -547596,7 +547596,7 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/1621022/"
       },
       {
-        "label": "Mainieri et coll. : EEG, 2021",
+        "label": "Mainieri et coll., EEG et paralysie du sommeil",
         "url": "https://pubmed.ncbi.nlm.nih.gov/33283752/"
       },
       {

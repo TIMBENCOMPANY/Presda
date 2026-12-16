@@ -21,7 +21,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/cancer-research-conceptual-laboratory.png",
     "alt": "رسم تصوري لمختبر مولد بالذكاء الاصطناعي مع شريط وأشكال جزيئية رمزية، وليس صورة خلايا سرطانية حقيقية أو دليلا علاجيا"
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "في بيانات الجمعية نفسها كان البقاء النسبي لسرطان الثدي لدى النساء أكبر من 99% عندما كان موضعيا، مقابل 33% عند الانتشار البعيد. كان القولون والمستقيم 91% مقابل 15%، والرئة والشعب 65% مقابل 10%، والبنكرياس 44% مقابل 3%. الموضعية تعني اقتصار المرض على عضو المنشأ، والبعيدة تعني انتقاله إلى مواقع نائية. لا تتطابق فئات السجل مع كل نظم المراحل السريرية. [الجمعية الأمريكية للسرطان: أرقام 2026، الجدولان 7 و8](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf)"
+      "text": "تُظهر بيانات الجمعية الأمريكية للسرطان عن الحالات المشخّصة بين عامي 2015 و2021 أن معدل البقاء النسبي لخمس سنوات لدى النساء المصابات بسرطان الثدي تجاوز 99% حين اقتصر المرض على الثدي، وبلغ 33% عند انتشاره إلى أعضاء بعيدة. وبلغ المعدلان على الترتيب 91% و15% لسرطان القولون والمستقيم، و65% و10% لسرطان الرئة والشعب الهوائية، و44% و3% لسرطان البنكرياس. وقد تختلف فئات الانتشار في السجل عن المراحل المستخدمة في العيادة. [الجمعية الأمريكية للسرطان: أرقام 2026، الجدولان 7 و8](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf)"
     },
     {
       "type": "paragraph",
@@ -206,7 +206,7 @@
   ],
   "sources": [
     {
-      "label": "الجمعية الأمريكية للسرطان: أرقام 2026، الجدولان 7 و8",
+      "label": "الجمعية الأمريكية للسرطان، الجدولان 7 و8 من تقرير 2026",
       "url": "https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf"
     },
     {

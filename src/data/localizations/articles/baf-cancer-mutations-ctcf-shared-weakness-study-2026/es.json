@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Un estudio de Nature propone una explicación de cómo ciertas mutaciones en un complejo regulador de genes favorecen el cáncer. Afecta a alteraciones relacionadas con BAF, una familia descrita en alrededor del 20% de los cánceres humanos. Los investigadores identifican una dependencia de CTCF y la organización del ADN que podría orientar nuevos fármacos. No demuestran curar a uno de cada cinco pacientes ni un tratamiento único eficaz para todos esos tumores. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      "text": "Un estudio de Nature propone una explicación de cómo ciertas mutaciones en un complejo regulador de genes favorecen el cáncer. Afecta a alteraciones relacionadas con BAF, una familia descrita en alrededor del 20% de los cánceres humanos. Los investigadores identifican una dependencia de CTCF y la organización del ADN que podría orientar nuevos fármacos. No demuestran curar a uno de cada cinco pacientes ni un tratamiento único eficaz para todos esos tumores. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
     },
     {
       "type": "heading",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Publicado el 28 de octubre de 2026, el trabajo se titula SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine describe un mecanismo que conecta la disfunción de BAF con cambios de actividad génica. Es investigación mecanística y preclínica. El 20% expresa la frecuencia de una familia de mutaciones, no una tasa de respuesta observada en un ensayo clínico. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
+      "text": "Publicado el 28 de octubre de 2026, el trabajo se titula SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin. Weill Cornell Medicine describe un mecanismo que conecta la disfunción de BAF con cambios de actividad génica. Es investigación mecanística y preclínica. El 20% expresa la frecuencia de una familia de mutaciones, no una tasa de respuesta observada en un ensayo clínico. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations) [Fuente · www.nature.com](https://www.nature.com/articles/s41586-026-11197-w)"
     },
     {
       "type": "table",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El resumen institucional señala que eliminar CTCF revirtió efectos relacionados con malignidad en un modelo animal. Identifica también PBAF e ISWI como socios cuya eliminación bloqueó efectos de las mutaciones BAF. Son candidatos biológicos, no pruebas de que un fármaco pueda reproducir una eliminación genética con seguridad, alcanzar todas las células tumorales o preservar tejidos sanos que necesitan esas proteínas. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+      "text": "El resumen institucional señala que eliminar CTCF revirtió efectos relacionados con malignidad en un modelo animal. Identifica también PBAF e ISWI como socios cuya eliminación bloqueó efectos de las mutaciones BAF. Son candidatos biológicos, no pruebas de que un fármaco pueda reproducir una eliminación genética con seguridad, alcanzar todas las células tumorales o preservar tejidos sanos que necesitan esas proteínas. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
     },
     {
       "type": "subheading",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El equipo examinó datos humanos y describió asociaciones compatibles con el mecanismo. Relacionar una alteración molecular con resultados no equivale a asignar aleatoriamente un tratamiento y medir su beneficio. Importan el tumor, otras mutaciones y tratamientos previos. Una vía compartida no hace idénticas todas las dependencias ni garantiza respuesta a una misma dosis. [Fuente · research.weill.cornell.edu](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
+      "text": "El equipo examinó datos humanos y describió asociaciones compatibles con el mecanismo. Relacionar una alteración molecular con resultados no equivale a asignar aleatoriamente un tratamiento y medir su beneficio. Importan el tumor, otras mutaciones y tratamientos previos. Una vía compartida no hace idénticas todas las dependencias ni garantiza respuesta a una misma dosis. [Weill Cornell Medicine, mutaciones relacionadas con el cáncer](https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations)"
     },
     {
       "type": "heading",
@@ -120,7 +120,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente · research.weill.cornell.edu",
+      "label": "Weill Cornell Medicine, mutaciones relacionadas con el cáncer",
       "url": "https://research.weill.cornell.edu/about-us/news-updates/unifying-mechanism-cancer-driving-mutations"
     },
     {
