@@ -9,7 +9,7 @@ export const pillCultureArticle: Article = {
   "category": "Lifestyle",
   "schemaType": "Article",
   "date": "2026-10-16",
-  "lastUpdated": "2026-10-16",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "10 min read",
@@ -35,7 +35,7 @@ export const pillCultureArticle: Article = {
     "## Six colors, overlapping meanings",
     "The following table describes recurring uses, rather than assigning people to permanent camps. White, purple and pink are especially unstable labels. The ADL’s glossary documents several political and extremist uses, but its focus is not a census of everyone using these words. Context, surrounding claims and behavior matter more than the color alone. [ADL: online pill terminology](https://midwest.adl.org/resources/article/extremist-medicine-cabinet-guide-online-pills)",
     "[[PILL_CULTURE_COMPARISON]]",
-    "Pink illustrates why a neat rainbow can mislead. A 2024 digital ethnography by Debora Maria Pizzimenti and Assunta Penna examined 1,042 comments collected from the women-centered Vindicta subreddit. It found discussions of exclusion, appearance and beauty improvement within a contradictory ideological setting. That is evidence about one selected online space, not a portrait of all women, all feminists or every person using “pink pill.” [Pizzimenti and Penna: femcel ethnography](https://italiansociologicalreview.com/ojs/index.php/ISR/article/download/729/533/2712)",
+    "Who gets to define a label? In 2024, Debora Maria Pizzimenti and Assunta Penna examined discussions on Vindicta, a Reddit forum. The authors describe women saying that others dismissed their accounts of loneliness on the assumption that any woman could find a partner. The study helps explain a dispute over who can claim an identity. It does not establish a universal meaning for “pink pill” or tell us how common those views are. [University of Messina, Pizzimenti and Penna (2024), study abstract](https://unifind.unime.it/resource/item/459387)",
     "## The red pill: awakening according to whom?",
     "In relationship-oriented red-pill spaces, awakening commonly means accepting the claim that society conceals uncomfortable truths about women and male status. Advice about exercise, confidence or finances can sit beside assertions that women are inherently manipulative or that intimacy is a competition men must dominate. These are distinct propositions. The usefulness of a workout does not establish the truth of a theory about half the population.",
     "Ging’s analysis helps explain a recurring contradiction: some participants celebrate masculine dominance while also describing men as powerless victims. The contrast can make failure fit the worldview rather than challenge it. Success may be credited to discovering the rules; disappointment may be blamed on women or feminism. This is an interpretive pattern documented in particular communities, not a description of every man who uses the metaphor.",
@@ -79,8 +79,8 @@ export const pillCultureArticle: Article = {
       "url": "https://midwest.adl.org/resources/article/extremist-medicine-cabinet-guide-online-pills"
     },
     {
-      "name": "Pizzimenti and Penna: femcel ethnography",
-      "url": "https://italiansociologicalreview.com/ojs/index.php/ISR/article/download/729/533/2712"
+      "url": "https://unifind.unime.it/resource/item/459387",
+      "name": "University of Messina, Pizzimenti and Penna (2024), study abstract"
     },
     {
       "name": "Bachaud and Johns: evolutionary psychology and the manosphere",
