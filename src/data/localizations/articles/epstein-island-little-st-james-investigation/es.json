@@ -9,13 +9,13 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "LA ISLA DE EPSTEIN: ¿QUÉ OCURRIÓ REALMENTE EN LITTLE ST. JAMES?",
+  "title": "Little St. James, el caso Epstein y los límites de los documentos públicos",
   "excerpt": "Detrás de los rumores sobre la isla privada de Jeffrey Epstein hay una historia documentada de abusos, acusaciones de trata, investigaciones y preguntas sin respuesta.",
   "headlineHighlights": {
-    "red": "LA ISLA DE EPSTEIN",
-    "gold": "LITTLE ST. JAMES"
+    "red": "Little St. James",
+    "gold": "caso Epstein"
   },
-  "seoTitle": "La isla de Epstein: qué ocurrió en Little St. James | PRESDA",
+  "seoTitle": "Little St. James, el caso Epstein y los límites de los documentos públicos",
   "description": "Qué muestran las pruebas sobre la isla de Epstein: Little St. James, documentos judiciales, testimonios, registros del FBI, Maxwell y listas de vuelos.",
   "keywords": [
     "isla de Epstein",
@@ -28,7 +28,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/epstein-island-presda-ai-editorial-2026.jpg",
     "alt": "Representación editorial con IA de una isla tropical y un edificio con cúpula para el artículo sobre Little St. James; no es una fotografía documental"
@@ -485,7 +485,7 @@
   ],
   "sources": [
     {
-      "label": "DOJ: Maxwell sentencing, 28 June 2022",
+      "label": "Departamento de Justicia de EE. UU., sentencia de Maxwell del 28 de junio de 2022",
       "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
     },
     {

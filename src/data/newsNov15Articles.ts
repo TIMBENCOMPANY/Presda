@@ -3093,46 +3093,42 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "735",
     "slug": "eisenkot-government-announcement-netanyahu-knesset-2026",
-    "title": "The End of the Netanyahu Era? Eisenkot Announces a Government Awaiting Approval",
-    "seoTitle": "Eisenkot Announces Government, Knesset Approval Still Ahead",
+    "title": "Gadi Eisenkot Becomes Israel’s Prime Minister After Knesset Vote",
+    "seoTitle": "Gadi Eisenkot Becomes Israel’s Prime Minister After Knesset Vote",
     "seoTitleAbsolute": true,
-    "metaDescription": "What Eisenkot’s December 6 announcement means, why Knesset approval matters and why Netanyahu’s departure cannot yet be treated as complete.",
-    "excerpt": "What Eisenkot’s December 6 announcement means, why Knesset approval matters and why Netanyahu’s departure cannot yet be treated as complete.",
+    "metaDescription": "The Knesset approved Israel’s 38th government on December 10, 2026 by 58 votes to 50. Gadi Eisenkot succeeded Benjamin Netanyahu as prime minister.",
+    "excerpt": "The Knesset approved Israel’s 38th government on December 10, 2026 by 58 votes to 50. Gadi Eisenkot succeeded Benjamin Netanyahu as prime minister.",
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-12-07",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/eisenkot-government-announcement-netanyahu-knesset-2026.jpg",
     "coverAlt": "AI-generated political composite depicting Eisenkot, Netanyahu and the Knesset",
     "headlineHighlights": {
-      "red": "Netanyahu Era?",
-      "gold": "Eisenkot"
+      "red": "Gadi Eisenkot",
+      "gold": "Knesset"
     },
     "tags": [
       "Netanyahu Era?",
       "World"
     ],
     "content": [
-      "Gadi Eisenkot announced on December 6, 2026 that he had assembled a government to put before Israel’s parliament. That is a consequential step toward replacing Benjamin Netanyahu, but it is not a completed transfer of power. At this article’s December 7 verification, parliamentary approval and the swearing-in remained the decisive steps ahead. [Associated Press: Eisenkot announces proposed government, 6 December 2026](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165)",
-      "## What Eisenkot has actually announced",
-      "The published transcript of his telephone conversation with President Isaac Herzog records a notification that he could form a government based on four parties. A notification establishes a political claim and triggers the next institutional stage. It does not establish that every member will support the cabinet when a recorded vote takes place. [Times of Israel: transcript of Eisenkot’s notification to Herzog, 6 December 2026](https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/)",
+      "Gadi Eisenkot took office as Israel’s prime minister on December 10, 2026, succeeding Benjamin Netanyahu. The Knesset approved Israel’s 38th government with 58 votes in favour, 50 against and 11 abstentions. Eisenkot and his ministers then took the oath of office. [Knesset, confidence vote on December 10](https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx)",
+      "## What changed after December 6",
+      "The December 7 edition of this report covered Eisenkot’s notification to President Isaac Herzog the previous day. At that point Eisenkot had announced a proposed government. The parliamentary vote four days after that announcement established who would take office. [Associated Press: Eisenkot announces proposed government, 6 December 2026](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165) [Times of Israel: transcript of Eisenkot’s notification to Herzog, 6 December 2026](https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/)",
       "[[WORLD48_735]]",
       "## How the election led to this moment",
       "Following the October 27 election, Herzog gave Eisenkot the formation mandate on November 8. The presidency recorded recommendations from factions representing 67 members for Eisenkot, 46 for Netanyahu and seven who recommended nobody. Those numbers describe presidential consultations, not the final size of a governing coalition. Confusing the two would turn an expression of preference into a fictitious confidence vote. [Presidency of Israel: government formation mandate, 8 November 2026](https://www.president.gov.il/en/president-herzog-tasks-gadi-eisenkot-with-forming-a-government/)",
       "Israel elects a 120-member Knesset rather than directly electing a prime minister on a separate national ballot. Parliamentary representation and the ability to assemble support therefore matter more than a single party’s finishing position. The presidency explicitly noted that Likud was the largest incoming faction while explaining why Eisenkot received the first opportunity. [Israel Democracy Institute: Knesset and government formation, 2026](https://en.idi.org.il/articles/64066)",
       "## Why a confidence vote matters",
       "Basic Law: The Government separates the formation process from the establishment of a cabinet. The proposed government must present its policy guidelines, composition and ministerial responsibilities to the Knesset and obtain its confidence. Only then does the parliamentary proposal become the new governing authority. A press statement cannot substitute for that procedure. [Knesset: Basic Law, The Government](https://m.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawTheGovernment.pdf)",
-      "### A minority government is not an arithmetic impossibility",
-      "A minority cabinet can survive with parliamentary support from outside its participating parties. That support may concern investiture without implying agreement on every future law. Coalition membership, recommendations to the president, abstentions and votes for confidence are different categories. The public record should identify which category each number represents before treating it as a majority. [Israel Democracy Institute: Knesset and government formation, 2026](https://en.idi.org.il/articles/64066)",
-      "## Does Netanyahu remain prime minister?",
-      "The outgoing government continues to perform its functions until a new government is established. This continuity prevents an executive vacuum, although legal restraint applies to caretaker decision-making. At the verification point for this report, describing Netanyahu as already removed would go beyond the confirmed institutional record. The accurate formulation is that Eisenkot is seeking parliamentary approval for a replacement government. [Israel Democracy Institute: caretaker government powers, 2026](https://en.idi.org.il/articles/67148)",
+      "### What the vote count means",
+      "The 58 votes in favour exceeded the opposing votes by eight. The 11 abstentions count separately. The three reported figures add up to 119 of the Knesset’s 120 members. The published tally alone does not explain the remaining seat. [Knesset, confidence vote on December 10](https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx)",
       "## What would make the political change durable?",
-      "Winning investiture and maintaining a government are separate challenges. A cabinet must handle budgets, legislation and oversight while its partners retain different priorities. Its durability depends on continuing parliamentary cooperation, not simply the symbolism of replacing a long-serving leader. Nor does a change of prime minister by itself establish a change in policy toward Palestinians, regional security or domestic institutions. Those questions require scrutiny of actual decisions. [Israel Democracy Institute: Knesset and government formation, 2026](https://en.idi.org.il/articles/64066) [Israel Democracy Institute: caretaker government powers, 2026](https://en.idi.org.il/articles/67148)",
-      "## What to watch next",
-      "The most useful markers are an official parliamentary sitting, the published confidence result, the cabinet’s sworn composition and its policy programme. They allow readers to distinguish a negotiation breakthrough from the exercise of power. This report is a dated account, not a live result service; later developments should be checked against the Knesset and presidency before interpreting this moment as the definitive end of an era."
+      "Winning investiture and maintaining a government are separate challenges. A cabinet must handle budgets, legislation and oversight while its partners retain different priorities. Its durability depends on continuing parliamentary cooperation, not simply the symbolism of replacing a long-serving leader. Nor does a change of prime minister by itself establish a change in policy toward Palestinians, regional security or domestic institutions. Those questions require scrutiny of actual decisions. [Israel Democracy Institute: Knesset and government formation, 2026](https://en.idi.org.il/articles/64066) [Israel Democracy Institute: caretaker government powers, 2026](https://en.idi.org.il/articles/67148)"
     ],
     "references": [
       {
@@ -3158,35 +3154,18 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "Israel Democracy Institute: caretaker government powers, 2026",
         "url": "https://en.idi.org.il/articles/67148"
+      },
+      {
+        "name": "Knesset, confidence vote on December 10",
+        "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx"
       }
     ],
     "relatedSlugs": [
       "syria-liberation-day-2026-two-years-assad-fall",
       "gambia-marble-voting-system-2026-election"
     ],
-    "faq": [
-      {
-        "question": "Has Netanyahu officially left office?",
-        "answer": "Not in the institutional record verified for this report on December 7. An announcement is distinct from parliamentary approval and swearing-in."
-      },
-      {
-        "question": "Who gave Eisenkot the formation mandate?",
-        "answer": "President Isaac Herzog, on November 8, 2026."
-      },
-      {
-        "question": "Do the 67 recommendations equal 67 coalition members?",
-        "answer": "No. Presidential recommendations are distinct from coalition membership and confidence votes."
-      },
-      {
-        "question": "Can a minority government take office?",
-        "answer": "Yes, if it obtains the necessary parliamentary confidence, including possible outside support."
-      },
-      {
-        "question": "Is the supplied image documentary evidence?",
-        "answer": "No. It is an AI-generated editorial composite."
-      }
-    ],
-    "readingTime": "4 min read"
+    "faq": [],
+    "readingTime": "3 min read"
   },
   {
     "id": "736",

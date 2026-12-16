@@ -15772,17 +15772,17 @@ export const articles: Article[] = [
   {
   "id": "075",
   "slug": "epstein-island-little-st-james-investigation",
-  "title": "EPSTEIN ISLAND: WHAT REALLY HAPPENED ON LITTLE ST. JAMES?",
-  "seoTitle": "Epstein Island: What Really Happened on Little St. James? | PRESDA",
+  "title": "Little St. James, the Epstein Case and the Limits of the Public Record",
+  "seoTitle": "Little St. James, the Epstein Case and the Limits of the Public Record",
   "metaDescription": "A careful investigation of Jeffrey Epstein Island, Little St. James, the Epstein files, court allegations, FBI searches, Maxwell, flight logs and what evidence actually shows.",
   "headlineHighlights": {
-    "red": "EPSTEIN ISLAND",
-    "gold": "LITTLE ST. JAMES"
+    "red": "Little St. James",
+    "gold": "Epstein Case"
   },
   "excerpt": "Behind the rumors surrounding Jeffrey Epstein's private island lies a documented story of abuse, trafficking allegations, investigations and unanswered questions.",
   "category": "World",
   "date": "2026-09-15",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "coverImage": "/articles/epstein-island-presda-ai-editorial-2026.jpg",
   "heroPreserveAspect": true,

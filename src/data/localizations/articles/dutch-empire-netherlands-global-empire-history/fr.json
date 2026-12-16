@@ -9,7 +9,7 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "L'EMPIRE NÉERLANDAIS : COMMENT LES PAYS-BAS ONT CONSTRUIT UN EMPIRE MONDIAL",
+  "title": "Commerce maritime et domination coloniale des compagnies néerlandaises",
   "excerpt": "L'Empire néerlandais est né d'un État commerçant républicain, de compagnies à charte et de guerre maritime, reliant Amsterdam à l'Asie, à l'Afrique et aux Amériques tout en s'appuyant sur la conquête, l'esclavage et le travail forcé.",
   "quote": "> L'Empire néerlandais a associé la finance et les compétences maritimes à la domination des entreprises, à la conquête et au travail forcé sur plusieurs continents.",
   "seoTitle": "Histoire de l'Empire néerlandais : VOC, WIC, commerce, esclavage et décolonisation",
@@ -197,7 +197,7 @@
   ],
   "sources": [
     {
-      "label": "Rijksmuseum : La République néerlandaise",
+      "label": "Rijksmuseum, la République néerlandaise",
       "url": "https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003"
     },
     {
@@ -252,8 +252,8 @@
     }
   ],
   "headlineHighlights": {
-    "red": "EMPIRE NÉERLANDAIS",
-    "gold": "EMPIRE MONDIAL"
+    "red": "Commerce maritime",
+    "gold": "compagnies néerlandaises"
   },
   "readingTimeMinutes": 14
 }

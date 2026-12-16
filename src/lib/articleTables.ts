@@ -1008,7 +1008,7 @@ export const articleTables: Record<string, ArticleTableConfig> = {
     "caption": "Government formation: verified distinctions",
     "headers": [
       "Milestone",
-      "Status at verification on 7 December 2026"
+      "Timeline through 10 December 2026"
     ],
     "rows": [
       [
@@ -1025,7 +1025,7 @@ export const articleTables: Record<string, ArticleTableConfig> = {
       ],
       [
         "Transfer of power",
-        "Requires parliamentary approval and swearing-in"
+        "Confidence vote and swearing-in on December 10"
       ]
     ],
     "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",

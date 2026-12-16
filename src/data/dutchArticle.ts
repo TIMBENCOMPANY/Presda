@@ -3,13 +3,13 @@ import type { Article } from "@/data/articles";
 export const dutchArticle: Article = {
   id: "153",
   slug: "dutch-empire-netherlands-global-empire-history",
-  title: "THE DUTCH EMPIRE: HOW THE NETHERLANDS BUILT A GLOBAL EMPIRE",
+  title: "Dutch Overseas Trade and Colonial Rule Under the VOC and WIC",
   seoTitle: "Dutch Empire History: VOC, WIC, Trade, Slavery and Decolonization",
   metaDescription: "Trace Dutch Empire history from the Revolt and Amsterdam’s Golden Age to the VOC, WIC, Indonesia, Suriname, slavery and decolonization.",
   schemaType: "Article",
   headlineHighlights: {
-    red: "DUTCH EMPIRE",
-    gold: ["NETHERLANDS", "GLOBAL EMPIRE"]
+    red: "Dutch Overseas Trade",
+    gold: "Colonial Rule"
   },
   excerpt: "The Dutch Empire grew from a republican trading state, chartered companies and maritime warfare, linking Amsterdam to Asia, Africa and the Americas while relying on conquest, slavery and forced labor.",
   category: "History",

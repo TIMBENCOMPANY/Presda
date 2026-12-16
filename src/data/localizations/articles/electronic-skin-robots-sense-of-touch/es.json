@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-01",
     "terminologyChecked": true
   },
-  "title": "PIEL ELECTRÓNICA: DAR A LOS ROBOTS EL SENTIDO HUMANO DEL TACTO",
+  "title": "Cómo ayuda la piel electrónica a los robots a detectar el contacto",
   "seoTitle": "Piel electrónica: cómo los robots detectan el tacto",
   "description": "La piel electrónica convierte presión, calor y daños en señales. Analizamos los experimentos, el aprendizaje automático y los límites del tacto robótico.",
   "excerpt": "La piel electrónica convierte presión, calor y daños en señales. Analizamos los experimentos, el aprendizaje automático y los límites del tacto robótico.",
   "headlineHighlights": {
-    "red": "PIEL ELECTRÓNICA",
-    "gold": "SENTIDO HUMANO DEL TACTO"
+    "red": "piel electrónica",
+    "gold": "robots"
   },
   "keywords": [
     "PIEL ELECTRÓNICA",
@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/electronic-skin-robot-touch-ai-concept.webp",
     "alt": "Ilustración con IA de un dedo tocando una mano robótica sensible, no una fotografía de un prototipo documentado"
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La piel electrónica es un sistema flexible que convierte estímulos físicos en información eléctrica. Distintos diseños detectan presión, deformación o temperatura mediante mecanismos diferentes. La cadena esencial es contacto, medición, interpretación y respuesta. La cubierta solo resulta útil si el robot transforma las lecturas en una acción adecuada. [Fuente: www.ucl.ac.uk](https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch)"
+      "text": "La piel electrónica es un sistema flexible que convierte estímulos físicos en información eléctrica. Distintos diseños detectan presión, deformación o temperatura mediante mecanismos diferentes. La cadena esencial es contacto, medición, interpretación y respuesta. La cubierta solo resulta útil si el robot transforma las lecturas en una acción adecuada. [UCL, investigación sobre piel electrónica en 2025](https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch)"
     },
     {
       "type": "heading",
@@ -90,7 +90,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.ucl.ac.uk",
+      "label": "UCL, investigación sobre piel electrónica en 2025",
       "url": "https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch"
     },
     {

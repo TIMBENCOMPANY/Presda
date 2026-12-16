@@ -80,21 +80,21 @@ export const featuresNov01Articles: Article[] = [
   {
     "id": "376",
     "slug": "electronic-skin-robots-sense-of-touch",
-    "title": "ELECTRONIC SKIN: GIVING ROBOTS THE HUMAN SENSE OF TOUCH",
+    "title": "How Electronic Skin Helps Robots Detect Touch",
     "seoTitle": "Electronic Skin: How Robots Can Learn to Sense Touch",
     "metaDescription": "Electronic skin turns pressure, heat and damage into signals robots can interpret. Explore the research, machine learning and limits behind the human-touch claim.",
     "excerpt": "Electronic skin turns pressure, heat and damage into signals robots can interpret. Explore the research, machine learning and limits behind the human-touch claim.",
     "category": "AI",
     "schemaType": "Article",
     "date": "2026-11-01",
-    "lastUpdated": "2026-11-01",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/electronic-skin-robot-touch-ai-concept.webp",
     "coverAlt": "AI illustration of a finger touching a sensor-covered robotic hand; not a photograph of a documented prototype",
     "headlineHighlights": {
-      "red": "ELECTRONIC SKIN",
-      "gold": "HUMAN SENSE OF TOUCH"
+      "red": "Electronic Skin",
+      "gold": "Robots"
     },
     "tags": [
       "Electronic skin",

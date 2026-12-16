@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-01",
     "terminologyChecked": true
   },
-  "title": "PEAU ÉLECTRONIQUE : DONNER AUX ROBOTS LE SENS HUMAIN DU TOUCHER",
+  "title": "Comment la peau électronique permet aux robots de détecter le contact",
   "seoTitle": "Peau électronique : comment les robots détectent le toucher",
   "description": "La peau électronique convertit pression, chaleur et dommages en signaux. Découvrez les recherches, l’apprentissage automatique et leurs limites.",
   "excerpt": "La peau électronique convertit pression, chaleur et dommages en signaux. Découvrez les recherches, l’apprentissage automatique et leurs limites.",
   "headlineHighlights": {
-    "red": "PEAU ÉLECTRONIQUE",
-    "gold": "SENS HUMAIN DU TOUCHER"
+    "red": "peau électronique",
+    "gold": "robots"
   },
   "keywords": [
     "PEAU ÉLECTRONIQUE",
@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/electronic-skin-robot-touch-ai-concept.webp",
     "alt": "Illustration par IA d’un doigt touchant une main robotique sensible, pas une photographie d’un prototype documenté"
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une peau électronique est un système souple qui convertit des sollicitations physiques en informations électriques. Selon la conception, pression, déformation ou température sont détectées par différents mécanismes. La chaîne essentielle relie contact, mesure, interprétation et réponse. Le revêtement n’est utile que si le robot transforme ses données en action adaptée. [Source: www.ucl.ac.uk](https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch)"
+      "text": "Une peau électronique est un système souple qui convertit des sollicitations physiques en informations électriques. Selon la conception, pression, déformation ou température sont détectées par différents mécanismes. La chaîne essentielle relie contact, mesure, interprétation et réponse. Le revêtement n’est utile que si le robot transforme ses données en action adaptée. [UCL, recherches sur la peau électronique en 2025](https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch)"
     },
     {
       "type": "heading",
@@ -90,7 +90,7 @@
   ],
   "sources": [
     {
-      "label": "Source: www.ucl.ac.uk",
+      "label": "UCL, recherches sur la peau électronique en 2025",
       "url": "https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch"
     },
     {

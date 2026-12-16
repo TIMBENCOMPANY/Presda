@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Et si l'accélération cosmique reflétait une propriété de la géométrie de l'Univers plutôt qu'un ingrédient supplémentaire appelé énergie noire ? Une étude de 2026 signée Christopher Alexander, Blake Temple et Zeke Vogler explore cette possibilité dans le cadre de la relativité générale. Elle propose une alternative mathématique à examiner, et non une preuve observationnelle que l'énergie noire aurait disparu de la cosmologie. [Source: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+      "text": "Et si l'accélération cosmique reflétait une propriété de la géométrie de l'Univers plutôt qu'un ingrédient supplémentaire appelé énergie noire ? Une étude de 2026 signée Christopher Alexander, Blake Temple et Zeke Vogler explore cette possibilité dans le cadre de la relativité générale. Elle propose une alternative mathématique à examiner, et non une preuve observationnelle que l'énergie noire aurait disparu de la cosmologie. [Étude mathématique sur l’expansion cosmique](https://doi.org/10.1098/rspa.2025.0912)"
     },
     {
       "type": "paragraph",
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L'article s'intitule The instability of critical and underdense Friedmann spacetimes at the Big Bang as an alternative to dark energy. Il étudie des solutions cosmologiques sans pression et des perturbations radiales, c'est-à-dire des écarts à l'uniformité variant avec la distance à un centre. Son cadre mathématique associe les équations gravitationnelles d'Einstein à la dynamique des fluides : le système Einstein-Euler. Les auteurs trouvent une instabilité dans les solutions de Friedmann analysées et décrivent des familles qui s'en éloignent, avec une accélération relative au comportement de Friedmann à des temps intermédiaires. [Source: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+      "text": "L'article s'intitule The instability of critical and underdense Friedmann spacetimes at the Big Bang as an alternative to dark energy. Il étudie des solutions cosmologiques sans pression et des perturbations radiales, c'est-à-dire des écarts à l'uniformité variant avec la distance à un centre. Son cadre mathématique associe les équations gravitationnelles d'Einstein à la dynamique des fluides : le système Einstein-Euler. Les auteurs trouvent une instabilité dans les solutions de Friedmann analysées et décrivent des familles qui s'en éloignent, avec une accélération relative au comportement de Friedmann à des temps intermédiaires. [Étude mathématique sur l’expansion cosmique](https://doi.org/10.1098/rspa.2025.0912)"
     },
     {
       "type": "subheading",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les chercheurs utilisent ici des variables autosimilaires pour étudier les écarts à l'expansion de Friedmann. Leurs résultats concernent une classe mathématique définie, avec notamment une symétrie sphérique et une matière sans pression. Ces hypothèses délimitent ce qui a été démontré. Étendre la conclusion à tous les modèles cosmologiques réalistes demanderait des arguments et des tests supplémentaires. [Source: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+      "text": "Les chercheurs utilisent ici des variables autosimilaires pour étudier les écarts à l'expansion de Friedmann. Leurs résultats concernent une classe mathématique définie, avec notamment une symétrie sphérique et une matière sans pression. Ces hypothèses délimitent ce qui a été démontré. Étendre la conclusion à tous les modèles cosmologiques réalistes demanderait des arguments et des tests supplémentaires. [Étude mathématique sur l’expansion cosmique](https://doi.org/10.1098/rspa.2025.0912)"
     },
     {
       "type": "subheading",
@@ -130,7 +130,7 @@
   ],
   "sources": [
     {
-      "label": "Source: doi.org",
+      "label": "Étude mathématique sur l’expansion cosmique",
       "url": "https://doi.org/10.1098/rspa.2025.0912"
     },
     {

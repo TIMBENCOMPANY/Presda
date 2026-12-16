@@ -170895,7 +170895,7 @@
     ],
     "sources": [
       {
-        "label": "هيئة كهرباء ومياه دبي: هدف دبي الوصول بقدرة إنتاج الطاقة النظيفة إلى 100% بحلول عام 2050",
+        "label": "هيئة كهرباء ومياه دبي، هدف القدرة الإنتاجية للطاقة النظيفة",
         "url": "https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2024/03/dubai-is-steadily-moving-towards-net-zero-by-2050"
       },
       {
@@ -171153,7 +171153,7 @@
     ],
     "sources": [
       {
-        "label": "DEWA: objetivo de capacidad de producción de energía 100% limpia de Dubái para 2050",
+        "label": "DEWA, objetivo de capacidad de generación limpia en Dubái",
         "url": "https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2024/03/dubai-is-steadily-moving-towards-net-zero-by-2050"
       },
       {
@@ -171411,7 +171411,7 @@
     ],
     "sources": [
       {
-        "label": "DEWA : l’objectif de Dubaï d’une capacité de production d’énergie 100 % propre d’ici 2050",
+        "label": "DEWA, objectif de capacité de production propre à Dubaï",
         "url": "https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2024/03/dubai-is-steadily-moving-towards-net-zero-by-2050"
       },
       {
@@ -171498,7 +171498,7 @@
       "reviewedAt": "2026-10-02",
       "terminologyChecked": true
     },
-    "title": "الإمبراطورية الهولندية: كيف بنت هولندا إمبراطورية عالمية",
+    "title": "التجارة البحرية والحكم الاستعماري في عهد الشركات الهولندية",
     "excerpt": "نمت الإمبراطورية الهولندية من دولة تجارية جمهورية وشركات ذات امتيازات رسمية وحرب بحرية، وربطت أمستردام بآسيا وإفريقيا والأمريكتين مع الاعتماد على الغزو والعبودية والسخرة.",
     "quote": "> ضمت الإمبراطورية الهولندية المهارات المالية والبحرية إلى حكم الشركات والغزو والعمل القسري عبر عدة قارات.",
     "seoTitle": "تاريخ الإمبراطورية الهولندية: الشركات والتجارة والعبودية وإنهاء الاستعمار",
@@ -171545,7 +171545,7 @@
       },
       {
         "type": "paragraph",
-        "text": "أصبح ويليام من آل أورانج أهم رمز سياسي للثورة، لكن الجمهورية حُكمت من خلال مجلس الولايات العام، ومجالس الطبقات في المقاطعات، وحكومات المدن، ونخب حاكمة نافذة. وقدّم آل أورانج حكامًا إقليميين بلقب ستاتهاودر في فترات مختلفة، بينما دافعت مقاطعة هولندا وأمستردام غالبًا عن دور أقوى للنخب التجارية المهيمنة. ظلت مسألة السيادة محل نزاع حتى هدنة الاثني عشر عامًا مع إسبانيا والسلام النهائي عام 1648. [متحف ريكس: الجمهورية الهولندية](https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003)"
+        "text": "أصبح ويليام من آل أورانج أهم رمز سياسي للثورة، لكن الجمهورية حُكمت من خلال مجلس الولايات العام، ومجالس الطبقات في المقاطعات، وحكومات المدن، ونخب حاكمة نافذة. وقدّم آل أورانج حكامًا إقليميين بلقب ستاتهاودر في فترات مختلفة، بينما دافعت مقاطعة هولندا وأمستردام غالبًا عن دور أقوى للنخب التجارية المهيمنة. ظلت مسألة السيادة محل نزاع حتى هدنة الاثني عشر عامًا مع إسبانيا والسلام النهائي عام 1648. [متحف ريكز، الجمهورية الهولندية](https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003)"
       },
       {
         "type": "heading",
@@ -171686,7 +171686,7 @@
     ],
     "sources": [
       {
-        "label": "متحف ريكس: الجمهورية الهولندية",
+        "label": "متحف ريكز، الجمهورية الهولندية",
         "url": "https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003"
       },
       {
@@ -171741,8 +171741,8 @@
       }
     ],
     "headlineHighlights": {
-      "red": "الإمبراطورية الهولندية",
-      "gold": "إمبراطورية عالمية"
+      "red": "التجارة البحرية",
+      "gold": "الحكم الاستعماري"
     },
     "readingTimeMinutes": 10
   },
@@ -171757,7 +171757,7 @@
       "reviewedAt": "2026-10-02",
       "terminologyChecked": true
     },
-    "title": "EL IMPERIO HOLANDÉS: CÓMO LOS PAÍSES BAJOS CONSTRUYERON UN IMPERIO GLOBAL",
+    "title": "Comercio marítimo y dominio colonial de las compañías neerlandesas",
     "excerpt": "El Imperio holandés surgió de un estado comercial republicano, compañías con carta de privilegios y guerras marítimas, uniendo Ámsterdam con Asia, África y América mientras dependía de la conquista, la esclavitud y el trabajo forzoso.",
     "quote": "> El Imperio holandés unió las finanzas y las habilidades marítimas al gobierno de las empresas, la conquista y el trabajo forzado en varios continentes.",
     "seoTitle": "Historia del Imperio holandés: VOC, WIC, comercio, esclavitud y descolonización",
@@ -171804,7 +171804,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Guillermo de Orange se convirtió en el símbolo político más importante de la revuelta, pero la república estaba gobernada a través de los Estados Generales, estados provinciales, gobiernos municipales y regentes poderosos. La Casa de Orange proporcionó estatúderes en diferentes momentos, mientras que Holanda y Ámsterdam defendieron a menudo un papel más importante para las oligarquías mercantiles. El acuerdo sobre la soberanía siguió siendo objeto de controversia hasta la tregua de los doce años con España y la paz definitiva de 1648. [Rijksmuseum: La República Holandesa](https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003)"
+        "text": "Guillermo de Orange se convirtió en el símbolo político más importante de la revuelta, pero la república estaba gobernada a través de los Estados Generales, estados provinciales, gobiernos municipales y regentes poderosos. La Casa de Orange proporcionó estatúderes en diferentes momentos, mientras que Holanda y Ámsterdam defendieron a menudo un papel más importante para las oligarquías mercantiles. El acuerdo sobre la soberanía siguió siendo objeto de controversia hasta la tregua de los doce años con España y la paz definitiva de 1648. [Rijksmuseum, la República neerlandesa](https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003)"
       },
       {
         "type": "heading",
@@ -171945,7 +171945,7 @@
     ],
     "sources": [
       {
-        "label": "Rijksmuseum: La República Holandesa",
+        "label": "Rijksmuseum, la República neerlandesa",
         "url": "https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003"
       },
       {
@@ -172000,8 +172000,8 @@
       }
     ],
     "headlineHighlights": {
-      "red": "HOLANDÉS",
-      "gold": "IMPERIO GLOBAL"
+      "red": "Comercio marítimo",
+      "gold": "compañías neerlandesas"
     },
     "readingTimeMinutes": 12
   },
@@ -172016,7 +172016,7 @@
       "reviewedAt": "2026-10-02",
       "terminologyChecked": true
     },
-    "title": "L'EMPIRE NÉERLANDAIS : COMMENT LES PAYS-BAS ONT CONSTRUIT UN EMPIRE MONDIAL",
+    "title": "Commerce maritime et domination coloniale des compagnies néerlandaises",
     "excerpt": "L'Empire néerlandais est né d'un État commerçant républicain, de compagnies à charte et de guerre maritime, reliant Amsterdam à l'Asie, à l'Afrique et aux Amériques tout en s'appuyant sur la conquête, l'esclavage et le travail forcé.",
     "quote": "> L'Empire néerlandais a associé la finance et les compétences maritimes à la domination des entreprises, à la conquête et au travail forcé sur plusieurs continents.",
     "seoTitle": "Histoire de l'Empire néerlandais : VOC, WIC, commerce, esclavage et décolonisation",
@@ -172204,7 +172204,7 @@
     ],
     "sources": [
       {
-        "label": "Rijksmuseum : La République néerlandaise",
+        "label": "Rijksmuseum, la République néerlandaise",
         "url": "https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003"
       },
       {
@@ -172259,8 +172259,8 @@
       }
     ],
     "headlineHighlights": {
-      "red": "EMPIRE NÉERLANDAIS",
-      "gold": "EMPIRE MONDIAL"
+      "red": "Commerce maritime",
+      "gold": "compagnies néerlandaises"
     },
     "readingTimeMinutes": 14
   },
@@ -172442,7 +172442,7 @@
     ],
     "sources": [
       {
-        "label": "William Campbell, Formosa under the Dutch (1903), records 116–117, pp. 326–328; treaty pp. 455–456",
+        "label": "ويليام كامبل، فورموزا تحت الحكم الهولندي، 1903",
         "url": "https://archive.org/details/cu31924023514403"
       },
       {
@@ -172679,7 +172679,7 @@
     ],
     "sources": [
       {
-        "label": "William Campbell, Formosa under the Dutch (1903), records 116–117, pp. 326–328; treaty pp. 455–456",
+        "label": "William Campbell, Formosa bajo el dominio neerlandés, 1903",
         "url": "https://archive.org/details/cu31924023514403"
       },
       {
@@ -172916,7 +172916,7 @@
     ],
     "sources": [
       {
-        "label": "William Campbell, Formosa under the Dutch (1903), records 116–117, pp. 326–328; treaty pp. 455–456",
+        "label": "William Campbell, Formose sous les Néerlandais, 1903",
         "url": "https://archive.org/details/cu31924023514403"
       },
       {
@@ -173252,7 +173252,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "أثار حفل إد شيران يوم 21 نوفمبر 2026 في ملعب بيسنتيناريو دي لا فلوريدا بسانتياغو اتهامات بعرقلة دخول مشجعين يرتدون ملابس نادي بالستينو. وطلب النادي توضيحا علنيا في اليوم التالي. يتعلق الخلاف بما قيل إنه وقع عند البوابات، ولا يثبت أن شيران أصدر بنفسه أمرا بمنع هذه الملابس. [المصدر · palestino.cl](https://palestino.cl/comunicado-oficial-6/) [المصدر · www.biobiochile.cl (2)](https://www.biobiochile.cl/noticias/sociedad/debate/2026/11/22/fans-de-ed-sheeran-acusan-que-no-los-dejaban-entrar-a-concierto-por-llevar-indumentaria-de-palestino.shtml)"
+        "text": "أثار حفل إد شيران يوم 21 نوفمبر 2026 في ملعب بيسنتيناريو دي لا فلوريدا بسانتياغو اتهامات بعرقلة دخول مشجعين يرتدون ملابس نادي بالستينو. وطلب النادي توضيحا علنيا في اليوم التالي. يتعلق الخلاف بما قيل إنه وقع عند البوابات، ولا يثبت أن شيران أصدر بنفسه أمرا بمنع هذه الملابس. [نادي بالستينو، البيان الرسمي](https://palestino.cl/comunicado-oficial-6/) [المصدر · www.biobiochile.cl (2)](https://www.biobiochile.cl/noticias/sociedad/debate/2026/11/22/fans-de-ed-sheeran-acusan-que-no-los-dejaban-entrar-a-concierto-por-llevar-indumentaria-de-palestino.shtml)"
       },
       {
         "type": "paragraph",
@@ -173303,11 +173303,11 @@
       },
       {
         "type": "paragraph",
-        "text": "أدان بالستينو في بيانه المحدث يوم 22 نوفمبر الصعوبات المبلغ عنها ووصفها بالتمييزية. وطالب دي جي ميديوس والمنظمين بتوضيح ما حدث وتقديم المعلومات ذات الصلة وشرح المعايير التي ربما أدت إلى الوقائع. كما طلب معرفة موقف فريق الفنان منها. [المصدر · palestino.cl](https://palestino.cl/comunicado-oficial-6/)"
+        "text": "أدان بالستينو في بيانه المحدث يوم 22 نوفمبر الصعوبات المبلغ عنها ووصفها بالتمييزية. وطالب دي جي ميديوس والمنظمين بتوضيح ما حدث وتقديم المعلومات ذات الصلة وشرح المعايير التي ربما أدت إلى الوقائع. كما طلب معرفة موقف فريق الفنان منها. [نادي بالستينو، البيان الرسمي](https://palestino.cl/comunicado-oficial-6/)"
       },
       {
         "type": "paragraph",
-        "text": "وعرض النادي المساعدة في جمع المعلومات وتقييم الإجراءات الممكنة وتوفير التوجيه القانوني. وهذا إعلان دعم مؤسسي للمتضررين، وليس حكما قضائيا أو نتيجة توصلت إليها جهة رقابية. ولا تثبت المصادر التي راجعناها صدور قرار من هذا النوع بشأن الواقعة. [المصدر · palestino.cl](https://palestino.cl/comunicado-oficial-6/)"
+        "text": "وعرض النادي المساعدة في جمع المعلومات وتقييم الإجراءات الممكنة وتوفير التوجيه القانوني. وهذا إعلان دعم مؤسسي للمتضررين، وليس حكما قضائيا أو نتيجة توصلت إليها جهة رقابية. ولا تثبت المصادر التي راجعناها صدور قرار من هذا النوع بشأن الواقعة. [نادي بالستينو، البيان الرسمي](https://palestino.cl/comunicado-oficial-6/)"
       },
       {
         "type": "subheading",
@@ -173360,7 +173360,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · palestino.cl",
+        "label": "نادي بالستينو، البيان الرسمي",
         "url": "https://palestino.cl/comunicado-oficial-6/"
       },
       {
@@ -173433,7 +173433,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "El concierto de Ed Sheeran del 21 de noviembre de 2026 en el Estadio Bicentenario de La Florida, Santiago, ha provocado denuncias de fans que dicen haber sido detenidos inicialmente en el acceso por vestir ropa del Club Deportivo Palestino. El club pidió explicaciones al día siguiente. No está demostrado que Sheeran ordenara personalmente una prohibición. [Fuente · palestino.cl](https://palestino.cl/comunicado-oficial-6/) [Fuente · www.biobiochile.cl (2)](https://www.biobiochile.cl/noticias/sociedad/debate/2026/11/22/fans-de-ed-sheeran-acusan-que-no-los-dejaban-entrar-a-concierto-por-llevar-indumentaria-de-palestino.shtml)"
+        "text": "El concierto de Ed Sheeran del 21 de noviembre de 2026 en el Estadio Bicentenario de La Florida, Santiago, ha provocado denuncias de fans que dicen haber sido detenidos inicialmente en el acceso por vestir ropa del Club Deportivo Palestino. El club pidió explicaciones al día siguiente. No está demostrado que Sheeran ordenara personalmente una prohibición. [Club Deportivo Palestino, comunicado oficial](https://palestino.cl/comunicado-oficial-6/) [Fuente · www.biobiochile.cl (2)](https://www.biobiochile.cl/noticias/sociedad/debate/2026/11/22/fans-de-ed-sheeran-acusan-que-no-los-dejaban-entrar-a-concierto-por-llevar-indumentaria-de-palestino.shtml)"
       },
       {
         "type": "paragraph",
@@ -173484,11 +173484,11 @@
       },
       {
         "type": "paragraph",
-        "text": "En su comunicado actualizado el 22 de noviembre, Palestino condenó como discriminatorias las dificultades relatadas. Solicitó a DG Medios y a los organizadores que aclararan lo sucedido, entregaran antecedentes y explicaran los criterios que pudieron provocar los incidentes. También pidió conocer la posición del equipo del artista. [Fuente · palestino.cl](https://palestino.cl/comunicado-oficial-6/)"
+        "text": "En su comunicado actualizado el 22 de noviembre, Palestino condenó como discriminatorias las dificultades relatadas. Solicitó a DG Medios y a los organizadores que aclararan lo sucedido, entregaran antecedentes y explicaran los criterios que pudieron provocar los incidentes. También pidió conocer la posición del equipo del artista. [Club Deportivo Palestino, comunicado oficial](https://palestino.cl/comunicado-oficial-6/)"
       },
       {
         "type": "paragraph",
-        "text": "El club ofreció apoyo para reunir antecedentes, evaluar posibles acciones y facilitar orientación jurídica. Es una declaración de respaldo institucional a las personas afectadas, no una sentencia ni una conclusión de un regulador. Las fuentes revisadas no establecen la existencia de una resolución de esa naturaleza. [Fuente · palestino.cl](https://palestino.cl/comunicado-oficial-6/)"
+        "text": "El club ofreció apoyo para reunir antecedentes, evaluar posibles acciones y facilitar orientación jurídica. Es una declaración de respaldo institucional a las personas afectadas, no una sentencia ni una conclusión de un regulador. Las fuentes revisadas no establecen la existencia de una resolución de esa naturaleza. [Club Deportivo Palestino, comunicado oficial](https://palestino.cl/comunicado-oficial-6/)"
       },
       {
         "type": "subheading",
@@ -173541,7 +173541,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · palestino.cl",
+        "label": "Club Deportivo Palestino, comunicado oficial",
         "url": "https://palestino.cl/comunicado-oficial-6/"
       },
       {
@@ -173614,7 +173614,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le concert d’Ed Sheeran du 21 novembre 2026 au stade Bicentenario de La Florida, à Santiago, suscite des accusations : des spectateurs portant des vêtements du Club Deportivo Palestino disent avoir été arrêtés à l’entrée. Le club a demandé des explications dès le lendemain. Cela ne démontre pas que Sheeran aurait personnellement ordonné une interdiction. [Source · palestino.cl](https://palestino.cl/comunicado-oficial-6/) [Source · www.biobiochile.cl (2)](https://www.biobiochile.cl/noticias/sociedad/debate/2026/11/22/fans-de-ed-sheeran-acusan-que-no-los-dejaban-entrar-a-concierto-por-llevar-indumentaria-de-palestino.shtml)"
+        "text": "Le concert d’Ed Sheeran du 21 novembre 2026 au stade Bicentenario de La Florida, à Santiago, suscite des accusations : des spectateurs portant des vêtements du Club Deportivo Palestino disent avoir été arrêtés à l’entrée. Le club a demandé des explications dès le lendemain. Cela ne démontre pas que Sheeran aurait personnellement ordonné une interdiction. [Club Deportivo Palestino, communiqué officiel](https://palestino.cl/comunicado-oficial-6/) [Source · www.biobiochile.cl (2)](https://www.biobiochile.cl/noticias/sociedad/debate/2026/11/22/fans-de-ed-sheeran-acusan-que-no-los-dejaban-entrar-a-concierto-por-llevar-indumentaria-de-palestino.shtml)"
       },
       {
         "type": "paragraph",
@@ -173665,11 +173665,11 @@
       },
       {
         "type": "paragraph",
-        "text": "Dans son communiqué actualisé le 22 novembre, Palestino condamne les difficultés signalées comme discriminatoires. Il demande à DG Medios et aux organisateurs de clarifier les faits, de communiquer les éléments pertinents et d’expliquer les critères ayant pu conduire à ces incidents. Il souhaite aussi connaître la position de l’équipe de l’artiste. [Source · palestino.cl](https://palestino.cl/comunicado-oficial-6/)"
+        "text": "Dans son communiqué actualisé le 22 novembre, Palestino condamne les difficultés signalées comme discriminatoires. Il demande à DG Medios et aux organisateurs de clarifier les faits, de communiquer les éléments pertinents et d’expliquer les critères ayant pu conduire à ces incidents. Il souhaite aussi connaître la position de l’équipe de l’artiste. [Club Deportivo Palestino, communiqué officiel](https://palestino.cl/comunicado-oficial-6/)"
       },
       {
         "type": "paragraph",
-        "text": "Le club propose son aide pour rassembler les informations, examiner les suites possibles et obtenir une orientation juridique. Il s’agit d’un soutien institutionnel aux personnes concernées, pas d’un jugement annoncé ou d’une conclusion d’un régulateur. Les sources consultées ne font état d’aucune décision de cette nature. [Source · palestino.cl](https://palestino.cl/comunicado-oficial-6/)"
+        "text": "Le club propose son aide pour rassembler les informations, examiner les suites possibles et obtenir une orientation juridique. Il s’agit d’un soutien institutionnel aux personnes concernées, pas d’un jugement annoncé ou d’une conclusion d’un régulateur. Les sources consultées ne font état d’aucune décision de cette nature. [Club Deportivo Palestino, communiqué officiel](https://palestino.cl/comunicado-oficial-6/)"
       },
       {
         "type": "subheading",
@@ -173722,7 +173722,7 @@
     ],
     "sources": [
       {
-        "label": "Source · palestino.cl",
+        "label": "Club Deportivo Palestino, communiqué officiel",
         "url": "https://palestino.cl/comunicado-oficial-6/"
       },
       {
@@ -173927,7 +173927,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · Fabio Cordella: official Eden Hazard collection page",
+        "label": "فابيو كورديلا، التعاون مع إيدن هازارد",
         "url": "https://www.fabiocordella.com/champions/eden-hazard"
       },
       {
@@ -174140,7 +174140,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · Fabio Cordella: official Eden Hazard collection page",
+        "label": "Fabio Cordella, colaboración con Eden Hazard",
         "url": "https://www.fabiocordella.com/champions/eden-hazard"
       },
       {
@@ -174353,7 +174353,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · Fabio Cordella: official Eden Hazard collection page",
+        "label": "Fabio Cordella, collaboration avec Eden Hazard",
         "url": "https://www.fabiocordella.com/champions/eden-hazard"
       },
       {
@@ -175095,7 +175095,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "ماذا لو كان التسارع الكوني يعكس خاصية في هندسة الكون، بدلا من مكون إضافي نسميه الطاقة المظلمة؟ تبحث دراسة منشورة في عام 2026 لكريستوفر ألكسندر وبليك تمبل وزيك فوغلر هذا الاحتمال ضمن النسبية العامة. إنها تقدم بديلا رياضيا يستحق البحث، لا دليلا رصديا على أن الطاقة المظلمة اختفت من علم الكونيات. [المصدر: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+        "text": "ماذا لو كان التسارع الكوني يعكس خاصية في هندسة الكون، بدلا من مكون إضافي نسميه الطاقة المظلمة؟ تبحث دراسة منشورة في عام 2026 لكريستوفر ألكسندر وبليك تمبل وزيك فوغلر هذا الاحتمال ضمن النسبية العامة. إنها تقدم بديلا رياضيا يستحق البحث، لا دليلا رصديا على أن الطاقة المظلمة اختفت من علم الكونيات. [الدراسة الرياضية عن التوسع الكوني](https://doi.org/10.1098/rspa.2025.0912)"
       },
       {
         "type": "paragraph",
@@ -175107,7 +175107,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تحمل الورقة عنوان «عدم استقرار زمكانات فريدمان الحرجة والمنخفضة الكثافة عند الانفجار العظيم بديلا للطاقة المظلمة». وهي تدرس حلولا كونية عديمة الضغط واضطرابات شعاعية، أي انحرافات عن التجانس تتغير بحسب المسافة من مركز. ويجمع إطارها الرياضي بين معادلات أينشتاين للجاذبية وديناميكيات الموائع في منظومة أينشتاين وأويلر. يجد الباحثون عدم استقرار في حلول فريدمان التي يحللونها، ويصفون عائلات تبتعد عنها مع تسارع نسبي مقارنة بسلوك فريدمان في أزمنة وسيطة. [المصدر: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+        "text": "تحمل الورقة عنوان «عدم استقرار زمكانات فريدمان الحرجة والمنخفضة الكثافة عند الانفجار العظيم بديلا للطاقة المظلمة». وهي تدرس حلولا كونية عديمة الضغط واضطرابات شعاعية، أي انحرافات عن التجانس تتغير بحسب المسافة من مركز. ويجمع إطارها الرياضي بين معادلات أينشتاين للجاذبية وديناميكيات الموائع في منظومة أينشتاين وأويلر. يجد الباحثون عدم استقرار في حلول فريدمان التي يحللونها، ويصفون عائلات تبتعد عنها مع تسارع نسبي مقارنة بسلوك فريدمان في أزمنة وسيطة. [الدراسة الرياضية عن التوسع الكوني](https://doi.org/10.1098/rspa.2025.0912)"
       },
       {
         "type": "subheading",
@@ -175147,7 +175147,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يستخدم الباحثون هنا متغيرات ذاتية التشابه لدراسة الانحراف عن توسع فريدمان. وتتعلق النتائج بفئة رياضية محددة، تتضمن التناظر الكروي ومادة عديمة الضغط. هذه الافتراضات أساسية لتحديد ما أثبت فعلا. أما تعميم النتيجة على جميع النماذج الكونية الواقعية فيحتاج إلى حجج واختبارات إضافية. [المصدر: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+        "text": "يستخدم الباحثون هنا متغيرات ذاتية التشابه لدراسة الانحراف عن توسع فريدمان. وتتعلق النتائج بفئة رياضية محددة، تتضمن التناظر الكروي ومادة عديمة الضغط. هذه الافتراضات أساسية لتحديد ما أثبت فعلا. أما تعميم النتيجة على جميع النماذج الكونية الواقعية فيحتاج إلى حجج واختبارات إضافية. [الدراسة الرياضية عن التوسع الكوني](https://doi.org/10.1098/rspa.2025.0912)"
       },
       {
         "type": "subheading",
@@ -175192,7 +175192,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر: doi.org",
+        "label": "الدراسة الرياضية عن التوسع الكوني",
         "url": "https://doi.org/10.1098/rspa.2025.0912"
       },
       {
@@ -175253,7 +175253,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "¿Y si la aceleración cósmica reflejara una propiedad de la geometría del universo, en lugar de un ingrediente adicional llamado energía oscura? Un estudio de 2026 de Christopher Alexander, Blake Temple y Zeke Vogler investiga esa posibilidad dentro de la relatividad general. Ofrece una alternativa matemática que explorar, no una prueba observacional de que la energía oscura haya desaparecido de la cosmología. [Fuente: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+        "text": "¿Y si la aceleración cósmica reflejara una propiedad de la geometría del universo, en lugar de un ingrediente adicional llamado energía oscura? Un estudio de 2026 de Christopher Alexander, Blake Temple y Zeke Vogler investiga esa posibilidad dentro de la relatividad general. Ofrece una alternativa matemática que explorar, no una prueba observacional de que la energía oscura haya desaparecido de la cosmología. [Estudio matemático sobre la expansión cósmica](https://doi.org/10.1098/rspa.2025.0912)"
       },
       {
         "type": "paragraph",
@@ -175265,7 +175265,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El artículo se titula The instability of critical and underdense Friedmann spacetimes at the Big Bang as an alternative to dark energy. Estudia soluciones cosmológicas sin presión y perturbaciones radiales: desviaciones de la uniformidad que varían con la distancia a un centro. Su marco combina las ecuaciones gravitatorias de Einstein con la dinámica de fluidos, formando el sistema Einstein-Euler. Los autores encuentran inestabilidad en las soluciones de Friedmann analizadas y describen familias que se apartan de ellas, con una aceleración relativa al comportamiento de Friedmann en tiempos intermedios. [Fuente: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+        "text": "El artículo se titula The instability of critical and underdense Friedmann spacetimes at the Big Bang as an alternative to dark energy. Estudia soluciones cosmológicas sin presión y perturbaciones radiales: desviaciones de la uniformidad que varían con la distancia a un centro. Su marco combina las ecuaciones gravitatorias de Einstein con la dinámica de fluidos, formando el sistema Einstein-Euler. Los autores encuentran inestabilidad en las soluciones de Friedmann analizadas y describen familias que se apartan de ellas, con una aceleración relativa al comportamiento de Friedmann en tiempos intermedios. [Estudio matemático sobre la expansión cósmica](https://doi.org/10.1098/rspa.2025.0912)"
       },
       {
         "type": "subheading",
@@ -175305,7 +175305,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Los investigadores utilizan variables autosimilares para estudiar desviaciones de la expansión de Friedmann. Sus resultados corresponden a una clase matemática definida, con simetría esférica y materia sin presión, entre otros supuestos. Esas condiciones delimitan lo demostrado. Convertir el resultado en una afirmación sobre todos los modelos cosmológicos realistas exigiría más argumentos y pruebas. [Fuente: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+        "text": "Los investigadores utilizan variables autosimilares para estudiar desviaciones de la expansión de Friedmann. Sus resultados corresponden a una clase matemática definida, con simetría esférica y materia sin presión, entre otros supuestos. Esas condiciones delimitan lo demostrado. Convertir el resultado en una afirmación sobre todos los modelos cosmológicos realistas exigiría más argumentos y pruebas. [Estudio matemático sobre la expansión cósmica](https://doi.org/10.1098/rspa.2025.0912)"
       },
       {
         "type": "subheading",
@@ -175350,7 +175350,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente: doi.org",
+        "label": "Estudio matemático sobre la expansión cósmica",
         "url": "https://doi.org/10.1098/rspa.2025.0912"
       },
       {
@@ -175411,7 +175411,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Et si l'accélération cosmique reflétait une propriété de la géométrie de l'Univers plutôt qu'un ingrédient supplémentaire appelé énergie noire ? Une étude de 2026 signée Christopher Alexander, Blake Temple et Zeke Vogler explore cette possibilité dans le cadre de la relativité générale. Elle propose une alternative mathématique à examiner, et non une preuve observationnelle que l'énergie noire aurait disparu de la cosmologie. [Source: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+        "text": "Et si l'accélération cosmique reflétait une propriété de la géométrie de l'Univers plutôt qu'un ingrédient supplémentaire appelé énergie noire ? Une étude de 2026 signée Christopher Alexander, Blake Temple et Zeke Vogler explore cette possibilité dans le cadre de la relativité générale. Elle propose une alternative mathématique à examiner, et non une preuve observationnelle que l'énergie noire aurait disparu de la cosmologie. [Étude mathématique sur l’expansion cosmique](https://doi.org/10.1098/rspa.2025.0912)"
       },
       {
         "type": "paragraph",
@@ -175423,7 +175423,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L'article s'intitule The instability of critical and underdense Friedmann spacetimes at the Big Bang as an alternative to dark energy. Il étudie des solutions cosmologiques sans pression et des perturbations radiales, c'est-à-dire des écarts à l'uniformité variant avec la distance à un centre. Son cadre mathématique associe les équations gravitationnelles d'Einstein à la dynamique des fluides : le système Einstein-Euler. Les auteurs trouvent une instabilité dans les solutions de Friedmann analysées et décrivent des familles qui s'en éloignent, avec une accélération relative au comportement de Friedmann à des temps intermédiaires. [Source: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+        "text": "L'article s'intitule The instability of critical and underdense Friedmann spacetimes at the Big Bang as an alternative to dark energy. Il étudie des solutions cosmologiques sans pression et des perturbations radiales, c'est-à-dire des écarts à l'uniformité variant avec la distance à un centre. Son cadre mathématique associe les équations gravitationnelles d'Einstein à la dynamique des fluides : le système Einstein-Euler. Les auteurs trouvent une instabilité dans les solutions de Friedmann analysées et décrivent des familles qui s'en éloignent, avec une accélération relative au comportement de Friedmann à des temps intermédiaires. [Étude mathématique sur l’expansion cosmique](https://doi.org/10.1098/rspa.2025.0912)"
       },
       {
         "type": "subheading",
@@ -175463,7 +175463,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les chercheurs utilisent ici des variables autosimilaires pour étudier les écarts à l'expansion de Friedmann. Leurs résultats concernent une classe mathématique définie, avec notamment une symétrie sphérique et une matière sans pression. Ces hypothèses délimitent ce qui a été démontré. Étendre la conclusion à tous les modèles cosmologiques réalistes demanderait des arguments et des tests supplémentaires. [Source: doi.org](https://doi.org/10.1098/rspa.2025.0912)"
+        "text": "Les chercheurs utilisent ici des variables autosimilaires pour étudier les écarts à l'expansion de Friedmann. Leurs résultats concernent une classe mathématique définie, avec notamment une symétrie sphérique et une matière sans pression. Ces hypothèses délimitent ce qui a été démontré. Étendre la conclusion à tous les modèles cosmologiques réalistes demanderait des arguments et des tests supplémentaires. [Étude mathématique sur l’expansion cosmique](https://doi.org/10.1098/rspa.2025.0912)"
       },
       {
         "type": "subheading",
@@ -175508,7 +175508,7 @@
     ],
     "sources": [
       {
-        "label": "Source: doi.org",
+        "label": "Étude mathématique sur l’expansion cosmique",
         "url": "https://doi.org/10.1098/rspa.2025.0912"
       },
       {
@@ -175545,24 +175545,24 @@
       "reviewedAt": "2026-12-07",
       "terminologyChecked": true
     },
-    "title": "نهاية عهد نتنياهو؟ آيزنكوت يعلن حكومة تنتظر موافقة الكنيست",
-    "seoTitle": "آيزنكوت يعلن حكومة وموافقة الكنيست لا تزال مطلوبة",
+    "title": "غادي آيزنكوت يتولى رئاسة حكومة إسرائيل بعد تصويت الكنيست",
+    "seoTitle": "غادي آيزنكوت يتولى رئاسة حكومة إسرائيل بعد تصويت الكنيست",
     "seoTitleAbsolute": true,
-    "description": "شرح إعلان آيزنكوت في 6 ديسمبر وخطوات الثقة البرلمانية، ولماذا لا يمكن اعتبار مغادرة نتنياهو للمنصب أمرا منجزا بعد.",
-    "excerpt": "شرح إعلان آيزنكوت في 6 ديسمبر وخطوات الثقة البرلمانية، ولماذا لا يمكن اعتبار مغادرة نتنياهو للمنصب أمرا منجزا بعد.",
+    "description": "منح الكنيست الثقة لحكومة غادي آيزنكوت في 10 ديسمبر 2026 بأغلبية 58 صوتاً مقابل 50. وخلف آيزنكوت بنيامين نتنياهو في رئاسة الحكومة.",
+    "excerpt": "منح الكنيست الثقة لحكومة غادي آيزنكوت في 10 ديسمبر 2026 بأغلبية 58 صوتاً مقابل 50. وخلف آيزنكوت بنيامين نتنياهو في رئاسة الحكومة.",
     "headlineHighlights": {
-      "red": "عهد نتنياهو؟",
-      "gold": "آيزنكوت"
+      "red": "غادي آيزنكوت",
+      "gold": "الكنيست"
     },
     "keywords": [
       "عهد نتنياهو؟",
       "آيزنكوت"
     ],
-    "searchIntent": "شرح إعلان آيزنكوت في 6 ديسمبر وخطوات الثقة البرلمانية، ولماذا لا يمكن اعتبار مغادرة نتنياهو للمنصب أمرا منجزا بعد.",
+    "searchIntent": "منح الكنيست الثقة لحكومة غادي آيزنكوت في 10 ديسمبر 2026 بأغلبية 58 صوتاً مقابل 50. وخلف آيزنكوت بنيامين نتنياهو في رئاسة الحكومة.",
     "category": "World",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/eisenkot-government-announcement-netanyahu-knesset-2026.jpg",
       "alt": "تركيب سياسي مولد بالذكاء الاصطناعي يصور آيزنكوت ونتنياهو والكنيست",
@@ -175572,15 +175572,15 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "أعلن غادي آيزنكوت في 6 ديسمبر 2026 أنه توصل إلى تشكيل حكومة لعرضها على البرلمان الإسرائيلي. تمثل الخطوة تقدما نحو استبدال بنيامين نتنياهو، لكنها لا تعني انتقال السلطة بالفعل. وحتى التحقق من هذا المقال في 7 ديسمبر، ظل إقرار البرلمان وأداء اليمين خطوتين حاسمتين لم تكتمل بهما العملية بعد. [المصدر · apnews.com](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165)"
+        "text": "تولى غادي آيزنكوت رئاسة الحكومة الإسرائيلية خلفاً لبنيامين نتنياهو في 10 ديسمبر 2026. ومنح الكنيست الثقة للحكومة الثامنة والثلاثين بأغلبية 58 صوتاً مقابل 50، وامتنع 11 عضواً عن التصويت. وأدى آيزنكوت ووزراؤه اليمين بعد التصويت. [الكنيست، تصويت الثقة في 10 ديسمبر](https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx)"
       },
       {
         "type": "heading",
-        "text": "ماذا أعلن آيزنكوت فعليا؟"
+        "text": "ما الذي تغيّر بعد 6 ديسمبر؟"
       },
       {
         "type": "paragraph",
-        "text": "يسجل النص المنشور لمكالمته مع الرئيس إسحاق هرتسوغ إبلاغه بإمكان تشكيل حكومة تستند إلى أربعة أحزاب. يفتح هذا الإخطار المرحلة المؤسسية التالية، لكنه لا يضمن أن يصوت جميع النواب المعنيين لمصلحة الحكومة حين تطرح أمامهم رسميا. [المصدر · www.timesofisrael.com](https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/)"
+        "text": "تناولت النسخة المنشورة في 7 ديسمبر إبلاغ آيزنكوت الرئيس إسحاق هرتسوغ في اليوم السابق بتشكيلة حكومية مقترحة. وبعد أربعة أيام من ذلك الإعلان، أتاح تصويت الكنيست للحكومة تولّي مهامها. [المصدر · apnews.com](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165) [المصدر · www.timesofisrael.com](https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/)"
       },
       {
         "type": "table",
@@ -175588,7 +175588,7 @@
         "caption": "تشكيل الحكومة: مراحل مؤكدة",
         "headings": [
           "المرحلة",
-          "الوضع عند التحقق في 7 ديسمبر 2026"
+          "التسلسل الزمني حتى 10 ديسمبر 2026"
         ],
         "rows": [
           [
@@ -175605,7 +175605,7 @@
           ],
           [
             "انتقال السلطة",
-            "يستلزم موافقة البرلمان وأداء اليمين"
+            "التصويت على الثقة وأداء اليمين في 10 ديسمبر"
           ]
         ]
       },
@@ -175631,19 +175631,11 @@
       },
       {
         "type": "subheading",
-        "text": "حكومة الأقلية ليست استحالة حسابية"
+        "text": "كيف نقرأ نتيجة التصويت؟"
       },
       {
         "type": "paragraph",
-        "text": "قد تحصل حكومة أقلية على تأييد نواب من أحزاب لا تشارك فيها. ودعم منح الثقة لا يعني الموافقة على كل تشريع لاحق. لذا ينبغي التمييز بين عضوية الائتلاف والتوصية للرئيس والامتناع عن التصويت ومنح الثقة، قبل تحويل أي رقم إلى أغلبية مؤكدة. [المصدر · en.idi.org.il (4)](https://en.idi.org.il/articles/64066)"
-      },
-      {
-        "type": "heading",
-        "text": "هل يبقى نتنياهو رئيسا للوزراء؟"
-      },
-      {
-        "type": "paragraph",
-        "text": "تواصل الحكومة المنتهية ولايتها أداء وظائفها إلى أن تقوم حكومة جديدة، لمنع فراغ تنفيذي، مع مراعاة القيود القانونية على قرارات تصريف الأعمال. وعند نقطة التحقق من هذا التقرير، فإن وصف نتنياهو بأنه غادر المنصب بالفعل يتجاوز السجل المؤسسي المؤكد. الأدق أن آيزنكوت يسعى لإقرار حكومة بديلة. [المصدر · en.idi.org.il (6)](https://en.idi.org.il/articles/67148)"
+        "text": "تجاوز عدد الأصوات المؤيدة عدد الأصوات المعارضة بثمانية، وتُحسب حالات الامتناع الإحدى عشرة على حدة. ويبلغ مجموع الأرقام المعلنة 119 من أصل 120 عضواً في الكنيست. ولا توضّح الأرقام وحدها سبب هذا الفارق. [الكنيست، تصويت الثقة في 10 ديسمبر](https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx)"
       },
       {
         "type": "heading",
@@ -175652,14 +175644,6 @@
       {
         "type": "paragraph",
         "text": "نيل الثقة واستمرار الحكومة تحديان مختلفان. فالميزانية والتشريع والرقابة تتطلب تعاونا متواصلا بين شركاء تتباين أولوياتهم. كما أن تغيير رئيس الوزراء لا يثبت وحده تغير السياسات تجاه الفلسطينيين أو الأمن الإقليمي أو المؤسسات الداخلية. الحكم على ذلك يستلزم متابعة القرارات الفعلية، لا الاكتفاء برمزية تبدل القيادة. [المصدر · en.idi.org.il (4)](https://en.idi.org.il/articles/64066) [المصدر · en.idi.org.il (6)](https://en.idi.org.il/articles/67148)"
-      },
-      {
-        "type": "heading",
-        "text": "ما الخطوات التالية التي تستحق المتابعة؟"
-      },
-      {
-        "type": "paragraph",
-        "text": "المؤشرات الأهم هي انعقاد الجلسة الرسمية، ونشر نتيجة الثقة، وتشكيلة الحكومة بعد اليمين، وبرنامجها السياسي. تتيح هذه الخطوات التمييز بين اختراق تفاوضي وممارسة السلطة. وهذا التقرير توثيق مؤرخ لا خدمة نتائج مباشرة، وينبغي مراجعة منشورات الكنيست والرئاسة بشأن أي تطور لاحق قبل اعتباره نهاية نهائية لحقبة سياسية."
       }
     ],
     "sources": [
@@ -175686,31 +175670,14 @@
       {
         "label": "وصف المرجع بالإنجليزية · Israel Democracy Institute: caretaker government powers, 2026",
         "url": "https://en.idi.org.il/articles/67148"
+      },
+      {
+        "label": "الكنيست، تصويت الثقة في 10 ديسمبر",
+        "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx"
       }
     ],
-    "faq": [
-      {
-        "question": "هل غادر نتنياهو منصبه رسميا؟",
-        "answer": "ليس وفق السجل المؤسسي المتحقق منه لهذا التقرير في 7 ديسمبر. الإعلان مختلف عن إقرار البرلمان وأداء اليمين."
-      },
-      {
-        "question": "من كلف آيزنكوت بتشكيل الحكومة؟",
-        "answer": "الرئيس إسحاق هرتسوغ في 8 نوفمبر 2026."
-      },
-      {
-        "question": "هل تعني التوصيات السبع والستون عضوية ائتلاف؟",
-        "answer": "لا. توصيات التكليف تختلف عن عضوية الائتلاف والتصويت لمنح الثقة."
-      },
-      {
-        "question": "هل يمكن لحكومة أقلية تولي السلطة؟",
-        "answer": "نعم، إذا حصلت على الثقة البرلمانية اللازمة، بما في ذلك تأييد محتمل من خارجها."
-      },
-      {
-        "question": "هل الصورة دليل توثيقي؟",
-        "answer": "لا. إنها تركيب تحريري مولد بالذكاء الاصطناعي."
-      }
-    ],
-    "readingTimeMinutes": 4
+    "faq": [],
+    "readingTimeMinutes": 3
   },
   {
     "locale": "es",
@@ -175723,24 +175690,24 @@
       "reviewedAt": "2026-12-07",
       "terminologyChecked": true
     },
-    "title": "¿El fin de la era Netanyahu? Eisenkot anuncia un gobierno pendiente de aprobación",
-    "seoTitle": "Eisenkot anuncia gobierno, pendiente del voto de la Knéset",
+    "title": "Gadi Eisenkot asume como primer ministro de Israel tras el voto de la Knéset",
+    "seoTitle": "Gadi Eisenkot asume como primer ministro de Israel tras el voto de la Knéset",
     "seoTitleAbsolute": true,
-    "description": "Qué significa el anuncio del 6 de diciembre, cómo funciona la confianza parlamentaria y por qué la salida de Netanyahu aún no está consumada.",
-    "excerpt": "Qué significa el anuncio del 6 de diciembre, cómo funciona la confianza parlamentaria y por qué la salida de Netanyahu aún no está consumada.",
+    "description": "La Knéset aprobó el Gobierno de Gadi Eisenkot el 10 de diciembre de 2026 por 58 votos a 50. Eisenkot sucedió a Benjamín Netanyahu.",
+    "excerpt": "La Knéset aprobó el Gobierno de Gadi Eisenkot el 10 de diciembre de 2026 por 58 votos a 50. Eisenkot sucedió a Benjamín Netanyahu.",
     "headlineHighlights": {
-      "red": "era Netanyahu?",
-      "gold": "Eisenkot"
+      "red": "Gadi Eisenkot",
+      "gold": "Knéset"
     },
     "keywords": [
       "era Netanyahu?",
       "Eisenkot"
     ],
-    "searchIntent": "Qué significa el anuncio del 6 de diciembre, cómo funciona la confianza parlamentaria y por qué la salida de Netanyahu aún no está consumada.",
+    "searchIntent": "La Knéset aprobó el Gobierno de Gadi Eisenkot el 10 de diciembre de 2026 por 58 votos a 50. Eisenkot sucedió a Benjamín Netanyahu.",
     "category": "World",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/eisenkot-government-announcement-netanyahu-knesset-2026.jpg",
       "alt": "Composición política generada con IA que representa a Eisenkot, Netanyahu y la Knéset",
@@ -175750,15 +175717,15 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Gadi Eisenkot anunció el 6 de diciembre de 2026 que había formado un gobierno para presentarlo al Parlamento israelí. Es un paso relevante hacia la sustitución de Benjamin Netanyahu, pero no equivale a un traspaso de poder. En la verificación de este artículo, el 7 de diciembre, seguían pendientes la aprobación parlamentaria y la toma de posesión. [Fuente · apnews.com](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165)"
+        "text": "Gadi Eisenkot sucedió a Benjamín Netanyahu como primer ministro de Israel el 10 de diciembre de 2026. La Knéset aprobó el 38.º Gobierno del país con 58 votos a favor, 50 en contra y 11 abstenciones. Eisenkot y sus ministros juraron el cargo a continuación. [Knéset, votación de confianza del 10 de diciembre](https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx)"
       },
       {
         "type": "heading",
-        "text": "Qué ha anunciado realmente Eisenkot"
+        "text": "Qué cambió después del 6 de diciembre"
       },
       {
         "type": "paragraph",
-        "text": "La transcripción publicada de su llamada al presidente Isaac Herzog recoge que podía formar un gobierno basado en cuatro partidos. La comunicación abre la siguiente fase institucional, pero no garantiza cómo votará cada diputado cuando el gabinete se presente formalmente. [Fuente · www.timesofisrael.com](https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/)"
+        "text": "El artículo del 7 de diciembre recogía la comunicación de Eisenkot al presidente Isaac Herzog del día anterior. En ese momento había una propuesta de Gobierno. Cuatro días después del anuncio, el voto parlamentario permitió la toma de posesión. [Fuente · apnews.com](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165) [Fuente · www.timesofisrael.com](https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/)"
       },
       {
         "type": "table",
@@ -175766,7 +175733,7 @@
         "caption": "Formación del gobierno: etapas verificadas",
         "headings": [
           "Hito",
-          "Situación al verificar el 7 de diciembre de 2026"
+          "Cronología al 10 de diciembre de 2026"
         ],
         "rows": [
           [
@@ -175783,7 +175750,7 @@
           ],
           [
             "Traspaso",
-            "Requiere aprobación parlamentaria y juramento"
+            "Voto de confianza y juramento el 10 de diciembre"
           ]
         ]
       },
@@ -175809,19 +175776,11 @@
       },
       {
         "type": "subheading",
-        "text": "Un gobierno minoritario puede ser viable"
+        "text": "Cómo interpretar el resultado"
       },
       {
         "type": "paragraph",
-        "text": "Un gabinete minoritario puede apoyarse en diputados de partidos que no participan en él. Respaldar la investidura no implica aprobar todas las leyes futuras. Pertenecer a la coalición, recomendar un candidato al presidente, abstenerse y votar la confianza son categorías distintas que no deben sumarse indiscriminadamente. [Fuente · en.idi.org.il (4)](https://en.idi.org.il/articles/64066)"
-      },
-      {
-        "type": "heading",
-        "text": "¿Sigue Netanyahu como primer ministro?"
-      },
-      {
-        "type": "paragraph",
-        "text": "El gobierno saliente sigue ejerciendo hasta que se establece el siguiente, para evitar un vacío ejecutivo y con las limitaciones jurídicas de la interinidad. En el momento verificado, afirmar que Netanyahu ya había abandonado el cargo excedería lo confirmado. Eisenkot busca la aprobación parlamentaria de un gobierno alternativo. [Fuente · en.idi.org.il (6)](https://en.idi.org.il/articles/67148)"
+        "text": "Hubo ocho votos más a favor que en contra. Las 11 abstenciones se contabilizan aparte. Las tres cifras suman 119 de los 120 miembros de la Knéset. El recuento por sí solo no explica la diferencia. [Knéset, votación de confianza del 10 de diciembre](https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx)"
       },
       {
         "type": "heading",
@@ -175830,14 +175789,6 @@
       {
         "type": "paragraph",
         "text": "Ganar la investidura y mantener un gobierno son retos diferentes. Presupuestos, leyes y control parlamentario requieren cooperación entre socios con prioridades diversas. Sustituir a un dirigente tampoco demuestra por sí solo un cambio de política hacia los palestinos, la seguridad regional o las instituciones internas. Eso exige examinar decisiones concretas. [Fuente · en.idi.org.il (4)](https://en.idi.org.il/articles/64066) [Fuente · en.idi.org.il (6)](https://en.idi.org.il/articles/67148)"
-      },
-      {
-        "type": "heading",
-        "text": "Las siguientes etapas"
-      },
-      {
-        "type": "paragraph",
-        "text": "Los indicadores más útiles serán la sesión oficial, el resultado publicado de la confianza, la composición juramentada y el programa del gabinete. Distinguen un avance negociador del ejercicio del poder. Este artículo es una crónica fechada, no un servicio en directo: cualquier evolución posterior debe contrastarse con el Parlamento y la presidencia."
       }
     ],
     "sources": [
@@ -175864,31 +175815,14 @@
       {
         "label": "Referencia en inglés · Israel Democracy Institute: caretaker government powers, 2026",
         "url": "https://en.idi.org.il/articles/67148"
+      },
+      {
+        "label": "Knéset, votación de confianza del 10 de diciembre",
+        "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx"
       }
     ],
-    "faq": [
-      {
-        "question": "¿Netanyahu ha dejado oficialmente el cargo?",
-        "answer": "No según el registro institucional verificado para este artículo el 7 de diciembre. Anuncio, aprobación y juramento son pasos distintos."
-      },
-      {
-        "question": "¿Quién encargó formar gobierno a Eisenkot?",
-        "answer": "El presidente Isaac Herzog, el 8 de noviembre de 2026."
-      },
-      {
-        "question": "¿Las 67 recomendaciones equivalen a una coalición?",
-        "answer": "No. Las recomendaciones al presidente no equivalen a pertenencia a la coalición ni a votos de confianza."
-      },
-      {
-        "question": "¿Puede gobernar un gabinete minoritario?",
-        "answer": "Sí, si obtiene la confianza parlamentaria necesaria, con posibles apoyos externos."
-      },
-      {
-        "question": "¿La imagen es una prueba documental?",
-        "answer": "No. Es una composición editorial generada con IA."
-      }
-    ],
-    "readingTimeMinutes": 4
+    "faq": [],
+    "readingTimeMinutes": 3
   },
   {
     "locale": "fr",
@@ -175901,24 +175835,24 @@
       "reviewedAt": "2026-12-07",
       "terminologyChecked": true
     },
-    "title": "La fin de l’ère Netanyahu ? Eisenkot annonce un gouvernement à faire approuver",
-    "seoTitle": "Eisenkot annonce un gouvernement, la Knesset doit encore voter",
+    "title": "Gadi Eisenkot devient Premier ministre d’Israël après le vote de la Knesset",
+    "seoTitle": "Gadi Eisenkot devient Premier ministre d’Israël après le vote de la Knesset",
     "seoTitleAbsolute": true,
-    "description": "Ce que signifie l’annonce du 6 décembre, les étapes du vote de confiance et pourquoi le départ de Netanyahu ne peut pas encore être tenu pour acquis.",
-    "excerpt": "Ce que signifie l’annonce du 6 décembre, les étapes du vote de confiance et pourquoi le départ de Netanyahu ne peut pas encore être tenu pour acquis.",
+    "description": "Le 10 décembre 2026, la Knesset a approuvé le gouvernement de Gadi Eisenkot par 58 voix contre 50. Il succède à Benjamin Netanyahou.",
+    "excerpt": "Le 10 décembre 2026, la Knesset a approuvé le gouvernement de Gadi Eisenkot par 58 voix contre 50. Il succède à Benjamin Netanyahou.",
     "headlineHighlights": {
-      "red": "l’ère Netanyahu ?",
-      "gold": "Eisenkot"
+      "red": "Gadi Eisenkot",
+      "gold": "Knesset"
     },
     "keywords": [
       "l’ère Netanyahu ?",
       "Eisenkot"
     ],
-    "searchIntent": "Ce que signifie l’annonce du 6 décembre, les étapes du vote de confiance et pourquoi le départ de Netanyahu ne peut pas encore être tenu pour acquis.",
+    "searchIntent": "Le 10 décembre 2026, la Knesset a approuvé le gouvernement de Gadi Eisenkot par 58 voix contre 50. Il succède à Benjamin Netanyahou.",
     "category": "World",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/eisenkot-government-announcement-netanyahu-knesset-2026.jpg",
       "alt": "Composition politique générée par IA représentant Eisenkot, Netanyahu et la Knesset",
@@ -175928,15 +175862,15 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Gadi Eisenkot a annoncé le 6 décembre 2026 avoir constitué un gouvernement à soumettre au Parlement israélien. Cette étape peut conduire au remplacement de Benjamin Netanyahu, mais elle ne constitue pas une passation de pouvoir. Lors de notre vérification du 7 décembre, l’approbation parlementaire et la prestation de serment restaient déterminantes. [Source · apnews.com](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165)"
+        "text": "Gadi Eisenkot a succédé à Benjamin Netanyahou au poste de Premier ministre israélien le 10 décembre 2026. La Knesset a approuvé le 38e gouvernement du pays par 58 voix contre 50, avec 11 abstentions. Eisenkot et ses ministres ont ensuite prêté serment. [Knesset, vote de confiance du 10 décembre](https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx)"
       },
       {
         "type": "heading",
-        "text": "Ce qu’Eisenkot a réellement annoncé"
+        "text": "Ce qui a changé après le 6 décembre"
       },
       {
         "type": "paragraph",
-        "text": "Le compte rendu publié de son appel au président Isaac Herzog fait état d’une notification concernant une coalition de quatre partis. Cette démarche enclenche une étape institutionnelle. Elle ne garantit pas le vote de chaque député lors de la présentation effective du cabinet. [Source · www.timesofisrael.com](https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/)"
+        "text": "Notre article du 7 décembre portait sur l’annonce faite la veille par Eisenkot au président Isaac Herzog. Il s’agissait alors d’une proposition de gouvernement. Quatre jours après cette annonce, le vote parlementaire a permis l’entrée en fonction du gouvernement. [Source · apnews.com](https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165) [Source · www.timesofisrael.com](https://www.timesofisrael.com/liveblog_entry/full-text-eisenkot-phone-call-to-herzog-announcing-he-has-a-coalition-based-on-the-4-parties-in-his-bloc/)"
       },
       {
         "type": "table",
@@ -175944,7 +175878,7 @@
         "caption": "Formation du gouvernement : les étapes",
         "headings": [
           "Étape",
-          "Situation vérifiée le 7 décembre 2026"
+          "Chronologie au 10 décembre 2026"
         ],
         "rows": [
           [
@@ -175961,7 +175895,7 @@
           ],
           [
             "Passation",
-            "Approbation parlementaire et prestation de serment nécessaires"
+            "Vote de confiance et prestation de serment le 10 décembre"
           ]
         ]
       },
@@ -175987,19 +175921,11 @@
       },
       {
         "type": "subheading",
-        "text": "Un gouvernement minoritaire reste possible"
+        "text": "Comment lire les résultats du vote"
       },
       {
         "type": "paragraph",
-        "text": "Un cabinet minoritaire peut être soutenu par des députés de partis qui n’y participent pas. Un soutien à l’investiture ne vaut pas approbation de chaque loi future. Il faut distinguer participation au gouvernement, recommandations au président, abstentions et suffrages lors du vote de confiance avant de parler de majorité. [Source · en.idi.org.il (4)](https://en.idi.org.il/articles/64066)"
-      },
-      {
-        "type": "heading",
-        "text": "Netanyahu reste-t-il premier ministre ?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Le gouvernement sortant continue d’exercer ses fonctions jusqu’à l’établissement du suivant. Cette continuité évite une vacance du pouvoir, avec les limites juridiques propres aux affaires courantes. À notre point de vérification, annoncer Netanyahu déjà évincé dépasserait les faits confirmés. Eisenkot cherche l’approbation d’un gouvernement de remplacement. [Source · en.idi.org.il (6)](https://en.idi.org.il/articles/67148)"
+        "text": "Les voix favorables dépassent de huit les voix contre. Les 11 abstentions sont comptées séparément. Les trois chiffres publiés totalisent 119 des 120 membres de la Knesset. Ce décompte ne permet pas à lui seul d’expliquer la voix manquante. [Knesset, vote de confiance du 10 décembre](https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx)"
       },
       {
         "type": "heading",
@@ -176008,14 +175934,6 @@
       {
         "type": "paragraph",
         "text": "Obtenir la confiance et conserver un gouvernement sont deux défis distincts. Budgets, lois et contrôle parlementaire exigent une coopération durable entre partenaires aux priorités différentes. Remplacer un dirigeant ne prouve pas, à lui seul, un changement de politique envers les Palestiniens, de stratégie régionale ou de fonctionnement institutionnel. Il faudra examiner les décisions effectives. [Source · en.idi.org.il (4)](https://en.idi.org.il/articles/64066) [Source · en.idi.org.il (6)](https://en.idi.org.il/articles/67148)"
-      },
-      {
-        "type": "heading",
-        "text": "Les prochaines étapes à suivre"
-      },
-      {
-        "type": "paragraph",
-        "text": "Les repères essentiels seront la séance officielle, le résultat publié du vote, la composition assermentée et le programme du cabinet. Ils distinguent une percée dans les négociations de l’exercice du pouvoir. Cet article est un état des lieux daté, pas un suivi en direct : toute évolution ultérieure doit être confrontée aux publications du Parlement et de la présidence."
       }
     ],
     "sources": [
@@ -176042,31 +175960,14 @@
       {
         "label": "Référence en anglais · Israel Democracy Institute: caretaker government powers, 2026",
         "url": "https://en.idi.org.il/articles/67148"
+      },
+      {
+        "label": "Knesset, vote de confiance du 10 décembre",
+        "url": "https://main.knesset.gov.il/en/news/pressreleases/pages/press101226e.aspx"
       }
     ],
-    "faq": [
-      {
-        "question": "Netanyahu a-t-il officiellement quitté ses fonctions ?",
-        "answer": "Pas dans le dossier institutionnel vérifié pour cet article le 7 décembre. Annonce, vote et prestation de serment restent distincts."
-      },
-      {
-        "question": "Qui a confié le mandat à Eisenkot ?",
-        "answer": "Le président Isaac Herzog, le 8 novembre 2026."
-      },
-      {
-        "question": "Les 67 recommandations représentent-elles une coalition ?",
-        "answer": "Non. Une recommandation présidentielle ne vaut pas participation à la coalition ni vote de confiance."
-      },
-      {
-        "question": "Un cabinet minoritaire peut-il gouverner ?",
-        "answer": "Oui, s’il obtient la confiance parlementaire nécessaire, éventuellement avec des soutiens extérieurs."
-      },
-      {
-        "question": "L’image constitue-t-elle une preuve documentaire ?",
-        "answer": "Non. Il s’agit d’une composition éditoriale générée par IA."
-      }
-    ],
-    "readingTimeMinutes": 4
+    "faq": [],
+    "readingTimeMinutes": 3
   },
   {
     "locale": "ar",
@@ -176113,7 +176014,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يربط عرض متحف الذهب التقليد بحاكم مرتبط بغواتافيتا، في كولومبيا الحالية، غُطي جسمه بمسحوق الذهب وانتقل على طوف ليقدم قرابين في بحيرة مقدسة. تصل هذه الأوصاف عبر روايات تاريخية وتفسيرها، ولا ينبغي سردها كما لو أن كاميرا حديثة سجلت كل خطوة. وأصبح إل دورادو، أي المذهب، مرتبطاً بمكان ذي ثروات استثنائية مع اتساع التوقعات الأوروبية حوله. [المصدر: Museo del Oro](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
+        "text": "يربط عرض متحف الذهب التقليد بحاكم مرتبط بغواتافيتا، في كولومبيا الحالية، غُطي جسمه بمسحوق الذهب وانتقل على طوف ليقدم قرابين في بحيرة مقدسة. تصل هذه الأوصاف عبر روايات تاريخية وتفسيرها، ولا ينبغي سردها كما لو أن كاميرا حديثة سجلت كل خطوة. وأصبح إل دورادو، أي المذهب، مرتبطاً بمكان ذي ثروات استثنائية مع اتساع التوقعات الأوروبية حوله. [متحف الذهب، مجسم نذري للطقوس](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
       },
       {
         "type": "heading",
@@ -176137,7 +176038,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يمثل الطوف دليلاً مادياً مهماً على حرفية المويسكا وتمثيلهم الاحتفالي. ويصف متحف الذهب تقنية السبك المعقدة بالشمع المفقود التي أنتجت الشخصيات والمنصة. قد تضيء القطعة تقليداً دون إثبات كل تفصيل في رواية، ولا يحدد التمثيل الاحتفالي موقع مدينة ذهبية. أما الصورة المقدمة فهي مشهد متخيل مستوحى من هذه الصلات، ولا يوثق معبدها وشخصياتها الضخمة ومشهدها اكتشافاً أثرياً. [المصدر: Museo del Oro](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
+        "text": "يمثل الطوف دليلاً مادياً مهماً على حرفية المويسكا وتمثيلهم الاحتفالي. ويصف متحف الذهب تقنية السبك المعقدة بالشمع المفقود التي أنتجت الشخصيات والمنصة. قد تضيء القطعة تقليداً دون إثبات كل تفصيل في رواية، ولا يحدد التمثيل الاحتفالي موقع مدينة ذهبية. أما الصورة المقدمة فهي مشهد متخيل مستوحى من هذه الصلات، ولا يوثق معبدها وشخصياتها الضخمة ومشهدها اكتشافاً أثرياً. [متحف الذهب، مجسم نذري للطقوس](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
       },
       {
         "type": "paragraph",
@@ -176150,7 +176051,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر: Museo del Oro",
+        "label": "متحف الذهب، مجسم نذري للطقوس",
         "url": "https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es"
       },
       {
@@ -176222,7 +176123,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El Museo del Oro vincula la tradición con un gobernante de Guatavita, en la actual Colombia, cubierto de polvo de oro y llevado en balsa para ofrecer objetos en una laguna sagrada. Son descripciones transmitidas por relatos históricos e interpretaciones, no una ceremonia filmada paso a paso. El Dorado, el hombre dorado, acabó asociado a un lugar de riquezas extraordinarias al crecer las expectativas europeas. [Fuente: Museo del Oro](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
+        "text": "El Museo del Oro vincula la tradición con un gobernante de Guatavita, en la actual Colombia, cubierto de polvo de oro y llevado en balsa para ofrecer objetos en una laguna sagrada. Son descripciones transmitidas por relatos históricos e interpretaciones, no una ceremonia filmada paso a paso. El Dorado, el hombre dorado, acabó asociado a un lugar de riquezas extraordinarias al crecer las expectativas europeas. [Museo del Oro, figura votiva ceremonial](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
       },
       {
         "type": "heading",
@@ -176246,7 +176147,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La balsa es una evidencia material extraordinaria de la orfebrería muisca y de su representación ceremonial. El Museo del Oro explica la compleja fundición a la cera perdida de figuras y plataforma. Un objeto ilumina una tradición sin verificar cada detalle de una crónica; una ceremonia representada no localiza una metrópoli de oro. La imagen suministrada es imaginaria: templo, figuras gigantes y paisaje no documentan un hallazgo arqueológico. [Fuente: Museo del Oro](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
+        "text": "La balsa es una evidencia material extraordinaria de la orfebrería muisca y de su representación ceremonial. El Museo del Oro explica la compleja fundición a la cera perdida de figuras y plataforma. Un objeto ilumina una tradición sin verificar cada detalle de una crónica; una ceremonia representada no localiza una metrópoli de oro. La imagen suministrada es imaginaria: templo, figuras gigantes y paisaje no documentan un hallazgo arqueológico. [Museo del Oro, figura votiva ceremonial](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
       },
       {
         "type": "paragraph",
@@ -176259,7 +176160,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente: Museo del Oro",
+        "label": "Museo del Oro, figura votiva ceremonial",
         "url": "https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es"
       },
       {
@@ -176331,7 +176232,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le Museo del Oro relie la tradition à un dirigeant de Guatavita, dans l’actuelle Colombie, couvert de poudre d’or et transporté sur une embarcation pour déposer des offrandes dans un lac sacré. Ces descriptions passent par des récits historiques et leur interprétation. Il ne faut pas les raconter comme une cérémonie filmée dans ses moindres détails. Le personnage doré d’El Dorado fut progressivement associé à un lieu de richesses extraordinaires dans l’imaginaire européen. [Source: Museo del Oro](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
+        "text": "Le Museo del Oro relie la tradition à un dirigeant de Guatavita, dans l’actuelle Colombie, couvert de poudre d’or et transporté sur une embarcation pour déposer des offrandes dans un lac sacré. Ces descriptions passent par des récits historiques et leur interprétation. Il ne faut pas les raconter comme une cérémonie filmée dans ses moindres détails. Le personnage doré d’El Dorado fut progressivement associé à un lieu de richesses extraordinaires dans l’imaginaire européen. [Musée de l’or, figure votive cérémonielle](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
       },
       {
         "type": "heading",
@@ -176355,7 +176256,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La barque témoigne puissamment de l’orfèvrerie muisca et de la représentation cérémonielle. Le Museo del Oro décrit la fonte complexe à cire perdue de ses personnages et de sa plateforme. Un objet éclaire une tradition sans vérifier chaque détail d’une chronique ; une scène rituelle ne localise pas une métropole d’or. L’image fournie est une évocation imaginée : temple, figures géantes et paysage ne documentent aucune découverte archéologique. [Source: Museo del Oro](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
+        "text": "La barque témoigne puissamment de l’orfèvrerie muisca et de la représentation cérémonielle. Le Museo del Oro décrit la fonte complexe à cire perdue de ses personnages et de sa plateforme. Un objet éclaire une tradition sans vérifier chaque détail d’une chronique ; une scène rituelle ne localise pas une métropole d’or. L’image fournie est une évocation imaginée : temple, figures géantes et paysage ne documentent aucune découverte archéologique. [Musée de l’or, figure votive cérémonielle](https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es)"
       },
       {
         "type": "paragraph",
@@ -176368,7 +176269,7 @@
     ],
     "sources": [
       {
-        "label": "Source: Museo del Oro",
+        "label": "Musée de l’or, figure votive cérémonielle",
         "url": "https://artsandculture.google.com/asset/figura-votiva-en-forma-de-ceremonia/LQEc8oIOPSDRcQ?hl=es"
       },
       {
@@ -176635,7 +176536,7 @@
     ],
     "sources": [
       {
-        "label": "IEA: India and emerging markets",
+        "label": "وكالة الطاقة الدولية، الهند والأسواق الناشئة",
         "url": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars"
       },
       {
@@ -176945,7 +176846,7 @@
     ],
     "sources": [
       {
-        "label": "IEA: India and emerging markets",
+        "label": "AIE, India y mercados emergentes",
         "url": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars"
       },
       {
@@ -177255,7 +177156,7 @@
     ],
     "sources": [
       {
-        "label": "IEA: India and emerging markets",
+        "label": "AIE, Inde et marchés émergents",
         "url": "https://www.iea.org/reports/global-ev-outlook-2026/trends-in-electric-cars"
       },
       {
@@ -177336,13 +177237,13 @@
       "reviewedAt": "2026-11-01",
       "terminologyChecked": true
     },
-    "title": "الجلد الإلكتروني: منح الروبوتات حاسة اللمس البشرية",
+    "title": "كيف يساعد الجلد الإلكتروني الروبوتات على استشعار اللمس؟",
     "seoTitle": "الجلد الإلكتروني: كيف تتعلم الروبوتات استشعار اللمس؟",
     "description": "يحول الجلد الإلكتروني الضغط والحرارة والضرر إلى إشارات تفسرها الروبوتات. اكتشف الأبحاث والتعلم الآلي وحدود تشبيهها باللمس البشري.",
     "excerpt": "يحول الجلد الإلكتروني الضغط والحرارة والضرر إلى إشارات تفسرها الروبوتات. اكتشف الأبحاث والتعلم الآلي وحدود تشبيهها باللمس البشري.",
     "headlineHighlights": {
       "red": "الجلد الإلكتروني",
-      "gold": "حاسة اللمس البشرية"
+      "gold": "الروبوتات"
     },
     "keywords": [
       "الجلد الإلكتروني",
@@ -177352,7 +177253,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-01",
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/electronic-skin-robot-touch-ai-concept.webp",
       "alt": "رسم بالذكاء الاصطناعي لإصبع يلمس يداً روبوتية حساسة، وليس صورة لنموذج أولي موثق"
@@ -177368,7 +177269,7 @@
       },
       {
         "type": "paragraph",
-        "text": "الجلد الإلكتروني نظام استشعار مرن يحول المدخلات الفيزيائية إلى معلومات كهربائية. وتكشف التصاميم المختلفة الضغط أو التشوه أو الحرارة بآليات متعددة. والسلسلة المهمة هي التلامس والقياس والتفسير والاستجابة. فلا يفيد الغطاء الحساس إلا إذا حول الروبوت قراءاته إلى فعل مناسب. [المصدر: www.ucl.ac.uk](https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch)"
+        "text": "الجلد الإلكتروني نظام استشعار مرن يحول المدخلات الفيزيائية إلى معلومات كهربائية. وتكشف التصاميم المختلفة الضغط أو التشوه أو الحرارة بآليات متعددة. والسلسلة المهمة هي التلامس والقياس والتفسير والاستجابة. فلا يفيد الغطاء الحساس إلا إذا حول الروبوت قراءاته إلى فعل مناسب. [كلية لندن الجامعية، أبحاث الجلد الإلكتروني لعام 2025](https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch)"
       },
       {
         "type": "heading",
@@ -177417,7 +177318,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر: www.ucl.ac.uk",
+        "label": "كلية لندن الجامعية، أبحاث الجلد الإلكتروني لعام 2025",
         "url": "https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch"
       },
       {
@@ -177459,13 +177360,13 @@
       "reviewedAt": "2026-11-01",
       "terminologyChecked": true
     },
-    "title": "PIEL ELECTRÓNICA: DAR A LOS ROBOTS EL SENTIDO HUMANO DEL TACTO",
+    "title": "Cómo ayuda la piel electrónica a los robots a detectar el contacto",
     "seoTitle": "Piel electrónica: cómo los robots detectan el tacto",
     "description": "La piel electrónica convierte presión, calor y daños en señales. Analizamos los experimentos, el aprendizaje automático y los límites del tacto robótico.",
     "excerpt": "La piel electrónica convierte presión, calor y daños en señales. Analizamos los experimentos, el aprendizaje automático y los límites del tacto robótico.",
     "headlineHighlights": {
-      "red": "PIEL ELECTRÓNICA",
-      "gold": "SENTIDO HUMANO DEL TACTO"
+      "red": "piel electrónica",
+      "gold": "robots"
     },
     "keywords": [
       "PIEL ELECTRÓNICA",
@@ -177475,7 +177376,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-01",
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/electronic-skin-robot-touch-ai-concept.webp",
       "alt": "Ilustración con IA de un dedo tocando una mano robótica sensible, no una fotografía de un prototipo documentado"
@@ -177491,7 +177392,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La piel electrónica es un sistema flexible que convierte estímulos físicos en información eléctrica. Distintos diseños detectan presión, deformación o temperatura mediante mecanismos diferentes. La cadena esencial es contacto, medición, interpretación y respuesta. La cubierta solo resulta útil si el robot transforma las lecturas en una acción adecuada. [Fuente: www.ucl.ac.uk](https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch)"
+        "text": "La piel electrónica es un sistema flexible que convierte estímulos físicos en información eléctrica. Distintos diseños detectan presión, deformación o temperatura mediante mecanismos diferentes. La cadena esencial es contacto, medición, interpretación y respuesta. La cubierta solo resulta útil si el robot transforma las lecturas en una acción adecuada. [UCL, investigación sobre piel electrónica en 2025](https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch)"
       },
       {
         "type": "heading",
@@ -177540,7 +177441,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente: www.ucl.ac.uk",
+        "label": "UCL, investigación sobre piel electrónica en 2025",
         "url": "https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch"
       },
       {
@@ -177582,13 +177483,13 @@
       "reviewedAt": "2026-11-01",
       "terminologyChecked": true
     },
-    "title": "PEAU ÉLECTRONIQUE : DONNER AUX ROBOTS LE SENS HUMAIN DU TOUCHER",
+    "title": "Comment la peau électronique permet aux robots de détecter le contact",
     "seoTitle": "Peau électronique : comment les robots détectent le toucher",
     "description": "La peau électronique convertit pression, chaleur et dommages en signaux. Découvrez les recherches, l’apprentissage automatique et leurs limites.",
     "excerpt": "La peau électronique convertit pression, chaleur et dommages en signaux. Découvrez les recherches, l’apprentissage automatique et leurs limites.",
     "headlineHighlights": {
-      "red": "PEAU ÉLECTRONIQUE",
-      "gold": "SENS HUMAIN DU TOUCHER"
+      "red": "peau électronique",
+      "gold": "robots"
     },
     "keywords": [
       "PEAU ÉLECTRONIQUE",
@@ -177598,7 +177499,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-01",
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/electronic-skin-robot-touch-ai-concept.webp",
       "alt": "Illustration par IA d’un doigt touchant une main robotique sensible, pas une photographie d’un prototype documenté"
@@ -177614,7 +177515,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Une peau électronique est un système souple qui convertit des sollicitations physiques en informations électriques. Selon la conception, pression, déformation ou température sont détectées par différents mécanismes. La chaîne essentielle relie contact, mesure, interprétation et réponse. Le revêtement n’est utile que si le robot transforme ses données en action adaptée. [Source: www.ucl.ac.uk](https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch)"
+        "text": "Une peau électronique est un système souple qui convertit des sollicitations physiques en informations électriques. Selon la conception, pression, déformation ou température sont détectées par différents mécanismes. La chaîne essentielle relie contact, mesure, interprétation et réponse. Le revêtement n’est utile que si le robot transforme ses données en action adaptée. [UCL, recherches sur la peau électronique en 2025](https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch)"
       },
       {
         "type": "heading",
@@ -177663,7 +177564,7 @@
     ],
     "sources": [
       {
-        "label": "Source: www.ucl.ac.uk",
+        "label": "UCL, recherches sur la peau électronique en 2025",
         "url": "https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch"
       },
       {
@@ -178178,7 +178079,7 @@
     ],
     "sources": [
       {
-        "label": "SpaceX: المريخ وجعل الحياة متعددة الكواكب",
+        "label": "سبيس إكس، أهداف برنامج المريخ",
         "url": "https://www.spacex.com/humanspaceflight/mars"
       },
       {
@@ -178734,7 +178635,7 @@
     ],
     "sources": [
       {
-        "label": "SpaceX: Marte y hacer que la vida sea multiplanetaria",
+        "label": "SpaceX, objetivos del programa marciano",
         "url": "https://www.spacex.com/humanspaceflight/mars"
       },
       {
@@ -179290,7 +179191,7 @@
     ],
     "sources": [
       {
-        "label": "SpaceX : Mars et rendre la vie multiplanétaire",
+        "label": "SpaceX, objectifs du programme martien",
         "url": "https://www.spacex.com/humanspaceflight/mars"
       },
       {
@@ -179508,7 +179409,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · Mucem: Abd el-Kader, exhibition research and chronology, 2022",
+        "label": "متحف الحضارات الأوروبية والمتوسطية، معرض الأمير عبد القادر عام 2022",
         "url": "https://mucem.org/uploads/2025/07/Mucem_Dossierpedagogique_AbdelKader_V5.pdf"
       },
       {
@@ -179694,7 +179595,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · Mucem: Abd el-Kader, exhibition research and chronology, 2022",
+        "label": "Mucem, exposición y cronología de Abd el-Kader, 2022",
         "url": "https://mucem.org/uploads/2025/07/Mucem_Dossierpedagogique_AbdelKader_V5.pdf"
       },
       {
@@ -179880,7 +179781,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · Mucem: Abd el-Kader, exhibition research and chronology, 2022",
+        "label": "Mucem, exposition et chronologie d’Abd el-Kader, 2022",
         "url": "https://mucem.org/uploads/2025/07/Mucem_Dossierpedagogique_AbdelKader_V5.pdf"
       },
       {
@@ -180098,7 +179999,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · UN Women: appointment recorded in its May to August 2014 newsletter",
+        "label": "هيئة الأمم المتحدة للمرأة، إعلان التعيين عام 2014",
         "url": "https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/How%20We%20Work/UNSystemCoordination/Network%20newsletter/Network-2014-May-Aug-en.pdf"
       },
       {
@@ -180332,7 +180233,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · UN Women: appointment recorded in its May to August 2014 newsletter",
+        "label": "ONU Mujeres, nombramiento anunciado en 2014",
         "url": "https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/How%20We%20Work/UNSystemCoordination/Network%20newsletter/Network-2014-May-Aug-en.pdf"
       },
       {
@@ -180566,7 +180467,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · UN Women: appointment recorded in its May to August 2014 newsletter",
+        "label": "ONU Femmes, nomination rapportée en 2014",
         "url": "https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/How%20We%20Work/UNSystemCoordination/Network%20newsletter/Network-2014-May-Aug-en.pdf"
       },
       {
@@ -182247,7 +182148,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "أصبح إنزو فيراري أسطورة في عالم السيارات بتعلمه كيف ينظم السرعة. بدأ سائقا ينافس عام 1919، وأسس سكوديريا فيراري عام 1929، ثم صنع سيارات تحمل اسمه. وربط إنجازه الطموح الرياضي بالهندسة والتمويل الصناعي وجاذبية علامة إيطالية فاخرة. [المصدر · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "أصبح إنزو فيراري أسطورة في عالم السيارات بتعلمه كيف ينظم السرعة. بدأ سائقا ينافس عام 1919، وأسس سكوديريا فيراري عام 1929، ثم صنع سيارات تحمل اسمه. وربط إنجازه الطموح الرياضي بالهندسة والتمويل الصناعي وجاذبية علامة إيطالية فاخرة. [متحف التصميم، مسيرة إنزو فيراري في السباقات والصناعة](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "paragraph",
@@ -182318,7 +182219,7 @@
       },
       {
         "type": "paragraph",
-        "text": "بدأ المنافسة عام 1919 بسيارة سي إم إن في سباق صعود بارما–بوجيو دي بيرتشيتو. ويسجل متحف التصميم احتلاله المركز الرابع في فئته. وفي 1920 حل ثانيا في تارجا فلوريو بسيارة ألفا روميو، لتبدأ علاقة شملت القيادة والعمل التجاري وإدارة السباقات. كانت نتائج مهمة، لكنها ليست مسيرة بطل في بطولة الفورمولا 1. [المصدر · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "بدأ المنافسة عام 1919 بسيارة سي إم إن في سباق صعود بارما–بوجيو دي بيرتشيتو. ويسجل متحف التصميم احتلاله المركز الرابع في فئته. وفي 1920 حل ثانيا في تارجا فلوريو بسيارة ألفا روميو، لتبدأ علاقة شملت القيادة والعمل التجاري وإدارة السباقات. كانت نتائج مهمة، لكنها ليست مسيرة بطل في بطولة الفورمولا 1. [متحف التصميم، مسيرة إنزو فيراري في السباقات والصناعة](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "subheading",
@@ -182334,7 +182235,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تعني سكوديريا إسطبلا للسباق أو فريقا. تأسست المنظمة في مودينا لتمكين المالكين والسائقين من المنافسة، أساسا بسيارات ألفا روميو. وتداخلت هويتها تدريجيا مع البرنامج الرياضي الرسمي للشركة. لذلك لم يكن شعار الفريق واسم صانع السيارة شيئا واحدا في البداية. [المصدر · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "تعني سكوديريا إسطبلا للسباق أو فريقا. تأسست المنظمة في مودينا لتمكين المالكين والسائقين من المنافسة، أساسا بسيارات ألفا روميو. وتداخلت هويتها تدريجيا مع البرنامج الرياضي الرسمي للشركة. لذلك لم يكن شعار الفريق واسم صانع السيارة شيئا واحدا في البداية. [متحف التصميم، مسيرة إنزو فيراري في السباقات والصناعة](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "paragraph",
@@ -182346,7 +182247,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يذكر متحف التصميم قيدا لأربع سنوات على استخدام اسم فيراري في السباقات بعد مغادرته ألفا روميو، ولذلك حمل المشروع الجديد اسما آخر. وانتقل النشاط الصناعي إلى مارانيلو عام 1943. كان ذلك تحولا صناعيا زمن الحرب، وليس افتتاح معرض فاخر مكتمل لعالم ما بعد الحرب. [المصدر · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari) [المصدر · www.sec.gov](https://www.sec.gov/Archives/edgar/data/1648416/000164841615000004/newbusinessnetherlands.htm)"
+        "text": "يذكر متحف التصميم قيدا لأربع سنوات على استخدام اسم فيراري في السباقات بعد مغادرته ألفا روميو، ولذلك حمل المشروع الجديد اسما آخر. وانتقل النشاط الصناعي إلى مارانيلو عام 1943. كان ذلك تحولا صناعيا زمن الحرب، وليس افتتاح معرض فاخر مكتمل لعالم ما بعد الحرب. [متحف التصميم، مسيرة إنزو فيراري في السباقات والصناعة](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari) [المصدر · www.sec.gov](https://www.sec.gov/Archives/edgar/data/1648416/000164841615000004/newbusinessnetherlands.htm)"
       },
       {
         "type": "heading",
@@ -182358,7 +182259,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يؤرخ متحف التصميم أول اختبار على الطريق في 12 مارس 1947. والاختبار ليس الظهور الأول في المنافسة أو أول انتصار. ويساعد الفصل بين هذه المحطات على تجنب الانطباع المضلل بأن مصنعا كاملا تأسس في ظهيرة واحدة. [المصدر · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "يؤرخ متحف التصميم أول اختبار على الطريق في 12 مارس 1947. والاختبار ليس الظهور الأول في المنافسة أو أول انتصار. ويساعد الفصل بين هذه المحطات على تجنب الانطباع المضلل بأن مصنعا كاملا تأسس في ظهيرة واحدة. [متحف التصميم، مسيرة إنزو فيراري في السباقات والصناعة](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "paragraph",
@@ -182419,7 +182320,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · designmuseum.org",
+        "label": "متحف التصميم، مسيرة إنزو فيراري في السباقات والصناعة",
         "url": "https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari"
       },
       {
@@ -182505,7 +182406,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Enzo Ferrari se convirtió en leyenda del automóvil al aprender a organizar la velocidad. Piloto desde 1919, fundó la Scuderia Ferrari en 1929 y acabó fabricando coches con su nombre. Su logro conectó ambición deportiva, ingeniería, financiación industrial y el atractivo de una marca italiana de lujo. [Fuente · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "Enzo Ferrari se convirtió en leyenda del automóvil al aprender a organizar la velocidad. Piloto desde 1919, fundó la Scuderia Ferrari en 1929 y acabó fabricando coches con su nombre. Su logro conectó ambición deportiva, ingeniería, financiación industrial y el atractivo de una marca italiana de lujo. [Museo del Diseño, trayectoria deportiva e industrial de Enzo Ferrari](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "paragraph",
@@ -182576,7 +182477,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Debutó en competición en 1919 con un CMN en la subida Parma–Poggio di Berceto. El Design Museum registra un cuarto puesto en su categoría. En 1920 fue segundo en la Targa Florio con un Alfa Romeo. Comenzó así una relación que reunió pilotaje, actividad comercial y administración deportiva. Eran resultados importantes, pero no una carrera como campeón de Fórmula 1. [Fuente · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "Debutó en competición en 1919 con un CMN en la subida Parma–Poggio di Berceto. El Design Museum registra un cuarto puesto en su categoría. En 1920 fue segundo en la Targa Florio con un Alfa Romeo. Comenzó así una relación que reunió pilotaje, actividad comercial y administración deportiva. Eran resultados importantes, pero no una carrera como campeón de Fórmula 1. [Museo del Diseño, trayectoria deportiva e industrial de Enzo Ferrari](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "subheading",
@@ -182592,7 +182493,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Scuderia significa una cuadra o equipo de carreras. Su organización de Módena permitió inicialmente que propietarios y pilotos compitieran, sobre todo con coches Alfa Romeo. Su identidad se vinculó progresivamente al programa deportivo oficial del fabricante. El emblema del equipo y el constructor del automóvil no eran originalmente lo mismo. [Fuente · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "Scuderia significa una cuadra o equipo de carreras. Su organización de Módena permitió inicialmente que propietarios y pilotos compitieran, sobre todo con coches Alfa Romeo. Su identidad se vinculó progresivamente al programa deportivo oficial del fabricante. El emblema del equipo y el constructor del automóvil no eran originalmente lo mismo. [Museo del Diseño, trayectoria deportiva e industrial de Enzo Ferrari](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "paragraph",
@@ -182604,7 +182505,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El Design Museum describe una restricción de cuatro años para usar su nombre en relación con las carreras tras dejar Alfa Romeo. Por eso la nueva actividad llevó otra denominación. Las operaciones industriales pasaron a Maranello en 1943. Fue una transición industrial durante la guerra, todavía no la apertura de un escaparate de lujo de posguerra. [Fuente · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari) [Fuente · www.sec.gov](https://www.sec.gov/Archives/edgar/data/1648416/000164841615000004/newbusinessnetherlands.htm)"
+        "text": "El Design Museum describe una restricción de cuatro años para usar su nombre en relación con las carreras tras dejar Alfa Romeo. Por eso la nueva actividad llevó otra denominación. Las operaciones industriales pasaron a Maranello en 1943. Fue una transición industrial durante la guerra, todavía no la apertura de un escaparate de lujo de posguerra. [Museo del Diseño, trayectoria deportiva e industrial de Enzo Ferrari](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari) [Fuente · www.sec.gov](https://www.sec.gov/Archives/edgar/data/1648416/000164841615000004/newbusinessnetherlands.htm)"
       },
       {
         "type": "heading",
@@ -182616,7 +182517,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El Design Museum fecha la primera prueba en carretera el 12 de marzo de 1947. Una prueba no equivale al debut en competición ni a la primera victoria. Separar esos acontecimientos evita la impresión de que un fabricante completo nació durante una sola tarde. [Fuente · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "El Design Museum fecha la primera prueba en carretera el 12 de marzo de 1947. Una prueba no equivale al debut en competición ni a la primera victoria. Separar esos acontecimientos evita la impresión de que un fabricante completo nació durante una sola tarde. [Museo del Diseño, trayectoria deportiva e industrial de Enzo Ferrari](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "paragraph",
@@ -182677,7 +182578,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · designmuseum.org",
+        "label": "Museo del Diseño, trayectoria deportiva e industrial de Enzo Ferrari",
         "url": "https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari"
       },
       {
@@ -182763,7 +182664,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Enzo Ferrari devient une légende automobile en apprenant à organiser la vitesse. Pilote à partir de 1919, il fonde la Scuderia Ferrari en 1929 avant de construire des voitures sous son nom. Son parcours relie ambition sportive, ingénierie, financement industriel et désir d’une marque italienne de luxe. [Source · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "Enzo Ferrari devient une légende automobile en apprenant à organiser la vitesse. Pilote à partir de 1919, il fonde la Scuderia Ferrari en 1929 avant de construire des voitures sous son nom. Son parcours relie ambition sportive, ingénierie, financement industriel et désir d’une marque italienne de luxe. [Design Museum, carrière sportive et industrielle d’Enzo Ferrari](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "paragraph",
@@ -182834,7 +182735,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Il débute en compétition en 1919 sur une CMN dans la course de côte Parme–Poggio di Berceto. Le Design Museum indique une quatrième place de catégorie. En 1920, il termine deuxième de la Targa Florio sur Alfa Romeo. Commence une relation associant pilotage, activité commerciale et administration sportive. Ce parcours honorable n’est toutefois pas celui d’un champion de Formule 1. [Source · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "Il débute en compétition en 1919 sur une CMN dans la course de côte Parme–Poggio di Berceto. Le Design Museum indique une quatrième place de catégorie. En 1920, il termine deuxième de la Targa Florio sur Alfa Romeo. Commence une relation associant pilotage, activité commerciale et administration sportive. Ce parcours honorable n’est toutefois pas celui d’un champion de Formule 1. [Design Museum, carrière sportive et industrielle d’Enzo Ferrari](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "subheading",
@@ -182850,7 +182751,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Scuderia désigne une écurie. Fondée à Modène, son organisation permet d’abord à des propriétaires et pilotes de courir, principalement sur Alfa Romeo. Son activité se rapproche progressivement du programme sportif officiel du constructeur. L’emblème de l’équipe et le fabricant de la voiture ne se confondent donc pas initialement. [Source · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "Scuderia désigne une écurie. Fondée à Modène, son organisation permet d’abord à des propriétaires et pilotes de courir, principalement sur Alfa Romeo. Son activité se rapproche progressivement du programme sportif officiel du constructeur. L’emblème de l’équipe et le fabricant de la voiture ne se confondent donc pas initialement. [Design Museum, carrière sportive et industrielle d’Enzo Ferrari](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "paragraph",
@@ -182862,7 +182763,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le Design Museum mentionne une interdiction de quatre ans d’associer son nom aux courses après son départ d’Alfa Romeo. La nouvelle activité porte donc un autre nom. Les opérations industrielles sont transférées à Maranello en 1943. Il s’agit d’une transition en temps de guerre, pas encore d’un salon de luxe d’après-guerre. [Source · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari) [Source · www.sec.gov](https://www.sec.gov/Archives/edgar/data/1648416/000164841615000004/newbusinessnetherlands.htm)"
+        "text": "Le Design Museum mentionne une interdiction de quatre ans d’associer son nom aux courses après son départ d’Alfa Romeo. La nouvelle activité porte donc un autre nom. Les opérations industrielles sont transférées à Maranello en 1943. Il s’agit d’une transition en temps de guerre, pas encore d’un salon de luxe d’après-guerre. [Design Museum, carrière sportive et industrielle d’Enzo Ferrari](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari) [Source · www.sec.gov](https://www.sec.gov/Archives/edgar/data/1648416/000164841615000004/newbusinessnetherlands.htm)"
       },
       {
         "type": "heading",
@@ -182874,7 +182775,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le Design Museum situe son premier essai routier au 12 mars 1947. Un essai n’est ni des débuts en compétition ni une première victoire. Séparer ces étapes évite de laisser croire qu’un constructeur complet serait né au cours d’un seul après-midi. [Source · designmuseum.org](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
+        "text": "Le Design Museum situe son premier essai routier au 12 mars 1947. Un essai n’est ni des débuts en compétition ni une première victoire. Séparer ces étapes évite de laisser croire qu’un constructeur complet serait né au cours d’un seul après-midi. [Design Museum, carrière sportive et industrielle d’Enzo Ferrari](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)"
       },
       {
         "type": "paragraph",
@@ -182935,7 +182836,7 @@
     ],
     "sources": [
       {
-        "label": "Source · designmuseum.org",
+        "label": "Design Museum, carrière sportive et industrielle d’Enzo Ferrari",
         "url": "https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari"
       },
       {
@@ -182994,13 +182895,13 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "جزيرة إبستين: ماذا حدث فعلاً في ليتل سانت جيمس؟",
+    "title": "جزيرة ليتل سانت جيمس وقضية إبستين وحدود الأدلة المنشورة",
     "excerpt": "وراء الشائعات المحيطة بجزيرة جيفري إبستين الخاصة قصة موثقة من الاعتداءات وادعاءات الاتجار والتحقيقات وأسئلة لم تُحسم.",
     "headlineHighlights": {
-      "red": "جزيرة إبستين",
-      "gold": "ليتل سانت جيمس"
+      "red": "ليتل سانت جيمس",
+      "gold": "إبستين"
     },
-    "seoTitle": "جزيرة إبستين: ماذا حدث في ليتل سانت جيمس؟ | بريزدا",
+    "seoTitle": "جزيرة ليتل سانت جيمس وقضية إبستين وحدود الأدلة المنشورة",
     "description": "قراءة دقيقة لجزيرة إبستين وملفات المحكمة وشهادات الضحايا وتفتيش مكتب التحقيقات وإدانة ماكسويل وسجلات الرحلات وما تثبته الأدلة.",
     "keywords": [
       "جزيرة إبستين",
@@ -183013,7 +182914,7 @@
     "category": "World",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-15",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/epstein-island-presda-ai-editorial-2026.jpg",
       "alt": "تصور تحريري بالذكاء الاصطناعي لجزيرة استوائية ومبنى ذي قبة لمقال ليتل سانت جيمس، وليس صورة توثيقية"
@@ -183470,7 +183371,7 @@
     ],
     "sources": [
       {
-        "label": "DOJ: Maxwell sentencing, 28 June 2022",
+        "label": "وزارة العدل الأمريكية، الحكم الصادر بحق ماكسويل في 28 يونيو 2022",
         "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
       },
       {
@@ -183520,13 +183421,13 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "LA ISLA DE EPSTEIN: ¿QUÉ OCURRIÓ REALMENTE EN LITTLE ST. JAMES?",
+    "title": "Little St. James, el caso Epstein y los límites de los documentos públicos",
     "excerpt": "Detrás de los rumores sobre la isla privada de Jeffrey Epstein hay una historia documentada de abusos, acusaciones de trata, investigaciones y preguntas sin respuesta.",
     "headlineHighlights": {
-      "red": "LA ISLA DE EPSTEIN",
-      "gold": "LITTLE ST. JAMES"
+      "red": "Little St. James",
+      "gold": "caso Epstein"
     },
-    "seoTitle": "La isla de Epstein: qué ocurrió en Little St. James | PRESDA",
+    "seoTitle": "Little St. James, el caso Epstein y los límites de los documentos públicos",
     "description": "Qué muestran las pruebas sobre la isla de Epstein: Little St. James, documentos judiciales, testimonios, registros del FBI, Maxwell y listas de vuelos.",
     "keywords": [
       "isla de Epstein",
@@ -183539,7 +183440,7 @@
     "category": "World",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-15",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/epstein-island-presda-ai-editorial-2026.jpg",
       "alt": "Representación editorial con IA de una isla tropical y un edificio con cúpula para el artículo sobre Little St. James; no es una fotografía documental"
@@ -183996,7 +183897,7 @@
     ],
     "sources": [
       {
-        "label": "DOJ: Maxwell sentencing, 28 June 2022",
+        "label": "Departamento de Justicia de EE. UU., sentencia de Maxwell del 28 de junio de 2022",
         "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
       },
       {
@@ -184046,13 +183947,13 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "L’ÎLE D’EPSTEIN : QUE S’EST-IL RÉELLEMENT PASSÉ À LITTLE ST. JAMES ?",
+    "title": "Little St. James, l’affaire Epstein et les limites des documents publics",
     "excerpt": "Derrière les rumeurs sur l’île privée de Jeffrey Epstein se trouve une histoire documentée de violences sexuelles, d’allégations de traite, d’enquêtes et de questions sans réponse.",
     "headlineHighlights": {
-      "red": "ÎLE D’EPSTEIN",
-      "gold": "LITTLE ST. JAMES"
+      "red": "Little St. James",
+      "gold": "affaire Epstein"
     },
-    "seoTitle": "Île d’Epstein : les faits sur Little St. James | PRESDA",
+    "seoTitle": "Little St. James, l’affaire Epstein et les limites des documents publics",
     "description": "Little St. James, dossiers Epstein, accusations judiciaires, perquisition du FBI, Maxwell et registres de vols : distinguer les preuves des spéculations.",
     "keywords": [
       "île Epstein Little St James",
@@ -184065,7 +183966,7 @@
     "category": "World",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-15",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/epstein-island-presda-ai-editorial-2026.jpg",
       "alt": "Visuel éditorial par IA d’une île tropicale et d’un bâtiment à coupole pour l’article sur Little St. James, pas une photographie documentaire"
@@ -184522,7 +184423,7 @@
     ],
     "sources": [
       {
-        "label": "DOJ: Maxwell sentencing, 28 June 2022",
+        "label": "Ministère américain de la Justice, condamnation de Maxwell le 28 juin 2022",
         "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
       },
       {

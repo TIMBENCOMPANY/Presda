@@ -9,7 +9,7 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "EL IMPERIO HOLANDÉS: CÓMO LOS PAÍSES BAJOS CONSTRUYERON UN IMPERIO GLOBAL",
+  "title": "Comercio marítimo y dominio colonial de las compañías neerlandesas",
   "excerpt": "El Imperio holandés surgió de un estado comercial republicano, compañías con carta de privilegios y guerras marítimas, uniendo Ámsterdam con Asia, África y América mientras dependía de la conquista, la esclavitud y el trabajo forzoso.",
   "quote": "> El Imperio holandés unió las finanzas y las habilidades marítimas al gobierno de las empresas, la conquista y el trabajo forzado en varios continentes.",
   "seoTitle": "Historia del Imperio holandés: VOC, WIC, comercio, esclavitud y descolonización",
@@ -56,7 +56,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Guillermo de Orange se convirtió en el símbolo político más importante de la revuelta, pero la república estaba gobernada a través de los Estados Generales, estados provinciales, gobiernos municipales y regentes poderosos. La Casa de Orange proporcionó estatúderes en diferentes momentos, mientras que Holanda y Ámsterdam defendieron a menudo un papel más importante para las oligarquías mercantiles. El acuerdo sobre la soberanía siguió siendo objeto de controversia hasta la tregua de los doce años con España y la paz definitiva de 1648. [Rijksmuseum: La República Holandesa](https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003)"
+      "text": "Guillermo de Orange se convirtió en el símbolo político más importante de la revuelta, pero la república estaba gobernada a través de los Estados Generales, estados provinciales, gobiernos municipales y regentes poderosos. La Casa de Orange proporcionó estatúderes en diferentes momentos, mientras que Holanda y Ámsterdam defendieron a menudo un papel más importante para las oligarquías mercantiles. El acuerdo sobre la soberanía siguió siendo objeto de controversia hasta la tregua de los doce años con España y la paz definitiva de 1648. [Rijksmuseum, la República neerlandesa](https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003)"
     },
     {
       "type": "heading",
@@ -197,7 +197,7 @@
   ],
   "sources": [
     {
-      "label": "Rijksmuseum: La República Holandesa",
+      "label": "Rijksmuseum, la República neerlandesa",
       "url": "https://www.rijksmuseum.nl/en/collection/node/The-Republic--2447420802fc4934bd9db55c8c6cc003"
     },
     {
@@ -252,8 +252,8 @@
     }
   ],
   "headlineHighlights": {
-    "red": "HOLANDÉS",
-    "gold": "IMPERIO GLOBAL"
+    "red": "Comercio marítimo",
+    "gold": "compañías neerlandesas"
   },
   "readingTimeMinutes": 12
 }

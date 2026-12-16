@@ -9,13 +9,13 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "جزيرة إبستين: ماذا حدث فعلاً في ليتل سانت جيمس؟",
+  "title": "جزيرة ليتل سانت جيمس وقضية إبستين وحدود الأدلة المنشورة",
   "excerpt": "وراء الشائعات المحيطة بجزيرة جيفري إبستين الخاصة قصة موثقة من الاعتداءات وادعاءات الاتجار والتحقيقات وأسئلة لم تُحسم.",
   "headlineHighlights": {
-    "red": "جزيرة إبستين",
-    "gold": "ليتل سانت جيمس"
+    "red": "ليتل سانت جيمس",
+    "gold": "إبستين"
   },
-  "seoTitle": "جزيرة إبستين: ماذا حدث في ليتل سانت جيمس؟ | بريزدا",
+  "seoTitle": "جزيرة ليتل سانت جيمس وقضية إبستين وحدود الأدلة المنشورة",
   "description": "قراءة دقيقة لجزيرة إبستين وملفات المحكمة وشهادات الضحايا وتفتيش مكتب التحقيقات وإدانة ماكسويل وسجلات الرحلات وما تثبته الأدلة.",
   "keywords": [
     "جزيرة إبستين",
@@ -28,7 +28,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-15",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/epstein-island-presda-ai-editorial-2026.jpg",
     "alt": "تصور تحريري بالذكاء الاصطناعي لجزيرة استوائية ومبنى ذي قبة لمقال ليتل سانت جيمس، وليس صورة توثيقية"
@@ -485,7 +485,7 @@
   ],
   "sources": [
     {
-      "label": "DOJ: Maxwell sentencing, 28 June 2022",
+      "label": "وزارة العدل الأمريكية، الحكم الصادر بحق ماكسويل في 28 يونيو 2022",
       "url": "https://www.justice.gov/usao-sdny/pr/ghislaine-maxwell-sentenced-20-years-prison-conspiring-jeffrey-epstein-sexually-abuse"
     },
     {
