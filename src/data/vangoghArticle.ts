@@ -2,22 +2,22 @@ import type { Article } from "@/data/articles";
 export const vangoghArticle: Article = {
   "id": "280",
   "slug": "vincent-van-gogh-life-art-legacy",
-  "title": "VINCENT VAN GOGH: THE TORMENTED GENIUS WHO PAINTED HIS PAIN",
-  "seoTitle": "Vincent van Gogh: Life, Masterpieces and Myths Explained",
+  "title": "How Vincent van Gogh combined observation and imagination",
+  "seoTitle": "How Vincent van Gogh combined observation and imagination",
   "metaDescription": "Explore Van Gogh’s life, Theo’s support, six masterpieces and artistic legacy through museum records and letters, separating history from myth.",
   "excerpt": "Explore Van Gogh’s life, Theo’s support, six masterpieces and artistic legacy through museum records and letters, separating history from myth.",
   "category": "Lifestyle",
   "schemaType": "Article",
   "date": "2026-10-17",
-  "lastUpdated": "2026-10-17",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "13 min read",
   "coverImage": "/articles/vangogh-hero.png",
   "coverAlt": "Artistic illustration of Van Gogh in a moonlit studio with an imagined display of The Starry Night.",
   "headlineHighlights": {
-    "red": "VINCENT VAN GOGH",
-    "gold": "PAINTED HIS PAIN"
+    "red": "Vincent van Gogh",
+    "gold": "imagination"
   },
   "tags": [
     "Vincent van Gogh",

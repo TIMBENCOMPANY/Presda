@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-01",
     "terminologyChecked": true
   },
-  "title": "¿POR QUÉ LOS CACHALOTES DUERMEN EN POSICIÓN VERTICAL?",
-  "seoTitle": "¿Por qué los cachalotes duermen en posición vertical?",
+  "title": "Qué revelan los cachalotes en reposo sobre el sueño en el mar",
+  "seoTitle": "Qué revelan los cachalotes en reposo sobre el sueño en el mar",
   "description": "Los cachalotes descansan a la deriva en vertical. Analizamos las pruebas del sueño y el estudio de 2026 sobre burbujas que regulan su flotabilidad.",
   "excerpt": "Los cachalotes descansan a la deriva en vertical. Analizamos las pruebas del sueño y el estudio de 2026 sobre burbujas que regulan su flotabilidad.",
   "headlineHighlights": {
-    "red": "CACHALOTES",
-    "gold": "POSICIÓN VERTICAL"
+    "red": "cachalotes",
+    "gold": "sueño"
   },
   "keywords": [
     "CACHALOTES",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/sperm-whales-vertical-sleep-editorial.webp",
     "alt": "Ilustración editorial de cachalotes suspendidos verticalmente cerca de la superficie, no una fotografía científica"
@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Para un nadador humano, unas ballenas inmóviles como columnas parecen irreales. En los cachalotes, la deriva vertical poco profunda es una forma documentada de descanso asociada al sueño. Permanecer bajo las olas podría ofrecer tranquilidad sin un descenso profundo. La investigación reciente añade un detalle práctico: las burbujas ayudan a controlar la flotabilidad."
+      "text": "Cuando los cachalotes flotan en vertical cerca de la superficie, parecen dormidos. Para estudiar esa impresión, los investigadores compararon sus movimientos con sus reacciones al paso de una embarcación. Así pudieron estudiar el descanso en mar abierto."
     },
     {
       "type": "heading",
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un estudio de Current Biology de 2008 utilizó sensores con ventosas para registrar inmersiones pasivas y someras en vertical. Un grupo reaccionó poco a un barco hasta que hubo contacto. Postura, inactividad y baja respuesta apoyaban la interpretación del sueño. Los sensores no registraban ondas cerebrales, por lo que no medían directamente sus fases. [Fuente: www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0960982207022002)"
+      "text": "Un estudio de Current Biology de 2008 utilizó sensores con ventosas para registrar inmersiones pasivas y someras en vertical. Un grupo reaccionó poco a un barco hasta que hubo contacto. Postura, inactividad y baja respuesta apoyaban la interpretación del sueño. Los sensores no registraban ondas cerebrales, por lo que no medían directamente sus fases. [Miller y colaboradores, estudio de 2008 sobre el reposo de los cachalotes](https://www.sciencedirect.com/science/article/pii/S0960982207022002)"
     },
     {
       "type": "paragraph",
@@ -86,7 +86,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.sciencedirect.com",
+      "label": "Miller y colaboradores, estudio de 2008 sobre el reposo de los cachalotes",
       "url": "https://www.sciencedirect.com/science/article/pii/S0960982207022002"
     },
     {

@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-23",
     "terminologyChecked": true
   },
-  "title": "Volvo chute de près de 30 % en Bourse et supprime 2 500 postes",
-  "seoTitle": "Volvo Cars : pertes au T3 2026 et 2 500 postes supprimés",
+  "title": "Volvo Cars annonce 2 500 suppressions de postes et perd près de 30 % en séance",
+  "seoTitle": "Volvo Cars annonce 2 500 suppressions de postes et perd près de 30 % en séance",
   "description": "Volvo Cars annonce 2 500 suppressions de postes après une perte trimestrielle. Analyse de la chute en séance, de la Chine, des droits de douane et du redressement.",
   "excerpt": "Volvo Cars annonce 2 500 suppressions de postes après une perte trimestrielle. Analyse de la chute en séance, de la Chine, des droits de douane et du redressement.",
   "headlineHighlights": {
-    "red": "Volvo",
-    "gold": "2 500 postes"
+    "red": "Volvo Cars",
+    "gold": "2 500"
   },
   "keywords": [
     "Volvo",
@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-23",
-  "updatedAt": "2026-10-23",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/news-oct23-volvo-hero.png",
     "alt": "Illustration IA d'une Volvo devant une usine et un écran boursier imaginaire"
@@ -114,7 +114,7 @@
   ],
   "sources": [
     {
-      "label": "Référence en anglais · Reuters on pricing strategy",
+      "label": "Reuters, politique tarifaire de Volvo Cars",
       "url": "https://live.euronext.com/en/financial-news/volvo-cars-shares-slump-big-loss-2500-more-jobs-go"
     },
     {

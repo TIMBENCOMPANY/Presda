@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-07",
-  "updatedAt": "2026-09-07",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/why-do-we-dream.jpg",
     "alt": "Personne endormie avec une représentation lumineuse du cerveau illustrant le sommeil paradoxal et la science des rêves"
@@ -37,23 +37,23 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Chaque nuit, le cerveau humain crée des mondes qui n’existent pas."
+      "text": "Combien de temps avez-vous rêvé cette nuit ? Vos souvenirs du matin permettent difficilement de le savoir."
     },
     {
       "type": "paragraph",
-      "text": "Nous voyons des personnes parfois situées à des milliers de kilomètres. Nous retrouvons des lieux de notre enfance. Nous courons, tombons, volons, discutons, fuyons et vivons parfois des événements impossibles à l’état de veille."
+      "text": "Selon l’Institut américain des troubles neurologiques et des AVC, nous passons environ deux heures par nuit à rêver. Une grande partie de ces rêves peut échapper à notre mémoire."
     },
     {
       "type": "paragraph",
-      "text": "Puis nous nous réveillons, et une grande partie s’efface en quelques minutes."
+      "text": "Nous rêvons surtout pendant le sommeil paradoxal, mais aussi pendant le sommeil lent."
     },
     {
       "type": "paragraph",
-      "text": "Le rêve est l’une des expériences les plus familières et les plus mystérieuses de la vie humaine. La science observe désormais avec une précision remarquable ce qui se passe dans le cerveau endormi, mais une question fondamentale reste étonnamment difficile : pourquoi rêvons-nous ?"
+      "text": "Savoir quand nous rêvons laisse une question ouverte. Le rêve a-t-il une fonction propre ?"
     },
     {
       "type": "paragraph",
-      "text": "Pour découvrir d’autres sujets scientifiques de PRESDA, consultez nos articles sur [les recherches sur la longévité et le ralentissement du vieillissement](/articles/anti-aging-can-we-slow-down-human-aging/) et [la validité scientifique des signes du zodiaque](/articles/are-zodiac-signs-real-science-has-a-different-answer/)."
+      "text": "La [paralysie du sommeil](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) et le [somnambulisme](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) illustrent les décalages entre mouvement et conscience."
     },
     {
       "type": "heading",

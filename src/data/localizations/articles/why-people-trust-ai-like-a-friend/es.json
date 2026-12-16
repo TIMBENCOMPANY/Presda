@@ -9,13 +9,13 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "La IA se está convirtiendo en una amiga, además de una herramienta",
+  "title": "Por qué algunas personas confían sus secretos a los chatbots",
   "excerpt": "Millones de conversaciones con la IA ya no terminan al completar una tarea. Las personas vuelven para hablar, reflexionar, ensayar, confiar secretos y sentirse escuchadas.",
   "headlineHighlights": {
-    "red": "una amiga",
-    "gold": "La IA"
+    "red": "secretos",
+    "gold": "chatbots"
   },
-  "seoTitle": "Por qué confiamos en la IA como si fuera una amiga",
+  "seoTitle": "Por qué algunas personas confían sus secretos a los chatbots",
   "description": "Qué explica la confianza en la IA como amiga: vínculos emocionales, apoyo de los chatbots, confidencias, privacidad y límites saludables según la investigación.",
   "keywords": [
     "amistad con inteligencia artificial",
@@ -28,7 +28,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-01",
-  "updatedAt": "2026-09-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ai-becoming-a-friend-not-just-a-tool.png",
     "alt": "Una persona y un robot de aspecto amable se abrazan al atardecer, como representación de la compañía y el apoyo emocional de la IA."
@@ -36,11 +36,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Millones de conversaciones con la IA ya no terminan cuando se completa la tarea. Las personas vuelven después de redactar el correo, planificar el viaje o resolver el error de programación. Hablan de relaciones, trabajo, miedos, decisiones, soledad, dinero, tensiones familiares, ambiciones y asuntos que quizá les cueste contar a otra persona."
+      "text": "¿A quién le contarías primero un secreto? En una encuesta realizada en cuatro países, alrededor de una de cada cinco personas eligió un chatbot."
     },
     {
       "type": "paragraph",
-      "text": "Ese cambio es una de las historias humanas más importantes de la tecnología actual. La pregunta ya no es solo qué puede hacer la IA, sino por qué las personas confían en ella lo suficiente como para seguir hablando cuando ya no queda ninguna tarea práctica pendiente."
+      "text": "La respuesta refleja una preferencia de la persona encuestada. No garantiza que el sistema proteja el secreto ni que corresponda al afecto."
     },
     {
       "type": "paragraph",

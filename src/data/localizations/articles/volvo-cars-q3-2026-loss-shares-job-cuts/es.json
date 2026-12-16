@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-23",
     "terminologyChecked": true
   },
-  "title": "Volvo cae casi un 30% en bolsa y recorta 2.500 puestos",
-  "seoTitle": "Volvo Cars: pérdidas del tercer trimestre y 2.500 recortes",
+  "title": "Volvo Cars anuncia 2.500 recortes de empleo y cae casi un 30 % durante la sesión",
+  "seoTitle": "Volvo Cars anuncia 2.500 recortes de empleo y cae casi un 30 % durante la sesión",
   "description": "Volvo Cars anuncia 2.500 recortes tras sus pérdidas trimestrales. Analizamos la caída intradía, China, los aranceles de EEUU y el plan de recuperación.",
   "excerpt": "Volvo Cars anuncia 2.500 recortes tras sus pérdidas trimestrales. Analizamos la caída intradía, China, los aranceles de EEUU y el plan de recuperación.",
   "headlineHighlights": {
-    "red": "Volvo",
-    "gold": "2.500 puestos"
+    "red": "Volvo Cars",
+    "gold": "2.500"
   },
   "keywords": [
     "Volvo",
@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-23",
-  "updatedAt": "2026-10-23",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/news-oct23-volvo-hero.png",
     "alt": "Ilustración con IA de un Volvo ante una fábrica y una pantalla financiera imaginaria"
@@ -114,7 +114,7 @@
   ],
   "sources": [
     {
-      "label": "Referencia en inglés · Reuters on pricing strategy",
+      "label": "Reuters, estrategia de precios de Volvo Cars",
       "url": "https://live.euronext.com/en/financial-news/volvo-cars-shares-slump-big-loss-2500-more-jobs-go"
     },
     {

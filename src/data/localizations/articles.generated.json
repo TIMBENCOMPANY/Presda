@@ -596547,13 +596547,13 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "سباق الذكاء الاصطناعي: الصين وأمريكا للسيطرة على أقوى تقنيات العالم",
+    "title": "مقارنة بين أميركا والصين في نماذج الذكاء الاصطناعي وقدرات الحوسبة",
     "excerpt": "لا يقتصر سباق الذكاء الاصطناعي بين أمريكا والصين على روبوتات المحادثة. إنه تنافس استراتيجي على الرقائق والنماذج ومراكز البيانات والمواهب والروبوتات والسحابة والأمن القومي والقوة الاقتصادية.",
     "headlineHighlights": {
-      "red": "سباق الذكاء الاصطناعي",
-      "gold": "أقوى تقنيات العالم"
+      "red": "أميركا",
+      "gold": "الصين"
     },
-    "seoTitle": "سباق الذكاء الاصطناعي بين أمريكا والصين: من يتصدر؟ | بريزدا",
+    "seoTitle": "مقارنة بين أميركا والصين في نماذج الذكاء الاصطناعي وقدرات الحوسبة",
     "description": "تحليل محايد لسباق الذكاء الاصطناعي في 2026: أوبن إيه آي وإنفيديا وغوغل وهواوي وإس إم آي سي وديب سيك، والرقائق والطاقة والمواهب.",
     "keywords": [
       "سباق الذكاء الاصطناعي أمريكا الصين",
@@ -596566,7 +596566,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-11-02",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/us-china-ai-race-control-powerful-technology.png",
       "alt": "رسم تحريري سينمائي لروبوتات ذكاء اصطناعي أمريكية وصينية تتسابق على مضمار تحت الأعلام الوطنية ورموز شركات التقنية."
@@ -596574,11 +596574,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "كثيراً ما يوصف سباق الذكاء الاصطناعي بين الولايات المتحدة والصين بأنه معركة على المستقبل. تبدو العبارة درامية لأن الرهانات كبيرة بالفعل."
+        "text": "أي بلد يتصدر مجال الذكاء الاصطناعي؟ تتوقف الإجابة على الاختبار وتاريخه. فبحسب مؤشر ستانفورد لعام 2026، تناوبت النماذج الأميركية والصينية على الصدارة عدة مرات منذ مطلع 2025. [مؤشر ستانفورد للذكاء الاصطناعي لعام 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report)"
       },
       {
         "type": "paragraph",
-        "text": "يمس الذكاء الاصطناعي اليوم البرمجيات والرقائق والأسلحة والروبوتات والتمويل والتعليم والطب والدعاية والأمن السيبراني والتصنيع والبحث العلمي. يستطيع كتابة الشيفرة وتفسير الصور وتشغيل الوكلاء وتسريع الاكتشاف وأتمتة المكاتب وتوجيه الآلات في العالم المادي."
+        "text": "تجيب نتيجة الاختبار عن جانب واحد من السؤال. فتشغيل نموذج لملايين المستخدمين يحتاج أيضا إلى رقائق وكهرباء ومهندسين. وقد تطور الشركة نموذجا قويا ثم تجد صعوبة في تقديمه بسعر يقبله العملاء."
       },
       {
         "type": "paragraph",
@@ -597031,6 +597031,10 @@
     ],
     "sources": [
       {
+        "label": "مؤشر ستانفورد للذكاء الاصطناعي لعام 2026",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+      },
+      {
         "label": "رويترز: تقارير التقنية والذكاء الاصطناعي",
         "url": "https://www.reuters.com/technology/artificial-intelligence/"
       },
@@ -597105,13 +597109,13 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "LA CARRERA DE LA IA: CHINA Y ESTADOS UNIDOS POR EL CONTROL DE LA TECNOLOGÍA MÁS PODEROSA DEL MUNDO",
+    "title": "Estados Unidos y China en modelos de IA y capacidad de cómputo",
     "excerpt": "La carrera de la IA entre Estados Unidos y China no gira solo en torno a los chatbots. Es una competición estratégica por los chips, modelos, centros de datos, talento, robótica, plataformas en la nube, seguridad nacional y poder económico.",
     "headlineHighlights": {
-      "red": "LA CARRERA DE LA IA",
-      "gold": "LA TECNOLOGÍA MÁS PODEROSA DEL MUNDO"
+      "red": "Estados Unidos",
+      "gold": "China"
     },
-    "seoTitle": "China y Estados Unidos: ¿quién lidera la carrera de la IA? | PRESDA",
+    "seoTitle": "Estados Unidos y China en modelos de IA y capacidad de cómputo",
     "description": "Análisis neutral de la carrera de la IA en 2026: OpenAI, NVIDIA, Google, Huawei, SMIC, DeepSeek, chips, centros de datos, talento y poder global.",
     "keywords": [
       "carrera IA China Estados Unidos",
@@ -597123,7 +597127,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-11-02",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/us-china-ai-race-control-powerful-technology.png",
       "alt": "Ilustración editorial cinematográfica de robots de IA estadounidenses y chinos compitiendo en una pista bajo banderas nacionales y símbolos de empresas tecnológicas"
@@ -597131,11 +597135,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La carrera de la IA entre Estados Unidos y China suele describirse como una batalla por el futuro. La expresión suena dramática porque lo que está en juego realmente es enorme."
+        "text": "¿Qué país lidera la IA? Depende de la prueba y de la fecha. Según el índice de Stanford de 2026, los modelos estadounidenses y chinos se alternaron varias veces en el primer puesto desde principios de 2025. [Índice de IA de Stanford de 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report)"
       },
       {
         "type": "paragraph",
-        "text": "La inteligencia artificial ya interviene en software, chips, armas, robótica, finanzas, educación, medicina, propaganda, ciberseguridad, fabricación e investigación científica. Puede escribir código, interpretar imágenes, hacer funcionar agentes, acelerar descubrimientos, automatizar oficinas y guiar máquinas en el mundo físico."
+        "text": "La puntuación solo responde a una parte de la pregunta. Atender a millones de usuarios también requiere chips, electricidad e ingenieros. Incluso con un buen modelo puede resultar difícil ofrecer un precio que los clientes acepten."
       },
       {
         "type": "paragraph",
@@ -597588,6 +597592,10 @@
     ],
     "sources": [
       {
+        "label": "Índice de IA de Stanford de 2026",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+      },
+      {
         "label": "Reuters: información sobre tecnología e inteligencia artificial",
         "url": "https://www.reuters.com/technology/artificial-intelligence/"
       },
@@ -597662,13 +597670,13 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "COURSE À L’IA : CHINE ET ÉTATS-UNIS FACE À LA TECHNOLOGIE LA PLUS PUISSANTE DU MONDE",
+    "title": "États-Unis et Chine face aux enjeux des modèles d’IA et du calcul",
     "excerpt": "La rivalité entre les États-Unis et la Chine dans l’IA dépasse les chatbots. Elle porte sur les puces, les modèles, les centres de données, les talents, la robotique, le cloud, la sécurité nationale et la puissance économique.",
     "headlineHighlights": {
-      "red": "COURSE À L’IA",
-      "gold": "TECHNOLOGIE LA PLUS PUISSANTE DU MONDE"
+      "red": "États-Unis",
+      "gold": "Chine"
     },
-    "seoTitle": "Course à l’IA Chine–États-Unis : qui mène en 2026 ? | PRESDA",
+    "seoTitle": "États-Unis et Chine face aux enjeux des modèles d’IA et du calcul",
     "description": "Analyse de la rivalité sino-américaine dans l’IA en 2026 : OpenAI, NVIDIA, Google, Huawei, SMIC, DeepSeek, puces, centres de données, talents et puissance.",
     "keywords": [
       "course IA Chine États-Unis",
@@ -597681,7 +597689,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-11-02",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/us-china-ai-race-control-powerful-technology.png",
       "alt": "Illustration éditoriale cinématographique de robots d’IA américains et chinois courant sur une piste sous des drapeaux nationaux et des symboles d’entreprises technologiques."
@@ -597689,11 +597697,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La course à l’IA entre les États-Unis et la Chine est souvent décrite comme une bataille pour l’avenir. La formule paraît spectaculaire parce que les enjeux sont réellement considérables."
+        "text": "Quel pays domine l’IA ? Tout dépend du test et de la date. Selon l’indice 2026 de Stanford, les modèles américains et chinois se sont relayés en tête du classement à plusieurs reprises depuis le début de 2025. [Indice 2026 de Stanford sur l’IA](https://hai.stanford.edu/ai-index/2026-ai-index-report)"
       },
       {
         "type": "paragraph",
-        "text": "L’intelligence artificielle touche désormais les logiciels, les puces, les armes, la robotique, la finance, l’éducation, la médecine, la propagande, la cybersécurité, l’industrie et la recherche. Elle peut écrire du code, interpréter des images, faire fonctionner des agents, accélérer les découvertes, automatiser le travail de bureau et guider des machines dans le monde physique."
+        "text": "Un score ne répond qu’à une partie de la question. Servir des millions d’utilisateurs exige aussi des puces, de l’électricité et des ingénieurs. Même avec un modèle performant, une entreprise peut peiner à proposer un prix acceptable."
       },
       {
         "type": "paragraph",
@@ -598146,6 +598154,10 @@
     ],
     "sources": [
       {
+        "label": "Indice 2026 de Stanford sur l’IA",
+        "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+      },
+      {
         "label": "Reuters : actualité technologique et intelligence artificielle",
         "url": "https://www.reuters.com/technology/artificial-intelligence/"
       },
@@ -598243,7 +598255,7 @@
     "category": "Sport",
     "author": "PRESDA Sport",
     "publishedAt": "2026-09-27",
-    "updatedAt": "2026-10-08",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/uzbekistan-chess-champions-samarkand-2026.png",
       "alt": "منتخب أوزبكستان في أولمبياد الاتحاد الدولي للشطرنج 2026 مع الأعلام الوطنية ومعالم سمرقند المعمارية"
@@ -598299,7 +598311,7 @@
       },
       {
         "type": "paragraph",
-        "text": "حمل فريق سمرقند ضغط الاستضافة وضغط الحفاظ على مكانته التي اكتسبها بتتويجه السابق. فاللعب على الأرض يمنح الطاقة، لكنه يرفع التوقعات أيضاً. وتابع المشجعون كل جولة مدركين أنهم يعيشون لحظة رياضية وطنية. وردت أوزبكستان بالبقاء قرب الصدارة طوال البطولة، والفوز بأهم المواجهات في مراحلها الأخيرة."
+        "text": "منح الفوز على أوكرانيا بنقطتين ونصف مقابل نقطة ونصف أوزبكستان لقبها الثاني في الفئة المفتوحة. وبعد تتويجها في تشيناي عام 2022، أحرزت اللقب هذه المرة على أرضها."
       },
       {
         "type": "paragraph",
@@ -598498,7 +598510,7 @@
     "category": "Sport",
     "author": "PRESDA Sport",
     "publishedAt": "2026-09-27",
-    "updatedAt": "2026-10-08",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/uzbekistan-chess-champions-samarkand-2026.png",
       "alt": "El equipo de la Olimpiada de ajedrez de Uzbekistán con banderas nacionales y arquitectura de Samarcanda durante la Olimpiada de Ajedrez de la FIDE 2026"
@@ -598554,7 +598566,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El equipo de Samarcanda soportó la presión de ser anfitrión y antiguo campeón de Chennai 2022. Una Olimpiada en casa aporta energía, pero también expectativas. Cada ronda fue presenciada por aficionados que entendieron que el evento era un momento deportivo nacional. Uzbekistán respondió manteniéndose cerca de la cima durante todo el torneo y ganando los partidos más importantes al final del calendario."
+        "text": "La victoria por 2½ a 1½ ante Ucrania dio a Uzbekistán su segundo título en la sección abierta. Tras ganar en Chennai en 2022, esta vez se impuso en casa."
       },
       {
         "type": "paragraph",
@@ -598753,7 +598765,7 @@
     "category": "Sport",
     "author": "PRESDA Sport",
     "publishedAt": "2026-09-27",
-    "updatedAt": "2026-10-08",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/uzbekistan-chess-champions-samarkand-2026.png",
       "alt": "L'équipe de l'Olympiade d'échecs d'Ouzbékistan avec des drapeaux nationaux et l'architecture de Samarcande lors de l'Olympiade d'échecs FIDE 2026"
@@ -598809,7 +598821,7 @@
       },
       {
         "type": "paragraph",
-        "text": "À Samarcande, l'équipe subissait la pression du pays hôte et celle liée à son précédent sacre. Jouer une Olympiade à domicile apporte de l'énergie, mais suscite aussi des attentes. Chaque ronde était suivie par des supporters conscients de vivre un grand moment du sport national. L'Ouzbékistan a répondu en restant près de la tête tout au long du tournoi et en remportant les rencontres les plus importantes en fin de compétition."
+        "text": "La victoire 2½ à 1½ contre l’Ukraine a offert à l’Ouzbékistan son deuxième titre en catégorie ouverte. Après Chennai en 2022, l’équipe s’est cette fois imposée à domicile."
       },
       {
         "type": "paragraph",
@@ -599019,7 +599031,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يميز مؤرخ الكنيسة القديمة رولاند كاني في مقابلة لجامعة ميونيخ بين التذكار الديني والسيرة الموثوقة. فقد ربطت التقاليد التاريخ بفالنتين روما وفالنتين تيرني، وربما كانا صورتين لشخص واحد، لكن الروايات المتأخرة غير مؤكدة ومتناقضة. لذلك توصف قصص الشفاء والاستشهاد كتقاليد لا مشاهد شهدها مؤرخون. ولا تمنح العبادة الطويلة تلقائياً دليلاً تفصيلياً على حياة الشخصية. [المصدر: LMU Munich](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
+        "text": "يميز مؤرخ الكنيسة القديمة رولاند كاني في مقابلة لجامعة ميونيخ بين التذكار الديني والسيرة الموثوقة. فقد ربطت التقاليد التاريخ بفالنتين روما وفالنتين تيرني، وربما كانا صورتين لشخص واحد، لكن الروايات المتأخرة غير مؤكدة ومتناقضة. لذلك توصف قصص الشفاء والاستشهاد كتقاليد لا مشاهد شهدها مؤرخون. ولا تمنح العبادة الطويلة تلقائياً دليلاً تفصيلياً على حياة الشخصية. [جامعة ميونيخ، رولاند كاني عن أصول عيد الحب](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
       },
       {
         "type": "heading",
@@ -599027,7 +599039,7 @@
       },
       {
         "type": "paragraph",
-        "text": "التفسير الشائع بربط المناسبة باللوبركاليا الرومانية مرتب أكثر مما تسمح الأدلة. فتقارب التواريخ لا يثبت تحويل احتفال مباشرة إلى آخر. يميز المنهج الأدق بين التذكار القديم وحكايات القديس اللاحقة ثم لغة الاختيار الرومانسي الأحدث. ولا يعني غياب إثبات الاستبدال المباشر انعدام أهمية التقاليد الرومانية والمسيحية، بل أن الصلة تحتاج وثائق لا تكراراً. [المصدر: LMU Munich](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
+        "text": "التفسير الشائع بربط المناسبة باللوبركاليا الرومانية مرتب أكثر مما تسمح الأدلة. فتقارب التواريخ لا يثبت تحويل احتفال مباشرة إلى آخر. يميز المنهج الأدق بين التذكار القديم وحكايات القديس اللاحقة ثم لغة الاختيار الرومانسي الأحدث. ولا يعني غياب إثبات الاستبدال المباشر انعدام أهمية التقاليد الرومانية والمسيحية، بل أن الصلة تحتاج وثائق لا تكراراً. [جامعة ميونيخ، رولاند كاني عن أصول عيد الحب](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
       },
       {
         "type": "heading",
@@ -599064,7 +599076,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر: LMU Munich",
+        "label": "جامعة ميونيخ، رولاند كاني عن أصول عيد الحب",
         "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html"
       },
       {
@@ -599144,7 +599156,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El historiador de la Iglesia antigua Roland Kany distingue, en una entrevista con LMU, conmemoración y biografía fiable. Las tradiciones vinculan la fecha con Valentines de Roma y Terni, quizá versiones de una misma figura, pero los relatos posteriores son inciertos y contradictorios. Curaciones y martirios deben presentarse como tradiciones, no escenas presenciadas. Una devoción antigua no proporciona automáticamente una biografía detallada. [Fuente: LMU Munich](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
+        "text": "El historiador de la Iglesia antigua Roland Kany distingue, en una entrevista con LMU, conmemoración y biografía fiable. Las tradiciones vinculan la fecha con Valentines de Roma y Terni, quizá versiones de una misma figura, pero los relatos posteriores son inciertos y contradictorios. Curaciones y martirios deben presentarse como tradiciones, no escenas presenciadas. Una devoción antigua no proporciona automáticamente una biografía detallada. [Universidad de Múnich, Roland Kany sobre el origen de San Valentín](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
       },
       {
         "type": "heading",
@@ -599152,7 +599164,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La explicación basada en Lupercalia es demasiado sencilla para presentarla como una cadena demostrada. La cercanía de fechas no prueba una transformación directa. Conviene separar conmemoración antigua, relatos posteriores del santo y lenguaje amoroso aún más tardío. Cuestionar ese reemplazo no elimina la relevancia romana o cristiana: exige documentos para demostrar la conexión, no repetirla. [Fuente: LMU Munich](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
+        "text": "La explicación basada en Lupercalia es demasiado sencilla para presentarla como una cadena demostrada. La cercanía de fechas no prueba una transformación directa. Conviene separar conmemoración antigua, relatos posteriores del santo y lenguaje amoroso aún más tardío. Cuestionar ese reemplazo no elimina la relevancia romana o cristiana: exige documentos para demostrar la conexión, no repetirla. [Universidad de Múnich, Roland Kany sobre el origen de San Valentín](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
       },
       {
         "type": "heading",
@@ -599189,7 +599201,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente: LMU Munich",
+        "label": "Universidad de Múnich, Roland Kany sobre el origen de San Valentín",
         "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html"
       },
       {
@@ -599269,7 +599281,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’historien de l’Église ancienne Roland Kany distingue, dans un entretien à la LMU, commémoration et biographie fiable. Les traditions associent la date aux Valentins de Rome et de Terni, peut-être deux versions d’une même figure. Les récits ultérieurs restent incertains et contradictoires. Guérisons et martyres doivent donc être présentés comme traditions, pas comme scènes attestées. Une dévotion ancienne ne fournit pas automatiquement une biographie détaillée. [Source: LMU Munich](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
+        "text": "L’historien de l’Église ancienne Roland Kany distingue, dans un entretien à la LMU, commémoration et biographie fiable. Les traditions associent la date aux Valentins de Rome et de Terni, peut-être deux versions d’une même figure. Les récits ultérieurs restent incertains et contradictoires. Guérisons et martyres doivent donc être présentés comme traditions, pas comme scènes attestées. Une dévotion ancienne ne fournit pas automatiquement une biographie détaillée. [Université de Munich, Roland Kany sur les origines de la Saint-Valentin](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
       },
       {
         "type": "heading",
@@ -599277,7 +599289,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’explication par les Lupercales est trop simple pour devenir une succession d’événements établie. La proximité des dates ne prouve pas la transformation directe d’une fête en une autre. Il faut distinguer commémoration ancienne, récits du saint et vocabulaire amoureux ultérieur. Contester la preuve d’un remplacement direct n’efface ni Rome ni le christianisme : cela demande des documents pour établir le lien, plutôt que sa répétition. [Source: LMU Munich](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
+        "text": "L’explication par les Lupercales est trop simple pour devenir une succession d’événements établie. La proximité des dates ne prouve pas la transformation directe d’une fête en une autre. Il faut distinguer commémoration ancienne, récits du saint et vocabulaire amoureux ultérieur. Contester la preuve d’un remplacement direct n’efface ni Rome ni le christianisme : cela demande des documents pour établir le lien, plutôt que sa répétition. [Université de Munich, Roland Kany sur les origines de la Saint-Valentin](https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html)"
       },
       {
         "type": "heading",
@@ -599314,7 +599326,7 @@
     ],
     "sources": [
       {
-        "label": "Source: LMU Munich",
+        "label": "Université de Munich, Roland Kany sur les origines de la Saint-Valentin",
         "url": "https://www.lmu.de/en/about-lmu/structure/central-university-administration/media-relations-and-communications/press-room/press-release/on-the-origins-of-valentines-day-ab679482.html"
       },
       {
@@ -599386,7 +599398,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "لم يكن «الجمل مصاص الدماء» وحشا يشرب الدم. فحيوان Vampyrocamelus welshi، وهو قريب منقرض للجمال في أمريكا الشمالية وصف في دراسة موسعة عام 2026، امتلك أسنانا أمامية كبيرة مقوسة، لكنه يفسر باعتباره عاشبا. وفي مقابلة مع CBC يوم 20 نوفمبر، وضعه الباحث دونالد بروثيرو في السهول الكبرى قبل نحو 12–13 مليون سنة. يشير الاسم إلى شكل الأسنان، وليس إلى دليل على غذاء مصاصي الدماء. [المصدر · www.researchgate.net](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[المصدر · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
+        "text": "لم يكن «الجمل مصاص الدماء» وحشا يشرب الدم. فحيوان Vampyrocamelus welshi، وهو قريب منقرض للجمال في أمريكا الشمالية وصف في دراسة موسعة عام 2026، امتلك أسنانا أمامية كبيرة مقوسة، لكنه يفسر باعتباره عاشبا. وفي مقابلة مع CBC يوم 20 نوفمبر، وضعه الباحث دونالد بروثيرو في السهول الكبرى قبل نحو 12–13 مليون سنة. يشير الاسم إلى شكل الأسنان، وليس إلى دليل على غذاء مصاصي الدماء. [بيانات الدراسة عن تطور الجمليات في أميركا الشمالية](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[المصدر · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
       },
       {
         "type": "paragraph",
@@ -599425,7 +599437,7 @@
       },
       {
         "type": "paragraph",
-        "text": "ينتمي الحيوان إلى فصيلة الجمليات التي تضم الجمال المعاصرة وأقاربها في أمريكا الجنوبية. ويضع عمل 2026 هذا الشكل الجديد ضمن مراجعة أوسع بكثير لتطور جمليات أمريكا الشمالية. وفي مقابلة CBC وصف بروثيرو حيوانا طويل القوائم يحمل مجموعتين من الأسنان البارزة الشبيهة بالأنياب على جانبي خطمه، وهي تركيبة منحت الجنس اسمه اللافت. [المصدر · www.researchgate.net](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[المصدر · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
+        "text": "ينتمي الحيوان إلى فصيلة الجمليات التي تضم الجمال المعاصرة وأقاربها في أمريكا الجنوبية. ويضع عمل 2026 هذا الشكل الجديد ضمن مراجعة أوسع بكثير لتطور جمليات أمريكا الشمالية. وفي مقابلة CBC وصف بروثيرو حيوانا طويل القوائم يحمل مجموعتين من الأسنان البارزة الشبيهة بالأنياب على جانبي خطمه، وهي تركيبة منحت الجنس اسمه اللافت. [بيانات الدراسة عن تطور الجمليات في أميركا الشمالية](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[المصدر · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
       },
       {
         "type": "paragraph",
@@ -599437,7 +599449,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تظهر الدراسة الموسعة على الإنترنت بعنوان The Evolution of North American Camels بتاريخ نوفمبر 2026. ويأتي وصف النوع ضمن محاولة لإعادة تنظيم السجل الأحفوري للفصيلة. الحدث المهم هو التعرف إلى حيوان متميز ووصفه، وليس الادعاء بأن أحدا لم ير عظامه من قبل. [المصدر · www.researchgate.net](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)"
+        "text": "تظهر الدراسة الموسعة على الإنترنت بعنوان The Evolution of North American Camels بتاريخ نوفمبر 2026. ويأتي وصف النوع ضمن محاولة لإعادة تنظيم السجل الأحفوري للفصيلة. الحدث المهم هو التعرف إلى حيوان متميز ووصفه، وليس الادعاء بأن أحدا لم ير عظامه من قبل. [بيانات الدراسة عن تطور الجمليات في أميركا الشمالية](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)"
       },
       {
         "type": "paragraph",
@@ -599554,7 +599566,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · www.researchgate.net",
+        "label": "بيانات الدراسة عن تطور الجمليات في أميركا الشمالية",
         "url": "https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels"
       },
       {
@@ -599635,7 +599647,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "El «camello vampiro» no era un monstruo que bebía sangre. Vampyrocamelus welshi, un pariente extinto de los camellos norteamericanos descrito en una monografía de 2026, tenía dientes delanteros grandes y curvos, pero se interpreta como un herbívoro. En una entrevista con CBC del 20 de noviembre, Donald Prothero lo situó en las Grandes Llanuras de hace aproximadamente 12–13 millones de años. El nombre describe sus dientes, sin demostrar una dieta vampírica. [Fuente · www.researchgate.net](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[Fuente · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
+        "text": "El «camello vampiro» no era un monstruo que bebía sangre. Vampyrocamelus welshi, un pariente extinto de los camellos norteamericanos descrito en una monografía de 2026, tenía dientes delanteros grandes y curvos, pero se interpreta como un herbívoro. En una entrevista con CBC del 20 de noviembre, Donald Prothero lo situó en las Grandes Llanuras de hace aproximadamente 12–13 millones de años. El nombre describe sus dientes, sin demostrar una dieta vampírica. [Ficha de la monografía sobre los camélidos de Norteamérica](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[Fuente · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
       },
       {
         "type": "paragraph",
@@ -599674,7 +599686,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El animal pertenece a los camélidos, la familia de los camellos actuales y sus parientes sudamericanos. El trabajo de 2026 sitúa esta nueva forma dentro de una revisión mucho más amplia de la evolución de los camélidos norteamericanos. En CBC, Prothero describió un animal de patas largas con dos conjuntos de dientes prominentes semejantes a colmillos a cada lado del hocico, la combinación que dio al género su nombre memorable. [Fuente · www.researchgate.net](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[Fuente · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
+        "text": "El animal pertenece a los camélidos, la familia de los camellos actuales y sus parientes sudamericanos. El trabajo de 2026 sitúa esta nueva forma dentro de una revisión mucho más amplia de la evolución de los camélidos norteamericanos. En CBC, Prothero describió un animal de patas largas con dos conjuntos de dientes prominentes semejantes a colmillos a cada lado del hocico, la combinación que dio al género su nombre memorable. [Ficha de la monografía sobre los camélidos de Norteamérica](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[Fuente · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
       },
       {
         "type": "paragraph",
@@ -599686,7 +599698,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La monografía figura en internet como The Evolution of North American Camels, fechada en noviembre de 2026. La descripción de la especie forma parte de una reorganización del registro fósil de la familia. Lo significativo es reconocer y describir un animal distinto, no afirmar que nadie hubiera visto antes sus huesos. [Fuente · www.researchgate.net](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)"
+        "text": "La monografía figura en internet como The Evolution of North American Camels, fechada en noviembre de 2026. La descripción de la especie forma parte de una reorganización del registro fósil de la familia. Lo significativo es reconocer y describir un animal distinto, no afirmar que nadie hubiera visto antes sus huesos. [Ficha de la monografía sobre los camélidos de Norteamérica](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)"
       },
       {
         "type": "paragraph",
@@ -599803,7 +599815,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · www.researchgate.net",
+        "label": "Ficha de la monografía sobre los camélidos de Norteamérica",
         "url": "https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels"
       },
       {
@@ -599884,7 +599896,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le « chameau vampire » n’était pas un monstre buveur de sang. Vampyrocamelus welshi, parent éteint des chameaux nord-américains décrit dans une monographie de 2026, possédait des dents antérieures courbes et hypertrophiées, mais il est interprété comme un herbivore. Dans un entretien accordé à CBC le 20 novembre, le chercheur Donald Prothero le situe dans les Grandes Plaines, il y a environ 12 à 13 millions d’années. Son nom évoque ses dents, sans établir un régime de vampire. [Source · www.researchgate.net](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[Source · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
+        "text": "Le « chameau vampire » n’était pas un monstre buveur de sang. Vampyrocamelus welshi, parent éteint des chameaux nord-américains décrit dans une monographie de 2026, possédait des dents antérieures courbes et hypertrophiées, mais il est interprété comme un herbivore. Dans un entretien accordé à CBC le 20 novembre, le chercheur Donald Prothero le situe dans les Grandes Plaines, il y a environ 12 à 13 millions d’années. Son nom évoque ses dents, sans établir un régime de vampire. [Notice de la monographie sur les camélidés nord-américains](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[Source · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
       },
       {
         "type": "paragraph",
@@ -599923,7 +599935,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’animal appartient aux camélidés, famille des chameaux actuels et de leurs parents sud-américains. Le travail de 2026 inscrit cette nouvelle forme dans une révision beaucoup plus large de l’évolution des camélidés nord-américains. Dans l’entretien à CBC, Prothero décrit un animal aux longues pattes, doté de deux séries de dents ressemblant à des crocs de chaque côté du museau : c’est l’origine du nom frappant du genre. [Source · www.researchgate.net](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[Source · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
+        "text": "L’animal appartient aux camélidés, famille des chameaux actuels et de leurs parents sud-américains. Le travail de 2026 inscrit cette nouvelle forme dans une révision beaucoup plus large de l’évolution des camélidés nord-américains. Dans l’entretien à CBC, Prothero décrit un animal aux longues pattes, doté de deux séries de dents ressemblant à des crocs de chaque côté du museau : c’est l’origine du nom frappant du genre. [Notice de la monographie sur les camélidés nord-américains](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)[Source · www.cbc.ca](https://www.cbc.ca/radio/asithappens/vampire-camel-9.7430634)"
       },
       {
         "type": "paragraph",
@@ -599935,7 +599947,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La monographie est répertoriée en ligne sous le titre The Evolution of North American Camels, avec la date de novembre 2026. La description de l’espèce s’inscrit dans une réorganisation du registre fossile de la famille. L’événement important est la reconnaissance et la description d’un animal distinct, et non l’affirmation que personne n’avait jamais vu ses os. [Source · www.researchgate.net](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)"
+        "text": "La monographie est répertoriée en ligne sous le titre The Evolution of North American Camels, avec la date de novembre 2026. La description de l’espèce s’inscrit dans une réorganisation du registre fossile de la famille. L’événement important est la reconnaissance et la description d’un animal distinct, et non l’affirmation que personne n’avait jamais vu ses os. [Notice de la monographie sur les camélidés nord-américains](https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels)"
       },
       {
         "type": "paragraph",
@@ -600052,7 +600064,7 @@
     ],
     "sources": [
       {
-        "label": "Source · www.researchgate.net",
+        "label": "Notice de la monographie sur les camélidés nord-américains",
         "url": "https://www.researchgate.net/publication/417596080_The_Evolution_of_North_American_Camels"
       },
       {
@@ -600308,7 +600320,7 @@
     ],
     "sources": [
       {
-        "label": "Computer History Museum: the development of home gaming",
+        "label": "متحف تاريخ الحاسوب، تطور ألعاب الفيديو المنزلية",
         "url": "https://www.computerhistory.org/timeline/graphics-games/"
       },
       {
@@ -600586,7 +600598,7 @@
     ],
     "sources": [
       {
-        "label": "Computer History Museum: the development of home gaming",
+        "label": "Computer History Museum, desarrollo de los videojuegos domésticos",
         "url": "https://www.computerhistory.org/timeline/graphics-games/"
       },
       {
@@ -600864,7 +600876,7 @@
     ],
     "sources": [
       {
-        "label": "Computer History Museum: the development of home gaming",
+        "label": "Computer History Museum, essor du jeu vidéo à domicile",
         "url": "https://www.computerhistory.org/timeline/graphics-games/"
       },
       {
@@ -600941,13 +600953,13 @@
       "reviewedAt": "2026-10-17",
       "terminologyChecked": true
     },
-    "title": "فنسنت فان غوخ: العبقري المعذّب الذي رسم ألمه",
-    "seoTitle": "فنسنت فان غوخ: حياته وروائعه والحقائق وراء الأساطير",
+    "title": "كيف جمع فنسنت فان غوخ بين الملاحظة والخيال؟",
+    "seoTitle": "كيف جمع فنسنت فان غوخ بين الملاحظة والخيال؟",
     "description": "سيرة فان غوخ ودعم ثيو وست لوحات كبرى من خلال الرسائل وسجلات المتاحف: قراءة تميز التاريخ الموثق من الأساطير وتتجنب تمجيد المرض النفسي.",
     "excerpt": "سيرة فان غوخ ودعم ثيو وست لوحات كبرى من خلال الرسائل وسجلات المتاحف: قراءة تميز التاريخ الموثق من الأساطير وتتجنب تمجيد المرض النفسي.",
     "headlineHighlights": {
-      "red": "فنسنت فان غوخ",
-      "gold": "رسم ألمه"
+      "red": "فان غوخ",
+      "gold": "الخيال"
     },
     "keywords": [
       "فنسنت فان غوخ",
@@ -600957,7 +600969,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-17",
-    "updatedAt": "2026-10-17",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/vangogh-hero.png",
       "alt": "رسم فني لفان غوخ في مرسم مضاء بالقمر مع عرض متخيل للوحة ليلة النجوم."
@@ -601251,13 +601263,13 @@
       "reviewedAt": "2026-10-17",
       "terminologyChecked": true
     },
-    "title": "VINCENT VAN GOGH: EL GENIO ATORMENTADO QUE PINTÓ SU DOLOR",
-    "seoTitle": "Vincent van Gogh: vida, obras maestras y mitos",
+    "title": "Cómo combinó Vincent van Gogh la observación y la imaginación",
+    "seoTitle": "Cómo combinó Vincent van Gogh la observación y la imaginación",
     "description": "La vida de Van Gogh, el apoyo de Theo y seis obras maestras a través de cartas y museos: una biografía que separa los hechos de los mitos.",
     "excerpt": "La vida de Van Gogh, el apoyo de Theo y seis obras maestras a través de cartas y museos: una biografía que separa los hechos de los mitos.",
     "headlineHighlights": {
-      "red": "VINCENT VAN GOGH",
-      "gold": "PINTÓ SU DOLOR"
+      "red": "Vincent van Gogh",
+      "gold": "imaginación"
     },
     "keywords": [
       "VINCENT VAN GOGH",
@@ -601267,7 +601279,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-17",
-    "updatedAt": "2026-10-17",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/vangogh-hero.png",
       "alt": "Ilustración artística de Van Gogh en un estudio iluminado por la luna, con una presentación imaginada de La noche estrellada."
@@ -601561,13 +601573,13 @@
       "reviewedAt": "2026-10-17",
       "terminologyChecked": true
     },
-    "title": "VINCENT VAN GOGH : LE GÉNIE TOURMENTÉ QUI PEIGNAIT SA DOULEUR",
-    "seoTitle": "Vincent van Gogh : sa vie, ses chefs-d’œuvre et ses mythes",
+    "title": "Comment Vincent van Gogh a mêlé observation et imagination",
+    "seoTitle": "Comment Vincent van Gogh a mêlé observation et imagination",
     "description": "La vie de Van Gogh, le soutien de Theo et six chefs-d’œuvre à travers les lettres et les musées : une biographie qui distingue les faits des mythes.",
     "excerpt": "La vie de Van Gogh, le soutien de Theo et six chefs-d’œuvre à travers les lettres et les musées : une biographie qui distingue les faits des mythes.",
     "headlineHighlights": {
-      "red": "VINCENT VAN GOGH",
-      "gold": "PEIGNAIT SA DOULEUR"
+      "red": "Vincent van Gogh",
+      "gold": "imagination"
     },
     "keywords": [
       "VINCENT VAN GOGH",
@@ -601577,7 +601589,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-17",
-    "updatedAt": "2026-10-17",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/vangogh-hero.png",
       "alt": "Illustration artistique de Van Gogh dans un atelier au clair de lune, avec une présentation imaginée de La Nuit étoilée."
@@ -602018,7 +602030,7 @@
     ],
     "sources": [
       {
-        "label": "Alstom, 9 October 2026: signed Virgin agreements, fleet and financial-close condition",
+        "label": "ألستوم، اتفاقيات فيرجن في 9 أكتوبر 2026",
         "url": "https://www.alstom.com/press-releases-news/2026/10/virgin-and-alstom-join-forces-support-growth-cross-channel-high-speed-rail"
       },
       {
@@ -602243,7 +602255,7 @@
     ],
     "sources": [
       {
-        "label": "Alstom, 9 October 2026: signed Virgin agreements, fleet and financial-close condition",
+        "label": "Alstom, acuerdos con Virgin del 9 de octubre de 2026",
         "url": "https://www.alstom.com/press-releases-news/2026/10/virgin-and-alstom-join-forces-support-growth-cross-channel-high-speed-rail"
       },
       {
@@ -602468,7 +602480,7 @@
     ],
     "sources": [
       {
-        "label": "Alstom, 9 October 2026: signed Virgin agreements, fleet and financial-close condition",
+        "label": "Alstom, accords avec Virgin du 9 octobre 2026",
         "url": "https://www.alstom.com/press-releases-news/2026/10/virgin-and-alstom-join-forces-support-growth-cross-channel-high-speed-rail"
       },
       {
@@ -603368,13 +603380,13 @@
       "reviewedAt": "2026-10-23",
       "terminologyChecked": true
     },
-    "title": "سهم فولفو يهبط بنحو 30% والشركة تخفض 2500 وظيفة",
-    "seoTitle": "فولفو كارز: خسائر الربع الثالث وخفض 2500 وظيفة",
+    "title": "سهم فولفو كارز يهبط بنحو 30% خلال التداول بعد إعلان إلغاء 2500 وظيفة",
+    "seoTitle": "سهم فولفو كارز يهبط بنحو 30% خلال التداول بعد إعلان إلغاء 2500 وظيفة",
     "description": "فولفو كارز تعلن خفض 2500 وظيفة بعد خسارة فصلية. تفاصيل هبوط السهم أثناء الجلسة والمنافسة الصينية والرسوم الأميركية وخطة التعافي.",
     "excerpt": "فولفو كارز تعلن خفض 2500 وظيفة بعد خسارة فصلية. تفاصيل هبوط السهم أثناء الجلسة والمنافسة الصينية والرسوم الأميركية وخطة التعافي.",
     "headlineHighlights": {
-      "red": "سهم فولفو",
-      "gold": "2500 وظيفة"
+      "red": "فولفو كارز",
+      "gold": "2500"
     },
     "keywords": [
       "سهم فولفو",
@@ -603384,7 +603396,7 @@
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-23",
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/news-oct23-volvo-hero.png",
       "alt": "رسم بالذكاء الاصطناعي لسيارة فولفو أمام مصنع وشاشة مالية متخيلة"
@@ -603473,7 +603485,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · Reuters on pricing strategy",
+        "label": "رويترز، سياسة تسعير فولفو كارز",
         "url": "https://live.euronext.com/en/financial-news/volvo-cars-shares-slump-big-loss-2500-more-jobs-go"
       },
       {
@@ -603514,13 +603526,13 @@
       "reviewedAt": "2026-10-23",
       "terminologyChecked": true
     },
-    "title": "Volvo cae casi un 30% en bolsa y recorta 2.500 puestos",
-    "seoTitle": "Volvo Cars: pérdidas del tercer trimestre y 2.500 recortes",
+    "title": "Volvo Cars anuncia 2.500 recortes de empleo y cae casi un 30 % durante la sesión",
+    "seoTitle": "Volvo Cars anuncia 2.500 recortes de empleo y cae casi un 30 % durante la sesión",
     "description": "Volvo Cars anuncia 2.500 recortes tras sus pérdidas trimestrales. Analizamos la caída intradía, China, los aranceles de EEUU y el plan de recuperación.",
     "excerpt": "Volvo Cars anuncia 2.500 recortes tras sus pérdidas trimestrales. Analizamos la caída intradía, China, los aranceles de EEUU y el plan de recuperación.",
     "headlineHighlights": {
-      "red": "Volvo",
-      "gold": "2.500 puestos"
+      "red": "Volvo Cars",
+      "gold": "2.500"
     },
     "keywords": [
       "Volvo",
@@ -603530,7 +603542,7 @@
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-23",
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/news-oct23-volvo-hero.png",
       "alt": "Ilustración con IA de un Volvo ante una fábrica y una pantalla financiera imaginaria"
@@ -603619,7 +603631,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · Reuters on pricing strategy",
+        "label": "Reuters, estrategia de precios de Volvo Cars",
         "url": "https://live.euronext.com/en/financial-news/volvo-cars-shares-slump-big-loss-2500-more-jobs-go"
       },
       {
@@ -603660,13 +603672,13 @@
       "reviewedAt": "2026-10-23",
       "terminologyChecked": true
     },
-    "title": "Volvo chute de près de 30 % en Bourse et supprime 2 500 postes",
-    "seoTitle": "Volvo Cars : pertes au T3 2026 et 2 500 postes supprimés",
+    "title": "Volvo Cars annonce 2 500 suppressions de postes et perd près de 30 % en séance",
+    "seoTitle": "Volvo Cars annonce 2 500 suppressions de postes et perd près de 30 % en séance",
     "description": "Volvo Cars annonce 2 500 suppressions de postes après une perte trimestrielle. Analyse de la chute en séance, de la Chine, des droits de douane et du redressement.",
     "excerpt": "Volvo Cars annonce 2 500 suppressions de postes après une perte trimestrielle. Analyse de la chute en séance, de la Chine, des droits de douane et du redressement.",
     "headlineHighlights": {
-      "red": "Volvo",
-      "gold": "2 500 postes"
+      "red": "Volvo Cars",
+      "gold": "2 500"
     },
     "keywords": [
       "Volvo",
@@ -603676,7 +603688,7 @@
     "category": "Business",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-23",
-    "updatedAt": "2026-10-23",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/news-oct23-volvo-hero.png",
       "alt": "Illustration IA d'une Volvo devant une usine et un écran boursier imaginaire"
@@ -603765,7 +603777,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · Reuters on pricing strategy",
+        "label": "Reuters, politique tarifaire de Volvo Cars",
         "url": "https://live.euronext.com/en/financial-news/volvo-cars-shares-slump-big-loss-2500-more-jobs-go"
       },
       {
@@ -603833,7 +603845,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "أصبح فوياجر 1 أبعد من يوم ضوئي عن الأرض. وتؤكد ناسا أنه بلغ هذه المسافة يوم 18 نوفمبر 2026 قرابة 10:16 بالتوقيت العالمي، عند نحو 25.902 مليار كيلومتر أو 16.094 مليار ميل. واليوم الضوئي وحدة مسافة، ولا يعني أن المسبار يتحرك بسرعة الضوء. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)"
+        "text": "أصبح فوياجر 1 أبعد من يوم ضوئي عن الأرض. وتؤكد ناسا أنه بلغ هذه المسافة يوم 18 نوفمبر 2026 قرابة 10:16 بالتوقيت العالمي، عند نحو 25.902 مليار كيلومتر أو 16.094 مليار ميل. واليوم الضوئي وحدة مسافة، ولا يعني أن المسبار يتحرك بسرعة الضوء. [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)"
       },
       {
         "type": "paragraph",
@@ -603845,7 +603857,7 @@
       },
       {
         "type": "paragraph",
-        "text": "هو المسافة التي يقطعها الضوء في الفراغ خلال 24 ساعة. وبسرعة 299792.458 كيلومتراً في الثانية، تعادل نحو 25.902 مليار كيلومتر. وتستخدم السنة الضوئية سنة بدلاً من يوم. لذلك لم يبلغ فوياجر سنة ضوئية، بل احتاج أكثر من 49 عاماً للوصول إلى انفصال يعادل يوماً ضوئياً عن الأرض. [المصدر · science.nasa.gov (4)](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+        "text": "هو المسافة التي يقطعها الضوء في الفراغ خلال 24 ساعة. وبسرعة 299792.458 كيلومتراً في الثانية، تعادل نحو 25.902 مليار كيلومتر. وتستخدم السنة الضوئية سنة بدلاً من يوم. لذلك لم يبلغ فوياجر سنة ضوئية، بل احتاج أكثر من 49 عاماً للوصول إلى انفصال يعادل يوماً ضوئياً عن الأرض. [المصدر · science.nasa.gov (4)](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
       },
       {
         "type": "table",
@@ -603948,11 +603960,11 @@
       },
       {
         "type": "paragraph",
-        "text": "تزامنت المحطة مع مشكلة تشغيلية. وقال بيان ناسا في 19 نوفمبر إن الفريق لم يتلق بيانات علمية أو هندسية منذ 14 نوفمبر، مع استمرار وصول إشارة راديوية حاملة. واستخدم المهندسون الإشارة وحسابات المسار لتأكيد المسافة. فوصول إشارة لا يعني عودة تدفق البيانات العلمية كاملاً. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+        "text": "تزامنت المحطة مع مشكلة تشغيلية. وقال بيان ناسا في 19 نوفمبر إن الفريق لم يتلق بيانات علمية أو هندسية منذ 14 نوفمبر، مع استمرار وصول إشارة راديوية حاملة. واستخدم المهندسون الإشارة وحسابات المسار لتأكيد المسافة. فوصول إشارة لا يعني عودة تدفق البيانات العلمية كاملاً. [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
       },
       {
         "type": "paragraph",
-        "text": "وصف تحديث 18 نوفمبر التحقيق بعد رصد هوائي في كانبيرا للإشارة الحاملة دون البيانات المنتظرة. وظل بيان 19 نوفمبر آخر إعلان تفصيلي عثرنا عليه في المصادر الأولية التي راجعناها لهذا المقال يوم 29 نوفمبر. وهو لا يثبت تعافياً لاحقاً، ولا نفترض هنا موعداً لاستعادة البيانات. [المصدر · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+        "text": "وصف تحديث 18 نوفمبر التحقيق بعد رصد هوائي في كانبيرا للإشارة الحاملة دون البيانات المنتظرة. وظل بيان 19 نوفمبر آخر إعلان تفصيلي عثرنا عليه في المصادر الأولية التي راجعناها لهذا المقال يوم 29 نوفمبر. وهو لا يثبت تعافياً لاحقاً، ولا نفترض هنا موعداً لاستعادة البيانات. [المصدر · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
       },
       {
         "type": "subheading",
@@ -603960,7 +603972,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تصف صفحات المهمة العامة دورها العلمي الطويل، بينما تتناول تحديثات الهندسة المؤرخة انقطاعات محددة. ولا ينبغي لعبارة عامة عن مهمة نشطة أن تلغي تقريراً أحدث وأكثر تحديداً عن بيانات مفقودة. يمكن سرد الإنجاز والمشكلة معاً دون وصف المسبار بأنه صامت تماماً أو مستعاد بالكامل. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/) [المصدر · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+        "text": "تصف صفحات المهمة العامة دورها العلمي الطويل، بينما تتناول تحديثات الهندسة المؤرخة انقطاعات محددة. ولا ينبغي لعبارة عامة عن مهمة نشطة أن تلغي تقريراً أحدث وأكثر تحديداً عن بيانات مفقودة. يمكن سرد الإنجاز والمشكلة معاً دون وصف المسبار بأنه صامت تماماً أو مستعاد بالكامل. [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/) [المصدر · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
       },
       {
         "type": "heading",
@@ -603980,11 +603992,11 @@
       },
       {
         "type": "paragraph",
-        "text": "لا تكمن قيمة فوياجر في بُعده وحده. فقد أخذ المسباران قياسات من بيئات لم يصل إليها مسبار لاحق، لفهم التقاء تأثير الشمس بالمادة بين النجوم. وتمنح هذه القياسات وصعوبة الحصول عليها الرقم القياسي معناه العلمي الأوسع. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/)"
+        "text": "لا تكمن قيمة فوياجر في بُعده وحده. فقد أخذ المسباران قياسات من بيئات لم يصل إليها مسبار لاحق، لفهم التقاء تأثير الشمس بالمادة بين النجوم. وتمنح هذه القياسات وصعوبة الحصول عليها الرقم القياسي معناه العلمي الأوسع. [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/)"
       },
       {
         "type": "paragraph",
-        "text": "يحمل المسباران أيضاً قرصين ذهبيين بأصوات وصور من الأرض. وهذا مشروع ثقافي منفصل عن نظام الراديو الخاص بالتواصل مع فريق المهمة. فالقرص رسالة مادية لمن قد يعثر عليه مستقبلاً، وليس جهازاً يبث الموسيقى عبر الفضاء بين النجوم. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+        "text": "يحمل المسباران أيضاً قرصين ذهبيين بأصوات وصور من الأرض. وهذا مشروع ثقافي منفصل عن نظام الراديو الخاص بالتواصل مع فريق المهمة. فالقرص رسالة مادية لمن قد يعثر عليه مستقبلاً، وليس جهازاً يبث الموسيقى عبر الفضاء بين النجوم. [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
       },
       {
         "type": "heading",
@@ -603992,16 +604004,16 @@
       },
       {
         "type": "paragraph",
-        "text": "لم يعد العنوان الدقيق أن فوياجر 1 يقترب فقط من يوم ضوئي؛ فقد أكدت ناسا العبور. وتضعه بياناتها أبعد قليلاً في لقطة 29 نوفمبر المؤرخة. ستتغير الأرقام، لكن حدود التواصل التي تعبر عنها ستظل أساسية في بقية المهمة. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+        "text": "لم يعد العنوان الدقيق أن فوياجر 1 يقترب فقط من يوم ضوئي؛ فقد أكدت ناسا العبور. وتضعه بياناتها أبعد قليلاً في لقطة 29 نوفمبر المؤرخة. ستتغير الأرقام، لكن حدود التواصل التي تعبر عنها ستظل أساسية في بقية المهمة. [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
       },
       {
         "type": "paragraph",
-        "text": "واستمرار فوياجر عمل بشري على الأرض أيضاً. فصيانة نظام قديم وتفسير إشارات متأخرة والإفصاح الدقيق عن عدم اليقين أجزاء من الإنجاز مثل الإطلاق نفسه. واليوم الضوئي يقيس مسافة فعلية والصبر اللازم لمواصلة التعلم عبرها. [المصدر · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+        "text": "واستمرار فوياجر عمل بشري على الأرض أيضاً. فصيانة نظام قديم وتفسير إشارات متأخرة والإفصاح الدقيق عن عدم اليقين أجزاء من الإنجاز مثل الإطلاق نفسه. واليوم الضوئي يقيس مسافة فعلية والصبر اللازم لمواصلة التعلم عبرها. [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
       }
     ],
     "sources": [
       {
-        "label": "المصدر · www.nasa.gov",
+        "label": "ناسا، إعلان تجاوز مسافة يوم ضوئي",
         "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
       },
       {
@@ -604091,7 +604103,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Voyager 1 ya está a más de un día luz de la Tierra. La NASA confirma que cruzó el umbral el 18 de noviembre de 2026 hacia las 10:16 UTC, cuando alcanzó una separación aproximada de 25.902 millones de kilómetros, o 16.094 millones de millas. Es una distancia: no significa que la nave viaje a la velocidad de la luz. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)"
+        "text": "Voyager 1 ya está a más de un día luz de la Tierra. La NASA confirma que cruzó el umbral el 18 de noviembre de 2026 hacia las 10:16 UTC, cuando alcanzó una separación aproximada de 25.902 millones de kilómetros, o 16.094 millones de millas. Es una distancia: no significa que la nave viaje a la velocidad de la luz. [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)"
       },
       {
         "type": "paragraph",
@@ -604103,7 +604115,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Un día luz es la distancia recorrida por la luz en el vacío durante 24 horas. A 299.792,458 kilómetros por segundo equivale a unos 25.902 millones de kilómetros. Un año luz utiliza un año y es mucho mayor. Voyager 1 no ha alcanzado un año luz: ha tardado más de 49 años en llegar a esta separación. [Fuente · science.nasa.gov (4)](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+        "text": "Un día luz es la distancia recorrida por la luz en el vacío durante 24 horas. A 299.792,458 kilómetros por segundo equivale a unos 25.902 millones de kilómetros. Un año luz utiliza un año y es mucho mayor. Voyager 1 no ha alcanzado un año luz: ha tardado más de 49 años en llegar a esta separación. [Fuente · science.nasa.gov (4)](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
       },
       {
         "type": "table",
@@ -604206,11 +604218,11 @@
       },
       {
         "type": "paragraph",
-        "text": "El hito coincidió con un problema operativo. El comunicado del 19 de noviembre indica que no llegaban datos científicos ni de ingeniería desde el día 14, aunque seguía recibiéndose una portadora de radio. Los ingenieros usaron esa señal y cálculos de trayectoria para confirmar la distancia. Recibir una señal no equivalía a recuperar la transmisión científica completa. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+        "text": "El hito coincidió con un problema operativo. El comunicado del 19 de noviembre indica que no llegaban datos científicos ni de ingeniería desde el día 14, aunque seguía recibiéndose una portadora de radio. Los ingenieros usaron esa señal y cálculos de trayectoria para confirmar la distancia. Recibir una señal no equivalía a recuperar la transmisión científica completa. [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
       },
       {
         "type": "paragraph",
-        "text": "La actualización del 18 describía la investigación tras detectar una antena en Canberra la portadora sin los datos esperados. El comunicado del 19 sigue siendo la última información detallada localizada entre las fuentes primarias revisadas para este artículo el 29 de noviembre. No establece una recuperación posterior y aquí no se presupone ninguna fecha de restablecimiento. [Fuente · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+        "text": "La actualización del 18 describía la investigación tras detectar una antena en Canberra la portadora sin los datos esperados. El comunicado del 19 sigue siendo la última información detallada localizada entre las fuentes primarias revisadas para este artículo el 29 de noviembre. No establece una recuperación posterior y aquí no se presupone ninguna fecha de restablecimiento. [Fuente · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
       },
       {
         "type": "subheading",
@@ -604218,7 +604230,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Las páginas generales describen el papel científico duradero de la misión; los informes técnicos fechados, sus interrupciones concretas. Una descripción de misión activa no debe anular un aviso más específico sobre datos ausentes. Es posible contar el logro y el problema sin presentar la nave como totalmente silenciosa o plenamente recuperada. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/) [Fuente · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+        "text": "Las páginas generales describen el papel científico duradero de la misión; los informes técnicos fechados, sus interrupciones concretas. Una descripción de misión activa no debe anular un aviso más específico sobre datos ausentes. Es posible contar el logro y el problema sin presentar la nave como totalmente silenciosa o plenamente recuperada. [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/) [Fuente · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
       },
       {
         "type": "heading",
@@ -604238,11 +604250,11 @@
       },
       {
         "type": "paragraph",
-        "text": "El valor de Voyager no consiste solo en estar lejos. Las sondas han medido entornos a los que ninguna nave posterior ha llegado, ayudando a estudiar la interacción entre la influencia solar y la materia interestelar. Esas mediciones y la dificultad de obtenerlas dan significado científico al récord. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/)"
+        "text": "El valor de Voyager no consiste solo en estar lejos. Las sondas han medido entornos a los que ninguna nave posterior ha llegado, ayudando a estudiar la interacción entre la influencia solar y la materia interestelar. Esas mediciones y la dificultad de obtenerlas dan significado científico al récord. [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/)"
       },
       {
         "type": "paragraph",
-        "text": "Ambas llevan Discos de Oro con sonidos e imágenes terrestres. Ese proyecto cultural es distinto de la radio de los controladores. Son mensajes físicos para quien hipotéticamente los encuentre en el futuro, no transmisores que estén emitiendo música por el espacio interestelar. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+        "text": "Ambas llevan Discos de Oro con sonidos e imágenes terrestres. Ese proyecto cultural es distinto de la radio de los controladores. Son mensajes físicos para quien hipotéticamente los encuentre en el futuro, no transmisores que estén emitiendo música por el espacio interestelar. [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
       },
       {
         "type": "heading",
@@ -604250,16 +604262,16 @@
       },
       {
         "type": "paragraph",
-        "text": "El titular correcto ya no es que Voyager 1 se aproxima a un día luz: la NASA ha confirmado el cruce. Sus posiciones la sitúan algo más allá en la instantánea del 29 de noviembre. Las cifras cambiarán; la limitación de comunicación seguirá siendo central para la misión. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+        "text": "El titular correcto ya no es que Voyager 1 se aproxima a un día luz: la NASA ha confirmado el cruce. Sus posiciones la sitúan algo más allá en la instantánea del 29 de noviembre. Las cifras cambiarán; la limitación de comunicación seguirá siendo central para la misión. [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
       },
       {
         "type": "paragraph",
-        "text": "La resistencia de Voyager también es obra de equipos terrestres. Mantener un sistema antiguo, interpretar señales tardías y explicar la incertidumbre prolongan el logro del lanzamiento. Un día luz mide una separación física y la paciencia necesaria para seguir aprendiendo a través de ella. [Fuente · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+        "text": "La resistencia de Voyager también es obra de equipos terrestres. Mantener un sistema antiguo, interpretar señales tardías y explicar la incertidumbre prolongan el logro del lanzamiento. Un día luz mide una separación física y la paciencia necesaria para seguir aprendiendo a través de ella. [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
       }
     ],
     "sources": [
       {
-        "label": "Fuente · www.nasa.gov",
+        "label": "NASA, anuncio de la distancia de un día luz",
         "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
       },
       {
@@ -604349,7 +604361,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Voyager 1 se trouve déjà à plus d’un jour-lumière de la Terre. La NASA confirme le franchissement du seuil le 18 novembre 2026 vers 10 h 16 UTC, à environ 25,902 milliards de kilomètres, soit 16,094 milliards de miles. Il s’agit d’une distance, et non d’un déplacement de la sonde à la vitesse de la lumière. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)"
+        "text": "Voyager 1 se trouve déjà à plus d’un jour-lumière de la Terre. La NASA confirme le franchissement du seuil le 18 novembre 2026 vers 10 h 16 UTC, à environ 25,902 milliards de kilomètres, soit 16,094 milliards de miles. Il s’agit d’une distance, et non d’un déplacement de la sonde à la vitesse de la lumière. [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/)"
       },
       {
         "type": "paragraph",
@@ -604361,7 +604373,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Un jour-lumière correspond à la distance parcourue par la lumière dans le vide en 24 heures. À 299 792,458 kilomètres par seconde, cela représente environ 25,902 milliards de kilomètres. L’année-lumière emploie une année au lieu d’un jour. Voyager 1 n’a pas franchi une année-lumière : elle a mis plus de 49 ans pour atteindre cette séparation. [Source · science.nasa.gov (4)](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+        "text": "Un jour-lumière correspond à la distance parcourue par la lumière dans le vide en 24 heures. À 299 792,458 kilomètres par seconde, cela représente environ 25,902 milliards de kilomètres. L’année-lumière emploie une année au lieu d’un jour. Voyager 1 n’a pas franchi une année-lumière : elle a mis plus de 49 ans pour atteindre cette séparation. [Source · science.nasa.gov (4)](https://science.nasa.gov/mission/voyager/voyager-1/voyager-1-what-is-a-light-day/) [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
       },
       {
         "type": "table",
@@ -604464,11 +604476,11 @@
       },
       {
         "type": "paragraph",
-        "text": "Le jalon a coïncidé avec un problème technique. Le communiqué du 19 novembre indique l’absence de données scientifiques ou techniques depuis le 14, malgré la réception d’une porteuse radio. Les ingénieurs utilisèrent cette porteuse et les calculs de trajectoire pour confirmer la distance. Recevoir un signal ne signifiait donc pas rétablir les données scientifiques. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+        "text": "Le jalon a coïncidé avec un problème technique. Le communiqué du 19 novembre indique l’absence de données scientifiques ou techniques depuis le 14, malgré la réception d’une porteuse radio. Les ingénieurs utilisèrent cette porteuse et les calculs de trajectoire pour confirmer la distance. Recevoir un signal ne signifiait donc pas rétablir les données scientifiques. [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
       },
       {
         "type": "paragraph",
-        "text": "Le point du 18 novembre décrivait l’enquête après détection de la porteuse sans données attendues par une antenne à Canberra. Le communiqué du 19 reste la dernière annonce détaillée trouvée parmi les sources primaires vérifiées pour cet article le 29 novembre. Il n’établit pas une récupération ultérieure ; aucune date de rétablissement n’est supposée. [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
+        "text": "Le point du 18 novembre décrivait l’enquête après détection de la porteuse sans données attendues par une antenne à Canberra. Le communiqué du 19 reste la dernière annonce détaillée trouvée parmi les sources primaires vérifiées pour cet article le 29 novembre. Il n’établit pas une récupération ultérieure ; aucune date de rétablissement n’est supposée. [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/) [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/)"
       },
       {
         "type": "subheading",
@@ -604476,7 +604488,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les pages générales décrivent le rôle scientifique de la mission, les points techniques datés ses interruptions précises. Une présentation générale de mission active ne doit pas annuler l’information plus spécifique sur les données manquantes. On peut rapporter ensemble le record et le problème sans dire que la sonde est totalement muette ou entièrement rétablie. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+        "text": "Les pages générales décrivent le rôle scientifique de la mission, les points techniques datés ses interruptions précises. Une présentation générale de mission active ne doit pas annuler l’information plus spécifique sur les données manquantes. On peut rapporter ensemble le record et le problème sans dire que la sonde est totalement muette ou entièrement rétablie. [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/) [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
       },
       {
         "type": "heading",
@@ -604496,11 +604508,11 @@
       },
       {
         "type": "paragraph",
-        "text": "L’intérêt de Voyager dépasse l’éloignement. Les sondes ont échantillonné des milieux qu’aucun engin ultérieur n’a encore atteints, pour étudier la rencontre entre influence solaire et matière interstellaire. Ces mesures et la difficulté de les obtenir donnent au record sa portée scientifique. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/)"
+        "text": "L’intérêt de Voyager dépasse l’éloignement. Les sondes ont échantillonné des milieux qu’aucun engin ultérieur n’a encore atteints, pour étudier la rencontre entre influence solaire et matière interstellaire. Ces mesures et la difficulté de les obtenir donnent au record sa portée scientifique. [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (5)](https://science.nasa.gov/mission/voyager/voyager-1/)"
       },
       {
         "type": "paragraph",
-        "text": "Les deux sondes emportent aussi des disques d’or avec des sons et images de la Terre. Ce projet culturel est distinct du système radio des contrôleurs. Il s’agit d’objets physiques destinés à un éventuel découvreur futur, et non d’émetteurs diffusant de la musique entre les étoiles. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
+        "text": "Les deux sondes emportent aussi des disques d’or avec des sons et images de la Terre. Ce projet culturel est distinct du système radio des contrôleurs. Il s’agit d’objets physiques destinés à un éventuel découvreur futur, et non d’émetteurs diffusant de la musique entre les étoiles. [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (7)](https://science.nasa.gov/mission/voyager/frequently-asked-questions/)"
       },
       {
         "type": "heading",
@@ -604508,16 +604520,16 @@
       },
       {
         "type": "paragraph",
-        "text": "Voyager 1 n’approche plus seulement du jour-lumière : la NASA a confirmé son franchissement. Les positions officielles la situent légèrement au-delà dans l’estimation datée du 29 novembre. Les chiffres évolueront ; le délai de communication restera un élément essentiel de la suite de la mission. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+        "text": "Voyager 1 n’approche plus seulement du jour-lumière : la NASA a confirmé son franchissement. Les positions officielles la situent légèrement au-delà dans l’estimation datée du 29 novembre. Les chiffres évolueront ; le délai de communication restera un élément essentiel de la suite de la mission. [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
       },
       {
         "type": "paragraph",
-        "text": "Cette endurance est aussi celle des équipes terrestres. Entretenir un système ancien, comprendre des signaux retardés et rapporter honnêtement les incertitudes prolongent le geste du lancement. Un jour-lumière mesure à la fois une séparation physique et la patience nécessaire pour continuer à apprendre. [Source · www.nasa.gov](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
+        "text": "Cette endurance est aussi celle des équipes terrestres. Entretenir un système ancien, comprendre des signaux retardés et rapporter honnêtement les incertitudes prolongent le geste du lancement. Un jour-lumière mesure à la fois une séparation physique et la patience nécessaire pour continuer à apprendre. [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · science.nasa.gov (8)](https://science.nasa.gov/blogs/voyager/2026/11/18/voyager-1-engineers-analyze-data-issue-ready-to-confirm-light-day/)"
       }
     ],
     "sources": [
       {
-        "label": "Source · www.nasa.gov",
+        "label": "NASA, annonce du franchissement du jour-lumière",
         "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"
       },
       {
@@ -604675,7 +604687,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · NASA: Voyager mission overview and launch chronology",
+        "label": "ناسا، تسلسل إطلاق مسباري فوياجر",
         "url": "https://science.nasa.gov/mission/voyager/mission-overview/"
       },
       {
@@ -604828,7 +604840,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · NASA: Voyager mission overview and launch chronology",
+        "label": "NASA, cronología de los lanzamientos Voyager",
         "url": "https://science.nasa.gov/mission/voyager/mission-overview/"
       },
       {
@@ -604981,7 +604993,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · NASA: Voyager mission overview and launch chronology",
+        "label": "NASA, calendrier des lancements Voyager",
         "url": "https://science.nasa.gov/mission/voyager/mission-overview/"
       },
       {
@@ -605066,7 +605078,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "أعلن ستاد رين رسميا تعيين وليد الركراكي مدربا لفريقه الأول في 14 ديسمبر 2026. وهكذا انتقل ما تداولته التقارير عن وصوله من احتمال إلى تعيين مؤكد. ويفتح النادي الفرنسي فصلا جديدا أمام المدرب الذي قاد المغرب إلى المركز الرابع في مونديال 2022. وتسبقه سمعته الدولية، لكن العمل في بيئة تنافسية مختلفة يطرح مهام جديدة تتجاوز استعادة نجاح سابق. [المصدر · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "أعلن ستاد رين رسميا تعيين وليد الركراكي مدربا لفريقه الأول في 14 ديسمبر 2026. وهكذا انتقل ما تداولته التقارير عن وصوله من احتمال إلى تعيين مؤكد. ويفتح النادي الفرنسي فصلا جديدا أمام المدرب الذي قاد المغرب إلى المركز الرابع في مونديال 2022. وتسبقه سمعته الدولية، لكن العمل في بيئة تنافسية مختلفة يطرح مهام جديدة تتجاوز استعادة نجاح سابق. [نادي رين، تعيين وليد الركراكي](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "heading",
@@ -605074,7 +605086,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يحدد تقديم النادي عمر الركراكي في 51 عاما، ويؤرخ بداية مهمته مع رين في 14 ديسمبر. ولا يذكر البيان الذي راجعناه تاريخ نهاية العقد، لذلك لا نقدم المدد المتداولة إعلاميا باعتبارها بنودا رسمية مؤكدة. فتثبيت التعيين لا يثبت تلقائيا مدة الالتزام أو شروطه المالية، ولكل من هذه المعلومات مصدر مطلوب مستقل. [المصدر · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "يحدد تقديم النادي عمر الركراكي في 51 عاما، ويؤرخ بداية مهمته مع رين في 14 ديسمبر. ولا يذكر البيان الذي راجعناه تاريخ نهاية العقد، لذلك لا نقدم المدد المتداولة إعلاميا باعتبارها بنودا رسمية مؤكدة. فتثبيت التعيين لا يثبت تلقائيا مدة الالتزام أو شروطه المالية، ولكل من هذه المعلومات مصدر مطلوب مستقل. [نادي رين، تعيين وليد الركراكي](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "table",
@@ -605109,7 +605121,7 @@
       },
       {
         "type": "paragraph",
-        "text": "لم تبدأ مسيرة الركراكي من قطر. فقد أحرز كأس المغرب مع الفتح الرباطي عام 2014، ثم الدوري عام 2016، وتوج بالدوري القطري مع الدحيل في 2020. ومع الوداد، جمع لقب الدوري المغربي ودوري أبطال إفريقيا في 2022. ويسرد رين هذه الألقاب في تقديمه، بما يضع إنجاز كأس العالم ضمن سجل تدريب ممتد، لا بوصفه نجاحا منفردا بلا مقدمات. [المصدر · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "لم تبدأ مسيرة الركراكي من قطر. فقد أحرز كأس المغرب مع الفتح الرباطي عام 2014، ثم الدوري عام 2016، وتوج بالدوري القطري مع الدحيل في 2020. ومع الوداد، جمع لقب الدوري المغربي ودوري أبطال إفريقيا في 2022. ويسرد رين هذه الألقاب في تقديمه، بما يضع إنجاز كأس العالم ضمن سجل تدريب ممتد، لا بوصفه نجاحا منفردا بلا مقدمات. [نادي رين، تعيين وليد الركراكي](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "heading",
@@ -605117,7 +605129,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تولى المنتخب في أغسطس 2022 وقاده إلى نصف النهائي ثم المركز الرابع في كأس العالم. وكان المغرب أول منتخب إفريقي يبلغ هذه المرحلة في مونديال الرجال. وتؤكد فيفا الإنجاز أيضا في خبر خلافة محمد وهبي له في مارس 2026. ولهذا التسلسل أهمية إحصائية: لا يجوز إضافة المباريات اللاحقة للمنتخب إلى سجل الركراكي لمجرد استمرار ارتباط اسمه بالإنجاز التاريخي. [المصدر · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc) [المصدر · www.fifa.com](https://www.fifa.com/en/articles/mohamed-ouahbi-replaces-walid-regragui-morocco)"
+        "text": "تولى المنتخب في أغسطس 2022 وقاده إلى نصف النهائي ثم المركز الرابع في كأس العالم. وكان المغرب أول منتخب إفريقي يبلغ هذه المرحلة في مونديال الرجال. وتؤكد فيفا الإنجاز أيضا في خبر خلافة محمد وهبي له في مارس 2026. ولهذا التسلسل أهمية إحصائية: لا يجوز إضافة المباريات اللاحقة للمنتخب إلى سجل الركراكي لمجرد استمرار ارتباط اسمه بالإنجاز التاريخي. [نادي رين، تعيين وليد الركراكي](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc) [المصدر · www.fifa.com](https://www.fifa.com/en/articles/mohamed-ouahbi-replaces-walid-regragui-morocco)"
       },
       {
         "type": "heading",
@@ -605125,7 +605137,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يشير رين إلى الانضباط الدفاعي والتكتل المتماسك والفعالية في التحولات ضمن وصفه لمنتخب الركراكي. وهي مفاتيح لفهم اختيار المدرب، وليست ضمانا لتطبيق الخطة نفسها في بريتاني. فالعمل اليومي مع ناد يختلف عن تجمعات المنتخب القصيرة، ويتأثر بنوعية اللاعبين والتعاقدات والجاهزية ووقت التدريب. ويبقى نقل الأفكار عملية تكيف لا نسخا تلقائيا. [المصدر · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "يشير رين إلى الانضباط الدفاعي والتكتل المتماسك والفعالية في التحولات ضمن وصفه لمنتخب الركراكي. وهي مفاتيح لفهم اختيار المدرب، وليست ضمانا لتطبيق الخطة نفسها في بريتاني. فالعمل اليومي مع ناد يختلف عن تجمعات المنتخب القصيرة، ويتأثر بنوعية اللاعبين والتعاقدات والجاهزية ووقت التدريب. ويبقى نقل الأفكار عملية تكيف لا نسخا تلقائيا. [نادي رين، تعيين وليد الركراكي](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "paragraph",
@@ -605142,7 +605154,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · www.staderennais.com",
+        "label": "نادي رين، تعيين وليد الركراكي",
         "url": "https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc"
       },
       {
@@ -605204,7 +605216,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "El Stade Rennais anunció oficialmente el nombramiento de Walid Regragui al frente de su primer equipo el 14 de diciembre de 2026. La confirmación convierte una llegada comentada durante varios días en un hecho. Para el técnico que llevó a Marruecos al cuarto puesto del Mundial de 2022, comienza una etapa en el fútbol francés. Su reputación llega primero; construir un equipo en otro contexto será el siguiente trabajo. [Fuente · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "El Stade Rennais anunció oficialmente el nombramiento de Walid Regragui al frente de su primer equipo el 14 de diciembre de 2026. La confirmación convierte una llegada comentada durante varios días en un hecho. Para el técnico que llevó a Marruecos al cuarto puesto del Mundial de 2022, comienza una etapa en el fútbol francés. Su reputación llega primero; construir un equipo en otro contexto será el siguiente trabajo. [Stade Rennais, nombramiento de Walid Regragui](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "heading",
@@ -605212,7 +605224,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La presentación oficial indica que tiene 51 años y sitúa el inicio de su etapa en Rennes el 14 de diciembre. El comunicado revisado no especifica la fecha final del contrato. Por ello, las duraciones publicadas en medios no se presentan aquí como cláusulas confirmadas oficialmente. El nombramiento, la duración y las condiciones económicas son datos diferentes. [Fuente · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "La presentación oficial indica que tiene 51 años y sitúa el inicio de su etapa en Rennes el 14 de diciembre. El comunicado revisado no especifica la fecha final del contrato. Por ello, las duraciones publicadas en medios no se presentan aquí como cláusulas confirmadas oficialmente. El nombramiento, la duración y las condiciones económicas son datos diferentes. [Stade Rennais, nombramiento de Walid Regragui](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "table",
@@ -605247,7 +605259,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Su trayectoria no empezó en Catar. Ganó la Copa de Marruecos con el FUS Rabat en 2014 y la liga en 2016. Fue campeón catarí con Al-Duhail en 2020. En el Wydad conquistó la liga marroquí y la Liga de Campeones de la CAF en 2022. El palmarés que publica Rennes sitúa el Mundial dentro de una carrera previa de éxitos en clubes. [Fuente · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "Su trayectoria no empezó en Catar. Ganó la Copa de Marruecos con el FUS Rabat en 2014 y la liga en 2016. Fue campeón catarí con Al-Duhail en 2020. En el Wydad conquistó la liga marroquí y la Liga de Campeones de la CAF en 2022. El palmarés que publica Rennes sitúa el Mundial dentro de una carrera previa de éxitos en clubes. [Stade Rennais, nombramiento de Walid Regragui](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "heading",
@@ -605255,7 +605267,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Asumió la selección en agosto de 2022 y la condujo hasta semifinales y el cuarto puesto. Marruecos se convirtió en el primer país africano en alcanzar esa fase del Mundial masculino. La FIFA también recuerda ese logro al informar de su sustitución por Mohamed Ouahbi en marzo de 2026. Los partidos posteriores de la selección no deben sumarse automáticamente a su balance como entrenador. [Fuente · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc) [Fuente · www.fifa.com](https://www.fifa.com/en/articles/mohamed-ouahbi-replaces-walid-regragui-morocco)"
+        "text": "Asumió la selección en agosto de 2022 y la condujo hasta semifinales y el cuarto puesto. Marruecos se convirtió en el primer país africano en alcanzar esa fase del Mundial masculino. La FIFA también recuerda ese logro al informar de su sustitución por Mohamed Ouahbi en marzo de 2026. Los partidos posteriores de la selección no deben sumarse automáticamente a su balance como entrenador. [Stade Rennais, nombramiento de Walid Regragui](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc) [Fuente · www.fifa.com](https://www.fifa.com/en/articles/mohamed-ouahbi-replaces-walid-regragui-morocco)"
       },
       {
         "type": "heading",
@@ -605263,7 +605275,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Rennes destaca la disciplina defensiva, el bloque compacto y la eficacia en las transiciones de su Marruecos. Son claves para entender la elección, no una garantía del sistema que empleará en Bretaña. Un club permite trabajar repetidamente durante una temporada, mientras que una selección dispone de concentraciones más cortas. La plantilla, los fichajes y el tiempo de entrenamiento condicionan la adaptación. [Fuente · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "Rennes destaca la disciplina defensiva, el bloque compacto y la eficacia en las transiciones de su Marruecos. Son claves para entender la elección, no una garantía del sistema que empleará en Bretaña. Un club permite trabajar repetidamente durante una temporada, mientras que una selección dispone de concentraciones más cortas. La plantilla, los fichajes y el tiempo de entrenamiento condicionan la adaptación. [Stade Rennais, nombramiento de Walid Regragui](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "paragraph",
@@ -605280,7 +605292,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · www.staderennais.com",
+        "label": "Stade Rennais, nombramiento de Walid Regragui",
         "url": "https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc"
       },
       {
@@ -605342,7 +605354,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le Stade Rennais a officiellement nommé Walid Regragui à la tête de son équipe première. L’annonce du 14 décembre 2026 transforme une arrivée évoquée depuis plusieurs jours en nomination confirmée. Pour l’entraîneur du Maroc quatrième du Mondial 2022, une nouvelle étape s’ouvre dans le football français. Sa réputation le précède, mais la construction d’une équipe dans un nouveau cadre reste à accomplir. [Source · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "Le Stade Rennais a officiellement nommé Walid Regragui à la tête de son équipe première. L’annonce du 14 décembre 2026 transforme une arrivée évoquée depuis plusieurs jours en nomination confirmée. Pour l’entraîneur du Maroc quatrième du Mondial 2022, une nouvelle étape s’ouvre dans le football français. Sa réputation le précède, mais la construction d’une équipe dans un nouveau cadre reste à accomplir. [Stade Rennais, nomination de Walid Regragui](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "heading",
@@ -605350,7 +605362,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La présentation officielle indique son âge, 51 ans, et le début de son mandat rennais au 14 décembre. Le communiqué consulté ne précise pas la date de fin du contrat. Les durées évoquées dans la presse ne sont donc pas présentées ici comme des clauses officiellement confirmées. Une nomination, une durée d’engagement et des conditions financières sont des informations distinctes. [Source · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "La présentation officielle indique son âge, 51 ans, et le début de son mandat rennais au 14 décembre. Le communiqué consulté ne précise pas la date de fin du contrat. Les durées évoquées dans la presse ne sont donc pas présentées ici comme des clauses officiellement confirmées. Une nomination, une durée d’engagement et des conditions financières sont des informations distinctes. [Stade Rennais, nomination de Walid Regragui](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "table",
@@ -605385,7 +605397,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Son parcours ne se résume pas au Qatar. Avec le FUS Rabat, il a remporté la Coupe du Maroc en 2014 puis le championnat en 2016. Il a été champion du Qatar avec Al-Duhail en 2020. Au Wydad, il a gagné le championnat marocain et la Ligue des champions de la CAF en 2022. Le palmarès rappelé par Rennes replace le Mondial dans une carrière déjà construite. [Source · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "Son parcours ne se résume pas au Qatar. Avec le FUS Rabat, il a remporté la Coupe du Maroc en 2014 puis le championnat en 2016. Il a été champion du Qatar avec Al-Duhail en 2020. Au Wydad, il a gagné le championnat marocain et la Ligue des champions de la CAF en 2022. Le palmarès rappelé par Rennes replace le Mondial dans une carrière déjà construite. [Stade Rennais, nomination de Walid Regragui](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "heading",
@@ -605393,7 +605405,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Nommé sélectionneur en août 2022, il a conduit le Maroc jusqu’en demi-finale, puis à la quatrième place. Le pays était le premier représentant africain à atteindre ce stade du Mondial masculin. La FIFA rappelle cet exploit dans son annonce du remplacement de Regragui par Mohamed Ouahbi en mars 2026. Les rencontres ultérieures de la sélection ne doivent donc pas être automatiquement ajoutées à son bilan. [Source · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc) [Source · www.fifa.com](https://www.fifa.com/en/articles/mohamed-ouahbi-replaces-walid-regragui-morocco)"
+        "text": "Nommé sélectionneur en août 2022, il a conduit le Maroc jusqu’en demi-finale, puis à la quatrième place. Le pays était le premier représentant africain à atteindre ce stade du Mondial masculin. La FIFA rappelle cet exploit dans son annonce du remplacement de Regragui par Mohamed Ouahbi en mars 2026. Les rencontres ultérieures de la sélection ne doivent donc pas être automatiquement ajoutées à son bilan. [Stade Rennais, nomination de Walid Regragui](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc) [Source · www.fifa.com](https://www.fifa.com/en/articles/mohamed-ouahbi-replaces-walid-regragui-morocco)"
       },
       {
         "type": "heading",
@@ -605401,7 +605413,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Rennes souligne la discipline défensive, le bloc compact et l’efficacité en transition de son Maroc. Ce sont des repères pour comprendre le choix, pas une garantie du système qui sera utilisé en Bretagne. En club, le travail se répète pendant une saison entière; en sélection, les rassemblements sont plus courts. L’effectif disponible, le recrutement et le temps d’entraînement conditionnent cette adaptation. [Source · www.staderennais.com](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
+        "text": "Rennes souligne la discipline défensive, le bloc compact et l’efficacité en transition de son Maroc. Ce sont des repères pour comprendre le choix, pas une garantie du système qui sera utilisé en Bretagne. En club, le travail se répète pendant une saison entière; en sélection, les rassemblements sont plus courts. L’effectif disponible, le recrutement et le temps d’entraînement conditionnent cette adaptation. [Stade Rennais, nomination de Walid Regragui](https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc)"
       },
       {
         "type": "paragraph",
@@ -605418,7 +605430,7 @@
     ],
     "sources": [
       {
-        "label": "Source · www.staderennais.com",
+        "label": "Stade Rennais, nomination de Walid Regragui",
         "url": "https://www.staderennais.com/actualites/club/walid-regragui-nomme-entraineur-general-du-stade-rennais-fc"
       },
       {
@@ -605624,7 +605636,7 @@
     ],
     "sources": [
       {
-        "label": "نيتشر: حفريات جديدة من جبل إرهود بالمغرب والأصل الأفريقي للإنسان العاقل",
+        "label": "مجلة نيتشر، أحافير جبل إيغود والأصول الإفريقية لنوعنا",
         "url": "https://www.nature.com/articles/nature22336"
       },
       {
@@ -605866,7 +605878,7 @@
     ],
     "sources": [
       {
-        "label": "Naturaleza: Nuevos fósiles de Jebel Irhoud, Marruecos y el origen panafricano del Homo sapiens",
+        "label": "Nature, fósiles de Yebel Irhoud y orígenes africanos de nuestra especie",
         "url": "https://www.nature.com/articles/nature22336"
       },
       {
@@ -606108,7 +606120,7 @@
     ],
     "sources": [
       {
-        "label": "Nature : Nouveaux fossiles du Jebel Irhoud, Maroc et origine panafricaine de l'Homo sapiens",
+        "label": "Nature, fossiles du djebel Irhoud et origines africaines de notre espèce",
         "url": "https://www.nature.com/articles/nature22336"
       },
       {
@@ -606341,7 +606353,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · NASA: November 18, 2026 Bao release and image credits",
+        "label": "ناسا، دراسة باو ومصادر الصور",
         "url": "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/"
       },
       {
@@ -606558,7 +606570,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · NASA: November 18, 2026 Bao release and image credits",
+        "label": "NASA, estudio de Bao y créditos de las imágenes",
         "url": "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/"
       },
       {
@@ -606775,7 +606787,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · NASA: November 18, 2026 Bao release and image credits",
+        "label": "NASA, étude de Bao et crédits des images",
         "url": "https://science.nasa.gov/missions/webb/nasa-data-clinches-first-of-its-kind-stellar-merger/"
       },
       {
@@ -606983,7 +606995,7 @@
     ],
     "sources": [
       {
-        "label": "NASA on black-hole types",
+        "label": "ناسا، أنواع الثقوب السوداء",
         "url": "https://science.nasa.gov/universe/black-holes/types/"
       },
       {
@@ -607197,7 +607209,7 @@
     ],
     "sources": [
       {
-        "label": "NASA on black-hole types",
+        "label": "NASA, tipos de agujeros negros",
         "url": "https://science.nasa.gov/universe/black-holes/types/"
       },
       {
@@ -607411,7 +607423,7 @@
     ],
     "sources": [
       {
-        "label": "NASA on black-hole types",
+        "label": "NASA, catégories de trous noirs",
         "url": "https://science.nasa.gov/universe/black-holes/types/"
       },
       {
@@ -607472,13 +607484,13 @@
       "reviewedAt": "2026-10-31",
       "terminologyChecked": true
     },
-    "title": "فلكيون يكتشفون نجماً تحيط به حلقتان غامضتان",
-    "seoTitle": "القزم الأبيض J1328−1450: لغز حلقتي الحطام",
+    "title": "حلقتان من الحطام حول القزم الأبيض J1328−1450",
+    "seoTitle": "حلقتان من الحطام حول القزم الأبيض J1328−1450",
     "description": "رصد فلكيون حلقتين غازيتين حول القزم الأبيض J1328−1450. ما الأدلة؟ وكيف قد تفسرهما أجسام ناجية من موت النجم؟ وما الذي لا يزال مجهولاً؟",
     "excerpt": "رصد فلكيون حلقتين غازيتين حول القزم الأبيض J1328−1450. ما الأدلة؟ وكيف قد تفسرهما أجسام ناجية من موت النجم؟ وما الذي لا يزال مجهولاً؟",
     "headlineHighlights": {
-      "red": "حلقتان غامضتان",
-      "gold": "فلكيون"
+      "red": "حلقتان",
+      "gold": "القزم الأبيض"
     },
     "keywords": [
       "حلقتان غامضتان",
@@ -607488,7 +607500,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-10-31",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/white-dwarf-j1328-1450-two-debris-rings-illustration.webp",
       "alt": "رسم تحريري لنجم ساطع تحيط به حلقات متحدة المركز من الحطام البرتقالي."
@@ -607553,7 +607565,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · ESO: composition and proposed surviving bodies",
+        "label": "المرصد الأوروبي الجنوبي، تركيب الحلقتين والأجرام المحتملة في المدار",
         "url": "https://www.eso.org/public/news/eso2613/"
       },
       {
@@ -607599,13 +607611,13 @@
       "reviewedAt": "2026-10-31",
       "terminologyChecked": true
     },
-    "title": "ASTRÓNOMOS DESCUBREN UNA ESTRELLA RODEADA POR DOS MISTERIOSOS ANILLOS",
-    "seoTitle": "J1328−1450: una enana blanca con dos anillos de restos",
+    "title": "Dos anillos de escombros alrededor de la enana blanca J1328−1450",
+    "seoTitle": "Dos anillos de escombros alrededor de la enana blanca J1328−1450",
     "description": "Dos anillos de gas rodean la enana blanca J1328−1450. Analizamos las observaciones, los posibles cuerpos supervivientes y las incertidumbres.",
     "excerpt": "Dos anillos de gas rodean la enana blanca J1328−1450. Analizamos las observaciones, los posibles cuerpos supervivientes y las incertidumbres.",
     "headlineHighlights": {
-      "red": "DOS MISTERIOSOS ANILLOS",
-      "gold": "ASTRÓNOMOS"
+      "red": "anillos",
+      "gold": "J1328−1450"
     },
     "keywords": [
       "DOS MISTERIOSOS ANILLOS",
@@ -607615,7 +607627,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-10-31",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/white-dwarf-j1328-1450-two-debris-rings-illustration.webp",
       "alt": "Ilustración editorial de una estrella brillante rodeada de anillos concéntricos de restos anaranjados."
@@ -607680,7 +607692,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · ESO: composition and proposed surviving bodies",
+        "label": "ESO, composición de los anillos y posibles cuerpos en órbita",
         "url": "https://www.eso.org/public/news/eso2613/"
       },
       {
@@ -607726,13 +607738,13 @@
       "reviewedAt": "2026-10-31",
       "terminologyChecked": true
     },
-    "title": "DES ASTRONOMES DÉCOUVRENT UNE ÉTOILE ENTOURÉE DE DEUX ANNEAUX MYSTÉRIEUX",
-    "seoTitle": "J1328−1450 : une naine blanche et deux anneaux de débris",
+    "title": "Deux anneaux de débris autour de la naine blanche J1328−1450",
+    "seoTitle": "Deux anneaux de débris autour de la naine blanche J1328−1450",
     "description": "Deux anneaux gazeux entourent la naine blanche J1328−1450. Découvrez les observations, l’hypothèse des corps survivants et les incertitudes.",
     "excerpt": "Deux anneaux gazeux entourent la naine blanche J1328−1450. Découvrez les observations, l’hypothèse des corps survivants et les incertitudes.",
     "headlineHighlights": {
-      "red": "DEUX ANNEAUX MYSTÉRIEUX",
-      "gold": "ASTRONOMES"
+      "red": "anneaux",
+      "gold": "J1328−1450"
     },
     "keywords": [
       "DEUX ANNEAUX MYSTÉRIEUX",
@@ -607742,7 +607754,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-31",
-    "updatedAt": "2026-10-31",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/white-dwarf-j1328-1450-two-debris-rings-illustration.webp",
       "alt": "Illustration éditoriale d’une étoile brillante entourée d’anneaux concentriques de débris orangés."
@@ -607807,7 +607819,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · ESO: composition and proposed surviving bodies",
+        "label": "ESO, composition des anneaux et hypothèses sur les corps en orbite",
         "url": "https://www.eso.org/public/news/eso2613/"
       },
       {
@@ -608583,7 +608595,7 @@
     ],
     "sources": [
       {
-        "label": "إدارة معلومات الطاقة الأمريكية: الممرات الحرجة لعبور النفط عالمياً",
+        "label": "إدارة معلومات الطاقة الأميركية، الممرات الرئيسية لنقل النفط",
         "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
       },
       {
@@ -609381,7 +609393,7 @@
     ],
     "sources": [
       {
-        "label": "Administración de Información Energética de Estados Unidos: pasos críticos del tránsito petrolero mundial",
+        "label": "Administración de Información Energética de EE. UU., pasos clave del transporte de petróleo",
         "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
       },
       {
@@ -610180,7 +610192,7 @@
     ],
     "sources": [
       {
-        "label": "U.S. Energy Information Administration : passages stratégiques du transit pétrolier mondial",
+        "label": "Agence américaine d’information sur l’énergie, passages stratégiques du pétrole",
         "url": "https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints"
       },
       {
@@ -610425,7 +610437,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · Bluetooth SIG: origin of the name and logo",
+        "label": "مجموعة بلوتوث، أصل الاسم والشعار",
         "url": "https://www.bluetooth.com/about-us/bluetooth-origin/"
       },
       {
@@ -610655,7 +610667,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · Bluetooth SIG: origin of the name and logo",
+        "label": "Bluetooth SIG, origen del nombre y del logotipo",
         "url": "https://www.bluetooth.com/about-us/bluetooth-origin/"
       },
       {
@@ -610885,7 +610897,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · Bluetooth SIG: origin of the name and logo",
+        "label": "Bluetooth SIG, origine du nom et du logo",
         "url": "https://www.bluetooth.com/about-us/bluetooth-origin/"
       },
       {
@@ -610964,7 +610976,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "لم يترك الكويكب الذي اصطدم بالأرض قبل نحو 66 مليون سنة جميع أقارب التماسيح سالمين. اختفت بعض السلالات، بينما نجت أخرى من كارثة أنهت عصر الديناصورات غير الطيرية. ولذلك ليس السؤال لماذا أفلت حيوان لا يقهر من الانقراض، بل لماذا استمرت فروع محددة من مجموعة متنوعة بينما انهار جانب كبير من عالمها. وقد نجت الطيور أيضا، وهي نفسها ديناصورات. [المصدر: www.nhm.ac.uk](https://www.nhm.ac.uk/discover/dinosaur-extinction.html)"
+        "text": "لم يترك الكويكب الذي اصطدم بالأرض قبل نحو 66 مليون سنة جميع أقارب التماسيح سالمين. اختفت بعض السلالات، بينما نجت أخرى من كارثة أنهت عصر الديناصورات غير الطيرية. ولذلك ليس السؤال لماذا أفلت حيوان لا يقهر من الانقراض، بل لماذا استمرت فروع محددة من مجموعة متنوعة بينما انهار جانب كبير من عالمها. وقد نجت الطيور أيضا، وهي نفسها ديناصورات. [متحف التاريخ الطبيعي في لندن، انقراض الديناصورات](https://www.nhm.ac.uk/discover/dinosaur-extinction.html)"
       },
       {
         "type": "paragraph",
@@ -611057,7 +611069,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر: www.nhm.ac.uk",
+        "label": "متحف التاريخ الطبيعي في لندن، انقراض الديناصورات",
         "url": "https://www.nhm.ac.uk/discover/dinosaur-extinction.html"
       },
       {
@@ -611114,7 +611126,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "El asteroide que golpeó la Tierra hace unos 66 millones de años no dejó intactos a todos los parientes de los cocodrilos. Algunas líneas evolutivas desaparecieron y otras sobrevivieron a la catástrofe que acabó con los dinosaurios no avianos. La pregunta no es por qué un animal indestructible escapó de la extinción, sino por qué determinadas ramas de un grupo diverso persistieron mientras su entorno colapsaba. Las aves, que también son dinosaurios, sobrevivieron. [Fuente: www.nhm.ac.uk](https://www.nhm.ac.uk/discover/dinosaur-extinction.html)"
+        "text": "El asteroide que golpeó la Tierra hace unos 66 millones de años no dejó intactos a todos los parientes de los cocodrilos. Algunas líneas evolutivas desaparecieron y otras sobrevivieron a la catástrofe que acabó con los dinosaurios no avianos. La pregunta no es por qué un animal indestructible escapó de la extinción, sino por qué determinadas ramas de un grupo diverso persistieron mientras su entorno colapsaba. Las aves, que también son dinosaurios, sobrevivieron. [Museo de Historia Natural de Londres, extinción de los dinosaurios](https://www.nhm.ac.uk/discover/dinosaur-extinction.html)"
       },
       {
         "type": "paragraph",
@@ -611207,7 +611219,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente: www.nhm.ac.uk",
+        "label": "Museo de Historia Natural de Londres, extinción de los dinosaurios",
         "url": "https://www.nhm.ac.uk/discover/dinosaur-extinction.html"
       },
       {
@@ -611264,7 +611276,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "L'astéroïde qui a frappé la Terre il y a environ 66 millions d'années n'a pas épargné tous les parents des crocodiles. Certaines lignées ont disparu, tandis que d'autres ont traversé la catastrophe qui a mis fin au règne des dinosaures non aviens. La question n'est donc pas de savoir pourquoi un animal indestructible a échappé à l'extinction, mais pourquoi certaines branches d'un groupe diversifié ont persisté. Les oiseaux, qui sont eux-mêmes des dinosaures, ont également survécu. [Source: www.nhm.ac.uk](https://www.nhm.ac.uk/discover/dinosaur-extinction.html)"
+        "text": "L'astéroïde qui a frappé la Terre il y a environ 66 millions d'années n'a pas épargné tous les parents des crocodiles. Certaines lignées ont disparu, tandis que d'autres ont traversé la catastrophe qui a mis fin au règne des dinosaures non aviens. La question n'est donc pas de savoir pourquoi un animal indestructible a échappé à l'extinction, mais pourquoi certaines branches d'un groupe diversifié ont persisté. Les oiseaux, qui sont eux-mêmes des dinosaures, ont également survécu. [Musée d’histoire naturelle de Londres, extinction des dinosaures](https://www.nhm.ac.uk/discover/dinosaur-extinction.html)"
       },
       {
         "type": "paragraph",
@@ -611357,7 +611369,7 @@
     ],
     "sources": [
       {
-        "label": "Source: www.nhm.ac.uk",
+        "label": "Musée d’histoire naturelle de Londres, extinction des dinosaures",
         "url": "https://www.nhm.ac.uk/discover/dinosaur-extinction.html"
       },
       {
@@ -611410,7 +611422,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-07",
-    "updatedAt": "2026-09-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/images/articles/why-do-we-dream.jpg",
       "alt": "شخص نائم مع تصوير مضيء للدماغ يوضح نوم حركة العين السريعة وعلم الأحلام"
@@ -611418,23 +611430,23 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "كل ليلة، يصنع الدماغ البشري عوالم لا وجود لها."
+        "text": "كم من الوقت قضيت تحلم الليلة الماضية؟ يصعب تقدير المدة مما تتذكره في الصباح."
       },
       {
         "type": "paragraph",
-        "text": "نرى أشخاصاً قد تفصلنا عنهم آلاف الكيلومترات. ونعود إلى أماكن من طفولتنا. نركض ونسقط ونطير ونتجادل ونهرب، ونعيش أحياناً أحداثاً يستحيل وقوعها ونحن مستيقظون."
+        "text": "يقدّر المعهد الوطني الأميركي للاضطرابات العصبية والسكتة الدماغية أننا نقضي نحو ساعتين كل ليلة في الأحلام، وقد ننسى قسما كبيرا منها."
       },
       {
         "type": "paragraph",
-        "text": "ثم نستيقظ، ويتلاشى كثير منها خلال دقائق."
+        "text": "تحدث معظم الأحلام أثناء نوم حركة العين السريعة، وقد نحلم أيضا في مراحل النوم الأخرى."
       },
       {
         "type": "paragraph",
-        "text": "الحلم من أكثر تجارب الحياة البشرية ألفة وغموضاً في آن واحد. يستطيع العلم اليوم رصد ما يحدث في الدماغ النائم بتفاصيل مدهشة، لكن سؤالاً أساسياً ما زال صعباً على نحو لافت: لماذا نحلم؟"
+        "text": "تبقى مسألة مفتوحة بعد معرفة توقيت الأحلام. هل لها وظيفة خاصة بها؟"
       },
       {
         "type": "paragraph",
-        "text": "للمزيد من تغطية بريزدا العلمية، اقرأ دليلينا إلى [علم مكافحة الشيخوخة وإطالة العمر](/articles/anti-aging-can-we-slow-down-human-aging/) و[ما إذا كانت الأبراج مثبتة علمياً](/articles/are-zodiac-signs-real-science-has-a-different-answer/)."
+        "text": "يوضح كل من [شلل النوم](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) و[المشي أثناء النوم](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) كيف يمكن أن تنفصل الحركة عن الوعي."
       },
       {
         "type": "heading",
@@ -611840,7 +611852,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-07",
-    "updatedAt": "2026-09-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/images/articles/why-do-we-dream.jpg",
       "alt": "Persona dormida junto a una visualización luminosa del cerebro que representa el sueño REM y la ciencia de los sueños"
@@ -611848,23 +611860,23 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Cada noche, el cerebro humano crea mundos que no existen."
+        "text": "¿Cuánto tiempo soñaste anoche? Lo que recuerdas al despertar dice poco sobre la duración de los sueños."
       },
       {
         "type": "paragraph",
-        "text": "Vemos a personas que quizá estén a miles de kilómetros. Regresamos a lugares de la infancia. Corremos, caemos, volamos, discutimos, escapamos y, a veces, vivimos situaciones que serían imposibles estando despiertos."
+        "text": "El Instituto Nacional de Trastornos Neurológicos y Accidentes Cerebrovasculares de Estados Unidos estima que pasamos unas dos horas por noche soñando. Podemos olvidar gran parte de esos sueños."
       },
       {
         "type": "paragraph",
-        "text": "Después despertamos y, en cuestión de minutos, gran parte de todo aquello desaparece."
+        "text": "La mayoría de los sueños ocurren en la fase de movimientos oculares rápidos (REM), aunque también soñamos en las fases no REM."
       },
       {
         "type": "paragraph",
-        "text": "Soñar es una de las experiencias más familiares y, a la vez, más misteriosas de la vida humana. La ciencia ya puede observar con extraordinario detalle lo que ocurre en el cerebro dormido, pero una pregunta fundamental sigue siendo sorprendentemente difícil de responder: ¿por qué soñamos?"
+        "text": "Saber cuándo soñamos deja una pregunta abierta. ¿Cumplen los sueños una función propia?"
       },
       {
         "type": "paragraph",
-        "text": "Para seguir explorando la ciencia en PRESDA, lee nuestras guías sobre [la ciencia del antienvejecimiento y la longevidad](/articles/anti-aging-can-we-slow-down-human-aging/) y [si los signos del zodiaco tienen respaldo científico](/articles/are-zodiac-signs-real-science-has-a-different-answer/)."
+        "text": "La [parálisis del sueño](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) y el [sonambulismo](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) ilustran cómo pueden disociarse el movimiento y la conciencia."
       },
       {
         "type": "heading",
@@ -612271,7 +612283,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-07",
-    "updatedAt": "2026-09-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/images/articles/why-do-we-dream.jpg",
       "alt": "Personne endormie avec une représentation lumineuse du cerveau illustrant le sommeil paradoxal et la science des rêves"
@@ -612279,23 +612291,23 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Chaque nuit, le cerveau humain crée des mondes qui n’existent pas."
+        "text": "Combien de temps avez-vous rêvé cette nuit ? Vos souvenirs du matin permettent difficilement de le savoir."
       },
       {
         "type": "paragraph",
-        "text": "Nous voyons des personnes parfois situées à des milliers de kilomètres. Nous retrouvons des lieux de notre enfance. Nous courons, tombons, volons, discutons, fuyons et vivons parfois des événements impossibles à l’état de veille."
+        "text": "Selon l’Institut américain des troubles neurologiques et des AVC, nous passons environ deux heures par nuit à rêver. Une grande partie de ces rêves peut échapper à notre mémoire."
       },
       {
         "type": "paragraph",
-        "text": "Puis nous nous réveillons, et une grande partie s’efface en quelques minutes."
+        "text": "Nous rêvons surtout pendant le sommeil paradoxal, mais aussi pendant le sommeil lent."
       },
       {
         "type": "paragraph",
-        "text": "Le rêve est l’une des expériences les plus familières et les plus mystérieuses de la vie humaine. La science observe désormais avec une précision remarquable ce qui se passe dans le cerveau endormi, mais une question fondamentale reste étonnamment difficile : pourquoi rêvons-nous ?"
+        "text": "Savoir quand nous rêvons laisse une question ouverte. Le rêve a-t-il une fonction propre ?"
       },
       {
         "type": "paragraph",
-        "text": "Pour découvrir d’autres sujets scientifiques de PRESDA, consultez nos articles sur [les recherches sur la longévité et le ralentissement du vieillissement](/articles/anti-aging-can-we-slow-down-human-aging/) et [la validité scientifique des signes du zodiaque](/articles/are-zodiac-signs-real-science-has-a-different-answer/)."
+        "text": "La [paralysie du sommeil](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) et le [somnambulisme](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) illustrent les décalages entre mouvement et conscience."
       },
       {
         "type": "heading",
@@ -612793,7 +612805,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · Stanford Encyclopedia of Philosophy: nothingness",
+        "label": "موسوعة ستانفورد للفلسفة، العدم",
         "url": "https://plato.stanford.edu/entries/nothingness/"
       },
       {
@@ -612962,7 +612974,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · Stanford Encyclopedia of Philosophy: nothingness",
+        "label": "Enciclopedia de Filosofía de Stanford, la nada",
         "url": "https://plato.stanford.edu/entries/nothingness/"
       },
       {
@@ -613131,7 +613143,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · Stanford Encyclopedia of Philosophy: nothingness",
+        "label": "Encyclopédie de philosophie de Stanford, le néant",
         "url": "https://plato.stanford.edu/entries/nothingness/"
       },
       {
@@ -613272,7 +613284,7 @@
       },
       {
         "type": "paragraph",
-        "text": "في مقابلة نشرها الموقع الرسمي للسفر التعليمي الياباني في نوفمبر 2025، توضح المتخصصة كيوكو آبي أن الأنشطة الخاصة حاضرة في الإرشادات منذ 1958. وتربط التنظيف بتركيز إرشادات 2017 على العمل والمشاركة الاجتماعية. هذه محطات موثقة وليست تاريخ اختراع وحيداً. [المصدر · education.jnto.go.jp](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
+        "text": "في مقابلة نشرها الموقع الرسمي للسفر التعليمي الياباني في نوفمبر 2025، توضح المتخصصة كيوكو آبي أن الأنشطة الخاصة حاضرة في الإرشادات منذ 1958. وتربط التنظيف بتركيز إرشادات 2017 على العمل والمشاركة الاجتماعية. هذه محطات موثقة وليست تاريخ اختراع وحيداً. [هيئة السياحة اليابانية، التنظيف في المدارس](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
       },
       {
         "type": "paragraph",
@@ -613332,7 +613344,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تروي آبي في عرض 2025 مثال مدرسة ابتدائية في كيوتو ساعد فيها طلاب السنة السادسة على استعادة حديقة مهملة. توسع العمل إلى مساحة مشتركة تشارك فيها الأسر والسكان، مع زهور ومقاعد. إنه مثال منقول، لا دراسة مضبوطة تثبت أن التنظيف وحده غير المدرسة. [المصدر · education.jnto.go.jp](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
+        "text": "تروي آبي في عرض 2025 مثال مدرسة ابتدائية في كيوتو ساعد فيها طلاب السنة السادسة على استعادة حديقة مهملة. توسع العمل إلى مساحة مشتركة تشارك فيها الأسر والسكان، مع زهور ومقاعد. إنه مثال منقول، لا دراسة مضبوطة تثبت أن التنظيف وحده غير المدرسة. [هيئة السياحة اليابانية، التنظيف في المدارس](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
       },
       {
         "type": "paragraph",
@@ -613377,7 +613389,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · education.jnto.go.jp",
+        "label": "هيئة السياحة اليابانية، التنظيف في المدارس",
         "url": "https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/"
       },
       {
@@ -613519,7 +613531,7 @@
       },
       {
         "type": "paragraph",
-        "text": "En una entrevista de noviembre de 2025 para el sitio oficial japonés de viajes educativos, la especialista Kyoko Abe explica que las actividades especiales figuran en las directrices desde 1958. También conecta la limpieza con el énfasis de 2017 en trabajo y participación social. Son hitos identificables, no una fecha única de invención. [Fuente · education.jnto.go.jp](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
+        "text": "En una entrevista de noviembre de 2025 para el sitio oficial japonés de viajes educativos, la especialista Kyoko Abe explica que las actividades especiales figuran en las directrices desde 1958. También conecta la limpieza con el énfasis de 2017 en trabajo y participación social. Son hitos identificables, no una fecha única de invención. [Oficina Nacional de Turismo de Japón, limpieza escolar](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
       },
       {
         "type": "paragraph",
@@ -613579,7 +613591,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Abe relata en 2025 el caso de una escuela de primaria de Kioto donde alumnos de sexto ayudaron a recuperar un jardín descuidado. El esfuerzo dio paso a un espacio compartido con flores y bancos, familias y vecinos. Es un ejemplo relatado, no un estudio controlado del efecto de limpiar. [Fuente · education.jnto.go.jp](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
+        "text": "Abe relata en 2025 el caso de una escuela de primaria de Kioto donde alumnos de sexto ayudaron a recuperar un jardín descuidado. El esfuerzo dio paso a un espacio compartido con flores y bancos, familias y vecinos. Es un ejemplo relatado, no un estudio controlado del efecto de limpiar. [Oficina Nacional de Turismo de Japón, limpieza escolar](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
       },
       {
         "type": "paragraph",
@@ -613624,7 +613636,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · education.jnto.go.jp",
+        "label": "Oficina Nacional de Turismo de Japón, limpieza escolar",
         "url": "https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/"
       },
       {
@@ -613766,7 +613778,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Dans un entretien de novembre 2025 pour le site officiel de voyage éducatif japonais, la spécialiste Kyoko Abe rappelle la présence des activités spéciales dans les programmes depuis 1958. Elle situe aussi le ménage dans l’accent mis en 2017 sur le travail et la participation sociale. Ces jalons ne constituent pas une date unique d’invention. [Source · education.jnto.go.jp](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
+        "text": "Dans un entretien de novembre 2025 pour le site officiel de voyage éducatif japonais, la spécialiste Kyoko Abe rappelle la présence des activités spéciales dans les programmes depuis 1958. Elle situe aussi le ménage dans l’accent mis en 2017 sur le travail et la participation sociale. Ces jalons ne constituent pas une date unique d’invention. [Office national du tourisme japonais, nettoyage à l’école](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
       },
       {
         "type": "paragraph",
@@ -613826,7 +613838,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Dans son récit de 2025, Abe évoque une école élémentaire de Kyoto où des élèves de sixième année ont contribué à réaménager un jardin négligé. Fleurs, bancs, familles et habitants ont ensuite participé au lieu partagé. C’est un exemple rapporté, pas une étude contrôlée isolant l’effet du ménage. [Source · education.jnto.go.jp](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
+        "text": "Dans son récit de 2025, Abe évoque une école élémentaire de Kyoto où des élèves de sixième année ont contribué à réaménager un jardin négligé. Fleurs, bancs, familles et habitants ont ensuite participé au lieu partagé. C’est un exemple rapporté, pas une étude contrôlée isolant l’effet du ménage. [Office national du tourisme japonais, nettoyage à l’école](https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/)"
       },
       {
         "type": "paragraph",
@@ -613871,7 +613883,7 @@
     ],
     "sources": [
       {
-        "label": "Source · education.jnto.go.jp",
+        "label": "Office national du tourisme japonais, nettoyage à l’école",
         "url": "https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/"
       },
       {
@@ -613930,13 +613942,13 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "الذكاء الاصطناعي يتحول إلى صديق، لا مجرد أداة",
+    "title": "لماذا يبوح بعض الناس بأسرارهم لروبوتات المحادثة؟",
     "excerpt": "لم تعد ملايين المحادثات مع الذكاء الاصطناعي تنتهي بانتهاء المهمة. يعود الناس ليتحدثوا ويتأملوا ويتدربوا على الحوار ويبوحوا بما في داخلهم ويشعروا بأن أحداً يصغي.",
     "headlineHighlights": {
-      "red": "صديق",
-      "gold": "الذكاء الاصطناعي"
+      "red": "بأسرارهم",
+      "gold": "روبوتات المحادثة"
     },
-    "seoTitle": "لماذا يثق الناس بالذكاء الاصطناعي كما يثقون بصديق؟",
+    "seoTitle": "لماذا يبوح بعض الناس بأسرارهم لروبوتات المحادثة؟",
     "description": "ماذا تقول الأبحاث عن صداقة الذكاء الاصطناعي والتعلق بروبوتات المحادثة؟ نفهم الدعم العاطفي والبوح والخصوصية والحدود الصحية للاستخدام.",
     "keywords": [
       "صداقة الذكاء الاصطناعي",
@@ -613949,7 +613961,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-01",
-    "updatedAt": "2026-09-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/ai-becoming-a-friend-not-just-a-tool.png",
       "alt": "شخص يعانق روبوتاً ودوداً عند الغروب في صورة ترمز إلى الرفقة والدعم العاطفي بالذكاء الاصطناعي"
@@ -613957,11 +613969,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "لم تعد ملايين المحادثات مع الذكاء الاصطناعي تنتهي بانتهاء المهمة. يعود الناس بعدما تُكتب الرسالة الإلكترونية أو تُخطط الرحلة أو يُحل خطأ برمجي. يتحدثون عن العلاقات والعمل والمخاوف والقرارات والوحدة والمال والتوتر العائلي والطموح، وعن أمور قد يترددون في إخبار شخص آخر بها."
+        "text": "لمن تبوح بسر أولا؟ في استطلاع شمل أربعة بلدان، اختار نحو واحد من كل خمسة مشاركين روبوت محادثة."
       },
       {
         "type": "paragraph",
-        "text": "هذا التحول إحدى أبرز القصص الإنسانية في عالم التقنية اليوم. فلم يعد السؤال يقتصر على ما يستطيع الذكاء الاصطناعي فعله، بل صار يتناول سبب ثقة الناس به إلى حد مواصلة الحديث عندما لا تبقى مهمة عملية لإنجازها."
+        "text": "تكشف الإجابة عن تفضيل المشارك، لكنها لا تضمن أن النظام سيحفظ السر أو يبادل الشخص مشاعره."
       },
       {
         "type": "paragraph",
@@ -614196,13 +614208,13 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "La IA se está convirtiendo en una amiga, además de una herramienta",
+    "title": "Por qué algunas personas confían sus secretos a los chatbots",
     "excerpt": "Millones de conversaciones con la IA ya no terminan al completar una tarea. Las personas vuelven para hablar, reflexionar, ensayar, confiar secretos y sentirse escuchadas.",
     "headlineHighlights": {
-      "red": "una amiga",
-      "gold": "La IA"
+      "red": "secretos",
+      "gold": "chatbots"
     },
-    "seoTitle": "Por qué confiamos en la IA como si fuera una amiga",
+    "seoTitle": "Por qué algunas personas confían sus secretos a los chatbots",
     "description": "Qué explica la confianza en la IA como amiga: vínculos emocionales, apoyo de los chatbots, confidencias, privacidad y límites saludables según la investigación.",
     "keywords": [
       "amistad con inteligencia artificial",
@@ -614215,7 +614227,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-01",
-    "updatedAt": "2026-09-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/ai-becoming-a-friend-not-just-a-tool.png",
       "alt": "Una persona y un robot de aspecto amable se abrazan al atardecer, como representación de la compañía y el apoyo emocional de la IA."
@@ -614223,11 +614235,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Millones de conversaciones con la IA ya no terminan cuando se completa la tarea. Las personas vuelven después de redactar el correo, planificar el viaje o resolver el error de programación. Hablan de relaciones, trabajo, miedos, decisiones, soledad, dinero, tensiones familiares, ambiciones y asuntos que quizá les cueste contar a otra persona."
+        "text": "¿A quién le contarías primero un secreto? En una encuesta realizada en cuatro países, alrededor de una de cada cinco personas eligió un chatbot."
       },
       {
         "type": "paragraph",
-        "text": "Ese cambio es una de las historias humanas más importantes de la tecnología actual. La pregunta ya no es solo qué puede hacer la IA, sino por qué las personas confían en ella lo suficiente como para seguir hablando cuando ya no queda ninguna tarea práctica pendiente."
+        "text": "La respuesta refleja una preferencia de la persona encuestada. No garantiza que el sistema proteja el secreto ni que corresponda al afecto."
       },
       {
         "type": "paragraph",
@@ -614462,13 +614474,13 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "L’IA devient une amie, bien plus qu’un simple outil",
+    "title": "Pourquoi certaines personnes se confient aux agents conversationnels",
     "excerpt": "Des millions de conversations avec l’IA ne s’arrêtent plus une fois la tâche accomplie. On y revient pour parler, réfléchir, préparer un échange, se confier et se sentir écouté.",
     "headlineHighlights": {
-      "red": "une amie",
-      "gold": "L’IA"
+      "red": "se confient",
+      "gold": "agents conversationnels"
     },
-    "seoTitle": "Pourquoi fait-on confiance à l’IA comme à une amie ?",
+    "seoTitle": "Pourquoi certaines personnes se confient aux agents conversationnels",
     "description": "Amitié avec l’IA, soutien émotionnel, confidences et vie privée : ce que la recherche révèle sur notre confiance envers les chatbots et ses limites.",
     "keywords": [
       "amitié intelligence artificielle",
@@ -614481,7 +614493,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-01",
-    "updatedAt": "2026-09-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/ai-becoming-a-friend-not-just-a-tool.png",
       "alt": "Une personne et un robot amical s’enlacent au coucher du soleil, illustrant la compagnie et le soutien émotionnel apportés par l’IA"
@@ -614489,11 +614501,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Des millions de conversations avec l’IA ne s’arrêtent plus une fois la tâche accomplie. Les utilisateurs reviennent après avoir rédigé leur courriel, préparé leur itinéraire ou corrigé une erreur de code. Ils parlent de relations, de travail, de peurs, de décisions, de solitude, d’argent, de tensions familiales, d’ambition et de sujets qu’ils hésiteraient peut-être à aborder avec une autre personne."
+        "text": "À qui confieriez-vous un secret en premier ? Dans une enquête menée dans quatre pays, environ une personne sur cinq a choisi un agent conversationnel."
       },
       {
         "type": "paragraph",
-        "text": "Cette évolution est aujourd’hui l’un des grands récits humains de la technologie. La question n’est plus seulement de savoir ce que l’IA peut faire. Il s’agit de comprendre pourquoi on lui fait assez confiance pour continuer à discuter alors qu’il n’y a plus aucune tâche pratique à accomplir."
+        "text": "Ce choix nous renseigne sur la personne interrogée. Il ne garantit ni que le système protégera le secret ni que l’affection sera réciproque."
       },
       {
         "type": "paragraph",
@@ -614755,7 +614767,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "باعت روسيا ممتلكاتها في ألاسكا للولايات المتحدة عام 1867 مقابل 7.2 ملايين دولار، في ظل مردود غير مضمون لمستعمرة بعيدة ومخاطر استراتيجية كبيرة. ونقلت المعاهدة ما تدعيه روسيا من إقليم وسيادة، لا عقد إيجار مؤقت. كما تغير الحكم الاستعماري من دون أن يصبح السكان الأصليون أطرافاً في الصفقة. [المصدر · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [المصدر · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
+        "text": "باعت روسيا ممتلكاتها في ألاسكا للولايات المتحدة عام 1867 مقابل 7.2 ملايين دولار، في ظل مردود غير مضمون لمستعمرة بعيدة ومخاطر استراتيجية كبيرة. ونقلت المعاهدة ما تدعيه روسيا من إقليم وسيادة، لا عقد إيجار مؤقت. كما تغير الحكم الاستعماري من دون أن يصبح السكان الأصليون أطرافاً في الصفقة. [الأرشيف الوطني الأميركي، المعاهدة وسداد ثمن ألاسكا](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [المصدر · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
       },
       {
         "type": "paragraph",
@@ -614826,11 +614838,11 @@
       },
       {
         "type": "paragraph",
-        "text": "وقع وزير الخارجية الأمريكي وليام هنري سيوارد والمبعوث الروسي إدوارد دي ستويكل المعاهدة في واشنطن في 30 مارس 1867. وكان ألكسندر الثاني إمبراطور روسيا وأندرو جونسون رئيس الولايات المتحدة. لذلك لا توثق صورة لملك يسلم ألاسكا شخصياً هوية الموقعين الحقيقيين. [المصدر · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "وقع وزير الخارجية الأمريكي وليام هنري سيوارد والمبعوث الروسي إدوارد دي ستويكل المعاهدة في واشنطن في 30 مارس 1867. وكان ألكسندر الثاني إمبراطور روسيا وأندرو جونسون رئيس الولايات المتحدة. لذلك لا توثق صورة لملك يسلم ألاسكا شخصياً هوية الموقعين الحقيقيين. [الأرشيف الوطني الأميركي، المعاهدة وسداد ثمن ألاسكا](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
-        "text": "وافق مجلس الشيوخ في 9 أبريل، وتبادلت وثائق التصديق في 20 يونيو، ثم جرى التسليم الرسمي في سيتكا في 18 أكتوبر. فالاتفاق والتبادل القانوني والمراسم الميدانية أحداث منفصلة، ويؤدي الخلط بينها إلى رواية غير دقيقة ولو احتفظت بالسنة الصحيحة. [المصدر · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [المصدر · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
+        "text": "وافق مجلس الشيوخ في 9 أبريل، وتبادلت وثائق التصديق في 20 يونيو، ثم جرى التسليم الرسمي في سيتكا في 18 أكتوبر. فالاتفاق والتبادل القانوني والمراسم الميدانية أحداث منفصلة، ويؤدي الخلط بينها إلى رواية غير دقيقة ولو احتفظت بالسنة الصحيحة. [الأرشيف الوطني الأميركي، المعاهدة وسداد ثمن ألاسكا](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [المصدر · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
       },
       {
         "type": "subheading",
@@ -614838,11 +614850,11 @@
       },
       {
         "type": "paragraph",
-        "text": "حددت المادة السادسة 7.2 ملايين دولار ذهباً. وتصف الأرشيفات الوطنية الصفقة بأنها شملت نحو 600 ألف ميل مربع بأقل من سنتين للفدان الأمريكي. وهذه مقارنة تاريخية للسعر بالمساحة، وليست تقييماً لكل مورد أو مسكن أو حق للسكان الأصليين. [المصدر · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "حددت المادة السادسة 7.2 ملايين دولار ذهباً. وتصف الأرشيفات الوطنية الصفقة بأنها شملت نحو 600 ألف ميل مربع بأقل من سنتين للفدان الأمريكي. وهذه مقارنة تاريخية للسعر بالمساحة، وليست تقييماً لكل مورد أو مسكن أو حق للسكان الأصليين. [الأرشيف الوطني الأميركي، المعاهدة وسداد ثمن ألاسكا](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
-        "text": "لا يوجد معادل حديث واحد محايد لهذا المبلغ. فتغير أسعار المستهلك والذهب وحجم الاقتصاد يجيب عن أسئلة مختلفة. ويكفي السعر الاسمي الموثق لشرح الاتفاق، من دون تقديم رقم تضخم على أنه القيمة الحالية الدقيقة لألاسكا. [المصدر · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "لا يوجد معادل حديث واحد محايد لهذا المبلغ. فتغير أسعار المستهلك والذهب وحجم الاقتصاد يجيب عن أسئلة مختلفة. ويكفي السعر الاسمي الموثق لشرح الاتفاق، من دون تقديم رقم تضخم على أنه القيمة الحالية الدقيقة لألاسكا. [الأرشيف الوطني الأميركي، المعاهدة وسداد ثمن ألاسكا](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "heading",
@@ -614850,11 +614862,11 @@
       },
       {
         "type": "paragraph",
-        "text": "تحفظ الأرشيفات الوطنية وثيقة الدفع الملغاة الصادرة عن الخزانة في 1 أغسطس 1868، باسم ستويكل وبقيمة 7.2 ملايين دولار. وهي دليل مادي على الدفع بعد اتفاق 1867 وتسليم الإقليم. ولا يصح نقل تاريخ الوثيقة إلى يوم توقيع المعاهدة. [المصدر · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "تحفظ الأرشيفات الوطنية وثيقة الدفع الملغاة الصادرة عن الخزانة في 1 أغسطس 1868، باسم ستويكل وبقيمة 7.2 ملايين دولار. وهي دليل مادي على الدفع بعد اتفاق 1867 وتسليم الإقليم. ولا يصح نقل تاريخ الوثيقة إلى يوم توقيع المعاهدة. [الأرشيف الوطني الأميركي، المعاهدة وسداد ثمن ألاسكا](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
-        "text": "تستخدم المعاهدة صيغة التنازل عن الإقليم والسيادة، ولا تتضمن إيجاراً لتسعة وتسعين عاماً أو بند إعادة تلقائية. لذلك لا ينسجم الادعاء المعاصر بانتهاء مدة الإيجار مع النص الذي نظم العملية فعلياً. [المصدر · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "تستخدم المعاهدة صيغة التنازل عن الإقليم والسيادة، ولا تتضمن إيجاراً لتسعة وتسعين عاماً أو بند إعادة تلقائية. لذلك لا ينسجم الادعاء المعاصر بانتهاء مدة الإيجار مع النص الذي نظم العملية فعلياً. [الأرشيف الوطني الأميركي، المعاهدة وسداد ثمن ألاسكا](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "heading",
@@ -614862,7 +614874,7 @@
       },
       {
         "type": "paragraph",
-        "text": "عاملت المادة الثالثة السكان الأصليين بصورة مختلفة، واستثنت من وعد حقوق المواطنة من أدرجوا تحت تصنيف قبلي مهين. وتوثق بذلك إطاراً استعمارياً تمييزياً، لا صفقة جغرافية فقط. ولغة الوثيقة دليل على سياسة القرن التاسع عشر، وليست وصفاً يتبناه هذا المقال. [المصدر · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "عاملت المادة الثالثة السكان الأصليين بصورة مختلفة، واستثنت من وعد حقوق المواطنة من أدرجوا تحت تصنيف قبلي مهين. وتوثق بذلك إطاراً استعمارياً تمييزياً، لا صفقة جغرافية فقط. ولغة الوثيقة دليل على سياسة القرن التاسع عشر، وليست وصفاً يتبناه هذا المقال. [الأرشيف الوطني الأميركي، المعاهدة وسداد ثمن ألاسكا](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
@@ -614883,7 +614895,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · www.archives.gov",
+        "label": "الأرشيف الوطني الأميركي، المعاهدة وسداد ثمن ألاسكا",
         "url": "https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska"
       },
       {
@@ -614961,7 +614973,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Rusia vendió sus posesiones de Alaska a Estados Unidos en 1867 por 7,2 millones de dólares. Mantener aquella colonia distante ofrecía beneficios inciertos y riesgos estratégicos importantes. El tratado cedía territorio y dominio reclamados por Rusia, no un alquiler temporal. Los pueblos indígenas tampoco fueron partes del acuerdo entre potencias. [Fuente · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [Fuente · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
+        "text": "Rusia vendió sus posesiones de Alaska a Estados Unidos en 1867 por 7,2 millones de dólares. Mantener aquella colonia distante ofrecía beneficios inciertos y riesgos estratégicos importantes. El tratado cedía territorio y dominio reclamados por Rusia, no un alquiler temporal. Los pueblos indígenas tampoco fueron partes del acuerdo entre potencias. [Archivos Nacionales de EE. UU., tratado y pago por Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [Fuente · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
       },
       {
         "type": "paragraph",
@@ -615032,11 +615044,11 @@
       },
       {
         "type": "paragraph",
-        "text": "El secretario de Estado William H. Seward y el enviado ruso Edouard de Stoeckl firmaron en Washington el 30 de marzo de 1867. Alejandro II era el emperador ruso y Andrew Johnson el presidente estadounidense. Una imagen de un monarca entregando personalmente Alaska no documenta a los firmantes reales. [Fuente · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "El secretario de Estado William H. Seward y el enviado ruso Edouard de Stoeckl firmaron en Washington el 30 de marzo de 1867. Alejandro II era el emperador ruso y Andrew Johnson el presidente estadounidense. Una imagen de un monarca entregando personalmente Alaska no documenta a los firmantes reales. [Archivos Nacionales de EE. UU., tratado y pago por Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
-        "text": "El Senado aprobó el tratado el 9 de abril. Las ratificaciones se intercambiaron el 20 de junio y la entrega formal tuvo lugar en Sitka el 18 de octubre. Acuerdo, intercambio jurídico y ceremonia física fueron acontecimientos distintos, importantes para narrar la operación con precisión. [Fuente · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [Fuente · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
+        "text": "El Senado aprobó el tratado el 9 de abril. Las ratificaciones se intercambiaron el 20 de junio y la entrega formal tuvo lugar en Sitka el 18 de octubre. Acuerdo, intercambio jurídico y ceremonia física fueron acontecimientos distintos, importantes para narrar la operación con precisión. [Archivos Nacionales de EE. UU., tratado y pago por Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [Fuente · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
       },
       {
         "type": "subheading",
@@ -615044,11 +615056,11 @@
       },
       {
         "type": "paragraph",
-        "text": "El artículo VI fijó 7,2 millones de dólares en oro. Los Archivos Nacionales describen casi 600.000 millas cuadradas a menos de dos centavos por acre. Es una comparación histórica entre precio y superficie, no una tasación de cada recurso, vivienda o interés indígena. [Fuente · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "El artículo VI fijó 7,2 millones de dólares en oro. Los Archivos Nacionales describen casi 600.000 millas cuadradas a menos de dos centavos por acre. Es una comparación histórica entre precio y superficie, no una tasación de cada recurso, vivienda o interés indígena. [Archivos Nacionales de EE. UU., tratado y pago por Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
-        "text": "No hay una única equivalencia moderna neutral. Los precios de consumo, el oro y la producción económica plantean preguntas distintas sobre valor histórico. El importe nominal documentado basta para explicar el acuerdo sin presentar una conversión por inflación como tasación actual exacta de Alaska. [Fuente · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "No hay una única equivalencia moderna neutral. Los precios de consumo, el oro y la producción económica plantean preguntas distintas sobre valor histórico. El importe nominal documentado basta para explicar el acuerdo sin presentar una conversión por inflación como tasación actual exacta de Alaska. [Archivos Nacionales de EE. UU., tratado y pago por Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "heading",
@@ -615056,11 +615068,11 @@
       },
       {
         "type": "paragraph",
-        "text": "Los Archivos Nacionales conservan el documento de pago cancelado del Tesoro, fechado el 1 de agosto de 1868, a nombre de Stoeckl por 7,2 millones de dólares. Documenta el pago después del acuerdo y de la entrega de 1867; no debe fecharse en la ceremonia de firma. [Fuente · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "Los Archivos Nacionales conservan el documento de pago cancelado del Tesoro, fechado el 1 de agosto de 1868, a nombre de Stoeckl por 7,2 millones de dólares. Documenta el pago después del acuerdo y de la entrega de 1867; no debe fecharse en la ceremonia de firma. [Archivos Nacionales de EE. UU., tratado y pago por Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
-        "text": "El tratado describe una cesión del territorio y dominio reclamados. No contiene un alquiler de 99 años ni una cláusula de devolución automática. La afirmación actual de que un arrendamiento habría vencido no es compatible con el texto del acuerdo. [Fuente · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "El tratado describe una cesión del territorio y dominio reclamados. No contiene un alquiler de 99 años ni una cláusula de devolución automática. La afirmación actual de que un arrendamiento habría vencido no es compatible con el texto del acuerdo. [Archivos Nacionales de EE. UU., tratado y pago por Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "heading",
@@ -615068,7 +615080,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El artículo III trataba de forma distinta a los pueblos indígenas y excluía de su promesa de derechos ciudadanos a quienes situaba en una categoría tribal despectiva. El documento revela un marco colonial discriminatorio. Su lenguaje describe una política del siglo XIX, no una clasificación que este artículo respalde. [Fuente · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "El artículo III trataba de forma distinta a los pueblos indígenas y excluía de su promesa de derechos ciudadanos a quienes situaba en una categoría tribal despectiva. El documento revela un marco colonial discriminatorio. Su lenguaje describe una política del siglo XIX, no una clasificación que este artículo respalde. [Archivos Nacionales de EE. UU., tratado y pago por Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
@@ -615089,7 +615101,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · www.archives.gov",
+        "label": "Archivos Nacionales de EE. UU., tratado y pago por Alaska",
         "url": "https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska"
       },
       {
@@ -615167,7 +615179,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La Russie cède ses possessions d’Alaska aux États-Unis en 1867 pour 7,2 millions de dollars. La colonie lointaine présente des bénéfices incertains et de sérieuses vulnérabilités stratégiques. Le traité transfère les droits territoriaux revendiqués par la Russie : ce n’est pas un bail. Les peuples autochtones ne sont pas parties à cette négociation entre empires. [Source · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [Source · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
+        "text": "La Russie cède ses possessions d’Alaska aux États-Unis en 1867 pour 7,2 millions de dollars. La colonie lointaine présente des bénéfices incertains et de sérieuses vulnérabilités stratégiques. Le traité transfère les droits territoriaux revendiqués par la Russie : ce n’est pas un bail. Les peuples autochtones ne sont pas parties à cette négociation entre empires. [Archives nationales américaines, traité et paiement de l’Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [Source · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
       },
       {
         "type": "paragraph",
@@ -615238,11 +615250,11 @@
       },
       {
         "type": "paragraph",
-        "text": "Le secrétaire d’État américain William H. Seward et l’envoyé russe Edouard de Stoeckl signent à Washington le 30 mars 1867. Alexandre II règne en Russie et Andrew Johnson préside les États-Unis. Une image montrant un monarque remettre personnellement l’Alaska ne documente donc pas les signataires réels. [Source · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "Le secrétaire d’État américain William H. Seward et l’envoyé russe Edouard de Stoeckl signent à Washington le 30 mars 1867. Alexandre II règne en Russie et Andrew Johnson préside les États-Unis. Une image montrant un monarque remettre personnellement l’Alaska ne documente donc pas les signataires réels. [Archives nationales américaines, traité et paiement de l’Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
-        "text": "Le Sénat approuve le 9 avril. Les ratifications sont échangées le 20 juin ; le transfert officiel se déroule à Sitka le 18 octobre. Accord, échange juridique et cérémonie physique sont trois événements différents, dont la distinction est essentielle pour raconter la transaction. [Source · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [Source · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
+        "text": "Le Sénat approuve le 9 avril. Les ratifications sont échangées le 20 juin ; le transfert officiel se déroule à Sitka le 18 octobre. Accord, échange juridique et cérémonie physique sont trois événements différents, dont la distinction est essentielle pour raconter la transaction. [Archives nationales américaines, traité et paiement de l’Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska) [Source · history.state.gov](https://history.state.gov/milestones/1866-1898/alaska-purchase)"
       },
       {
         "type": "subheading",
@@ -615250,11 +615262,11 @@
       },
       {
         "type": "paragraph",
-        "text": "L’article VI fixe la somme à 7,2 millions de dollars en or. Les Archives nationales présentent une acquisition de près de 600 000 milles carrés à moins de deux cents l’acre. Ce ratio historique n’est pas une évaluation de toutes les ressources, habitations ou revendications autochtones. [Source · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "L’article VI fixe la somme à 7,2 millions de dollars en or. Les Archives nationales présentent une acquisition de près de 600 000 milles carrés à moins de deux cents l’acre. Ce ratio historique n’est pas une évaluation de toutes les ressources, habitations ou revendications autochtones. [Archives nationales américaines, traité et paiement de l’Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
-        "text": "Un équivalent actuel dépendrait de la méthode : prix à la consommation, or ou production économique ne mesurent pas la même chose. Le prix nominal documenté explique suffisamment l’accord sans transformer un calcul d’inflation en valeur présente exacte du territoire. [Source · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "Un équivalent actuel dépendrait de la méthode : prix à la consommation, or ou production économique ne mesurent pas la même chose. Le prix nominal documenté explique suffisamment l’accord sans transformer un calcul d’inflation en valeur présente exacte du territoire. [Archives nationales américaines, traité et paiement de l’Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "heading",
@@ -615262,11 +615274,11 @@
       },
       {
         "type": "paragraph",
-        "text": "Les Archives nationales conservent le mandat du Trésor annulé, daté du 1er août 1868, établi au nom de Stoeckl pour 7,2 millions de dollars. Il documente le paiement après l’accord et le transfert de 1867. Sa date ne doit pas être déplacée vers la cérémonie de signature. [Source · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "Les Archives nationales conservent le mandat du Trésor annulé, daté du 1er août 1868, établi au nom de Stoeckl pour 7,2 millions de dollars. Il documente le paiement après l’accord et le transfert de 1867. Sa date ne doit pas être déplacée vers la cérémonie de signature. [Archives nationales américaines, traité et paiement de l’Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
-        "text": "Le traité décrit une cession du territoire et de l’autorité revendiquée. Il ne contient ni bail de 99 ans ni clause de retour automatique. L’affirmation contemporaine selon laquelle une location aurait expiré est incompatible avec ce texte. [Source · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "Le traité décrit une cession du territoire et de l’autorité revendiquée. Il ne contient ni bail de 99 ans ni clause de retour automatique. L’affirmation contemporaine selon laquelle une location aurait expiré est incompatible avec ce texte. [Archives nationales américaines, traité et paiement de l’Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "heading",
@@ -615274,7 +615286,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’article III distingue les Autochtones des autres habitants et exclut ceux classés dans une catégorie tribale dénigrante de la promesse de droits de citoyenneté. La source révèle ainsi un cadre colonial discriminatoire. Sa terminologie renseigne une politique du XIXe siècle ; cet article ne la reprend pas à son compte. [Source · www.archives.gov](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
+        "text": "L’article III distingue les Autochtones des autres habitants et exclut ceux classés dans une catégorie tribale dénigrante de la promesse de droits de citoyenneté. La source révèle ainsi un cadre colonial discriminatoire. Sa terminologie renseigne une politique du XIXe siècle ; cet article ne la reprend pas à son compte. [Archives nationales américaines, traité et paiement de l’Alaska](https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska)"
       },
       {
         "type": "paragraph",
@@ -615295,7 +615307,7 @@
     ],
     "sources": [
       {
-        "label": "Source · www.archives.gov",
+        "label": "Archives nationales américaines, traité et paiement de l’Alaska",
         "url": "https://www.archives.gov/milestone-documents/check-for-the-purchase-of-alaska"
       },
       {
@@ -615346,13 +615358,13 @@
       "reviewedAt": "2026-11-01",
       "terminologyChecked": true
     },
-    "title": "لماذا تنام حيتان العنبر بوضع عمودي؟",
-    "seoTitle": "لماذا تنام حيتان العنبر بوضع عمودي؟",
+    "title": "ماذا تكشف حيتان العنبر المستريحة عن النوم في البحر؟",
+    "seoTitle": "ماذا تكشف حيتان العنبر المستريحة عن النوم في البحر؟",
     "description": "تستريح حيتان العنبر في غوصات انجراف عمودية. اكتشف أدلة النوم وبحث 2026 الذي يوضح كيف تساعدها الفقاعات على ضبط الطفو تحت السطح.",
     "excerpt": "تستريح حيتان العنبر في غوصات انجراف عمودية. اكتشف أدلة النوم وبحث 2026 الذي يوضح كيف تساعدها الفقاعات على ضبط الطفو تحت السطح.",
     "headlineHighlights": {
       "red": "حيتان العنبر",
-      "gold": "بوضع عمودي"
+      "gold": "النوم"
     },
     "keywords": [
       "حيتان العنبر",
@@ -615362,7 +615374,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-01",
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/sperm-whales-vertical-sleep-editorial.webp",
       "alt": "رسم تحريري لحيتان عنبر معلقة عمودياً قرب السطح، وليس صورة لرصد بحثي"
@@ -615370,7 +615382,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "تبدو مجموعة حيتان ساكنة مصطفة كالأعمدة مشهداً شبه خيالي للسباح البشري. أما لدى حيتان العنبر فالانجراف العمودي الضحل شكل موثق من الراحة يرتبط بالنوم. وقد يوفر البقاء أسفل الأمواج مكاناً أهدأ دون هبوط عميق. وتضيف أبحاث حديثة تفصيلاً عملياً: تساعد الفقاعات الحيوانات على ضبط الطفو أثناء التعليق."
+        "text": "تبدو حيتان العنبر كأنها نائمة حين تنجرف عموديا قرب السطح. ولفحص هذا الانطباع قارن الباحثون حركاتها بردود فعلها عند مرور قارب، ما أتاح لهم دراسة الراحة في عرض البحر."
       },
       {
         "type": "heading",
@@ -615378,7 +615390,7 @@
       },
       {
         "type": "paragraph",
-        "text": "استخدمت دراسة Current Biology عام 2008 أجهزة تتبع بممصات لتسجيل غوصات انجراف سلبية وضحلة بوضع عمودي. كما أظهرت مجموعة استجابة ضعيفة على غير المعتاد لسفينة عابرة حتى حدث تماس. ودعمت الوضعية والسكون وتراجع الاستجابة تفسير النوم معاً. لكن الأجهزة لم تسجل موجات الدماغ، فلم تكن قياساً مباشراً لمراحله. [المصدر: www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0960982207022002)"
+        "text": "استخدمت دراسة Current Biology عام 2008 أجهزة تتبع بممصات لتسجيل غوصات انجراف سلبية وضحلة بوضع عمودي. كما أظهرت مجموعة استجابة ضعيفة على غير المعتاد لسفينة عابرة حتى حدث تماس. ودعمت الوضعية والسكون وتراجع الاستجابة تفسير النوم معاً. لكن الأجهزة لم تسجل موجات الدماغ، فلم تكن قياساً مباشراً لمراحله. [ميلر وزملاؤه، دراسة عام 2008 عن راحة حيتان العنبر](https://www.sciencedirect.com/science/article/pii/S0960982207022002)"
       },
       {
         "type": "paragraph",
@@ -615423,7 +615435,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر: www.sciencedirect.com",
+        "label": "ميلر وزملاؤه، دراسة عام 2008 عن راحة حيتان العنبر",
         "url": "https://www.sciencedirect.com/science/article/pii/S0960982207022002"
       },
       {
@@ -615469,13 +615481,13 @@
       "reviewedAt": "2026-11-01",
       "terminologyChecked": true
     },
-    "title": "¿POR QUÉ LOS CACHALOTES DUERMEN EN POSICIÓN VERTICAL?",
-    "seoTitle": "¿Por qué los cachalotes duermen en posición vertical?",
+    "title": "Qué revelan los cachalotes en reposo sobre el sueño en el mar",
+    "seoTitle": "Qué revelan los cachalotes en reposo sobre el sueño en el mar",
     "description": "Los cachalotes descansan a la deriva en vertical. Analizamos las pruebas del sueño y el estudio de 2026 sobre burbujas que regulan su flotabilidad.",
     "excerpt": "Los cachalotes descansan a la deriva en vertical. Analizamos las pruebas del sueño y el estudio de 2026 sobre burbujas que regulan su flotabilidad.",
     "headlineHighlights": {
-      "red": "CACHALOTES",
-      "gold": "POSICIÓN VERTICAL"
+      "red": "cachalotes",
+      "gold": "sueño"
     },
     "keywords": [
       "CACHALOTES",
@@ -615485,7 +615497,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-01",
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/sperm-whales-vertical-sleep-editorial.webp",
       "alt": "Ilustración editorial de cachalotes suspendidos verticalmente cerca de la superficie, no una fotografía científica"
@@ -615493,7 +615505,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Para un nadador humano, unas ballenas inmóviles como columnas parecen irreales. En los cachalotes, la deriva vertical poco profunda es una forma documentada de descanso asociada al sueño. Permanecer bajo las olas podría ofrecer tranquilidad sin un descenso profundo. La investigación reciente añade un detalle práctico: las burbujas ayudan a controlar la flotabilidad."
+        "text": "Cuando los cachalotes flotan en vertical cerca de la superficie, parecen dormidos. Para estudiar esa impresión, los investigadores compararon sus movimientos con sus reacciones al paso de una embarcación. Así pudieron estudiar el descanso en mar abierto."
       },
       {
         "type": "heading",
@@ -615501,7 +615513,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Un estudio de Current Biology de 2008 utilizó sensores con ventosas para registrar inmersiones pasivas y someras en vertical. Un grupo reaccionó poco a un barco hasta que hubo contacto. Postura, inactividad y baja respuesta apoyaban la interpretación del sueño. Los sensores no registraban ondas cerebrales, por lo que no medían directamente sus fases. [Fuente: www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0960982207022002)"
+        "text": "Un estudio de Current Biology de 2008 utilizó sensores con ventosas para registrar inmersiones pasivas y someras en vertical. Un grupo reaccionó poco a un barco hasta que hubo contacto. Postura, inactividad y baja respuesta apoyaban la interpretación del sueño. Los sensores no registraban ondas cerebrales, por lo que no medían directamente sus fases. [Miller y colaboradores, estudio de 2008 sobre el reposo de los cachalotes](https://www.sciencedirect.com/science/article/pii/S0960982207022002)"
       },
       {
         "type": "paragraph",
@@ -615546,7 +615558,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente: www.sciencedirect.com",
+        "label": "Miller y colaboradores, estudio de 2008 sobre el reposo de los cachalotes",
         "url": "https://www.sciencedirect.com/science/article/pii/S0960982207022002"
       },
       {
@@ -615592,13 +615604,13 @@
       "reviewedAt": "2026-11-01",
       "terminologyChecked": true
     },
-    "title": "POURQUOI LES CACHALOTS DORMENT-ILS À LA VERTICALE ?",
-    "seoTitle": "Pourquoi les cachalots dorment-ils à la verticale ?",
+    "title": "Ce que les cachalots au repos révèlent du sommeil en mer",
+    "seoTitle": "Ce que les cachalots au repos révèlent du sommeil en mer",
     "description": "Les cachalots se reposent en dérivant verticalement. Découvrez les indices du sommeil et l’étude de 2026 sur les bulles qui régulent leur flottabilité.",
     "excerpt": "Les cachalots se reposent en dérivant verticalement. Découvrez les indices du sommeil et l’étude de 2026 sur les bulles qui régulent leur flottabilité.",
     "headlineHighlights": {
-      "red": "CACHALOTS",
-      "gold": "À LA VERTICALE"
+      "red": "cachalots",
+      "gold": "sommeil"
     },
     "keywords": [
       "CACHALOTS",
@@ -615608,7 +615620,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-01",
-    "updatedAt": "2026-11-01",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/sperm-whales-vertical-sleep-editorial.webp",
       "alt": "Illustration éditoriale de cachalots suspendus verticalement près de la surface, pas une photographie de recherche"
@@ -615616,7 +615628,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Pour un nageur humain, des baleines immobiles dressées comme des colonnes semblent presque irréelles. Chez les cachalots, la dérive verticale peu profonde est une forme de repos documentée, associée au sommeil. Rester sous les vagues pourrait offrir un lieu plus calme sans descente profonde. Des recherches récentes ajoutent un détail pratique : les bulles aident à gérer la flottabilité."
+        "text": "Quand des cachalots dérivent à la verticale près de la surface, ils semblent dormir. Pour étudier cette impression, des chercheurs ont rapproché les données sur leurs mouvements de leurs réactions au passage d’un bateau. Ils peuvent ainsi étudier le repos en pleine mer."
       },
       {
         "type": "heading",
@@ -615624,7 +615636,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Une étude de Current Biology de 2008 a utilisé des balises à ventouses pour enregistrer des plongées passives et peu profondes en position verticale. Un groupe réagissait peu à un bateau jusqu’à un contact. Posture, immobilité et faible réactivité soutenaient l’interprétation du sommeil. Les balises n’enregistraient pas l’activité cérébrale et ne mesuraient donc pas directement les stades du sommeil. [Source: www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0960982207022002)"
+        "text": "Une étude de Current Biology de 2008 a utilisé des balises à ventouses pour enregistrer des plongées passives et peu profondes en position verticale. Un groupe réagissait peu à un bateau jusqu’à un contact. Posture, immobilité et faible réactivité soutenaient l’interprétation du sommeil. Les balises n’enregistraient pas l’activité cérébrale et ne mesuraient donc pas directement les stades du sommeil. [Miller et ses collègues, repos des cachalots en mer en 2008](https://www.sciencedirect.com/science/article/pii/S0960982207022002)"
       },
       {
         "type": "paragraph",
@@ -615669,7 +615681,7 @@
     ],
     "sources": [
       {
-        "label": "Source: www.sciencedirect.com",
+        "label": "Miller et ses collègues, repos des cachalots en mer en 2008",
         "url": "https://www.sciencedirect.com/science/article/pii/S0960982207022002"
       },
       {

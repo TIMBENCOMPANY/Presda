@@ -3,22 +3,22 @@ export const newsOct23BatchArticles: Article[] = [
   {
     "id": "317",
     "slug": "volvo-cars-q3-2026-loss-shares-job-cuts",
-    "title": "Volvo Shares Plunge Nearly 30% as Automaker Cuts 2,500 Jobs",
-    "seoTitle": "Volvo Cars Q3 2026: Shares Plunge, 2,500 Job Cuts",
+    "title": "Volvo Cars shares fell nearly 30% intraday as it announced 2,500 job cuts",
+    "seoTitle": "Volvo Cars shares fell nearly 30% intraday as it announced 2,500 job cuts",
     "metaDescription": "Volvo Cars announces 2,500 job reductions after a Q3 loss. Examine the intraday share fall, China competition, US tariffs and its recovery plan.",
     "excerpt": "Volvo Cars announces 2,500 job reductions after a Q3 loss. Examine the intraday share fall, China competition, US tariffs and its recovery plan.",
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-10-23",
-    "lastUpdated": "2026-10-23",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
     "coverImage": "/articles/news-oct23-volvo-hero.png",
     "coverAlt": "AI illustration of a Volvo car outside a factory with an imagined financial display",
     "headlineHighlights": {
-      "red": "Volvo",
-      "gold": "2,500 Jobs"
+      "red": "Volvo Cars",
+      "gold": "2,500"
     },
     "tags": [
       "Volvo Cars",

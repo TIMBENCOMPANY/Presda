@@ -9,13 +9,13 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "LA CARRERA DE LA IA: CHINA Y ESTADOS UNIDOS POR EL CONTROL DE LA TECNOLOGÍA MÁS PODEROSA DEL MUNDO",
+  "title": "Estados Unidos y China en modelos de IA y capacidad de cómputo",
   "excerpt": "La carrera de la IA entre Estados Unidos y China no gira solo en torno a los chatbots. Es una competición estratégica por los chips, modelos, centros de datos, talento, robótica, plataformas en la nube, seguridad nacional y poder económico.",
   "headlineHighlights": {
-    "red": "LA CARRERA DE LA IA",
-    "gold": "LA TECNOLOGÍA MÁS PODEROSA DEL MUNDO"
+    "red": "Estados Unidos",
+    "gold": "China"
   },
-  "seoTitle": "China y Estados Unidos: ¿quién lidera la carrera de la IA? | PRESDA",
+  "seoTitle": "Estados Unidos y China en modelos de IA y capacidad de cómputo",
   "description": "Análisis neutral de la carrera de la IA en 2026: OpenAI, NVIDIA, Google, Huawei, SMIC, DeepSeek, chips, centros de datos, talento y poder global.",
   "keywords": [
     "carrera IA China Estados Unidos",
@@ -27,7 +27,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/us-china-ai-race-control-powerful-technology.png",
     "alt": "Ilustración editorial cinematográfica de robots de IA estadounidenses y chinos compitiendo en una pista bajo banderas nacionales y símbolos de empresas tecnológicas"
@@ -35,11 +35,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La carrera de la IA entre Estados Unidos y China suele describirse como una batalla por el futuro. La expresión suena dramática porque lo que está en juego realmente es enorme."
+      "text": "¿Qué país lidera la IA? Depende de la prueba y de la fecha. Según el índice de Stanford de 2026, los modelos estadounidenses y chinos se alternaron varias veces en el primer puesto desde principios de 2025. [Índice de IA de Stanford de 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report)"
     },
     {
       "type": "paragraph",
-      "text": "La inteligencia artificial ya interviene en software, chips, armas, robótica, finanzas, educación, medicina, propaganda, ciberseguridad, fabricación e investigación científica. Puede escribir código, interpretar imágenes, hacer funcionar agentes, acelerar descubrimientos, automatizar oficinas y guiar máquinas en el mundo físico."
+      "text": "La puntuación solo responde a una parte de la pregunta. Atender a millones de usuarios también requiere chips, electricidad e ingenieros. Incluso con un buen modelo puede resultar difícil ofrecer un precio que los clientes acepten."
     },
     {
       "type": "paragraph",
@@ -491,6 +491,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Índice de IA de Stanford de 2026",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
     {
       "label": "Reuters: información sobre tecnología e inteligencia artificial",
       "url": "https://www.reuters.com/technology/artificial-intelligence/"

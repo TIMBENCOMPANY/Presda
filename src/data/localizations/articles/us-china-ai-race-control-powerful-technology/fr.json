@@ -9,13 +9,13 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "COURSE À L’IA : CHINE ET ÉTATS-UNIS FACE À LA TECHNOLOGIE LA PLUS PUISSANTE DU MONDE",
+  "title": "États-Unis et Chine face aux enjeux des modèles d’IA et du calcul",
   "excerpt": "La rivalité entre les États-Unis et la Chine dans l’IA dépasse les chatbots. Elle porte sur les puces, les modèles, les centres de données, les talents, la robotique, le cloud, la sécurité nationale et la puissance économique.",
   "headlineHighlights": {
-    "red": "COURSE À L’IA",
-    "gold": "TECHNOLOGIE LA PLUS PUISSANTE DU MONDE"
+    "red": "États-Unis",
+    "gold": "Chine"
   },
-  "seoTitle": "Course à l’IA Chine–États-Unis : qui mène en 2026 ? | PRESDA",
+  "seoTitle": "États-Unis et Chine face aux enjeux des modèles d’IA et du calcul",
   "description": "Analyse de la rivalité sino-américaine dans l’IA en 2026 : OpenAI, NVIDIA, Google, Huawei, SMIC, DeepSeek, puces, centres de données, talents et puissance.",
   "keywords": [
     "course IA Chine États-Unis",
@@ -28,7 +28,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/us-china-ai-race-control-powerful-technology.png",
     "alt": "Illustration éditoriale cinématographique de robots d’IA américains et chinois courant sur une piste sous des drapeaux nationaux et des symboles d’entreprises technologiques."
@@ -36,11 +36,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La course à l’IA entre les États-Unis et la Chine est souvent décrite comme une bataille pour l’avenir. La formule paraît spectaculaire parce que les enjeux sont réellement considérables."
+      "text": "Quel pays domine l’IA ? Tout dépend du test et de la date. Selon l’indice 2026 de Stanford, les modèles américains et chinois se sont relayés en tête du classement à plusieurs reprises depuis le début de 2025. [Indice 2026 de Stanford sur l’IA](https://hai.stanford.edu/ai-index/2026-ai-index-report)"
     },
     {
       "type": "paragraph",
-      "text": "L’intelligence artificielle touche désormais les logiciels, les puces, les armes, la robotique, la finance, l’éducation, la médecine, la propagande, la cybersécurité, l’industrie et la recherche. Elle peut écrire du code, interpréter des images, faire fonctionner des agents, accélérer les découvertes, automatiser le travail de bureau et guider des machines dans le monde physique."
+      "text": "Un score ne répond qu’à une partie de la question. Servir des millions d’utilisateurs exige aussi des puces, de l’électricité et des ingénieurs. Même avec un modèle performant, une entreprise peut peiner à proposer un prix acceptable."
     },
     {
       "type": "paragraph",
@@ -492,6 +492,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Indice 2026 de Stanford sur l’IA",
+      "url": "https://hai.stanford.edu/ai-index/2026-ai-index-report"
+    },
     {
       "label": "Reuters : actualité technologique et intelligence artificielle",
       "url": "https://www.reuters.com/technology/artificial-intelligence/"

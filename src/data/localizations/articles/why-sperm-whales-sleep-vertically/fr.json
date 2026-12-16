@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-01",
     "terminologyChecked": true
   },
-  "title": "POURQUOI LES CACHALOTS DORMENT-ILS À LA VERTICALE ?",
-  "seoTitle": "Pourquoi les cachalots dorment-ils à la verticale ?",
+  "title": "Ce que les cachalots au repos révèlent du sommeil en mer",
+  "seoTitle": "Ce que les cachalots au repos révèlent du sommeil en mer",
   "description": "Les cachalots se reposent en dérivant verticalement. Découvrez les indices du sommeil et l’étude de 2026 sur les bulles qui régulent leur flottabilité.",
   "excerpt": "Les cachalots se reposent en dérivant verticalement. Découvrez les indices du sommeil et l’étude de 2026 sur les bulles qui régulent leur flottabilité.",
   "headlineHighlights": {
-    "red": "CACHALOTS",
-    "gold": "À LA VERTICALE"
+    "red": "cachalots",
+    "gold": "sommeil"
   },
   "keywords": [
     "CACHALOTS",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/sperm-whales-vertical-sleep-editorial.webp",
     "alt": "Illustration éditoriale de cachalots suspendus verticalement près de la surface, pas une photographie de recherche"
@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Pour un nageur humain, des baleines immobiles dressées comme des colonnes semblent presque irréelles. Chez les cachalots, la dérive verticale peu profonde est une forme de repos documentée, associée au sommeil. Rester sous les vagues pourrait offrir un lieu plus calme sans descente profonde. Des recherches récentes ajoutent un détail pratique : les bulles aident à gérer la flottabilité."
+      "text": "Quand des cachalots dérivent à la verticale près de la surface, ils semblent dormir. Pour étudier cette impression, des chercheurs ont rapproché les données sur leurs mouvements de leurs réactions au passage d’un bateau. Ils peuvent ainsi étudier le repos en pleine mer."
     },
     {
       "type": "heading",
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une étude de Current Biology de 2008 a utilisé des balises à ventouses pour enregistrer des plongées passives et peu profondes en position verticale. Un groupe réagissait peu à un bateau jusqu’à un contact. Posture, immobilité et faible réactivité soutenaient l’interprétation du sommeil. Les balises n’enregistraient pas l’activité cérébrale et ne mesuraient donc pas directement les stades du sommeil. [Source: www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0960982207022002)"
+      "text": "Une étude de Current Biology de 2008 a utilisé des balises à ventouses pour enregistrer des plongées passives et peu profondes en position verticale. Un groupe réagissait peu à un bateau jusqu’à un contact. Posture, immobilité et faible réactivité soutenaient l’interprétation du sommeil. Les balises n’enregistraient pas l’activité cérébrale et ne mesuraient donc pas directement les stades du sommeil. [Miller et ses collègues, repos des cachalots en mer en 2008](https://www.sciencedirect.com/science/article/pii/S0960982207022002)"
     },
     {
       "type": "paragraph",
@@ -86,7 +86,7 @@
   ],
   "sources": [
     {
-      "label": "Source: www.sciencedirect.com",
+      "label": "Miller et ses collègues, repos des cachalots en mer en 2008",
       "url": "https://www.sciencedirect.com/science/article/pii/S0960982207022002"
     },
     {

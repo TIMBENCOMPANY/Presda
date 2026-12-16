@@ -226,21 +226,21 @@ export const discoveriesSportNov01Articles: Article[] = [
   {
     "id": "373",
     "slug": "why-sperm-whales-sleep-vertically",
-    "title": "WHY DO SPERM WHALES SLEEP STANDING VERTICALLY?",
-    "seoTitle": "Why Do Sperm Whales Sleep Vertically? The Science",
+    "title": "What resting sperm whales reveal about sleep at sea",
+    "seoTitle": "What resting sperm whales reveal about sleep at sea",
     "metaDescription": "Sperm whales rest in vertical drift dives. Explore the sleep evidence and 2026 research showing how bubbles help them control buoyancy beneath the surface.",
     "excerpt": "Sperm whales rest in vertical drift dives. Explore the sleep evidence and 2026 research showing how bubbles help them control buoyancy beneath the surface.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-01",
-    "lastUpdated": "2026-11-01",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/sperm-whales-vertical-sleep-editorial.webp",
     "coverAlt": "Editorial illustration of sperm whales suspended vertically near the surface, not a photograph of a research observation",
     "headlineHighlights": {
-      "red": "SPERM WHALES",
-      "gold": "VERTICALLY"
+      "red": "sperm whales",
+      "gold": "sleep"
     },
     "tags": [
       "Sperm whales",
@@ -249,7 +249,7 @@ export const discoveriesSportNov01Articles: Article[] = [
       "Buoyancy"
     ],
     "content": [
-      "To a human swimmer, a group of motionless whales arranged like columns looks almost unreal. For sperm whales, shallow vertical drifting is a documented form of rest associated with sleep. Remaining below the waves may provide a quieter place to rest without a deep descent. Recent research adds a practical detail: bubbles help the animals manage buoyancy while suspended.",
+      "When sperm whales drift upright near the surface, they can look asleep. To test that impression, researchers compared the animals’ movements with their responses to a passing boat. Those observations give scientists a way to study rest in an animal they cannot follow into a sleep laboratory.",
       "## What did scientists actually observe?",
       "A 2008 Current Biology study used suction-cup tags to record passive, shallow drift dives in vertical postures. A group also responded unusually little to a passing vessel until contact occurred. Posture, inactivity and reduced responsiveness together supported a sleep interpretation. The tags did not record brain waves, so the observations were not a direct measurement of sleep stages. [Miller et al., Current Biology (2008)](https://www.sciencedirect.com/science/article/pii/S0960982207022002)",
       "The original project tagged 59 whales and recorded 562 hours. Drift-resting occupied 7.1% of tag time. That often-repeated percentage describes the recordings, not a proven daily sleep allowance for every sperm whale. Other kinds of rest or sleep could be missed by a definition based on this distinctive behaviour. [University of St Andrews, original research account (2008)](https://news.st-andrews.ac.uk/archive/drifting-off-to-sleep/)",

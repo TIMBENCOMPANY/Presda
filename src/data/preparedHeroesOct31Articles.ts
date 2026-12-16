@@ -86,21 +86,21 @@ export const preparedHeroesOct31Articles: Article[] = [
   {
     "id": "365",
     "slug": "white-dwarf-j1328-1450-two-mysterious-rings",
-    "title": "ASTRONOMERS DISCOVER A STAR SURROUNDED BY TWO MYSTERIOUS RINGS",
-    "seoTitle": "J1328−1450: The White Dwarf With Two Debris Rings",
+    "title": "Two debris rings around the white dwarf J1328−1450",
+    "seoTitle": "Two debris rings around the white dwarf J1328−1450",
     "metaDescription": "Astronomers have identified two gas rings around white dwarf J1328−1450. Explore the evidence, the proposed surviving bodies and what remains uncertain.",
     "excerpt": "Astronomers have identified two gas rings around white dwarf J1328−1450. Explore the evidence, the proposed surviving bodies and what remains uncertain.",
     "category": "Science",
     "schemaType": "NewsArticle",
     "date": "2026-10-31",
-    "lastUpdated": "2026-10-31",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/white-dwarf-j1328-1450-two-debris-rings-illustration.webp",
     "coverAlt": "Editorial illustration of a bright star surrounded by concentric orange debris rings.",
     "headlineHighlights": {
-      "red": "TWO MYSTERIOUS RINGS",
-      "gold": "ASTRONOMERS DISCOVER"
+      "red": "debris rings",
+      "gold": "J1328−1450"
     },
     "tags": [
       "White Dwarf",

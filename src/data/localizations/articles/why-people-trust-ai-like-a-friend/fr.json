@@ -9,13 +9,13 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "L’IA devient une amie, bien plus qu’un simple outil",
+  "title": "Pourquoi certaines personnes se confient aux agents conversationnels",
   "excerpt": "Des millions de conversations avec l’IA ne s’arrêtent plus une fois la tâche accomplie. On y revient pour parler, réfléchir, préparer un échange, se confier et se sentir écouté.",
   "headlineHighlights": {
-    "red": "une amie",
-    "gold": "L’IA"
+    "red": "se confient",
+    "gold": "agents conversationnels"
   },
-  "seoTitle": "Pourquoi fait-on confiance à l’IA comme à une amie ?",
+  "seoTitle": "Pourquoi certaines personnes se confient aux agents conversationnels",
   "description": "Amitié avec l’IA, soutien émotionnel, confidences et vie privée : ce que la recherche révèle sur notre confiance envers les chatbots et ses limites.",
   "keywords": [
     "amitié intelligence artificielle",
@@ -28,7 +28,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-01",
-  "updatedAt": "2026-09-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ai-becoming-a-friend-not-just-a-tool.png",
     "alt": "Une personne et un robot amical s’enlacent au coucher du soleil, illustrant la compagnie et le soutien émotionnel apportés par l’IA"
@@ -36,11 +36,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Des millions de conversations avec l’IA ne s’arrêtent plus une fois la tâche accomplie. Les utilisateurs reviennent après avoir rédigé leur courriel, préparé leur itinéraire ou corrigé une erreur de code. Ils parlent de relations, de travail, de peurs, de décisions, de solitude, d’argent, de tensions familiales, d’ambition et de sujets qu’ils hésiteraient peut-être à aborder avec une autre personne."
+      "text": "À qui confieriez-vous un secret en premier ? Dans une enquête menée dans quatre pays, environ une personne sur cinq a choisi un agent conversationnel."
     },
     {
       "type": "paragraph",
-      "text": "Cette évolution est aujourd’hui l’un des grands récits humains de la technologie. La question n’est plus seulement de savoir ce que l’IA peut faire. Il s’agit de comprendre pourquoi on lui fait assez confiance pour continuer à discuter alors qu’il n’y a plus aucune tâche pratique à accomplir."
+      "text": "Ce choix nous renseigne sur la personne interrogée. Il ne garantit ni que le système protégera le secret ni que l’affection sera réciproque."
     },
     {
       "type": "paragraph",

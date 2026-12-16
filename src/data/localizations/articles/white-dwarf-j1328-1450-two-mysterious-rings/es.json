@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-31",
     "terminologyChecked": true
   },
-  "title": "ASTRÓNOMOS DESCUBREN UNA ESTRELLA RODEADA POR DOS MISTERIOSOS ANILLOS",
-  "seoTitle": "J1328−1450: una enana blanca con dos anillos de restos",
+  "title": "Dos anillos de escombros alrededor de la enana blanca J1328−1450",
+  "seoTitle": "Dos anillos de escombros alrededor de la enana blanca J1328−1450",
   "description": "Dos anillos de gas rodean la enana blanca J1328−1450. Analizamos las observaciones, los posibles cuerpos supervivientes y las incertidumbres.",
   "excerpt": "Dos anillos de gas rodean la enana blanca J1328−1450. Analizamos las observaciones, los posibles cuerpos supervivientes y las incertidumbres.",
   "headlineHighlights": {
-    "red": "DOS MISTERIOSOS ANILLOS",
-    "gold": "ASTRÓNOMOS"
+    "red": "anillos",
+    "gold": "J1328−1450"
   },
   "keywords": [
     "DOS MISTERIOSOS ANILLOS",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-31",
-  "updatedAt": "2026-10-31",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/white-dwarf-j1328-1450-two-debris-rings-illustration.webp",
     "alt": "Ilustración editorial de una estrella brillante rodeada de anillos concéntricos de restos anaranjados."
@@ -90,7 +90,7 @@
   ],
   "sources": [
     {
-      "label": "Referencia en inglés · ESO: composition and proposed surviving bodies",
+      "label": "ESO, composición de los anillos y posibles cuerpos en órbita",
       "url": "https://www.eso.org/public/news/eso2613/"
     },
     {

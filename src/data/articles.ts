@@ -18377,27 +18377,27 @@ export const articles: Article[] = [
   {
     id: "066",
     slug: "us-china-ai-race-control-powerful-technology",
-    title: "AI RACE: CHINA VS AMERICA FOR CONTROL OF THE WORLD'S MOST POWERFUL TECHNOLOGY",
-    seoTitle: "US China AI Race: Who Leads the Future of AI? | PRESDA",
+    title: "How the US and China compare on AI models and computing power",
+    seoTitle: "How the US and China compare on AI models and computing power",
     metaDescription:
       "A neutral 2026 analysis of the US China AI race, from OpenAI, NVIDIA and Google to Huawei, SMIC, DeepSeek, chips, data centers, talent and global power.",
     headlineHighlights: {
-      red: "AI RACE",
-      gold: "WORLD'S MOST POWERFUL TECHNOLOGY"
+      red: "US",
+      gold: "China"
     },
     excerpt:
       "The US-China AI race is not only about chatbots. It is a strategic contest over chips, models, data centers, talent, robotics, cloud platforms, national security and economic power.",
     category: "AI",
     date: "2026-09-14",
-    lastUpdated: "2026-11-02",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/us-china-ai-race-control-powerful-technology.png",
     coverAlt:
       "Cinematic editorial illustration of American and Chinese AI robots racing on a track beneath national flags and technology company symbols.",
     homepageImagePosition: "50% 50%",
     content: [
-      "The US-China AI race is often described as a battle for the future. That phrase sounds dramatic because the stakes really are large.",
-      "Artificial intelligence now touches software, chips, weapons, robotics, finance, education, medicine, propaganda, cybersecurity, manufacturing and scientific research. It can write code, interpret images, operate agents, accelerate discovery, automate offices and guide machines in the physical world.",
+      "Which country leads in AI depends on the test and the date. Stanford’s 2026 AI Index reports that US and Chinese models traded the lead several times from early 2025. [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report)",
+      "A test score answers one part of the question. Running a model for millions of users also takes chips, electricity and engineers. A company can build a strong model and still struggle to provide it at a price customers will pay.",
       "That is why Washington and Beijing no longer treat AI as an ordinary technology market. They treat it as strategic infrastructure.",
       "But the race is not one clean contest between two governments. OpenAI is not the United States government. NVIDIA is not the Pentagon. Huawei is not simply a synonym for Beijing. SMIC is a company operating inside China's industrial-policy system. Private firms, state agencies, universities, cloud providers and chipmakers all matter, and they do not always move in perfect coordination.",
       "The central question is therefore more precise: who leads the US China AI race in 2026, and in which part of the stack?",
@@ -18516,6 +18516,7 @@ export const articles: Article[] = [
       url: "https://hai.stanford.edu/ai-index/2026-ai-index-report"
     },
     references: [
+      {"name":"Stanford AI Index 2026","url":"https://hai.stanford.edu/ai-index/2026-ai-index-report"},
       {
         name: "Reuters - Technology and artificial intelligence reporting",
         url: "https://www.reuters.com/technology/artificial-intelligence/"
@@ -28504,17 +28505,17 @@ export const articles: Article[] = [
       "Why do we dream? Explore what neuroscience knows about dreams, REM sleep, memory, emotions, nightmares and the theories behind the dreaming mind.",
     category: "Science",
     date: "2026-09-07",
-    lastUpdated: "2026-09-07",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/why-do-we-dream.jpg",
     coverAlt: "Sleeping person with a glowing brain visualization showing REM sleep and dream science",
     homepageImagePosition: "50% 46%",
     content: [
-      "Every night, the human brain creates worlds that do not exist.",
-      "We see people who may be thousands of kilometers away. We return to places from childhood. We run, fall, fly, argue, escape and sometimes experience events that would be impossible while awake.",
-      "Then we wake up, and much of it disappears within minutes.",
-      "Dreaming is one of the most familiar yet mysterious experiences of human life. Science can now observe what happens in the sleeping brain with remarkable detail, but one fundamental question remains surprisingly difficult: why do we dream?",
-      "For more PRESDA science coverage, read our guides to [anti-aging and longevity science](/articles/anti-aging-can-we-slow-down-human-aging/) and [whether zodiac signs are scientifically proven](/articles/are-zodiac-signs-real-science-has-a-different-answer/).",
+      "How long did you dream last night? What you remember in the morning is a poor measure of the answer.",
+      "The US National Institute of Neurological Disorders and Stroke estimates that people spend about two hours a night dreaming. Much of that experience can disappear from memory.",
+      "Most dreaming occurs during rapid eye movement (REM) sleep. Dreams can also occur during non-REM sleep.",
+      "Identifying when dreams occur still leaves a question open. Do they serve a purpose of their own?",
+      "Compare [sleep paralysis](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) and [sleepwalking](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) to see how movement and awareness can come apart.",
       "## What Is A Dream?",
       "A dream is a sequence of thoughts, images, emotions and sensations experienced during sleep.",
       "Dreams can occur during different stages of sleep, but vivid and elaborate dreaming is strongly associated with rapid eye movement, or REM, sleep.",
@@ -30231,13 +30232,13 @@ export const articles: Article[] = [
   {
     "id": "023",
     "slug": "why-people-trust-ai-like-a-friend",
-    "title": "AI IS BECOMING A FRIEND, NOT JUST A TOOL",
-    "seoTitle": "Why Are People Starting to Trust AI Like a Friend?",
+    "title": "Why some people confide in AI chatbots",
+    "seoTitle": "Why some people confide in AI chatbots",
     "metaDescription": "Why people trust AI like a friend: what research says about AI friendship, chatbot emotional support, self-disclosure, privacy and healthy boundaries.",
     "headlineAccent": "A FRIEND",
     "headlineHighlights": {
-      "red": "A FRIEND",
-      "gold": "AI"
+      "red": "confide",
+      "gold": "AI chatbots"
     },
     "excerpt": "Millions of conversations with AI no longer end when the task is finished. People return to talk, reflect, rehearse, confess and feel heard.",
     "category": "AI",
@@ -30247,8 +30248,8 @@ export const articles: Article[] = [
     "coverAlt": "A person and a friendly robot embracing at sunset, representing AI companionship and emotional support",
     "homepageImagePosition": "38% 50%",
     "content": [
-      "Millions of conversations with AI no longer end when the task is finished. People return after the email is written, the itinerary is planned, or the code error is solved. They talk about relationships, work, fears, decisions, loneliness, money, family tension, ambition, and the things they may hesitate to tell another person.",
-      "That shift is one of the most important human stories in technology right now. The question is no longer only what AI can do. It is why people trust AI enough to keep talking when there is no practical task left to complete.",
+      "If you had a secret to share, whom would you tell first? In a survey covering four countries, about one in five respondents chose a chatbot.",
+      "Choosing a place to confide tells us about the person answering. It cannot tell us whether a system will protect that secret or return the person’s affection.",
       "A major cross-national study published in Technology in Society in August 2026 gives this moment sharper evidence. Genia Kostka and Hui Zhou surveyed 7,027 respondents across Germany, China, South Africa, and the United States and found that more than 35% showed emotional attachment-related behavior toward chatbots. The same study reported that 20.94% selected chatbots as their first choice for sharing secrets.",
       "Those numbers should not be flattened into panic or celebration. They do not mean everyone is falling in love with software, and they do not mean AI companions are harmless. They show something subtler: for a meaningful share of users, talking to AI has crossed from utility into intimacy.",
       "## Why This Is Happening Now",
@@ -30304,7 +30305,7 @@ export const articles: Article[] = [
       "AI self-disclosure"
     ],
     "readingTime": "8 min read",
-    "lastUpdated": "2026-09-01",
+    "lastUpdated": "2026-12-16",
     "faq": [
       {
         "question": "Why do people trust AI like a friend?",
@@ -32888,7 +32889,7 @@ export const articles: Article[] = [
       "Uzbekistan completed a remarkable home Olympiad by defeating Ukraine 2.5-1.5 in the final round and taking Open section gold with 20 match points.",
     category: "Sport",
     date: "2026-09-27",
-    lastUpdated: "2026-10-08",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Sport",
     coverImage: "/articles/uzbekistan-chess-champions-samarkand-2026.png",
     coverAlt:
@@ -32907,7 +32908,7 @@ export const articles: Article[] = [
       "Kasimdzhanov's role also mattered beyond the games themselves. A captain coordinates opening preparation, helps players manage the rhythm of a long event and makes sure the team remains focused when one result can change the entire standings. In an Olympiad, the work around the board is part of the competition.",
       "## FROM 2022 CHAMPIONS TO HOME GOLD",
       "Uzbekistan's first Open Olympiad gold in 2022 announced a new generation of Central Asian chess. That Chennai team showed that the country could challenge the traditional powers through youth development, serious preparation and a collective style. The 2026 victory shows that the earlier title was not an isolated breakthrough.",
-      "The Samarkand squad carried the pressure of being hosts and former champions from Chennai 2022. A home Olympiad brings energy, but it also brings expectations. Every round was watched by supporters who understood that the event was a national sporting moment. Uzbekistan responded by staying near the top throughout the tournament and winning the matches that mattered most late in the schedule.",
+      "The 2½–1½ win over Ukraine gave Uzbekistan its second Open title. The first came in Chennai in 2022, so the team has now won both abroad and at home.",
       "The two titles also belong to different settings. Chennai established Uzbekistan's place among the world's strongest teams. Samarkand allowed that achievement to be celebrated at home, with the country's leading players competing beneath the flags and historic architecture of their own region.",
       "## INDIA TAKES SILVER, GERMANY WINS BRONZE",
       "India took the silver medal after drawing 2-2 with Hungary in the final round. India entered the event as the defending champion from Budapest 2024 and remained in the medal race until the closing games. The draw was enough to secure second place in the final Open standings.",

@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-07",
-  "updatedAt": "2026-09-07",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/why-do-we-dream.jpg",
     "alt": "Persona dormida junto a una visualización luminosa del cerebro que representa el sueño REM y la ciencia de los sueños"
@@ -36,23 +36,23 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Cada noche, el cerebro humano crea mundos que no existen."
+      "text": "¿Cuánto tiempo soñaste anoche? Lo que recuerdas al despertar dice poco sobre la duración de los sueños."
     },
     {
       "type": "paragraph",
-      "text": "Vemos a personas que quizá estén a miles de kilómetros. Regresamos a lugares de la infancia. Corremos, caemos, volamos, discutimos, escapamos y, a veces, vivimos situaciones que serían imposibles estando despiertos."
+      "text": "El Instituto Nacional de Trastornos Neurológicos y Accidentes Cerebrovasculares de Estados Unidos estima que pasamos unas dos horas por noche soñando. Podemos olvidar gran parte de esos sueños."
     },
     {
       "type": "paragraph",
-      "text": "Después despertamos y, en cuestión de minutos, gran parte de todo aquello desaparece."
+      "text": "La mayoría de los sueños ocurren en la fase de movimientos oculares rápidos (REM), aunque también soñamos en las fases no REM."
     },
     {
       "type": "paragraph",
-      "text": "Soñar es una de las experiencias más familiares y, a la vez, más misteriosas de la vida humana. La ciencia ya puede observar con extraordinario detalle lo que ocurre en el cerebro dormido, pero una pregunta fundamental sigue siendo sorprendentemente difícil de responder: ¿por qué soñamos?"
+      "text": "Saber cuándo soñamos deja una pregunta abierta. ¿Cumplen los sueños una función propia?"
     },
     {
       "type": "paragraph",
-      "text": "Para seguir explorando la ciencia en PRESDA, lee nuestras guías sobre [la ciencia del antienvejecimiento y la longevidad](/articles/anti-aging-can-we-slow-down-human-aging/) y [si los signos del zodiaco tienen respaldo científico](/articles/are-zodiac-signs-real-science-has-a-different-answer/)."
+      "text": "La [parálisis del sueño](/articles/sleep-paralysis-when-you-wake-up-but-cannot-move/) y el [sonambulismo](/articles/sleepwalking-neuroscience-nrem-partial-awakening/) ilustran cómo pueden disociarse el movimiento y la conciencia."
     },
     {
       "type": "heading",

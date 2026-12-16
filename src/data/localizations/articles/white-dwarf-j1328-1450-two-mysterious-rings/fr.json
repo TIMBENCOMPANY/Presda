@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-31",
     "terminologyChecked": true
   },
-  "title": "DES ASTRONOMES DÉCOUVRENT UNE ÉTOILE ENTOURÉE DE DEUX ANNEAUX MYSTÉRIEUX",
-  "seoTitle": "J1328−1450 : une naine blanche et deux anneaux de débris",
+  "title": "Deux anneaux de débris autour de la naine blanche J1328−1450",
+  "seoTitle": "Deux anneaux de débris autour de la naine blanche J1328−1450",
   "description": "Deux anneaux gazeux entourent la naine blanche J1328−1450. Découvrez les observations, l’hypothèse des corps survivants et les incertitudes.",
   "excerpt": "Deux anneaux gazeux entourent la naine blanche J1328−1450. Découvrez les observations, l’hypothèse des corps survivants et les incertitudes.",
   "headlineHighlights": {
-    "red": "DEUX ANNEAUX MYSTÉRIEUX",
-    "gold": "ASTRONOMES"
+    "red": "anneaux",
+    "gold": "J1328−1450"
   },
   "keywords": [
     "DEUX ANNEAUX MYSTÉRIEUX",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-31",
-  "updatedAt": "2026-10-31",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/white-dwarf-j1328-1450-two-debris-rings-illustration.webp",
     "alt": "Illustration éditoriale d’une étoile brillante entourée d’anneaux concentriques de débris orangés."
@@ -90,7 +90,7 @@
   ],
   "sources": [
     {
-      "label": "Référence en anglais · ESO: composition and proposed surviving bodies",
+      "label": "ESO, composition des anneaux et hypothèses sur les corps en orbite",
       "url": "https://www.eso.org/public/news/eso2613/"
     },
     {
