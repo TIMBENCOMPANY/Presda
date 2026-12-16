@@ -26,7 +26,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-07",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/syria-turkiye-500mw-electricity-interconnection-2026.jpg",
     "alt": "Illustration générée par IA de travailleurs syriens et turcs près d’un réseau électrique",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les importations dépendent de la programmation, de la maintenance et de l’état du réseau récepteur. Le nombre de foyers bénéficiaires varie avec la consommation, l’industrie, les pertes et la répartition. Convertir 500 MW en un nombre précis de logements sans ces hypothèses serait trompeur. Une capacité nationale accrue ne garantit pas les heures de service de chaque quartier."
+      "text": "Si les importations se maintenaient une heure au niveau initial de 250 MW, la ligne transporterait 250 MWh. À 500 MW pendant la même durée, le transfert doublerait pour atteindre 500 MWh. Pour savoir combien de temps un foyer aura du courant, il faudrait aussi connaître les coupures locales, les pertes du réseau et la demande industrielle. [SANA, mise en service de la liaison électrique](https://sana.sy/en/investment/2365108/) [Ministère turc de l’Énergie · Accord d’exploitation de la ligne Birecik–Alep](https://enerji.gov.tr/haber-detay?id=31998)"
     },
     {
       "type": "heading",

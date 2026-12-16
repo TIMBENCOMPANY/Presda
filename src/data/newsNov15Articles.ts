@@ -3386,7 +3386,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-12-07",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -3409,7 +3409,7 @@ export const newsNov15Articles: Article[] = [
       "## What do 500 MW and 400 kV mean?",
       "The Mediterranean transmission operators’ technical planning document describes the existing Birecik–Aleppo connection as a 400-kilovolt alternating-current overhead line. Voltage is the electrical potential used to move power; megawatts measure the rate of transfer. Neither number is an amount of electricity accumulated over time. That energy would be measured in megawatt-hours or kilowatt-hours. [Med-TSO: Syria–Türkiye interconnection technical planning document](https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf)",
       "### Capacity is not a household supply guarantee",
-      "Available imports change with dispatch, maintenance and the condition of the receiving grid. The number of households that can benefit also depends on consumption, industrial demand, losses and how electricity is allocated. Converting 500 MW into a precise number of homes without those assumptions would give readers a misleading impression of certainty. A national capacity increase cannot establish every neighbourhood’s daily service hours.",
+      "If imports stayed at the initial 250 MW for one hour, 250 MWh would cross the line. At 500 MW for that same hour the transfer would double to 500 MWh. Neither example tells a family how long its lights will stay on. Local outages, network losses and demand from industry all affect the electricity available to homes. [SANA: inauguration, initial imports and targets, 6 December 2026](https://sana.sy/en/investment/2365108/) [Türkiye Ministry of Energy: Birecik–Aleppo line and operating agreement, 6 December 2026](https://enerji.gov.tr/haber-detay?id=31998)",
       "## Why the grid matters to reconstruction",
       "The World Bank’s June 2025 electricity assessment described damaged substations, high losses and shortages of maintenance and spare parts. Reliable power supports water pumping, hospitals, food storage and business activity. More imported electricity can help these services, but it does not automatically repair the local wires, transformers and institutions that determine whether the additional power is usable. [World Bank: US$146 million electricity grant, 25 June 2025](https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development)",
       "A separate US$146 million World Bank grant approved in June 2025 supports Syria’s electricity emergency project, including rehabilitation of transmission lines and substations. It is relevant context, not the stated price of this December 2026 interconnector. Treating the grant as the cost of the inauguration would conflate different financial and project records. [World Bank: US$146 million electricity grant, 25 June 2025](https://www.worldbank.org/en/news/press-release/2025/06/25/syria-world-bank-us-146-million-grant-to-improve-electricity-supply-and-support-sector-development)",
@@ -23699,7 +23699,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-21",
-    "lastUpdated": "2026-11-21",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -23737,7 +23737,7 @@ export const newsNov15Articles: Article[] = [
       "## A world record is a category, not every possible superlative",
       "The two new titles do not mean that the Clock Tower is the tallest building on Earth. Nor do they replace every earlier record associated with its clock faces. They recognise the museum and outdoor observation deck according to their stated categories. Keeping those objects separate makes the news more interesting, because it reveals how many different functions occupy one tower. [Arab News: November 17 recognition announcement](https://www.arabnews.com/saudi-arabia/makkah-clock-tower-earns-2-guinness-world-records-3012487)",
       "PRESDA’s [feature on Shibam’s mud-brick skyscrapers](/articles/shibam-yemen-mud-brick-skyscrapers/) explores a very different tradition of building upward. The comparison is not a height contest: it shows how vertical architecture can express community, technology and place in different settings. Makkah’s record story belongs to that wider conversation while retaining its own precise figures and dates.",
-      "The clearest conclusion is also the strongest: Guinness lists a museum at 426.875 metres and an outdoor observation deck at 560.875 metres, with achievement dates of January 5, 2026. Their November recognition brings attention to a landmark where timekeeping, engineering, education and the experience of a city meet high above the ground."
+      "Subtract the museum’s 426.875 metres from the deck’s 560.875 metres and the difference is exactly 134 metres at the precision Guinness reports. That figure compares the two record heights. A visitor’s route between the two attractions could cover a different distance. [Guinness: highest museum in a building](https://www.guinnessworldrecords.com/world-records/775972-highest-museum-in-a-building) [Guinness: highest outdoor observation deck](https://www.guinnessworldrecords.com/world-records/482083-highest-open-air-observation-deck)"
     ],
     "references": [
       {
@@ -25486,7 +25486,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -25527,7 +25527,7 @@ export const newsNov15Articles: Article[] = [
       "Readers should therefore resist a simple substitution: financial announcements do not settle the assessment of COP31’s diplomatic outcome. Conversely, disagreement in the negotiating rooms does not automatically erase the potential significance of a signed financing instrument. Each claim needs its own evidence, responsible actors and timetable.",
       "## The next test is delivery",
       "The strongest follow-up reporting will move from aggregate promises to named projects and dated milestones. Final investment decisions, procurement, bank disbursement, construction and commissioning offer progressively clearer evidence of implementation. Until those records emerge, the accurate description remains more than $26 billion in reported agreements and investment plans.",
-      "The distinction is not semantic caution for its own sake. A pipeline can influence confidence and policy before it becomes productive infrastructure, but its value will ultimately be measured by what is financed, built and operated. Türkiye’s COP31 announcements establish an ambitious starting point. They do not yet constitute a completed balance sheet of the energy transition."
+      "Take the EBRD’s plan to invest $6 billion over five years in REACT projects. An even split would average $1.2 billion a year. To find out how much money actually reached a project in any given year, a reader would need that project’s disbursement records. The five-year announcement supplies no such annual payment schedule. [EBRD: planned $6 billion for REACT over five years](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-plans-us-usd-6bn-for-turkiyes-react-projects-over-5-years.html)"
     ],
     "references": [
       {
