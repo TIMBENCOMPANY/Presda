@@ -6,6 +6,8 @@ function assessResponse(request, result) {
   const title = (result.title || '').trim()
   if (/^(?:404\b|error 404\b)|page (?:not found|missing|unavailable)|404 error|does not exist|no longer available|introuvable|página no encontrada|غير موجود/i.test(title)) return 'possible-soft-404'
   if (/just a moment|client challenge|waiting room|access denied|verify you are human|robot check|captcha/i.test(title)) return 'check-access'
+  // Some publishers return a challenge document with HTTP 200.
+  if (/^(?:sorry\s*-\s*not allowed|security check|request (?:blocked|rejected)|checking if you.*real person|making sure you.*not a bot)(?:[.!\s|]|$)/i.test(title)) return 'check-access'
   if (result.final) {
     const from = new URL(request), to = new URL(result.final)
     if (from.pathname.length > 16 && /^\/(?:[a-z]{2}\/?)?$/i.test(to.pathname)) return 'check-landing-page'

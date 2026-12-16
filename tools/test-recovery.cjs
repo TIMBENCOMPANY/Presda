@@ -15,6 +15,10 @@ const articleUrl='https://example.org/long-path/to/original-document'
 const classification=result=>report(articleUrl,{status:200,...result}).assessment
 assert.equal(classification({title:'404 - page not found | Example'}),'possible-soft-404')
 assert.equal(classification({title:'Client Challenge'}),'check-access')
+for (const title of ['Sorry - Not Allowed', 'Security Check', 'Request Blocked | IT', 'Request Rejected', 'Checking if you&#39;re a real person...', "Making sure you're not a bot!"]) {
+  assert.equal(classification({title}), 'check-access', title)
+}
+assert.equal(classification({title:'How to request a security check'}),'response-received')
 assert.equal(classification({status:410}),'missing')
 assert.equal(classification({status:403}),'check-access')
 assert.equal(classification({final:'https://example.org/en/'}),'check-landing-page')
@@ -137,3 +141,23 @@ import('../config/content-security-policy.mjs').then(({releasePolicy,nonceRehear
   assert.equal(script,"script-src 'nonce-"+nonce+"' 'strict-dynamic'")
   console.log('PASS metadata, dates, citations, duplicate labels, FAQ, founder, discovery link and ad/CMP release lock')
 }).catch(e=>{console.error(e);process.exitCode=1})
+
+// A real PubMed URL can point at a paper on a completely different topic.
+{
+  const articles = require('../src/data/articles.ts').getPublishedArticles()
+  const translations = require('../src/lib/i18n/registry.ts').publishedTranslations
+  for (const [slug, correct, unrelated] of [
+    ['bill-gates-foundation-impact', '19427959', '19561365'],
+    ['cats-humans-domestication-history', '23525707', '23239602']
+  ]) {
+    const editions = [articles.find(a => a.slug === slug),
+      ...translations.filter(t => t.englishPath === '/articles/' + slug + '/')]
+    assert.equal(editions.length, 4, slug)
+    for (const edition of editions) {
+      const href = 'https://pubmed.ncbi.nlm.nih.gov/' + correct + '/'
+      assert.ok((edition.references || edition.sources).some(r => r.url === href), slug)
+      assert.ok(JSON.stringify(edition.content).includes(href), slug)
+      assert.ok(!JSON.stringify(edition).includes('pubmed.ncbi.nlm.nih.gov/' + unrelated), slug)
+    }
+  }
+}
