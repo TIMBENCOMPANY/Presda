@@ -10652,7 +10652,7 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "665",
     "slug": "battle-three-kings-morocco-portugal-1578",
-    "title": "The Battle of the Three Kings: Morocco and Portugal’s Destiny",
+    "title": "The Battle of the Three Kings and Portugal’s Succession Crisis",
     "seoTitle": "Battle of the Three Kings: Morocco and Portugal in 1578",
     "seoTitleAbsolute": true,
     "metaDescription": "Why the battle of 4 August 1578 killed three rulers, secured a Moroccan succession and left Portugal facing a dynastic crisis and the Iberian Union.",
@@ -10660,15 +10660,15 @@ export const newsNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-30",
-    "lastUpdated": "2026-11-30",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/battle-three-kings-morocco-portugal-1578.jpg",
     "coverAlt": "AI historical illustration of imagined Moroccan and Portuguese forces near a river",
     "headlineHighlights": {
-      "red": "Three Kings",
-      "gold": "Portugal’s Destiny"
+      "red": "Battle of the Three Kings",
+      "gold": "Succession Crisis"
     },
     "tags": [
       "Battle of the Three Kings",
@@ -23842,22 +23842,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "555",
     "slug": "bali-ganesha-synthetic-rattan-sculpture-world-record",
-    "title": "BALI’S 50-FOOT GANESHA SCULPTURE: THE RECORD STORY AND THE CRAFT BEHIND IT",
+    "title": "Bali’s Ganesha Sculpture and Its Conflicting Height Estimates",
     "seoTitle": "Bali’s Ganesha sculpture: the synthetic-rattan record explained",
     "metaDescription": "Bali’s Ganesha sculpture has drawn attention for a reported synthetic-rattan record. Explore the craft, cultural context, dates and differing height descriptions.",
     "excerpt": "Bali’s Ganesha sculpture has drawn attention for a reported synthetic-rattan record. Explore the craft, cultural context, dates and differing height descriptions.",
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-21",
-    "lastUpdated": "2026-11-21",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/bali-ganesha-synthetic-rattan-sculpture-world-record.jpg",
     "coverAlt": "Supplied original illustration of a monumental stone-like Ganesha, not documentary photography of Alas Harum’s reported synthetic-rattan sculpture",
     "headlineHighlights": {
-      "red": "BALI’S",
-      "gold": "GANESHA SCULPTURE"
+      "red": "Bali",
+      "gold": "Ganesha Sculpture"
     },
     "tags": [
       "Bali",

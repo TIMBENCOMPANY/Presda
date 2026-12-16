@@ -3,22 +3,22 @@ export const newsOct24BatchArticles: Article[] = [
   {
     "id": "324",
     "slug": "bangka-slow-loris-rediscovered-conservation",
-    "title": "Venomous Primate Rediscovered After Nearly a Century",
+    "title": "How Local Rescuers Helped Document the Bangka Slow Loris",
     "seoTitle": "Bangka Slow Loris Rediscovery: Venom and Conservation",
     "metaDescription": "Bangka's slow loris survives: a new study documents more than 90 rescues. Explore its venom, habitat threats and why lost to science never meant extinct.",
     "excerpt": "Bangka's slow loris survives: a new study documents more than 90 rescues. Explore its venom, habitat threats and why lost to science never meant extinct.",
     "category": "Science",
     "schemaType": "NewsArticle",
     "date": "2026-10-24",
-    "lastUpdated": "2026-10-24",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
     "coverImage": "/articles/news-oct24-batch-loris-hero.png",
     "coverAlt": "AI-generated editorial illustration of a slow loris among tropical foliage",
     "headlineHighlights": {
-      "red": "Venomous Primate",
-      "gold": "Nearly a Century"
+      "red": "Local Rescuers",
+      "gold": "Bangka Slow Loris"
     },
     "tags": [
       "Bangka slow loris",
