@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-16",
+  "publicationInstruction": "User supplied these five images and explicitly instructed their use in the five new PRESDA articles.",
+  "additionalAttestation": {
+    "question": "For these five new images, do you hold publication rights, and are they AI-generated or AI-assisted editorial illustrations?",
+    "answer": "I hold publication rights; all five are AI-assisted editorial illustrations"
+  },
+  "creator": "Not independently established. No creator or licence URL asserted.",
+  "images": [
+    {
+      "id": "768",
+      "slug": "lionel-messi-third-consecutive-mls-mvp-2026",
+      "image": "/articles/lionel-messi-third-consecutive-mls-mvp-2026.jpg",
+      "original": "fc66c1f8-46eb-4f40-9e09-d6567d8d7153/1000100727.jpg",
+      "originalAttachmentSha256": "983b98dc4e7fa00e079ede89bda9e3688917e37c0590602081c0af2ae9f3d238",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 97073,
+      "sourceSha256": "983b98dc4e7fa00e079ede89bda9e3688917e37c0590602081c0af2ae9f3d238",
+      "sha256": "983b98dc4e7fa00e079ede89bda9e3688917e37c0590602081c0af2ae9f3d238",
+      "words": [
+        698,
+        585,
+        491,
+        561
+      ],
+      "attachmentRoot": "0307136d-198b-4c48-862e-de0157a05fc2",
+      "disclosure": "AI-assisted editorial illustration; not a documentary record of a specific event or location."
+    },
+    {
+      "id": "769",
+      "slug": "g20-miami-2026-trump-erdogan-xi-doral-declaration",
+      "image": "/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration.jpg",
+      "original": "f8cf42d7-5966-4512-bbb3-17711daac915/1000100720.png",
+      "originalAttachmentSha256": "5d845d8d9876f0c52c464c600c020b72d2fe1b2c8d3031aabe78522ba20d6dbe",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 86980,
+      "sourceSha256": "5d845d8d9876f0c52c464c600c020b72d2fe1b2c8d3031aabe78522ba20d6dbe",
+      "sha256": "5d845d8d9876f0c52c464c600c020b72d2fe1b2c8d3031aabe78522ba20d6dbe",
+      "words": [
+        701,
+        619,
+        497,
+        565
+      ],
+      "attachmentRoot": "0307136d-198b-4c48-862e-de0157a05fc2",
+      "disclosure": "AI-assisted editorial illustration; not a documentary record of a specific event or location."
+    },
+    {
+      "id": "770",
+      "slug": "mount-fuji-hoei-eruption-1707-japan-history",
+      "image": "/articles/mount-fuji-hoei-eruption-1707-japan-history.jpg",
+      "original": "557715cf-2930-4895-8322-446f1d4a15b6/1000100724.png",
+      "originalAttachmentSha256": "3738a4128a9d8ecf2a0057bc6e18c522a561ae5760dccec5a9bd8d02f916c915",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 125469,
+      "sourceSha256": "3738a4128a9d8ecf2a0057bc6e18c522a561ae5760dccec5a9bd8d02f916c915",
+      "sha256": "3738a4128a9d8ecf2a0057bc6e18c522a561ae5760dccec5a9bd8d02f916c915",
+      "words": [
+        712,
+        601,
+        501,
+        572
+      ],
+      "attachmentRoot": "0307136d-198b-4c48-862e-de0157a05fc2",
+      "disclosure": "AI-assisted editorial illustration; not a documentary record of a specific event or location."
+    },
+    {
+      "id": "771",
+      "slug": "bangladesh-1971-liberation-war-birth-nation",
+      "image": "/articles/bangladesh-1971-liberation-war-birth-nation.jpg",
+      "original": "bf327396-6a5c-4fa0-853c-c8cda7a0a308/1000100725.png",
+      "originalAttachmentSha256": "aab5dadc57b270dccc46bc3fe8c8929d552291cf5ba6a0d8791fcb0955630dbb",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 135413,
+      "sourceSha256": "aab5dadc57b270dccc46bc3fe8c8929d552291cf5ba6a0d8791fcb0955630dbb",
+      "sha256": "aab5dadc57b270dccc46bc3fe8c8929d552291cf5ba6a0d8791fcb0955630dbb",
+      "words": [
+        823,
+        695,
+        563,
+        668
+      ],
+      "attachmentRoot": "0307136d-198b-4c48-862e-de0157a05fc2",
+      "disclosure": "AI-assisted editorial illustration; not a documentary record of a specific event or location."
+    },
+    {
+      "id": "772",
+      "slug": "high-risk-prisons-violence-isolation-human-rights",
+      "image": "/articles/high-risk-prisons-violence-isolation-human-rights.jpg",
+      "original": "81378f71-786c-4fa4-b842-a1030de99037/1000100728.png",
+      "originalAttachmentSha256": "e84b0cd8115ecbf51daaa38ae1057c6d9b2767ec588d52f31a49f8c9bb3ed45b",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 151028,
+      "sourceSha256": "e84b0cd8115ecbf51daaa38ae1057c6d9b2767ec588d52f31a49f8c9bb3ed45b",
+      "sha256": "e84b0cd8115ecbf51daaa38ae1057c6d9b2767ec588d52f31a49f8c9bb3ed45b",
+      "words": [
+        806,
+        671,
+        578,
+        634
+      ],
+      "attachmentRoot": "0307136d-198b-4c48-862e-de0157a05fc2",
+      "disclosure": "AI-assisted editorial illustration; not a documentary record of a specific event or location."
+    }
+  ]
+}

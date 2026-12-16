@@ -1,0 +1,170 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/mount-fuji-hoei-eruption-1707-japan-history/",
+  "path": "/es/articles/mount-fuji-hoei-eruption-1707-japan-history/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-16",
+    "terminologyChecked": true
+  },
+  "title": "Monte Fuji: la erupción que sacudió Japón",
+  "seoTitle": "Monte Fuji: la erupción Hōei de 1707 y sus consecuencias",
+  "seoTitleAbsolute": true,
+  "description": "Ceniza hacia Edo, campos sepultados e inundaciones: la erupción del 16 de diciembre de 1707 explicada con documentos históricos y geología.",
+  "excerpt": "Ceniza hacia Edo, campos sepultados e inundaciones: la erupción del 16 de diciembre de 1707 explicada con documentos históricos y geología.",
+  "headlineHighlights": {
+    "red": "Monte Fuji",
+    "gold": "erupción"
+  },
+  "keywords": [
+    "Monte Fuji",
+    "erupción"
+  ],
+  "searchIntent": "Ceniza hacia Edo, campos sepultados e inundaciones: la erupción del 16 de diciembre de 1707 explicada con documentos históricos y geología.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-16",
+  "updatedAt": "2026-12-16",
+  "image": {
+    "src": "/articles/mount-fuji-hoei-eruption-1707-japan-history.jpg",
+    "alt": "Ilustración histórica asistida por IA del Fuji en erupción junto a una aldea imaginada de la época Edo",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El 16 de diciembre de 1707, el monte Fuji entró en erupción por su flanco sureste. La erupción Hōei dispersó materiales hacia el este de Japón y dejó un cráter visible. Su legado no se limita a una explosión espectacular: los depósitos alteraron la agricultura y contribuyeron a inundaciones posteriores. Las reconstrucciones japonesas sitúan el final de la actividad principal a comienzos de enero de 1708, antes de que terminaran sus consecuencias sociales. [Fuente · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Fuente · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "El volcán tras la silueta familiar"
+    },
+    {
+      "type": "paragraph",
+      "text": "Fuji es un estratovolcán formado por actividad repetida, no por un solo episodio. La UNESCO describe la cumbre de 3.776 metros como un paisaje cultural de peregrinación, prácticas religiosas y representación artística. Su inscripción de 2013 reconoce ese patrimonio cultural, no el fin de la actividad geológica. La silueta simétrica puede ocultar la diversidad de erupciones de cumbre y de flanco de su historia. [Fuente · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[DEC16_FEATURES_770]]",
+      "caption": "La erupción Hōei en contexto",
+      "headings": [
+        "Dato",
+        "Hallazgo histórico"
+      ],
+      "rows": [
+        [
+          "Inicio",
+          "16 de diciembre de 1707"
+        ],
+        [
+          "Secuencia",
+          "Final a comienzos de enero de 1708 según reconstrucciones japonesas"
+        ],
+        [
+          "Bocas",
+          "Flanco sureste, cráteres Hōei"
+        ],
+        [
+          "Peligros",
+          "Caída de tefra, campos sepultados e inundaciones posteriores"
+        ]
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "¿Qué ocurrió en diciembre de 1707?"
+    },
+    {
+      "type": "paragraph",
+      "text": "La erupción abrió nuevas bocas en la ladera sureste, no solo en el cráter de la cumbre. Los documentos y depósitos conservados permiten reconstruir varias fases. A la piedra pómez inicial siguieron escorias más oscuras y cenizas, con intensidad variable. La síntesis de Naomichi Miyaji describe una reactivación vigorosa a finales de diciembre y el cese la mañana del 1 de enero. No fue una columna uniforme e ininterrumpida. [Fuente · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Fuente · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El episodio conserva documentos y capas geológicas que pueden contrastarse. Un diario permite fechar la llegada de ceniza a una localidad; tamaño de grano, composición y espesor ayudan a identificar materiales y dispersión. Ningún registro es completo: los testigos describen lo observable y los depósitos pueden erosionarse o alterarse. Compararlos ofrece una cronología más sólida que un relato espectacular aislado. [Fuente · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Fuente · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "La caída de ceniza como centro del desastre"
+    },
+    {
+      "type": "paragraph",
+      "text": "El episodio produjo grandes cantidades de tefra, término colectivo para los fragmentos volcánicos. La reconstrucción de Miyaji no registra coladas de lava ni flujos piroclásticos en esta erupción concreta. El peligro principal fue el material que caía y se acumulaba a sotavento. La ceniza son fragmentos de roca y vidrio volcánico, no residuos de madera quemada. Los depósitos llegaron a la región de Edo, hoy Tokio. [Fuente · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf) [Fuente · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html)"
+    },
+    {
+      "type": "heading",
+      "text": "El desastre después de la erupción"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los campos sepultados desencadenaron una crisis alimentaria. La investigación histórica describe muertes por hambre posteriores, incluso donde no se documentan fallecimientos directos por la caída de ceniza. Los materiales arrastrados hacia los cauces contribuyeron a inundaciones repetidas en la cuenca del Sakawa. Pérdidas agrícolas, dificultades de transporte y gestión de depósitos condicionaron la recuperación. Un balance inmediato no mide todos esos efectos en cadena. [Fuente · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf) [Fuente · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html)"
+    },
+    {
+      "type": "heading",
+      "text": "Terremotos, cronología e incertidumbre"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un gran terremoto Hōei ocurrió el 28 de octubre de 1707, semanas antes de la erupción. La secuencia interesa al estudio de interacciones entre tensiones tectónicas y sistemas volcánicos. No convierte cualquier terremoto en una señal fiable de erupción ni permite una cuenta atrás a partir de un largo intervalo tranquilo. Cronología y mecanismos propuestos son cuestiones distintas: 1707 no es un pronóstico actual. [Fuente · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Fuente · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Por qué sigue importando esta historia"
+    },
+    {
+      "type": "paragraph",
+      "text": "La planificación japonesa estudia erupciones pasadas para explorar posibles efectos de la ceniza en comunidades muy conectadas. Un escenario prepara, no anuncia una erupción inminente. La historia Hōei reúne depósitos, archivos y cambios en los medios de vida. Recuerda que un paisaje cultural admirado es también un sistema geológico. Reconocer su valor artístico y espiritual es compatible con comprender sus riesgos mediante pruebas. [Fuente · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Fuente · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html) [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Para los procesos físicos generales, lee [cómo se producen terremotos, volcanes y tsunamis](/articles/natural-disasters-earthquakes-volcanoes-tsunamis/)."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Fuente · www.data.jma.go.jp",
+      "url": "https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html"
+    },
+    {
+      "label": "Fuente · www.jma.go.jp",
+      "url": "https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf"
+    },
+    {
+      "label": "Fuente · www.airies.or.jp",
+      "url": "https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf"
+    },
+    {
+      "label": "Fuente · www.bousai.go.jp",
+      "url": "https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html"
+    },
+    {
+      "label": "Fuente · whc.unesco.org",
+      "url": "https://whc.unesco.org/en/list/1418/"
+    },
+    {
+      "label": "Fuente · www.fujisan-kouhai.metro.tokyo.lg.jp",
+      "url": "https://www.fujisan-kouhai.metro.tokyo.lg.jp/en/fuji-eruption_en/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿Cuándo comenzó la erupción?",
+      "answer": "El 16 de diciembre de 1707 en el flanco sureste del Fuji."
+    },
+    {
+      "question": "¿Fue principalmente un desastre de lava?",
+      "answer": "No. Dominaron la caída de fragmentos volcánicos y la ceniza."
+    },
+    {
+      "question": "¿Terminaron las consecuencias con la erupción?",
+      "answer": "No. Persistieron problemas agrícolas, hambre e inundaciones relacionadas con sedimentos."
+    },
+    {
+      "question": "¿Este relato predice una erupción inminente?",
+      "answer": "No. Ayuda a preparar escenarios, pero no proporciona una fecha actual."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

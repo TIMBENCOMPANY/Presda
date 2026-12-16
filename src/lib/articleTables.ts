@@ -8,6 +8,150 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[DEC16_FEATURES_768]]": {
+    "caption": "Verified 2026 regular-season and voting figures",
+    "headers": [
+      "Measure",
+      "Official MLS record"
+    ],
+    "rows": [
+      [
+        "Award",
+        "Third MVP, after 2024 and 2025"
+      ],
+      [
+        "Production",
+        "26 goals and 17 assists"
+      ],
+      [
+        "Appearances",
+        "31 regular-season matches"
+      ],
+      [
+        "Voting",
+        "79.11% combined weighted share"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC16_FEATURES_769]]": {
+    "caption": "What is established in the public record",
+    "headers": [
+      "Item",
+      "Verified scope"
+    ],
+    "rows": [
+      [
+        "Summit",
+        "December 14–15, 2026, Doral near Miami"
+      ],
+      [
+        "Declaration",
+        "Published December 15; Brazil withheld endorsement"
+      ],
+      [
+        "Bilateral talks",
+        "Xi–Trump dinner and Erdoğan–Trump meeting documented"
+      ],
+      [
+        "Membership",
+        "19 countries plus the EU and AU"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC16_FEATURES_770]]": {
+    "caption": "The Hōei eruption in context",
+    "headers": [
+      "Evidence",
+      "Historical finding"
+    ],
+    "rows": [
+      [
+        "Start",
+        "December 16, 1707"
+      ],
+      [
+        "Main sequence",
+        "Japanese reconstructions end it in early January 1708"
+      ],
+      [
+        "Vent location",
+        "Southeastern flank, the Hōei craters"
+      ],
+      [
+        "Main hazards",
+        "Tephra fall, buried farmland and later sediment flooding"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC16_FEATURES_771]]": {
+    "caption": "Key dates and distinct meanings",
+    "headers": [
+      "Milestone",
+      "Historical significance"
+    ],
+    "rows": [
+      [
+        "Election",
+        "Awami League won the 1970 parliamentary majority"
+      ],
+      [
+        "March 7",
+        "Mujib’s landmark speech in Dhaka"
+      ],
+      [
+        "March 26",
+        "Independence declaration and liberation-war chronology"
+      ],
+      [
+        "December 16",
+        "Pakistani surrender in Dhaka; Victory Day"
+      ],
+      [
+        "Displacement",
+        "About 10 million refugees fled to India, according to UNHCR"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC16_FEATURES_772]]": {
+    "caption": "Four cases, different evidence",
+    "headers": [
+      "Case",
+      "What the record concerns"
+    ],
+    "rows": [
+      [
+        "Litoral",
+        "118 deaths in the September 28, 2021 incident"
+      ],
+      [
+        "Saydnaya",
+        "Amnesty’s estimate for executions in September 2011–December 2015"
+      ],
+      [
+        "CECOT",
+        "Government security policy and a 2025 investigation of treatment"
+      ],
+      [
+        "Alcatraz",
+        "The 1934–1963 federal prison era, not a current violence ranking"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[DEC15_EVERGREEN_763]]": {
     "caption": "Key milestones",
     "headers": [

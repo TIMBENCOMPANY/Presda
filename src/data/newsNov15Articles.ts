@@ -1,6 +1,487 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "768",
+    "slug": "lionel-messi-third-consecutive-mls-mvp-2026",
+    "title": "Lionel Messi Makes History With Third Consecutive MLS MVP Award",
+    "seoTitle": "Messi Wins Third Consecutive MLS MVP Award in 2026",
+    "seoTitleAbsolute": true,
+    "metaDescription": "MLS confirms Messi’s third straight MVP: the 2026 vote, 26 goals, 17 assists and the distinction between individual awards and team titles.",
+    "excerpt": "MLS confirms Messi’s third straight MVP: the 2026 vote, 26 goals, 17 assists and the distinction between individual awards and team titles.",
+    "category": "Sport",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/lionel-messi-third-consecutive-mls-mvp-2026.jpg",
+    "coverAlt": "AI-assisted editorial illustration of Lionel Messi holding an MLS MVP trophy at Inter Miami",
+    "headlineHighlights": {
+      "red": "Lionel Messi",
+      "gold": "Third Consecutive"
+    },
+    "tags": [
+      "Lionel Messi",
+      "Sport"
+    ],
+    "content": [
+      "Lionel Messi has become the first three-time winner of the Landon Donovan MLS Most Valuable Player award, taking the honor in three consecutive seasons. Major League Soccer announced the 2026 result on December 15, adding a new league record to the Inter Miami forward’s achievements. His awards now cover 2024, 2025 and 2026. The distinction is specific: this is the league’s regular-season MVP, not the MLS Cup final’s individual award, a fan popularity contest or a prize for his entire international career. [MLS: official 2026 MVP announcement and voting results](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp)",
+      "## The numbers behind the 2026 award",
+      "MLS credited Messi with 26 goals and 17 assists in 31 regular-season appearances, a combined 43 direct goal contributions under the league’s statistical definitions. He also won the 2026 Golden Boot, awarded to the leading goalscorer. Scoring and creating are distinct contributions: the goal tally captures finishing, while the assist count records credited involvement in a teammate’s goal. They should be read together without treating every assist as the same kind of pass or comparing provider totals without checking their definitions. [MLS: official 2026 MVP announcement and voting results](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [MLS: official 2026 Golden Boot announcement](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi)",
+      "[[DEC16_FEATURES_768]]",
+      "The Golden Boot and MVP answer different questions. One follows the scoring competition; the other reflects an assessment of overall regular-season value through an organized ballot. Messi’s success in both categories means his finishing led the league and his wider performance persuaded the voting groups. It does not mean the two trophies are automatically linked. A player can lead a scoring table without winning MVP, and an MVP need not be the leading scorer. Keeping those categories separate makes the achievement clearer. [MLS: official 2026 Golden Boot announcement](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi) [MLS: 2026 year-end award voting rules](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)",
+      "## How the vote worked",
+      "The league’s published 2026 voting rules gave equal weight to three groups: active MLS players, club technical staff and media members. Each group accounted for approximately one third of the final result. Messi received 81.58% of the media vote, 78.33% of the player vote and 77.42% of the club vote, producing a combined 79.11%. Nashville’s Hany Mukhtar finished second with 10.93%. These are weighted voting shares, not the percentage of all MLS supporters who selected Messi. [MLS: official 2026 MVP announcement and voting results](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [MLS: 2026 year-end award voting rules](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)",
+      "The breadth of the result matters because the groups approach the game from different positions. Players face opponents on the field, technical staff evaluate performance within team structures, and media members follow the competition. Agreement across all three strengthens the evidence of a decisive ballot. It remains an award decided by voters, however, rather than a mathematical proof that one player is superior in every role. The published breakdown is more informative than an unsupported claim that everyone agreed. [MLS: official 2026 MVP announcement and voting results](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [MLS: 2026 year-end award voting rules](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)",
+      "## Three seasons, not one repeated statistic",
+      "His three MVP seasons also show why continuity does not mean identical production. MLS’s own 2024 summary records 20 goals and 16 assists in 19 regular-season appearances, while the 2026 figures cover 31 appearances. Availability changes the opportunities a player has to influence a season. Those totals cannot alone establish a like-for-like measure of performance per minute or account for the strength of teammates and opponents. What the award sequence does establish is repeated recognition within the league’s annual assessment, across three separate campaigns. [MLS: official 2026 MVP announcement and voting results](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [MLS: 2024 regular-season goals and assists record](https://www.youtube.com/watch?v=Fu-lW1albZY)",
+      "## Individual recognition within a team competition",
+      "Inter Miami finished the 2026 regular season with 60 points from 16 wins, 12 draws and six defeats. The league described that as the third-highest points total across MLS. This gives a team context for Messi’s production without turning the regular-season award into a claim that Miami won the 2026 championship. MLS separates the regular season from its playoffs. Individual output, league standings and the eventual cup winner are related parts of a season, but they are not interchangeable measures of success. [MLS: official 2026 MVP announcement and voting results](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp)",
+      "Messi’s arrival in July 2023 connected an already global career with a club still building its MLS identity. Three successive regular-season MVP awards show that his influence has extended beyond the immediate attention of that signing. Assessing its longer legacy will require more than trophy counts: team development and sustained sporting results also matter. For now, the strongest conclusion is the documented one: a first three-time MLS MVP winner, with all three awards earned consecutively and the 2026 decision supported by a clear published vote. [Inter Miami: club history and July 15, 2023 signing announcement](https://www.intermiamicf.com/club/about)",
+      "For his separate announced appearance in Argentina, read [Messi and Carlos Tevez’s farewell match](/articles/lionel-messi-carlos-tevez-farewell-match-bombonera-2026/)."
+    ],
+    "references": [
+      {
+        "name": "MLS: official 2026 MVP announcement and voting results",
+        "url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp"
+      },
+      {
+        "name": "MLS: official 2026 Golden Boot announcement",
+        "url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi"
+      },
+      {
+        "name": "MLS: 2026 year-end award voting rules",
+        "url": "https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards"
+      },
+      {
+        "name": "MLS: 2024 regular-season goals and assists record",
+        "url": "https://www.youtube.com/watch?v=Fu-lW1albZY"
+      },
+      {
+        "name": "Inter Miami: club history and July 15, 2023 signing announcement",
+        "url": "https://www.intermiamicf.com/club/about"
+      }
+    ],
+    "relatedSlugs": [
+      "lionel-messi-carlos-tevez-farewell-match-bombonera-2026"
+    ],
+    "faq": [
+      {
+        "question": "When was the award announced?",
+        "answer": "MLS announced the 2026 MVP on December 15, 2026."
+      },
+      {
+        "question": "Who votes for MLS MVP?",
+        "answer": "Active players, club technical staff and media members, with equal group weight."
+      },
+      {
+        "question": "Is MVP the same as the Golden Boot?",
+        "answer": "No. MVP is voted on; the Golden Boot recognizes the scoring leader."
+      },
+      {
+        "question": "Which seasons make up Messi’s MVP sequence?",
+        "answer": "The three consecutive awards cover 2024, 2025 and 2026."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "769",
+    "slug": "g20-miami-2026-trump-erdogan-xi-doral-declaration",
+    "title": "G20 Miami 2026: Trump, Erdoğan and Xi at a Divided Summit",
+    "seoTitle": "G20 Miami 2026: Trump, Erdoğan, Xi and the Doral Declaration",
+    "seoTitleAbsolute": true,
+    "metaDescription": "What the Miami G20 produced: the Doral Declaration, Trump’s meetings with Erdoğan and Xi, Brazil’s rejection and the limits of the published commitments.",
+    "excerpt": "What the Miami G20 produced: the Doral Declaration, Trump’s meetings with Erdoğan and Xi, Brazil’s rejection and the limits of the published commitments.",
+    "category": "World",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration.jpg",
+    "coverAlt": "AI-assisted editorial illustration of Erdoğan, Trump and Xi with national flags and a Miami backdrop",
+    "headlineHighlights": {
+      "red": "G20 Miami 2026",
+      "gold": "Divided Summit"
+    },
+    "tags": [
+      "G20 Miami 2026",
+      "World"
+    ],
+    "content": [
+      "The G20 summit in the Miami area on December 14–15, 2026 brought Donald Trump, Recep Tayyip Erdoğan and Xi Jinping into a shared diplomatic setting, but their presence did not erase disagreements over the international economic agenda. Hosted at Trump National Doral Miami, the meeting combined sessions on growth, innovation and energy with bilateral diplomacy. The United States published the Doral Declaration on December 15. Brazil’s refusal to endorse it is essential to understanding the outcome: a concluding document was released, but it did not represent agreement by every G20 member. [White House: Doral Declaration, December 15, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [European Council: G20 summit results, December 14–15, 2026](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/) [Brazilian Foreign Ministry statement via Agência Gov: refusal to endorse](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos)",
+      "## What the summit produced",
+      "The declaration emphasized economic growth, regulatory modernization, energy supply, innovation and trade. The European Council’s account also described discussions of artificial intelligence and the opportunities that emerging technologies could offer productivity and development. Such language records political priorities and intentions. It is not, by itself, a tariff schedule, an enforceable international AI code or a funded project. The practical test will be whether governments translate the stated objectives into national decisions, coordinated measures and identifiable implementation. [White House: Doral Declaration, December 15, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [European Council: G20 summit results, December 14–15, 2026](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/)",
+      "[[DEC16_FEATURES_769]]",
+      "The G20’s strength is its ability to convene economies with different political systems, development needs and policy preferences. That same diversity makes common language difficult to negotiate. A communiqué can identify areas for cooperation while leaving substantial differences unresolved. Reading the Miami outcome therefore requires attention to who supported the text, what it actually contains and what remains outside it, rather than treating the existence of a declaration as evidence that the underlying disputes disappeared. [White House: Doral Declaration, December 15, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [European Council: G20 summit results, December 14–15, 2026](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/)",
+      "## Trump and Xi: contact without a blank cheque",
+      "China’s Foreign Ministry said Xi attended a dinner hosted by Trump at Doral on the evening of December 15, local time. Its readout described exchanges on China-US relations and shared concerns, and presented the meeting as a positive contribution to the relationship. This is Beijing’s account of the conversation. It confirms a diplomatic encounter, but should not be expanded into an undisclosed trade settlement or a claim that all points of friction were resolved. Any specific concession requires its own public evidence. [Chinese Foreign Ministry: Xi–Trump dinner readout](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html)",
+      "## Erdoğan’s bilateral agenda",
+      "Türkiye’s presidency confirmed Erdoğan’s participation in the summit. A separate Turkish communications readout published on December 15 described his meeting with Trump on the sidelines. It identified trade, energy, investment and defence cooperation among the subjects discussed. Erdoğan welcomed the course of dialogue on Türkiye’s return to the F-35 programme, according to that account. A discussion about a possible return is not confirmation that reinstatement has occurred. The statement records Türkiye’s position and the issues raised, not a completed procurement arrangement. [Turkish presidency: Erdoğan at the G20 summit](https://www.tccb.gov.tr/haberler/410/168330/g20-liderler-zirvesi-abd-de-basladi) [Turkish Directorate of Communications: Erdoğan–Trump meeting](https://www.iletisim.gov.tr/englIsh/haberler/detay/president-erdogan-meets-with-president-trump-of-the-u.s-15-12-26)",
+      "## Brazil’s rejection changes the reading of the declaration",
+      "Brazil’s Foreign Ministry said it did not recognize the document released by the US presidency as a G20 leaders’ declaration. Its objections included the omission of climate change, energy transition and sustainable-development priorities, as well as South Africa’s exclusion from the year’s work. The published White House endorsement list does not include Brazil or South Africa. These points should be attributed precisely: Brazil attended the summit but withheld its endorsement, whereas South Africa’s absence was a separate dispute over participation. [Brazilian Foreign Ministry statement via Agência Gov: refusal to endorse](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos) [Agência Brasil: published endorsement list and Brazil’s response](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca)",
+      "## Who the G20 represents",
+      "The forum comprises 19 countries plus the European Union and the African Union; the AU joined as a permanent member in 2023. Its name therefore should not be read as a literal count of twenty individual countries. Nor does the absence of a delegation automatically erase a country’s membership. The United Kingdom follows the United States as host in 2027, according to Canada’s official G20 overview. A rotating presidency influences the agenda, while negotiations involve members whose interests extend beyond a single host’s priorities. [African Union: G20 membership, accession and participation](https://au.int/en/newsevents/20261214/african-union-g20-leaders-summit) [Government of Canada: G20 and rotating hosts](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng)",
+      "Miami’s lasting significance will depend on follow-through. Public texts can be assessed for commitments, participation and omissions; later decisions will show which ambitions become policy. The summit demonstrated continuing demand for high-level contact between major economies, alongside sharp disagreement over what international cooperation should prioritize. Trump, Erdoğan and Xi were visible participants in that process. The outcome is best understood through the published records and the differing positions of governments, rather than the prominence of a photograph or the host’s assessment of success. [White House: Doral Declaration, December 15, 2026](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [European Council: G20 summit results, December 14–15, 2026](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/) [Brazilian Foreign Ministry statement via Agência Gov: refusal to endorse](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos)",
+      "For another case where announcements and implementation require separate scrutiny, explore [Türkiye’s COP31 investment plans](/articles/turkiye-cop31-26-billion-investment-deals-plans/)."
+    ],
+    "references": [
+      {
+        "name": "White House: Doral Declaration, December 15, 2026",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+      },
+      {
+        "name": "European Council: G20 summit results, December 14–15, 2026",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      },
+      {
+        "name": "Brazilian Foreign Ministry statement via Agência Gov: refusal to endorse",
+        "url": "https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos"
+      },
+      {
+        "name": "Chinese Foreign Ministry: Xi–Trump dinner readout",
+        "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html"
+      },
+      {
+        "name": "Turkish presidency: Erdoğan at the G20 summit",
+        "url": "https://www.tccb.gov.tr/haberler/410/168330/g20-liderler-zirvesi-abd-de-basladi"
+      },
+      {
+        "name": "Turkish Directorate of Communications: Erdoğan–Trump meeting",
+        "url": "https://www.iletisim.gov.tr/englIsh/haberler/detay/president-erdogan-meets-with-president-trump-of-the-u.s-15-12-26"
+      },
+      {
+        "name": "Agência Brasil: published endorsement list and Brazil’s response",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"
+      },
+      {
+        "name": "African Union: G20 membership, accession and participation",
+        "url": "https://au.int/en/newsevents/20261214/african-union-g20-leaders-summit"
+      },
+      {
+        "name": "Government of Canada: G20 and rotating hosts",
+        "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng"
+      }
+    ],
+    "relatedSlugs": [
+      "turkiye-cop31-26-billion-investment-deals-plans"
+    ],
+    "faq": [
+      {
+        "question": "When and where was the summit?",
+        "answer": "December 14–15, 2026 at Trump National Doral Miami, in the Miami area."
+      },
+      {
+        "question": "Did every member endorse the Doral Declaration?",
+        "answer": "No. Brazil said it did not recognize the US-published text as a G20 leaders’ declaration."
+      },
+      {
+        "question": "Did the Erdoğan meeting confirm an F-35 return?",
+        "answer": "No. The Turkish account described dialogue, not completed reinstatement."
+      },
+      {
+        "question": "Does the declaration itself create binding national policies?",
+        "answer": "It records political commitments and priorities; implementation requires further decisions."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "770",
+    "slug": "mount-fuji-hoei-eruption-1707-japan-history",
+    "title": "Mount Fuji: The Volcanic Eruption That Shook Japan",
+    "seoTitle": "Mount Fuji’s 1707 Hōei Eruption: Ashfall and Lasting Impact",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How Fuji’s December 16, 1707 eruption spread ash toward Edo, disrupted farming and caused lasting hardship, reconstructed through historical and geological evidence.",
+    "excerpt": "How Fuji’s December 16, 1707 eruption spread ash toward Edo, disrupted farming and caused lasting hardship, reconstructed through historical and geological evidence.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/mount-fuji-hoei-eruption-1707-japan-history.jpg",
+    "coverAlt": "AI-assisted historical illustration of Mount Fuji erupting beside an imagined Edo-period village",
+    "headlineHighlights": {
+      "red": "Mount Fuji",
+      "gold": "Volcanic Eruption"
+    },
+    "tags": [
+      "Mount Fuji",
+      "History"
+    ],
+    "content": [
+      "On December 16, 1707, Mount Fuji erupted from its southeastern flank. The event, known as the Hōei eruption, sent volcanic material across eastern Japan and left a prominent crater on the mountain’s side. Its most important legacy was not a single spectacular explosion. Ash burial disrupted farming, and loose deposits contributed to later flooding and hardship. Japanese historical and geological reconstructions trace the main activity into early January 1708, making this a disaster whose consequences extended well beyond the days when the volcano was visibly erupting. [Japan Meteorological Agency: historical activity of Fujisan](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [JMA: historical reconstruction of the 1707 Hōei eruption](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf)",
+      "## The volcano behind the familiar silhouette",
+      "Fuji is a stratovolcano, a mountain built through repeated volcanic activity rather than a single eruption. UNESCO describes the 3,776-metre peak as a cultural landscape shaped by pilgrimage, religious practice and artistic representation. It was inscribed on the World Heritage List in 2013 as a cultural property. That recognition reflects human relationships with the mountain; it is not a statement that its geological activity has ended. The familiar symmetry of Fuji can conceal the variety of summit and flank eruptions in its longer history. [Japan Meteorological Agency: historical activity of Fujisan](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [UNESCO: Fujisan, sacred place and source of artistic inspiration](https://whc.unesco.org/en/list/1418/)",
+      "[[DEC16_FEATURES_770]]",
+      "## What happened in December 1707?",
+      "The eruption opened new vents on the southeastern slope instead of simply issuing from the summit crater. Historical accounts and surviving deposits allow researchers to reconstruct several phases. Early pumice was followed by darker scoria and ash, and the intensity changed over time. Naomichi Miyaji’s synthesis describes renewed vigorous activity late in December before the sequence ended on the morning of January 1. The event therefore should not be pictured as one continuous, identical plume lasting for two weeks. [JMA: historical reconstruction of the 1707 Hōei eruption](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Naomichi Miyaji: The 1707 Eruption of Fuji Volcano and Its Tephra](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)",
+      "The Hōei eruption is particularly valuable to researchers because it left both a substantial written record and geological layers that can be examined together. A diary can indicate when ash began falling at a settlement, while grain size, composition and layer thickness help identify the material and its dispersal. Neither evidence type is complete on its own. Documents reflect what observers could see and record; deposits can be eroded, buried or disturbed. Cross-checking them builds a stronger chronology than relying on a single dramatic account. [JMA: historical reconstruction of the 1707 Hōei eruption](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Naomichi Miyaji: The 1707 Eruption of Fuji Volcano and Its Tephra](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)",
+      "## Ashfall, not a river of lava",
+      "The documented eruption produced large amounts of falling tephra, the collective term for fragmented volcanic material. Miyaji’s reconstruction reports no lava flows or pyroclastic flows during this particular episode. Its central hazard was the material falling from the eruption column and accumulating downwind. Ash is fragmented rock and volcanic glass, not the soft residue of a wood fire. The deposits reached the region of Edo, today Tokyo, showing how an eruption can affect communities far beyond the mountain’s immediate slopes. [Naomichi Miyaji: The 1707 Eruption of Fuji Volcano and Its Tephra](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf) [Cabinet Office of Japan: 2024 disaster-management white paper, volcanic history and preparedness](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html)",
+      "## The disaster continued after the eruption",
+      "Buried fields created a food crisis for affected communities. Historical research describes starvation after the eruption, even where accounts do not document deaths directly caused by ashfall. Loose material was also washed into river channels, changing their capacity and contributing to repeated floods in the Sakawa basin. These cascading effects explain why the event cannot be evaluated only by an immediate death toll. The loss of usable farmland, transport difficulties and the long task of clearing or managing deposits shaped recovery. [Naomichi Miyaji: The 1707 Eruption of Fuji Volcano and Its Tephra](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf) [Cabinet Office of Japan: 2024 disaster-management white paper, volcanic history and preparedness](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html)",
+      "## Earthquakes, timing and uncertainty",
+      "A major Hōei earthquake occurred on October 28, 1707, weeks before Fuji erupted. That sequence is part of the historical setting and is relevant to research on interactions between tectonic stress and volcanic systems. It does not make every earthquake a reliable eruption signal. Nor does a long quiet interval allow a simple countdown to Fuji’s next eruption. Historical chronology and proposed physical mechanisms answer different questions, and an explanation of the 1707 sequence should not be presented as a present-day forecast. [JMA: historical reconstruction of the 1707 Hōei eruption](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Naomichi Miyaji: The 1707 Eruption of Fuji Volcano and Its Tephra](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)",
+      "## Why the history still matters",
+      "Modern Japan’s disaster planning uses past eruptions to examine possible ashfall and its effects on densely connected communities. A scenario is a tool for preparedness, not a statement that a specific eruption is imminent. Fuji’s Hōei history brings together physical evidence, administrative records and the experience of communities whose livelihoods were altered. It also reminds readers that a celebrated cultural landscape can be an active geological system. Respecting the mountain’s artistic and spiritual significance is compatible with understanding its hazards through evidence rather than reassurance or alarm alone. [Japan Meteorological Agency: historical activity of Fujisan](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Cabinet Office of Japan: 2024 disaster-management white paper, volcanic history and preparedness](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html) [UNESCO: Fujisan, sacred place and source of artistic inspiration](https://whc.unesco.org/en/list/1418/)",
+      "For the broader physical processes, read [why earthquakes, volcanoes and tsunamis happen](/articles/natural-disasters-earthquakes-volcanoes-tsunamis/)."
+    ],
+    "references": [
+      {
+        "name": "Japan Meteorological Agency: historical activity of Fujisan",
+        "url": "https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html"
+      },
+      {
+        "name": "JMA: historical reconstruction of the 1707 Hōei eruption",
+        "url": "https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf"
+      },
+      {
+        "name": "Naomichi Miyaji: The 1707 Eruption of Fuji Volcano and Its Tephra",
+        "url": "https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf"
+      },
+      {
+        "name": "Cabinet Office of Japan: 2024 disaster-management white paper, volcanic history and preparedness",
+        "url": "https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html"
+      },
+      {
+        "name": "UNESCO: Fujisan, sacred place and source of artistic inspiration",
+        "url": "https://whc.unesco.org/en/list/1418/"
+      },
+      {
+        "name": "Tokyo Metropolitan Government: Fuji eruption types and Hōei history",
+        "url": "https://www.fujisan-kouhai.metro.tokyo.lg.jp/en/fuji-eruption_en/"
+      }
+    ],
+    "relatedSlugs": [
+      "natural-disasters-earthquakes-volcanoes-tsunamis",
+      "japan-lost-wallets-police-property-system"
+    ],
+    "faq": [
+      {
+        "question": "When did the Hōei eruption begin?",
+        "answer": "On December 16, 1707, on Fuji’s southeastern flank."
+      },
+      {
+        "question": "Was this mainly a lava-flow disaster?",
+        "answer": "No. The documented episode was dominated by falling volcanic fragments and ash."
+      },
+      {
+        "question": "Did consequences stop when the eruption ended?",
+        "answer": "No. Agricultural disruption, hunger and sediment-related flooding continued afterward."
+      },
+      {
+        "question": "Does this history predict an imminent eruption?",
+        "answer": "No. Historical scenarios support preparedness; they do not provide a present-day eruption date."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "771",
+    "slug": "bangladesh-1971-liberation-war-birth-nation",
+    "title": "Bangladesh 1971: The Birth of a Nation",
+    "seoTitle": "Bangladesh 1971: Liberation War and the Birth of a Nation",
+    "seoTitleAbsolute": true,
+    "metaDescription": "From the 1970 election to the December 16 surrender: Bangladesh’s liberation war, mass displacement, civilian suffering and the work of rebuilding.",
+    "excerpt": "From the 1970 election to the December 16 surrender: Bangladesh’s liberation war, mass displacement, civilian suffering and the work of rebuilding.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/bangladesh-1971-liberation-war-birth-nation.jpg",
+    "coverAlt": "AI-assisted historical illustration of an imagined Bengali gathering with a 1971-style Bangladesh flag",
+    "headlineHighlights": {
+      "red": "Bangladesh 1971",
+      "gold": "Birth of a Nation"
+    },
+    "tags": [
+      "Bangladesh 1971",
+      "History"
+    ],
+    "content": [
+      "Bangladesh’s emergence in 1971 was both a struggle for political self-determination and a devastating humanitarian crisis. The war followed years of disputes over language, representation and the distribution of power within Pakistan. It ended with the surrender of Pakistani forces in Dhaka on December 16, the date Bangladesh marks as Victory Day. Independence Day falls on March 26, associated with the declaration and the beginning of the liberation struggle. Keeping those dates distinct helps explain how a political movement became a war and then a sovereign state. [Banglapedia: War of Liberation, historical chronology](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [UNHCR: the 1971 refugee emergency and international response](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict)",
+      "## One state, two geographically separate wings",
+      "The partition of British India in 1947 created Pakistan with eastern and western wings separated by Indian territory. Sharing a state did not erase differences in language, regional experience or economic priorities. In the east, demands concerning Bengali, provincial autonomy and representation grew alongside criticism of disparities in administration and resources. Describing the 1971 rupture simply as an ancient religious conflict misses these political institutions and the choices of leaders. It was a crisis within a state whose eastern population sought a meaningful voice in its government. [Banglapedia: War of Liberation, historical chronology](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [US Library of Congress: Bangladesh country study, historical background](https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf)",
+      "[[DEC16_FEATURES_771]]",
+      "## The election and the failed transfer of power",
+      "Sheikh Mujibur Rahman’s Awami League won a majority in Pakistan’s National Assembly in the 1970 election, but power was not transferred to the party. The postponement of the assembly’s opening intensified the confrontation. On March 7, 1971, Mujib addressed a mass gathering in Dhaka in a speech that became a defining expression of the independence movement. UNESCO added its surviving audiovisual record to the Memory of the World International Register in 2017. Its documentary significance is distinct from assigning every later constitutional step to that single speech. [Banglapedia: War of Liberation, historical chronology](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [UNESCO: the historic March 7 speech and its 2017 registration](https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman)",
+      "## The crackdown and the liberation war",
+      "The Pakistani army began its crackdown in Dhaka on the night of March 25, under Operation Searchlight. Banglapedia documents attacks on university residences and other civilian areas, including Hindu neighborhoods. Mujib was arrested, and the declaration of independence on March 26 was followed by an expanding armed struggle. The Mukti Bahini brought together defecting military personnel and civilian volunteers in organized resistance. A provisional government provided a political structure for the movement. This history involves civilians, organizers and combatants rather than a single leader acting alone. [Banglapedia: War of Liberation, historical chronology](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Banglapedia: Genocide, 1971, evidence and casualty-estimate limits](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)",
+      "## A refugee emergency on a vast scale",
+      "UNHCR estimates that about 10 million civilians fled into India during the violence and repression. The agency coordinated international assistance with the Indian government and other organizations, including food, shelter and medical support. This figure concerns people who crossed an international border; it is not the death toll or the total number displaced within the territory. The distinction matters because different humanitarian measurements describe different experiences. Families who remained displaced inside East Pakistan and those who reached camps in India did not face identical circumstances. [UNHCR: the 1971 refugee emergency and international response](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict) [UNICEF: historical timeline of work in Bangladesh](https://www.unicef.org/bangladesh/en/unicef-bangladesh)",
+      "The scale of killing also demands careful attribution. Banglapedia’s entry on the 1971 genocide records a postwar estimate as high as three million and explicitly notes the absence of a definitive survey establishing an exact total. That acknowledgement should not be used to minimize documented atrocities. It means that an attributed historical estimate must not be presented as a precise census. The record includes mass killing, sexual violence and the targeting of civilians; responsible remembrance combines recognition of those crimes with clarity about the limits of numerical evidence. [Banglapedia: Genocide, 1971, evidence and casualty-estimate limits](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)",
+      "## December 16 and the military outcome",
+      "India’s military intervention in December changed the final phase of the war. Indian forces and the Mukti Bahini advanced toward Dhaka, and Pakistan’s Eastern Command surrendered there on December 16. The surrender ended the eastern campaign, while the task of building the new state was only beginning. It is important to retain the agency of Bangladeshi fighters and civilians alongside India’s decisive military role. Describing independence solely as the result of an external intervention would omit the political movement and months of resistance that preceded it. [Banglapedia: War of Liberation, historical chronology](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [US Library of Congress: Bangladesh country study, historical background](https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf)",
+      "## Independence meant reconstruction as well as victory",
+      "Returning refugees needed homes, food and livelihoods in a country damaged by war. UNHCR’s later historical account describes the return of roughly 10 million refugees to independent Bangladesh in 1972. UNICEF’s country history records emergency relief and recovery work, placing humanitarian reconstruction beside the military chronology. A new flag and government did not immediately restore farms, public services or family networks. The birth of the nation therefore belongs both to constitutional and diplomatic history and to the everyday work of people trying to rebuild ordinary lives. [UNHCR: the 1971 refugee emergency and international response](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict) [UNICEF: historical timeline of work in Bangladesh](https://www.unicef.org/bangladesh/en/unicef-bangladesh) [UNHCR: 1981 Nobel lecture, historical account of 1972 refugee return](https://www.unhcr.org/publications/tragedy-hope-nobel-lecture-mr-poul-hartling-united-nations-high-commissioner-refugees)",
+      "Remembering 1971 responsibly means distinguishing the declaration, the war’s conclusion and the longer process of state-building. It also means reading speeches, military records and humanitarian accounts together while recognizing their different purposes. Victory Day commemorates the achievement of liberation; the evidence preserves the costs borne by civilians and the complexity of how it happened. Bangladesh’s national story is strongest when neither the violence nor the work of its people is reduced to a slogan. [Banglapedia: War of Liberation, historical chronology](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [UNESCO: the historic March 7 speech and its 2017 registration](https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman) [Banglapedia: Genocide, 1971, evidence and casualty-estimate limits](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)",
+      "For a contemporary example of communities adapting to water and geography, explore [Bangladesh’s floating schools](/articles/bangladesh-floating-schools-flood-classrooms/)."
+    ],
+    "references": [
+      {
+        "name": "Banglapedia: War of Liberation, historical chronology",
+        "url": "https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The"
+      },
+      {
+        "name": "UNHCR: the 1971 refugee emergency and international response",
+        "url": "https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict"
+      },
+      {
+        "name": "UNESCO: the historic March 7 speech and its 2017 registration",
+        "url": "https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman"
+      },
+      {
+        "name": "Banglapedia: Genocide, 1971, evidence and casualty-estimate limits",
+        "url": "https://en.banglapedia.org/index.php?title=Genocide%2C_1971"
+      },
+      {
+        "name": "UNICEF: historical timeline of work in Bangladesh",
+        "url": "https://www.unicef.org/bangladesh/en/unicef-bangladesh"
+      },
+      {
+        "name": "US Library of Congress: Bangladesh country study, historical background",
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf"
+      },
+      {
+        "name": "UNHCR: 1981 Nobel lecture, historical account of 1972 refugee return",
+        "url": "https://www.unhcr.org/publications/tragedy-hope-nobel-lecture-mr-poul-hartling-united-nations-high-commissioner-refugees"
+      }
+    ],
+    "relatedSlugs": [
+      "bangladesh-floating-schools-flood-classrooms",
+      "algeria-independence-1830-1962-french-rule"
+    ],
+    "faq": [
+      {
+        "question": "Why are March 26 and December 16 both important?",
+        "answer": "March 26 marks independence; December 16 commemorates the surrender and victory ending the war."
+      },
+      {
+        "question": "How many people fled to India?",
+        "answer": "UNHCR describes approximately 10 million refugees during 1971."
+      },
+      {
+        "question": "Is the refugee figure the death toll?",
+        "answer": "No. Refugees, internally displaced people and people killed are different measures."
+      },
+      {
+        "question": "Why is the March 7 speech internationally recognized?",
+        "answer": "Its surviving record entered UNESCO’s Memory of the World International Register in 2017."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "772",
+    "slug": "high-risk-prisons-violence-isolation-human-rights",
+    "title": "Inside High-Risk Prisons: Violence and Human Rights",
+    "seoTitle": "Inside High-Risk Prisons: Violence and Human Rights",
+    "seoTitleAbsolute": true,
+    "metaDescription": "Documented cases from Litoral, Saydnaya, CECOT and historic Alcatraz explain prison violence, isolation, evidence limits and international standards.",
+    "excerpt": "Documented cases from Litoral, Saydnaya, CECOT and historic Alcatraz explain prison violence, isolation, evidence limits and international standards.",
+    "category": "World",
+    "schemaType": "Article",
+    "date": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/high-risk-prisons-violence-isolation-human-rights.jpg",
+    "coverAlt": "AI-assisted editorial illustration of an imagined prison corridor and people behind cell bars",
+    "headlineHighlights": {
+      "red": "High-Risk Prisons",
+      "gold": "Human Rights"
+    },
+    "tags": [
+      "High-Risk Prisons",
+      "World"
+    ],
+    "content": [
+      "A prison can be dangerous because violence flourishes between detainees, because officials inflict abuse, because medical care fails or because isolation becomes harmful. These are different risks, and there is no single authoritative worldwide table that makes them directly comparable. Examining documented cases is more useful than awarding a prison a sensational rank. Ecuador’s Litoral prison crisis, abuses investigated at Syria’s Saydnaya and El Salvador’s CECOT, and the historical experience of Alcatraz reveal different questions about custody, security and state responsibility. [UNODC: United Nations Standard Minimum Rules for the Treatment of Prisoners](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf) [Inter-American Commission on Human Rights: Ecuador prison crisis report, 2022](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp)",
+      "## Ecuador: when violence overwhelms prison governance",
+      "The September 28, 2021 violence at Litoral prison in Guayaquil killed 118 prisoners, according to the US State Department’s account of that year. The Inter-American Commission on Human Rights subsequently described Ecuador’s broader prison crisis as rooted in years of state neglect and the absence of a comprehensive criminal policy, alongside violence and corruption. Its 2022 report recorded 316 deaths in custody during the 2021 crisis. That national figure must not be presented as the toll from the single Litoral incident. [Inter-American Commission on Human Rights: Ecuador prison crisis report, 2022](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp) [US State Department: Ecuador 2021 human-rights reporting](https://2021-2025.state.gov/report/custom/f9fad6ce53/)",
+      "[[DEC16_FEATURES_772]]",
+      "A secure perimeter does not necessarily mean authorities exercise effective control inside a prison. Staffing, classification, corruption, access to basic services and the influence of organized groups can shape daily conditions. When killings occur between prisoners, the state still has duties to protect people in its custody and investigate failures. The Ecuador case illustrates why an account focused only on the violence of detainees would miss the institutional conditions identified by the commission. It also shows the importance of distinguishing an incident from a national system-wide crisis. [Inter-American Commission on Human Rights: Ecuador prison crisis report, 2022](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp)",
+      "## Saydnaya: evidence of state abuse and the search for the missing",
+      "Amnesty International’s 2017 investigation into Saydnaya estimated that between 5,000 and 13,000 people were extrajudicially executed there between September 2011 and December 2015. The estimate drew on witness accounts and information from people familiar with prison procedures. It concerns a defined period and a specific category of deaths, not every death in Syrian detention. Prisoners were freed as the Assad government fell in December 2024; a UN briefing later that month described the special envoy meeting recently released detainees and families of missing people at the site. [Amnesty International: 2017 Saydnaya investigation](https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/) [United Nations: December 16, 2024 briefing on released detainees and families](https://www.un.org/sg/en/content/highlight/2024-12-16.html)",
+      "For families, the end of a detention regime does not automatically answer what happened to a missing relative. Records, testimony, identification work and the preservation of evidence remain central to accountability. The historical period must also be explicit: the documented abuses under Assad should not be described as an unchanged present-day prison operation. Responsible reporting can recognize the severity of the investigation’s findings without combining incompatible estimates or treating unverified stories about the building as established fact. [Amnesty International: 2017 Saydnaya investigation](https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/) [United Nations: December 16, 2024 briefing on released detainees and families](https://www.un.org/sg/en/content/highlight/2024-12-16.html)",
+      "## CECOT: security claims and independently investigated treatment",
+      "El Salvador’s authorities presented CECOT in January 2023 as part of their campaign against gangs. The prison in Tecoluca became a prominent symbol of that security strategy. Human Rights Watch and Cristosal’s November 2025 investigation examined the treatment of Venezuelans transferred from the United States and reported torture and other serious abuses, based on interviews and supporting material. The government’s stated purpose and the investigation’s findings are different kinds of evidence: a security objective cannot establish the legal status or treatment of every person detained. [Human Rights Watch and Cristosal: CECOT investigation, November 2025](https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el) [El Salvador Ministry of Security: official CECOT presentation, January 31, 2023](https://www.seguridad.gob.sv/presidente-nayib-bukele-presenta-el-centro-de-confinamiento-del-terrorismo/)",
+      "The distinction between a detainee and a convicted prisoner is fundamental. An accusation, a transfer or an official label does not substitute for an individual legal process. Assessing conditions also requires more than a controlled tour or a striking image: confidential interviews, medical records, access for independent monitors and opportunities to challenge detention provide stronger evidence. Capacity figures describe design or administration, not necessarily actual occupancy or humane conditions. None of these measures alone supplies a valid worldwide dangerousness ranking. [UNODC: United Nations Standard Minimum Rules for the Treatment of Prisoners](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf) [Human Rights Watch and Cristosal: CECOT investigation, November 2025](https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el)",
+      "## Alcatraz: separating a historical institution from its mythology",
+      "Alcatraz’s federal penitentiary era, from 1934 to 1963, provides a historical contrast. The National Park Service explains that people were often sent there because of their conduct elsewhere in the federal system, not simply because of the offense for which they had been convicted. It also identifies the cost of operating an island prison as the reason for closure. A reputation for inescapability or strict discipline is not the same as a measured rate of lethal violence. Popular culture often collapses those different ideas into one image. [US National Park Service: Alcatraz federal penitentiary history](https://www.nps.gov/places/us-penitentiary-alcatraz-seven-prisons.htm)",
+      "## A standard for judging conditions",
+      "The UN Nelson Mandela Rules provide minimum standards for the treatment of prisoners. They define solitary confinement as 22 hours or more a day without meaningful human contact, and prolonged solitary confinement as more than 15 consecutive days; indefinite and prolonged solitary confinement are prohibited by the standards. The rules also address health care, sanitation, records and inspection. These are benchmarks for humane custody, not a league table or proof of compliance. The central question is whether people under state control are protected through lawful, accountable and independently examinable practices. [UNODC: United Nations Standard Minimum Rules for the Treatment of Prisoners](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf)",
+      "For a separate policy response to incarceration, read [Morocco’s alternative sentences](/articles/morocco-law-43-22-alternative-sentences-justice/)."
+    ],
+    "references": [
+      {
+        "name": "UNODC: United Nations Standard Minimum Rules for the Treatment of Prisoners",
+        "url": "https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf"
+      },
+      {
+        "name": "Inter-American Commission on Human Rights: Ecuador prison crisis report, 2022",
+        "url": "https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp"
+      },
+      {
+        "name": "US State Department: Ecuador 2021 human-rights reporting",
+        "url": "https://2021-2025.state.gov/report/custom/f9fad6ce53/"
+      },
+      {
+        "name": "Amnesty International: 2017 Saydnaya investigation",
+        "url": "https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/"
+      },
+      {
+        "name": "United Nations: December 16, 2024 briefing on released detainees and families",
+        "url": "https://www.un.org/sg/en/content/highlight/2024-12-16.html"
+      },
+      {
+        "name": "Human Rights Watch and Cristosal: CECOT investigation, November 2025",
+        "url": "https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el"
+      },
+      {
+        "name": "El Salvador Ministry of Security: official CECOT presentation, January 31, 2023",
+        "url": "https://www.seguridad.gob.sv/presidente-nayib-bukele-presenta-el-centro-de-confinamiento-del-terrorismo/"
+      },
+      {
+        "name": "US National Park Service: Alcatraz federal penitentiary history",
+        "url": "https://www.nps.gov/places/us-penitentiary-alcatraz-seven-prisons.htm"
+      }
+    ],
+    "relatedSlugs": [
+      "morocco-law-43-22-alternative-sentences-justice",
+      "syria-liberation-day-2026-two-years-assad-fall"
+    ],
+    "faq": [
+      {
+        "question": "Is there one authoritative world ranking of dangerous prisons?",
+        "answer": "No. Death rates, abuse, isolation and transparency measure different risks and are not consistently comparable."
+      },
+      {
+        "question": "Does a high-security label prove humane conditions?",
+        "answer": "No. Security design, legal process and treatment require separate evidence."
+      },
+      {
+        "question": "What is prolonged solitary confinement under the Mandela Rules?",
+        "answer": "More than 15 consecutive days; the standards prohibit indefinite and prolonged solitary confinement."
+      },
+      {
+        "question": "Are the historical Saydnaya and Alcatraz examples claims about current operations?",
+        "answer": "No. Their documented periods are identified explicitly."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
     "id": "763",
     "slug": "euro-history-europe-single-currency",
     "title": "The Euro: How Europe Created a Single Currency",

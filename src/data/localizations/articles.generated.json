@@ -67426,6 +67426,552 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/bangladesh-1971-liberation-war-birth-nation/",
+    "path": "/ar/articles/bangladesh-1971-liberation-war-birth-nation/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "بنغلاديش 1971: ميلاد أمة",
+    "seoTitle": "بنغلاديش 1971: حرب التحرير وميلاد أمة",
+    "seoTitleAbsolute": true,
+    "description": "من انتخابات 1970 إلى استسلام 16 ديسمبر: حرب تحرير بنغلاديش وأزمة اللاجئين ومعاناة المدنيين وإعادة بناء الدولة.",
+    "excerpt": "من انتخابات 1970 إلى استسلام 16 ديسمبر: حرب تحرير بنغلاديش وأزمة اللاجئين ومعاناة المدنيين وإعادة بناء الدولة.",
+    "headlineHighlights": {
+      "red": "بنغلاديش 1971",
+      "gold": "ميلاد أمة"
+    },
+    "keywords": [
+      "بنغلاديش 1971",
+      "ميلاد أمة"
+    ],
+    "searchIntent": "من انتخابات 1970 إلى استسلام 16 ديسمبر: حرب تحرير بنغلاديش وأزمة اللاجئين ومعاناة المدنيين وإعادة بناء الدولة.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/bangladesh-1971-liberation-war-birth-nation.jpg",
+      "alt": "رسم تاريخي بمساعدة الذكاء الاصطناعي لتجمع بنغالي متخيل وعلم بنغلاديش بطراز 1971",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "جمعت نشأة بنغلاديش في 1971 النضال لتقرير المصير وأزمة إنسانية مدمرة. وسبقت الحرب سنوات من الخلاف حول اللغة والتمثيل وتوزيع السلطة داخل باكستان، وانتهت باستسلام القوات الباكستانية في دكا في 16 ديسمبر، يوم النصر في بنغلاديش. أما عيد الاستقلال فيوافق 26 مارس المرتبط بالإعلان وبداية حرب التحرير. ويفسر فصل التاريخين انتقال الحركة السياسية إلى حرب ثم دولة ذات سيادة. [المصدر · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [المصدر · www.unhcr.org](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict)"
+      },
+      {
+        "type": "heading",
+        "text": "دولة بجناحين منفصلين جغرافيا"
+      },
+      {
+        "type": "paragraph",
+        "text": "أنشأ تقسيم الهند البريطانية في 1947 باكستان بجناحين شرقي وغربي يفصل بينهما التراب الهندي. ولم يمح الاشتراك في الدولة اختلاف اللغة والتجارب الإقليمية والأولويات الاقتصادية. وتصاعدت في الشرق مطالب تتعلق بالبنغالية والحكم الذاتي والتمثيل، مع انتقاد التفاوت في الإدارة والموارد. واختزال انفصال 1971 في صراع ديني قديم يغفل المؤسسات والقرارات السياسية؛ فقد سعى سكان الشرق إلى صوت مؤثر في حكمهم. [المصدر · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_771]]",
+        "caption": "تواريخ ومعان مختلفة",
+        "headings": [
+          "المحطة",
+          "الدلالة التاريخية"
+        ],
+        "rows": [
+          [
+            "الانتخابات",
+            "فوز عوامي بالأغلبية البرلمانية في 1970"
+          ],
+          [
+            "7 مارس",
+            "خطاب مجيب المفصلي في دكا"
+          ],
+          [
+            "26 مارس",
+            "إعلان الاستقلال وبداية مسار الحرب"
+          ],
+          [
+            "16 ديسمبر",
+            "الاستسلام في دكا ويوم النصر"
+          ],
+          [
+            "اللجوء",
+            "نحو عشرة ملايين إلى الهند وفق المفوضية"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "الانتخابات وتعثر انتقال السلطة"
+      },
+      {
+        "type": "paragraph",
+        "text": "فازت رابطة عوامي بزعامة الشيخ مجيب الرحمن بأغلبية الجمعية الوطنية في انتخابات 1970، لكن السلطة لم تسلم إليها. وزاد تأجيل انعقاد الجمعية حدة المواجهة. وفي 7 مارس 1971 ألقى مجيب خطابا أمام تجمع كبير في دكا، أصبح تعبيرا مفصليا عن حركة الاستقلال. وأدرجت اليونسكو تسجيله السمعي البصري في سجل ذاكرة العالم الدولي في 2017. وتختلف قيمته الوثائقية عن نسبة كل خطوة دستورية لاحقة إلى خطاب واحد. [المصدر · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [المصدر · www.unesco.org](https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman)"
+      },
+      {
+        "type": "heading",
+        "text": "الحملة العسكرية وحرب التحرير"
+      },
+      {
+        "type": "paragraph",
+        "text": "بدأ الجيش الباكستاني حملته في دكا ليلة 25 مارس ضمن عملية سيرشلايت. وتوثق موسوعة بنغلابيديا الهجمات على مساكن الجامعة ومناطق مدنية بينها أحياء هندوسية. واعتقل مجيب، ثم أعقب إعلان الاستقلال في 26 مارس اتساع الكفاح المسلح. وجمعت موكتي باهيني عسكريين منشقين ومتطوعين مدنيين في مقاومة منظمة، ووفر لها حكم مؤقت بنية سياسية. فالتاريخ يشمل مدنيين ومنظمين ومقاتلين، لا زعيما واحدا يعمل منفردا. [المصدر · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [المصدر · en.banglapedia.org](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)"
+      },
+      {
+        "type": "heading",
+        "text": "أزمة لجوء هائلة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تقدر مفوضية اللاجئين أن نحو عشرة ملايين مدني فروا إلى الهند خلال العنف والقمع. ونسقت الوكالة المساعدة مع الحكومة الهندية ومنظمات أخرى، بما شمل الغذاء والمأوى والدعم الطبي. ويخص الرقم عابري الحدود الدولية، لا عدد القتلى أو مجموع النازحين داخل الإقليم. وتهم هذه الفروق لأن المقاييس الإنسانية تصف تجارب مختلفة، ولم تكن ظروف الأسر النازحة داخليا مطابقة لظروف من بلغوا مخيمات الهند. [المصدر · www.unhcr.org](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict) [المصدر · www.unicef.org](https://www.unicef.org/bangladesh/en/unicef-bangladesh)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ويتطلب حجم القتل نسبة الأرقام إلى مصادرها. فمدخل بنغلابيديا عن إبادة 1971 يورد تقديرا بعد الحرب يصل إلى ثلاثة ملايين، ويشير صراحة إلى غياب مسح نهائي يثبت العدد الدقيق. ولا تقلل هذه الحدود من الفظائع الموثقة، بل تفصل التقدير التاريخي عن الإحصاء المحكم. وتشمل الأدلة قتلا جماعيا وعنفا جنسيا واستهداف مدنيين؛ ويجمع التذكر المسؤول الاعتراف بهذه الجرائم وبيان حدود الدليل العددي. [المصدر · en.banglapedia.org](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)"
+      },
+      {
+        "type": "heading",
+        "text": "السادس عشر من ديسمبر والنتيجة العسكرية"
+      },
+      {
+        "type": "paragraph",
+        "text": "غير التدخل العسكري الهندي في ديسمبر المرحلة الأخيرة. وتقدمت القوات الهندية وموكتي باهيني نحو دكا، حيث استسلمت القيادة الشرقية الباكستانية في 16 ديسمبر. وانتهت الحملة الشرقية فيما بدأت مهمة بناء الدولة. ويجب حفظ دور المقاتلين والمدنيين البنغلاديشيين إلى جانب الدور العسكري الهندي الحاسم؛ فنسبة الاستقلال إلى تدخل خارجي وحده تمحو الحركة السياسية وأشهر المقاومة السابقة. [المصدر · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [المصدر · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "الاستقلال وإعادة البناء"
+      },
+      {
+        "type": "paragraph",
+        "text": "احتاج اللاجئون العائدون إلى مساكن وغذاء وسبل عيش في بلد أضرته الحرب. وتصف رواية المفوضية التاريخية عودة نحو عشرة ملايين إلى بنغلاديش المستقلة في 1972، بينما يوثق تاريخ اليونيسف الإغاثة والتعافي. فلم يعن ظهور علم وحكومة استعادة فورية للمزارع والخدمات العامة والروابط الأسرية. وتنتمي نشأة الدولة إلى التاريخ الدستوري والدبلوماسي وإلى العمل اليومي للناس لإعادة بناء حياتهم معا. [المصدر · www.unhcr.org](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict) [المصدر · www.unicef.org](https://www.unicef.org/bangladesh/en/unicef-bangladesh) [المصدر · www.unhcr.org](https://www.unhcr.org/publications/tragedy-hope-nobel-lecture-mr-poul-hartling-united-nations-high-commissioner-refugees)"
+      },
+      {
+        "type": "paragraph",
+        "text": "يتطلب تذكر 1971 فصل الإعلان ونهاية الحرب وبناء الدولة، وقراءة الخطب والسجلات العسكرية والحسابات الإنسانية معا مع اختلاف أغراضها. ويحيي يوم النصر إنجاز التحرير، فيما تحفظ الأدلة كلفته على المدنيين وتعقيد مساره. وتقوى القصة الوطنية حين لا تختزل معاناة الناس أو عملهم في شعار. [المصدر · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [المصدر · www.unesco.org](https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman) [المصدر · en.banglapedia.org](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولمثال معاصر على التكيف مع المياه والجغرافيا، تعرف إلى [مدارس بنغلاديش العائمة](/articles/bangladesh-floating-schools-flood-classrooms/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · en.banglapedia.org",
+        "url": "https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The"
+      },
+      {
+        "label": "المصدر · www.unhcr.org",
+        "url": "https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict"
+      },
+      {
+        "label": "المصدر · www.unesco.org",
+        "url": "https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman"
+      },
+      {
+        "label": "المصدر · en.banglapedia.org",
+        "url": "https://en.banglapedia.org/index.php?title=Genocide%2C_1971"
+      },
+      {
+        "label": "المصدر · www.unicef.org",
+        "url": "https://www.unicef.org/bangladesh/en/unicef-bangladesh"
+      },
+      {
+        "label": "المصدر · tile.loc.gov",
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf"
+      },
+      {
+        "label": "المصدر · www.unhcr.org",
+        "url": "https://www.unhcr.org/publications/tragedy-hope-nobel-lecture-mr-poul-hartling-united-nations-high-commissioner-refugees"
+      }
+    ],
+    "faq": [
+      {
+        "question": "لماذا يهم تاريخا 26 مارس و16 ديسمبر؟",
+        "answer": "يرتبط الأول بالاستقلال، ويحيي الثاني الاستسلام والنصر الذي أنهى الحرب."
+      },
+      {
+        "question": "كم شخصا لجأ إلى الهند؟",
+        "answer": "تصف المفوضية نحو عشرة ملايين لاجئ خلال أزمة 1971."
+      },
+      {
+        "question": "هل رقم اللاجئين هو عدد القتلى؟",
+        "answer": "لا، اللاجئون والنازحون داخليا والقتلى مقاييس مختلفة."
+      },
+      {
+        "question": "لماذا يحظى خطاب 7 مارس باعتراف دولي؟",
+        "answer": "أدرج تسجيله في سجل ذاكرة العالم الدولي لليونسكو في 2017."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/bangladesh-1971-liberation-war-birth-nation/",
+    "path": "/es/articles/bangladesh-1971-liberation-war-birth-nation/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "Bangladesh 1971: el nacimiento de una nación",
+    "seoTitle": "Bangladesh 1971: guerra de liberación y nacimiento de una nación",
+    "seoTitleAbsolute": true,
+    "description": "De las elecciones de 1970 a la rendición del 16 de diciembre: guerra, refugiados, sufrimiento civil y reconstrucción de Bangladesh.",
+    "excerpt": "De las elecciones de 1970 a la rendición del 16 de diciembre: guerra, refugiados, sufrimiento civil y reconstrucción de Bangladesh.",
+    "headlineHighlights": {
+      "red": "Bangladesh 1971",
+      "gold": "nacimiento"
+    },
+    "keywords": [
+      "Bangladesh 1971",
+      "nacimiento"
+    ],
+    "searchIntent": "De las elecciones de 1970 a la rendición del 16 de diciembre: guerra, refugiados, sufrimiento civil y reconstrucción de Bangladesh.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/bangladesh-1971-liberation-war-birth-nation.jpg",
+      "alt": "Ilustración histórica asistida por IA de una concentración bengalí imaginada con una bandera de 1971",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El nacimiento de Bangladesh en 1971 unió una lucha por la autodeterminación con una crisis humanitaria devastadora. La guerra siguió a años de disputas sobre lengua, representación y distribución del poder en Pakistán. Terminó con la rendición de las fuerzas paquistaníes en Daca el 16 de diciembre, Día de la Victoria. El Día de la Independencia, el 26 de marzo, se vincula a la declaración y al inicio de la lucha. Distinguir ambas fechas explica el paso del movimiento político al Estado soberano. [Fuente · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Fuente · www.unhcr.org](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict)"
+      },
+      {
+        "type": "heading",
+        "text": "Un Estado con dos partes separadas"
+      },
+      {
+        "type": "paragraph",
+        "text": "La partición de la India británica en 1947 creó Pakistán con dos partes separadas por territorio indio. El Estado compartido no borró diferencias lingüísticas o económicas. En el este crecieron las demandas sobre el bengalí, la autonomía provincial y la representación, junto a críticas de las desigualdades administrativas. Reducir la ruptura de 1971 a un antiguo conflicto religioso ocultaría las instituciones y decisiones políticas que marcaron la crisis. [Fuente · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Fuente · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_771]]",
+        "caption": "Fechas y significados",
+        "headings": [
+          "Hito",
+          "Alcance histórico"
+        ],
+        "rows": [
+          [
+            "Elecciones",
+            "Mayoría parlamentaria de la Liga Awami en 1970"
+          ],
+          [
+            "7 de marzo",
+            "Discurso fundamental de Mujib en Daca"
+          ],
+          [
+            "26 de marzo",
+            "Declaración de independencia e inicio de la lucha"
+          ],
+          [
+            "16 de diciembre",
+            "Rendición en Daca; Día de la Victoria"
+          ],
+          [
+            "Refugiados",
+            "Unos 10 millones huyeron a la India, según ACNUR"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "La elección y el traspaso de poder frustrado"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Liga Awami de Sheikh Mujibur Rahman ganó la mayoría de la Asamblea Nacional en las elecciones de 1970, pero no recibió el poder. El aplazamiento de la apertura parlamentaria agravó la confrontación. El 7 de marzo de 1971, Mujib pronunció en Daca un discurso central del movimiento independentista. Su registro audiovisual entró en el programa Memoria del Mundo de la UNESCO en 2017. Ese valor documental no sustituye la cronología política posterior. [Fuente · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Fuente · www.unesco.org](https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman)"
+      },
+      {
+        "type": "heading",
+        "text": "La represión y la guerra de liberación"
+      },
+      {
+        "type": "paragraph",
+        "text": "El ejército paquistaní inició su represión en Daca la noche del 25 de marzo con la Operación Searchlight. Banglapedia documenta ataques contra residencias universitarias y zonas civiles, incluidos barrios hindúes. Mujib fue detenido; la declaración del 26 de marzo dio paso a una lucha armada creciente. La Mukti Bahini reunió militares desertores y voluntarios civiles, con un gobierno provisional como estructura política. Esta historia incluye a civiles, organizadores y combatientes, no a un solo dirigente. [Fuente · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Fuente · en.banglapedia.org](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)"
+      },
+      {
+        "type": "heading",
+        "text": "Una emergencia de refugiados de enorme escala"
+      },
+      {
+        "type": "paragraph",
+        "text": "ACNUR calcula que unos 10 millones de civiles huyeron a la India. La agencia coordinó ayuda con el gobierno indio y otras organizaciones: alimentos, refugio y atención médica. El dato corresponde a quienes cruzaron una frontera, no a fallecidos ni a todos los desplazados internos. Las familias desplazadas dentro de Pakistán Oriental y las que llegaron a campamentos indios no vivieron situaciones idénticas. [Fuente · www.unhcr.org](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict) [Fuente · www.unicef.org](https://www.unicef.org/bangladesh/en/unicef-bangladesh)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las cifras de muertos también exigen atribución. Banglapedia recoge una estimación de posguerra de hasta tres millones y señala la ausencia de un estudio definitivo del total exacto. Esa limitación no minimiza las atrocidades documentadas: distingue estimación y censo. El registro incluye matanzas, violencia sexual y ataques contra civiles. Reconocer esos crímenes es compatible con precisar los límites de las cifras. [Fuente · en.banglapedia.org](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)"
+      },
+      {
+        "type": "heading",
+        "text": "El 16 de diciembre y el desenlace militar"
+      },
+      {
+        "type": "paragraph",
+        "text": "La intervención militar india de diciembre transformó la fase final. Las fuerzas indias y la Mukti Bahini avanzaron hacia Daca, donde el mando oriental paquistaní se rindió el 16 de diciembre. Terminó la campaña oriental y comenzó la construcción del Estado. El papel militar decisivo de la India debe reconocerse junto al de combatientes y civiles bangladesíes, sin borrar el movimiento político ni los meses de resistencia previos. [Fuente · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Fuente · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Independencia y reconstrucción"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los refugiados regresaban a un país devastado y necesitaban vivienda, alimentos y medios de vida. La historia de ACNUR describe el retorno de unos 10 millones en 1972; UNICEF documenta socorro y recuperación junto a la cronología militar. Una bandera y un gobierno no restauraban de inmediato granjas, servicios y redes familiares. El nacimiento de la nación también se entiende mediante esa reconstrucción cotidiana. [Fuente · www.unhcr.org](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict) [Fuente · www.unicef.org](https://www.unicef.org/bangladesh/en/unicef-bangladesh) [Fuente · www.unhcr.org](https://www.unhcr.org/publications/tragedy-hope-nobel-lecture-mr-poul-hartling-united-nations-high-commissioner-refugees)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Recordar 1971 exige distinguir declaración, victoria militar y construcción del Estado, y contrastar discursos, archivos militares y relatos humanitarios. El Día de la Victoria conmemora la liberación; las fuentes conservan su coste civil y la complejidad del proceso. La historia gana fuerza cuando ni la violencia ni el trabajo de la población se reducen a una consigna. [Fuente · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Fuente · www.unesco.org](https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman) [Fuente · en.banglapedia.org](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para un ejemplo actual de adaptación al agua y la geografía, explora [las escuelas flotantes de Bangladesh](/articles/bangladesh-floating-schools-flood-classrooms/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · en.banglapedia.org",
+        "url": "https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The"
+      },
+      {
+        "label": "Fuente · www.unhcr.org",
+        "url": "https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict"
+      },
+      {
+        "label": "Fuente · www.unesco.org",
+        "url": "https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman"
+      },
+      {
+        "label": "Fuente · en.banglapedia.org",
+        "url": "https://en.banglapedia.org/index.php?title=Genocide%2C_1971"
+      },
+      {
+        "label": "Fuente · www.unicef.org",
+        "url": "https://www.unicef.org/bangladesh/en/unicef-bangladesh"
+      },
+      {
+        "label": "Fuente · tile.loc.gov",
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf"
+      },
+      {
+        "label": "Fuente · www.unhcr.org",
+        "url": "https://www.unhcr.org/publications/tragedy-hope-nobel-lecture-mr-poul-hartling-united-nations-high-commissioner-refugees"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Por qué son importantes dos fechas?",
+        "answer": "El 26 de marzo remite a la independencia; el 16 de diciembre conmemora la rendición y la victoria."
+      },
+      {
+        "question": "¿Cuántas personas huyeron a la India?",
+        "answer": "ACNUR describe unos 10 millones durante la crisis de 1971."
+      },
+      {
+        "question": "¿Esa cifra equivale a los muertos?",
+        "answer": "No. Refugiados, desplazados internos y personas fallecidas son medidas distintas."
+      },
+      {
+        "question": "¿Por qué se reconoce el discurso del 7 de marzo?",
+        "answer": "Su registro entró en Memoria del Mundo de la UNESCO en 2017."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/bangladesh-1971-liberation-war-birth-nation/",
+    "path": "/fr/articles/bangladesh-1971-liberation-war-birth-nation/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "Bangladesh 1971: la naissance d’une nation",
+    "seoTitle": "Bangladesh 1971: guerre de libération et naissance d’un État",
+    "seoTitleAbsolute": true,
+    "description": "Élections de 1970, guerre, réfugiés et reddition du 16 décembre: comprendre la naissance du Bangladesh avec des sources historiques et humanitaires.",
+    "excerpt": "Élections de 1970, guerre, réfugiés et reddition du 16 décembre: comprendre la naissance du Bangladesh avec des sources historiques et humanitaires.",
+    "headlineHighlights": {
+      "red": "Bangladesh 1971",
+      "gold": "naissance"
+    },
+    "keywords": [
+      "Bangladesh 1971",
+      "naissance"
+    ],
+    "searchIntent": "Élections de 1970, guerre, réfugiés et reddition du 16 décembre: comprendre la naissance du Bangladesh avec des sources historiques et humanitaires.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/bangladesh-1971-liberation-war-birth-nation.jpg",
+      "alt": "Illustration historique assistée par IA d’un rassemblement bengali imaginé avec un drapeau de 1971",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La naissance du Bangladesh en 1971 associe lutte pour l’autodétermination et crise humanitaire majeure. La guerre a suivi des années de différends sur la langue, la représentation et le partage du pouvoir au Pakistan. Elle s’est achevée par la reddition des forces pakistanaises à Dhaka le 16 décembre, jour de la Victoire. La fête de l’Indépendance, le 26 mars, renvoie à la déclaration et au début de la lutte. Distinguer ces dates éclaire le passage du mouvement politique à l’État souverain. [Source · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Source · www.unhcr.org](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict)"
+      },
+      {
+        "type": "heading",
+        "text": "Un État, deux parties séparées"
+      },
+      {
+        "type": "paragraph",
+        "text": "La partition de l’Inde britannique en 1947 a créé un Pakistan dont les parties orientale et occidentale étaient séparées par le territoire indien. L’État commun n’effaçait pas les différences linguistiques ou économiques. À l’est, les revendications sur le bengali, l’autonomie provinciale et la représentation accompagnaient les critiques des disparités administratives. Réduire la rupture de 1971 à un ancien conflit religieux ferait disparaître les institutions et décisions politiques au cœur de la crise. [Source · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Source · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_771]]",
+        "caption": "Dates et significations",
+        "headings": [
+          "Étape",
+          "Portée historique"
+        ],
+        "rows": [
+          [
+            "Élections",
+            "Majorité parlementaire de la Ligue Awami en 1970"
+          ],
+          [
+            "7 mars",
+            "Discours majeur de Mujib à Dhaka"
+          ],
+          [
+            "26 mars",
+            "Déclaration d’indépendance et début de la lutte"
+          ],
+          [
+            "16 décembre",
+            "Reddition à Dhaka; jour de la Victoire"
+          ],
+          [
+            "Réfugiés",
+            "Environ 10 millions vers l’Inde selon le HCR"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "L’élection et le transfert de pouvoir refusé"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Ligue Awami de Sheikh Mujibur Rahman a obtenu la majorité à l’Assemblée nationale lors des élections de 1970, sans recevoir le pouvoir. Le report de l’ouverture de l’Assemblée a aggravé la confrontation. Le 7 mars 1971, Mujib a prononcé à Dhaka un discours majeur du mouvement indépendantiste. Son enregistrement audiovisuel a rejoint le registre international Mémoire du monde de l’UNESCO en 2017. Cette valeur documentaire ne remplace pas la chronologie des étapes politiques suivantes. [Source · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Source · www.unesco.org](https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman)"
+      },
+      {
+        "type": "heading",
+        "text": "La répression et la guerre de libération"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’armée pakistanaise a lancé sa répression à Dhaka dans la nuit du 25 mars, avec l’opération Searchlight. Banglapedia documente des attaques contre les résidences universitaires et des quartiers civils, dont des quartiers hindous. Mujib a été arrêté; la déclaration du 26 mars a été suivie d’une lutte armée croissante. La Mukti Bahini réunissait militaires ayant fait défection et volontaires civils. Un gouvernement provisoire lui donnait un cadre politique. Cette histoire engage donc bien davantage qu’un seul dirigeant. [Source · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Source · en.banglapedia.org](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)"
+      },
+      {
+        "type": "heading",
+        "text": "Une crise des réfugiés d’une ampleur majeure"
+      },
+      {
+        "type": "paragraph",
+        "text": "Selon le HCR, environ 10 millions de civils ont fui vers l’Inde. L’agence a coordonné l’aide avec le gouvernement indien et d’autres organismes: nourriture, abris et soutien médical. Ce chiffre désigne des personnes ayant franchi une frontière, pas les morts ni tous les déplacés à l’intérieur du territoire. Les familles restées déplacées au Pakistan oriental et celles parvenues dans les camps indiens ne vivaient pas les mêmes situations. [Source · www.unhcr.org](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict) [Source · www.unicef.org](https://www.unicef.org/bangladesh/en/unicef-bangladesh)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les chiffres des morts exigent aussi une attribution précise. L’entrée de Banglapedia sur le génocide de 1971 rapporte une estimation d’après-guerre allant jusqu’à trois millions et souligne l’absence d’un recensement définitif. Cette limite ne minimise pas les atrocités documentées. Elle distingue estimation et décompte exact. Massacres, violences sexuelles et attaques contre les civils appartiennent au dossier historique; leur reconnaissance reste compatible avec la prudence sur les nombres. [Source · en.banglapedia.org](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)"
+      },
+      {
+        "type": "heading",
+        "text": "Le 16 décembre et l’issue militaire"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’intervention militaire indienne de décembre a transformé la phase finale. Les forces indiennes et la Mukti Bahini ont avancé vers Dhaka, où le commandement oriental pakistanais s’est rendu le 16 décembre. La campagne à l’est prenait fin; la construction de l’État commençait. Le rôle militaire décisif de l’Inde doit être reconnu avec celui des combattants et civils bangladais, sans effacer le mouvement politique et les mois de résistance antérieurs. [Source · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Source · tile.loc.gov](https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "L’indépendance et la reconstruction"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les réfugiés revenant dans un pays dévasté avaient besoin de logements, de nourriture et de revenus. Le récit historique du HCR évoque le retour d’environ 10 millions de personnes en 1972. L’UNICEF documente secours et reconstruction, à côté de la chronologie militaire. Un drapeau et un gouvernement ne rétablissaient pas immédiatement fermes, services publics et réseaux familiaux. La naissance de la nation se lit aussi dans ce travail quotidien de reconstruction. [Source · www.unhcr.org](https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict) [Source · www.unicef.org](https://www.unicef.org/bangladesh/en/unicef-bangladesh) [Source · www.unhcr.org](https://www.unhcr.org/publications/tragedy-hope-nobel-lecture-mr-poul-hartling-united-nations-high-commissioner-refugees)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Se souvenir de 1971 suppose de distinguer déclaration, victoire militaire et construction de l’État, puis de confronter discours, archives militaires et récits humanitaires. Le jour de la Victoire commémore la libération; les sources conservent le coût civil et la complexité du processus. L’histoire gagne en force quand ni la violence ni le travail de la population ne sont réduits à un slogan. [Source · en.banglapedia.org](https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The) [Source · www.unesco.org](https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman) [Source · en.banglapedia.org](https://en.banglapedia.org/index.php?title=Genocide%2C_1971)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour un exemple contemporain d’adaptation à l’eau et au territoire, découvrir [les écoles flottantes du Bangladesh](/articles/bangladesh-floating-schools-flood-classrooms/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · en.banglapedia.org",
+        "url": "https://en.banglapedia.org/index.php?title=War_of_Liberation%2C_The"
+      },
+      {
+        "label": "Source · www.unhcr.org",
+        "url": "https://www.unhcr.org/news/stories/unhcr-honoured-bangladesh-helping-millions-1971-conflict"
+      },
+      {
+        "label": "Source · www.unesco.org",
+        "url": "https://www.unesco.org/en/memory-world/historic-7th-march-speech-bangabandhu-sheikh-mujibur-rahman"
+      },
+      {
+        "label": "Source · en.banglapedia.org",
+        "url": "https://en.banglapedia.org/index.php?title=Genocide%2C_1971"
+      },
+      {
+        "label": "Source · www.unicef.org",
+        "url": "https://www.unicef.org/bangladesh/en/unicef-bangladesh"
+      },
+      {
+        "label": "Source · tile.loc.gov",
+        "url": "https://tile.loc.gov/storage-services/master/frd/frdcstdy/ba/bangladeshcountr00heit/bangladeshcountr00heit.pdf"
+      },
+      {
+        "label": "Source · www.unhcr.org",
+        "url": "https://www.unhcr.org/publications/tragedy-hope-nobel-lecture-mr-poul-hartling-united-nations-high-commissioner-refugees"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Pourquoi deux dates nationales?",
+        "answer": "Le 26 mars renvoie à l’indépendance; le 16 décembre commémore la victoire et la reddition."
+      },
+      {
+        "question": "Combien de personnes ont fui vers l’Inde?",
+        "answer": "Le HCR en compte environ 10 millions pendant la crise de 1971."
+      },
+      {
+        "question": "Ce chiffre correspond-il aux morts?",
+        "answer": "Non. Réfugiés, déplacés internes et personnes tuées sont des mesures distinctes."
+      },
+      {
+        "question": "Pourquoi le discours du 7 mars est-il reconnu?",
+        "answer": "Son enregistrement a intégré le registre international Mémoire du monde de l’UNESCO en 2017."
+      }
+    ],
+    "readingTimeMinutes": 5
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/bangladesh-floating-schools-flood-classrooms/",
     "path": "/ar/articles/bangladesh-floating-schools-flood-classrooms/",
     "kind": "article",
@@ -216630,6 +217176,540 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration/",
+    "path": "/ar/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "قمة ميامي 2026: ترامب وأردوغان وشي وسط خلافات العشرين",
+    "seoTitle": "قمة العشرين في ميامي 2026: إعلان دورال والخلافات",
+    "seoTitleAbsolute": true,
+    "description": "إعلان دورال ولقاءات ترامب بأردوغان وشي ورفض البرازيل: قراءة موثقة لحصيلة قمة ميامي وحدود الالتزامات المنشورة.",
+    "excerpt": "إعلان دورال ولقاءات ترامب بأردوغان وشي ورفض البرازيل: قراءة موثقة لحصيلة قمة ميامي وحدود الالتزامات المنشورة.",
+    "headlineHighlights": {
+      "red": "ميامي 2026",
+      "gold": "خلافات العشرين"
+    },
+    "keywords": [
+      "ميامي 2026",
+      "خلافات العشرين"
+    ],
+    "searchIntent": "إعلان دورال ولقاءات ترامب بأردوغان وشي ورفض البرازيل: قراءة موثقة لحصيلة قمة ميامي وحدود الالتزامات المنشورة.",
+    "category": "World",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration.jpg",
+      "alt": "رسم تحريري بمساعدة الذكاء الاصطناعي لأردوغان وترامب وشي أمام أعلام وخلفية لميامي",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "جمعت قمة مجموعة العشرين قرب ميامي في 14 و15 ديسمبر 2026 دونالد ترامب ورجب طيب أردوغان وشي جين بينغ في إطار دبلوماسي واحد، دون أن تنهي الخلافات بشأن جدول الاقتصاد الدولي. واستضاف منتجع ترامب ناشيونال دورال ميامي جلسات عن النمو والابتكار والطاقة إلى جانب اللقاءات الثنائية. ونشرت الولايات المتحدة إعلان دورال في 15 ديسمبر، لكن رفض البرازيل تأييده يعني أن صدور الوثيقة لا يمثل اتفاق جميع الأعضاء. [المصدر · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [المصدر · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/) [المصدر · agenciagov.ebc.com.br](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos)"
+      },
+      {
+        "type": "heading",
+        "text": "ماذا أنتجت القمة؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "ركز الإعلان على النمو وتحديث التنظيم وتوفير الطاقة والابتكار والتجارة، ووصفت خلاصة المجلس الأوروبي نقاشات عن الذكاء الاصطناعي وفرص التقنيات الجديدة للإنتاجية والتنمية. وتسجل هذه اللغة أولويات ونوايا سياسية، ولا تشكل بمفردها جدولا للتعريفات الجمركية أو قواعد دولية ملزمة للذكاء الاصطناعي أو مشروعا ممولا. ويعتمد أثرها العملي على ترجمتها إلى قرارات وطنية وإجراءات منسقة وتنفيذ يمكن تتبعه. [المصدر · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [المصدر · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_769]]",
+        "caption": "ما تثبته السجلات",
+        "headings": [
+          "البند",
+          "النطاق الموثق"
+        ],
+        "rows": [
+          [
+            "القمة",
+            "14 و15 ديسمبر 2026، دورال قرب ميامي"
+          ],
+          [
+            "الإعلان",
+            "نشر في 15 ديسمبر؛ البرازيل لم تؤيده"
+          ],
+          [
+            "اللقاءات",
+            "عشاء شي وترامب واجتماع أردوغان وترامب موثقان"
+          ],
+          [
+            "العضوية",
+            "19 دولة والاتحادان الأوروبي والإفريقي"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "تتمثل قوة المجموعة في جمع اقتصادات مختلفة الأنظمة السياسية والاحتياجات التنموية والتفضيلات، لكن هذا التنوع يصعب صياغة موقف مشترك. وقد تحدد وثيقة مجالات تعاون مع بقاء خلافات مهمة. لذلك يتطلب فهم حصيلة ميامي النظر في مؤيدي النص ومضمونه وما غاب عنه، دون اعتبار وجود إعلان دليلا على اختفاء النزاعات الأساسية. [المصدر · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [المصدر · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/)"
+      },
+      {
+        "type": "heading",
+        "text": "ترامب وشي: حوار وحدود معلنة"
+      },
+      {
+        "type": "paragraph",
+        "text": "قالت الخارجية الصينية إن شي حضر عشاء أقامه ترامب في دورال مساء 15 ديسمبر بالتوقيت المحلي. ووصفت تبادل الآراء بشأن العلاقات الصينية الأمريكية والقضايا المشتركة، وقدمت اللقاء بصورة إيجابية. وهذه رواية بكين للمحادثات، تثبت حدوث تواصل دبلوماسي ولا تجيز استنتاج تسوية تجارية غير منشورة أو انتهاء جميع الخلافات. وأي تنازل محدد يحتاج دليلا عاما مستقلا. [المصدر · www.fmprc.gov.cn](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html)"
+      },
+      {
+        "type": "heading",
+        "text": "أجندة أردوغان الثنائية"
+      },
+      {
+        "type": "paragraph",
+        "text": "أكدت الرئاسة التركية مشاركة أردوغان، ووصفت خلاصة منفصلة نشرتها دائرة الاتصال في 15 ديسمبر اجتماعه بترامب على هامش القمة. وحددت التجارة والطاقة والاستثمار والتعاون الدفاعي ضمن الموضوعات. ووفق الرواية التركية، رحب أردوغان بمسار الحوار بشأن عودة تركيا إلى برنامج إف-35. لكن مناقشة عودة محتملة لا تؤكد وقوع إعادة الانضمام أو إتمام صفقة شراء؛ فالنص يسجل موقف أنقرة والقضايا المطروحة. [المصدر · www.tccb.gov.tr](https://www.tccb.gov.tr/haberler/410/168330/g20-liderler-zirvesi-abd-de-basladi) [المصدر · www.iletisim.gov.tr](https://www.iletisim.gov.tr/englIsh/haberler/detay/president-erdogan-meets-with-president-trump-of-the-u.s-15-12-26)"
+      },
+      {
+        "type": "heading",
+        "text": "رفض البرازيل يغير قراءة الإعلان"
+      },
+      {
+        "type": "paragraph",
+        "text": "أعلنت الخارجية البرازيلية أنها لا تعترف بالوثيقة الأمريكية إعلانا لقادة المجموعة. وشملت اعتراضاتها غياب تغير المناخ والتحول في الطاقة وأولويات التنمية المستدامة، إلى جانب استبعاد جنوب إفريقيا من أعمال العام. ولا تتضمن قائمة المؤيدين المنشورة لدى البيت الأبيض البرازيل أو جنوب إفريقيا. والتمييز مهم: حضرت البرازيل القمة وامتنعت عن التأييد، بينما كان غياب جنوب إفريقيا نزاعا منفصلا بشأن المشاركة. [المصدر · agenciagov.ebc.com.br](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos) [المصدر · agenciabrasil.ebc.com.br](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca)"
+      },
+      {
+        "type": "heading",
+        "text": "من تمثل مجموعة العشرين؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تضم المجموعة 19 دولة والاتحاد الأوروبي والاتحاد الإفريقي، الذي أصبح عضوا دائما في 2023. ولا يعني اسمها وجود عشرين دولة منفردة، كما لا يلغي غياب وفد عضوية بلاده تلقائيا. ووفق العرض الرسمي الكندي، تستضيف المملكة المتحدة القمة التالية في 2027. وتؤثر الرئاسة الدورية في جدول العمل، لكن مصالح الأعضاء تتجاوز أولويات الدولة المضيفة وحدها. [المصدر · au.int](https://au.int/en/newsevents/20261214/african-union-g20-leaders-summit) [المصدر · www.international.gc.ca](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ستتحدد أهمية ميامي الطويلة بما يليها من تنفيذ. فالنصوص العامة تسمح بفحص الالتزامات والمشاركة وما أغفل، بينما تكشف القرارات اللاحقة ما يتحول إلى سياسة. وأظهرت القمة استمرار الحاجة إلى الاتصال بين الاقتصادات الكبرى مع خلاف حاد بشأن أولويات التعاون. وكان ترامب وأردوغان وشي مشاركين بارزين، لكن تقييم النتيجة يستند إلى السجلات المنشورة ومواقف الحكومات المختلفة، لا حضور الصورة أو تقدير المضيف لنجاحه. [المصدر · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [المصدر · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/) [المصدر · agenciagov.ebc.com.br](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولملف آخر يستلزم فصل الإعلان عن التنفيذ، اقرأ [خطط تركيا الاستثمارية المرتبطة بكوب31](/articles/turkiye-cop31-26-billion-investment-deals-plans/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.whitehouse.gov",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+      },
+      {
+        "label": "المصدر · www.consilium.europa.eu",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      },
+      {
+        "label": "المصدر · agenciagov.ebc.com.br",
+        "url": "https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos"
+      },
+      {
+        "label": "المصدر · www.fmprc.gov.cn",
+        "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html"
+      },
+      {
+        "label": "المصدر · www.tccb.gov.tr",
+        "url": "https://www.tccb.gov.tr/haberler/410/168330/g20-liderler-zirvesi-abd-de-basladi"
+      },
+      {
+        "label": "المصدر · www.iletisim.gov.tr",
+        "url": "https://www.iletisim.gov.tr/englIsh/haberler/detay/president-erdogan-meets-with-president-trump-of-the-u.s-15-12-26"
+      },
+      {
+        "label": "المصدر · agenciabrasil.ebc.com.br",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"
+      },
+      {
+        "label": "المصدر · au.int",
+        "url": "https://au.int/en/newsevents/20261214/african-union-g20-leaders-summit"
+      },
+      {
+        "label": "المصدر · www.international.gc.ca",
+        "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng"
+      }
+    ],
+    "faq": [
+      {
+        "question": "متى وأين عقدت القمة؟",
+        "answer": "في 14 و15 ديسمبر 2026 بترامب ناشيونال دورال ميامي قرب ميامي."
+      },
+      {
+        "question": "هل أيد جميع الأعضاء إعلان دورال؟",
+        "answer": "لا، قالت البرازيل إنها لا تعترف بالنص المنشور إعلانا لقادة المجموعة."
+      },
+      {
+        "question": "هل أكد لقاء أردوغان العودة إلى إف-35؟",
+        "answer": "لا، وصفت الرواية التركية حوارا لا إعادة انضمام مكتملة."
+      },
+      {
+        "question": "هل ينشئ الإعلان سياسات وطنية ملزمة مباشرة؟",
+        "answer": "يسجل التزامات وأولويات سياسية يحتاج تنفيذها قرارات لاحقة."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration/",
+    "path": "/es/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "G20 en Miami: Trump, Erdoğan y Xi entre desacuerdos",
+    "seoTitle": "G20 Miami 2026: Trump, Erdoğan, Xi y la Declaración de Doral",
+    "seoTitleAbsolute": true,
+    "description": "Declaración de Doral, reuniones bilaterales y rechazo de Brasil: resultados documentados y límites de los compromisos del G20 de Miami.",
+    "excerpt": "Declaración de Doral, reuniones bilaterales y rechazo de Brasil: resultados documentados y límites de los compromisos del G20 de Miami.",
+    "headlineHighlights": {
+      "red": "G20",
+      "gold": "desacuerdos"
+    },
+    "keywords": [
+      "G20",
+      "desacuerdos"
+    ],
+    "searchIntent": "Declaración de Doral, reuniones bilaterales y rechazo de Brasil: resultados documentados y límites de los compromisos del G20 de Miami.",
+    "category": "World",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration.jpg",
+      "alt": "Ilustración editorial asistida por IA de Erdoğan, Trump y Xi con banderas y Miami al fondo",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La cumbre del G20 celebrada cerca de Miami el 14 y 15 de diciembre de 2026 reunió a Donald Trump, Recep Tayyip Erdoğan y Xi Jinping sin eliminar las diferencias sobre la agenda económica internacional. Trump National Doral Miami acogió sesiones sobre crecimiento, innovación y energía, además de encuentros bilaterales. Estados Unidos publicó la Declaración de Doral el 15 de diciembre. La negativa de Brasil a respaldarla es fundamental: publicar un documento no significó el acuerdo de todos los miembros. [Fuente · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [Fuente · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/) [Fuente · agenciagov.ebc.com.br](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos)"
+      },
+      {
+        "type": "heading",
+        "text": "Qué produjo la cumbre"
+      },
+      {
+        "type": "paragraph",
+        "text": "La declaración destacó crecimiento, modernización regulatoria, suministro energético, innovación y comercio. El Consejo Europeo también describió debates sobre inteligencia artificial y posibles mejoras de productividad. Ese lenguaje expresa prioridades políticas. No constituye por sí mismo un arancel, un código internacional vinculante sobre IA ni un proyecto financiado. Su alcance dependerá de las decisiones nacionales, la coordinación y una aplicación comprobable. [Fuente · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [Fuente · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_769]]",
+        "caption": "Qué consta en los registros",
+        "headings": [
+          "Tema",
+          "Alcance verificado"
+        ],
+        "rows": [
+          [
+            "Cumbre",
+            "14–15 de diciembre de 2026, Doral cerca de Miami"
+          ],
+          [
+            "Declaración",
+            "Publicada el día 15; Brasil no la respaldó"
+          ],
+          [
+            "Reuniones",
+            "Cena Xi–Trump y encuentro Erdoğan–Trump documentados"
+          ],
+          [
+            "Miembros",
+            "19 países, UE y Unión Africana"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La capacidad del G20 para reunir economías con sistemas políticos y necesidades diferentes es una fortaleza que también dificulta negociar un texto común. Un comunicado puede abrir espacios de cooperación dejando divergencias importantes. Interpretar Miami exige examinar respaldos, contenidos y ausencias, sin confundir la existencia de una declaración con la desaparición de los desacuerdos. [Fuente · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [Fuente · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/)"
+      },
+      {
+        "type": "heading",
+        "text": "Trump y Xi: diálogo y límites"
+      },
+      {
+        "type": "paragraph",
+        "text": "El Ministerio de Exteriores chino informó de que Xi asistió a una cena ofrecida por Trump en Doral la noche del 15 de diciembre, hora local. Su comunicado describió intercambios sobre la relación bilateral y preocupaciones comunes, con una valoración positiva. Es el relato de Pekín: confirma un encuentro diplomático, pero no permite deducir un acuerdo comercial no publicado ni la solución de todas las tensiones. [Fuente · www.fmprc.gov.cn](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html)"
+      },
+      {
+        "type": "heading",
+        "text": "La agenda bilateral de Erdoğan"
+      },
+      {
+        "type": "paragraph",
+        "text": "La presidencia turca confirmó la participación de Erdoğan. Un comunicado de la dirección de comunicación publicado el 15 de diciembre describió su reunión con Trump: comercio, energía, inversión y cooperación de defensa. Según ese relato, Erdoğan valoró positivamente el diálogo sobre el regreso de Türkiye al programa F-35. Debatir ese regreso no confirma una reincorporación efectiva ni un contrato de adquisición cerrado. [Fuente · www.tccb.gov.tr](https://www.tccb.gov.tr/haberler/410/168330/g20-liderler-zirvesi-abd-de-basladi) [Fuente · www.iletisim.gov.tr](https://www.iletisim.gov.tr/englIsh/haberler/detay/president-erdogan-meets-with-president-trump-of-the-u.s-15-12-26)"
+      },
+      {
+        "type": "heading",
+        "text": "El rechazo brasileño cambia la lectura del texto"
+      },
+      {
+        "type": "paragraph",
+        "text": "Exteriores de Brasil declaró que no reconocía el documento estadounidense como declaración de líderes del G20. Criticó la omisión del cambio climático, la transición energética y prioridades de desarrollo sostenible, además de la exclusión de Sudáfrica de los trabajos del año. La lista de apoyos de la Casa Blanca no incluye a Brasil ni a Sudáfrica. Brasil asistió pero no respaldó el texto; la ausencia sudafricana fue una disputa distinta sobre participación. [Fuente · agenciagov.ebc.com.br](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos) [Fuente · agenciabrasil.ebc.com.br](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca)"
+      },
+      {
+        "type": "heading",
+        "text": "A quién representa el G20"
+      },
+      {
+        "type": "paragraph",
+        "text": "El foro reúne 19 países, la Unión Europea y la Unión Africana, miembro permanente desde 2023. Su nombre no significa literalmente veinte países individuales. La ausencia de una delegación tampoco elimina automáticamente su membresía. Según la información oficial canadiense, el Reino Unido será anfitrión en 2027. La presidencia rotatoria influye en la agenda, mientras los intereses de los miembros superan los del país anfitrión. [Fuente · au.int](https://au.int/en/newsevents/20261214/african-union-g20-leaders-summit) [Fuente · www.international.gc.ca](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La importancia duradera de Miami dependerá de sus consecuencias. Los textos permiten examinar compromisos, participación y omisiones; las decisiones posteriores mostrarán qué se convierte en política. La reunión reveló necesidad de diálogo y desacuerdos sobre sus prioridades. Trump, Erdoğan y Xi participaron en ese proceso, pero una fotografía o la valoración del anfitrión no bastan para medir sus resultados. [Fuente · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [Fuente · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/) [Fuente · agenciagov.ebc.com.br](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para distinguir anuncios y aplicación en otro caso, explora [los planes de inversión de Türkiye vinculados a la COP31](/articles/turkiye-cop31-26-billion-investment-deals-plans/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.whitehouse.gov",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+      },
+      {
+        "label": "Fuente · www.consilium.europa.eu",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      },
+      {
+        "label": "Fuente · agenciagov.ebc.com.br",
+        "url": "https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos"
+      },
+      {
+        "label": "Fuente · www.fmprc.gov.cn",
+        "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html"
+      },
+      {
+        "label": "Fuente · www.tccb.gov.tr",
+        "url": "https://www.tccb.gov.tr/haberler/410/168330/g20-liderler-zirvesi-abd-de-basladi"
+      },
+      {
+        "label": "Fuente · www.iletisim.gov.tr",
+        "url": "https://www.iletisim.gov.tr/englIsh/haberler/detay/president-erdogan-meets-with-president-trump-of-the-u.s-15-12-26"
+      },
+      {
+        "label": "Fuente · agenciabrasil.ebc.com.br",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"
+      },
+      {
+        "label": "Fuente · au.int",
+        "url": "https://au.int/en/newsevents/20261214/african-union-g20-leaders-summit"
+      },
+      {
+        "label": "Fuente · www.international.gc.ca",
+        "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuándo y dónde fue la cumbre?",
+        "answer": "El 14 y 15 de diciembre de 2026 en Trump National Doral Miami, cerca de Miami."
+      },
+      {
+        "question": "¿Todos respaldaron la declaración?",
+        "answer": "No. Brasil no la reconoció como declaración de líderes del G20."
+      },
+      {
+        "question": "¿Se confirmó el regreso turco al F-35?",
+        "answer": "No. El comunicado describió diálogo, no una reincorporación completada."
+      },
+      {
+        "question": "¿La declaración crea políticas nacionales vinculantes por sí sola?",
+        "answer": "Expresa compromisos políticos cuya aplicación requiere decisiones posteriores."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration/",
+    "path": "/fr/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "G20 à Miami: Trump, Erdoğan et Xi face aux désaccords",
+    "seoTitle": "G20 Miami 2026: Trump, Erdoğan, Xi et la déclaration de Doral",
+    "seoTitleAbsolute": true,
+    "description": "Déclaration de Doral, entretiens bilatéraux et refus brésilien: comprendre les résultats documentés et les limites du G20 de Miami.",
+    "excerpt": "Déclaration de Doral, entretiens bilatéraux et refus brésilien: comprendre les résultats documentés et les limites du G20 de Miami.",
+    "headlineHighlights": {
+      "red": "G20",
+      "gold": "désaccords"
+    },
+    "keywords": [
+      "G20",
+      "désaccords"
+    ],
+    "searchIntent": "Déclaration de Doral, entretiens bilatéraux et refus brésilien: comprendre les résultats documentés et les limites du G20 de Miami.",
+    "category": "World",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration.jpg",
+      "alt": "Illustration éditoriale assistée par IA d’Erdoğan, Trump et Xi devant des drapeaux et Miami",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le sommet du G20 organisé près de Miami les 14 et 15 décembre 2026 a réuni Donald Trump, Recep Tayyip Erdoğan et Xi Jinping sans effacer les désaccords sur l’agenda économique international. Au Trump National Doral Miami, les discussions sur la croissance, l’innovation et l’énergie ont accompagné les échanges bilatéraux. Les États-Unis ont publié la déclaration de Doral le 15 décembre. Le refus brésilien de l’approuver est essentiel: sa publication ne signifie pas un accord de tous les membres. [Source · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [Source · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/) [Source · agenciagov.ebc.com.br](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que le sommet a produit"
+      },
+      {
+        "type": "paragraph",
+        "text": "La déclaration met l’accent sur la croissance, la modernisation réglementaire, l’approvisionnement énergétique, l’innovation et le commerce. Le Conseil européen décrit aussi des discussions sur l’intelligence artificielle et les gains possibles de productivité. Ce langage exprime des priorités politiques. Il ne constitue pas, à lui seul, un barème douanier, un code international contraignant sur l’IA ou un projet financé. Sa portée dépendra des décisions nationales et de leur mise en œuvre. [Source · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [Source · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_769]]",
+        "caption": "Ce qui est établi",
+        "headings": [
+          "Élément",
+          "Portée vérifiée"
+        ],
+        "rows": [
+          [
+            "Sommet",
+            "14–15 décembre 2026, Doral près de Miami"
+          ],
+          [
+            "Déclaration",
+            "Publiée le 15; refus d’approbation du Brésil"
+          ],
+          [
+            "Entretiens",
+            "Dîner Xi–Trump et rencontre Erdoğan–Trump documentés"
+          ],
+          [
+            "Membres",
+            "19 pays, UE et Union africaine"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La capacité du G20 à rassembler des économies aux systèmes politiques et aux besoins différents constitue sa force, mais complique la négociation d’un texte commun. Un communiqué peut ouvrir des coopérations tout en laissant des divergences importantes. Lire le résultat de Miami suppose donc de vérifier les soutiens, le contenu et les sujets absents, sans conclure que la publication d’une déclaration a supprimé les désaccords. [Source · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [Source · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/)"
+      },
+      {
+        "type": "heading",
+        "text": "Trump et Xi: le dialogue et ses limites"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le ministère chinois des Affaires étrangères indique que Xi a participé à un dîner offert par Trump à Doral le soir du 15 décembre, heure locale. Son compte rendu décrit des échanges sur les relations sino-américaines et des préoccupations communes, en présentant la rencontre positivement. Il s’agit du récit de Pékin. Il confirme un contact diplomatique, sans autoriser à inventer un règlement commercial non publié ou la résolution de toutes les frictions. [Source · www.fmprc.gov.cn](https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html)"
+      },
+      {
+        "type": "heading",
+        "text": "L’agenda bilatéral d’Erdoğan"
+      },
+      {
+        "type": "paragraph",
+        "text": "La présidence turque a confirmé la participation d’Erdoğan. Un compte rendu distinct, publié le 15 décembre par la direction de la communication, décrit son entretien avec Trump en marge du sommet: commerce, énergie, investissements et défense. Selon ce texte, Erdoğan s’est félicité du dialogue concernant un retour de la Türkiye au programme F-35. Évoquer ce retour ne confirme pas une réintégration effective ni un contrat d’acquisition conclu. [Source · www.tccb.gov.tr](https://www.tccb.gov.tr/haberler/410/168330/g20-liderler-zirvesi-abd-de-basladi) [Source · www.iletisim.gov.tr](https://www.iletisim.gov.tr/englIsh/haberler/detay/president-erdogan-meets-with-president-trump-of-the-u.s-15-12-26)"
+      },
+      {
+        "type": "heading",
+        "text": "Le refus brésilien modifie la lecture du texte"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le ministère brésilien des Affaires étrangères a déclaré ne pas reconnaître le document américain comme une déclaration des dirigeants du G20. Il critique notamment l’absence du climat, de la transition énergétique et de priorités de développement durable, ainsi que l’exclusion de l’Afrique du Sud des travaux de l’année. La liste d’approbation publiée par la Maison-Blanche n’inclut ni le Brésil ni l’Afrique du Sud. Le Brésil était présent mais n’a pas approuvé le texte; l’absence sud-africaine relève d’un autre différend. [Source · agenciagov.ebc.com.br](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos) [Source · agenciabrasil.ebc.com.br](https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca)"
+      },
+      {
+        "type": "heading",
+        "text": "Ce que représente le G20"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le forum comprend 19 pays, l’Union européenne et l’Union africaine, membre permanent depuis 2023. Son nom ne désigne donc pas littéralement vingt pays individuels. L’absence d’une délégation ne supprime pas automatiquement une adhésion. Selon la présentation officielle canadienne, le Royaume-Uni prendra la présidence en 2027. Cette rotation influe sur l’agenda, tandis que les intérêts des membres dépassent ceux du seul pays hôte. [Source · au.int](https://au.int/en/newsevents/20261214/african-union-g20-leaders-summit) [Source · www.international.gc.ca](https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La portée durable de Miami dépendra des suites. Les textes permettent d’examiner engagements, participation et omissions; les décisions ultérieures montreront ce qui devient politique publique. La rencontre révèle à la fois le besoin de dialogue entre grandes économies et des désaccords sur les priorités de coopération. Trump, Erdoğan et Xi y ont participé, mais une photographie ou l’appréciation de l’hôte ne suffisent pas à mesurer le résultat. [Source · www.whitehouse.gov](https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/) [Source · www.consilium.europa.eu](https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/) [Source · agenciagov.ebc.com.br](https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour distinguer annonces et mise en œuvre dans un autre dossier, lire [les projets d’investissement de la Türkiye autour de la COP31](/articles/turkiye-cop31-26-billion-investment-deals-plans/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.whitehouse.gov",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/"
+      },
+      {
+        "label": "Source · www.consilium.europa.eu",
+        "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2026/12/14-15/"
+      },
+      {
+        "label": "Source · agenciagov.ebc.com.br",
+        "url": "https://agenciagov.ebc.com.br/noticias/202612/governo-brasileiro-aponta-tentativa-de-uso-do-g20-para-legitimar-sancoes-dos-estados-unidos"
+      },
+      {
+        "label": "Source · www.fmprc.gov.cn",
+        "url": "https://www.fmprc.gov.cn/mfa_eng/xw/zyxw/202612/t20261216_12080827.html"
+      },
+      {
+        "label": "Source · www.tccb.gov.tr",
+        "url": "https://www.tccb.gov.tr/haberler/410/168330/g20-liderler-zirvesi-abd-de-basladi"
+      },
+      {
+        "label": "Source · www.iletisim.gov.tr",
+        "url": "https://www.iletisim.gov.tr/englIsh/haberler/detay/president-erdogan-meets-with-president-trump-of-the-u.s-15-12-26"
+      },
+      {
+        "label": "Source · agenciabrasil.ebc.com.br",
+        "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca"
+      },
+      {
+        "label": "Source · au.int",
+        "url": "https://au.int/en/newsevents/20261214/african-union-g20-leaders-summit"
+      },
+      {
+        "label": "Source · www.international.gc.ca",
+        "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quand et où le sommet a-t-il eu lieu?",
+        "answer": "Les 14 et 15 décembre 2026 au Trump National Doral Miami, près de Miami."
+      },
+      {
+        "question": "Tous les membres ont-ils approuvé la déclaration?",
+        "answer": "Non. Le Brésil ne l’a pas reconnue comme déclaration des dirigeants du G20."
+      },
+      {
+        "question": "Le retour turc au F-35 est-il confirmé?",
+        "answer": "Non. Le compte rendu décrit un dialogue, pas une réintégration accomplie."
+      },
+      {
+        "question": "La déclaration crée-t-elle directement des politiques contraignantes?",
+        "answer": "Elle exprime des engagements politiques dont l’application exige d’autres décisions."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/galileo-and-the-church/",
     "path": "/ar/articles/galileo-and-the-church/",
     "kind": "article",
@@ -253716,6 +254796,540 @@
         "answer": "Non. Elle flotte déjà. Un enjeu majeur est la perte d’appui qui peut accélérer l’écoulement de la glace continentale vers la mer."
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/high-risk-prisons-violence-isolation-human-rights/",
+    "path": "/ar/articles/high-risk-prisons-violence-isolation-human-rights/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "داخل السجون عالية الخطورة: العنف والعزل وحقوق الإنسان",
+    "seoTitle": "السجون عالية الخطورة: العنف والعزل وحقوق الإنسان",
+    "seoTitleAbsolute": true,
+    "description": "حالات موثقة من ليتورال وصيدنايا وسيكوت وألكاتراز التاريخي تشرح مخاطر الاحتجاز وحدود الأدلة والمعايير الدولية.",
+    "excerpt": "حالات موثقة من ليتورال وصيدنايا وسيكوت وألكاتراز التاريخي تشرح مخاطر الاحتجاز وحدود الأدلة والمعايير الدولية.",
+    "headlineHighlights": {
+      "red": "السجون عالية الخطورة",
+      "gold": "حقوق الإنسان"
+    },
+    "keywords": [
+      "السجون عالية الخطورة",
+      "حقوق الإنسان"
+    ],
+    "searchIntent": "حالات موثقة من ليتورال وصيدنايا وسيكوت وألكاتراز التاريخي تشرح مخاطر الاحتجاز وحدود الأدلة والمعايير الدولية.",
+    "category": "World",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/high-risk-prisons-violence-isolation-human-rights.jpg",
+      "alt": "رسم تحريري بمساعدة الذكاء الاصطناعي لممر سجن متخيل وأشخاص خلف قضبان الزنازين",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "قد ينشأ خطر السجن من العنف بين المحتجزين أو إساءة المسؤولين أو قصور الرعاية أو العزل الضار. وهذه مخاطر مختلفة لا يجمعها ترتيب عالمي موحد معتمد يسمح بمقارنتها مباشرة. وتفيد دراسة الحالات الموثقة أكثر من منح سجن مرتبة مثيرة: أزمة ليتورال في الإكوادور، والانتهاكات المحققة في صيدنايا بسوريا وسيكوت في السلفادور، والتجربة التاريخية لألكاتراز. وتطرح كل منها أسئلة مختلفة عن الاحتجاز والأمن ومسؤولية الدولة. [المصدر · www.unodc.org](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf) [المصدر · www.oas.org](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp)"
+      },
+      {
+        "type": "heading",
+        "text": "الإكوادور: حين يطغى العنف على إدارة السجون"
+      },
+      {
+        "type": "paragraph",
+        "text": "قتل عنف 28 سبتمبر 2021 في سجن ليتورال بغواياكيل 118 سجينا وفق تقرير الخارجية الأمريكية عن ذلك العام. وربطت لجنة الدول الأمريكية لحقوق الإنسان أزمة السجون الأوسع بسنوات من إهمال الدولة وغياب سياسة جنائية شاملة، إلى جانب العنف والفساد. وسجل تقريرها في 2022 عدد 316 وفاة رهن الاحتجاز خلال أزمة 2021. وهذا رقم وطني لا حصيلة حادثة ليتورال المنفردة. [المصدر · www.oas.org](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp) [المصدر · 2021-2025.state.gov](https://2021-2025.state.gov/report/custom/f9fad6ce53/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_772]]",
+        "caption": "أربع حالات وأدلة مختلفة",
+        "headings": [
+          "الحالة",
+          "نطاق السجل"
+        ],
+        "rows": [
+          [
+            "ليتورال",
+            "118 وفاة في حادثة 28 سبتمبر 2021"
+          ],
+          [
+            "صيدنايا",
+            "تقدير العفو لإعدامات سبتمبر 2011 حتى ديسمبر 2015"
+          ],
+          [
+            "سيكوت",
+            "سياسة أمنية وتحقيق في المعاملة منشور في 2025"
+          ],
+          [
+            "ألكاتراز",
+            "المرحلة الاتحادية 1934–1963، لا ترتيب حالي للعنف"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "لا يضمن تأمين المحيط سيطرة فعلية داخل السجن. فالأفراد والتصنيف والفساد والخدمات الأساسية ونفوذ الجماعات المنظمة تشكل الحياة اليومية. وحتى حين يرتكب سجناء القتل، تبقى للدولة واجبات حماية من تحتجزهم والتحقيق في الإخفاقات. وتوضح الإكوادور أن التركيز على عنف المحتجزين وحده يغفل الظروف المؤسسية التي حددتها اللجنة، كما يخلط حادثا مع أزمة على نطاق نظام كامل. [المصدر · www.oas.org](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp)"
+      },
+      {
+        "type": "heading",
+        "text": "صيدنايا: انتهاكات الدولة والبحث عن المفقودين"
+      },
+      {
+        "type": "paragraph",
+        "text": "قدرت منظمة العفو الدولية في تحقيقها المنشور في 2017 إعدام ما بين خمسة آلاف وثلاثة عشر ألف شخص خارج القضاء في صيدنايا بين سبتمبر 2011 وديسمبر 2015، اعتمادا على شهادات ومعلومات عن إجراءات السجن. ويخص التقدير فترة وفئة من الوفيات، لا جميع وفيات الاحتجاز السورية. وحرر سجناء مع سقوط حكم الأسد في ديسمبر 2024، ثم وصفت إحاطة أممية لقاء المبعوث الخاص بمفرج عنهم وعائلات مفقودين في الموقع. [المصدر · www.amnesty.org](https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/) [المصدر · www.un.org](https://www.un.org/sg/en/content/highlight/2024-12-16.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولا تكشف نهاية نظام احتجاز تلقائيا مصير قريب مفقود. فالسجلات والشهادات والتعرف إلى الضحايا وحفظ الأدلة تبقى أساسية للمساءلة. ويجب توضيح الزمن: لا تصف انتهاكات عهد الأسد بالضرورة تشغيل سجن حالي بالطريقة نفسها. ويمكن الاعتراف بخطورة النتائج دون جمع تقديرات متباينة أو تحويل حكايات غير مثبتة عن المبنى إلى حقائق. [المصدر · www.amnesty.org](https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/) [المصدر · www.un.org](https://www.un.org/sg/en/content/highlight/2024-12-16.html)"
+      },
+      {
+        "type": "heading",
+        "text": "سيكوت: الأهداف الأمنية ومعاملة المحتجزين"
+      },
+      {
+        "type": "paragraph",
+        "text": "قدمت السلطات السلفادورية سيكوت في يناير 2023 ضمن حملتها على العصابات، وأصبح سجن تيكولوكا رمزا بارزا لهذه الاستراتيجية. وحقق تقرير هيومن رايتس ووتش وكريستوسال في نوفمبر 2025 في معاملة فنزويليين نقلوا من الولايات المتحدة، وأبلغ عن تعذيب وانتهاكات خطيرة اعتمادا على مقابلات ومواد مساندة. والهدف الحكومي المعلن ونتائج التحقيق نوعان مختلفان من الأدلة؛ فلا يثبت هدف أمني الوضع القانوني أو المعاملة لكل محتجز. [المصدر · www.hrw.org](https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el) [المصدر · www.seguridad.gob.sv](https://www.seguridad.gob.sv/presidente-nayib-bukele-presenta-el-centro-de-confinamiento-del-terrorismo/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "والفصل بين المحتجز والمحكوم أساسي؛ فالاتهام أو النقل أو الوصف الرسمي لا يحل محل إجراء قانوني فردي. كما لا تكفي جولة مضبوطة أو صورة لافتة لتقييم الظروف. وتوفر المقابلات السرية والسجلات الطبية ووصول المراقبين المستقلين وحق الطعن أدلة أقوى. وتصف أرقام السعة التصميم أو الإدارة، لا الإشغال الفعلي أو إنسانية الظروف بالضرورة، ولا تنتج وحدها ترتيبا عالميا للخطر. [المصدر · www.unodc.org](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf) [المصدر · www.hrw.org](https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el)"
+      },
+      {
+        "type": "heading",
+        "text": "ألكاتراز: فصل المؤسسة التاريخية عن أسطورتها"
+      },
+      {
+        "type": "paragraph",
+        "text": "تقدم مرحلة ألكاتراز الاتحادية بين 1934 و1963 مقارنة تاريخية. وتوضح خدمة المتنزهات الوطنية الأمريكية أن النقل إليه ارتبط كثيرا بسلوك السجين في مؤسسات اتحادية أخرى، لا بالجريمة الأصلية وحدها، وتنسب إغلاقه إلى كلفة تشغيل سجن جزيرة. فالسمعة بصعوبة الهرب أو شدة الانضباط تختلف عن معدل مقاس للعنف القاتل، وهي أفكار تدمجها الثقافة الشعبية كثيرا في صورة واحدة. [المصدر · www.nps.gov](https://www.nps.gov/places/us-penitentiary-alcatraz-seven-prisons.htm)"
+      },
+      {
+        "type": "heading",
+        "text": "معيار لتقييم الظروف"
+      },
+      {
+        "type": "paragraph",
+        "text": "تضع قواعد نيلسون مانديلا الأممية معايير دنيا لمعاملة السجناء. وتعرف الحبس الانفرادي بأنه 22 ساعة أو أكثر يوميا دون تواصل إنساني ذي معنى، والمطول بأنه أكثر من 15 يوما متتاليا، وتحظر ضمن المعايير العزل غير المحدد والمطول. وتشمل الرعاية والنظافة والسجلات والتفتيش. وهي مراجع لاحتجاز إنساني، لا ترتيب للسجون أو إثبات لامتثالها. والسؤال المركزي هو حماية من تحت سيطرة الدولة بممارسات قانونية خاضعة للمساءلة والفحص المستقل. [المصدر · www.unodc.org](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولنهج مختلف في السياسة الجنائية، اقرأ عن [العقوبات البديلة في المغرب](/articles/morocco-law-43-22-alternative-sentences-justice/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.unodc.org",
+        "url": "https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf"
+      },
+      {
+        "label": "المصدر · www.oas.org",
+        "url": "https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp"
+      },
+      {
+        "label": "المصدر · 2021-2025.state.gov",
+        "url": "https://2021-2025.state.gov/report/custom/f9fad6ce53/"
+      },
+      {
+        "label": "المصدر · www.amnesty.org",
+        "url": "https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/"
+      },
+      {
+        "label": "المصدر · www.un.org",
+        "url": "https://www.un.org/sg/en/content/highlight/2024-12-16.html"
+      },
+      {
+        "label": "المصدر · www.hrw.org",
+        "url": "https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el"
+      },
+      {
+        "label": "المصدر · www.seguridad.gob.sv",
+        "url": "https://www.seguridad.gob.sv/presidente-nayib-bukele-presenta-el-centro-de-confinamiento-del-terrorismo/"
+      },
+      {
+        "label": "المصدر · www.nps.gov",
+        "url": "https://www.nps.gov/places/us-penitentiary-alcatraz-seven-prisons.htm"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل يوجد ترتيب عالمي موحد موثوق للسجون الخطرة؟",
+        "answer": "لا، فالوفيات والانتهاكات والعزل والشفافية مخاطر مختلفة وغير قابلة للمقارنة دائما."
+      },
+      {
+        "question": "هل وصف عالي الحراسة يثبت المعاملة الإنسانية؟",
+        "answer": "لا، يحتاج التصميم الأمني والإجراء القانوني والمعاملة أدلة منفصلة."
+      },
+      {
+        "question": "ما العزل المطول وفق قواعد مانديلا؟",
+        "answer": "أكثر من 15 يوما متتاليا، وتحظر المعايير العزل غير المحدد والمطول."
+      },
+      {
+        "question": "هل تصف حالتا صيدنايا وألكاتراز التشغيل الحالي؟",
+        "answer": "لا، تحدد المقالة الفترات التاريخية الموثقة بوضوح."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/high-risk-prisons-violence-isolation-human-rights/",
+    "path": "/es/articles/high-risk-prisons-violence-isolation-human-rights/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "Prisiones de alto riesgo: violencia y derechos",
+    "seoTitle": "Prisiones de alto riesgo: violencia y derechos humanos",
+    "seoTitleAbsolute": true,
+    "description": "Litoral, Saydnaya, CECOT y Alcatraz: casos documentados sobre riesgos, aislamiento y estándares internacionales, sin rankings infundados.",
+    "excerpt": "Litoral, Saydnaya, CECOT y Alcatraz: casos documentados sobre riesgos, aislamiento y estándares internacionales, sin rankings infundados.",
+    "headlineHighlights": {
+      "red": "Prisiones",
+      "gold": "derechos"
+    },
+    "keywords": [
+      "Prisiones",
+      "derechos"
+    ],
+    "searchIntent": "Litoral, Saydnaya, CECOT y Alcatraz: casos documentados sobre riesgos, aislamiento y estándares internacionales, sin rankings infundados.",
+    "category": "World",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/high-risk-prisons-violence-isolation-human-rights.jpg",
+      "alt": "Ilustración editorial asistida por IA de un pasillo penitenciario imaginado y personas tras barrotes",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Una prisión puede ser peligrosa por violencia entre internos, abusos de funcionarios, atención médica insuficiente o aislamiento perjudicial. Son riesgos diferentes y no existe una clasificación mundial única y reconocida que los haga comparables. Los casos documentados resultan más útiles: la crisis de Litoral en Ecuador, los abusos investigados en Saydnaya y CECOT, y la experiencia histórica de Alcatraz. Plantean preguntas distintas sobre custodia, seguridad y responsabilidad estatal. [Fuente · www.unodc.org](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf) [Fuente · www.oas.org](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp)"
+      },
+      {
+        "type": "heading",
+        "text": "Ecuador: violencia y gobierno penitenciario"
+      },
+      {
+        "type": "paragraph",
+        "text": "La violencia del 28 de septiembre de 2021 en Litoral, Guayaquil, mató a 118 presos según el informe anual del Departamento de Estado estadounidense. La Comisión Interamericana de Derechos Humanos vinculó la crisis nacional a años de abandono, ausencia de una política criminal integral, violencia y corrupción. Su informe de 2022 registró 316 muertes bajo custodia en la crisis de 2021. Ese total nacional no corresponde a un solo incidente en Litoral. [Fuente · www.oas.org](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp) [Fuente · 2021-2025.state.gov](https://2021-2025.state.gov/report/custom/f9fad6ce53/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_772]]",
+        "caption": "Cuatro casos y pruebas distintas",
+        "headings": [
+          "Caso",
+          "Alcance del registro"
+        ],
+        "rows": [
+          [
+            "Litoral",
+            "118 muertos en el episodio del 28 de septiembre de 2021"
+          ],
+          [
+            "Saydnaya",
+            "Estimación de Amnistía para septiembre de 2011–diciembre de 2015"
+          ],
+          [
+            "CECOT",
+            "Política de seguridad e investigación de 2025 sobre el trato"
+          ],
+          [
+            "Alcatraz",
+            "Etapa federal 1934–1963, sin clasificación actual"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Un perímetro seguro no garantiza control efectivo del interior. Personal, clasificación, corrupción, servicios básicos y grupos organizados influyen en la vida cotidiana. Aunque los homicidios los cometan otros internos, el Estado conserva deberes de protección e investigación. Ecuador obliga a considerar las condiciones institucionales señaladas por la comisión y a distinguir un episodio de una crisis nacional. [Fuente · www.oas.org](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp)"
+      },
+      {
+        "type": "heading",
+        "text": "Saydnaya: abusos estatales y búsqueda de desaparecidos"
+      },
+      {
+        "type": "paragraph",
+        "text": "La investigación de Amnistía Internacional de 2017 estimó entre 5.000 y 13.000 ejecuciones extrajudiciales en Saydnaya entre septiembre de 2011 y diciembre de 2015. Se basó en testimonios e información sobre procedimientos penitenciarios. El cálculo corresponde a un periodo y una categoría, no a todas las muertes en cárceles sirias. Hubo liberaciones durante la caída del gobierno de Assad en diciembre de 2024; la ONU describió después una visita a liberados y familiares de desaparecidos. [Fuente · www.amnesty.org](https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/) [Fuente · www.un.org](https://www.un.org/sg/en/content/highlight/2024-12-16.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El fin de un sistema de detención no aclara automáticamente el destino de un familiar desaparecido. Archivos, testimonios, identificación y conservación de pruebas siguen siendo esenciales. También hay que fechar los hechos: los abusos bajo Assad no describen automáticamente una operación actual sin cambios. Reconocer su gravedad no exige sumar estimaciones incompatibles ni convertir relatos no verificados en certezas. [Fuente · www.amnesty.org](https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/) [Fuente · www.un.org](https://www.un.org/sg/en/content/highlight/2024-12-16.html)"
+      },
+      {
+        "type": "heading",
+        "text": "CECOT: objetivos de seguridad y trato a detenidos"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las autoridades salvadoreñas presentaron CECOT en enero de 2023 dentro de su campaña contra las pandillas. La prisión de Tecoluca se convirtió en símbolo de esa estrategia. La investigación de Human Rights Watch y Cristosal de noviembre de 2025 estudió a venezolanos trasladados desde Estados Unidos y denunció tortura y otros abusos graves mediante entrevistas y material adicional. El objetivo gubernamental no demuestra el estatus jurídico ni el trato de cada detenido. [Fuente · www.hrw.org](https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el) [Fuente · www.seguridad.gob.sv](https://www.seguridad.gob.sv/presidente-nayib-bukele-presenta-el-centro-de-confinamiento-del-terrorismo/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Distinguir entre detenido y condenado es fundamental: acusación, traslado o etiqueta oficial no sustituyen un proceso individual. Las visitas controladas y las imágenes impactantes tampoco bastan para evaluar condiciones. Entrevistas confidenciales, registros médicos, supervisión independiente y recursos aportan otras pruebas. La capacidad anunciada no mide ocupación real ni condiciones humanas, y mucho menos una posición mundial de peligrosidad. [Fuente · www.unodc.org](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf) [Fuente · www.hrw.org](https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el)"
+      },
+      {
+        "type": "heading",
+        "text": "Alcatraz: historia y reputación"
+      },
+      {
+        "type": "paragraph",
+        "text": "La etapa federal de Alcatraz, de 1934 a 1963, ofrece un contraste histórico. El National Park Service explica que el traslado dependía a menudo de la conducta en otras cárceles, no solo del delito original, y atribuye el cierre al coste de una prisión insular. Reputación de inexpugnabilidad, disciplina y tasa de violencia letal son medidas distintas que la cultura popular suele mezclar. [Fuente · www.nps.gov](https://www.nps.gov/places/us-penitentiary-alcatraz-seven-prisons.htm)"
+      },
+      {
+        "type": "heading",
+        "text": "Una referencia para evaluar condiciones"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las Reglas Nelson Mandela de la ONU establecen estándares mínimos. Definen aislamiento como al menos 22 horas diarias sin contacto humano significativo y aislamiento prolongado como más de 15 días consecutivos; prohíben las formas indefinidas y prolongadas. También abordan salud, higiene, registros e inspecciones. Son referencias de trato humano, no una clasificación ni prueba de cumplimiento. La cuestión central es una custodia legal, responsable y sometida a examen independiente. [Fuente · www.unodc.org](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para otro enfoque de política penal, lee [las penas alternativas en Marruecos](/articles/morocco-law-43-22-alternative-sentences-justice/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.unodc.org",
+        "url": "https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf"
+      },
+      {
+        "label": "Fuente · www.oas.org",
+        "url": "https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp"
+      },
+      {
+        "label": "Fuente · 2021-2025.state.gov",
+        "url": "https://2021-2025.state.gov/report/custom/f9fad6ce53/"
+      },
+      {
+        "label": "Fuente · www.amnesty.org",
+        "url": "https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/"
+      },
+      {
+        "label": "Fuente · www.un.org",
+        "url": "https://www.un.org/sg/en/content/highlight/2024-12-16.html"
+      },
+      {
+        "label": "Fuente · www.hrw.org",
+        "url": "https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el"
+      },
+      {
+        "label": "Fuente · www.seguridad.gob.sv",
+        "url": "https://www.seguridad.gob.sv/presidente-nayib-bukele-presenta-el-centro-de-confinamiento-del-terrorismo/"
+      },
+      {
+        "label": "Fuente · www.nps.gov",
+        "url": "https://www.nps.gov/places/us-penitentiary-alcatraz-seven-prisons.htm"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Existe un ranking mundial único y reconocido?",
+        "answer": "No. Mortalidad, abusos, aislamiento y transparencia miden riesgos diferentes."
+      },
+      {
+        "question": "¿La alta seguridad demuestra trato humano?",
+        "answer": "No. Seguridad, procedimiento legal y trato requieren pruebas distintas."
+      },
+      {
+        "question": "¿Qué es aislamiento prolongado en las Reglas Mandela?",
+        "answer": "Más de 15 días consecutivos; los estándares prohíben el aislamiento indefinido y prolongado."
+      },
+      {
+        "question": "¿Saydnaya y Alcatraz se describen como operaciones actuales idénticas?",
+        "answer": "No. Se identifican expresamente sus periodos históricos."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/high-risk-prisons-violence-isolation-human-rights/",
+    "path": "/fr/articles/high-risk-prisons-violence-isolation-human-rights/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "Prisons à haut risque: violence et droits humains",
+    "seoTitle": "Prisons à haut risque: violence et droits humains",
+    "seoTitleAbsolute": true,
+    "description": "Litoral, Saydnaya, CECOT et Alcatraz: comprendre les risques carcéraux à partir de cas documentés, sans classement mondial infondé.",
+    "excerpt": "Litoral, Saydnaya, CECOT et Alcatraz: comprendre les risques carcéraux à partir de cas documentés, sans classement mondial infondé.",
+    "headlineHighlights": {
+      "red": "Prisons",
+      "gold": "droits humains"
+    },
+    "keywords": [
+      "Prisons",
+      "droits humains"
+    ],
+    "searchIntent": "Litoral, Saydnaya, CECOT et Alcatraz: comprendre les risques carcéraux à partir de cas documentés, sans classement mondial infondé.",
+    "category": "World",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/high-risk-prisons-violence-isolation-human-rights.jpg",
+      "alt": "Illustration éditoriale assistée par IA d’un couloir de prison et de personnes derrière des barreaux",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Une prison peut présenter un danger lié aux violences entre détenus, aux abus d’agents, aux soins insuffisants ou à l’isolement. Ces risques ne se comparent pas dans un classement mondial unique et reconnu. Des cas documentés sont plus éclairants: crise du Litoral en Équateur, abus étudiés à Saydnaya en Syrie et au CECOT au Salvador, expérience historique d’Alcatraz. Ils interrogent différemment la sécurité, la détention et la responsabilité de l’État. [Source · www.unodc.org](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf) [Source · www.oas.org](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp)"
+      },
+      {
+        "type": "heading",
+        "text": "Équateur: la violence et la gouvernance carcérale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les violences du 28 septembre 2021 à la prison du Litoral, à Guayaquil, ont tué 118 détenus selon le bilan annuel du département d’État américain. La Commission interaméricaine des droits de l’homme relie la crise carcérale équatorienne à des années de négligence, à une politique pénale insuffisante, aux violences et à la corruption. Son rapport de 2022 recense 316 morts en détention pendant la crise de 2021. Ce total national n’est pas le bilan du seul épisode du Litoral. [Source · www.oas.org](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp) [Source · 2021-2025.state.gov](https://2021-2025.state.gov/report/custom/f9fad6ce53/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_772]]",
+        "caption": "Quatre cas, des preuves distinctes",
+        "headings": [
+          "Cas",
+          "Portée des sources"
+        ],
+        "rows": [
+          [
+            "Litoral",
+            "118 morts lors de l’épisode du 28 septembre 2021"
+          ],
+          [
+            "Saydnaya",
+            "Estimation d’Amnesty pour septembre 2011–décembre 2015"
+          ],
+          [
+            "CECOT",
+            "Politique sécuritaire et enquête de 2025 sur le traitement"
+          ],
+          [
+            "Alcatraz",
+            "Période fédérale 1934–1963, sans classement actuel"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Un périmètre sécurisé ne garantit pas le contrôle effectif de l’intérieur. Effectifs, répartition des détenus, corruption, services essentiels et groupes organisés influencent les conditions quotidiennes. L’État conserve ses obligations de protection et d’enquête lorsque les violences viennent d’autres détenus. Le cas équatorien exige donc de considérer les conditions institutionnelles identifiées par la commission, ainsi que la différence entre un événement et une crise nationale. [Source · www.oas.org](https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp)"
+      },
+      {
+        "type": "heading",
+        "text": "Saydnaya: les abus d’État et les disparus"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’enquête publiée par Amnesty International en 2017 estime entre 5 000 et 13 000 les exécutions extrajudiciaires à Saydnaya de septembre 2011 à décembre 2015. Elle s’appuie sur des témoignages et des informations sur les procédures carcérales. Ce chiffre concerne une période et une catégorie de morts, pas tous les décès en détention en Syrie. Des prisonniers ont été libérés lors de la chute du pouvoir Assad en décembre 2024; l’ONU a ensuite décrit une visite auprès de détenus libérés et de familles de disparus. [Source · www.amnesty.org](https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/) [Source · www.un.org](https://www.un.org/sg/en/content/highlight/2024-12-16.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour les familles, la fin d’un système de détention n’éclaire pas automatiquement le sort d’un proche disparu. Archives, témoignages, identification et conservation des preuves restent essentiels. Il faut aussi dater les faits: les abus sous Assad ne décrivent pas automatiquement une activité actuelle inchangée. Reconnaître leur gravité n’exige ni d’additionner des estimations incompatibles ni de transformer des récits non vérifiés en certitudes. [Source · www.amnesty.org](https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/) [Source · www.un.org](https://www.un.org/sg/en/content/highlight/2024-12-16.html)"
+      },
+      {
+        "type": "heading",
+        "text": "CECOT: objectifs sécuritaires et traitement des détenus"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les autorités salvadoriennes ont présenté le CECOT en janvier 2023 dans leur lutte contre les gangs. L’établissement de Tecoluca est devenu un symbole de cette stratégie. L’enquête de Human Rights Watch et Cristosal de novembre 2025 porte sur des Vénézuéliens transférés des États-Unis et rapporte torture et autres abus graves, à partir d’entretiens et d’éléments complémentaires. L’objectif annoncé par le gouvernement ne démontre ni le statut juridique ni le traitement de chaque personne détenue. [Source · www.hrw.org](https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el) [Source · www.seguridad.gob.sv](https://www.seguridad.gob.sv/presidente-nayib-bukele-presenta-el-centro-de-confinamiento-del-terrorismo/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Distinguer une personne détenue d’une personne condamnée est fondamental: accusation, transfert ou étiquette officielle ne remplacent pas une procédure individuelle. Visites encadrées et images frappantes ne suffisent pas à évaluer les conditions. Entretiens confidentiels, dossiers médicaux, contrôle indépendant et recours apportent d’autres preuves. La capacité annoncée ne mesure ni l’occupation réelle ni le respect de conditions humaines, encore moins un rang mondial de dangerosité. [Source · www.unodc.org](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf) [Source · www.hrw.org](https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el)"
+      },
+      {
+        "type": "heading",
+        "text": "Alcatraz: l’histoire derrière la réputation"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’ère du pénitencier fédéral d’Alcatraz, de 1934 à 1963, offre un contraste historique. Le National Park Service explique que l’affectation tenait souvent au comportement dans d’autres établissements, et pas seulement à l’infraction initiale. Il attribue aussi la fermeture au coût d’exploitation insulaire. Réputation d’inviolabilité, discipline et taux de violence mortelle sont des mesures différentes que la culture populaire tend à confondre. [Source · www.nps.gov](https://www.nps.gov/places/us-penitentiary-alcatraz-seven-prisons.htm)"
+      },
+      {
+        "type": "heading",
+        "text": "Une référence pour évaluer les conditions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les Règles Nelson Mandela de l’ONU définissent des normes minimales. Elles qualifient d’isolement cellulaire une privation de contacts humains réels d’au moins 22 heures par jour, et d’isolement prolongé une durée supérieure à 15 jours consécutifs. Elles interdisent les formes indéfinies et prolongées, et couvrent soins, hygiène, registres et inspections. Ce sont des références de traitement humain, pas un classement ni une preuve de conformité. [Source · www.unodc.org](https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour une autre approche de la politique pénale, lire [les peines alternatives au Maroc](/articles/morocco-law-43-22-alternative-sentences-justice/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.unodc.org",
+        "url": "https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-E-ebook.pdf"
+      },
+      {
+        "label": "Source · www.oas.org",
+        "url": "https://www.oas.org/en/IACHR/jsForm/?File=%2Fen%2Fiachr%2Fmedia_center%2FPReleases%2F2022%2F053.asp"
+      },
+      {
+        "label": "Source · 2021-2025.state.gov",
+        "url": "https://2021-2025.state.gov/report/custom/f9fad6ce53/"
+      },
+      {
+        "label": "Source · www.amnesty.org",
+        "url": "https://www.amnesty.org/en/latest/news/2017/02/syria-investigation-uncovers-governments-secret-campaign-of-mass-hangings-and-extermination-at-saydnaya-prison/"
+      },
+      {
+        "label": "Source · www.un.org",
+        "url": "https://www.un.org/sg/en/content/highlight/2024-12-16.html"
+      },
+      {
+        "label": "Source · www.hrw.org",
+        "url": "https://www.hrw.org/report/2025/11/12/you-have-arrived-in-hell/torture-and-other-abuses-against-venezuelans-in-el"
+      },
+      {
+        "label": "Source · www.seguridad.gob.sv",
+        "url": "https://www.seguridad.gob.sv/presidente-nayib-bukele-presenta-el-centro-de-confinamiento-del-terrorismo/"
+      },
+      {
+        "label": "Source · www.nps.gov",
+        "url": "https://www.nps.gov/places/us-penitentiary-alcatraz-seven-prisons.htm"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Existe-t-il un classement mondial unique et reconnu?",
+        "answer": "Non. Mortalité, abus, isolement et transparence mesurent des risques différents."
+      },
+      {
+        "question": "La haute sécurité prouve-t-elle un traitement humain?",
+        "answer": "Non. Sécurité, procédure et traitement exigent des preuves distinctes."
+      },
+      {
+        "question": "Que signifie l’isolement prolongé dans les Règles Mandela?",
+        "answer": "Plus de 15 jours consécutifs; les normes interdisent les formes indéfinies et prolongées."
+      },
+      {
+        "question": "Saydnaya et Alcatraz sont-ils décrits comme fonctionnant aujourd’hui à l’identique?",
+        "answer": "Non. Les périodes historiques étudiées sont précisées."
+      }
+    ],
+    "readingTimeMinutes": 5
   },
   {
     "locale": "ar",
@@ -362561,6 +364175,480 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/lionel-messi-third-consecutive-mls-mvp-2026/",
+    "path": "/ar/articles/lionel-messi-third-consecutive-mls-mvp-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "ميسي يفوز بجائزة أفضل لاعب في الدوري الأمريكي للمرة الثالثة تواليا",
+    "seoTitle": "ميسي أفضل لاعب في الدوري الأمريكي للمرة الثالثة تواليا",
+    "seoTitleAbsolute": true,
+    "description": "تفاصيل فوز ميسي بجائزة أفضل لاعب في الدوري لعام 2026: نتائج التصويت و26 هدفا و17 تمريرة حاسمة وحدود مقارنة المواسم والجوائز.",
+    "excerpt": "تفاصيل فوز ميسي بجائزة أفضل لاعب في الدوري لعام 2026: نتائج التصويت و26 هدفا و17 تمريرة حاسمة وحدود مقارنة المواسم والجوائز.",
+    "headlineHighlights": {
+      "red": "ميسي",
+      "gold": "الثالثة تواليا"
+    },
+    "keywords": [
+      "ميسي",
+      "الثالثة تواليا"
+    ],
+    "searchIntent": "تفاصيل فوز ميسي بجائزة أفضل لاعب في الدوري لعام 2026: نتائج التصويت و26 هدفا و17 تمريرة حاسمة وحدود مقارنة المواسم والجوائز.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/lionel-messi-third-consecutive-mls-mvp-2026.jpg",
+      "alt": "رسم تحريري بمساعدة الذكاء الاصطناعي لميسي يحمل جائزة أفضل لاعب في إنتر ميامي",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "أصبح ليونيل ميسي أول لاعب يفوز ثلاث مرات بجائزة لاندون دونوفان لأفضل لاعب في دوري المحترفين الأمريكي، محققا ذلك في ثلاثة مواسم متتالية. وأعلنت الرابطة نتيجة 2026 في 15 ديسمبر، لتضاف إلى جائزتيه في 2024 و2025. ويخص الإنجاز أفضل لاعب في الموسم العادي، وليس أفضل لاعب في نهائي كأس الدوري أو مسابقة شعبية للجماهير أو تكريما لمسيرته الدولية كلها. [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp)"
+      },
+      {
+        "type": "heading",
+        "text": "أرقام الموسم وراء الجائزة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تسجل الرابطة لميسي 26 هدفا و17 تمريرة حاسمة في 31 مشاركة بالموسم العادي، أي 43 مساهمة تهديفية وفق تعريفاتها الإحصائية. وفاز كذلك بالحذاء الذهبي لعام 2026 المخصص لهداف المسابقة. وتوضح الأهداف والتمريرات جانبين مختلفين من دوره، لكن مقارنة الأرقام بين مزودي البيانات تستلزم التحقق من تعريف التمريرة الحاسمة، ولا تعني معاملة كل تمريرة كأنها من النوع نفسه. [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_768]]",
+        "caption": "أرقام 2026 الموثقة",
+        "headings": [
+          "المؤشر",
+          "سجل الرابطة الرسمي"
+        ],
+        "rows": [
+          [
+            "الجائزة",
+            "ثالث فوز بعد 2024 و2025"
+          ],
+          [
+            "الإنتاج",
+            "26 هدفا و17 تمريرة حاسمة"
+          ],
+          [
+            "المشاركات",
+            "31 مباراة في الموسم العادي"
+          ],
+          [
+            "التصويت",
+            "79.11% من النتيجة الموزونة"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "ويجيب الحذاء الذهبي وجائزة أفضل لاعب عن سؤالين مختلفين: يتبع الأول ترتيب الهدافين، بينما يستند الثاني إلى تقييم أشمل لقيمة اللاعب في الموسم العادي عبر اقتراع منظم. وجمع ميسي بينهما يعني تصدره التهديف وحصول أدائه الأوسع على تأييد الناخبين، لا وجود ارتباط تلقائي بين الجائزتين. فقد يتصدر لاعب الهدافين دون الفوز بجائزة الأفضل، والعكس ممكن أيضا. [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi) [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)"
+      },
+      {
+        "type": "heading",
+        "text": "كيف جرى التصويت؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "منحت قواعد 2026 وزنا متساويا لثلاث فئات: اللاعبين النشطين والأطقم الفنية للأندية والإعلاميين، بنحو ثلث النتيجة لكل فئة. وحصل ميسي على 81.58% من تصويت الإعلام و78.33% من اللاعبين و77.42% من الأندية، لتبلغ حصته الموزونة 79.11%. وجاء هاني مختار من ناشفيل ثانيا بنسبة 10.93%. وهذه حصص اقتراع موزونة، وليست نسبة جميع مشجعي الدوري الذين اختاروا ميسي. [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتهم سعة التأييد لأن الفئات تنظر إلى اللعبة من مواقع مختلفة: منافسون داخل الملعب، وفنيون يقيمون الأداء ضمن بنية الفريق، وإعلاميون يتابعون المسابقة. ويبين توافقها أن الاقتراع كان حاسما، لكنه يظل اختيار ناخبين وليس برهانا رياضيا على تفوق اللاعب في كل دور. وتوفر النتائج المنشورة فهما أدق من ادعاء إجماع غير موثق. [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)"
+      },
+      {
+        "type": "heading",
+        "text": "ثلاثة مواسم بأرقام مختلفة"
+      },
+      {
+        "type": "paragraph",
+        "text": "توضح المواسم الثلاثة أن الاستمرارية لا تعني إنتاجا متطابقا. فملخص الرابطة لعام 2024 يسجل 20 هدفا و16 تمريرة حاسمة في 19 مشاركة، مقابل 31 مشاركة في أرقام 2026. ويغير التوفر فرص التأثير في الموسم. ولا تقيس هذه المجاميع وحدها الأداء لكل دقيقة أو أثر زملاء الفريق والمنافسين. وما تثبته سلسلة الجوائز هو اعتراف متكرر ضمن تقييم الرابطة السنوي في ثلاث حملات مختلفة. [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [المصدر · www.youtube.com](https://www.youtube.com/watch?v=Fu-lW1albZY)"
+      },
+      {
+        "type": "heading",
+        "text": "تكريم فردي في منافسة جماعية"
+      },
+      {
+        "type": "paragraph",
+        "text": "أنهى إنتر ميامي الموسم العادي في 2026 برصيد 60 نقطة من 16 انتصارا و12 تعادلا وست هزائم، ووصفته الرابطة بأنه ثالث أعلى رصيد في المسابقة. ويضع ذلك أداء ميسي في سياق جماعي، دون تحويل جائزته إلى ادعاء بفوز ميامي ببطولة 2026. فالموسم العادي والأدوار الإقصائية مرحلتان مختلفتان، والإنتاج الفردي والترتيب وبطل الكأس مقاييس مرتبطة لكنها غير متطابقة. [المصدر · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ربط وصول ميسي في يوليو 2023 مسيرة عالمية بناد كان يبني هويته في الدوري. وتظهر جوائز المواسم العادية الثلاث أن تأثيره الرياضي امتد إلى ما بعد الاهتمام الأول بالتعاقد. أما تقييم الإرث الأطول فيحتاج أيضا إلى النظر في تطور الفريق واستمرار نتائجه، لا عدد الكؤوس وحده. والخلاصة الموثقة الآن محددة: أول فائز بثلاث جوائز لأفضل لاعب في الدوري، متتالية جميعها، مع اقتراع منشور واضح لعام 2026. [المصدر · www.intermiamicf.com](https://www.intermiamicf.com/club/about)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولخبر منفصل في الأرجنتين، اقرأ عن [ميسي ومباراة وداع كارلوس تيفيز](/articles/lionel-messi-carlos-tevez-farewell-match-bombonera-2026/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.mlssoccer.com",
+        "url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp"
+      },
+      {
+        "label": "المصدر · www.mlssoccer.com",
+        "url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi"
+      },
+      {
+        "label": "المصدر · www.mlssoccer.com",
+        "url": "https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards"
+      },
+      {
+        "label": "المصدر · www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=Fu-lW1albZY"
+      },
+      {
+        "label": "المصدر · www.intermiamicf.com",
+        "url": "https://www.intermiamicf.com/club/about"
+      }
+    ],
+    "faq": [
+      {
+        "question": "متى أعلنت الجائزة؟",
+        "answer": "أعلنتها الرابطة في 15 ديسمبر 2026."
+      },
+      {
+        "question": "من يصوت للجائزة؟",
+        "answer": "اللاعبون النشطون والأطقم الفنية للأندية والإعلاميون بأوزان متساوية."
+      },
+      {
+        "question": "هل جائزة الأفضل هي الحذاء الذهبي؟",
+        "answer": "لا، الأولى بالتصويت والثانية لهداف المسابقة."
+      },
+      {
+        "question": "ما مواسم سلسلة جوائز ميسي؟",
+        "answer": "تغطي الجوائز المتتالية أعوام 2024 و2025 و2026."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/lionel-messi-third-consecutive-mls-mvp-2026/",
+    "path": "/es/articles/lionel-messi-third-consecutive-mls-mvp-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "Messi gana su tercer MVP consecutivo en la MLS",
+    "seoTitle": "Messi gana su tercer MVP consecutivo de la MLS en 2026",
+    "seoTitleAbsolute": true,
+    "description": "La MLS confirma el tercer MVP seguido de Messi: votación, 26 goles, 17 asistencias y diferencias entre premios individuales y títulos colectivos.",
+    "excerpt": "La MLS confirma el tercer MVP seguido de Messi: votación, 26 goles, 17 asistencias y diferencias entre premios individuales y títulos colectivos.",
+    "headlineHighlights": {
+      "red": "Messi",
+      "gold": "tercer MVP"
+    },
+    "keywords": [
+      "Messi",
+      "tercer MVP"
+    ],
+    "searchIntent": "La MLS confirma el tercer MVP seguido de Messi: votación, 26 goles, 17 asistencias y diferencias entre premios individuales y títulos colectivos.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/lionel-messi-third-consecutive-mls-mvp-2026.jpg",
+      "alt": "Ilustración editorial asistida por IA de Lionel Messi con un trofeo MVP en el Inter Miami",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Lionel Messi es el primer futbolista que gana tres veces el premio Landon Donovan al Jugador Más Valioso de la MLS, y lo ha logrado en temporadas consecutivas. La liga anunció el resultado de 2026 el 15 de diciembre, después de sus triunfos de 2024 y 2025. La distinción corresponde a la temporada regular: no es el premio de la final de la MLS Cup, una votación de popularidad ni un reconocimiento a toda su carrera internacional. [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp)"
+      },
+      {
+        "type": "heading",
+        "text": "Los números de la temporada premiada"
+      },
+      {
+        "type": "paragraph",
+        "text": "La MLS le atribuye 26 goles y 17 asistencias en 31 apariciones de temporada regular, un total de 43 contribuciones según las definiciones de la liga. También ganó la Bota de Oro de 2026 como máximo goleador. Goles y asistencias iluminan aportaciones diferentes. Comparar estos datos con otras bases exige comprobar sus criterios, porque los proveedores no siempre contabilizan las asistencias de la misma manera. [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_768]]",
+        "caption": "Cifras oficiales de 2026",
+        "headings": [
+          "Medida",
+          "Registro de la MLS"
+        ],
+        "rows": [
+          [
+            "Premio",
+            "Tercer MVP, tras 2024 y 2025"
+          ],
+          [
+            "Producción",
+            "26 goles y 17 asistencias"
+          ],
+          [
+            "Apariciones",
+            "31 partidos de temporada regular"
+          ],
+          [
+            "Votación",
+            "79,11% del resultado ponderado"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La Bota de Oro y el MVP responden a preguntas distintas. La primera sigue el ranking goleador; el segundo valora el conjunto de la temporada regular mediante una votación. Ganar ambos reúne producción ofensiva y reconocimiento de los electores, pero no implica una relación automática. Un máximo goleador puede no ser MVP y un MVP no tiene por qué liderar los goles. [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi) [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)"
+      },
+      {
+        "type": "heading",
+        "text": "Cómo funcionó la votación"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las reglas de 2026 asignaron el mismo peso a jugadores activos, personal técnico de los clubes y medios, aproximadamente un tercio a cada grupo. Messi recibió el 81,58% del voto de los medios, el 78,33% del de los jugadores y el 77,42% del de los clubes: un 79,11% combinado. Hany Mukhtar, de Nashville, fue segundo con el 10,93%. Son porcentajes ponderados, no proporciones de todos los aficionados. [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La amplitud del apoyo importa porque los grupos observan el fútbol desde posiciones distintas: rivales en el campo, técnicos de equipos y observadores de la competición. Su coincidencia muestra una votación clara. No es una demostración matemática de superioridad en todas las funciones. El desglose publicado resulta más preciso que afirmar una unanimidad inexistente. [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)"
+      },
+      {
+        "type": "heading",
+        "text": "Tres temporadas con cifras diferentes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las tres temporadas premiadas muestran que continuidad no significa producción idéntica. El resumen oficial de 2024 registra 20 goles y 16 asistencias en 19 apariciones, frente a las 31 de los datos de 2026. La disponibilidad cambia las oportunidades de influir. Esos totales no miden por sí solos el rendimiento por minuto ni el efecto de compañeros y rivales. La secuencia acredita reconocimiento repetido en tres campañas distintas. [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [Fuente · www.youtube.com](https://www.youtube.com/watch?v=Fu-lW1albZY)"
+      },
+      {
+        "type": "heading",
+        "text": "Un reconocimiento individual en una competición colectiva"
+      },
+      {
+        "type": "paragraph",
+        "text": "Miami terminó la temporada regular de 2026 con 60 puntos: 16 victorias, 12 empates y seis derrotas. La liga lo sitúa como el tercer mayor total de la MLS. Ese contexto no significa que el club ganara el campeonato de 2026. La fase regular y las eliminatorias son etapas distintas. Rendimiento individual, clasificación y título de copa describen resultados relacionados, pero no equivalentes. [Fuente · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Su llegada en julio de 2023 conectó una carrera mundial con un club que todavía construía su identidad en la MLS. Tres MVP consecutivos muestran una influencia deportiva posterior a la atención inicial del fichaje. El legado también exige observar la evolución del equipo y sus resultados sostenidos. La conclusión verificada es precisa: primer ganador de tres MVP de la liga, todos seguidos, con una votación de 2026 claramente documentada. [Fuente · www.intermiamicf.com](https://www.intermiamicf.com/club/about)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para otra noticia en Argentina, lee [Messi y la despedida de Carlos Tevez](/articles/lionel-messi-carlos-tevez-farewell-match-bombonera-2026/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.mlssoccer.com",
+        "url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp"
+      },
+      {
+        "label": "Fuente · www.mlssoccer.com",
+        "url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi"
+      },
+      {
+        "label": "Fuente · www.mlssoccer.com",
+        "url": "https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards"
+      },
+      {
+        "label": "Fuente · www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=Fu-lW1albZY"
+      },
+      {
+        "label": "Fuente · www.intermiamicf.com",
+        "url": "https://www.intermiamicf.com/club/about"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuándo se anunció el premio?",
+        "answer": "La MLS lo anunció el 15 de diciembre de 2026."
+      },
+      {
+        "question": "¿Quién vota el MVP?",
+        "answer": "Jugadores activos, personal técnico de los clubes y medios, con el mismo peso por grupo."
+      },
+      {
+        "question": "¿MVP y Bota de Oro son iguales?",
+        "answer": "No. El MVP se vota; la Bota de Oro reconoce al máximo goleador."
+      },
+      {
+        "question": "¿Qué temporadas forman la serie?",
+        "answer": "Los tres premios consecutivos corresponden a 2024, 2025 y 2026."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/lionel-messi-third-consecutive-mls-mvp-2026/",
+    "path": "/fr/articles/lionel-messi-third-consecutive-mls-mvp-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "Messi, MVP de la MLS pour la troisième fois de suite",
+    "seoTitle": "Messi remporte son troisième MVP consécutif en MLS",
+    "seoTitleAbsolute": true,
+    "description": "La MLS confirme le troisième MVP consécutif de Messi: résultats du vote, statistiques 2026 et différences entre récompenses individuelles et titres.",
+    "excerpt": "La MLS confirme le troisième MVP consécutif de Messi: résultats du vote, statistiques 2026 et différences entre récompenses individuelles et titres.",
+    "headlineHighlights": {
+      "red": "Messi",
+      "gold": "troisième fois"
+    },
+    "keywords": [
+      "Messi",
+      "troisième fois"
+    ],
+    "searchIntent": "La MLS confirme le troisième MVP consécutif de Messi: résultats du vote, statistiques 2026 et différences entre récompenses individuelles et titres.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/lionel-messi-third-consecutive-mls-mvp-2026.jpg",
+      "alt": "Illustration éditoriale assistée par IA de Lionel Messi tenant un trophée MVP à l’Inter Miami",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Lionel Messi est le premier joueur à remporter trois fois le trophée Landon Donovan de meilleur joueur de la MLS, et il l’a fait trois saisons de suite. La ligue a annoncé le résultat 2026 le 15 décembre. Ses succès couvrent 2024, 2025 et 2026. Cette distinction récompense la saison régulière: elle ne désigne ni le meilleur joueur de la finale de MLS Cup, ni le vainqueur d’un simple vote de popularité, ni l’ensemble d’une carrière internationale. [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp)"
+      },
+      {
+        "type": "heading",
+        "text": "Les chiffres de la saison récompensée"
+      },
+      {
+        "type": "paragraph",
+        "text": "La MLS lui attribue 26 buts et 17 passes décisives en 31 apparitions de saison régulière, soit 43 contributions selon les définitions statistiques de la ligue. Il remporte aussi le Soulier d’or 2026, destiné au meilleur buteur. Buts et passes éclairent deux dimensions de son apport. Les comparer à d’autres bases de données exige de vérifier leurs conventions: tous les fournisseurs ne comptabilisent pas les passes décisives exactement de la même manière. [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_768]]",
+        "caption": "Chiffres officiels 2026",
+        "headings": [
+          "Mesure",
+          "Bilan de la MLS"
+        ],
+        "rows": [
+          [
+            "Trophée",
+            "Troisième MVP, après 2024 et 2025"
+          ],
+          [
+            "Production",
+            "26 buts et 17 passes décisives"
+          ],
+          [
+            "Apparitions",
+            "31 rencontres de saison régulière"
+          ],
+          [
+            "Vote",
+            "79,11% du résultat pondéré"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Le Soulier d’or et le MVP répondent à deux questions différentes. Le premier suit le classement des buteurs; le second repose sur une évaluation globale de la saison régulière par scrutin. Les deux succès de Messi réunissent donc rendement offensif et reconnaissance des votants, sans rendre ces trophées automatiquement liés. On peut terminer meilleur buteur sans être MVP, ou être MVP sans dominer le classement des buts. [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi) [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)"
+      },
+      {
+        "type": "heading",
+        "text": "Comment le vote a fonctionné"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le règlement 2026 répartit le vote à parts égales entre joueurs actifs, responsables techniques des clubs et médias, chaque groupe représentant environ un tiers du résultat. Messi obtient 81,58% chez les médias, 78,33% chez les joueurs et 77,42% chez les clubs, pour un total pondéré de 79,11%. Hany Mukhtar, de Nashville, termine deuxième avec 10,93%. Ce ne sont pas des pourcentages de l’ensemble des supporters. [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’ampleur du résultat compte parce que les trois groupes observent le jeu depuis des positions différentes: adversaires sur le terrain, techniciens des équipes et observateurs de la compétition. Leur convergence décrit un scrutin net. Elle ne constitue pas une démonstration mathématique de supériorité dans tous les rôles. Le détail publié permet une lecture plus précise qu’une affirmation vague d’unanimité. [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards)"
+      },
+      {
+        "type": "heading",
+        "text": "Trois saisons et des chiffres à distinguer"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les trois saisons récompensées montrent aussi que la continuité ne signifie pas une production identique. Le bilan officiel 2024 compte 20 buts et 16 passes en 19 apparitions, contre 31 apparitions pour les chiffres de 2026. La disponibilité modifie les occasions d’influencer une saison. Ces totaux ne mesurent pas à eux seuls le rendement par minute ni l’effet des partenaires et adversaires. La série établit une reconnaissance répétée dans trois campagnes distinctes. [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp) [Source · www.youtube.com](https://www.youtube.com/watch?v=Fu-lW1albZY)"
+      },
+      {
+        "type": "heading",
+        "text": "Une distinction individuelle dans un sport collectif"
+      },
+      {
+        "type": "paragraph",
+        "text": "Miami termine la saison régulière 2026 avec 60 points: 16 victoires, 12 nuls et six défaites. La ligue présente ce total comme le troisième de la MLS. Ce contexte collectif ne signifie pas que le club a remporté le championnat 2026. La saison régulière et les séries éliminatoires sont des étapes distinctes. Production individuelle, classement et victoire en coupe décrivent des résultats liés, sans être équivalents. [Source · www.mlssoccer.com](https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Son arrivée en juillet 2023 a relié une carrière mondiale à un club qui construisait encore son identité en MLS. Trois MVP successifs montrent une influence sportive au-delà de l’attention initiale du transfert. L’héritage demandera aussi d’examiner le développement de l’équipe et ses résultats durables. Le constat vérifié reste précis: premier triple MVP de la ligue, trois années de suite, avec un vote 2026 clairement documenté. [Source · www.intermiamicf.com](https://www.intermiamicf.com/club/about)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour une actualité distincte en Argentine, lire [Messi et le match d’adieu de Carlos Tevez](/articles/lionel-messi-carlos-tevez-farewell-match-bombonera-2026/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.mlssoccer.com",
+        "url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-voted-2026-landon-donovan-mls-mvp"
+      },
+      {
+        "label": "Source · www.mlssoccer.com",
+        "url": "https://www.mlssoccer.com/news/inter-miami-cf-forward-lionel-messi-wins-2026-mls-golden-boot-presented-by-audi"
+      },
+      {
+        "label": "Source · www.mlssoccer.com",
+        "url": "https://www.mlssoccer.com/news/mls-opens-voting-for-the-2026-mls-year-end-awards"
+      },
+      {
+        "label": "Source · www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=Fu-lW1albZY"
+      },
+      {
+        "label": "Source · www.intermiamicf.com",
+        "url": "https://www.intermiamicf.com/club/about"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quand le résultat a-t-il été annoncé?",
+        "answer": "Le 15 décembre 2026 par la MLS."
+      },
+      {
+        "question": "Qui vote pour le MVP?",
+        "answer": "Joueurs actifs, responsables techniques des clubs et médias, à poids égal."
+      },
+      {
+        "question": "Le MVP est-il le Soulier d’or?",
+        "answer": "Non. Le MVP repose sur un vote; le Soulier d’or récompense le meilleur buteur."
+      },
+      {
+        "question": "Quelles saisons composent cette série?",
+        "answer": "Les trois trophées consécutifs couvrent 2024, 2025 et 2026."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026/",
     "path": "/ar/articles/liverpool-bezos-backed-1892-holdings-regulatory-approval-2026/",
     "kind": "article",
@@ -421266,6 +423354,516 @@
       }
     ],
     "readingTimeMinutes": 7
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/mount-fuji-hoei-eruption-1707-japan-history/",
+    "path": "/ar/articles/mount-fuji-hoei-eruption-1707-japan-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "جبل فوجي: الثورة البركانية التي هزت اليابان",
+    "seoTitle": "جبل فوجي وثورة هوي 1707: الرماد وآثار الكارثة",
+    "seoTitleAbsolute": true,
+    "description": "كيف نشرت ثورة فوجي في 16 ديسمبر 1707 الرماد نحو إيدو وأثرت في الزراعة والفيضانات؟ قراءة في الأدلة التاريخية والجيولوجية.",
+    "excerpt": "كيف نشرت ثورة فوجي في 16 ديسمبر 1707 الرماد نحو إيدو وأثرت في الزراعة والفيضانات؟ قراءة في الأدلة التاريخية والجيولوجية.",
+    "headlineHighlights": {
+      "red": "جبل فوجي",
+      "gold": "الثورة البركانية"
+    },
+    "keywords": [
+      "جبل فوجي",
+      "الثورة البركانية"
+    ],
+    "searchIntent": "كيف نشرت ثورة فوجي في 16 ديسمبر 1707 الرماد نحو إيدو وأثرت في الزراعة والفيضانات؟ قراءة في الأدلة التاريخية والجيولوجية.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/mount-fuji-hoei-eruption-1707-japan-history.jpg",
+      "alt": "رسم تاريخي بمساعدة الذكاء الاصطناعي لفوجي ثائرا قرب قرية متخيلة من عصر إيدو",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "في 16 ديسمبر 1707 ثار جبل فوجي من سفحه الجنوبي الشرقي. ونشرت ثورة هوي مواد بركانية نحو شرق اليابان، وتركت فوهة بارزة على جانب الجبل. ولم يقتصر أثرها على انفجار لافت؛ فقد دفنت الرواسب أراضي زراعية وأسهمت لاحقا في الفيضانات والمعاناة. وتتبع الدراسات التاريخية والجيولوجية اليابانية النشاط الرئيسي حتى مطلع يناير 1708، فيما امتدت العواقب إلى ما بعد توقف المشاهد المرئية للثوران. [المصدر · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [المصدر · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "البركان خلف الصورة المألوفة"
+      },
+      {
+        "type": "paragraph",
+        "text": "فوجي بركان طبقي بنته أنشطة متكررة، لا ثورة واحدة. وتصف اليونسكو القمة البالغ ارتفاعها 3776 مترا بأنها مشهد ثقافي تشكل بالحج والممارسات الدينية والفنون، وأدرجتها في قائمة التراث العالمي في 2013 بوصفها ممتلكا ثقافيا. ولا تعني هذه المكانة انتهاء النشاط الجيولوجي. وقد تخفي الصورة المتناظرة المألوفة تنوع الثورات من القمة والسفوح عبر تاريخه. [المصدر · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_770]]",
+        "caption": "ثورة هوي في سياقها",
+        "headings": [
+          "الدليل",
+          "النتيجة التاريخية"
+        ],
+        "rows": [
+          [
+            "البداية",
+            "16 ديسمبر 1707"
+          ],
+          [
+            "التسلسل",
+            "ينتهي مطلع يناير 1708 في الدراسات اليابانية"
+          ],
+          [
+            "المنافذ",
+            "السفح الجنوبي الشرقي وفوهات هوي"
+          ],
+          [
+            "الأخطار",
+            "رواسب هابطة ودفن الحقول وفيضانات رسوبية لاحقة"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "ماذا حدث في ديسمبر 1707؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "فتحت الثورة منافذ جديدة على السفح الجنوبي الشرقي بدلا من خروجها من فوهة القمة وحدها. وتسمح الوثائق والرواسب المحفوظة بإعادة بناء مراحل متعددة: أعقبت الخفاف الأولية خبثات أغمق ورماد، وتبدلت الشدة بمرور الوقت. ويصف تلخيص الباحث ناوميتشي مياجي عودة نشاط قوي أواخر ديسمبر قبل انتهاء التسلسل صباح 1 يناير. لذلك لا يصح تصور عمود واحد متجانس ومستمر طوال نحو أسبوعين. [المصدر · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [المصدر · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتميز هوي باجتماع سجل مكتوب مهم وطبقات جيولوجية قابلة للمقارنة. فقد يحدد يوميات شاهد وقت وصول الرماد إلى بلدة، بينما تكشف أحجام الحبيبات وتركيبها وسماكتها طبيعة المادة وانتشارها. ولا يكتمل أي النوعين منفردا؛ فالمراقب يسجل ما يراه، وقد تتآكل الرواسب أو تدفن أو تضطرب. وتنتج المقارنة بينهما تسلسلا زمنيا أقوى من الاعتماد على رواية مثيرة واحدة. [المصدر · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [المصدر · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "تساقط الرماد في صلب الكارثة"
+      },
+      {
+        "type": "paragraph",
+        "text": "أنتجت الثورة كميات كبيرة من التفرا، وهو الاسم الجامع للمواد البركانية المفتتة. ولا يسجل بناء مياجي لهذا الحدث تدفقات حمم أو تيارات فتاتية حارة؛ إذ تمثل الخطر الرئيسي في المواد الهابطة من العمود والمتراكمة مع اتجاه الريح. والرماد البركاني شظايا صخور وزجاج بركاني، لا بقايا خفيفة لاحتراق الخشب. وقد وصلت الرواسب إلى منطقة إيدو، طوكيو الحالية، بعيدا عن السفوح المباشرة. [المصدر · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf) [المصدر · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html)"
+      },
+      {
+        "type": "heading",
+        "text": "كارثة استمرت بعد الثوران"
+      },
+      {
+        "type": "paragraph",
+        "text": "أدى دفن الحقول إلى أزمة غذاء، وتصف الدراسات التاريخية وفيات جوع لاحقة حتى حيث لا توثق الروايات وفيات مباشرة بسبب تساقط الرماد. وجرفت المياه مواد سائبة إلى مجاري الأنهار، فغيرت قدرتها وأسهمت في فيضانات متكررة بحوض ساكاوا. وتبين هذه النتائج المتسلسلة قصور تقييم الحدث بعدد الضحايا الفوري وحده. فقد شكل فقد الأراضي الصالحة وصعوبات النقل وإدارة الرواسب مسار التعافي. [المصدر · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf) [المصدر · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html)"
+      },
+      {
+        "type": "heading",
+        "text": "الزلازل والتوقيت وحدود اليقين"
+      },
+      {
+        "type": "paragraph",
+        "text": "وقع زلزال هوي الكبير في 28 أكتوبر 1707، قبل الثورة بأسابيع. ويهم هذا التسلسل أبحاث التفاعل بين الإجهاد التكتوني والأنظمة البركانية، لكنه لا يجعل كل زلزال إشارة موثوقة إلى ثوران. كما لا تسمح فترة هدوء طويلة بعد تنازلي بسيط إلى ثورة فوجي التالية. فالتسلسل التاريخي والآليات الفيزيائية المقترحة سؤالان مختلفان، ولا يمثل تفسير 1707 توقعا للحاضر. [المصدر · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [المصدر · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "لماذا يبقى هذا التاريخ مهما؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تستخدم اليابان تاريخ الثورات لدراسة سيناريوهات تساقط الرماد وآثارها في مجتمعات شديدة الترابط. والسيناريو أداة استعداد، لا إعلان أن ثورة معينة وشيكة. وتجمع قصة هوي الأدلة المادية والسجلات الإدارية وتجارب مجتمعات تبدلت معيشتها، وتذكر بأن المشهد الثقافي المحتفى به قد يكون نظاما جيولوجيا نشطا. والاعتراف بمكانة الجبل الفنية والروحية ينسجم مع فهم أخطاره بالأدلة، لا بالطمأنة أو التهويل وحدهما. [المصدر · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [المصدر · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html) [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وللعمليات الفيزيائية الأوسع، اقرأ [كيف تحدث الزلازل والبراكين والتسونامي](/articles/natural-disasters-earthquakes-volcanoes-tsunamis/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "المصدر · www.data.jma.go.jp",
+        "url": "https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html"
+      },
+      {
+        "label": "المصدر · www.jma.go.jp",
+        "url": "https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf"
+      },
+      {
+        "label": "المصدر · www.airies.or.jp",
+        "url": "https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf"
+      },
+      {
+        "label": "المصدر · www.bousai.go.jp",
+        "url": "https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html"
+      },
+      {
+        "label": "المصدر · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1418/"
+      },
+      {
+        "label": "المصدر · www.fujisan-kouhai.metro.tokyo.lg.jp",
+        "url": "https://www.fujisan-kouhai.metro.tokyo.lg.jp/en/fuji-eruption_en/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "متى بدأت ثورة هوي؟",
+        "answer": "في 16 ديسمبر 1707 على السفح الجنوبي الشرقي لفوجي."
+      },
+      {
+        "question": "هل كانت كارثة تدفقات حمم أساسا؟",
+        "answer": "لا، هيمنت عليها المواد البركانية المفتتة والرماد المتساقط."
+      },
+      {
+        "question": "هل انتهت العواقب بانتهاء الثوران؟",
+        "answer": "لا، استمرت أزمات الزراعة والجوع والفيضانات المرتبطة بالرواسب."
+      },
+      {
+        "question": "هل يتنبأ هذا التاريخ بثورة وشيكة؟",
+        "answer": "لا، تفيد السيناريوهات في الاستعداد ولا تحدد موعدا حاليا للثوران."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/mount-fuji-hoei-eruption-1707-japan-history/",
+    "path": "/es/articles/mount-fuji-hoei-eruption-1707-japan-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "Monte Fuji: la erupción que sacudió Japón",
+    "seoTitle": "Monte Fuji: la erupción Hōei de 1707 y sus consecuencias",
+    "seoTitleAbsolute": true,
+    "description": "Ceniza hacia Edo, campos sepultados e inundaciones: la erupción del 16 de diciembre de 1707 explicada con documentos históricos y geología.",
+    "excerpt": "Ceniza hacia Edo, campos sepultados e inundaciones: la erupción del 16 de diciembre de 1707 explicada con documentos históricos y geología.",
+    "headlineHighlights": {
+      "red": "Monte Fuji",
+      "gold": "erupción"
+    },
+    "keywords": [
+      "Monte Fuji",
+      "erupción"
+    ],
+    "searchIntent": "Ceniza hacia Edo, campos sepultados e inundaciones: la erupción del 16 de diciembre de 1707 explicada con documentos históricos y geología.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/mount-fuji-hoei-eruption-1707-japan-history.jpg",
+      "alt": "Ilustración histórica asistida por IA del Fuji en erupción junto a una aldea imaginada de la época Edo",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El 16 de diciembre de 1707, el monte Fuji entró en erupción por su flanco sureste. La erupción Hōei dispersó materiales hacia el este de Japón y dejó un cráter visible. Su legado no se limita a una explosión espectacular: los depósitos alteraron la agricultura y contribuyeron a inundaciones posteriores. Las reconstrucciones japonesas sitúan el final de la actividad principal a comienzos de enero de 1708, antes de que terminaran sus consecuencias sociales. [Fuente · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Fuente · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "El volcán tras la silueta familiar"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fuji es un estratovolcán formado por actividad repetida, no por un solo episodio. La UNESCO describe la cumbre de 3.776 metros como un paisaje cultural de peregrinación, prácticas religiosas y representación artística. Su inscripción de 2013 reconoce ese patrimonio cultural, no el fin de la actividad geológica. La silueta simétrica puede ocultar la diversidad de erupciones de cumbre y de flanco de su historia. [Fuente · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_770]]",
+        "caption": "La erupción Hōei en contexto",
+        "headings": [
+          "Dato",
+          "Hallazgo histórico"
+        ],
+        "rows": [
+          [
+            "Inicio",
+            "16 de diciembre de 1707"
+          ],
+          [
+            "Secuencia",
+            "Final a comienzos de enero de 1708 según reconstrucciones japonesas"
+          ],
+          [
+            "Bocas",
+            "Flanco sureste, cráteres Hōei"
+          ],
+          [
+            "Peligros",
+            "Caída de tefra, campos sepultados e inundaciones posteriores"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "¿Qué ocurrió en diciembre de 1707?"
+      },
+      {
+        "type": "paragraph",
+        "text": "La erupción abrió nuevas bocas en la ladera sureste, no solo en el cráter de la cumbre. Los documentos y depósitos conservados permiten reconstruir varias fases. A la piedra pómez inicial siguieron escorias más oscuras y cenizas, con intensidad variable. La síntesis de Naomichi Miyaji describe una reactivación vigorosa a finales de diciembre y el cese la mañana del 1 de enero. No fue una columna uniforme e ininterrumpida. [Fuente · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Fuente · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El episodio conserva documentos y capas geológicas que pueden contrastarse. Un diario permite fechar la llegada de ceniza a una localidad; tamaño de grano, composición y espesor ayudan a identificar materiales y dispersión. Ningún registro es completo: los testigos describen lo observable y los depósitos pueden erosionarse o alterarse. Compararlos ofrece una cronología más sólida que un relato espectacular aislado. [Fuente · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Fuente · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "La caída de ceniza como centro del desastre"
+      },
+      {
+        "type": "paragraph",
+        "text": "El episodio produjo grandes cantidades de tefra, término colectivo para los fragmentos volcánicos. La reconstrucción de Miyaji no registra coladas de lava ni flujos piroclásticos en esta erupción concreta. El peligro principal fue el material que caía y se acumulaba a sotavento. La ceniza son fragmentos de roca y vidrio volcánico, no residuos de madera quemada. Los depósitos llegaron a la región de Edo, hoy Tokio. [Fuente · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf) [Fuente · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html)"
+      },
+      {
+        "type": "heading",
+        "text": "El desastre después de la erupción"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los campos sepultados desencadenaron una crisis alimentaria. La investigación histórica describe muertes por hambre posteriores, incluso donde no se documentan fallecimientos directos por la caída de ceniza. Los materiales arrastrados hacia los cauces contribuyeron a inundaciones repetidas en la cuenca del Sakawa. Pérdidas agrícolas, dificultades de transporte y gestión de depósitos condicionaron la recuperación. Un balance inmediato no mide todos esos efectos en cadena. [Fuente · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf) [Fuente · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Terremotos, cronología e incertidumbre"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un gran terremoto Hōei ocurrió el 28 de octubre de 1707, semanas antes de la erupción. La secuencia interesa al estudio de interacciones entre tensiones tectónicas y sistemas volcánicos. No convierte cualquier terremoto en una señal fiable de erupción ni permite una cuenta atrás a partir de un largo intervalo tranquilo. Cronología y mecanismos propuestos son cuestiones distintas: 1707 no es un pronóstico actual. [Fuente · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Fuente · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Por qué sigue importando esta historia"
+      },
+      {
+        "type": "paragraph",
+        "text": "La planificación japonesa estudia erupciones pasadas para explorar posibles efectos de la ceniza en comunidades muy conectadas. Un escenario prepara, no anuncia una erupción inminente. La historia Hōei reúne depósitos, archivos y cambios en los medios de vida. Recuerda que un paisaje cultural admirado es también un sistema geológico. Reconocer su valor artístico y espiritual es compatible con comprender sus riesgos mediante pruebas. [Fuente · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Fuente · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html) [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para los procesos físicos generales, lee [cómo se producen terremotos, volcanes y tsunamis](/articles/natural-disasters-earthquakes-volcanoes-tsunamis/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fuente · www.data.jma.go.jp",
+        "url": "https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html"
+      },
+      {
+        "label": "Fuente · www.jma.go.jp",
+        "url": "https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf"
+      },
+      {
+        "label": "Fuente · www.airies.or.jp",
+        "url": "https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf"
+      },
+      {
+        "label": "Fuente · www.bousai.go.jp",
+        "url": "https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html"
+      },
+      {
+        "label": "Fuente · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1418/"
+      },
+      {
+        "label": "Fuente · www.fujisan-kouhai.metro.tokyo.lg.jp",
+        "url": "https://www.fujisan-kouhai.metro.tokyo.lg.jp/en/fuji-eruption_en/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Cuándo comenzó la erupción?",
+        "answer": "El 16 de diciembre de 1707 en el flanco sureste del Fuji."
+      },
+      {
+        "question": "¿Fue principalmente un desastre de lava?",
+        "answer": "No. Dominaron la caída de fragmentos volcánicos y la ceniza."
+      },
+      {
+        "question": "¿Terminaron las consecuencias con la erupción?",
+        "answer": "No. Persistieron problemas agrícolas, hambre e inundaciones relacionadas con sedimentos."
+      },
+      {
+        "question": "¿Este relato predice una erupción inminente?",
+        "answer": "No. Ayuda a preparar escenarios, pero no proporciona una fecha actual."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/mount-fuji-hoei-eruption-1707-japan-history/",
+    "path": "/fr/articles/mount-fuji-hoei-eruption-1707-japan-history/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-16",
+      "terminologyChecked": true
+    },
+    "title": "Mont Fuji: l’éruption qui a bouleversé le Japon",
+    "seoTitle": "Mont Fuji: l’éruption Hōei de 1707 et ses conséquences",
+    "seoTitleAbsolute": true,
+    "description": "Cendres vers Edo, terres agricoles ensevelies et inondations: comprendre l’éruption du 16 décembre 1707 à travers les archives et la géologie.",
+    "excerpt": "Cendres vers Edo, terres agricoles ensevelies et inondations: comprendre l’éruption du 16 décembre 1707 à travers les archives et la géologie.",
+    "headlineHighlights": {
+      "red": "Mont Fuji",
+      "gold": "éruption"
+    },
+    "keywords": [
+      "Mont Fuji",
+      "éruption"
+    ],
+    "searchIntent": "Cendres vers Edo, terres agricoles ensevelies et inondations: comprendre l’éruption du 16 décembre 1707 à travers les archives et la géologie.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-16",
+    "updatedAt": "2026-12-16",
+    "image": {
+      "src": "/articles/mount-fuji-hoei-eruption-1707-japan-history.jpg",
+      "alt": "Illustration historique assistée par IA du Fuji en éruption et d’un village imaginé de l’époque Edo",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Le 16 décembre 1707, le mont Fuji est entré en éruption sur son flanc sud-est. L’éruption Hōei a dispersé des matériaux volcaniques vers l’est du Japon et laissé un cratère visible. Son héritage ne se résume pas à une explosion spectaculaire: les dépôts ont perturbé l’agriculture et favorisé des inondations ultérieures. Les reconstitutions japonaises situent la fin de l’activité principale au début de janvier 1708, bien avant la disparition de ses conséquences sociales. [Source · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Source · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Le volcan derrière la silhouette familière"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le Fuji est un stratovolcan, construit par des activités répétées plutôt que par un événement unique. L’UNESCO décrit ce sommet de 3 776 mètres comme un paysage culturel façonné par les pèlerinages, les pratiques religieuses et les arts. Son inscription en 2013 concerne ce patrimoine culturel. Elle ne signifie pas la fin de l’activité géologique. Sa silhouette régulière peut masquer la diversité des éruptions sommitales et latérales de son histoire. [Source · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Source · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC16_FEATURES_770]]",
+        "caption": "L’éruption Hōei en contexte",
+        "headings": [
+          "Repère",
+          "Constat historique"
+        ],
+        "rows": [
+          [
+            "Début",
+            "16 décembre 1707"
+          ],
+          [
+            "Séquence",
+            "Fin au début de janvier 1708 selon les reconstitutions japonaises"
+          ],
+          [
+            "Évents",
+            "Flanc sud-est, cratères Hōei"
+          ],
+          [
+            "Dangers",
+            "Retombées, champs ensevelis et inondations ultérieures"
+          ]
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Que s’est-il passé en décembre 1707?"
+      },
+      {
+        "type": "paragraph",
+        "text": "De nouveaux évents se sont ouverts sur le versant sud-est, et pas seulement au sommet. Témoignages historiques et dépôts conservés permettent de distinguer plusieurs phases. Aux premières ponces ont succédé des scories plus sombres et des cendres, avec une intensité variable. La synthèse de Naomichi Miyaji décrit une reprise vigoureuse fin décembre, puis une cessation le matin du 1er janvier. Il ne s’agissait donc pas d’un panache uniforme et ininterrompu. [Source · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Source · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’événement associe un important dossier écrit à des couches géologiques comparables. Un journal peut dater l’arrivée des cendres dans un village; taille des grains, composition et épaisseur renseignent sur les matériaux et leur dispersion. Aucun registre n’est complet: les témoins décrivent ce qu’ils voient, tandis que les dépôts peuvent être érodés ou remaniés. Leur confrontation produit une chronologie plus solide qu’un récit spectaculaire isolé. [Source · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Source · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Les retombées au cœur de la catastrophe"
+      },
+      {
+        "type": "paragraph",
+        "text": "La catastrophe a surtout produit des retombées de téphras, terme collectif pour les fragments volcaniques. La reconstitution de Miyaji ne décrit ni coulées de lave ni écoulements pyroclastiques pour cet épisode. Le danger majeur venait des matériaux retombant et s’accumulant sous le vent. Les cendres sont des fragments de roche et de verre volcanique, pas le résidu léger d’un feu de bois. Elles ont atteint la région d’Edo, aujourd’hui Tokyo. [Source · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf) [Source · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html)"
+      },
+      {
+        "type": "heading",
+        "text": "La catastrophe après l’éruption"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les champs ensevelis ont provoqué une crise alimentaire. Les recherches historiques décrivent des morts de faim après l’éruption, même là où les témoignages ne recensent pas de décès directs par retombées. Les matériaux meubles entraînés vers les rivières ont aussi favorisé des inondations répétées dans le bassin de la Sakawa. Pertes agricoles, déplacements difficiles et gestion des dépôts ont pesé sur la reconstruction. Un bilan immédiat ne suffit pas à mesurer ces effets en cascade. [Source · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf) [Source · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Séismes, chronologie et incertitude"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un grand séisme Hōei s’est produit le 28 octobre 1707, quelques semaines avant l’éruption. Cette succession intéresse les recherches sur les interactions entre contraintes tectoniques et systèmes volcaniques. Elle ne transforme pas chaque séisme en signal fiable d’éruption. Une longue période calme ne permet pas davantage un compte à rebours. La chronologie historique et les mécanismes proposés répondent à des questions différentes; 1707 ne constitue pas une prévision actuelle. [Source · www.jma.go.jp](https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf) [Source · www.airies.or.jp](https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Pourquoi cette histoire reste utile"
+      },
+      {
+        "type": "paragraph",
+        "text": "La planification japonaise étudie les éruptions passées pour envisager les effets de retombées sur des territoires très connectés. Un scénario sert à préparer, pas à annoncer une éruption imminente. L’histoire Hōei réunit dépôts, archives et transformations des moyens de subsistance. Elle rappelle qu’un paysage culturel admiré reste un système géologique. Reconnaître sa valeur artistique et spirituelle est compatible avec une compréhension documentée de ses risques. [Source · www.data.jma.go.jp](https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html) [Source · www.bousai.go.jp](https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html) [Source · whc.unesco.org](https://whc.unesco.org/en/list/1418/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour les mécanismes physiques, découvrir [les séismes, volcans et tsunamis](/articles/natural-disasters-earthquakes-volcanoes-tsunamis/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Source · www.data.jma.go.jp",
+        "url": "https://www.data.jma.go.jp/vois/data/tokyo/314_Fujisan/314_history.html"
+      },
+      {
+        "label": "Source · www.jma.go.jp",
+        "url": "https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/082/kaiho_082_36.pdf"
+      },
+      {
+        "label": "Source · www.airies.or.jp",
+        "url": "https://www.airies.or.jp/wp-content/uploads/2026/08/ger_v06_n02_005.pdf"
+      },
+      {
+        "label": "Source · www.bousai.go.jp",
+        "url": "https://www.bousai.go.jp/kaigirep/hakusho/r06/honbun/t1_2s_02_00.html"
+      },
+      {
+        "label": "Source · whc.unesco.org",
+        "url": "https://whc.unesco.org/en/list/1418/"
+      },
+      {
+        "label": "Source · www.fujisan-kouhai.metro.tokyo.lg.jp",
+        "url": "https://www.fujisan-kouhai.metro.tokyo.lg.jp/en/fuji-eruption_en/"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Quand l’éruption a-t-elle commencé?",
+        "answer": "Le 16 décembre 1707, sur le flanc sud-est du Fuji."
+      },
+      {
+        "question": "S’agissait-il surtout de coulées de lave?",
+        "answer": "Non. Les retombées de fragments et de cendres dominaient cet épisode."
+      },
+      {
+        "question": "Les conséquences se sont-elles arrêtées avec l’éruption?",
+        "answer": "Non. Difficultés agricoles, faim et inondations liées aux sédiments ont persisté."
+      },
+      {
+        "question": "Cette histoire annonce-t-elle une éruption imminente?",
+        "answer": "Non. Elle aide à préparer des scénarios, sans donner de date actuelle."
+      }
+    ],
+    "readingTimeMinutes": 4
   },
   {
     "locale": "ar",
