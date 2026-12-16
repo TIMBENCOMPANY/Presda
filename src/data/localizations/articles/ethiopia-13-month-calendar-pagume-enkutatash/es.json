@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/ethiopia-13-month-calendar-pagume-enkutatash.jpg",
     "alt": "Ilustración del Año Nuevo etíope con flores amarillas y una iglesia excavada en la roca",
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Restar un número parece una forma rápida de convertir. Basta con seguir un año etíope para descubrir el límite de esa regla. Comienza dentro de un año gregoriano y termina dentro de otro. Pagume pertenece todavía al año etíope que está acabando. En el ejemplo de 2019, el sexto día de Pagume es el 11 de septiembre de 2027. El día 12 pertenece al año siguiente. Si alguien anota solo «septiembre de 2027», deja sin resolver la parte decisiva. Con el día y el calendario original se puede comprobar dónde está el límite. [Comisión de Planificación y Desarrollo de Oromía, estadísticas](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · Documentación del calendario etíope](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
+      "text": "Pensemos en dos documentos fechados con un día de diferencia. El 11 de septiembre de 2027 corresponde al 6 de Pagume, último día del año etíope 2019. El 12 de septiembre de 2027 corresponde al 1 de Meskerem, primer día del año etíope 2020. De un día para otro, la diferencia entre los años pasa de ocho a siete. Para convertir una fecha hacen falta también el día y el mes. [Comisión de Planificación y Desarrollo de Oromía, estadísticas](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · Documentación del calendario etíope](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
     },
     {
       "type": "paragraph",

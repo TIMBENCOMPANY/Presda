@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/ethiopia-13-month-calendar-pagume-enkutatash.jpg",
     "alt": "Illustration du Nouvel An éthiopien avec des fleurs jaunes et une église taillée dans la roche",
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "On peut être tenté de réduire la conversion à une soustraction. Il suffit pourtant de suivre une année éthiopienne à partir du premier jour pour voir le problème. Elle commence au cours d’une année grégorienne et se termine au cours d’une autre. Pagume appartient toujours à l’année éthiopienne qui s’achève. Dans l’exemple de 2019, son sixième jour est le 11 septembre 2027. Le 12 septembre appartient déjà à l’année suivante. Si l’on conserve seulement le mois de septembre, la différence est invisible. Si l’on conserve le jour et le système, le changement devient vérifiable. [Commission de planification et de développement de l’Oromia, statistiques](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · Documentation du calendrier éthiopien](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
+      "text": "Prenons deux documents datés à un jour d’intervalle. Le 11 septembre 2027 correspond au 6 pagumé, dernier jour de l’année éthiopienne 2019. Le 12 septembre 2027 correspond au 1er meskerem, premier jour de l’année éthiopienne 2020. En une nuit, l’écart entre les millésimes passe de huit à sept ans. Pour convertir une date, il faut donc aussi connaître le jour et le mois. [Commission de planification et de développement de l’Oromia, statistiques](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · Documentation du calendrier éthiopien](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
     },
     {
       "type": "paragraph",

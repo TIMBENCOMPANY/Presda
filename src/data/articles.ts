@@ -14122,16 +14122,16 @@ export const articles: Article[] = [
     "slug": "diego-maradona-genius-napoli-life-death-legacy",
     "title": "Diego Maradona, Argentina’s 1986 World Cup and His Years at Napoli",
     "seoTitle": "Diego Maradona: Biography, Napoli, 1986 & His Death | PRESDA",
-    "metaDescription": "Diego Maradona’s life from Villa Fiorito to Napoli and 1986: genius, addiction, Ferrari myths, his death and the medical trial’s September 2026 status.",
+    "metaDescription": "Diego Maradona’s 1986 World Cup, his years at Napoli and the October 2026 court decision in the case over his medical care.",
     "schemaType": "Article",
     "headlineHighlights": {
       "red": "Diego Maradona",
       "gold": "Napoli"
     },
-    "excerpt": "From Villa Fiorito to the summit of world football, Diego Maradona became the soul of Argentina and Naples. His life joined extraordinary skill with addiction, dangerous fame and a death whose medical care remains under legal scrutiny.",
+    "excerpt": "Diego Maradona’s 1986 World Cup, his years at Napoli and the October 2026 court decision in the case over his medical care.",
     "category": "Sport",
     "date": "2026-09-16",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/diego-maradona-genius-napoli-life-death-legacy.webp",
     "coverAlt": "Cinematic editorial reconstruction of Diego Maradona in an Argentina shirt with Naples and scenes from his football career; not a documentary photograph of one moment",
@@ -14140,7 +14140,7 @@ export const articles: Article[] = [
       "On a football field, Diego Maradona could make a crowded space look briefly empty. A defender leaned one way; his left foot took the ball the other. For a moment, the limits that governed everyone else seemed negotiable.",
       "Away from the field, those limits returned. Talent did not protect him from addiction. Money did not guarantee independence. Adoration could fill a stadium without providing the quieter things a vulnerable person needed.",
       "His biography moves between those realities: a boy from Villa Fiorito, a world champion in Mexico, a symbol of Naples, a celebrity surrounded by expensive possessions and dangerous company, and an increasingly fragile man whose death became the subject of a criminal investigation. Understanding Diego Maradona means allowing all of those lives into the same story.",
-      "**Editorial note:** The lead image is a cinematic editorial reconstruction combining Maradona and scenes associated with his career. It is not a documentary photograph of one moment. Legal developments below were checked on September 16, 2026, against reporting through September 15; the proceedings remain unresolved in those reports.",
+      "**About the cover.** This editorial reconstruction combines scenes from Maradona’s career. It does not document a single event. The account of the main trial includes reporting from October 22, 2026.",
       "## VILLA FIORITO: A CHILDHOOD BEFORE THE MYTH",
       "Diego Armando Maradona was born on October 30, 1960, at the Evita hospital in Lanús, in the Buenos Aires metropolitan area. He grew up in Villa Fiorito. The distinction matters: the neighborhood that shaped him was not the hospital location on his birth record. The Argentine Football Association commemorates both his origins and the extraordinary career that followed. [AFA: remembering Maradona’s birth](https://www.afa.com.ar/app/posts/el-recuerdo-eterno-del-futbol-argentino-para-el-diego).",
       "His family lived with severe material constraints. His father worked to support a large household; football offered the young Diego pleasure, recognition and eventually a route into a different economic world. Reuters’s obituary places those humble beginnings alongside the wealth and instability that came later. [Reuters: a life between triumph and turmoil](https://www.investing.com/news/general/obituary-argentine-soccer-genius-maradona-saw-heaven-and-hell-2356074).",
@@ -14218,14 +14218,14 @@ export const articles: Article[] = [
       "This is the emotional question at the center of the case, but it contains several distinct questions: Was the home-care plan appropriate? Were warning signs missed? Who had responsibility for monitoring him? Would different care have changed the outcome? And, separately, could criminal responsibility be proved against particular people?",
       "Investigators assembled medical records, communications and expert assessments. A 2021 medical board criticized the care as inadequate and reckless; prosecutors used that assessment in arguing that Maradona was left without the supervision his condition required. Those conclusions became evidence for the prosecution, not an automatic verdict. [AP: the medical investigation and prosecution case](https://apnews.com/article/fa75d5af559411da0809f8ad21de2974).",
       "Defense experts have challenged the reconstruction of his final deterioration. A report commissioned by one defendant argued in 2024 for a much more sudden fatal event, disputing the earlier account of a prolonged decline. The disagreement concerns mechanism, timing and what could reasonably have been anticipated. It must be attributed to the competing experts rather than settled by a biography. [AP: a defense expert challenges the earlier medical assessment](https://apnews.com/article/48d67441eb69a0fd367d3534d61c3666).",
-      "### The verified legal position in September 2026",
+      "### What the court decided in October 2026",
       "The first trial began in 2025 but was annulled after controversy over judge Julieta Makintach’s involvement in a documentary connected to the proceedings. A new trial of seven health professionals began on April 14, 2026. That restart is essential context: testimony from the abandoned trial is not a completed criminal judgment. [AP: the retrial begins in April 2026](https://apnews.com/article/f89775668926225a61fc7c13c303f7c2).",
-      "The charge is described in Argentine proceedings as homicide with *dolo eventual*: broadly, an allegation that a person recognized a potentially fatal risk and accepted it. It is not interchangeable with a finding that every medical mistake constitutes intentional killing. The prosecution has to establish the charge against each defendant; the defendants deny criminal responsibility.",
+      "The prosecution alleged homicide with *dolo eventual*. In this case the dispute concerned whether each defendant had foreseen and accepted a risk of death. The allegation alone could not establish any individual’s responsibility. [Buenos Aires provincial Supreme Court: cases 5597 and 5367](https://www.scba.gov.ar/includes/descarga.asp?id=59385&n=ResCorte+1713-2026.pdf) [AP: the retrial begins in April 2026](https://apnews.com/article/f89775668926225a61fc7c13c303f7c2)",
       "By September 9, the trial was hearing defense witnesses. Specialists discussed patient autonomy and when treatment against a person’s wishes could be justified. EFE’s account makes an important limitation explicit: witnesses discussing those general principles did not necessarily have detailed knowledge of Maradona’s individual clinical situation. General evidence about autonomy is not itself proof that his particular home-care arrangement was adequate. [EFE: the defense-witness phase, September 9, 2026](https://www.swissinfo.ch/spa/el-juicio-por-la-muerte-de-maradona-inicia-una-nueva-etapa-con-testigos-de-la-defensa/92031926).",
       "On September 15, forensic physician and psychiatrist Damián Chebar defended the psychiatric medication plan and doses prescribed by Agustina Cosachov. He also acknowledged that the patient needed clinical monitoring. His testimony supported a defense position on psychiatric treatment; it did not resolve the entire question of medical supervision or the responsibility of all defendants. [EFE: Chebar’s testimony, September 15, 2026](https://www.swissinfo.ch/spa/otro-perito-defiende-el-tratamiento-psiqui%C3%A1trico-que-recibi%C3%B3-maradona-poco-antes-de-morir/92063827).",
-      "Reporting dated September 10 said closing arguments were scheduled to begin September 29. That was a future court schedule, not an outcome. As of this article’s September 16, 2026 check, the latest verified reporting described an ongoing trial, with no final verdict reported in that proceeding. [Río Negro: defense evidence and the scheduled closing arguments](https://www.rionegro.com.ar/justicia/ultima-etapa-del-juicio-por-maradona-la-defensa-de-cosachov-sumo-un-testimonio-clave-4717127/).",
-      "An eighth accused professional, nurse Dahiana Madrid, has a separate jury-trial track. September reporting said that process was delayed by a challenge involving the assigned judge. Her position should not be silently folded into the seven-defendant trial. [Noticias Argentinas: the separate proceedings, September 9, 2026](https://noticiasargentinas.com/sociedad/continuan-los-testigos-de-las-defensas-en-el-caso-maradona--este-jueves-declaran-tres-psiquiatras_a6aa1d05ec762f75a931e1961).",
-      "The honest answer to “Did Maradona have to die?” is therefore not a headline verdict. His death was real, his underlying disease was documented, and the adequacy of his care has been fiercely disputed. Whether particular acts or omissions meet the criminal charge remains a matter for the court. Compassion for his family and scrutiny of his treatment do not require declaring guilt before that process is complete.",
+      "In September, Río Negro reported the timetable for closing arguments. On October 22, 2026, the criminal court in San Isidro acquitted physician Pedro Di Spagna. Ámbito reported that both prosecutors and private accusers had requested his acquittal. [Río Negro: defense evidence and the scheduled closing arguments](https://www.rionegro.com.ar/justicia/ultima-etapa-del-juicio-por-maradona-la-defensa-de-cosachov-sumo-un-testimonio-clave-4717127/) [Infobae, October 22, 2026: decision on Di Spagna](https://www.infobae.com/sociedad/policiales/2026/10/22/termino-el-juicio-por-la-muerte-de-maradona-los-jueces-absolvieron-al-clinico-y-el-fallo-se-conocera-el-22-de-diciembre/) [Ámbito: end of hearings and date set for the remaining six defendants](https://www.ambito.com/informacion-general/juicio-la-muerte-diego-maradona-los-enfermeros-acusados-cierran-sus-alegatos-n6336752)",
+      "The provincial Supreme Court lists nurse Dahiana Madrid under a separate case number, 5367. The main proceeding is case 5597. Reporting in September described a delay in her case. The October decision concerning Di Spagna did not resolve it. [Buenos Aires provincial Supreme Court: cases 5597 and 5367](https://www.scba.gov.ar/includes/descarga.asp?id=59385&n=ResCorte+1713-2026.pdf) [Noticias Argentinas: the separate proceedings, September 9, 2026](https://noticiasargentinas.com/sociedad/continuan-los-testigos-de-las-defensas-en-el-caso-maradona--este-jueves-declaran-tres-psiquiatras_a6aa1d05ec762f75a931e1961)",
+      "At the October hearing the court set December 22, 2026 for its decision on the other six defendants in the main trial. The date was an announcement about the court calendar. Di Spagna’s acquittal applied to him alone. [Infobae, October 22, 2026: decision on Di Spagna](https://www.infobae.com/sociedad/policiales/2026/10/22/termino-el-juicio-por-la-muerte-de-maradona-los-jueces-absolvieron-al-clinico-y-el-fallo-se-conocera-el-22-de-diciembre/) [Ámbito: end of hearings and date set for the remaining six defendants](https://www.ambito.com/informacion-general/juicio-la-muerte-diego-maradona-los-enfermeros-acusados-cierran-sus-alegatos-n6336752)",
       "## MARADONA: MYTH VS REALITY",
       "**Myth: he was born in Villa Fiorito.** He grew up there; his birth took place in Lanús. Keeping those places distinct respects both the record and the neighborhood’s importance.",
       "**Myth: Napoli won because he did everything himself.** He transformed the side’s possibilities, but league titles and a European trophy required teammates, coaching and a competitive squad. Calling him decisive is stronger history than calling everyone else irrelevant.",
@@ -14234,7 +14234,7 @@ export const articles: Article[] = [
       "**Myth: the 1991 and 1994 drug cases were identical.** The first involved cocaine; the World Cup case involved ephedrine-related stimulants. Addiction and anti-doping rules overlap in his story without becoming the same subject.",
       "**Myth: a million-dollar Ferrari story establishes his fortune.** Conflicting anecdotes about one car cannot establish net worth. Nor does a black Testarossa justify a “first black Ferrari” claim. His later F40 was red, and its 1987 introduction exposes chronology errors in popular retellings.",
       "**Myth: his past addiction explains his death without further evidence.** The reported autopsy identified heart disease and pulmonary edema; postmortem findings did not establish an illicit-drug overdose. The separate question of care remains the subject of legal proceedings.",
-      "**Myth: a charge or an expert’s testimony is a conviction.** It is not. The September 2026 reporting describes a contested, continuing trial.",
+      "**Does an expert decide guilt?** An expert can assess a treatment plan. The court decides whether the evidence establishes criminal responsibility for each defendant.",
       "## MARADONA, PELÉ AND MESSI: WHY THERE IS NO SINGLE MEASUREMENT",
       "The argument over football’s greatest player often disguises several different questions. Is greatness the highest peak in one tournament, sustained production over many seasons, international success, technical range, or the ability to transform what a club and its supporters believe possible?",
       "Different answers produce different cases for Pelé, Maradona and Messi. They also played in different competitive environments, with different calendars, pitches, medical support and protections from foul play. Raw totals can illuminate those careers without making their conditions identical.",
@@ -14436,6 +14436,18 @@ export const articles: Article[] = [
       {
         "name": "Reuters: Argentina’s farewell to Maradona",
         "url": "https://www.investing.com/news/general/argentines-bid-final-farewell-to-maradona-as-national-mourning-begins-2356574"
+      },
+      {
+        "name": "Infobae, October 22, 2026: decision on Di Spagna",
+        "url": "https://www.infobae.com/sociedad/policiales/2026/10/22/termino-el-juicio-por-la-muerte-de-maradona-los-jueces-absolvieron-al-clinico-y-el-fallo-se-conocera-el-22-de-diciembre/"
+      },
+      {
+        "name": "Ámbito: end of hearings and date set for the remaining six defendants",
+        "url": "https://www.ambito.com/informacion-general/juicio-la-muerte-diego-maradona-los-enfermeros-acusados-cierran-sus-alegatos-n6336752"
+      },
+      {
+        "name": "Buenos Aires provincial Supreme Court: cases 5597 and 5367",
+        "url": "https://www.scba.gov.ar/includes/descarga.asp?id=59385&n=ResCorte+1713-2026.pdf"
       }
     ],
     "tags": [
@@ -15541,16 +15553,16 @@ export const articles: Article[] = [
     "slug": "kobe-bryant-mamba-mentality-life-legacy",
     "title": "KOBE BRYANT: MAMBA MENTALITY - THE LIFE AND LEGACY OF AN NBA ICON",
     "seoTitle": "Kobe Bryant: Career, Mamba Mentality and Legacy | PRESDA",
-    "metaDescription": "Explore Kobe Bryant’s life, five NBA championships, 81-point game, Mamba Mentality, Gianna, the Colorado case and the NTSB’s helicopter crash findings.",
+    "metaDescription": "Kobe Bryant’s five titles with the Lakers, his 81-point game and the life he shared with Gianna. The Colorado case and the helicopter crash investigation.",
     "schemaType": "Article",
     "headlineHighlights": {
       "red": "KOBE BRYANT",
       "gold": "MAMBA MENTALITY"
     },
-    "excerpt": "Five championships, 81 points in one night and a mentality that inspired athletes around the world. Kobe Bryant built one of basketball’s greatest careers before a helicopter crash took his life, his daughter Gianna and seven others.",
+    "excerpt": "Kobe Bryant’s five titles with the Lakers, his 81-point game and the life he shared with Gianna. The Colorado case and the helicopter crash investigation.",
     "category": "Sport",
     "date": "2026-09-15",
-    "lastUpdated": "2026-09-15",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/kobe-bryant-mamba-mentality-life-legacy.webp",
     "coverAlt": "Cinematic editorial memorial tribute to Kobe Bryant in his No. 24 Lakers jersey, with a portrait of Kobe and Gianna; illustrative artwork, not a documentary crash photograph",
@@ -23453,19 +23465,19 @@ export const articles: Article[] = [
     id: "045",
     slug: "titanic-what-really-happened",
     title: "TITANIC: WHAT REALLY HAPPENED THAT NIGHT?",
-    seoTitle: "Titanic: What Really Happened the Night It Sank",
+    seoTitle: "Titanic, April 14–15, 1912: From collision to sinking",
     metaDescription:
-      "A factual history of Titanic, from construction and iceberg warnings to the 1912 sinking, lifeboats, survivors, inquiries, wreck discovery and enduring myths.",
+      "Titanic struck an iceberg on April 14, 1912 and sank on April 15, 1912. A timeline of the warnings, evacuation and rescue.",
     headlineHighlights: {
       red: "TITANIC",
       gold: "WHAT REALLY HAPPENED"
     },
     excerpt:
-      "On April 14, 1912, RMS Titanic struck an iceberg in the North Atlantic. Less than three hours later, the liner was gone, leaving more than 1,500 people dead and a disaster that still demands careful history.",
+      "Titanic struck an iceberg on April 14, 1912 and sank on April 15, 1912. A timeline of the warnings, evacuation and rescue.",
     schemaType: "Article",
     category: "World",
     date: "2026-09-09",
-    lastUpdated: "2026-09-09",
+    lastUpdated: "2026-12-17",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/titanic-what-really-happened.webp",
     coverAlt:

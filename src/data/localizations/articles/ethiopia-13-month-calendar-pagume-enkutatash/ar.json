@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/ethiopia-13-month-calendar-pagume-enkutatash.jpg",
     "alt": "رسم تحريري لاحتفال رأس السنة الإثيوبية مع زهور صفراء وكنيسة منحوتة في الصخر",
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قد يبدو تحويل التاريخ بطرح رقم من السنة خطوة سريعة. لكن السنة الإثيوبية تبدأ داخل سنة ميلادية وتنتهي داخل سنة أخرى. وينتمي باغومي إلى السنة التي تنتهي. وفي مثال 2019 الإثيوبي يوافق اليوم السادس منه 11 سبتمبر 2027، فيما يبدأ التاريخ الإثيوبي التالي في 12 سبتمبر. وإذا دوّن شخص الشهر والسنة فحسب بقي حد الانتقال غامضاً. ويمكن تجنب ذلك بالاحتفاظ باليوم وبنوع التقويم كما يظهران في المصدر. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
+      "text": "لنتأمل وثيقتين يفصل بين تاريخيهما يوم واحد. يوافق 11 سبتمبر 2027 اليوم السادس من باغومي، آخر أيام السنة الإثيوبية 2019. ويوافق 12 سبتمبر 2027 اليوم الأول من مسكرم، أول أيام السنة الإثيوبية 2020. هكذا يتغير الفارق بين رقمي السنتين من ثمانية إلى سبعة بين ليلة وضحاها. لذلك يتطلب تحويل التاريخ معرفة اليوم والشهر أيضًا. [لجنة التخطيط والتنمية في أوروميا، الإحصاءات](https://www.oromiaplan.gov.et/sites/default/files/Oromia%20Statistical%20Abstract_21st%20edition_final%20Version6_11%20final.pdf) [Unicode ICU · توثيق التقويم الإثيوبي](https://unicode-org.github.io/icu-docs/apidoc/dev/icu4j/com/ibm/icu/util/EthiopicCalendar.html)"
     },
     {
       "type": "paragraph",

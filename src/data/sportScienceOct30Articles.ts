@@ -10,7 +10,7 @@ export const sportScienceOct30Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-10-30",
-    "lastUpdated": "2026-10-30",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
@@ -48,7 +48,7 @@ export const sportScienceOct30Articles: Article[] = [
       "## A German milestone, with precise limits",
       "At 29 years and six months, Zverev became the second-oldest first-time ATP No. 1, behind John Newcombe, who was 30 in 1974, according to the ATP report. That is different from the year-end record. Becker reached weekly No. 1 in January 1991; Zverev's achievement renews that national connection while belonging to a different generation and ranking landscape. [ATP historical context](https://www.erstebank-open.com/en/news/storys/zverev-to-reach-world-no-1-2-november-2026)",
       "### What the ranking cannot settle",
-      "No. 1 is an official measure of results under a defined system, not a guarantee of the next title or an answer to every debate about greatness. A player can lead the rankings and still lose his next match. The achievement is strongest when described accurately: Zverev has secured his first spell at the top, with the official change taking effect on 2 November 2026. How long he stays there will be a new sporting story, not a fact already contained in this one."
+      "The sequence can look backwards. On October 15, 2026 the US Open reported that Zverev had secured the year-end honor. He first led the weekly ATP list on November 2, 2026 and collected the trophy on November 16, 2026. A player can build an unbeatable lead for the season while points from the previous year still count in the weekly rankings. [Official US Open report](https://www.usopen.org/amp/en_US/news/articles/2026-10-15/alexander_zverev_clinches_year-end_no_1_ranking.html) [ATP historical context](https://www.erstebank-open.com/en/news/storys/zverev-to-reach-world-no-1-2-november-2026) [ATP Finals: Zverev receives year-end No. 1 trophy, 16 November 2026](https://www.nittoatpfinals.com/en/news/zverev-year-end-no-1-trophy-nitto-atp-finals-2026-monday)"
     ],
     "references": [
       {
