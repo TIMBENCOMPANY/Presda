@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-08",
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/great-emu-war-australia-1932-historical-reconstruction.jpg",
     "alt": "Recreación histórica de soldados australianos con una ametralladora cerca de emúes en una zona agrícola.",
@@ -47,7 +47,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las aves no actuaban como un ejército invasor. Los emúes son animales autóctonos que se desplazan buscando condiciones adecuadas. La ficha de conservación de Australia Occidental los describe como muy nómadas y señala daños en cercas y puntos de agua agrícolas. Dividir el paisaje en campos no elimina esos movimientos. Llamarlos invasión convierte un conflicto de uso del suelo en una narración más espectacular. [Fuente: library.dbca.wa.gov.au](https://library.dbca.wa.gov.au/FullTextFiles/017628.pdf)"
+      "text": "Las aves no actuaban como un ejército invasor. Los emúes son animales autóctonos que se desplazan buscando condiciones adecuadas. La ficha de conservación de Australia Occidental los describe como muy nómadas y señala daños en cercas y puntos de agua agrícolas. Dividir el paisaje en campos no elimina esos movimientos. Llamarlos invasión convierte un conflicto de uso del suelo en una narración más espectacular. [Australia Occidental · Ficha del emú](https://library.dbca.wa.gov.au/FullTextFiles/017628.pdf)"
     },
     {
       "type": "heading",
@@ -55,7 +55,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La reconstrucción de ABC sitúa a tres soldados de la Artillería Real Australiana en Campion el 2 de noviembre, bajo el mayor G. P. W. Meredith. La dispersión de las aves y los problemas mecánicos dificultaron la intervención. Una emboscada del 4 de noviembre falló al atascarse un arma. El ejército se retiró el 8, retomó la operación tras nuevas peticiones y se retiró definitivamente el 10 de diciembre. Fue una campaña interrumpida, no una sola tarde cómica. [Fuente: www.abc.net.au](https://www.abc.net.au/news/2022-12-10/great-emu-war-90-years-on-army-wheatbelt-battle-history/101752238)"
+      "text": "La reconstrucción de ABC sitúa a tres soldados de la Artillería Real Australiana en Campion el 2 de noviembre, bajo el mayor G. P. W. Meredith. La dispersión de las aves y los problemas mecánicos dificultaron la intervención. Una emboscada del 4 de noviembre falló al atascarse un arma. El ejército se retiró el 8, retomó la operación tras nuevas peticiones y se retiró definitivamente el 10 de diciembre. Fue una campaña interrumpida, no una sola tarde cómica. [ABC · Archivos de la guerra de los emúes](https://www.abc.net.au/news/2022-12-10/great-emu-war-90-years-on-army-wheatbelt-battle-history/101752238)"
     },
     {
       "type": "subheading",
@@ -71,7 +71,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El catálogo de la Biblioteca Estatal de Australia Occidental conserva material cinematográfico de la época y lo identifica como una operación militar de gestión de fauna de escaso éxito. Las imágenes documentan armas y aves, no un mando organizado de emúes. Decir que ganaron los pájaros resume el fracaso de una política. Resulta engañoso si se interpreta como un veredicto militar literal, con rendición o estrategia enemiga. [Fuente: purl.slwa.wa.gov.au](https://purl.slwa.wa.gov.au/slwa_b6580504)"
+      "text": "El catálogo de la Biblioteca Estatal de Australia Occidental conserva material cinematográfico de la época y lo identifica como una operación militar de gestión de fauna de escaso éxito. Las imágenes documentan armas y aves, no un mando organizado de emúes. Decir que ganaron los pájaros resume el fracaso de una política. Resulta engañoso si se interpreta como un veredicto militar literal, con rendición o estrategia enemiga. [Biblioteca de Australia Occidental · Noticiario de la época](https://purl.slwa.wa.gov.au/slwa_b6580504)"
     },
     {
       "type": "paragraph",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El Smithsonian identifica al emú como el ave más grande de Australia y la segunda mayor ave viviente del mundo. No vuela, pero eso no significa inmovilidad ni indefensión. Sus largas patas forman parte de una vida terrestre. La biología hace menos misterioso el episodio: se aplicó equipo para conflictos humanos a animales cuya supervivencia no exigía defender una posición. [Fuente: www.nationalzoo.si.edu](https://www.nationalzoo.si.edu/animals/emu)"
+      "text": "El Smithsonian identifica al emú como el ave más grande de Australia y la segunda mayor ave viviente del mundo. No vuela, pero eso no significa inmovilidad ni indefensión. Sus largas patas forman parte de una vida terrestre. La biología hace menos misterioso el episodio: se aplicó equipo para conflictos humanos a animales cuya supervivencia no exigía defender una posición. [Smithsonian National Zoo · Biología del emú](https://www.nationalzoo.si.edu/animals/emu)"
     },
     {
       "type": "paragraph",
@@ -112,19 +112,19 @@
       "url": "https://www.naa.gov.au/blog/environmental-issues-not-so-distant-past"
     },
     {
-      "label": "Fuente: library.dbca.wa.gov.au",
+      "label": "Australia Occidental · Ficha del emú",
       "url": "https://library.dbca.wa.gov.au/FullTextFiles/017628.pdf"
     },
     {
-      "label": "Fuente: www.abc.net.au",
+      "label": "ABC · Archivos de la guerra de los emúes",
       "url": "https://www.abc.net.au/news/2022-12-10/great-emu-war-90-years-on-army-wheatbelt-battle-history/101752238"
     },
     {
-      "label": "Fuente: purl.slwa.wa.gov.au",
+      "label": "Biblioteca de Australia Occidental · Noticiario de la época",
       "url": "https://purl.slwa.wa.gov.au/slwa_b6580504"
     },
     {
-      "label": "Fuente: www.nationalzoo.si.edu",
+      "label": "Smithsonian National Zoo · Biología del emú",
       "url": "https://www.nationalzoo.si.edu/animals/emu"
     }
   ],

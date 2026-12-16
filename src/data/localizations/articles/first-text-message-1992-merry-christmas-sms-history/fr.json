@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-08",
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/first-sms-merry-christmas-1992-ai-historical-reconstruction.jpg",
     "alt": "Reconstitution par IA d’un ordinateur et d’un téléphone de 1992 affichant « Merry Christmas ».",
@@ -43,11 +43,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Papworth travaillait chez Sema Group Telecoms sur le système de messagerie. Le Mobile Phone Museum identifie un Orbitel 901 comme appareil récepteur et présente Jarvis comme directeur technique de Vodata, filiale de Vodafone. Il s’agissait d’une démonstration d’un service naissant, pas de l’apparition immédiate des usages de masse. Le téléphone restait alors surtout un appareil destiné aux appels. [Source: www.mobilephonemuseum.com](https://www.mobilephonemuseum.com/blog-detail/30-years-of-texting)"
+      "text": "Papworth travaillait chez Sema Group Telecoms sur le système de messagerie. Le Mobile Phone Museum identifie un Orbitel 901 comme appareil récepteur et présente Jarvis comme directeur technique de Vodata, filiale de Vodafone. Il s’agissait d’une démonstration d’un service naissant, pas de l’apparition immédiate des usages de masse. Le téléphone restait alors surtout un appareil destiné aux appels. [Mobile Phone Museum · Orbitel 901 et premier SMS](https://www.mobilephonemuseum.com/blog-detail/30-years-of-texting)"
     },
     {
       "type": "paragraph",
-      "text": "La formulation compte : les reconstitutions ajoutent parfois des détails absents de la transmission. Vodafone donne « Merry Christmas », sans point d’exclamation ajouté. L’illustration de cette page évoque l’époque, mais ses appareils, son interface et son numéro ne prouvent rien sur l’installation réelle. Une reconstitution peut rendre l’histoire accessible sans devenir une archive. [Source: www.vodafone.co.uk](https://www.vodafone.co.uk/newscentre/press-release/nft-of-worlds-first-text-message-auction-for-charity/)"
+      "text": "La formulation compte : les reconstitutions ajoutent parfois des détails absents de la transmission. Vodafone donne « Merry Christmas », sans point d’exclamation ajouté. L’illustration de cette page évoque l’époque, mais ses appareils, son interface et son numéro ne prouvent rien sur l’installation réelle. Une reconstitution peut rendre l’histoire accessible sans devenir une archive. [Vodafone · Message original et copie numérique](https://www.vodafone.co.uk/newscentre/press-release/nft-of-worlds-first-text-message-auction-for-charity/)"
     },
     {
       "type": "heading",
@@ -55,7 +55,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le rôle de Papworth comme expéditeur se distingue de la conception du SMS. Le Computer History Museum attribue à Friedhelm Hillebrand et Bernard Ghillebaert l’établissement des bases du standard dans la coopération franco-allemande GSM. La normalisation permettait aux appareils et réseaux de comprendre un format commun. La célèbre salutation est un moment précis d’une histoire d’ingénierie collective. [Source: www.computerhistory.org](https://www.computerhistory.org/makesoftware/exhibit/texting/)"
+      "text": "Le rôle de Papworth comme expéditeur se distingue de la conception du SMS. Le Computer History Museum attribue à Friedhelm Hillebrand et Bernard Ghillebaert l’établissement des bases du standard dans la coopération franco-allemande GSM. La normalisation permettait aux appareils et réseaux de comprendre un format commun. La célèbre salutation est un moment précis d’une histoire d’ingénierie collective. [Computer History Museum · Histoire des SMS](https://www.computerhistory.org/makesoftware/exhibit/texting/)"
     },
     {
       "type": "heading",
@@ -63,7 +63,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La limite vient d’une petite enveloppe technique. Un SMS standard peut transporter 140 octets de données utiles. L’alphabet GSM à sept bits permet d’y placer 160 caractères. D’autres codages changent le calcul : le RFC décrit 70 caractères avec UCS-2. Cette précision importe pour l’arabe et d’autres écritures, qui ne se comptent pas comme de simples lettres anglaises. [Source: datatracker.ietf.org](https://datatracker.ietf.org/doc/rfc5724/)"
+      "text": "La limite vient d’une petite enveloppe technique. Un SMS standard peut transporter 140 octets de données utiles. L’alphabet GSM à sept bits permet d’y placer 160 caractères. D’autres codages changent le calcul : le RFC décrit 70 caractères avec UCS-2. Cette précision importe pour l’arabe et d’autres écritures, qui ne se comptent pas comme de simples lettres anglaises. [IETF RFC 5724 · Longueur et codage des SMS](https://datatracker.ietf.org/doc/rfc5724/)"
     },
     {
       "type": "subheading",
@@ -71,7 +71,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les textes longs peuvent être découpés puis réassemblés. Les informations nécessaires à cette concaténation occupent une partie de l’espace, ce qui modifie la capacité de chaque segment. L’application peut masquer ces divisions. Le nombre de bulles visibles ne correspond donc pas toujours au nombre de segments SMS transportés par le réseau. [Source: datatracker.ietf.org](https://datatracker.ietf.org/doc/rfc5724/)"
+      "text": "Les textes longs peuvent être découpés puis réassemblés. Les informations nécessaires à cette concaténation occupent une partie de l’espace, ce qui modifie la capacité de chaque segment. L’application peut masquer ces divisions. Le nombre de bulles visibles ne correspond donc pas toujours au nombre de segments SMS transportés par le réseau. [IETF RFC 5724 · Longueur et codage des SMS](https://datatracker.ietf.org/doc/rfc5724/)"
     },
     {
       "type": "heading",
@@ -79,7 +79,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le SMS n’est pas un appel vocal miniature. Un centre de messagerie peut stocker le message avant de le transmettre. Expéditeur et destinataire n’ont donc pas besoin de tenir une conversation simultanée et continue. Cette souplesse ne garantit pas une livraison infaillible ou immédiate : le réseau détermine toujours si le message peut parvenir à destination et quand. [Source: datatracker.ietf.org](https://datatracker.ietf.org/doc/rfc5724/)"
+      "text": "Le SMS n’est pas un appel vocal miniature. Un centre de messagerie peut stocker le message avant de le transmettre. Expéditeur et destinataire n’ont donc pas besoin de tenir une conversation simultanée et continue. Cette souplesse ne garantit pas une livraison infaillible ou immédiate : le réseau détermine toujours si le message peut parvenir à destination et quand. [IETF RFC 5724 · Longueur et codage des SMS](https://datatracker.ietf.org/doc/rfc5724/)"
     },
     {
       "type": "heading",
@@ -87,7 +87,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Computer History Museum inscrit les SMS dans l’histoire de la communication quotidienne, du commerce et des services mobiles. Ce n’était pas seulement une fonction supplémentaire. On pouvait laisser un court message écrit sans réclamer une réponse orale immédiate. Cela favorisait un autre rythme social : rendez-vous, nouvelles rassurantes et informations rapides s’intercalaient entre les activités. [Source: www.computerhistory.org](https://www.computerhistory.org/makesoftware/exhibit/texting/)"
+      "text": "Le Computer History Museum inscrit les SMS dans l’histoire de la communication quotidienne, du commerce et des services mobiles. Ce n’était pas seulement une fonction supplémentaire. On pouvait laisser un court message écrit sans réclamer une réponse orale immédiate. Cela favorisait un autre rythme social : rendez-vous, nouvelles rassurantes et informations rapides s’intercalaient entre les activités. [Computer History Museum · Histoire des SMS](https://www.computerhistory.org/makesoftware/exhibit/texting/)"
     },
     {
       "type": "heading",
@@ -116,19 +116,19 @@
       "url": "https://www.vodafone.com/news/newsroom/technology/25-anniversary-text-message"
     },
     {
-      "label": "Source: www.mobilephonemuseum.com",
+      "label": "Mobile Phone Museum · Orbitel 901 et premier SMS",
       "url": "https://www.mobilephonemuseum.com/blog-detail/30-years-of-texting"
     },
     {
-      "label": "Source: www.vodafone.co.uk",
+      "label": "Vodafone · Message original et copie numérique",
       "url": "https://www.vodafone.co.uk/newscentre/press-release/nft-of-worlds-first-text-message-auction-for-charity/"
     },
     {
-      "label": "Source: www.computerhistory.org",
+      "label": "Computer History Museum · Histoire des SMS",
       "url": "https://www.computerhistory.org/makesoftware/exhibit/texting/"
     },
     {
-      "label": "Source: datatracker.ietf.org",
+      "label": "IETF RFC 5724 · Longueur et codage des SMS",
       "url": "https://datatracker.ietf.org/doc/rfc5724/"
     }
   ],

@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/eternal-flame-falls-natural-gas-ai-illustration.webp",
     "alt": "رسم تصوري بالذكاء الاصطناعي لشعلة في تجويف صخري خلف ماء متساقط، مستوحى من الموقع؛ لا يمثل قياساً فعلياً للمشهد."
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "درست ورقة نشرها جوزيبي إيتيوبي وأغنيشكا دروبنياك وأرندت شيملمان في 2013 تسرب غاز السجيل الطبيعي والشعلات في شمال حوض الأبلاش. وأبلغ الباحثون في موقع نيويورك عن نسبة مجمعة مرتفعة بصورة غير معتادة من الإيثان والبروبان، نحو 35 بالمئة حجماً. وهذه مكونات خليط غازي، لا دليل على احتواء ماء الشلال على وقود سائل. [المصدر: www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0264817213000378)"
+      "text": "درست ورقة نشرها جوزيبي إيتيوبي وأغنيشكا دروبنياك وأرندت شيملمان في 2013 تسرب غاز السجيل الطبيعي والشعلات في شمال حوض الأبلاش. وأبلغ الباحثون في موقع نيويورك عن نسبة مجمعة مرتفعة بصورة غير معتادة من الإيثان والبروبان، نحو 35 بالمئة حجماً. وهذه مكونات خليط غازي، لا دليل على احتواء ماء الشلال على وقود سائل. [Marine and Petroleum Geology · دراسة إتيوبي ودروبنياك وشيميلمان](https://www.sciencedirect.com/science/article/pii/S0264817213000378)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يمكن أن تنطفئ الشعلة. ويصف موضوع من سلسلة «الكيمياء في الصور» نشرته مجلة كيميكال آند إنجينيرنغ نيوز التابعة للجمعية الكيميائية الأمريكية في 2019 إعادة اشتعالها في الموقع. لذلك لا ينبغي تحويل الاسم إلى ادعاء احتراق متواصل منذ زمن قديم مجهول. فاستمرار إمداد الغاز واستمرار ظهور الشعلة أمران مختلفان. [المصدر: cen.acs.org](https://cen.acs.org/physical-chemistry/geochemistry/Chemistry-Pictures-Eternal-flame/97/web/2019/01)"
+      "text": "يمكن أن تنطفئ الشعلة. ويصف موضوع من سلسلة «الكيمياء في الصور» نشرته مجلة كيميكال آند إنجينيرنغ نيوز التابعة للجمعية الكيميائية الأمريكية في 2019 إعادة اشتعالها في الموقع. لذلك لا ينبغي تحويل الاسم إلى ادعاء احتراق متواصل منذ زمن قديم مجهول. فاستمرار إمداد الغاز واستمرار ظهور الشعلة أمران مختلفان. [Chemical & Engineering News · الشعلة الأبدية بالصور](https://cen.acs.org/physical-chemistry/geochemistry/Chemistry-Pictures-Eternal-flame/97/web/2019/01)"
     },
     {
       "type": "heading",
@@ -86,11 +86,11 @@
       "url": "https://www3.erie.gov/parks/chestnut-ridge"
     },
     {
-      "label": "المصدر: www.sciencedirect.com",
+      "label": "Marine and Petroleum Geology · دراسة إتيوبي ودروبنياك وشيميلمان",
       "url": "https://www.sciencedirect.com/science/article/pii/S0264817213000378"
     },
     {
-      "label": "المصدر: cen.acs.org",
+      "label": "Chemical & Engineering News · الشعلة الأبدية بالصور",
       "url": "https://cen.acs.org/physical-chemistry/geochemistry/Chemistry-Pictures-Eternal-flame/97/web/2019/01"
     }
   ],

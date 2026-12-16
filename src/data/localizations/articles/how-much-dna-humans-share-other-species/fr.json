@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Entre deux éditions d’un livre, on peut vérifier l’orthographe des lignes correspondantes, compter les chapitres qui ont un équivalent ou tester si l’un peut remplacer l’autre dans un cours. Ce sont trois mesures distinctes. En génomique, on distingue de même l’identité des lettres, la parenté entre gènes et la possibilité de substitution dans une expérience. Les chiffres du tableau viennent d’études différentes et s’interprètent avec leur dénominateur. Le [guide de PRESDA sur l’ADN humain](/articles/human-dna-code-that-builds-us/) décrit le contenu d’un génome. [Source · Chimpanzee Sequencing and Analysis Consortium](https://www.nature.com/articles/nature04072) [Source · Mouse–human orthology](https://pmc.ncbi.nlm.nih.gov/articles/PMC2680341/) [Source · Kachroo et al.](https://pubmed.ncbi.nlm.nih.gov/25999509/)"
+      "text": "Entre deux éditions d’un livre, on peut vérifier l’orthographe des lignes correspondantes, compter les chapitres qui ont un équivalent ou tester si l’un peut remplacer l’autre dans un cours. Ce sont trois mesures distinctes. En génomique, on distingue de même l’identité des lettres, la parenté entre gènes et la possibilité de substitution dans une expérience. Les chiffres du tableau viennent d’études différentes et s’interprètent avec leur dénominateur. Le [guide de PRESDA sur l’ADN humain](/articles/human-dna-code-that-builds-us/) décrit le contenu d’un génome. [Source · Chimpanzee Sequencing and Analysis Consortium](https://www.nature.com/articles/nature04072) [PubMed Central · Comparaison du génome de la souris](https://pmc.ncbi.nlm.nih.gov/articles/PMC2680341/) [PubMed · Étude des gènes humains et de levure](https://pubmed.ncbi.nlm.nih.gov/25999509/)"
     },
     {
       "type": "table",
@@ -110,11 +110,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Un gène apparenté identifiable aide à choisir un organisme pour étudier un processus. L’expérience sur la levure est allée plus loin, en vérifiant si un gène humain pouvait assurer une fonction nécessaire dans les conditions du test. Une réussite renseigne sur cette fonction précise. Un échec peut tenir aux interactions entre protéines ou aux conditions de l’expérience, sans effacer la parenté évolutive des gènes. Ces nuances donnent plus de sens au résultat qu’un pourcentage général attribué aux champignons. [Source · Kachroo et al.](https://pubmed.ncbi.nlm.nih.gov/25999509/)"
+      "text": "Un gène apparenté identifiable aide à choisir un organisme pour étudier un processus. L’expérience sur la levure est allée plus loin, en vérifiant si un gène humain pouvait assurer une fonction nécessaire dans les conditions du test. Une réussite renseigne sur cette fonction précise. Un échec peut tenir aux interactions entre protéines ou aux conditions de l’expérience, sans effacer la parenté évolutive des gènes. Ces nuances donnent plus de sens au résultat qu’un pourcentage général attribué aux champignons. [PubMed · Étude des gènes humains et de levure](https://pubmed.ncbi.nlm.nih.gov/25999509/)"
     },
     {
       "type": "paragraph",
-      "text": "Dans la comparaison génomique publiée en 2007, le macaque rhésus, singe de l’Ancien Monde, montrait environ 93 % de similarité avec l’humain et le chimpanzé. Cette estimation concerne le rhésus et la méthode choisie. La diversité des lignées empêche d’attribuer un seul chiffre à tous les singes. [Source: www.genome.gov](https://www.genome.gov/25520551/2007-release-analysis-of-rhesus-monkey-genome-uncovers-genetic-differences-with-humans-chimps)"
+      "text": "Dans la comparaison génomique publiée en 2007, le macaque rhésus, singe de l’Ancien Monde, montrait environ 93 % de similarité avec l’humain et le chimpanzé. Cette estimation concerne le rhésus et la méthode choisie. La diversité des lignées empêche d’attribuer un seul chiffre à tous les singes. [NHGRI · Génome du macaque rhésus](https://www.genome.gov/25520551/2007-release-analysis-of-rhesus-monkey-genome-uncovers-genetic-differences-with-humans-chimps)"
     },
     {
       "type": "heading",
@@ -122,7 +122,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une comparaison fondée sur un génome de souris achevé a trouvé un équivalent unique chez la souris pour environ 80 % des gènes humains annotés. En prenant les gènes murins comme point de départ, la proportion changeait. Le décompte et le génome de référence comptent tous deux. Les gènes conservés rendent la souris utile, tandis que la régulation et la physiologie limitent les extrapolations. [Source: pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC2680341/)"
+      "text": "Une comparaison fondée sur un génome de souris achevé a trouvé un équivalent unique chez la souris pour environ 80 % des gènes humains annotés. En prenant les gènes murins comme point de départ, la proportion changeait. Le décompte et le génome de référence comptent tous deux. Les gènes conservés rendent la souris utile, tandis que la régulation et la physiologie limitent les extrapolations. [PubMed Central · Comparaison du génome de la souris](https://pmc.ncbi.nlm.nih.gov/articles/PMC2680341/)"
     },
     {
       "type": "paragraph",
@@ -138,7 +138,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La fonction fournit une autre comparaison. Dans une expérience, des gènes humains ont pu remplacer environ 47 % de 414 gènes essentiels de levure testés. Le chiffre porte sur la réussite de ces substitutions expérimentales. Il ne mesure pas l’identité de nos génomes. Il faut toujours savoir ce que l’étude compte et quel est son dénominateur. [Source: pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/25999509/)"
+      "text": "La fonction fournit une autre comparaison. Dans une expérience, des gènes humains ont pu remplacer environ 47 % de 414 gènes essentiels de levure testés. Le chiffre porte sur la réussite de ces substitutions expérimentales. Il ne mesure pas l’identité de nos génomes. Il faut toujours savoir ce que l’étude compte et quel est son dénominateur. [PubMed · Étude des gènes humains et de levure](https://pubmed.ncbi.nlm.nih.gov/25999509/)"
     },
     {
       "type": "heading",
@@ -154,7 +154,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les quelque 98,8 % entre l’humain et le chimpanzé correspondent aux lettres identiques parmi les séquences comparables. Une proportion de gènes ayant un homologue compte plutôt combien de gènes d’un ensemble ont un parent identifiable. L’expérience sur la levure vérifie si un gène humain peut en remplacer un autre dans des conditions précises. Pour interpréter un chiffre, il faut demander ce qui a été compté, quel est le dénominateur et ce que le calcul exclut. [Nature · Comparaison des génomes du gorille, de l’humain et du chimpanzé](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/) [Source · nature.com](https://www.nature.com/articles/nature04072) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/25999509/)"
+      "text": "Les quelque 98,8 % entre l’humain et le chimpanzé correspondent aux lettres identiques parmi les séquences comparables. Une proportion de gènes ayant un homologue compte plutôt combien de gènes d’un ensemble ont un parent identifiable. L’expérience sur la levure vérifie si un gène humain peut en remplacer un autre dans des conditions précises. Pour interpréter un chiffre, il faut demander ce qui a été compté, quel est le dénominateur et ce que le calcul exclut. [Nature · Comparaison des génomes du gorille, de l’humain et du chimpanzé](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/) [Source · nature.com](https://www.nature.com/articles/nature04072) [PubMed · Étude des gènes humains et de levure](https://pubmed.ncbi.nlm.nih.gov/25999509/)"
     },
     {
       "type": "paragraph",
@@ -171,11 +171,11 @@
       "url": "https://www.nature.com/articles/nature10842"
     },
     {
-      "label": "Source: www.genome.gov",
+      "label": "NHGRI · Génome du macaque rhésus",
       "url": "https://www.genome.gov/25520551/2007-release-analysis-of-rhesus-monkey-genome-uncovers-genetic-differences-with-humans-chimps"
     },
     {
-      "label": "Source: pmc.ncbi.nlm.nih.gov",
+      "label": "PubMed Central · Comparaison du génome de la souris",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2680341/"
     },
     {
@@ -187,7 +187,7 @@
       "url": "https://www.nature.com/articles/35048692"
     },
     {
-      "label": "Source: pubmed.ncbi.nlm.nih.gov",
+      "label": "PubMed · Étude des gènes humains et de levure",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25999509/"
     },
     {

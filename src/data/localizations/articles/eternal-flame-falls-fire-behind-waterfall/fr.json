@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/eternal-flame-falls-natural-gas-ai-illustration.webp",
     "alt": "Illustration conceptuelle par IA d’une flamme dans une cavité rocheuse derrière une cascade, inspirée d’Eternal Flame Falls ; pas un relevé du site."
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une étude de 2013 de Giuseppe Etiope, Agnieszka Drobniak et Arndt Schimmelmann a examiné les suintements de gaz de schiste et les flammes du nord du bassin appalachien. Au site new-yorkais, elle rapporte une proportion combinée inhabituellement élevée d’éthane et de propane, environ 35 % en volume. Ce sont les composants d’un mélange gazeux, pas la preuve d’un carburant liquide dans la cascade. [Source: www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0264817213000378)"
+      "text": "Une étude de 2013 de Giuseppe Etiope, Agnieszka Drobniak et Arndt Schimmelmann a examiné les suintements de gaz de schiste et les flammes du nord du bassin appalachien. Au site new-yorkais, elle rapporte une proportion combinée inhabituellement élevée d’éthane et de propane, environ 35 % en volume. Ce sont les composants d’un mélange gazeux, pas la preuve d’un carburant liquide dans la cascade. [Marine and Petroleum Geology · Étude d’Etiope, Drobniak et Schimmelmann](https://www.sciencedirect.com/science/article/pii/S0264817213000378)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La flamme peut s’éteindre. Une rubrique Chemistry in Pictures de 2019, publiée par Chemical & Engineering News de l’American Chemical Society, évoque son rallumage. Le nom ne doit donc pas devenir l’affirmation d’un feu ininterrompu depuis une époque ancienne inconnue. Une alimentation persistante en gaz et une flamme visible sans interruption sont deux choses différentes. [Source: cen.acs.org](https://cen.acs.org/physical-chemistry/geochemistry/Chemistry-Pictures-Eternal-flame/97/web/2019/01)"
+      "text": "La flamme peut s’éteindre. Une rubrique Chemistry in Pictures de 2019, publiée par Chemical & Engineering News de l’American Chemical Society, évoque son rallumage. Le nom ne doit donc pas devenir l’affirmation d’un feu ininterrompu depuis une époque ancienne inconnue. Une alimentation persistante en gaz et une flamme visible sans interruption sont deux choses différentes. [Chemical & Engineering News · La flamme éternelle en images](https://cen.acs.org/physical-chemistry/geochemistry/Chemistry-Pictures-Eternal-flame/97/web/2019/01)"
     },
     {
       "type": "heading",
@@ -86,11 +86,11 @@
       "url": "https://www3.erie.gov/parks/chestnut-ridge"
     },
     {
-      "label": "Source: www.sciencedirect.com",
+      "label": "Marine and Petroleum Geology · Étude d’Etiope, Drobniak et Schimmelmann",
       "url": "https://www.sciencedirect.com/science/article/pii/S0264817213000378"
     },
     {
-      "label": "Source: cen.acs.org",
+      "label": "Chemical & Engineering News · La flamme éternelle en images",
       "url": "https://cen.acs.org/physical-chemistry/geochemistry/Chemistry-Pictures-Eternal-flame/97/web/2019/01"
     }
   ],

@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El sistema de De La Rue asociado a John Shepherd-Barron usaba documentos especiales en papel. El cliente tenía que conseguirlos de antemano y podía canjear uno en la máquina por una cantidad fija de efectivo. El dispositivo automatizaba una operación definida. Las tarjetas modernas, la consulta de cuentas en tiempo real y el uso del cajero de otro banco requerían sistemas todavía por desarrollar. [Fuente: isto.org](https://isto.org/isto-blog/impact-of-atm-networks/)"
+      "text": "El sistema de De La Rue asociado a John Shepherd-Barron usaba documentos especiales en papel. El cliente tenía que conseguirlos de antemano y podía canjear uno en la máquina por una cantidad fija de efectivo. El dispositivo automatizaba una operación definida. Las tarjetas modernas, la consulta de cuentas en tiempo real y el uso del cajero de otro banco requerían sistemas todavía por desarrollar. [IEEE-ISTO · Primeros cajeros automáticos](https://isto.org/isto-blog/impact-of-atm-networks/)"
     },
     {
       "type": "subheading",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Enfield aporta una inauguración bien documentada, pero el cajero moderno tiene varios orígenes. Bernardo Bátiz-Lazo comprobó que equipos independientes presentaron dispensadores en distintos países en poco tiempo. El sistema británico de Chubb también difería del de De La Rue. En Suecia, Metior mostró su máquina a la prensa en Uppsala el 6 de julio de 1967. El hito cambia según se estudie la entrega de efectivo, la autenticación con tarjeta o el acceso a una red en tiempo real. [Fuente: papers.ssrn.com](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1734008)"
+      "text": "Enfield aporta una inauguración bien documentada, pero el cajero moderno tiene varios orígenes. Bernardo Bátiz-Lazo comprobó que equipos independientes presentaron dispensadores en distintos países en poco tiempo. El sistema británico de Chubb también difería del de De La Rue. En Suecia, Metior mostró su máquina a la prensa en Uppsala el 6 de julio de 1967. El hito cambia según se estudie la entrega de efectivo, la autenticación con tarjeta o el acceso a una red en tiempo real. [SSRN · Cajeros automáticos suecos](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1734008)"
     },
     {
       "type": "heading",
@@ -59,11 +59,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Una máquina ante una sucursal ampliaba el servicio de esa oficina. Una red permitía retirar dinero lejos de la sucursal donde estaba la cuenta. Para lograrlo, los bancos tuvieron que acordar cómo encaminar solicitudes, reconocer a los clientes y liquidar operaciones entre entidades. Un conmutador compartido podía transmitir una petición de retiro de un banco a otro. Cada terminal compatible ampliaba el acceso al efectivo y daba a las entidades un motivo para cooperar pese a competir por los depósitos. [Fuente: ideas.repec.org](https://ideas.repec.org/a/taf/bushst/v51y2009i1p1-27.html)"
+      "text": "Una máquina ante una sucursal ampliaba el servicio de esa oficina. Una red permitía retirar dinero lejos de la sucursal donde estaba la cuenta. Para lograrlo, los bancos tuvieron que acordar cómo encaminar solicitudes, reconocer a los clientes y liquidar operaciones entre entidades. Un conmutador compartido podía transmitir una petición de retiro de un banco a otro. Cada terminal compatible ampliaba el acceso al efectivo y daba a las entidades un motivo para cooperar pese a competir por los depósitos. [Bátiz-Lazo · Redes de cajeros británicos](https://ideas.repec.org/a/taf/bushst/v51y2009i1p1-27.html)"
     },
     {
       "type": "paragraph",
-      "text": "La adopción llevó tiempo. Las primeras tarjetas conservadas por el Banco de Inglaterra muestran que las entidades probaban sistemas distintos. La investigación de Bátiz-Lazo describe también el escaso conocimiento público durante los primeros años. Enfield hizo visible una relación nueva entre la banca y el tiempo. El cambio duradero llegó cuando un retiro cotidiano dejó de depender de una ventanilla, un empleado o una sucursal concreta. [Fuente: www.bankofengland.co.uk](https://www.bankofengland.co.uk/museum/online-collections/blog/the-williams-and-glyn-card)"
+      "text": "La adopción llevó tiempo. Las primeras tarjetas conservadas por el Banco de Inglaterra muestran que las entidades probaban sistemas distintos. La investigación de Bátiz-Lazo describe también el escaso conocimiento público durante los primeros años. Enfield hizo visible una relación nueva entre la banca y el tiempo. El cambio duradero llegó cuando un retiro cotidiano dejó de depender de una ventanilla, un empleado o una sucursal concreta. [Museo del Banco de Inglaterra · Primeras tarjetas de cajero](https://www.bankofengland.co.uk/museum/online-collections/blog/the-williams-and-glyn-card)"
     },
     {
       "type": "heading",
@@ -71,7 +71,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Una red compartida también cambió lo que un banco tenía que poseer. Los clientes podían aprovechar terminales que nunca habían visto y las entidades podían ampliar el servicio sin abrir una oficina con personal en cada lugar. Aún quedaba repartir los costes y resolver quién atendía un retiro fallido. Bátiz-Lazo describe el paso de las redes propietarias a la interoperabilidad en el Reino Unido, un cambio que dependió tanto de los acuerdos entre entidades como de las máquinas. [Fuente : ideas.repec.org](https://ideas.repec.org/a/taf/bushst/v51y2009i1p1-27.html)"
+      "text": "Una red compartida también cambió lo que un banco tenía que poseer. Los clientes podían aprovechar terminales que nunca habían visto y las entidades podían ampliar el servicio sin abrir una oficina con personal en cada lugar. Aún quedaba repartir los costes y resolver quién atendía un retiro fallido. Bátiz-Lazo describe el paso de las redes propietarias a la interoperabilidad en el Reino Unido, un cambio que dependió tanto de los acuerdos entre entidades como de las máquinas. [Bátiz-Lazo · Redes de cajeros británicos](https://ideas.repec.org/a/taf/bushst/v51y2009i1p1-27.html)"
     },
     {
       "type": "paragraph",
@@ -84,19 +84,19 @@
       "url": "https://historicengland.org.uk/whats-new/news/enfield-bank-listed/"
     },
     {
-      "label": "Fuente: isto.org",
+      "label": "IEEE-ISTO · Primeros cajeros automáticos",
       "url": "https://isto.org/isto-blog/impact-of-atm-networks/"
     },
     {
-      "label": "Fuente: papers.ssrn.com",
+      "label": "SSRN · Cajeros automáticos suecos",
       "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1734008"
     },
     {
-      "label": "Fuente: ideas.repec.org",
+      "label": "Bátiz-Lazo · Redes de cajeros británicos",
       "url": "https://ideas.repec.org/a/taf/bushst/v51y2009i1p1-27.html"
     },
     {
-      "label": "Fuente: www.bankofengland.co.uk",
+      "label": "Museo del Banco de Inglaterra · Primeras tarjetas de cajero",
       "url": "https://www.bankofengland.co.uk/museum/online-collections/blog/the-williams-and-glyn-card"
     }
   ],

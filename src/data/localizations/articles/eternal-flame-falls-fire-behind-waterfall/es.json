@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/eternal-flame-falls-natural-gas-ai-illustration.webp",
     "alt": "Ilustración conceptual con IA de una llama en una cavidad rocosa tras una cascada, inspirada en Eternal Flame Falls; no muestra condiciones medidas."
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un estudio de 2013 de Giuseppe Etiope, Agnieszka Drobniak y Arndt Schimmelmann investigó filtraciones de gas de lutita y llamas en el norte de la cuenca de los Apalaches. En el lugar de Nueva York registró una proporción combinada inusualmente alta de etano y propano, aproximadamente el 35 % en volumen. Son componentes de una mezcla gaseosa, no combustible líquido en la cascada. [Fuente: www.sciencedirect.com](https://www.sciencedirect.com/science/article/pii/S0264817213000378)"
+      "text": "Un estudio de 2013 de Giuseppe Etiope, Agnieszka Drobniak y Arndt Schimmelmann investigó filtraciones de gas de lutita y llamas en el norte de la cuenca de los Apalaches. En el lugar de Nueva York registró una proporción combinada inusualmente alta de etano y propano, aproximadamente el 35 % en volumen. Son componentes de una mezcla gaseosa, no combustible líquido en la cascada. [Marine and Petroleum Geology · Estudio de Etiope, Drobniak y Schimmelmann](https://www.sciencedirect.com/science/article/pii/S0264817213000378)"
     },
     {
       "type": "paragraph",
@@ -65,7 +65,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La llama puede apagarse. Una entrega de Chemistry in Pictures publicada en 2019 por Chemical & Engineering News, de la American Chemical Society, describe su reencendido. El nombre no debe convertirse en una afirmación de combustión ininterrumpida desde una fecha antigua desconocida. Un aporte persistente de gas y una llama siempre visible son cosas distintas. [Fuente: cen.acs.org](https://cen.acs.org/physical-chemistry/geochemistry/Chemistry-Pictures-Eternal-flame/97/web/2019/01)"
+      "text": "La llama puede apagarse. Una entrega de Chemistry in Pictures publicada en 2019 por Chemical & Engineering News, de la American Chemical Society, describe su reencendido. El nombre no debe convertirse en una afirmación de combustión ininterrumpida desde una fecha antigua desconocida. Un aporte persistente de gas y una llama siempre visible son cosas distintas. [Chemical & Engineering News · La llama eterna en imágenes](https://cen.acs.org/physical-chemistry/geochemistry/Chemistry-Pictures-Eternal-flame/97/web/2019/01)"
     },
     {
       "type": "heading",
@@ -86,11 +86,11 @@
       "url": "https://www3.erie.gov/parks/chestnut-ridge"
     },
     {
-      "label": "Fuente: www.sciencedirect.com",
+      "label": "Marine and Petroleum Geology · Estudio de Etiope, Drobniak y Schimmelmann",
       "url": "https://www.sciencedirect.com/science/article/pii/S0264817213000378"
     },
     {
-      "label": "Fuente: cen.acs.org",
+      "label": "Chemical & Engineering News · La llama eterna en imágenes",
       "url": "https://cen.acs.org/physical-chemistry/geochemistry/Chemistry-Pictures-Eternal-flame/97/web/2019/01"
     }
   ],

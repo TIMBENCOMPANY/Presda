@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La NASA décrit un dôme géologique soulevé, ou anticlinal en dôme. Ses images prises en orbite situent les anneaux au milieu de vastes champs de dunes. Au sol, on observe des morceaux de crêtes et d’affleurements plutôt que la cible entière. La vue spatiale est donc particulièrement révélatrice, sans impliquer une origine extraterrestre. [Source: science.nasa.gov](https://science.nasa.gov/earth/earth-observatory/the-eye-of-sahara-150060/)"
+      "text": "La NASA décrit un dôme géologique soulevé, ou anticlinal en dôme. Ses images prises en orbite situent les anneaux au milieu de vastes champs de dunes. Au sol, on observe des morceaux de crêtes et d’affleurements plutôt que la cible entière. La vue spatiale est donc particulièrement révélatrice, sans impliquer une origine extraterrestre. [NASA · L’œil du Sahara](https://science.nasa.gov/earth/earth-observatory/the-eye-of-sahara-150060/)"
     },
     {
       "type": "heading",
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’US Geological Survey décrit un dôme érodé contenant des roches sédimentaires et volcaniques. Des vents persistants du nord-est contribuent à dégager le sable et à exposer les couches. Le motif résulte donc de la structure, des matériaux et de leur enlèvement. La seule forme circulaire n’indique pas le processus responsable ; les roches et leur disposition sont plus probantes. [Source: www.usgs.gov](https://www.usgs.gov/media/images/landsat-8-collection-2-image-richat-structure)"
+      "text": "L’US Geological Survey décrit un dôme érodé contenant des roches sédimentaires et volcaniques. Des vents persistants du nord-est contribuent à dégager le sable et à exposer les couches. Le motif résulte donc de la structure, des matériaux et de leur enlèvement. La seule forme circulaire n’indique pas le processus responsable ; les roches et leur disposition sont plus probantes. [USGS · Richat vu par Landsat](https://www.usgs.gov/media/images/landsat-8-collection-2-image-richat-structure)"
     },
     {
       "type": "heading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La forme circulaire a d’abord favorisé l’hypothèse d’un impact. Les travaux géologiques soutiennent plutôt le soulèvement et l’érosion. Dans Geology en 2005, Guillaume Matton, Michel Jébrak et James K. W. Lee ont proposé un modèle associant dôme, complexe magmatique alcalin et dissolution hydrothermale avec effondrement au centre. Bien plus qu’une simple cuvette creusée d’un coup, ce modèle souligne la valeur des observations de terrain. [Source: researchers.mq.edu.au](https://researchers.mq.edu.au/en/publications/resolving-the-richat-enigma-doming-and-hydrothermal-karstificatio/)"
+      "text": "La forme circulaire a d’abord favorisé l’hypothèse d’un impact. Les travaux géologiques soutiennent plutôt le soulèvement et l’érosion. Dans Geology en 2005, Guillaume Matton, Michel Jébrak et James K. W. Lee ont proposé un modèle associant dôme, complexe magmatique alcalin et dissolution hydrothermale avec effondrement au centre. Bien plus qu’une simple cuvette creusée d’un coup, ce modèle souligne la valeur des observations de terrain. [Geology · Étude de Matton, Jébrak et Lee](https://researchers.mq.edu.au/en/publications/resolving-the-richat-enigma-doming-and-hydrothermal-karstificatio/)"
     },
     {
       "type": "heading",
@@ -86,15 +86,15 @@
       "url": "https://www.esa.int/ESA_Multimedia/Images/2014/05/Richat_structure_Mauritania"
     },
     {
-      "label": "Source: science.nasa.gov",
+      "label": "NASA · L’œil du Sahara",
       "url": "https://science.nasa.gov/earth/earth-observatory/the-eye-of-sahara-150060/"
     },
     {
-      "label": "Source: www.usgs.gov",
+      "label": "USGS · Richat vu par Landsat",
       "url": "https://www.usgs.gov/media/images/landsat-8-collection-2-image-richat-structure"
     },
     {
-      "label": "Source: researchers.mq.edu.au",
+      "label": "Geology · Étude de Matton, Jébrak et Lee",
       "url": "https://researchers.mq.edu.au/en/publications/resolving-the-richat-enigma-doming-and-hydrothermal-karstificatio/"
     }
   ],

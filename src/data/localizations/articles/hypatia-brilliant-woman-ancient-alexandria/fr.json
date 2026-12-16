@@ -25,7 +25,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-04",
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/hypatia-alexandria-teaching-historical-reconstruction.jpg",
     "alt": "Reconstitution imaginaire d’Hypatie enseignant la géométrie dans un décor alexandrin, sans portrait authentifié.",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Synésios de Cyrène, son ancien élève devenu évêque chrétien, lui écrivit sur des questions intellectuelles et pratiques. Dans la lettre 15, il demande un instrument généralement interprété comme un aréomètre, destiné à comparer la densité des liquides. Cette correspondance offre mieux qu’une légende de génie solitaire : un aperçu de confiance et d’échange technique. Elle ne prouve pas qu’Hypatie inventa l’instrument ; compétence et invention ne sont pas synonymes. [Source: www.livius.org](https://www.livius.org/sources/content/synesius/synesius-letter-015/)"
+      "text": "Synésios de Cyrène, son ancien élève devenu évêque chrétien, lui écrivit sur des questions intellectuelles et pratiques. Dans la lettre 15, il demande un instrument généralement interprété comme un aréomètre, destiné à comparer la densité des liquides. Cette correspondance offre mieux qu’une légende de génie solitaire : un aperçu de confiance et d’échange technique. Elle ne prouve pas qu’Hypatie inventa l’instrument ; compétence et invention ne sont pas synonymes. [Synésios · Lettre 15 à Hypatie](https://www.livius.org/sources/content/synesius/synesius-letter-015/)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’historien Socrate le Scolastique décrit son assassinat par une foule chrétienne menée par un lecteur nommé Pierre. Il relie l’attaque aux rumeurs sur ses rapports avec le préfet Oreste, opposé à l’évêque Cyrille, et condamne le meurtre. Ce témoignage éclaire une hostilité politique et une violence religieuse ; il ne prouve pas que Cyrille ait personnellement ordonné le crime. Les élèves chrétiens d’Hypatie compliquent aussi le récit de deux camps intellectuels uniformément opposés. [Source: sourcebooks.fordham.edu](https://sourcebooks.fordham.edu/source/hypatia.asp)"
+      "text": "L’historien Socrate le Scolastique décrit son assassinat par une foule chrétienne menée par un lecteur nommé Pierre. Il relie l’attaque aux rumeurs sur ses rapports avec le préfet Oreste, opposé à l’évêque Cyrille, et condamne le meurtre. Ce témoignage éclaire une hostilité politique et une violence religieuse ; il ne prouve pas que Cyrille ait personnellement ordonné le crime. Les élèves chrétiens d’Hypatie compliquent aussi le récit de deux camps intellectuels uniformément opposés. [Université Fordham · Traduction de Socrate le Scolastique](https://sourcebooks.fordham.edu/source/hypatia.asp)"
     },
     {
       "type": "paragraph",
@@ -84,11 +84,11 @@
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/"
     },
     {
-      "label": "Source: www.livius.org",
+      "label": "Synésios · Lettre 15 à Hypatie",
       "url": "https://www.livius.org/sources/content/synesius/synesius-letter-015/"
     },
     {
-      "label": "Source: sourcebooks.fordham.edu",
+      "label": "Université Fordham · Traduction de Socrate le Scolastique",
       "url": "https://sourcebooks.fordham.edu/source/hypatia.asp"
     }
   ],

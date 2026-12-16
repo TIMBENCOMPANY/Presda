@@ -49,11 +49,11 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2025, des chercheurs de Cambridge et d’UCL ont présenté une peau sensorielle souple monocouche utilisant la tomographie d’impédance électrique. Au lieu d’installer un dispositif distinct à chaque point de contact, ils lisent les variations électriques dans un matériau conducteur. L’article de Science Robotics décrit comment organiser ces informations distribuées en signaux sensoriels utiles. [Source: www.science.org](https://www.science.org/doi/10.1126/scirobotics.adq2303)"
+      "text": "En 2025, des chercheurs de Cambridge et d’UCL ont présenté une peau sensorielle souple monocouche utilisant la tomographie d’impédance électrique. Au lieu d’installer un dispositif distinct à chaque point de contact, ils lisent les variations électriques dans un matériau conducteur. L’article de Science Robotics décrit comment organiser ces informations distribuées en signaux sensoriels utiles. [Science Robotics · Étude de Hardman, Thuruthel et Iida](https://www.science.org/doi/10.1126/scirobotics.adq2303)"
     },
     {
       "type": "paragraph",
-      "text": "L’équipe a moulé un hydrogel conducteur à base de gélatine en forme de main, avec 32 électrodes au poignet. Pressions, contacts légers, chauffage et coupures ont fourni des données pour entraîner un modèle d’apprentissage automatique. Ces électrodes ne sont pas des récepteurs humains : le système apprend les relations entre mesures électriques et sollicitations testées. [Source: www.cam.ac.uk](https://www.cam.ac.uk/stories/robotic-skin)"
+      "text": "L’équipe a moulé un hydrogel conducteur à base de gélatine en forme de main, avec 32 électrodes au poignet. Pressions, contacts légers, chauffage et coupures ont fourni des données pour entraîner un modèle d’apprentissage automatique. Ces électrodes ne sont pas des récepteurs humains : le système apprend les relations entre mesures électriques et sollicitations testées. [Cambridge · Peau robotique à matériau unique](https://www.cam.ac.uk/stories/robotic-skin)"
     },
     {
       "type": "heading",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2023, Stanford a démontré une autre approche : des circuits souples convertissant des stimuli en impulsions semblables aux signaux nerveux. Cela concerne une autre partie de la chaîne sensorielle. Un contrôleur robotique et un système nerveux biologique ne sont pas interchangeables. Les applications prothétiques exigent leurs propres preuves ; une démonstration de peau électronique ne prouve pas une sensation restaurée chez un patient. [Source: news.stanford.edu](https://news.stanford.edu/stories/2023/05/soft-e-skin-talks-brain)"
+      "text": "En 2023, Stanford a démontré une autre approche : des circuits souples convertissant des stimuli en impulsions semblables aux signaux nerveux. Cela concerne une autre partie de la chaîne sensorielle. Un contrôleur robotique et un système nerveux biologique ne sont pas interchangeables. Les applications prothétiques exigent leurs propres preuves ; une démonstration de peau électronique ne prouve pas une sensation restaurée chez un patient. [Stanford · Peau électronique inspirée des nerfs](https://news.stanford.edu/stories/2023/05/soft-e-skin-talks-brain)"
     },
     {
       "type": "heading",
@@ -94,15 +94,15 @@
       "url": "https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch"
     },
     {
-      "label": "Source: www.science.org",
+      "label": "Science Robotics · Étude de Hardman, Thuruthel et Iida",
       "url": "https://www.science.org/doi/10.1126/scirobotics.adq2303"
     },
     {
-      "label": "Source: www.cam.ac.uk",
+      "label": "Cambridge · Peau robotique à matériau unique",
       "url": "https://www.cam.ac.uk/stories/robotic-skin"
     },
     {
-      "label": "Source: news.stanford.edu",
+      "label": "Stanford · Peau électronique inspirée des nerfs",
       "url": "https://news.stanford.edu/stories/2023/05/soft-e-skin-talks-brain"
     }
   ],

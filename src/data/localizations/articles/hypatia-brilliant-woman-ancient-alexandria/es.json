@@ -25,7 +25,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-04",
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/hypatia-alexandria-teaching-historical-reconstruction.jpg",
     "alt": "Reconstrucción imaginada de Hipatia enseñando geometría en un entorno alejandrino, sin retrato autenticado.",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Sinesio de Cirene, antiguo alumno y después obispo cristiano, le escribió sobre cuestiones intelectuales y prácticas. En la Carta 15 solicita un instrumento generalmente interpretado como un hidrómetro para comparar la densidad de líquidos. La correspondencia ofrece algo más valioso que una leyenda de genio solitario: confianza e intercambio técnico. No demuestra que Hipatia inventara el instrumento; el conocimiento experto no equivale a una patente de invención. [Fuente: www.livius.org](https://www.livius.org/sources/content/synesius/synesius-letter-015/)"
+      "text": "Sinesio de Cirene, antiguo alumno y después obispo cristiano, le escribió sobre cuestiones intelectuales y prácticas. En la Carta 15 solicita un instrumento generalmente interpretado como un hidrómetro para comparar la densidad de líquidos. La correspondencia ofrece algo más valioso que una leyenda de genio solitario: confianza e intercambio técnico. No demuestra que Hipatia inventara el instrumento; el conocimiento experto no equivale a una patente de invención. [Sinesio · Carta 15 a Hipatia](https://www.livius.org/sources/content/synesius/synesius-letter-015/)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El historiador Sócrates Escolástico describe su asesinato por una turba cristiana encabezada por un lector llamado Pedro. Relaciona el ataque con rumores sobre su vínculo con el prefecto Orestes y el conflicto de este con el obispo Cirilo, y condena el crimen. El testimonio documenta hostilidad política y violencia religiosa; no prueba que Cirilo ordenara personalmente el asesinato. Sus alumnos cristianos también complican un relato de dos bandos intelectuales uniformemente enfrentados. [Fuente: sourcebooks.fordham.edu](https://sourcebooks.fordham.edu/source/hypatia.asp)"
+      "text": "El historiador Sócrates Escolástico describe su asesinato por una turba cristiana encabezada por un lector llamado Pedro. Relaciona el ataque con rumores sobre su vínculo con el prefecto Orestes y el conflicto de este con el obispo Cirilo, y condena el crimen. El testimonio documenta hostilidad política y violencia religiosa; no prueba que Cirilo ordenara personalmente el asesinato. Sus alumnos cristianos también complican un relato de dos bandos intelectuales uniformemente enfrentados. [Universidad de Fordham · Traducción de Sócrates Escolástico](https://sourcebooks.fordham.edu/source/hypatia.asp)"
     },
     {
       "type": "paragraph",
@@ -84,11 +84,11 @@
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Hypatia/"
     },
     {
-      "label": "Fuente: www.livius.org",
+      "label": "Sinesio · Carta 15 a Hipatia",
       "url": "https://www.livius.org/sources/content/synesius/synesius-letter-015/"
     },
     {
-      "label": "Fuente: sourcebooks.fordham.edu",
+      "label": "Universidad de Fordham · Traducción de Sócrates Escolástico",
       "url": "https://sourcebooks.fordham.edu/source/hypatia.asp"
     }
   ],

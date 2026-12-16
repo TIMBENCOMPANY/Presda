@@ -49,11 +49,11 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2025, investigadores de Cambridge y UCL presentaron una piel sensorial blanda de una sola capa con tomografía de impedancia eléctrica. En lugar de colocar un dispositivo en cada punto de contacto, leen cambios eléctricos a través de un material conductor. El artículo de Science Robotics describe cómo organizar esa información distribuida en señales útiles. [Fuente: www.science.org](https://www.science.org/doi/10.1126/scirobotics.adq2303)"
+      "text": "En 2025, investigadores de Cambridge y UCL presentaron una piel sensorial blanda de una sola capa con tomografía de impedancia eléctrica. En lugar de colocar un dispositivo en cada punto de contacto, leen cambios eléctricos a través de un material conductor. El artículo de Science Robotics describe cómo organizar esa información distribuida en señales útiles. [Science Robotics · Estudio de Hardman, Thuruthel e Iida](https://www.science.org/doi/10.1126/scirobotics.adq2303)"
     },
     {
       "type": "paragraph",
-      "text": "El equipo moldeó un hidrogel conductor de gelatina con forma de mano y 32 electrodos en la muñeca. Probó presión, contacto suave, calor y cortes, y entrenó un modelo con los patrones resultantes. Los electrodos no equivalen a receptores humanos: el sistema aprende la relación entre mediciones eléctricas cambiantes y estímulos ensayados. [Fuente: www.cam.ac.uk](https://www.cam.ac.uk/stories/robotic-skin)"
+      "text": "El equipo moldeó un hidrogel conductor de gelatina con forma de mano y 32 electrodos en la muñeca. Probó presión, contacto suave, calor y cortes, y entrenó un modelo con los patrones resultantes. Los electrodos no equivalen a receptores humanos: el sistema aprende la relación entre mediciones eléctricas cambiantes y estímulos ensayados. [Cambridge · Piel robótica de un solo material](https://www.cam.ac.uk/stories/robotic-skin)"
     },
     {
       "type": "heading",
@@ -73,7 +73,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2023, Stanford demostró otro enfoque: electrónica blanda integrada que convierte estímulos en impulsos similares a los nerviosos. Aborda otra parte de la cadena sensorial. Un controlador robótico y un sistema nervioso biológico no son intercambiables. Las aplicaciones protésicas requieren evidencia propia; una demostración no establece sensación restaurada en un paciente humano. [Fuente: news.stanford.edu](https://news.stanford.edu/stories/2023/05/soft-e-skin-talks-brain)"
+      "text": "En 2023, Stanford demostró otro enfoque: electrónica blanda integrada que convierte estímulos en impulsos similares a los nerviosos. Aborda otra parte de la cadena sensorial. Un controlador robótico y un sistema nervioso biológico no son intercambiables. Las aplicaciones protésicas requieren evidencia propia; una demostración no establece sensación restaurada en un paciente humano. [Stanford · Piel electrónica inspirada en los nervios](https://news.stanford.edu/stories/2023/05/soft-e-skin-talks-brain)"
     },
     {
       "type": "heading",
@@ -94,15 +94,15 @@
       "url": "https://www.ucl.ac.uk/news/2025/jun/improved-electronic-skin-gives-robots-human-touch"
     },
     {
-      "label": "Fuente: www.science.org",
+      "label": "Science Robotics · Estudio de Hardman, Thuruthel e Iida",
       "url": "https://www.science.org/doi/10.1126/scirobotics.adq2303"
     },
     {
-      "label": "Fuente: www.cam.ac.uk",
+      "label": "Cambridge · Piel robótica de un solo material",
       "url": "https://www.cam.ac.uk/stories/robotic-skin"
     },
     {
-      "label": "Fuente: news.stanford.edu",
+      "label": "Stanford · Piel electrónica inspirada en los nervios",
       "url": "https://news.stanford.edu/stories/2023/05/soft-e-skin-talks-brain"
     }
   ],

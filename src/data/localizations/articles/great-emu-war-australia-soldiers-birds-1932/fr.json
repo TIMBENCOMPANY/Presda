@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-08",
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/great-emu-war-australia-1932-historical-reconstruction.jpg",
     "alt": "Reconstitution historique de soldats australiens avec une mitrailleuse près d’émeus dans une plaine agricole.",
@@ -47,7 +47,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ces oiseaux ne se comportaient pas comme une armée d’invasion. Les émeus sont des animaux indigènes mobiles, à la recherche de conditions favorables. La fiche de conservation d’Australie-Occidentale les décrit comme très nomades et mentionne les dommages aux clôtures et aux points d’eau agricoles. Découper le paysage en champs ne supprime pas leurs déplacements. Parler d’invasion transforme un conflit d’usage du sol en récit plus spectaculaire. [Source: library.dbca.wa.gov.au](https://library.dbca.wa.gov.au/FullTextFiles/017628.pdf)"
+      "text": "Ces oiseaux ne se comportaient pas comme une armée d’invasion. Les émeus sont des animaux indigènes mobiles, à la recherche de conditions favorables. La fiche de conservation d’Australie-Occidentale les décrit comme très nomades et mentionne les dommages aux clôtures et aux points d’eau agricoles. Découper le paysage en champs ne supprime pas leurs déplacements. Parler d’invasion transforme un conflit d’usage du sol en récit plus spectaculaire. [Australie-Occidentale · Fiche de l’émeu](https://library.dbca.wa.gov.au/FullTextFiles/017628.pdf)"
     },
     {
       "type": "heading",
@@ -55,7 +55,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Selon la reconstitution d’ABC, trois soldats de l’artillerie royale australienne arrivèrent à Campion le 2 novembre, sous les ordres du major G. P. W. Meredith. Dispersion des oiseaux et problèmes mécaniques compliquèrent l’intervention. Le 4 novembre, une embuscade échoua lorsqu’une arme s’enraya. L’armée se retira le 8 novembre, puis reprit l’opération après de nouveaux appels. Le retrait final eut lieu le 10 décembre : une campagne interrompue, pas un unique après-midi burlesque. [Source: www.abc.net.au](https://www.abc.net.au/news/2022-12-10/great-emu-war-90-years-on-army-wheatbelt-battle-history/101752238)"
+      "text": "Selon la reconstitution d’ABC, trois soldats de l’artillerie royale australienne arrivèrent à Campion le 2 novembre, sous les ordres du major G. P. W. Meredith. Dispersion des oiseaux et problèmes mécaniques compliquèrent l’intervention. Le 4 novembre, une embuscade échoua lorsqu’une arme s’enraya. L’armée se retira le 8 novembre, puis reprit l’opération après de nouveaux appels. Le retrait final eut lieu le 10 décembre : une campagne interrompue, pas un unique après-midi burlesque. [ABC · Archives de la guerre des émeus](https://www.abc.net.au/news/2022-12-10/great-emu-war-90-years-on-army-wheatbelt-battle-history/101752238)"
     },
     {
       "type": "subheading",
@@ -71,7 +71,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le catalogue de la bibliothèque d’État d’Australie-Occidentale conserve des actualités filmées et décrit une opération militaire de gestion de la faune largement infructueuse. Ces images montrent des armes et des oiseaux, pas un commandement organisé d’émeus. Dire que les oiseaux ont gagné résume l’échec d’une politique. La formule devient trompeuse lorsqu’on y voit un verdict militaire littéral, avec capitulation ou stratégie ennemie. [Source: purl.slwa.wa.gov.au](https://purl.slwa.wa.gov.au/slwa_b6580504)"
+      "text": "Le catalogue de la bibliothèque d’État d’Australie-Occidentale conserve des actualités filmées et décrit une opération militaire de gestion de la faune largement infructueuse. Ces images montrent des armes et des oiseaux, pas un commandement organisé d’émeus. Dire que les oiseaux ont gagné résume l’échec d’une politique. La formule devient trompeuse lorsqu’on y voit un verdict militaire littéral, avec capitulation ou stratégie ennemie. [Bibliothèque d’Australie-Occidentale · Actualités filmées d’époque](https://purl.slwa.wa.gov.au/slwa_b6580504)"
     },
     {
       "type": "paragraph",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Smithsonian présente l’émeu comme le plus grand oiseau australien et le deuxième plus grand oiseau vivant au monde. Il ne vole pas, mais cela ne signifie ni impuissance ni immobilité. Ses longues pattes correspondent à une vie terrestre. La biologie rend l’épisode moins mystérieux : on employait du matériel de conflit humain contre des animaux dont la survie ne dépendait pas de la défense d’une position. [Source: www.nationalzoo.si.edu](https://www.nationalzoo.si.edu/animals/emu)"
+      "text": "Le Smithsonian présente l’émeu comme le plus grand oiseau australien et le deuxième plus grand oiseau vivant au monde. Il ne vole pas, mais cela ne signifie ni impuissance ni immobilité. Ses longues pattes correspondent à une vie terrestre. La biologie rend l’épisode moins mystérieux : on employait du matériel de conflit humain contre des animaux dont la survie ne dépendait pas de la défense d’une position. [Smithsonian National Zoo · Biologie de l’émeu](https://www.nationalzoo.si.edu/animals/emu)"
     },
     {
       "type": "paragraph",
@@ -112,19 +112,19 @@
       "url": "https://www.naa.gov.au/blog/environmental-issues-not-so-distant-past"
     },
     {
-      "label": "Source: library.dbca.wa.gov.au",
+      "label": "Australie-Occidentale · Fiche de l’émeu",
       "url": "https://library.dbca.wa.gov.au/FullTextFiles/017628.pdf"
     },
     {
-      "label": "Source: www.abc.net.au",
+      "label": "ABC · Archives de la guerre des émeus",
       "url": "https://www.abc.net.au/news/2022-12-10/great-emu-war-90-years-on-army-wheatbelt-battle-history/101752238"
     },
     {
-      "label": "Source: purl.slwa.wa.gov.au",
+      "label": "Bibliothèque d’Australie-Occidentale · Actualités filmées d’époque",
       "url": "https://purl.slwa.wa.gov.au/slwa_b6580504"
     },
     {
-      "label": "Source: www.nationalzoo.si.edu",
+      "label": "Smithsonian National Zoo · Biologie de l’émeu",
       "url": "https://www.nationalzoo.si.edu/animals/emu"
     }
   ],
