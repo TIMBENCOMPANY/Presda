@@ -18823,7 +18823,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-25",
-    "lastUpdated": "2026-11-25",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -19167,11 +19167,11 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "597",
     "slug": "macys-100th-thanksgiving-day-parade-2026",
-    "title": "MACY’S 100TH PARADE MOVES TO NOVEMBER 28",
-    "seoTitle": "Macy’s 100th Thanksgiving Parade 2026: New Date and History",
+    "title": "Macy’s 100th parade took place on November 28 after a storm delay",
+    "seoTitle": "Macy’s 100th parade took place on November 28 after a storm delay",
     "seoTitleAbsolute": true,
-    "metaDescription": "Macy’s 100th Thanksgiving parade has moved to November 28 amid storm concerns. The confirmed change, planned celebration and century of history explained.",
-    "excerpt": "Macy’s 100th Thanksgiving parade has moved to November 28 amid storm concerns. The confirmed change, planned celebration and century of history explained.",
+    "metaDescription": "Macy’s held its 100th Thanksgiving Day Parade in New York on Saturday, November 28, 2026, two days later than planned. Why the 100th edition came after the centenary.",
+    "excerpt": "Macy’s held its 100th Thanksgiving Day Parade in New York on Saturday, November 28, 2026, two days later than planned. Why the 100th edition came after the centenary.",
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-25",
@@ -19182,8 +19182,8 @@ export const newsNov15Articles: Article[] = [
     "coverImage": "/articles/macys-100th-thanksgiving-day-parade-2026.jpg",
     "coverAlt": "Supplied parade image featuring a large PAC-MAN balloon on a Manhattan street",
     "headlineHighlights": {
-      "red": "MACY’S 100TH PARADE",
-      "gold": "NOVEMBER 28"
+      "red": "Macy’s",
+      "gold": "November 28"
     },
     "tags": [
       "Macy’s",
@@ -19192,10 +19192,10 @@ export const newsNov15Articles: Article[] = [
       "Parade"
     ],
     "content": [
-      "Macy’s 100th Thanksgiving Day Parade has been moved to Saturday, November 28, 2026, because of the weather threat. In a statement reported by NBC New York on November 25, the retailer said the parade would start at 8:30 a.m. and that operational details were still being worked out. The milestone remains the 100th edition, but it must no longer be described as a completed Thanksgiving Thursday celebration. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/)",
-      "The change places an unusually sharp spotlight on what the event actually is: a live production, an enormous street operation and a piece of New York’s commercial and cultural history. Balloons and performers are the visible surface. Underneath are rehearsals, handlers, route management and coordination with city agencies. A century-scale anniversary programme cannot remove those practical constraints. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/) [Macy’s, November 13, 2026: original 100th parade announcement](https://www.macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/default.aspx)",
-      "## What is confirmed, and what was the original plan?",
-      "The November 13 organizer release and the newer postponement report describe different stages of the same event. The earlier release is useful for understanding the intended scale; the later statement governs the date change. Keeping those records separate avoids the common mistake of publishing an old schedule as current or turning an announced lineup into a report of performances that have already happened. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/) [Macy’s, November 13, 2026: original 100th parade announcement](https://www.macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/default.aspx)",
+      "Macy’s 100th Thanksgiving Day Parade took place in New York on Saturday, November 28, 2026. A storm pushed the event back two days from Thanksgiving Thursday. Photographs from Saturday show the Hello Kitty Big Apple balloon above the street. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/) [The Weather Channel, photographs from November 28](https://weather.com/2026/11/28/news/weather/photos-balloons-fill-the-sky-as-macys-100th-thanksgiving-parade-returns-after)",
+      "The storm changed the date for everyone involved, from the musicians and balloon handlers to the families who had planned to watch from the pavement. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/)  [Macy’s, November 13, 2026: original 100th parade announcement](https://www.macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/default.aspx)",
+      "## Why two dates appear in the announcements",
+      "The November 13 programme described a Thursday parade. On November 25, Macy’s told NBC New York that it had moved the event to Saturday. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/)  [Macy’s, November 13, 2026: original 100th parade announcement](https://www.macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/default.aspx)",
       "[[NEWS26_597]]",
       "## Why 2026 is the 100th edition, not the centenary",
       "The first parade took place on Thanksgiving Day, November 27, 1924, originally under the name Macy’s Christmas Parade. The Library of Congress traces the event’s early commercial setting and its later evolution. The hundredth anniversary of that beginning was in 2024. Counting actual editions is a different exercise, because the parade did not take place during the three wartime years of 1942–1944. [Library of Congress: Macy’s Thanksgiving Parade history](https://guides.loc.gov/this-month-in-business-history/november/macys-thanksgiving-parade) [Museum of the City of New York: holiday traditions and the parade](https://www.mcny.org/story/holiday-traditions-and-macys-thanksgiving-parade)",
@@ -19207,22 +19207,23 @@ export const newsNov15Articles: Article[] = [
       "Among the original anniversary plans was a revived Blue Hippo associated with the 1931 parade. Associated Press reported that the lost design was reconstructed from historical pictures and footage. That is a modern reconstruction of a historical balloon, not the survival of an untouched 1931 object. The distinction makes the restoration more interesting: designers translate an old visual record into a new structure that must work in present-day conditions. [Associated Press, November 24, 2026: planned 100th edition and restored Blue Hippo](https://apnews.com/article/523b62e53e8bd7144aa785415132c3b6) [Macy’s, August 2026: countdown and 100th edition preparations](https://www.macysinc.com/newsroom/news/news-details/2026/Macys-Kicks-Off-the-100-Day-Countdown-to-the-100th-Macys-Thanksgiving-Day-Parade/)",
       "## The announced show and the limits of a lineup",
       "Macy’s original release described 100 inflatables and more than 11,000 volunteers and participants. The count should remain attached to its category: inflatables include a broader programme than giant character balloons alone. Likewise, the participant figure is an organizer’s advance production number, not an independently counted street audience or a final attendance result for the rescheduled event. [Macy’s, November 13, 2026: original 100th parade announcement](https://www.macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/default.aspx)",
-      "The original musical programme included Megan Moroney, Teddy Swims and Queen Latifah, among other names, with a planned Dolly Parton tribute led by Megan Hilty. Those are announced bookings, not reviews of performances. The date change makes that distinction especially important: travel, rehearsals and broadcasting have to be coordinated again, and the retailer’s statement said further details would follow. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/) [Macy’s, November 13, 2026: original 100th parade announcement](https://www.macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/default.aspx)",
+      "Megan Moroney, Teddy Swims and Queen Latifah were on the original programme. It also listed a tribute to Dolly Parton led by Megan Hilty. That list records bookings before the storm. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/)  [Macy’s, November 13, 2026: original 100th parade announcement](https://www.macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/default.aspx)",
       "## Why wind can change an entire live production",
       "A giant balloon is an object with substantial surface area, not simply a light decoration. Wind can change the forces that handlers must control, and conditions differ between sheltered streets and open intersections. Weather reporting before the postponement described close coordination with city officials and attention to conditions along the route. A forecast, a balloon-height decision and postponing the whole parade are distinct operational questions. [ABC News, November 25, 2026: weather concerns and balloon operations](https://abcnews.com/US/macys-thanksgiving-day-parade-balloons-fly-new-york/story?id=138440087)",
-      "The latest NBC account reports Macy’s decision to move the event, rather than merely a speculative chance of grounding balloons. Older previews and weather stories remain valuable for explaining the risk, but they no longer establish the live schedule. For current warnings, the National Weather Service’s New York office is an appropriate primary reference; a forecast should always be read with its issue time. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/) [NOAA National Weather Service: New York forecast and warnings](https://www.weather.gov/okx/)",
+      "A weather warning describes the expected conditions. The decision to postpone the whole parade came from Macy’s, as NBC New York reported on November 25. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/)  [NOAA National Weather Service: New York forecast and warnings](https://www.weather.gov/okx/)",
       "## Continuity has never meant an unchanged format",
       "The pandemic edition in 2020 offers an important comparison. Macy’s and the city announced a reimagined production for a national television presentation, with changes intended to avoid the normal public gathering. That was not the same operation as the familiar spectator-lined march through Manhattan, yet it remained an edition of the tradition. The archive is a reminder that the parade’s count does not require the route, audience arrangements and production methods to remain identical every year. [Macy’s and New York City, September 14, 2020: reimagined television presentation](https://www.macysinc.com/newsroom/news/news-details/2020/Macys-And-The-City-Of-New-York-Announce-Plan-For-Macys-Thanksgiving-Day-Parade-Celebration-09-14-2020/default.aspx)",
-      "That distinction also clarifies the latest news. An altered format, a wartime absence and a weather postponement belong in separate historical categories. Reporting one as if it were another creates confusion about what has been cancelled and what is expected to proceed. NBC’s current account describes a move to Saturday, not the disappearance of the 100th edition. Its claim of a first weather postponement should not be rewritten as a claim that the parade has always operated without disruption. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/)",
-      "For a family watching from home, the experience may center on the television programme. For a marching band, a balloon handler or someone traveling to a viewing spot, the date is a practical commitment involving accommodation, work and transport. The latest schedule therefore deserves as much prominence as the anniversary spectacle. Historical context makes the milestone meaningful, but current, accurate information makes the article useful to the people trying to take part.",
+      "The wartime cancellations reduced the number of editions. The weather delay in 2026 changed the day of the week but kept the 100th edition in the same year. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/) [The Weather Channel, photographs from November 28](https://weather.com/2026/11/28/news/weather/photos-balloons-fill-the-sky-as-macys-100th-thanksgiving-parade-returns-after)",
+      "A two-day shift was a different problem for someone travelling to New York than for a television viewer. Changing a viewing time is simpler than changing train tickets and hotel bookings for a holiday weekend.",
       "## A commercial event that became shared culture",
       "The parade’s retail origins are not an embarrassing detail to edit out of its history. A department store created a public spectacle that drew attention to its holiday season; over time, audiences attached family routines and memories to it. The Museum of the City of New York situates the parade among changing holiday customs. Advertising and affection can coexist, even when they invite different questions about the use of public space. [Museum of the City of New York: holiday traditions and the parade](https://www.mcny.org/story/holiday-traditions-and-macys-thanksgiving-parade)",
-      "It also bridges audiences that would rarely attend the same concert or theatrical show. Cartoon characters, bands, dancers and a familiar holiday ending can give different generations separate reasons to watch. That breadth helps explain the event’s cultural durability. It does not require an invented global audience figure, a claim that every American celebrates the same way or an assumption that every viewer is a customer.",
-      "### What viewers should verify after the postponement",
-      "The useful next questions are specific: the final Saturday running order, revised viewing arrangements, transport restrictions and the broadcaster’s updated programme. Do not assume Thursday’s road notices, inflation events or television listings automatically transfer unchanged. The [official Macy’s parade page](https://www.macys.com/s/parade/) and NBC’s current updates should take precedence over copied planning guides. This article reports the confirmed date change without inventing the remaining logistics. [NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/) [Macy’s: official parade information](https://www.macys.com/s/parade/)",
-      "For the commercial calendar around the event, PRESDA’s [history of Black Friday](/articles/black-friday-shopping-history-discounts-2026/) separates shopping tradition from marketing claims. For a very different history of balloons, our [account of the first free human flight over Paris](/articles/first-free-human-balloon-flight-paris-1783/) explains why visually similar objects can have entirely different purposes. The 100th parade belongs to its own story: a continuing urban tradition whose next chapter now depends on a revised Saturday plan."
+      "A child looking for a favourite character and a family following a local marching band can watch the same parade for quite different reasons.",
+      "### A different place in the holiday calendar",
+      "The usual Thursday parade precedes Black Friday. In 2026, the Saturday parade came a day after it. [The Weather Channel, photographs from November 28](https://weather.com/2026/11/28/news/weather/photos-balloons-fill-the-sky-as-macys-100th-thanksgiving-parade-returns-after)",
+      "Read more about the shopping tradition in our [history of Black Friday](/articles/black-friday-shopping-history-discounts-2026/). For the history of balloons designed to carry people, see our [account of the first free human flight over Paris](/articles/first-free-human-balloon-flight-paris-1783/)."
     ],
     "references": [
+      {"name":"The Weather Channel, photographs from November 28","url":"https://weather.com/2026/11/28/news/weather/photos-balloons-fill-the-sky-as-macys-100th-thanksgiving-parade-returns-after"},
       {
         "name": "NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday",
         "url": "https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/"
@@ -19270,11 +19271,11 @@ export const newsNov15Articles: Article[] = [
     ],
     "faq": [
       {
-        "question": "When is the 100th Macy’s parade now scheduled?",
-        "answer": "Macy’s told NBC New York on November 25 that the parade would move to Saturday, November 28, with an 8:30 a.m. start. Check official updates for operational and broadcast details."
+        "question": "When did the 100th Macy’s parade take place?",
+        "answer": "Saturday, November 28, 2026, two days after Thanksgiving."
       },
       {
-        "question": "Why is the 100th edition in 2026 rather than 2024?",
+        "question": "Why did the 100th edition fall in 2026 instead of 2024?",
         "answer": "The first parade was in 1924, but no parade was held in 1942, 1943 or 1944 during World War II. The 100th anniversary and the 100th edition are different milestones."
       },
       {
@@ -19282,8 +19283,8 @@ export const newsNov15Articles: Article[] = [
         "answer": "No. The announced total is the wider inflatable programme. It should not be relabeled as 100 giant character balloons or treated as a count of balloons that actually flew."
       },
       {
-        "question": "Are the originally announced performers guaranteed for Saturday?",
-        "answer": "The November 13 lineup described the original plan. The postponement changes logistics; individual appearances and the revised running order require confirmation."
+        "question": "Does the original lineup confirm who performed on Saturday?",
+        "answer": "The November 13 list records plans before the postponement. Individual appearances need separate evidence."
       }
     ],
     "readingTime": "8 min read"
@@ -26958,12 +26959,12 @@ export const newsNov15Articles: Article[] = [
     "slug": "marco-reus-la-galaxy-player-year-2026",
     "title": "MARCO REUS NAMED LA GALAXY PLAYER OF THE YEAR 2026",
     "seoTitle": "Marco Reus wins LA Galaxy Player of the Year 2026",
-    "metaDescription": "LA Galaxy names Marco Reus its 2026 Player of the Year. Eight goals, 15 assists, 74 key passes and the distinction from the club Golden Boot and MLS MVP.",
-    "excerpt": "LA Galaxy names Marco Reus its 2026 Player of the Year. Eight goals, 15 assists, 74 key passes and the distinction from the club Golden Boot and MLS MVP.",
+    "metaDescription": "LA Galaxy named Marco Reus its 2026 Player of the Year. His eight goals and 15 assists in 31 regular-season appearances led the team in goal contributions.",
+    "excerpt": "LA Galaxy named Marco Reus its 2026 Player of the Year. His eight goals and 15 assists in 31 regular-season appearances led the team in goal contributions.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-19",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,

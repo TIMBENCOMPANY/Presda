@@ -6479,7 +6479,7 @@ export const articleTables: Record<string, ArticleTableConfig> = {
     "rowKeyIndex": 0
   },
   "[[NEWS26_597]]": {
-    "caption": "The latest reported schedule takes precedence over the original promotional announcement",
+    "caption": "The announced plan and the parade held in New York",
     "headers": [
       "Question",
       "Verified position"
@@ -6498,8 +6498,8 @@ export const articleTables: Record<string, ArticleTableConfig> = {
         "Saturday, November 28, 2026, according to Macy’s statement reported by NBC"
       ],
       [
-        "Reported start",
-        "8:30 a.m.; operational details were still being finalized"
+        "Event date",
+        "Saturday, November 28, 2026, documented in New York photographs"
       ],
       [
         "Original production plan",

@@ -3,14 +3,14 @@ export const mbappeChinaArticles: Article[] = [
   {
     "id": "347",
     "slug": "mbappe-apologizes-china-mao-zedong-remarks",
-    "title": "Mbappé Apologizes to China After Mao Zedong Remarks",
+    "title": "Mbappé apologises after remarks interpreted as a reference to Mao Zedong",
     "seoTitle": "Mbappé Apologizes to China: Mao Remarks and Sponsor Fallout",
     "metaDescription": "Mbappé's apology, Chinese sponsor cancellations and LaLiga's response: what is confirmed, how the backlash spread and why financial losses remain unverified.",
     "excerpt": "Mbappé's apology, Chinese sponsor cancellations and LaLiga's response: what is confirmed, how the backlash spread and why financial losses remain unverified.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-10-28",
-    "lastUpdated": "2026-10-28",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "4 min read",
@@ -18,7 +18,7 @@ export const mbappeChinaArticles: Article[] = [
     "coverAlt": "AI editorial illustration of Kylian Mbappé with a Chinese flag and a Shanghai-inspired skyline",
     "headlineHighlights": {
       "red": "Mbappé",
-      "gold": "China"
+      "gold": "Mao Zedong"
     },
     "tags": [
       "Kylian Mbappé",
