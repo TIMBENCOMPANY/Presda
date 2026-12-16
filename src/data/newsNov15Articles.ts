@@ -31553,7 +31553,7 @@ export const newsNov15Articles: Article[] = [
     "category": "AI",
     "schemaType": "NewsArticle",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -31588,9 +31588,9 @@ export const newsNov15Articles: Article[] = [
       "Tesla said in its third-quarter update that it had begun deploying Cybercabs in its Austin Robotaxi fleet. Selling cars to invited owners adds a second model alongside fares. Both depend on Tesla’s ability to operate and support vehicles in specific markets. The invitation offer does not establish nationwide availability or guarantee that privately owned cars can earn fares. [Tesla Q3 2026 update](https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf)",
       "[Related coverage](/articles/meta-italy-805-million-facebook-android-photo-fine/).",
       "## What the subscription adds to the cost",
-      "At the advertised $299 monthly rate, 12 paid months add $3,588 before taxes. Added to the advertised base price, that puts the purchase plus 12 paid months at $33,578, before any other charges and assuming the rate stays the same. The calculation is an illustration of the recurring cost rather than a delivery invoice. Buyers need to check the terms attached to their own invitation. [Source · investing.com](https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212) [Source · tesla.com](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)",
+      "At the advertised $299 monthly rate, 12 paid months add $3,588 before taxes. Added to the advertised base price, that puts the purchase plus 12 paid months at $33,578, before any other charges and assuming the rate stays the same. The calculation is an illustration of the recurring cost rather than a delivery invoice. Buyers need to check the terms attached to their own invitation. [Reuters](https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212) [Tesla Autonomy Subscription Agreement](https://www.tesla.com/configurator/api/v4/terms?category=autonomy_subs&locale=en_US&model=cc&saleType=Sale)",
       "## Owning the vehicle and buying rides are different offers",
-      "Reuters describes the initial orders as invitations for personal use. Tesla’s ride service gives passengers access to a trip in areas it serves. The purchase offer instead puts the vehicle and an ongoing autonomy payment with the customer. The existence of the ride service does not establish where privately owned Cybercabs can operate. [Source · investing.com](https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212)"
+      "Reuters describes the initial orders as invitations for personal use. Tesla’s ride service gives passengers access to a trip in areas it serves. The purchase offer instead puts the vehicle and an ongoing autonomy payment with the customer. The existence of the ride service does not establish where privately owned Cybercabs can operate. [Reuters](https://www.investing.com/news/stock-market-news/tesla-invites-select-customers-to-buy-cybercab-for-personal-use-5027212)"
     ],
     "references": [
       {
@@ -31639,7 +31639,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -31674,9 +31674,9 @@ export const newsNov15Articles: Article[] = [
       "On November 12 in Melbourne, the awards organizers named him Victoria’s 2027 Local Hero. The state award advances him to the national round in Canberra. Back in the Wimmera, the work can be measured in smaller changes, like a young driver taking a set of keys home after her test. [Australian of the Year Awards](https://uat.australianoftheyear.org.au/sites/default/files/2026-11/vic_recipient_media_release.pdf)",
       "[Related coverage](/articles/1925-serum-run-nome-sled-dogs-balto-togo/).",
       "## How the first gifts took shape",
-      "ABC traced the initiative to 2017, when Hynam met two recent arrivals in the Wimmera who needed a way to get around. He repaired a used car for each of them. A third donation followed. His skill as a mechanic let him start at a scale he could manage and respond to people he already knew. [Source · abc.net.au](https://www.abc.net.au/news/2025-08-18/wimmera-man-fixes-and-gifts-cars-to-disadvantaged-drivers/105646116)",
+      "ABC traced the initiative to 2017, when Hynam met two recent arrivals in the Wimmera who needed a way to get around. He repaired a used car for each of them. A third donation followed. His skill as a mechanic let him start at a scale he could manage and respond to people he already knew. [ABC Wimmera](https://www.abc.net.au/news/2025-08-18/wimmera-man-fixes-and-gifts-cars-to-disadvantaged-drivers/105646116)",
       "## One set of keys after the driving test",
-      "ABC documented what the handover meant for Chelsea Robinson, who met Hynam through Victoria’s L2P learner-driver program. After she passed her licence test, he gave her the keys to the car in which they had practiced. She told the broadcaster that she had previously walked everywhere. The same report follows Kaitlyn Sommerfield, whose first car helped her get her daughter to appointments in Horsham. [Source · abc.net.au](https://www.abc.net.au/news/2025-08-18/wimmera-man-fixes-and-gifts-cars-to-disadvantaged-drivers/105646116)"
+      "ABC documented what the handover meant for Chelsea Robinson, who met Hynam through Victoria’s L2P learner-driver program. After she passed her licence test, he gave her the keys to the car in which they had practiced. She told the broadcaster that she had previously walked everywhere. The same report follows Kaitlyn Sommerfield, whose first car helped her get her daughter to appointments in Horsham. [ABC Wimmera](https://www.abc.net.au/news/2025-08-18/wimmera-man-fixes-and-gifts-cars-to-disadvantaged-drivers/105646116)"
     ],
     "references": [
       {
