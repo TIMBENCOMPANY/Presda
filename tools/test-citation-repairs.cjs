@@ -10,6 +10,22 @@ for (const record of readRecords().additions.filter(record => record.status === 
   const source = sources.find(source => record.englishPath === `/articles/${source.slug}/`);
   validateArticleParity(record, source);
   for (const repair of repairs.filter(repair => repair.slug === source.slug)) {
+    // Keep the former catalogue repair in the historical log. The reading
+    // is now cited directly to its host, with neither old URL accepted.
+    if (repair.slug === 'charles-darwin-theory-of-evolution' &&
+        repair.original === 'https://royalsociety.org/news-resources/projects/evolution/darwin-wallace/') {
+      const reading = 'https://www.linnean.org/news/2018/07/01/1st-july-2018-160th-anniversary-of-the-presentation-of-on-the-tendency-of-species-to-form-varieties';
+      assert.equal(source.references[3].url, reading);
+      assert.equal(record.sources[3].url, reading);
+      for (const previous of [repair.original, repair.replacement]) {
+        assert(!JSON.stringify([source, record]).includes(previous));
+        const stale = structuredClone(record);
+        stale.sources[3].url = previous;
+        assert.throws(() => validateArticleParity(stale, source), /reference list/);
+      }
+      retired++;
+      continue;
+    }
     // The IVF rewrite covers test results and counseling. The former genome
     // editing section and its National Academies citation were retired together.
     if (repair.slug === 'designer-babies-ivf-embryo-selection-genetics' &&
@@ -62,7 +78,8 @@ for (const record of readRecords().additions.filter(record => record.status === 
     checked++;
   }
 }
-assert.equal(retired, 6);
+assert.equal(retired, 9);
+console.log('PASS: all Darwin editions cite the Linnean Society and reject both earlier URLs');
 console.log('PASS: IVF editions retain all six clinical and regulatory sources and exclude the retired editing reference');
 assert.equal(checked + retired, repairs.length * 3);
 console.log('PASS: Swiss-only rewrite excludes the retired Dutch reference in all editions');
