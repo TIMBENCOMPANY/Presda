@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/newton-2026-hero.jpg",
     "alt": "Illustration éditoriale de Newton avec un prisme : reconstitution, pas une photographie historique ni un schéma expérimental exact."
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Newton naquit à Woolsthorpe, dans le Lincolnshire, le 25 décembre 1642 selon le calendrier julien alors employé en Angleterre, soit le 4 janvier 1643 dans le calendrier grégorien. Les deux dates désignent la même naissance. Son père mourut avant sa venue au monde. Après le remariage de sa mère, sa grand-mère maternelle assura largement son éducation. Ses études à Grantham le conduisirent finalement à Cambridge plutôt qu’à la vie agricole envisagée pour lui. [Source: newtonproject.ox.ac.uk](https://newtonproject.ox.ac.uk/his-life-and-work-at-a-glance)"
+      "text": "Newton naquit à Woolsthorpe, dans le Lincolnshire, le 25 décembre 1642 selon le calendrier julien alors employé en Angleterre, soit le 4 janvier 1643 dans le calendrier grégorien. Les deux dates désignent la même naissance. Son père mourut avant sa venue au monde. Après le remariage de sa mère, sa grand-mère maternelle assura largement son éducation. Ses études à Grantham le conduisirent finalement à Cambridge plutôt qu’à la vie agricole envisagée pour lui. [Projet Newton - chronologie de la vie et des publications de Newton](https://newtonproject.ox.ac.uk/his-life-and-work-at-a-glance)"
     },
     {
       "type": "paragraph",
@@ -57,11 +57,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Newton étudiait des quantités variant continuellement. La vitesse décrit le changement de position ; l’accélération, celui de la vitesse. La dérivation analyse de tels taux, tandis que l’intégration concerne les quantités accumulées. Leur relation devint centrale pour le calcul infinitésimal. Newton développa sa méthode des fluxions dans les années 1660, mais sa publication fut lente et complexe. Les manuscrits révèlent une construction progressive, pas l’apparition soudaine d’un manuel achevé. [Source: newtonproject.ox.ac.uk](https://newtonproject.ox.ac.uk/texts/introduction)"
+      "text": "Newton étudiait des quantités variant continuellement. La vitesse décrit le changement de position ; l’accélération, celui de la vitesse. La dérivation analyse de tels taux, tandis que l’intégration concerne les quantités accumulées. Leur relation devint centrale pour le calcul infinitésimal. Newton développa sa méthode des fluxions dans les années 1660, mais sa publication fut lente et complexe. Les manuscrits révèlent une construction progressive, pas l’apparition soudaine d’un manuel achevé. [Newton Project · Manuscrits de Newton](https://newtonproject.ox.ac.uk/texts/introduction)"
     },
     {
       "type": "paragraph",
-      "text": "Gottfried Wilhelm Leibniz développa indépendamment le calcul infinitésimal et publia avant la présentation complète de Newton. Sa notation exerça une influence particulière. La querelle de priorité entre leurs partisans entraîna accusations et conflits institutionnels. L’histoire reconnaît aujourd’hui les deux contributions, ainsi que celles des prédécesseurs qui les rendirent possibles. Découverte, communication, publication et notation sont des accomplissements liés, mais distincts : une différence toujours pertinente dans les sciences. [Source: fileserver-az.core.ac.uk](https://fileserver-az.core.ac.uk/download/pdf/187993169.pdf)"
+      "text": "Gottfried Wilhelm Leibniz développa indépendamment le calcul infinitésimal et publia avant la présentation complète de Newton. Sa notation exerça une influence particulière. La querelle de priorité entre leurs partisans entraîna accusations et conflits institutionnels. L’histoire reconnaît aujourd’hui les deux contributions, ainsi que celles des prédécesseurs qui les rendirent possibles. Découverte, communication, publication et notation sont des accomplissements liés, mais distincts : une différence toujours pertinente dans les sciences. [Oxford · Controverse sur le calcul infinitésimal](https://fileserver-az.core.ac.uk/download/pdf/187993169.pdf)"
     },
     {
       "type": "heading",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La première loi exprime l’inertie : dans un référentiel inertiel, un corps conserve le repos ou une vitesse rectiligne constante si aucune force extérieure résultante ne modifie cet état. Le mouvement n’exige pas une poussée continue ; les objets usuels ralentissent sous l’effet du frottement et d’autres interactions. La deuxième loi relie la force résultante à la variation temporelle de la quantité de mouvement. À masse constante, elle prend la forme F = ma. La troisième affirme que deux corps en interaction exercent des forces égales et opposées. Appliquées à des corps différents, elles n’annulent pas simplement le mouvement de chacun. [Source: www1.grc.nasa.gov](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/)"
+      "text": "La première loi exprime l’inertie : dans un référentiel inertiel, un corps conserve le repos ou une vitesse rectiligne constante si aucune force extérieure résultante ne modifie cet état. Le mouvement n’exige pas une poussée continue ; les objets usuels ralentissent sous l’effet du frottement et d’autres interactions. La deuxième loi relie la force résultante à la variation temporelle de la quantité de mouvement. À masse constante, elle prend la forme F = ma. La troisième affirme que deux corps en interaction exercent des forces égales et opposées. Appliquées à des corps différents, elles n’annulent pas simplement le mouvement de chacun. [NASA · Lois du mouvement](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La loi gravitationnelle décrit une attraction proportionnelle au produit des masses et inversement proportionnelle au carré de leur distance. Pour des masses ponctuelles : F = Gm₁m₂/r². Avec les lois du mouvement, elle explique les orbites képlériennes d’un système idéal à deux corps. Elle relie corps en chute, lunes, planètes et comètes. Newton ne découvrit pas que les objets tombent ; il établit une description mathématique puissante unifiant mouvements terrestres et célestes. [Source: science.nasa.gov](https://science.nasa.gov/earth/earth-observatory/planetary-motion/)"
+      "text": "La loi gravitationnelle décrit une attraction proportionnelle au produit des masses et inversement proportionnelle au carré de leur distance. Pour des masses ponctuelles : F = Gm₁m₂/r². Avec les lois du mouvement, elle explique les orbites képlériennes d’un système idéal à deux corps. Elle relie corps en chute, lunes, planètes et comètes. Newton ne découvrit pas que les objets tombent ; il établit une description mathématique puissante unifiant mouvements terrestres et célestes. [NASA · Mouvement des planètes](https://science.nasa.gov/earth/earth-observatory/planetary-motion/)"
     },
     {
       "type": "paragraph",
@@ -93,7 +93,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’histoire possède une base historique, mais sa version caricaturale dépasse les preuves. William Stukeley rapporta le souvenir de Newton : voir tomber une pomme l’avait amené à réfléchir à la gravitation. Son manuscrit date de 1752 et évoque une conversation avec Newton âgé, longtemps après les événements. C’est le témoignage d’une anecdote remémorée, pas un compte rendu de laboratoire contemporain. Il n’établit ni qu’une pomme frappa sa tête ni que la loi complète fut découverte en un après-midi. [Source: royalsociety.org](https://royalsociety.org/news/2010/apple-tree-gravity/)"
+      "text": "L’histoire possède une base historique, mais sa version caricaturale dépasse les preuves. William Stukeley rapporta le souvenir de Newton : voir tomber une pomme l’avait amené à réfléchir à la gravitation. Son manuscrit date de 1752 et évoque une conversation avec Newton âgé, longtemps après les événements. C’est le témoignage d’une anecdote remémorée, pas un compte rendu de laboratoire contemporain. Il n’établit ni qu’une pomme frappa sa tête ni que la loi complète fut découverte en un après-midi. [Royal Society · Récit de la pomme](https://royalsociety.org/news/2010/apple-tree-gravity/)"
     },
     {
       "type": "paragraph",
@@ -105,11 +105,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Newton utilisa des prismes pour étudier la réfraction et la séparation des couleurs. Sa conclusion essentielle fut que la lumière blanche contient des composantes différemment réfrangibles. Le prisme ne colorait pas simplement une lumière uniforme. En sélectionnant des parties du spectre, il vérifia leur comportement lors d’une nouvelle réfraction. Son exposé parut en 1672 ; le livre plus large Opticks suivit en 1704. [Source: royalsociety.org](https://royalsociety.org/blog/2021/11/colour-wheel/)"
+      "text": "Newton utilisa des prismes pour étudier la réfraction et la séparation des couleurs. Sa conclusion essentielle fut que la lumière blanche contient des composantes différemment réfrangibles. Le prisme ne colorait pas simplement une lumière uniforme. En sélectionnant des parties du spectre, il vérifia leur comportement lors d’une nouvelle réfraction. Son exposé parut en 1672 ; le livre plus large Opticks suivit en 1704. [Royal Society · Lumière et couleur](https://royalsociety.org/blog/2021/11/colour-wheel/)"
     },
     {
       "type": "paragraph",
-      "text": "La découverte durable est la composition de la lumière blanche, pas la validité éternelle de toute sa théorie optique. La physique moderne décrit la lumière par l’électromagnétisme et la mécanique quantique. Newton construisit aussi un télescope réflecteur, utilisant un miroir et évitant le problème de séparation des couleurs d’un objectif réfracteur simple. Instruments et théorie progressaient ensemble : l’atelier appartenait pleinement à sa vie intellectuelle. [Source: makingscience.royalsociety.org](https://makingscience.royalsociety.org/items/rbo_4_44/a-discourse-of-mr-isaac-newton-containing-his-new-theory-about-light-and-colours-sent-by-him-from-cambridge-february-6-1672)"
+      "text": "La découverte durable est la composition de la lumière blanche, pas la validité éternelle de toute sa théorie optique. La physique moderne décrit la lumière par l’électromagnétisme et la mécanique quantique. Newton construisit aussi un télescope réflecteur, utilisant un miroir et évitant le problème de séparation des couleurs d’un objectif réfracteur simple. Instruments et théorie progressaient ensemble : l’atelier appartenait pleinement à sa vie intellectuelle. [Royal Society · Manuscrit de Newton sur l’optique](https://makingscience.royalsociety.org/items/rbo_4_44/a-discourse-of-mr-isaac-newton-containing-his-new-theory-about-light-and-colours-sent-by-him-from-cambridge-february-6-1672)"
     },
     {
       "type": "heading",
@@ -117,7 +117,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Publié en 1687, Philosophiae Naturalis Principia Mathematica présenta les lois du mouvement et un traitement mathématique de la gravitation. Les encouragements et l’aide pratique d’Edmond Halley comptèrent dans sa publication. Exigeant, largement géométrique, le livre ne rendit pas tous les problèmes astronomiques faciles. Il établit un cadre exceptionnellement fécond. Trinity College conserve l’exemplaire personnel annoté de Newton : même une œuvre majeure restait ouverte aux corrections et aux développements. [Source: www.trin.cam.ac.uk](https://www.trin.cam.ac.uk/library/highlights/)"
+      "text": "Publié en 1687, Philosophiae Naturalis Principia Mathematica présenta les lois du mouvement et un traitement mathématique de la gravitation. Les encouragements et l’aide pratique d’Edmond Halley comptèrent dans sa publication. Exigeant, largement géométrique, le livre ne rendit pas tous les problèmes astronomiques faciles. Il établit un cadre exceptionnellement fécond. Trinity College conserve l’exemplaire personnel annoté de Newton : même une œuvre majeure restait ouverte aux corrections et aux développements. [Trinity College · Les Principia](https://www.trin.cam.ac.uk/library/highlights/)"
     },
     {
       "type": "paragraph",
@@ -129,11 +129,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Newton pouvait défendre son œuvre avec intensité. Les désaccords avec Robert Hooke sur l’optique et la gravitation, puis la controverse du calcul, montrent un monde scientifique traversé par la réputation et l’autorité. Président de la Royal Society à partir de 1703, il possédait influence et prestige. Son intervention dans le traitement institutionnel de la querelle avec Leibniz complique l’idée d’un arbitrage neutre de la priorité. [Source: newtonproject.ox.ac.uk](https://newtonproject.ox.ac.uk/tour/newtons-character)"
+      "text": "Newton pouvait défendre son œuvre avec intensité. Les désaccords avec Robert Hooke sur l’optique et la gravitation, puis la controverse du calcul, montrent un monde scientifique traversé par la réputation et l’autorité. Président de la Royal Society à partir de 1703, il possédait influence et prestige. Son intervention dans le traitement institutionnel de la querelle avec Leibniz complique l’idée d’un arbitrage neutre de la priorité. [Newton Project · Personnalité de Newton et témoignages](https://newtonproject.ox.ac.uk/tour/newtons-character)"
     },
     {
       "type": "paragraph",
-      "text": "Ses intérêts inédits résistent aussi à une séparation moderne entre scientifique et non-scientifique. Il étudia beaucoup théologie, chronologie et alchimie. Il ne faut ni y projeter des découvertes modernes secrètes ni les effacer parce qu’elles semblent mal s’accorder avec les Principia. Elles appartenaient aux interrogations de son époque. Les manuscrits révèlent une recherche d’ordre dans des domaines que les générations suivantes séparèrent plus nettement. [Source: newtonproject.ox.ac.uk](https://newtonproject.ox.ac.uk/)"
+      "text": "Ses intérêts inédits résistent aussi à une séparation moderne entre scientifique et non-scientifique. Il étudia beaucoup théologie, chronologie et alchimie. Il ne faut ni y projeter des découvertes modernes secrètes ni les effacer parce qu’elles semblent mal s’accorder avec les Principia. Elles appartenaient aux interrogations de son époque. Les manuscrits révèlent une recherche d’ordre dans des domaines que les générations suivantes séparèrent plus nettement. [Newton Project · Archives en ligne](https://newtonproject.ox.ac.uk/)"
     },
     {
       "type": "heading",
@@ -141,7 +141,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Newton devint gardien de la Monnaie royale en 1696, puis maître en 1699. Il prit ses responsabilités au sérieux, participa aux travaux de refonte monétaire et enquêta sur la contrefaçon. Cette autorité pratique impliquait administration, preuves et pouvoir coercitif de l’État. Sa vieillesse ne se résume pas à une contemplation paisible du ciel. Il mourut en 1727, devenu l’une des figures intellectuelles les plus célèbres de Grande-Bretagne. [Source: www.royalmintmuseum.org.uk](https://www.royalmintmuseum.org.uk/journal/people/isaac-newton/)"
+      "text": "Newton devint gardien de la Monnaie royale en 1696, puis maître en 1699. Il prit ses responsabilités au sérieux, participa aux travaux de refonte monétaire et enquêta sur la contrefaçon. Cette autorité pratique impliquait administration, preuves et pouvoir coercitif de l’État. Sa vieillesse ne se résume pas à une contemplation paisible du ciel. Il mourut en 1727, devenu l’une des figures intellectuelles les plus célèbres de Grande-Bretagne. [Royal Mint Museum · Musée de la Monnaie britannique](https://www.royalmintmuseum.org.uk/journal/people/isaac-newton/)"
     },
     {
       "type": "heading",
@@ -162,47 +162,47 @@
       "url": "https://newtonproject.ox.ac.uk/his-life-and-work-at-a-glance"
     },
     {
-      "label": "Newton Project manuscripts",
+      "label": "Newton Project · Manuscrits de Newton",
       "url": "https://newtonproject.ox.ac.uk/texts/introduction"
     },
     {
-      "label": "Oxford scholarship on the calculus controversy",
+      "label": "Oxford · Controverse sur le calcul infinitésimal",
       "url": "https://fileserver-az.core.ac.uk/download/pdf/187993169.pdf"
     },
     {
-      "label": "NASA: laws of motion",
+      "label": "NASA · Lois du mouvement",
       "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/"
     },
     {
-      "label": "NASA: planetary motion",
+      "label": "NASA · Mouvement des planètes",
       "url": "https://science.nasa.gov/earth/earth-observatory/planetary-motion/"
     },
     {
-      "label": "Royal Society: the apple account",
+      "label": "Royal Society · Récit de la pomme",
       "url": "https://royalsociety.org/news/2010/apple-tree-gravity/"
     },
     {
-      "label": "Royal Society: light and color",
+      "label": "Royal Society · Lumière et couleur",
       "url": "https://royalsociety.org/blog/2021/11/colour-wheel/"
     },
     {
-      "label": "Royal Society: Newton’s optical manuscript",
+      "label": "Royal Society · Manuscrit de Newton sur l’optique",
       "url": "https://makingscience.royalsociety.org/items/rbo_4_44/a-discourse-of-mr-isaac-newton-containing-his-new-theory-about-light-and-colours-sent-by-him-from-cambridge-february-6-1672"
     },
     {
-      "label": "Trinity College: Principia",
+      "label": "Trinity College · Les Principia",
       "url": "https://www.trin.cam.ac.uk/library/highlights/"
     },
     {
-      "label": "Newton Project: character and evidence",
+      "label": "Newton Project · Personnalité de Newton et témoignages",
       "url": "https://newtonproject.ox.ac.uk/tour/newtons-character"
     },
     {
-      "label": "The Newton Project",
+      "label": "Newton Project · Archives en ligne",
       "url": "https://newtonproject.ox.ac.uk/"
     },
     {
-      "label": "Royal Mint Museum",
+      "label": "Royal Mint Museum · Musée de la Monnaie britannique",
       "url": "https://www.royalmintmuseum.org.uk/journal/people/isaac-newton/"
     }
   ],

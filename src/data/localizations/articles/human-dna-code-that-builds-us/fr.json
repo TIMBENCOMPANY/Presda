@@ -46,7 +46,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’ADN est une longue molécule composée de nucléotides. Chacun comprend un sucre, un groupement phosphate et une des quatre bases : adénine, thymine, cytosine ou guanine, désignées par A, T, C et G. Deux brins s’enroulent généralement l’un autour de l’autre pour former une double hélice. Leurs squelettes sucre-phosphate sont orientés en sens opposés, tandis que les bases s’apparient à l’intérieur : A avec T, C avec G. Leur ordre porte l’information biologique. Leur complémentarité permet à chaque brin de servir de modèle pour construire son partenaire. [Source: genome.gov](https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet)"
+      "text": "L’ADN est une longue molécule composée de nucléotides. Chacun comprend un sucre, un groupement phosphate et une des quatre bases : adénine, thymine, cytosine ou guanine, désignées par A, T, C et G. Deux brins s’enroulent généralement l’un autour de l’autre pour former une double hélice. Leurs squelettes sucre-phosphate sont orientés en sens opposés, tandis que les bases s’apparient à l’intérieur : A avec T, C avec G. Leur ordre porte l’information biologique. Leur complémentarité permet à chaque brin de servir de modèle pour construire son partenaire. [Institut américain de recherche sur le génome humain - structure et rôle de l’ADN](https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet)"
     },
     {
       "type": "paragraph",
@@ -58,11 +58,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La découverte de la structure de l’ADN fut une réalisation collective, pas l’invention de l’ADN lui-même. En 1953, James Watson et Francis Crick proposèrent le modèle de la double hélice. Les travaux de diffraction des rayons X de Rosalind Franklin et Maurice Wilkins apportèrent des éléments structuraux essentiels, aux côtés d’autres résultats chimiques. Le modèle expliquait notamment comment l’appariement complémentaire pouvait permettre la copie de l’information héréditaire. Rappeler ces expériences donne une image plus juste de la découverte qu’un récit d’intuition soudaine détachée de ses preuves. [Source: genome.gov](https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix)"
+      "text": "La découverte de la structure de l’ADN fut une réalisation collective, pas l’invention de l’ADN lui-même. En 1953, James Watson et Francis Crick proposèrent le modèle de la double hélice. Les travaux de diffraction des rayons X de Rosalind Franklin et Maurice Wilkins apportèrent des éléments structuraux essentiels, aux côtés d’autres résultats chimiques. Le modèle expliquait notamment comment l’appariement complémentaire pouvait permettre la copie de l’information héréditaire. Rappeler ces expériences donne une image plus juste de la découverte qu’un récit d’intuition soudaine détachée de ses preuves. [NHGRI · Double hélice de 1953](https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix)"
     },
     {
       "type": "paragraph",
-      "text": "Les découvertes suivantes ont transformé une structure en information lisible. Le séquençage détermine l’ordre des bases sans révéler automatiquement la fonction de chaque portion. Les instruments modernes lisent un nombre immense de fragments d’ADN ; les méthodes informatiques assemblent ou alignent ces lectures et repèrent leurs différences. Les régions répétées, les erreurs techniques et l’interprétation restent des difficultés importantes. La révolution n’a donc pas seulement consisté à mieux voir une molécule. Elle a permis de comparer des séquences, de relier des changements à des effets biologiques et d’aborder des questions auparavant inaccessibles. [Source: genome.gov](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet)"
+      "text": "Les découvertes suivantes ont transformé une structure en information lisible. Le séquençage détermine l’ordre des bases sans révéler automatiquement la fonction de chaque portion. Les instruments modernes lisent un nombre immense de fragments d’ADN ; les méthodes informatiques assemblent ou alignent ces lectures et repèrent leurs différences. Les régions répétées, les erreurs techniques et l’interprétation restent des difficultés importantes. La révolution n’a donc pas seulement consisté à mieux voir une molécule. Elle a permis de comparer des séquences, de relier des changements à des effets biologiques et d’aborder des questions auparavant inaccessibles. [NHGRI · Séquençage de l’ADN](https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet)"
     },
     {
       "type": "heading",
@@ -70,15 +70,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Un gène est une séquence d’ADN dont l’expression produit un élément fonctionnel, souvent une protéine ou une molécule d’ARN. Un chromosome est un ensemble beaucoup plus vaste d’ADN et de protéines associées, comprenant de nombreux gènes et d’autres séquences. La plupart des cellules humaines nucléées possèdent normalement 46 chromosomes organisés en 23 paires, un jeu provenant de chaque parent. Les ovules et les spermatozoïdes en portent normalement 23. Les globules rouges matures n’ont pas de noyau : l’affirmation selon laquelle chaque cellule contient un génome nucléaire complet admet donc des exceptions. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/basics/gene/)"
+      "text": "Un gène est une séquence d’ADN dont l’expression produit un élément fonctionnel, souvent une protéine ou une molécule d’ARN. Un chromosome est un ensemble beaucoup plus vaste d’ADN et de protéines associées, comprenant de nombreux gènes et d’autres séquences. La plupart des cellules humaines nucléées possèdent normalement 46 chromosomes organisés en 23 paires, un jeu provenant de chaque parent. Les ovules et les spermatozoïdes en portent normalement 23. Les globules rouges matures n’ont pas de noyau : l’affirmation selon laquelle chaque cellule contient un génome nucléaire complet admet donc des exceptions. [MedlinePlus · Les gènes](https://medlineplus.gov/genetics/understanding/basics/gene/)"
     },
     {
       "type": "paragraph",
-      "text": "Un jeu de chromosomes nucléaires humains représente environ trois milliards de paires de bases. Une cellule diploïde ordinaire en contient donc approximativement le double avant la réplication. L’être humain possède autour de 20 000 gènes codant des protéines, et non un gène pour chaque caractéristique. Les mitochondries, compartiments impliqués dans le métabolisme énergétique, possèdent aussi un petit génome qui fonctionne avec de nombreux gènes nucléaires. L’ADN mitochondrial est habituellement transmis par la mère. Taille du génome, nombre de chromosomes et complexité biologique sont des mesures différentes, pas une échelle du progrès des organismes. [Source: genome.gov](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation)"
+      "text": "Un jeu de chromosomes nucléaires humains représente environ trois milliards de paires de bases. Une cellule diploïde ordinaire en contient donc approximativement le double avant la réplication. L’être humain possède autour de 20 000 gènes codant des protéines, et non un gène pour chaque caractéristique. Les mitochondries, compartiments impliqués dans le métabolisme énergétique, possèdent aussi un petit génome qui fonctionne avec de nombreux gènes nucléaires. L’ADN mitochondrial est habituellement transmis par la mère. Taille du génome, nombre de chromosomes et complexité biologique sont des mesures différentes, pas une échelle du progrès des organismes. [NHGRI · Diversité génomique humaine](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation)"
     },
     {
       "type": "paragraph",
-      "text": "L’emballage de l’ADN a lui-même une fonction. L’ADN nucléaire s’enroule autour de protéines histones et forme la chromatine, dont l’organisation contribue à contrôler l’accès aux séquences. Le chromosome en X représente une forme condensée et répliquée visible autour de la division cellulaire, pas l’aspect permanent de tous les chromosomes. Ses deux chromatides sœurs contiennent des copies d’ADN, tandis qu’une paire chromosomique réunit les chromosomes correspondants d’origine maternelle et paternelle. Confondre ces relations complique la compréhension de l’hérédité. Ce conditionnement permet de gérer, protéger, copier et utiliser de très longues molécules. [Source: genome.gov](https://www.genome.gov/about-genomics/fact-sheets/Chromosomes-Fact-Sheet)"
+      "text": "L’emballage de l’ADN a lui-même une fonction. L’ADN nucléaire s’enroule autour de protéines histones et forme la chromatine, dont l’organisation contribue à contrôler l’accès aux séquences. Le chromosome en X représente une forme condensée et répliquée visible autour de la division cellulaire, pas l’aspect permanent de tous les chromosomes. Ses deux chromatides sœurs contiennent des copies d’ADN, tandis qu’une paire chromosomique réunit les chromosomes correspondants d’origine maternelle et paternelle. Confondre ces relations complique la compréhension de l’hérédité. Ce conditionnement permet de gérer, protéger, copier et utiliser de très longues molécules. [NHGRI · Les chromosomes](https://www.genome.gov/about-genomics/fact-sheets/Chromosomes-Fact-Sheet)"
     },
     {
       "type": "heading",
@@ -86,11 +86,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Une petite fraction du génome humain, environ un à deux pour cent selon les définitions, code directement des séquences protéiques. Le reste n’est pas une catégorie uniforme. Il comprend des régions régulatrices, des gènes produisant des ARN fonctionnels, des introns éliminés de nombreux transcrits, des répétitions et des structures importantes pour l’organisation chromosomique. Certaines fonctions sont bien établies ; d’autres régions restent mal comprises ou sans preuve d’une fonction spécifique sélectionnée. Qualifier tout l’ADN non codant d’inutile est inexact, mais affirmer que chaque base possède une fonction essentielle dépasse également les preuves. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/basics/noncodingdna/)"
+      "text": "Une petite fraction du génome humain, environ un à deux pour cent selon les définitions, code directement des séquences protéiques. Le reste n’est pas une catégorie uniforme. Il comprend des régions régulatrices, des gènes produisant des ARN fonctionnels, des introns éliminés de nombreux transcrits, des répétitions et des structures importantes pour l’organisation chromosomique. Certaines fonctions sont bien établies ; d’autres régions restent mal comprises ou sans preuve d’une fonction spécifique sélectionnée. Qualifier tout l’ADN non codant d’inutile est inexact, mais affirmer que chaque base possède une fonction essentielle dépasse également les preuves. [MedlinePlus · ADN non codant](https://medlineplus.gov/genetics/understanding/basics/noncodingdna/)"
     },
     {
       "type": "paragraph",
-      "text": "Prenons un gène produisant une protéine utile. Fabriquer cette protéine dans le mauvais tissu, au mauvais stade du développement ou en quantité inadaptée peut néanmoins être nocif. L’ADN régulateur contribue à contrôler ces circonstances. Un variant situé hors d’une région codante peut donc affecter la santé en modifiant l’utilisation du gène plutôt que la séquence de sa protéine. Comprendre un génome exige d’étudier ses produits moléculaires autant que les systèmes qui contrôlent leur fabrication. Lire seulement les instructions protéiques laisse une grande partie de la régulation dans l’ombre. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/noncondingdnahealth/)"
+      "text": "Prenons un gène produisant une protéine utile. Fabriquer cette protéine dans le mauvais tissu, au mauvais stade du développement ou en quantité inadaptée peut néanmoins être nocif. L’ADN régulateur contribue à contrôler ces circonstances. Un variant situé hors d’une région codante peut donc affecter la santé en modifiant l’utilisation du gène plutôt que la séquence de sa protéine. Comprendre un génome exige d’étudier ses produits moléculaires autant que les systèmes qui contrôlent leur fabrication. Lire seulement les instructions protéiques laisse une grande partie de la régulation dans l’ombre. [MedlinePlus · Variants de l’ADN non codant](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/noncondingdnahealth/)"
     },
     {
       "type": "heading",
@@ -98,11 +98,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Avant de se diviser, une cellule somatique typique copie son ADN. Les brins se séparent et servent chacun de modèle à un nouveau brin complémentaire. Des enzymes appelées ADN polymérases construisent les copies ; d’autres protéines ouvrent l’ADN, fournissent les points de départ et réunissent les fragments. Les brins étant orientés en sens opposés, leur synthèse diffère : l’un peut être prolongé en continu au niveau de la fourche de réplication, l’autre est assemblé en courts segments. Chaque double hélice obtenue contient un ancien brin et un nouveau : c’est la réplication semi-conservative. [Source: genome.gov](https://www.genome.gov/genetics-glossary/DNA-Replication)"
+      "text": "Avant de se diviser, une cellule somatique typique copie son ADN. Les brins se séparent et servent chacun de modèle à un nouveau brin complémentaire. Des enzymes appelées ADN polymérases construisent les copies ; d’autres protéines ouvrent l’ADN, fournissent les points de départ et réunissent les fragments. Les brins étant orientés en sens opposés, leur synthèse diffère : l’un peut être prolongé en continu au niveau de la fourche de réplication, l’autre est assemblé en courts segments. Chaque double hélice obtenue contient un ancien brin et un nouveau : c’est la réplication semi-conservative. [NHGRI · Réplication de l’ADN](https://www.genome.gov/genetics-glossary/DNA-Replication)"
     },
     {
       "type": "paragraph",
-      "text": "La copie est remarquablement fidèle, mais pas infaillible. La relecture des polymérases et les mécanismes de réparation corrigent de nombreuses erreurs. Des lésions peuvent aussi survenir entre les divisions, lors de réactions chimiques ordinaires ou d’expositions environnementales. Il faut distinguer dommage et mutation : le premier est une lésion chimique, la seconde un changement durable de séquence. Les cellules peuvent réparer les dégâts, cesser de se diviser ou mourir ; toute lésion ne devient pas une modification transmissible. La continuité biologique repose sur un entretien actif, pas sur une molécule invulnérable à l’usure. [Source: ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK26879/)"
+      "text": "La copie est remarquablement fidèle, mais pas infaillible. La relecture des polymérases et les mécanismes de réparation corrigent de nombreuses erreurs. Des lésions peuvent aussi survenir entre les divisions, lors de réactions chimiques ordinaires ou d’expositions environnementales. Il faut distinguer dommage et mutation : le premier est une lésion chimique, la seconde un changement durable de séquence. Les cellules peuvent réparer les dégâts, cesser de se diviser ou mourir ; toute lésion ne devient pas une modification transmissible. La continuité biologique repose sur un entretien actif, pas sur une molécule invulnérable à l’usure. [NCBI Bookshelf · Réplication et réparation de l’ADN](https://www.ncbi.nlm.nih.gov/books/NBK26879/)"
     },
     {
       "type": "heading",
@@ -110,11 +110,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Une cellule hépatique et un neurone peuvent contenir pratiquement le même ADN nucléaire tout en accomplissant des tâches très différentes. L’expression des gènes explique largement cette différence. La transcription produit une copie d’ARN à partir de l’ADN. Pour les gènes codant des protéines, l’ARN messager maturé est lu par les ribosomes, qui assemblent des acides aminés. Les codons, groupes de trois bases de l’ARN, désignent un acide aminé ou un signal d’arrêt. D’autres gènes produisent des ARN fonctionnant sans traduction. L’ADN ne construit pas lui-même un muscle et ne transmet pas directement une pensée : des systèmes cellulaires utilisent son information. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/)"
+      "text": "Une cellule hépatique et un neurone peuvent contenir pratiquement le même ADN nucléaire tout en accomplissant des tâches très différentes. L’expression des gènes explique largement cette différence. La transcription produit une copie d’ARN à partir de l’ADN. Pour les gènes codant des protéines, l’ARN messager maturé est lu par les ribosomes, qui assemblent des acides aminés. Les codons, groupes de trois bases de l’ARN, désignent un acide aminé ou un signal d’arrêt. D’autres gènes produisent des ARN fonctionnant sans traduction. L’ADN ne construit pas lui-même un muscle et ne transmet pas directement une pensée : des systèmes cellulaires utilisent son information. [MedlinePlus · Synthèse des protéines](https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/)"
     },
     {
       "type": "paragraph",
-      "text": "L’expression est régulée à plusieurs étapes, notamment la transcription, la maturation des ARN et la production protéique. Des facteurs de transcription se fixent sur certaines régions d’ADN, sous l’influence de signaux provenant d’autres cellules. L’épissage alternatif permet à certains gènes de produire différentes formes d’ARN, ce qui explique pourquoi compter les gènes ne décrit pas toute la diversité des produits cellulaires. Le développement repose sur ces réseaux d’interactions. Le cerveau dépend à la fois de l’activité génétique, de l’organisation cellulaire et de l’expérience. La séquence d’ADN contribue à l’explication, sans s’y substituer. [PRESDA : cerveau humain](/articles/human-brain-most-complex-organ/) [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/howgeneswork/geneonoff/)"
+      "text": "L’expression est régulée à plusieurs étapes, notamment la transcription, la maturation des ARN et la production protéique. Des facteurs de transcription se fixent sur certaines régions d’ADN, sous l’influence de signaux provenant d’autres cellules. L’épissage alternatif permet à certains gènes de produire différentes formes d’ARN, ce qui explique pourquoi compter les gènes ne décrit pas toute la diversité des produits cellulaires. Le développement repose sur ces réseaux d’interactions. Le cerveau dépend à la fois de l’activité génétique, de l’organisation cellulaire et de l’expérience. La séquence d’ADN contribue à l’explication, sans s’y substituer. [PRESDA : cerveau humain](/articles/human-brain-most-complex-organ/) [MedlinePlus · Régulation des gènes](https://medlineplus.gov/genetics/understanding/howgeneswork/geneonoff/)"
     },
     {
       "type": "heading",
@@ -122,11 +122,11 @@
     },
     {
       "type": "paragraph",
-      "text": "L’épigénétique étudie des changements d’activité des gènes associés à des mécanismes qui ne modifient pas la séquence d’ADN. Des modifications chimiques de l’ADN et des histones influencent l’accessibilité des régions à la machinerie cellulaire. Certains profils se maintiennent lors des divisions, aidant une cellule spécialisée à conserver son identité. Ces mécanismes sont essentiels au développement et interviennent dans des maladies. Ce n’est pas une couche mystérieuse au-dessus de la biologie, mais un ensemble de processus moléculaires mesurables qui interagissent avec d’autres formes de régulation. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/howgeneswork/epigenome/)"
+      "text": "L’épigénétique étudie des changements d’activité des gènes associés à des mécanismes qui ne modifient pas la séquence d’ADN. Des modifications chimiques de l’ADN et des histones influencent l’accessibilité des régions à la machinerie cellulaire. Certains profils se maintiennent lors des divisions, aidant une cellule spécialisée à conserver son identité. Ces mécanismes sont essentiels au développement et interviennent dans des maladies. Ce n’est pas une couche mystérieuse au-dessus de la biologie, mais un ensemble de processus moléculaires mesurables qui interagissent avec d’autres formes de régulation. [MedlinePlus · Épigénétique](https://medlineplus.gov/genetics/understanding/howgeneswork/epigenome/)"
     },
     {
       "type": "paragraph",
-      "text": "Le milieu peut influencer les profils épigénétiques, mais les affirmations populaires dépassent souvent les recherches. Observer un changement après une exposition ne prouve pas qu’il provoque une maladie, dure toute la vie ou se transmet aux petits-enfants. Une grande partie de l’information épigénétique est réinitialisée lors de la reproduction. Démontrer une transmission entre générations exige de distinguer les explications génétiques, environnementales et développementales. La conclusion raisonnable est que la biologie répond aux circonstances, non que les pensées réécrivent librement le génome ou qu’un test épigénétique révèle toute une histoire personnelle. [Source: genome.gov](https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet)"
+      "text": "Le milieu peut influencer les profils épigénétiques, mais les affirmations populaires dépassent souvent les recherches. Observer un changement après une exposition ne prouve pas qu’il provoque une maladie, dure toute la vie ou se transmet aux petits-enfants. Une grande partie de l’information épigénétique est réinitialisée lors de la reproduction. Démontrer une transmission entre générations exige de distinguer les explications génétiques, environnementales et développementales. La conclusion raisonnable est que la biologie répond aux circonstances, non que les pensées réécrivent librement le génome ou qu’un test épigénétique révèle toute une histoire personnelle. [NHGRI · Épigénomique](https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet)"
     },
     {
       "type": "heading",
@@ -134,11 +134,11 @@
     },
     {
       "type": "paragraph",
-      "text": "L’hérédité commence avec la formation des ovules et des spermatozoïdes par méiose. Les paires chromosomiques se séparent et la recombinaison échange de l’ADN entre chromosomes correspondants. Les enfants héritent donc de combinaisons nouvelles, pas d’une moitié intacte des caractères visibles de chaque parent. Les différentes versions d’une séquence sont appelées allèles. Pour certaines maladies, une modification pathogène d’une seule copie du gène suffit ; pour d’autres, les deux doivent être affectées. Dominance et récessivité décrivent une relation entre variants et conséquences, pas la force ou la valeur d’un caractère. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/)"
+      "text": "L’hérédité commence avec la formation des ovules et des spermatozoïdes par méiose. Les paires chromosomiques se séparent et la recombinaison échange de l’ADN entre chromosomes correspondants. Les enfants héritent donc de combinaisons nouvelles, pas d’une moitié intacte des caractères visibles de chaque parent. Les différentes versions d’une séquence sont appelées allèles. Pour certaines maladies, une modification pathogène d’une seule copie du gène suffit ; pour d’autres, les deux doivent être affectées. Dominance et récessivité décrivent une relation entre variants et conséquences, pas la force ou la valeur d’un caractère. [MedlinePlus · Modes de transmission héréditaire](https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/)"
     },
     {
       "type": "paragraph",
-      "text": "Dans une maladie autosomique récessive classique, deux porteurs non malades possédant chacun un variant pathogène du gène concerné ont, à chaque grossesse, une probabilité de 25 pour cent d’avoir un enfant atteint. Cette probabilité recommence à chaque grossesse : elle ne garantit pas un enfant atteint parmi quatre. D’autres affections suivent une transmission liée à l’X ou mitochondriale, et certaines résultent de nouveaux variants sans antécédents familiaux. La pénétrance et l’expressivité variable ajoutent de la complexité : des porteurs du même variant peuvent différer quant à l’apparition, l’âge de début ou la gravité de la maladie. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/)"
+      "text": "Dans une maladie autosomique récessive classique, deux porteurs non malades possédant chacun un variant pathogène du gène concerné ont, à chaque grossesse, une probabilité de 25 pour cent d’avoir un enfant atteint. Cette probabilité recommence à chaque grossesse : elle ne garantit pas un enfant atteint parmi quatre. D’autres affections suivent une transmission liée à l’X ou mitochondriale, et certaines résultent de nouveaux variants sans antécédents familiaux. La pénétrance et l’expressivité variable ajoutent de la complexité : des porteurs du même variant peuvent différer quant à l’apparition, l’âge de début ou la gravité de la maladie. [MedlinePlus · Probabilités de transmission](https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/)"
     },
     {
       "type": "heading",
@@ -146,11 +146,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Un variant génétique peut être une substitution d’une base, une petite insertion ou délétion, ou un réarrangement beaucoup plus vaste. Certains modifient une protéine, d’autres la régulation, et beaucoup ont peu d’effets détectables dans un contexte donné. Le mot mutation ne signifie pas qu’un événement monstrueux ou nécessairement nocif s’est produit. Les variants participent à la diversité biologique ordinaire tout en pouvant provoquer des maladies. Leurs conséquences dépendent de leur position, du changement moléculaire, d’autres facteurs génétiques et du milieu dans lequel vit l’organisme. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/possiblemutations/)"
+      "text": "Un variant génétique peut être une substitution d’une base, une petite insertion ou délétion, ou un réarrangement beaucoup plus vaste. Certains modifient une protéine, d’autres la régulation, et beaucoup ont peu d’effets détectables dans un contexte donné. Le mot mutation ne signifie pas qu’un événement monstrueux ou nécessairement nocif s’est produit. Les variants participent à la diversité biologique ordinaire tout en pouvant provoquer des maladies. Leurs conséquences dépendent de leur position, du changement moléculaire, d’autres facteurs génétiques et du milieu dans lequel vit l’organisme. [MedlinePlus · Types de variants](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/possiblemutations/)"
     },
     {
       "type": "paragraph",
-      "text": "Les variants germinaux peuvent être transmis par les ovules ou les spermatozoïdes. Les variants somatiques apparaissent dans d’autres cellules et peuvent créer, chez une même personne, des populations cellulaires génétiquement différentes : c’est le mosaïcisme. Le cancer implique souvent des changements acquis perturbant le contrôle de la croissance, même si des variants hérités peuvent accroître la susceptibilité. Une maladie peut donc être génétique sans être héréditaire. Trouver un changement d’ADN dans une tumeur ne signifie pas automatiquement que les proches le portent, et découvrir un variant de risque ne garantit pas une maladie. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/)"
+      "text": "Les variants germinaux peuvent être transmis par les ovules ou les spermatozoïdes. Les variants somatiques apparaissent dans d’autres cellules et peuvent créer, chez une même personne, des populations cellulaires génétiquement différentes : c’est le mosaïcisme. Le cancer implique souvent des changements acquis perturbant le contrôle de la croissance, même si des variants hérités peuvent accroître la susceptibilité. Une maladie peut donc être génétique sans être héréditaire. Trouver un changement d’ADN dans une tumeur ne signifie pas automatiquement que les proches le portent, et découvrir un variant de risque ne garantit pas une maladie. [MedlinePlus · Origine des variants](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/)"
     },
     {
       "type": "heading",
@@ -158,15 +158,15 @@
     },
     {
       "type": "paragraph",
-      "text": "La drépanocytose montre comment une modification de l’hémoglobine peut transformer le comportement des globules rouges et provoquer une maladie grave. La mucoviscidose implique des variants pathogènes de CFTR, affectant une protéine du transport des sels. Les affections chromosomiques se situent à une autre échelle : la trisomie 21 comporte généralement une copie supplémentaire du chromosome 21. Ces exemples ne sont pas interchangeables. Un variant de séquence, un segment chromosomique manquant et un chromosome supplémentaire agissent par des mécanismes différents. Le diagnostic exige davantage que le constat d’une différence avec une référence. [Source: medlineplus.gov](https://medlineplus.gov/geneticdisorders.html)"
+      "text": "La drépanocytose montre comment une modification de l’hémoglobine peut transformer le comportement des globules rouges et provoquer une maladie grave. La mucoviscidose implique des variants pathogènes de CFTR, affectant une protéine du transport des sels. Les affections chromosomiques se situent à une autre échelle : la trisomie 21 comporte généralement une copie supplémentaire du chromosome 21. Ces exemples ne sont pas interchangeables. Un variant de séquence, un segment chromosomique manquant et un chromosome supplémentaire agissent par des mécanismes différents. Le diagnostic exige davantage que le constat d’une différence avec une référence. [MedlinePlus · Maladies génétiques](https://medlineplus.gov/geneticdisorders.html)"
     },
     {
       "type": "paragraph",
-      "text": "De nombreuses affections fréquentes, dont le diabète de type 2 et les maladies cardiaques, associent plusieurs influences génétiques à des facteurs environnementaux et sociaux. La taille et beaucoup de traits comportementaux sont également complexes. L’héritabilité décrit la variation dans une population étudiée dans certaines conditions, pas le pourcentage d’un individu déterminé par ses gènes. Une forte héritabilité ne prouve pas qu’un caractère est immuable. Les résultats génétiques ne justifient ni une hiérarchie figée de la valeur humaine ni l’idée d’un gène unique de l’intelligence, de l’ambition ou du sens moral. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/complexdisorders/)"
+      "text": "De nombreuses affections fréquentes, dont le diabète de type 2 et les maladies cardiaques, associent plusieurs influences génétiques à des facteurs environnementaux et sociaux. La taille et beaucoup de traits comportementaux sont également complexes. L’héritabilité décrit la variation dans une population étudiée dans certaines conditions, pas le pourcentage d’un individu déterminé par ses gènes. Une forte héritabilité ne prouve pas qu’un caractère est immuable. Les résultats génétiques ne justifient ni une hiérarchie figée de la valeur humaine ni l’idée d’un gène unique de l’intelligence, de l’ambition ou du sens moral. [MedlinePlus · Maladies complexes](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/complexdisorders/)"
     },
     {
       "type": "paragraph",
-      "text": "Un test impose aussi une question concrète : que changerait cette connaissance ? Un résultat peut éclaircir un diagnostic rare, guider une décision reproductive ou orienter un traitement. Il peut aussi laisser des incertitudes ou révéler un risque inattendu sans rapport avec la question initiale. Un résultat négatif n’exclut pas toutes les causes génétiques : les tests ne détectent pas tous les mêmes anomalies et les liens entre variants et maladies restent incomplets. L’interprétation associe résultats de laboratoire, données cliniques et histoire familiale. Le conseil génétique aide à comprendre ces limites plutôt qu’à lire un rapport comme un destin. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/testing/types/)"
+      "text": "Un test impose aussi une question concrète : que changerait cette connaissance ? Un résultat peut éclaircir un diagnostic rare, guider une décision reproductive ou orienter un traitement. Il peut aussi laisser des incertitudes ou révéler un risque inattendu sans rapport avec la question initiale. Un résultat négatif n’exclut pas toutes les causes génétiques : les tests ne détectent pas tous les mêmes anomalies et les liens entre variants et maladies restent incomplets. L’interprétation associe résultats de laboratoire, données cliniques et histoire familiale. Le conseil génétique aide à comprendre ces limites plutôt qu’à lire un rapport comme un destin. [MedlinePlus · Types de tests génétiques](https://medlineplus.gov/genetics/understanding/testing/types/)"
     },
     {
       "type": "heading",
@@ -174,15 +174,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Projet génome humain, mené de 1990 à 2003, a établi une séquence de référence fondamentale. Son achèvement ne signifiait pas que toutes les régions étaient résolues : des séquences répétitives difficiles demeuraient. En 2022, le consortium Telomere-to-Telomere a présenté une séquence sans lacunes des autosomes et du chromosome X d’une lignée cellulaire particulière. Une séquence complète du chromosome Y a suivi en 2023. Ces progrès ont amélioré la carte, mais aucune séquence ne représente le génome de tout le monde. Une référence est un outil de comparaison, pas une norme de perfection biologique. [Source: genome.gov](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project) [Source: nature.com](https://www.nature.com/articles/s41586-023-06457-y)"
+      "text": "Le Projet génome humain, mené de 1990 à 2003, a établi une séquence de référence fondamentale. Son achèvement ne signifiait pas que toutes les régions étaient résolues : des séquences répétitives difficiles demeuraient. En 2022, le consortium Telomere-to-Telomere a présenté une séquence sans lacunes des autosomes et du chromosome X d’une lignée cellulaire particulière. Une séquence complète du chromosome Y a suivi en 2023. Ces progrès ont amélioré la carte, mais aucune séquence ne représente le génome de tout le monde. Une référence est un outil de comparaison, pas une norme de perfection biologique. [NHGRI · Projet Génome humain](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project) [Nature · Chromosome Y complet](https://www.nature.com/articles/s41586-023-06457-y)"
     },
     {
       "type": "paragraph",
-      "text": "Une première version du pangénome humain publiée en 2023 a intégré les génomes de 47 personnes pour mieux représenter les séquences alternatives et les variations structurales. La diversité compte aussi en médecine prédictive. Les scores de risque polygénique combinent de nombreux variants, mais leur performance dépend des populations et des données utilisées pour les établir. Ils peuvent mal se transférer à une population sous-représentée. Améliorer représentation, consentement et interprétation fait donc partie de l’exactitude scientifique. L’enjeu est de rendre la médecine génomique informative pour davantage de personnes. [Source: nature.com](https://www.nature.com/articles/s41586-023-05896-x) [Source: genome.gov](https://www.genome.gov/news/news-release/researchers-optimize-genetic-tests-for-diverse-populations-to-tackle-health-disparities)"
+      "text": "Une première version du pangénome humain publiée en 2023 a intégré les génomes de 47 personnes pour mieux représenter les séquences alternatives et les variations structurales. La diversité compte aussi en médecine prédictive. Les scores de risque polygénique combinent de nombreux variants, mais leur performance dépend des populations et des données utilisées pour les établir. Ils peuvent mal se transférer à une population sous-représentée. Améliorer représentation, consentement et interprétation fait donc partie de l’exactitude scientifique. L’enjeu est de rendre la médecine génomique informative pour davantage de personnes. [Nature · Première version du pangénome humain](https://www.nature.com/articles/s41586-023-05896-x) [NHGRI · Diversité et prédiction du risque génétique](https://www.genome.gov/news/news-release/researchers-optimize-genetic-tests-for-diverse-populations-to-tackle-health-disparities)"
     },
     {
       "type": "paragraph",
-      "text": "L’association mérite une autre distinction essentielle. Lorsqu’une région génomique apparaît plus souvent chez les personnes présentant un caractère, c’est le début d’une enquête, pas la preuve qu’une base particulière le provoque. Des variants voisins peuvent être transmis ensemble et le protocole d’étude peut introduire des signaux trompeurs. Les chercheurs associent statistiques, expériences moléculaires, réplication des résultats et observations cliniques pour identifier les mécanismes. Les découvertes les plus solides expliquent non seulement qu’une séquence diffère, mais comment cette différence agit sur la biologie. Beaucoup de résultats restent à des étapes intermédiaires. [Source: genome.gov](https://www.genome.gov/about-genomics/fact-sheets/Genome-Wide-Association-Studies-Fact-Sheet)"
+      "text": "L’association mérite une autre distinction essentielle. Lorsqu’une région génomique apparaît plus souvent chez les personnes présentant un caractère, c’est le début d’une enquête, pas la preuve qu’une base particulière le provoque. Des variants voisins peuvent être transmis ensemble et le protocole d’étude peut introduire des signaux trompeurs. Les chercheurs associent statistiques, expériences moléculaires, réplication des résultats et observations cliniques pour identifier les mécanismes. Les découvertes les plus solides expliquent non seulement qu’une séquence diffère, mais comment cette différence agit sur la biologie. Beaucoup de résultats restent à des étapes intermédiaires. [NHGRI · Études d’association pangénomique](https://www.genome.gov/about-genomics/fact-sheets/Genome-Wide-Association-Studies-Fact-Sheet)"
     },
     {
       "type": "heading",
@@ -190,11 +190,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Les mutations créent de nouvelles variations ; la recombinaison réorganise celles qui existent. La sélection naturelle peut favoriser des variants améliorant le succès reproductif dans un milieu donné, tandis que la dérive génétique modifie les fréquences par hasard. Les migrations déplacent les variants entre populations. L’évolution n’est donc pas une marche vers la perfection, et les mutations n’apparaissent pas parce qu’un organisme sait ce dont il a besoin. Un variant utile dans un contexte peut être neutre ou défavorable ailleurs. Les comparaisons d’ADN révèlent les traces d’ancêtres communs et des changements ultérieurs. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/evolution/)"
+      "text": "Les mutations créent de nouvelles variations ; la recombinaison réorganise celles qui existent. La sélection naturelle peut favoriser des variants améliorant le succès reproductif dans un milieu donné, tandis que la dérive génétique modifie les fréquences par hasard. Les migrations déplacent les variants entre populations. L’évolution n’est donc pas une marche vers la perfection, et les mutations n’apparaissent pas parce qu’un organisme sait ce dont il a besoin. Un variant utile dans un contexte peut être neutre ou défavorable ailleurs. Les comparaisons d’ADN révèlent les traces d’ancêtres communs et des changements ultérieurs. [MedlinePlus · Variants et évolution](https://medlineplus.gov/genetics/understanding/mutationsanddisorders/evolution/)"
     },
     {
       "type": "paragraph",
-      "text": "Ces principes moléculaires relient la génétique humaine au reste du vivant. Les bactéries copient et expriment aussi leur ADN, malgré des différences importantes d’organisation et de régulation. Leur évolution a fourni des outils aujourd’hui employés pour modifier les cellules humaines : les systèmes CRISPR proviennent de mécanismes de défense microbiens. Ces liens sont approfondis dans le dossier de PRESDA consacré aux bactéries. La biologie humaine devient plus compréhensible lorsqu’on la replace dans l’évolution, plutôt que d’en faire une invention séparée dont les règles moléculaires n’auraient aucun équivalent dans le vivant. [PRESDA : bactéries](/articles/bacteria-good-bad-microbes-shape-our-lives/) [Source: genome.gov](https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing)"
+      "text": "Ces principes moléculaires relient la génétique humaine au reste du vivant. Les bactéries copient et expriment aussi leur ADN, malgré des différences importantes d’organisation et de régulation. Leur évolution a fourni des outils aujourd’hui employés pour modifier les cellules humaines : les systèmes CRISPR proviennent de mécanismes de défense microbiens. Ces liens sont approfondis dans le dossier de PRESDA consacré aux bactéries. La biologie humaine devient plus compréhensible lorsqu’on la replace dans l’évolution, plutôt que d’en faire une invention séparée dont les règles moléculaires n’auraient aucun équivalent dans le vivant. [PRESDA : bactéries](/articles/bacteria-good-bad-microbes-shape-our-lives/) [NHGRI · Édition du génome](https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing)"
     },
     {
       "type": "heading",
@@ -202,11 +202,11 @@
     },
     {
       "type": "paragraph",
-      "text": "L’édition fondée sur CRISPR utilise un ARN guide pour diriger une protéine associée vers une séquence cible. Dans une approche courante avec Cas9, la protéine coupe l’ADN et les mécanismes de réparation cellulaire contribuent à produire la modification. Cela ne rend pas l’édition automatiquement précise ou sûre : changements imprévus, édition incomplète, acheminement vers les bonnes cellules et réponses immunitaires doivent être étudiés. La thérapie génique dépasse CRISPR. Certains traitements ajoutent du matériel génétique sans modifier la séquence initiale ; d’autres transforment des cellules hors du corps avant de les réinjecter. [Source: medlineplus.gov](https://medlineplus.gov/genetics/understanding/therapy/procedures/)"
+      "text": "L’édition fondée sur CRISPR utilise un ARN guide pour diriger une protéine associée vers une séquence cible. Dans une approche courante avec Cas9, la protéine coupe l’ADN et les mécanismes de réparation cellulaire contribuent à produire la modification. Cela ne rend pas l’édition automatiquement précise ou sûre : changements imprévus, édition incomplète, acheminement vers les bonnes cellules et réponses immunitaires doivent être étudiés. La thérapie génique dépasse CRISPR. Certains traitements ajoutent du matériel génétique sans modifier la séquence initiale ; d’autres transforment des cellules hors du corps avant de les réinjecter. [MedlinePlus · Principes de la thérapie génique](https://medlineplus.gov/genetics/understanding/therapy/procedures/)"
     },
     {
       "type": "paragraph",
-      "text": "En décembre 2023, la FDA a autorisé pour la première fois Casgevy chez les personnes de 12 ans ou plus atteintes de drépanocytose avec crises vaso-occlusives récurrentes. C’était la première thérapie utilisant CRISPR/Cas9 autorisée par la FDA. [Source: fda.gov](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease) Le seuil d’âge dépend de l’autorisation américaine. En 2026, pour cette indication, la FDA mentionne les patients dès 2 ans sous la référence STN 125787 et maintient le seuil de 12 ans sous la référence STN 125785. Une équipe spécialisée doit évaluer les risques et la pertinence du traitement pour chaque patient. Voir aussi [l’évolution des traitements médicaux](/articles/history-future-of-medicine/). [FDA · Indications de Casgevy par autorisation](https://www.fda.gov/vaccines-blood-biologics/casgevy)"
+      "text": "En décembre 2023, la FDA a autorisé pour la première fois Casgevy chez les personnes de 12 ans ou plus atteintes de drépanocytose avec crises vaso-occlusives récurrentes. C’était la première thérapie utilisant CRISPR/Cas9 autorisée par la FDA. [FDA · Première autorisation d’une thérapie CRISPR](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease) Le seuil d’âge dépend de l’autorisation américaine. En 2026, pour cette indication, la FDA mentionne les patients dès 2 ans sous la référence STN 125787 et maintient le seuil de 12 ans sous la référence STN 125785. Une équipe spécialisée doit évaluer les risques et la pertinence du traitement pour chaque patient. Voir aussi [l’évolution des traitements médicaux](/articles/history-future-of-medicine/). [FDA · Indications de Casgevy par autorisation](https://www.fda.gov/vaccines-blood-biologics/casgevy)"
     },
     {
       "type": "paragraph",
@@ -218,11 +218,11 @@
     },
     {
       "type": "paragraph",
-      "text": "L’édition de bases et le prime editing cherchent à introduire certains changements sans suivre la même stratégie de coupure des deux brins que Cas9 conventionnel. Une étude publiée dans Nature en 2019 a présenté le prime editing comme une méthode pour inscrire des modifications précises avec un guide et un système enzymatique modifié. Ces outils élargissent l’expérimentation sans supprimer l’évaluation de l’acheminement, des effets indésirables, de la durabilité et du bénéfice clinique. De même, séquencer un génome peut fournir un indice sans établir un diagnostic. Un variant de signification incertaine reste incertain jusqu’à l’obtention de preuves suffisantes. [Source: nature.com](https://www.nature.com/articles/s41586-019-1711-4) [Source: medlineplus.gov](https://www.medlineplus.gov/genetictesting.html)"
+      "text": "L’édition de bases et le prime editing cherchent à introduire certains changements sans suivre la même stratégie de coupure des deux brins que Cas9 conventionnel. Une étude publiée dans Nature en 2019 a présenté le prime editing comme une méthode pour inscrire des modifications précises avec un guide et un système enzymatique modifié. Ces outils élargissent l’expérimentation sans supprimer l’évaluation de l’acheminement, des effets indésirables, de la durabilité et du bénéfice clinique. De même, séquencer un génome peut fournir un indice sans établir un diagnostic. Un variant de signification incertaine reste incertain jusqu’à l’obtention de preuves suffisantes. [Nature · Étude sur le prime editing](https://www.nature.com/articles/s41586-019-1711-4) [MedlinePlus · Tests génétiques](https://www.medlineplus.gov/genetictesting.html)"
     },
     {
       "type": "paragraph",
-      "text": "Modifier des cellules non reproductrices pour soigner une personne diffère fondamentalement de changements héréditaires dans des embryons ou cellules reproductrices. Ces derniers pourraient toucher des générations incapables de consentir, avec des conséquences difficiles à prévoir ou inverser. Accès aux soins, droits des personnes handicapées, vie privée et frontière entre traitement et amélioration appartiennent au débat scientifique. Les données d’ADN concernent aussi les proches. L’avenir le plus crédible associe capacité technique, preuves rigoureuses et responsabilité publique. Le code contribue à nous construire ; le comprendre devrait approfondir le respect de notre complexité, pas réduire une vie à un verdict moléculaire. [Source: genome.gov](https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns)"
+      "text": "Modifier des cellules non reproductrices pour soigner une personne diffère fondamentalement de changements héréditaires dans des embryons ou cellules reproductrices. Ces derniers pourraient toucher des générations incapables de consentir, avec des conséquences difficiles à prévoir ou inverser. Accès aux soins, droits des personnes handicapées, vie privée et frontière entre traitement et amélioration appartiennent au débat scientifique. Les données d’ADN concernent aussi les proches. L’avenir le plus crédible associe capacité technique, preuves rigoureuses et responsabilité publique. Le code contribue à nous construire ; le comprendre devrait approfondir le respect de notre complexité, pas réduire une vie à un verdict moléculaire. [NHGRI · Éthique de l’édition du génome](https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns)"
     }
   ],
   "sources": [
@@ -231,131 +231,131 @@
       "url": "https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet"
     },
     {
-      "label": "NHGRI: the 1953 double helix",
+      "label": "NHGRI · Double hélice de 1953",
       "url": "https://www.genome.gov/25520255/online-education-kit-1953-dna-double-helix"
     },
     {
-      "label": "NHGRI: DNA sequencing",
+      "label": "NHGRI · Séquençage de l’ADN",
       "url": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Fact-Sheet"
     },
     {
-      "label": "MedlinePlus: genes",
+      "label": "MedlinePlus · Les gènes",
       "url": "https://medlineplus.gov/genetics/understanding/basics/gene/"
     },
     {
-      "label": "NHGRI: human genomic variation",
+      "label": "NHGRI · Diversité génomique humaine",
       "url": "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genomic-variation"
     },
     {
-      "label": "NHGRI: chromosomes",
+      "label": "NHGRI · Les chromosomes",
       "url": "https://www.genome.gov/about-genomics/fact-sheets/Chromosomes-Fact-Sheet"
     },
     {
-      "label": "MedlinePlus: noncoding DNA",
+      "label": "MedlinePlus · ADN non codant",
       "url": "https://medlineplus.gov/genetics/understanding/basics/noncodingdna/"
     },
     {
-      "label": "MedlinePlus: variants in noncoding DNA",
+      "label": "MedlinePlus · Variants de l’ADN non codant",
       "url": "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/noncondingdnahealth/"
     },
     {
-      "label": "NHGRI: DNA replication",
+      "label": "NHGRI · Réplication de l’ADN",
       "url": "https://www.genome.gov/genetics-glossary/DNA-Replication"
     },
     {
-      "label": "NCBI Bookshelf: DNA replication and repair",
+      "label": "NCBI Bookshelf · Réplication et réparation de l’ADN",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK26879/"
     },
     {
-      "label": "MedlinePlus: making proteins",
+      "label": "MedlinePlus · Synthèse des protéines",
       "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/makingprotein/"
     },
     {
-      "label": "MedlinePlus: gene regulation",
+      "label": "MedlinePlus · Régulation des gènes",
       "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/geneonoff/"
     },
     {
-      "label": "MedlinePlus: epigenetics",
+      "label": "MedlinePlus · Épigénétique",
       "url": "https://medlineplus.gov/genetics/understanding/howgeneswork/epigenome/"
     },
     {
-      "label": "NHGRI: epigenomics",
+      "label": "NHGRI · Épigénomique",
       "url": "https://www.genome.gov/about-genomics/fact-sheets/Epigenomics-Fact-Sheet"
     },
     {
-      "label": "MedlinePlus: inheritance patterns",
+      "label": "MedlinePlus · Modes de transmission héréditaire",
       "url": "https://medlineplus.gov/genetics/understanding/inheritance/inheritancepatterns/"
     },
     {
-      "label": "MedlinePlus: inheritance probabilities",
+      "label": "MedlinePlus · Probabilités de transmission",
       "url": "https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/"
     },
     {
-      "label": "MedlinePlus: types of variants",
+      "label": "MedlinePlus · Types de variants",
       "url": "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/possiblemutations/"
     },
     {
-      "label": "MedlinePlus: how variants arise",
+      "label": "MedlinePlus · Origine des variants",
       "url": "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/genemutation/"
     },
     {
-      "label": "MedlinePlus: genetic disorders",
+      "label": "MedlinePlus · Maladies génétiques",
       "url": "https://medlineplus.gov/geneticdisorders.html"
     },
     {
-      "label": "MedlinePlus: complex disorders",
+      "label": "MedlinePlus · Maladies complexes",
       "url": "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/complexdisorders/"
     },
     {
-      "label": "MedlinePlus: types of genetic tests",
+      "label": "MedlinePlus · Types de tests génétiques",
       "url": "https://medlineplus.gov/genetics/understanding/testing/types/"
     },
     {
-      "label": "NHGRI: Human Genome Project",
+      "label": "NHGRI · Projet Génome humain",
       "url": "https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project"
     },
     {
-      "label": "Nature: complete Y chromosome",
+      "label": "Nature · Chromosome Y complet",
       "url": "https://www.nature.com/articles/s41586-023-06457-y"
     },
     {
-      "label": "Nature: draft human pangenome",
+      "label": "Nature · Première version du pangénome humain",
       "url": "https://www.nature.com/articles/s41586-023-05896-x"
     },
     {
-      "label": "NHGRI: diverse genetic risk prediction",
+      "label": "NHGRI · Diversité et prédiction du risque génétique",
       "url": "https://www.genome.gov/news/news-release/researchers-optimize-genetic-tests-for-diverse-populations-to-tackle-health-disparities"
     },
     {
-      "label": "NHGRI: genome-wide association studies",
+      "label": "NHGRI · Études d’association pangénomique",
       "url": "https://www.genome.gov/about-genomics/fact-sheets/Genome-Wide-Association-Studies-Fact-Sheet"
     },
     {
-      "label": "MedlinePlus: variants and evolution",
+      "label": "MedlinePlus · Variants et évolution",
       "url": "https://medlineplus.gov/genetics/understanding/mutationsanddisorders/evolution/"
     },
     {
-      "label": "NHGRI: genome editing",
+      "label": "NHGRI · Édition du génome",
       "url": "https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing"
     },
     {
-      "label": "MedlinePlus: gene therapy mechanisms",
+      "label": "MedlinePlus · Principes de la thérapie génique",
       "url": "https://medlineplus.gov/genetics/understanding/therapy/procedures/"
     },
     {
-      "label": "FDA: first CRISPR-based approval",
+      "label": "FDA · Première autorisation d’une thérapie CRISPR",
       "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
     },
     {
-      "label": "Nature: prime editing",
+      "label": "Nature · Étude sur le prime editing",
       "url": "https://www.nature.com/articles/s41586-019-1711-4"
     },
     {
-      "label": "MedlinePlus: genetic testing",
+      "label": "MedlinePlus · Tests génétiques",
       "url": "https://www.medlineplus.gov/genetictesting.html"
     },
     {
-      "label": "NHGRI: ethics of genome editing",
+      "label": "NHGRI · Éthique de l’édition du génome",
       "url": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns"
     },
     {

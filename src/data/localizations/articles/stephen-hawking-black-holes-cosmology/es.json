@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/hawking-2026-hero.jpg",
     "alt": "Retrato editorial de Stephen Hawking aportado por el usuario. Fuente, fecha y procedencia fotográfica no establecidas independientemente."
@@ -45,11 +45,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Stephen William Hawking nació en Oxford el 8 de enero de 1942. Estudió ciencias naturales en University College y pasó a Cambridge en 1962 para investigar cosmología bajo la dirección de Dennis Sciama. Su supervisor lo vinculó con investigadores que estudiaban cómo la teoría de Einstein describía un universo cambiante. Completó el doctorado en Cambridge en 1966. [Fuente: www.cam.ac.uk](https://www.cam.ac.uk/stories/stephen-hawking)"
+      "text": "Stephen William Hawking nació en Oxford el 8 de enero de 1942. Estudió ciencias naturales en University College y pasó a Cambridge en 1962 para investigar cosmología bajo la dirección de Dennis Sciama. Su supervisor lo vinculó con investigadores que estudiaban cómo la teoría de Einstein describía un universo cambiante. Completó el doctorado en Cambridge en 1966. [Universidad de Cambridge, vida de Stephen Hawking](https://www.cam.ac.uk/stories/stephen-hawking)"
     },
     {
       "type": "paragraph",
-      "text": "La cosmología se convertía en una disciplina cada vez más limitada por la observación. La relatividad general explicaba la gravedad mediante la geometría del espacio-tiempo, pero admitía muchos universos matemáticos. Hawking preguntaba si ciertas características, incluida una ruptura de la descripción clásica en el pasado, surgían de principios generales y no de simetrías convenientes. Sus archivos conservan el trabajo paciente detrás de esas preguntas. [Fuente: www.cam.ac.uk](https://www.cam.ac.uk/stories/hawking-archive)"
+      "text": "La cosmología se convertía en una disciplina cada vez más limitada por la observación. La relatividad general explicaba la gravedad mediante la geometría del espacio-tiempo, pero admitía muchos universos matemáticos. Hawking preguntaba si ciertas características, incluida una ruptura de la descripción clásica en el pasado, surgían de principios generales y no de simetrías convenientes. Sus archivos conservan el trabajo paciente detrás de esas preguntas. [Cambridge · Archivo científico](https://www.cam.ac.uk/stories/hawking-archive)"
     },
     {
       "type": "heading",
@@ -57,11 +57,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Hacia los 21 años recibió un diagnóstico de enfermedad de la neurona motora, descrita habitualmente en su caso como esclerosis lateral amiotrófica, o ELA. La enfermedad limitó progresivamente sus movimientos y después su habla. Su supervivencia excepcional no constituye un pronóstico típico para otras personas. Tampoco demuestra que la enfermedad produzca genialidad: reconocer la perseverancia no exige convertir el sufrimiento en un regalo. [Fuente: archivesearch.lib.cam.ac.uk](https://archivesearch.lib.cam.ac.uk/repositories/2/resources/14315)"
+      "text": "Hacia los 21 años recibió un diagnóstico de enfermedad de la neurona motora, descrita habitualmente en su caso como esclerosis lateral amiotrófica, o ELA. La enfermedad limitó progresivamente sus movimientos y después su habla. Su supervivencia excepcional no constituye un pronóstico típico para otras personas. Tampoco demuestra que la enfermedad produzca genialidad: reconocer la perseverancia no exige convertir el sufrimiento en un regalo. [Cambridge · Ficha biográfica](https://archivesearch.lib.cam.ac.uk/repositories/2/resources/14315)"
     },
     {
       "type": "paragraph",
-      "text": "Familiares, asistentes, personal sanitario, colegas e ingenieros hicieron posible su actividad. Jane Wilde, con quien se casó en 1965 y tuvo tres hijos, desempeñó un papel fundamental en sus primeros años familiares y en los cuidados. Moverse, viajar, comunicarse y conseguir ayuda exigían tiempo y recursos. La imagen de una mente independiente del cuerpo oculta esas condiciones y las aportaciones de otras personas. [Fuente: www.hawking.org.uk](https://www.hawking.org.uk/biography)"
+      "text": "Familiares, asistentes, personal sanitario, colegas e ingenieros hicieron posible su actividad. Jane Wilde, con quien se casó en 1965 y tuvo tres hijos, desempeñó un papel fundamental en sus primeros años familiares y en los cuidados. Moverse, viajar, comunicarse y conseguir ayuda exigían tiempo y recursos. La imagen de una mente independiente del cuerpo oculta esas condiciones y las aportaciones de otras personas. [Stephen Hawking · Testimonio sobre la comunicación](https://www.hawking.org.uk/biography)"
     },
     {
       "type": "heading",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Junto con Roger Penrose, Hawking mostró que las singularidades no eran simples defectos de modelos demasiado simétricos. Su artículo conjunto de 1970 estableció circunstancias en las que el espacio-tiempo clásico es geodésicamente incompleto: algunas trayectorias de caída libre no pueden prolongarse indefinidamente dentro de la descripción. Importan las hipótesis sobre gravedad, causalidad y regiones atrapadas. Un teorema condicionado no es una fotografía del primer instante. [Fuente: doi.org](https://doi.org/10.1098/rspa.1970.0021)"
+      "text": "Junto con Roger Penrose, Hawking mostró que las singularidades no eran simples defectos de modelos demasiado simétricos. Su artículo conjunto de 1970 estableció circunstancias en las que el espacio-tiempo clásico es geodésicamente incompleto: algunas trayectorias de caída libre no pueden prolongarse indefinidamente dentro de la descripción. Importan las hipótesis sobre gravedad, causalidad y regiones atrapadas. Un teorema condicionado no es una fotografía del primer instante. [Artículo de Hawking y Penrose de 1970](https://doi.org/10.1098/rspa.1970.0021)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En relatividad general clásica y bajo ciertas condiciones, Hawking demostró que el área total de los horizontes no puede disminuir. Se parece al comportamiento de la entropía en termodinámica. Jacob Bekenstein tomó en serio esa semejanza y propuso una entropía de los agujeros negros relacionada con el área del horizonte. La idea cuestionaba su imagen como absorbentes fríos y sin estructura. [Fuente: doi.org](https://doi.org/10.1103/PhysRevD.7.2333)"
+      "text": "En relatividad general clásica y bajo ciertas condiciones, Hawking demostró que el área total de los horizontes no puede disminuir. Se parece al comportamiento de la entropía en termodinámica. Jacob Bekenstein tomó en serio esa semejanza y propuso una entropía de los agujeros negros relacionada con el área del horizonte. La idea cuestionaba su imagen como absorbentes fríos y sin estructura. [Artículo de Bekenstein de 1973](https://doi.org/10.1103/PhysRevD.7.2333)"
     },
     {
       "type": "paragraph",
@@ -93,11 +93,11 @@
     },
     {
       "type": "paragraph",
-      "text": "En 1974 Hawking predijo que los campos cuánticos alrededor de un agujero negro producen un flujo térmico observable a gran distancia. En el caso sencillo sin rotación, la temperatura disminuye al aumentar la masa. Un agujero aislado que pierda más energía de la que absorbe perdería masa gradualmente. Para una masa solar, la temperatura calculada es de apenas sesenta milmillonésimas de kelvin, muy inferior al fondo cósmico de microondas actual. [Fuente: doi.org](https://doi.org/10.1038/248030a0)"
+      "text": "En 1974 Hawking predijo que los campos cuánticos alrededor de un agujero negro producen un flujo térmico observable a gran distancia. En el caso sencillo sin rotación, la temperatura disminuye al aumentar la masa. Un agujero aislado que pierda más energía de la que absorbe perdería masa gradualmente. Para una masa solar, la temperatura calculada es de apenas sesenta milmillonésimas de kelvin, muy inferior al fondo cósmico de microondas actual. [Nature · Artículo original de Hawking](https://doi.org/10.1038/248030a0)"
     },
     {
       "type": "paragraph",
-      "text": "La imagen popular de pares de partículas que aparecen junto al horizonte puede servir como recordatorio, pero no es una derivación completa. El cálculo trata campos cuánticos en espacio-tiempo curvo. La radiación no es un mensaje que sale de un interior ya atrapado. No se ha detectado directamente en agujeros negros astrofísicos. Los experimentos análogos de laboratorio estudian matemáticas relacionadas en otros sistemas, sin observar la evaporación de un agujero negro real. [Fuente: doi.org](https://doi.org/10.1007/BF02345020)"
+      "text": "La imagen popular de pares de partículas que aparecen junto al horizonte puede servir como recordatorio, pero no es una derivación completa. El cálculo trata campos cuánticos en espacio-tiempo curvo. La radiación no es un mensaje que sale de un interior ya atrapado. No se ha detectado directamente en agujeros negros astrofísicos. Los experimentos análogos de laboratorio estudian matemáticas relacionadas en otros sistemas, sin observar la evaporación de un agujero negro real. [Hawking · Cálculo detallado de la radiación](https://doi.org/10.1007/BF02345020)"
     },
     {
       "type": "heading",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Si objetos distintos caen en un agujero negro que termina desapareciendo en radiación aparentemente térmica, ¿qué sucede con la información cuántica que los distinguía? La evolución cuántica habitual conserva la información en sentido técnico, aunque recuperarla resulte impracticable. El análisis de Hawking puso esa expectativa en tensión con la descripción semiclásica de los agujeros negros. [Fuente: doi.org](https://doi.org/10.1103/PhysRevD.14.2460)"
+      "text": "Si objetos distintos caen en un agujero negro que termina desapareciendo en radiación aparentemente térmica, ¿qué sucede con la información cuántica que los distinguía? La evolución cuántica habitual conserva la información en sentido técnico, aunque recuperarla resulte impracticable. El análisis de Hawking puso esa expectativa en tensión con la descripción semiclásica de los agujeros negros. [Hawking · Predictibilidad en 1976](https://doi.org/10.1103/PhysRevD.14.2460)"
     },
     {
       "type": "paragraph",
@@ -117,7 +117,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 1983 Hawking y James Hartle propusieron una descripción cuántica del universo conocida como propuesta sin frontera. En lugar de fijar un borde temporal inicial ordinario, buscaban una función de onda construida con geometrías adecuadamente regulares. Intentaban formular la cosmología cuánticamente, donde el tiempo quizá no pueda funcionar como un reloj externo familiar. [Fuente: doi.org](https://doi.org/10.1103/PhysRevD.28.2960)"
+      "text": "En 1983 Hawking y James Hartle propusieron una descripción cuántica del universo conocida como propuesta sin frontera. En lugar de fijar un borde temporal inicial ordinario, buscaban una función de onda construida con geometrías adecuadamente regulares. Intentaban formular la cosmología cuánticamente, donde el tiempo quizá no pueda funcionar como un reloj externo familiar. [Artículo de Hartle y Hawking](https://doi.org/10.1103/PhysRevD.28.2960)"
     },
     {
       "type": "paragraph",
@@ -129,11 +129,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Tras una enfermedad grave en 1985, una traqueotomía dejó a Hawking sin su voz natural. Los sistemas informáticos le permitieron seleccionar texto y reproducirlo mediante un sintetizador. Los dispositivos evolucionaron al reducirse su movilidad. Le daban control práctico sobre la comunicación, sin leer directamente sus pensamientos. [Fuente: www.hawking.org.uk](https://www.hawking.org.uk/biography)"
+      "text": "Tras una enfermedad grave en 1985, una traqueotomía dejó a Hawking sin su voz natural. Los sistemas informáticos le permitieron seleccionar texto y reproducirlo mediante un sintetizador. Los dispositivos evolucionaron al reducirse su movilidad. Le daban control práctico sobre la comunicación, sin leer directamente sus pensamientos. [Stephen Hawking · Testimonio sobre la comunicación](https://www.hawking.org.uk/biography)"
     },
     {
       "type": "paragraph",
-      "text": "El trabajo posterior de Intel en Assistive Context-Aware Toolkit, o ACAT, combinó interfaces accesibles con herramientas para construir y comunicar texto. La enseñanza supera una biografía: la participación intelectual depende también de entornos utilizables y tecnología adaptable. La voz conocida mundialmente tenía una función cotidiana esencial: permitir escribir, responder y conversar. [Fuente: www.intel.com](https://www.intel.com/content/www/us/en/support/articles/000015001/programs.html)"
+      "text": "El trabajo posterior de Intel en Assistive Context-Aware Toolkit, o ACAT, combinó interfaces accesibles con herramientas para construir y comunicar texto. La enseñanza supera una biografía: la participación intelectual depende también de entornos utilizables y tecnología adaptable. La voz conocida mundialmente tenía una función cotidiana esencial: permitir escribir, responder y conversar. [Intel · Sistema ACAT](https://www.intel.com/content/www/us/en/support/articles/000015001/programs.html)"
     },
     {
       "type": "heading",
@@ -141,7 +141,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Publicado en 1988, Breve historia del tiempo acercó cosmología, agujeros negros y naturaleza del tiempo a muchísimos lectores. Su éxito no significa que todos dominaran la relatividad. Demostró que las ideas difíciles podían despertar curiosidad pública. Hawking se convirtió en una figura cultural además de investigador, sin que popularidad y prueba científica sean equivalentes. [Fuente: www.iop.org](https://www.iop.org/physics-community/obituaries/stephen-hawking)"
+      "text": "Publicado en 1988, Breve historia del tiempo acercó cosmología, agujeros negros y naturaleza del tiempo a muchísimos lectores. Su éxito no significa que todos dominaran la relatividad. Demostró que las ideas difíciles podían despertar curiosidad pública. Hawking se convirtió en una figura cultural además de investigador, sin que popularidad y prueba científica sean equivalentes. [Institute of Physics · Homenaje a Hawking](https://www.iop.org/physics-community/obituaries/stephen-hawking)"
     },
     {
       "type": "paragraph",
@@ -153,7 +153,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Hawking ocupó la cátedra lucasiana de Cambridge entre 1979 y 2009 y murió el 14 de marzo de 2018. Su influencia pertenece a una historia colectiva que incluye a Penrose, Sciama, Bekenstein, Hartle, George Ellis y generaciones de estudiantes. Su programa de investigación perdura porque conectó el comienzo del universo, el colapso estelar y la naturaleza de la información. [Fuente: doi.org](https://doi.org/10.1098/rsbm.2019.0001)"
+      "text": "Hawking ocupó la cátedra lucasiana de Cambridge entre 1979 y 2009 y murió el 14 de marzo de 2018. Su influencia pertenece a una historia colectiva que incluye a Penrose, Sciama, Bekenstein, Hartle, George Ellis y generaciones de estudiantes. Su programa de investigación perdura porque conectó el comienzo del universo, el colapso estelar y la naturaleza de la información. [Royal Society · Biografía científica](https://doi.org/10.1098/rsbm.2019.0001)"
     },
     {
       "type": "paragraph",
@@ -166,51 +166,51 @@
       "url": "https://www.cam.ac.uk/stories/stephen-hawking"
     },
     {
-      "label": "Cambridge’s scientific archive",
+      "label": "Cambridge · Archivo científico",
       "url": "https://www.cam.ac.uk/stories/hawking-archive"
     },
     {
-      "label": "Cambridge archive biography",
+      "label": "Cambridge · Ficha biográfica",
       "url": "https://archivesearch.lib.cam.ac.uk/repositories/2/resources/14315"
     },
     {
-      "label": "Hawking’s account of communication",
+      "label": "Stephen Hawking · Testimonio sobre la comunicación",
       "url": "https://www.hawking.org.uk/biography"
     },
     {
-      "label": "Hawking and Penrose, 1970",
+      "label": "Artículo de Hawking y Penrose de 1970",
       "url": "https://doi.org/10.1098/rspa.1970.0021"
     },
     {
-      "label": "Bekenstein’s 1973 paper",
+      "label": "Artículo de Bekenstein de 1973",
       "url": "https://doi.org/10.1103/PhysRevD.7.2333"
     },
     {
-      "label": "Hawking’s original Nature paper",
+      "label": "Nature · Artículo original de Hawking",
       "url": "https://doi.org/10.1038/248030a0"
     },
     {
-      "label": "Hawking’s detailed calculation",
+      "label": "Hawking · Cálculo detallado de la radiación",
       "url": "https://doi.org/10.1007/BF02345020"
     },
     {
-      "label": "Hawking on predictability, 1976",
+      "label": "Hawking · Predictibilidad en 1976",
       "url": "https://doi.org/10.1103/PhysRevD.14.2460"
     },
     {
-      "label": "Hartle and Hawking’s original paper",
+      "label": "Artículo de Hartle y Hawking",
       "url": "https://doi.org/10.1103/PhysRevD.28.2960"
     },
     {
-      "label": "Intel on ACAT",
+      "label": "Intel · Sistema ACAT",
       "url": "https://www.intel.com/content/www/us/en/support/articles/000015001/programs.html"
     },
     {
-      "label": "Institute of Physics obituary",
+      "label": "Institute of Physics · Homenaje a Hawking",
       "url": "https://www.iop.org/physics-community/obituaries/stephen-hawking"
     },
     {
-      "label": "Royal Society scientific memoir",
+      "label": "Royal Society · Biografía científica",
       "url": "https://doi.org/10.1098/rsbm.2019.0001"
     }
   ],
