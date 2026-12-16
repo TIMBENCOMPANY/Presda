@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La carrera del coche eléctrico tiene un nuevo líder anual. BYD vendió unos 2,26 millones de turismos eléctricos de batería en 2025, frente a los 1,64 millones de entregas de Tesla. La comparación se refiere exclusivamente a vehículos totalmente eléctricos, o BEV. No suma los híbridos enchufables de BYD para enfrentar su volumen al de Tesla. [AP: ventas anuales BEV de 2025](https://apnews.com/article/6d60715babde97b3b1a8e2416f4065ca) [Tesla: entregas anuales de 2025](https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments)"
+      "text": "La carrera del coche eléctrico tiene un nuevo líder anual. BYD vendió unos 2,26 millones de turismos eléctricos de batería en 2025, frente a los 1,64 millones de entregas de Tesla. La comparación se refiere exclusivamente a vehículos totalmente eléctricos, o BEV. No suma los híbridos enchufables de BYD para enfrentar su volumen al de Tesla. [Associated Press, ventas de vehículos eléctricos en 2025](https://apnews.com/article/6d60715babde97b3b1a8e2416f4065ca) [Tesla: entregas anuales de 2025](https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments)"
     },
     {
       "type": "heading",
@@ -145,7 +145,7 @@
   ],
   "sources": [
     {
-      "label": "AP: ventas anuales BEV de 2025",
+      "label": "Associated Press, ventas de vehículos eléctricos en 2025",
       "url": "https://apnews.com/article/6d60715babde97b3b1a8e2416f4065ca"
     },
     {

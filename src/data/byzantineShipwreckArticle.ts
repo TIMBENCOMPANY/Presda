@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const byzantineShipwreckArticle: Article = {
   "id": "200",
   "slug": "byzantine-gold-shipwreck-croatia-mljet",
-  "title": "BYZANTINE GOLD: THE SHIPWRECK REVEALING A LOST WORLD",
+  "title": "Byzantine Gold From a Shipwreck off Mljet, Croatia",
   "seoTitle": "Byzantine Gold: Croatia’s Mljet Shipwreck Explained",
   "metaDescription": "Gold belts, coins and an imperial signet ring from a Byzantine wreck off Croatia offer clues to elite travel. What archaeologists know and what remains uncertain.",
   "excerpt": "Gold belts, coins and an imperial signet ring from a Byzantine wreck off Croatia offer clues to elite travel. What archaeologists know and what remains uncertain.",
   "category": "World",
   "schemaType": "NewsArticle",
   "date": "2026-10-07",
-  "lastUpdated": "2026-10-07",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "5 min read",
   "headlineHighlights": {
-    "red": "BYZANTINE GOLD",
-    "gold": "A LOST WORLD"
+    "red": "Byzantine Gold",
+    "gold": "Mljet"
   },
   "coverImage": "/articles/byzantine-gold-mljet-shipwreck.png",
   "coverAlt": "AI-generated conceptual reconstruction of a Byzantine shipwreck, diver and decorated amphora, not a photograph or an accurate inventory of the Mljet finds",

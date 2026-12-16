@@ -9,11 +9,11 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "EMPIRE BRITANNIQUE : COMMENT UNE PETITE ÎLE A BÂTI LE PLUS GRAND EMPIRE DE L’HISTOIRE",
+  "title": "L’expansion de l’Empire britannique et ses différents modes de gouvernement",
   "excerpt": "Navires, commerce, industrie et conquête ont bâti un empire traversant les océans. Son histoire relie une puissance extraordinaire à l’esclavage, aux résistances et à des conséquences durables.",
   "headlineHighlights": {
-    "red": "EMPIRE BRITANNIQUE",
-    "gold": "PLUS GRAND EMPIRE"
+    "red": "Empire britannique",
+    "gold": "gouvernement"
   },
   "seoTitle": "Empire britannique : essor, déclin et héritage mondial",
   "description": "De la Compagnie des Indes au Raj, de l’esclavage aux décolonisations : comment l’Empire britannique s’est construit, a décliné et a transformé le monde.",
@@ -62,7 +62,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Jamestown, fondée en Virginie en 1607, est devenue le premier établissement anglais permanent d’Amérique du Nord. Elle se trouvait au sein d’un monde autochtone habité, et non d’un paysage vide attendant d’être découvert. Maladie, faim et conflits menaçaient la colonie ; sa survie a finalement contribué à établir une société coloniale dont les besoins en terres et en main-d’œuvre ont transformé la région. [National Park Service américain : brève histoire de Jamestown](https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm)"
+      "text": "Jamestown, fondée en Virginie en 1607, est devenue le premier établissement anglais permanent d’Amérique du Nord. Elle se trouvait au sein d’un monde autochtone habité, et non d’un paysage vide attendant d’être découvert. Maladie, faim et conflits menaçaient la colonie ; sa survie a finalement contribué à établir une société coloniale dont les besoins en terres et en main-d’œuvre ont transformé la région. [Service des parcs nationaux des États-Unis, histoire de Jamestown](https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm)"
     },
     {
       "type": "paragraph",
@@ -499,7 +499,7 @@
   ],
   "sources": [
     {
-      "label": "National Park Service américain : brève histoire de Jamestown",
+      "label": "Service des parcs nationaux des États-Unis, histoire de Jamestown",
       "url": "https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm"
     },
     {

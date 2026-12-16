@@ -12516,18 +12516,18 @@ export const articles: Article[] = [
   {
     "id": "086",
     "slug": "british-empire-history-rise-fall-global-legacy",
-    "title": "BRITISH EMPIRE: HOW A SMALL ISLAND BUILT THE LARGEST EMPIRE IN HISTORY",
+    "title": "How the British Empire Expanded and Why Its Rule Varied",
     "seoTitle": "British Empire: History, Rise, Fall & Global Legacy | PRESDA",
     "metaDescription": "How the British Empire grew through ships, trade and conquest, from the East India Company and slavery to the British Raj, decolonization and the Commonwealth.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "BRITISH EMPIRE",
-      "gold": "LARGEST EMPIRE"
+      "red": "British Empire",
+      "gold": "Rule Varied"
     },
     "excerpt": "Ships, trade, industry and conquest built an empire spanning oceans. Its story connects extraordinary power with slavery, resistance and consequences that outlasted colonial rule.",
     "category": "History",
     "date": "2026-09-16",
-    "lastUpdated": "2026-09-16",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/british-empire-history-rise-fall-global-legacy.webp",
     "coverAlt": "Editorial historical reconstruction of British imperial officers overlooking an imagined castle and harbor filled with sailing ships",

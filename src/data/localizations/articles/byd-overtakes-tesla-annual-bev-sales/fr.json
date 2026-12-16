@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La course à la voiture électrique a un nouveau leader annuel. BYD a vendu environ 2,26 millions de voitures particulières entièrement électriques en 2025, contre 1,64 million de livraisons pour Tesla. La comparaison porte précisément sur les véhicules électriques à batterie, ou BEV. Les hybrides rechargeables de BYD ne sont pas ajoutés à ce total face à Tesla. [AP : ventes annuelles BEV en 2025](https://apnews.com/article/6d60715babde97b3b1a8e2416f4065ca) [Tesla : livraisons annuelles 2025](https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments)"
+      "text": "La course à la voiture électrique a un nouveau leader annuel. BYD a vendu environ 2,26 millions de voitures particulières entièrement électriques en 2025, contre 1,64 million de livraisons pour Tesla. La comparaison porte précisément sur les véhicules électriques à batterie, ou BEV. Les hybrides rechargeables de BYD ne sont pas ajoutés à ce total face à Tesla. [Associated Press, ventes de véhicules électriques en 2025](https://apnews.com/article/6d60715babde97b3b1a8e2416f4065ca) [Tesla : livraisons annuelles 2025](https://ir.tesla.com/press-release/tesla-fourth-quarter-2025-production-deliveries-deployments)"
     },
     {
       "type": "heading",
@@ -145,7 +145,7 @@
   ],
   "sources": [
     {
-      "label": "AP : ventes annuelles BEV en 2025",
+      "label": "Associated Press, ventes de véhicules électriques en 2025",
       "url": "https://apnews.com/article/6d60715babde97b3b1a8e2416f4065ca"
     },
     {

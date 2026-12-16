@@ -9,7 +9,7 @@
     "reviewedAt": "2026-10-07",
     "terminologyChecked": true
   },
-  "title": "ذهب بيزنطي: حطام سفينة يكشف عالما مفقودا",
+  "title": "ذهب بيزنطي في حطام سفينة قبالة جزيرة مليت الكرواتية",
   "excerpt": "أحزمة ذهبية وعملات وخاتم إمبراطوري من حطام قبالة كرواتيا تضيء رحلة بيزنطية. ما ثبت بالأدلة وما لا يزال موضع تفسير لدى الباحثين.",
   "seoTitle": "ذهب بيزنطي قبالة كرواتيا: أسرار حطام ملييت",
   "description": "أحزمة ذهبية وعملات وخاتم إمبراطوري من حطام قبالة كرواتيا تضيء رحلة بيزنطية. ما ثبت بالأدلة وما لا يزال موضع تفسير لدى الباحثين.",
@@ -24,7 +24,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/byzantine-gold-mljet-shipwreck.png",
     "alt": "إعادة تصور فنية مولدة بالذكاء الاصطناعي لحطام بيزنطي وغواص وجرة مزخرفة، وليست صورة حقيقية أو جردا للقطع المكتشفة في ملييت"
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يقع موقع تاتينيتسا–ماهاراتس قرب بولاتشه في ملييت. يسجل المعهد الكرواتي للترميم في تقرير عام 2021 اكتشافه سنة 2015 على عمق يتراوح بين 32 و40 مترا، وبدء التحقيقات تحت الماء سنة 2017. أما بيانه الصادر في يوليو 2026 فيؤرخ البرنامج من 2015 ويذكر تسع حملات. وتصف ناشيونال جيوغرافيك معاينات أولى في 2014. تختلف نقاط البداية في هذه الروايات، لكن الحطام ليس اكتشافا جديدا وقع في 2026. [المعهد الكرواتي للترميم: سجل الموقع](https://www.hrz.hr/aktualno/novosti-i-obavijesti/bizantski-brodolom-tatinica-maharac/) [المعهد الكرواتي للترميم: أبحاث يوليو 2026](https://www.hrz.hr/aktualno/novosti-i-obavijesti/bizantski-brodolom-na-mljetu-jedno-od-najvaznijih-podvodnih-arheoloskih-otkrica-na-istocnoj-obali-jadrana/) [ناشيونال جيوغرافيك: تحقيق](https://www.nationalgeographic.com/history/article/byzantine-medieval-shipwreck-croatia)"
+      "text": "يقع موقع تاتينيتسا–ماهاراتس قرب بولاتشه في ملييت. يسجل المعهد الكرواتي للترميم في تقرير عام 2021 اكتشافه سنة 2015 على عمق يتراوح بين 32 و40 مترا، وبدء التحقيقات تحت الماء سنة 2017. أما بيانه الصادر في يوليو 2026 فيؤرخ البرنامج من 2015 ويذكر تسع حملات. وتصف ناشيونال جيوغرافيك معاينات أولى في 2014. تختلف نقاط البداية في هذه الروايات، لكن الحطام ليس اكتشافا جديدا وقع في 2026. [المعهد الكرواتي للحفاظ على التراث، سجل الموقع](https://www.hrz.hr/aktualno/novosti-i-obavijesti/bizantski-brodolom-tatinica-maharac/) [المعهد الكرواتي للترميم: أبحاث يوليو 2026](https://www.hrz.hr/aktualno/novosti-i-obavijesti/bizantski-brodolom-na-mljetu-jedno-od-najvaznijih-podvodnih-arheoloskih-otkrica-na-istocnoj-obali-jadrana/) [ناشيونال جيوغرافيك: تحقيق](https://www.nationalgeographic.com/history/article/byzantine-medieval-shipwreck-croatia)"
     },
     {
       "type": "heading",
@@ -113,7 +113,7 @@
   ],
   "sources": [
     {
-      "label": "المعهد الكرواتي للترميم: سجل الموقع",
+      "label": "المعهد الكرواتي للحفاظ على التراث، سجل الموقع",
       "url": "https://www.hrz.hr/aktualno/novosti-i-obavijesti/bizantski-brodolom-tatinica-maharac/"
     },
     {
@@ -153,6 +153,6 @@
   ],
   "headlineHighlights": {
     "red": "ذهب بيزنطي",
-    "gold": "عالما مفقودا"
+    "gold": "مليت"
   }
 }

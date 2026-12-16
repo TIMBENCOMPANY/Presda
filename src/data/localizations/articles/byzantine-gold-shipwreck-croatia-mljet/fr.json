@@ -9,7 +9,7 @@
     "reviewedAt": "2026-10-07",
     "terminologyChecked": true
   },
-  "title": "OR BYZANTIN : L’ÉPAVE QUI RÉVÈLE UN MONDE DISPARU",
+  "title": "De l’or byzantin dans une épave au large de Mljet en Croatie",
   "excerpt": "Au large de la Croatie, ceintures en or, monnaies et bague impériale éclairent un voyage byzantin. Les découvertes établies et les questions encore ouvertes.",
   "seoTitle": "Or byzantin : les découvertes de l’épave de Mljet",
   "description": "Au large de la Croatie, ceintures en or, monnaies et bague impériale éclairent un voyage byzantin. Les découvertes établies et les questions encore ouvertes.",
@@ -24,7 +24,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/byzantine-gold-mljet-shipwreck.png",
     "alt": "Reconstitution conceptuelle générée par IA d’une épave byzantine avec plongeur et amphore décorée, sans valeur de photographie ni d’inventaire des découvertes de Mljet"
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le site de Tatinica–Maharac se trouve près de Polače, sur Mljet. Une notice de l’Institut croate de conservation publiée en 2021 situe sa découverte en 2015, entre 32 et 40 mètres de profondeur, et le début des investigations sous-marines en 2017. Son communiqué de juillet 2026 fait remonter le programme à 2015 et compte neuf campagnes. National Geographic décrit de premiers contacts en 2014. Les chronologies ne partent donc pas toutes du même jalon : l’épave n’a pas été découverte en 2026. [Institut croate de conservation : fiche du site](https://www.hrz.hr/aktualno/novosti-i-obavijesti/bizantski-brodolom-tatinica-maharac/) [Institut croate de conservation : recherches de juillet 2026](https://www.hrz.hr/aktualno/novosti-i-obavijesti/bizantski-brodolom-na-mljetu-jedno-od-najvaznijih-podvodnih-arheoloskih-otkrica-na-istocnoj-obali-jadrana/) [National Geographic : enquête](https://www.nationalgeographic.com/history/article/byzantine-medieval-shipwreck-croatia)"
+      "text": "Le site de Tatinica–Maharac se trouve près de Polače, sur Mljet. Une notice de l’Institut croate de conservation publiée en 2021 situe sa découverte en 2015, entre 32 et 40 mètres de profondeur, et le début des investigations sous-marines en 2017. Son communiqué de juillet 2026 fait remonter le programme à 2015 et compte neuf campagnes. National Geographic décrit de premiers contacts en 2014. Les chronologies ne partent donc pas toutes du même jalon : l’épave n’a pas été découverte en 2026. [Institut croate de conservation, fiche du site](https://www.hrz.hr/aktualno/novosti-i-obavijesti/bizantski-brodolom-tatinica-maharac/) [Institut croate de conservation : recherches de juillet 2026](https://www.hrz.hr/aktualno/novosti-i-obavijesti/bizantski-brodolom-na-mljetu-jedno-od-najvaznijih-podvodnih-arheoloskih-otkrica-na-istocnoj-obali-jadrana/) [National Geographic : enquête](https://www.nationalgeographic.com/history/article/byzantine-medieval-shipwreck-croatia)"
     },
     {
       "type": "heading",
@@ -113,7 +113,7 @@
   ],
   "sources": [
     {
-      "label": "Institut croate de conservation : fiche du site",
+      "label": "Institut croate de conservation, fiche du site",
       "url": "https://www.hrz.hr/aktualno/novosti-i-obavijesti/bizantski-brodolom-tatinica-maharac/"
     },
     {
@@ -152,7 +152,7 @@
     }
   ],
   "headlineHighlights": {
-    "red": "OR BYZANTIN",
-    "gold": "UN MONDE DISPARU"
+    "red": "or byzantin",
+    "gold": "Mljet"
   }
 }
