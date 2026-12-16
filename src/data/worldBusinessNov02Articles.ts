@@ -85,7 +85,7 @@ export const worldBusinessNov02Articles: Article[] = [
     "category": "World",
     "schemaType": "Article",
     "date": "2026-11-02",
-    "lastUpdated": "2026-11-02",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/catatumbo-lightning-lake-maracaibo-editorial.webp",
@@ -109,7 +109,7 @@ export const worldBusinessNov02Articles: Article[] = [
       "## New observations, and the limits of a yearly average",
       "A 2025 study examined activity from 2014 to 2024. It found relationships between hourly lightning distributions and deep convection, and between seasonal lightning variations and mean lake-water temperature. The authors suggest that the lake supplies water vapour for developing storm systems. Correlation supports that interpretation without proving a single cause. The work also makes an important practical point: a familiar daily or seasonal pattern does not make every individual night predictable. [Baissac and colleagues, JGR Atmospheres (2025)](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JD044030)",
       "## What a spectacular image cannot tell you",
-      "A frame full of branching bolts cannot establish the flash rate, the length of the observation or whether several moments were combined. The approved hero is an editorial depiction, not a calibrated scientific record or a live forecast. Its purple palette is not a diagnostic measurement of Catatumbo lightning. Research depends on instrument coverage, detection methods and time series rather than the drama of a single image.",
+      "A frame full of branching bolts cannot establish the flash rate, the length of the observation or whether several moments were combined. The opening image is an editorial depiction, not a calibrated scientific record or a live forecast. Its purple palette is not a diagnostic measurement of Catatumbo lightning. Research depends on instrument coverage, detection methods and time series rather than the drama of a single image.",
       "The result is more interesting than the myth of an endless storm: a place where landscape and atmospheric circulation repeatedly cooperate. For a different electrical display, our [red-sprite explainer](/articles/red-sprites-mysterious-lightning-above-storms/) explores brief luminous events high above thunderstorms. The phenomena share an electrical context, but occupy different parts of the atmosphere.",
       "Related reading: [Red sprites above thunderstorms](/articles/red-sprites-mysterious-lightning-above-storms/)."
     ],

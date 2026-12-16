@@ -33,7 +33,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-03",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/seoul-physical-ai-robots.png",
     "alt": "Ilustración editorial de un bulevar futurista de Seúl con robots y un autobús de apariencia autónoma, no una fotografía de servicios desplegados"
@@ -237,7 +237,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Información comprobada el 3 de octubre de 2026. Las cifras operativas están fechadas y atribuidas; los hitos previstos no se presentan como cumplidos. La imagen aprobada es una ilustración editorial, no evidencia documental de robots o vehículos autónomos desplegados en una calle concreta de Seúl."
+      "text": "Información comprobada el 3 de octubre de 2026. Las cifras operativas están fechadas y atribuidas; los hitos previstos no se presentan como cumplidos. La imagen es una ilustración editorial, no evidencia documental de robots o vehículos autónomos desplegados en una calle concreta de Seúl."
     }
   ],
   "sources": [

@@ -131,7 +131,7 @@ export const messiFarewellArticle: Article = {
   "category": "Sport",
   "schemaType": "NewsArticle",
   "date": "2026-10-03",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "12 min read",
@@ -204,7 +204,7 @@ export const messiFarewellArticle: Article = {
     "Messi leaves those players a recent history of winning together and a standard against which Argentina will inevitably be discussed. His influence can be seen in the experience shared with the generation that won beside him. What follows will belong to that group and its successors, rather than to a speculative second career assigned to him from outside.",
     "The farewell’s meaning lies in the distance travelled: from the teenager’s abrupt debut to the captain who returned after disappointment and eventually lifted the World Cup. Argentina’s attachment to him was shaped through criticism as well as celebration.",
     "His final words looked toward the supporters’ side of the pitch. The team will continue without him, carrying both the experience of winning beside him and the responsibility of becoming something of its own. The Monumental’s last night did not erase the difficult years. It gave them a place inside a goodbye worthy of everything that followed. [AFA: Messi’s farewell speech](https://www.afa.com.ar/es/posts/el-idolo-que-hablo-con-el-corazon-jugar-en-la-seleccion-argentina-fue-lo-mejor-que-me-paso-en-la-vida)",
-    "Updated October 8, 2026, after the October 6 match. Attendance is attributed to Reuters; no verified broadcast-audience figure is asserted. The approved hero remains an editorial portrait, not a photograph of the farewell ceremony."
+    "Updated October 8, 2026, after the October 6 match. Attendance is attributed to Reuters; no verified broadcast-audience figure is asserted. The opening image remains an editorial portrait, not a photograph of the farewell ceremony."
   ],
   "references": [
     {

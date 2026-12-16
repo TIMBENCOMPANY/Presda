@@ -10,7 +10,7 @@ export const songhaiArticle: Article = {
   "category": "History",
   "schemaType": "Article",
   "date": "2026-10-10",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "15 min read",
@@ -84,7 +84,7 @@ export const songhaiArticle: Article = {
     "## How we know, and what remains uncertain",
     "Al-Sa'di's seventeenth-century Ta'rikh al-Sudan is a major narrative source, available in [John Hunwick's scholarly edition and translation](https://www.degruyterbrill.com/document/isbn/9789004491137/html?lang=de). It records a remembered past from a later setting, not a neutral live transcript of Sunni Ali's court or Tondibi. Archaeology, manuscripts, oral traditions and later scholarship need to be compared, especially where chroniclers' interests influenced the reputations of rulers.",
     "Nobili identifies a surviving copy of Ahmad al-Mansur's conquest announcement and an additional Ta'rikh al-Sudan manuscript in Moroccan collections. A royal announcement can establish how victory was represented; it cannot alone prove every triumphal claim. This is why our timeline separates secure broad events from approximate dates, and our maps show connections rather than invented borders. Songhai's history needs neither inflated wealth totals nor imaginary witnesses to reveal its grandeur.",
-    "The approved hero is an AI-generated historical reconstruction. Its river city and ruler are imagined, not a documented portrait, verified palace or authentic view of sixteenth-century Gao. The evidence lies in the cited scholarship and material record. Taken together, they reveal a powerful West African state whose fall transformed the region, while leaving traditions of government, commerce and learning that outlived imperial conquest."
+    "The opening image is an AI-generated historical reconstruction. Its river city and ruler are imagined, not a documented portrait, verified palace or authentic view of sixteenth-century Gao. The evidence lies in the cited scholarship and material record. Taken together, they reveal a powerful West African state whose fall transformed the region, while leaving traditions of government, commerce and learning that outlived imperial conquest."
   ],
   "faq": [
     {

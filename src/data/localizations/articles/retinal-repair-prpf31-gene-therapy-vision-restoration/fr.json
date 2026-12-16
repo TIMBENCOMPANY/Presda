@@ -23,7 +23,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-08",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/retinal-repair-eye-examination.png",
     "alt": "Illustration conceptuelle d’un œil près d’un appareil d’examen, sans représenter l’étude ni une personne traitée"
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La stimulation lumineuse et les enregistrements électriques montraient aussi des réponses augmentées plus fortes dans les réseaux des organoïdes. La variation de la proportion de cellules répondantes restait modeste. Les cultures matures d’EPR s’amélioraient également ; ajouter de la rapamycine n’apportait pas de bénéfice mesurable supplémentaire à la thérapie génique seule. [Elia et collègues : étude RP11 évaluée par les pairs, 30 septembre 2026](https://www.nature.com/articles/s41467-026-78065-z)"
+      "text": "Dans les organoïdes rétiniens, les chercheurs ont enregistré des réponses électriques plus fortes à la lumière. Un signal plus intense ne signifie donc pas forcément que beaucoup plus de cellules réagissent. Cet enregistrement ne permet pas de savoir ce que verrait une personne. [Elia et coll., étude de cellules rétiniennes](https://www.nature.com/articles/s41467-026-78065-z)"
     },
     {
       "type": "heading",
@@ -135,7 +135,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’image approuvée est une illustration éditoriale. Elle ne montre ni le laboratoire, ni un geste vérifié, ni un participant traité. Cette explication indépendante se distingue de l’étude ; les résultats et le graphique issus de celle-ci sont attribués à Elia et ses collègues sous sa licence Creative Commons Attribution 4.0. [Licence Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      "text": "L’illustration d’ouverture ne représente ni le laboratoire de l’étude, ni une intervention, ni un participant. Le graphique reprend des résultats publiés par Maria Elia et ses collègues. Leur article est diffusé sous la licence suivante. [Licence Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/)"
     }
   ],
   "sources": [

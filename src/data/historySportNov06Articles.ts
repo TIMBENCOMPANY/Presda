@@ -10,7 +10,7 @@ export const historySportNov06Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-06",
-    "lastUpdated": "2026-11-06",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -38,7 +38,7 @@ export const historySportNov06Articles: Article[] = [
       "## A career that also delivered trophies",
       "FIFA identifies the team honours at the centre of his Portugal legacy: EURO 2016 and Nations League titles in 2019 and 2025. These are collective achievements, not trophies won by a player alone. The same report credits him with scoring at six World Cups, from 2006 through 2026. Together, tournament appearances, records and team successes explain why the announcement reaches beyond supporters of his current club. They do not erase the roles of teammates, coaches and successive generations around him. [FIFA: Ronaldo announces Portugal retirement, 5 November 2026](https://www.fifa.com/en/tournaments/mens/worldcup/articles/cristiano-ronaldo-portugal-retirement)",
       "## What continues after Portugal",
-      "The immediate boundary is clear: Portugal duty and club football are different chapters. The verified club continuation matters more than speculation about an eventual final professional match. For readers, it also changes how the lead image should be understood. Its tunnel, shirt and farewell wording symbolize the national-team announcement; they are not documentary evidence of the event. PRESDA has preserved the approved image without adding embedded text. Football history is already compelling when the verified record is allowed to speak.",
+      "The announcement concerns Portugal’s national team. It does not set a date for the player’s last club match. The tunnel, shirt and farewell message in the opening image symbolize the announcement. The image does not document the event.",
       "Related reading: [Pelé and the making of a global football star](/articles/pele-boy-football-first-global-superstar/)."
     ],
     "references": [
@@ -88,7 +88,7 @@ export const historySportNov06Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-06",
-    "lastUpdated": "2026-11-06",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -116,7 +116,7 @@ export const historySportNov06Articles: Article[] = [
       "James Gillray’s 1805 print The Plumb-Pudding in Danger offers a concrete example. The Metropolitan Museum describes Napoleon and William Pitt dividing a globe-shaped pudding: Napoleon takes Europe while Pitt carves the ocean. Napoleon’s diminutive figure helps deliver the political joke. The print is evidence of how a political opponent could be represented, not evidence for his literal body size. Its visual force explains why a simplified image can outlive the circumstances that first made the joke intelligible. [Metropolitan Museum: Gillray’s 1805 political print](https://www.metmuseum.org/art/collection/search/367748)",
       "## A nickname is not a psychological diagnosis",
       "The familiar Napoleon complex turns the stereotype into a theory of personality. That is a separate claim, and a historical height estimate cannot establish it. Explaining wars or political ambition through presumed insecurity about stature substitutes a simple story for evidence about institutions, strategy and power. Correcting the height myth does not excuse Napoleon’s policies or make his imperial project harmless. It removes one weak explanation so that the more serious historical questions can receive attention.",
-      "The truth is less spectacular and more revealing than the myth: an emperor of approximately ordinary height became a durable symbol of smallness. Units mattered, observers compared him with unusually tall men, and satire gave the contrast a memorable form. The approved hero is an imaginative imperial composition; the documentary print shown in this article is a period source. Keeping those kinds of image separate is the same discipline that keeps a good historical story from becoming another myth.",
+      "The truth is less spectacular and more revealing than the myth: an emperor of approximately ordinary height became a durable symbol of smallness. Units mattered, observers compared him with unusually tall men, and satire gave the contrast a memorable form. The opening image is an imaginative imperial composition; the documentary print shown in this article is a period source. Keeping those kinds of image separate is the same discipline that keeps a good historical story from becoming another myth.",
       "Related reading: [The wider history of France’s empires](/articles/french-empire-napoleon-colonial-history-rise-fall/)."
     ],
     "references": [
@@ -400,7 +400,7 @@ export const historySportNov06Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-06",
-    "lastUpdated": "2026-11-06",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -427,7 +427,7 @@ export const historySportNov06Articles: Article[] = [
       "## Why the smile resists a single explanation",
       "The Louvre emphasizes Leonardo’s treatment of the sitter and the atmospheric quality of the image. Soft transitions, rather than sharply outlined features, help make the expression difficult to pin down. But identifying a painting technique is not the same as identifying the sitter’s exact emotion during a session. A smile does not disclose a medical condition, a secret relationship or a private thought without independent evidence. Looking closely can enrich an interpretation while leaving the woman’s inner life partly beyond reach. [Musée du Louvre: the Mona Lisa and the Salle des États](https://www.louvre.fr/en/explore/the-palace/from-the-mona-lisa-to-the-wedding-feast-at-cana)",
       "## The original and the imagined studio",
-      "The approved hero is a conceptual composition inspired by the portrait. Its books, candle, drawings and studio arrangement are not a photograph of Leonardo’s workplace or part of the Louvre painting. The separate documentary reproduction lets readers compare the actual artwork with that imagined scene. This distinction matters especially for a painting whose fame encourages endless visual reinvention. An illustration can invite attention to history without becoming evidence for the setting it invents.",
+      "The opening image is a conceptual composition inspired by the portrait. Its books, candle, drawings and studio arrangement are not a photograph of Leonardo’s workplace or part of the Louvre painting. The separate documentary reproduction lets readers compare the actual artwork with that imagined scene. This distinction matters especially for a painting whose fame encourages endless visual reinvention. An illustration can invite attention to history without becoming evidence for the setting it invents.",
       "Lisa Gherardini does not become less interesting when a sensational theory is set aside. The surviving evidence places an actual Florentine woman behind a painting that became larger than any individual biography. We can identify the sitter more confidently than we can explain every reason for the smile. Respecting that imbalance is part of taking both the woman and the artwork seriously: documents establish some things, painting creates others, and not every uncertainty is a hidden code.",
       "Related reading: [How a historical image became the Napoleon myth](/articles/napoleon-height-short-emperor-myth-truth/)."
     ],

@@ -23,7 +23,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-08",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/retinal-repair-eye-examination.png",
     "alt": "Ilustración conceptual de un ojo junto a un equipo de examen, sin representar el estudio ni a una persona tratada"
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La estimulación luminosa y los registros eléctricos mostraron respuestas aumentadas más fuertes en las redes de los organoides. El cambio en la proporción de células que respondían fue modesto. Las culturas maduras de EPR también mejoraron; añadir rapamicina no aportó un beneficio medible adicional a la terapia génica sola. [Elia y colaboradores: estudio RP11 revisado por pares, 30 de septiembre de 2026](https://www.nature.com/articles/s41467-026-78065-z)"
+      "text": "Los investigadores registraron respuestas eléctricas más intensas a la luz en los organoides de retina. Una señal más intensa no implica necesariamente que reaccionen muchas más células. El registro no indica qué podría ver una persona. [Elia y colaboradores, estudio de células de la retina](https://www.nature.com/articles/s41467-026-78065-z)"
     },
     {
       "type": "heading",
@@ -135,7 +135,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La imagen aprobada es una ilustración editorial. No muestra el laboratorio, un procedimiento verificado ni un participante tratado. Esta explicación independiente se distingue del estudio; los resultados y el gráfico derivados de él se atribuyen a Elia y colaboradores conforme a su licencia Creative Commons Atribución 4.0. [Licencia Creative Commons Atribución 4.0](https://creativecommons.org/licenses/by/4.0/)"
+      "text": "La ilustración de portada no muestra el laboratorio del estudio, una intervención ni a un participante. El gráfico se basa en resultados publicados por Maria Elia y su equipo. El artículo se distribuye bajo la siguiente licencia. [Licencia Creative Commons Atribución 4.0](https://creativecommons.org/licenses/by/4.0/)"
     }
   ],
   "sources": [

@@ -10,7 +10,7 @@ export const virginTrainsArticle: Article = {
   "category": "Business",
   "schemaType": "NewsArticle",
   "date": "2026-10-10",
-  "lastUpdated": "2026-10-10",
+  "lastUpdated": "2026-12-17",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "8 min read",
@@ -35,7 +35,7 @@ export const virginTrainsArticle: Article = {
   "content": [
     "Virgin has given its proposed Eurostar challenger a more tangible identity: a red-and-black train design and signed agreements with Alstom for a future cross-Channel fleet. [The manufacturer’s October 9, 2026 announcement](https://www.alstom.com/press-releases-news/2026/10/virgin-and-alstom-join-forces-support-growth-cross-channel-high-speed-rail) covers 12 Avelia Stream high-speed trains and long-term maintenance. Services are planned from 2030. The train is not operating, tickets are not on sale under the announced plan, and the agreements remain subject to important conditions.",
     "The business story is larger than a new livery. Virgin is trying to turn a familiar travel brand into a new operator on the passenger-rail corridor linking Britain and mainland Europe. For passengers, the prospect is more choice. For investors, it is a capital-intensive project whose success depends on trains, depots, border facilities and access across several networks all being ready together.",
-    "Illustration note: the approved hero is an AI-generated cinematic concept. It is not a photograph of an operating Virgin cross-Channel train or Alstom’s official design rendering. Its scenery and train details are illustrative.",
+    "Illustration note: the opening image is an AI-generated cinematic concept. It is not a photograph of an operating Virgin cross-Channel train or Alstom’s official design rendering. Its scenery and train details are illustrative.",
     "## What Virgin has unveiled",
     "[The preview reported on October 9](https://www.euronews.com/2026/10/09/virgin-unveils-new-train-designs-and-plans-for-its-cross-channel-service-linking-london-an) shows the proposed red-and-black exterior and describes tailored interiors, accessibility priorities and social spaces inspired by Virgin Atlantic’s airport Clubhouses. These are design and hospitality ambitions, not a finished passenger product. Final seating layouts, catering details and the complete onboard offer have not been established by the material reviewed for this report.",
     "Alstom says the trains will be designed and manufactured in Savigliano, Italy, with maintenance delivered in the UK. The agreement revives a relationship that included the Pendolino trains used by Virgin on Britain’s West Coast Main Line. The cross-Channel project is a new international operation, not the reinstatement of Virgin’s former domestic franchise.",

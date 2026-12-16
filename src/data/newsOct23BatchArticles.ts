@@ -10,7 +10,7 @@ export const newsOct23BatchArticles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-10-23",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "5 min read",
@@ -46,7 +46,7 @@ export const newsOct23BatchArticles: Article[] = [
       "The company says investment has passed its peak and returned to levels approximately 30% below 2024. Lower investment can support cash preservation, but the quality and delivery of future products still matter. Readers should distinguish that stated investment reduction from the almost 30% intraday share decline: they are unrelated percentages measuring different things. [Volvo Cars on investment and cash](https://www.prnewswire.com/apac/news-releases/volvo-cars-q3-2026-taking-decisive-action-to-navigate-a-very-tough-environment-302917847.html)",
       "## What would demonstrate progress?",
       "The practical tests are clear: a more reliable EX60 production ramp, evidence that pricing discipline improves margins, delivery of the announced savings and financial reporting that shows whether cash pressure is easing. None can be inferred from the announcement of a restructuring alone. A sharp market fall records investors' reaction at a particular moment; it does not supply a timetable for recovery.",
-      "This report reflects information checked on October 23, 2026. Share prices can change during a session, and staffing plans remain subject to implementation. The approved hero is an AI-generated editorial illustration. Its numerical trading display is imagined and must not be used as a quotation of Volvo's market price or daily return."
+      "This report reflects information checked on October 23, 2026. Share prices can change during a session, and staffing plans remain subject to implementation. The opening image is an AI-generated editorial illustration. Its numerical trading display is imagined and must not be used as a quotation of Volvo's market price or daily return."
     ],
     "references": [
       {
@@ -220,7 +220,7 @@ export const newsOct23BatchArticles: Article[] = [
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-10-23",
-    "lastUpdated": "2026-10-23",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "6 min read",
@@ -259,7 +259,7 @@ export const newsOct23BatchArticles: Article[] = [
       "The struggle is therefore about both material conditions and the institutions through which complaints can be investigated. Demands for services and demands for civil liberties are not mutually exclusive. A fair account can report both the state's declared responsibility to enforce law and citizens' demand that officials be accountable, while requiring evidence for claims made by either side.",
       "## What can be concluded now?",
       "The reporting reviewed through October 23 confirms unrest in the Tunis area and southern towns, contested accounts of deaths and a wider mobilization over governance and living conditions. It does not establish a definitive cause of death in each case, a complete arrest or injury tally, or an inevitable political outcome. Those limits are part of the story, not blanks to fill with speculation.",
-      "For historical context about the region, PRESDA's separate feature on [Carthage and Tunisia's ancient past](/articles/carthage-hannibal-punic-wars-tunisia-history/) is available as background, not an explanation of contemporary events. The approved hero accompanying this report is an AI-generated editorial illustration. Its crowd, placards and setting must not be treated as photographic evidence of the October protests or of any participant's presence."
+      "For historical context about the region, PRESDA's separate feature on [Carthage and Tunisia's ancient past](/articles/carthage-hannibal-punic-wars-tunisia-history/) is available as background, not an explanation of contemporary events. The opening image accompanying this report is an AI-generated editorial illustration. Its crowd, placards and setting must not be treated as photographic evidence of the October protests or of any participant's presence."
     ],
     "references": [
       {
