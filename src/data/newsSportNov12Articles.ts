@@ -150,37 +150,36 @@ export const newsSportNov12Articles: Article[] = [
   {
     "id": "439",
     "slug": "daniel-naroditsky-death-medical-examiner-chess-legacy",
-    "title": "DANIEL NARODITSKY: WHAT THE MEDICAL EXAMINER FOUND",
-    "seoTitle": "Daniel Naroditsky’s Death: Medical Examiner Findings",
-    "metaDescription": "The January 2026 report identified a probable heart rhythm disturbance linked to sarcoidosis and classified the chess grandmaster’s death as accidental.",
-    "excerpt": "The January 2026 report identified a probable heart rhythm disturbance linked to sarcoidosis and classified the chess grandmaster’s death as accidental.",
+    "title": "Daniel Naroditsky’s chess legacy and the examiner’s findings",
+    "seoTitle": "Daniel Naroditsky’s chess legacy and the examiner’s findings",
+    "metaDescription": "Daniel Naroditsky taught chess and competed at the highest level. Accounts of the medical examiner’s report explain why the cause of death remains qualified.",
+    "excerpt": "Daniel Naroditsky taught chess and competed at the highest level. Accounts of the medical examiner’s report explain why the cause of death remains qualified.",
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-12",
-    "lastUpdated": "2026-11-12",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/daniel-naroditsky-chess-memorial-ai-illustration.jpg",
     "coverAlt": "AI illustration of an imagined chess-themed memorial for Daniel Naroditsky surrounded by flowers.",
     "headlineHighlights": {
-      "red": "DANIEL NARODITSKY",
-      "gold": "MEDICAL EXAMINER FOUND"
+      "red": "Daniel Naroditsky",
+      "gold": "chess legacy"
     },
     "tags": [
       "DANIEL NARODITSKY",
       "Sport"
     ],
     "content": [
-      "Daniel Naroditsky, the American chess grandmaster known to viewers as Danya, died in Charlotte, North Carolina, in October 2025 at age 29. A medical examiner’s report made public in January 2026 identified a probable cardiac arrhythmia associated with probable cardiac involvement of systemic sarcoidosis. It classified his death as accidental and listed methamphetamine and kratom use as contributing factors. [The Guardian: medical examiner’s report](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)",
-      "## What the medical examiner reviewed",
-      "According to The Guardian, which obtained the report, the examiner drew on imaging after death, toxicology and the circumstances of the case. No autopsy was performed. The imaging showed extensive granulomatous disease in the lungs, a finding the examiner considered strongly suggestive of sarcoidosis. Sarcoidosis involves clusters of inflammatory cells and can affect the heart. The examiner’s use of probable reflects the limits of the available evidence. [The Guardian: medical examiner’s report](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)",
-      "### What contributing factors means in this case",
-      "The report gives the substances a contributing role while identifying the probable rhythm disturbance as the cause. The examiner did not consider the levels independently lethal and found no evidence of overdose, according to the report as described by The Guardian. The accidental classification concerns the manner of death. The probable arrhythmia concerns its medical cause. [The Guardian: medical examiner’s report](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)",
-      "## The grandmaster who taught people how to think",
+      "Daniel Naroditsky, the American grandmaster many chess viewers knew as Danya, died in Charlotte, North Carolina, in October 2025. He was 29. Two public records capture different sides of his career. One lists his results against other players. The other, a tribute from the International Chess Federation, recalls his work with students. [FIDE: Daniel Naroditsky, 1995–2025](https://www.fide.com/daniel-naroditsky-1995-2025/) [Associated Press: Naroditsky’s competitive and teaching career](https://apnews.com/article/755ccf6ebc0b6c69d1bd9fa5d8c81516)",
+      "## The player and the teacher",
       "Naroditsky won the under-12 World Youth Championship in 2007 and went on to become a grandmaster, author and coach. He taught at the Charlotte Chess Center and reached a wider audience through online lessons and live commentary. His teaching made the reasoning behind a move accessible. Viewers could follow how a strong player compared candidate moves, noticed a threat and adjusted a plan. [FIDE: Daniel Naroditsky, 1995–2025](https://www.fide.com/daniel-naroditsky-1995-2025/)",
-      "## A competitive career alongside the lessons",
-      "Naroditsky continued playing at a high level while teaching and broadcasting. He won the U.S. National Blitz Championship in August 2025. Blitz rewards quick decisions under a severe time limit, and his lessons offered viewers a chance to see the thinking that goes into those decisions. His work at the board and away from it helps explain the breadth of the tributes from players and students. [Associated Press: Naroditsky’s competitive and teaching career](https://apnews.com/article/755ccf6ebc0b6c69d1bd9fa5d8c81516)",
+      "US Chess lists Naroditsky first in the blitz standings at the 2025 U.S. Open with 14 points. A results sheet records the outcome of a game. In a lesson, he could stop at a position and show why a tempting move failed. That explanation was available to learners who could never have kept up with him over the board. [US Chess, 2025 U.S. Open blitz standings](https://uschess.org/results/2025/usopen/?page=STANDINGS&xsection=blitz) [FIDE: Daniel Naroditsky, 1995–2025](https://www.fide.com/daniel-naroditsky-1995-2025/)",
+      "## What the examiner concluded",
+      "In January 2026, The Guardian and Chess.com reported that the medical examiner had classified the death as accidental. That classification describes the manner of death. The medical explanation carries two qualifications. [The Guardian: medical examiner’s report](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report) [Chess.com, account of the medical examiner’s findings](https://www.chess.com/news/view/report-reveals-daniel-naroditsky-probable-cause-of-death)",
+      "In the conclusion reproduced by ChessBase, the examiner considered a heart rhythm disturbance probable. The examiner also considered it probable that systemic sarcoidosis had affected the heart. The report listed other contributing factors separately. Its wording does not establish either medical finding with certainty. [ChessBase, excerpts from the examiner’s conclusion](https://en.chessbase.com/post/medical-verdict-naroditsky-cause-of-death)",
+      "The Guardian reported that the examiner used postmortem imaging, toxicology and the circumstances of the death. No autopsy was performed. This account draws on published reporting and excerpts. The memorial illustration is an imagined scene generated with AI. [The Guardian: medical examiner’s report](https://www.theguardian.com/sport/2026/jan/22/daniel-naroditsky-cause-of-death-accidental-report)",
       "Related reading · [Mikhail Tal’s chess legacy](/articles/mikhail-tal-magician-riga-90th-birth-anniversary/)."
     ],
     "references": [
@@ -195,25 +194,24 @@ export const newsSportNov12Articles: Article[] = [
       {
         "name": "Associated Press: Naroditsky’s competitive and teaching career",
         "url": "https://apnews.com/article/755ccf6ebc0b6c69d1bd9fa5d8c81516"
+      },
+      {
+        "name": "ChessBase, excerpts from the examiner’s conclusion",
+        "url": "https://en.chessbase.com/post/medical-verdict-naroditsky-cause-of-death"
+      },
+      {
+        "name": "Chess.com, account of the medical examiner’s findings",
+        "url": "https://www.chess.com/news/view/report-reveals-daniel-naroditsky-probable-cause-of-death"
+      },
+      {
+        "name": "US Chess, 2025 U.S. Open blitz standings",
+        "url": "https://uschess.org/results/2025/usopen/?page=STANDINGS&xsection=blitz"
       }
     ],
     "relatedSlugs": [
       "mikhail-tal-magician-riga-90th-birth-anniversary"
     ],
-    "faq": [
-      {
-        "question": "Was an autopsy performed?",
-        "answer": "No. The medical examiner used postmortem imaging, toxicology and the circumstances of the death."
-      },
-      {
-        "question": "How was his death classified?",
-        "answer": "The medical examiner ruled it accidental and identified a probable cardiac arrhythmia linked to sarcoidosis."
-      },
-      {
-        "question": "What was Naroditsky known for in chess?",
-        "answer": "He was a grandmaster, youth world champion, coach, author, commentator and online chess educator."
-      }
-    ],
+    "faq": [],
     "readingTime": "2 min read"
   }
 ];
