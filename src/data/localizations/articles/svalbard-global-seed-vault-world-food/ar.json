@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/svalbard-global-seed-vault-world-food.jpg",
     "alt": "رسم تحريري لمدخل قبو سفالبارد العالمي للبذور وسط منظر قطبي",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "في جبل قرب لونغييربين، تحتفظ النرويج بصناديق محكمة الإغلاق يمكن أن تعيد جزءاً من مجموعة زراعية فُقدت. افتُتح قبو سفالبارد العالمي للبذور في 26 فبراير 2008 لحفظ عينات مكررة من بنوك جينات عاملة. وإذا تضرر المخزون الأصلي أو تعذر الوصول إليه، تبقى نسخة يمكن للجهة التي جمعتها وصانتها استعادتها. وفي 14 أكتوبر 2026 أفادت منظمة الأغذية والزراعة بأن 21 مؤسسة أودعت 16,676 عينة، إضافة إلى أكثر من 1.4 مليون عينة محفوظة بالفعل. ويحصي الرقم العينات. ولحساب الأنواع النباتية أو البذور المفردة يلزم مقياس آخر. [المصدر · www.seedvault.no (1)](https://www.seedvault.no/about/the-facility/) [المصدر · www.fao.org](https://www.fao.org/plant-treaty/news/news-detail/global-cooperation-brings-more-crop-diversity-to-the-svalbard-global-seed-vault/)"
+      "text": "في جبل قرب لونغييربين، تحتفظ النرويج بصناديق محكمة الإغلاق يمكن أن تعيد جزءاً من مجموعة زراعية فُقدت. افتُتح قبو سفالبارد العالمي للبذور في 26 فبراير 2008 لحفظ عينات مكررة من بنوك جينات عاملة. وإذا تضرر المخزون الأصلي أو تعذر الوصول إليه، تبقى نسخة يمكن للجهة التي جمعتها وصانتها استعادتها. وفي 14 أكتوبر 2026 أفادت منظمة الأغذية والزراعة بأن 21 مؤسسة أودعت 16,676 عينة، إضافة إلى أكثر من 1.4 مليون عينة محفوظة بالفعل. ويحصي الرقم العينات. ولحساب الأنواع النباتية أو البذور المفردة يلزم مقياس آخر. [المصدر · www.seedvault.no (1)](https://www.seedvault.no/about/the-facility/) [FAO · تقرير عن إيداع البذور](https://www.fao.org/plant-treaty/news/news-detail/global-cooperation-brings-more-crop-diversity-to-the-svalbard-global-seed-vault/)"
     },
     {
       "type": "heading",
@@ -98,7 +98,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يحتفظ المودعون بالتحكم في صناديقهم. ويُعرف النظام باسم «الصندوق الأسود»، إذ تُحفظ الشحنة باسم المؤسسة التي تستطيع أن تطلب إعادتها. أنشأت النرويج القبو وموّلته، ويشارك مركز نوردجن والصندوق العالمي لتنوع المحاصيل في تشغيله. وتظل السيطرة على العينات لدى جهات الإيداع. وإذا احتاج مربّي نباتات إلى مادة وراثية، فإنه يتواصل عادة مع البنك الأصلي عبر القنوات المعتادة. فالقبو منشأة حفظ لنسخ احتياطية. [المصدر · www.seedvault.no (2)](https://www.seedvault.no/about/purpose-operations-and-organisation/) [المصدر · www.seedvault.no (3)](https://www.seedvault.no/about/the-seeds/) [المصدر · www.croptrust.org](https://www.croptrust.org/what-we-do/programs/svalbard-global-seed-vault/faqs/)"
+      "text": "يحتفظ المودعون بالتحكم في صناديقهم. ويُعرف النظام باسم «الصندوق الأسود»، إذ تُحفظ الشحنة باسم المؤسسة التي تستطيع أن تطلب إعادتها. أنشأت النرويج القبو وموّلته، ويشارك مركز نوردجن والصندوق العالمي لتنوع المحاصيل في تشغيله. وتظل السيطرة على العينات لدى جهات الإيداع. وإذا احتاج مربّي نباتات إلى مادة وراثية، فإنه يتواصل عادة مع البنك الأصلي عبر القنوات المعتادة. فالقبو منشأة حفظ لنسخ احتياطية. [المصدر · www.seedvault.no (2)](https://www.seedvault.no/about/purpose-operations-and-organisation/) [المصدر · www.seedvault.no (3)](https://www.seedvault.no/about/the-seeds/) [Crop Trust · أسئلة وأجوبة عن قبو البذور](https://www.croptrust.org/what-we-do/programs/svalbard-global-seed-vault/faqs/)"
     },
     {
       "type": "heading",
@@ -122,7 +122,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يتلاءم القبو مع البذور التي تتحمل التجفيف والتخزين في البرد. وتُكثّر بعض المحاصيل بالعُقل أو الدرنات، وهناك بذور لا تتحمل التجفيف أو التجميد بالطريقة المعتادة. وتستخدم بنوك الجينات المجموعات الحقلية وزراعة الأنسجة والحفظ بالتبريد الشديد، ولكل طريقة متطلباتها من المساحة والمعدات والمهارات. ويشمل النظام الأوسع أيضاً النباتات التي يواصل المزارعون زراعتها وانتقاءها. [المصدر · www.seedvault.no (3)](https://www.seedvault.no/about/the-seeds/) [المصدر · www.croptrust.org](https://www.croptrust.org/what-we-do/programs/svalbard-global-seed-vault/faqs/)"
+      "text": "يتلاءم القبو مع البذور التي تتحمل التجفيف والتخزين في البرد. وتُكثّر بعض المحاصيل بالعُقل أو الدرنات، وهناك بذور لا تتحمل التجفيف أو التجميد بالطريقة المعتادة. وتستخدم بنوك الجينات المجموعات الحقلية وزراعة الأنسجة والحفظ بالتبريد الشديد، ولكل طريقة متطلباتها من المساحة والمعدات والمهارات. ويشمل النظام الأوسع أيضاً النباتات التي يواصل المزارعون زراعتها وانتقاءها. [المصدر · www.seedvault.no (3)](https://www.seedvault.no/about/the-seeds/) [Crop Trust · أسئلة وأجوبة عن قبو البذور](https://www.croptrust.org/what-we-do/programs/svalbard-global-seed-vault/faqs/)"
     },
     {
       "type": "paragraph",
@@ -134,7 +134,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يصف تقرير منظمة الأغذية والزراعة في أكتوبر عملية إيداع محددة. وقد تودع مؤسسات مختلفة نسخاً من مواد محفوظة بالفعل، وقد تعيد مؤسسة شحنة بعد إكثار البذور. وهذه إجراءات عادية. وتعني زيادة العينات أن مواد أكثر يمكن استعادتها إذا تضررت مجموعاتها الأصلية. أما تمثيل كل محصول والتنوع في حقول المزارعين فيحتاجان إلى بيانات أخرى. [المصدر · www.fao.org](https://www.fao.org/plant-treaty/news/news-detail/global-cooperation-brings-more-crop-diversity-to-the-svalbard-global-seed-vault/)"
+      "text": "يصف تقرير منظمة الأغذية والزراعة في أكتوبر عملية إيداع محددة. وقد تودع مؤسسات مختلفة نسخاً من مواد محفوظة بالفعل، وقد تعيد مؤسسة شحنة بعد إكثار البذور. وهذه إجراءات عادية. وتعني زيادة العينات أن مواد أكثر يمكن استعادتها إذا تضررت مجموعاتها الأصلية. أما تمثيل كل محصول والتنوع في حقول المزارعين فيحتاجان إلى بيانات أخرى. [FAO · تقرير عن إيداع البذور](https://www.fao.org/plant-treaty/news/news-detail/global-cooperation-brings-more-crop-diversity-to-the-svalbard-global-seed-vault/)"
     },
     {
       "type": "paragraph",
@@ -155,7 +155,7 @@
       "url": "https://www.seedvault.no/about/the-seeds/"
     },
     {
-      "label": "المصدر · www.fao.org",
+      "label": "FAO · تقرير عن إيداع البذور",
       "url": "https://www.fao.org/plant-treaty/news/news-detail/global-cooperation-brings-more-crop-diversity-to-the-svalbard-global-seed-vault/"
     },
     {
@@ -167,7 +167,7 @@
       "url": "https://www.seedvault.no/about/history/"
     },
     {
-      "label": "المصدر · www.croptrust.org",
+      "label": "Crop Trust · أسئلة وأجوبة عن قبو البذور",
       "url": "https://www.croptrust.org/what-we-do/programs/svalbard-global-seed-vault/faqs/"
     }
   ],

@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-10",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ten-venomous-snakes-ld50-toxicity-human-danger.jpg",
     "alt": "Composition assistée par IA de plusieurs serpents dans un décor boisé",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Quel serpent est le plus venimeux ? Tout dépend de la mesure. Le venin du taïpan du désert est extrêmement puissant dans les tests sur souris, sans que l’espèce cause pour autant le plus de décès humains. Cet article présente dix serpents venimeux et une série historique de mesures DL50 réellement comparables. Ce n’est pas un classement mondial définitif : l’étude n’a pas testé toutes les espèces et la létalité au laboratoire diffère du risque encouru par une personne. [Source · australian.museum (1)](https://australian.museum/learn/animals/reptiles/inland-taipan/) [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+      "text": "Quel serpent est le plus venimeux ? Tout dépend de la mesure. Le venin du taïpan du désert est extrêmement puissant dans les tests sur souris, sans que l’espèce cause pour autant le plus de décès humains. Cet article présente dix serpents venimeux et une série historique de mesures DL50 réellement comparables. Ce n’est pas un classement mondial définitif : l’étude n’a pas testé toutes les espèces et la létalité au laboratoire diffère du risque encouru par une personne. [Source · australian.museum (1)](https://australian.museum/learn/animals/reptiles/inland-taipan/) [Broad, Sutherland & Coulter · Étude comparative de 1979, tableau 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
     },
     {
       "type": "heading",
@@ -44,11 +44,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La DL50 est la dose censée tuer la moitié d’une population expérimentale dans des conditions définies. Plus elle est faible, plus la puissance létale est élevée dans cet essai. L’étude de Broad, Sutherland et Coulter de 1979 utilisait des injections sous-cutanées chez des souris de 18 à 21 grammes. Le tableau reprend uniquement la colonne en solution saline, en milligrammes par kilogramme de souris. Il ne mélange ni voie intraveineuse, ni diluants, ni études différentes. Ce sont des estimations historiques, pas des doses létales humaines. [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+      "text": "La DL50 est la dose censée tuer la moitié d’une population expérimentale dans des conditions définies. Plus elle est faible, plus la puissance létale est élevée dans cet essai. L’étude de Broad, Sutherland et Coulter de 1979 utilisait des injections sous-cutanées chez des souris de 18 à 21 grammes. Le tableau reprend uniquement la colonne en solution saline, en milligrammes par kilogramme de souris. Il ne mélange ni voie intraveineuse, ni diluants, ni études différentes. Ce sont des estimations historiques, pas des doses létales humaines. [Broad, Sutherland & Coulter · Étude comparative de 1979, tableau 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
     },
     {
       "type": "paragraph",
-      "text": "Dans cette même étude, l’ajout d’albumine bovine modifiait certaines estimations : 0,025 mg/kg en solution saline contre 0,010 avec albumine pour le taïpan du désert. Cela montre pourquoi un chiffre isolé exige son protocole. Échantillonnage, composition du venin, modèle animal et incertitude statistique comptent aussi. L’article donne des limites de confiance ; nos valeurs centrales arrondies facilitent la lecture, sans établir une toxicité immuable pour chaque animal. [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+      "text": "Dans cette même étude, l’ajout d’albumine bovine modifiait certaines estimations : 0,025 mg/kg en solution saline contre 0,010 avec albumine pour le taïpan du désert. Cela montre pourquoi un chiffre isolé exige son protocole. Échantillonnage, composition du venin, modèle animal et incertitude statistique comptent aussi. L’article donne des limites de confiance ; nos valeurs centrales arrondies facilitent la lecture, sans établir une toxicité immuable pour chaque animal. [Broad, Sutherland & Coulter · Étude comparative de 1979, tableau 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
     },
     {
       "type": "heading",
@@ -143,7 +143,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le tableau de 1979 nomme l’échantillon Enhydrina schistosa et donne 0,164 mg/kg en solution saline. Conserver ce libellé est plus rigoureux que d’appliquer une mesure ancienne à tous les serpents marins ou à un groupe taxonomique moderne. Il s’agit d’une préparation testée. Les serpents marins ne constituent pas une espèce unique et ne partagent pas nécessairement la même toxicité. [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+      "text": "Le tableau de 1979 nomme l’échantillon Enhydrina schistosa et donne 0,164 mg/kg en solution saline. Conserver ce libellé est plus rigoureux que d’appliquer une mesure ancienne à tous les serpents marins ou à un groupe taxonomique moderne. Il s’agit d’une préparation testée. Les serpents marins ne constituent pas une espèce unique et ne partagent pas nécessairement la même toxicité. [Broad, Sutherland & Coulter · Étude comparative de 1979, tableau 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
     },
     {
       "type": "subheading",
@@ -159,7 +159,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’échantillon historique de Naja naja donne 0,565 mg/kg avec le même protocole salin. Les recommandations de l’OMS citent ce cobra parmi les serpents d’importance médicale en Asie du Sud. Une DL50 supérieure à celle du taïpan ne rend pas sa morsure sûre. L’exposition humaine et l’accès aux soins ne se lisent pas dans ce rapport expérimental. [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [Source · iris.who.int](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1)"
+      "text": "L’échantillon historique de Naja naja donne 0,565 mg/kg avec le même protocole salin. Les recommandations de l’OMS citent ce cobra parmi les serpents d’importance médicale en Asie du Sud. Une DL50 supérieure à celle du taïpan ne rend pas sa morsure sûre. L’exposition humaine et l’accès aux soins ne se lisent pas dans ce rapport expérimental. [Broad, Sutherland & Coulter · Étude comparative de 1979, tableau 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [OMS · Recommandations régionales sur les morsures de serpent](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1)"
     },
     {
       "type": "subheading",
@@ -167,7 +167,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’étude donne 1,80 mg/kg pour Ophiophagus hannah en solution saline. Une révision de 2024 a reconnu quatre espèces de cobras royaux, limitant la généralisation des résultats anciens. Une valeur établie selon une définition plus large ne doit pas être attribuée aux quatre comme si chacune avait été testée. La taxonomie fait partie de la preuve. [Source · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [Source · research.bangor.ac.uk](https://research.bangor.ac.uk/en/publications/taxonomic-revision-of-the-king-cobra-ophiophagus-hannah-cantor-18/)"
+      "text": "L’étude donne 1,80 mg/kg pour Ophiophagus hannah en solution saline. Une révision de 2024 a reconnu quatre espèces de cobras royaux, limitant la généralisation des résultats anciens. Une valeur établie selon une définition plus large ne doit pas être attribuée aux quatre comme si chacune avait été testée. La taxonomie fait partie de la preuve. [Broad, Sutherland & Coulter · Étude comparative de 1979, tableau 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [Université de Bangor · Révision taxonomique du cobra royal en 2024](https://research.bangor.ac.uk/en/publications/taxonomic-revision-of-the-king-cobra-ophiophagus-hannah-cantor-18/)"
     },
     {
       "type": "subheading",
@@ -183,7 +183,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Crotalus adamanteus est un grand crotale venimeux du sud-est des États-Unis. Le Musée de Floride décrit ses morsures comme très dangereuses pour les personnes et les animaux domestiques. La valeur historique de 11,4 mg/kg dépasse largement celle du taïpan dans cet essai, sans le rendre inoffensif. Ces dix entrées sont donc une sélection explicative, pas les dix premières places d’un palmarès universel. [Source · www.floridamuseum.ufl.edu](https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-diamond-backed-rattlesnake/)"
+      "text": "Crotalus adamanteus est un grand crotale venimeux du sud-est des États-Unis. Le Musée de Floride décrit ses morsures comme très dangereuses pour les personnes et les animaux domestiques. La valeur historique de 11,4 mg/kg dépasse largement celle du taïpan dans cet essai, sans le rendre inoffensif. Ces dix entrées sont donc une sélection explicative, pas les dix premières places d’un palmarès universel. [Florida Museum · Crotale diamantin de l’Est](https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-diamond-backed-rattlesnake/)"
     },
     {
       "type": "heading",
@@ -191,11 +191,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Les venins sont des mélanges dont les composants peuvent affecter les nerfs, la coagulation, les muscles et d’autres tissus. Dose injectée, localisation, délai de soins, antivenins adaptés et soins de soutien influencent l’issue. L’OMS estime environ 5,4 millions de morsures annuelles, dont 1,8 à 2,7 millions d’envenimations et 81 410 à 137 880 décès. Ces estimations mondiales comportent une incertitude et ne constituent pas un décompte par espèce. Prévention et accès aux soins importent davantage qu’un champion de laboratoire. [Source · iris.who.int](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
+      "text": "Les venins sont des mélanges dont les composants peuvent affecter les nerfs, la coagulation, les muscles et d’autres tissus. Dose injectée, localisation, délai de soins, antivenins adaptés et soins de soutien influencent l’issue. L’OMS estime environ 5,4 millions de morsures annuelles, dont 1,8 à 2,7 millions d’envenimations et 81 410 à 137 880 décès. Ces estimations mondiales comportent une incertitude et ne constituent pas un décompte par espèce. Prévention et accès aux soins importent davantage qu’un champion de laboratoire. [OMS · Recommandations régionales sur les morsures de serpent](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1) [OMS · Fiche sur l’envenimation par morsure de serpent](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
     },
     {
       "type": "paragraph",
-      "text": "Une morsure potentiellement venimeuse demande une évaluation professionnelle urgente. Ne poursuivez pas un serpent pour l’identifier ou le classer. Ce dossier explique la toxicologie et la biodiversité ; il ne remplace ni une clé d’identification ni les consignes d’urgence locales. L’illustration rassemble des serpents imaginés : elle ne permet pas d’identifier un animal réel ou d’affirmer leur coexistence. [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
+      "text": "Une morsure potentiellement venimeuse demande une évaluation professionnelle urgente. Ne poursuivez pas un serpent pour l’identifier ou le classer. Ce dossier explique la toxicologie et la biodiversité ; il ne remplace ni une clé d’identification ni les consignes d’urgence locales. L’illustration rassemble des serpents imaginés : elle ne permet pas d’identifier un animal réel ou d’affirmer leur coexistence. [OMS · Fiche sur l’envenimation par morsure de serpent](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
     },
     {
       "type": "paragraph",
@@ -208,7 +208,7 @@
       "url": "https://australian.museum/learn/animals/reptiles/inland-taipan/"
     },
     {
-      "label": "Source · www.kingsnake.com",
+      "label": "Broad, Sutherland & Coulter · Étude comparative de 1979, tableau 1",
       "url": "https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf"
     },
     {
@@ -228,11 +228,11 @@
       "url": "https://australian.museum/learn/animals/reptiles/common-death-adder/"
     },
     {
-      "label": "Source · iris.who.int",
+      "label": "OMS · Recommandations régionales sur les morsures de serpent",
       "url": "https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1"
     },
     {
-      "label": "Source · research.bangor.ac.uk",
+      "label": "Université de Bangor · Révision taxonomique du cobra royal en 2024",
       "url": "https://research.bangor.ac.uk/en/publications/taxonomic-revision-of-the-king-cobra-ophiophagus-hannah-cantor-18/"
     },
     {
@@ -240,11 +240,11 @@
       "url": "https://australian.museum/learn/animals/reptiles/mulga-snake/"
     },
     {
-      "label": "Source · www.floridamuseum.ufl.edu",
+      "label": "Florida Museum · Crotale diamantin de l’Est",
       "url": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-diamond-backed-rattlesnake/"
     },
     {
-      "label": "Source · www.who.int",
+      "label": "OMS · Fiche sur l’envenimation par morsure de serpent",
       "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming"
     }
   ],

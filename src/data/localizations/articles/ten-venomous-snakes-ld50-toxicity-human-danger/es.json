@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-10",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ten-venomous-snakes-ld50-toxicity-human-danger.jpg",
     "alt": "Composición asistida por IA de varias serpientes en un entorno boscoso",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "¿Cuál es la serpiente más venenosa? Depende de qué se mida. El taipán del interior posee un veneno extraordinariamente potente en ensayos con ratones, pero eso no lo convierte en la especie que más muertes humanas causa. Aquí examinamos diez serpientes y una serie histórica de mediciones DL50 realmente comparables. No es una clasificación mundial definitiva: el estudio no incluyó todas las especies y la letalidad experimental difiere del riesgo para una persona. [Fuente · australian.museum (1)](https://australian.museum/learn/animals/reptiles/inland-taipan/) [Fuente · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+      "text": "¿Cuál es la serpiente más venenosa? Depende de qué se mida. El taipán del interior posee un veneno extraordinariamente potente en ensayos con ratones, pero eso no lo convierte en la especie que más muertes humanas causa. Aquí examinamos diez serpientes y una serie histórica de mediciones DL50 realmente comparables. No es una clasificación mundial definitiva: el estudio no incluyó todas las especies y la letalidad experimental difiere del riesgo para una persona. [Fuente · australian.museum (1)](https://australian.museum/learn/animals/reptiles/inland-taipan/) [Broad, Sutherland & Coulter · Estudio comparativo de 1979, tabla 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
     },
     {
       "type": "heading",
@@ -44,11 +44,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La DL50 es la dosis que se espera mate a la mitad de una población experimental en condiciones definidas. Una cifra menor indica mayor potencia letal en ese ensayo. Broad, Sutherland y Coulter estudiaron en 1979 inyecciones subcutáneas en ratones de 18–21 gramos. La tabla utiliza solo su columna de dilución salina, en miligramos por kilogramo de ratón. No mezcla resultados intravenosos, diluyentes o estudios diferentes. Son estimaciones experimentales históricas, no dosis letales humanas. [Fuente · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+      "text": "La DL50 es la dosis que se espera mate a la mitad de una población experimental en condiciones definidas. Una cifra menor indica mayor potencia letal en ese ensayo. Broad, Sutherland y Coulter estudiaron en 1979 inyecciones subcutáneas en ratones de 18–21 gramos. La tabla utiliza solo su columna de dilución salina, en miligramos por kilogramo de ratón. No mezcla resultados intravenosos, diluyentes o estudios diferentes. Son estimaciones experimentales históricas, no dosis letales humanas. [Broad, Sutherland & Coulter · Estudio comparativo de 1979, tabla 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
     },
     {
       "type": "paragraph",
-      "text": "Incluso en el mismo estudio, añadir albúmina bovina modificaba algunas estimaciones: el taipán del interior daba 0,025 mg/kg en solución salina y 0,010 con albúmina. Es una demostración de por qué una cifra aislada necesita su protocolo. También importan la muestra, la composición del veneno, el modelo animal y la incertidumbre. El artículo publica límites de confianza; los valores centrales de esta tabla facilitan la lectura, no prometen toxicidad constante en cada ejemplar. [Fuente · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+      "text": "Incluso en el mismo estudio, añadir albúmina bovina modificaba algunas estimaciones: el taipán del interior daba 0,025 mg/kg en solución salina y 0,010 con albúmina. Es una demostración de por qué una cifra aislada necesita su protocolo. También importan la muestra, la composición del veneno, el modelo animal y la incertidumbre. El artículo publica límites de confianza; los valores centrales de esta tabla facilitan la lectura, no prometen toxicidad constante en cada ejemplar. [Broad, Sutherland & Coulter · Estudio comparativo de 1979, tabla 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
     },
     {
       "type": "heading",
@@ -143,7 +143,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La tabla de 1979 identifica la muestra como Enhydrina schistosa y registra 0,164 mg/kg en solución salina. Conservar la etiqueta original es más riguroso que aplicar una muestra antigua a todas las serpientes marinas o a un grupo taxonómico moderno. Es una preparación concreta, no una toxicidad común a todas las especies marinas. [Fuente · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
+      "text": "La tabla de 1979 identifica la muestra como Enhydrina schistosa y registra 0,164 mg/kg en solución salina. Conservar la etiqueta original es más riguroso que aplicar una muestra antigua a todas las serpientes marinas o a un grupo taxonómico moderno. Es una preparación concreta, no una toxicidad común a todas las especies marinas. [Broad, Sutherland & Coulter · Estudio comparativo de 1979, tabla 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf)"
     },
     {
       "type": "subheading",
@@ -159,7 +159,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La muestra histórica de Naja naja dio 0,565 mg/kg con el mismo protocolo salino. La OMS la incluye entre las serpientes de importancia médica del sur de Asia. Una DL50 mayor que la del taipán no vuelve segura su mordedura. La exposición y el acceso a tratamiento no pueden deducirse de esa proporción. [Fuente · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [Fuente · iris.who.int](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1)"
+      "text": "La muestra histórica de Naja naja dio 0,565 mg/kg con el mismo protocolo salino. La OMS la incluye entre las serpientes de importancia médica del sur de Asia. Una DL50 mayor que la del taipán no vuelve segura su mordedura. La exposición y el acceso a tratamiento no pueden deducirse de esa proporción. [Broad, Sutherland & Coulter · Estudio comparativo de 1979, tabla 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [OMS · Directrices regionales sobre mordeduras de serpiente](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1)"
     },
     {
       "type": "subheading",
@@ -167,7 +167,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El estudio registra Ophiophagus hannah con 1,80 mg/kg en solución salina. Una revisión taxonómica de 2024 reconoció cuatro especies de cobras reales, limitando la generalización de resultados antiguos. No debe atribuirse una cifra obtenida con una definición amplia a las cuatro como si todas hubieran sido ensayadas. La taxonomía forma parte de la evidencia. [Fuente · www.kingsnake.com](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [Fuente · research.bangor.ac.uk](https://research.bangor.ac.uk/en/publications/taxonomic-revision-of-the-king-cobra-ophiophagus-hannah-cantor-18/)"
+      "text": "El estudio registra Ophiophagus hannah con 1,80 mg/kg en solución salina. Una revisión taxonómica de 2024 reconoció cuatro especies de cobras reales, limitando la generalización de resultados antiguos. No debe atribuirse una cifra obtenida con una definición amplia a las cuatro como si todas hubieran sido ensayadas. La taxonomía forma parte de la evidencia. [Broad, Sutherland & Coulter · Estudio comparativo de 1979, tabla 1](https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf) [Universidad de Bangor · Revisión taxonómica de la cobra real en 2024](https://research.bangor.ac.uk/en/publications/taxonomic-revision-of-the-king-cobra-ophiophagus-hannah-cantor-18/)"
     },
     {
       "type": "subheading",
@@ -183,7 +183,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Crotalus adamanteus es una gran cascabel venenosa del sureste de Estados Unidos. El Museo de Florida describe mordeduras muy peligrosas para personas y mascotas. Su resultado histórico de 11,4 mg/kg supera ampliamente al del taipán en ese ensayo, pero sigue siendo un animal peligroso. Las diez entradas son una selección explicativa, no las diez primeras posiciones de una liga universal. [Fuente · www.floridamuseum.ufl.edu](https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-diamond-backed-rattlesnake/)"
+      "text": "Crotalus adamanteus es una gran cascabel venenosa del sureste de Estados Unidos. El Museo de Florida describe mordeduras muy peligrosas para personas y mascotas. Su resultado histórico de 11,4 mg/kg supera ampliamente al del taipán en ese ensayo, pero sigue siendo un animal peligroso. Las diez entradas son una selección explicativa, no las diez primeras posiciones de una liga universal. [Florida Museum · Serpiente de cascabel diamante oriental](https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-diamond-backed-rattlesnake/)"
     },
     {
       "type": "heading",
@@ -191,11 +191,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Los venenos son mezclas cuyos componentes pueden afectar nervios, coagulación, músculos y otros tejidos. Influyen la dosis inoculada, el lugar de la mordedura, el retraso asistencial y el acceso a antivenenos y cuidados de apoyo. La OMS estima unos 5,4 millones de mordeduras anuales, con 1,8–2,7 millones de envenenamientos y 81.410–137.880 muertes. Son estimaciones globales con incertidumbre, no un censo por especies. Prevenir encuentros y mejorar la atención importa más que discutir un campeón de laboratorio. [Fuente · iris.who.int](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1) [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
+      "text": "Los venenos son mezclas cuyos componentes pueden afectar nervios, coagulación, músculos y otros tejidos. Influyen la dosis inoculada, el lugar de la mordedura, el retraso asistencial y el acceso a antivenenos y cuidados de apoyo. La OMS estima unos 5,4 millones de mordeduras anuales, con 1,8–2,7 millones de envenenamientos y 81.410–137.880 muertes. Son estimaciones globales con incertidumbre, no un censo por especies. Prevenir encuentros y mejorar la atención importa más que discutir un campeón de laboratorio. [OMS · Directrices regionales sobre mordeduras de serpiente](https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1) [OMS · Ficha sobre envenenamiento por mordedura de serpiente](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
     },
     {
       "type": "paragraph",
-      "text": "Una posible mordedura venenosa requiere valoración profesional urgente. No manipules ni persigas una serpiente para identificarla o clasificarla. Este texto explica toxicología y biodiversidad, no sustituye una guía de identificación o las instrucciones locales de emergencia. La imagen es una composición imaginada: no permite identificar un ejemplar ni deducir que los animales representados convivan. [Fuente · www.who.int](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
+      "text": "Una posible mordedura venenosa requiere valoración profesional urgente. No manipules ni persigas una serpiente para identificarla o clasificarla. Este texto explica toxicología y biodiversidad, no sustituye una guía de identificación o las instrucciones locales de emergencia. La imagen es una composición imaginada: no permite identificar un ejemplar ni deducir que los animales representados convivan. [OMS · Ficha sobre envenenamiento por mordedura de serpiente](https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming)"
     },
     {
       "type": "paragraph",
@@ -208,7 +208,7 @@
       "url": "https://australian.museum/learn/animals/reptiles/inland-taipan/"
     },
     {
-      "label": "Fuente · www.kingsnake.com",
+      "label": "Broad, Sutherland & Coulter · Estudio comparativo de 1979, tabla 1",
       "url": "https://www.kingsnake.com/aho/pdf/menu5/broad1979b.pdf"
     },
     {
@@ -228,11 +228,11 @@
       "url": "https://australian.museum/learn/animals/reptiles/common-death-adder/"
     },
     {
-      "label": "Fuente · iris.who.int",
+      "label": "OMS · Directrices regionales sobre mordeduras de serpiente",
       "url": "https://iris.who.int/bitstream/handle/10665/204464/9789290225300_eng.pdf?sequence=1"
     },
     {
-      "label": "Fuente · research.bangor.ac.uk",
+      "label": "Universidad de Bangor · Revisión taxonómica de la cobra real en 2024",
       "url": "https://research.bangor.ac.uk/en/publications/taxonomic-revision-of-the-king-cobra-ophiophagus-hannah-cantor-18/"
     },
     {
@@ -240,11 +240,11 @@
       "url": "https://australian.museum/learn/animals/reptiles/mulga-snake/"
     },
     {
-      "label": "Fuente · www.floridamuseum.ufl.edu",
+      "label": "Florida Museum · Serpiente de cascabel diamante oriental",
       "url": "https://www.floridamuseum.ufl.edu/florida-snake-id/snake/eastern-diamond-backed-rattlesnake/"
     },
     {
-      "label": "Fuente · www.who.int",
+      "label": "OMS · Ficha sobre envenenamiento por mordedura de serpiente",
       "url": "https://www.who.int/news-room/fact-sheets/detail/snakebite-envenoming"
     }
   ],

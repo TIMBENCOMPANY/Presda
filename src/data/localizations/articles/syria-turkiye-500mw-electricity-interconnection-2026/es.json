@@ -26,7 +26,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-07",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/syria-turkiye-500mw-electricity-interconnection-2026.jpg",
     "alt": "Ilustración generada con IA de trabajadores sirios y turcos junto a una red eléctrica",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Siria y Turquía inauguraron el 6 de diciembre de 2026 una interconexión eléctrica de 500 megavatios entre Birecik y la subestación Alepo (F). Amplía la capacidad de importación, pero no significa una entrega inmediata y continua de 500 MW: el ministro sirio anunció un flujo inicial de 250 MW, con el objetivo de llegar a 500 en dos semanas. [SANA, inauguración de la interconexión eléctrica](https://sana.sy/en/investment/2365108/) [Fuente · enerji.gov.tr](https://enerji.gov.tr/haber-detay?id=31998)"
+      "text": "Siria y Turquía inauguraron el 6 de diciembre de 2026 una interconexión eléctrica de 500 megavatios entre Birecik y la subestación Alepo (F). Amplía la capacidad de importación, pero no significa una entrega inmediata y continua de 500 MW: el ministro sirio anunció un flujo inicial de 250 MW, con el objetivo de llegar a 500 en dos semanas. [SANA, inauguración de la interconexión eléctrica](https://sana.sy/en/investment/2365108/) [Ministerio de Energía de Turquía · Acuerdo de operación de la línea Birecik–Alepo](https://enerji.gov.tr/haber-detay?id=31998)"
     },
     {
       "type": "heading",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El ministerio turco afirmó que la conexión elevó la capacidad conjunta de exportación a Siria a más de 800 MW. Esa cifra incluye varios enlaces y no debe sumarse otra vez a los 500 MW nuevos. También informó de un acuerdo operativo entre TEİAŞ y la compañía siria para una gestión coordinada y segura. [Fuente · enerji.gov.tr](https://enerji.gov.tr/haber-detay?id=31998)"
+      "text": "El ministerio turco afirmó que la conexión elevó la capacidad conjunta de exportación a Siria a más de 800 MW. Esa cifra incluye varios enlaces y no debe sumarse otra vez a los 500 MW nuevos. También informó de un acuerdo operativo entre TEİAŞ y la compañía siria para una gestión coordinada y segura. [Ministerio de Energía de Turquía · Acuerdo de operación de la línea Birecik–Alepo](https://enerji.gov.tr/haber-detay?id=31998)"
     },
     {
       "type": "heading",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El documento técnico de los operadores mediterráneos describe el enlace existente Birecik–Alepo como una línea aérea de corriente alterna de 400 kilovoltios. La tensión y la potencia transferida son magnitudes distintas. Ninguna representa energía acumulada, que se mide en megavatios-hora o kilovatios-hora. [Fuente · mediterranean-electricity-interconnection-perspective-2025.med-tso.org](https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf)"
+      "text": "El documento técnico de los operadores mediterráneos describe el enlace existente Birecik–Alepo como una línea aérea de corriente alterna de 400 kilovoltios. La tensión y la potencia transferida son magnitudes distintas. Ninguna representa energía acumulada, que se mide en megavatios-hora o kilovatios-hora. [Med-TSO · Planificación de la interconexión eléctrica entre Siria y Turquía](https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf)"
     },
     {
       "type": "subheading",
@@ -136,11 +136,11 @@
       "url": "https://sana.sy/en/investment/2365108/"
     },
     {
-      "label": "Fuente · enerji.gov.tr",
+      "label": "Ministerio de Energía de Turquía · Acuerdo de operación de la línea Birecik–Alepo",
       "url": "https://enerji.gov.tr/haber-detay?id=31998"
     },
     {
-      "label": "Fuente · mediterranean-electricity-interconnection-perspective-2025.med-tso.org",
+      "label": "Med-TSO · Planificación de la interconexión eléctrica entre Siria y Turquía",
       "url": "https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf"
     },
     {
@@ -152,7 +152,7 @@
       "url": "https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion"
     },
     {
-      "label": "Fuente · www.aa.com.tr",
+      "label": "Anadolu · Puesta en servicio y capacidad total de exportación",
       "url": "https://www.aa.com.tr/en/energy/electricity/turkiye-commissions-500-mw-power-line-to-syria-tripling-export-capacity/61408"
     }
   ],

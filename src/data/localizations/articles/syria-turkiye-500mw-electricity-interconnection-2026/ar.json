@@ -26,7 +26,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-07",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/syria-turkiye-500mw-electricity-interconnection-2026.jpg",
     "alt": "رسم مولد بالذكاء الاصطناعي لعمال سوريين وأتراك بجوار شبكة كهرباء عابرة للحدود",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "دشنت سوريا وتركيا في 6 ديسمبر 2026 مشروعا للربط الكهربائي بقدرة 500 ميغاواط بين بيرجيك ومحطة حلب إف. يوسع المشروع مسار استيراد الكهرباء إلى سوريا، لكن القدرة المعلنة لا تعني وصول 500 ميغاواط بصورة فورية ومستمرة. وقال وزير الطاقة السوري إن الاستجرار بدأ عند 250 ميغاواط مع استهداف بلوغ 500 خلال أسبوعين. [سانا، تدشين مشروع الربط الكهربائي](https://sana.sy/en/investment/2365108/) [المصدر · enerji.gov.tr](https://enerji.gov.tr/haber-detay?id=31998)"
+      "text": "دشنت سوريا وتركيا في 6 ديسمبر 2026 مشروعا للربط الكهربائي بقدرة 500 ميغاواط بين بيرجيك ومحطة حلب إف. يوسع المشروع مسار استيراد الكهرباء إلى سوريا، لكن القدرة المعلنة لا تعني وصول 500 ميغاواط بصورة فورية ومستمرة. وقال وزير الطاقة السوري إن الاستجرار بدأ عند 250 ميغاواط مع استهداف بلوغ 500 خلال أسبوعين. [سانا، تدشين مشروع الربط الكهربائي](https://sana.sy/en/investment/2365108/) [وزارة الطاقة التركية · اتفاق تشغيل خط بيره جك–حلب](https://enerji.gov.tr/haber-detay?id=31998)"
     },
     {
       "type": "heading",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قالت وزارة الطاقة التركية إن الخط رفع إجمالي قدرة تصدير الكهرباء إلى سوريا عبر الروابط المختلفة إلى أكثر من 800 ميغاواط. ويشمل الرقم الأوسع الخط الجديد، فلا تضاف إليه قدرته مرة أخرى. وأعلنت اتفاق تشغيل بين شركة نقل الكهرباء التركية TEİAŞ والشركة السورية لتنظيم التشغيل الآمن والمنسق. [المصدر · enerji.gov.tr](https://enerji.gov.tr/haber-detay?id=31998)"
+      "text": "قالت وزارة الطاقة التركية إن الخط رفع إجمالي قدرة تصدير الكهرباء إلى سوريا عبر الروابط المختلفة إلى أكثر من 800 ميغاواط. ويشمل الرقم الأوسع الخط الجديد، فلا تضاف إليه قدرته مرة أخرى. وأعلنت اتفاق تشغيل بين شركة نقل الكهرباء التركية TEİAŞ والشركة السورية لتنظيم التشغيل الآمن والمنسق. [وزارة الطاقة التركية · اتفاق تشغيل خط بيره جك–حلب](https://enerji.gov.tr/haber-detay?id=31998)"
     },
     {
       "type": "heading",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يصف مستند التخطيط الفني لمشغلي النقل في المتوسط الربط القائم بين بيرجيك وحلب بأنه خط هوائي للتيار المتناوب بجهد 400 كيلوفولت. الجهد مختلف عن القدرة التي تقيسها الميغاواطات، وكلاهما لا يمثل كمية طاقة تراكمت بمرور الوقت. وتقاس تلك الطاقة بالميغاواط ساعة أو الكيلوواط ساعة. [المصدر · mediterranean-electricity-interconnection-perspective-2025.med-tso.org](https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf)"
+      "text": "يصف مستند التخطيط الفني لمشغلي النقل في المتوسط الربط القائم بين بيرجيك وحلب بأنه خط هوائي للتيار المتناوب بجهد 400 كيلوفولت. الجهد مختلف عن القدرة التي تقيسها الميغاواطات، وكلاهما لا يمثل كمية طاقة تراكمت بمرور الوقت. وتقاس تلك الطاقة بالميغاواط ساعة أو الكيلوواط ساعة. [Med-TSO · خطة الربط الكهربائي بين سوريا وتركيا](https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf)"
     },
     {
       "type": "subheading",
@@ -136,11 +136,11 @@
       "url": "https://sana.sy/en/investment/2365108/"
     },
     {
-      "label": "المصدر · enerji.gov.tr",
+      "label": "وزارة الطاقة التركية · اتفاق تشغيل خط بيره جك–حلب",
       "url": "https://enerji.gov.tr/haber-detay?id=31998"
     },
     {
-      "label": "المصدر · mediterranean-electricity-interconnection-perspective-2025.med-tso.org",
+      "label": "Med-TSO · خطة الربط الكهربائي بين سوريا وتركيا",
       "url": "https://mediterranean-electricity-interconnection-perspective-2025.med-tso.org/wp-content/uploads/2026/03/MEDTSO_23_3_MEIP_updated-v7.pdf"
     },
     {
@@ -152,7 +152,7 @@
       "url": "https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion"
     },
     {
-      "label": "المصدر · www.aa.com.tr",
+      "label": "Anadolu · بدء التشغيل وإجمالي القدرة التصديرية",
       "url": "https://www.aa.com.tr/en/energy/electricity/turkiye-commissions-500-mw-power-line-to-syria-tripling-export-capacity/61408"
     }
   ],
