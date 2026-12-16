@@ -13803,7 +13803,7 @@ export const articles: Article[] = [
     "excerpt": "From Temüjin’s precarious childhood to an empire spanning Eurasia: how the Mongols conquered, governed, destroyed and connected a world larger than any single ruler could control.",
     "category": "History",
     "date": "2026-09-16",
-    "lastUpdated": "2026-11-02",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/mongol-empire-genghis-khan-conquests-legacy.webp",
     "coverAlt": "Cinematic editorial historical reconstruction of a Mongol ruler on horseback above a steppe camp; not an authenticated portrait of Genghis Khan",
@@ -13889,7 +13889,7 @@ export const articles: Article[] = [
       "Marco Polo's account is an important witness to the possibilities and imagination of long-distance travel. There are strong scholarly arguments that he reached China, but that does not authenticate every episode or official position claimed in the text. Some stories contain chronological problems, and accounts of his administrative role require caution.",
       "The work reached readers through literary collaboration and a complicated manuscript tradition. It is neither a modern travel diary to accept sentence by sentence nor a book to discard because some details are unreliable. Its value grows when compared with other evidence. [Morris Rossabi: evaluating Marco Polo](https://afe.easia.columbia.edu/mongols/pop/polo/mp_essay.htm)",
       "## CONNECTION ALSO CARRIED DISEASE",
-      "Routes that moved goods and people could also facilitate the movement of pathogens. This does not mean the Mongols invented plague or that one simple route explains the Black Death.",
+      "Routes that moved goods and people could also facilitate the movement of pathogens. This does not mean the Mongols invented plague or that one simple route explains the [Black Death](/articles/black-death-pandemic-transform-europe/).",
       "A 2022 ancient-DNA study identified *Yersinia pestis* in people buried in 1338–1339 in what is now Kyrgyzstan. The genomes placed these infections close to the ancestry of the lineages associated with the Black Death, with evidence pointing toward the wider Tian Shan region. The finding is a major advance in locating the pandemic's origins, not a complete itinerary of its spread.",
       "Ecology, animal hosts, human mobility and regional trading connections all require consideration. The Black Death occurred long after Genghis Khan's death. Connecting its history to Mongol-era Eurasian networks is reasonable; assigning the pandemic to a single conqueror is not. [Spyrou and colleagues, Nature: the source of the Black Death](https://www.nature.com/articles/s41586-022-04800-3)",
       "## GENGHIS KHAN: MONSTER OR STATE BUILDER?",
@@ -18622,7 +18622,7 @@ export const articles: Article[] = [
       "Cinematic editorial composition inspired by Leonardo da Vinci, Vincent van Gogh, Isaac Newton and Nikola Tesla working alone among art, books, experiments and inventions.",
     homepageImagePosition: "50% 50%",
     content: [
-      "Before the Mona Lisa became one of the world's most famous paintings, Leonardo da Vinci filled private notebooks with questions few people around him were asking.",
+      "The [Mona Lisa](/articles/mona-lisa-lisa-gherardini-woman-behind-smile/) shows what Leonardo da Vinci chose to put on a finished panel. His surviving drawings preserve other stages of his work, including studies of anatomy and movement. Neither tells us exactly how much time he spent alone. [Royal Collection Trust - Leonardo da Vinci](https://www.rct.uk/collection/topics/leonardo-da-vinci)",
       "Before Isaac Newton's equations entered textbooks, he spent extraordinary amounts of time reading, calculating and experimenting.",
       "Before Vincent van Gogh's paintings filled museums, he lived through rejection, instability, difficult relationships and periods of profound isolation.",
       "Before Nikola Tesla became an icon of invention, much of his life revolved around an almost obsessive commitment to work and ideas.",
@@ -21961,7 +21961,7 @@ export const articles: Article[] = [
       "AI is beginning to leave the screen and enter the physical world. From self-driving cars and humanoid robots to medicine, factories, farms and homes, the next phase of artificial intelligence could transform everyday life faster than many people expect.",
     category: "AI",
     date: "2026-09-10",
-    lastUpdated: "2026-09-10",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/robot-revolution-ai-future-2030.webp",
     coverAlt:
@@ -22074,7 +22074,7 @@ export const articles: Article[] = [
       "Ports have containers, cranes and schedules.",
       "Delivery networks have predictable demand patterns and optimization problems.",
       "Robots already move goods through fulfillment centers, hospitals, hotels and campuses.",
-      "Autonomous delivery robots are being tested in some neighborhoods and campuses. Autonomous trucks may eventually handle long highway routes, though regulation, weather, liability and labor impact remain major barriers.",
+      "On May 1, 2025, Aurora reported regular commercial trips by [self-driving trucks](/articles/self-driving-trucks-future-truck-drivers/) between Dallas and Houston. The route matters. A carrier operating between two terminals still has to arrange the first and last part of a shipment when a customer is away from either terminal. The announcement describes one corridor and cannot establish how many driving jobs will change nationwide. [Aurora · Commercial launch filing, May 1, 2025](https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-25-000078/auroracommerciallaunchpres.htm)",
       "Logistics robotics matters because it is invisible to many consumers.",
       "A package arriving faster may reflect dozens of AI decisions: demand forecasting, warehouse picking, route planning, loading, inventory placement and last-mile delivery.",
       "The robot revolution may reach daily life through the supply chain before it reaches the living room.",
@@ -22179,32 +22179,36 @@ export const articles: Article[] = [
     ],
     references: [
       {
-        name: "Waymo: Safety Impact",
-        url: "https://waymo.com/safety/impact/"
+        "name": "Waymo: Safety Impact",
+        "url": "https://waymo.com/safety/impact/"
       },
       {
-        name: "Waymo: Latest updates and deployment news",
-        url: "https://waymo.com/blog/"
+        "name": "Waymo: Latest updates and deployment news",
+        "url": "https://waymo.com/blog/"
       },
       {
-        name: "National Highway Traffic Safety Administration: Standing General Order on crash reporting",
-        url: "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting"
+        "name": "National Highway Traffic Safety Administration: Standing General Order on crash reporting",
+        "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting"
       },
       {
-        name: "International Federation of Robotics: World Robotics",
-        url: "https://ifr.org/worldrobotics"
+        "name": "International Federation of Robotics: World Robotics",
+        "url": "https://ifr.org/worldrobotics"
       },
       {
-        name: "World Health Organization: Ethics and governance of artificial intelligence for health",
-        url: "https://www.who.int/publications/i/item/9789240029200"
+        "name": "World Health Organization: Ethics and governance of artificial intelligence for health",
+        "url": "https://www.who.int/publications/i/item/9789240029200"
       },
       {
-        name: "Stanford Institute for Human-Centered AI: AI Index Report",
-        url: "https://aiindex.stanford.edu/report/"
+        "name": "Stanford Institute for Human-Centered AI: AI Index Report",
+        "url": "https://aiindex.stanford.edu/report/"
       },
       {
-        name: "World Economic Forum: The Future of Jobs Report 2025",
-        url: "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+        "name": "World Economic Forum: The Future of Jobs Report 2025",
+        "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2025/"
+      },
+      {
+        "name": "Aurora · Commercial launch filing, May 1, 2025",
+        "url": "https://ir.aurora.tech/sec-filings/all-sec-filings/content/0001828108-25-000078/auroracommerciallaunchpres.htm"
       }
     ],
     tags: [
@@ -24023,7 +24027,7 @@ export const articles: Article[] = [
       "## Before Classical Greece",
       "The famous age of Athens, Sparta, Socrates and the Parthenon did not appear suddenly.",
       "Greek civilization grew out of earlier Bronze Age and Iron Age worlds around the Aegean.",
-      "On Crete, the Minoan civilization built palaces such as Knossos, traded across the eastern Mediterranean and developed distinctive art and administrative systems. On the Greek mainland, the Mycenaean world produced fortified palace centers, warrior elites and early forms of Greek writing known today as Linear B.",
+      "On Crete, the [Minoan civilization](/articles/minoans-bronze-age-crete-palaces-rulers-linear-a/) built palaces such as Knossos, traded across the eastern Mediterranean and developed distinctive art and administrative systems. On the Greek mainland, the Mycenaean world produced fortified palace centers, warrior elites and early forms of Greek writing known today as Linear B.",
       "The Mycenaean palaces collapsed around the end of the Bronze Age, during a period of wider disruption across the eastern Mediterranean. Population patterns, trade networks and political structures changed dramatically.",
       "Later Greeks remembered parts of the heroic past through epic traditions such as the stories associated with Troy.",
       "But memory, poetry and archaeology are not the same thing.",
@@ -32735,7 +32739,7 @@ export const articles: Article[] = [
       "Edward I conquered Wales through campaigns and the Statute of Rhuddlan in 1284, followed by administrative integration and English settlement in parts of the territory. His wars with Scotland were less successful. Scottish resistance led by figures including William Wallace and Robert the Bruce prevented a permanent English conquest. England and Scotland remained separate kingdoms, even when one tried to impose overlordship on the other.",
       "The Hundred Years' War with France began in 1337 over the French crown and continental interests. English victories at Crécy, Poitiers and Agincourt brought temporary gains, but France recovered most English possessions. War strengthened taxation and Parliament's role in approving money.",
       "## BLACK DEATH AND THE WARS OF THE ROSES",
-      "The Black Death reached England in 1348 and killed a large share of the population. Labor shortages disrupted manorial relationships and raised wages for some workers, while the Ordinance and Statute of Labourers tried to restrict movement and pay. The plague accelerated changes in landholding, work, villages and religious practice.",
+      "The [Black Death](/articles/black-death-pandemic-transform-europe/) reached England in 1348 and killed a large share of the population. Labor shortages disrupted manorial relationships and raised wages for some workers, while the Ordinance and Statute of Labourers tried to restrict movement and pay. The plague accelerated changes in landholding, work, villages and religious practice.",
       "The later fifteenth century saw dynastic conflict between branches descended from Edward III. The Wars of the Roses were not one continuous civil war and did not involve every region equally. Edward IV, Richard III and Henry Tudor claimed legitimacy through bloodline, conquest or settlement. Henry Tudor's victory at Bosworth in 1485 began the Tudor dynasty.",
       "## TUDORS, REFORMATION AND MARITIME POWER",
       "Henry VII restored finances and used marriage, diplomacy and law to stabilize the crown. Henry VIII expanded royal authority but broke with papal jurisdiction after disputes over his marriage. The English Reformation dissolved monasteries, transferred church property and created the Church of England under royal supremacy. Religious change remained contested, bringing persecution under different monarchs and deep divisions between Catholics and Protestants.",
