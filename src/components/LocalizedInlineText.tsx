@@ -5,9 +5,9 @@ import { translationRoutes } from "@/lib/i18n/registry";
 
 /** Editorial markdown links only. React escapes text; no HTML is accepted. */
 export function LocalizedInlineText({ text, locale }: { text: string; locale: Locale }) {
-  return text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*)/g).map((part, index) => {
+  return text.split(/(\[[^\]]+\]\((?:[^()]|\([^()]*\))+\)|\*\*[^*]+\*\*)/g).map((part, index) => {
     if (part.startsWith("**") && part.endsWith("**")) return <strong key={index}>{part.slice(2, -2)}</strong>;
-    const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    const match = part.match(/^\[([^\]]+)\]\(((?:[^()]|\([^()]*\))+)\)$/);
     if (!match) return part;
     const [, label, target] = match;
     if (target.startsWith("/") && !target.startsWith("//")) {

@@ -6284,7 +6284,7 @@ export const articles: Article[] = [
       "Class enters through access as well as symbolism. The price of attending, the ability to travel and control over familiar spaces affect who can participate. A 2026 study based on 21 life-story interviews with English fan activists examines concerns about passing support between generations amid changes in ticketing and commercial football. Its activist sample illuminates those concerns; it is not a representative poll of all supporters. [Turner, Fitzpatrick and Ludvigsen (2026): Intergenerational insecurities in English football fandom](https://journals.sagepub.com/doi/10.1177/00380261261460572)",
       "The relationship between a city and its football heroes can make these attachments especially vivid. PRESDA’s account of [Diego Maradona, Napoli and his legacy](/articles/diego-maradona-genius-napoli-life-death-legacy/) explores a setting where sporting achievement became inseparable from civic pride.",
       "## WHY FANS SAY “WE WON” AND FEEL DEFEAT PERSONALLY",
-      "In research published in 1976, Robert Cialdini and colleagues examined basking in reflected glory: publicly associating yourself with someone else’s success. Across three field studies, university students were more likely to display their university affiliation after a football victory, and used “we” more when describing victories than nonvictories. These were American college football studies, not experiments on European association football. They offer a broader mechanism, not a universal rule for every fan. [Cialdini and colleagues (1976): Basking in reflected glory, three football field studies](https://www2.psych.ubc.ca/~schaller/528Readings/Cialdini1976.pdf)",
+      "In research published in 1976, Robert Cialdini and colleagues examined basking in reflected glory: publicly associating yourself with someone else’s success. Across three field studies, university students were more likely to display their university affiliation after a football victory, and used “we” more when describing victories than nonvictories. These were American college football studies, not experiments on European association football. They offer a broader mechanism, not a universal rule for every fan. [Cialdini and colleagues, three field studies on reflected glory (1976)](https://doi.org/10.1037/0022-3514.34.3.366)",
       "Saying “we won” can therefore be a way to share status. But reducing the phrase to vanity misses something. A supporter may have spent years attending, organising travel, volunteering or sustaining friendships around the club. They did not score the goal, but they belong to the social world in which it matters. The word “we” expresses that membership as well as pride.",
       "Defeat can hurt because the club’s public standing feels relevant to the self. It can also spoil an anticipated reunion or supply a rival colleague with a week of jokes. Daniel Wann’s model of team identification and social psychological health explicitly considers threats to a valued identity alongside the benefits of social connection. It is a theoretical framework, not evidence that every defeat damages mental health. [Wann (2006): The team identification and social psychological health model](https://doi.org/10.1037/1089-2699.10.4.272)",
       "Nor does commitment always rise and fall with results. Staying through disappointment can become part of the story a fan tells about being dependable. A losing season may make the relationship frustrating without making it meaningless.",
@@ -6338,7 +6338,7 @@ export const articles: Article[] = [
       "The research does not reveal one inevitable journey from scarf to violence. It shows relationships between identity, norms and circumstances. The same supporter can be a partisan during a match, a friend afterward and a neighbour helping someone whose colours are different. Football’s capacity to make “we” feel real is powerful. What people choose to include in that word is consequential.",
       "## SOURCES AND EVIDENCE NOTES",
       "This article combines peer-reviewed psychology and sociology with academic philosophy and primary institutional sources. Study years refer to publication unless stated otherwise. Surveys, staged experiments, qualitative interviews and event observations answer different questions and are not treated as interchangeable proof of causation. Club and governing-body accounts are identified as institutional perspectives. The supplied stadium hero is an artistic illustration, not documentary evidence of a particular incident or supporter group.",
-      "[Cialdini and colleagues (1976): Basking in reflected glory, three football field studies](https://www2.psych.ubc.ca/~schaller/528Readings/Cialdini1976.pdf)",
+      "[Cialdini and colleagues, three field studies on reflected glory (1976)](https://doi.org/10.1037/0022-3514.34.3.366)",
       "[Ötkan (2026): Beyond local belonging, football fandom in Türkiye](https://journals.sagepub.com/doi/10.1177/10126902261438319)",
       "[Turner, Fitzpatrick and Ludvigsen (2026): Intergenerational insecurities in English football fandom](https://journals.sagepub.com/doi/10.1177/00380261261460572)",
       "[FC Barcelona: More than a club, the institution’s account of its identity](https://www.fcbarcelona.com/en/club/more-than-a-club)",
@@ -6367,8 +6367,8 @@ export const articles: Article[] = [
     },
     "references": [
       {
-        "name": "Cialdini and colleagues (1976): Basking in reflected glory, three football field studies",
-        "url": "https://www2.psych.ubc.ca/~schaller/528Readings/Cialdini1976.pdf"
+        "name": "Cialdini and colleagues, three field studies on reflected glory (1976)",
+        "url": "https://doi.org/10.1037/0022-3514.34.3.366"
       },
       {
         "name": "Ötkan (2026): Beyond local belonging, football fandom in Türkiye",
@@ -7300,7 +7300,7 @@ export const articles: Article[] = [
       "In 1961 Mandela helped establish Umkhonto we Sizwe, or MK, which became the ANC’s armed wing. Its first coordinated sabotage attacks took place on December 16, 1961. In his Rivonia Trial statement of April 20, 1964, Mandela acknowledged planning sabotage and explained why he believed exclusive nonviolence had become inadequate under escalating repression. [Mandela’s statement from the dock](https://omalley.nelsonmandela.org/index.php/site/q/03lv01538/04lv01600/05lv01630/06lv01631.htm).",
       "He described the initial choice as attacks on property and infrastructure intended to avoid killing people. The aim was to impose costs and pressure the government while limiting the damage to future relations between communities. That describes his stated strategy at the time. It does not establish that every later action by MK avoided civilian harm, or that the wider conflict remained within those boundaries. [The sabotage rationale and its limits](https://omalley.nelsonmandela.org/index.php/site/q/03lv01538/04lv01600/05lv01630/06lv01631.htm).",
       "This is the decisive difference between Mandela and the other two figures. It is historically misleading to describe all three as lifelong practitioners of the same nonviolent doctrine. It is equally misleading to reduce Mandela to armed resistance and erase the negotiations, mass politics and coalition-building that occupied so much of his life.",
-      "Mandela himself drew the distinction in his 1999 essay The Sacred Warrior. He credited Gandhi’s influence while explaining why his own movement had added a military dimension. The essay is valuable testimony about how Mandela understood that inheritance. Its admiration for Gandhi should not be mistaken for a neutral assessment of Gandhi’s entire record. [Mandela on Gandhi and their different choices](https://sites.asiasociety.org/asia21summit/wp-content/uploads/2011/02/3.-Mandela-Nelson-The-Sacred-Warrior.pdf).",
+      "Mandela himself drew the distinction in his 1999 essay The Sacred Warrior. He credited Gandhi’s influence while explaining why his own movement had added a military dimension. The essay is valuable testimony about how Mandela understood that inheritance. Its admiration for Gandhi should not be mistaken for a neutral assessment of Gandhi’s entire record. [Mandela on Gandhi and their different choices](https://time.com/archive/6737416/the-sacred-warrior/).",
       "## THE SIMILARITIES AND DIFFERENCES AT A GLANCE",
       "The comparison below describes the dominant goals and strategies of their best-known campaigns. Each movement contained disagreements, changing tactics and participants whose politics differed from those of its famous leader. The source discussions above provide the historical basis.",
       "[[RESISTANCE_COMPARISON_TABLE]]",
@@ -7368,7 +7368,7 @@ export const articles: Article[] = [
       "[South African History Online: genesis of the armed struggle, 1960-1966](https://sahistory.org.za/article/genesis-armed-struggle-1960-1966).",
       "[South African History Online: Sharpeville Massacre, March 21, 1960](https://sahistory.org.za/article/sharpeville-massacre-21-march-1960?page=0).",
       "[Nelson Mandela (1964): Rivonia Trial statement, O’Malley Archives](https://omalley.nelsonmandela.org/index.php/site/q/03lv01538/04lv01600/05lv01630/06lv01631.htm).",
-      "[Nelson Mandela (1999): The Sacred Warrior, Asia Society copy of TIME essay](https://sites.asiasociety.org/asia21summit/wp-content/uploads/2011/02/3.-Mandela-Nelson-The-Sacred-Warrior.pdf).",
+      "[Nelson Mandela, The Sacred Warrior, TIME, 1999](https://time.com/archive/6737416/the-sacred-warrior/).",
       "[King and Albert Luthuli: letter to Bertrand Russell, August 21, 1962](https://kinginstitute.stanford.edu/king-papers/documents/bertrand-russell).",
       "[Stanford King Institute: FBI surveillance and efforts to discredit King](https://kinginstitute.stanford.edu/federal-bureau-investigation-fbi).",
       "[United Nations: campaign against apartheid and international pressure](https://www.un.org/en/events/mandeladay/un_against_apartheid.shtml).",
@@ -7456,8 +7456,8 @@ export const articles: Article[] = [
         "url": "https://omalley.nelsonmandela.org/index.php/site/q/03lv01538/04lv01600/05lv01630/06lv01631.htm"
       },
       {
-        "name": "Nelson Mandela (1999): The Sacred Warrior, Asia Society copy of TIME essay",
-        "url": "https://sites.asiasociety.org/asia21summit/wp-content/uploads/2011/02/3.-Mandela-Nelson-The-Sacred-Warrior.pdf"
+        "name": "Nelson Mandela, The Sacred Warrior, TIME, 1999",
+        "url": "https://time.com/archive/6737416/the-sacred-warrior/"
       },
       {
         "name": "King and Albert Luthuli: letter to Bertrand Russell, August 21, 1962",
@@ -20701,8 +20701,8 @@ export const articles: Article[] = [
         url: "https://www.nlm.nih.gov/exhibition/islamic_medical/islamic_00.html"
       },
       {
-        name: "National Library of Medicine: Turning the Pages - Edwin Smith Surgical Papyrus",
-        url: "https://www.nlm.nih.gov/exhibition/historicalanatomies/smith_home.html"
+        name: "New York Academy of Medicine, the Edwin Smith Surgical Papyrus",
+        url: "https://nyam.org/library-resources/library-collections/edwin-smith-surgical-papyrus/"
       },
       {
         name: "National Library of Medicine: Visible Proofs - Forensic Views of the Body",
@@ -25560,8 +25560,8 @@ export const articles: Article[] = [
         url: "https://darwin-online.org.uk/contents.html#descent"
       },
       {
-        name: "Nature Education - Evolutionary theory and the modern synthesis",
-        url: "https://www.nature.com/scitable/knowledge/library/the-modern-synthesis-64206508/"
+        name: "OpenStax, population change and the modern synthesis",
+        url: "https://openstax.org/books/concepts-biology/pages/11-1-discovering-how-populations-change"
       }
     ],
     tags: [
@@ -29196,8 +29196,8 @@ export const articles: Article[] = [
         url: "https://pubmed.ncbi.nlm.nih.gov/23746838/"
       },
       {
-        name: "American Federation for Aging Research: Targeting Aging with Metformin",
-        url: "https://www.afar.org/tame-trial"
+        name: "AFAR on metformin research and the proposed TAME trial",
+        url: "https://www.afar.org/news/afar-responds-to-wall-street-journal-article-on-metformin-and-extending-healthspan-1"
       },
       {
         name: "ClinicalTrials.gov: Metformin in Longevity Study",
@@ -29413,8 +29413,8 @@ export const articles: Article[] = [
         "url": "https://visitmadeira.com/en/"
       },
       {
-        "name": "Namibia Tourism Board: Sossusvlei",
-        "url": "https://visitnamibia.com.na/sossusvlei/"
+        "name": "Namibia Wildlife Resorts, Namib-Naukluft Park and the Sossusvlei dunes",
+        "url": "https://www.nwr.com.na/namib-naukluft-park/"
       },
       {
         "name": "Montenegro Official Travel Guide",
@@ -31209,8 +31209,8 @@ export const articles: Article[] = [
         "url": "https://www.theglobalfund.org/en/private-sector-and-philanthropy/profiles/gates-foundation/"
       },
       {
-        "name": "UNICEF: Bill & Melinda Gates Foundation partnership",
-        "url": "https://www.unicef.org/partnerships/bill-melinda-gates-foundation"
+        "name": "UNICEF foundation partners, including the Gates Foundation",
+        "url": "https://www.unicef.org/partnerships/foundations"
       },
       {
         "name": "McCoy et al., The Lancet: Gates Foundation grant-making in global health",
@@ -32485,8 +32485,8 @@ export const articles: Article[] = [
         "url": "https://www.nature.com/articles/318419a0"
       },
       {
-        "name": "NASA Space Place: Astrology is not the same thing as astronomy",
-        "url": "https://spaceplace.nasa.gov/astrology/en/"
+        "name": "NASA Space Place, constellations and the difference between astronomy and astrology",
+        "url": "https://spaceplace.nasa.gov/constellations/en/"
       },
       {
         "name": "Encyclopaedia Britannica: Astrology",
@@ -35221,8 +35221,8 @@ export const articles: Article[] = [
         url: "https://www.britannica.com/topic/Jin-dynasty-China-Mongolia-1115-1234"
       },
       {
-        name: "Encyclopaedia Iranica: Jurchen and Jin history",
-        url: "https://www.iranicaonline.org/articles/jurchen"
+        name: "Cambridge History of Chinese Literature, the rise of the Jurchen Jin in 1115",
+        url: "https://www.cambridge.org/core/books/abs/cambridge-history-of-chinese-literature/north-and-south-the-twelfth-and-thirteenth-centuries/61601DC54708F14962001A8CCF558427"
       },
       {
         name: "Cambridge: Economic history of China and the Jin conquest",

@@ -3,7 +3,7 @@ const { sourceBlocks, sourceFaqs } = require('./translation-library.cjs');
 const citationRepairs = require('./reviewed-citation-repairs.json');
 const invariantBlocks = require('./reviewed-invariant-blocks.json');
 const supplementaryReferences = require('./reviewed-supplementary-references.json');
-const links = text => [...text.matchAll(/\[[^\]]+\]\(([^)]+)\)/g)].map(match => match[1]);
+const links = text => [...text.matchAll(/\[[^\]]+\]\(((?:[^()]|\([^()]*\))+)\)/g)].map(match => match[1]);
 const blockType = text => text.startsWith('### ') ? 'subheading' : text.startsWith('## ') ? 'heading' : text.startsWith('> ') ? 'quote' : 'paragraph';
 
 function validateArticleParity(record, source) {

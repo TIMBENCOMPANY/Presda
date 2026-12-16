@@ -27,10 +27,10 @@ function httpUrl(value) {
   try { const u = new URL(value); return ['http:', 'https:'].includes(u.protocol) && Boolean(u.hostname) && !u.username && !u.password; }
   catch { return false; }
 }
-function markdownLinks(text) { return [...text.matchAll(/\[[^\]]+\]\(([^\s)]+)(?:\s+"[^"]*")?\)/g)].map(x => x[1]); }
+function markdownLinks(text) { return [...text.matchAll(/\[[^\]]+\]\(((?:[^\s()]|\([^\s()]*\))+)(?:\s+"[^"]*")?\)/g)].map(x => x[1]); }
 function internalReference(value) { return typeof value === 'string' && /^\/(?!\/)/.test(value) && !value.includes('\\'); }
 function normalizeProse(text) {
-  return text.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').normalize('NFKC').toLocaleLowerCase('en').replace(/\s+/g, ' ').trim();
+  return text.replace(/\[([^\]]+)\]\((?:[^()]|\([^()]*\))+\)/g, '$1').normalize('NFKC').toLocaleLowerCase('en').replace(/\s+/g, ' ').trim();
 }
 function validEvidencePointer(value, root) {
   if (typeof value !== 'string' || !value.trim()) return false;

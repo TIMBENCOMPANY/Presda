@@ -319,12 +319,12 @@ function ArticleContentBlock({ block, index, locale = "en" }: { block: string; i
 }
 
 function InlineArticleText({ text }: { text: string }) {
-  const parts = text.split(/(\[[^\]]+\]\([^)]+\))/g);
+  const parts = text.split(/(\[[^\]]+\]\((?:[^()]|\([^()]*\))+\))/g);
 
   return (
     <>
       {parts.map((part, index) => {
-        const match = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+        const match = part.match(/^\[([^\]]+)\]\(((?:[^()]|\([^()]*\))+)\)$/);
 
         if (!match) {
           return part;
