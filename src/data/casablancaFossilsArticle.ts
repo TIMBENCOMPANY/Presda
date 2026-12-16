@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const casablancaFossilsArticle: Article = {
   "id": "206",
   "slug": "casablanca-thomas-quarry-773000-year-old-hominin-fossils",
-  "title": "THE 773,000-YEAR-OLD FOSSILS RESHAPING THE HUMAN STORY",
+  "title": "What the 773,000-Year-Old Casablanca Fossils Tell Us About Human Evolution",
   "seoTitle": "Casablanca’s 773,000-Year-Old Fossils: Human Origins",
   "metaDescription": "Jaws, teeth and a magnetic clock at Thomas Quarry I illuminate early Homo ancestry, without proving a single birthplace for modern humans.",
   "excerpt": "Jaws, teeth and a magnetic clock at Thomas Quarry I illuminate early Homo ancestry, without proving a single birthplace for modern humans.",
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-07",
-  "lastUpdated": "2026-10-07",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
   "headlineHighlights": {
-    "red": "773,000-YEAR-OLD FOSSILS",
-    "gold": "HUMAN STORY"
+    "red": "Casablanca Fossils",
+    "gold": "Human Evolution"
   },
   "coverImage": "/articles/casablanca-thomas-quarry-hominin-excavation.png",
   "coverAlt": "AI-generated artistic reconstruction of a Casablanca hominin excavation; the face, skyline and bones are conceptual, not photographs or verified fossil reconstructions",

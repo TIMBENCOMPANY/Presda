@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-16",
     "terminologyChecked": true
   },
-  "title": "LA CHINE VEUT FORMER 200 MILLIONS D’ÉLÈVES À L’IA D’ICI 2030",
+  "title": "Ce que le plan chinois pour l’IA à l’école prévoit pour 2030",
   "seoTitle": "Le plan chinois de formation à l’IA d’ici 2030",
   "description": "La Chine vise une culture de l’IA pour tous ses élèves. Les 200 millions correspondent à l’ordre de grandeur des effectifs scolaires.",
   "excerpt": "La Chine vise une culture de l’IA pour tous ses élèves. Les 200 millions correspondent à l’ordre de grandeur des effectifs scolaires.",
   "headlineHighlights": {
-    "red": "LA CHINE",
-    "gold": "200 MILLIONS D’ÉLÈVES"
+    "red": "IA à l’école",
+    "gold": "2030"
   },
   "keywords": [
     "LA CHINE",
@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-16",
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/china-ai-education-classroom-robotics.jpg",
     "alt": "Illustration d’élèves travaillant avec un bras robotisé",
@@ -111,7 +111,7 @@
   ],
   "sources": [
     {
-      "label": "Référence en anglais · Chinese Ministry of Education action plan",
+      "label": "Ministère chinois de l’Éducation, plan d’action sur l’IA",
       "url": "https://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html"
     },
     {

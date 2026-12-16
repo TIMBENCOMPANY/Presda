@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Selon le compte rendu de la NASA d’une étude de 2016, un point particulièrement actif atteignait environ 233 éclairs par kilomètre carré et par an. Le classement reposait sur seize ans d’observations du capteur LIS de la mission TRMM. C’est une densité moyenne sur une longue période, pas un décompte actuel des impacts au sol dans chaque kilomètre carré du lac. Éclair et décharge individuelle ne sont pas non plus des unités interchangeables. [Source: www.nasa.gov](https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/)"
+      "text": "Selon le compte rendu de la NASA d’une étude de 2016, un point particulièrement actif atteignait environ 233 éclairs par kilomètre carré et par an. Le classement reposait sur seize ans d’observations du capteur LIS de la mission TRMM. C’est une densité moyenne sur une longue période, pas un décompte actuel des impacts au sol dans chaque kilomètre carré du lac. Éclair et décharge individuelle ne sont pas non plus des unités interchangeables. [NASA, étude satellitaire de la foudre de 2016](https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/)"
     },
     {
       "type": "heading",
@@ -82,7 +82,7 @@
   ],
   "sources": [
     {
-      "label": "Source: www.nasa.gov",
+      "label": "NASA, étude satellitaire de la foudre de 2016",
       "url": "https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/"
     },
     {

@@ -31139,22 +31139,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "479",
     "slug": "china-ai-education-200-million-students-2030",
-    "title": "CHINA WANTS 200 MILLION STUDENTS TO LEARN AI BY 2030",
+    "title": "What China’s 2030 AI Education Plan Means for Schools",
     "seoTitle": "China’s 2030 AI education plan for schools",
     "metaDescription": "China aims to make AI literacy universal among schoolchildren by 2030. Here is what nearly 200 million students means for classrooms.",
     "excerpt": "China aims to make AI literacy universal among schoolchildren by 2030. Here is what nearly 200 million students means for classrooms.",
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-16",
-    "lastUpdated": "2026-11-16",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/china-ai-education-classroom-robotics.jpg",
     "coverAlt": "Illustration of students working with a robotic arm in a classroom",
     "headlineHighlights": {
-      "red": "CHINA",
-      "gold": "200 MILLION STUDENTS"
+      "red": "2030",
+      "gold": "AI Education"
     },
     "tags": [
       "CHINA",

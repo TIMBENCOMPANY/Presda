@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-11",
-  "updatedAt": "2026-09-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/cats-humans-domestication-history.webp",
     "alt": "Chat domestique noir reposant sur l’épaule d’une personne au coucher de soleil doré, évoquant la longue proximité entre chats et habitats humains"
@@ -77,7 +77,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ces éléments étayent une domestication enracinée dans les paysages agricoles du Proche-Orient ancien et des régions voisines, pas un instant unique où une personne aurait décidé d’inventer le chat de compagnie."
+      "text": "La proximité génétique avec une population sauvage renseigne sur les ancêtres du chat. Elle ne localise pas les premières communautés où les chats se sont reproduits auprès des humains."
     },
     {
       "type": "paragraph",
@@ -129,15 +129,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette distinction corrige un mythe populaire."
+      "text": "La sépulture chypriote et l’arrivée du chat domestique en Europe soulèvent deux questions distinctes. L’archéologie situe un humain et un chat au même endroit. L’ADN ancien aide à suivre les déplacements des populations."
     },
     {
       "type": "paragraph",
-      "text": "La domestication des chats n’a pas commencé uniquement en Égypte. Celle-ci est devenue un grand centre de culture féline, de religion, d’art et, plus tard, de diffusion des chats, mais la relation avec les humains était déjà ancienne lorsque l’imagerie égyptienne est devenue célèbre."
+      "text": "Une étude publiée en 2025 a comparé 87 génomes de chats anciens et modernes. Selon les auteurs, les chats domestiques seraient arrivés en Europe depuis l’Afrique du Nord il y a environ 2 000 ans, bien après les premiers agriculteurs du Néolithique. [Science, étude de 2025 sur la diffusion du chat en Europe](https://pubmed.ncbi.nlm.nih.gov/41308130/)"
     },
     {
       "type": "paragraph",
-      "text": "La sépulture chypriote frappe parce qu’elle saisit une intimité précoce. Des personnes ont transporté des chats par-delà la mer, vécu près d’eux et, dans au moins ce cas, placé l’un d’eux près d’un humain dans la mort. Cela dépasse la lutte contre les nuisibles, même si celle-ci a contribué à faire naître la relation."
+      "text": "Cette estimation concerne un trajet migratoire. Elle ne donne ni la date du début de la domestication ni un lieu unique où des humains auraient commencé à accueillir des chats."
     },
     {
       "type": "heading",
@@ -497,7 +497,7 @@
     },
     {
       "type": "paragraph",
-      "text": "RÉALITÉ : l’Égypte a été centrale dans leur culture et leur diffusion, mais l’archéologie et la génétique renvoient à une histoire plus ancienne au Proche-Orient et en Afrique du Nord, notamment à la sépulture chypriote d’environ 9 500 ans."
+      "text": "La sépulture de Chypre atteste un contact ancien. Le passage ultérieur de chats d’Afrique du Nord en Europe éclaire leur diffusion. Aucun de ces indices ne permet de situer le premier foyer de domestication."
     },
     {
       "type": "paragraph",
@@ -574,7 +574,11 @@
   ],
   "sources": [
     {
-      "label": "Science : origine proche-orientale de la domestication du chat",
+      "label": "Science, étude de 2025 sur la diffusion du chat en Europe",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41308130/"
+    },
+    {
+      "label": "Science, origines proche-orientales de la domestication du chat",
       "url": "https://www.science.org/doi/10.1126/science.1139518"
     },
     {

@@ -26,11 +26,11 @@ export const chinaRoboticsSources = {
 const cite=(...keys:(keyof typeof chinaRoboticsSources)[])=>" "+keys.map(k=>`[${chinaRoboticsSources[k].name}](${chinaRoboticsSources[k].url})`).join(" ");
 export const chinaRoboticsArticle:Article={
  id:"179",slug:"china-robot-revolution-industrial-automation",
- title:"China’s Robot Revolution: Inside the World’s Most Automated Industrial Giant",
+ title:"China’s Industrial Robots and the Difference Between Scale and Density",
  seoTitle:"China's Robot Revolution: Factories, AI and Humanoid Pilots",
  metaDescription:"Inside China's robot factories: the latest IFR figures, automated EV production, humanoid trials, jobs and the limits of claims about workerless manufacturing.",
  excerpt:"China installs most of the world's new industrial robots. Behind the humanoid headlines lies a bigger transformation involving factory arms, logistics, software and the future of work.",
- headlineHighlights:{red:"China’s Robot Revolution",gold:"Industrial Giant"},category:"World",schemaType:"Article",date:"2026-10-03",lastUpdated:"2026-10-03",author:"PRESDA Editorial",status:"published",readingTime:"13 min read",
+ headlineHighlights:{red:"Industrial Robots",gold:"Density"},category:"World",schemaType:"Article",date:"2026-10-03",lastUpdated:"2026-12-16",author:"PRESDA Editorial",status:"published",readingTime:"13 min read",
  coverImage:"/articles/china-robot-revolution-factory.png",coverAlt:"Editorial illustration of robotic arms, an automated carrier and a humanoid in a Chinese car factory, not a photograph of a verified deployment",homepageImagePosition:"55% 45%",
  tags:["China robots","China robot factories","China industrial robots","China automation","China humanoid robots","Chinese factories","robot factories","China manufacturing","China robotics industry","automated factories"],
  relatedSlugs:["seoul-physical-ai-robots-living-lab","japan-fusion-helix-haruka-helical-fusion","estonia-digital-government-e-id-x-road"],

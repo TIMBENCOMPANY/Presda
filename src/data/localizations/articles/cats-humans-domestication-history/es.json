@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-11",
-  "updatedAt": "2026-09-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/cats-humans-domestication-history.webp",
     "alt": "Gato doméstico negro descansando sobre el hombro de una persona al atardecer dorado, evocando la larga historia de convivencia junto a los asentamientos humanos"
@@ -76,7 +76,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Esa evidencia respalda una domesticación arraigada en los paisajes agrícolas del antiguo Próximo Oriente y las regiones circundantes, no un instante en el que una persona de la Antigüedad decidió inventar el gato de compañía."
+      "text": "El parentesco genético con una población silvestre permite rastrear la ascendencia. Determinar dónde empezaron los gatos a reproducirse junto a los humanos es otra cuestión."
     },
     {
       "type": "paragraph",
@@ -128,15 +128,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Esa diferencia corrige un mito popular."
+      "text": "El enterramiento de Chipre y la llegada del gato doméstico a Europa plantean dos preguntas distintas. La arqueología sitúa a una persona y un gato en el mismo lugar. El ADN antiguo ayuda a reconstruir el movimiento de poblaciones."
     },
     {
       "type": "paragraph",
-      "text": "Los gatos no se domesticaron por primera vez únicamente en Egipto. Egipto fue un gran centro de cultura, religión y arte relacionados con los gatos, y después de su dispersión, pero la relación entre humanos y felinos ya era antigua cuando se hicieron famosas las representaciones egipcias."
+      "text": "Un estudio de 2025 comparó 87 genomas de gatos antiguos y actuales. Sus autores concluyeron que los gatos domésticos probablemente llegaron a Europa desde el norte de África hace unos 2.000 años, mucho después de los primeros agricultores neolíticos. [Science, estudio de 2025 sobre la llegada de los gatos a Europa](https://pubmed.ncbi.nlm.nih.gov/41308130/)"
     },
     {
       "type": "paragraph",
-      "text": "El enterramiento de Chipre resulta revelador porque capta una intimidad temprana. Las personas transportaban gatos por el agua, vivían cerca de ellos y, al menos en este caso, colocaron a uno junto a un humano al morir. Eso va más allá del control de plagas, aunque ese control ayudara a iniciar la relación."
+      "text": "La estimación se refiere a una ruta migratoria. No permite fechar el comienzo de la domesticación ni localizar un único lugar donde se empezara a criar gatos."
     },
     {
       "type": "heading",
@@ -496,7 +496,7 @@
     },
     {
       "type": "paragraph",
-      "text": "REALIDAD: Egipto fue central para su cultura y expansión, pero la evidencia arqueológica y genética apunta a una historia de domesticación anterior en el Próximo Oriente y el norte de África, incluido el enterramiento chipriota de unos 9.500 años."
+      "text": "El enterramiento chipriota documenta un contacto temprano. El traslado posterior desde el norte de África ayuda a explicar la expansión por Europa. Ninguno de los hallazgos identifica el primer lugar de domesticación."
     },
     {
       "type": "paragraph",
@@ -573,7 +573,11 @@
   ],
   "sources": [
     {
-      "label": "Science: origen próximo-oriental de la domesticación del gato",
+      "label": "Science, estudio de 2025 sobre la llegada de los gatos a Europa",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41308130/"
+    },
+    {
+      "label": "Science, orígenes de la domesticación del gato en Oriente Próximo",
       "url": "https://www.science.org/doi/10.1126/science.1139518"
     },
     {

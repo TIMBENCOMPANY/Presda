@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La NASA resume un estudio de 2016 con un foco de unas 233 descargas luminosas por kilómetro cuadrado al año. La clasificación utilizó dieciséis años de observaciones del sensor LIS de la misión TRMM. Es una densidad media de destellos a largo plazo en un foco, no un recuento actual de impactos al suelo en cada kilómetro del lago. Un destello y una descarga individual tampoco son unidades intercambiables. [Fuente: www.nasa.gov](https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/)"
+      "text": "La NASA resume un estudio de 2016 con un foco de unas 233 descargas luminosas por kilómetro cuadrado al año. La clasificación utilizó dieciséis años de observaciones del sensor LIS de la misión TRMM. Es una densidad media de destellos a largo plazo en un foco, no un recuento actual de impactos al suelo en cada kilómetro del lago. Un destello y una descarga individual tampoco son unidades intercambiables. [NASA, estudio de rayos por satélite de 2016](https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/)"
     },
     {
       "type": "heading",
@@ -82,7 +82,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.nasa.gov",
+      "label": "NASA, estudio de rayos por satélite de 2016",
       "url": "https://www.nasa.gov/missions/trmm/earths-new-lightning-capital-revealed/"
     },
     {

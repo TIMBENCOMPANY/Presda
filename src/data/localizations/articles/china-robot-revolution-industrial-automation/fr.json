@@ -9,11 +9,11 @@
     "reviewedAt": "2026-10-03",
     "terminologyChecked": true
   },
-  "title": "La révolution robotique chinoise : au cœur d’un géant industriel automatisé",
+  "title": "Robots industriels en Chine, pourquoi distinguer nombre et densité",
   "excerpt": "La Chine installe la majorité des nouveaux robots industriels du monde. Derrière les humanoïdes, bras mécaniques, logistique et logiciels transforment déjà le travail.",
   "headlineHighlights": {
-    "red": "révolution robotique chinoise",
-    "gold": "géant industriel"
+    "red": "Robots industriels",
+    "gold": "densité"
   },
   "seoTitle": "Robots en Chine : usines automatisées, IA et humanoïdes",
   "description": "Dans les usines chinoises : chiffres récents de l’IFR, production automobile automatisée, essais d’humanoïdes, emplois et limites des usines sans ouvriers.",
@@ -30,7 +30,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-03",
-  "updatedAt": "2026-10-03",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/china-robot-revolution-factory.png",
     "alt": "Illustration éditoriale de bras robotisés, d’un véhicule automatisé et d’un humanoïde dans une usine automobile chinoise, pas une photographie d’un déploiement vérifié"
@@ -42,7 +42,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Chine est le premier marché mondial des robots industriels. Elle n’occupe cependant pas la première place du classement comparable de leur densité. L’automatisation classique y est déjà considérable ; les humanoïdes constituent une frontière bien plus modeste et inégalement documentée. Il faut distinguer les machines en service des essais, des spectacles et des promesses. [IFR : World Robotics 2026, installations de 2025](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally) [IFR : densités 2024 révisées en avril 2026](https://ifr.org/ifr-press-releases/news/robot-density-surges-in-europe-asia-and-americas)"
+      "text": "La Chine est le premier marché mondial des robots industriels. Elle n’occupe cependant pas la première place du classement comparable de leur densité. L’automatisation classique y est déjà considérable ; les humanoïdes constituent une frontière bien plus modeste et inégalement documentée. Il faut distinguer les machines en service des essais, des spectacles et des promesses. [Fédération internationale de robotique, installations en 2025](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally) [IFR : densités 2024 révisées en avril 2026](https://ifr.org/ifr-press-releases/news/robot-density-surges-in-europe-asia-and-americas)"
     },
     {
       "type": "heading",
@@ -50,7 +50,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Publié le 24 septembre, le bilan World Robotics 2026 de la Fédération internationale de robotique fait état de 354 000 robots industriels installés en Chine en 2025, soit 20 % de plus qu’en 2024. Le pays représente 59 % des installations mondiales. Ce flux annuel n’est ni le parc total en service ni un recensement de tous les véhicules autonomes et équipements intelligents. [IFR : World Robotics 2026, installations de 2025](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally)"
+      "text": "Publié le 24 septembre, le bilan World Robotics 2026 de la Fédération internationale de robotique fait état de 354 000 robots industriels installés en Chine en 2025, soit 20 % de plus qu’en 2024. Le pays représente 59 % des installations mondiales. Ce flux annuel n’est ni le parc total en service ni un recensement de tous les véhicules autonomes et équipements intelligents. [Fédération internationale de robotique, installations en 2025](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally)"
     },
     {
       "type": "paragraph",
@@ -58,7 +58,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La nouvelle publication situe le parc mondial autour de cinq millions de robots en 2025, sans donner de total chinois dans les communiqués publics utilisés ici. Ajouter 354 000 au parc antérieur serait trompeur, car des machines sortent aussi du service. Nous conservons donc le chiffre national vérifié et son année, sans inventer un décompte en temps réel. [IFR : World Robotics 2026, installations de 2025](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally) [IFR : parc et installations chinois en 2024](https://ifr.org/downloads/press_docs/2025-09-25-IFR_press_release_China_in_English.pdf)"
+      "text": "La nouvelle publication situe le parc mondial autour de cinq millions de robots en 2025, sans donner de total chinois dans les communiqués publics utilisés ici. Ajouter 354 000 au parc antérieur serait trompeur, car des machines sortent aussi du service. Nous conservons donc le chiffre national vérifié et son année, sans inventer un décompte en temps réel. [Fédération internationale de robotique, installations en 2025](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally) [IFR : parc et installations chinois en 2024](https://ifr.org/downloads/press_docs/2025-09-25-IFR_press_release_China_in_English.pdf)"
     },
     {
       "type": "heading",
@@ -170,7 +170,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Chine développe aussi les fournisseurs de ses machines. Selon l’IFR, les fabricants chinois ont fourni 195 000 installations sur leur marché intérieur en 2025, soit 55 % de celui-ci. Leur volume a augmenté malgré une part inférieure aux 57 % de 2024. Dans un marché en forte croissance, recul de part et hausse des ventes peuvent coexister. [IFR : World Robotics 2026, installations de 2025](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally)"
+      "text": "La Chine développe aussi les fournisseurs de ses machines. Selon l’IFR, les fabricants chinois ont fourni 195 000 installations sur leur marché intérieur en 2025, soit 55 % de celui-ci. Leur volume a augmenté malgré une part inférieure aux 57 % de 2024. Dans un marché en forte croissance, recul de part et hausse des ventes peuvent coexister. [Fédération internationale de robotique, installations en 2025](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally)"
     },
     {
       "type": "paragraph",
@@ -230,7 +230,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’échelle chinoise contraste avec une automatisation plus dense ailleurs. Dans les installations IFR de 2025, les États-Unis passent devant le Japon au deuxième rang, avec près de 38 500 unités contre 36 219. La Corée du Sud en installe environ 30 000, l’Allemagne moins de 25 000. Ces flux ne sont pas la comparaison de densité ci-dessus, qui porte sur l’emploi et le parc de 2024. [IFR : World Robotics 2026, installations de 2025](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally)"
+      "text": "L’échelle chinoise contraste avec une automatisation plus dense ailleurs. Dans les installations IFR de 2025, les États-Unis passent devant le Japon au deuxième rang, avec près de 38 500 unités contre 36 219. La Corée du Sud en installe environ 30 000, l’Allemagne moins de 25 000. Ces flux ne sont pas la comparaison de densité ci-dessus, qui porte sur l’emploi et le parc de 2024. [Fédération internationale de robotique, installations en 2025](https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally)"
     },
     {
       "type": "paragraph",
@@ -259,7 +259,7 @@
   ],
   "sources": [
     {
-      "label": "IFR : World Robotics 2026, installations de 2025",
+      "label": "Fédération internationale de robotique, installations en 2025",
       "url": "https://ifr.org/ifr-press-releases/news/five-million-robots-now-operate-in-factories-globally"
     },
     {

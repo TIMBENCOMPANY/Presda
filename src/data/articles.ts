@@ -21644,7 +21644,7 @@ export const articles: Article[] = [
       "Cats were never domesticated quite like dogs. Thousands of years ago, wildcats began moving closer to human settlements, beginning a relationship that would eventually bring them into our homes and families.",
     category: "Science",
     date: "2026-09-11",
-    lastUpdated: "2026-09-11",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/cats-humans-domestication-history.webp",
     coverAlt:
@@ -21661,7 +21661,7 @@ export const articles: Article[] = [
       "Modern domestic cats belong to the species Felis catus. Their key wild ancestor was the Near Eastern or North African wildcat, commonly identified in domestication research as Felis silvestris lybica or Felis lybica depending on the taxonomy used by a given source.",
       "This matters because domestic cats did not descend from every wildcat everywhere. Genetic research has pointed strongly toward the lybica lineage, especially populations associated with the Near East and North Africa.",
       "A major Science study led by Carlos Driscoll and colleagues compared DNA from domestic cats and wildcat subspecies. It found that domestic cats clustered with Near Eastern wildcats rather than with European, Central Asian or southern African wildcat groups.",
-      "That evidence supports a domestication story rooted in the farming landscapes of the ancient Near East and surrounding regions, not a single moment in which one ancient person decided to invent the pet cat.",
+      "A genetic link to a wild population helps identify ancestry. Locating the first communities where cats bred alongside humans is a separate problem.",
       "The wildcat was already well suited for the role. It was small enough to live near people, skilled enough to hunt rodents, and independent enough to survive without constant human care. Humans did not need to redesign the cat from scratch. They created an ecological opportunity, and the cat stepped into it.",
       "## Grain, Rodents And A New Kind Of Neighbor",
       "Early farming changed the landscape for both people and animals.",
@@ -21674,9 +21674,9 @@ export const articles: Article[] = [
       "One of the most important archaeological clues comes from Cyprus.",
       "In 2004, researchers reported a roughly 9,500-year-old Neolithic burial at Shillourokambos in which a young cat was found deliberately buried near a human. Cyprus had no native wildcats, so the animal or its ancestors had to be brought there by people.",
       "The find does not prove that cats were fully domesticated in the modern pet sense. It does show that humans and cats had a close relationship thousands of years earlier than the classic Egyptian images that many people associate with cat domestication.",
-      "That distinction corrects a popular myth.",
-      "Cats were not first domesticated only in Egypt. Egypt became a major center of cat culture, religion, art and later cat dispersal, but the human-cat relationship was already old by the time Egyptian cat imagery became famous.",
-      "The Cyprus burial is powerful because it captures an early intimacy. People transported cats across water, lived near them and, in at least this case, placed one close to a human in death. That is more than pest control, even if pest control helped start the relationship.",
+      "The Cyprus burial and the arrival of domestic cats in Europe answer different questions. Archaeology can put a person and a cat in the same place. Ancient DNA can help trace the movement of populations.",
+      "A 2025 study compared 87 ancient and modern cat genomes. Its authors concluded that domestic cats probably reached Europe from North Africa around 2,000 years ago, much later than the arrival of Neolithic farmers. [Science, 2025 study of cat dispersal into Europe](https://pubmed.ncbi.nlm.nih.gov/41308130/)",
+      "That estimate concerns one migration route. It cannot date the beginning of domestication or identify a single place where people first kept cats.",
       "## Ancient Egypt Made Cats Visible To History",
       "If the Near East helps explain how cats came close to farming communities, ancient Egypt helps explain why cats became so culturally visible.",
       "Egyptian households valued cats as hunters of rodents and, in some contexts, snakes. Tomb art and domestic scenes show cats near people, under chairs, beside food, and in hunting settings. These images made cats part of a visual language of home, protection and status.",
@@ -21766,7 +21766,7 @@ export const articles: Article[] = [
       "A good human-cat relationship respects both histories: the working hunter and the family companion.",
       "## Myth Vs Reality",
       "MYTH: Cats were first domesticated in Egypt.",
-      "REALITY: Egypt was central to cat culture and spread, but archaeological and genetic evidence points to an older Near Eastern/North African domestication story, including the roughly 9,500-year-old Cyprus burial.",
+      "The burial in Cyprus documents early contact. The later movement of cats from North Africa helps explain their spread across Europe. Neither finding establishes the first place of domestication.",
       "MYTH: Cats are completely solitary.",
       "REALITY: The wildcat ancestor was more solitary than wolves, but domestic cats can form flexible social relationships with cats and humans, especially when resources and early socialization support it.",
       "MYTH: Purring always means happiness.",
@@ -21787,6 +21787,7 @@ export const articles: Article[] = [
       "The cat did not abandon its wild nature to live with humans. Perhaps that is precisely why the relationship survived. For thousands of years, cats have lived beside us, close enough to become family, independent enough to remain unmistakably themselves."
     ],
     references: [
+      { name: "Science, 2025 study of cat dispersal into Europe", url: "https://pubmed.ncbi.nlm.nih.gov/41308130/" },
       {
         name: "Science: The Near Eastern Origin of Cat Domestication",
         url: "https://www.science.org/doi/10.1126/science.1139518"

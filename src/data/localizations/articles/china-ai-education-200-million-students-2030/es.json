@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-16",
     "terminologyChecked": true
   },
-  "title": "CHINA QUIERE ENSEÑAR IA A 200 MILLONES DE ESTUDIANTES PARA 2030",
+  "title": "Qué prevé el plan chino de educación en IA para las escuelas en 2030",
   "seoTitle": "El plan de China para enseñar IA en las escuelas",
   "description": "China busca generalizar la alfabetización en IA para 2030. Los 200 millones reflejan el tamaño aproximado de la población escolar.",
   "excerpt": "China busca generalizar la alfabetización en IA para 2030. Los 200 millones reflejan el tamaño aproximado de la población escolar.",
   "headlineHighlights": {
-    "red": "CHINA",
-    "gold": "200 MILLONES DE ESTUDIANTES"
+    "red": "educación en IA",
+    "gold": "2030"
   },
   "keywords": [
     "CHINA",
@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-16",
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/china-ai-education-classroom-robotics.jpg",
     "alt": "Ilustración de estudiantes trabajando con un brazo robótico en clase",
@@ -111,7 +111,7 @@
   ],
   "sources": [
     {
-      "label": "Referencia en inglés · Chinese Ministry of Education action plan",
+      "label": "Ministerio de Educación de China, plan de acción sobre IA",
       "url": "https://www.moe.gov.cn/srcsite/A16/s3342/202604/t20260410_1433240.html"
     },
     {
