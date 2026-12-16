@@ -45,62 +45,6 @@
     }
   },
   {
-    "slug": "history-of-egyptian-pyramids",
-    "locales": [
-      "es"
-    ],
-    "reason": "Meidum is an established Spanish spelling of the Egyptian archaeological site, used here as a standalone place name.",
-    "blocks": {
-      "50": "Meidum."
-    }
-  },
-  {
-    "slug": "history-of-chess",
-    "locales": [
-      "es"
-    ],
-    "reason": "Standalone year, AlphaZero product name and established personal names are identical in Spanish and English.",
-    "blocks": {
-      "159": "1972.",
-      "238": "AlphaZero.",
-      "319": "Paul Morphy.",
-      "320": "Wilhelm Steinitz.",
-      "321": "Emanuel Lasker.",
-      "326": "Bobby Fischer.",
-      "329": "Viswanathan Anand.",
-      "330": "Magnus Carlsen."
-    }
-  },
-  {
-    "slug": "history-of-chess",
-    "locales": [
-      "ar"
-    ],
-    "reason": "The standalone year 1972 is numeric data and does not require rewriting in Arabic.",
-    "blocks": {
-      "159": "1972."
-    }
-  },
-  {
-    "slug": "history-of-chess",
-    "locales": [
-      "fr"
-    ],
-    "reason": "Standalone year, AlphaZero product name and established personal names are identical in French and English.",
-    "blocks": {
-      "144": "Boris Spassky.",
-      "159": "1972.",
-      "238": "AlphaZero.",
-      "319": "Paul Morphy.",
-      "320": "Wilhelm Steinitz.",
-      "321": "Emanuel Lasker.",
-      "326": "Bobby Fischer.",
-      "328": "Garry Kasparov.",
-      "329": "Viswanathan Anand.",
-      "330": "Magnus Carlsen."
-    }
-  },
-  {
     "slug": "amazigh-imazighen-north-africa-history",
     "locales": [
       "es"
