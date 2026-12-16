@@ -20,6 +20,8 @@ const { LocalizedPublication } = require('../src/components/LocalizedPublication
 const { publishedTranslations } = require('../src/lib/i18n/registry.ts')
 const { getArticleFaqs, hasArticleSpecificFaqs, faqJsonLd } = require('../src/lib/articleSeo.ts')
 const { translationFaqJsonLd } = require('../src/lib/i18n/metadata.ts')
+const { translationArticle } = require('../src/lib/i18n/article-presentation.ts')
+const { getArticleContentWithoutInlineFaq, withoutRepeatedBibliography } = require('../src/lib/articleSeo.ts')
 const { articleEditorialSitemapImages } = require('../src/lib/articleEditorialImages.ts')
 const variantsByOriginal = require('../src/data/editorialImageVariants.json')
 const origin = 'https://presda.com'
@@ -88,10 +90,17 @@ for (let i=0; i<all.length; i+=20) {
       const header = html.split('</header>')[1]?.split('flow-root')[0] || ''
       const captions = [...header.matchAll(/<p\b[^>]*>(.*?)<\/p>/gs)].map(m=>unescapeText(m[1].replace(/<[^>]*>/g,''))).filter(Boolean)
       const links = [...new Set([...html.matchAll(/<a\b[^>]+>/g)].map(m=>attr(m[0],'href')).filter(Boolean))]
+      const edition = record ? translationArticle(record,article) : article
+      const blocks = getArticleContentWithoutInlineFaq(edition)
+      const duplicates = blocks.length - withoutRepeatedBibliography(edition,blocks).length
+      if (duplicates) {
+        for (const ref of edition.references) assert(links.includes(ref.url),pathname+' missing source '+ref.url)
+      }
+      assert.doesNotMatch(html,/\[\[[A-Z]+[0-9]+_[0-9]+\]\]/,pathname+' unresolved illustration marker')
       rows.push({slug:article.slug,locale:record?.locale||'en',pathname,h1,hero:attr(hero,'src'),
         priority:attr(hero,'fetchpriority'),loading:attr(hero,'loading'),width:attr(hero,'width'),height:attr(hero,'height'),
         missingAlt:images.filter(x=>!/\salt="/i.test(x)).length,captions,links,
-        displayedFaqs:displayed,schemaFaqs:schema?.mainEntity.length || 0,
+        displayedFaqs:displayed,schemaFaqs:schema?.mainEntity.length || 0,duplicates,
         ...inspectFigures(html,article.slug,record?.locale||'en')})
       count++
       if (h1!==1 || !hero) {console.warn('Check title or lead image',pathname);process.exitCode=1}

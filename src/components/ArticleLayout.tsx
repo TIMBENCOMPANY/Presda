@@ -211,6 +211,7 @@ import { TagList } from "@/components/TagList";
 import {
   articleSectionId,
   getArticleContentWithoutInlineFaq,
+  withoutRepeatedBibliography,
   getArticleFaqs,
   getArticleLastUpdated,
   getArticleSections
@@ -366,7 +367,7 @@ export function ArticleLayout({ article, relatedArticles, locale = "en", canonic
   const canonicalUrl = `https://presda.com${canonicalPath ?? `/articles/${article.slug}/`}`;
   const sections = getArticleSections(article);
   const faqs = locale === "en" ? getArticleFaqs(article) : article.faq ?? [];
-  const articleContent = getArticleContentWithoutInlineFaq(article);
+  const articleContent = withoutRepeatedBibliography(article, getArticleContentWithoutInlineFaq(article));
   const lastUpdated = getArticleLastUpdated(article);
   const chronicles36MobileTitleHeight = article.slug === "republic-venice-maritime-power-history" && (locale === "en" || locale === "es") ? " max-[480px]:min-h-[4lh]" : article.slug === "september-11-2001-attacks-victims-global-consequences" && locale === "fr" ? " max-[480px]:min-h-[5lh]" : "";
   const chronicles36FrenchMeta = locale === "fr" && ["suleiman-magnificent-ottoman-power-law-culture","caliphate-cordoba-al-andalus-knowledge-history","kingdom-dacia-decebalus-resistance-rome","republic-venice-maritime-power-history","september-11-2001-attacks-victims-global-consequences"].includes(article.slug);

@@ -122,6 +122,26 @@ export function getArticleReferences(article: Article): ArticleReference[] {
   return [];
 }
 
+// SourceBox already lists the complete bibliography in all four locales.
+// Keep the author's note and any distinct annotation. Preserve original indices
+// for links to headings, embedded graphics and localized tables.
+export function withoutRepeatedBibliography(article: Article, blocks: ArticleContentBlock[]): ArticleContentBlock[] {
+  const refs = getArticleReferences(article).filter(ref => ref.url);
+  if (refs.length < 3 || blocks.length < refs.length + 2) return blocks;
+  const urls = new Set(refs.map(ref => ref.url));
+  if (urls.size !== refs.length) return blocks;
+  const start = blocks.length - refs.length;
+  const previous = blocks[start - 1].block;
+  if (!previous.trim() || /^(?:#|\[)/.test(previous)) return blocks;
+  const tail = blocks.slice(start);
+  for (const { block } of tail) {
+    const match = /^\[[^\]\n]+\]\((https?:\/\/\S+)\)$/.exec(block);
+    if (!match || !urls.delete(match[1])) return blocks;
+  }
+  const exact = new Set(refs.map(ref => `[${ref.name}](${ref.url})`));
+  return [...blocks.slice(0, start), ...tail.filter(({ block }) => !exact.has(block))];
+}
+
 export function getArticleContentWithoutInlineFaq(article: Article): ArticleContentBlock[] {
   const faqIndex = article.content.findIndex((block) => block.trim().toLowerCase() === "## faq");
   const withOriginalIndex = article.content.map((block, originalIndex) => ({ block, originalIndex }));

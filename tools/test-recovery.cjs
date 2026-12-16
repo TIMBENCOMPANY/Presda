@@ -78,6 +78,22 @@ evaluate('In 2026 [study](https://example.org/2026)','[Estudio de 2025](https://
 assert.deepEqual(dateFlags.map(x=>x.alsoVisible),[true,false])
 const {getPublishedArticles}=require('../src/data/articles.ts')
 const { getArticleFaqs }=require('../src/lib/articleSeo.ts')
+const { withoutRepeatedBibliography }=require('../src/lib/articleSeo.ts')
+{
+  const references=['One','Two','Three'].map(name=>({name,url:'https://example.org/'+name}))
+  const links=references.map(r=>'['+r.name+']('+r.url+')')
+  const blocks=['Claim '+links[0],'## Methods','Source selection',...links].map((block,originalIndex)=>({block,originalIndex}))
+  const clean=items=>withoutRepeatedBibliography({references},items)
+  assert.deepEqual(clean(blocks),blocks.slice(0,3))
+  assert.equal(clean(blocks.slice(0,5)).length,5)
+  const annotated=structuredClone(blocks)
+  annotated[4].block=annotated[4].block.replace('[Two]','[See Table 2]')
+  assert.deepEqual(clean(annotated),[...blocks.slice(0,3),annotated[4]])
+  annotated[4].block+=' (limitations)'
+  assert.deepEqual(clean(annotated),annotated)
+  const orphanHeader=blocks.filter(b=>b.originalIndex!==2)
+  assert.deepEqual(clean(orphanHeader),orphanHeader)
+}
 const {organizationJsonLd}=require('../src/lib/seo.ts')
 const {getFeatureEvidence,getFeatureEvidenceImages}=require('../src/data/featureEvidencePhotos.ts')
 for (const key of ['brahim-diaz-real-madrid-contract-2031-report','the-rock-survivor-series-2026-appearance-anniversary']) {
