@@ -25,7 +25,7 @@
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bts-mama-awards-2026-five-wins-two-grand-prizes.jpg",
     "alt": "Visuel original fourni du groupe BTS avec un trophée devant un rideau noir, non authentifié comme photographie de la cérémonie d’Osaka de novembre 2026",
@@ -39,7 +39,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les dates sont bien les 20 et 21 novembre, et non une soirée unique. L’organisateur CJ ENM avait annoncé ce calendrier en mars. BTS a reçu trois récompenses le premier jour et deux le second. Additionner les résultats des deux chapitres explique le total de cinq et pourquoi le bilan final est daté du 21 novembre. [Source · www.cjenm.com](https://www.cjenm.com/en/news/2026-mama-awards-to-take-place-in-japan---from-november-2021/)"
+      "text": "Les dates sont bien les 20 et 21 novembre, et non une soirée unique. L’organisateur CJ ENM avait annoncé ce calendrier en mars. BTS a reçu trois récompenses le premier jour et deux le second. Additionner les résultats des deux chapitres explique le total de cinq et pourquoi le bilan final est daté du 21 novembre. [CJ ENM · Dates et lieu de la cérémonie à Osaka](https://www.cjenm.com/en/news/2026-mama-awards-to-take-place-in-japan---from-november-2021/)"
     },
     {
       "type": "table",
@@ -78,7 +78,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Korea Herald présente BTS comme le principal lauréat de la cérémonie. Cela ne signifie pas que le groupe a raflé toutes les catégories majeures : CORTIS a gagné Chanson de l’année pour REDRED et ENHYPEN a obtenu Fans’ Choice of the Year. Les quatre grands prix principaux ont donc été répartis entre trois groupes, BTS en recevant deux. [Source · www.koreaherald.com](https://www.koreaherald.com/article/10944819)"
+      "text": "Le Korea Herald présente BTS comme le principal lauréat de la cérémonie. Cela ne signifie pas que le groupe a raflé toutes les catégories majeures : CORTIS a gagné Chanson de l’année pour REDRED et ENHYPEN a obtenu Fans’ Choice of the Year. Les quatre grands prix principaux ont donc été répartis entre trois groupes, BTS en recevant deux. [The Korea Herald · Palmarès de BTS aux MAMA 2026](https://www.koreaherald.com/article/10944819)"
     },
     {
       "type": "paragraph",
@@ -106,7 +106,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette référence possède sa propre histoire. L’UNESCO décrit l’Arirang comme une forme de chant élaborée par les contributions de plusieurs générations et recréée dans des contextes sociaux variés. Son inscription de 2012 pour la République de Corée reconnaît une pratique vivante liée à l’identité, à la solidarité et à la communauté. Cette reconnaissance concerne la tradition populaire, pas le nouvel album en tant qu’enregistrement labellisé par l’UNESCO. [Source · ich.unesco.org](https://ich.unesco.org/en/decisions/7.COM/11.27)"
+      "text": "Cette référence possède sa propre histoire. L’UNESCO décrit l’Arirang comme une forme de chant élaborée par les contributions de plusieurs générations et recréée dans des contextes sociaux variés. Son inscription de 2012 pour la République de Corée reconnaît une pratique vivante liée à l’identité, à la solidarité et à la communauté. Cette reconnaissance concerne la tradition populaire, pas le nouvel album en tant qu’enregistrement labellisé par l’UNESCO. [UNESCO · Arirang et patrimoine vivant](https://ich.unesco.org/en/decisions/7.COM/11.27)"
     },
     {
       "type": "paragraph",
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le week-end a réuni des artistes établis et de nouveaux prétendants. Les deux grands prix de BTS côtoient la victoire de CORTIS pour Chanson de l’année et un nouveau grand prix du public pour ENHYPEN. Lire ces résultats ensemble donne une image plus complète que celle d’un événement réduit à un seul triomphe. Le titre des cinq récompenses reste exact sans effacer les réussites des autres. [Source · www.koreaherald.com](https://www.koreaherald.com/article/10944819)"
+      "text": "Le week-end a réuni des artistes établis et de nouveaux prétendants. Les deux grands prix de BTS côtoient la victoire de CORTIS pour Chanson de l’année et un nouveau grand prix du public pour ENHYPEN. Lire ces résultats ensemble donne une image plus complète que celle d’un événement réduit à un seul triomphe. Le titre des cinq récompenses reste exact sans effacer les réussites des autres. [The Korea Herald · Palmarès de BTS aux MAMA 2026](https://www.koreaherald.com/article/10944819)"
     },
     {
       "type": "paragraph",
@@ -163,11 +163,11 @@
       "url": "https://en.yna.co.kr/view/AEN20261121001851315"
     },
     {
-      "label": "Source · www.cjenm.com",
+      "label": "CJ ENM · Dates et lieu de la cérémonie à Osaka",
       "url": "https://www.cjenm.com/en/news/2026-mama-awards-to-take-place-in-japan---from-november-2021/"
     },
     {
-      "label": "Source · www.koreaherald.com",
+      "label": "The Korea Herald · Palmarès de BTS aux MAMA 2026",
       "url": "https://www.koreaherald.com/article/10944819"
     },
     {
@@ -187,7 +187,7 @@
       "url": "https://ibighit.com/en/bts/tour/"
     },
     {
-      "label": "Source · ich.unesco.org",
+      "label": "UNESCO · Arirang et patrimoine vivant",
       "url": "https://ich.unesco.org/en/decisions/7.COM/11.27"
     }
   ],

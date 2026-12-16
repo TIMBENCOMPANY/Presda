@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-30",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/birth-united-nations-charter-1945.jpg",
     "alt": "Ilustración con IA de una ceremonia diplomática internacional imaginaria",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Las Naciones Unidas comenzaron a existir el 24 de octubre de 1945, cuando entró en vigor su Carta. El tratado había sido firmado en San Francisco el 26 de junio por 50 países. Polonia firmó después y pasó a integrar los 51 miembros originarios. Son etapas distintas de una misma fundación. [Fuente · www.un.org (2)](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [Fuente · treaties.un.org](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1)"
+      "text": "Las Naciones Unidas comenzaron a existir el 24 de octubre de 1945, cuando entró en vigor su Carta. El tratado había sido firmado en San Francisco el 26 de junio por 50 países. Polonia firmó después y pasó a integrar los 51 miembros originarios. Son etapas distintas de una misma fundación. [Fuente · www.un.org (2)](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [ONU, firmas y ratificaciones de la Carta](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1)"
     },
     {
       "type": "paragraph",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Sociedad de Naciones ya había intentado organizar la seguridad colectiva tras la Primera Guerra Mundial. Nació el 10 de enero de 1920, pero no alcanzó una participación universal: Estados Unidos nunca ingresó. Su existencia no evitó otra guerra mundial. [Fuente · www.ungeneva.org](https://www.ungeneva.org/en/about/league-of-nations/overview)"
+      "text": "La Sociedad de Naciones ya había intentado organizar la seguridad colectiva tras la Primera Guerra Mundial. Nació el 10 de enero de 1920, pero no alcanzó una participación universal: Estados Unidos nunca ingresó. Su existencia no evitó otra guerra mundial. [ONU Ginebra, legado de la Sociedad de Naciones](https://www.ungeneva.org/en/about/league-of-nations/overview)"
     },
     {
       "type": "table",
@@ -87,7 +87,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La ONU fue una nueva organización creada por otro tratado, no una Sociedad de Naciones rebautizada. Parte de la cooperación anterior preparó instituciones posteriores, mientras la Sociedad existió hasta 1946. Ese solapamiento impide imaginar un simple cambio de nombre de un día para otro. [Fuente · www.ungeneva.org](https://www.ungeneva.org/en/about/league-of-nations/overview)"
+      "text": "La ONU fue una nueva organización creada por otro tratado, no una Sociedad de Naciones rebautizada. Parte de la cooperación anterior preparó instituciones posteriores, mientras la Sociedad existió hasta 1946. Ese solapamiento impide imaginar un simple cambio de nombre de un día para otro. [ONU Ginebra, legado de la Sociedad de Naciones](https://www.ungeneva.org/en/about/league-of-nations/overview)"
     },
     {
       "type": "heading",
@@ -123,7 +123,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Polonia no participó en San Francisco porque no estaba representado un gobierno polaco reconocido de forma general. Firmó el 15 de octubre. Eso explica la diferencia entre los 50 países de la ceremonia de junio y los 51 miembros originarios, sin necesidad de imaginar una delegación oculta en las fotografías. [Fuente · www.un.org (2)](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [Fuente · treaties.un.org](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1)"
+      "text": "Polonia no participó en San Francisco porque no estaba representado un gobierno polaco reconocido de forma general. Firmó el 15 de octubre. Eso explica la diferencia entre los 50 países de la ceremonia de junio y los 51 miembros originarios, sin necesidad de imaginar una delegación oculta en las fotografías. [Fuente · www.un.org (2)](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [ONU, firmas y ratificaciones de la Carta](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1)"
     },
     {
       "type": "heading",
@@ -163,7 +163,7 @@
     },
     {
       "type": "paragraph",
-      "text": "No todas las tareas hoy asociadas con la ONU estaban definidas en San Francisco. El mantenimiento de la paz se desarrolló en la práctica desde 1948, con observadores militares en Oriente Medio. La historia institucional distingue esas primeras misiones de las operaciones complejas de décadas posteriores. [Fuente · peacekeeping.un.org](https://peacekeeping.un.org/en/our-history)"
+      "text": "No todas las tareas hoy asociadas con la ONU estaban definidas en San Francisco. El mantenimiento de la paz se desarrolló en la práctica desde 1948, con observadores militares en Oriente Medio. La historia institucional distingue esas primeras misiones de las operaciones complejas de décadas posteriores. [ONU, historia del mantenimiento de la paz desde 1948](https://peacekeeping.un.org/en/our-history)"
     },
     {
       "type": "paragraph",
@@ -196,11 +196,11 @@
       "url": "https://www.un.org/en/about-us/un-charter/full-text"
     },
     {
-      "label": "Fuente · treaties.un.org",
+      "label": "ONU, firmas y ratificaciones de la Carta",
       "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1"
     },
     {
-      "label": "Fuente · peacekeeping.un.org",
+      "label": "ONU, historia del mantenimiento de la paz desde 1948",
       "url": "https://peacekeeping.un.org/en/our-history"
     },
     {
@@ -208,7 +208,7 @@
       "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
     },
     {
-      "label": "Fuente · www.ungeneva.org",
+      "label": "ONU Ginebra, legado de la Sociedad de Naciones",
       "url": "https://www.ungeneva.org/en/about/league-of-nations/overview"
     }
   ],

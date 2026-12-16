@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "L’Organisation des Nations unies naît juridiquement le 24 octobre 1945, lorsque sa Charte entre en vigueur. Le traité avait été signé à San Francisco le 26 juin par 50 pays. La Pologne le signe ensuite et figure parmi les 51 membres originaires. Ces dates correspondent à des étapes différentes d’une même fondation. [Source · www.un.org (2)](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [Source · treaties.un.org](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1)"
+      "text": "L’Organisation des Nations unies naît juridiquement le 24 octobre 1945, lorsque sa Charte entre en vigueur. Le traité avait été signé à San Francisco le 26 juin par 50 pays. La Pologne le signe ensuite et figure parmi les 51 membres originaires. Ces dates correspondent à des étapes différentes d’une même fondation. [Source · www.un.org (2)](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [ONU, signatures et ratifications de la Charte](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1)"
     },
     {
       "type": "paragraph",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Société des Nations avait déjà tenté d’organiser la sécurité collective après la Première Guerre mondiale. Elle naît le 10 janvier 1920, sans parvenir à une participation universelle : les États-Unis n’y adhèrent pas. Son existence n’empêche pas une nouvelle guerre mondiale. [Source · www.ungeneva.org](https://www.ungeneva.org/en/about/league-of-nations/overview)"
+      "text": "La Société des Nations avait déjà tenté d’organiser la sécurité collective après la Première Guerre mondiale. Elle naît le 10 janvier 1920, sans parvenir à une participation universelle : les États-Unis n’y adhèrent pas. Son existence n’empêche pas une nouvelle guerre mondiale. [ONU Genève, héritage de la Société des Nations](https://www.ungeneva.org/en/about/league-of-nations/overview)"
     },
     {
       "type": "table",
@@ -87,7 +87,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’ONU est une nouvelle organisation fondée par un nouveau traité, non une simple SDN rebaptisée. Des travaux de coopération antérieurs préparent certaines institutions ultérieures, tandis que la Société existe jusqu’en 1946. Ce chevauchement exclut l’idée d’un changement de nom en une nuit. [Source · www.ungeneva.org](https://www.ungeneva.org/en/about/league-of-nations/overview)"
+      "text": "L’ONU est une nouvelle organisation fondée par un nouveau traité, non une simple SDN rebaptisée. Des travaux de coopération antérieurs préparent certaines institutions ultérieures, tandis que la Société existe jusqu’en 1946. Ce chevauchement exclut l’idée d’un changement de nom en une nuit. [ONU Genève, héritage de la Société des Nations](https://www.ungeneva.org/en/about/league-of-nations/overview)"
     },
     {
       "type": "heading",
@@ -123,7 +123,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Pologne n’est pas représentée à San Francisco faute de gouvernement polonais généralement reconnu. Elle signe le 15 octobre. Voilà pourquoi 50 pays participent à la signature de juin alors que l’ONU compte 51 membres originaires. Il ne manque pas une délégation sur les photographies. [Source · www.un.org (2)](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [Source · treaties.un.org](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1)"
+      "text": "La Pologne n’est pas représentée à San Francisco faute de gouvernement polonais généralement reconnu. Elle signe le 15 octobre. Voilà pourquoi 50 pays participent à la signature de juin alors que l’ONU compte 51 membres originaires. Il ne manque pas une délégation sur les photographies. [Source · www.un.org (2)](https://www.un.org/en/about-us/history-of-the-un/san-francisco-conference) [ONU, signatures et ratifications de la Charte](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1)"
     },
     {
       "type": "heading",
@@ -163,7 +163,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les activités aujourd’hui associées à l’ONU ne sont pas toutes prêtes en 1945. Le maintien de la paix se développe dans la pratique, à partir de l’envoi d’observateurs militaires au Moyen-Orient en 1948. L’histoire officielle distingue ces missions initiales des opérations complexes apparues plus tard. [Source · peacekeeping.un.org](https://peacekeeping.un.org/en/our-history)"
+      "text": "Les activités aujourd’hui associées à l’ONU ne sont pas toutes prêtes en 1945. Le maintien de la paix se développe dans la pratique, à partir de l’envoi d’observateurs militaires au Moyen-Orient en 1948. L’histoire officielle distingue ces missions initiales des opérations complexes apparues plus tard. [ONU, histoire du maintien de la paix depuis 1948](https://peacekeeping.un.org/en/our-history)"
     },
     {
       "type": "paragraph",
@@ -196,11 +196,11 @@
       "url": "https://www.un.org/en/about-us/un-charter/full-text"
     },
     {
-      "label": "Source · treaties.un.org",
+      "label": "ONU, signatures et ratifications de la Charte",
       "url": "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1"
     },
     {
-      "label": "Source · peacekeeping.un.org",
+      "label": "ONU, histoire du maintien de la paix depuis 1948",
       "url": "https://peacekeeping.un.org/en/our-history"
     },
     {
@@ -208,7 +208,7 @@
       "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
     },
     {
-      "label": "Source · www.ungeneva.org",
+      "label": "ONU Genève, héritage de la Société des Nations",
       "url": "https://www.ungeneva.org/en/about/league-of-nations/overview"
     }
   ],
