@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Une place publique de Shenzhen s’est transformée en scène de démonstration robotique le 17 novembre 2026. Des reportages décrivent 151 humanoïdes exécutant une danse coordonnée, parmi lesquels le T800 de grande taille d’EngineAI. Des images de CBS reprises par KYMA le lendemain présentent l’événement comme un record Guinness. [Source · kyma.com](https://kyma.com/news/national-world/2026/11/18/robots-set-record-for-synchronized-dancing/)"
+      "text": "Une place publique de Shenzhen s’est transformée en scène de démonstration robotique le 17 novembre 2026. Des reportages décrivent 151 humanoïdes exécutant une danse coordonnée, parmi lesquels le T800 de grande taille d’EngineAI. Des images de CBS reprises par KYMA le lendemain présentent l’événement comme un record Guinness. [CBS via KYMA, danse synchronisée à Shenzhen](https://kyma.com/news/national-world/2026/11/18/robots-set-record-for-synchronized-dancing/)"
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
   ],
   "sources": [
     {
-      "label": "Source · kyma.com",
+      "label": "CBS via KYMA, danse synchronisée à Shenzhen",
       "url": "https://kyma.com/news/national-world/2026/11/18/robots-set-record-for-synchronized-dancing/"
     },
     {

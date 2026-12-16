@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-04",
     "terminologyChecked": true
   },
-  "title": "El tiburón viral de Corea del Sur atrae a 600.000 visitantes a un canal de Busan",
-  "seoTitle": "El tiburón viral de Corea del Sur: 600.000 visitas en Busan",
-  "description": "Bukang-i, el tiburón viral de Busan, atrajo más de 600.000 visitas. La cronología del rescate, las cifras actualizadas y las preocupaciones por su bienestar.",
-  "excerpt": "Bukang-i, un tiburón de 3,5 metros, se convirtió en la inesperada celebridad de Busan. Entre multitudes y un título de embajador honorario, su regreso seguro al mar sigue siendo la prioridad.",
+  "title": "¿Qué pasó con el tiburón del canal de Busan?",
+  "seoTitle": "¿Qué pasó con el tiburón del canal de Busan?",
+  "description": "Tras dos intentos de rescate en Busan, pasaron 11 días sin avistamientos de Bukang-i. En noviembre aún no se había confirmado su regreso a mar abierto.",
+  "excerpt": "Tras dos intentos de rescate en Busan, pasaron 11 días sin avistamientos de Bukang-i. En noviembre aún no se había confirmado su regreso a mar abierto.",
   "headlineHighlights": {
-    "red": "tiburón viral",
-    "gold": "600.000 visitantes"
+    "red": "tiburón",
+    "gold": "Busan"
   },
   "keywords": [
     "Bukang-i",
@@ -37,7 +37,7 @@
     },
     {
       "question": "¿Han rescatado a Bukang-i?",
-      "answer": "La última actualización verificada consultada para la publicación, del 3 de octubre, no confirmó un regreso a mar abierto. Las operaciones del 29 de septiembre con embarcaciones y del 2 de octubre con una red no completaron el rescate."
+      "answer": "El informe del 6 de noviembre registró 11 días sin avistamientos. No confirmó que ninguna de las dos operaciones lograra llevar al tiburón a mar abierto."
     },
     {
       "question": "¿Por qué retiraron la red?",
@@ -47,7 +47,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-04",
-  "updatedAt": "2026-10-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bukang-i-busan-shark-rescue.png",
     "alt": "Ilustración editorial editada de un tiburón en un canal de agua turquesa, una embarcación blanca de rescate y espectadores desenfocados en el muelle"
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Según Yonhap, hasta el 28 de septiembre se habían registrado más de 600.000 visitas. Ese es el hito que recoge el título de este artículo. Desde entonces, la historia ha avanzado: una actualización de la tarde del 3 de octubre situó las visitas acumuladas al parque por encima de 800.000. Son cifras de afluencia registradas a lo largo del tiempo, no un recuento verificado de personas distintas. [Yonhap: preparativos del rescate y visitas, 2 de octubre de 2026](https://www.koreatimes.co.kr/southkorea/environment-animals/20261002/rescue-operation-for-busan-shark-set-to-resume) [Yonhap: retirada de la red y seguimiento, 3 de octubre de 2026](https://www.yna.co.kr/view/AKR20261003028551051)"
+      "text": "Según Yonhap, el parque superó las 600.000 visitas el 28 de septiembre y las 800.000 el 3 de octubre. Una misma persona pudo acudir varias veces. [Yonhap: preparativos del rescate y visitas, 2 de octubre de 2026](https://www.koreatimes.co.kr/southkorea/environment-animals/20261002/rescue-operation-for-busan-shark-set-to-resume) [Yonhap: retirada de la red y seguimiento, 3 de octubre de 2026](https://www.yna.co.kr/view/AKR20261003028551051)"
     },
     {
       "type": "heading",
@@ -139,11 +139,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Bukang-i ha proporcionado a Busan un espectáculo colectivo extraordinario, pero la popularidad y un rescate exitoso son medidas distintas. Una gran audiencia, un apodo y un título honorífico no responden a la pregunta esencial: si el tiburón puede regresar con seguridad a aguas abiertas adecuadas."
+      "text": "El 6 de noviembre, Yonhap informó de que llevaban 11 días consecutivos sin ver al tiburón cerca de la salida del canal. [Yonhap, 6 de noviembre de 2026](https://en.yna.co.kr/view/AEN20261106003300315)"
     },
     {
       "type": "paragraph",
-      "text": "En la última actualización verificada descrita aquí, no se había confirmado un regreso exitoso a mar abierto. Un desenlace responsable debe basarse en un resultado observado, no en una suposición a partir de una embarcación, una red o un movimiento prometedor hacia la salida."
+      "text": "Es posible que el tiburón saliera del canal. Al perderlo de vista, los observadores no pudieron confirmar qué ruta siguió ni en qué estado se encontraba."
     },
     {
       "type": "paragraph",
@@ -151,6 +151,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Yonhap, 6 de noviembre de 2026",
+      "url": "https://en.yna.co.kr/view/AEN20261106003300315"
+    },
     {
       "label": "Reuters: termina el segundo intento de rescate, 2 de octubre de 2026",
       "url": "https://www.marketscreener.com/news/shark-remains-stranded-in-south-korean-canal-after-second-rescue-attempt-ends-ce785ddad181ff2d"

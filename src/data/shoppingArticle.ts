@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const shoppingArticle: Article = {
   "id": "236",
   "slug": "shopping-psychology-what-drives-women-to-buy",
-  "title": "SHOPPING PSYCHOLOGY: WHAT DRIVES WOMEN TO BUY?",
-  "seoTitle": "Shopping Psychology: What Drives Women to Buy?",
+  "title": "How context shapes shopping decisions",
+  "seoTitle": "How context shapes shopping decisions",
   "metaDescription": "Explore shopping, emotion, reward, identity and social influence through verified psychology research, without gender stereotypes or dopamine myths.",
   "excerpt": "Explore shopping, emotion, reward, identity and social influence through verified psychology research, without gender stereotypes or dopamine myths.",
   "category": "Lifestyle",
   "schemaType": "Article",
   "date": "2026-10-11",
-  "lastUpdated": "2026-10-11",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "14 min read",
   "headlineHighlights": {
-    "red": "SHOPPING",
-    "gold": "WOMEN"
+    "red": "context",
+    "gold": "shopping decisions"
   },
   "coverImage": "/articles/shopping-mall-ai-editorial-illustration.png",
   "coverAlt": "AI-generated editorial illustration of a woman carrying branded shopping bags in an imagined mall, not a real shopper, authentic event photograph or brand endorsement",
@@ -30,7 +30,7 @@ export const shoppingArticle: Article = {
     "Identity"
   ],
   "content": [
-    "Picture a woman entering a mall with a clear task: replace a worn pair of shoes. A window suggests a different outfit; a message announces a sale; a familiar bag brings back a memory. By the time she reaches the checkout, the practical errand may have acquired emotional and social meanings. This scene is imagined, not a report about an actual shopper. It illustrates how a purchase can become more than a transaction without revealing any universal truth about women.",
+    "In 2005, psychologist Janet Hyde reviewed 46 meta-analyses and found more similarities than differences between men and women on most psychological measures. That finding sets a limit on what we can infer at the checkout. A receipt shows what someone bought. It cannot tell us whether a discount, a deadline or a gift prompted the purchase.",
     "Shopping decisions arise from needs, expectations, emotions, available resources and the environment in which choices occur. Women are not one psychological category, and men are not immune to the same mechanisms. Research on reward, identity and impulse buying provides useful explanations, but it does not support the claim that women are biologically programmed to spend. The interesting question is how a particular person, facing particular pressures, comes to want a particular thing.",
     "## Shopping is a task, an experience and sometimes a social activity",
     "Buying food, replacing work clothes, choosing a gift and browsing fashion are different activities even when they happen in the same store. Their goals differ: efficiency, care for someone else, curiosity, pleasure or a practical solution. A shopping trip may include several at once. Treating every bag as evidence of indulgence erases the work behind many purchases, while treating every purchase as a necessity erases the enjoyment that can also be part of it.",

@@ -7540,7 +7540,7 @@ export const articles: Article[] = [
     "excerpt": "Behind skilled migration is a human decision about work, family and the future. From Ghana’s health workers to India’s technology diaspora, brain drain brings real losses, possible gains and difficult choices.",
     "category": "Lifestyle",
     "date": "2026-09-19",
-    "lastUpdated": "2026-09-19",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/brain-drain-sunset-departures-journeys-ahead.png",
     "coverAlt": "Illustration of four professionals with luggage at an airport departure gate at sunset, representing the decision to work abroad",
@@ -7555,7 +7555,7 @@ export const articles: Article[] = [
       "Work and life"
     ],
     "content": [
-      "An airport departure is the visible part of a much longer decision. Before the suitcase comes the job application, the conversation with a partner, the calculation of rent and school fees, and the question of who will look after a parent. Leaving can promise professional freedom while creating a private ache that no salary quite settles.",
+      "A nurse who moves abroad can earn more and send money home. Can the clinic that employed her still cover its night shifts? The answer depends in part on how many other nurses the region trains and retains.",
       "Brain drain is usually described from the country’s point of view: a hospital loses a doctor, a university loses a researcher, an engineering firm loses experience. From the person’s point of view, the same departure may mean finally being able to practise a profession properly, support a family or plan beyond the next crisis.",
       "Both perspectives matter. People are entitled to build lives elsewhere. Communities also need functioning clinics, competent institutions and opportunities for the next generation. Understanding skilled migration means holding these realities together without turning migrants into villains or treating a degree as a measure of human worth.",
       "Evidence reviewed September 19, 2026. Publication years and observation years are distinguished below. The supplied airport hero is an illustration, not a photograph documenting particular migrants or journeys.",
@@ -11066,18 +11066,18 @@ export const articles: Article[] = [
   {
     "id": "091",
     "slug": "spanish-empire-columbus-conquest-silver-global-history",
-    "title": "SPANISH EMPIRE: HOW COLUMBUS OPENED THE DOOR TO THE FIRST GLOBAL EMPIRE",
-    "seoTitle": "Spanish Empire: Columbus, Conquest, Silver and Global Power",
+    "title": "How Spain built an empire across two oceans",
+    "seoTitle": "How Spain built an empire across two oceans",
     "metaDescription": "Explore the Spanish Empire from Columbus and Indigenous alliances to Potosí silver, Manila trade, colonial exploitation, independence and its global legacy.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "SPANISH EMPIRE",
-      "gold": "FIRST GLOBAL EMPIRE"
+      "red": "Spain",
+      "gold": "two oceans"
     },
     "excerpt": "Columbus opened an Atlantic route. Conquest, Indigenous alliances and silver connected two oceans, at an immense human cost. Discover how Spain built and lost a global empire.",
     "category": "History",
     "date": "2026-09-16",
-    "lastUpdated": "2026-09-16",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/spanish-empire-conquest-americas.webp",
     "coverAlt": "Editorial historical reconstruction of Spanish conquistadors arriving on a Caribbean shore beside sailing ships; not a documentary depiction of Columbus’s landing",

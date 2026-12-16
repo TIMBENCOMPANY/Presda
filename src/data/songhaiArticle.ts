@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const songhaiArticle: Article = {
   "id": "232",
   "slug": "songhai-empire-gao-askia-tondibi-1591",
-  "title": "THE SONGHAI EMPIRE: THE GLORY AND FALL OF WEST AFRICA'S GIANT",
-  "seoTitle": "Songhai Empire: Gao, Askia Muhammad and Tondibi in 1591",
+  "title": "The Songhai Empire from Gao to the defeat at Tondibi",
+  "seoTitle": "The Songhai Empire from Gao to the defeat at Tondibi",
   "metaDescription": "Explore Songhai's rise, Gao's political power, Timbuktu's scholarship and the Saadian invasion of 1591, with sourced maps and historical uncertainties.",
   "excerpt": "Explore Songhai's rise, Gao's political power, Timbuktu's scholarship and the Saadian invasion of 1591, with sourced maps and historical uncertainties.",
   "category": "History",
   "schemaType": "Article",
   "date": "2026-10-10",
-  "lastUpdated": "2026-10-10",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "15 min read",
   "headlineHighlights": {
-    "red": "SONGHAI EMPIRE",
-    "gold": "WEST AFRICA"
+    "red": "Songhai Empire",
+    "gold": "Tondibi"
   },
   "coverImage": "/articles/songhai-river-city-ai-historical-reconstruction.png",
   "coverAlt": "AI-generated historical reconstruction of an imagined Songhai river city with a ruler on the right, not a documented person or an authentic historical scene",

@@ -14,7 +14,7 @@ export const singaporeArticle: Article = {
   "category": "World",
   "schemaType": "Article",
   "date": "2026-10-04",
-  "lastUpdated": "2026-10-04",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "8 min read",
@@ -34,7 +34,7 @@ export const singaporeArticle: Article = {
     "seoul-physical-ai-robots-living-lab"
   ],
   "content": [
-    "At Marina Bay, Singapore’s transformation looks almost effortless: towers, illuminated water and a skyline built to be recognised. The harder achievement is less photogenic. It lies in industrial estates, classrooms, housing blocks and the routines that allow a ship, a business or a household to plan its next move. Wealth was built through those systems long before it became a view.",
+    "On 9 August 1965, Singapore became an independent republic. Its port could reach customers around the world, but factories on the island had only a small domestic market. Who would buy what they made?",
     "Singapore became rich by making a small economy useful to much larger ones. It combined international trade and foreign investment with capable public institutions, mass housing and education. Geography helped, but the key was turning a strategic location into reliable services and progressively more valuable work. This is an account of that process, and of the compromises it involved.",
     "## 1965: INDEPENDENCE WITHOUT A COMFORTABLE SAFETY NET",
     "On 9 August 1965, Singapore became independent after separating from Malaysia. It had little land, few natural resources and a small domestic market. Yet the familiar image of a country starting from nothing is misleading: Singapore already had a trading economy and institutions inherited from its colonial past. Vulnerability and useful assets existed together. [National Archives: Singapore’s independence proclamation, 1965](https://corporate.nas.gov.sg/discover-archives/media/proclamationofsingapore/) [National Heritage Board: 50 years of economic development](https://www.roots.gov.sg/stories-landing/stories/transforming-landscapes-improving-lives-50-years-of-economic-development/story)",

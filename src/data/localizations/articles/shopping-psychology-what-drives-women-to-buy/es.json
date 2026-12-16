@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-11",
     "terminologyChecked": true
   },
-  "title": "PSICOLOGÍA DE LAS COMPRAS: ¿QUÉ IMPULSA A LAS MUJERES A COMPRAR?",
-  "seoTitle": "Psicología de las compras: ¿qué impulsa a las mujeres?",
+  "title": "Cómo influye el contexto en las compras",
+  "seoTitle": "Cómo influye el contexto en las compras",
   "description": "Emociones, recompensa, identidad e influencia social: una mirada científica a las compras, sin estereotipos de género ni mitos sobre la dopamina.",
   "excerpt": "Emociones, recompensa, identidad e influencia social: una mirada científica a las compras, sin estereotipos de género ni mitos sobre la dopamina.",
   "headlineHighlights": {
-    "red": "COMPRAS",
-    "gold": "MUJERES"
+    "red": "contexto",
+    "gold": "compras"
   },
   "keywords": [
     "Psicología de las compras",
@@ -30,7 +30,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-10-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/shopping-mall-ai-editorial-illustration.png",
     "alt": "Ilustración editorial generada por IA de una mujer con bolsas de marcas en un centro comercial imaginario, no una compradora real ni prueba de respaldo de las marcas"
@@ -38,7 +38,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Imagine a una mujer entrando en un centro comercial con una tarea clara: sustituir unos zapatos gastados. Un escaparate sugiere otro conjunto; un mensaje anuncia una oferta; una bolsa familiar despierta un recuerdo. Al llegar a la caja, el encargo práctico quizá haya adquirido significados emocionales y sociales. Es una escena imaginaria, no un reportaje sobre una compradora real. Ilustra cómo una compra puede superar la transacción sin revelar una verdad universal sobre las mujeres."
+      "text": "En 2005, la psicóloga Janet Hyde revisó 46 metaanálisis. En la mayoría de las medidas psicológicas observó más semejanzas que diferencias entre hombres y mujeres. El recibo indica qué se compró, pero no si el motivo fue un descuento, la prisa o la búsqueda de un regalo."
     },
     {
       "type": "paragraph",

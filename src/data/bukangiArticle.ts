@@ -3,18 +3,18 @@ import type { Article } from "@/data/articles";
 export const bukangiArticle: Article = {
   "id": "187",
   "slug": "south-korea-viral-shark-busan",
-  "title": "South Korea’s Viral Shark Draws 600,000 Visitors to a Busan Canal",
-  "seoTitle": "South Korea’s Viral Shark: 600,000 Visitors in Busan",
-  "metaDescription": "Bukang-i, Busan’s viral shark, drew more than 600,000 visits. Read the verified rescue timeline, updated visitor figures and concerns for its welfare.",
-  "excerpt": "Bukang-i, a 3.5-metre shark, became Busan’s unlikely celebrity. Behind the crowds and honorary ambassador title, rescuers are still trying to secure its safe return to open water.",
+  "title": "What happened to the shark in Busan’s canal?",
+  "seoTitle": "What happened to the shark in Busan’s canal?",
+  "metaDescription": "After two rescue attempts in Busan, Bukang-i went unseen for 11 days. A November report left the shark’s return to open water unconfirmed.",
+  "excerpt": "After two rescue attempts in Busan, Bukang-i went unseen for 11 days. A November report left the shark’s return to open water unconfirmed.",
   "headlineHighlights": {
-    "red": "South Korea’s Viral Shark",
-    "gold": "600,000 Visitors"
+    "red": "shark",
+    "gold": "Busan"
   },
   "category": "World",
   "schemaType": "NewsArticle",
   "date": "2026-10-04",
-  "lastUpdated": "2026-10-04",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "5 min read",
@@ -31,7 +31,7 @@ export const bukangiArticle: Article = {
   "relatedSlugs": [],
   "content": [
     "A shark swimming through a narrow city canal has turned Busan’s North Port into an unlikely gathering place. Bukang-i, an approximately 3.5-metre shark first spotted on September 18, 2026, has drawn crowds to the waterfront and attention far beyond South Korea’s second-largest city. Reuters reports that experts believe it could be a bronze whaler, rather than presenting the species identification as certain. [Reuters: second rescue attempt ends, October 2, 2026](https://www.marketscreener.com/news/shark-remains-stranded-in-south-korean-canal-after-second-rescue-attempt-ends-ce785ddad181ff2d)",
-    "More than 600,000 visits had been recorded by September 28, according to Yonhap. That is the milestone in this article’s headline. The story has since moved on: an October 3 evening update put cumulative park visits above 800,000. These are reported visitor counts over time, not a verified count of distinct people. [Yonhap: rescue preparations and visitor milestone, October 2, 2026](https://www.koreatimes.co.kr/southkorea/environment-animals/20261002/rescue-operation-for-busan-shark-set-to-resume) [Yonhap: net removed, monitoring continues, October 3, 2026](https://www.yna.co.kr/view/AKR20261003028551051)",
+    "Yonhap reported more than 600,000 visits by September 28 and over 800,000 by October 3. A person who returned could count more than once. [Yonhap: rescue preparations and visitor milestone, October 2, 2026](https://www.koreatimes.co.kr/southkorea/environment-animals/20261002/rescue-operation-for-busan-shark-set-to-resume) [Yonhap: net removed, monitoring continues, October 3, 2026](https://www.yna.co.kr/view/AKR20261003028551051)",
     "## A WILD ANIMAL IN AN UNEXPECTED SETTING",
     "The contrast explains much of the fascination. Instead of a distant fin offshore, people could watch a large shark moving through an urban waterway near high-rise buildings and a major railway station. Its nickname combines Bukhang, meaning North Port, with the Korean ending “i”. It became a recognisable local character almost as quickly as it became a news story. [Reuters: second rescue attempt ends, October 2, 2026](https://www.marketscreener.com/news/shark-remains-stranded-in-south-korean-canal-after-second-rescue-attempt-ends-ce785ddad181ff2d)",
     "Yet visibility should not be confused with understanding. The shark’s movements do not tell observers why it entered the canal or why it remained. Describing it as trapped captures the rescue concern, but does not mean the waterway is a sealed enclosure with no route to the sea.",
@@ -51,11 +51,12 @@ export const bukangiArticle: Article = {
     "Authorities’ concern is that a prolonged stay could weaken the shark. Yonhap’s reporting on the rescue preparations described worries about stamina and the suitability of an extended stay in the canal. It is a reason to monitor the animal carefully, not evidence by itself that a medical crisis has already occurred. [Yonhap: concerns over a prolonged stay, September 28, 2026](https://en.yna.co.kr/view/AEN20260928003451315)",
     "An October 2 Yonhap report also said feeding had not been observed. That wording matters: an absence of observed feeding does not establish that the shark has eaten nothing. Likewise, being visible and active is not enough to rule out a developing welfare problem. [Yonhap: rescue preparations and visitor milestone, October 2, 2026](https://www.koreatimes.co.kr/southkorea/environment-animals/20261002/rescue-operation-for-busan-shark-set-to-resume)",
     "## THE OUTCOME THAT MATTERS",
-    "Bukang-i has given Busan an extraordinary shared spectacle, but popularity and a successful rescue are different measures. A large audience, a nickname and an honorary title cannot answer the question that matters most: whether the shark can return safely to suitable open water.",
-    "As of the latest verified update above, no successful return to open sea had been confirmed. The responsible ending remains an observed outcome, not an assumption based on a boat, a net or a promising movement towards the exit.",
+    "On November 6, Yonhap reported 11 consecutive days without a sighting of the shark near the canal exit. [Yonhap, November 6, 2026](https://en.yna.co.kr/view/AEN20261106003300315)",
+    "The shark may have left the canal. Observers could no longer locate it, so they could confirm neither the route it took nor its condition.",
     "Image note: The hero image is an edited editorial illustration supplied to PRESDA. It depicts a shark, waterfront spectators and a white rescue boat; it is not presented as an authenticated photograph of the rescue operation."
   ],
   "references": [
+      {"name":"Yonhap, November 6, 2026","url":"https://en.yna.co.kr/view/AEN20261106003300315"},
     {
       "name": "Reuters: second rescue attempt ends, October 2, 2026",
       "url": "https://www.marketscreener.com/news/shark-remains-stranded-in-south-korean-canal-after-second-rescue-attempt-ends-ce785ddad181ff2d"
@@ -96,7 +97,7 @@ export const bukangiArticle: Article = {
     },
     {
       "question": "Has Bukang-i been rescued?",
-      "answer": "The latest verified update reviewed for publication, from October 3, did not confirm a return to open sea. A September 29 boat operation and an October 2 net operation failed to complete the rescue."
+      "answer": "The November 6 report documented 11 days without a sighting. It did not establish that either rescue attempt took the shark out to sea."
     },
     {
       "question": "Why was the net removed?",

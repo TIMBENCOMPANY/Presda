@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le 11 novembre 2026, la crise du logement a fait descendre salariés et locataires dans les mêmes rues. Selon EFE, une grève générale de 24 heures a perturbé les transports publics et interrompu le travail dans certains ports et usines. Des milliers de personnes ont ensuite manifesté, notamment à Madrid et à Barcelone, pour les loyers et les salaires. [Source: efe.com](https://efe.com/english/economy/2026-11-11/spain-general-strike/)"
+      "text": "Le 11 novembre 2026, la crise du logement a fait descendre salariés et locataires dans les mêmes rues. Selon EFE, une grève générale de 24 heures a perturbé les transports publics et interrompu le travail dans certains ports et usines. Des milliers de personnes ont ensuite manifesté, notamment à Madrid et à Barcelone, pour les loyers et les salaires. [EFE, grève générale espagnole du 11 novembre](https://efe.com/english/economy/2026-11-11/spain-general-strike/)"
     },
     {
       "type": "heading",
@@ -72,7 +72,7 @@
   ],
   "sources": [
     {
-      "label": "Source: efe.com",
+      "label": "EFE, grève générale espagnole du 11 novembre",
       "url": "https://efe.com/english/economy/2026-11-11/spain-general-strike/"
     },
     {

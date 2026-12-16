@@ -9,7 +9,7 @@ export const sexEducationArticle: Article = {
   "category": "Lifestyle",
   "schemaType": "Article",
   "date": "2026-10-14",
-  "lastUpdated": "2026-10-14",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
@@ -28,7 +28,7 @@ export const sexEducationArticle: Article = {
     "WHO"
   ],
   "content": [
-    "Imagine a young person holding a question back until the classroom empties. Is this change in my body normal? Can I say no to someone I love? Is the advice on my phone true? The questions are ordinary. What makes them difficult is the possibility that asking will invite embarrassment, punishment or silence. Sex education begins long before a lesson about reproduction: it begins with whether a question can be asked safely.",
+    "The World Health Organization includes consent, privacy and personal safety in sexuality education. How can a child learn to ask for help if adults avoid talking about boundaries?",
     "That is the tension behind the taboo. Families may want to protect children from information they consider premature, while young people already encounter fragments of it through friends, advertising and screens. The choice is rarely between information and no information. It is between information that can be questioned and checked, and information acquired without a reliable guide.",
     "## More than a lesson about sex",
     "Comprehensive sexuality education is structured, scientifically accurate learning about bodies, relationships and sexual and reproductive health, adapted to age and development. WHO includes puberty, consent, respect, pregnancy prevention and infections within its scope. Its purpose is to support informed decisions, not prescribe when someone should become sexually active. [WHO: definition and scope](https://www.who.int/news-room/questions-and-answers/item/comprehensive-sexuality-education)",

@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La crisis de la vivienda reunió a trabajadores e inquilinos en las calles el 11 de noviembre de 2026. La huelga general de 24 horas alteró el transporte público y paralizó algunos puertos y fábricas, según EFE. Después marcharon miles de personas en ciudades como Madrid y Barcelona, con demandas sobre el alquiler y los sueldos. [Fuente: efe.com](https://efe.com/english/economy/2026-11-11/spain-general-strike/)"
+      "text": "La crisis de la vivienda reunió a trabajadores e inquilinos en las calles el 11 de noviembre de 2026. La huelga general de 24 horas alteró el transporte público y paralizó algunos puertos y fábricas, según EFE. Después marcharon miles de personas en ciudades como Madrid y Barcelona, con demandas sobre el alquiler y los sueldos. [EFE, huelga general en España del 11 de noviembre](https://efe.com/english/economy/2026-11-11/spain-general-strike/)"
     },
     {
       "type": "heading",
@@ -72,7 +72,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: efe.com",
+      "label": "EFE, huelga general en España del 11 de noviembre",
       "url": "https://efe.com/english/economy/2026-11-11/spain-general-strike/"
     },
     {

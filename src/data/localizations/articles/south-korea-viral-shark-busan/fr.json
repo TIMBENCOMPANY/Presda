@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-04",
     "terminologyChecked": true
   },
-  "title": "Corée du Sud : un requin devenu viral attire 600 000 visiteurs dans un canal de Busan",
-  "seoTitle": "Corée du Sud : le requin de Busan attire 600 000 visiteurs",
-  "description": "Bukang-i, le requin devenu viral à Busan, a attiré plus de 600 000 visites. Chronologie du sauvetage, nouveaux chiffres de fréquentation et santé du requin.",
-  "excerpt": "Bukang-i, un requin de 3,5 mètres, est devenu une célébrité inattendue à Busan. Derrière la foule et son titre d’ambassadeur honoraire, son retour en pleine mer reste la priorité.",
+  "title": "Qu’est devenu le requin du canal de Busan ?",
+  "seoTitle": "Qu’est devenu le requin du canal de Busan ?",
+  "description": "Après deux tentatives de sauvetage à Busan, le requin Bukang-i est resté introuvable pendant 11 jours. Son retour au large restait incertain en novembre.",
+  "excerpt": "Après deux tentatives de sauvetage à Busan, le requin Bukang-i est resté introuvable pendant 11 jours. Son retour au large restait incertain en novembre.",
   "headlineHighlights": {
-    "red": "Corée du Sud",
-    "gold": "600 000 visiteurs"
+    "red": "requin",
+    "gold": "Busan"
   },
   "keywords": [
     "Bukang-i",
@@ -37,7 +37,7 @@
     },
     {
       "question": "Bukang-i a-t-il été sauvé ?",
-      "answer": "Le dernier point vérifié consulté pour la publication, daté du 3 octobre, ne confirmait pas de retour en pleine mer. Les opérations du 29 septembre avec des bateaux et du 2 octobre avec un filet n’ont pas achevé le sauvetage."
+      "answer": "Le bilan du 6 novembre fait état de 11 jours sans observation. Rien ne confirme que l’une des deux opérations ait ramené le requin au large."
     },
     {
       "question": "Pourquoi le filet a-t-il été retiré ?",
@@ -47,7 +47,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-04",
-  "updatedAt": "2026-10-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bukang-i-busan-shark-rescue.png",
     "alt": "Illustration éditoriale retouchée montrant un requin dans un canal turquoise, un bateau de secours blanc et des spectateurs floutés sur le quai"
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Plus de 600 000 visites avaient été enregistrées au 28 septembre, selon Yonhap. C’est ce cap que reprend le titre de cet article. La situation a depuis évolué : un point publié dans la soirée du 3 octobre portait la fréquentation cumulée du parc à plus de 800 000 visites. Il s’agit de comptages rapportés sur une période, et non d’un nombre vérifié de personnes distinctes. [Yonhap : préparatifs de sauvetage et fréquentation, 2 octobre 2026](https://www.koreatimes.co.kr/southkorea/environment-animals/20261002/rescue-operation-for-busan-shark-set-to-resume) [Yonhap : retrait du filet et poursuite de la surveillance, 3 octobre 2026](https://www.yna.co.kr/view/AKR20261003028551051)"
+      "text": "Selon Yonhap, le parc a enregistré plus de 600 000 visites au 28 septembre et plus de 800 000 au 3 octobre. Une même personne a pu venir plusieurs fois. [Yonhap : préparatifs de sauvetage et fréquentation, 2 octobre 2026](https://www.koreatimes.co.kr/southkorea/environment-animals/20261002/rescue-operation-for-busan-shark-set-to-resume) [Yonhap : retrait du filet et poursuite de la surveillance, 3 octobre 2026](https://www.yna.co.kr/view/AKR20261003028551051)"
     },
     {
       "type": "heading",
@@ -139,11 +139,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Bukang-i a offert à Busan un spectacle collectif extraordinaire, mais la popularité et la réussite d’un sauvetage sont deux choses différentes. Un large public, un surnom et un titre honorifique ne répondent pas à la question essentielle : le requin pourra-t-il regagner en sécurité un milieu marin adapté ?"
+      "text": "Le 6 novembre, Yonhap a fait état de 11 jours consécutifs sans observation du requin près de la sortie du canal. [Yonhap, 6 novembre 2026](https://en.yna.co.kr/view/AEN20261106003300315)"
     },
     {
       "type": "paragraph",
-      "text": "Au moment du dernier point vérifié présenté ci-dessus, aucun retour réussi en pleine mer n’avait été confirmé. Une conclusion responsable doit reposer sur un résultat observé, pas sur une supposition tirée de la présence d’un bateau, d’un filet ou d’un déplacement prometteur vers la sortie."
+      "text": "Le requin a pu quitter le canal. Faute de le localiser, les observateurs ne pouvaient confirmer ni son trajet ni son état."
     },
     {
       "type": "paragraph",
@@ -151,6 +151,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Yonhap, 6 novembre 2026",
+      "url": "https://en.yna.co.kr/view/AEN20261106003300315"
+    },
     {
       "label": "Reuters : fin de la deuxième tentative de sauvetage, 2 octobre 2026",
       "url": "https://www.marketscreener.com/news/shark-remains-stranded-in-south-korean-canal-after-second-rescue-attempt-ends-ce785ddad181ff2d"
