@@ -7,7 +7,7 @@ const copy = {
   ar: { titles: ["مراحل العالم القصري", "أربعة مراكز وبيئات مختلفة", "اتصالات عبر البحر", "كتابتان ومستويان من الفهم"], notes: ["تواريخ تقريبية قبل الميلاد. مراحل مرتبة دون مقياس لفترات متساوية، مع اختلافات محلية.", "مواقع مختارة، لا قائمة كاملة للمستوطنات أو خريطة لحدود سياسية.", "اتصالات موثقة مختارة. شبكات تبادل وتأثير وليست أراضي إمبراطورية مثبتة أو أحجام شحن مقاسة.", "تمييز الأرقام مختلف عن ترجمة اللغة. لا نعرض علامات أو نقوشاً مختلقة."], rows: [["نحو 1900–1700 ق.م.|مرحلة القصور الأولى", "نحو 1700–1450 ق.م.|مرحلة القصور الجديدة", "من نحو 1450 ق.م.|دمار وإدارة ميسينية لاحقة"], ["كنوسوس|شمال كريت؛ أكبر مجمع قصري", "فايستوس|الجنوب؛ فوق سهل ميسارا", "ماليا|الساحل الشمالي؛ قصر ومستوطنة", "زاكروس|الشرق؛ اتصالات بحرية"], ["كيكلادس والبر اليوناني|قطع وأساليب وتفاعل ثقافي", "مصر والمشرق|اتصالات وتبادل قطع في شرق المتوسط"], ["الخط أ|أساساً نحو 1800–1450 ق.م.؛ لغة لم تفك رموزها", "الخط ب|يونانية مبكرة؛ فكت رموزه عام 1952"]], source: "المصادر" }
 };
 const urls = [
-  ["https://www.heraklion.gr/en/ourplace/knossos/knossos.html", "https://kclpure.kcl.ac.uk/portal/en/publications/cultural-identity-in-minoan-crete-social-dynamics-in-the-neopalat/"],
+  ["https://www.heraklion.gr/knossos/", "https://kclpure.kcl.ac.uk/portal/en/publications/cultural-identity-in-minoan-crete-social-dynamics-in-the-neopalat/"],
   ["https://whc.unesco.org/document/222047"],
   ["https://whc.unesco.org/en/list/1733/", "https://www.metmuseum.org/ru/press-releases/art-of-second-millennium-bc-explored-in-landmark-exhibition-at-metropolitan-museum-2008-exhibitions"],
   ["https://www.repository.cam.ac.uk/items/f50c0df4-f355-4bc0-be2a-8e960b2bb5da", "https://www.cam.ac.uk/research/news/cracking-the-code-the-decipherment-of-linear-b-60-years-on"]

@@ -18,10 +18,12 @@ const { LocalizedPublication } = require('../src/components/LocalizedPublication
 const { publishedTranslations } = require('../src/lib/i18n/registry.ts')
 const { links } = require('./translation-parity.cjs')
 const examples = [
+  ['robotaxi-revolution-tesla-waymo-zoox-baidu-2026', 'https://waymo.com/blog/2026/09/ride-in-las-vegas/', 'https://blog.waymo.com/blog/2026/09/ride-in-las-vegas/'],
+  ['minoans-bronze-age-crete-palaces-rulers-linear-a', 'https://www.heraklion.gr/knossos/', 'https://www.heraklion.gr/en/ourplace/knossos/knossos.html'],
   ['alzheimers-disease-brain-memory-loss', 'https://doi.org/10.1016/S0140-6736(24)01296-0'],
   ['giordano-bruno-philosopher-heresy', 'https://www.treccani.it/enciclopedia/giordano-bruno_(Dizionario-Biografico)/']
 ]
-for (const [slug, url] of examples) {
+for (const [slug, url, obsolete] of examples) {
   const article = getPublishedArticles().find(x => x.slug === slug)
   const englishPath = '/articles/' + slug + '/'
   assert.deepEqual(links('[source](' + url + '). [another](/about/)'), [url, '/about/'])
@@ -31,8 +33,9 @@ for (const [slug, url] of examples) {
     pathname = record?.path || englishPath
     const tree = record ? React.createElement(LocalizedPublication, { record }) : React.createElement(ArticleLayout, { article, relatedArticles: [] })
     const html = renderToStaticMarkup(tree)
-    assert.ok(!html.includes('href="' + url.split(')')[0] + '"'), pathname + ' truncated URL')
+    const invalid = obsolete || url.split(')')[0]
+    assert.ok(!html.includes('href="' + invalid + '"'), pathname + ' obsolete or truncated URL')
     assert.ok(html.includes('href="' + url + '"'), pathname + ' missing URL')
   }
 }
-console.log('PASS: both parenthesized citation URLs survive rendering in all eight editions')
+console.log('PASS: no obsolete graphic citations or truncated references across 16 editions')

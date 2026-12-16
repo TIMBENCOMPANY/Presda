@@ -15,7 +15,7 @@ const s = {
   rt6: "https://www.prnewswire.com/news-releases/baidu-unveils-next-gen-autonomous-vehicle-ready-to-provide-driverless-robotaxi-half-of-taxi-fares-301590644.html",
   levels: "https://www.nhtsa.gov/vehicle-safety/automated-vehicle-safety",
   probe: "https://www.nhtsa.gov/press-releases/investigation-tesla-cybercab-self-certification",
-  vegas: "https://blog.waymo.com/blog/2026/09/ride-in-las-vegas/",
+  vegas: "https://waymo.com/blog/2026/09/ride-in-las-vegas/",
   debt: "https://www.waymo.com/blog/2026/10/waymo-closes-5-billion-debt-financing/",
 };
 type Copy = {
