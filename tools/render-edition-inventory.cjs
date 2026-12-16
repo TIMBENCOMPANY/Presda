@@ -14,7 +14,7 @@ Module._load = function (name, parent, main) {
   return original.call(this, name, parent, main)
 }
 require.extensions['.css'] = () => {}
-const { getPublishedArticles } = require('../src/data/articles.ts')
+const { getPublishedArticles, getRelatedArticles } = require('../src/data/articles.ts')
 const { ArticleLayout } = require('../src/components/ArticleLayout.tsx')
 const { LocalizedPublication } = require('../src/components/LocalizedPublication.tsx')
 const { publishedTranslations } = require('../src/lib/i18n/registry.ts')
@@ -66,7 +66,7 @@ for (let i=0; i<all.length; i+=20) {
     assert.equal(versions.length,3)
     for (const record of [null,...versions]) {
       pathname = record?.path || en
-      const tree = record ? React.createElement(LocalizedPublication,{record}) : React.createElement(ArticleLayout,{article,relatedArticles:[]})
+      const tree = record ? React.createElement(LocalizedPublication,{record}) : React.createElement(ArticleLayout,{article,relatedArticles:getRelatedArticles(article,5)})
       const html = renderToStaticMarkup(tree)
       const h1 = (html.match(/<h1\b/g)||[]).length
       const images = [...html.matchAll(/<img\b[^>]+>/g)].map(m=>m[0])

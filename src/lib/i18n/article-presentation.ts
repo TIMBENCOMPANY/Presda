@@ -1,6 +1,6 @@
 import type { Article } from "@/data/articles";
 import type { Translation } from "./content";
-import type { Locale } from "./routing";
+import { articleReferenceHref, type Locale, type TranslationRoute } from "./routing";
 
 export const articleLabels = {
   en: { breadcrumb: "Breadcrumb", faqShort: "FAQ", sourceNote: "No source references are listed for this article.", by: "By", updated: "Updated", contents: "Table Of Contents", sources: "Sources & References", publisher: "Publisher", share: "Share", related: "Related", continue: "Continue Reading", faq: "Frequently Asked Questions" },
@@ -21,7 +21,7 @@ export function localizedReadingTime(source: Article, locale: Locale, override?:
 }
 
 /** Adapt a complete record to the existing template; never mutate editorial data. */
-export function translationArticle(record: Translation, source: Article): Article {
+export function translationArticle(record: Translation, source: Article, routes: readonly TranslationRoute[] = []): Article {
   return {
     id: `${source.id}-${record.locale}`, slug: source.slug,
     title: record.title, excerpt: record.excerpt ?? record.description,
@@ -40,7 +40,9 @@ export function translationArticle(record: Translation, source: Article): Articl
       // Structured lists/tables render through the same template at this index.
       return "";
     }),
-    quote: record.quote, references: record.sources?.map(item => ({ name: item.label, url: item.url })),
+    quote: record.quote, references: record.sources?.map(item => ({
+      name: item.label, url: articleReferenceHref(item.url, record.locale, routes)
+    })),
     faq: record.faq ?? [], tags: record.keywords,
     readingTime: localizedReadingTime(source, record.locale, record.readingTimeMinutes)
   };

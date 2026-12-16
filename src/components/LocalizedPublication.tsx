@@ -29,7 +29,7 @@ export function LocalizedPublication({ record }: { record: Translation }) {
     return <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(translationJsonLd(record)).replace(/</g, "\\u003c") }} />
       {faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }} />}
-      <ArticleLayout article={translationArticle(record, source)} relatedArticles={related} locale={record.locale} canonicalPath={record.path} relatedPaths={relatedPaths} localizedBlocks={record.content} />
+      <ArticleLayout article={translationArticle(record, source, translationRoutes)} relatedArticles={related} locale={record.locale} canonicalPath={record.path} relatedPaths={relatedPaths} localizedBlocks={record.content} />
     </>;
   }
   const sections = record.content.flatMap((block, index) => block.type === "heading" || block.type === "subheading" ? [{ title: block.text, level: block.type, index }] : []);

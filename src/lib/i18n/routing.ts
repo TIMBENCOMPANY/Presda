@@ -35,6 +35,15 @@ export function languageDestination(path: string, locale: Locale, routes: readon
   return locale === "en" ? englishPath : routes.find((route) => route.englishPath === englishPath && route.locale === locale)?.path ?? englishPath;
 }
 
+// Resolve plain article references at display time. Keep the stored source URL
+// and any citation pointing at a particular document fragment unchanged.
+export function articleReferenceHref(url: string, locale: Locale, routes: readonly TranslationRoute[]) {
+  const match = /^(?:https:\/\/presda\.com)?(\/articles\/[a-z0-9-]+\/?)$/.exec(url);
+  if (locale === "en" || !match) return url;
+  const source = normalizePath(match[1]);
+  return routes.find(route => route.englishPath === source && route.locale === locale)?.path ?? url;
+}
+
 export function languageAlternates(path: string, routes: readonly TranslationRoute[]) {
   const englishPath = englishPathFor(path, routes);
   return Object.fromEntries([

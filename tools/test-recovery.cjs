@@ -29,6 +29,14 @@ validateEdition({...fixture,refs:[{...ref,name:'Example.org · 2025 survey metho
 for(const bad of [{seo:''},{alt:''},{updated:'2026-10-01'},{updated:'2026-02-30'},{refs:[]},{refs:[ref,{...ref,name:'Other'}]},{refs:[ref,{...ref,url:'https://example.org/other'}]},{refs:[{...ref,url:'javascript:alert(1)'}]}])
   assert.throws(()=>validateEdition({...fixture,...bad}))
 require('./register-typescript.cjs')
+const { articleReferenceHref } = require('../src/lib/i18n/routing.ts')
+const articleRoutes = [{locale:'ar',englishPath:'/articles/history/',path:'/ar/articles/history/'}]
+const articleRef='https://presda.com/articles/history/'
+assert.equal(articleReferenceHref(articleRef,'ar',articleRoutes),articleRoutes[0].path)
+assert.equal(articleReferenceHref('/articles/history','ar',articleRoutes),articleRoutes[0].path)
+for(const lang of ['en','fr','es']) assert.equal(articleReferenceHref(articleRef,lang,articleRoutes),articleRef)
+for(const href of [articleRef+'#section-2',articleRef+'?part=2','https://example.org/articles/history/','https://presda.com.example.org/articles/history/'])
+  assert.equal(articleReferenceHref(href,'ar',articleRoutes),href)
 const { values, evaluate } = require('./review-localized-claims.cjs')
 for (const range of ['2025/26','2025–26','2025-26','٢٠٢٥/٢٦'])
   assert.deepEqual(values(range).years,['2025','2026'])
