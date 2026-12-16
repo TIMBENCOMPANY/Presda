@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-06",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/dopamine-brain-motivation-reward-addiction.jpg",
     "alt": "Illustration conceptuelle de voies cérébrales et d’une molécule de dopamine",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette découverte a rapproché les neurosciences des modèles d’apprentissage par renforcement. Elle ne signifie pas que tous les neurones dopaminergiques transmettent la même information. Les populations neuronales, les durées d’action et les mécanismes locaux de libération diffèrent. La motivation dépend aussi de la fatigue, du stress, des possibilités offertes, du contexte social et de la valeur attribuée à un objectif. [Berke · Rôle de la dopamine](https://pubmed.ncbi.nlm.nih.gov/29760524/)"
+      "text": "Imaginez un café où l’on vous offre parfois une viennoiserie. La première fois, c’est une surprise. Si vous finissez par vous y attendre chaque vendredi, vous pouvez toujours y prendre autant de plaisir sans être aussi surpris. Un sachet vide le vendredi prend alors un sens qu’il n’avait pas le lundi. Les neurones dopaminergiques ont des fonctions diverses. Cet exemple illustre un aspect de l’apprentissage. Il ne permet de mesurer ni la quantité de dopamine libérée ni les raisons qui vous font revenir. [Schultz, Dayan et Montague, prédiction et récompense](https://pubmed.ncbi.nlm.nih.gov/9054347/) [Berke · Rôle de la dopamine](https://pubmed.ncbi.nlm.nih.gov/29760524/)"
     },
     {
       "type": "subheading",

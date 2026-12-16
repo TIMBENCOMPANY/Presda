@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-06",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/dopamine-brain-motivation-reward-addiction.jpg",
     "alt": "Ilustración conceptual de vías cerebrales junto a una molécula de dopamina",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El hallazgo acercó la neurociencia a los modelos de aprendizaje por refuerzo. No significa que todas las neuronas dopaminérgicas transmitan la misma información. Las poblaciones celulares, las escalas temporales y la liberación local cumplen funciones diferentes. La motivación también depende del cansancio, el estrés, las oportunidades, el entorno social y el valor atribuido a una meta. [Berke · Función de la dopamina](https://pubmed.ncbi.nlm.nih.gov/29760524/)"
+      "text": "Imagina una cafetería donde a veces te regalan un bollo. La primera vez te sorprende. Si acabas esperándolo todos los viernes, puede gustarte igual aunque te sorprenda menos. Una bolsa vacía el viernes cobra entonces un sentido que no tenía el lunes. Las neuronas dopaminérgicas cumplen distintas funciones. El ejemplo ilustra un aspecto del aprendizaje. No permite calcular cuánta dopamina liberó una persona ni saber por qué volvió a la cafetería. [Schultz, Dayan y Montague, predicción y recompensa](https://pubmed.ncbi.nlm.nih.gov/9054347/) [Berke · Función de la dopamina](https://pubmed.ncbi.nlm.nih.gov/29760524/)"
     },
     {
       "type": "subheading",

@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-12",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/sleep-paralysis-jathoom-ai.png",
     "alt": "Ilustración generada por IA de una persona asustada en la cama con una sombra imaginaria, representación de una alucinación del sueño y no una entidad real"
@@ -66,7 +66,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2021, Greta Mainieri y sus colegas captaron cinco episodios en cinco participantes, además de falsos despertares. El análisis espectral del EEG mostró características intermedias entre REM y vigilia, con actividad destacada semejante a REM. Los episodios se identificaron mediante señales, sonidos o relatos retrospectivos. Sentirse despierto no significaba vigilia ordinaria en todos los aspectos fisiológicos. [Mainieri y colaboradores: EEG, 2021](https://pubmed.ncbi.nlm.nih.gov/33283752/)"
+      "text": "Greta Mainieri y su equipo registraron cinco episodios de parálisis del sueño en cinco personas y dos falsos despertares. En cuatro de los cinco participantes pudieron comparar la actividad eléctrica cerebral durante un episodio con la de esa misma persona durante el sueño REM habitual y la vigilia. Los registros compartían rasgos de ambos estados. Conviene distinguir los cinco episodios registrados de las cuatro personas incluidas en esa comparación. [Mainieri y colaboradores, EEG y parálisis del sueño](https://pubmed.ncbi.nlm.nih.gov/33283752/)"
     },
     {
       "type": "paragraph",
