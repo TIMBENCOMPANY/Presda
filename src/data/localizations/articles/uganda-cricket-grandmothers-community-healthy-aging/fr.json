@@ -26,7 +26,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-14",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/uganda-cricket-grandmothers-community-healthy-aging.jpg",
     "alt": "Illustration assistée par IA imaginant des joueuses âgées ougandaises avec leur équipement",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Dans le district de Jinja, en Ouganda, des femmes âgées font du cricket un espace de compétition, d’amitié et de liberté. L’International Cricket Council a présenté leur initiative le 10 décembre 2026, à partir d’entretiens de CNN. On les surnomme les grands-mères du cricket. Derrière cette formule, l’essentiel est leur capacité à choisir: apprendre, jouer et passer du temps ensemble. [ICC, initiative de cricket à Jinja](https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings) [Source · www.youtube.com](https://www.youtube.com/watch?v=lBdckVBOJIg)"
+      "text": "Dans le district de Jinja, en Ouganda, des femmes âgées font du cricket un espace de compétition, d’amitié et de liberté. L’International Cricket Council a présenté leur initiative le 10 décembre 2026, à partir d’entretiens de CNN. On les surnomme les grands-mères du cricket. Derrière cette formule, l’essentiel est leur capacité à choisir: apprendre, jouer et passer du temps ensemble. [ICC, initiative de cricket à Jinja](https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings) [AFP · Reportage de mars 2026 et entretien avec Jane Naisanga](https://www.youtube.com/watch?v=lBdckVBOJIg)"
     },
     {
       "type": "heading",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’AFP a également documenté ces joueuses de l’est de l’Ouganda en mars 2026. Jane Naisanga, alors présentée comme âgée de 78 ans, y évoquait le plaisir de retrouver ses amies. Ce reportage antérieur apporte un éclairage indépendant. Les âges correspondent aux dates des publications et ne permettent pas d’inventer des biographies supplémentaires. [Source · www.youtube.com](https://www.youtube.com/watch?v=lBdckVBOJIg)"
+      "text": "L’AFP a également documenté ces joueuses de l’est de l’Ouganda en mars 2026. Jane Naisanga, alors présentée comme âgée de 78 ans, y évoquait le plaisir de retrouver ses amies. Ce reportage antérieur apporte un éclairage indépendant. Les âges correspondent aux dates des publications et ne permettent pas d’inventer des biographies supplémentaires. [AFP · Reportage de mars 2026 et entretien avec Jane Naisanga](https://www.youtube.com/watch?v=lBdckVBOJIg)"
     },
     {
       "type": "heading",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’OMS recommande une activité régulière adaptée aux capacités individuelles, associant endurance, force et équilibre chez les personnes âgées. Ces recommandations générales apportent un contexte scientifique, pas une mesure des résultats de ce groupe. Une rencontre du samedi peut offrir mouvement et relations sociales sans démontrer que chacune atteint l’ensemble des objectifs d’activité recommandés. [Source · www.who.int](https://www.who.int/europe/publications/i/item/9789240014886)"
+      "text": "L’OMS recommande une activité régulière adaptée aux capacités individuelles, associant endurance, force et équilibre chez les personnes âgées. Ces recommandations générales apportent un contexte scientifique, pas une mesure des résultats de ce groupe. Une rencontre du samedi peut offrir mouvement et relations sociales sans démontrer que chacune atteint l’ensemble des objectifs d’activité recommandés. [OMS · Activité physique et vieillissement en bonne santé](https://www.who.int/europe/publications/i/item/9789240014886)"
     },
     {
       "type": "heading",
@@ -116,11 +116,11 @@
       "url": "https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings"
     },
     {
-      "label": "Source · www.youtube.com",
+      "label": "AFP · Reportage de mars 2026 et entretien avec Jane Naisanga",
       "url": "https://www.youtube.com/watch?v=lBdckVBOJIg"
     },
     {
-      "label": "Source · www.who.int",
+      "label": "OMS · Activité physique et vieillissement en bonne santé",
       "url": "https://www.who.int/europe/publications/i/item/9789240014886"
     }
   ],

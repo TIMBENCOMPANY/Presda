@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/uae-hope-probe-first-arab-mars-mission.jpg",
     "alt": "Ilustración de la sonda emiratí Hope sobre Marte",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Hope llegó a Marte el 9 de febrero de 2021. Emiratos Árabes Unidos se convirtió así en el primer país árabe en poner una nave en órbita de otro planeta. La sonda, llamada Al Amal en árabe, había despegado meses antes en un cohete japonés. Su objetivo era observar los cambios en la atmósfera marciana a lo largo de un día y entre estaciones. Para ello se eligieron su órbita, los instrumentos y el modo de organizar los resultados. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Fuente · space.gov.ae](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
+      "text": "Hope llegó a Marte el 9 de febrero de 2021. Emiratos Árabes Unidos se convirtió así en el primer país árabe en poner una nave en órbita de otro planeta. La sonda, llamada Al Amal en árabe, había despegado meses antes en un cohete japonés. Su objetivo era observar los cambios en la atmósfera marciana a lo largo de un día y entre estaciones. Para ello se eligieron su órbita, los instrumentos y el modo de organizar los resultados. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Agencia Espacial de los Emiratos Árabes Unidos](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
     },
     {
       "type": "paragraph",
@@ -94,7 +94,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La hora registrada por el equipo en la Tierra y la hora solar en el punto observado describen cosas distintas. Comparar una zona al amanecer con otra a mediodía mezcla la geografía con el ciclo diario. Las observaciones repetidas ayudan a distinguirlos. También influyen la estación, la superficie cubierta por el instrumento y los cambios de las condiciones en el terreno. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Fuente · arxiv.org](https://arxiv.org/abs/2204.12850)"
+      "text": "La hora registrada por el equipo en la Tierra y la hora solar en el punto observado describen cosas distintas. Comparar una zona al amanecer con otra a mediodía mezcla la geografía con el ciclo diario. Las observaciones repetidas ayudan a distinguirlos. También influyen la estación, la superficie cubierta por el instrumento y los cambios de las condiciones en el terreno. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Equipo de la sonda Hope · Comparación con las mediciones de los vehículos de exploración de Marte](https://arxiv.org/abs/2204.12850)"
     },
     {
       "type": "heading",
@@ -102,7 +102,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La cámara EXI toma imágenes visibles y ultravioletas que ayudan a estudiar nubes de hielo de agua y el ozono. El espectrómetro EMIRS utiliza el infrarrojo térmico para estudiar temperaturas, polvo, nubes y vapor de agua. EMUS emplea el ultravioleta para observar emisiones de la atmósfera superior, incluidas las del hidrógeno y el oxígeno. Los tres se diseñaron para aportar resultados complementarios. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Fuente · space.gov.ae](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
+      "text": "La cámara EXI toma imágenes visibles y ultravioletas que ayudan a estudiar nubes de hielo de agua y el ozono. El espectrómetro EMIRS utiliza el infrarrojo térmico para estudiar temperaturas, polvo, nubes y vapor de agua. EMUS emplea el ultravioleta para observar emisiones de la atmósfera superior, incluidas las del hidrógeno y el oxígeno. Los tres se diseñaron para aportar resultados complementarios. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Agencia Espacial de los Emiratos Árabes Unidos](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
     },
     {
       "type": "subheading",
@@ -110,7 +110,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un espectrómetro registra cuánta radiación recibe a distintas longitudes de onda. La calibración y los modelos ayudan a identificar qué materiales contribuyeron a la señal. Una medida precisa puede dejar incertidumbre sobre su procedencia o la cantidad de material. La imagen aporta contexto, y registrar el instrumento, la hora y la geometría permite que otros equipos comprueben la interpretación. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Fuente · sdc.emiratesmarsmission.ae](https://sdc.emiratesmarsmission.ae/data/)"
+      "text": "Un espectrómetro registra cuánta radiación recibe a distintas longitudes de onda. La calibración y los modelos ayudan a identificar qué materiales contribuyeron a la señal. Una medida precisa puede dejar incertidumbre sobre su procedencia o la cantidad de material. La imagen aporta contexto, y registrar el instrumento, la hora y la geometría permite que otros equipos comprueben la interpretación. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Centro de datos científicos de la misión emiratí a Marte](https://sdc.emiratesmarsmission.ae/data/)"
     },
     {
       "type": "heading",
@@ -118,7 +118,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La superficie se calienta y se enfría. El polvo altera cómo calienta el Sol y las nubes cambian durante el día. Una investigación comparó las temperaturas obtenidas con EMIRS con mediciones de Curiosity y Perseverance. Un vehículo de superficie observa las condiciones cerca del suelo en un punto concreto. Un orbitador puede abarcar terrenos distintos en una sola observación. Esa diferencia puede afectar al resultado aunque funcionen bien ambos instrumentos. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Fuente · arxiv.org](https://arxiv.org/abs/2204.12850)"
+      "text": "La superficie se calienta y se enfría. El polvo altera cómo calienta el Sol y las nubes cambian durante el día. Una investigación comparó las temperaturas obtenidas con EMIRS con mediciones de Curiosity y Perseverance. Un vehículo de superficie observa las condiciones cerca del suelo en un punto concreto. Un orbitador puede abarcar terrenos distintos en una sola observación. Esa diferencia puede afectar al resultado aunque funcionen bien ambos instrumentos. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Equipo de la sonda Hope · Comparación con las mediciones de los vehículos de exploración de Marte](https://arxiv.org/abs/2204.12850)"
     },
     {
       "type": "subheading",
@@ -126,7 +126,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los átomos en la parte superior de la atmósfera pueden escapar al espacio. Medir hidrógeno y oxígeno ayuda a entender cómo se distribuye la materia en altura y cómo cambia. Mirar las capas inferiores permite investigar si las estaciones y el tiempo guardan relación con esos cambios. Las medidas actuales se usan junto con modelos y otras observaciones para estudiar periodos que superan la duración de la misión. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Fuente · space.gov.ae](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
+      "text": "Los átomos en la parte superior de la atmósfera pueden escapar al espacio. Medir hidrógeno y oxígeno ayuda a entender cómo se distribuye la materia en altura y cómo cambia. Mirar las capas inferiores permite investigar si las estaciones y el tiempo guardan relación con esos cambios. Las medidas actuales se usan junto con modelos y otras observaciones para estudiar periodos que superan la duración de la misión. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Agencia Espacial de los Emiratos Árabes Unidos](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
     },
     {
       "type": "heading",
@@ -134,7 +134,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Hope también observó Deimos, la menor de las lunas de Marte. Las imágenes y espectros obtenidos en condiciones distintas ayudan a comparar su superficie con observaciones anteriores. La cámara HiRISE de la misión estadounidense Mars Reconnaissance Orbiter tomó una vista de referencia en 2009, antes de Hope. Identificar la fecha y la nave evita confundir el trabajo de una misión con el de otra. [Fuente · space.gov.ae](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission) [Fuente · science.nasa.gov](https://science.nasa.gov/photojournal/martian-moon-deimos-in-high-resolution/)"
+      "text": "Hope también observó Deimos, la menor de las lunas de Marte. Las imágenes y espectros obtenidos en condiciones distintas ayudan a comparar su superficie con observaciones anteriores. La cámara HiRISE de la misión estadounidense Mars Reconnaissance Orbiter tomó una vista de referencia en 2009, antes de Hope. Identificar la fecha y la nave evita confundir el trabajo de una misión con el de otra. [Agencia Espacial de los Emiratos Árabes Unidos](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission) [NASA · Imágenes de Deimos](https://science.nasa.gov/photojournal/martian-moon-deimos-in-high-resolution/)"
     },
     {
       "type": "subheading",
@@ -142,7 +142,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El centro de datos permite buscar resultados por instrumento, fecha y nivel de procesamiento. Un equipo puede localizar datos del mismo periodo que los de otra nave, examinar la calibración y explicar cómo obtuvo su conclusión. Para otro ejemplo de colecciones que dependen de los registros que las acompañan, consulta [el reportaje de PRESDA sobre la bóveda de Svalbard](/articles/svalbard-global-seed-vault-world-food/). [Fuente · sdc.emiratesmarsmission.ae](https://sdc.emiratesmarsmission.ae/data/)"
+      "text": "El centro de datos permite buscar resultados por instrumento, fecha y nivel de procesamiento. Un equipo puede localizar datos del mismo periodo que los de otra nave, examinar la calibración y explicar cómo obtuvo su conclusión. Para otro ejemplo de colecciones que dependen de los registros que las acompañan, consulta [el reportaje de PRESDA sobre la bóveda de Svalbard](/articles/svalbard-global-seed-vault-world-food/). [Centro de datos científicos de la misión emiratí a Marte](https://sdc.emiratesmarsmission.ae/data/)"
     },
     {
       "type": "heading",
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El Centro Espacial Mohammed bin Rashid dirigió el proyecto con socios internacionales, entre ellos el Laboratorio de Física Atmosférica y Espacial de la Universidad de Colorado en Boulder. El equipo describe la transferencia de conocimientos como parte del trabajo, junto con los instrumentos y las observaciones. Desarrollar una misión exige aprender a revisar comandos y mantener una documentación que sirva a otros científicos. Son trabajos que siguen siendo importantes después de la llegada. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Fuente · space.gov.ae](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
+      "text": "El Centro Espacial Mohammed bin Rashid dirigió el proyecto con socios internacionales, entre ellos el Laboratorio de Física Atmosférica y Espacial de la Universidad de Colorado en Boulder. El equipo describe la transferencia de conocimientos como parte del trabajo, junto con los instrumentos y las observaciones. Desarrollar una misión exige aprender a revisar comandos y mantener una documentación que sirva a otros científicos. Son trabajos que siguen siendo importantes después de la llegada. [Equipo de la misión emiratí a Marte, descripción científica](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Agencia Espacial de los Emiratos Árabes Unidos](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
     },
     {
       "type": "subheading",
@@ -167,19 +167,19 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/"
     },
     {
-      "label": "Fuente · space.gov.ae",
+      "label": "Agencia Espacial de los Emiratos Árabes Unidos",
       "url": "https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission"
     },
     {
-      "label": "Fuente · sdc.emiratesmarsmission.ae",
+      "label": "Centro de datos científicos de la misión emiratí a Marte",
       "url": "https://sdc.emiratesmarsmission.ae/data/"
     },
     {
-      "label": "Fuente · arxiv.org",
+      "label": "Equipo de la sonda Hope · Comparación con las mediciones de los vehículos de exploración de Marte",
       "url": "https://arxiv.org/abs/2204.12850"
     },
     {
-      "label": "Fuente · science.nasa.gov",
+      "label": "NASA · Imágenes de Deimos",
       "url": "https://science.nasa.gov/photojournal/martian-moon-deimos-in-high-resolution/"
     }
   ],

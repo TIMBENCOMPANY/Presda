@@ -26,7 +26,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-14",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/uganda-cricket-grandmothers-community-healthy-aging.jpg",
     "alt": "Ilustración asistida por IA que imagina jugadoras mayores ugandesas con equipo de críquet",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "En el distrito ugandés de Jinja, unas mujeres mayores han convertido el críquet en un espacio de competición, amistad y autonomía. El Consejo Internacional de Críquet presentó la iniciativa el 10 de diciembre de 2026 a partir de entrevistas de CNN. Las llaman abuelas del críquet. Más allá del apodo, la historia trata de mujeres que eligen aprender, jugar y compartir tiempo. [ICC, iniciativa de críquet en Jinja](https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings) [Fuente · www.youtube.com](https://www.youtube.com/watch?v=lBdckVBOJIg)"
+      "text": "En el distrito ugandés de Jinja, unas mujeres mayores han convertido el críquet en un espacio de competición, amistad y autonomía. El Consejo Internacional de Críquet presentó la iniciativa el 10 de diciembre de 2026 a partir de entrevistas de CNN. Las llaman abuelas del críquet. Más allá del apodo, la historia trata de mujeres que eligen aprender, jugar y compartir tiempo. [ICC, iniciativa de críquet en Jinja](https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings) [AFP · Reportaje de marzo de 2026 y entrevista con Jane Naisanga](https://www.youtube.com/watch?v=lBdckVBOJIg)"
     },
     {
       "type": "heading",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "AFP también documentó a jugadoras mayores del este de Uganda en marzo de 2026. Jane Naisanga, identificada entonces como una mujer de 78 años, habló del placer de jugar con amigas. Esa cobertura anterior aporta una observación independiente. Las edades corresponden a la fecha de cada reportaje y no permiten inventar otros detalles biográficos. [Fuente · www.youtube.com](https://www.youtube.com/watch?v=lBdckVBOJIg)"
+      "text": "AFP también documentó a jugadoras mayores del este de Uganda en marzo de 2026. Jane Naisanga, identificada entonces como una mujer de 78 años, habló del placer de jugar con amigas. Esa cobertura anterior aporta una observación independiente. Las edades corresponden a la fecha de cada reportaje y no permiten inventar otros detalles biográficos. [AFP · Reportaje de marzo de 2026 y entrevista con Jane Naisanga](https://www.youtube.com/watch?v=lBdckVBOJIg)"
     },
     {
       "type": "heading",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La OMS recomienda actividad regular adaptada a la capacidad individual, combinando ejercicio aeróbico, fuerza y equilibrio en edades avanzadas. Esas orientaciones aportan contexto científico, no una medición de resultados en este grupo. Un partido del sábado puede sumar movimiento y contacto social sin demostrar que cada participante cumple todas las recomendaciones semanales. [Fuente · www.who.int](https://www.who.int/europe/publications/i/item/9789240014886)"
+      "text": "La OMS recomienda actividad regular adaptada a la capacidad individual, combinando ejercicio aeróbico, fuerza y equilibrio en edades avanzadas. Esas orientaciones aportan contexto científico, no una medición de resultados en este grupo. Un partido del sábado puede sumar movimiento y contacto social sin demostrar que cada participante cumple todas las recomendaciones semanales. [OMS · Actividad física y envejecimiento saludable](https://www.who.int/europe/publications/i/item/9789240014886)"
     },
     {
       "type": "heading",
@@ -116,11 +116,11 @@
       "url": "https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings"
     },
     {
-      "label": "Fuente · www.youtube.com",
+      "label": "AFP · Reportaje de marzo de 2026 y entrevista con Jane Naisanga",
       "url": "https://www.youtube.com/watch?v=lBdckVBOJIg"
     },
     {
-      "label": "Fuente · www.who.int",
+      "label": "OMS · Actividad física y envejecimiento saludable",
       "url": "https://www.who.int/europe/publications/i/item/9789240014886"
     }
   ],

@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/uber-eats-zipline-drone-delivery-houston-2026.jpg",
     "alt": "Ilustración editorial facilitada de un dron con marcas Uber Eats y Zipline, sin verificar como fotografía del aparato operativo.",
@@ -86,7 +86,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Uber anunció la alianza estratégica el 17 de agosto, con primeros despliegues previstos para más adelante en 2026 y una inversión estratégica en Zipline. Noviembre constituye el hito operativo posterior, no la primera noticia de su cooperación. [Fuente · investor.uber.com](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
+      "text": "Uber anunció la alianza estratégica el 17 de agosto, con primeros despliegues previstos para más adelante en 2026 y una inversión estratégica en Zipline. Noviembre constituye el hito operativo posterior, no la primera noticia de su cooperación. [Uber · Anuncio de la alianza estratégica el 17 de agosto](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
     },
     {
       "type": "paragraph",
@@ -134,7 +134,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El acuerdo de agosto aspira a un millón de repartos diarios con drones al terminar 2029 y contempla decenas de ciudades estadounidenses. Son objetivos futuros, no el volumen del servicio recién estrenado en Houston. [Fuente · investor.uber.com](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
+      "text": "El acuerdo de agosto aspira a un millón de repartos diarios con drones al terminar 2029 y contempla decenas de ciudades estadounidenses. Son objetivos futuros, no el volumen del servicio recién estrenado en Houston. [Uber · Anuncio de la alianza estratégica el 17 de agosto](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
     },
     {
       "type": "paragraph",
@@ -146,7 +146,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La FAA describe el reparto comercial mediante su certificación Part 135 y las autorizaciones necesarias para operar más allá de la línea visual del piloto. Registra el historial de Zipline, pero un certificado de operador no autoriza cualquier ruta, aparato o condición en cualquier lugar. [Fuente · www.faa.gov](https://www.faa.gov/uas/advanced_operations/package_delivery_drone)"
+      "text": "La FAA describe el reparto comercial mediante su certificación Part 135 y las autorizaciones necesarias para operar más allá de la línea visual del piloto. Registra el historial de Zipline, pero un certificado de operador no autoriza cualquier ruta, aparato o condición en cualquier lugar. [FAA · Entrega de paquetes con drones](https://www.faa.gov/uas/advanced_operations/package_delivery_drone)"
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
       "url": "https://www.zipline.com/newsroom/zipline-is-now-delivering-to-uber-eats-customers-in-houston"
     },
     {
-      "label": "Fuente · investor.uber.com",
+      "label": "Uber · Anuncio de la alianza estratégica el 17 de agosto",
       "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx"
     },
     {
@@ -191,7 +191,7 @@
       "url": "https://www.zipline.com/newsroom/zipline-unveils-new-autonomous-system-capable-of-quiet-fast-and-precise-home-delivery"
     },
     {
-      "label": "Fuente · www.faa.gov",
+      "label": "FAA · Entrega de paquetes con drones",
       "url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone"
     }
   ],

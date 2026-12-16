@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-17",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/uae-hope-probe-first-arab-mars-mission.jpg",
     "alt": "Illustration de la sonde émiratie Hope au-dessus de Mars",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Hope a atteint Mars le 9 février 2021. Les Émirats arabes unis sont ainsi devenus le premier pays arabe à placer une sonde en orbite autour d’une autre planète. L’engin, appelé Al Amal en arabe, avait décollé quelques mois plus tôt à bord d’une fusée japonaise. Sa mission consistait à observer comment l’atmosphère martienne change au cours d’une journée et d’une saison à l’autre. Cet objectif déterminait son orbite et ses instruments, ainsi que la manière dont les chercheurs allaient exploiter leurs mesures. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Source · space.gov.ae](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
+      "text": "Hope a atteint Mars le 9 février 2021. Les Émirats arabes unis sont ainsi devenus le premier pays arabe à placer une sonde en orbite autour d’une autre planète. L’engin, appelé Al Amal en arabe, avait décollé quelques mois plus tôt à bord d’une fusée japonaise. Sa mission consistait à observer comment l’atmosphère martienne change au cours d’une journée et d’une saison à l’autre. Cet objectif déterminait son orbite et ses instruments, ainsi que la manière dont les chercheurs allaient exploiter leurs mesures. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Agence spatiale des Émirats arabes unis](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
     },
     {
       "type": "paragraph",
@@ -94,7 +94,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’heure enregistrée sur Terre et l’heure solaire à l’endroit observé ne décrivent pas la même chose. Comparer une région à l’aube avec une autre à midi mêle deux effets, celui de la géographie et celui du cycle quotidien. Les observations répétées aident à les démêler. Il faut aussi tenir compte de la saison, de la surface couverte par le capteur et des changements qui surviennent au sol. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Source · arxiv.org](https://arxiv.org/abs/2204.12850)"
+      "text": "L’heure enregistrée sur Terre et l’heure solaire à l’endroit observé ne décrivent pas la même chose. Comparer une région à l’aube avec une autre à midi mêle deux effets, celui de la géographie et celui du cycle quotidien. Les observations répétées aident à les démêler. Il faut aussi tenir compte de la saison, de la surface couverte par le capteur et des changements qui surviennent au sol. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Équipe de la sonde Hope · Comparaison avec les mesures des robots martiens](https://arxiv.org/abs/2204.12850)"
     },
     {
       "type": "heading",
@@ -102,7 +102,7 @@
     },
     {
       "type": "paragraph",
-      "text": "EXI, l’imageur de la mission, prend des vues en lumière visible et dans l’ultraviolet. Il aide notamment à suivre les nuages de glace d’eau et à étudier l’ozone. Le spectromètre EMIRS enregistre le rayonnement infrarouge thermique pour étudier la température, la poussière, les nuages de glace et la vapeur d’eau. Le spectromètre EMUS utilise l’ultraviolet pour examiner des émissions de la haute atmosphère, notamment celles de l’hydrogène et de l’oxygène. Ces mesures sont conçues pour se compléter. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Source · space.gov.ae](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
+      "text": "EXI, l’imageur de la mission, prend des vues en lumière visible et dans l’ultraviolet. Il aide notamment à suivre les nuages de glace d’eau et à étudier l’ozone. Le spectromètre EMIRS enregistre le rayonnement infrarouge thermique pour étudier la température, la poussière, les nuages de glace et la vapeur d’eau. Le spectromètre EMUS utilise l’ultraviolet pour examiner des émissions de la haute atmosphère, notamment celles de l’hydrogène et de l’oxygène. Ces mesures sont conçues pour se compléter. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Agence spatiale des Émirats arabes unis](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
     },
     {
       "type": "subheading",
@@ -110,7 +110,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un spectromètre indique la quantité de rayonnement reçu à plusieurs longueurs d’onde. Les équipes s’appuient sur des modèles et sur l’étalonnage pour déterminer quelles substances ont contribué au signal. Une mesure précise peut laisser une incertitude sur l’endroit d’où vient le signal ou sur la quantité de matière. Une image apporte du contexte. L’heure, l’instrument et la géométrie d’observation permettent à d’autres équipes d’éprouver l’interprétation. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Source · sdc.emiratesmarsmission.ae](https://sdc.emiratesmarsmission.ae/data/)"
+      "text": "Un spectromètre indique la quantité de rayonnement reçu à plusieurs longueurs d’onde. Les équipes s’appuient sur des modèles et sur l’étalonnage pour déterminer quelles substances ont contribué au signal. Une mesure précise peut laisser une incertitude sur l’endroit d’où vient le signal ou sur la quantité de matière. Une image apporte du contexte. L’heure, l’instrument et la géométrie d’observation permettent à d’autres équipes d’éprouver l’interprétation. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Centre de données scientifiques de la mission martienne des Émirats](https://sdc.emiratesmarsmission.ae/data/)"
     },
     {
       "type": "heading",
@@ -118,7 +118,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La surface se réchauffe puis refroidit, et la poussière modifie l’effet du Soleil. Les nuages évoluent eux aussi dans la journée. Une équipe a comparé des températures déduites d’EMIRS à celles des rovers Curiosity et Perseverance. Un rover relève des conditions près du sol à un endroit connu. L’orbiteur observe une zone plus large, qui peut couvrir d’autres types de terrain. Même si les instruments sont bien réglés, ces différences peuvent avoir un effet sur le résultat. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Source · arxiv.org](https://arxiv.org/abs/2204.12850)"
+      "text": "La surface se réchauffe puis refroidit, et la poussière modifie l’effet du Soleil. Les nuages évoluent eux aussi dans la journée. Une équipe a comparé des températures déduites d’EMIRS à celles des rovers Curiosity et Perseverance. Un rover relève des conditions près du sol à un endroit connu. L’orbiteur observe une zone plus large, qui peut couvrir d’autres types de terrain. Même si les instruments sont bien réglés, ces différences peuvent avoir un effet sur le résultat. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Équipe de la sonde Hope · Comparaison avec les mesures des robots martiens](https://arxiv.org/abs/2204.12850)"
     },
     {
       "type": "subheading",
@@ -126,7 +126,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Au sommet de l’atmosphère, des atomes peuvent s’échapper vers l’espace. Le suivi de l’hydrogène et de l’oxygène donne des indices sur leur distribution en altitude et sur la façon dont elle évolue. Observer les couches inférieures aide à demander si les saisons et la météo y jouent un rôle. Les mesures actuelles sont ensuite combinées à d’autres observations et à des modèles pour étudier des évolutions qui dépassent la durée de la mission. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Source · space.gov.ae](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
+      "text": "Au sommet de l’atmosphère, des atomes peuvent s’échapper vers l’espace. Le suivi de l’hydrogène et de l’oxygène donne des indices sur leur distribution en altitude et sur la façon dont elle évolue. Observer les couches inférieures aide à demander si les saisons et la météo y jouent un rôle. Les mesures actuelles sont ensuite combinées à d’autres observations et à des modèles pour étudier des évolutions qui dépassent la durée de la mission. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Agence spatiale des Émirats arabes unis](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
     },
     {
       "type": "heading",
@@ -134,7 +134,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La mission a aussi observé Déimos, la plus petite des deux lunes de Mars. Les images et spectres pris sous plusieurs angles permettent d’examiner et de comparer sa surface. La caméra HiRISE de la sonde américaine Mars Reconnaissance Orbiter en avait fourni une vue en 2009. Cette image de référence est antérieure à Hope. Indiquer son instrument et sa date évite de confondre deux observations différentes du même corps. [Source · space.gov.ae](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission) [Source · science.nasa.gov](https://science.nasa.gov/photojournal/martian-moon-deimos-in-high-resolution/)"
+      "text": "La mission a aussi observé Déimos, la plus petite des deux lunes de Mars. Les images et spectres pris sous plusieurs angles permettent d’examiner et de comparer sa surface. La caméra HiRISE de la sonde américaine Mars Reconnaissance Orbiter en avait fourni une vue en 2009. Cette image de référence est antérieure à Hope. Indiquer son instrument et sa date évite de confondre deux observations différentes du même corps. [Agence spatiale des Émirats arabes unis](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission) [NASA · Images de Déimos](https://science.nasa.gov/photojournal/martian-moon-deimos-in-high-resolution/)"
     },
     {
       "type": "subheading",
@@ -142,7 +142,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le centre de données émirati classe les observations par instrument, date et niveau de traitement. Une équipe peut retrouver un passage qui coïncide avec une autre sonde, consulter les données d’étalonnage et décrire comment elle a obtenu un résultat. Pour une autre illustration du rôle des registres, lire [le dossier de PRESDA sur la réserve du Svalbard](/articles/svalbard-global-seed-vault-world-food/). [Source · sdc.emiratesmarsmission.ae](https://sdc.emiratesmarsmission.ae/data/)"
+      "text": "Le centre de données émirati classe les observations par instrument, date et niveau de traitement. Une équipe peut retrouver un passage qui coïncide avec une autre sonde, consulter les données d’étalonnage et décrire comment elle a obtenu un résultat. Pour une autre illustration du rôle des registres, lire [le dossier de PRESDA sur la réserve du Svalbard](/articles/svalbard-global-seed-vault-world-food/). [Centre de données scientifiques de la mission martienne des Émirats](https://sdc.emiratesmarsmission.ae/data/)"
     },
     {
       "type": "heading",
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Centre spatial Mohammed ben Rachid a conduit le projet avec des partenaires internationaux, dont le laboratoire de physique atmosphérique et spatiale de l’université du Colorado à Boulder. Le compte rendu de l’équipe insiste sur le transfert de compétences en plus des instruments et des observations. Une mission demande de fabriquer des appareils, de préparer des commandes et de tenir des dossiers utilisables après le vol. Ce dernier travail continue de compter bien après l’arrivée à destination. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Source · space.gov.ae](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
+      "text": "Le Centre spatial Mohammed ben Rachid a conduit le projet avec des partenaires internationaux, dont le laboratoire de physique atmosphérique et spatiale de l’université du Colorado à Boulder. Le compte rendu de l’équipe insiste sur le transfert de compétences en plus des instruments et des observations. Une mission demande de fabriquer des appareils, de préparer des commandes et de tenir des dossiers utilisables après le vol. Ce dernier travail continue de compter bien après l’arrivée à destination. [Équipe de la mission martienne des Émirats, présentation scientifique](https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/) [Agence spatiale des Émirats arabes unis](https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission)"
     },
     {
       "type": "subheading",
@@ -167,19 +167,19 @@
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8830993/"
     },
     {
-      "label": "Source · space.gov.ae",
+      "label": "Agence spatiale des Émirats arabes unis",
       "url": "https://space.gov.ae/en/projects-and-initiatives/space-exploration/emirates-mars-mission"
     },
     {
-      "label": "Source · sdc.emiratesmarsmission.ae",
+      "label": "Centre de données scientifiques de la mission martienne des Émirats",
       "url": "https://sdc.emiratesmarsmission.ae/data/"
     },
     {
-      "label": "Source · arxiv.org",
+      "label": "Équipe de la sonde Hope · Comparaison avec les mesures des robots martiens",
       "url": "https://arxiv.org/abs/2204.12850"
     },
     {
-      "label": "Source · science.nasa.gov",
+      "label": "NASA · Images de Déimos",
       "url": "https://science.nasa.gov/photojournal/martian-moon-deimos-in-high-resolution/"
     }
   ],

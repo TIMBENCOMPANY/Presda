@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/uber-eats-zipline-drone-delivery-houston-2026.jpg",
     "alt": "Illustration éditoriale fournie d’un drone portant les marques Uber Eats et Zipline, sans identification comme photographie d’un appareil opérationnel.",
@@ -86,7 +86,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Uber a annoncé l’accord stratégique le 17 août, avec de premiers déploiements prévus plus tard en 2026 et un investissement stratégique dans Zipline. Novembre marque donc une étape opérationnelle après l’annonce commerciale, pas la première révélation de leur coopération. [Source · investor.uber.com](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
+      "text": "Uber a annoncé l’accord stratégique le 17 août, avec de premiers déploiements prévus plus tard en 2026 et un investissement stratégique dans Zipline. Novembre marque donc une étape opérationnelle après l’annonce commerciale, pas la première révélation de leur coopération. [Uber · Annonce du partenariat stratégique le 17 août](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
     },
     {
       "type": "paragraph",
@@ -134,7 +134,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’accord d’août vise un million de livraisons quotidiennes par drone d’ici fin 2029 et évoque des dizaines de villes américaines. Ce sont des ambitions futures, pas les volumes réalisés au lancement de Houston. [Source · investor.uber.com](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
+      "text": "L’accord d’août vise un million de livraisons quotidiennes par drone d’ici fin 2029 et évoque des dizaines de villes américaines. Ce sont des ambitions futures, pas les volumes réalisés au lancement de Houston. [Uber · Annonce du partenariat stratégique le 17 août](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
     },
     {
       "type": "paragraph",
@@ -146,7 +146,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La FAA décrit la livraison commerciale par drone dans le cadre de la certification Part 135 et des autorisations nécessaires aux vols hors vue. Elle retrace la certification de Zipline, mais un certificat de transporteur n’autorise pas automatiquement chaque itinéraire, appareil ou condition d’exploitation partout. [Source · www.faa.gov](https://www.faa.gov/uas/advanced_operations/package_delivery_drone)"
+      "text": "La FAA décrit la livraison commerciale par drone dans le cadre de la certification Part 135 et des autorisations nécessaires aux vols hors vue. Elle retrace la certification de Zipline, mais un certificat de transporteur n’autorise pas automatiquement chaque itinéraire, appareil ou condition d’exploitation partout. [FAA · Livraison de colis par drone](https://www.faa.gov/uas/advanced_operations/package_delivery_drone)"
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
       "url": "https://www.zipline.com/newsroom/zipline-is-now-delivering-to-uber-eats-customers-in-houston"
     },
     {
-      "label": "Source · investor.uber.com",
+      "label": "Uber · Annonce du partenariat stratégique le 17 août",
       "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx"
     },
     {
@@ -191,7 +191,7 @@
       "url": "https://www.zipline.com/newsroom/zipline-unveils-new-autonomous-system-capable-of-quiet-fast-and-precise-home-delivery"
     },
     {
-      "label": "Source · www.faa.gov",
+      "label": "FAA · Livraison de colis par drone",
       "url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone"
     }
   ],

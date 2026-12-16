@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/uber-eats-zipline-drone-delivery-houston-2026.jpg",
     "alt": "رسم تحريري مقدّم لطائرة تحمل علامتي أوبر إيتس وزيبلاين، وليس صورة متحققاً منها للطائرة التشغيلية.",
@@ -86,7 +86,7 @@
     },
     {
       "type": "paragraph",
-      "text": "أعلنت أوبر الاتفاق الاستراتيجي في ١٧ أغسطس، مع نشر أولي لاحق في ٢٠٢٦ وخطة استثمار استراتيجي في زيبلاين. لذا يمثل نوفمبر محطة تشغيل بعد الإعلان التجاري، لا أول كشف عن التعاون. [المصدر · investor.uber.com](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
+      "text": "أعلنت أوبر الاتفاق الاستراتيجي في ١٧ أغسطس، مع نشر أولي لاحق في ٢٠٢٦ وخطة استثمار استراتيجي في زيبلاين. لذا يمثل نوفمبر محطة تشغيل بعد الإعلان التجاري، لا أول كشف عن التعاون. [Uber · إعلان الشراكة الاستراتيجية في 17 أغسطس](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
     },
     {
       "type": "paragraph",
@@ -134,7 +134,7 @@
     },
     {
       "type": "paragraph",
-      "text": "حدد اتفاق أغسطس طموح مليون عملية توصيل مسيّر يومياً بحلول نهاية ٢٠٢٩، والتوسع إلى عشرات المدن الأميركية. هذه أهداف مستقبلية، لا حجم خدمة هيوستن الجديدة. [المصدر · investor.uber.com](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
+      "text": "حدد اتفاق أغسطس طموح مليون عملية توصيل مسيّر يومياً بحلول نهاية ٢٠٢٩، والتوسع إلى عشرات المدن الأميركية. هذه أهداف مستقبلية، لا حجم خدمة هيوستن الجديدة. [Uber · إعلان الشراكة الاستراتيجية في 17 أغسطس](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx)"
     },
     {
       "type": "paragraph",
@@ -146,7 +146,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تشرح إدارة الطيران الفيدرالية التوصيل التجاري عبر إطار شهادة Part 135 والتصاريح اللازمة للعمل خارج مجال الرؤية البصرية للطيار. وتسجل تاريخ اعتماد زيبلاين، لكن شهادة الناقل ليست إذناً لكل مسار وطائرة وظرف تشغيل في أي مكان. [المصدر · www.faa.gov](https://www.faa.gov/uas/advanced_operations/package_delivery_drone)"
+      "text": "تشرح إدارة الطيران الفيدرالية التوصيل التجاري عبر إطار شهادة Part 135 والتصاريح اللازمة للعمل خارج مجال الرؤية البصرية للطيار. وتسجل تاريخ اعتماد زيبلاين، لكن شهادة الناقل ليست إذناً لكل مسار وطائرة وظرف تشغيل في أي مكان. [FAA · توصيل الطرود بالطائرات المسيّرة](https://www.faa.gov/uas/advanced_operations/package_delivery_drone)"
     },
     {
       "type": "paragraph",
@@ -183,7 +183,7 @@
       "url": "https://www.zipline.com/newsroom/zipline-is-now-delivering-to-uber-eats-customers-in-houston"
     },
     {
-      "label": "المصدر · investor.uber.com",
+      "label": "Uber · إعلان الشراكة الاستراتيجية في 17 أغسطس",
       "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-and-Zipline-Partner-to-Bring-Drone-Delivery-to-Millions-of-Americans/default.aspx"
     },
     {
@@ -191,7 +191,7 @@
       "url": "https://www.zipline.com/newsroom/zipline-unveils-new-autonomous-system-capable-of-quiet-fast-and-precise-home-delivery"
     },
     {
-      "label": "المصدر · www.faa.gov",
+      "label": "FAA · توصيل الطرود بالطائرات المسيّرة",
       "url": "https://www.faa.gov/uas/advanced_operations/package_delivery_drone"
     }
   ],
