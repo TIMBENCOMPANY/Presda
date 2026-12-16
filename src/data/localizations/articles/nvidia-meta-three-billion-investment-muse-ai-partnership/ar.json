@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-29",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/meta-nvidia-muse-ai-investment-editorial-illustration.webp",
     "alt": "رسم مولد بالذكاء الاصطناعي لدمى قماشية تحت شعاري Meta وNVIDIA على خلفية سوداء"
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يحدد بيان NVIDIA الصادر في 26 أكتوبر 2026 علاقة أوسع تشمل تدريب النماذج والاستدلال والبنية التحتية. ونقلت Reuters لاحقا خبر الاستثمار المخطط البالغ 3 مليارات دولار. لا يحدد الإعلان سعر السهم، أو نسبة الملكية الناتجة، أو تاريخ إغلاق مكتمل. وتحد هذه المعلومات الغائبة مما يمكن استنتاجه بمسؤولية عن الصفقة المالية. [المصدر: www.investing.com](https://www.investing.com/news/stock-market-news/nvidia-meta-partner-on-muse-agent-as-nvidia-invests-3-billion-4974243)"
+      "text": "يحدد بيان NVIDIA الصادر في 26 أكتوبر 2026 علاقة أوسع تشمل تدريب النماذج والاستدلال والبنية التحتية. ونقلت Reuters لاحقا خبر الاستثمار المخطط البالغ 3 مليارات دولار. لا يحدد الإعلان سعر السهم، أو نسبة الملكية الناتجة، أو تاريخ إغلاق مكتمل. وتحد هذه المعلومات الغائبة مما يمكن استنتاجه بمسؤولية عن الصفقة المالية. [Reuters · شراكة إنفيديا وميتا](https://www.investing.com/news/stock-market-news/nvidia-meta-partner-on-muse-agent-as-nvidia-invests-3-billion-4974243)"
     },
     {
       "type": "paragraph",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تصف معلومات المنتج استخداما مجانيا ضمن حدود وخيارات مدفوعة للاستخدام الإضافي، كما تشرح ضوابط الموافقة لبعض الإجراءات. هذه أوصاف يقدمها المطور، وليست نتائج مستقلة تثبت أمن كل سير عمل أو موثوقيته. وينبغي مراجعة صفحة المنتج الحالية للتحقق من التوافر والوظائف والحدود. [المصدر: ai.meta.com](https://ai.meta.com/muse/)"
+      "text": "تصف معلومات المنتج استخداما مجانيا ضمن حدود وخيارات مدفوعة للاستخدام الإضافي، كما تشرح ضوابط الموافقة لبعض الإجراءات. هذه أوصاف يقدمها المطور، وليست نتائج مستقلة تثبت أمن كل سير عمل أو موثوقيته. وينبغي مراجعة صفحة المنتج الحالية للتحقق من التوافر والوظائف والحدود. [Meta · التعريف بمنتج ميوز](https://ai.meta.com/muse/)"
     },
     {
       "type": "subheading",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "التدريب هو العملية التي تتعلم من خلالها معلمات النموذج. أما الاستدلال فهو استخدام النموذج المدرب لمعالجة مدخلات جديدة وتوليد مخرجات. ويميز قاموس NVIDIA التقني المرحلتين، إذ تفرضان متطلبات مختلفة على الأنظمة. لذلك يشمل التعاون عليهما تطوير النماذج وتشغيلها بعدما يبدأ الجمهور استخدام الخدمة. [المصدر: www.nvidia.com](https://www.nvidia.com/en-us/glossary/ai-inference/)"
+      "text": "التدريب هو العملية التي تتعلم من خلالها معلمات النموذج. أما الاستدلال فهو استخدام النموذج المدرب لمعالجة مدخلات جديدة وتوليد مخرجات. ويميز قاموس NVIDIA التقني المرحلتين، إذ تفرضان متطلبات مختلفة على الأنظمة. لذلك يشمل التعاون عليهما تطوير النماذج وتشغيلها بعدما يبدأ الجمهور استخدام الخدمة. [NVIDIA · الاستدلال في الذكاء الاصطناعي](https://www.nvidia.com/en-us/glossary/ai-inference/)"
     },
     {
       "type": "paragraph",
@@ -134,7 +134,7 @@
       "url": "https://nvidianews.nvidia.com/news/nvidia-and-meta-to-expand-collaboration-on-muse-and-muse-family-of-models-amid-robust-growth"
     },
     {
-      "label": "المصدر: www.investing.com",
+      "label": "Reuters · شراكة إنفيديا وميتا",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-meta-partner-on-muse-agent-as-nvidia-invests-3-billion-4974243"
     },
     {
@@ -142,7 +142,7 @@
       "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
     },
     {
-      "label": "المصدر: ai.meta.com",
+      "label": "Meta · التعريف بمنتج ميوز",
       "url": "https://ai.meta.com/muse/"
     },
     {
@@ -150,7 +150,7 @@
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
     },
     {
-      "label": "المصدر: www.nvidia.com",
+      "label": "NVIDIA · الاستدلال في الذكاء الاصطناعي",
       "url": "https://www.nvidia.com/en-us/glossary/ai-inference/"
     },
     {

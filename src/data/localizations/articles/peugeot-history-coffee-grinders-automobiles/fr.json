@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/peugeot-coffee-grinder-classic-car-ai-illustration.jpg",
     "alt": "Illustration IA d’un moulin Peugeot à côté d’une voiture ancienne et d’un mur portant le lion.",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Peugeot date son premier moulin à café de 1840. L’objet associait un boîtier adapté à la maison à un mécanisme métallique dont le fonctionnement dépendait d’une fabrication régulière. La famille produisait aussi des scies, des ressorts et des outils. Cette diversité donnait plusieurs débouchés à ses compétences et installait le nom Peugeot dans la vie quotidienne bien avant la diffusion de l’automobile. [Source: us.peugeot-saveurs.com](https://us.peugeot-saveurs.com/en_us/inspiration/history/)"
+      "text": "Peugeot date son premier moulin à café de 1840. L’objet associait un boîtier adapté à la maison à un mécanisme métallique dont le fonctionnement dépendait d’une fabrication régulière. La famille produisait aussi des scies, des ressorts et des outils. Cette diversité donnait plusieurs débouchés à ses compétences et installait le nom Peugeot dans la vie quotidienne bien avant la diffusion de l’automobile. [Peugeot Saveurs · Premiers produits et moulins à café](https://us.peugeot-saveurs.com/en_us/inspiration/history/)"
     },
     {
       "type": "subheading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Sochaux devient un centre de production automobile de Peugeot. Des modèles ultérieurs comme les 404 et 504 relèvent d’une industrie bien plus vaste que celle des premiers essais à vapeur. En janvier 2021, le Groupe PSA et Fiat Chrysler Automobiles achèvent leur fusion et forment Stellantis, auquel appartient la marque automobile Peugeot. Les premières entreprises familiales et ce groupe mondial représentent deux étapes de la même histoire industrielle. [Source: www.stellantis.com](https://www.stellantis.com/en/news/press-releases/2021/january/the-merger-of-fca-and-groupe-psa-has-been-completed)"
+      "text": "Sochaux devient un centre de production automobile de Peugeot. Des modèles ultérieurs comme les 404 et 504 relèvent d’une industrie bien plus vaste que celle des premiers essais à vapeur. En janvier 2021, le Groupe PSA et Fiat Chrysler Automobiles achèvent leur fusion et forment Stellantis, auquel appartient la marque automobile Peugeot. Les premières entreprises familiales et ce groupe mondial représentent deux étapes de la même histoire industrielle. [Stellantis · Finalisation de la fusion de PSA et FCA](https://www.stellantis.com/en/news/press-releases/2021/january/the-merger-of-fca-and-groupe-psa-has-been-completed)"
     },
     {
       "type": "heading",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le lion appartient d’abord à l’activité d’outillage. L’histoire de l’emblème retracée par Peugeot le fait passer des scies aux voitures, avec plusieurs évolutions graphiques. Sur la 404, lancée en 1960 et dessinée par Pininfarina, il est visible sur la calandre. Le signe conserve un air de famille entre des produits aux fabrications, clientèles et circuits très différents. [Source: www.media.stellantis.com](https://www.media.stellantis.com/em-en/peugeot/press/150-years-of-the-lion)"
+      "text": "Le lion appartient d’abord à l’activité d’outillage. L’histoire de l’emblème retracée par Peugeot le fait passer des scies aux voitures, avec plusieurs évolutions graphiques. Sur la 404, lancée en 1960 et dessinée par Pininfarina, il est visible sur la calandre. Le signe conserve un air de famille entre des produits aux fabrications, clientèles et circuits très différents. [Peugeot · Histoire du lion de la marque](https://www.media.stellantis.com/em-en/peugeot/press/150-years-of-the-lion)"
     },
     {
       "type": "paragraph",
@@ -88,15 +88,15 @@
       "url": "https://www.peugeot.co.uk/about-us/brand/history.html"
     },
     {
-      "label": "Source: us.peugeot-saveurs.com",
+      "label": "Peugeot Saveurs · Premiers produits et moulins à café",
       "url": "https://us.peugeot-saveurs.com/en_us/inspiration/history/"
     },
     {
-      "label": "Source: www.stellantis.com",
+      "label": "Stellantis · Finalisation de la fusion de PSA et FCA",
       "url": "https://www.stellantis.com/en/news/press-releases/2021/january/the-merger-of-fca-and-groupe-psa-has-been-completed"
     },
     {
-      "label": "Source: www.media.stellantis.com",
+      "label": "Peugeot · Histoire du lion de la marque",
       "url": "https://www.media.stellantis.com/em-en/peugeot/press/150-years-of-the-lion"
     }
   ],

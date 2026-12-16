@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-30",
-  "updatedAt": "2026-10-30",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/nasa-dragonfly-titan-name-campaign-ai-illustration.webp",
     "alt": "Concepto de IA de Dragonfly en Titán con placas simbólicas de nombres y Saturno en un cielo imaginado"
@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Empieza por el enlace de inscripción publicado por la NASA, introduce el nombre, los apellidos y el correo electrónico que solicita el formulario y guarda la tarjeta de embarque digital que ofrece la campaña. Utiliza el anuncio de la agencia como referencia para comprobar el destino del enlace y el plazo. El cierre del 15 de enero a las 23:59 EST equivale a las 04:59 UTC del 16 de enero de 2027. El recuerdo es digital; los nombres viajarán juntos en un microchip. No es una reserva para pasajeros ni la promesa de una placa grabada individual. [Fuente: my.nasa.gov](https://my.nasa.gov/specialevents/s/send-your-name-with-dragonfly)"
+      "text": "Empieza por el enlace de inscripción publicado por la NASA, introduce el nombre, los apellidos y el correo electrónico que solicita el formulario y guarda la tarjeta de embarque digital que ofrece la campaña. Utiliza el anuncio de la agencia como referencia para comprobar el destino del enlace y el plazo. El cierre del 15 de enero a las 23:59 EST equivale a las 04:59 UTC del 16 de enero de 2027. El recuerdo es digital; los nombres viajarán juntos en un microchip. No es una reserva para pasajeros ni la promesa de una placa grabada individual. [NASA · Formulario de inscripción de Dragonfly](https://my.nasa.gov/specialevents/s/send-your-name-with-dragonfly)"
     },
     {
       "type": "subheading",
@@ -138,7 +138,7 @@
       "url": "https://www.nasa.gov/news-release/send-your-name-to-titan-aboard-nasas-dragonfly-mission/"
     },
     {
-      "label": "Fuente: my.nasa.gov",
+      "label": "NASA · Formulario de inscripción de Dragonfly",
       "url": "https://my.nasa.gov/specialevents/s/send-your-name-with-dragonfly"
     },
     {

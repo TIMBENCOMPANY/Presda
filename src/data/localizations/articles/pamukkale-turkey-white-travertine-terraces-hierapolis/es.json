@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-03",
-  "updatedAt": "2026-11-03",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/pamukkale-white-travertine-terraces-turkey-editorial.jpg",
     "alt": "Vista editorial suministrada de terrazas blancas y piscinas turquesas inspiradas en Pamukkale, Turquía.",
@@ -47,7 +47,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La química del travertino ofrece una explicación útil. El agua rica en dióxido de carbono puede transportar carbonatos disueltos; al cambiar las condiciones en superficie y escapar el gas, puede precipitar carbonato de calcio. El Servicio Geológico de Estados Unidos describe este mecanismo en Mammoth Hot Springs, Yellowstone. Es una comparación de deposición carbonatada, no la afirmación de que Pamukkale comparte todo su sistema volcánico. Terrazas similares no exigen historias geológicas idénticas. [Fuente: www.usgs.gov](https://www.usgs.gov/observatories/yvo/news/outlier-yellowstones-thermal-areas-travertine-mammoth-hot-springs)"
+      "text": "La química del travertino ofrece una explicación útil. El agua rica en dióxido de carbono puede transportar carbonatos disueltos; al cambiar las condiciones en superficie y escapar el gas, puede precipitar carbonato de calcio. El Servicio Geológico de Estados Unidos describe este mecanismo en Mammoth Hot Springs, Yellowstone. Es una comparación de deposición carbonatada, no la afirmación de que Pamukkale comparte todo su sistema volcánico. Terrazas similares no exigen historias geológicas idénticas. [USGS · Depósitos de carbonatos en Mammoth Hot Springs](https://www.usgs.gov/observatories/yvo/news/outlier-yellowstones-thermal-areas-travertine-mammoth-hot-springs)"
     },
     {
       "type": "heading",
@@ -55,11 +55,11 @@
     },
     {
       "type": "paragraph",
-      "text": "El bien del Patrimonio Mundial se llama Hierápolis-Pamukkale por una razón. La UNESCO reconoce la relación entre las terrazas naturales y la ciudad arqueológica, sin tratar las ruinas como decoración opcional. Se inscribió en 1988 como sitio mixto, cultural y natural. Su interés supera la fotografía de un baño: agua, poblamiento y restos monumentales forman un paisaje conectado. [Fuente: whc.unesco.org](https://whc.unesco.org/en/list/485/)"
+      "text": "El bien del Patrimonio Mundial se llama Hierápolis-Pamukkale por una razón. La UNESCO reconoce la relación entre las terrazas naturales y la ciudad arqueológica, sin tratar las ruinas como decoración opcional. Se inscribió en 1988 como sitio mixto, cultural y natural. Su interés supera la fotografía de un baño: agua, poblamiento y restos monumentales forman un paisaje conectado. [UNESCO · Inscripción de Hierápolis-Pamukkale](https://whc.unesco.org/en/list/485/)"
     },
     {
       "type": "paragraph",
-      "text": "El portal cultural turco identifica el teatro, la necrópolis, las puertas, los baños y otros restos de Hierápolis. Invitan a mirar de otro modo: una ciudad necesita recorridos, espacios públicos y lugares para sus muertos, además de una vista impresionante. Sin inventar la experiencia de un visitante antiguo concreto, podemos reconocer las muchas actividades humanas de este paisaje. La ladera blanca no resume toda su historia. [Fuente: kulturportali.gov.tr](https://kulturportali.gov.tr/portal/pamukkalehierapolis)"
+      "text": "El portal cultural turco identifica el teatro, la necrópolis, las puertas, los baños y otros restos de Hierápolis. Invitan a mirar de otro modo: una ciudad necesita recorridos, espacios públicos y lugares para sus muertos, además de una vista impresionante. Sin inventar la experiencia de un visitante antiguo concreto, podemos reconocer las muchas actividades humanas de este paisaje. La ladera blanca no resume toda su historia. [Portal cultural de Turquía · Pamukkale y Hierápolis](https://kulturportali.gov.tr/portal/pamukkalehierapolis)"
     },
     {
       "type": "heading",
@@ -88,15 +88,15 @@
       "url": "https://iugs-geoheritage.org/geoheritage_sites/pamukkale-travertines/"
     },
     {
-      "label": "Fuente: www.usgs.gov",
+      "label": "USGS · Depósitos de carbonatos en Mammoth Hot Springs",
       "url": "https://www.usgs.gov/observatories/yvo/news/outlier-yellowstones-thermal-areas-travertine-mammoth-hot-springs"
     },
     {
-      "label": "Fuente: whc.unesco.org",
+      "label": "UNESCO · Inscripción de Hierápolis-Pamukkale",
       "url": "https://whc.unesco.org/en/list/485/"
     },
     {
-      "label": "Fuente: kulturportali.gov.tr",
+      "label": "Portal cultural de Turquía · Pamukkale y Hierápolis",
       "url": "https://kulturportali.gov.tr/portal/pamukkalehierapolis"
     }
   ],

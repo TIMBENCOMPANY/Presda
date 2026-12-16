@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-04",
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/quokka-australia-smiling-marsupial-editorial.jpg",
     "alt": "Illustration éditoriale fournie d’un quokka à la bouche ouverte et aux oreilles rondes dans un décor végétal inspiré de l’Australie.",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le zoo de Perth relie sa réputation heureuse à son apparence faciale. Cela ne mesure pas son bonheur et ne prouve pas qu’il souhaite être touché. Une photographie saisit une configuration visible, pas un diagnostic émotionnel complet. Le surnom d’animal le plus heureux du monde est une formule humaine, pas un classement scientifique. Cette distinction n’enlève rien à son charme ; elle laisse place à des besoins qu’une image ne révèle pas. [Source: perthzoo.wa.gov.au](https://perthzoo.wa.gov.au/data/animals/quokka)"
+      "text": "Le zoo de Perth relie sa réputation heureuse à son apparence faciale. Cela ne mesure pas son bonheur et ne prouve pas qu’il souhaite être touché. Une photographie saisit une configuration visible, pas un diagnostic émotionnel complet. Le surnom d’animal le plus heureux du monde est une formule humaine, pas un classement scientifique. Cette distinction n’enlève rien à son charme ; elle laisse place à des besoins qu’une image ne révèle pas. [Perth Zoo · Fiche du quokka](https://perthzoo.wa.gov.au/data/animals/quokka)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le plan de rétablissement publié par le gouvernement australien prévoit une action coordonnée. Le Musée australien et le zoo de Perth classent le quokka comme vulnérable ; les populations continentales ont subi la perte d’habitat et les prédateurs introduits. Voir des animaux près des touristes ne constitue pas un recensement de l’espèce. La conservation doit aussi considérer les individus moins photographiés et les paysages qui les abritent. [Source: www.dcceew.gov.au](https://www.dcceew.gov.au/environment/biodiversity/threatened/recovery-plans/quokka-setonix-brachyurus-2013)"
+      "text": "Le plan de rétablissement publié par le gouvernement australien prévoit une action coordonnée. Le Musée australien et le zoo de Perth classent le quokka comme vulnérable ; les populations continentales ont subi la perte d’habitat et les prédateurs introduits. Voir des animaux près des touristes ne constitue pas un recensement de l’espèce. La conservation doit aussi considérer les individus moins photographiés et les paysages qui les abritent. [Gouvernement australien · Plan de sauvegarde du quokka](https://www.dcceew.gov.au/environment/biodiversity/threatened/recovery-plans/quokka-setonix-brachyurus-2013)"
     },
     {
       "type": "heading",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’autorité de Rottnest demande de ne pas nourrir ni toucher la faune et de laisser les animaux chercher leur nourriture et leur eau. La leçon est simple : une approche curieuse n’autorise ni manipulation ni friandise. Le portrait le plus respectueux se fait sans remodeler la rencontre pour l’appareil. Son charme peut encourager une attention plus fine, plutôt que transformer l’animal en accessoire. [Source: www.rottnestisland.com](https://www.rottnestisland.com/learn/nature-wildlife/protect-our-wildlife)"
+      "text": "L’autorité de Rottnest demande de ne pas nourrir ni toucher la faune et de laisser les animaux chercher leur nourriture et leur eau. La leçon est simple : une approche curieuse n’autorise ni manipulation ni friandise. Le portrait le plus respectueux se fait sans remodeler la rencontre pour l’appareil. Son charme peut encourager une attention plus fine, plutôt que transformer l’animal en accessoire. [Rottnest Island Authority · Protection de la faune](https://www.rottnestisland.com/learn/nature-wildlife/protect-our-wildlife)"
     },
     {
       "type": "paragraph",
@@ -88,15 +88,15 @@
       "url": "https://australian.museum/learn/animals/mammals/quokka/"
     },
     {
-      "label": "Source: perthzoo.wa.gov.au",
+      "label": "Perth Zoo · Fiche du quokka",
       "url": "https://perthzoo.wa.gov.au/data/animals/quokka"
     },
     {
-      "label": "Source: www.dcceew.gov.au",
+      "label": "Gouvernement australien · Plan de sauvegarde du quokka",
       "url": "https://www.dcceew.gov.au/environment/biodiversity/threatened/recovery-plans/quokka-setonix-brachyurus-2013"
     },
     {
-      "label": "Source: www.rottnestisland.com",
+      "label": "Rottnest Island Authority · Protection de la faune",
       "url": "https://www.rottnestisland.com/learn/nature-wildlife/protect-our-wildlife"
     }
   ],

@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-12",
-  "updatedAt": "2026-11-12",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/peugeot-coffee-grinder-classic-car-ai-illustration.jpg",
     "alt": "Ilustración de IA de un molinillo Peugeot junto a un coche clásico y una pared con el emblema del león.",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Peugeot fecha su primer molinillo de café en 1840. Combinaba una carcasa de uso doméstico con un mecanismo metálico cuyo rendimiento dependía de una fabricación regular. La familia también producía sierras, muelles y herramientas. Esa diversidad abrió distintos mercados para su experiencia industrial e introdujo el nombre Peugeot en la vida cotidiana mucho antes de la difusión del automóvil. [Fuente: us.peugeot-saveurs.com](https://us.peugeot-saveurs.com/en_us/inspiration/history/)"
+      "text": "Peugeot fecha su primer molinillo de café en 1840. Combinaba una carcasa de uso doméstico con un mecanismo metálico cuyo rendimiento dependía de una fabricación regular. La familia también producía sierras, muelles y herramientas. Esa diversidad abrió distintos mercados para su experiencia industrial e introdujo el nombre Peugeot en la vida cotidiana mucho antes de la difusión del automóvil. [Peugeot Saveurs · Primeros productos y molinillos de café](https://us.peugeot-saveurs.com/en_us/inspiration/history/)"
     },
     {
       "type": "subheading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Sochaux se convirtió en un centro de producción de Peugeot. Modelos posteriores como el 404 y el 504 pertenecen a una industria mucho mayor que la de los experimentos iniciales con vapor. En enero de 2021, Groupe PSA y Fiat Chrysler Automobiles completaron su fusión y formaron Stellantis, grupo al que pertenece la marca automovilística Peugeot. Los primeros negocios familiares y el grupo mundial son etapas de una misma historia industrial. [Fuente: www.stellantis.com](https://www.stellantis.com/en/news/press-releases/2021/january/the-merger-of-fca-and-groupe-psa-has-been-completed)"
+      "text": "Sochaux se convirtió en un centro de producción de Peugeot. Modelos posteriores como el 404 y el 504 pertenecen a una industria mucho mayor que la de los experimentos iniciales con vapor. En enero de 2021, Groupe PSA y Fiat Chrysler Automobiles completaron su fusión y formaron Stellantis, grupo al que pertenece la marca automovilística Peugeot. Los primeros negocios familiares y el grupo mundial son etapas de una misma historia industrial. [Stellantis · Cierre de la fusión de PSA y FCA](https://www.stellantis.com/en/news/press-releases/2021/january/the-merger-of-fca-and-groupe-psa-has-been-completed)"
     },
     {
       "type": "heading",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El león perteneció primero al negocio de herramientas. La historia corporativa del emblema lo sigue desde las sierras hasta los coches, con cambios de diseño a lo largo del tiempo. En el 404, lanzado en 1960 con diseño de Pininfarina, aparecía en la parrilla. La marca conservó un aire de familia entre productos con fabricación, compradores y distribución muy diferentes. [Fuente: www.media.stellantis.com](https://www.media.stellantis.com/em-en/peugeot/press/150-years-of-the-lion)"
+      "text": "El león perteneció primero al negocio de herramientas. La historia corporativa del emblema lo sigue desde las sierras hasta los coches, con cambios de diseño a lo largo del tiempo. En el 404, lanzado en 1960 con diseño de Pininfarina, aparecía en la parrilla. La marca conservó un aire de familia entre productos con fabricación, compradores y distribución muy diferentes. [Peugeot · Historia del león de la marca](https://www.media.stellantis.com/em-en/peugeot/press/150-years-of-the-lion)"
     },
     {
       "type": "paragraph",
@@ -88,15 +88,15 @@
       "url": "https://www.peugeot.co.uk/about-us/brand/history.html"
     },
     {
-      "label": "Fuente: us.peugeot-saveurs.com",
+      "label": "Peugeot Saveurs · Primeros productos y molinillos de café",
       "url": "https://us.peugeot-saveurs.com/en_us/inspiration/history/"
     },
     {
-      "label": "Fuente: www.stellantis.com",
+      "label": "Stellantis · Cierre de la fusión de PSA y FCA",
       "url": "https://www.stellantis.com/en/news/press-releases/2021/january/the-merger-of-fca-and-groupe-psa-has-been-completed"
     },
     {
-      "label": "Fuente: www.media.stellantis.com",
+      "label": "Peugeot · Historia del león de la marca",
       "url": "https://www.media.stellantis.com/em-en/peugeot/press/150-years-of-the-lion"
     }
   ],

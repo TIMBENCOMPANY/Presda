@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-29",
-  "updatedAt": "2026-10-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/meta-nvidia-muse-ai-investment-editorial-illustration.webp",
     "alt": "Ilustración de IA de figuras de peluche bajo los logotipos de Meta y NVIDIA sobre fondo negro"
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El comunicado de NVIDIA del 26 de octubre de 2026 describe una relación ampliada que abarca entrenamiento, inferencia e infraestructura. Reuters informó posteriormente del proyecto de inversión de 3.000 millones. El anuncio no especifica el precio de las acciones, el porcentaje de propiedad resultante ni una fecha de cierre efectivo. Esas ausencias limitan las conclusiones financieras que pueden extraerse responsablemente. [Fuente: www.investing.com](https://www.investing.com/news/stock-market-news/nvidia-meta-partner-on-muse-agent-as-nvidia-invests-3-billion-4974243)"
+      "text": "El comunicado de NVIDIA del 26 de octubre de 2026 describe una relación ampliada que abarca entrenamiento, inferencia e infraestructura. Reuters informó posteriormente del proyecto de inversión de 3.000 millones. El anuncio no especifica el precio de las acciones, el porcentaje de propiedad resultante ni una fecha de cierre efectivo. Esas ausencias limitan las conclusiones financieras que pueden extraerse responsablemente. [Reuters · Alianza de NVIDIA y Meta](https://www.investing.com/news/stock-market-news/nvidia-meta-partner-on-muse-agent-as-nvidia-invests-3-billion-4974243)"
     },
     {
       "type": "paragraph",
@@ -69,7 +69,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La información del producto describe uso gratuito con límites y opciones de pago adicionales. También contempla controles de aprobación para determinadas acciones. Son explicaciones del desarrollador, no conclusiones independientes sobre la seguridad o fiabilidad de todos los procesos. Conviene comprobar disponibilidad, funciones y límites en la página actual del servicio. [Fuente: ai.meta.com](https://ai.meta.com/muse/)"
+      "text": "La información del producto describe uso gratuito con límites y opciones de pago adicionales. También contempla controles de aprobación para determinadas acciones. Son explicaciones del desarrollador, no conclusiones independientes sobre la seguridad o fiabilidad de todos los procesos. Conviene comprobar disponibilidad, funciones y límites en la página actual del servicio. [Meta · Presentación de Muse](https://ai.meta.com/muse/)"
     },
     {
       "type": "subheading",
@@ -85,7 +85,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El entrenamiento es el proceso de aprendizaje de los parámetros de un modelo. La inferencia utiliza después el modelo entrenado para procesar nuevas entradas y generar resultados. El glosario técnico de NVIDIA distingue ambas etapas, que exigen recursos diferentes. Una colaboración centrada en las dos afecta tanto al desarrollo de modelos como a su funcionamiento para los usuarios. [Fuente: www.nvidia.com](https://www.nvidia.com/en-us/glossary/ai-inference/)"
+      "text": "El entrenamiento es el proceso de aprendizaje de los parámetros de un modelo. La inferencia utiliza después el modelo entrenado para procesar nuevas entradas y generar resultados. El glosario técnico de NVIDIA distingue ambas etapas, que exigen recursos diferentes. Una colaboración centrada en las dos afecta tanto al desarrollo de modelos como a su funcionamiento para los usuarios. [NVIDIA · Inferencia en inteligencia artificial](https://www.nvidia.com/en-us/glossary/ai-inference/)"
     },
     {
       "type": "paragraph",
@@ -134,7 +134,7 @@
       "url": "https://nvidianews.nvidia.com/news/nvidia-and-meta-to-expand-collaboration-on-muse-and-muse-family-of-models-amid-robust-growth"
     },
     {
-      "label": "Fuente: www.investing.com",
+      "label": "Reuters · Alianza de NVIDIA y Meta",
       "url": "https://www.investing.com/news/stock-market-news/nvidia-meta-partner-on-muse-agent-as-nvidia-invests-3-billion-4974243"
     },
     {
@@ -142,7 +142,7 @@
       "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/"
     },
     {
-      "label": "Fuente: ai.meta.com",
+      "label": "Meta · Presentación de Muse",
       "url": "https://ai.meta.com/muse/"
     },
     {
@@ -150,7 +150,7 @@
       "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/"
     },
     {
-      "label": "Fuente: www.nvidia.com",
+      "label": "NVIDIA · Inferencia en inteligencia artificial",
       "url": "https://www.nvidia.com/en-us/glossary/ai-inference/"
     },
     {

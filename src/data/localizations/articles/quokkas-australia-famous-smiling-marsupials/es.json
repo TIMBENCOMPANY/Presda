@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-04",
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/quokka-australia-smiling-marsupial-editorial.jpg",
     "alt": "Ilustración editorial suministrada de un quokka con boca abierta y orejas redondas ante un fondo vegetal inspirado en Australia.",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Perth Zoo relaciona su reputación feliz con el aspecto facial. Eso no mide felicidad ni demuestra que el animal quiera contacto. Una fotografía captura una configuración visible, no un diagnóstico emocional completo. El apodo de animal más feliz del mundo es una descripción humana, no una clasificación científica. La distinción no reduce su encanto: deja espacio para necesidades que una foto no explica. [Fuente: perthzoo.wa.gov.au](https://perthzoo.wa.gov.au/data/animals/quokka)"
+      "text": "Perth Zoo relaciona su reputación feliz con el aspecto facial. Eso no mide felicidad ni demuestra que el animal quiera contacto. Una fotografía captura una configuración visible, no un diagnóstico emocional completo. El apodo de animal más feliz del mundo es una descripción humana, no una clasificación científica. La distinción no reduce su encanto: deja espacio para necesidades que una foto no explica. [Perth Zoo · Ficha del cuoca](https://perthzoo.wa.gov.au/data/animals/quokka)"
     },
     {
       "type": "heading",
@@ -67,7 +67,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El plan de recuperación publicado por el Gobierno australiano plantea una acción coordinada. Australian Museum y Perth Zoo lo clasifican como Vulnerable; las poblaciones continentales han sufrido pérdida de hábitat y depredadores introducidos. Ver animales cerca de turistas no equivale a censar la especie. La conservación también debe considerar a los menos fotografiados y a los paisajes que los sostienen. [Fuente: www.dcceew.gov.au](https://www.dcceew.gov.au/environment/biodiversity/threatened/recovery-plans/quokka-setonix-brachyurus-2013)"
+      "text": "El plan de recuperación publicado por el Gobierno australiano plantea una acción coordinada. Australian Museum y Perth Zoo lo clasifican como Vulnerable; las poblaciones continentales han sufrido pérdida de hábitat y depredadores introducidos. Ver animales cerca de turistas no equivale a censar la especie. La conservación también debe considerar a los menos fotografiados y a los paisajes que los sostienen. [Gobierno australiano · Plan de recuperación del cuoca](https://www.dcceew.gov.au/environment/biodiversity/threatened/recovery-plans/quokka-setonix-brachyurus-2013)"
     },
     {
       "type": "heading",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La autoridad de Rottnest pide no alimentar ni tocar la fauna y dejar que encuentre comida y agua. La lección es sencilla: una aproximación curiosa no invita a manipular al animal ni ofrecerle un tentempié. El retrato más respetuoso no cambia el encuentro para adaptarlo a la cámara. Su encanto puede servir para observarlo mejor, no para convertirlo en accesorio. [Fuente: www.rottnestisland.com](https://www.rottnestisland.com/learn/nature-wildlife/protect-our-wildlife)"
+      "text": "La autoridad de Rottnest pide no alimentar ni tocar la fauna y dejar que encuentre comida y agua. La lección es sencilla: una aproximación curiosa no invita a manipular al animal ni ofrecerle un tentempié. El retrato más respetuoso no cambia el encuentro para adaptarlo a la cámara. Su encanto puede servir para observarlo mejor, no para convertirlo en accesorio. [Rottnest Island Authority · Protección de la fauna](https://www.rottnestisland.com/learn/nature-wildlife/protect-our-wildlife)"
     },
     {
       "type": "paragraph",
@@ -88,15 +88,15 @@
       "url": "https://australian.museum/learn/animals/mammals/quokka/"
     },
     {
-      "label": "Fuente: perthzoo.wa.gov.au",
+      "label": "Perth Zoo · Ficha del cuoca",
       "url": "https://perthzoo.wa.gov.au/data/animals/quokka"
     },
     {
-      "label": "Fuente: www.dcceew.gov.au",
+      "label": "Gobierno australiano · Plan de recuperación del cuoca",
       "url": "https://www.dcceew.gov.au/environment/biodiversity/threatened/recovery-plans/quokka-setonix-brachyurus-2013"
     },
     {
-      "label": "Fuente: www.rottnestisland.com",
+      "label": "Rottnest Island Authority · Protección de la fauna",
       "url": "https://www.rottnestisland.com/learn/nature-wildlife/protect-our-wildlife"
     }
   ],

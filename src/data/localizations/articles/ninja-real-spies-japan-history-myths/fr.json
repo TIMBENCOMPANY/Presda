@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-04",
-  "updatedAt": "2026-11-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ninja-shinobi-castle-historical-illustration.jpg",
     "alt": "Illustration historique conceptuelle d’un ninja en noir escaladant un mur de château dans une scène nocturne japonaise imaginée.",
@@ -51,7 +51,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La synthèse historique de Yamada décrit le renseignement, l’infiltration de châteaux et le sabotage pendant les guerres de l’époque Sengoku. Iga et Kōka furent particulièrement associés à ces compétences. Les opérations pouvaient comporter des violences, dont incendies et assassinats, mais réduire chaque agent à un tueur professionnel efface l’objectif plus large. Défenses, mouvements et intentions ennemis pouvaient être plus utiles qu’un affrontement spectaculaire avec un garde. [Source: www.human.mie-u.ac.jp](https://www.human.mie-u.ac.jp/kenkyu/ken-prj/iga/news/%E8%8B%B1%E8%AA%9E.pdf)"
+      "text": "La synthèse historique de Yamada décrit le renseignement, l’infiltration de châteaux et le sabotage pendant les guerres de l’époque Sengoku. Iga et Kōka furent particulièrement associés à ces compétences. Les opérations pouvaient comporter des violences, dont incendies et assassinats, mais réduire chaque agent à un tueur professionnel efface l’objectif plus large. Défenses, mouvements et intentions ennemis pouvaient être plus utiles qu’un affrontement spectaculaire avec un garde. [Yuji Yamada · Histoire des shinobi](https://www.human.mie-u.ac.jp/kenkyu/ken-prj/iga/news/%E8%8B%B1%E8%AA%9E.pdf)"
     },
     {
       "type": "heading",
@@ -59,7 +59,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La base The Root of Ninja conteste l’idée d’un uniforme noir universel. Son exposé insiste sur les vêtements de travail ordinaires et les couleurs adaptées aux circonstances. Le déguisement fonctionne justement parce qu’il n’annonce pas la profession. L’illustration suit un langage visuel familier, pas un code vestimentaire opérationnel vérifié. On peut apprécier son atmosphère sans confondre costume reconnaissable et preuve historique. [Source: www.ninja-museum.com](https://www.ninja-museum.com/ninja-database-en/?p=517)"
+      "text": "La base The Root of Ninja conteste l’idée d’un uniforme noir universel. Son exposé insiste sur les vêtements de travail ordinaires et les couleurs adaptées aux circonstances. Le déguisement fonctionne justement parce qu’il n’annonce pas la profession. L’illustration suit un langage visuel familier, pas un code vestimentaire opérationnel vérifié. On peut apprécier son atmosphère sans confondre costume reconnaissable et preuve historique. [Musée des ninjas · Vêtements historiques](https://www.ninja-museum.com/ninja-database-en/?p=517)"
     },
     {
       "type": "heading",
@@ -84,11 +84,11 @@
       "url": "https://www.mie-u.ac.jp/en/R-navi/interview/human/YujiYamada.html"
     },
     {
-      "label": "Source: www.human.mie-u.ac.jp",
+      "label": "Yuji Yamada · Histoire des shinobi",
       "url": "https://www.human.mie-u.ac.jp/kenkyu/ken-prj/iga/news/%E8%8B%B1%E8%AA%9E.pdf"
     },
     {
-      "label": "Source: www.ninja-museum.com",
+      "label": "Musée des ninjas · Vêtements historiques",
       "url": "https://www.ninja-museum.com/ninja-database-en/?p=517"
     }
   ],
