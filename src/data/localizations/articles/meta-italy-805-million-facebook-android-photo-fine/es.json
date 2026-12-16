@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-14",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/meta-facebook-android-italy-photo-privacy-fine.jpg",
     "alt": "Galería de Facebook en un teléfono Android junto a un aviso de sanción italiano ilustrado",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "La autoridad italiana de protección de datos multó a Meta Platforms Ireland con 805 millones de euros el 14 de noviembre de 2026, unos 887 millones de dólares según Reuters. Sostiene que Facebook para Android accedía a fotos, vídeos y metadatos de usuarios italianos sin consentimiento específico ni información suficiente. Para calcular la sanción tuvo en cuenta a unos 20 millones de usuarios de Android en Italia. [Fuente: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
+      "text": "La autoridad italiana de protección de datos impuso una multa de 805 millones de euros a Meta Platforms Ireland en una resolución del 13 de noviembre de 2026 anunciada el 14 de noviembre. Según el organismo, la aplicación de Facebook para Android accedía a fotos, vídeos y datos asociados sin consentimiento específico. Reuters estimó la multa en unos 887 millones de dólares estadounidenses. [Resolución del 13 de noviembre](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455) [Fuente: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
     },
     {
       "type": "heading",
@@ -146,6 +146,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Resolución del 13 de noviembre",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455"
+    },
     {
       "label": "Fuente: www.investing.com",
       "url": "https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329"

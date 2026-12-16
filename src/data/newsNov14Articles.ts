@@ -10,7 +10,7 @@ export const newsNov14Articles: Article[] = [
     "category": "AI",
     "schemaType": "NewsArticle",
     "date": "2026-11-14",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -25,7 +25,7 @@ export const newsNov14Articles: Article[] = [
       "AI"
     ],
     "content": [
-      "Italy’s data protection authority fined Meta Platforms Ireland €805 million on November 14, 2026. Reuters put the equivalent at about $887 million. The Garante said Facebook’s Android app accessed photos, videos and associated metadata on Italian users’ devices without obtaining specific consent or adequately explaining the access. The authority considered approximately 20 million Android users in Italy when calculating the sanction. [Reuters](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)",
+      "Italy’s data protection authority imposed an €805 million fine on Meta Platforms Ireland in an order dated November 13, 2026. It announced the decision on November 14. The regulator said Facebook’s Android app accessed photos, videos and related data without specific consent. Reuters put the fine at about US$887 million. [Garante decision of November 13](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455) [Reuters](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)",
       "## How Facebook’s gallery suggestions worked",
       "Introduced in 2023, the feature suggested items from a phone’s gallery that someone might want to post while browsing Facebook. The regulator found that the app used one broad permission for multiple features and described it in general terms. Gallery suggestions were on by default. An unrestricted grant, the authority said, could allow ongoing reading of the full photo library without showing users which items were actually used. [Italian Data Protection Authority](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10321080)",
       "### Why Italy’s regulator took the case",
@@ -50,6 +50,7 @@ export const newsNov14Articles: Article[] = [
       "[Meta’s corporate history](/articles/mark-zuckerberg-facebook-meta-story/)"
     ],
     "references": [
+      {"name":"Garante decision of November 13","url":"https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455"},
       {
         "name": "Reuters",
         "url": "https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329"

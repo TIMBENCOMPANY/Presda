@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-14",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/meta-facebook-android-italy-photo-privacy-fine.jpg",
     "alt": "رسم لمعرض صور فيسبوك على هاتف أندرويد بجانب إشعار إيطالي تخيلي بالغرامة",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "فرضت هيئة حماية البيانات الإيطالية في 14 نوفمبر 2026 غرامة قدرها 805 ملايين يورو على ميتا بلاتفورمز أيرلندا، أي نحو 887 مليون دولار بحسب رويترز. وقالت إن تطبيق فيسبوك على أندرويد وصل إلى صور وفيديوهات وبياناتها الوصفية على أجهزة مستخدمين في إيطاليا من دون موافقة محددة أو إفصاح كافٍ. وأخذت الهيئة في حسابها نحو 20 مليون مستخدم لأندرويد في إيطاليا. [المصدر: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
+      "text": "فرضت هيئة حماية البيانات الإيطالية غرامة قدرها 805 ملايين يورو على ميتا بلاتفورمز أيرلند بقرار مؤرخ في 13 نوفمبر 2026 أعلنته في 14 نوفمبر. وقالت الهيئة إن تطبيق فيسبوك على أندرويد وصل إلى الصور والفيديوهات والبيانات المرتبطة بها دون موافقة محددة. وقدّرت رويترز الغرامة بنحو 887 مليون دولار أمريكي. [قرار 13 نوفمبر](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455) [المصدر: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
     },
     {
       "type": "heading",
@@ -146,6 +146,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "قرار 13 نوفمبر",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455"
+    },
     {
       "label": "المصدر: www.investing.com",
       "url": "https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329"

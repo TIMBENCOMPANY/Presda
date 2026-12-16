@@ -3,8 +3,8 @@ import type { Article } from "@/data/articles";
 export const minoansArticle: Article = {
   "id": "213",
   "slug": "minoans-bronze-age-crete-palaces-rulers-linear-a",
-  "title": "THE MINOANS: EUROPE'S FIRST GREAT CIVILIZATION",
-  "seoTitle": "Minoan Civilization: Crete, Palaces, Rulers and Linear A",
+  "title": "The Minoan palaces and the society that built them on Crete",
+  "seoTitle": "The Minoan palaces and the society that built them on Crete",
   "metaDescription": "Explore Bronze Age Crete: Knossos, Minoan rulers, maritime trade, art and Linear A. Archaeological evidence, Greek myths and the debated decline explained.",
   "excerpt": "Explore Bronze Age Crete: Knossos, Minoan rulers, maritime trade, art and Linear A. Archaeological evidence, Greek myths and the debated decline explained.",
   "category": "History",
@@ -15,8 +15,8 @@ export const minoansArticle: Article = {
   "status": "published",
   "readingTime": "11 min read",
   "headlineHighlights": {
-    "red": "THE MINOANS",
-    "gold": "FIRST GREAT CIVILIZATION"
+    "red": "Minoan palaces",
+    "gold": "Crete"
   },
   "coverImage": "/articles/minoans-palace-sunrise.png",
   "coverAlt": "AI-generated artistic reconstruction of a Minoan-inspired palace and imagined ruler on the right; not a documented king or authentic archaeological photograph",

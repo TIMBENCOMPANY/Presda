@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-14",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/meta-facebook-android-italy-photo-privacy-fine.jpg",
     "alt": "Galerie Facebook sur un téléphone Android près d’un avis de sanction italien stylisé",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le 14 novembre 2026, l’autorité italienne de protection des données a infligé une amende de 805 millions d’euros à Meta Platforms Ireland, soit environ 887 millions de dollars selon Reuters. Elle estime que l’application Android de Facebook accédait aux photos, vidéos et métadonnées des utilisateurs italiens sans consentement spécifique ni information adéquate. Environ 20 millions d’utilisateurs Android en Italie ont été pris en compte dans le calcul de la sanction. [Source: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
+      "text": "L’autorité italienne de protection des données a infligé une amende de 805 millions d’euros à Meta Platforms Ireland par une décision datée du 13 novembre 2026 et annoncée le 14 novembre. Selon elle, l’application Facebook pour Android accédait aux photos, vidéos et données associées sans consentement spécifique. Reuters a évalué l’amende à environ 887 millions de dollars américains. [Décision du 13 novembre](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455) [Source: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
     },
     {
       "type": "heading",
@@ -146,6 +146,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Décision du 13 novembre",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455"
+    },
     {
       "label": "Source: www.investing.com",
       "url": "https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329"

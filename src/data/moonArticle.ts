@@ -2,22 +2,22 @@ import type { Article } from "@/data/articles";
 export const moonArticle: Article = {
   "id": "282",
   "slug": "moon-landing-conspiracy-apollo-evidence",
-  "title": "DID NASA REALLY LAND ON THE MOON? THE CONSPIRACY EXPLAINED",
-  "seoTitle": "Did NASA Land on the Moon? Apollo Evidence Explained",
+  "title": "The evidence for the Apollo Moon landings",
+  "seoTitle": "The evidence for the Apollo Moon landings",
   "metaDescription": "Examine Apollo’s Moon landings, the flag, stars, shadows and radiation claims, and the evidence from lunar samples, tracking and surface instruments.",
   "excerpt": "Examine Apollo’s Moon landings, the flag, stars, shadows and radiation claims, and the evidence from lunar samples, tracking and surface instruments.",
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-18",
-  "lastUpdated": "2026-10-18",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "10 min read",
   "coverImage": "/articles/moon-hero.png",
   "coverAlt": "AI-generated artistic illustration of an Apollo-style astronaut, flag and lander with Earth above the lunar horizon.",
   "headlineHighlights": {
-    "red": "LAND ON THE MOON?",
-    "gold": "THE CONSPIRACY EXPLAINED"
+    "red": "Apollo",
+    "gold": "Moon landings"
   },
   "tags": [
     "Apollo",

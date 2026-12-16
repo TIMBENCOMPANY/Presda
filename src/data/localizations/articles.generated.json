@@ -390724,7 +390724,7 @@
       },
       {
         "question": "هل لا نعرف إلا ١٥ في المئة من الفن؟",
-        "answer": "تشير النسبة إلى مساحة الأرض المنقّبة، وهي جزء من موقع يتجاوز خمسة آلاف متر مربع. ولا تقدّر نسبة اللوحات المسترجعة، ولا تتنبأ بعدد الأعمال الفنية الباقية تحت الأرض."
+        "answer": "تشير نسبة 15% إلى الجزء المنقّب عنه من أرض تتجاوز مساحتها 5000 متر مربع. ولا يعني التنقيب في 15% أخرى من الأرض العثور على مساحة مماثلة من الجدران المرسومة."
       }
     ],
     "readingTimeMinutes": 8
@@ -390941,7 +390941,7 @@
       },
       {
         "question": "¿Solo se conoce el 15 % del arte?",
-        "answer": "La cifra corresponde al área excavada de un solar de más de 5.000 metros cuadrados. No estima la proporción de pinturas recuperadas ni predice cuántas obras permanecen enterradas."
+        "answer": "El 15 % corresponde a la parte excavada de un solar de más de 5.000 metros cuadrados. Excavar otro 15 % del solar no tendría por qué sacar a la luz la misma superficie de muros pintados."
       }
     ],
     "readingTimeMinutes": 8
@@ -391158,7 +391158,7 @@
       },
       {
         "question": "Connaît-on seulement 15 % des œuvres ?",
-        "answer": "Le chiffre porte sur la superficie fouillée d’un terrain dépassant 5 000 mètres carrés. Il ne mesure pas la part des peintures retrouvées et ne prédit pas le nombre d’œuvres encore enfouies."
+        "answer": "Les 15 % désignent la part fouillée d’une parcelle de plus de 5 000 mètres carrés. Fouiller 15 % de terrain supplémentaire ne livrerait pas forcément la même surface de murs peints."
       }
     ],
     "readingTimeMinutes": 8
@@ -391200,7 +391200,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "بلاد الرافدين هي المنطقة التاريخية لدجلة والفرات، ويقع معظمها في العراق الحالي وتمتد أجزاء منها إلى بلدان مجاورة. وربط النهران بين المستوطنات ودعما الزراعة. وعاشت في المنطقة مجتمعات متعددة اللغات على مدى آلاف السنين، وتُمثّل سومر وأكد وبابل وآشور محطات مختلفة في تاريخها. [المصدر: www.britishmuseum.org](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
+        "text": "بلاد الرافدين هي المنطقة التاريخية لدجلة والفرات، ويقع معظمها في العراق الحالي وتمتد أجزاء منها إلى بلدان مجاورة. وربط النهران بين المستوطنات ودعما الزراعة. وعاشت في المنطقة مجتمعات متعددة اللغات على مدى آلاف السنين، وتُمثّل سومر وأكد وبابل وآشور محطات مختلفة في تاريخها. [المتحف البريطاني - بلاد الرافدين بين دجلة والفرات](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
       },
       {
         "type": "heading",
@@ -391316,7 +391316,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تبيّن ألواح مكتبة آشور بانيبال في نينوى اتساع أعمال الجمع والنسخ. وهي جزء من إرث يشمل الأدب وممارسات متقدمة في الرياضيات والفلك. واكتسبت بلاد الرافدين صفتها مهداً للحضارة من اجتماع الحياة المدينية المبكرة والسجلات المكتوبة والمؤسسات التي نقلت المعرفة بين الأجيال. [المصدر: www.britishmuseum.org](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
+        "text": "تبيّن ألواح مكتبة آشور بانيبال في نينوى اتساع أعمال الجمع والنسخ. وهي جزء من إرث يشمل الأدب وممارسات متقدمة في الرياضيات والفلك. واكتسبت بلاد الرافدين صفتها مهداً للحضارة من اجتماع الحياة المدينية المبكرة والسجلات المكتوبة والمؤسسات التي نقلت المعرفة بين الأجيال. [المتحف البريطاني - بلاد الرافدين بين دجلة والفرات](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
       },
       {
         "type": "paragraph",
@@ -391345,7 +391345,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر: www.britishmuseum.org",
+        "label": "المتحف البريطاني - بلاد الرافدين بين دجلة والفرات",
         "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf"
       },
       {
@@ -391434,7 +391434,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Mesopotamia es la región histórica del Tigris y el Éufrates. Se sitúa en gran parte en el actual Irak y se extiende por países vecinos. Los ríos unían poblados y sostenían la agricultura. Sus tierras acogieron sociedades y lenguas diversas durante milenios. Sumer, Acad, Babilonia y Asiria marcan etapas y zonas distintas de esa historia. [Fuente: www.britishmuseum.org](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
+        "text": "Mesopotamia es la región histórica del Tigris y el Éufrates. Se sitúa en gran parte en el actual Irak y se extiende por países vecinos. Los ríos unían poblados y sostenían la agricultura. Sus tierras acogieron sociedades y lenguas diversas durante milenios. Sumer, Acad, Babilonia y Asiria marcan etapas y zonas distintas de esa historia. [Museo Británico - Mesopotamia entre el Tigris y el Éufrates](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
       },
       {
         "type": "heading",
@@ -391550,7 +391550,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Las tablillas de la biblioteca de Asurbanipal en Nínive muestran la escala de la recopilación y la copia. Forman parte de un legado de literatura y prácticas elaboradas de matemáticas y astronomía. Mesopotamia debe su fama de cuna de la civilización a la combinación de vida urbana temprana, escritura e instituciones que transmitieron conocimientos. [Fuente: www.britishmuseum.org](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
+        "text": "Las tablillas de la biblioteca de Asurbanipal en Nínive muestran la escala de la recopilación y la copia. Forman parte de un legado de literatura y prácticas elaboradas de matemáticas y astronomía. Mesopotamia debe su fama de cuna de la civilización a la combinación de vida urbana temprana, escritura e instituciones que transmitieron conocimientos. [Museo Británico - Mesopotamia entre el Tigris y el Éufrates](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
       },
       {
         "type": "paragraph",
@@ -391579,7 +391579,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente: www.britishmuseum.org",
+        "label": "Museo Británico - Mesopotamia entre el Tigris y el Éufrates",
         "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf"
       },
       {
@@ -391668,7 +391668,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La Mésopotamie est la région historique du Tigre et de l’Euphrate, située en grande partie dans l’Irak actuel et prolongée dans les pays voisins. Les fleuves reliaient les agglomérations et soutenaient l’agriculture. Leurs vallées ont abrité des sociétés et des langues diverses au fil des millénaires. Sumer, Akkad, Babylone et l’Assyrie en jalonnent l’histoire. [Source: www.britishmuseum.org](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
+        "text": "La Mésopotamie est la région historique du Tigre et de l’Euphrate, située en grande partie dans l’Irak actuel et prolongée dans les pays voisins. Les fleuves reliaient les agglomérations et soutenaient l’agriculture. Leurs vallées ont abrité des sociétés et des langues diverses au fil des millénaires. Sumer, Akkad, Babylone et l’Assyrie en jalonnent l’histoire. [British Museum - la Mésopotamie entre Tigre et Euphrate](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
       },
       {
         "type": "heading",
@@ -391784,7 +391784,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Les tablettes de la bibliothèque d’Assurbanipal à Ninive montrent l’ampleur de la collecte et de la copie. Elles appartiennent à un héritage qui comprend la littérature et des pratiques élaborées en mathématiques et en astronomie. La Mésopotamie doit sa réputation de berceau de civilisation à la combinaison de villes précoces, d’archives écrites et d’institutions transmettant les savoirs. [Source: www.britishmuseum.org](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
+        "text": "Les tablettes de la bibliothèque d’Assurbanipal à Ninive montrent l’ampleur de la collecte et de la copie. Elles appartiennent à un héritage qui comprend la littérature et des pratiques élaborées en mathématiques et en astronomie. La Mésopotamie doit sa réputation de berceau de civilisation à la combinaison de villes précoces, d’archives écrites et d’institutions transmettant les savoirs. [British Museum - la Mésopotamie entre Tigre et Euphrate](https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf)"
       },
       {
         "type": "paragraph",
@@ -391813,7 +391813,7 @@
     ],
     "sources": [
       {
-        "label": "Source: www.britishmuseum.org",
+        "label": "British Museum - la Mésopotamie entre Tigre et Euphrate",
         "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf"
       },
       {
@@ -391892,7 +391892,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-14",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/meta-facebook-android-italy-photo-privacy-fine.jpg",
       "alt": "رسم لمعرض صور فيسبوك على هاتف أندرويد بجانب إشعار إيطالي تخيلي بالغرامة",
@@ -391902,7 +391902,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "فرضت هيئة حماية البيانات الإيطالية في 14 نوفمبر 2026 غرامة قدرها 805 ملايين يورو على ميتا بلاتفورمز أيرلندا، أي نحو 887 مليون دولار بحسب رويترز. وقالت إن تطبيق فيسبوك على أندرويد وصل إلى صور وفيديوهات وبياناتها الوصفية على أجهزة مستخدمين في إيطاليا من دون موافقة محددة أو إفصاح كافٍ. وأخذت الهيئة في حسابها نحو 20 مليون مستخدم لأندرويد في إيطاليا. [المصدر: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
+        "text": "فرضت هيئة حماية البيانات الإيطالية غرامة قدرها 805 ملايين يورو على ميتا بلاتفورمز أيرلند بقرار مؤرخ في 13 نوفمبر 2026 أعلنته في 14 نوفمبر. وقالت الهيئة إن تطبيق فيسبوك على أندرويد وصل إلى الصور والفيديوهات والبيانات المرتبطة بها دون موافقة محددة. وقدّرت رويترز الغرامة بنحو 887 مليون دولار أمريكي. [قرار 13 نوفمبر](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455) [المصدر: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
       },
       {
         "type": "heading",
@@ -392014,6 +392014,10 @@
     ],
     "sources": [
       {
+        "label": "قرار 13 نوفمبر",
+        "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455"
+      },
+      {
         "label": "المصدر: www.investing.com",
         "url": "https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329"
       },
@@ -392077,7 +392081,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-14",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/meta-facebook-android-italy-photo-privacy-fine.jpg",
       "alt": "Galería de Facebook en un teléfono Android junto a un aviso de sanción italiano ilustrado",
@@ -392087,7 +392091,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La autoridad italiana de protección de datos multó a Meta Platforms Ireland con 805 millones de euros el 14 de noviembre de 2026, unos 887 millones de dólares según Reuters. Sostiene que Facebook para Android accedía a fotos, vídeos y metadatos de usuarios italianos sin consentimiento específico ni información suficiente. Para calcular la sanción tuvo en cuenta a unos 20 millones de usuarios de Android en Italia. [Fuente: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
+        "text": "La autoridad italiana de protección de datos impuso una multa de 805 millones de euros a Meta Platforms Ireland en una resolución del 13 de noviembre de 2026 anunciada el 14 de noviembre. Según el organismo, la aplicación de Facebook para Android accedía a fotos, vídeos y datos asociados sin consentimiento específico. Reuters estimó la multa en unos 887 millones de dólares estadounidenses. [Resolución del 13 de noviembre](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455) [Fuente: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
       },
       {
         "type": "heading",
@@ -392199,6 +392203,10 @@
     ],
     "sources": [
       {
+        "label": "Resolución del 13 de noviembre",
+        "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455"
+      },
+      {
         "label": "Fuente: www.investing.com",
         "url": "https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329"
       },
@@ -392262,7 +392270,7 @@
     "category": "AI",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-14",
-    "updatedAt": "2026-11-15",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/meta-facebook-android-italy-photo-privacy-fine.jpg",
       "alt": "Galerie Facebook sur un téléphone Android près d’un avis de sanction italien stylisé",
@@ -392272,7 +392280,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le 14 novembre 2026, l’autorité italienne de protection des données a infligé une amende de 805 millions d’euros à Meta Platforms Ireland, soit environ 887 millions de dollars selon Reuters. Elle estime que l’application Android de Facebook accédait aux photos, vidéos et métadonnées des utilisateurs italiens sans consentement spécifique ni information adéquate. Environ 20 millions d’utilisateurs Android en Italie ont été pris en compte dans le calcul de la sanction. [Source: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
+        "text": "L’autorité italienne de protection des données a infligé une amende de 805 millions d’euros à Meta Platforms Ireland par une décision datée du 13 novembre 2026 et annoncée le 14 novembre. Selon elle, l’application Facebook pour Android accédait aux photos, vidéos et données associées sans consentement spécifique. Reuters a évalué l’amende à environ 887 millions de dollars américains. [Décision du 13 novembre](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455) [Source: www.investing.com](https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329)"
       },
       {
         "type": "heading",
@@ -392384,6 +392392,10 @@
     ],
     "sources": [
       {
+        "label": "Décision du 13 novembre",
+        "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455"
+      },
+      {
         "label": "Source: www.investing.com",
         "url": "https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329"
       },
@@ -392458,7 +392470,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "حددت ميتا سعر تجربتها الجديدة في أجهزة الذكاء الاصطناعي الشخصي. ففي إعلان بتاريخ 3 ديسمبر 2026 أكدت أن جهاز Muse Charm بسعر 299 دولارا أمريكيا، ومتاح في الولايات المتحدة لمن تبلغ أعمارهم 18 عاما فأكثر. ويمنح الجهاز الجيبي وكيل Muse واجهة مادية مخصصة. الإطلاق مؤكد، أما صورة المقال فهي تصور تحريري متخيّل وليست صورة فوتوغرافية للمنتج. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "حددت ميتا سعر تجربتها الجديدة في أجهزة الذكاء الاصطناعي الشخصي. ففي إعلان بتاريخ 3 ديسمبر 2026 أكدت أن جهاز Muse Charm بسعر 299 دولارا أمريكيا، ومتاح في الولايات المتحدة لمن تبلغ أعمارهم 18 عاما فأكثر. ويمنح الجهاز الجيبي وكيل Muse واجهة مادية مخصصة. الإطلاق مؤكد، أما صورة المقال فهي تصور تحريري متخيّل وليست صورة فوتوغرافية للمنتج. [ميتا - طرح ميوز تشارم في الولايات المتحدة في 3 ديسمبر 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "heading",
@@ -392466,7 +392478,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يميز الإعلان بين قناتين للبيع: إتاحة الطلب عبر Muse في وقت سابق من الأسبوع، ثم عرضه في متاجر Meta Lab بدءا من 3 ديسمبر بحسب المخزون. وتصف ميتا الدفعة الأولى بأنها محدودة، دون أن يعني ذلك إعلان عدد الوحدات أو التوافر العالمي أو ضمان تاريخ تسليم لكل طلب. وتحتاج هذه التفاصيل إلى مراجعة عند الشراء. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "يميز الإعلان بين قناتين للبيع: إتاحة الطلب عبر Muse في وقت سابق من الأسبوع، ثم عرضه في متاجر Meta Lab بدءا من 3 ديسمبر بحسب المخزون. وتصف ميتا الدفعة الأولى بأنها محدودة، دون أن يعني ذلك إعلان عدد الوحدات أو التوافر العالمي أو ضمان تاريخ تسليم لكل طلب. وتحتاج هذه التفاصيل إلى مراجعة عند الشراء. [ميتا - طرح ميوز تشارم في الولايات المتحدة في 3 ديسمبر 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "paragraph",
@@ -392517,7 +392529,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تذكر ميتا شاشة OLED بقياس بوصتين، ومستشعر بصمة، واتصالات 5G وواي فاي وبلوتوث ومكبر صوت. كما تحدد كاميرا أمامية بدقة 5 ميغابكسل وخلفية بدقة 9 ميغابكسل. وهذه مواصفات الشركة المصنعة، وليست نتائج اختبارات مختبرية مستقلة. وهي تصف واجهة متصلة تستقبل مدخلات بصرية، لا بديلا كاملا لتطبيقات الهاتف وضوابطه. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "تذكر ميتا شاشة OLED بقياس بوصتين، ومستشعر بصمة، واتصالات 5G وواي فاي وبلوتوث ومكبر صوت. كما تحدد كاميرا أمامية بدقة 5 ميغابكسل وخلفية بدقة 9 ميغابكسل. وهذه مواصفات الشركة المصنعة، وليست نتائج اختبارات مختبرية مستقلة. وهي تصف واجهة متصلة تستقبل مدخلات بصرية، لا بديلا كاملا لتطبيقات الهاتف وضوابطه. [ميتا - طرح ميوز تشارم في الولايات المتحدة في 3 ديسمبر 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "subheading",
@@ -392525,7 +392537,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تعلن الشركة مدة تشغيل تصل إلى 24 ساعة، مع ربطها بالإعدادات وطريقة الاستخدام وعمر البطارية ونشاط بلوتوث وظروف الشبكة. ولا يعني هذا الحد الأقصى يوما كاملا من التصوير أو المحادثة أو نقل البيانات باستمرار. ولم تجر PRESDA اختبارا عمليا للبطارية، ولذلك لا يقدم المقال تقييما لتحملها الفعلي. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "تعلن الشركة مدة تشغيل تصل إلى 24 ساعة، مع ربطها بالإعدادات وطريقة الاستخدام وعمر البطارية ونشاط بلوتوث وظروف الشبكة. ولا يعني هذا الحد الأقصى يوما كاملا من التصوير أو المحادثة أو نقل البيانات باستمرار. ولم تجر PRESDA اختبارا عمليا للبطارية، ولذلك لا يقدم المقال تقييما لتحملها الفعلي. [ميتا - طرح ميوز تشارم في الولايات المتحدة في 3 ديسمبر 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "heading",
@@ -392533,11 +392545,11 @@
       },
       {
         "type": "paragraph",
-        "text": "تشمل حزمة الإطلاق 12 شهرا من خدمة Verizon داخل مناطق التغطية الأمريكية، ثم تتطلب خطة مدفوعة وفق الشروط. لذا يجب التفريق بين ثمن الجهاز وتكلفة الاتصال المستمرة. ولا يحدد الإعلان فاتورة موحدة للسنة الثانية، كما لا يصح تحويل السعر بالدولار إلى عرض بيع مفترض في فرنسا أو إسبانيا أو أي سوق أخرى. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [المصدر · www.meta.com](https://www.meta.com/legal/disclosures/)"
+        "text": "تشمل حزمة الإطلاق 12 شهرا من خدمة Verizon داخل مناطق التغطية الأمريكية، ثم تتطلب خطة مدفوعة وفق الشروط. لذا يجب التفريق بين ثمن الجهاز وتكلفة الاتصال المستمرة. ولا يحدد الإعلان فاتورة موحدة للسنة الثانية، كما لا يصح تحويل السعر بالدولار إلى عرض بيع مفترض في فرنسا أو إسبانيا أو أي سوق أخرى. [ميتا - طرح ميوز تشارم في الولايات المتحدة في 3 ديسمبر 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [المصدر · www.meta.com](https://www.meta.com/legal/disclosures/)"
       },
       {
         "type": "paragraph",
-        "text": "تتضمن الحزمة رباط حمل، وتعرض الشركة وضع الجهاز في الجيب أو تعليقه بالمعصم أو الحقيبة أو المفاتيح. وتباع ملحقات إضافية منفصلة. والأسئلة العملية تتعلق بالرسوم المتكررة والتغطية وتوافر الخدمات ومدى فائدة الواجهة المخصصة لحاجة متكررة، لا بمجرد وجود ميزة تحمل اسم الذكاء الاصطناعي. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "تتضمن الحزمة رباط حمل، وتعرض الشركة وضع الجهاز في الجيب أو تعليقه بالمعصم أو الحقيبة أو المفاتيح. وتباع ملحقات إضافية منفصلة. والأسئلة العملية تتعلق بالرسوم المتكررة والتغطية وتوافر الخدمات ومدى فائدة الواجهة المخصصة لحاجة متكررة، لا بمجرد وجود ميزة تحمل اسم الذكاء الاصطناعي. [ميتا - طرح ميوز تشارم في الولايات المتحدة في 3 ديسمبر 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "heading",
@@ -392545,7 +392557,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تتمحور الواجهة حول وكيل يختار المستخدم اسمه ومظهره وصوته. وتمنح الرسوم وردود الفعل شعورا بالتفاعل الشخصي، لكنها ليست دليلا على فهم بشري أو ضمان صحة الإجابة. وعند المساعدة في المواعيد والتسوق والسفر، تظل مراجعة الأسماء والتواريخ والأسعار والأذونات والتأكيد النهائي ضرورية قبل الاعتماد على النتيجة. [المصدر · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [المصدر · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+        "text": "تتمحور الواجهة حول وكيل يختار المستخدم اسمه ومظهره وصوته. وتمنح الرسوم وردود الفعل شعورا بالتفاعل الشخصي، لكنها ليست دليلا على فهم بشري أو ضمان صحة الإجابة. وعند المساعدة في المواعيد والتسوق والسفر، تظل مراجعة الأسماء والتواريخ والأسعار والأذونات والتأكيد النهائي ضرورية قبل الاعتماد على النتيجة. [ميتا - طرح ميوز تشارم في الولايات المتحدة في 3 ديسمبر 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [المصدر · www.facebook.com](https://www.facebook.com/privacy/policy/)"
       },
       {
         "type": "paragraph",
@@ -392566,7 +392578,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · about.fb.com",
+        "label": "ميتا - طرح ميوز تشارم في الولايات المتحدة في 3 ديسمبر 2026",
         "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
       },
       {
@@ -392640,7 +392652,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Meta ha puesto precio a su nueva apuesta por la IA personal. En un anuncio del 3 de diciembre de 2026 confirmó que Muse Charm cuesta 299 dólares estadounidenses y está disponible en Estados Unidos para mayores de 18 años. El dispositivo de bolsillo ofrece una interfaz dedicada a su agente Muse. El lanzamiento está confirmado, aunque la ilustración de este artículo es una representación imaginada, no una fotografía del producto. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "Meta ha puesto precio a su nueva apuesta por la IA personal. En un anuncio del 3 de diciembre de 2026 confirmó que Muse Charm cuesta 299 dólares estadounidenses y está disponible en Estados Unidos para mayores de 18 años. El dispositivo de bolsillo ofrece una interfaz dedicada a su agente Muse. El lanzamiento está confirmado, aunque la ilustración de este artículo es una representación imaginada, no una fotografía del producto. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "heading",
@@ -392648,7 +392660,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El anuncio distingue dos canales: las ventas mediante Muse, iniciadas antes esa semana, y las tiendas Meta Lab desde el 3 de diciembre, hasta agotar existencias. Meta describe la primera tirada como limitada. Eso no establece una cifra de producción, disponibilidad mundial ni una entrega garantizada para todos los pedidos. Son condiciones que deben comprobarse al comprar. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "El anuncio distingue dos canales: las ventas mediante Muse, iniciadas antes esa semana, y las tiendas Meta Lab desde el 3 de diciembre, hasta agotar existencias. Meta describe la primera tirada como limitada. Eso no establece una cifra de producción, disponibilidad mundial ni una entrega garantizada para todos los pedidos. Son condiciones que deben comprobarse al comprar. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "paragraph",
@@ -392699,7 +392711,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Meta enumera una pantalla OLED de 2 pulgadas, lector de huellas, 5G, wifi, Bluetooth y altavoz integrado. También especifica una cámara frontal de 5 megapíxeles y otra trasera de 9. Son datos del fabricante, no mediciones independientes. Describen una interfaz conectada con entrada visual, más que un sustituto completo de las aplicaciones y controles de un teléfono. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "Meta enumera una pantalla OLED de 2 pulgadas, lector de huellas, 5G, wifi, Bluetooth y altavoz integrado. También especifica una cámara frontal de 5 megapíxeles y otra trasera de 9. Son datos del fabricante, no mediciones independientes. Describen una interfaz conectada con entrada visual, más que un sustituto completo de las aplicaciones y controles de un teléfono. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "subheading",
@@ -392707,7 +392719,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La autonomía anunciada es de hasta 24 horas, con condiciones sobre ajustes, uso, antigüedad de la batería, Bluetooth y cobertura. Ese máximo no promete un día completo de cámara, conversación o datos móviles continuos. PRESDA no ha realizado una prueba práctica de batería y no atribuye al dispositivo una autonomía real medida. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "La autonomía anunciada es de hasta 24 horas, con condiciones sobre ajustes, uso, antigüedad de la batería, Bluetooth y cobertura. Ese máximo no promete un día completo de cámara, conversación o datos móviles continuos. PRESDA no ha realizado una prueba práctica de batería y no atribuye al dispositivo una autonomía real medida. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "heading",
@@ -392715,11 +392727,11 @@
       },
       {
         "type": "paragraph",
-        "text": "La oferta incluye 12 meses de servicio Verizon en zonas de cobertura de Estados Unidos. Después hace falta un plan de pago, sujeto a condiciones. El precio del hardware y el coste continuado de la conexión son distintos. El anuncio no fija una factura universal para el segundo año. Convertir dólares tampoco equivale a confirmar un precio de venta en España o Francia. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Fuente · www.meta.com](https://www.meta.com/legal/disclosures/)"
+        "text": "La oferta incluye 12 meses de servicio Verizon en zonas de cobertura de Estados Unidos. Después hace falta un plan de pago, sujeto a condiciones. El precio del hardware y el coste continuado de la conexión son distintos. El anuncio no fija una factura universal para el segundo año. Convertir dólares tampoco equivale a confirmar un precio de venta en España o Francia. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Fuente · www.meta.com](https://www.meta.com/legal/disclosures/)"
       },
       {
         "type": "paragraph",
-        "text": "Se incluye una correa y Meta propone llevarlo en el bolsillo, la muñeca, el bolso o las llaves. Los accesorios adicionales se compran aparte. Las preguntas prácticas son los cargos recurrentes, la cobertura, los servicios disponibles y si una interfaz dedicada resuelve una necesidad frecuente. La presencia de IA no responde por sí sola a esas cuestiones. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "Se incluye una correa y Meta propone llevarlo en el bolsillo, la muñeca, el bolso o las llaves. Los accesorios adicionales se compran aparte. Las preguntas prácticas son los cargos recurrentes, la cobertura, los servicios disponibles y si una interfaz dedicada resuelve una necesidad frecuente. La presencia de IA no responde por sí sola a esas cuestiones. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "heading",
@@ -392727,7 +392739,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La interfaz gira alrededor de un agente con nombre, aspecto y voz personalizables. Las animaciones crean cercanía, pero no demuestran comprensión humana ni exactitud constante. Al delegar citas, compras o viajes, sigue siendo necesario comprobar nombres, fechas, precios, permisos y confirmaciones finales antes de dar una tarea por terminada. [Fuente · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Fuente · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+        "text": "La interfaz gira alrededor de un agente con nombre, aspecto y voz personalizables. Las animaciones crean cercanía, pero no demuestran comprensión humana ni exactitud constante. Al delegar citas, compras o viajes, sigue siendo necesario comprobar nombres, fechas, precios, permisos y confirmaciones finales antes de dar una tarea por terminada. [Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Fuente · www.facebook.com](https://www.facebook.com/privacy/policy/)"
       },
       {
         "type": "paragraph",
@@ -392748,7 +392760,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · about.fb.com",
+        "label": "Meta - lanzamiento de Muse Charm en Estados Unidos el 3 de diciembre de 2026",
         "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
       },
       {
@@ -392822,7 +392834,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Meta donne un prix à sa nouvelle expérience d’IA personnelle. Dans son annonce du 3 décembre 2026, le groupe confirme que Muse Charm coûte 299 dollars américains et est disponible aux États-Unis pour les adultes de 18 ans et plus. Cet appareil de poche offre une interface dédiée à son agent Muse. Le lancement est confirmé ; l’illustration de cet article reste une représentation imaginée, pas une photographie du produit. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "Meta donne un prix à sa nouvelle expérience d’IA personnelle. Dans son annonce du 3 décembre 2026, le groupe confirme que Muse Charm coûte 299 dollars américains et est disponible aux États-Unis pour les adultes de 18 ans et plus. Cet appareil de poche offre une interface dédiée à son agent Muse. Le lancement est confirmé ; l’illustration de cet article reste une représentation imaginée, pas une photographie du produit. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "heading",
@@ -392830,7 +392842,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’annonce distingue deux circuits : les commandes via Muse, ouvertes plus tôt dans la semaine, puis les boutiques Meta Lab à partir du 3 décembre, dans la limite des stocks. Meta parle d’une première série limitée. Cela ne permet de déduire ni un volume de production, ni une disponibilité mondiale, ni une date de livraison garantie pour chaque commande. Ces conditions doivent être vérifiées lors de l’achat. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "L’annonce distingue deux circuits : les commandes via Muse, ouvertes plus tôt dans la semaine, puis les boutiques Meta Lab à partir du 3 décembre, dans la limite des stocks. Meta parle d’une première série limitée. Cela ne permet de déduire ni un volume de production, ni une disponibilité mondiale, ni une date de livraison garantie pour chaque commande. Ces conditions doivent être vérifiées lors de l’achat. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "paragraph",
@@ -392881,7 +392893,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Meta indique un écran OLED de 2 pouces, un capteur d’empreintes, la 5G, le Wi-Fi, le Bluetooth et un haut-parleur. Le groupe annonce aussi une caméra frontale de 5 mégapixels et une caméra arrière de 9 mégapixels. Ce sont des spécifications constructeur, sans mesure indépendante présentée ici. Elles décrivent une interface connectée avec entrée visuelle, plutôt qu’un remplacement complet des applications d’un smartphone. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "Meta indique un écran OLED de 2 pouces, un capteur d’empreintes, la 5G, le Wi-Fi, le Bluetooth et un haut-parleur. Le groupe annonce aussi une caméra frontale de 5 mégapixels et une caméra arrière de 9 mégapixels. Ce sont des spécifications constructeur, sans mesure indépendante présentée ici. Elles décrivent une interface connectée avec entrée visuelle, plutôt qu’un remplacement complet des applications d’un smartphone. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "subheading",
@@ -392889,7 +392901,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’autonomie annoncée atteint jusqu’à 24 heures, selon les réglages, l’utilisation, l’âge de la batterie, le Bluetooth et les conditions radio. Ce plafond ne promet pas une journée entière d’usage continu de la caméra, de conversation ou de données mobiles. PRESDA n’ayant pas réalisé d’essai pratique, aucun résultat d’autonomie réelle n’est attribué ici. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "L’autonomie annoncée atteint jusqu’à 24 heures, selon les réglages, l’utilisation, l’âge de la batterie, le Bluetooth et les conditions radio. Ce plafond ne promet pas une journée entière d’usage continu de la caméra, de conversation ou de données mobiles. PRESDA n’ayant pas réalisé d’essai pratique, aucun résultat d’autonomie réelle n’est attribué ici. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "heading",
@@ -392897,11 +392909,11 @@
       },
       {
         "type": "paragraph",
-        "text": "L’offre comprend 12 mois de connexion Verizon dans les zones couvertes aux États-Unis. Un forfait payant devient nécessaire ensuite, selon les conditions applicables. Le prix du matériel et le coût durable de la connexion sont donc distincts. L’annonce ne fixe pas une facture universelle pour la deuxième année. Une conversion des dollars ne constitue pas davantage un prix de vente français ou espagnol. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Source · www.meta.com](https://www.meta.com/legal/disclosures/)"
+        "text": "L’offre comprend 12 mois de connexion Verizon dans les zones couvertes aux États-Unis. Un forfait payant devient nécessaire ensuite, selon les conditions applicables. Le prix du matériel et le coût durable de la connexion sont donc distincts. L’annonce ne fixe pas une facture universelle pour la deuxième année. Une conversion des dollars ne constitue pas davantage un prix de vente français ou espagnol. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Source · www.meta.com](https://www.meta.com/legal/disclosures/)"
       },
       {
         "type": "paragraph",
-        "text": "Une dragonne est fournie ; l’appareil peut être rangé dans une poche ou attaché au poignet, à un sac ou à des clés. Les accessoires supplémentaires sont vendus séparément. Les questions utiles concernent les frais récurrents, la couverture, les services disponibles et l’intérêt d’une interface dédiée pour un usage fréquent. La simple présence d’une fonction d’IA ne suffit pas à y répondre. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
+        "text": "Une dragonne est fournie ; l’appareil peut être rangé dans une poche ou attaché au poignet, à un sac ou à des clés. Les accessoires supplémentaires sont vendus séparément. Les questions utiles concernent les frais récurrents, la couverture, les services disponibles et l’intérêt d’une interface dédiée pour un usage fréquent. La simple présence d’une fonction d’IA ne suffit pas à y répondre. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/)"
       },
       {
         "type": "heading",
@@ -392909,7 +392921,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’interface met en scène un agent dont on choisit le nom, l’apparence et la voix. Animations et réactions donnent une impression de proximité. Elles ne prouvent ni compréhension humaine ni exactitude systématique. Pour les rendez-vous, achats ou voyages, il reste nécessaire de vérifier noms, dates, prix, autorisations et confirmation finale avant de considérer une tâche comme accomplie. [Source · about.fb.com](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Source · www.facebook.com](https://www.facebook.com/privacy/policy/)"
+        "text": "L’interface met en scène un agent dont on choisit le nom, l’apparence et la voix. Animations et réactions donnent une impression de proximité. Elles ne prouvent ni compréhension humaine ni exactitude systématique. Pour les rendez-vous, achats ou voyages, il reste nécessaire de vérifier noms, dates, prix, autorisations et confirmation finale avant de considérer une tâche comme accomplie. [Meta - lancement américain de Muse Charm le 3 décembre 2026](https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/) [Source · www.facebook.com](https://www.facebook.com/privacy/policy/)"
       },
       {
         "type": "paragraph",
@@ -392930,7 +392942,7 @@
     ],
     "sources": [
       {
-        "label": "Source · about.fb.com",
+        "label": "Meta - lancement américain de Muse Charm le 3 décembre 2026",
         "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/"
       },
       {
@@ -393023,7 +393035,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "علقت هانس أندرس مبيعات نظارات راي بان الذكية من ميتا في هولندا وبلجيكا وسط مخاوف تتعلق بالخصوصية، وفق ما أوردته رويترز في 2 أكتوبر. وينقل قرار سلسلة النظارات الهولندية الجدل بشأن التسجيل الخفي إلى المتاجر، حيث قد تبدو الإطارات المزودة بكاميرا شبيهة بالنظارات العادية. [رويترز: هانس أندرس تعلق المبيعات، 2 أكتوبر 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
+        "text": "علقت هانس أندرس مبيعات نظارات راي بان الذكية من ميتا في هولندا وبلجيكا وسط مخاوف تتعلق بالخصوصية، وفق ما أوردته رويترز في 2 أكتوبر. وينقل قرار سلسلة النظارات الهولندية الجدل بشأن التسجيل الخفي إلى المتاجر، حيث قد تبدو الإطارات المزودة بكاميرا شبيهة بالنظارات العادية. [رويترز - تعليق المبيعات لدى هانس أندرس في أكتوبر 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
       },
       {
         "type": "paragraph",
@@ -393035,7 +393047,7 @@
       },
       {
         "type": "paragraph",
-        "text": "ربطت هانس أندرس قرارها بالنقاش العام والسياسي حول شروط استخدام النظارات الذكية. ويشمل التعليق هولندا وبلجيكا. إنه قرار تاجر تجزئة، وليس دليلاً على أن أياً من البلدين فرض حظراً وطنياً على المبيعات. [رويترز: هانس أندرس تعلق المبيعات، 2 أكتوبر 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
+        "text": "ربطت هانس أندرس قرارها بالنقاش العام والسياسي حول شروط استخدام النظارات الذكية. ويشمل التعليق هولندا وبلجيكا. إنه قرار تاجر تجزئة، وليس دليلاً على أن أياً من البلدين فرض حظراً وطنياً على المبيعات. [رويترز - تعليق المبيعات لدى هانس أندرس في أكتوبر 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
       },
       {
         "type": "paragraph",
@@ -393107,7 +393119,7 @@
       },
       {
         "type": "paragraph",
-        "text": "في المملكة المتحدة، أفادت رويترز بأن سلسلة الحانات ويذرسبون قيدت الاستخدام بسبب مخاوف التسجيل الخفي. وفي الولايات المتحدة، أشارت إلى دعوى ضد ميتا ولوكسوتيكا تزعم أن عاملين بشريين في وسم البيانات شاهدوا تسجيلات من دون علم الأشخاص المصورين. ولا ينبغي عرض هذه المزاعم باعتبارها نتائج توصلت إليها محكمة. [رويترز: هانس أندرس تعلق المبيعات، 2 أكتوبر 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
+        "text": "في المملكة المتحدة، أفادت رويترز بأن سلسلة الحانات ويذرسبون قيدت الاستخدام بسبب مخاوف التسجيل الخفي. وفي الولايات المتحدة، أشارت إلى دعوى ضد ميتا ولوكسوتيكا تزعم أن عاملين بشريين في وسم البيانات شاهدوا تسجيلات من دون علم الأشخاص المصورين. ولا ينبغي عرض هذه المزاعم باعتبارها نتائج توصلت إليها محكمة. [رويترز - تعليق المبيعات لدى هانس أندرس في أكتوبر 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
       },
       {
         "type": "paragraph",
@@ -393152,7 +393164,7 @@
     ],
     "sources": [
       {
-        "label": "رويترز: هانس أندرس تعلق المبيعات، 2 أكتوبر 2026",
+        "label": "رويترز - تعليق المبيعات لدى هانس أندرس في أكتوبر 2026",
         "url": "https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns"
       },
       {
@@ -393242,7 +393254,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Hans Anders ha suspendido las ventas de las gafas inteligentes Ray-Ban de Meta en Países Bajos y Bélgica por preocupaciones sobre la privacidad, informó Reuters el 2 de octubre. La decisión de la cadena neerlandesa de ópticas lleva el debate sobre las grabaciones encubiertas a las tiendas, donde unas monturas con cámara pueden parecer gafas corrientes. [Reuters: Hans Anders suspende las ventas, 2 de octubre de 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
+        "text": "Hans Anders ha suspendido las ventas de las gafas inteligentes Ray-Ban de Meta en Países Bajos y Bélgica por preocupaciones sobre la privacidad, informó Reuters el 2 de octubre. La decisión de la cadena neerlandesa de ópticas lleva el debate sobre las grabaciones encubiertas a las tiendas, donde unas monturas con cámara pueden parecer gafas corrientes. [Reuters - suspensión de ventas en Hans Anders en octubre de 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
       },
       {
         "type": "paragraph",
@@ -393254,7 +393266,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Hans Anders vinculó su decisión al debate público y político sobre las condiciones de uso de las gafas inteligentes. La suspensión abarca Países Bajos y Bélgica. Es una decisión de un distribuidor, no una prueba de que alguno de los dos países haya impuesto una prohibición nacional de venta. [Reuters: Hans Anders suspende las ventas, 2 de octubre de 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
+        "text": "Hans Anders vinculó su decisión al debate público y político sobre las condiciones de uso de las gafas inteligentes. La suspensión abarca Países Bajos y Bélgica. Es una decisión de un distribuidor, no una prueba de que alguno de los dos países haya impuesto una prohibición nacional de venta. [Reuters - suspensión de ventas en Hans Anders en octubre de 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
       },
       {
         "type": "paragraph",
@@ -393326,7 +393338,7 @@
       },
       {
         "type": "paragraph",
-        "text": "En el Reino Unido, Reuters informa de que la cadena de pubs Wetherspoon ha restringido el uso por temor a las grabaciones encubiertas. En Estados Unidos, recoge una demanda contra Meta y Luxottica que alega que anotadores humanos vieron grabaciones sin conocimiento de las personas filmadas. Esas acusaciones no deben presentarse como conclusiones de un tribunal. [Reuters: Hans Anders suspende las ventas, 2 de octubre de 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
+        "text": "En el Reino Unido, Reuters informa de que la cadena de pubs Wetherspoon ha restringido el uso por temor a las grabaciones encubiertas. En Estados Unidos, recoge una demanda contra Meta y Luxottica que alega que anotadores humanos vieron grabaciones sin conocimiento de las personas filmadas. Esas acusaciones no deben presentarse como conclusiones de un tribunal. [Reuters - suspensión de ventas en Hans Anders en octubre de 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
       },
       {
         "type": "paragraph",
@@ -393371,7 +393383,7 @@
     ],
     "sources": [
       {
-        "label": "Reuters: Hans Anders suspende las ventas, 2 de octubre de 2026",
+        "label": "Reuters - suspensión de ventas en Hans Anders en octubre de 2026",
         "url": "https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns"
       },
       {
@@ -393461,7 +393473,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Hans Anders a suspendu les ventes des lunettes connectées Ray-Ban de Meta aux Pays-Bas et en Belgique sur fond de préoccupations concernant la vie privée, a rapporté Reuters le 2 octobre. La décision de cette chaîne néerlandaise d’optique fait entrer le débat sur l’enregistrement discret dans les commerces, où des montures équipées d’une caméra peuvent ressembler à des lunettes ordinaires. [Reuters : Hans Anders suspend les ventes, 2 octobre 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
+        "text": "Hans Anders a suspendu les ventes des lunettes connectées Ray-Ban de Meta aux Pays-Bas et en Belgique sur fond de préoccupations concernant la vie privée, a rapporté Reuters le 2 octobre. La décision de cette chaîne néerlandaise d’optique fait entrer le débat sur l’enregistrement discret dans les commerces, où des montures équipées d’une caméra peuvent ressembler à des lunettes ordinaires. [Reuters - suspension des ventes chez Hans Anders en octobre 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
       },
       {
         "type": "paragraph",
@@ -393473,7 +393485,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Hans Anders a relié sa décision au débat public et politique sur les conditions d’utilisation des lunettes connectées. La suspension concerne les Pays-Bas et la Belgique. Il s’agit du choix d’un distributeur, et non de la preuve que l’un ou l’autre pays a instauré une interdiction nationale de vente. [Reuters : Hans Anders suspend les ventes, 2 octobre 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
+        "text": "Hans Anders a relié sa décision au débat public et politique sur les conditions d’utilisation des lunettes connectées. La suspension concerne les Pays-Bas et la Belgique. Il s’agit du choix d’un distributeur, et non de la preuve que l’un ou l’autre pays a instauré une interdiction nationale de vente. [Reuters - suspension des ventes chez Hans Anders en octobre 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
       },
       {
         "type": "paragraph",
@@ -393545,7 +393557,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Au Royaume-Uni, Reuters rapporte que la chaîne de pubs Wetherspoon a restreint l’utilisation de ces lunettes par crainte des enregistrements discrets. Aux États-Unis, l’agence fait état d’une plainte contre Meta et Luxottica selon laquelle des annotateurs humains auraient visionné des enregistrements à l’insu des personnes filmées. Ces accusations ne doivent pas être présentées comme des faits établis par un tribunal. [Reuters : Hans Anders suspend les ventes, 2 octobre 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
+        "text": "Au Royaume-Uni, Reuters rapporte que la chaîne de pubs Wetherspoon a restreint l’utilisation de ces lunettes par crainte des enregistrements discrets. Aux États-Unis, l’agence fait état d’une plainte contre Meta et Luxottica selon laquelle des annotateurs humains auraient visionné des enregistrements à l’insu des personnes filmées. Ces accusations ne doivent pas être présentées comme des faits établis par un tribunal. [Reuters - suspension des ventes chez Hans Anders en octobre 2026](https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns)"
       },
       {
         "type": "paragraph",
@@ -393590,7 +393602,7 @@
     ],
     "sources": [
       {
-        "label": "Reuters : Hans Anders suspend les ventes, 2 octobre 2026",
+        "label": "Reuters - suspension des ventes chez Hans Anders en octobre 2026",
         "url": "https://live.euronext.com/en/financial-news/dutch-eyewear-chain-hans-anders-halts-sale-meta-glasses-citing-privacy-concerns"
       },
       {
@@ -393661,7 +393673,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "توفي مايكل كين في 1 ديسمبر 2026 عن 93 عاما، وفق إعلان عائلته. وأفادت فرانس برس بتلقي بيان الأسرة الذي ذكر أنه توفي في منزله محاطا بأقاربه. يختتم الإعلان مسيرة استثنائية، من لندن ألفي وهاري بالمر إلى الجمهور العالمي الذي عرفه في دور ألفريد بأفلام باتمان. [المصدر · www.afp.com](https://www.afp.com/en/film-legend-michael-caine-dies-93) [المصدر · www.bfi.org.uk (4)](https://www.bfi.org.uk/lists/michael-caine-10-essential-films)"
+        "text": "توفي مايكل كين في 1 ديسمبر 2026 عن 93 عاما، وفق إعلان عائلته. وأفادت فرانس برس بتلقي بيان الأسرة الذي ذكر أنه توفي في منزله محاطا بأقاربه. يختتم الإعلان مسيرة استثنائية، من لندن ألفي وهاري بالمر إلى الجمهور العالمي الذي عرفه في دور ألفريد بأفلام باتمان. [وكالة فرانس برس - إعلان أسرة مايكل كين وفاته في 1 ديسمبر 2026](https://www.afp.com/en/film-legend-michael-caine-dies-93) [المصدر · www.bfi.org.uk (4)](https://www.bfi.org.uk/lists/michael-caine-10-essential-films)"
       },
       {
         "type": "heading",
@@ -393777,7 +393789,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · www.afp.com",
+        "label": "وكالة فرانس برس - إعلان أسرة مايكل كين وفاته في 1 ديسمبر 2026",
         "url": "https://www.afp.com/en/film-legend-michael-caine-dies-93"
       },
       {
@@ -393871,7 +393883,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Michael Caine murió el 1 de diciembre de 2026 a los 93 años, según anunció su familia. AFP informó de que recibió el comunicado, que situaba su fallecimiento en casa, rodeado de sus allegados. La confirmación cierra una carrera extraordinaria, desde el Londres de Alfie y Harry Palmer hasta el Alfred conocido por el público mundial de Batman. [Fuente · www.afp.com](https://www.afp.com/en/film-legend-michael-caine-dies-93) [Fuente · www.bfi.org.uk (4)](https://www.bfi.org.uk/lists/michael-caine-10-essential-films)"
+        "text": "Michael Caine murió el 1 de diciembre de 2026 a los 93 años, según anunció su familia. AFP informó de que recibió el comunicado, que situaba su fallecimiento en casa, rodeado de sus allegados. La confirmación cierra una carrera extraordinaria, desde el Londres de Alfie y Harry Palmer hasta el Alfred conocido por el público mundial de Batman. [AFP - anuncio familiar del fallecimiento de Michael Caine el 1 de diciembre de 2026](https://www.afp.com/en/film-legend-michael-caine-dies-93) [Fuente · www.bfi.org.uk (4)](https://www.bfi.org.uk/lists/michael-caine-10-essential-films)"
       },
       {
         "type": "heading",
@@ -393987,7 +393999,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · www.afp.com",
+        "label": "AFP - anuncio familiar del fallecimiento de Michael Caine el 1 de diciembre de 2026",
         "url": "https://www.afp.com/en/film-legend-michael-caine-dies-93"
       },
       {
@@ -394081,7 +394093,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Michael Caine est mort le 1er décembre 2026 à 93 ans, a annoncé sa famille. L’AFP rapporte avoir reçu leur déclaration, précisant qu’il est décédé chez lui, entouré de ses proches. Cette confirmation clôt une carrière exceptionnelle, du Londres d’Alfie et Harry Palmer aux spectateurs du monde entier qui le connaissent comme Alfred dans Batman. [Source · www.afp.com](https://www.afp.com/en/film-legend-michael-caine-dies-93) [Source · www.bfi.org.uk (4)](https://www.bfi.org.uk/lists/michael-caine-10-essential-films)"
+        "text": "Michael Caine est mort le 1er décembre 2026 à 93 ans, a annoncé sa famille. L’AFP rapporte avoir reçu leur déclaration, précisant qu’il est décédé chez lui, entouré de ses proches. Cette confirmation clôt une carrière exceptionnelle, du Londres d’Alfie et Harry Palmer aux spectateurs du monde entier qui le connaissent comme Alfred dans Batman. [AFP - annonce du décès de Michael Caine par sa famille le 1er décembre 2026](https://www.afp.com/en/film-legend-michael-caine-dies-93) [Source · www.bfi.org.uk (4)](https://www.bfi.org.uk/lists/michael-caine-10-essential-films)"
       },
       {
         "type": "heading",
@@ -394197,7 +394209,7 @@
     ],
     "sources": [
       {
-        "label": "Source · www.afp.com",
+        "label": "AFP - annonce du décès de Michael Caine par sa famille le 1er décembre 2026",
         "url": "https://www.afp.com/en/film-legend-michael-caine-dies-93"
       },
       {
@@ -394297,7 +394309,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "تمر حياة مايكل جاكسون عبر صور من أشهر ما عرفته موسيقى البوب: طفل يمسك ميكروفونا، وقفاز أبيض يلتقط الضوء، وقدمان تنزلقان إلى الخلف بينما يبدو الجسد متقدما. وُلد في غاري بولاية إنديانا عام 1958، وأصبح فنانا بارزا في التسجيل والأداء قبل وفاته عام 2009. لا يزال تأثيره عالميا، لكن إرثه يشمل أيضا اتهامات خطيرة بالاعتداء الجنسي على أطفال نفاها، وبراءة جنائية، ودعاوى مدنية لاحقة متنازعا عليها. [أكاديمية التسجيل: الجوائز والسيرة](https://www.grammy.com/artists/michael-jackson/13202/) [قاعة مشاهير الروك: مايكل جاكسون](https://rockhall.com/inductees/michael-jackson/) [رويترز: البراءة في يونيو 2005](https://www.thestar.com.my/news/world/2005/06/14/michael-jackson-freed-cleared-of-all-charges) [رولينغ ستون: موعد المحاكمة في تقرير يونيو 2026](https://au.rollingstone.com/music/music-news/michael-jackson-leaving-neverland-abuse-accusers-trial-date-96743/)"
+        "text": "تمر حياة مايكل جاكسون عبر صور من أشهر ما عرفته موسيقى البوب: طفل يمسك ميكروفونا، وقفاز أبيض يلتقط الضوء، وقدمان تنزلقان إلى الخلف بينما يبدو الجسد متقدما. وُلد في غاري بولاية إنديانا عام 1958، وأصبح فنانا بارزا في التسجيل والأداء قبل وفاته عام 2009. لا يزال تأثيره عالميا، لكن إرثه يشمل أيضا اتهامات خطيرة بالاعتداء الجنسي على أطفال نفاها، وبراءة جنائية، ودعاوى مدنية لاحقة متنازعا عليها. [أكاديمية التسجيل - سيرة مايكل جاكسون وجوائز غرامي](https://www.grammy.com/artists/michael-jackson/13202/) [قاعة مشاهير الروك: مايكل جاكسون](https://rockhall.com/inductees/michael-jackson/) [رويترز: البراءة في يونيو 2005](https://www.thestar.com.my/news/world/2005/06/14/michael-jackson-freed-cleared-of-all-charges) [رولينغ ستون: موعد المحاكمة في تقرير يونيو 2026](https://au.rollingstone.com/music/music-news/michael-jackson-leaving-neverland-abuse-accusers-trial-date-96743/)"
       },
       {
         "type": "paragraph",
@@ -394309,7 +394321,7 @@
       },
       {
         "type": "paragraph",
-        "text": "وُلد مايكل جوزيف جاكسون في 29 أغسطس 1958 في غاري بولاية إنديانا. جمعته فرقة جاكسون فايف بإخوته جاكي وتيتو وجيرمين ومارلون. تولى والدهم جوزيف دفع التدريب والبدايات المهنية. كانت الفرقة العائلية مدرسته الأولى في الأداء، إذ دخلت التدريبات والتناغمات الصوتية والجمهور حياته وهو طفل. [أكاديمية التسجيل: الجوائز والسيرة](https://www.grammy.com/artists/michael-jackson/13202/) [قاعة مشاهير الروك: جاكسون فايف](https://rockhall.com/inductees/jackson-5/)"
+        "text": "وُلد مايكل جوزيف جاكسون في 29 أغسطس 1958 في غاري بولاية إنديانا. جمعته فرقة جاكسون فايف بإخوته جاكي وتيتو وجيرمين ومارلون. تولى والدهم جوزيف دفع التدريب والبدايات المهنية. كانت الفرقة العائلية مدرسته الأولى في الأداء، إذ دخلت التدريبات والتناغمات الصوتية والجمهور حياته وهو طفل. [أكاديمية التسجيل - سيرة مايكل جاكسون وجوائز غرامي](https://www.grammy.com/artists/michael-jackson/13202/) [قاعة مشاهير الروك: جاكسون فايف](https://rockhall.com/inductees/jackson-5/)"
       },
       {
         "type": "paragraph",
@@ -394317,7 +394329,7 @@
       },
       {
         "type": "paragraph",
-        "text": "حوّلت موتاون الإخوة إلى نجوم على المستوى الأمريكي. أصبحت I Want You Back وABC وThe Love You Save وI’ll Be There أول أربع أغنيات منفردة متتالية لهم تتصدر القائمة الأمريكية. كان مايكل ينتقل من الغناء الإيقاعي الحاد إلى تعبير مقنع بصورة لافتة عن الشوق. ظلت الفرقة عملا عائليا، لكن صوته صار يحدد هويتها العامة بصورة متزايدة. [أكاديمية التسجيل: الجوائز والسيرة](https://www.grammy.com/artists/michael-jackson/13202/) [قاعة مشاهير الروك: جاكسون فايف](https://rockhall.com/inductees/jackson-5/)"
+        "text": "حوّلت موتاون الإخوة إلى نجوم على المستوى الأمريكي. أصبحت I Want You Back وABC وThe Love You Save وI’ll Be There أول أربع أغنيات منفردة متتالية لهم تتصدر القائمة الأمريكية. كان مايكل ينتقل من الغناء الإيقاعي الحاد إلى تعبير مقنع بصورة لافتة عن الشوق. ظلت الفرقة عملا عائليا، لكن صوته صار يحدد هويتها العامة بصورة متزايدة. [أكاديمية التسجيل - سيرة مايكل جاكسون وجوائز غرامي](https://www.grammy.com/artists/michael-jackson/13202/) [قاعة مشاهير الروك: جاكسون فايف](https://rockhall.com/inductees/jackson-5/)"
       },
       {
         "type": "heading",
@@ -394517,7 +394529,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تسجل أكاديمية التسجيل لجاكسون 13 جائزة غرامي تنافسية. وأدخلته قاعة مشاهير الروك آند رول مع جاكسون فايف عام 1997، ثم منفردا عام 2001. تصف هذه التكريمات إنجازات مختلفة. ومع إدراج Thriller في السجل الوطني للتسجيلات، تفسر مكانته المؤسسية دون الاعتماد على قوائم إنترنت مبالغ فيها. [أكاديمية التسجيل: الجوائز والسيرة](https://www.grammy.com/artists/michael-jackson/13202/) [قاعة مشاهير الروك: جاكسون فايف](https://rockhall.com/inductees/jackson-5/) [قاعة مشاهير الروك: مايكل جاكسون](https://rockhall.com/inductees/michael-jackson/) [مكتبة الكونغرس: مقال جوزيف فوغل عن Thriller](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Thriller--FINAL.pdf)"
+        "text": "تسجل أكاديمية التسجيل لجاكسون 13 جائزة غرامي تنافسية. وأدخلته قاعة مشاهير الروك آند رول مع جاكسون فايف عام 1997، ثم منفردا عام 2001. تصف هذه التكريمات إنجازات مختلفة. ومع إدراج Thriller في السجل الوطني للتسجيلات، تفسر مكانته المؤسسية دون الاعتماد على قوائم إنترنت مبالغ فيها. [أكاديمية التسجيل - سيرة مايكل جاكسون وجوائز غرامي](https://www.grammy.com/artists/michael-jackson/13202/) [قاعة مشاهير الروك: جاكسون فايف](https://rockhall.com/inductees/jackson-5/) [قاعة مشاهير الروك: مايكل جاكسون](https://rockhall.com/inductees/michael-jackson/) [مكتبة الكونغرس: مقال جوزيف فوغل عن Thriller](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Thriller--FINAL.pdf)"
       },
       {
         "type": "heading",
@@ -394550,7 +394562,7 @@
     ],
     "sources": [
       {
-        "label": "أكاديمية التسجيل: الجوائز والسيرة",
+        "label": "أكاديمية التسجيل - سيرة مايكل جاكسون وجوائز غرامي",
         "url": "https://www.grammy.com/artists/michael-jackson/13202/"
       },
       {
@@ -394749,7 +394761,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La vida de Michael Jackson atraviesa algunas de las imágenes más reconocibles del pop: un niño ante el micrófono, un guante blanco iluminado y unos pies que retroceden mientras el cuerpo parece avanzar. Nacido en Gary, Indiana, en 1958, se convirtió en una figura fundamental del disco y del escenario antes de morir en 2009. Su influencia sigue siendo mundial. Su legado incluye también graves acusaciones de abuso sexual infantil, que negó, una absolución penal y posteriores reclamaciones civiles disputadas. [Recording Academy: premios y biografía](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall: Michael Jackson](https://rockhall.com/inductees/michael-jackson/) [Reuters: absolución, junio de 2005](https://www.thestar.com.my/news/world/2005/06/14/michael-jackson-freed-cleared-of-all-charges) [Rolling Stone: calendario judicial, junio de 2026](https://au.rollingstone.com/music/music-news/michael-jackson-leaving-neverland-abuse-accusers-trial-date-96743/)"
+        "text": "La vida de Michael Jackson atraviesa algunas de las imágenes más reconocibles del pop: un niño ante el micrófono, un guante blanco iluminado y unos pies que retroceden mientras el cuerpo parece avanzar. Nacido en Gary, Indiana, en 1958, se convirtió en una figura fundamental del disco y del escenario antes de morir en 2009. Su influencia sigue siendo mundial. Su legado incluye también graves acusaciones de abuso sexual infantil, que negó, una absolución penal y posteriores reclamaciones civiles disputadas. [Academia de la Grabación - biografía y premios Grammy de Michael Jackson](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall: Michael Jackson](https://rockhall.com/inductees/michael-jackson/) [Reuters: absolución, junio de 2005](https://www.thestar.com.my/news/world/2005/06/14/michael-jackson-freed-cleared-of-all-charges) [Rolling Stone: calendario judicial, junio de 2026](https://au.rollingstone.com/music/music-news/michael-jackson-leaving-neverland-abuse-accusers-trial-date-96743/)"
       },
       {
         "type": "paragraph",
@@ -394761,7 +394773,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Michael Joseph Jackson nació el 29 de agosto de 1958 en Gary, Indiana. Los Jackson 5 lo reunieron con sus hermanos Jackie, Tito, Jermaine y Marlon. Su padre, Joseph, dirigió la preparación y los primeros pasos del grupo. La formación familiar fue su primera escuela del espectáculo: ensayos, armonías y público llegaron cuando todavía era un niño. [Recording Academy: premios y biografía](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall: los Jackson 5](https://rockhall.com/inductees/jackson-5/)"
+        "text": "Michael Joseph Jackson nació el 29 de agosto de 1958 en Gary, Indiana. Los Jackson 5 lo reunieron con sus hermanos Jackie, Tito, Jermaine y Marlon. Su padre, Joseph, dirigió la preparación y los primeros pasos del grupo. La formación familiar fue su primera escuela del espectáculo: ensayos, armonías y público llegaron cuando todavía era un niño. [Academia de la Grabación - biografía y premios Grammy de Michael Jackson](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall: los Jackson 5](https://rockhall.com/inductees/jackson-5/)"
       },
       {
         "type": "paragraph",
@@ -394769,7 +394781,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Motown convirtió a los hermanos en estrellas nacionales. I Want You Back, ABC, The Love You Save y I’ll Be There fueron sus cuatro primeros sencillos consecutivos en alcanzar el número uno estadounidense. Michael pasaba de un ataque rítmico incisivo a una expresión del anhelo sorprendentemente convincente. Los Jackson 5 eran un conjunto familiar, pero su voz definía cada vez más la identidad pública del grupo. [Recording Academy: premios y biografía](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall: los Jackson 5](https://rockhall.com/inductees/jackson-5/)"
+        "text": "Motown convirtió a los hermanos en estrellas nacionales. I Want You Back, ABC, The Love You Save y I’ll Be There fueron sus cuatro primeros sencillos consecutivos en alcanzar el número uno estadounidense. Michael pasaba de un ataque rítmico incisivo a una expresión del anhelo sorprendentemente convincente. Los Jackson 5 eran un conjunto familiar, pero su voz definía cada vez más la identidad pública del grupo. [Academia de la Grabación - biografía y premios Grammy de Michael Jackson](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall: los Jackson 5](https://rockhall.com/inductees/jackson-5/)"
       },
       {
         "type": "heading",
@@ -394969,7 +394981,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La Recording Academy registra 13 Grammy competitivos para Jackson. El Rock & Roll Hall of Fame lo incorporó con los Jackson 5 en 1997 y como solista en 2001. Son reconocimientos a logros distintos. Junto con Thriller en el National Recording Registry, muestran su posición institucional sin recurrir a listas exageradas de récords en internet. [Recording Academy: premios y biografía](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall: los Jackson 5](https://rockhall.com/inductees/jackson-5/) [Rock Hall: Michael Jackson](https://rockhall.com/inductees/michael-jackson/) [Biblioteca del Congreso: ensayo de Joseph Vogel sobre Thriller](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Thriller--FINAL.pdf)"
+        "text": "La Recording Academy registra 13 Grammy competitivos para Jackson. El Rock & Roll Hall of Fame lo incorporó con los Jackson 5 en 1997 y como solista en 2001. Son reconocimientos a logros distintos. Junto con Thriller en el National Recording Registry, muestran su posición institucional sin recurrir a listas exageradas de récords en internet. [Academia de la Grabación - biografía y premios Grammy de Michael Jackson](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall: los Jackson 5](https://rockhall.com/inductees/jackson-5/) [Rock Hall: Michael Jackson](https://rockhall.com/inductees/michael-jackson/) [Biblioteca del Congreso: ensayo de Joseph Vogel sobre Thriller](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Thriller--FINAL.pdf)"
       },
       {
         "type": "heading",
@@ -395002,7 +395014,7 @@
     ],
     "sources": [
       {
-        "label": "Recording Academy: premios y biografía",
+        "label": "Academia de la Grabación - biografía y premios Grammy de Michael Jackson",
         "url": "https://www.grammy.com/artists/michael-jackson/13202/"
       },
       {
@@ -395201,7 +395213,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La vie de Michael Jackson traverse certaines des images les plus célèbres de la pop : un enfant au micro, un gant blanc dans la lumière, des pieds qui glissent vers l’arrière tandis que le corps semble avancer. Né en 1958 à Gary, dans l’Indiana, il est devenu un artiste majeur du disque et de la scène avant sa mort en 2009. Son influence reste mondiale. Son héritage comprend aussi de graves accusations de violences sexuelles sur mineurs, qu’il niait, un acquittement pénal et des procédures civiles ultérieures contestées. [Recording Academy : prix et biographie](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall : Michael Jackson](https://rockhall.com/inductees/michael-jackson/) [Reuters : acquittement, juin 2005](https://www.thestar.com.my/news/world/2005/06/14/michael-jackson-freed-cleared-of-all-charges) [Rolling Stone : calendrier judiciaire, juin 2026](https://au.rollingstone.com/music/music-news/michael-jackson-leaving-neverland-abuse-accusers-trial-date-96743/)"
+        "text": "La vie de Michael Jackson traverse certaines des images les plus célèbres de la pop : un enfant au micro, un gant blanc dans la lumière, des pieds qui glissent vers l’arrière tandis que le corps semble avancer. Né en 1958 à Gary, dans l’Indiana, il est devenu un artiste majeur du disque et de la scène avant sa mort en 2009. Son influence reste mondiale. Son héritage comprend aussi de graves accusations de violences sexuelles sur mineurs, qu’il niait, un acquittement pénal et des procédures civiles ultérieures contestées. [Recording Academy - biographie et Grammy Awards de Michael Jackson](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall : Michael Jackson](https://rockhall.com/inductees/michael-jackson/) [Reuters : acquittement, juin 2005](https://www.thestar.com.my/news/world/2005/06/14/michael-jackson-freed-cleared-of-all-charges) [Rolling Stone : calendrier judiciaire, juin 2026](https://au.rollingstone.com/music/music-news/michael-jackson-leaving-neverland-abuse-accusers-trial-date-96743/)"
       },
       {
         "type": "paragraph",
@@ -395213,7 +395225,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Michael Joseph Jackson naît le 29 août 1958 à Gary, dans l’Indiana. Au sein des Jackson 5, il chante avec ses frères Jackie, Tito, Jermaine et Marlon. Leur père Joseph dirige leur préparation et leurs débuts. Le groupe familial devient sa première école du spectacle : répétitions, harmonies et public entrent dans sa vie alors qu’il est encore enfant. [Recording Academy : prix et biographie](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall : les Jackson 5](https://rockhall.com/inductees/jackson-5/)"
+        "text": "Michael Joseph Jackson naît le 29 août 1958 à Gary, dans l’Indiana. Au sein des Jackson 5, il chante avec ses frères Jackie, Tito, Jermaine et Marlon. Leur père Joseph dirige leur préparation et leurs débuts. Le groupe familial devient sa première école du spectacle : répétitions, harmonies et public entrent dans sa vie alors qu’il est encore enfant. [Recording Academy - biographie et Grammy Awards de Michael Jackson](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall : les Jackson 5](https://rockhall.com/inductees/jackson-5/)"
       },
       {
         "type": "paragraph",
@@ -395221,7 +395233,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Motown fait des frères des vedettes nationales. I Want You Back, ABC, The Love You Save et I’ll Be There deviennent leurs quatre premiers singles consécutifs numéro un aux États-Unis. Michael passe d’une attaque rythmique incisive à une expression du manque étonnamment convaincante. Les Jackson 5 restent un ensemble familial, mais sa voix définit de plus en plus leur identité publique. [Recording Academy : prix et biographie](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall : les Jackson 5](https://rockhall.com/inductees/jackson-5/)"
+        "text": "Motown fait des frères des vedettes nationales. I Want You Back, ABC, The Love You Save et I’ll Be There deviennent leurs quatre premiers singles consécutifs numéro un aux États-Unis. Michael passe d’une attaque rythmique incisive à une expression du manque étonnamment convaincante. Les Jackson 5 restent un ensemble familial, mais sa voix définit de plus en plus leur identité publique. [Recording Academy - biographie et Grammy Awards de Michael Jackson](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall : les Jackson 5](https://rockhall.com/inductees/jackson-5/)"
       },
       {
         "type": "heading",
@@ -395421,7 +395433,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La Recording Academy recense 13 Grammy Awards compétitifs pour Jackson. Le Rock & Roll Hall of Fame l’accueille avec les Jackson 5 en 1997, puis en solo en 2001. Ces distinctions récompensent des réalisations différentes. Avec l’inscription de Thriller au National Recording Registry, elles éclairent sa reconnaissance institutionnelle sans recours aux listes de records exagérés. [Recording Academy : prix et biographie](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall : les Jackson 5](https://rockhall.com/inductees/jackson-5/) [Rock Hall : Michael Jackson](https://rockhall.com/inductees/michael-jackson/) [Bibliothèque du Congrès : essai de Joseph Vogel sur Thriller](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Thriller--FINAL.pdf)"
+        "text": "La Recording Academy recense 13 Grammy Awards compétitifs pour Jackson. Le Rock & Roll Hall of Fame l’accueille avec les Jackson 5 en 1997, puis en solo en 2001. Ces distinctions récompensent des réalisations différentes. Avec l’inscription de Thriller au National Recording Registry, elles éclairent sa reconnaissance institutionnelle sans recours aux listes de records exagérés. [Recording Academy - biographie et Grammy Awards de Michael Jackson](https://www.grammy.com/artists/michael-jackson/13202/) [Rock Hall : les Jackson 5](https://rockhall.com/inductees/jackson-5/) [Rock Hall : Michael Jackson](https://rockhall.com/inductees/michael-jackson/) [Bibliothèque du Congrès : essai de Joseph Vogel sur Thriller](https://lcweb2.loc.gov/static/programs/national-recording-preservation-board/documents/Thriller--FINAL.pdf)"
       },
       {
         "type": "heading",
@@ -395454,7 +395466,7 @@
     ],
     "sources": [
       {
-        "label": "Recording Academy : prix et biographie",
+        "label": "Recording Academy - biographie et Grammy Awards de Michael Jackson",
         "url": "https://www.grammy.com/artists/michael-jackson/13202/"
       },
       {
@@ -395647,7 +395659,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "قدم مايكل جوردان 20 مليون دولار لصندوق إرث لاعبي الدوري الأمريكي لإطلاق مبادرة ذا جوردان أسيست، لدعم لاعبي NBA وABA السابقين المؤهلين وأسرهم. وأعلن الدوري ورابطة اللاعبين المحترفين التبرع في 7 ديسمبر 2026. ويعزز منظومة قائمة لما بعد الاحتراف، وليس جائزة أو دفعة تلقائية لكل لاعب معتزل. [المصدر · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [المصدر · www.nba.com](https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
+        "text": "قدم مايكل جوردان 20 مليون دولار لصندوق إرث لاعبي الدوري الأمريكي لإطلاق مبادرة ذا جوردان أسيست، لدعم لاعبي NBA وABA السابقين المؤهلين وأسرهم. وأعلن الدوري ورابطة اللاعبين المحترفين التبرع في 7 ديسمبر 2026. ويعزز منظومة قائمة لما بعد الاحتراف، وليس جائزة أو دفعة تلقائية لكل لاعب معتزل. [رابطة لاعبي دوري كرة السلة الأمريكي - إعلان مبادرة جوردان أسيست في 7 ديسمبر 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [المصدر · www.nba.com](https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
       },
       {
         "type": "heading",
@@ -395655,7 +395667,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يصف الإعلان المشترك صندوقا أنشئ قبل أكثر من أربعين عاما ويموله الدوري والرابطة معا. ويخدم لاعبين سابقين مؤهلين في الدوريين أمضوا ثلاثة مواسم أو أكثر. وتعتمد المساعدة الفردية على الأهلية وتقييم الاحتياجات. وتظل القنوات الرسمية مرجع الشروط الحالية، لا افتراض أن شهرة الاسم أو مسيرة احترافية قصيرة تضمن منحة. [المصدر · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [المصدر · nbaplayerslegacyfund.org](https://nbaplayerslegacyfund.org/about-us/)"
+        "text": "يصف الإعلان المشترك صندوقا أنشئ قبل أكثر من أربعين عاما ويموله الدوري والرابطة معا. ويخدم لاعبين سابقين مؤهلين في الدوريين أمضوا ثلاثة مواسم أو أكثر. وتعتمد المساعدة الفردية على الأهلية وتقييم الاحتياجات. وتظل القنوات الرسمية مرجع الشروط الحالية، لا افتراض أن شهرة الاسم أو مسيرة احترافية قصيرة تضمن منحة. [رابطة لاعبي دوري كرة السلة الأمريكي - إعلان مبادرة جوردان أسيست في 7 ديسمبر 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [المصدر · nbaplayerslegacyfund.org](https://nbaplayerslegacyfund.org/about-us/)"
       },
       {
         "type": "table",
@@ -395694,7 +395706,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تهدف المبادرة إلى توسيع موارد تشمل الفحوص الصحية ودعم الصحة النفسية، وتحسين التقنية والبنية الإدارية التي تصل اللاعبين بالمساعدة. فالوصول مهم بقدر إعلان البرنامج؛ إذ تقل فائدة المورد إذا لم يستطع المستحق العثور عليه أو فهم إجراءات الطلب أو التواصل عند الحاجة. [المصدر · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
+        "text": "تهدف المبادرة إلى توسيع موارد تشمل الفحوص الصحية ودعم الصحة النفسية، وتحسين التقنية والبنية الإدارية التي تصل اللاعبين بالمساعدة. فالوصول مهم بقدر إعلان البرنامج؛ إذ تقل فائدة المورد إذا لم يستطع المستحق العثور عليه أو فهم إجراءات الطلب أو التواصل عند الحاجة. [رابطة لاعبي دوري كرة السلة الأمريكي - إعلان مبادرة جوردان أسيست في 7 ديسمبر 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
       },
       {
         "type": "heading",
@@ -395710,7 +395722,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يذكر الإعلان أن الصندوق ساعد نحو 500 لاعب منذ تأسيسه. وهذا إجمالي تاريخي، لا 500 مستفيد جديد من تبرع جوردان. كما أن قسمة المبلغ على العدد لا تنتج استحقاقا فرديا. ولا ينشر البيان جدول صرف أو منحة ثابتة للشخص أو نتائج صحية مقاسة للمبادرة الجديدة. [المصدر · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
+        "text": "يذكر الإعلان أن الصندوق ساعد نحو 500 لاعب منذ تأسيسه. وهذا إجمالي تاريخي، لا 500 مستفيد جديد من تبرع جوردان. كما أن قسمة المبلغ على العدد لا تنتج استحقاقا فرديا. ولا ينشر البيان جدول صرف أو منحة ثابتة للشخص أو نتائج صحية مقاسة للمبادرة الجديدة. [رابطة لاعبي دوري كرة السلة الأمريكي - إعلان مبادرة جوردان أسيست في 7 ديسمبر 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
       },
       {
         "type": "heading",
@@ -395723,7 +395735,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · nbpa.com",
+        "label": "رابطة لاعبي دوري كرة السلة الأمريكي - إعلان مبادرة جوردان أسيست في 7 ديسمبر 2026",
         "url": "https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist"
       },
       {
@@ -395801,7 +395813,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Michael Jordan ha donado 20 millones de dólares al NBA Players Legacy Fund para lanzar The Jordan Assist, destinado a antiguos jugadores elegibles de NBA y ABA y sus familias. La NBA y el sindicato NBPA anunciaron el regalo el 7 de diciembre de 2026. Refuerza una estructura existente de apoyo tras la carrera, no un premio ni un pago automático para todos los retirados. [Fuente · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [Fuente · www.nba.com](https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
+        "text": "Michael Jordan ha donado 20 millones de dólares al NBA Players Legacy Fund para lanzar The Jordan Assist, destinado a antiguos jugadores elegibles de NBA y ABA y sus familias. La NBA y el sindicato NBPA anunciaron el regalo el 7 de diciembre de 2026. Refuerza una estructura existente de apoyo tras la carrera, no un premio ni un pago automático para todos los retirados. [Sindicato de jugadores de la NBA - anuncio de Jordan Assist del 7 de diciembre de 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [Fuente · www.nba.com](https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
       },
       {
         "type": "heading",
@@ -395809,7 +395821,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El comunicado describe un fondo creado hace más de cuarenta años y financiado conjuntamente por NBA y NBPA. Apoya a exjugadores elegibles de NBA y American Basketball Association con al menos tres temporadas. La ayuda individual depende de los criterios y de la valoración de necesidad. Deben consultarse los canales oficiales, sin suponer que la fama o una carrera breve garantizan una subvención. [Fuente · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [Fuente · nbaplayerslegacyfund.org](https://nbaplayerslegacyfund.org/about-us/)"
+        "text": "El comunicado describe un fondo creado hace más de cuarenta años y financiado conjuntamente por NBA y NBPA. Apoya a exjugadores elegibles de NBA y American Basketball Association con al menos tres temporadas. La ayuda individual depende de los criterios y de la valoración de necesidad. Deben consultarse los canales oficiales, sin suponer que la fama o una carrera breve garantizan una subvención. [Sindicato de jugadores de la NBA - anuncio de Jordan Assist del 7 de diciembre de 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [Fuente · nbaplayerslegacyfund.org](https://nbaplayerslegacyfund.org/about-us/)"
       },
       {
         "type": "table",
@@ -395848,7 +395860,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The Jordan Assist ampliará recursos como revisiones sanitarias y apoyo de salud mental. Parte del regalo mejorará tecnología e infraestructura administrativa para conectar a antiguos jugadores con ayuda. El acceso importa tanto como el anuncio: un recurso sirve poco si la persona elegible no puede encontrarlo, comprender el trámite o contactar cuando lo necesita. [Fuente · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
+        "text": "The Jordan Assist ampliará recursos como revisiones sanitarias y apoyo de salud mental. Parte del regalo mejorará tecnología e infraestructura administrativa para conectar a antiguos jugadores con ayuda. El acceso importa tanto como el anuncio: un recurso sirve poco si la persona elegible no puede encontrarlo, comprender el trámite o contactar cuando lo necesita. [Sindicato de jugadores de la NBA - anuncio de Jordan Assist del 7 de diciembre de 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
       },
       {
         "type": "heading",
@@ -395864,7 +395876,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El anuncio cita unos 500 jugadores ayudados desde la creación del fondo. Es un acumulado histórico, no 500 nuevos beneficiarios del regalo. Dividir 20 millones entre esa cifra no crea un derecho individual. No se publica calendario de desembolsos, cantidad fija por persona ni resultados sanitarios medidos de la nueva iniciativa. [Fuente · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
+        "text": "El anuncio cita unos 500 jugadores ayudados desde la creación del fondo. Es un acumulado histórico, no 500 nuevos beneficiarios del regalo. Dividir 20 millones entre esa cifra no crea un derecho individual. No se publica calendario de desembolsos, cantidad fija por persona ni resultados sanitarios medidos de la nueva iniciativa. [Sindicato de jugadores de la NBA - anuncio de Jordan Assist del 7 de diciembre de 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
       },
       {
         "type": "heading",
@@ -395877,7 +395889,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · nbpa.com",
+        "label": "Sindicato de jugadores de la NBA - anuncio de Jordan Assist del 7 de diciembre de 2026",
         "url": "https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist"
       },
       {
@@ -395955,7 +395967,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Michael Jordan a donné 20 millions de dollars au NBA Players Legacy Fund pour lancer The Jordan Assist, destiné aux anciens joueurs NBA et ABA admissibles et à leurs familles. La NBA et le syndicat NBPA l’ont annoncé le 7 décembre 2026. Le don renforce un dispositif existant d’accompagnement après la carrière, sans créer une prime ni un versement automatique à tous les retraités. [Source · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [Source · www.nba.com](https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
+        "text": "Michael Jordan a donné 20 millions de dollars au NBA Players Legacy Fund pour lancer The Jordan Assist, destiné aux anciens joueurs NBA et ABA admissibles et à leurs familles. La NBA et le syndicat NBPA l’ont annoncé le 7 décembre 2026. Le don renforce un dispositif existant d’accompagnement après la carrière, sans créer une prime ni un versement automatique à tous les retraités. [Syndicat des joueurs de NBA - annonce de Jordan Assist le 7 décembre 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [Source · www.nba.com](https://www.nba.com/news/michael-jordan-contributes-20m-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
       },
       {
         "type": "heading",
@@ -395963,7 +395975,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le communiqué décrit un fonds créé il y a plus de quarante ans, financé conjointement par la NBA et la NBPA. Il vise des anciens joueurs NBA et American Basketball Association admissibles ayant disputé au moins trois saisons. L’aide dépend des critères et de l’évaluation des besoins. Il faut consulter les canaux officiels plutôt que supposer qu’un nom connu ou un bref passage professionnel garantit une subvention. [Source · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [Source · nbaplayerslegacyfund.org](https://nbaplayerslegacyfund.org/about-us/)"
+        "text": "Le communiqué décrit un fonds créé il y a plus de quarante ans, financé conjointement par la NBA et la NBPA. Il vise des anciens joueurs NBA et American Basketball Association admissibles ayant disputé au moins trois saisons. L’aide dépend des critères et de l’évaluation des besoins. Il faut consulter les canaux officiels plutôt que supposer qu’un nom connu ou un bref passage professionnel garantit une subvention. [Syndicat des joueurs de NBA - annonce de Jordan Assist le 7 décembre 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist) [Source · nbaplayerslegacyfund.org](https://nbaplayerslegacyfund.org/about-us/)"
       },
       {
         "type": "table",
@@ -396002,7 +396014,7 @@
       },
       {
         "type": "paragraph",
-        "text": "The Jordan Assist doit élargir notamment les dépistages et le soutien en santé mentale. Une partie du don améliorera les outils et l’infrastructure administrative pour mettre les anciens joueurs en relation avec l’aide. L’accès importe autant que l’annonce : une ressource sert peu si une personne admissible ne peut la trouver, comprendre la démarche ou joindre un interlocuteur au bon moment. [Source · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
+        "text": "The Jordan Assist doit élargir notamment les dépistages et le soutien en santé mentale. Une partie du don améliorera les outils et l’infrastructure administrative pour mettre les anciens joueurs en relation avec l’aide. L’accès importe autant que l’annonce : une ressource sert peu si une personne admissible ne peut la trouver, comprendre la démarche ou joindre un interlocuteur au bon moment. [Syndicat des joueurs de NBA - annonce de Jordan Assist le 7 décembre 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
       },
       {
         "type": "heading",
@@ -396018,7 +396030,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le communiqué mentionne environ 500 anciens joueurs aidés depuis la création du fonds. C’est un cumul historique, pas 500 nouveaux bénéficiaires du don de Jordan. Diviser 20 millions par ce nombre ne crée aucun droit individuel. Aucun calendrier de décaissement, montant fixe par personne ou résultat sanitaire mesuré de la nouvelle initiative n’est publié. [Source · nbpa.com](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
+        "text": "Le communiqué mentionne environ 500 anciens joueurs aidés depuis la création du fonds. C’est un cumul historique, pas 500 nouveaux bénéficiaires du don de Jordan. Diviser 20 millions par ce nombre ne crée aucun droit individuel. Aucun calendrier de décaissement, montant fixe par personne ou résultat sanitaire mesuré de la nouvelle initiative n’est publié. [Syndicat des joueurs de NBA - annonce de Jordan Assist le 7 décembre 2026](https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist)"
       },
       {
         "type": "heading",
@@ -396031,7 +396043,7 @@
     ],
     "sources": [
       {
-        "label": "Source · nbpa.com",
+        "label": "Syndicat des joueurs de NBA - annonce de Jordan Assist le 7 décembre 2026",
         "url": "https://nbpa.com/news/michael-jordan-contributes-dollar20-million-to-nba-players-legacy-fund-to-launch-new-initiative-the-jordan-assist"
       },
       {
@@ -396121,7 +396133,7 @@
       },
       {
         "type": "paragraph",
-        "text": "أحرز جوردان ست بطولات NBA مع شيكاغو بولز في سلسلتي 1991–1993 و1996–1998. ويضم سجله خمس جوائز لأفضل لاعب في الموسم العادي وستاً لأفضل لاعب في النهائيات وعشرة ألقاب هداف. ويوثق اتحاد كرة السلة الأمريكي ذهبيتيه الأولمبيتين أيضاً. تفسر هذه الإنجازات الاهتمام به في ناسكار، لكنها لا تتنبأ بنتائج فريق جديد في سباقات السيارات. [المصدر · www.usab.com](https://www.usab.com/players/michael-jordan)"
+        "text": "أحرز جوردان ست بطولات NBA مع شيكاغو بولز في سلسلتي 1991–1993 و1996–1998. ويضم سجله خمس جوائز لأفضل لاعب في الموسم العادي وستاً لأفضل لاعب في النهائيات وعشرة ألقاب هداف. ويوثق اتحاد كرة السلة الأمريكي ذهبيتيه الأولمبيتين أيضاً. تفسر هذه الإنجازات الاهتمام به في ناسكار، لكنها لا تتنبأ بنتائج فريق جديد في سباقات السيارات. [الاتحاد الأمريكي لكرة السلة - مسيرة مايكل جوردان مع المنتخب](https://www.usab.com/players/michael-jordan)"
       },
       {
         "type": "table",
@@ -396293,7 +396305,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · www.usab.com",
+        "label": "الاتحاد الأمريكي لكرة السلة - مسيرة مايكل جوردان مع المنتخب",
         "url": "https://www.usab.com/players/michael-jordan"
       },
       {
@@ -396411,7 +396423,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Jordan ganó seis campeonatos NBA con Chicago Bulls, en las series de tres títulos de 1991–1993 y 1996–1998. Su historial incluye cinco MVP de temporada regular, seis de las Finales y diez títulos de máximo anotador. USA Basketball también registra dos oros olímpicos. Son logros que explican su reconocimiento en el automovilismo, pero no predicciones sobre los resultados de una nueva escudería. [Fuente · www.usab.com](https://www.usab.com/players/michael-jordan)"
+        "text": "Jordan ganó seis campeonatos NBA con Chicago Bulls, en las series de tres títulos de 1991–1993 y 1996–1998. Su historial incluye cinco MVP de temporada regular, seis de las Finales y diez títulos de máximo anotador. USA Basketball también registra dos oros olímpicos. Son logros que explican su reconocimiento en el automovilismo, pero no predicciones sobre los resultados de una nueva escudería. [USA Basketball - trayectoria de Michael Jordan en la selección estadounidense](https://www.usab.com/players/michael-jordan)"
       },
       {
         "type": "table",
@@ -396583,7 +396595,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · www.usab.com",
+        "label": "USA Basketball - trayectoria de Michael Jordan en la selección estadounidense",
         "url": "https://www.usab.com/players/michael-jordan"
       },
       {
@@ -396701,7 +396713,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Jordan a remporté six championnats NBA avec les Chicago Bulls, en 1991–1993 puis en 1996–1998. Il compte cinq titres de MVP de saison régulière, six de MVP des Finales et dix titres de meilleur marqueur. USA Basketball rappelle également ses deux médailles d’or olympiques. Ces accomplissements expliquent son rayonnement en NASCAR ; ils ne permettaient pas de prédire les résultats d’une nouvelle écurie. [Source · www.usab.com](https://www.usab.com/players/michael-jordan)"
+        "text": "Jordan a remporté six championnats NBA avec les Chicago Bulls, en 1991–1993 puis en 1996–1998. Il compte cinq titres de MVP de saison régulière, six de MVP des Finales et dix titres de meilleur marqueur. USA Basketball rappelle également ses deux médailles d’or olympiques. Ces accomplissements expliquent son rayonnement en NASCAR ; ils ne permettaient pas de prédire les résultats d’une nouvelle écurie. [USA Basketball - parcours de Michael Jordan en sélection américaine](https://www.usab.com/players/michael-jordan)"
       },
       {
         "type": "table",
@@ -396873,7 +396885,7 @@
     ],
     "sources": [
       {
-        "label": "Source · www.usab.com",
+        "label": "USA Basketball - parcours de Michael Jordan en sélection américaine",
         "url": "https://www.usab.com/players/michael-jordan"
       },
       {
@@ -396979,7 +396991,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "بدأت مسيرة مايكل أوين الثانية وهو لا يزال يسجل الأهداف. افتتحت إسطبلات مانور هاوس في تشيشير عام 2007، قبل اعتزاله كرة القدم بست سنوات. وتطور المشروع إلى منظومة تضم مدربين وعاملين وملاك خيل، لا نشاط ارتجله لملء فراغ بعد مباراته الأخيرة. [المصدر · www.thoroughbreddailynews.com](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/) [المصدر · www.uefa.com](https://www.uefa.com/news-media/news/0253-0d7eec952d11-f14e65b31545-1000--owen-set-to-retire-at-the-end-of-the-season/)"
+        "text": "بدأت مسيرة مايكل أوين الثانية وهو لا يزال يسجل الأهداف. افتتحت إسطبلات مانور هاوس في تشيشير عام 2007، قبل اعتزاله كرة القدم بست سنوات. وتطور المشروع إلى منظومة تضم مدربين وعاملين وملاك خيل، لا نشاط ارتجله لملء فراغ بعد مباراته الأخيرة. [صحيفة ثوروبريد ديلي نيوز - تقرير عن إسطبلات مانور هاوس في مايو 2017](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/) [المصدر · www.uefa.com](https://www.uefa.com/news-media/news/0253-0d7eec952d11-f14e65b31545-1000--owen-set-to-retire-at-the-end-of-the-season/)"
       },
       {
         "type": "paragraph",
@@ -397038,7 +397050,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يؤرخ تقرير Thoroughbred Daily News المنشور في 2017 الافتتاح بعام 2007، ويحدد أوين وأندرو بلاك، الشريك المؤسس لبيتفير، ضمن الملاك. يثبت ذلك شراكة تجارية، لا تمويل أوين الشخصي لكل حصان أو ملكيته المنفردة لجميع النشاط. [المصدر · www.thoroughbreddailynews.com](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/)"
+        "text": "يؤرخ تقرير Thoroughbred Daily News المنشور في 2017 الافتتاح بعام 2007، ويحدد أوين وأندرو بلاك، الشريك المؤسس لبيتفير، ضمن الملاك. يثبت ذلك شراكة تجارية، لا تمويل أوين الشخصي لكل حصان أو ملكيته المنفردة لجميع النشاط. [صحيفة ثوروبريد ديلي نيوز - تقرير عن إسطبلات مانور هاوس في مايو 2017](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/)"
       },
       {
         "type": "paragraph",
@@ -397143,7 +397155,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · www.thoroughbreddailynews.com",
+        "label": "صحيفة ثوروبريد ديلي نيوز - تقرير عن إسطبلات مانور هاوس في مايو 2017",
         "url": "https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/"
       },
       {
@@ -397241,7 +397253,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La segunda carrera de Michael Owen estaba en marcha cuando todavía marcaba goles. Manor House Stables abrió en Cheshire en 2007, seis años antes de su retirada del fútbol. El proyecto creció como una organización con entrenadores, personal y propietarios, no como una ocupación improvisada después del último partido. [Fuente · www.thoroughbreddailynews.com](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/) [Fuente · www.uefa.com](https://www.uefa.com/news-media/news/0253-0d7eec952d11-f14e65b31545-1000--owen-set-to-retire-at-the-end-of-the-season/)"
+        "text": "La segunda carrera de Michael Owen estaba en marcha cuando todavía marcaba goles. Manor House Stables abrió en Cheshire en 2007, seis años antes de su retirada del fútbol. El proyecto creció como una organización con entrenadores, personal y propietarios, no como una ocupación improvisada después del último partido. [Thoroughbred Daily News - reportaje sobre Manor House Stables de mayo de 2017](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/) [Fuente · www.uefa.com](https://www.uefa.com/news-media/news/0253-0d7eec952d11-f14e65b31545-1000--owen-set-to-retire-at-the-end-of-the-season/)"
       },
       {
         "type": "paragraph",
@@ -397300,7 +397312,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El reportaje de Thoroughbred Daily News de 2017 fecha la apertura en 2007 e identifica a Owen y Andrew Black, cofundador de Betfair, entre los propietarios. Eso acredita una sociedad empresarial, no que Owen financiara personalmente cada caballo o poseyera todo el negocio en solitario. [Fuente · www.thoroughbreddailynews.com](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/)"
+        "text": "El reportaje de Thoroughbred Daily News de 2017 fecha la apertura en 2007 e identifica a Owen y Andrew Black, cofundador de Betfair, entre los propietarios. Eso acredita una sociedad empresarial, no que Owen financiara personalmente cada caballo o poseyera todo el negocio en solitario. [Thoroughbred Daily News - reportaje sobre Manor House Stables de mayo de 2017](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/)"
       },
       {
         "type": "paragraph",
@@ -397405,7 +397417,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · www.thoroughbreddailynews.com",
+        "label": "Thoroughbred Daily News - reportaje sobre Manor House Stables de mayo de 2017",
         "url": "https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/"
       },
       {
@@ -397503,7 +397515,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La seconde carrière de Michael Owen commence alors qu’il marque encore des buts. Manor House Stables ouvre dans le Cheshire en 2007, six ans avant sa retraite du football. Le projet devient une organisation avec entraîneurs, personnel et propriétaires, plutôt qu’une occupation improvisée après son dernier match. [Source · www.thoroughbreddailynews.com](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/) [Source · www.uefa.com](https://www.uefa.com/news-media/news/0253-0d7eec952d11-f14e65b31545-1000--owen-set-to-retire-at-the-end-of-the-season/)"
+        "text": "La seconde carrière de Michael Owen commence alors qu’il marque encore des buts. Manor House Stables ouvre dans le Cheshire en 2007, six ans avant sa retraite du football. Le projet devient une organisation avec entraîneurs, personnel et propriétaires, plutôt qu’une occupation improvisée après son dernier match. [Thoroughbred Daily News - reportage sur Manor House Stables en mai 2017](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/) [Source · www.uefa.com](https://www.uefa.com/news-media/news/0253-0d7eec952d11-f14e65b31545-1000--owen-set-to-retire-at-the-end-of-the-season/)"
       },
       {
         "type": "paragraph",
@@ -397562,7 +397574,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Un article de Thoroughbred Daily News de 2017 date l’ouverture de 2007 et cite Owen ainsi qu’Andrew Black, cofondateur de Betfair, parmi les propriétaires. Il documente un partenariat, sans signifier qu’Owen aurait financé personnellement chaque cheval ou possédé seul l’ensemble. [Source · www.thoroughbreddailynews.com](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/)"
+        "text": "Un article de Thoroughbred Daily News de 2017 date l’ouverture de 2007 et cite Owen ainsi qu’Andrew Black, cofondateur de Betfair, parmi les propriétaires. Il documente un partenariat, sans signifier qu’Owen aurait financé personnellement chaque cheval ou possédé seul l’ensemble. [Thoroughbred Daily News - reportage sur Manor House Stables en mai 2017](https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/)"
       },
       {
         "type": "paragraph",
@@ -397667,7 +397679,7 @@
     ],
     "sources": [
       {
-        "label": "Source · www.thoroughbreddailynews.com",
+        "label": "Thoroughbred Daily News - reportage sur Manor House Stables en mai 2017",
         "url": "https://www.thoroughbreddailynews.com/early-season-momentum-for-manor-house/"
       },
       {
@@ -397766,7 +397778,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "بدأ عرض TYSON، وثائقي مايك تايسون على نتفليكس، في 13 أكتوبر 2026. أخرجه فلويد روس، ويتألف من أربع حلقات مدة كل منها نحو ساعة. [نتفليكس تودوم: الموعد والصيغة وفريق الإنتاج](https://www.netflix.com/tudum/articles/mike-tyson-documentary-series-release-date)"
+        "text": "بدأ عرض TYSON، وثائقي مايك تايسون على نتفليكس، في 13 أكتوبر 2026. أخرجه فلويد روس، ويتألف من أربع حلقات مدة كل منها نحو ساعة. [نتفليكس تودوم - موعد عرض حلقات تايسون الأربع وصيغتها](https://www.netflix.com/tudum/articles/mike-tyson-documentary-series-release-date)"
       },
       {
         "type": "paragraph",
@@ -397891,7 +397903,7 @@
     ],
     "sources": [
       {
-        "label": "نتفليكس تودوم: الموعد والصيغة وفريق الإنتاج",
+        "label": "نتفليكس تودوم - موعد عرض حلقات تايسون الأربع وصيغتها",
         "url": "https://www.netflix.com/tudum/articles/mike-tyson-documentary-series-release-date"
       },
       {
@@ -397993,7 +398005,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "TYSON, el documental de Mike Tyson en Netflix, se estrenó el 13 de octubre de 2026. Dirigido por Floyd Russ, consta de cuatro episodios de aproximadamente una hora. [Netflix Tudum: estreno, formato y equipo de producción](https://www.netflix.com/tudum/articles/mike-tyson-documentary-series-release-date)"
+        "text": "TYSON, el documental de Mike Tyson en Netflix, se estrenó el 13 de octubre de 2026. Dirigido por Floyd Russ, consta de cuatro episodios de aproximadamente una hora. [Netflix Tudum - estreno y formato de los cuatro episodios de TYSON](https://www.netflix.com/tudum/articles/mike-tyson-documentary-series-release-date)"
       },
       {
         "type": "paragraph",
@@ -398118,7 +398130,7 @@
     ],
     "sources": [
       {
-        "label": "Netflix Tudum: estreno, formato y equipo de producción",
+        "label": "Netflix Tudum - estreno y formato de los cuatro episodios de TYSON",
         "url": "https://www.netflix.com/tudum/articles/mike-tyson-documentary-series-release-date"
       },
       {
@@ -398220,7 +398232,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Le documentaire Netflix consacré à Mike Tyson, TYSON, est sorti le 13 octobre 2026. Réalisé par Floyd Russ, il comprend quatre épisodes d’environ une heure. [Netflix Tudum : date, format et équipe de production](https://www.netflix.com/tudum/articles/mike-tyson-documentary-series-release-date)"
+        "text": "Le documentaire Netflix consacré à Mike Tyson, TYSON, est sorti le 13 octobre 2026. Réalisé par Floyd Russ, il comprend quatre épisodes d’environ une heure. [Netflix Tudum - sortie et format des quatre épisodes de TYSON](https://www.netflix.com/tudum/articles/mike-tyson-documentary-series-release-date)"
       },
       {
         "type": "paragraph",
@@ -398345,7 +398357,7 @@
     ],
     "sources": [
       {
-        "label": "Netflix Tudum : date, format et équipe de production",
+        "label": "Netflix Tudum - sortie et format des quatre épisodes de TYSON",
         "url": "https://www.netflix.com/tudum/articles/mike-tyson-documentary-series-release-date"
       },
       {
@@ -398553,7 +398565,7 @@
     "faq": [
       {
         "question": "لماذا يعد 9 نوفمبر 2026 مهماً في سيرة تال؟",
-        "answer": "ولد تال في ريغا يوم 9 نوفمبر 1936، ولذلك تمثل المناسبة الذكرى التسعين لميلاده."
+        "answer": "حلّت في 9 نوفمبر 2026 الذكرى التسعون لميلاد تال في ريغا في 9 نوفمبر 1936."
       },
       {
         "question": "متى أصبح تال بطل العالم في الشطرنج؟",
@@ -398714,7 +398726,7 @@
     "faq": [
       {
         "question": "¿Por qué es importante el 9 de noviembre de 2026?",
-        "answer": "Tal nació en Riga el 9 de noviembre de 1936, por lo que esa fecha marca el 90.º aniversario de su nacimiento."
+        "answer": "El 9 de noviembre de 2026 se cumplieron 90 años del nacimiento de Tal en Riga el 9 de noviembre de 1936."
       },
       {
         "question": "¿Cuándo fue Tal campeón mundial?",
@@ -398875,7 +398887,7 @@
     "faq": [
       {
         "question": "Pourquoi le 9 novembre 2026 est-il important ?",
-        "answer": "Tal est né à Riga le 9 novembre 1936. Le 9 novembre 2026 marque donc le 90e anniversaire de sa naissance."
+        "answer": "Le 9 novembre 2026 marquait les 90 ans de la naissance de Tal à Riga, le 9 novembre 1936."
       },
       {
         "question": "Quand Tal est-il devenu champion du monde ?",
@@ -398928,7 +398940,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "تزوجت مايلي سايرس والموسيقي ماكس موراندو في بالم سبرينغز بولاية كاليفورنيا يوم 21 نوفمبر 2026، بحسب مجلة بيبول التي نقلت التأكيد عن مصادر متعددة. يفتح الزواج فصلا جديدا لعلاقة ظهرت علنا أواخر 2021 وترافقت مع تعاون موسيقي متزايد. وقالت بيبول إن إنترتينمنت تونايت سبقتها إلى نشر الخبر. [المصدر · people.com](https://people.com/miley-cyrus-marries-maxx-morando-11877139)[المصدر · www.aol.com](https://www.aol.com/articles/miley-cyrus-marries-maxx-morando-005349000.html)"
+        "text": "تزوجت مايلي سايرس والموسيقي ماكس موراندو في بالم سبرينغز بولاية كاليفورنيا يوم 21 نوفمبر 2026، بحسب مجلة بيبول التي نقلت التأكيد عن مصادر متعددة. يفتح الزواج فصلا جديدا لعلاقة ظهرت علنا أواخر 2021 وترافقت مع تعاون موسيقي متزايد. وقالت بيبول إن إنترتينمنت تونايت سبقتها إلى نشر الخبر. [مجلة بيبول - التقرير الأول عن حفل الزفاف في بالم سبرينغز](https://people.com/miley-cyrus-marries-maxx-morando-11877139)[المصدر · www.aol.com](https://www.aol.com/articles/miley-cyrus-marries-maxx-morando-005349000.html)"
       },
       {
         "type": "paragraph",
@@ -399068,7 +399080,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · people.com",
+        "label": "مجلة بيبول - التقرير الأول عن حفل الزفاف في بالم سبرينغز",
         "url": "https://people.com/miley-cyrus-marries-maxx-morando-11877139"
       },
       {
@@ -399153,7 +399165,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Miley Cyrus y el músico Maxx Morando se casaron en Palm Springs, California, el 21 de noviembre de 2026, según People, que citó varias fuentes que confirmaban la ceremonia. La boda abre un capítulo en una relación conocida públicamente desde finales de 2021 y acompañada de una creciente colaboración musical. People señaló que Entertainment Tonight adelantó la noticia. [Fuente · people.com](https://people.com/miley-cyrus-marries-maxx-morando-11877139)[Fuente · www.aol.com](https://www.aol.com/articles/miley-cyrus-marries-maxx-morando-005349000.html)"
+        "text": "Miley Cyrus y el músico Maxx Morando se casaron en Palm Springs, California, el 21 de noviembre de 2026, según People, que citó varias fuentes que confirmaban la ceremonia. La boda abre un capítulo en una relación conocida públicamente desde finales de 2021 y acompañada de una creciente colaboración musical. People señaló que Entertainment Tonight adelantó la noticia. [People - primera crónica de la boda en Palm Springs](https://people.com/miley-cyrus-marries-maxx-morando-11877139)[Fuente · www.aol.com](https://www.aol.com/articles/miley-cyrus-marries-maxx-morando-005349000.html)"
       },
       {
         "type": "paragraph",
@@ -399293,7 +399305,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · people.com",
+        "label": "People - primera crónica de la boda en Palm Springs",
         "url": "https://people.com/miley-cyrus-marries-maxx-morando-11877139"
       },
       {
@@ -399378,7 +399390,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Miley Cyrus et le musicien Maxx Morando se sont mariés à Palm Springs, en Californie, le 21 novembre 2026, selon People, qui cite plusieurs sources confirmant la cérémonie. Le mariage ouvre un nouveau chapitre d’une relation devenue publique fin 2021 et accompagnée d’une collaboration musicale croissante. People précise qu’Entertainment Tonight a annoncé la nouvelle en premier. [Source · people.com](https://people.com/miley-cyrus-marries-maxx-morando-11877139)[Source · www.aol.com](https://www.aol.com/articles/miley-cyrus-marries-maxx-morando-005349000.html)"
+        "text": "Miley Cyrus et le musicien Maxx Morando se sont mariés à Palm Springs, en Californie, le 21 novembre 2026, selon People, qui cite plusieurs sources confirmant la cérémonie. Le mariage ouvre un nouveau chapitre d’une relation devenue publique fin 2021 et accompagnée d’une collaboration musicale croissante. People précise qu’Entertainment Tonight a annoncé la nouvelle en premier. [People - premier récit du mariage à Palm Springs](https://people.com/miley-cyrus-marries-maxx-morando-11877139)[Source · www.aol.com](https://www.aol.com/articles/miley-cyrus-marries-maxx-morando-005349000.html)"
       },
       {
         "type": "paragraph",
@@ -399518,7 +399530,7 @@
     ],
     "sources": [
       {
-        "label": "Source · people.com",
+        "label": "People - premier récit du mariage à Palm Springs",
         "url": "https://people.com/miley-cyrus-marries-maxx-morando-11877139"
       },
       {
@@ -399601,7 +399613,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "تطلب آلة البيع عادة المال. أما في حملة ميلكا الأرجنتينية عام 2013، فكانت تطلب التعاون. وُضعت بقرة بنفسجية وآلة للشوكولاتة على مسافة، ودُعي المارة إلى وصل المسافة بالإمساك بأيدي بعضهم. وكانت المكافأة شوكولاتة مجانية. فكرة يمكن فهمها خلال ثوان: للحصول على شيء لنفسك، عليك التواصل مع شخص آخر. [المصدر: infonegocios.info](https://infonegocios.info/amp/conosur/juntos-por-un-chocolate)"
+        "text": "تطلب آلة البيع عادة المال. أما في حملة ميلكا الأرجنتينية عام 2013، فكانت تطلب التعاون. وُضعت بقرة بنفسجية وآلة للشوكولاتة على مسافة، ودُعي المارة إلى وصل المسافة بالإمساك بأيدي بعضهم. وكانت المكافأة شوكولاتة مجانية. فكرة يمكن فهمها خلال ثوان: للحصول على شيء لنفسك، عليك التواصل مع شخص آخر. [موقع إنفو نيغوثيوس - حملة ميلكا في بوينس آيرس](https://infonegocios.info/amp/conosur/juntos-por-un-chocolate)"
       },
       {
         "type": "heading",
@@ -399650,7 +399662,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر: infonegocios.info",
+        "label": "موقع إنفو نيغوثيوس - حملة ميلكا في بوينس آيرس",
         "url": "https://infonegocios.info/amp/conosur/juntos-por-un-chocolate"
       },
       {
@@ -399716,7 +399728,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Una máquina expendedora suele pedir dinero. En la campaña argentina de Milka de 2013 pedía cooperación. Una vaca violeta y una máquina de chocolate estaban separadas, y se invitaba a los transeúntes a unirlas dándose la mano. El premio era chocolate gratis. La idea se entendía en segundos: para conseguir algo para uno mismo había que conectar con otra persona. [Fuente: infonegocios.info](https://infonegocios.info/amp/conosur/juntos-por-un-chocolate)"
+        "text": "Una máquina expendedora suele pedir dinero. En la campaña argentina de Milka de 2013 pedía cooperación. Una vaca violeta y una máquina de chocolate estaban separadas, y se invitaba a los transeúntes a unirlas dándose la mano. El premio era chocolate gratis. La idea se entendía en segundos: para conseguir algo para uno mismo había que conectar con otra persona. [InfoNegocios - campaña Cadena de Ternura en Buenos Aires](https://infonegocios.info/amp/conosur/juntos-por-un-chocolate)"
       },
       {
         "type": "heading",
@@ -399765,7 +399777,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente: infonegocios.info",
+        "label": "InfoNegocios - campaña Cadena de Ternura en Buenos Aires",
         "url": "https://infonegocios.info/amp/conosur/juntos-por-un-chocolate"
       },
       {
@@ -399831,7 +399843,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Un distributeur demande habituellement de l’argent. Dans la campagne argentine de Milka de 2013, il demandait de coopérer. Une vache mauve et une machine à chocolat étaient séparées ; les passants étaient invités à relier les deux en se tenant la main. La récompense était du chocolat gratuit. L’idée se comprenait en quelques secondes : obtenir quelque chose pour soi passait par une rencontre. [Source: infonegocios.info](https://infonegocios.info/amp/conosur/juntos-por-un-chocolate)"
+        "text": "Un distributeur demande habituellement de l’argent. Dans la campagne argentine de Milka de 2013, il demandait de coopérer. Une vache mauve et une machine à chocolat étaient séparées ; les passants étaient invités à relier les deux en se tenant la main. La récompense était du chocolat gratuit. L’idée se comprenait en quelques secondes : obtenir quelque chose pour soi passait par une rencontre. [InfoNegocios - campagne Cadena de Ternura à Buenos Aires](https://infonegocios.info/amp/conosur/juntos-por-un-chocolate)"
       },
       {
         "type": "heading",
@@ -399880,7 +399892,7 @@
     ],
     "sources": [
       {
-        "label": "Source: infonegocios.info",
+        "label": "InfoNegocios - campagne Cadena de Ternura à Buenos Aires",
         "url": "https://infonegocios.info/amp/conosur/juntos-por-un-chocolate"
       },
       {
@@ -399922,13 +399934,13 @@
       "reviewedAt": "2026-10-08",
       "terminologyChecked": true
     },
-    "title": "المينويون: أول حضارة عظيمة في أوروبا",
-    "seoTitle": "الحضارة المينوية: قصور كريت والحكم والخط أ",
+    "title": "القصور المينوية والمجتمع الذي بناها في جزيرة كريت",
+    "seoTitle": "القصور المينوية والمجتمع الذي بناها في جزيرة كريت",
     "description": "استكشف كريت البرونزية وقصور كنوسوس والحكم والتجارة والفن والخط أ، مع فصل الأدلة الأثرية عن الأساطير والفرضيات حول تراجع الحضارة.",
     "excerpt": "استكشف كريت البرونزية وقصور كنوسوس والحكم والتجارة والفن والخط أ، مع فصل الأدلة الأثرية عن الأساطير والفرضيات حول تراجع الحضارة.",
     "headlineHighlights": {
-      "red": "المينويون",
-      "gold": "أول حضارة عظيمة"
+      "red": "القصور المينوية",
+      "gold": "كريت"
     },
     "keywords": [
       "الحضارة المينوية",
@@ -400211,13 +400223,13 @@
       "reviewedAt": "2026-10-08",
       "terminologyChecked": true
     },
-    "title": "LOS MINOICOS: LA PRIMERA GRAN CIVILIZACIÓN DE EUROPA",
-    "seoTitle": "Civilización minoica: palacios, poder y lineal A",
+    "title": "Los palacios minoicos y la sociedad que los construyó en Creta",
+    "seoTitle": "Los palacios minoicos y la sociedad que los construyó en Creta",
     "description": "Creta en la Edad del Bronce: Cnosos, gobernantes, comercio, arte y lineal A. Pruebas arqueológicas, mitos griegos y debates sobre su declive.",
     "excerpt": "Creta en la Edad del Bronce: Cnosos, gobernantes, comercio, arte y lineal A. Pruebas arqueológicas, mitos griegos y debates sobre su declive.",
     "headlineHighlights": {
-      "red": "LOS MINOICOS",
-      "gold": "PRIMERA GRAN CIVILIZACIÓN"
+      "red": "palacios minoicos",
+      "gold": "Creta"
     },
     "keywords": [
       "civilización minoica",
@@ -400500,13 +400512,13 @@
       "reviewedAt": "2026-10-08",
       "terminologyChecked": true
     },
-    "title": "LES MINOENS : LA PREMIÈRE GRANDE CIVILISATION D’EUROPE",
-    "seoTitle": "Civilisation minoenne : palais, pouvoir et linéaire A",
+    "title": "Les palais minoens et la société qui les a bâtis en Crète",
+    "seoTitle": "Les palais minoens et la société qui les a bâtis en Crète",
     "description": "La Crète du bronze, Cnossos, les dirigeants minoens, le commerce et le linéaire A : distinguer vestiges, mythes grecs et hypothèses sur le déclin.",
     "excerpt": "La Crète du bronze, Cnossos, les dirigeants minoens, le commerce et le linéaire A : distinguer vestiges, mythes grecs et hypothèses sur le déclin.",
     "headlineHighlights": {
-      "red": "LES MINOENS",
-      "gold": "PREMIÈRE GRANDE CIVILISATION"
+      "red": "palais minoens",
+      "gold": "Crète"
     },
     "keywords": [
       "civilisation minoenne",
@@ -401634,7 +401646,7 @@
     "sources": [
       {
         "url": "https://www.zha.com/projects/architecture/heydar-aliyev-centre?disclaimer=true",
-        "label": "Heydar Aliyev Center"
+        "label": "مركز حيدر علييف - التعريف بالمبنى في باكو"
       },
       {
         "url": "https://www.zha.com/projects/architecture/leeza-soho?disclaimer=true",
@@ -401988,7 +402000,7 @@
     "sources": [
       {
         "url": "https://www.zha.com/projects/architecture/heydar-aliyev-centre?disclaimer=true",
-        "label": "Heydar Aliyev Center"
+        "label": "Centro Heydar Aliyev - descripción del edificio de Bakú"
       },
       {
         "url": "https://www.zha.com/projects/architecture/leeza-soho?disclaimer=true",
@@ -402342,7 +402354,7 @@
     "sources": [
       {
         "url": "https://www.zha.com/projects/architecture/heydar-aliyev-centre?disclaimer=true",
-        "label": "Heydar Aliyev Center"
+        "label": "Centre Heydar Aliyev - présentation du bâtiment de Bakou"
       },
       {
         "url": "https://www.zha.com/projects/architecture/leeza-soho?disclaimer=true",
@@ -402445,13 +402457,13 @@
       "reviewedAt": "2026-10-17",
       "terminologyChecked": true
     },
-    "title": "كول أوف ديوتي: مودرن وورفير 4 تطلق الوصول المبكر إلى الحملة",
-    "seoTitle": "مودرن وورفير 4: الوصول المبكر والمواعيد والنسخ",
-    "description": "حملة مودرن وورفير 4 متاحة للمشترين المؤهلين، وDMZ في 20 أكتوبر والإصدار الكامل في 23: القصة الخيالية والمنصات والأسعار وشروط الوصول.",
-    "excerpt": "حملة مودرن وورفير 4 متاحة للمشترين المؤهلين، وDMZ في 20 أكتوبر والإصدار الكامل في 23: القصة الخيالية والمنصات والأسعار وشروط الوصول.",
+    "title": "مودرن وورفير 4 وأسبوع بين الوصول المبكر والإصدار الكامل",
+    "seoTitle": "مودرن وورفير 4 وأسبوع بين الوصول المبكر والإصدار الكامل",
+    "description": "بدأ الوصول المبكر إلى طور القصة في مودرن وورفير 4 يوم 16 أكتوبر 2026، قبل إصدار اللعبة الكاملة في 23 أكتوبر بأسبوع. ما الفرق بين المواعيد والإصدارات؟",
+    "excerpt": "بدأ الوصول المبكر إلى طور القصة في مودرن وورفير 4 يوم 16 أكتوبر 2026، قبل إصدار اللعبة الكاملة في 23 أكتوبر بأسبوع. ما الفرق بين المواعيد والإصدارات؟",
     "headlineHighlights": {
-      "red": "كول أوف ديوتي",
-      "gold": "الوصول المبكر"
+      "red": "مودرن وورفير 4",
+      "gold": "الإصدار الكامل"
     },
     "keywords": [
       "كول أوف ديوتي",
@@ -402461,7 +402473,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-17",
-    "updatedAt": "2026-10-17",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/mw4-hero.png",
       "alt": "رسم تحريري بأسلوب ترويجي يجمع جندياً ودرعاً آلياً وساحة قتال حضرية خيالية."
@@ -402469,7 +402481,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "وصلت حملة كول أوف ديوتي الجديدة قبل بقية ساحات لعبها. أكدت أكتيفيجن انطلاق الوصول المبكر إلى حملة مودرن وورفير 4 يوم 16 أكتوبر 2026، بما يتيح للمشترين الرقميين المؤهلين تجربة القصة كاملة قبل الإصدار الشامل في 23 أكتوبر. ولمن يفتح اللعبة هذا الأسبوع، يظل الفرق مهماً: الحملة متاحة، لكن الإطلاق الأوسع لم يبدأ بعد. [كول أوف ديوتي: إطلاق الحملة](https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now)"
+        "text": "أتاحت أكتيفيجن طور القصة في مودرن وورفير 4 للمشترين المؤهلين للنسخة الرقمية يوم 16 أكتوبر 2026. وصدرت اللعبة الكاملة بعد أسبوع في 23 أكتوبر. [كول أوف ديوتي: إطلاق الحملة](https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now)"
       },
       {
         "type": "paragraph",
@@ -402481,7 +402493,7 @@
       },
       {
         "type": "paragraph",
-        "text": "حتى 17 أكتوبر، يتضمن الجدول ثلاث محطات: بدأت الحملة مبكراً في 16 أكتوبر، ويُنتظر وصول DMZ المبكر في 20 أكتوبر، ثم الإصدار الكامل يوم 23 أكتوبر مع الإطلاق الرئيسي للعب الجماعي. موعد 20 أكتوبر يخص DMZ، ولا يعني فتح جميع الأطوار الجماعية مبكراً. ويربط الإعلان هذا الوصول بالطلب أو الشراء المسبق الرقمي لنسختي Standard أو Vault. [كول أوف ديوتي: وصول DMZ المبكر](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
+        "text": "خُصص يوم 16 أكتوبر لطور القصة. وحددت الشركة 20 أكتوبر للوصول المبكر إلى طور DMZ وحده و23 أكتوبر للإصدار الكامل. [كول أوف ديوتي: وصول DMZ المبكر](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
       },
       {
         "type": "paragraph",
@@ -402533,11 +402545,11 @@
       },
       {
         "type": "paragraph",
-        "text": "يعلن كشف أكتيفيجن اثنتي عشرة خريطة أساسية عند انطلاق اللعب الجماعي، ويقدم Kill Block ضمن عرضه التنافسي. هذه وظائف معلنة للإصدار الكامل، وليست أطواراً تُفتح لمجرد دخول الحملة اليوم. ومن يشتري أساساً للمنافسة سيهتم بجودة المباريات والتوازن والدعم المستمر بعد الانطباع الأول عن القصة. [كول أوف ديوتي: تقديم اللعبة](https://www.callofduty.com/ca/en/blog/2026/05/call-of-duty-modern-warfare-4-announcement)"
+        "text": "أعلنت الشركة عن اثنتي عشرة خريطة أساسية. ولم يشمل الوصول إلى القصة يوم 16 أكتوبر كامل محتوى اللعب الجماعي. [كول أوف ديوتي: تقديم اللعبة](https://www.callofduty.com/ca/en/blog/2026/05/call-of-duty-modern-warfare-4-announcement)"
       },
       {
         "type": "paragraph",
-        "text": "يقوم DMZ على الاستخراج: يدخل اللاعبون هاجين، ويتابعون الأهداف ويواجهون قوات يتحكم بها الذكاء الاصطناعي ولاعبين منافسين، ويجمعون المعدات ثم يقررون متى يغادرون بما حصلوا عليه. يصف الدليل تقدماً مستمراً وقاعدة عمليات أمامية لإدارة الاستعدادات. ولأن الوصول المبكر ما زال مقرراً في 20 أكتوبر، فهذا وصف لمحتوى مرتقب، وليس ادعاء بأن بريسدا اختبرت اقتصاده أو دورة اللعب في الخدمة الحية. [كول أوف ديوتي: وصول DMZ المبكر](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
+        "text": "خصصت الشركة جدولًا منفصلًا لطور DMZ وشرحت شروطه في دليل الوصول المبكر. وتفيد هذه المواعيد في مقارنة مزايا النسخ المختلفة. [كول أوف ديوتي: وصول DMZ المبكر](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
       },
       {
         "type": "heading",
@@ -402581,7 +402593,7 @@
       },
       {
         "type": "paragraph",
-        "text": "حتى الآن، الإجابة العملية واضحة: يستطيع المشترون الرقميون المؤهلون لعب الحملة، ويتبعها وصول DMZ المبكر في 20 أكتوبر، ثم الإصدار الكامل المقرر في 23 أكتوبر. بدأت القصة، لكن اللعبة كاملة لم تقدم حجتها بعد. إبقاء هذا الفرق واضحاً يمنح القارئ أكثر من حماس الإطلاق: معرفة ما يتيحه شراؤه اليوم وما لا يزال منتظراً."
+        "text": "كانت ميزة الوصول المبكر محدودة المدة. وبعد 23 أكتوبر لم يعد عرض الطلب المسبق يتيح أسبوعًا إضافيًا من اللعب."
       }
     ],
     "sources": [
@@ -402635,13 +402647,13 @@
       "reviewedAt": "2026-10-17",
       "terminologyChecked": true
     },
-    "title": "CALL OF DUTY: MODERN WARFARE 4 ABRE EL ACCESO ANTICIPADO A SU CAMPAÑA",
-    "seoTitle": "Modern Warfare 4: acceso anticipado, fechas y ediciones",
-    "description": "Campaña disponible, DMZ el 20 de octubre y estreno completo el 23: historia ficticia, plataformas, ediciones y requisitos de acceso de Modern Warfare 4.",
-    "excerpt": "Campaña disponible, DMZ el 20 de octubre y estreno completo el 23: historia ficticia, plataformas, ediciones y requisitos de acceso de Modern Warfare 4.",
+    "title": "Modern Warfare 4, una semana entre el acceso anticipado y el estreno completo",
+    "seoTitle": "Modern Warfare 4, una semana entre el acceso anticipado y el estreno completo",
+    "description": "El acceso anticipado a la campaña de Modern Warfare 4 comenzó el 16 de octubre de 2026. El lanzamiento completo llegó el 23 de octubre. Fechas y ediciones.",
+    "excerpt": "El acceso anticipado a la campaña de Modern Warfare 4 comenzó el 16 de octubre de 2026. El lanzamiento completo llegó el 23 de octubre. Fechas y ediciones.",
     "headlineHighlights": {
-      "red": "CALL OF DUTY",
-      "gold": "ACCESO ANTICIPADO"
+      "red": "Modern Warfare 4",
+      "gold": "estreno completo"
     },
     "keywords": [
       "CALL OF DUTY",
@@ -402651,7 +402663,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-17",
-    "updatedAt": "2026-10-17",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/mw4-hero.png",
       "alt": "Ilustración editorial de estilo promocional con un soldado, armadura mecánica y un combate urbano ficticio."
@@ -402659,7 +402671,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La próxima campaña de Call of Duty ha llegado antes que el resto de su campo de batalla. Activision confirmó que el acceso anticipado a la campaña de Modern Warfare 4 comenzó el 16 de octubre de 2026, permitiendo a los compradores digitales elegibles jugar toda la historia antes del lanzamiento completo del 23 de octubre. Para quienes abren el juego este fin de semana, la diferencia importa: la campaña está disponible, pero el estreno general sigue pendiente. [Call of Duty: lanzamiento de campaña](https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now)"
+        "text": "Activision abrió la campaña de Modern Warfare 4 a los compradores de la edición digital que cumplían los requisitos el 16 de octubre de 2026. El juego completo salió una semana después, el 23 de octubre. [Call of Duty: lanzamiento de campaña](https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now)"
       },
       {
         "type": "paragraph",
@@ -402671,7 +402683,7 @@
       },
       {
         "type": "paragraph",
-        "text": "A fecha de 17 de octubre, el calendario tiene tres hitos. El acceso anticipado a la campaña comenzó el 16 de octubre. El de DMZ está previsto para el 20. El juego completo se estrena el 23, con el lanzamiento principal del Multijugador. La apertura del día 20 corresponde a DMZ, no a un estreno anticipado de todos los modos multijugador. El anuncio vincula ese acceso a reservas o compras anticipadas digitales de Standard o Vault. [Call of Duty: acceso anticipado DMZ](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
+        "text": "El 16 de octubre correspondía a la campaña. La editora fijó el acceso anticipado a DMZ para el 20 de octubre y el estreno completo para el 23 de octubre. La fecha intermedia correspondía a un solo modo. [Call of Duty: acceso anticipado DMZ](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
       },
       {
         "type": "paragraph",
@@ -402723,11 +402735,11 @@
       },
       {
         "type": "paragraph",
-        "text": "Activision anuncia doce mapas principales de lanzamiento para Multijugador e introduce Kill Block como otra parte de su oferta competitiva. Son características anunciadas para el estreno completo, no modos desbloqueados por entrar hoy en la campaña. Para quien compra principalmente para competir, la calidad de las partidas, el equilibrio y el soporte continuado importarán más allá de la primera impresión narrativa. [Call of Duty: presentación del juego](https://www.callofduty.com/ca/en/blog/2026/05/call-of-duty-modern-warfare-4-announcement)"
+        "text": "La editora anunció doce mapas principales. El acceso a la campaña el 16 de octubre no incluía todo el contenido multijugador. [Call of Duty: presentación del juego](https://www.callofduty.com/ca/en/blog/2026/05/call-of-duty-modern-warfare-4-announcement)"
       },
       {
         "type": "paragraph",
-        "text": "DMZ es una experiencia de extracción: los jugadores entran en Hajin, persiguen objetivos, encuentran fuerzas de IA y operadores rivales, consiguen equipo y deciden cuándo salir con lo obtenido. La guía describe progresión persistente y una base de operaciones avanzada para preparar las incursiones. Como el acceso anticipado sigue previsto para el 20 de octubre, se trata de contenido próximo, no de una afirmación de que PRESDA haya probado su economía o su ciclo de juego en vivo. [Call of Duty: acceso anticipado DMZ](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
+        "text": "La editora dio a DMZ un calendario propio y explicó los requisitos en su guía de acceso anticipado. Esas fechas ayudan a comparar las ediciones. [Call of Duty: acceso anticipado DMZ](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
       },
       {
         "type": "heading",
@@ -402771,7 +402783,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Por ahora, la respuesta práctica es clara: los compradores digitales elegibles pueden jugar la campaña, DMZ tiene previsto su acceso anticipado el 20 de octubre y el lanzamiento completo está programado para el 23. La historia ha empezado; el conjunto todavía debe convencer. Mantener visible esa diferencia ofrece algo más útil que la emoción del estreno: saber qué desbloquea la compra hoy y qué sigue pendiente."
+        "text": "El acceso anticipado tenía un límite. Después del 23 de octubre, una oferta de reserva ya no daba una semana adicional de juego."
       }
     ],
     "sources": [
@@ -402825,13 +402837,13 @@
       "reviewedAt": "2026-10-17",
       "terminologyChecked": true
     },
-    "title": "CALL OF DUTY : MODERN WARFARE 4 LANCE L’ACCÈS ANTICIPÉ À SA CAMPAGNE",
-    "seoTitle": "Modern Warfare 4 : accès anticipé, dates et éditions",
-    "description": "Campagne disponible, DMZ attendu le 20 octobre, sortie complète le 23 : récit fictif, plateformes, éditions et conditions d’accès de Modern Warfare 4.",
-    "excerpt": "Campagne disponible, DMZ attendu le 20 octobre, sortie complète le 23 : récit fictif, plateformes, éditions et conditions d’accès de Modern Warfare 4.",
+    "title": "Modern Warfare 4, une semaine entre accès anticipé et sortie complète",
+    "seoTitle": "Modern Warfare 4, une semaine entre accès anticipé et sortie complète",
+    "description": "L’accès anticipé à la campagne de Modern Warfare 4 a commencé le 16 octobre 2026, une semaine avant la sortie complète du 23 octobre. Calendrier et éditions.",
+    "excerpt": "L’accès anticipé à la campagne de Modern Warfare 4 a commencé le 16 octobre 2026, une semaine avant la sortie complète du 23 octobre. Calendrier et éditions.",
     "headlineHighlights": {
-      "red": "CALL OF DUTY",
-      "gold": "ACCÈS ANTICIPÉ"
+      "red": "Modern Warfare 4",
+      "gold": "sortie complète"
     },
     "keywords": [
       "CALL OF DUTY",
@@ -402841,7 +402853,7 @@
     "category": "Lifestyle",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-17",
-    "updatedAt": "2026-10-17",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/mw4-hero.png",
       "alt": "Illustration éditoriale de style promotionnel mêlant soldat, armure mécanique et bataille urbaine fictive."
@@ -402849,7 +402861,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La prochaine campagne de Call of Duty arrive avant le reste de son champ de bataille. Activision confirme que l’accès anticipé à la campagne de Modern Warfare 4 a commencé le 16 octobre 2026 : les acheteurs numériques éligibles peuvent découvrir toute l’histoire avant la sortie complète du 23 octobre. Pour ceux qui lancent le jeu ce week-end, la distinction est importante : la campagne est disponible, mais le lancement général reste à venir. [Call of Duty : lancement de la campagne](https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now)"
+        "text": "Activision a ouvert la campagne de Modern Warfare 4 aux acheteurs éligibles de la version numérique le 16 octobre 2026. Le jeu complet est sorti une semaine plus tard, le 23 octobre. [Call of Duty : lancement de la campagne](https://www.callofduty.com/blog/2026/10/call-of-duty-modern-warfare-4-campaign-early-access-live-now)"
       },
       {
         "type": "paragraph",
@@ -402861,7 +402873,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Au 17 octobre, le calendrier comporte trois rendez-vous. L’accès anticipé à la campagne a commencé le 16 octobre. Celui de DMZ est prévu le 20 octobre. Le jeu complet sort le 23 octobre, avec le lancement principal du Multijoueur. L’ouverture du 20 concerne DMZ, pas l’ensemble des modes multijoueurs. L’annonce officielle réserve cet accès aux précommandes ou préachats numériques des éditions Standard ou Coffre d’armes. [Call of Duty : accès anticipé DMZ](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
+        "text": "Le 16 octobre concernait la campagne. L’éditeur avait fixé l’accès anticipé à DMZ au 20 octobre et la sortie complète au 23 octobre. La date intermédiaire concernait un seul mode. [Call of Duty : accès anticipé DMZ](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
       },
       {
         "type": "paragraph",
@@ -402913,11 +402925,11 @@
       },
       {
         "type": "paragraph",
-        "text": "La présentation d’Activision prévoit douze cartes principales au lancement du Multijoueur et introduit Kill Block parmi ses composantes compétitives. Ce sont des fonctionnalités annoncées pour la sortie complète, pas des modes débloqués en ouvrant la campagne aujourd’hui. Pour qui achète surtout afin d’affronter d’autres joueurs, la qualité des parties, l’équilibrage et le suivi compteront au-delà de la première impression narrative. [Call of Duty : présentation du jeu](https://www.callofduty.com/ca/en/blog/2026/05/call-of-duty-modern-warfare-4-announcement)"
+        "text": "L’éditeur annonçait douze cartes principales. L’accès à la campagne le 16 octobre ne donnait pas accès à tout le mode multijoueur. [Call of Duty : présentation du jeu](https://www.callofduty.com/ca/en/blog/2026/05/call-of-duty-modern-warfare-4-announcement)"
       },
       {
         "type": "paragraph",
-        "text": "DMZ repose sur l’extraction : les joueurs entrent dans Hajin, poursuivent des objectifs, croisent des forces contrôlées par l’IA et des opérateurs adverses, récupèrent de l’équipement et décident quand repartir avec leurs gains. Le guide décrit une progression persistante et une base d’opérations avancée pour préparer les sorties. L’accès anticipé étant prévu le 20 octobre, il s’agit d’un contenu à venir, et non d’une affirmation selon laquelle PRESDA aurait testé son économie ou sa boucle de jeu en conditions réelles. [Call of Duty : accès anticipé DMZ](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
+        "text": "L’éditeur a réservé un calendrier distinct à DMZ et précisé les conditions dans son guide d’accès anticipé. Ces dates permettent de comparer les différentes éditions. [Call of Duty : accès anticipé DMZ](https://www.callofduty.com/ca/en/blog/2026/10/call-of-duty-modern-warfare-4-dmz-how-to-play-forward-operating-base-guide)"
       },
       {
         "type": "heading",
@@ -402961,7 +402973,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Pour l’instant, la réponse pratique est simple : les acheteurs numériques éligibles peuvent jouer à la campagne, DMZ est attendu en accès anticipé le 20 octobre et la sortie complète reste fixée au 23 octobre. L’histoire est ouverte ; le jeu entier doit encore convaincre. Garder cette distinction visible apporte davantage que l’excitation du lancement : une lecture claire de ce que l’achat débloque aujourd’hui et de ce qui reste à venir."
+        "text": "L’accès anticipé était temporaire. Après le 23 octobre, une offre de précommande ne pouvait plus procurer une semaine de jeu supplémentaire."
       }
     ],
     "sources": [
@@ -403186,7 +403198,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · eGenesis and Mass General Brigham, November 23, 2026: one-year clinical update",
+        "label": "إي جينيسيس وماس جنرال بريغهام - تقرير المتابعة بعد عام من الزرع في 23 نوفمبر 2026",
         "url": "https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant"
       },
       {
@@ -403420,7 +403432,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · eGenesis and Mass General Brigham, November 23, 2026: one-year clinical update",
+        "label": "eGenesis y Mass General Brigham - informe clínico al año del trasplante, 23 de noviembre de 2026",
         "url": "https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant"
       },
       {
@@ -403654,7 +403666,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · eGenesis and Mass General Brigham, November 23, 2026: one-year clinical update",
+        "label": "eGenesis et Mass General Brigham - bilan clinique à un an du 23 novembre 2026",
         "url": "https://egenesisbio.com/news-media/press-releases/egenesis-and-mass-general-brigham-announce-first-patient-to-surpass-one-year-of-dialysis-independence-following-porcine-kidney-transplant"
       },
       {
@@ -403796,7 +403808,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · Musée du Louvre: collection record for the Mona Lisa",
+        "label": "متحف اللوفر - سجل لوحة الموناليزا",
         "url": "https://collections.louvre.fr/ark:/53355/cl010062370"
       },
       {
@@ -403917,7 +403929,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · Musée du Louvre: collection record for the Mona Lisa",
+        "label": "Museo del Louvre - ficha de la colección de La Gioconda",
         "url": "https://collections.louvre.fr/ark:/53355/cl010062370"
       },
       {
@@ -404038,7 +404050,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · Musée du Louvre: collection record for the Mona Lisa",
+        "label": "Musée du Louvre - notice de collection de La Joconde",
         "url": "https://collections.louvre.fr/ark:/53355/cl010062370"
       },
       {
@@ -404133,7 +404145,7 @@
       },
       {
         "type": "paragraph",
-        "text": "وُلد تيموجين نحو عام 1162، مع بقاء سنة ميلاده غير مؤكدة. وكان أبوه يسوغي من نخبة السهوب. ولذلك يحتاج الوصف المألوف لجنكيز خان بأنه فتى فقير إلى توضيح: وُلد في أسرة ذات مكانة ثم عاش انهيارها. بعد موت أبيه، تخلى الأتباع عن أمه هويلون وأطفالها. واقتضى البقاء جمع الغذاء والعيش مع عواقب فقدان الحماية. [جامعة كولومبيا: حياة جنكيز خان المبكرة](https://afe.easia.columbia.edu/mongols/figures/figures.htm)"
+        "text": "وُلد تيموجين نحو عام 1162، مع بقاء سنة ميلاده غير مؤكدة. وكان أبوه يسوغي من نخبة السهوب. ولذلك يحتاج الوصف المألوف لجنكيز خان بأنه فتى فقير إلى توضيح: وُلد في أسرة ذات مكانة ثم عاش انهيارها. بعد موت أبيه، تخلى الأتباع عن أمه هويلون وأطفالها. واقتضى البقاء جمع الغذاء والعيش مع عواقب فقدان الحماية. [جامعة كولومبيا - نشأة جنكيز خان](https://afe.easia.columbia.edu/mongols/figures/figures.htm)"
       },
       {
         "type": "paragraph",
@@ -404542,7 +404554,7 @@
     ],
     "sources": [
       {
-        "label": "جامعة كولومبيا: حياة جنكيز خان المبكرة",
+        "label": "جامعة كولومبيا - نشأة جنكيز خان",
         "url": "https://afe.easia.columbia.edu/mongols/figures/figures.htm"
       },
       {
@@ -404783,7 +404795,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Temuyín nació hacia 1162, aunque el año sigue siendo incierto. Su padre, Yesügei, pertenecía a la élite de la estepa. Por ello, la conocida descripción de Gengis Kan como un niño pobre requiere matices: nació en una familia con posición social y después vivió su derrumbe. Tras la muerte de su padre, los seguidores abandonaron a su madre, Höelün, y a sus hijos. Sobrevivir exigía recolectar alimentos y afrontar las consecuencias de haber perdido la protección. [Universidad de Columbia: primeros años de Gengis Kan](https://afe.easia.columbia.edu/mongols/figures/figures.htm)"
+        "text": "Temuyín nació hacia 1162, aunque el año sigue siendo incierto. Su padre, Yesügei, pertenecía a la élite de la estepa. Por ello, la conocida descripción de Gengis Kan como un niño pobre requiere matices: nació en una familia con posición social y después vivió su derrumbe. Tras la muerte de su padre, los seguidores abandonaron a su madre, Höelün, y a sus hijos. Sobrevivir exigía recolectar alimentos y afrontar las consecuencias de haber perdido la protección. [Universidad de Columbia - juventud de Gengis Kan](https://afe.easia.columbia.edu/mongols/figures/figures.htm)"
       },
       {
         "type": "paragraph",
@@ -405192,7 +405204,7 @@
     ],
     "sources": [
       {
-        "label": "Universidad de Columbia: primeros años de Gengis Kan",
+        "label": "Universidad de Columbia - juventud de Gengis Kan",
         "url": "https://afe.easia.columbia.edu/mongols/figures/figures.htm"
       },
       {
@@ -405434,7 +405446,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Temüjin naît vers 1162, même si l’année reste incertaine. Son père, Yesügei, appartient à l’élite de la steppe. Décrire Genghis Khan comme un enfant pauvre demande donc une nuance : il naît dans une famille de statut élevé, puis en connaît l’effondrement. Après la mort de son père, les fidèles abandonnent sa mère Höelün et ses enfants. Survivre exige de chercher de la nourriture et de supporter la perte de protection. [Université Columbia : jeunesse de Genghis Khan](https://afe.easia.columbia.edu/mongols/figures/figures.htm)"
+        "text": "Temüjin naît vers 1162, même si l’année reste incertaine. Son père, Yesügei, appartient à l’élite de la steppe. Décrire Genghis Khan comme un enfant pauvre demande donc une nuance : il naît dans une famille de statut élevé, puis en connaît l’effondrement. Après la mort de son père, les fidèles abandonnent sa mère Höelün et ses enfants. Survivre exige de chercher de la nourriture et de supporter la perte de protection. [Université Columbia - jeunesse de Gengis Khan](https://afe.easia.columbia.edu/mongols/figures/figures.htm)"
       },
       {
         "type": "paragraph",
@@ -405843,7 +405855,7 @@
     ],
     "sources": [
       {
-        "label": "Université Columbia : jeunesse de Genghis Khan",
+        "label": "Université Columbia - jeunesse de Gengis Khan",
         "url": "https://afe.easia.columbia.edu/mongols/figures/figures.htm"
       },
       {
@@ -406060,11 +406072,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "حين انضمت مونيكا بيلوتشي إلى سبيكتر في الخمسين، كشفت الدهشة عن تقاليد جيمس بوند بقدر ما كشفت عنها. كانت ممثلة دولية معروفة بالفعل. الجديد هو تقديم امرأة ناضجة في موقع الشريكة العاطفية المألوف. تحدت لوتشيا سكيارا توقعاً عن الجاذبية على الشاشة، من دون أن يستطيع اختيار واحد تغيير الصناعة كلها. [المصدر · www.sonypictures.com](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [المصدر · transcripts.cnn.com](https://transcripts.cnn.com/show/ampr/date/2015-10-23/segment/01)"
+        "text": "حين انضمت مونيكا بيلوتشي إلى سبيكتر في الخمسين، كشفت الدهشة عن تقاليد جيمس بوند بقدر ما كشفت عنها. كانت ممثلة دولية معروفة بالفعل. الجديد هو تقديم امرأة ناضجة في موقع الشريكة العاطفية المألوف. تحدت لوتشيا سكيارا توقعاً عن الجاذبية على الشاشة، من دون أن يستطيع اختيار واحد تغيير الصناعة كلها. [سوني بيكتشرز - إعلان طاقم فيلم سبكتر في ديسمبر 2014](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [المصدر · transcripts.cnn.com](https://transcripts.cnn.com/show/ampr/date/2015-10-23/segment/01)"
       },
       {
         "type": "paragraph",
-        "text": "توضح التواريخ القصة. أعلنت سوني مشاركتها في 4 ديسمبر 2014، وحددت 8 ديسمبر لبدء التصوير الرئيسي. ولدت في 30 سبتمبر 1964، ولذلك كانت في الخمسين آنذاك. وبحلول العرض العالمي الأول في لندن في 26 أكتوبر 2015 بلغت 51. الرقمان يصفان مرحلتين مختلفتين للفيلم نفسه. [المصدر · www.sonypictures.com](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [المصدر · www.guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/105368-oldest-bond-girl) [المصدر · www.youtube.com](https://www.youtube.com/watch?v=WMqcFvR0Rvw)"
+        "text": "توضح التواريخ القصة. أعلنت سوني مشاركتها في 4 ديسمبر 2014، وحددت 8 ديسمبر لبدء التصوير الرئيسي. ولدت في 30 سبتمبر 1964، ولذلك كانت في الخمسين آنذاك. وبحلول العرض العالمي الأول في لندن في 26 أكتوبر 2015 بلغت 51. الرقمان يصفان مرحلتين مختلفتين للفيلم نفسه. [سوني بيكتشرز - إعلان طاقم فيلم سبكتر في ديسمبر 2014](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [المصدر · www.guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/105368-oldest-bond-girl) [المصدر · www.youtube.com](https://www.youtube.com/watch?v=WMqcFvR0Rvw)"
       },
       {
         "type": "heading",
@@ -406200,7 +406212,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · www.sonypictures.com",
+        "label": "سوني بيكتشرز - إعلان طاقم فيلم سبكتر في ديسمبر 2014",
         "url": "https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html"
       },
       {
@@ -406290,11 +406302,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Cuando Monica Bellucci se incorporó a Spectre con 50 años, la sorpresa decía tanto de James Bond como de ella. Ya era una actriz internacional consolidada. Lo inusual era situar a una mujer madura en el espacio del interés romántico. Lucia Sciarra cuestionó una expectativa sobre el deseo en pantalla, aunque una decisión de reparto no podía transformar por sí sola toda una industria. [Fuente · www.sonypictures.com](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [Fuente · transcripts.cnn.com](https://transcripts.cnn.com/show/ampr/date/2015-10-23/segment/01)"
+        "text": "Cuando Monica Bellucci se incorporó a Spectre con 50 años, la sorpresa decía tanto de James Bond como de ella. Ya era una actriz internacional consolidada. Lo inusual era situar a una mujer madura en el espacio del interés romántico. Lucia Sciarra cuestionó una expectativa sobre el deseo en pantalla, aunque una decisión de reparto no podía transformar por sí sola toda una industria. [Sony Pictures - anuncio del reparto de Spectre en diciembre de 2014](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [Fuente · transcripts.cnn.com](https://transcripts.cnn.com/show/ampr/date/2015-10-23/segment/01)"
       },
       {
         "type": "paragraph",
-        "text": "Las fechas precisan el relato. Sony anunció su participación el 4 de diciembre de 2014, con el inicio del rodaje previsto para el día 8. Nacida el 30 de septiembre de 1964, tenía entonces 50 años. En el estreno mundial de Londres, el 26 de octubre de 2015, ya tenía 51. Ambas edades describen momentos distintos de la misma película. [Fuente · www.sonypictures.com](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [Fuente · www.guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/105368-oldest-bond-girl) [Fuente · www.youtube.com](https://www.youtube.com/watch?v=WMqcFvR0Rvw)"
+        "text": "Las fechas precisan el relato. Sony anunció su participación el 4 de diciembre de 2014, con el inicio del rodaje previsto para el día 8. Nacida el 30 de septiembre de 1964, tenía entonces 50 años. En el estreno mundial de Londres, el 26 de octubre de 2015, ya tenía 51. Ambas edades describen momentos distintos de la misma película. [Sony Pictures - anuncio del reparto de Spectre en diciembre de 2014](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [Fuente · www.guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/105368-oldest-bond-girl) [Fuente · www.youtube.com](https://www.youtube.com/watch?v=WMqcFvR0Rvw)"
       },
       {
         "type": "heading",
@@ -406430,7 +406442,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · www.sonypictures.com",
+        "label": "Sony Pictures - anuncio del reparto de Spectre en diciembre de 2014",
         "url": "https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html"
       },
       {
@@ -406520,11 +406532,11 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Lorsque Monica Bellucci rejoint Spectre à 50 ans, l’étonnement en dit autant sur James Bond que sur elle. L’actrice possède déjà une carrière internationale. La nouveauté tient à la présence d’une femme mûre dans une catégorie traditionnellement romantique. Lucia Sciarra conteste une attente sur les femmes désirables à l’écran, sans qu’un seul choix de casting puisse transformer toute une industrie. [Source · www.sonypictures.com](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [Source · transcripts.cnn.com](https://transcripts.cnn.com/show/ampr/date/2015-10-23/segment/01)"
+        "text": "Lorsque Monica Bellucci rejoint Spectre à 50 ans, l’étonnement en dit autant sur James Bond que sur elle. L’actrice possède déjà une carrière internationale. La nouveauté tient à la présence d’une femme mûre dans une catégorie traditionnellement romantique. Lucia Sciarra conteste une attente sur les femmes désirables à l’écran, sans qu’un seul choix de casting puisse transformer toute une industrie. [Sony Pictures - annonce de la distribution de Spectre en décembre 2014](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [Source · transcripts.cnn.com](https://transcripts.cnn.com/show/ampr/date/2015-10-23/segment/01)"
       },
       {
         "type": "paragraph",
-        "text": "Les dates éclairent le récit. Sony annonce sa participation le 4 décembre 2014, pour un tournage devant commencer le 8 décembre. Née le 30 septembre 1964, Bellucci a alors 50 ans. Lors de la première mondiale londonienne du 26 octobre 2015, elle en a 51. Les deux âges désignent donc des étapes différentes du même film. [Source · www.sonypictures.com](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [Source · www.guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/105368-oldest-bond-girl) [Source · www.youtube.com](https://www.youtube.com/watch?v=WMqcFvR0Rvw)"
+        "text": "Les dates éclairent le récit. Sony annonce sa participation le 4 décembre 2014, pour un tournage devant commencer le 8 décembre. Née le 30 septembre 1964, Bellucci a alors 50 ans. Lors de la première mondiale londonienne du 26 octobre 2015, elle en a 51. Les deux âges désignent donc des étapes différentes du même film. [Sony Pictures - annonce de la distribution de Spectre en décembre 2014](https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html) [Source · www.guinnessworldrecords.com](https://www.guinnessworldrecords.com/world-records/105368-oldest-bond-girl) [Source · www.youtube.com](https://www.youtube.com/watch?v=WMqcFvR0Rvw)"
       },
       {
         "type": "heading",
@@ -406660,7 +406672,7 @@
     ],
     "sources": [
       {
-        "label": "Source · www.sonypictures.com",
+        "label": "Sony Pictures - annonce de la distribution de Spectre en décembre 2014",
         "url": "https://www.sonypictures.com/corp/press_releases/2014/12_14/120414_spectre.html"
       },
       {
@@ -406723,13 +406735,13 @@
       "reviewedAt": "2026-10-18",
       "terminologyChecked": true
     },
-    "title": "هل هبطت ناسا حقاً على القمر؟ تفسير نظرية المؤامرة",
-    "seoTitle": "هل هبطت ناسا على القمر؟ أدلة أبولو وتفسير المؤامرة",
+    "title": "الأدلة على هبوط بعثات أبولو على سطح القمر",
+    "seoTitle": "الأدلة على هبوط بعثات أبولو على سطح القمر",
     "description": "العلم والنجوم والظلال والإشعاع: فحص مزاعم خدعة الهبوط وأدلة أبولو، من العينات القمرية إلى التتبع المستقل والأجهزة المتروكة على السطح.",
     "excerpt": "العلم والنجوم والظلال والإشعاع: فحص مزاعم خدعة الهبوط وأدلة أبولو، من العينات القمرية إلى التتبع المستقل والأجهزة المتروكة على السطح.",
     "headlineHighlights": {
-      "red": "على القمر؟",
-      "gold": "تفسير نظرية المؤامرة"
+      "red": "أبولو",
+      "gold": "القمر"
     },
     "keywords": [
       "على القمر؟",
@@ -406739,7 +406751,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-18",
-    "updatedAt": "2026-10-18",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/moon-hero.png",
       "alt": "رسم فني مولد بالذكاء الاصطناعي لرائد على طراز أبولو وعلم ومركبة هبوط مع الأرض فوق الأفق القمري."
@@ -407017,13 +407029,13 @@
       "reviewedAt": "2026-10-18",
       "terminologyChecked": true
     },
-    "title": "¿LLEGÓ REALMENTE LA NASA A LA LUNA? LA CONSPIRACIÓN EXPLICADA",
-    "seoTitle": "¿Llegó la NASA a la Luna? Las pruebas de Apolo",
+    "title": "Las pruebas de los alunizajes del programa Apolo",
+    "seoTitle": "Las pruebas de los alunizajes del programa Apolo",
     "description": "Bandera, estrellas, sombras y radiación: analizamos las teorías conspirativas y las pruebas de Apolo, desde las muestras hasta el seguimiento independiente.",
     "excerpt": "Bandera, estrellas, sombras y radiación: analizamos las teorías conspirativas y las pruebas de Apolo, desde las muestras hasta el seguimiento independiente.",
     "headlineHighlights": {
-      "red": "A LA LUNA?",
-      "gold": "LA CONSPIRACIÓN EXPLICADA"
+      "red": "alunizajes",
+      "gold": "Apolo"
     },
     "keywords": [
       "A LA LUNA?",
@@ -407033,7 +407045,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-18",
-    "updatedAt": "2026-10-18",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/moon-hero.png",
       "alt": "Ilustración artística generada por IA de un astronauta de estilo Apolo, una bandera y un módulo con la Tierra sobre el horizonte."
@@ -407311,13 +407323,13 @@
       "reviewedAt": "2026-10-18",
       "terminologyChecked": true
     },
-    "title": "LA NASA A-T-ELLE VRAIMENT MARCHÉ SUR LA LUNE ? LA THÉORIE DU COMPLOT EXPLIQUÉE",
-    "seoTitle": "La NASA sur la Lune : les preuves d’Apollo expliquées",
+    "title": "Les preuves des alunissages du programme Apollo",
+    "seoTitle": "Les preuves des alunissages du programme Apollo",
     "description": "Drapeau, étoiles, ombres, radiations : examinez les théories du complot et les preuves des alunissages Apollo, des échantillons au suivi indépendant.",
     "excerpt": "Drapeau, étoiles, ombres, radiations : examinez les théories du complot et les preuves des alunissages Apollo, des échantillons au suivi indépendant.",
     "headlineHighlights": {
-      "red": "SUR LA LUNE ?",
-      "gold": "LA THÉORIE DU COMPLOT EXPLIQUÉE"
+      "red": "alunissages",
+      "gold": "Apollo"
     },
     "keywords": [
       "SUR LA LUNE ?",
@@ -407327,7 +407339,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-18",
-    "updatedAt": "2026-10-18",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/moon-hero.png",
       "alt": "Illustration artistique générée par IA montrant un astronaute de type Apollo, un drapeau et un module sous la Terre."
@@ -407631,7 +407643,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "من بعيد، يبدو الزليج المغربي شبه متصل بلا فواصل: تنفتح النجوم على شرائط متشابكة وتلتقي المعينات الصغيرة بمضلعات أكبر، كأن اللون يتحرك على الجدار. ومن قرب، تتضح قطع الطين المزجج المنفصلة. ولا تأتي الدقة من سطح مطبوع، بل من حرفة تجمع المادة والهندسة واليد المدربة، فتحول وحدات صغيرة إلى تركيب يمكن قراءته بوصفه سطحاً واحداً. [المصدر · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html) [المصدر · www.metmuseum.org (2)](https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-three/featured-works-of-art/image-12)"
+        "text": "من بعيد، يبدو الزليج المغربي شبه متصل بلا فواصل: تنفتح النجوم على شرائط متشابكة وتلتقي المعينات الصغيرة بمضلعات أكبر، كأن اللون يتحرك على الجدار. ومن قرب، تتضح قطع الطين المزجج المنفصلة. ولا تأتي الدقة من سطح مطبوع، بل من حرفة تجمع المادة والهندسة واليد المدربة، فتحول وحدات صغيرة إلى تركيب يمكن قراءته بوصفه سطحاً واحداً. [متحف الإثنوغرافيا - تاريخ الزليج المغربي وتقنياته](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html) [المصدر · www.metmuseum.org (2)](https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-three/featured-works-of-art/image-12)"
       },
       {
         "type": "paragraph",
@@ -407670,7 +407682,7 @@
       },
       {
         "type": "paragraph",
-        "text": "العلاقة الأساسية هي بين القطع الصغيرة والسطح الأكبر المنظم. قد تكون القطعة بسيطة بصرياً، لكن حوافها وزواياها مهمة لأنها تلتقي بغيرها. وينشأ الأثر النهائي من التجميع، حين يتحول اللون والمحيط والتكرار إلى تصميم متصل، لا إلى مجموعة بلاطات منفردة. ولذلك ترتبط جودة القطعة بما تفعله داخل التركيب، وليس بشكلها المنفصل أو لونها وحده. [المصدر · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "العلاقة الأساسية هي بين القطع الصغيرة والسطح الأكبر المنظم. قد تكون القطعة بسيطة بصرياً، لكن حوافها وزواياها مهمة لأنها تلتقي بغيرها. وينشأ الأثر النهائي من التجميع، حين يتحول اللون والمحيط والتكرار إلى تصميم متصل، لا إلى مجموعة بلاطات منفردة. ولذلك ترتبط جودة القطعة بما تفعله داخل التركيب، وليس بشكلها المنفصل أو لونها وحده. [متحف الإثنوغرافيا - تاريخ الزليج المغربي وتقنياته](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -407682,7 +407694,7 @@
       },
       {
         "type": "paragraph",
-        "text": "تشمل الحرفة إعداد الطين وحرقه وتزجيجه والقطع اليدوي الدقيق والتجميع. وعلى الحرفي التفكير في القطعة جزءاً من نظام. فقد يغير انحراف صغير طريقة التقاء الأشكال، خصوصاً عند تبدل اتجاه النمط أو اقترابه من إطار. وتظهر أهمية المهارة في الحفاظ على العلاقات بين القطع عبر مساحة كاملة، لا في تشكيل وحدة جميلة منعزلة فحسب. [المصدر · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "تشمل الحرفة إعداد الطين وحرقه وتزجيجه والقطع اليدوي الدقيق والتجميع. وعلى الحرفي التفكير في القطعة جزءاً من نظام. فقد يغير انحراف صغير طريقة التقاء الأشكال، خصوصاً عند تبدل اتجاه النمط أو اقترابه من إطار. وتظهر أهمية المهارة في الحفاظ على العلاقات بين القطع عبر مساحة كاملة، لا في تشكيل وحدة جميلة منعزلة فحسب. [متحف الإثنوغرافيا - تاريخ الزليج المغربي وتقنياته](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -407694,7 +407706,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يتتبع معرض متحف الإثنوغرافيا لعام ٢٠٢٦ بدايات تطور الزليج المغربي إلى فاس في القرن العاشر، ثم يمر بالعهدين المريني والسعدي. وهذه رواية مؤسسية تقدم سياقاً تاريخياً، لا دليلاً على مخترع واحد أو لحظة بدأت فيها كل تقاليد الفسيفساء القريبة. ومن المفيد إبقاء هذا الحد واضحاً عند الانتقال من قصة محلية مميزة إلى تاريخ تبادل أوسع. [المصدر · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "يتتبع معرض متحف الإثنوغرافيا لعام ٢٠٢٦ بدايات تطور الزليج المغربي إلى فاس في القرن العاشر، ثم يمر بالعهدين المريني والسعدي. وهذه رواية مؤسسية تقدم سياقاً تاريخياً، لا دليلاً على مخترع واحد أو لحظة بدأت فيها كل تقاليد الفسيفساء القريبة. ومن المفيد إبقاء هذا الحد واضحاً عند الانتقال من قصة محلية مميزة إلى تاريخ تبادل أوسع. [متحف الإثنوغرافيا - تاريخ الزليج المغربي وتقنياته](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -407738,7 +407750,7 @@
       },
       {
         "type": "paragraph",
-        "text": "يعرض متحف الإثنوغرافيا اللون والشكل الهندسي والمهارة الحرفية جوانب لا تنفصل في لغة الزليج. وهذا منظور مفيد لأنه يتجنب اختزال الحرفة في الرياضيات وحدها أو في لوحة ألوان منفصلة عن الصنع والتركيب. فالتصميم لا يصبح سطحاً معمارياً مقنعاً إلا عندما تعمل العلاقات البصرية والمادة واليد معاً، لا حين نختار واحداً منها بوصفه التفسير الوحيد للباقي. [المصدر · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "يعرض متحف الإثنوغرافيا اللون والشكل الهندسي والمهارة الحرفية جوانب لا تنفصل في لغة الزليج. وهذا منظور مفيد لأنه يتجنب اختزال الحرفة في الرياضيات وحدها أو في لوحة ألوان منفصلة عن الصنع والتركيب. فالتصميم لا يصبح سطحاً معمارياً مقنعاً إلا عندما تعمل العلاقات البصرية والمادة واليد معاً، لا حين نختار واحداً منها بوصفه التفسير الوحيد للباقي. [متحف الإثنوغرافيا - تاريخ الزليج المغربي وتقنياته](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -407815,7 +407827,7 @@
     ],
     "sources": [
       {
-        "label": "المصدر · www.neprajz.hu",
+        "label": "متحف الإثنوغرافيا - تاريخ الزليج المغربي وتقنياته",
         "url": "https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html"
       },
       {
@@ -407896,7 +407908,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Desde lejos, el zellige marroquí parece casi sin juntas: estrellas se abren en bandas entrelazadas, rombos pequeños se unen a polígonos mayores y el color recorre el muro. De cerca aparecen piezas separadas de barro esmaltado. La precisión no procede de una superficie impresa, sino de un oficio que combina materia, geometría y una mano entrenada. [Fuente · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html) [Fuente · www.metmuseum.org (2)](https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-three/featured-works-of-art/image-12)"
+        "text": "Desde lejos, el zellige marroquí parece casi sin juntas: estrellas se abren en bandas entrelazadas, rombos pequeños se unen a polígonos mayores y el color recorre el muro. De cerca aparecen piezas separadas de barro esmaltado. La precisión no procede de una superficie impresa, sino de un oficio que combina materia, geometría y una mano entrenada. [Museo de Etnografía - historia y técnicas del zellige marroquí](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html) [Fuente · www.metmuseum.org (2)](https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-three/featured-works-of-art/image-12)"
       },
       {
         "type": "paragraph",
@@ -407935,7 +407947,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Su relación esencial une pequeñas piezas con una superficie mayor organizada. Una pieza puede ser sencilla, pero sus bordes y ángulos deben encajar con las demás. El resultado nace del montaje: color, contorno y repetición forman un diseño continuo en lugar de una suma de azulejos aislados. [Fuente · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "Su relación esencial une pequeñas piezas con una superficie mayor organizada. Una pieza puede ser sencilla, pero sus bordes y ángulos deben encajar con las demás. El resultado nace del montaje: color, contorno y repetición forman un diseño continuo en lugar de una suma de azulejos aislados. [Museo de Etnografía - historia y técnicas del zellige marroquí](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -407947,7 +407959,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El oficio incluye preparar y cocer el barro, esmaltar, recortar a mano con precisión y ensamblar. El artesano considera cada pieza parte de un sistema. Una pequeña desviación puede cambiar los encuentros, especialmente donde el patrón gira o se acerca al borde. [Fuente · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "El oficio incluye preparar y cocer el barro, esmaltar, recortar a mano con precisión y ensamblar. El artesano considera cada pieza parte de un sistema. Una pequeña desviación puede cambiar los encuentros, especialmente donde el patrón gira o se acerca al borde. [Museo de Etnografía - historia y técnicas del zellige marroquí](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -407959,7 +407971,7 @@
       },
       {
         "type": "paragraph",
-        "text": "La exposición de 2026 del Museo de Etnografía sobre zellige marroquí sitúa su desarrollo temprano en Fez en el siglo X y sigue su evolución meriní y saadí. Es un relato institucional que aporta contexto, no una prueba de un inventor único ni del inicio de todas las tradiciones de mosaico relacionadas. [Fuente · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "La exposición de 2026 del Museo de Etnografía sobre zellige marroquí sitúa su desarrollo temprano en Fez en el siglo X y sigue su evolución meriní y saadí. Es un relato institucional que aporta contexto, no una prueba de un inventor único ni del inicio de todas las tradiciones de mosaico relacionadas. [Museo de Etnografía - historia y técnicas del zellige marroquí](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -408003,7 +408015,7 @@
       },
       {
         "type": "paragraph",
-        "text": "El Museo de Etnografía presenta color, geometría y habilidad artesanal como elementos inseparables del lenguaje del zellige. Así se evita reducir el oficio a matemáticas o a una paleta separada de la fabricación y colocación de las piezas. [Fuente · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "El Museo de Etnografía presenta color, geometría y habilidad artesanal como elementos inseparables del lenguaje del zellige. Así se evita reducir el oficio a matemáticas o a una paleta separada de la fabricación y colocación de las piezas. [Museo de Etnografía - historia y técnicas del zellige marroquí](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -408080,7 +408092,7 @@
     ],
     "sources": [
       {
-        "label": "Fuente · www.neprajz.hu",
+        "label": "Museo de Etnografía - historia y técnicas del zellige marroquí",
         "url": "https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html"
       },
       {
@@ -408161,7 +408173,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "De loin, le zellige marocain semble presque sans raccord : des étoiles s’ouvrent sur des bandes entrelacées, de petits losanges rejoignent de grands polygones et la couleur traverse le mur. De près, le dessin se décompose en pièces d’argile émaillée. Cette précision ne vient pas d’une surface imprimée, mais d’un métier associant matière, géométrie et main exercée. [Source · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html) [Source · www.metmuseum.org (2)](https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-three/featured-works-of-art/image-12)"
+        "text": "De loin, le zellige marocain semble presque sans raccord : des étoiles s’ouvrent sur des bandes entrelacées, de petits losanges rejoignent de grands polygones et la couleur traverse le mur. De près, le dessin se décompose en pièces d’argile émaillée. Cette précision ne vient pas d’une surface imprimée, mais d’un métier associant matière, géométrie et main exercée. [Musée d’ethnographie - histoire et techniques du zellige marocain](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html) [Source · www.metmuseum.org (2)](https://www.metmuseum.org/learn/educators/curriculum-resources/art-of-the-islamic-world/unit-three/featured-works-of-art/image-12)"
       },
       {
         "type": "paragraph",
@@ -408200,7 +408212,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Son principe essentiel relie de petites pièces façonnées à une grande surface organisée. Une pièce peut être simple, mais ses bords et angles doivent rencontrer les autres. L’effet final naît de l’assemblage : couleur, contour et répétition forment un dessin continu plutôt qu’une accumulation de carreaux isolés. [Source · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "Son principe essentiel relie de petites pièces façonnées à une grande surface organisée. Une pièce peut être simple, mais ses bords et angles doivent rencontrer les autres. L’effet final naît de l’assemblage : couleur, contour et répétition forment un dessin continu plutôt qu’une accumulation de carreaux isolés. [Musée d’ethnographie - histoire et techniques du zellige marocain](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -408212,7 +408224,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le métier comprend préparation et cuisson de l’argile, émaillage, taille précise à la main et assemblage. L’artisan considère chaque pièce comme un élément d’un système. Un léger écart peut modifier les raccords, surtout lorsque le dessin change de direction ou rejoint une bordure. [Source · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "Le métier comprend préparation et cuisson de l’argile, émaillage, taille précise à la main et assemblage. L’artisan considère chaque pièce comme un élément d’un système. Un léger écart peut modifier les raccords, surtout lorsque le dessin change de direction ou rejoint une bordure. [Musée d’ethnographie - histoire et techniques du zellige marocain](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -408224,7 +408236,7 @@
       },
       {
         "type": "paragraph",
-        "text": "L’exposition 2026 du Musée d’ethnographie consacrée au zellige marocain situe ses débuts au Xe siècle à Fès, puis suit son évolution sous les Mérinides et les Saadiens. Ce récit institutionnel fournit un contexte, sans démontrer un inventeur unique ni dater l’origine de toutes les traditions de mosaïque apparentées. [Source · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "L’exposition 2026 du Musée d’ethnographie consacrée au zellige marocain situe ses débuts au Xe siècle à Fès, puis suit son évolution sous les Mérinides et les Saadiens. Ce récit institutionnel fournit un contexte, sans démontrer un inventeur unique ni dater l’origine de toutes les traditions de mosaïque apparentées. [Musée d’ethnographie - histoire et techniques du zellige marocain](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -408268,7 +408280,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Le Musée d’ethnographie présente couleur, forme géométrique et habileté artisanale comme des aspects indissociables du langage du zellige. Cette approche évite de réduire le métier aux seules mathématiques ou à une palette séparée de la fabrication et de la pose. [Source · www.neprajz.hu](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
+        "text": "Le Musée d’ethnographie présente couleur, forme géométrique et habileté artisanale comme des aspects indissociables du langage du zellige. Cette approche évite de réduire le métier aux seules mathématiques ou à une palette séparée de la fabrication et de la pose. [Musée d’ethnographie - histoire et techniques du zellige marocain](https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html)"
       },
       {
         "type": "paragraph",
@@ -408345,7 +408357,7 @@
     ],
     "sources": [
       {
-        "label": "Source · www.neprajz.hu",
+        "label": "Musée d’ethnographie - histoire et techniques du zellige marocain",
         "url": "https://www.neprajz.hu/en/kiallitasok/kamara/zellige-moroccos-historical-legacy-and-living-heritage.html"
       },
       {
@@ -409209,7 +409221,7 @@
     ],
     "sources": [
       {
-        "label": "وصف المرجع بالإنجليزية · Yale Avalon Project: the 1786 treaty, additional article and ratification history",
+        "label": "مشروع أفالون في جامعة ييل - نص معاهدة المغرب لعام 1786",
         "url": "https://avalon.law.yale.edu/18th_century/bar1786t.asp"
       },
       {
@@ -409435,7 +409447,7 @@
     ],
     "sources": [
       {
-        "label": "Referencia en inglés · Yale Avalon Project: the 1786 treaty, additional article and ratification history",
+        "label": "Proyecto Avalon de Yale - texto del tratado con Marruecos de 1786",
         "url": "https://avalon.law.yale.edu/18th_century/bar1786t.asp"
       },
       {
@@ -409661,7 +409673,7 @@
     ],
     "sources": [
       {
-        "label": "Référence en anglais · Yale Avalon Project: the 1786 treaty, additional article and ratification history",
+        "label": "Projet Avalon de Yale - texte du traité avec le Maroc de 1786",
         "url": "https://avalon.law.yale.edu/18th_century/bar1786t.asp"
       },
       {

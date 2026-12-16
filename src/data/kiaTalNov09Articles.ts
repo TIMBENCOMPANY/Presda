@@ -176,7 +176,7 @@ export const kiaTalNov09Articles: Article[] = [
     "faq": [
       {
         "question": "Why is November 9, 2026 significant for Mikhail Tal?",
-        "answer": "Tal was born in Riga on November 9, 1936, so November 9, 2026 marks the 90th anniversary of his birth."
+        "answer": "November 9, 2026 was the 90th anniversary of Tal’s birth in Riga on November 9, 1936."
       },
       {
         "question": "When did Tal become world chess champion?",

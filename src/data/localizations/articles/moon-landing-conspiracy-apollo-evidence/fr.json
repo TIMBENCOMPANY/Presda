@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-18",
     "terminologyChecked": true
   },
-  "title": "LA NASA A-T-ELLE VRAIMENT MARCHÉ SUR LA LUNE ? LA THÉORIE DU COMPLOT EXPLIQUÉE",
-  "seoTitle": "La NASA sur la Lune : les preuves d’Apollo expliquées",
+  "title": "Les preuves des alunissages du programme Apollo",
+  "seoTitle": "Les preuves des alunissages du programme Apollo",
   "description": "Drapeau, étoiles, ombres, radiations : examinez les théories du complot et les preuves des alunissages Apollo, des échantillons au suivi indépendant.",
   "excerpt": "Drapeau, étoiles, ombres, radiations : examinez les théories du complot et les preuves des alunissages Apollo, des échantillons au suivi indépendant.",
   "headlineHighlights": {
-    "red": "SUR LA LUNE ?",
-    "gold": "LA THÉORIE DU COMPLOT EXPLIQUÉE"
+    "red": "alunissages",
+    "gold": "Apollo"
   },
   "keywords": [
     "SUR LA LUNE ?",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-18",
-  "updatedAt": "2026-10-18",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/moon-hero.png",
     "alt": "Illustration artistique générée par IA montrant un astronaute de type Apollo, un drapeau et un module sous la Terre."

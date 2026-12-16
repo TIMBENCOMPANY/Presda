@@ -28125,7 +28125,7 @@ export const newsNov15Articles: Article[] = [
       },
       {
         "question": "Is only 15 percent of the artwork known?",
-        "answer": "The reported 15 percent refers to the area of a plot exceeding 5,000 square metres that has been excavated. It is not an estimate of the proportion of paintings recovered or a prediction of how many artworks remain underground."
+        "answer": "The 15% is the excavated share of a plot larger than 5,000 square metres. Excavating a further 15% of the plot would not necessarily uncover the same amount of painted wall."
       }
     ],
     "readingTime": "8 min read"
