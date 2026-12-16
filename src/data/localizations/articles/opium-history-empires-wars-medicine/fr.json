@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-15",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/opium-history-empires-wars-medicine.jpg",
     "alt": "Illustration assistée par IA de pavots dans un entrepôt portuaire historique imaginé",
@@ -75,7 +75,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’archéologie documente des usages sans révéler les sensations individuelles. Une étude publiée en 2022 dans Archaeometry a identifié des résidus d’opium dans des poteries de sépultures du Bronze récent à Tel Yehud, dans l’actuel Israël, datées du XIVe siècle avant notre ère. Ces traces et leur contexte ne donnent ni dose précise, ni rituel universel, ni accès à l’expérience des participants. [Source · cris.tau.ac.il](https://cris.tau.ac.il/en/publications/opium-trade-and-use-during-the-late-bronze-age-organic-residue-an-2/)"
+      "text": "L’archéologie documente des usages sans révéler les sensations individuelles. Une étude publiée en 2022 dans Archaeometry a identifié des résidus d’opium dans des poteries de sépultures du Bronze récent à Tel Yehud, dans l’actuel Israël, datées du XIVe siècle avant notre ère. Ces traces et leur contexte ne donnent ni dose précise, ni rituel universel, ni accès à l’expérience des participants. [Linares et al. · Résidus d’opium de l’âge du bronze récent](https://cris.tau.ac.il/en/publications/opium-trade-and-use-during-the-late-bronze-age-organic-residue-an-2/)"
     },
     {
       "type": "heading",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’isolement de la morphine au début du XIXe siècle a permis d’étudier un principe actif défini plutôt qu’un mélange variable. L’injection hypodermique et l’industrie pharmaceutique ont ensuite transformé les pratiques. La National Library of Medicine américaine documente l’opium et la morphine dans des remèdes du XIXe siècle, parfois destinés aux enfants. Ces publicités témoignent d’un commerce, pas de sa sécurité. Les opioïdes conservent des indications médicales qui exigent une évaluation clinique. [Bibliothèque nationale de médecine des États-Unis - histoire médicale de l’opium](https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html) [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/)"
+      "text": "L’isolement de la morphine au début du XIXe siècle a permis d’étudier un principe actif défini plutôt qu’un mélange variable. L’injection hypodermique et l’industrie pharmaceutique ont ensuite transformé les pratiques. La National Library of Medicine américaine documente l’opium et la morphine dans des remèdes du XIXe siècle, parfois destinés aux enfants. Ces publicités témoignent d’un commerce, pas de sa sécurité. Les opioïdes conservent des indications médicales qui exigent une évaluation clinique. [Bibliothèque nationale de médecine des États-Unis - histoire médicale de l’opium](https://www.nlm.nih.gov/exhibition/pickyourpoison/exhibition-opium.html) [OMS · Surdose d’opioïdes](https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/)"
     },
     {
       "type": "heading",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La commission de Shanghai de 1909 et la convention internationale de La Haye de 1912 ont jalonné le contrôle international des drogues. Cette convention n’a pas supprimé instantanément l’offre ou la dépendance. L’OMS souligne à la fois l’accès à un traitement adapté de la douleur et les risques de surdose, notamment la dépression respiratoire. Les troubles liés à l’usage de substances appellent des soins fondés sur les preuves, sans jugement moral. Valeur médicale et précautions restent indissociables. [Source · www.who.int](https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/) [Source · unodc.org](https://unodc.org/documents/data-and-analysis/Studies/100_Years_of_Drug_Control.pdf)"
+      "text": "La commission de Shanghai de 1909 et la convention internationale de La Haye de 1912 ont jalonné le contrôle international des drogues. Cette convention n’a pas supprimé instantanément l’offre ou la dépendance. L’OMS souligne à la fois l’accès à un traitement adapté de la douleur et les risques de surdose, notamment la dépression respiratoire. Les troubles liés à l’usage de substances appellent des soins fondés sur les preuves, sans jugement moral. Valeur médicale et précautions restent indissociables. [OMS · Surdose d’opioïdes](https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/) [ONUDC · Un siècle de contrôle international des drogues](https://unodc.org/documents/data-and-analysis/Studies/100_Years_of_Drug_Control.pdf)"
     },
     {
       "type": "paragraph",
@@ -124,7 +124,7 @@
       "url": "https://www.dea.gov/sites/default/files/2025-01/Narcotics-Drug-Fact-Sheet.pdf"
     },
     {
-      "label": "Source · cris.tau.ac.il",
+      "label": "Linares et al. · Résidus d’opium de l’âge du bronze récent",
       "url": "https://cris.tau.ac.il/en/publications/opium-trade-and-use-during-the-late-bronze-age-organic-residue-an-2/"
     },
     {
@@ -136,11 +136,11 @@
       "url": "https://www.nam.ac.uk/explore/second-china-war"
     },
     {
-      "label": "Source · www.who.int",
+      "label": "OMS · Surdose d’opioïdes",
       "url": "https://www.who.int/news-room/fact-sheets/detail/opioid-overdose/"
     },
     {
-      "label": "Source · unodc.org",
+      "label": "ONUDC · Un siècle de contrôle international des drogues",
       "url": "https://unodc.org/documents/data-and-analysis/Studies/100_Years_of_Drug_Control.pdf"
     }
   ],
