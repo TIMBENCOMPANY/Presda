@@ -20,7 +20,7 @@ export const koreaArticle: Article = {
       "Korean history is a story of changing kingdoms, dynasties and regional societies, not one state with today's borders stretching unchanged into antiquity. Gojoseon, Goguryeo, Baekje, Silla, Balhae, Goryeo and Joseon governed different territories and interacted with China, Japan, the steppe and neighboring peoples in different ways. Modern North and South Korea emerged only after the twentieth-century division of the peninsula. The older kingdoms belong to the shared history of the Korean peninsula and adjacent regions, not to a simple modern national map.",
       "The supplied image is an editorial reconstruction. Its modern South Korean flags are visual references for contemporary audiences and should not be read as flags used by ancient Korean kingdoms.",
       "## GOJOSEON AND THE EARLIEST STATES",
-      "Korean historical tradition places Gojoseon among the earliest polities of the peninsula and the Liaodong region. The foundation story associated with Dangun combines myth, political memory and later written compilation. Archaeology shows the growth of fortified settlements, bronze-working communities and agricultural societies, but it cannot verify every detail of the legendary chronology. Gojoseon developed in a regional world that included steppe routes, northern China and communities across the peninsula.",
+      "Korean accounts of the founding of Gojoseon differ even on who belonged to Dangun’s family. In the Samguk Yusa, his mother marries into the lineage of Hwanung. In the Jewang Ungi, she already belongs to that line. Reading the two versions together shows how storytellers explained royal descent. They cannot establish the exact date a kingdom began. [Encyclopedia of Korean Culture, variants of the Dangun myth](https://encykorea.aks.ac.kr/Article/E0013553)",
       "The [Han dynasty](/articles/han-dynasty-china-silk-road-history-legacy/) established commanderies in parts of the northern peninsula after defeating Wiman Joseon in 108 BCE. Lelang and other commanderies became centers of trade and administration, while local societies retained their own rulers and institutions. The presence of Chinese commanderies did not make the entire peninsula Chinese, and their geography and longevity remain subjects of historical debate. [Korean History: Gojoseon and early polities](https://contents.history.go.kr/mobile/kh/main.do)",
       "## THE THREE KINGDOMS",
       "Between the first centuries BCE and the seventh century CE, Goguryeo, Baekje and Silla developed into powerful kingdoms. Gaya confederacies in the Nakdong basin added another important political and cultural zone. The Three Kingdoms competed for river valleys, ports, agricultural land and strategic fortresses. Their rulers adopted Buddhism, Chinese writing and administrative practices while adapting them to local court traditions and languages.",
@@ -71,12 +71,30 @@ export const koreaArticle: Article = {
     ],
   quote: "> Korea's history is a succession of kingdoms and dynasties shaped by regional exchange, military competition and distinctive institutions, not a single unchanged state.",
   references: [
-    { name: "Korean History: A History of Korea, Understanding Korea Series", url: "https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf" },
-    { name: "Korean Cultural Heritage Administration: Samguk Yusa", url: "https://english.cha.go.kr/chaen/search/selectGeneralSearchDetail.do?canAsset=&canceled=&ccebAsno=03060300&ccebCtcd=&ccebKdcd=11&ccebPcd1=&enCcebAsdt=&endNum=&mn=EN_02_02&pageIndex=32&region=&sCcebCtcd=&sCcebKdcd=&searchWrd=&stCcebAsdt=&startNum=" },
-    { name: "Korean History: Three Kingdoms and Goryeo", url: "https://contents.history.go.kr/mobile/kh/main.do" },
-    { name: "UNESCO: Tripitaka Koreana woodblocks", url: "https://whc.unesco.org/en/list/737/" },
-    { name: "Encyclopaedia Britannica: Korea", url: "https://www.britannica.com/place/Korea" },
-    { name: "Encyclopaedia Britannica: Joseon dynasty", url: "https://www.britannica.com/topic/Choson-dynasty" }
+    {
+      "name": "Korean History: A History of Korea, Understanding Korea Series",
+      "url": "https://contents.history.go.kr/resources/common/pdf/A%20History%20of%20Korea_The%20Understanding%20Korea%20Series.pdf"
+    },
+    {
+      "url": "https://encykorea.aks.ac.kr/Article/E0013553",
+      "name": "Encyclopedia of Korean Culture, variants of the Dangun myth"
+    },
+    {
+      "name": "Korean History: Three Kingdoms and Goryeo",
+      "url": "https://contents.history.go.kr/mobile/kh/main.do"
+    },
+    {
+      "name": "UNESCO: Tripitaka Koreana woodblocks",
+      "url": "https://whc.unesco.org/en/list/737/"
+    },
+    {
+      "name": "Encyclopaedia Britannica: Korea",
+      "url": "https://www.britannica.com/place/Korea"
+    },
+    {
+      "name": "Encyclopaedia Britannica: Joseon dynasty",
+      "url": "https://www.britannica.com/topic/Choson-dynasty"
+    }
   ],
   tags: ["Korean history", "Goguryeo", "Baekje", "Silla", "Goryeo", "Joseon", "King Sejong", "Hangul", "Yi Sun-sin", "East Asian history", "History"],
   readingTime: "18 min read",

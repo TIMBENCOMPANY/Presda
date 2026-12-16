@@ -9,7 +9,7 @@ export const newton2026Article: Article = {
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-19",
-  "lastUpdated": "2026-10-19",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
@@ -33,7 +33,7 @@ export const newton2026Article: Article = {
     "He entered Trinity College in 1661. University teaching still drew heavily on older philosophical traditions, but Newton explored newer mathematics and natural philosophy through private study. His education was not a sudden revelation. Reading, notebooks, calculation and experimentation supplied the groundwork. When plague disrupted Cambridge in the mid-1660s, time away from the university became part of a productive period of investigation. Later summaries compress this development into a miraculous year; the surviving papers instead reveal ideas taking shape through sustained work.",
     "## Calculus: a language for change",
     "Newton’s mathematics addressed quantities that vary continuously. Speed describes how position changes; acceleration describes how velocity changes. Differentiation provides a way to investigate such rates, while integration concerns accumulated quantities. The connection between these operations became central to calculus. Newton developed his method of fluxions in the 1660s, although his publication history was slow and complicated. The surviving mathematical manuscripts show a process of development rather than a finished textbook appearing all at once. [Newton Project manuscripts](https://newtonproject.ox.ac.uk/texts/introduction)",
-    "Gottfried Wilhelm Leibniz developed calculus independently and published before Newton’s full account appeared. His notation became especially influential. Their followers’ dispute about priority grew into accusations and institutional conflict. Modern historical credit belongs to both, with recognition of earlier mathematicians whose work made their advances possible. The episode illustrates a distinction still relevant in science: discovery, communication, publication and notation are related achievements, but they are not identical. [Oxford scholarship on the calculus controversy](https://fileserver-az.core.ac.uk/download/pdf/187993169.pdf)",
+    "Who developed a method first, and who put it into print? The dispute between Newton and Gottfried Wilhelm Leibniz turned in part on that distinction. Leibniz published his method of differentiation in 1684. In 1686 his paper on integration introduced the ∫ sign to readers in print. Neither publication date tells us when Newton first worked out his own methods in private. [University of St Andrews, Leibniz and the calculus dispute](https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/)",
     "## What Newton’s three laws actually explain",
     "The first law identifies inertia: in an inertial reference frame, a body maintains rest or constant straight-line velocity unless a net external force changes that state. Motion itself does not need a continuous push. Everyday objects slow because friction and other interactions act on them. The second law relates net force to the rate of change of momentum. For constant mass, its familiar form is F = ma. The third law states that interacting bodies exert equal and opposite forces on one another. Those forces act on different bodies, so they do not simply cancel each body’s motion. [NASA: laws of motion](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/newtons-laws-of-motion/)",
     "These principles replace vague explanations with relationships that can be tested. A rocket accelerates as it expels material; a turning object requires an acceleration even if its speed remains constant. The laws work together with descriptions of particular forces and initial conditions. They do not, by themselves, specify every force in nature. Their extraordinary usefulness lies in providing a coherent structure for asking what changes, what remains conserved and what observations a proposed explanation must reproduce.",
@@ -68,8 +68,8 @@ export const newton2026Article: Article = {
       "url": "https://newtonproject.ox.ac.uk/texts/introduction"
     },
     {
-      "name": "Oxford scholarship on the calculus controversy",
-      "url": "https://fileserver-az.core.ac.uk/download/pdf/187993169.pdf"
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "name": "University of St Andrews, Leibniz and the calculus dispute"
     },
     {
       "name": "NASA: laws of motion",

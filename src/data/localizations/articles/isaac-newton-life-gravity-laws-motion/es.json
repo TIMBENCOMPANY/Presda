@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Gottfried Wilhelm Leibniz desarrolló el cálculo independientemente y publicó antes de que apareciera la exposición completa de Newton. Su notación fue especialmente influyente. La disputa de prioridad entre sus seguidores se convirtió en acusaciones y conflictos institucionales. El reconocimiento histórico corresponde a ambos, junto con sus predecesores. Descubrimiento, comunicación, publicación y notación son logros relacionados, pero diferentes: una distinción todavía importante para la ciencia. [Oxford · Controversia sobre el cálculo infinitesimal](https://fileserver-az.core.ac.uk/download/pdf/187993169.pdf)"
+      "text": "¿Quién ideó primero un método y quién lo publicó antes? Esa distinción ayuda a entender la polémica entre Newton y Gottfried Wilhelm Leibniz. En 1684 Leibniz publicó su método de cálculo diferencial. En 1686 apareció por primera vez en letra impresa el signo ∫, en su artículo sobre integración. Ninguna de esas fechas indica cuándo desarrolló Newton sus propios métodos en privado. [Universidad de St Andrews, Leibniz y la disputa sobre el cálculo](https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/)"
     },
     {
       "type": "heading",
@@ -166,8 +166,8 @@
       "url": "https://newtonproject.ox.ac.uk/texts/introduction"
     },
     {
-      "label": "Oxford · Controversia sobre el cálculo infinitesimal",
-      "url": "https://fileserver-az.core.ac.uk/download/pdf/187993169.pdf"
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "label": "Universidad de St Andrews, Leibniz y la disputa sobre el cálculo"
     },
     {
       "label": "NASA · Leyes del movimiento",

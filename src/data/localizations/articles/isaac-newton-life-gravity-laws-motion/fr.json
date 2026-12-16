@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Gottfried Wilhelm Leibniz développa indépendamment le calcul infinitésimal et publia avant la présentation complète de Newton. Sa notation exerça une influence particulière. La querelle de priorité entre leurs partisans entraîna accusations et conflits institutionnels. L’histoire reconnaît aujourd’hui les deux contributions, ainsi que celles des prédécesseurs qui les rendirent possibles. Découverte, communication, publication et notation sont des accomplissements liés, mais distincts : une différence toujours pertinente dans les sciences. [Oxford · Controverse sur le calcul infinitésimal](https://fileserver-az.core.ac.uk/download/pdf/187993169.pdf)"
+      "text": "Qui a mis au point une méthode en premier et qui l’a publiée en premier ? Cette distinction éclaire la querelle entre Newton et Gottfried Wilhelm Leibniz. En 1684, Leibniz publie sa méthode de calcul différentiel. En 1686, le signe ∫ apparaît pour la première fois dans un texte imprimé, son article sur le calcul intégral. Ces deux dates ne disent pas quand Newton a élaboré ses propres méthodes dans ses carnets. [Université de St Andrews, Leibniz et la querelle du calcul infinitésimal](https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/)"
     },
     {
       "type": "heading",
@@ -166,8 +166,8 @@
       "url": "https://newtonproject.ox.ac.uk/texts/introduction"
     },
     {
-      "label": "Oxford · Controverse sur le calcul infinitésimal",
-      "url": "https://fileserver-az.core.ac.uk/download/pdf/187993169.pdf"
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "label": "Université de St Andrews, Leibniz et la querelle du calcul infinitésimal"
     },
     {
       "label": "NASA · Lois du mouvement",
