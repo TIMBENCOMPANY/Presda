@@ -21,7 +21,7 @@ export const humanSources = {
   denisovan2026: { name: "Nature (September 2026): Denisovan remains from Southwest China", url: "https://www.nature.com/articles/s41586-026-10976-9" },
   papua: { name: "Cell (2019): multiple Denisovan ancestries in Papuans", url: "https://doi.org/10.1016/j.cell.2019.02.035" },
   altitude: { name: "Nature (2014): Denisovan-like DNA and Tibetan altitude adaptation", url: "https://www.nature.com/articles/nature13408" },
-  hybrid: { name: "Nature (2018): a Neanderthal mother and Denisovan father", url: "https://www.eva.mpg.de/documents/Nature/Slon_The-genome_Nature_2018_2634311.pdf" },
+  hybrid: { name: "Nature (2018): a Neanderthal mother and Denisovan father", url: "https://pubmed.ncbi.nlm.nih.gov/30135579/" },
   flores: { name: "Smithsonian: Homo floresiensis", url: "https://humanorigins.si.edu/evidence/human-fossils/species/homo-floresiensis" },
   floresDates: { name: "Nature (2016): revised Liang Bua chronology", url: "https://www.nature.com/articles/nature17179" },
   flores2024: { name: "Nature Communications (2024): small-bodied hominins at Mata Menge", url: "https://www.nature.com/articles/s41467-024-50649-7" },

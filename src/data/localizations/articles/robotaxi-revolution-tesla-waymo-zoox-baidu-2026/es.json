@@ -72,7 +72,7 @@
     },
     {
       "type": "paragraph",
-      "text": "[El directorio actual de Waymo incluye 15 mercados estadounidenses](https://waymo.com/updates/), entre ellos la bahía de San Francisco, Phoenix, Los Ángeles y sus nuevos servicios en Texas y Florida. Austin y Atlanta usan Uber. [Las Vegas recibió a sus primeros pasajeros públicos el 14 de septiembre](https://blog.waymo.com/blog/2026/09/ride-in-las-vegas/), inicialmente desde una lista de interesados. El acceso depende de los límites del servicio y la fase de admisión. Los anuncios de Londres y Tokio no equivalen a servicios estadounidenses abiertos."
+      "text": "[El directorio actual de Waymo incluye 15 mercados estadounidenses](https://waymo.com/updates/), entre ellos la bahía de San Francisco, Phoenix, Los Ángeles y sus nuevos servicios en Texas y Florida. Austin y Atlanta usan Uber. [Las Vegas recibió a sus primeros pasajeros públicos el 14 de septiembre](https://waymo.com/blog/2026/09/ride-in-las-vegas/), inicialmente desde una lista de interesados. El acceso depende de los límites del servicio y la fase de admisión. Los anuncios de Londres y Tokio no equivalen a servicios estadounidenses abiertos."
     },
     {
       "type": "paragraph",
@@ -205,8 +205,8 @@
       "url": "https://www.waymo.com/blog/2026/02/dallas-houston-san-antonio-orlando/"
     },
     {
-      "label": "Waymo, September 14, 2026: first public riders in Las Vegas",
-      "url": "https://blog.waymo.com/blog/2026/09/ride-in-las-vegas/"
+      "label": "Waymo, 14 de septiembre de 2026, primeros pasajeros en Las Vegas",
+      "url": "https://waymo.com/blog/2026/09/ride-in-las-vegas/"
     },
     {
       "label": "Waymo: cameras, lidar, radar and computing",
