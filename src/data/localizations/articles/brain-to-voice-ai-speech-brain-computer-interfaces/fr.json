@@ -9,14 +9,14 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "DU CERVEAU À LA VOIX : COMMENT L’IA REDONNE LA PAROLE",
-  "excerpt": "Les implants cérébraux et l’IA transforment des tentatives de parole en mots et en sons. La recherche passe des phrases différées aux voix personnelles, aux gestes expressifs et à la communication quotidienne, avec des limites essentielles.",
+  "title": "Comment deux implants cérébraux expérimentaux ont transformé des tentatives de parole en sons",
+  "excerpt": "Deux études ont testé la synthèse vocale auprès d’une personne chacune. Qu’entendaient les auditeurs, avec quel délai et quelles limites ?",
   "headlineHighlights": {
-    "red": "DU CERVEAU À LA VOIX",
-    "gold": "REDONNE LA PAROLE"
+    "red": "implants cérébraux",
+    "gold": "parole"
   },
-  "seoTitle": "Du cerveau à la voix : implants, IA et retour de la parole",
-  "description": "Comment fonctionnent les interfaces cerveau-ordinateur de parole ? Études de 2025 et 2026, performances réelles, voix personnelles, vie privée et limites cliniques.",
+  "seoTitle": "Comment deux implants cérébraux expérimentaux ont transformé des tentatives de parole en sons",
+  "description": "Deux études ont testé la synthèse vocale auprès d’une personne chacune. Qu’entendaient les auditeurs, avec quel délai et quelles limites ?",
   "keywords": [
     "interface cerveau ordinateur parole",
     "implant cérébral voix IA",
@@ -24,11 +24,11 @@
     "SLA parole intelligence artificielle",
     "vie privée données neuronales"
   ],
-  "searchIntent": "Comprendre le fonctionnement des implants de parole et leurs performances documentées, distinguer décodage de parole et lecture des pensées, évaluer les limites cliniques.",
+  "searchIntent": "Deux études ont testé la synthèse vocale auprès d’une personne chacune. Qu’entendaient les auditeurs, avec quel délai et quelles limites ?",
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-19",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/brain-to-speech-voice-ai-computer-science-future-technology.png",
     "alt": "Illustration conceptuelle d’une personne en fauteuil près d’un écran montrant signaux neuronaux, décodage par IA et voix synthétique ; ce n’est pas une photo de dispositif clinique"
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Une conversation est plus qu’une suite de mots corrects. C’est pouvoir répondre avant que le sujet change, interrompre par une question, rassurer avec une voix familière ou terminer une plaisanterie au bon moment. Lorsque la paralysie prive de parole, ce rythme peut disparaître alors que l’envie de communiquer reste intacte."
+      "text": "En 2025, deux équipes ont publié leurs travaux sur la conversion en voix audible de signaux cérébraux enregistrés lors de tentatives de parole. Chaque étude portait sur une seule personne. On ignore dans quelle mesure d’autres personnes obtiendraient les mêmes résultats. [Littlejohn et coll., synthèse de la parole en continu](https://www.nature.com/articles/s41593-025-01905-6) [Wairagkar et ses collègues, Nature (2025) : synthèse vocale instantanée, un participant](https://www.nature.com/articles/s41586-025-09127-3)"
     },
     {
       "type": "paragraph",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Données vérifiées jusqu’au 19 septembre 2026. Cet article explique des recherches publiées, pas un traitement accessible à tous. L’image principale est une illustration conceptuelle, pas une photographie clinique ni une représentation du matériel utilisé dans les études."
+      "text": "L’illustration propose une représentation libre de l’interface vocale. Le matériel représenté est imaginaire."
     },
     {
       "type": "heading",

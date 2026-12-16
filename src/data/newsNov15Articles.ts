@@ -2968,23 +2968,23 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "740",
     "slug": "morocco-accuray-helix-first-cancer-patients-temara",
-    "title": "Morocco Becomes the First Country to Treat Cancer Patients with Accuray Helix",
-    "seoTitle": "Morocco Treats the World’s First Accuray Helix Patients",
+    "title": "Accuray reports first Helix radiotherapy treatments in Témara, Morocco",
+    "seoTitle": "Accuray reports first Helix radiotherapy treatments in Témara, Morocco",
     "seoTitleAbsolute": true,
     "metaDescription": "Accuray confirms Helix’s first patients in Témara. How CT-guided helical radiotherapy works, the two-minute claim, evidence limits and IARC cancer data.",
     "excerpt": "Accuray confirms Helix’s first patients in Témara. How CT-guided helical radiotherapy works, the two-minute claim, evidence limits and IARC cancer data.",
     "category": "Science",
     "schemaType": "NewsArticle",
     "date": "2026-12-07",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg",
     "coverAlt": "AI-generated illustration of an Accuray Helix radiotherapy system and clinician with a Moroccan flag",
     "headlineHighlights": {
-      "red": "Morocco",
-      "gold": "Accuray Helix"
+      "red": "Helix",
+      "gold": "Témara"
     },
     "tags": [
       "Accuray Helix",
@@ -13668,15 +13668,15 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "642",
     "slug": "neuralink-link-pivotal-trial-approval",
-    "title": "Neuralink Announces FDA Clearance for LINK Pivotal Brain-Implant Trial",
-    "seoTitle": "Neuralink’s LINK Pivotal Trial: What FDA Clearance Means",
+    "title": "Neuralink says FDA authorized LINK brain implant study for people with ALS",
+    "seoTitle": "Neuralink says FDA authorized LINK brain implant study for people with ALS",
     "seoTitleAbsolute": true,
     "metaDescription": "Neuralink announced permission for its LINK trial on November 25, 2026. Explore the ALS study, brain-interface science and limits of the approval.",
     "excerpt": "Neuralink announced permission for its LINK trial on November 25, 2026. Explore the ALS study, brain-interface science and limits of the approval.",
     "category": "Science",
     "schemaType": "NewsArticle",
     "date": "2026-11-28",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -13684,7 +13684,7 @@ export const newsNov15Articles: Article[] = [
     "coverAlt": "AI editorial illustration of Elon Musk beside a conceptual brain implant, not a surgical image",
     "headlineHighlights": {
       "red": "Neuralink",
-      "gold": "LINK"
+      "gold": "ALS"
     },
     "tags": [
       "Neuralink",
@@ -13693,7 +13693,7 @@ export const newsNov15Articles: Article[] = [
     ],
     "content": [
       "Neuralink announced on November 25, 2026 that the US Food and Drug Administration had authorized the launch of its LINK Pivotal Study. The proposed investigation concerns people with severe paralysis due to amyotrophic lateral sclerosis, or ALS. It is a step in clinical development, not approval to sell a brain implant as a routine treatment. [Neuralink, November 25, 2026: LINK pivotal study announcement](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)",
-      "The distinction is central to the story. For someone unable to operate an ordinary computer, reliable control of a cursor can mean communicating, studying or managing everyday tasks with less assistance. Whether an implanted system delivers that benefit safely and consistently is precisely what a clinical investigation must establish.",
+      "The FDA treats permission to investigate a device and permission to market it as separate decisions. To judge the benefit for daily life, look for results on whether participants can control a computer reliably outside a supervised demonstration. [FDA: investigational device exemption approval process](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process)",
       "## What Neuralink actually announced",
       "The company says LINK will assess safety and effectiveness, including digital-device control, functional outcomes and longer-term reliability across multiple clinical sites. It describes the study as the first US pivotal trial for an implantable brain-computer interface. That priority claim is the company’s description, not an independently established comparison of every competing protocol. [Neuralink, November 25, 2026: LINK pivotal study announcement](https://neuralink.com/updates/neuralink-receives-fda-approval-to-launch-link-pivotal-study/)",
       "[[MED28_642]]",

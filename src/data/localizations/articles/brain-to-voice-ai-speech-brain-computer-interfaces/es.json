@@ -9,14 +9,14 @@
     "reviewedAt": "2026-09-26",
     "terminologyChecked": true
   },
-  "title": "DEL CEREBRO A LA VOZ: CÓMO LA IA DEVUELVE EL HABLA A QUIENES NO PUEDEN HABLAR",
-  "excerpt": "Los implantes cerebrales y la IA pueden convertir los intentos de hablar en palabras y sonido. La ciencia avanza desde frases con retraso hacia voces propias, gestos expresivos y comunicación diaria, pero sus límites importan.",
+  "title": "Cómo dos implantes cerebrales experimentales convirtieron intentos de hablar en sonido",
+  "excerpt": "Dos estudios probaron la síntesis de voz con una persona cada uno. ¿Qué oían los oyentes, con qué demora y con qué limitaciones?",
   "headlineHighlights": {
-    "red": "DEL CEREBRO A LA VOZ",
-    "gold": "DEVUELVE EL HABLA"
+    "red": "implantes cerebrales",
+    "gold": "sonido"
   },
-  "seoTitle": "Del cerebro a la voz: cómo funcionan los implantes del habla",
-  "description": "Cómo las interfaces cerebro-ordenador restituyen una voz: estudios de 2025 y 2026, rendimiento real, habla personalizada, privacidad y límites clínicos.",
+  "seoTitle": "Cómo dos implantes cerebrales experimentales convirtieron intentos de hablar en sonido",
+  "description": "Dos estudios probaron la síntesis de voz con una persona cada uno. ¿Qué oían los oyentes, con qué demora y con qué limitaciones?",
   "keywords": [
     "interfaz cerebro ordenador habla",
     "implantes cerebrales voz",
@@ -25,11 +25,11 @@
     "descodificación del habla",
     "privacidad neuronal"
   ],
-  "searchIntent": "Comprender cómo los implantes y la IA convierten intentos de hablar en voz, qué demuestran los estudios y cuáles son sus límites clínicos, de precisión y privacidad.",
+  "searchIntent": "Dos estudios probaron la síntesis de voz con una persona cada uno. ¿Qué oían los oyentes, con qué demora y con qué limitaciones?",
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-19",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/brain-to-speech-voice-ai-computer-science-future-technology.png",
     "alt": "Ilustración conceptual de una persona en silla de ruedas junto a una pantalla que muestra señales neuronales, descodificación con IA y salida de voz; no es una fotografía de un dispositivo clínico"
@@ -37,7 +37,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Una conversación es más que una sucesión de palabras correctas. Es la posibilidad de responder antes de que cambie el tema, interrumpir con una pregunta, tranquilizar a alguien con una voz conocida o rematar un chiste en el momento preciso. Cuando una parálisis impide hablar, ese ritmo puede desaparecer aunque el deseo de comunicarse permanezca."
+      "text": "En dos estudios publicados en 2025, los investigadores convirtieron en voz audible las señales cerebrales registradas cuando alguien intentaba hablar. Cada equipo comunicó los resultados de una sola persona. Queda por determinar si otras personas lograrían resultados similares. [Littlejohn y colaboradores, síntesis continua del habla](https://www.nature.com/articles/s41593-025-01905-6) [Wairagkar y colaboradores, Nature (2025): síntesis instantánea de voz, un participante](https://www.nature.com/articles/s41586-025-09127-3)"
     },
     {
       "type": "paragraph",
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Evidencia comprobada hasta el 19 de septiembre de 2026. Este es un artículo de divulgación científica basado en investigaciones publicadas, no la presentación de un tratamiento disponible para todo el mundo. Imagen de cabecera: la ilustración proporcionada es conceptual, no una fotografía clínica ni una representación de los equipos utilizados en los estudios."
+      "text": "La ilustración recrea una interfaz de voz. El equipo que aparece en ella es imaginario."
     },
     {
       "type": "heading",

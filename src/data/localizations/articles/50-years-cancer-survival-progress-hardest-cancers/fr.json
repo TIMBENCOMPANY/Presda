@@ -9,9 +9,9 @@
     "reviewedAt": "2026-10-07",
     "terminologyChecked": true
   },
-  "title": "50 ANS FACE AU CANCER : LESQUELS AVONS-NOUS VRAIMENT APPRIS À VAINCRE ?",
+  "title": "Comment la survie après un cancer a évolué en 50 ans aux États-Unis",
   "excerpt": "Leucémies infantiles, pancréas, poumon : ce que les données comparables révèlent sur la survie, les traitements et les inégalités d’accès aux soins.",
-  "seoTitle": "Cancer : 50 ans de progrès, survie et limites de la guérison",
+  "seoTitle": "Comment la survie après un cancer a évolué en 50 ans aux États-Unis",
   "description": "Leucémies infantiles, pancréas, poumon : ce que les données comparables révèlent sur la survie, les traitements et les inégalités d’accès aux soins.",
   "keywords": [
     "Cancer : 50 ans de progrès, survie et limites de la guérison",
@@ -21,7 +21,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/cancer-research-conceptual-laboratory.png",
     "alt": "Illustration conceptuelle de laboratoire générée par IA avec ruban et formes moléculaires symboliques, sans photographie de cellules cancéreuses ni preuve thérapeutique"
@@ -29,11 +29,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Il y a un demi-siècle, un diagnostic de cancer laissait souvent moins de traitements et beaucoup moins de temps. Aujourd’hui, certains patients retrouvent des décennies de vie ordinaire après les soins. D’autres vivent longtemps avec une maladie autrefois rapidement évolutive. Mais face à un cancer du pancréas avancé ou à une tumeur cérébrale agressive, la révolution médicale peut encore sembler lointaine."
-    },
-    {
-      "type": "paragraph",
-      "text": "Quels cancers avons-nous réellement appris à vaincre ? Beaucoup de cancers du testicule, de lymphomes de Hodgkin et de leucémies infantiles peuvent être guéris. Plusieurs cancers fréquents ont nettement meilleur pronostic. D’autres restent très meurtriers. Le cancer désigne une famille de maladies, sans ligne d’arrivée commune. Une survie élevée ne signifie pas guérison pour tous, et un résultat de laboratoire ne constitue pas une victoire à l’échelle d’une population. [NCI PDQ : traitement du cancer testiculaire](https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq) [NCI PDQ : traitement du lymphome de Hodgkin](https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq) [NCI : cancers pédiatriques et suivi](https://www.cancer.gov/types/childhood-cancers)"
+      "text": "Aux États-Unis, la survie relative à cinq ans a atteint 70 % pour les cas diagnostiqués entre 2015 et 2021 dans les registres étudiés, tous cancers confondus. Deux personnes qui reçoivent leur diagnostic le même jour peuvent pourtant avoir des pronostics très différents selon le type de cancer et son étendue. [Société américaine du cancer, tableaux 7 et 8 du rapport 2026](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf) [NCI : pronostic, survie et rémission](https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis)"
     },
     {
       "type": "heading",
@@ -293,8 +289,8 @@
     }
   ],
   "headlineHighlights": {
-    "red": "50 ANS FACE AU CANCER",
-    "gold": "APPRIS À VAINCRE"
+    "red": "survie",
+    "gold": "50 ans"
   },
   "readingTimeMinutes": 8
 }

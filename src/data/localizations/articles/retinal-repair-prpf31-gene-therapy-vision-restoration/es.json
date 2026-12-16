@@ -9,9 +9,9 @@
     "reviewedAt": "2026-10-08",
     "terminologyChecked": true
   },
-  "title": "LOS CIENTÍFICOS PODRÍAN HABER ENCONTRADO CÓMO REPARAR OJOS DAÑADOS",
+  "title": "Una terapia génica experimental recupera funciones celulares en modelos de retinosis pigmentaria de tipo 11",
   "excerpt": "Un estudio de septiembre de 2026 corrigió defectos en modelos de retina derivados de pacientes. Una vía para RP11, sin demostrar visión humana recuperada.",
-  "seoTitle": "Reparación de la retina: qué consiguió la terapia PRPF31",
+  "seoTitle": "Una terapia génica experimental recupera funciones celulares en modelos de retinosis pigmentaria de tipo 11",
   "description": "Un estudio de septiembre de 2026 corrigió defectos en modelos de retina derivados de pacientes. Una vía para RP11, sin demostrar visión humana recuperada.",
   "keywords": [
     "Reparación de la retina: qué consiguió la terapia PRPF31",
@@ -23,7 +23,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-08",
-  "updatedAt": "2026-10-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/retinal-repair-eye-examination.png",
     "alt": "Ilustración conceptual de un ojo junto a un equipo de examen, sin representar el estudio ni a una persona tratada"
@@ -187,7 +187,7 @@
     }
   ],
   "headlineHighlights": {
-    "red": "REPARAR",
-    "gold": "OJOS DAÑADOS"
+    "red": "terapia génica",
+    "gold": "retinosis pigmentaria"
   }
 }

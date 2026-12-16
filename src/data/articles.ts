@@ -4072,24 +4072,24 @@ export const articles: Article[] = [
   {
     "id": "120",
     "slug": "possession-psychogenic-seizures-pnes-science",
-    "title": "POSSESSION OR PSYCHOGENIC SEIZURES: WHAT DOES SCIENCE REALLY SAY?",
-    "seoTitle": "Possession or Psychogenic Seizures? PNES, Epilepsy & Science",
+    "title": "How clinicians distinguish functional seizures from epilepsy",
+    "seoTitle": "How clinicians distinguish functional seizures from epilepsy",
     "metaDescription": "Explore functional seizures (PNES), epilepsy, dissociation and sleep paralysis: what EEG can test, why symptoms are real, and where scientific evidence stops.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "PSYCHOGENIC SEIZURES",
-      "gold": "SCIENCE REALLY SAY"
+      "red": "functional seizures",
+      "gold": "epilepsy"
     },
     "excerpt": "When an episode feels beyond someone’s control, the explanation matters. Explore cultural beliefs, involuntary seizures and what medical evidence can actually establish.",
     "category": "Science",
     "date": "2026-09-22",
-    "lastUpdated": "2026-09-22",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/possession-psychogenic-seizures-science.png",
     "coverAlt": "Conceptual illustration of a distressed person with family and a clinician beside brain-monitoring displays, not a documented medical case",
     "homepageImagePosition": "50% 50%",
     "content": [
-      "Across history, a sudden change in someone’s voice, movements or awareness has raised a frightening question: who, or what, is in control? Some communities have understood such experiences through spirits, ancestors, deities or demons. Others have looked to the body and mind. These traditions do not describe one uniform experience, and the word “possession” has never had one universal meaning.",
+      "Two seizures can look alike and have different causes. The American Academy of Neurology recommends asking both the person and witnesses what happened. Where feasible, clinicians can record typical episodes on video while measuring electrical activity in the brain. The recording lets them compare movements with the EEG at the same moment. [American Academy of Neurology: Functional seizures guideline, December 2025](https://www.neurology.org/doi/10.1212/WNL.0000000000214466)",
       "Today, some episodes described as possession can resemble functional seizures, also called psychogenic non-epileptic seizures or PNES, epilepsy, dissociation or other medical conditions. Resemblance is not diagnosis. Medicine must investigate the individual event rather than treating a cultural explanation as either proof of a disorder or evidence against one. [Bhavsar and colleagues: Dissociative trance and spirit possession, 2016](https://doi.org/10.1111/pcn.12425) [Bajestan and LaFrance: Clinical approaches to PNES](https://pmc.ncbi.nlm.nih.gov/articles/PMC6519589/)",
       "The central medical distinction is not between a real experience and an imaginary one. Functional seizures are real, involuntary events. Epileptic seizures are also involuntary, but their mechanism and treatment differ. Recognizing those differences can protect people from both untreated illness and the accusation that they are pretending. [Sheffield Teaching Hospitals: What are functional seizures?](https://www.sth.nhs.uk/find-hospitals-and-services/royal-hallamshire-hospital/a-z-hospital-services2/neurology-1/neurology-psychotherapy-service/what-are-functional-seizures-non-epileptic-seizures/) [NIH: Understanding epilepsy, February 2026](https://newsinhealth.nih.gov/2026/02/understanding-epilepsy)",
       "## POSSESSION THROUGH HISTORY: ONE WORD, MANY EXPERIENCES",
@@ -7938,18 +7938,18 @@ export const articles: Article[] = [
   {
     "id": "104",
     "slug": "brain-to-voice-ai-speech-brain-computer-interfaces",
-    "title": "BRAIN TO VOICE: HOW AI IS GIVING SPEECH BACK TO PEOPLE WHO CANNOT TALK",
-    "seoTitle": "Brain to Voice: How AI Speech Brain Implants Work",
-    "metaDescription": "How speech brain-computer interfaces restore a voice: verified 2025 and 2026 studies, real performance, personalized speech, privacy and clinical limits.",
+    "title": "How two experimental brain implants turned attempted speech into sound",
+    "seoTitle": "How two experimental brain implants turned attempted speech into sound",
+    "metaDescription": "Two studies tested voice synthesis in one participant each. What did listeners hear, how quickly did speech emerge and what remains uncertain?",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "BRAIN TO VOICE",
-      "gold": "SPEECH BACK"
+      "red": "brain implants",
+      "gold": "attempted speech"
     },
-    "excerpt": "Brain implants and AI can turn attempted speech into words and sound. The science is advancing from delayed sentences toward personal voices, expressive gestures and daily communication, but the limits matter.",
+    "excerpt": "Two studies tested voice synthesis in one participant each. What did listeners hear, how quickly did speech emerge and what remains uncertain?",
     "category": "Science",
     "date": "2026-09-19",
-    "lastUpdated": "2026-09-19",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/brain-to-speech-voice-ai-computer-science-future-technology.png",
     "coverAlt": "Conceptual illustration of a wheelchair user beside a brain-to-speech display showing neural signals, AI decoding and voice output; not a photograph of a clinical device",
@@ -7964,10 +7964,10 @@ export const articles: Article[] = [
       "Neural privacy"
     ],
     "content": [
-      "A conversation is more than a sequence of correct words. It is the chance to answer before the subject changes, interrupt with a question, reassure someone in a familiar voice or finish a joke at the right moment. When paralysis takes away speech, that timing can disappear even while the wish to communicate remains.",
+      "In two studies published in 2025, researchers converted brain signals recorded during attempts to speak into audible speech. Each team reported results for a single participant. The studies show what those individuals could do with their systems, leaving open how well the results would transfer to someone else. [Littlejohn et al., Nature Neuroscience (2025): streaming brain-to-voice, one participant](https://www.nature.com/articles/s41593-025-01905-6) [Wairagkar et al., Nature (2025): instantaneous voice synthesis, one participant](https://www.nature.com/articles/s41586-025-09127-3)",
       "Speech brain-computer interfaces, or speech BCIs, create an alternative route from brain activity to communication. Implanted electrodes record signals associated with trying to speak. Trained AI models translate those signals into text or synthetic sound. The speaker does not have to produce intelligible speech for the computer to find useful information.",
       "The major brain-to-voice studies published in 2025 brought this route closer to a flowing conversation. Research published in 2026 added important evidence about home use and combining speech with gestures. These are experimental systems tested in small numbers of people. They do not freely read thoughts, recover every private mental experience or cure the disease that caused speech loss.",
-      "Evidence checked through September 19, 2026. This is a scientific explainer based on published research, not a report of a treatment available to everyone. Hero image: the supplied artwork is a conceptual illustration, not a clinical photograph or a depiction of the equipment used in the studies.",
+      "The illustration imagines a speech interface. The equipment shown is a conceptual rendering.",
       "## HOW SPEECH IS ENCODED IN THE BRAIN",
       "Speaking starts before the mouth moves. Brain networks help select meaning, assemble words, arrange their sounds and prepare the movements that will produce them. Motor regions coordinate the lips, tongue, jaw and larynx, while sensory systems help monitor the result. A word is not stored as a neat audio file waiting for an electrode to download.",
       "In a 2024 study involving five people, researchers recorded individual neurons during speech and found activity related to different linguistic units, including speech sounds and parts of words. This illustrates why decoding requires patterns across neurons and time, rather than a simple dictionary of one neuron per word. The findings also concern a particular recorded region and task, not a complete map of language. [NIH explanation of the 2024 study](https://www.nih.gov/news-events/nih-research-matters/how-brain-produces-speech).",
@@ -10545,24 +10545,24 @@ export const articles: Article[] = [
   {
     "id": "093",
     "slug": "endless-scrolling-phone-attention-sleep-science",
-    "title": "YOUR PHONE IS STEALING YOUR ATTENTION: THE SCIENCE OF ENDLESS SCROLLING",
-    "seoTitle": "Endless Scrolling: How Your Phone Affects Attention and Sleep",
+    "title": "Endless scrolling and attention: what short-video studies found",
+    "seoTitle": "Endless scrolling and attention: what short-video studies found",
     "metaDescription": "Explore the science of endless scrolling, dopamine, attention, sleep and mood, and what screen-time experiments reveal about taking back your attention.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "YOUR PHONE",
-      "gold": "ENDLESS SCROLLING"
+      "red": "scrolling",
+      "gold": "attention"
     },
     "excerpt": "One notification becomes an hour. Discover what research reveals about scrolling, sleep, attention and relationships, and try seven days of more intentional phone use.",
     "category": "Science",
     "date": "2026-09-16",
-    "lastUpdated": "2026-09-16",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/endless-scrolling-family-phone-addiction.webp",
     "coverAlt": "Editorial illustration of a family sitting together while separately absorbed in phones and a tablet",
     "homepageImagePosition": "50% 0%",
     "content": [
-      "You check one notification before bed. One video becomes twenty. Suddenly an hour is gone. The room is quiet, tomorrow’s alarm has not moved, and the phone is still offering something new.",
+      "A review of 71 studies involving 98,299 people found that heavier use of short videos was associated with poorer attention. The correlation for attention was −0.38. That number describes the direction and strength of a relationship. It cannot tell you how many minutes of concentration you might lose after watching a feed. [Feeds, feelings, and focus: short-form video research synthesis](https://pubmed.ncbi.nlm.nih.gov/41231585/)",
       "Endless scrolling can feel like a small failure of willpower. A more useful explanation starts with the interaction between a person and a design: a feed without an obvious ending, content of unpredictable interest, familiar checking habits and a device that follows us into almost every setting. Attention becomes available to the next interruption before we have decided where to put it.",
       "But the science does not support the idea that smartphones are permanently destroying everyone’s brain. Research distinguishes immediate distraction, patterns associated with poorer sleep or mood, and effects demonstrated in experiments. Those are different kinds of evidence. Understanding the differences makes it easier to change what is actually getting in the way.",
       "*Image note: the hero is an editorial illustration of a family using screens, not a clinical assessment or evidence that the people depicted have an addiction.*",
@@ -17124,31 +17124,28 @@ export const articles: Article[] = [
   {
     id: "070",
     slug: "designer-babies-ivf-embryo-selection-genetics",
-    title: "DESIGNER BABIES: CAN PARENTS REALLY CHOOSE THEIR FUTURE CHILD?",
-    seoTitle: "Designer Babies: Can Parents Really Choose Their Future Child?",
+    title: "What embryo testing can tell families during IVF",
+    seoTitle: "What embryo testing can tell families during IVF",
     metaDescription:
-      "IVF can already help select embryos based on some genetic information. But can parents choose sex, health, height or intelligence? Discover what science really allows.",
+      "Testing for an inherited variant, counting chromosomes and estimating future disease risk answer different questions. Here is how to read those distinctions.",
     headlineHighlights: {
-      red: "DESIGNER BABIES",
-      gold: "CHOOSE THEIR FUTURE CHILD"
+      "red": "embryo testing",
+      "gold": "IVF"
     },
     excerpt:
-      "IVF can already allow doctors to test embryos for certain genetic conditions before pregnancy. But as embryo screening becomes more powerful, how much should parents be allowed to choose?",
+      "Testing for an inherited variant, counting chromosomes and estimating future disease risk answer different questions. Here is how to read those distinctions.",
     category: "Science",
     date: "2026-09-14",
-    lastUpdated: "2026-09-20",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/designer-babies-ivf-embryo-selection-genetics.png",
     coverAlt:
       "A fertility scientist examines an embryo alongside genetic and chromosome imagery in a modern IVF laboratory.",
     homepageImagePosition: "50% 50%",
     content: [
-      "Inside a modern IVF laboratory, several embryos may exist outside the body during one treatment cycle. They are tiny clusters of cells, not miniature babies, but they already carry genetic information from two future parents.",
-      "Doctors can sometimes test a few cells from an embryo before deciding which embryo to transfer. That can help families avoid certain serious inherited diseases.",
-      "It also creates one of the most difficult questions in modern medicine: if science can tell parents something about embryos before pregnancy begins, what should they be allowed to do with that information?",
-      "The question usually begins with disease prevention. It quickly moves toward more controversial territory: sex selection, complex disease risk, height, intelligence, appearance and even gene editing.",
-      "When does preventing disease become designing a child?",
-      "The first answer is clarity. IVF is not the same as embryo screening. Screening is not the same as embryo selection. Selection is not the same as gene editing. Confusing those steps is how science-fiction headlines turn into public misunderstanding.",
+      "When a family knows which variant in a single gene causes an inherited condition, a test called PGT-M may help determine whether an embryo carries that variant. The result addresses a specific question about that family’s history. It cannot predict the child’s overall health. [ASRM (2023): Indications and management of PGT-M](https://www.asrm.org/practice-guidance/practice-committee-documents/indications-and-management-of-preimplantation-genetic-testing-for-monogenic-conditions-a-committee-opinion-2023/)",
+      "PGT-A screens for an unusual number of chromosomes. The American Society for Reproductive Medicine says the benefit of offering it routinely to everyone undergoing IVF remains unproven. [ASRM (2024): PGT-A evidence and limitations](https://www.asrm.org/practice-guidance/practice-committee-documents/the-use-of-preimplantation-genetic-testing-for-aneuploidy-a-committee-opinion-2024/)",
+      "A third approach, PGT-P, combines information from many genetic variants to estimate disease risk. The society advises against clinical use. Even a lower estimated risk leaves open whether the person will ever develop the disease. [ASRM (2026): Polygenic embryo screening is not recommended for clinical use](https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/)",
       "For wider PRESDA context on genetics, medicine and AI-assisted healthcare, read [the history of medicine](/articles/history-future-of-medicine/) and PRESDA's [AI coverage](/category/ai/).",
       "## What Are Designer Babies?",
       "Designer babies is a popular phrase, not a precise medical category.",
@@ -24695,9 +24692,7 @@ export const articles: Article[] = [
       "Split brain depression concept comparing mood, stress and connection patterns in an accessible neuroscience illustration",
     homepageImagePosition: "50% 45%",
     content: [
-      "Depression changes how life feels from the inside.",
-      "It can make ordinary tasks feel heavy. It can flatten pleasure, disturb sleep, slow thinking, sharpen guilt, drain motivation and make the future feel closed off.",
-      "But depression is not weakness, laziness or ordinary sadness stretched over a longer period.",
+      "A person can lose interest in almost everything they used to enjoy without describing their mood as sad. The World Health Organization lists loss of pleasure or interest alongside depressed mood as a central feature of a depressive episode. Either can persist for most of the day, nearly every day, for at least two weeks. [World Health Organization - Depressive disorder](https://www.who.int/news-room/fact-sheets/detail/depression)",
       "Clinically, [depression](https://www.who.int/news-room/fact-sheets/detail/depression) is a mental-health disorder involving persistent changes in mood, interest, energy, sleep, appetite, concentration, movement, self-worth and sometimes thoughts of death. A diagnosis depends on patterns of symptoms, duration, impairment and clinical assessment, not on a single emotion or a single brain scan.",
       "The phrase depression and the brain is useful because depression is biological as well as psychological and social. But it can also mislead if it makes the condition sound like one broken switch.",
       "Depression is not simply a chemical imbalance. It is not identical in every person. And even when brain imaging finds group-level differences, those images cannot diagnose one individual on their own.",
@@ -29098,104 +29093,86 @@ export const articles: Article[] = [
   {
     id: "026",
     slug: "anti-aging-can-we-slow-down-human-aging",
-    title: "Anti-Aging: Can We Actually Slow Down Human Aging?",
-    seoTitle: "Anti-Aging: Can Science Really Slow Human Aging?",
+    title: "Can we slow human aging? What the trials measured",
+    seoTitle: "Can we slow human aging? What the trials measured",
     metaDescription:
-      "Can human aging actually be slowed? Explore longevity, biological aging, healthspan, rapamycin, metformin, NAD+ and epigenetic reprogramming.",
+      "What human studies of rapamycin, metformin and NMN measured, which results were inconclusive and why a biomarker cannot tell you how many years you will live.",
     headlineHighlights: {
-      red: "Anti-Aging",
-      gold: "Human Aging"
+      "red": "human aging",
+      "gold": "trials"
     },
     excerpt:
-      "Scientists are asking not only how to live longer, but also whether humans can stay healthier and biologically younger for longer.",
+      "What human studies of rapamycin, metformin and NMN measured, which results were inconclusive and why a biomarker cannot tell you how many years you will live.",
     category: "Science",
     date: "2026-09-06",
-    lastUpdated: "2026-10-02",
+    lastUpdated: "2026-12-16",
     relatedSlugs: ["bryan-johnson-blueprint-anti-aging-longevity", "human-family-tree-human-evolution-species", "de-extinction-bringing-extinct-animals-back-science"],
     author: "PRESDA Editorial",
     coverImage: "/images/articles/anti-aging-human-longevity-2026.jpg",
     coverAlt: "Anti-aging and human longevity concept showing biological aging, DNA and the passage of time",
     homepageImagePosition: "50% 42%",
     content: [
-      "Anti-aging used to sound like a promise from the beauty industry: fewer wrinkles, better skin, a younger-looking face. Longevity science has pushed the conversation somewhere deeper. Researchers are now asking whether the biological processes that make people frailer with age can be measured, delayed, or someday targeted safely.",
-      "The answer is careful, not magical. Scientists have identified mechanisms linked to aging, including DNA damage, epigenetic changes, cellular senescence, inflammation, mitochondrial dysfunction and altered nutrient sensing. Some interventions slow aging-related decline in animals. A smaller number are being tested in humans. But no pill, supplement or procedure has been proven to broadly reverse human aging.",
-      "That distinction matters. The most credible anti-aging science is less about chasing immortality and more about healthspan: the years people can live with strength, cognition, mobility and independence. For more science coverage from PRESDA, explore our [Science coverage](/category/science/) and our reporting on [AI elderly care in Japan](/articles/japan-enters-ai-care-era/).",
-      "## What Anti-Aging Really Means",
-      "In serious research, anti-aging does not mean stopping time. It usually means slowing, preventing or repairing some of the biological damage associated with age. That can include reducing disease risk, preserving organ function, improving immune resilience, or delaying the period of disability that often arrives late in life.",
-      "Chronological age is the number of years since birth. Biological age is an estimate of how old the body appears based on molecular, cellular or physiological markers. Two people can be the same chronological age but differ in cardiovascular fitness, muscle mass, blood pressure, inflammation, metabolic health and resilience.",
-      "This is why longevity researchers often focus on healthspan rather than lifespan alone. A longer life is not automatically a better life if extra years are dominated by illness. The central question is whether medicine can compress disease and frailty into a shorter period near the end of life.",
-      "## The Biology Of Aging: The Hallmarks Framework",
-      "A major reason anti-aging has become scientifically serious is that aging is no longer treated as one vague process. The Hallmarks of Aging framework, first published in 2013 and expanded in 2023, organizes aging into interconnected biological mechanisms.",
-      "The expanded framework includes genomic instability, telomere attrition, epigenetic alterations, loss of proteostasis, disabled macroautophagy, deregulated nutrient sensing, mitochondrial dysfunction, cellular senescence, stem-cell exhaustion, altered intercellular communication, chronic inflammation and dysbiosis.",
-      "These hallmarks are not separate switches. They interact. A cell that accumulates DNA damage may become senescent. Senescent cells can release inflammatory signals. Chronic inflammation can worsen tissue repair. Metabolic dysfunction can affect mitochondria and immune function. Aging is a network problem, not a single broken part.",
-      "## Can Human Aging Be Slowed?",
-      "The strongest evidence for slowing aging still comes from animal models, not humans. Calorie restriction, genetic changes, rapamycin-like pathways and other interventions have extended lifespan or improved health markers in laboratory organisms. Translating those findings into safe human medicine is much harder.",
-      "Humans live for decades, have diverse genetics, different lifestyles and complex disease histories. A treatment that extends lifespan in mice may fail in people, produce unacceptable side effects, or help only specific groups. This is why responsible researchers avoid saying that a compound is an anti-aging treatment for humans until clinical outcomes support it.",
-      "What is already well supported is less glamorous but powerful: regular physical activity, not smoking, good sleep, blood-pressure control, vaccination, balanced nutrition, social connection, preventive care and treatment of chronic disease all affect healthy aging. The National Institute on Aging emphasizes these fundamentals because they have human evidence behind them.",
-      "## Rapamycin: The Most Watched Longevity Drug",
-      "Rapamycin is one of the most discussed compounds in longevity research because it targets mTOR, a nutrient-sensing pathway involved in growth, metabolism and cellular maintenance. In animal studies, rapamycin has repeatedly shown lifespan effects, which is why it attracts serious scientific attention.",
-      "But rapamycin is also a real drug with real risks. It is used clinically in contexts such as transplant medicine and has immune-related effects. That means the question is not simply whether rapamycin can influence aging biology. The question is whether any dose, schedule or related compound can improve human healthspan safely enough to justify use outside specific medical indications.",
-      "Human trials involving rapamycin or rapamycin-like drugs are exploring immune, cardiac, skin and aging-related outcomes, but this is not the same as proof that healthy adults should take it for longevity. The responsible position in 2026 is that rapamycin is promising, actively studied and not established as a general anti-aging therapy.",
-      "## Metformin And The TAME Question",
-      "Metformin is a widely used diabetes drug that became a longevity candidate because of observational evidence, animal work and its effects on metabolism and inflammation-related pathways. The TAME project, short for Targeting Aging with Metformin, was designed to test whether metformin could delay the onset or progression of multiple age-related diseases.",
-      "The significance of TAME is conceptual as much as pharmaceutical. It asks whether aging can be approached as a modifiable risk factor behind several diseases rather than one disease at a time. That is a major shift in how medicine thinks about prevention.",
-      "Still, metformin should not be treated as proven anti-aging medicine for healthy people. Observational studies can be confounded by who receives the drug, how diabetes is treated, and differences in healthcare access. Clinical trials are needed before turning a hypothesis into a broad recommendation.",
-      "## NAD+, NMN And The Supplement Problem",
-      "NAD+ is essential for cellular energy metabolism and several repair pathways. Levels of NAD+ are reported to decline with age in some tissues, which has led to intense interest in NAD+ precursors such as NR and NMN.",
-      "The science is interesting, but the consumer market often moves faster than the evidence. Some human studies suggest these compounds can raise NAD-related biomarkers, but raising a biomarker is not the same as proving longer life, lower disease risk or reversed aging.",
-      "For readers, the useful distinction is simple: NAD+ biology is legitimate, but many supplement claims remain ahead of clinical proof. Anyone considering supplements should think about quality control, medication interactions, personal health context and medical guidance rather than treating online longevity marketing as evidence.",
-      "## Cellular Senescence And Senolytics",
-      "Cellular senescence happens when damaged or stressed cells stop dividing. In some contexts this protects against cancer and supports wound healing. Over time, however, senescent cells can accumulate and release inflammatory signals that may contribute to tissue dysfunction.",
-      "Senolytics are experimental strategies intended to clear certain senescent cells. In animals, removing senescent cells has produced striking results in some models. In humans, the field is still early and highly specific. Researchers are studying whether senolytics could help particular diseases or conditions, but broad anti-aging use is not proven.",
-      "The challenge is precision. Senescent cells are not always harmful, and clearing the wrong cells at the wrong time could be risky. The future of this field depends on better biomarkers, better targeting and rigorous human trials.",
-      "## Epigenetic Reprogramming: Powerful But Risky",
-      "Epigenetic reprogramming is one of the most dramatic ideas in longevity science. The basic concept is that cells carry chemical marks that influence gene activity, and some of these marks change with age. Partial reprogramming tries to reset aspects of cellular identity without pushing cells all the way back into a stem-cell-like state.",
-      "This is exciting because animal and cell studies suggest some age-related features can be changed. It is also risky because the same machinery that makes reprogramming powerful can disrupt cell identity or increase tumor-related concerns if not controlled carefully.",
-      "In 2026, epigenetic reprogramming belongs in the category of frontier science, not consumer anti-aging. It may shape future regenerative medicine, but it is not a proven way for people to become biologically younger today.",
-      "## Lifestyle Is Still The Strongest Human Evidence",
-      "Longevity science can make ordinary advice sound less boring. Exercise influences insulin sensitivity, blood pressure, muscle, bone, mood, cognition and inflammation. Sleep affects immune and metabolic regulation. Nutrition shapes cardiovascular risk, body composition and gut health. Social connection and mental health influence resilience.",
-      "These interventions are not perfect and not equally accessible to everyone. Genetics, income, environment, stress, healthcare access and pollution all shape aging. But the reason serious medical sources keep returning to lifestyle and preventive care is that the evidence in humans is stronger than the evidence for most anti-aging compounds.",
-      "The future may bring drugs that target aging biology. For now, the foundation remains managing known risks and keeping the body capable for as long as possible.",
-      "## Biological Age Tests: Useful Signal Or Marketing?",
-      "Biological age tests, including epigenetic clocks, are becoming more visible. They can be useful research tools and may eventually help measure whether interventions affect aging biology. But consumer tests should be interpreted cautiously.",
-      "Different clocks measure different signals. Results can change with methodology, sample quality and the biological system being tested. A lower biological-age number is not automatically proof that someone has added years to life or prevented disease.",
-      "The better use of biological-age testing is as part of research or careful clinical interpretation, not as a scoreboard for expensive routines.",
-      "## What Could Change Next",
-      "The most important anti-aging advances may not arrive as one miracle drug. They may come from better biomarkers, earlier disease detection, precision prevention, safer immune modulation, regenerative medicine, improved vaccines for older adults, and trials that measure multiple age-related outcomes at once.",
-      "Artificial intelligence may also help researchers identify patterns in biological data, design drug candidates and match interventions to patient groups. But AI does not remove the need for clinical trials. Prediction is not proof.",
-      "The most credible future is not a world where aging disappears. It is a world where more people reach later life with fewer years of disability, better prevention and more targeted medicine.",
-      "## What Readers Should Take Away",
-      "Anti-aging is real as a scientific field, but not as a simple consumer promise. Aging biology can be measured and studied. Some mechanisms can be influenced in animals. Some interventions are being tested in humans. But broad human age reversal remains unproven.",
-      "The best question is not whether humans can defeat aging. It is whether science can help people stay healthy for longer while avoiding hype, unsafe self-experimentation and exaggerated marketing. That is where the real story is. For a real-world case study, read [Bryan Johnson and his Blueprint longevity experiment](/articles/bryan-johnson-blueprint-anti-aging-longevity/)."
+      "A 48-week trial of rapamycin produced two findings that sound like different stories. Women in one treatment group reported less pain and gained lean tissue. The trial’s main measure, fat around the internal organs, showed no statistically significant change. How much longer did participants live? The trial did not measure that. [PEARL trial results, 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/)",
+      "Evidence about aging depends on the outcome. A change in a blood test, the ability to climb stairs unaided and the number of years someone lives are three different results. The first may help explain a process. The second gives a person useful information about independence. Only the third directly measures lifespan.",
+      "## Why the main outcome matters",
+      "The PEARL researchers randomly assigned participants to rapamycin or placebo. They designated visceral fat measured by a scan as the primary outcome. They also collected blood tests, body composition measurements and questionnaire responses. When researchers examine many measures and subgroups, a promising finding in one group needs confirmation in another study. [ClinicalTrials.gov: Participatory Evaluation of Aging With Rapamycin](https://clinicaltrials.gov/study/NCT04488601) [PEARL trial results, 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/)",
+      "The authors disclosed that they worked for and held shares in AgelessRx. That financial interest is another reason to look for independent replication. A separate 2024 review found improvements in some immune, cardiovascular and skin measures across human studies of rapamycin and related drugs. The reviewers called for longer follow-up. [PEARL trial results, 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/) [Human studies of rapamycin and related drugs](https://pubmed.ncbi.nlm.nih.gov/38310895/)",
+      "## What six weeks of metformin can tell us",
+      "In a crossover study, 14 people around age 70 each received metformin for six weeks and a placebo for six weeks. Comparing each participant with themselves helps account for differences between people. Researchers reported lower glucose two hours after a glucose challenge during the metformin period. A laboratory test over weeks cannot establish whether disease develops years later. [Metformin crossover study in 14 adults](https://pubmed.ncbi.nlm.nih.gov/29383869/) [ClinicalTrials.gov: Metformin in Longevity Study](https://clinicaltrials.gov/study/NCT02432287)",
+      "The proposed TAME study asks a different question. Could metformin delay the onset or progression of several chronic diseases of later life? The American Federation for Aging Research describes that as a research aim. A trial proposal cannot supply its own answer. [AFAR on metformin research and the proposed TAME trial](https://www.afar.org/news/afar-responds-to-wall-street-journal-article-on-metformin-and-extending-healthspan-1)",
+      "## What the NMN trials tested",
+      "A review of eight randomized trials of nicotinamide mononucleotide (NMN) included 342 middle-aged and older adults. Studies lasted from 14 days to 12 weeks. The pooled results showed no statistically significant improvement in fasting glucose or insulin. They leave longer-term effects uncertain. [Review of eight NMN trials](https://pubmed.ncbi.nlm.nih.gov/39531138/)",
+      "## Can a biological clock run backward?",
+      "In 2013, researchers proposed nine hallmarks of aging. In 2023, they expanded the list to twelve, including chronic inflammation and the buildup of cells that have stopped dividing. This framework organizes research questions. It does not give each person a single biological age. [Cell / PubMed: The Hallmarks of Aging](https://pubmed.ncbi.nlm.nih.gov/23746838/) [Cell / PubMed: Hallmarks of Aging: An Expanding Universe](https://pubmed.ncbi.nlm.nih.gov/36599349/)",
+      "A 2024 perspective in Nature Communications describes the puzzle this poses for cellular reprogramming. An epigenetic clock estimates age from molecular patterns. Its reading could move toward a younger age even if a cell’s function stayed the same. A claim of rejuvenation needs a second measurement showing what the cell can actually do. [Nature Communications: The Long and Winding Road of Reprogramming-Induced Rejuvenation](https://www.nature.com/articles/s41467-024-46020-5)",
+      "## Three questions for the next longevity claim",
+      "Who took part? What was the main outcome? How long did the researchers follow people? Apply those questions to a [personal longevity experiment](/articles/bryan-johnson-blueprint-anti-aging-longevity/). One person can track a change in their own health, but a record of simultaneous changes to sleep, diet and exercise cannot isolate which one made the difference.",
+      "For people interested in maintaining independence, the US National Institute on Aging highlights physical activity, a balanced diet, regular medical care and mental health. The studies above give no basis for starting a prescription drug on your own to extend life. [National Institute on Aging: What Do We Know About Healthy Aging?](https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging)"
     ],
     references: [
       {
-        name: "National Institute on Aging: What Do We Know About Healthy Aging?",
-        url: "https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging"
+        "name": "National Institute on Aging: What Do We Know About Healthy Aging?",
+        "url": "https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging"
       },
       {
-        name: "Cell / PubMed: Hallmarks of Aging: An Expanding Universe",
-        url: "https://pubmed.ncbi.nlm.nih.gov/36599349/"
+        "name": "Cell / PubMed: Hallmarks of Aging: An Expanding Universe",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36599349/"
       },
       {
-        name: "Cell / PubMed: The Hallmarks of Aging",
-        url: "https://pubmed.ncbi.nlm.nih.gov/23746838/"
+        "name": "Cell / PubMed: The Hallmarks of Aging",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23746838/"
       },
       {
-        name: "AFAR on metformin research and the proposed TAME trial",
-        url: "https://www.afar.org/news/afar-responds-to-wall-street-journal-article-on-metformin-and-extending-healthspan-1"
+        "name": "AFAR on metformin research and the proposed TAME trial",
+        "url": "https://www.afar.org/news/afar-responds-to-wall-street-journal-article-on-metformin-and-extending-healthspan-1"
       },
       {
-        name: "ClinicalTrials.gov: Metformin in Longevity Study",
-        url: "https://clinicaltrials.gov/study/NCT02432287"
+        "name": "ClinicalTrials.gov: Metformin in Longevity Study",
+        "url": "https://clinicaltrials.gov/study/NCT02432287"
       },
       {
-        name: "ClinicalTrials.gov: Participatory Evaluation of Aging With Rapamycin",
-        url: "https://clinicaltrials.gov/study/NCT04488601"
+        "name": "ClinicalTrials.gov: Participatory Evaluation of Aging With Rapamycin",
+        "url": "https://clinicaltrials.gov/study/NCT04488601"
       },
       {
-        name: "Nature Communications: The Long and Winding Road of Reprogramming-Induced Rejuvenation",
-        url: "https://www.nature.com/articles/s41467-024-46020-5"
+        "name": "Nature Communications: The Long and Winding Road of Reprogramming-Induced Rejuvenation",
+        "url": "https://www.nature.com/articles/s41467-024-46020-5"
+      },
+      {
+        "name": "PEARL trial results, 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40188830/"
+      },
+      {
+        "name": "Metformin crossover study in 14 adults",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29383869/"
+      },
+      {
+        "name": "Review of eight NMN trials",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39531138/"
+      },
+      {
+        "name": "Human studies of rapamycin and related drugs",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38310895/"
       }
     ],
     tags: [
@@ -29215,39 +29192,8 @@ export const articles: Article[] = [
       "cellular senescence",
       "epigenetic reprogramming"
     ],
-    readingTime: "10 min read",
-    faq: [
-      {
-        question: "Can human aging actually be slowed?",
-        answer:
-          "Some biological pathways linked to aging can be influenced in animals, and human trials are testing selected interventions. But no treatment has been proven to broadly slow or reverse human aging for the general population."
-      },
-      {
-        question: "What is the difference between lifespan and healthspan?",
-        answer:
-          "Lifespan is how long someone lives. Healthspan is the period of life spent in relatively good health, with preserved function, mobility and independence. Most serious longevity research focuses on improving healthspan."
-      },
-      {
-        question: "Is rapamycin proven for anti-aging?",
-        answer:
-          "Rapamycin has strong animal evidence and is being studied in humans, but it is not proven as a general anti-aging treatment for healthy people. It is a real drug with potential risks and should not be used casually."
-      },
-      {
-        question: "Does metformin slow aging?",
-        answer:
-          "Metformin is a promising research candidate because of metabolic and observational evidence, but clinical trials are needed to determine whether it can delay multiple age-related diseases in people without overstating the evidence."
-      },
-      {
-        question: "Do NAD+ supplements or NMN reverse aging?",
-        answer:
-          "NAD+ biology is scientifically important, and some supplements may affect NAD-related biomarkers. However, biomarker changes do not prove human age reversal, longer life or lower disease risk."
-      },
-      {
-        question: "What is the best proven anti-aging strategy today?",
-        answer:
-          "The strongest human evidence still supports fundamentals such as regular physical activity, not smoking, healthy sleep, preventive medical care, blood-pressure control, vaccination, balanced nutrition and social connection."
-      }
-    ]
+    readingTime: "4 min read",
+    faq: []
   },
   {
     "id": "001",

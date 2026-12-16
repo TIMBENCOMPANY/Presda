@@ -9,9 +9,9 @@
     "reviewedAt": "2026-10-07",
     "terminologyChecked": true
   },
-  "title": "50 AÑOS FRENTE AL CÁNCER: ¿CUÁLES HEMOS APRENDIDO REALMENTE A VENCER?",
+  "title": "Cómo ha cambiado la supervivencia al cáncer en EE. UU. en 50 años",
   "excerpt": "De la leucemia infantil al cáncer pancreático: qué revelan los datos comparables sobre supervivencia, curación, tratamientos y acceso desigual.",
-  "seoTitle": "50 años de avances contra el cáncer: supervivencia y límites",
+  "seoTitle": "Cómo ha cambiado la supervivencia al cáncer en EE. UU. en 50 años",
   "description": "De la leucemia infantil al cáncer pancreático: qué revelan los datos comparables sobre supervivencia, curación, tratamientos y acceso desigual.",
   "keywords": [
     "50 años de avances contra el cáncer: supervivencia y límites",
@@ -21,7 +21,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-07",
-  "updatedAt": "2026-10-07",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/cancer-research-conceptual-laboratory.png",
     "alt": "Ilustración conceptual de laboratorio generada con IA, con lazo y formas moleculares simbólicos; no muestra células cancerosas reales ni pruebas terapéuticas"
@@ -29,11 +29,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Hace medio siglo, un diagnóstico de cáncer solía dejar menos tratamientos y mucho menos tiempo. Hoy, algunas personas terminan la terapia y recuperan décadas de vida cotidiana. Otras viven años con una enfermedad que antes avanzaba deprisa. Pero para quien afronta un cáncer pancreático avanzado o un tumor cerebral agresivo, la revolución médica todavía puede parecer lejana."
-    },
-    {
-      "type": "paragraph",
-      "text": "¿Qué cánceres hemos aprendido realmente a vencer? Muchos cánceres testiculares, linfomas de Hodgkin y leucemias infantiles pueden curarse. Varios cánceres frecuentes tienen mejores resultados. Otros siguen siendo muy mortales. El cáncer es una familia de enfermedades, sin una meta común. Una supervivencia alta no significa curación para todos, y un hallazgo de laboratorio no equivale a una victoria poblacional. [NCI PDQ: tratamiento del cáncer testicular](https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq) [NCI PDQ: tratamiento del linfoma de Hodgkin](https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq) [NCI: cáncer infantil y seguimiento](https://www.cancer.gov/types/childhood-cancers)"
+      "text": "En los registros estudiados de Estados Unidos, la supervivencia relativa a cinco años alcanzó el 70 % para el conjunto de los cánceres diagnosticados entre 2015 y 2021. Dos personas diagnosticadas el mismo día pueden tener pronósticos muy distintos según el tipo de cáncer y su extensión. [Sociedad Americana contra el Cáncer, tablas 7 y 8 del informe de 2026](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf) [NCI: pronóstico, supervivencia y remisión](https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis)"
     },
     {
       "type": "heading",
@@ -293,8 +289,8 @@
     }
   ],
   "headlineHighlights": {
-    "red": "50 AÑOS FRENTE AL CÁNCER",
-    "gold": "APRENDIDO REALMENTE A VENCER"
+    "red": "supervivencia",
+    "gold": "50 años"
   },
   "readingTimeMinutes": 8
 }

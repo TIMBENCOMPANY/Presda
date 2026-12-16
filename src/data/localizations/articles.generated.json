@@ -2269,9 +2269,9 @@
       "reviewedAt": "2026-10-07",
       "terminologyChecked": true
     },
-    "title": "50 عاما مع السرطان: أي أنواعه تعلمنا بالفعل التغلب عليها؟",
+    "title": "كيف تغيّرت معدلات البقاء على قيد الحياة بعد تشخيص السرطان في أمريكا خلال 50 عامًا؟",
     "excerpt": "من ابيضاض الدم لدى الأطفال إلى سرطان البنكرياس: ماذا تكشف البيانات طويلة الأمد عن البقاء والشفاء والعلاج وتفاوت إتاحة الرعاية؟",
-    "seoTitle": "50 عاما من تقدم علاج السرطان: البقاء والشفاء والحدود",
+    "seoTitle": "كيف تغيّرت معدلات البقاء على قيد الحياة بعد تشخيص السرطان في أمريكا خلال 50 عامًا؟",
     "description": "من ابيضاض الدم لدى الأطفال إلى سرطان البنكرياس: ماذا تكشف البيانات طويلة الأمد عن البقاء والشفاء والعلاج وتفاوت إتاحة الرعاية؟",
     "keywords": [
       "50 عاما من تقدم علاج السرطان: البقاء والشفاء والحدود",
@@ -2289,11 +2289,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "قبل نصف قرن، كان تشخيص السرطان يترك خيارات علاجية أقل ووقتا أقصر بكثير. اليوم ينهي بعض المرضى العلاج ويعودون إلى عقود من الحياة المعتادة، فيما يعيش آخرون سنوات مع مرض كان يتقدم بسرعة. لكن لمن يواجه سرطان بنكرياس متقدما أو ورما دماغيا عدوانيا، قد تبدو الثورة الطبية بعيدة ومؤلمة."
-      },
-      {
-        "type": "paragraph",
-        "text": "أي سرطانات تعلمنا بالفعل التغلب عليها؟ يمكن شفاء كثير من حالات سرطان الخصية ولمفوما هودجكين وابيضاض الدم لدى الأطفال. تحسنت نتائج عدة سرطانات شائعة بوضوح، بينما بقيت أمراض أخرى شديدة الفتك. السرطان عائلة من الأمراض لا خصم واحد بخط نهاية واحد. ارتفاع البقاء لا يعني شفاء الجميع، والنتيجة الواعدة في المختبر ليست انتصارا على مستوى السكان. [المعهد الوطني للسرطان: علاج سرطان الخصية](https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq) [المعهد الوطني للسرطان: علاج لمفوما هودجكين](https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq) [المعهد الوطني للسرطان: سرطان الأطفال والمتابعة](https://www.cancer.gov/types/childhood-cancers)"
+        "text": "بلغ معدل البقاء النسبي لخمس سنوات 70% لجميع أنواع السرطان مجتمعة في السجلات الأمريكية المدروسة للحالات التي شُخّصت بين عامي 2015 و2021. وقد يختلف المسار المتوقع للمرض لدى شخصين شُخّصا في اليوم نفسه باختلاف نوع السرطان ومدى انتشاره. [الجمعية الأمريكية للسرطان، الجدولان 7 و8 من تقرير 2026](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf) [المعهد الوطني للسرطان: المآل والبقاء والهدأة](https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis)"
       },
       {
         "type": "heading",
@@ -2553,8 +2549,8 @@
       }
     ],
     "headlineHighlights": {
-      "red": "50 عاما مع السرطان",
-      "gold": "التغلب عليها"
+      "red": "السرطان",
+      "gold": "50 عامًا"
     },
     "readingTimeMinutes": 8
   },
@@ -2569,9 +2565,9 @@
       "reviewedAt": "2026-10-07",
       "terminologyChecked": true
     },
-    "title": "50 AÑOS FRENTE AL CÁNCER: ¿CUÁLES HEMOS APRENDIDO REALMENTE A VENCER?",
+    "title": "Cómo ha cambiado la supervivencia al cáncer en EE. UU. en 50 años",
     "excerpt": "De la leucemia infantil al cáncer pancreático: qué revelan los datos comparables sobre supervivencia, curación, tratamientos y acceso desigual.",
-    "seoTitle": "50 años de avances contra el cáncer: supervivencia y límites",
+    "seoTitle": "Cómo ha cambiado la supervivencia al cáncer en EE. UU. en 50 años",
     "description": "De la leucemia infantil al cáncer pancreático: qué revelan los datos comparables sobre supervivencia, curación, tratamientos y acceso desigual.",
     "keywords": [
       "50 años de avances contra el cáncer: supervivencia y límites",
@@ -2581,7 +2577,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-10-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/cancer-research-conceptual-laboratory.png",
       "alt": "Ilustración conceptual de laboratorio generada con IA, con lazo y formas moleculares simbólicos; no muestra células cancerosas reales ni pruebas terapéuticas"
@@ -2589,11 +2585,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Hace medio siglo, un diagnóstico de cáncer solía dejar menos tratamientos y mucho menos tiempo. Hoy, algunas personas terminan la terapia y recuperan décadas de vida cotidiana. Otras viven años con una enfermedad que antes avanzaba deprisa. Pero para quien afronta un cáncer pancreático avanzado o un tumor cerebral agresivo, la revolución médica todavía puede parecer lejana."
-      },
-      {
-        "type": "paragraph",
-        "text": "¿Qué cánceres hemos aprendido realmente a vencer? Muchos cánceres testiculares, linfomas de Hodgkin y leucemias infantiles pueden curarse. Varios cánceres frecuentes tienen mejores resultados. Otros siguen siendo muy mortales. El cáncer es una familia de enfermedades, sin una meta común. Una supervivencia alta no significa curación para todos, y un hallazgo de laboratorio no equivale a una victoria poblacional. [NCI PDQ: tratamiento del cáncer testicular](https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq) [NCI PDQ: tratamiento del linfoma de Hodgkin](https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq) [NCI: cáncer infantil y seguimiento](https://www.cancer.gov/types/childhood-cancers)"
+        "text": "En los registros estudiados de Estados Unidos, la supervivencia relativa a cinco años alcanzó el 70 % para el conjunto de los cánceres diagnosticados entre 2015 y 2021. Dos personas diagnosticadas el mismo día pueden tener pronósticos muy distintos según el tipo de cáncer y su extensión. [Sociedad Americana contra el Cáncer, tablas 7 y 8 del informe de 2026](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf) [NCI: pronóstico, supervivencia y remisión](https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis)"
       },
       {
         "type": "heading",
@@ -2853,8 +2845,8 @@
       }
     ],
     "headlineHighlights": {
-      "red": "50 AÑOS FRENTE AL CÁNCER",
-      "gold": "APRENDIDO REALMENTE A VENCER"
+      "red": "supervivencia",
+      "gold": "50 años"
     },
     "readingTimeMinutes": 8
   },
@@ -2869,9 +2861,9 @@
       "reviewedAt": "2026-10-07",
       "terminologyChecked": true
     },
-    "title": "50 ANS FACE AU CANCER : LESQUELS AVONS-NOUS VRAIMENT APPRIS À VAINCRE ?",
+    "title": "Comment la survie après un cancer a évolué en 50 ans aux États-Unis",
     "excerpt": "Leucémies infantiles, pancréas, poumon : ce que les données comparables révèlent sur la survie, les traitements et les inégalités d’accès aux soins.",
-    "seoTitle": "Cancer : 50 ans de progrès, survie et limites de la guérison",
+    "seoTitle": "Comment la survie après un cancer a évolué en 50 ans aux États-Unis",
     "description": "Leucémies infantiles, pancréas, poumon : ce que les données comparables révèlent sur la survie, les traitements et les inégalités d’accès aux soins.",
     "keywords": [
       "Cancer : 50 ans de progrès, survie et limites de la guérison",
@@ -2881,7 +2873,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-07",
-    "updatedAt": "2026-10-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/cancer-research-conceptual-laboratory.png",
       "alt": "Illustration conceptuelle de laboratoire générée par IA avec ruban et formes moléculaires symboliques, sans photographie de cellules cancéreuses ni preuve thérapeutique"
@@ -2889,11 +2881,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Il y a un demi-siècle, un diagnostic de cancer laissait souvent moins de traitements et beaucoup moins de temps. Aujourd’hui, certains patients retrouvent des décennies de vie ordinaire après les soins. D’autres vivent longtemps avec une maladie autrefois rapidement évolutive. Mais face à un cancer du pancréas avancé ou à une tumeur cérébrale agressive, la révolution médicale peut encore sembler lointaine."
-      },
-      {
-        "type": "paragraph",
-        "text": "Quels cancers avons-nous réellement appris à vaincre ? Beaucoup de cancers du testicule, de lymphomes de Hodgkin et de leucémies infantiles peuvent être guéris. Plusieurs cancers fréquents ont nettement meilleur pronostic. D’autres restent très meurtriers. Le cancer désigne une famille de maladies, sans ligne d’arrivée commune. Une survie élevée ne signifie pas guérison pour tous, et un résultat de laboratoire ne constitue pas une victoire à l’échelle d’une population. [NCI PDQ : traitement du cancer testiculaire](https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq) [NCI PDQ : traitement du lymphome de Hodgkin](https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq) [NCI : cancers pédiatriques et suivi](https://www.cancer.gov/types/childhood-cancers)"
+        "text": "Aux États-Unis, la survie relative à cinq ans a atteint 70 % pour les cas diagnostiqués entre 2015 et 2021 dans les registres étudiés, tous cancers confondus. Deux personnes qui reçoivent leur diagnostic le même jour peuvent pourtant avoir des pronostics très différents selon le type de cancer et son étendue. [Société américaine du cancer, tableaux 7 et 8 du rapport 2026](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf) [NCI : pronostic, survie et rémission](https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis)"
       },
       {
         "type": "heading",
@@ -3153,8 +3141,8 @@
       }
     ],
     "headlineHighlights": {
-      "red": "50 ANS FACE AU CANCER",
-      "gold": "APPRIS À VAINCRE"
+      "red": "survie",
+      "gold": "50 ans"
     },
     "readingTimeMinutes": 8
   },
@@ -39658,10 +39646,10 @@
       "reviewedAt": "2026-10-02",
       "terminologyChecked": true
     },
-    "title": "مكافحة الشيخوخة: هل يمكننا بالفعل إبطاء شيخوخة الإنسان؟",
-    "excerpt": "لا يتساءل العلماء فقط عن كيفية العيش لفترة أطول، بل يتساءلون أيضًا عما إذا كان البشر قادرين على البقاء أكثر صحة وأصغر سنًا من الناحية البيولوجية لفترة أطول.",
-    "seoTitle": "مكافحة الشيخوخة: هل يستطيع العلم بالفعل إبطاء شيخوخة الإنسان؟",
-    "description": "هل يمكن بالفعل إبطاء شيخوخة الإنسان؟ استكشف طول العمر، والشيخوخة البيولوجية، وفترة الصحة، والراباميسين، والميتفورمين، وNAD+ وإعادة البرمجة اللاجينية.",
+    "title": "هل يمكن إبطاء الشيخوخة؟ ماذا قاست التجارب البشرية؟",
+    "excerpt": "ماذا قاست الدراسات البشرية للراباميسين والميتفورمين ومكمل NMN؟ ولماذا يصعب استنتاج عدد سنوات العمر من تغير مؤشر حيوي؟",
+    "seoTitle": "هل يمكن إبطاء الشيخوخة؟ ماذا قاست التجارب البشرية؟",
+    "description": "ماذا قاست الدراسات البشرية للراباميسين والميتفورمين ومكمل NMN؟ ولماذا يصعب استنتاج عدد سنوات العمر من تغير مؤشر حيوي؟",
     "keywords": [
       "مكافحة الشيخوخة",
       "طول العمر",
@@ -39679,11 +39667,11 @@
       "الشيخوخة الخلوية",
       "إعادة البرمجة اللاجينية"
     ],
-    "searchIntent": "فهم مكافحة الشيخوخة: هل يمكننا بالفعل إبطاء شيخوخة الإنسان؟",
+    "searchIntent": "ماذا قاست الدراسات البشرية للراباميسين والميتفورمين ومكمل NMN؟ ولماذا يصعب استنتاج عدد سنوات العمر من تغير مؤشر حيوي؟",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-06",
-    "updatedAt": "2026-10-02",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/images/articles/anti-aging-human-longevity-2026.jpg",
       "alt": "مفهوم مكافحة الشيخوخة وطول عمر الإنسان يُظهر الشيخوخة البيولوجية والحمض النووي ومرور الوقت"
@@ -39691,203 +39679,67 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "كانت مكافحة الشيخوخة تبدو وكأنها وعد من صناعة التجميل: تجاعيد أقل، بشرة أفضل، وجه أكثر شبابًا. لقد دفع علم طول العمر المحادثة إلى مكان أعمق. يتساءل الباحثون الآن عما إذا كان من الممكن قياس العمليات البيولوجية التي تجعل الأشخاص أضعف مع تقدم العمر، أو تأخيرها، أو استهدافها بشكل آمن في يوم من الأيام."
+        "text": "أسفرت تجربة للراباميسين استمرت 48 أسبوعا عن نتيجتين تبدوان مختلفتين. أفادت النساء في إحدى مجموعات العلاج بتراجع الألم وازدادت لديهن كتلة الأنسجة الخالية من الدهون. أما المقياس الرئيسي، وهو الدهون المحيطة بالأعضاء الداخلية، فلم يتغير تغيرا ذا دلالة إحصائية. فكم سنة أضافها الدواء إلى حياة المشاركين؟ لم تقس التجربة ذلك. [نتائج تجربة بيرل عام 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/)"
       },
       {
         "type": "paragraph",
-        "text": "الإجابة حذرة وليست سحرية. حدد العلماء الآليات المرتبطة بالشيخوخة، بما في ذلك تلف الحمض النووي، والتغيرات اللاجينية، والشيخوخة الخلوية، والالتهابات، وخلل الميتوكوندريا، وتغير استشعار المغذيات. تعمل بعض التدخلات على إبطاء الانخفاض المرتبط بالشيخوخة في الحيوانات. ويجري اختبار عدد أقل على البشر. ولكن لم يثبت أن أي حبوب أو مكملات أو إجراءات قادرة على عكس شيخوخة الإنسان على نطاق واسع."
-      },
-      {
-        "type": "paragraph",
-        "text": "هذا التمييز مهم. إن العلوم الأكثر مصداقية في مكافحة الشيخوخة لا تتعلق بمطاردة الخلود بقدر ما تتعلق بالفترة الصحية: السنوات التي يمكن للناس أن يعيشوها بقوة وإدراك وحركة واستقلال. لمزيد من التغطية العلمية من PRESDA، استكشف [التغطية العلمية](/category/science/) وتقاريرنا عن [رعاية المسنين بالذكاء الاصطناعي في اليابان](/articles/japan-enters-ai-care-era/)."
+        "text": "تختلف دلالة النتائج باختلاف ما يقاس. قد يوضح تحليل الدم آلية معينة، بينما تكشف القدرة على صعود الدرج دون مساعدة جانبا من استقلال الشخص في حياته اليومية. ولقياس طول العمر مباشرة يلزم معرفة المدة التي عاشها المشاركون."
       },
       {
         "type": "heading",
-        "text": "ماذا تعني مكافحة الشيخوخة حقًا؟"
+        "text": "لماذا يهم المقياس الرئيسي؟"
       },
       {
         "type": "paragraph",
-        "text": "في الأبحاث الجادة، مكافحة الشيخوخة لا تعني إيقاف الوقت. ويعني عادةً إبطاء أو منع أو إصلاح بعض الأضرار البيولوجية المرتبطة بالعمر. ويمكن أن يشمل ذلك الحد من مخاطر الأمراض، أو الحفاظ على وظائف الأعضاء، أو تحسين مرونة المناعة، أو تأخير فترة الإعاقة التي غالبا ما تصل في وقت متأخر من الحياة."
+        "text": "وزّع باحثو تجربة بيرل المشاركين عشوائيا بين الراباميسين والعلاج الوهمي. واختاروا الدهون الحشوية المقاسة بالتصوير مقياسا رئيسيا. وجمعوا أيضا نتائج تحاليل الدم وقياسات تركيب الجسم وإجابات الاستبيانات. وعند فحص مؤشرات ومجموعات فرعية عديدة، تحتاج النتيجة الواعدة في مجموعة واحدة إلى تأكيد بدراسة أخرى. [ClinicalTrials.gov: التقييم التشاركي للشيخوخة باستخدام الراباميسين](https://clinicaltrials.gov/study/NCT04488601) [نتائج تجربة بيرل عام 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/)"
       },
       {
         "type": "paragraph",
-        "text": "العمر الزمني هو عدد السنوات منذ الولادة. العمر البيولوجي هو تقدير للعمر الذي يبدو عليه الجسم بناءً على العلامات الجزيئية أو الخلوية أو الفسيولوجية. يمكن أن يكون شخصان في نفس العمر الزمني ولكنهما يختلفان في لياقة القلب والأوعية الدموية وكتلة العضلات وضغط الدم والالتهابات والصحة الأيضية والمرونة."
-      },
-      {
-        "type": "paragraph",
-        "text": "ولهذا السبب يركز الباحثون في مجال طول العمر في كثير من الأحيان على فترة الصحة بدلاً من طول العمر وحده. إن الحياة الأطول لا تكون تلقائيًا حياة أفضل إذا سيطر المرض على السنوات الإضافية. والسؤال المركزي هو ما إذا كان الطب يستطيع ضغط المرض والضعف في فترة أقصر قرب نهاية الحياة."
+        "text": "أفصح المؤلفون عن عملهم في شركة AgelessRx وامتلاكهم أسهما فيها. وتزيد هذه المصلحة المالية أهمية تكرار الدراسة من جهة مستقلة. ورصدت مراجعة عام 2024 لدراسات بشرية عن الراباميسين ومشتقاته تحسنا في بعض مؤشرات المناعة والقلب والأوعية والجلد. ودعا مؤلفوها إلى متابعة أطول. [نتائج تجربة بيرل عام 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/) [دراسات بشرية عن الراباميسين ومشتقاته](https://pubmed.ncbi.nlm.nih.gov/38310895/)"
       },
       {
         "type": "heading",
-        "text": "بيولوجيا الشيخوخة: إطار السمات المميزة"
+        "text": "ماذا نتعلم من ستة أسابيع مع الميتفورمين؟"
       },
       {
         "type": "paragraph",
-        "text": "أحد الأسباب الرئيسية التي جعلت مكافحة الشيخوخة أمراً جدياً من الناحية العلمية هو أن الشيخوخة لم تعد تُعامل كعملية غامضة. ينظم إطار السمات المميزة للشيخوخة، الذي نُشر لأول مرة في عام 2013 وتم توسيعه في عام 2023، الشيخوخة في آليات بيولوجية مترابطة."
+        "text": "في تجربة تبادلية تلقى 14 شخصا في نحو السبعين من العمر الميتفورمين ستة أسابيع وعلاجا وهميا ستة أسابيع أخرى. وتحد مقارنة نتائج الشخص نفسه في الفترتين من أثر الفروق الفردية. وسجل الباحثون انخفاض سكر الدم بعد ساعتين من اختبار تحمل الغلوكوز في فترة الميتفورمين. ولا تكشف متابعة لأسابيع ما إذا كان المرض سيظهر بعد سنوات. [تجربة تبادلية للميتفورمين شملت 14 بالغا](https://pubmed.ncbi.nlm.nih.gov/29383869/) [ClinicalTrials.gov: الميتفورمين في دراسة طول العمر](https://clinicaltrials.gov/study/NCT02432287)"
       },
       {
         "type": "paragraph",
-        "text": "يتضمن الإطار الموسع عدم الاستقرار الجينومي، واستنزاف التيلومير، والتغيرات اللاجينية، وفقدان الاتزان البروتيني، واختلال الالتهام الذاتي الكبير، والاستشعار غير المنظم للمغذيات، وخلل الميتوكوندريا، والشيخوخة الخلوية، واستنفاد الخلايا الجذعية، وتغيير الاتصال بين الخلايا، والالتهاب المزمن، واختلال توازن الميكروبيوم."
-      },
-      {
-        "type": "paragraph",
-        "text": "هذه السمات المميزة ليست مفاتيح منفصلة. يتفاعلون. قد تدخل الخلية التي يتراكم فيها تلف الحمض النووي في حالة الشيخوخة الخلوية. يمكن للخلايا الهرمة إطلاق إشارات التهابية. يمكن أن يؤدي الالتهاب المزمن إلى تفاقم عملية إصلاح الأنسجة. يمكن أن يؤثر الخلل الأيضي على الميتوكوندريا ووظيفة المناعة. الشيخوخة هي مشكلة في الشبكة، وليست جزءًا مكسورًا."
+        "text": "يطرح مشروع TAME سؤالا آخر. هل يستطيع الميتفورمين تأخير ظهور عدة أمراض مزمنة مرتبطة بالتقدم في السن أو إبطاء تطورها؟ يرد هذا السؤال ضمن أهداف المشروع لدى الاتحاد الأميركي لأبحاث الشيخوخة. وتحتاج الإجابة إلى نتائج سريرية. [المؤسسة الأمريكية لأبحاث الشيخوخة، دراسات الميتفورمين ومشروع تجربة TAME](https://www.afar.org/news/afar-responds-to-wall-street-journal-article-on-metformin-and-extending-healthspan-1)"
       },
       {
         "type": "heading",
-        "text": "هل يمكن إبطاء شيخوخة الإنسان؟"
+        "text": "ما الذي اختبرته تجارب مكمل NMN؟"
       },
       {
         "type": "paragraph",
-        "text": "أقوى دليل على إبطاء الشيخوخة لا يزال يأتي من النماذج الحيوانية، وليس البشر. أدى تقييد السعرات الحرارية، والتغيرات الجينية، والتدخلات التي تستهدف مسارات مماثلة للراباميسين وغيرها من التدخلات إلى إطالة العمر أو تحسين العلامات الصحية في الكائنات المختبرية. إن ترجمة هذه النتائج إلى دواء بشري آمن أمر أصعب بكثير."
-      },
-      {
-        "type": "paragraph",
-        "text": "يعيش البشر لعقود من الزمن، ولديهم جينات وراثية متنوعة، وأنماط حياة مختلفة، وتاريخ مرضي معقد. قد يفشل العلاج الذي يطيل عمر الفئران لدى البشر، أو يؤدي إلى آثار جانبية غير مقبولة، أو يساعد مجموعات معينة فقط. ولهذا السبب يتجنب الباحثون المسؤولون القول بأن المركب هو علاج مضاد للشيخوخة لدى البشر حتى تدعمه النتائج السريرية."
-      },
-      {
-        "type": "paragraph",
-        "text": "أما ما يحظى بدعم جيد بالفعل فهو أقل بريقاً ولكنه قوي: فالنشاط البدني المنتظم، وعدم التدخين، والنوم الجيد، والسيطرة على ضغط الدم، والتطعيم، والتغذية المتوازنة، والتواصل الاجتماعي، والرعاية الوقائية، وعلاج الأمراض المزمنة، كلها عوامل تؤثر على الشيخوخة الصحية. ويؤكد المعهد الوطني للشيخوخة على هذه الأساسيات لأن لديه أدلة بشرية تدعمها."
+        "text": "شملت مراجعة ثماني تجارب عشوائية على أحادي نوكليوتيد النيكوتيناميد (NMN) بيانات 342 بالغا من متوسطي العمر وكبار السن. وتراوحت مدة الدراسات بين 14 يوما و12 أسبوعا. ولم تظهر النتائج المجمعة تحسنا ذا دلالة إحصائية في سكر الدم أو الإنسولين أثناء الصيام. وتبقى الآثار بعيدة المدى غير واضحة. [مراجعة ثماني تجارب على مكمل NMN](https://pubmed.ncbi.nlm.nih.gov/39531138/)"
       },
       {
         "type": "heading",
-        "text": "الراباميسين: دواء إطالة العمر الأكثر متابعة"
+        "text": "هل يمكن أن تتراجع قراءة الساعة البيولوجية؟"
       },
       {
         "type": "paragraph",
-        "text": "يعد الراباميسين واحدًا من أكثر المركبات التي تمت مناقشتها في أبحاث طول العمر لأنه يستهدف mTOR، وهو مسار استشعار العناصر الغذائية الذي يشارك في النمو والتمثيل الغذائي وصيانة الخلايا. في الدراسات التي أجريت على الحيوانات، أظهر الراباميسين بشكل متكرر تأثيرات على طول العمر، ولهذا السبب يجذب اهتمامًا علميًا جادًا."
+        "text": "اقترح باحثون عام 2013 تسع سمات للشيخوخة. وفي عام 2023 توسعت القائمة إلى اثنتي عشرة سمة، تشمل الالتهاب المزمن وتراكم الخلايا التي توقفت عن الانقسام. وينظم هذا الإطار أسئلة البحث دون أن يحدد لكل شخص عمرا بيولوجيا واحدا. [مجلة سيل / بَبمد: السمات المميزة للشيخوخة](https://pubmed.ncbi.nlm.nih.gov/23746838/) [دورية Cell، سمات الشيخوخة في مراجعة 2023](https://pubmed.ncbi.nlm.nih.gov/36599349/)"
       },
       {
         "type": "paragraph",
-        "text": "لكن الراباميسين هو أيضًا دواء حقيقي له مخاطر حقيقية. يتم استخدامه سريريًا في سياقات مثل طب زرع الأعضاء وله تأثيرات متعلقة بالمناعة. وهذا يعني أن السؤال ليس ببساطة ما إذا كان الراباميسين يمكن أن يؤثر على بيولوجيا الشيخوخة. والسؤال هو ما إذا كانت أي جرعة أو جدول زمني أو مركب ذي صلة يمكن أن يحسن صحة الإنسان بشكل آمن بما يكفي لتبرير استخدامه خارج مؤشرات طبية محددة."
-      },
-      {
-        "type": "paragraph",
-        "text": "تستكشف التجارب البشرية التي تشمل الراباميسين أو الأدوية الشبيهة بالراباميسين النتائج المرتبطة بالمناعة والقلب والجلد والشيخوخة، لكن هذا ليس بمثابة دليل على أن البالغين الأصحاء ينبغي أن يتناولوه لإطالة العمر. الموقف المسؤول في عام 2026 هو أن الراباميسين واعد، وتمت دراسته بشكل نشط ولم يتم تأسيسه كعلاج عام لمكافحة الشيخوخة."
+        "text": "تناول مقال تحليلي نشرته مجلة نيتشر كوميونيكيشنز عام 2024 هذه المعضلة في أبحاث إعادة برمجة الخلايا. تقدّر الساعة اللاجينية العمر من أنماط جزيئية. وقد تشير إلى عمر أصغر دون تحسن في وظيفة الخلية. ولتقييم ادعاء استعادة الشباب نحتاج أيضا إلى قياس ما تستطيع الخلية فعله. [مجلة نيتشر كوميونيكيشنز: الطريق الطويل والمتعرج للتجديد الناجم عن إعادة البرمجة](https://www.nature.com/articles/s41467-024-46020-5)"
       },
       {
         "type": "heading",
-        "text": "الميتفورمين والسؤال الذي يطرحه مشروع TAME"
+        "text": "ثلاثة أسئلة لفحص ادعاءات إطالة العمر"
       },
       {
         "type": "paragraph",
-        "text": "الميتفورمين هو دواء لمرض السكري يستخدم على نطاق واسع وأصبح مرشحًا لإطالة العمر بسبب الأدلة الرصدية والعمل على الحيوانات وتأثيراته على عملية التمثيل الغذائي والمسارات المرتبطة بالالتهابات. تم تصميم مشروع TAME، وهو اختصار لعبارة \"استهداف الشيخوخة بالميتفورمين\"، لاختبار ما إذا كان الميتفورمين قادراً على تأخير ظهور أو تطور الأمراض المتعددة المرتبطة بالعمر."
+        "text": "من شارك؟ ما المقياس الرئيسي؟ وكم دامت المتابعة؟ يمكن طرح هذه الأسئلة عند قراءة [تجربة شخصية لإطالة العمر](/articles/bryan-johnson-blueprint-anti-aging-longevity/). فمن يغير نومه وغذاءه ونشاطه البدني في وقت واحد يصعب عليه تحديد أثر كل تغيير على حدة."
       },
       {
         "type": "paragraph",
-        "text": "أهمية TAME مفاهيمية بقدر ما هي أهمية دوائية. ويتساءل عما إذا كان من الممكن التعامل مع الشيخوخة كعامل خطر قابل للتعديل وراء العديد من الأمراض بدلاً من اعتبارها مرضًا واحدًا في كل مرة. وهذا تحول كبير في كيفية تفكير الطب في الوقاية."
-      },
-      {
-        "type": "paragraph",
-        "text": "ومع ذلك، لا ينبغي التعامل مع الميتفورمين كدواء مثبت فعاليته في مكافحة الشيخوخة بالنسبة للأشخاص الأصحاء. قد تتأثر الدراسات الرصدية بعوامل مربكة، مثل من يتلقى الدواء، وكيفية علاج مرض السكري، والاختلافات في الوصول إلى الرعاية الصحية. هناك حاجة إلى تجارب سريرية قبل تحويل الفرضية إلى توصية واسعة النطاق."
-      },
-      {
-        "type": "heading",
-        "text": "NAD+، NMN وإشكالية المكملات"
-      },
-      {
-        "type": "paragraph",
-        "text": "NAD+ ضروري لاستقلاب الطاقة الخلوية والعديد من مسارات الإصلاح. تم الإبلاغ عن انخفاض مستويات NAD+ مع التقدم في السن في بعض الأنسجة، مما أدى إلى اهتمام شديد بسلائف NAD+ مثل NR وNMN."
-      },
-      {
-        "type": "paragraph",
-        "text": "إن العلم مثير للاهتمام، لكن السوق الاستهلاكية غالبًا ما تتحرك بشكل أسرع من الأدلة. تشير بعض الدراسات البشرية إلى أن هذه المركبات يمكن أن ترفع المؤشرات الحيوية المرتبطة بـ NAD، لكن رفع العلامة الحيوية ليس مثل إثبات عمر أطول، أو انخفاض خطر الإصابة بالأمراض، أو عكس الشيخوخة."
-      },
-      {
-        "type": "paragraph",
-        "text": "بالنسبة للقراء، فإن التمييز المفيد بسيط: إن بيولوجيا NAD+ شرعية، لكن العديد من ادعاءات المكملات الغذائية لا تزال قبل الدليل السريري. يجب على أي شخص يفكر في المكملات الغذائية أن يفكر في مراقبة الجودة، والتفاعلات الدوائية، والسياق الصحي الشخصي، والإرشادات الطبية بدلاً من التعامل مع تسويق طول العمر عبر الإنترنت كدليل."
-      },
-      {
-        "type": "heading",
-        "text": "الشيخوخة الخلوية والأدوية المزيلة للخلايا الهرمة"
-      },
-      {
-        "type": "paragraph",
-        "text": "تحدث الشيخوخة الخلوية عندما تتوقف الخلايا التالفة أو المجهدة عن الانقسام. وفي بعض السياقات، يحمي هذا من السرطان ويدعم التئام الجروح. ومع ذلك، مع مرور الوقت، يمكن للخلايا الهرمة أن تتراكم وتطلق إشارات التهابية قد تساهم في خلل الأنسجة."
-      },
-      {
-        "type": "paragraph",
-        "text": "إن الأدوية المزيلة للخلايا الهرمة هي إستراتيجيات تجريبية تهدف إلى إزالة بعض الخلايا الهرمة. في الحيوانات، أدت إزالة الخلايا الهرمة إلى نتائج مذهلة في بعض النماذج. عند البشر، لا يزال هذا المجال مبكرًا ومحددًا للغاية. يدرس الباحثون ما إذا كانت الأدوية المزيلة للخلايا الهرمة يمكن أن تساعد في أمراض أو حالات معينة، ولكن لم يتم إثبات استخدامها على نطاق واسع لمكافحة الشيخوخة."
-      },
-      {
-        "type": "paragraph",
-        "text": "التحدي هو الدقة. الخلايا الهرمة ليست ضارة دائمًا، كما أن إزالة الخلايا الخاطئة في الوقت الخطأ قد يكون محفوفًا بالمخاطر. ويعتمد مستقبل هذا المجال على مؤشرات حيوية أفضل، واستهداف أفضل، وتجارب بشرية صارمة."
-      },
-      {
-        "type": "heading",
-        "text": "إعادة البرمجة اللاجينية: قوية ولكنها محفوفة بالمخاطر"
-      },
-      {
-        "type": "paragraph",
-        "text": "تعد إعادة البرمجة اللاجينية واحدة من أكثر الأفكار دراماتيكية في علم طول العمر. المفهوم الأساسي هو أن الخلايا تحمل علامات كيميائية تؤثر على نشاط الجينات، وبعض هذه العلامات تتغير مع تقدم العمر. تحاول إعادة البرمجة الجزئية إعادة ضبط جوانب الهوية الخلوية دون دفع الخلايا إلى حالة تشبه الخلايا الجذعية."
-      },
-      {
-        "type": "paragraph",
-        "text": "وهذا أمر مثير لأن الدراسات التي أجريت على الحيوانات والخلايا تشير إلى إمكانية تغيير بعض السمات المرتبطة بالعمر. كما أنها محفوفة بالمخاطر لأن نفس الآلية التي تجعل إعادة البرمجة قوية يمكن أن تعطل هوية الخلية أو تزيد من المخاوف المتعلقة بالورم إذا لم يتم التحكم فيها بعناية."
-      },
-      {
-        "type": "paragraph",
-        "text": "في عام 2026، تنتمي إعادة البرمجة اللاجينية إلى فئة الأبحاث العلمية الرائدة، وليس فئة مكافحة الشيخوخة الاستهلاكية. قد يشكل ذلك الطب التجديدي في المستقبل، لكنه ليس وسيلة مثبتة ليصبح الناس أصغر سنا بيولوجيا اليوم."
-      },
-      {
-        "type": "heading",
-        "text": "لا يزال نمط الحياة أقوى دليل بشري"
-      },
-      {
-        "type": "paragraph",
-        "text": "يمكن لعلم طول العمر أن يجعل النصائح العادية تبدو أقل مللًا. تؤثر التمارين الرياضية على حساسية الأنسولين وضغط الدم والعضلات والعظام والمزاج والإدراك والالتهابات. يؤثر النوم على تنظيم المناعة والتمثيل الغذائي. تشكل التغذية مخاطر القلب والأوعية الدموية وتكوين الجسم وصحة الأمعاء. يؤثر التواصل الاجتماعي والصحة العقلية على المرونة."
-      },
-      {
-        "type": "paragraph",
-        "text": "هذه التدخلات ليست مثالية وليست في متناول الجميع على قدم المساواة. الوراثة، والدخل، والبيئة، والإجهاد، والحصول على الرعاية الصحية، والتلوث، كلها عوامل تشكل الشيخوخة. لكن السبب وراء استمرار المصادر الطبية الجادة في العودة إلى نمط الحياة والرعاية الوقائية هو أن الأدلة الموجودة لدى البشر أقوى من الأدلة الخاصة بمعظم المركبات المضادة للشيخوخة."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد يجلب المستقبل أدوية تستهدف بيولوجيا الشيخوخة. في الوقت الحالي، يظل الأساس هو إدارة المخاطر المعروفة والحفاظ على قدرة الجسم لأطول فترة ممكنة."
-      },
-      {
-        "type": "heading",
-        "text": "اختبارات العمر البيولوجي: إشارة مفيدة أم تسويق؟"
-      },
-      {
-        "type": "paragraph",
-        "text": "أصبحت اختبارات العمر البيولوجي، بما في ذلك الساعات اللاجينية، أكثر وضوحًا. يمكن أن تكون أدوات بحثية مفيدة وقد تساعد في نهاية المطاف في قياس ما إذا كانت التدخلات تؤثر على بيولوجيا الشيخوخة. ولكن ينبغي تفسير اختبارات المستهلك بحذر."
-      },
-      {
-        "type": "paragraph",
-        "text": "ساعات مختلفة تقيس إشارات مختلفة. يمكن أن تتغير النتائج باختلاف المنهجية وجودة العينة والنظام البيولوجي الذي يتم اختباره. لا يعد انخفاض رقم العمر البيولوجي دليلاً تلقائيًا على أن شخصًا ما قد أضاف سنوات إلى حياته أو منع المرض."
-      },
-      {
-        "type": "paragraph",
-        "text": "إن الاستخدام الأفضل لاختبار العمر البيولوجي هو كجزء من البحث أو التفسير السريري الدقيق، وليس كلوحة نتائج لإجراءات روتينية باهظة الثمن."
-      },
-      {
-        "type": "heading",
-        "text": "ما الذي يمكن أن يتغير بعد ذلك"
-      },
-      {
-        "type": "paragraph",
-        "text": "قد لا تكون أهم التطورات في مكافحة الشيخوخة بمثابة دواء معجزة. وقد تأتي من مؤشرات حيوية أفضل، والكشف المبكر عن الأمراض، والوقاية الدقيقة، والتعديل المناعي الأكثر أمانا، والطب التجديدي، واللقاحات المحسنة لكبار السن، والتجارب التي تقيس النتائج المتعددة المرتبطة بالعمر في وقت واحد."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد يساعد الذكاء الاصطناعي أيضًا الباحثين على تحديد الأنماط في البيانات البيولوجية، وتصميم الأدوية المرشحة، ومطابقة التدخلات مع مجموعات المرضى. لكن الذكاء الاصطناعي لا يلغي الحاجة إلى التجارب السريرية. التنبؤ ليس دليلا."
-      },
-      {
-        "type": "paragraph",
-        "text": "إن المستقبل الأكثر مصداقية ليس العالم الذي تختفي فيه الشيخوخة. إنه عالم يصل فيه عدد أكبر من الناس إلى مراحل عمرية متأخرة مع سنوات أقل من الإعاقة، ووقاية أفضل، وأدوية أكثر استهدافا."
-      },
-      {
-        "type": "heading",
-        "text": "ما الذي ينبغي للقارئ أن يستخلصه؟"
-      },
-      {
-        "type": "paragraph",
-        "text": "إن مكافحة الشيخوخة أمر حقيقي كمجال علمي، ولكن ليس كوعد بسيط للمستهلك. يمكن قياس ودراسة بيولوجيا الشيخوخة. يمكن أن تتأثر بعض الآليات في الحيوانات. يتم اختبار بعض التدخلات على البشر. لكن عكس شيخوخة الإنسان على نطاق واسع لا يزال غير مثبت."
-      },
-      {
-        "type": "paragraph",
-        "text": "السؤال الأفضل ليس ما إذا كان البشر قادرين على التغلب على الشيخوخة. بل هو ما إذا كان العلم يمكن أن يساعد الناس على البقاء في صحة جيدة لفترة أطول مع تجنب الضجيج والتجارب الذاتية غير الآمنة والتسويق المبالغ فيه. وهنا تكمن القصة الحقيقية. وللاطلاع على حالة واقعية، اقرأ عن [برايان جونسون وتجربة بلوبرينت لطول العمر](/articles/bryan-johnson-blueprint-anti-aging-longevity/)."
+        "text": "للحفاظ على الاستقلال في الحياة اليومية، يبرز المعهد الوطني الأميركي للشيخوخة أهمية النشاط البدني والغذاء المتوازن والمتابعة الطبية والصحة النفسية. ولا تبرر هذه الدراسات البدء بتناول دواء موصوف من تلقاء النفس بغرض إطالة العمر. [المعهد الوطني للشيخوخة: ماذا نعرف عن الشيخوخة الصحية؟](https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging)"
       }
     ],
     "sources": [
@@ -39918,39 +39770,30 @@
       {
         "label": "مجلة نيتشر كوميونيكيشنز: الطريق الطويل والمتعرج للتجديد الناجم عن إعادة البرمجة",
         "url": "https://www.nature.com/articles/s41467-024-46020-5"
+      },
+      {
+        "label": "نتائج تجربة بيرل عام 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40188830/"
+      },
+      {
+        "label": "تجربة تبادلية للميتفورمين شملت 14 بالغا",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29383869/"
+      },
+      {
+        "label": "مراجعة ثماني تجارب على مكمل NMN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39531138/"
+      },
+      {
+        "label": "دراسات بشرية عن الراباميسين ومشتقاته",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38310895/"
       }
     ],
-    "faq": [
-      {
-        "question": "هل يمكن بالفعل إبطاء شيخوخة الإنسان؟",
-        "answer": "يمكن أن تتأثر بعض المسارات البيولوجية المرتبطة بالشيخوخة في الحيوانات، وتختبر التجارب البشرية تدخلات مختارة. ولكن لم يثبت أن أي علاج يبطئ أو يعكس شيخوخة الإنسان على نطاق واسع بالنسبة لعامة السكان."
-      },
-      {
-        "question": "ما الفرق بين طول العمر والعمر الصحي؟",
-        "answer": "العمر هو المدة التي يعيشها شخص ما. فترة الصحة هي الفترة التي يقضيها الشخص في صحة جيدة نسبيًا، مع الحفاظ على الوظيفة والتنقل والاستقلال. تركز معظم أبحاث طول العمر الجادة على إطالة سنوات الحياة بصحة جيدة."
-      },
-      {
-        "question": "هل ثبت أن الراباميسين مضاد للشيخوخة؟",
-        "answer": "يمتلك الراباميسين أدلة حيوانية قوية ويتم دراسته على البشر، ولكن لم يتم إثباته كعلاج عام مضاد للشيخوخة لدى الأشخاص الأصحاء. إنه دواء حقيقي له مخاطر محتملة ولا ينبغي استخدامه بشكل عرضي."
-      },
-      {
-        "question": "هل يبطئ الميتفورمين الشيخوخة؟",
-        "answer": "يعد الميتفورمين مرشحًا بحثيًا واعدًا بسبب الأدلة الأيضية والرصدية، ولكن هناك حاجة إلى تجارب سريرية لتحديد ما إذا كان يمكنه تأخير العديد من الأمراض المرتبطة بالعمر لدى الأشخاص دون المبالغة في الأدلة."
-      },
-      {
-        "question": "هل تعمل مكملات NAD+ أو NMN على عكس الشيخوخة؟",
-        "answer": "تعد بيولوجيا NAD+ ذات أهمية علمية، وقد تؤثر بعض المكملات الغذائية على المؤشرات الحيوية المرتبطة بـ NAD. ومع ذلك، فإن تغييرات المؤشرات الحيوية لا تثبت عكس شيخوخة الإنسان، أو حياة أطول أو انخفاض خطر الإصابة بالأمراض."
-      },
-      {
-        "question": "ما هي أفضل استراتيجية مثبتة لمكافحة الشيخوخة اليوم؟",
-        "answer": "ولا تزال أقوى الأدلة البشرية تدعم أساسيات مثل ممارسة النشاط البدني بانتظام، وعدم التدخين، والنوم الصحي، والرعاية الطبية الوقائية، والسيطرة على ضغط الدم، والتطعيم، والتغذية المتوازنة، والتواصل الاجتماعي."
-      }
-    ],
+    "faq": [],
     "headlineHighlights": {
-      "red": "مكافحة الشيخوخة",
-      "gold": "إبطاء شيخوخة الإنسان"
+      "red": "الشيخوخة",
+      "gold": "التجارب البشرية"
     },
-    "readingTimeMinutes": 10
+    "readingTimeMinutes": 4
   },
   {
     "locale": "es",
@@ -39963,10 +39806,10 @@
       "reviewedAt": "2026-10-02",
       "terminologyChecked": true
     },
-    "title": "Antienvejecimiento: ¿Podemos realmente frenar el envejecimiento humano?",
-    "excerpt": "Los científicos se preguntan no sólo cómo vivir más tiempo, sino también si los seres humanos pueden mantenerse más sanos y biológicamente más jóvenes durante más tiempo.",
-    "seoTitle": "Antienvejecimiento: ¿Puede la ciencia realmente frenar el envejecimiento humano?",
-    "description": "¿Se puede realmente frenar el envejecimiento humano? Explore la longevidad, el envejecimiento biológico, la esperanza de vida saludable, la rapamicina, la metformina, el NAD+ y la reprogramación epigenética.",
+    "title": "¿Podemos frenar el envejecimiento? Qué miden los ensayos",
+    "excerpt": "Qué midieron los estudios de rapamicina, metformina y NMN en personas y por qué un marcador biológico no permite saber cuántos años viviremos.",
+    "seoTitle": "¿Podemos frenar el envejecimiento? Qué miden los ensayos",
+    "description": "Qué midieron los estudios de rapamicina, metformina y NMN en personas y por qué un marcador biológico no permite saber cuántos años viviremos.",
     "keywords": [
       "antienvejecimiento",
       "longevidad",
@@ -39984,11 +39827,11 @@
       "senescencia celular",
       "reprogramación epigenética"
     ],
-    "searchIntent": "Entender el antienvejecimiento: ¿podemos realmente frenar el envejecimiento humano?",
+    "searchIntent": "Qué midieron los estudios de rapamicina, metformina y NMN en personas y por qué un marcador biológico no permite saber cuántos años viviremos.",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-06",
-    "updatedAt": "2026-10-02",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/images/articles/anti-aging-human-longevity-2026.jpg",
       "alt": "Concepto de antienvejecimiento y longevidad humana que muestra el envejecimiento biológico, el ADN y el paso del tiempo"
@@ -39996,203 +39839,67 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "El antienvejecimiento solía sonar como una promesa de la industria de la belleza: menos arrugas, mejor piel, un rostro más joven. La ciencia de la longevidad ha llevado la conversación a un lugar más profundo. Los investigadores ahora se preguntan si los procesos biológicos que hacen que las personas se vuelvan más frágiles con la edad pueden medirse, retrasarse o algún día abordarse de manera segura."
+        "text": "Un ensayo de 48 semanas con rapamicina dio dos resultados que parecen contar historias distintas. Las mujeres de uno de los grupos tratados declararon sentir menos dolor y ganaron masa magra. La grasa alrededor de los órganos, la medida principal, no cambió de forma estadísticamente significativa. ¿Cuánto se prolongó la vida de los participantes? El ensayo no lo midió. [Resultados del ensayo PEARL, 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/)"
       },
       {
         "type": "paragraph",
-        "text": "La respuesta es cuidadosa, no mágica. Los científicos han identificado mecanismos relacionados con el envejecimiento, incluidos daños en el ADN, cambios epigenéticos, senescencia celular, inflamación, disfunción mitocondrial y detección alterada de nutrientes. Algunas intervenciones retardan el deterioro de los animales relacionado con el envejecimiento. Un número menor se está probando en humanos. Pero no se ha demostrado que ninguna pastilla, suplemento o procedimiento revierta ampliamente el envejecimiento humano."
-      },
-      {
-        "type": "paragraph",
-        "text": "Esa distinción importa. La ciencia antienvejecimiento más creíble tiene menos que ver con perseguir la inmortalidad y más con la esperanza de vida saludable: los años que las personas pueden vivir con fuerza, cognición, movilidad e independencia. Para obtener más cobertura científica de PRESDA, explore nuestra [Cobertura científica](/category/science/) y nuestro informe sobre [Cuidado de personas mayores con IA en Japón](/articles/japan-enters-ai-care-era/)."
+        "text": "La respuesta depende de qué se mida. Un análisis de sangre puede aclarar un mecanismo. Poder subir escaleras sin ayuda indica cierto grado de autonomía. Para medir directamente la duración de la vida hay que saber cuánto vivieron las personas."
       },
       {
         "type": "heading",
-        "text": "Lo que realmente significa antienvejecimiento"
+        "text": "Por qué importa el resultado principal"
       },
       {
         "type": "paragraph",
-        "text": "En una investigación seria, antienvejecimiento no significa detener el tiempo. Por lo general, significa retardar, prevenir o reparar algunos de los daños biológicos asociados con la edad. Eso puede incluir reducir el riesgo de enfermedades, preservar la función de los órganos, mejorar la resiliencia inmunológica o retrasar el período de discapacidad que a menudo llega tarde en la vida."
+        "text": "Los investigadores de PEARL asignaron al azar a los participantes a recibir rapamicina o placebo. Eligieron como resultado principal la grasa visceral medida mediante una exploración por imagen. También recogieron análisis de sangre, medidas de composición corporal y respuestas a cuestionarios. Cuando se estudian muchas variables y subgrupos, conviene confirmar en otro ensayo un hallazgo que aparece en un solo grupo. [ClinicalTrials.gov: Evaluación participativa del envejecimiento con rapamicina](https://clinicaltrials.gov/study/NCT04488601) [Resultados del ensayo PEARL, 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/)"
       },
       {
         "type": "paragraph",
-        "text": "La edad cronológica es el número de años transcurridos desde el nacimiento. La edad biológica es una estimación de la edad que parece el cuerpo basándose en marcadores moleculares, celulares o fisiológicos. Dos personas pueden tener la misma edad cronológica pero diferir en su condición cardiovascular, masa muscular, presión arterial, inflamación, salud metabólica y resiliencia."
-      },
-      {
-        "type": "paragraph",
-        "text": "Esta es la razón por la que los investigadores de la longevidad a menudo se centran en los años de vida saludable, no solo en la duración total de la vida. Una vida más larga no es automáticamente una vida mejor si los años adicionales están dominados por la enfermedad. La cuestión central es si la medicina puede comprimir la enfermedad y la fragilidad en un período más corto cerca del final de la vida."
+        "text": "Los autores declararon ser empleados y accionistas de AgelessRx. Ese interés económico refuerza la importancia de una réplica independiente. Una revisión de 2024 sobre la rapamicina y sus derivados en humanos encontró mejoras en algunos indicadores inmunitarios, cardiovasculares y cutáneos. Sus autores pidieron un seguimiento más largo. [Resultados del ensayo PEARL, 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/) [Estudios de rapamicina y derivados en humanos](https://pubmed.ncbi.nlm.nih.gov/38310895/)"
       },
       {
         "type": "heading",
-        "text": "La biología del envejecimiento: el marco de los rasgos distintivos"
+        "text": "Qué revelan seis semanas de metformina"
       },
       {
         "type": "paragraph",
-        "text": "Una de las principales razones por las que el antienvejecimiento se ha vuelto científicamente serio es que el envejecimiento ya no se trata como un proceso vago. El marco Hallmarks of Aging, publicado por primera vez en 2013 y ampliado en 2023, organiza el envejecimiento en mecanismos biológicos interconectados."
+        "text": "En un ensayo cruzado, 14 personas de unos 70 años recibieron metformina durante seis semanas y placebo durante otras seis. Cada participante sirvió de control de sí mismo, lo que reduce el efecto de las diferencias individuales. Con metformina, la glucemia dos horas después de una carga de glucosa fue menor. Un seguimiento de semanas no permite saber si aparecerá una enfermedad años después. [Ensayo cruzado de metformina en 14 adultos](https://pubmed.ncbi.nlm.nih.gov/29383869/) [ClinicalTrials.gov: Metformina en el estudio de longevidad](https://clinicaltrials.gov/study/NCT02432287)"
       },
       {
         "type": "paragraph",
-        "text": "El marco ampliado incluye inestabilidad genómica, desgaste de los telómeros, alteraciones epigenéticas, pérdida de proteostasis, macroautofagia alterada, detección desregulada de nutrientes, disfunción mitocondrial, senescencia celular, agotamiento de las células madre, comunicación intercelular alterada, inflamación crónica y disbiosis."
-      },
-      {
-        "type": "paragraph",
-        "text": "Estas características distintivas no son interruptores separados. Interactúan entre sí. Una célula que acumula daños en el ADN puede volverse senescente. Las células senescentes pueden liberar señales inflamatorias. La inflamación crónica puede empeorar la reparación de los tejidos. La disfunción metabólica puede afectar las mitocondrias y la función inmune. El envejecimiento es un problema de la red, no una sola pieza rota."
+        "text": "El proyecto TAME plantea otra pregunta. ¿Podría la metformina retrasar la aparición o la progresión de varias enfermedades crónicas asociadas con la edad? La Federación Estadounidense para la Investigación del Envejecimiento presenta ese objetivo en su propuesta. Responder exige resultados clínicos. [AFAR, estudios sobre metformina y propuesta del ensayo TAME](https://www.afar.org/news/afar-responds-to-wall-street-journal-article-on-metformin-and-extending-healthspan-1)"
       },
       {
         "type": "heading",
-        "text": "¿Se puede ralentizar el envejecimiento humano?"
+        "text": "Qué estudiaron los ensayos con NMN"
       },
       {
         "type": "paragraph",
-        "text": "La evidencia más sólida de que es posible ralentizar el envejecimiento todavía proviene de modelos animales, no de humanos. La restricción calórica, los cambios genéticos, las vías similares a la rapamicina y otras intervenciones han ampliado la duración de la vida o mejorado los marcadores de salud en los organismos de laboratorio. Traducir esos hallazgos a una medicina humana segura es mucho más difícil."
-      },
-      {
-        "type": "paragraph",
-        "text": "Los humanos viven durante décadas, tienen genética diversa, diferentes estilos de vida e historias de enfermedades complejas. Un tratamiento que prolonga la duración de la vida de los ratones puede fallar en las personas, producir efectos secundarios inaceptables o ayudar sólo a grupos específicos. Por eso los investigadores responsables evitan decir que un compuesto es un tratamiento antienvejecimiento para humanos hasta que los resultados clínicos lo respalden."
-      },
-      {
-        "type": "paragraph",
-        "text": "Lo que ya está bien respaldado es menos glamoroso pero poderoso: la actividad física regular, no fumar, dormir bien, controlar la presión arterial, la vacunación, la nutrición equilibrada, la conexión social, la atención preventiva y el tratamiento de enfermedades crónicas afectan el envejecimiento saludable. El Instituto Nacional sobre el Envejecimiento enfatiza estos fundamentos porque tienen evidencia humana detrás de ellos."
+        "text": "Una revisión de ocho ensayos aleatorizados sobre el mononucleótido de nicotinamida (NMN) reunió datos de 342 adultos de mediana edad y mayores. Los estudios duraron entre 14 días y 12 semanas. Los resultados combinados no mostraron mejoras estadísticamente significativas de la glucosa ni de la insulina en ayunas. Los efectos a largo plazo siguen sin aclararse. [Revisión de ocho ensayos de NMN](https://pubmed.ncbi.nlm.nih.gov/39531138/)"
       },
       {
         "type": "heading",
-        "text": "Rapamicina: el fármaco para la longevidad que más atención recibe"
+        "text": "¿Puede retroceder un reloj biológico?"
       },
       {
         "type": "paragraph",
-        "text": "La rapamicina es uno de los compuestos más discutidos en la investigación de la longevidad porque se dirige a mTOR, una vía de detección de nutrientes involucrada en el crecimiento, el metabolismo y el mantenimiento celular. En estudios con animales, la rapamicina ha demostrado repetidamente efectos sobre la longevidad, por lo que atrae una gran atención científica."
+        "text": "En 2013, un grupo de investigadores propuso nueve rasgos del envejecimiento. En 2023 amplió la lista a doce, entre ellos la inflamación crónica y la acumulación de células que han dejado de dividirse. Este marco organiza las preguntas de investigación sin asignar una edad biológica única a cada persona. [Cell / PubMed: Las características del envejecimiento](https://pubmed.ncbi.nlm.nih.gov/23746838/) [Cell, mecanismos del envejecimiento en 2023](https://pubmed.ncbi.nlm.nih.gov/36599349/)"
       },
       {
         "type": "paragraph",
-        "text": "Pero la rapamicina también es un fármaco real con riesgos reales. Se utiliza clínicamente en contextos como la medicina de trasplantes y tiene efectos relacionados con el sistema inmunológico. Eso significa que la cuestión no es simplemente si la rapamicina puede influir en la biología del envejecimiento. La pregunta es si alguna dosis, esquema o compuesto relacionado puede mejorar la salud humana de manera suficientemente segura como para justificar su uso fuera de indicaciones médicas específicas."
-      },
-      {
-        "type": "paragraph",
-        "text": "Los ensayos en humanos con rapamicina o fármacos similares están explorando resultados inmunológicos, cardíacos, cutáneos y relacionados con el envejecimiento, pero esto no es lo mismo que una prueba de que los adultos sanos deben tomarla para prolongar su longevidad. La posición responsable en 2026 es que la rapamicina es prometedora, se estudia activamente y no está establecida como terapia antienvejecimiento general."
+        "text": "Un artículo de perspectiva de 2024 en Nature Communications plantea el problema para la reprogramación celular. Un reloj epigenético estima la edad a partir de patrones moleculares. Podría indicar una edad menor sin que mejorara la función de la célula. Afirmar que ha rejuvenecido exige medir también lo que puede hacer. [Comunicaciones de la naturaleza: el largo y sinuoso camino del rejuvenecimiento inducido por la reprogramación](https://www.nature.com/articles/s41467-024-46020-5)"
       },
       {
         "type": "heading",
-        "text": "Metformina y la cuestión TAME"
+        "text": "Tres preguntas ante una promesa de longevidad"
       },
       {
         "type": "paragraph",
-        "text": "La metformina es un fármaco para la diabetes ampliamente utilizado que se convirtió en un candidato para la longevidad debido a la evidencia observacional, el trabajo con animales y sus efectos sobre el metabolismo y las vías relacionadas con la inflamación. El proyecto TAME, abreviatura de Targeting Aging with Metformin, fue diseñado para probar si la metformina podría retrasar la aparición o la progresión de múltiples enfermedades relacionadas con la edad."
+        "text": "¿Quién participó? ¿Cuál era el resultado principal? ¿Cuánto duró el seguimiento? Aplique esas preguntas a un [experimento personal de longevidad](/articles/bryan-johnson-blueprint-anti-aging-longevity/). Si una persona cambia a la vez el sueño, la dieta y el ejercicio, sus registros no permiten aislar el efecto de cada cambio."
       },
       {
         "type": "paragraph",
-        "text": "La importancia de TAME es tanto conceptual como farmacéutica. Se pregunta si el envejecimiento puede abordarse como un factor de riesgo modificable detrás de varias enfermedades en lugar de una enfermedad a la vez. Se trata de un cambio importante en la forma en que la medicina piensa acerca de la prevención."
-      },
-      {
-        "type": "paragraph",
-        "text": "Aún así, la metformina no debe tratarse como un medicamento antienvejecimiento probado para personas sanas. Los estudios observacionales pueden verse confundidos por quién recibe el medicamento, cómo se trata la diabetes y las diferencias en el acceso a la atención médica. Se necesitan ensayos clínicos antes de convertir una hipótesis en una recomendación amplia."
-      },
-      {
-        "type": "heading",
-        "text": "NAD+, NMN y el problema de los suplementos"
-      },
-      {
-        "type": "paragraph",
-        "text": "NAD+ es esencial para el metabolismo energético celular y varias vías de reparación. Se informa que los niveles de NAD+ disminuyen con la edad en algunos tejidos, lo que ha generado un gran interés en los precursores de NAD+ como NR y NMN."
-      },
-      {
-        "type": "paragraph",
-        "text": "La ciencia es interesante, pero el mercado de consumo a menudo avanza más rápido que la evidencia. Algunos estudios en humanos sugieren que estos compuestos pueden aumentar los biomarcadores relacionados con NAD, pero aumentar un biomarcador no es lo mismo que demostrar una vida más larga, un menor riesgo de enfermedad o un envejecimiento revertido."
-      },
-      {
-        "type": "paragraph",
-        "text": "Para los lectores, la distinción útil es simple: la biología NAD+ es legítima, pero muchas afirmaciones sobre suplementos siguen estando por delante de la prueba clínica. Cualquiera que esté considerando tomar suplementos debería pensar en el control de calidad, las interacciones entre medicamentos, el contexto de salud personal y la orientación médica en lugar de tratar el marketing de longevidad en línea como evidencia."
-      },
-      {
-        "type": "heading",
-        "text": "Senescencia celular y senolíticos"
-      },
-      {
-        "type": "paragraph",
-        "text": "La senescencia celular ocurre cuando las células dañadas o estresadas dejan de dividirse. En algunos contextos, esto protege contra el cáncer y favorece la cicatrización de heridas. Sin embargo, con el tiempo, las células senescentes pueden acumularse y liberar señales inflamatorias que pueden contribuir a la disfunción del tejido."
-      },
-      {
-        "type": "paragraph",
-        "text": "Los senolíticos son estrategias experimentales destinadas a eliminar ciertas células senescentes. En animales, la eliminación de células senescentes ha producido resultados sorprendentes en algunos modelos. En humanos, el campo aún es temprano y muy específico. Los investigadores están estudiando si los senolíticos podrían ayudar a enfermedades o afecciones particulares, pero no está probado su uso amplio contra el envejecimiento."
-      },
-      {
-        "type": "paragraph",
-        "text": "El desafío es la precisión. Las células senescentes no siempre son dañinas y eliminar las células equivocadas en el momento equivocado podría ser arriesgado. El futuro de este campo depende de mejores biomarcadores, mejores objetivos y ensayos rigurosos en humanos."
-      },
-      {
-        "type": "heading",
-        "text": "Reprogramación epigenética: poderosa pero arriesgada"
-      },
-      {
-        "type": "paragraph",
-        "text": "La reprogramación epigenética es una de las ideas más dramáticas en la ciencia de la longevidad. El concepto básico es que las células portan marcas químicas que influyen en la actividad genética y algunas de estas marcas cambian con la edad. La reprogramación parcial intenta restablecer aspectos de la identidad celular sin empujar a las células a un estado similar al de las células madre."
-      },
-      {
-        "type": "paragraph",
-        "text": "Esto es interesante porque los estudios en animales y células sugieren que algunas características relacionadas con la edad pueden cambiarse. También es riesgoso porque la misma maquinaria que hace que la reprogramación sea poderosa puede alterar la identidad celular o aumentar las preocupaciones relacionadas con los tumores si no se controla cuidadosamente."
-      },
-      {
-        "type": "paragraph",
-        "text": "En 2026, la reprogramación epigenética pertenece a la categoría de ciencia de frontera, no a los tratamientos antienvejecimiento de consumo. Puede dar forma a la futura medicina regenerativa, pero no es una forma comprobada de que las personas se vuelvan biológicamente más jóvenes hoy en día."
-      },
-      {
-        "type": "heading",
-        "text": "El estilo de vida sigue siendo la evidencia humana más fuerte"
-      },
-      {
-        "type": "paragraph",
-        "text": "La ciencia de la longevidad puede hacer que los consejos ordinarios parezcan menos aburridos. El ejercicio influye en la sensibilidad a la insulina, la presión arterial, los músculos, los huesos, el estado de ánimo, la cognición y la inflamación. El sueño afecta la regulación inmune y metabólica. La nutrición influye en el riesgo cardiovascular, la composición corporal y la salud intestinal. La conexión social y la salud mental influyen en la resiliencia."
-      },
-      {
-        "type": "paragraph",
-        "text": "Estas intervenciones no son perfectas ni igualmente accesibles para todos. La genética, los ingresos, el medio ambiente, el estrés, el acceso a la atención médica y la contaminación influyen en el envejecimiento. Pero la razón por la que fuentes médicas serias siguen volviendo al estilo de vida y la atención preventiva es que la evidencia en humanos es más fuerte que la evidencia para la mayoría de los compuestos antienvejecimiento."
-      },
-      {
-        "type": "paragraph",
-        "text": "El futuro puede traer medicamentos que se dirijan a la biología del envejecimiento. Por ahora, la base sigue siendo controlar los riesgos conocidos y conservar las capacidades del cuerpo durante el mayor tiempo posible."
-      },
-      {
-        "type": "heading",
-        "text": "Pruebas de edad biológica: ¿señal útil o marketing?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Las pruebas de edad biológica, incluidos los relojes epigenéticos, son cada vez más visibles. Pueden ser herramientas de investigación útiles y eventualmente pueden ayudar a medir si las intervenciones afectan la biología del envejecimiento. Pero las pruebas de consumo deben interpretarse con cautela."
-      },
-      {
-        "type": "paragraph",
-        "text": "Diferentes relojes miden diferentes señales. Los resultados pueden cambiar según la metodología, la calidad de la muestra y el sistema biológico que se está probando. Un número de edad biológica más bajo no es automáticamente una prueba de que alguien haya agregado años a su vida o haya prevenido enfermedades."
-      },
-      {
-        "type": "paragraph",
-        "text": "El mejor uso de las pruebas de edad biológica es como parte de una investigación o una interpretación clínica cuidadosa, no como una puntuación para justificar rutinas costosas."
-      },
-      {
-        "type": "heading",
-        "text": "¿Qué podría cambiar a continuación?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Es posible que los avances antienvejecimiento más importantes no lleguen como un fármaco milagroso. Pueden provenir de mejores biomarcadores, detección más temprana de enfermedades, prevención de precisión, modulación inmune más segura, medicina regenerativa, vacunas mejoradas para adultos mayores y ensayos que miden múltiples resultados relacionados con la edad a la vez."
-      },
-      {
-        "type": "paragraph",
-        "text": "La inteligencia artificial también puede ayudar a los investigadores a identificar patrones en datos biológicos, diseñar candidatos a fármacos y relacionar intervenciones con grupos de pacientes. Pero la IA no elimina la necesidad de realizar ensayos clínicos. La predicción no es una prueba."
-      },
-      {
-        "type": "paragraph",
-        "text": "El futuro más creíble no es un mundo donde el envejecimiento desaparezca. Es un mundo en el que más personas llegan a una edad avanzada con menos años de discapacidad, una mejor prevención y una medicina más específica."
-      },
-      {
-        "type": "heading",
-        "text": "Lo que los lectores deberían aprender"
-      },
-      {
-        "type": "paragraph",
-        "text": "El antienvejecimiento es real como campo científico, pero no como una simple promesa al consumidor. La biología del envejecimiento se puede medir y estudiar. Algunos mecanismos pueden verse influenciados en los animales. Algunas intervenciones se están probando en humanos. Pero la reversión generalizada de la edad humana aún no se ha demostrado."
-      },
-      {
-        "type": "paragraph",
-        "text": "La mejor pregunta no es si los humanos pueden vencer el envejecimiento. Se trata de si la ciencia puede ayudar a las personas a mantenerse saludables por más tiempo evitando al mismo tiempo las exageraciones, la autoexperimentación insegura y el marketing exagerado. Ahí es donde está la verdadera historia. Como caso real, lea sobre [Bryan Johnson y su experimento de longevidad Blueprint](/articles/bryan-johnson-blueprint-anti-aging-longevity/)."
+        "text": "Para conservar la autonomía, el Instituto Nacional sobre el Envejecimiento de Estados Unidos destaca la actividad física, la alimentación equilibrada, el seguimiento médico y la salud mental. Estos estudios no justifican empezar por cuenta propia a tomar un medicamento de prescripción para vivir más años. [Instituto Nacional sobre el Envejecimiento: ¿Qué sabemos sobre el envejecimiento saludable?](https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging)"
       }
     ],
     "sources": [
@@ -40223,39 +39930,30 @@
       {
         "label": "Comunicaciones de la naturaleza: el largo y sinuoso camino del rejuvenecimiento inducido por la reprogramación",
         "url": "https://www.nature.com/articles/s41467-024-46020-5"
+      },
+      {
+        "label": "Resultados del ensayo PEARL, 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40188830/"
+      },
+      {
+        "label": "Ensayo cruzado de metformina en 14 adultos",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29383869/"
+      },
+      {
+        "label": "Revisión de ocho ensayos de NMN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39531138/"
+      },
+      {
+        "label": "Estudios de rapamicina y derivados en humanos",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38310895/"
       }
     ],
-    "faq": [
-      {
-        "question": "¿Se puede realmente frenar el envejecimiento humano?",
-        "answer": "Algunas vías biológicas relacionadas con el envejecimiento pueden verse influenciadas en animales, y se están probando intervenciones seleccionadas en ensayos en humanos. Pero no se ha demostrado que ningún tratamiento desacelere o revierta en términos generales el envejecimiento humano en la población general."
-      },
-      {
-        "question": "¿Cuál es la diferencia entre duración de la vida y esperanza de vida saludable?",
-        "answer": "La duración de la vida indica cuánto tiempo vive una persona. La esperanza de vida saludable es el período vivido con una salud relativamente buena, conservando la función, la movilidad y la independencia. La investigación más rigurosa sobre longevidad se centra en prolongar esos años de vida saludable."
-      },
-      {
-        "question": "¿Está probada la rapamicina como antienvejecimiento?",
-        "answer": "La rapamicina tiene una sólida evidencia en animales y se está estudiando en humanos, pero no está probada como un tratamiento antienvejecimiento general para personas sanas. Es un fármaco real con riesgos potenciales y no debe usarse de manera casual."
-      },
-      {
-        "question": "¿La metformina retarda el envejecimiento?",
-        "answer": "La metformina es un candidato de investigación prometedor debido a la evidencia metabólica y observacional, pero se necesitan ensayos clínicos para determinar si puede retrasar múltiples enfermedades relacionadas con la edad en las personas sin exagerar la evidencia."
-      },
-      {
-        "question": "¿Los suplementos de NAD+ o NMN revierten el envejecimiento?",
-        "answer": "La biología de NAD+ es científicamente importante y algunos suplementos pueden afectar los biomarcadores relacionados con NAD. Sin embargo, los cambios en los biomarcadores no prueban una reversión de la edad humana, una vida más larga o un menor riesgo de enfermedad."
-      },
-      {
-        "question": "¿Cuál es la mejor estrategia antienvejecimiento probada en la actualidad?",
-        "answer": "La evidencia humana más sólida todavía respalda principios fundamentales como la actividad física regular, no fumar, un sueño saludable, atención médica preventiva, control de la presión arterial, vacunación, nutrición equilibrada y conexión social."
-      }
-    ],
+    "faq": [],
     "headlineHighlights": {
-      "red": "Antienvejecimiento",
-      "gold": "envejecimiento humano"
+      "red": "envejecimiento",
+      "gold": "ensayos"
     },
-    "readingTimeMinutes": 10
+    "readingTimeMinutes": 4
   },
   {
     "locale": "fr",
@@ -40268,10 +39966,10 @@
       "reviewedAt": "2026-10-02",
       "terminologyChecked": true
     },
-    "title": "Anti-âge : peut-on réellement ralentir le vieillissement humain ?",
-    "excerpt": "Les scientifiques cherchent à savoir non seulement comment vivre plus longtemps, mais aussi comment rester en meilleure santé et biologiquement plus jeune plus longtemps.",
-    "seoTitle": "Anti-âge : la science peut-elle vraiment ralentir le vieillissement humain ?",
-    "description": "Peut-on ralentir le vieillissement humain ? Longévité, vie en bonne santé, rapamycine, metformine, NAD+ et reprogrammation épigénétique : ce que dit la recherche.",
+    "title": "Peut-on ralentir le vieillissement ? Ce que mesurent les essais",
+    "excerpt": "Rapamycine, metformine et NMN chez l’humain. Quels résultats les essais ont-ils mesurés et pourquoi un marqueur biologique ne prédit-il pas la durée de vie ?",
+    "seoTitle": "Peut-on ralentir le vieillissement ? Ce que mesurent les essais",
+    "description": "Rapamycine, metformine et NMN chez l’humain. Quels résultats les essais ont-ils mesurés et pourquoi un marqueur biologique ne prédit-il pas la durée de vie ?",
     "keywords": [
       "anti-âge",
       "longévité",
@@ -40289,11 +39987,11 @@
       "sénescence cellulaire",
       "reprogrammation épigénétique"
     ],
-    "searchIntent": "Comprendre l’anti-âge : peut-on réellement ralentir le vieillissement humain ?",
+    "searchIntent": "Rapamycine, metformine et NMN chez l’humain. Quels résultats les essais ont-ils mesurés et pourquoi un marqueur biologique ne prédit-il pas la durée de vie ?",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-06",
-    "updatedAt": "2026-10-02",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/images/articles/anti-aging-human-longevity-2026.jpg",
       "alt": "Illustration de la lutte contre le vieillissement et de la longévité humaine, associant vieillissement biologique, ADN et passage du temps"
@@ -40301,203 +39999,67 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "L’anti-âge évoquait autrefois les promesses de l’industrie cosmétique : moins de rides, une plus belle peau, un visage d’apparence plus jeune. La science de la longévité a élargi le débat. Les chercheurs se demandent désormais si les processus biologiques qui nous fragilisent avec l’âge peuvent être mesurés, retardés ou, un jour, ciblés sans danger."
+        "text": "Un essai de 48 semaines sur la rapamycine a donné deux résultats qui semblent raconter des histoires différentes. Dans un groupe de traitement, les femmes ont signalé moins de douleurs et gagné de la masse maigre. Le critère principal, la graisse autour des organes, n’a pas varié de façon statistiquement significative. De combien leur vie a-t-elle été prolongée ? L’essai ne le mesurait pas. [Résultats de l’essai PEARL, 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/)"
       },
       {
         "type": "paragraph",
-        "text": "La réponse appelle la prudence, pas la magie. Les scientifiques ont identifié plusieurs mécanismes liés au vieillissement : lésions de l’ADN, modifications épigénétiques, sénescence cellulaire, inflammation, dysfonctionnement mitochondrial et altération des mécanismes de détection des nutriments. Certaines interventions ralentissent le déclin lié à l’âge chez l’animal. Un nombre plus restreint fait l’objet d’essais chez l’être humain. Mais aucun médicament, complément ou procédé n’a démontré sa capacité à inverser globalement le vieillissement humain."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cette distinction est essentielle. Les travaux les plus solides portent moins sur la quête de l’immortalité que sur la durée de vie en bonne santé : les années vécues en conservant force physique, facultés cognitives, mobilité et autonomie. Retrouvez d’autres sujets dans la [rubrique Science de PRESDA](/category/science/) et notre article sur [l’intelligence artificielle au service des personnes âgées au Japon](/articles/japan-enters-ai-care-era/)."
+        "text": "Tout dépend du résultat étudié. Une analyse sanguine peut éclairer un mécanisme. Pouvoir monter un escalier sans aide renseigne sur l’autonomie. Pour mesurer la durée de vie elle-même, il faut savoir combien de temps les personnes ont vécu."
       },
       {
         "type": "heading",
-        "text": "Ce que signifie réellement l’anti-âge"
+        "text": "Pourquoi le critère principal compte"
       },
       {
         "type": "paragraph",
-        "text": "Dans la recherche sérieuse, lutter contre le vieillissement ne signifie pas arrêter le temps. Il s’agit généralement de ralentir, de prévenir ou de réparer une partie des dommages biologiques liés à l’âge. Cela peut consister à réduire le risque de maladie, préserver le fonctionnement des organes, renforcer la capacité de réaction du système immunitaire ou retarder la période de perte d’autonomie qui survient souvent en fin de vie."
+        "text": "Les chercheurs de PEARL ont réparti les participants au hasard entre rapamycine et placebo. Ils ont choisi comme critère principal la graisse viscérale mesurée par imagerie. Ils ont aussi recueilli des analyses de sang, des mesures de composition corporelle et des réponses à des questionnaires. Quand on multiplie les critères et les sous-groupes, un résultat encourageant dans un seul groupe demande confirmation. [ClinicalTrials.gov : Évaluation participative du vieillissement avec la rapamycine](https://clinicaltrials.gov/study/NCT04488601) [Résultats de l’essai PEARL, 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/)"
       },
       {
         "type": "paragraph",
-        "text": "L'âge chronologique est le nombre d'années depuis la naissance. L'âge biologique est une estimation de l'âge du corps sur la base de marqueurs moléculaires, cellulaires ou physiologiques. Deux personnes peuvent avoir le même âge chronologique mais différer par leur forme cardiovasculaire, leur masse musculaire, leur tension artérielle, leur inflammation, leur santé métabolique et leur résilience."
-      },
-      {
-        "type": "paragraph",
-        "text": "C’est pourquoi les chercheurs s’intéressent souvent à la durée de vie en bonne santé, et pas seulement à la longévité. Vivre plus longtemps ne signifie pas nécessairement vivre mieux si les années gagnées sont dominées par la maladie. La question centrale est de savoir si la médecine peut concentrer la maladie et la fragilité sur une période plus courte en fin de vie."
+        "text": "Les auteurs déclarent être salariés et actionnaires d’AgelessRx. Ce lien financier renforce l’intérêt d’une reproduction indépendante des résultats. En 2024, une revue des études humaines sur la rapamycine et ses dérivés a relevé des améliorations de certains paramètres immunitaires, cardiovasculaires et cutanés. Ses auteurs préconisent un suivi plus long. [Résultats de l’essai PEARL, 2025](https://pubmed.ncbi.nlm.nih.gov/40188830/) [Études de la rapamycine et de ses dérivés chez l’humain](https://pubmed.ncbi.nlm.nih.gov/38310895/)"
       },
       {
         "type": "heading",
-        "text": "La biologie du vieillissement : ses mécanismes fondamentaux"
+        "text": "Ce que révèlent six semaines de metformine"
       },
       {
         "type": "paragraph",
-        "text": "Si la lutte contre le vieillissement est devenue un domaine de recherche à part entière, c’est notamment parce que le vieillissement n’est plus envisagé comme un processus unique et vague. Le cadre des « Hallmarks of Aging », ou caractéristiques fondamentales du vieillissement, publié en 2013 puis enrichi en 2023, le décrit à travers des mécanismes biologiques interdépendants."
+        "text": "Dans un essai croisé, 14 personnes d’environ 70 ans ont reçu chacune de la metformine pendant six semaines et un placebo pendant six semaines. Chaque personne servait de témoin à elle-même, ce qui limite les effets des différences individuelles. Sous metformine, la glycémie deux heures après une charge en glucose était plus basse. Ce suivi de quelques semaines ne permet pas de savoir si une maladie surviendra des années plus tard. [Essai croisé sur la metformine chez 14 adultes](https://pubmed.ncbi.nlm.nih.gov/29383869/) [ClinicalTrials.gov : Étude sur la metformine et la longévité](https://clinicaltrials.gov/study/NCT02432287)"
       },
       {
         "type": "paragraph",
-        "text": "Ce cadre élargi comprend l’instabilité génomique, le raccourcissement des télomères, les altérations épigénétiques, la perte de protéostasie, l’altération de la macroautophagie, la dérégulation de la détection des nutriments, le dysfonctionnement mitochondrial, la sénescence cellulaire, l’épuisement des cellules souches, les perturbations de la communication intercellulaire, l’inflammation chronique et la dysbiose."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ces mécanismes ne sont pas des interrupteurs indépendants : ils interagissent. Une cellule qui accumule des lésions de l’ADN peut devenir sénescente. Les cellules sénescentes peuvent émettre des signaux inflammatoires. Une inflammation chronique peut compromettre la réparation des tissus. Un dérèglement métabolique peut affecter les mitochondries et la fonction immunitaire. Le vieillissement met en jeu tout un réseau, pas une seule pièce défectueuse."
+        "text": "Le projet TAME pose une autre question. La metformine pourrait-elle retarder l’apparition ou la progression de plusieurs maladies chroniques liées à l’âge ? La fédération américaine pour la recherche sur le vieillissement présente cet objectif dans son projet. La réponse exige des résultats cliniques. [AFAR, recherches sur la metformine et projet d’essai TAME](https://www.afar.org/news/afar-responds-to-wall-street-journal-article-on-metformin-and-extending-healthspan-1)"
       },
       {
         "type": "heading",
-        "text": "Le vieillissement humain peut-il être ralenti ?"
+        "text": "Les essais sur le NMN"
       },
       {
         "type": "paragraph",
-        "text": "Les preuves les plus solides d’un ralentissement du vieillissement proviennent encore de modèles animaux, et non de l’être humain. La restriction calorique, les modifications génétiques, l’action sur des voies comme celles ciblées par la rapamycine et d’autres interventions ont prolongé la vie ou amélioré des indicateurs de santé chez des organismes de laboratoire. Transformer ces résultats en traitements sûrs pour l’être humain est bien plus difficile."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les humains vivent des décennies, ont une génétique diversifiée, des modes de vie différents et des antécédents de maladies complexes. Un traitement qui prolonge la durée de vie des souris peut échouer chez l’homme, produire des effets secondaires inacceptables ou n’aider que des groupes spécifiques. C’est pourquoi les chercheurs responsables évitent de dire qu’un composé est un traitement anti-âge pour les humains jusqu’à ce que des résultats cliniques le confirment."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les mesures dont l’intérêt est déjà bien établi sont moins spectaculaires, mais importantes : activité physique régulière, absence de tabagisme, sommeil de qualité, contrôle de la tension artérielle, vaccination, alimentation équilibrée, liens sociaux, soins préventifs et prise en charge des maladies chroniques influencent le vieillissement en bonne santé. L’Institut national américain sur le vieillissement insiste sur ces fondamentaux, car leur intérêt est étayé par des études chez l’être humain."
+        "text": "Une synthèse de huit essais randomisés sur le mononucléotide de nicotinamide (NMN) a porté sur 342 adultes d’âge moyen ou avancé. Les essais ont duré de 14 jours à 12 semaines. Les résultats combinés n’ont montré aucune amélioration statistiquement significative de la glycémie ou de l’insuline à jeun. Les effets à long terme restent incertains. [Synthèse de huit essais sur le NMN](https://pubmed.ncbi.nlm.nih.gov/39531138/)"
       },
       {
         "type": "heading",
-        "text": "Rapamycine : une piste particulièrement suivie pour la longévité"
+        "text": "Peut-on faire reculer une horloge biologique ?"
       },
       {
         "type": "paragraph",
-        "text": "La rapamycine est l’un des composés les plus étudiés dans la recherche sur la longévité. Elle cible mTOR, une voie de détection des nutriments qui intervient dans la croissance, le métabolisme et l’entretien des cellules. Plusieurs études animales ont montré des effets sur la durée de vie, ce qui explique l’intérêt scientifique qu’elle suscite."
+        "text": "En 2013, des chercheurs ont proposé neuf caractéristiques du vieillissement. En 2023, la liste est passée à douze. Elle comprend l’inflammation chronique et l’accumulation de cellules qui ont cessé de se diviser. Ce cadre organise les questions de recherche sans attribuer un âge biologique unique à chaque personne. [Cell / PubMed : Les caractéristiques du vieillissement](https://pubmed.ncbi.nlm.nih.gov/23746838/) [Cell, les mécanismes du vieillissement en 2023](https://pubmed.ncbi.nlm.nih.gov/36599349/)"
       },
       {
         "type": "paragraph",
-        "text": "La rapamycine reste cependant un médicament comportant des risques réels. Elle est notamment utilisée en médecine de transplantation et agit sur le système immunitaire. La question n’est donc pas simplement de savoir si elle peut influencer les mécanismes du vieillissement. Il faut déterminer si une dose, un rythme d’administration ou un composé apparenté peut prolonger la vie en bonne santé avec une sécurité suffisante pour justifier un usage hors d’indications médicales précises."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les essais chez l’être humain portant sur la rapamycine ou des médicaments apparentés étudient leurs effets sur l’immunité, le cœur, la peau et différents aspects du vieillissement. Cela ne démontre pas que les adultes en bonne santé devraient en prendre pour vivre plus longtemps. En 2026, une présentation rigoureuse doit la décrire comme une piste prometteuse et activement étudiée, sans la présenter comme un traitement anti-âge général établi."
+        "text": "Un article de réflexion paru en 2024 dans Nature Communications expose le problème pour la reprogrammation cellulaire. Une horloge épigénétique estime l’âge à partir de motifs moléculaires. Elle pourrait indiquer un âge plus jeune sans que la cellule fonctionne mieux. Pour parler de rajeunissement, il faudrait aussi mesurer ce que la cellule peut accomplir. [Nature Communications : le chemin long et sinueux du rajeunissement induit par la reprogrammation](https://www.nature.com/articles/s41467-024-46020-5)"
       },
       {
         "type": "heading",
-        "text": "La metformine et la question TAME"
+        "text": "Trois questions pour évaluer une promesse de longévité"
       },
       {
         "type": "paragraph",
-        "text": "La metformine, largement utilisée contre le diabète, est devenue une piste de recherche sur la longévité en raison d’observations cliniques, de travaux chez l’animal et de ses effets sur le métabolisme et certaines voies de l’inflammation. Le projet TAME, pour Targeting Aging with Metformin (« cibler le vieillissement avec la metformine »), a été conçu pour déterminer si elle peut retarder l’apparition ou la progression de plusieurs maladies liées à l’âge."
+        "text": "Qui a participé ? Quel était le critère principal ? Combien de temps a duré le suivi ? Appliquez ces questions à une [expérience individuelle sur la longévité](/articles/bryan-johnson-blueprint-anti-aging-longevity/). Si une personne modifie à la fois son sommeil, son alimentation et son activité physique, son bilan ne permet pas d’isoler l’effet de chaque changement."
       },
       {
         "type": "paragraph",
-        "text": "L’intérêt de TAME est autant conceptuel que pharmaceutique. Le projet pose la question du vieillissement comme facteur de risque modifiable commun à plusieurs maladies, plutôt que d’aborder celles-ci une par une. Cela marque un changement majeur dans la manière de concevoir la prévention."
-      },
-      {
-        "type": "paragraph",
-        "text": "La metformine ne doit toutefois pas être présentée comme un traitement anti-âge éprouvé pour les personnes en bonne santé. Les résultats des études observationnelles peuvent être influencés par le profil des patients qui reçoivent le médicament, la prise en charge de leur diabète et les différences d’accès aux soins. Des essais cliniques sont nécessaires avant de transformer une hypothèse en recommandation générale."
-      },
-      {
-        "type": "heading",
-        "text": "NAD+, NMN et les limites des compléments alimentaires"
-      },
-      {
-        "type": "paragraph",
-        "text": "NAD+ est essentiel au métabolisme énergétique cellulaire et à plusieurs voies de réparation. Les niveaux de NAD+ diminueraient avec l’âge dans certains tissus, ce qui a conduit à un intérêt intense pour les précurseurs du NAD+ tels que le NR et le NMN."
-      },
-      {
-        "type": "paragraph",
-        "text": "La recherche est intéressante, mais le marché grand public va souvent plus vite que les preuves. Certaines études chez l’être humain suggèrent que ces composés peuvent augmenter des biomarqueurs liés au NAD. Une telle hausse ne démontre cependant ni un allongement de la vie, ni une diminution du risque de maladie, ni une inversion du vieillissement."
-      },
-      {
-        "type": "paragraph",
-        "text": "La distinction à retenir est simple : la biologie du NAD+ est un véritable sujet scientifique, mais de nombreuses promesses commerciales concernant les compléments dépassent encore les preuves cliniques. Avant d’envisager leur prise, il faut considérer le contrôle de leur qualité, les interactions médicamenteuses, sa situation de santé et l’avis d’un professionnel, plutôt que de prendre le marketing en ligne pour une preuve."
-      },
-      {
-        "type": "heading",
-        "text": "Sénescence cellulaire et sénolytiques"
-      },
-      {
-        "type": "paragraph",
-        "text": "La sénescence cellulaire se produit lorsque les cellules endommagées ou stressées cessent de se diviser. Dans certains contextes, cela protège contre le cancer et favorise la cicatrisation des plaies. Cependant, au fil du temps, les cellules sénescentes peuvent s’accumuler et libérer des signaux inflammatoires susceptibles de contribuer au dysfonctionnement des tissus."
-      },
-      {
-        "type": "paragraph",
-        "text": "Les approches sénolytiques visent, à titre expérimental, à éliminer certaines cellules sénescentes. Chez l’animal, leur élimination a donné des résultats remarquables dans certains modèles. Chez l’être humain, la recherche en est encore à ses débuts et porte sur des situations précises. Les scientifiques étudient leur intérêt éventuel dans certaines maladies ou affections, mais leur efficacité comme traitement anti-âge général n’est pas démontrée."
-      },
-      {
-        "type": "paragraph",
-        "text": "Le défi est la précision. Les cellules sénescentes ne sont pas toujours nocives et éliminer les mauvaises cellules au mauvais moment pourrait être risqué. L’avenir de ce domaine dépend de meilleurs biomarqueurs, d’un meilleur ciblage et d’essais rigoureux sur l’homme."
-      },
-      {
-        "type": "heading",
-        "text": "Reprogrammation épigénétique : puissante mais risquée"
-      },
-      {
-        "type": "paragraph",
-        "text": "La reprogrammation épigénétique est l’une des pistes les plus ambitieuses de la recherche sur la longévité. Les cellules portent des marques chimiques qui influencent l’activité des gènes, et certaines évoluent avec l’âge. La reprogrammation partielle cherche à réinitialiser certains aspects de l’identité cellulaire sans ramener complètement les cellules à un état comparable à celui des cellules souches."
-      },
-      {
-        "type": "paragraph",
-        "text": "Cette piste suscite l’intérêt, car des études sur des cellules et des animaux suggèrent qu’il est possible de modifier certaines caractéristiques liées à l’âge. Elle présente aussi des risques : sans contrôle rigoureux, les mécanismes qui rendent la reprogrammation si puissante peuvent perturber l’identité cellulaire ou accroître les inquiétudes liées au développement de tumeurs."
-      },
-      {
-        "type": "paragraph",
-        "text": "En 2026, la reprogrammation épigénétique relève de la recherche de pointe, pas des traitements anti-âge grand public. Elle pourrait contribuer à la médecine régénérative de demain, mais elle ne constitue pas aujourd’hui un moyen éprouvé de rajeunir biologiquement."
-      },
-      {
-        "type": "heading",
-        "text": "Le mode de vie : les preuves les plus solides chez l’être humain"
-      },
-      {
-        "type": "paragraph",
-        "text": "La science de la longévité peut rendre les conseils ordinaires moins ennuyeux. L’exercice influence la sensibilité à l’insuline, la tension artérielle, les muscles, les os, l’humeur, la cognition et l’inflammation. Le sommeil affecte la régulation immunitaire et métabolique. La nutrition influence le risque cardiovasculaire, la composition corporelle et la santé intestinale. Le lien social et la santé mentale influencent la résilience."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ces interventions ne sont pas parfaites et ne sont pas également accessibles à tous. La génétique, le revenu, l’environnement, le stress, l’accès aux soins de santé et la pollution façonnent tous le vieillissement. Mais la raison pour laquelle les sources médicales sérieuses continuent de revenir sur le mode de vie et les soins préventifs est que les preuves chez les humains sont plus solides que celles concernant la plupart des composés anti-âge."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’avenir pourrait apporter des médicaments ciblant les mécanismes du vieillissement. Pour l’instant, les fondements restent la maîtrise des risques connus et le maintien des capacités du corps aussi longtemps que possible."
-      },
-      {
-        "type": "heading",
-        "text": "Tests d’âge biologique : signal utile ou marketing ?"
-      },
-      {
-        "type": "paragraph",
-        "text": "Les tests d’âge biologique, notamment les horloges épigénétiques, gagnent en visibilité. Ils peuvent être utiles à la recherche et pourraient, à terme, aider à mesurer l’effet d’interventions sur les mécanismes du vieillissement. Les résultats des tests destinés au grand public doivent toutefois être interprétés avec prudence."
-      },
-      {
-        "type": "paragraph",
-        "text": "Différentes horloges mesurent différents signaux. Les résultats peuvent changer selon la méthodologie, la qualité des échantillons et le système biologique testé. Un âge biologique inférieur ne prouve pas automatiquement qu’une personne a ajouté des années à sa vie ou évité une maladie."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ces tests trouvent davantage leur place dans la recherche ou dans une interprétation clinique rigoureuse que comme indicateurs de performance de programmes coûteux."
-      },
-      {
-        "type": "heading",
-        "text": "Qu'est-ce qui pourrait changer ensuite"
-      },
-      {
-        "type": "paragraph",
-        "text": "Les avancées les plus importantes ne prendront peut-être pas la forme d’un médicament miracle. Elles pourraient venir de meilleurs biomarqueurs, d’un dépistage plus précoce, d’une prévention de précision, d’une modulation immunitaire plus sûre, de la médecine régénérative, de vaccins mieux adaptés aux personnes âgées et d’essais évaluant plusieurs effets liés à l’âge à la fois."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’intelligence artificielle pourrait aussi aider à repérer des régularités dans les données biologiques, à concevoir des candidats médicaments et à adapter les interventions à différents groupes de patients. Mais elle ne dispense pas des essais cliniques. Une prédiction n’est pas une preuve."
-      },
-      {
-        "type": "paragraph",
-        "text": "L’avenir le plus crédible n’est pas un monde dans lequel le vieillissement disparaît. C’est un monde où davantage de personnes atteignent un âge avancé avec moins d’années d’invalidité, une meilleure prévention et une médecine plus ciblée."
-      },
-      {
-        "type": "heading",
-        "text": "Ce que les lecteurs devraient retenir"
-      },
-      {
-        "type": "paragraph",
-        "text": "La lutte contre le vieillissement est un véritable domaine scientifique, mais elle ne se résume pas à une promesse commerciale. Ses mécanismes biologiques peuvent être mesurés et étudiés. Certains peuvent être influencés chez l’animal, et des interventions font l’objet d’essais chez l’être humain. Une inversion globale du vieillissement humain n’est cependant pas démontrée."
-      },
-      {
-        "type": "paragraph",
-        "text": "La meilleure question n’est pas de savoir si les humains peuvent vaincre le vieillissement. Il s’agit de savoir si la science peut aider les gens à rester en bonne santé plus longtemps tout en évitant le battage médiatique, l’auto-expérimentation dangereuse et le marketing exagéré. C’est là que se situe la véritable histoire. Pour un exemple concret, découvrez [Bryan Johnson et son expérience de longévité Blueprint](/articles/bryan-johnson-blueprint-anti-aging-longevity/)."
+        "text": "Pour préserver l’autonomie, l’Institut national américain du vieillissement souligne l’importance de l’activité physique, d’une alimentation équilibrée, du suivi médical et de la santé mentale. Les études présentées ici ne justifient pas de prendre de sa propre initiative un médicament sur ordonnance pour prolonger sa vie. [Institut national sur le vieillissement : Que savons-nous du vieillissement en bonne santé ?](https://www.nia.nih.gov/health/healthy-aging/what-do-we-know-about-healthy-aging)"
       }
     ],
     "sources": [
@@ -40528,39 +40090,30 @@
       {
         "label": "Nature Communications : le chemin long et sinueux du rajeunissement induit par la reprogrammation",
         "url": "https://www.nature.com/articles/s41467-024-46020-5"
+      },
+      {
+        "label": "Résultats de l’essai PEARL, 2025",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40188830/"
+      },
+      {
+        "label": "Essai croisé sur la metformine chez 14 adultes",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29383869/"
+      },
+      {
+        "label": "Synthèse de huit essais sur le NMN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39531138/"
+      },
+      {
+        "label": "Études de la rapamycine et de ses dérivés chez l’humain",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38310895/"
       }
     ],
-    "faq": [
-      {
-        "question": "Peut-on réellement ralentir le vieillissement humain ?",
-        "answer": "Il est possible d’agir sur certaines voies biologiques du vieillissement chez l’animal, et des essais chez l’être humain évaluent des interventions précises. Mais aucun traitement n’a démontré sa capacité à ralentir ou à inverser globalement le vieillissement dans la population générale."
-      },
-      {
-        "question": "Quelle différence entre durée de vie et durée de vie en bonne santé ?",
-        "answer": "La durée de vie correspond au nombre d’années vécues. La durée de vie en bonne santé désigne la période passée dans un état de santé relativement bon, en préservant ses capacités, sa mobilité et son autonomie. La plupart des recherches rigoureuses sur la longévité visent à prolonger cette seconde période."
-      },
-      {
-        "question": "L’efficacité anti-âge de la rapamycine est-elle démontrée ?",
-        "answer": "Les résultats chez l’animal sont solides et la rapamycine fait l’objet d’études chez l’être humain. Son efficacité comme traitement anti-âge général pour les personnes en bonne santé n’est toutefois pas démontrée. C’est un médicament comportant des risques potentiels, dont l’usage ne doit pas être banalisé."
-      },
-      {
-        "question": "La metformine ralentit-elle le vieillissement ?",
-        "answer": "Les données métaboliques et observationnelles font de la metformine une piste de recherche prometteuse. Des essais cliniques restent nécessaires pour déterminer si elle peut retarder plusieurs maladies liées à l’âge chez l’être humain, sans extrapoler au-delà des preuves disponibles."
-      },
-      {
-        "question": "Les compléments de NAD+ ou de NMN inversent-ils le vieillissement ?",
-        "answer": "La biologie du NAD+ constitue un sujet scientifique important, et certains compléments peuvent modifier les biomarqueurs qui lui sont liés. Ces changements ne démontrent toutefois ni une inversion du vieillissement humain, ni une vie plus longue, ni une diminution du risque de maladie."
-      },
-      {
-        "question": "Quelles mesures anti-âge sont aujourd’hui les mieux étayées ?",
-        "answer": "Les preuves les plus solides chez l’être humain concernent encore les fondamentaux : activité physique régulière, absence de tabagisme, sommeil de qualité, soins préventifs, contrôle de la tension artérielle, vaccination, alimentation équilibrée et liens sociaux."
-      }
-    ],
+    "faq": [],
     "headlineHighlights": {
-      "red": "Anti-âge",
-      "gold": "ralentir le vieillissement"
+      "red": "vieillissement",
+      "gold": "essais"
     },
-    "readingTimeMinutes": 10
+    "readingTimeMinutes": 4
   },
   {
     "locale": "ar",
@@ -94146,14 +93699,14 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "من الدماغ إلى الصوت: كيف يعيد الذكاء الاصطناعي القدرة على الكلام",
-    "excerpt": "تستطيع زرعات الدماغ والذكاء الاصطناعي تحويل محاولة الكلام إلى كلمات وصوت. يتقدم العلم من الجمل المتأخرة نحو أصوات شخصية وإيماءات معبرة وتواصل يومي، لكن حدوده مهمة.",
+    "title": "كيف حوّلت غرستان دماغيتان تجريبيتان محاولات الكلام إلى صوت مسموع؟",
+    "excerpt": "اختبرت دراستان توليد الصوت لدى شخص واحد في كل دراسة. ماذا سمع المستمعون، وكم استغرق توليد الصوت، وما حدود النتائج؟",
     "headlineHighlights": {
-      "red": "من الدماغ إلى الصوت",
-      "gold": "القدرة على الكلام"
+      "red": "غرستان دماغيتان",
+      "gold": "محاولات الكلام"
     },
-    "seoTitle": "من الدماغ إلى الصوت: كيف تعمل زرعات الكلام بالذكاء الاصطناعي؟",
-    "description": "كيف تعيد واجهات الدماغ والحاسوب صوتاً للمتحدث؟ شرح لدراسات 2025 و2026 وأدائها الفعلي والأصوات المخصصة والخصوصية والحدود السريرية.",
+    "seoTitle": "كيف حوّلت غرستان دماغيتان تجريبيتان محاولات الكلام إلى صوت مسموع؟",
+    "description": "اختبرت دراستان توليد الصوت لدى شخص واحد في كل دراسة. ماذا سمع المستمعون، وكم استغرق توليد الصوت، وما حدود النتائج؟",
     "keywords": [
       "واجهات الدماغ والحاسوب",
       "تحويل إشارات الدماغ إلى كلام",
@@ -94162,11 +93715,11 @@
       "التصلب الجانبي الضموري",
       "الخصوصية العصبية"
     ],
-    "searchIntent": "فهم آلية توليد الكلام من إشارات الدماغ وما أثبتته الدراسات الصغيرة فعلياً عن الدقة والسرعة والخصوصية وحدود الاستخدام السريري.",
+    "searchIntent": "اختبرت دراستان توليد الصوت لدى شخص واحد في كل دراسة. ماذا سمع المستمعون، وكم استغرق توليد الصوت، وما حدود النتائج؟",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-19",
-    "updatedAt": "2026-09-19",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/brain-to-speech-voice-ai-computer-science-future-technology.png",
       "alt": "رسم تصوري لمستخدم كرسي متحرك بجانب شاشة تحويل الدماغ إلى كلام، تعرض إشارات عصبية وفك ترميز بالذكاء الاصطناعي وإخراجاً صوتياً؛ وليس صورة جهاز سريري"
@@ -94174,7 +93727,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "المحادثة أكثر من سلسلة كلمات صحيحة. إنها فرصة للإجابة قبل أن يتغير الموضوع، أو المقاطعة بسؤال، أو طمأنة شخص بصوت مألوف، أو إنهاء نكتة في اللحظة المناسبة. وحين يسلب الشلل القدرة على الكلام، قد يضيع هذا التوقيت حتى مع بقاء الرغبة في التواصل."
+        "text": "في دراستين نُشرتا عام 2025، حوّل الباحثون إشارات دماغية سُجّلت أثناء محاولة الكلام إلى كلام مسموع. وعرض كل فريق نتائج مشارك واحد، لذا يصعب تقدير مدى نجاح التجربة مع أشخاص آخرين. [ليتلجون وزملاؤه، التوليد المتواصل للكلام](https://www.nature.com/articles/s41593-025-01905-6) [وايراغكار وزملاؤه، نيتشر (2025): توليد صوت فوري، مشارك واحد](https://www.nature.com/articles/s41586-025-09127-3)"
       },
       {
         "type": "paragraph",
@@ -94186,7 +93739,7 @@
       },
       {
         "type": "paragraph",
-        "text": "رُوجعت الأدلة حتى 19 سبتمبر 2026. هذا شرح علمي يستند إلى أبحاث منشورة، لا تقرير عن علاج متاح للجميع. الصورة الافتتاحية: الرسم المرفق تصور توضيحي، لا صورة سريرية ولا تصوير للمعدات المستخدمة في الدراسات."
+        "text": "تصوّر الرسمة واجهة لتوليد الكلام، والأجهزة الظاهرة فيها تخيّلية."
       },
       {
         "type": "heading",
@@ -94626,14 +94179,14 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "DEL CEREBRO A LA VOZ: CÓMO LA IA DEVUELVE EL HABLA A QUIENES NO PUEDEN HABLAR",
-    "excerpt": "Los implantes cerebrales y la IA pueden convertir los intentos de hablar en palabras y sonido. La ciencia avanza desde frases con retraso hacia voces propias, gestos expresivos y comunicación diaria, pero sus límites importan.",
+    "title": "Cómo dos implantes cerebrales experimentales convirtieron intentos de hablar en sonido",
+    "excerpt": "Dos estudios probaron la síntesis de voz con una persona cada uno. ¿Qué oían los oyentes, con qué demora y con qué limitaciones?",
     "headlineHighlights": {
-      "red": "DEL CEREBRO A LA VOZ",
-      "gold": "DEVUELVE EL HABLA"
+      "red": "implantes cerebrales",
+      "gold": "sonido"
     },
-    "seoTitle": "Del cerebro a la voz: cómo funcionan los implantes del habla",
-    "description": "Cómo las interfaces cerebro-ordenador restituyen una voz: estudios de 2025 y 2026, rendimiento real, habla personalizada, privacidad y límites clínicos.",
+    "seoTitle": "Cómo dos implantes cerebrales experimentales convirtieron intentos de hablar en sonido",
+    "description": "Dos estudios probaron la síntesis de voz con una persona cada uno. ¿Qué oían los oyentes, con qué demora y con qué limitaciones?",
     "keywords": [
       "interfaz cerebro ordenador habla",
       "implantes cerebrales voz",
@@ -94642,11 +94195,11 @@
       "descodificación del habla",
       "privacidad neuronal"
     ],
-    "searchIntent": "Comprender cómo los implantes y la IA convierten intentos de hablar en voz, qué demuestran los estudios y cuáles son sus límites clínicos, de precisión y privacidad.",
+    "searchIntent": "Dos estudios probaron la síntesis de voz con una persona cada uno. ¿Qué oían los oyentes, con qué demora y con qué limitaciones?",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-19",
-    "updatedAt": "2026-09-19",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/brain-to-speech-voice-ai-computer-science-future-technology.png",
       "alt": "Ilustración conceptual de una persona en silla de ruedas junto a una pantalla que muestra señales neuronales, descodificación con IA y salida de voz; no es una fotografía de un dispositivo clínico"
@@ -94654,7 +94207,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Una conversación es más que una sucesión de palabras correctas. Es la posibilidad de responder antes de que cambie el tema, interrumpir con una pregunta, tranquilizar a alguien con una voz conocida o rematar un chiste en el momento preciso. Cuando una parálisis impide hablar, ese ritmo puede desaparecer aunque el deseo de comunicarse permanezca."
+        "text": "En dos estudios publicados en 2025, los investigadores convirtieron en voz audible las señales cerebrales registradas cuando alguien intentaba hablar. Cada equipo comunicó los resultados de una sola persona. Queda por determinar si otras personas lograrían resultados similares. [Littlejohn y colaboradores, síntesis continua del habla](https://www.nature.com/articles/s41593-025-01905-6) [Wairagkar y colaboradores, Nature (2025): síntesis instantánea de voz, un participante](https://www.nature.com/articles/s41586-025-09127-3)"
       },
       {
         "type": "paragraph",
@@ -94666,7 +94219,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Evidencia comprobada hasta el 19 de septiembre de 2026. Este es un artículo de divulgación científica basado en investigaciones publicadas, no la presentación de un tratamiento disponible para todo el mundo. Imagen de cabecera: la ilustración proporcionada es conceptual, no una fotografía clínica ni una representación de los equipos utilizados en los estudios."
+        "text": "La ilustración recrea una interfaz de voz. El equipo que aparece en ella es imaginario."
       },
       {
         "type": "heading",
@@ -95106,14 +94659,14 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "DU CERVEAU À LA VOIX : COMMENT L’IA REDONNE LA PAROLE",
-    "excerpt": "Les implants cérébraux et l’IA transforment des tentatives de parole en mots et en sons. La recherche passe des phrases différées aux voix personnelles, aux gestes expressifs et à la communication quotidienne, avec des limites essentielles.",
+    "title": "Comment deux implants cérébraux expérimentaux ont transformé des tentatives de parole en sons",
+    "excerpt": "Deux études ont testé la synthèse vocale auprès d’une personne chacune. Qu’entendaient les auditeurs, avec quel délai et quelles limites ?",
     "headlineHighlights": {
-      "red": "DU CERVEAU À LA VOIX",
-      "gold": "REDONNE LA PAROLE"
+      "red": "implants cérébraux",
+      "gold": "parole"
     },
-    "seoTitle": "Du cerveau à la voix : implants, IA et retour de la parole",
-    "description": "Comment fonctionnent les interfaces cerveau-ordinateur de parole ? Études de 2025 et 2026, performances réelles, voix personnelles, vie privée et limites cliniques.",
+    "seoTitle": "Comment deux implants cérébraux expérimentaux ont transformé des tentatives de parole en sons",
+    "description": "Deux études ont testé la synthèse vocale auprès d’une personne chacune. Qu’entendaient les auditeurs, avec quel délai et quelles limites ?",
     "keywords": [
       "interface cerveau ordinateur parole",
       "implant cérébral voix IA",
@@ -95121,11 +94674,11 @@
       "SLA parole intelligence artificielle",
       "vie privée données neuronales"
     ],
-    "searchIntent": "Comprendre le fonctionnement des implants de parole et leurs performances documentées, distinguer décodage de parole et lecture des pensées, évaluer les limites cliniques.",
+    "searchIntent": "Deux études ont testé la synthèse vocale auprès d’une personne chacune. Qu’entendaient les auditeurs, avec quel délai et quelles limites ?",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-19",
-    "updatedAt": "2026-09-19",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/brain-to-speech-voice-ai-computer-science-future-technology.png",
       "alt": "Illustration conceptuelle d’une personne en fauteuil près d’un écran montrant signaux neuronaux, décodage par IA et voix synthétique ; ce n’est pas une photo de dispositif clinique"
@@ -95133,7 +94686,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Une conversation est plus qu’une suite de mots corrects. C’est pouvoir répondre avant que le sujet change, interrompre par une question, rassurer avec une voix familière ou terminer une plaisanterie au bon moment. Lorsque la paralysie prive de parole, ce rythme peut disparaître alors que l’envie de communiquer reste intacte."
+        "text": "En 2025, deux équipes ont publié leurs travaux sur la conversion en voix audible de signaux cérébraux enregistrés lors de tentatives de parole. Chaque étude portait sur une seule personne. On ignore dans quelle mesure d’autres personnes obtiendraient les mêmes résultats. [Littlejohn et coll., synthèse de la parole en continu](https://www.nature.com/articles/s41593-025-01905-6) [Wairagkar et ses collègues, Nature (2025) : synthèse vocale instantanée, un participant](https://www.nature.com/articles/s41586-025-09127-3)"
       },
       {
         "type": "paragraph",
@@ -95145,7 +94698,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Données vérifiées jusqu’au 19 septembre 2026. Cet article explique des recherches publiées, pas un traitement accessible à tous. L’image principale est une illustration conceptuelle, pas une photographie clinique ni une représentation du matériel utilisé dans les études."
+        "text": "L’illustration propose une représentation libre de l’interface vocale. Le matériel représenté est imaginaire."
       },
       {
         "type": "heading",
@@ -149831,15 +149384,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "يغيّر الاكتئاب إحساس الإنسان بالحياة من الداخل."
-      },
-      {
-        "type": "paragraph",
-        "text": "قد يجعل المهام المعتادة ثقيلة، ويُضعف المتعة، ويضطرب معه النوم، ويبطؤ التفكير، ويشتد الشعور بالذنب، وتتراجع الدافعية، ويبدو المستقبل موصداً."
-      },
-      {
-        "type": "paragraph",
-        "text": "لكن الاكتئاب ليس ضعفاً أو كسلاً، ولا حزناً عادياً امتد فترة أطول."
+        "text": "قد يفقد الشخص اهتمامه بمعظم الأنشطة التي كانت تسعده من دون أن يصف مشاعره بالحزن. وبحسب منظمة الصحة العالمية، تتسم نوبة الاكتئاب بتكدّر المزاج أو فقدان المتعة أو الاهتمام بالأنشطة معظم اليوم، كل يوم تقريبًا، لمدة أسبوعين على الأقل. [منظمة الصحة العالمية، الاضطراب الاكتئابي](https://www.who.int/news-room/fact-sheets/detail/depression)"
       },
       {
         "type": "paragraph",
@@ -150389,15 +149934,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La depresión cambia cómo se vive la vida por dentro."
-      },
-      {
-        "type": "paragraph",
-        "text": "Puede hacer que las tareas cotidianas pesen. Puede apagar el placer, alterar el sueño, ralentizar el pensamiento, intensificar la culpa, agotar la motivación y hacer que el futuro parezca cerrado."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pero la depresión no es debilidad, pereza ni una tristeza corriente que simplemente se prolonga."
+        "text": "Una persona puede perder el interés por casi todo lo que disfrutaba sin describirse como triste. Según la Organización Mundial de la Salud, en un episodio depresivo el ánimo decae o se pierde el placer o el interés por las actividades durante la mayor parte del día, casi a diario, durante al menos dos semanas. [OMS, trastorno depresivo](https://www.who.int/news-room/fact-sheets/detail/depression)"
       },
       {
         "type": "paragraph",
@@ -150948,15 +150485,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "La dépression transforme la manière de vivre les choses de l’intérieur."
-      },
-      {
-        "type": "paragraph",
-        "text": "Elle peut rendre les tâches ordinaires pesantes, émousser le plaisir, perturber le sommeil, ralentir la pensée, accentuer la culpabilité, épuiser la motivation et donner l’impression que l’avenir est fermé."
-      },
-      {
-        "type": "paragraph",
-        "text": "Mais la dépression n’est ni une faiblesse, ni de la paresse, ni une tristesse ordinaire qui durerait simplement plus longtemps."
+        "text": "Une personne peut perdre tout intérêt pour ses activités préférées sans pour autant se dire triste. Selon l’Organisation mondiale de la Santé, une humeur dépressive ou une perte de plaisir ou d’intérêt caractérise un épisode dépressif. Ce changement occupe la majeure partie de la journée, presque tous les jours, pendant au moins deux semaines. [OMS, comprendre la dépression](https://www.who.int/news-room/fact-sheets/detail/depression)"
       },
       {
         "type": "paragraph",
@@ -152169,14 +151698,14 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "الأطفال المصممون: هل يستطيع الوالدان اختيار مستقبل طفلهما؟",
-    "excerpt": "يفصل هذا الدليل بين أطفال الأنابيب وفحص الأجنة واختيارها وتعديل الجينات. ويشرح ما يمكن للفحوص الوراثية فعله اليوم، وحدود التنبؤ بالصفات، والأسئلة الأخلاقية والعلمية المحيطة بالإنجاب.",
+    "title": "ما الذي تكشفه الفحوص الجينية للأجنة خلال الإخصاب في المختبر؟",
+    "excerpt": "ما الفرق بين الكشف عن متغيّر جيني موروث وفحص عدد الصبغيات وتقدير احتمال الإصابة بمرض مستقبلًا؟ وما حدود كل فحص؟",
     "headlineHighlights": {
-      "red": "الأطفال المصممون",
-      "gold": "اختيار مستقبل طفلهما"
+      "red": "الفحوص الجينية",
+      "gold": "الإخصاب في المختبر"
     },
-    "seoTitle": "الأطفال المصممون: أطفال الأنابيب واختيار الأجنة والوراثة",
-    "description": "هل يستطيع الوالدان اختيار ذكاء الطفل أو طوله أو صحته؟ شرح علمي لحدود فحص الأجنة والاختيار متعدد الجينات وتعديل CRISPR والأخلاقيات.",
+    "seoTitle": "ما الذي تكشفه الفحوص الجينية للأجنة خلال الإخصاب في المختبر؟",
+    "description": "ما الفرق بين الكشف عن متغيّر جيني موروث وفحص عدد الصبغيات وتقدير احتمال الإصابة بمرض مستقبلًا؟ وما حدود كل فحص؟",
     "keywords": [
       "الأطفال المصممون",
       "أطفال الأنابيب",
@@ -152186,11 +151715,11 @@
       "CRISPR",
       "الاختيار الوراثي"
     ],
-    "searchIntent": "التمييز بين تقنيات أطفال الأنابيب والفحص والاختيار والتعديل الجيني، وفهم الخيارات الواقعية وحدودها العلمية والأخلاقية.",
+    "searchIntent": "ما الفرق بين الكشف عن متغيّر جيني موروث وفحص عدد الصبغيات وتقدير احتمال الإصابة بمرض مستقبلًا؟ وما حدود كل فحص؟",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/designer-babies-ivf-embryo-selection-genetics.png",
       "alt": "عالمة خصوبة تفحص جنيناً مع رسوم توضيحية للكروموسومات في مختبر إخصاب حديث"
@@ -152198,27 +151727,15 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "داخل مختبر حديث لأطفال الأنابيب، قد توجد أجنة عدة خارج الجسم خلال دورة علاج واحدة. وهي تجمعات صغيرة من الخلايا وليست أطفالاً مصغرين، لكنها تحمل بالفعل معلومات وراثية من الوالدين المستقبليين."
+        "text": "عندما تعرف الأسرة المتغيّر المسؤول عن مرض وراثي يصيبها وينتج عن خلل في جين واحد، قد يساعد فحص PGT-M على معرفة ما إذا كان الجنين يحمل ذلك المتغيّر. وتقتصر دلالة النتيجة على هذا السؤال ولا تتنبأ بصحة الطفل عمومًا. [الجمعية الأمريكية للطب التناسلي 2023: دواعي PGT-M وإدارته](https://www.asrm.org/practice-guidance/practice-committee-documents/indications-and-management-of-preimplantation-genetic-testing-for-monogenic-conditions-a-committee-opinion-2023/)"
       },
       {
         "type": "paragraph",
-        "text": "قد يفحص الأطباء أحياناً بضع خلايا من الجنين قبل تقرير أيها سينقل إلى الرحم. وقد يساعد ذلك الأسر على تجنب بعض الأمراض الوراثية الخطيرة."
+        "text": "يبحث فحص PGT-A عن اختلال في عدد الصبغيات. ووفقًا للجمعية الأمريكية للطب التناسلي، لم تثبت بعد فائدة إجرائه بصورة روتينية لكل من يخضع للإخصاب في المختبر. [الجمعية الأمريكية للطب التناسلي 2024: أدلة PGT-A وحدوده](https://www.asrm.org/practice-guidance/practice-committee-documents/the-use-of-preimplantation-genetic-testing-for-aneuploidy-a-committee-opinion-2024/)"
       },
       {
         "type": "paragraph",
-        "text": "ويثير ذلك أحد أصعب أسئلة الطب الحديث: إذا استطاع العلم إخبار الوالدين بشيء عن الأجنة قبل بدء الحمل، فما الذي ينبغي السماح لهما بفعله بهذه المعلومات؟"
-      },
-      {
-        "type": "paragraph",
-        "text": "يبدأ السؤال غالباً بالوقاية من المرض، ثم ينتقل سريعاً إلى مناطق أكثر إثارة للجدل: اختيار الجنس وخطر الأمراض المعقدة والطول والذكاء والمظهر وحتى تعديل الجينات."
-      },
-      {
-        "type": "paragraph",
-        "text": "متى تتحول الوقاية من المرض إلى تصميم طفل؟"
-      },
-      {
-        "type": "paragraph",
-        "text": "أول جواب هو الوضوح. فالإخصاب خارج الجسم ليس فحصاً للأجنة، والتحري ليس اختياراً، والاختيار ليس تعديلاً جينياً. والخلط بين الخطوات يحول عناوين الخيال العلمي إلى سوء فهم عام."
+        "text": "يجمع فحص PGT-P بيانات عن متغيّرات جينية عديدة لتقدير خطر الإصابة بمرض ما. وتنصح الجمعية بعدم استخدامه سريريًا. فحتى التقدير المنخفض لا يحسم ما إذا كان الشخص سيُصاب بالمرض يومًا ما. [الجمعية الأمريكية للطب التناسلي، رأي بشأن فحص الأجنة متعدد الجينات](https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/)"
       },
       {
         "type": "paragraph",
@@ -153141,14 +152658,14 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "BEBÉS DE DISEÑO: ¿PUEDEN LOS PADRES ELEGIR A SU FUTURO HIJO?",
-    "excerpt": "La FIV ya permite analizar algunos embriones para detectar ciertas enfermedades genéticas antes del embarazo. Pero, a medida que avanza el análisis embrionario, ¿cuánto deberían poder elegir los padres?",
+    "title": "Qué pueden saber las familias con las pruebas genéticas de embriones en la FIV",
+    "excerpt": "Detectar una variante hereditaria, contar cromosomas y estimar el riesgo de enfermedad son tres análisis distintos. ¿Cómo se interpretan los resultados?",
     "headlineHighlights": {
-      "red": "BEBÉS DE DISEÑO",
-      "gold": "ELEGIR A SU FUTURO HIJO"
+      "red": "pruebas genéticas",
+      "gold": "FIV"
     },
-    "seoTitle": "Bebés de diseño: ¿pueden los padres elegir a su hijo? | PRESDA",
-    "description": "La FIV puede ayudar a seleccionar embriones según cierta información genética. ¿Pueden los padres elegir el sexo, la salud, la estatura o la inteligencia? Descubre qué permite realmente la ciencia.",
+    "seoTitle": "Qué pueden saber las familias con las pruebas genéticas de embriones en la FIV",
+    "description": "Detectar una variante hereditaria, contar cromosomas y estimar el riesgo de enfermedad son tres análisis distintos. ¿Cómo se interpretan los resultados?",
     "keywords": [
       "bebés de diseño",
       "selección embrionaria en FIV",
@@ -153165,11 +152682,11 @@
       "elegir rasgos del bebé",
       "ciencia"
     ],
-    "searchIntent": "Informacional: comprender qué permiten hoy la FIV y las pruebas genéticas embrionarias, y los límites médicos, legales y éticos",
+    "searchIntent": "Detectar una variante hereditaria, contar cromosomas y estimar el riesgo de enfermedad son tres análisis distintos. ¿Cómo se interpretan los resultados?",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/designer-babies-ivf-embryo-selection-genetics.png",
       "alt": "Una especialista en fertilidad examina un embrión junto a imágenes de genes y cromosomas en un laboratorio moderno de FIV."
@@ -153177,27 +152694,15 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "En un laboratorio moderno de fecundación in vitro (FIV), durante un ciclo de tratamiento pueden existir varios embriones fuera del cuerpo. Son pequeños grupos de células, no bebés en miniatura, pero ya contienen información genética de dos futuros progenitores."
+        "text": "Si se conoce la variante de un solo gen que causa una enfermedad hereditaria en una familia, la prueba PGT-M puede ayudar a determinar si el embrión la porta. El resultado responde a esa pregunta concreta y no predice la salud general del futuro hijo. [ASRM (2023): indicaciones y gestión del PGT-M](https://www.asrm.org/practice-guidance/practice-committee-documents/indications-and-management-of-preimplantation-genetic-testing-for-monogenic-conditions-a-committee-opinion-2023/)"
       },
       {
         "type": "paragraph",
-        "text": "A veces, los médicos pueden analizar unas pocas células de un embrión antes de decidir cuál transferir. Esto puede ayudar a algunas familias a evitar ciertas enfermedades hereditarias graves."
+        "text": "La prueba PGT-A detecta alteraciones en el número de cromosomas. Según la Sociedad Estadounidense de Medicina Reproductiva, aún no se ha demostrado el beneficio de ofrecerla de forma rutinaria a todas las personas que recurren a la FIV. [ASRM (2024): evidencia y límites del PGT-A](https://www.asrm.org/practice-guidance/practice-committee-documents/the-use-of-preimplantation-genetic-testing-for-aneuploidy-a-committee-opinion-2024/)"
       },
       {
         "type": "paragraph",
-        "text": "También plantea una de las preguntas más difíciles de la medicina actual: si la ciencia puede informar a los padres sobre los embriones antes de que empiece el embarazo, ¿qué deberían poder hacer con esa información?"
-      },
-      {
-        "type": "paragraph",
-        "text": "La pregunta suele empezar por la prevención de enfermedades. Pronto se adentra en terrenos más controvertidos: selección del sexo, riesgo de enfermedades complejas, estatura, inteligencia, aspecto e incluso edición genética."
-      },
-      {
-        "type": "paragraph",
-        "text": "¿Cuándo deja la prevención de enfermedades de ser medicina y se convierte en diseñar un hijo?"
-      },
-      {
-        "type": "paragraph",
-        "text": "La primera respuesta es aclarar los términos. La FIV no es lo mismo que el análisis de embriones. El análisis no equivale a seleccionar un embrión. Y seleccionar no es editar genes. Confundir esas etapas convierte titulares de ciencia ficción en desinformación."
+        "text": "La prueba PGT-P combina datos de muchas variantes para estimar el riesgo de enfermedad. La sociedad desaconseja su uso clínico. Ni siquiera una estimación más baja permite saber si la persona llegará a desarrollar la enfermedad. [ASRM, dictamen sobre el cribado poligénico de embriones](https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/)"
       },
       {
         "type": "paragraph",
@@ -154120,14 +153625,14 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "BÉBÉS SUR MESURE : LES PARENTS PEUVENT-ILS VRAIMENT CHOISIR LEUR FUTUR ENFANT ?",
-    "excerpt": "La FIV permet déjà de rechercher certaines maladies génétiques dans les embryons avant une grossesse. Mais à mesure que le dépistage s’étend, jusqu’où les parents devraient-ils pouvoir choisir ?",
+    "title": "Ce que les tests génétiques de l’embryon révèlent aux familles lors d’une FIV",
+    "excerpt": "Rechercher un variant familial, compter les chromosomes et estimer un risque de maladie sont trois démarches distinctes. Que signifient les résultats ?",
     "headlineHighlights": {
-      "red": "BÉBÉS SUR MESURE",
-      "gold": "CHOISIR LEUR FUTUR ENFANT"
+      "red": "tests génétiques",
+      "gold": "FIV"
     },
-    "seoTitle": "Bébés sur mesure : que permet réellement la sélection embryonnaire ?",
-    "description": "FIV, tests génétiques préimplantatoires, sélection embryonnaire et édition génétique : ce que ces techniques permettent, leurs limites scientifiques et les enjeux éthiques.",
+    "seoTitle": "Ce que les tests génétiques de l’embryon révèlent aux familles lors d’une FIV",
+    "description": "Rechercher un variant familial, compter les chromosomes et estimer un risque de maladie sont trois démarches distinctes. Que signifient les résultats ?",
     "keywords": [
       "bébés sur mesure",
       "FIV et génétique",
@@ -154139,11 +153644,11 @@
       "édition génétique CRISPR",
       "éthique reproductive"
     ],
-    "searchIntent": "Comprendre la différence entre fécondation in vitro, dépistage et diagnostic génétiques préimplantatoires, sélection d’embryons et édition génétique, ainsi que les limites des prédictions polygéniques.",
+    "searchIntent": "Rechercher un variant familial, compter les chromosomes et estimer un risque de maladie sont trois démarches distinctes. Que signifient les résultats ?",
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-14",
-    "updatedAt": "2026-09-20",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/designer-babies-ivf-embryo-selection-genetics.png",
       "alt": "Une scientifique de la fertilité examine un embryon, avec des représentations de gènes et de chromosomes dans un laboratoire moderne de FIV."
@@ -154151,27 +153656,15 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Dans un laboratoire moderne de FIV, plusieurs embryons peuvent exister hors du corps pendant un cycle de traitement. Ce sont de minuscules amas de cellules, pas des bébés miniatures, mais ils portent déjà des informations génétiques provenant de deux futurs parents."
+        "text": "Quand une famille connaît le variant d’un gène responsable d’une maladie héréditaire, un test appelé PGT-M peut aider à déterminer si un embryon en est porteur. Cette réponse concerne la maladie familiale et ne prédit pas l’état de santé général de l’enfant. [ASRM (2023) : indications et prise en charge du PGT-M](https://www.asrm.org/practice-guidance/practice-committee-documents/indications-and-management-of-preimplantation-genetic-testing-for-monogenic-conditions-a-committee-opinion-2023/)"
       },
       {
         "type": "paragraph",
-        "text": "Les médecins peuvent parfois analyser quelques cellules d’un embryon avant de décider lequel transférer. Cela peut aider certaines familles à éviter de graves maladies héréditaires."
+        "text": "Le PGT-A recherche un nombre anormal de chromosomes. Selon la Société américaine de médecine de la reproduction, le bénéfice d’un dépistage systématique pour toutes les personnes qui ont recours à la FIV reste à démontrer. [ASRM (2024) : données et limites du PGT-A](https://www.asrm.org/practice-guidance/practice-committee-documents/the-use-of-preimplantation-genetic-testing-for-aneuploidy-a-committee-opinion-2024/)"
       },
       {
         "type": "paragraph",
-        "text": "Cette possibilité soulève l’une des questions les plus difficiles de la médecine moderne : si la science informe les parents sur des embryons avant le début d’une grossesse, que devraient-ils pouvoir faire de ces renseignements ?"
-      },
-      {
-        "type": "paragraph",
-        "text": "La question porte d’abord sur la prévention de maladies. Elle mène rapidement à des sujets plus controversés : choix du sexe, risque de maladies complexes, taille, intelligence, apparence et même édition génétique."
-      },
-      {
-        "type": "paragraph",
-        "text": "À quel moment la prévention d’une maladie devient-elle la conception d’un enfant ?"
-      },
-      {
-        "type": "paragraph",
-        "text": "La première réponse est la précision. FIV, dépistage embryonnaire, sélection d’embryons et édition génétique sont quatre démarches distinctes. Les confondre transforme des titres de science-fiction en idées fausses dans le public."
+        "text": "Le PGT-P combine les données de nombreux variants pour estimer le risque de maladie. La société savante déconseille son usage clinique. Même une estimation plus basse ne permet pas de savoir si la maladie se déclarera un jour. [ASRM, avis sur le dépistage polygénique des embryons](https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/)"
       },
       {
         "type": "paragraph",
@@ -180534,13 +180027,13 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "هاتفك يستحوذ على انتباهك: علم التمرير بلا نهاية",
+    "title": "التمرير المستمر والانتباه.. ماذا وجدت دراسات مقاطع الفيديو القصيرة؟",
     "excerpt": "إشعار واحد يتحول إلى ساعة. اكتشف ما تكشفه الأبحاث عن التمرير والنوم والانتباه والعلاقات، وجرّب سبعة أيام من استخدام الهاتف بوعي أكبر.",
     "headlineHighlights": {
-      "red": "هاتفك",
-      "gold": "التمرير بلا نهاية"
+      "red": "التمرير المستمر",
+      "gold": "الانتباه"
     },
-    "seoTitle": "التمرير بلا نهاية: كيف يؤثر الهاتف في الانتباه والنوم؟",
+    "seoTitle": "التمرير المستمر والانتباه.. ماذا وجدت دراسات مقاطع الفيديو القصيرة؟",
     "description": "اكتشف علم التمرير المستمر والدوبامين والانتباه والنوم والمزاج، وما تكشفه تجارب تقليل وقت الشاشة عن استعادة التحكم في انتباهك.",
     "keywords": [
       "التمرير بلا نهاية",
@@ -180563,7 +180056,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "تتفقد إشعاراً واحداً قبل النوم. يتحول فيديو واحد إلى عشرين. وفجأة تضيع ساعة. الغرفة هادئة، وموعد منبه الغد لم يتغير، والهاتف لا يزال يعرض شيئاً جديداً."
+        "text": "وجدت مراجعة شملت 71 دراسة ضمّت 98٬299 شخصًا ارتباطًا بين كثرة مشاهدة مقاطع الفيديو القصيرة وضعف الانتباه. وبلغ معامل الارتباط سالب 0٫38، وهو يصف اتجاه العلاقة وقوتها ولا يحدد عدد دقائق التركيز التي قد يفقدها شخص بعد تصفح المقاطع. [تحليل تلوي حول المقاطع القصيرة والقدرات المعرفية](https://pubmed.ncbi.nlm.nih.gov/41231585/)"
       },
       {
         "type": "paragraph",
@@ -181064,13 +180557,13 @@
       "reviewedAt": "2026-09-26",
       "terminologyChecked": true
     },
-    "title": "TU MÓVIL TE ROBA LA ATENCIÓN: LA CIENCIA DEL SCROLL INFINITO",
+    "title": "Desplazamiento infinito y atención: qué revelan los estudios sobre vídeos cortos",
     "excerpt": "Una notificación se convierte en una hora. Descubre qué revela la investigación sobre el scroll, el sueño, la atención y las relaciones, y prueba siete días de uso más consciente del móvil.",
     "headlineHighlights": {
-      "red": "TU MÓVIL",
-      "gold": "SCROLL INFINITO"
+      "red": "Desplazamiento infinito",
+      "gold": "atención"
     },
-    "seoTitle": "Scroll infinito: cómo afecta el móvil a la atención y al sueño",
+    "seoTitle": "Desplazamiento infinito y atención: qué revelan los estudios sobre vídeos cortos",
     "description": "Qué dice la ciencia sobre el scroll infinito, la dopamina, la atención y el sueño, y qué revelan los experimentos para recuperar el control del móvil.",
     "keywords": [
       "scroll infinito",
@@ -181092,7 +180585,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Miras una notificación antes de acostarte. Un vídeo se convierte en veinte. De pronto ha pasado una hora. La habitación está en silencio, la alarma de mañana no ha cambiado y el móvil sigue ofreciéndote algo nuevo."
+        "text": "Una revisión de 71 estudios con 98.299 participantes asoció un mayor consumo de vídeos cortos con peores resultados en atención. El coeficiente de correlación de −0,38 indica la dirección y la intensidad de la relación. No permite calcular cuántos minutos de concentración se perderían tras ver una serie de vídeos. [Metaanálisis sobre los vídeos cortos y la cognición](https://pubmed.ncbi.nlm.nih.gov/41231585/)"
       },
       {
         "type": "paragraph",
@@ -181593,13 +181086,13 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "VOTRE TÉLÉPHONE CAPTE VOTRE ATTENTION : LA SCIENCE DU DÉFILEMENT SANS FIN",
+    "title": "Défilement infini et attention : ce que révèlent les études sur les vidéos courtes",
     "excerpt": "Une notification devient une heure. Découvrez ce que la recherche dit du défilement, du sommeil, de l’attention et des relations, puis testez sept jours d’usage plus volontaire du téléphone.",
     "headlineHighlights": {
-      "red": "VOTRE TÉLÉPHONE",
-      "gold": "DÉFILEMENT SANS FIN"
+      "red": "Défilement infini",
+      "gold": "attention"
     },
-    "seoTitle": "Défilement sans fin : téléphone, attention et sommeil",
+    "seoTitle": "Défilement infini et attention : ce que révèlent les études sur les vidéos courtes",
     "description": "Que dit la science du défilement sans fin, de la dopamine, du sommeil et de l’attention ? Découvrez les expériences sur le temps d’écran et leurs limites.",
     "keywords": [
       "défilement sans fin",
@@ -181620,7 +181113,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Vous regardez une notification avant de dormir. Une vidéo en devient vingt. Soudain, une heure a passé. La pièce est calme, le réveil de demain n’a pas changé et le téléphone propose toujours quelque chose de nouveau."
+        "text": "Une synthèse de 71 études portant sur 98 299 personnes a associé une consommation plus importante de vidéos courtes à une moins bonne attention. Le coefficient de corrélation de −0,38 indique le sens et la force de cette relation. Il ne permet pas de calculer combien de minutes de concentration on perdrait après avoir parcouru un fil de vidéos. [Méta-analyse sur les vidéos courtes et la cognition](https://pubmed.ncbi.nlm.nih.gov/41231585/)"
       },
       {
         "type": "paragraph",
@@ -408412,14 +407905,14 @@
       "reviewedAt": "2026-12-07",
       "terminologyChecked": true
     },
-    "title": "المغرب يصبح أول بلد يعالج مرضى السرطان باستخدام أكوراي هيليكس",
-    "seoTitle": "المغرب يعالج أول مرضى السرطان بأكوراي هيليكس عالميا",
+    "title": "أكوراي تعلن عن أولى جلسات العلاج الإشعاعي بنظام هيليكس في تمارة بالمغرب",
+    "seoTitle": "أكوراي تعلن عن أولى جلسات العلاج الإشعاعي بنظام هيليكس في تمارة بالمغرب",
     "seoTitleAbsolute": true,
     "description": "أكوراي تؤكد بدء علاج أول مرضى هيليكس في تمارة. آلية العلاج الحلزوني وحدود ادعاء الدقيقتين والأدلة السريرية وأرقام السرطان.",
     "excerpt": "أكوراي تؤكد بدء علاج أول مرضى هيليكس في تمارة. آلية العلاج الحلزوني وحدود ادعاء الدقيقتين والأدلة السريرية وأرقام السرطان.",
     "headlineHighlights": {
-      "red": "المغرب",
-      "gold": "أكوراي هيليكس"
+      "red": "هيليكس",
+      "gold": "تمارة"
     },
     "keywords": [
       "المغرب",
@@ -408429,7 +407922,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg",
       "alt": "رسم مولد بالذكاء الاصطناعي لجهاز أكوراي هيليكس وطبيب بجوار علم المغرب",
@@ -408626,14 +408119,14 @@
       "reviewedAt": "2026-12-07",
       "terminologyChecked": true
     },
-    "title": "Marruecos se convierte en el primer país en tratar a pacientes con cáncer con Accuray Helix",
-    "seoTitle": "Marruecos trata a los primeros pacientes con Accuray Helix",
+    "title": "Accuray anuncia las primeras sesiones de radioterapia con Helix en Témara, Marruecos",
+    "seoTitle": "Accuray anuncia las primeras sesiones de radioterapia con Helix en Témara, Marruecos",
     "seoTitleAbsolute": true,
     "description": "Accuray confirma los primeros pacientes de Helix en Témara. Tecnología, duración de la irradiación, límites clínicos y cifras de cáncer de la IARC.",
     "excerpt": "Accuray confirma los primeros pacientes de Helix en Témara. Tecnología, duración de la irradiación, límites clínicos y cifras de cáncer de la IARC.",
     "headlineHighlights": {
-      "red": "Marruecos",
-      "gold": "Accuray Helix"
+      "red": "Helix",
+      "gold": "Témara"
     },
     "keywords": [
       "Marruecos",
@@ -408643,7 +408136,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg",
       "alt": "Ilustración generada con IA de un sistema Accuray Helix y un profesional junto a la bandera marroquí",
@@ -408840,14 +408333,14 @@
       "reviewedAt": "2026-12-07",
       "terminologyChecked": true
     },
-    "title": "Le Maroc devient le premier pays à traiter des patients atteints de cancer avec Accuray Helix",
-    "seoTitle": "Maroc : les premiers patients au monde traités avec Helix",
+    "title": "Accuray annonce les premières séances de radiothérapie avec Helix à Témara, au Maroc",
+    "seoTitle": "Accuray annonce les premières séances de radiothérapie avec Helix à Témara, au Maroc",
     "seoTitleAbsolute": true,
     "description": "La première utilisation clinique de Helix à Témara, son fonctionnement, le temps d’irradiation, les limites des preuves et les données du CIRC.",
     "excerpt": "La première utilisation clinique de Helix à Témara, son fonctionnement, le temps d’irradiation, les limites des preuves et les données du CIRC.",
     "headlineHighlights": {
-      "red": "Le Maroc",
-      "gold": "Accuray Helix"
+      "red": "Helix",
+      "gold": "Témara"
     },
     "keywords": [
       "Le Maroc",
@@ -408857,7 +408350,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-12-07",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/morocco-accuray-helix-first-cancer-patients-temara.jpg",
       "alt": "Illustration générée par IA d’un appareil de radiothérapie Accuray Helix et d’un soignant au Maroc",
@@ -436976,14 +436469,14 @@
       "reviewedAt": "2026-11-28",
       "terminologyChecked": true
     },
-    "title": "نيورالينك تعلن موافقة FDA على تجربة LINK المحورية لزرع الدماغ",
-    "seoTitle": "تجربة LINK لنيورالينك: ماذا تعني موافقة FDA؟",
+    "title": "نيورالينك تعلن حصولها على إذن أمريكي لدراسة غرسة دماغية لدى المصابين بالتصلب الجانبي الضموري",
+    "seoTitle": "نيورالينك تعلن حصولها على إذن أمريكي لدراسة غرسة دماغية لدى المصابين بالتصلب الجانبي الضموري",
     "seoTitleAbsolute": true,
     "description": "أعلنت نيورالينك الموافقة على تجربة LINK في 25 نوفمبر 2026. أهداف الدراسة لمرضى التصلب الجانبي الضموري وتقنية الواجهة الدماغية وحدود الموافقة.",
     "excerpt": "أعلنت نيورالينك الموافقة على تجربة LINK في 25 نوفمبر 2026. أهداف الدراسة لمرضى التصلب الجانبي الضموري وتقنية الواجهة الدماغية وحدود الموافقة.",
     "headlineHighlights": {
       "red": "نيورالينك",
-      "gold": "LINK"
+      "gold": "التصلب الجانبي الضموري"
     },
     "keywords": [
       "نيورالينك",
@@ -437007,7 +436500,7 @@
       },
       {
         "type": "paragraph",
-        "text": "بالنسبة لمن لا يستطيع تشغيل الحاسوب المعتاد، قد يتيح التحكم الموثوق بمؤشر الشاشة التواصل والدراسة وأداء مهام يومية بمساعدة أقل. أما ثبات هذه الفائدة وسلامتها فهما تحديداً من الأسئلة التي ينبغي للبحث السريري الإجابة عنها."
+        "text": "تفرّق إدارة الغذاء والدواء الأمريكية بين الإذن بدراسة جهاز والسماح بتسويقه. ولتقدير فائدته اليومية، من المهم معرفة مدى قدرة المشاركين على التحكم بالحاسوب باستمرار خارج العروض التي يشرف عليها الباحثون. [وصف المرجع بالإنجليزية · FDA: investigational device exemption approval process](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process)"
       },
       {
         "type": "heading",
@@ -437190,14 +436683,14 @@
       "reviewedAt": "2026-11-28",
       "terminologyChecked": true
     },
-    "title": "Neuralink anuncia autorización de la FDA para el ensayo pivotal LINK",
-    "seoTitle": "Neuralink: qué significa la autorización del ensayo LINK",
+    "title": "Neuralink anuncia que la FDA autorizó el estudio LINK de un implante cerebral para personas con ELA",
+    "seoTitle": "Neuralink anuncia que la FDA autorizó el estudio LINK de un implante cerebral para personas con ELA",
     "seoTitleAbsolute": true,
     "description": "Neuralink anunció permiso para LINK el 25 de noviembre de 2026. Objetivos en ELA, ciencia de la interfaz cerebral y límites de la autorización.",
     "excerpt": "Neuralink anunció permiso para LINK el 25 de noviembre de 2026. Objetivos en ELA, ciencia de la interfaz cerebral y límites de la autorización.",
     "headlineHighlights": {
       "red": "Neuralink",
-      "gold": "LINK"
+      "gold": "ELA"
     },
     "keywords": [
       "Neuralink",
@@ -437207,7 +436700,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/neuralink-link-pivotal-trial-approval.jpg",
       "alt": "Ilustración editorial con IA de Elon Musk y un implante cerebral conceptual",
@@ -437221,7 +436714,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Para quien no puede manejar un ordenador convencional, controlar de forma fiable un cursor puede facilitar comunicación, estudios y tareas cotidianas. Precisamente un estudio clínico debe establecer si ese beneficio se obtiene con seguridad y de manera consistente."
+        "text": "La FDA distingue entre autorizar el estudio de un dispositivo y autorizar su venta. Para valorar su utilidad cotidiana habrá que saber si los participantes pueden controlar un ordenador de forma fiable fuera de una demostración supervisada. [Referencia en inglés · FDA: investigational device exemption approval process](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process)"
       },
       {
         "type": "heading",
@@ -437404,14 +436897,14 @@
       "reviewedAt": "2026-11-28",
       "terminologyChecked": true
     },
-    "title": "Neuralink annonce le feu vert de la FDA pour l’essai pivot LINK",
-    "seoTitle": "Neuralink : ce que signifie le feu vert à l’essai LINK",
+    "title": "Selon Neuralink, la FDA a autorisé l’étude LINK sur un implant cérébral pour les personnes atteintes de SLA",
+    "seoTitle": "Selon Neuralink, la FDA a autorisé l’étude LINK sur un implant cérébral pour les personnes atteintes de SLA",
     "seoTitleAbsolute": true,
     "description": "Neuralink a annoncé le feu vert à LINK le 25 novembre 2026. Objectifs pour la SLA, fonctionnement de l’interface cérébrale et limites de cette étape.",
     "excerpt": "Neuralink a annoncé le feu vert à LINK le 25 novembre 2026. Objectifs pour la SLA, fonctionnement de l’interface cérébrale et limites de cette étape.",
     "headlineHighlights": {
       "red": "Neuralink",
-      "gold": "LINK"
+      "gold": "SLA"
     },
     "keywords": [
       "Neuralink",
@@ -437421,7 +436914,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-11-28",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/neuralink-link-pivotal-trial-approval.jpg",
       "alt": "Illustration éditoriale par IA d’Elon Musk et d’un implant cérébral conceptuel",
@@ -437435,7 +436928,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Pour une personne incapable d’utiliser un ordinateur ordinaire, un curseur fiable peut faciliter communication, études et activités quotidiennes. Démontrer que cet avantage est durable et obtenu dans des conditions de sécurité acceptables est justement le rôle d’une investigation clinique."
+        "text": "La FDA distingue l’autorisation d’étudier un dispositif de celle de le commercialiser. Pour juger de son utilité au quotidien, il faudra savoir si les participants peuvent commander un ordinateur de façon fiable en dehors d’une démonstration encadrée. [Référence en anglais · FDA: investigational device exemption approval process](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process)"
       },
       {
         "type": "heading",
@@ -483156,13 +482649,13 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "النوبات الوظيفية والمسّ: ما الذي يستطيع الطب والعلم تفسيره؟",
+    "title": "كيف يميّز الأطباء بين النوبات الوظيفية ونوبات الصرع؟",
     "excerpt": "قد تشبه بعض التجارب الموصوفة بالمسّ نوبات وظيفية أو صرعاً أو حالات أخرى، لكن التشابه لا يشخّص الحالة. شرح طبي دقيق يحترم المعتقد ويفرق بين النوبات الحقيقية غير الإرادية والتفسيرات المحتملة وحدود الأدلة.",
     "headlineHighlights": {
       "red": "النوبات الوظيفية",
-      "gold": "الطب والعلم"
+      "gold": "نوبات الصرع"
     },
-    "seoTitle": "النوبات الوظيفية وPNES: التشخيص والصرع وتجارب المسّ",
+    "seoTitle": "كيف يميّز الأطباء بين النوبات الوظيفية ونوبات الصرع؟",
     "description": "ما النوبات الوظيفية أو PNES؟ شرح طبي للفروق عن الصرع والتفارق وشلل النوم، وحدود تخطيط الدماغ، والعلاج والإسعافات مع احترام المعتقدات.",
     "keywords": [
       "النوبات الوظيفية",
@@ -483177,7 +482670,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-22",
-    "updatedAt": "2026-09-22",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/possession-psychogenic-seizures-science.png",
       "alt": "رسم توضيحي مفاهيمي عن تغير الوعي والنشاط العصبي، وليس تصويراً لحالة سريرية أو دليلاً تشخيصياً"
@@ -483185,7 +482678,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "عبر التاريخ، أثار التغير المفاجئ في صوت شخص أو حركته أو وعيه سؤالاً مخيفاً: من أو ما الذي يسيطر عليه؟ فهمت بعض المجتمعات هذه التجارب من خلال الأرواح أو الأسلاف أو الآلهة أو الشياطين، ونظر آخرون إلى الجسد والعقل. ولا تصف هذه التقاليد تجربة واحدة موحدة، كما أن كلمة «مسّ» لم تحمل معنى عالمياً واحداً قط."
+        "text": "قد تتشابه نوبتان في الظاهر وتختلف أسبابهما. وتوصي الأكاديمية الأمريكية لطب الأعصاب بسؤال الشخص ومن شهدوا النوبة عمّا حدث. وعندما يتيسر ذلك، يمكن للأطباء تصوير النوبات المعتادة بالفيديو بالتزامن مع تسجيل النشاط الكهربائي للدماغ لمقارنة الحركات بنتائج التخطيط في اللحظة نفسها. [الأكاديمية الأمريكية لطب الأعصاب: الإرشادات بشأن النوبات الوظيفية، ديسمبر 2025](https://www.neurology.org/doi/10.1212/WNL.0000000000214466)"
       },
       {
         "type": "paragraph",
@@ -483696,13 +483189,13 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "¿POSESIÓN O CRISIS PSICÓGENAS? QUÉ DICE REALMENTE LA CIENCIA",
+    "title": "Cómo distinguen los médicos las crisis funcionales de las epilépticas",
     "excerpt": "Cuando un episodio parece escapar al control de alguien, importa cómo se explica. Explora las creencias culturales, las crisis involuntarias y lo que las pruebas médicas pueden establecer.",
     "headlineHighlights": {
-      "red": "CRISIS PSICÓGENAS",
-      "gold": "LA CIENCIA"
+      "red": "crisis funcionales",
+      "gold": "epilépticas"
     },
-    "seoTitle": "¿Posesión o crisis psicógenas? PNES, epilepsia y ciencia | PRESDA",
+    "seoTitle": "Cómo distinguen los médicos las crisis funcionales de las epilépticas",
     "description": "Explora las crisis funcionales (PNES), la epilepsia, la disociación y la parálisis del sueño: qué puede evaluar un EEG, por qué los síntomas son reales y dónde se detienen las pruebas científicas.",
     "keywords": [
       "crisis funcionales",
@@ -483718,7 +483211,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-22",
-    "updatedAt": "2026-09-22",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/possession-psychogenic-seizures-science.png",
       "alt": "Ilustración conceptual de una persona angustiada junto a su familia y un profesional clínico ante pantallas de monitorización cerebral; no representa un caso médico documentado."
@@ -483726,7 +483219,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "A lo largo de la historia, un cambio repentino en la voz, los movimientos o el estado de conciencia de alguien ha suscitado una pregunta inquietante: ¿quién o qué tiene el control? Algunas comunidades han entendido estas experiencias a través de espíritus, antepasados, deidades o demonios. Otras han buscado explicaciones en el cuerpo y la mente. Estas tradiciones no describen una experiencia uniforme, y la palabra «posesión» nunca ha tenido un significado universal."
+        "text": "Dos crisis pueden parecer iguales y tener causas distintas. La Academia Estadounidense de Neurología recomienda preguntar a la persona y a los testigos qué ocurrió. Cuando es posible, el equipo médico puede grabar en vídeo las crisis habituales mientras registra la actividad eléctrica cerebral para comparar los movimientos con el trazado del EEG en ese instante. [Academia Estadounidense de Neurología: guía sobre crisis funcionales, diciembre de 2025](https://www.neurology.org/doi/10.1212/WNL.0000000000214466)"
       },
       {
         "type": "paragraph",
@@ -484237,13 +483730,13 @@
       "reviewedAt": "2026-09-27",
       "terminologyChecked": true
     },
-    "title": "POSSESSION OU CRISES PSYCHOGÈNES : QUE DIT VRAIMENT LA SCIENCE ?",
+    "title": "Comment les médecins distinguent les crises fonctionnelles des crises épileptiques",
     "excerpt": "Lorsqu’un épisode semble échapper au contrôle d’une personne, l’explication compte. Découvrez les croyances culturelles, les crises involontaires et ce que les données médicales peuvent réellement établir.",
     "headlineHighlights": {
-      "red": "CRISES PSYCHOGÈNES",
-      "gold": "SCIENCE"
+      "red": "crises fonctionnelles",
+      "gold": "crises épileptiques"
     },
-    "seoTitle": "Possession ou crises psychogènes ? PNES, épilepsie et science",
+    "seoTitle": "Comment les médecins distinguent les crises fonctionnelles des crises épileptiques",
     "description": "Crises fonctionnelles (PNES), épilepsie, dissociation et paralysie du sommeil : ce que l’EEG peut évaluer, pourquoi les symptômes sont réels et où s’arrêtent les preuves scientifiques.",
     "keywords": [
       "crises psychogènes non épileptiques",
@@ -484258,7 +483751,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-09-22",
-    "updatedAt": "2026-09-22",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/possession-psychogenic-seizures-science.png",
       "alt": "Illustration conceptuelle d’une personne en détresse, de proches et d’un clinicien près d’écrans de surveillance cérébrale ; il ne s’agit pas d’un cas médical documenté"
@@ -484266,7 +483759,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Au fil de l’histoire, un changement soudain de voix, de mouvements ou de conscience a suscité une question inquiétante : qui, ou quoi, est aux commandes ? Certaines communautés ont interprété ces expériences à travers les esprits, les ancêtres, les divinités ou les démons. D’autres se sont tournées vers le corps et l’esprit. Ces traditions ne décrivent pas une expérience uniforme, et le mot « possession » n’a jamais eu de sens universel."
+        "text": "Deux crises peuvent se ressembler et avoir des causes différentes. L’Académie américaine de neurologie recommande de recueillir le récit de la personne et celui des témoins. Quand c’est possible, les médecins peuvent filmer les crises habituelles en enregistrant l’activité électrique cérébrale pour comparer les mouvements au tracé de l’EEG au même instant. [Académie américaine de neurologie : recommandations sur les crises fonctionnelles, décembre 2025](https://www.neurology.org/doi/10.1212/WNL.0000000000214466)"
       },
       {
         "type": "paragraph",
@@ -503496,9 +502989,9 @@
       "reviewedAt": "2026-10-08",
       "terminologyChecked": true
     },
-    "title": "ربما وجد العلماء طريقة لإصلاح العيون المتضررة",
+    "title": "علاج جيني تجريبي يعيد بعض وظائف الخلايا في نماذج مخبرية لالتهاب الشبكية الصباغي من النوع 11",
     "excerpt": "صححت دراسة في سبتمبر 2026 خللاً في نماذج شبكية مشتقة من مرضى. إنها مسار بحثي لعلاج RP11، وليست دليلاً على استعادة البصر لدى البشر.",
-    "seoTitle": "إصلاح الشبكية: ماذا حقق العلاج الجيني PRPF31؟",
+    "seoTitle": "علاج جيني تجريبي يعيد بعض وظائف الخلايا في نماذج مخبرية لالتهاب الشبكية الصباغي من النوع 11",
     "description": "صححت دراسة في سبتمبر 2026 خللاً في نماذج شبكية مشتقة من مرضى. إنها مسار بحثي لعلاج RP11، وليست دليلاً على استعادة البصر لدى البشر.",
     "keywords": [
       "إصلاح الشبكية: ماذا حقق العلاج الجيني PRPF31؟",
@@ -503510,7 +503003,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-08",
-    "updatedAt": "2026-10-08",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/retinal-repair-eye-examination.png",
       "alt": "رسم تصوري لعين بجوار جهاز فحص، لا يصور الدراسة أو شخصاً تلقى العلاج"
@@ -503674,8 +503167,8 @@
       }
     ],
     "headlineHighlights": {
-      "red": "إصلاح",
-      "gold": "العيون المتضررة"
+      "red": "علاج جيني",
+      "gold": "نماذج مخبرية"
     }
   },
   {
@@ -503689,9 +503182,9 @@
       "reviewedAt": "2026-10-08",
       "terminologyChecked": true
     },
-    "title": "LOS CIENTÍFICOS PODRÍAN HABER ENCONTRADO CÓMO REPARAR OJOS DAÑADOS",
+    "title": "Una terapia génica experimental recupera funciones celulares en modelos de retinosis pigmentaria de tipo 11",
     "excerpt": "Un estudio de septiembre de 2026 corrigió defectos en modelos de retina derivados de pacientes. Una vía para RP11, sin demostrar visión humana recuperada.",
-    "seoTitle": "Reparación de la retina: qué consiguió la terapia PRPF31",
+    "seoTitle": "Una terapia génica experimental recupera funciones celulares en modelos de retinosis pigmentaria de tipo 11",
     "description": "Un estudio de septiembre de 2026 corrigió defectos en modelos de retina derivados de pacientes. Una vía para RP11, sin demostrar visión humana recuperada.",
     "keywords": [
       "Reparación de la retina: qué consiguió la terapia PRPF31",
@@ -503703,7 +503196,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-08",
-    "updatedAt": "2026-10-08",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/retinal-repair-eye-examination.png",
       "alt": "Ilustración conceptual de un ojo junto a un equipo de examen, sin representar el estudio ni a una persona tratada"
@@ -503867,8 +503360,8 @@
       }
     ],
     "headlineHighlights": {
-      "red": "REPARAR",
-      "gold": "OJOS DAÑADOS"
+      "red": "terapia génica",
+      "gold": "retinosis pigmentaria"
     }
   },
   {
@@ -503882,9 +503375,9 @@
       "reviewedAt": "2026-10-08",
       "terminologyChecked": true
     },
-    "title": "DES SCIENTIFIQUES ONT PEUT-ÊTRE TROUVÉ COMMENT RÉPARER DES YEUX ENDOMMAGÉS",
+    "title": "Une thérapie génique expérimentale rétablit des fonctions cellulaires dans des modèles de rétinite pigmentaire de type 11",
     "excerpt": "Une étude de septembre 2026 corrige des défauts dans des modèles rétiniens issus de patients. Une piste pour RP11, sans vision humaine restaurée démontrée.",
-    "seoTitle": "Réparation de la rétine : les résultats de PRPF31",
+    "seoTitle": "Une thérapie génique expérimentale rétablit des fonctions cellulaires dans des modèles de rétinite pigmentaire de type 11",
     "description": "Une étude de septembre 2026 corrige des défauts dans des modèles rétiniens issus de patients. Une piste pour RP11, sans vision humaine restaurée démontrée.",
     "keywords": [
       "Réparation de la rétine : les résultats de PRPF31",
@@ -503896,7 +503389,7 @@
     "category": "Science",
     "author": "PRESDA Editorial",
     "publishedAt": "2026-10-08",
-    "updatedAt": "2026-10-08",
+    "updatedAt": "2026-12-16",
     "image": {
       "src": "/articles/retinal-repair-eye-examination.png",
       "alt": "Illustration conceptuelle d’un œil près d’un appareil d’examen, sans représenter l’étude ni une personne traitée"
@@ -504060,8 +503553,8 @@
       }
     ],
     "headlineHighlights": {
-      "red": "RÉPARER",
-      "gold": "YEUX ENDOMMAGÉS"
+      "red": "thérapie génique",
+      "gold": "rétinite pigmentaire"
     }
   },
   {

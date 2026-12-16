@@ -9,13 +9,13 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "¿POSESIÓN O CRISIS PSICÓGENAS? QUÉ DICE REALMENTE LA CIENCIA",
+  "title": "Cómo distinguen los médicos las crisis funcionales de las epilépticas",
   "excerpt": "Cuando un episodio parece escapar al control de alguien, importa cómo se explica. Explora las creencias culturales, las crisis involuntarias y lo que las pruebas médicas pueden establecer.",
   "headlineHighlights": {
-    "red": "CRISIS PSICÓGENAS",
-    "gold": "LA CIENCIA"
+    "red": "crisis funcionales",
+    "gold": "epilépticas"
   },
-  "seoTitle": "¿Posesión o crisis psicógenas? PNES, epilepsia y ciencia | PRESDA",
+  "seoTitle": "Cómo distinguen los médicos las crisis funcionales de las epilépticas",
   "description": "Explora las crisis funcionales (PNES), la epilepsia, la disociación y la parálisis del sueño: qué puede evaluar un EEG, por qué los síntomas son reales y dónde se detienen las pruebas científicas.",
   "keywords": [
     "crisis funcionales",
@@ -31,7 +31,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/possession-psychogenic-seizures-science.png",
     "alt": "Ilustración conceptual de una persona angustiada junto a su familia y un profesional clínico ante pantallas de monitorización cerebral; no representa un caso médico documentado."
@@ -39,7 +39,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "A lo largo de la historia, un cambio repentino en la voz, los movimientos o el estado de conciencia de alguien ha suscitado una pregunta inquietante: ¿quién o qué tiene el control? Algunas comunidades han entendido estas experiencias a través de espíritus, antepasados, deidades o demonios. Otras han buscado explicaciones en el cuerpo y la mente. Estas tradiciones no describen una experiencia uniforme, y la palabra «posesión» nunca ha tenido un significado universal."
+      "text": "Dos crisis pueden parecer iguales y tener causas distintas. La Academia Estadounidense de Neurología recomienda preguntar a la persona y a los testigos qué ocurrió. Cuando es posible, el equipo médico puede grabar en vídeo las crisis habituales mientras registra la actividad eléctrica cerebral para comparar los movimientos con el trazado del EEG en ese instante. [Academia Estadounidense de Neurología: guía sobre crisis funcionales, diciembre de 2025](https://www.neurology.org/doi/10.1212/WNL.0000000000214466)"
     },
     {
       "type": "paragraph",

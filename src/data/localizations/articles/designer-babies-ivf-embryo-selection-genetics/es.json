@@ -9,14 +9,14 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "BEBÉS DE DISEÑO: ¿PUEDEN LOS PADRES ELEGIR A SU FUTURO HIJO?",
-  "excerpt": "La FIV ya permite analizar algunos embriones para detectar ciertas enfermedades genéticas antes del embarazo. Pero, a medida que avanza el análisis embrionario, ¿cuánto deberían poder elegir los padres?",
+  "title": "Qué pueden saber las familias con las pruebas genéticas de embriones en la FIV",
+  "excerpt": "Detectar una variante hereditaria, contar cromosomas y estimar el riesgo de enfermedad son tres análisis distintos. ¿Cómo se interpretan los resultados?",
   "headlineHighlights": {
-    "red": "BEBÉS DE DISEÑO",
-    "gold": "ELEGIR A SU FUTURO HIJO"
+    "red": "pruebas genéticas",
+    "gold": "FIV"
   },
-  "seoTitle": "Bebés de diseño: ¿pueden los padres elegir a su hijo? | PRESDA",
-  "description": "La FIV puede ayudar a seleccionar embriones según cierta información genética. ¿Pueden los padres elegir el sexo, la salud, la estatura o la inteligencia? Descubre qué permite realmente la ciencia.",
+  "seoTitle": "Qué pueden saber las familias con las pruebas genéticas de embriones en la FIV",
+  "description": "Detectar una variante hereditaria, contar cromosomas y estimar el riesgo de enfermedad son tres análisis distintos. ¿Cómo se interpretan los resultados?",
   "keywords": [
     "bebés de diseño",
     "selección embrionaria en FIV",
@@ -33,11 +33,11 @@
     "elegir rasgos del bebé",
     "ciencia"
   ],
-  "searchIntent": "Informacional: comprender qué permiten hoy la FIV y las pruebas genéticas embrionarias, y los límites médicos, legales y éticos",
+  "searchIntent": "Detectar una variante hereditaria, contar cromosomas y estimar el riesgo de enfermedad son tres análisis distintos. ¿Cómo se interpretan los resultados?",
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/designer-babies-ivf-embryo-selection-genetics.png",
     "alt": "Una especialista en fertilidad examina un embrión junto a imágenes de genes y cromosomas en un laboratorio moderno de FIV."
@@ -45,27 +45,15 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "En un laboratorio moderno de fecundación in vitro (FIV), durante un ciclo de tratamiento pueden existir varios embriones fuera del cuerpo. Son pequeños grupos de células, no bebés en miniatura, pero ya contienen información genética de dos futuros progenitores."
+      "text": "Si se conoce la variante de un solo gen que causa una enfermedad hereditaria en una familia, la prueba PGT-M puede ayudar a determinar si el embrión la porta. El resultado responde a esa pregunta concreta y no predice la salud general del futuro hijo. [ASRM (2023): indicaciones y gestión del PGT-M](https://www.asrm.org/practice-guidance/practice-committee-documents/indications-and-management-of-preimplantation-genetic-testing-for-monogenic-conditions-a-committee-opinion-2023/)"
     },
     {
       "type": "paragraph",
-      "text": "A veces, los médicos pueden analizar unas pocas células de un embrión antes de decidir cuál transferir. Esto puede ayudar a algunas familias a evitar ciertas enfermedades hereditarias graves."
+      "text": "La prueba PGT-A detecta alteraciones en el número de cromosomas. Según la Sociedad Estadounidense de Medicina Reproductiva, aún no se ha demostrado el beneficio de ofrecerla de forma rutinaria a todas las personas que recurren a la FIV. [ASRM (2024): evidencia y límites del PGT-A](https://www.asrm.org/practice-guidance/practice-committee-documents/the-use-of-preimplantation-genetic-testing-for-aneuploidy-a-committee-opinion-2024/)"
     },
     {
       "type": "paragraph",
-      "text": "También plantea una de las preguntas más difíciles de la medicina actual: si la ciencia puede informar a los padres sobre los embriones antes de que empiece el embarazo, ¿qué deberían poder hacer con esa información?"
-    },
-    {
-      "type": "paragraph",
-      "text": "La pregunta suele empezar por la prevención de enfermedades. Pronto se adentra en terrenos más controvertidos: selección del sexo, riesgo de enfermedades complejas, estatura, inteligencia, aspecto e incluso edición genética."
-    },
-    {
-      "type": "paragraph",
-      "text": "¿Cuándo deja la prevención de enfermedades de ser medicina y se convierte en diseñar un hijo?"
-    },
-    {
-      "type": "paragraph",
-      "text": "La primera respuesta es aclarar los términos. La FIV no es lo mismo que el análisis de embriones. El análisis no equivale a seleccionar un embrión. Y seleccionar no es editar genes. Confundir esas etapas convierte titulares de ciencia ficción en desinformación."
+      "text": "La prueba PGT-P combina datos de muchas variantes para estimar el riesgo de enfermedad. La sociedad desaconseja su uso clínico. Ni siquiera una estimación más baja permite saber si la persona llegará a desarrollar la enfermedad. [ASRM, dictamen sobre el cribado poligénico de embriones](https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/)"
     },
     {
       "type": "paragraph",

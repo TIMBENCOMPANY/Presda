@@ -9,14 +9,14 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "BÉBÉS SUR MESURE : LES PARENTS PEUVENT-ILS VRAIMENT CHOISIR LEUR FUTUR ENFANT ?",
-  "excerpt": "La FIV permet déjà de rechercher certaines maladies génétiques dans les embryons avant une grossesse. Mais à mesure que le dépistage s’étend, jusqu’où les parents devraient-ils pouvoir choisir ?",
+  "title": "Ce que les tests génétiques de l’embryon révèlent aux familles lors d’une FIV",
+  "excerpt": "Rechercher un variant familial, compter les chromosomes et estimer un risque de maladie sont trois démarches distinctes. Que signifient les résultats ?",
   "headlineHighlights": {
-    "red": "BÉBÉS SUR MESURE",
-    "gold": "CHOISIR LEUR FUTUR ENFANT"
+    "red": "tests génétiques",
+    "gold": "FIV"
   },
-  "seoTitle": "Bébés sur mesure : que permet réellement la sélection embryonnaire ?",
-  "description": "FIV, tests génétiques préimplantatoires, sélection embryonnaire et édition génétique : ce que ces techniques permettent, leurs limites scientifiques et les enjeux éthiques.",
+  "seoTitle": "Ce que les tests génétiques de l’embryon révèlent aux familles lors d’une FIV",
+  "description": "Rechercher un variant familial, compter les chromosomes et estimer un risque de maladie sont trois démarches distinctes. Que signifient les résultats ?",
   "keywords": [
     "bébés sur mesure",
     "FIV et génétique",
@@ -28,11 +28,11 @@
     "édition génétique CRISPR",
     "éthique reproductive"
   ],
-  "searchIntent": "Comprendre la différence entre fécondation in vitro, dépistage et diagnostic génétiques préimplantatoires, sélection d’embryons et édition génétique, ainsi que les limites des prédictions polygéniques.",
+  "searchIntent": "Rechercher un variant familial, compter les chromosomes et estimer un risque de maladie sont trois démarches distinctes. Que signifient les résultats ?",
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-14",
-  "updatedAt": "2026-09-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/designer-babies-ivf-embryo-selection-genetics.png",
     "alt": "Une scientifique de la fertilité examine un embryon, avec des représentations de gènes et de chromosomes dans un laboratoire moderne de FIV."
@@ -40,27 +40,15 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Dans un laboratoire moderne de FIV, plusieurs embryons peuvent exister hors du corps pendant un cycle de traitement. Ce sont de minuscules amas de cellules, pas des bébés miniatures, mais ils portent déjà des informations génétiques provenant de deux futurs parents."
+      "text": "Quand une famille connaît le variant d’un gène responsable d’une maladie héréditaire, un test appelé PGT-M peut aider à déterminer si un embryon en est porteur. Cette réponse concerne la maladie familiale et ne prédit pas l’état de santé général de l’enfant. [ASRM (2023) : indications et prise en charge du PGT-M](https://www.asrm.org/practice-guidance/practice-committee-documents/indications-and-management-of-preimplantation-genetic-testing-for-monogenic-conditions-a-committee-opinion-2023/)"
     },
     {
       "type": "paragraph",
-      "text": "Les médecins peuvent parfois analyser quelques cellules d’un embryon avant de décider lequel transférer. Cela peut aider certaines familles à éviter de graves maladies héréditaires."
+      "text": "Le PGT-A recherche un nombre anormal de chromosomes. Selon la Société américaine de médecine de la reproduction, le bénéfice d’un dépistage systématique pour toutes les personnes qui ont recours à la FIV reste à démontrer. [ASRM (2024) : données et limites du PGT-A](https://www.asrm.org/practice-guidance/practice-committee-documents/the-use-of-preimplantation-genetic-testing-for-aneuploidy-a-committee-opinion-2024/)"
     },
     {
       "type": "paragraph",
-      "text": "Cette possibilité soulève l’une des questions les plus difficiles de la médecine moderne : si la science informe les parents sur des embryons avant le début d’une grossesse, que devraient-ils pouvoir faire de ces renseignements ?"
-    },
-    {
-      "type": "paragraph",
-      "text": "La question porte d’abord sur la prévention de maladies. Elle mène rapidement à des sujets plus controversés : choix du sexe, risque de maladies complexes, taille, intelligence, apparence et même édition génétique."
-    },
-    {
-      "type": "paragraph",
-      "text": "À quel moment la prévention d’une maladie devient-elle la conception d’un enfant ?"
-    },
-    {
-      "type": "paragraph",
-      "text": "La première réponse est la précision. FIV, dépistage embryonnaire, sélection d’embryons et édition génétique sont quatre démarches distinctes. Les confondre transforme des titres de science-fiction en idées fausses dans le public."
+      "text": "Le PGT-P combine les données de nombreux variants pour estimer le risque de maladie. La société savante déconseille son usage clinique. Même une estimation plus basse ne permet pas de savoir si la maladie se déclarera un jour. [ASRM, avis sur le dépistage polygénique des embryons](https://www.asrm.org/practice-guidance/ethics-opinions/use-of-preimplantation-genetic-testing-for-polygenic-disorders-pgt-p-an-ethics-committee-opinion-2026/)"
     },
     {
       "type": "paragraph",

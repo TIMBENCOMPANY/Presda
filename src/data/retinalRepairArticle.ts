@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const retinalRepairArticle: Article = {
   "id": "209",
   "slug": "retinal-repair-prpf31-gene-therapy-vision-restoration",
-  "title": "SCIENTISTS MAY HAVE FOUND A WAY TO REPAIR DAMAGED EYES",
-  "seoTitle": "Retinal Repair: What PRPF31 Gene Therapy Really Achieved",
+  "title": "Experimental gene therapy restores cell functions in lab models of RP11",
+  "seoTitle": "Experimental gene therapy restores cell functions in lab models of RP11",
   "metaDescription": "A September 2026 study repaired defects in patient-derived retinal models. It offers a route toward treatment for RP11, not proof of restored human sight.",
   "excerpt": "A September 2026 study repaired defects in patient-derived retinal models. It offers a route toward treatment for RP11, not proof of restored human sight.",
   "category": "Science",
   "schemaType": "NewsArticle",
   "date": "2026-10-08",
-  "lastUpdated": "2026-10-08",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "7 min read",
   "headlineHighlights": {
-    "red": "REPAIR",
-    "gold": "DAMAGED EYES"
+    "red": "gene therapy",
+    "gold": "RP11"
   },
   "coverImage": "/articles/retinal-repair-eye-examination.png",
   "coverAlt": "Conceptual close-up of an eye beside examination equipment, supplied as editorial artwork, not a photograph of this study or a treated participant",

@@ -9,9 +9,9 @@
     "reviewedAt": "2026-10-08",
     "terminologyChecked": true
   },
-  "title": "DES SCIENTIFIQUES ONT PEUT-ÊTRE TROUVÉ COMMENT RÉPARER DES YEUX ENDOMMAGÉS",
+  "title": "Une thérapie génique expérimentale rétablit des fonctions cellulaires dans des modèles de rétinite pigmentaire de type 11",
   "excerpt": "Une étude de septembre 2026 corrige des défauts dans des modèles rétiniens issus de patients. Une piste pour RP11, sans vision humaine restaurée démontrée.",
-  "seoTitle": "Réparation de la rétine : les résultats de PRPF31",
+  "seoTitle": "Une thérapie génique expérimentale rétablit des fonctions cellulaires dans des modèles de rétinite pigmentaire de type 11",
   "description": "Une étude de septembre 2026 corrige des défauts dans des modèles rétiniens issus de patients. Une piste pour RP11, sans vision humaine restaurée démontrée.",
   "keywords": [
     "Réparation de la rétine : les résultats de PRPF31",
@@ -23,7 +23,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-08",
-  "updatedAt": "2026-10-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/retinal-repair-eye-examination.png",
     "alt": "Illustration conceptuelle d’un œil près d’un appareil d’examen, sans représenter l’étude ni une personne traitée"
@@ -187,7 +187,7 @@
     }
   ],
   "headlineHighlights": {
-    "red": "RÉPARER",
-    "gold": "YEUX ENDOMMAGÉS"
+    "red": "thérapie génique",
+    "gold": "rétinite pigmentaire"
   }
 }

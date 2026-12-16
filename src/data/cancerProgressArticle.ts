@@ -3,20 +3,20 @@ import type { Article } from "@/data/articles";
 export const cancerProgressArticle: Article = {
   "id": "207",
   "slug": "50-years-cancer-survival-progress-hardest-cancers",
-  "title": "50 YEARS OF CANCER: WHICH CANCERS HAVE WE ACTUALLY LEARNED TO BEAT?",
-  "seoTitle": "50 Years of Cancer Progress: Survival, Cure and the Hardest Cancers",
+  "title": "How US cancer survival has changed over 50 years",
+  "seoTitle": "How US cancer survival has changed over 50 years",
   "metaDescription": "From childhood leukemia to pancreatic cancer: what comparable long-term data reveal about survival, treatment, cure and unequal access to progress.",
   "excerpt": "From childhood leukemia to pancreatic cancer: what comparable long-term data reveal about survival, treatment, cure and unequal access to progress.",
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-07",
-  "lastUpdated": "2026-10-07",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
   "headlineHighlights": {
-    "red": "50 YEARS OF CANCER",
-    "gold": "LEARNED TO BEAT"
+    "red": "cancer survival",
+    "gold": "50 years"
   },
   "coverImage": "/articles/cancer-research-conceptual-laboratory.png",
   "coverAlt": "AI-generated conceptual laboratory illustration with symbolic ribbon and molecular imagery, not a photograph of cancer cells or evidence of a treatment",
@@ -36,8 +36,7 @@ export const cancerProgressArticle: Article = {
     "octopus-mind-intelligence-brain-eight-arms"
   ],
   "content": [
-    "Half a century ago, a cancer diagnosis often left patients with fewer treatments and much less time. Today, some people finish treatment and return to decades of ordinary life. Others live for years with a disease that once progressed rapidly. Yet for someone facing advanced pancreatic cancer or an aggressive brain tumour, the language of a medical revolution can still feel painfully distant.",
-    "Which cancers have we actually learned to beat? The answer is specific: many testicular cancers, Hodgkin lymphomas and childhood leukemias can be cured; outcomes for several common cancers have improved substantially; other diseases remain stubbornly lethal. Cancer is a family of diseases, not one enemy with one finish line. High survival does not mean every patient is cured, and a promising laboratory result is not a population-wide victory. [NCI PDQ: testicular cancer treatment](https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq) [NCI PDQ: Hodgkin lymphoma treatment](https://www.cancer.gov/types/lymphoma/hp/adult-hodgkin-treatment-pdq) [NCI: childhood cancer and survivorship](https://www.cancer.gov/types/childhood-cancers)",
+    "For people diagnosed with cancer in US registries in 2015–2021, five-year relative survival reached 70% across all cancers combined. Two people diagnosed on the same day can face very different prospects. The cancer type and how far it has spread help explain why that average tells us so little about either person. [ACS: Cancer Facts & Figures 2026, Tables 7–8](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf) [NCI: prognosis, survival and remission](https://www.cancer.gov/about-cancer/diagnosis-staging/prognosis)",
     "## WHAT FIFTY YEARS OF DATA CAN TELL US",
     "This comparison uses the American Cancer Society’s 2026 report and its published U.S. SEER comparison: diagnoses in 1975–1977, 1995–1997 and 2015–2021. The latest group is not a forecast for people diagnosed in 2026. Survival needs follow-up, so national statistics necessarily lag current treatment. All figures below are five-year relative survival, all stages combined, unless explicitly stated otherwise. [ACS: Cancer Facts & Figures 2026, Tables 7–8](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf)",
     "Relative survival divides survival observed among people with cancer by survival expected in a comparable general population. It adjusts for background mortality; it is not the percentage proven cancer-free. Historical figures use nine SEER registry areas, while the recent period uses 21 areas excluding Illinois. Changes in coverage, classification, detection and patient mix limit perfect comparability. These are the ACS’s published benchmarks, not one unchanged national cohort followed for fifty years. [ACS: Cancer Facts & Figures 2026, Tables 7–8](https://www.cancer.org/content/dam/cancer-org/research/cancer-facts-and-statistics/annual-cancer-facts-and-figures/2026/2026-cancer-facts-and-figures.pdf) [NCI: survival trends and methodology](https://progressreport.cancer.gov/after/survival)",

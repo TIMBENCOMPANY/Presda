@@ -9,14 +9,14 @@
     "reviewedAt": "2026-11-28",
     "terminologyChecked": true
   },
-  "title": "Neuralink anuncia autorización de la FDA para el ensayo pivotal LINK",
-  "seoTitle": "Neuralink: qué significa la autorización del ensayo LINK",
+  "title": "Neuralink anuncia que la FDA autorizó el estudio LINK de un implante cerebral para personas con ELA",
+  "seoTitle": "Neuralink anuncia que la FDA autorizó el estudio LINK de un implante cerebral para personas con ELA",
   "seoTitleAbsolute": true,
   "description": "Neuralink anunció permiso para LINK el 25 de noviembre de 2026. Objetivos en ELA, ciencia de la interfaz cerebral y límites de la autorización.",
   "excerpt": "Neuralink anunció permiso para LINK el 25 de noviembre de 2026. Objetivos en ELA, ciencia de la interfaz cerebral y límites de la autorización.",
   "headlineHighlights": {
     "red": "Neuralink",
-    "gold": "LINK"
+    "gold": "ELA"
   },
   "keywords": [
     "Neuralink",
@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/neuralink-link-pivotal-trial-approval.jpg",
     "alt": "Ilustración editorial con IA de Elon Musk y un implante cerebral conceptual",
@@ -40,7 +40,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Para quien no puede manejar un ordenador convencional, controlar de forma fiable un cursor puede facilitar comunicación, estudios y tareas cotidianas. Precisamente un estudio clínico debe establecer si ese beneficio se obtiene con seguridad y de manera consistente."
+      "text": "La FDA distingue entre autorizar el estudio de un dispositivo y autorizar su venta. Para valorar su utilidad cotidiana habrá que saber si los participantes pueden controlar un ordenador de forma fiable fuera de una demostración supervisada. [Referencia en inglés · FDA: investigational device exemption approval process](https://www.fda.gov/medical-devices/investigational-device-exemption-ide/ide-approval-process)"
     },
     {
       "type": "heading",
