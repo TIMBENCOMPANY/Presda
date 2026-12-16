@@ -18,6 +18,14 @@ assert.equal(audit.summary.editionsRequiringReview, 1, 'Source links do not cert
 assert.equal(audit.editions[0].checks.facts, 'not_established');
 assert.equal(contentHash(base), contentHash({ ...base, translationReview: { reviewer: 'Changed internal label' } }), 'Changing a label does not create a content review.');
 assert.notEqual(contentHash(base), contentHash(edition({ paragraphs: ['A changed factual statement.'] })));
+for (const [field,value] of Object.entries({description:'Updated', date:'2026-01-02', imageNote:'historical',
+  blocks:[{type:'table',rows:[['Revenue','20']]}], citations:[['Study','https://example.org/source']]})) {
+  const next = edition({presentation:{[field]:value}});
+  assert.notEqual(contentHash(base),contentHash(next),field);
+  assert.equal(auditEditions([next]).editions[0].legacyContentHash,contentHash(base));
+  assert.ok(auditEditions([next], {editions:{[base.url]:{contentHash:contentHash(base)}}})
+    .editions[0].reviewRequired.some(x=>x.code==='STALE_REVIEW_RECORD'));
+}
 assert.notEqual(contentHash(base), contentHash(edition({ rights: { license: 'https://example.org/new-license' } })), 'Changed licensing metadata invalidates the previous review hash.');
 assert.notEqual(contentHash(base), contentHash(edition({ creator: { '@type': 'Person', name: 'Synthetic test creator' } })), 'Changed creator metadata invalidates the previous review hash.');
 assert.equal(recordedReview({ kind: 'human', reviewer: 'Codex native localization review', reviewedAt: '2026-12-10', evidence: ['https://example.org/source'] }), false);

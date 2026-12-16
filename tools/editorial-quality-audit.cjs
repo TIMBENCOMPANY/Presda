@@ -16,11 +16,14 @@ function stable(value) {
   if (value && typeof value === 'object') return Object.fromEntries(Object.keys(value).sort().filter(k => value[k] !== undefined).map(k => [k, stable(value[k])]));
   return value;
 }
-function contentHash(edition) {
+function contentHash(edition, legacy = false) {
   return crypto.createHash('sha256').update(JSON.stringify(stable({
     url: edition.url, title: edition.title, author: edition.author, paragraphs: edition.paragraphs,
     references: edition.references, image: edition.image, alt: edition.alt, faq: edition.faq,
-    rights: edition.rights, creator: edition.creator
+    rights: edition.rights, creator: edition.creator,
+    // Keep the old digest for comparing historical evidence only. Never
+    // accept it as a current review when these reader-facing fields exist.
+    presentation: legacy ? undefined : edition.presentation
   }))).digest('hex');
 }
 function httpUrl(value) {
@@ -101,7 +104,8 @@ function auditEditions(editions, evidence = {}, root = ROOT) {
       if ((['SOURCE_REFERENCE_MISSING', 'CLAIM_SOURCE_MAPPING_REVIEW'].includes(code) && checks.sourceTraceability !== 'not_established')
         || (code === 'EXACT_INTERNAL_REPETITION' && checks.originality !== 'not_established')) reviewRequired.splice(i, 1);
     }
-    return { url: edition.url, slug: edition.slug, locale: edition.locale, contentHash: hash, author: edition.author,
+    return { url: edition.url, slug: edition.slug, locale: edition.locale, contentHash: hash,
+      legacyContentHash: contentHash(edition, true), author: edition.author,
       sources: { referencePointers: refs.length, inlineExternalPointers: inline.length, internalReferencePointers: allRefs.length - refs.length },
       translationReviewLabel: edition.translationReview?.reviewer || null,
       possibleMedicalTopic: medical, image: { source: edition.image, rightsMetadata: edition.rights || {}, creatorMetadata: edition.creator || null },
@@ -129,15 +133,24 @@ function loadEditions(root = ROOT) {
   const { getImageRights } = require(path.join(root, 'src/lib/imageRights.ts'));
   const { getImageCreator } = require(path.join(root, 'src/lib/imageCreators.ts'));
   const articles = getPublishedArticles(), bySlug = new Map(articles.map(a => [a.slug, a]));
-  const convert = (a, slug, locale, url, review) => ({ slug, locale, url: 'https://presda.com' + url,
+  const { sourceBlocks, sourceFaqs } = require(path.join(root, 'tools/translation-library.cjs'));
+  const imageNotes = require(path.join(root, 'src/data/recoveryImageNotes.json'));
+  const convert = (a, slug, locale, url, translation) => ({ slug, locale, url: 'https://presda.com' + url,
     title: a.title, author: a.author, paragraphs: a.content || [], faq: a.faq || [],
     references: getArticleReferences(a).map(r => r.url).filter(Boolean), image: a.coverImage, alt: a.coverAlt,
-    rights: getImageRights(a.coverImage), creator: getImageCreator(a.coverImage), translationReview: review });
+    rights: getImageRights(a.coverImage), creator: getImageCreator(a.coverImage), translationReview: translation?.review,
+    presentation: {
+      seoTitle: translation?.seoTitle ?? a.seoTitle, description: translation?.description ?? a.metaDescription,
+      excerpt: a.excerpt, category: a.category, date: a.date, modified: a.lastUpdated,
+      headlineHighlights: a.headlineHighlights, quote: a.quote, imageNote: imageNotes[a.coverImage],
+      citations: getArticleReferences(a).map(({name,url})=>[name,url]),
+      blocks: translation?.content ?? sourceBlocks(a), faq: translation?.faq ?? sourceFaqs(a)
+    } });
   const editions = articles.map(a => convert(a, a.slug, 'en', '/articles/' + a.slug + '/'));
   for (const r of publishedTranslations.filter(r => r.kind === 'article')) {
     const slug = r.englishPath.match(/^\/articles\/([^/]+)\/$/)?.[1], a = bySlug.get(slug);
     if (!a) throw new Error('Translation has no published English source: ' + r.path);
-    editions.push(convert(translationArticle(r, a), slug, r.locale, r.path, r.review));
+    editions.push(convert(translationArticle(r, a), slug, r.locale, r.path, r));
   }
   return editions;
 }
