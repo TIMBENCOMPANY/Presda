@@ -9,7 +9,7 @@ export const knowlesRowlandArticle: Article = {
   "category": "Paparazzi",
   "schemaType": "NewsArticle",
   "date": "2026-10-14",
-  "lastUpdated": "2026-10-14",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "5 min read",
@@ -34,11 +34,11 @@ export const knowlesRowlandArticle: Article = {
     "Harris County’s project description places all 31 units at the affordability level for individuals earning 30% of area median income or below. It also identifies resident lounge and dining areas, case managers, peer specialists and resident-service specialists. The planned assistance includes mental health crisis intervention, connections to benefits, nutrition and income support. Area median income is a local eligibility benchmark, not a statement that every resident earns the same amount. [Harris County: project details](https://oca.harriscountytx.gov/ARPA/ARPA-Housing-and-Supportive-Services-Program/Multi-Family-Development)",
     "Permanent supportive housing differs from emergency overnight accommodation in its intended role: a stable place to live, combined with continuing assistance. That distinction matters when describing the opening. Thirty-one units are an addition to local capacity, not proof that chronic homelessness has been solved or that every eligible person can immediately move in.",
     "## A Destiny’s Child connection, rebuilt after disaster",
-    "The site’s earlier identity was the Knowles-Rowland Center for Youth. Harris County’s September 2023 account dates the building’s original construction to 1999 and records the March 2021 fire. The new project repurposes the former gymnasium on the St. John’s Downtown campus, preserving a community connection while changing the building’s function. [Harris County: redevelopment history](https://www.hcp1.net/Newsroom/kickoff-of-the-72-m-redevelopment-project-for-the-knowles-rowland-house)",
+    "The site’s earlier identity was the Knowles-Rowland Center for Youth. Harris County’s September 2023 account dates the building’s original construction to 1999 and records the March 2021 fire. The new project repurposes the former gymnasium on the St. John’s Downtown campus, preserving a community connection while changing the building’s function. [Harris County 2025 recovery plan, Knowles-Rowland funding, p. 52](https://home.treasury.gov/system/files/136/Harris-County-Texas-2025-Recovery-Plan-SLT-0582.pdf)",
     "FOX 26 reports that the youth center was funded with earnings from Destiny’s Child’s first single and named for Beyoncé and Rowland, longtime members of the church. It also describes damage during Hurricane Harvey in 2017 before the later fire. That history gives the opening its particular resonance: support associated with the group’s early career is being carried into a different generation of local needs. [FOX 26: the center’s history](https://www.fox26houston.com/news/beyonce-tina-knowles-kelly-rowland-attend-ribbon-cutting-knowles-rowland-house-houston)",
     "At the ceremony, Beyoncé recalled the church’s importance in her life. “This church is our foundation,” she said, according to ESSENCE. Tina Knowles and Rowland’s presence alongside her made the occasion a shared homecoming. Their involvement should be understood within the wider partnership, including the people responsible for developing and operating the housing. [ESSENCE: opening remarks](https://www.essence.com/lifestyle/beyonce-tina-knowles-kelly-rowland-knowles-rowland-house/)",
     "## What the funding records establish",
-    "Harris County Commissioners Court approved $7,202,562 in American Rescue Plan Act funding for the redevelopment, according to the county’s 2023 announcement. This is the documented public contribution, commonly rounded to $7.2 million. It should not be described as a personal donation by Beyoncé or Rowland, or automatically treated as the final total project cost. [Harris County: funding commitment](https://www.hcp1.net/Newsroom/kickoff-of-the-72-m-redevelopment-project-for-the-knowles-rowland-house)",
+    "Harris County Commissioners Court approved $7,202,562 in American Rescue Plan Act funding for the redevelopment, according to the county’s 2023 announcement. This is the documented public contribution, commonly rounded to $7.2 million. It should not be described as a personal donation by Beyoncé or Rowland, or automatically treated as the final total project cost. [Harris County 2025 recovery plan, Knowles-Rowland funding, p. 52](https://home.treasury.gov/system/files/136/Harris-County-Texas-2025-Recovery-Plan-SLT-0582.pdf)",
     "An October 14 statement from CEI identifies a majority equity investment by the AIC CEI-Boulos Opportunity Fund, a joint venture between CEI-Boulos Capital Management and Allivate Impact Capital. It names Bread of Life as the developer and confirms the previous day’s opening. The statement also places the project at 2019 Crawford Street in Midtown Houston. [CEI: opening and investment](https://www.ceimaine.org/news-and-events/news/2026/10/knowles-rowland-house-opens-with-investment-from-aic-cei-boulos-opportunity-fund/)",
     "Those records establish a partnership rather than a single-source gift. Public funding, investment capital and charitable support are different categories; adding figures from different announcements without a reconciled funding schedule can misrepresent the financing. This report therefore identifies the confirmed county commitment and the investment partner without inventing a final audited budget or an individual donor breakdown.",
     "## The work after the ribbon is cut",
@@ -65,8 +65,8 @@ export const knowlesRowlandArticle: Article = {
       "url": "https://oca.harriscountytx.gov/ARPA/ARPA-Housing-and-Supportive-Services-Program/Multi-Family-Development"
     },
     {
-      "name": "Harris County Precinct 1: 2023 funding and history",
-      "url": "https://www.hcp1.net/Newsroom/kickoff-of-the-72-m-redevelopment-project-for-the-knowles-rowland-house"
+      "name": "Harris County 2025 recovery plan, Knowles-Rowland funding, p. 52",
+      "url": "https://home.treasury.gov/system/files/136/Harris-County-Texas-2025-Recovery-Plan-SLT-0582.pdf"
     },
     {
       "name": "CEI: October 14 opening announcement",
@@ -79,6 +79,10 @@ export const knowlesRowlandArticle: Article = {
     {
       "name": "BeyGOOD: mission and history",
       "url": "https://beygood.org/who-we-are/"
+    },
+    {
+      "name": "Bread of Life, history of Knowles-Rowland House",
+      "url": "https://www.breadoflifeinc.org/bol-knowles-rowland-house"
     }
   ],
   "faq": []

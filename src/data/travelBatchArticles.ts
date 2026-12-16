@@ -405,7 +405,7 @@ export const travelBatchArticles: Article[] = [
     "category": "Travel",
     "schemaType": "Article",
     "date": "2026-10-21",
-    "lastUpdated": "2026-10-21",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "8 min read",
@@ -440,11 +440,11 @@ export const travelBatchArticles: Article[] = [
       "James Sherwood’s restoration project led to the launch of the Venice Simplon-Orient-Express in 1982. Today it is operated by Belmond and uses historic carriages as part of a contemporary luxury travel business. It is a revival with material links to railway heritage, not an unchanged continuation of the 1883 timetable. Understanding that distinction does not diminish the craftsmanship or pleasure of the journey. [Belmond: history of the revival](https://www.belmond.com/en/stories/history-of-the-venice-simplon-orient-express)",
       "The current journey programme includes different European city pairings and special itineraries. Do not assume that every departure runs between Paris and Istanbul, or that an old brochure’s London connection is included in a present booking. Read the actual departure station, arrival station, dates and transfer arrangements. Belmond has also marketed journeys combining rail travel with its Italian hotels, including a 2026 itinerary via Pompeii. A named destination in a package may involve a transfer or excursion, not a platform beside the hotel. [Current Belmond journeys](https://www.belmond.com/en/trains/europe/venice-simplon-orient-express/journeys) [The Pompeii itinerary](https://mediahub.belmond.com/villeggiatura-by-train-the-venice-simplon-orient-express-a-belmond-train-europe-announces-first-ever-paris-to-the-amalfi-coast-journey/)",
       "## La Dolce Vita and the separate historic-carriage project",
-      "La Dolce Vita Orient Express launched in 2025 as a distinct project developed with Arsenale and railway partners. Its identity draws on Italian design and travel, rather than pretending to be the same historic convoy as Belmond’s train. The operator offers its own itineraries, cabins, booking conditions and inclusions. Compare them directly instead of choosing on the shared words “Orient Express” alone. [La Dolce Vita: launch and partners](https://www.orient-express.com/la-dolce-vita/the-grand-premiere-of-la-dolce-vita-orient-express/)",
+      "La Dolce Vita Orient Express launched in 2025 as a distinct project developed with Arsenale and railway partners. Its identity draws on Italian design and travel, rather than pretending to be the same historic convoy as Belmond’s train. The operator offers its own itineraries, cabins, booking conditions and inclusions. Compare them directly instead of choosing on the shared words “Orient Express” alone. [Accor, launch of La Dolce Vita Orient Express](https://press.accor.com/the-grand-premiere-of-la-dolce-vita-orient-express/?lang=eng)",
       "A further distinction concerns L’Orient Express, the restored-carriage project described by the Orient Express brand. At our 21 October 2026 review, its official page presented a 2027 return using 17 cars from the 1920s and 1930s, formerly associated with the Nostalgie-Istanbul-Orient-Express. That is a stated future plan, not a service this article claims to have taken or verified as already operating. Confirm launch, routes and sale conditions directly before arranging a journey around it. [Official L’Orient Express project](https://www.orient-express.com/en/trains/the-orient-express)",
       "## What the cabin description really means",
       "A photograph of a grand suite does not describe every berth on a train. Belmond distinguishes Historic Cabins from its suite products and other premium accommodation. Its published descriptions specify shared toilets at the ends of sleeper carriages for Historic Cabins. That practical detail matters more to some travellers than the upholstery. Check bed configuration, private washing facilities, storage, air-conditioning arrangements and the space available when beds are made up. [Belmond: accommodation categories](https://www.belmond.com/es/trains/europe/venice-simplon-orient-express/accommodation)",
-      "Ask about mobility before committing to a non-refundable booking. Historic dimensions, steps and narrow corridors can limit access, and one train’s arrangements do not establish another’s. Dietary needs, assistance, luggage and medical requirements also deserve direct discussion. A high price is not proof that a particular need can be met. La Dolce Vita publishes its own health and accessibility guidance, which should be checked alongside the specific itinerary. [La Dolce Vita: practical questions](https://www.orient-express.com/la-dolce-vita/faq/)",
+      "Ask about mobility before committing to a non-refundable booking. Historic dimensions, steps and narrow corridors can limit access, and one train’s arrangements do not establish another’s. Dietary needs, assistance, luggage and medical requirements also deserve direct discussion. A high price is not proof that a particular need can be met. La Dolce Vita publishes its own health and accessibility guidance, which should be checked alongside the specific itinerary. [Luxury Train Club, accessible cabins by train](https://www.luxurytrainclub.com/general/luxury-train-disabled-access/)",
       "## Price the whole journey",
       "Luxury rail is sold by departure, cabin and package, not by a universal kilometre rate. Compare the total for the same number of travellers, nights and services. Clarify meals, drinks, excursions, hotels, station transfers, taxes and cancellation penalties. Ask whether a headline rate assumes two people sharing and what happens if the operator changes the route. Positioning flights or ordinary trains, a hotel before departure and the return journey can materially increase the final budget.",
       "There is no useful single evergreen price to promise here. A live quotation for a specified date is more reliable than recycling an old promotional starting fare. Save the itinerary and conditions supplied at booking. If your real priority is a European rail journey rather than a particular luxury carriage, compare conventional sleeper and daytime services separately. They offer a different experience, but the landscape does not belong exclusively to a luxury brand.",
@@ -482,8 +482,8 @@ export const travelBatchArticles: Article[] = [
         "url": "https://mediahub.belmond.com/villeggiatura-by-train-the-venice-simplon-orient-express-a-belmond-train-europe-announces-first-ever-paris-to-the-amalfi-coast-journey/"
       },
       {
-        "name": "La Dolce Vita: launch and partners",
-        "url": "https://www.orient-express.com/la-dolce-vita/the-grand-premiere-of-la-dolce-vita-orient-express/"
+        "name": "Accor, launch of La Dolce Vita Orient Express",
+        "url": "https://press.accor.com/the-grand-premiere-of-la-dolce-vita-orient-express/?lang=eng"
       },
       {
         "name": "Official L’Orient Express project",
@@ -494,8 +494,8 @@ export const travelBatchArticles: Article[] = [
         "url": "https://www.belmond.com/es/trains/europe/venice-simplon-orient-express/accommodation"
       },
       {
-        "name": "La Dolce Vita: practical questions",
-        "url": "https://www.orient-express.com/la-dolce-vita/faq/"
+        "name": "Luxury Train Club, accessible cabins by train",
+        "url": "https://www.luxurytrainclub.com/general/luxury-train-disabled-access/"
       }
     ],
     "relatedSlugs": [

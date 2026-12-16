@@ -26,7 +26,7 @@
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-10-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/knowles-rowland-house-hero.png",
     "alt": "رسم تحريري مولد بالذكاء الاصطناعي لبيونسيه وكيلي رولاند في افتتاح متخيل لنولز رولاند هاوس، وليس صورة فعلية للحدث."
@@ -64,7 +64,7 @@
     },
     {
       "type": "paragraph",
-      "text": "كان الموقع يعرف سابقا بمركز نولز رولاند للشباب. ويؤرخ بيان المقاطعة الصادر في سبتمبر 2023 بناء المبنى الأصلي بعام 1999، ويسجل حريق مارس 2021. يعيد المشروع استخدام الصالة الرياضية السابقة في مجمع سانت جونز داونتاون، محتفظا بالصلة المجتمعية مع تغيير وظيفة المبنى. [مقاطعة هاريس: تاريخ التطوير](https://www.hcp1.net/Newsroom/kickoff-of-the-72-m-redevelopment-project-for-the-knowles-rowland-house)"
+      "text": "كان الموقع يعرف سابقا بمركز نولز رولاند للشباب. ويؤرخ بيان المقاطعة الصادر في سبتمبر 2023 بناء المبنى الأصلي بعام 1999، ويسجل حريق مارس 2021. يعيد المشروع استخدام الصالة الرياضية السابقة في مجمع سانت جونز داونتاون، محتفظا بالصلة المجتمعية مع تغيير وظيفة المبنى. [مقاطعة هاريس، خطة التعافي لعام 2025، التمويل في الصفحة 52](https://home.treasury.gov/system/files/136/Harris-County-Texas-2025-Recovery-Plan-SLT-0582.pdf)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "بحسب إعلان المقاطعة عام 2023، وافقت سلطاتها على تخصيص 7,202,562 دولارا من أموال قانون خطة الإنقاذ الأمريكية لإعادة التطوير. هذه المساهمة العامة الموثقة، التي تختصر عادة إلى 7.2 مليون دولار، ليست تبرعا شخصيا من بيونسيه أو رولاند، ولا يجوز اعتبارها تلقائيا التكلفة النهائية للمشروع كله. [مقاطعة هاريس: الالتزام المالي](https://www.hcp1.net/Newsroom/kickoff-of-the-72-m-redevelopment-project-for-the-knowles-rowland-house)"
+      "text": "بحسب إعلان المقاطعة عام 2023، وافقت سلطاتها على تخصيص 7,202,562 دولارا من أموال قانون خطة الإنقاذ الأمريكية لإعادة التطوير. هذه المساهمة العامة الموثقة، التي تختصر عادة إلى 7.2 مليون دولار، ليست تبرعا شخصيا من بيونسيه أو رولاند، ولا يجوز اعتبارها تلقائيا التكلفة النهائية للمشروع كله. [مقاطعة هاريس، خطة التعافي لعام 2025، التمويل في الصفحة 52](https://home.treasury.gov/system/files/136/Harris-County-Texas-2025-Recovery-Plan-SLT-0582.pdf)"
     },
     {
       "type": "paragraph",
@@ -145,8 +145,8 @@
       "url": "https://oca.harriscountytx.gov/ARPA/ARPA-Housing-and-Supportive-Services-Program/Multi-Family-Development"
     },
     {
-      "label": "مقاطعة هاريس: التمويل والتاريخ عام 2023",
-      "url": "https://www.hcp1.net/Newsroom/kickoff-of-the-72-m-redevelopment-project-for-the-knowles-rowland-house"
+      "label": "مقاطعة هاريس، خطة التعافي لعام 2025، التمويل في الصفحة 52",
+      "url": "https://home.treasury.gov/system/files/136/Harris-County-Texas-2025-Recovery-Plan-SLT-0582.pdf"
     },
     {
       "label": "CEI: إعلان 14 أكتوبر",
@@ -159,6 +159,10 @@
     {
       "label": "بيغود: الرسالة والتاريخ",
       "url": "https://beygood.org/who-we-are/"
+    },
+    {
+      "label": "مؤسسة بريد أوف لايف، تاريخ دار نولز رولاند",
+      "url": "https://www.breadoflifeinc.org/bol-knowles-rowland-house"
     }
   ],
   "faq": []

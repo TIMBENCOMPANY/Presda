@@ -240,7 +240,7 @@ export const historySportNov06Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-06",
-    "lastUpdated": "2026-11-06",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -268,7 +268,7 @@ export const historySportNov06Articles: Article[] = [
       "## The printed evidence has its own history",
       "The Folger Shakespeare Library distinguishes the early printed versions: a first quarto in 1597 and a second in 1599, with later editions and editorial decisions shaping the text readers encounter. These surviving books are concrete evidence for the play’s transmission. Their differences remind us that even a famous literary work has a material history. They do not provide missing birth certificates for Romeo and Juliet. The history of a text and the historical truth of its plot require different questions. [Folger Shakespeare Library: textual notes and early editions](https://www.folger.edu/explore/shakespeares-works/romeo-and-juliet/textual-notes/)",
       "## Were there real lovers behind it?",
-      "The Metropolitan Opera’s educational account treats the lovers’ story as fiction and notes that real Italian family names do not establish the legendary feud. That is the useful limit of the evidence: we can document a literary lineage without identifying a historical couple whose lives match the play. The approved hero similarly portrays imagined characters, not recovered likenesses. Its emotional truth belongs to interpretation. Shakespeare’s enduring achievement is that a constructed story can make an audience care intensely about people who need not have existed. [Metropolitan Opera: Romeo and Juliet, fact and fiction](https://www.metopera.org/discover/education/educator-guides/romeo-et-juliette/fun-facts/)",
+      "The Metropolitan Opera’s educational guide places the Montecchi in Verona and the Cappelletti in Cremona. It identifies no historical connection between the two families. Finding both names in Italian history therefore gives us no evidence for a feud between them or for the lovers in the play. The illustration imagines Shakespeare’s characters. [Metropolitan Opera: Romeo and Juliet, fact and fiction](https://www.metopera.org/discover/education/educator-guides/romeo-et-juliette/fun-facts/)",
       "Related reading: [The layered history of Valentine’s Day](/articles/valentines-day-february-14-history-facts-myths/)."
     ],
     "references": [

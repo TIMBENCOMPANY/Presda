@@ -26,7 +26,7 @@
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-14",
-  "updatedAt": "2026-10-14",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/knowles-rowland-house-hero.png",
     "alt": "Illustration éditoriale générée par IA de Beyoncé et Kelly Rowland lors d’une ouverture imaginée de Knowles-Rowland House, et non une photographie de l’événement."
@@ -64,7 +64,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le site était auparavant le Knowles-Rowland Center for Youth. Le compte rendu du comté de septembre 2023 date la construction d’origine de 1999 et mentionne l’incendie de mars 2021. Le nouveau programme reconvertit l’ancien gymnase du campus de St. John’s Downtown, conservant un lien communautaire tout en changeant d’usage. [Comté de Harris : histoire](https://www.hcp1.net/Newsroom/kickoff-of-the-72-m-redevelopment-project-for-the-knowles-rowland-house)"
+      "text": "Le site était auparavant le Knowles-Rowland Center for Youth. Le compte rendu du comté de septembre 2023 date la construction d’origine de 1999 et mentionne l’incendie de mars 2021. Le nouveau programme reconvertit l’ancien gymnase du campus de St. John’s Downtown, conservant un lien communautaire tout en changeant d’usage. [Comté de Harris, plan de relance 2025, financement page 52](https://home.treasury.gov/system/files/136/Harris-County-Texas-2025-Recovery-Plan-SLT-0582.pdf)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Selon l’annonce officielle de 2023, les autorités du comté ont approuvé 7 202 562 dollars provenant de l’American Rescue Plan Act. C’est la contribution publique documentée, généralement arrondie à 7,2 millions. Elle ne doit être présentée ni comme un don personnel de Beyoncé ou Rowland, ni automatiquement comme le coût total définitif. [Comté de Harris : financement](https://www.hcp1.net/Newsroom/kickoff-of-the-72-m-redevelopment-project-for-the-knowles-rowland-house)"
+      "text": "Selon l’annonce officielle de 2023, les autorités du comté ont approuvé 7 202 562 dollars provenant de l’American Rescue Plan Act. C’est la contribution publique documentée, généralement arrondie à 7,2 millions. Elle ne doit être présentée ni comme un don personnel de Beyoncé ou Rowland, ni automatiquement comme le coût total définitif. [Comté de Harris, plan de relance 2025, financement page 52](https://home.treasury.gov/system/files/136/Harris-County-Texas-2025-Recovery-Plan-SLT-0582.pdf)"
     },
     {
       "type": "paragraph",
@@ -145,8 +145,8 @@
       "url": "https://oca.harriscountytx.gov/ARPA/ARPA-Housing-and-Supportive-Services-Program/Multi-Family-Development"
     },
     {
-      "label": "Comté de Harris : financement et histoire (2023)",
-      "url": "https://www.hcp1.net/Newsroom/kickoff-of-the-72-m-redevelopment-project-for-the-knowles-rowland-house"
+      "label": "Comté de Harris, plan de relance 2025, financement page 52",
+      "url": "https://home.treasury.gov/system/files/136/Harris-County-Texas-2025-Recovery-Plan-SLT-0582.pdf"
     },
     {
       "label": "CEI : annonce du 14 octobre",
@@ -159,6 +159,10 @@
     {
       "label": "BeyGOOD : mission et histoire",
       "url": "https://beygood.org/who-we-are/"
+    },
+    {
+      "label": "Bread of Life, histoire de la résidence Knowles-Rowland",
+      "url": "https://www.breadoflifeinc.org/bol-knowles-rowland-house"
     }
   ],
   "faq": []

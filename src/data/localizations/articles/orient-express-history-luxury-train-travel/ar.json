@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-21",
-  "updatedAt": "2026-10-21",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/travel-orient-hero.png",
     "alt": "رسم تحريري مولد بالذكاء الاصطناعي لصالح PRESDA لداخل قطار فاخر متخيل، وليس صورة رسمية لمشغل أو توثيقاً لعربة أو طريق أو منظر حقيقي."
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "أطلق La Dolce Vita Orient Express سنة 2025 كمشروع منفصل بالتعاون مع أرسينالي وشركاء السكك. يستمد هويته من التصميم والسفر الإيطاليين، وليس القطار التاريخي نفسه الذي تشغله بيلموند. له مسارات ومقصورات وشروط وخدمات خاصة. قارن هذه العناصر ولا تختَر اعتماداً على الاسم المشترك وحده. [المصدر: www.orient-express.com](https://www.orient-express.com/la-dolce-vita/the-grand-premiere-of-la-dolce-vita-orient-express/)"
+      "text": "أطلق La Dolce Vita Orient Express سنة 2025 كمشروع منفصل بالتعاون مع أرسينالي وشركاء السكك. يستمد هويته من التصميم والسفر الإيطاليين، وليس القطار التاريخي نفسه الذي تشغله بيلموند. له مسارات ومقصورات وشروط وخدمات خاصة. قارن هذه العناصر ولا تختَر اعتماداً على الاسم المشترك وحده. [أكور، إطلاق قطار لا دولتشي فيتا أورينت إكسبريس](https://press.accor.com/the-grand-premiere-of-la-dolce-vita-orient-express/?lang=eng)"
     },
     {
       "type": "paragraph",
@@ -121,7 +121,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ناقش احتياجات الحركة قبل حجز غير قابل للاسترداد. قد تحد الأبعاد التاريخية والدرجات والممرات الضيقة من الوصول، ولا تنطبق ترتيبات قطار على غيره. تستحق الحمية والمساعدة والأمتعة والاحتياجات الطبية تواصلاً مباشراً. السعر المرتفع لا يثبت إمكانية تلبية كل حاجة. تنشر لا دولتشي فيتا إرشاداتها الصحية والمتعلقة بإمكانية الوصول، ويجب مراجعتها مع البرنامج المحدد. [المصدر: www.orient-express.com](https://www.orient-express.com/la-dolce-vita/faq/)"
+      "text": "ناقش احتياجات الحركة قبل حجز غير قابل للاسترداد. قد تحد الأبعاد التاريخية والدرجات والممرات الضيقة من الوصول، ولا تنطبق ترتيبات قطار على غيره. تستحق الحمية والمساعدة والأمتعة والاحتياجات الطبية تواصلاً مباشراً. السعر المرتفع لا يثبت إمكانية تلبية كل حاجة. تنشر لا دولتشي فيتا إرشاداتها الصحية والمتعلقة بإمكانية الوصول، ويجب مراجعتها مع البرنامج المحدد. [دليل لاكشري ترين كلوب للمقصورات المهيأة حسب القطار](https://www.luxurytrainclub.com/general/luxury-train-disabled-access/)"
     },
     {
       "type": "heading",
@@ -178,8 +178,8 @@
       "url": "https://mediahub.belmond.com/villeggiatura-by-train-the-venice-simplon-orient-express-a-belmond-train-europe-announces-first-ever-paris-to-the-amalfi-coast-journey/"
     },
     {
-      "label": "La Dolce Vita: launch and partners",
-      "url": "https://www.orient-express.com/la-dolce-vita/the-grand-premiere-of-la-dolce-vita-orient-express/"
+      "label": "أكور، إطلاق قطار لا دولتشي فيتا أورينت إكسبريس",
+      "url": "https://press.accor.com/the-grand-premiere-of-la-dolce-vita-orient-express/?lang=eng"
     },
     {
       "label": "Official L’Orient Express project",
@@ -190,8 +190,8 @@
       "url": "https://www.belmond.com/es/trains/europe/venice-simplon-orient-express/accommodation"
     },
     {
-      "label": "La Dolce Vita: practical questions",
-      "url": "https://www.orient-express.com/la-dolce-vita/faq/"
+      "label": "دليل لاكشري ترين كلوب للمقصورات المهيأة حسب القطار",
+      "url": "https://www.luxurytrainclub.com/general/luxury-train-disabled-access/"
     }
   ],
   "faq": []

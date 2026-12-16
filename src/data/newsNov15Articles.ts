@@ -18085,7 +18085,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-26",
-    "lastUpdated": "2026-11-26",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -18109,7 +18109,7 @@ export const newsNov15Articles: Article[] = [
       "The banner appeared before the league-phase encounter on matchday five. Bruno Fernandes scored twice for United and Luis Suárez twice for Sporting. Fernandes was therefore both an opponent in the present and a figure honoured in the home crowd’s account of its past. [Manchester United, November 25, 2026: Sporting 2 United 2](https://www.manutd.com/en/news/match-report-sporting-lisbon-manchester-united-25-november-2026) [UEFA: Sporting CP v Manchester United, matchday five facts](https://www.uefa.com/uefachampionsleague/news/02ab-221de4aaea34-0edfa4e86b5b-1000--champions-league-matchday-5-sporting-cp-vs-manchester-un/) [Manchester United: Fernandes and the pre-match banner](https://www.manutd.com/en/news/what-we-noticed-man-utd-game-away-sporting-nov-2026)",
       "[[SPORTING26_604]]",
       "## What does the 1906 tifo mean?",
-      "Sporting’s own anniversary announcement supplies the essential explanation: the club was founded in 1906 and marked 120 years on July 1, 2026. November 25 was not its birthday. The tifo belonged to an anniversary year already reflected in the club’s commemorative activities. [Sporting CP, June 23, 2026: the 120th anniversary](https://www.sporting.pt/pt/noticias/clube/noticias/2026-06-23/camisola-de-aniversario-120-anos-com-nova-identidade)",
+      "Sporting’s own anniversary announcement supplies the essential explanation: the club was founded in 1906 and marked 120 years on July 1, 2026. November 25 was not its birthday. The tifo belonged to an anniversary year already reflected in the club’s commemorative activities. [UEFA, Sporting CP foundation date](https://www.uefa.com/newsfiles/461350.pdf#page=225)",
       "The composition made that history legible at stadium scale. The founding year dominated; the players stood beneath it. Read as a visual statement, this places the institution above any single career. That is an interpretation of the design, not a quotation from its creators or an independently verified account of their intentions.",
       "### A supporters’ display, not a transfer announcement",
       "A tifo is a large coordinated supporters’ display, often using banners or cards. This one honoured football memory. Neither the banner nor the reporting cited here establishes a Ronaldo return to Sporting, a new playing agreement or his presence at the match. A tribute should not be turned into a transfer story.",
@@ -18127,14 +18127,14 @@ export const newsNov15Articles: Article[] = [
       "Coates offers another kind of connection. The Uruguayan defender played for Sporting from 2016 to 2024 and was part of its league-winning teams in 2021 and 2024. His place in the banner recognises a sustained Sporting chapter, rather than the route to Manchester. He and Fernandes should not be described as Sporting academy graduates simply because both became important players there. [FútbolUy, November 25, 2026: Coates in the giant banner](https://www.montevideo.com.uy/Deportes/Champions-Hinchas-del-Sporting-homenajearon-a-Sebastian-Coates-en-un-telon-gigante-uc983506)",
       "The remaining portraits require care. PRESDA has not verified an official complete left-to-right identification key. Fan suggestions and an AI-enhanced image are insufficient to settle every face. The names above are corroborated; the wider historical figures discussed below provide context and are not presented as additional confirmed portrait identifications.",
       "## Beyond Ronaldo: understanding 120 years of Sporting",
-      "An anniversary spanning twelve decades cannot be reduced to the export of modern stars. Sporting’s historical vocabulary includes the Cinco Violinos, the celebrated attacking line of Jesus Correia, Vasques, Peyroteo, Travassos and Albano. The club continues to invoke that group when explaining its football heritage. [Sporting CP, July 31, 2025: the Cinco Violinos](https://www.sporting.pt/pt/noticias/opiniao/2025-07-31/nova-epoca-novas-lendas)",
+      "An anniversary spanning twelve decades cannot be reduced to the export of modern stars. Sporting’s historical vocabulary includes the Cinco Violinos, the celebrated attacking line of Jesus Correia, Vasques, Peyroteo, Travassos and Albano. The club continues to invoke that group when explaining its football heritage. [Diário de Notícias, the Cinco Violinos](https://www.dn.pt/arquivo/diario-de-noticias/cinco-violinos.html)",
       "That older collective identity helps explain the appeal of a multi-generation display. A famous individual can draw worldwide attention to a banner, while the club’s meaning to supporters reaches across teams and eras. The tifo invites a second look beyond its most internationally recognisable figure.",
       "### The European triumph that links Sporting and United",
       "The clubs’ shared history also predates Ronaldo. In the 1963/64 European Cup Winners’ Cup, Sporting recovered from a 4–1 defeat at Old Trafford by winning 5–0 at home, progressing 6–4 on aggregate. UEFA’s matchday background records that extraordinary reversal. [UEFA: Sporting CP v Manchester United, matchday five facts](https://www.uefa.com/uefachampionsleague/news/02ab-221de4aaea34-0edfa4e86b5b-1000--champions-league-matchday-5-sporting-cp-vs-manchester-un/)",
       "Sporting went on to lift the trophy. After a 3–3 final against MTK Budapest in Brussels, João Morais scored directly from a corner in the replay in Antwerp on May 15, 1964, securing a 1–0 victory. The United connection therefore includes European competition and collective achievement, not only later transfers. [UEFA: Sporting’s 1964 Cup Winners’ Cup triumph](https://pt.uefa.com/news-media/news/025d-0f84321e454b-2f7e791310e4-1000--1963-64-morais-resolve-para-o-sporting/)",
       "## An academy legacy larger than one superstar",
-      "Sporting’s academy history deserves the same precision as the shirt number. The modern Alcochete campus opened in 2002, but the club’s development work did not begin with that building. Its official twentieth-anniversary reflection stresses the longer project and the contribution of talent development associated with Aurélio Pereira. The institution helped produce careers before the campus existed. [Sporting CP, June 23, 2022: twenty years of the academy](https://backoffice.sporting.pt/pt/noticias/opiniao/2022-06-23/20o-aniversario-academia-cristiano-ronaldo)",
-      "The name Academia Cristiano Ronaldo is itself part of the club’s continuing relationship with its former player. Another tangible tribute came in 2023, when Ronaldo’s name was placed at Gate 7 at José Alvalade following members’ approval. The banner joins a landscape of recognition that includes facilities, museum objects and the stadium itself. [Sporting CP, June 23, 2022: twenty years of the academy](https://backoffice.sporting.pt/pt/noticias/opiniao/2022-06-23/20o-aniversario-academia-cristiano-ronaldo) [A Bola, October 27, 2023: Ronaldo honoured at Gate 7](https://www.abola.pt/noticias/cristiano-ronaldo-ja-esta-identificado-na-porta-7-do-estadio-jose-alvalade-2023102720501691468)",
+      "Sporting’s academy history deserves the same precision as the shirt number. The modern Alcochete campus opened in 2002, but the club’s development work did not begin with that building. Its official twentieth-anniversary reflection stresses the longer project and the contribution of talent development associated with Aurélio Pereira. The institution helped produce careers before the campus existed. [A Bola, opening of the Alcochete academy](https://www.abola.pt/noticias/casas-do-leao-em-dia-de-aniversario-2023080923565930243)",
+      "The name Academia Cristiano Ronaldo is itself part of the club’s continuing relationship with its former player. Another tangible tribute came in 2023, when Ronaldo’s name was placed at Gate 7 at José Alvalade following members’ approval. The banner joins a landscape of recognition that includes facilities, museum objects and the stadium itself. [A Bola, opening of the Alcochete academy](https://www.abola.pt/noticias/casas-do-leao-em-dia-de-aniversario-2023080923565930243) [A Bola, October 27, 2023: Ronaldo honoured at Gate 7](https://www.abola.pt/noticias/cristiano-ronaldo-ja-esta-identificado-na-porta-7-do-estadio-jose-alvalade-2023102720501691468)",
       "For a comparison with another player whose influence became part of a club’s identity, read PRESDA’s [Johan Cruyff profile](/articles/johan-cruyff-man-changed-football-forever/). Our [feature on Ronaldo’s Shanghai museum statue](/articles/cristiano-ronaldo-seven-metre-statue-cr7-museum-shanghai-2026/) explores a different form of commemoration, while [the psychology of football fandom](/articles/football-fans-psychology-passion-rivalry-violence/) examines the bonds behind collective displays.",
       "## How to read the image responsibly",
       "The supplied hero has been AI-enhanced and is labelled accordingly. It is useful for illustrating the subject, but altered pixels cannot authenticate a portrait, a shirt detail or an event date. This article’s factual account comes from match records, Sporting’s historical material and dated reporting.",
@@ -18150,8 +18150,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.uefa.com/uefachampionsleague/news/02ab-221de4aaea34-0edfa4e86b5b-1000--champions-league-matchday-5-sporting-cp-vs-manchester-un/"
       },
       {
-        "name": "Sporting CP, June 23, 2026: the 120th anniversary",
-        "url": "https://www.sporting.pt/pt/noticias/clube/noticias/2026-06-23/camisola-de-aniversario-120-anos-com-nova-identidade"
+        "name": "UEFA, Sporting CP foundation date",
+        "url": "https://www.uefa.com/newsfiles/461350.pdf#page=225"
       },
       {
         "name": "Sporting CP, February 17, 2014: Ronaldo’s number 28 in the museum",
@@ -18178,12 +18178,12 @@ export const newsNov15Articles: Article[] = [
         "url": "https://pt.uefa.com/news-media/news/025d-0f84321e454b-2f7e791310e4-1000--1963-64-morais-resolve-para-o-sporting/"
       },
       {
-        "name": "Sporting CP, July 31, 2025: the Cinco Violinos",
-        "url": "https://www.sporting.pt/pt/noticias/opiniao/2025-07-31/nova-epoca-novas-lendas"
+        "name": "Diário de Notícias, the Cinco Violinos",
+        "url": "https://www.dn.pt/arquivo/diario-de-noticias/cinco-violinos.html"
       },
       {
-        "name": "Sporting CP, June 23, 2022: twenty years of the academy",
-        "url": "https://backoffice.sporting.pt/pt/noticias/opiniao/2022-06-23/20o-aniversario-academia-cristiano-ronaldo"
+        "name": "A Bola, opening of the Alcochete academy",
+        "url": "https://www.abola.pt/noticias/casas-do-leao-em-dia-de-aniversario-2023080923565930243"
       },
       {
         "name": "A Bola, October 27, 2023: Ronaldo honoured at Gate 7",
@@ -21165,7 +21165,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-24",
-    "lastUpdated": "2026-11-24",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -21195,7 +21195,7 @@ export const newsNov15Articles: Article[] = [
       "LVMH’s Fenty Beauty profile identifies Rihanna as founder and describes a brand built around inclusion across skin tones. It records 40 foundation shades at launch. That is a more useful starting point for discussing her business influence than attaching an unsupported fortune estimate to a street photograph. [LVMH: Fenty Beauty’s identity and original shade range](https://www.lvmh.com/en/our-maisons/perfumes-cosmetics/fenty-beauty-by-rihanna/)",
       "The product question is substantive: who can find a matching shade, and whether a range addresses people previously underserved. LVMH presents that ambition as central to the brand. A corporate description establishes the intended positioning; it is not a substitute for independent evidence about every customer’s experience or current sales. [LVMH: Fenty Beauty’s identity and original shade range](https://www.lvmh.com/en/our-maisons/perfumes-cosmetics/fenty-beauty-by-rihanna/)",
       "## The Fenty x PUMA connection",
-      "Rihanna’s official website recorded the Fenty x PUMA Avanti launch on September 15, 2023. PUMA’s release described the shoe as a combination of the leather design of its King football boot and the outsole of the Easy Rider running shoe, bringing sporting references into a fashion product. [Rihanna: Fenty x PUMA Avanti launch, September 15, 2023](https://www.rihannanow.com/news/fenty-x-puma-avanti-is-out-now/) [PUMA: the Fenty x PUMA Avanti design and launch](https://about.puma.com/en/newsroom/news/fenty-x-puma-officially-back-rihanna-launches-avanti)",
+      "Rihanna’s official website recorded the Fenty x PUMA Avanti launch on September 15, 2023. PUMA’s release described the shoe as a combination of the leather design of its King football boot and the outsole of the Easy Rider running shoe, bringing sporting references into a fashion product. [Vogue, Rihanna on the Avanti launch](https://www.vogue.com/article/rihanna-relaunches-fenty-puma-sneakers) [PUMA: the Fenty x PUMA Avanti design and launch](https://about.puma.com/en/newsroom/news/fenty-x-puma-officially-back-rihanna-launches-avanti)",
       "That history makes the distinction between sporting equipment and lifestyle design especially interesting. A familiar silhouette can move from performance context to everyday dress while retaining recognisable references. It is an example of the design work behind a celebrity label, rather than proof that any item seen in an outing belongs to that label.",
       "For a broader account of her career, see [PRESDA’s profile of Rihanna’s music and beauty businesses](/articles/rihanna-barbados-music-fenty-beauty-empire/). The new Beverly Hills appearance is a separate news item and does not replace or rewrite that existing coverage.",
       "## The limits of a public sighting",
@@ -21216,8 +21216,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.lvmh.com/en/our-maisons/perfumes-cosmetics/fenty-beauty-by-rihanna/"
       },
       {
-        "name": "Rihanna: Fenty x PUMA Avanti launch, September 15, 2023",
-        "url": "https://www.rihannanow.com/news/fenty-x-puma-avanti-is-out-now/"
+        "name": "Vogue, Rihanna on the Avanti launch",
+        "url": "https://www.vogue.com/article/rihanna-relaunches-fenty-puma-sneakers"
       },
       {
         "name": "PUMA: the Fenty x PUMA Avanti design and launch",
@@ -28483,13 +28483,13 @@ export const newsNov15Articles: Article[] = [
       "## How many school boats are there?",
       "UNESCO’s article, updated in July 2026, reports 56 vessels in Shidhulai’s wider fleet. It identifies 26 as classrooms, 10 as libraries and computer laboratories, and eight as training centres. Other boats serve healthcare, play and transportation. The important distinction is between the full fleet and its school component. Calling all 56 vessels schools would erase the roles assigned to other services and exaggerate the number of classrooms. [UNESCO 2025 literacy prize announcement](https://www.unesco.org/en/articles/bangladeshs-sidhulai-swanirvar-sangstha-receives-unesco-confucius-literacy-prize-2025?hub=67252-2)",
       "### Why older sources give different numbers",
-      "UNICEF’s 2015 summary describes 54 mixed-use vessels. An earlier UNDP study also describes a fleet of 54, with 20 school boats in that account. Those figures belong to their reporting periods and classifications. They are useful records of the programme’s development, but they should not replace a dated 2026 description. Nor should figures from different years be added together, since many vessels could be counted repeatedly. Current fleet size, cumulative pupils reached and daily attendance answer different questions. [UNICEF State of the World’s Children 2015 summary](https://papuanewguinea.un.org/en/download/4152/21249) [UNDP Equator Prize programme study](https://sustainabledevelopment.un.org/content/documents/731undp.pdf)",
+      "UNICEF’s 2015 summary describes 54 mixed-use vessels. An earlier UNDP study also describes a fleet of 54, with 20 school boats in that account. Those figures belong to their reporting periods and classifications. They are useful records of the programme’s development, but they should not replace a dated 2026 description. Nor should figures from different years be added together, since many vessels could be counted repeatedly. Current fleet size, cumulative pupils reached and daily attendance answer different questions. [UNICEF State of the World’s Children 2015 summary](https://papuanewguinea.un.org/en/download/4152/21249) [UNDP Equator Prize programme study](https://www.equatorinitiative.org/wp-content/uploads/2017/05/case_1348165558.pdf)",
       "## Why access matters especially for girls",
       "The operator identifies distance and restrictions on girls’ travel as barriers that a nearby collection route can reduce. Keeping education close to a community can also make the service more acceptable to families. The programme connects schooling with information about rights and opportunities for women and girls. These are the organisation’s stated aims and explanations. To establish how much any outcome changed, an evaluation would still need attendance, progression and comparison data, together with the views of the families involved. [Shidhulai programme description](https://shidhulai.org/our-work.html)",
       "### What recognition can and cannot establish",
       "UNESCO’s account of June 10, 2026 describes the 2025 Confucius Prize for Literacy. The two years refer to the award cycle and the publication date. To assess the schools’ effect on literacy, a reader would also need attendance records and comparable reading assessments before and after a flood season. [UNESCO 2025 literacy prize announcement](https://www.unesco.org/en/articles/bangladeshs-sidhulai-swanirvar-sangstha-receives-unesco-confucius-literacy-prize-2025?hub=67252-2)",
       "## What else does the wider fleet provide?",
-      "The organisation describes library boats with books and digital resources, training facilities and floating health services. UNDP’s study places these activities within outreach to communities isolated by seasonal water. A school boat is therefore one element in a wider service network. A family may need information about agriculture or healthcare as well as a child’s lessons. Sharing a water-based approach across those tasks can make local navigation and docking knowledge useful for more than one public need. [Shidhulai programme description](https://shidhulai.org/our-work.html) [UNDP Equator Prize programme study](https://sustainabledevelopment.un.org/content/documents/731undp.pdf)",
+      "The organisation describes library boats with books and digital resources, training facilities and floating health services. UNDP’s study places these activities within outreach to communities isolated by seasonal water. A school boat is therefore one element in a wider service network. A family may need information about agriculture or healthcare as well as a child’s lessons. Sharing a water-based approach across those tasks can make local navigation and docking knowledge useful for more than one public need. [Shidhulai programme description](https://shidhulai.org/our-work.html) [UNDP Equator Prize programme study](https://www.equatorinitiative.org/wp-content/uploads/2017/05/case_1348165558.pdf)",
       "### Shared infrastructure has coordination costs",
       "Several services using waterways still need timetables, staff and suitable equipment. A place convenient for a classroom might have different requirements from a clinic. A boat assigned to one purpose cannot simply be assumed available for another. This is why a fleet breakdown matters to planning as well as to statistics. The design challenge includes distributing services and keeping commitments, rather than treating every floating building as interchangeable.",
       "## What are the limitations of the model?",
@@ -28516,7 +28516,7 @@ export const newsNov15Articles: Article[] = [
       },
       {
         "name": "UNDP Equator Prize programme study",
-        "url": "https://sustainabledevelopment.un.org/content/documents/731undp.pdf"
+        "url": "https://www.equatorinitiative.org/wp-content/uploads/2017/05/case_1348165558.pdf"
       },
       {
         "name": "UNICEF State of the World’s Children 2015 summary",
@@ -29670,7 +29670,7 @@ export const newsNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-17",
-    "lastUpdated": "2026-11-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -29697,9 +29697,9 @@ export const newsNov15Articles: Article[] = [
       "### Why the famous heads have bodies",
       "Some of the quarry statues appear to be isolated heads because only their upper parts rise well above the ground. The sculptures include bodies. Soil accumulated around some of them. The visible part of a figure therefore depends on its position and on what has happened to the ground around it. A comparison with an exposed statue may reveal a torso, arms and hands that would otherwise remain hidden from view. Describing all the statues as heads obscures what the sculptors made and what archaeologists actually have to measure. [Museo de Rapa Nui](https://www.museorapanui.gob.cl/conozca-rapa-nui)",
       "## Could the statues really walk?",
-      "The walking hypothesis describes a mechanical process. A team rocks an upright figure from side to side with ropes, moving its base forward in small steps. An experiment with a replica showed that controlled movement of this kind is possible for the form tested. Researchers supporting the hypothesis also compare statues found beside roads with those mounted on platforms. Shape, balance, the position of the base and how a figure might fall can help distinguish a statue prepared for transport from one ready for a platform. The argument rests on the combination of these clues and the experiment. [Journal of Archaeological Science research team](https://www.newswise.com/pdf_docs/175984619715954_1-s2.0-S0305440325002328-main.pdf)",
+      "The walking hypothesis describes a mechanical process. A team rocks an upright figure from side to side with ropes, moving its base forward in small steps. An experiment with a replica showed that controlled movement of this kind is possible for the form tested. Researchers supporting the hypothesis also compare statues found beside roads with those mounted on platforms. Shape, balance, the position of the base and how a figure might fall can help distinguish a statue prepared for transport from one ready for a platform. The argument rests on the combination of these clues and the experiment. [Lipo and Hunt, the walking moai hypothesis, Binghamton University](https://orb.binghamton.edu/anthro_data/13/)",
       "### What the experiment establishes and where it stops",
-      "A successful demonstration establishes feasibility under its own conditions. It does not identify the crew that moved a particular ancient statue or prove everyone used the same approach. The route, the preparation of a sculpture and the size of a figure all matter. A hypothesis about walking can explain one part of a journey while leaving separate questions about how the figure left the quarry, how it was set on an ahu and how a separate pukao was handled. A good answer keeps those tasks distinct. What interests archaeologists most is whether observations made on the island fit the expectations of a given model better than its alternatives. [Journal of Archaeological Science research team](https://www.newswise.com/pdf_docs/175984619715954_1-s2.0-S0305440325002328-main.pdf)",
+      "A successful demonstration establishes feasibility under its own conditions. It does not identify the crew that moved a particular ancient statue or prove everyone used the same approach. The route, the preparation of a sculpture and the size of a figure all matter. A hypothesis about walking can explain one part of a journey while leaving separate questions about how the figure left the quarry, how it was set on an ahu and how a separate pukao was handled. A good answer keeps those tasks distinct. What interests archaeologists most is whether observations made on the island fit the expectations of a given model better than its alternatives. [Lipo and Hunt, the walking moai hypothesis, Binghamton University](https://orb.binghamton.edu/anthro_data/13/)",
       "## What happened to the island’s communities?",
       "The older story often told about Rapa Nui puts the monuments at the centre of a collapse caused by the islanders themselves. The loss of trees, changing land use and the end of particular practices are questions that require evidence of their own. The relationship between those developments and a supposed sharp drop in population has been challenged. A 2024 study of genomes from 15 ancient individuals found no evidence for the seventeenth-century population crash it was designed to test. A study of that size still has limits, and it answers a specific question. It does not cancel documented suffering after European contact, including the nineteenth-century Peruvian slave raids. [2024 ancient-genome study in Nature](https://www.nature.com/articles/s41586-024-07881-4)",
       "The interpretation also changes what readers notice. A monument reflects a community able to organise skilled work, and the landscape records livelihoods beyond statue building. If we begin with a prediction that the inhabitants must have caused their own destruction, we risk treating every carved figure as evidence for that story. The dates of events, records of contact and the archaeology of how people farmed and lived need to be weighed in their own right. The people of Rapa Nui and their descendants also have a stake in how that history is narrated. [Museo de Rapa Nui](https://www.museorapanui.gob.cl/conozca-rapa-nui) [2024 ancient-genome study in Nature](https://www.nature.com/articles/s41586-024-07881-4)",
@@ -29721,8 +29721,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://whc.unesco.org/en/list/715/"
       },
       {
-        "name": "Journal of Archaeological Science research team",
-        "url": "https://www.newswise.com/pdf_docs/175984619715954_1-s2.0-S0305440325002328-main.pdf"
+        "name": "Lipo and Hunt, the walking moai hypothesis, Binghamton University",
+        "url": "https://orb.binghamton.edu/anthro_data/13/"
       },
       {
         "name": "2024 ancient-genome study in Nature",

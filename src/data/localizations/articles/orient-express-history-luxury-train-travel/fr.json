@@ -25,7 +25,7 @@
   "category": "Travel",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-21",
-  "updatedAt": "2026-10-21",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/travel-orient-hero.png",
     "alt": "Illustration éditoriale générée par IA pour PRESDA : intérieur de train de luxe imaginé, et non photographie officielle d’un opérateur ou voiture, parcours et vue vérifiés."
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Dolce Vita Orient Express a été lancé en 2025 comme projet distinct avec Arsenale et des partenaires ferroviaires. Son identité se nourrit du design et du voyage italiens, sans être le même convoi que celui de Belmond. Il possède ses itinéraires, cabines, conditions et prestations. Comparez ces éléments plutôt que les seuls mots Orient Express. [Source: www.orient-express.com](https://www.orient-express.com/la-dolce-vita/the-grand-premiere-of-la-dolce-vita-orient-express/)"
+      "text": "La Dolce Vita Orient Express a été lancé en 2025 comme projet distinct avec Arsenale et des partenaires ferroviaires. Son identité se nourrit du design et du voyage italiens, sans être le même convoi que celui de Belmond. Il possède ses itinéraires, cabines, conditions et prestations. Comparez ces éléments plutôt que les seuls mots Orient Express. [Accor, lancement de La Dolce Vita Orient Express](https://press.accor.com/the-grand-premiere-of-la-dolce-vita-orient-express/?lang=eng)"
     },
     {
       "type": "paragraph",
@@ -121,7 +121,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Abordez la mobilité avant une réservation non remboursable. Dimensions anciennes, marches et couloirs étroits peuvent limiter l’accès ; les aménagements d’un train ne valent pas pour un autre. Besoins alimentaires, assistance, bagages et santé méritent aussi une discussion directe. Un prix élevé ne garantit pas la réponse à un besoin particulier. La Dolce Vita publie ses propres informations sanitaires et d’accessibilité, à consulter avec le parcours choisi. [Source: www.orient-express.com](https://www.orient-express.com/la-dolce-vita/faq/)"
+      "text": "Abordez la mobilité avant une réservation non remboursable. Dimensions anciennes, marches et couloirs étroits peuvent limiter l’accès ; les aménagements d’un train ne valent pas pour un autre. Besoins alimentaires, assistance, bagages et santé méritent aussi une discussion directe. Un prix élevé ne garantit pas la réponse à un besoin particulier. La Dolce Vita publie ses propres informations sanitaires et d’accessibilité, à consulter avec le parcours choisi. [Luxury Train Club, cabines adaptées selon le train](https://www.luxurytrainclub.com/general/luxury-train-disabled-access/)"
     },
     {
       "type": "heading",
@@ -178,8 +178,8 @@
       "url": "https://mediahub.belmond.com/villeggiatura-by-train-the-venice-simplon-orient-express-a-belmond-train-europe-announces-first-ever-paris-to-the-amalfi-coast-journey/"
     },
     {
-      "label": "La Dolce Vita: launch and partners",
-      "url": "https://www.orient-express.com/la-dolce-vita/the-grand-premiere-of-la-dolce-vita-orient-express/"
+      "label": "Accor, lancement de La Dolce Vita Orient Express",
+      "url": "https://press.accor.com/the-grand-premiere-of-la-dolce-vita-orient-express/?lang=eng"
     },
     {
       "label": "Official L’Orient Express project",
@@ -190,8 +190,8 @@
       "url": "https://www.belmond.com/es/trains/europe/venice-simplon-orient-express/accommodation"
     },
     {
-      "label": "La Dolce Vita: practical questions",
-      "url": "https://www.orient-express.com/la-dolce-vita/faq/"
+      "label": "Luxury Train Club, cabines adaptées selon le train",
+      "url": "https://www.luxurytrainclub.com/general/luxury-train-disabled-access/"
     }
   ],
   "faq": []

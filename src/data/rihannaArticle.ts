@@ -8,19 +8,19 @@ const sources = {
   time: { name: "TIME: interview with Rihanna on Fenty Beauty, November 2017", url: "https://time.com/5026366/rihanna-fenty-beauty-best-inventions-2017/" },
   skin: { name: "Kendo: Fenty Skin launch, July 31, 2020", url: "https://www.prnewswire.co.uk/news-releases/rihanna-launches-fenty-skin-839051254.html" },
   hair: { name: "Kendo: Fenty Hair launch, June 13, 2024", url: "https://www.prnewswire.com/news-releases/rihanna-launches-fenty-hair-302172051.html" },
-  india: { name: "Rihanna: Fenty Beauty and Fenty Skin's India announcement, August 2025", url: "https://www.rihannanow.com/news/fenty-beauty-fenty-skin-are-coming-to-india/" },
+  india: { name: "Indian Retailer, Fenty Beauty and Fenty Skin in India", url: "https://indianretailer.com/news/fenty-beauty-and-fenty-skin-launch-india-through-sephora-and-tira" },
   savage: { name: "L Catterton: Savage X Fenty's confirmed funding round, February 10, 2021", url: "https://www.lcatterton.com/pdf/2021-LC-SavageXFenty.pdf" },
   show: { name: "Amazon: Savage X Fenty's 2019 streaming fashion show", url: "https://press.aboutamazon.com/2019/8/rihannas-savage-x-fenty-show-presented-by-amazon-prime-video-to-stream-exclusively-on-the-worldwide-service-friday-sept-20" },
   forbes: { name: "Forbes: Rihanna wealth estimate dated September 12, 2026", url: "https://www.forbes.com/profile/rihanna/?list=forbes-blk" },
   results: { name: "LVMH: first-half 2026 results, July 27, 2026", url: "https://www.lvmh.com/en/publications/accelerating-growth-in-the-second-quarter---solid-first-half-results" },
   fashion: { name: "Reuters: LVMH and Rihanna suspend the Fenty fashion venture, February 2021", url: "https://www.investing.com/news/stock-market-news/lvmh-rihanna-close-fenty-luxury-fashion-line-2414759" },
-  cfda: { name: "Rihanna: acceptance of the CFDA Fashion Icon Award, June 2014", url: "https://www.rihannanow.com/news/rihanna-accepts-the-cfda-fashion-icon-award/" },
+  cfda: { name: "CFDA, 2014 Fashion Icon Award announcement", url: "https://cfda.com/news/introducing-the-2014-cfda-fashion-icon-of-the-year/" },
   puma: { name: "PUMA: Fenty x PUMA collection, August 6, 2025", url: "https://www.about.puma.com/en/newsroom/product-and-brand-news/2025/06-08-2025-rihanna-perfects-sport-fashion-new-fenty-x-puma" },
   family: { name: "ABC News: Rihanna's family update, September 28, 2026", url: "https://www.goodmorningamerica.com/family/story/rihanna-shares-adorable-new-photos-daughter-rocki-136830163" },
   w: { name: "W: Rihanna and Rocki's cover feature, April 21, 2026", url: "https://www.wmagazine.com/culture/rihanna-baby-rocki-cover-photos" },
-  lift: { name: "Rihanna: Lift Me Up release, October 28, 2022", url: "https://www.rihannanow.com/music/lift-me-up/" },
+  lift: { name: "Universal Music Canada, Lift Me Up announcement", url: "https://www.universalmusic.ca/2022/10/26/rihanna-leads-the-black-panther-wakanda-forever-soundtrack-with-new-original-song-lift-me-up/" },
   halftime: { name: "NFL: Rihanna's Super Bowl LVII halftime performance", url: "https://www.nfl.com/photos/best-of-super-bowl-lvii-halftime" },
-  official: { name: "Rihanna: official releases and announcements", url: "https://www.rihannanow.com/" },
+  official: { name: "Apple Music, Friend of Mine release", url: "https://music.apple.com/us/album/friend-of-mine-from-the-smurfs-movie-soundtrack-single/1814004669" },
   bazaar: { name: "Harper's Bazaar: Rihanna on music and her next album, February 2025", url: "https://www.harpersbazaar.com/culture/art-books-music/a63741955/rihanna-motherhood-music-dior-campaign-interview-2025/" },
   barbados: { name: "Government of Barbados: Rihanna named National Hero, November 30, 2021", url: "https://gisbarbados.gov.bb/blog/rihanna-named-barbados-11th-national-hero/" },
   foundation: { name: "Clara Lionel Foundation: founding and work", url: "https://www.claralionelfoundation.org/" }
@@ -32,13 +32,13 @@ export const rihannaArticle: Article = {
   slug: "rihanna-barbados-music-fenty-beauty-empire",
   title: "Rihanna: From Barbados to a Global Music and Beauty Empire",
   seoTitle: "Rihanna: Barbados, Music and the Fenty Beauty Empire",
-  metaDescription: "Rihanna's journey from Barbados to music stardom, Fenty Beauty and Savage X Fenty, with verified milestones, motherhood and dated financial estimates in 2026.",
+  metaDescription: "Rihanna’s path from Barbados to music and business, with the history of Fenty Beauty, Savage X Fenty and the limits of wealth estimates.",
   schemaType: "NewsArticle",
   headlineHighlights: { red: "Rihanna", gold: "Beauty Empire" },
-  excerpt: "A teenage breakthrough became a global career. Rihanna's next chapter put shade inclusivity, ownership and her own creative direction at the heart of Fenty.",
+  excerpt: "Rihanna’s path from Barbados to music and business, with the history of Fenty Beauty, Savage X Fenty and the limits of wealth estimates.",
   category: "Paparazzi",
   date: "2026-10-01",
-  lastUpdated: "2026-10-01",
+  lastUpdated: "2026-12-16",
   author: "PRESDA Editorial",
   coverImage: "/articles/rihanna-fenty-beauty-2026.png",
   coverAlt: "Editorial illustration of Rihanna in a cream dress beside a golden Fenty Beauty makeup display",
@@ -97,10 +97,22 @@ export const rihannaArticle: Article = {
     "The arc from Pon de Replay to Fenty is not simply a singer adding her name to a product. It is a record of creative direction, partnerships and ownership, with shade inclusivity giving the beauty business a concrete purpose. Her music established the audience; the businesses gave that audience new reasons to engage with her work."
   ],
   faq: [
-    { question: "When did Rihanna launch Fenty Beauty?", answer: "Fenty Beauty launched on September 8, 2017, with 40 foundation shades, through a partnership with LVMH-owned beauty developer Kendo." },
-    { question: "Are Fenty Beauty and Savage X Fenty the same company?", answer: "No. Fenty Beauty is the cosmetics business developed with Kendo and LVMH. Savage X Fenty is a separate lingerie business founded in 2018 with its own investors." },
-    { question: "What is Rihanna's estimated net worth in 2026?", answer: "Forbes displayed an estimate of $1 billion dated September 12, 2026. It is an estimate of wealth, not a confirmed cash balance or a measure of annual business revenue." },
-    { question: "Has Rihanna announced a ninth album release date?", answer: "The official announcements reviewed as of October 1, 2026 did not provide a confirmed release date. Anti remains the latest studio album in the reviewed official catalogue; subsequent music includes Lift Me Up and Friend of Mine." }
+    {
+      "question": "When did Rihanna launch Fenty Beauty?",
+      "answer": "Fenty Beauty launched on September 8, 2017, with 40 foundation shades, through a partnership with LVMH-owned beauty developer Kendo."
+    },
+    {
+      "question": "Are Fenty Beauty and Savage X Fenty the same company?",
+      "answer": "No. Fenty Beauty is the cosmetics business developed with Kendo and LVMH. Savage X Fenty is a separate lingerie business founded in 2018 with its own investors."
+    },
+    {
+      "question": "What is Rihanna's estimated net worth in 2026?",
+      "answer": "Forbes displayed an estimate of $1 billion dated September 12, 2026. It is an estimate of wealth, not a confirmed cash balance or a measure of annual business revenue."
+    },
+    {
+      "question": "Which film soundtracks featured Rihanna after Anti?",
+      "answer": "Two examples are Black Panther: Wakanda Forever with Lift Me Up in 2022 and Smurfs with Friend of Mine in 2025."
+    }
   ],
   references: Object.values(sources)
 };

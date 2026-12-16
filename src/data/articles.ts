@@ -1286,7 +1286,7 @@ export const articles: Article[] = [
     "excerpt": "From Timur’s devastating campaigns to Samarkand’s monuments, Herat’s artists and Ulugh Beg’s observatory, the story of an empire whose culture outlasted its conquests.",
     "category": "History",
     "date": "2026-09-23",
-    "lastUpdated": "2026-09-23",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/samakrand-uzbekistan-timurid-empire-asia-islam.png",
     "coverAlt": "Editorial illustration of a mounted Timurid ruler overlooking an imagined Samarkand cityscape with blue domes, tiled portals and a market",
@@ -1359,7 +1359,7 @@ export const articles: Article[] = [
       "Ulugh Beg's scholarship did not secure his political position. After Shah Rukh's death in 1447, dynastic conflict intensified; Ulugh Beg was killed in 1449 on the orders of his son Abd al-Latif. Reducing this to a simple story of science defeated by religion neglects the succession struggle and political relationships involved.",
       "## WHY DID THE TIMURID EMPIRE DECLINE?",
       "The Timurid realm weakened through recurrent succession conflicts, competition between branches of the ruling family and pressure from neighboring powers. There was no single moment when artistic achievement suddenly failed to sustain an otherwise stable empire. Political fragmentation and cultural production often occurred simultaneously.",
-      "Fifteenth-century Timurid states were not merely shrinking copies of Timur's realm. Princes controlled different centers and pursued their own alliances and ambitions. UNESCO's scholarly history of Central Asia describes this changing political landscape, in which attempts at reunification alternated with renewed division. [UNESCO: The Timurid States in the Fifteenth and Sixteenth Centuries](https://ru.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_IVa%20silk%20road_the%20timurid%20states%20in%20the%20fifteenth%20and%20sixteenth%20centuries.pdf)",
+      "Fifteenth-century Timurid states were not merely shrinking copies of Timur's realm. Princes controlled different centers and pursued their own alliances and ambitions. UNESCO's scholarly history of Central Asia describes this changing political landscape, in which attempts at reunification alternated with renewed division. [UNESCO, History of Civilizations of Central Asia, IV.1, chapter 17, p. 350](https://unesdoc.unesco.org/ark:/48223/pf0000112856)",
       "Uzbek expansion under Muhammad Shaybani transformed the balance in the early sixteenth century. The loss of major Timurid centers, culminating in Herat's fall in 1507, marks the conventional end of the dynasty's rule in its principal Central Asian and Khorasan territories. Yet a descendant of Timur was already seeking power farther south. Political defeat in one region did not extinguish the family everywhere.",
       "## FROM TIMUR TO THE MUGHAL EMPIRE",
       "Babur, founder of the Mughal Empire, descended from Timur through his father and from Genghis Khan through his mother. His early career was shaped by struggles for Ferghana and Samarkand. After repeated reversals, he took Kabul in 1504; victory over Ibrahim Lodi at Panipat in 1526 established the foundation of Mughal power in northern India. [Encyclopaedia Iranica: Babur](https://www.iranicaonline.org/articles/babor-zahir-al-din/)",
@@ -1485,8 +1485,8 @@ export const articles: Article[] = [
         "url": "https://www.unesco.org/en/articles/evolution-astronomy-along-silk-roads"
       },
       {
-        "name": "UNESCO: The Timurid States in the Fifteenth and Sixteenth Centuries",
-        "url": "https://ru.unesco.org/silkroad/sites/default/files/knowledge-bank-article/vol_IVa%20silk%20road_the%20timurid%20states%20in%20the%20fifteenth%20and%20sixteenth%20centuries.pdf"
+        "name": "UNESCO, History of Civilizations of Central Asia, IV.1, chapter 17, p. 350",
+        "url": "https://unesdoc.unesco.org/ark:/48223/pf0000112856"
       },
       {
         "name": "Encyclopaedia Iranica: Babur",
@@ -21534,60 +21534,60 @@ export const articles: Article[] = [
     ],
     references: [
       {
-        name: "Guinness World Records: Our Story",
-        url: "https://www.guinnessworldrecords.com/about-us/our-story"
+        "name": "Guinness World Records: Our Story",
+        "url": "https://www.guinnessworldrecords.com/about-us/our-story"
       },
       {
-        name: "Guinness World Records: Why was the Guinness World Records book first published?",
-        url: "https://www.guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607"
+        "name": "Guinness World Records: Why was the Guinness World Records book first published?",
+        "url": "https://www.guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607"
       },
       {
-        name: "Guinness World Records: Frequently asked questions",
-        url: "https://www.guinnessworldrecords.com/records/faqs"
+        "name": "Guinness World Records: Frequently asked questions",
+        "url": "https://www.guinnessworldrecords.com/records/faqs"
       },
       {
-        name: "Guinness World Records: What makes a Guinness World Records title?",
-        url: "https://www.guinnessworldrecords.com/records/what-makes-a-guinness-world-records-record-title"
+        "name": "Guinness World Records: What makes a Guinness World Records title?",
+        "url": "https://www.guinnessworldrecords.com/records/what-makes-a-guinness-world-records-record-title"
       },
       {
-        name: "Guinness World Records: How to collect and submit evidence",
-        url: "https://www.guinnessworldrecords.com/records/how-to-collect-and-submit-evidence"
+        "name": "Guinness World Records: How to collect and submit evidence",
+        "url": "https://www.guinnessworldrecords.com/records/how-to-collect-and-submit-evidence"
       },
       {
-        name: "Guinness World Records: Longest fingernails on a pair of hands (female)",
-        url: "https://www.guinnessworldrecords.com/world-records/longest-fingernails-on-a-pair-of-hands-female-"
+        "name": "Guinness World Records: Longest fingernails on a pair of hands (female)",
+        "url": "https://www.guinnessworldrecords.com/world-records/longest-fingernails-on-a-pair-of-hands-female-"
       },
       {
-        name: "Guinness World Records: Diana Armstrong - The longest fingernails ever",
-        url: "https://www.guinnessworldrecords.com/news/icons/diana-armstrong-longest-fingernails"
+        "name": "Guinness World Records: Diana Armstrong - The longest fingernails ever",
+        "url": "https://www.guinnessworldrecords.com/news/icons/diana-armstrong-longest-fingernails"
       },
       {
-        name: "Guinness World Records: Lee Redmond longest fingernails Hall of Fame",
-        url: "https://www.guinnessworldrecords.com/records/hall-of-fame/lee-redmond-longest-fingernails-on-a-pair-of-hands"
+        "name": "Guinness World Records: Lee Redmond longest fingernails Hall of Fame",
+        "url": "https://www.guinnessworldrecords.com/records/hall-of-fame/lee-redmond-longest-fingernails-on-a-pair-of-hands"
       },
       {
-        name: "Guinness World Records: Most body modifications (male)",
-        url: "https://www.guinnessworldrecords.com/world-records/210946-most-body-modifications-male"
+        "name": "Guinness World Records: Most body modifications (male)",
+        "url": "https://www.guinnessworldrecords.com/world-records/210946-most-body-modifications-male"
       },
       {
-        name: "Guinness World Records: Largest collection of Guinness World Records annuals",
-        url: "https://dev-micro.guinnessworldrecords.com/world-records/100197-largest-collection-of-guinness-world-records%E2%84%A2-annuals"
+        "name": "Guinness World Records: Largest collection of Guinness World Records annuals",
+        "url": "https://dev-micro.guinnessworldrecords.com/world-records/100197-largest-collection-of-guinness-world-records%E2%84%A2-annuals"
       },
       {
-        name: "Guinness World Records: Wim Hof - The Iceman",
-        url: "https://www.guinnessworldrecords.com/records/hall-of-fame/wim-hof-the-iceman"
+        "name": "Guinness World Records: Wim Hof - The Iceman",
+        "url": "https://www.guinnessworldrecords.com/records/hall-of-fame/wim-hof-the-iceman"
       },
       {
-        name: "Guinness World Records: Man swims record-breaking distance in one breath under frozen lake",
-        url: "https://www.guinnessworldrecords.com/news/2024/7/man-swims-record-breaking-distance-in-one-breath-under-frozen-lake"
+        "name": "Guinness World Records: Man swims record-breaking distance in one breath under frozen lake",
+        "url": "https://www.guinnessworldrecords.com/news/2024/7/man-swims-record-breaking-distance-in-one-breath-under-frozen-lake"
       },
       {
-        name: "Guinness World Records: Records you think will never be broken",
-        url: "https://www.guinnessworldrecords.com/news/2025/2/records-you-think-will-never-be-broken-from-fastest-speed-on-water-to-tallest-man-ever"
+        "name": "Guinness World Records: Records you think will never be broken",
+        "url": "https://www.guinnessworldrecords.com/news/2025/2/records-you-think-will-never-be-broken-from-fastest-speed-on-water-to-tallest-man-ever"
       },
       {
-        name: "Guinness World Records Kids: David Rush record-breaking legend",
-        url: "https://kids.guinnessworldrecords.com/news/2026/5/legend-david-rush-whos-broken-350-world-records"
+        "name": "Guinness World Records Kids: David Rush record-breaking legend",
+        "url": "https://kids.guinnessworldrecords.com/news/2026/5/legend-david-rush-whos-broken-350-world-records-joins-tinkercasts-epic-game-show"
       }
     ],
     tags: [
@@ -30597,7 +30597,7 @@ export const articles: Article[] = [
       },
       {
         "name": "Guinness World Records: GTA VI trailer YouTube records",
-        "url": "https://www.guinnessworldrecords.com/news/2023/12/grand-theft-auto-vi-trailer-smashes-three-youtube-records-762980"
+        "url": "https://www.guinnessworldrecords.com/news/2023/12/grand-theft-auto-vi-first-look-becomes-most-viewed-videogame-trailer-in-24-hours-762030"
       },
       {
         "name": "The Verge: GTA VI launch price and editions",
