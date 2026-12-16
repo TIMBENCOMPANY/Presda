@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-18",
-  "updatedAt": "2026-10-18",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/universe-presda-hero.png",
     "alt": "Panorama artistique PRESDA généré par IA : galaxies, nébuleuses lumineuses et trou noir symbolique, non une photographie astronomique."
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’âge souvent cité de 13,8 milliards d’années résulte de mesures interprétées dans un modèle cosmologique, et non d’une date inscrite sur une horloge unique. L’analyse du ciel micro-onde par la collaboration Planck fournit une estimation particulièrement précise dans le modèle standard, qui comprend la matière ordinaire, la matière noire froide et une constante cosmologique. La précision dans ce cadre ne doit pas être confondue avec une connaissance complète : les chercheurs continuent de tester ses hypothèses et d’étudier les tensions entre différentes mesures. [Source: aanda.org](https://www.aanda.org/articles/aa/abs/2020/09/aa33910-18/aa33910-18.html)"
+      "text": "L’âge souvent cité de 13,8 milliards d’années résulte de mesures interprétées dans un modèle cosmologique, et non d’une date inscrite sur une horloge unique. L’analyse du ciel micro-onde par la collaboration Planck fournit une estimation particulièrement précise dans le modèle standard, qui comprend la matière ordinaire, la matière noire froide et une constante cosmologique. La précision dans ce cadre ne doit pas être confondue avec une connaissance complète : les chercheurs continuent de tester ses hypothèses et d’étudier les tensions entre différentes mesures. [Planck · Paramètres cosmologiques](https://www.aanda.org/articles/aa/abs/2020/09/aa33910-18/aa33910-18.html)"
     },
     {
       "type": "heading",
@@ -157,7 +157,7 @@
     },
     {
       "type": "paragraph",
-      "text": "De nouvelles mesures testent continuellement la suffisance de cette description. Les résultats DESI publiés en 2025 ont renforcé, en combinaison avec d’autres jeux de données, les indices d’une possible évolution de l’énergie sombre. La collaboration n’a pas annoncé de découverte définitive. Cette nuance importe, car l’inférence dépend des données, des modèles et des incertitudes systématiques. La préférence d’une analyse invite à poursuivre les tests ; elle ne constitue pas un compte à rebours fiable avant un effondrement cosmique. Un article durable doit conserver cette incertitude plutôt que figer un débat en certitude spectaculaire. [Source: newscenter.lbl.gov](https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/)"
+      "text": "De nouvelles mesures testent continuellement la suffisance de cette description. Les résultats DESI publiés en 2025 ont renforcé, en combinaison avec d’autres jeux de données, les indices d’une possible évolution de l’énergie sombre. La collaboration n’a pas annoncé de découverte définitive. Cette nuance importe, car l’inférence dépend des données, des modèles et des incertitudes systématiques. La préférence d’une analyse invite à poursuivre les tests ; elle ne constitue pas un compte à rebours fiable avant un effondrement cosmique. Un article durable doit conserver cette incertitude plutôt que figer un débat en certitude spectaculaire. [Berkeley Lab · Résultats de DESI et limites de leur interprétation](https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/)"
     },
     {
       "type": "heading",
@@ -165,7 +165,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Webb observe l’infrarouge par imagerie et spectroscopie. Il étudie ainsi les galaxies lointaines dont la lumière a été étirée par l’expansion, les pouponnières stellaires poussiéreuses et les atmosphères d’exoplanètes. Ses champs profonds sont des observations réelles assemblées à partir de longueurs d’onde mesurées, souvent traduites en couleurs visibles représentatives. Ce ne sont ni des vues ordinaires à l’œil nu ni des scènes inventées. L’image principale de ce dossier est le champ profond officiel SMACS 0723, crédité à NASA, ESA, CSA et STScI, dont la composition originale est conservée. [Source: esawebb.org](https://esawebb.org/images/weic2209a/)"
+      "text": "Webb observe l’infrarouge par imagerie et spectroscopie. Il étudie ainsi les galaxies lointaines dont la lumière a été étirée par l’expansion, les pouponnières stellaires poussiéreuses et les atmosphères d’exoplanètes. Ses champs profonds sont des observations réelles assemblées à partir de longueurs d’onde mesurées, souvent traduites en couleurs visibles représentatives. Ce ne sont ni des vues ordinaires à l’œil nu ni des scènes inventées. L’image principale de ce dossier est le champ profond officiel SMACS 0723, crédité à NASA, ESA, CSA et STScI, dont la composition originale est conservée. [ESA/Webb · Fiche de l’image weic2209a](https://esawebb.org/images/weic2209a/)"
     },
     {
       "type": "paragraph",
@@ -181,7 +181,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les planètes abondent et les ingrédients d’une chimie complexe existent au-delà de la Terre. Aucun de ces faits n’établit que la vie soit fréquente. L’habitabilité désigne des conditions susceptibles de l’accueillir, pas la preuve qu’un monde possède des organismes. Une molécule atmosphérique prometteuse exige un examen rigoureux : géologie, chimie, activité stellaire et erreurs de mesure peuvent imiter ou compliquer une interprétation biologique. Le programme d’astrobiologie de la NASA distingue toujours recherche de vie et détection confirmée : aucune vie extraterrestre n’a été établie. [Source: astrobiology.nasa.gov](https://astrobiology.nasa.gov/about/)"
+      "text": "Les planètes abondent et les ingrédients d’une chimie complexe existent au-delà de la Terre. Aucun de ces faits n’établit que la vie soit fréquente. L’habitabilité désigne des conditions susceptibles de l’accueillir, pas la preuve qu’un monde possède des organismes. Une molécule atmosphérique prometteuse exige un examen rigoureux : géologie, chimie, activité stellaire et erreurs de mesure peuvent imiter ou compliquer une interprétation biologique. Le programme d’astrobiologie de la NASA distingue toujours recherche de vie et détection confirmée : aucune vie extraterrestre n’a été établie. [NASA · Présentation de l’astrobiologie](https://astrobiology.nasa.gov/about/)"
     },
     {
       "type": "paragraph",
@@ -234,7 +234,7 @@
       "url": "https://science.nasa.gov/universe/overview/"
     },
     {
-      "label": "www.aanda.org",
+      "label": "Planck · Paramètres cosmologiques",
       "url": "https://www.aanda.org/articles/aa/abs/2020/09/aa33910-18/aa33910-18.html"
     },
     {
@@ -298,11 +298,11 @@
       "url": "https://science.nasa.gov/dark-energy/"
     },
     {
-      "label": "newscenter.lbl.gov",
+      "label": "Berkeley Lab · Résultats de DESI et limites de leur interprétation",
       "url": "https://newscenter.lbl.gov/2025/03/19/new-desi-results-strengthen-hints-that-dark-energy-may-evolve/"
     },
     {
-      "label": "esawebb.org",
+      "label": "ESA/Webb · Fiche de l’image weic2209a",
       "url": "https://esawebb.org/images/weic2209a/"
     },
     {
@@ -318,7 +318,7 @@
       "url": "https://www.nature.com/articles/s41586-022-05269-w"
     },
     {
-      "label": "astrobiology.nasa.gov",
+      "label": "NASA · Présentation de l’astrobiologie",
       "url": "https://astrobiology.nasa.gov/about/"
     },
     {

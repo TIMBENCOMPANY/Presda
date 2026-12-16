@@ -109,7 +109,7 @@
     },
     {
       "type": "paragraph",
-      "text": "SLS lanza Orion y su tripulación; Orion proporciona transporte y cápsula de regreso. No es el vehículo que aterriza en la Luna. La ESA suministra el Módulo de Servicio Europeo, responsable de propulsión, electricidad, control térmico, aire y agua. Europa forma así parte de la infraestructura operativa de la nave. [Fuente: esa.int](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Orion/Orion_spacecraft)"
+      "text": "SLS lanza Orion y su tripulación; Orion proporciona transporte y cápsula de regreso. No es el vehículo que aterriza en la Luna. La ESA suministra el Módulo de Servicio Europeo, responsable de propulsión, electricidad, control térmico, aire y agua. Europa forma así parte de la infraestructura operativa de la nave. [ESA · La nave Orion](https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Orion/Orion_spacecraft)"
     },
     {
       "type": "paragraph",
@@ -133,7 +133,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La iniciativa Moon Base busca actividad sostenida cerca del polo sur, con energía, comunicaciones, movilidad, hábitats y suministros. En 2026 la NASA trasladó el énfasis a infraestructuras superficiales; la Government Accountability Office informó de su intención de pausar la capacidad inicial de Gateway. Los antiguos diagramas que presentan aquella secuencia como inalterada deben leerse en su contexto histórico. [Fuente: nasa.gov](https://www.nasa.gov/news-release/nasa-to-provide-update-on-moon-base-strategy-missions/) [Fuente: files.gao.gov](https://files.gao.gov/assets/gao-26-108556.pdf)"
+      "text": "La iniciativa Moon Base busca actividad sostenida cerca del polo sur, con energía, comunicaciones, movilidad, hábitats y suministros. En 2026 la NASA trasladó el énfasis a infraestructuras superficiales; la Government Accountability Office informó de su intención de pausar la capacidad inicial de Gateway. Los antiguos diagramas que presentan aquella secuencia como inalterada deben leerse en su contexto histórico. [Fuente: nasa.gov](https://www.nasa.gov/news-release/nasa-to-provide-update-on-moon-base-strategy-missions/) [GAO · Evaluación de proyectos de 2026](https://files.gao.gov/assets/gao-26-108556.pdf)"
     },
     {
       "type": "paragraph",
@@ -157,7 +157,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La inspección general de la NASA informó en marzo de 2026 de que Human Landing System había comprometido 6.900 millones de dólares desde 2019 y estimó gastos de 18.300 millones hasta el ejercicio fiscal 2030. Son cifras del programa de alunizadores, no del conjunto de Artemis ni del precio de un aterrizaje. La auditoría señaló riesgos de calendario y seguridad, incluidos problemas de desarrollo y falta de capacidad de rescate para ciertas emergencias. [Fuente: oig.nasa.gov](https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf)"
+      "text": "La inspección general de la NASA informó en marzo de 2026 de que Human Landing System había comprometido 6.900 millones de dólares desde 2019 y estimó gastos de 18.300 millones hasta el ejercicio fiscal 2030. Son cifras del programa de alunizadores, no del conjunto de Artemis ni del precio de un aterrizaje. La auditoría señaló riesgos de calendario y seguridad, incluidos problemas de desarrollo y falta de capacidad de rescate para ciertas emergencias. [NASA OIG · Auditoría de los contratos de módulos de alunizaje](https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf)"
     },
     {
       "type": "paragraph",
@@ -218,7 +218,7 @@
       "url": "https://www.nasa.gov/mission/artemis-iv/"
     },
     {
-      "label": "www.esa.int",
+      "label": "ESA · La nave Orion",
       "url": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Orion/Orion_spacecraft"
     },
     {
@@ -234,7 +234,7 @@
       "url": "https://www.nasa.gov/news-release/nasa-to-provide-update-on-moon-base-strategy-missions/"
     },
     {
-      "label": "files.gao.gov",
+      "label": "GAO · Evaluación de proyectos de 2026",
       "url": "https://files.gao.gov/assets/gao-26-108556.pdf"
     },
     {
@@ -246,7 +246,7 @@
       "url": "https://english.www.gov.cn/news/202307/12/content_WS64ae9f96c6d0868f4e8ddb88.html"
     },
     {
-      "label": "oig.nasa.gov",
+      "label": "NASA OIG · Auditoría de los contratos de módulos de alunizaje",
       "url": "https://oig.nasa.gov/wp-content/uploads/2026/03/final-report-ig-26-004-nasas-management-of-the-human-landing-system-contracts.pdf"
     }
   ],

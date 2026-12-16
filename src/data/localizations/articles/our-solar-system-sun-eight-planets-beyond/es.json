@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-18",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/solar-hero.png",
     "alt": "Ilustración artística del Sol y los ocho planetas en una alineación comprimida, con asteroides delante; tamaños y distancias no están a escala."
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Nuestra estrella también envía partículas cargadas mediante el viento solar, que transporta campos magnéticos hacia el exterior. La corona, el viento y las erupciones conectan al Sol con los planetas más allá de su contorno visible. Las perturbaciones solares pueden producir auroras y afectar tecnologías al interactuar con el entorno magnético terrestre. Una llamarada y una eyección de masa coronal son fenómenos relacionados, pero distintos. Comprender este ambiente cambiante es ciencia práctica además de astronomía: satélites, comunicaciones y redes eléctricas están expuestos a sus efectos. [Fuente: esa.int](https://www.esa.int/Science_Exploration/Space_Science/Space_weather)"
+      "text": "Nuestra estrella también envía partículas cargadas mediante el viento solar, que transporta campos magnéticos hacia el exterior. La corona, el viento y las erupciones conectan al Sol con los planetas más allá de su contorno visible. Las perturbaciones solares pueden producir auroras y afectar tecnologías al interactuar con el entorno magnético terrestre. Una llamarada y una eyección de masa coronal son fenómenos relacionados, pero distintos. Comprender este ambiente cambiante es ciencia práctica además de astronomía: satélites, comunicaciones y redes eléctricas están expuestos a sus efectos. [ESA · Meteorología espacial](https://www.esa.int/Science_Exploration/Space_Science/Space_weather)"
     },
     {
       "type": "heading",
@@ -161,7 +161,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las cuatro grandes lunas galileanas de Júpiter son Ío, Europa, Ganímedes y Calisto. Ío tiene un intenso volcanismo, alimentado por calentamiento de marea. Ganímedes, la mayor luna del Sistema Solar, supera a Mercurio en diámetro y posee campo magnético propio. Bajo el hielo de Europa existen indicios sólidos de un océano; también se consideran océanos internos en Ganímedes y Calisto, con distintos grados de certeza. Una luna puede ser un mundo científico importante por derecho propio. La misión Juice de ESA estudia estas lunas heladas y sus ambientes; investigar habitabilidad no equivale a anunciar que se ha detectado vida. [Fuente: cosmos.esa.int](https://www.cosmos.esa.int/web/juice/targets)"
+      "text": "Las cuatro grandes lunas galileanas de Júpiter son Ío, Europa, Ganímedes y Calisto. Ío tiene un intenso volcanismo, alimentado por calentamiento de marea. Ganímedes, la mayor luna del Sistema Solar, supera a Mercurio en diámetro y posee campo magnético propio. Bajo el hielo de Europa existen indicios sólidos de un océano; también se consideran océanos internos en Ganímedes y Calisto, con distintos grados de certeza. Una luna puede ser un mundo científico importante por derecho propio. La misión Juice de ESA estudia estas lunas heladas y sus ambientes; investigar habitabilidad no equivale a anunciar que se ha detectado vida. [ESA · Objetivos de la misión Juice](https://www.cosmos.esa.int/web/juice/targets)"
     },
     {
       "type": "paragraph",
@@ -173,11 +173,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Encélado interesa porque una nave puede analizar material expulsado sin perforar kilómetros de hielo. Un estudio revisado por pares publicado en Nature en 2023 identificó fosfatos en granos de hielo procedentes de su océano. El fósforo es importante para la biología terrestre, pero detectarlo constituye evidencia química, no evidencia de organismos. Agua, elementos útiles y posibles fuentes energéticas justifican investigar un lugar, sin demostrar que allí surgió la vida. Europa y otros mundos candidatos exigen la misma disciplina. La búsqueda mejora cuando se especifican observaciones capaces de distinguir biología de química no biológica plausible. [Fuente: nature.com](https://www.nature.com/articles/s41586-023-05987-9)"
+      "text": "Encélado interesa porque una nave puede analizar material expulsado sin perforar kilómetros de hielo. Un estudio revisado por pares publicado en Nature en 2023 identificó fosfatos en granos de hielo procedentes de su océano. El fósforo es importante para la biología terrestre, pero detectarlo constituye evidencia química, no evidencia de organismos. Agua, elementos útiles y posibles fuentes energéticas justifican investigar un lugar, sin demostrar que allí surgió la vida. Europa y otros mundos candidatos exigen la misma disciplina. La búsqueda mejora cuando se especifican observaciones capaces de distinguir biología de química no biológica plausible. [Nature · Fosfatos de Encélado](https://www.nature.com/articles/s41586-023-05987-9)"
     },
     {
       "type": "paragraph",
-      "text": "También difieren un océano inferido mediante varias mediciones físicas y uno visitado directamente. El grosor del hielo, la salinidad, los intercambios superficiales y el contacto con roca influyen en su habitabilidad. Los instrumentos que investigan estas propiedades responden primero preguntas ambientales. Como explica nuestro reportaje [Nuestro universo](/articles/our-universe-big-bang-end-of-time/), la abundancia de mundos y de química interesante no resuelve todavía si existe vida fuera de la Tierra. No se ha confirmado ningún organismo extraterrestre. Esa incertidumbre da sentido a la exploración en lugar de restarle valor. [Fuente: astrobiology.nasa.gov](https://astrobiology.nasa.gov/about/)"
+      "text": "También difieren un océano inferido mediante varias mediciones físicas y uno visitado directamente. El grosor del hielo, la salinidad, los intercambios superficiales y el contacto con roca influyen en su habitabilidad. Los instrumentos que investigan estas propiedades responden primero preguntas ambientales. Como explica nuestro reportaje [Nuestro universo](/articles/our-universe-big-bang-end-of-time/), la abundancia de mundos y de química interesante no resuelve todavía si existe vida fuera de la Tierra. No se ha confirmado ningún organismo extraterrestre. Esa incertidumbre da sentido a la exploración en lugar de restarle valor. [NASA · Introducción a la astrobiología](https://astrobiology.nasa.gov/about/)"
     },
     {
       "type": "heading",
@@ -266,7 +266,7 @@
       "url": "https://science.nasa.gov/sun/facts/"
     },
     {
-      "label": "www.esa.int",
+      "label": "ESA · Meteorología espacial",
       "url": "https://www.esa.int/Science_Exploration/Space_Science/Space_weather"
     },
     {
@@ -326,7 +326,7 @@
       "url": "https://science.nasa.gov/moon/facts/"
     },
     {
-      "label": "www.cosmos.esa.int",
+      "label": "ESA · Objetivos de la misión Juice",
       "url": "https://www.cosmos.esa.int/web/juice/targets"
     },
     {
@@ -338,11 +338,11 @@
       "url": "https://science.nasa.gov/saturn/moons/"
     },
     {
-      "label": "www.nature.com",
+      "label": "Nature · Fosfatos de Encélado",
       "url": "https://www.nature.com/articles/s41586-023-05987-9"
     },
     {
-      "label": "astrobiology.nasa.gov",
+      "label": "NASA · Introducción a la astrobiología",
       "url": "https://astrobiology.nasa.gov/about/"
     },
     {

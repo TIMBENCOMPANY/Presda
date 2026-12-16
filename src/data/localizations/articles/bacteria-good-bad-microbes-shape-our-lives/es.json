@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-18",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bacteria-hero.png",
     "alt": "Ilustración científica con IA de microbios de colores con forma de bastón en un paisaje de apariencia microscópica"
@@ -129,7 +129,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un probiótico no es simplemente cualquier alimento con bacterias. Su beneficio propuesto depende de los microorganismos identificados, la formulación, la dosis, el uso previsto y las pruebas. Los resultados para una cepa o enfermedad no se trasladan automáticamente a otro producto. Algunas aplicaciones cuentan con investigación favorable, pero muchas afirmaciones comerciales superan la evidencia clínica fiable. La seguridad también depende de la persona: se han producido infecciones graves en pacientes vulnerables. El NCCIH desaconseja sustituir tratamientos demostrados por productos no probados. Más bacterias no significa necesariamente mejor y natural no equivale a libre de riesgos. [Fuente: nccih.nih.gov](https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety)"
+      "text": "Un probiótico no es simplemente cualquier alimento con bacterias. Su beneficio propuesto depende de los microorganismos identificados, la formulación, la dosis, el uso previsto y las pruebas. Los resultados para una cepa o enfermedad no se trasladan automáticamente a otro producto. Algunas aplicaciones cuentan con investigación favorable, pero muchas afirmaciones comerciales superan la evidencia clínica fiable. La seguridad también depende de la persona: se han producido infecciones graves en pacientes vulnerables. El NCCIH desaconseja sustituir tratamientos demostrados por productos no probados. Más bacterias no significa necesariamente mejor y natural no equivale a libre de riesgos. [NCCIH · Utilidad y seguridad de los probióticos](https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety)"
     },
     {
       "type": "heading",
@@ -213,7 +213,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Las bacterias se convirtieron además en herramientas biotecnológicas. Introducir instrucciones genéticas adecuadas en cepas de laboratorio permite producir proteínas útiles, incluida insulina recombinante. La fabricación industrial requiere control y purificación; no consiste simplemente en consumir las bacterias. Otro ejemplo es CRISPR, convertido en herramienta de edición genética a partir de defensas microbianas. Estos avances muestran cómo la investigación básica revela mecanismos aplicables a la medicina. También exigen distinguir un proceso natural de una aplicación diseñada cuidadosamente. [Fuente: nigms.nih.gov](https://www.nigms.nih.gov/image-gallery/2565) [Fuente: nigms.nih.gov](https://nigms.nih.gov/biobeat/tag/crispr)"
+      "text": "Las bacterias se convirtieron además en herramientas biotecnológicas. Introducir instrucciones genéticas adecuadas en cepas de laboratorio permite producir proteínas útiles, incluida insulina recombinante. La fabricación industrial requiere control y purificación; no consiste simplemente en consumir las bacterias. Otro ejemplo es CRISPR, convertido en herramienta de edición genética a partir de defensas microbianas. Estos avances muestran cómo la investigación básica revela mecanismos aplicables a la medicina. También exigen distinguir un proceso natural de una aplicación diseñada cuidadosamente. [Fuente: nigms.nih.gov](https://www.nigms.nih.gov/image-gallery/2565) [NIH · Introducción a CRISPR](https://nigms.nih.gov/biobeat/tag/crispr)"
     },
     {
       "type": "heading",
@@ -221,7 +221,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La microscopía permitió observar organismos antes invisibles; los experimentos relacionaron microbios concretos con enfermedades y fermentación. Los antibióticos cambiaron después las posibilidades clínicas. El Nobel de 1945 reconoció a Alexander Fleming, Ernst Chain y Howard Florey por la penicilina y sus efectos terapéuticos, recordando que descubrir y desarrollar son logros distintos. La secuenciación moderna añadió otra transformación: investigar ADN de comunidades difíciles de cultivar con métodos habituales de laboratorio. Nuestro reportaje sobre la [historia de la medicina](/articles/history-future-of-medicine/) desarrolla este cambio. [Fuente: nobelprize.org](https://www.nobelprize.org/prizes/medicine/1945/summary/)"
+      "text": "La microscopía permitió observar organismos antes invisibles; los experimentos relacionaron microbios concretos con enfermedades y fermentación. Los antibióticos cambiaron después las posibilidades clínicas. El Nobel de 1945 reconoció a Alexander Fleming, Ernst Chain y Howard Florey por la penicilina y sus efectos terapéuticos, recordando que descubrir y desarrollar son logros distintos. La secuenciación moderna añadió otra transformación: investigar ADN de comunidades difíciles de cultivar con métodos habituales de laboratorio. Nuestro reportaje sobre la [historia de la medicina](/articles/history-future-of-medicine/) desarrolla este cambio. [Premios Nobel · Penicilina](https://www.nobelprize.org/prizes/medicine/1945/summary/)"
     },
     {
       "type": "paragraph",
@@ -290,7 +290,7 @@
       "url": "https://www.nature.com/articles/s41589-021-00861-z"
     },
     {
-      "label": "www.nccih.nih.gov",
+      "label": "NCCIH · Utilidad y seguridad de los probióticos",
       "url": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety"
     },
     {
@@ -342,11 +342,11 @@
       "url": "https://www.nigms.nih.gov/image-gallery/2565"
     },
     {
-      "label": "nigms.nih.gov",
+      "label": "NIH · Introducción a CRISPR",
       "url": "https://nigms.nih.gov/biobeat/tag/crispr"
     },
     {
-      "label": "www.nobelprize.org",
+      "label": "Premios Nobel · Penicilina",
       "url": "https://www.nobelprize.org/prizes/medicine/1945/summary/"
     },
     {

@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-18",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bacteria-hero.png",
     "alt": "Illustration scientifique par IA de microbes colorés en forme de bâtonnets dans un paysage évoquant la microscopie"
@@ -129,7 +129,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Un probiotique n’est pas simplement un aliment contenant des bactéries. Son bénéfice supposé dépend des microorganismes identifiés, de la formulation, de la dose, de l’usage et des preuves. Les résultats concernant une souche ou une affection ne s’appliquent pas automatiquement à un autre produit. Certaines applications disposent de données favorables ; beaucoup de promesses commerciales dépassent toutefois les preuves cliniques fiables. La sécurité dépend aussi de la personne : des infections graves ont été observées chez des patients vulnérables. Le NCCIH déconseille de remplacer un traitement éprouvé par un produit non démontré. Davantage de bactéries n’est pas nécessairement préférable, et naturel ne signifie pas sans risque. [Source: nccih.nih.gov](https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety)"
+      "text": "Un probiotique n’est pas simplement un aliment contenant des bactéries. Son bénéfice supposé dépend des microorganismes identifiés, de la formulation, de la dose, de l’usage et des preuves. Les résultats concernant une souche ou une affection ne s’appliquent pas automatiquement à un autre produit. Certaines applications disposent de données favorables ; beaucoup de promesses commerciales dépassent toutefois les preuves cliniques fiables. La sécurité dépend aussi de la personne : des infections graves ont été observées chez des patients vulnérables. Le NCCIH déconseille de remplacer un traitement éprouvé par un produit non démontré. Davantage de bactéries n’est pas nécessairement préférable, et naturel ne signifie pas sans risque. [NCCIH · Utilité et sécurité des probiotiques](https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety)"
     },
     {
       "type": "heading",
@@ -213,7 +213,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les bactéries sont également devenues des outils biotechnologiques. L’introduction d’instructions génétiques adaptées dans des souches de laboratoire permet de produire des protéines utiles, dont l’insuline recombinante. La production industrielle exige fabrication contrôlée et purification : il ne suffit pas de consommer les bactéries. CRISPR offre un autre exemple, celui d’outils d’édition génétique issus de défenses microbiennes. Ces réalisations montrent comment la recherche fondamentale révèle des mécanismes utiles à la médecine. Elles demandent aussi de distinguer le processus naturel de son application soigneusement conçue. [Source: nigms.nih.gov](https://www.nigms.nih.gov/image-gallery/2565) [Source: nigms.nih.gov](https://nigms.nih.gov/biobeat/tag/crispr)"
+      "text": "Les bactéries sont également devenues des outils biotechnologiques. L’introduction d’instructions génétiques adaptées dans des souches de laboratoire permet de produire des protéines utiles, dont l’insuline recombinante. La production industrielle exige fabrication contrôlée et purification : il ne suffit pas de consommer les bactéries. CRISPR offre un autre exemple, celui d’outils d’édition génétique issus de défenses microbiennes. Ces réalisations montrent comment la recherche fondamentale révèle des mécanismes utiles à la médecine. Elles demandent aussi de distinguer le processus naturel de son application soigneusement conçue. [Source: nigms.nih.gov](https://www.nigms.nih.gov/image-gallery/2565) [NIH · Présentation de CRISPR](https://nigms.nih.gov/biobeat/tag/crispr)"
     },
     {
       "type": "heading",
@@ -221,7 +221,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La microscopie a rendu observables des organismes invisibles, tandis que des expériences reliaient certains microbes aux maladies et aux fermentations. Les antibiotiques ont ensuite transformé les possibilités thérapeutiques. Le prix Nobel de 1945 a récompensé Alexander Fleming, Ernst Chain et Howard Florey pour la pénicilline et ses effets curatifs : découverte et développement sont des réalisations distinctes. Le séquençage moderne a apporté un autre tournant, permettant d’examiner l’ADN de communautés difficiles à cultiver par les méthodes habituelles. Ce tournant est également abordé dans notre [histoire de la médecine](/articles/history-future-of-medicine/). [Source: nobelprize.org](https://www.nobelprize.org/prizes/medicine/1945/summary/)"
+      "text": "La microscopie a rendu observables des organismes invisibles, tandis que des expériences reliaient certains microbes aux maladies et aux fermentations. Les antibiotiques ont ensuite transformé les possibilités thérapeutiques. Le prix Nobel de 1945 a récompensé Alexander Fleming, Ernst Chain et Howard Florey pour la pénicilline et ses effets curatifs : découverte et développement sont des réalisations distinctes. Le séquençage moderne a apporté un autre tournant, permettant d’examiner l’ADN de communautés difficiles à cultiver par les méthodes habituelles. Ce tournant est également abordé dans notre [histoire de la médecine](/articles/history-future-of-medicine/). [Prix Nobel · Pénicilline](https://www.nobelprize.org/prizes/medicine/1945/summary/)"
     },
     {
       "type": "paragraph",
@@ -290,7 +290,7 @@
       "url": "https://www.nature.com/articles/s41589-021-00861-z"
     },
     {
-      "label": "www.nccih.nih.gov",
+      "label": "NCCIH · Utilité et sécurité des probiotiques",
       "url": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety"
     },
     {
@@ -342,11 +342,11 @@
       "url": "https://www.nigms.nih.gov/image-gallery/2565"
     },
     {
-      "label": "nigms.nih.gov",
+      "label": "NIH · Présentation de CRISPR",
       "url": "https://nigms.nih.gov/biobeat/tag/crispr"
     },
     {
-      "label": "www.nobelprize.org",
+      "label": "Prix Nobel · Pénicilline",
       "url": "https://www.nobelprize.org/prizes/medicine/1945/summary/"
     },
     {

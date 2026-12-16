@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-18",
-  "updatedAt": "2026-11-20",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/solar-hero.png",
     "alt": "Illustration artistique du Soleil et des huit planètes en alignement rapproché, avec des astéroïdes au premier plan ; tailles et distances non à l’échelle."
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Notre étoile envoie aussi des particules chargées dans l’espace sous forme de vent solaire, qui transporte des champs magnétiques. Couronne, vent et éruptions relient le Soleil aux planètes bien au-delà de son contour visible. Les perturbations solaires peuvent produire des aurores et affecter les technologies en interagissant avec l’environnement magnétique terrestre. Une éruption solaire et une éjection de masse coronale sont des phénomènes liés, mais distincts. Comprendre cet environnement changeant relève aussi de la science pratique : satellites, communications et réseaux électriques y sont exposés. [Source: esa.int](https://www.esa.int/Science_Exploration/Space_Science/Space_weather)"
+      "text": "Notre étoile envoie aussi des particules chargées dans l’espace sous forme de vent solaire, qui transporte des champs magnétiques. Couronne, vent et éruptions relient le Soleil aux planètes bien au-delà de son contour visible. Les perturbations solaires peuvent produire des aurores et affecter les technologies en interagissant avec l’environnement magnétique terrestre. Une éruption solaire et une éjection de masse coronale sont des phénomènes liés, mais distincts. Comprendre cet environnement changeant relève aussi de la science pratique : satellites, communications et réseaux électriques y sont exposés. [ESA · Météorologie spatiale](https://www.esa.int/Science_Exploration/Space_Science/Space_weather)"
     },
     {
       "type": "heading",
@@ -161,7 +161,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les quatre grandes lunes galiléennes de Jupiter sont Io, Europe, Ganymède et Callisto. Io est intensément volcanique, avec une chaleur entretenue par les interactions de marée. Ganymède, la plus grande lune du Système solaire, dépasse Mercure en diamètre et possède un champ magnétique propre. De solides indices soutiennent l’existence d’un océan sous la glace d’Europe ; des océans internes sont également envisagés pour Ganymède et Callisto, avec différents niveaux de certitude. Une lune peut donc constituer un monde scientifique majeur. La mission Juice de l’ESA étudiera la structure et l’environnement de ces mondes glacés : rechercher l’habitabilité n’équivaut pas à annoncer une découverte de vie. [Source: cosmos.esa.int](https://www.cosmos.esa.int/web/juice/targets)"
+      "text": "Les quatre grandes lunes galiléennes de Jupiter sont Io, Europe, Ganymède et Callisto. Io est intensément volcanique, avec une chaleur entretenue par les interactions de marée. Ganymède, la plus grande lune du Système solaire, dépasse Mercure en diamètre et possède un champ magnétique propre. De solides indices soutiennent l’existence d’un océan sous la glace d’Europe ; des océans internes sont également envisagés pour Ganymède et Callisto, avec différents niveaux de certitude. Une lune peut donc constituer un monde scientifique majeur. La mission Juice de l’ESA étudiera la structure et l’environnement de ces mondes glacés : rechercher l’habitabilité n’équivaut pas à annoncer une découverte de vie. [ESA · Objectifs de la mission Juice](https://www.cosmos.esa.int/web/juice/targets)"
     },
     {
       "type": "paragraph",
@@ -173,11 +173,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Encelade fascine parce qu’une sonde peut échantillonner la matière expulsée sans forer des kilomètres de glace. Une analyse évaluée par les pairs, publiée dans Nature en 2023, a identifié des phosphates dans des grains de glace issus de son océan. Le phosphore est important pour la biologie terrestre, mais sa détection est une preuve chimique, pas une preuve d’organismes. Eau, éléments utiles et sources d’énergie possibles justifient l’enquête sans établir que la vie y soit apparue. Europe et les autres candidats exigent la même rigueur. La recherche gagne en force lorsqu’elle précise quelles observations distingueraient la biologie de mécanismes chimiques plausibles. [Source: nature.com](https://www.nature.com/articles/s41586-023-05987-9)"
+      "text": "Encelade fascine parce qu’une sonde peut échantillonner la matière expulsée sans forer des kilomètres de glace. Une analyse évaluée par les pairs, publiée dans Nature en 2023, a identifié des phosphates dans des grains de glace issus de son océan. Le phosphore est important pour la biologie terrestre, mais sa détection est une preuve chimique, pas une preuve d’organismes. Eau, éléments utiles et sources d’énergie possibles justifient l’enquête sans établir que la vie y soit apparue. Europe et les autres candidats exigent la même rigueur. La recherche gagne en force lorsqu’elle précise quelles observations distingueraient la biologie de mécanismes chimiques plausibles. [Nature · Phosphates d’Encelade](https://www.nature.com/articles/s41586-023-05987-9)"
     },
     {
       "type": "paragraph",
-      "text": "Il faut aussi distinguer un océan déduit de plusieurs mesures physiques d’un océan directement visité. Épaisseur de glace, salinité, échanges avec la surface et contact avec la roche influencent l’habitabilité. Les instruments conçus pour les étudier répondent d’abord à des questions environnementales. Comme l’explique notre dossier [Notre Univers](/articles/our-universe-big-bang-end-of-time/), l’abondance de mondes et de chimies intéressantes ne résout pas encore la question de la vie ailleurs. Aucun organisme extraterrestre n’a été confirmé. Cette incertitude donne son sens à l’exploration au lieu d’en diminuer la valeur. [Source: astrobiology.nasa.gov](https://astrobiology.nasa.gov/about/)"
+      "text": "Il faut aussi distinguer un océan déduit de plusieurs mesures physiques d’un océan directement visité. Épaisseur de glace, salinité, échanges avec la surface et contact avec la roche influencent l’habitabilité. Les instruments conçus pour les étudier répondent d’abord à des questions environnementales. Comme l’explique notre dossier [Notre Univers](/articles/our-universe-big-bang-end-of-time/), l’abondance de mondes et de chimies intéressantes ne résout pas encore la question de la vie ailleurs. Aucun organisme extraterrestre n’a été confirmé. Cette incertitude donne son sens à l’exploration au lieu d’en diminuer la valeur. [NASA · Présentation de l’astrobiologie](https://astrobiology.nasa.gov/about/)"
     },
     {
       "type": "heading",
@@ -266,7 +266,7 @@
       "url": "https://science.nasa.gov/sun/facts/"
     },
     {
-      "label": "www.esa.int",
+      "label": "ESA · Météorologie spatiale",
       "url": "https://www.esa.int/Science_Exploration/Space_Science/Space_weather"
     },
     {
@@ -326,7 +326,7 @@
       "url": "https://science.nasa.gov/moon/facts/"
     },
     {
-      "label": "www.cosmos.esa.int",
+      "label": "ESA · Objectifs de la mission Juice",
       "url": "https://www.cosmos.esa.int/web/juice/targets"
     },
     {
@@ -338,11 +338,11 @@
       "url": "https://science.nasa.gov/saturn/moons/"
     },
     {
-      "label": "www.nature.com",
+      "label": "Nature · Phosphates d’Encelade",
       "url": "https://www.nature.com/articles/s41586-023-05987-9"
     },
     {
-      "label": "astrobiology.nasa.gov",
+      "label": "NASA · Présentation de l’astrobiologie",
       "url": "https://astrobiology.nasa.gov/about/"
     },
     {
