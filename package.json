@@ -40,7 +40,7 @@
     "test:arabic-titles": "node tools/test-arabic-article-title.cjs && node tools/test-arabic-hero-fit.cjs",
     "test:features-dec11": "node tools/test-features-dec11.cjs",
     "test:language-links": "node tools/test-language-selector-ssr.cjs",
-    "test:recovery": "node tools/recovery-gate.cjs && node tools/test-recovery.cjs"
+    "test:recovery": "node tools/recovery-gate.cjs && node tools/test-recovery.cjs && node tools/test-archive-coverage.cjs"
   },
   "dependencies": {
     "@vercel/analytics": "^1.6.1",
