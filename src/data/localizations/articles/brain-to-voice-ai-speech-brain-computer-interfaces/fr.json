@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-19",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/brain-to-speech-voice-ai-computer-science-future-technology.png",
     "alt": "Illustration conceptuelle d’une personne en fauteuil près d’un écran montrant signaux neuronaux, décodage par IA et voix synthétique ; ce n’est pas une photo de dispositif clinique"
@@ -136,7 +136,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’UC Davis rapporte un délai audio d’environ 25 millisecondes et une compréhension par les auditeurs de près de 60 % des mots synthétisés, contre environ 4 % de la parole sans assistance du participant. Le système a aussi démontré des mots nouveaux pour lui et des interjections. Le gain était important, mais les incompréhensions restantes l’étaient aussi. Il s’agissait d’un participant, pas d’un résultat moyen pour les personnes atteintes de SLA. [UC Davis : présentation des recherches](https://health.ucdavis.edu/chpr/news/headlines/first-of-its-kind-technology-helps-man-with-als-speak-in-real-time/2025/06)."
+      "text": "Selon UC Davis, les auditeurs ont compris près de 60 % des mots de la voix de synthèse, contre environ 4 % des mots prononcés sans assistance par le même homme. Environ quatre mots sur dix leur échappaient donc encore. Ce test mesurait ce que les auditeurs pouvaient comprendre à l’oreille. La capacité d’un décodeur à transcrire correctement un mot est une autre mesure. [UC Davis (2025) : parole en temps réel, latence et intelligibilité pour les auditeurs](https://health.ucdavis.edu/chpr/news/headlines/first-of-its-kind-technology-helps-man-with-als-speak-in-real-time/2025/06)"
     },
     {
       "type": "heading",

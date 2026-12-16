@@ -12067,7 +12067,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-29",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -12112,7 +12112,7 @@ export const newsNov15Articles: Article[] = [
       "The facial index measures changes in facial vitiligo against a baseline. It is not a universal measure of treatment satisfaction, whole-body response or permanent recovery. The trials involved selected participants and a defined follow-up period. Their results support a clinical option, while leaving room for people who improve differently or do not reach that endpoint. [Rosmarin and colleagues, 2022: two phase 3 ruxolitinib cream trials](https://doi.org/10.1056/NEJMoa2118828)",
       "## A November 2026 approval changes the treatment picture",
       "On November 23, 2026, the FDA approved an indication for oral upadacitinib for nonsegmental vitiligo in adults and paediatric patients aged 12 and older. The agency’s approval letter is the primary record, so an account that still describes every oral option as merely experimental would now be outdated in the United States. Other jurisdictions and individual eligibility must be checked separately. [US FDA, November 23, 2026: upadacitinib vitiligo indication and safety-label approval](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)",
-      "Approval does not make a medicine suitable for everyone. The same FDA letter required safety-label revisions concerning cerebral venous thrombosis, a blood clot affecting veins that drain the brain. The appropriate clinical discussion considers benefits, serious risks, other conditions and the product’s current prescribing information. A general science article cannot select a treatment for a particular reader. [US FDA, November 23, 2026: upadacitinib vitiligo indication and safety-label approval](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)",
+      "The US prescribing information for oral upadacitinib carries a boxed warning covering serious infections, death, cancer, major cardiovascular events and blood clots. Some comparisons in the warning come from studies of another JAK inhibitor in rheumatoid arthritis. Those comparisons cannot tell a person with vitiligo their individual risk. A clinician can review the evidence in light of the person’s medical history. [FDA prescribing information, boxed warning and section 1.4](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218347s011lbl.pdf)",
       "## Promising research is not the same as an approved therapy",
       "In November 2026, Nature Medicine published phase 3 STOP-V results for oral povorcitinib in nonsegmental vitiligo. Such trials are part of testing efficacy and safety in defined groups. They do not, by themselves, grant a medicine a licence. Incyte’s medical information still identifies povorcitinib as investigational in the material checked for this article. [Nature Medicine, November 2026: phase 3 STOP-V studies of povorcitinib](https://www.nature.com/articles/s41591-026-04739-2) [Incyte Medical Information: povorcitinib remains an investigational oral JAK1 inhibitor](https://www.incytemi.com/node/141)",
       "Ruxolitinib cream, oral upadacitinib and investigational povorcitinib should therefore not be presented as interchangeable. They differ in formulation, evidence and regulatory status. Percentages from separate studies also cannot establish which works best for an individual without a suitable direct comparison and clinical context. [US FDA: ruxolitinib cream, approved indication and trial results](https://www.fda.gov/drugs/news-events-human-drugs/fda-approves-topical-treatment-addressing-repigmentation-vitiligo-patients-aged-12-and-older) [US FDA, November 23, 2026: upadacitinib vitiligo indication and safety-label approval](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf) [Nature Medicine, November 2026: phase 3 STOP-V studies of povorcitinib](https://www.nature.com/articles/s41591-026-04739-2)",
@@ -12152,6 +12152,10 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "Incyte Medical Information: povorcitinib remains an investigational oral JAK1 inhibitor",
         "url": "https://www.incytemi.com/node/141"
+      },
+      {
+        "name": "FDA prescribing information, boxed warning and section 1.4",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218347s011lbl.pdf"
       }
     ],
     "relatedSlugs": [
@@ -12892,7 +12896,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-29",
-    "lastUpdated": "2026-11-29",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -12919,7 +12923,7 @@ export const newsNov15Articles: Article[] = [
       "The eyes may be affected because their exposed surfaces also encounter UV. Some forms include progressive neurological problems, but these are not universal. Variation between genes and individuals means a single photograph cannot describe the full condition, establish a diagnosis or predict somebody’s future abilities.",
       "## Reading the cancer statistics responsibly",
       "A 2011 Journal of Medical Genetics study evaluated 106 people with XP seen at the US National Institutes of Health between 1971 and 2009. In patients younger than 20, the researchers reported roughly 10,000-fold greater non-melanoma skin-cancer risk and 2,000-fold greater melanoma risk compared with the general population. These are findings from a particular clinical cohort and age comparison, not a prediction that every patient will follow one course. [Bradford and colleagues, Journal of Medical Genetics, 2011: 106-patient NIH follow-up](https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/)",
-      "Such striking relative risks explain the emphasis on early recognition and prevention. They should not be turned into an exact individual life expectancy. Clinical history, molecular diagnosis, protection, access to care and complications all matter. The goal of reporting the numbers is to explain the seriousness of UV exposure without presenting a person’s future as already decided.",
+      "Across all ages in the study, 69 of the 106 people had developed skin cancer. That count answers a different question from the risk comparisons for people under 20. It describes what happened in the group seen at the NIH during follow-up. It cannot predict a child’s lifetime risk or life expectancy. [Bradford and colleagues, Journal of Medical Genetics, 2011: 106-patient NIH follow-up](https://pmc.ncbi.nlm.nih.gov/articles/PMC3235003/)",
       "## What autosomal recessive inheritance means",
       "XP is inherited in an autosomal recessive pattern. Typically, a person has disease-causing variants in both copies of the relevant gene, while parents carrying one altered copy may have no symptoms. If both parents carry a pathogenic variant in the same XP-related gene, each pregnancy has a 25% chance of an affected child under the standard recessive model. Each pregnancy is a new probability, not a rule that one child in every family of four must be affected. [GeneReviews: Xeroderma Pigmentosum, genetics, management and surveillance](https://www.ncbi.nlm.nih.gov/books/NBK1397/) [NIH MedlinePlus Genetics: Xeroderma pigmentosum](https://medlineplus.gov/genetics/condition/xeroderma-pigmentosum/)",
       "Clinical assessment and genetic testing can help identify the cause and guide family counselling. XP is not contagious, and a diagnosis is not a moral judgment about a family. Genetic explanations should clarify the biology rather than invite blame or assumptions about an individual’s ancestry.",
@@ -31109,7 +31113,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-16",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -31137,7 +31141,7 @@ export const newsNov15Articles: Article[] = [
       "## What would make the finding clinically useful?",
       "A follow-up would need to test whether the effect repeats across independent groups and persists beyond a single active night. Practical outcomes would include daytime functioning, perceived sleep quality and whether people actually have less difficulty getting to sleep or staying asleep. Safety, tolerability and targeting would also need further study. This experiment provides evidence that researchers could measure and influence one part of sleep in a controlled setting. It does not establish an insomnia therapy. [Nature Communications study](https://www.nature.com/articles/s41467-026-73787-6) [Study methods and figures](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)",
       "### Why the same average can hide different nights",
-      "Table 1 gives rounded averages of 177 and 134 minutes for the two nights. For the 11 participants with insomnia symptoms the corresponding means were 176 and 146 minutes. That subgroup difference was statistically uncertain (p = 0.209). The pooled result includes 15 healthy participants. It cannot tell a patient with insomnia how much change to expect. [Study methods and figures](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+      "The paper reports an average wait of 177 minutes from sleep onset to the first REM period on the sham night and 134.7 minutes on the ultrasound night. The average includes 15 healthy participants. Among the 11 people with insomnia symptoms, the means were 176 and 146 minutes. The difference in that smaller group was statistically uncertain (p = 0.209). An earlier start to REM sleep does not mean an extra 43 minutes of sleep. [Study methods and figures](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
     ],
     "references": [
       {

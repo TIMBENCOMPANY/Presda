@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/vitiligo-skin-pigment-loss-science.jpg",
     "alt": "Portrait éditorial par IA d’une femme imaginaire présentant des zones dépigmentées",
@@ -191,7 +191,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Une autorisation ne rend pas le produit approprié à tous. La même lettre exige des modifications de sécurité sur la thrombose veineuse cérébrale, un caillot dans les veines drainant le cerveau. La discussion clinique doit examiner bénéfices, risques graves, autres affections et information actuelle du médicament. Cet article ne peut choisir un traitement individuel. [FDA · Document du 23 novembre 2026 sur l’upadacitinib, le vitiligo et les mises en garde](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)"
+      "text": "La notice américaine de l’upadacitinib oral comporte un avertissement encadré sur les infections graves, les décès, les cancers, les événements cardiovasculaires majeurs et les thromboses. Certaines comparaisons proviennent d’études sur un autre inhibiteur de JAK dans la polyarthrite rhumatoïde. Elles ne permettent pas de chiffrer le risque individuel en cas de vitiligo. Le médecin peut en discuter en tenant compte des antécédents de la personne. [FDA, avertissement encadré et rubrique 1.4 de la notice américaine](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218347s011lbl.pdf)"
     },
     {
       "type": "heading",
@@ -250,6 +250,10 @@
     {
       "label": "Incyte · Information du fabricant sur le statut expérimental du povorcitinib",
       "url": "https://www.incytemi.com/node/141"
+    },
+    {
+      "label": "FDA, avertissement encadré et rubrique 1.4 de la notice américaine",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218347s011lbl.pdf"
     }
   ],
   "faq": [

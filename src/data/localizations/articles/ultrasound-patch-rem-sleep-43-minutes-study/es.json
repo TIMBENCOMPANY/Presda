@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-16",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/ultrasound-patch-rem-sleep-editorial-illustration.jpg",
     "alt": "Ilustración de una persona dormida con un parche y una pantalla de seguimiento",
@@ -105,7 +105,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La tabla 1 recoge medias redondeadas de 177 y 134 minutos para las dos noches. En los 11 participantes con síntomas de insomnio fueron de 176 y 146 minutos. En ese subgrupo la diferencia no alcanzó significación estadística (p = 0,209). La media global incluye a 15 participantes sanos y no permite predecir el beneficio para una persona con insomnio. [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
+      "text": "Los autores indican que desde el inicio del sueño hasta la primera fase REM transcurrieron de media 177 minutos la noche de estimulación simulada y 134,7 minutos la noche con ultrasonidos. El cálculo incluye a 15 participantes sanos. Entre las 11 personas con síntomas de insomnio, las medias fueron de 176 y 146 minutos. En este grupo reducido, la diferencia fue estadísticamente incierta (p = 0,209). Llegar antes a la fase REM no equivale a dormir 43 minutos más. [Métodos y tablas de resultados](https://www.nature.com/articles/s41467-026-73787-6_reference.pdf)"
     }
   ],
   "sources": [

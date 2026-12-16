@@ -29,7 +29,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-19",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/brain-to-speech-voice-ai-computer-science-future-technology.png",
     "alt": "Ilustración conceptual de una persona en silla de ruedas junto a una pantalla que muestra señales neuronales, descodificación con IA y salida de voz; no es una fotografía de un dispositivo clínico"
@@ -137,7 +137,7 @@
     },
     {
       "type": "paragraph",
-      "text": "UC Davis comunica un retraso del audio de unos 25 milisegundos y una comprensión por parte de los oyentes de casi el 60 % de las palabras sintetizadas, frente a aproximadamente el 4 % del habla del participante sin ayuda. El sistema también demostró palabras no familiares e interjecciones. La mejora fue considerable, pero los malentendidos restantes también lo fueron. Se trataba de un participante, no del resultado medio de las personas con ELA. [Descripción de la investigación de UC Davis](https://health.ucdavis.edu/chpr/news/headlines/first-of-its-kind-technology-helps-man-with-als-speak-in-real-time/2025/06)."
+      "text": "Según UC Davis, los oyentes entendieron casi el 60 % de las palabras sintetizadas y alrededor del 4 % de las que pronunció el mismo hombre sin ayuda. Aun así, se les escapaban unas cuatro de cada diez palabras sintetizadas. La prueba medía lo que los oyentes entendían al escuchar el audio. La exactitud con que un sistema transcribe palabras es otra medida. [UC Davis (2025): habla en tiempo real, latencia e inteligibilidad para los oyentes](https://health.ucdavis.edu/chpr/news/headlines/first-of-its-kind-technology-helps-man-with-als-speak-in-real-time/2025/06)"
     },
     {
       "type": "heading",

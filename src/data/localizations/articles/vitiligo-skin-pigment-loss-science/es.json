@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/vitiligo-skin-pigment-loss-science.jpg",
     "alt": "Retrato editorial con IA de una mujer imaginaria con zonas de piel despigmentada",
@@ -191,7 +191,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La autorización no lo vuelve adecuado para todos. La misma carta exigió cambios de seguridad sobre trombosis venosa cerebral, un coágulo en venas que drenan el cerebro. La conversación clínica debe valorar beneficios, riesgos graves, otras afecciones e información vigente del producto. Un artículo general no puede elegir un tratamiento individual. [FDA · Documento del 23 de noviembre de 2026 sobre upadacitinib, vitíligo y advertencias de seguridad](https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2026/211675Orig1s032%2C218347Orig1s006%2C211675Orig1s037%2C218347Orig1s011ltr.pdf)"
+      "text": "La ficha estadounidense del upadacitinib oral incluye una advertencia destacada sobre infecciones graves, muerte, cáncer, episodios cardiovasculares graves y trombosis. Algunas comparaciones proceden de estudios de otro inhibidor de JAK en personas con artritis reumatoide. Esos datos no permiten calcular el riesgo individual de una persona con vitíligo. El médico puede valorarlos junto con sus antecedentes clínicos. [FDA, advertencia destacada y apartado 1.4 de la ficha estadounidense](https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218347s011lbl.pdf)"
     },
     {
       "type": "heading",
@@ -250,6 +250,10 @@
     {
       "label": "Incyte · Información del fabricante sobre el carácter experimental del povorcitinib",
       "url": "https://www.incytemi.com/node/141"
+    },
+    {
+      "label": "FDA, advertencia destacada y apartado 1.4 de la ficha estadounidense",
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218347s011lbl.pdf"
     }
   ],
   "faq": [
