@@ -11,7 +11,7 @@ const date = value => /^\d{4}-\d{2}-\d{2}$/.test(value) &&
 function validateInlineLabels(url, article) {
   // Hosts may occur in prose. Reject only placeholder labels on actual links.
   const text = JSON.stringify([article.content, article.faq])
-  const match = text.match(/\[(?:source|fuente|المصدر)\s*[:·]\s*(?:https?:\/\/)?[a-z0-9.-]+\.[a-z]{2,}\/?\]\(https?:\/\//i)
+  const match = text.match(/\[(?:source|fuente|المصدر)\s*[:·]\s*(?:https?:\/\/)?[a-z0-9.-]+\.[a-z]{2,}\/?(?:\s*\(\d+\))?\]\(https?:\/\//i)
   assert.ok(!match, url+' domain-only inline source '+match?.[0])
 }
 

@@ -13,7 +13,8 @@ const scrubbed=report(articleUrl,{status:200,final:'https://example.org/?ticket=
 assert.equal(scrubbed.final,'https://example.org/')
 assert.ok(!Object.hasOwn(scrubbed,'location'))
 const { validateEdition, validateInlineLabels } = require('./recovery-gate.cjs')
-for (const label of ['Source : example.org','Source · example.org','Fuente: example.org','المصدر: example.org']) {
+for (const label of ['Source : example.org','Source · example.org','Fuente: example.org','المصدر: example.org',
+  'Source · example.org (2)','Fuente: example.org (13)','المصدر · example.org (3)']) {
   const text = '['+label+'](https://example.org/research)'
   for (const article of [{content:[text]}, {content:[{text}]}, {faq:[{answer:text}]}])
     assert.throws(()=>validateInlineLabels('/test/',article),/domain-only inline source/)
