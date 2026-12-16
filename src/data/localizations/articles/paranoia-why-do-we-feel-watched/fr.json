@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-12",
-  "updatedAt": "2026-10-12",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/paranoia-urban-crowd-ai.png",
     "alt": "Illustration générée par IA d’une personne inquiète dans une foule urbaine, avec caméras et images d’yeux, sans preuve de surveillance"
@@ -104,7 +104,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Dans le Worry Intervention Trial de 2015, 150 patients souffrant de délires persécutifs persistants recevaient les soins habituels, avec ou sans une brève TCC ciblant l’inquiétude. Les six séances ne contestaient pas directement le contenu des croyances. Elles réduisaient davantage inquiétude et sévérité des délires. Modifier un processus de maintien peut donc aider sans gagner un débat sur chaque peur. Cela ne fait pas de l’inquiétude une cause unique. [Worry Intervention Trial, 2015](https://pubmed.ncbi.nlm.nih.gov/25834882/)"
+      "text": "Dans le Worry Intervention Trial de 2015, 150 patients souffrant de délires persécutifs persistants recevaient les soins habituels, avec ou sans une brève TCC ciblant l’inquiétude. Les six séances ne contestaient pas directement le contenu des croyances. Elles réduisaient davantage inquiétude et sévérité des délires. Modifier un processus de maintien peut donc aider sans gagner un débat sur chaque peur. Cela ne fait pas de l’inquiétude une cause unique. [PubMed · Essai de 2015 sur les inquiétudes](https://pubmed.ncbi.nlm.nih.gov/25834882/)"
     },
     {
       "type": "paragraph",
@@ -241,7 +241,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/19325164/"
     },
     {
-      "label": "Worry Intervention Trial, 2015",
+      "label": "PubMed · Essai de 2015 sur les inquiétudes",
       "url": "https://pubmed.ncbi.nlm.nih.gov/25834882/"
     },
     {

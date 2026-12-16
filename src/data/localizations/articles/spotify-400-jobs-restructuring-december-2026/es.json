@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-10",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/spotify-400-jobs-restructuring-december-2026.jpg",
     "alt": "Ilustración asistida por IA de una oficina alusiva a Spotify con un puesto vacío y una caja",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El contexto financiero es de expansión, no de un desplome anunciado de la demanda. Spotify comunicó para el tercer trimestre de 2026 unos 788 millones de usuarios activos mensuales y 306 millones de suscriptores Premium. Los ingresos alcanzaron 5.000 millones de euros, un 16 % más interanual; el resultado operativo fue de 672 millones y el margen bruto del 33 %. Son cifras trimestrales de la empresa, no ingresos anuales, flujo de caja libre o ahorro atribuible a los nuevos recortes. [Fuente · newsroom.spotify.com (2)](https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/)"
+      "text": "El contexto financiero es de expansión, no de un desplome anunciado de la demanda. Spotify comunicó para el tercer trimestre de 2026 unos 788 millones de usuarios activos mensuales y 306 millones de suscriptores Premium. Los ingresos alcanzaron 5.000 millones de euros, un 16 % más interanual; el resultado operativo fue de 672 millones y el margen bruto del 33 %. Son cifras trimestrales de la empresa, no ingresos anuales, flujo de caja libre o ahorro atribuible a los nuevos recortes. [Spotify · Resultados del tercer trimestre de 2026](https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/)"
     },
     {
       "type": "table",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En diciembre de 2023, Spotify anunció una reducción aproximada del 17 % de su plantilla. Antes había reorganizado el negocio de pódcast. Son antecedentes de una empresa que modifica su modelo operativo, pero no el proceso de 2026. Los porcentajes de años distintos no se suman sin más porque cambia su base. El mensaje de diciembre de 2026 tampoco demuestra que la IA haya sustituido a cada trabajador afectado: describe decisiones organizativas sin aportar esa evidencia causal. [Fuente · newsroom.spotify.com (3)](https://newsroom.spotify.com/2023-12-04/an-update-on-december-2023-organizational-changes/) [Fuente · newsroom.spotify.com (4)](https://newsroom.spotify.com/2023-06-05/an-update-on-changes-to-spotifys-podcast-business-june-2023/)"
+      "text": "En diciembre de 2023, Spotify anunció una reducción aproximada del 17 % de su plantilla. Antes había reorganizado el negocio de pódcast. Son antecedentes de una empresa que modifica su modelo operativo, pero no el proceso de 2026. Los porcentajes de años distintos no se suman sin más porque cambia su base. El mensaje de diciembre de 2026 tampoco demuestra que la IA haya sustituido a cada trabajador afectado: describe decisiones organizativas sin aportar esa evidencia causal. [Spotify · Anuncio sobre la plantilla de diciembre de 2023](https://newsroom.spotify.com/2023-12-04/an-update-on-december-2023-organizational-changes/) [Spotify · Reorganización de los pódcast en junio de 2023](https://newsroom.spotify.com/2023-06-05/an-update-on-changes-to-spotifys-podcast-business-june-2023/)"
     },
     {
       "type": "heading",
@@ -132,15 +132,15 @@
       "url": "https://newsroom.spotify.com/2026-12-09/an-update-on-december-2026-organizational-changes/"
     },
     {
-      "label": "Referencia en inglés · Spotify third-quarter 2026 results",
+      "label": "Spotify · Resultados del tercer trimestre de 2026",
       "url": "https://newsroom.spotify.com/2026-10-22/spotify-q3-2026-earnings/"
     },
     {
-      "label": "Referencia en inglés · Spotify December 2023 headcount announcement",
+      "label": "Spotify · Anuncio sobre la plantilla de diciembre de 2023",
       "url": "https://newsroom.spotify.com/2023-12-04/an-update-on-december-2023-organizational-changes/"
     },
     {
-      "label": "Referencia en inglés · Spotify June 2023 podcast reorganisation",
+      "label": "Spotify · Reorganización de los pódcast en junio de 2023",
       "url": "https://newsroom.spotify.com/2023-06-05/an-update-on-changes-to-spotifys-podcast-business-june-2023/"
     }
   ],

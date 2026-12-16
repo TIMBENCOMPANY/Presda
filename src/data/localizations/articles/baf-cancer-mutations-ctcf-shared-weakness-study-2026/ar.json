@@ -107,7 +107,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يتطلب الانتقال دواء مناسبا ونتائج قابلة للتكرار وسمية مقبولة وتجارب بشرية تثبت الأمان والفائدة لفئات محددة. ويشرح المعهد الوطني للسرطان أن العلاجات الموجهة تحتاج غالبا فحوص مؤشرات حيوية وقد تواجه مقاومة وآثارا جانبية. ولا تكفي طفرة باف لوصفة علاجية. وينبغي مناقشة الرعاية المثبتة والتجارب المعتمدة مع فريق الأورام، لا تغييرها بسبب عنوان بحثي. [المصدر · www.cancer.gov (3)](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [المصدر · www.cancer.gov (4)](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
+      "text": "يتطلب الانتقال دواء مناسبا ونتائج قابلة للتكرار وسمية مقبولة وتجارب بشرية تثبت الأمان والفائدة لفئات محددة. ويشرح المعهد الوطني للسرطان أن العلاجات الموجهة تحتاج غالبا فحوص مؤشرات حيوية وقد تواجه مقاومة وآثارا جانبية. ولا تكفي طفرة باف لوصفة علاجية. وينبغي مناقشة الرعاية المثبتة والتجارب المعتمدة مع فريق الأورام، لا تغييرها بسبب عنوان بحثي. [NCI · العلاج الموجّه للسرطان](https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies) [NCI · التجارب السريرية في طب الأورام](https://www.cancer.gov/about-cancer/treatment/clinical-trials)"
     },
     {
       "type": "heading",
@@ -128,11 +128,11 @@
       "url": "https://www.nature.com/articles/s41586-026-11197-w"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · National Cancer Institute: targeted cancer therapy",
+      "label": "NCI · العلاج الموجّه للسرطان",
       "url": "https://www.cancer.gov/about-cancer/treatment/types/targeted-therapies"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · National Cancer Institute: cancer clinical trials",
+      "label": "NCI · التجارب السريرية في طب الأورام",
       "url": "https://www.cancer.gov/about-cancer/treatment/clinical-trials"
     }
   ],

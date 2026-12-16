@@ -56,7 +56,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Antes de irradiar, las imágenes permiten comparar la posición con el estudio de planificación y corregirla. La TC aporta información anatómica; la radioterapia de intensidad modulada, o IMRT, organiza la distribución de la dosis. Son funciones diferentes. Una mejor alineación reduce incertidumbres, pero no elimina toda exposición de tejidos sanos ni todos los efectos de la respiración y el movimiento interno. [Fuente · www.cancer.gov (3)](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam) [Cancer Research UK · Radioterapia guiada por imágenes](https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt)"
+      "text": "Antes de irradiar, las imágenes permiten comparar la posición con el estudio de planificación y corregirla. La TC aporta información anatómica; la radioterapia de intensidad modulada, o IMRT, organiza la distribución de la dosis. Son funciones diferentes. Una mejor alineación reduce incertidumbres, pero no elimina toda exposición de tejidos sanos ni todos los efectos de la respiración y el movimiento interno. [NCI · Radioterapia externa](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam) [Cancer Research UK · Radioterapia guiada por imágenes](https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt)"
     },
     {
       "type": "subheading",
@@ -64,7 +64,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Siguen siendo necesarios la delimitación y prescripción médicas, controles de física, posicionamiento seguro y garantía de calidad. Accuray presenta ClearRT y VOLO Ultra como opciones disponibles. Un catálogo no demuestra cuáles se instalaron o utilizaron con cada paciente marroquí. Tampoco deben atribuirse automáticamente todas las funciones de seguimiento en tiempo real o adaptación descritas para otros equipos. [Accuray · Características del sistema Helix](https://www.accuray.com/helix/) [Fuente · www.cancer.gov (3)](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
+      "text": "Siguen siendo necesarios la delimitación y prescripción médicas, controles de física, posicionamiento seguro y garantía de calidad. Accuray presenta ClearRT y VOLO Ultra como opciones disponibles. Un catálogo no demuestra cuáles se instalaron o utilizaron con cada paciente marroquí. Tampoco deben atribuirse automáticamente todas las funciones de seguimiento en tiempo real o adaptación descritas para otros equipos. [Accuray · Características del sistema Helix](https://www.accuray.com/helix/) [NCI · Radioterapia externa](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
     },
     {
       "type": "heading",
@@ -72,11 +72,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Accuray anuncia tiempos de haz activo de apenas dos minutos. Eso mide únicamente la emisión de radiación terapéutica. La cita incluye posicionamiento, imágenes y comprobaciones de alineación y seguridad. Su duración depende del plan y del proceso. Es una afirmación de rendimiento del fabricante, no una medición publicada de cada primera sesión ni de todo el tratamiento oncológico. [Accuray · Características del sistema Helix](https://www.accuray.com/helix/) [Fuente · www.cancer.gov (3)](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
+      "text": "Accuray anuncia tiempos de haz activo de apenas dos minutos. Eso mide únicamente la emisión de radiación terapéutica. La cita incluye posicionamiento, imágenes y comprobaciones de alineación y seguridad. Su duración depende del plan y del proceso. Es una afirmación de rendimiento del fabricante, no una medición publicada de cada primera sesión ni de todo el tratamiento oncológico. [Accuray · Características del sistema Helix](https://www.accuray.com/helix/) [NCI · Radioterapia externa](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam)"
     },
     {
       "type": "paragraph",
-      "text": "La radioterapia puede dividirse en fracciones, es decir, sesiones prescritas por separado. Su número depende del cáncer, estadio, objetivo y tratamientos asociados. Reducir el tiempo de emisión no implica automáticamente menos visitas, menor dosis total ni mayor probabilidad de curación: son decisiones y resultados diferentes. [Fuente · www.cancer.gov (11)](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy)"
+      "text": "La radioterapia puede dividirse en fracciones, es decir, sesiones prescritas por separado. Su número depende del cáncer, estadio, objetivo y tratamientos asociados. Reducir el tiempo de emisión no implica automáticamente menos visitas, menor dosis total ni mayor probabilidad de curación: son decisiones y resultados diferentes. [NCI · Introducción a la radioterapia](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy)"
     },
     {
       "type": "heading",
@@ -84,11 +84,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La tabla utiliza las fichas GLOBOCAN 2024 de la IARC, versión de septiembre de 2026, verificadas el 7 de diciembre. Son estimaciones de 2024 para ambos sexos y todas las edades, incluido el cáncer cutáneo no melanoma. África significa el continente, no la Región de África de la OMS. No son recuentos de 2026 ni miden el efecto de un equipo introducido después. [Fuente · gco.iarc.who.int (5)](https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf) [Fuente · gco.iarc.who.int (6)](https://gco.iarc.who.int/media/globocan/factsheets/populations/903-africa-fact-sheet.pdf) [Fuente · gco.iarc.who.int (7)](https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf)"
+      "text": "La tabla utiliza las fichas GLOBOCAN 2024 de la IARC, versión de septiembre de 2026, verificadas el 7 de diciembre. Son estimaciones de 2024 para ambos sexos y todas las edades, incluido el cáncer cutáneo no melanoma. África significa el continente, no la Región de África de la OMS. No son recuentos de 2026 ni miden el efecto de un equipo introducido después. [GLOBOCAN 2024 · Marruecos, versión de septiembre de 2026](https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf) [GLOBOCAN 2024 · África, versión de septiembre de 2026](https://gco.iarc.who.int/media/globocan/factsheets/populations/903-africa-fact-sheet.pdf) [GLOBOCAN 2024 · Mundo, versión de septiembre de 2026](https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf)"
     },
     {
       "type": "paragraph",
-      "text": "La ficha marroquí aplica tasas de registros subnacionales a la población y modeliza la mortalidad; no enumera cada caso. El comunicado de la OMS de febrero de 2024 describía estimaciones mundiales de 2022, unos 20 millones de casos y 9,7 millones de muertes. Deben conservarse año, cobertura y revisiones metodológicas, sin interpretar diferencias entre ediciones como una tendencia simple del riesgo. [Fuente · gco.iarc.who.int (5)](https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf) [OMS, estimaciones mundiales del cáncer en 2022](https://www.who.int/news/item/01-02-2024-global-cancer-burden-growing--amidst-mounting-need-for-services)"
+      "text": "La ficha marroquí aplica tasas de registros subnacionales a la población y modeliza la mortalidad; no enumera cada caso. El comunicado de la OMS de febrero de 2024 describía estimaciones mundiales de 2022, unos 20 millones de casos y 9,7 millones de muertes. Deben conservarse año, cobertura y revisiones metodológicas, sin interpretar diferencias entre ediciones como una tendencia simple del riesgo. [GLOBOCAN 2024 · Marruecos, versión de septiembre de 2026](https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf) [OMS, estimaciones mundiales del cáncer en 2022](https://www.who.int/news/item/01-02-2024-global-cancer-burden-growing--amidst-mounting-need-for-services)"
     },
     {
       "type": "table",
@@ -123,7 +123,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La guía por imágenes y la conformación de dosis buscan proteger tejido sano al tratar el objetivo. Un proceso eficiente puede reducir el tiempo inmóvil. Aun así, la radioterapia puede causar fatiga, reacciones cutáneas y efectos agudos o tardíos según la zona. Los beneficios dependen del diagnóstico y del plan. Helix forma parte de una atención que también puede incluir cirugía, fármacos y apoyo. [Cancer Research UK · Radioterapia guiada por imágenes](https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt) [Fuente · www.cancer.gov (11)](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy)"
+      "text": "La guía por imágenes y la conformación de dosis buscan proteger tejido sano al tratar el objetivo. Un proceso eficiente puede reducir el tiempo inmóvil. Aun así, la radioterapia puede causar fatiga, reacciones cutáneas y efectos agudos o tardíos según la zona. Los beneficios dependen del diagnóstico y del plan. Helix forma parte de una atención que también puede incluir cirugía, fármacos y apoyo. [Cancer Research UK · Radioterapia guiada por imágenes](https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt) [NCI · Introducción a la radioterapia](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy)"
     },
     {
       "type": "paragraph",
@@ -152,7 +152,7 @@
       "url": "https://www.accuray.com/helix/"
     },
     {
-      "label": "Referencia en inglés · US National Cancer Institute: external beam radiation therapy",
+      "label": "NCI · Radioterapia externa",
       "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam"
     },
     {
@@ -160,15 +160,15 @@
       "url": "https://www.cancerresearchuk.org/about-cancer/treatment/radiotherapy/external/types/image-guided-radiotherapy-igrt"
     },
     {
-      "label": "Referencia en inglés · IARC: Morocco, GLOBOCAN 2024, September 2026 version",
+      "label": "GLOBOCAN 2024 · Marruecos, versión de septiembre de 2026",
       "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/504-morocco-fact-sheet.pdf"
     },
     {
-      "label": "Referencia en inglés · IARC: Africa, GLOBOCAN 2024, September 2026 version",
+      "label": "GLOBOCAN 2024 · África, versión de septiembre de 2026",
       "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/903-africa-fact-sheet.pdf"
     },
     {
-      "label": "Referencia en inglés · IARC: World, GLOBOCAN 2024, September 2026 version",
+      "label": "GLOBOCAN 2024 · Mundo, versión de septiembre de 2026",
       "url": "https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf"
     },
     {
@@ -184,7 +184,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/16790916/"
     },
     {
-      "label": "Referencia en inglés · US National Cancer Institute: radiation therapy, benefits and risks",
+      "label": "NCI · Introducción a la radioterapia",
       "url": "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy"
     }
   ],

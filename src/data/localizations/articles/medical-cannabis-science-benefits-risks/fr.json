@@ -27,7 +27,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-10-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/medical-cannabis-hero.png",
     "alt": "Illustration éditoriale par IA d’un laboratoire avec du cannabis, des flacons et du matériel ; étiquettes et schémas ne sont pas des conseils médicaux."
@@ -39,7 +39,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le cannabis médical désigne un ensemble de produits à base de cannabis ou de cannabinoïdes utilisés contre des symptômes ou des maladies. Ce n’est pas un médicament unique. Les conclusions les plus solides concernent des préparations et des indications précises : les résultats obtenus avec une molécule purifiée ne valident pas automatiquement une fleur, un aliment ou un autre extrait. La question est donc de savoir quel produit aide quel patient, par rapport à quoi, et au prix de quels effets indésirables. [NCCIH](https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know)"
+      "text": "Le cannabis médical désigne un ensemble de produits à base de cannabis ou de cannabinoïdes utilisés contre des symptômes ou des maladies. Ce n’est pas un médicament unique. Les conclusions les plus solides concernent des préparations et des indications précises : les résultats obtenus avec une molécule purifiée ne valident pas automatiquement une fleur, un aliment ou un autre extrait. La question est donc de savoir quel produit aide quel patient, par rapport à quoi, et au prix de quels effets indésirables. [NCCIH · Cannabis et cannabinoïdes](https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know)"
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’usage médicinal du cannabis traverse l’histoire de différentes sociétés. En 1839, William Brooke O’Shaughnessy contribue à l’introduire dans la médecine occidentale après avoir travaillé en Inde. Cette histoire mérite attention sans devenir une preuve d’efficacité : l’expérience traditionnelle ne détermine ni la composition, ni le traitement optimal, ni la sécurité à long terme d’une préparation actuelle. Le National Cancer Institute retrace cette histoire médicale et les restrictions ultérieures qui ont marqué la recherche. [National Cancer Institute](https://www.cancer.gov/about-cancer/treatment/cam/hp/cannabis-pdq)"
+      "text": "L’usage médicinal du cannabis traverse l’histoire de différentes sociétés. En 1839, William Brooke O’Shaughnessy contribue à l’introduire dans la médecine occidentale après avoir travaillé en Inde. Cette histoire mérite attention sans devenir une preuve d’efficacité : l’expérience traditionnelle ne détermine ni la composition, ni le traitement optimal, ni la sécurité à long terme d’une préparation actuelle. Le National Cancer Institute retrace cette histoire médicale et les restrictions ultérieures qui ont marqué la recherche. [NCI · Cannabis en cancérologie](https://www.cancer.gov/about-cancer/treatment/cam/hp/cannabis-pdq)"
     },
     {
       "type": "paragraph",
@@ -61,15 +61,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Le système endocannabinoïde comprend des récepteurs, des molécules produites par l’organisme, comme l’anandamide et le 2-arachidonoylglycérol, ainsi que les enzymes qui les fabriquent et les dégradent. Les récepteurs CB1 et CB2 participent à un réseau impliqué dans les fonctions nerveuses et immunitaires. Ce système n’attend pas l’arrivée du cannabis : le corps possède déjà ses propres messagers chimiques. [Nature Reviews Neurology, 2020](https://www.nature.com/articles/s41582-019-0284-z)"
+      "text": "Le système endocannabinoïde comprend des récepteurs, des molécules produites par l’organisme, comme l’anandamide et le 2-arachidonoylglycérol, ainsi que les enzymes qui les fabriquent et les dégradent. Les récepteurs CB1 et CB2 participent à un réseau impliqué dans les fonctions nerveuses et immunitaires. Ce système n’attend pas l’arrivée du cannabis : le corps possède déjà ses propres messagers chimiques. [Nature Reviews Neurology · Article de 2020](https://www.nature.com/articles/s41582-019-0284-z)"
     },
     {
       "type": "paragraph",
-      "text": "Le THC, ou delta-9-tétrahydrocannabinol, agit sur les récepteurs cannabinoïdes et provoque l’intoxication caractéristique. Le CBD, ou cannabidiol, possède une pharmacologie différente et ne produit pas cet effet euphorisant typique. Dire qu’il n’est pas intoxicant est plus juste que de laisser entendre qu’il serait biologiquement inactif. Effets recherchés et effets indésirables relèvent de la chimie, pas de l’apparence naturelle du produit. [NCCIH](https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know)"
+      "text": "Le THC, ou delta-9-tétrahydrocannabinol, agit sur les récepteurs cannabinoïdes et provoque l’intoxication caractéristique. Le CBD, ou cannabidiol, possède une pharmacologie différente et ne produit pas cet effet euphorisant typique. Dire qu’il n’est pas intoxicant est plus juste que de laisser entendre qu’il serait biologiquement inactif. Effets recherchés et effets indésirables relèvent de la chimie, pas de l’apparence naturelle du produit. [NCCIH · Cannabis et cannabinoïdes](https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know)"
     },
     {
       "type": "paragraph",
-      "text": "Les récepteurs expliquent pourquoi une substance pourrait agir ; ils ne prouvent pas son efficacité clinique. Un système impliqué dans la douleur, la mémoire et le stress peut offrir des cibles thérapeutiques tout en produisant des effets ailleurs. La recherche cherche donc à dissocier les actions utiles de l’altération des capacités. Un mécanisme plausible ouvre l’enquête, il ne la clôt pas. [Nature Reviews Neurology, 2020](https://www.nature.com/articles/s41582-019-0284-z)"
+      "text": "Les récepteurs expliquent pourquoi une substance pourrait agir ; ils ne prouvent pas son efficacité clinique. Un système impliqué dans la douleur, la mémoire et le stress peut offrir des cibles thérapeutiques tout en produisant des effets ailleurs. La recherche cherche donc à dissocier les actions utiles de l’altération des capacités. Un mécanisme plausible ouvre l’enquête, il ne la clôt pas. [Nature Reviews Neurology · Article de 2020](https://www.nature.com/articles/s41582-019-0284-z)"
     },
     {
       "type": "heading",
@@ -86,7 +86,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Aux États-Unis, Epidiolex, médicament au cannabidiol autorisé par la FDA, traite les crises associées aux syndromes de Lennox-Gastaut et de Dravet, ainsi qu’à la sclérose tubéreuse de Bourneville, à partir d’un an. Sa notice prévoit une surveillance hépatique et signale des interactions. L’autorisation concerne ce médicament et ses indications, pas tous les produits contenant du CBD. [FDA: Epidiolex, 2025](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210365s023lbl.pdf)"
+      "text": "Aux États-Unis, Epidiolex, médicament au cannabidiol autorisé par la FDA, traite les crises associées aux syndromes de Lennox-Gastaut et de Dravet, ainsi qu’à la sclérose tubéreuse de Bourneville, à partir d’un an. Sa notice prévoit une surveillance hépatique et signale des interactions. L’autorisation concerne ce médicament et ses indications, pas tous les produits contenant du CBD. [FDA · Notice d’Epidiolex de 2025](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210365s023lbl.pdf)"
     },
     {
       "type": "heading",
@@ -108,11 +108,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Les médicaments cannabinoïdes peuvent avoir une place lorsque les nausées et vomissements persistent malgré les soins habituels. Une grande partie des anciens essais précède les associations antiémétiques actuelles : elle ne démontre donc pas leur supériorité sur toutes les options modernes. Soulager un effet secondaire du traitement constitue un résultat précieux, mais ce n’est pas traiter le cancer lui-même. [National Cancer Institute](https://www.cancer.gov/about-cancer/treatment/cam/hp/cannabis-pdq)"
+      "text": "Les médicaments cannabinoïdes peuvent avoir une place lorsque les nausées et vomissements persistent malgré les soins habituels. Une grande partie des anciens essais précède les associations antiémétiques actuelles : elle ne démontre donc pas leur supériorité sur toutes les options modernes. Soulager un effet secondaire du traitement constitue un résultat précieux, mais ce n’est pas traiter le cancer lui-même. [NCI · Cannabis en cancérologie](https://www.cancer.gov/about-cancer/treatment/cam/hp/cannabis-pdq)"
     },
     {
       "type": "paragraph",
-      "text": "Le cannabis n’est pas un traitement curatif démontré du cancer. Des observations sur des cellules ou des animaux ne prouvent pas qu’un produit prolonge la survie humaine. Les recommandations de l’ASCO publiées en 2024 déconseillent son emploi, ou celui de cannabinoïdes, comme traitement dirigé contre le cancer hors essai clinique. Remplacer des soins efficaces par une huile vantée en ligne peut faire perdre un temps irrécupérable. [ASCO, 2024](https://ascopubs.org/doi/10.1200/JCO.23.02596)"
+      "text": "Le cannabis n’est pas un traitement curatif démontré du cancer. Des observations sur des cellules ou des animaux ne prouvent pas qu’un produit prolonge la survie humaine. Les recommandations de l’ASCO publiées en 2024 déconseillent son emploi, ou celui de cannabinoïdes, comme traitement dirigé contre le cancer hors essai clinique. Remplacer des soins efficaces par une huile vantée en ligne peut faire perdre un temps irrécupérable. [ASCO · Recommandations de 2024](https://ascopubs.org/doi/10.1200/JCO.23.02596)"
     },
     {
       "type": "heading",
@@ -121,15 +121,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Pour la sclérose en plaques, une revue Cochrane de 2022 conclut que le nabiximols améliore probablement à court terme la spasticité évaluée par les patients. Cette préparation standardisée de THC et de CBD n’équivaut pas à n’importe quel produit cannabique. Les données sont moins certaines pour la douleur neuropathique chronique dans cette maladie, et les effets indésirables neurologiques ou psychiatriques restent importants. Soulager un symptôme ne signifie pas inverser la maladie. [Cochrane, 2022](https://www.cochrane.org/evidence/CD013444_cannabis-and-cannabinoids-people-multiple-sclerosis)"
+      "text": "Pour la sclérose en plaques, une revue Cochrane de 2022 conclut que le nabiximols améliore probablement à court terme la spasticité évaluée par les patients. Cette préparation standardisée de THC et de CBD n’équivaut pas à n’importe quel produit cannabique. Les données sont moins certaines pour la douleur neuropathique chronique dans cette maladie, et les effets indésirables neurologiques ou psychiatriques restent importants. Soulager un symptôme ne signifie pas inverser la maladie. [Cochrane · Cannabinoïdes et sclérose en plaques](https://www.cochrane.org/evidence/CD013444_cannabis-and-cannabinoids-people-multiple-sclerosis)"
     },
     {
       "type": "paragraph",
-      "text": "Les résultats sur la douleur dépendent eux aussi de la formulation. La revue systématique de l’AHRQ de 2025 observe de faibles améliorations, surtout pour les douleurs neuropathiques, avec certaines préparations contenant du THC pendant un à six mois. Vertiges, sédation et nausées augmentent parallèlement. Le niveau de preuve est faible à modéré. Un bénéfice moyen modeste peut compter pour une personne sans garantir un résultat à tous les patients souffrant de lombalgie, d’arthrite ou de fibromyalgie. [AHRQ, 2025](https://www.ncbi.nlm.nih.gov/books/NBK618045/)"
+      "text": "Les résultats sur la douleur dépendent eux aussi de la formulation. La revue systématique de l’AHRQ de 2025 observe de faibles améliorations, surtout pour les douleurs neuropathiques, avec certaines préparations contenant du THC pendant un à six mois. Vertiges, sédation et nausées augmentent parallèlement. Le niveau de preuve est faible à modéré. Un bénéfice moyen modeste peut compter pour une personne sans garantir un résultat à tous les patients souffrant de lombalgie, d’arthrite ou de fibromyalgie. [AHRQ · Synthèse de 2025](https://www.ncbi.nlm.nih.gov/books/NBK618045/)"
     },
     {
       "type": "paragraph",
-      "text": "Cette revue rappelle aussi la distance entre quelques mois d’essai et plusieurs années de traitement. Les résultats à long terme et les comparaisons entre produits restent incomplets. La discussion doit porter sur le fonctionnement quotidien et les effets indésirables : peut-on mieux bouger, travailler ou dormir sans altération excessive des capacités ? La popularité d’un produit ne répond pas à cette question individuelle. [AHRQ, 2025](https://www.ncbi.nlm.nih.gov/books/NBK618045/)"
+      "text": "Cette revue rappelle aussi la distance entre quelques mois d’essai et plusieurs années de traitement. Les résultats à long terme et les comparaisons entre produits restent incomplets. La discussion doit porter sur le fonctionnement quotidien et les effets indésirables : peut-on mieux bouger, travailler ou dormir sans altération excessive des capacités ? La popularité d’un produit ne répond pas à cette question individuelle. [AHRQ · Synthèse de 2025](https://www.ncbi.nlm.nih.gov/books/NBK618045/)"
     },
     {
       "type": "heading",
@@ -172,11 +172,11 @@
     },
     {
       "type": "paragraph",
-      "text": "En 2020, la Commission des stupéfiants des Nations unies a retiré le cannabis et sa résine du Tableau IV de la convention de 1961, reconnaissant leur potentiel thérapeutique tout en maintenant le contrôle international au Tableau I. L’OMS explique qu’il s’agissait d’une décision de classement. Elle n’autorisait pas chaque traitement et n’imposait pas une légalisation récréative mondiale. [WHO, 2020](https://www.who.int/news/item/04-12-2020-un-commission-on-narcotic-drugs-reclassifies-cannabis-to-recognize-its-therapeutic-uses)"
+      "text": "En 2020, la Commission des stupéfiants des Nations unies a retiré le cannabis et sa résine du Tableau IV de la convention de 1961, reconnaissant leur potentiel thérapeutique tout en maintenant le contrôle international au Tableau I. L’OMS explique qu’il s’agissait d’une décision de classement. Elle n’autorisait pas chaque traitement et n’imposait pas une légalisation récréative mondiale. [OMS · Reclassement du cannabis en 2020](https://www.who.int/news/item/04-12-2020-un-commission-on-narcotic-drugs-reclassifies-cannabis-to-recognize-its-therapeutic-uses)"
     },
     {
       "type": "paragraph",
-      "text": "Les systèmes nationaux restent différents. Le Canada conserve une voie d’accès médical fondée sur une autorisation professionnelle, parallèlement à son cadre général du cannabis. En Angleterre, le NHS décrit un accès sur ordonnance limité à certaines situations. Dire que le cannabis est légal ne suffit donc pas : produit, indication, prescripteur, remboursement et pays comptent. Les voyageurs doivent vérifier les règles de destination sans supposer qu’une autorisation nationale les accompagne partout. [Health Canada](https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/medical-use-cannabis.html) [NHS](https://www.nhs.uk/medicines/medical-cannabis/)"
+      "text": "Les systèmes nationaux restent différents. Le Canada conserve une voie d’accès médical fondée sur une autorisation professionnelle, parallèlement à son cadre général du cannabis. En Angleterre, le NHS décrit un accès sur ordonnance limité à certaines situations. Dire que le cannabis est légal ne suffit donc pas : produit, indication, prescripteur, remboursement et pays comptent. Les voyageurs doivent vérifier les règles de destination sans supposer qu’une autorisation nationale les accompagne partout. [Santé Canada · Cannabis à des fins médicales](https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/medical-use-cannabis.html) [NHS · Cannabis médical au Royaume-Uni](https://www.nhs.uk/medicines/medical-cannabis/)"
     },
     {
       "type": "heading",
@@ -185,11 +185,11 @@
     },
     {
       "type": "paragraph",
-      "text": "La loi marocaine 13-21 a établi un cadre pour les usages licites du cannabis. L’ANRAC supervise les activités à finalité médicale, pharmaceutique et industrielle, notamment les autorisations et la traçabilité de la filière. Ce dispositif réglementé ne doit être confondu ni avec une autorisation générale de consommation récréative, ni avec la preuve que chaque produit issu de la filière constitue un médicament efficace. [ANRAC: 13-21](https://www.anrac.gov.ma/fr/loi1321/) [ANRAC](https://www.anrac.gov.ma/fr/)"
+      "text": "La loi marocaine 13-21 a établi un cadre pour les usages licites du cannabis. L’ANRAC supervise les activités à finalité médicale, pharmaceutique et industrielle, notamment les autorisations et la traçabilité de la filière. Ce dispositif réglementé ne doit être confondu ni avec une autorisation générale de consommation récréative, ni avec la preuve que chaque produit issu de la filière constitue un médicament efficace. [ANRAC · Loi marocaine 13-21](https://www.anrac.gov.ma/fr/loi1321/) [ANRAC · Site de l’agence marocaine](https://www.anrac.gov.ma/fr/)"
     },
     {
       "type": "paragraph",
-      "text": "Parmi les évolutions vérifiées de 2026, l’ANRAC documente un colloque scientifique du 29 janvier consacré aux applications cliniques du CBD et à ses perspectives thérapeutiques au Maroc, ainsi qu’une journée scientifique sur le cannabis thérapeutique à Casablanca le 6 juin. Ces documents attestent une mobilisation scientifique et professionnelle. Ils ne prouvent pas, à eux seuls, une nouvelle autorisation de médicament, l’achèvement d’un essai clinique ou une amélioration de la santé des patients. [ANRAC, 29/01/2026](https://www.anrac.gov.ma/fr/2026/01/29/phototheque-colloque-scientifique-le-cannabidiol-cbd-applications-cliniques-et-perspectives-therapeutiques-au-maroc-2/) [ANRAC, 06/06/2026](https://www.anrac.gov.ma/fr/2026/06/06/premiere-journee-scientifique-sur-lusage-therapeutique-du-cannabis-a-casablanca/)"
+      "text": "Parmi les évolutions vérifiées de 2026, l’ANRAC documente un colloque scientifique du 29 janvier consacré aux applications cliniques du CBD et à ses perspectives thérapeutiques au Maroc, ainsi qu’une journée scientifique sur le cannabis thérapeutique à Casablanca le 6 juin. Ces documents attestent une mobilisation scientifique et professionnelle. Ils ne prouvent pas, à eux seuls, une nouvelle autorisation de médicament, l’achèvement d’un essai clinique ou une amélioration de la santé des patients. [ANRAC · Colloque sur le CBD du 29 janvier 2026](https://www.anrac.gov.ma/fr/2026/01/29/phototheque-colloque-scientifique-le-cannabidiol-cbd-applications-cliniques-et-perspectives-therapeutiques-au-maroc-2/) [ANRAC · Journée scientifique du 6 juin 2026](https://www.anrac.gov.ma/fr/2026/06/06/premiere-journee-scientifique-sur-lusage-therapeutique-du-cannabis-a-casablanca/)"
     },
     {
       "type": "paragraph",
@@ -202,11 +202,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le développement clinique exige une formulation reproductible, un comparateur pertinent et des résultats qui comptent pour les patients. Un suivi prolongé doit préciser la persistance des bénéfices et les risques. Les essais rencontrent aussi un problème d’aveugle : des effets intoxicants reconnaissables peuvent révéler aux participants leur groupe et influencer les évaluations subjectives. L’enregistrement d’un essai ou une étude précoce ne valent pas succès thérapeutique. [National Academies, 2017](https://www.ncbi.nlm.nih.gov/books/NBK425757/)"
+      "text": "Le développement clinique exige une formulation reproductible, un comparateur pertinent et des résultats qui comptent pour les patients. Un suivi prolongé doit préciser la persistance des bénéfices et les risques. Les essais rencontrent aussi un problème d’aveugle : des effets intoxicants reconnaissables peuvent révéler aux participants leur groupe et influencer les évaluations subjectives. L’enregistrement d’un essai ou une étude précoce ne valent pas succès thérapeutique. [National Academies · Rapport de 2017](https://www.ncbi.nlm.nih.gov/books/NBK425757/)"
     },
     {
       "type": "paragraph",
-      "text": "L’étude d’autres cannabinoïdes, au-delà du THC et du CBD, et la modulation de la signalisation propre à l’organisme ouvrent de véritables pistes. Elles suscitent aussi des promesses prématurées. Un avenir utile offrirait des médicaments mieux définis et des choix plus fiables, plutôt qu’une liste croissante de maladies accolée à une feuille. Un extrait végétal doit répondre à la même exigence scientifique qu’une molécule de laboratoire. [Nature Reviews Neurology, 2020](https://www.nature.com/articles/s41582-019-0284-z)"
+      "text": "L’étude d’autres cannabinoïdes, au-delà du THC et du CBD, et la modulation de la signalisation propre à l’organisme ouvrent de véritables pistes. Elles suscitent aussi des promesses prématurées. Un avenir utile offrirait des médicaments mieux définis et des choix plus fiables, plutôt qu’une liste croissante de maladies accolée à une feuille. Un extrait végétal doit répondre à la même exigence scientifique qu’une molécule de laboratoire. [Nature Reviews Neurology · Article de 2020](https://www.nature.com/articles/s41582-019-0284-z)"
     },
     {
       "type": "heading",
@@ -224,15 +224,15 @@
   ],
   "sources": [
     {
-      "label": "NCCIH",
+      "label": "NCCIH · Cannabis et cannabinoïdes",
       "url": "https://www.nccih.nih.gov/health/cannabis-marijuana-and-cannabinoids-what-you-need-to-know"
     },
     {
-      "label": "National Cancer Institute",
+      "label": "NCI · Cannabis en cancérologie",
       "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/cannabis-pdq"
     },
     {
-      "label": "Nature Reviews Neurology, 2020",
+      "label": "Nature Reviews Neurology · Article de 2020",
       "url": "https://www.nature.com/articles/s41582-019-0284-z"
     },
     {
@@ -240,75 +240,75 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/28538134/"
     },
     {
-      "label": "FDA: Epidiolex, 2025",
+      "label": "FDA · Notice d’Epidiolex de 2025",
       "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/210365s023lbl.pdf"
     },
     {
-      "label": "Référence en anglais · FDA, regulation of cannabis and CBD products",
+      "label": "FDA · Réglementation du cannabis et du CBD",
       "url": "https://www.fda.gov/news-events/public-health-focus/fda-regulation-cannabis-and-cannabis-derived-products-including-cannabidiol-cbd"
     },
     {
-      "label": "ASCO, 2024",
+      "label": "ASCO · Recommandations de 2024",
       "url": "https://ascopubs.org/doi/10.1200/JCO.23.02596"
     },
     {
-      "label": "Cochrane, 2022",
+      "label": "Cochrane · Cannabinoïdes et sclérose en plaques",
       "url": "https://www.cochrane.org/evidence/CD013444_cannabis-and-cannabinoids-people-multiple-sclerosis"
     },
     {
-      "label": "AHRQ, 2025",
+      "label": "AHRQ · Synthèse de 2025",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK618045/"
     },
     {
-      "label": "Référence en anglais · CDC, cannabis questions and answers",
+      "label": "CDC · Questions sur le cannabis",
       "url": "https://www.cdc.gov/cannabis/faq/"
     },
     {
-      "label": "Référence en anglais · CDC, cannabis and mental health",
+      "label": "CDC · Cannabis et santé mentale",
       "url": "https://www.cdc.gov/cannabis/health-effects/mental-health.html"
     },
     {
-      "label": "Référence en anglais · FDA, cannabis during pregnancy and breastfeeding",
+      "label": "FDA · Grossesse et allaitement",
       "url": "https://www.fda.gov/consumers/consumer-updates/what-you-should-know-about-using-cannabis-including-cbd-when-pregnant-or-breastfeeding"
     },
     {
-      "label": "Référence en anglais · FDA, cannabis products and safety evidence",
+      "label": "FDA · Données sur la sécurité des produits",
       "url": "https://www.fda.gov/consumers/consumer-updates/what-you-need-know-and-what-were-working-find-out-about-products-containing-cannabis-or-cannabis"
     },
     {
-      "label": "Référence en anglais · CDC, cannabis and driving",
+      "label": "CDC · Cannabis et conduite",
       "url": "https://www.cdc.gov/cannabis/health-effects/driving.html"
     },
     {
-      "label": "WHO, 2020",
+      "label": "OMS · Reclassement du cannabis en 2020",
       "url": "https://www.who.int/news/item/04-12-2020-un-commission-on-narcotic-drugs-reclassifies-cannabis-to-recognize-its-therapeutic-uses"
     },
     {
-      "label": "Health Canada",
+      "label": "Santé Canada · Cannabis à des fins médicales",
       "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis/medical-use-cannabis.html"
     },
     {
-      "label": "NHS",
+      "label": "NHS · Cannabis médical au Royaume-Uni",
       "url": "https://www.nhs.uk/medicines/medical-cannabis/"
     },
     {
-      "label": "ANRAC: 13-21",
+      "label": "ANRAC · Loi marocaine 13-21",
       "url": "https://www.anrac.gov.ma/fr/loi1321/"
     },
     {
-      "label": "ANRAC",
+      "label": "ANRAC · Site de l’agence marocaine",
       "url": "https://www.anrac.gov.ma/fr/"
     },
     {
-      "label": "ANRAC, 29/01/2026",
+      "label": "ANRAC · Colloque sur le CBD du 29 janvier 2026",
       "url": "https://www.anrac.gov.ma/fr/2026/01/29/phototheque-colloque-scientifique-le-cannabidiol-cbd-applications-cliniques-et-perspectives-therapeutiques-au-maroc-2/"
     },
     {
-      "label": "ANRAC, 06/06/2026",
+      "label": "ANRAC · Journée scientifique du 6 juin 2026",
       "url": "https://www.anrac.gov.ma/fr/2026/06/06/premiere-journee-scientifique-sur-lusage-therapeutique-du-cannabis-a-casablanca/"
     },
     {
-      "label": "National Academies, 2017",
+      "label": "National Academies · Rapport de 2017",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK425757/"
     }
   ],

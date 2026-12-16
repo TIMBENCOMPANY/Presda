@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-05",
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/android-google-mobile-platform-history-editorial.jpg",
     "alt": "Ilustración editorial conceptual de una mascota verde de estilo Android junto a un teléfono de modelo no identificado.",
@@ -92,7 +92,7 @@
       "url": "https://googleblog.blogspot.com/2008/09/first-android-powered-phone.html"
     },
     {
-      "label": "Referencia en inglés · Open Handset Alliance: source-code release, October 2008",
+      "label": "Open Handset Alliance · Publicación del código fuente",
       "url": "https://www.openhandsetalliance.com/press_102108.html"
     }
   ],
