@@ -25,7 +25,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-19",
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/gta-vi-launch-november-19-2026-13-years.jpg",
     "alt": "Illustration éditoriale fournie sur le thème de GTA VI, avec deux personnages fictifs près d’une voiture dans une ville côtière aux néons",
@@ -142,7 +142,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Cette portée culturelle ne permet pas d’inventer les ventes du premier jour. Prévisions, exemplaires livrés aux distributeurs, achats des joueurs et chiffre d’affaires sont des mesures différentes. Cet article n’attribue aucun record avant un résultat daté et identifiable. L’ampleur de l’attention doit rester distincte des ventes vérifiées."
+      "text": "Le 20 novembre, Take-Two a estimé à 3,79 milliards de dollars américains les ventes au détail de GTA VI dans le monde à la fin du 19 novembre, jour de sa sortie. Ce chiffre mesure les dépenses des acheteurs. Pour en déduire le nombre d’exemplaires vendus, il faudrait connaître la répartition des ventes par prix. La part qui revient à Take-Two après la rémunération des distributeurs reste inconnue. [Take-Two, estimation des ventes du 20 novembre](https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records)"
     },
     {
       "type": "paragraph",
@@ -187,6 +187,10 @@
   ],
   "sources": [
     {
+      "label": "Take-Two, estimation des ventes du 20 novembre",
+      "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+    },
+    {
       "label": "Référence en anglais · Rockstar Games: official GTA VI site and release date",
       "url": "https://www.rockstargames.com/VI"
     },
@@ -226,7 +230,7 @@
     },
     {
       "question": "Quelles plateformes de lancement sont confirmées ?",
-      "answer": "PlayStation 5 et Xbox Series X"
+      "answer": "PlayStation 5, Xbox Series X et Xbox Series S."
     },
     {
       "question": "Une date PC est-elle confirmée ici ?",

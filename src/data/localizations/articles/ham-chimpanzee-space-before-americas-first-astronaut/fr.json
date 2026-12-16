@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Une pomme figure sur l’une des photographies les plus marquantes des débuts du programme spatial américain. Ham, encore installé dans son équipement de vol, la reçoit après son sauvetage dans l’Atlantique. L’image atteste sa survie. Elle ne révèle pas ce que le chimpanzé comprenait de la fusée, de l’océan ou des personnes qui l’entouraient. Cette distinction compte dans une histoire trop souvent racontée comme une simple aventure. [NASA : photographie du sauvetage](https://commons.wikimedia.org/wiki/File:Ham_receives_his_well_deserved_apple.jpg)"
+      "text": "Une pomme figure sur l’une des photographies les plus marquantes des débuts du programme spatial américain. Ham, encore installé dans son équipement de vol, la reçoit après son sauvetage dans l’Atlantique. L’image atteste sa survie. Elle ne révèle pas ce que le chimpanzé comprenait de la fusée, de l’océan ou des personnes qui l’entouraient. Cette distinction compte dans une histoire trop souvent racontée comme une simple aventure. [NASA - photographie du retour de Ham après son vol](https://commons.wikimedia.org/wiki/File:Ham_receives_his_well_deserved_apple.jpg)"
     },
     {
       "type": "paragraph",
@@ -170,7 +170,7 @@
   ],
   "sources": [
     {
-      "label": "NASA : photographie du sauvetage",
+      "label": "NASA - photographie du retour de Ham après son vol",
       "url": "https://commons.wikimedia.org/wiki/File:Ham_receives_his_well_deserved_apple.jpg"
     },
     {

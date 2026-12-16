@@ -21364,19 +21364,19 @@ export const articles: Article[] = [
     {
     id: "055",
     slug: "guinness-world-records-strangest-hardest-records",
-    title: "INSIDE GUINNESS WORLD RECORDS: THE STRANGEST, HARDEST AND MOST EXTREME RECORDS EVER",
-    seoTitle: "Guinness World Records: Strangest and Hardest Records",
+    title: "How Guinness World Records began and what counts as a record",
+    seoTitle: "How Guinness World Records began and what counts as a record",
     metaDescription:
       "Explore unusual Guinness World Records, how attempts are verified, what record holders receive and why Guinness does not pay prize money.",
     headlineHighlights: {
-      red: "GUINNESS WORLD RECORDS",
-      gold: "MOST EXTREME RECORDS"
+      red: "Guinness World Records",
+      gold: "what counts"
     },
     excerpt:
       "From extraordinary physical achievements to bizarre records that took decades to complete, Guinness World Records has documented human obsession for generations. But what does it really take to become a record holder - and do winners actually get paid?",
     category: "Lifestyle",
     date: "2026-09-11",
-    lastUpdated: "2026-09-11",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/guinness-world-records-strangest-hardest-records.png",
     coverAlt:

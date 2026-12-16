@@ -25,7 +25,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-19",
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/gta-vi-launch-november-19-2026-13-years.jpg",
     "alt": "Ilustración editorial facilitada inspirada en GTA VI, con dos personajes ficticios junto a un coche en una ciudad costera de neón",
@@ -142,7 +142,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Ese alcance cultural no justifica inventar ventas del primer día. Previsiones, unidades enviadas a distribuidores, compras de jugadores e ingresos son medidas distintas. Este artículo no atribuye récords antes de disponer de un resultado fechado y con fuente. La atención y las ventas verificadas deben permanecer separadas."
+      "text": "El 20 de noviembre, Take-Two estimó en 3.790 millones de dólares estadounidenses las ventas minoristas mundiales de GTA VI al cierre del 19 de noviembre, día del lanzamiento. La cifra refleja el gasto de los compradores. Para calcular cuántas copias se vendieron haría falta el desglose por precio. Tampoco se sabe cuánto recibió Take-Two una vez descontada la parte de los distribuidores. [Take-Two, estimación de ventas del 20 de noviembre](https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records)"
     },
     {
       "type": "paragraph",
@@ -187,6 +187,10 @@
   ],
   "sources": [
     {
+      "label": "Take-Two, estimación de ventas del 20 de noviembre",
+      "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+    },
+    {
       "label": "Referencia en inglés · Rockstar Games: official GTA VI site and release date",
       "url": "https://www.rockstargames.com/VI"
     },
@@ -226,7 +230,7 @@
     },
     {
       "question": "¿Qué plataformas iniciales están confirmadas?",
-      "answer": "PlayStation 5 y Xbox Series X"
+      "answer": "PlayStation 5, Xbox Series X y Xbox Series S."
     },
     {
       "question": "¿Se confirma aquí una fecha para PC?",

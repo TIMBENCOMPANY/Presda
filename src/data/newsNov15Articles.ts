@@ -5176,7 +5176,7 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "718",
     "slug": "global-oil-prices-demand-concerns-december-2026",
-    "title": "Global Oil Prices Fall as Economic and Supply Concerns Grow",
+    "title": "Oil prices on December 4 as Brent closed at $91.63 and WTI at $83.15",
     "seoTitle": "Oil Prices Fall: Brent, WTI and Demand Concerns Explained",
     "seoTitleAbsolute": true,
     "metaDescription": "Brent and WTI fell on December 4, 2026. Explore dated prices, contract months, US jobs data, inventories and the economic forces behind oil markets.",
@@ -5184,15 +5184,15 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-12-05",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/global-oil-prices-demand-concerns-december-2026.jpg",
     "coverAlt": "AI-assisted composite of oil pumpjacks and an illustrative declining chart",
     "headlineHighlights": {
-      "red": "Oil Prices",
-      "gold": "Economic"
+      "red": "Brent",
+      "gold": "WTI"
     },
     "tags": [
       "Oil Prices",
@@ -27183,7 +27183,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Lifestyle",
     "schemaType": "NewsArticle",
     "date": "2026-11-19",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -27219,7 +27219,7 @@ export const newsNov15Articles: Article[] = [
       "A PC launch date is not established by the sources used here. A search result, fan prediction or historical pattern from earlier Rockstar games is not an official platform announcement. Readers comparing systems can find broader context in PRESDA’s history of [the console wars](/articles/console-wars-playstation-xbox-nintendo/).",
       "## Why the long wait became a cultural event",
       "The interval between major releases allowed anticipation to grow across different generations of players. GTA’s fictional places, visual identity and music also make it legible to people who may never complete a mission. A major release can become a shared cultural reference through conversations, trailers and the images circulating around it.",
-      "That cultural reach does not justify inventing launch-day sales. Pre-release forecasts, copies shipped to retailers, purchases by players and revenue are separate measures. This article does not assign a record-breaking total before a dated, attributable result is available. The scale of attention and the scale of verified sales should remain distinct.",
+      "On November 20, Take-Two estimated worldwide retail sales of GTA VI at US$3.79 billion through the end of launch day, November 19. The estimate measures spending at retail. It cannot tell us how many copies sold without a breakdown by price, or how much Take-Two kept after retailers took their share. [Take-Two, November 20 sales estimate](https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records)",
       "PRESDA’s earlier feature on [GTA VI as a cultural phenomenon](/articles/gta6-trailer-culture-shift/) explores the expectation surrounding the game. The launch changes the basis of discussion: audiences can begin assessing an actual playable release, rather than treating every trailer detail as a promise about the finished experience.",
       "## The practical questions behind the spectacle",
       "Players need clear information about edition contents, the relevant store’s price, download requirements and account conditions. Those details can differ by region or change over time. A general news article should direct readers to official listings rather than turn an unverified screenshot of a price or installation size into a universal claim.",
@@ -27232,6 +27232,7 @@ export const newsNov15Articles: Article[] = [
       "For now, the central event is substantial enough: GTA VI has reached players after a gap of more than 13 years between numbered releases. Leonida is no longer only a place presented in promotional footage. The longer judgment, on the game’s quality and its lasting cultural influence, will be formed through play rather than anticipation."
     ],
     "references": [
+      {"name":"Take-Two, November 20 sales estimate","url":"https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"},
       {
         "name": "Rockstar Games: official GTA VI site and release date",
         "url": "https://www.rockstargames.com/VI"
@@ -27276,7 +27277,7 @@ export const newsNov15Articles: Article[] = [
       },
       {
         "question": "Which launch platforms are confirmed?",
-        "answer": "PlayStation 5 and Xbox Series X"
+        "answer": "PlayStation 5, Xbox Series X and Xbox Series S."
       },
       {
         "question": "Is a PC release date confirmed here?",

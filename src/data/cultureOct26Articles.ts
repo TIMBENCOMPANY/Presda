@@ -3,14 +3,14 @@ export const cultureOct26Articles: Article[] = [
   {
     "id": "336",
     "slug": "halloween-origins-history-spookiest-night",
-    "title": "Halloween: The Origins of the World's Spookiest Night",
+    "title": "Halloween and the origins of its costumes and customs",
     "seoTitle": "Halloween Origins: Samhain, Traditions and the 2026 Date",
     "metaDescription": "How Samhain, Christian calendars, migration and modern commerce shaped Halloween. Explore costumes, lanterns and the traditions behind October 31.",
     "excerpt": "How Samhain, Christian calendars, migration and modern commerce shaped Halloween. Explore costumes, lanterns and the traditions behind October 31.",
     "category": "Lifestyle",
     "schemaType": "Article",
     "date": "2026-10-26",
-    "lastUpdated": "2026-11-02",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "7 min read",
@@ -18,7 +18,7 @@ export const cultureOct26Articles: Article[] = [
     "coverAlt": "AI illustration of glowing Halloween pumpkins and candles outside a townhouse",
     "headlineHighlights": {
       "red": "Halloween",
-      "gold": "Spookiest Night"
+      "gold": "costumes"
     },
     "tags": [
       "Halloween",

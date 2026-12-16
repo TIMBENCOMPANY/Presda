@@ -92,22 +92,22 @@ export const historyBusinessNov08Articles: Article[] = [
   {
     "id": "414",
     "slug": "ghost-army-wwii-inflatable-tanks-deception",
-    "title": "THE GHOST ARMY: THE FAKE SOLDIERS WHO FOOLED THE NAZIS",
+    "title": "The Ghost Army and the real soldiers behind the wartime illusions",
     "seoTitle": "The Ghost Army: How WWII’s Battlefield Illusions Worked",
     "metaDescription": "Real soldiers, inflatable tanks and false radio traffic: how the Ghost Army misled German forces in World War II and earned belated recognition.",
     "excerpt": "Real soldiers, inflatable tanks and false radio traffic: how the Ghost Army misled German forces in World War II and earned belated recognition.",
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-08",
-    "lastUpdated": "2026-11-08",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/ghost-army-inflatable-tank-wwii-historical-reconstruction.jpg",
     "coverAlt": "Historical reconstruction of U.S. soldiers inflating a dummy tank beside sound equipment at a wooded camp.",
     "headlineHighlights": {
-      "red": "GHOST ARMY",
-      "gold": "FOOLED THE NAZIS"
+      "red": "Ghost Army",
+      "gold": "real soldiers"
     },
     "tags": [
       "Ghost Army",
