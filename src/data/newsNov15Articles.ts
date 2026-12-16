@@ -25411,22 +25411,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "540",
     "slug": "anthropic-record-ipo-employee-paper-wealth-2026",
-    "title": "ANTHROPIC’S RECORD IPO CREATES A PAPER-WEALTH WINDFALL FOR EMPLOYEES",
+    "title": "Anthropic’s IPO and What Employee Shares Are Worth on Paper",
     "seoTitle": "Anthropic’s IPO: record proceeds and employee paper wealth",
     "metaDescription": "Anthropic’s Nasdaq debut follows an $81.34 billion base offering. Examine estimated employee wealth, vesting, sale restrictions and the difference from cash.",
     "excerpt": "Anthropic’s Nasdaq debut follows an $81.34 billion base offering. Examine estimated employee wealth, vesting, sale restrictions and the difference from cash.",
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/anthropic-record-ipo-employee-paper-wealth-2026.jpg",
     "coverAlt": "Supplied editorial illustration of Anthropic and stock-market imagery; the NYSE building shown is not its actual Nasdaq listing venue",
     "headlineHighlights": {
-      "red": "ANTHROPIC’S RECORD IPO",
-      "gold": "PAPER-WEALTH WINDFALL"
+      "red": "Anthropic",
+      "gold": "Employee Shares"
     },
     "tags": [
       "ANTHROPIC’S RECORD IPO",

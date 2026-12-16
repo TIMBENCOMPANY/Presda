@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "تستهدف أبل عام 2027 لتقديم أول نظاراتها الذكية، وفقاً لمارك غورمان من بلومبرغ. وتشير التقارير إلى احتمال عرضها في مؤتمر المطورين ثم بدء بيعها قرب نهاية العام، بحسب تقدم العمل. وتتمحور الفكرة حول تنفيذ إجراءات في تطبيقات آيفون بصوت المستخدم عبر سيري، بينما يبقى الهاتف في جيبه. ولم تعلن أبل عن المنتج أو سعره أو موعد شحنه. [المصدر · www.bloomberg.com](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [المصدر · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
+      "text": "تستهدف أبل عام 2027 لتقديم أول نظاراتها الذكية، وفقاً لمارك غورمان من بلومبرغ. وتشير التقارير إلى احتمال عرضها في مؤتمر المطورين ثم بدء بيعها قرب نهاية العام، بحسب تقدم العمل. وتتمحور الفكرة حول تنفيذ إجراءات في تطبيقات آيفون بصوت المستخدم عبر سيري، بينما يبقى الهاتف في جيبه. ولم تعلن أبل عن المنتج أو سعره أو موعد شحنه. [بلومبرغ، نشرة باور أون عن خطط آبل](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [المصدر · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
     },
     {
       "type": "heading",
@@ -82,7 +82,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تشرح وثائق أبل أن إطار App Intents يتيح للمطورين توفير إجراءات التطبيقات وبياناتها لسيري وخدمات النظام الأخرى. فيمكن لتطبيق موسيقى مثلاً تعريف إجراء لتشغيل ألبوم، ويصبح في وسع سيري طلب ذلك الإجراء وتمرير اسم الألبوم المطلوب. وتفيد بلومبرغ بأن الجيل الأول سيعتمد على برامج آيفون القائمة من دون متجر تطبيقات خاص بالنظارات. [المصدر · developer.apple.com](https://developer.apple.com/documentation/appintents) [المصدر · www.bloomberg.com](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [المصدر · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
+      "text": "تشرح وثائق أبل أن إطار App Intents يتيح للمطورين توفير إجراءات التطبيقات وبياناتها لسيري وخدمات النظام الأخرى. فيمكن لتطبيق موسيقى مثلاً تعريف إجراء لتشغيل ألبوم، ويصبح في وسع سيري طلب ذلك الإجراء وتمرير اسم الألبوم المطلوب. وتفيد بلومبرغ بأن الجيل الأول سيعتمد على برامج آيفون القائمة من دون متجر تطبيقات خاص بالنظارات. [المصدر · developer.apple.com](https://developer.apple.com/documentation/appintents) [بلومبرغ، نشرة باور أون عن خطط آبل](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [المصدر · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
     },
     {
       "type": "subheading",
@@ -115,7 +115,7 @@
   ],
   "sources": [
     {
-      "label": "المصدر · www.bloomberg.com",
+      "label": "بلومبرغ، نشرة باور أون عن خطط آبل",
       "url": "https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan"
     },
     {

@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Apple vise 2027 pour ses premières lunettes connectées, selon Mark Gurman de Bloomberg. L’entreprise envisagerait de les montrer lors de sa conférence des développeurs et de les commercialiser vers la fin de l’année, selon l’avancement du projet. L’idée centrale serait de demander à Siri d’exécuter des actions dans des applications iPhone sans sortir le téléphone. Apple n’a annoncé ni produit, ni prix, ni date de mise en vente. [Source · www.bloomberg.com](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [Source · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
+      "text": "Apple vise 2027 pour ses premières lunettes connectées, selon Mark Gurman de Bloomberg. L’entreprise envisagerait de les montrer lors de sa conférence des développeurs et de les commercialiser vers la fin de l’année, selon l’avancement du projet. L’idée centrale serait de demander à Siri d’exécuter des actions dans des applications iPhone sans sortir le téléphone. Apple n’a annoncé ni produit, ni prix, ni date de mise en vente. [Bloomberg, lettre Power On sur les projets d’Apple](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [Source · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
     },
     {
       "type": "heading",
@@ -82,7 +82,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La documentation d’Apple présente App Intents comme un moyen pour les développeurs d’exposer les actions et les données de leurs applications à Siri et à d’autres fonctions du système. Un service musical peut déclarer une action qui lance un album. Siri sait alors quelle action appeler et quel album lui transmettre. D’après Bloomberg, les premières lunettes s’appuieraient sur les logiciels iPhone existants sans disposer de leur propre boutique d’applications. [Source · developer.apple.com](https://developer.apple.com/documentation/appintents) [Source · www.bloomberg.com](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [Source · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
+      "text": "La documentation d’Apple présente App Intents comme un moyen pour les développeurs d’exposer les actions et les données de leurs applications à Siri et à d’autres fonctions du système. Un service musical peut déclarer une action qui lance un album. Siri sait alors quelle action appeler et quel album lui transmettre. D’après Bloomberg, les premières lunettes s’appuieraient sur les logiciels iPhone existants sans disposer de leur propre boutique d’applications. [Source · developer.apple.com](https://developer.apple.com/documentation/appintents) [Bloomberg, lettre Power On sur les projets d’Apple](https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan) [Source · www.digitaltrends.com](https://www.digitaltrends.com/wearables/apples-first-smart-glasses-will-have-you-talking-with-apps-through-siri-in-2027/)"
     },
     {
       "type": "subheading",
@@ -115,7 +115,7 @@
   ],
   "sources": [
     {
-      "label": "Source · www.bloomberg.com",
+      "label": "Bloomberg, lettre Power On sur les projets d’Apple",
       "url": "https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan"
     },
     {

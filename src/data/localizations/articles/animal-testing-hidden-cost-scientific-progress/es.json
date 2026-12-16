@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los experimentos con animales preceden ampliamente a la industria farmacéutica. La revisión histórica de Nuno Henrique Franco describe su lugar en la anatomía antigua y la expansión de la medicina experimental vinculada, entre otros, a Claude Bernard en el siglo XIX. La oposición creció junto a la ciencia. La discusión nunca trató únicamente de producir conocimientos, sino también de si obtenerlos justificaba causar daño. [Franco: perspectiva histórica](https://pmc.ncbi.nlm.nih.gov/articles/PMC4495509/)"
+      "text": "Los experimentos con animales preceden ampliamente a la industria farmacéutica. La revisión histórica de Nuno Henrique Franco describe su lugar en la anatomía antigua y la expansión de la medicina experimental vinculada, entre otros, a Claude Bernard en el siglo XIX. La oposición creció junto a la ciencia. La discusión nunca trató únicamente de producir conocimientos, sino también de si obtenerlos justificaba causar daño. [Franco, historia de la experimentación animal](https://pmc.ncbi.nlm.nih.gov/articles/PMC4495509/)"
     },
     {
       "type": "paragraph",
@@ -190,7 +190,7 @@
   ],
   "sources": [
     {
-      "label": "Franco: perspectiva histórica",
+      "label": "Franco, historia de la experimentación animal",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4495509/"
     },
     {

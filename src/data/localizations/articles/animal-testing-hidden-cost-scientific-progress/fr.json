@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les expériences sur les animaux précèdent largement l’industrie pharmaceutique. L’étude historique de Nuno Henrique Franco retrace leur place dans l’anatomie antique et l’essor de la médecine expérimentale, notamment avec Claude Bernard au XIXe siècle. La contestation s’est développée parallèlement. Le désaccord ne portait pas seulement sur la production de connaissances, mais aussi sur la possibilité de justifier les souffrances infligées pour les obtenir. [Franco : perspective historique](https://pmc.ncbi.nlm.nih.gov/articles/PMC4495509/)"
+      "text": "Les expériences sur les animaux précèdent largement l’industrie pharmaceutique. L’étude historique de Nuno Henrique Franco retrace leur place dans l’anatomie antique et l’essor de la médecine expérimentale, notamment avec Claude Bernard au XIXe siècle. La contestation s’est développée parallèlement. Le désaccord ne portait pas seulement sur la production de connaissances, mais aussi sur la possibilité de justifier les souffrances infligées pour les obtenir. [Franco, histoire de l’expérimentation animale](https://pmc.ncbi.nlm.nih.gov/articles/PMC4495509/)"
     },
     {
       "type": "paragraph",
@@ -190,7 +190,7 @@
   ],
   "sources": [
     {
-      "label": "Franco : perspective historique",
+      "label": "Franco, histoire de l’expérimentation animale",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4495509/"
     },
     {
