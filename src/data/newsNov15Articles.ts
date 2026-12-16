@@ -8827,7 +8827,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "Article",
     "date": "2026-12-01",
-    "lastUpdated": "2026-12-01",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -8843,8 +8843,8 @@ export const newsNov15Articles: Article[] = [
       "Entrepreneurship"
     ],
     "content": [
-      "Enzo Ferrari became an automotive legend by learning to organize speed. A racing driver who first competed in 1919, he founded Scuderia Ferrari in 1929 and eventually built cars under his own name. His achievement connected sporting ambition with engineering, industrial finance and the desirability of an Italian luxury marque. [Design Museum: Enzo Ferrari’s driving and industrial career](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)",
-      "The familiar portrait of the man in dark glasses can obscure that transformation. Ferrari was neither a champion who simply started selling his victories nor a solitary inventor assembling every component. He moved from the cockpit into the management of people, workshops and money. Distinguishing those roles makes his business story more revealing than the legend alone.",
+      "Enzo Ferrari began racing in 1919. Ten years later, he founded Scuderia Ferrari in Modena to help drivers compete in their own cars. For years the team raced mainly Alfa Romeos. [Design Museum: Enzo Ferrari’s driving and industrial career](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari)",
+      "That history gives Ferrari two founding dates. The racing team dates to 1929. The first car to carry the Ferrari name appeared in 1947, eighteen years later. [Design Museum: Enzo Ferrari’s driving and industrial career](https://designmuseum.org/exhibitions/ferrari-under-the-skin/enzo-ferrari) [Ferrari’s 2015 SEC registration: historical ownership and business model](https://www.sec.gov/Archives/edgar/data/1648416/000164841615000004/newbusinessnetherlands.htm)",
       "## Key dates in Enzo Ferrari’s career",
       "The chronology separates the racing organization, the manufacturing enterprise and the first Ferrari-branded car. Calling all three the company’s birth conceals decades of development. [Treccani: Enzo Ferrari and the company’s institutional development](https://www.treccani.it/enciclopedia/enzo-ferrari/)",
       "[[LEGACIES34_680]]",
@@ -13483,8 +13483,8 @@ export const newsNov15Articles: Article[] = [
       "Microbiology"
     ],
     "content": [
-      "Demodex mites are microscopic inhabitants of human hair follicles and oil glands. Finding them on adult skin is common and usually unremarkable. Their presence alone is not a diagnosis, an explanation for every rash or evidence that a person is unclean. The science is more interesting than the frightening close-ups suggest. [DermNet: Demodex, biology and clinical assessment](https://dermnetnz.org/topics/demodex)",
-      "The face is a habitat rather than a sterile surface. Alongside bacteria and other organisms, these small arachnids occupy places that ordinary vision cannot inspect. Understanding that ecosystem means separating three questions: are mites present, are they unusually abundant, and are they contributing to symptoms?",
+      "Demodex mites live in hair follicles and oil glands. They are common on adult skin. Finding them under a microscope tells you little on its own about why someone has a rash or how often they wash. [DermNet: Demodex, biology and clinical assessment](https://dermnetnz.org/topics/demodex)",
+      "A study can count how many people carry the mites, how many mites occupy a patch of skin or how often people with a particular symptom have high mite counts. Each question needs a different comparison. [DermNet: Demodex, biology and clinical assessment](https://dermnetnz.org/topics/demodex) [Thoemmes and colleagues, PLOS ONE, August 2014: prevalence and molecular detection](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0106265)",
       "## Two species share the human face",
       "Demodex folliculorum is associated with small hair follicles, including those around eyelashes. Demodex brevis lives deeper in sebaceous glands connected to follicles. Adult lengths vary by species: DermNet gives approximately 0.3 to 0.4 millimetres for D. folliculorum and 0.15 to 0.2 millimetres for D. brevis. They are arachnids, not insects. [DermNet: Demodex, biology and clinical assessment](https://dermnetnz.org/topics/demodex)",
       "[[MED28_640]]",
@@ -14477,7 +14477,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-11-28",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -14493,8 +14493,8 @@ export const newsNov15Articles: Article[] = [
       "HeForShe"
     ],
     "content": [
-      "Emma Watson’s journey from Harry Potter to the United Nations was a change in what she asked an audience to consider. Appointed a UN Women Goodwill Ambassador in July 2014, she became one of the most recognizable public voices associated with HeForShe. The campaign invited men and boys into the effort for gender equality, making a familiar screen performer the messenger for a distinctly collective project. [UN Women: appointment recorded in its May to August 2014 newsletter](https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/How%20We%20Work/UNSystemCoordination/Network%20newsletter/Network-2014-May-Aug-en.pdf) [United Nations, September 20, 2014: HeForShe special event](https://www.un.org/sg/en/content/former-secretary-general/statements/2014-09-20/secretary-generals-remarks-the-heforshe-special-event)",
-      "Her fame opened a door, but the institution behind that door matters. HeForShe is a UN Women initiative, not a charity founded or owned by Watson. Her contribution has been advocacy: bringing attention to inequalities, encouraging participation and giving institutional campaigns access to audiences who might otherwise never follow a UN event.",
+      "UN Women appointed Emma Watson a Goodwill Ambassador in July 2014. Two months later, on September 20, she addressed a United Nations event in New York to launch HeForShe, a campaign inviting men and boys to work for gender equality. [UN Women: appointment recorded in its May to August 2014 newsletter](https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/How%20We%20Work/UNSystemCoordination/Network%20newsletter/Network-2014-May-Aug-en.pdf) [United Nations, September 20, 2014: HeForShe special event](https://www.un.org/sg/en/content/former-secretary-general/statements/2014-09-20/secretary-generals-remarks-the-heforshe-special-event)",
+      "Watson gave the campaign a public voice. UN Women ran it. The recording of her speech shows how she appealed directly to men, while the campaign’s second anniversary offers a separate record of the work that followed. [HeForShe: official recording of Watson’s September 2014 speech](https://www.youtube.com/watch?v=Q0Dg226G2Z8) [HeForShe, September 20, 2016: second anniversary](https://www.heforshe.org/en/actor-emma-watson-commemorates-two-years-heforshe)",
       "## The 2014 speech that changed her public role",
       "On September 20, 2014, Watson addressed a HeForShe special event at United Nations headquarters in New York. The UN’s own event record and official video establish the setting. It was a campaign gathering, rather than a formal General Assembly plenary address. That distinction makes the occasion more precise without reducing its cultural importance. [United Nations, September 20, 2014: HeForShe special event](https://www.un.org/sg/en/content/former-secretary-general/statements/2014-09-20/secretary-generals-remarks-the-heforshe-special-event) [HeForShe: official recording of Watson’s September 2014 speech](https://www.youtube.com/watch?v=Q0Dg226G2Z8)",
       "[[ADVOCATES28_630]]",
@@ -17463,7 +17463,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-27",
-    "lastUpdated": "2026-11-27",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -17480,8 +17480,8 @@ export const newsNov15Articles: Article[] = [
       "France"
     ],
     "content": [
-      "Fabien Barthez’s sporting reinvention can be measured in results. France’s World Cup-winning goalkeeper became a French GT champion in 2013 and later contested the 24 Hours of Le Mans three times. The second career was more than a famous footballer taking a demonstration lap: it involved a national championship, shared driving duties and the demands of endurance competition. [French Football Federation: Barthez’s international record](https://www.fff.fr/equipe-nationale/joueur/8457-barthez-fabien/fiche.html) [SRO: Barthez’s 2013 French GT title with Morgan Moullin-Traffort](https://www.crowdstrike24hoursofspa.com/driver/789/fabien-barthez) [ACO, January 8, 2020: three Le Mans appearances](https://www.24h-lemans.com/en/news/24-hours-of-le-mans-fabien-barthezs-hat-trick-of-appearances-53251)",
-      "The distinction is also important for his record. Barthez won a world title in football, then a French title in motor racing. He did not win Le Mans, and he was not a Formula One driver. The real achievements are substantial enough when their categories and scale remain clear.",
+      "In 2013, former France goalkeeper Fabien Barthez and Morgan Moullin-Traffort won the French GT championship. The pair secured the title with seventh place in the second race at Paul Ricard. [French Football Federation: Barthez’s international record](https://www.fff.fr/equipe-nationale/joueur/8457-barthez-fabien/fiche.html) [SRO: Barthez’s 2013 French GT title with Morgan Moullin-Traffort](https://www.crowdstrike24hoursofspa.com/driver/789/fabien-barthez) [L’Équipe, October 28, 2013: French GT championship](https://www.lequipe.fr/Sport-auto/Actualites/Barthez-champion/412550)",
+      "The following year Barthez made his first start in the 24 Hours of Le Mans. He returned in 2016 and 2017. His best overall finish in the endurance race was 12th in 2016. [ACO, January 8, 2020: three Le Mans appearances](https://www.24h-lemans.com/en/news/24-hours-of-le-mans-fabien-barthezs-hat-trick-of-appearances-53251) [ACO: Fabien Barthez’s Le Mans results](https://www.24h-lemans.com/fr/palmares/pilote/fabien-barthez-322)",
       "## What did Barthez achieve in motor racing?",
       "SRO’s official driver profile records the 2013 French FFSA GT championship with Morgan Moullin-Traffort. The Le Mans organiser, the Automobile Club de l’Ouest, documents his appearances in 2014, 2016 and 2017. His best overall finish there was 12th in 2016, while his car placed ninth within the LMP2 category. These are different rankings within the same race. [SRO: Barthez’s 2013 French GT title with Morgan Moullin-Traffort](https://www.crowdstrike24hoursofspa.com/driver/789/fabien-barthez) [ACO, January 8, 2020: three Le Mans appearances](https://www.24h-lemans.com/en/news/24-hours-of-le-mans-fabien-barthezs-hat-trick-of-appearances-53251) [ACO: Fabien Barthez’s Le Mans results](https://www.24h-lemans.com/fr/palmares/pilote/fabien-barthez-322)",
       "[[LEGACY27_614]]",
@@ -21440,7 +21440,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-23",
-    "lastUpdated": "2026-11-23",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -21455,8 +21455,8 @@ export const newsNov15Articles: Article[] = [
       "Business"
     ],
     "content": [
-      "France has announced a €350 million envelope for civil aviation research, placing public support behind the technologies intended to shape the next generation of aircraft. Emmanuel Macron made the commitment during his November 23, 2026 visit to Airbus in Blagnac, near Toulouse. CORAC and the aerospace industry association GIFAS describe it as funding for 2026, supporting work across manufacturers, equipment suppliers, smaller companies and public laboratories. [GIFAS and CORAC: November 23 funding statement](https://gifas.fr/news/novembre-2026-le-corac-et-le-gifas-saluent-l-annonce-d-emmanuel-macron-de-porter-a-352-millions-d-euros-le-soutien-a-la-recherche-aeronautique-en-2026-6b0410906e0cd)[Élysée: official account of the Toulouse and Airbus visit](https://www.elysee.fr/emmanuel-macron/2026/11/23/deplacement-a-toulouse)[Euronews: funding announcement and industrial context](https://www.euronews.com/2026/11/23/macron-announces-350-million-research-aid-for-frances-aeronautics-industry)",
-      "The announcement matters because aviation develops on a different clock from most consumer industries. A decision about an engine, material or manufacturing process can influence aircraft that remain in service for decades. The immediate story is a research commitment, rather than an order for a particular aircraft or the unveiling of an aircraft already ready to fly.",
+      "On November 23, 2026, during a visit to Airbus in Blagnac near Toulouse, Emmanuel Macron announced French support for civil aviation research. The joint statement by the research council CORAC and industry association GIFAS puts the council’s 2026 funding at €350 million in its opening paragraph. [GIFAS and CORAC: November 23 funding statement](https://gifas.fr/news/novembre-2026-le-corac-et-le-gifas-saluent-l-annonce-d-emmanuel-macron-de-porter-a-352-millions-d-euros-le-soutien-a-la-recherche-aeronautique-en-2026-6b0410906e0cd) [Élysée: official account of the Toulouse and Airbus visit](https://www.elysee.fr/emmanuel-macron/2026/11/23/deplacement-a-toulouse) [Euronews: funding announcement and industrial context](https://www.euronews.com/2026/11/23/macron-announces-350-million-research-aid-for-frances-aeronautics-industry)",
+      "The French headline on the same statement says €352 million. The text does not explain the difference. The €350 million figure used here refers specifically to CORAC’s allocation, which Le Journal de l’Aviation also reports. Neither figure establishes how much any one company will receive. [GIFAS and CORAC: November 23 funding statement](https://gifas.fr/news/novembre-2026-le-corac-et-le-gifas-saluent-l-annonce-d-emmanuel-macron-de-porter-a-352-millions-d-euros-le-soutien-a-la-recherche-aeronautique-en-2026-6b0410906e0cd) [Le Journal de l’Aviation: the 2026 CORAC envelope](https://www.journal-aviation.com/actualites-industrie-aeronautique/chez-airbus-emmanuel-macron-annonce-350-millions-deuros-de-soutien-au-corac-20261123.html)",
       "[[QUAD24_574]]",
       "## What the €350 million commitment covers",
       "CORAC is the Conseil pour la Recherche Aéronautique Civile, the framework through which the French state and industry coordinate civil aeronautical research priorities. Established in 2008, it brings together participants across aviation rather than acting as a research department for one manufacturer. The transport ministry describes a platform involving government, industry, research bodies and air transport operators. [GIFAS and CORAC: November 23 funding statement](https://gifas.fr/news/novembre-2026-le-corac-et-le-gifas-saluent-l-annonce-d-emmanuel-macron-de-porter-a-352-millions-d-euros-le-soutien-a-la-recherche-aeronautique-en-2026-6b0410906e0cd)[French transport ministry: CORAC and aeronautical research](https://www.ecologie.gouv.fr/politiques-publiques/recherche-aeronautique)",
@@ -24498,7 +24498,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -24513,8 +24513,8 @@ export const newsNov15Articles: Article[] = [
       "Sport"
     ],
     "content": [
-      "On 19 May 2012, Didier Drogba changed the ending of a Champions League final. His late header brought Chelsea level with Bayern Munich; his decisive penalty in the shootout delivered the London club’s first Champions League title. The image of the forward settling the match became part of football history. His work away from the pitch asks a different question: what can that recognition help other people build? [UEFA: May 19, 2012 Champions League final report](https://www.uefa.com/uefachampionsleague/news/0250-0c50fb78a384-1434bbcadbcb-1000/)",
-      "For Drogba, the documented answer includes a foundation established in 2007, education projects in Côte d’Ivoire, a digital-skills partnership and international health advocacy. This is an investment in opportunity through institutions and partnerships. It should not be confused with a verified portfolio of profitable companies, a disclosed personal fortune or proof that every announced ambition has already been achieved. [Didier Drogba Foundation: foundation history and 2007 creation](https://www.didierdrogbafoundation.org/en/history-foundation)",
+      "In the 88th minute of the 2012 Champions League final, Didier Drogba headed Chelsea level against Bayern Munich. He later took the penalty that won Chelsea its first European Cup. By then his foundation was already active. [UEFA: May 19, 2012 Champions League final report](https://www.uefa.com/uefachampionsleague/news/0250-0c50fb78a384-1434bbcadbcb-1000/) [Didier Drogba Foundation: foundation history and 2007 creation](https://www.didierdrogbafoundation.org/en/history-foundation)",
+      "Founded in 2007, the Didier Drogba Foundation lists education projects in Côte d’Ivoire. Its partnership with 01Talent focused on digital skills. Drogba later took on a separate role with the World Health Organization as an ambassador for sport and health. [Didier Drogba Foundation: foundation history and 2007 creation](https://www.didierdrogbafoundation.org/en/history-foundation) [Didier Drogba Foundation: published project list](https://didierdrogbafoundation.org/en/our-projects) [UCLG Africa: June 20, 2021 foundation and 01Talent partnership](https://www.uclga.org/wp-content/uploads/2021/06/EN-Partenariat-fondation-Drogba-.pdf) [WHO: October 18, 2021 Sport and Health ambassador appointment](https://www.who.int/news/item/18-10-2021-football-champion-didier-drogba-appointed-world-health-organization-ambassador-for-sports-and-health)",
       "[[CAREERS5_551]]",
       "## A foundation that began during his playing career",
       "The Didier Drogba Foundation dates its creation to 2007. That matters because the community work was not simply an activity invented after retirement. It developed alongside the football career that gave Drogba an international audience and access to potential supporters. Sporting success provided visibility; translating that visibility into schools, training or health support required work beyond a celebrated name. [Didier Drogba Foundation: foundation history and 2007 creation](https://www.didierdrogbafoundation.org/en/history-foundation)",
@@ -25923,7 +25923,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -25938,8 +25938,8 @@ export const newsNov15Articles: Article[] = [
       "Sport"
     ],
     "content": [
-      "Eden Hazard’s life after football has acquired a new label, quite literally. The former Chelsea and Real Madrid forward is associated with a signature wine collection through Fabio Cordella’s The Wine of the Champions. The documented story is a collaboration with an existing producer, not proof that Hazard has bought an estate or become its technical winemaker.",
-      "That distinction corrects an appealing but overconfident headline. The producer’s official website lists Hazard among its participating football personalities. On-the-ground coverage in February 2026 and a subsequent public event provide a timeline for the venture. This is a feature about an established 2026 collaboration, not an invented November launch. [Fabio Cordella: official Eden Hazard collection page](https://www.fabiocordella.com/champions/eden-hazard) [La Gazzetta dello Sport: Hazard’s February 3 Salento visit](https://video.gazzetta.it/calcio/video-cosa-fa-hazard-in-provincia-di-lecce-eden-sorprende-i-bambini-e-scopre-i-suoi-vini/94518d30-a0c3-4c44-98d3-5f815331exlk/amp) [The Grand Southampton: June 12, 2026 Hazard wine event](https://www.thegrandsouthampton.co.uk/events/an-evening-with-eden/)",
+      "Fabio Cordella lists former Chelsea and Real Madrid forward Eden Hazard among the footballers in his Wine of Champions collection. The listing documents a collaboration. It gives no indication that Hazard owns a vineyard or directs the winemaking. [Fabio Cordella: official Eden Hazard collection page](https://www.fabiocordella.com/champions/eden-hazard) [Fabio Cordella: company and champions collection](https://www.fabiocordella.com/)",
+      "La Gazzetta dello Sport covered Hazard’s visit to Salento in February 2026. The Grand Southampton advertised a wine event for June 12. Those dates help trace the public promotion of the collection but do not establish when it first went on sale. [La Gazzetta dello Sport: Hazard’s February 3 Salento visit](https://video.gazzetta.it/calcio/video-cosa-fa-hazard-in-provincia-di-lecce-eden-sorprende-i-bambini-e-scopre-i-suoi-vini/94518d30-a0c3-4c44-98d3-5f815331exlk/amp) [The Grand Southampton: June 12, 2026 Hazard wine event](https://www.thegrandsouthampton.co.uk/events/an-evening-with-eden/)",
       "[[ATHLETES5_536]]",
       "## What is confirmed about the wine venture?",
       "Fabio Cordella’s website includes an Eden Hazard collection page, placing him within the wider Wine of the Champions concept. Its corporate information identifies Fabio Cordella srl. That is useful primary evidence of the association, but it does not disclose a personal ownership percentage, a winery purchase or a technical job description for Hazard. [Fabio Cordella: official Eden Hazard collection page](https://www.fabiocordella.com/champions/eden-hazard) [Fabio Cordella: company and champions collection](https://www.fabiocordella.com/)",
@@ -26025,7 +26025,7 @@ export const newsNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -26040,8 +26040,8 @@ export const newsNov15Articles: Article[] = [
       "History"
     ],
     "content": [
-      "On November 20, 1820, a sperm whale struck the Essex in the Pacific Ocean and turned a commercial whaling voyage into a struggle to stay alive. Twenty men escaped in three small boats. Only eight ultimately survived. The disaster helped inspire Moby-Dick, but its most harrowing events happened after the whale and the ship had disappeared from the survivors’ view. [Owen Chase: 1821 firsthand narrative, University of Nebraska edition](https://digitalcommons.unl.edu/etas/98/)",
-      "The distinction matters. Herman Melville’s novel makes pursuit of a whale the organising force of a fictional voyage. The Essex story is also about navigation, hunger, leadership and decisions made with incomplete knowledge. A collision that lasted minutes produced an ordeal measured in months.",
+      "On November 20, 1820, a sperm whale struck the whaling ship Essex in the Pacific. Twenty men abandoned ship in three boats. Eight survived, including Captain George Pollard Jr. and first mate Owen Chase. [Owen Chase: 1821 firsthand narrative, University of Nebraska edition](https://digitalcommons.unl.edu/etas/98/) [Linda Hall Library: Pollard, Chase and the Essex](https://www.lindahall.org/about/news/scientist-of-the-day/george-pollard-jr-owen-chase/)",
+      "Chase published his account in 1821. His narrative follows the choices the crew faced after the sinking, from setting a course to rationing food. Once the boats separated, Chase could describe events in his own boat firsthand but had to rely on others for what happened elsewhere. [Owen Chase: 1821 firsthand narrative, University of Nebraska edition](https://digitalcommons.unl.edu/etas/98/) [Owen Chase: full public-domain narrative](https://whalesite.org/anthology/1821%20-%20Owen%20Chase%20-%20Essex%20Narrative.htm)",
       "[[NOV20_BATCH_527]]",
       "## A ship built around the whale trade",
       "The Essex had sailed from Nantucket in August 1819 under Captain George Pollard Jr., with Owen Chase as first mate. It belonged to a maritime economy in which distant voyages and the killing and processing of whales were ordinary commercial work. The men who would become castaways had gone to sea as hunters, not passengers. [Owen Chase: full public-domain narrative](https://whalesite.org/anthology/1821%20-%20Owen%20Chase%20-%20Essex%20Narrative.htm)",
@@ -27817,7 +27817,7 @@ export const newsNov15Articles: Article[] = [
       "History"
     ],
     "content": [
-      "The discovery behind this headline is a documented Saqqara announcement from May 30, 2022. Egyptian authorities reported 250 closed, painted wooden coffins containing mummified people, together with 150 bronze statues. The finds were attributed to the Late Period, roughly 2,500 years ago. Their importance lies in the information they preserve about burial, belief and craftsmanship. This article revisits that verified discovery; it does not present the 2022 announcement as a new excavation report from 2026. [Egyptian antiquities ministry: 250 coffins and 150 bronze statues](https://egymonuments.gov.eg/en/news/a-new-2500-years-old-major-archaeological-discovery-today-in-saqqara-egypt) [Egypt State Information Service: May 30, 2022 discovery record](https://sis.gov.eg/media/423313/%D8%A7%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D9%88%D8%B7%D9%86-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%89-48.pdf)",
+      "On May 30, 2022, Egyptian archaeologists announced the discovery at Saqqara of 250 painted wooden coffins containing mummified remains and 150 bronze statues. The finds date to Egypt’s Late Period, roughly 2,500 years ago. The statues include figures of Anubis and Amun. [Egyptian antiquities ministry: 250 coffins and 150 bronze statues](https://egymonuments.gov.eg/en/news/a-new-2500-years-old-major-archaeological-discovery-today-in-saqqara-egypt) [Egypt State Information Service: May 30, 2022 discovery record](https://sis.gov.eg/media/423313/%D8%A7%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D9%88%D8%B7%D9%86-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%89-48.pdf)",
       "## What was actually discovered?",
       "[[NOV18_HERITAGE_512]]",
       "The Egyptian mission working in the Bubastion area of Saqqara uncovered burial shafts containing the coffins. The ministry described surviving colours and mummies in good condition, while the State Information Service supplied the announcement date and a fuller inventory. These are official preliminary descriptions. “Good condition” indicates preservation as reported at discovery, rather than a completed scientific assessment of every body, inscription and object. The collection required documentation and conservation beyond its first public display. [Egyptian antiquities ministry: 250 coffins and 150 bronze statues](https://egymonuments.gov.eg/en/news/a-new-2500-years-old-major-archaeological-discovery-today-in-saqqara-egypt) [Egypt State Information Service: May 30, 2022 discovery record](https://sis.gov.eg/media/423313/%D8%A7%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D9%88%D8%B7%D9%86-%D8%A7%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%89-48.pdf)",
@@ -28790,7 +28790,7 @@ export const newsNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-17",
-    "lastUpdated": "2026-11-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -28805,7 +28805,7 @@ export const newsNov15Articles: Article[] = [
       "History"
     ],
     "content": [
-      "Derinkuyu, beneath a modern town in Turkey’s Cappadocia region, is a network of excavated rooms, shafts and passages designed to help people survive danger above ground. Its ingenuity lies in the way food storage, access to water, ventilation and controlled movement worked together. Understanding that system also means looking carefully at the dates and spectacular numbers attached to it. [Turkish Ministry of Culture site history](https://www.ktb.gov.tr/EN-113738/derinkuyu-underground-city.html) [Turkish Museums site description](https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2203-nevsehir-derinkuyu-underground-city/2203/4)",
+      "At Derinkuyu in Cappadocia, a shaft about 55 metres deep connected underground rooms to the surface. It provided ventilation and doubled as a well. For people sheltering below the town, access to air and water depended in part on the same opening. [Turkish Ministry of Culture site history](https://www.ktb.gov.tr/EN-113738/derinkuyu-underground-city.html) [Turkish Museums site description](https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2203-nevsehir-derinkuyu-underground-city/2203/4) [Ministry museum brochure on Cappadocia](https://muze.gov.tr/s3/MysFileLibrary/cbd66a65-27a7-4ff1-8a20-fcb3e4a7a650.pdf)",
       "## Where is Derinkuyu, and what was it for?",
       "[[NOV17_HISTORY_502]]",
       "The site is in Nevşehir province, about 30 kilometres south of Nevşehir on the road toward Niğde. Its Turkish name evokes a deep well, an appropriate image for a settlement whose vertical connections are as important as its rooms. Cappadocia contains many excavated settlements of different sizes. The ministry’s regional brochure describes roughly 150 to 200 underground settlements, which places Derinkuyu within a much wider practice of adapting the landscape for shelter. [Turkish Museums site description](https://turkishmuseums.kprod.kultur.gov.tr/museum/detail/2203-nevsehir-derinkuyu-underground-city/2203/4) [Ministry museum brochure on Cappadocia](https://muze.gov.tr/s3/MysFileLibrary/cbd66a65-27a7-4ff1-8a20-fcb3e4a7a650.pdf)",
