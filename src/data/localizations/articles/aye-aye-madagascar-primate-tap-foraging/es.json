@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-02",
     "terminologyChecked": true
   },
-  "title": "AYE-AYE: EL PRIMATE MÁS EXTRAÑO DE MADAGASCAR",
+  "title": "Cómo encuentra alimento el ayeaye con su largo dedo medio",
   "seoTitle": "Aye-aye: el primate de Madagascar que escucha la madera",
   "description": "Conoce al aye-aye, un lémur nocturno con dedos especializados, incisivos de crecimiento continuo y una singular forma de buscar comida en la madera.",
   "excerpt": "Conoce al aye-aye, un lémur nocturno con dedos especializados, incisivos de crecimiento continuo y una singular forma de buscar comida en la madera.",
   "headlineHighlights": {
-    "red": "AYE-AYE",
-    "gold": "MADAGASCAR"
+    "red": "ayeaye",
+    "gold": "dedo medio"
   },
   "keywords": [
     "AYE-AYE",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-02",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/aye-aye-madagascar-primate-editorial.webp",
     "alt": "Representación editorial de un aye-aye de grandes orejas y ojos ámbar sujetando hojas; fotógrafo y lugar de captura desconocidos."
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El Duke Lemur Center lo describe como un buscador nocturno de alimento presente en bosques del este y oeste de Madagascar. Su aspecto tiene más sentido en ese entorno que en un retrato iluminado. Orejas móviles y manos especializadas forman un sistema para obtener información y extraer comida en la oscuridad. Que sus incisivos recuerden a los de un roedor no lo convierte en uno. [Fuente: lemur.duke.edu](https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye/)"
+      "text": "El Duke Lemur Center lo describe como un buscador nocturno de alimento presente en bosques del este y oeste de Madagascar. Su aspecto tiene más sentido en ese entorno que en un retrato iluminado. Orejas móviles y manos especializadas forman un sistema para obtener información y extraer comida en la oscuridad. Que sus incisivos recuerden a los de un roedor no lo convierte en uno. [Centro de Lémures de Duke, ficha del ayeaye](https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye/)"
     },
     {
       "type": "heading",
@@ -82,7 +82,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: lemur.duke.edu",
+      "label": "Centro de Lémures de Duke, ficha del ayeaye",
       "url": "https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye/"
     },
     {

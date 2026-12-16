@@ -153,21 +153,21 @@ export const worldBusinessNov02Articles: Article[] = [
   {
     "id": "382",
     "slug": "aye-aye-madagascar-primate-tap-foraging",
-    "title": "AYE-AYE: THE STRANGEST PRIMATE IN MADAGASCAR",
+    "title": "How the Aye-Aye Finds Food With Its Long Middle Finger",
     "seoTitle": "Aye-Aye: Madagascar’s Remarkable Tap-Foraging Primate",
     "metaDescription": "Meet Madagascar’s aye-aye: a nocturnal lemur with specialised fingers, growing incisors and a remarkable way of finding food inside wood.",
     "excerpt": "Meet Madagascar’s aye-aye: a nocturnal lemur with specialised fingers, growing incisors and a remarkable way of finding food inside wood.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-02",
-    "lastUpdated": "2026-11-02",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/aye-aye-madagascar-primate-editorial.webp",
     "coverAlt": "Editorial depiction of an aye-aye with large ears and amber eyes gripping green leaves; photographer and capture location unknown.",
     "headlineHighlights": {
-      "red": "AYE-AYE",
-      "gold": "MADAGASCAR"
+      "red": "Aye-Aye",
+      "gold": "Middle Finger"
     },
     "tags": [
       "Aye-aye",

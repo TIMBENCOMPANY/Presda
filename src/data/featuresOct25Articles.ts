@@ -3,22 +3,22 @@ export const featuresOct25Articles: Article[] = [
   {
     "id": "333",
     "slug": "audi-georgia-us-factory-four-billion-investment",
-    "title": "Audi Plans $4 Billion US Factory in Major Expansion",
-    "seoTitle": "Audi's $4 Billion Georgia Factory: Jobs, Timeline and Risks",
-    "metaDescription": "Audi plans a Georgia plant with 4,500 jobs and capacity for 200,000 vehicles. The investment, differing timelines, tariffs and remaining approvals explained.",
-    "excerpt": "Audi plans a Georgia plant with 4,500 jobs and capacity for 200,000 vehicles. The investment, differing timelines, tariffs and remaining approvals explained.",
+    "title": "Volkswagen Board Approves Audi’s $4 Billion Georgia Plant",
+    "seoTitle": "Volkswagen Board Approves Audi’s $4 Billion Georgia Plant",
+    "metaDescription": "Volkswagen approved Audi’s first US plant on December 16, 2026. Audi plans about 4,500 jobs in Georgia and targets production in the early 2030s.",
+    "excerpt": "Volkswagen approved Audi’s first US plant on December 16, 2026. Audi plans about 4,500 jobs in Georgia and targets production in the early 2030s.",
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-10-25",
-    "lastUpdated": "2026-10-25",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "7 min read",
     "coverImage": "/articles/features-oct25-audi-hero.png",
     "coverAlt": "AI editorial illustration of a showroom labeled Audi Midtown Toronto, not the proposed Georgia factory",
     "headlineHighlights": {
-      "red": "Audi",
-      "gold": "$4 Billion"
+      "red": "Volkswagen",
+      "gold": "Audi"
     },
     "tags": [
       "Audi",
@@ -28,14 +28,14 @@ export const featuresOct25Articles: Article[] = [
       "Investment"
     ],
     "content": [
-      "Audi plans to invest approximately $4 billion in its first United States manufacturing plant, a Georgia project intended to create about 4,500 jobs and accommodate up to 200,000 vehicles annually. Those are announced investment and capacity targets, not money already spent, people already employed or cars already sold. For the Volkswagen-owned premium brand, the proposal would change the geography of its American business. [Audi's October 25 announcement](https://www.audi.com/en/press-releases/audi-to-establish-first-us-production-site-in-georgia-investing-4-billion-and-creating-4500-jobs-18420)",
-      "The attraction is straightforward: making vehicles closer to customers can change transport costs, currency exposure and the treatment of imported finished cars. The execution is much harder. A successful launch requires permits, infrastructure, suppliers, trained workers and buyers willing to pay for the finished product. This analysis distinguishes the announced plan from outcomes that remain to be delivered, using information available on October 25, 2026.",
+      "Volkswagen’s supervisory board unanimously approved Audi’s first US manufacturing plant in Georgia, Audi said on December 16, 2026. The decision followed approval by Audi’s own supervisory board the previous week. The company expects production to begin in the early 2030s. [Audi, board approval on December 16](https://www.audi.com/en/media-releases/volkswagen-ag-supervisory-board-unanimously-approves-first-audi-manufacturing-plant-in-the-united-states-18670)",
+      "Audi kept the investment and employment targets it announced in October. The roughly $4 billion is a spending plan, and the 4,500 jobs are projected positions. The approvals do not establish how much the company has spent or how many workers it has hired. [Audi, original October 25 plan](https://www.audi.com/en/press-releases/audi-to-establish-first-us-production-site-in-georgia-investing-4-billion-and-creating-4500-jobs-18420)",
       "## What has Audi announced?",
       "The company identifies Georgia as its proposed production base for premium SUVs aimed at North American customers. Its announcement puts the investment at around $4 billion, employment at approximately 4,500 and designed annual capacity at up to 200,000 vehicles. Audi describes North America as a stronger third pillar alongside Europe and China. It does not provide a complete model-by-model product programme or a public breakdown of every construction contract.",
       "Capacity deserves particular care. It describes what a factory is designed to produce under specified operating assumptions. Actual output depends on shifts, parts availability, product changes and demand. Nor does the announced investment represent annual revenue. A factory may cost billions to establish while generating either attractive returns or disappointing results over its operating life. These are different measures, and none can substitute for the others.",
       "## Where is the plant, and when could it open?",
       "Georgia's governor identifies the Middle Georgia Megasite and names the development partnership involving Peach, Macon-Bibb and Houston counties. The state's October 24 statement anticipates grading in 2027, facility construction in 2028 and full production in 2031. Audi's statement uses a broader schedule: construction beginning in 2027 and production in the early 2030s. These descriptions should be attributed separately rather than compressed into an unconditional opening date. [Georgia's project announcement](https://gov.georgia.gov/press-releases/2026-10-24/gov-kemp-audi-ag-selects-georgia-invest-4-billion-first-us-manufacturing)",
-      "The distinction may reflect different definitions of site work and factory construction, but the published statements do not establish that explanation. PRESDA has not verified a complete register of final permits and approvals. Readers should therefore treat the schedule as a project target subject to the remaining approval and execution process, not as confirmation that every authorization has been granted. A named site and a public commitment are substantial milestones; they are not a completed plant.",
+      "Starting production and reaching full output are separate milestones. A factory can deliver its first vehicles while suppliers and assembly teams are still increasing output. The December board decisions do not establish that local authorities have issued every permit.",
       "## Why some reports mention $4.2 billion",
       "The Associated Press reported that Donald Trump cited $4.2 billion when announcing the project at a rally in Perry, Georgia. The company and state announcements use approximately $4 billion. This article uses the corporate figure and preserves the distinction. AP also reported that Trump credited tariffs for the decision, while Audi's chief executive Gernot Döllner emphasized a long-term commitment to the American market. [AP's account of the announcement](https://apnews.com/article/c1d49f2437c1d9cf349af399b8abe3a3)",
       "A political explanation and a corporate investment case answer different questions. A president may present a factory as evidence that a trade policy is working; a manufacturer must justify whether the project can earn an adequate return under several possible policy environments. The announcements do not reveal Audi's internal financial model, so claims that tariffs alone caused the decision would go beyond the evidence.",
@@ -53,12 +53,11 @@ export const featuresOct25Articles: Article[] = [
       "The announced emphasis on premium SUVs identifies a customer segment, not a fully specified propulsion strategy. PRESDA has not verified a complete Georgia model allocation, battery-manufacturing plan or powertrain split from the announcements cited here. Describing the site as an exclusively electric factory would therefore add a claim the available record does not support. The same caution applies to promised battery suppliers and future vehicle prices.",
       "Manufacturing flexibility has value when customers and policy can move at different speeds. However, flexibility also requires engineering choices and investment; it is not simply a word that removes commercial risk. Our wider examination of [the transition to electric cars](/articles/electric-cars-global-shift-future-gasoline-diesel/) explains why charging access, purchase costs and production decisions must be considered together. Audi's US proposal belongs within that wider industrial transition.",
       "## What would demonstrate that the plan is working?",
-      "The useful milestones are verifiable: approvals completed, site work started, major buildings and utilities delivered, suppliers contracted, workers recruited and vehicles produced to the required standard. Later, utilization, customer demand and financial returns will matter more than the original announcement. A plant operating below its intended scale can still be strategically important, but its economic performance must be judged using actual results.",
-      "Audi's proposal is consequently both a substantial commitment and an unfinished business story. Four billion dollars describes the intended scale of investment. The eventual test is whether the company can turn that capital into a competitive manufacturing operation and sustained employment. The next chapter will be written through construction, production and customer purchases, with each stage checked against the promises made in Georgia."
+      "The useful milestones are verifiable: approvals completed, site work started, major buildings and utilities delivered, suppliers contracted, workers recruited and vehicles produced to the required standard. Later, utilization, customer demand and financial returns will matter more than the original announcement. A plant operating below its intended scale can still be strategically important, but its economic performance must be judged using actual results."
     ],
     "references": [
       {
-        "name": "Audi's October 25 announcement",
+        "name": "Audi, original October 25 plan",
         "url": "https://www.audi.com/en/press-releases/audi-to-establish-first-us-production-site-in-georgia-investing-4-billion-and-creating-4500-jobs-18420"
       },
       {
@@ -76,6 +75,10 @@ export const featuresOct25Articles: Article[] = [
       {
         "name": "BMW's 2025 production and export results",
         "url": "https://www.press.bmwgroup.com/global/article/detail/T0455989EN/bmw-group-remains-largest-automotive-exporter-by-value-in-the-united-states?language=en"
+      },
+      {
+        "name": "Audi, board approval on December 16",
+        "url": "https://www.audi.com/en/media-releases/volkswagen-ag-supervisory-board-unanimously-approves-first-audi-manufacturing-plant-in-the-united-states-18670"
       }
     ],
     "relatedSlugs": [

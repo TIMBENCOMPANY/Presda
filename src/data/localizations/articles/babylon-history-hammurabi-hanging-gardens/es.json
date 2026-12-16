@@ -9,11 +9,11 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "BABILONIA: AUGE Y CAÍDA DE LA CIUDAD MÁS FAMOSA DEL MUNDO ANTIGUO",
+  "title": "Babilonia bajo Nabucodonosor II y la conquista persa",
   "excerpt": "Una ciudad de reyes, estudiosos y leyendas perdurables: las pruebas detrás de los imperios de Babilonia, su esplendor monumental y su larga supervivencia tras las conquistas.",
   "headlineHighlights": {
-    "red": "BABILONIA",
-    "gold": "AUGE Y CAÍDA"
+    "red": "Babilonia",
+    "gold": "conquista persa"
   },
   "seoTitle": "Historia de Babilonia: Hammurabi, Jardines Colgantes y caída | PRESDA",
   "description": "Explora la antigua Babilonia desde Hammurabi hasta Nabucodonosor y Ciro. Descubre sus leyes, la Puerta de Ishtar y su saber, además de las pruebas sobre los Jardines Colgantes.",
@@ -33,7 +33,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/babylon-hammurabi-hanging-gardens-iraq.png",
     "alt": "Reconstrucción imaginaria de la antigua Babilonia con una figura real, una puerta azul, un zigurat y jardines elevados hipotéticos."
@@ -89,7 +89,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Babilonia aparece en textos hacia el final del tercer milenio antes de la era común, pero se conoce poco de su historia más temprana. Hammurabi no la fundó. Heredó un reino y lo amplió mediante alianzas y campañas militares. Su reinado se fecha convencionalmente entre 1792 y 1750 antes de la era común, según la cronología media utilizada aquí; las fechas absolutas del segundo milenio siguen siendo objeto de debate académico. [Museo Metropolitano de Arte: Babilonia, por Michael Seymour](https://www.metmuseum.org/essays/babylon)"
+      "text": "Babilonia aparece en textos hacia el final del tercer milenio antes de la era común, pero se conoce poco de su historia más temprana. Hammurabi no la fundó. Heredó un reino y lo amplió mediante alianzas y campañas militares. Su reinado se fecha convencionalmente entre 1792 y 1750 antes de la era común, según la cronología media utilizada aquí; las fechas absolutas del segundo milenio siguen siendo objeto de debate académico. [Michael Seymour, historia de Babilonia para el Met](https://www.metmuseum.org/essays/babylon)"
     },
     {
       "type": "paragraph",
@@ -377,7 +377,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Babilonia pasó a formar parte del [Imperio persa aqueménida de Ciro el Grande](/articles/persian-empire-cyrus-great-achaemenid-history/). El Imperio neobabilónico había terminado, pero la ciudad conservó su importancia dentro del nuevo sistema imperial. La conquista política y la desaparición urbana fueron sucesos distintos. [Museo Metropolitano de Arte: Babilonia, por Michael Seymour](https://www.metmuseum.org/essays/babylon)"
+      "text": "Babilonia pasó a formar parte del [Imperio persa aqueménida de Ciro el Grande](/articles/persian-empire-cyrus-great-achaemenid-history/). El Imperio neobabilónico había terminado, pero la ciudad conservó su importancia dentro del nuevo sistema imperial. La conquista política y la desaparición urbana fueron sucesos distintos. [Michael Seymour, historia de Babilonia para el Met](https://www.metmuseum.org/essays/babylon)"
     },
     {
       "type": "heading",
@@ -385,7 +385,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Alejandro Magno murió en Babilonia en 323 antes de la era común. Tras fragmentarse su imperio, el poder seléucida se desarrolló en torno a otros centros, incluida Seleucia del Tigris. Babilonia fue menguando con el tiempo, en lugar de convertirse de inmediato en una ruina vacía tras la conquista de Ciro. Los conflictos posteriores y el desplazamiento de los centros de poder agravaron sus pérdidas. [Museo Metropolitano de Arte: Babilonia, por Michael Seymour](https://www.metmuseum.org/essays/babylon)"
+      "text": "Alejandro Magno murió en Babilonia en 323 antes de la era común. Tras fragmentarse su imperio, el poder seléucida se desarrolló en torno a otros centros, incluida Seleucia del Tigris. Babilonia fue menguando con el tiempo, en lugar de convertirse de inmediato en una ruina vacía tras la conquista de Ciro. Los conflictos posteriores y el desplazamiento de los centros de poder agravaron sus pérdidas. [Michael Seymour, historia de Babilonia para el Met](https://www.metmuseum.org/essays/babylon)"
     },
     {
       "type": "paragraph",
@@ -462,7 +462,7 @@
   ],
   "sources": [
     {
-      "label": "Museo Metropolitano de Arte: Babilonia, por Michael Seymour",
+      "label": "Michael Seymour, historia de Babilonia para el Met",
       "url": "https://www.metmuseum.org/essays/babylon"
     },
     {

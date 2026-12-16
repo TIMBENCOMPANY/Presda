@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-02",
     "terminologyChecked": true
   },
-  "title": "L’AYE-AYE : LE PLUS ÉTRANGE PRIMATE DE MADAGASCAR",
+  "title": "Comment l’aye-aye trouve sa nourriture grâce à son long majeur",
   "seoTitle": "Aye-aye : le primate de Madagascar qui écoute le bois",
   "description": "Découvrez l’aye-aye, lémurien nocturne de Madagascar : doigts spécialisés, incisives à croissance continue et recherche de nourriture dans le bois.",
   "excerpt": "Découvrez l’aye-aye, lémurien nocturne de Madagascar : doigts spécialisés, incisives à croissance continue et recherche de nourriture dans le bois.",
   "headlineHighlights": {
-    "red": "AYE-AYE",
-    "gold": "MADAGASCAR"
+    "red": "aye-aye",
+    "gold": "majeur"
   },
   "keywords": [
     "AYE-AYE",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-02",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/aye-aye-madagascar-primate-editorial.webp",
     "alt": "Représentation éditoriale d’un aye-aye aux grandes oreilles et yeux ambrés tenant des feuilles ; photographe et lieu non fournis."
@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Duke Lemur Center décrit un animal nocturne présent dans des forêts de l’est et de l’ouest de Madagascar. Son apparence prend davantage de sens dans ce milieu que dans un portrait éclairé. Oreilles mobiles et mains spécialisées appartiennent à un système de recherche et d’extraction de nourriture dans l’obscurité. Des incisives rappelant celles d’un rongeur n’en font pas un rongeur. [Source: lemur.duke.edu](https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye/)"
+      "text": "Le Duke Lemur Center décrit un animal nocturne présent dans des forêts de l’est et de l’ouest de Madagascar. Son apparence prend davantage de sens dans ce milieu que dans un portrait éclairé. Oreilles mobiles et mains spécialisées appartiennent à un système de recherche et d’extraction de nourriture dans l’obscurité. Des incisives rappelant celles d’un rongeur n’en font pas un rongeur. [Centre des lémuriens de Duke, fiche sur l’aye-aye](https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye/)"
     },
     {
       "type": "heading",
@@ -82,7 +82,7 @@
   ],
   "sources": [
     {
-      "label": "Source: lemur.duke.edu",
+      "label": "Centre des lémuriens de Duke, fiche sur l’aye-aye",
       "url": "https://lemur.duke.edu/discover/meet-the-lemurs/aye-aye/"
     },
     {

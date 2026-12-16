@@ -3173,18 +3173,18 @@ export const articles: Article[] = [
   {
     "id": "123",
     "slug": "babylon-history-hammurabi-hanging-gardens",
-    "title": "BABYLON: THE RISE AND FALL OF THE ANCIENT WORLD’S GREATEST CITY",
+    "title": "Babylon Under Nebuchadnezzar II and the Persian Conquest",
     "seoTitle": "Babylon History: Hammurabi, Hanging Gardens and Its Fall",
     "metaDescription": "Explore ancient Babylon from Hammurabi to Nebuchadnezzar and Cyrus. Discover its laws, Ishtar Gate and scholarship, plus the evidence behind the Hanging Gardens.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "BABYLON",
-      "gold": "RISE AND FALL"
+      "red": "Babylon",
+      "gold": "Persian Conquest"
     },
     "excerpt": "A city of kings, scholars and enduring legends: the evidence behind Babylon’s empires, monumental splendour and long survival after conquest.",
     "category": "History",
     "date": "2026-09-22",
-    "lastUpdated": "2026-09-22",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/babylon-hammurabi-hanging-gardens-iraq.png",
     "coverAlt": "Imaginative reconstruction of ancient Babylon with a royal figure, blue gate, ziggurat and speculative elevated gardens",
@@ -7733,18 +7733,18 @@ export const articles: Article[] = [
   {
     "id": "105",
     "slug": "bajau-people-sea-nomads-diving",
-    "title": "THE BAJAU: THE PEOPLE WHO LIVE UNDERWATER",
+    "title": "Bajau Communities, Life at Sea and the Science of Diving",
     "seoTitle": "Bajau People: Sea Nomads, Diving and the Spleen Science",
     "metaDescription": "Who are the Bajau people? Explore sea nomad culture, measured diving abilities, enlarged spleen research and the pressures changing life at sea.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "THE BAJAU",
-      "gold": "LIVE UNDERWATER"
+      "red": "Bajau Communities",
+      "gold": "Science of Diving"
     },
     "excerpt": "The Bajau do not literally live underwater. Their maritime communities reveal something more fascinating: a life shaped by the sea, learned diving skills, intriguing human biology and difficult choices about the future.",
     "category": "Lifestyle",
     "date": "2026-09-19",
-    "lastUpdated": "2026-09-19",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/articles/bajau-spearfisher-above-a-coral-reef.png",
     "coverAlt": "Illustration of a Bajau spearfisher wearing wooden goggles above a coral reef, with boats and stilt houses at the water’s surface",

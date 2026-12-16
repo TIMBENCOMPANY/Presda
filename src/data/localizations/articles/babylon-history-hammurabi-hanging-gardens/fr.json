@@ -9,11 +9,11 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "BABYLONE : HAMMURABI, LES EMPIRES ET LE MYSTÈRE DES JARDINS SUSPENDUS",
+  "title": "Babylone sous Nabuchodonosor II et la conquête perse",
   "excerpt": "De l’essor d’Hammurabi aux portes de Nabuchodonosor, Babylone fut conquise, reconstruite et réinterprétée pendant des siècles. Voici ce que les archives établissent et ce qui demeure incertain.",
   "headlineHighlights": {
-    "red": "BABYLONE",
-    "gold": "JARDINS SUSPENDUS"
+    "red": "Babylone",
+    "gold": "conquête perse"
   },
   "seoTitle": "Babylone antique : Hammurabi, Nabuchodonosor et les jardins suspendus",
   "description": "L’histoire de Babylone, de Hammurabi à l’Empire néo-babylonien, avec les faits et incertitudes sur le Code, la porte d’Ishtar et les jardins suspendus.",
@@ -31,7 +31,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-22",
-  "updatedAt": "2026-09-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/babylon-hammurabi-hanging-gardens-iraq.png",
     "alt": "Reconstitution éditoriale imaginaire de Babylone avec porte bleue, murailles et jardins élevés ; elle ne représente pas une restitution archéologique certaine"
@@ -460,7 +460,7 @@
   ],
   "sources": [
     {
-      "label": "The Met : Babylone, par Michael Seymour",
+      "label": "Michael Seymour, histoire de Babylone pour le Met",
       "url": "https://www.metmuseum.org/essays/babylon"
     },
     {
