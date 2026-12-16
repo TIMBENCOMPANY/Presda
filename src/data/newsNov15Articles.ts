@@ -20885,22 +20885,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "583",
     "slug": "cas-morocco-senegal-afcon-2025-verdict",
-    "title": "CAS OVERTURNS MOROCCO'S AFCON 2025 TITLE DECISION, RESTORES SENEGAL AS CHAMPIONS",
-    "seoTitle": "CAS restores Senegal as AFCON 2025 champions",
+    "title": "CAS Confirms Senegal’s 1–0 Win in the AFCON 2025 Final",
+    "seoTitle": "CAS Confirms Senegal’s 1–0 Win in the AFCON 2025 Final",
     "metaDescription": "CAS overturns CAF’s forfeit ruling on November 24, 2026, restoring Senegal’s 1–0 AFCON final win. The verdict, legal reasoning and Morocco’s case explained.",
     "excerpt": "CAS overturns CAF’s forfeit ruling on November 24, 2026, restoring Senegal’s 1–0 AFCON final win. The verdict, legal reasoning and Morocco’s case explained.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-24",
-    "lastUpdated": "2026-11-24",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/cas-morocco-senegal-afcon-2025-verdict.jpg",
     "coverAlt": "Supplied editorial composite of a CAS plaque, Moroccan and Senegalese flags and federation-labelled case folders",
     "headlineHighlights": {
-      "red": "CAS",
-      "gold": "SENEGAL AS CHAMPIONS"
+      "red": "Senegal",
+      "gold": "AFCON 2025"
     },
     "tags": [
       "Breaking News",
@@ -20910,10 +20910,10 @@ export const newsNov15Articles: Article[] = [
       "Morocco"
     ],
     "content": [
-      "BREAKING NEWS: Senegal have been restored as AFCON 2025 champions after the Court of Arbitration for Sport overturned the CAF Appeal Board decision that recorded the final as a 3–0 forfeit win for Morocco. The November 24, 2026 outcome confirms Senegal’s 1–0 victory on the field. [AS: November 24 verdict and reproduction of the CAS media summary](https://as.com/futbol/internacional/insolito-senegal-recupera-la-copa-de-africa-f202611-n/) [Le Monde: November 24 ruling and the referee’s authority](https://www.lemonde.fr/football/article/2026/11/24/can-2025-le-tribunal-arbitral-du-sport-declare-le-senegal-champion-d-afrique-des-nations-au-detriment-du-maroc_6814779_1616938.html)",
+      "On November 24, 2026, the Court of Arbitration for Sport upheld Senegal’s appeal and confirmed its 1–0 win over Morocco in the AFCON 2025 final. The ruling overturned the 3–0 forfeit recorded in Morocco’s favour by the CAF Appeal Board. [CAS, November 24 decision summary](https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS%20Media%20Release_12295_decision.pdf)",
       "The decision resolves the result of the final, not every disciplinary consequence of its chaotic stoppage. Its central distinction is between a match the referee allowed to resume and finish, and one definitively abandoned because a team refused to continue. VG also reported Senegal’s restored title, attributing the result to Reuters. [VG: November 24 result attributed to Reuters](https://www.vg.no/sport/i/0vn6o0/afrikamesterskapet-2026-cas-har-konkludert-med-vinneren-av-skandalefinalen)",
       "## What CAS decided",
-      "According to the CAS media summary reproduced by AS, the panel upheld the Senegalese Football Federation’s appeal, set aside the CAF Appeal Board decision and reinstated the CAF Disciplinary Board decision. The practical result is confirmation of the final’s original 1–0 score for Senegal. AS reports that the panel’s decision was unanimous. [AS: November 24 verdict and reproduction of the CAS media summary](https://as.com/futbol/internacional/insolito-senegal-recupera-la-copa-de-africa-f202611-n/)",
+      "The panel reinstated the CAF Disciplinary Board’s decision. That distinction explains why the original score stands even though the appeal concerned a later administrative ruling. [CAS, November 24 decision summary](https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS%20Media%20Release_12295_decision.pdf)",
       "### The match result is restored, not replayed",
       "The reported order confirms the completed final rather than requiring another match. For readers following the succession of decisions, that means the decisive score is again the one achieved in Rabat, not the administrative 3–0 recorded in March. This is a ruling about the treatment of that particular final, not a new result produced by a replay.",
       "## Why the referee’s decision mattered",
@@ -20940,7 +20940,7 @@ export const newsNov15Articles: Article[] = [
       "Senegal’s restored result returns the focus to a second continental title, following the 2021 edition. CAF’s original match report identified the January victory as Senegal’s second. For Morocco, the successful March forfeit appeal no longer provides the basis for replacing the result of that final. [CAF: official report of the January 18 final](https://www.cafonline.com/afcon2025/news/gueye-extra-time-stunner-hands-senegal-totalenergies-caf-afcon-2025-title/)",
       "The immediate verified consequence is the sporting result and title outcome. This report does not infer a payment timetable, prize-money transfer, compensation award, fresh punishment or new appeal from that outcome. Each would require its own documented decision or announcement.",
       "## The legal source and the limits of this breaking report",
-      "The detailed explanation above follows CAS’s media summary as reproduced by AS, cross-checked against established reporting and the earlier CAS and CAF records. The court’s website blocked automated retrieval during research. PRESDA has not independently downloaded the complete binding written award and does not present the media summary as its full text. The summary itself states that the written decision controls legally. [AS: November 24 verdict and reproduction of the CAS media summary](https://as.com/futbol/internacional/insolito-senegal-recupera-la-copa-de-africa-f202611-n/)",
+      "This account draws on the court’s two-page release in case 12295. It summarizes the result and the panel’s reasoning. The full written award remains the authoritative text and was not independently reviewed here. [CAS, November 24 decision summary](https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS%20Media%20Release_12295_decision.pdf)",
       "The wider continental calendar continues separately from this case. For the next tournament’s planning, see [PRESDA’s report on AFCON 2027’s six host cities](/articles/afcon-2027-six-host-cities-kenya-tanzania-uganda/). The distinction between tournament administration, match authority and disciplinary accountability will remain central to how this final is remembered."
     ],
     "references": [
@@ -20983,6 +20983,10 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "Reuters via EgyptToday: decision timetable and October 8 hearing",
         "url": "https://www.egypttoday.com/Article/8/150749/CAS-to-release-Senegal-Africa-Cup-of-Nations-title-appeal"
+      },
+      {
+        "name": "CAS, November 24 decision summary",
+        "url": "https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS%20Media%20Release_12295_decision.pdf"
       }
     ],
     "relatedSlugs": [
@@ -21008,10 +21012,6 @@ export const newsNov15Articles: Article[] = [
       {
         "question": "What were Morocco’s main legal arguments?",
         "answer": "The FRMF argued that Senegal’s departure triggered Articles 82 and 84 and that disciplinary consequences were not protected by the field-of-play doctrine."
-      },
-      {
-        "question": "Has PRESDA reviewed the complete written award?",
-        "answer": "No. This report uses the CAS media summary reproduced by AS, corroborating reporting and earlier official records; the binding written award has not been independently retrieved."
       }
     ],
     "readingTime": "7 min read"
@@ -21019,34 +21019,32 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "578",
     "slug": "cardi-b-billboard-canada-first-global-woman-of-the-year-2026",
-    "title": "CARDI B NAMED BILLBOARD CANADA’S FIRST GLOBAL WOMAN OF THE YEAR",
-    "seoTitle": "Cardi B named Billboard Canada’s first Global Woman of the Year",
-    "metaDescription": "Billboard Canada selects Cardi B for its inaugural Global Woman of the Year honour, with the Toronto ceremony scheduled for November 24, 2026.",
-    "excerpt": "Billboard Canada selects Cardi B for its inaugural Global Woman of the Year honour, with the Toronto ceremony scheduled for November 24, 2026.",
+    "title": "Cardi B Accepts Billboard Canada’s First Global Woman of the Year Award",
+    "seoTitle": "Cardi B Accepts Billboard Canada’s First Global Woman of the Year Award",
+    "metaDescription": "Billboard Canada honoured Cardi B in Toronto on November 24, 2026. Her Canadian chart history helps explain the new international award.",
+    "excerpt": "Billboard Canada honoured Cardi B in Toronto on November 24, 2026. Her Canadian chart history helps explain the new international award.",
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-24",
-    "lastUpdated": "2026-11-24",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/cardi-b-billboard-canada-first-global-woman-of-the-year-2026.jpg",
     "coverAlt": "Supplied editorial portrait of Cardi B against a Billboard Canada backdrop",
     "headlineHighlights": {
-      "red": "CARDI B",
-      "gold": "GLOBAL WOMAN OF THE YEAR"
+      "red": "Cardi B",
+      "gold": "Billboard Canada"
     },
     "tags": [
       "CARDI B",
       "Paparazzi"
     ],
     "content": [
-      "Cardi B has been named Billboard Canada’s first Global Woman of the Year, a new distinction at the publication’s Women in Music celebration. The organiser has scheduled the presentation for November 24, 2026, at Rebel in Toronto. The selection is confirmed; an acceptance speech or completed appearance should not be inferred from the advance announcement. [Billboard Canada: first Global Woman of the Year announcement](https://ca.billboard.com/music/rb-hip-hop/cardi-b-global-woman-of-the-year-billboard-canada-women-in-music)",
-      "The honour arrives at the intersection of two stories: a rapper whose career has crossed national markets, and a Canadian music event broadening its international reach. Its significance lies in the particular award being introduced, rather than a claim that Cardi B has become Canadian or won a worldwide popularity vote.",
+      "Cardi B accepted Billboard Canada’s first Global Woman of the Year award in Toronto on November 24, 2026. In her acceptance speech, she credited the people who support her work. [Billboard Canada, ceremony highlights](https://ca.billboard.com/music/billboard-canada-women-in-music-2026-highlights-cardi-b)",
       "[[FIVE25_578]]",
       "## A new global category in Toronto",
       "Billboard Canada’s announced programme identifies the Global Woman of the Year award as presented by East Point. Summer Walker is named for Global Visionary and Bebe Rexha for Global Hitmaker. These are distinct honours within the same event, not interchangeable descriptions of one overall winner. [Billboard Canada: 2026 honourees and November 24 programme](https://ca.billboard.com/music/billboard-canada-women-in-music-2026-lineup)",
-      "The organisers are bringing performers, recording artists and executives into one programme. That breadth matters: a music career depends on live production, artist development and access to audiences as well as recordings. A recognition event can make those connections visible without functioning as a chart or an audited ranking of influence.",
       "## The recording career behind the recognition",
       "The Recording Academy’s account of the 2019 Grammys provides a firm landmark. Cardi B won Best Rap Album for her debut, Invasion of Privacy, at the 61st awards. Other nominees included Mac Miller’s Swimming, Nipsey Hussle’s Victory Lap, Pusha T’s Daytona and Travis Scott’s Astroworld. [Recording Academy: Cardi B’s 2019 Best Rap Album win](https://www.grammy.com/news/cardi-b-wins-best-rap-album-invasion-privacy-2019-grammys/)",
       "That award is separate from the new Canadian honour, both in institution and purpose. One recognised a particular recording in a competitive Grammy category; the other celebrates an artist’s wider impact. Keeping the distinction clear avoids turning a career tribute into an invented album award.",
@@ -21057,10 +21055,7 @@ export const newsNov15Articles: Article[] = [
       "Recorded popularity and touring describe different relationships with an audience. Chart entries show a song’s place within a defined market and measurement period. Concerts turn that listening relationship into a shared physical event. Neither should be treated as a substitute for the other, or as proof of undisclosed revenues.",
       "## A programme that also spotlights emerging talent",
       "The 2026 lineup includes Faouzia’s Breakthrough Award, presented by FACTOR, alongside Chxrry’s Rising Star recognition. Executive and music-education honours widen the focus beyond celebrity attendance. Readers can explore the chart context in [PRESDA’s report on Faouzia’s Hot 100 debut](/articles/faouzia-unethical-us-billboard-hot-100-debut-95/). [Billboard Canada: 2026 honourees and November 24 programme](https://ca.billboard.com/music/billboard-canada-women-in-music-2026-lineup)",
-      "The event’s own page sets out its aim of placing Canadian artists and industry figures alongside international stars. That is an organiser’s stated ambition, rather than independent proof of commercial outcomes. It nevertheless explains why a global award can sit within a nationally branded celebration. [Billboard Canada: official Women in Music event](https://ca.billboard.com/womeninmusic2026)",
-      "## What is confirmed before the ceremony",
-      "As checked on November 24, the published announcement establishes the recipient, award title, date and venue. This article reports that selection. It does not invent a red-carpet appearance, outfit, quotation or performance, and the supplied hero portrait should not be read as documentary evidence of attendance.",
-      "Cardi B’s selection is a concrete addition to the event’s identity. The more lasting question is how recognition translates into opportunities for the artists and workers sharing its stage. That will be judged through subsequent work and access, rather than the prestige language of a single evening."
+      "The event’s own page sets out its aim of placing Canadian artists and industry figures alongside international stars. That is an organiser’s stated ambition, rather than independent proof of commercial outcomes. It nevertheless explains why a global award can sit within a nationally branded celebration. [Billboard Canada: official Women in Music event](https://ca.billboard.com/womeninmusic2026)"
     ],
     "references": [
       {
@@ -21078,30 +21073,17 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "Billboard Canada: official Women in Music event",
         "url": "https://ca.billboard.com/womeninmusic2026"
+      },
+      {
+        "name": "Billboard Canada, ceremony highlights",
+        "url": "https://ca.billboard.com/music/billboard-canada-women-in-music-2026-highlights-cardi-b"
       }
     ],
     "relatedSlugs": [
       "faouzia-unethical-us-billboard-hot-100-debut-95"
     ],
-    "faq": [
-      {
-        "question": "What award has Cardi B been named for?",
-        "answer": "Billboard Canada’s inaugural Global Woman of the Year award."
-      },
-      {
-        "question": "When is the ceremony scheduled?",
-        "answer": "November 24, 2026, at Rebel in Toronto."
-      },
-      {
-        "question": "Is this a Grammy Award?",
-        "answer": "No. It is a Billboard Canada Women in Music honour, separate from the Grammys."
-      },
-      {
-        "question": "Does the supplied portrait prove attendance?",
-        "answer": "No. Its provenance as an image of that ceremony has not been authenticated."
-      }
-    ],
-    "readingTime": "5 min read"
+    "faq": [],
+    "readingTime": "3 min read"
   },
   {
     "id": "579",

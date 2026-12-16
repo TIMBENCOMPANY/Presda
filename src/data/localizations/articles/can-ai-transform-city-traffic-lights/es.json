@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El control adaptativo recoge datos, evalúa condiciones y modifica los tiempos. La Administración Federal de Carreteras de Estados Unidos lo describe como una tecnología de transporte consolidada. «Adaptativo» no significa automáticamente aprendizaje automático: puede utilizar reglas u optimización. La detección y las comunicaciones fiables son requisitos con independencia de la etiqueta del software. [Fuente: www.fhwa.dot.gov](https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/asct-faqs.cfm)"
+      "text": "El control adaptativo recoge datos, evalúa condiciones y modifica los tiempos. La Administración Federal de Carreteras de Estados Unidos lo describe como una tecnología de transporte consolidada. «Adaptativo» no significa automáticamente aprendizaje automático: puede utilizar reglas u optimización. La detección y las comunicaciones fiables son requisitos con independencia de la etiqueta del software. [Administración Federal de Carreteras, control adaptativo de semáforos](https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/asct-faqs.cfm)"
     },
     {
       "type": "paragraph",
@@ -90,7 +90,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.fhwa.dot.gov",
+      "label": "Administración Federal de Carreteras, control adaptativo de semáforos",
       "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/asct-faqs.cfm"
     },
     {

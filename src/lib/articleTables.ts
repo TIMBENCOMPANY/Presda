@@ -7251,11 +7251,11 @@ export const articleTables: Record<string, ArticleTableConfig> = {
       ],
       [
         "Ceremony",
-        "Scheduled November 24, 2026, Rebel, Toronto"
+        "November 24, 2026 in Toronto"
       ],
       [
         "Status",
-        "Selection confirmed; advance announcement is not an acceptance report"
+        "Cardi B accepted the award"
       ]
     ],
     "minWidthClass": "min-w-[400px]",

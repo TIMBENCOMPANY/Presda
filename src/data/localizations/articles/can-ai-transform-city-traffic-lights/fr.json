@@ -41,7 +41,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La régulation adaptative recueille des données de circulation, évalue la situation et ajuste les réglages. L’administration fédérale américaine des routes la décrit comme une technologie déjà établie. « Adaptatif » ne signifie pas automatiquement apprentissage automatique : des règles ou une optimisation peuvent suffire. Des capteurs et des communications fiables restent indispensables. [Source: www.fhwa.dot.gov](https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/asct-faqs.cfm)"
+      "text": "La régulation adaptative recueille des données de circulation, évalue la situation et ajuste les réglages. L’administration fédérale américaine des routes la décrit comme une technologie déjà établie. « Adaptatif » ne signifie pas automatiquement apprentissage automatique : des règles ou une optimisation peuvent suffire. Des capteurs et des communications fiables restent indispensables. [Administration fédérale des routes, régulation adaptative des feux](https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/asct-faqs.cfm)"
     },
     {
       "type": "paragraph",
@@ -90,7 +90,7 @@
   ],
   "sources": [
     {
-      "label": "Source: www.fhwa.dot.gov",
+      "label": "Administration fédérale des routes, régulation adaptative des feux",
       "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc-1/asct-faqs.cfm"
     },
     {

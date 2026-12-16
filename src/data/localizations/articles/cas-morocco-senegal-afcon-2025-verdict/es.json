@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-24",
     "terminologyChecked": true
   },
-  "title": "EL TAS ANULA LA DECISIÓN SOBRE EL TÍTULO DE MARRUECOS EN LA CAN 2025 Y RESTITUYE A SENEGAL COMO CAMPEÓN",
-  "seoTitle": "CAN 2025: el TAS devuelve el título a Senegal",
+  "title": "El TAS confirma la victoria de Senegal en la final de la Copa Africana de 2025",
+  "seoTitle": "El TAS confirma la victoria de Senegal en la final de la Copa Africana de 2025",
   "description": "El TAS revoca el fallo de la CAF el 24 de noviembre de 2026 y confirma el triunfo 1-0 de Senegal. El veredicto, sus motivos y la posición de Marruecos.",
   "excerpt": "El TAS revoca el fallo de la CAF el 24 de noviembre de 2026 y confirma el triunfo 1-0 de Senegal. El veredicto, sus motivos y la posición de Marruecos.",
   "headlineHighlights": {
-    "red": "EL TAS",
-    "gold": "SENEGAL COMO CAMPEÓN"
+    "red": "Senegal",
+    "gold": "2025"
   },
   "keywords": [
     "EL TAS",
@@ -25,7 +25,7 @@
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-24",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/cas-morocco-senegal-afcon-2025-verdict.jpg",
     "alt": "Montaje editorial suministrado de una placa del TAS, banderas de Marruecos y Senegal y carpetas con símbolos de sus federaciones",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "ÚLTIMA HORA: Senegal recupera el título de la CAN 2025 después de que el Tribunal de Arbitraje Deportivo anulara la decisión del Comité de Apelación de la CAF que registraba un triunfo 3-0 de Marruecos por incomparecencia. El desenlace del 24 de noviembre de 2026 confirma la victoria senegalesa 1-0 sobre el terreno. [Fuente · as.com](https://as.com/futbol/internacional/insolito-senegal-recupera-la-copa-de-africa-f202611-n/) [Fuente · www.lemonde.fr](https://www.lemonde.fr/football/article/2026/11/24/can-2025-le-tribunal-arbitral-du-sport-declare-le-senegal-champion-d-afrique-des-nations-au-detriment-du-maroc_6814779_1616938.html)"
+      "text": "El 24 de noviembre de 2026, el Tribunal de Arbitraje Deportivo estimó el recurso de Senegal y confirmó su victoria por 1–0 ante Marruecos en la final de la Copa Africana de 2025. El TAS anuló la decisión del órgano de apelación de la CAF que daba el triunfo a Marruecos por 3–0 por incomparecencia. [TAS, resumen de la decisión del 24 de noviembre](https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS%20Media%20Release_12295_decision.pdf)"
     },
     {
       "type": "paragraph",
@@ -47,7 +47,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Según el resumen del TAS para los medios reproducido por AS, el panel admitió el recurso de la Federación Senegalesa de Fútbol, anuló la decisión del Comité de Apelación de la CAF y restableció la del Comité Disciplinario. La consecuencia práctica es confirmar el 1-0 original de Senegal. AS informa de una decisión unánime. [Fuente · as.com](https://as.com/futbol/internacional/insolito-senegal-recupera-la-copa-de-africa-f202611-n/)"
+      "text": "El tribunal restableció la decisión del órgano disciplinario de la CAF. Así se mantiene el marcador del campo pese a la resolución administrativa posterior que motivó el recurso. [TAS, resumen de la decisión del 24 de noviembre](https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS%20Media%20Release_12295_decision.pdf)"
     },
     {
       "type": "subheading",
@@ -182,7 +182,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La explicación detallada sigue el resumen del TAS reproducido por AS, contrastado con medios establecidos y documentos anteriores de la CAF y el tribunal. La web del TAS bloqueó la descarga automatizada durante la investigación. PRESDA no ha obtenido independientemente el laudo escrito íntegro y vinculante, ni presenta el resumen como su texto completo. El propio resumen recuerda que jurídicamente rige la decisión escrita. [Fuente · as.com](https://as.com/futbol/internacional/insolito-senegal-recupera-la-copa-de-africa-f202611-n/)"
+      "text": "Este artículo se basa en el comunicado de dos páginas del TAS sobre el caso 12295. El documento resume el resultado y el razonamiento del tribunal. El texto íntegro del laudo, que es el que tiene valor jurídico, no se ha revisado aquí. [TAS, resumen de la decisión del 24 de noviembre](https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS%20Media%20Release_12295_decision.pdf)"
     },
     {
       "type": "paragraph",
@@ -229,6 +229,10 @@
     {
       "label": "Fuente · www.egypttoday.com",
       "url": "https://www.egypttoday.com/Article/8/150749/CAS-to-release-Senegal-Africa-Cup-of-Nations-title-appeal"
+    },
+    {
+      "label": "TAS, resumen de la decisión del 24 de noviembre",
+      "url": "https://www.tas-cas.org/generated/assets/lists/dceab111-07bc-435f-b5f9-de88eff9db72/CAS%20Media%20Release_12295_decision.pdf"
     }
   ],
   "faq": [
@@ -251,10 +255,6 @@
     {
       "question": "¿Cuáles eran los argumentos principales de Marruecos?",
       "answer": "La FRMF invocaba los artículos 82 y 84 y sostenía que las consecuencias disciplinarias no estaban protegidas por la doctrina del terreno de juego."
-    },
-    {
-      "question": "¿PRESDA ha revisado el laudo escrito íntegro?",
-      "answer": "No. El artículo utiliza el resumen del TAS reproducido por AS, información concordante y documentos oficiales anteriores. El laudo completo no se ha obtenido independientemente."
     }
   ],
   "readingTimeMinutes": 8

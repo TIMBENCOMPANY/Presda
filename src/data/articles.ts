@@ -9061,18 +9061,18 @@ export const articles: Article[] = [
   {
     "id": "100",
     "slug": "carthage-hannibal-punic-wars-tunisia-history",
-    "title": "CARTHAGE: THE EMPIRE THAT ALMOST BROUGHT ROME TO ITS KNEES",
+    "title": "Carthage, Mediterranean Trade and the Rivalry With Rome",
     "seoTitle": "Carthage: Hannibal, the Punic Wars and Ancient Tunisia",
     "metaDescription": "Explore Carthage’s rise in ancient Tunisia, its trade and navy, Hannibal’s wars with Rome, and the evidence behind child sacrifice and the salting myth.",
     "schemaType": "Article",
     "headlineHighlights": {
-      "red": "CARTHAGE",
-      "gold": "ROME"
+      "red": "Carthage",
+      "gold": "Rome"
     },
     "excerpt": "A North African maritime power, a general who shook Rome and a civilization larger than its wars. Discover Carthage’s wealth, people, destruction and contested legacy.",
     "category": "History",
     "date": "2026-09-17",
-    "lastUpdated": "2026-09-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/carthage-hannibal-punic-empire.webp",
     "coverAlt": "Editorial reconstruction of a Carthaginian commander overlooking a moonlit harbor in ancient Tunisia",
