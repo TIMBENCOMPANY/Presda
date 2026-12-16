@@ -9,7 +9,7 @@
     "reviewedAt": "2026-11-16",
     "terminologyChecked": true
   },
-  "title": "علي بابا تطلق Qwen4-Max لمنافسة أقوى نماذج الذكاء الاصطناعي في العالم",
+  "title": "علي بابا تطلق Qwen4-Max بعد مرحلة تجريبية محدودة",
   "seoTitle": "إطلاق Qwen4-Max من علي بابا ومواصفاته وأسعاره",
   "description": "أطلقت علي بابا نموذج Qwen4-Max القادر على تحليل الصور بنافذة سياق تبلغ مليون رمز. إليك معنى الأرقام وطريقة الوصول.",
   "excerpt": "أطلقت علي بابا نموذج Qwen4-Max القادر على تحليل الصور بنافذة سياق تبلغ مليون رمز. إليك معنى الأرقام وطريقة الوصول.",
@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-16",
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/alibaba-qwen4-max-ai-model-illustration.jpg",
     "alt": "رسم لموجة تحمل شعار كوين فوق خوادم وبجوار شعارات منافسين",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "أطلقت علي بابا نموذج Qwen4-Max في 16 نوفمبر 2026 بعد إتاحته لفترة محدودة في وقت سابق من الشهر. ويجمع النموذج بين تحليل الصور ونافذة سياق تبلغ مليون رمز. وتطرحه الشركة لمهام تستغرق أكثر من إجابة سريعة، مثل قراءة رسوم بيانية أو العمل على مشروع برمجي. ويضيف الإطلاق خدمة جديدة يمكن مقارنتها بالنماذج الرائدة. [المصدر · www.alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [المصدر · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
+      "text": "أطلقت علي بابا نموذج Qwen4-Max في 16 نوفمبر 2026 بعد إتاحته لفترة محدودة في وقت سابق من الشهر. ويجمع النموذج بين تحليل الصور ونافذة سياق تبلغ مليون رمز. وتطرحه الشركة لمهام تستغرق أكثر من إجابة سريعة، مثل قراءة رسوم بيانية أو العمل على مشروع برمجي. ويضيف الإطلاق خدمة جديدة يمكن مقارنتها بالنماذج الرائدة. [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [المصدر · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تقول الشركة إن للنموذج 2.4 تريليون معامل إجمالاً، ويُفعّل 71 ملياراً منها لكل رمز. والمعاملات قيم عددية يتعلمها النظام وتؤثر في إجاباته. وتوجه بنية مزيج الخبراء كل رمز إلى أجزاء مختارة من الشبكة. يشير الرقم الأكبر إلى الحجم الإجمالي، فيما يصف الأصغر مقدار ما يُستخدم في معالجة رمز واحد. وتقاس سرعة الاستجابة أيضاً بطول المدخلات والجهد الحسابي وحجم الطلب على الخدمة. [المصدر · www.alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1)"
+      "text": "تقول الشركة إن للنموذج 2.4 تريليون معامل إجمالاً، ويُفعّل 71 ملياراً منها لكل رمز. والمعاملات قيم عددية يتعلمها النظام وتؤثر في إجاباته. وتوجه بنية مزيج الخبراء كل رمز إلى أجزاء مختارة من الشبكة. يشير الرقم الأكبر إلى الحجم الإجمالي، فيما يصف الأصغر مقدار ما يُستخدم في معالجة رمز واحد. وتقاس سرعة الاستجابة أيضاً بطول المدخلات والجهد الحسابي وحجم الطلب على الخدمة. [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1)"
     },
     {
       "type": "table",
@@ -82,7 +82,7 @@
     },
     {
       "type": "paragraph",
-      "text": "أفادت علي بابا بأن النموذج حل سادساً في Code Arena عند الإطلاق. وتقيس تلك المرتبة أداءه وفق قواعد محددة وفي وقت معين. وقد تختلف النتائج عند فحص مشروع آخر أو لغة أخرى. كما ذكرت الشركة أن الاستهلاك انخفض 35٪ وأن متوسط تكلفة المهمة تراجع بنحو 60٪ مقارنة بـQwen3.8-Max في وضع الاستدلال المكثف ضمن اختبارها Work360. ولا تنطبق هذه النسب تلقائياً على كل عميل. [المصدر · www.alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1)"
+      "text": "أفادت علي بابا بأن النموذج حل سادساً في Code Arena عند الإطلاق. وتقيس تلك المرتبة أداءه وفق قواعد محددة وفي وقت معين. وقد تختلف النتائج عند فحص مشروع آخر أو لغة أخرى. كما ذكرت الشركة أن الاستهلاك انخفض 35٪ وأن متوسط تكلفة المهمة تراجع بنحو 60٪ مقارنة بـQwen3.8-Max في وضع الاستدلال المكثف ضمن اختبارها Work360. ولا تنطبق هذه النسب تلقائياً على كل عميل. [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1)"
     },
     {
       "type": "subheading",
@@ -98,11 +98,11 @@
     },
     {
       "type": "paragraph",
-      "text": "تعرض الشركة واجهة برمجية وباقة رموز عبر QwenCloud، وتذكر أيضاً QwenWork وQwenStudio. ويخص سعر 0.075 دولار لكل مليون رمز المدخلات المؤهلة لإعادة الاستخدام من الذاكرة المؤقتة الضمنية. وقد يكون للمدخلات الجديدة والمخرجات سعر مختلف. لذلك يفيد قياس التكلفة لكل مهمة مكتملة ومراجعة جدول الأسعار كاملاً. [المصدر · www.alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [المصدر · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
+      "text": "تعرض الشركة واجهة برمجية وباقة رموز عبر QwenCloud، وتذكر أيضاً QwenWork وQwenStudio. ويخص سعر 0.075 دولار لكل مليون رمز المدخلات المؤهلة لإعادة الاستخدام من الذاكرة المؤقتة الضمنية. وقد يكون للمدخلات الجديدة والمخرجات سعر مختلف. لذلك يفيد قياس التكلفة لكل مهمة مكتملة ومراجعة جدول الأسعار كاملاً. [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [المصدر · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
     },
     {
       "type": "paragraph",
-      "text": "تُقدّم الشركة النموذج الأبرز كخدمة مستضافة بأوزان مغلقة. وتعتزم إتاحة نماذج أصغر من عائلة Qwen4 بأوزان قابلة للتنزيل. وهذا مهم للمؤسسات التي تحتاج إلى تشغيل النماذج داخل بنيتها التحتية. اقرأ أيضاً [استثمارات سامسونغ في مراكز بيانات الذكاء الاصطناعي](/articles/samsung-ai-data-center-expansion/). [المصدر · www.alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [المصدر · thenextweb.com](https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights)"
+      "text": "تُقدّم الشركة النموذج الأبرز كخدمة مستضافة بأوزان مغلقة. وتعتزم إتاحة نماذج أصغر من عائلة Qwen4 بأوزان قابلة للتنزيل. وهذا مهم للمؤسسات التي تحتاج إلى تشغيل النماذج داخل بنيتها التحتية. اقرأ أيضاً [استثمارات سامسونغ في مراكز بيانات الذكاء الاصطناعي](/articles/samsung-ai-data-center-expansion/). [علي بابا كلاود، بيان إطلاق Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [المصدر · thenextweb.com](https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights)"
     },
     {
       "type": "subheading",
@@ -115,7 +115,7 @@
   ],
   "sources": [
     {
-      "label": "المصدر · www.alibabacloud.com",
+      "label": "علي بابا كلاود، بيان إطلاق Qwen4-Max",
       "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1"
     },
     {

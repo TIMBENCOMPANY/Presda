@@ -31034,22 +31034,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "486",
     "slug": "ainu-indigenous-japan-history",
-    "title": "THE AINU: JAPAN'S INDIGENOUS PEOPLE AND THEIR FORGOTTEN HISTORY",
+    "title": "Ainu History and Culture in Hokkaido and Beyond",
     "seoTitle": "Ainu history, Indigenous recognition and language in Japan",
     "metaDescription": "Trace Ainu history from northern trade and Meiji-era assimilation to legal recognition, language teaching and the National Ainu Museum.",
     "excerpt": "Trace Ainu history from northern trade and Meiji-era assimilation to legal recognition, language teaching and the National Ainu Museum.",
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-17",
-    "lastUpdated": "2026-11-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/ainu-indigenous-japan-history.jpg",
     "coverAlt": "Editorial illustration of four performers wearing garments inspired by Ainu textile patterns",
     "headlineHighlights": {
-      "red": "THE AINU",
-      "gold": "INDIGENOUS PEOPLE"
+      "red": "Ainu",
+      "gold": "Hokkaido"
     },
     "tags": [
       "THE AINU",
@@ -31128,22 +31128,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "478",
     "slug": "alibaba-qwen4-max-ai-model-launch",
-    "title": "ALIBABA LAUNCHES QWEN4-MAX TO CHALLENGE THE WORLD'S TOP AI MODELS",
+    "title": "Alibaba Releases Qwen4-Max After a Limited Preview",
     "seoTitle": "Alibaba Qwen4-Max launch and benchmark results",
     "metaDescription": "Alibaba releases Qwen4-Max with vision and a million-token context window. What do the benchmarks, hosted access and cache price mean?",
     "excerpt": "Alibaba releases Qwen4-Max with vision and a million-token context window. What do the benchmarks, hosted access and cache price mean?",
     "category": "AI",
     "schemaType": "NewsArticle",
     "date": "2026-11-16",
-    "lastUpdated": "2026-11-16",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/alibaba-qwen4-max-ai-model-illustration.jpg",
     "coverAlt": "Illustrated Qwen wave rising over a server room alongside rival logos",
     "headlineHighlights": {
-      "red": "ALIBABA",
-      "gold": "QWEN4-MAX"
+      "red": "Alibaba",
+      "gold": "Qwen4-Max"
     },
     "tags": [
       "ALIBABA",

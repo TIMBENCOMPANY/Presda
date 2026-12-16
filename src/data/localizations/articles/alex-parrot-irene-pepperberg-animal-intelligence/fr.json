@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-22",
     "terminologyChecked": true
   },
-  "title": "Alex le perroquet : l'oiseau qui a défié l'intelligence humaine",
+  "title": "Ce qu’Alex le perroquet a appris sur les couleurs et les formes",
   "seoTitle": "Alex le perroquet : ce que la recherche a démontré",
   "description": "Découvrez les travaux d'Irene Pepperberg sur Alex : mots, couleurs, formes, ressemblances, nombres, limites scientifiques et cognition animale.",
   "excerpt": "Découvrez les travaux d'Irene Pepperberg sur Alex : mots, couleurs, formes, ressemblances, nombres, limites scientifiques et cognition animale.",
   "headlineHighlights": {
     "red": "Alex le perroquet",
-    "gold": "l'intelligence humaine"
+    "gold": "couleurs"
   },
   "keywords": [
     "Alex le perroquet",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-22",
-  "updatedAt": "2026-10-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bird-alex-hero.png",
     "alt": "Illustration d'un perroquet gris manipulant des blocs colorés dans un laboratoire de cognition"
@@ -174,7 +174,7 @@
   ],
   "sources": [
     {
-      "label": "The Foundation's mission",
+      "label": "Fondation Alex, objectifs des recherches",
       "url": "https://alexfoundation.org/about/"
     },
     {

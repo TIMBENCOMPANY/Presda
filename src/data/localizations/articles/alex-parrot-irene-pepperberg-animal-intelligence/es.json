@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-22",
     "terminologyChecked": true
   },
-  "title": "Alex el loro: el ave que desafió la inteligencia humana",
+  "title": "Lo que aprendió el loro Alex sobre colores y formas",
   "seoTitle": "Alex el loro: lo que demostró la investigación",
   "description": "Explora el trabajo de Irene Pepperberg con Alex: palabras, colores, formas, semejanzas, números, límites científicos y cognición animal.",
   "excerpt": "Explora el trabajo de Irene Pepperberg con Alex: palabras, colores, formas, semejanzas, números, límites científicos y cognición animal.",
   "headlineHighlights": {
-    "red": "Alex el loro",
-    "gold": "inteligencia humana"
+    "red": "loro Alex",
+    "gold": "colores y formas"
   },
   "keywords": [
     "Alex el loro",
@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-22",
-  "updatedAt": "2026-10-22",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bird-alex-hero.png",
     "alt": "Ilustración de un loro gris africano manipulando bloques de colores en un laboratorio de cognición"
@@ -174,7 +174,7 @@
   ],
   "sources": [
     {
-      "label": "The Foundation's mission",
+      "label": "Fundación Alex, objetivos de las investigaciones",
       "url": "https://alexfoundation.org/about/"
     },
     {

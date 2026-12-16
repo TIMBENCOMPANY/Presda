@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-16",
     "terminologyChecked": true
   },
-  "title": "ALIBABA LANZA QWEN4-MAX PARA DESAFIAR A LOS MEJORES MODELOS DE IA DEL MUNDO",
+  "title": "Alibaba lanza Qwen4-Max tras una fase de acceso limitado",
   "seoTitle": "Qwen4-Max de Alibaba: acceso, funciones y pruebas",
   "description": "Alibaba lanza Qwen4-Max con visión y un millón de tokens de contexto. Qué significan sus cifras, su precio y el acceso al modelo.",
   "excerpt": "Alibaba lanza Qwen4-Max con visión y un millón de tokens de contexto. Qué significan sus cifras, su precio y el acceso al modelo.",
   "headlineHighlights": {
-    "red": "ALIBABA",
-    "gold": "QWEN4-MAX"
+    "red": "Alibaba",
+    "gold": "Qwen4-Max"
   },
   "keywords": [
     "ALIBABA",
@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-16",
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/alibaba-qwen4-max-ai-model-illustration.jpg",
     "alt": "Ilustración de una ola de Qwen sobre servidores junto a logotipos rivales",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Alibaba lanzó Qwen4-Max el 16 de noviembre de 2026 tras una fase de acceso limitado. El modelo estrella admite imágenes y ofrece una ventana de contexto de un millón de tokens. La empresa lo dirige a tareas que requieren más de una respuesta breve, como examinar gráficos o trabajar en un proyecto de código. El estreno añade un servicio alojado a la lista de sistemas avanzados que pueden comparar los desarrolladores. [Fuente · www.alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [Fuente · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
+      "text": "Alibaba lanzó Qwen4-Max el 16 de noviembre de 2026 tras una fase de acceso limitado. El modelo estrella admite imágenes y ofrece una ventana de contexto de un millón de tokens. La empresa lo dirige a tareas que requieren más de una respuesta breve, como examinar gráficos o trabajar en un proyecto de código. El estreno añade un servicio alojado a la lista de sistemas avanzados que pueden comparar los desarrolladores. [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [Fuente · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
     },
     {
       "type": "heading",
@@ -43,7 +43,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Alibaba anuncia 2,4 billones de parámetros totales y 71.000 millones activos por token. Los parámetros son valores aprendidos que intervienen en las respuestas. En una mezcla de expertos dispersa, un mecanismo dirige cada token a ciertas partes de la red. Una cifra describe el tamaño global del modelo y la otra la parte activa para una unidad de entrada. La espera también depende de la longitud de la solicitud, del esfuerzo de razonamiento y de la carga del servicio. [Fuente · www.alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1)"
+      "text": "Alibaba anuncia 2,4 billones de parámetros totales y 71.000 millones activos por token. Los parámetros son valores aprendidos que intervienen en las respuestas. En una mezcla de expertos dispersa, un mecanismo dirige cada token a ciertas partes de la red. Una cifra describe el tamaño global del modelo y la otra la parte activa para una unidad de entrada. La espera también depende de la longitud de la solicitud, del esfuerzo de razonamiento y de la carga del servicio. [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1)"
     },
     {
       "type": "table",
@@ -82,7 +82,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Alibaba situó el modelo en sexto lugar en Code Arena durante el lanzamiento. La clasificación refleja las reglas y la fecha de esa evaluación. Los resultados pueden cambiar con otro repositorio o idioma. En su prueba propia Work360, la compañía comunicó un 35 % menos de tokens y un coste por tarea alrededor de un 60 % inferior frente a Qwen3.8-Max en su modo de mayor razonamiento. Los porcentajes corresponden a esa comparación concreta. [Fuente · www.alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1)"
+      "text": "Alibaba situó el modelo en sexto lugar en Code Arena durante el lanzamiento. La clasificación refleja las reglas y la fecha de esa evaluación. Los resultados pueden cambiar con otro repositorio o idioma. En su prueba propia Work360, la compañía comunicó un 35 % menos de tokens y un coste por tarea alrededor de un 60 % inferior frente a Qwen3.8-Max en su modo de mayor razonamiento. Los porcentajes corresponden a esa comparación concreta. [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1)"
     },
     {
       "type": "subheading",
@@ -98,11 +98,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Alibaba ofrece la API y un plan de tokens en QwenCloud y también cita QwenWork y QwenStudio. El precio destacado, 0,075 dólares por millón de tokens, se aplica a las entradas elegibles que ya están en la caché implícita. Las entradas nuevas y las respuestas pueden tener otras tarifas. Para presupuestar el servicio, interesa mirar la tabla completa y medir el coste por tarea resuelta. [Fuente · www.alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [Fuente · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
+      "text": "Alibaba ofrece la API y un plan de tokens en QwenCloud y también cita QwenWork y QwenStudio. El precio destacado, 0,075 dólares por millón de tokens, se aplica a las entradas elegibles que ya están en la caché implícita. Las entradas nuevas y las respuestas pueden tener otras tarifas. Para presupuestar el servicio, interesa mirar la tabla completa y medir el coste por tarea resuelta. [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [Fuente · technode.com](https://technode.com/2026/11/16/alibaba-launches-qwen4-max-with-lower-api-prices-and-a-million-token-context-window/)"
     },
     {
       "type": "paragraph",
-      "text": "Los pesos del modelo Max permanecen cerrados. Alibaba prevé otros modelos Qwen4 más pequeños con pesos descargables, una diferencia importante para las organizaciones que gestionan su propia infraestructura. Véase también [cómo Samsung invierte en centros de datos de IA](/articles/samsung-ai-data-center-expansion/). [Fuente · www.alibabacloud.com](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [Fuente · thenextweb.com](https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights)"
+      "text": "Los pesos del modelo Max permanecen cerrados. Alibaba prevé otros modelos Qwen4 más pequeños con pesos descargables, una diferencia importante para las organizaciones que gestionan su propia infraestructura. Véase también [cómo Samsung invierte en centros de datos de IA](/articles/samsung-ai-data-center-expansion/). [Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1) [Fuente · thenextweb.com](https://thenextweb.com/news/alibaba-launches-qwen4-max-flagship-ai-model-without-open-weights)"
     },
     {
       "type": "subheading",
@@ -115,7 +115,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente · www.alibabacloud.com",
+      "label": "Alibaba Cloud, anuncio del lanzamiento de Qwen4-Max",
       "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max?_p_lc=1"
     },
     {

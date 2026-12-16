@@ -117,14 +117,14 @@ export const birdBatchArticles: Article[] = [
   {
     "id": "316",
     "slug": "alex-parrot-irene-pepperberg-animal-intelligence",
-    "title": "Alex the Parrot: The Bird That Challenged Human Intelligence",
+    "title": "What Alex the Parrot Learned About Colors and Shapes",
     "seoTitle": "Alex the Parrot: What His Research Really Showed",
     "metaDescription": "Explore Irene Pepperberg's work with Alex: meaningful labels, colors, shapes, same and different, numbers, scientific limits and animal cognition.",
     "excerpt": "Explore Irene Pepperberg's work with Alex: meaningful labels, colors, shapes, same and different, numbers, scientific limits and animal cognition.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-10-22",
-    "lastUpdated": "2026-10-22",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "9 min read",
@@ -132,7 +132,7 @@ export const birdBatchArticles: Article[] = [
     "coverAlt": "Editorial illustration of an African grey parrot handling colored blocks in a cognition laboratory",
     "headlineHighlights": {
       "red": "Alex the Parrot",
-      "gold": "Human Intelligence"
+      "gold": "Colors and Shapes"
     },
     "tags": [
       "Alex the parrot",
