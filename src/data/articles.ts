@@ -18606,19 +18606,19 @@ export const articles: Article[] = [
   {
     id: "065",
     slug: "lonely-genius-great-minds-solitude-creativity",
-    title: "THE LONELY GENIUS: WHY HISTORY'S GREATEST MINDS OFTEN LIVED DIFFERENTLY",
-    seoTitle: "The Lonely Genius: Why Great Minds Often Lived Differently | PRESDA",
+    title: "Solitude and creative work in the lives of Leonardo da Vinci and Isaac Newton",
+    seoTitle: "Solitude and creative work in the lives of Leonardo da Vinci and Isaac Newton",
     metaDescription:
       "From Leonardo da Vinci and Newton to Van Gogh, Tesla and Nietzsche, explore the complicated relationship between genius, creativity, obsession, solitude and loneliness.",
     headlineHighlights: {
-      red: "LONELY GENIUS",
-      gold: "GREATEST MINDS"
+      red: "Leonardo da Vinci",
+      gold: "Isaac Newton"
     },
     excerpt:
       "Leonardo da Vinci, Isaac Newton, Vincent van Gogh, Nikola Tesla and other extraordinary minds often lived with obsession, solitude and intense inner worlds. But solitude and loneliness are not the same thing.",
     category: "Lifestyle",
     date: "2026-09-14",
-    lastUpdated: "2026-09-14",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/articles/lonely-genius-great-minds-solitude-creativity.png",
     coverAlt:

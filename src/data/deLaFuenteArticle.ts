@@ -1,5 +1,6 @@
 import type { Article } from "@/data/articles";
 export const deLaFuenteSources = {
+ ceremony:{name:"UCAM investiture report, October 15",url:"https://www.ucam.edu/noticias/ucam-ensalza-valores-luis-fuente-su-investidura-como-doctor-honoris-causa"},
  announcement:{name:"UCAM: honorary doctorate announcement, September 11, 2026",url:"https://www.ucam.edu/noticias/luis-fuente-sera-investido-doctor-honoris-causa-ucam"},
  doctorate:{name:"UCAM: doctoral studies and original research requirements",url:"https://investigacion.ucam.edu/portal-doctorando"},
  biography:{name:"RFEF: De la Fuente presents his autobiography",url:"https://rfef.es/es/noticias/luis-de-la-fuente-presenta-su-autobiografia-la-vida-se-entrena-cada-dia"},
@@ -15,19 +16,19 @@ export const deLaFuenteSources = {
 const cite=(...keys:(keyof typeof deLaFuenteSources)[])=>" "+keys.map(k=>`[${deLaFuenteSources[k].name}](${deLaFuenteSources[k].url})`).join(" ");
 export const deLaFuenteArticle:Article={
  id:"180",slug:"luis-de-la-fuente-ucam-honorary-doctorate",
- title:"Luis de la Fuente to Receive Honorary Doctorate From UCAM",
- seoTitle:"Luis de la Fuente to Receive UCAM Honorary Doctorate",
- metaDescription:"Spain coach Luis de la Fuente will receive UCAM's honorary doctorate on October 15, 2026. The ceremony, its meaning and his national-team journey explained.",
- excerpt:"UCAM will honour Spain's coach at Los Jerónimos on October 15. The distinction recognises a career in football and the leadership values the university says he represents.",
- headlineHighlights:{red:"Luis de la Fuente",gold:"Honorary Doctorate"},category:"Sport",schemaType:"NewsArticle",date:"2026-10-03",lastUpdated:"2026-10-03",author:"PRESDA Editorial",status:"published",readingTime:"6 min read",
- coverImage:"/articles/luis-de-la-fuente-ucam-honorary-doctorate.png",coverAlt:"Editorial illustration of Luis de la Fuente in academic robes beside a Spanish flag and trophy, not a photograph of the forthcoming UCAM ceremony",homepageImagePosition:"65% 35%",
+ title:"UCAM awards Luis de la Fuente an honorary doctorate",
+ seoTitle:"UCAM awards Luis de la Fuente an honorary doctorate",
+ metaDescription:"UCAM awarded Luis de la Fuente an honorary doctorate on October 15, 2026 in Murcia. How the Spain coach connected sport and education in his address.",
+ excerpt:"UCAM awarded Luis de la Fuente an honorary doctorate on October 15, 2026 in Murcia. How the Spain coach connected sport and education in his address.",
+ headlineHighlights:{red:"Luis de la Fuente",gold:"honorary doctorate"},category:"Sport",schemaType:"NewsArticle",date:"2026-10-03",lastUpdated:"2026-12-16",author:"PRESDA Editorial",status:"published",readingTime:"6 min read",
+ coverImage:"/articles/luis-de-la-fuente-ucam-honorary-doctorate.png",coverAlt:"Editorial illustration of Luis de la Fuente in academic robes beside a Spanish flag and a trophy",homepageImagePosition:"65% 35%",
  tags:["Luis de la Fuente","Luis de la Fuente honorary doctorate","Luis de la Fuente Doctor Honoris Causa","UCAM Luis de la Fuente","Spain coach Luis de la Fuente","Spain national team coach"],
  relatedSlugs:["world-cup-2026-countdown","xabi-alonso-chelsea-pressure","achraf-hakimi-king-of-africa"],
  content:[
- "Luis de la Fuente is scheduled to receive an honorary doctorate from UCAM on October 15, 2026, at the Monastery of Los Jerónimos in Murcia. The Spain coach's investiture will form part of the university's official opening ceremony for the academic year."+cite("announcement"),
- "The distinction will recognise a public sporting career, rather than completion of a research doctorate. It arrives during an ongoing coaching tenure: the Spanish football federation, RFEF, announced in September that De la Fuente's contract will run until 2032."+cite("doctorate","renewal"),
- "## WHAT UCAM HAS ANNOUNCED",
- "UCAM published the news on September 11. Its president, María Dolores García, made the announcement at Murcia Cathedral, but the investiture is planned for the monastery's church. Those are different venues. As of October 3, the ceremony remains forthcoming; the announcement does not establish that the honour has already been conferred."+cite("announcement"),
+ "UCAM awarded Spain coach Luis de la Fuente an honorary doctorate on October 15, 2026. He received the distinction at the Monastery of Los Jerónimos in Murcia during the opening of the 2026-27 academic year."+cite("ceremony"),
+ "The award recognised a career in sport. It conferred no research qualification and came during his term as coach. In September, the Spanish football federation announced an extension to 2032."+cite("doctorate","renewal"),
+ "## From announcement to ceremony",
+ "UCAM announced the decision on September 11 at Murcia Cathedral. The ceremony itself took place a month later at the monastery. In his address, De la Fuente described sport as a means of education."+cite("announcement","ceremony"),
  "## WHAT DOES DOCTOR HONORIS CAUSA MEAN?",
  "Doctor Honoris Causa is an honorary academic distinction recognising a person's contribution or achievements. It is not an earned PhD and does not certify that its recipient has completed doctoral research. UCAM's own description of its regular doctoral programmes specifies original research culminating in the preparation and defence of a thesis. The honour announced for De la Fuente follows a different purpose."+cite("doctorate","announcement"),
  "That distinction matters when a university honours someone whose expertise was built outside an academic research programme. An honorary doctorate recognises a body of work or public contribution. It should not be described as a new medical qualification, a coaching licence or evidence that the recipient has completed a particular course of study.",
@@ -48,13 +49,13 @@ export const deLaFuenteArticle:Article={
  "## WHY SPORT MATTERS SO MUCH TO UCAM",
  "UCAM's association with elite sport also has an educational dimension. Its collaboration with the Spanish Olympic Committee, COE, dates to 2012 and aims to help athletes combine demanding sporting careers with study. A September 2026 university announcement presented 15 additional athletes joining that partnership. That is a specific intake, not a count of all athletes supported by the institution."+cite("sport"),
  "The dual-career model and the honorary doctorate serve different functions. Athletes enrolled on academic programmes work toward qualifications through those programmes. An honorary investiture recognises an external contribution. Both can express a university's interest in sport, but they should not be confused with one another."+cite("sport","doctorate"),
- "De la Fuente is due to join an honorary body that already includes former Spain coach Vicente del Bosque and former International Olympic Committee president Thomas Bach. UCAM's recipient list documents those earlier honours. Their inclusion offers context for its sporting tradition, not confirmation that either man will attend the October ceremony."+cite("honours"),
+ "Other UCAM recipients include former Spain coach Vicente del Bosque and former International Olympic Committee president Thomas Bach."+cite("honours"),
  "## BEYOND THE SCOREBOARD",
- "A trophy records a result. An honorary doctorate asks an institution to explain why it regards a career as an example worth recognising. In this case, the most useful context is the distance between youth development and the senior national team: years spent preparing players and organising collective work before the most visible victories arrived. The ceremony will place that sporting story inside a university setting.",
- "Information checked October 3, 2026. The investiture is scheduled, not completed. The approved hero image is an editorial illustration of De la Fuente in academic dress, not documentary coverage of the forthcoming ceremony."
+ "De la Fuente’s work with youth teams helps explain the educational theme of his speech. A national coach can meet a player in a youth squad years before choosing him for the senior side. The two results appear in separate competition records, even when they reflect years of work with the same players.",
+ "Update on December 16, 2026. This report now includes UCAM’s account of the investiture. The lead image is an editorial illustration of the coach in academic dress."
  ],references:Object.values(deLaFuenteSources),
  faq:[
- {question:"When will Luis de la Fuente receive the UCAM honorary doctorate?",answer:"The investiture is scheduled for October 15, 2026, during UCAM's academic-year opening ceremony at the Monastery of Los Jerónimos in Murcia."},
+ {question:"When did UCAM honour Luis de la Fuente?",answer:"On October 15, 2026 at the Monastery of Los Jerónimos in Murcia."},
  {question:"Is Doctor Honoris Causa an earned PhD?",answer:"No. It is an honorary distinction. It does not mean the recipient completed a doctoral research programme or defended an original thesis."},
  {question:"Which senior titles has De la Fuente won with Spain?",answer:"His senior Spain honours include the 2023 Nations League, EURO 2024 and the 2026 World Cup. His earlier youth-team titles and Olympic silver belong to separate competitions."},
  {question:"Is De la Fuente leaving the Spain coaching job?",answer:"The honorary doctorate is not a retirement announcement. RFEF announced on September 21, 2026, that his contract had been extended through 2032."}

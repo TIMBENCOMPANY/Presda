@@ -120,18 +120,18 @@ export const messiSources = {
 export const messiFarewellArticle: Article = {
   "id": "182",
   "slug": "lionel-messi-last-dance-argentina-farewell",
-  "title": "LIONEL MESSI: A FAREWELL WORTHY OF ARGENTINA'S GREATEST",
+  "title": "Lionel Messi scored in Argentina’s 3–0 farewell win over Benin",
   "seoTitle": "Messi’s Argentina Farewell: Goal, Tributes and Legacy",
   "metaDescription": "Messi scored once and assisted twice in Argentina’s 3–0 farewell win over Benin. Inside the tears, tributes, UBA honour and his extraordinary legacy.",
   "excerpt": "A goal, two assists and a country saying goodbye: Messi’s final Argentina night brought tears, tributes and an honorary doctorate before a 3–0 win over Benin.",
   "headlineHighlights": {
-    "red": "LIONEL MESSI",
-    "gold": "ARGENTINA'S GREATEST"
+    "red": "Lionel Messi",
+    "gold": "3–0"
   },
   "category": "Sport",
   "schemaType": "NewsArticle",
   "date": "2026-10-03",
-  "lastUpdated": "2026-10-08",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "12 min read",

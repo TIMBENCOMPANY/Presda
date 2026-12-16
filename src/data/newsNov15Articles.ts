@@ -3,11 +3,11 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "768",
     "slug": "lionel-messi-third-consecutive-mls-mvp-2026",
-    "title": "Lionel Messi Makes History With Third Consecutive MLS MVP Award",
-    "seoTitle": "Messi Wins Third Consecutive MLS MVP Award in 2026",
+    "title": "Lionel Messi wins his third straight MLS MVP award in 2026",
+    "seoTitle": "Lionel Messi wins his third straight MLS MVP award in 2026",
     "seoTitleAbsolute": true,
-    "metaDescription": "MLS confirms Messi’s third straight MVP: the 2026 vote, 26 goals, 17 assists and the distinction between individual awards and team titles.",
-    "excerpt": "MLS confirms Messi’s third straight MVP: the 2026 vote, 26 goals, 17 assists and the distinction between individual awards and team titles.",
+    "metaDescription": "MLS named Lionel Messi its 2026 MVP after he scored 26 goals and made 17 assists in 31 appearances. How the vote differed from the scoring race.",
+    "excerpt": "MLS named Lionel Messi its 2026 MVP after he scored 26 goals and made 17 assists in 31 appearances. How the vote differed from the scoring race.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-12-16",
@@ -19,7 +19,7 @@ export const newsNov15Articles: Article[] = [
     "coverAlt": "AI-assisted editorial illustration of Lionel Messi holding an MLS MVP trophy at Inter Miami",
     "headlineHighlights": {
       "red": "Lionel Messi",
-      "gold": "Third Consecutive"
+      "gold": "MLS MVP"
     },
     "tags": [
       "Lionel Messi",

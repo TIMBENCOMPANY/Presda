@@ -80,21 +80,21 @@ export const discoveriesSportNov01Articles: Article[] = [
   {
     "id": "371",
     "slug": "leopardus-tilcayo-new-wild-cat-species",
-    "title": "A NEW WILD CAT SPECIES DISCOVERED AFTER MORE THAN A CENTURY",
+    "title": "Scientists describe Leopardus tilcayo, a wild cat from Bolivia",
     "seoTitle": "Leopardus tilcayo: A New Wild Cat Species from Bolivia",
     "metaDescription": "Genomes reveal Leopardus tilcayo in Bolivia’s Yungas forests. Learn what makes it a new species and why “first in a century” needs careful explanation.",
     "excerpt": "Genomes reveal Leopardus tilcayo in Bolivia’s Yungas forests. Learn what makes it a new species and why “first in a century” needs careful explanation.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-01",
-    "lastUpdated": "2026-11-01",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/leopardus-tilcayo-new-wild-cat-editorial.webp",
     "coverAlt": "Editorial illustration of a small spotted wild cat, not an authenticated photograph of Leopardus tilcayo",
     "headlineHighlights": {
-      "red": "WILD CAT",
-      "gold": "MORE THAN A CENTURY"
+      "red": "Leopardus tilcayo",
+      "gold": "Bolivia"
     },
     "tags": [
       "Leopardus tilcayo",
