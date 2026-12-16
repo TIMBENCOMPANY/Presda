@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ai-city-traffic-lights-ai-editorial.webp",
     "alt": "Illustration éditoriale par IA de feux piétons et cyclistes rouges et verts dans une rue urbaine de nuit"
@@ -113,7 +113,7 @@
     },
     {
       "question": "L’IA garantit-elle 30 % de congestion en moins ?",
-      "answer": "Non. Les chiffres concernent des indicateurs et des déploiements précis. Moins d’arrêts ne signifie pas une baisse équivalente de toute la congestion."
+      "answer": "Non. Les premiers résultats du projet Green Light de Google indiquaient une baisse possible du nombre d’arrêts aux intersections pouvant atteindre 30 %. Ce chiffre ne permet pas de calculer le temps de trajet gagné dans toute la ville."
     },
     {
       "question": "Qui doit approuver les changements ?",

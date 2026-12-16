@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-01",
-  "updatedAt": "2026-11-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ai-city-traffic-lights-ai-editorial.webp",
     "alt": "Ilustración editorial con IA de señales rojas y verdes para peatones y bicicletas en una calle nocturna"
@@ -113,7 +113,7 @@
     },
     {
       "question": "¿Garantiza la IA un 30 % menos de congestión?",
-      "answer": "No. Las cifras describen indicadores y despliegues concretos. Menos paradas no equivale a una reducción idéntica de toda la congestión."
+      "answer": "No. Los primeros resultados de Green Light de Google apuntaban a una posible reducción de hasta el 30 % en las paradas en cruces. Ese dato no indica cuánto tiempo de viaje ahorraría toda la ciudad."
     },
     {
       "question": "¿Quién debe aprobar los cambios?",

@@ -92,7 +92,7 @@ export const scienceAiNov01Articles: Article[] = [
     "category": "AI",
     "schemaType": "Article",
     "date": "2026-11-01",
-    "lastUpdated": "2026-11-01",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/ai-city-traffic-lights-ai-editorial.webp",
@@ -151,7 +151,7 @@ export const scienceAiNov01Articles: Article[] = [
       },
       {
         "question": "Will AI guarantee 30% less congestion?",
-        "answer": "No. Reported figures concern particular metrics and deployments. Fewer stops is not the same as a 30% reduction in total congestion."
+        "answer": "No. Google reported the potential for up to 30% fewer stops at intersections in early Green Light results. That measure does not tell us how much total travel time a city would save."
       },
       {
         "question": "Who should approve signal changes?",

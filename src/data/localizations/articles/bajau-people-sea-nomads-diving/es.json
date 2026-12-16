@@ -32,7 +32,7 @@
   "category": "Lifestyle",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-19",
-  "updatedAt": "2026-09-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bajau-spearfisher-above-a-coral-reef.png",
     "alt": "Ilustración editorial de una persona Bajau que bucea junto a una vivienda sobre pilotes y una embarcación en aguas costeras."
@@ -472,20 +472,20 @@
   ],
   "faq": [
     {
-      "question": "¿Quiénes son los Bajau?",
-      "answer": "Bajau, Bajo y Sama-Bajau son nombres vinculados a diversas comunidades marítimas del Sudeste Asiático, sobre todo en Filipinas, Sabah e Indonesia. Sus historias, lenguas y modos de vida varían."
+      "question": "¿Viven realmente bajo el agua los Bajau?",
+      "answer": "No. Algunas comunidades han vivido en embarcaciones o en casas sobre pilotes. Quienes bucean para trabajar pasan períodos limitados bajo el agua y vuelven a la superficie para respirar."
     },
     {
       "question": "¿Los Bajau pueden permanecer 13 minutos bajo el agua?",
       "answer": "Las afirmaciones populares sobre apneas de 13 minutos no son el resultado de una cohorte cronometrada en el estudio del bazo. Un estudio de 2011 registró una duración media de 28 segundos en cinco pescadores y profundidades máximas observadas de 5 a 7 metros; son mediciones de trabajo, no límites de capacidad."
     },
     {
-      "question": "¿Los Bajau tienen bazos más grandes?",
-      "answer": "En un estudio de 2018, la muestra Bajau tuvo bazos aproximadamente un 50 % mayores que la muestra Saluan. Es una comparación de grupos estudiados, no una descripción de cada individuo. El estudio halló indicios genómicos de selección, pero no ofrece un cronómetro genético ni demuestra el rendimiento de cada buceador."
+      "question": "¿Basta el tamaño del bazo para explicar la capacidad de buceo de los Bajau?",
+      "answer": "No. El estudio de 2018 encontró indicios de adaptación biológica en la población estudiada. El tamaño del bazo no permite predecir cuánto tiempo puede permanecer una persona bajo el agua. También influyen el entrenamiento, la salud, la técnica y las condiciones del entorno."
     },
     {
-      "question": "¿Todos los Bajau viven en barcos?",
-      "answer": "No. Las comunidades incluyen hogares en embarcaciones, viviendas sobre pilotes y asentamientos en tierra, además de actividades de pesca, agricultura, comercio y artesanía. Las experiencias varían entre regiones y familias."
+      "question": "¿Son todos los Bajau apátridas o nómadas?",
+      "answer": "No. Los lugares de residencia, las ocupaciones y la situación jurídica varían. Algunas comunidades encuentran obstáculos para obtener la ciudadanía o documentos de identidad, pero esa experiencia no es universal."
     }
   ]
 }

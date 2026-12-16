@@ -101,7 +101,7 @@ export const currentNewsNov13Articles: Article[] = [
       "## What changed on December 7",
       "Tesla dissolved its special committee and ended the engagements of the advisers working for it. That distinction matters for investors reading the November report. The companies ended the negotiations themselves. There was no agreed transaction awaiting a closing date. [Tesla, December 7 Form 8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm)",
       "## Tesla’s market context",
-      "Tesla’s vehicle business faces competition independently of the talks. PRESDA has covered [BYD overtaking Tesla in annual battery-electric sales](/articles/byd-overtakes-tesla-annual-bev-sales/), a measure of competition in one part of the business that a combined company would inherit."
+      "The end of negotiations leaves Tesla facing competition in its own market. [BYD overtook Tesla in 2025](/articles/byd-overtakes-tesla-annual-bev-sales/) in sales of battery-electric vehicles, a comparison that excludes plug-in hybrids."
     ],
     "references": [
       {
