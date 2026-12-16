@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-30",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/invention-gps-satellite-navigation.jpg",
     "alt": "رسم بالذكاء الاصطناعي لأقمار وهاتف يعرض خريطة فوق طريق ساحلي متخيل",
@@ -36,11 +36,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "يحدد GPS موقع جهاز الاستقبال بقياس زمن وصول إشارات راديوية من أقمار معروفة المواقع. ويحتاج الحل المستقل المعتاد في ثلاثة أبعاد إلى أربعة أقمار على الأقل لحساب الموقع وخطأ ساعة الجهاز. فالنقطة الزرقاء نتيجة حساب للزمن والهندسة، وليست صورة يلتقطها قمر للشخص في الشارع. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
+      "text": "يحدد GPS موقع جهاز الاستقبال بقياس زمن وصول إشارات راديوية من أقمار معروفة المواقع. ويحتاج الحل المستقل المعتاد في ثلاثة أبعاد إلى أربعة أقمار على الأقل لحساب الموقع وخطأ ساعة الجهاز. فالنقطة الزرقاء نتيجة حساب للزمن والهندسة، وليست صورة يلتقطها قمر للشخص في الشارع. [US Space Force · بيانات نظام تحديد المواقع العالمي](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
-      "text": "كان الاختراع جهداً هندسياً جماعياً انتقل من الملاحة العسكرية إلى البنية الأساسية المدنية. وتخفي سهولة الهاتف تنبؤات بالمدارات ومحطات تحكم وساعات ذرية وعقوداً من تطوير أجهزة أصغر. لا يرى المستخدم هذه المنظومة، لكنه يعتمد على عمل أجزائها معاً. [المصدر · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+      "text": "كان الاختراع جهداً هندسياً جماعياً انتقل من الملاحة العسكرية إلى البنية الأساسية المدنية. وتخفي سهولة الهاتف تنبؤات بالمدارات ومحطات تحكم وساعات ذرية وعقوداً من تطوير أجهزة أصغر. لا يرى المستخدم هذه المنظومة، لكنه يعتمد على عمل أجزائها معاً. [المصدر · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [US Space Force · بيانات نظام تحديد المواقع العالمي](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "بعد إطلاق سبوتنيك عام 1957 وجد باحثون أن تغير تردد إشاراته يساعد على حساب مداره. ويمكن عكس المبدأ: إذا عرفنا مدار القمر أمكن استخدام الإشارة لتحديد موقع المستقبل. قامت على تأثير دوبلر منظومة ترانزيت المبكرة التابعة للبحرية الأمريكية. [المصدر · www.darpa.mil (1)](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation) [المصدر · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+      "text": "بعد إطلاق سبوتنيك عام 1957 وجد باحثون أن تغير تردد إشاراته يساعد على حساب مداره. ويمكن عكس المبدأ: إذا عرفنا مدار القمر أمكن استخدام الإشارة لتحديد موقع المستقبل. قامت على تأثير دوبلر منظومة ترانزيت المبكرة التابعة للبحرية الأمريكية. [المصدر · www.darpa.mil (1)](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation) [Naval History and Heritage Command · تاريخ الملاحة بالأقمار الصناعية](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
     },
     {
       "type": "table",
@@ -99,11 +99,11 @@
     },
     {
       "type": "paragraph",
-      "text": "تبلور البرنامج الحديث عام 1973 ضمن جهد دفاعي أمريكي جمع أبحاثاً سابقة، منها برنامج 621B للقوات الجوية وتايميشن للبحرية. وتدخل قيادة برادفورد باركنسون للبرنامج وأعمال روجر إيستون في التوقيت ضمن تاريخ شاركت فيه مؤسسات وفرق كثيرة، لا مخترع منفرد فقط. [المصدر · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [المصدر · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+      "text": "تبلور البرنامج الحديث عام 1973 ضمن جهد دفاعي أمريكي جمع أبحاثاً سابقة، منها برنامج 621B للقوات الجوية وتايميشن للبحرية. وتدخل قيادة برادفورد باركنسون للبرنامج وأعمال روجر إيستون في التوقيت ضمن تاريخ شاركت فيه مؤسسات وفرق كثيرة، لا مخترع منفرد فقط. [المصدر · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [Naval History and Heritage Command · تاريخ الملاحة بالأقمار الصناعية](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
     },
     {
       "type": "paragraph",
-      "text": "وأسهمت أعمال غلاديس ويست الرياضية في منشأة دالغرين البحرية في الجيوديسيا الفضائية والنمذجة الدقيقة للأرض. وتكشف مساهمتها أن فهم الاختراع لا يتوقف عند القمر: وصف سطح الأرض جزء من جعل الإحداثيات ذات معنى. ولا يستطيع اسم واحد تلخيص كل مكونات المنظومة. [المصدر · www.war.gov](https://www.war.gov/News/Feature-Stories/Story/Article/3700859/navy-scientist-helped-develop-gps/)"
+      "text": "وأسهمت أعمال غلاديس ويست الرياضية في منشأة دالغرين البحرية في الجيوديسيا الفضائية والنمذجة الدقيقة للأرض. وتكشف مساهمتها أن فهم الاختراع لا يتوقف عند القمر: وصف سطح الأرض جزء من جعل الإحداثيات ذات معنى. ولا يستطيع اسم واحد تلخيص كل مكونات المنظومة. [وزارة الدفاع الأمريكية · غلاديس ويست ونمذجة الأرض](https://www.war.gov/News/Feature-Stories/Story/Article/3700859/navy-scientist-helped-develop-gps/)"
     },
     {
       "type": "subheading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "أطلق أول قمر GPS عام 1978، وبلغ النظام قدرته التشغيلية الكاملة عام 1995. تصف هذه التواريخ تطوراً تدريجياً، لا لحظة ظهور اختراع مكتمل دفعة واحدة. فقد تطورت المحطات والأجهزة وإجراءات التشغيل بالتوازي مع الأقمار نفسها. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+      "text": "أطلق أول قمر GPS عام 1978، وبلغ النظام قدرته التشغيلية الكاملة عام 1995. تصف هذه التواريخ تطوراً تدريجياً، لا لحظة ظهور اختراع مكتمل دفعة واحدة. فقد تطورت المحطات والأجهزة وإجراءات التشغيل بالتوازي مع الأقمار نفسها. [US Space Force · بيانات نظام تحديد المواقع العالمي](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
     },
     {
       "type": "heading",
@@ -119,11 +119,11 @@
     },
     {
       "type": "paragraph",
-      "text": "تبث الأقمار معلومات عن التوقيت والمدار. ويقارن الجهاز زمن الإرسال بزمن الاستقبال لتقدير المسافة. ولأن ساعته ليست مطابقة تماماً لساعات الأقمار، يسمى القياس مسافة كاذبة أو شبه مسافة. وتتيح القياسات المتعددة حساب إحداثيات المكان الثلاثة وتصحيح انحراف الساعة. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
+      "text": "تبث الأقمار معلومات عن التوقيت والمدار. ويقارن الجهاز زمن الإرسال بزمن الاستقبال لتقدير المسافة. ولأن ساعته ليست مطابقة تماماً لساعات الأقمار، يسمى القياس مسافة كاذبة أو شبه مسافة. وتتيح القياسات المتعددة حساب إحداثيات المكان الثلاثة وتصحيح انحراف الساعة. [US Space Force · بيانات نظام تحديد المواقع العالمي](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
-      "text": "تعرف الطريقة غالباً بالتثليث بالمسافات، تمييزاً لها عن التثليث بالزوايا. وأربعة أقمار هي الحد المعتاد لحل مستقل ثلاثي الأبعاد مع انحراف ساعة مجهول. وقد تحسن الأقمار والقياسات الإضافية هندسة الحل ومتانته؛ ورسم ثلاثة أقمار لا يعرض الحساب الكامل. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+      "text": "تعرف الطريقة غالباً بالتثليث بالمسافات، تمييزاً لها عن التثليث بالزوايا. وأربعة أقمار هي الحد المعتاد لحل مستقل ثلاثي الأبعاد مع انحراف ساعة مجهول. وقد تحسن الأقمار والقياسات الإضافية هندسة الحل ومتانته؛ ورسم ثلاثة أقمار لا يعرض الحساب الكامل. [US Space Force · بيانات نظام تحديد المواقع العالمي](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
     },
     {
       "type": "subheading",
@@ -131,7 +131,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تؤثر الحركة والجاذبية في معدل عمل الساعات. ويوضح NIST أن الأثرين معاً سيجعلان ساعات أقمار GPS تتقدم بنحو 38 ميكروثانية يومياً مقارنة بالساعات الأرضية من دون تعويض. ولأن الإشارات تسير بسرعة الضوء، تصبح هذه الفروق الصغيرة مهمة، فتدخل التصحيحات النسبية في النظام. [المصدر · www.nist.gov](https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test)"
+      "text": "تؤثر الحركة والجاذبية في معدل عمل الساعات. ويوضح NIST أن الأثرين معاً سيجعلان ساعات أقمار GPS تتقدم بنحو 38 ميكروثانية يومياً مقارنة بالساعات الأرضية من دون تعويض. ولأن الإشارات تسير بسرعة الضوء، تصبح هذه الفروق الصغيرة مهمة، فتدخل التصحيحات النسبية في النظام. [NIST · النسبية والساعات الذرية في نظام تحديد المواقع](https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test)"
     },
     {
       "type": "heading",
@@ -163,7 +163,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يوفر GPS تحديد الموقع والملاحة والتوقيت، فتساعد ساعاته على مزامنة أنظمة متعددة. يبث القطاع الفضائي الإشارات، ويراقب قطاع التحكم المنظومة ويحدثها، وتشكل أجهزة الاستقبال قطاع المستخدم. لذلك يحتاج التشغيل الموثوق إلى أكثر من إطلاق أقمار في المدار. [المصدر · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
+      "text": "يوفر GPS تحديد الموقع والملاحة والتوقيت، فتساعد ساعاته على مزامنة أنظمة متعددة. يبث القطاع الفضائي الإشارات، ويراقب قطاع التحكم المنظومة ويحدثها، وتشكل أجهزة الاستقبال قطاع المستخدم. لذلك يحتاج التشغيل الموثوق إلى أكثر من إطلاق أقمار في المدار. [US Space Force · بيانات نظام تحديد المواقع العالمي](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [المصدر · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
@@ -180,11 +180,11 @@
       "url": "https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers"
     },
     {
-      "label": "المصدر · www.history.navy.mil",
+      "label": "Naval History and Heritage Command · تاريخ الملاحة بالأقمار الصناعية",
       "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html"
     },
     {
-      "label": "المصدر · www.spaceforce.mil",
+      "label": "US Space Force · بيانات نظام تحديد المواقع العالمي",
       "url": "https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/"
     },
     {
@@ -200,11 +200,11 @@
       "url": "https://archive.gps.gov/systems/gps/modernization/sa/"
     },
     {
-      "label": "المصدر · www.nist.gov",
+      "label": "NIST · النسبية والساعات الذرية في نظام تحديد المواقع",
       "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
     },
     {
-      "label": "المصدر · www.war.gov",
+      "label": "وزارة الدفاع الأمريكية · غلاديس ويست ونمذجة الأرض",
       "url": "https://www.war.gov/News/Feature-Stories/Story/Article/3700859/navy-scientist-helped-develop-gps/"
     }
   ],

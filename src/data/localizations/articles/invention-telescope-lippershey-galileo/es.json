@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-02",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/invention-telescope-lippershey-galileo.jpg",
     "alt": "Ilustración histórica con IA de un astrónomo imaginado que observa la Luna con un telescopio",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Un pequeño tubo con lentes cambió lo que podía servir como prueba visible. Aparecieron relieves en la Luna, compañeros de Júpiter y muchas más estrellas en la Vía Láctea. La historia del telescopio comenzó entre fabricantes de anteojos y especialistas en óptica práctica antes de transformar la astronomía. [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Fuente · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      "text": "Un pequeño tubo con lentes cambió lo que podía servir como prueba visible. Aparecieron relieves en la Luna, compañeros de Júpiter y muchas más estrellas en la Vía Láctea. La historia del telescopio comenzó entre fabricantes de anteojos y especialistas en óptica práctica antes de transformar la astronomía. [Universidad de Cambridge · Telescopio de Galileo y publicación del Sidereus Nuncius](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [NASA · Descubrimiento de las lunas de Júpiter por Galileo en enero de 1610](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Lippershey fabricaba anteojos en Middelburg. Su solicitud es un hito documental firme, pero no demuestra una invención en solitario. Las reclamaciones rivales y la rápida difusión del diseño complican la historia de un único inventor. Conviene distinguir esa solicitud temprana del desarrollo más amplio de lentes y conocimientos ópticos. [Museo Galileo - solicitud de patente de Lipperhey en octubre de 1608](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html)"
+      "text": "Lippershey fabricaba anteojos en Middelburg. Su solicitud es un hito documental firme, pero no demuestra una invención en solitario. Las reclamaciones rivales y la rápida difusión del diseño complican la historia de un único inventor. Conviene distinguir esa solicitud temprana del desarrollo más amplio de lentes y conocimientos ópticos. [Museo Galileo - solicitud de patente de Lipperhey en octubre de 1608](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [Universidad de Cambridge · Telescopio de Galileo y publicación del Sidereus Nuncius](https://www.sites.hps.cam.ac.uk/starry/galtele.html)"
     },
     {
       "type": "table",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Galileo conoció el instrumento en 1609 mientras trabajaba en la República de Venecia. Comprendió su principio, construyó versiones propias y mejoró las lentes. A comienzos de 1610 utilizaba un instrumento de unos veinte aumentos. Su aportación combinó fabricación, observación repetida e interpretación de las nuevas imágenes. [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Fuente · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      "text": "Galileo conoció el instrumento en 1609 mientras trabajaba en la República de Venecia. Comprendió su principio, construyó versiones propias y mejoró las lentes. A comienzos de 1610 utilizaba un instrumento de unos veinte aumentos. Su aportación combinó fabricación, observación repetida e interpretación de las nuevas imágenes. [Universidad de Cambridge · Telescopio de Galileo y publicación del Sidereus Nuncius](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [NASA · Descubrimiento de las lunas de Júpiter por Galileo en enero de 1610](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
     },
     {
       "type": "subheading",
@@ -111,11 +111,11 @@
     },
     {
       "type": "paragraph",
-      "text": "El diseño galileano combinaba un objetivo convexo con un ocular cóncavo. Ampliaba el ángulo aparente de los objetos y ofrecía una imagen derecha, pero el campo era estrecho y la calidad imperfecta. Los defectos de las lentes y las franjas de color limitaban la visión. Los instrumentos del Museo Galileo recuerdan que las imágenes distaban de la nitidez moderna. [Fuente · catalogue.museogalileo.it (3)](https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html) [Fuente · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+      "text": "El diseño galileano combinaba un objetivo convexo con un ocular cóncavo. Ampliaba el ángulo aparente de los objetos y ofrecía una imagen derecha, pero el campo era estrecho y la calidad imperfecta. Los defectos de las lentes y las franjas de color limitaban la visión. Los instrumentos del Museo Galileo recuerdan que las imágenes distaban de la nitidez moderna. [Fuente · catalogue.museogalileo.it (3)](https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html) [NASA · Los telescopios y el espectro electromagnético](https://science.nasa.gov/universe/telescopes-101/)"
     },
     {
       "type": "paragraph",
-      "text": "El aumento no resume el rendimiento. El diámetro de la apertura influye en la luz recogida y en la separación de detalles angulares a una longitud de onda dada. Ampliar una imagen borrosa no recupera información ausente. La calidad óptica y las perturbaciones atmosféricas también imponen límites. [Fuente · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [Fuente · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+      "text": "El aumento no resume el rendimiento. El diámetro de la apertura influye en la luz recogida y en la separación de detalles angulares a una longitud de onda dada. Ampliar una imagen borrosa no recupera información ausente. La calidad óptica y las perturbaciones atmosféricas también imponen límites. [NASA · Los telescopios y el espectro electromagnético](https://science.nasa.gov/universe/telescopes-101/) [Observatorio Europeo Austral · Apertura, luz y resolución](https://supernova.eso.org/exhibition/0803/?lang=en)"
     },
     {
       "type": "heading",
@@ -123,15 +123,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Galileo no fue el primero en dirigir un telescopio al cielo. Se conservan dibujos lunares de Thomas Harriot de 1609. Su influencia especial procedió de las observaciones que desarrolló, interpretó y publicó. Reconocerlo no exige borrar a otros observadores ni confundir fama astronómica con invención del instrumento. [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Fuente · galileo.library.rice.edu](https://galileo.library.rice.edu/sci/harriot_moon.html)"
+      "text": "Galileo no fue el primero en dirigir un telescopio al cielo. Se conservan dibujos lunares de Thomas Harriot de 1609. Su influencia especial procedió de las observaciones que desarrolló, interpretó y publicó. Reconocerlo no exige borrar a otros observadores ni confundir fama astronómica con invención del instrumento. [Universidad de Cambridge · Telescopio de Galileo y publicación del Sidereus Nuncius](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Universidad Rice · Dibujos de la Luna de Thomas Harriot](https://galileo.library.rice.edu/sci/harriot_moon.html)"
     },
     {
       "type": "paragraph",
-      "text": "En enero de 1610, Galileo siguió puntos luminosos cerca de Júpiter durante varias noches y reconoció cuatro satélites. No todos los cuerpos celestes giraban alrededor de la Tierra. La observación no resolvía por sí sola todos los modelos cosmológicos rivales. Comparar pacientemente las posiciones importó más que una mirada espectacular. [Fuente · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      "text": "En enero de 1610, Galileo siguió puntos luminosos cerca de Júpiter durante varias noches y reconoció cuatro satélites. No todos los cuerpos celestes giraban alrededor de la Tierra. La observación no resolvía por sí sola todos los modelos cosmológicos rivales. Comparar pacientemente las posiciones importó más que una mirada espectacular. [NASA · Descubrimiento de las lunas de Júpiter por Galileo en enero de 1610](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
     },
     {
       "type": "paragraph",
-      "text": "Sidereus Nuncius, publicado en marzo de 1610, describió los satélites de Júpiter, la superficie irregular de la Luna y numerosas estrellas antes invisibles. Los relieves lunares cuestionaban una esfera celeste perfectamente lisa. Resolver la Vía Láctea en multitud de estrellas mostraba las limitaciones de la visión sin instrumentos. [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Fuente · www.nasa.gov](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
+      "text": "Sidereus Nuncius, publicado en marzo de 1610, describió los satélites de Júpiter, la superficie irregular de la Luna y numerosas estrellas antes invisibles. Los relieves lunares cuestionaban una esfera celeste perfectamente lisa. Resolver la Vía Láctea en multitud de estrellas mostraba las limitaciones de la visión sin instrumentos. [Universidad de Cambridge · Telescopio de Galileo y publicación del Sidereus Nuncius](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [NASA · Descubrimiento de las lunas de Júpiter por Galileo en enero de 1610](https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/)"
     },
     {
       "type": "subheading",
@@ -147,15 +147,15 @@
     },
     {
       "type": "paragraph",
-      "text": "Isaac Newton construyó un telescopio reflector en 1668, con un espejo para recoger luz. La reflexión evitaba la separación de colores de un objetivo simple, aunque planteaba otros problemas de fabricación. El instrumento conservado por la Royal Society es su segundo modelo de 1671, no el original de 1668. [Fuente · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462) [Fuente · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/)"
+      "text": "Isaac Newton construyó un telescopio reflector en 1668, con un espejo para recoger luz. La reflexión evitaba la separación de colores de un objetivo simple, aunque planteaba otros problemas de fabricación. El instrumento conservado por la Royal Society es su segundo modelo de 1671, no el original de 1668. [Royal Society · Segundo modelo del telescopio reflector de Newton](https://pictures.royalsociety.org/image-rs-8462) [NASA · Los telescopios y el espectro electromagnético](https://science.nasa.gov/universe/telescopes-101/)"
     },
     {
       "type": "paragraph",
-      "text": "Los telescopios evolucionaron hacia sistemas de óptica precisa, monturas estables y detectores sensibles. Los observatorios recogen ondas de radio, infrarrojo y otras radiaciones, además de luz visible. En el espacio evitan interferencias atmosféricas; en tierra pueden albergar instrumentos muy grandes. Cada diseño responde a preguntas científicas distintas. [Fuente · science.nasa.gov](https://science.nasa.gov/universe/telescopes-101/) [Fuente · supernova.eso.org](https://supernova.eso.org/exhibition/0803/?lang=en)"
+      "text": "Los telescopios evolucionaron hacia sistemas de óptica precisa, monturas estables y detectores sensibles. Los observatorios recogen ondas de radio, infrarrojo y otras radiaciones, además de luz visible. En el espacio evitan interferencias atmosféricas; en tierra pueden albergar instrumentos muy grandes. Cada diseño responde a preguntas científicas distintas. [NASA · Los telescopios y el espectro electromagnético](https://science.nasa.gov/universe/telescopes-101/) [Observatorio Europeo Austral · Apertura, luz y resolución](https://supernova.eso.org/exhibition/0803/?lang=en)"
     },
     {
       "type": "paragraph",
-      "text": "El cambio fue metodológico y técnico: los instrumentos revelaban fenómenos invisibles al ojo, pero sus imágenes exigían comprobación e interpretación. La invención pertenece a una cadena de oficio, observación y crítica. La solicitud de Lippershey, las mejoras de Galileo y los reflectores posteriores son etapas distintas, no reclamaciones intercambiables de un único descubrimiento. [Museo Galileo - solicitud de patente de Lipperhey en octubre de 1608](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [Fuente · www.sites.hps.cam.ac.uk](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Fuente · pictures.royalsociety.org](https://pictures.royalsociety.org/image-rs-8462)"
+      "text": "El cambio fue metodológico y técnico: los instrumentos revelaban fenómenos invisibles al ojo, pero sus imágenes exigían comprobación e interpretación. La invención pertenece a una cadena de oficio, observación y crítica. La solicitud de Lippershey, las mejoras de Galileo y los reflectores posteriores son etapas distintas, no reclamaciones intercambiables de un único descubrimiento. [Museo Galileo - solicitud de patente de Lipperhey en octubre de 1608](https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409) [Universidad de Cambridge · Telescopio de Galileo y publicación del Sidereus Nuncius](https://www.sites.hps.cam.ac.uk/starry/galtele.html) [Royal Society · Segundo modelo del telescopio reflector de Newton](https://pictures.royalsociety.org/image-rs-8462)"
     }
   ],
   "sources": [
@@ -164,7 +164,7 @@
       "url": "https://brunelleschi.imss.fi.it/telescopiogalileo/etel.asp?c=50409"
     },
     {
-      "label": "Fuente · www.sites.hps.cam.ac.uk",
+      "label": "Universidad de Cambridge · Telescopio de Galileo y publicación del Sidereus Nuncius",
       "url": "https://www.sites.hps.cam.ac.uk/starry/galtele.html"
     },
     {
@@ -172,11 +172,11 @@
       "url": "https://catalogue.museogalileo.it/object/GalileosTelescope_n01.html"
     },
     {
-      "label": "Fuente · galileo.library.rice.edu",
+      "label": "Universidad Rice · Dibujos de la Luna de Thomas Harriot",
       "url": "https://galileo.library.rice.edu/sci/harriot_moon.html"
     },
     {
-      "label": "Fuente · www.nasa.gov",
+      "label": "NASA · Descubrimiento de las lunas de Júpiter por Galileo en enero de 1610",
       "url": "https://www.nasa.gov/general/415-years-ago-astronomer-galileo-discovers-jupiters-moons/"
     },
     {
@@ -184,15 +184,15 @@
       "url": "https://catalogue.museogalileo.it/indepth/PhasesVenus.html"
     },
     {
-      "label": "Fuente · pictures.royalsociety.org",
+      "label": "Royal Society · Segundo modelo del telescopio reflector de Newton",
       "url": "https://pictures.royalsociety.org/image-rs-8462"
     },
     {
-      "label": "Fuente · science.nasa.gov",
+      "label": "NASA · Los telescopios y el espectro electromagnético",
       "url": "https://science.nasa.gov/universe/telescopes-101/"
     },
     {
-      "label": "Fuente · supernova.eso.org",
+      "label": "Observatorio Europeo Austral · Apertura, luz y resolución",
       "url": "https://supernova.eso.org/exhibition/0803/?lang=en"
     }
   ],

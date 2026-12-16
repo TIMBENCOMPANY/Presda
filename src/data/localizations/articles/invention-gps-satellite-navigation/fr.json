@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-30",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/invention-gps-satellite-navigation.jpg",
     "alt": "Illustration par IA de satellites et d’une carte sur téléphone au-dessus d’une route côtière imaginaire",
@@ -36,11 +36,11 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le GPS détermine la position d’un récepteur en mesurant le temps de trajet de signaux radio émis par des satellites dont la position est connue. Une solution autonome en trois dimensions utilise normalement au moins quatre satellites pour calculer la position et l’erreur d’horloge du récepteur. Le point bleu ne provient pas d’une photographie prise depuis l’espace. [Source · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
+      "text": "Le GPS détermine la position d’un récepteur en mesurant le temps de trajet de signaux radio émis par des satellites dont la position est connue. Une solution autonome en trois dimensions utilise normalement au moins quatre satellites pour calculer la position et l’erreur d’horloge du récepteur. Le point bleu ne provient pas d’une photographie prise depuis l’espace. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
-      "text": "Cette invention collective est passée de la navigation militaire à une infrastructure civile. Derrière la simplicité du smartphone se trouvent des prévisions orbitales, des stations au sol, des horloges atomiques et des décennies de miniaturisation. Le résultat paraît immédiat parce que cette complexité reste invisible pour l’utilisateur. [Source · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [Source · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+      "text": "Cette invention collective est passée de la navigation militaire à une infrastructure civile. Derrière la simplicité du smartphone se trouvent des prévisions orbitales, des stations au sol, des horloges atomiques et des décennies de miniaturisation. Le résultat paraît immédiat parce que cette complexité reste invisible pour l’utilisateur. [Source · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Après le lancement de Spoutnik en 1957, des chercheurs utilisent les variations de fréquence de ses émissions pour déterminer son orbite. L’idée fonctionne aussi à l’inverse : connaître une orbite permet de situer un récepteur. Cette méthode fondée sur l’effet Doppler inspire Transit, système de navigation de la marine américaine. [Source · www.darpa.mil (1)](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation) [Source · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+      "text": "Après le lancement de Spoutnik en 1957, des chercheurs utilisent les variations de fréquence de ses émissions pour déterminer son orbite. L’idée fonctionne aussi à l’inverse : connaître une orbite permet de situer un récepteur. Cette méthode fondée sur l’effet Doppler inspire Transit, système de navigation de la marine américaine. [Source · www.darpa.mil (1)](https://www.darpa.mil/about/innovation-timeline/transit-satellite-space-based-navigation) [Naval History and Heritage Command · Histoire de la navigation par satellite](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
     },
     {
       "type": "table",
@@ -99,11 +99,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le programme moderne prend forme en 1973, dans un effort de défense réunissant des recherches antérieures. Les programmes 621B de l’armée de l’air et Timation de la marine contribuent à sa conception. La direction du programme par Bradford Parkinson et les travaux de Roger Easton sur le temps font partie d’une histoire impliquant de nombreuses équipes. [Source · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [Source · www.history.navy.mil](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
+      "text": "Le programme moderne prend forme en 1973, dans un effort de défense réunissant des recherches antérieures. Les programmes 621B de l’armée de l’air et Timation de la marine contribuent à sa conception. La direction du programme par Bradford Parkinson et les travaux de Roger Easton sur le temps font partie d’une histoire impliquant de nombreuses équipes. [Source · www.darpa.mil (2)](https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers) [Naval History and Heritage Command · Histoire de la navigation par satellite](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html)"
     },
     {
       "type": "paragraph",
-      "text": "À Dahlgren, les calculs de Gladys West contribuent à la géodésie satellitaire et à une modélisation précise de la Terre. Cette contribution rappelle que les satellites ne suffisent pas : il faut aussi décrire la surface à laquelle les coordonnées se rapportent. Un seul inventeur ne peut résumer l’ensemble du système. [Source · www.war.gov](https://www.war.gov/News/Feature-Stories/Story/Article/3700859/navy-scientist-helped-develop-gps/)"
+      "text": "À Dahlgren, les calculs de Gladys West contribuent à la géodésie satellitaire et à une modélisation précise de la Terre. Cette contribution rappelle que les satellites ne suffisent pas : il faut aussi décrire la surface à laquelle les coordonnées se rapportent. Un seul inventeur ne peut résumer l’ensemble du système. [Département américain de la Défense · Gladys West et la modélisation de la Terre](https://www.war.gov/News/Feature-Stories/Story/Article/3700859/navy-scientist-helped-develop-gps/)"
     },
     {
       "type": "subheading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le premier satellite GPS est lancé en 1978 et la pleine capacité opérationnelle arrive en 1995. Il s’agit d’un développement progressif, non de l’apparition soudaine d’une technologie terminée. Stations, récepteurs et procédures doivent évoluer avec les engins spatiaux. [Source · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+      "text": "Le premier satellite GPS est lancé en 1978 et la pleine capacité opérationnelle arrive en 1995. Il s’agit d’un développement progressif, non de l’apparition soudaine d’une technologie terminée. Stations, récepteurs et procédures doivent évoluer avec les engins spatiaux. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
     },
     {
       "type": "heading",
@@ -119,11 +119,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Les satellites émettent des informations temporelles et orbitales. Le récepteur compare l’émission à l’arrivée pour estimer une distance. Comme sa propre horloge comporte un décalage, on parle de pseudodistance. Plusieurs mesures permettent de calculer trois coordonnées et une correction de l’horloge. [Source · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
+      "text": "Les satellites émettent des informations temporelles et orbitales. Le récepteur compare l’émission à l’arrivée pour estimer une distance. Comme sa propre horloge comporte un décalage, on parle de pseudodistance. Plusieurs mesures permettent de calculer trois coordonnées et une correction de l’horloge. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
-      "text": "La méthode est souvent appelée trilatération, car elle repose sur des distances plutôt que sur des angles. Quatre satellites constituent le minimum habituel pour une position autonome en trois dimensions avec une erreur d’horloge inconnue. Des mesures supplémentaires améliorent la géométrie et la robustesse du calcul. [Source · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
+      "text": "La méthode est souvent appelée trilatération, car elle repose sur des distances plutôt que sur des angles. Quatre satellites constituent le minimum habituel pour une position autonome en trois dimensions avec une erreur d’horloge inconnue. Des mesures supplémentaires améliorent la géométrie et la robustesse du calcul. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/)"
     },
     {
       "type": "subheading",
@@ -131,7 +131,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La vitesse et la gravité modifient le rythme des horloges. Selon le NIST, leurs effets combinés feraient avancer les horloges GPS d’environ 38 microsecondes par jour par rapport aux horloges terrestres sans compensation. Les signaux voyageant à la vitesse de la lumière, de si faibles écarts comptent. Des corrections relativistes sont donc intégrées au système. [Source · www.nist.gov](https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test)"
+      "text": "La vitesse et la gravité modifient le rythme des horloges. Selon le NIST, leurs effets combinés feraient avancer les horloges GPS d’environ 38 microsecondes par jour par rapport aux horloges terrestres sans compensation. Les signaux voyageant à la vitesse de la lumière, de si faibles écarts comptent. Des corrections relativistes sont donc intégrées au système. [NIST · Relativité et horloges atomiques du GPS](https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test)"
     },
     {
       "type": "heading",
@@ -163,7 +163,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le GPS fournit positionnement, navigation et temps. Il sert à synchroniser des systèmes autant qu’à guider des véhicules. Son segment spatial émet, le segment de contrôle surveille et actualise, et les récepteurs forment le segment utilisateur. La fiabilité dépend des trois ensembles. [Source · www.spaceforce.mil](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
+      "text": "Le GPS fournit positionnement, navigation et temps. Il sert à synchroniser des systèmes autant qu’à guider des véhicules. Son segment spatial émet, le segment de contrôle surveille et actualise, et les récepteurs forment le segment utilisateur. La fiabilité dépend des trois ensembles. [US Space Force · Fiche technique du GPS](https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/) [Source · archive.gps.gov (5)](https://archive.gps.gov/systems/gps/)"
     },
     {
       "type": "paragraph",
@@ -180,11 +180,11 @@
       "url": "https://www.darpa.mil/about/innovation-timeline/miniaturized-gps-receivers"
     },
     {
-      "label": "Source · www.history.navy.mil",
+      "label": "Naval History and Heritage Command · Histoire de la navigation par satellite",
       "url": "https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/f/from-sea-stars.html"
     },
     {
-      "label": "Source · www.spaceforce.mil",
+      "label": "US Space Force · Fiche technique du GPS",
       "url": "https://www.spaceforce.mil/about-us/fact-sheets/article/2197765/global-positioning-system/"
     },
     {
@@ -200,11 +200,11 @@
       "url": "https://archive.gps.gov/systems/gps/modernization/sa/"
     },
     {
-      "label": "Source · www.nist.gov",
+      "label": "NIST · Relativité et horloges atomiques du GPS",
       "url": "https://www.nist.gov/atomic-clocks/a-powerful-tool-for-science/putting-einstein-test"
     },
     {
-      "label": "Source · www.war.gov",
+      "label": "Département américain de la Défense · Gladys West et la modélisation de la Terre",
       "url": "https://www.war.gov/News/Feature-Stories/Story/Article/3700859/navy-scientist-helped-develop-gps/"
     }
   ],
