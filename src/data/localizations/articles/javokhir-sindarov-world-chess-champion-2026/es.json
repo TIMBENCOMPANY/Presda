@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Javokhir Sindarov se proclamó campeón mundial de ajedrez el 10 de diciembre de 2026, con 21 años. Las tablas ante el defensor del título, Gukesh Dommaraju, en la decimotercera partida de Ginebra le permitieron alcanzar los 7½ puntos necesarios. El resultado final fue 7½–5½. Tras la Copa del Mundo de 2025 y el Torneo de Candidatos de 2026, el gran maestro uzbeko conquista la corona clásica. Son competiciones diferentes: ganar la Copa del Mundo no lo había convertido todavía en campeón mundial. [Fuente · www.youtube.com](https://www.youtube.com/watch?v=Ss6zY0O4pgE) [Fuente · worldchampionship.fide.com (2)](https://worldchampionship.fide.com/game13)"
+      "text": "Javokhir Sindarov se proclamó campeón mundial de ajedrez el 10 de diciembre de 2026, con 21 años. Las tablas ante el defensor del título, Gukesh Dommaraju, en la decimotercera partida de Ginebra le permitieron alcanzar los 7½ puntos necesarios. El resultado final fue 7½–5½. Tras la Copa del Mundo de 2025 y el Torneo de Candidatos de 2026, el gran maestro uzbeko conquista la corona clásica. Son competiciones diferentes: ganar la Copa del Mundo no lo había convertido todavía en campeón mundial. [FIDE - resultado del campeonato mundial tras trece partidas](https://www.youtube.com/watch?v=Ss6zY0O4pgE) [Fuente · worldchampionship.fide.com (2)](https://worldchampionship.fide.com/game13)"
     },
     {
       "type": "heading",
@@ -120,7 +120,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente · www.youtube.com",
+      "label": "FIDE - resultado del campeonato mundial tras trece partidas",
       "url": "https://www.youtube.com/watch?v=Ss6zY0O4pgE"
     },
     {
@@ -162,7 +162,7 @@
       "answer": "El 10 de diciembre de 2026, tras las tablas de la decimotercera partida frente a Gukesh."
     },
     {
-      "question": "¿La Copa del Mundo daba el mismo título?",
+      "question": "¿La Copa del Mundo de 2025 y el Campeonato Mundial son la misma competición?",
       "answer": "No. La Copa por eliminatorias y el campeonato clásico son competiciones distintas."
     },
     {

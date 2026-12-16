@@ -12305,23 +12305,23 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "650",
     "slug": "japanese-structural-color-fade-resistant-coating",
-    "title": "Japanese Scientists Develop a Fade-Resistant Structural Color Coating",
-    "seoTitle": "Japan’s Fade-Resistant Coating: Science and Limits",
+    "title": "Japanese researchers test a water-repellent structural colour coating",
+    "seoTitle": "Japanese researchers test a water-repellent structural colour coating",
     "seoTitleAbsolute": true,
     "metaDescription": "Japanese researchers combined structural color with water repellency. How the coating works, what the laboratory tests show and why durability still matters.",
     "excerpt": "Japanese researchers combined structural color with water repellency. How the coating works, what the laboratory tests show and why durability still matters.",
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-29",
-    "lastUpdated": "2026-11-29",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/japanese-structural-color-fade-resistant-coating.jpg",
     "coverAlt": "AI illustration of an imagined researcher studying a colorful coating in a laboratory",
     "headlineHighlights": {
-      "red": "Japanese Scientists",
-      "gold": "Structural Color"
+      "red": "water-repellent",
+      "gold": "structural colour"
     },
     "tags": [
       "Structural color",
@@ -15064,15 +15064,15 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "625",
     "slug": "john-cena-650-wishes-make-a-wish-record",
-    "title": "John Cena: The Man Who Made 650 Children’s Dreams Come True",
-    "seoTitle": "John Cena’s 650 Wishes: The Make-A-Wish Record",
+    "title": "John Cena’s 2022 Make-A-Wish record of 650 wishes",
+    "seoTitle": "John Cena’s 2022 Make-A-Wish record of 650 wishes",
     "seoTitleAbsolute": true,
-    "metaDescription": "The story behind John Cena’s 650-wish Guinness milestone, his long Make-A-Wish commitment and why that dated record is more than a celebrity statistic.",
-    "excerpt": "The story behind John Cena’s 650-wish Guinness milestone, his long Make-A-Wish commitment and why that dated record is more than a celebrity statistic.",
+    "metaDescription": "Guinness verified 650 wishes granted by John Cena through Make-A-Wish in July 2022. What the figure counts and how the visits began.",
+    "excerpt": "Guinness verified 650 wishes granted by John Cena through Make-A-Wish in July 2022. What the figure counts and how the visits began.",
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-11-28",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -15080,7 +15080,7 @@ export const newsNov15Articles: Article[] = [
     "coverAlt": "AI editorial illustration of John Cena embracing an imagined child in a hospital room",
     "headlineHighlights": {
       "red": "John Cena",
-      "gold": "650"
+      "gold": "650 wishes"
     },
     "tags": [
       "John Cena",
@@ -15088,7 +15088,7 @@ export const newsNov15Articles: Article[] = [
       "Guinness World Records"
     ],
     "content": [
-      "John Cena’s most unusual record has no championship belt attached. Guinness World Records certified 650 wishes granted through Make-A-Wish, a milestone dated July 19, 2022. It represents years of meetings with children facing critical illnesses, often at a moment when a familiar face from television offered something they could anticipate with excitement. The number is real, but it belongs to a particular date, not to a continuously updated public counter. [Guinness World Records, September 20, 2022: 650 wishes](https://www.guinnessworldrecords.com/news/2022/9/john-cena-breaks-make-a-wish-record-after-granting-hundreds-of-wishes-716899) [Guinness World Records, June 24, 2026: dated record and ICON recognition](https://www.guinnessworldrecords.com/news/2026/6/the-champ-is-here-john-cena-awarded-guinness-world-records-icon-status)",
+      "Guinness World Records verified that John Cena had granted 650 wishes through Make-A-Wish by July 19, 2022. The record counts wishes granted as of that date. Guinness published the news two months later. [Guinness record entry](https://www.guinnessworldrecords.com/world-records/708846-most-wishes-granted-through-the-make-a-wish-foundation) [Guinness World Records, September 20, 2022: 650 wishes](https://www.guinnessworldrecords.com/news/2022/9/john-cena-breaks-make-a-wish-record-after-granting-hundreds-of-wishes-716899) [Guinness World Records, June 24, 2026: dated record and ICON recognition](https://www.guinnessworldrecords.com/news/2026/6/the-champ-is-here-john-cena-awarded-guinness-world-records-icon-status)",
       "Behind the headline is a quieter kind of performance. In wrestling, Cena’s job was to hold the attention of an arena. In a wish encounter, the important audience could be a single child and the family accompanying them. There is a substantial difference between a celebrity appearing at one charity event and becoming available repeatedly across a career. That continuity is what makes his record worth examining.",
       "## What the 650 figure actually means",
       "Guinness announced the record in September 2022 and returned to the same dated milestone in its June 24, 2026 ICON profile. Make-A-Wish America has also described Cena’s contribution as more than 650 wishes. These statements can coexist: one identifies a certified benchmark, while the other describes work extending beyond it. Neither supplies a defensible new exact total for publication today. [Guinness World Records, September 20, 2022: 650 wishes](https://www.guinnessworldrecords.com/news/2022/9/john-cena-breaks-make-a-wish-record-after-granting-hundreds-of-wishes-716899) [Guinness World Records, June 24, 2026: dated record and ICON recognition](https://www.guinnessworldrecords.com/news/2026/6/the-champ-is-here-john-cena-awarded-guinness-world-records-icon-status) [Make-A-Wish America: more than 650 wishes](https://www.linkedin.com/posts/make-a-wish-foundation_as-john-cena-steps-into-his-wwe-retirement-activity-7405758089263632384-v7tP)",
@@ -15114,6 +15114,7 @@ export const newsNov15Articles: Article[] = [
       "The lasting meaning of 650 is therefore not that kindness can be ranked perfectly. It is that hundreds of individual requests became real experiences through a long partnership. Preserving the date, the children’s dignity and the role of the wider wish community allows the achievement to remain both remarkable and credible."
     ],
     "references": [
+      {"name":"Guinness record entry","url":"https://www.guinnessworldrecords.com/world-records/708846-most-wishes-granted-through-the-make-a-wish-foundation"},
       {
         "name": "Guinness World Records, September 20, 2022: 650 wishes",
         "url": "https://www.guinnessworldrecords.com/news/2022/9/john-cena-breaks-make-a-wish-record-after-granting-hundreds-of-wishes-716899"
@@ -30605,22 +30606,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "482",
     "slug": "japan-aging-population-over-65",
-    "title": "JAPAN'S AGING CRISIS: NEARLY 30% OF ITS POPULATION IS OVER 65",
+    "title": "People aged 65 and older made up 29.6% of Japan’s population in September 2026",
     "seoTitle": "Japan’s ageing population reached 29.6% aged 65+",
     "metaDescription": "Japan’s Statistics Bureau put the 65-and-over share at 29.6% in September 2026. What the data mean for work, care and the 2070 projection.",
     "excerpt": "Japan’s Statistics Bureau put the 65-and-over share at 29.6% in September 2026. What the data mean for work, care and the 2070 projection.",
     "category": "World",
     "schemaType": "Article",
     "date": "2026-11-17",
-    "lastUpdated": "2026-11-17",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/japan-aging-population-over-65.jpg",
     "coverAlt": "Editorial illustration of older pedestrians near cherry blossoms and a pagoda in Japan",
     "headlineHighlights": {
-      "red": "JAPAN'S",
-      "gold": "NEARLY 30%"
+      "red": "65 and older",
+      "gold": "29.6%"
     },
     "tags": [
       "JAPAN'S",
@@ -31482,22 +31483,22 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "477",
     "slug": "johnny-depp-ebenezer-number-one-box-office",
-    "title": "JOHNNY DEPP RETURNS TO NO. 1 AT THE BOX OFFICE AFTER EIGHT YEARS",
-    "seoTitle": "Johnny Depp’s Ebenezer opens at No. 1 with $42 million",
+    "title": "Johnny Depp’s Ebenezer opened with $19 million in North America and $42 million worldwide",
+    "seoTitle": "Johnny Depp’s Ebenezer opened with $19 million in North America and $42 million worldwide",
     "metaDescription": "Johnny Depp’s Ebenezer topped the North American and worldwide weekend charts. See the opening figures and what the eight-year gap means.",
     "excerpt": "Johnny Depp’s Ebenezer topped the North American and worldwide weekend charts. See the opening figures and what the eight-year gap means.",
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/johnny-depp-red-carpet-ebenezer-box-office.jpg",
     "coverAlt": "Johnny Depp wearing rose-tinted glasses and a wide-brimmed hat on a red carpet",
     "headlineHighlights": {
-      "red": "JOHNNY DEPP",
-      "gold": "NO. 1"
+      "red": "$19 million",
+      "gold": "$42 million"
     },
     "tags": [
       "JOHNNY DEPP",

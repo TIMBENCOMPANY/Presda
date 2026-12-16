@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Javokhir Sindarov est devenu champion du monde d’échecs le 10 décembre 2026, à 21 ans. Sa nulle contre le tenant du titre, Gukesh Dommaraju, dans la treizième partie à Genève lui a donné les 7½ points nécessaires. Le score final est de 7½ à 5½. Après la Coupe du monde 2025 et le Tournoi des candidats 2026, le grand maître ouzbek conquiert le titre classique. Ces compétitions sont distinctes : la Coupe du monde ne lui avait pas, à elle seule, donné la couronne mondiale. [Source · www.youtube.com](https://www.youtube.com/watch?v=Ss6zY0O4pgE) [Source · worldchampionship.fide.com (2)](https://worldchampionship.fide.com/game13)"
+      "text": "Javokhir Sindarov est devenu champion du monde d’échecs le 10 décembre 2026, à 21 ans. Sa nulle contre le tenant du titre, Gukesh Dommaraju, dans la treizième partie à Genève lui a donné les 7½ points nécessaires. Le score final est de 7½ à 5½. Après la Coupe du monde 2025 et le Tournoi des candidats 2026, le grand maître ouzbek conquiert le titre classique. Ces compétitions sont distinctes : la Coupe du monde ne lui avait pas, à elle seule, donné la couronne mondiale. [FIDE - résultat du championnat du monde après treize parties](https://www.youtube.com/watch?v=Ss6zY0O4pgE) [Source · worldchampionship.fide.com (2)](https://worldchampionship.fide.com/game13)"
     },
     {
       "type": "heading",
@@ -120,7 +120,7 @@
   ],
   "sources": [
     {
-      "label": "Source · www.youtube.com",
+      "label": "FIDE - résultat du championnat du monde après treize parties",
       "url": "https://www.youtube.com/watch?v=Ss6zY0O4pgE"
     },
     {
@@ -162,7 +162,7 @@
       "answer": "Le 10 décembre 2026, après la nulle de la treizième partie contre Gukesh."
     },
     {
-      "question": "La Coupe du monde donnait-elle déjà ce titre ?",
+      "question": "La Coupe du monde 2025 et le championnat du monde sont-ils la même compétition ?",
       "answer": "Non. La Coupe à élimination directe et le championnat classique sont distincts."
     },
     {

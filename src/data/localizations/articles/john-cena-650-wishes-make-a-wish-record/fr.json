@@ -9,14 +9,14 @@
     "reviewedAt": "2026-11-28",
     "terminologyChecked": true
   },
-  "title": "John Cena : l’homme qui a réalisé les rêves de 650 enfants",
-  "seoTitle": "John Cena : les 650 vœux du record Make-A-Wish",
+  "title": "En 2022, John Cena a atteint le record de 650 vœux avec Make-A-Wish",
+  "seoTitle": "En 2022, John Cena a atteint le record de 650 vœux avec Make-A-Wish",
   "seoTitleAbsolute": true,
-  "description": "Le record de 650 vœux de John Cena, son engagement auprès de Make-A-Wish et l’histoire humaine derrière un chiffre officiellement daté de 2022.",
-  "excerpt": "Le record de 650 vœux de John Cena, son engagement auprès de Make-A-Wish et l’histoire humaine derrière un chiffre officiellement daté de 2022.",
+  "description": "En juillet 2022, Guinness a validé le record de 650 vœux exaucés par John Cena avec Make-A-Wish. Que compte ce chiffre et comment ces visites ont-elles commencé ?",
+  "excerpt": "En juillet 2022, Guinness a validé le record de 650 vœux exaucés par John Cena avec Make-A-Wish. Que compte ce chiffre et comment ces visites ont-elles commencé ?",
   "headlineHighlights": {
     "red": "John Cena",
-    "gold": "650"
+    "gold": "650 vœux"
   },
   "keywords": [
     "John Cena",
@@ -26,7 +26,7 @@
   "category": "Paparazzi",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/john-cena-650-wishes-make-a-wish-record.jpg",
     "alt": "Illustration éditoriale par IA de John Cena avec un enfant imaginé dans une chambre d’hôpital",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le record le plus singulier de John Cena ne s’accompagne d’aucune ceinture. Guinness World Records a homologué 650 vœux réalisés avec Make-A-Wish, une étape datée du 19 juillet 2022. Derrière ce chiffre, des années de rencontres avec des enfants gravement malades et un visage familier de la télévision qu’ils souhaitaient voir. Le nombre est authentique, mais il correspond à une date, pas à un compteur public actualisé en permanence. [Source · www.guinnessworldrecords.com (1)](https://www.guinnessworldrecords.com/news/2022/9/john-cena-breaks-make-a-wish-record-after-granting-hundreds-of-wishes-716899) [Source · www.guinnessworldrecords.com (2)](https://www.guinnessworldrecords.com/news/2026/6/the-champ-is-here-john-cena-awarded-guinness-world-records-icon-status)"
+      "text": "Le 19 juillet 2022, Guinness World Records a vérifié que John Cena avait réalisé 650 vœux avec Make-A-Wish. Ce total correspond aux vœux exaucés à cette date. Guinness a annoncé la nouvelle deux mois plus tard. [Fiche du record Guinness](https://www.guinnessworldrecords.com/world-records/708846-most-wishes-granted-through-the-make-a-wish-foundation) [Source · www.guinnessworldrecords.com (1)](https://www.guinnessworldrecords.com/news/2022/9/john-cena-breaks-make-a-wish-record-after-granting-hundreds-of-wishes-716899) [Source · www.guinnessworldrecords.com (2)](https://www.guinnessworldrecords.com/news/2026/6/the-champ-is-here-john-cena-awarded-guinness-world-records-icon-status)"
     },
     {
       "type": "paragraph",
@@ -159,6 +159,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Fiche du record Guinness",
+      "url": "https://www.guinnessworldrecords.com/world-records/708846-most-wishes-granted-through-the-make-a-wish-foundation"
+    },
     {
       "label": "Référence en anglais · Guinness World Records, September 20, 2022: 650 wishes",
       "url": "https://www.guinnessworldrecords.com/news/2022/9/john-cena-breaks-make-a-wish-record-after-granting-hundreds-of-wishes-716899"
