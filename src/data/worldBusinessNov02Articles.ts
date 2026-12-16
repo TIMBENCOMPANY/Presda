@@ -228,21 +228,21 @@ export const worldBusinessNov02Articles: Article[] = [
   {
     "id": "383",
     "slug": "eye-of-sahara-richat-structure-mauritania",
-    "title": "THE EYE OF THE SAHARA: THE MYSTERIOUS GIANT CIRCLE IN AFRICA",
+    "title": "How the Richat Structure Formed in Mauritania’s Sahara",
     "seoTitle": "Eye of the Sahara: How the Richat Structure Formed",
     "metaDescription": "Explore Mauritania’s Richat Structure, the 40-kilometre Eye of the Sahara, and the geological evidence behind its concentric rings.",
     "excerpt": "Explore Mauritania’s Richat Structure, the 40-kilometre Eye of the Sahara, and the geological evidence behind its concentric rings.",
     "category": "World",
     "schemaType": "Article",
     "date": "2026-11-02",
-    "lastUpdated": "2026-11-02",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/eye-of-sahara-richat-structure-editorial.webp",
     "coverAlt": "Conceptual editorial view of concentric desert ridges inspired by the Richat Structure; not a scientific aerial survey.",
     "headlineHighlights": {
-      "red": "EYE OF THE SAHARA",
-      "gold": "GIANT CIRCLE IN AFRICA"
+      "red": "Richat Structure",
+      "gold": "Mauritania"
     },
     "tags": [
       "Richat Structure",

@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-02",
     "terminologyChecked": true
   },
-  "title": "EL OJO DEL SAHARA: EL MISTERIOSO CÍRCULO GIGANTE DE ÁFRICA",
+  "title": "Cómo se formó la estructura de Richat en el Sáhara de Mauritania",
   "seoTitle": "Ojo del Sahara: cómo se formó la estructura de Richat",
   "description": "Descubre la estructura de Richat en Mauritania, el Ojo del Sahara de unos 40 kilómetros, y la geología que explica sus anillos.",
   "excerpt": "Descubre la estructura de Richat en Mauritania, el Ojo del Sahara de unos 40 kilómetros, y la geología que explica sus anillos.",
   "headlineHighlights": {
-    "red": "OJO DEL SAHARA",
-    "gold": "CÍRCULO GIGANTE DE ÁFRICA"
+    "red": "Richat",
+    "gold": "Mauritania"
   },
   "keywords": [
     "OJO DEL SAHARA",
@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-02",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/eye-of-sahara-richat-structure-editorial.webp",
     "alt": "Vista editorial conceptual de crestas concéntricas del desierto inspiradas en Richat; no es un levantamiento aéreo científico."
@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Vista desde arriba, Richat parece una diana en el desierto. Sus anillos rocosos interrumpen las arenas de Mauritania y explican el apodo Ojo del Sahara. Con unos 40 kilómetros de diámetro, invita a grandes explicaciones. La más sólida es geológica: el levantamiento de un domo de rocas estratificadas y su erosión dejaron visible ese patrón concéntrico. [Fuente: www.esa.int](https://www.esa.int/ESA_Multimedia/Images/2014/05/Richat_structure_Mauritania)"
+      "text": "Vista desde arriba, Richat parece una diana en el desierto. Sus anillos rocosos interrumpen las arenas de Mauritania y explican el apodo Ojo del Sahara. Con unos 40 kilómetros de diámetro, invita a grandes explicaciones. La más sólida es geológica: el levantamiento de un domo de rocas estratificadas y su erosión dejaron visible ese patrón concéntrico. [Agencia Espacial Europea, estructura de Richat](https://www.esa.int/ESA_Multimedia/Images/2014/05/Richat_structure_Mauritania)"
     },
     {
       "type": "heading",
@@ -82,7 +82,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: www.esa.int",
+      "label": "Agencia Espacial Europea, estructura de Richat",
       "url": "https://www.esa.int/ESA_Multimedia/Images/2014/05/Richat_structure_Mauritania"
     },
     {

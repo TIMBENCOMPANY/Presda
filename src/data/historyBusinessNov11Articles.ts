@@ -155,22 +155,22 @@ export const historyBusinessNov11Articles: Article[] = [
   {
     "id": "434",
     "slug": "first-atm-barclays-enfield-1967-banking",
-    "title": "THE FIRST ATM: HOW A MACHINE CHANGED BANKING FOREVER",
+    "title": "How the 1967 Enfield Cash Machine Changed Everyday Banking",
     "seoTitle": "The First ATM: Barclays, Enfield and the Rise of Cash Machines",
     "metaDescription": "Barclays opened its Enfield cash dispenser on 27 June 1967. Early rivals and shared networks explain how cash machines changed everyday banking.",
     "excerpt": "Barclays opened its Enfield cash dispenser on 27 June 1967. Early rivals and shared networks explain how cash machines changed everyday banking.",
     "category": "Business",
     "schemaType": "Article",
     "date": "2026-11-11",
-    "lastUpdated": "2026-11-11",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/first-atm-barclays-enfield-1967-ai-illustration.jpg",
     "coverAlt": "AI illustration of a customer withdrawing cash from a Barclays machine in an imagined 1960s London street.",
     "headlineHighlights": {
-      "red": "THE FIRST ATM",
-      "gold": "CHANGED BANKING FOREVER"
+      "red": "Enfield",
+      "gold": "Banking"
     },
     "tags": [
       "THE FIRST ATM",

@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-16",
     "terminologyChecked": true
   },
-  "title": "FÉLICETTE : LA CHATTE FRANÇAISE PARTIE DANS L’ESPACE AU DESTIN TRAGIQUE",
-  "seoTitle": "Félicette : la chatte de l’espace au destin tragique",
+  "title": "Le vol spatial de Félicette en 1963 et l’éthique de la recherche animale",
+  "seoTitle": "Le vol spatial de Félicette en 1963 et l’éthique de la recherche animale",
   "description": "Le vol suborbital de Félicette en 1963, son retour vivant, puis son euthanasie : science, questions éthiques et mémoire d’une pionnière française.",
   "excerpt": "Le vol suborbital de Félicette en 1963, son retour vivant, puis son euthanasie : science, questions éthiques et mémoire d’une pionnière française.",
   "headlineHighlights": {
-    "red": "FÉLICETTE",
-    "gold": "AU DESTIN TRAGIQUE"
+    "red": "Félicette",
+    "gold": "recherche animale"
   },
   "keywords": [
     "FÉLICETTE",
@@ -37,7 +37,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Elle sera ensuite euthanasiée pour permettre aux chercheurs d’examiner son cerveau. Son histoire associe une réussite de la médecine spatiale à une décision prise au sol : survivre ne signifiait pas être mise à la retraite. Félicette fut la première chatte à atteindre l’espace et à en revenir vivante. Elle n’a pas tourné autour de la Terre. Cette distinction préserve à la fois la réalité technique du voyage et celle de sa fin tragique. [Smithsonian : histoire et mémorial](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/)"
+      "text": "Elle sera ensuite euthanasiée pour permettre aux chercheurs d’examiner son cerveau. Son histoire associe une réussite de la médecine spatiale à une décision prise au sol : survivre ne signifiait pas être mise à la retraite. Félicette fut la première chatte à atteindre l’espace et à en revenir vivante. Elle n’a pas tourné autour de la Terre. Cette distinction préserve à la fois la réalité technique du voyage et celle de sa fin tragique. [Smithsonian, examen après le vol](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/)"
     },
     {
       "type": "heading",
@@ -109,7 +109,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Félicette fut ensuite euthanasiée afin de permettre l’examen post-mortem de son cerveau. Le récit de Smithsonian situe cette décision quelques mois après son retour. Les résumés populaires évoquent souvent deux mois ; les sources utilisées ici ne permettent pas d’établir une date de décès précise. L’essentiel est certain : elle n’est morte ni au lancement, ni à cause d’un parachute défaillant, ni perdue en orbite. [Smithsonian : histoire et mémorial](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/)"
+      "text": "Félicette fut ensuite euthanasiée afin de permettre l’examen post-mortem de son cerveau. Le récit de Smithsonian situe cette décision quelques mois après son retour. Les résumés populaires évoquent souvent deux mois ; les sources utilisées ici ne permettent pas d’établir une date de décès précise. L’essentiel est certain : elle n’est morte ni au lancement, ni à cause d’un parachute défaillant, ni perdue en orbite. [Smithsonian, examen après le vol](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/)"
     },
     {
       "type": "paragraph",
@@ -166,7 +166,7 @@
   ],
   "sources": [
     {
-      "label": "Smithsonian : histoire et mémorial",
+      "label": "Smithsonian, examen après le vol",
       "url": "https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/"
     },
     {

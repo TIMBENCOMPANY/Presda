@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "El euro transformó los pagos, el ahorro y la comparación de precios, pero su innovación más importante es institucional: varios países acordaron compartir moneda y política monetaria. Una ambición económica, facilitar el mercado común, se unió a otra política, estrechar los vínculos entre Estados. Su historia supera el cambio de billetes: reúne tratados, preparativos técnicos, decisiones colectivas y respuestas a las crisis. [Fuente · european-union.europa.eu](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en) [Fuente · www.ecb.europa.eu (2)](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html)"
+      "text": "El euro transformó los pagos, el ahorro y la comparación de precios, pero su innovación más importante es institucional: varios países acordaron compartir moneda y política monetaria. Una ambición económica, facilitar el mercado común, se unió a otra política, estrechar los vínculos entre Estados. Su historia supera el cambio de billetes: reúne tratados, preparativos técnicos, decisiones colectivas y respuestas a las crisis. [Unión Europea, historia y objetivos del euro](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en) [Fuente · www.ecb.europa.eu (2)](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html)"
     },
     {
       "type": "heading",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El comercio transfronterizo implicaba monedas diferentes. Una variación cambiaria podía modificar el valor de un contrato, mientras viajeros y empresas asumían costes de conversión. La moneda común elimina ese riesgo entre sus miembros y facilita comparar precios. No borra las diferencias de salarios, productividad o impuestos, ni el riesgo cambiario al comerciar con países que utilizan otras monedas. [Fuente · european-union.europa.eu](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en)"
+      "text": "El comercio transfronterizo implicaba monedas diferentes. Una variación cambiaria podía modificar el valor de un contrato, mientras viajeros y empresas asumían costes de conversión. La moneda común elimina ese riesgo entre sus miembros y facilita comparar precios. No borra las diferencias de salarios, productividad o impuestos, ni el riesgo cambiario al comerciar con países que utilizan otras monedas. [Unión Europea, historia y objetivos del euro](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en)"
     },
     {
       "type": "table",
@@ -124,7 +124,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente · european-union.europa.eu",
+      "label": "Unión Europea, historia y objetivos del euro",
       "url": "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en"
     },
     {

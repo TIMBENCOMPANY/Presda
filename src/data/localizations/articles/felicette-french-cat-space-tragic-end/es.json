@@ -9,13 +9,13 @@
     "reviewedAt": "2026-10-16",
     "terminologyChecked": true
   },
-  "title": "FÉLICETTE: LA GATA FRANCESA QUE VIAJÓ AL ESPACIO Y TUVO UN FINAL TRÁGICO",
-  "seoTitle": "Félicette: la gata francesa del espacio y su trágico final",
+  "title": "El vuelo espacial de Félicette en 1963 y la ética de la investigación con animales",
+  "seoTitle": "El vuelo espacial de Félicette en 1963 y la ética de la investigación con animales",
   "description": "La historia de Félicette: su vuelo suborbital de 1963, el regreso con vida y su posterior sacrificio, con ciencia, ética y memoria histórica.",
   "excerpt": "La historia de Félicette: su vuelo suborbital de 1963, el regreso con vida y su posterior sacrificio, con ciencia, ética y memoria histórica.",
   "headlineHighlights": {
-    "red": "FÉLICETTE",
-    "gold": "UN FINAL TRÁGICO"
+    "red": "Félicette",
+    "gold": "investigación"
   },
   "keywords": [
     "FÉLICETTE",
@@ -37,7 +37,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Después fue sacrificada para que los investigadores pudieran examinar su cerebro. Su historia une un logro de la medicina espacial con una decisión tomada en tierra: sobrevivir no significaba retirarse. Félicette fue la primera gata en llegar al espacio y regresar viva, no un animal que dio la vuelta a la Tierra. Recordar esa diferencia preserva tanto el logro técnico como su incómodo desenlace. [Smithsonian: historia y monumento](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/)"
+      "text": "Después fue sacrificada para que los investigadores pudieran examinar su cerebro. Su historia une un logro de la medicina espacial con una decisión tomada en tierra: sobrevivir no significaba retirarse. Félicette fue la primera gata en llegar al espacio y regresar viva, no un animal que dio la vuelta a la Tierra. Recordar esa diferencia preserva tanto el logro técnico como su incómodo desenlace. [Smithsonian, examen posterior al vuelo](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/)"
     },
     {
       "type": "heading",
@@ -109,7 +109,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Félicette fue sacrificada posteriormente para realizar un examen de su cerebro. El relato de Smithsonian sitúa ese hecho unos meses después del regreso. Los resúmenes populares suelen hablar de dos meses; las fuentes utilizadas aquí no permiten fijar una fecha exacta de muerte. Lo esencial está claro: no murió durante el lanzamiento, por un fallo del paracaídas ni perdida en órbita. [Smithsonian: historia y monumento](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/)"
+      "text": "Félicette fue sacrificada posteriormente para realizar un examen de su cerebro. El relato de Smithsonian sitúa ese hecho unos meses después del regreso. Los resúmenes populares suelen hablar de dos meses; las fuentes utilizadas aquí no permiten fijar una fecha exacta de muerte. Lo esencial está claro: no murió durante el lanzamiento, por un fallo del paracaídas ni perdida en órbita. [Smithsonian, examen posterior al vuelo](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/)"
     },
     {
       "type": "paragraph",
@@ -166,7 +166,7 @@
   ],
   "sources": [
     {
-      "label": "Smithsonian: historia y monumento",
+      "label": "Smithsonian, examen posterior al vuelo",
       "url": "https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/"
     },
     {

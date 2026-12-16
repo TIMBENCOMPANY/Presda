@@ -33,11 +33,11 @@ export const estoniaSources = {
 const cite=(...keys:(keyof typeof estoniaSources)[])=>" "+keys.map(k=>`[${estoniaSources[k].name}](${estoniaSources[k].url})`).join(" ");
 export const estoniaArticle:Article={
  id:"177",slug:"estonia-digital-government-e-id-x-road",
- title:"Estonia: How a Tiny Country Put an Entire Government Online",
+ title:"How Estonia Moved Public Services Online",
  seoTitle:"Estonia Digital Government: How the Online State Works",
  metaDescription:"How Estonia built its digital state: e-ID, X-Road, online services and voting, plus the limits behind the 100% online claim and lessons for other countries.",
  excerpt:"After restoring independence, Estonia used digital tools to rebuild the relationship between citizens and the state. Its success is real, but the story is more demanding than a government without queues.",
- headlineHighlights:{red:"Estonia",gold:"Government Online"},category:"World",schemaType:"Article",date:"2026-10-02",lastUpdated:"2026-10-02",author:"PRESDA Editorial",status:"published",readingTime:"12 min read",
+ headlineHighlights:{red:"Estonia",gold:"Public Services"},category:"World",schemaType:"Article",date:"2026-10-02",lastUpdated:"2026-12-16",author:"PRESDA Editorial",status:"published",readingTime:"12 min read",
  coverImage:"/articles/estonia-digital-government-tallinn.png",coverAlt:"Illustrative Tallinn skyline at dusk with Estonia's flag and a person using a phone, not a demonstration of a specific government service",homepageImagePosition:"65% 40%",
  tags:["Estonia digital government","Estonia e-government","e-Estonia","Estonia digital ID","Estonia e-Residency","Estonia online voting","X-Road Estonia","digital government","Estonia technology","digital country"],
  relatedSlugs:["soviet-union-history-rise-collapse-ussr","japan-enters-ai-care-era","japan-fusion-helix-haruka-helical-fusion"],

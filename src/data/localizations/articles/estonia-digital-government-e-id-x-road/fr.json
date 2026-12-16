@@ -9,11 +9,11 @@
     "reviewedAt": "2026-10-02",
     "terminologyChecked": true
   },
-  "title": "Estonie : comment un petit pays a mis son administration en ligne",
+  "title": "Comment l’Estonie a mis ses services publics en ligne",
   "excerpt": "Après le rétablissement de son indépendance, l’Estonie a utilisé le numérique pour transformer le lien entre citoyens et administration. Une réussite réelle, qui dépasse largement la suppression des files d’attente.",
   "headlineHighlights": {
     "red": "Estonie",
-    "gold": "administration en ligne"
+    "gold": "services publics"
   },
   "seoTitle": "Estonie : les secrets et limites de l’État numérique",
   "description": "Comment l’Estonie a bâti son État numérique : e-ID, X-Road, services publics, e-Residency et vote en ligne, avec leurs avantages et leurs limites.",
@@ -30,7 +30,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-02",
-  "updatedAt": "2026-10-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/estonia-digital-government-tallinn.png",
     "alt": "Illustration de Tallinn au crépuscule, avec le drapeau estonien et une personne utilisant un téléphone, sans représenter un service public précis"
@@ -42,7 +42,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’échelle du pays rend cette transformation frappante. Statistics Estonia recensait 1 360 745 habitants au 1er janvier 2026, soit environ 1,4 million. Mais cette petite population n’explique pas, à elle seule, le fonctionnement du système. Les choix décisifs concernent le droit, l’éducation, la coordination et la confiance. Ils se sont inscrits dans plusieurs décennies, bien au-delà du lancement d’un logiciel. [Statistics Estonia : population au 1er janvier 2026](https://www.stat.ee/en/news/1360745-people-estonias-population-declined-second-year-row) [OCDE : gouvernance en Estonie et en Finlande, 2015](https://www.oecd.org/content/dam/oecd/en/publications/reports/2015/03/oecd-public-governance-reviews-estonia-and-finland_g1g503d6/9789264229334-en.pdf)"
+      "text": "L’échelle du pays rend cette transformation frappante. Statistics Estonia recensait 1 360 745 habitants au 1er janvier 2026, soit environ 1,4 million. Mais cette petite population n’explique pas, à elle seule, le fonctionnement du système. Les choix décisifs concernent le droit, l’éducation, la coordination et la confiance. Ils se sont inscrits dans plusieurs décennies, bien au-delà du lancement d’un logiciel. [Statistiques Estonie, population au 1er janvier 2026](https://www.stat.ee/en/news/1360745-people-estonias-population-declined-second-year-row) [OCDE : gouvernance en Estonie et en Finlande, 2015](https://www.oecd.org/content/dam/oecd/en/publications/reports/2015/03/oecd-public-governance-reviews-estonia-and-finland_g1g503d6/9789264229334-en.pdf)"
     },
     {
       "type": "heading",
@@ -259,7 +259,7 @@
   ],
   "sources": [
     {
-      "label": "Statistics Estonia : population au 1er janvier 2026",
+      "label": "Statistiques Estonie, population au 1er janvier 2026",
       "url": "https://www.stat.ee/en/news/1360745-people-estonias-population-declined-second-year-row"
     },
     {

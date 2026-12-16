@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-11",
     "terminologyChecked": true
   },
-  "title": "EL PRIMER CAJERO AUTOMÁTICO: LA MÁQUINA QUE CAMBIÓ LA BANCA",
+  "title": "El cajero de Enfield y la banca cotidiana desde 1967",
   "seoTitle": "El primer cajero automático: de Barclays a las redes bancarias",
   "description": "Barclays inauguró su dispensador de Enfield el 27 de junio de 1967. Los primeros competidores y las redes compartidas transformaron la banca cotidiana.",
   "excerpt": "Barclays inauguró su dispensador de Enfield el 27 de junio de 1967. Los primeros competidores y las redes compartidas transformaron la banca cotidiana.",
   "headlineHighlights": {
-    "red": "EL PRIMER CAJERO AUTOMÁTICO",
-    "gold": "CAMBIÓ LA BANCA"
+    "red": "Enfield",
+    "gold": "1967"
   },
   "keywords": [
     "EL PRIMER CAJERO AUTOMÁTICO",
@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-11",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/first-atm-barclays-enfield-1967-ai-illustration.jpg",
     "alt": "Ilustración de IA de una clienta que retira efectivo de un cajero Barclays en una calle londinense imaginada de los años sesenta.",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "El 27 de junio de 1967, el actor británico Reg Varney mostró una nueva forma de obtener efectivo en una sucursal de Barclays en Enfield, al norte de Londres. Una máquina instalada en el banco entregaba billetes al cliente desde el exterior. Historic England la identifica como la primera instalación bancaria de ese tipo. La innovación era fácil de entender: el retiro podía independizarse del horario de ventanilla. [Fuente: historicengland.org.uk](https://historicengland.org.uk/whats-new/news/enfield-bank-listed/)"
+      "text": "El 27 de junio de 1967, el actor británico Reg Varney mostró una nueva forma de obtener efectivo en una sucursal de Barclays en Enfield, al norte de Londres. Una máquina instalada en el banco entregaba billetes al cliente desde el exterior. Historic England la identifica como la primera instalación bancaria de ese tipo. La innovación era fácil de entender: el retiro podía independizarse del horario de ventanilla. [Historic England, sucursal de Enfield y primer cajero](https://historicengland.org.uk/whats-new/news/enfield-bank-listed/)"
     },
     {
       "type": "heading",
@@ -80,7 +80,7 @@
   ],
   "sources": [
     {
-      "label": "Fuente: historicengland.org.uk",
+      "label": "Historic England, sucursal de Enfield y primer cajero",
       "url": "https://historicengland.org.uk/whats-new/news/enfield-bank-listed/"
     },
     {

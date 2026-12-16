@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-02",
     "terminologyChecked": true
   },
-  "title": "L’ŒIL DU SAHARA : LE MYSTÉRIEUX CERCLE GÉANT D’AFRIQUE",
+  "title": "Comment la structure de Richat s’est formée dans le Sahara mauritanien",
   "seoTitle": "Œil du Sahara : comment s’est formée la structure de Richat",
   "description": "Découvrez la structure de Richat en Mauritanie, l’Œil du Sahara d’environ 40 kilomètres, et la géologie qui explique ses anneaux.",
   "excerpt": "Découvrez la structure de Richat en Mauritanie, l’Œil du Sahara d’environ 40 kilomètres, et la géologie qui explique ses anneaux.",
   "headlineHighlights": {
-    "red": "ŒIL DU SAHARA",
-    "gold": "CERCLE GÉANT D’AFRIQUE"
+    "red": "Richat",
+    "gold": "Sahara"
   },
   "keywords": [
     "ŒIL DU SAHARA",
@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-02",
-  "updatedAt": "2026-11-02",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/eye-of-sahara-richat-structure-editorial.webp",
     "alt": "Vue éditoriale conceptuelle de crêtes désertiques concentriques inspirées de Richat ; pas un relevé aérien scientifique."
@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Vu d’en haut, Richat ressemble à une cible dans le désert. Des anneaux rocheux interrompent les sables de Mauritanie, d’où son surnom d’Œil du Sahara. Avec environ 40 kilomètres de diamètre, la formation appelle de grandes explications. La plus solide est géologique : le soulèvement d’un dôme de roches stratifiées, puis leur érosion, a fait apparaître ce motif concentrique. [Source: www.esa.int](https://www.esa.int/ESA_Multimedia/Images/2014/05/Richat_structure_Mauritania)"
+      "text": "Vu d’en haut, Richat ressemble à une cible dans le désert. Des anneaux rocheux interrompent les sables de Mauritanie, d’où son surnom d’Œil du Sahara. Avec environ 40 kilomètres de diamètre, la formation appelle de grandes explications. La plus solide est géologique : le soulèvement d’un dôme de roches stratifiées, puis leur érosion, a fait apparaître ce motif concentrique. [Agence spatiale européenne, structure de Richat](https://www.esa.int/ESA_Multimedia/Images/2014/05/Richat_structure_Mauritania)"
     },
     {
       "type": "heading",
@@ -82,7 +82,7 @@
   ],
   "sources": [
     {
-      "label": "Source: www.esa.int",
+      "label": "Agence spatiale européenne, structure de Richat",
       "url": "https://www.esa.int/ESA_Multimedia/Images/2014/05/Richat_structure_Mauritania"
     },
     {

@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "L’euro a changé les paiements, l’épargne et la comparaison des prix. Sa principale innovation est pourtant institutionnelle: plusieurs pays ont accepté de partager une monnaie et une politique monétaire. Une ambition économique, faciliter le fonctionnement du marché commun, s’est associée à un projet politique de rapprochement entre États. Son histoire dépasse donc le remplacement des billets: elle réunit traités, préparatifs techniques, décisions collectives et réponses aux crises. [Source · european-union.europa.eu](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en) [Source · www.ecb.europa.eu (2)](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html)"
+      "text": "L’euro a changé les paiements, l’épargne et la comparaison des prix. Sa principale innovation est pourtant institutionnelle: plusieurs pays ont accepté de partager une monnaie et une politique monétaire. Une ambition économique, faciliter le fonctionnement du marché commun, s’est associée à un projet politique de rapprochement entre États. Son histoire dépasse donc le remplacement des billets: elle réunit traités, préparatifs techniques, décisions collectives et réponses aux crises. [Union européenne, histoire et objectifs de l’euro](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en) [Source · www.ecb.europa.eu (2)](https://www.ecb.europa.eu/ecb/history-arts-culture/history/emu/html/index.en.html)"
     },
     {
       "type": "heading",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le commerce transfrontalier impliquait aussi des monnaies différentes. Une variation de change pouvait modifier la valeur d’un contrat; voyageurs et entreprises supportaient des frais de conversion. Une monnaie commune supprime ce risque entre ses membres et facilite les comparaisons. Elle n’efface ni les écarts de salaires, de productivité ou de fiscalité, ni le risque de change dans les échanges avec des pays utilisant une autre monnaie. [Source · european-union.europa.eu](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en)"
+      "text": "Le commerce transfrontalier impliquait aussi des monnaies différentes. Une variation de change pouvait modifier la valeur d’un contrat; voyageurs et entreprises supportaient des frais de conversion. Une monnaie commune supprime ce risque entre ses membres et facilite les comparaisons. Elle n’efface ni les écarts de salaires, de productivité ou de fiscalité, ni le risque de change dans les échanges avec des pays utilisant une autre monnaie. [Union européenne, histoire et objectifs de l’euro](https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en)"
     },
     {
       "type": "table",
@@ -124,7 +124,7 @@
   ],
   "sources": [
     {
-      "label": "Source · european-union.europa.eu",
+      "label": "Union européenne, histoire et objectifs de l’euro",
       "url": "https://european-union.europa.eu/institutions-law-budget/euro/history-and-purpose_en"
     },
     {

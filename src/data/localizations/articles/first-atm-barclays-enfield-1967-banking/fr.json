@@ -9,13 +9,13 @@
     "reviewedAt": "2026-11-11",
     "terminologyChecked": true
   },
-  "title": "LE PREMIER DISTRIBUTEUR DE BILLETS : LA MACHINE QUI A CHANGÉ LA BANQUE",
+  "title": "Le distributeur de billets d’Enfield et la banque au quotidien depuis 1967",
   "seoTitle": "Premier distributeur de billets : Barclays, Enfield et la suite",
   "description": "Barclays inaugura son distributeur d’Enfield le 27 juin 1967. Les premiers concurrents et les réseaux partagés ont ensuite changé la banque au quotidien.",
   "excerpt": "Barclays inaugura son distributeur d’Enfield le 27 juin 1967. Les premiers concurrents et les réseaux partagés ont ensuite changé la banque au quotidien.",
   "headlineHighlights": {
-    "red": "LE PREMIER DISTRIBUTEUR DE BILLETS",
-    "gold": "A CHANGÉ LA BANQUE"
+    "red": "Enfield",
+    "gold": "1967"
   },
   "keywords": [
     "LE PREMIER DISTRIBUTEUR DE BILLETS",
@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-11",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/first-atm-barclays-enfield-1967-ai-illustration.jpg",
     "alt": "Illustration générée par IA d’un retrait à un distributeur Barclays dans une rue londonienne imaginée des années 1960.",
@@ -35,7 +35,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Le 27 juin 1967, le comédien britannique Reg Varney présenta une nouvelle façon d’obtenir des espèces dans une agence Barclays à Enfield, au nord de Londres. Un appareil intégré à la banque remettait des billets au client depuis l’extérieur. Historic England le présente comme la première installation bancaire de ce type. L’innovation était simple : le retrait pouvait devenir indépendant des heures de présence du guichetier. [Source: historicengland.org.uk](https://historicengland.org.uk/whats-new/news/enfield-bank-listed/)"
+      "text": "Le 27 juin 1967, le comédien britannique Reg Varney présenta une nouvelle façon d’obtenir des espèces dans une agence Barclays à Enfield, au nord de Londres. Un appareil intégré à la banque remettait des billets au client depuis l’extérieur. Historic England le présente comme la première installation bancaire de ce type. L’innovation était simple : le retrait pouvait devenir indépendant des heures de présence du guichetier. [Historic England, agence d’Enfield et premier distributeur](https://historicengland.org.uk/whats-new/news/enfield-bank-listed/)"
     },
     {
       "type": "heading",
@@ -80,7 +80,7 @@
   ],
   "sources": [
     {
-      "label": "Source: historicengland.org.uk",
+      "label": "Historic England, agence d’Enfield et premier distributeur",
       "url": "https://historicengland.org.uk/whats-new/news/enfield-bank-listed/"
     },
     {

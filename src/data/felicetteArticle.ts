@@ -2,8 +2,8 @@ import type { Article } from "@/data/articles";
 export const felicetteArticle: Article = {
   "id": "273",
   "slug": "felicette-french-cat-space-tragic-end",
-  "title": "FÉLICETTE: THE FRENCH CAT WHO WENT TO SPACE AND FACED A TRAGIC END",
-  "seoTitle": "Félicette: The French Space Cat and Her Tragic Fate",
+  "title": "Félicette’s 1963 Spaceflight and the Ethics of Animal Research",
+  "seoTitle": "Félicette’s 1963 Spaceflight and the Ethics of Animal Research",
   "metaDescription": "The true story of Félicette’s 1963 suborbital flight, safe return and later euthanasia, with the science, ethical questions and legacy explained.",
   "excerpt": "The true story of Félicette’s 1963 suborbital flight, safe return and later euthanasia, with the science, ethical questions and legacy explained.",
   "category": "Science",
@@ -16,8 +16,8 @@ export const felicetteArticle: Article = {
   "coverImage": "/articles/felicette-hero.png",
   "coverAlt": "AI-assisted historical reconstruction of a black-and-white cat beside an imagined space capsule.",
   "headlineHighlights": {
-    "red": "FÉLICETTE",
-    "gold": "A TRAGIC END"
+    "red": "Félicette",
+    "gold": "Animal Research"
   },
   "tags": [
     "Félicette",
