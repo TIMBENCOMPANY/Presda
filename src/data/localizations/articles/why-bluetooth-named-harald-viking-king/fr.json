@@ -26,7 +26,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-30",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/why-bluetooth-named-harald-viking-king.jpg",
     "alt": "Illustration par IA d’un Harald imaginaire avec un drapeau Bluetooth moderne et un navire viking",
@@ -40,7 +40,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le lien est réel, mais comporte deux histoires. L’une concerne les ingénieurs et un organisme de normalisation des années 1990 ; l’autre, le pouvoir royal, la religion et une pierre gravée du Danemark viking. Les distinguer permet de comprendre le nom sans transformer un récit de marque en biographie complète. [Source · www.bluetooth.com (1)](https://www.bluetooth.com/about-us/bluetooth-origin/) [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+      "text": "Le lien est réel, mais comporte deux histoires. L’une concerne les ingénieurs et un organisme de normalisation des années 1990 ; l’autre, le pouvoir royal, la religion et une pierre gravée du Danemark viking. Les distinguer permet de comprendre le nom sans transformer un récit de marque en biographie complète. [Source · www.bluetooth.com (1)](https://www.bluetooth.com/about-us/bluetooth-origin/) [Musée national du Danemark · Pierre de Jelling et son inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le travail technique répond à une difficulté très concrète : les appareils électroniques ont besoin de câbles pour communiquer. Ericsson décrit les recherches de Jaap Haartsen et Sven Mattisson visant un remplacement sans fil pratique. Le développement commence en 1994. Il s’agit d’un programme d’ingénierie, pas d’une invention découverte dans un texte viking. [Source · www.ericsson.com](https://www.ericsson.com/en/blog/north-america/2022/ericsson-bluetooth)"
+      "text": "Le travail technique répond à une difficulté très concrète : les appareils électroniques ont besoin de câbles pour communiquer. Ericsson décrit les recherches de Jaap Haartsen et Sven Mattisson visant un remplacement sans fil pratique. Le développement commence en 1994. Il s’agit d’un programme d’ingénierie, pas d’une invention découverte dans un texte viking. [Ericsson · Origines techniques et développement collaboratif du Bluetooth](https://www.ericsson.com/en/blog/north-america/2022/ericsson-bluetooth)"
     },
     {
       "type": "table",
@@ -91,11 +91,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le Bluetooth Special Interest Group situe la proposition lors d’une réunion de 1996 entre Intel, Ericsson et Nokia. Jim Kardach, d’Intel, suggère le nom provisoire. Son propre récit rétrospectif explique l’inspiration historique et les discussions qui transforment une désignation interne en identité publique. C’est le souvenir d’un participant, pas une légende anonyme. [Source · www.bluetooth.com (1)](https://www.bluetooth.com/about-us/bluetooth-origin/) [Source · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth)"
+      "text": "Le Bluetooth Special Interest Group situe la proposition lors d’une réunion de 1996 entre Intel, Ericsson et Nokia. Jim Kardach, d’Intel, suggère le nom provisoire. Son propre récit rétrospectif explique l’inspiration historique et les discussions qui transforment une désignation interne en identité publique. C’est le souvenir d’un participant, pas une légende anonyme. [Source · www.bluetooth.com (1)](https://www.bluetooth.com/about-us/bluetooth-origin/) [Jim Kardach · Témoignage sur le choix du nom Bluetooth](https://www.kardach.com/bluetooth/naming-bluetooth)"
     },
     {
       "type": "paragraph",
-      "text": "Ce témoignage est précieux pour l’histoire du nom. Il ne constitue pas automatiquement une expertise archéologique sur tous les détails de la vie d’Harald. Les participants éclairent la technologie ; les musées et les travaux historiques permettent d’examiner les monuments du roi. [Source · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth) [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+      "text": "Ce témoignage est précieux pour l’histoire du nom. Il ne constitue pas automatiquement une expertise archéologique sur tous les détails de la vie d’Harald. Les participants éclairent la technologie ; les musées et les travaux historiques permettent d’examiner les monuments du roi. [Jim Kardach · Témoignage sur le choix du nom Bluetooth](https://www.kardach.com/bluetooth/naming-bluetooth) [Musée national du Danemark · Pierre de Jelling et son inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
     },
     {
       "type": "heading",
@@ -103,11 +103,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Fils de Gorm et de Thyra, Harald règne au Danemark au Xe siècle. Le Musée national du Danemark date la grande pierre de Jelling des environs de 965. Elle honore ses parents et proclame ses réalisations, notamment son autorité sur le Danemark et la Norvège et la christianisation des Danois. [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+      "text": "Fils de Gorm et de Thyra, Harald règne au Danemark au Xe siècle. Le Musée national du Danemark date la grande pierre de Jelling des environs de 965. Elle honore ses parents et proclame ses réalisations, notamment son autorité sur le Danemark et la Norvège et la christianisation des Danois. [Musée national du Danemark · Pierre de Jelling et son inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
     },
     {
       "type": "paragraph",
-      "text": "L’inscription témoigne matériellement de ce qu’Harald voulait affirmer. C’est aussi une présentation royale de sa propre action. La conquête revendiquée ne signifie pas une union paisible, permanente et complète de toute la Scandinavie. La métaphore du sans-fil condense une histoire politique autrement plus complexe. [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+      "text": "L’inscription témoigne matériellement de ce qu’Harald voulait affirmer. C’est aussi une présentation royale de sa propre action. La conquête revendiquée ne signifie pas une union paisible, permanente et complète de toute la Scandinavie. La métaphore du sans-fil condense une histoire politique autrement plus complexe. [Musée national du Danemark · Pierre de Jelling et son inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
     },
     {
       "type": "subheading",
@@ -115,11 +115,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le musée souligne que des influences chrétiennes existaient déjà au Danemark avant la déclaration royale. Vestiges et baptêmes antérieurs compliquent l’idée d’un peuple entier changeant de religion le même jour. Le monument exprime une affirmation importante de pouvoir et de foi, pas un recensement de toutes les convictions individuelles. [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+      "text": "Le musée souligne que des influences chrétiennes existaient déjà au Danemark avant la déclaration royale. Vestiges et baptêmes antérieurs compliquent l’idée d’un peuple entier changeant de religion le même jour. Le monument exprime une affirmation importante de pouvoir et de foi, pas un recensement de toutes les convictions individuelles. [Musée national du Danemark · Pierre de Jelling et son inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
     },
     {
       "type": "paragraph",
-      "text": "La pierre de Jelling est donc bien davantage qu’une origine commode pour un logo. Elle formule un message sur les parents, le pouvoir et le changement religieux. La technologie moderne a emprunté un élément mémorable de cette identité sans reprendre l’ensemble de son contexte. [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+      "text": "La pierre de Jelling est donc bien davantage qu’une origine commode pour un logo. Elle formule un message sur les parents, le pouvoir et le changement religieux. La technologie moderne a emprunté un élément mémorable de cette identité sans reprendre l’ensemble de son contexte. [Musée national du Danemark · Pierre de Jelling et son inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
     },
     {
       "type": "heading",
@@ -131,7 +131,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Il n’est pas nécessaire d’inventer une passion pour les myrtilles ou un examen authentifié du crâne pour terminer l’anecdote. Le point solidement pertinent ici est l’emprunt volontaire du nom d’Harald. L’histoire reste intelligible en laissant ouverte l’origine personnelle exacte du surnom médiéval. [Source · www.bluetooth.com (1)](https://www.bluetooth.com/about-us/bluetooth-origin/) [Source · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth)"
+      "text": "Il n’est pas nécessaire d’inventer une passion pour les myrtilles ou un examen authentifié du crâne pour terminer l’anecdote. Le point solidement pertinent ici est l’emprunt volontaire du nom d’Harald. L’histoire reste intelligible en laissant ouverte l’origine personnelle exacte du surnom médiéval. [Source · www.bluetooth.com (1)](https://www.bluetooth.com/about-us/bluetooth-origin/) [Jim Kardach · Témoignage sur le choix du nom Bluetooth](https://www.kardach.com/bluetooth/naming-bluetooth)"
     },
     {
       "type": "heading",
@@ -143,7 +143,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Il faut aussi distinguer ce symbole de l’inscription réelle de Jelling. La pierre est une preuve historique ; la marque est une création postérieure inspirée d’un nom. Le drapeau portant le logo actuel dans notre illustration relève d’un rapprochement imaginaire, pas d’une scène viking authentique. [Source · www.bluetooth.com (1)](https://www.bluetooth.com/about-us/bluetooth-origin/) [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+      "text": "Il faut aussi distinguer ce symbole de l’inscription réelle de Jelling. La pierre est une preuve historique ; la marque est une création postérieure inspirée d’un nom. Le drapeau portant le logo actuel dans notre illustration relève d’un rapprochement imaginaire, pas d’une scène viking authentique. [Source · www.bluetooth.com (1)](https://www.bluetooth.com/about-us/bluetooth-origin/) [Musée national du Danemark · Pierre de Jelling et son inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
     },
     {
       "type": "heading",
@@ -155,7 +155,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Kardach décrit aussi les discussions commerciales et la reconnaissance déjà acquise par le nom. Un projet ne conserve pas nécessairement le titre qu’un comité aurait choisi en partant de zéro. Quand une désignation circule parmi les participants et dans la presse, son remplacement entraîne ses propres difficultés. [Source · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth)"
+      "text": "Kardach décrit aussi les discussions commerciales et la reconnaissance déjà acquise par le nom. Un projet ne conserve pas nécessairement le titre qu’un comité aurait choisi en partant de zéro. Quand une désignation circule parmi les participants et dans la presse, son remplacement entraîne ses propres difficultés. [Jim Kardach · Témoignage sur le choix du nom Bluetooth](https://www.kardach.com/bluetooth/naming-bluetooth)"
     },
     {
       "type": "heading",
@@ -163,7 +163,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En 1998, Ericsson, Intel, IBM, Nokia et Toshiba créent le Bluetooth SIG. L’Université de Lund relie cette coopération au travail de Mattisson et Haartsen. L’anecdote ne doit pas effacer les ingénieurs, la conception radio ou la coordination industrielle nécessaires à des produits compatibles. [Source · www.lu.se](https://www.lu.se/node/38903)"
+      "text": "En 1998, Ericsson, Intel, IBM, Nokia et Toshiba créent le Bluetooth SIG. L’Université de Lund relie cette coopération au travail de Mattisson et Haartsen. L’anecdote ne doit pas effacer les ingénieurs, la conception radio ou la coordination industrielle nécessaires à des produits compatibles. [Université de Lund · Sven Mattisson, Jaap Haartsen et les entreprises fondatrices](https://www.lu.se/node/38903)"
     },
     {
       "type": "paragraph",
@@ -175,11 +175,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Le nom rend mémorable une ambition industrielle : permettre à des objets différents de communiquer. La force de la métaphore explique la présence d’un roi du Xe siècle dans notre vocabulaire électronique. Pierre conservée, initiales runiques et témoignages des participants permettent d’en vérifier l’origine. [Source · www.bluetooth.com (1)](https://www.bluetooth.com/about-us/bluetooth-origin/) [Source · www.kardach.com](https://www.kardach.com/bluetooth/naming-bluetooth) [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
+      "text": "Le nom rend mémorable une ambition industrielle : permettre à des objets différents de communiquer. La force de la métaphore explique la présence d’un roi du Xe siècle dans notre vocabulaire électronique. Pierre conservée, initiales runiques et témoignages des participants permettent d’en vérifier l’origine. [Source · www.bluetooth.com (1)](https://www.bluetooth.com/about-us/bluetooth-origin/) [Jim Kardach · Témoignage sur le choix du nom Bluetooth](https://www.kardach.com/bluetooth/naming-bluetooth) [Musée national du Danemark · Pierre de Jelling et son inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/)"
     },
     {
       "type": "paragraph",
-      "text": "Le plus révélateur est la distance entre les deux mondes. Un monument royal proclamait les réalisations d’un souverain ; un consortium devait établir des règles partagées entre fabricants concurrents. Le nom les rapproche, tandis qu’une lecture historique attentive préserve leurs significations distinctes. [Source · en.natmus.dk](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/) [Source · www.bluetooth.com (6)](https://www.bluetooth.com/about-us/who-we-are/)"
+      "text": "Le plus révélateur est la distance entre les deux mondes. Un monument royal proclamait les réalisations d’un souverain ; un consortium devait établir des règles partagées entre fabricants concurrents. Le nom les rapproche, tandis qu’une lecture historique attentive préserve leurs significations distinctes. [Musée national du Danemark · Pierre de Jelling et son inscription](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/) [Source · www.bluetooth.com (6)](https://www.bluetooth.com/about-us/who-we-are/)"
     }
   ],
   "sources": [
@@ -188,19 +188,19 @@
       "url": "https://www.bluetooth.com/about-us/bluetooth-origin/"
     },
     {
-      "label": "Source · www.kardach.com",
+      "label": "Jim Kardach · Témoignage sur le choix du nom Bluetooth",
       "url": "https://www.kardach.com/bluetooth/naming-bluetooth"
     },
     {
-      "label": "Source · en.natmus.dk",
+      "label": "Musée national du Danemark · Pierre de Jelling et son inscription",
       "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/the-monuments-at-jelling/the-jelling-stone/"
     },
     {
-      "label": "Source · www.ericsson.com",
+      "label": "Ericsson · Origines techniques et développement collaboratif du Bluetooth",
       "url": "https://www.ericsson.com/en/blog/north-america/2022/ericsson-bluetooth"
     },
     {
-      "label": "Source · www.lu.se",
+      "label": "Université de Lund · Sven Mattisson, Jaap Haartsen et les entreprises fondatrices",
       "url": "https://www.lu.se/node/38903"
     },
     {

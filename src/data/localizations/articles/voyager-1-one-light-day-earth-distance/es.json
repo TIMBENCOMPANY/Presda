@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/voyager-1-one-light-day-earth-distance.jpg",
     "alt": "Ilustración editorial con IA de Voyager 1 y una Tierra imaginaria al fondo",
@@ -40,7 +40,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Para una instantánea fechada, las posiciones oficiales de NASA Eyes sitúan la sonda a unos 25.925 millones de kilómetros, o 16.109 millones de millas, de la Tierra el 29 de noviembre de 2026 a las 20:00 UTC. PRESDA calculó el valor redondeado entre las dos muestras correspondientes. Es una estimación orbital, no una nueva medición directa de su estado ni de todo su recorrido. [Fuente · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "Para una instantánea fechada, las posiciones oficiales de NASA Eyes sitúan la sonda a unos 25.925 millones de kilómetros, o 16.109 millones de millas, de la Tierra el 29 de noviembre de 2026 a las 20:00 UTC. PRESDA calculó el valor redondeado entre las dos muestras correspondientes. Es una estimación orbital, no una nueva medición directa de su estado ni de todo su recorrido. [NASA Eyes · Datos de posición de la Voyager 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "heading",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La instantánea del 29 de noviembre equivale a unas 173,3 unidades astronómicas desde la Tierra. Una unidad astronómica se aproxima a la distancia media Tierra-Sol. El dato se redondea porque ambos objetos siguen moviéndose. Para valores posteriores conviene consultar el contador de la NASA, sin confundir un dato fechado con una pantalla en directo. [Fuente · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Fuente · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "La instantánea del 29 de noviembre equivale a unas 173,3 unidades astronómicas desde la Tierra. Una unidad astronómica se aproxima a la distancia media Tierra-Sol. El dato se redondea porque ambos objetos siguen moviéndose. Para valores posteriores conviene consultar el contador de la NASA, sin confundir un dato fechado con una pantalla en directo. [Fuente · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [NASA Eyes · Datos de posición de la Voyager 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "subheading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El servicio público ofrece muestras con hora y distancias separadas a la Tierra y al Sol. Usamos las posiciones terrestres que rodean las 20:00 UTC y la interpolación del contador NASA. Los datos descargados y el cálculo quedan en el registro de verificación. La hora fija permite reproducirlo sin atribuirle precisión editorial de metros. [Fuente · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Fuente · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "El servicio público ofrece muestras con hora y distancias separadas a la Tierra y al Sol. Usamos las posiciones terrestres que rodean las 20:00 UTC y la interpolación del contador NASA. Los datos descargados y el cálculo quedan en el registro de verificación. La hora fija permite reproducirlo sin atribuirle precisión editorial de metros. [Fuente · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [NASA Eyes · Datos de posición de la Voyager 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "heading",
@@ -195,7 +195,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El titular correcto ya no es que Voyager 1 se aproxima a un día luz: la NASA ha confirmado el cruce. Sus posiciones la sitúan algo más allá en la instantánea del 29 de noviembre. Las cifras cambiarán; la limitación de comunicación seguirá siendo central para la misión. [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Fuente · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "El titular correcto ya no es que Voyager 1 se aproxima a un día luz: la NASA ha confirmado el cruce. Sus posiciones la sitúan algo más allá en la instantánea del 29 de noviembre. Las cifras cambiarán; la limitación de comunicación seguirá siendo central para la misión. [NASA, anuncio de la distancia de un día luz](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [NASA Eyes · Datos de posición de la Voyager 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "paragraph",
@@ -212,7 +212,7 @@
       "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
     },
     {
-      "label": "Fuente · eyes.nasa.gov",
+      "label": "NASA Eyes · Datos de posición de la Voyager 1",
       "url": "https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json"
     },
     {

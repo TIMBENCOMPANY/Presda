@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/voyager-1-one-light-day-earth-distance.jpg",
     "alt": "رسم تحريري بالذكاء الاصطناعي لمسبار فوياجر 1 مع أرض متخيلة في الخلفية",
@@ -40,7 +40,7 @@
     },
     {
       "type": "paragraph",
-      "text": "وفي لقطة مؤرخة إلى 29 نوفمبر 2026 عند 20:00 عالمياً، تعطي بيانات مواقع ناسا نحو 25.925 مليار كيلومتر أو 16.109 مليار ميل عن الأرض. حسبت PRESDA القيمة المقربة بين عينتي NASA Eyes المحيطتين بالوقت. وهي تقدير مداري، لا قياس جديد مباشر لصحة المسبار ولا عداد لطول رحلته كله. [المصدر · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "وفي لقطة مؤرخة إلى 29 نوفمبر 2026 عند 20:00 عالمياً، تعطي بيانات مواقع ناسا نحو 25.925 مليار كيلومتر أو 16.109 مليار ميل عن الأرض. حسبت PRESDA القيمة المقربة بين عينتي NASA Eyes المحيطتين بالوقت. وهي تقدير مداري، لا قياس جديد مباشر لصحة المسبار ولا عداد لطول رحلته كله. [NASA Eyes · بيانات موقع المسبار فوياجر 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "heading",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تعادل لقطة 29 نوفمبر نحو 173.3 وحدة فلكية عن الأرض. والوحدة الفلكية تقارب متوسط المسافة بين الأرض والشمس. الرقم مقرب عمداً، لأن الطرفين يتحركان. ولأي قيمة لاحقة يُرجع إلى عداد ناسا، لا إلى رقم مؤرخ في مقال وكأنه عرض مباشر. [المصدر · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [المصدر · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "تعادل لقطة 29 نوفمبر نحو 173.3 وحدة فلكية عن الأرض. والوحدة الفلكية تقارب متوسط المسافة بين الأرض والشمس. الرقم مقرب عمداً، لأن الطرفين يتحركان. ولأي قيمة لاحقة يُرجع إلى عداد ناسا، لا إلى رقم مؤرخ في مقال وكأنه عرض مباشر. [المصدر · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [NASA Eyes · بيانات موقع المسبار فوياجر 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "subheading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "توفر خدمة ناسا عينتين مؤرختين تتضمنان مسافتي الأرض والشمس منفصلتين. واستخدم حسابنا المسافة الأرضية حول 20:00 ونهج الاستيفاء المستخدم في عداد ناسا. واحتُفظ بالعينتين والحساب في سجل التحقق. يتيح الوقت الثابت إعادة الحساب دون ادعاء دقة تحريرية تصل إلى المتر. [المصدر · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [المصدر · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "توفر خدمة ناسا عينتين مؤرختين تتضمنان مسافتي الأرض والشمس منفصلتين. واستخدم حسابنا المسافة الأرضية حول 20:00 ونهج الاستيفاء المستخدم في عداد ناسا. واحتُفظ بالعينتين والحساب في سجل التحقق. يتيح الوقت الثابت إعادة الحساب دون ادعاء دقة تحريرية تصل إلى المتر. [المصدر · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [NASA Eyes · بيانات موقع المسبار فوياجر 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "heading",
@@ -195,7 +195,7 @@
     },
     {
       "type": "paragraph",
-      "text": "لم يعد العنوان الدقيق أن فوياجر 1 يقترب فقط من يوم ضوئي؛ فقد أكدت ناسا العبور. وتضعه بياناتها أبعد قليلاً في لقطة 29 نوفمبر المؤرخة. ستتغير الأرقام، لكن حدود التواصل التي تعبر عنها ستظل أساسية في بقية المهمة. [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [المصدر · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "لم يعد العنوان الدقيق أن فوياجر 1 يقترب فقط من يوم ضوئي؛ فقد أكدت ناسا العبور. وتضعه بياناتها أبعد قليلاً في لقطة 29 نوفمبر المؤرخة. ستتغير الأرقام، لكن حدود التواصل التي تعبر عنها ستظل أساسية في بقية المهمة. [ناسا، إعلان تجاوز مسافة يوم ضوئي](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [NASA Eyes · بيانات موقع المسبار فوياجر 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "paragraph",
@@ -212,7 +212,7 @@
       "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
     },
     {
-      "label": "المصدر · eyes.nasa.gov",
+      "label": "NASA Eyes · بيانات موقع المسبار فوياجر 1",
       "url": "https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json"
     },
     {

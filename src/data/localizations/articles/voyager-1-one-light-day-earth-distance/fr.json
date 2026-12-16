@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-29",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/voyager-1-one-light-day-earth-distance.jpg",
     "alt": "Illustration éditoriale par IA de Voyager 1 avec une Terre imaginaire en arrière-plan",
@@ -40,7 +40,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Pour une mesure datée, les positions officielles de NASA Eyes donnent environ 25,925 milliards de kilomètres, soit 16,109 milliards de miles, de la Terre le 29 novembre 2026 à 20 h UTC. PRESDA a calculé cette valeur arrondie entre les deux positions encadrantes. C’est une estimation issue d’éphémérides, pas une nouvelle mesure directe de l’état de la sonde ni de son trajet cumulé. [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "Pour une mesure datée, les positions officielles de NASA Eyes donnent environ 25,925 milliards de kilomètres, soit 16,109 milliards de miles, de la Terre le 29 novembre 2026 à 20 h UTC. PRESDA a calculé cette valeur arrondie entre les deux positions encadrantes. C’est une estimation issue d’éphémérides, pas une nouvelle mesure directe de l’état de la sonde ni de son trajet cumulé. [NASA Eyes · Relevés de position de Voyager 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "heading",
@@ -103,7 +103,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La valeur du 29 novembre correspond à environ 173,3 unités astronomiques depuis la Terre. Une unité astronomique vaut approximativement la distance moyenne Terre-Soleil. La valeur est arrondie, puisque les deux objets continuent de bouger. Pour une donnée ultérieure, le compteur de la NASA est préférable à un chiffre daté lu comme s’il était direct. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "La valeur du 29 novembre correspond à environ 173,3 unités astronomiques depuis la Terre. Une unité astronomique vaut approximativement la distance moyenne Terre-Soleil. La valeur est arrondie, puisque les deux objets continuent de bouger. Pour une donnée ultérieure, le compteur de la NASA est préférable à un chiffre daté lu comme s’il était direct. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [NASA Eyes · Relevés de position de Voyager 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "subheading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le service public de la NASA fournit deux positions horodatées avec des distances séparées à la Terre et au Soleil. Le calcul utilise les entrées terrestres autour de 20 h UTC et l’interpolation du compteur NASA. Les données et le calcul sont conservés dans le dossier de vérification. L’heure fixe permet la reproduction sans revendiquer une précision éditoriale au mètre. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "Le service public de la NASA fournit deux positions horodatées avec des distances séparées à la Terre et au Soleil. Le calcul utilise les entrées terrestres autour de 20 h UTC et l’interpolation du compteur NASA. Les données et le calcul sont conservés dans le dossier de vérification. L’heure fixe permet la reproduction sans revendiquer une précision éditoriale au mètre. [Source · science.nasa.gov (2)](https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/) [NASA Eyes · Relevés de position de Voyager 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "heading",
@@ -195,7 +195,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Voyager 1 n’approche plus seulement du jour-lumière : la NASA a confirmé son franchissement. Les positions officielles la situent légèrement au-delà dans l’estimation datée du 29 novembre. Les chiffres évolueront ; le délai de communication restera un élément essentiel de la suite de la mission. [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [Source · eyes.nasa.gov](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
+      "text": "Voyager 1 n’approche plus seulement du jour-lumière : la NASA a confirmé son franchissement. Les positions officielles la situent légèrement au-delà dans l’estimation datée du 29 novembre. Les chiffres évolueront ; le délai de communication restera un élément essentiel de la suite de la mission. [NASA, annonce du franchissement du jour-lumière](https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/) [NASA Eyes · Relevés de position de Voyager 1](https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json)"
     },
     {
       "type": "paragraph",
@@ -212,7 +212,7 @@
       "url": "https://science.nasa.gov/mission/voyager/where-are-voyager-1-and-voyager-2-now/"
     },
     {
-      "label": "Source · eyes.nasa.gov",
+      "label": "NASA Eyes · Relevés de position de Voyager 1",
       "url": "https://eyes.nasa.gov/assets/dynamic/dynamo/sc_voyager_1/now.json"
     },
     {

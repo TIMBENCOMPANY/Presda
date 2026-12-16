@@ -26,7 +26,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/why-japanese-students-clean-their-schools.jpg",
     "alt": "Illustration éditoriale par IA d’élèves japonais imaginaires nettoyant un couloir",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Les élèves japonais nettoient leur école dans une démarche d’apprentissage de la vie collective. Balayer, essuyer et remettre en ordre ne sont pas seulement des tâches pratiques : ces gestes invitent à contribuer et à penser à la prochaine personne qui utilisera la salle. L’OCDE situe le nettoyage encadré par les enseignants dans l’éducation globale de l’enfant. [Source · www.oecd.org](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/07/education-policy-in-japan_g1g9066b/9789264302402-en.pdf)"
+      "text": "Les élèves japonais nettoient leur école dans une démarche d’apprentissage de la vie collective. Balayer, essuyer et remettre en ordre ne sont pas seulement des tâches pratiques : ces gestes invitent à contribuer et à penser à la prochaine personne qui utilisera la salle. L’OCDE situe le nettoyage encadré par les enseignants dans l’éducation globale de l’enfant. [OCDE · Politique éducative du Japon en 2018](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/07/education-policy-in-japan_g1g9066b/9789264302402-en.pdf)"
     },
     {
       "type": "paragraph",
@@ -104,7 +104,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La présentation gouvernementale des activités spéciales met en avant participation, contribution et sentiment d’efficacité dans un groupe. Le ménage rend ces notions concrètes : l’espace change après un effort collectif. Les élèves peuvent voir le résultat sans qu’il soit réduit à une note. [Source · www.gov-online.go.jp](https://www.gov-online.go.jp/en/assets/hj_december_2025_p6-9.pdf)"
+      "text": "La présentation gouvernementale des activités spéciales met en avant participation, contribution et sentiment d’efficacité dans un groupe. Le ménage rend ces notions concrètes : l’espace change après un effort collectif. Les élèves peuvent voir le résultat sans qu’il soit réduit à une note. [Gouvernement japonais · Activités spéciales et développement global de l’enfant](https://www.gov-online.go.jp/en/assets/hj_december_2025_p6-9.pdf)"
     },
     {
       "type": "paragraph",
@@ -116,7 +116,7 @@
     },
     {
       "type": "paragraph",
-      "text": "L’OCDE décrit l’encadrement par les enseignants. Participer ne signifie pas laisser les enfants responsables de tout le bâtiment. Les adultes organisent, accompagnent et relient l’expérience aux apprentissages. La valeur éducative ne tient pas à la simple présence d’un balai. [Source · www.oecd.org](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/07/education-policy-in-japan_g1g9066b/9789264302402-en.pdf)"
+      "text": "L’OCDE décrit l’encadrement par les enseignants. Participer ne signifie pas laisser les enfants responsables de tout le bâtiment. Les adultes organisent, accompagnent et relient l’expérience aux apprentissages. La valeur éducative ne tient pas à la simple présence d’un balai. [OCDE · Politique éducative du Japon en 2018](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/07/education-policy-in-japan_g1g9066b/9789264302402-en.pdf)"
     },
     {
       "type": "paragraph",
@@ -168,7 +168,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Le récit EDU-Port du MEXT de décembre 2025 décrit responsabilités tournantes et discussions. Une fiche JICA recense 69 écoles égypto-japonaises en juillet 2026. C’est un chiffre daté pour un réseau précis, pas le total des écoles égyptiennes ni une preuve de résultats uniformes. [Source · www.eduport.mext.go.jp](https://www.eduport.mext.go.jp/en/journal/needs-seeds-en/egypt_tokkatsu_2025-2/) [Source · www.jocv-info.jica.go.jp](https://www.jocv-info.jica.go.jp/jv/index.php?m=Info&yID=JL46326B08)"
+      "text": "Le récit EDU-Port du MEXT de décembre 2025 décrit responsabilités tournantes et discussions. Une fiche JICA recense 69 écoles égypto-japonaises en juillet 2026. C’est un chiffre daté pour un réseau précis, pas le total des écoles égyptiennes ni une preuve de résultats uniformes. [MEXT EDU-Port · Le Tokkatsu dans les écoles égyptiennes](https://www.eduport.mext.go.jp/en/journal/needs-seeds-en/egypt_tokkatsu_2025-2/) [JICA · Activités de nettoyage dans les écoles égypto-japonaises](https://www.jocv-info.jica.go.jp/jv/index.php?m=Info&yID=JL46326B08)"
     },
     {
       "type": "heading",
@@ -201,7 +201,7 @@
       "url": "https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/"
     },
     {
-      "label": "Source · www.oecd.org",
+      "label": "OCDE · Politique éducative du Japon en 2018",
       "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/07/education-policy-in-japan_g1g9066b/9789264302402-en.pdf"
     },
     {
@@ -213,15 +213,15 @@
       "url": "https://www.jica.go.jp/english/overseas/egypt/activities/activity12.html"
     },
     {
-      "label": "Source · www.eduport.mext.go.jp",
+      "label": "MEXT EDU-Port · Le Tokkatsu dans les écoles égyptiennes",
       "url": "https://www.eduport.mext.go.jp/en/journal/needs-seeds-en/egypt_tokkatsu_2025-2/"
     },
     {
-      "label": "Source · www.jocv-info.jica.go.jp",
+      "label": "JICA · Activités de nettoyage dans les écoles égypto-japonaises",
       "url": "https://www.jocv-info.jica.go.jp/jv/index.php?m=Info&yID=JL46326B08"
     },
     {
-      "label": "Source · www.gov-online.go.jp",
+      "label": "Gouvernement japonais · Activités spéciales et développement global de l’enfant",
       "url": "https://www.gov-online.go.jp/en/assets/hj_december_2025_p6-9.pdf"
     }
   ],

@@ -26,7 +26,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-28",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/why-japanese-students-clean-their-schools.jpg",
     "alt": "Ilustración editorial con IA de estudiantes japoneses imaginarios limpiando un pasillo escolar",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Los estudiantes japoneses limpian sus escuelas como parte del aprendizaje de convivir y trabajar juntos. Barrer, pasar un paño y ordenar ofrecen oportunidades para contribuir y pensar en la siguiente persona que usará el aula. La OCDE sitúa la limpieza supervisada por docentes dentro del enfoque de desarrollo integral. [Fuente · www.oecd.org](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/07/education-policy-in-japan_g1g9066b/9789264302402-en.pdf)"
+      "text": "Los estudiantes japoneses limpian sus escuelas como parte del aprendizaje de convivir y trabajar juntos. Barrer, pasar un paño y ordenar ofrecen oportunidades para contribuir y pensar en la siguiente persona que usará el aula. La OCDE sitúa la limpieza supervisada por docentes dentro del enfoque de desarrollo integral. [OCDE · Política educativa de Japón en 2018](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/07/education-policy-in-japan_g1g9066b/9789264302402-en.pdf)"
     },
     {
       "type": "paragraph",
@@ -104,7 +104,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La presentación gubernamental destaca participación, contribución y sensación de eficacia dentro del grupo. La limpieza vuelve tangibles esas ideas: el espacio cambia después del esfuerzo común. El resultado puede reconocerse sin reducirlo a una nota. [Fuente · www.gov-online.go.jp](https://www.gov-online.go.jp/en/assets/hj_december_2025_p6-9.pdf)"
+      "text": "La presentación gubernamental destaca participación, contribución y sensación de eficacia dentro del grupo. La limpieza vuelve tangibles esas ideas: el espacio cambia después del esfuerzo común. El resultado puede reconocerse sin reducirlo a una nota. [Gobierno de Japón · Actividades especiales y desarrollo integral infantil](https://www.gov-online.go.jp/en/assets/hj_december_2025_p6-9.pdf)"
     },
     {
       "type": "paragraph",
@@ -116,7 +116,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La OCDE describe supervisión del profesorado. Participar no significa dejar a los niños responsables de un edificio entero. Los adultos organizan, orientan y relacionan la experiencia con el aprendizaje. Tener una escoba no garantiza por sí solo valor educativo. [Fuente · www.oecd.org](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/07/education-policy-in-japan_g1g9066b/9789264302402-en.pdf)"
+      "text": "La OCDE describe supervisión del profesorado. Participar no significa dejar a los niños responsables de un edificio entero. Los adultos organizan, orientan y relacionan la experiencia con el aprendizaje. Tener una escoba no garantiza por sí solo valor educativo. [OCDE · Política educativa de Japón en 2018](https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/07/education-policy-in-japan_g1g9066b/9789264302402-en.pdf)"
     },
     {
       "type": "paragraph",
@@ -168,7 +168,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El relato de EDU-Port del MEXT de diciembre de 2025 describe coordinación rotativa y debates. Una ficha de JICA registra 69 escuelas egipcio-japonesas en julio de 2026. Es una cifra fechada de una red concreta, no el total de escuelas egipcias ni prueba de resultados uniformes. [Fuente · www.eduport.mext.go.jp](https://www.eduport.mext.go.jp/en/journal/needs-seeds-en/egypt_tokkatsu_2025-2/) [Fuente · www.jocv-info.jica.go.jp](https://www.jocv-info.jica.go.jp/jv/index.php?m=Info&yID=JL46326B08)"
+      "text": "El relato de EDU-Port del MEXT de diciembre de 2025 describe coordinación rotativa y debates. Una ficha de JICA registra 69 escuelas egipcio-japonesas en julio de 2026. Es una cifra fechada de una red concreta, no el total de escuelas egipcias ni prueba de resultados uniformes. [MEXT EDU-Port · El Tokkatsu en las escuelas egipcias](https://www.eduport.mext.go.jp/en/journal/needs-seeds-en/egypt_tokkatsu_2025-2/) [JICA · Actividades de limpieza en las escuelas egipcio-japonesas](https://www.jocv-info.jica.go.jp/jv/index.php?m=Info&yID=JL46326B08)"
     },
     {
       "type": "heading",
@@ -201,7 +201,7 @@
       "url": "https://education.jnto.go.jp/en/school-in-japan/school-life-in-japan/cleaning-time-at-japanese-schools/"
     },
     {
-      "label": "Fuente · www.oecd.org",
+      "label": "OCDE · Política educativa de Japón en 2018",
       "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2018/07/education-policy-in-japan_g1g9066b/9789264302402-en.pdf"
     },
     {
@@ -213,15 +213,15 @@
       "url": "https://www.jica.go.jp/english/overseas/egypt/activities/activity12.html"
     },
     {
-      "label": "Fuente · www.eduport.mext.go.jp",
+      "label": "MEXT EDU-Port · El Tokkatsu en las escuelas egipcias",
       "url": "https://www.eduport.mext.go.jp/en/journal/needs-seeds-en/egypt_tokkatsu_2025-2/"
     },
     {
-      "label": "Fuente · www.jocv-info.jica.go.jp",
+      "label": "JICA · Actividades de limpieza en las escuelas egipcio-japonesas",
       "url": "https://www.jocv-info.jica.go.jp/jv/index.php?m=Info&yID=JL46326B08"
     },
     {
-      "label": "Fuente · www.gov-online.go.jp",
+      "label": "Gobierno de Japón · Actividades especiales y desarrollo integral infantil",
       "url": "https://www.gov-online.go.jp/en/assets/hj_december_2025_p6-9.pdf"
     }
   ],
