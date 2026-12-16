@@ -29,7 +29,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-12",
-  "updatedAt": "2026-10-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/black-death-plague-doctor-ai-editorial.png",
     "alt": "Ilustración histórica generada por IA de un puerto europeo durante la peste al atardecer, con una figura con máscara de pico en primer plano. La máscara es anacrónica, pues apareció siglos después de la peste negra."
@@ -178,7 +178,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Este artículo se basa en estudios de ADN antiguo, ciencia de la peste, análisis de fuentes medievales e historia económica. Entre las referencias principales: [Spyrou et al., Nature, 2022](https://doi.org/10.1038/s41586-022-04800-3); [Organización Mundial de la Salud, peste](https://www.who.int/news-room/fact-sheets/detail/plague); [The Complete History of the Black Death, Cambridge University Press](https://www.cambridge.org/core/books/complete-history-of-the-black-death/90FF05A376D690A2574AA8C2C64D3DEE); [Wheelis, Emerging Infectious Diseases, 2002](https://wwwnc.cdc.gov/eid/article/8/9/01-0536_article); [Barker, Speculum, 2021](https://doi.org/10.1086/711596); y [Bailey, Economic History Review, 2025](https://doi.org/10.1111/ehr.13355)."
+      "text": "Este artículo se basa en estudios de ADN antiguo, ciencia de la peste, análisis de fuentes medievales e historia económica. Entre las referencias principales: [Spyrou et al., Nature, 2022](https://doi.org/10.1038/s41586-022-04800-3); [Organización Mundial de la Salud, peste](https://www.who.int/news-room/fact-sheets/detail/plague); [Cambridge · Historia de la peste negra](https://www.cambridge.org/core/books/complete-history-of-the-black-death/90FF05A376D690A2574AA8C2C64D3DEE); [Wheelis, Emerging Infectious Diseases, 2002](https://wwwnc.cdc.gov/eid/article/8/9/01-0536_article); [Barker, Speculum, 2021](https://doi.org/10.1086/711596); y [Bailey, Economic History Review, 2025](https://doi.org/10.1111/ehr.13355)."
     },
     {
       "type": "paragraph",
@@ -195,15 +195,15 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/plague"
     },
     {
-      "label": "The Complete History of the Black Death, Cambridge University Press",
+      "label": "Cambridge · Historia de la peste negra",
       "url": "https://www.cambridge.org/core/books/complete-history-of-the-black-death/90FF05A376D690A2574AA8C2C64D3DEE"
     },
     {
-      "label": "Wheelis, Emerging Infectious Diseases (2002)",
+      "label": "Wheelis · Estudio sobre el asedio de Caffa de 1346",
       "url": "https://wwwnc.cdc.gov/eid/article/8/9/01-0536_article"
     },
     {
-      "label": "Barker, Speculum (2021)",
+      "label": "Speculum · Análisis de Barker de 2021",
       "url": "https://doi.org/10.1086/711596"
     },
     {
@@ -215,7 +215,7 @@
       "url": "https://www.cambridge.org/core/books/fourteenth-century-england-vi/black-death-and-mortality-a-reassessment/AA308C01F4BE44F11B3AEC47249F868C"
     },
     {
-      "label": "Bailey, Economic History Review (2025)",
+      "label": "Bailey · Aplicación de la legislación laboral",
       "url": "https://doi.org/10.1111/ehr.13355"
     },
     {

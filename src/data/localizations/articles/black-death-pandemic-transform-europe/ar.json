@@ -29,7 +29,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-12",
-  "updatedAt": "2026-10-13",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/black-death-plague-doctor-ai-editorial.png",
     "alt": "رسم تاريخي تحريري مولد بالذكاء الاصطناعي لميناء أوروبي زمن الطاعون عند الغروب، وفي المقدمة شخصية ترتدي قناعاً ذا منقار. القناع مفارقة تاريخية، إذ ظهر بعد الموت الأسود بقرون."
@@ -178,7 +178,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يستند هذا المقال إلى أبحاث الحمض النووي القديم وعلوم الطاعون ونقد المصادر الوسيطة والتاريخ الاقتصادي. من المراجع الرئيسة: [سبيرو وآخرون، Nature، 2022](https://doi.org/10.1038/s41586-022-04800-3)؛ [منظمة الصحة العالمية، الطاعون](https://www.who.int/news-room/fact-sheets/detail/plague)؛ [The Complete History of the Black Death، مطبعة جامعة كامبريدج](https://www.cambridge.org/core/books/complete-history-of-the-black-death/90FF05A376D690A2574AA8C2C64D3DEE)؛ [ويليس، Emerging Infectious Diseases، 2002](https://wwwnc.cdc.gov/eid/article/8/9/01-0536_article)؛ [باركر، Speculum، 2021](https://doi.org/10.1086/711596)؛ و[بيلي، Economic History Review، 2025](https://doi.org/10.1111/ehr.13355)."
+      "text": "يستند هذا المقال إلى أبحاث الحمض النووي القديم وعلوم الطاعون ونقد المصادر الوسيطة والتاريخ الاقتصادي. من المراجع الرئيسة: [سبيرو وآخرون، Nature، 2022](https://doi.org/10.1038/s41586-022-04800-3)؛ [منظمة الصحة العالمية، الطاعون](https://www.who.int/news-room/fact-sheets/detail/plague)؛ [Cambridge · تاريخ الموت الأسود](https://www.cambridge.org/core/books/complete-history-of-the-black-death/90FF05A376D690A2574AA8C2C64D3DEE)؛ [ويليس، Emerging Infectious Diseases، 2002](https://wwwnc.cdc.gov/eid/article/8/9/01-0536_article)؛ [باركر، Speculum، 2021](https://doi.org/10.1086/711596)؛ و[بيلي، Economic History Review، 2025](https://doi.org/10.1111/ehr.13355)."
     },
     {
       "type": "paragraph",
@@ -195,15 +195,15 @@
       "url": "https://www.who.int/news-room/fact-sheets/detail/plague"
     },
     {
-      "label": "The Complete History of the Black Death، مطبعة جامعة كامبريدج",
+      "label": "Cambridge · تاريخ الموت الأسود",
       "url": "https://www.cambridge.org/core/books/complete-history-of-the-black-death/90FF05A376D690A2574AA8C2C64D3DEE"
     },
     {
-      "label": "ويليس، Emerging Infectious Diseases (2002)",
+      "label": "Wheelis · دراسة حصار كافا عام 1346",
       "url": "https://wwwnc.cdc.gov/eid/article/8/9/01-0536_article"
     },
     {
-      "label": "باركر، Speculum (2021)",
+      "label": "Speculum · تحليل باركر عام 2021",
       "url": "https://doi.org/10.1086/711596"
     },
     {
@@ -215,7 +215,7 @@
       "url": "https://www.cambridge.org/core/books/fourteenth-century-england-vi/black-death-and-mortality-a-reassessment/AA308C01F4BE44F11B3AEC47249F868C"
     },
     {
-      "label": "بيلي، Economic History Review (2025)",
+      "label": "Bailey · تطبيق قوانين العمل",
       "url": "https://doi.org/10.1111/ehr.13355"
     },
     {

@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تحمل بيبي كولومبو مسبار عطارد الكوكبي الأوروبي MPO ومسبار الغلاف المغناطيسي الياباني المعروف باسم ميو. سيدرس الأول سطح الكوكب وتركيبه وباطنه، بينما يفحص ميو البيئة المغناطيسية والبلازما المحيطة. يتيح استخدام مرصدين دراسة أجزاء مختلفة من نظام متفاعل، بدلا من مطالبة مركبة واحدة بقياس كل شيء من موقع واحد. [المصدر: science.nasa.gov (2)](https://science.nasa.gov/mission/bepicolombo/)"
+      "text": "تحمل بيبي كولومبو مسبار عطارد الكوكبي الأوروبي MPO ومسبار الغلاف المغناطيسي الياباني المعروف باسم ميو. سيدرس الأول سطح الكوكب وتركيبه وباطنه، بينما يفحص ميو البيئة المغناطيسية والبلازما المحيطة. يتيح استخدام مرصدين دراسة أجزاء مختلفة من نظام متفاعل، بدلا من مطالبة مركبة واحدة بقياس كل شيء من موقع واحد. [NASA · مهمة بيبي كولومبو](https://science.nasa.gov/mission/bepicolombo/)"
     },
     {
       "type": "subheading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تضم قائمة الأجهزة الأوروبية أنظمة تصوير ومقاييس طيف ومقياس ارتفاع ليزريا ومقياسا للمجال المغناطيسي وتجربة للعلوم الراديوية. ويمكن لهذه القياسات ربط شكل السطح بمواده وجاذبيته وخصائصه المغناطيسية. تظهر الصورة معلما، لكن مجموعة قياسات منسقة تستطيع اختبار تفسيرات نشأته. [المصدر: www.esa.int (4)](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet)"
+      "text": "تضم قائمة الأجهزة الأوروبية أنظمة تصوير ومقاييس طيف ومقياس ارتفاع ليزريا ومقياسا للمجال المغناطيسي وتجربة للعلوم الراديوية. ويمكن لهذه القياسات ربط شكل السطح بمواده وجاذبيته وخصائصه المغناطيسية. تظهر الصورة معلما، لكن مجموعة قياسات منسقة تستطيع اختبار تفسيرات نشأته. [ESA · بيانات المهمة](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet)"
     },
     {
       "type": "heading",
@@ -97,7 +97,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يمتلك عطارد نواة معدنية كبيرة على نحو غير معتاد وسطحا كثير الفوهات وغلافا خارجيا رقيقا بدلا من غلاف جوي كثيف. وتصف ناسا حرارة سطح تصل إلى نحو 430 درجة مئوية تحت الشمس وتنخفض إلى قرابة 180 درجة تحت الصفر ليلا. هذه ظروف سطح الكوكب، وليست ادعاء بأن كل جزء في المركبة يواجه الحرارة نفسها. [المصدر: science.nasa.gov (6)](https://science.nasa.gov/mercury/facts/)"
+      "text": "يمتلك عطارد نواة معدنية كبيرة على نحو غير معتاد وسطحا كثير الفوهات وغلافا خارجيا رقيقا بدلا من غلاف جوي كثيف. وتصف ناسا حرارة سطح تصل إلى نحو 430 درجة مئوية تحت الشمس وتنخفض إلى قرابة 180 درجة تحت الصفر ليلا. هذه ظروف سطح الكوكب، وليست ادعاء بأن كل جزء في المركبة يواجه الحرارة نفسها. [NASA · حقائق عن عطارد](https://science.nasa.gov/mercury/facts/)"
     },
     {
       "type": "subheading",
@@ -142,7 +142,7 @@
       "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · NASA: BepiColombo mission overview",
+      "label": "NASA · مهمة بيبي كولومبو",
       "url": "https://science.nasa.gov/mission/bepicolombo/"
     },
     {
@@ -150,7 +150,7 @@
       "url": "https://www.jaxa.jp/projects/sas/bepi/index_j.html"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · ESA: mission factsheet",
+      "label": "ESA · بيانات المهمة",
       "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet"
     },
     {
@@ -158,7 +158,7 @@
       "url": "https://www.aee.gob.es/Noticias/2026/septiembre/bepi-colombo.html"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · NASA: Mercury facts",
+      "label": "NASA · حقائق عن عطارد",
       "url": "https://science.nasa.gov/mercury/facts/"
     },
     {

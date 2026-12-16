@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-05",
-  "updatedAt": "2026-11-05",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/ai-consciousness-human-robot-conceptual-editorial.jpg",
     "alt": "Illustration conceptuelle d’une personne face à un robot humanoïde, évoquant la conscience artificielle.",
@@ -120,7 +120,7 @@
       "url": "https://arxiv.org/abs/2303.07103"
     },
     {
-      "label": "Référence en anglais · Butlin and colleagues: theory-derived indicators, 2023",
+      "label": "Butlin et al. · Indicateurs issus de la théorie",
       "url": "https://arxiv.org/abs/2308.08708"
     },
     {
@@ -132,7 +132,7 @@
       "url": "https://www.nature.com/articles/s41586-025-08888-1"
     },
     {
-      "label": "Référence en anglais · Shiller and colleagues: Digital Consciousness Model, 2026 preprint",
+      "label": "Shiller et al. · Modèle de conscience numérique",
       "url": "https://arxiv.org/abs/2601.17060"
     }
   ],

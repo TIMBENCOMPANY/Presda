@@ -45,7 +45,7 @@
     },
     {
       "type": "paragraph",
-      "text": "BepiColombo transporte le Mercury Planetary Orbiter européen, ou MPO, et le Mercury Magnetospheric Orbiter japonais, nommé Mio. MPO étudiera la surface, la composition et l’intérieur de la planète ; Mio, son environnement magnétique et le plasma alentour. Deux observatoires permettent d’examiner différentes parties d’un système en interaction, au lieu de demander à un seul engin de tout mesurer depuis une seule position. [Source: science.nasa.gov (2)](https://science.nasa.gov/mission/bepicolombo/)"
+      "text": "BepiColombo transporte le Mercury Planetary Orbiter européen, ou MPO, et le Mercury Magnetospheric Orbiter japonais, nommé Mio. MPO étudiera la surface, la composition et l’intérieur de la planète ; Mio, son environnement magnétique et le plasma alentour. Deux observatoires permettent d’examiner différentes parties d’un système en interaction, au lieu de demander à un seul engin de tout mesurer depuis une seule position. [NASA · Mission BepiColombo](https://science.nasa.gov/mission/bepicolombo/)"
     },
     {
       "type": "subheading",
@@ -61,7 +61,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La liste des instruments d’ESA comprend des systèmes d’imagerie, des spectromètres, un altimètre laser, un magnétomètre et une expérience de radioscience. Leurs mesures peuvent relier la forme du terrain à ses matériaux, à la gravité et aux propriétés magnétiques. Une photographie montre une structure ; un ensemble coordonné de mesures permet de tester des explications sur sa formation. [Source: www.esa.int (4)](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet)"
+      "text": "La liste des instruments d’ESA comprend des systèmes d’imagerie, des spectromètres, un altimètre laser, un magnétomètre et une expérience de radioscience. Leurs mesures peuvent relier la forme du terrain à ses matériaux, à la gravité et aux propriétés magnétiques. Une photographie montre une structure ; un ensemble coordonné de mesures permet de tester des explications sur sa formation. [ESA · Fiche de mission](https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet)"
     },
     {
       "type": "heading",
@@ -97,7 +97,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Mercure possède un noyau métallique inhabituellement grand, une surface cratérisée et une exosphère ténue plutôt qu’une atmosphère épaisse. NASA décrit des températures de surface atteignant environ 430 °C au soleil et descendant vers moins 180 °C la nuit. Il s’agit des conditions du sol planétaire, pas d’une température identique pour chaque composant des sondes. [Source: science.nasa.gov (6)](https://science.nasa.gov/mercury/facts/)"
+      "text": "Mercure possède un noyau métallique inhabituellement grand, une surface cratérisée et une exosphère ténue plutôt qu’une atmosphère épaisse. NASA décrit des températures de surface atteignant environ 430 °C au soleil et descendant vers moins 180 °C la nuit. Il s’agit des conditions du sol planétaire, pas d’une température identique pour chaque composant des sondes. [NASA · Données sur Mercure](https://science.nasa.gov/mercury/facts/)"
     },
     {
       "type": "subheading",
@@ -142,7 +142,7 @@
       "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury"
     },
     {
-      "label": "Référence en anglais · NASA: BepiColombo mission overview",
+      "label": "NASA · Mission BepiColombo",
       "url": "https://science.nasa.gov/mission/bepicolombo/"
     },
     {
@@ -150,7 +150,7 @@
       "url": "https://www.jaxa.jp/projects/sas/bepi/index_j.html"
     },
     {
-      "label": "Référence en anglais · ESA: mission factsheet",
+      "label": "ESA · Fiche de mission",
       "url": "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/BepiColombo_factsheet"
     },
     {
@@ -158,7 +158,7 @@
       "url": "https://www.aee.gob.es/Noticias/2026/septiembre/bepi-colombo.html"
     },
     {
-      "label": "Référence en anglais · NASA: Mercury facts",
+      "label": "NASA · Données sur Mercure",
       "url": "https://science.nasa.gov/mercury/facts/"
     },
     {
