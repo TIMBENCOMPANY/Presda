@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dna-hero.png",
     "alt": "Ilustración generada por IA para PRESDA de una doble hélice azul de ADN sobre fondo negro"
@@ -206,7 +206,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En diciembre de 2023, la FDA estadounidense aprobó Casgevy para determinados pacientes de 12 años o más con enfermedad de células falciformes, la primera terapia autorizada por esa agencia que utiliza CRISPR/Cas9. Modifica células madre hematopoyéticas del paciente para aumentar la hemoglobina fetal, en lugar de reparar simplemente la variante falciforme en todas las células. Requiere recogida especializada, fabricación, quimioterapia de acondicionamiento y trasplante, con riesgos importantes y seguimiento. Es un gran avance clínico, no una cura universal para las enfermedades genéticas. Distinguir posibilidades experimentales de tratamientos establecidos sigue siendo esencial en medicina. [PRESDA: historia de la medicina](/articles/history-future-of-medicine/) [Fuente: fda.gov](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease)"
+      "text": "En diciembre de 2023, la FDA autorizó por primera vez Casgevy para personas de 12 años o más con enfermedad de células falciformes y crisis vasooclusivas recurrentes. Fue la primera terapia con CRISPR/Cas9 autorizada por la FDA. [Fuente: fda.gov](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease) La edad mínima depende de la autorización estadounidense. En 2026, para esa indicación, la FDA incluye a pacientes a partir de los 2 años en el expediente STN 125787 y mantiene el umbral de 12 años en el STN 125785. Un equipo especializado debe evaluar los riesgos y la idoneidad del tratamiento en cada caso. Más información sobre [la evolución de los tratamientos médicos](/articles/history-future-of-medicine/). [FDA · Indicaciones de Casgevy según la autorización](https://www.fda.gov/vaccines-blood-biologics/casgevy)"
     },
     {
       "type": "paragraph",
@@ -357,6 +357,10 @@
     {
       "label": "NHGRI: ethics of genome editing",
       "url": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns"
+    },
+    {
+      "label": "FDA · Indicaciones de Casgevy según la autorización",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/casgevy"
     }
   ],
   "faq": []

@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dna-hero.png",
     "alt": "Illustration générée par IA pour PRESDA : double hélice d’ADN bleue sur fond noir"
@@ -206,7 +206,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En décembre 2023, la FDA américaine a autorisé Casgevy pour certains patients de 12 ans et plus atteints de drépanocytose : le premier traitement autorisé par cette agence utilisant CRISPR/Cas9. Il modifie les cellules souches hématopoïétiques du patient pour augmenter l’hémoglobine fœtale, plutôt que de réparer simplement le variant drépanocytaire dans toutes les cellules. Il exige prélèvement spécialisé, fabrication, chimiothérapie de conditionnement et transplantation, avec des risques importants et un suivi prolongé. C’est une avancée clinique majeure, pas un remède universel. La distinction entre possibilité expérimentale et traitement établi reste centrale dans l’histoire de la médecine. [PRESDA : histoire de la médecine](/articles/history-future-of-medicine/) [Source: fda.gov](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease)"
+      "text": "En décembre 2023, la FDA a autorisé pour la première fois Casgevy chez les personnes de 12 ans ou plus atteintes de drépanocytose avec crises vaso-occlusives récurrentes. C’était la première thérapie utilisant CRISPR/Cas9 autorisée par la FDA. [Source: fda.gov](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease) Le seuil d’âge dépend de l’autorisation américaine. En 2026, pour cette indication, la FDA mentionne les patients dès 2 ans sous la référence STN 125787 et maintient le seuil de 12 ans sous la référence STN 125785. Une équipe spécialisée doit évaluer les risques et la pertinence du traitement pour chaque patient. Voir aussi [l’évolution des traitements médicaux](/articles/history-future-of-medicine/). [FDA · Indications de Casgevy par autorisation](https://www.fda.gov/vaccines-blood-biologics/casgevy)"
     },
     {
       "type": "paragraph",
@@ -357,6 +357,10 @@
     {
       "label": "NHGRI: ethics of genome editing",
       "url": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns"
+    },
+    {
+      "label": "FDA · Indications de Casgevy par autorisation",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/casgevy"
     }
   ],
   "faq": []

@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-19",
-  "updatedAt": "2026-10-19",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dna-hero.png",
     "alt": "رسم مولد بالذكاء الاصطناعي لصالح PRESDA للولب مزدوج أزرق من الحمض النووي على خلفية سوداء"
@@ -206,7 +206,7 @@
     },
     {
       "type": "paragraph",
-      "text": "في ديسمبر 2023، وافقت إدارة الغذاء والدواء الأمريكية على كاسجيفي لبعض مرضى الخلايا المنجلية من عمر 12 عاماً فما فوق، بوصفه أول علاج توافق عليه يستخدم CRISPR/Cas9. يعدل العلاج الخلايا الجذعية المكونة للدم لزيادة إنتاج الهيموغلوبين الجنيني، بدلاً من إصلاح المتغير المنجلي ببساطة في كل خلية. ويتطلب جمعاً متخصصاً للخلايا وتصنيعاً وعلاجاً كيميائياً تحضيرياً وزرعاً، مع مخاطر مهمة وحاجة للمتابعة. إنه تقدم سريري كبير، لا علاج شامل لكل مرض جيني. ويظل الفرق بين الإمكان التجريبي والعلاج المثبت أساسياً في الطب. [PRESDA: تاريخ الطب](/articles/history-future-of-medicine/) [المصدر: fda.gov](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease)"
+      "text": "في ديسمبر 2023، أجازت هيئة الغذاء والدواء الأمريكية كاسجيفي للمرة الأولى للمصابين بمرض الخلايا المنجلية ممن بلغوا 12 عامًا فأكثر ويعانون أزمات انسداد وعائي متكررة. وكان أول علاج بتقنية كريسبر كاس 9 تجيزه الهيئة. [المصدر: fda.gov](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease) يختلف الحد الأدنى للعمر باختلاف الترخيص الأمريكي. ففي عام 2026 شمل الترخيص STN 125787 لهذه الحالة المرضى من عمر سنتين فأكثر، فيما ظل الحد الأدنى 12 عامًا في الترخيص STN 125785. ويقيّم فريق متخصص المخاطر ومدى ملاءمة العلاج لكل مريض. اقرأ أيضًا عن [تطور العلاجات الطبية](/articles/history-future-of-medicine/). [هيئة الغذاء والدواء الأمريكية · دواعي استعمال كاسجيفي بحسب الترخيص](https://www.fda.gov/vaccines-blood-biologics/casgevy)"
     },
     {
       "type": "paragraph",
@@ -357,6 +357,10 @@
     {
       "label": "NHGRI: ethics of genome editing",
       "url": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns"
+    },
+    {
+      "label": "هيئة الغذاء والدواء الأمريكية · دواعي استعمال كاسجيفي بحسب الترخيص",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/casgevy"
     }
   ],
   "faq": []

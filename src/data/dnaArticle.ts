@@ -9,7 +9,7 @@ export const dnaArticle: Article = {
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-19",
-  "lastUpdated": "2026-10-19",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "15 min read",
@@ -70,7 +70,7 @@ export const dnaArticle: Article = {
     "The same molecular principles connect human genetics with the wider living world. Bacteria also copy and express DNA, although their organization and gene regulation differ in important ways. Their evolutionary history helped provide the tools now used to alter human cells: CRISPR systems originated as part of microbial defences. These connections are explored further in [PRESDA's bacteria feature](/articles/bacteria-good-bad-microbes-shape-our-lives/). Human biology becomes more intelligible when placed within evolution, rather than treated as a separate invention whose molecular rules have no counterparts elsewhere in life. [NHGRI: genome editing](https://www.genome.gov/about-genomics/policy-issues/what-is-Genome-Editing)",
     "## CRISPR: from a research tool to treatment",
     "CRISPR-based editing uses a guide RNA to direct an associated protein toward a target DNA sequence. In a common Cas9 approach, the protein cuts DNA and the cell's repair processes help produce an alteration. This does not make editing automatically precise or safe: unintended changes, incomplete editing, delivery to the right cells and immune responses all require investigation. Gene therapy is broader than CRISPR. Some treatments add genetic material without editing the original sequence, while others modify cells outside the body before returning them to a patient. [MedlinePlus: gene therapy mechanisms](https://medlineplus.gov/genetics/understanding/therapy/procedures/)",
-    "In December 2023, the US FDA approved Casgevy for certain patients aged 12 and older with sickle cell disease, the first FDA-approved treatment using CRISPR/Cas9. It edits a patient's blood-forming stem cells to increase fetal haemoglobin production, rather than simply repairing the sickle variant in every cell. Treatment involves specialized collection, manufacturing, conditioning chemotherapy and transplantation, with significant risks and follow-up needs. This is a major clinical advance, not a universal cure for genetic disease. The distinction between laboratory possibility and established treatment remains central to [the history and future of medicine](/articles/history-future-of-medicine/). [FDA: first CRISPR-based approval](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease)",
+    "In December 2023 the FDA first approved Casgevy for people aged 12 or older with sickle cell disease and recurrent vaso-occlusive crises. It was the first FDA-approved therapy to use CRISPR/Cas9. [FDA: first CRISPR-based approval](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease) The age threshold depends on the US approval. In 2026 the FDA listed patients aged 2 and older under STN 125787 for that indication, while STN 125785 still lists 12 and older. A specialist team must assess the risks and suitability for each patient. Read more about [how medical treatments change over time](/articles/history-future-of-medicine/). [FDA · Casgevy indications by product license](https://www.fda.gov/vaccines-blood-biologics/casgevy)",
     "Research applications are equally important. Editing a selected sequence in cultured cells can help test whether it changes gene activity or alters a response to a drug. A convincing experiment needs suitable comparisons and checks for unintended effects. A result in a cell dish is not automatically a treatment for a whole person, whose tissues interact and whose immune system may respond differently. Models help narrow questions, while clinical studies establish whether an intervention actually benefits patients. This stepwise approach is slower than a dramatic headline, but it is how useful technologies become trustworthy.",
     "## The future: engineering with humility",
     "Base editing and prime editing aim to make selected changes without relying on the same double-strand cutting strategy as conventional Cas9 editing. A 2019 Nature study introduced prime editing as a way to write specified changes using a guide and an engineered enzyme system. Such methods expand the experimental toolkit; they do not eliminate the need to test delivery, unwanted effects, durability and clinical benefit. Likewise, sequencing a genome can identify a promising clue without producing a diagnosis. A variant of uncertain significance remains uncertain until sufficient evidence supports interpretation. [Nature: prime editing](https://www.nature.com/articles/s41586-019-1711-4) [MedlinePlus: genetic testing](https://www.medlineplus.gov/genetictesting.html)",
@@ -208,6 +208,10 @@ export const dnaArticle: Article = {
     {
       "name": "NHGRI: ethics of genome editing",
       "url": "https://www.genome.gov/about-genomics/policy-issues/Genome-Editing/ethical-concerns"
+    },
+    {
+      "name": "FDA · Casgevy indications by product license",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/casgevy"
     }
   ],
   "relatedSlugs": [
