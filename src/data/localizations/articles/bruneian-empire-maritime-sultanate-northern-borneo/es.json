@@ -29,7 +29,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-04",
-  "updatedAt": "2026-10-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bruneian-empire-maritime-sultanate.png",
     "alt": "Ilustración editorial de un soberano de Brunéi a la derecha ante una mezquita de cúpulas doradas junto al agua al amanecer"
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La tradición real identifica a Awang Alak Betatar, después sultán Muhammad Shah, como el primer gobernante musulmán. El relato oficial sitúa su conversión hacia 1368 y la relaciona con un matrimonio dinástico. También honra a Sharif Ali, tradicionalmente el tercer sultán, por fortalecer las instituciones islámicas en el siglo XV. Son elementos centrales de la historia de la dinastía, pero su cronología precisa sigue siendo discutida. [Pelita Brunei: relato oficial de Muhammad Shah y Sharif Ali (2015)](https://www.pelitabrunei.gov.bn/Arkib%20Dokumen/2015/November/pelitabrunei_141115.pdf)"
+      "text": "El Departamento de la Función Pública de Brunéi sitúa la fundación del sultanato en 1368. Según la versión oficial, Awang Alak Betatar abrazó entonces el islam y se convirtió en el sultán Muhammad Shah. Para establecer la cronología, los historiadores también contrastan genealogías posteriores con documentos de fuera de Brunéi. [Departamento de la Función Pública de Brunéi, orígenes del sultanato](https://www.jpa.gov.bn/wp-content/uploads/2026/10/Menjulang-Kedaulatan-dan-Kepimpinan-Raja-Memacu-Perkhidmatan-Awam-yang-Transformatif.pdf#page=9)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Bolkiah se convirtió en la figura más conocida de la expansión. Las publicaciones oficiales lo identifican como el quinto sultán y sitúan convencionalmente su reinado entre 1485 y 1524. Recordado como Nakhoda Ragam, encarna la edad de oro marítima de la dinastía. Esas fechas son referencias útiles, pero deben leerse junto a las reservas de los historiadores sobre la cronología temprana. [Departamento de Información de Brunéi: sultán Bolkiah (2008)](https://www.information.gov.bn/Publication%20listsPDF/Brunei%20Darussalam%20Newsletter/2008/BD%20NOV%20DEC%2008.pdf) [Robert Nicholl: problemas de la cronología de Brunéi (1989)](https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/some-problems-of-brunei-chronology/68CCEA546345EB10E9F2BE8866B161A5)"
+      "text": "El Departamento de Museos de Brunéi registra la tumba del sultán Bolkiah en Kota Batu e indica las fechas de 1485 a 1524. Sirven para situar la expansión marítima. Como explica Robert Nicholl, establecer la sucesión exacta de los primeros soberanos plantea otras dificultades. [Departamento de Museos de Brunéi, monumentos de Kota Batu](https://www.jmm.gov.bn/monumen-monumen-dan-tapak-tapak-arkeologi/) [Robert Nicholl: problemas de la cronología de Brunéi (1989)](https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/some-problems-of-brunei-chronology/68CCEA546345EB10E9F2BE8866B161A5)"
     },
     {
       "type": "paragraph",
@@ -186,8 +186,8 @@
       "url": "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/some-problems-of-brunei-chronology/68CCEA546345EB10E9F2BE8866B161A5"
     },
     {
-      "label": "Pelita Brunei: relato oficial de Muhammad Shah y Sharif Ali (2015)",
-      "url": "https://www.pelitabrunei.gov.bn/Arkib%20Dokumen/2015/November/pelitabrunei_141115.pdf"
+      "label": "Departamento de la Función Pública de Brunéi, orígenes del sultanato",
+      "url": "https://www.jpa.gov.bn/wp-content/uploads/2026/10/Menjulang-Kedaulatan-dan-Kepimpinan-Raja-Memacu-Perkhidmatan-Awam-yang-Transformatif.pdf#page=9"
     },
     {
       "label": "Peter Metcalf: comercio fluvial premoderno",
@@ -198,8 +198,8 @@
       "url": "https://www.bruneitourism.com/places/brunei-darussalam-maritime-museum/"
     },
     {
-      "label": "Departamento de Información de Brunéi: sultán Bolkiah (2008)",
-      "url": "https://www.information.gov.bn/Publication%20listsPDF/Brunei%20Darussalam%20Newsletter/2008/BD%20NOV%20DEC%2008.pdf"
+      "label": "Departamento de Museos de Brunéi, monumentos de Kota Batu",
+      "url": "https://www.jmm.gov.bn/monumen-monumen-dan-tapak-tapak-arkeologi/"
     },
     {
       "label": "Antonio Pigafetta: relato de 1521, traducción de 1874",

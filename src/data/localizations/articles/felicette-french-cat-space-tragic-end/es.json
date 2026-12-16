@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-10-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/felicette-hero.png",
     "alt": "Reconstrucción histórica asistida por IA de una gata blanca y negra junto a una cápsula espacial imaginada."
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los cohetes sonda permitían breves viajes más allá de la baja atmósfera sin la maquinaria necesaria para mantener una órbita. La historia de Hervé Moulin, publicada por la ESA, sitúa el programa Véronique dentro de aquella infraestructura científica en formación. El primer experimento biológico francés en un cohete llevó a la rata Hector el 22 de febrero de 1961. El vuelo felino continuaba un programa que ya investigaba las respuestas del organismo al lanzamiento y la ingravidez. [ESA: Francia en el espacio](https://www.esa.int/esapub/hsr/HSR_37.pdf)"
+      "text": "El 22 de febrero de 1961, un vuelo de investigación francés despegó de Hammaguir, en Argelia, con la rata Héctor a bordo. Le siguieron otras dos ratas, Cástor y Pólux, antes del vuelo de Félicette en 1963. El breve viaje de la gata formó parte de una serie de experimentos sobre los efectos del vuelo en animales. [Academia de Ciencias de Lorena](https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1995_34_1.pdf#page=7)"
     },
     {
       "type": "paragraph",
@@ -174,8 +174,8 @@
       "url": "https://cnes.fr/histoire"
     },
     {
-      "label": "ESA: Francia en el espacio",
-      "url": "https://www.esa.int/esapub/hsr/HSR_37.pdf"
+      "label": "Academia de Ciencias de Lorena, vuelos con animales",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1995_34_1.pdf#page=7"
     },
     {
       "label": "Space.com: preparación de los gatos",

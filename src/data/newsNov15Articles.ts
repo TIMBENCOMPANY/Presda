@@ -19486,7 +19486,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Lifestyle",
     "schemaType": "Article",
     "date": "2026-11-25",
-    "lastUpdated": "2026-11-25",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -19538,8 +19538,8 @@ export const newsNov15Articles: Article[] = [
       "Price: USD $2,500–$3,500. Origin: United States. Basis: Published guide estimate, not a sale. [chewy.com](https://www.chewy.com/education/cat-breeds/toyger)",
       "This is a published price-guide estimate, not a breeder quote or a verified sale. Chewy’s veterinary-reviewed profile separates the usual kitten range from higher show-quality pricing, which we exclude. The Toyger was developed to evoke a tiger’s stripes in a domestic cat, not to create a pet tiger. Its visual identity explains demand without making wild-animal ownership part of the proposition.",
       "## #6. Ragdoll",
-      "Price: USD $3,600. Origin: United States. Basis: Published pet-kitten offer. [sunshineragdolls.com](https://www.sunshineragdolls.com/_files/ugd/7c8ef2_208470117ff44c9eaa547f3e41d7f3a1.pdf)",
-      "Sunshine Ragdolls’ 2025/26 document sets the pet price at $3,600 and separates first-pick, show and breeding categories. This avoids using breeding rights to inflate a companion-animal ranking. CFA traces the Ragdoll to Ann Baker’s work in California in the 1960s. Its blue eyes, pointed coloring and large frame are recognizable traits, but the individual’s temperament is not guaranteed by a breed name.",
+      "Price: USD $3,600. Origin: United States. Basis: Published pet-kitten offer. [MeoWoff, Ragdoll listings](https://meowoff.us/kittens/ragdoll-kittens-for-sale/)",
+      "The original Sunshine Ragdolls document is no longer available. On December 16, 2026, MeoWoff listed Yshka at $3,600, with a $500 reservation option. We use the full asking price for this comparison. A reservation amount alone would put the same kitten in a very different place on the list.",
       "## #5. Siberian",
       "Price: USD $3,600. Origin: Russia. Basis: Published pet-kitten offer. [meowoff.us](https://meowoff.us/siberian-kittens-for-sale/)",
       "The selected figure is MeoWoff’s full listed price for Mikhey, not the smaller reservation payment and not a breed-wide ceiling. The Siberian’s substantial body and dense coat reflect its Russian identity. Published kitten lists change as animals are reserved. Anyone comparing costs should preserve the date, kitten identity and full balance, rather than treating a deposit as the entire purchase price.",
@@ -19593,7 +19593,7 @@ export const newsNov15Articles: Article[] = [
       },
       {
         "name": "sunshineragdolls.com",
-        "url": "https://www.sunshineragdolls.com/_files/ugd/7c8ef2_208470117ff44c9eaa547f3e41d7f3a1.pdf"
+        "url": "https://meowoff.us/kittens/ragdoll-kittens-for-sale/"
       },
       {
         "name": "meowoff.us",
@@ -23693,7 +23693,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-21",
-    "lastUpdated": "2026-11-21",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -23715,9 +23715,9 @@ export const newsNov15Articles: Article[] = [
       "For an aviation programme, entering an inventory is different from unveiling a prototype or making a first flight. A prototype demonstrates that a design can move through testing; delivery follows an acceptance process and transfers aircraft to the customer. It creates the basis for operating experience, training and support, while leaving further development possible. The significance is practical as well as symbolic.",
       "Baykar said test and training activities had reached 600 sorties by the announcement. That figure describes programme activity, not 600 combat missions or a tally of delivered aircraft. The delivered batch consisted of three. Keeping those two measures separate prevents an impressive test total from being mistaken for an operational fleet size. [Baykar: November 19 delivery announcement](https://baykartech.com/en/press/a-first-in-global-aviation-history-kizilelma-enters-turkiyes-inventory/)",
       "The company framed the delivery as a world first for the operational induction of an unmanned fighter jet. That is Baykar’s classification and claim. It should not be expanded into saying that Türkiye invented armed drones or that no uncrewed combat aircraft existed previously. The narrower category concerns a jet-powered fighter-type platform entering service, not the entire history of unmanned military aviation.",
-      "## From a first flight to a delivered aircraft",
-      "KIZILELMA first flew on December 14, 2022. Baykar’s account of the later production prototype distinguishes that original aircraft from the design’s subsequent evolution. The period between first flight and the 2026 delivery therefore represents a development sequence, rather than four years in which the aircraft was already operating as a delivered fleet. [Baykar: production prototype development](https://www.baykartech.com/en/press/bayraktar-kizilelmas-production-prototype-successfully-completes-maiden-flight/)",
-      "That sequence included changes in prototypes, flight testing and systems integration. Baykar announced initial strike tests in October 2025; its dated account identified TOLUN and TEBER-82 among the munitions tested. These were reported trials within a development programme. They are not evidence of combat use, and a successful test should not be rewritten as an account of an operational mission. [Baykar: first strike tests, October 2025](https://baykartech.com/en/press/direct-hit-on-first-strike-from-bayraktar-kizilelma/)",
+      "## What the records establish",
+      "Correction, December 16, 2026. We withdrew two claims about company tests because the cited records could no longer be verified.",
+      "A company announcement records what the company reported. Independent confirmation would require separate evidence of the outcome.",
       "The November delivery statement also described later air-to-air and internal-bay testing. Such milestones help explain why the programme attracts attention beyond a conventional surveillance-drone story. They remain claims about particular tests under specified conditions, rather than a guarantee that every advertised mission can be performed in every environment. [Baykar: November 19 delivery announcement](https://baykartech.com/en/press/a-first-in-global-aviation-history-kizilelma-enters-turkiyes-inventory/)",
       "### A fighter-shaped drone is still a complete aviation system",
       "An unmanned aircraft does not operate in isolation simply because there is no pilot in its cockpit. Communications, maintenance, mission preparation, personnel and the wider command structure remain part of an aviation capability. Delivery adds physical aircraft to that system; it does not remove the need to develop the organisation around them.",
@@ -23754,16 +23754,8 @@ export const newsNov15Articles: Article[] = [
         "url": "https://www.leonardo.com/documents/15646808/0/Press%2BRelease_Leonardo_BAYKAR_CUC-T_22_06_2026_ENG.pdf?t=1782123675747"
       },
       {
-        "name": "Baykar: production prototype development",
-        "url": "https://www.baykartech.com/en/press/bayraktar-kizilelmas-production-prototype-successfully-completes-maiden-flight/"
-      },
-      {
         "name": "Presidency: November 19 inventory confirmation",
         "url": "https://www.iletisim.gov.tr/english/haberler/detay/president-erdogans-message-on-bayraktar-kizilelmas-addition-to-turkish-armed-forces-inventory"
-      },
-      {
-        "name": "Baykar: first strike tests, October 2025",
-        "url": "https://baykartech.com/en/press/direct-hit-on-first-strike-from-bayraktar-kizilelma/"
       }
     ],
     "relatedSlugs": [

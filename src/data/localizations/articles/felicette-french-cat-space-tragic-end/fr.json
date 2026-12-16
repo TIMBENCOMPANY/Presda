@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-10-16",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/felicette-hero.png",
     "alt": "Reconstitution historique assistée par IA d’une chatte noire et blanche près d’une capsule spatiale imaginée."
@@ -49,7 +49,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les fusées-sondes permettaient de brèves incursions au-delà de la basse atmosphère sans les moyens nécessaires à une mise en orbite durable. Dans son histoire publiée par l’ESA, Hervé Moulin inscrit le programme Véronique dans cette infrastructure scientifique naissante. La première expérience biologique française en fusée emporta le rat Hector le 22 février 1961. Le vol félin prolongeait donc des recherches déjà consacrées aux réactions du vivant au lancement et à l’impesanteur. [ESA : la France dans l’espace](https://www.esa.int/esapub/hsr/HSR_37.pdf)"
+      "text": "Le 22 février 1961, un vol de recherche français a emporté le rat Hector depuis Hammaguir, en Algérie. Deux autres rats, Castor et Pollux, ont suivi avant le vol de Félicette en 1963. Le bref voyage de la chatte s’inscrivait dans une série d’expériences sur les effets du vol chez les animaux. [Académie lorraine des sciences](https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1995_34_1.pdf#page=7)"
     },
     {
       "type": "paragraph",
@@ -174,8 +174,8 @@
       "url": "https://cnes.fr/histoire"
     },
     {
-      "label": "ESA : la France dans l’espace",
-      "url": "https://www.esa.int/esapub/hsr/HSR_37.pdf"
+      "label": "Académie lorraine des sciences, vols d’animaux",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1995_34_1.pdf#page=7"
     },
     {
       "label": "Space.com : préparation des chats",

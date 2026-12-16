@@ -29,7 +29,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-04",
-  "updatedAt": "2026-10-04",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/bruneian-empire-maritime-sultanate.png",
     "alt": "تصوير تحريري تخيلي لحاكم من بروناي على اليمين يتطلع إلى مسجد بقباب ذهبية عند الماء وقت الشروق"
@@ -53,7 +53,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تقدم التقاليد الملكية أوانغ ألاک بيتاتار، الذي أصبح السلطان محمد شاه، بوصفه أول حاكم مسلم. وتؤرخ الرواية الرسمية اعتناقه الإسلام بنحو عام 1368 وتربطه بزواج ملكي. كما تكرم الشريف علي، الذي يعد تقليديا السلطان الثالث، لدوره في تعزيز المؤسسات الإسلامية خلال القرن الخامس عشر. هذه عناصر مهمة في تاريخ السلالة، لكن تسلسلها الزمني الدقيق موضع نقاش. [بيليتا بروناي: الرواية الرسمية عن محمد شاه والشريف علي (2015)](https://www.pelitabrunei.gov.bn/Arkib%20Dokumen/2015/November/pelitabrunei_141115.pdf)"
+      "text": "تؤرّخ إدارة الخدمة العامة في بروناي لنشأة السلطنة بعام 1368. ووفق الرواية الرسمية، اعتنق أونغ ألاك بيتاتار الإسلام آنذاك وأصبح السلطان محمد شاه. ولتحديد تسلسل الأحداث يقارن المؤرخون أيضًا بين سجلات الأنساب التي دُوّنت لاحقًا ووثائق من خارج بروناي. [إدارة الخدمة العامة في بروناي، نشأة السلطنة](https://www.jpa.gov.bn/wp-content/uploads/2026/10/Menjulang-Kedaulatan-dan-Kepimpinan-Raja-Memacu-Perkhidmatan-Awam-yang-Transformatif.pdf#page=9)"
     },
     {
       "type": "paragraph",
@@ -81,7 +81,7 @@
     },
     {
       "type": "paragraph",
-      "text": "أصبح السلطان بلقية أشهر رموز التوسع. وتقدمه المنشورات الرسمية بوصفه السلطان الخامس، وتؤرخ عهده تقليديا بين 1485 و1524. ويجسد، بلقبه ناخودا راغام، العصر الذهبي البحري للسلالة. توفر هذه التواريخ علامات إرشادية مفيدة، مع ضرورة مراعاة تحفظات المؤرخين على التسلسل الزمني المبكر. [دائرة الإعلام في بروناي: السلطان بلقية (2008)](https://www.information.gov.bn/Publication%20listsPDF/Brunei%20Darussalam%20Newsletter/2008/BD%20NOV%20DEC%2008.pdf) [روبرت نيكول: إشكالات التسلسل الزمني لتاريخ بروناي (1989)](https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/some-problems-of-brunei-chronology/68CCEA546345EB10E9F2BE8866B161A5)"
+      "text": "تدرج إدارة متاحف بروناي ضريح السلطان بلقياه في كوتا باتو ضمن سجلّها، وتورد بجانبه الفترة من 1485 إلى 1524. وتساعد هذه التواريخ على تحديد حقبة التوسع البحري، أما ضبط تسلسل الحكام الأوائل فتكتنفه صعوبات أخرى يشرحها روبرت نيكول. [إدارة متاحف بروناي، معالم كوتا باتو](https://www.jmm.gov.bn/monumen-monumen-dan-tapak-tapak-arkeologi/) [روبرت نيكول: إشكالات التسلسل الزمني لتاريخ بروناي (1989)](https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/some-problems-of-brunei-chronology/68CCEA546345EB10E9F2BE8866B161A5)"
     },
     {
       "type": "paragraph",
@@ -186,8 +186,8 @@
       "url": "https://www.cambridge.org/core/journals/journal-of-southeast-asian-studies/article/abs/some-problems-of-brunei-chronology/68CCEA546345EB10E9F2BE8866B161A5"
     },
     {
-      "label": "بيليتا بروناي: الرواية الرسمية عن محمد شاه والشريف علي (2015)",
-      "url": "https://www.pelitabrunei.gov.bn/Arkib%20Dokumen/2015/November/pelitabrunei_141115.pdf"
+      "label": "إدارة الخدمة العامة في بروناي، نشأة السلطنة",
+      "url": "https://www.jpa.gov.bn/wp-content/uploads/2026/10/Menjulang-Kedaulatan-dan-Kepimpinan-Raja-Memacu-Perkhidmatan-Awam-yang-Transformatif.pdf#page=9"
     },
     {
       "label": "بيتر ميتكالف: التجارة النهرية قبل العصر الحديث",
@@ -198,8 +198,8 @@
       "url": "https://www.bruneitourism.com/places/brunei-darussalam-maritime-museum/"
     },
     {
-      "label": "دائرة الإعلام في بروناي: السلطان بلقية (2008)",
-      "url": "https://www.information.gov.bn/Publication%20listsPDF/Brunei%20Darussalam%20Newsletter/2008/BD%20NOV%20DEC%2008.pdf"
+      "label": "إدارة متاحف بروناي، معالم كوتا باتو",
+      "url": "https://www.jmm.gov.bn/monumen-monumen-dan-tapak-tapak-arkeologi/"
     },
     {
       "label": "أنطونيو بيغافيتا: رواية رحلة 1521 بترجمة صدرت عام 1874",

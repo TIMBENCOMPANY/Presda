@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/turkiye-first-three-kizilelma-unmanned-fighter-jets-2026.jpg",
     "alt": "الصورة الأصلية المقدمة لطائرة تحمل اسم KIZILELMA، وليست موثقة باعتبارها صورة من مراسم تسليم 19 نوفمبر",
@@ -86,15 +86,15 @@
     },
     {
       "type": "heading",
-      "text": "من الرحلة الأولى إلى الطائرة المسلمة"
+      "text": "ما تثبته الوثائق"
     },
     {
       "type": "paragraph",
-      "text": "حلقت قزل إلما للمرة الأولى في 14 ديسمبر 2022. ويفصل سرد بايكار عن النموذج الإنتاجي اللاحق بين تلك الطائرة الأولى وتطور التصميم بعد ذلك. لذا تمثل الفترة حتى التسليم في 2026 مسارا تطويريا، لا أربع سنوات من تشغيل أسطول كان قد سُلم بالفعل. [المصدر · www.baykartech.com (5)](https://www.baykartech.com/en/press/bayraktar-kizilelmas-production-prototype-successfully-completes-maiden-flight/)"
+      "text": "تصحيح بتاريخ 16 ديسمبر 2026. سحبنا ادعاءين بشأن اختبارات أجرتها شركات لتعذّر التحقق مجددًا من الوثائق المشار إليها."
     },
     {
       "type": "paragraph",
-      "text": "شمل المسار تعديل النماذج واختبارات الطيران ودمج الأنظمة. أعلنت بايكار اختبارات الضرب الأولى في أكتوبر 2025، وسمت ضمن الذخائر المختبرة TOLUN وTEBER-82. كانت تجارب معلنة ضمن برنامج تطوير. وهي لا تثبت استخداما في القتال، ولا ينبغي إعادة وصف نجاح اختبار باعتباره مهمة عملياتية. [المصدر · baykartech.com (7)](https://baykartech.com/en/press/direct-hit-on-first-strike-from-bayraktar-kizilelma/)"
+      "text": "يوثّق البيان ما أعلنته الشركة. أما تأكيد النتيجة بصورة مستقلة فيحتاج إلى أدلة من مصدر آخر."
     },
     {
       "type": "paragraph",
@@ -183,16 +183,8 @@
       "url": "https://www.leonardo.com/documents/15646808/0/Press%2BRelease_Leonardo_BAYKAR_CUC-T_22_06_2026_ENG.pdf?t=1782123675747"
     },
     {
-      "label": "وصف المرجع بالإنجليزية · Baykar: production prototype development",
-      "url": "https://www.baykartech.com/en/press/bayraktar-kizilelmas-production-prototype-successfully-completes-maiden-flight/"
-    },
-    {
       "label": "المصدر · www.iletisim.gov.tr",
       "url": "https://www.iletisim.gov.tr/english/haberler/detay/president-erdogans-message-on-bayraktar-kizilelmas-addition-to-turkish-armed-forces-inventory"
-    },
-    {
-      "label": "وصف المرجع بالإنجليزية · Baykar: first strike tests, October 2025",
-      "url": "https://baykartech.com/en/press/direct-hit-on-first-strike-from-bayraktar-kizilelma/"
     }
   ],
   "faq": [

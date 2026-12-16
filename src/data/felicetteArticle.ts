@@ -9,7 +9,7 @@ export const felicetteArticle: Article = {
   "category": "Science",
   "schemaType": "Article",
   "date": "2026-10-16",
-  "lastUpdated": "2026-10-16",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "9 min read",
@@ -31,7 +31,7 @@ export const felicetteArticle: Article = {
     "Afterward, she was euthanized so researchers could examine her brain. Her story joins an achievement in space medicine to a decision on the ground: survival did not mean retirement. Félicette was the first cat to reach space and return alive, not an animal that circled Earth. Remembering that distinction preserves both the engineering accomplishment and the uncomfortable ending. [Smithsonian: Félicette’s story and memorial](https://www.smithsonianmag.com/smart-news/felicette-first-cat-space-finally-gets-memorial-180974062/)",
     "## A French story inside the Space Race",
     "The early Space Race is often narrated through American and Soviet milestones. France was building a different route into space, combining military expertise, atmospheric research and national ambitions. CNES, its national space agency, was created on 19 December 1961. In 1965, the Diamant launcher would make France the third country to place a satellite in orbit using its own rocket. Félicette’s journey belonged to the earlier experimental phase. [CNES: the agency’s history](https://cnes.fr/histoire)",
-    "Sounding rockets offered short journeys beyond the lower atmosphere without the machinery necessary for sustained orbit. Hervé Moulin’s history, published by ESA, places the Véronique program within this developing scientific infrastructure. France’s first biological rocket experiment carried the rat Hector on 22 February 1961. The feline flight followed a program already asking how living bodies responded to launch and weightlessness. [ESA: France in space, 1959–1979](https://www.esa.int/esapub/hsr/HSR_37.pdf)",
+    "On February 22, 1961, a French research flight from Hammaguir in Algeria carried a rat named Hector. Two more rats, Castor and Pollux, followed before Félicette’s flight in 1963. This sequence places the cat’s brief journey in a series of animal experiments studying the effects of flight. [Académie lorraine des sciences](https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1995_34_1.pdf#page=7)",
     "The geography matters too. Félicette flew from Hammaguir in Algeria, not from metropolitan France or the later launch center in French Guiana. The mission connected a French laboratory to a Saharan launch range. Calling it simply a Parisian adventure erases the place where the rocket actually rose and where the recovery took place.",
     "## Before a name, C 341",
     "Accounts commonly describe Félicette as a former Paris stray. Her precise early biography is less secure than her flight record: there is no dependable basis for inventing a birth date, an owner or a picturesque rescue scene. She entered a French research program and was known before the flight as C 341. Later retellings should not fill the gaps with a fictional life on the streets.",
@@ -71,8 +71,8 @@ export const felicetteArticle: Article = {
       "url": "https://cnes.fr/histoire"
     },
     {
-      "name": "ESA: France in space, 1959–1979",
-      "url": "https://www.esa.int/esapub/hsr/HSR_37.pdf"
+      "name": "Académie lorraine des sciences, animal flights",
+      "url": "https://als.univ-lorraine.fr/wp-content/uploads/bulletin/ALS_1995_34_1.pdf#page=7"
     },
     {
       "name": "Space.com: the feline training program",

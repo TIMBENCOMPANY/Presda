@@ -25,7 +25,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-21",
-  "updatedAt": "2026-11-21",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/turkiye-first-three-kizilelma-unmanned-fighter-jets-2026.jpg",
     "alt": "Visuel original fourni d’un appareil portant le nom KIZILELMA, non authentifié comme photographie de la livraison du 19 novembre",
@@ -86,15 +86,15 @@
     },
     {
       "type": "heading",
-      "text": "Du premier vol à l’appareil livré"
+      "text": "Ce que les documents permettent d’établir"
     },
     {
       "type": "paragraph",
-      "text": "KIZILELMA a effectué son premier vol le 14 décembre 2022. Le récit de Baykar sur un prototype de production ultérieur distingue cet appareil initial des évolutions suivantes. La période précédant la livraison de 2026 correspond donc à une séquence de développement, pas à quatre années d’exploitation d’une flotte déjà livrée. [Source · www.baykartech.com (5)](https://www.baykartech.com/en/press/bayraktar-kizilelmas-production-prototype-successfully-completes-maiden-flight/)"
+      "text": "Rectificatif du 16 décembre 2026. Nous avons retiré deux affirmations sur des essais menés par des entreprises, les documents cités ne pouvant plus être vérifiés."
     },
     {
       "type": "paragraph",
-      "text": "Cette séquence comprend l’évolution des prototypes, des essais en vol et l’intégration des systèmes. Baykar a annoncé de premiers essais de frappe en octobre 2025, avec notamment les munitions TOLUN et TEBER-82. Il s’agissait d’essais rapportés dans le cadre du programme. Ils ne prouvent pas un emploi au combat et ne doivent pas devenir le récit d’une mission opérationnelle. [Source · baykartech.com (7)](https://baykartech.com/en/press/direct-hit-on-first-strike-from-bayraktar-kizilelma/)"
+      "text": "Un communiqué permet de connaître la version de l’entreprise. Pour confirmer le résultat de façon indépendante, il faudrait disposer d’autres éléments."
     },
     {
       "type": "paragraph",
@@ -183,16 +183,8 @@
       "url": "https://www.leonardo.com/documents/15646808/0/Press%2BRelease_Leonardo_BAYKAR_CUC-T_22_06_2026_ENG.pdf?t=1782123675747"
     },
     {
-      "label": "Référence en anglais · Baykar: production prototype development",
-      "url": "https://www.baykartech.com/en/press/bayraktar-kizilelmas-production-prototype-successfully-completes-maiden-flight/"
-    },
-    {
       "label": "Source · www.iletisim.gov.tr",
       "url": "https://www.iletisim.gov.tr/english/haberler/detay/president-erdogans-message-on-bayraktar-kizilelmas-addition-to-turkish-armed-forces-inventory"
-    },
-    {
-      "label": "Référence en anglais · Baykar: first strike tests, October 2025",
-      "url": "https://baykartech.com/en/press/direct-hit-on-first-strike-from-bayraktar-kizilelma/"
     }
   ],
   "faq": [
