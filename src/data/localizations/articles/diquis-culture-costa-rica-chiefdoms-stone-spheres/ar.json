@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-15",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/diquis-culture-stone-spheres-village-illustration.jpg",
     "alt": "قرية متخيلة من ديكيس تضم كرات حجرية ومنحوتة وفخاراً",
@@ -151,7 +151,7 @@
     },
     {
       "type": "paragraph",
-      "text": "ترسم خرائط التراث العالمي الرسمية حدود المواقع الأربعة ومناطقها العازلة. ويقدم المتحف الوطني في كوستاريكا صوراً جوية وجولة بزاوية 360 درجة تظهر المواقع بين حقول اليوم ومجاري المياه والتجمعات السكانية. وتوضح هذه المواد سبب شمول التسجيل عدة مواقع يحمل كل منها أدلة أثرية مختلفة. [المصدر · whc.unesco.org](https://whc.unesco.org/en/list/1453/maps/) [المصدر · museocostarica.go.cr](https://www.museocostarica.go.cr/nuestro-trabajo/investigaciones/arqueologia/diquis/)"
+      "text": "ترسم خرائط التراث العالمي الرسمية حدود المواقع الأربعة ومناطقها العازلة. ويقدم المتحف الوطني في كوستاريكا صوراً جوية وجولة بزاوية 360 درجة تظهر المواقع بين حقول اليوم ومجاري المياه والتجمعات السكانية. وتوضح هذه المواد سبب شمول التسجيل عدة مواقع يحمل كل منها أدلة أثرية مختلفة. [اليونسكو · خرائط مواقع ديكيس والمناطق العازلة المحيطة بها](https://whc.unesco.org/en/list/1453/maps/) [متحف كوستاريكا الوطني · البحوث الأثرية في ديكيس](https://www.museocostarica.go.cr/nuestro-trabajo/investigaciones/arqueologia/diquis/)"
     },
     {
       "type": "paragraph",
@@ -176,11 +176,11 @@
       "url": "https://www.metmuseum.org/it/perspectives/stone-sphere-costa-rica"
     },
     {
-      "label": "المصدر · whc.unesco.org",
+      "label": "اليونسكو · خرائط مواقع ديكيس والمناطق العازلة المحيطة بها",
       "url": "https://whc.unesco.org/en/list/1453/maps/"
     },
     {
-      "label": "المصدر · museocostarica.go.cr",
+      "label": "متحف كوستاريكا الوطني · البحوث الأثرية في ديكيس",
       "url": "https://www.museocostarica.go.cr/nuestro-trabajo/investigaciones/arqueologia/diquis/"
     }
   ],

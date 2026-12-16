@@ -10,7 +10,7 @@ export const triadNov15Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -47,9 +47,9 @@ export const triadNov15Articles: Article[] = [
       "The Arabidopsis genome revealed both genes found across eukaryotes and gene families characteristic of plants. Deeply conserved machinery helps package DNA and run cells. A universal human-to-plant DNA percentage would hide the difference between that common inheritance and billions of letters with very different histories. [Arabidopsis Genome Initiative](https://www.nature.com/articles/35048692)",
       "Function is another possible comparison. In one experiment, human counterparts could replace about 47% of 414 tested essential yeast genes. That result measures successful substitution in an experiment. It does not mean 47% of the yeast genome matches ours. The useful question is always what the study counted and what it put in the denominator. [Human and yeast gene replacement study](https://pubmed.ncbi.nlm.nih.gov/25999509/)",
       "## Why one genome can contain different family trees",
-      "Across most of the genome, humans and chimpanzees are each other’s closest relatives among the three species in the gorilla study. But in about 30% of the genome, gorillas are closer to one of those species than those two are to each other. Some variants already existed before the ancestral populations split and were inherited in different combinations. Geneticists call this incomplete lineage sorting. It explains why a particular stretch of DNA can tell a different story from the species tree without overturning that tree. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/)",
+      "Across most of the genome, humans and chimpanzees are each other’s closest relatives among the three species in the gorilla study. But in about 30% of the genome, gorillas are closer to one of those species than those two are to each other. Some variants already existed before the ancestral populations split and were inherited in different combinations. Geneticists call this incomplete lineage sorting. It explains why a particular stretch of DNA can tell a different story from the species tree without overturning that tree. [Nature · Comparing the gorilla, human and chimpanzee genomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/)",
       "## Three percentages that answer three different questions",
-      "About 98.8% for human and chimpanzee refers to matching letters among comparable sequences. A fraction of genes with an identified counterpart instead asks how many genes in a chosen set have a recognizable relative. And the yeast experiment asks whether a specific human gene can replace a yeast gene under particular laboratory conditions. To interpret any headline percentage, first ask what was counted, what the denominator was and what the researchers left out. [Source · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/) [Source · nature.com](https://www.nature.com/articles/nature04072) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/25999509/)",
+      "About 98.8% for human and chimpanzee refers to matching letters among comparable sequences. A fraction of genes with an identified counterpart instead asks how many genes in a chosen set have a recognizable relative. And the yeast experiment asks whether a specific human gene can replace a yeast gene under particular laboratory conditions. To interpret any headline percentage, first ask what was counted, what the denominator was and what the researchers left out. [Nature · Comparing the gorilla, human and chimpanzee genomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/) [Source · nature.com](https://www.nature.com/articles/nature04072) [Source · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/25999509/)",
       "[Human and ape genome comparison](/articles/humans-apes-dna-similarity-chimpanzees-evolution/)."
     ],
     "references": [
@@ -82,7 +82,7 @@ export const triadNov15Articles: Article[] = [
         "url": "https://pubmed.ncbi.nlm.nih.gov/25999509/"
       },
       {
-        "name": "Source · pmc.ncbi.nlm.nih.gov",
+        "name": "Nature · Comparing the gorilla, human and chimpanzee genomes",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/"
       },
       {
@@ -115,7 +115,7 @@ export const triadNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -142,9 +142,9 @@ export const triadNov15Articles: Article[] = [
       "Rabat’s World Heritage listing includes the Kasbah of the Oudayas and recognizes the city’s different layers. The surviving urban fabric gives the story an anchor on land. Its significance reaches beyond the adventures of ship captains to the consequences of exile, negotiation and rivalry in a port shared by communities on both banks. [UNESCO: Rabat](https://whc.unesco.org/en/list/1401/)",
       "[Ibn Battuta’s travels](/articles/ibn-battuta-moroccan-traveler-three-continents-rihla/).",
       "## A letter from Salé to Charles I",
-      "Britain’s National Archives preserves a document dated 17 May 1627 under catalogue reference SP 102/2. It purports to come from an Andalusi Morisco and offers service to England’s Charles I. The letter refers to peace with the Andalusian inhabitants of the fortress. English agent John Harrison sent it home while trying to extend English influence. Read together, the transcription and translation show how different parties found different uses for the same agreement. The letter records what a correspondent wanted a king to hear, while the archive explains why Harrison thought it worth sending. [Source · nationalarchives.gov.uk](https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-corsair-state-of-rabat-sal%25C3%25A9/)",
+      "Britain’s National Archives preserves a document dated 17 May 1627 under catalogue reference SP 102/2. It purports to come from an Andalusi Morisco and offers service to England’s Charles I. The letter refers to peace with the Andalusian inhabitants of the fortress. English agent John Harrison sent it home while trying to extend English influence. Read together, the transcription and translation show how different parties found different uses for the same agreement. The letter records what a correspondent wanted a king to hear, while the archive explains why Harrison thought it worth sending. [UK National Archives · Maritime history of Rabat and Salé](https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-corsair-state-of-rabat-sal%25C3%25A9/)",
       "## Shipping and diplomacy met at the port",
-      "The archive also describes an English captain’s encounter in 1631 with a Rabat vessel off southern Portugal whose crew included Moriscos and European renegades. Corsairing depended on such mixed networks. An account from a merchant or captain reveals who was aboard a particular ship. It cannot establish the composition of the fleet as a whole. [Source · nationalarchives.gov.uk](https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-corsair-state-of-rabat-sal%25C3%25A9/)",
+      "The archive also describes an English captain’s encounter in 1631 with a Rabat vessel off southern Portugal whose crew included Moriscos and European renegades. Corsairing depended on such mixed networks. An account from a merchant or captain reveals who was aboard a particular ship. It cannot establish the composition of the fleet as a whole. [UK National Archives · Maritime history of Rabat and Salé](https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-corsair-state-of-rabat-sal%25C3%25A9/)",
       "## One river mouth, several centres of power",
       "A map clarifies the naming problem. Modern Salé stands on the northern bank of the Bou Regreg; the Kasbah of the Udayas and the historic core of Rabat are on the southern bank. European records use names such as New Salé for settlements on the Rabat side. Reading those names as though they were modern municipal boundaries can put an episode on the wrong bank. [Source · ICOMOS: Salé heritage guide](https://openarchive.icomos.org/1384/1/25112012_sale_guide.pdf) [Source · The National Archives: Rabat–Salé](https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-corsair-state-of-rabat-sal%C3%A9/) [Source · UNESCO: Rabat](https://whc.unesco.org/en/list/1401/)",
       "### The archive reveals both sides of the ransom economy",
@@ -174,7 +174,7 @@ export const triadNov15Articles: Article[] = [
         "url": "https://whc.unesco.org/en/list/1401/"
       },
       {
-        "name": "Source · nationalarchives.gov.uk",
+        "name": "UK National Archives · Maritime history of Rabat and Salé",
         "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/the-corsair-state-of-rabat-sal%25C3%25A9/"
       }
     ],

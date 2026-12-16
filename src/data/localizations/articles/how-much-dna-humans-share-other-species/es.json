@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-15",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/human-dna-shared-ancestry-species-illustration.jpg",
     "alt": "Ilustración de un ser humano y otros animales alrededor de una doble hélice de ADN",
@@ -146,7 +146,7 @@
     },
     {
       "type": "paragraph",
-      "text": "En la mayor parte del genoma, humanos y chimpancés son los parientes más cercanos entre las tres especies comparadas. Pero en alrededor del 30 % del genoma, el gorila se parece más a uno de ellos que estos entre sí. Algunas variantes ya existían antes de separarse las poblaciones ancestrales y pasaron a sus descendientes en combinaciones distintas. Esta clasificación incompleta de linajes explica por qué un fragmento puede dibujar un árbol distinto del de las especies. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/)"
+      "text": "En la mayor parte del genoma, humanos y chimpancés son los parientes más cercanos entre las tres especies comparadas. Pero en alrededor del 30 % del genoma, el gorila se parece más a uno de ellos que estos entre sí. Algunas variantes ya existían antes de separarse las poblaciones ancestrales y pasaron a sus descendientes en combinaciones distintas. Esta clasificación incompleta de linajes explica por qué un fragmento puede dibujar un árbol distinto del de las especies. [Nature · Comparación de los genomas del gorila, el ser humano y el chimpancé](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/)"
     },
     {
       "type": "heading",
@@ -154,7 +154,7 @@
     },
     {
       "type": "paragraph",
-      "text": "El 98,8 % aproximado entre humanos y chimpancés se refiere a letras idénticas entre secuencias comparables. La fracción de genes con un homólogo cuenta cuántos genes de un conjunto tienen un pariente reconocible. Y el experimento con levaduras evalúa si un gen humano puede sustituir a otro en condiciones concretas. Para interpretar cualquier porcentaje hay que preguntar qué se contó, cuál fue el denominador y qué se excluyó. [Fuente · pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/) [Fuente · nature.com](https://www.nature.com/articles/nature04072) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/25999509/)"
+      "text": "El 98,8 % aproximado entre humanos y chimpancés se refiere a letras idénticas entre secuencias comparables. La fracción de genes con un homólogo cuenta cuántos genes de un conjunto tienen un pariente reconocible. Y el experimento con levaduras evalúa si un gen humano puede sustituir a otro en condiciones concretas. Para interpretar cualquier porcentaje hay que preguntar qué se contó, cuál fue el denominador y qué se excluyó. [Nature · Comparación de los genomas del gorila, el ser humano y el chimpancé](https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/) [Fuente · nature.com](https://www.nature.com/articles/nature04072) [Fuente · pubmed.ncbi.nlm.nih.gov](https://pubmed.ncbi.nlm.nih.gov/25999509/)"
     },
     {
       "type": "paragraph",
@@ -191,7 +191,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/25999509/"
     },
     {
-      "label": "Fuente · pmc.ncbi.nlm.nih.gov",
+      "label": "Nature · Comparación de los genomas del gorila, el ser humano y el chimpancé",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3303130/"
     },
     {

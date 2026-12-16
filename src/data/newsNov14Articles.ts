@@ -45,12 +45,15 @@ export const newsNov14Articles: Article[] = [
       "## What the fine measures",
       "The €805 million sanction amounted to approximately 0.47% of Meta’s global turnover, according to the regulator. Its estimate of about 20 million Android users in Italy describes the scale it considered. It cannot establish which personal files were read or how many individuals’ files were accessed. The underlying finding concerned the way the app asked users for permission and used that access for a distinct feature. [Source · garanteprivacy.it](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10321080)",
       "## Meta’s response and the scope of the decision",
-      "Italian news agency ANSA reported that Meta was preparing an appeal. An appeal is a procedural step distinct from the authority’s published findings. The Garante’s announcement sets out the deadlines for changing the in-app feature. It also reserves scrutiny of a later cloud-based feature. Those are separate questions about the design and processing of two features, and the regulator’s ruling on one does not determine the result of any inquiry into the other. [Source · ansa.it](https://www.ansa.it/sito/notizie/politica/2026/11/14/garante-805-milioni-di-multa-a-meta-per-luso-di-foto-su-fb-senza-consenso_c28909e5-4d3b-4ec6-9d7c-e23ea349b64d.html) [Source · garanteprivacy.it](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10321080)",
+      "Italian news agency ANSA reported that Meta was preparing an appeal. An appeal is a procedural step distinct from the authority’s published findings. The Garante’s announcement sets out the deadlines for changing the in-app feature. It also reserves scrutiny of a later cloud-based feature. Those are separate questions about the design and processing of two features, and the regulator’s ruling on one does not determine the result of any inquiry into the other. [ANSA · Meta prepares an appeal against the fine](https://www.ansa.it/sito/notizie/politica/2026/11/14/garante-805-milioni-di-multa-a-meta-per-luso-di-foto-su-fb-senza-consenso_c28909e5-4d3b-4ec6-9d7c-e23ea349b64d.html) [Source · garanteprivacy.it](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10321080)",
       "## Related coverage",
       "[Meta’s corporate history](/articles/mark-zuckerberg-facebook-meta-story/)"
     ],
     "references": [
-      {"name":"Garante decision of November 13","url":"https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455"},
+      {
+        "name": "Garante decision of November 13",
+        "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10321455"
+      },
       {
         "name": "Reuters",
         "url": "https://www.investing.com/news/stock-market-news/italy-fines-meta-887-million-over-android-users-data-access-5027329"
@@ -64,7 +67,7 @@ export const newsNov14Articles: Article[] = [
         "url": "https://it.euronews.com/2026/11/14/meta-multata-per-805-milioni-facebook-accede-alle-foto-degli-smartphone-senza-consenso"
       },
       {
-        "name": "Source · ansa.it",
+        "name": "ANSA · Meta prepares an appeal against the fine",
         "url": "https://www.ansa.it/sito/notizie/politica/2026/11/14/garante-805-milioni-di-multa-a-meta-per-luso-di-foto-su-fb-senza-consenso_c28909e5-4d3b-4ec6-9d7c-e23ea349b64d.html"
       },
       {
@@ -126,11 +129,11 @@ export const newsNov14Articles: Article[] = [
       "## Related coverage",
       "[What the three presidents announced in Shenzhen](/articles/trump-xi-putin-shenzhen-three-way-summit-2026/)",
       "## Where the proposed talks stand on November 15",
-      "On November 15, AP reported that Trump planned to travel to Shenzhen after visiting the Philippines. Trade featured on the itinerary alongside the proposed trilateral meeting. [Source · apnews.com](https://apnews.com/article/30ac0f6937301f36904808f278b79b1e)",
+      "On November 15, AP reported that Trump planned to travel to Shenzhen after visiting the Philippines. Trade featured on the itinerary alongside the proposed trilateral meeting. [AP · Trump’s planned trip to Shenzhen](https://apnews.com/article/30ac0f6937301f36904808f278b79b1e)",
       "## What belongs to APEC’s agenda",
       "APEC describes itself as an economic forum. Its agenda includes trade and investment cooperation. Talks between three visiting or host leaders can take place alongside that agenda without turning decisions on nuclear policy into APEC decisions. [Source · apec.org](https://www.apec.org/press/blogs/2026/apec-economic-leaders-week-2026-why-it-matters)",
       "## What would count as progress on nuclear diplomacy?",
-      "A meeting can produce several outcomes that look very different once the leaders leave the room. A pledge to keep talking leaves concrete questions for later. A decision to name negotiators or set a date would create a process. A binding agreement would require specific terms, including which weapons it covers and how each side could verify compliance. The reports about Shenzhen described potential talks, with no published arrangement of that kind. [Source · Associated Press](https://apnews.com/article/trump-xi-putin-summit-china-5fe92253ef38100bae913834a9b74d72) [Source · apnews.com](https://apnews.com/article/30ac0f6937301f36904808f278b79b1e)",
+      "A meeting can produce several outcomes that look very different once the leaders leave the room. A pledge to keep talking leaves concrete questions for later. A decision to name negotiators or set a date would create a process. A binding agreement would require specific terms, including which weapons it covers and how each side could verify compliance. The reports about Shenzhen described potential talks, with no published arrangement of that kind. [Source · Associated Press](https://apnews.com/article/trump-xi-putin-summit-china-5fe92253ef38100bae913834a9b74d72) [AP · Trump’s planned trip to Shenzhen](https://apnews.com/article/30ac0f6937301f36904808f278b79b1e)",
       "### Why a side meeting is different from an APEC decision",
       "The host sets the schedule for the economic forum, but individual governments decide whom to meet on the sidelines. A joint statement from the three governments would carry a different significance from a closing declaration about regional trade. To establish what actually happened, readers would need to compare the participants’ readouts and look for shared wording, particularly on any agreed next step. [Source · APEC Secretariat](https://www.apec.org/press/blogs/2026/apec-economic-leaders-week-2026-why-it-matters)",
       "### The gap left by New START",
@@ -139,7 +142,10 @@ export const newsNov14Articles: Article[] = [
       "[The Türkiye–Qatar defence agreement](/articles/turkiye-qatar-mutual-defence-agreement-istanbul/) offers a separate example of what a public signing can establish and what remains for implementation."
     ],
     "references": [
-      {"name":"November 19 joint declaration","url":"https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html"},
+      {
+        "name": "November 19 joint declaration",
+        "url": "https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html"
+      },
       {
         "name": "Associated Press",
         "url": "https://apnews.com/article/trump-xi-putin-summit-china-5fe92253ef38100bae913834a9b74d72"
@@ -157,7 +163,7 @@ export const newsNov14Articles: Article[] = [
         "url": "https://www.apec.org/press/blogs/2026/apec-economic-leaders-week-2026-why-it-matters"
       },
       {
-        "name": "Source · apnews.com",
+        "name": "AP · Trump’s planned trip to Shenzhen",
         "url": "https://apnews.com/article/30ac0f6937301f36904808f278b79b1e"
       },
       {

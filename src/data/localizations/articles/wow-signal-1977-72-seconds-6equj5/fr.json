@@ -25,7 +25,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-15",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/wow-signal-6equj5-radio-telescope-illustration.jpg",
     "alt": "Illustration d’une antenne radio et d’une reconstitution du relevé 6EQUJ5",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Robert Gray et Kevin Marvel ont utilisé le Very Large Array pour chercher une source faible mais permanente dans la zone. Ils n’ont trouvé aucun équivalent convaincant. Depuis la Tasmanie, Gray et Simon Ellingsen ont ensuite observé pendant près de 14 heures d’affilée sur plusieurs journées. Leur résultat limite l’hypothèse d’un signal périodique suffisamment puissant dans la bande étudiée. Un événement plus faible, rare ou irrégulier aurait pu leur échapper. Les deux recherches réduisent le champ des hypothèses sans identifier la source. [Source · doi.org](https://doi.org/10.1086/318272) [Source · bigear.org](https://www.bigear.org/Gray-Ellingsen.pdf)"
+      "text": "Robert Gray et Kevin Marvel ont utilisé le Very Large Array pour chercher une source faible mais permanente dans la zone. Ils n’ont trouvé aucun équivalent convaincant. Depuis la Tasmanie, Gray et Simon Ellingsen ont ensuite observé pendant près de 14 heures d’affilée sur plusieurs journées. Leur résultat limite l’hypothèse d’un signal périodique suffisamment puissant dans la bande étudiée. Un événement plus faible, rare ou irrégulier aurait pu leur échapper. Les deux recherches réduisent le champ des hypothèses sans identifier la source. [Gray et Marvel · Recherche du signal Wow! avec le VLA](https://doi.org/10.1086/318272) [Gray et Ellingsen · Recherche d’un signal récurrent en Tasmanie](https://www.bigear.org/Gray-Ellingsen.pdf)"
     },
     {
       "type": "paragraph",
@@ -144,11 +144,11 @@
       "url": "https://academic.oup.com/mnras/article/515/1/1122/6631556"
     },
     {
-      "label": "Source · doi.org",
+      "label": "Gray et Marvel · Recherche du signal Wow! avec le VLA",
       "url": "https://doi.org/10.1086/318272"
     },
     {
-      "label": "Source · bigear.org",
+      "label": "Gray et Ellingsen · Recherche d’un signal récurrent en Tasmanie",
       "url": "https://www.bigear.org/Gray-Ellingsen.pdf"
     },
     {

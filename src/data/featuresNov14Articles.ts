@@ -39,11 +39,11 @@ export const featuresNov14Articles: Article[] = [
       "## From Wydad to Al Hilal",
       "Bounou came through Wydad Casablanca, joined Atlético Madrid’s reserve side and went on loan to Real Zaragoza. Girona came next, followed by Sevilla, where he won two Europa Leagues and the 2021–22 Zamora Trophy. He joined Al Hilal in 2023. Read more in [PRESDA’s club career profile](/articles/yassine-bounou-africas-safest-hands/). [FIFA career profile](https://www.fifa.com/en/tournaments/mens/club-world-cup/usa-2025/articles/yassine-bounou-interview?searchOverlay=1)",
       "## Two penalty saves with different stakes",
-      "African Football reported that Bounou stopped Youssef Omar’s penalty in the 45th minute in Casablanca with Morocco leading Niger 2–1. It protected the lead before half-time in a game Morocco won 5–1. The save was part of the match itself, which matters when comparing it with his best-known shootout. [Source · african.football](https://african.football/morocco-goalkeeper-yassine-bounou-marks-100th-cap-in-5-1-win-over-niger/)",
+      "African Football reported that Bounou stopped Youssef Omar’s penalty in the 45th minute in Casablanca with Morocco leading Niger 2–1. It protected the lead before half-time in a game Morocco won 5–1. The save was part of the match itself, which matters when comparing it with his best-known shootout. [African Football · Bounou’s 100th cap against Niger](https://african.football/morocco-goalkeeper-yassine-bounou-marks-100th-cap-in-5-1-win-over-niger/)",
       "## Revisit the night Morocco beat Spain",
       "FIFA’s account of the 2022 round of 16 records saves from Carlos Soler and Sergio Busquets after Pablo Sarabia hit the post. Achraf Hakimi converted the clinching kick. The match itself had ended level without goals. FIFA separately credits Bounou with four clean sheets at that World Cup, so the shootout heroics tell only part of his tournament story. [Source · fifa.com](https://www.fifa.com/en/articles/the-best-fifa-mens-goalkeeper-shortlist-nominees-alisson-bounou-courtois-ederson-martinez) [Source · fifa.com](https://www.fifa.com/es/articles/marruecos-dio-el-golpe-y-elimino-a-espana-por-penales-copa-mundial-qatar-2022)",
       "## What a goalkeeper’s numbers actually measure",
-      "A cap marks an appearance for the national team. It says nothing by itself about how much of a match a player played or whether he kept a clean sheet. Morocco conceded once against Niger, even though Bounou stopped a penalty. The scoreline and the save therefore describe two distinct aspects of his 100th appearance. [Source · Match sheet](https://www.live-result.com/football/matches/match1815008_Morocco-Niger-live-online) [Source · african.football](https://african.football/morocco-goalkeeper-yassine-bounou-marks-100th-cap-in-5-1-win-over-niger/)",
+      "A cap marks an appearance for the national team. It says nothing by itself about how much of a match a player played or whether he kept a clean sheet. Morocco conceded once against Niger, even though Bounou stopped a penalty. The scoreline and the save therefore describe two distinct aspects of his 100th appearance. [Source · Match sheet](https://www.live-result.com/football/matches/match1815008_Morocco-Niger-live-online) [African Football · Bounou’s 100th cap against Niger](https://african.football/morocco-goalkeeper-yassine-bounou-marks-100th-cap-in-5-1-win-over-niger/)",
       "### Three different measures of the same career",
       "FIFA credits Bounou with four clean sheets at the 2022 World Cup. The round of 16 match against Spain accounts for one of them because it finished 0–0 after extra time. The two kicks he saved in the shootout decided who advanced, but shootout kicks are recorded separately from goals and penalty saves during play. That distinction helps explain why two compilations can describe his achievements very differently. [Source · fifa.com](https://www.fifa.com/en/articles/the-best-fifa-mens-goalkeeper-shortlist-nominees-alisson-bounou-courtois-ederson-martinez) [Source · fifa.com](https://www.fifa.com/es/articles/marruecos-dio-el-golpe-y-elimino-a-espana-por-penales-copa-mundial-qatar-2022)",
       "[[UPGRADE_454]]",
@@ -67,7 +67,7 @@ export const featuresNov14Articles: Article[] = [
         "url": "https://www.fifa.com/en/tournaments/mens/club-world-cup/usa-2025/articles/yassine-bounou-interview?searchOverlay=1"
       },
       {
-        "name": "Source · african.football",
+        "name": "African Football · Bounou’s 100th cap against Niger",
         "url": "https://african.football/morocco-goalkeeper-yassine-bounou-marks-100th-cap-in-5-1-win-over-niger/"
       },
       {
@@ -104,7 +104,7 @@ export const featuresNov14Articles: Article[] = [
     "category": "Science",
     "schemaType": "NewsArticle",
     "date": "2026-11-14",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -140,7 +140,7 @@ export const featuresNov14Articles: Article[] = [
       "## What Dawkins actually asks about the animals",
       "Yale’s description gives a sense of the book’s scale: it moves from the shape of a rhinoceros horn to the bright colors of hummingbirds, and from the movement of fish to similarities between horses and lizards. A reader can ask whether an observed feature is best explained by inheritance from a common ancestor, by how an animal functions today, or by a combination of historical and functional evidence. [Source · yalebooks.yale.edu](https://yalebooks.yale.edu/book/9780300303797/42-tales-from-life/)",
       "## See Haeckel’s work in its original setting",
-      "The Biodiversity Heritage Library has digitized the 1904 volume of Kunstformen der Natur. Looking through the plates shows the visual tradition that a contemporary bestiary can draw on. An illustrated plate records both an organism’s form and an artist’s decisions about how to arrange it. [Source · biodiversitylibrary.org](https://www.biodiversitylibrary.org/item/164275?t=87040) [How DNA comparisons reveal shared ancestry](/articles/how-much-dna-humans-share-other-species/)."
+      "The Biodiversity Heritage Library has digitized the 1904 volume of Kunstformen der Natur. Looking through the plates shows the visual tradition that a contemporary bestiary can draw on. An illustrated plate records both an organism’s form and an artist’s decisions about how to arrange it. [Biodiversity Heritage Library · Haeckel’s natural history plates](https://www.biodiversitylibrary.org/item/164275?t=87040) [How DNA comparisons reveal shared ancestry](/articles/how-much-dna-humans-share-other-species/)."
     ],
     "references": [
       {
@@ -156,7 +156,7 @@ export const featuresNov14Articles: Article[] = [
         "url": "https://www.oup.com.au/books/general-interest/biological-sciences/9780198788607"
       },
       {
-        "name": "Source · biodiversitylibrary.org",
+        "name": "Biodiversity Heritage Library · Haeckel’s natural history plates",
         "url": "https://www.biodiversitylibrary.org/item/164275?t=87040"
       },
       {

@@ -10,7 +10,7 @@ export const worldHistoryNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -44,9 +44,9 @@ export const worldHistoryNov15Articles: Article[] = [
       "UNESCO inscribed four archaeological sites in 2014: Finca 6, Batambal, El Silencio and Grijalba-2. The designation covers pre-Columbian settlements and their relationships to the spheres. Finca 6 is especially valuable because alignments survive where people originally placed the stones. Their precise meanings remain open to study. [UNESCO World Heritage Centre](https://whc.unesco.org/en/list/1453/)",
       "[Diquís chiefdoms](/articles/diquis-culture-costa-rica-chiefdoms-stone-spheres/).",
       "## The plantation records and the archaeological record",
-      "Banana development exposed spheres in the late 1930s. Later fieldwork by Doris Stone and Samuel Lothrop recorded features across several plantation plots. The National Museum’s study lists Fincas 1, 2, 4, 5, 6 and 7 among the areas with surface or buried structures. These records help archaeologists distinguish modern encounters with the stones from the ancient history of the settlements. [Source · diquis.go.cr](https://diquis.go.cr/en/linea-de-tiempo.html) [Source · museocostarica.go.cr](https://www.museocostarica.go.cr/wp-content/uploads/Investigaciones/Arqueolog%C3%ADa/Diquis/Articulos-descarga/asentamientos-precolombinos-con-esferas-2015.pdf)",
+      "Banana development exposed spheres in the late 1930s. Later fieldwork by Doris Stone and Samuel Lothrop recorded features across several plantation plots. The National Museum’s study lists Fincas 1, 2, 4, 5, 6 and 7 among the areas with surface or buried structures. These records help archaeologists distinguish modern encounters with the stones from the ancient history of the settlements. [Source · diquis.go.cr](https://diquis.go.cr/en/linea-de-tiempo.html) [National Museum of Costa Rica · Pre-Columbian settlements with stone spheres](https://www.museocostarica.go.cr/wp-content/uploads/Investigaciones/Arqueolog%C3%ADa/Diquis/Articulos-descarga/asentamientos-precolombinos-con-esferas-2015.pdf)",
       "## Why a findspot is as important as a sphere",
-      "An isolated sphere can still be measured and its stone studied. Its setting answers different questions. An undisturbed placement near a platform or in a row lets researchers compare architecture, orientation and the way people moved through a settlement. Once a sphere is removed, later researchers need a map, photograph or field record to reconstruct those relationships. Speculation about what might have been inside cannot recover that lost evidence. [Source · museocostarica.go.cr](https://www.museocostarica.go.cr/wp-content/uploads/Investigaciones/Arqueolog%C3%ADa/Diquis/Articulos-descarga/asentamientos-precolombinos-con-esferas-2015.pdf) [Explore the settlements behind the stone spheres](/articles/diquis-culture-costa-rica-chiefdoms-stone-spheres/)."
+      "An isolated sphere can still be measured and its stone studied. Its setting answers different questions. An undisturbed placement near a platform or in a row lets researchers compare architecture, orientation and the way people moved through a settlement. Once a sphere is removed, later researchers need a map, photograph or field record to reconstruct those relationships. Speculation about what might have been inside cannot recover that lost evidence. [National Museum of Costa Rica · Pre-Columbian settlements with stone spheres](https://www.museocostarica.go.cr/wp-content/uploads/Investigaciones/Arqueolog%C3%ADa/Diquis/Articulos-descarga/asentamientos-precolombinos-con-esferas-2015.pdf) [Explore the settlements behind the stone spheres](/articles/diquis-culture-costa-rica-chiefdoms-stone-spheres/)."
     ],
     "references": [
       {
@@ -66,7 +66,7 @@ export const worldHistoryNov15Articles: Article[] = [
         "url": "https://whc.unesco.org/en/list/1453/"
       },
       {
-        "name": "Source · museocostarica.go.cr",
+        "name": "National Museum of Costa Rica · Pre-Columbian settlements with stone spheres",
         "url": "https://www.museocostarica.go.cr/wp-content/uploads/Investigaciones/Arqueolog%C3%ADa/Diquis/Articulos-descarga/asentamientos-precolombinos-con-esferas-2015.pdf"
       },
       {
@@ -103,7 +103,7 @@ export const worldHistoryNov15Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -139,7 +139,7 @@ export const worldHistoryNov15Articles: Article[] = [
       "## What later telescopes could rule out",
       "### What a second detection would need to establish",
       "Repeatability alone would be a start. Two observatories could check whether the same signal arrived at the time and from the sky position expected for an astronomical source. High-resolution measurements could test whether the frequency shifted in a way consistent with relative motion. Researchers would still need to check local and satellite interference. Contrast the 1977 case with [Voyager’s Golden Record](/articles/voyager-golden-record-message-humanity-space/), whose designers, message and physical medium are documented. No equivalent identifying evidence exists for the Wow! signal. [UPR Arecibo](https://phl.upr.edu/wow/data) [Gray and Ellingsen](https://www.bigear.org/Gray-Ellingsen.pdf)",
-      "Robert Gray and Kevin Marvel used the Very Large Array to look for a faint, persistent source in the candidate area. They found no convincing counterpart. Gray and Simon Ellingsen then observed from Tasmania for nearly 14 continuous hours on multiple days. Their null result constrains regularly repeating signals bright enough for that instrument and within its observing band. A weaker, rarer or nonperiodic event could still evade those observations. The two searches tested different ideas, so their failures narrow the possibilities without identifying what Big Ear saw. [Source · doi.org](https://doi.org/10.1086/318272) [Source · bigear.org](https://www.bigear.org/Gray-Ellingsen.pdf)",
+      "Robert Gray and Kevin Marvel used the Very Large Array to look for a faint, persistent source in the candidate area. They found no convincing counterpart. Gray and Simon Ellingsen then observed from Tasmania for nearly 14 continuous hours on multiple days. Their null result constrains regularly repeating signals bright enough for that instrument and within its observing band. A weaker, rarer or nonperiodic event could still evade those observations. The two searches tested different ideas, so their failures narrow the possibilities without identifying what Big Ear saw. [Gray and Marvel · VLA search for the Wow! signal](https://doi.org/10.1086/318272) [Gray and Ellingsen · Search for a repeating signal in Tasmania](https://www.bigear.org/Gray-Ellingsen.pdf)",
       "[Voyager’s Golden Record](/articles/voyager-golden-record-message-humanity-space/)."
     ],
     "references": [
@@ -160,11 +160,11 @@ export const worldHistoryNov15Articles: Article[] = [
         "url": "https://academic.oup.com/mnras/article/515/1/1122/6631556"
       },
       {
-        "name": "Source · doi.org",
+        "name": "Gray and Marvel · VLA search for the Wow! signal",
         "url": "https://doi.org/10.1086/318272"
       },
       {
-        "name": "Source · bigear.org",
+        "name": "Gray and Ellingsen · Search for a repeating signal in Tasmania",
         "url": "https://www.bigear.org/Gray-Ellingsen.pdf"
       },
       {
@@ -197,7 +197,7 @@ export const worldHistoryNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -234,7 +234,7 @@ export const worldHistoryNov15Articles: Article[] = [
       "## Four sites, four kinds of evidence",
       "Finca 6 preserves rows of spheres in their original setting, a rare way to examine how people arranged monuments beside earthen structures. At Batambal, the settlement’s visibility from a distance distinguishes it from the other sites. El Silencio preserves the largest known sphere, while Grijalba-2 stands out for its use of limestone and has been interpreted as a subordinate center. Together these contrasts give researchers more to work with than isolated objects in a museum: they can compare each settlement’s place in the landscape, its building material and the relationship between spheres and structures. [Source · whc.unesco.org](https://whc.unesco.org/en/list/1453/)",
       "## Explore the settlement landscape",
-      "The official World Heritage maps show the four separate properties and their buffer zones. Costa Rica’s National Museum offers aerial photographs and a 360-degree tour that puts the sites beside modern fields, waterways and communities. The maps are particularly helpful for seeing why the inscription protects a group of places with distinct archaeological evidence. [Source · whc.unesco.org](https://whc.unesco.org/en/list/1453/maps/) [Source · museocostarica.go.cr](https://www.museocostarica.go.cr/nuestro-trabajo/investigaciones/arqueologia/diquis/)",
+      "The official World Heritage maps show the four separate properties and their buffer zones. Costa Rica’s National Museum offers aerial photographs and a 360-degree tour that puts the sites beside modern fields, waterways and communities. The maps are particularly helpful for seeing why the inscription protects a group of places with distinct archaeological evidence. [UNESCO · Maps of the Diquís settlements and buffer zones](https://whc.unesco.org/en/list/1453/maps/) [National Museum of Costa Rica · Archaeological research in the Diquís](https://www.museocostarica.go.cr/nuestro-trabajo/investigaciones/arqueologia/diquis/)",
       "[Las Bolas and the gold rumor](/articles/las-bolas-costa-rica-stone-spheres-gold-rumor/). [Compare Diquís with other World Heritage sites](/articles/unesco-world-heritage-archaeological-sites/)."
     ],
     "references": [
@@ -255,11 +255,11 @@ export const worldHistoryNov15Articles: Article[] = [
         "url": "https://www.metmuseum.org/it/perspectives/stone-sphere-costa-rica"
       },
       {
-        "name": "Source · whc.unesco.org",
+        "name": "UNESCO · Maps of the Diquís settlements and buffer zones",
         "url": "https://whc.unesco.org/en/list/1453/maps/"
       },
       {
-        "name": "Source · museocostarica.go.cr",
+        "name": "National Museum of Costa Rica · Archaeological research in the Diquís",
         "url": "https://www.museocostarica.go.cr/nuestro-trabajo/investigaciones/arqueologia/diquis/"
       }
     ],
@@ -415,7 +415,7 @@ export const worldHistoryNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -456,9 +456,9 @@ export const worldHistoryNov15Articles: Article[] = [
       "A surviving Babylonian tablet known as Plimpton 322 records numbers in base 60. It is a tangible example of an invention less visible than a ziggurat: a notation in which the place of a sign changes its value. Such tablets preserve the work of mathematical scribes alongside the monuments associated with kings. [Smithsonian: Babylonian mathematics](https://www.si.edu/object/nmah_690811)",
       "[The Sumerian cities](/articles/sumerians-first-cities-cuneiform-civilization/).",
       "## Read one clay tablet before reading an empire",
-      "A tablet catalogued by the Metropolitan Museum of Art records malt and barley groats. Its survival offers a view of writing before it became a vehicle for the stories and laws most often associated with Mesopotamia. Someone needed to track goods. Clay let the record outlast the transaction. The museum dates the earliest economic tablets to around 3300 BCE and describes their use of pictures and numbers. Within the first half of the third millennium BCE, the script could represent spoken Sumerian closely enough to record poetry. [Source · metmuseum.org](https://www.metmuseum.org/art/collection/search/327385)",
+      "A tablet catalogued by the Metropolitan Museum of Art records malt and barley groats. Its survival offers a view of writing before it became a vehicle for the stories and laws most often associated with Mesopotamia. Someone needed to track goods. Clay let the record outlast the transaction. The museum dates the earliest economic tablets to around 3300 BCE and describes their use of pictures and numbers. Within the first half of the third millennium BCE, the script could represent spoken Sumerian closely enough to record poetry. [The Met · Tablet recording malt and barley groats](https://www.metmuseum.org/art/collection/search/327385)",
       "## What made Uruk a city",
-      "Around 3200 BCE Uruk stood out in southern Mesopotamia for its scale and its monumental mud-brick buildings. Some were decorated with mosaics formed from colored clay cones. The buildings and the tablets answer different questions. Architecture shows what people could organize and build together. Accounts and seal impressions reveal how institutions kept track of goods and transactions. [Source · metmuseum.org](https://www.metmuseum.org/art/collection/search/327385) [Source · metmuseum.org](https://www.metmuseum.org/es/essays/uruk-the-first-city) [Read about Baghdad under the later Abbasids](/articles/baghdad-1258-mongol-siege-fall-abbasids/)."
+      "Around 3200 BCE Uruk stood out in southern Mesopotamia for its scale and its monumental mud-brick buildings. Some were decorated with mosaics formed from colored clay cones. The buildings and the tablets answer different questions. Architecture shows what people could organize and build together. Accounts and seal impressions reveal how institutions kept track of goods and transactions. [The Met · Tablet recording malt and barley groats](https://www.metmuseum.org/art/collection/search/327385) [Source · metmuseum.org](https://www.metmuseum.org/es/essays/uruk-the-first-city) [Read about Baghdad under the later Abbasids](/articles/baghdad-1258-mongol-siege-fall-abbasids/)."
     ],
     "references": [
       {
@@ -486,7 +486,7 @@ export const worldHistoryNov15Articles: Article[] = [
         "url": "https://www.si.edu/object/nmah_690811"
       },
       {
-        "name": "Source · metmuseum.org",
+        "name": "The Met · Tablet recording malt and barley groats",
         "url": "https://www.metmuseum.org/art/collection/search/327385"
       },
       {

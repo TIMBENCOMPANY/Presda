@@ -85,7 +85,7 @@ export const featuresNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "NewsArticle",
     "date": "2026-11-15",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -119,9 +119,9 @@ export const featuresNov15Articles: Article[] = [
       "The largest sign frames the ledge and resembles a star-decorated canopy in related imagery. Fire marks support the idea of burning in the shelter. Incense and the commemoration of warriors fit the comparisons, while cremation remains a possibility proposed by the authors. The ledge and soot do not establish what was burned. [Antiquity study](https://www.cambridge.org/core/journals/antiquity/article/painted-teotihuacan-glyphs-of-cave-19-chalcatzingo-morelos-mexico/536A5E711BB8DFED14BE189F4F1B9259)",
       "The wider landscape helps explain why the position of the shelter matters. At Chalcatzingo, hills and rock faces had long been places for images with religious themes. The later glyphs show how a new writing tradition could mark terrain that already carried meaning. [Museo Nacional de Antropología](https://mna.inah.gob.mx/detalle_huella.php?pl=Chalcatzingo_Morelos)",
       "## How researchers recovered the outlines",
-      "The team measured and mapped the signs, photographed them and compared enhancements made from different color channels. Figure 4 lets readers compare those treatments. The enhanced colors help separate faint traces from the rock surface and should be read alongside the original views. Figure 5 shows the weathered mountain sign and the authors’ drawing. Its incomplete left side matters because the drawing includes a suggested reconstruction. [Source · doi.org](https://doi.org/10.15184/aqy.2026.10425)",
+      "The team measured and mapped the signs, photographed them and compared enhancements made from different color channels. Figure 4 lets readers compare those treatments. The enhanced colors help separate faint traces from the rock surface and should be read alongside the original views. Figure 5 shows the weathered mountain sign and the authors’ drawing. Its incomplete left side matters because the drawing includes a suggested reconstruction. [Antiquity · Painted glyphs in Cave 19 at Chalcatzingo](https://doi.org/10.15184/aqy.2026.10425)",
       "## What the objects in the paintings can tell us",
-      "Figure 6 sets the photograph alongside an enhanced image and a drawing. The authors identify a beaded necklace, cloth and a dart as signs associated with warrior attire. Figure 7 places the star-decorated frame above a shelf with signs of burning. Parallels in Teotihuacan art suggest a ceremonial setting, but the shelf preserves too little to decide between an incense burner and the cremation of a funerary bundle. The strongest evidence is for the signs and burning themselves. The reconstruction of a particular ceremony remains an interpretation. [Source · doi.org](https://doi.org/10.15184/aqy.2026.10425)",
+      "Figure 6 sets the photograph alongside an enhanced image and a drawing. The authors identify a beaded necklace, cloth and a dart as signs associated with warrior attire. Figure 7 places the star-decorated frame above a shelf with signs of burning. Parallels in Teotihuacan art suggest a ceremonial setting, but the shelf preserves too little to decide between an incense burner and the cremation of a funerary bundle. The strongest evidence is for the signs and burning themselves. The reconstruction of a particular ceremony remains an interpretation. [Antiquity · Painted glyphs in Cave 19 at Chalcatzingo](https://doi.org/10.15184/aqy.2026.10425)",
       "[Related coverage](/articles/nazca-civilization-peru-lines-cahuachi/)."
     ],
     "references": [
@@ -138,7 +138,7 @@ export const featuresNov15Articles: Article[] = [
         "url": "https://mna.inah.gob.mx/detalle_huella.php?pl=Chalcatzingo_Morelos"
       },
       {
-        "name": "Source · doi.org",
+        "name": "Antiquity · Painted glyphs in Cave 19 at Chalcatzingo",
         "url": "https://doi.org/10.15184/aqy.2026.10425"
       },
       {

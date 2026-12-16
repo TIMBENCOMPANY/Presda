@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-15",
-  "updatedAt": "2026-11-15",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/diquis-culture-stone-spheres-village-illustration.jpg",
     "alt": "Poblado imaginado del Diquís con esferas, una escultura y cerámica",
@@ -151,7 +151,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Los mapas oficiales del Patrimonio Mundial delimitan los cuatro sitios y sus zonas de amortiguamiento. El Museo Nacional de Costa Rica ofrece fotografías aéreas y una visita de 360 grados que sitúan los vestigios entre campos, cursos de agua y poblaciones actuales. Estos materiales ayudan a entender por qué la inscripción protege varios lugares con evidencias distintas. [Fuente · whc.unesco.org](https://whc.unesco.org/en/list/1453/maps/) [Fuente · museocostarica.go.cr](https://www.museocostarica.go.cr/nuestro-trabajo/investigaciones/arqueologia/diquis/)"
+      "text": "Los mapas oficiales del Patrimonio Mundial delimitan los cuatro sitios y sus zonas de amortiguamiento. El Museo Nacional de Costa Rica ofrece fotografías aéreas y una visita de 360 grados que sitúan los vestigios entre campos, cursos de agua y poblaciones actuales. Estos materiales ayudan a entender por qué la inscripción protege varios lugares con evidencias distintas. [UNESCO · Mapas de los asentamientos del Diquís y sus zonas de amortiguamiento](https://whc.unesco.org/en/list/1453/maps/) [Museo Nacional de Costa Rica · Investigaciones arqueológicas en el Diquís](https://www.museocostarica.go.cr/nuestro-trabajo/investigaciones/arqueologia/diquis/)"
     },
     {
       "type": "paragraph",
@@ -176,11 +176,11 @@
       "url": "https://www.metmuseum.org/it/perspectives/stone-sphere-costa-rica"
     },
     {
-      "label": "Fuente · whc.unesco.org",
+      "label": "UNESCO · Mapas de los asentamientos del Diquís y sus zonas de amortiguamiento",
       "url": "https://whc.unesco.org/en/list/1453/maps/"
     },
     {
-      "label": "Fuente · museocostarica.go.cr",
+      "label": "Museo Nacional de Costa Rica · Investigaciones arqueológicas en el Diquís",
       "url": "https://www.museocostarica.go.cr/nuestro-trabajo/investigaciones/arqueologia/diquis/"
     }
   ],
