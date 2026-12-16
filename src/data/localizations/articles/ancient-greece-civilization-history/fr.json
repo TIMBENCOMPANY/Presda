@@ -9,11 +9,11 @@
     "reviewedAt": "2026-09-27",
     "terminologyChecked": true
   },
-  "title": "GRÈCE ANTIQUE : LA CIVILISATION QUI A CHANGÉ NOTRE FAÇON DE PENSER",
+  "title": "La Grèce antique, de la politique athénienne à la vie quotidienne",
   "excerpt": "La Grèce antique a marqué la philosophie, les sciences, la politique, le théâtre, l’art et le langage de la démocratie. Son histoire comprend aussi guerre, esclavage, exclusion et empire.",
   "headlineHighlights": {
-    "red": "GRÈCE ANTIQUE",
-    "gold": "CHANGÉ NOTRE FAÇON DE PENSER"
+    "red": "Grèce antique",
+    "gold": "vie quotidienne"
   },
   "seoTitle": "Grèce antique : démocratie, philosophie et héritage",
   "description": "D’Athènes et Sparte à Alexandre le Grand : découvrez la Grèce antique, ses guerres, sa démocratie, ses philosophes, ses mythes et son héritage.",
@@ -30,7 +30,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-09",
-  "updatedAt": "2026-09-09",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/images/articles/ancient-greece-civilization-history.webp",
     "alt": "Philosophes, soldats, temples et Acropole de la Grèce antique dans une scène historique au style cinématographique"
@@ -835,7 +835,7 @@
   ],
   "sources": [
     {
-      "label": "British Museum : la Grèce antique",
+      "label": "British Museum, la Grèce antique",
       "url": "https://www.britishmuseum.org/learn/schools/ages-7-11/ancient-greece"
     },
     {

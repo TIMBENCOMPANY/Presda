@@ -9,7 +9,7 @@
     "reviewedAt": "2026-10-23",
     "terminologyChecked": true
   },
-  "title": "American Express supprime environ 3 500 postes malgré des bénéfices en hausse",
+  "title": "American Express prévoit de supprimer environ 3 500 postes, son bénéfice trimestriel progresse de 28 %",
   "seoTitle": "American Express : environ 3 500 postes supprimés",
   "description": "American Express réduit ses effectifs de 5 % malgré la hausse de ses profits au T3 2026. Chiffres arrondis, restructuration, IA et prévisions expliqués.",
   "excerpt": "American Express réduit ses effectifs de 5 % malgré la hausse de ses profits au T3 2026. Chiffres arrondis, restructuration, IA et prévisions expliqués.",
@@ -25,7 +25,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-23",
-  "updatedAt": "2026-10-23",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/news-oct23-late-amex-hero.png",
     "alt": "Illustration IA d'une entrée imaginaire de bureaux American Express"
@@ -33,7 +33,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "American Express réduit ses effectifs alors que ses clients continuent de dépenser et que ses bénéfices progressent. Le 23 octobre 2026, le groupe de paiement a dévoilé une restructuration touchant environ 5 % de son personnel mondial. Selon Dow Jones, l'entreprise évalue le nombre à quelque 3 500 postes. L'annonce concerne donc la manière dont une entreprise rentable souhaite fonctionner, plutôt qu'une réponse d'urgence à une perte trimestrielle. [Source: www.marketscreener.com (1)](https://www.marketscreener.com/news/american-express-to-cut-5-of-global-workforce-3rd-update-ce785cdfdd89f12d)"
+      "text": "Le 23 octobre 2026, American Express a annoncé son intention de réduire ses effectifs mondiaux d’environ 5 %. Selon Dow Jones, l’entreprise estimait à 3 500 le nombre de postes concernés. Ce chiffre décrit le projet annoncé et ne précise pas combien de personnes avaient déjà quitté l’entreprise. [Source: www.marketscreener.com (1)](https://www.marketscreener.com/news/american-express-to-cut-5-of-global-workforce-3rd-update-ce785cdfdd89f12d)"
     },
     {
       "type": "paragraph",
@@ -122,7 +122,7 @@
   ],
   "sources": [
     {
-      "label": "Référence en anglais · Dow Jones: company estimate",
+      "label": "Dow Jones, estimation des suppressions de postes",
       "url": "https://www.marketscreener.com/news/american-express-to-cut-5-of-global-workforce-3rd-update-ce785cdfdd89f12d"
     },
     {

@@ -2,20 +2,20 @@ import type { Article } from "@/data/articles";
 export const merkelFreedomArticle: Article = {
   "id": "196",
   "slug": "angela-merkel-freedom-memoir-million-copies",
-  "title": "Angela Merkel’s Memoir “Freedom” Surpasses 1 Million Copies Worldwide",
+  "title": "How Angela Merkel’s Memoir Passed One Million Sales by June 2025",
   "seoTitle": "Angela Merkel’s Freedom: 1 Million Copies and a Lasting Debate",
   "metaDescription": "Angela Merkel’s Freedom passed one million copies by June 2025. Explore its publishing success, contested political legacy and verified 2026 book appearances.",
   "excerpt": "Angela Merkel’s Freedom passed one million copies by June 2025. Explore its publishing success, contested political legacy and verified 2026 book appearances.",
   "category": "World",
   "schemaType": "Article",
   "date": "2026-10-05",
-  "lastUpdated": "2026-10-05",
+  "lastUpdated": "2026-12-16",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "6 min read",
   "headlineHighlights": {
-    "red": "Angela Merkel’s",
-    "gold": "1 Million Copies"
+    "red": "Angela Merkel",
+    "gold": "June 2025"
   },
   "coverImage": "/articles/angela-merkel-freedom-memoir.png",
   "coverAlt": "AI-generated editorial illustration of Angela Merkel beside a stylized red Freedom book, not an official cover or documentary photograph",
@@ -32,7 +32,7 @@ export const merkelFreedomArticle: Article = {
     "gandhi-mandela-mlk-power-of-resistance"
   ],
   "content": [
-    "Angela Merkel is meeting the public again with a book in her hands. Freedom has become both a publishing success and a place where readers can revisit a leader whose decisions still divide opinion. Kiepenheuer & Witsch had already reported more than one million copies sold worldwide, across all formats, in an announcement updated on June 27, 2025. That is a documented milestone, not a newly announced October 2026 sales total. [Kiepenheuer & Witsch: sales milestone, June 2025](https://www.kiwi-verlag.de/magazin/news/angela-merkel-und-beate-baumann-freiheit-gold-award-von-media-control)",
+    "By June 2025, readers worldwide had bought more than one million copies of Freedom, the memoir Angela Merkel wrote with Beate Baumann. Publisher Kiepenheuer & Witsch combined all formats in its announcement, updated on June 27, 2025. The figure sets a lower bound for sales by that date. It cannot tell us how many more copies readers bought in 2026. [Kiepenheuer & Witsch: sales milestone, June 2025](https://www.kiwi-verlag.de/magazin/news/angela-merkel-und-beate-baumann-freiheit-gold-award-von-media-control)",
     "## A MILLION COPIES, WITH THE NUMBERS IN CONTEXT",
     "The memoir was released on November 26, 2024. The publisher reports more than 100,000 copies sold on its first day in Germany and seven weeks at No. 1 on the SPIEGEL bestseller list. These figures measure different things: an opening-day market result, a chart run and a worldwide cumulative total. They should not be added together or described as one million German print copies. [Kiepenheuer & Witsch: sales milestone, June 2025](https://www.kiwi-verlag.de/magazin/news/angela-merkel-und-beate-baumann-freiheit-gold-award-von-media-control) [Kiepenheuer & Witsch: book and authors](https://www.kiwi-verlag.de/buch/angela-merkel-beate-baumann-freiheit-9783462005134)",
     "The figures establish substantial demand. They do not tell us whether every purchaser agrees with Merkel, finished the book or shares the same assessment of her years in office. Commercial success and political approval are different questions. This feature uses the publisher’s dated statement rather than projecting an unverified current total.",

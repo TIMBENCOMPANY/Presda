@@ -84,14 +84,14 @@ export const newsOct23LateArticles: Article[] = [
   {
     "id": "322",
     "slug": "american-express-3500-job-cuts-q3-2026-profits",
-    "title": "American Express to Cut About 3,500 Jobs Despite Surging Profits",
+    "title": "American Express Plans About 3,500 Job Cuts as Quarterly Profit Rises 28%",
     "seoTitle": "American Express: About 3,500 Job Cuts, Q3 Profits Rise",
     "metaDescription": "American Express plans a 5% workforce cut as Q3 2026 profits rise. Understand the rounded job counts, restructuring charge, AI strategy and earnings outlook.",
     "excerpt": "American Express plans a 5% workforce cut as Q3 2026 profits rise. Understand the rounded job counts, restructuring charge, AI strategy and earnings outlook.",
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-10-23",
-    "lastUpdated": "2026-10-23",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "6 min read",
@@ -99,7 +99,7 @@ export const newsOct23LateArticles: Article[] = [
     "coverAlt": "AI illustration of an imagined American Express corporate entrance",
     "headlineHighlights": {
       "red": "American Express",
-      "gold": "3,500 Jobs"
+      "gold": "3,500 Job Cuts"
     },
     "tags": [
       "American Express",
@@ -108,7 +108,7 @@ export const newsOct23LateArticles: Article[] = [
       "Automation"
     ],
     "content": [
-      "American Express is reducing its workforce while its customers keep spending and its profits rise. On October 23, 2026, the payments company disclosed a restructuring affecting about 5% of its global staff. Dow Jones reported that the company put the number at roughly 3,500 roles. The announcement makes this a story about how a profitable business wants to operate, rather than an emergency response to a quarterly loss. [Dow Jones: company confirms roughly 3,500 roles](https://www.marketscreener.com/news/american-express-to-cut-5-of-global-workforce-3rd-update-ce785cdfdd89f12d)",
+      "On October 23, 2026, American Express announced plans to cut about 5% of its global workforce. Dow Jones put the company’s estimate at roughly 3,500 positions. The figure describes the scope of the plan at the time of the announcement. It does not tell us how many people had already left. [Dow Jones: company confirms roughly 3,500 roles](https://www.marketscreener.com/news/american-express-to-cut-5-of-global-workforce-3rd-update-ce785cdfdd89f12d)",
       "The earnings are strong, but their composition matters. Third-quarter net income reached $3.712 billion, up 28% from $2.902 billion a year earlier. Reported diluted earnings were $5.42 a share, while the adjusted figure was $4.68. The difference reflects an investment-sale gain net of restructuring costs. Treating those two earnings measures as interchangeable would obscure the economics of the announcement. [American Express: third-quarter results](https://www.marketscreener.com/news/american-express-third-quarter-2026-press-release-ce785cdfd888f227)",
       "## What has American Express announced?",
       "Reuters reported chief executive Stephen Squeri's statement that the third-quarter restructuring charge related to a plan expected to eliminate about 5% of the workforce. The plan's existence is confirmed; detailed implementation is a separate question. A global percentage does not identify which offices, countries or individual teams bear the reductions, and it cannot establish the circumstances of any particular employee's departure. [Reuters: restructuring and workforce reduction](https://www.investing.com/news/stock-market-news/amex-ceo-says-company-to-cut-5-of-total-workforce-4969405)",

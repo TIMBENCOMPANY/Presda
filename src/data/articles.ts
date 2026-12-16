@@ -24081,19 +24081,19 @@ export const articles: Article[] = [
   {
     id: "044",
     slug: "ancient-greece-civilization-history",
-    title: "ANCIENT GREECE: THE CIVILIZATION THAT CHANGED HOW WE THINK",
+    title: "Ancient Greece, From Athenian Politics to Everyday Life",
     seoTitle: "Ancient Greece: Civilization, Democracy, Philosophy and Legacy",
     metaDescription:
       "Explore Ancient Greece from Athens and Sparta to democracy, Persian Wars, Socrates, Plato, Aristotle, Alexander the Great, mythology, science and Roman rule.",
     headlineHighlights: {
-      red: "ANCIENT GREECE",
-      gold: "CHANGED HOW WE THINK"
+      red: "Ancient Greece",
+      gold: "Athenian Politics"
     },
     excerpt:
       "Ancient Greece shaped philosophy, science, politics, theatre, art and the language of democracy, but its story also includes war, slavery, exclusion and empire.",
     category: "History",
     date: "2026-09-09",
-    lastUpdated: "2026-09-09",
+    lastUpdated: "2026-12-16",
     author: "PRESDA Editorial",
     coverImage: "/images/articles/ancient-greece-civilization-history.webp",
     coverAlt:
