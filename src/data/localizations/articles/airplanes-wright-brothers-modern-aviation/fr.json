@@ -37,7 +37,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Pendant douze secondes, l’avenir est resté au-dessus du sable. Le 17 décembre 1903, Orville Wright parcourait environ 36,6 mètres à bord d’un avion motorisé à Kill Devil Hills, près de Kitty Hawk, en Caroline du Nord. La distance était modeste ; la combinaison révolutionnaire : un pilote, un moteur, de la portance et une maîtrise effective. Un avion est une machine volante motorisée, plus lourde que l’air, dont les ailes produisent une portance aérodynamique. Quitter le sol ne constituait qu’une partie du problème. Se laisser piloter était la percée décisive. [Source institutionnelle](https://science.nasa.gov/photojournal/the-wright-brothers/)"
+      "text": "Le 17 décembre 1903, à Kill Devil Hills en Caroline du Nord, Orville Wright parcourt à peine 120 pieds (36,6 mètres) en 12 secondes. Comment le Flyer peut-il voler à seulement 11 km/h par rapport au sol ? Il avance face à un vent de 43 km/h. La vitesse des ailes par rapport à l’air avoisine donc 54 km/h. Au quatrième vol de la journée, Wilbur Wright parcourt 852 pieds, soit près de 260 mètres, en 59 secondes. [NASA, le vol des frères Wright en 1903](https://science.nasa.gov/photojournal/the-wright-brothers/) [Service des parcs nationaux des États-Unis, vent et distances des quatre premiers vols](https://www.nps.gov/articles/firstflight.htm)"
     },
     {
       "type": "paragraph",
@@ -357,6 +357,10 @@
     {
       "label": "NASA · Propulsion électrique",
       "url": "https://www.nasa.gov/mission/eap/"
+    },
+    {
+      "label": "Service des parcs nationaux des États-Unis, vent et distances des quatre premiers vols",
+      "url": "https://www.nps.gov/articles/firstflight.htm"
     }
   ]
 }

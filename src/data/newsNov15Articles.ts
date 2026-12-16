@@ -26400,58 +26400,36 @@ export const newsNov15Articles: Article[] = [
   {
     "id": "531",
     "slug": "nike-formula-1-apparel-uniform-partner-2027",
-    "title": "NIKE BECOMES FORMULA 1’S OFFICIAL APPAREL PARTNER",
-    "seoTitle": "Nike joins Formula 1: apparel partnership starts in 2027",
-    "metaDescription": "Nike’s Formula 1 deal starts in 2027, covering F1 staff uniforms, fan collections and F1 Academy. A Las Vegas capsule is scheduled for November 20.",
-    "excerpt": "Nike’s Formula 1 deal starts in 2027, covering F1 staff uniforms, fan collections and F1 Academy. A Las Vegas capsule is scheduled for November 20.",
+    "title": "Nike to supply Formula 1 staff uniforms from 2027",
+    "seoTitle": "Nike to supply Formula 1 staff uniforms from 2027",
+    "metaDescription": "Nike announced a Las Vegas collection for November 20, 2026. Its 2027 Formula 1 deal covers event staff uniforms and a partnership with F1 Academy.",
+    "excerpt": "Nike announced a Las Vegas collection for November 20, 2026. Its 2027 Formula 1 deal covers event staff uniforms and a partnership with F1 Academy.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-16",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/nike-formula-1-apparel-uniform-partner-2027.jpg",
     "coverAlt": "Supplied editorial illustration combining Nike and Formula 1 branding with a fictional racing car, not an announced team livery",
     "headlineHighlights": {
-      "red": "NIKE",
-      "gold": "FORMULA 1’S OFFICIAL APPAREL PARTNER"
+      "red": "Nike",
+      "gold": "Formula 1"
     },
     "tags": [
       "NIKE",
       "Sport"
     ],
     "content": [
-      "Nike is joining Formula 1 in a long-term partnership that begins with the 2027 racing season. The agreement makes Nike an Official Partner and the apparel and uniform provider for Formula 1 staff at events worldwide. It also includes fan collections, race-weekend experiences and a role with F1 Academy. It does not announce that every team or driver will wear Nike. [NIKE, Inc.: partnership announcement, November 19, 2026](https://about.nike.com/en/newsroom/releases/nike-and-formula-1-join-forces-in-long-term-global-partnership)",
-      "Fans are scheduled to see the first retail expression earlier: a limited Nike x Las Vegas Grand Prix capsule collection on November 20, 2026. That gives the agreement an immediate cultural launch while the broader staff-apparel role remains a development for next season.",
+      "The Nike logo on a shirt at a Grand Prix could mean different things. A spectator might have bought it in Las Vegas in November 2026. A member of Formula 1’s event staff could receive it as a uniform from the 2027 season. [NIKE, Inc.: partnership announcement, November 19, 2026](https://about.nike.com/en/newsroom/releases/nike-and-formula-1-join-forces-in-long-term-global-partnership) [Formula 1 corporate: official November 20 confirmation](https://corp.formula1.com/formula-1-and-nike-join-forces-to-shape-the-future-of-sport-and-culture/)",
+      "Neither shirt tells you who supplies a driver’s race suit. The agreement names Formula 1 staff at events around the world. It makes no blanket commitment for individual teams. The car in our illustration is fictional. [Formula 1 corporate: official November 20 confirmation](https://corp.formula1.com/formula-1-and-nike-join-forces-to-shape-the-future-of-sport-and-culture/)",
       "[[NOV20_BATCH_531]]",
-      "## What exactly has Formula 1 announced?",
-      "Formula 1’s corporate announcement, dated November 20, identifies Nike as its Official Apparel and Uniform Supplier from 2027. Nike’s own release is dated November 19 and specifies F1 staff at events worldwide. The two official accounts describe the same partnership, with a defined starting season and a defined uniform population. [NIKE, Inc.: partnership announcement, November 19, 2026](https://about.nike.com/en/newsroom/releases/nike-and-formula-1-join-forces-in-long-term-global-partnership) [Formula 1 corporate: official November 20 confirmation](https://corp.formula1.com/formula-1-and-nike-join-forces-to-shape-the-future-of-sport-and-culture/)",
-      "This is an important distinction in a sport with several commercial layers. Formula 1’s own organisation, individual racing teams and individual athletes can have different relationships with brands. A championship-level announcement should be read for the rights it actually grants rather than expanded into every possible form of participation in the paddock.",
-      "### Staff uniforms are not racing-team overalls",
-      "The confirmed uniform role concerns Formula 1 personnel. It does not itself establish a new supplier for every team’s competition clothing, a new driver boot contract or a Nike-operated racing team. Those would require their own announcements. The lead image, with its fictional branded car, illustrates a partnership theme rather than an official team livery.",
-      "The distinction matters beyond technical wording. A fan seeing a logo on a car rendering might reasonably assume a team has unveiled that design. In this case, the news is an apparel and culture agreement with the championship organisation. The visual should not turn it into a different sporting event.",
-      "## The first collection arrives in Las Vegas",
-      "Nike says the limited Las Vegas Grand Prix capsule is scheduled for November 20 at the Nike Las Vegas store at Caesars Palace and the F1 Hub at The Venetian Resort Las Vegas. The official notice provides those locations; it should not be read as confirmation of immediate worldwide availability through every Nike shop. [NIKE, Inc.: partnership announcement, November 19, 2026](https://about.nike.com/en/newsroom/releases/nike-and-formula-1-join-forces-in-long-term-global-partnership)",
-      "The location connects the partnership to a race-weekend audience before the full 2027 role begins. A capsule collection is a focused retail release, not the same thing as outfitting the championship’s staff across a season. Both sit within the agreement, but they answer different needs: a purchase for fans and working clothing for event personnel.",
-      "### A scheduled drop is not a sales result",
-      "The announcements establish a planned release date and locations. They do not establish how many items have sold, whether a product has sold out or how customers have received it. Those outcomes need evidence after the release, particularly when an announcement is being read across different time zones.",
-      "Product availability can also change during a limited launch. Readers should consult the official channels for the current offer rather than infer stock from a photograph or an early announcement. This report does not invent prices, quantities or an online release schedule that the cited notices do not supply.",
-      "## What fans can expect beyond uniforms",
-      "Both companies describe footwear, apparel and accessories designed for use beyond the circuit, alongside race-weekend experiences. The agreement therefore combines an operational supply role with consumer products and events. That mix helps explain why the language of sport, fashion and culture appears together in the official announcement. [Formula 1 corporate: official November 20 confirmation](https://corp.formula1.com/formula-1-and-nike-join-forces-to-shape-the-future-of-sport-and-culture/) [Formula 1: partnership and F1 Academy scope](https://www.formula1.com/en/latest/article/formula-1-and-nike-join-forces-to-shape-the-future-of-sport-and-culture.W36MoCI5DL9I0evuX1xtd)",
-      "For fans, clothing can express a relationship with racing without copying a full team kit. For the brands, a championship’s calendar provides repeated occasions to introduce products and experiences. Whether a particular collection feels connected to the sport will depend on the design and execution, not simply the existence of two recognisable logos.",
-      "## F1 Academy is part of the agreement",
-      "Formula 1 also names Nike as an Official Partner and Official Sporting Apparel Partner of F1 Academy. The companies describe working with the next generation of female racers on performance products informed by athlete needs. This extends the agreement beyond the main championship’s event staff and into a specific development series. [Formula 1 corporate: official November 20 confirmation](https://corp.formula1.com/formula-1-and-nike-join-forces-to-shape-the-future-of-sport-and-culture/)",
-      "The commitment should still be described at its announced scale. Apparel work and athlete-informed product development are not an announced guarantee of a Formula 1 race seat, a championship result or a new set of funded entries. The value of the partnership can be followed through the products and support that are actually delivered.",
-      "### Performance language needs practical evidence",
-      "Clothing intended for work or sport has to answer the circumstances of its use. Fit, movement, comfort and repeated wear are practical questions for users, even when a launch is presented through spectacular campaign imagery. Athlete consultation offers a route to understanding needs, but it does not by itself publish test results for products not yet detailed.",
-      "The official releases set a direction rather than a complete technical specification. They leave room for further product and experience announcements through 2027 and beyond. Readers should expect those later disclosures to provide details that cannot be extracted from the initial statement alone. [NIKE, Inc.: partnership announcement, November 19, 2026](https://about.nike.com/en/newsroom/releases/nike-and-formula-1-join-forces-in-long-term-global-partnership)",
-      "## Why this fits Formula 1’s wider commercial world",
-      "The partnership reaches audiences who may follow a race weekend through fashion, games, toys or social media as well as through lap times. PRESDA’s report on [Formula 1’s LEGO driver collection](/articles/formula-1-lego-22-driver-minifigures-2027/) offers another example of a championship relationship extending into products that live away from the circuit.",
-      "Those products should not be confused with the competition itself. Commercial partnerships can shape how a sport appears in everyday life, while race results remain determined on track under the championship’s rules. The commercial story becomes clearer when product rights, event presentation and sporting performance are kept distinct.",
-      "## What has not been disclosed",
-      "The official statements describe the deal as long-term but do not give a financial value or an exact duration in years. Assigning a contract total, annual payment or fixed end date would turn an undisclosed term into an invented fact. The same caution applies to unannounced team or driver agreements. [NIKE, Inc.: partnership announcement, November 19, 2026](https://about.nike.com/en/newsroom/releases/nike-and-formula-1-join-forces-in-long-term-global-partnership) [Formula 1 corporate: official November 20 confirmation](https://corp.formula1.com/formula-1-and-nike-join-forces-to-shape-the-future-of-sport-and-culture/)",
-      "PRESDA’s history of [the Adidas and Puma shoe empires](/articles/adidas-puma-dassler-brothers-rival-shoe-empires/) provides context for the commercial importance of sportswear. For Nike and Formula 1, the immediate facts are specific: a November retail introduction, a 2027 staff-apparel role and a partnership extending to F1 Academy. The next chapter will be the products and experiences that make those commitments tangible."
+      "## Where Nike planned to sell the first collection",
+      "For November 20, 2026, Nike named two Las Vegas outlets for its limited Grand Prix collection. One was the Nike store at Caesars Palace, the other the F1 Hub at The Venetian Resort. The announcement gives no inventory figures or sales results. [NIKE, Inc.: partnership announcement, November 19, 2026](https://about.nike.com/en/newsroom/releases/nike-and-formula-1-join-forces-in-long-term-global-partnership)",
+      "## A separate role with F1 Academy",
+      "Formula 1 also named Nike as a sportswear partner of F1 Academy. Nike says it will consult women racing in the series as it develops products. Neither company disclosed a fee or an exact contract length in its launch announcement. [Formula 1: partnership and F1 Academy scope](https://www.formula1.com/en/latest/article/formula-1-and-nike-join-forces-to-shape-the-future-of-sport-and-culture.W36MoCI5DL9I0evuX1xtd) [NIKE, Inc.: partnership announcement, November 19, 2026](https://about.nike.com/en/newsroom/releases/nike-and-formula-1-join-forces-in-long-term-global-partnership)",
+      "For another example of how the championship reaches fans outside a race weekend, see [Formula 1’s LEGO driver collection](/articles/formula-1-lego-22-driver-minifigures-2027/)."
     ],
     "references": [
       {
@@ -26471,25 +26449,8 @@ export const newsNov15Articles: Article[] = [
       "formula-1-lego-22-driver-minifigures-2027",
       "adidas-puma-dassler-brothers-rival-shoe-empires"
     ],
-    "faq": [
-      {
-        "question": "When does Nike’s main Formula 1 apparel role begin?",
-        "answer": "With the 2027 season. The limited Las Vegas collection is scheduled earlier, on November 20, 2026."
-      },
-      {
-        "question": "Will every F1 team and driver wear Nike?",
-        "answer": "The announcement concerns F1 staff and the stated partnership scope. It does not announce apparel contracts for every team or driver."
-      },
-      {
-        "question": "Where is the first collection scheduled to launch?",
-        "answer": "Nike names its Las Vegas store at Caesars Palace and the F1 Hub at The Venetian Resort Las Vegas."
-      },
-      {
-        "question": "How much is the partnership worth?",
-        "answer": "The official releases do not disclose a financial value or an exact duration in years."
-      }
-    ],
-    "readingTime": "7 min read"
+    "faq": [],
+    "readingTime": "1 min read"
   },
   {
     "id": "522",

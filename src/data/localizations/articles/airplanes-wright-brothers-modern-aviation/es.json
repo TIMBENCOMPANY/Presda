@@ -37,7 +37,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Durante doce segundos, el futuro permaneció sobre la arena. El 17 de diciembre de 1903, Orville Wright recorrió unos 36,6 metros en un avión propulsado por motor en Kill Devil Hills, cerca de Kitty Hawk, Carolina del Norte. La distancia era modesta; la combinación, revolucionaria: piloto, motor, sustentación y control efectivo. Un avión es una máquina voladora propulsada, más pesada que el aire, cuyas alas generan sustentación aerodinámica. Separarla del suelo solo resolvía parte del problema. Lograr que obedeciera fue el avance decisivo. [Fuente institucional](https://science.nasa.gov/photojournal/the-wright-brothers/)"
+      "text": "El 17 de diciembre de 1903, en Kill Devil Hills, Carolina del Norte, Orville Wright recorrió apenas 120 pies (36,6 metros) en 12 segundos. ¿Cómo se mantuvo en el aire el Flyer si avanzaba a solo 11 km/h sobre el terreno? Volaba contra un viento de 43 km/h. Las alas se movían a unos 54 km/h respecto al aire. En el cuarto vuelo del día, Wilbur Wright recorrió 852 pies, casi 260 metros, en 59 segundos. [NASA, vuelo de los hermanos Wright en 1903](https://science.nasa.gov/photojournal/the-wright-brothers/) [Servicio de Parques Nacionales de EE. UU., viento y distancias de los cuatro primeros vuelos](https://www.nps.gov/articles/firstflight.htm)"
     },
     {
       "type": "paragraph",
@@ -357,6 +357,10 @@
     {
       "label": "NASA · Propulsión eléctrica",
       "url": "https://www.nasa.gov/mission/eap/"
+    },
+    {
+      "label": "Servicio de Parques Nacionales de EE. UU., viento y distancias de los cuatro primeros vuelos",
+      "url": "https://www.nps.gov/articles/firstflight.htm"
     }
   ]
 }

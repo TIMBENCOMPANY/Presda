@@ -7,14 +7,14 @@ export const aviationArticle: Article = {
   seoTitle: "Airplanes: From the Wright Brothers to Modern Aviation",
   metaDescription: "From the Wright Flyer to modern jetliners: explore aviation history, the science of flight, Boeing and Airbus, safety and the environmental challenge.",
   excerpt: "Twelve seconds above the sand changed what humans thought possible. Turning that moment into everyday flight required a century of engineering, cooperation and hard lessons.",
-  category: "Business", schemaType: "Article", date: "2026-10-14", lastUpdated: "2026-10-14",
+  category: "Business", schemaType: "Article", date: "2026-10-14", lastUpdated: "2026-12-16",
   author: "PRESDA Editorial", status: "published", readingTime: "11 min read",
   coverImage: "/articles/wright-brothers-aviation-reconstruction.png",
   coverAlt: "AI-generated artistic reconstruction of the Wright brothers beside an early biplane, not an archival photograph or an exact technical reconstruction",
   headlineHighlights: { red: "AIRPLANES", gold: "WRIGHT BROTHERS" },
   tags: ["aviation history", "Wright brothers", "aerodynamics", "jet engines", "Boeing and Airbus", "future of flight"],
   content: [
-    "For twelve seconds, the future stayed above the sand. On December 17, 1903, Orville Wright flew a powered airplane about 120 feet at Kill Devil Hills, near Kitty Hawk, North Carolina. The distance was modest; the combination was revolutionary: a pilot, an engine, lift and workable control. An airplane is a powered, heavier-than-air flying machine whose wings generate aerodynamic lift. Making one leave the ground was only part of the problem. Making it obey was the breakthrough. [NASA: the 1903 flight](https://science.nasa.gov/photojournal/the-wright-brothers/)",
+    "Orville Wright covered just 120 feet (36.6 metres) in 12 seconds at Kill Devil Hills, North Carolina, on December 17, 1903. How did the Flyer stay aloft while crossing the ground at about 6.8 mph? It flew into a 27 mph headwind. The wings moved through the air at about 34 mph. By the fourth flight that day, Wilbur Wright had covered 852 feet in 59 seconds. [NASA: the 1903 flight](https://science.nasa.gov/photojournal/the-wright-brothers/) [US National Park Service, wind and distances on the first four flights](https://www.nps.gov/articles/firstflight.htm)",
     "A modern passenger sees a different ritual: runway lights, a rising engine note, a cabin that tilts toward the clouds. Hidden behind that familiar ascent are materials laboratories, weather forecasts, maintenance records, software and international agreements. Aviation did not become ordinary because flight became simple. It became ordinary because thousands of difficult tasks were made repeatable. Its history connects the handmade workshop to a global technological system, with remarkable achievements and consequences that engineers alone cannot resolve.",
     "## Before the engine, the problem of control",
     "Wilbur and Orville Wright inherited questions rather than an empty sky. George Cayley helped distinguish lifting surfaces, propulsion and control. Otto Lilienthal tested gliders and produced aerodynamic observations that later experimenters studied. Balloons had already carried people, but buoyancy was not the same challenge as sustained airplane flight. The Wrights' achievement belongs within this wider experimental tradition, while retaining its specific significance: controlled, sustained, powered flight with a person aboard a heavier-than-air machine. [Smithsonian: flight before the airplane](https://airandspace.si.edu/explore/stories/flight-airplane)",
@@ -63,134 +63,138 @@ export const aviationArticle: Article = {
     {question:"Does sustainable aviation fuel have zero emissions?",answer:"No. ICAO evaluates lifecycle emissions, including production, transport and combustion. The term does not imply exhaust-free flight, and benefits depend on the fuel's pathway."}
   ],
   references: [
-  {
-    "name": "NASA: the 1903 flight",
-    "url": "https://science.nasa.gov/photojournal/the-wright-brothers/"
-  },
-  {
-    "name": "Smithsonian: flight before the airplane",
-    "url": "https://airandspace.si.edu/explore/stories/flight-airplane"
-  },
-  {
-    "name": "Smithsonian: researching the Wright way",
-    "url": "https://airandspace.si.edu/explore/stories/researching-wright-way"
-  },
-  {
-    "name": "Smithsonian: the 1903 Flyer",
-    "url": "https://airandspace.si.edu/collection-objects/wright-1903-flyer/nasm_A19610048000"
-  },
-  {
-    "name": "NASA: four forces",
-    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/"
-  },
-  {
-    "name": "NASA: lift",
-    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/"
-  },
-  {
-    "name": "NASA: the equal-transit error",
-    "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/wrong1.html"
-  },
-  {
-    "name": "NASA: aerodynamics guide",
-    "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/learn-about-aerodynamics/"
-  },
-  {
-    "name": "Smithsonian: World War I aviation",
-    "url": "https://airandspace.si.edu/explore/stories/world-war-i-laboratory-air"
-  },
-  {
-    "name": "Smithsonian: Me 262",
-    "url": "https://airandspace.si.edu/collection-objects/messerschmitt-me-262-a-1a-schwalbe-swallow/nasm_A19600328000"
-  },
-  {
-    "name": "RAF historical scholarship",
-    "url": "https://www.rafmuseum.org.uk/documents/research/RAF-Historical-Society-Journals/Journal-39.pdf"
-  },
-  {
-    "name": "Smithsonian: making the modern airliner",
-    "url": "https://airandspace.si.edu/stories/editorial/making-modern-airliner"
-  },
-  {
-    "name": "Airbus, 2025 directors’ report on aircraft materials",
-    "url": "https://www.airbus.com/sites/default/files/2026-02/airbus_se_report_of_the_board_of_directors_fy_2025_1.pdf"
-  },
-  {
-    "name": "NASA: turbofan engine",
-    "url": "https://www.grc.nasa.gov/www/k-12/airplane/Animation/turbtyp/etfm.html"
-  },
-  {
-    "name": "NASA: jetliner propulsion",
-    "url": "https://spinoff.nasa.gov/node/9964"
-  },
-  {
-    "name": "British Airways: airline history",
-    "url": "https://www.britishairways.com/en-es/information/about-ba/history-and-heritage/explore-our-past"
-  },
-  {
-    "name": "Smithsonian: the jet age",
-    "url": "https://airandspace.si.edu/jet-age"
-  },
-  {
-    "name": "ICAO: 2025 Safety Report",
-    "url": "https://www.icao.int/sites/default/files/sp-files/safety/Documents/ICAO_SR_2025.pdf"
-  },
-  {
-    "name": "Airbus, the A320 family and digital flight controls",
-    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a320-family"
-  },
-  {
-    "name": "Boeing, the 787 airframe and composite materials",
-    "url": "https://www.boeing.com/commercial/787/by-design"
-  },
-  {
-    "name": "Airbus: A350 materials",
-    "url": "https://www.aircraft.airbus.com/en/newsroom/case-study/2022-01-a350-less-weight-less-fuel-more-sustainable"
-  },
-  {
-    "name": "British Airways: Concorde",
-    "url": "https://hotline.britishairways.com/content/en/at/information/about-ba/history-and-heritage/celebrating-concorde"
-  },
-  {
-    "name": "NASA: X-15",
-    "url": "https://www.nasa.gov/aeronautics/x-15/"
-  },
-  {
-    "name": "Airbus: A380",
-    "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380"
-  },
-  {
-    "name": "FAA: aircraft certification",
-    "url": "https://www.faa.gov/aircraft/air_cert/airworthiness_certification"
-  },
-  {
-    "name": "FAA: ADS-B",
-    "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
-  },
-  {
-    "name": "FAA: navigation resilience",
-    "url": "https://www.faa.gov/air_traffic/publications/atpubs/aip_html/chap1_section_2.html"
-  },
-  {
-    "name": "FAA: flightpath management",
-    "url": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1041433"
-  },
-  {
-    "name": "NASA: contrail research",
-    "url": "https://www.nasa.gov/news-release/nasa-dlr-study-finds-sustainable-aviation-fuel-can-reduce-contrails/"
-  },
-  {
-    "name": "ICAO: fuel lifecycle",
-    "url": "https://www.icao.int/CORSIA/fuels-lifecycle"
-  },
-  {
-    "name": "ICAO: climate goal",
-    "url": "https://www.icao.int/environmental-protection/climate-change"
-  },
-  {
-    "name": "NASA: electrified propulsion",
-    "url": "https://www.nasa.gov/mission/eap/"
-  }
-],
+    {
+      "name": "NASA: the 1903 flight",
+      "url": "https://science.nasa.gov/photojournal/the-wright-brothers/"
+    },
+    {
+      "name": "Smithsonian: flight before the airplane",
+      "url": "https://airandspace.si.edu/explore/stories/flight-airplane"
+    },
+    {
+      "name": "Smithsonian: researching the Wright way",
+      "url": "https://airandspace.si.edu/explore/stories/researching-wright-way"
+    },
+    {
+      "name": "Smithsonian: the 1903 Flyer",
+      "url": "https://airandspace.si.edu/collection-objects/wright-1903-flyer/nasm_A19610048000"
+    },
+    {
+      "name": "NASA: four forces",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/four-forces-on-an-airplane/"
+    },
+    {
+      "name": "NASA: lift",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/what-is-lift/"
+    },
+    {
+      "name": "NASA: the equal-transit error",
+      "url": "https://www.grc.nasa.gov/www/k-12/VirtualAero/BottleRocket/airplane/wrong1.html"
+    },
+    {
+      "name": "NASA: aerodynamics guide",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/learn-about-aerodynamics/"
+    },
+    {
+      "name": "Smithsonian: World War I aviation",
+      "url": "https://airandspace.si.edu/explore/stories/world-war-i-laboratory-air"
+    },
+    {
+      "name": "Smithsonian: Me 262",
+      "url": "https://airandspace.si.edu/collection-objects/messerschmitt-me-262-a-1a-schwalbe-swallow/nasm_A19600328000"
+    },
+    {
+      "name": "RAF historical scholarship",
+      "url": "https://www.rafmuseum.org.uk/documents/research/RAF-Historical-Society-Journals/Journal-39.pdf"
+    },
+    {
+      "name": "Smithsonian: making the modern airliner",
+      "url": "https://airandspace.si.edu/stories/editorial/making-modern-airliner"
+    },
+    {
+      "name": "Airbus, 2025 directors’ report on aircraft materials",
+      "url": "https://www.airbus.com/sites/default/files/2026-02/airbus_se_report_of_the_board_of_directors_fy_2025_1.pdf"
+    },
+    {
+      "name": "NASA: turbofan engine",
+      "url": "https://www.grc.nasa.gov/www/k-12/airplane/Animation/turbtyp/etfm.html"
+    },
+    {
+      "name": "NASA: jetliner propulsion",
+      "url": "https://spinoff.nasa.gov/node/9964"
+    },
+    {
+      "name": "British Airways: airline history",
+      "url": "https://www.britishairways.com/en-es/information/about-ba/history-and-heritage/explore-our-past"
+    },
+    {
+      "name": "Smithsonian: the jet age",
+      "url": "https://airandspace.si.edu/jet-age"
+    },
+    {
+      "name": "ICAO: 2025 Safety Report",
+      "url": "https://www.icao.int/sites/default/files/sp-files/safety/Documents/ICAO_SR_2025.pdf"
+    },
+    {
+      "name": "Airbus, the A320 family and digital flight controls",
+      "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a320-family"
+    },
+    {
+      "name": "Boeing, the 787 airframe and composite materials",
+      "url": "https://www.boeing.com/commercial/787/by-design"
+    },
+    {
+      "name": "Airbus: A350 materials",
+      "url": "https://www.aircraft.airbus.com/en/newsroom/case-study/2022-01-a350-less-weight-less-fuel-more-sustainable"
+    },
+    {
+      "name": "British Airways: Concorde",
+      "url": "https://hotline.britishairways.com/content/en/at/information/about-ba/history-and-heritage/celebrating-concorde"
+    },
+    {
+      "name": "NASA: X-15",
+      "url": "https://www.nasa.gov/aeronautics/x-15/"
+    },
+    {
+      "name": "Airbus: A380",
+      "url": "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380"
+    },
+    {
+      "name": "FAA: aircraft certification",
+      "url": "https://www.faa.gov/aircraft/air_cert/airworthiness_certification"
+    },
+    {
+      "name": "FAA: ADS-B",
+      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aim_html/chap4_section_5.html"
+    },
+    {
+      "name": "FAA: navigation resilience",
+      "url": "https://www.faa.gov/air_traffic/publications/atpubs/aip_html/chap1_section_2.html"
+    },
+    {
+      "name": "FAA: flightpath management",
+      "url": "https://www.faa.gov/regulations_policies/advisory_circulars/index.cfm/go/document.information/documentID/1041433"
+    },
+    {
+      "name": "NASA: contrail research",
+      "url": "https://www.nasa.gov/news-release/nasa-dlr-study-finds-sustainable-aviation-fuel-can-reduce-contrails/"
+    },
+    {
+      "name": "ICAO: fuel lifecycle",
+      "url": "https://www.icao.int/CORSIA/fuels-lifecycle"
+    },
+    {
+      "name": "ICAO: climate goal",
+      "url": "https://www.icao.int/environmental-protection/climate-change"
+    },
+    {
+      "name": "NASA: electrified propulsion",
+      "url": "https://www.nasa.gov/mission/eap/"
+    },
+    {
+      "name": "US National Park Service, wind and distances on the first four flights",
+      "url": "https://www.nps.gov/articles/firstflight.htm"
+    }
+  ],
   relatedSlugs: ["bermuda-triangle-ships-planes-mystery-reality"]
 };
