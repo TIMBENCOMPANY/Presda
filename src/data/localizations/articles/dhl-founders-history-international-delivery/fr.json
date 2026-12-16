@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dhl-founders-history-international-delivery.jpg",
     "alt": "Composition par IA montrant un livreur DHL, un véhicule et un avion cargo",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La chronologie distingue le service de coursiers des acquisitions du groupe. Ces étapes ne sont pas des dates de fondation équivalentes. L’histoire officielle établit les événements et les comptes annuels définissent les mesures financières. [Source · group.dhl.com (4)](https://group.dhl.com/en/about-us/the-group/history.html) [Source · reporting-hub.group.dhl.com](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/)"
+      "text": "La chronologie distingue le service de coursiers des acquisitions du groupe. Ces étapes ne sont pas des dates de fondation équivalentes. L’histoire officielle établit les événements et les comptes annuels définissent les mesures financières. [Source · group.dhl.com (4)](https://group.dhl.com/en/about-us/the-group/history.html) [DHL Group · Indicateurs financiers et résultats du rapport annuel 2025](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/)"
     },
     {
       "type": "table",
@@ -143,11 +143,11 @@
     },
     {
       "type": "paragraph",
-      "text": "Pour l’exercice 2025, le rapport annuel indique 82,855 milliards d’euros de chiffre d’affaires et 6,103 milliards d’EBIT. Le communiqué du 5 mars 2026 précise une baisse des revenus de 1,6 % et une hausse du résultat opérationnel de 3,7 %. Il s’agit du groupe entier. [Source · reporting-hub.group.dhl.com](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/) [Source · group.dhl.com (6)](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html)"
+      "text": "Pour l’exercice 2025, le rapport annuel indique 82,855 milliards d’euros de chiffre d’affaires et 6,103 milliards d’EBIT. Le communiqué du 5 mars 2026 précise une baisse des revenus de 1,6 % et une hausse du résultat opérationnel de 3,7 %. Il s’agit du groupe entier. [DHL Group · Indicateurs financiers et résultats du rapport annuel 2025](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/) [Source · group.dhl.com (6)](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html)"
     },
     {
       "type": "paragraph",
-      "text": "Express réalise à elle seule 24,430 milliards d’euros de revenus en 2025. La présentation actuelle du groupe mentionne plus de 220 pays et territoires et environ 584 000 personnes. Cet effectif n’est pas une moyenne annuelle en équivalents temps plein. [Source · group.dhl.com (6)](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html) [Source · www.dhl.com](https://www.dhl.com/us-en/home/about-us.html)"
+      "text": "Express réalise à elle seule 24,430 milliards d’euros de revenus en 2025. La présentation actuelle du groupe mentionne plus de 220 pays et territoires et environ 584 000 personnes. Cet effectif n’est pas une moyenne annuelle en équivalents temps plein. [Source · group.dhl.com (6)](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html) [DHL · Activités et présence internationale du groupe](https://www.dhl.com/us-en/home/about-us.html)"
     },
     {
       "type": "subheading",
@@ -180,7 +180,7 @@
       "url": "https://group.dhl.com/en/about-us/the-group/history.html"
     },
     {
-      "label": "Source · reporting-hub.group.dhl.com",
+      "label": "DHL Group · Indicateurs financiers et résultats du rapport annuel 2025",
       "url": "https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/"
     },
     {
@@ -188,7 +188,7 @@
       "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html"
     },
     {
-      "label": "Source · www.dhl.com",
+      "label": "DHL · Activités et présence internationale du groupe",
       "url": "https://www.dhl.com/us-en/home/about-us.html"
     },
     {

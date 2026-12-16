@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-01",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dhl-founders-history-international-delivery.jpg",
     "alt": "تركيب تحريري بالذكاء الاصطناعي لمندوب دي إتش إل ومركبة وطائرة شحن",
@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يفصل التسلسل بين تاريخ شركة نقل الوثائق والاستحواذات اللاحقة للمجموعة. ليست هذه محطات تأسيس متكافئة. يوفر التاريخ الرسمي تواريخ الأحداث بينما تضبط الحسابات السنوية تعريف المؤشرات المالية. [المصدر · group.dhl.com (4)](https://group.dhl.com/en/about-us/the-group/history.html) [المصدر · reporting-hub.group.dhl.com](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/)"
+      "text": "يفصل التسلسل بين تاريخ شركة نقل الوثائق والاستحواذات اللاحقة للمجموعة. ليست هذه محطات تأسيس متكافئة. يوفر التاريخ الرسمي تواريخ الأحداث بينما تضبط الحسابات السنوية تعريف المؤشرات المالية. [المصدر · group.dhl.com (4)](https://group.dhl.com/en/about-us/the-group/history.html) [DHL Group · المؤشرات المالية والنتائج في التقرير السنوي لعام 2025](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/)"
     },
     {
       "type": "table",
@@ -143,11 +143,11 @@
     },
     {
       "type": "paragraph",
-      "text": "يسجل التقرير السنوي لإجمالي سنة 2025 إيرادات 82.855 مليار يورو وأرباحا تشغيلية قبل الفوائد والضرائب بقيمة 6.103 مليارات. ويذكر إعلان 5 مارس 2026 انخفاض الإيرادات 1.6% وارتفاع الأرباح التشغيلية 3.7% مقارنة بـ2024. وهذه نتائج المجموعة كلها. [المصدر · reporting-hub.group.dhl.com](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/) [المصدر · group.dhl.com (6)](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html)"
+      "text": "يسجل التقرير السنوي لإجمالي سنة 2025 إيرادات 82.855 مليار يورو وأرباحا تشغيلية قبل الفوائد والضرائب بقيمة 6.103 مليارات. ويذكر إعلان 5 مارس 2026 انخفاض الإيرادات 1.6% وارتفاع الأرباح التشغيلية 3.7% مقارنة بـ2024. وهذه نتائج المجموعة كلها. [DHL Group · المؤشرات المالية والنتائج في التقرير السنوي لعام 2025](https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/) [المصدر · group.dhl.com (6)](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html)"
     },
     {
       "type": "paragraph",
-      "text": "حقق قطاع إكسبريس وحده إيرادات 24.430 مليار يورو في 2025. وتذكر الصفحة التعريفية الحالية أكثر من 220 دولة وإقليما ونحو 584 ألف شخص. ولا يجوز استبدال هذا العدد بمتوسط سنوي للوظائف المكافئة للدوام الكامل، فهو مؤشر مختلف. [المصدر · group.dhl.com (6)](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html) [المصدر · www.dhl.com](https://www.dhl.com/us-en/home/about-us.html)"
+      "text": "حقق قطاع إكسبريس وحده إيرادات 24.430 مليار يورو في 2025. وتذكر الصفحة التعريفية الحالية أكثر من 220 دولة وإقليما ونحو 584 ألف شخص. ولا يجوز استبدال هذا العدد بمتوسط سنوي للوظائف المكافئة للدوام الكامل، فهو مؤشر مختلف. [المصدر · group.dhl.com (6)](https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html) [DHL · أنشطة المجموعة وانتشارها الدولي](https://www.dhl.com/us-en/home/about-us.html)"
     },
     {
       "type": "subheading",
@@ -180,7 +180,7 @@
       "url": "https://group.dhl.com/en/about-us/the-group/history.html"
     },
     {
-      "label": "المصدر · reporting-hub.group.dhl.com",
+      "label": "DHL Group · المؤشرات المالية والنتائج في التقرير السنوي لعام 2025",
       "url": "https://reporting-hub.group.dhl.com/2025-fy/en/the-company/key-figures/"
     },
     {
@@ -188,7 +188,7 @@
       "url": "https://group.dhl.com/en/media-relations/press-releases/2026/dhl-group-annual-earnings-2025.html"
     },
     {
-      "label": "المصدر · www.dhl.com",
+      "label": "DHL · أنشطة المجموعة وانتشارها الدولي",
       "url": "https://www.dhl.com/us-en/home/about-us.html"
     },
     {

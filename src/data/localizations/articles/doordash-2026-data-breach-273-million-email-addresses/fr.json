@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-08",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/doordash-2026-data-breach-273-million-email-addresses.jpg",
     "alt": "Illustration éditoriale IA d’une application de livraison et d’une alerte de cybersécurité",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "DoorDash confirme un incident touchant les coordonnées d’utilisateurs. Have I Been Pwned recense 273,9 millions d’adresses électroniques distinctes dans des données attribuées à la fuite de 2026. Cela ne prouve pas que 273,9 millions de clients individuels ont été touchés. L’entreprise ne publie pas de total de personnes concernées ; adresse, ligne de base de données, compte et personne ne sont pas des unités interchangeables. [DoorDash, incident de sécurité de novembre 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Source · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      "text": "DoorDash confirme un incident touchant les coordonnées d’utilisateurs. Have I Been Pwned recense 273,9 millions d’adresses électroniques distinctes dans des données attribuées à la fuite de 2026. Cela ne prouve pas que 273,9 millions de clients individuels ont été touchés. L’entreprise ne publie pas de total de personnes concernées ; adresse, ligne de base de données, compte et personne ne sont pas des unités interchangeables. [DoorDash, incident de sécurité de novembre 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Have I Been Pwned · Fiche sur la fuite de données de DoorDash en 2026](https://haveibeenpwned.com/Breach/DoorDash2026)"
     },
     {
       "type": "heading",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Have I Been Pwned a ajouté sa fiche le 7 décembre. Le service décrit un ensemble d’environ 274 millions d’adresses distinctes supposément issues de l’incident. Il mentionne séparément la revendication des attaquants portant sur plus de 300 millions de lignes et un échantillon de 6,9 millions de lignes consommateurs. Cette revendication n’est pas un décompte audité de victimes distinctes. [Source · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      "text": "Have I Been Pwned a ajouté sa fiche le 7 décembre. Le service décrit un ensemble d’environ 274 millions d’adresses distinctes supposément issues de l’incident. Il mentionne séparément la revendication des attaquants portant sur plus de 300 millions de lignes et un échantillon de 6,9 millions de lignes consommateurs. Cette revendication n’est pas un décompte audité de victimes distinctes. [Have I Been Pwned · Fiche sur la fuite de données de DoorDash en 2026](https://haveibeenpwned.com/Breach/DoorDash2026)"
     },
     {
       "type": "subheading",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "DoorDash attribue l’accès à des outils automatisés d’IA. Cela ne démontre ni attaque entièrement autonome ni modèle particulier. Les détails techniques restent limités. Le reportage de BleepingComputer du 3 décembre distingue la période de recherche de failles, du 22 octobre au 25 novembre, d’une durée prouvée d’accès réussi. Une revendication ultérieure ne constitue pas une attribution par l’entreprise. [DoorDash, incident de sécurité de novembre 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Source · www.bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
+      "text": "DoorDash attribue l’accès à des outils automatisés d’IA. Cela ne démontre ni attaque entièrement autonome ni modèle particulier. Les détails techniques restent limités. Le reportage de BleepingComputer du 3 décembre distingue la période de recherche de failles, du 22 octobre au 25 novembre, d’une durée prouvée d’accès réussi. Une revendication ultérieure ne constitue pas une attribution par l’entreprise. [DoorDash, incident de sécurité de novembre 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [BleepingComputer · Premier article sur la fuite publié le 3 décembre 2026](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
     },
     {
       "type": "heading",
@@ -107,7 +107,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les coordonnées peuvent rendre l’hameçonnage crédible. La FTC conseille de joindre l’entreprise via un site ou numéro connu plutôt que par un lien inattendu. Ouvrez directement DoorDash, ne partagez jamais vos codes et privilégiez mots de passe uniques et authentification multifacteur lorsqu’elle existe. Actualisez les logiciels. Une demande urgente de paiement ou d’identifiants doit être vérifiée, même avec un nom ou une adresse exacts. [Source · consumer.ftc.gov](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)"
+      "text": "Les coordonnées peuvent rendre l’hameçonnage crédible. La FTC conseille de joindre l’entreprise via un site ou numéro connu plutôt que par un lien inattendu. Ouvrez directement DoorDash, ne partagez jamais vos codes et privilégiez mots de passe uniques et authentification multifacteur lorsqu’elle existe. Actualisez les logiciels. Une demande urgente de paiement ou d’identifiants doit être vérifiée, même avec un nom ou une adresse exacts. [FTC · Reconnaître et éviter les tentatives d’hameçonnage](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)"
     }
   ],
   "sources": [
@@ -116,15 +116,15 @@
       "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
     },
     {
-      "label": "Source · haveibeenpwned.com",
+      "label": "Have I Been Pwned · Fiche sur la fuite de données de DoorDash en 2026",
       "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
     },
     {
-      "label": "Source · www.bleepingcomputer.com",
+      "label": "BleepingComputer · Premier article sur la fuite publié le 3 décembre 2026",
       "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
     },
     {
-      "label": "Source · consumer.ftc.gov",
+      "label": "FTC · Reconnaître et éviter les tentatives d’hameçonnage",
       "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
     }
   ],

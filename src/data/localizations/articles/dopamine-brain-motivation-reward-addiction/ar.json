@@ -26,7 +26,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/dopamine-brain-motivation-reward-addiction.jpg",
     "alt": "رسم تصوري لمسارات دماغية بجانب تمثيل لجزيء الدوبامين",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "يساعد الدوبامين الدماغ على تعلم أهمية التجارب وحشد الجهد للسعي إليها، كما يشارك في الحركة ووظائف جسدية أخرى. لكن وصفه بأنه مادة السعادة يطمس الفرق بين الاستمتاع بشيء والرغبة فيه وتعلم توقعه. تتداخل هذه العمليات من دون أن تكون عملية واحدة. [المصدر · pubmed.ncbi.nlm.nih.gov (1)](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      "text": "يساعد الدوبامين الدماغ على تعلم أهمية التجارب وحشد الجهد للسعي إليها، كما يشارك في الحركة ووظائف جسدية أخرى. لكن وصفه بأنه مادة السعادة يطمس الفرق بين الاستمتاع بشيء والرغبة فيه وتعلم توقعه. تتداخل هذه العمليات من دون أن تكون عملية واحدة. [المصدر · pubmed.ncbi.nlm.nih.gov (1)](https://pubmed.ncbi.nlm.nih.gov/29760524/) [NIDA · تأثير المخدرات في الدماغ](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
     },
     {
       "type": "heading",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "الدوبامين ناقل عصبي تطلقه الخلايا العصبية. يُصنع عبر مسار يبدأ بالحمض الأميني تيروزين ويمر بمركب ليفودوبا، ثم يعمل بعد إطلاقه على مستقبلات في خلايا أخرى. وتساهم نواقل وإنزيمات في تنظيم مدة الإشارة. لذلك يتحدد تأثيره بحسب المستقبل والخلية والدائرة العصبية، لا بحسب ارتفاع موحد في السعادة. [المصدر · pubmed.ncbi.nlm.nih.gov (1)](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · www.ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/books/NBK535451/)"
+      "text": "الدوبامين ناقل عصبي تطلقه الخلايا العصبية. يُصنع عبر مسار يبدأ بالحمض الأميني تيروزين ويمر بمركب ليفودوبا، ثم يعمل بعد إطلاقه على مستقبلات في خلايا أخرى. وتساهم نواقل وإنزيمات في تنظيم مدة الإشارة. لذلك يتحدد تأثيره بحسب المستقبل والخلية والدائرة العصبية، لا بحسب ارتفاع موحد في السعادة. [المصدر · pubmed.ncbi.nlm.nih.gov (1)](https://pubmed.ncbi.nlm.nih.gov/29760524/) [NCBI Bookshelf · فسيولوجيا الدوبامين](https://www.ncbi.nlm.nih.gov/books/NBK535451/)"
     },
     {
       "type": "table",
@@ -71,7 +71,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تؤثر عائلتا المستقبلات الشبيهة بـ D1 وD2 في الإشارات الخلوية بطرق مختلفة. وتتصل عصبونات المنطقة السقيفية البطنية بمناطق منها المخطط البطني والقشرة أمام الجبهية، فتشارك في التعلم والسلوك المحفز. ويؤدي مسار آخر من المادة السوداء إلى المخطط الظهري دورا مهما في الحركة. وتتفاعل هذه الأنظمة مع نواقل عصبية عديدة. [المصدر · pubmed.ncbi.nlm.nih.gov (1)](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      "text": "تؤثر عائلتا المستقبلات الشبيهة بـ D1 وD2 في الإشارات الخلوية بطرق مختلفة. وتتصل عصبونات المنطقة السقيفية البطنية بمناطق منها المخطط البطني والقشرة أمام الجبهية، فتشارك في التعلم والسلوك المحفز. ويؤدي مسار آخر من المادة السوداء إلى المخطط الظهري دورا مهما في الحركة. وتتفاعل هذه الأنظمة مع نواقل عصبية عديدة. [المصدر · pubmed.ncbi.nlm.nih.gov (1)](https://pubmed.ncbi.nlm.nih.gov/29760524/) [NIDA · تأثير المخدرات في الدماغ](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
     },
     {
       "type": "heading",
@@ -91,7 +91,7 @@
     },
     {
       "type": "paragraph",
-      "text": "يرتبط الدوبامين بقوة بالدافع والاستعداد لبذل الجهد، بينما تشارك أنظمة أخرى، منها الإشارات الأفيونية، في المتعة نفسها. لذلك قد تصبح إشارة مألوفة شديدة الجذب حتى عندما تقل متعة التجربة التي تنبئ بها. يفيد هذا التمييز في فهم العادات والإدمان، من دون اعتبار الحماس العادي أو التشتت العرضي اضطرابا مرضيا. [المصدر · pubmed.ncbi.nlm.nih.gov (1)](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      "text": "يرتبط الدوبامين بقوة بالدافع والاستعداد لبذل الجهد، بينما تشارك أنظمة أخرى، منها الإشارات الأفيونية، في المتعة نفسها. لذلك قد تصبح إشارة مألوفة شديدة الجذب حتى عندما تقل متعة التجربة التي تنبئ بها. يفيد هذا التمييز في فهم العادات والإدمان، من دون اعتبار الحماس العادي أو التشتت العرضي اضطرابا مرضيا. [المصدر · pubmed.ncbi.nlm.nih.gov (1)](https://pubmed.ncbi.nlm.nih.gov/29760524/) [NIDA · تأثير المخدرات في الدماغ](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
     },
     {
       "type": "heading",
@@ -99,11 +99,11 @@
     },
     {
       "type": "paragraph",
-      "text": "قد تغير المواد المسببة للإدمان إشارات المكافأة وتقوي الروابط بين المادة والإشارات المحيطة بها. كما قد يؤثر التعرض المتكرر في استجابات الضغط والعادات والتحكم التنفيذي. ويتغير الخطر بحسب الاستعداد الوراثي والمرحلة النمائية والبيئة. الإدمان حالة صحية قابلة للعلاج وليس ضعف شخصية، ولا تكفي زيادة الدوبامين وحدها لتفسير اختلاف الأشخاص في الإصابة به. [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      "text": "قد تغير المواد المسببة للإدمان إشارات المكافأة وتقوي الروابط بين المادة والإشارات المحيطة بها. كما قد يؤثر التعرض المتكرر في استجابات الضغط والعادات والتحكم التنفيذي. ويتغير الخطر بحسب الاستعداد الوراثي والمرحلة النمائية والبيئة. الإدمان حالة صحية قابلة للعلاج وليس ضعف شخصية، ولا تكفي زيادة الدوبامين وحدها لتفسير اختلاف الأشخاص في الإصابة به. [NIDA · تأثير المخدرات في الدماغ](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain) [NIAAA · الدماغ خلال الإدمان والتعافي](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
     },
     {
       "type": "paragraph",
-      "text": "قد يجمع التعافي بين العلاجات السلوكية والدعم الاجتماعي والأدوية لبعض اضطرابات استخدام المواد. ويمكن لتعديل البيئة وتقليل المحفزات أن يساعدا، لكن الرعاية تتناول الشخص وظروفه كاملة. ويوضح مقال [الكحول والدماغ](/articles/alcohol-brain-memory-emotions-behavior/) كيف تكون إشارات المكافأة جزءا واحدا من صورة بيولوجية أوسع. [المصدر · www.niaaa.nih.gov](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
+      "text": "قد يجمع التعافي بين العلاجات السلوكية والدعم الاجتماعي والأدوية لبعض اضطرابات استخدام المواد. ويمكن لتعديل البيئة وتقليل المحفزات أن يساعدا، لكن الرعاية تتناول الشخص وظروفه كاملة. ويوضح مقال [الكحول والدماغ](/articles/alcohol-brain-memory-emotions-behavior/) كيف تكون إشارات المكافأة جزءا واحدا من صورة بيولوجية أوسع. [NIAAA · الدماغ خلال الإدمان والتعافي](https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery)"
     },
     {
       "type": "heading",
@@ -111,7 +111,7 @@
     },
     {
       "type": "paragraph",
-      "text": "في مرض باركنسون يساهم فقدان الخلايا المنتجة للدوبامين في المادة السوداء في الأعراض الحركية. وهذه آلية سريرية محددة لا تثبت أن التعب أو ضعف الدافعية يدل على نقص الدوبامين. ولا تكشف تحاليل الدم أو قوائم الأعراض على الإنترنت طريقة عمله في مختلف مناطق الدماغ. يستند التقييم إلى الأعراض الفعلية والتاريخ الصحي والفحوص المناسبة. [المصدر · www.ninds.nih.gov](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)"
+      "text": "في مرض باركنسون يساهم فقدان الخلايا المنتجة للدوبامين في المادة السوداء في الأعراض الحركية. وهذه آلية سريرية محددة لا تثبت أن التعب أو ضعف الدافعية يدل على نقص الدوبامين. ولا تكشف تحاليل الدم أو قوائم الأعراض على الإنترنت طريقة عمله في مختلف مناطق الدماغ. يستند التقييم إلى الأعراض الفعلية والتاريخ الصحي والفحوص المناسبة. [NINDS · معلومات عن مرض باركنسون](https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease)"
     },
     {
       "type": "heading",
@@ -119,7 +119,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قد يفيد الابتعاد عن التحقق القهري من الهاتف أو عن روتين مرهق. لكن الحديث عن طرد الدوبامين من الدماغ أو إعادة ضبط مستقبلاته خلال مدة ثابتة ليس تفسيرا طبيا مثبتا. يبقى الدوبامين ضروريا أثناء الراحة والنشاط والتواصل. ويستحق فقدان الدافعية المستمر تقييم النوم والمزاج والأدوية والصحة والظروف، بدلا من تناول مكملات ذاتيا أو تبني تشخيص كيميائي من الإنترنت. [المصدر · pubmed.ncbi.nlm.nih.gov (1)](https://pubmed.ncbi.nlm.nih.gov/29760524/) [المصدر · nida.nih.gov](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
+      "text": "قد يفيد الابتعاد عن التحقق القهري من الهاتف أو عن روتين مرهق. لكن الحديث عن طرد الدوبامين من الدماغ أو إعادة ضبط مستقبلاته خلال مدة ثابتة ليس تفسيرا طبيا مثبتا. يبقى الدوبامين ضروريا أثناء الراحة والنشاط والتواصل. ويستحق فقدان الدافعية المستمر تقييم النوم والمزاج والأدوية والصحة والظروف، بدلا من تناول مكملات ذاتيا أو تبني تشخيص كيميائي من الإنترنت. [المصدر · pubmed.ncbi.nlm.nih.gov (1)](https://pubmed.ncbi.nlm.nih.gov/29760524/) [NIDA · تأثير المخدرات في الدماغ](https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain)"
     }
   ],
   "sources": [
@@ -128,11 +128,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/29760524/"
     },
     {
-      "label": "المصدر · nida.nih.gov",
+      "label": "NIDA · تأثير المخدرات في الدماغ",
       "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drugs-brain"
     },
     {
-      "label": "المصدر · www.ncbi.nlm.nih.gov",
+      "label": "NCBI Bookshelf · فسيولوجيا الدوبامين",
       "url": "https://www.ncbi.nlm.nih.gov/books/NBK535451/"
     },
     {
@@ -140,11 +140,11 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/9054347/"
     },
     {
-      "label": "المصدر · www.niaaa.nih.gov",
+      "label": "NIAAA · الدماغ خلال الإدمان والتعافي",
       "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/neuroscience-brain-addiction-and-recovery"
     },
     {
-      "label": "المصدر · www.ninds.nih.gov",
+      "label": "NINDS · معلومات عن مرض باركنسون",
       "url": "https://www.ninds.nih.gov/health-information/disorders/parkinsons-disease"
     }
   ],

@@ -26,7 +26,7 @@
   "category": "Business",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-08",
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-16",
   "image": {
     "src": "/articles/doordash-2026-data-breach-273-million-email-addresses.jpg",
     "alt": "رسم تحريري بالذكاء الاصطناعي لتطبيق توصيل بجوار تنبيه أمني",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "أكدت دورداش حادثا أمنيا شمل بيانات اتصال المستخدمين، بينما يسجل هاف آي بين بوند 273.9 مليون عنوان بريد إلكتروني فريد في بيانات يقال إنها مأخوذة من اختراق 2026. ولا يثبت ذلك تضرر 273.9 مليون عميل منفرد. فالشركة لم تنشر عدد الأشخاص المتأثرين، وعنوان البريد وصف قاعدة البيانات والحساب والشخص وحدات مختلفة. [دور داش، الحادث الأمني في نوفمبر 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [المصدر · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      "text": "أكدت دورداش حادثا أمنيا شمل بيانات اتصال المستخدمين، بينما يسجل هاف آي بين بوند 273.9 مليون عنوان بريد إلكتروني فريد في بيانات يقال إنها مأخوذة من اختراق 2026. ولا يثبت ذلك تضرر 273.9 مليون عميل منفرد. فالشركة لم تنشر عدد الأشخاص المتأثرين، وعنوان البريد وصف قاعدة البيانات والحساب والشخص وحدات مختلفة. [دور داش، الحادث الأمني في نوفمبر 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [Have I Been Pwned · سجل تسرب بيانات دور داش عام 2026](https://haveibeenpwned.com/Breach/DoorDash2026)"
     },
     {
       "type": "heading",
@@ -83,7 +83,7 @@
     },
     {
       "type": "paragraph",
-      "text": "أضاف هاف آي بين بوند سجل دورداش 2026 في 7 ديسمبر، ووصف مجموعة تبلغ نحو 274 مليون عنوان بريد فريد يقال إنها من الحادث. ويسجل بشكل منفصل ادعاء المهاجمين امتلاك أكثر من 300 مليون صف ونشر عينة من 6.9 مليون صف استهلاكي. ويظل ادعاء الصفوف منسوبا للمهاجمين، لا تدقيقا لعدد الضحايا المنفردين. [المصدر · haveibeenpwned.com](https://haveibeenpwned.com/Breach/DoorDash2026)"
+      "text": "أضاف هاف آي بين بوند سجل دورداش 2026 في 7 ديسمبر، ووصف مجموعة تبلغ نحو 274 مليون عنوان بريد فريد يقال إنها من الحادث. ويسجل بشكل منفصل ادعاء المهاجمين امتلاك أكثر من 300 مليون صف ونشر عينة من 6.9 مليون صف استهلاكي. ويظل ادعاء الصفوف منسوبا للمهاجمين، لا تدقيقا لعدد الضحايا المنفردين. [Have I Been Pwned · سجل تسرب بيانات دور داش عام 2026](https://haveibeenpwned.com/Breach/DoorDash2026)"
     },
     {
       "type": "subheading",
@@ -99,7 +99,7 @@
     },
     {
       "type": "paragraph",
-      "text": "تنسب دورداش الوصول إلى أدوات ذكاء اصطناعي مؤتمتة، دون أن يثبت ذلك هجوما مستقلا بالكامل أو نموذجا معينا. وتبقى التفاصيل التقنية محدودة. ويميز تقرير بليبينغ كمبيوتر في 3 ديسمبر فترة البحث عن الثغرات من 22 أكتوبر إلى 25 نوفمبر عن مدة وصول ناجح مثبتة. ولا تتحول مطالبة مجموعة لاحقة بالمسؤولية إلى إسناد صادر عن الشركة. [دور داش، الحادث الأمني في نوفمبر 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [المصدر · www.bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
+      "text": "تنسب دورداش الوصول إلى أدوات ذكاء اصطناعي مؤتمتة، دون أن يثبت ذلك هجوما مستقلا بالكامل أو نموذجا معينا. وتبقى التفاصيل التقنية محدودة. ويميز تقرير بليبينغ كمبيوتر في 3 ديسمبر فترة البحث عن الثغرات من 22 أكتوبر إلى 25 نوفمبر عن مدة وصول ناجح مثبتة. ولا تتحول مطالبة مجموعة لاحقة بالمسؤولية إلى إسناد صادر عن الشركة. [دور داش، الحادث الأمني في نوفمبر 2026](https://help.doordash.com/en-us/consumers/article/november-2026-security-incident) [BleepingComputer · التقرير الأول عن التسرب المنشور في 3 ديسمبر 2026](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)"
     },
     {
       "type": "heading",
@@ -107,7 +107,7 @@
     },
     {
       "type": "paragraph",
-      "text": "قد تجعل بيانات الاتصال رسائل التصيد أكثر إقناعا. وتنصح لجنة التجارة الفدرالية بالتواصل عبر موقع أو رقم معروف بدلا من رابط رسالة مفاجئة. افتح دورداش مباشرة للتحقق، ولا تشارك رموز الدخول، واستخدم كلمات مرور فريدة والمصادقة المتعددة حيث تتاح، وحدّث البرامج. وحتى الرسالة التي تذكر اسما أو عنوانا صحيحا تحتاج تحقق إذا طلبت رسوما أو بيانات دخول عاجلة. [المصدر · consumer.ftc.gov](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)"
+      "text": "قد تجعل بيانات الاتصال رسائل التصيد أكثر إقناعا. وتنصح لجنة التجارة الفدرالية بالتواصل عبر موقع أو رقم معروف بدلا من رابط رسالة مفاجئة. افتح دورداش مباشرة للتحقق، ولا تشارك رموز الدخول، واستخدم كلمات مرور فريدة والمصادقة المتعددة حيث تتاح، وحدّث البرامج. وحتى الرسالة التي تذكر اسما أو عنوانا صحيحا تحتاج تحقق إذا طلبت رسوما أو بيانات دخول عاجلة. [FTC · كيفية التعرف على محاولات التصيد وتجنبها](https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams)"
     }
   ],
   "sources": [
@@ -116,15 +116,15 @@
       "url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
     },
     {
-      "label": "المصدر · haveibeenpwned.com",
+      "label": "Have I Been Pwned · سجل تسرب بيانات دور داش عام 2026",
       "url": "https://haveibeenpwned.com/Breach/DoorDash2026"
     },
     {
-      "label": "المصدر · www.bleepingcomputer.com",
+      "label": "BleepingComputer · التقرير الأول عن التسرب المنشور في 3 ديسمبر 2026",
       "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
     },
     {
-      "label": "المصدر · consumer.ftc.gov",
+      "label": "FTC · كيفية التعرف على محاولات التصيد وتجنبها",
       "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams"
     }
   ],
