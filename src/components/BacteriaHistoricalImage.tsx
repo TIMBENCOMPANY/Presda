@@ -18,7 +18,7 @@ export function BacteriaHistoricalImage({ id, locale }: { id: ImageId | undefine
     <div className="mx-auto" style={{maxWidth: Math.min(image.width, image.height > image.width ? 680 : 1100)}}><LicensedEditorialImage src={image.src} alt={c.alt} width={image.width} height={image.height} /></div>
     <figcaption className="space-y-2 p-5 text-sm leading-6">
       <p>{c.caption}</p><p dir="auto"><a href={image.creditUrl} className="underline underline-offset-4" target="_blank" rel="noopener noreferrer">{image.credit}</a></p>
-      <p className="text-xs text-white/75">{license}. {l.changes}</p>
+      <p className="text-xs text-white/75">{license} {l.changes}</p>
       <p><a className="underline underline-offset-4" href={image.source} target="_blank" rel="noopener noreferrer">{l.source}</a>{" · "}<a className="underline underline-offset-4" href={image.licenseUrl} target="_blank" rel="license noopener noreferrer">{l.license}</a></p>
     </figcaption>
   </figure>;

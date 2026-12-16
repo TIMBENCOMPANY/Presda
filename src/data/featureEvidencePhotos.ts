@@ -1281,7 +1281,13 @@ const evidence: Partial<Record<string, EvidencePhoto>> = {
     height: 1100,
     source: "https://lroc.im-ldi.com/posts/1314",
     credit: "NASA/GSFC/Arizona State University",
-    license: publicDomain,
+    license: "https://lroc.im-ldi.com/about/terms",
+    licenseLabels: {
+      en: "LROC image use and credit terms",
+      fr: "Conditions d’utilisation et de crédit des images LROC",
+      es: "Condiciones de uso y atribución de imágenes de LROC",
+      ar: "شروط استخدام صور LROC ونسبها إلى مصدرها"
+    },
     captions: {
       en: "Vikram’s landing site imaged by the Lunar Reconnaissance Orbiter Camera on August 27, 2023. The lander is near the centre.",
       fr: "Le site de Vikram photographié par la caméra de Lunar Reconnaissance Orbiter le 27 août 2023. L’atterrisseur est près du centre.",

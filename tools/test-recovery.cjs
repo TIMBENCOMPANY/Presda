@@ -96,6 +96,10 @@ const { withoutRepeatedBibliography }=require('../src/lib/articleSeo.ts')
 }
 const {organizationJsonLd}=require('../src/lib/seo.ts')
 const {getFeatureEvidence,getFeatureEvidenceImages}=require('../src/data/featureEvidencePhotos.ts')
+const lunarImage=getFeatureEvidence('chandrayaan-3-india-historic-moon-landing',9)
+assert.equal(lunarImage.license,'https://lroc.im-ldi.com/about/terms')
+assert.equal(lunarImage.credit,'NASA/GSFC/Arizona State University')
+for(const lang of ['en','fr','es','ar']) assert.match(lunarImage.licenseLabels[lang],/LROC/)
 for (const key of ['brahim-diaz-real-madrid-contract-2031-report','the-rock-survivor-series-2026-appearance-anniversary']) {
   assert.equal(getFeatureEvidence(key,12),undefined)
   for(const lang of ['en','fr','es','ar']) assert.deepEqual(getFeatureEvidenceImages(key,lang),[])
