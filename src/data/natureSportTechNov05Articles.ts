@@ -302,7 +302,7 @@ export const natureSportTechNov05Articles: Article[] = [
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-05",
-    "lastUpdated": "2026-11-05",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/pele-brazil-football-legacy-editorial-collage.jpg",
@@ -320,7 +320,7 @@ export const natureSportTechNov05Articles: Article[] = [
     "content": [
       "A teenager can win a match with a brilliant moment. Becoming a name recognised far beyond football requires something larger: repeated excellence, an unforgettable stage and images that travel. Pelé brought those forces together. His story begins with a boy learning the game in Brazil and expands through Santos, the national team and a public life in which a short nickname became a language of its own.",
       "## From Edson to Pelé",
-      "Edson Arantes do Nascimento was born on 23 October 1940 in Três Corações and grew up in Bauru. The FIFA Museum records his Santos career beginning in 1956 and his Brazil debut the following year, at sixteen. The childhood story is compelling without adding an invented training scene to every gap. What is clear is the astonishing speed with which a young club player reached the international stage. [FIFA Museum: Pelé’s life and recollections](https://www.fifamuseum.com/en/explore/fifamuseumplus/blog/Pel--a-life-in-his-o)",
+      "Edson Arantes do Nascimento, known as Pelé, was born on 23 October 1940 in Três Corações and grew up in Bauru. The FIFA Museum dates his first season at Santos to 1956. By 1957, at the age of sixteen, he was already playing for Brazil. [FIFA Museum: Pelé’s life and recollections](https://www.fifamuseum.com/en/explore/fifamuseumplus/blog/Pel--a-life-in-his-o)",
       "## 1958: a teenager on the biggest stage",
       "At seventeen, he helped Brazil win the 1958 World Cup in Sweden, scoring twice in the 5–2 final victory over the hosts. The impression was not simply that a young player could score. He combined technique, movement and composure under extraordinary attention. The FIFA Museum describes him as football’s first global superstar. That label captures the scale of his recognition; the game already had celebrated international players before his arrival. [FIFA Annual Report 2022: Pelé](https://publications.fifa.com/en/annual-report-2022/in-memoriam-2022/)",
       "## Three titles, three different experiences",
