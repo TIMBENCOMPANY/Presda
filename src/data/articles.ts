@@ -30587,7 +30587,7 @@ export const articles: Article[] = [
   "excerpt": "Hakimi’s club pathway, selected honours and Morocco milestones, with an explanation of why trophies, international achievements and individual awards measure different things.",
   "category": "Sport",
   "date": "2026-06-24",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-17",
   "author": "PRESDA Editorial",
   "coverImage": "/articles/achraf-hakimi-presda-ai-editorial-2026.jpg",
   "heroPreserveAspect": true,
@@ -30605,7 +30605,7 @@ export const articles: Article[] = [
     "Hakimi was part of Morocco’s 2022 men’s World Cup semi-final team. Morocco also won men’s Olympic bronze in 2024, defeating Egypt 6–0; CAF’s report identifies Hakimi as captain and records his late free-kick. A World Cup run and an Olympic medal belong to different competitions and should be described separately. [FIFA](https://www.fifa.com/fifaplus/en/articles/morocco-history-makers-at-qatar-2022-world-cup) [CAF 2024](https://www.cafonline.com/news/morocco-make-history-with-commanding-bronze-medal-victory-over-egypt/)",
     "His career also reflects how national-team identity and professional development can cross borders. Being born and trained in Spain is compatible with representing Morocco. That is a biographical connection, not a reason to assign private motives or treat one player as speaking for every supporter.",
     "## What an individual award establishes",
-    "CAF named Hakimi its Men’s Player of the Year for 2025. That is individual recognition for a stated year, distinct from a club trophy or a national team’s tournament placing. Later honours should be added with their own date and source rather than silently folded into an undated total. [CAF 2025](https://www.cafonline.com/news/achraf-hakimi-ghizlane-chebbak-lead-morocco-s-golden-night-at-caf-awards-2025/)",
+    "In Rabat on 19 November 2025, the Confederation of African Football named Hakimi its Men’s Player of the Year. Morocco took both individual honours that evening. Ghizlane Chebbak won the women’s award. [CAF: 2025 individual award](https://www.cafonline.com/news/achraf-hakimi-ghizlane-chebbak-lead-morocco-s-golden-night-at-caf-awards-2025/)",
     "The useful summary is therefore a set of documented achievements, not a single number claiming to settle his standing among all defenders. This is PRESDA’s sourced editorial profile, not a scouting report based on private performance data or an interview with Hakimi.",
     "The hero is an AI editorial depiction of Hakimi created for PRESDA, not an original event photograph or evidence of a particular match. Read more about Morocco’s football context in [our Yassine Bounou profile](/articles/yassine-bounou-africas-safest-hands/) and [Sport coverage](/category/sport/)."
   ],
