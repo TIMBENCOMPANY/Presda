@@ -30,7 +30,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-02",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/estonia-digital-government-tallinn.png",
     "alt": "Ilustración de Tallin al anochecer, con la bandera de Estonia y una persona usando un teléfono, sin representar un servicio público concreto"
@@ -150,7 +150,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Al comparar países, el denominador es decisivo. El porcentaje de servicios con canal digital, el de usuarios, el de operaciones completadas y la puntuación de un indicador europeo responden a preguntas distintas. Este artículo no convierte el eslogan oficial de disponibilidad en una tasa de finalización universal auditada de forma independiente."
+      "text": "Imaginemos a dos personas que inician por internet la solicitud de residencia electrónica. Una recoge la tarjeta en persona y la otra no puede desplazarse al punto de recogida. La lista de servicios disponibles en línea es idéntica en ambos casos. Para medir la tasa de finalización hay que saber qué proporción de solicitantes culmina el trámite. [e-Estonia: cronología oficial y afirmaciones digitales](https://e-estonia.com/story/) [e-Residency: recogida presencial del documento](https://learn.e-resident.gov.ee/hc/en-gb/articles/35375205372817-How-to-collect-your-e-Residency-digital-ID-card)"
     },
     {
       "type": "heading",
