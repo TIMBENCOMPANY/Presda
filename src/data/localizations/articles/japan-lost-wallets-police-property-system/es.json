@@ -26,7 +26,7 @@
   "category": "World",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-09",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/japan-lost-wallets-police-property-system.jpg",
     "alt": "Ilustración editorial de IA de un policía japonés devolviendo una cartera",
@@ -44,7 +44,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La página policial, actualizada el 2 de marzo de 2026, registra 4.538.244 avisos de objetos encontrados recibidos en 2025 y 4.508.824.075 yenes entregados. Otra tabla, de tratamientos finalizados, recoge 3.229.585.264 yenes devueltos. Son datos de Tokio, no de todo Japón. Recepción y resolución son medidas administrativas distintas, no una única cohorte. [Policía de Tokio - devolución de objetos perdidos en 2025](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)"
+      "text": "La policía de Tokio registró 4.538.244 partes de objetos encontrados en 2025. El efectivo entregado sumó 4.508.824.075 yenes. Otra tabla recoge los 4.498.284 casos tramitados ese año e indica que se devolvieron 3.229.585.264 yenes a sus dueños. Dividir el dinero devuelto entre el recibido mezclaría dos grupos. Una cartera encontrada en diciembre puede recogerse en enero. [Policía de Tokio - devolución de objetos perdidos en 2025](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)"
     },
     {
       "type": "table",

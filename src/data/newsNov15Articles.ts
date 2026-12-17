@@ -2339,7 +2339,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "Article",
     "date": "2026-12-09",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -2356,7 +2356,7 @@ export const newsNov15Articles: Article[] = [
     "content": [
       "A lost wallet in Japan can travel through an unusually organized chain: a finder, a shop or station employee, a neighbourhood police box and a specialist lost-property centre. Honest individual choices start that journey, but institutions help finish it. Tokyo’s official 2025 figures record 226,993 wallets returned to owners among 337,601 wallets whose handling was completed that year. That is about 67.2% of those processed wallets, not a nationwide probability that any lost wallet will come back. [Tokyo Metropolitan Police: 2025 lost-property tables, updated March 2, 2026](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)",
       "## What the Tokyo statistics really measure",
-      "The Tokyo Metropolitan Police page, updated March 2, 2026, reports 4,538,244 found-property reports received in 2025. Cash handed in totalled ¥4,508,824,075. In the separate table of completed handling, ¥3,229,585,264 was returned to owners. These are Tokyo figures, not all-Japan totals. Received property and processed property are different administrative measures and should not be treated as a single matched group. [Tokyo Metropolitan Police: 2025 lost-property tables, updated March 2, 2026](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)",
+      "Tokyo police recorded 4,538,244 found-property reports in 2025. Cash handed in totalled ¥4,508,824,075. A separate table covers 4,498,284 cases processed that year, including ¥3,229,585,264 returned to owners. Dividing the cash returned by the cash received would mix two groups. A wallet found in December, for example, might be collected in January. [Tokyo Metropolitan Police: 2025 lost-property tables, updated March 2, 2026](https://www.keishicho.metro.tokyo.lg.jp/about_mpd/jokyo_tokei/kakushu/kaikei.html)",
       "[[FEATURES51_749]]",
       "## The system behind the reassuring stories",
       "Japan’s National Police Agency tells finders to return property promptly or report it to a police station or police box. Inside a managed facility, the first contact is the manager. This creates a recognized destination for an object that would otherwise depend on improvised searches or online appeals. The owner can submit a lost-property report with identifying details, allowing police to compare the description with what was handed in. [Japan National Police Agency: reporting finds and finder rights](https://www.npa.go.jp/bureau/soumu/ishitsubutsu/otoshimono/en/pickedup-institution.html) [Tokyo Metropolitan Police: lost-and-found guide](https://www.keishicho.metro.tokyo.lg.jp/multilingual/english/finding_services/lost_and_found/index.html)",
@@ -12412,7 +12412,7 @@ export const newsNov15Articles: Article[] = [
     "category": "History",
     "schemaType": "Article",
     "date": "2026-11-29",
-    "lastUpdated": "2026-11-29",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -12428,7 +12428,7 @@ export const newsNov15Articles: Article[] = [
       "Accessibility"
     ],
     "content": [
-      "Louis Braille changed reading by designing a compact system that could be read and written through touch. He developed an initial version while still a teenager and published his method in 1829. Its six-dot cell became the foundation of a worldwide family of reading and writing codes. The achievement was not that a blind child learned to imitate sighted readers. It was that a blind inventor helped redesign access to written language. [Library of Congress: Louis Braille, his legacy and influence](https://loc.gov/exhibits/louis-braille/overview.html) [Library of Congress NLS: how braille works and its publication history](https://www.loc.gov/nls/services-and-resources/informational-publications/about-braille/)",
+      "Louis Braille began developing his writing system as a teenager. His first publication in 1829 showed how to use raised dots for words, music and plainsong. A reader could feel the pattern with a fingertip. A writer could make the same pattern, one cell at a time, using a small set of positions arranged in two columns. [Library of Congress: Louis Braille, his legacy and influence](https://loc.gov/exhibits/louis-braille/overview.html) [Louis Braille, 1829: English translation of the original publication](https://www.duxburysystems.org/downloads/library/history/lb_1829/english.htm) [Library of Congress NLS: how braille works and its publication history](https://www.loc.gov/nls/services-and-resources/informational-publications/about-braille/)",
       "His story is often told as a single flash of inspiration. It is more revealing as a history of patient revision, earlier experiments and readers whose needs had not been adequately served. The system’s influence also depended on teachers, transcribers and blind communities who carried it beyond its inventor’s lifetime. [Perkins School for the Blind: archival research on Braille and the Barbier myth](https://www.perkins.org/braille-barbier/) [Library of Congress NLS: Louis Braille and official adoption in 1854](https://www.loc.gov/nls/new-materials/book-lists/louis-braille-1809-1852/)",
       "## A childhood in Coupvray",
       "Braille was born on January 4, 1809, in Coupvray, east of Paris. The museum in his birthplace traces his blindness to an accident in his father’s saddlery workshop when he was three. Its account distinguishes the injury from the later loss of sight in both eyes. This childhood history should not be embellished into a modern diagnosis from surviving biographical descriptions. [Musée Louis Braille: biography and childhood](https://www.museelouisbraille.com/en/biographie)",
