@@ -10,7 +10,7 @@ export const newsSportTechNov08Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-08",
-    "lastUpdated": "2026-11-08",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -41,7 +41,7 @@ export const newsSportTechNov08Articles: Article[] = [
       "## What the annual crown does and does not settle",
       "EFE reports that the title also secures Boca a place in the 2027 Copa Libertadores group stage. Other competitions remain separate opportunities, including the Clausura knockout route. Their outcomes cannot be read into the November 7 celebration. A trophy already won and a trophy still being pursued are different facts, even when both appear in the same club’s end-of-season ambitions. [EFE: Valencia winner and final annual standings](https://efe.com/deportes/2026-11-08/boca-juniors-campeon-tabla-anual-enner-valencia/)",
       "## The result in perspective",
-      "The annual table explains consistency; the final goal explains how close the finish became. Both belong in the account. Reducing the story to one spectacular instant misses the points earned earlier, while treating it only as a standings calculation misses the uncertainty of the last match. Boca’s achievement combines those two scales: a season’s accumulation decided in its final, nerve-racking moments.",
+      "Boca lists four wins to finish the run. A 2-1 win over Talleres was followed by three 1-0 victories against Independiente, River and Defensa. A single goal separated the sides in every match, even as Boca collected all twelve points. [Boca Juniors: official title and match report](https://www.bocajuniors.com.ar/noticias/campeones)",
       "Related reading: [The brothers behind Adidas and Puma](/articles/adidas-puma-dassler-brothers-rival-shoe-empires/).",
       "Related reading: [Pelé and the making of a global football icon](/articles/pele-boy-football-first-global-superstar/)."
     ],

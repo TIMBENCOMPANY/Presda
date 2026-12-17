@@ -1015,7 +1015,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-12-14",
-    "lastUpdated": "2026-12-14",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -1040,7 +1040,7 @@ export const newsNov15Articles: Article[] = [
       "The FA’s career overview, displayed with a December 13 update, lists 93 senior England goals in 127 appearances. Its appearances record separately identifies November 2026 as the moment Kane reached 126 caps and passed Peter Shilton. Those figures describe different points in time, not competing totals. His scoring record began with a debut goal, and he passed Wayne Rooney’s national record with his 54th goal against Italy in March 2023. The date attached to a statistic is essential when a player remains active. [The FA: England career statistics](https://www.englandfootball.com/articles/2026/Oct/06/harry-kane-england-career-in-numbers-20260610) [The FA: England appearances record](https://www.englandfootball.com/articles/2022/Aug/22/england-mens-senior-all-time-record-appearances-international-caps)",
       "## Individual recognition within a team sport",
       "In his acceptance remarks reported by the FA, Kane credited teammates and coaches at Bayern and England. That acknowledgement offers a useful way to read an individual trophy. A forward’s finishing depends partly on chances created around him, while captaincy involves responsibilities that a goals total cannot fully measure. A public vote captures support for a sporting year; it is not a laboratory ranking of athletes across different disciplines. [The FA: BBC Sports Personality result and public vote](https://www.englandfootball.com/articles/2026/Dec/13/harry-kane-wins-bbc-spoty-20261312)",
-      "The distinction adds a new chapter to a career already measured in international records and major individual honours. Its lasting significance lies in the combination: sustained performance, leadership and an audience willing to recognise both. The result is established; future appearances and goals will continue to change the career ledger.",
+      "Kane singled out Vincent Kompany and Thomas Tuchel in his speech. His thanks spanned the two dressing rooms he had just mentioned, Bayern Munich and England. He also described what captaining England meant to him. [The FA: BBC Sports Personality result and public vote](https://www.englandfootball.com/articles/2026/Dec/13/harry-kane-wins-bbc-spoty-20261312)",
       "Explore the earlier chapter of [Kane’s 2026 Ballon d’Or](/articles/harry-kane-ballon-dor-2026-england-25-year-wait/)."
     ],
     "references": [
@@ -21312,7 +21312,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-24",
-    "lastUpdated": "2026-11-24",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -21348,7 +21348,7 @@ export const newsNov15Articles: Article[] = [
       "## A football identity beyond the pitch",
       "The Shanghai project joins other ways in which Ronaldo’s public identity reaches audiences beyond live matches. Readers can compare that shift with [PRESDA’s report on Ronaldo and Thierry Henry’s Day 1s television project](/articles/cristiano-ronaldo-thierry-henry-day-1s-paramount-series/). These are different activities, with different collaborators and evidence, rather than one undifferentiated business claim.",
       "The museum’s location inside a department-store complex also places sports storytelling within an everyday urban destination. As editorial analysis, that can lower the barrier between a dedicated fan attraction and casual curiosity. It does not establish attendance totals, investment value or commercial success, none of which is documented here.",
-      "The confirmed opening and unveiling stand on their own. The seven-metre figure is the most visible element, but the more enduring test is whether the exhibition gives visitors a clear, accurately labelled account of the career behind the celebration."
+      "For visitors, the useful landmark is Building C of the First Department Store. City News Service places the museum on its third floor. The seven-metre figure is only part of the attraction, which the report divides into ten themed zones. [City News Service: Shanghai statue and museum opening, November 21, 2026](https://www.citynewsservice.cn/events/exhibition/worlds-tallest-statue-of-ronaldo-unveiled-in-shanghai-zmza7ak8)"
     ],
     "references": [
       {
@@ -21818,7 +21818,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-22",
-    "lastUpdated": "2026-11-22",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -21859,7 +21859,7 @@ export const newsNov15Articles: Article[] = [
       "Tokyo, Vienna, Paris and Turin then supplied four titles. The official final report gives Alcaraz a 22–1 record across that closing stretch. His [Vienna title against Alex de Minaur](/articles/carlos-alcaraz-vienna-open-2026-final-de-minaur/) and [first Paris Masters victory over Shelton](/articles/carlos-alcaraz-first-paris-masters-title-shelton-2026/) form the immediate background to the season-ending breakthrough, rather than isolated additions to a trophy count.",
       "### Winning through the week’s physical questions",
       "In Turin, Alcaraz played with visible strapping on his left leg and received a medical timeout during the Medvedev match. The tournament report nevertheless describes him moving freely in the final. It is possible to report the treatment and the observed performance without diagnosing the condition or claiming that the strapping itself explains the result. [Nitto ATP Finals: official 2026 final report](https://www.nittoatpfinals.com/en/news/alcaraz-zverev-nitto-atp-finals-2026-sunday)",
-      "The meaningful competitive fact is that he completed the round robin, survived the semifinal and maintained the movement needed to challenge Zverev’s serve and cover the court. His closing form does not erase the months lost earlier in the year. It shows how different the finish of a season can look from its interrupted middle.",
+      "The final changed two head-to-head records in different ways. Alcaraz extended his overall lead against Zverev to eight wins to six. Indoors, he still trailed by three wins to one, having just beaten Zverev under a roof for the first time. [Nitto ATP Finals: official 2026 final report](https://www.nittoatpfinals.com/en/news/alcaraz-zverev-nitto-atp-finals-2026-sunday)",
       "## What the trophy changes in his career record",
       "Alcaraz became the third Spanish champion at the event, after Manuel Orantes in 1976 and Corretja in 1998. He also joined Andre Agassi, Roger Federer and Novak Djokovic as the fourth man to combine titles at all four Grand Slam tournaments with the season-ending championship. The achievement adds a distinct event to an already varied record, rather than another title on the same familiar stage. [Nitto ATP Finals: official 2026 final report](https://www.nittoatpfinals.com/en/news/alcaraz-zverev-nitto-atp-finals-2026-sunday)",
       "The tournament’s separate statistical review places him on 17 ATP “Big Titles”: seven majors, nine Masters 1000 trophies and this ATP Finals crown. That equals Jannik Sinner’s total under the ATP’s definition, which also includes Olympic singles gold medals. Alcaraz has not won that Olympic gold; the definition of the category should not be mistaken for a list of every type of title he personally holds. [Nitto ATP Finals: Alcaraz’s 17 Big Titles](https://www.nittoatpfinals.com/en/news/alcaraz-nitto-atp-finals-2026-big-titles)",
@@ -22032,7 +22032,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-22",
-    "lastUpdated": "2026-11-22",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -22079,7 +22079,7 @@ export const newsNov15Articles: Article[] = [
       "For supporters, the separation is not merely administrative. A continental run brings opponents from other leagues, travel and the possibility of a decisive match away from the home ground. The title’s emotional weight comes partly from that setting and partly from the gap since 2008. It does not require pretending that the intervening years contained no domestic success or memorable football.",
       "### A club identity shaped by international nights",
       "PRESDA’s feature on [Diego Maradona’s footballing legacy](/articles/diego-maradona-genius-napoli-life-death-legacy/) examines a wider Argentine tradition in which club, place and public memory become closely connected. Boca’s latest success belongs to its own contemporary team and campaign. Invoking that broader culture can explain the audience’s investment without assigning the 2026 result to a romantic idea of destiny.",
-      "The players still had to produce the goals and preserve the clean sheet. Stories about a club’s identity become convincing when attached to those actions: the midfielder’s opening strike, the cross and finish after halftime, the semifinal recovery and the penalty shootout survived months earlier. Those details give the championship an identifiable footballing shape.",
+      "One moment in the final captures how Boca created space. Villa lifted the ball over his marker, then used his left foot to cross for Merentiel. The move shifted the danger from the wing to the front of goal. [Boca Juniors: official final report and starting lineup](https://www.bocajuniors.com.ar/noticias/mistica-copera)",
       "## What comes after the breakthrough",
       "Winning the Sudamericana qualifies Boca to contest the 2027 Recopa against the Libertadores champion. At the time of Boca’s final report, that opponent was still to be decided in the upcoming final between Estudiantes de La Plata and Palmeiras. The qualification is confirmed; naming a winner of that later match in advance would go beyond the available result. [Boca Juniors: official final report and starting lineup](https://www.bocajuniors.com.ar/noticias/mistica-copera)",
       "PRESDA’s reporting on [football supporters, loyalty and rivalry](/articles/football-fans-psychology-passion-rivalry-violence/) helps explain why the end of an 18-year wait becomes more than a number. In Barranquilla, however, the decisive facts remain direct: Boca beat Atlético Mineiro 2–0, won its third Sudamericana and brought a continental trophy back into a record that had last changed in 2008."
@@ -26252,7 +26252,7 @@ export const newsNov15Articles: Article[] = [
     "category": "AI",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -26295,7 +26295,7 @@ export const newsNov15Articles: Article[] = [
       "Snap describes Easy Lens CLI as free with a Snapchat account. That statement applies to its tool. Creators should check the separate access and usage conditions of whichever AI assistant or asset service they choose; the announcement is not a universal promise about every external tool’s cost.",
       "The practical value should therefore be assessed through an actual project: how much revision it needs, whether the final experience works and what the complete workflow costs. A claim that an idea can become a game in a day is a company capability claim, not an independently measured completion time for every kind of project.",
       "## A wider doorway into AR creation",
-      "The release puts a familiar question in a new setting: what becomes possible when describing an experience is enough to begin building it? More people may be able to make a prototype, but the quality of what reaches an audience will still depend on design, testing and review. Lowering the barrier to entry does not make every output worth publishing.",
+      "Snap says creators can send a Lens to their phone for testing. Try a simple check with a virtual hat. Turn your head, move out of frame and come back. If the hat follows you at first but disappears on your return, you now have a specific sequence to reproduce before publishing. [Snap: Easy Lens CLI launch, November 18, 2026](https://newsroom.snap.com/introducing-easy-lens-cli)",
       "PRESDA’s discussion of [whether AI can become conscious](/articles/can-artificial-intelligence-ever-become-conscious/) addresses a different question about intelligent systems. Here the immediate story is practical: an assistant can help operate a creation pipeline. The creator remains responsible for deciding what that pipeline should produce and whether it is ready for Snapchat."
     ],
     "references": [
@@ -26625,7 +26625,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-19",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -26675,7 +26675,7 @@ export const newsNov15Articles: Article[] = [
       "## How to read his season from here",
       "The strongest next assessments will keep competitions and time periods explicit. Later playoff statistics should not silently replace the regular-season totals attached to this award. New honours, injuries or contract developments would each require their own dated confirmation.",
       "The immediate achievement is already clear. In 18 league appearances, Griezmann combined scoring and creation strongly enough to lead Orlando’s contribution total and win support across all three voting groups. A famous arrival became a recognised MLS performer through documented work, not merely through the announcement of a transfer.",
-      "The award does not settle every debate about his season or his future. It does establish how MLS judged this first campaign among its experienced newcomers. That is a substantial conclusion, and one that can be celebrated without inventing a trophy ceremony, a quotation or a postseason outcome."
+      "Guilherme came closest among club voters. His 35.48% was 9.68 percentage points behind Griezmann’s 45.16%. Among players, the gap between them was 37.5 points. [MLS: official November 17 Newcomer of the Year announcement](https://www.mlssoccer.com/news/orlando-city-sc-forward-antoine-griezmann-named-2026-mls-newcomer-of-the-year)"
     ],
     "references": [
       {

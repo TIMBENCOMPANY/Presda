@@ -225,7 +225,7 @@ export const sanHboParisNov08Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-08",
-    "lastUpdated": "2026-11-08",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -261,7 +261,7 @@ export const sanHboParisNov08Articles: Article[] = [
       "## What the players said afterwards",
       "Alcaraz praised Shelton’s level and resilience, while describing the Paris title as a goal his team had pursued through earlier disappointments. Shelton congratulated him and highlighted the difficulty of winning consecutive indoor titles in Vienna and Paris. These reactions were reported from the ceremony by Sky Sports. They point to mutual respect after a close final, rather than a rivalry that needs invented hostility to make it compelling. [Sky Sports: final report and trophy-ceremony reactions](https://www.skysports.com/tennis/news/13609753/atp-paris-masters-carlos-alcaraz-beats-ben-shelton-to-claim-fifth-title-of-2026-after-avenging-us-open-defeat)",
       "## Why this trophy matters",
-      "The tournament’s official programme had set this final as the centrepiece of November 8. Alcaraz left with the trophy and a first Paris title to place beside his established achievements elsewhere. The result rewards adaptability: survival under first-set pressure, a recovery after losing serve, and precision at the finish. It is a specific milestone in a continuing career, with its own score and its own story. [Rolex Paris Masters: the November 8 finals programme](https://www.rolexparismasters.com/en/news/article/finals-singles-doubles-wheelchair-tennis-alcaraz-shelton)",
+      "The November 8 programme listed the final. Europa Press recorded the result later that day. The 7-6(5), 7-5 win gave Alcaraz his fifth title of the season at the last Masters 1000 event of the year. [Rolex Paris Masters: the November 8 finals programme](https://www.rolexparismasters.com/en/news/article/finals-singles-doubles-wheelchair-tennis-alcaraz-shelton) [Europa Press: score, title totals and Alcaraz’s reaction](https://www.europapress.es/deportes/tenis-00166/noticia-alcaraz-venga-shelton-conquista-paris-20261108173312.html)",
       "Related reading: [Zverev’s rise to world No. 1 and the wider ranking story](/articles/alexander-zverev-first-world-number-one-ranking/).",
       "Related reading: [Alcaraz’s Vienna title before his Paris breakthrough](/articles/carlos-alcaraz-vienna-open-2026-final-de-minaur/)."
     ],

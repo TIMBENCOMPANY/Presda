@@ -10,12 +10,12 @@ export const currentNewsNov13Articles: Article[] = [
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-13",
-    "lastUpdated": "2026-11-13",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/spain-housing-wage-protests-madrid.jpg",
-    "coverAlt": "Illustrated crowd carrying housing and wage placards in Madrid",
+    "coverAlt": "AI illustration of protesters carrying Spanish flags and a sign with a house symbol",
     "headlineHighlights": {
       "red": "housing and wage protests",
       "gold": "nationwide strike"

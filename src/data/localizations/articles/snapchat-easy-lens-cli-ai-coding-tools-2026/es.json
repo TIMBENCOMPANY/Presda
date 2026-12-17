@@ -25,7 +25,7 @@
   "category": "AI",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-20",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/snapchat-easy-lens-cli-ai-coding-tools-2026.jpg",
     "alt": "Ilustración editorial facilitada de efectos AR imaginarios en un teléfono, sin verificar como captura de Easy Lens CLI.",
@@ -170,7 +170,7 @@
     },
     {
       "type": "paragraph",
-      "text": "¿Qué cambia cuando describir una experiencia basta para empezar a construirla? Más personas pueden prototipar, pero la calidad sigue dependiendo del diseño, las pruebas y la revisión. Bajar la barrera no hace que cada resultado merezca publicarse."
+      "text": "Snap permite enviar una Lens al móvil para probarla. Haz la prueba con un sombrero virtual. Gira la cabeza, sal del encuadre y vuelve a entrar. Si el sombrero sigue el movimiento pero desaparece al volver, ya tienes una secuencia concreta para reproducir el fallo antes de publicar. [Snap, lanzamiento de Easy Lens CLI](https://newsroom.snap.com/introducing-easy-lens-cli)"
     },
     {
       "type": "paragraph",
