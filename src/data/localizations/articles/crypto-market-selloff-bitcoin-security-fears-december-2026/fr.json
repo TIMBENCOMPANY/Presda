@@ -48,7 +48,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Les agrégats varient selon le fournisseur, les jetons retenus et l’heure. Cet article retient la formulation étayée d’une baisse de valeur rapportée supérieure à 200 milliards, avec ses limites. Pour comparer deux chiffres, il faut aligner fournisseur, périmètre et deux instants de mesure. [Axios · Chute des cryptomonnaies le 5 décembre](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [CoinGecko · Calcul de la capitalisation](https://www.coingecko.com/en/methodology)"
+      "text": "Le 5 décembre à 7 h, heure de New York, Axios évaluait le marché mondial à 1 718 milliards de dollars selon les données de CoinGecko, en baisse de 203 milliards en 24 heures. CoinGecko multiplie le cours de chaque actif par la quantité en circulation. Une baisse du cours modifie donc aussi la valeur attribuée aux unités qui n’ont pas changé de mains ce jour-là. [Axios · Chute des cryptomonnaies le 5 décembre](https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security) [CoinGecko · Calcul de la capitalisation](https://www.coingecko.com/en/methodology)"
     },
     {
       "type": "table",
