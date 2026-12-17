@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/polygraph-interrogation-ai.png",
     "alt": "Ilustración editorial generada por IA de un interrogatorio, con una persona sentada a la derecha y un polígrafo visible, sin representar un caso real"
@@ -126,7 +126,7 @@
     },
     {
       "type": "paragraph",
-      "text": "También intentamos detectar sin aparatos. El metaanálisis de Charles Bond y Bella DePaulo de 2006 sintetizó 206 documentos con 24.483 evaluadores. Sin ayudas ni entrenamiento especial, los juicios verdad-mentira acertaban alrededor del 54 %. Estadísticamente supera el azar, pero ofrece una ventaja modesta. No es una cifra de precisión del polígrafo ni una puntuación universal para profesionales, conversaciones o tipos de engaño. Hay que mantener separados esos resultados. [Bond y DePaulo, 2006](https://pubmed.ncbi.nlm.nih.gov/16859438/)"
+      "text": "En 2006, Bond y DePaulo analizaron 206 documentos con datos de 24.483 personas que juzgaban la sinceridad de otras. Sin formación ni equipos especiales, acertaron de media el 54 % de las veces. Reconocieron el 61 % de las afirmaciones verdaderas, pero solo detectaron el 47 % de las mentiras. Son resultados de juicios humanos sin polígrafo. [Bond y DePaulo, 2006](https://pubmed.ncbi.nlm.nih.gov/16859438/)"
     },
     {
       "type": "paragraph",

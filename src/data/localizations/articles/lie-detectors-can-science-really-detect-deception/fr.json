@@ -28,7 +28,7 @@
   "category": "Science",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-10-11",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/polygraph-interrogation-ai.png",
     "alt": "Illustration éditoriale générée par IA d’un interrogatoire avec une personne assise à droite et un polygraphe visible, sans représenter une affaire réelle"
@@ -126,7 +126,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Nous essayons aussi de détecter sans appareil. La méta-analyse de Charles Bond et Bella DePaulo de 2006 rassemblait 206 documents et 24 483 évaluateurs. Sans aide ni entraînement particulier, leurs jugements vérité-mensonge étaient corrects en moyenne à environ 54 %. C’est statistiquement supérieur au hasard, mais l’avantage reste modeste. Ce n’est ni un taux du polygraphe ni une note universelle pour tous les professionnels, conversations ou types de tromperie. [Bond et DePaulo, 2006](https://pubmed.ncbi.nlm.nih.gov/16859438/)"
+      "text": "En 2006, Bond et DePaulo ont analysé 206 documents réunissant 24 483 personnes chargées de juger la sincérité d’autrui. Sans formation ni équipement particuliers, elles ont donné en moyenne 54 % de réponses justes. Elles ont reconnu 61 % des propos véridiques mais détecté seulement 47 % des mensonges. Ces chiffres portent sur des jugements humains sans polygraphe. [Bond et DePaulo, 2006](https://pubmed.ncbi.nlm.nih.gov/16859438/)"
     },
     {
       "type": "paragraph",
