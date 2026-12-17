@@ -1659,7 +1659,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-12-10",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -1686,7 +1686,7 @@ export const newsNov15Articles: Article[] = [
       "## From a famous visitor to sustained conservation",
       "Vantara’s November 2026 announcement of a ten-year partnership in Madagascar illustrates the difference between an appearance and a programme. It outlines plans for care, capacity-building and possible rewilding in animals’ range country. These are commitments whose implementation must be followed, not completed outcomes that can be credited to Neymar’s December visit. Conservation is evaluated over time, through evidence about animals, habitats and institutions, rather than the reach of a launch-day post. [Vantara official resources and Madagascar partnership announcement](https://vantara.in/en/resources)",
       "## What readers can responsibly take from the visit",
-      "The verified story is a public visit, an expression of support and participation in an animal-ambulance inauguration. Its interest lies in the meeting of sport, philanthropy and public attention. It is reasonable to examine the rescue work that attention highlights. It is not reasonable to turn an endorsement into proof of a donation amount or ecological impact. Readers can follow subsequent reports for the ambulance’s operator and activity, while keeping the public event separate from a financial transaction or an independently measured conservation result.",
+      "ThePrint describes a partnership with Vantara to donate an animal ambulance. Even an invoice for the vehicle would leave a question open. Who covered which part of the bill? The report gives no breakdown of contributions. [ThePrint contemporaneous report reproducing the ANI announcement](https://theprint.in/feature/har-har-mahadev-neymar-first-india-visit-vantara/3121036/)",
       "For the distinction between captive survival and wild recovery, read [the Arabian oryx’s conservation story](/articles/arabian-oryx-extinct-wild-conservation-comeback/)."
     ],
     "references": [
@@ -2075,7 +2075,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-12-09",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -2102,7 +2102,7 @@ export const newsNov15Articles: Article[] = [
       "### Two expansion plans, not one interchangeable total",
       "The 210-plus food-store partnership and One Retail’s 1,000-point multibrand target have different scopes and deadlines. They should not be added together or treated as competing estimates of the same network. Expansion also requires sites, staffing, inventory and distribution capacity. Celebrity backing can increase visibility, but the published statement does not quantify Hakimi’s personal funding of those requirements. [H&S Group: Hakimi investment announcement, December 5, 2026](https://hns.ma/achraf-hakimi-rejoint-le-capital-de-one-retail-et-sassocie-a-lambition-dun-acteur-majeur-du-commerce-moderne-au-maroc/) [Casino and H&S: franchise partnership, May 26, 2025, original release](https://echanges.dila.gouv.fr/OPENDATA/AMF/MKW/2025/05/FCMKW138806_20250526.pdf)",
       "## Why the sports connection matters",
-      "The Intersport project gives the partnership a direct connection to sporting-goods retail and the group’s stated aim of widening access to equipment. That is a commercial ambition with a potential social benefit, not a measured increase in youth participation. Future openings, local sourcing, jobs and affordable products will provide stronger evidence of impact than the prominence of the investor. The verified development is meaningful enough without inventing a valuation or describing it as a takeover of Monoprix. [H&S Group: Hakimi investment announcement, December 5, 2026](https://hns.ma/achraf-hakimi-rejoint-le-capital-de-one-retail-et-sassocie-a-lambition-dun-acteur-majeur-du-commerce-moderne-au-maroc/) [Le Matin: investment terms and business context, December 7, 2026](https://lematin.ma/economie/moncef-belkhayat-convoque-achraf-hakimi-dans-son-onze-de-one-retail/379658)"
+      "H&S says its plans for Intersport in Morocco aim to put sports equipment within more people’s reach. A family buying a child’s first pair of football boots would have two useful measures of that promise. How far is the nearest store, and how much does the least expensive pair in the right size cost? [H&S Group: Hakimi investment announcement, December 5, 2026](https://hns.ma/achraf-hakimi-rejoint-le-capital-de-one-retail-et-sassocie-a-lambition-dun-acteur-majeur-du-commerce-moderne-au-maroc/) [Le Matin: investment terms and business context, December 7, 2026](https://lematin.ma/economie/moncef-belkhayat-convoque-achraf-hakimi-dans-son-onze-de-one-retail/379658)"
     ],
     "references": [
       {
@@ -2523,7 +2523,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-12-08",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -2550,7 +2550,7 @@ export const newsNov15Articles: Article[] = [
       "### Why the control distinction matters",
       "The IFR describes its purpose as protecting and promoting the sustainability of English football for supporters and local communities. Approval is a governance checkpoint, not a sporting forecast. It cannot guarantee trophies, future revenues or the commercial success of the investment. Investors’ wealth and reputation should not substitute for evidence about a club’s actual plans. [UK government: Independent Football Regulator](https://www.gov.uk/government/organisations/independent-football-regulator)",
       "## What supporters can assess next",
-      "The useful next evidence will be a clear completion notice and any concrete changes to governance or investment plans. Until those are published, the verified development is narrower but still important: a Bhatia-led consortium with Bezos-linked fund backing has cleared the stated regulatory stage, while FSG remains in charge. Supporters can separate that confirmed structure from speculation about who will choose players or finance the next transfer window. [Liverpool FC: regulatory approvals, December 7, 2026](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Liverpool FC: original minority investment agreement](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
+      "Look for the verb in Liverpool’s December 7 statement. Approval allowed the parties to move towards completion. The club also said Fenway Sports Group would retain majority ownership and operational control. A separate closing notice would answer when the stake changed hands. [Liverpool FC: regulatory approvals, December 7, 2026](https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals) [Liverpool FC: original minority investment agreement](https://www.liverpoolfc.com/news/fsg-announces-strategic-minority-investment-liverpool-fc)"
     ],
     "references": [
       {
@@ -14700,7 +14700,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-11-28",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -14745,7 +14745,7 @@ export const newsNov15Articles: Article[] = [
       "The dated context matters. A statistic from a 2012 campaign cannot automatically describe the scale of exploitation today. The enduring issue is the need for protection, education and credible support systems, without turning children’s difficult circumstances into an entertaining rescue narrative.",
       "## A humanitarian legacy beyond the hero image",
       "The illustration supplied for this article imagines Chan with children at a charitable gathering. It is not a photograph of named beneficiaries or evidence of a particular UNICEF visit. The documentary record rests on the institutions and dated sources cited throughout this feature.",
-      "Chan’s charitable legacy is strongest when told as a sustained relationship between fame and service. The foundations provide organizational history; UNICEF missions provide documented public advocacy. Together they describe an action star who used his reach for children while the lasting work continued through the people and organizations responsible for their care, protection and education."
+      "Even a photograph on a UNICEF page can show a different visit. The July 2012 report covers Myanmar, but its captions identify a kindergarten in Ha Long City, Vietnam, and an earlier event in China. Neither picture documents a meeting with children in Myanmar. [UNICEF China, July 5, 2012: child trafficking in Myanmar](https://www.unicef.cn/en/press-releases/fight-against-child-trafficking-myanmar)"
     ],
     "references": [
       {
@@ -14821,7 +14821,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-11-28",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -14866,7 +14866,7 @@ export const newsNov15Articles: Article[] = [
       "No independently supported cumulative budget or beneficiary total for her namesake foundation is asserted here. The absence of a defensible aggregate does not erase the documented advocacy; it means a profile should explain activities instead of filling the gap with a dramatic number.",
       "## The responsibility that comes with a global platform",
       "The current UNICEF directory still lists Chopra Jonas when checked for this article. The image accompanying the feature, however, is an AI-generated editorial illustration combining imagined pageant and field scenes. It should not be mistaken for the archival record of her coronation or a particular mission. [UNICEF: goodwill ambassadors directory](https://www.unicef.org/goodwill-ambassadors)",
-      "Her trajectory is best understood as an accumulation of roles rather than a replacement of one identity by another. The international performer brings visibility. The humanitarian institutions, local professionals and communities supply the continuing work. The strongest version of her story connects those contributions while allowing the children’s rights, not celebrity alone, to remain at its center."
+      "In Ethiopia, the issue at Bambasi was a shortage of teachers, textbooks and classrooms. In UNICEF’s account, Chopra Jonas described what the agency was helping the government do, from training teachers to supplying books. [UNICEF, May 24, 2019: refugee children in Ethiopia](https://www.unicef.org/press-releases/unicef-goodwill-ambassador-priyanka-chopra-jonas-visits-ethiopia-meet-refugee)"
     ],
     "references": [
       {
@@ -14942,7 +14942,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-11-28",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -14987,7 +14987,7 @@ export const newsNov15Articles: Article[] = [
       "The same caution applies to successful investments. A company’s headline valuation does not reveal the cost basis of every shareholder, subsequent dilution, fund obligations or a partner’s economic share. No personal billionaire status, net-worth estimate or precise private return is asserted here.",
       "## A second career built alongside the first",
       "The hero image is an AI-generated editorial illustration of Kutcher in an imagined technology office. It does not authenticate a fund headquarters, meeting or location. His investing record is established through contemporary reports, institutional announcements and public interviews.",
-      "Kutcher’s business journey illustrates the value of separating visibility from ownership and ownership from management. The actor’s name drew attention, but partnerships and investment vehicles gave that interest an organizational form. The durable story is a second professional track built over time, with the reported 2026 transition opening another chapter rather than erasing the earlier ones."
+      "When Sound announced its AI fund in 2023, it named OpenAI, Anthropic and Stability AI as portfolio companies. It listed Effie Epstein, Ashton Kutcher and Guy Oseary as general partners. Those two lists tell us who managed the fund and where it invested. Neither discloses how much of each company Kutcher personally owned. [Sound Ventures, May 2023: AI fund announcement via Business Wire](https://www.businesswire.com/news/home/20230501005275/en/Sound-Ventures-Closes-Oversubscribed-AI-Fund-Announces-Investments-in-Generative-AI-Leaders)"
     ],
     "references": [
       {
@@ -15179,7 +15179,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-11-28",
-    "lastUpdated": "2026-11-28",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -15222,7 +15222,7 @@ export const newsNov15Articles: Article[] = [
       "The management structure is equally clear. In 2026, On announced co-founders David Allemann and Caspar Coppetti as co-CEOs. Federer’s investment and product involvement should not be rewritten as day-to-day executive leadership. Recognizing the distinction gives credit to the organization actually running the business. [On, 2026: co-founders to lead as co-CEOs](https://press.on-running.com/on-co-founders-to-lead-next-chapter-of-growth-as-co-ceos-94j2uq)",
       "## A second career built before the farewell",
       "Federer’s story illustrates how an athlete’s knowledge can enter business through more than advertising. The sequence is concrete: join an existing company, help create products, remain associated as it develops and allow the venture to outlast the playing calendar. The risks and work of footwear manufacturing do not disappear because the investor has won Wimbledon.",
-      "His legacy in sportswear will therefore be judged through the products and company he helped shape, not just headlines about wealth. The original tennis record remains fixed. The entrepreneurial record is still being written by a much larger team, one design, shipment and reporting period at a time."
+      "One design choice is visible in the sole of the Centre Court 0-Series. On paired its CloudTec cushioning with a plate it calls the Speedboard. Federer said he wanted the feel of a lightweight shoe for everyday use. That explains the design brief. How comfortable the result feels depends on the wearer. [On, July 6, 2020: THE ROGER first collaboration](https://press.on-running.com/roger-federer-and-on-launch-a-highly-technical-tennis-inspired-sneaker)"
     ],
     "references": [
       {
@@ -23883,7 +23883,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-21",
-    "lastUpdated": "2026-11-21",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -23923,7 +23923,7 @@ export const newsNov15Articles: Article[] = [
       "The operator’s festival profile describes an Africa–Asia Digital Corridor organised around connectivity, AI and compute, financial services, and innovation and scale-up. This is the company’s strategic framing, presented through the event’s sponsor profile. It explains how management links infrastructure with services and talent; it should not be read as an independent assessment that all those ambitions have already been delivered. [Africa Tech Festival: Mauritius Telecom’s strategy profile](https://africatechfestival.com/home/sponsors/mauritius-telecomm/)",
       "For an island economy, digital connections can have value beyond the physical size of the home market. Services can reach external customers, partnerships can connect infrastructure across regions, and skills can help residents participate in that activity. Those are opportunities, not automatic results. The significance of the award is that the company’s work has received a named external recognition while the wider strategy continues to develop.",
       "## What comes after the trophy",
-      "The useful tests now are the everyday ones: reliable services, effective security, accessible training and evidence that educational tools help their intended users. A festival award can strengthen visibility and professional recognition, but it is not a regulatory certification, an audit of every product or a guarantee of future earnings.",
+      "L’Express reports that the myt Learning Hub offers free courses to Mauritians. To see how many learners finish a course, start with everyone who began the same course in a given month and count how many of them finish within a fixed period. Total visits to the portal cannot answer that question. [L’express: company award, services and CEO nomination](https://lexpress.mu/node/564918)",
       "PRESDA’s [profile of Didier Drogba’s education and digital-skills partnerships](/articles/didier-drogba-africa-education-health-foundation-legacy/) examines a different route to expanding opportunity. In both settings, the distinction between an announced ambition and a measured outcome is essential. For Mauritius Telecom, the confirmed achievement is the November 18 Telecom Innovation Award, set against specific platform launches and a developing regional AI partnership."
     ],
     "references": [
@@ -25157,7 +25157,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-20",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -25202,7 +25202,7 @@ export const newsNov15Articles: Article[] = [
       "That detail prevents an easy but inaccurate retirement narrative. The business announcement concerns a new institutional chapter in an existing investment career. It does not require declaring that every other part of her public life has stopped, or presenting fundraising as a replacement for tennis rather than another area of work.",
       "## What to watch after the announcement",
       "The next verifiable milestones are capital commitments and closings, named investments, evidence of portfolio support and, eventually, distributions. None should be assumed from the target alone. The founding announcement establishes the partners, strategy and ambition; later documents will show how the platform develops.",
-      "For now, the confirmed story is substantial enough: Williams and Ferreira have announced Starfire Ventures with a $200 million fundraising goal and an early-stage technology focus. Reporting the ambition accurately makes it possible to follow its execution without confusing a compelling launch with money already raised or future success already achieved."
+      "Starfire says it will concentrate on seed and Series A rounds while allowing selected later investments. A single late-stage deal would therefore fit the plan. To see where the fund puts most of its money, compare the amounts invested at each stage as well as the number of deals. [Starfire: November 16, 2026 company announcement carried by VCA Online](https://www.vcaonline.com/news/2026111621/serena-williams-and-beth-ferreira-launch-starfire-ventures-the-next-chapter-in-a-decade-long-investing-partnership/)"
     ],
     "references": [
       {
@@ -27494,7 +27494,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-11-19",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -27540,7 +27540,7 @@ export const newsNov15Articles: Article[] = [
       "## Beyond the football headline",
       "Hakimi’s public profile can draw attention to a project that might otherwise receive less coverage. Readers following [his career and Moroccan legacy](/articles/achraf-hakimi-king-of-africa/) will recognise the wider interest surrounding his activities. But the quality of L’WALIDA will ultimately depend on its implementation and the experiences of participants, rather than the reach of a football headline.",
       "There is also a broader connection with [education that adapts to barriers to access](/articles/bangladesh-floating-schools-flood-classrooms/). The contexts are different, but both invite a practical question: how can an educational opportunity reach people whose circumstances make conventional provision difficult? The answer requires specific delivery, not just a persuasive slogan.",
-      "For now, the verified news is precise: the Foundation announced a mothers-focused programme in Kénitra on November 18, with a named development partner and collaboration from the provincial education directorate. Its ambitions deserve attention. Its outcomes remain a subject for subsequent reporting, supported by transparent information and the voices of the mothers involved."
+      "The foundation describes working with schools and local associations to reach young people. For mothers in Kénitra, a practical question is whether the timetable allows them to attend regularly. A register of repeat attendance would tell us more about that than a headcount on opening day. [Achraf Hakimi Foundation: mission and programmes](https://www.achrafhakimifoundation.com/)"
     ],
     "references": [
       {
