@@ -30039,7 +30039,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "Article",
     "date": "2026-11-17",
-    "lastUpdated": "2026-11-17",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -30054,7 +30054,7 @@ export const newsNov15Articles: Article[] = [
       "World"
     ],
     "content": [
-      "At the University of Cambridge’s Museum of Archaeology and Anthropology, a coffin by the Ghanaian carpenter and sculptor Paa Joe takes the shape of a lion. Its form does something an ordinary rectangular casket rarely asks of a visitor: it invites a question about the relationship between an object and a person. In the coastal towns of Greater Accra, where specialist carpenters make figurative coffins, an animal, a vehicle or a work tool can speak to a family’s memory of the deceased. The design is recognisable from across a room, but its significance may be much more particular than its silhouette. [University of Cambridge Museum of Archaeology and Anthropology](https://collections.maa.cam.ac.uk/objects/555381/)",
+      "The lion has carved paws, an upright tail and a slightly open mouth. Look at its back and a hinge reveals how the sculpture opens. This is a coffin by Ghanaian artist Paa Joe in the collection of Cambridge’s Museum of Archaeology and Anthropology. The museum record explains how the lid works. What a family sees in the choice of a lion is a more personal question. [University of Cambridge Museum of Archaeology and Anthropology](https://collections.maa.cam.ac.uk/objects/555381/)",
       "The Ga term often given for these coffins, abebuu adekai, is commonly translated as “boxes with proverbs.” The term is a better guide to what they can do than the English label “fantasy coffin” on its own. A wooden fish might refer to an occupation, for example, while another design might express a family association or an aspiration. Neither the craft nor its meanings can be reduced to a fixed menu of occupations. The decisions behind an object belong to the people who commission and make it. [University of Cambridge Museum of Archaeology and Anthropology](https://collections.maa.cam.ac.uk/objects/555381/) [Glasgow Museums](https://collections.glasgowmuseums.com/mwebcgi/mweb?request=record%3Bid%3D518589%3Btype%3D101)",
       "[[NOV17_CULTURE_487]]",
       "## Why a coffin might look like a fish or a car",
