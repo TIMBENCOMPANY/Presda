@@ -10,7 +10,7 @@ export const superIntelligenceArticle: Article = {
   "category": "AI",
   "schemaType": "NewsArticle",
   "date": "2026-10-06",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "5 min read",
@@ -19,7 +19,7 @@ export const superIntelligenceArticle: Article = {
     "gold": "super intelligence"
   },
   "coverImage": "/articles/ai-to-si-trump-musk.png",
-  "coverAlt": "AI-generated editorial illustration of Donald Trump and Elon Musk at a space-themed announcement, not a photograph of a documented event",
+  "coverAlt": "AI illustration of Donald Trump at a lectern beside Elon Musk, with a rocket in the background",
   "homepageImagePosition": "50% 50%",
   "tags": [
     "super intelligence",

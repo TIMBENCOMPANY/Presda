@@ -10,7 +10,7 @@ export const panamaEarthquakeArticle: Article = {
   "category": "World",
   "schemaType": "NewsArticle",
   "date": "2026-10-10",
-  "lastUpdated": "2026-10-10",
+  "lastUpdated": "2026-12-17",
   "author": "PRESDA Editorial",
   "status": "published",
   "readingTime": "6 min read",
@@ -19,7 +19,7 @@ export const panamaEarthquakeArticle: Article = {
     "gold": "PANAMA"
   },
   "coverImage": "/articles/panama-earthquake-ai-editorial-illustration.png",
-  "coverAlt": "AI-generated editorial illustration of emergency responders amid imagined earthquake destruction in Panama City; not an authentic damage photograph",
+  "coverAlt": "AI illustration of emergency workers beside a damaged building and a waterfront road sign",
   "tags": [
     "Panama earthquake",
     "USGS",

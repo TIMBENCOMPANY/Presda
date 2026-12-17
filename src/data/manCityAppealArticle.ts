@@ -14,8 +14,8 @@ export const manCityAppealArticle:Article={
  seoTitle:"Manchester City Appeals Premier League Financial Verdict",
  metaDescription:"The Premier League published the full Manchester City ruling on December 6, 2026. What the commission found, what City disputes and why sanctions are a separate step.",
  excerpt:"The Premier League published the full Manchester City ruling on December 6, 2026. What the commission found, what City disputes and why sanctions are a separate step.",
- headlineHighlights:{red:"Manchester City Appeals",gold:"Financial Case"},category:"Sport",schemaType:"NewsArticle",date:"2026-10-04",lastUpdated:"2026-12-16",author:"PRESDA Editorial",status:"published",readingTime:"6 min read",
- coverImage:"/articles/manchester-city-financial-appeal.png",coverAlt:"Editorial illustration of the Etihad Stadium in early-morning light with Manchester City imagery and financial documents",homepageImagePosition:"50% 50%",
+ headlineHighlights:{red:"Manchester City Appeals",gold:"Financial Case"},category:"Sport",schemaType:"NewsArticle",date:"2026-10-04",lastUpdated:"2026-12-17",author:"PRESDA Editorial",status:"published",readingTime:"6 min read",
+ coverImage:"/articles/manchester-city-financial-appeal.png",coverAlt:"Illustration of a floodlit Etihad Stadium behind papers and a Manchester City badge",homepageImagePosition:"50% 50%",
  tags:["Manchester City appeal","Manchester City financial case","Premier League financial rules","Manchester City guilty verdict","Manchester City sanctions","Manchester City October 2026"],
  relatedSlugs:["highest-paid-athletes-2026","casablanca-madrid-2030-world-cup-final","xabi-alonso-chelsea-pressure"],
  content:[
