@@ -10,12 +10,12 @@ export const birdBatchArticles: Article[] = [
     "category": "Lifestyle",
     "schemaType": "Article",
     "date": "2026-10-22",
-    "lastUpdated": "2026-10-22",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "8 min read",
     "coverImage": "/articles/bird-nils-hero.png",
-    "coverAlt": "Illustration of a king penguin wearing imagined ceremonial insignia beside Norwegian guards",
+    "coverAlt": "Illustration of a king penguin in ceremonial insignia beside uniformed guards and a Norwegian flag",
     "headlineHighlights": {
       "red": "Sir Nils Olav",
       "gold": "Major General"
@@ -124,12 +124,12 @@ export const birdBatchArticles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-10-22",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "9 min read",
     "coverImage": "/articles/bird-alex-hero.png",
-    "coverAlt": "Editorial illustration of an African grey parrot handling colored blocks in a cognition laboratory",
+    "coverAlt": "Illustration of a grey parrot lifting a red block beside blue, green and yellow blocks",
     "headlineHighlights": {
       "red": "Alex the Parrot",
       "gold": "Colors and Shapes"

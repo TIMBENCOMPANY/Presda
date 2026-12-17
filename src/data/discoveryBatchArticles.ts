@@ -10,12 +10,12 @@ export const discoveryBatchArticles: Article[] = [
     "category": "Travel",
     "schemaType": "Article",
     "date": "2026-10-22",
-    "lastUpdated": "2026-10-22",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "9 min read",
     "coverImage": "/articles/discovery-darksky-hero.png",
-    "coverAlt": "Editorial illustration of stargazers beside a mountain observatory beneath a vivid Milky Way",
+    "coverAlt": "Illustration of stargazers and a telescope beside a domed observatory under the Milky Way",
     "headlineHighlights": {
       "red": "Dark Sky Tourism",
       "gold": "the Universe"
@@ -154,12 +154,12 @@ export const discoveryBatchArticles: Article[] = [
     "category": "AI",
     "schemaType": "Article",
     "date": "2026-10-22",
-    "lastUpdated": "2026-10-22",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "9 min read",
     "coverImage": "/articles/discovery-cables-hero.png",
-    "coverAlt": "Editorial illustration of a cable ship and underwater robot beside an exaggerated submarine fibre-optic cable cutaway",
+    "coverAlt": "Illustration of a ship above an underwater robot and a magnified cable with glowing fibres",
     "headlineHighlights": {
       "red": "Undersea Cables",
       "gold": "Connecting the World"
@@ -289,12 +289,12 @@ export const discoveryBatchArticles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-10-22",
-    "lastUpdated": "2026-10-22",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "9 min read",
     "coverImage": "/articles/discovery-handedness-hero.png",
-    "coverAlt": "Editorial illustration of a person writing left-handed in a notebook containing questions and stereotypes about brain hemispheres",
+    "coverAlt": "Illustration of a left hand writing beside a drawing of two brain hemispheres in a notebook",
     "headlineHighlights": {
       "red": "Left-Handed People",
       "gold": "The Science"

@@ -10,12 +10,12 @@ export const kiaTalNov09Articles: Article[] = [
     "category": "Business",
     "schemaType": "Article",
     "date": "2026-11-09",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/kia-rafael-nadal-ev4-gt-tennis-court-clay-sculpture-tribute.jpg",
-    "coverAlt": "Supplied editorial image of Rafael Nadal beside an orange Kia-shaped clay sculpture on a tennis court.",
+    "coverAlt": "Editorial image of Rafael Nadal beside an orange car sculpture on a clay tennis court",
     "headlineHighlights": {
       "red": "Rafael Nadal",
       "gold": "clay sculpture"
@@ -104,12 +104,12 @@ export const kiaTalNov09Articles: Article[] = [
     "category": "Sport",
     "schemaType": "Article",
     "date": "2026-11-09",
-    "lastUpdated": "2026-11-09",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
     "coverImage": "/articles/mikhail-tal-chess-family-scene-supplied-editorial-image.jpg",
-    "coverAlt": "Supplied editorial image evoking Mikhail Tal in a family scene with a chessboard and a baby holding a piece.",
+    "coverAlt": "Illustrative family scene with two adults and a baby seated behind a chessboard",
     "headlineHighlights": {
       "red": "MIKHAIL TAL",
       "gold": "MAGICIAN OF RIGA"

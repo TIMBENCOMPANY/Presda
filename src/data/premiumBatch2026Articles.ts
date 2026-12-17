@@ -10,11 +10,11 @@ export const premiumBatch2026Articles: Article[] = [
     "category": "World",
     "schemaType": "Article",
     "date": "2026-10-19",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/alexandria-2026-premium-hero.png",
-    "coverAlt": "Approved editorial reconstruction of a library fire in ancient Alexandria. The architecture and scene are illustrative, not an authenticated reconstruction of a documented single destruction.",
+    "coverAlt": "Imagined scene of a library burning near the harbour of ancient Alexandria",
     "headlineHighlights": {
       "red": "Alexandria",
       "gold": "Knowledge"
@@ -110,11 +110,11 @@ export const premiumBatch2026Articles: Article[] = [
     "category": "Lifestyle",
     "schemaType": "Article",
     "date": "2026-10-19",
-    "lastUpdated": "2026-10-19",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/authority-2026-premium-hero.png",
-    "coverAlt": "Approved editorial illustration of an imagined Roman assembly. Symbolic imagery for authority, not a photograph or a reconstruction of Milgram’s laboratory.",
+    "coverAlt": "Imagined Roman assembly beneath a dome, with seated figures facing a raised platform",
     "headlineHighlights": {
       "red": "Power",
       "gold": "Authority"
@@ -221,11 +221,11 @@ export const premiumBatch2026Articles: Article[] = [
     "category": "Science",
     "schemaType": "Article",
     "date": "2026-10-19",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/phenomena-2026-premium-hero.png",
-    "coverAlt": "Approved editorial illustration combining luminous surf and auroral scenery. Not a documentary photograph of a verified simultaneous event.",
+    "coverAlt": "Composite illustration of blue waves glowing along a rocky shore under green and violet auroras",
     "headlineHighlights": {
       "red": "Natural Phenomena",
       "gold": "Glowing Seas"

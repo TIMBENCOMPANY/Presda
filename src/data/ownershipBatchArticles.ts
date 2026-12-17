@@ -10,12 +10,12 @@ export const ownershipBatchArticles: Article[] = [
     "category": "Lifestyle",
     "schemaType": "Article",
     "date": "2026-10-22",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "8 min read",
     "coverImage": "/articles/ownership-collecting-hero.png",
-    "coverAlt": "Editorial illustration of a collector examining stamps among antiques in a wooden study",
+    "coverAlt": "Illustration of a collector studying an album with a magnifying glass at a wooden desk",
     "headlineHighlights": {
       "red": "The Psychology of Collecting",
       "gold": "Owning Things"
@@ -120,12 +120,12 @@ export const ownershipBatchArticles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-10-22",
-    "lastUpdated": "2026-10-22",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "9 min read",
     "coverImage": "/articles/ownership-robbie-hero.png",
-    "coverAlt": "Supplied editorial portrait of Margot Robbie against a warm orange premiere-style backdrop",
+    "coverAlt": "Editorial portrait of Margot Robbie in a dark jacket against an orange backdrop with silhouettes",
     "headlineHighlights": {
       "red": "Margot Robbie",
       "gold": "Powerful Producer"
@@ -244,12 +244,12 @@ export const ownershipBatchArticles: Article[] = [
     "category": "Business",
     "schemaType": "Article",
     "date": "2026-10-22",
-    "lastUpdated": "2026-10-22",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "9 min read",
     "coverImage": "/articles/ownership-diamonds-hero.png",
-    "coverAlt": "Editorial illustration of a diamond held in tweezers above a jeweller's workbench",
+    "coverAlt": "Illustration of a faceted diamond held in tweezers above a tray of gems",
     "headlineHighlights": {
       "red": "Diamonds",
       "gold": "Precious Gem"

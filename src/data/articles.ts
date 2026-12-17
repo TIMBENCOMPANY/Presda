@@ -24391,7 +24391,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/images/articles/depression-what-happens-in-the-brain.webp",
     coverAlt:
-      "Split brain depression concept comparing mood, stress and connection patterns in an accessible neuroscience illustration",
+      "Illustration of a person lying awake in a dark bedroom beside a lit bedside lamp",
     homepageImagePosition: "50% 45%",
     content: [
       "A person can lose interest in almost everything they used to enjoy without describing their mood as sad. The World Health Organization lists loss of pleasure or interest alongside depressed mood as a central feature of a depressive episode. Either can persist for most of the day, nearly every day, for at least two weeks. [World Health Organization - Depressive disorder](https://www.who.int/news-room/fact-sheets/detail/depression)",
