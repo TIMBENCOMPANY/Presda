@@ -85,7 +85,7 @@ export const newsOct24LateArticles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-10-24",
-    "lastUpdated": "2026-11-25",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "readingTime": "7 min read",
@@ -126,7 +126,7 @@ export const newsOct24LateArticles: Article[] = [
       "The original Dexter ran from 2006 to 2013 across eight seasons. New Blood followed in 2021–2022, while Original Sin explores the younger Dexter before the original series. Resurrection continues after New Blood. Release order and story chronology therefore differ, an important distinction for newcomers deciding where to begin. Paramount's twentieth-anniversary retrospective traces the franchise's expansion beyond the original show. [The official franchise retrospective](https://www.paramountplus.com/sneak-peak/dexter-20th-anniversary/).",
       "For someone preparing specifically for Resurrection's second season, the first season is the most immediate preparation. New Blood supplies preceding context; the original series explains the longer history of Dexter's identity and relationships. A prequel is a different kind of background, not a replacement for the continuation. Viewers seeking a spoiler-light route should avoid finale recaps until they have caught up.",
       "## What should fans expect, and what remains unproven?",
-      "The confirmed cast suggests a season balancing family tension, police scrutiny and several forms of predation. That is a reading of the announced ingredients, not a measurement of audience enthusiasm. Before the premiere, promotional claims, trailer comments and fan theories cannot establish the season's quality or final reception. No new-season audience score, viewing total or collective fan verdict is asserted here.",
+      "Paramount+ lists Friday releases for Premium subscribers in its season guide. If an episode is missing, check the season selector and the catalogue for your country before changing plans. The guide describes a release schedule and gives no audience figures. [Paramount's production update](https://www.paramountplus.com/sneak-peak/dexter-resurrection-season-2-everything-you-need-to-know/)",
       "The question for viewers is whether the series can sustain suspense while allowing the consequences of Dexter's behavior to remain visible. Familiarity may bring viewers back; dramatic credibility must keep them there. For another example of a returning screen identity, read PRESDA's [Lupin Part 4 feature](/articles/omar-sy-lupin-part-4-netflix-2026/). Season 2 has been streaming since October 30. This article provides release context rather than an episode review."
     ],
     "references": [

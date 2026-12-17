@@ -11,8 +11,8 @@
   },
   "title": "Manchester United nomme Mauricio Pochettino entraîneur",
   "seoTitle": "Mauricio Pochettino nommé entraîneur de Manchester United",
-  "description": "Mauricio Pochettino quitte la sélection américaine et prend ses fonctions à Manchester United le 18 novembre, après le départ de Michael Carrick.",
-  "excerpt": "Mauricio Pochettino quitte la sélection américaine et prend ses fonctions à Manchester United le 18 novembre, après le départ de Michael Carrick.",
+  "description": "Manchester United a nommé Mauricio Pochettino pour succéder à Michael Carrick. Le 22 novembre, son équipe a perdu 4-0 à Liverpool pour ses débuts.",
+  "excerpt": "Manchester United a nommé Mauricio Pochettino pour succéder à Michael Carrick. Le 22 novembre, son équipe a perdu 4-0 à Liverpool pour ses débuts.",
   "headlineHighlights": {
     "red": "Manchester United",
     "gold": "Mauricio Pochettino"
@@ -21,11 +21,11 @@
     "Manchester United",
     "Mauricio Pochettino"
   ],
-  "searchIntent": "Mauricio Pochettino quitte la sélection américaine et prend ses fonctions à Manchester United le 18 novembre, après le départ de Michael Carrick.",
+  "searchIntent": "Manchester United a nommé Mauricio Pochettino pour succéder à Michael Carrick. Le 22 novembre, son équipe a perdu 4-0 à Liverpool pour ses débuts.",
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-11-13",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/mauricio-pochettino-manchester-united-crest.jpg",
     "alt": "Portrait illustré de Mauricio Pochettino près de l’écusson de Manchester United",
@@ -55,11 +55,11 @@
     },
     {
       "type": "heading",
-      "text": "Ce que le premier match pourra révéler"
+      "text": "Mise à jour du 22 novembre à Anfield"
     },
     {
       "type": "paragraph",
-      "text": "Le déplacement à Liverpool intervient quatre jours après sa prise de fonctions prévue. Le délai laisse peu de séances pour apporter des changements. La première composition et le comportement de United sans ballon donneront un aperçu de ses priorités. Pour mieux juger son travail, il faudra plusieurs matchs, dont des rencontres où United devra imposer le jeu."
+      "text": "Pour ses débuts le 22 novembre 2026, Pochettino a vu Manchester United s’incliner 4-0 à Liverpool. Selon le compte rendu du club, Dominik Szoboszlai a ouvert le score à la dixième minute et Florian Wirtz a doublé la mise à la treizième. Liverpool a encore marqué deux fois après la pause. [Manchester United, compte rendu du match à Liverpool le 22 novembre 2026](https://www.manutd.com/en/matches/mens-team/liverpool-v-manchester-united-premier-league-20261122)"
     },
     {
       "type": "heading",
@@ -82,6 +82,10 @@
     {
       "label": "Sky Sports · Retour de Pochettino en Angleterre",
       "url": "https://www.skysports.com/football/news/13611631/mauricio-pochettino-to-manchester-united-how-uniteds-pursuit-of-former-tottenham-and-chelsea-manager-unfolded"
+    },
+    {
+      "label": "Manchester United, compte rendu du match à Liverpool le 22 novembre 2026",
+      "url": "https://www.manutd.com/en/matches/mens-team/liverpool-v-manchester-united-premier-league-20261122"
     }
   ],
   "faq": [

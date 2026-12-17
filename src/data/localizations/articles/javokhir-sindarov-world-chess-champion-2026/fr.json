@@ -12,8 +12,8 @@
   "title": "Javokhir Sindarov : champion du monde d’échecs à 21 ans",
   "seoTitle": "Javokhir Sindarov, champion du monde d’échecs 2026",
   "seoTitleAbsolute": true,
-  "description": "À Genève, Sindarov bat Gukesh 7½ à 5½. Son parcours, ses records et le calcul de la dotation, de la Coupe du monde au titre classique.",
-  "excerpt": "À Genève, Sindarov bat Gukesh 7½ à 5½. Son parcours, ses records et le calcul de la dotation, de la Coupe du monde au titre classique.",
+  "description": "À Cologny, près de Genève, Javokhir Sindarov a battu Gukesh 7½–5½. Comment la nulle de la treizième partie lui a assuré le titre mondial.",
+  "excerpt": "À Cologny, près de Genève, Javokhir Sindarov a battu Gukesh 7½–5½. Comment la nulle de la treizième partie lui a assuré le titre mondial.",
   "headlineHighlights": {
     "red": "Javokhir Sindarov",
     "gold": "champion du monde"
@@ -22,11 +22,11 @@
     "Javokhir Sindarov",
     "champion du monde"
   ],
-  "searchIntent": "À Genève, Sindarov bat Gukesh 7½ à 5½. Son parcours, ses records et le calcul de la dotation, de la Coupe du monde au titre classique.",
+  "searchIntent": "À Cologny, près de Genève, Javokhir Sindarov a battu Gukesh 7½–5½. Comment la nulle de la treizième partie lui a assuré le titre mondial.",
   "category": "Sport",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-12-10",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/articles/javokhir-sindarov-world-chess-champion-2026.jpg",
     "alt": "Illustration assistée par IA de Javokhir Sindarov, de pièces d’échecs et d’un trophée",
@@ -36,7 +36,7 @@
   "content": [
     {
       "type": "paragraph",
-      "text": "Javokhir Sindarov est devenu champion du monde d’échecs le 10 décembre 2026, à 21 ans. Sa nulle contre le tenant du titre, Gukesh Dommaraju, dans la treizième partie à Genève lui a donné les 7½ points nécessaires. Le score final est de 7½ à 5½. Après la Coupe du monde 2025 et le Tournoi des candidats 2026, le grand maître ouzbek conquiert le titre classique. Ces compétitions sont distinctes : la Coupe du monde ne lui avait pas, à elle seule, donné la couronne mondiale. [FIDE - résultat du championnat du monde après treize parties](https://www.youtube.com/watch?v=Ss6zY0O4pgE) [FIDE · Résultats par ronde](https://worldchampionship.fide.com/game13)"
+      "text": "Javokhir Sindarov est devenu champion du monde d’échecs à 21 ans le 10 décembre 2026. À Cologny, près de Genève, le grand maître ouzbek a fait nulle dans la treizième partie face au tenant du titre, Gukesh Dommaraju. La FIDE confirme le score final de 7½–5½. La dernière partie prévue était devenue inutile. [FIDE, score final et lieu du match à Cologny](https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/) [FIDE · Résultats par ronde](https://worldchampionship.fide.com/game13) [FIDE - résultat du championnat du monde après treize parties](https://www.youtube.com/watch?v=Ss6zY0O4pgE)"
     },
     {
       "type": "heading",
@@ -154,6 +154,10 @@
     {
       "label": "FIDE · Présentation et historique du championnat",
       "url": "https://worldchampionship.fide.com/news/gukesh-and-sindarov-set-for-world-championship-showdown-MCRGBD2KSGD5CCFCNOWGIYY2ZUKQ"
+    },
+    {
+      "label": "FIDE, score final et lieu du match à Cologny",
+      "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
     }
   ],
   "faq": [

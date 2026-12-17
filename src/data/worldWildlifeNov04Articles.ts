@@ -152,7 +152,7 @@ export const worldWildlifeNov04Articles: Article[] = [
     "category": "World",
     "schemaType": "Article",
     "date": "2026-11-04",
-    "lastUpdated": "2026-11-04",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "coverImage": "/articles/samurai-armour-japan-historical-editorial-illustration.jpg",
@@ -168,7 +168,7 @@ export const worldWildlifeNov04Articles: Article[] = [
       "History"
     ],
     "content": [
-      "A sword, a helmet and a disciplined silhouette can make the samurai seem immediately familiar. The apparent familiarity is misleading. The term covers people separated by centuries, wealth, geography and the work they actually did. A mounted warrior in a medieval conflict, a lord’s senior retainer and an Edo-period official belonged to changing social worlds. The most revealing question is not whether they fit one heroic image, but how warrior service became political power and then a durable cultural memory.",
+      "Seven years separated two milestones in Minamoto no Yoritomo’s rise. His forces defeated the Taira in 1185. In 1192, the emperor appointed him shogun. The gap illustrates a recurring question in samurai history. How did a warrior turn victory in battle into the authority to govern? [Victoria and Albert Museum: Japanese arms and armour](https://www.vam.ac.uk/articles/samurai-japanese-arms-armour)",
       "## Service, land and authority",
       "The Victoria and Albert Museum traces the name samurai to service and connects the rise of warrior groupings with the protection and expansion of provincial domains. Military elites eventually exercised far-reaching authority through shogunates and regional lords. Feudal Japan is a useful broad label in a headline, but it is not a precise description of an unchanged system. Relationships between the imperial court, shoguns, local power and retainers shifted repeatedly. [Victoria and Albert Museum: Japanese arms and armour](https://www.vam.ac.uk/articles/samurai-japanese-arms-armour)",
       "## The sword was only part of the arsenal",

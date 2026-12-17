@@ -29677,7 +29677,7 @@ export const articles: Article[] = [
     "Morocco became the first African team to reach a men’s World Cup semi-final in 2022. That achievement provides football context for international attention around the Atlas Lions. [FIFA](https://www.fifa.com/fifaplus/en/articles/morocco-history-makers-at-qatar-2022-world-cup)",
     "PRESDA’s interpretation is that a national-team shirt can carry sporting and cultural meaning beyond a match result. That interpretation is different from measuring public reaction. This report has no verified audience figures, traffic study or fan survey, so it makes no numerical claim about the scale or causes of interest.",
     "## How this report was assembled",
-    "This is a sourced account of a reported public appearance, with editorial analysis of what the evidence can support. PRESDA does not claim staff attendance, an interview or access to Harington’s private views. The original publication date is retained; this revision removes unsupported claims about audience behaviour and repeated framing.",
+    "Roya News identifies the shirt by its Moroccan colours and places the appearance at the Brazil match. The report gives us a description of what Harington wore. PRESDA did not interview him about why he chose it. [Roya News: Kit Harington at Morocco versus Brazil](https://en.royanews.tv/news/70828/Kit-Harington-rocks-Morocco-jersey-in-World-Cup-vs.-Brazil)",
     "The hero is an AI editorial depiction of Harington created for PRESDA, not an original event photograph of him or the match. It does not serve as evidence that he attended. Readers can inspect the credited reports for their own account and images.",
     "For the sporting background, read [PRESDA’s Achraf Hakimi profile](/articles/achraf-hakimi-king-of-africa/) and our [Sport coverage](/category/sport/)."
   ],
@@ -29692,7 +29692,7 @@ export const articles: Article[] = [
     "Atlas Lions"
   ],
   "readingTime": "2 min read",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-17",
   "faq": [
     {
       "question": "Does the appearance establish an official endorsement?",

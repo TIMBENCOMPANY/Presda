@@ -1173,7 +1173,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-12-14",
-    "lastUpdated": "2026-12-14",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -1199,7 +1199,7 @@ export const newsNov15Articles: Article[] = [
       "WHO guidance supports regular physical activity in older age and stresses movement suited to a person’s abilities. It recommends combining aerobic activity with strength and balance work. Those population-level recommendations provide a scientific context, not a measured outcome for this particular cricket group. A Saturday game may contribute movement and social contact, but it does not by itself establish that a participant meets every exercise recommendation. [WHO: physical activity and healthy aging guidance](https://www.who.int/europe/publications/i/item/9789240014886)",
       "## A place in the community",
       "The ICC feature describes growing community support, including spectators and people selling goods around games, while acknowledging financial challenges. The wider significance is practical: a regular gathering can create a public role beyond caregiving and household work. That does not mean every older Ugandan woman shares one experience. It means a specific group has made room for a different one, and others have begun to support it. [ICC: Jinja initiative and attributed CNN interviews](https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings)",
-      "Their example offers a more useful message than the claim that age has vanished. Bodies change, access differs and programmes need resources. Yet competition, learning and belonging remain meaningful. Taking older women seriously as players means listening to what they enjoy, respecting their decisions and building opportunities that can last beyond an uplifting news cycle.",
+      "In the account relayed by the ICC, Kusasira said the women enjoyed cricket more than the earlier sessions. A coach could follow up by asking which parts of the game players want to repeat and which they want to adapt. A separate health study would need to measure outcomes over time. [ICC: Jinja initiative and attributed CNN interviews](https://www.icc-cricket.com/news/breaking-barriers-how-cricket-gave-uganda-s-cricket-grannies-a-second-innings)",
       "For a different sporting journey, read [Regragui’s move to Rennes](/articles/walid-regragui-stade-rennais-head-coach-december-2026/)."
     ],
     "references": [
@@ -1551,12 +1551,12 @@ export const newsNov15Articles: Article[] = [
     "title": "Javokhir Sindarov: The 21-Year-Old Who Became World Chess Champion",
     "seoTitle": "Javokhir Sindarov Wins the 2026 World Chess Championship",
     "seoTitleAbsolute": true,
-    "metaDescription": "Sindarov defeats Gukesh 7½–5½ in Geneva. Explore his World Cup and Candidates victories, career records and the championship prize calculation.",
-    "excerpt": "Sindarov defeats Gukesh 7½–5½ in Geneva. Explore his World Cup and Candidates victories, career records and the championship prize calculation.",
+    "metaDescription": "Javokhir Sindarov beat Gukesh 7½–5½ in Cologny, near Geneva. How a draw in game 13 secured the world chess title.",
+    "excerpt": "Javokhir Sindarov beat Gukesh 7½–5½ in Cologny, near Geneva. How a draw in game 13 secured the world chess title.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-12-10",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -1571,7 +1571,7 @@ export const newsNov15Articles: Article[] = [
       "Sport"
     ],
     "content": [
-      "Javokhir Sindarov became world chess champion on December 10, 2026, at 21. A draw against defending champion Gukesh Dommaraju in the thirteenth game in Geneva took the Uzbek grandmaster to the winning threshold of 7½ points. The final score was 7½–5½. The result completes a remarkable sequence: the 2025 World Cup, the 2026 Candidates Tournament and now the classical world title. These are three different competitions, and winning the World Cup alone had not made him world champion. [FIDE official championship-winning result announcement](https://www.youtube.com/watch?v=Ss6zY0O4pgE) [FIDE official round results](https://worldchampionship.fide.com/game13)",
+      "Javokhir Sindarov became world chess champion at 21 on December 10, 2026. In Cologny, near Geneva, the Uzbek grandmaster drew game 13 with defending champion Gukesh Dommaraju. FIDE recorded a final score of 7½–5½. Sindarov had reached the winning total with a game to spare. [FIDE, final match score and venue in Cologny](https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/) [FIDE official round results](https://worldchampionship.fide.com/game13) [FIDE official championship-winning result announcement](https://www.youtube.com/watch?v=Ss6zY0O4pgE)",
       "## How the match was won",
       "Sindarov won games five and six, building a two-point advantage. Gukesh struck back in game eleven, but the challenger answered immediately with Black in game twelve on December 8, his twenty-first birthday. FIDE’s report records a 33-move Petrov Defence ending with a queen sacrifice. That restored a 7–5 lead. A draw in game thirteen then ended the contest with one scheduled classical game unused. It was match management as well as attacking chess: a draw could be the decisive result because of the accumulated score. [FIDE official round results](https://worldchampionship.fide.com/game13) [FIDE Game 12 report](https://www.fide.com/salesforce-fide-world-championship-match-2026-game-12-sindarov-scores-crucial-birthday-victory/)",
       "[[FEATURES53_751]]",
@@ -1622,6 +1622,10 @@ export const newsNov15Articles: Article[] = [
       {
         "name": "FIDE championship preview and historical record",
         "url": "https://worldchampionship.fide.com/news/gukesh-and-sindarov-set-for-world-championship-showdown-MCRGBD2KSGD5CCFCNOWGIYY2ZUKQ"
+      },
+      {
+        "name": "FIDE, final match score and venue in Cologny",
+        "url": "https://www.fide.com/javokhir-sindarov-is-the-new-world-champion/"
       }
     ],
     "relatedSlugs": [
@@ -2609,7 +2613,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-12-08",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -2636,7 +2640,7 @@ export const newsNov15Articles: Article[] = [
       "### Nomination, invitation and attendance are separate facts",
       "The broadcaster’s December 7 release schedules the 84th ceremony for January 10, 2027, with Nikki Glaser returning as host. At publication on December 8, the event is still in the future. An organizer’s nomination announcement can establish eligibility for an award; a confirmed appearance requires separate evidence from the organizers, broadcaster or the actor’s representatives. No such attendance confirmation is established in the sources reviewed here. [CBS: January 10, 2027 ceremony announcement](https://www.paramountpressexpress.com/cbs-entertainment/shows/84th-annual-golden-globes/releases/?view=113684-nominations-announced-for-84th-annual-golden-globes)",
       "## A comeback on the ballot, with the red carpet still ahead",
-      "The story’s significance lies in that tension: a prominent former critic is again recognized by the awards, while his response remains a separate question. Readers can celebrate the performance’s recognition without treating a future red-carpet moment as a completed event. Any later appearance or statement should be reported with its own date and evidence."
+      "The Golden Globes list the nomination under both Digger and Tom Cruise. Those pages answer different questions for readers following the controversy. The film page identifies this year’s contenders for the production, while the actor’s page keeps his earlier awards on record. Neither entry is an attendance list. [Golden Globes: Digger official awards entry](https://goldenglobes.com/film/digger/) [Golden Globes: Tom Cruise awards archive](https://goldenglobes.com/person/tom-cruise/)"
     ],
     "references": [
       {
@@ -3178,7 +3182,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-12-07",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -3199,7 +3203,7 @@ export const newsNov15Articles: Article[] = [
       "[[WORLD48_736]]",
       "## Why Liberation Day is an official holiday",
       "Decree No. 188 of 2025 established December 8 as Liberation Day, separately from Independence Day on April 17 and Revolution Day on March 18. A December 3, 2026 presidency notice confirmed the public-sector holiday for Tuesday, December 8, with provisions for services that must continue operating. These are distinct commemorations with different historical meanings. [SANA: December 8 public holiday notice, 3 December 2026](https://sana.sy/presidency/2652292/) [SANA: official holidays decree, 5 October 2025](https://sana.sy/en/presidency/2270978/)",
-      "The calendar should not be confused with a verified programme of celebrations. SANA reported on December 3 that events scheduled for December 4 were suspended following the deaths of four military officers during a training exercise in Saudi Arabia. That notice does not itself prove that every December 8 event is cancelled. This article does not describe forthcoming gatherings as though they have already happened. [SANA: suspension of December 4 celebrations, 3 December 2026](https://sana.sy/en/syria/2364349/)",
+      "The two notices concerned different dates. On December 3, SANA reported that celebrations scheduled for December 4 had been suspended in mourning for four Syrian officers killed during a training exercise in Saudi Arabia. The separate notice for December 8 concerned public offices. Neither notice establishes which local festivities took place that day. [SANA: suspension of December 4 celebrations, 3 December 2026](https://sana.sy/en/syria/2364349/) [SANA: December 8 public holiday notice, 3 December 2026](https://sana.sy/presidency/2652292/)",
       "## What does reconstruction really cost?",
       "The World Bank’s October 21, 2025 assessment estimated direct physical damage during 2011–2024 at US$108 billion and physical reconstruction needs at US$216 billion. The latter is a best estimate within a US$140 billion to US$345 billion range. It is not a bill already paid, a tally of foreign investment received or a measurement of rebuilding completed in 2026. [World Bank: physical damage and reconstruction assessment, 21 October 2025](https://www.worldbank.org/en/news/press-release/2025/10/21/syria-s-post-conflict-reconstruction-costs-estimated-at-216-billion)",
       "### Recovery is measured in services as well as buildings",
@@ -3483,7 +3487,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-12-07",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -3512,7 +3516,7 @@ export const newsNov15Articles: Article[] = [
       "### Reading the final statistics correctly",
       "The final FIA table lists Antonelli on 442 points, ahead of Max Verstappen on 341 and George Russell on 294. Formula 1’s season profile records 10 Grand Prix wins, 18 Grand Prix podiums and seven Grand Prix poles across 23 races. Sprint results are a separate statistical category: his season included one Sprint win. Combining Sprint wins with Grand Prix wins would inflate the headline total. [FIA: final championship points, Abu Dhabi, document 64, 6 December 2026](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf) [Formula 1: official driver biography and completed 2026 season statistics](https://www.formula1.com/en/drivers/kimi-antonelli)",
       "## Abu Dhabi was a podium, not another win",
-      "The FIA’s final Abu Dhabi classification, issued December 6 at 22:45, places Verstappen first, Oscar Piastri second and Antonelli third. The championship document followed at 22:55. Keeping these final records separate from previews and early race commentary avoids turning a championship celebration into a false race result. The supplied illustration is likewise a conceptual celebration, not proof of a particular trophy presentation. [FIA: final Abu Dhabi race classification, document 63, 6 December 2026](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf)",
+      "The two FIA tables answer different questions. The Abu Dhabi result puts Max Verstappen first, Oscar Piastri second and Antonelli third. The 15 points beside Antonelli’s name are his reward for that race. His season total of 442 already includes them. The accompanying illustration imagines the title celebration. [FIA: final Abu Dhabi race classification, document 63, 6 December 2026](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_final_race_classification.pdf) [FIA: final championship points, Abu Dhabi, document 64, 6 December 2026](https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_championship_points.pdf)",
       "## What his breakthrough means for Italian racing",
       "Antonelli became Italy’s first drivers’ champion since Alberto Ascari in 1953. That historical gap gives his success national significance, but does not diminish the international team effort behind it. Engineering, strategy, reliability and the driver’s execution all contributed. His next seasons will be new competitions, not an automatic continuation of 2026. The verified achievement is already substantial: a first world title earned in his second Formula 1 season. [Abu Dhabi Media Office: finale and championship context, 6 December 2026](https://www.mediaoffice.abudhabi/en/sport/hamdan-bin-mohamed-bin-zayed-presents-18th-formula-1-etihad-airways-abu-dhabi-grand-prix-trophy-to-max-verstappen/)"
     ],
@@ -4591,7 +4595,7 @@ export const newsNov15Articles: Article[] = [
     "category": "World",
     "schemaType": "NewsArticle",
     "date": "2026-12-06",
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -4608,7 +4612,7 @@ export const newsNov15Articles: Article[] = [
       "2026"
     ],
     "content": [
-      "Finland marks 109 years of independence on December 6, 2026. The anniversary commemorates Parliament’s approval of the declaration of independence on December 6, 1917, during the upheaval that dismantled the Russian Empire. It celebrates a sovereign state whose history includes democratic reform, civil conflict, wartime survival and a changing place in Europe. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/) [Finnish Government: the 1917 road to independence, historical centenary background](https://valtioneuvosto.fi/en/-/finland-s-centenary-is-filled-with-joy-and-dignity)",
+      "Finland marked 109 years of independence on December 6, 2026. The date commemorates a parliamentary vote in 1917. The Senate led by P. E. Svinhufvud drafted the declaration, and Parliament approved it on December 6. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/) [Finnish Government: the 1917 road to independence, historical centenary background](https://valtioneuvosto.fi/en/-/finland-s-centenary-is-filled-with-joy-and-dignity)",
       "## Finland’s journey: key dates",
       "The anniversary calculation is straightforward: 2026 minus 1917 equals 109 completed years. The declaration, international recognition and the later establishment of a republican constitution were separate milestones. Reading them together explains how a decision taken in a revolutionary year became the foundation of a durable state. [thisisFINLAND: Main outlines of Finnish history](https://finland.fi/life-society/main-outlines-of-finnish-history/) [Finnish Government: the 1917 road to independence, historical centenary background](https://valtioneuvosto.fi/en/-/finland-s-centenary-is-filled-with-joy-and-dignity) [European Union: Finland, membership and political system](https://european-union.europa.eu/principles-countries-history/eu-countries/finland_en) [NATO: Finland joins as the 31st Ally, April 4, 2023](https://www.nato.int/en/news-and-events/articles/news/2023/04/04/finland-joins-nato-as-31st-ally)",
       "[[SUMMIT45_723]]",
@@ -4891,12 +4895,12 @@ export const newsNov15Articles: Article[] = [
     "title": "Yassine Bounou Wins CAF Goalkeeper of the Year for a Second Consecutive Year",
     "seoTitle": "Bounou Wins CAF Goalkeeper of the Year 2026",
     "seoTitleAbsolute": true,
-    "metaDescription": "Yassine Bounou retains the CAF goalkeeping award in Lagos, claiming his third career title. Ceremony date, award history and verified AFCON statistics.",
-    "excerpt": "Yassine Bounou retains the CAF goalkeeping award in Lagos, claiming his third career title. Ceremony date, award history and verified AFCON statistics.",
+    "metaDescription": "Yassine Bounou won his third CAF goalkeeping award in Lagos. How the 2026 award fits his record and why the AFCON award is separate.",
+    "excerpt": "Yassine Bounou won his third CAF goalkeeping award in Lagos. How the 2026 award fits his record and why the AFCON award is separate.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-12-05",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -4923,7 +4927,7 @@ export const newsNov15Articles: Article[] = [
       "Bounou also received that tournament’s Golden Glove. It recognizes performance within the Africa Cup of Nations, whereas the December CAF award belongs to the annual continental ceremony. The same player can receive both without the awards being interchangeable. The clean-sheet figures above describe that tournament only; they are not presented as his full 2026 club-and-country totals. [CAF: AFCON 2025 Golden Glove and tournament statistics, January 18, 2026](https://www.cafonline.com/afcon2025/news/yassine-bounou-wins-totalenergies-caf-afcon-2025-goalkeeper-of-the-tournament/)",
       "## Recognition for Morocco and Al Hilal",
       "CAF identifies Bounou’s club as Al Hilal and his national team as Morocco. Its winner profile emphasizes his consistency and performances in decisive situations. The award is therefore a verified individual milestone within a wider career, rather than evidence that one statistic alone determined the result. No unverified voting margin, season save percentage or private acceptance quote is attributed to him here. [CAF: Bounou’s third Goalkeeper of the Year award, December 2, 2026](https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/) [CAF: full 2026 ceremony report and winners](https://www.cafonline.com/news/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year-at-a-star-studded-2026-caf-awards-ceremony-in-lagos/)",
-      "For readers following Moroccan football, the most important facts are clear: Bounou won the 2026 men’s goalkeeping category, retained the title from 2025 and reached three career wins. The official ceremony date is December 2, not the publication date of later coverage. This report was verified on December 6, 2026, using CAF’s winner announcement, ceremony report and tournament statistics. [CAF: Bounou’s third Goalkeeper of the Year award, December 2, 2026](https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/) [CAF: full 2026 ceremony report and winners](https://www.cafonline.com/news/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year-at-a-star-studded-2026-caf-awards-ceremony-in-lagos/)"
+      "CAF singled out Bounou’s two penalty saves against Nigeria in the Africa Cup of Nations semi-final. The saves help explain why he featured in the awards coverage. The annual award announced in Lagos covers a wider period than that tournament. [CAF: Bounou’s third Goalkeeper of the Year award, December 2, 2026](https://www.cafonline.com/news/bounou-makes-history-with-third-caf-goalkeeper-of-the-year-award/) [CAF: full 2026 ceremony report and winners](https://www.cafonline.com/news/achraf-hakimi-and-temwa-chawinga-crowned-african-players-of-the-year-at-a-star-studded-2026-caf-awards-ceremony-in-lagos/)"
     ],
     "references": [
       {
@@ -6293,7 +6297,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "Article",
     "date": "2026-12-02",
-    "lastUpdated": "2026-12-02",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -6310,7 +6314,7 @@ export const newsNov15Articles: Article[] = [
     "content": [
       "The most important victory in Rocky happens before anyone raises a championship belt: an overlooked man persuades himself that he deserves to be taken seriously. For Sylvester Stallone, who wrote the screenplay and played Rocky Balboa, that idea became a career-changing role. Released in 1976, the film turned its writer into a star while giving a fictional Philadelphia boxer a life far beyond one contest. [American Film Institute: Rocky, credits and production history](https://catalog.afi.com/Film/53862-ROCKY) [Library of Congress: National Film Registry descriptions, Rocky](https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/)",
       "## How an underdog story took shape",
-      "Stallone’s breakthrough was the result of writing as well as acting. AFI’s production history records his account of watching Muhammad Ali fight Chuck Wepner in 1975 and finding dramatic possibility in an outsider’s resistance against a celebrated champion. The connection concerns inspiration, not a claim that every event or character in Rocky reproduces that fight. [American Film Institute: Rocky, credits and production history](https://catalog.afi.com/Film/53862-ROCKY)",
+      "The American Film Institute traces one account of the screenplay’s origins to a November 1976 interview with Stallone in The New York Times. Stallone recalled the 1975 fight between Chuck Wepner and Muhammad Ali. The film draws much of its tension from a similar question. How long can an outsider last against a champion? [American Film Institute: Rocky, credits and production history](https://catalog.afi.com/Film/53862-ROCKY)",
       "### The first draft was only a beginning",
       "[[SPOTLIGHT39_707]]",
       "AFI records months of thinking followed by a rough first draft in three and a half days, then additional drafts. That sequence matters because the familiar tale of instant creation leaves out revision. Stallone also insisted on playing the central role rather than simply selling a screenplay that would make someone else the face of his character. Institutional accounts support that core decision without requiring the precise bank balances or extravagant offer figures often repeated online. [American Film Institute: Rocky, credits and production history](https://catalog.afi.com/Film/53862-ROCKY) [Library of Congress: National Film Registry descriptions, Rocky](https://www.loc.gov/programs/national-film-preservation-board/film-registry/descriptions-and-essays/)",
@@ -23188,7 +23192,7 @@ export const newsNov15Articles: Article[] = [
     "category": "Paparazzi",
     "schemaType": "NewsArticle",
     "date": "2026-11-21",
-    "lastUpdated": "2026-11-21",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -23207,7 +23211,7 @@ export const newsNov15Articles: Article[] = [
       "The number joins several eras of her career in a single statistic. Her Grammy history begins with Destiny’s Child, extends through a solo catalog that reshaped contemporary R&B and pop, and includes work recognized in dance, rap, country and other fields. Yet this particular nomination looks backward as well as forward. Its recording became part of the twentieth-anniversary celebration of B’Day, connecting a current awards cycle with the creative world of an album first released in 2006. [Recording Academy: Beyoncé’s career nominations and wins](https://www.grammy.com/artists/beyonce-knowles/12474/)[Sony Music: B’Day twentieth-anniversary release, September 2026](https://www.sonymusic.ca/press_release/beyonce-marks-her-birthday-with-the-release-of-a-remastered-deluxe-bday-album)",
       "[[NOV22FIVE_558]]",
       "## The precise meaning of 100 nominations",
-      "The Academy identifies Beyoncé as the first artist to reach the threshold and the most-nominated artist in Grammy history. The decisive new entry is the 2027 Best R&B Solo Performance nomination for MORNING DEW (DONK). It adds one to her previous career total, rather than describing a spectacular sweep of 100 categories in the current year. That distinction matters whenever a career record circulates through short social posts stripped of the event date and category. [Recording Academy: first artist to reach 100 nominations](https://www.grammy.com/news/who-has-the-most-grammy-nominations-at-the-2027-grammys/)[Recording Academy: Morning Dew nomination record](https://www.grammy.com/songs/morning-dew-donk/)",
+      "The Recording Academy’s artist page counts 100 nominations across Beyoncé’s career. The song page for MORNING DEW (DONK) shows the one entry that brought her to that total for the 2027 awards, in Best R&B Solo Performance. The two pages use different units, a career and a recording. [Recording Academy: first artist to reach 100 nominations](https://www.grammy.com/news/who-has-the-most-grammy-nominations-at-the-2027-grammys/) [Recording Academy: Morning Dew nomination record](https://www.grammy.com/songs/morning-dew-donk/) [Recording Academy: Beyoncé’s career nominations and wins](https://www.grammy.com/artists/beyonce-knowles/12474/)",
       "The nomination belongs to the 69th annual ceremony, scheduled for February 7, 2027, at Crypto.com Arena in Los Angeles. Its announcement took place in 2026 because nominations precede the awards show. Calling it a nomination at the 2027 Grammys is accurate; saying she won the category in November would collapse two separate stages of the process. The result remains open at the time of publication. [Recording Academy: 2027 nominations announcement and ceremony date](https://media.grammy.net/uploads/2026/11/2027_grammys_nominations_final.pdf)",
       "## Morning Dew links an archive to a current awards cycle",
       "Sony Music’s September 2026 announcement explains the recording’s route into the B’Day anniversary project. MORNING DEW (DONK) accompanied the anniversary news on July 4, with a remix featuring Jay-Z following on August 4. The remastered B’Day anniversary edition arrived on September 4. The new Grammy nomination concerns the solo performance listed by the Academy, so the separate remix should not be treated as a joint Grammy nomination for the couple. [Sony Music: B’Day twentieth-anniversary release, September 2026](https://www.sonymusic.ca/press_release/beyonce-marks-her-birthday-with-the-release-of-a-remastered-deluxe-bday-album)[Recording Academy: Morning Dew nomination record](https://www.grammy.com/songs/morning-dew-donk/)",

@@ -10,7 +10,7 @@ export const featuresNov13Articles: Article[] = [
     "category": "Business",
     "schemaType": "NewsArticle",
     "date": "2026-11-13",
-    "lastUpdated": "2026-11-13",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -25,7 +25,7 @@ export const featuresNov13Articles: Article[] = [
       "Business"
     ],
     "content": [
-      "Ernő Rubik started the new production line at the Jász-Plasztik plant in Jászberény on November 10, 2026. More than four decades after production left Hungary, the puzzle is again being made in the country where it was invented. The launch brought the inventor and the Canadian owner of the brand, Spin Master, to the same factory floor. [Jászberény: Factory inauguration](https://www.jaszbereny.hu/hirek/a-rubik-kocka-hazatert/23968/)",
+      "Ernő Rubik started the cube production line at Jász-Plasztik in Jászberény, Hungary, on November 10, 2026. The city reports that he signed the first cube off the line. Organisers planned to auction it to help buy equipment for Szent Erzsébet Hospital. [Jászberény: Factory inauguration](https://www.jaszbereny.hu/hirek/a-rubik-kocka-hazatert/23968/)",
       "## What is moving back to Hungary?",
       "The Hungarian plant plans to make one million cubes annually, according to the Associated Press. That is a production target. The announcement concerns manufacturing at one site, while Spin Master continues to own the trademark. The opening figures do not establish the plant’s eventual share of worldwide production. [Associated Press: Production target](https://apnews.com/article/1b76b906cca395c1ab55eea0ab43419a)",
       "### Why Jászberény matters to Spin Master",
@@ -220,12 +220,12 @@ export const featuresNov13Articles: Article[] = [
     "slug": "mauricio-pochettino-manchester-united-head-coach",
     "title": "Manchester United appoint Mauricio Pochettino as head coach",
     "seoTitle": "Mauricio Pochettino appointed Manchester United coach",
-    "metaDescription": "Mauricio Pochettino leaves the United States men’s team and takes charge of Manchester United on November 18 after Michael Carrick’s departure.",
-    "excerpt": "Mauricio Pochettino leaves the United States men’s team and takes charge of Manchester United on November 18 after Michael Carrick’s departure.",
+    "metaDescription": "Manchester United appointed Mauricio Pochettino to succeed Michael Carrick. His first match ended in a 4-0 defeat at Liverpool on November 22.",
+    "excerpt": "Manchester United appointed Mauricio Pochettino to succeed Michael Carrick. His first match ended in a 4-0 defeat at Liverpool on November 22.",
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-13",
-    "lastUpdated": "2026-11-13",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -245,8 +245,8 @@ export const featuresNov13Articles: Article[] = [
       "United announced Carrick’s departure the previous day. In its statement, the club credited him with winning 12 of the last 17 league matches in 2025–26 after returning in January, a run that carried the team to third. The club cited a disappointing start to the new season when explaining why it made another change. [Manchester United: Carrick departure](https://www.manutd.com/en/news/club-statement-on-michael-carrick-departure?t=y)",
       "### A return to English club football",
       "Pochettino has coached Southampton, Tottenham and Chelsea in England. At Spurs he reached the 2019 Champions League final. He also led Paris Saint-Germain before taking the U.S. job. The move back to a club puts him in charge of a squad he will work with week to week, a different rhythm from preparing a national team in international windows. [Sky Sports: Pochettino’s return to England](https://www.skysports.com/football/news/13611631/mauricio-pochettino-to-manchester-united-how-uniteds-pursuit-of-former-tottenham-and-chelsea-manager-unfolded)",
-      "## What the first fixture can show",
-      "The trip to Liverpool comes four days after his scheduled start. That leaves limited preparation time to introduce changes on the training pitch. The first team selection and the way United responds without the ball will offer an early look at his priorities. A fuller assessment will need a run of matches, including games in which United has to dictate play.",
+      "## Update from Anfield, November 22",
+      "Pochettino’s first match in charge ended in a 4-0 defeat at Liverpool on November 22, 2026. Manchester United’s match report records two early goals, from Dominik Szoboszlai in the tenth minute and Florian Wirtz in the thirteenth. Liverpool added two more after the break. [Manchester United, 22 November 2026, Liverpool match report](https://www.manutd.com/en/matches/mens-team/liverpool-v-manchester-united-premier-league-20261122)",
       "## Related coverage",
       "[Harry Kane’s 126th England appearance](/articles/harry-kane-126-england-caps-record-croatia/)"
     ],
@@ -262,6 +262,10 @@ export const featuresNov13Articles: Article[] = [
       {
         "name": "Sky Sports: Pochettino’s return to England",
         "url": "https://www.skysports.com/football/news/13611631/mauricio-pochettino-to-manchester-united-how-uniteds-pursuit-of-former-tottenham-and-chelsea-manager-unfolded"
+      },
+      {
+        "name": "Manchester United, 22 November 2026, Liverpool match report",
+        "url": "https://www.manutd.com/en/matches/mens-team/liverpool-v-manchester-united-premier-league-20261122"
       }
     ],
     "relatedSlugs": [

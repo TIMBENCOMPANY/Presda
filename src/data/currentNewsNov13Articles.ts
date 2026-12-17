@@ -215,7 +215,7 @@ export const currentNewsNov13Articles: Article[] = [
     "category": "Sport",
     "schemaType": "NewsArticle",
     "date": "2026-11-13",
-    "lastUpdated": "2026-11-13",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "status": "published",
     "heroPreserveAspect": true,
@@ -236,7 +236,7 @@ export const currentNewsNov13Articles: Article[] = [
       "### Which England record did he break?",
       "A cap counts an appearance for the national team. This record is for the senior men’s side. England’s senior women’s record is held by Fara Williams with 172 appearances. Kane had already drawn level with Shilton in October in a 3–0 win over Czechia, also at Wembley. [The Guardian: Senior records and previous milestone](https://www.theguardian.com/football/2026/nov/12/harry-kane-wins-record-126th-england-cap)",
       "## Two records in one night",
-      "Kane held the men’s scoring record before kick-off. The Croatia match moved that total to 92 while giving him sole possession of the appearances record. Starting the match established the first milestone of the evening. Converting the penalty gave the result its final score.",
+      "Kane could have gone the full match without scoring and still set the appearances record. His 126th cap was secure at kick-off. The FA puts his 92nd England goal in the 64th minute, when he converted the penalty. [England Football: Official match centre](https://www.englandfootball.com/england/mens-senior-team/fixtures-results/2026-27/nations-league/england-v-croatia-uefa-nations-league-thursday-12-november-2026-match-centre)",
       "## A milestone after the Ballon d’Or",
       "Wembley also celebrated Kane’s recent Ballon d’Or win. PRESDA covered [why his award ended a 25-year English wait](/articles/harry-kane-ballon-dor-2026-england-25-year-wait/). The Wembley record reflects a different achievement, sustained selection and appearances for his national team since his debut in 2015."
     ],
