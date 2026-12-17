@@ -25,7 +25,7 @@
   "category": "History",
   "author": "PRESDA Editorial",
   "publishedAt": "2026-09-17",
-  "updatedAt": "2026-09-17",
+  "updatedAt": "2026-12-17",
   "image": {
     "src": "/images/articles/french-empire-versailles-royal-court.webp",
     "alt": "Reconstitution historique éditoriale de la France royale à Versailles, montrant un rassemblement symbolique à la cour plutôt qu'une cérémonie documentée ou des dirigeants spécifiques"
@@ -201,7 +201,7 @@
     },
     {
       "type": "paragraph",
-      "text": "La Restauration des Bourbons a rétabli une monarchie après Napoléon, mais pas une copie exacte de la France d'avant 1789. Une charte constitutionnelle et des changements révolutionnaires dans la propriété et la société limitaient ce qui pouvait être restauré. La Révolution de Juillet 1830 renversa Charles X et porta Louis-Philippe au pouvoir sous une autre monarchie constitutionnelle. [Assemblée nationale : monarchie et institutions représentatives](https://secure2.assemblee-nationale.fr/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage)"
+      "text": "La Restauration des Bourbons a rétabli une monarchie après Napoléon, mais pas une copie exacte de la France d'avant 1789. Une charte constitutionnelle et des changements révolutionnaires dans la propriété et la société limitaient ce qui pouvait être restauré. La Révolution de Juillet 1830 renversa Charles X et porta Louis-Philippe au pouvoir sous une autre monarchie constitutionnelle. [Assemblée nationale : monarchie et institutions représentatives](https://www.assemblee-nationale.fr/dyn/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage)"
     },
     {
       "type": "paragraph",
@@ -253,7 +253,7 @@
     },
     {
       "type": "paragraph",
-      "text": "Proclamée en 1870, la Troisième République a survécu à l'instabilité initiale et a acquis des fondements constitutionnels durables en 1875. Son histoire comprend la Commune de Paris et sa répression, les luttes pour l'Église et l'État et l'affaire Dreyfus. La politique parlementaire, l’éducation laïque et la participation politique de masse ont contribué à établir des habitudes républicaines, même si les femmes sont restées exclues du droit de vote national. [Assemblée nationale : la république parlementaire](https://secure2.assemblee-nationale.fr/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage)"
+      "text": "Proclamée en 1870, la Troisième République a survécu à l'instabilité initiale et a acquis des fondements constitutionnels durables en 1875. Son histoire comprend la Commune de Paris et sa répression, les luttes pour l'Église et l'État et l'affaire Dreyfus. La politique parlementaire, l’éducation laïque et la participation politique de masse ont contribué à établir des habitudes républicaines, même si les femmes sont restées exclues du droit de vote national. [Assemblée nationale : la république parlementaire](https://www.assemblee-nationale.fr/dyn/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage)"
     },
     {
       "type": "paragraph",
@@ -479,7 +479,7 @@
     },
     {
       "label": "Assemblée nationale : histoire parlementaire",
-      "url": "https://secure2.assemblee-nationale.fr/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage"
+      "url": "https://www.assemblee-nationale.fr/dyn/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage"
     },
     {
       "label": "Assemblée nationale : la Deuxième République",

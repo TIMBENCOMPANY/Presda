@@ -9400,7 +9400,7 @@ export const articles: Article[] = [
     "excerpt": "How royal power, revolution, Napoleon, colonial expansion and five republics transformed France, and why its history was never one uninterrupted political order.",
     "category": "History",
     "date": "2026-09-17",
-    "lastUpdated": "2026-09-17",
+    "lastUpdated": "2026-12-17",
     "author": "PRESDA Editorial",
     "coverImage": "/images/articles/french-empire-versailles-royal-court.webp",
     "coverAlt": "Editorial historical reconstruction of royal France at Versailles, showing a symbolic court gathering rather than a documented ceremony or specific rulers",
@@ -9448,7 +9448,7 @@ export const articles: Article[] = [
       "Napoleon’s empire depended on military conquest and alliances across Europe. Reform traveled with occupation, taxation and demands for soldiers. Resistance, coalition warfare and the disastrous Russian campaign of 1812 weakened the system. He abdicated in 1814, returned during the Hundred Days, and was finally defeated after Waterloo in 1815. [Fondation Napoléon: the imperial chronology](https://www.napoleon.org/en/young-historians/napodoc/timeline-consulate1st-french-empire/)",
       "His colonial record also complicates the heroic image. In 1802, his government maintained or re-established slavery in parts of the French colonial world, reversing revolutionary emancipation where it could. Resistance in Saint-Domingue defeated French attempts to restore control and culminated in Haitian independence in 1804. [Foundation for the Memory of Slavery: abolition and reversal](https://memoire-esclavage.org/abolitions)",
       "## RESTORATION, REVOLUTION AND A SECOND EMPEROR",
-      "The Bourbon Restoration returned a monarchy after Napoleon, but not an exact copy of pre-1789 France. A constitutional charter and revolutionary changes in property and society constrained what could be restored. The July Revolution of 1830 displaced Charles X and brought Louis-Philippe to power under another constitutional monarchy. [National Assembly: monarchy and representative institutions](https://secure2.assemblee-nationale.fr/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage)",
+      "The Bourbon Restoration returned a monarchy after Napoleon, but not an exact copy of pre-1789 France. A constitutional charter and revolutionary changes in property and society constrained what could be restored. The July Revolution of 1830 displaced Charles X and brought Louis-Philippe to power under another constitutional monarchy. [National Assembly: monarchy and representative institutions](https://www.assemblee-nationale.fr/dyn/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage)",
       "Revolution in February 1848 created the Second Republic and introduced universal male suffrage. Hopes for social reform collided with conservative resistance and the violent repression of the June uprising. Louis-Napoléon Bonaparte was elected president, then seized power in a coup on 2 December 1851. The Second Empire followed in 1852. [National Assembly: the Second Republic](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-republique)",
       "As Napoleon III, he presided over economic development, railway growth and the reconstruction of Paris, alongside authoritarian government that later became more liberal. His regime fell after military defeat by Prussia in 1870. The First and Second Empires were distinct political regimes, and neither should be confused with the whole history of France’s overseas colonies. [National Assembly: the Second Empire](https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/le-suffrage-universel/la-republique-et-le-suffrage-universel/1852-1870-le-second-empire-ou-le-devoiement-du-suffrage-universel)",
       "## HOW LARGE WAS THE FRENCH COLONIAL EMPIRE?",
@@ -9461,7 +9461,7 @@ export const articles: Article[] = [
       "The invasion of Algeria began in 1830. Conquest continued through prolonged warfare, and settler expansion reshaped land ownership and political power. Although northern Algeria was organized as French departments, most Muslim Algerians did not enjoy equal political citizenship on the same terms as European settlers. Administrative incorporation did not mean equality. [Musée de l’Armée: governing conquered Algeria](https://www.musee-armee.fr/ExpositionAlgerie/l-appropriation-du-territoire-maitriser-le-territoire-connaitre-et-administrer-la-population.html); [The Third Republic and colonial consolidation](https://www.musee-armee.fr/ExpositionAlgerie/pdf/pdf-the-third-republic-consolidating-colonisation-and-expanding-into-the-sahara.pdf)",
       "France’s republican language of rights thus coexisted with an empire structured by hierarchy. This contradiction helped animate anticolonial arguments. The broader competition with the [British Empire](/articles/british-empire-history-rise-fall-global-legacy/) also shows how European power overseas rested on rival networks rather than one uniform colonial experience.",
       "## THE THIRD REPUBLIC AND THE FIRST WORLD WAR",
-      "Proclaimed in 1870, the Third Republic survived early instability and acquired durable constitutional foundations in 1875. Its history included the Paris Commune and its suppression, struggles over church and state, and the Dreyfus Affair. Parliamentary politics, secular education and mass political participation helped establish republican habits, although women remained excluded from national voting rights. [National Assembly: the parliamentary republic](https://secure2.assemblee-nationale.fr/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage)",
+      "Proclaimed in 1870, the Third Republic survived early instability and acquired durable constitutional foundations in 1875. Its history included the Paris Commune and its suppression, struggles over church and state, and the Dreyfus Affair. Parliamentary politics, secular education and mass political participation helped establish republican habits, although women remained excluded from national voting rights. [National Assembly: the parliamentary republic](https://www.assemblee-nationale.fr/dyn/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage)",
       "The First World War brought invasion, trench warfare and enormous losses. Verdun became a symbol of endurance and destruction. France’s war effort drew on metropolitan society, colonial soldiers and colonial workers. Victory in 1918 did not undo bereavement or the devastation of occupied regions. [Ministry of the Armed Forces: the First World War](https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/ressources-historiques/premiere-guerre-mondiale)",
       "## OCCUPATION, VICHY AND RESISTANCE",
       "Defeat in 1940 shattered the Third Republic. German occupation and the authoritarian Vichy regime under Philippe Pétain created overlapping systems of domination. Vichy pursued its own antisemitic policies and collaborated in persecution and deportation. Treating it only as a powerless German puppet obscures documented French responsibility.",
@@ -9566,7 +9566,7 @@ export const articles: Article[] = [
       },
       {
         "name": "National Assembly: parliamentary history",
-        "url": "https://secure2.assemblee-nationale.fr/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage"
+        "url": "https://www.assemblee-nationale.fr/dyn/langues/welcome-to-the-english-website-of-the-french-national-assembly/history-and-heritage"
       },
       {
         "name": "National Assembly: the Second Republic",
@@ -14153,7 +14153,7 @@ export const articles: Article[] = [
       "The move did not erase Argentinos Juniors from his story. One club developed him; another became a lasting public expression of his loyalties. The familiar image of Maradona as simply a Boca product skips the years that made that transfer possible.",
       "## BARCELONA: BRILLIANCE INTERRUPTED",
       "Barcelona signed him in June 1982. His two seasons in Spain contained trophies and remarkable performances, but also long interruptions. Hepatitis sidelined him; a challenge by Athletic Bilbao’s Andoni Goikoetxea broke his ankle in 1983. His Barcelona farewell was further damaged by the mass brawl after the 1984 Copa del Rey final against Athletic. [FC Barcelona: the Maradona years](https://www.fcbarcelona.com/en/football/first-team/news/1615168/the-big-read-maradona-the-fc-barcelona-years/featured).",
-      "The club’s player archive records 38 goals in 58 official matches. Those figures complicate the simple idea that his Barcelona spell was a footballing failure. He could be productive and mesmerizing while the broader relationship deteriorated. Health, violent challenges, disciplinary trouble and institutional tension all interrupted the possibility of continuity. [FC Barcelona: official player record](https://players.fcbarcelona.com/en/player/501-maradona-diego-armando-maradona-franco).",
+      "In two seasons with Barcelona, Maradona scored 38 goals in 58 official matches. The club’s breakdown puts 22 of those goals in the Spanish league and eight in the European Cup Winners’ Cup. A tally of his league goals alone leaves out 16 goals in cup competitions. [FC Barcelona: Maradona’s 38 goals by competition](https://www.fcbarcelona.com/en/football/first-team/news/1676159/stat-of-the-day-38-maradonas-goals-at-barca)",
       "His departure illustrates an important distinction in his biography: a player could be extraordinary without making every environment work. Barcelona had acquired a superstar; it did not become the place most closely identified with his emotional or sporting peak.",
       "That place was waiting farther south.",
       "## NAPOLI: WHEN A CITY RECOGNIZED ITSELF",
@@ -14278,8 +14278,8 @@ export const articles: Article[] = [
         "url": "https://www.fcbarcelona.com/en/football/first-team/news/1615168/the-big-read-maradona-the-fc-barcelona-years/featured"
       },
       {
-        "name": "FC Barcelona: official player record",
-        "url": "https://players.fcbarcelona.com/en/player/501-maradona-diego-armando-maradona-franco"
+        "name": "FC Barcelona: Maradona’s 38 goals by competition",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/1676159/stat-of-the-day-38-maradonas-goals-at-barca"
       },
       {
         "name": "UEFA: Naples remembers Maradona",
