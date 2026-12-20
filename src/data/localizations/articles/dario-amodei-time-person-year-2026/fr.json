@@ -1,0 +1,182 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/dario-amodei-time-person-year-2026/",
+  "path": "/fr/articles/dario-amodei-time-person-year-2026/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-20",
+    "terminologyChecked": true
+  },
+  "title": "Dario Amodei, personnalité de l’année 2026 de TIME",
+  "seoTitle": "Dario Amodei, personnalité de l’année 2026 de TIME",
+  "seoTitleAbsolute": true,
+  "description": "TIME a confirmé son choix le 10 décembre. Ce qu’il signifie, comment Anthropic se présente et pourquoi ses engagements doivent être examinés.",
+  "excerpt": "TIME a confirmé son choix le 10 décembre. Ce qu’il signifie, comment Anthropic se présente et pourquoi ses engagements doivent être examinés.",
+  "headlineHighlights": {
+    "red": "Dario Amodei",
+    "gold": "personnalité de l’année"
+  },
+  "keywords": [
+    "Dario Amodei",
+    "personnalité de l’année"
+  ],
+  "searchIntent": "TIME a confirmé son choix le 10 décembre. Ce qu’il signifie, comment Anthropic se présente et pourquoi ses engagements doivent être examinés.",
+  "category": "AI",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "image": {
+    "src": "/articles/dario-amodei-time-person-year-2026.jpg",
+    "alt": "Portrait éditorial assisté par IA de Dario Amodei dans un bureau Anthropic imaginé",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "TIME a désigné Dario Amodei, cofondateur et directeur général d’Anthropic, personnalité de l’année 2026 le 10 décembre. Le communiqué de l’éditeur confirme le choix et sa date. Une liste de favoris, un pari et une décision éditoriale définitive ne constituent pas les mêmes preuves : ici, la sélection finale est annoncée. [TIME : annonce officielle du 10 décembre 2026](https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Elle place un dirigeant au centre d’un débat plus vaste : qui développe l’intelligence artificielle, qui en bénéficie et qui décide des risques acceptables ? TIME précise cependant qu’il s’agit de reconnaître une influence, positive ou négative, et non de certifier les qualités morales d’une personne ou la sûreté de ses produits."
+    },
+    {
+      "type": "heading",
+      "text": "Plusieurs dates à distinguer"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[DEC20_EDITORIAL_777]]",
+      "caption": "Les dates derrière le titre",
+      "headings": [
+        "Date",
+        "Portée"
+      ],
+      "rows": [
+        [
+          "26 janvier 2021",
+          "Date de constitution initiale dans le document déposé"
+        ],
+        [
+          "15 décembre 2022",
+          "Publication de la recherche sur l’IA constitutionnelle"
+        ],
+        [
+          "10 décembre 2026",
+          "Annonce du choix de TIME"
+        ],
+        [
+          "18 décembre 2026",
+          "Disponibilité en kiosque annoncée du numéro daté du 28"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "Le communiqué présente Amodei comme une figure centrale de l’année de l’IA selon la rédaction. L’annonce date du 10 décembre ; le numéro porte la date du 28 décembre, avec une disponibilité en kiosque annoncée pour le 18. Confondre ces repères transformerait une convention de publication en chronologie erronée. [TIME : annonce officielle du 10 décembre 2026](https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le choix de couverture est un jugement journalistique. Il ne signifie pas qu’une personne a inventé seule l’IA. Chercheurs, ingénieurs, investisseurs, clients et institutions publiques participent à cet environnement. Un portrait utile examine ces relations au lieu de construire une histoire de génie solitaire."
+    },
+    {
+      "type": "heading",
+      "text": "L’entreprise derrière le dirigeant"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’acte constitutif déposé par Anthropic indique une constitution initiale le 26 janvier 2021 et le statut de public benefit corporation du Delaware. Il énonce une mission de développement et de maintien responsables d’une IA avancée au bénéfice durable de l’humanité. Ce texte établit une finalité juridique, pas la preuve que chaque décision la respecte. [Anthropic : acte constitutif déposé auprès de la SEC](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Anthropic relie recherche et produits, notamment à travers Claude. Sa présentation institutionnelle nomme Dario et Daniela Amodei dans sa gouvernance. La visibilité du directeur général ne doit pas effacer les cofondateurs ni les équipes qui transforment des recherches en service utilisable. [Anthropic : mission et gouvernance](https://www.anthropic.com/company)"
+    },
+    {
+      "type": "heading",
+      "text": "Un statut qui ne vaut pas garantie"
+    },
+    {
+      "type": "paragraph",
+      "text": "Une public benefit corporation n’est pas automatiquement une association caritative ou une organisation sans but lucratif. Sa forme juridique donne une place à une finalité d’intérêt public dans la conduite de l’entreprise. Anthropic présente notamment un conseil d’administration et un Long-Term Benefit Trust. Il faut distinguer cette architecture d’une assurance de résultats bénéfiques. [Anthropic : mission et gouvernance](https://www.anthropic.com/company) [Anthropic : acte constitutif déposé auprès de la SEC](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les questions décisives restent concrètes : que peut examiner un tiers, qui peut contester une décision et comment arbitrer entre les incitations commerciales et la mission ? Une déclaration d’intention permet de poser ces questions, sans fournir seule leurs réponses. Une couverture de magazine ne les tranche pas davantage."
+    },
+    {
+      "type": "heading",
+      "text": "Ce que propose l’IA constitutionnelle"
+    },
+    {
+      "type": "paragraph",
+      "text": "La recherche publiée par Anthropic en décembre 2022 décrit un entraînement guidé par des principes explicites, utilisant notamment des critiques et des évaluations produites par des modèles. L’objectif général est de moins dépendre d’un grand ensemble de réponses nuisibles étiquetées individuellement par des humains. Il s’agit d’une méthode d’entraînement, pas d’une constitution adoptée par un État. [Anthropic : recherche sur l’IA constitutionnelle, décembre 2022](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le terme peut sembler plus protecteur que ne le démontrent les résultats. Écrire des principes ne dispense pas de tester un système déployé. Cela soulève aussi des choix : quelles valeurs retenir, comment résoudre leurs conflits et quelle transparence offrir ? La méthode et ses limites comptent davantage qu’une appellation rassurante."
+    },
+    {
+      "type": "heading",
+      "text": "Puissance et confiance ne se confondent pas"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le cadre de gestion des risques du NIST traite la fiabilité comme une question à évaluer pendant tout le cycle de vie d’un système. Cette perspective aide à lire les affirmations de n’importe quel développeur. Une démonstration impressionnante ne prouve pas une fiabilité universelle ; une protection annoncée n’est pas un résultat établi indépendamment. [NIST : cadre de gestion des risques de l’intelligence artificielle](https://www.nist.gov/itl/ai-risk-management-framework)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pour les personnes utilisant l’IA au travail, à l’école ou dans un service public, la distinction est immédiate. L’utilité ne supprime ni la vérification adaptée à l’enjeu ni la responsabilité en cas d’erreur. Les promesses de capacités futures doivent rester des prévisions, même lorsqu’un dirigeant célèbre les formule."
+    },
+    {
+      "type": "heading",
+      "text": "L’influence reste à examiner"
+    },
+    {
+      "type": "paragraph",
+      "text": "La sélection montre la place des dirigeants de l’IA dans le récit que TIME fait de 2026. Elle ne clôt pas le débat sur la concentration du pouvoir technologique. Elle peut au contraire encourager une lecture attentive des institutions et des décisions qui touchent des populations bien au-delà du secteur."
+    },
+    {
+      "type": "paragraph",
+      "text": "L’accès au savoir est aussi une question de langue. Le dossier de PRESDA sur [l’arabe et les échanges entre civilisations](/articles/arabic-language-history-civilizations/) propose une perspective historique sur les moyens de partager les connaissances. Une couverture saisit un moment ; l’exigence de responsabilité se poursuit après sa publication."
+    }
+  ],
+  "sources": [
+    {
+      "label": "TIME : annonce officielle du 10 décembre 2026",
+      "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+    },
+    {
+      "label": "Anthropic : mission et gouvernance",
+      "url": "https://www.anthropic.com/company"
+    },
+    {
+      "label": "Anthropic : acte constitutif déposé auprès de la SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm"
+    },
+    {
+      "label": "Anthropic : recherche sur l’IA constitutionnelle, décembre 2022",
+      "url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+    },
+    {
+      "label": "NIST : cadre de gestion des risques de l’intelligence artificielle",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Le choix de TIME est-il confirmé ?",
+      "answer": "Oui. Le communiqué publié par TIME le 10 décembre 2026 annonce Dario Amodei comme personnalité de l’année."
+    },
+    {
+      "question": "La distinction équivaut-elle à une approbation ?",
+      "answer": "Non. TIME parle d’influence, pour le meilleur ou pour le pire, et non d’un certificat de mérite."
+    },
+    {
+      "question": "Anthropic est-elle une organisation sans but lucratif ?",
+      "answer": "Non. C’est une public benefit corporation, un statut différent qui ne prouve pas à lui seul la sûreté des produits."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

@@ -8,6 +8,150 @@ export type ArticleTableConfig = {
 };
 
 export const articleTables: Record<string, ArticleTableConfig> = {
+  "[[DEC20_EDITORIAL_773]]": {
+    "caption": "Arabic across time",
+    "headers": [
+      "Milestone",
+      "Historical meaning"
+    ],
+    "rows": [
+      [
+        "Seventh century",
+        "Islamic expansion widened Arabic’s geographical reach"
+      ],
+      [
+        "Medieval scholarship",
+        "Arabic connected multiple intellectual traditions"
+      ],
+      [
+        "18 December 1973",
+        "General Assembly adopted Resolution 3190"
+      ],
+      [
+        "2021",
+        "Arabic calligraphy inscribed as intangible heritage"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC20_EDITORIAL_774]]": {
+    "caption": "A game built over generations",
+    "headers": [
+      "Date",
+      "Milestone"
+    ],
+    "rows": [
+      [
+        "1891",
+        "Naismith devised basketball in Springfield"
+      ],
+      [
+        "1893",
+        "Women’s collegiate game at Smith"
+      ],
+      [
+        "1936 and 1976",
+        "Men’s and women’s Olympic medal tournaments began"
+      ],
+      [
+        "1997",
+        "WNBA began play"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC20_EDITORIAL_775]]": {
+    "caption": "Rybakina’s verified 2026 season",
+    "headers": [
+      "Measure",
+      "Official record"
+    ],
+    "rows": [
+      [
+        "Award",
+        "First WTA Player of the Year"
+      ],
+      [
+        "Vote",
+        "More than 70% of the international media vote"
+      ],
+      [
+        "Results",
+        "54 wins, 14 losses; four titles in six finals"
+      ],
+      [
+        "Grand Slams",
+        "Australian Open and US Open"
+      ],
+      [
+        "Ranking",
+        "Year-end world No. 1"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC20_EDITORIAL_776]]": {
+    "caption": "Different generations, different outcomes",
+    "headers": [
+      "Platform",
+      "Lifetime hardware units at September 30, 2026"
+    ],
+    "rows": [
+      [
+        "Wii",
+        "101.63 million"
+      ],
+      [
+        "Wii U",
+        "13.56 million"
+      ],
+      [
+        "Nintendo Switch",
+        "157.20 million"
+      ],
+      [
+        "Nintendo Switch 2",
+        "26.35 million"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
+  "[[DEC20_EDITORIAL_777]]": {
+    "caption": "The dates behind the headline",
+    "headers": [
+      "Date",
+      "What it establishes"
+    ],
+    "rows": [
+      [
+        "26 January 2021",
+        "Original incorporation date in Anthropic’s filed certificate"
+      ],
+      [
+        "15 December 2022",
+        "Constitutional AI research publication"
+      ],
+      [
+        "10 December 2026",
+        "TIME announced Amodei as Person of the Year"
+      ],
+      [
+        "18 December 2026",
+        "Announced newsstand availability of the December 28 issue"
+      ]
+    ],
+    "minWidthClass": "min-w-0 table-fixed [overflow-wrap:break-word] [&_th:first-child]:w-[40%]",
+    "boldColumnIndex": 0,
+    "rowKeyIndex": 0
+  },
   "[[DEC16_FEATURES_768]]": {
     "caption": "Verified 2026 regular-season and voting figures",
     "headers": [

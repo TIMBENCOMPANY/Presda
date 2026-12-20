@@ -1,0 +1,178 @@
+{
+  "locale": "es",
+  "englishPath": "/articles/arabic-language-history-civilizations/",
+  "path": "/es/articles/arabic-language-history-civilizations/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-20",
+    "terminologyChecked": true
+  },
+  "title": "El árabe: la lengua que dio forma a civilizaciones",
+  "seoTitle": "El árabe: historia, ciencia y una lengua viva",
+  "seoTitleAbsolute": true,
+  "description": "Cómo el árabe conectó poesía, ciencia y vida cotidiana durante siglos, con una tradición escrita compartida y una gran diversidad de voces.",
+  "excerpt": "Cómo el árabe conectó poesía, ciencia y vida cotidiana durante siglos, con una tradición escrita compartida y una gran diversidad de voces.",
+  "headlineHighlights": {
+    "red": "El árabe",
+    "gold": "civilizaciones"
+  },
+  "keywords": [
+    "El árabe",
+    "civilizaciones"
+  ],
+  "searchIntent": "Cómo el árabe conectó poesía, ciencia y vida cotidiana durante siglos, con una tradición escrita compartida y una gran diversidad de voces.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "image": {
+    "src": "/articles/arabic-language-history-civilizations.jpg",
+    "alt": "Ilustración asistida por IA de letras árabes, libros, rollos y una pluma de caligrafía",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "El árabe se escucha en una conversación familiar, se lee en un manuscrito científico y se recita en un poema cuyo ritmo también comunica. Su influencia histórica reside en esa diversidad de usos. Tras una extensa tradición escrita hay una lengua viva, transformada por las personas que la emplean."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pertenece a la rama semítica de la familia afroasiática. Su importancia no se mide únicamente por la extensión de un imperio o la antigüedad de un libro. Fue un medio para traducir, discutir, administrar y crear entre comunidades distintas. Su historia es de intercambios, no una afirmación de que un solo pueblo inventara todo lo escrito en árabe. [Aoun, Benmamoun y Choueiri: introducción a la sintaxis árabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Una lengua anterior al imperio"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[DEC20_EDITORIAL_773]]",
+      "caption": "El árabe a través del tiempo",
+      "headings": [
+        "Hito",
+        "Significado histórico"
+      ],
+      "rows": [
+        [
+          "Siglo VII",
+          "La expansión islámica amplió su alcance geográfico"
+        ],
+        [
+          "Saber medieval",
+          "Conectó distintas tradiciones intelectuales"
+        ],
+        [
+          "18 de diciembre de 1973",
+          "Adopción de la resolución 3190"
+        ],
+        [
+          "2021",
+          "Inscripción de la caligrafía como patrimonio inmaterial"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "El árabe no nació con el islam. El Corán y la poesía antigua tuvieron un papel central en la formación de su tradición clásica. A partir del siglo VII, la expansión islámica amplió su alcance político y geográfico. Lengua, religión y poder se relacionaron sin convertirse en equivalentes."
+    },
+    {
+      "type": "paragraph",
+      "text": "La arabización no ocurrió de forma inmediata ni uniforme. Aprender árabe no exigía necesariamente abandonar todas las demás lenguas, y ser musulmán no significaba ser étnicamente árabe. Los especialistas también discuten la relación histórica precisa entre el árabe clásico y las variedades habladas. Una genealogía sencilla oculta procesos mucho más complejos. [Aoun, Benmamoun y Choueiri: introducción a la sintaxis árabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Manuscritos entre mundos intelectuales"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los saberes medievales en árabe dialogaron con tradiciones griegas, siríacas, persas e indias, al tiempo que produjeron obras originales. Traducir un texto técnico requería elegir términos y explicar conceptos. Un comentario podía cuestionar un argumento heredado en lugar de limitarse a preservarlo."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Biblioteca Nacional de Medicina estadounidense explica cómo circularon textos árabes y traducciones en la enseñanza médica de la Europa medieval. Los manuscritos muestran conexiones entre lenguas e instituciones. Su importancia histórica no demuestra que todos sus tratamientos sean eficaces según los criterios médicos actuales: conservar un conocimiento y validarlo son tareas distintas. [Biblioteca Nacional de Medicina: manuscritos y legado árabe](https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "El artículo de PRESDA sobre [el califato abasí y el mundo intelectual de Bagdad](/articles/abbasid-caliphate-baghdad-islamic-golden-age/) amplía ese contexto. La ciudad fue un importante punto de encuentro, pero esta historia no cabe en una sola biblioteca."
+    },
+    {
+      "type": "heading",
+      "text": "La escritura como arte"
+    },
+    {
+      "type": "paragraph",
+      "text": "Los primeros manuscritos coránicos conservados en el Metropolitan Museum muestran cambios en los soportes, las grafías y las marcas de lectura. Algunos omitían signos que después se hicieron habituales, apoyándose en el conocimiento del texto recitado. Un manuscrito informa tanto sobre lo que se leía como sobre las formas de leerlo. [Metropolitan Museum: primeros manuscritos coránicos](https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La caligrafía se desarrolló en ámbitos religiosos y seculares. En 2021, una candidatura multinacional consiguió que la UNESCO inscribiera sus conocimientos, técnicas y prácticas como patrimonio cultural inmaterial. La distinción reconoce un oficio vivo y su transmisión, sin conceder a ningún país la propiedad de la escritura. [UNESCO: decisión de 2021 sobre la caligrafía árabe](https://ich.unesco.org/en/decisions/16.COM/8.B.35)"
+    },
+    {
+      "type": "heading",
+      "text": "Un registro compartido y muchas voces"
+    },
+    {
+      "type": "paragraph",
+      "text": "El árabe estándar moderno ofrece un registro formal común para gran parte de la educación, la edición y la comunicación pública. Las variedades cotidianas poseen su vocabulario, pronunciación y memoria local. La diglosia describe esa coexistencia, aunque las conversaciones reales suelen atravesar las fronteras entre registros. [Aoun, Benmamoun y Choueiri: introducción a la sintaxis árabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un habla regional no es un árabe defectuoso. Tampoco compartir un estándar escrito garantiza que todas las variedades resulten igualmente comprensibles para todos. La escolarización, las migraciones, la lectura y los medios influyen en las competencias de cada persona. La lengua es una herramienta práctica y también un símbolo de pertenencia."
+    },
+    {
+      "type": "heading",
+      "text": "Una presencia internacional actual"
+    },
+    {
+      "type": "paragraph",
+      "text": "El 18 de diciembre de 1973, la Asamblea General adoptó la resolución 3190 sobre el árabe como lengua oficial y de trabajo. El Día de la Lengua Árabe recuerda esa fecha. La presentación inglesa actual de la UNESCO señala que lo utilizan diariamente más de 500 millones de personas. Es una estimación institucional de uso, no un censo único de hablantes nativos. [ONU: Día de la Lengua Árabe y resolución 3190](https://www.un.org/en/observances/arabiclanguageday) [UNESCO: Día Mundial de la Lengua Árabe](https://www.unesco.org/en/world-arabic-language-day)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Su futuro también depende de actos cotidianos: enseñar, traducir un libro, transmitir una canción y ofrecer información comprensible. Una lengua continúa generando cultura cuando las personas pueden utilizarla para participar y aprender. La historia del árabe sigue escribiéndose en esos encuentros."
+    }
+  ],
+  "sources": [
+    {
+      "label": "UNESCO: Día Mundial de la Lengua Árabe",
+      "url": "https://www.unesco.org/en/world-arabic-language-day"
+    },
+    {
+      "label": "Aoun, Benmamoun y Choueiri: introducción a la sintaxis árabe",
+      "url": "https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf"
+    },
+    {
+      "label": "Biblioteca Nacional de Medicina: manuscritos y legado árabe",
+      "url": "https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html"
+    },
+    {
+      "label": "Metropolitan Museum: primeros manuscritos coránicos",
+      "url": "https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries"
+    },
+    {
+      "label": "UNESCO: decisión de 2021 sobre la caligrafía árabe",
+      "url": "https://ich.unesco.org/en/decisions/16.COM/8.B.35"
+    },
+    {
+      "label": "ONU: Día de la Lengua Árabe y resolución 3190",
+      "url": "https://www.un.org/en/observances/arabiclanguageday"
+    }
+  ],
+  "faq": [
+    {
+      "question": "¿El árabe y su escritura son lo mismo?",
+      "answer": "No. El árabe es una lengua. Su escritura también se utiliza, con adaptaciones, para otras lenguas."
+    },
+    {
+      "question": "¿El árabe estándar es idéntico a las variedades habladas?",
+      "answer": "No. El estándar moderno es un registro formal compartido; las variedades cotidianas cambian según las regiones y comunidades."
+    },
+    {
+      "question": "¿Por qué se celebra el árabe el 18 de diciembre?",
+      "answer": "Recuerda la adopción de la resolución 3190 por la Asamblea General de las Naciones Unidas el 18 de diciembre de 1973."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

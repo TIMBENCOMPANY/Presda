@@ -42259,6 +42259,540 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/arabic-language-history-civilizations/",
+    "path": "/ar/articles/arabic-language-history-civilizations/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "العربية: اللغة التي أسهمت في تشكيل الحضارات",
+    "seoTitle": "العربية: تاريخ اللغة ودورها في العلم والحضارة",
+    "seoTitleAbsolute": true,
+    "description": "من الشعر والمخطوطات إلى الحياة اليومية والأمم المتحدة، رحلة العربية بوصفها لغة معرفة وتبادل وثقافة حية متعددة الأصوات.",
+    "excerpt": "من الشعر والمخطوطات إلى الحياة اليومية والأمم المتحدة، رحلة العربية بوصفها لغة معرفة وتبادل وثقافة حية متعددة الأصوات.",
+    "headlineHighlights": {
+      "red": "العربية",
+      "gold": "الحضارات"
+    },
+    "keywords": [
+      "العربية",
+      "الحضارات"
+    ],
+    "searchIntent": "من الشعر والمخطوطات إلى الحياة اليومية والأمم المتحدة، رحلة العربية بوصفها لغة معرفة وتبادل وثقافة حية متعددة الأصوات.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/arabic-language-history-civilizations.jpg",
+      "alt": "رسم بمساعدة الذكاء الاصطناعي لحروف عربية وكتب ولفائف وقلم خط",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "تُسمع العربية في حديث عائلي، وتُقرأ في مخطوط علمي، وتُلقى في قصيدة يحمل إيقاعها جزءا من معناها. وفي تنوع هذه الاستخدامات يكمن جانب من قوتها التاريخية. فخلف التراث المكتوب الواسع لغة حية يعيد المتحدثون تشكيلها باستمرار، لا أثر جامد محفوظ في خزانة."
+      },
+      {
+        "type": "paragraph",
+        "text": "العربية لغة سامية من الأسرة الأفروآسيوية. ولا تختصر أهميتها في عمر مخطوط أو مساحة دولة؛ فقد أصبحت وسيلة للترجمة والنقاش والإدارة والعبادة والإبداع بين جماعات متباينة. وفهم هذا التاريخ يقتضي تتبع التبادل، لا نسبة كل معرفة كُتبت بالعربية إلى شعب واحد أو هوية واحدة. [عون وبنمامون وشويري: مقدمة في تركيب اللغة العربية](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "لغة سبقت اتساع الدولة"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_773]]",
+        "caption": "محطات في تاريخ العربية",
+        "headings": [
+          "المحطة",
+          "الدلالة التاريخية"
+        ],
+        "rows": [
+          [
+            "القرن السابع",
+            "اتسع انتشار العربية مع التوسع الإسلامي"
+          ],
+          [
+            "المعرفة في العصور الوسطى",
+            "لغة تواصل بين تقاليد علمية متعددة"
+          ],
+          [
+            "18 ديسمبر 1973",
+            "اعتماد القرار 3190"
+          ],
+          [
+            "2021",
+            "إدراج الخط العربي في التراث غير المادي"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "لم تبدأ العربية مع ظهور الإسلام. لكن القرآن والشعر القديم أديا دورا محوريا في تشكل تقليدها الفصيح المكتوب. ومنذ القرن السابع وسع انتشار الإسلام المجال الجغرافي والسياسي لاستخدامها. وتداخلت اللغة والدين والسلطة من دون أن تصبح مفاهيم مترادفة."
+      },
+      {
+        "type": "paragraph",
+        "text": "ولم يجر التعريب بالوتيرة نفسها في كل مكان. فاكتساب العربية لم يكن يعني بالضرورة التخلي عن كل لغة أخرى، كما أن الانتماء إلى الإسلام لا يحدد الأصل العرقي. وما تزال العلاقات التاريخية الدقيقة بين العربية الكلاسيكية واللهجات المنطوقة موضوع نقاش بين الباحثين. لذلك لا تكفي شجرة نسب لغوية مبسطة لشرح مسارات تشكلها. [عون وبنمامون وشويري: مقدمة في تركيب اللغة العربية](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "مخطوطات تعبر بين عوالم المعرفة"
+      },
+      {
+        "type": "paragraph",
+        "text": "استفادت الكتابة العلمية بالعربية في العصور الوسطى من تقاليد يونانية وسريانية وفارسية وهندية، وأنتجت في الوقت نفسه أعمالا جديدة. ولم تكن الترجمة نسخا آليا؛ فاختيار المصطلح وشرح المفهوم والموازنة بين الروايات كانت أعمالا فكرية. وقد يتضمن التعليق نقدا لحجة موروثة، لا مجرد الاحتفاظ بها."
+      },
+      {
+        "type": "paragraph",
+        "text": "وتوضح المكتبة الوطنية للطب الأمريكية كيف شاركت النصوص العربية وترجماتها في تشكيل التعليم الطبي بأوروبا في العصور الوسطى. وتكشف المخطوطات حركة بين اللغات والمؤسسات، وليست سلسلة من حضارات مغلقة. ولا تعني أهميتها التاريخية أن كل علاج ورد فيها فعال بمعايير الطب المعاصر؛ فقيمة النص في تاريخ المعرفة مسألة تختلف عن صحة وصفاته اليوم. [المكتبة الوطنية للطب: المخطوطات والإرث العربي](https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ويمكن قراءة المزيد في ملف بريسدا عن [الخلافة العباسية وعالم المعرفة في بغداد](/articles/abbasid-caliphate-baghdad-islamic-golden-age/). كانت المدينة ملتقى مهما، لكن تاريخ العربية العلمي أوسع من مدينة واحدة أو مكتبة شهيرة، وأغنى من حكاية عبقري منفرد."
+      },
+      {
+        "type": "heading",
+        "text": "حين تصبح الكتابة فنا"
+      },
+      {
+        "type": "paragraph",
+        "text": "تعرض المخطوطات القرآنية المبكرة في متحف المتروبوليتان تغيرات الخطوط والمواد وعلامات القراءة. وقد خلت بعض النسخ القديمة من علامات أصبحت مألوفة لاحقا، مع اعتماد جزئي على معرفة القارئ بالنص المتلو. ولهذا يخبرنا المخطوط كيف قرأ الناس، إلى جانب ما قرؤوه. [متحف المتروبوليتان: المخطوطات القرآنية المبكرة](https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وانتقل الخط بين سياقات دينية ودنيوية، من الكتب إلى العمارة والأشياء المستخدمة في الحياة. وفي عام 2021 أدرجت اليونسكو معارف الخط العربي ومهاراته وممارساته في قائمتها التمثيلية للتراث الثقافي غير المادي، عبر ملف متعدد الدول. والتكريم هنا لحرفة حية وطرائق تعليمها ونقلها، وليس إعلانا بأن دولة واحدة تمتلك الكتابة العربية. [اليونسكو: قرار إدراج الخط العربي عام 2021](https://ich.unesco.org/en/decisions/16.COM/8.B.35)"
+      },
+      {
+        "type": "heading",
+        "text": "فصحى مشتركة وحياة يومية متعددة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تتيح العربية الفصحى الحديثة سجلا مشتركا في جانب كبير من النشر والتعليم والتواصل العام. وتحمل اللهجات اليومية مفرداتها ونطقها وحسها الفكاهي وذاكرتها المحلية. ويستخدم اللغويون مفهوم الازدواجية اللغوية لوصف هذه العلاقة، مع أن الحديث الفعلي كثيرا ما ينتقل بين المستويات ولا يبقى داخل حدود صارمة. [عون وبنمامون وشويري: مقدمة في تركيب اللغة العربية](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ليست الاختلافات الإقليمية دليلا على أن المتحدث العادي يستخدم لغة معيبة. وبالمثل، لا يضمن الاشتراك في معيار مكتوب فهم كل لهجة بالدرجة نفسها. فالتعليم والقراءة والهجرة والتعرض لوسائل الإعلام تؤثر في قدرة الفرد على التنقل بين الأنماط. واللغة مورد عملي للتعلم والعمل، فضلا عن كونها رمزا للانتماء."
+      },
+      {
+        "type": "heading",
+        "text": "حضور دولي مستمر"
+      },
+      {
+        "type": "paragraph",
+        "text": "في 18 ديسمبر 1973 اعتمدت الجمعية العامة للأمم المتحدة القرار 3190 بشأن العربية لغة رسمية ولغة عمل. ويحيي يوم اللغة العربية ذكرى ذلك القرار. وتذكر الصفحة الإنجليزية الحالية لليونسكو أن أكثر من 500 مليون شخص يستخدمونها يوميا. وهذا تقدير مؤسسي للاستخدام، وليس تعدادا واحدا لمن يتحدثونها لغة أم حصرا؛ إذ تتغير الأرقام بحسب التعريف والفئات المشمولة. [الأمم المتحدة: يوم اللغة العربية والقرار 3190](https://www.un.org/en/observances/arabiclanguageday) [اليونسكو: اليوم العالمي للغة العربية](https://www.unesco.org/en/world-arabic-language-day)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وراء مكانة العربية أعمال تبدو صغيرة: نسخ كتاب في زمن المخطوط، وتعليم طفل، وترجمة بحث، وإتاحة معلومة بلغة مفهومة. بهذه الممارسات تتجدد الثقافة وتزداد فرص المشاركة فيها. ومن استخدامها الفعلي، لا من الاحتفاء الرمزي وحده، ستُكتب فصولها المقبلة."
+      }
+    ],
+    "sources": [
+      {
+        "label": "اليونسكو: اليوم العالمي للغة العربية",
+        "url": "https://www.unesco.org/en/world-arabic-language-day"
+      },
+      {
+        "label": "عون وبنمامون وشويري: مقدمة في تركيب اللغة العربية",
+        "url": "https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf"
+      },
+      {
+        "label": "المكتبة الوطنية للطب: المخطوطات والإرث العربي",
+        "url": "https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html"
+      },
+      {
+        "label": "متحف المتروبوليتان: المخطوطات القرآنية المبكرة",
+        "url": "https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries"
+      },
+      {
+        "label": "اليونسكو: قرار إدراج الخط العربي عام 2021",
+        "url": "https://ich.unesco.org/en/decisions/16.COM/8.B.35"
+      },
+      {
+        "label": "الأمم المتحدة: يوم اللغة العربية والقرار 3190",
+        "url": "https://www.un.org/en/observances/arabiclanguageday"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل العربية هي نفسها الكتابة بالحرف العربي؟",
+        "answer": "لا. العربية لغة، بينما تُستخدم حروفها أيضا مع تعديلات لكتابة لغات أخرى، ولا يجعلها ذلك لغات عربية."
+      },
+      {
+        "question": "هل الفصحى الحديثة واللهجات اليومية متطابقة؟",
+        "answer": "لا. الفصحى سجل رسمي مشترك، واللهجات تختلف بين المناطق والجماعات. وينتقل كثير من المتحدثين بين مستويات لغوية متعددة."
+      },
+      {
+        "question": "لماذا يوافق يوم العربية 18 ديسمبر؟",
+        "answer": "لأنه يحيي ذكرى اعتماد الجمعية العامة القرار 3190 في 18 ديسمبر 1973 بشأن العربية لغة رسمية ولغة عمل."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/arabic-language-history-civilizations/",
+    "path": "/es/articles/arabic-language-history-civilizations/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "El árabe: la lengua que dio forma a civilizaciones",
+    "seoTitle": "El árabe: historia, ciencia y una lengua viva",
+    "seoTitleAbsolute": true,
+    "description": "Cómo el árabe conectó poesía, ciencia y vida cotidiana durante siglos, con una tradición escrita compartida y una gran diversidad de voces.",
+    "excerpt": "Cómo el árabe conectó poesía, ciencia y vida cotidiana durante siglos, con una tradición escrita compartida y una gran diversidad de voces.",
+    "headlineHighlights": {
+      "red": "El árabe",
+      "gold": "civilizaciones"
+    },
+    "keywords": [
+      "El árabe",
+      "civilizaciones"
+    ],
+    "searchIntent": "Cómo el árabe conectó poesía, ciencia y vida cotidiana durante siglos, con una tradición escrita compartida y una gran diversidad de voces.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/arabic-language-history-civilizations.jpg",
+      "alt": "Ilustración asistida por IA de letras árabes, libros, rollos y una pluma de caligrafía",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "El árabe se escucha en una conversación familiar, se lee en un manuscrito científico y se recita en un poema cuyo ritmo también comunica. Su influencia histórica reside en esa diversidad de usos. Tras una extensa tradición escrita hay una lengua viva, transformada por las personas que la emplean."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pertenece a la rama semítica de la familia afroasiática. Su importancia no se mide únicamente por la extensión de un imperio o la antigüedad de un libro. Fue un medio para traducir, discutir, administrar y crear entre comunidades distintas. Su historia es de intercambios, no una afirmación de que un solo pueblo inventara todo lo escrito en árabe. [Aoun, Benmamoun y Choueiri: introducción a la sintaxis árabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Una lengua anterior al imperio"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_773]]",
+        "caption": "El árabe a través del tiempo",
+        "headings": [
+          "Hito",
+          "Significado histórico"
+        ],
+        "rows": [
+          [
+            "Siglo VII",
+            "La expansión islámica amplió su alcance geográfico"
+          ],
+          [
+            "Saber medieval",
+            "Conectó distintas tradiciones intelectuales"
+          ],
+          [
+            "18 de diciembre de 1973",
+            "Adopción de la resolución 3190"
+          ],
+          [
+            "2021",
+            "Inscripción de la caligrafía como patrimonio inmaterial"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "El árabe no nació con el islam. El Corán y la poesía antigua tuvieron un papel central en la formación de su tradición clásica. A partir del siglo VII, la expansión islámica amplió su alcance político y geográfico. Lengua, religión y poder se relacionaron sin convertirse en equivalentes."
+      },
+      {
+        "type": "paragraph",
+        "text": "La arabización no ocurrió de forma inmediata ni uniforme. Aprender árabe no exigía necesariamente abandonar todas las demás lenguas, y ser musulmán no significaba ser étnicamente árabe. Los especialistas también discuten la relación histórica precisa entre el árabe clásico y las variedades habladas. Una genealogía sencilla oculta procesos mucho más complejos. [Aoun, Benmamoun y Choueiri: introducción a la sintaxis árabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Manuscritos entre mundos intelectuales"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los saberes medievales en árabe dialogaron con tradiciones griegas, siríacas, persas e indias, al tiempo que produjeron obras originales. Traducir un texto técnico requería elegir términos y explicar conceptos. Un comentario podía cuestionar un argumento heredado en lugar de limitarse a preservarlo."
+      },
+      {
+        "type": "paragraph",
+        "text": "La Biblioteca Nacional de Medicina estadounidense explica cómo circularon textos árabes y traducciones en la enseñanza médica de la Europa medieval. Los manuscritos muestran conexiones entre lenguas e instituciones. Su importancia histórica no demuestra que todos sus tratamientos sean eficaces según los criterios médicos actuales: conservar un conocimiento y validarlo son tareas distintas. [Biblioteca Nacional de Medicina: manuscritos y legado árabe](https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El artículo de PRESDA sobre [el califato abasí y el mundo intelectual de Bagdad](/articles/abbasid-caliphate-baghdad-islamic-golden-age/) amplía ese contexto. La ciudad fue un importante punto de encuentro, pero esta historia no cabe en una sola biblioteca."
+      },
+      {
+        "type": "heading",
+        "text": "La escritura como arte"
+      },
+      {
+        "type": "paragraph",
+        "text": "Los primeros manuscritos coránicos conservados en el Metropolitan Museum muestran cambios en los soportes, las grafías y las marcas de lectura. Algunos omitían signos que después se hicieron habituales, apoyándose en el conocimiento del texto recitado. Un manuscrito informa tanto sobre lo que se leía como sobre las formas de leerlo. [Metropolitan Museum: primeros manuscritos coránicos](https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La caligrafía se desarrolló en ámbitos religiosos y seculares. En 2021, una candidatura multinacional consiguió que la UNESCO inscribiera sus conocimientos, técnicas y prácticas como patrimonio cultural inmaterial. La distinción reconoce un oficio vivo y su transmisión, sin conceder a ningún país la propiedad de la escritura. [UNESCO: decisión de 2021 sobre la caligrafía árabe](https://ich.unesco.org/en/decisions/16.COM/8.B.35)"
+      },
+      {
+        "type": "heading",
+        "text": "Un registro compartido y muchas voces"
+      },
+      {
+        "type": "paragraph",
+        "text": "El árabe estándar moderno ofrece un registro formal común para gran parte de la educación, la edición y la comunicación pública. Las variedades cotidianas poseen su vocabulario, pronunciación y memoria local. La diglosia describe esa coexistencia, aunque las conversaciones reales suelen atravesar las fronteras entre registros. [Aoun, Benmamoun y Choueiri: introducción a la sintaxis árabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un habla regional no es un árabe defectuoso. Tampoco compartir un estándar escrito garantiza que todas las variedades resulten igualmente comprensibles para todos. La escolarización, las migraciones, la lectura y los medios influyen en las competencias de cada persona. La lengua es una herramienta práctica y también un símbolo de pertenencia."
+      },
+      {
+        "type": "heading",
+        "text": "Una presencia internacional actual"
+      },
+      {
+        "type": "paragraph",
+        "text": "El 18 de diciembre de 1973, la Asamblea General adoptó la resolución 3190 sobre el árabe como lengua oficial y de trabajo. El Día de la Lengua Árabe recuerda esa fecha. La presentación inglesa actual de la UNESCO señala que lo utilizan diariamente más de 500 millones de personas. Es una estimación institucional de uso, no un censo único de hablantes nativos. [ONU: Día de la Lengua Árabe y resolución 3190](https://www.un.org/en/observances/arabiclanguageday) [UNESCO: Día Mundial de la Lengua Árabe](https://www.unesco.org/en/world-arabic-language-day)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Su futuro también depende de actos cotidianos: enseñar, traducir un libro, transmitir una canción y ofrecer información comprensible. Una lengua continúa generando cultura cuando las personas pueden utilizarla para participar y aprender. La historia del árabe sigue escribiéndose en esos encuentros."
+      }
+    ],
+    "sources": [
+      {
+        "label": "UNESCO: Día Mundial de la Lengua Árabe",
+        "url": "https://www.unesco.org/en/world-arabic-language-day"
+      },
+      {
+        "label": "Aoun, Benmamoun y Choueiri: introducción a la sintaxis árabe",
+        "url": "https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf"
+      },
+      {
+        "label": "Biblioteca Nacional de Medicina: manuscritos y legado árabe",
+        "url": "https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html"
+      },
+      {
+        "label": "Metropolitan Museum: primeros manuscritos coránicos",
+        "url": "https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries"
+      },
+      {
+        "label": "UNESCO: decisión de 2021 sobre la caligrafía árabe",
+        "url": "https://ich.unesco.org/en/decisions/16.COM/8.B.35"
+      },
+      {
+        "label": "ONU: Día de la Lengua Árabe y resolución 3190",
+        "url": "https://www.un.org/en/observances/arabiclanguageday"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿El árabe y su escritura son lo mismo?",
+        "answer": "No. El árabe es una lengua. Su escritura también se utiliza, con adaptaciones, para otras lenguas."
+      },
+      {
+        "question": "¿El árabe estándar es idéntico a las variedades habladas?",
+        "answer": "No. El estándar moderno es un registro formal compartido; las variedades cotidianas cambian según las regiones y comunidades."
+      },
+      {
+        "question": "¿Por qué se celebra el árabe el 18 de diciembre?",
+        "answer": "Recuerda la adopción de la resolución 3190 por la Asamblea General de las Naciones Unidas el 18 de diciembre de 1973."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/arabic-language-history-civilizations/",
+    "path": "/fr/articles/arabic-language-history-civilizations/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "L’arabe : la langue qui a façonné des civilisations",
+    "seoTitle": "L’arabe : histoire, sciences et langue vivante",
+    "seoTitleAbsolute": true,
+    "description": "Des manuscrits médiévaux aux usages contemporains, comment l’arabe a relié poésie, sciences et sociétés sans effacer leur diversité.",
+    "excerpt": "Des manuscrits médiévaux aux usages contemporains, comment l’arabe a relié poésie, sciences et sociétés sans effacer leur diversité.",
+    "headlineHighlights": {
+      "red": "L’arabe",
+      "gold": "civilisations"
+    },
+    "keywords": [
+      "L’arabe",
+      "civilisations"
+    ],
+    "searchIntent": "Des manuscrits médiévaux aux usages contemporains, comment l’arabe a relié poésie, sciences et sociétés sans effacer leur diversité.",
+    "category": "History",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/arabic-language-history-civilizations.jpg",
+      "alt": "Illustration assistée par IA de lettres arabes, livres, rouleaux et calame",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "L’arabe se parle dans une famille, se lit dans un manuscrit scientifique et se récite dans un poème dont le rythme porte le sens. Son influence historique tient à cette diversité des usages. Derrière un immense patrimoine écrit, il y a une langue vivante, transformée par ceux qui l’emploient."
+      },
+      {
+        "type": "paragraph",
+        "text": "Langue sémitique de la famille afroasiatique, l’arabe ne se définit ni par un seul empire ni par l’ancienneté d’un livre. Il a permis à des communautés différentes de traduire, débattre, gouverner et créer. Raconter cette histoire exige de suivre les échanges plutôt que d’attribuer toutes les connaissances exprimées en arabe à un peuple unique. [Aoun, Benmamoun et Choueiri : introduction à la syntaxe arabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Une langue antérieure à l’empire"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_773]]",
+        "caption": "Repères de l’histoire de l’arabe",
+        "headings": [
+          "Étape",
+          "Portée historique"
+        ],
+        "rows": [
+          [
+            "VIIe siècle",
+            "L’expansion islamique élargit l’espace de l’arabe"
+          ],
+          [
+            "Savoirs médiévaux",
+            "Une langue de circulation entre traditions"
+          ],
+          [
+            "18 décembre 1973",
+            "Adoption de la résolution 3190"
+          ],
+          [
+            "2021",
+            "Inscription de la calligraphie au patrimoine immatériel"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "L’arabe n’est pas né avec l’islam. Le Coran et la poésie ancienne ont joué un rôle central dans la formation de sa tradition classique. À partir du VIIe siècle, l’expansion islamique lui donne une portée politique et géographique nouvelle. Langue, religion et pouvoir se rencontrent sans pour autant se confondre."
+      },
+      {
+        "type": "paragraph",
+        "text": "L’arabisation n’a été ni immédiate ni uniforme. Apprendre l’arabe n’impliquait pas nécessairement l’abandon de toutes les autres langues ; être musulman ne signifiait pas être arabe. Les liens historiques précis entre arabe classique et parlers vernaculaires restent également discutés par les spécialistes. Une généalogie trop simple masque cette complexité. [Aoun, Benmamoun et Choueiri : introduction à la syntaxe arabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+      },
+      {
+        "type": "heading",
+        "text": "Des manuscrits entre plusieurs mondes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les savoirs médiévaux en arabe ont dialogué avec des traditions grecques, syriaques, persanes et indiennes, tout en produisant des travaux originaux. Traduire un texte technique obligeait à choisir des mots et à expliquer des concepts. Le commentaire pouvait contester un raisonnement reçu, au lieu de simplement le conserver."
+      },
+      {
+        "type": "paragraph",
+        "text": "La Bibliothèque nationale de médecine américaine décrit la circulation des textes arabes et leur rôle dans l’enseignement médical européen. Ces manuscrits révèlent des échanges entre langues et institutions. Leur valeur historique ne garantit évidemment pas l’efficacité actuelle des traitements qu’ils proposent : transmission du savoir et validation médicale sont deux questions distinctes. [Bibliothèque nationale de médecine : héritages arabes des manuscrits médiévaux](https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le dossier de PRESDA sur [le califat abbasside et les savoirs à Bagdad](/articles/abbasid-caliphate-baghdad-islamic-golden-age/) éclaire cet environnement. La ville fut un carrefour majeur, mais l’histoire intellectuelle de l’arabe ne tient pas dans une seule bibliothèque."
+      },
+      {
+        "type": "heading",
+        "text": "Quand l’écriture devient un art"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les premiers Corans conservés au Metropolitan Museum montrent l’évolution des écritures, des supports et des signes de lecture. Certaines copies anciennes omettaient des marques devenues habituelles ensuite, en comptant sur la connaissance du texte récité. Le livre renseigne ainsi sur les pratiques de lecture autant que sur son contenu. [Metropolitan Museum : premiers manuscrits coraniques](https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La calligraphie s’est développée dans des contextes religieux et profanes. En 2021, une candidature multinationale a permis l’inscription de ses connaissances, savoir-faire et pratiques au patrimoine culturel immatériel de l’UNESCO. Cette reconnaissance concerne un art transmis par des personnes, sans attribuer la propriété de l’écriture à un pays. [UNESCO : décision de 2021 sur la calligraphie arabe](https://ich.unesco.org/en/decisions/16.COM/8.B.35)"
+      },
+      {
+        "type": "heading",
+        "text": "Un registre commun, des voix multiples"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’arabe standard moderne constitue un registre formel partagé dans une grande partie de l’édition, de l’école et de la communication publique. Les variétés quotidiennes ont leurs prononciations, leurs mots et leurs histoires. La notion de diglossie aide à décrire cette coexistence, même si les conversations passent souvent d’un registre à l’autre. [Aoun, Benmamoun et Choueiri : introduction à la syntaxe arabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Un parler régional n’est pas un arabe défectueux. Inversement, partager un standard écrit ne rend pas toutes les conversations spontanément intelligibles à tous. Scolarisation, migrations, lectures et médias façonnent les compétences de chacun. La langue offre des possibilités concrètes autant qu’un sentiment d’appartenance."
+      },
+      {
+        "type": "heading",
+        "text": "Une présence internationale contemporaine"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le 18 décembre 1973, l’Assemblée générale adopte la résolution 3190 sur l’arabe comme langue officielle et de travail. La Journée de la langue arabe commémore cette date. La présentation anglaise actuelle de l’UNESCO évoque plus de 500 millions d’utilisateurs quotidiens. Il s’agit d’une estimation institutionnelle, pas d’un recensement unique des seules langues maternelles. [ONU : Journée de la langue arabe et résolution 3190](https://www.un.org/en/observances/arabiclanguageday) [UNESCO : Journée mondiale de la langue arabe](https://www.unesco.org/en/world-arabic-language-day)"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’avenir de l’arabe dépend aussi de gestes ordinaires : enseigner, traduire un ouvrage, rendre une information compréhensible, transmettre une chanson. C’est par ces usages, et non par le prestige seul, qu’une langue continue à produire de la culture et à ouvrir l’accès au savoir."
+      }
+    ],
+    "sources": [
+      {
+        "label": "UNESCO : Journée mondiale de la langue arabe",
+        "url": "https://www.unesco.org/en/world-arabic-language-day"
+      },
+      {
+        "label": "Aoun, Benmamoun et Choueiri : introduction à la syntaxe arabe",
+        "url": "https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf"
+      },
+      {
+        "label": "Bibliothèque nationale de médecine : héritages arabes des manuscrits médiévaux",
+        "url": "https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html"
+      },
+      {
+        "label": "Metropolitan Museum : premiers manuscrits coraniques",
+        "url": "https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries"
+      },
+      {
+        "label": "UNESCO : décision de 2021 sur la calligraphie arabe",
+        "url": "https://ich.unesco.org/en/decisions/16.COM/8.B.35"
+      },
+      {
+        "label": "ONU : Journée de la langue arabe et résolution 3190",
+        "url": "https://www.un.org/en/observances/arabiclanguageday"
+      }
+    ],
+    "faq": [
+      {
+        "question": "L’arabe et son écriture sont-ils la même chose ?",
+        "answer": "Non. L’arabe est une langue. Son écriture sert également, avec des adaptations, à noter d’autres langues."
+      },
+      {
+        "question": "L’arabe standard correspond-il exactement aux parlers quotidiens ?",
+        "answer": "Non. Le standard moderne est un registre formel partagé ; les variétés parlées diffèrent selon les régions et les communautés."
+      },
+      {
+        "question": "Pourquoi célébrer l’arabe le 18 décembre ?",
+        "answer": "Cette date rappelle l’adoption de la résolution 3190 par l’Assemblée générale des Nations unies, le 18 décembre 1973."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/arda-guler-real-madrid-contract-2032-reports/",
     "path": "/ar/articles/arda-guler-real-madrid-contract-2032-reports/",
     "kind": "article",
@@ -67780,6 +68314,552 @@
       }
     ],
     "readingTimeMinutes": 7
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/basketball-history-peach-baskets-global-game/",
+    "path": "/ar/articles/basketball-history-peach-baskets-global-game/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "كرة السلة: من سلة خوخ إلى ظاهرة عالمية",
+    "seoTitle": "تاريخ كرة السلة: من سلال الخوخ إلى لعبة عالمية",
+    "seoTitleAbsolute": true,
+    "description": "كيف تحولت تجربة جيمس نايسميث الشتوية إلى رياضة عالمية، عبر المدارس واللاعبات والدوريات الاحترافية والمنافسات الأولمبية.",
+    "excerpt": "كيف تحولت تجربة جيمس نايسميث الشتوية إلى رياضة عالمية، عبر المدارس واللاعبات والدوريات الاحترافية والمنافسات الأولمبية.",
+    "headlineHighlights": {
+      "red": "كرة السلة",
+      "gold": "ظاهرة عالمية"
+    },
+    "keywords": [
+      "كرة السلة",
+      "ظاهرة عالمية"
+    ],
+    "searchIntent": "كيف تحولت تجربة جيمس نايسميث الشتوية إلى رياضة عالمية، عبر المدارس واللاعبات والدوريات الاحترافية والمنافسات الأولمبية.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/basketball-history-peach-baskets-global-game.jpg",
+      "alt": "إعادة تخيل بمساعدة الذكاء الاصطناعي للاعبي كرة السلة الأوائل ومدرس وسلال خوخ",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "قد تكفي كرة وهدف مرتفع ومساحة صغيرة لبدء مباراة في كرة السلة. وتفسر هذه البساطة جانبا من انتشارها. لكن اللعبة المعروفة اليوم بالمراوغة والهجمات السريعة والبطولات المتلفزة لم تخرج مكتملة من ذهن مخترعها؛ فقد بنتها أجيال من التغييرات في القواعد والمؤسسات وفرص المشاركة."
+      },
+      {
+        "type": "paragraph",
+        "text": "بدايتها موثقة بوضوح: ابتكر جيمس نايسميث اللعبة عام 1891 في سبرينغفيلد بولاية ماساتشوستس. كان يبحث عن نشاط داخلي للطلاب في شتاء نيو إنغلاند، أي عن حل تربوي قبل أن تصبح الرياضة صناعة ترفيه عالمية. وتحفظ كلية سبرينغفيلد رواية تلك التجربة. [كلية سبرينغفيلد: مكان اختراع كرة السلة](https://springfield.edu/about/birthplace-of-basketball)"
+      },
+      {
+        "type": "heading",
+        "text": "مشكلة شتوية وهدفان مرتفعان"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_774]]",
+        "caption": "لعبة بنتها أجيال متعاقبة",
+        "headings": [
+          "التاريخ",
+          "المحطة"
+        ],
+        "rows": [
+          [
+            "1891",
+            "ابتكر نايسميث اللعبة في سبرينغفيلد"
+          ],
+          [
+            "1893",
+            "مباراة جامعية نسائية في سميث"
+          ],
+          [
+            "1936 و1976",
+            "بداية منافسات الميداليات الأولمبية للرجال ثم النساء"
+          ],
+          [
+            "1997",
+            "انطلاق مباريات الرابطة النسائية"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "كان نايسميث يعمل في المؤسسة المعروفة آنذاك باسم مدرسة التدريب الدولية لجمعية الشبان المسيحية، استجابة لتحد طرحه مسؤول التربية البدنية لوثر غوليك. احتاج الطلاب إلى لعبة تشد انتباههم داخل الصالة. واستُخدمت سلال خوخ أهدافا وكرة قدم للعب، وحددت الشرفة ارتفاع عشرة أقدام الذي ظل مألوفا في اللعبة الحديثة."
+      },
+      {
+        "type": "paragraph",
+        "text": "وتوضح القواعد الثلاث عشرة الأصلية مقدار التغير اللاحق. فقد سمحت بالتمرير والرمي، ومنعت الجري مع حمل الكرة، ولم تنطلق من المراوغة بشكلها الحديث. كما أن التصويب إلى هدف مرتفع تطلب حركة تختلف عن عبور خط بالكرة. وكان استخراج الكرة من سلة مغلقة يقطع الاستمرار الذي نراه اليوم. [كلية سبرينغفيلد: مكان اختراع كرة السلة](https://springfield.edu/about/birthplace-of-basketball)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وساعدت صلة اللعبة بشبكات جمعية الشبان المسيحية في انتقالها، لكن الاسم قد يسبب التباسا. فالكلية توضح أنها مؤسسة تعليمية مستقلة رغم أسمائها التاريخية وتعاونها الوثيق مع الحركة. وقد نقل المعلمون والطلاب قواعد يمكن تعلمها إلى خارج الصالة الأولى."
+      },
+      {
+        "type": "heading",
+        "text": "اللاعبات جزء من البدايات"
+      },
+      {
+        "type": "paragraph",
+        "text": "لا يكتمل التاريخ إذا ظهرت النساء فقط عند تأسيس دوري احترافي. فقد أدخلت سيندا بيرنسون اللعبة إلى كلية سميث، وعدلت قواعدها وفق تصورات عصرها عن التربية البدنية للنساء. وفي 22 مارس 1893 لعبت فرق من طالبات الكلية مباراة مبكرة موثقة، بقواعد تختلف عن منافسات الرجال. [مكتبات كلية سميث: بدايات كرة السلة النسائية](https://new.libraries.smith.edu/news/origin-basketball-smith)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتكشف هذه التعديلات فرصة وحدودا في الوقت نفسه. فقد فتحت الرياضة مجالا للتنافس، بينما قيدها تصور ما يستطيع جسد المرأة فعله وما ينبغي السماح به. لذلك تطورت كرة السلة النسائية عبر الممارسة والجدل حول المشاركة، لا بوصفها نسخة متأخرة من لعبة رجالية انتهى بناؤها."
+      },
+      {
+        "type": "heading",
+        "text": "الاحتراف يضيف منصة أخرى"
+      },
+      {
+        "type": "paragraph",
+        "text": "تأسست رابطة كرة السلة الأمريكية عام 1946، ثم اندمجت عام 1949 مع الرابطة الوطنية لتشكيل الدوري الأمريكي الحديث. وصنعت الصالات والجداول والجمهور الذي يشتري التذاكر عرضا تجاريا منتظما. ولم يحل الاحتراف محل المدارس والأحياء والمنافسات الدولية، بل أضاف إليها مستوى شديد الظهور. [الدوري الأمريكي: تاريخ الرابطة](https://careers.nba.com/history/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وأُقرت الرابطة النسائية عام 1996 وبدأت مبارياتها عام 1997. وقدمت منصة احترافية مستمرة في الولايات المتحدة، لكنها لم تخترع كرة السلة النسائية عالية المستوى. والتمييز مهم لفهم نمو دوري محدد داخل تاريخ أطول من اللاعبات والمنظمات الرياضية. [الرابطة النسائية: تاريخ الدوري](https://www.wnba.com/history)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ويعرض ملف بريسدا عن [مسيرة مايكل جوردان الرياضية والتجارية](/articles/michael-jordan-nba-nascar-23xi-racing-owner/) كيف يمكن أن يتحول لاعب إلى مؤسسة اقتصادية. أما انتشار اللعبة الأوسع فيعتمد أيضا على مدربين وملاعب محلية ورياضيين لا تصل أسماؤهم إلى الشهرة."
+      },
+      {
+        "type": "heading",
+        "text": "المنافسة الأولمبية ومسارات العالم"
+      },
+      {
+        "type": "paragraph",
+        "text": "دخلت منافسات الرجال برنامج الميداليات الأولمبية في برلين عام 1936، وتبعتها منافسات النساء في مونتريال عام 1976. ويذكر الفارق الزمني بأن الوصول إلى المنصة نفسها لم يتحقق بالتزامن. ثم أعطى فريق الأحلام الأمريكي عام 1992 نجوم الدوري الأمريكي حضورا أولمبيا بارزا، لكن اللعبة الدولية كانت تملك قبل ذلك مؤسساتها وتقاليدها. [اللجنة الأولمبية: تاريخ كرة السلة الأولمبية](https://www.olympics.com/ioc/international-basketball-federation)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولا تتطابق أطر المنافسة في كل البيئات. ومع ذلك يبقى جوهر معروف: انتقال الاستحواذ، وصنع المساحات مع الزملاء، والبحث عن طريق إلى هدف يحميه الخصم. وتتيح هذه المرونة للرياضة أن تعيش في أماكن تتباين مواردها وثقافاتها."
+      },
+      {
+        "type": "heading",
+        "text": "ماذا تعني العالمية؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "تذكر فيبا أن عدد ممارسي كرة السلة يتجاوز 610 ملايين شخص حول العالم. وهذا تقدير مشاركة صادر عن الاتحاد، وليس تعدادا للمحترفين أو المسجلين أو لكل ملعب. لكنه يوضح لماذا لا تختزل الرياضة في دوري واحد؛ فالمباراة المدرسية والدوري النسائي واللقاء العفوي أجزاء من جغرافيتها الاجتماعية. [فيبا: اليوم العالمي لكرة السلة وانتشار اللعبة](https://about.fiba.basketball/en/organization/world-basketball-day)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تبقى سلة الخوخ صورة جذابة للبداية. غير أن الاختراع الأعمق كان لعبة يمكن تعلمها وتعديلها وتقاسمها. ومن حل لمشكلة في صالة دراسية امتد تاريخ يتصل بالمشاركة والاقتصاد ومتعة اللعب مع الآخرين."
+      }
+    ],
+    "sources": [
+      {
+        "label": "كلية سبرينغفيلد: مكان اختراع كرة السلة",
+        "url": "https://springfield.edu/about/birthplace-of-basketball"
+      },
+      {
+        "label": "مكتبات كلية سميث: بدايات كرة السلة النسائية",
+        "url": "https://new.libraries.smith.edu/news/origin-basketball-smith"
+      },
+      {
+        "label": "الدوري الأمريكي: تاريخ الرابطة",
+        "url": "https://careers.nba.com/history/"
+      },
+      {
+        "label": "الرابطة النسائية: تاريخ الدوري",
+        "url": "https://www.wnba.com/history"
+      },
+      {
+        "label": "اللجنة الأولمبية: تاريخ كرة السلة الأولمبية",
+        "url": "https://www.olympics.com/ioc/international-basketball-federation"
+      },
+      {
+        "label": "فيبا: اليوم العالمي لكرة السلة وانتشار اللعبة",
+        "url": "https://about.fiba.basketball/en/organization/world-basketball-day"
+      }
+    ],
+    "faq": [
+      {
+        "question": "من اخترع كرة السلة؟",
+        "answer": "ابتكرها جيمس نايسميث عام 1891 في سبرينغفيلد بولاية ماساتشوستس ضمن عمله في التربية البدنية."
+      },
+      {
+        "question": "هل كانت البداية مطابقة للعبة الحديثة؟",
+        "answer": "لا. استُخدمت سلال خوخ وكرة قدم، ولم تبدأ القواعد الثلاث عشرة من فكرة المراوغة بشكلها الحالي."
+      },
+      {
+        "question": "متى أصبحت كرة السلة النسائية منافسة أولمبية للميداليات؟",
+        "answer": "بدأت في مونتريال عام 1976، بينما بدأت منافسات الرجال للميداليات في برلين عام 1936."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/basketball-history-peach-baskets-global-game/",
+    "path": "/es/articles/basketball-history-peach-baskets-global-game/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "Baloncesto: de una cesta de melocotones al fenómeno global",
+    "seoTitle": "Baloncesto: de una cesta de fruta a un juego mundial",
+    "seoTitleAbsolute": true,
+    "description": "Cómo el experimento invernal de James Naismith se convirtió en deporte mundial a través de escuelas, jugadoras, ligas y Juegos Olímpicos.",
+    "excerpt": "Cómo el experimento invernal de James Naismith se convirtió en deporte mundial a través de escuelas, jugadoras, ligas y Juegos Olímpicos.",
+    "headlineHighlights": {
+      "red": "Baloncesto",
+      "gold": "fenómeno global"
+    },
+    "keywords": [
+      "Baloncesto",
+      "fenómeno global"
+    ],
+    "searchIntent": "Cómo el experimento invernal de James Naismith se convirtió en deporte mundial a través de escuelas, jugadoras, ligas y Juegos Olímpicos.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/basketball-history-peach-baskets-global-game.jpg",
+      "alt": "Recreación asistida por IA de jugadores antiguos, un profesor y cestas de melocotones",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Un balón, una meta elevada y un espacio pequeño pueden bastar para jugar al baloncesto. Esa sencillez ayuda a explicar su alcance. Sin embargo, el deporte de los botes, los contraataques y las finales televisadas no nació terminado. Generaciones de participantes cambiaron sus reglas, instituciones y posibilidades de acceso."
+      },
+      {
+        "type": "paragraph",
+        "text": "El punto de partida está bien documentado: James Naismith ideó el juego en Springfield, Massachusetts, en 1891. Buscaba una actividad cubierta para sus estudiantes durante el invierno de Nueva Inglaterra. Resolvía una necesidad educativa, no diseñaba todavía una industria mundial del entretenimiento. Springfield College conserva esa historia. [Springfield College: el nacimiento del baloncesto](https://springfield.edu/about/birthplace-of-basketball)"
+      },
+      {
+        "type": "heading",
+        "text": "Un problema de invierno y dos metas"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_774]]",
+        "caption": "Un juego construido por generaciones",
+        "headings": [
+          "Fecha",
+          "Hito"
+        ],
+        "rows": [
+          [
+            "1891",
+            "Naismith ideó el baloncesto en Springfield"
+          ],
+          [
+            "1893",
+            "Partido universitario femenino en Smith"
+          ],
+          [
+            "1936 y 1976",
+            "Debut olímpico masculino y femenino con medallas"
+          ],
+          [
+            "1997",
+            "Comenzó la WNBA"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "En la institución entonces llamada International YMCA Training School, Naismith respondió a un reto del responsable de educación física Luther Gulick. Necesitaba mantener el interés de los alumnos dentro del gimnasio. Unas cestas de melocotones hicieron de metas y un balón de fútbol permitió jugar. El balcón fijó una altura de diez pies que sigue siendo reconocible."
+      },
+      {
+        "type": "paragraph",
+        "text": "Las trece reglas originales revelan cuánto ha cambiado el deporte. Se podía pasar y lanzar, pero no correr llevando el balón. El bote moderno no era la idea inicial. Una meta elevada exigía una acción diferente de cruzar una línea; recuperar el balón de una cesta cerrada también interrumpía la continuidad actual. [Springfield College: el nacimiento del baloncesto](https://springfield.edu/about/birthplace-of-basketball)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La relación con la YMCA favoreció la difusión, aunque el nombre de la escuela puede confundir. Springfield College recuerda que era una institución educativa independiente, pese a sus nombres históricos y a su colaboración con el movimiento. Docentes y estudiantes llevaron las reglas más allá del primer gimnasio."
+      },
+      {
+        "type": "heading",
+        "text": "Las mujeres también estuvieron al principio"
+      },
+      {
+        "type": "paragraph",
+        "text": "La historia queda incompleta si las mujeres aparecen únicamente al crearse una liga profesional. Senda Berenson introdujo el baloncesto en Smith College y adaptó las reglas a las ideas de su época sobre educación física femenina. El 22 de marzo de 1893, equipos de distintas promociones disputaron allí un temprano partido universitario femenino documentado. [Bibliotecas de Smith College: los orígenes del baloncesto femenino](https://new.libraries.smith.edu/news/origin-basketball-smith)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Aquellas modificaciones muestran oportunidades y restricciones. El nuevo juego permitía competir, mientras los educadores imponían límites sobre lo que consideraban adecuado para las mujeres. El baloncesto femenino se construyó mediante participación y debates sobre el acceso, no como una copia tardía de un deporte masculino ya terminado."
+      },
+      {
+        "type": "heading",
+        "text": "Las ligas crearon otro escenario"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Basketball Association of America nació en 1946 y se fusionó con la National Basketball League en 1949 para formar la NBA moderna. Pabellones, calendarios y espectadores de pago organizaron un espectáculo regular. La profesionalización añadió una plataforma visible sin sustituir escuelas, barrios o competiciones internacionales. [NBA: historia de la liga](https://careers.nba.com/history/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La WNBA fue aprobada en 1996 y comenzó a jugar en 1997. Creó una plataforma profesional duradera en Estados Unidos, pero no inventó el baloncesto femenino de élite. Conviene distinguir la trayectoria de una liga de la historia mucho más larga de las deportistas y sus organizaciones. [WNBA: historia de la liga](https://www.wnba.com/history)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El perfil de PRESDA sobre [la carrera deportiva y empresarial de Michael Jordan](/articles/michael-jordan-nba-nascar-23xi-racing-owner/) muestra cómo un jugador puede convertirse en institución comercial. El crecimiento del deporte también depende de entrenadores y pistas comunitarias que apenas aparecen en televisión."
+      },
+      {
+        "type": "heading",
+        "text": "Un juego olímpico e internacional"
+      },
+      {
+        "type": "paragraph",
+        "text": "El torneo masculino entró como competición olímpica con medallas en Berlín en 1936; el femenino llegó a Montreal en 1976. La distancia entre ambas fechas recuerda que el acceso no fue simultáneo. El Dream Team estadounidense dio enorme visibilidad a las estrellas NBA en 1992, pero el baloncesto internacional ya tenía instituciones y tradiciones propias. [COI: historia olímpica del baloncesto](https://www.olympics.com/ioc/international-basketball-federation)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las competiciones no utilizan siempre un marco idéntico. Su núcleo sigue siendo reconocible: mover el balón, crear espacio y resolver cómo alcanzar una meta defendida. Esa capacidad de adaptación permite practicarlo en entornos con recursos y culturas diferentes."
+      },
+      {
+        "type": "heading",
+        "text": "Qué significa su alcance mundial"
+      },
+      {
+        "type": "paragraph",
+        "text": "FIBA señala que hay más de 610 millones de jugadores en el mundo. Es una estimación de participación de la federación, no un censo de profesionales o federados. Aun así, muestra por qué la NBA no resume todo el deporte. Un torneo escolar, una liga femenina y un partido improvisado forman parte de su geografía social. [FIBA: Día Mundial del Baloncesto y participación](https://about.fiba.basketball/en/organization/world-basketball-day)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La cesta de fruta sigue siendo un objeto memorable. La invención más duradera fue un juego que otras personas podían aprender, compartir y modificar. Su recorrido conecta una solución educativa con la inclusión, la economía del espectáculo y el placer de jugar juntos."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Springfield College: el nacimiento del baloncesto",
+        "url": "https://springfield.edu/about/birthplace-of-basketball"
+      },
+      {
+        "label": "Bibliotecas de Smith College: los orígenes del baloncesto femenino",
+        "url": "https://new.libraries.smith.edu/news/origin-basketball-smith"
+      },
+      {
+        "label": "NBA: historia de la liga",
+        "url": "https://careers.nba.com/history/"
+      },
+      {
+        "label": "WNBA: historia de la liga",
+        "url": "https://www.wnba.com/history"
+      },
+      {
+        "label": "COI: historia olímpica del baloncesto",
+        "url": "https://www.olympics.com/ioc/international-basketball-federation"
+      },
+      {
+        "label": "FIBA: Día Mundial del Baloncesto y participación",
+        "url": "https://about.fiba.basketball/en/organization/world-basketball-day"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Quién inventó el baloncesto?",
+        "answer": "James Naismith lo ideó en Springfield, Massachusetts, en 1891, como parte de su trabajo en educación física."
+      },
+      {
+        "question": "¿El primer juego era como el actual?",
+        "answer": "No. Utilizaba cestas de melocotones y un balón de fútbol. Las trece reglas originales no partían del bote moderno."
+      },
+      {
+        "question": "¿Cuándo comenzó el torneo olímpico femenino?",
+        "answer": "En Montreal en 1976. El torneo masculino con medallas había comenzado en Berlín en 1936."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/basketball-history-peach-baskets-global-game/",
+    "path": "/fr/articles/basketball-history-peach-baskets-global-game/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "Basketball : du panier de pêches au phénomène mondial",
+    "seoTitle": "Basketball : du panier de pêches au jeu mondial",
+    "seoTitleAbsolute": true,
+    "description": "L’expérience hivernale de James Naismith est devenue un sport mondial grâce aux écoles, aux joueuses, aux ligues et aux Jeux olympiques.",
+    "excerpt": "L’expérience hivernale de James Naismith est devenue un sport mondial grâce aux écoles, aux joueuses, aux ligues et aux Jeux olympiques.",
+    "headlineHighlights": {
+      "red": "Basketball",
+      "gold": "phénomène mondial"
+    },
+    "keywords": [
+      "Basketball",
+      "phénomène mondial"
+    ],
+    "searchIntent": "L’expérience hivernale de James Naismith est devenue un sport mondial grâce aux écoles, aux joueuses, aux ligues et aux Jeux olympiques.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/basketball-history-peach-baskets-global-game.jpg",
+      "alt": "Reconstitution assistée par IA de joueurs anciens, d’un professeur et de paniers de pêches",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Un ballon, une cible surélevée et un peu d’espace peuvent suffire pour jouer au basket. Cette simplicité contribue à sa diffusion. Pourtant, le sport des dribbles, des contre-attaques et des championnats télévisés n’est pas né entièrement formé. Des générations ont modifié ses règles, ses institutions et les possibilités d’y participer."
+      },
+      {
+        "type": "paragraph",
+        "text": "Son point de départ est bien documenté. En 1891, James Naismith conçoit le jeu à Springfield, dans le Massachusetts, pour occuper des étudiants pendant l’hiver. Il résout un problème pédagogique ; il ne prépare pas encore une industrie mondiale du spectacle. Springfield College conserve le récit de cette expérience. [Springfield College : naissance du basket](https://springfield.edu/about/birthplace-of-basketball)"
+      },
+      {
+        "type": "heading",
+        "text": "Un hiver et deux cibles en hauteur"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_774]]",
+        "caption": "Un jeu construit au fil des générations",
+        "headings": [
+          "Date",
+          "Étape"
+        ],
+        "rows": [
+          [
+            "1891",
+            "Naismith invente le basket à Springfield"
+          ],
+          [
+            "1893",
+            "Rencontre universitaire féminine à Smith"
+          ],
+          [
+            "1936 et 1976",
+            "Débuts olympiques masculins puis féminins"
+          ],
+          [
+            "1997",
+            "Première saison de la WNBA"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "À l’établissement alors appelé International YMCA Training School, Naismith répond à un défi lancé par Luther Gulick, responsable de l’éducation physique. Il faut intéresser les étudiants à une activité intérieure. Des paniers de pêches deviennent les cibles, un ballon de football sert de ballon et le balcon fixe une hauteur de dix pieds, toujours familière aujourd’hui."
+      },
+      {
+        "type": "paragraph",
+        "text": "Les treize règles initiales montrent la distance parcourue. On pouvait passer ou lancer, mais pas courir en tenant le ballon. Le dribble moderne n’était pas l’idée de départ. Viser en hauteur demandait une action différente de celle consistant à franchir une ligne. Il fallait aussi récupérer le ballon dans le panier fermé, ce qui interrompait le jeu. [Springfield College : naissance du basket](https://springfield.edu/about/birthplace-of-basketball)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le lien avec le mouvement YMCA favorise la circulation des pratiques. Le nom de l’école peut cependant tromper : Springfield College rappelle son indépendance institutionnelle malgré cette collaboration. Enseignants et étudiants contribuent à transporter le jeu au-delà du premier gymnase."
+      },
+      {
+        "type": "heading",
+        "text": "Les femmes présentes dès les débuts"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le récit serait incomplet si les femmes n’apparaissaient qu’avec une ligue professionnelle. Senda Berenson introduit le basket à Smith College en adaptant ses règles aux conceptions de l’éducation physique féminine de l’époque. Le 22 mars 1893, des équipes de classes s’y affrontent lors d’une rencontre universitaire féminine ancienne et documentée. [Bibliothèques de Smith College : les débuts du basket féminin](https://new.libraries.smith.edu/news/origin-basketball-smith)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ces adaptations offrent une possibilité de compétition tout en reflétant les restrictions imposées aux femmes. Le basket féminin se construit donc à travers la pratique et les débats sur l’accès au sport. Il n’est pas simplement l’imitation tardive d’un jeu masculin déjà achevé."
+      },
+      {
+        "type": "heading",
+        "text": "Les ligues créent une nouvelle scène"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Basketball Association of America naît en 1946. Sa fusion avec la National Basketball League, en 1949, forme la NBA moderne. Arènes, calendriers et spectateurs payants organisent un spectacle régulier. Cette professionnalisation ajoute une scène visible sans remplacer les écoles, les quartiers ou les compétitions internationales. [NBA : histoire de la ligue](https://careers.nba.com/history/)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Approuvée en 1996, la WNBA commence ses matchs en 1997. Elle crée une plateforme professionnelle durable aux États-Unis, pas le premier basket féminin de haut niveau. Cette distinction permet de replacer l’histoire d’une ligue dans celle, plus longue, des sportives et de leurs organisations. [WNBA : histoire de la ligue](https://www.wnba.com/history)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le portrait de [Michael Jordan et de sa carrière sportive et commerciale](/articles/michael-jordan-nba-nascar-23xi-racing-owner/) publié par PRESDA montre comment un joueur peut devenir une institution économique. Le développement du jeu dépend aussi des entraîneurs et des terrains qui restent hors des projecteurs."
+      },
+      {
+        "type": "heading",
+        "text": "Une histoire olympique internationale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le tournoi masculin devient une épreuve olympique à médailles à Berlin en 1936 ; le tournoi féminin arrive à Montréal en 1976. L’écart rappelle que l’accès à la même scène n’a pas été simultané. En 1992, la Dream Team américaine donne une visibilité considérable aux vedettes NBA, mais le basket international possédait déjà ses traditions. [CIO : histoire olympique du basket](https://www.olympics.com/ioc/international-basketball-federation)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les compétitions n’appliquent pas toutes exactement le même cadre. Leur noyau commun demeure : faire circuler le ballon, créer de l’espace et trouver une solution face à une cible défendue. Cette capacité d’adaptation permet au jeu de vivre dans des contextes très différents."
+      },
+      {
+        "type": "heading",
+        "text": "Mesurer la portée mondiale"
+      },
+      {
+        "type": "paragraph",
+        "text": "La FIBA évoque plus de 610 millions de pratiquants dans le monde. C’est une estimation de participation de la fédération, pas un recensement de joueurs professionnels ou licenciés. Elle souligne néanmoins pourquoi le basket dépasse largement la NBA : rencontres scolaires, compétitions féminines et matchs improvisés participent à la même histoire. [FIBA : Journée mondiale du basket et participation](https://about.fiba.basketball/en/organization/world-basketball-day)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le panier de pêches reste son objet emblématique. L’invention la plus durable est pourtant un jeu que l’on peut apprendre, partager et transformer. Sa trajectoire relie une solution pédagogique aux questions d’inclusion, d’économie du spectacle et de plaisir collectif."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Springfield College : naissance du basket",
+        "url": "https://springfield.edu/about/birthplace-of-basketball"
+      },
+      {
+        "label": "Bibliothèques de Smith College : les débuts du basket féminin",
+        "url": "https://new.libraries.smith.edu/news/origin-basketball-smith"
+      },
+      {
+        "label": "NBA : histoire de la ligue",
+        "url": "https://careers.nba.com/history/"
+      },
+      {
+        "label": "WNBA : histoire de la ligue",
+        "url": "https://www.wnba.com/history"
+      },
+      {
+        "label": "CIO : histoire olympique du basket",
+        "url": "https://www.olympics.com/ioc/international-basketball-federation"
+      },
+      {
+        "label": "FIBA : Journée mondiale du basket et participation",
+        "url": "https://about.fiba.basketball/en/organization/world-basketball-day"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Qui a inventé le basketball ?",
+        "answer": "James Naismith l’a conçu en 1891 à Springfield, dans le Massachusetts, dans le cadre de son travail d’éducation physique."
+      },
+      {
+        "question": "Le premier jeu ressemblait-il au basket actuel ?",
+        "answer": "Pas exactement. Il utilisait des paniers de pêches et un ballon de football ; les treize règles initiales ne reposaient pas sur le dribble moderne."
+      },
+      {
+        "question": "Quand le basket féminin est-il devenu olympique ?",
+        "answer": "Le tournoi féminin à médailles a débuté à Montréal en 1976, après le tournoi masculin de Berlin en 1936."
+      }
+    ],
+    "readingTimeMinutes": 4
   },
   {
     "locale": "ar",
@@ -139317,6 +140397,552 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/dario-amodei-time-person-year-2026/",
+    "path": "/ar/articles/dario-amodei-time-person-year-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "داريو أمودي: شخصية العام 2026 لدى تايم",
+    "seoTitle": "داريو أمودي شخصية العام 2026 لدى مجلة تايم",
+    "seoTitleAbsolute": true,
+    "description": "أكدت تايم اختيارها في 10 ديسمبر. ماذا يعني القرار، وكيف تعمل حوكمة أنثروبيك، ولماذا تحتاج ادعاءات سلامة الذكاء الاصطناعي إلى فحص؟",
+    "excerpt": "أكدت تايم اختيارها في 10 ديسمبر. ماذا يعني القرار، وكيف تعمل حوكمة أنثروبيك، ولماذا تحتاج ادعاءات سلامة الذكاء الاصطناعي إلى فحص؟",
+    "headlineHighlights": {
+      "red": "داريو أمودي",
+      "gold": "شخصية العام"
+    },
+    "keywords": [
+      "داريو أمودي",
+      "شخصية العام"
+    ],
+    "searchIntent": "أكدت تايم اختيارها في 10 ديسمبر. ماذا يعني القرار، وكيف تعمل حوكمة أنثروبيك، ولماذا تحتاج ادعاءات سلامة الذكاء الاصطناعي إلى فحص؟",
+    "category": "AI",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/dario-amodei-time-person-year-2026.jpg",
+      "alt": "رسم تحريري بمساعدة الذكاء الاصطناعي لداريو أمودي في مكتب متخيل لأنثروبيك",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "اختارت مجلة تايم داريو أمودي، الشريك المؤسس والرئيس التنفيذي لأنثروبيك، شخصية العام 2026 في 10 ديسمبر. ويؤكد البيان الصادر عن المجلة القرار وتاريخه. فالتوقعات وقوائم المرشحين والاختيار التحريري النهائي ليست أدلة متساوية؛ وهنا أصبح الاختيار معلنا رسميا. [تايم: الإعلان الرسمي لشخصية العام في 10 ديسمبر 2026](https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ويضع القرار مسؤولا تنفيذيا في قلب نقاش أوسع: من يبني الذكاء الاصطناعي، ومن يستفيد منه، ومن يحدد المخاطر المقبولة؟ لكن تايم توضح أن شخصية العام تعبير عن التأثير للأفضل أو للأسوأ، وليست شهادة بفضيلة الشخص أو بصلاحية كل منتج لشركته."
+      },
+      {
+        "type": "heading",
+        "text": "ماذا اختارت تايم ومتى؟"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_777]]",
+        "caption": "التواريخ وراء الخبر",
+        "headings": [
+          "التاريخ",
+          "ما يثبته"
+        ],
+        "rows": [
+          [
+            "26 يناير 2021",
+            "تاريخ التأسيس الأصلي في الوثيقة المودعة"
+          ],
+          [
+            "15 ديسمبر 2022",
+            "نشر بحث الذكاء الاصطناعي الدستوري"
+          ],
+          [
+            "10 ديسمبر 2026",
+            "إعلان تايم اختيار أمودي"
+          ],
+          [
+            "18 ديسمبر 2026",
+            "موعد الطرح المعلن للعدد المؤرخ في 28 ديسمبر"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "يقدم البيان أمودي بوصفه شخصية مركزية في قراءة المجلة لعام طبعته تطورات الذكاء الاصطناعي. والإعلان صدر في 10 ديسمبر، بينما يحمل العدد تاريخ 28 ديسمبر، مع إعلان طرحه في الأسواق يوم 18. والفصل بين التواريخ يمنع تحويل أسلوب تأريخ المجلات إلى تسلسل خبري خاطئ. [تايم: الإعلان الرسمي لشخصية العام في 10 ديسمبر 2026](https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "واختيار الغلاف حكم صحفي، وليس دليلا على أن فردا اخترع الذكاء الاصطناعي أو تصرف منفردا. فالرئيس التنفيذي يعمل ضمن شبكة من الباحثين والمهندسين والمستثمرين ومقدمي البنية الأساسية والعملاء والجهات العامة. والملف المفيد يتتبع العلاقات بدلا من اختزال المجال في عبقرية وحيدة."
+      },
+      {
+        "type": "heading",
+        "text": "الشركة وراء الشخصية العامة"
+      },
+      {
+        "type": "paragraph",
+        "text": "تسجل وثيقة تأسيس أنثروبيك المودعة لدى هيئة الأوراق المالية الأمريكية تاريخ التأسيس الأصلي في 26 يناير 2021، وتحددها شركة منفعة عامة في ديلاوير. وينص غرضها على تطوير الذكاء الاصطناعي المتقدم وصيانته بصورة مسؤولة لمنفعة البشرية على المدى الطويل. هذا تعريف قانوني للغرض، لا إثبات مستقل بأن كل قرار يحققه. [أنثروبيك: وثيقة التأسيس المودعة لدى هيئة الأوراق المالية](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتصف الشركة البحث والمنتجات بأنهما نشاطان مترابطان، مع كلود ضمن الأدوات التي تنقل العمل إلى المستخدمين. وتذكر صفحتها المؤسسية داريو ودانييلا أمودي في هيكل الحوكمة. ولا ينبغي أن يحجب حضور الرئيس التنفيذي الشركاء المؤسسين والفرق والعمل التنظيمي اللازم لتحويل البحث إلى خدمة. [أنثروبيك: أهداف الشركة وحوكمتها](https://www.anthropic.com/company)"
+      },
+      {
+        "type": "heading",
+        "text": "شركة منفعة عامة لا جمعية خيرية"
+      },
+      {
+        "type": "paragraph",
+        "text": "صفة شركة المنفعة العامة لا تجعل المؤسسة تلقائيا جمعية خيرية أو منظمة غير ربحية. فهي تمنح الغرض العام مكانا في تصميم الشركة القانوني إلى جانب المصالح المرتبطة بإدارة النشاط. وتعرض أنثروبيك مجلس إدارة وصندوق المنفعة الطويلة الأجل ضمن حوكمتها. ويجب التمييز بين هذا التصميم وضمان تحقق نتائج جيدة. [أنثروبيك: أهداف الشركة وحوكمتها](https://www.anthropic.com/company) [أنثروبيك: وثيقة التأسيس المودعة لدى هيئة الأوراق المالية](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "تبقى الأسئلة عملية: ما الذي يستطيع طرف خارجي فحصه؟ ومن يملك الاعتراض على القرار؟ وكيف تُوازن حوافز المنتج مع المهمة المعلنة؟ يسمح بيان المهمة بطرح هذه الأسئلة، لكنه لا يجيب عنها وحده، كما لا يحسمها غلاف مجلة نيابة عن المجتمع."
+      },
+      {
+        "type": "heading",
+        "text": "ماذا يعني الذكاء الاصطناعي الدستوري؟"
+      },
+      {
+        "type": "paragraph",
+        "text": "يصف بحث أنثروبيك المنشور في ديسمبر 2022 تدريبا موجها بمبادئ صريحة، مع استخدام نقد وتغذية راجعة تنتجها النماذج ضمن العملية. والفكرة العامة تقليل الاعتماد على مجموعة كبيرة من الاستجابات الضارة التي يصنفها البشر واحدة واحدة. إنها طريقة تدريب، لا دستور تقره دولة. [أنثروبيك: بحث الذكاء الاصطناعي الدستوري في ديسمبر 2022](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وقد توحي كلمة دستوري بحماية أشد مما تثبته النتائج. فوجود مبادئ مكتوبة لا يلغي اختبار سلوك النظام عند نشره. كما يثير أسئلة حول القيم المختارة وتسوية تعارضها وما يعرفه المستخدم عن العملية. لذلك تُقاس قيمة البحث بمنهجه وحدوده، لا بالاطمئنان الذي يولده اسمه."
+      },
+      {
+        "type": "heading",
+        "text": "القدرة لا تساوي الثقة"
+      },
+      {
+        "type": "paragraph",
+        "text": "يتعامل إطار المعهد الوطني الأمريكي للمعايير والتكنولوجيا لإدارة مخاطر الذكاء الاصطناعي مع الجدارة بالثقة باعتبارها مسألة تقييم وإدارة عبر دورة حياة النظام. وهذه زاوية مفيدة لقراءة ادعاءات أي مطور. فالعرض القوي لا يثبت الموثوقية في كل سياق، والضمان المعلن ليس نتيجة مستقلة التحقق. [المعهد الوطني للمعايير: إطار إدارة مخاطر الذكاء الاصطناعي](https://www.nist.gov/itl/ai-risk-management-framework)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ويظهر الفرق مباشرة لمن يواجه الذكاء الاصطناعي في المدرسة والعمل والخدمات العامة. فالمخرجات المفيدة لا تلغي التحقق المناسب والمسؤولية وإمكان الاعتراض عند وقوع الخطأ. أما توقعات القدرات المقبلة فيجب أن تبقى توقعات، لا أن تتحول إلى حقائق بسبب شهرة قائلها."
+      },
+      {
+        "type": "heading",
+        "text": "صورة للتأثير لا حكم أخير"
+      },
+      {
+        "type": "paragraph",
+        "text": "يسجل الاختيار مدى حضور قيادة الذكاء الاصطناعي في رواية تايم لعام 2026، لكنه لا يغلق النقاش حول تركز القوة التقنية. ويمكن قراءته دعوة لفحص المؤسسات والأدلة والقرارات التي تمس أشخاصا خارج الصناعة نفسها."
+      },
+      {
+        "type": "paragraph",
+        "text": "واللغة جزء من هذه القصة أيضا. فأدوات التواصل تحمل أسئلة الوصول إلى المعرفة وتمثيل المجتمعات. ويقدم ملف بريسدا عن [العربية بوصفها لغة تبادل حضاري](/articles/arabic-language-history-civilizations/) منظورا أطول حول وسائل إنتاج المعرفة ومشاركتها. يلتقط الغلاف لحظة، بينما تستمر الحاجة إلى المساءلة بعد النشر."
+      }
+    ],
+    "sources": [
+      {
+        "label": "تايم: الإعلان الرسمي لشخصية العام في 10 ديسمبر 2026",
+        "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+      },
+      {
+        "label": "أنثروبيك: أهداف الشركة وحوكمتها",
+        "url": "https://www.anthropic.com/company"
+      },
+      {
+        "label": "أنثروبيك: وثيقة التأسيس المودعة لدى هيئة الأوراق المالية",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm"
+      },
+      {
+        "label": "أنثروبيك: بحث الذكاء الاصطناعي الدستوري في ديسمبر 2022",
+        "url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+      },
+      {
+        "label": "المعهد الوطني للمعايير: إطار إدارة مخاطر الذكاء الاصطناعي",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل اختيار تايم لعام 2026 مؤكد؟",
+        "answer": "نعم. أعلن البيان الصادر عن تايم في 10 ديسمبر 2026 اختيار داريو أمودي شخصية العام."
+      },
+      {
+        "question": "هل شخصية العام تعني تأييد الشخص؟",
+        "answer": "لا. تصف تايم الاختيار بأنه اعتراف بالتأثير للأفضل أو للأسوأ، وليس جائزة لإثبات الاستحقاق الأخلاقي."
+      },
+      {
+        "question": "هل أنثروبيك منظمة غير ربحية؟",
+        "answer": "لا. هي شركة منفعة عامة، وهي صيغة قانونية مختلفة لا تثبت وحدها أن منتجات الشركة آمنة."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/dario-amodei-time-person-year-2026/",
+    "path": "/es/articles/dario-amodei-time-person-year-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "Dario Amodei: persona del año 2026 de TIME",
+    "seoTitle": "Dario Amodei, persona del año 2026 de TIME",
+    "seoTitleAbsolute": true,
+    "description": "TIME confirmó su elección el 10 de diciembre. Qué significa, cómo se gobierna Anthropic y por qué sus afirmaciones de seguridad necesitan examen.",
+    "excerpt": "TIME confirmó su elección el 10 de diciembre. Qué significa, cómo se gobierna Anthropic y por qué sus afirmaciones de seguridad necesitan examen.",
+    "headlineHighlights": {
+      "red": "Dario Amodei",
+      "gold": "persona del año"
+    },
+    "keywords": [
+      "Dario Amodei",
+      "persona del año"
+    ],
+    "searchIntent": "TIME confirmó su elección el 10 de diciembre. Qué significa, cómo se gobierna Anthropic y por qué sus afirmaciones de seguridad necesitan examen.",
+    "category": "AI",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/dario-amodei-time-person-year-2026.jpg",
+      "alt": "Retrato editorial asistido por IA de Dario Amodei en una oficina imaginada de Anthropic",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "TIME eligió a Dario Amodei, cofundador y consejero delegado de Anthropic, persona del año 2026 el 10 de diciembre. El comunicado de la editorial confirma tanto la decisión como la fecha. Una predicción, una lista de favoritos y una elección definitiva no son pruebas equivalentes: aquí existe un anuncio final. [TIME: anuncio oficial del 10 de diciembre de 2026](https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La selección coloca a un ejecutivo en el centro de un debate mayor: quién desarrolla la inteligencia artificial, quién se beneficia y quién decide qué riesgos son aceptables. TIME precisa que reconoce influencia, para bien o para mal, en vez de certificar la virtud de una persona o la seguridad de sus productos."
+      },
+      {
+        "type": "heading",
+        "text": "Qué eligió TIME y cuándo"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_777]]",
+        "caption": "Las fechas de la noticia",
+        "headings": [
+          "Fecha",
+          "Qué acredita"
+        ],
+        "rows": [
+          [
+            "26 de enero de 2021",
+            "Constitución original según el documento presentado"
+          ],
+          [
+            "15 de diciembre de 2022",
+            "Publicación de la investigación sobre IA constitucional"
+          ],
+          [
+            "10 de diciembre de 2026",
+            "TIME anunció la elección de Amodei"
+          ],
+          [
+            "18 de diciembre de 2026",
+            "Salida anunciada a quioscos del número fechado el 28"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "El comunicado presenta a Amodei como una figura central de la lectura editorial de un año marcado por la IA. El anuncio es del 10 de diciembre; la revista lleva fecha del 28 y su salida a quioscos se anunció para el 18. Mantener esos momentos separados evita convertir una convención de publicación en una cronología equivocada. [TIME: anuncio oficial del 10 de diciembre de 2026](https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La portada es un juicio periodístico. No establece que una persona inventara sola la IA. Investigadores, ingenieros, inversores, proveedores de infraestructura, clientes y autoridades participan en el entorno. Un perfil útil sigue esas relaciones, en vez de reducirlas a un genio aislado."
+      },
+      {
+        "type": "heading",
+        "text": "La empresa detrás del rostro público"
+      },
+      {
+        "type": "paragraph",
+        "text": "El documento constitutivo presentado por Anthropic registra su constitución original el 26 de enero de 2021 y la identifica como public benefit corporation de Delaware. Declara el desarrollo y mantenimiento responsables de IA avanzada para el beneficio duradero de la humanidad. Es un propósito jurídico, no una prueba independiente de que cada decisión lo cumpla. [Anthropic: documento constitutivo presentado ante la SEC](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Anthropic relaciona investigación y productos, con Claude entre las herramientas que trasladan ese trabajo a los usuarios. Su página institucional incluye a Dario y Daniela Amodei en la gobernanza. La notoriedad del consejero delegado no debe borrar a los cofundadores ni a los equipos que convierten una investigación en servicio. [Anthropic: propósito y gobernanza](https://www.anthropic.com/company)"
+      },
+      {
+        "type": "heading",
+        "text": "Un estatus que no garantiza resultados"
+      },
+      {
+        "type": "paragraph",
+        "text": "Una public benefit corporation no es automáticamente una entidad benéfica o sin ánimo de lucro. Su diseño jurídico incorpora un propósito de beneficio público a la dirección de una empresa. Anthropic presenta un consejo y un Long-Term Benefit Trust dentro de su gobernanza. Esa estructura debe distinguirse de una garantía de buenos resultados. [Anthropic: propósito y gobernanza](https://www.anthropic.com/company) [Anthropic: documento constitutivo presentado ante la SEC](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las preguntas relevantes son concretas: qué puede examinar un tercero, quién puede cuestionar una decisión y cómo se concilian los incentivos comerciales con la misión. Una declaración permite formularlas, pero no las responde por sí sola. Una portada tampoco puede resolverlas en nombre de la sociedad."
+      },
+      {
+        "type": "heading",
+        "text": "Qué propone la IA constitucional"
+      },
+      {
+        "type": "paragraph",
+        "text": "La investigación de Anthropic de diciembre de 2022 describe un entrenamiento guiado por principios explícitos, con críticas y evaluaciones generadas por modelos. La aspiración general es reducir la dependencia de un gran conjunto de respuestas perjudiciales etiquetadas una a una por personas. Es un método de entrenamiento, no una constitución aprobada por un gobierno. [Anthropic: investigación sobre IA constitucional de diciembre de 2022](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El nombre puede transmitir más protección de la que demuestran los resultados. Escribir principios no elimina la necesidad de probar el comportamiento de un sistema desplegado. También plantea qué valores se eligen, cómo se resuelven conflictos y qué transparencia se ofrece. La metodología y sus límites importan más que una denominación tranquilizadora."
+      },
+      {
+        "type": "heading",
+        "text": "Capacidad y confianza son distintas"
+      },
+      {
+        "type": "paragraph",
+        "text": "El marco de riesgos de IA del NIST trata la confianza como una cuestión que debe evaluarse y gestionarse durante el ciclo de vida del sistema. Es una perspectiva útil ante afirmaciones de cualquier desarrollador. Una demostración potente no acredita fiabilidad universal; una protección anunciada no equivale a un resultado demostrado de forma independiente. [NIST: marco de gestión de riesgos de la inteligencia artificial](https://www.nist.gov/itl/ai-risk-management-framework)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Para quienes encuentran IA en el trabajo, la escuela o los servicios públicos, la diferencia es inmediata. La utilidad no elimina la verificación proporcionada ni la responsabilidad y las vías de reclamación cuando hay errores. Las previsiones de capacidades futuras siguen siendo previsiones, aunque las formule una persona célebre."
+      },
+      {
+        "type": "heading",
+        "text": "Influencia pendiente de escrutinio"
+      },
+      {
+        "type": "paragraph",
+        "text": "La elección muestra el peso del liderazgo de IA en el relato de TIME sobre 2026. No cierra la discusión acerca de la concentración de poder tecnológico. Puede invitar a examinar instituciones y decisiones que afectan a muchas personas ajenas al sector."
+      },
+      {
+        "type": "paragraph",
+        "text": "La lengua también pertenece a esa historia. Las herramientas de comunicación heredan cuestiones de acceso y representación. El artículo de PRESDA sobre [el árabe como lengua de intercambio entre civilizaciones](/articles/arabic-language-history-civilizations/) ofrece una perspectiva histórica sobre cómo se comparte el conocimiento. Una portada captura un momento; la rendición de cuentas debe continuar después."
+      }
+    ],
+    "sources": [
+      {
+        "label": "TIME: anuncio oficial del 10 de diciembre de 2026",
+        "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+      },
+      {
+        "label": "Anthropic: propósito y gobernanza",
+        "url": "https://www.anthropic.com/company"
+      },
+      {
+        "label": "Anthropic: documento constitutivo presentado ante la SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm"
+      },
+      {
+        "label": "Anthropic: investigación sobre IA constitucional de diciembre de 2022",
+        "url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+      },
+      {
+        "label": "NIST: marco de gestión de riesgos de la inteligencia artificial",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Está confirmada la elección de TIME?",
+        "answer": "Sí. El comunicado de TIME del 10 de diciembre de 2026 anunció a Dario Amodei como persona del año."
+      },
+      {
+        "question": "¿Equivale a un respaldo?",
+        "answer": "No. TIME explica que reconoce influencia, para bien o para mal, no un certificado de mérito."
+      },
+      {
+        "question": "¿Anthropic es una entidad sin ánimo de lucro?",
+        "answer": "No. Es una public benefit corporation, una forma jurídica distinta que no demuestra por sí sola la seguridad de sus productos."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/dario-amodei-time-person-year-2026/",
+    "path": "/fr/articles/dario-amodei-time-person-year-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "Dario Amodei, personnalité de l’année 2026 de TIME",
+    "seoTitle": "Dario Amodei, personnalité de l’année 2026 de TIME",
+    "seoTitleAbsolute": true,
+    "description": "TIME a confirmé son choix le 10 décembre. Ce qu’il signifie, comment Anthropic se présente et pourquoi ses engagements doivent être examinés.",
+    "excerpt": "TIME a confirmé son choix le 10 décembre. Ce qu’il signifie, comment Anthropic se présente et pourquoi ses engagements doivent être examinés.",
+    "headlineHighlights": {
+      "red": "Dario Amodei",
+      "gold": "personnalité de l’année"
+    },
+    "keywords": [
+      "Dario Amodei",
+      "personnalité de l’année"
+    ],
+    "searchIntent": "TIME a confirmé son choix le 10 décembre. Ce qu’il signifie, comment Anthropic se présente et pourquoi ses engagements doivent être examinés.",
+    "category": "AI",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/dario-amodei-time-person-year-2026.jpg",
+      "alt": "Portrait éditorial assisté par IA de Dario Amodei dans un bureau Anthropic imaginé",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "TIME a désigné Dario Amodei, cofondateur et directeur général d’Anthropic, personnalité de l’année 2026 le 10 décembre. Le communiqué de l’éditeur confirme le choix et sa date. Une liste de favoris, un pari et une décision éditoriale définitive ne constituent pas les mêmes preuves : ici, la sélection finale est annoncée. [TIME : annonce officielle du 10 décembre 2026](https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Elle place un dirigeant au centre d’un débat plus vaste : qui développe l’intelligence artificielle, qui en bénéficie et qui décide des risques acceptables ? TIME précise cependant qu’il s’agit de reconnaître une influence, positive ou négative, et non de certifier les qualités morales d’une personne ou la sûreté de ses produits."
+      },
+      {
+        "type": "heading",
+        "text": "Plusieurs dates à distinguer"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_777]]",
+        "caption": "Les dates derrière le titre",
+        "headings": [
+          "Date",
+          "Portée"
+        ],
+        "rows": [
+          [
+            "26 janvier 2021",
+            "Date de constitution initiale dans le document déposé"
+          ],
+          [
+            "15 décembre 2022",
+            "Publication de la recherche sur l’IA constitutionnelle"
+          ],
+          [
+            "10 décembre 2026",
+            "Annonce du choix de TIME"
+          ],
+          [
+            "18 décembre 2026",
+            "Disponibilité en kiosque annoncée du numéro daté du 28"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Le communiqué présente Amodei comme une figure centrale de l’année de l’IA selon la rédaction. L’annonce date du 10 décembre ; le numéro porte la date du 28 décembre, avec une disponibilité en kiosque annoncée pour le 18. Confondre ces repères transformerait une convention de publication en chronologie erronée. [TIME : annonce officielle du 10 décembre 2026](https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le choix de couverture est un jugement journalistique. Il ne signifie pas qu’une personne a inventé seule l’IA. Chercheurs, ingénieurs, investisseurs, clients et institutions publiques participent à cet environnement. Un portrait utile examine ces relations au lieu de construire une histoire de génie solitaire."
+      },
+      {
+        "type": "heading",
+        "text": "L’entreprise derrière le dirigeant"
+      },
+      {
+        "type": "paragraph",
+        "text": "L’acte constitutif déposé par Anthropic indique une constitution initiale le 26 janvier 2021 et le statut de public benefit corporation du Delaware. Il énonce une mission de développement et de maintien responsables d’une IA avancée au bénéfice durable de l’humanité. Ce texte établit une finalité juridique, pas la preuve que chaque décision la respecte. [Anthropic : acte constitutif déposé auprès de la SEC](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Anthropic relie recherche et produits, notamment à travers Claude. Sa présentation institutionnelle nomme Dario et Daniela Amodei dans sa gouvernance. La visibilité du directeur général ne doit pas effacer les cofondateurs ni les équipes qui transforment des recherches en service utilisable. [Anthropic : mission et gouvernance](https://www.anthropic.com/company)"
+      },
+      {
+        "type": "heading",
+        "text": "Un statut qui ne vaut pas garantie"
+      },
+      {
+        "type": "paragraph",
+        "text": "Une public benefit corporation n’est pas automatiquement une association caritative ou une organisation sans but lucratif. Sa forme juridique donne une place à une finalité d’intérêt public dans la conduite de l’entreprise. Anthropic présente notamment un conseil d’administration et un Long-Term Benefit Trust. Il faut distinguer cette architecture d’une assurance de résultats bénéfiques. [Anthropic : mission et gouvernance](https://www.anthropic.com/company) [Anthropic : acte constitutif déposé auprès de la SEC](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les questions décisives restent concrètes : que peut examiner un tiers, qui peut contester une décision et comment arbitrer entre les incitations commerciales et la mission ? Une déclaration d’intention permet de poser ces questions, sans fournir seule leurs réponses. Une couverture de magazine ne les tranche pas davantage."
+      },
+      {
+        "type": "heading",
+        "text": "Ce que propose l’IA constitutionnelle"
+      },
+      {
+        "type": "paragraph",
+        "text": "La recherche publiée par Anthropic en décembre 2022 décrit un entraînement guidé par des principes explicites, utilisant notamment des critiques et des évaluations produites par des modèles. L’objectif général est de moins dépendre d’un grand ensemble de réponses nuisibles étiquetées individuellement par des humains. Il s’agit d’une méthode d’entraînement, pas d’une constitution adoptée par un État. [Anthropic : recherche sur l’IA constitutionnelle, décembre 2022](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le terme peut sembler plus protecteur que ne le démontrent les résultats. Écrire des principes ne dispense pas de tester un système déployé. Cela soulève aussi des choix : quelles valeurs retenir, comment résoudre leurs conflits et quelle transparence offrir ? La méthode et ses limites comptent davantage qu’une appellation rassurante."
+      },
+      {
+        "type": "heading",
+        "text": "Puissance et confiance ne se confondent pas"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le cadre de gestion des risques du NIST traite la fiabilité comme une question à évaluer pendant tout le cycle de vie d’un système. Cette perspective aide à lire les affirmations de n’importe quel développeur. Une démonstration impressionnante ne prouve pas une fiabilité universelle ; une protection annoncée n’est pas un résultat établi indépendamment. [NIST : cadre de gestion des risques de l’intelligence artificielle](https://www.nist.gov/itl/ai-risk-management-framework)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pour les personnes utilisant l’IA au travail, à l’école ou dans un service public, la distinction est immédiate. L’utilité ne supprime ni la vérification adaptée à l’enjeu ni la responsabilité en cas d’erreur. Les promesses de capacités futures doivent rester des prévisions, même lorsqu’un dirigeant célèbre les formule."
+      },
+      {
+        "type": "heading",
+        "text": "L’influence reste à examiner"
+      },
+      {
+        "type": "paragraph",
+        "text": "La sélection montre la place des dirigeants de l’IA dans le récit que TIME fait de 2026. Elle ne clôt pas le débat sur la concentration du pouvoir technologique. Elle peut au contraire encourager une lecture attentive des institutions et des décisions qui touchent des populations bien au-delà du secteur."
+      },
+      {
+        "type": "paragraph",
+        "text": "L’accès au savoir est aussi une question de langue. Le dossier de PRESDA sur [l’arabe et les échanges entre civilisations](/articles/arabic-language-history-civilizations/) propose une perspective historique sur les moyens de partager les connaissances. Une couverture saisit un moment ; l’exigence de responsabilité se poursuit après sa publication."
+      }
+    ],
+    "sources": [
+      {
+        "label": "TIME : annonce officielle du 10 décembre 2026",
+        "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+      },
+      {
+        "label": "Anthropic : mission et gouvernance",
+        "url": "https://www.anthropic.com/company"
+      },
+      {
+        "label": "Anthropic : acte constitutif déposé auprès de la SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm"
+      },
+      {
+        "label": "Anthropic : recherche sur l’IA constitutionnelle, décembre 2022",
+        "url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+      },
+      {
+        "label": "NIST : cadre de gestion des risques de l’intelligence artificielle",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le choix de TIME est-il confirmé ?",
+        "answer": "Oui. Le communiqué publié par TIME le 10 décembre 2026 annonce Dario Amodei comme personnalité de l’année."
+      },
+      {
+        "question": "La distinction équivaut-elle à une approbation ?",
+        "answer": "Non. TIME parle d’influence, pour le meilleur ou pour le pire, et non d’un certificat de mérite."
+      },
+      {
+        "question": "Anthropic est-elle une organisation sans but lucratif ?",
+        "answer": "Non. C’est une public benefit corporation, un statut différent qui ne prouve pas à lui seul la sûreté des produits."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/dark-sky-tourism-traveling-to-see-the-universe/",
     "path": "/ar/articles/dark-sky-tourism-traveling-to-see-the-universe/",
     "kind": "article",
@@ -172452,6 +174078,528 @@
         "answer": "Non. C’est une illustration conceptuelle par IA. Ses circuits lumineux sont artistiques, pas une preuve de l’apparence du dispositif étudié."
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/elena-rybakina-wta-player-year-2026/",
+    "path": "/ar/articles/elena-rybakina-wta-player-year-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "إيلينا ريباكينا تتوج بلقب لاعبة العام لدى رابطة المحترفات 2026",
+    "seoTitle": "إيلينا ريباكينا لاعبة العام في رابطة المحترفات 2026",
+    "seoTitleAbsolute": true,
+    "description": "أكدت الرابطة أول تتويج لريباكينا بلاعبة العام بعد لقبين كبيرين و54 فوزا مقابل 14 خسارة وإنهاء الموسم في صدارة التصنيف.",
+    "excerpt": "أكدت الرابطة أول تتويج لريباكينا بلاعبة العام بعد لقبين كبيرين و54 فوزا مقابل 14 خسارة وإنهاء الموسم في صدارة التصنيف.",
+    "headlineHighlights": {
+      "red": "إيلينا ريباكينا",
+      "gold": "لاعبة العام"
+    },
+    "keywords": [
+      "إيلينا ريباكينا",
+      "لاعبة العام"
+    ],
+    "searchIntent": "أكدت الرابطة أول تتويج لريباكينا بلاعبة العام بعد لقبين كبيرين و54 فوزا مقابل 14 خسارة وإنهاء الموسم في صدارة التصنيف.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/elena-rybakina-wta-player-year-2026.jpg",
+      "alt": "رسم بمساعدة الذكاء الاصطناعي لريباكينا في ملعب تنس مع علم كازاخستان",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "اختتمت إيلينا ريباكينا موسم 2026 بثلاثة أشكال مختلفة من الاعتراف: ألقاب كبرى وصدارة التصنيف واختيار الإعلام الدولي. وفي 14 ديسمبر أكدت رابطة محترفات التنس فوزها لأول مرة بجائزة لاعبة العام. فالخبر إعلان رسمي، لا توقع مبني على سلسلة انتصارات لافتة. [رابطة المحترفات: الإعلان الرسمي لجوائز 2026 في 14 ديسمبر](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتتضح دلالة الجائزة عند النظر إلى الموسم كاملا. فقد فازت ريباكينا بأستراليا المفتوحة وأمريكا المفتوحة، وأنهت العام في المركز الأول عالميا. وهذه الإنجازات لا تقيس الشيء نفسه؛ والجمع بينها يفسر قيمة العام الرياضي بعيدا عن مشهد التتويج وحده."
+      },
+      {
+        "type": "heading",
+        "text": "ماذا أعلنت الرابطة؟"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_775]]",
+        "caption": "موسم ريباكينا الموثق في 2026",
+        "headings": [
+          "المؤشر",
+          "السجل الرسمي"
+        ],
+        "rows": [
+          [
+            "الجائزة",
+            "أول تتويج بلاعبة العام لدى الرابطة"
+          ],
+          [
+            "التصويت",
+            "أكثر من 70% من أصوات الإعلام الدولي"
+          ],
+          [
+            "النتائج",
+            "54 فوزا و14 خسارة وأربعة ألقاب من ستة نهائيات"
+          ],
+          [
+            "البطولات الكبرى",
+            "أستراليا المفتوحة وأمريكا المفتوحة"
+          ],
+          [
+            "التصنيف",
+            "الأولى عالميا في نهاية العام"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "حصلت ريباكينا على أكثر من 70% من أصوات الإعلام الدولي. ولم تنشر الرابطة نسبة أدق لها في الإعلان، لذلك سيكون تقديم رقم محدد اختلاقا للدقة. كما لم يكن الاختيار استطلاعا مفتوحا للجمهور. والتمييز ضروري بين جائزة مؤسسية يصوت عليها الإعلام ومسابقة شعبية بين المشجعين. [رابطة المحترفات: الإعلان الرسمي لجوائز 2026 في 14 ديسمبر](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وسجلت رسميا 54 فوزا مقابل 14 خسارة، وأحرزت أربعة ألقاب من ستة نهائيات. ووصفتها الرابطة أيضا بمتصدرة جوائز البطولات المالية بأكثر من 11 مليون دولار. وهذا دخل من المنافسات، وليس مجموع الأرباح مع الرعاية والإعلانات، كما أنه لا يكفي وحده لقياس الاستمرارية. قيمته التفسيرية تأتي داخل سجل رياضي أوسع. [رابطة المحترفات: الإعلان الرسمي لجوائز 2026 في 14 ديسمبر](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "heading",
+        "text": "نهائيان كبيران أمام المنافسة نفسها"
+      },
+      {
+        "type": "paragraph",
+        "text": "في ملبورن هزمت ريباكينا أرينا سابالينكا 6–4 و4–6 و6–4. ويصف تقرير البطولة عودتها في المجموعة الحاسمة، لا انتصارا سهلا بلا مقاومة. وكان ذلك ثاني لقب كبير في مسيرتها بعد ويمبلدون 2022، مع عكس نتيجة نهائي أستراليا بينهما عام 2023. [أستراليا المفتوحة: فوز ريباكينا بنهائي 2026](https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وفي أمريكا المفتوحة فازت مجددا على سابالينكا، هذه المرة 6–4 و5–7 و6–2. فأضافت ثاني ألقابها الكبرى في الموسم وثالثها إجمالا. وتربط هذه المنافسة بين أبرز محطتي العام، لكنها لا تعني أن مواجهاتهما المستقبلية حُسمت سلفا؛ فلكل مباراة ملعبها وظروفها ولحظتها. [أمريكا المفتوحة: ريباكينا تهزم سابالينكا في نهائي 2026](https://www.usopen.org/en_US/news/articles/2026-09-12/rybakina_defeats_two-time_defending_champion_sabalenka_to_win_2026_us_open.html)"
+      },
+      {
+        "type": "heading",
+        "text": "موسم لا يقتصر على البطولتين"
+      },
+      {
+        "type": "paragraph",
+        "text": "يسجل ملف المرشحات لدى الرابطة فوزها في شتوتغارت ونينغبو، ووصولها إلى نهائيي إنديان ويلز وتورونتو. وينسب إليها 438 إرسالا ساحقا و41 انتصارا على الملاعب الصلبة خلال الموسم. كان الإرسال سلاحا قابلا للقياس، لكن العدد لا يشرح كل جوانب اللعب ولا يضمن الفوز في يوم معين. [رابطة المحترفات: المرشحات وإحصاءات موسم 2026](https://www.wtatennis.com/news/4611490/the-nominees-for-the-2026-wta-player-awards)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ويمنح الفوز على التراب والملاعب الصلبة السجل اتساعا يتجاوز قمتين منفصلتين. كما أن بلوغ ستة نهائيات يعني خسارة اثنين منها. والتحليل المفيد يفرق بين الوصول إلى المباراة الأخيرة وإحراز اللقب، ولا يقدم الرياضية وكأنها عصية على الخسارة."
+      },
+      {
+        "type": "heading",
+        "text": "معنى الصدارة لكازاخستان"
+      },
+      {
+        "type": "paragraph",
+        "text": "بعد الفوز بأمريكا المفتوحة وصلت ريباكينا إلى المركز الأول لأول مرة. وتحدد الرابطة أنها أول من يمثل كازاخستان ويتصدر تصنيف الكبار في الفردي أو الزوجي. ثم أنهت موسم الفردي في الصدارة. وهذه محطة تصنيفية تخص البلد الذي تمثله، وهي مختلفة عن جائزة الإعلام اللاحقة. [رابطة المحترفات: الإعلان الرسمي لجوائز 2026 في 14 ديسمبر](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وكانت ويمبلدون 2022 قد سجلت اختراقا سابقا، حين أصبحت أول لاعبة تمثل كازاخستان وتفوز بلقب فردي في البطولات الكبرى. ولذلك يوسع موسم 2026 تاريخا قائما ولا يبدأ مسيرتها من الصفر. ويمكن للنجاح أن يشجع المشاركة، من دون اعتباره دليلا على سبب منفرد يشرح تكوين لاعبة نخبة. [رابطة المحترفات: تتويج ريباكينا بويمبلدون 2022](https://www.wtatennis.com/news/2672634/rybakina-claims-historic-wimbledon-title-with-comeback-win-over-jabeur)"
+      },
+      {
+        "type": "heading",
+        "text": "تكريم لسجل لا ضمان للمستقبل"
+      },
+      {
+        "type": "paragraph",
+        "text": "لاعبة العام والأولى عالميا في نهاية الموسم وبطلة إحدى البطولات الكبرى أوصاف مختلفة. الأول نتيجة تصويت، والثاني يعكس نظام التصنيف، والثالث نتيجة بطولة. اجتماعها يمنح موسم ريباكينا خصوصيته، لكنه لا يضمن ما سيحدث في 2027."
+      },
+      {
+        "type": "paragraph",
+        "text": "لذلك ترتكز الرواية الأقوى على المباريات الموثقة واتساع النتائج. ويتيح مقال بريسدا عن [انتشار كرة السلة عالميا](/articles/basketball-history-peach-baskets-global-game/) زاوية أخرى لفهم العلاقة بين الرياضيين والمؤسسات. الجائزة تسجل إنجاز عام انتهى، أما المباراة المقبلة فتبدأ بنتيجة لم تُحسم."
+      }
+    ],
+    "sources": [
+      {
+        "label": "رابطة المحترفات: الإعلان الرسمي لجوائز 2026 في 14 ديسمبر",
+        "url": "https://www.wtatennis.com/news/4623261"
+      },
+      {
+        "label": "رابطة المحترفات: المرشحات وإحصاءات موسم 2026",
+        "url": "https://www.wtatennis.com/news/4611490/the-nominees-for-the-2026-wta-player-awards"
+      },
+      {
+        "label": "أستراليا المفتوحة: فوز ريباكينا بنهائي 2026",
+        "url": "https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title"
+      },
+      {
+        "label": "أمريكا المفتوحة: ريباكينا تهزم سابالينكا في نهائي 2026",
+        "url": "https://www.usopen.org/en_US/news/articles/2026-09-12/rybakina_defeats_two-time_defending_champion_sabalenka_to_win_2026_us_open.html"
+      },
+      {
+        "label": "رابطة المحترفات: تتويج ريباكينا بويمبلدون 2022",
+        "url": "https://www.wtatennis.com/news/2672634/rybakina-claims-historic-wimbledon-title-with-comeback-win-over-jabeur"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل جائزة ريباكينا لعام 2026 مؤكدة رسميا؟",
+        "answer": "نعم. أعلنت رابطة محترفات التنس أول تتويج لها بلاعبة العام في 14 ديسمبر 2026."
+      },
+      {
+        "question": "من اختار الفائزة؟",
+        "answer": "صوت ممثلو الإعلام الدولي، وذكرت الرابطة أن ريباكينا حصلت على أكثر من 70% من الأصوات."
+      },
+      {
+        "question": "ما لقباها الكبيران في 2026؟",
+        "answer": "أستراليا المفتوحة وأمريكا المفتوحة. ومع ويمبلدون 2022 بلغ مجموع ألقابها الكبرى في الفردي ثلاثة."
+      }
+    ],
+    "readingTimeMinutes": 3
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/elena-rybakina-wta-player-year-2026/",
+    "path": "/es/articles/elena-rybakina-wta-player-year-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "Elena Rybakina, jugadora del año WTA 2026",
+    "seoTitle": "Elena Rybakina gana el premio WTA de jugadora del año 2026",
+    "seoTitleAbsolute": true,
+    "description": "La WTA confirma el primer premio anual de Rybakina tras dos grandes títulos, un balance de 54–14 y el número uno al cierre de la temporada.",
+    "excerpt": "La WTA confirma el primer premio anual de Rybakina tras dos grandes títulos, un balance de 54–14 y el número uno al cierre de la temporada.",
+    "headlineHighlights": {
+      "red": "Elena Rybakina",
+      "gold": "jugadora del año"
+    },
+    "keywords": [
+      "Elena Rybakina",
+      "jugadora del año"
+    ],
+    "searchIntent": "La WTA confirma el primer premio anual de Rybakina tras dos grandes títulos, un balance de 54–14 y el número uno al cierre de la temporada.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/elena-rybakina-wta-player-year-2026.jpg",
+      "alt": "Ilustración asistida por IA de Rybakina en una pista de tenis con la bandera de Kazajistán",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La temporada 2026 de Elena Rybakina terminó con tres reconocimientos diferentes: títulos de Grand Slam, el primer puesto del ranking y la elección de los medios internacionales. El 14 de diciembre, la WTA confirmó su primer premio de jugadora del año. Es un resultado oficial, no una predicción basada en una buena racha. [WTA: anuncio oficial de los premios 2026 del 14 de diciembre](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La distinción se entiende mejor dentro del año completo. Rybakina ganó el Abierto de Australia y el US Open, y terminó como número uno mundial. Esos logros miden cosas distintas. Su coincidencia explica la importancia de la noticia más allá de una ceremonia."
+      },
+      {
+        "type": "heading",
+        "text": "Qué confirmó la WTA"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_775]]",
+        "caption": "La temporada 2026 de Rybakina",
+        "headings": [
+          "Indicador",
+          "Registro oficial"
+        ],
+        "rows": [
+          [
+            "Premio",
+            "Primer reconocimiento como jugadora del año WTA"
+          ],
+          [
+            "Votación",
+            "Más del 70 % del voto de medios internacionales"
+          ],
+          [
+            "Resultados",
+            "54 victorias y 14 derrotas; cuatro títulos en seis finales"
+          ],
+          [
+            "Grand Slams",
+            "Abierto de Australia y US Open"
+          ],
+          [
+            "Clasificación",
+            "Número uno al cierre del año"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Rybakina recibió más del 70 % del voto de los medios internacionales. El anuncio no publica un porcentaje exacto para ella; ofrecerlo supondría inventar precisión. Tampoco se trató de una encuesta abierta a los aficionados. Conviene separar esta elección formal de los concursos de popularidad que suelen acompañar el final de temporada. [WTA: anuncio oficial de los premios 2026 del 14 de diciembre](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Su registro oficial fue de 54 victorias y 14 derrotas, con cuatro títulos en seis finales. La WTA también la identificó como líder de premios de torneos, con más de 11 millones de dólares. Esa cantidad no representa todos sus ingresos con patrocinios, ni mide por sí sola la regularidad. Los resultados permiten interpretarla dentro de una campaña completa. [WTA: anuncio oficial de los premios 2026 del 14 de diciembre](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "heading",
+        "text": "Dos finales grandes ante Sabalenka"
+      },
+      {
+        "type": "paragraph",
+        "text": "En Melbourne derrotó a Aryna Sabalenka por 6–4, 4–6 y 6–4. El relato del torneo destaca su recuperación en el set decisivo, no una marcha sin resistencia. Fue su segundo grande tras Wimbledon 2022 y cambió el desenlace de la final australiana que ambas disputaron en 2023. [Abierto de Australia: Rybakina gana la final de 2026](https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En el US Open volvió a imponerse a Sabalenka, esta vez por 6–4, 5–7 y 6–2. Consiguió así su segundo grande del año y el tercero de su carrera. La rivalidad conecta los dos momentos principales, pero no demuestra que sus futuros encuentros estén decididos. Cada partido pertenece a unas condiciones concretas. [US Open: Rybakina derrota a Sabalenka en la final de 2026](https://www.usopen.org/en_US/news/articles/2026-09-12/rybakina_defeats_two-time_defending_champion_sabalenka_to_win_2026_us_open.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Más allá de los dos grandes títulos"
+      },
+      {
+        "type": "paragraph",
+        "text": "El dossier de candidatas de la WTA registra también sus títulos en Stuttgart y Ningbo y las finales de Indian Wells y Toronto. Le atribuye 438 aces y 41 victorias en pista dura durante la temporada. El servicio fue una ventaja medible, aunque esa cifra no describe todos los intercambios ni garantiza el resultado de otro encuentro. [WTA: candidatas y estadísticas de la temporada 2026](https://www.wtatennis.com/news/4611490/the-nominees-for-the-2026-wta-player-awards)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ganar en tierra batida y pista dura amplía el significado de la campaña. Llegar a seis finales también implica haber perdido dos. Un balance riguroso distingue alcanzar el último partido de ganar el torneo, en vez de convertir una gran temporada en una imagen de invulnerabilidad."
+      },
+      {
+        "type": "heading",
+        "text": "Una primera posición para Kazajistán"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tras conquistar el US Open, Rybakina alcanzó el número uno por primera vez. La WTA la identifica como la primera representante de Kazajistán en liderar el ranking sénior de individuales o dobles. Conservó la primera posición de individuales al cierre del año. Es un hito diferente del posterior premio de los medios. [WTA: anuncio oficial de los premios 2026 del 14 de diciembre](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wimbledon 2022 ya había supuesto una ruptura: fue la primera jugadora que representaba a Kazajistán en conquistar un Grand Slam individual. La campaña 2026 prolonga esa trayectoria. Un éxito nacional puede impulsar nuevas vocaciones sin demostrar que una única causa explique toda la formación de una deportista. [WTA: el título de Rybakina en Wimbledon 2022](https://www.wtatennis.com/news/2672634/rybakina-claims-historic-wimbledon-title-with-comeback-win-over-jabeur)"
+      },
+      {
+        "type": "heading",
+        "text": "Reconocimiento sin pronóstico"
+      },
+      {
+        "type": "paragraph",
+        "text": "Jugadora del año, número uno al final de temporada y campeona de Grand Slam son designaciones distintas: una votación, una clasificación y resultados de torneos. Ninguna garantiza lo que sucederá en 2027. Su convergencia sí hace particularmente notable el año de Rybakina."
+      },
+      {
+        "type": "paragraph",
+        "text": "La explicación más sólida se apoya en partidos documentados y resultados sostenidos. El artículo de PRESDA sobre [el crecimiento mundial del baloncesto](/articles/basketball-history-peach-baskets-global-game/) ofrece otra perspectiva sobre deportistas e instituciones. El premio reconoce una campaña concluida; el siguiente partido sigue abierto."
+      }
+    ],
+    "sources": [
+      {
+        "label": "WTA: anuncio oficial de los premios 2026 del 14 de diciembre",
+        "url": "https://www.wtatennis.com/news/4623261"
+      },
+      {
+        "label": "WTA: candidatas y estadísticas de la temporada 2026",
+        "url": "https://www.wtatennis.com/news/4611490/the-nominees-for-the-2026-wta-player-awards"
+      },
+      {
+        "label": "Abierto de Australia: Rybakina gana la final de 2026",
+        "url": "https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title"
+      },
+      {
+        "label": "US Open: Rybakina derrota a Sabalenka en la final de 2026",
+        "url": "https://www.usopen.org/en_US/news/articles/2026-09-12/rybakina_defeats_two-time_defending_champion_sabalenka_to_win_2026_us_open.html"
+      },
+      {
+        "label": "WTA: el título de Rybakina en Wimbledon 2022",
+        "url": "https://www.wtatennis.com/news/2672634/rybakina-claims-historic-wimbledon-title-with-comeback-win-over-jabeur"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Está confirmado el premio WTA de Rybakina?",
+        "answer": "Sí. La WTA anunció su primer premio de jugadora del año el 14 de diciembre de 2026."
+      },
+      {
+        "question": "¿Quién votó?",
+        "answer": "Los medios internacionales. La WTA indicó que recibió más del 70 % de sus votos."
+      },
+      {
+        "question": "¿Qué grandes ganó en 2026?",
+        "answer": "El Abierto de Australia y el US Open. Junto con Wimbledon 2022, sumó tres títulos individuales de Grand Slam."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/elena-rybakina-wta-player-year-2026/",
+    "path": "/fr/articles/elena-rybakina-wta-player-year-2026/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "Elena Rybakina sacrée joueuse de l’année WTA 2026",
+    "seoTitle": "Elena Rybakina, joueuse de l’année WTA 2026",
+    "seoTitleAbsolute": true,
+    "description": "La WTA confirme le premier prix de Rybakina après deux titres majeurs, un bilan de 54–14 et une première place mondiale en fin d’année.",
+    "excerpt": "La WTA confirme le premier prix de Rybakina après deux titres majeurs, un bilan de 54–14 et une première place mondiale en fin d’année.",
+    "headlineHighlights": {
+      "red": "Elena Rybakina",
+      "gold": "joueuse de l’année"
+    },
+    "keywords": [
+      "Elena Rybakina",
+      "joueuse de l’année"
+    ],
+    "searchIntent": "La WTA confirme le premier prix de Rybakina après deux titres majeurs, un bilan de 54–14 et une première place mondiale en fin d’année.",
+    "category": "Sport",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/elena-rybakina-wta-player-year-2026.jpg",
+      "alt": "Illustration assistée par IA d’Elena Rybakina sur un court avec le drapeau kazakh",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La saison 2026 d’Elena Rybakina réunit trois formes de reconnaissance : des titres majeurs, la première place mondiale et le choix des médias internationaux. Le 14 décembre, la WTA a confirmé son premier prix de joueuse de l’année. Il s’agit d’un résultat officiel, pas d’une prévision fondée sur sa forme du moment. [WTA : annonce officielle des prix 2026, le 14 décembre](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cette distinction se comprend à l’échelle d’une saison. Rybakina a remporté l’Open d’Australie et l’US Open, puis terminé numéro un mondiale. Ces succès ne mesurent pas exactement la même chose. Leur convergence explique pourquoi son année dépasse le simple récit d’une remise de trophée."
+      },
+      {
+        "type": "heading",
+        "text": "Ce que confirme l’annonce"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_775]]",
+        "caption": "La saison 2026 de Rybakina",
+        "headings": [
+          "Indicateur",
+          "Bilan officiel"
+        ],
+        "rows": [
+          [
+            "Prix",
+            "Première distinction de joueuse de l’année WTA"
+          ],
+          [
+            "Vote",
+            "Plus de 70 % des suffrages des médias internationaux"
+          ],
+          [
+            "Résultats",
+            "54 victoires, 14 défaites ; quatre titres en six finales"
+          ],
+          [
+            "Majeurs",
+            "Open d’Australie et US Open"
+          ],
+          [
+            "Classement",
+            "Numéro un mondiale en fin d’année"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La joueuse a obtenu plus de 70 % des suffrages des médias internationaux. La WTA ne publie pas de pourcentage exact pour elle dans cette annonce : en inventer un donnerait une fausse précision. Le vote n’était pas un sondage ouvert aux supporters. Il faut distinguer cette sélection institutionnelle d’un concours de popularité. [WTA : annonce officielle des prix 2026, le 14 décembre](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Son bilan officiel est de 54 victoires pour 14 défaites, avec quatre titres en six finales. La WTA la présente également comme la première du classement des gains de tournois, à plus de 11 millions de dollars. Ce montant n’inclut pas automatiquement les contrats publicitaires et ne suffit pas, seul, à mesurer la régularité. Il prend son sens au milieu des résultats sportifs. [WTA : annonce officielle des prix 2026, le 14 décembre](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "heading",
+        "text": "Deux finales majeures face à Sabalenka"
+      },
+      {
+        "type": "paragraph",
+        "text": "À Melbourne, Rybakina bat Aryna Sabalenka 6–4, 4–6, 6–4. Le récit du tournoi souligne son retour dans la manche décisive. Ce deuxième titre majeur de sa carrière, après Wimbledon en 2022, inverse le résultat de leur finale australienne de 2023. La victoire n’a donc rien d’une progression sans résistance. [Open d’Australie : victoire de Rybakina en finale en 2026](https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title)"
+      },
+      {
+        "type": "paragraph",
+        "text": "À l’US Open, elle domine de nouveau Sabalenka, 6–4, 5–7, 6–2. Elle obtient ainsi son deuxième majeur de la saison et son troisième au total. Cette rivalité relie les deux sommets de l’année, sans démontrer que tous leurs prochains matchs auront le même dénouement. Chaque rencontre garde son contexte. [US Open : Rybakina bat Sabalenka en finale en 2026](https://www.usopen.org/en_US/news/articles/2026-09-12/rybakina_defeats_two-time_defending_champion_sabalenka_to_win_2026_us_open.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Une campagne au-delà des grands rendez-vous"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le dossier des nominations WTA recense aussi les titres de Stuttgart et Ningbo, ainsi que les finales d’Indian Wells et Toronto. Il lui attribue 438 aces et 41 victoires sur dur pendant la saison. Le service fournit un avantage mesurable, mais ce chiffre ne résume ni le retour, ni les échanges, ni la gestion des moments difficiles. [WTA : nominations et statistiques de la saison 2026](https://www.wtatennis.com/news/4611490/the-nominees-for-the-2026-wta-player-awards)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Gagner sur terre battue et sur dur donne de l’épaisseur au bilan. Atteindre six finales signifie également en avoir perdu deux. Une analyse sérieuse distingue l’accès au dernier match du titre lui-même, au lieu de transformer une grande saison en image d’invulnérabilité."
+      },
+      {
+        "type": "heading",
+        "text": "Une place particulière pour le Kazakhstan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Après son succès à l’US Open, Rybakina devient numéro un pour la première fois. Selon la WTA, elle est la première représentante du Kazakhstan à atteindre le sommet en simple ou en double seniors. Elle conserve la première place de fin d’année en simple. Cette étape du classement reste distincte du vote de décembre. [WTA : annonce officielle des prix 2026, le 14 décembre](https://www.wtatennis.com/news/4623261)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wimbledon 2022 constituait déjà une rupture : elle avait été la première joueuse représentant le Kazakhstan à gagner un majeur en simple. La campagne 2026 prolonge cette trajectoire, elle ne la crée pas. Une réussite nationale peut susciter des vocations sans permettre d’attribuer toute une carrière à une cause unique. [WTA : le titre de Rybakina à Wimbledon en 2022](https://www.wtatennis.com/news/2672634/rybakina-claims-historic-wimbledon-title-with-comeback-win-over-jabeur)"
+      },
+      {
+        "type": "heading",
+        "text": "Une reconnaissance tournée vers les résultats"
+      },
+      {
+        "type": "paragraph",
+        "text": "Joueuse de l’année, numéro un de fin de saison et championne d’un Grand Chelem sont des désignations différentes : un vote, un classement et des résultats de tournois. Aucune ne garantit la saison 2027. Leur réunion rend néanmoins le bilan de Rybakina particulièrement marquant."
+      },
+      {
+        "type": "paragraph",
+        "text": "Le récit le plus solide repose donc sur les rencontres documentées et la continuité des performances. Le dossier de PRESDA sur [la mondialisation du basketball](/articles/basketball-history-peach-baskets-global-game/) propose un autre regard sur le lien entre athlètes et institutions sportives. La distinction reconnaît une année achevée ; le prochain match reste à jouer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "WTA : annonce officielle des prix 2026, le 14 décembre",
+        "url": "https://www.wtatennis.com/news/4623261"
+      },
+      {
+        "label": "WTA : nominations et statistiques de la saison 2026",
+        "url": "https://www.wtatennis.com/news/4611490/the-nominees-for-the-2026-wta-player-awards"
+      },
+      {
+        "label": "Open d’Australie : victoire de Rybakina en finale en 2026",
+        "url": "https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title"
+      },
+      {
+        "label": "US Open : Rybakina bat Sabalenka en finale en 2026",
+        "url": "https://www.usopen.org/en_US/news/articles/2026-09-12/rybakina_defeats_two-time_defending_champion_sabalenka_to_win_2026_us_open.html"
+      },
+      {
+        "label": "WTA : le titre de Rybakina à Wimbledon en 2022",
+        "url": "https://www.wtatennis.com/news/2672634/rybakina-claims-historic-wimbledon-title-with-comeback-win-over-jabeur"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Le prix WTA 2026 est-il confirmé ?",
+        "answer": "Oui. La WTA a annoncé le premier prix de joueuse de l’année de Rybakina le 14 décembre 2026."
+      },
+      {
+        "question": "Qui a voté ?",
+        "answer": "Les médias internationaux. La WTA indique qu’elle a obtenu plus de 70 % de leurs suffrages."
+      },
+      {
+        "question": "Quels majeurs a-t-elle gagnés en 2026 ?",
+        "answer": "L’Open d’Australie et l’US Open. Avec Wimbledon 2022, elle compte alors trois titres majeurs en simple."
+      }
+    ],
+    "readingTimeMinutes": 4
   },
   {
     "locale": "ar",
@@ -424640,6 +426788,552 @@
         "answer": "Non. Les sources décrivent reconnaissance, collecte d’informations, infiltration et autres tâches, dont certaines pouvaient être violentes."
       }
     ]
+  },
+  {
+    "locale": "ar",
+    "englishPath": "/articles/nintendo-history-playing-cards-video-games/",
+    "path": "/ar/articles/nintendo-history-playing-cards-video-games/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "نينتندو: من أوراق اللعب إلى إمبراطورية ألعاب الفيديو",
+    "seoTitle": "تاريخ نينتندو: من أوراق اللعب إلى ألعاب الفيديو",
+    "seoTitleAbsolute": true,
+    "description": "من أوراق هانافودا في كيوتو إلى غيم بوي وسويتش، كيف حولت نينتندو طرق اللعب المتغيرة إلى نشاط ترفيهي مستمر.",
+    "excerpt": "من أوراق هانافودا في كيوتو إلى غيم بوي وسويتش، كيف حولت نينتندو طرق اللعب المتغيرة إلى نشاط ترفيهي مستمر.",
+    "headlineHighlights": {
+      "red": "نينتندو",
+      "gold": "إمبراطورية ألعاب الفيديو"
+    },
+    "keywords": [
+      "نينتندو",
+      "إمبراطورية ألعاب الفيديو"
+    ],
+    "searchIntent": "من أوراق هانافودا في كيوتو إلى غيم بوي وسويتش، كيف حولت نينتندو طرق اللعب المتغيرة إلى نشاط ترفيهي مستمر.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/nintendo-history-playing-cards-video-games.jpg",
+      "alt": "رسم بمساعدة الذكاء الاصطناعي لأوراق هانافودا وأجيال من أجهزة نينتندو",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "بدأ تاريخ نينتندو بشيء لا يحتاج إلى الكهرباء: ورقة لعب. ففي عام 1889 بدأ فوساجيرو ياماوتشي تصنيع أوراق هانافودا وبيعها في كيوتو. وبين تلك الأوراق وجهاز سويتش مسافة تقنية هائلة. لكن السؤال التجاري قريب: ما الذي يقنع الناس بتخصيص وقت للعب؟ [نينتندو: التاريخ الرسمي للشركة](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولم يكن التطور مسيرة مستقيمة نحو أجهزة أشد قوة. انتقلت الشركة بين مواد وصيغ وجماهير، وصنعت منتجات تتحدد جاذبيتها بطريقة استخدامها. وكثير من تجاربها المؤثرة غير ظروف اللعب، لا الصورة المعروضة على الشاشة وحدها."
+      },
+      {
+        "type": "heading",
+        "text": "أوراق قبل الشاشات"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_776]]",
+        "caption": "أجيال مختلفة ونتائج متباينة",
+        "headings": [
+          "الجهاز",
+          "المبيعات التراكمية حتى 30 سبتمبر 2026"
+        ],
+        "rows": [
+          [
+            "وي",
+            "101.63 مليون"
+          ],
+          [
+            "وي يو",
+            "13.56 مليون"
+          ],
+          [
+            "نينتندو سويتش",
+            "157.20 مليون"
+          ],
+          [
+            "نينتندو سويتش 2",
+            "26.35 مليون"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "يفصل التسلسل الرسمي بين بداية النشاط عام 1889 وتأسيس ماروفوكو عام 1947، وهي سلف الشركة الحالية. ولذلك فإن وصف التاريخ كله بأنه كيان قانوني لم يتغير يختزل تحولا مهما."
+      },
+      {
+        "type": "paragraph",
+        "text": "وبحلول عام 1959 كانت نينتندو تبيع أوراقا تحمل شخصيات ديزني، ثم اعتمدت اسم نينتندو المحدودة عام 1963. وتكشف المحطتان اهتمامين مستمرين: الوصول إلى جمهور أوسع، واستخدام الشخصيات المعروفة لجعل المنتج جذابا. لم تبدأ الخبرة التجارية من الصفر عند دخول الإلكترونيات. [نينتندو: التاريخ الرسمي للشركة](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "heading",
+        "text": "من الترفيه الإلكتروني إلى عالم الشاشة"
+      },
+      {
+        "type": "paragraph",
+        "text": "ظهرت أجهزة تي في غيم المنزلية عام 1977، ثم غيم آند ووتش عام 1980 ودونكي كونغ لصالات الألعاب عام 1981. وتبعها فاميلي كمبيوتر في اليابان عام 1983؛ أما اسم نينتندو إنترتينمنت سيستم فيخص هويته خارج اليابان. لم تكن هذه المنتجات إطلاقا عالميا واحدا متزامنا. [نينتندو: التاريخ الرسمي للشركة](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وتزايدت أهمية العلاقة بين الجهاز واللعبة والشخصية. فالجهاز يقدم تجربة مميزة، والبرنامج يعطي الناس أسبابا للعودة. لكن هذا النموذج يحمل التزاما صعبا أيضا: تحتاج المنصة إلى تدفق مستمر من الألعاب الجديرة بالاهتمام، لا إلى عرض تقني أولي مبهر فقط."
+      },
+      {
+        "type": "heading",
+        "text": "الأجهزة المحمولة تغير مكان اللعب"
+      },
+      {
+        "type": "paragraph",
+        "text": "أُطلقت غيم بوي عام 1989. وتظهر أهميتها عند النظر إلى ظروف اللعب، لا إلى مقارنة المواصفات وحدها. لم تعد الجلسة مرتبطة بالضرورة بتلفزيون الأسرة، وأصبحت هناك أوقات وأماكن إضافية يمكن أن تحتضن اللعبة. [نينتندو: التاريخ الرسمي للشركة](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "واستمرت تجارب الواجهة مع دي إس عام 2004، ووي عام 2006، وسويتش عام 2017 الذي جمع الوضعين المحمول والتلفزيوني. وتبين هذه الاختلافات صعوبة تفسير نينتندو بوصفة ثابتة؛ فقد يكون التجديد في أداة التحكم أو ترتيب الشاشة أو موقع الجهاز في الحياة اليومية."
+      },
+      {
+        "type": "heading",
+        "text": "الإخفاقات جزء من التاريخ"
+      },
+      {
+        "type": "paragraph",
+        "text": "تذكر بيانات نينتندو التراكمية حتى 30 سبتمبر 2026 بيع 101.63 مليون جهاز وي، مقابل 13.56 مليون جهاز وي يو. لم تؤد العلامة المألوفة إلى نتائج تجارية متشابهة. ويحذر هذا الفارق من قراءة الماضي وكأن النجاح اللاحق كان مضمونا في كل خطوة. [نينتندو: مبيعات الأجهزة والألعاب حتى 30 سبتمبر 2026](https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "وفي التاريخ نفسه بلغت مبيعات سويتش الأصلي 157.20 مليون جهاز، وسويتش 2 الذي أُطلق عام 2025 نحو 26.35 مليون. وهذه وحدات مباعة عالميا على أساس موحد وتراكمي، وليست أعداد أشخاص مختلفين أو أجهزة مستخدمة يوميا. ويجب الاحتفاظ بتاريخ اللقطة الإحصائية لأن الإجمالي يتغير مع استمرار المنتج. [نينتندو: مبيعات الأجهزة والألعاب حتى 30 سبتمبر 2026](https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ويضع ملف بريسدا عن [التنافس بين بلايستيشن وإكس بوكس ونينتندو](/articles/console-wars-playstation-xbox-nintendo/) هذه القرارات في سياق الصناعة. فالجهاز ونسخة البرنامج والاشتراك والشخص ليست وحدات قابلة للاستبدال في المقارنة."
+      },
+      {
+        "type": "heading",
+        "text": "ما بعد إطلاق المنصة"
+      },
+      {
+        "type": "paragraph",
+        "text": "يميز العرض المالي لشهر نوفمبر 2026 بين المبيعات إلى الجهات الخارجية والتوقعات. ولا يجوز اعتبار كل وحدة من هذه المبيعات شراء نهائيا من مستهلك. كما يحدد البرامج المرفقة بالأجهزة، ما يذكر بأن عدد نسخ اللعبة لا يساوي دائما صناديق بيعت منفردة. [نينتندو: العرض المالي لشهر نوفمبر 2026](https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "لهذا تحتل مكتبة الألعاب موقعا مركزيا. فالجهاز ينشئ قاعدة مستخدمين محتملة، بينما تساعد البرامج اللاحقة في منحها قيمة تجارية مستمرة. وبالمقابل قد تعاني منصة ضعيفة الدعم رغم امتلاك الشركة شخصيات شهيرة. والعلاقة بين العمل الإبداعي ودورات الأجهزة أعمق تفسيرا من قائمة بالمنتجات الأعلى مبيعا."
+      },
+      {
+        "type": "heading",
+        "text": "تاريخ يتحول إلى تراث معروض"
+      },
+      {
+        "type": "paragraph",
+        "text": "أضافت السينما ومواقع الترفيه طرقا للقاء الشخصيات بعيدا عن الجهاز. ويسجل تاريخ الشركة فيلم سوبر ماريو براذرز عام 2023 وافتتاح متحف نينتندو في أوجي عام 2024. ويقدم المتحف أوراق اللعب ضمن تاريخ الترفيه، لا بوصفها مقدمة منفصلة عديمة الصلة. [نينتندو: التاريخ الرسمي للشركة](https://www.nintendo.co.jp/corporate/en/history/index.html) [متحف نينتندو: المعروضات وتراث الشركة](https://museum.nintendo.com/en/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "ولا تلغي الاستمرارية حجم التحول. فأوراق هانافودا ونظام ألعاب متصل يختلفان في التصنيع والتوزيع والمخاطر المالية. وما يربطهما هو نشاط يحاول تحويل تصميم معروف وطريقة ممتعة للعب إلى تجربة يرغب الناس في تكرارها."
+      }
+    ],
+    "sources": [
+      {
+        "label": "نينتندو: التاريخ الرسمي للشركة",
+        "url": "https://www.nintendo.co.jp/corporate/en/history/index.html"
+      },
+      {
+        "label": "نينتندو: مبيعات الأجهزة والألعاب حتى 30 سبتمبر 2026",
+        "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html"
+      },
+      {
+        "label": "نينتندو: العرض المالي لشهر نوفمبر 2026",
+        "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf"
+      },
+      {
+        "label": "متحف نينتندو: المعروضات وتراث الشركة",
+        "url": "https://museum.nintendo.com/en/index.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "هل بدأت نينتندو شركة لألعاب الفيديو؟",
+        "answer": "لا. ترجع بداياتها إلى نشاط فوساجيرو ياماوتشي في صناعة أوراق هانافودا وبيعها في كيوتو عام 1889."
+      },
+      {
+        "question": "متى ظهر سويتش الأول؟",
+        "answer": "أُطلق عام 2017، وتبعه سويتش 2 عام 2025."
+      },
+      {
+        "question": "هل تساوي مبيعات الأجهزة عدد اللاعبين؟",
+        "answer": "لا. المبيعات التراكمية لا تقيس الأشخاص المختلفين أو المستخدمين النشطين، ويجب قراءة الأرقام مع تاريخها وتعريفها."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/nintendo-history-playing-cards-video-games/",
+    "path": "/es/articles/nintendo-history-playing-cards-video-games/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "Nintendo: de las cartas al imperio de los videojuegos",
+    "seoTitle": "Nintendo: de las cartas a los videojuegos",
+    "seoTitleAbsolute": true,
+    "description": "De las cartas hanafuda de Kioto a Game Boy y Switch, la historia de una empresa que convirtió nuevas formas de jugar en un negocio duradero.",
+    "excerpt": "De las cartas hanafuda de Kioto a Game Boy y Switch, la historia de una empresa que convirtió nuevas formas de jugar en un negocio duradero.",
+    "headlineHighlights": {
+      "red": "Nintendo",
+      "gold": "imperio de los videojuegos"
+    },
+    "keywords": [
+      "Nintendo",
+      "imperio de los videojuegos"
+    ],
+    "searchIntent": "De las cartas hanafuda de Kioto a Game Boy y Switch, la historia de una empresa que convirtió nuevas formas de jugar en un negocio duradero.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/nintendo-history-playing-cards-video-games.jpg",
+      "alt": "Ilustración asistida por IA de cartas hanafuda y varias generaciones de consolas Nintendo",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "La historia de Nintendo empieza con un objeto que no necesita electricidad: una carta. En 1889, Fusajiro Yamauchi comenzó a fabricar y vender hanafuda en Kioto. La distancia tecnológica hasta una Switch es enorme. Comercialmente, ambos productos plantean una pregunta relacionada: ¿qué hace que las personas quieran dedicar tiempo a jugar? [Nintendo: historia oficial de la compañía](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La trayectoria no fue una marcha uniforme hacia máquinas más potentes. Nintendo cambió de materiales, formatos y públicos. Varias de sus propuestas más influyentes modificaron las circunstancias del juego, no solamente la imagen que aparecía en pantalla."
+      },
+      {
+        "type": "heading",
+        "text": "Las cartas llegaron primero"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_776]]",
+        "caption": "Generaciones y resultados diferentes",
+        "headings": [
+          "Consola",
+          "Unidades acumuladas al 30 de septiembre de 2026"
+        ],
+        "rows": [
+          [
+            "Wii",
+            "101,63 millones"
+          ],
+          [
+            "Wii U",
+            "13,56 millones"
+          ],
+          [
+            "Nintendo Switch",
+            "157,20 millones"
+          ],
+          [
+            "Nintendo Switch 2",
+            "26,35 millones"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La cronología oficial diferencia los orígenes de 1889 de la creación de Marufuku en 1947, antecedente de la sociedad actual. Tratar todo el recorrido como una entidad jurídica inalterada borraría una parte importante de la historia."
+      },
+      {
+        "type": "paragraph",
+        "text": "En 1959 ya vendía cartas con personajes Disney. En 1963 adoptó el nombre Nintendo Co., Ltd. Los dos hitos muestran preocupaciones duraderas: ampliar el público y utilizar personajes reconocibles para hacer atractivo un producto. La empresa del entretenimiento no surgió de la nada al entrar en la electrónica. [Nintendo: historia oficial de la compañía](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Del juguete electrónico al mundo de pantalla"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las máquinas domésticas TV Game aparecieron en 1977, Game & Watch en 1980 y Donkey Kong para recreativas en 1981. Family Computer llegó a Japón en 1983; Nintendo Entertainment System corresponde a su identidad exterior. No fue un único lanzamiento mundial simultáneo. [Nintendo: historia oficial de la compañía](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La máquina, el juego y el personaje comenzaron a relacionarse estrechamente. El hardware ofrecía una experiencia y el software aportaba motivos para volver. El modelo también exigía un compromiso: una consola necesitaba nuevos juegos interesantes durante su vida comercial, no solo una demostración inicial convincente."
+      },
+      {
+        "type": "heading",
+        "text": "La portabilidad cambió el lugar de juego"
+      },
+      {
+        "type": "paragraph",
+        "text": "Game Boy salió en 1989. Su importancia se entiende como un cambio de contexto, además de una elección técnica. Jugar dejaba de depender necesariamente del televisor compartido. Un dispositivo portátil abría nuevos momentos y una relación diferente con el usuario. [Nintendo: historia oficial de la compañía](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las interfaces siguieron cambiando con Nintendo DS en 2004, Wii en 2006 y Switch en 2017, que unía uso portátil y televisivo. Esas diferencias impiden describir a Nintendo mediante una fórmula permanente: innovar podía significar otro control, otra disposición de pantallas u otro espacio cotidiano."
+      },
+      {
+        "type": "heading",
+        "text": "Los tropiezos también cuentan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Las cifras acumuladas de Nintendo al 30 de septiembre de 2026 señalan 101,63 millones de Wii y 13,56 millones de Wii U. Una marca conocida no produjo resultados comerciales parecidos. El contraste advierte contra leer el pasado como una sucesión de decisiones destinadas a triunfar. [Nintendo: ventas acumuladas al 30 de septiembre de 2026](https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "En la misma fecha, la Switch original alcanzaba 157,20 millones de unidades y Switch 2, lanzada en 2025, 26,35 millones. Son ventas mundiales consolidadas acumuladas, no personas únicas ni máquinas activas cada día. La fecha importa porque el total de una plataforma que sigue vendiéndose cambia. [Nintendo: ventas acumuladas al 30 de septiembre de 2026](https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "El artículo de PRESDA sobre [la competencia entre PlayStation, Xbox y Nintendo](/articles/console-wars-playstation-xbox-nintendo/) sitúa esas estrategias en el mercado. Una consola, una copia de software, una suscripción y una persona no son unidades intercambiables."
+      },
+      {
+        "type": "heading",
+        "text": "La plataforma después del estreno"
+      },
+      {
+        "type": "paragraph",
+        "text": "La presentación financiera de noviembre de 2026 diferencia el sell-in de las previsiones. El término comprende ventas del grupo Nintendo a entidades externas y no debe confundirse automáticamente con cada compra final de un consumidor. También se identifican juegos incluidos con hardware: las unidades de software no siempre son cajas adquiridas por separado. [Nintendo: presentación financiera de noviembre de 2026](https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Por eso el catálogo ocupa un lugar central. Una máquina crea una base instalada y los juegos ayudan a darle valor continuado. Una plataforma con poco apoyo puede sufrir aunque la empresa posea personajes famosos. La relación entre creación y ciclos de hardware resulta más reveladora que una lista de éxitos aislados."
+      },
+      {
+        "type": "heading",
+        "text": "Una trayectoria presentada como patrimonio"
+      },
+      {
+        "type": "paragraph",
+        "text": "El cine y los espacios de ocio han añadido formas de encontrar a esos personajes sin consola. La historia oficial registra la película Super Mario Bros. en 2023 y la apertura del Museo Nintendo en Uji en 2024. Allí las cartas forman parte del relato del entretenimiento, en vez de quedar como un comienzo desconectado. [Nintendo: historia oficial de la compañía](https://www.nintendo.co.jp/corporate/en/history/index.html) [Museo Nintendo: exposición y patrimonio empresarial](https://museum.nintendo.com/en/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La continuidad no elimina las diferencias. Una baraja y un sistema conectado implican riesgos industriales y financieros distintos. Los une un negocio basado en diseñar experiencias reconocibles que las personas quieran repetir, y en la posibilidad de que otra forma de jugar encuentre su propio público."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nintendo: historia oficial de la compañía",
+        "url": "https://www.nintendo.co.jp/corporate/en/history/index.html"
+      },
+      {
+        "label": "Nintendo: ventas acumuladas al 30 de septiembre de 2026",
+        "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html"
+      },
+      {
+        "label": "Nintendo: presentación financiera de noviembre de 2026",
+        "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf"
+      },
+      {
+        "label": "Museo Nintendo: exposición y patrimonio empresarial",
+        "url": "https://museum.nintendo.com/en/index.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "¿Nintendo nació como empresa de videojuegos?",
+        "answer": "No. Sus orígenes están en las cartas hanafuda que Fusajiro Yamauchi fabricaba y vendía en Kioto desde 1889."
+      },
+      {
+        "question": "¿Cuándo apareció la primera Switch?",
+        "answer": "En 2017. Switch 2 llegó en 2025."
+      },
+      {
+        "question": "¿Las ventas de hardware equivalen a jugadores?",
+        "answer": "No. Las unidades acumuladas no miden personas únicas ni usuarios activos. Hay que conservar la fecha y la definición de cada cifra."
+      }
+    ],
+    "readingTimeMinutes": 4
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/nintendo-history-playing-cards-video-games/",
+    "path": "/fr/articles/nintendo-history-playing-cards-video-games/",
+    "kind": "article",
+    "status": "published",
+    "review": {
+      "reviewer": "Codex direct translation and editorial review",
+      "reviewedAt": "2026-12-20",
+      "terminologyChecked": true
+    },
+    "title": "Nintendo : des cartes à jouer à l’empire du jeu vidéo",
+    "seoTitle": "Nintendo : des cartes à jouer aux jeux vidéo",
+    "seoTitleAbsolute": true,
+    "description": "Des cartes hanafuda de Kyoto à la Game Boy et à la Switch, l’histoire d’une entreprise qui a transformé les façons de jouer en activité durable.",
+    "excerpt": "Des cartes hanafuda de Kyoto à la Game Boy et à la Switch, l’histoire d’une entreprise qui a transformé les façons de jouer en activité durable.",
+    "headlineHighlights": {
+      "red": "Nintendo",
+      "gold": "jeu vidéo"
+    },
+    "keywords": [
+      "Nintendo",
+      "jeu vidéo"
+    ],
+    "searchIntent": "Des cartes hanafuda de Kyoto à la Game Boy et à la Switch, l’histoire d’une entreprise qui a transformé les façons de jouer en activité durable.",
+    "category": "Business",
+    "author": "PRESDA Editorial",
+    "publishedAt": "2026-12-20",
+    "updatedAt": "2026-12-20",
+    "image": {
+      "src": "/articles/nintendo-history-playing-cards-video-games.jpg",
+      "alt": "Illustration assistée par IA de cartes hanafuda et de plusieurs générations de consoles Nintendo",
+      "width": 1280,
+      "height": 720
+    },
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "L’histoire de Nintendo commence avec un objet sans électricité : une carte à jouer. En 1889, Fusajiro Yamauchi fabrique et vend des hanafuda à Kyoto. La distance technologique avec une Switch est immense. La question commerciale reste pourtant proche : qu’est-ce qui donne envie de consacrer du temps au jeu ? [Nintendo : histoire officielle de l’entreprise](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le parcours n’est pas une marche régulière vers des machines toujours plus puissantes. Nintendo change de matériaux, de formats et de publics. Plusieurs de ses innovations les plus marquantes modifient les circonstances du jeu, plutôt que la seule image affichée à l’écran."
+      },
+      {
+        "type": "heading",
+        "text": "Les cartes avant les consoles"
+      },
+      {
+        "type": "table",
+        "sourceMarker": "[[DEC20_EDITORIAL_776]]",
+        "caption": "Des générations aux résultats différents",
+        "headings": [
+          "Console",
+          "Ventes cumulées au 30 septembre 2026"
+        ],
+        "rows": [
+          [
+            "Wii",
+            "101,63 millions"
+          ],
+          [
+            "Wii U",
+            "13,56 millions"
+          ],
+          [
+            "Nintendo Switch",
+            "157,20 millions"
+          ],
+          [
+            "Nintendo Switch 2",
+            "26,35 millions"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "La chronologie officielle distingue les débuts de 1889 de la création de Marufuku en 1947, prédécesseur de l’entreprise actuelle. Présenter toute cette histoire comme celle d’une même personne morale inchangée ferait disparaître une partie des transformations."
+      },
+      {
+        "type": "paragraph",
+        "text": "En 1959, Nintendo vend des cartes à l’effigie de personnages Disney. En 1963, l’entreprise prend le nom de Nintendo Co., Ltd. Ces étapes soulignent deux préoccupations durables : élargir le public et rendre le produit identifiable grâce aux personnages. L’arrivée dans l’électronique ne fait donc pas surgir une entreprise sans passé. [Nintendo : histoire officielle de l’entreprise](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "heading",
+        "text": "Du jouet électronique au monde à l’écran"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les machines TV Game arrivent en 1977, Game & Watch en 1980, puis Donkey Kong dans les salles d’arcade en 1981. La Family Computer est lancée au Japon en 1983 ; Nintendo Entertainment System est son identité à l’étranger. Il ne s’agit pas d’un lancement mondial unique et simultané. [Nintendo : histoire officielle de l’entreprise](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le matériel, les jeux et les personnages entretiennent une relation de plus en plus étroite. La machine propose une expérience ; le logiciel donne des raisons d’y revenir. Cette organisation crée aussi une obligation difficile : une console doit recevoir durablement des jeux intéressants, au-delà de sa démonstration initiale."
+      },
+      {
+        "type": "heading",
+        "text": "La portabilité déplace le jeu"
+      },
+      {
+        "type": "paragraph",
+        "text": "La Game Boy sort en 1989. Son importance tient autant au lieu et au moment où l’on peut jouer qu’aux caractéristiques techniques. Le jeu ne dépend plus nécessairement du téléviseur familial. La portabilité ouvre des usages et modifie le rapport personnel à la machine. [Nintendo : histoire officielle de l’entreprise](https://www.nintendo.co.jp/corporate/en/history/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "La DS, arrivée en 2004, la Wii en 2006 et la Switch en 2017 poursuivent ces expérimentations d’interface. La Switch associe usages portable et télévisuel. Ces différences empêchent de réduire Nintendo à une recette immuable : renouveler le jeu peut consister à changer une commande, un écran ou une habitude."
+      },
+      {
+        "type": "heading",
+        "text": "Les échecs font partie du parcours"
+      },
+      {
+        "type": "paragraph",
+        "text": "Au 30 septembre 2026, Nintendo indique 101,63 millions de Wii vendues sur la durée de vie du produit, contre 13,56 millions de Wii U. Une marque connue n’a pas produit des résultats comparables. L’écart rappelle qu’une réussite ultérieure ne rend pas tous les choix précédents inévitablement judicieux. [Nintendo : ventes cumulées au 30 septembre 2026](https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "À la même date, la Switch originale totalise 157,20 millions d’unités et la Switch 2, lancée en 2025, 26,35 millions. Il s’agit de ventes mondiales consolidées cumulées, pas d’utilisateurs uniques ni de machines actives chaque jour. Conserver la date est indispensable pour lire ce bilan évolutif. [Nintendo : ventes cumulées au 30 septembre 2026](https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le dossier de PRESDA sur [la concurrence entre PlayStation, Xbox et Nintendo](/articles/console-wars-playstation-xbox-nintendo/) replace ces stratégies dans leur marché. Une console, un exemplaire de jeu, un abonnement et une personne ne constituent jamais des unités équivalentes."
+      },
+      {
+        "type": "heading",
+        "text": "La plateforme après le lancement"
+      },
+      {
+        "type": "paragraph",
+        "text": "La présentation financière de novembre 2026 distingue les ventes dites sell-in et les prévisions. Le sell-in désigne les ventes du groupe à des entités extérieures : il ne faut pas l’assimiler automatiquement à chaque achat final d’un consommateur. Le document précise aussi les logiciels fournis avec du matériel. Un exemplaire comptabilisé n’est pas toujours une boîte achetée séparément. [Nintendo : présentation financière de novembre 2026](https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Le catalogue est donc central. Une machine crée un parc installé ; les jeux contribuent à lui donner une valeur durable. Une console insuffisamment soutenue peut rencontrer des difficultés malgré des personnages célèbres. Cette articulation éclaire mieux l’entreprise qu’une simple succession de records."
+      },
+      {
+        "type": "heading",
+        "text": "Une entreprise devenue patrimoine"
+      },
+      {
+        "type": "paragraph",
+        "text": "Films et espaces de loisirs permettent désormais de rencontrer les personnages sans console. L’histoire officielle mentionne le film Super Mario Bros. en 2023 et l’ouverture du musée Nintendo à Uji en 2024. Le musée conserve la place des cartes dans ce récit au lieu d’en faire un passé sans rapport avec l’activité actuelle. [Nintendo : histoire officielle de l’entreprise](https://www.nintendo.co.jp/corporate/en/history/index.html) [Musée Nintendo : expositions et patrimoine de l’entreprise](https://museum.nintendo.com/en/index.html)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Cette continuité n’efface pas les ruptures : cartes et systèmes connectés n’impliquent pas les mêmes risques industriels ou financiers. Ils appartiennent toutefois à une entreprise qui cherche à transformer une manière de jouer en expérience que les gens souhaitent retrouver."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nintendo : histoire officielle de l’entreprise",
+        "url": "https://www.nintendo.co.jp/corporate/en/history/index.html"
+      },
+      {
+        "label": "Nintendo : ventes cumulées au 30 septembre 2026",
+        "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html"
+      },
+      {
+        "label": "Nintendo : présentation financière de novembre 2026",
+        "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf"
+      },
+      {
+        "label": "Musée Nintendo : expositions et patrimoine de l’entreprise",
+        "url": "https://museum.nintendo.com/en/index.html"
+      }
+    ],
+    "faq": [
+      {
+        "question": "Nintendo a-t-elle commencé dans les jeux vidéo ?",
+        "answer": "Non. Ses origines remontent aux cartes hanafuda fabriquées et vendues par Fusajiro Yamauchi à Kyoto en 1889."
+      },
+      {
+        "question": "Quand la première Switch est-elle sortie ?",
+        "answer": "En 2017. La Switch 2 a suivi en 2025."
+      },
+      {
+        "question": "Les ventes de consoles correspondent-elles au nombre de joueurs ?",
+        "answer": "Non. Les unités vendues sur la durée de vie d’un produit ne mesurent ni les personnes uniques ni les utilisateurs actifs."
+      }
+    ],
+    "readingTimeMinutes": 4
   },
   {
     "locale": "ar",

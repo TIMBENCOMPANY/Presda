@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-20",
+  "instruction": "User supplied five images and instructed their use.",
+  "userResponse": "Ai",
+  "interpretation": "All five supplied images are AI-assisted editorial illustrations. The response does not identify a creator or a licence, and no independent rights verification is asserted.",
+  "images": [
+    {
+      "id": "773",
+      "slug": "arabic-language-history-civilizations",
+      "image": "/articles/arabic-language-history-civilizations.jpg",
+      "original": "81b4e5de-980e-4715-9523-fe0b6f408abd/1000101279.png",
+      "originalAttachmentSha256": "5dd46300ac1fba45818a24723dbe7b112fe0a002add5cd9cdd6dda89afec4f4f",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 110204,
+      "sourceSha256": "5dd46300ac1fba45818a24723dbe7b112fe0a002add5cd9cdd6dda89afec4f4f",
+      "sha256": "5dd46300ac1fba45818a24723dbe7b112fe0a002add5cd9cdd6dda89afec4f4f",
+      "words": [
+        728,
+        647,
+        603,
+        656
+      ],
+      "attachmentRoot": "c8325827-0b5d-4ac7-9427-2b878247e641"
+    },
+    {
+      "id": "774",
+      "slug": "basketball-history-peach-baskets-global-game",
+      "image": "/articles/basketball-history-peach-baskets-global-game.jpg",
+      "original": "c2ed398d-ad50-4eab-8fe4-e19fe902c127/1000101265.png",
+      "originalAttachmentSha256": "e757f35c8dcbf3c1c27bd9812a81f39b719f615b14bf4cd3d2146c54c28558e1",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 167181,
+      "sourceSha256": "e757f35c8dcbf3c1c27bd9812a81f39b719f615b14bf4cd3d2146c54c28558e1",
+      "sha256": "e757f35c8dcbf3c1c27bd9812a81f39b719f615b14bf4cd3d2146c54c28558e1",
+      "words": [
+        755,
+        688,
+        599,
+        705
+      ],
+      "attachmentRoot": "c8325827-0b5d-4ac7-9427-2b878247e641"
+    },
+    {
+      "id": "775",
+      "slug": "elena-rybakina-wta-player-year-2026",
+      "image": "/articles/elena-rybakina-wta-player-year-2026.jpg",
+      "original": "5c6f3727-d5a3-49f3-82c8-79d8e94d8c97/1000101264.png",
+      "originalAttachmentSha256": "0d0bf55b8a80492f2e24db5fc395496b434dec3ef4018e2fb85165b8b94f9aa4",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 115775,
+      "sourceSha256": "0d0bf55b8a80492f2e24db5fc395496b434dec3ef4018e2fb85165b8b94f9aa4",
+      "sha256": "0d0bf55b8a80492f2e24db5fc395496b434dec3ef4018e2fb85165b8b94f9aa4",
+      "words": [
+        707,
+        638,
+        520,
+        619
+      ],
+      "attachmentRoot": "c8325827-0b5d-4ac7-9427-2b878247e641"
+    },
+    {
+      "id": "776",
+      "slug": "nintendo-history-playing-cards-video-games",
+      "image": "/articles/nintendo-history-playing-cards-video-games.jpg",
+      "original": "7bf647cf-fd49-4d47-8466-60421fc20b8f/1000101266.png",
+      "originalAttachmentSha256": "375eca94921fcfa66414d759e79dc2aaee253b215b373c0f2c1714aa0df9810d",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 119842,
+      "sourceSha256": "375eca94921fcfa66414d759e79dc2aaee253b215b373c0f2c1714aa0df9810d",
+      "sha256": "375eca94921fcfa66414d759e79dc2aaee253b215b373c0f2c1714aa0df9810d",
+      "words": [
+        802,
+        718,
+        599,
+        706
+      ],
+      "attachmentRoot": "c8325827-0b5d-4ac7-9427-2b878247e641"
+    },
+    {
+      "id": "777",
+      "slug": "dario-amodei-time-person-year-2026",
+      "image": "/articles/dario-amodei-time-person-year-2026.jpg",
+      "original": "c559dc7b-4112-45e7-b762-9826c091677d/1000101267.png",
+      "originalAttachmentSha256": "4055a110849e124bf6d1c67c52d4d4d0bc3eee3823206905b23363535e150908",
+      "edited": false,
+      "sourceDimensions": [
+        1280,
+        720
+      ],
+      "format": "jpeg",
+      "bytes": 107828,
+      "sourceSha256": "4055a110849e124bf6d1c67c52d4d4d0bc3eee3823206905b23363535e150908",
+      "sha256": "4055a110849e124bf6d1c67c52d4d4d0bc3eee3823206905b23363535e150908",
+      "words": [
+        803,
+        720,
+        611,
+        741
+      ],
+      "attachmentRoot": "c8325827-0b5d-4ac7-9427-2b878247e641"
+    }
+  ]
+}

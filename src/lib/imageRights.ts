@@ -103,6 +103,8 @@ const publishedPresdaCredits = new Set([
 
 export function getImageRights(source: string): ImageRights {
   // Supplied AI historical illustrations; no unverified creator or licence is asserted.
+  if (["/articles/arabic-language-history-civilizations.jpg","/articles/basketball-history-peach-baskets-global-game.jpg","/articles/elena-rybakina-wta-player-year-2026.jpg","/articles/nintendo-history-playing-cards-video-games.jpg","/articles/dario-amodei-time-person-year-2026.jpg"].includes(source)) return { creditText: "AI-assisted editorial illustration supplied for PRESDA. Not a documentary photograph." };
+  // Supplied AI historical illustrations; no unverified creator or licence is asserted.
   if (["/articles/lionel-messi-third-consecutive-mls-mvp-2026.jpg","/articles/g20-miami-2026-trump-erdogan-xi-doral-declaration.jpg","/articles/mount-fuji-hoei-eruption-1707-japan-history.jpg","/articles/bangladesh-1971-liberation-war-birth-nation.jpg","/articles/high-risk-prisons-violence-isolation-human-rights.jpg"].includes(source)) return { creditText: "AI-assisted editorial illustration supplied for PRESDA. Not a documentary photograph." };
   // Supplied AI historical illustrations; no unverified creator or licence is asserted.
   if (["/articles/euro-history-europe-single-currency.jpg","/articles/abdel-halim-hafez-voice-legacy-historic-funeral.jpg","/articles/opium-history-empires-wars-medicine.jpg","/articles/same-sex-behavior-animals-scientific-evidence.jpg","/articles/animal-grief-science-loss-animal-kingdom.jpg"].includes(source)) return { creditText: "AI-assisted editorial illustration supplied for PRESDA. Not a documentary photograph." };

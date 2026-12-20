@@ -1,0 +1,178 @@
+{
+  "locale": "fr",
+  "englishPath": "/articles/arabic-language-history-civilizations/",
+  "path": "/fr/articles/arabic-language-history-civilizations/",
+  "kind": "article",
+  "status": "published",
+  "review": {
+    "reviewer": "Codex direct translation and editorial review",
+    "reviewedAt": "2026-12-20",
+    "terminologyChecked": true
+  },
+  "title": "L’arabe : la langue qui a façonné des civilisations",
+  "seoTitle": "L’arabe : histoire, sciences et langue vivante",
+  "seoTitleAbsolute": true,
+  "description": "Des manuscrits médiévaux aux usages contemporains, comment l’arabe a relié poésie, sciences et sociétés sans effacer leur diversité.",
+  "excerpt": "Des manuscrits médiévaux aux usages contemporains, comment l’arabe a relié poésie, sciences et sociétés sans effacer leur diversité.",
+  "headlineHighlights": {
+    "red": "L’arabe",
+    "gold": "civilisations"
+  },
+  "keywords": [
+    "L’arabe",
+    "civilisations"
+  ],
+  "searchIntent": "Des manuscrits médiévaux aux usages contemporains, comment l’arabe a relié poésie, sciences et sociétés sans effacer leur diversité.",
+  "category": "History",
+  "author": "PRESDA Editorial",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "image": {
+    "src": "/articles/arabic-language-history-civilizations.jpg",
+    "alt": "Illustration assistée par IA de lettres arabes, livres, rouleaux et calame",
+    "width": 1280,
+    "height": 720
+  },
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "L’arabe se parle dans une famille, se lit dans un manuscrit scientifique et se récite dans un poème dont le rythme porte le sens. Son influence historique tient à cette diversité des usages. Derrière un immense patrimoine écrit, il y a une langue vivante, transformée par ceux qui l’emploient."
+    },
+    {
+      "type": "paragraph",
+      "text": "Langue sémitique de la famille afroasiatique, l’arabe ne se définit ni par un seul empire ni par l’ancienneté d’un livre. Il a permis à des communautés différentes de traduire, débattre, gouverner et créer. Raconter cette histoire exige de suivre les échanges plutôt que d’attribuer toutes les connaissances exprimées en arabe à un peuple unique. [Aoun, Benmamoun et Choueiri : introduction à la syntaxe arabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Une langue antérieure à l’empire"
+    },
+    {
+      "type": "table",
+      "sourceMarker": "[[DEC20_EDITORIAL_773]]",
+      "caption": "Repères de l’histoire de l’arabe",
+      "headings": [
+        "Étape",
+        "Portée historique"
+      ],
+      "rows": [
+        [
+          "VIIe siècle",
+          "L’expansion islamique élargit l’espace de l’arabe"
+        ],
+        [
+          "Savoirs médiévaux",
+          "Une langue de circulation entre traditions"
+        ],
+        [
+          "18 décembre 1973",
+          "Adoption de la résolution 3190"
+        ],
+        [
+          "2021",
+          "Inscription de la calligraphie au patrimoine immatériel"
+        ]
+      ]
+    },
+    {
+      "type": "paragraph",
+      "text": "L’arabe n’est pas né avec l’islam. Le Coran et la poésie ancienne ont joué un rôle central dans la formation de sa tradition classique. À partir du VIIe siècle, l’expansion islamique lui donne une portée politique et géographique nouvelle. Langue, religion et pouvoir se rencontrent sans pour autant se confondre."
+    },
+    {
+      "type": "paragraph",
+      "text": "L’arabisation n’a été ni immédiate ni uniforme. Apprendre l’arabe n’impliquait pas nécessairement l’abandon de toutes les autres langues ; être musulman ne signifiait pas être arabe. Les liens historiques précis entre arabe classique et parlers vernaculaires restent également discutés par les spécialistes. Une généalogie trop simple masque cette complexité. [Aoun, Benmamoun et Choueiri : introduction à la syntaxe arabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+    },
+    {
+      "type": "heading",
+      "text": "Des manuscrits entre plusieurs mondes"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les savoirs médiévaux en arabe ont dialogué avec des traditions grecques, syriaques, persanes et indiennes, tout en produisant des travaux originaux. Traduire un texte technique obligeait à choisir des mots et à expliquer des concepts. Le commentaire pouvait contester un raisonnement reçu, au lieu de simplement le conserver."
+    },
+    {
+      "type": "paragraph",
+      "text": "La Bibliothèque nationale de médecine américaine décrit la circulation des textes arabes et leur rôle dans l’enseignement médical européen. Ces manuscrits révèlent des échanges entre langues et institutions. Leur valeur historique ne garantit évidemment pas l’efficacité actuelle des traitements qu’ils proposent : transmission du savoir et validation médicale sont deux questions distinctes. [Bibliothèque nationale de médecine : héritages arabes des manuscrits médiévaux](https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le dossier de PRESDA sur [le califat abbasside et les savoirs à Bagdad](/articles/abbasid-caliphate-baghdad-islamic-golden-age/) éclaire cet environnement. La ville fut un carrefour majeur, mais l’histoire intellectuelle de l’arabe ne tient pas dans une seule bibliothèque."
+    },
+    {
+      "type": "heading",
+      "text": "Quand l’écriture devient un art"
+    },
+    {
+      "type": "paragraph",
+      "text": "Les premiers Corans conservés au Metropolitan Museum montrent l’évolution des écritures, des supports et des signes de lecture. Certaines copies anciennes omettaient des marques devenues habituelles ensuite, en comptant sur la connaissance du texte récité. Le livre renseigne ainsi sur les pratiques de lecture autant que sur son contenu. [Metropolitan Museum : premiers manuscrits coraniques](https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries)"
+    },
+    {
+      "type": "paragraph",
+      "text": "La calligraphie s’est développée dans des contextes religieux et profanes. En 2021, une candidature multinationale a permis l’inscription de ses connaissances, savoir-faire et pratiques au patrimoine culturel immatériel de l’UNESCO. Cette reconnaissance concerne un art transmis par des personnes, sans attribuer la propriété de l’écriture à un pays. [UNESCO : décision de 2021 sur la calligraphie arabe](https://ich.unesco.org/en/decisions/16.COM/8.B.35)"
+    },
+    {
+      "type": "heading",
+      "text": "Un registre commun, des voix multiples"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’arabe standard moderne constitue un registre formel partagé dans une grande partie de l’édition, de l’école et de la communication publique. Les variétés quotidiennes ont leurs prononciations, leurs mots et leurs histoires. La notion de diglossie aide à décrire cette coexistence, même si les conversations passent souvent d’un registre à l’autre. [Aoun, Benmamoun et Choueiri : introduction à la syntaxe arabe](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)"
+    },
+    {
+      "type": "paragraph",
+      "text": "Un parler régional n’est pas un arabe défectueux. Inversement, partager un standard écrit ne rend pas toutes les conversations spontanément intelligibles à tous. Scolarisation, migrations, lectures et médias façonnent les compétences de chacun. La langue offre des possibilités concrètes autant qu’un sentiment d’appartenance."
+    },
+    {
+      "type": "heading",
+      "text": "Une présence internationale contemporaine"
+    },
+    {
+      "type": "paragraph",
+      "text": "Le 18 décembre 1973, l’Assemblée générale adopte la résolution 3190 sur l’arabe comme langue officielle et de travail. La Journée de la langue arabe commémore cette date. La présentation anglaise actuelle de l’UNESCO évoque plus de 500 millions d’utilisateurs quotidiens. Il s’agit d’une estimation institutionnelle, pas d’un recensement unique des seules langues maternelles. [ONU : Journée de la langue arabe et résolution 3190](https://www.un.org/en/observances/arabiclanguageday) [UNESCO : Journée mondiale de la langue arabe](https://www.unesco.org/en/world-arabic-language-day)"
+    },
+    {
+      "type": "paragraph",
+      "text": "L’avenir de l’arabe dépend aussi de gestes ordinaires : enseigner, traduire un ouvrage, rendre une information compréhensible, transmettre une chanson. C’est par ces usages, et non par le prestige seul, qu’une langue continue à produire de la culture et à ouvrir l’accès au savoir."
+    }
+  ],
+  "sources": [
+    {
+      "label": "UNESCO : Journée mondiale de la langue arabe",
+      "url": "https://www.unesco.org/en/world-arabic-language-day"
+    },
+    {
+      "label": "Aoun, Benmamoun et Choueiri : introduction à la syntaxe arabe",
+      "url": "https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf"
+    },
+    {
+      "label": "Bibliothèque nationale de médecine : héritages arabes des manuscrits médiévaux",
+      "url": "https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html"
+    },
+    {
+      "label": "Metropolitan Museum : premiers manuscrits coraniques",
+      "url": "https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries"
+    },
+    {
+      "label": "UNESCO : décision de 2021 sur la calligraphie arabe",
+      "url": "https://ich.unesco.org/en/decisions/16.COM/8.B.35"
+    },
+    {
+      "label": "ONU : Journée de la langue arabe et résolution 3190",
+      "url": "https://www.un.org/en/observances/arabiclanguageday"
+    }
+  ],
+  "faq": [
+    {
+      "question": "L’arabe et son écriture sont-ils la même chose ?",
+      "answer": "Non. L’arabe est une langue. Son écriture sert également, avec des adaptations, à noter d’autres langues."
+    },
+    {
+      "question": "L’arabe standard correspond-il exactement aux parlers quotidiens ?",
+      "answer": "Non. Le standard moderne est un registre formel partagé ; les variétés parlées diffèrent selon les régions et les communautés."
+    },
+    {
+      "question": "Pourquoi célébrer l’arabe le 18 décembre ?",
+      "answer": "Cette date rappelle l’adoption de la résolution 3190 par l’Assemblée générale des Nations unies, le 18 décembre 1973."
+    }
+  ],
+  "readingTimeMinutes": 4
+}

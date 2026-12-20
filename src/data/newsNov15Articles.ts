@@ -1,6 +1,451 @@
 import type { Article } from "@/data/articles";
 export const newsNov15Articles: Article[] = [
   {
+    "id": "773",
+    "slug": "arabic-language-history-civilizations",
+    "title": "Arabic: The Language That Shaped Civilizations",
+    "seoTitle": "Arabic: History, Science and a Living Global Language",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How Arabic connected poetry, scholarship and everyday life across centuries, from medieval manuscripts to its modern varieties and United Nations role.",
+    "excerpt": "How Arabic connected poetry, scholarship and everyday life across centuries, from medieval manuscripts to its modern varieties and United Nations role.",
+    "category": "History",
+    "schemaType": "Article",
+    "date": "2026-12-20",
+    "lastUpdated": "2026-12-20",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/arabic-language-history-civilizations.jpg",
+    "coverAlt": "AI-assisted illustration of Arabic lettering, books, scrolls and a calligraphy pen",
+    "headlineHighlights": {
+      "red": "Arabic",
+      "gold": "Shaped Civilizations"
+    },
+    "tags": [
+      "Arabic",
+      "History"
+    ],
+    "content": [
+      "Arabic can be heard in a family conversation, read in a scientific manuscript and recited in a poem whose rhythm matters as much as its meaning. Its historical power lies in those different uses. A language associated with a vast written inheritance is also continually remade by the people who speak it.",
+      "Arabic is a Semitic language within the Afroasiatic family. Its importance cannot be reduced to the age of a manuscript or the size of an empire: it became a medium through which different communities argued, translated, administered, worshipped and created. The history is one of exchange, not a claim that a single people invented everything expressed in Arabic. [Aoun, Benmamoun and Choueiri: The Syntax of Arabic, introductory chapter](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)",
+      "## A language before an empire",
+      "[[DEC20_EDITORIAL_773]]",
+      "Arabic did not begin with the rise of Islam. The Qur’an and the poetry associated with early Arabic became central to the formation of its classical written tradition. From the seventh century, Islamic expansion brought Arabic into a much wider political and geographical setting. That process connected language, religion and state power without making them identical.",
+      "Arabization was neither immediate nor uniform. Learning Arabic did not necessarily mean abandoning every other language, and being Muslim did not mean being ethnically Arab. The distinction helps explain how a language could become an intellectual meeting place across regions with very different histories. Scholars also debate the precise historical relationships between classical Arabic and spoken varieties; a simple family tree can conceal a complicated record. [Aoun, Benmamoun and Choueiri: The Syntax of Arabic, introductory chapter](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)",
+      "## Manuscripts that carried knowledge between worlds",
+      "Medieval Arabic scholarship drew on Greek, Syriac, Persian and Indian traditions while producing new work of its own. Translating a technical text demanded decisions about vocabulary and explanation. Commentary could question an inherited argument rather than merely preserve it. Arabic was a working language for scholars from several religious communities.",
+      "The National Library of Medicine traces how Arabic medical texts and translations helped shape learning in medieval Europe. The manuscripts reveal movement between languages and institutions, not a sealed chain of isolated civilizations. They also require critical reading: the historical importance of a medical work does not make every treatment it recommends effective by modern standards. [National Library of Medicine: medieval manuscripts and Arabic legacies](https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html)",
+      "For more context, read PRESDA’s account of the [Abbasid caliphate and Baghdad’s scholarly world](/articles/abbasid-caliphate-baghdad-islamic-golden-age/). Baghdad mattered as a meeting place, but the wider history cannot be confined to one city or a single famous library.",
+      "## Writing as an art, not just a container",
+      "Arabic script made the written word visually distinctive. The Metropolitan Museum’s early Qur’an manuscripts show changes in scripts, materials and markings. Some early copies omitted signs that later readers would expect, relying partly on familiarity with the recited text. A manuscript is therefore evidence of how people read as well as what they read. [Metropolitan Museum of Art: early Qur’an manuscripts](https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries)",
+      "Calligraphy moved across sacred and secular settings, from books to buildings and objects. In 2021 UNESCO inscribed Arabic calligraphy’s knowledge, skills and practices on its Representative List of intangible heritage through a multinational nomination. The recognition concerns living craft and transmission, not a declaration that one country owns the script. [UNESCO: 2021 decision on Arabic calligraphy](https://ich.unesco.org/en/decisions/16.COM/8.B.35)",
+      "## One written standard, many spoken lives",
+      "Modern Standard Arabic provides a shared formal register for much publishing, education and public communication. Everyday varieties carry their own vocabulary, pronunciation, humour and local histories. Linguists describe this relationship through diglossia, although real conversations often move between registers rather than remaining inside neat boxes. [Aoun, Benmamoun and Choueiri: The Syntax of Arabic, introductory chapter](https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf)",
+      "Regional differences are not evidence that ordinary speakers are using a defective language. Nor does a common written standard guarantee that every spoken variety is equally easy for every listener. Literacy, schooling, migration and media exposure all affect how people navigate the linguistic landscape. Language is a practical resource as well as a powerful symbol of belonging.",
+      "## A modern international language",
+      "On 18 December 1973, the UN General Assembly adopted Resolution 3190 introducing Arabic among its official and working languages. That date is commemorated by Arabic Language Day. UNESCO’s current English overview describes daily use by more than 500 million people; that institutional estimate should not be mistaken for a single census of native speakers. Counts depend on who is included and how language use is defined. [United Nations: Arabic Language Day and Resolution 3190](https://www.un.org/en/observances/arabiclanguageday) [UNESCO: World Arabic Language Day](https://www.unesco.org/en/world-arabic-language-day)",
+      "The enduring story is larger than prestige. A manuscript survives because somebody copied it, a performance reaches listeners because somebody teaches it, and a child gains access to knowledge when material is available in a language they understand. Arabic’s future, like its past, will be made through those acts of use, learning and invention."
+    ],
+    "references": [
+      {
+        "name": "UNESCO: World Arabic Language Day",
+        "url": "https://www.unesco.org/en/world-arabic-language-day"
+      },
+      {
+        "name": "Aoun, Benmamoun and Choueiri: The Syntax of Arabic, introductory chapter",
+        "url": "https://assets.cambridge.org/97805216/50175/excerpt/9780521650175_excerpt.pdf"
+      },
+      {
+        "name": "National Library of Medicine: medieval manuscripts and Arabic legacies",
+        "url": "https://www.nlm.nih.gov/hmd/topics/medieval/index_alla.html"
+      },
+      {
+        "name": "Metropolitan Museum of Art: early Qur’an manuscripts",
+        "url": "https://www.metmuseum.org/essays/early-qurans-8thearly-13th-centuries"
+      },
+      {
+        "name": "UNESCO: 2021 decision on Arabic calligraphy",
+        "url": "https://ich.unesco.org/en/decisions/16.COM/8.B.35"
+      },
+      {
+        "name": "United Nations: Arabic Language Day and Resolution 3190",
+        "url": "https://www.un.org/en/observances/arabiclanguageday"
+      }
+    ],
+    "relatedSlugs": [
+      "abbasid-caliphate-baghdad-islamic-golden-age",
+      "oud-musical-heritage-unesco-craftsmanship"
+    ],
+    "faq": [
+      {
+        "question": "Is Arabic the same as Arabic script?",
+        "answer": "No. Arabic is a language; its script is also used, with adaptations, to write other languages. Sharing a script does not make those languages Arabic."
+      },
+      {
+        "question": "Are standard Arabic and spoken varieties identical?",
+        "answer": "No. Modern Standard Arabic is a shared formal register, while everyday varieties differ across regions and communities. Speakers often move between registers."
+      },
+      {
+        "question": "Why is Arabic Language Day on December 18?",
+        "answer": "It marks the General Assembly’s adoption of Resolution 3190 on December 18, 1973, concerning Arabic as an official and working language."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "774",
+    "slug": "basketball-history-peach-baskets-global-game",
+    "title": "Basketball: From a Peach Basket to a Global Phenomenon",
+    "seoTitle": "Basketball’s History: From Peach Baskets to a Global Game",
+    "seoTitleAbsolute": true,
+    "metaDescription": "How James Naismith’s winter experiment became a worldwide sport through schools, women’s teams, professional leagues and the Olympic Games.",
+    "excerpt": "How James Naismith’s winter experiment became a worldwide sport through schools, women’s teams, professional leagues and the Olympic Games.",
+    "category": "Sport",
+    "schemaType": "Article",
+    "date": "2026-12-20",
+    "lastUpdated": "2026-12-20",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/basketball-history-peach-baskets-global-game.jpg",
+    "coverAlt": "AI-assisted reconstruction of early basketball players with an instructor and peach-basket goals",
+    "headlineHighlights": {
+      "red": "Basketball",
+      "gold": "Global Phenomenon"
+    },
+    "tags": [
+      "Basketball",
+      "Sport"
+    ],
+    "content": [
+      "A ball, an elevated target and a small area of floor can be enough to start a basketball game. That simplicity helps explain its reach. Yet the sport familiar today, with dribbling, fast breaks and televised championships, was not delivered fully formed by its inventor. It emerged through generations of changes in rules, institutions and opportunity.",
+      "The starting point is unusually well documented: James Naismith devised basketball in Springfield, Massachusetts, in 1891. He was trying to solve an educational problem, finding an indoor activity for students during the New England winter, rather than designing a global entertainment industry. Springfield College preserves the account of that experiment. [Springfield College: where basketball was invented](https://springfield.edu/about/birthplace-of-basketball)",
+      "## A winter problem and two raised targets",
+      "[[DEC20_EDITORIAL_774]]",
+      "Working at the institution then known as the International YMCA Training School, Naismith responded to a challenge from physical education superintendent Luther Gulick. The game needed to hold students’ attention indoors. Peach baskets supplied the targets, and a soccer ball supplied the first ball. The balcony established a ten-foot height that remains familiar in the modern game.",
+      "Naismith’s original thirteen rules reveal how much basketball has changed. Players could pass and throw, but running while holding the ball was prohibited; the modern dribble was not the starting idea. The elevated target encouraged a different action from carrying a ball across a line. Retrieving it from a closed basket also made the early game less continuous than today’s version. [Springfield College: where basketball was invented](https://springfield.edu/about/birthplace-of-basketball)",
+      "The YMCA connection mattered to the spread of the game, but the names can mislead. Springfield College explains that it was an independent educational institution, despite its historical names and close collaboration with the YMCA movement. Networks of teachers and students helped carry a portable set of rules beyond the original gym.",
+      "## Women were there near the beginning",
+      "The history is incomplete if women enter only when a professional league appears. Senda Berenson introduced basketball at Smith College, adapting the game within the assumptions about women’s physical education of her period. On March 22, 1893, Smith students played an early women’s collegiate contest between class teams. Its modified rules were different from the men’s game. [Smith College Libraries: the origin of basketball at Smith](https://new.libraries.smith.edu/news/origin-basketball-smith)",
+      "Those differences expose both possibility and restriction. A new sport gave women space for competition, while educators still limited what they believed female bodies should do. Women’s basketball therefore developed through participation and argument about access, not as a late copy of a finished men’s sport.",
+      "## Professional leagues made another kind of stage",
+      "The Basketball Association of America began in 1946 and merged with the National Basketball League in 1949 to form the modern NBA. Arenas, schedules and paying audiences turned the game into a recurring commercial spectacle. Professionalization did not replace school, neighbourhood or international basketball; it added a highly visible layer. [NBA: history of the league](https://careers.nba.com/history/)",
+      "The WNBA was approved in 1996 and began play in 1997. Its arrival created a durable professional platform in the United States, but it did not mark the invention of elite women’s basketball. The distinction matters when evaluating a league’s growth against the much longer history of women playing and organizing the sport. [WNBA: league history](https://www.wnba.com/history)",
+      "PRESDA’s profile of [Michael Jordan’s sporting and business career](/articles/michael-jordan-nba-nascar-23xi-racing-owner/) explores how an individual player can become a commercial institution. Basketball’s wider development also depends on coaches, community courts and athletes who never become household names.",
+      "## The Olympic game was always international",
+      "Men’s basketball became an Olympic medal sport in Berlin in 1936; women’s competition followed in Montreal in 1976. The gap between those dates is a reminder that access to the same stage was not granted at the same time. The 1992 US men’s Dream Team made NBA stars central to Olympic broadcasting, but international basketball already had its own institutions and competitive traditions. [IOC: basketball’s Olympic history](https://www.olympics.com/ioc/international-basketball-federation)",
+      "Different settings still shape different versions of the game. A professional league and an Olympic tournament do not use an identical competitive framework. The recognizable core survives these variations: possession changes, teammates create space, and every attack must solve the problem of reaching a defended target.",
+      "## What global reach really means",
+      "FIBA reports more than 610 million players worldwide. That is the federation’s participation estimate, not a count of registered professionals or a census of every court. Its scale nevertheless explains why basketball cannot be understood solely through the NBA. A school tournament, a women’s league and an informal game all belong to its social geography. [FIBA: World Basketball Day and global participation](https://about.fiba.basketball/en/organization/world-basketball-day)",
+      "The peach basket is a memorable object, but the more consequential invention was a game people could learn, adapt and share. Its history connects a practical classroom solution with arguments about inclusion, the economics of entertainment and the pleasure of playing together."
+    ],
+    "references": [
+      {
+        "name": "Springfield College: where basketball was invented",
+        "url": "https://springfield.edu/about/birthplace-of-basketball"
+      },
+      {
+        "name": "Smith College Libraries: the origin of basketball at Smith",
+        "url": "https://new.libraries.smith.edu/news/origin-basketball-smith"
+      },
+      {
+        "name": "NBA: history of the league",
+        "url": "https://careers.nba.com/history/"
+      },
+      {
+        "name": "WNBA: league history",
+        "url": "https://www.wnba.com/history"
+      },
+      {
+        "name": "IOC: basketball’s Olympic history",
+        "url": "https://www.olympics.com/ioc/international-basketball-federation"
+      },
+      {
+        "name": "FIBA: World Basketball Day and global participation",
+        "url": "https://about.fiba.basketball/en/organization/world-basketball-day"
+      }
+    ],
+    "relatedSlugs": [
+      "michael-jordan-nba-nascar-23xi-racing-owner"
+    ],
+    "faq": [
+      {
+        "question": "Who invented basketball?",
+        "answer": "James Naismith devised it in Springfield, Massachusetts, in 1891 while working in physical education."
+      },
+      {
+        "question": "Was the first game like modern basketball?",
+        "answer": "No. It used peach baskets and a soccer ball, and the original thirteen rules did not begin with the modern dribbling game."
+      },
+      {
+        "question": "When did women’s basketball become an Olympic medal event?",
+        "answer": "The women’s tournament began at Montreal in 1976. The men’s medal tournament had begun at Berlin in 1936."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "775",
+    "slug": "elena-rybakina-wta-player-year-2026",
+    "title": "Elena Rybakina Crowned WTA Player of the Year 2026",
+    "seoTitle": "Elena Rybakina Wins WTA Player of the Year 2026",
+    "seoTitleAbsolute": true,
+    "metaDescription": "The WTA confirmed Rybakina’s first Player of the Year award after two major titles, a 54–14 season and a first year-end No. 1 finish.",
+    "excerpt": "The WTA confirmed Rybakina’s first Player of the Year award after two major titles, a 54–14 season and a first year-end No. 1 finish.",
+    "category": "Sport",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-20",
+    "lastUpdated": "2026-12-20",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/elena-rybakina-wta-player-year-2026.jpg",
+    "coverAlt": "AI-assisted illustration of Elena Rybakina on a tennis court with Kazakhstan’s flag",
+    "headlineHighlights": {
+      "red": "Elena Rybakina",
+      "gold": "Player of the Year"
+    },
+    "tags": [
+      "Elena Rybakina",
+      "Sport"
+    ],
+    "content": [
+      "Elena Rybakina’s 2026 season ended with three different kinds of recognition: major championships, the top ranking and a vote of confidence from the international tennis media. On December 14, the WTA confirmed her first Player of the Year award. The result is official, rather than a projection based on an impressive run of form. [WTA: official 2026 player awards announcement, December 14](https://www.wtatennis.com/news/4623261)",
+      "The award belongs in the context of a season, not just a ceremony. Rybakina won the Australian Open and US Open, finished as year-end world No. 1 and assembled results strong enough to make her the clear choice of the voting media. Those achievements measure different things, and understanding their relationship explains the significance of the announcement.",
+      "## What the WTA actually announced",
+      "[[DEC20_EDITORIAL_775]]",
+      "Rybakina received more than 70% of the international media vote. The WTA’s awards announcement does not provide an exact percentage for her, so a more precise figure would be misleading. This was a media selection, not a public fan poll. The distinction separates a formally awarded honour from the popularity contests that often accompany a season’s conclusion. [WTA: official 2026 player awards announcement, December 14](https://www.wtatennis.com/news/4623261)",
+      "Her official record was 54 wins and 14 losses, with four titles from six finals. The WTA also identified her as the season’s prize-money leader, earning more than $11 million. Prize money is tournament income, not total earnings including sponsorships, and it does not by itself measure consistency. The broader record matters because it places the biggest victories inside a full competitive year. [WTA: official 2026 player awards announcement, December 14](https://www.wtatennis.com/news/4623261)",
+      "## Two major finals against the same rival",
+      "In Melbourne, Rybakina defeated Aryna Sabalenka 6–4, 4–6, 6–4 to win the Australian Open. The tournament’s own account describes a deciding-set recovery, rather than a straightforward procession. The result brought a second career major after Wimbledon in 2022 and reversed the outcome of their 2023 Australian Open final. [Australian Open: Rybakina wins the 2026 final](https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title)",
+      "At the US Open, she again beat Sabalenka, this time 6–4, 5–7, 6–2. That gave her a second major in the same season and a third overall. Two finals against the same opponent provide a useful thread through the year, but they are not evidence that their rivalry is permanently settled. Each result belongs to a particular tournament, surface and moment. [US Open: Rybakina defeats Sabalenka in the 2026 final](https://www.usopen.org/en_US/news/articles/2026-09-12/rybakina_defeats_two-time_defending_champion_sabalenka_to_win_2026_us_open.html)",
+      "## A season beyond the biggest trophies",
+      "The WTA’s nominees dossier records titles in Stuttgart and Ningbo alongside the two majors, plus runner-up finishes in Indian Wells and Toronto. It also credits Rybakina with 438 aces and 41 hard-court wins during the season. Her serve was a measurable advantage, but an ace total does not describe every part of a player’s game or guarantee success on any given day. [WTA: 2026 award nominees and season statistics](https://www.wtatennis.com/news/4611490/the-nominees-for-the-2026-wta-player-awards)",
+      "Winning on clay as well as hard courts makes the campaign more than a sequence of two peaks. Reaching six finals also means that the story includes losses. A useful season review explains both the breadth of the results and the distinction between arriving at a final and winning it, rather than presenting an athlete as invulnerable.",
+      "## Why the ranking matters for Kazakhstan",
+      "After her US Open victory, Rybakina reached No. 1 for the first time. The WTA identifies her as the first player representing Kazakhstan to top either senior singles or doubles, and she held the year-end singles position. That is a ranking milestone for the country she represents, distinct from the subsequent media award. [WTA: official 2026 player awards announcement, December 14](https://www.wtatennis.com/news/4623261)",
+      "Wimbledon in 2022 had already established a major breakthrough: she became the first player representing Kazakhstan to win a Grand Slam singles title. The 2026 campaign extends that record, rather than beginning her elite career from nothing. A national milestone can inspire participation without proving that any one development system explains every element of an athlete’s success. [WTA: Rybakina’s 2022 Wimbledon championship](https://www.wtatennis.com/news/2672634/rybakina-claims-historic-wimbledon-title-with-comeback-win-over-jabeur)",
+      "## An award, not a promise about next season",
+      "Player of the Year, year-end No. 1 and Grand Slam champion are separate designations. One is a vote, one reflects the ranking system, and the others are tournament results. Their convergence makes Rybakina’s season distinctive; none guarantees what will happen in 2027.",
+      "The most convincing account of her year therefore rests on the documented matches and sustained results. For another view of how individual excellence sits inside a sport’s institutions, read PRESDA’s [history of basketball’s growth into a global game](/articles/basketball-history-peach-baskets-global-game/). Recognition records achievement, while the next contest always starts with an undecided score."
+    ],
+    "references": [
+      {
+        "name": "WTA: official 2026 player awards announcement, December 14",
+        "url": "https://www.wtatennis.com/news/4623261"
+      },
+      {
+        "name": "WTA: 2026 award nominees and season statistics",
+        "url": "https://www.wtatennis.com/news/4611490/the-nominees-for-the-2026-wta-player-awards"
+      },
+      {
+        "name": "Australian Open: Rybakina wins the 2026 final",
+        "url": "https://ausopen.com/articles/news/resilient-rybakina-beats-sabalenka-ao-2026-title"
+      },
+      {
+        "name": "US Open: Rybakina defeats Sabalenka in the 2026 final",
+        "url": "https://www.usopen.org/en_US/news/articles/2026-09-12/rybakina_defeats_two-time_defending_champion_sabalenka_to_win_2026_us_open.html"
+      },
+      {
+        "name": "WTA: Rybakina’s 2022 Wimbledon championship",
+        "url": "https://www.wtatennis.com/news/2672634/rybakina-claims-historic-wimbledon-title-with-comeback-win-over-jabeur"
+      }
+    ],
+    "relatedSlugs": [
+      "basketball-history-peach-baskets-global-game"
+    ],
+    "faq": [
+      {
+        "question": "Is Rybakina’s 2026 WTA award officially confirmed?",
+        "answer": "Yes. The WTA announced her first Player of the Year award on December 14, 2026."
+      },
+      {
+        "question": "Who voted for the award?",
+        "answer": "International media members selected the winners. The WTA said Rybakina received more than 70% of that vote."
+      },
+      {
+        "question": "Which majors did she win in 2026?",
+        "answer": "The Australian Open and US Open. With Wimbledon 2022, those titles brought her career Grand Slam singles total to three."
+      }
+    ],
+    "readingTime": "4 min read"
+  },
+  {
+    "id": "776",
+    "slug": "nintendo-history-playing-cards-video-games",
+    "title": "Nintendo: From Playing Cards to a Video Game Empire",
+    "seoTitle": "Nintendo’s History: From Playing Cards to Video Games",
+    "seoTitleAbsolute": true,
+    "metaDescription": "From Kyoto’s hanafuda cards to Game Boy and Switch, Nintendo’s history shows how changing ways to play became a durable entertainment business.",
+    "excerpt": "From Kyoto’s hanafuda cards to Game Boy and Switch, Nintendo’s history shows how changing ways to play became a durable entertainment business.",
+    "category": "Business",
+    "schemaType": "Article",
+    "date": "2026-12-20",
+    "lastUpdated": "2026-12-20",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/nintendo-history-playing-cards-video-games.jpg",
+    "coverAlt": "AI-assisted illustration of hanafuda cards and several generations of Nintendo consoles",
+    "headlineHighlights": {
+      "red": "Nintendo",
+      "gold": "Video Game Empire"
+    },
+    "tags": [
+      "Nintendo",
+      "Business"
+    ],
+    "content": [
+      "Nintendo’s history begins with an object that needs no electricity: a playing card. In 1889, Fusajiro Yamauchi began making and selling hanafuda in Kyoto. The distance between those cards and a modern Switch is enormous technologically. Commercially, however, both ask a related question: what will persuade people to spend time playing? [Nintendo: official company history](https://www.nintendo.co.jp/corporate/en/history/index.html)",
+      "The company’s development was not a straight march toward ever more powerful machines. It moved between materials, formats and audiences, building products whose appeal depended on how people used them. Its strongest inventions often changed the circumstances of play, not simply the image on a screen.",
+      "## The card business came first",
+      "[[DEC20_EDITORIAL_776]]",
+      "Hanafuda established Nintendo’s beginnings long before video games existed. The official corporate chronology also distinguishes those origins from the establishment of Marufuku in 1947, a predecessor of the present company. Treating every stage as an unchanged legal entity would flatten an important part of the history.",
+      "By 1959 Nintendo was selling Disney character cards. In 1963 it adopted the name Nintendo Co., Ltd. Those details point to two lasting concerns: reaching wider audiences and using recognizable characters to make a product attractive. The later entertainment company did not appear from nowhere when it entered electronics. [Nintendo: official company history](https://www.nintendo.co.jp/corporate/en/history/index.html)",
+      "## From an electronic toy to a world on screen",
+      "Nintendo’s home TV Game machines arrived in 1977, Game & Watch in 1980 and the Donkey Kong arcade game in 1981. The Family Computer followed in Japan in 1983; the Nintendo Entertainment System name belongs to its overseas identity. These were different products and markets, not a single simultaneous worldwide launch. [Nintendo: official company history](https://www.nintendo.co.jp/corporate/en/history/index.html)",
+      "The business significance was an increasingly close relationship between the machine, the game and the character. Hardware could provide a distinctive experience, while software gave people reasons to return. It also created a difficult obligation: a successful device needed a continuing supply of worthwhile games, not just an impressive demonstration.",
+      "## Portability changed where games belonged",
+      "The Game Boy launched in 1989. Its importance is easier to understand as a change in the setting of play than as a contest over specifications. A game no longer had to depend on access to the household television. Portability could create additional moments to play and a different relationship between the player and the device. [Nintendo: official company history](https://www.nintendo.co.jp/corporate/en/history/index.html)",
+      "Later experiments kept changing the interface. Nintendo DS arrived in 2004, Wii in 2006 and Nintendo Switch in 2017, combining handheld and television modes. Their differences show why Nintendo’s identity is poorly explained by one supposedly permanent formula. Reinvention could mean a new control method, a new screen arrangement or a new place in everyday life.",
+      "## The failures belong in the story too",
+      "Nintendo’s own lifetime figures, dated September 30, 2026, report 101.63 million Wii systems and 13.56 million Wii U systems. A familiar brand did not make their commercial outcomes similar. That contrast is a warning against reading a history backward as though every decision had been destined to succeed. [Nintendo: lifetime hardware and software sales, September 30, 2026](https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html)",
+      "The original Switch stood at 157.20 million hardware units on the same date, while Switch 2, launched in 2025, stood at 26.35 million. These are worldwide consolidated lifetime unit sales reported by Nintendo, not unique-player totals or an estimate of machines in active daily use. The snapshot date matters because a continuing platform’s total changes. [Nintendo: lifetime hardware and software sales, September 30, 2026](https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html)",
+      "PRESDA’s account of the [competition between PlayStation, Xbox and Nintendo](/articles/console-wars-playstation-xbox-nintendo/) places those choices in a wider industry. Comparisons still require care: a console, a software copy, a subscription and a person are not interchangeable units.",
+      "## A platform business beyond the launch",
+      "Nintendo’s November 2026 financial presentation separates sell-in from forecasts. Sell-in includes sales by the Nintendo group to outside entities; it should not casually be described as every purchase by a final customer. The document also identifies software bundled with hardware, a reminder that a game’s unit total is not always the number of separately purchased boxes. [Nintendo: November 2026 financial results presentation](https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf)",
+      "This makes software libraries central to the business model. A device creates an installed base, but continuing games help make that base commercially valuable. Conversely, a machine with weak support can struggle even when the company owns famous characters. The relationship between creative work and hardware cycles is more revealing than a list of isolated bestsellers.",
+      "## A history now presented as heritage",
+      "Nintendo’s expansion into film and themed entertainment added ways to encounter its characters away from a console. Its official history records The Super Mario Bros. Movie in 2023 and the opening of the Nintendo Museum in Uji in 2024. The museum presents an entertainment history that includes the card-making past rather than treating it as an embarrassing prelude. [Nintendo: official company history](https://www.nintendo.co.jp/corporate/en/history/index.html) [Nintendo Museum: exhibition and company heritage](https://museum.nintendo.com/en/index.html)",
+      "That continuity should not hide the changes. A hanafuda pack and a connected game system involve different manufacturing, distribution and financial risks. What connects them is a business built around repeatable pleasure, recognizable design and the possibility that a new way to play can create its own audience."
+    ],
+    "references": [
+      {
+        "name": "Nintendo: official company history",
+        "url": "https://www.nintendo.co.jp/corporate/en/history/index.html"
+      },
+      {
+        "name": "Nintendo: lifetime hardware and software sales, September 30, 2026",
+        "url": "https://www.nintendo.co.jp/ir/en/finance/hard_soft/index.html"
+      },
+      {
+        "name": "Nintendo: November 2026 financial results presentation",
+        "url": "https://www.nintendo.co.jp/ir/pdf/2026/261105_3e.pdf"
+      },
+      {
+        "name": "Nintendo Museum: exhibition and company heritage",
+        "url": "https://museum.nintendo.com/en/index.html"
+      }
+    ],
+    "relatedSlugs": [
+      "console-wars-playstation-xbox-nintendo"
+    ],
+    "faq": [
+      {
+        "question": "Did Nintendo begin as a video game company?",
+        "answer": "No. Its origins date to Fusajiro Yamauchi’s hanafuda playing-card business in Kyoto in 1889."
+      },
+      {
+        "question": "When did the first Switch arrive?",
+        "answer": "Nintendo launched the original Switch in 2017. Switch 2 followed in 2025."
+      },
+      {
+        "question": "Are hardware sales the same as player counts?",
+        "answer": "No. Lifetime hardware units are not unique people, active users or a measure of daily use. Sales figures must retain their reporting date and definition."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
+    "id": "777",
+    "slug": "dario-amodei-time-person-year-2026",
+    "title": "Dario Amodei: TIME’s Person of the Year 2026",
+    "seoTitle": "Dario Amodei Is TIME’s Person of the Year 2026",
+    "seoTitleAbsolute": true,
+    "metaDescription": "TIME confirmed its selection on December 10. What the choice means, how Anthropic is governed and why AI safety claims still need scrutiny.",
+    "excerpt": "TIME confirmed its selection on December 10. What the choice means, how Anthropic is governed and why AI safety claims still need scrutiny.",
+    "category": "AI",
+    "schemaType": "NewsArticle",
+    "date": "2026-12-20",
+    "lastUpdated": "2026-12-20",
+    "author": "PRESDA Editorial",
+    "status": "published",
+    "heroPreserveAspect": true,
+    "coverImage": "/articles/dario-amodei-time-person-year-2026.jpg",
+    "coverAlt": "AI-assisted editorial portrait of Dario Amodei in an imagined Anthropic office",
+    "headlineHighlights": {
+      "red": "Dario Amodei",
+      "gold": "Person of the Year"
+    },
+    "tags": [
+      "Dario Amodei",
+      "AI"
+    ],
+    "content": [
+      "TIME named Anthropic co-founder and chief executive Dario Amodei its 2026 Person of the Year on December 10. The publisher’s own announcement confirms the selection and its date. That matters because a prediction market, a shortlist and an editor’s final choice are different kinds of evidence. Here, the final choice is on the record. [TIME: official Person of the Year announcement, December 10, 2026](https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html)",
+      "The selection places one executive at the centre of a larger argument about artificial intelligence: who builds it, who benefits and who decides which risks are acceptable. It is also easy to misunderstand. TIME describes Person of the Year as recognition of influence, for better or worse, rather than an award certifying a person’s virtue or a company’s technology.",
+      "## What TIME chose, and when",
+      "[[DEC20_EDITORIAL_777]]",
+      "TIME’s statement identifies Amodei as the figure through whom it is examining an AI-driven year. The date of the announcement is December 10, not the date printed on the magazine. The issue is dated December 28, with newsstand availability announced for December 18. Keeping those dates separate prevents an editorial convention from becoming a false news timeline. [TIME: official Person of the Year announcement, December 10, 2026](https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html)",
+      "The cover choice is a journalistic judgment. It does not establish that one person invented AI or acted alone. A chief executive operates inside a network of researchers, engineers, investors, infrastructure providers, customers and public authorities. A useful profile follows those relationships rather than turning a complex field into a lone-genius story.",
+      "## The company behind the public figure",
+      "Anthropic’s filed certificate records its original incorporation on January 26, 2021, and identifies it as a Delaware public benefit corporation. Its stated public benefit is the responsible development and maintenance of advanced AI for humanity’s long-term benefit. The document supplies a legal purpose, not independent evidence that every corporate decision fulfils it. [Anthropic: certificate of incorporation filed with the SEC](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm)",
+      "Anthropic describes research and products as connected activities, with Claude among the tools through which it brings that work to users. Its company page names both Dario and Daniela Amodei in its governance structure. The public prominence of the chief executive should not erase co-founders, colleagues or the organizational work needed to turn research into a service. [Anthropic: company purpose and governance](https://www.anthropic.com/company)",
+      "## A public benefit corporation is still a company",
+      "A public benefit corporation is not automatically a charity or a nonprofit. Its legal design gives the public-benefit purpose a place alongside the interests involved in running a business. Anthropic’s stated governance includes a board and a Long-Term Benefit Trust. Readers should distinguish that institutional design from a guarantee of good outcomes. [Anthropic: company purpose and governance](https://www.anthropic.com/company) [Anthropic: certificate of incorporation filed with the SEC](https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm)",
+      "The relevant questions are practical. What can outsiders inspect? Who can challenge a decision? How are product incentives reconciled with the stated mission? A mission statement makes those questions possible; it does not answer them. Nor does a magazine cover settle them on the public’s behalf.",
+      "## What Constitutional AI actually proposes",
+      "Anthropic’s December 2022 Constitutional AI paper describes training guided by an explicit set of principles, with model-generated critiques and feedback used in the process. At a high level, the ambition is to make an assistant’s behaviour less dependent on a vast collection of individually labelled examples of harmful responses. It is a training approach, not a constitution enacted by a government. [Anthropic: Constitutional AI research, December 2022](https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback)",
+      "The word “constitutional” can suggest a stronger safeguard than the evidence supports. Written principles do not remove the need to test how a deployed system behaves. They also raise choices about whose values are encoded, how conflicts are handled and what users can learn about the process. The research should be evaluated through its methods and limitations, not its reassuring title.",
+      "## Capability and trust are different questions",
+      "NIST’s AI Risk Management Framework treats trustworthiness as a matter for organizations to assess and manage across a system’s lifecycle. That perspective is useful when reading claims from any model developer. A capable demonstration is not, by itself, evidence of reliability in every setting, and an announced safeguard is not the same as an independently established result. [NIST: Artificial Intelligence Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)",
+      "For readers encountering AI in school, work or public services, the distinction is immediate. Useful outputs still require an appropriate level of verification, responsibility and recourse when something goes wrong. Predictions about future capabilities should remain predictions, rather than being promoted into facts by the fame of the speaker.",
+      "## A portrait of influence, not the final verdict",
+      "Amodei’s selection records how consequential AI leadership has become to TIME’s account of 2026. It does not close the debate about concentrated technological power. The strongest reading of the choice is an invitation to examine that power through institutions, evidence and decisions that affect people beyond the industry.",
+      "Language is part of that story too: tools that communicate fluently inherit questions about access, representation and knowledge. PRESDA’s [history of Arabic as a language of exchange](/articles/arabic-language-history-civilizations/) offers a longer perspective on why the means of producing and sharing knowledge matter. A cover captures a moment; accountability has to continue after publication."
+    ],
+    "references": [
+      {
+        "name": "TIME: official Person of the Year announcement, December 10, 2026",
+        "url": "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+      },
+      {
+        "name": "Anthropic: company purpose and governance",
+        "url": "https://www.anthropic.com/company"
+      },
+      {
+        "name": "Anthropic: certificate of incorporation filed with the SEC",
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/exhibit31-sx1a1.htm"
+      },
+      {
+        "name": "Anthropic: Constitutional AI research, December 2022",
+        "url": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+      },
+      {
+        "name": "NIST: Artificial Intelligence Risk Management Framework",
+        "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+      }
+    ],
+    "relatedSlugs": [
+      "arabic-language-history-civilizations"
+    ],
+    "faq": [
+      {
+        "question": "Is TIME’s 2026 selection officially confirmed?",
+        "answer": "Yes. TIME’s own press release announced Dario Amodei as Person of the Year on December 10, 2026."
+      },
+      {
+        "question": "Does Person of the Year mean endorsement?",
+        "answer": "No. TIME describes it as recognition of influence, for better or worse, rather than an award or certificate of merit."
+      },
+      {
+        "question": "Is Anthropic a nonprofit?",
+        "answer": "No. It is a public benefit corporation. That legal form is distinct from a nonprofit and does not independently prove that its products are safe."
+      }
+    ],
+    "readingTime": "5 min read"
+  },
+  {
     "id": "768",
     "slug": "lionel-messi-third-consecutive-mls-mvp-2026",
     "title": "Lionel Messi wins his third straight MLS MVP award in 2026",
@@ -15113,7 +15558,10 @@ export const newsNov15Articles: Article[] = [
       "The lasting meaning of 650 is therefore not that kindness can be ranked perfectly. It is that hundreds of individual requests became real experiences through a long partnership. Preserving the date, the children’s dignity and the role of the wider wish community allows the achievement to remain both remarkable and credible."
     ],
     "references": [
-      {"name":"Guinness record entry","url":"https://www.guinnessworldrecords.com/world-records/708846-most-wishes-granted-through-the-make-a-wish-foundation"},
+      {
+        "name": "Guinness record entry",
+        "url": "https://www.guinnessworldrecords.com/world-records/708846-most-wishes-granted-through-the-make-a-wish-foundation"
+      },
       {
         "name": "Guinness World Records, September 20, 2022: 650 wishes",
         "url": "https://www.guinnessworldrecords.com/news/2022/9/john-cena-breaks-make-a-wish-record-after-granting-hundreds-of-wishes-716899"
@@ -19192,7 +19640,10 @@ export const newsNov15Articles: Article[] = [
       "Read more about the shopping tradition in our [history of Black Friday](/articles/black-friday-shopping-history-discounts-2026/). For the history of balloons designed to carry people, see our [account of the first free human flight over Paris](/articles/first-free-human-balloon-flight-paris-1783/)."
     ],
     "references": [
-      {"name":"The Weather Channel, photographs from November 28","url":"https://weather.com/2026/11/28/news/weather/photos-balloons-fill-the-sky-as-macys-100th-thanksgiving-parade-returns-after"},
+      {
+        "name": "The Weather Channel, photographs from November 28",
+        "url": "https://weather.com/2026/11/28/news/weather/photos-balloons-fill-the-sky-as-macys-100th-thanksgiving-parade-returns-after"
+      },
       {
         "name": "NBC New York, November 25, 2026: Macy’s statement moving the parade to Saturday",
         "url": "https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/"
@@ -26998,7 +27449,10 @@ export const newsNov15Articles: Article[] = [
       "Energy provides one test of implementation. The presidents proposed increasing supplies of refined products without specifying volumes or delivery dates. A future change in exports would need separate evidence linking it to this pledge."
     ],
     "references": [
-      {"name":"November 19 joint declaration","url":"https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html"},
+      {
+        "name": "November 19 joint declaration",
+        "url": "https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202611/t20261119_12063224.html"
+      },
       {
         "name": "AP: live reporting of the November 19 three-way meeting",
         "url": "https://apnews.com/article/3d0f8ed366d6084e1cfe12a4d8020c55"
@@ -27115,7 +27569,10 @@ export const newsNov15Articles: Article[] = [
       "For now, the central event is substantial enough: GTA VI has reached players after a gap of more than 13 years between numbered releases. Leonida is no longer only a place presented in promotional footage. The longer judgment, on the game’s quality and its lasting cultural influence, will be formed through play rather than anticipation."
     ],
     "references": [
-      {"name":"Take-Two, November 20 sales estimate","url":"https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"},
+      {
+        "name": "Take-Two, November 20 sales estimate",
+        "url": "https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records"
+      },
       {
         "name": "Rockstar Games: official GTA VI site and release date",
         "url": "https://www.rockstargames.com/VI"
