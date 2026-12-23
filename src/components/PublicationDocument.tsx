@@ -71,6 +71,7 @@ export function PublicationDocument({ children, locale = "en" }: Readonly<{ chil
     <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"} className={`${orbitron.variable} ${inter.variable} ${articleDisplay.variable}`}>
       {/* eslint-disable-next-line @next/next/no-head-element */}
       <head>
+        <meta name="linkatomic-verify-code" content="0d1a61d86f17ff81d169e4f634bf8f8c" />
         {adSense.clientId && <meta name="google-adsense-account" content={adSense.clientId} />}
         {locale === "ar" && <style data-arabic-critical-font dangerouslySetInnerHTML={{ __html: arabicCriticalFontCss }} />}
       </head>
