@@ -2596,6 +2596,21 @@
   },
   {
     "locale": "ar",
+    "englishPath": "/articles/clint-eastwood-dies-at-96-hollywood-era/",
+    "path": "/ar/articles/clint-eastwood-dies-at-96-hollywood-era/"
+  },
+  {
+    "locale": "es",
+    "englishPath": "/articles/clint-eastwood-dies-at-96-hollywood-era/",
+    "path": "/es/articles/clint-eastwood-dies-at-96-hollywood-era/"
+  },
+  {
+    "locale": "fr",
+    "englishPath": "/articles/clint-eastwood-dies-at-96-hollywood-era/",
+    "path": "/fr/articles/clint-eastwood-dies-at-96-hollywood-era/"
+  },
+  {
+    "locale": "ar",
     "englishPath": "/articles/coca-cola-drink-global-icon-business/",
     "path": "/ar/articles/coca-cola-drink-global-icon-business/"
   },
