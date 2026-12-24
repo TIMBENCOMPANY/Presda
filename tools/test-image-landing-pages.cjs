@@ -88,6 +88,10 @@ for (const edition of editions) {
   const article = schemas(html).find(s => ['Article', 'NewsArticle'].includes(s['@type']));
   assert.ok(article, `${edition.path}: Article/NewsArticle schema`);
   assert.equal(article.image.contentUrl, articleImageUrl(edition.source));
+  assert.equal(article.image.contentUrl, new URL(hero.src, 'https://presda.com').href, edition.path+' primary image and fallback must agree');
+  assert.equal(article.image.width, Number(hero.width), edition.path+' primary image width');
+  assert.equal(article.image.height, Number(hero.height), edition.path+' primary image height');
+  assert.match(article.image.encodingFormat, /^image\/(jpeg|webp|png)$/);
   assert.equal(normalize(article.image.mainEntityOfPage), normalize(edition.path));
   assert.equal(article.mainEntityOfPage.primaryImageOfPage['@id'], article.image['@id']);
   const social = [...html.matchAll(/<meta\b[^>]*>/g)].map(m => attributes(m[0])).filter(m => m.property === 'og:image');
@@ -103,3 +107,16 @@ for (const listing of listings) {
   assert.equal(entries.get(normalize(listing.path)).images, undefined, `${listing.path}: no repeated image sitemap fix`);
 }
 console.log(`PASS: ${editions.length} built article editions, ${listings.length} listing pages and ${imageLinks} direct localized image links; SSR heroes, source associations, schema, canonicals, hreflang, RTL and existing sitemap mappings`);
+
+// Curated cross-links must be visible in the three rendered cards.
+const { getRelatedArticles } = require('../src/data/articles.ts');
+const relatedBySlug = new Map(getPublishedArticles().map(article => [
+  article.slug, getRelatedArticles(article, 3).map(item => item.slug)
+]));
+const seenPairs = new Set();
+for (const [left, right] of require('../src/data/readingPairs.json')) {
+  const key = [left, right].sort().join('|');
+  assert.ok(left !== right && !seenPairs.has(key), key);
+  seenPairs.add(key);
+  assert.ok(relatedBySlug.get(left)?.includes(right) && relatedBySlug.get(right)?.includes(left), key);
+}

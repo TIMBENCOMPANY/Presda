@@ -1,3 +1,4 @@
+import readingPairs from "@/data/readingPairs.json";
 import { miezaArticle } from "@/data/miezaArticle";
 import { eastwoodArticle } from "@/data/eastwoodArticle";
 import { palmeirasNov29Article } from "@/data/palmeirasNov29Article";
@@ -19872,7 +19873,7 @@ export const articles: Article[] = [
     author: "PRESDA Editorial",
     coverImage: "/articles/highest-paid-athletes-2026.png",
     coverAlt:
-      "PRESDA editorial illustration of Cristiano Ronaldo, Lionel Messi, LeBron James, Shohei Ohtani, Canelo Alvarez and other global sports stars in a cinematic sports business scene",
+      "PRESDA illustration of Cristiano Ronaldo, Lionel Messi, LeBron James, Shohei Ohtani and Canelo Alvarez among other sports stars",
     homepageImagePosition: "62% 46%",
     content: [
       "Cristiano Ronaldo leads [Forbes' 2026 highest-paid athletes list](https://www.forbes.com/lists/athletes/) with estimated earnings of $300 million. Lionel Messi ranks third at $140 million. The top 10 earned approximately $1.4 billion combined during the measured 12 months.",
@@ -32190,7 +32191,7 @@ export const articles: Article[] = [
     title: "THE SIKH EMPIRE: RANJIT SINGH AND THE KINGDOM OF THE PUNJAB",
     seoTitle: "Sikh Empire History: Ranjit Singh and the Kingdom of Punjab",
     metaDescription:
-      "Explore the Sikh Empire from the Punjab misls and Ranjit Singh's Lahore to the Khalsa Army, Anglo-Sikh wars, annexation and Duleep Singh.",
+      "How Ranjit Singh united the Punjab misls, made Lahore his capital and built the Sikh Empire, and how the Anglo-Sikh wars led to annexation.",
     schemaType: "Article",
     headlineHighlights: {
       red: "SIKH EMPIRE",
@@ -33460,6 +33461,14 @@ export function getArticlesByCategory(category: ArticleCategory) {
   return articles.filter((article) => article.category === category && isPublishedArticle(article));
 }
 
+// Keep both directions of each curated reading pair in sync across locales.
+const companionStories = new Map<string, string[]>();
+for (const [left, right] of readingPairs) {
+  for (const [from, to] of [[left, right], [right, left]]) {
+    companionStories.set(from, [...(companionStories.get(from) ?? []), to]);
+  }
+}
+
 export function getRelatedArticles(article: Article, limit = 5) {
   const currentTags = new Set(article.tags.map((tag) => tag.toLowerCase()));
   const candidates = articles.filter((item) => isPublishedArticle(item) && item.slug !== article.slug);
@@ -33475,7 +33484,10 @@ export function getRelatedArticles(article: Article, limit = 5) {
   const relatedTopics = sortByRelevance(candidates.filter((item) => item.category !== article.category && scoreByTopic(item) > 0));
   const fallback = sortByRelevance(candidates.filter((item) => item.category !== article.category && scoreByTopic(item) === 0));
 
-  const editorialPicks = (article.relatedSlugs ?? [])
+  const direct = article.relatedSlugs ?? [];
+  const paired = companionStories.get(article.slug) ?? [];
+  // Retain the lead recommendation when there is room in the three visible cards.
+  const editorialPicks = Array.from(new Set([...direct.slice(0, paired.length < 3 ? 1 : 0), ...paired, ...direct]))
     .map((slug) => candidates.find((item) => item.slug === slug))
     .filter((item): item is Article => Boolean(item));
   const pickedSlugs = new Set(editorialPicks.map((item) => item.slug));

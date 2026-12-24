@@ -28,7 +28,7 @@ export const deExtinctionArticle: Article = {
   slug: "de-extinction-bringing-extinct-animals-back-science",
   title: "Can We Bring Extinct Animals Back to Life? The Science of De-Extinction",
   seoTitle: "De-Extinction: Can We Bring Extinct Animals Back?",
-  metaDescription: "Explore de-extinction, cloning, CRISPR and ancient DNA, with verified mammoth, dire wolf, dodo, thylacine and passenger pigeon research and its limits.",
+  metaDescription: "Can ancient DNA bring back a mammoth or a dodo? How cloning and CRISPR work, and why an edited animal can differ from the extinct species.",
   schemaType: "Article",
   headlineHighlights: { red: "Extinct Animals", gold: "De-Extinction" },
   excerpt: "Reading ancient DNA and engineering lost traits are real scientific achievements. Restoring an extinct species and its place in nature is a much harder task.",

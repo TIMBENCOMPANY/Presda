@@ -1,7 +1,8 @@
 "use client";
 
 import type { Locale } from "@/lib/i18n/routing";
-import { listingMessages } from "@/lib/i18n/listing-messages";
+import { listingDate, listingMessages } from "@/lib/i18n/listing-messages";
+import Link from "next/link";
 import { localizedCategories, messages } from "@/lib/i18n/messages";
 import { Search } from "lucide-react";
 import { useMemo, useState } from "react";
@@ -74,11 +75,29 @@ export function ArticleBrowser({ articles, categories, initialCategory = "ALL", 
       </div>
 
       <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-        {filtered.map((article) => (
+        {filtered.slice(0, 24).map((article) => (
           <ArticleCard locale={locale} key={article.id} article={article} />
         ))}
       </div>
 
+      {filtered.length > 24 && (
+        <section className="mt-8">
+          <h2 className="mb-3 border-t border-[#FF1A1A]/45 pt-4 font-display text-xl font-bold">{t.more}</h2>
+          <ul className="grid gap-x-8 md:grid-cols-2">
+            {filtered.slice(24).map(article => (
+              <li key={article.id} className="min-w-0 border-b border-[color:var(--border)]">
+                <Link href={article.href ?? `/articles/${article.slug}/`} prefetch={false}
+                  className="block py-4 font-semibold leading-snug hover:underline">
+                  <span className="mb-1 block text-xs font-normal text-[color:var(--muted)]">
+                    {categoryLabels[article.category]} · <time dateTime={article.date}>{listingDate(article.date, locale)}</time>
+                  </span>
+                  {article.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
       {filtered.length === 0 ? (
         <div className="rounded-lg border border-[color:var(--border)] bg-[color:var(--card)] p-8 text-center text-[color:var(--muted)]">
           {t.empty}

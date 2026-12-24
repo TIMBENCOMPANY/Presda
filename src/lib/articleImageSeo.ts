@@ -1,6 +1,7 @@
 import { getImageCreator } from "@/lib/imageCreators";
 import { getImageRights } from "@/lib/imageRights";
 import { originalHeroMetadata } from "@/lib/originalHeroMetadata";
+import imageDimensions from "./image-dimensions.generated.json";
 
 const absoluteImageUrl = (path: string) => /^https?:\/\//.test(path) ? path : `https://presda.com${path}`;
 
@@ -21,12 +22,21 @@ export function articleImageJsonLd(source: string, alt: string, canonical: strin
   const image = articleImageUrl(source);
   const original = originalHeroMetadata(source, alt);
   const creator = getImageCreator(source);
+  const dimensions = (imageDimensions as Record<string, { width: number; height: number }>)[source];
+  // Only describe full-size files. Do not copy original geometry to a resized derivative.
+  const pixels = image.match(/\/image-assets\/[^/]+\/(\d+)\.webp$/)?.[1];
+  const size = original ?? (dimensions && (image === absoluteImageUrl(source) || Number(pixels) === dimensions.width)
+    ? dimensions : undefined);
+  const format = image.endsWith(".webp") ? "image/webp" : /\.jpe?g$/i.test(image) ? "image/jpeg"
+    : image.endsWith(".png") ? "image/png" : undefined;
   return {
     "@type": "ImageObject",
     "@id": `${canonical}#primaryimage`,
     url: image,
     contentUrl: image,
-    ...(original ? { width: original.width, height: original.height, caption: alt } : {}),
+    ...(size ? { width: size.width, height: size.height } : {}),
+    ...(format ? { encodingFormat: format } : {}),
+    ...(original ? { caption: alt } : {}),
     ...(creator ? { creator } : {}),
     ...getImageRights(source),
     description: alt,

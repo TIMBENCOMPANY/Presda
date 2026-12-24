@@ -16,7 +16,7 @@ export const womenGoldArticle: Article = {
   readingTime: "11 min read",
   headlineHighlights: { red: "Women", gold: "gold" },
   coverImage: "/articles/women-gold-ai-editorial.png",
-  coverAlt: "AI-generated editorial portrait focused on a woman wearing a gold necklace and earrings, created as an illustration rather than a photograph of a real person or jewelry collection",
+  coverAlt: "AI-generated illustration of a woman wearing a gold necklace and earrings. The portrait and jewelry are fictional.",
   tags: ["women and gold", "gold jewelry", "jewelry history", "heirlooms", "luxury and identity", "gold traditions"],
   relatedSlugs: ["psychology-of-brands-why-we-pay-more-for-a-name", "shopping-psychology-what-drives-women-to-buy"],
   content: [
