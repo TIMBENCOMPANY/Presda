@@ -132,7 +132,8 @@ export const worldBusinessNov02Articles: Article[] = [
       }
     ],
     "relatedSlugs": [
-      "red-sprites-mysterious-lightning-above-storms"
+      "red-sprites-mysterious-lightning-above-storms",
+      "20-rare-natural-phenomena-seem-impossible"
     ],
     "faq": [
       {

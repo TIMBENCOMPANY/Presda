@@ -224,6 +224,7 @@ export const birdBatchArticles: Article[] = [
       }
     ],
     "relatedSlugs": [
+      "peter-margaret-dolphin-experiment",
       "sir-nils-olav-penguin-major-general",
       "human-brain-most-complex-organ",
       "bilingual-brains-speaking-two-languages-mind"

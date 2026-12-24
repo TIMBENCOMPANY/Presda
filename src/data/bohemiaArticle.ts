@@ -3,6 +3,7 @@ import type { Article } from "@/data/articles";
 export const bohemiaArticle: Article = {
   id: "157",
   slug: "kingdom-bohemia-prague-charles-iv-medieval-europe",
+  relatedSlugs: ["kingdom-hungary-thousand-years-heart-europe"],
   title: "THE KINGDOM OF BOHEMIA: PRAGUE, CHARLES IV AND THE HEART OF MEDIEVAL EUROPE",
   seoTitle: "Kingdom of Bohemia History: Prague, Charles IV and Medieval Europe",
   metaDescription: "Follow Bohemia from the Přemyslids and Charles IV through the Hussite Wars, Habsburg rule, White Mountain and the Czech national revival.",

@@ -84,6 +84,7 @@ export const newsOct29Articles: Article[] = [
       }
     ],
     "relatedSlugs": [
+      "20-rare-natural-phenomena-seem-impossible",
       "dark-sky-tourism-traveling-to-see-the-universe"
     ],
     "faq": [],

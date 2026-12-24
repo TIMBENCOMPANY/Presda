@@ -3,6 +3,7 @@ import type { Article } from "@/data/articles";
 export const croatiaArticle: Article = {
   id: "151",
   slug: "kingdom-croatia-tomislav-union-hungary",
+  relatedSlugs: ["kingdom-hungary-thousand-years-heart-europe"],
   title: "THE KINGDOM OF CROATIA: FROM TOMISLAV TO THE UNION WITH HUNGARY",
   seoTitle: "Kingdom of Croatia History: Tomislav, Medieval Kings and Hungary",
   metaDescription: "Follow the history of the medieval Kingdom of Croatia from Tomislav and the Trpimirović dynasty to the 1102 union with Hungary, Venice and the Habsburg frontier.",

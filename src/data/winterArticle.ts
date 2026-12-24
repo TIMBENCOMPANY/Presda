@@ -2,6 +2,7 @@ import type { Article } from "@/data/articles";
 export const winterArticle: Article = {
   "id": "271",
   "slug": "winter-dolphin-prosthetic-tail",
+  "relatedSlugs": ["peter-margaret-dolphin-experiment"],
   "title": "WINTER: THE DOLPHIN WHO LEARNED TO SWIM WITH A PROSTHETIC TAIL",
   "seoTitle": "Winter: The Dolphin Who Swam With a Prosthetic Tail",
   "metaDescription": "Winter’s rescue, prosthetic tail and rehabilitation: the real story behind Dolphin Tale, her impact on disabled people and her death in 2021.",

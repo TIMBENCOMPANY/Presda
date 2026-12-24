@@ -21655,9 +21655,10 @@ export const articles: Article[] = [
   {
   "id": "053",
   "slug": "peter-margaret-dolphin-experiment",
+  "relatedSlugs": ["alex-parrot-irene-pepperberg-animal-intelligence", "winter-dolphin-prosthetic-tail"],
   "title": "Peter and Margaret: Dolphin House and the Limits of Speech Research",
-  "seoTitle": "Peter and Margaret: Dolphin House and the Limits of Speech Research",
-  "metaDescription": "A neutral history of the Dolphin House communication study, what vocal imitation can show, and the scientific and animal-welfare limits of the experiment.",
+  "seoTitle": "Margaret Howe Lovatt and Peter: The Dolphin House Experiment",
+  "metaDescription": "In 1965, Margaret Howe Lovatt worked with Peter the dolphin on St. Thomas. What did his vocal imitations tell researchers about language?",
   "headlineHighlights": {
     "red": "Peter and Margaret",
     "gold": "Dolphin House"
@@ -32042,10 +32043,11 @@ export const articles: Article[] = [
   {
     id: "142",
     slug: "kingdom-hungary-thousand-years-heart-europe",
+    relatedSlugs: ["kingdom-croatia-tomislav-union-hungary", "kingdom-bohemia-prague-charles-iv-medieval-europe"],
     title: "THE KINGDOM OF HUNGARY: A THOUSAND YEARS AT THE HEART OF EUROPE",
-    seoTitle: "Kingdom of Hungary: Origins and the End of the Monarchy",
+    seoTitle: "Kingdom of Hungary: From Stephen I to the Republic of 1946",
     metaDescription:
-      "From Stephen I’s kingdom around 1000 to the republic proclaimed in 1946: medieval Hungary, Mohács, Habsburg rule and the kingdom without a king.",
+      "How did Hungary become a kingdom without a king? Follow the crown from Stephen I through the Ottoman partition, Habsburg rule and the republic of 1946.",
     schemaType: "Article",
     headlineHighlights: {
       red: "KINGDOM OF HUNGARY",

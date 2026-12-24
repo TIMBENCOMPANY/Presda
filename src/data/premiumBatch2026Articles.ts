@@ -215,7 +215,7 @@ export const premiumBatch2026Articles: Article[] = [
     "id": "296",
     "slug": "20-rare-natural-phenomena-seem-impossible",
     "title": "20 Natural Phenomena Explained, From Red Sprites to Glowing Seas",
-    "seoTitle": "20 Rare Natural Phenomena Explained With Scientific Evidence",
+    "seoTitle": "20 Rare Natural Phenomena, From Red Sprites to Glowing Seas",
     "metaDescription": "How do oceans glow and what causes red sprites above thunderstorms? Explore the science behind 20 phenomena and where observers have recorded them.",
     "excerpt": "Discover 20 extraordinary natural phenomena, their science, documented locations and licensed images, from red sprites to Catatumbo lightning.",
     "category": "Science",
@@ -394,8 +394,8 @@ export const premiumBatch2026Articles: Article[] = [
       }
     ],
     "relatedSlugs": [
-      "lost-library-alexandria-knowledge-vanished",
-      "anatomy-power-why-people-obey-authority"
+      "red-sprites-mysterious-lightning-above-storms",
+      "catatumbo-lightning-lake-maracaibo-recurring-storms"
     ],
     "faq": [],
     "readingTime": "14 min read"
