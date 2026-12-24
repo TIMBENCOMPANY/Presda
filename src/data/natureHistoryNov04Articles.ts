@@ -259,9 +259,7 @@ export const natureHistoryNov04Articles: Article[] = [
         "url": "https://ari.nus.edu.sg/wp-content/uploads/2018/10/wps04_031.pdf"
       }
     ],
-    "relatedSlugs": [
-      "ibn-battuta-moroccan-traveler-three-continents-rihla"
-    ],
+    "relatedSlugs": ["first-giraffe-china-1414-bengal-yongle", "majapahit-empire-java-maritime-power", "ibn-battuta-moroccan-traveler-three-continents-rihla"],
     "faq": [
       {
         "question": "How many voyages were there?",

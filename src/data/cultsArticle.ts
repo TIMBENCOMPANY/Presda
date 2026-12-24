@@ -148,9 +148,5 @@ export const cultsArticle: Article = {
       "url": "https://www.apa.org/monitor/nov02/pc.html"
     }
   ],
-  "relatedSlugs": [
-    "good-vs-evil-human-nature-morality",
-    "can-hypnosis-really-control-your-mind",
-    "shopping-psychology-what-drives-women-to-buy"
-  ]
+  "relatedSlugs": ["anatomy-power-why-people-obey-authority", "good-vs-evil-human-nature-morality", "can-hypnosis-really-control-your-mind", "shopping-psychology-what-drives-women-to-buy"]
 };

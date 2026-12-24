@@ -4,8 +4,8 @@ export const taiwanCaptivesArticle: Article = {
   "id": "219",
   "slug": "dutch-women-taiwan-1662-zeelandia-captives",
   "title": "THE DUTCH WOMEN LEFT BEHIND IN TAIWAN AFTER 1662",
-  "seoTitle": "Dutch Women in Taiwan, 1662: Captivity and Zeelandia",
-  "metaDescription": "What VOC records reveal about women, captivity and the 1662 surrender of Fort Zeelandia, with treaty promises, disputed accounts and unknown fates.",
+  "seoTitle": "Dutch Women in Taiwan After Fort Zeelandia Fell in 1662",
+  "metaDescription": "Who could leave Taiwan after the surrender? Compare the evacuation terms at Fort Zeelandia with accounts of Dutch women captured outside the fort.",
   "excerpt": "What VOC records reveal about women, captivity and the 1662 surrender of Fort Zeelandia, with treaty promises, disputed accounts and unknown fates.",
   "category": "History",
   "schemaType": "Article",
@@ -28,12 +28,9 @@ export const taiwanCaptivesArticle: Article = {
     "VOC records",
     "women in captivity"
   ],
-  "relatedSlugs": [
-    "bruneian-empire-maritime-sultanate-northern-borneo",
-    "majapahit-empire-java-maritime-power"
-  ],
+  "relatedSlugs": ["dutch-empire-netherlands-global-empire-history", "bruneian-empire-maritime-sultanate-northern-borneo", "majapahit-empire-java-maritime-power"],
   "content": [
-    "The surrender of Fort Zeelandia on 1 February 1662 ended the Dutch East India Company’s colonial government in Taiwan. It did not give every family the same ending. Those inside the fortress could evacuate under negotiated terms; people captured elsewhere had already faced imprisonment, separation and, according to surviving Dutch accounts, enslavement. The women in those records cannot be reduced to a single story of abandonment.",
+    "The surrender of Fort Zeelandia on 1 February 1662 ended the Dutch East India Company’s colonial government in Taiwan. For Dutch families, the key question was where each relative was when the agreement took effect. Those inside the fortress could evacuate under negotiated terms; people captured elsewhere had already faced imprisonment, separation and, according to surviving Dutch accounts, enslavement. The women in those records cannot be reduced to a single story of abandonment.",
     "The distinction is central: [the surrender agreement](https://pages.uoregon.edu/inaasim/qinglong/MingQing/Qing2.htm) promised releases and prisoner exchanges, while [published records from the siege and its aftermath](https://archive.org/details/cu31924023514403) describe people already killed or held captive. A promise in a treaty is evidence of an obligation, not a complete record of its fulfillment.",
     "Illustration note: the hero is an AI-generated artistic reconstruction of a seventeenth-century harbor. Its people, clothing and scene are imagined. It does not identify an actual captive or reproduce a documented farewell.",
     "## A colony built around a harbor",

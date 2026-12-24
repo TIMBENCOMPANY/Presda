@@ -104,8 +104,8 @@ export const premiumBatch2026Articles: Article[] = [
     "id": "295",
     "slug": "anatomy-power-why-people-obey-authority",
     "title": "The Anatomy of Power: Why Do People Obey Authority?",
-    "seoTitle": "Why People Obey Authority: Milgram, Conformity and Power",
-    "metaDescription": "Understand obedience, Milgram’s experiments, conformity, manipulation and resistance, with scientific evidence and the limits of famous studies.",
+    "seoTitle": "Why Do People Obey Authority? Lessons From Milgram",
+    "metaDescription": "What makes someone follow an order they doubt? Explore how trust, group pressure and a chance to dissent shape decisions in obedience experiments.",
     "excerpt": "Understand obedience, Milgram’s experiments, conformity, manipulation and resistance, with scientific evidence and the limits of famous studies.",
     "category": "Lifestyle",
     "schemaType": "Article",
@@ -126,7 +126,7 @@ export const premiumBatch2026Articles: Article[] = [
     ],
     "content": [
       "People obey authority for several reasons: they may trust its expertise, accept its legitimacy, identify with its goals, fear penalties or rely on others when a situation is uncertain. Obedience is a relationship shaped by context. Research does not show that humans inevitably surrender judgment when someone gives an order. It shows how institutions can encourage compliance, and how people also resist.",
-      "A command rarely arrives as a naked demand. It arrives with a title, a uniform, a familiar procedure or a story about a shared purpose. Often following it is sensible. Air traffic controllers and emergency teams coordinate complex work through accepted authority. The difficult question is how the same capacity for cooperation can help people continue when an instruction begins to conflict with another person’s welfare.",
+      "Imagine a colleague asking you to sign a form you have not read. Would your answer change if a supervisor gave the order, or if everyone else had already signed? The first change introduces authority. The second introduces pressure to conform. Following instructions can be essential. Air traffic controllers and emergency teams coordinate complex work through accepted authority. The difficult question is how the same capacity for cooperation can help people continue when an instruction begins to conflict with another person’s welfare.",
       "## What counts as obedience?",
       "Obedience means responding to a directive from an authority. Conformity means adjusting behavior or judgment toward a group norm. Compliance is the broader act of agreeing to a request, which may come from an equal. A person can conform without receiving an order, and can obey while privately disagreeing. Separating these processes helps explain why a silent room and a forceful supervisor can exert different kinds of pressure. [Asch: independence and conformity](https://doi.org/10.1037/h0093718)",
       "The distinction also prevents moral shortcuts. Cooperation is not automatically submission, and disagreement is not automatically courage. We need to examine the instruction, the evidence supporting it, the opportunities to question it and the likely effects on other people. Authority becomes dangerous when its status is treated as a substitute for justification, especially when it removes meaningful ways to challenge mistakes.",
@@ -204,10 +204,7 @@ export const premiumBatch2026Articles: Article[] = [
         "url": "https://pubmed.ncbi.nlm.nih.gov/31380664/"
       }
     ],
-    "relatedSlugs": [
-      "lost-library-alexandria-knowledge-vanished",
-      "20-rare-natural-phenomena-seem-impossible"
-    ],
+    "relatedSlugs": ["psychology-of-cults-why-people-follow-blindly"],
     "faq": [],
     "readingTime": "9 min read"
   },

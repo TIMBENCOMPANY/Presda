@@ -365,9 +365,10 @@ export const articles: Article[] = [
   {
     "id": "132",
     "slug": "french-empire-napoleon-colonial-history-rise-fall",
+    "relatedSlugs": ["battle-vertieres-haiti-napoleon-army-1803", "dutch-empire-netherlands-global-empire-history"],
     "title": "FRENCH EMPIRE: HOW FRANCE BUILT AND LOST A GLOBAL EMPIRE",
-    "seoTitle": "French Empire: Napoleon, Colonial Expansion and Collapse",
-    "metaDescription": "Explore French Empire history, from Napoleon and Waterloo to colonial Africa, Indochina and decolonization. Discover its power, resistance and lasting legacy.",
+    "seoTitle": "French Empire: Napoleon’s Rule and France’s Colonies",
+    "metaDescription": "Waterloo ended Napoleon’s rule in 1815. Why did French colonial expansion continue? Follow the different timelines of Haiti, Africa and Indochina.",
     "schemaType": "Article",
     "headlineHighlights": {
       "red": "FRENCH EMPIRE",
@@ -382,7 +383,7 @@ export const articles: Article[] = [
     "coverAlt": "Editorial illustration of Napoleon on horseback with French troops, Paris monuments and sailing ships representing French imperial history",
     "homepageImagePosition": "50% 50%",
     "content": [
-      "The French Empire has two connected but distinct histories. Napoleon's First French Empire dominated much of continental Europe between 1804 and 1814, with a brief return in 1815. France's colonial empire developed over several centuries across the Americas, Africa, Asia and the Pacific. Its largest phase came after Napoleon, and its dissolution unfolded through different independence struggles rather than one final battle.",
+      "When did the French Empire end? The answer depends on whether the map shows Napoleon’s rule in Europe or the territories France governed overseas. Napoleon's First French Empire dominated much of continental Europe between 1804 and 1814, with a brief return in 1815. France's colonial empire developed over several centuries across the Americas, Africa, Asia and the Pacific. Its largest phase came after Napoleon, and its dissolution unfolded through different independence struggles rather than one final battle.",
       "An imperial map makes power look deceptively simple. One color spreads across borders, oceans and islands. On the ground, that color could mean an occupied European kingdom, a Caribbean plantation worked by enslaved people, an Algerian settlement or a Vietnamese village paying colonial taxes. Each required different institutions, and each produced different forms of resistance.",
       "This history begins with the revolutionary crisis that made Napoleon possible, then follows the overseas expansion that outlived him. The supplied opening illustration combines Napoleon, Paris and maritime imagery as an imaginative editorial scene, not a reconstruction of a particular event.",
       "## WHICH FRENCH EMPIRE ARE WE TALKING ABOUT?",
@@ -21147,10 +21148,11 @@ export const articles: Article[] = [
     {
     id: "055",
     slug: "guinness-world-records-strangest-hardest-records",
+    relatedSlugs: ["john-cena-650-wishes-make-a-wish-record", "bali-ganesha-synthetic-rattan-sculpture-world-record"],
     title: "How Guinness World Records began and what counts as a record",
-    seoTitle: "How Guinness World Records began and what counts as a record",
+    seoTitle: "Guinness World Records: What Makes a Record Hard to Break?",
     metaDescription:
-      "Explore unusual Guinness World Records, how attempts are verified, what record holders receive and why Guinness does not pay prize money.",
+      "Why can a record stand for decades? See how Guinness checks evidence, sets rules for challengers and treats prize money for record holders.",
     headlineHighlights: {
       red: "Guinness World Records",
       gold: "what counts"
@@ -21166,10 +21168,10 @@ export const articles: Article[] = [
       "A visitor facing a bell, a clock and a Guinness World Records sign in a display room",
     homepageImagePosition: "50% 46%",
     content: [
-      "Humans have always wanted to know who is fastest, who is strongest, who is tallest, what is largest, what lasts the longest and what seems almost impossible.",
-      "That curiosity is older than modern sport. It lives in playground races, pub arguments, Olympic timing systems, scientific measurement, fan debates and the private urge to prove that a limit can move.",
-      "Guinness World Records turned that instinct into a global institution. It gave the world a common reference point for achievement, oddity and human persistence. It also created a strange tension: the people who break records may receive fame, a certificate and a permanent line in a database, but they usually do not receive money from Guinness simply for doing it.",
-      "That is why the story is more interesting than a list of strange facts. Guinness World Records is history, publishing, entertainment, verification, human performance, branding and psychology all at once.",
+      "Which Guinness World Record is the hardest to break? A stopwatch can settle a race, but it cannot compare a sprint with a feat of endurance. For any one title, the challenge is to beat the mark under the same rules and produce evidence that someone else can check.",
+      "Consider two questions. Who has the longest fingernails, and who has the most impressive manicure? The first calls for a measurement. The second asks for a judgment. Only the first can meet the Guinness criteria for a record title.",
+      "Even a verified record carries no automatic cash prize. The Guinness FAQ explains the distinction between recognition and payment.",
+      "The trickiest cases are feats nobody should try to repeat. Roy Sullivan survived seven lightning strikes. Recording what happened to him serves a different purpose from inviting challengers to beat a time on a track.",
       "## The Human Obsession With Being Number One",
       "A world record is a clean idea in a messy world.",
       "Fastest. Tallest. Oldest. Longest. Heaviest. Most.",
@@ -31906,6 +31908,7 @@ export const articles: Article[] = [
   {
     id: "141",
     slug: "khmer-empire-civilization-built-angkor",
+    relatedSlugs: ["majapahit-empire-java-maritime-power", "bruneian-empire-maritime-sultanate-northern-borneo"],
     title: "THE KHMER EMPIRE: THE CIVILIZATION THAT BUILT ANGKOR",
     seoTitle: "Khmer Empire History: The Civilization That Built Angkor",
     metaDescription:
@@ -32320,10 +32323,11 @@ export const articles: Article[] = [
   {
     id: "144",
     slug: "majapahit-empire-java-maritime-power",
+    relatedSlugs: ["khmer-empire-civilization-built-angkor", "bruneian-empire-maritime-sultanate-northern-borneo", "zheng-he-chinese-admiral-seven-indian-ocean-voyages"],
     title: "THE MAJAPAHIT EMPIRE: JAVA’S GREAT MARITIME POWER",
-    seoTitle: "Majapahit Empire History: Java's Great Maritime Power",
+    seoTitle: "Majapahit Empire: How Far Did Its Power Reach?",
     metaDescription:
-      "Trace Majapahit from Raden Wijaya's 1293 foundation to Trowulan, Gajah Mada, Hayam Wuruk, maritime networks, decline and legacy.",
+      "Founded in East Java in 1293, Majapahit claimed influence across the islands. What do court poems and the ruins of Trowulan tell us about its reach?",
     schemaType: "Article",
     headlineHighlights: {
       red: "MAJAPAHIT EMPIRE",
@@ -32340,7 +32344,7 @@ export const articles: Article[] = [
       "Editorial illustration of a Majapahit king overlooking a sunrise harbor with ships and East Javanese temple gates",
     homepageImagePosition: "50% 50%",
     content: [
-      "The Majapahit Empire was a Javanese kingdom founded in 1293 in eastern Java. It became one of the most influential courts in maritime Southeast Asia, especially during the fourteenth century, when its rulers projected authority through a mixture of direct administration, alliances, tribute, diplomacy and commercial connections. Majapahit was not an ancient version of the modern Republic of Indonesia. Its core lay in East Java, while the islands and coasts named in court texts had different political relationships with the center.",
+      "How much of the map did Majapahit actually govern? The kingdom began in East Java in 1293. A port might send tribute to the court while its own rulers still governed daily life. By the fourteenth century, Majapahit had become one of the most influential courts in maritime Southeast Asia. A map that gives every island named in its court texts the same color hides the difference between an alliance, a trading relationship and direct rule.",
       "Majapahit’s history is reconstructed from inscriptions, archaeology, Old Javanese works such as the Nagarakretagama and Pararaton, Chinese records, and later traditions. These sources do not always agree. A careful account therefore distinguishes what the court claimed, what archaeology demonstrates and what historians infer about a changing network of ports, rulers and communities.",
       "## JAVA BEFORE MAJAPAHIT",
       "Before 1293, Java was shaped by competing Hindu-Buddhist courts and busy coastal routes. The Kediri kingdom in eastern Java and the Singhasari kingdom that followed drew agricultural wealth from the island’s volcanic plains while linking inland centers to ports. Rulers patronized temples, Sanskritic and Old Javanese literary cultures, and officials who organized land, labor and ritual obligations.",

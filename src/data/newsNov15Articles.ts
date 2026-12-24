@@ -15595,11 +15595,7 @@ export const newsNov15Articles: Article[] = [
         "url": "https://press.wbd.com/us/na/bio/john-cena?language_content_entity=en"
       }
     ],
-    "relatedSlugs": [
-      "shakira-pies-descalzos-foundation-education-schools",
-      "marcus-rashford-childhood-poverty-child-hunger-campaign",
-      "selena-gomez-francia-raisa-kidney-donation-2017"
-    ],
+    "relatedSlugs": ["guinness-world-records-strangest-hardest-records", "shakira-pies-descalzos-foundation-education-schools", "marcus-rashford-childhood-poverty-child-hunger-campaign", "selena-gomez-francia-raisa-kidney-donation-2017"],
     "faq": [
       {
         "question": "Did John Cena really grant 650 wishes?",

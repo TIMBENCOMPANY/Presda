@@ -3,6 +3,7 @@ import type { Article } from "@/data/articles";
 export const dutchArticle: Article = {
   id: "153",
   slug: "dutch-empire-netherlands-global-empire-history",
+  relatedSlugs: ["dutch-women-taiwan-1662-zeelandia-captives", "french-empire-napoleon-colonial-history-rise-fall"],
   title: "Dutch Overseas Trade and Colonial Rule Under the VOC and WIC",
   seoTitle: "Dutch Empire History: VOC, WIC, Trade, Slavery and Decolonization",
   metaDescription: "Trace Dutch Empire history from the Revolt and Amsterdam’s Golden Age to the VOC, WIC, Indonesia, Suriname, slavery and decolonization.",

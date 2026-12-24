@@ -3,9 +3,10 @@ import type { Article } from "@/data/articles";
 export const giraffeChinaArticle: Article = {
   id: "255",
   slug: "first-giraffe-china-1414-bengal-yongle",
+  relatedSlugs: ["zheng-he-chinese-admiral-seven-indian-ocean-voyages"],
   title: "THE FIRST GIRAFFE IN CHINA: A GIFT THAT AMAZED AN EMPIRE",
-  seoTitle: "The First Giraffe in China: Bengal's 1414 Gift to Yongle",
-  metaDescription: "How Bengal's 1414 giraffe became a qilin at China's Ming court: African origins, Yongle, Zheng He's era and the historical paintings behind the story.",
+  seoTitle: "The First Giraffe in China: Why the Ming Court Saw a Qilin",
+  metaDescription: "In 1414, Bengal sent a giraffe to the Yongle emperor. See how a later painting changed the details of the original gift.",
   excerpt: "An African animal, a Bengali embassy and a Chinese emperor: in 1414, a giraffe crossed more than an ocean. It crossed the boundary between natural history and imperial myth.",
   category: "World", schemaType: "Article", date: "2026-10-14", lastUpdated: "2026-10-14",
   author: "PRESDA Editorial", status: "published", readingTime: "9 min read",
@@ -15,7 +16,7 @@ export const giraffeChinaArticle: Article = {
   headlineHighlights: { red: "GIRAFFE", gold: "CHINA" },
   tags: ["1414 giraffe", "Bengal", "Yongle", "Zheng He", "qilin", "Ming China"],
   content: [
-    "The animal was real. The meaning attached to it was extraordinary. In 1414, an embassy from Bengal presented a giraffe to China's Yongle emperor. Its towering neck and unfamiliar outline supplied the court with something rarer than treasure: an apparent encounter with a creature already known through legend. Courtiers identified it with the qilin, an auspicious being associated with virtuous government. A diplomatic gift could therefore become evidence that the order of heaven and the authority of an emperor were aligned. [The Met: Giraffe with Two Keepers](https://www.metmuseum.org/art/collection/search/51649)",
+    "In 1414, an embassy from Bengal presented a giraffe to the Yongle emperor of China. Why did courtiers give an African animal a place in Chinese legend? Its towering neck and unfamiliar outline supplied the court with something rarer than treasure: an apparent encounter with a creature already known through legend. Courtiers identified it with the qilin, an auspicious being associated with virtuous government. A diplomatic gift could therefore become evidence that the order of heaven and the authority of an emperor were aligned. [The Met: Giraffe with Two Keepers](https://www.metmuseum.org/art/collection/search/51649)",
     "It is often called China's first giraffe. More precisely, it is the celebrated, documented 1414 presentation of a live giraffe to the Ming court. That wording leaves room for an important distinction: knowledge of a foreign animal can travel in descriptions long before the animal itself arrives. The story is not simply one of astonished people mistaking zoology for magic. It concerns how knowledge, diplomacy and political ambition made an unfamiliar creature intelligible, and how images kept that encounter alive long after the animal disappeared from the record.",
     "## A gift from Bengal, an animal from Africa",
     "Bengal was the diplomatic sender, not the giraffe's natural homeland. Giraffes are African animals, and this one probably reached Bengal through Indian Ocean connections with East Africa. The precise capture site, earlier owners and sequence of crossings remain uncertain. Historian Sally K. Church treats Malindi as a plausible link, not a demonstrated itinerary. Calling it a gift from Bengal describes its final diplomatic passage; calling it African describes its biological origin. Both statements can be true without filling the intervening journey with invented detail. [Church, 2004](https://doi.org/10.1177/097194580400700101)",
