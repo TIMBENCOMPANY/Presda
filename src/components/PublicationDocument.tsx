@@ -72,6 +72,7 @@ export function PublicationDocument({ children, locale = "en" }: Readonly<{ chil
       {/* eslint-disable-next-line @next/next/no-head-element */}
       <head>
         <meta name="linkatomic-verify-code" content="0d1a61d86f17ff81d169e4f634bf8f8c" />
+        <meta name="publisuites-verify-code" content="aHR0cHM6Ly9wcmVzZGEuY29t" />
         {adSense.clientId && <meta name="google-adsense-account" content={adSense.clientId} />}
         {locale === "ar" && <style data-arabic-critical-font dangerouslySetInnerHTML={{ __html: arabicCriticalFontCss }} />}
       </head>
